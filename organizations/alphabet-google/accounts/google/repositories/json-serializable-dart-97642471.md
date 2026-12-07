@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T10:54:14+00:00
+- Captured: 2026-12-07T14:39:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Dart | 716,869 |
+| Dart | 720,435 |
 | Shell | 3,668 |
 
 ## Build and dependency manifest paths
@@ -69,9 +69,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
 - Stars at capture: 1621
-- Forks at capture: 466
-- Last updated: 2026-11-28T08:35:51Z
-- Last pushed: 2026-11-26T04:23:35Z
+- Forks at capture: 467
+- Last updated: 2026-12-04T21:44:26Z
+- Last pushed: 2026-12-06T01:29:53Z
 - Topics: dart-build-system, dartlang, json, source-gen
 
 ## Required manual review

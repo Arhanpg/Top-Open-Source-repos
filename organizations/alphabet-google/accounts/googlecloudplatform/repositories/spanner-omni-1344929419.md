@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/spanner-omni](https://github.com/GoogleCloudPlatform/spanner-omni)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/spanner-omni/blob/main/README.md)
-- README blob SHA: 4c94b274528d528544181aef083268786f2d3001
-- README bytes captured: 31106
+- README blob SHA: 3abec9db0a38dfecc5e0b1dae244658ed5fef5e8
+- README bytes captured: 31748
 - README truncated at capture limit: False
 - Repository ID: 1344929419
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T18:05:55+00:00
+- Captured: 2026-12-07T12:35:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,11 +56,11 @@ This is repository-owner metadata, not an independently verified technical summa
 - 5. Verifying the Deployment & Connecting
 - Enabling TLS and mTLS
 - 1. Create the `tls-certs` Secret
+- Internal server CA and server certificate:
+- Separate API and client CA (with its own private key directory):
 - 2. Configure TLS & Authentication Options
 - 3. Exporting Traces to the Bundled Jaeger in Secure Mode
 - Create a CA for the trace collector, with its own private key directory.
-- Issue a certificate for Jaeger. Its SANs must include the Jaeger service DNS name.
-- Add only ca-otlp.crt to the existing tls-certs Secret, keeping its other keys.
 
 ## README section evidence excerpts
 
@@ -106,7 +106,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 2
 - Last updated: 2026-11-12T17:12:25Z
-- Last pushed: 2026-11-21T12:40:24Z
+- Last pushed: 2026-12-04T05:25:22Z
 - Topics: Not supplied
 
 ## Required manual review

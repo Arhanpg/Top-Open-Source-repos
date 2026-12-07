@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:27:07+00:00
+- Generated: 2026-12-07T15:50:55+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: get_latest_offsets.py
 - Git tree state: captured
-- Evidence fingerprint: 19817fdd84421cd8d66f14e665a3a569bad95d04d7b0e7264b5de7e679033437
+- Evidence fingerprint: cca90835c641a35d35a19b888f98d06004f1a932f7a7f7c75ffcc9fe257e7d53
 
 ## Unverified / unknown
 

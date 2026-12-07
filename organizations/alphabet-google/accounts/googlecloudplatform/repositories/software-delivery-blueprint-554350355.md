@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/software-delivery-blueprint](https://github.com/GoogleCloudPlatform/software-delivery-blueprint)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/software-delivery-blueprint/blob/main/README.md)
-- README blob SHA: 75334213bcd22b4c8db9692342699061f0ff8a0b
-- README bytes captured: 15392
+- README blob SHA: 8f5416a2dbbf87ab076c5e75fac9438556f7fe4e
+- README bytes captured: 15569
 - README truncated at capture limit: False
 - Repository ID: 554350355
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T17:13:56+00:00
+- Captured: 2026-12-07T12:32:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,8 +63,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 146,891 |
-| Shell | 84,284 |
+| HCL | 147,022 |
+| Shell | 84,692 |
 | Python | 25,134 |
 | Smarty | 19,831 |
 | Java | 4,623 |
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 52
 - Forks at capture: 17
 - Last updated: 2026-10-26T21:51:11Z
-- Last pushed: 2026-11-17T05:55:33Z
+- Last pushed: 2026-12-03T00:12:20Z
 - Topics: Not supplied
 
 ## Required manual review

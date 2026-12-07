@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:27:47+00:00
+- Generated: 2026-12-07T15:56:43+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: ci/install-lockwood-swiftformat.sh, ci/install-swiftlint.sh, Package.swift, Sources/ConstructDatabase/ConstructDatabase.swift
 - Git tree state: captured
-- Evidence fingerprint: 79f5e6c1f92619cc34ee46eb7973074801d29616e3634860ced39d4f12d7852f
+- Evidence fingerprint: 65c344796482d6a08b2af1a76c499de3a631df8b910e4e6242545b7fc8aa7dc1
 
 ## Unverified / unknown
 

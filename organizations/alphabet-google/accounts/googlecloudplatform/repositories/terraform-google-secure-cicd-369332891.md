@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/terraform-google-secure-cicd](https://github.com/GoogleCloudPlatform/terraform-google-secure-cicd)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/terraform-google-secure-cicd/blob/main/README.md)
-- README blob SHA: b08fde6bfc164a38c909bc20cc849e3c4cfdfe73
-- README bytes captured: 13948
+- README blob SHA: 3ed0874bc832faf4bc68dd30e12a7705e6db9ff9
+- README bytes captured: 14237
 - README truncated at capture limit: False
 - Repository ID: 369332891
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:54:03+00:00
+- Captured: 2026-12-07T12:56:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,7 +78,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Go | 52,284 |
 | Shell | 8,754 |
 | Makefile | 3,444 |
-| Dockerfile | 1,976 |
+| Dockerfile | 1,844 |
 
 ## Build and dependency manifest paths
 
@@ -101,9 +101,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 140
-- Forks at capture: 65
+- Forks at capture: 64
 - Last updated: 2026-11-10T21:42:18Z
-- Last pushed: 2026-11-24T15:31:19Z
+- Last pushed: 2026-12-02T19:41:48Z
 - Topics: cft-terraform, developer-tools, end-to-end, security-identity
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:16:16+00:00
+- Generated: 2026-12-07T16:08:11+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json, test/event-broker-ias-multitenant/package.json, test/event-broker-ias-single-tenant/package.json, test/event-broker-x509-multitenant/package.json
 - Sampled source files: cds-plugin.js, jest.config.js
 - Git tree state: captured
-- Evidence fingerprint: 2a0dd56fe6939a14eb23acf39b318844e18f0fdb7d4403f35afa533adc306742
+- Evidence fingerprint: c04b20e249a8c798f2951b116853e1857290bcc56d926ec71d66c79e7985903e
 
 ## Unverified / unknown
 

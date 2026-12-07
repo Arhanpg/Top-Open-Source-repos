@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:08:25+00:00
+- Generated: 2026-12-07T16:03:08+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/triton-inference-server/onnxruntime_backend/blob/main/README.md
-- README SHA: cdd154ad2bb10932e19a759d9fad5d5c70333fa2
+- README SHA: f4f9abd641c8bce8780e7a1c2eac2e5feef67862
 - Manifests: CMakeLists.txt, pyproject.toml
 - Sampled source files: src/onnxruntime_loader.cc, src/onnxruntime_loader.h, src/onnxruntime_utils.cc, src/onnxruntime_utils.h
 - Git tree state: captured
-- Evidence fingerprint: 36b8114993ddcbeee13faa8c92a50e9a4e45af619f7167452b2b5b7244de35da
+- Evidence fingerprint: e4b76f6debb88af44835be9e2c93385bfb5ef1e33906ed74ce5f082d518d0249
 
 ## Unverified / unknown
 

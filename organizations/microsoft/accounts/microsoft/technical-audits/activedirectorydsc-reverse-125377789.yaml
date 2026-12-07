@@ -1,0 +1,64 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T16:12:02+00:00'
+evidence_fingerprint: dbd9460c5377f09286817513f38a786870094c03f536143e6d7876bb2db5c89a
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ActiveDirectoryDSC.Reverse
+  repository_id: 125377789
+  url: https://github.com/microsoft/ActiveDirectoryDSC.Reverse
+  description: ReverseDSC Orchestrator for ActiveDirectory
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-12T19:31:19Z'
+  stars: 24
+  readme_url: https://github.com/microsoft/ActiveDirectoryDSC.Reverse/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a2e7855841917964546e645097f4887b6ddcdb2f
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 2a5d506e2982bee58b8c4d179faca1078409f221
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This module allows you to extract the current configuration Active Directory as a PowerShell Desired
+    State Configuration (DSC) .ps1 script along with its associated .psd1 Configuration Data File. With these files
+    you can then recreate an exact copy of AD environment.
+  why_used: ReverseDSC Orchestrator for ActiveDirectory
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ActiveDirectoryDSC.Reverse/blob/master/README.md
+  path: README.md
+  blob_sha: a2e7855841917964546e645097f4887b6ddcdb2f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 9223
+- type: Git tree
+  status: captured
+  sha: 2a5d506e2982bee58b8c4d179faca1078409f221
+  truncated: false

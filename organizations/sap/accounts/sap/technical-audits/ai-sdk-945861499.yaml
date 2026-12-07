@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-30T16:09:22+00:00'
-evidence_fingerprint: 06103efb3750b7363e6987f312f2c5d6b5b772a2ce565ce0a8a328f606689bf7
+generated_at: '2026-12-07T15:53:32+00:00'
+evidence_fingerprint: e62c7b6906b31b6d95c65307bec9b13c43480335e9b22862650f9013c12bc81f
 repository_metadata:
   company: SAP
   account: SAP
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-29T02:48:44Z'
+  pushed_at: '2026-12-06T04:48:03Z'
   stars: 16
   readme_url: https://github.com/SAP/ai-sdk/blob/main/README.md
   readme_path: README.md
-  readme_sha: 02f00e5a9a1e8e55dad1a4adab73c145dca6b545
+  readme_sha: cdc6e22b722252e38dac627a09e65286269e437e
   manifest_paths:
   - package.json
   source_files_inspected:
@@ -28,7 +28,7 @@ repository_metadata:
   - src/components/data/table-layouts.js
   repository_tree:
     status: captured
-    sha: 6f821bcbe0fa73594af476c277baec6cedb094db
+    sha: f0806cbf4fc95bd542ec190e6442e9d1fa07efb1
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -50,6 +50,7 @@ analysis:
     - '@docusaurus/theme-common'
     - '@docusaurus/theme-mermaid'
     - '@langchain/core'
+    - '@langchain/langgraph'
     - '@sap-ai-sdk/ai-api'
     - '@sap-ai-sdk/context-registry'
     - '@sap-ai-sdk/core'
@@ -59,11 +60,17 @@ analysis:
     - '@sap-ai-sdk/llm-batch'
     - '@sap-ai-sdk/openai'
     - '@sap-ai-sdk/orchestration'
+    - '@sap-ai-sdk/prompt-registry'
     - '@sap-ai-sdk/rpt'
+    - '@sap-ai-sdk/tabpfn'
     - '@sap-ai-sdk/tabular-orchestration'
+    - '@sap-cloud-sdk/connectivity'
+    - '@sap-cloud-sdk/http-client'
+    - '@sap-cloud-sdk/resilience'
     - '@saucelabs/theme-github-codeblock'
     - '@signalwire/docusaurus-plugin-llms-txt'
     - '@tanstack/react-table'
+    - '@types/node'
     - '@typescript/native'
     - assert
     - buffer
@@ -84,6 +91,7 @@ analysis:
     - remark-gfm
     - twoslash
     - typescript
+    - unist-util-visit
     - zod
     build_and_package_tools:
     - npm-compatible manifest
@@ -106,21 +114,21 @@ evidence_sources:
 - type: README
   url: https://github.com/SAP/ai-sdk/blob/main/README.md
   path: README.md
-  blob_sha: 02f00e5a9a1e8e55dad1a4adab73c145dca6b545
+  blob_sha: cdc6e22b722252e38dac627a09e65286269e437e
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: dc352fd9d38b896a52de1f3d2560c95df1ae7062
+  blob_sha: 72be19d94cc0996a6a1ef92329ed4532b95207c8
   retrieved: true
 - type: GitHub Languages API
   values:
-    HTML: 159975691
-    MDX: 1044933
-    JavaScript: 170575
+    HTML: 161793416
+    MDX: 1069389
+    JavaScript: 170579
     CSS: 153654
 - type: Git tree
   status: captured
-  sha: 6f821bcbe0fa73594af476c277baec6cedb094db
+  sha: f0806cbf4fc95bd542ec190e6442e9d1fa07efb1
   truncated: false
 - type: source_file
   path: src/pages/index.js
@@ -132,7 +140,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: src/components/data/features.js
-  blob_sha: cd1f0cdb262190105721e67bacaa2fddc28b3349
+  blob_sha: d7171b07ce6706b50b25ef305170a39e875e7cf2
   retrieved: true
 - type: source_file
   path: src/components/data/table-layouts.js

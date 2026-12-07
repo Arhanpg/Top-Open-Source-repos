@@ -6,8 +6,8 @@
 - Repository: [google/built_value.dart](https://github.com/google/built_value.dart)
 - Default branch: master
 - README: [Open upstream README](https://github.com/google/built_value.dart/blob/master/README.md)
-- README blob SHA: ad787275d067fc7451d496c870af54e475b594e2
-- README bytes captured: 11840
+- README blob SHA: 9f5d9fc85bad3c3bf1947624ae99342442967681
+- README bytes captured: 12135
 - README truncated at capture limit: False
 - Repository ID: 39123862
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T07:53:57+00:00
+- Captured: 2026-12-07T12:32:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,14 +87,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
-- Stars at capture: 884
-- Forks at capture: 194
-- Last updated: 2026-11-13T03:26:27Z
-- Last pushed: 2026-09-02T07:38:44Z
+- Stars at capture: 883
+- Forks at capture: 195
+- Last updated: 2026-12-05T08:26:26Z
+- Last pushed: 2026-12-04T09:34:03Z
 - Topics: Not supplied
 
 ## Required manual review

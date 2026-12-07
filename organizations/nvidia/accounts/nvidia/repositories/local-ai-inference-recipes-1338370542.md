@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/local-ai-inference-recipes](https://github.com/NVIDIA/local-ai-inference-recipes)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/local-ai-inference-recipes/blob/main/README.md)
-- README blob SHA: 20cc39a1b3cdaca9e18f54c751542f31663834f7
-- README bytes captured: 1933
+- README blob SHA: aa605dda123bbe3db09c2313cb0c9ecaf31e3297
+- README bytes captured: 2053
 - README truncated at capture limit: False
 - Repository ID: 1338370542
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T20:16:34+00:00
+- Captured: 2026-12-07T12:37:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,10 +68,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 33
-- Forks at capture: 4
-- Last updated: 2026-11-20T01:03:09Z
-- Last pushed: 2026-11-18T09:23:47Z
+- Stars at capture: 39
+- Forks at capture: 6
+- Last updated: 2026-12-05T20:12:46Z
+- Last pushed: 2026-12-04T23:31:14Z
 - Topics: Not supplied
 
 ## Required manual review

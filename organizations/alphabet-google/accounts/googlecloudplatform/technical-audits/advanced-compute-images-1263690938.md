@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T08:57:58+00:00
+- Generated: 2026-12-07T15:59:47+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: ansible/roles/core/google-hpc-compute/files/common/mpi-tuning.sh, packer/startup-script.sh, packer/waiter-script.sh
 - Git tree state: captured
-- Evidence fingerprint: 1d38ec0358ac8672d70cf99cee6eef44a29ccb6f3d5f8a1855ba7ee49ae7e3ef
+- Evidence fingerprint: 25b9619fa70573369878cd4d49b64e754dfa1633536cb4e923f2fdc2560e6eec
 
 ## Unverified / unknown
 

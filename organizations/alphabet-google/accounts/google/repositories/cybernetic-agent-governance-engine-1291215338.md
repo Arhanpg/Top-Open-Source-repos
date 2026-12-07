@@ -6,8 +6,8 @@
 - Repository: [google/cybernetic-agent-governance-engine](https://github.com/google/cybernetic-agent-governance-engine)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/cybernetic-agent-governance-engine/blob/main/README.md)
-- README blob SHA: ff4b4f697ca3e8cc0186e6df923b2955006a28e3
-- README bytes captured: 56898
+- README blob SHA: 7a3d3ced2d6fcbf13d04243436d088b8f772afae
+- README bytes captured: 56979
 - README truncated at capture limit: False
 - Repository ID: 1291215338
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T22:50:51+00:00
+- Captured: 2026-12-07T13:08:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,18 +80,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 20,318,133 |
-| HCL | 1,202,053 |
-| Shell | 452,611 |
+| Python | 20,742,674 |
+| HCL | 1,229,790 |
+| Shell | 461,675 |
 | TLA | 58,788 |
-| TypeScript | 55,089 |
-| Dockerfile | 25,495 |
 | Open Policy Agent | 24,743 |
-| CSS | 19,283 |
+| Dockerfile | 23,796 |
 | Makefile | 16,400 |
+| TypeScript | 4,752 |
 | Opa | 2,201 |
-| JavaScript | 1,819 |
-| HTML | 923 |
 
 ## Build and dependency manifest paths
 
@@ -113,10 +110,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 58
-- Forks at capture: 19
-- Last updated: 2026-11-28T12:38:44Z
-- Last pushed: 2026-11-28T22:42:18Z
+- Stars at capture: 60
+- Forks at capture: 22
+- Last updated: 2026-12-05T23:19:57Z
+- Last pushed: 2026-12-06T00:58:28Z
 - Topics: Not supplied
 
 ## Required manual review

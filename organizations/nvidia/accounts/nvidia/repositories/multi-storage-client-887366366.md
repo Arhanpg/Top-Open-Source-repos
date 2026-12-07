@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:03:29+00:00
+- Captured: 2026-12-07T12:55:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,10 +62,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,382,863 |
-| Rust | 1,053,850 |
+| Python | 3,386,949 |
+| Rust | 1,181,928 |
 | JavaScript | 106,764 |
-| Just | 32,332 |
+| Just | 32,382 |
 | Shell | 13,485 |
 | Nix | 9,165 |
 | Jupyter Notebook | 8,096 |
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - pyproject.toml (capture: captured)
 - multi-storage-client-docs/pyproject.toml (capture: captured) — dependency clues: furo, multi-storage-client, sphinx, sphinx-copybutton
-- multi-storage-client-rust/Cargo.toml (capture: captured) — dependency clues: async-trait, aws-config, aws-credential-types, aws-smithy-http-client, aws-types, base64, bytes, chrono, clap, futures, getrandom, http, http-body-util, jmespath, log, md-5, mime_guess, object_store, quick-xml, rcgen
+- multi-storage-client-rust/Cargo.toml (capture: captured) — dependency clues: async-stream, async-trait, aws-config, aws-credential-types, aws-smithy-http-client, aws-types, base64, bytes, chrono, clap, futures, getrandom, globset, http, http-body-util, jmespath, log, md-5, mime_guess, object_store
 - multi-storage-client-scripts/pyproject.toml (capture: captured) — dependency clues: dulwich, githubkit, httpx-retries, multi-storage-client, packaging
 - multi-storage-client/pyproject.toml (capture: captured) — dependency clues: aiofiles, aistore, awscrt, azure-core, azure-identity, azure-storage-blob, boto3, cryptography, fastapi, fastmcp, filelock, fsspec, google-cloud-storage, hf_transfer, huggingface_hub, hvac, hydra-core, jmespath, jsonschema, lark
 - multi-storage-explorer/package.json (capture: captured) — dependency clues: @ant-design/icons, @eslint/js, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/react, @types/react-dom, @vitejs/plugin-react, @vitest/coverage-v8, antd, axios, eslint, eslint-plugin-react, eslint-plugin-react-hooks, eslint-plugin-react-refresh, globals, jsdom, msw, react, react-dom
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 96
 - Forks at capture: 31
 - Last updated: 2026-11-24T19:05:53Z
-- Last pushed: 2026-11-25T23:54:10Z
+- Last pushed: 2026-12-04T17:57:55Z
 - Topics: Not supplied
 
 ## Required manual review

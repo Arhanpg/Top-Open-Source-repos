@@ -6,8 +6,8 @@
 - Repository: [aws/tools-for-devops-agent](https://github.com/aws/tools-for-devops-agent)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/tools-for-devops-agent/blob/main/README.md)
-- README blob SHA: 40c7aefc7602c3d72e29a67031d31d9f93f762c9
-- README bytes captured: 7256
+- README blob SHA: f49e8b67b5e34964dfec074c389c57e2c2b45120
+- README bytes captured: 7246
 - README truncated at capture limit: False
 - Repository ID: 1250377024
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Open-source tools for AWS DevOps Agent - extend DevOps Agent with ready-to-use skills, custom agents, and other tools, for incident response, root cause analysis, and operational troubleshooting
+Open-source tools for AWS Ops Agent (formerly AWS DevOps Agent) - extend Ops Agent with ready-to-use skills, custom agents, and other tools, for incident response, root cause analysis, and operational troubleshooting
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:08:26+00:00
+- Captured: 2026-12-07T12:06:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,7 +31,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- AWS DevOps Agent Tools
+- Tools for AWS Ops Agent
 - ⚠️ Important Notice
 - What Are Skills, Custom Agents, and MCP Servers?
 - Getting Started
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,769,545 |
+| Python | 1,769,751 |
 | TypeScript | 275,463 |
 | Shell | 69,834 |
 | HTML | 29,787 |
@@ -84,11 +84,11 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 152
-- Forks at capture: 153
-- Last updated: 2026-11-28T21:38:52Z
-- Last pushed: 2026-11-28T18:02:15Z
-- Topics: agent-skills, agentic-ai, agents, ai-agents, aiops, aws, aws-devops-agent, cloud-operations, custom-agents, devops, devops-agent-skills, frontier-agent, incident-response, operational-excellence, root-cause-analysis, skills, sre, support
+- Stars at capture: 160
+- Forks at capture: 161
+- Last updated: 2026-12-05T17:44:38Z
+- Last pushed: 2026-12-05T00:55:01Z
+- Topics: agent-skills, agentic-ai, agents, ai-agents, aiops, aws, aws-devops-agent, aws-ops-agent, cloud-operations, custom-agents, devops, devops-agent-skills, frontier-agent, incident-response, operational-excellence, root-cause-analysis, skills, sre, support
 
 ## Required manual review
 

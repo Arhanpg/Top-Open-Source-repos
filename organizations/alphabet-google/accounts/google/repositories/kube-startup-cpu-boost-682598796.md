@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T10:56:38+00:00
+- Captured: 2026-12-07T14:44:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -111,10 +111,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 673
+- Stars at capture: 675
 - Forks at capture: 46
-- Last updated: 2026-11-19T15:17:06Z
-- Last pushed: 2026-11-27T15:54:39Z
+- Last updated: 2026-12-05T00:54:31Z
+- Last pushed: 2026-12-04T13:24:38Z
 - Topics: cpu-boost, kubernetes, kubernetes-operator
 
 ## Required manual review

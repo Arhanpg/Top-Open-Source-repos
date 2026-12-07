@@ -6,8 +6,8 @@
 - Repository: [Azure/osdu-spi-crs-conversion](https://github.com/Azure/osdu-spi-crs-conversion)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/osdu-spi-crs-conversion/blob/main/README.md)
-- README blob SHA: edfbf8866a07c24d5982f7bf91dba6fb2a70b034
-- README bytes captured: 7422
+- README blob SHA: 391ecfa5a3909cbff4ce152dae158d9fe190ab74
+- README bytes captured: 7572
 - README truncated at capture limit: False
 - Repository ID: 1417491656
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T15:16:12+00:00
+- Captured: 2026-12-07T14:03:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Python | 1,758,144 |
 | Java | 1,613,354 |
-| Shell | 11,510 |
+| Shell | 14,058 |
 | Dockerfile | 11,258 |
 
 ## Build and dependency manifest paths
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-07T00:59:39Z
-- Last pushed: 2026-11-28T00:10:31Z
+- Last pushed: 2026-12-01T02:13:45Z
 - Topics: Not supplied
 
 ## Required manual review

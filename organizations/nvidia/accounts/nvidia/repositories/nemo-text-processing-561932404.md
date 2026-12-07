@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/NeMo-text-processing](https://github.com/NVIDIA/NeMo-text-processing)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/NeMo-text-processing/blob/main/README.md)
-- README blob SHA: 8bbb5c6171975543cd5d70dcfb179485c705a694
-- README bytes captured: 4211
+- README blob SHA: 5932c6495dbf3b3ba1cced1eb813e074586ced8b
+- README bytes captured: 4987
 - README truncated at capture limit: False
 - Repository ID: 561932404
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:28:41+00:00
+- Captured: 2026-12-07T13:09:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,6 +35,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Pip
 - Pip from source
 - From source
+- Building
 
 ## README section evidence excerpts
 
@@ -50,9 +51,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 4,035,286 |
+| Python | 4,035,802 |
 | Jupyter Notebook | 274,186 |
-| Shell | 80,534 |
+| Shell | 80,182 |
 | C++ | 6,649 |
 | Dockerfile | 1,967 |
 
@@ -60,8 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- setup.py (capture: captured)
-- requirements/requirements.txt (capture: captured) — dependency clues: cdifflib, editdistance, inflect, joblib, pandas, pynini, regex, sacremoses, setuptools, tqdm, transformers, wget, wrapt
+- pyproject.toml (capture: captured) — dependency clues: black, cdifflib, editdistance, inflect, isort, joblib, nemo_text_processing, pandas, parameterized, pynini, pytest, regex, sacremoses, tqdm, transformers
 - tools/text_processing_deployment/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -73,10 +73,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 518
-- Forks at capture: 199
-- Last updated: 2026-11-07T16:31:29Z
-- Last pushed: 2026-11-25T07:51:53Z
+- Stars at capture: 520
+- Forks at capture: 201
+- Last updated: 2026-12-03T22:55:15Z
+- Last pushed: 2026-12-05T20:27:21Z
 - Topics: inverse-text-n, text-normalization
 
 ## Required manual review

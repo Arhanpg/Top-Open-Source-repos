@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T15:55:31+00:00'
+evidence_fingerprint: e9d93b47de653ee5622ab75e14b7b894060caf1853f21e05e1e762791e0b93ee
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/cloudformation-cli-hooks-extension
+  repository_id: 745217524
+  url: https://github.com/aws-cloudformation/cloudformation-cli-hooks-extension
+  description: 'This CloudFormation CLI extension library provides more commands for managing and configuring your
+    Resource Hooks. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-13T20:04:52Z'
+  stars: 5
+  readme_url: https://github.com/aws-cloudformation/cloudformation-cli-hooks-extension/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5b5021b172b36767bb523bb2d78eb6c5a77e03cb
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - src/hook_extension/__init__.py
+  - src/hook_extension/configure_hook.py
+  - src/hook_extension/describe_hook.py
+  - src/hook_extension/enable_lambda_hook.py
+  repository_tree:
+    status: captured
+    sha: 0a98ad1f6cac9c5dde0bc6dfaed31aa0f291a48f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The CloudFormation CLI (cfn) allows you to author your own CFN extension providers that can be used by
+    CloudFormation.
+  why_used: This CloudFormation CLI extension library provides more commands for managing and configuring your Resource
+    Hooks.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/hook_extension/__init__.py,
+    src/hook_extension/configure_hook.py, src/hook_extension/describe_hook.py, src/hook_extension/enable_lambda_hook.py'
+  setup_and_usage:
+  - 'Installation: If you are using this package to build hook providers for CloudFormation, install the CloudFormation
+    CLI Hooks Extension - this will automatically install the the CloudFormation CLI! A Python virtual environment
+    is recommended.'
+  - 'Installation: pip3 install cloudformation-cli-hooks-extension'
+  - 'Usage: All of these commands are meant to be run from inside your pre-initialized Hooks project directory.
+    You can initialize a new project by using the cfn init command from the CloudFormation CLI. All of the commands
+    use the cfn hook prefix, ex. cfn hook describe.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/cloudformation-cli-hooks-extension/blob/main/README.md
+  path: README.md
+  blob_sha: 5b5021b172b36767bb523bb2d78eb6c5a77e03cb
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 20ea33d1df88a2b644670984a4a673d16450d695
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 112250
+- type: Git tree
+  status: captured
+  sha: 0a98ad1f6cac9c5dde0bc6dfaed31aa0f291a48f
+  truncated: false
+- type: source_file
+  path: src/hook_extension/__init__.py
+  blob_sha: b3ed4eb59bd36b7a269ab7f3dfac6b95a94b6d90
+  retrieved: true
+- type: source_file
+  path: src/hook_extension/configure_hook.py
+  blob_sha: 168231a792b4c20b221047dd4b317cffaeeb9144
+  retrieved: true
+- type: source_file
+  path: src/hook_extension/describe_hook.py
+  blob_sha: 289c7fc94fdef5808c15069cc9878326eda79d4e
+  retrieved: true
+- type: source_file
+  path: src/hook_extension/enable_lambda_hook.py
+  blob_sha: 58ae6e6b6926218f62e7720d2202e529ae3f0fd0
+  retrieved: true

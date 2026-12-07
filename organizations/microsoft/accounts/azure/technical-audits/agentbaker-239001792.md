@@ -6,7 +6,7 @@
 - Default branch: dev
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:57:06+00:00
+- Generated: 2026-12-07T15:57:16+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, aks-live-patching/go.mod, aks-live-patching/Makefile, aks-node-controller/go.mod, aks-node-controller/Makefile
 - Sampled source files: cmd/main.go, vhdbuilder/prefetch/cmd/main.go, aks-node-controller/main.go, e2e/kubelet/main.go
 - Git tree state: captured
-- Evidence fingerprint: 51a2819290ff88da35e40765ec22c13f84362fbb08273915284f0408c6992f87
+- Evidence fingerprint: d635c19456dad29af55d909895f208833a70c7ac46d2437e7aac75450618e00e
 
 ## Unverified / unknown
 

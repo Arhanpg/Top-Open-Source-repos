@@ -1,0 +1,162 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T16:00:36+00:00'
+evidence_fingerprint: 6e966a76b819196dea5be0b6c7462cb8df99b142ac9c14115b745746bc5c9cc5
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/cloudformation-cli-java-plugin
+  repository_id: 152624998
+  url: https://github.com/aws-cloudformation/cloudformation-cli-java-plugin
+  description: The CloudFormation Provider Development Toolkit Java Plugin allows you to autogenerate java code
+    based on an input schema.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T18:40:27Z'
+  stars: 30
+  readme_url: https://github.com/aws-cloudformation/cloudformation-cli-java-plugin/blob/master/README.md
+  readme_path: README.md
+  readme_sha: dedf980733d7076e9dfe2876bea1682d732d311a
+  manifest_paths:
+  - pom.xml
+  - setup.py
+  - python/rpdk/java/templates/init/shared/pom.xml
+  source_files_inspected:
+  - src/main/java/software/amazon/cloudformation/AbstractWrapper.java
+  - src/main/java/software/amazon/cloudformation/Action.java
+  - src/main/java/software/amazon/cloudformation/encryption/Cipher.java
+  - src/main/java/software/amazon/cloudformation/encryption/KMSCipher.java
+  repository_tree:
+    status: captured
+    sha: d6f2ec8b5dabe6504d1a9a683c14cac36f745daa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The CloudFormation CLI (cfn) allows you to author your own resource providers that can be used by CloudFormation.
+  why_used: The CloudFormation Provider Development Toolkit Java Plugin allows you to autogenerate java code based
+    on an input schema.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - annotations
+    - apache-client
+    - assertj-core
+    - aws-cloudformation-resource-schema
+    - aws-cloudformation-rpdk-java-plugin
+    - aws-encryption-sdk-java
+    - aws-java-sdk-cloudformation
+    - aws-java-sdk-core
+    - aws-java-sdk-kms
+    - aws-java-sdk-sts
+    - aws-lambda-java-core
+    - aws-lambda-java-log4j2
+    - bom
+    - build-helper-maven-plugin
+    - checkstyle
+    - cloudformation
+    - cloudwatch
+    - cloudwatchevents
+    - cloudwatchlogs
+    - commons-codec
+    - commons-collections4
+    - commons-io
+    - commons-lang3
+    - exec-maven-plugin
+    - guava
+    - jackson-databind
+    - jackson-dataformat-cbor
+    - jackson-datatype-jsr310
+    - jackson-modules-java8
+    - jacoco-maven-plugin
+    - json
+    - junit
+    - junit-jupiter
+    - kendra
+    - log4j-api
+    - log4j-core
+    - log4j-slf4j-impl
+    - lombok
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-resources-plugin
+    - maven-shade-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - maven-war-plugin
+    - mockito-core
+    - mockito-junit-jupiter
+    - nexus-staging-maven-plugin
+    - s3
+    - sdk-core
+    - spotbugs-maven-plugin
+    - spotless-maven-plugin
+    - utils
+    - '{{ artifact_id }}'
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/software/amazon/cloudformation/AbstractWrapper.java,
+    src/main/java/software/amazon/cloudformation/Action.java, src/main/java/software/amazon/cloudformation/encryption/Cipher.java,
+    src/main/java/software/amazon/cloudformation/encryption/KMSCipher.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/cloudformation-cli-java-plugin/blob/master/README.md
+  path: README.md
+  blob_sha: dedf980733d7076e9dfe2876bea1682d732d311a
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 562628f37dc20b9d940cab87ef380b5316a748e7
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: eacdbc32c646f7318c7129492d231ac8c9636839
+  retrieved: true
+- type: manifest
+  path: python/rpdk/java/templates/init/shared/pom.xml
+  blob_sha: 849c960b7f75dc0ffeed17bbeaa0582613673fc3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1101993
+    Python: 71557
+    Shell: 133
+- type: Git tree
+  status: captured
+  sha: d6f2ec8b5dabe6504d1a9a683c14cac36f745daa
+  truncated: false
+- type: source_file
+  path: src/main/java/software/amazon/cloudformation/AbstractWrapper.java
+  blob_sha: 2b4dad6b527505bacd462f171211bf8f47e51d0b
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/cloudformation/Action.java
+  blob_sha: b2d0bd811fc7ca80a59e4766418448e8c157f4d2
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/cloudformation/encryption/Cipher.java
+  blob_sha: bc2fee26886bdcfd43e39f06de125974b4ae61d7
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/cloudformation/encryption/KMSCipher.java
+  blob_sha: 8c33024190f419feea5f4aeac05dadf1907cb137
+  retrieved: true

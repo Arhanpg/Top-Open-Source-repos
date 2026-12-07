@@ -1,20 +1,21 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T18:46:36+00:00'
-evidence_fingerprint: 5bcc6fef8babcf60c57780395e0ab95d95805633511666f43746986d4468ba2e
+generated_at: '2026-12-07T16:04:44+00:00'
+evidence_fingerprint: e5bf7c4e8eeebc4e39ea7fd3f0d890d9fa684e6f0bd42860e8df08f7f3b34b55
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
   full_name: GoogleCloudPlatform/agent-assist-integrations
   repository_id: 575506522
   url: https://github.com/GoogleCloudPlatform/agent-assist-integrations
-  description: null
+  description: Reference agent desktop integrations, backend connector services, Terraform deployment configs, and
+    documentation for Google Cloud Agent Assist UI Modules.
   default_branch: main
   license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-26T00:59:45Z'
+  pushed_at: '2026-12-04T22:50:20Z'
   stars: 23
   readme_url: https://github.com/GoogleCloudPlatform/agent-assist-integrations/blob/main/README.md
   readme_path: README.md
@@ -33,7 +34,7 @@ repository_metadata:
   - liveperson/proxy-server/src/routers/v2beta1/index.ts
   repository_tree:
     status: captured
-    sha: f3bd7fff1806b222ea996831475eb92ade944425
+    sha: 83a26d46e75cb8e14f8e981043349f6289ddf6a6
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -42,11 +43,8 @@ analysis:
     Web Components and services hosted on Google's GStatic domain. In addition to the components themselves, a set
     of reference implementations will also be provided that will demonstrate how the modules can be integrated into
     select agent desktop platforms.
-  why_used: The Agent Assist modules are a set of pre-built, customizable UI components that can be embedded in
-    any web application to surface Google Agent Assist suggestions. These are made available as a set of JavaScript
-    Web Components and services hosted on Google's GStatic domain. In addition to the components themselves, a set
-    of reference implementations will also be provided that will demonstrate how the modules can be integrated into
-    select agent desktop platforms.
+  why_used: Reference agent desktop integrations, backend connector services, Terraform deployment configs, and
+    documentation for Google Cloud Agent Assist UI Modules.
   core_features:
   - name: Payload for snackbar notification actions. Allows users to configure snackbar
     description: Payload for snackbar notification actions. Allows users to configure snackbar
@@ -62,8 +60,8 @@ analysis:
     - TypeScript
     - JavaScript
     - Shell
-    - HTML
     - HCL
+    - HTML
     - EJS
     - CSS
     - Dockerfile
@@ -147,23 +145,23 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: twilioflex/package.json
-  blob_sha: 41d03dfff0e7d384c68dca31fce7528f70879021
+  blob_sha: 959937937d4e1200c121e65aa578fb200359b9bc
   retrieved: true
 - type: manifest
   path: aa-integration-backend/cloud-pubsub-interceptor/Dockerfile
-  blob_sha: b5e8aab53753aaeecd93cac973b9dda6b69b6c63
+  blob_sha: 610ef212d083e909d4f5e0ef04b53c63889038cc
   retrieved: true
 - type: manifest
   path: aa-integration-backend/cloud-pubsub-interceptor/requirements.txt
-  blob_sha: 1ebf2eda1bd33966ba25ab33ac51062c0561a0d4
+  blob_sha: e0d3ecd3e2f1e3dd944e321b5b23d4d08b2b7ee7
   retrieved: true
 - type: manifest
   path: aa-integration-backend/ui-connector/Dockerfile
-  blob_sha: b49dfe6dd84c23f713b986cb0a63913636f6dcdf
+  blob_sha: 3812e83dda65f4998678d98fc4669d5a3a122cac
   retrieved: true
 - type: manifest
   path: aa-integration-backend/ui-connector/requirements.txt
-  blob_sha: 20ef79a3b2b7f1e6f6ee2ce7fcce4ed2e4201dde
+  blob_sha: 8e56c9fc7ea4727dbcb73e1d4359bc4cd956fd02
   retrieved: true
 - type: manifest
   path: genesyscloud/frontend/Dockerfile
@@ -171,19 +169,19 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 364154
-    TypeScript: 360436
-    JavaScript: 350312
-    Shell: 53338
+    Python: 424510
+    TypeScript: 360788
+    JavaScript: 350299
+    Shell: 78224
+    HCL: 31576
     HTML: 29319
-    HCL: 25922
     EJS: 19141
     CSS: 13239
-    Dockerfile: 11883
-    Makefile: 9529
+    Dockerfile: 11943
+    Makefile: 9742
 - type: Git tree
   status: captured
-  sha: f3bd7fff1806b222ea996831475eb92ade944425
+  sha: 83a26d46e75cb8e14f8e981043349f6289ddf6a6
   truncated: false
 - type: source_file
   path: liveperson/proxy-server/src/app.ts

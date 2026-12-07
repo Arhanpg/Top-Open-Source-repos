@@ -6,8 +6,8 @@
 - Repository: [Azure/osdu-spi-search](https://github.com/Azure/osdu-spi-search)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/osdu-spi-search/blob/main/README.md)
-- README blob SHA: 2811a1935efcd9000e56027b0950f12ca570bdcb
-- README bytes captured: 7706
+- README blob SHA: 34a2446e118fe5172bee2106c663d70985063dad
+- README bytes captured: 7856
 - README truncated at capture limit: False
 - Repository ID: 1417459092
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T15:22:36+00:00
+- Captured: 2026-12-07T14:09:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Java | 1,009,747 |
 | Gherkin | 158,006 |
 | Dockerfile | 11,258 |
-| Shell | 7,498 |
+| Shell | 10,046 |
 | Python | 7,223 |
 | Go Template | 1,496 |
 
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-10T03:10:07Z
-- Last pushed: 2026-11-28T00:07:01Z
+- Last pushed: 2026-12-04T00:09:04Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-30T16:03:15+00:00'
-evidence_fingerprint: 1f2d45d43cea497fc6aa9c9bc1f0303c3322d9a949cabdbe3ead8fce7cd9d10d
+generated_at: '2026-12-07T15:57:48+00:00'
+evidence_fingerprint: e39619a12e93b7089192af30f85b36d924295bbc04bb5e4aee658718fea3ad33
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-29T08:48:44Z'
-  stars: 1388
+  pushed_at: '2026-12-06T08:38:36Z'
+  stars: 1400
   readme_url: https://github.com/ai-dynamo/nixl/blob/main/README.md
   readme_path: README.md
-  readme_sha: bae76051269e0aeb0104d5234327adb460062502
+  readme_sha: b652b63f5caa876b8f445641f1c80372ffa97f3e
   manifest_paths:
   - Cargo.toml
   - pyproject.toml
@@ -33,7 +33,7 @@ repository_metadata:
   - .ci/scripts/wheel_inspect/cli.py
   repository_tree:
     status: captured
-    sha: bd001da232c505adb4697af65cf4fb4b25c9b1b8
+    sha: 1174d5140dbfda70e425eb6081a618f2b10f3011
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -45,16 +45,16 @@ analysis:
     languages:
     - C++
     - Python
+    - Cuda
     - Meson
     - Shell
     - Rust
-    - Cuda
     - Dockerfile
     - C
     - CSS
     - Groovy
-    - MDX
     - Standard ML
+    - MDX
     frameworks_and_libraries: []
     dependencies:
     - black
@@ -112,7 +112,7 @@ evidence_sources:
 - type: README
   url: https://github.com/ai-dynamo/nixl/blob/main/README.md
   path: README.md
-  blob_sha: bae76051269e0aeb0104d5234327adb460062502
+  blob_sha: b652b63f5caa876b8f445641f1c80372ffa97f3e
   retrieved: true
 - type: manifest
   path: Cargo.toml
@@ -128,7 +128,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: contrib/Dockerfile
-  blob_sha: 6ad6b1870ee4237792337b9cbafc6e3074f8b313
+  blob_sha: 503ef70fb849f1020a2549e4bb2db29300d96fd7
   retrieved: true
 - type: manifest
   path: benchmark/kvbench/pyproject.toml
@@ -140,25 +140,25 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    C++: 5298101
-    Python: 740576
-    Meson: 270534
-    Shell: 253762
-    Rust: 242506
-    Cuda: 125840
-    Dockerfile: 45478
-    C: 38776
+    C++: 5651768
+    Python: 801159
+    Cuda: 378934
+    Meson: 284461
+    Shell: 264007
+    Rust: 243390
+    Dockerfile: 46677
+    C: 39152
     CSS: 22477
-    Groovy: 15620
+    Groovy: 15696
+    Standard ML: 12154
     MDX: 4901
-    Standard ML: 4805
 - type: Git tree
   status: captured
-  sha: bd001da232c505adb4697af65cf4fb4b25c9b1b8
+  sha: 1174d5140dbfda70e425eb6081a618f2b10f3011
   truncated: false
 - type: source_file
   path: benchmark/nixlbench/src/main.cpp
-  blob_sha: f494e7b1c210c5204983b1730b0bb8f2488c330e
+  blob_sha: 4705866e5530c3438478b5806151875b6e8f7506
   retrieved: true
 - type: source_file
   path: src/bindings/rust/src/lib.rs

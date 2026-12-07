@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-03T14:47:11+00:00'
-evidence_fingerprint: a5df7150ec5def8ce490e3e2808881c51a3513b2c46102ca60c03baf2b5c230f
+generated_at: '2026-12-07T16:15:23+00:00'
+evidence_fingerprint: 3007109d9b951079a953a29587eb9d5b0a87620543336cc45d8a8f786d4563ab
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -37,7 +37,10 @@ analysis:
     It uses AWS CDK for infrastructure as code, allowing easy deployment and management of the required AWS resources.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Batchfile
     frameworks_and_libraries: []
     dependencies:
     - aws-cdk-lib
@@ -73,7 +76,10 @@ evidence_sources:
   blob_sha: 146ae49329c51ebe881b60733898ab0c86355c2e
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 9603
+    Jupyter Notebook: 7170
+    Batchfile: 437
 - type: Git tree
   status: captured
   sha: 2930bbe959fa5f6f659ffa3d9870d8e3f26a39aa

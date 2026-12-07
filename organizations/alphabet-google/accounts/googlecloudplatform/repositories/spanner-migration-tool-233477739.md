@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:43:13+00:00
+- Captured: 2026-12-07T12:34:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,8 +55,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | PLpgSQL | 3,802,669 |
-| Go | 3,543,855 |
-| TypeScript | 519,339 |
+| Go | 3,685,731 |
+| TypeScript | 519,377 |
 | HTML | 183,497 |
 | SCSS | 32,072 |
 | HCL | 10,810 |
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 155
 - Forks at capture: 87
 - Last updated: 2026-11-12T09:36:42Z
-- Last pushed: 2026-11-27T10:29:43Z
+- Last pushed: 2026-12-05T18:28:11Z
 - Topics: database, gcp, spanner
 
 ## Required manual review

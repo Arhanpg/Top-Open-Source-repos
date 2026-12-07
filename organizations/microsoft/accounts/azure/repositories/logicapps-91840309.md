@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T12:24:53+00:00
+- Captured: 2026-12-07T13:46:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 428
-- Forks at capture: 321
+- Forks at capture: 319
 - Last updated: 2026-11-23T20:18:37Z
-- Last pushed: 2026-11-29T08:31:57Z
+- Last pushed: 2026-12-03T20:26:44Z
 - Topics: azure, logic-apps, serverless
 
 ## Required manual review

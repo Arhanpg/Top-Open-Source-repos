@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T15:50:33+00:00'
+evidence_fingerprint: cb62fe8998920bee8ce4bf3cad13904d8bfe12a4b87fcd608419a1016a41722c
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cfn-ps-sumo-logic-log-centralization
+  repository_id: 682318761
+  url: https://github.com/aws-ia/cfn-ps-sumo-logic-log-centralization
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T14:43:23Z'
+  stars: 2
+  readme_url: https://github.com/aws-ia/cfn-ps-sumo-logic-log-centralization/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ff3340aa289a2bf537369edab97411ea4c494f8f
+  manifest_paths:
+  - Makefile
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  - templates/apps/sumo-aws-apps/guardduty/src/package.json
+  - templates/apps/sumo-aws-apps/sumologic-app-utils/src/requirements.txt
+  source_files_inspected:
+  - templates/apps/sumo-aws-apps/sumologic-app-utils/src/main.py
+  - templates/apps/sumo-aws-apps/guardduty/src/cloudwatchevents.js
+  - templates/apps/sumo-aws-apps/sumologic-app-utils/src/awsresource.py
+  repository_tree:
+    status: captured
+    sha: 85f1f784964741a86071bf82cc0c0b8325069196
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: For architectural details, step-by-step instructions, and customization options, see the deployment guide.
+  why_used: For architectural details, step-by-step instructions, and customization options, see the deployment
+    guide.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Shell
+    - JavaScript
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - botocore
+    - certifi
+    - chardet
+    - charset-normalizer
+    - crhelper
+    - idna
+    - launchpadlib
+    - mypy-boto3-cloudformation
+    - mypy-boto3-config
+    - mypy-boto3-iam
+    - mypy-boto3-organizations
+    - mypy-boto3-securityhub
+    - mypy-boto3-sns
+    - mypy-boto3-sts
+    - mypy_boto3_guardduty
+    - requests
+    - retrying
+    - six
+    - typing_extensions
+    - urllib3
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: templates/apps/sumo-aws-apps/sumologic-app-utils/src/main.py,
+    templates/apps/sumo-aws-apps/guardduty/src/cloudwatchevents.js, templates/apps/sumo-aws-apps/sumologic-app-utils/src/__init__.py,
+    templates/apps/sumo-aws-apps/sumologic-app-utils/src/awsresource.py'
+  setup_and_usage:
+  - 'Sumo Logic Security Integrations on AWS—Quick Start: For architectural details, step-by-step instructions,
+    and customization options, see the deployment guide.'
+  - 'Sumo Logic Security Integrations on AWS—Quick Start: To post feedback, submit feature ideas, or report bugs,
+    use the **Issues** section of this GitHub repo.'
+  - 'Sumo Logic Security Integrations on AWS—Quick Start: To submit code for this Quick Start, see the AWS Quick
+    Start Contributor''s Kit.'
+  limitations:
+  - 'Sumo Logic Security Integrations on AWS—Quick Start: For architectural details, step-by-step instructions,
+    and customization options, see the deployment guide.'
+  - 'Sumo Logic Security Integrations on AWS—Quick Start: To post feedback, submit feature ideas, or report bugs,
+    use the **Issues** section of this GitHub repo.'
+  - 'Sumo Logic Security Integrations on AWS—Quick Start: To submit code for this Quick Start, see the AWS Quick
+    Start Contributor''s Kit.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cfn-ps-sumo-logic-log-centralization/blob/main/README.md
+  path: README.md
+  blob_sha: ff3340aa289a2bf537369edab97411ea4c494f8f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 2c1792003b4396678b93ef62e63fec10fa1053e3
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: 6ed770737f66fce33a512b38308ad61bfd87e5dc
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 5294774881be1b9eb3680dd8d8e63b5575487172
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: e683b0760de6842b071aed4f7910f8b92e6fbd8c
+  retrieved: true
+- type: manifest
+  path: templates/apps/sumo-aws-apps/guardduty/src/package.json
+  blob_sha: 28ace17c4c48276ce83467cb6cf17f06c8d3cf5f
+  retrieved: true
+- type: manifest
+  path: templates/apps/sumo-aws-apps/sumologic-app-utils/src/requirements.txt
+  blob_sha: 0be16821a9851401a50c7f4e66910fad3ebaa5bf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 125710
+    HTML: 84046
+    Shell: 50300
+    JavaScript: 5935
+    Makefile: 2834
+    Dockerfile: 899
+- type: Git tree
+  status: captured
+  sha: 85f1f784964741a86071bf82cc0c0b8325069196
+  truncated: false
+- type: source_file
+  path: templates/apps/sumo-aws-apps/sumologic-app-utils/src/main.py
+  blob_sha: 0666c92b6d921d4a98c829d76459235205bfe643
+  retrieved: true
+- type: source_file
+  path: templates/apps/sumo-aws-apps/guardduty/src/cloudwatchevents.js
+  blob_sha: 7a0b6150163db8bce07c36c90a6147dcdaddfcba
+  retrieved: true
+- type: source_file
+  path: templates/apps/sumo-aws-apps/sumologic-app-utils/src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: templates/apps/sumo-aws-apps/sumologic-app-utils/src/awsresource.py
+  blob_sha: a368227369c94269a6ea60ae0efaef2a46df5f28
+  retrieved: true

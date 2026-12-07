@@ -6,8 +6,8 @@
 - Repository: [google/error-prone](https://github.com/google/error-prone)
 - Default branch: master
 - README: [Open upstream README](https://github.com/google/error-prone/blob/master/README.md)
-- README blob SHA: 2d609285012c34c9f3a21a24c0e32df2bae5e797
-- README bytes captured: 1533
+- README blob SHA: aae53d58f3a92c13d991658aa40ea410564c539d
+- README bytes captured: 1394
 - README truncated at capture limit: False
 - Repository ID: 23206290
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T23:03:28+00:00
+- Captured: 2026-12-07T13:34:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 14,045,040 |
+| Java | 14,264,417 |
 | Shell | 1,918 |
 | Mustache | 1,677 |
 | Starlark | 959 |
@@ -59,7 +59,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pom.xml (capture: captured) — dependency clues: bnd-maven-plugin, central-publishing-maven-plugin, error_prone_parent, maven-compiler-plugin, maven-enforcer-plugin, maven-gpg-plugin, maven-jar-plugin, maven-javadoc-plugin, maven-shade-plugin, maven-site-plugin, maven-source-plugin, maven-surefire-plugin, maven-toolchains-plugin
+- pom.xml (capture: captured) — dependency clues: artifactregistry-maven-wagon, bnd-maven-plugin, central-publishing-maven-plugin, error_prone_parent, maven-compiler-plugin, maven-deploy-plugin, maven-enforcer-plugin, maven-gpg-plugin, maven-jar-plugin, maven-javadoc-plugin, maven-shade-plugin, maven-site-plugin, maven-source-plugin, maven-surefire-plugin, maven-toolchains-plugin
 - annotation/pom.xml (capture: captured) — dependency clues: error_prone_annotation, error_prone_parent, guava, junit, truth
 - annotations/pom.xml (capture: captured) — dependency clues: bnd-maven-plugin, error_prone_annotations, error_prone_parent, junit, maven-compiler-plugin, maven-jar-plugin
 - check_api/pom.xml (capture: captured) — dependency clues: auto-service, auto-value, auto-value-annotations, caffeine, dataflow-errorprone, error_prone_annotation, error_prone_annotations, error_prone_check_api, error_prone_parent, guava-testlib, hamcrest-core, java-diff-utils, javax.inject, jimfs, jspecify, junit, maven-compiler-plugin, mockito-core, safere, software-and-algorithms
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 7282
-- Forks at capture: 841
-- Last updated: 2026-11-29T05:45:33Z
-- Last pushed: 2026-11-27T15:03:21Z
+- Stars at capture: 7288
+- Forks at capture: 848
+- Last updated: 2026-12-04T08:20:15Z
+- Last pushed: 2026-12-05T01:46:18Z
 - Topics: java, static-analysis
 
 ## Required manual review

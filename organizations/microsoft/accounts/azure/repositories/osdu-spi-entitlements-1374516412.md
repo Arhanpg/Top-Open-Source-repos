@@ -6,8 +6,8 @@
 - Repository: [Azure/osdu-spi-entitlements](https://github.com/Azure/osdu-spi-entitlements)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/osdu-spi-entitlements/blob/main/README.md)
-- README blob SHA: ecf99ac4fe690ca787927cb8ce27b8e89c28beed
-- README bytes captured: 7662
+- README blob SHA: 1304b74e1eeea00dd2c1afe8ae09714cc260cd56
+- README bytes captured: 7812
 - README truncated at capture limit: False
 - Repository ID: 1374516412
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T15:17:00+00:00
+- Captured: 2026-12-07T14:04:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Java | 1,239,952 |
 | Dockerfile | 11,258 |
-| Shell | 7,498 |
+| Shell | 10,046 |
 | Python | 1,955 |
 
 ## Build and dependency manifest paths
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 1
 - Last updated: 2026-11-10T00:08:16Z
-- Last pushed: 2026-11-27T21:27:55Z
+- Last pushed: 2026-12-04T00:16:40Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/elephant-goldfish-model/blob/main/README.md)
-- README blob SHA: 31e32c0aaf4416a6661e677a88a7211888e06e3b
-- README bytes captured: 9933
+- README blob SHA: 34c7c604be998b53987a8f798e9714a3230606db
+- README bytes captured: 11051
 - README truncated at capture limit: False
 - Repository ID: 1368596582
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T23:02:51+00:00
+- Captured: 2026-12-07T13:32:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 230,282 |
+| Python | 247,872 |
 | JavaScript | 57,469 |
 | Astro | 52,070 |
 | CSS | 17,423 |
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 23774
-- Forks at capture: 1752
-- Last updated: 2026-11-29T08:51:57Z
-- Last pushed: 2026-11-25T16:52:54Z
+- Stars at capture: 25373
+- Forks at capture: 1881
+- Last updated: 2026-12-06T09:02:10Z
+- Last pushed: 2026-12-05T17:54:16Z
 - Topics: agent-skills, ai-agents, antigravity, claude-code, claude-code-plugin, claude-skills, codex, codex-plugin, coding-agents, context-engineering, developer-tools, gemini, llm, multi-agent, prompt-engineering, spec-driven-development
 
 ## Required manual review

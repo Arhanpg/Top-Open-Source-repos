@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T11:55:57+00:00
+- Captured: 2026-12-07T13:39:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Go | 848,615 |
 | Go Template | 11,950 |
 | Makefile | 1,153 |
-| Dockerfile | 1,080 |
+| Dockerfile | 1,098 |
 
 ## Build and dependency manifest paths
 
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 9
 - Last updated: 2026-10-30T15:10:52Z
-- Last pushed: 2026-11-19T16:33:48Z
+- Last pushed: 2026-12-02T18:20:49Z
 - Topics: kubernetes, kubernetes-monitoring, monitoring, observability
 
 ## Required manual review

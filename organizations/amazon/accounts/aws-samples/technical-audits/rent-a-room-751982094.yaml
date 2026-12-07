@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-03T14:39:11+00:00'
-evidence_fingerprint: 41db1c6fbfd9ca6f9303cd1a91d0ebd3d7870d44e6992a440f5ae812d678d98a
+generated_at: '2026-12-07T16:06:03+00:00'
+evidence_fingerprint: f7a96bb27782fdbfd9f0131c7bca3d451a5ef71a395d613ac360d45c6565bd33
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -38,7 +38,10 @@ analysis:
   why_used: 'Single-page application with 4 pages: home, rooms, login, and register.'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - CSS
+    - HTML
     frameworks_and_libraries: []
     dependencies:
     - '@babel/plugin-proposal-class-properties'
@@ -84,7 +87,10 @@ evidence_sources:
   blob_sha: aa0adab0242e822e48222c26c20c738e2d743c73
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 16380
+    CSS: 4222
+    HTML: 1723
 - type: Git tree
   status: captured
   sha: 14c9652d72d28d07cace7fbf2812b555abffca5b

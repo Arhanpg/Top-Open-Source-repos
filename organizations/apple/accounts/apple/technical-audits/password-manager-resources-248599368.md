@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T23:23:10+00:00
+- Generated: 2026-12-07T15:51:39+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: .github/workflows/lint-scripts/password-rules-parse.js, .github/workflows/lint-scripts/pull-request-template-check-test.js, .github/workflows/lint-scripts/pull-request-template-check.js, .github/workflows/lint-scripts/websites-shared-credentials-duplicates.rb
 - Git tree state: captured
-- Evidence fingerprint: 457957a71236ceba4685da5983fc097dacbbb069307e8f3f23d91d6e0fd47689
+- Evidence fingerprint: ea576aba09455a216f5d40135f03b90989ed17efbf4ed0f75ffef8af154df7e7
 
 ## Unverified / unknown
 

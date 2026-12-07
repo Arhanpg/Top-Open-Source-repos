@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T15:50:17+00:00'
+evidence_fingerprint: 399a5d92cf0b8781ae63ab0a9a9bc065e6f603b91e7ed9b7db4fd2b35a50593a
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/cloudformation-cli-go-plugin
+  repository_id: 163019574
+  url: https://github.com/aws-cloudformation/cloudformation-cli-go-plugin
+  description: The CloudFormation Provider Development Toolkit Go Plugin allows you to autogenerate Go code based
+    on an input schema.
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T18:40:47Z'
+  stars: 53
+  readme_url: https://github.com/aws-cloudformation/cloudformation-cli-go-plugin/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e6328a34b582e0613bc0f0d207ce9e0448b9c7e0
+  manifest_paths:
+  - go.mod
+  - setup.py
+  - examples/github-repo/Makefile
+  - python/rpdk/go/templates/Makefile
+  source_files_inspected:
+  - cfn/callback/callback.go
+  - cfn/callback/callback_notag.go
+  - cfn/callback/callback_test.go
+  - cfn/callback/status.go
+  repository_tree:
+    status: captured
+    sha: 77db49bce1ab4643b1ded58a20cdccc902410c4d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The CloudFormation CLI (cfn) allows you to author your own resource providers that can be used by CloudFormation.
+  why_used: The CloudFormation Provider Development Toolkit Go Plugin allows you to autogenerate Go code based on
+    an input schema.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/avast/retry-go
+    - github.com/aws/aws-lambda-go
+    - github.com/aws/aws-sdk-go
+    - github.com/golang/protobuf
+    - github.com/google/go-cmp
+    - github.com/google/go-github
+    - github.com/google/go-querystring
+    - github.com/google/uuid
+    - github.com/jmespath/go-jmespath
+    - github.com/segmentio/ksuid
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - google.golang.org/appengine
+    - google.golang.org/protobuf
+    - gopkg.in/validator.v2
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cfn/callback/callback.go,
+    cfn/callback/callback_notag.go, cfn/callback/callback_test.go, cfn/callback/status.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/cloudformation-cli-go-plugin/blob/master/README.md
+  path: README.md
+  blob_sha: e6328a34b582e0613bc0f0d207ce9e0448b9c7e0
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 2d827003b52d44088885d00a7e00d33b6def1718
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: a878c50dd7bf6ff3255da4e4d8f6a5194da1252f
+  retrieved: true
+- type: manifest
+  path: examples/github-repo/Makefile
+  blob_sha: 83fe7749e8ffacbaa9d2e0a0c608fad115ccabe5
+  retrieved: true
+- type: manifest
+  path: python/rpdk/go/templates/Makefile
+  blob_sha: 61819cb06abcc9df35c848bb131bdd2fabd4c4ed
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 143781
+    Python: 22754
+    Shell: 499
+    Makefile: 242
+- type: Git tree
+  status: captured
+  sha: 77db49bce1ab4643b1ded58a20cdccc902410c4d
+  truncated: false
+- type: source_file
+  path: cfn/callback/callback.go
+  blob_sha: a4974ff3b17cdfb4986f17332c38f3a40228e90b
+  retrieved: true
+- type: source_file
+  path: cfn/callback/callback_notag.go
+  blob_sha: 36098accbdb0103a70deee9ab14899c404365aa2
+  retrieved: true
+- type: source_file
+  path: cfn/callback/callback_test.go
+  blob_sha: 1c92931673853afcb58ca470ccb14a08091868dd
+  retrieved: true
+- type: source_file
+  path: cfn/callback/status.go
+  blob_sha: d339e7d8133dbb0bb07d5143e77ecdf05c1b3da0
+  retrieved: true

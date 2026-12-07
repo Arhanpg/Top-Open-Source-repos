@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T18:56:33+00:00
+- Generated: 2026-12-07T15:56:29+00:00
 
 ## Project purpose
 
@@ -37,7 +37,7 @@ Amazon Bedrock Agentcore accelerates AI agents into production with the scale, r
 
 ## Technology stack
 
-- Languages: Python, TypeScript, Shell, Jupyter Notebook, HTML, JavaScript, HCL, CSS, Dockerfile, Java, Makefile, Swift, Go Template, Batchfile
+- Languages: Python, TypeScript, Shell, JavaScript, HTML, HCL, Jupyter Notebook, CSS, Dockerfile, Java, Makefile, C, Swift, Go Template, Batchfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: boto3, botocore, ipykernel, jupyter, jupyterlab, langfuse, notebook, requests, urllib3
 - Build/package tools: Docker build configuration, Python project manifest, pip requirements file
@@ -66,7 +66,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, requirements.txt, 01-features/01-harness/requirements.txt, 03-integrations/AgentOps-Langfuse/Dockerfile, 03-integrations/AgentOps-Langfuse/requirements.txt, 03-integrations/bedrock-agent/requirements.txt
 - Sampled source files: 00-getting-started/app/agent/main.py, 01-features/02-host-your-agent/01-runtime/03-advanced/03-bidirectional-streaming/04-pipecat-sonic-ws/client/src/app.js, 01-features/02-host-your-agent/01-runtime/03-advanced/03-bidirectional-streaming/05-bidirectional-streaming-webrtc/server/server.py, 01-features/02-host-your-agent/01-runtime/03-advanced/12-egress-coding-execution/broker/src/main.py
 - Git tree state: captured
-- Evidence fingerprint: 76162ac8858ac35e0b56a935437db374e582651d552f10a857fefd04decf35c9
+- Evidence fingerprint: 9c489d21bc0d668e4ec1ca97301c27bda563e9dde938941afbef93a138fd72f9
 
 ## Unverified / unknown
 

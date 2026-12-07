@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T22:22:35+00:00
+- Captured: 2026-12-07T13:08:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,10 +57,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 4,061,012 |
-| Python | 685,206 |
+| C++ | 4,079,844 |
+| Python | 710,087 |
 | Cuda | 282,694 |
-| CMake | 123,425 |
+| CMake | 124,087 |
 | Shell | 65,734 |
 | PowerShell | 57,806 |
 | C | 57,275 |
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 279
-- Forks at capture: 67
-- Last updated: 2026-11-23T07:38:42Z
-- Last pushed: 2026-11-22T07:43:43Z
+- Stars at capture: 287
+- Forks at capture: 70
+- Last updated: 2026-12-02T17:50:18Z
+- Last pushed: 2026-12-02T08:48:42Z
 - Topics: ggml, inference, server, speech-recognition, text-to-speech
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:00:01+00:00
+- Captured: 2026-12-07T11:54:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,8 +47,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 23,147,314 |
-| Jupyter Notebook | 1,643,626 |
+| Python | 26,369,369 |
+| Jupyter Notebook | 1,857,537 |
 | Dockerfile | 2,891 |
 | Shell | 1,385 |
 | Batchfile | 776 |
@@ -62,7 +62,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - docs/Makefile (capture: captured)
 - docs/requirements.txt (capture: captured) — dependency clues: myst-nb, myst-parser, nbsphinx, sphinx, sphinx-autobuild, sphinx-book-theme, sphinx-copybutton, sphinx-design
 - sagemaker-core/pyproject.toml (capture: captured) — dependency clues: PyYAML, attrs, black, boto3, cloudpickle, cryptography, importlib-metadata, jsonschema, mock, numpy, omegaconf, packaging, pandas, paramiko, platformdirs, protobuf, pydantic, pylint, pytest, pytest-cov
-- sagemaker-mlops/pyproject.toml (capture: captured) — dependency clues: black, boto3, botocore, cryptography, flake8, mock, numpy, pandas, pyarrow, pyiceberg, pyspark, pytest, pytest-cov, s3fs, sagemaker-core, sagemaker-feature-store-pyspark, sagemaker-serve, sagemaker-train, setuptools
+- sagemaker-mlops/pyproject.toml (capture: captured) — dependency clues: black, boto3, botocore, cryptography, flake8, mock, numpy, pandas, pyarrow, pyiceberg, pyspark, pytest, pytest-cov, sagemaker-core, sagemaker-feature-store-pyspark, sagemaker-serve, sagemaker-train, setuptools
 - sagemaker-serve/pyproject.toml (capture: captured) — dependency clues: black, boto3, botocore, deepdiff, flake8, mlflow, mock, onnx, onnxruntime, pandas, psutil, pytest, pytest-cov, sagemaker-core, sagemaker-train, sagemaker_schema_inference_artifacts, torch, tqdm, tritonclient
 
 - Manifest scan truncated by GitHub: False
@@ -75,9 +75,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 2272
-- Forks at capture: 1330
-- Last updated: 2026-11-19T20:42:34Z
-- Last pushed: 2026-11-25T08:36:35Z
+- Forks at capture: 1333
+- Last updated: 2026-12-02T23:36:08Z
+- Last pushed: 2026-12-05T00:11:19Z
 - Topics: aws, huggingface, machine-learning, mxnet, python, pytorch, sagemaker, tensorflow
 
 ## Required manual review

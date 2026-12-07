@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:06:58+00:00
+- Generated: 2026-12-07T16:02:12+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: pyproject.toml, examples/Python/ChatAgent/requirements.txt, examples/Python/ChatApp/pyproject.toml, examples/Python/ChatApp/requirements.txt, examples/Python/python-django-webapp-sample/requirements.txt, examples/Python/python-flask-webapp-sample/requirements.txt
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 2e3e4865dd9daba0c50e4bd37802159e83e8ec77455df84b9f3b463fe21a4692
+- Evidence fingerprint: 46fdaf122a30bd1ebfd638533a6486666c010b5e8a0457fea0761e15a617b1d5
 
 ## Unverified / unknown
 

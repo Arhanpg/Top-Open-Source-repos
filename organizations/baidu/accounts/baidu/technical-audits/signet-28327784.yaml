@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T15:56:59+00:00'
+evidence_fingerprint: 2c0a8ba65e82cf6c77b6efa5410536f53d707b76bd438fd8157b338f025f3b5f
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/signet
+  repository_id: 28327784
+  url: https://github.com/baidu/signet
+  description: 签章系统
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2014-12-26T02:54:31Z'
+  stars: 11
+  readme_url: https://github.com/baidu/signet/blob/master/readme.txt
+  readme_path: readme.txt
+  readme_sha: f97b9942527679d71c5b6d8350c274afcde70816
+  manifest_paths:
+  - pom.xml
+  - signet-extends-api/pom.xml
+  - signet-extends-demo/pom.xml
+  - signet-web/pom.xml
+  source_files_inspected:
+  - signet-web/WebContent/resources/js/case/index.js
+  - signet-web/WebContent/resources/js/config/index.js
+  - signet-web/WebContent/resources/js/main/index.js
+  - signet-web/WebContent/resources/js/project/index.js
+  repository_tree:
+    status: captured
+    sha: cf282977313111de2ea8ab62f7639993f23f174c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 一、Signet签章测试系统简介 签章测试系统用于敏捷团队进行验收条件管理，配合签章自测流程，可有效提高敏捷团队成熟度 （1）支持RD、QA多角色共同质量保证，有效利用RD自测成果指导测试，提高团队交付效率
+    （2）Web脑图形式编写和管理验收条件，粒度小，易分发，更适合敏捷流程，提高验收条件准备效率 （3）以签章代表测试执行人，测试可追寻 （4）多维统计，及时发现敏捷团队测试问题
+  why_used: 签章系统
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Java
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - bonecp
+    - cas-client-core
+    - commons-beanutils
+    - commons-codec
+    - commons-collections
+    - commons-httpclient
+    - commons-lang
+    - commons-logging
+    - fastjson
+    - gson
+    - jackson-mapper-asl
+    - json-lib
+    - log4j
+    - maven-compiler-plugin
+    - maven-surefire-plugin
+    - maven-war-plugin
+    - mybatis
+    - mybatis-spring
+    - mysql-connector-java
+    - pinyin4j
+    - servlet-api
+    - signet
+    - signet-extends
+    - signet-extends-api
+    - signet-extends-demo
+    - signet-web
+    - slf4j-api
+    - slf4j-log4j12
+    - spring-aop
+    - spring-aspects
+    - spring-beans
+    - spring-context
+    - spring-context-support
+    - spring-core
+    - spring-expression
+    - spring-jdbc
+    - spring-web
+    - spring-webmvc
+    - spring-webmvc-portlet
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: signet-web/WebContent/resources/js/case/index.js,
+    signet-web/WebContent/resources/js/config/index.js, signet-web/WebContent/resources/js/main/index.js, signet-web/WebContent/resources/js/project/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/signet/blob/master/readme.txt
+  path: readme.txt
+  blob_sha: f97b9942527679d71c5b6d8350c274afcde70816
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: fcf5fb8510c588e037b832e0386e9fb932f7bc7e
+  retrieved: true
+- type: manifest
+  path: signet-extends-api/pom.xml
+  blob_sha: e8592cf907b15f9b274efaea54da5c6a2ed3ee7a
+  retrieved: true
+- type: manifest
+  path: signet-extends-demo/pom.xml
+  blob_sha: 63b16078d6a6378b32752d13fc1429c8edfdeb24
+  retrieved: true
+- type: manifest
+  path: signet-web/pom.xml
+  blob_sha: 21de762e8b7cc392e19bb00ff606f3f501a742d8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 705230
+    Java: 148041
+    CSS: 64228
+- type: Git tree
+  status: captured
+  sha: cf282977313111de2ea8ab62f7639993f23f174c
+  truncated: false
+- type: source_file
+  path: signet-web/WebContent/resources/js/case/index.js
+  blob_sha: 164eeae61ea3c3d39187c90fe3010224b0e2a81b
+  retrieved: true
+- type: source_file
+  path: signet-web/WebContent/resources/js/config/index.js
+  blob_sha: bd5f29af54bb76008318f380fba6d64c3948b9db
+  retrieved: true
+- type: source_file
+  path: signet-web/WebContent/resources/js/main/index.js
+  blob_sha: a03f2b4d9bbe3e68d9ee10ed9431833f8236387d
+  retrieved: true
+- type: source_file
+  path: signet-web/WebContent/resources/js/project/index.js
+  blob_sha: 2b47c6567228523a2fcbc8d2a39adcdf351e7970
+  retrieved: true

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T21:43:39+00:00
+- Captured: 2026-12-07T13:15:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,8 +47,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 113,593,876 |
-| Starlark | 12,580 |
+| Java | 113,599,520 |
+| Starlark | 13,041 |
 | Python | 8,901 |
 
 ## Build and dependency manifest paths
@@ -66,10 +66,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: GPL-2.0
-- Stars at capture: 407
-- Forks at capture: 34
-- Last updated: 2026-11-08T21:09:35Z
-- Last pushed: 2026-11-02T12:43:59Z
+- Stars at capture: 409
+- Forks at capture: 35
+- Last updated: 2026-12-05T15:11:51Z
+- Last pushed: 2026-12-03T19:27:51Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:00:52+00:00
+- Generated: 2026-12-07T15:51:34+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Java, C++, C, Assembly, Objective-C, HTML, XSLT, M4, Shell, Python, CMake, JavaScript, Cuda, TypeScript, Noir, Wolfram Language, Makefile, DTrace, Metal, Awk, CSS, Perl, GDB, AppleScript, PowerShell, Pawn, Batchfile, Raku, sed, BitBake, AMPL, Red
+- Languages: Java, C++, C, Assembly, Objective-C, HTML, XSLT, M4, Shell, Python, CMake, JavaScript, Cuda, TypeScript, Noir, Wolfram Language, Makefile, DTrace, Metal, Awk, CSS, Perl, METAFONT, GDB, AppleScript, PowerShell, Pawn, Batchfile, Raku, sed, BitBake, AMPL, Red
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Gradle build file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle, Makefile, make/devkit/Makefile, installers/mac/pkg/build.gradle, installers/mac/tar/build.gradle, installers/windows/zip/build.gradle
 - Sampled source files: src/hotspot/share/adlc/main.cpp, src/java.base/share/native/launcher/main.c, src/java.desktop/macosx/classes/com/apple/eawt/Application.java, src/jdk.compiler/share/classes/com/sun/tools/javac/Main.java
 - Git tree state: captured
-- Evidence fingerprint: 1c5648fea4b3ccf3cb566d2de2934f32ac4d5e1de9bf426cfd93b28045ac1442
+- Evidence fingerprint: 54e722cc2041339ed5a033e49e00bdabaccb6083eadf1cfd497570eb2f7d92c9
 
 ## Unverified / unknown
 

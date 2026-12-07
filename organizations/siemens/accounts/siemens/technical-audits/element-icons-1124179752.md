@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:04:26+00:00
+- Generated: 2026-12-07T16:13:48+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: scripts/lib/fs-utils.js, .releaserc.js, codepoints.js, eslint.config.js
 - Git tree state: captured
-- Evidence fingerprint: 67007786f1adc04c7e622512546929256319826345cd9d8166b2c568f3bf7e17
+- Evidence fingerprint: 856b48ddf464383ddf6ca89fa6d4c53164963482a86c31785f440eabd50b261f
 
 ## Unverified / unknown
 

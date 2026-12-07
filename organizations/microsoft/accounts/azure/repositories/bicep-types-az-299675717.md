@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T03:49:55+00:00
+- Captured: 2026-12-07T12:13:08+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,8 +52,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 217,389 |
-| TypeSpec | 48,547 |
+| TypeScript | 221,919 |
+| TypeSpec | 50,915 |
 | C# | 2,410 |
 | JavaScript | 2,283 |
 
@@ -66,7 +66,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - src/Bicep.Types.Az.UnitTests/Bicep.Types.Az.UnitTests.csproj (capture: captured)
 - src/Bicep.Types.Az/Bicep.Types.Az.csproj (capture: captured)
 - src/generator/package.json (capture: captured) — dependency clues: @autorest/core, @autorest/modelerfour, @azure/bicep-types, @ts-common/commonmark-to-markdown, @types/async, @types/jest, @types/js-yaml, @types/node, @types/yargs, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @typespec/compiler, async, autorest, colors, eslint, eslint-plugin-header, jest, js-yaml, pnpm
-- src/typespec-bicep/package.json (capture: captured) — dependency clues: @azure-tools/typespec-azure-core, @azure-tools/typespec-azure-resource-manager, @azure/bicep-types, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @typespec/compiler, @typespec/http, @typespec/openapi, @typespec/rest, cross-env, eslint, eslint-plugin-header, typescript, vitest
+- src/typespec-bicep/package.json (capture: captured) — dependency clues: @azure-tools/typespec-azure-core, @azure-tools/typespec-azure-resource-manager, @azure/bicep-types, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @typespec/compiler, @typespec/http, @typespec/openapi, @typespec/rest, @typespec/versioning, cross-env, eslint, eslint-plugin-header, typescript, vitest
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -78,9 +78,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 111
-- Forks at capture: 45
+- Forks at capture: 44
 - Last updated: 2026-11-11T16:43:25Z
-- Last pushed: 2026-11-22T13:34:17Z
+- Last pushed: 2026-12-04T12:47:29Z
 - Topics: Not supplied
 
 ## Required manual review

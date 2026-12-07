@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T11:56:49+00:00
+- Captured: 2026-12-07T13:40:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 40
 - Forks at capture: 16
 - Last updated: 2026-11-04T09:11:11Z
-- Last pushed: 2026-11-16T05:51:36Z
+- Last pushed: 2026-11-30T05:54:33Z
 - Topics: aks, azure, azure-cli, kubectl, kubectl-plugins, kubernetes
 
 ## Required manual review

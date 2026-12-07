@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:56:55+00:00
+- Captured: 2026-12-07T12:21:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,9 +53,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| CMake | 31,702 |
+| CMake | 32,150 |
+| C++ | 17,781 |
 | C | 17,156 |
-| C++ | 16,209 |
 
 ## Build and dependency manifest paths
 
@@ -65,8 +65,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - build_functions/CMakeLists.txt (capture: captured)
 - test_projects/CMakeLists.txt (capture: captured)
 - test_projects/ctest_2_cppunittest_ut/CMakeLists.txt (capture: captured)
+- test_projects/enum_class_ut/CMakeLists.txt (capture: captured)
 - test_projects/parameterized_tests_ut/CMakeLists.txt (capture: captured)
-- test_projects/test_project_e2e/CMakeLists.txt (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 17
 - Last updated: 2026-11-11T08:58:38Z
-- Last pushed: 2026-11-26T14:39:27Z
+- Last pushed: 2026-12-06T05:10:55Z
 - Topics: c, testrunnerswitcher
 
 ## Required manual review

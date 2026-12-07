@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:55:50+00:00
+- Captured: 2026-12-07T11:49:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Shell | 18,979,200 |
 | Python | 9,527,441 |
-| Dockerfile | 5,157,007 |
+| Dockerfile | 5,157,721 |
 | Jupyter Notebook | 16,194 |
 
 ## Build and dependency manifest paths
@@ -91,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 155
+- Stars at capture: 156
 - Forks at capture: 120
-- Last updated: 2026-11-11T04:10:32Z
-- Last pushed: 2026-11-27T01:00:44Z
+- Last updated: 2026-11-30T19:36:54Z
+- Last pushed: 2026-12-04T18:41:46Z
 - Topics: aws, docker, jupyter, python, pytorch, sagemaker, tensorflow
 
 ## Required manual review

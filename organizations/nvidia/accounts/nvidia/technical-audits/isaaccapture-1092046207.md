@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T14:57:02+00:00
+- Generated: 2026-12-07T15:57:57+00:00
 
 ## Project purpose
 
@@ -27,7 +27,7 @@ Shared capture infrastructure for teleoperation and egocentric data.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, C++, CMake, Shell, JavaScript, GLSL, Jinja
 - Frameworks/libraries: Unknown / not established
 - Dependency names: isaacteleop, numpy, nvidia-sphinx-theme, pyyaml, sphinx, sphinx-copybutton, sphinx-design, sphinx-multiversion
 - Build/package tools: CMake configuration, Python project manifest, pip requirements file
@@ -55,7 +55,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, pyproject.toml, deps/CMakeLists.txt, docs/Makefile, docs/requirements.txt, examples/CMakeLists.txt
 - Sampled source files: src/plugins/camera_argus/app/main.cpp, src/plugins/camera_oak/app/main.cpp, src/plugins/camera_sipl/app/main.cpp, src/plugins/camera_synthetic/app/main.cpp
 - Git tree state: captured
-- Evidence fingerprint: 48fa2784012c3a807f4d42fc2d2ab0a1c19c0dfd910ebb70b39e335941e7e985
+- Evidence fingerprint: e1401d61da729480a98bb29cbb1bf41e6f4a8833192be16431874aea672c1410
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T22:22:31+00:00
+- Captured: 2026-12-07T13:02:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,7 +49,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PowerShell | 1,917,614 |
+| PowerShell | 1,952,676 |
 
 ## Build and dependency manifest paths
 
@@ -66,10 +66,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 559
-- Forks at capture: 331
-- Last updated: 2026-11-19T22:07:34Z
-- Last pushed: 2026-11-24T23:16:04Z
+- Stars at capture: 560
+- Forks at capture: 332
+- Last updated: 2026-12-01T02:56:45Z
+- Last pushed: 2026-12-04T02:15:14Z
 - Topics: azure, azure-pipeline, azure-policy, devops, infrastructure-as-code, policy
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-30T16:04:18+00:00'
-evidence_fingerprint: 7e063d003b9c797c069694269f5306f1f5ff58d0e39c11ab0b57b697dba2fb0c
+generated_at: '2026-12-07T16:03:39+00:00'
+evidence_fingerprint: 4d2f9d510e04985d3c35192d189dad0c1512e6dec25ba670c02505d0b0303bb9
 repository_metadata:
   company: SAP
   account: SAP-cloud-infrastructure
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-25T23:46:22Z'
+  pushed_at: '2026-12-05T04:52:51Z'
   stars: 10
   readme_url: https://github.com/SAP-cloud-infrastructure/terraform-provider-sci/blob/master/README.md
   readme_path: README.md
@@ -28,7 +28,7 @@ repository_metadata:
   - sci/config.go
   repository_tree:
     status: captured
-    sha: a2d605e580c337363a3c060d75e3c3eec15dbd0b
+    sha: 9a95cee75d3efc3349d52b9ec942b369250d7a4c
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -111,6 +111,7 @@ analysis:
     - github.com/munnerz/goautoneg
     - github.com/oklog/run
     - github.com/oklog/ulid/v2
+    - github.com/pandatix/go-abnf
     - github.com/pkg/errors
     - github.com/prometheus/client_golang
     - github.com/prometheus/client_model
@@ -131,6 +132,7 @@ analysis:
     - github.com/zclconf/go-cty
     - go.opentelemetry.io/auto/sdk
     - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/log
     - go.opentelemetry.io/otel/metric
     - go.opentelemetry.io/otel/trace
     - go.xyrillian.de/gg
@@ -140,8 +142,6 @@ analysis:
     - golang.org/x/mod
     - golang.org/x/net
     - golang.org/x/sync
-    - golang.org/x/sys
-    - golang.org/x/text
     build_and_package_tools:
     - Go module manifest
     runtimes: []
@@ -164,16 +164,16 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 907431fcc08348db75aa2ecee25af778631bc943
+  blob_sha: d325607bd7c1a6cef301983ae8d0835fdd5adb76
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 247953
+    Go: 248347
     Shell: 2239
     Makefile: 1801
 - type: Git tree
   status: captured
-  sha: a2d605e580c337363a3c060d75e3c3eec15dbd0b
+  sha: 9a95cee75d3efc3349d52b9ec942b369250d7a4c
   truncated: false
 - type: source_file
   path: main.go

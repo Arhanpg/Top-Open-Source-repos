@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/retail-data-model](https://github.com/GoogleCloudPlatform/retail-data-model)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/retail-data-model/blob/main/README.md)
-- README blob SHA: c7142599e4f0dcccec652905938ac9f73581babe
-- README bytes captured: 7203
+- README blob SHA: 0c7c9ea996b1bbde7c52e56767fedf257eea285e
+- README bytes captured: 7339
 - README truncated at capture limit: False
 - Repository ID: 596200663
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T06:05:31+00:00
+- Captured: 2026-12-07T12:16:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,14 +75,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 14
 - Forks at capture: 4
-- Last updated: 2026-10-22T17:21:43Z
-- Last pushed: 2026-06-15T18:47:57Z
+- Last updated: 2026-12-02T02:15:11Z
+- Last pushed: 2026-12-02T02:14:52Z
 - Topics: Not supplied
 
 ## Required manual review

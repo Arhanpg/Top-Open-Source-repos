@@ -6,15 +6,15 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T09:13:26+00:00
+- Generated: 2026-12-07T16:07:15+00:00
 
 ## Project purpose
 
-Watson 7 is a simple, fast, async C# web server for building REST APIs and HTTP services with a unified programming model across HTTP/1.1, HTTP/2, and HTTP/3.
+Watson is a simple, fast, async C# web server for building REST APIs and HTTP services with a unified programming model across HTTP/1.1, HTTP/2, and HTTP/3.
 
 ## Why this project is used
 
-Watson is the fastest, easiest way to build scalable RESTful web servers and services in C#.
+Watson is the fastest, easiest way to build scalable RESTful and WebSocket servers and services in C#.
 
 ## Core features
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: src/Test.Aot/AotCreateUserRequest.cs, src/Test.Aot/AotJsonContext.cs, src/Test.Aot/AotUnregistered.cs, src/Test.Aot/AotUser.cs
+Architecture is not interpreted in evidence-only mode. Sampled source files: src/Test.Aot/AotCreateUserRequest.cs, src/Test.Aot/AotJsonContext.cs, src/Test.Aot/AotTlsChainCheck.cs, src/Test.Aot/AotUnregistered.cs
 
 ## Setup and usage
 
@@ -58,11 +58,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 ## Evidence and provenance
 
 - README: https://github.com/dotnet/WatsonWebserver/blob/main/README.md
-- README SHA: 7c2b1786bf691afb3548b223308506d9f6de6d49
+- README SHA: ae059cbc25aec97582dbdeb80e2bb721392e2049
 - Manifests: src/Test.Docker/Dockerfile
-- Sampled source files: src/Test.Aot/AotCreateUserRequest.cs, src/Test.Aot/AotJsonContext.cs, src/Test.Aot/AotUnregistered.cs, src/Test.Aot/AotUser.cs
+- Sampled source files: src/Test.Aot/AotCreateUserRequest.cs, src/Test.Aot/AotJsonContext.cs, src/Test.Aot/AotTlsChainCheck.cs, src/Test.Aot/AotUnregistered.cs
 - Git tree state: captured
-- Evidence fingerprint: b8648ec7ad3df2cc758e8e56fdbbb7aa6689ca095fcb7ccf544ff4870dd152f1
+- Evidence fingerprint: a9053d8b0c80da88f59122285ac714c523fe7199b252d554993874efcf7d8aa4
 
 ## Unverified / unknown
 

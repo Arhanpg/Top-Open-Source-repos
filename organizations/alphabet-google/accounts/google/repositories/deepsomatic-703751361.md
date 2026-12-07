@@ -4,10 +4,10 @@
 - GitHub account: [https://github.com/google](https://github.com/google)
 - Mapping status: verified
 - Repository: [google/deepsomatic](https://github.com/google/deepsomatic)
-- Default branch: r1.10
-- README: [Open upstream README](https://github.com/google/deepsomatic/blob/r1.10/README.md)
-- README blob SHA: 547654af1a5c7965a2c9d05cda3d49e3dd81f3ce
-- README bytes captured: 7072
+- Default branch: r1.11
+- README: [Open upstream README](https://github.com/google/deepsomatic/blob/r1.11/README.md)
+- README blob SHA: 71d8996149ab89d6bd4b91614aad033e16914dce
+- README bytes captured: 9122
 - README truncated at capture limit: False
 - Repository ID: 703751361
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T21:21:15+00:00
+- Captured: 2026-12-07T13:12:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,6 +37,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Tumor-normal case-studies
 - Tumor-only case-studies
 - How to Cite
+- Panel of Normals dataset attributions
 - How to run DeepSomatic
 - Example output
 - CHROM POS     ID  REF ALT QUAL    FILTER      INFO    FORMAT              SAMPLE_NAME
@@ -76,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
-- Stars at capture: 327
-- Forks at capture: 46
-- Last updated: 2026-11-19T23:05:30Z
-- Last pushed: 2026-03-05T23:37:06Z
+- Stars at capture: 330
+- Forks at capture: 47
+- Last updated: 2026-12-03T20:47:53Z
+- Last pushed: 2026-12-01T19:01:19Z
 - Topics: bioinformatics, deep-learning, deepsomatic, dna, genome, genomics, machine, science, sequencing, somatic-mutations, somatic-variants
 
 ## Required manual review
@@ -89,7 +90,7 @@ Interpret the README's purpose and capabilities; confirm framework/library claim
 ## Upstream links
 
 - [Repository](https://github.com/google/deepsomatic)
-- [README](https://github.com/google/deepsomatic/blob/r1.10/README.md)
+- [README](https://github.com/google/deepsomatic/blob/r1.11/README.md)
 - [Issues](https://github.com/google/deepsomatic/issues)
 - [Releases](https://github.com/google/deepsomatic/releases)
 

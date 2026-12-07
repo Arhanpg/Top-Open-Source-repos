@@ -6,8 +6,8 @@
 - Repository: [Azure/osdu-spi-crs-catalog](https://github.com/Azure/osdu-spi-crs-catalog)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/osdu-spi-crs-catalog/blob/main/README.md)
-- README blob SHA: aecb9ed1ac3320dc74b4c48e30b330f7d7c9ffae
-- README bytes captured: 7794
+- README blob SHA: 8c6bad288caba2eb9a4b28157d8bf5f3212092f4
+- README bytes captured: 7944
 - README truncated at capture limit: False
 - Repository ID: 1417485890
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T15:15:24+00:00
+- Captured: 2026-12-07T14:02:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Python | 1,224,475 |
 | Java | 873,778 |
-| Shell | 16,283 |
+| Shell | 18,831 |
 | Dockerfile | 11,361 |
 
 ## Build and dependency manifest paths
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-09T02:35:24Z
-- Last pushed: 2026-11-28T00:09:55Z
+- Last pushed: 2026-12-01T01:23:27Z
 - Topics: Not supplied
 
 ## Required manual review

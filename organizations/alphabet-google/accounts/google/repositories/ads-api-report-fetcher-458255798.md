@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/ads-api-report-fetcher/blob/main/README.md)
 - README blob SHA: ba417779e1d35e131b24bdb07fcf797e61c1829d
+- README bytes captured: 21409
+- README truncated at capture limit: False
 - Repository ID: 458255798
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:34:22+00:00
+- Captured: 2026-12-07T11:47:54+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Google Ads API Report Fetcher (gaarf) - Overview - Getting started - Writing Queries - Running gaarf - Options - Postprocessing - Expressions and Macros - Dynamic dates - Docker - Gaarf Cloud Workflow - Differencies in Python and NodeJS versions - Other environments Google Ads API Report Fetcher (`gaarf`) simplifies running Google Ads API Reports by separating logic of writing GAQL-like query from executing it and saving results.\ The library allows you to define GAQL queries alongside aliases and custom extractors and specify where the results of such query should be stored. You can find example queries in examples
+> Google Ads API Report There are differences in Google Ads API Report
 
 ### README headings
 
@@ -48,6 +50,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - API support
 - Other environments
 - Disclaimer
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> Google Ads API Report
+
+### Features and capabilities: Query syntax and features
+
+> There are differences in
+
+### Getting started and usage: Getting started
+
+> Google Ads API Report
 
 ## GitHub language statistics
 
@@ -83,9 +101,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 65
-- Forks at capture: 20
+- Forks at capture: 21
 - Last updated: 2026-11-16T18:20:25Z
-- Last pushed: 2026-10-29T09:26:54Z
+- Last pushed: 2026-12-04T11:21:55Z
 - Topics: Not supplied
 
 ## Required manual review

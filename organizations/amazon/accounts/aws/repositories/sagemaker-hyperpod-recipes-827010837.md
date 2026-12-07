@@ -6,8 +6,8 @@
 - Repository: [aws/sagemaker-hyperpod-recipes](https://github.com/aws/sagemaker-hyperpod-recipes)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/sagemaker-hyperpod-recipes/blob/main/README.md)
-- README blob SHA: 9bc17faa3d718b56b45f4e1d22bf7d43373f29ba
-- README bytes captured: 23903
+- README blob SHA: bed533a07b190f74aefe5a53cfc6a0be5b330f38
+- README bytes captured: 24342
 - README truncated at capture limit: False
 - Repository ID: 827010837
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T05:20:00+00:00
+- Captured: 2026-12-07T11:51:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -40,7 +40,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Supported Accelerators
 - Advanced Training Frameworks
 - LLMFT (LLM Fine-Tuning Framework)
-- VERL (Versatile Reinforcement Learning)
+- VERL (Volcano Engine Reinforcement Learning)
 - Checkpointless Training
 - Elastic Training
 - Multi-Turn Reinforcement Learning (MTRL)
@@ -84,8 +84,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,029,713 |
-| Shell | 1,013,470 |
+| Python | 3,271,052 |
+| Shell | 1,024,902 |
 | Dockerfile | 10,564 |
 
 ## Build and dependency manifest paths
@@ -111,7 +111,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 100
 - Forks at capture: 32
 - Last updated: 2026-11-03T07:50:09Z
-- Last pushed: 2026-11-17T21:50:00Z
+- Last pushed: 2026-12-01T17:46:47Z
 - Topics: Not supplied
 
 ## Required manual review

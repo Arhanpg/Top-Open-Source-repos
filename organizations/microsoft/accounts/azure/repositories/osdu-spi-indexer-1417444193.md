@@ -6,8 +6,8 @@
 - Repository: [Azure/osdu-spi-indexer](https://github.com/Azure/osdu-spi-indexer)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/osdu-spi-indexer/blob/main/README.md)
-- README blob SHA: 753e71a3a5bf579ac31a78a2b91ccca1bc63f08f
-- README bytes captured: 9020
+- README blob SHA: 556e1c02b4d1c11d482de063f7712fb5f2095337
+- README bytes captured: 9170
 - README truncated at capture limit: False
 - Repository ID: 1417444193
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T15:18:36+00:00
+- Captured: 2026-12-07T14:05:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,7 +60,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | ReScript | 68,512 |
 | Dockerfile | 11,258 |
 | Python | 10,899 |
-| Shell | 7,606 |
+| Shell | 10,154 |
 
 ## Build and dependency manifest paths
 
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-06T20:04:27Z
-- Last pushed: 2026-11-27T23:53:20Z
+- Last pushed: 2026-12-01T19:46:21Z
 - Topics: Not supplied
 
 ## Required manual review

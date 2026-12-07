@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T16:06:51+00:00'
+evidence_fingerprint: a3547ea3480ebdada35fcec6bd288030297cdfe997133908d8ce76f83524cbc5
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/smartapp-openapi-go
+  repository_id: 459511305
+  url: https://github.com/baidu/smartapp-openapi-go
+  description: 百度智能小程序服务端 OpenAPI SDK for go，是基于小程序服务端 OpenAPI 封装的一套让开发者方便使用的 SDK， 它可以帮开发者减少理解和使用 OpenAPI 的成本， 减少开发者直接调用服务端接口不当而引起的错误，
+    避免在开发中走弯路。
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-03T16:13:33Z'
+  stars: 11
+  readme_url: https://github.com/baidu/smartapp-openapi-go/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2e95d474fd22ee47515ba4db3628807484a80e46
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - doc_examples/tp/app/checkAppNickName/main.go
+  - doc_examples/tp/app/controlAppFlow/main.go
+  - doc_examples/tp/app/getAppCategoryList/main.go
+  - doc_examples/tp/app/getAppQRCode/main.go
+  repository_tree:
+    status: captured
+    sha: e5da6b8e18bcac403285fc4b5d0c215d548f7c3a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 百度智能小程序服务端 OpenAPI SDK for go，是基于小程序服务端 OpenAPI 封装的一套让开发者方便使用的 SDK， 它可以帮开发者减少理解和使用 OpenAPI 的成本， 减少开发者直接调用服务端接口不当而引起的错误，
+    避免在开发中走弯路。
+  why_used: 百度智能小程序服务端 OpenAPI SDK for go，是基于小程序服务端 OpenAPI 封装的一套让开发者方便使用的 SDK， 它可以帮开发者减少理解和使用 OpenAPI 的成本， 减少开发者直接调用服务端接口不当而引起的错误，
+    避免在开发中走弯路。
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: doc_examples/tp/app/checkAppNickName/main.go,
+    doc_examples/tp/app/controlAppFlow/main.go, doc_examples/tp/app/getAppCategoryList/main.go, doc_examples/tp/app/getAppQRCode/main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/smartapp-openapi-go/blob/main/README.md
+  path: README.md
+  blob_sha: 2e95d474fd22ee47515ba4db3628807484a80e46
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 4bd0af79f5c79cf7009ee5b34dcfb3550feaebbb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 970793
+- type: Git tree
+  status: captured
+  sha: e5da6b8e18bcac403285fc4b5d0c215d548f7c3a
+  truncated: false
+- type: source_file
+  path: doc_examples/tp/app/checkAppNickName/main.go
+  blob_sha: 8ef1b00aff6ffc8a36e3b0e80453b0a89199d58f
+  retrieved: true
+- type: source_file
+  path: doc_examples/tp/app/controlAppFlow/main.go
+  blob_sha: a28aab0785c7fe8af3f1cd206863aa2d21cfe70e
+  retrieved: true
+- type: source_file
+  path: doc_examples/tp/app/getAppCategoryList/main.go
+  blob_sha: 280738c590c8496b84a39aa081fb76a78d9d854c
+  retrieved: true
+- type: source_file
+  path: doc_examples/tp/app/getAppQRCode/main.go
+  blob_sha: a8c8048b32750b889529aa81556ceeb20b221481
+  retrieved: true

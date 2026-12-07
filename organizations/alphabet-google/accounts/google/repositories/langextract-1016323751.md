@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T10:57:14+00:00
+- Captured: 2026-12-07T14:45:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 39399
-- Forks at capture: 2766
-- Last updated: 2026-11-29T07:30:05Z
-- Last pushed: 2026-11-29T06:54:35Z
+- Stars at capture: 39490
+- Forks at capture: 2784
+- Last updated: 2026-12-06T08:58:01Z
+- Last pushed: 2026-12-01T08:02:33Z
 - Topics: gemini, gemini-ai, gemini-api, gemini-flash, gemini-pro, information-extration, large-language-models, llm, nlp, python, structured-data
 
 ## Required manual review

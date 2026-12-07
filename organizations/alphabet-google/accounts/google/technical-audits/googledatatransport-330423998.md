@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:41:57+00:00
+- Generated: 2026-12-07T15:59:39+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Objective-C, Swift, C, Python, Ruby, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Bundler manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Gemfile
 - Sampled source files: GoogleDataTransport/GDTCCTLibrary/GDTCCTCompressionHelper.m, GoogleDataTransport/GDTCCTLibrary/GDTCCTNanopbHelpers.m, GoogleDataTransport/GDTCCTLibrary/GDTCCTUploader.m, GoogleDataTransport/GDTCCTLibrary/GDTCCTUploadOperation.m
 - Git tree state: captured
-- Evidence fingerprint: 0fbefd98020a58b704378729a886a14ff3099fa95beca4a3b4833571d6b2899a
+- Evidence fingerprint: cd75e1c429459c1cdbbcbdea7f78a9971b0e22a6ea0659b6c2a9bebb8adc9500
 
 ## Unverified / unknown
 

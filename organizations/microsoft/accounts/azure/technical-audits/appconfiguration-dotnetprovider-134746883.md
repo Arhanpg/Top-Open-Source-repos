@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:14:06+00:00
+- Generated: 2026-12-07T16:07:07+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: src/Microsoft.Azure.AppConfiguration.AspNetCore/AssemblyInfo.cs, src/Microsoft.Azure.AppConfiguration.AspNetCore/AzureAppConfigurationRefreshExtensions.cs, src/Microsoft.Azure.AppConfiguration.AspNetCore/AzureAppConfigurationRefreshMiddleware.cs, src/Microsoft.Azure.AppConfiguration.Functions.Worker/AssemblyInfo.cs
 - Git tree state: captured
-- Evidence fingerprint: da88e130dd408f6966e7325b0e1d1a3c2eed77098a6bbf24a72b2a8433668183
+- Evidence fingerprint: b848723f8f2b2d13f6f1c6f23672591c3273cd751ee8e520e3d1d9b3670ac053
 
 ## Unverified / unknown
 

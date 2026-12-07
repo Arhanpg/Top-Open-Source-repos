@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-03T14:35:11+00:00'
-evidence_fingerprint: 53f2249085cf11470b68a65c1a9de4e08834c758300494c447d5a76030f89818
+generated_at: '2026-12-07T16:01:07+00:00'
+evidence_fingerprint: b1bc1eb307626e6bfeb21133fdff1ef40e9f2000881d8f87c8e95a1066c928d9
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -40,7 +40,9 @@ analysis:
     latency and reducing costs.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Jupyter Notebook
+    - Python
     frameworks_and_libraries: []
     dependencies:
     - awscli
@@ -85,7 +87,9 @@ evidence_sources:
   blob_sha: 2f95f5e95c3e81b81ab3d54eba5feb158217c50b
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Jupyter Notebook: 268258
+    Python: 88389
 - type: Git tree
   status: captured
   sha: 59680359fed5f1de007ce1b01b19ed6d770da73c

@@ -1,10 +1,10 @@
 # Technical audits — paddlepaddle
 
-Updated: 2026-12-07T02:25:03+00:00
+Updated: 2026-12-07T16:15:53+00:00
 
 ## Status counts
 
-- evidence_only: 96
+- evidence_only: 101
 
 ## Repository dossiers
 
@@ -22,12 +22,17 @@ Updated: 2026-12-07T02:25:03+00:00
 | continuous-evaluation-125206311 | evidence_only | [continuous-evaluation-125206311.md](continuous-evaluation-125206311.md) | [continuous-evaluation-125206311.yaml](continuous-evaluation-125206311.yaml) |
 | continuous-integration-244790548 | evidence_only | [continuous-integration-244790548.md](continuous-integration-244790548.md) | [continuous-integration-244790548.yaml](continuous-integration-244790548.yaml) |
 | contrib-240230342 | evidence_only | [contrib-240230342.md](contrib-240230342.md) | [contrib-240230342.yaml](contrib-240230342.yaml) |
+| docs-136450404 | evidence_only | [docs-136450404.md](docs-136450404.md) | [docs-136450404.yaml](docs-136450404.yaml) |
 | easydata-566306389 | evidence_only | [easydata-566306389.md](easydata-566306389.md) | [easydata-566306389.yaml](easydata-566306389.yaml) |
 | elasticctr-225549581 | evidence_only | [elasticctr-225549581.md](elasticctr-225549581.md) | [elasticctr-225549581.yaml](elasticctr-225549581.yaml) |
+| epep-203736612 | evidence_only | [epep-203736612.md](epep-203736612.md) | [epep-203736612.yaml](epep-203736612.yaml) |
 | ernie-173544440 | evidence_only | [ernie-173544440.md](ernie-173544440.md) | [ernie-173544440.yaml](ernie-173544440.yaml) |
 | ernie-sdk-685099320 | evidence_only | [ernie-sdk-685099320.md](ernie-sdk-685099320.md) | [ernie-sdk-685099320.yaml](ernie-sdk-685099320.yaml) |
+| examples-203899406 | evidence_only | [examples-203899406.md](examples-203899406.md) | [examples-203899406.yaml](examples-203899406.yaml) |
 | fastdeploy-507861208 | evidence_only | [fastdeploy-507861208.md](fastdeploy-507861208.md) | [fastdeploy-507861208.yaml](fastdeploy-507861208.yaml) |
+| flash-attention-596560396 | evidence_only | [flash-attention-596560396.md](flash-attention-596560396.md) | [flash-attention-596560396.yaml](flash-attention-596560396.yaml) |
 | flashmask-1418488237 | evidence_only | [flashmask-1418488237.md](flashmask-1418488237.md) | [flashmask-1418488237.yaml](flashmask-1418488237.yaml) |
+| flux-902731389 | evidence_only | [flux-902731389.md](flux-902731389.md) | [flux-902731389.yaml](flux-902731389.yaml) |
 | flycv-562479767 | evidence_only | [flycv-562479767.md](flycv-562479767.md) | [flycv-562479767.yaml](flycv-562479767.yaml) |
 | graphnet-1021826033 | evidence_only | [graphnet-1021826033.md](graphnet-1021826033.md) | [graphnet-1021826033.yaml](graphnet-1021826033.yaml) |
 | halops-1426644141 | evidence_only | [halops-1426644141.md](halops-1426644141.md) | [halops-1426644141.yaml](halops-1426644141.yaml) |

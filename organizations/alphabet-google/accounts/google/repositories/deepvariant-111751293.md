@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T21:22:51+00:00
+- Captured: 2026-12-07T13:13:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
-- Stars at capture: 3835
-- Forks at capture: 811
-- Last updated: 2026-11-22T17:37:09Z
-- Last pushed: 2026-10-26T22:57:17Z
+- Stars at capture: 3845
+- Forks at capture: 813
+- Last updated: 2026-12-04T20:09:33Z
+- Last pushed: 2026-12-02T23:05:30Z
 - Topics: bioinformatics, deep-learning, deep-neural-network, deepvariant, dna, genome, genomics, machine-learning, ngs, science, sequencing, tensorflow
 
 ## Required manual review

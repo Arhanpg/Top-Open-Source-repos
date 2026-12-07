@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T16:05:47+00:00'
+evidence_fingerprint: a017c5e9087c70c7c0957e000cf581d6d39bd223666c0c4b3c135c40e50fd90a
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cfn-ps-tableau-server
+  repository_id: 659377139
+  url: https://github.com/aws-ia/cfn-ps-tableau-server
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:56:16Z'
+  stars: 4
+  readme_url: https://github.com/aws-ia/cfn-ps-tableau-server/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5aee869dad63c08533410925fa84f73987fc277b
+  manifest_paths:
+  - scripts/requirements.txt
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  source_files_inspected:
+  - .project_automation/deprecation/entrypoint.sh
+  - .project_automation/deprovision/entrypoint.sh
+  - .project_automation/functional_tests/entrypoint.sh
+  - .project_automation/init/noop.sh
+  repository_tree:
+    status: captured
+    sha: 95519e9a242a690b579849c89548173a87593306
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    - Shell
+    - Dockerfile
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - requests
+    - urllib3
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .project_automation/deprecation/entrypoint.sh,
+    .project_automation/deprovision/entrypoint.sh, .project_automation/functional_tests/entrypoint.sh, .project_automation/init/noop.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cfn-ps-tableau-server/blob/main/README.md
+  path: README.md
+  blob_sha: 5aee869dad63c08533410925fa84f73987fc277b
+  retrieved: true
+- type: manifest
+  path: scripts/requirements.txt
+  blob_sha: 0ba9e514d65ae78af05d5c67fa87fd32daedba80
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: 6ed770737f66fce33a512b38308ad61bfd87e5dc
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 5294774881be1b9eb3680dd8d8e63b5575487172
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: bf8f5df07afba4a616b18e473866c947266c7c92
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 61554
+    Python: 22316
+    Shell: 7616
+    Dockerfile: 778
+    PowerShell: 648
+- type: Git tree
+  status: captured
+  sha: 95519e9a242a690b579849c89548173a87593306
+  truncated: false
+- type: source_file
+  path: .project_automation/deprecation/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/deprovision/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/functional_tests/entrypoint.sh
+  blob_sha: 11185c7e015112c3f64904ab23d0d1764a40b76b
+  retrieved: true
+- type: source_file
+  path: .project_automation/init/noop.sh
+  blob_sha: 052b47d94e59d8c2c622e6c1749b6235213f9b73
+  retrieved: true

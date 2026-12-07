@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:53:45+00:00
+- Generated: 2026-12-07T16:07:48+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cod
 - Manifests: Dockerfile
 - Sampled source files: code/benchmarks/bench_color_baseline.py, code/benchmarks/bench_color_datapipe_throughput.py, code/benchmarks/bench_color_inference_postproc.py, code/benchmarks/bench_color_memory_circuit_construction.py
 - Git tree state: captured
-- Evidence fingerprint: e2e28ffcb181816bd78928fd2842ac82e31bda5c1b7c8327922da2681e9ba3aa
+- Evidence fingerprint: 0995b6a6a5fbbed45dee8a26e62fc6b4a35dec70c06920c18f3d91cfba4afdb2
 
 ## Unverified / unknown
 

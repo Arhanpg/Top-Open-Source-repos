@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:46:33+00:00
+- Generated: 2026-12-07T15:53:55+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: event-consumer-mtx/srv/server.js, event-consumer-mtx/app/event-consumer-mtx/webapp/Component.js, event-consumer-mtx/eslint.config.js, event-consumer-mtx/srv/service.js
 - Git tree state: captured
-- Evidence fingerprint: e402d71082be0764ef399465561c27e861da5a3b42f1fa08398383de41228a6b
+- Evidence fingerprint: 320f97e48ea1c388032292d0e0d6cc04a9763789b8355711dea4503840c50660
 
 ## Unverified / unknown
 

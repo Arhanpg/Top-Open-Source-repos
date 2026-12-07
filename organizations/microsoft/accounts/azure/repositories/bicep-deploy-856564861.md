@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T03:40:54+00:00
+- Captured: 2026-12-07T12:04:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 67
-- Forks at capture: 20
-- Last updated: 2026-11-20T09:50:41Z
-- Last pushed: 2026-11-15T21:24:20Z
+- Stars at capture: 68
+- Forks at capture: 19
+- Last updated: 2026-12-03T01:34:26Z
+- Last pushed: 2026-11-29T21:25:02Z
 - Topics: arm-templates, azure, azure-resource-manager, bicep, deployments, github-actions
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:16:27+00:00
+- Generated: 2026-12-07T15:55:24+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: sam
 - Manifests: build.gradle.kts, authenticator/build.gradle.kts, liveness/build.gradle.kts, scripts/Gemfile, testing/build.gradle.kts, build-logic/plugins/build.gradle.kts
 - Sampled source files: samples/backend-lambda-functions/createSession/index.js, samples/backend-lambda-functions/getResults/index.js, authenticator/src/main/java/com/amplifyframework/ui/authenticator/auth/AmplifyAuthConfiguration.kt, authenticator/src/main/java/com/amplifyframework/ui/authenticator/AuthenticatorConfiguration.kt
 - Git tree state: captured
-- Evidence fingerprint: dee25e488a8304052d5997021c12217efc43d9c6965666503d4e134f3dfa1dc8
+- Evidence fingerprint: 0a4e534b21cf00b68e1a354d6a6f0b957be4c96772a138a1a1b4cd547fe2b7c0
 
 ## Unverified / unknown
 

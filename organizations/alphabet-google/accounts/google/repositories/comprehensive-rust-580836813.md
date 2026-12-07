@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T22:46:39+00:00
+- Captured: 2026-12-07T12:59:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,11 +54,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 214,985 |
+| Rust | 215,007 |
 | JavaScript | 49,045 |
 | TypeScript | 33,157 |
 | Handlebars | 23,478 |
-| Starlark | 11,033 |
+| Starlark | 11,041 |
 | Assembly | 10,351 |
 | Shell | 5,342 |
 | C | 3,843 |
@@ -88,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 33579
-- Forks at capture: 2103
-- Last updated: 2026-11-29T06:31:18Z
-- Last pushed: 2026-11-26T14:05:17Z
+- Stars at capture: 33640
+- Forks at capture: 2115
+- Last updated: 2026-12-06T08:02:02Z
+- Last pushed: 2026-12-03T11:01:52Z
 - Topics: android, classroom, course, google, guide, rust, training, training-materials
 
 ## Required manual review

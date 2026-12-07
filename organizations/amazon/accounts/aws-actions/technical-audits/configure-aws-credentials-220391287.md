@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T14:59:08+00:00
+- Generated: 2026-12-07T15:50:00+00:00
 
 ## Project purpose
 
@@ -60,11 +60,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 ## Evidence and provenance
 
 - README: https://github.com/aws-actions/configure-aws-credentials/blob/main/README.md
-- README SHA: cf509270d5114a0fa95b60a5d037dbe7e4b128ef
+- README SHA: bd0d7eced9b6d2ad7296cb06bcf6e62462862075
 - Manifests: package.json
 - Sampled source files: src/cleanup/index.ts, src/index.ts, src/assumeRole.ts, src/CredentialsClient.ts
 - Git tree state: captured
-- Evidence fingerprint: 86e44c81e2e5322e03eb5fa8c5c0fee45eacd04f2396dd507eea76546788ce6f
+- Evidence fingerprint: 8d1b4a79c331ad228ad525e60be1b0d6134e2dd7d2660fff439cd04a840699f9
 
 ## Unverified / unknown
 

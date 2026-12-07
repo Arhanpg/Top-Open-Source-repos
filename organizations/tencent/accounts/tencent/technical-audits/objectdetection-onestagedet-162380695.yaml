@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T16:04:27+00:00'
+evidence_fingerprint: 7d93b1df70aa4ada090f8d01746cda08b51590465c56f6c6a475e73548d0cdab
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/ObjectDetection-OneStageDet
+  repository_id: 162380695
+  url: https://github.com/Tencent/ObjectDetection-OneStageDet
+  description: 单阶段通用目标检测器
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-02T06:11:06Z'
+  stars: 1976
+  readme_url: https://github.com/Tencent/ObjectDetection-OneStageDet/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8c175de74838132434e5fcc79246d605a284f2a5
+  manifest_paths:
+  - utils/test/Makefile
+  - utils/test/setup.py
+  source_files_inspected:
+  - brambox/__init__.py
+  - brambox/boxes/__init__.py
+  - brambox/boxes/annotations/__init__.py
+  - brambox/boxes/annotations/annotation.py
+  repository_tree:
+    status: captured
+    sha: 00bd1459bdcb3d49f3f9a9ea5de7770c8dbba09a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Now we have implemented yolov2 and yolov3 in this repo, which is a generation object detection framework
+    named OneStageDet(OSD), in the future we consider to implement yolo and ssd in a single framework.
+  why_used: 单阶段通用目标检测器
+  core_features:
+  - name: Include both Yolov2 and Yolov3
+    description: Include both Yolov2 and Yolov3
+    evidence:
+    - README.md#Features
+  - name: Good performance
+    description: Good performance
+    evidence:
+    - README.md#Features
+  - name: Train as fast as darknet
+    description: Train as fast as darknet
+    evidence:
+    - README.md#Features
+  - name: A lot of efficient backbones on hand
+    description: A lot of efficient backbones on hand
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - Cython
+    - C
+    - Cuda
+    - C++
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: brambox/__init__.py,
+    brambox/boxes/__init__.py, brambox/boxes/annotations/__init__.py, brambox/boxes/annotations/annotation.py'
+  setup_and_usage:
+  - 'Getting Started: - Benchmarking the speed of network'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/ObjectDetection-OneStageDet/blob/master/README.md
+  path: README.md
+  blob_sha: 8c175de74838132434e5fcc79246d605a284f2a5
+  retrieved: true
+- type: manifest
+  path: utils/test/Makefile
+  blob_sha: a48239850fb7f2b16f5621bbdede7f85cc16a734
+  retrieved: true
+- type: manifest
+  path: utils/test/setup.py
+  blob_sha: ab008509b12ff5cf750823b0910dac594b9be8b8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 481250
+    Cython: 18956
+    C: 9632
+    Cuda: 5064
+    C++: 146
+    Makefile: 56
+- type: Git tree
+  status: captured
+  sha: 00bd1459bdcb3d49f3f9a9ea5de7770c8dbba09a
+  truncated: false
+- type: source_file
+  path: brambox/__init__.py
+  blob_sha: a46fba6b441c191b179f6f5fe94d2f3c51f4d324
+  retrieved: true
+- type: source_file
+  path: brambox/boxes/__init__.py
+  blob_sha: 7fcf04c015ec4639573b3b53ee858c828324671b
+  retrieved: true
+- type: source_file
+  path: brambox/boxes/annotations/__init__.py
+  blob_sha: d1703633417e9806b864f6204607176d82103d0c
+  retrieved: true
+- type: source_file
+  path: brambox/boxes/annotations/annotation.py
+  blob_sha: 7191dc1a0e6f706c1f2078d56310d2b08a98218a
+  retrieved: true

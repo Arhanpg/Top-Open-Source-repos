@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T06:56:07+00:00
+- Generated: 2026-12-07T16:10:04+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: Gemfile
 - Sampled source files: Pods/Starscream/Sources/Server/Server.swift, Pods/Starscream/Sources/Server/WebSocketServer.swift, AppSyncRealTimeClient/AWSAppSyncRealTimeClient.swift, AppSyncRealTimeClient/Connection/AppSyncConnection/AppSyncSubscriptionConnection+Connection.swift
 - Git tree state: captured
-- Evidence fingerprint: efda4a846d2f86b1b89e6aa1c730fd7a150c79f6f04356bff9d88a2ae1bfc709
+- Evidence fingerprint: a684a1adc7a77790fea58c67dcd080c7c95f243b2b2dc714f063c6f32c90e57c
 
 ## Unverified / unknown
 

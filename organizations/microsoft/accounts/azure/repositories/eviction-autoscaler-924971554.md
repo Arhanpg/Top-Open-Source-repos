@@ -6,8 +6,8 @@
 - Repository: [Azure/eviction-autoscaler](https://github.com/Azure/eviction-autoscaler)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/eviction-autoscaler/blob/main/README.md)
-- README blob SHA: 099b3fb26dc84fc9ca2d45b03923a763f9d11f4c
-- README bytes captured: 49767
+- README blob SHA: d66a553a6512eb13b346a78e1f3f07523de6c6b1
+- README bytes captured: 50499
 - README truncated at capture limit: False
 - Repository ID: 924971554
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:32:20+00:00
+- Captured: 2026-12-07T13:05:34+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Kubernetes (k8s) deployments already **Node Controller**: Signals eviction-autoscaler You can install Eviction-Autoscaler Docker kind for e2e
+> Kubernetes (k8s) deployments already **Node Controller**: Signals eviction-autoscaler You can install Eviction-Autoscaler Docker kind for e2e The Dockerfile pins Microsoft
 
 ### README headings
 
@@ -82,6 +82,10 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > Docker kind for e2e
 
+### Limitations and security: Security rebuild requirements
+
+> The Dockerfile pins Microsoft
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -89,10 +93,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 641,513 |
-| Makefile | 11,189 |
+| Makefile | 11,181 |
 | Shell | 9,930 |
 | Go Template | 1,576 |
-| Dockerfile | 1,302 |
+| Dockerfile | 1,497 |
 
 ## Build and dependency manifest paths
 
@@ -112,10 +116,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 8
+- Stars at capture: 9
 - Forks at capture: 14
-- Last updated: 2026-11-04T17:00:46Z
-- Last pushed: 2026-11-15T20:44:41Z
+- Last updated: 2026-12-01T13:00:29Z
+- Last pushed: 2026-12-02T20:25:58Z
 - Topics: Not supplied
 
 ## Required manual review

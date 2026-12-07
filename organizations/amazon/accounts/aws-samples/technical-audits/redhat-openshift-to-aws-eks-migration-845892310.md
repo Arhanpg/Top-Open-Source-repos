@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:31:11+00:00
+- Generated: 2026-12-07T15:56:11+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Shell, Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: convert_ose_to_eks.py, migration.sh
 - Git tree state: captured
-- Evidence fingerprint: 761779807eb27ff729adbdf09789c45e120b385bcdc98c86e1d0d6917cd7ba94
+- Evidence fingerprint: ceed71684f341780e7a4543cbb0a1d1190f19ab9495bdd5cbad5f0da1fb620d9
 
 ## Unverified / unknown
 

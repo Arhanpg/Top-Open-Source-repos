@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-12-07T02:25:00+00:00
+Updated: 2026-12-07T16:15:57+00:00
 
 ## Status counts
 
-- evidence_only: 122
+- evidence_only: 128
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -135,3 +135,9 @@ Updated: 2026-12-07T02:25:00+00:00
 | quickstart-mongodb-atlas-293891764 | evidence_only | [quickstart-mongodb-atlas-293891764.md](quickstart-mongodb-atlas-293891764.md) | [quickstart-mongodb-atlas-293891764.yaml](quickstart-mongodb-atlas-293891764.yaml) |
 | quickstart-mongodb-atlas-analytics-amazon-sagemaker-integration-591070038 | evidence_only | [quickstart-mongodb-atlas-analytics-amazon-sagemaker-integration-591070038.md](quickstart-mongodb-atlas-analytics-amazon-sagemaker-integration-591070038.md) | [quickstart-mongodb-atlas-analytics-amazon-sagemaker-integration-591070038.yaml](quickstart-mongodb-atlas-analytics-amazon-sagemaker-integration-591070038.yaml) |
 | quickstart-mongodb-atlas-mean-stack-aws-fargate-integration-591069986 | evidence_only | [quickstart-mongodb-atlas-mean-stack-aws-fargate-integration-591069986.md](quickstart-mongodb-atlas-mean-stack-aws-fargate-integration-591069986.md) | [quickstart-mongodb-atlas-mean-stack-aws-fargate-integration-591069986.yaml](quickstart-mongodb-atlas-mean-stack-aws-fargate-integration-591069986.yaml) |
+| quickstart-neo4j-428468250 | evidence_only | [quickstart-neo4j-428468250.md](quickstart-neo4j-428468250.md) | [quickstart-neo4j-428468250.yaml](quickstart-neo4j-428468250.yaml) |
+| quickstart-netapp-spot-elastigroup-531666360 | evidence_only | [quickstart-netapp-spot-elastigroup-531666360.md](quickstart-netapp-spot-elastigroup-531666360.md) | [quickstart-netapp-spot-elastigroup-531666360.yaml](quickstart-netapp-spot-elastigroup-531666360.yaml) |
+| quickstart-new-relic-tdp-312416636 | evidence_only | [quickstart-new-relic-tdp-312416636.md](quickstart-new-relic-tdp-312416636.md) | [quickstart-new-relic-tdp-312416636.yaml](quickstart-new-relic-tdp-312416636.yaml) |
+| quickstart-nubeva-tlsdecrypt-194915746 | evidence_only | [quickstart-nubeva-tlsdecrypt-194915746.md](quickstart-nubeva-tlsdecrypt-194915746.md) | [quickstart-nubeva-tlsdecrypt-194915746.yaml](quickstart-nubeva-tlsdecrypt-194915746.yaml) |
+| quickstart-nvidia-cheminformatics-447679628 | evidence_only | [quickstart-nvidia-cheminformatics-447679628.md](quickstart-nvidia-cheminformatics-447679628.md) | [quickstart-nvidia-cheminformatics-447679628.yaml](quickstart-nvidia-cheminformatics-447679628.yaml) |
+| quickstart-nvidia-cloudxr-346149230 | evidence_only | [quickstart-nvidia-cloudxr-346149230.md](quickstart-nvidia-cloudxr-346149230.md) | [quickstart-nvidia-cloudxr-346149230.yaml](quickstart-nvidia-cloudxr-346149230.yaml) |

@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T15:49:45+00:00'
+evidence_fingerprint: 900ea1568ed63725658c4ef18faa49f0144036db0ed2225a15cf8c8e17babd62
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/Spherical_Diffusion_Policy
+  repository_id: 1011952980
+  url: https://github.com/amazon-science/Spherical_Diffusion_Policy
+  description: '[ICML 2025] Official implementation of Spherical Diffusion Policy: A SE(3) Equivariant Visuomotor
+    Policy with Spherical Fourier Representation'
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T15:54:22Z'
+  stars: 46
+  readme_url: https://github.com/amazon-science/Spherical_Diffusion_Policy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0f0354813dec401ab3b3af29ced3d6684cecea68
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - sdp/model/detr/setup.py
+  source_files_inspected:
+  - sdp/model/detr/main.py
+  - eval.py
+  - metric.py
+  - scripts/_train_sdp_ablation.sh
+  repository_tree:
+    status: captured
+    sha: 8618e1963e1ef7f8c091c697821285b549fa829d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: By Xupeng Zhu, Fan Wang, Robin Walters, and [Jane Shi]()
+  why_used: '[ICML 2025] Official implementation of Spherical Diffusion Policy: A SE(3) Equivariant Visuomotor Policy
+    with Spherical Fourier Representation'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - boto3
+    - cffi
+    - click
+    - diffusers
+    - dill
+    - e3nn
+    - einops
+    - escnn
+    - h5py
+    - hydra-core
+    - imagecodecs
+    - imageio
+    - imageio-ffmpeg
+    - matplotlib
+    - numba
+    - numcodecs
+    - numpy
+    - opencv-python
+    - psutil
+    - pymunk
+    - scikit-image
+    - scipy
+    - shapely
+    - tensorboard
+    - tensorboardX
+    - termcolor
+    - threadpoolctl
+    - torch
+    - torchaudio
+    - torchvision
+    - tqdm
+    - wandb
+    - zarr
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sdp/model/detr/main.py,
+    eval.py, metric.py, scripts/_train_sdp_ablation.sh'
+  setup_and_usage:
+  - 'Step1: Installation: 1. Install the following apt packages for mujoco:'
+  - 'Step1: Installation: sudo apt install -y libosmesa6-dev libgl1-mesa-glx libglfw3 patchelf'
+  - 'Step1: Installation: 1. Install gfortran (dependency for escnn)'
+  - 'Step1: Installation: sudo apt install -y gfortran'
+  - 'Step1: Installation: 1. Install Mambaforge (recommended) or Anaconda'
+  - 'Step1: Installation: git clone https://github.com/amazon-science/Spherical_Diffusion_Policy.git'
+  - 'Step1: Installation: 1. Install environment:'
+  - 'Step1: Installation: mamba env create -f conda_environment.yaml'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/Spherical_Diffusion_Policy/blob/main/README.md
+  path: README.md
+  blob_sha: 0f0354813dec401ab3b3af29ced3d6684cecea68
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a6ea9a5383ef2096808459f99d63b31437a6c0b8
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: eb8d7b70533a5ec1f0eb0013f3b5ea417a7c9877
+  retrieved: true
+- type: manifest
+  path: sdp/model/detr/setup.py
+  blob_sha: 55d18c0db74e27a687b6d6e0fb236e1cbb801f20
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1475551
+    Shell: 17319
+- type: Git tree
+  status: captured
+  sha: 8618e1963e1ef7f8c091c697821285b549fa829d
+  truncated: false
+- type: source_file
+  path: sdp/model/detr/main.py
+  blob_sha: 3033573779c68264b598c6f71538cf32fabca880
+  retrieved: true
+- type: source_file
+  path: eval.py
+  blob_sha: 30fa3db34bce7edd1044e34925bbf1a4c39b2f2b
+  retrieved: true
+- type: source_file
+  path: metric.py
+  blob_sha: f49917e74e4c19bad7fd29a79c75939b47463d03
+  retrieved: true
+- type: source_file
+  path: scripts/_train_sdp_ablation.sh
+  blob_sha: 6e08aa839e07c31aa48a75a96533dad5f4d6db6e
+  retrieved: true

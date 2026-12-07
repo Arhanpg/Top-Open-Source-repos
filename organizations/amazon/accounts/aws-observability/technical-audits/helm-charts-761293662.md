@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T15:55:35+00:00
+- Generated: 2026-12-07T15:50:40+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: integration-tests/amazon-cloudwatch-observability/util/k8sclient.go, integration-tests/amazon-cloudwatch-observability/validations/eks/java_profiling_e2e.sh, integration-tests/amazon-cloudwatch-observability/validations/eks/resource_counts_linuxonly.go, integration-tests/amazon-cloudwatch-observability/validations/eks/resource_counts_windowslinux.go
+Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/gpu_test_gate.sh, .github/scripts/gpu_test_gate_test.sh, integration-tests/amazon-cloudwatch-observability/util/k8sclient.go, integration-tests/amazon-cloudwatch-observability/validations/eks/dcgm_exporter_test.go
 
 ## Setup and usage
 
@@ -48,9 +48,9 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: int
 - README: https://github.com/aws-observability/helm-charts/blob/main/README.md
 - README SHA: 5d77411bc172996894d5a7ed814ffee269daf532
 - Manifests: go.mod, Makefile
-- Sampled source files: integration-tests/amazon-cloudwatch-observability/util/k8sclient.go, integration-tests/amazon-cloudwatch-observability/validations/eks/java_profiling_e2e.sh, integration-tests/amazon-cloudwatch-observability/validations/eks/resource_counts_linuxonly.go, integration-tests/amazon-cloudwatch-observability/validations/eks/resource_counts_windowslinux.go
+- Sampled source files: .github/scripts/gpu_test_gate.sh, .github/scripts/gpu_test_gate_test.sh, integration-tests/amazon-cloudwatch-observability/util/k8sclient.go, integration-tests/amazon-cloudwatch-observability/validations/eks/dcgm_exporter_test.go
 - Git tree state: captured
-- Evidence fingerprint: c30a6c65243a108f26fc5016d001d6eaa9d1a37676c38b61f5ca584af72b962e
+- Evidence fingerprint: 3704fa18f68f510467859206d8ec544eaddc6db16bc101724d03900dcf181f45
 
 ## Unverified / unknown
 

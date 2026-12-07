@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:08:13+00:00
+- Captured: 2026-12-07T11:49:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,19 +56,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 97,062 |
-| HCL | 45,500 |
-| Dockerfile | 2,649 |
-| Shell | 1,155 |
+| Go | 127,448 |
+| HCL | 50,514 |
+| Dockerfile | 2,919 |
+| Shell | 1,614 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Dockerfile (capture: captured)
-- go.mod (capture: captured) — dependency clues: cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/logging, cloud.google.com/go/longrunning, cloud.google.com/go/monitoring, cloud.google.com/go/pubsub, cloud.google.com/go/storage, github.com/Microsoft/go-winio, github.com/alexflint/go-arg, github.com/alexflint/go-scalar, github.com/cespare/xxhash/v2, github.com/containerd/log, github.com/davecgh/go-spew, github.com/distribution/reference, github.com/docker/docker, github.com/docker/go-connections, github.com/docker/go-units
+- go.mod (capture: captured) — dependency clues: cel.dev/expr, cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/logging, cloud.google.com/go/longrunning, cloud.google.com/go/monitoring, cloud.google.com/go/pubsub, cloud.google.com/go/pubsub/v2, cloud.google.com/go/storage, github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric, github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping, github.com/Microsoft/go-winio, github.com/alexflint/go-arg, github.com/alexflint/go-scalar, github.com/cespare/xxhash/v2, github.com/cncf/xds/go
 - gae-service-container/Dockerfile (capture: captured)
-- quickstarttest/go.mod (capture: captured) — dependency clues: dario.cat/mergo, github.com/Azure/go-ansiterm, github.com/DefangLabs/secret-detector, github.com/Microsoft/go-winio, github.com/acarl005/stripansi, github.com/buger/goterm, github.com/cenkalti/backoff/v4, github.com/cenkalti/backoff/v5, github.com/cespare/xxhash/v2, github.com/clipperhouse/uax29/v2, github.com/compose-spec/compose-go/v2, github.com/containerd/console, github.com/containerd/containerd/api, github.com/containerd/containerd/v2, github.com/containerd/continuity, github.com/containerd/errdefs, github.com/containerd/errdefs/pkg, github.com/containerd/log, github.com/containerd/platforms, github.com/containerd/ttrpc
+- quickstarttest/go.mod (capture: captured) — dependency clues: dario.cat/mergo, github.com/Azure/go-ansiterm, github.com/DefangLabs/secret-detector, github.com/Microsoft/go-winio, github.com/acarl005/stripansi, github.com/cenkalti/backoff/v4, github.com/cenkalti/backoff/v5, github.com/cespare/xxhash/v2, github.com/clipperhouse/uax29/v2, github.com/compose-spec/compose-go/v2, github.com/containerd/console, github.com/containerd/containerd/api, github.com/containerd/containerd/v2, github.com/containerd/continuity, github.com/containerd/errdefs, github.com/containerd/errdefs/pkg, github.com/containerd/log, github.com/containerd/log/otel, github.com/containerd/platforms, github.com/containerd/ttrpc
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -82,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 8
 - Last updated: 2026-10-07T20:31:28Z
-- Last pushed: 2026-11-25T21:25:11Z
+- Last pushed: 2026-12-03T22:27:46Z
 - Topics: Not supplied
 
 ## Required manual review

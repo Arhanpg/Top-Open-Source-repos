@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T15:52:04+00:00'
+evidence_fingerprint: 1f685e47c22e86eec5762d13b0a5f8553e21545188e15700dad51e290065ba8f
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/docs
+  repository_id: 136450404
+  url: https://github.com/PaddlePaddle/docs
+  description: Documentations for PaddlePaddle
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-13T06:20:43Z'
+  stars: 285
+  readme_url: https://github.com/PaddlePaddle/docs/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: d74936dc6c0f7d534b90f5d05951a09dcbe42878
+  manifest_paths:
+  - pyproject.toml
+  - ci_scripts/Dockerfile
+  - ci_scripts/CAPItools/requirements.txt
+  source_files_inspected:
+  - ci_scripts/CAPItools/main.py
+  - ci_scripts/CAPItools/utils.py
+  - ci_scripts/CAPItools/utils_helper.py
+  - ci_scripts/check_api_cn.sh
+  repository_tree:
+    status: captured
+    sha: 9200105060d4a6d23fb89f7577a615e97e1b4be1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文 | 日本語
+  why_used: Documentations for PaddlePaddle
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - robotpy-cppheaderparser
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci_scripts/CAPItools/main.py,
+    ci_scripts/CAPItools/utils.py, ci_scripts/CAPItools/utils_helper.py, ci_scripts/check_api_cn.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/docs/blob/develop/README.md
+  path: README.md
+  blob_sha: d74936dc6c0f7d534b90f5d05951a09dcbe42878
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 7cce3a0182742ffdab6b2f323e466cc30c90752b
+  retrieved: true
+- type: manifest
+  path: ci_scripts/Dockerfile
+  blob_sha: d20e278f66bf2b3b0423051a36f3743a19a06caa
+  retrieved: true
+- type: manifest
+  path: ci_scripts/CAPItools/requirements.txt
+  blob_sha: 36b8c3522de8984682c7d62fd7e0ae72d40224b7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 83319
+    Shell: 36286
+    Dockerfile: 993
+- type: Git tree
+  status: captured
+  sha: 9200105060d4a6d23fb89f7577a615e97e1b4be1
+  truncated: false
+- type: source_file
+  path: ci_scripts/CAPItools/main.py
+  blob_sha: 65acf26343634db7aa49c567b9f901b0fa5e0df2
+  retrieved: true
+- type: source_file
+  path: ci_scripts/CAPItools/utils.py
+  blob_sha: fa6eab080fd50c922cef20a75abe711bd78f6fb7
+  retrieved: true
+- type: source_file
+  path: ci_scripts/CAPItools/utils_helper.py
+  blob_sha: a57eea55641067bf2b8772ba92b667539981d070
+  retrieved: true
+- type: source_file
+  path: ci_scripts/check_api_cn.sh
+  blob_sha: 4284926b0880de9dc706dc9e6f764013bdd04afc
+  retrieved: true

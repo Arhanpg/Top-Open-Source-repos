@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T01:01:26+00:00
+- Captured: 2026-12-07T13:28:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,7 +69,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: github.com/beorn7/perks, github.com/blang/semver/v4, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/gogo/protobuf, github.com/google/go-cmp, github.com/inconshreveable/mousetrap, github.com/json-iterator/go, github.com/modern-go/concurrent, github.com/modern-go/reflect2, github.com/munnerz/goautoneg, github.com/pmezard/go-difflib, github.com/prometheus/client_golang, github.com/prometheus/client_model, github.com/prometheus/common, github.com/prometheus/procfs, github.com/spf13/cobra, github.com/spf13/pflag
+- go.mod (capture: captured) — dependency clues: github.com/beorn7/perks, github.com/blang/semver/v4, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/gogo/protobuf, github.com/google/go-cmp, github.com/inconshreveable/mousetrap, github.com/json-iterator/go, github.com/kr/text, github.com/modern-go/concurrent, github.com/modern-go/reflect2, github.com/munnerz/goautoneg, github.com/pmezard/go-difflib, github.com/prometheus/client_golang, github.com/prometheus/client_model, github.com/prometheus/common, github.com/prometheus/procfs, github.com/spf13/cobra
 - Makefile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 13
 - Forks at capture: 23
 - Last updated: 2026-11-24T23:05:49Z
-- Last pushed: 2026-11-13T23:04:27Z
+- Last pushed: 2026-12-03T04:03:54Z
 - Topics: k8s, networking
 
 ## Required manual review

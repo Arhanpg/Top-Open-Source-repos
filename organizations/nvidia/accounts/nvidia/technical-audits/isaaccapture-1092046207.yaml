@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T14:57:02+00:00'
-evidence_fingerprint: 48fa2784012c3a807f4d42fc2d2ab0a1c19c0dfd910ebb70b39e335941e7e985
+generated_at: '2026-12-07T15:57:57+00:00'
+evidence_fingerprint: e1401d61da729480a98bb29cbb1bf41e6f4a8833192be16431874aea672c1410
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -33,7 +33,7 @@ repository_metadata:
   - src/plugins/camera_synthetic/app/main.cpp
   repository_tree:
     status: captured
-    sha: 8434c9d655198eb26aa5046f893512dc82acace6
+    sha: 6b209d78578589eec6a79ca5d079707af0457ab2
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -54,7 +54,14 @@ analysis:
     evidence:
     - README.md#Key Features
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - C++
+    - CMake
+    - Shell
+    - JavaScript
+    - GLSL
+    - Jinja
     frameworks_and_libraries: []
     dependencies:
     - isaacteleop
@@ -112,10 +119,17 @@ evidence_sources:
   blob_sha: 504cc87228697e683b5cd0ececa555f9eb798201
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 7025409
+    C++: 5122341
+    CMake: 340165
+    Shell: 113478
+    JavaScript: 17972
+    GLSL: 2869
+    Jinja: 198
 - type: Git tree
   status: captured
-  sha: 8434c9d655198eb26aa5046f893512dc82acace6
+  sha: 6b209d78578589eec6a79ca5d079707af0457ab2
   truncated: false
 - type: source_file
   path: src/plugins/camera_argus/app/main.cpp

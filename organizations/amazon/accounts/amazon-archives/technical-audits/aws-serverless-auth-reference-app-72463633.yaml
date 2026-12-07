@@ -1,0 +1,188 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T16:04:52+00:00'
+evidence_fingerprint: c38458d91e9bdd1fa706640970f827313cd4d1e75e7136bf4eedd80555e528bc
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-serverless-auth-reference-app
+  repository_id: 72463633
+  url: https://github.com/amazon-archives/aws-serverless-auth-reference-app
+  description: Serverless reference app and backend API, showcasing authentication and authorization patterns using
+    Amazon Cognito, Amazon API Gateway, AWS Lambda, and AWS IAM.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-06-21T19:02:50Z'
+  stars: 743
+  readme_url: https://github.com/amazon-archives/aws-serverless-auth-reference-app/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a262e7934ee98ad47f2c562004a0b608641f47bb
+  manifest_paths:
+  - Dockerfile
+  - api/package.json
+  - app/package.json
+  - api/lambda/package.json
+  - app/src/assets/vendor/bower_components/aws-sign-web/package.json
+  source_files_inspected:
+  - app/src/services/spacefinder-sdk/index.ts
+  - api/util/index.js
+  - app/hooks/after_prepare/010_add_platform_class.js
+  - app/src/app/app.component.ts
+  repository_tree:
+    status: captured
+    sha: d8cc610246a493c9121f9532aac95fb72f6a0d04
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**SpaceFinder** is a reference mobile app that allows users to book conference rooms, work desks, and
+    other shared resources. The app showcases **serverless authentication and authorization** using the AWS platform.'
+  why_used: Serverless reference app and backend API, showcasing authentication and authorization patterns using
+    Amazon Cognito, Amazon API Gateway, AWS Lambda, and AWS IAM.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - HTML
+    - CSS
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/http'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/tsc-wrapped'
+    - '@ionic-native/browser-tab'
+    - '@ionic-native/core'
+    - '@ionic-native/deeplinks'
+    - '@ionic-native/image-picker'
+    - '@ionic-native/splash-screen'
+    - '@ionic-native/status-bar'
+    - '@ionic/app-scripts'
+    - '@ionic/storage'
+    - archiver
+    - aws-sdk
+    - bunyan
+    - bunyan-prettystream
+    - chai
+    - cordova-android
+    - cordova-ios
+    - cordova-plugin-browsertab
+    - cordova-plugin-compat
+    - cordova-plugin-console
+    - cordova-plugin-device
+    - cordova-plugin-image-picker
+    - cordova-plugin-splashscreen
+    - cordova-plugin-statusbar
+    - cordova-plugin-whitelist
+    - crypto-js
+    - dtrace-provider
+    - fs-extra
+    - gulp
+    - gulp-install
+    - gulp-jscs
+    - gulp-jshint
+    - gulp-load-plugins
+    - gulp-rename
+    - gulp-uglify
+    - ionic-angular
+    - ionic-plugin-deeplinks
+    - ionic-plugin-keyboard
+    - ionicons
+    - js-yaml
+    - jsonwebtoken
+    - jwk-to-pem
+    - mocha
+    - node-rsa
+    - request
+    - rfr
+    - rxjs
+    - sw-toolbox
+    - typescript
+    - uuid
+    - yargs
+    - zone.js
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/src/services/spacefinder-sdk/index.ts,
+    api/util/index.js, app/hooks/after_prepare/010_add_platform_class.js, app/src/app/app.component.ts'
+  setup_and_usage:
+  - 'Quickstart and Developer Guide: 1. The Quickstart guide walks through setting up a demo environment (5 minutes)
+    with a tutorial of key app flows (30 minutes). This lab is self-contained and cleans up after itself by un-deploying
+    all auto-generated AWS resources.'
+  - 'Quickstart and Developer Guide: 2. For developers who want to dig deeper, we''ve also prepared a Developer
+    Guide. The Developer Guide provides instructions on setting up the project pre-requisites manually in your developer
+    environment.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-serverless-auth-reference-app/blob/master/README.md
+  path: README.md
+  blob_sha: a262e7934ee98ad47f2c562004a0b608641f47bb
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 65b1d8a6199e1d26f57bca4f3dd74a8d73d4e202
+  retrieved: true
+- type: manifest
+  path: api/package.json
+  blob_sha: 5910979bf75f799416f55c65fe7a41ede91d2b26
+  retrieved: true
+- type: manifest
+  path: app/package.json
+  blob_sha: e4234d533d23ef7a2324b7d6ad65412a38252996
+  retrieved: true
+- type: manifest
+  path: api/lambda/package.json
+  blob_sha: 3e2e56aca40c23da114cfd6ef1f88d738be49697
+  retrieved: true
+- type: manifest
+  path: app/src/assets/vendor/bower_components/aws-sign-web/package.json
+  blob_sha: 1b98617ae62a2f96399f0a5917b3954a9a02e963
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 155259
+    JavaScript: 127535
+    HTML: 28052
+    CSS: 4291
+    Dockerfile: 2920
+    Shell: 1664
+- type: Git tree
+  status: captured
+  sha: d8cc610246a493c9121f9532aac95fb72f6a0d04
+  truncated: false
+- type: source_file
+  path: app/src/services/spacefinder-sdk/index.ts
+  blob_sha: d097c728017b7cecb422287cf7929d1c5e8cd785
+  retrieved: true
+- type: source_file
+  path: api/util/index.js
+  blob_sha: c3a183dcacf1a217ece934d16abeaa558e23614e
+  retrieved: true
+- type: source_file
+  path: app/hooks/after_prepare/010_add_platform_class.js
+  blob_sha: bda3e41585d8d5eafb02cef75b74afe4302bc261
+  retrieved: true
+- type: source_file
+  path: app/src/app/app.component.ts
+  blob_sha: 7e3f897634501102145876058c9b4fcc764a6bd8
+  retrieved: true

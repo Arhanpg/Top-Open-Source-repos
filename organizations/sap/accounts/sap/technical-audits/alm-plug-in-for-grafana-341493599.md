@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T21:03:57+00:00
+- Generated: 2026-12-07T16:13:08+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: sap
 - Manifests: sap-alm-dp-api-datasource/Dockerfile, sap-alm-dp-api-datasource/package.json, sap-alm-dp-api-datasource/.config/Dockerfile
 - Sampled source files: sap-alm-dp-api-datasource/src/ConfigEditor.tsx, sap-alm-dp-api-datasource/src/DataSource.ts, sap-alm-dp-api-datasource/src/format.ts, sap-alm-dp-api-datasource/src/module.ts
 - Git tree state: captured
-- Evidence fingerprint: 00b52ed2f1991ad0dcd0bce40685ddca53a3242e40ec59c24ac050c452ebc785
+- Evidence fingerprint: c65e5bd149db1ae708bbd2895d2289ac01b2c549e3b86f4f0ee4c96c8e35ccf1
 
 ## Unverified / unknown
 

@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-07T02:24:53+00:00
+Updated: 2026-12-07T16:15:57+00:00
 
 ## Status counts
 
-- evidence_only: 104
+- evidence_only: 109
 - manual_reviewed: 3
 
 ## Repository dossiers
@@ -31,8 +31,13 @@ Updated: 2026-12-07T02:24:53+00:00
 | accera-410044642 | evidence_only | [accera-410044642.md](accera-410044642.md) | [accera-410044642.yaml](accera-410044642.yaml) |
 | accessible-connect-675986760 | evidence_only | [accessible-connect-675986760.md](accessible-connect-675986760.md) | [accessible-connect-675986760.yaml](accessible-connect-675986760.yaml) |
 | accessorframework-205215545 | evidence_only | [accessorframework-205215545.md](accessorframework-205215545.md) | [accessorframework-205215545.yaml](accessorframework-205215545.yaml) |
+| accountguard-225860378 | evidence_only | [accountguard-225860378.md](accountguard-225860378.md) | [accountguard-225860378.yaml](accountguard-225860378.yaml) |
 | aces-1177324361 | evidence_only | [aces-1177324361.md](aces-1177324361.md) | [aces-1177324361.yaml](aces-1177324361.yaml) |
 | acesevals-1177325050 | evidence_only | [acesevals-1177325050.md](acesevals-1177325050.md) | [acesevals-1177325050.yaml](acesevals-1177325050.yaml) |
+| acoustic-perception-for-virtual-ai-agents-393144531 | evidence_only | [acoustic-perception-for-virtual-ai-agents-393144531.md](acoustic-perception-for-virtual-ai-agents-393144531.md) | [acoustic-perception-for-virtual-ai-agents-393144531.yaml](acoustic-perception-for-virtual-ai-agents-393144531.yaml) |
+| acousticscatteringdata-236407033 | evidence_only | [acousticscatteringdata-236407033.md](acousticscatteringdata-236407033.md) | [acousticscatteringdata-236407033.yaml](acousticscatteringdata-236407033.yaml) |
+| activateazurewithdevops-433564449 | evidence_only | [activateazurewithdevops-433564449.md](activateazurewithdevops-433564449.md) | [activateazurewithdevops-433564449.yaml](activateazurewithdevops-433564449.yaml) |
+| activedirectorydsc-reverse-125377789 | evidence_only | [activedirectorydsc-reverse-125377789.md](activedirectorydsc-reverse-125377789.md) | [activedirectorydsc-reverse-125377789.yaml](activedirectorydsc-reverse-125377789.yaml) |
 | acv-832980398 | evidence_only | [acv-832980398.md](acv-832980398.md) | [acv-832980398.yaml](acv-832980398.yaml) |
 | adaf-913728197 | evidence_only | [adaf-913728197.md](adaf-913728197.md) | [adaf-913728197.yaml](adaf-913728197.yaml) |
 | adbench-38539834 | evidence_only | [adbench-38539834.md](adbench-38539834.md) | [adbench-38539834.yaml](adbench-38539834.yaml) |

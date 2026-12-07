@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T01:56:33+00:00
+- Generated: 2026-12-07T16:14:05+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Cargo.toml, aarch64-esr-web/Cargo.toml, aarch64-esr-web/package.json, arm-sysregs-json/Cargo.toml, arm-sysregs-xml/Cargo.toml
 - Sampled source files: aarch64-esr-web/src/lib.rs, arm-sysregs-json/src/lib.rs, arm-sysregs-xml/src/lib.rs, src/esr/mod.rs
 - Git tree state: captured
-- Evidence fingerprint: 78a9347d6b31c43bf477135cf646a21eecbee2969c9fe39d7f97294b179315e4
+- Evidence fingerprint: a4bf215eb7000c2c100d4b79525efb8645f0938ae789664b5bcee799e32f480f
 
 ## Unverified / unknown
 

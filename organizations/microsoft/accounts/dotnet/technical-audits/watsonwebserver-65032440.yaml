@@ -1,40 +1,41 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T09:13:26+00:00'
-evidence_fingerprint: b8648ec7ad3df2cc758e8e56fdbbb7aa6689ca095fcb7ccf544ff4870dd152f1
+generated_at: '2026-12-07T16:07:15+00:00'
+evidence_fingerprint: a9053d8b0c80da88f59122285ac714c523fe7199b252d554993874efcf7d8aa4
 repository_metadata:
   company: Microsoft
   account: dotnet
   full_name: dotnet/WatsonWebserver
   repository_id: 65032440
   url: https://github.com/dotnet/WatsonWebserver
-  description: Watson is the fastest, easiest way to build scalable RESTful web servers and services in C#.
+  description: Watson is the fastest, easiest way to build scalable RESTful and WebSocket servers and services in
+    C#.
   default_branch: main
   license_spdx: MIT
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-18T19:02:23Z'
+  pushed_at: '2026-12-06T02:29:18Z'
   stars: 505
   readme_url: https://github.com/dotnet/WatsonWebserver/blob/main/README.md
   readme_path: README.md
-  readme_sha: 7c2b1786bf691afb3548b223308506d9f6de6d49
+  readme_sha: ae059cbc25aec97582dbdeb80e2bb721392e2049
   manifest_paths:
   - src/Test.Docker/Dockerfile
   source_files_inspected:
   - src/Test.Aot/AotCreateUserRequest.cs
   - src/Test.Aot/AotJsonContext.cs
+  - src/Test.Aot/AotTlsChainCheck.cs
   - src/Test.Aot/AotUnregistered.cs
-  - src/Test.Aot/AotUser.cs
   repository_tree:
     status: captured
-    sha: 45475739e49efb8ace8e374f4c2e6ec07aaa5b95
+    sha: f967aa9d73e7f4609205e27d1f27ebaa9d0d0cdf
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: Watson 7 is a simple, fast, async C# web server for building REST APIs and HTTP services with a unified
+  purpose: Watson is a simple, fast, async C# web server for building REST APIs and HTTP services with a unified
     programming model across HTTP/1.1, HTTP/2, and HTTP/3.
-  why_used: Watson is the fastest, easiest way to build scalable RESTful web servers and services in C#.
+  why_used: Watson is the fastest, easiest way to build scalable RESTful and WebSocket servers and services in C#.
   core_features: []
   technology_stack:
     languages:
@@ -53,7 +54,7 @@ analysis:
     infrastructure: []
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Test.Aot/AotCreateUserRequest.cs,
-    src/Test.Aot/AotJsonContext.cs, src/Test.Aot/AotUnregistered.cs, src/Test.Aot/AotUser.cs'
+    src/Test.Aot/AotJsonContext.cs, src/Test.Aot/AotTlsChainCheck.cs, src/Test.Aot/AotUnregistered.cs'
   setup_and_usage:
   - 'Quick Start: using System.Threading.Tasks;'
   - 'Quick Start: using WatsonWebserver;'
@@ -82,7 +83,7 @@ evidence_sources:
 - type: README
   url: https://github.com/dotnet/WatsonWebserver/blob/main/README.md
   path: README.md
-  blob_sha: 7c2b1786bf691afb3548b223308506d9f6de6d49
+  blob_sha: ae059cbc25aec97582dbdeb80e2bb721392e2049
   retrieved: true
 - type: manifest
   path: src/Test.Docker/Dockerfile
@@ -90,7 +91,7 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    C#: 3300572
+    C#: 3532507
     Python: 8414
     Batchfile: 675
     PowerShell: 353
@@ -98,7 +99,7 @@ evidence_sources:
     Dockerfile: 216
 - type: Git tree
   status: captured
-  sha: 45475739e49efb8ace8e374f4c2e6ec07aaa5b95
+  sha: f967aa9d73e7f4609205e27d1f27ebaa9d0d0cdf
   truncated: false
 - type: source_file
   path: src/Test.Aot/AotCreateUserRequest.cs
@@ -109,10 +110,10 @@ evidence_sources:
   blob_sha: 88f7629e5a30f5ca26bfe9bb4672ee1a64c1e984
   retrieved: true
 - type: source_file
-  path: src/Test.Aot/AotUnregistered.cs
-  blob_sha: dba35c72de574dcc9bae8c190a91ba52f54de581
+  path: src/Test.Aot/AotTlsChainCheck.cs
+  blob_sha: a798d2535b301a4099026296c22a4630f57eb40a
   retrieved: true
 - type: source_file
-  path: src/Test.Aot/AotUser.cs
-  blob_sha: f41c2af62877370510bda2e976b1631e9a42bf01
+  path: src/Test.Aot/AotUnregistered.cs
+  blob_sha: dba35c72de574dcc9bae8c190a91ba52f54de581
   retrieved: true

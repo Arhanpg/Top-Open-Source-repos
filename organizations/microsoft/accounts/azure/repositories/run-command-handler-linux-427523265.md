@@ -6,8 +6,8 @@
 - Repository: [Azure/run-command-handler-linux](https://github.com/Azure/run-command-handler-linux)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/run-command-handler-linux/blob/main/README.md)
-- README blob SHA: c56f2f10d222a76ea83ceec9e0d6a6c02faeeefd
-- README bytes captured: 2598
+- README blob SHA: 2976be53f838ddc74bb96d8ecdf14327a34f6f67
+- README bytes captured: 8704
 - README truncated at capture limit: False
 - Repository ID: 427523265
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T05:56:18+00:00
+- Captured: 2026-12-07T14:21:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,6 +33,8 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Azure RunCommand Extension Handler for Linux (1.3.0)
 - Immediate status reporting
+- Error clarification
+- Running tests on Windows
 - Contributing
 - Trademarks
 
@@ -50,7 +52,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 549,130 |
+| Go | 819,874 |
 | PowerShell | 168,297 |
 | Shell | 32,445 |
 | Python | 15,287 |
@@ -76,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 16
 - Last updated: 2026-10-27T16:31:55Z
-- Last pushed: 2026-11-25T00:27:52Z
+- Last pushed: 2026-12-05T20:32:27Z
 - Topics: Not supplied
 
 ## Required manual review

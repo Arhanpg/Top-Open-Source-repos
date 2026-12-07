@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T23:18:47+00:00
+- Generated: 2026-12-07T16:11:00+00:00
 
 ## Project purpose
 
@@ -39,7 +39,7 @@
 
 ## Technology stack
 
-- Languages: Python
+- Languages: Python, Jupyter Notebook
 - Frameworks/libraries: Unknown / not established
 - Dependency names: PyPortfolioOpt, QuantLib, jupyter_ai_persona_manager, jupyterlab-chat, litellm, nbformat, numpy, pandas, yfinance
 - Build/package tools: Python project manifest
@@ -50,18 +50,18 @@
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: jupyter_ai_fintyche/cli.py, jupyter_ai_fintyche/__init__.py, jupyter_ai_fintyche/backends.py, jupyter_ai_fintyche/core.py
+Architecture is not interpreted in evidence-only mode. Sampled source files: jupyter_ai_fintyche/cli.py, install.sh, jupyter_ai_fintyche/__init__.py, jupyter_ai_fintyche/backends.py
 
 ## Setup and usage
 
-- Usage: Mention @FinTyche in the Jupyter AI chat panel:
-- Usage: @FinTyche doc how do I price a European call option
-- Usage: @FinTyche run Date the fifteenth of June 2025
-- Usage: @FinTyche notebook VanillaOption price a European call, spot 100, strike 100, r 0.05, vol 0.20, maturing 25 Aug 2027 as call_demo
-- Usage: PyPortfolioOpt is driven the same way, through its /pyportpf-* commands (bare
-- Usage: pyportpf-list, pyportpf-doc, … spellings work too):
-- Usage: @FinTyche /pyportpf-list frontier
-- Usage: @FinTyche /pyportpf-doc how do I build a minimum-volatility portfolio
+- Developer installation: For a developer installation to extend this package, follow the next set of steps.
+- Developer installation: **Step 1 — development install of Jupyter AI.**
+- Developer installation: Download and run the install helper install.sh in the ai-finance-persona-in-jupyter repository. When prompted, answer y
+- Developer installation: only for the Claude and boto3 components; the other ACP agents are not
+- Developer installation: **Step 2 — verify Jupyter AI runs.**
+- Developer installation: cd jupyter-ai-devrepo
+- Developer installation: source .venv/bin/activate
+- Developer installation: JupyterLab should open with the chat panel and the default Jupyternaut persona
 
 ## Limitations and caveats
 
@@ -77,11 +77,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: jup
 ## Evidence and provenance
 
 - README: https://github.com/awslabs/ai-finance-persona-in-jupyter/blob/main/README.md
-- README SHA: 867bcea9544c85f340fe57a751cbf6003c4a64f5
+- README SHA: 893627ece6fdc746f57ebe869505feaa4967bf8b
 - Manifests: pyproject.toml
-- Sampled source files: jupyter_ai_fintyche/cli.py, jupyter_ai_fintyche/__init__.py, jupyter_ai_fintyche/backends.py, jupyter_ai_fintyche/core.py
+- Sampled source files: jupyter_ai_fintyche/cli.py, install.sh, jupyter_ai_fintyche/__init__.py, jupyter_ai_fintyche/backends.py
 - Git tree state: captured
-- Evidence fingerprint: b50738f0f8638b5da48d0f58efdc804920d701a64d3a26353b0a1f7a309ad519
+- Evidence fingerprint: 9615d1fb0930c7e8babe4910724f95af6a55fb601e11b155c940ed2d91d1badc
 
 ## Unverified / unknown
 

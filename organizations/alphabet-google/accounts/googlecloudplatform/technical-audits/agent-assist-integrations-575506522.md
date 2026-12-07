@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T18:46:36+00:00
+- Generated: 2026-12-07T16:04:44+00:00
 
 ## Project purpose
 
@@ -14,7 +14,7 @@ The Agent Assist modules are a set of pre-built, customizable UI components that
 
 ## Why this project is used
 
-The Agent Assist modules are a set of pre-built, customizable UI components that can be embedded in any web application to surface Google Agent Assist suggestions. These are made available as a set of JavaScript Web Components and services hosted on Google's GStatic domain. In addition to the components themselves, a set of reference implementations will also be provided that will demonstrate how the modules can be integrated into select agent desktop platforms.
+Reference agent desktop integrations, backend connector services, Terraform deployment configs, and documentation for Google Cloud Agent Assist UI Modules.
 
 ## Core features
 
@@ -25,7 +25,7 @@ The Agent Assist modules are a set of pre-built, customizable UI components that
 
 ## Technology stack
 
-- Languages: Python, TypeScript, JavaScript, Shell, HTML, HCL, EJS, CSS, Dockerfile, Makefile
+- Languages: Python, TypeScript, JavaScript, Shell, HCL, HTML, EJS, CSS, Dockerfile, Makefile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Flask, Flask-Cors, Flask-SocketIO, Jinja2, MarkupSafe, PyJWT, Werkzeug, aiohttp, async-timeout, attrs, axios, bidict, cachetools, certifi, chardet, charset-normalizer, click, eslint, google-api-core, google-auth, google-cloud-dialogflow, google-cloud-secret-manager, googleapis-common-protos, grpcio, gunicorn, h11, idna, itsdangerous, json5, lodash, multidict, npm-run-all2, packaging, prompt, proto-plus, protobuf, pyasn1, pyasn1-modules, pyparsing, python-engineio, python-socketio, redis, requests, rsa, semver, shelljs, simple-websocket, six, twilio-cli, typing-extensions, urllib3, wsproto, yarl
 - Build/package tools: Docker build configuration, npm-compatible manifest, pip requirements file
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: twilioflex/package.json, aa-integration-backend/cloud-pubsub-interceptor/Dockerfile, aa-integration-backend/cloud-pubsub-interceptor/requirements.txt, aa-integration-backend/ui-connector/Dockerfile, aa-integration-backend/ui-connector/requirements.txt, genesyscloud/frontend/Dockerfile
 - Sampled source files: liveperson/proxy-server/src/app.ts, liveperson/proxy-server/src/helpers/index.ts, liveperson/proxy-server/src/routers/auth/index.ts, liveperson/proxy-server/src/routers/v2beta1/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 5bcc6fef8babcf60c57780395e0ab95d95805633511666f43746986d4468ba2e
+- Evidence fingerprint: e5bf7c4e8eeebc4e39ea7fd3f0d890d9fa684e6f0bd42860e8df08f7f3b34b55
 
 ## Unverified / unknown
 

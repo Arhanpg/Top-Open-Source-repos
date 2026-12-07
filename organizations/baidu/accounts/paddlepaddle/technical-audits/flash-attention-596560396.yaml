@@ -1,0 +1,169 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T16:07:00+00:00'
+evidence_fingerprint: a02b344323c939bfdbbc33ff4ab4261204aeeb4566938d78c372c208d1351c94
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/flash-attention
+  repository_id: 596560396
+  url: https://github.com/PaddlePaddle/flash-attention
+  description: Fast and memory-efficient exact attention
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-11-10T11:18:51Z'
+  stars: 22
+  readme_url: https://github.com/PaddlePaddle/flash-attention/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 79d33453003b1dcebd494b973d1f53a87169e39a
+  manifest_paths:
+  - Makefile
+  - setup.py
+  - csrc/CMakeLists.txt
+  - flashmask/setup.py
+  - training/Dockerfile
+  - csrc/ft_attention/setup.py
+  source_files_inspected:
+  - csrc/flash_attn/src/block_info.h
+  - csrc/flash_attn/src/calc_reduced_attn_scores_dispatch/launch_template.h
+  - csrc/flash_attn/src/calc_reduced_attn_scores_kernel.h
+  - csrc/flash_attn/src/cuda_utils.h
+  repository_tree:
+    status: captured
+    sha: e12e0357f7206482ef3940d64d4048705401325a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides the official implementation of FlashAttention and FlashAttention-2 from the
+    following papers.
+  why_used: Fast and memory-efficient exact attention
+  core_features:
+  - name: CUDA 11.4 and above.
+    description: CUDA 11.4 and above.
+    evidence:
+    - README.md#Installation and features
+  - name: PyTorch 1.12 and above.
+    description: PyTorch 1.12 and above.
+    evidence:
+    - README.md#Installation and features
+  - name: Make sure that PyTorch is installed.
+    description: Make sure that PyTorch is installed.
+    evidence:
+    - README.md#Installation and features
+  - name: Make sure that packaging is installed (pip install packaging)
+    description: Make sure that packaging is installed (pip install packaging)
+    evidence:
+    - README.md#Installation and features
+  - name: Make sure that ninja is installed and that it works correctly (e.g. ninja
+    description: Make sure that ninja is installed and that it works correctly (e.g. ninja
+    evidence:
+    - README.md#Installation and features
+  - name: Ampere, Ada, or Hopper GPUs (e.g., A100, RTX 3090, RTX 4090, H100). Support for Turing
+    description: Ampere, Ada, or Hopper GPUs (e.g., A100, RTX 3090, RTX 4090, H100). Support for Turing
+    evidence:
+    - README.md#Installation and features
+  - name: Datatype fp16 and bf16 (bf16 requires Ampere, Ada, or Hopper GPUs).
+    description: Datatype fp16 and bf16 (bf16 requires Ampere, Ada, or Hopper GPUs).
+    evidence:
+    - README.md#Installation and features
+  - name: All head dimensions up to 256. Head dim > 192 backward requires A100/A800 or H100/H800.
+    description: All head dimensions up to 256. Head dim > 192 backward requires A100/A800 or H100/H800.
+    evidence:
+    - README.md#Installation and features
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Cuda
+    - CMake
+    - C
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: csrc/flash_attn/src/block_info.h,
+    csrc/flash_attn/src/calc_reduced_attn_scores_dispatch/launch_template.h, csrc/flash_attn/src/calc_reduced_attn_scores_kernel.h,
+    csrc/flash_attn/src/cuda_utils.h'
+  setup_and_usage:
+  - 'Usage: We''ve been very happy to see FlashAttention being widely adopted in such a short'
+  - 'Usage: time after its release. This page'
+  - 'Usage: contains a partial list of places where FlashAttention is being used.'
+  - 'Usage: FlashAttention and FlashAttention-2 are free to use and modify (see LICENSE).'
+  - 'Usage: Please cite and credit FlashAttention if you use it.'
+  - 'Installation and features: - CUDA 11.4 and above.'
+  - 'Installation and features: - PyTorch 1.12 and above.'
+  - 'Installation and features: container from Nvidia, which has all the required tools to install FlashAttention.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/flash-attention/blob/main/README.md
+  path: README.md
+  blob_sha: 79d33453003b1dcebd494b973d1f53a87169e39a
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 79aefc7973fb6163b84dc149012f5101b2d399af
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 1396887d4ac546dc176f1e671b69a88444014417
+  retrieved: true
+- type: manifest
+  path: csrc/CMakeLists.txt
+  blob_sha: b3206b43e5d7ff31d9b0befe55d612b840b322e0
+  retrieved: true
+- type: manifest
+  path: flashmask/setup.py
+  blob_sha: eed54cc758ff16515b21e7475fac63643047a8d2
+  retrieved: true
+- type: manifest
+  path: training/Dockerfile
+  blob_sha: 9b94ed2d24af8fd5a49f88d31c4e39a7ff8aea17
+  retrieved: true
+- type: manifest
+  path: csrc/ft_attention/setup.py
+  blob_sha: dc479f2a49222b1e72bea07b2d44f33287e23eaa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5598062
+    C++: 3680215
+    Cuda: 852657
+    CMake: 38089
+    C: 15257
+    Dockerfile: 4158
+    Makefile: 126
+- type: Git tree
+  status: captured
+  sha: e12e0357f7206482ef3940d64d4048705401325a
+  truncated: false
+- type: source_file
+  path: csrc/flash_attn/src/block_info.h
+  blob_sha: 3c641a525bae139e2976310f658e019fe04f8f01
+  retrieved: true
+- type: source_file
+  path: csrc/flash_attn/src/calc_reduced_attn_scores_dispatch/launch_template.h
+  blob_sha: 2f017fe74262b6add28ad28aac54ff6368b7226f
+  retrieved: true
+- type: source_file
+  path: csrc/flash_attn/src/calc_reduced_attn_scores_kernel.h
+  blob_sha: b420b0f48beeb3c87718587dceac87cbae60ca19
+  retrieved: true
+- type: source_file
+  path: csrc/flash_attn/src/cuda_utils.h
+  blob_sha: b9c7c74189be6a838d51aed6efcedd9d6dcb772a
+  retrieved: true

@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/nccl-extensions](https://github.com/NVIDIA/nccl-extensions)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/nccl-extensions/blob/main/README.md)
-- README blob SHA: 661ffa78eda1844559fe333b51a632fc40b070b9
-- README bytes captured: 4321
+- README blob SHA: 2c149a0923b0640c6998ef69d5db14b3fa55677b
+- README bytes captured: 4354
 - README truncated at capture limit: False
 - Repository ID: 1292550079
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:12:29+00:00
+- Captured: 2026-12-07T13:01:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,7 +35,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - What's Inside
 - [`nccl_ep/`](nccl_ep/) — Expert Parallelism
 - [`nccl_m2n/`](nccl_m2n/) — Mesh-to-Mesh Rollout
-- [`nccl_nd/`](nccl_nd/) — Tensor-Axis All-to-All
+- [`nccl_nd/`](nccl_nd/) — N-Dimensional Collectives
 - [`python/`](python/) — Python bindings
 - Blogs and Papers
 - Installation
@@ -59,14 +59,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Cuda | 3,481,482 |
-| C++ | 1,400,840 |
-| Cython | 263,625 |
-| Python | 261,486 |
-| C | 165,776 |
-| Makefile | 60,917 |
-| Shell | 44,888 |
-| CMake | 42,482 |
+| Cuda | 3,823,974 |
+| C++ | 1,455,218 |
+| Cython | 270,914 |
+| Python | 269,501 |
+| C | 169,236 |
+| Makefile | 61,568 |
+| Shell | 47,367 |
+| CMake | 42,521 |
 
 ## Build and dependency manifest paths
 
@@ -88,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 84
-- Forks at capture: 31
-- Last updated: 2026-11-29T04:14:23Z
-- Last pushed: 2026-11-26T14:06:54Z
+- Stars at capture: 85
+- Forks at capture: 33
+- Last updated: 2026-12-04T03:38:29Z
+- Last pushed: 2026-12-04T22:04:30Z
 - Topics: Not supplied
 
 ## Required manual review

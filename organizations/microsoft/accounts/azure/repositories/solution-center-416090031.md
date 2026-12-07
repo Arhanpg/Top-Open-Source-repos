@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T06:48:19+00:00
+- Captured: 2026-12-07T14:32:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 17
 - Forks at capture: 35
 - Last updated: 2026-02-13T05:17:44Z
-- Last pushed: 2025-06-30T18:54:53Z
+- Last pushed: 2026-12-04T00:00:46Z
 - Topics: azure, azure-solutions
 
 ## Required manual review

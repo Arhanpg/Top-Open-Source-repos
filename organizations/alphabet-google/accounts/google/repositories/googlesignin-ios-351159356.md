@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T04:42:18+00:00
+- Captured: 2026-12-07T14:09:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Objective-C | 692,915 |
+| Objective-C | 693,093 |
 | Swift | 32,243 |
 | Ruby | 3,496 |
 
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 760
-- Forks at capture: 290
-- Last updated: 2026-11-20T09:32:23Z
-- Last pushed: 2026-11-13T17:07:02Z
+- Stars at capture: 764
+- Forks at capture: 291
+- Last updated: 2026-12-06T06:10:48Z
+- Last pushed: 2026-12-05T01:02:49Z
 - Topics: authentication, ios-sdk, oauth2, openid-connect
 
 ## Required manual review

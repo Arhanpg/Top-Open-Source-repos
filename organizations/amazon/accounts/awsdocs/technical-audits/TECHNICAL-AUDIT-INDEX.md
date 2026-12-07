@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-07T02:25:00+00:00
+Updated: 2026-12-07T16:15:56+00:00
 
 ## Status counts
 
-- evidence_only: 118
+- evidence_only: 124
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -127,6 +127,12 @@ Updated: 2026-12-07T02:25:00+00:00
 | amazon-workmail-user-guide-124431994 | evidence_only | [amazon-workmail-user-guide-124431994.md](amazon-workmail-user-guide-124431994.md) | [amazon-workmail-user-guide-124431994.yaml](amazon-workmail-user-guide-124431994.yaml) |
 | amazon-workspaces-administration-guide-119882040 | evidence_only | [amazon-workspaces-administration-guide-119882040.md](amazon-workspaces-administration-guide-119882040.md) | [amazon-workspaces-administration-guide-119882040.yaml](amazon-workspaces-administration-guide-119882040.yaml) |
 | amazon-workspaces-user-guide-120046735 | evidence_only | [amazon-workspaces-user-guide-120046735.md](amazon-workspaces-user-guide-120046735.md) | [amazon-workspaces-user-guide-120046735.yaml](amazon-workspaces-user-guide-120046735.yaml) |
+| application-auto-scaling-user-guide-119881494 | evidence_only | [application-auto-scaling-user-guide-119881494.md](application-auto-scaling-user-guide-119881494.md) | [application-auto-scaling-user-guide-119881494.yaml](application-auto-scaling-user-guide-119881494.yaml) |
+| aws-1-click-developer-guide-188495857 | evidence_only | [aws-1-click-developer-guide-188495857.md](aws-1-click-developer-guide-188495857.md) | [aws-1-click-developer-guide-188495857.yaml](aws-1-click-developer-guide-188495857.yaml) |
+| aws-amplify-console-user-guide-158660517 | evidence_only | [aws-amplify-console-user-guide-158660517.md](aws-amplify-console-user-guide-158660517.md) | [aws-amplify-console-user-guide-158660517.yaml](aws-amplify-console-user-guide-158660517.yaml) |
+| aws-android-developer-guide-55186603 | evidence_only | [aws-android-developer-guide-55186603.md](aws-android-developer-guide-55186603.md) | [aws-android-developer-guide-55186603.yaml](aws-android-developer-guide-55186603.yaml) |
+| aws-app-mesh-user-guide-159870858 | evidence_only | [aws-app-mesh-user-guide-159870858.md](aws-app-mesh-user-guide-159870858.md) | [aws-app-mesh-user-guide-159870858.yaml](aws-app-mesh-user-guide-159870858.yaml) |
+| aws-app-runner-developer-guide-375507814 | evidence_only | [aws-app-runner-developer-guide-375507814.md](aws-app-runner-developer-guide-375507814.md) | [aws-app-runner-developer-guide-375507814.yaml](aws-app-runner-developer-guide-375507814.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

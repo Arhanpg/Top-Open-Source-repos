@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:15:36+00:00
+- Captured: 2026-12-07T11:52:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,13 +69,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,373,309 |
+| Python | 1,512,505 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: PyYAML, apache-airflow, apache-airflow-client, apache-airflow-providers-cncf-kubernetes, apache-airflow-providers-google, cel-python, dbt-core, google-auth, google-cloud-aiplatform, google-cloud-dataform, google-cloud-dataproc, google-cloud-storage, litellm, protobuf, pytz, tenacity
+- pyproject.toml (capture: captured) — dependency clues: PyYAML, apache-airflow, apache-airflow-client, apache-airflow-providers-cncf-kubernetes, apache-airflow-providers-google, cel-python, dbt-core, google-auth, google-cloud-aiplatform, google-cloud-dataform, google-cloud-dataproc, google-cloud-storage, litellm, packaging, protobuf, pytz, tenacity
 - setup.py (capture: captured)
 - examples/scripts/requirements.txt (capture: captured) — dependency clues: pandas
 
@@ -91,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 4
 - Last updated: 2026-11-12T10:27:23Z
-- Last pushed: 2026-11-27T16:20:59Z
+- Last pushed: 2026-12-04T16:11:44Z
 - Topics: Not supplied
 
 ## Required manual review

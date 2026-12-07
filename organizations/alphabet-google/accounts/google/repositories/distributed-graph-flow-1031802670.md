@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T22:56:51+00:00
+- Captured: 2026-12-07T13:19:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,10 +65,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 4,399,847 |
+| Python | 4,722,715 |
 | C++ | 299,900 |
-| Starlark | 157,877 |
-| HTML | 44,098 |
+| Starlark | 151,238 |
+| HTML | 63,627 |
 | Shell | 17,407 |
 | Dockerfile | 322 |
 
@@ -93,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 33
 - Forks at capture: 9
 - Last updated: 2026-11-29T00:09:42Z
-- Last pushed: 2026-11-27T15:26:31Z
+- Last pushed: 2026-12-03T15:44:08Z
 - Topics: gnn, google, graph-neural-networks, jax
 
 ## Required manual review

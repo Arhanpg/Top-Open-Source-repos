@@ -6,7 +6,9 @@
 - Repository: [google/ads_oneshop](https://github.com/google/ads_oneshop)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/ads_oneshop/blob/main/README.md)
-- README blob SHA: 89f5cd0e08a29903fa970f239d08393dc40506af
+- README blob SHA: 30e0423c4a98afb98fc5c847fb4e5e2bd66b2824
+- README bytes captured: 5431
+- README truncated at capture limit: False
 - Repository ID: 850984503
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:34:28+00:00
+- Captured: 2026-12-07T11:49:21+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Ads OneShop helps merchants identify opportunities to improve product data and feature adoption, benchmarking against top retailers to maximise performance. By implementing these recommendations, merchants can improve offer quality, reduce disapprovals, increase advanced feature adoption and drive better auction performance. This solution uses the Merchant API. The Ads OneShop project contains two solutions: * Advanced Commerce Insights Tool (ACIT) - A monitoring dashboard for product lifecycle * Merchant Excellence for Partners (MEX4P) - A best-practices dashboard for Google Merchant Center (GMC) accounts * **Developer Token** * Standard Access is best, but Basic will work for prototyping/testing. * As with the
+> Ads OneShop helps merchants
 
 ### README headings
 
@@ -41,15 +43,23 @@ This is repository-owner metadata, not an independently verified technical summa
 - MEX4P Dashboard Deployment
 - Important Update:
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> Ads OneShop helps merchants
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 283,702 |
-| Shell | 38,964 |
-| Starlark | 34,913 |
+| Python | 320,116 |
+| Shell | 39,142 |
+| Starlark | 35,727 |
 | HCL | 10,089 |
 | Go | 711 |
 
@@ -72,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 30
 - Forks at capture: 15
 - Last updated: 2026-10-28T07:36:52Z
-- Last pushed: 2026-09-30T14:00:57Z
+- Last pushed: 2026-12-04T05:10:12Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [Azure/LogicAppsUX](https://github.com/Azure/LogicAppsUX)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/LogicAppsUX/blob/main/README.md)
-- README blob SHA: 33b3b8766770cb103f3af5fcae14d4e99af23e8f
-- README bytes captured: 6303
+- README blob SHA: 4f133c93a28038db1412633eaf59784ef502e65d
+- README bytes captured: 6372
 - README truncated at capture limit: False
 - Repository ID: 399618999
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T12:32:07+00:00
+- Captured: 2026-12-07T13:49:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,10 +72,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 31,617,216 |
-| C# | 582,806 |
-| JavaScript | 259,706 |
-| Less | 216,916 |
+| TypeScript | 31,681,377 |
+| JavaScript | 690,447 |
+| C# | 581,425 |
+| Less | 219,389 |
 | CSS | 100,051 |
 | MDX | 78,374 |
 | HTML | 43,363 |
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 115
-- Forks at capture: 118
-- Last updated: 2026-11-23T20:18:01Z
-- Last pushed: 2026-11-28T03:50:12Z
+- Stars at capture: 117
+- Forks at capture: 120
+- Last updated: 2026-12-04T16:47:14Z
+- Last pushed: 2026-12-04T22:07:10Z
 - Topics: azure, logicapps, nodejs, react
 
 ## Required manual review

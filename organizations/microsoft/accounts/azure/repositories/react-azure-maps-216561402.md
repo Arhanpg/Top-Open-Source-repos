@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T05:19:30+00:00
+- Captured: 2026-12-07T14:19:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 58
 - Forks at capture: 43
 - Last updated: 2026-10-28T04:05:45Z
-- Last pushed: 2026-10-28T04:06:37Z
+- Last pushed: 2026-12-04T15:58:45Z
 - Topics: azure, azure-maps, azure-maps-control, map, maps, reacjs, react, react-azure-map, typescript
 
 ## Required manual review

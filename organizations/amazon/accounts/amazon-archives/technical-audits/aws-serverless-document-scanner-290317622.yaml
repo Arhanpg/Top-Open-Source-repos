@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T16:14:20+00:00'
+evidence_fingerprint: 65f96c6a91e2f49043f23770413294c43a6cbe15f29adbdef1b9df3262d1e1d2
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-serverless-document-scanner
+  repository_id: 290317622
+  url: https://github.com/amazon-archives/aws-serverless-document-scanner
+  description: null
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-09-03T23:22:24Z'
+  stars: 34
+  readme_url: https://github.com/amazon-archives/aws-serverless-document-scanner/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f6d89f51444838213225c284f693fc86e85e63cf
+  manifest_paths:
+  - amplify-frontend/package.json
+  - serverless-backend/lambda_functions/createProject/requirements.txt
+  - serverless-backend/lambda_functions/deleteProject/requirements.txt
+  - serverless-backend/lambda_functions/fetchPageCount/requirements.txt
+  - serverless-backend/lambda_functions/fetchProjects/requirements.txt
+  - serverless-backend/lambda_functions/generatePDF/requirements.txt
+  source_files_inspected:
+  - serverless-backend/lambda_functions/createProject/app.py
+  - serverless-backend/lambda_functions/deleteProject/app.py
+  - serverless-backend/lambda_functions/fetchPageCount/app.py
+  - serverless-backend/lambda_functions/fetchProjects/app.py
+  repository_tree:
+    status: captured
+    sha: 1636038c29158cfe536f4713ce19e93059ebc752
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The full guide can be found on the AWS Compute Blog https://aws.amazon.com/blogs/compute/building-a-serverless-document-scanner-using-amazon-textract-and-aws-amplify/
+  why_used: The full guide can be found on the AWS Compute Blog https://aws.amazon.com/blogs/compute/building-a-serverless-document-scanner-using-amazon-textract-and-aws-amplify/
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Vue
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@vue/cli-plugin-babel'
+    - '@vue/cli-plugin-eslint'
+    - '@vue/cli-service'
+    - aws-amplify
+    - aws-amplify-vue
+    - aws-sdk
+    - babel-eslint
+    - blueimp-canvas-to-blob
+    - core-js
+    - downloadjs
+    - eslint
+    - eslint-plugin-vue
+    - uuid
+    - vue
+    - vue-awesome
+    - vue-image-upload-resize
+    - vue-js-modal
+    - vue-template-compiler
+    - yui-lint
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: serverless-backend/lambda_functions/createProject/app.py,
+    serverless-backend/lambda_functions/deleteProject/app.py, serverless-backend/lambda_functions/fetchPageCount/app.py,
+    serverless-backend/lambda_functions/fetchProjects/app.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-serverless-document-scanner/blob/master/README.md
+  path: README.md
+  blob_sha: f6d89f51444838213225c284f693fc86e85e63cf
+  retrieved: true
+- type: manifest
+  path: amplify-frontend/package.json
+  blob_sha: 34e335646775ef10498e081df80eb1819f7eff73
+  retrieved: true
+- type: manifest
+  path: serverless-backend/lambda_functions/createProject/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: serverless-backend/lambda_functions/deleteProject/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: serverless-backend/lambda_functions/fetchPageCount/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: serverless-backend/lambda_functions/fetchProjects/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: serverless-backend/lambda_functions/generatePDF/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    Python: 182251
+    Vue: 19044
+    JavaScript: 2627
+- type: Git tree
+  status: captured
+  sha: 1636038c29158cfe536f4713ce19e93059ebc752
+  truncated: false
+- type: source_file
+  path: serverless-backend/lambda_functions/createProject/app.py
+  blob_sha: ca067aba396fe38c773574739fad3149ac1e2587
+  retrieved: true
+- type: source_file
+  path: serverless-backend/lambda_functions/deleteProject/app.py
+  blob_sha: 06825bb7280f2467b919ec6a64d655dd84dc874e
+  retrieved: true
+- type: source_file
+  path: serverless-backend/lambda_functions/fetchPageCount/app.py
+  blob_sha: d5afb4a0c8c10efb808e74c1e0ab10b769ef5eea
+  retrieved: true
+- type: source_file
+  path: serverless-backend/lambda_functions/fetchProjects/app.py
+  blob_sha: aa676149e67a903d68c25614c64b595ce1419124
+  retrieved: true

@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T16:07:23+00:00'
+evidence_fingerprint: cdc5be9eecd284516fa5555d20af91f33441a56654de9bea98b8071efbe95ac9
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ActivateAzurewithDevOps
+  repository_id: 433564449
+  url: https://github.com/microsoft/ActivateAzurewithDevOps
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-08T20:34:38Z'
+  stars: 4
+  readme_url: https://github.com/microsoft/ActivateAzurewithDevOps/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e145b1626d135de42de19813eee93b01d61ad618
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - Tailspin.SpaceGame.Web/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  - Tailspin.SpaceGame.Web/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  - gulpfile.js
+  - Tailspin.SpaceGame.Web.Tests/DocumentDBRepository_GetItemsAsyncShould.cs
+  repository_tree:
+    status: captured
+    sha: afe8f3152123264cc2066698a6527acfaa6e2b51
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - C#
+    - SCSS
+    - CSS
+    - Bicep
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - gulp
+    - gulp-clean-css
+    - gulp-concat
+    - gulp-uglify
+    - node-sass
+    - rimraf
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Tailspin.SpaceGame.Web/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js,
+    Tailspin.SpaceGame.Web/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js, gulpfile.js,
+    Tailspin.SpaceGame.Web.Tests/DocumentDBRepository_GetItemsAsyncShould.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ActivateAzurewithDevOps/blob/main/README.md
+  path: README.md
+  blob_sha: e145b1626d135de42de19813eee93b01d61ad618
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 7c831bf3f602e2dd5999936be84bda92ecfaa33a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 19814
+    C#: 18904
+    SCSS: 4579
+    CSS: 3812
+    Bicep: 2072
+    JavaScript: 1515
+- type: Git tree
+  status: captured
+  sha: afe8f3152123264cc2066698a6527acfaa6e2b51
+  truncated: false
+- type: source_file
+  path: Tailspin.SpaceGame.Web/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: 6af3efad07803f24e47c9255afd95ac702eebe37
+  retrieved: true
+- type: source_file
+  path: Tailspin.SpaceGame.Web/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  blob_sha: 5f6e039b62e1c1c9f6583a11608bdc8ec8bf9d6c
+  retrieved: true
+- type: source_file
+  path: gulpfile.js
+  blob_sha: b2cf3b28707232cdfbe5133c627bfffd02725dd4
+  retrieved: true
+- type: source_file
+  path: Tailspin.SpaceGame.Web.Tests/DocumentDBRepository_GetItemsAsyncShould.cs
+  blob_sha: a366a8f898aa116684327f1fd68c62a3babf9490
+  retrieved: true

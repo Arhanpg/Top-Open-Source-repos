@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T16:09:47+00:00'
+evidence_fingerprint: 1aff5b98f11393d659aea017eeed0766c599f32f66a2a91a3603f18656795097
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/THRONE
+  repository_id: 952772593
+  url: https://github.com/amazon-science/THRONE
+  description: Code release for THRONE, a CVPR 2024 paper on measuring object hallucinations in LVLM generated text.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-13T21:41:54Z'
+  stars: 6
+  readme_url: https://github.com/amazon-science/THRONE/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 219e5576bec57a78ad315a2d39fc1ef0a4663b96
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - throne/evaluated_models.py
+  - throne/scripts/one-click.sh
+  - throne/throne_aqa_evaluation.py
+  - throne/throne_constants.py
+  repository_tree:
+    status: captured
+    sha: 787a9a42f77565e9c303bbd0b257f43d73adcbee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This code implements a benchmark for evaluating object hallucination in free-form response outputs of
+    VLM models.\ THRONE aims to be a comprehensive and flexible benchmark for un-guided free-response generations.
+    \ This is based on Prannay Kaul''s intern project published at CVPR 2024 \ with the Title of ***THRONE: An Object-based
+    Hallucination Benchmark for the Free-form Generations of Large Vision-Language Models***'
+  why_used: Code release for THRONE, a CVPR 2024 paper on measuring object hallucinations in LVLM generated text.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - decord
+    - einops
+    - ftfy
+    - iopath
+    - numpy
+    - omegaconf
+    - opencv-python
+    - pandas
+    - peft
+    - pillow
+    - pycocotools
+    - regex
+    - scikit-image
+    - sentencepiece
+    - timm
+    - torch
+    - torchvision
+    - transformers
+    - visual-genome
+    - wandb
+    - webdataset
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: throne/evaluated_models.py,
+    throne/scripts/one-click.sh, throne/throne_aqa_evaluation.py, throne/throne_constants.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/THRONE/blob/main/README.md
+  path: README.md
+  blob_sha: 219e5576bec57a78ad315a2d39fc1ef0a4663b96
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6483c6f244d291ab912175094dcc55f5573796b8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 45178
+    Shell: 7540
+- type: Git tree
+  status: captured
+  sha: 787a9a42f77565e9c303bbd0b257f43d73adcbee
+  truncated: false
+- type: source_file
+  path: throne/evaluated_models.py
+  blob_sha: a996a5c9613a9828f6c78b4495c33ee0dc9d693a
+  retrieved: true
+- type: source_file
+  path: throne/scripts/one-click.sh
+  blob_sha: 4043f297c46024994ccc0b95f57c34421394bb31
+  retrieved: true
+- type: source_file
+  path: throne/throne_aqa_evaluation.py
+  blob_sha: 07daafaba7bd3fbe9211f3e59f9c95581a73e92b
+  retrieved: true
+- type: source_file
+  path: throne/throne_constants.py
+  blob_sha: 49656cfb9d588c7f2512150eb310a51be3dd1fbd
+  retrieved: true

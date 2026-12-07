@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T21:57:45+00:00
+- Captured: 2026-12-07T11:53:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,16 +64,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 13,313,350 |
+| Python | 13,454,288 |
 | Cuda | 1,695,256 |
 | C++ | 1,066,949 |
-| JavaScript | 78,286 |
-| Shell | 72,361 |
+| JavaScript | 81,676 |
+| Shell | 72,506 |
 | Standard ML | 18,400 |
 | C | 12,606 |
 | CSS | 11,663 |
+| HTML | 8,468 |
 | CMake | 8,023 |
-| HTML | 7,421 |
 | Dockerfile | 1,558 |
 
 ## Build and dependency manifest paths
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 548
+- Stars at capture: 549
 - Forks at capture: 72
-- Last updated: 2026-11-28T11:51:06Z
-- Last pushed: 2026-11-26T06:45:01Z
+- Last updated: 2026-11-30T10:17:11Z
+- Last pushed: 2026-12-04T09:16:31Z
 - Topics: efficiency, interactive, video-models, world-models
 
 ## Required manual review

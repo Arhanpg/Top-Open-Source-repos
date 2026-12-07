@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T15:57:07+00:00'
+evidence_fingerprint: 460d3ec89cce059e329f15d38728305e77a4ec10b9abf97a41bec629a2d40fed
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/epep
+  repository_id: 203736612
+  url: https://github.com/PaddlePaddle/epep
+  description: Easy & Effective Application Framework for PaddlePaddle
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-07-04T06:44:41Z'
+  stars: 34
+  readme_url: https://github.com/PaddlePaddle/epep/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a1e6ba188b9232b6964fb4767c71b3eb3782a32e
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - frame/core/__init__.py
+  - frame/core/base_frame.py
+  - frame/core/cpu_predictor.py
+  - frame/core/cpu_trainer.py
+  repository_tree:
+    status: captured
+    sha: 01cee8556534f6ba882942a964bfa6bb1844750b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**EPEP** is an Application Framework for PaddlePaddle, to make everyone can easily learn and use. 目前已经被广泛应用在百度内部业务，显著提升单机CPU,
+    单机GPU, 多机多卡的模型迭代效率'
+  why_used: Easy & Effective Application Framework for PaddlePaddle
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - nltk
+    - pyzmq
+    - scikit-learn
+    - sentencepiece
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: frame/core/__init__.py,
+    frame/core/base_frame.py, frame/core/cpu_predictor.py, frame/core/cpu_trainer.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/epep/blob/master/README.md
+  path: README.md
+  blob_sha: a1e6ba188b9232b6964fb4767c71b3eb3782a32e
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 70d126890d92814ac81aa64ae7df01a157ee1144
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 110725
+    Shell: 29548
+- type: Git tree
+  status: captured
+  sha: 01cee8556534f6ba882942a964bfa6bb1844750b
+  truncated: false
+- type: source_file
+  path: frame/core/__init__.py
+  blob_sha: deab3b4e6d3ac1f239fd48a6dab5d818558251e1
+  retrieved: true
+- type: source_file
+  path: frame/core/base_frame.py
+  blob_sha: 75750bcb750a201f8befb439e78ca012085d978c
+  retrieved: true
+- type: source_file
+  path: frame/core/cpu_predictor.py
+  blob_sha: a71f5879cd85144ed3b6d03a0826131761e45076
+  retrieved: true
+- type: source_file
+  path: frame/core/cpu_trainer.py
+  blob_sha: 27b4370af0e5279b53a24a14e012cc116ea07030
+  retrieved: true

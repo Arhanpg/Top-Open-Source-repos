@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:50:26+00:00
+- Generated: 2026-12-07T15:59:00+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: 10-byom-oss-llm-ai-core/byom-oss-llm-code/infinity-emb/Dockerfile, 10-byom-oss-llm-ai-core/byom-oss-llm-code/llama.cpp/Dockerfile, 10-byom-oss-llm-ai-core/byom-oss-llm-code/local-ai/Dockerfile, 10-byom-oss-llm-ai-core/byom-oss-llm-code/ollama/Dockerfile, 10-byom-oss-llm-ai-core/byom-oss-llm-code/transformer/Dockerfile, 10-byom-oss-llm-ai-core/byom-oss-llm-code/vllm/Dockerfile
 - Sampled source files: 01-social-media-citizen-reporting-genai-hub/python_app/app/server.py, 10-byom-oss-llm-ai-core/byom-oss-llm-code/transformer/app/server.py, 01-social-media-citizen-reporting-genai-hub/orchestrator/srv/server.js, 02-embedding-business-context-vector-engine/cap-app/api/srv/server.js
 - Git tree state: captured
-- Evidence fingerprint: 096e7db0b5bb02757194a2ecc0f0fc9d3107d920c8d47e327f8e7a752b0b6157
+- Evidence fingerprint: ddc9959e4cbd10cd1ac0c481d8166e3cc3be40a3ab1b4a53ec307fcc8142b39d
 
 ## Unverified / unknown
 

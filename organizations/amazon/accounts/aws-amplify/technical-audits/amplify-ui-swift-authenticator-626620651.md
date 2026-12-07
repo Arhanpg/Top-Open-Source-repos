@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:18:31+00:00
+- Generated: 2026-12-07T16:00:27+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: Package.swift, Sources/Authenticator/Authenticator.swift, Sources/Authenticator/Configuration/AmplifyConfiguration.swift, Sources/Authenticator/Configuration/AuthenticatorOptions.swift
 - Git tree state: captured
-- Evidence fingerprint: 0d0cfb386ac10c8e51a03b57286e4163fc36312f5a5c0eeb2fa1cb077b04c00c
+- Evidence fingerprint: 775c5a69785266970f8f820be9226970811b0b6ef36b427dd4eb9dad8eec77fa
 
 ## Unverified / unknown
 

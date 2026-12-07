@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azapi-avm-res-network-networksecurityperimeter](https://github.com/Azure/terraform-azapi-avm-res-network-networksecurityperimeter)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azapi-avm-res-network-networksecurityperimeter/blob/main/README.md)
-- README blob SHA: 6e82bcc827534602d624889f5c8009eb26ac3d76
-- README bytes captured: 16507
+- README blob SHA: 61cefc2e4c81c5c829a341f4204230d747b04d68
+- README bytes captured: 45395
 - README truncated at capture limit: False
 - Repository ID: 1192508357
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T08:04:19+00:00
+- Captured: 2026-12-07T14:46:33+00:00
 
 ### Short excerpt (up to 300 words)
 
-> The module supports: Creating To use this module The following requirements are This module is used
+> The module supports: Creating To use this module Root locks follow children/extensions; This module is used
 
 ### README headings
 
@@ -35,32 +35,32 @@ This is repository-owner metadata, not an independently verified technical summa
 - Features
 - Usage
 - Example - Network Security Perimeter with a Profile and Access Rules
-- Upgrading from 0.1.0
+- Compatibility and operational limits
+- Extension ownership and inheritance
+- Lock staging requirements
+- Upgrading existing deployments
 - Requirements
 - Resources
 - Required Inputs
 - <a name="input_location"></a> [location](#input\_location)
 - <a name="input_name"></a> [name](#input\_name)
-- <a name="input_resource_group_name"></a> [resource\_group\_name](#input\_resource\_group\_name)
+- <a name="input_parent_id"></a> [parent\_id](#input\_parent\_id)
 - Optional Inputs
 - <a name="input_access_rules"></a> [access\_rules](#input\_access\_rules)
 - <a name="input_enable_telemetry"></a> [enable\_telemetry](#input\_enable\_telemetry)
+- <a name="input_ignore_body_changes"></a> [ignore\_body\_changes](#input\_ignore\_body\_changes)
 - <a name="input_link_references"></a> [link\_references](#input\_link\_references)
 - <a name="input_links"></a> [links](#input\_links)
 - <a name="input_lock"></a> [lock](#input\_lock)
 - <a name="input_profiles"></a> [profiles](#input\_profiles)
 - <a name="input_resource_associations"></a> [resource\_associations](#input\_resource\_associations)
+- <a name="input_resource_types"></a> [resource\_types](#input\_resource\_types)
+- <a name="input_retry"></a> [retry](#input\_retry)
 - <a name="input_role_assignments"></a> [role\_assignments](#input\_role\_assignments)
 - <a name="input_tags"></a> [tags](#input\_tags)
+- <a name="input_timeouts"></a> [timeouts](#input\_timeouts)
 - Outputs
 - <a name="output_access_rules"></a> [access\_rules](#output\_access\_rules)
-- <a name="output_link_references"></a> [link\_references](#output\_link\_references)
-- <a name="output_links"></a> [links](#output\_links)
-- <a name="output_name"></a> [name](#output\_name)
-- <a name="output_profiles"></a> [profiles](#output\_profiles)
-- <a name="output_resource"></a> [resource](#output\_resource)
-- <a name="output_resource_associations"></a> [resource\_associations](#output\_resource\_associations)
-- <a name="output_resource_id"></a> [resource\_id](#output\_resource\_id)
 
 ## README section evidence excerpts
 
@@ -74,9 +74,9 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > To use this module
 
-### Technology and requirements: Requirements
+### Technology and requirements: Lock staging requirements
 
-> The following requirements are
+> Root locks follow children/extensions;
 
 ### Limitations and security: Azure Network Security Perimeter Module
 
@@ -88,7 +88,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 49,046 |
+| HCL | 258,066 |
+| PowerShell | 25,278 |
 
 ## Build and dependency manifest paths
 
@@ -108,7 +109,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 5
 - Last updated: 2026-11-09T14:58:41Z
-- Last pushed: 2026-11-27T19:05:33Z
+- Last pushed: 2026-12-04T18:50:11Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

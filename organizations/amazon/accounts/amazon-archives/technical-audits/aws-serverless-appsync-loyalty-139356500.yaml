@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T15:59:55+00:00'
+evidence_fingerprint: d35234ac7cb848295feece94191c2e671e58b5e6019c4ea1b8652505c58a7e7e
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-serverless-appsync-loyalty
+  repository_id: 139356500
+  url: https://github.com/amazon-archives/aws-serverless-appsync-loyalty
+  description: 'Unicorn Loyalty: E-Commerce Serverless GraphQL Loyalty Sample App'
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-02-07T21:56:06Z'
+  stars: 116
+  readme_url: https://github.com/amazon-archives/aws-serverless-appsync-loyalty/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f53a221fda8e8ca76e2d070393dcc58b073c5d6f
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/App.js
+  - src/index.js
+  - sam/UnicornLoyalty/index.js
+  - src/App.test.js
+  repository_tree:
+    status: captured
+    sha: 75ee99736d7d86fa129d26ff584a78a735888bcc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Unicorn Loyalty is a new startup that provides fantastic unicorns for customers. The business just started
+    and it's giving away 1000 Unicoin Points for new customers to purchase the unicorns available on inventory.
+  why_used: 'Unicorn Loyalty: E-Commerce Serverless GraphQL Loyalty Sample App'
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-amplify
+    - aws-amplify-react
+    - bootstrap
+    - react
+    - react-dom
+    - react-scripts
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/App.js, src/index.js,
+    sam/UnicornLoyalty/index.js, src/App.test.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-serverless-appsync-loyalty/blob/master/README.md
+  path: README.md
+  blob_sha: f53a221fda8e8ca76e2d070393dcc58b073c5d6f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 87431e24819366bd77c1968669abd5a03829cb0b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 18944
+    HTML: 1596
+    CSS: 506
+- type: Git tree
+  status: captured
+  sha: 75ee99736d7d86fa129d26ff584a78a735888bcc
+  truncated: false
+- type: source_file
+  path: src/App.js
+  blob_sha: b8fcf52a79db2fe76cb89d9e4171abe30feccd40
+  retrieved: true
+- type: source_file
+  path: src/index.js
+  blob_sha: 167f309cd68371ea4704f46d4f2f9b74327e2684
+  retrieved: true
+- type: source_file
+  path: sam/UnicornLoyalty/index.js
+  blob_sha: 60b26b74cc7f0fd3abe53d0fc569c9b56c39ae81
+  retrieved: true
+- type: source_file
+  path: src/App.test.js
+  blob_sha: a754b201bf9c6caf5271293588189fb4210f99d1
+  retrieved: true

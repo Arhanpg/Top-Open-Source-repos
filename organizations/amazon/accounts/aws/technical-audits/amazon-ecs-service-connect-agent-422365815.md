@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T18:51:18+00:00
+- Generated: 2026-12-07T15:49:53+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: age
 - Manifests: agent/go.mod, agent/Makefile, agent/vendor/github.com/aws/smithy-go/Makefile, agent/vendor/github.com/gorilla/mux/Makefile, agent/vendor/github.com/hashicorp/go-retryablehttp/Makefile, agent/vendor/github.com/jmespath/go-jmespath/Makefile
 - Sampled source files: agent/server/agent_http_server.go, agent/agent.go, agent/agent_test.go, agent/client/agent_http_client.go
 - Git tree state: captured
-- Evidence fingerprint: cd2e711ab451050be3303ad033acf152669878ef93da97e8ff2e918984a8e2f2
+- Evidence fingerprint: acb476026fea84d84ad8dd919938c092570d7b438bdc174060c7fef8619ced41
 
 ## Unverified / unknown
 

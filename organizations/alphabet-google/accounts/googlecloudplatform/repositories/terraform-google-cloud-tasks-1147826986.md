@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/terraform-google-cloud-tasks](https://github.com/GoogleCloudPlatform/terraform-google-cloud-tasks)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/terraform-google-cloud-tasks/blob/main/README.md)
-- README blob SHA: be5557ceb39b50391dc2f660ad54ee1fa08f751c
-- README bytes captured: 5086
+- README blob SHA: d70a42869662fe7d1bc740b74179cd0e8affe84c
+- README bytes captured: 5084
 - README truncated at capture limit: False
 - Repository ID: 1147826986
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:32:55+00:00
+- Captured: 2026-12-07T12:44:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,8 +69,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 15,201 |
-| Go | 5,418 |
+| HCL | 15,389 |
+| Go | 4,855 |
 | Makefile | 3,611 |
 
 ## Build and dependency manifest paths
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2
-- Forks at capture: 4
-- Last updated: 2026-09-08T17:39:08Z
-- Last pushed: 2026-09-08T17:34:10Z
+- Stars at capture: 3
+- Forks at capture: 5
+- Last updated: 2026-12-04T12:12:53Z
+- Last pushed: 2026-12-04T13:10:25Z
 - Topics: cft-terraform
 
 ## Required manual review

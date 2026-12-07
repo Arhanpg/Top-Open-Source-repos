@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T01:30:02+00:00
+- Captured: 2026-12-07T13:34:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 103
 - Forks at capture: 43
 - Last updated: 2026-11-09T22:42:51Z
-- Last pushed: 2026-11-16T20:59:22Z
+- Last pushed: 2026-12-01T08:14:40Z
 - Topics: action, actions, azure, github-action, github-actions, k8s, kubeconfig, kubernetes
 
 ## Required manual review

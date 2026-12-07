@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:57:38+00:00
+- Generated: 2026-12-07T16:12:29+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, package.json, jax-inference-offloading/pyproject.toml, jax-inference-offloading/setup.py, .github/triage/pyproject.toml, .github/container/nsys_jax/pyproject.toml
 - Sampled source files: .github/triage/jax_toolbox_triage/main.py, .github/actions/eks-jobset/read-pod-exit-code.sh, .github/actions/with-post-step/main.js, .github/container/alphafold_files/af3_inference_benchmark.py
 - Git tree state: captured
-- Evidence fingerprint: da61f0088899c98a2d3299242f9f073d933fc085cee60ea6de81c0ff9af03f92
+- Evidence fingerprint: e182ffc4bdb222606ba40aca8c96f5f28c612052826560520a7e6fb5f17978b6
 
 ## Unverified / unknown
 

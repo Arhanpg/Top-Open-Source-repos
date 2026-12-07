@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/Megatron-LM/blob/main/README.md)
-- README blob SHA: deac1231bd747256eea778b021200265c3a9455e
-- README bytes captured: 8633
+- README blob SHA: d21d0971cb5163bf692a3f5e87f9b30d747c1ecc
+- README bytes captured: 8905
 - README truncated at capture limit: False
 - Repository ID: 176982014
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:54:28+00:00
+- Captured: 2026-12-07T12:45:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,8 +60,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 35,366,271 |
-| Shell | 113,290 |
+| Python | 40,665,706 |
+| Shell | 143,423 |
 | Standard ML | 41,341 |
 | C++ | 35,692 |
 | Cuda | 4,420 |
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 18581
-- Forks at capture: 4802
-- Last updated: 2026-11-29T07:53:25Z
-- Last pushed: 2026-11-29T07:17:12Z
+- Stars at capture: 18629
+- Forks at capture: 4830
+- Last updated: 2026-12-06T06:54:32Z
+- Last pushed: 2026-12-06T07:14:30Z
 - Topics: large-language-models, model-para, transformers
 
 ## Required manual review

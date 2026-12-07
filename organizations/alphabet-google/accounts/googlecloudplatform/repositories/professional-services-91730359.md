@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/professional-services](https://github.com/GoogleCloudPlatform/professional-services)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/professional-services/blob/main/README.md)
-- README blob SHA: 70417b7c836f157ca407492ece48feff1a42811f
-- README bytes captured: 53936
+- README blob SHA: b5295a205cf5dee60112bfb50c07c74c5102fbc2
+- README bytes captured: 54128
 - README truncated at capture limit: False
 - Repository ID: 91730359
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:22:50+00:00
+- Captured: 2026-12-07T12:02:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Java | 348,297 |
 | Shell | 235,156 |
 | TypeScript | 166,924 |
-| C# | 117,994 |
+| C# | 116,545 |
 | Scala | 102,770 |
 | JavaScript | 100,323 |
 | PLSQL | 64,616 |
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3090
-- Forks at capture: 1472
-- Last updated: 2026-11-19T20:28:18Z
-- Last pushed: 2026-11-24T22:24:37Z
+- Stars at capture: 3096
+- Forks at capture: 1476
+- Last updated: 2026-12-03T13:30:56Z
+- Last pushed: 2026-12-04T22:35:47Z
 - Topics: bigquery, examples, gke, google-cloud-compute, google-cloud-dataflow, google-cloud-ml, google-cloud-platform, solutions, tools
 
 ## Required manual review

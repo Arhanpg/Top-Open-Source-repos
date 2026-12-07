@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T16:11:40+00:00'
+evidence_fingerprint: e221e1b65ec8c341001054b02c8261805fe58f3654051479c8e268f4dadc46e6
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/flux
+  repository_id: 902731389
+  url: https://github.com/PaddlePaddle/flux
+  description: A fast communication-overlapping library for tensor parallelism on GPUs.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2025-03-04T08:13:00Z'
+  stars: 1
+  readme_url: https://github.com/PaddlePaddle/flux/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 84394d698576d2f044542343acc9f7562b0ca66b
+  manifest_paths:
+  - CMakeLists.txt
+  - setup.py
+  - pynvshmem/CMakeLists.txt
+  - src/CMakeLists.txt
+  - src/all_gather/CMakeLists.txt
+  - src/comm_none/CMakeLists.txt
+  source_files_inspected:
+  - pynvshmem/src/functions.cpp
+  - pynvshmem/src/module.cpp
+  - src/all_gather/all_gather_swizzle.hpp
+  - src/all_gather/gemm_v2_ag_kernel.hpp
+  repository_tree:
+    status: captured
+    sha: 6ef541ac34352b9dc243a0ddbea7668d84e16b56
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Flux is a fast communication-overlapping library for tensor parallelism on GPUs.
+  why_used: A fast communication-overlapping library for tensor parallelism on GPUs.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - Python
+    - CMake
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pynvshmem/src/functions.cpp,
+    pynvshmem/src/module.cpp, src/all_gather/all_gather_swizzle.hpp, src/all_gather/gemm_v2_ag_kernel.hpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/flux/blob/main/README.md
+  path: README.md
+  blob_sha: 84394d698576d2f044542343acc9f7562b0ca66b
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 3d94233baf3f2b66717a3af1fe8dd293a7d47ba9
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 156c4726a8813f44bd37505cea1db113f79b62d3
+  retrieved: true
+- type: manifest
+  path: pynvshmem/CMakeLists.txt
+  blob_sha: f14004fa0b6f897ce7e7b16d6ec6c5bcfcad5945
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: b0b33f19e9caf3a8c8e868f78cadb7a6402bbd00
+  retrieved: true
+- type: manifest
+  path: src/all_gather/CMakeLists.txt
+  blob_sha: b5e481db4543e28ecde5bf2eab73c6e9e8a95cbf
+  retrieved: true
+- type: manifest
+  path: src/comm_none/CMakeLists.txt
+  blob_sha: 96ade07178c13a0a7a4875ab067514851eb82227
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 873076
+    Cuda: 648061
+    Python: 156509
+    CMake: 15615
+    Shell: 9907
+    C: 6682
+- type: Git tree
+  status: captured
+  sha: 6ef541ac34352b9dc243a0ddbea7668d84e16b56
+  truncated: false
+- type: source_file
+  path: pynvshmem/src/functions.cpp
+  blob_sha: ed5599e57fc29802ecd3ef74fa43852a5503bfe0
+  retrieved: true
+- type: source_file
+  path: pynvshmem/src/module.cpp
+  blob_sha: 2c8c9be25707a7e786c445f5e02280395581af59
+  retrieved: true
+- type: source_file
+  path: src/all_gather/all_gather_swizzle.hpp
+  blob_sha: 578875c135b5435d5f125412534c25aec7cfe812
+  retrieved: true
+- type: source_file
+  path: src/all_gather/gemm_v2_ag_kernel.hpp
+  blob_sha: 5aceef209fb03af5f374fcfbdced2d7f3d0ac022
+  retrieved: true

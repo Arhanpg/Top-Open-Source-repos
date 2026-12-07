@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/smart-on-fhir](https://github.com/GoogleCloudPlatform/smart-on-fhir)
 - Default branch: master
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/smart-on-fhir/blob/master/README.md)
-- README blob SHA: 8ca29888bc637959401bc7b0106eb0fb2cd57c29
-- README bytes captured: 10436
+- README blob SHA: bc94b62396c52caf76dca756a02d50434db5cfab
+- README bytes captured: 16594
 - README truncated at capture limit: False
 - Repository ID: 312050759
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T17:10:55+00:00
+- Captured: 2026-12-07T12:31:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -40,6 +40,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Deployment
 - GAE Flex Deployment
 - GKE Deployment
+- Service account permissions
+- Existing deployments
 - Manual Proxy Test
 - Optional feature
 - Use cache to improve opaque access token validation performance
@@ -62,9 +64,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 101,828 |
-| HCL | 45,616 |
-| Shell | 10,471 |
+| Go | 110,672 |
+| HCL | 47,683 |
+| Shell | 15,011 |
 | HTML | 4,439 |
 | Go Template | 3,486 |
 | Dockerfile | 713 |
@@ -88,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 2
 - Last updated: 2026-09-02T09:58:47Z
-- Last pushed: 2026-09-02T09:58:43Z
+- Last pushed: 2026-12-04T11:18:50Z
 - Topics: Not supplied
 
 ## Required manual review

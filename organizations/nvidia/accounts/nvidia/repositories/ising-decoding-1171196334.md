@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/Ising-Decoding](https://github.com/NVIDIA/Ising-Decoding)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/Ising-Decoding/blob/main/README.md)
-- README blob SHA: 536cd10824fc401b3f2091faeade2c0a54509b71
-- README bytes captured: 61155
+- README blob SHA: 88ec9aaf2ca79109b1202a2debea917eb066d684
+- README bytes captured: 68256
 - README truncated at capture limit: False
 - Repository ID: 1171196334
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:21:44+00:00
+- Captured: 2026-12-07T12:15:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,474,266 |
+| Python | 2,483,218 |
 | Jupyter Notebook | 1,818,307 |
 | Shell | 53,981 |
 | Dockerfile | 2,647 |
@@ -104,10 +104,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 124
-- Forks at capture: 54
-- Last updated: 2026-11-22T14:50:22Z
-- Last pushed: 2026-11-23T23:37:19Z
+- Stars at capture: 125
+- Forks at capture: 53
+- Last updated: 2026-12-01T03:34:13Z
+- Last pushed: 2026-12-02T18:13:08Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-ptn-commercial-marketplace](https://github.com/Azure/terraform-azurerm-avm-ptn-commercial-marketplace)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-ptn-commercial-marketplace/blob/main/README.md)
-- README blob SHA: faabd833bf61fe72e4b1029f7b1a4b64d2e59990
-- README bytes captured: 23297
+- README blob SHA: d279432a2269669ac5105ac085aa281d581bacf9
+- README bytes captured: 23139
 - README truncated at capture limit: False
 - Repository ID: 1192878943
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T15:01:00+00:00
+- Captured: 2026-12-07T15:27:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 59,313 |
+| HCL | 59,059 |
 | PowerShell | 16,633 |
 | Shell | 14,538 |
 
@@ -106,7 +106,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 4
 - Last updated: 2026-11-09T13:13:57Z
-- Last pushed: 2026-11-27T17:06:05Z
+- Last pushed: 2026-12-04T17:07:59Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

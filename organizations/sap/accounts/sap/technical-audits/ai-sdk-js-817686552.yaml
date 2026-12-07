@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-30T16:19:23+00:00'
-evidence_fingerprint: 5baf390cd6f64e6212662da9ec89787e3c4ed11de03ad42cfea2cdba7010d84f
+generated_at: '2026-12-07T16:03:32+00:00'
+evidence_fingerprint: 4ecddb2d3c96fad2e9292f44ecf39b3ec1dcbec8fc031dfd9a1325dfb3fa459c
 repository_metadata:
   company: SAP
   account: SAP
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-29T04:38:56Z'
-  stars: 131
+  pushed_at: '2026-12-06T04:50:23Z'
+  stars: 132
   readme_url: https://github.com/SAP/ai-sdk-js/blob/main/README.md
   readme_path: README.md
   readme_sha: 9396cf67826b260351af776eedb95c8b5580fcbf
@@ -34,7 +34,7 @@ repository_metadata:
   - packages/ai-api/src/utils/index.ts
   repository_tree:
     status: captured
-    sha: 8663904e981b4ac6d395961b33ad9e87be6a0350
+    sha: 5e4ead128aefcbd4503853e3b880a4ee4d0becc6
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -70,6 +70,7 @@ analysis:
     - '@sap-ai-sdk/orchestration'
     - '@sap-ai-sdk/prompt-registry'
     - '@sap-ai-sdk/rpt'
+    - '@sap-ai-sdk/tabpfn'
     - '@sap-ai-sdk/tabular-orchestration'
     - '@sap-cloud-sdk/connectivity'
     - '@sap-cloud-sdk/generator-common'
@@ -135,7 +136,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 576e08928fe66d770d0693dd421c3227a82b74fd
+  blob_sha: 3d4dd4797971ce6e3ee85f169a3aedd143f1b199
   retrieved: true
 - type: manifest
   path: sample-cap/package.json
@@ -143,29 +144,29 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: sample-code/package.json
-  blob_sha: 3b3c4ead801d47ecd047e358956bde5a7beb905b
+  blob_sha: 0d83162dbc902816a07f1d23a6cfbfd1867b6d99
   retrieved: true
 - type: manifest
   path: packages/ai-api/package.json
-  blob_sha: 2788f185bb218355072eb0f0398a3b7c159b942c
+  blob_sha: ced5978be0e78ca7369d9c2ffdf8f68805afb7bc
   retrieved: true
 - type: manifest
   path: packages/context-registry/package.json
-  blob_sha: 05a9c1bdc73786819fb318c11cfd08ffcf47751e
+  blob_sha: 90b45b5d243d8626c542d2a3cdead86c3180a727
   retrieved: true
 - type: manifest
   path: packages/core/package.json
-  blob_sha: 5cf8164db03479e79077a91a1da403fff4279a42
+  blob_sha: d4523ef29f36d9b56cfc3cfcc06f55dbd99dacee
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 2576374
+    TypeScript: 2704405
     HTML: 45109
-    JavaScript: 8488
+    JavaScript: 8762
     CAP CDS: 754
 - type: Git tree
   status: captured
-  sha: 8663904e981b4ac6d395961b33ad9e87be6a0350
+  sha: 5e4ead128aefcbd4503853e3b880a4ee4d0becc6
   truncated: false
 - type: source_file
   path: packages/ai-api/src/client/AI_CORE_API/index.ts
@@ -177,9 +178,9 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: packages/ai-api/src/index.ts
-  blob_sha: b5606d8f78623ce655eca112617694b3ee1952cd
+  blob_sha: 5fa2e8149bb165e58afee13c37ac5919c224facd
   retrieved: true
 - type: source_file
   path: packages/ai-api/src/utils/index.ts
-  blob_sha: bfcaed55381f3cb225bbffb4acd6708b9240d591
+  blob_sha: f5ed35bbd3d8ce612c75c82fb220a5803980d76e
   retrieved: true

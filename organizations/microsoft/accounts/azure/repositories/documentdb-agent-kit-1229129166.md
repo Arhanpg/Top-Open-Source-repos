@@ -6,8 +6,8 @@
 - Repository: [Azure/documentdb-agent-kit](https://github.com/Azure/documentdb-agent-kit)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/documentdb-agent-kit/blob/main/README.md)
-- README blob SHA: c626d46f2961c2f1fae7973468a9bd263fbbbcbd
-- README bytes captured: 9882
+- README blob SHA: 03580d451cc874e2c48d644f32933f6c7ade8e70
+- README bytes captured: 10041
 - README truncated at capture limit: False
 - Repository ID: 1229129166
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T22:19:19+00:00
+- Captured: 2026-12-07T12:56:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,9 +71,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 316,183 |
+| Python | 334,671 |
 | Shell | 183,283 |
-| JavaScript | 96,737 |
+| JavaScript | 101,447 |
 | PowerShell | 27,121 |
 | Dockerfile | 9,194 |
 
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - compat/package.json (capture: captured) — dependency clues: mongodb
 - evals/package.json (capture: captured) — dependency clues: @microsoft/vally-cli
-- testing/requirements.txt (capture: captured) — dependency clues: pytest, pytest-timeout, pyyaml
+- testing/requirements.txt (capture: captured) — dependency clues: pymongo, pytest, pytest-timeout, pyyaml
 - scenarios/ecommerce-advanced/package.json (capture: captured) — dependency clues: mongodb
 - benchmarks/documentdb-sdk-skills/controls/naive-python/requirements.txt (capture: captured) — dependency clues: fastapi, pydantic, pymongo, uvicorn
 - benchmarks/documentdb-sdk-skills/shared/base/Dockerfile (capture: captured)
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 13
 - Last updated: 2026-11-18T08:59:55Z
-- Last pushed: 2026-11-27T21:05:04Z
+- Last pushed: 2026-12-04T23:12:52Z
 - Topics: Not supplied
 
 ## Required manual review

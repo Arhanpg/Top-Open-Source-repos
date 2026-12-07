@@ -6,8 +6,8 @@
 - Repository: [google/ground-platform](https://github.com/google/ground-platform)
 - Default branch: master
 - README: [Open upstream README](https://github.com/google/ground-platform/blob/master/README.md)
-- README blob SHA: efc74b97cd1ee35343442d037e0b88e1b979290d
-- README bytes captured: 6726
+- README blob SHA: 63c11dd8c4c73b25506d63f6cd163b2b507884e5
+- README bytes captured: 8846
 - README truncated at capture limit: False
 - Repository ID: 131027760
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T10:42:51+00:00
+- Captured: 2026-12-07T14:16:34+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This repo contains Ground's
+> This repo contains Ground's Node.js **22** Java JDK
 
 ### README headings
 
@@ -35,7 +35,11 @@ This is repository-owner metadata, not an independently verified technical summa
 - About this repository
 - Contributing guidelines
 - Quick start
+- Requirements
 - One time setup
+- Linux
+- macOS
+- Windows
 - Build and run locally
 - Running the web app locally using dev Firebase
 - Deploy
@@ -50,19 +54,22 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > This repo contains Ground's
 
+### Technology and requirements: Requirements
+
+> Node.js **22** Java JDK
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,229,417 |
-| HTML | 118,005 |
+| TypeScript | 1,236,129 |
+| HTML | 118,261 |
 | SCSS | 96,802 |
-| JavaScript | 77,977 |
+| JavaScript | 84,625 |
 | Jupyter Notebook | 37,860 |
 | CSS | 2,274 |
-| Shell | 1,656 |
 
 ## Build and dependency manifest paths
 
@@ -85,9 +92,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 255
-- Forks at capture: 114
-- Last updated: 2026-11-28T06:31:03Z
-- Last pushed: 2026-11-28T22:17:17Z
+- Forks at capture: 116
+- Last updated: 2026-12-04T09:52:45Z
+- Last pushed: 2026-12-06T05:39:26Z
 - Topics: Not supplied
 
 ## Required manual review

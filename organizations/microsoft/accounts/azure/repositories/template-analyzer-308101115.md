@@ -6,8 +6,8 @@
 - Repository: [Azure/template-analyzer](https://github.com/Azure/template-analyzer)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/template-analyzer/blob/main/README.md)
-- README blob SHA: 050706e4ec16f2bb1ab3439a07a2f3c1a97d4854
-- README bytes captured: 8910
+- README blob SHA: daf94444623297ae907528bb0048b3725e1a1714
+- README bytes captured: 10284
 - README truncated at capture limit: False
 - Repository ID: 308101115
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T07:58:44+00:00
+- Captured: 2026-12-07T14:43:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,7 +63,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 704,348 |
+| C# | 736,883 |
 | Bicep | 87,427 |
 
 ## Build and dependency manifest paths
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 145
 - Forks at capture: 48
 - Last updated: 2026-11-24T23:05:42Z
-- Last pushed: 2026-11-25T16:30:23Z
+- Last pushed: 2026-12-02T18:32:24Z
 - Topics: Not supplied
 
 ## Required manual review

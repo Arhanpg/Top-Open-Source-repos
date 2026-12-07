@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T16:05:30+00:00'
+evidence_fingerprint: f6d5edf3727d3214b4babd5a72cd764e3f376ea9cd6e65a6992d823fbf1de8b3
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/cloudformation-cli-java-plugin-testing-support
+  repository_id: 252536930
+  url: https://github.com/aws-cloudformation/cloudformation-cli-java-plugin-testing-support
+  description: Testing Framework for the CloudFormation Provider Development Toolkit Java Plugin allows you to autogenerate
+    java code based on an input schema.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-26T21:37:53Z'
+  stars: 3
+  readme_url: https://github.com/aws-cloudformation/cloudformation-cli-java-plugin-testing-support/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1ca143e4f6fec0d2e6ae24fb163ded9632fb6aad
+  manifest_paths:
+  - pom.xml
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: d772723a666e7c18a8ca65f98382cef272232f90
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This provides an easier foundation for testing handlers for CRUD along with integated support for KMS.
+    Developers can easily write sequence of CRUD lifecycle test with expectations and will be tested. There is also
+    a mock based test based for local unit testing.
+  why_used: Testing Framework for the CloudFormation Provider Development Toolkit Java Plugin allows you to autogenerate
+    java code based on an input schema.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - assertj-core
+    - aws-cloudformation-rpdk-java-plugin
+    - aws-core
+    - cloudformation-cli-java-plugin-testing-support
+    - jackson-databind
+    - jacoco-maven-plugin
+    - junit-jupiter
+    - kms
+    - lombok
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-resources-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - nexus-staging-maven-plugin
+    - slf4j-api
+    - sts
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/cloudformation-cli-java-plugin-testing-support/blob/master/README.md
+  path: README.md
+  blob_sha: 1ca143e4f6fec0d2e6ae24fb163ded9632fb6aad
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 34fd38efef6a7236be927aa49d4a2edbc64b27c7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 63609
+- type: Git tree
+  status: captured
+  sha: d772723a666e7c18a8ca65f98382cef272232f90
+  truncated: false

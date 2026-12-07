@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-07T02:25:00+00:00
+Updated: 2026-12-07T16:15:59+00:00
 
 ## Status counts
 
-- evidence_only: 126
+- evidence_only: 132
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -131,6 +131,12 @@ Updated: 2026-12-07T02:25:00+00:00
 | aws-sdk-js-apis-17689549 | evidence_only | [aws-sdk-js-apis-17689549.md](aws-sdk-js-apis-17689549.md) | [aws-sdk-js-apis-17689549.yaml](aws-sdk-js-apis-17689549.yaml) |
 | aws-sdk-react-native-63356466 | evidence_only | [aws-sdk-react-native-63356466.md](aws-sdk-react-native-63356466.md) | [aws-sdk-react-native-63356466.yaml](aws-sdk-react-native-63356466.yaml) |
 | aws-sdk-unity-28115387 | evidence_only | [aws-sdk-unity-28115387.md](aws-sdk-unity-28115387.md) | [aws-sdk-unity-28115387.yaml](aws-sdk-unity-28115387.yaml) |
+| aws-sdk-xamarin-24869588 | evidence_only | [aws-sdk-xamarin-24869588.md](aws-sdk-xamarin-24869588.md) | [aws-sdk-xamarin-24869588.yaml](aws-sdk-xamarin-24869588.yaml) |
+| aws-security-benchmark-74407623 | evidence_only | [aws-security-benchmark-74407623.md](aws-security-benchmark-74407623.md) | [aws-security-benchmark-74407623.yaml](aws-security-benchmark-74407623.yaml) |
+| aws-serverless-appsync-loyalty-139356500 | evidence_only | [aws-serverless-appsync-loyalty-139356500.md](aws-serverless-appsync-loyalty-139356500.md) | [aws-serverless-appsync-loyalty-139356500.yaml](aws-serverless-appsync-loyalty-139356500.yaml) |
+| aws-serverless-auth-reference-app-72463633 | evidence_only | [aws-serverless-auth-reference-app-72463633.md](aws-serverless-auth-reference-app-72463633.md) | [aws-serverless-auth-reference-app-72463633.yaml](aws-serverless-auth-reference-app-72463633.yaml) |
+| aws-serverless-codepipeline-serverlessrepo-publish-146154438 | evidence_only | [aws-serverless-codepipeline-serverlessrepo-publish-146154438.md](aws-serverless-codepipeline-serverlessrepo-publish-146154438.md) | [aws-serverless-codepipeline-serverlessrepo-publish-146154438.yaml](aws-serverless-codepipeline-serverlessrepo-publish-146154438.yaml) |
+| aws-serverless-document-scanner-290317622 | evidence_only | [aws-serverless-document-scanner-290317622.md](aws-serverless-document-scanner-290317622.md) | [aws-serverless-document-scanner-290317622.yaml](aws-serverless-document-scanner-290317622.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |

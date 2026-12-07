@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T06:12:31+00:00
+- Captured: 2026-12-07T12:20:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,7 +49,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 297,204 |
-| Go | 196,531 |
+| Go | 197,246 |
 | Starlark | 37,245 |
 | Shell | 5,650 |
 | Dockerfile | 3,781 |
@@ -77,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 98
 - Forks at capture: 54
 - Last updated: 2026-10-20T23:24:46Z
-- Last pushed: 2026-07-02T00:14:02Z
+- Last pushed: 2026-12-01T10:10:12Z
 - Topics: appengine, docker, gcp, google, tools
 
 ## Required manual review

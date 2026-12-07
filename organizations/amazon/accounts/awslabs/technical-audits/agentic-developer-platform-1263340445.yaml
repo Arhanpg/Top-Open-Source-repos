@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T23:06:23+00:00'
-evidence_fingerprint: a56380ccbb2260068c489085fd3dc62d64bd612b25965832fe4cad24dedd1bbc
+generated_at: '2026-12-07T16:06:22+00:00'
+evidence_fingerprint: 72820edb305f945f81121810f9206da8dfeebd9bd2c521c6d47587ee41b81b3d
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-23T11:43:37Z'
-  stars: 9
+  pushed_at: '2026-12-03T07:06:09Z'
+  stars: 13
   readme_url: https://github.com/awslabs/agentic-developer-platform/blob/main/README.md
   readme_path: README.md
-  readme_sha: b8da6a71eeb9267b1f5f9aa7e3dbf3dc434a0efc
+  readme_sha: 9cda29d85d958a0dd3f587bc8eee7a6196f9f6b2
   manifest_paths:
   - demos/domain-mri/package.json
   - modules/agent-context/pyproject.toml
@@ -33,16 +33,12 @@ repository_metadata:
   - modules/agent-factory/agent/src/utils/spill/index.ts
   repository_tree:
     status: captured
-    sha: 6dc84438cbd817846726eb2a82e833acc0cbd18a
+    sha: 47bbc570a80b3516ceb6de07cff2162340fbc46d
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: Connect Claude Code, Codex, or Kimi Code through one ADP gateway. Developers sign in with GitHub using
-    short-lived, automatically refreshed credentials. As teams grow, organizations can enforce budgets and rate
-    limits at every level.
-  why_used: Connect Claude Code, Codex, or Kimi Code through one ADP gateway. Developers sign in with GitHub using
-    short-lived, automatically refreshed credentials. As teams grow, organizations can enforce budgets and rate
-    limits at every level.
+  purpose: '---'
+  why_used: '---'
   core_features: []
   technology_stack:
     languages:
@@ -62,8 +58,8 @@ analysis:
     - Java
     - Makefile
     - C
-    - Mako
     - Smarty
+    - Mako
     - Batchfile
     frameworks_and_libraries: []
     dependencies:
@@ -75,8 +71,10 @@ analysis:
     - boto3
     - certifi
     - cryptography
+    - dnspython
     - email-validator
     - fastapi
+    - hiredis
     - httpcore
     - httpx
     - moto
@@ -95,6 +93,9 @@ analysis:
     - respx
     - rfc8785
     - sqlalchemy
+    - tree-sitter
+    - tree-sitter-python
+    - tree-sitter-typescript
     - urllib3
     - uvicorn
     - websockets
@@ -110,15 +111,7 @@ analysis:
     modules/agent-factory/agent/src/invocability-probe/index.ts, modules/agent-factory/agent/src/types/index.ts,
     modules/agent-factory/agent/src/utils/spill/index.ts'
   setup_and_usage: []
-  limitations:
-  - 'Built as a SaaS platform: - **Serve many organizations from one installation.** Manage organizations, departments,
-    teams, users, and memberships in one ADP deployment.'
-  - 'Built as a SaaS platform: - **Keep tenants separate.** Tenant-aware identity, roles, and access checks scope
-    each organization''s users and activity.'
-  - 'Built as a SaaS platform: - **Administer the platform centrally.** Onboard users, manage organization connections,
-    and view agent activity in the admin interface.'
-  - 'Built as a SaaS platform: - **Isolate Bedrock costs by AWS account.** Teams can bring their own AWS accounts.
-    Map a team to a verified account so its model requests are billed there and use that account''s Bedrock quotas.'
+  limitations: []
   unknowns:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
@@ -127,7 +120,7 @@ evidence_sources:
 - type: README
   url: https://github.com/awslabs/agentic-developer-platform/blob/main/README.md
   path: README.md
-  blob_sha: b8da6a71eeb9267b1f5f9aa7e3dbf3dc434a0efc
+  blob_sha: 9cda29d85d958a0dd3f587bc8eee7a6196f9f6b2
   retrieved: true
 - type: manifest
   path: demos/domain-mri/package.json
@@ -135,7 +128,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: modules/agent-context/pyproject.toml
-  blob_sha: f23f22a7e4dc377f6e3b6e65f77bacd823288dba
+  blob_sha: 9e1b756e71dd33e5ff5046190a048efa3c6d7458
   retrieved: true
 - type: manifest
   path: modules/agent-factory/Makefile
@@ -147,36 +140,36 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: modules/gateway/Dockerfile
-  blob_sha: 87e4cfcb7148d62886104e317776059df085470c
+  blob_sha: d376739489f4bd0668745bf92ba5dece863eef5d
   retrieved: true
 - type: manifest
   path: modules/gateway/pyproject.toml
-  blob_sha: 16abd3e1ef5d04ac0d84231551255c3a2ee1981a
+  blob_sha: 3b53eb013808b9b31f0af5a6518af587180a3f41
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 108111765
-    TypeScript: 13674824
-    HCL: 4643321
-    Shell: 2722474
-    Go: 1416203
-    JavaScript: 357068
-    Dockerfile: 228902
-    CSS: 93515
-    PLpgSQL: 74416
-    HTML: 60525
+    Python: 132802691
+    TypeScript: 15916527
+    HCL: 5384336
+    Shell: 2830198
+    Go: 1790473
+    JavaScript: 439012
+    Dockerfile: 245117
+    CSS: 137870
+    PLpgSQL: 114729
+    HTML: 100027
     PowerShell: 34223
     Go Template: 17297
-    Ruby: 15328
+    Ruby: 16117
     Java: 6230
     Makefile: 3540
     C: 3321
+    Smarty: 2293
     Mako: 1140
-    Smarty: 1129
     Batchfile: 556
 - type: Git tree
   status: captured
-  sha: 6dc84438cbd817846726eb2a82e833acc0cbd18a
+  sha: 47bbc570a80b3516ceb6de07cff2162340fbc46d
   truncated: false
 - type: source_file
   path: modules/agent-factory/agent/src/index.ts
@@ -184,7 +177,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: modules/agent-factory/agent/src/invocability-probe/index.ts
-  blob_sha: 474d97af5970d0d9a4b4d40a0a76985c27d74e63
+  blob_sha: 61d9f5963df2dad9952d3e8a4f9cd04a3c762100
   retrieved: true
 - type: source_file
   path: modules/agent-factory/agent/src/types/index.ts

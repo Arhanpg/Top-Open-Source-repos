@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:44:16+00:00
+- Generated: 2026-12-07T15:52:11+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: tur
 - Manifests: turbonfs/CMakeLists.txt
 - Sampled source files: turbonfs/src/main.cpp, lib/common.sh, src/mount.aznfs.c, src/mountscript.sh
 - Git tree state: captured
-- Evidence fingerprint: acf42d0ef579392f89d8de747335630a8b81a4f08dc11ebc09a163c4e8464fbd
+- Evidence fingerprint: abaae132fee1ed97794e8556e71c04d05e6036abf9f7e18f1c66479922e4f690
 
 ## Unverified / unknown
 

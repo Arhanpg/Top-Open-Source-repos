@@ -6,8 +6,8 @@
 - Repository: [Azure/fabric-policy-as-code](https://github.com/Azure/fabric-policy-as-code)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/fabric-policy-as-code/blob/main/README.md)
-- README blob SHA: 5312dc8eb73ddf20541121315700fe026325342b
-- README bytes captured: 22549
+- README blob SHA: 123921d1492a52fc70949e2df8f6b4a3ce47ff01
+- README bytes captured: 22350
 - README truncated at capture limit: False
 - Repository ID: 1419622203
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:36:19+00:00
+- Captured: 2026-12-07T13:06:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 2
 - Last updated: 2026-11-15T09:09:50Z
-- Last pushed: 2026-11-02T18:23:38Z
+- Last pushed: 2026-12-02T18:30:46Z
 - Topics: devops, github-actions, governance, microsoft-fabric, policy-as-code, powershell
 
 ## Required manual review

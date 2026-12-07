@@ -1,10 +1,10 @@
 # Technical audits — baidu
 
-Updated: 2026-12-07T02:24:57+00:00
+Updated: 2026-12-07T16:16:00+00:00
 
 ## Status counts
 
-- evidence_only: 102
+- evidence_only: 107
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -118,6 +118,11 @@ Updated: 2026-12-07T02:24:57+00:00
 | scs-redis-1186842342 | evidence_only | [scs-redis-1186842342.md](scs-redis-1186842342.md) | [scs-redis-1186842342.yaml](scs-redis-1186842342.yaml) |
 | senta-139385822 | evidence_only | [senta-139385822.md](senta-139385822.md) | [senta-139385822.yaml](senta-139385822.yaml) |
 | sgxray-404235372 | evidence_only | [sgxray-404235372.md](sgxray-404235372.md) | [sgxray-404235372.yaml](sgxray-404235372.yaml) |
+| shuttle-42511335 | evidence_only | [shuttle-42511335.md](shuttle-42511335.md) | [shuttle-42511335.yaml](shuttle-42511335.yaml) |
+| signet-28327784 | evidence_only | [signet-28327784.md](signet-28327784.md) | [signet-28327784.yaml](signet-28327784.yaml) |
+| smartapp-openapi-csharp-459929416 | evidence_only | [smartapp-openapi-csharp-459929416.md](smartapp-openapi-csharp-459929416.md) | [smartapp-openapi-csharp-459929416.yaml](smartapp-openapi-csharp-459929416.yaml) |
+| smartapp-openapi-go-459511305 | evidence_only | [smartapp-openapi-go-459511305.md](smartapp-openapi-go-459511305.md) | [smartapp-openapi-go-459511305.yaml](smartapp-openapi-go-459511305.yaml) |
+| smartapp-openapi-java-459929804 | evidence_only | [smartapp-openapi-java-459929804.md](smartapp-openapi-java-459929804.md) | [smartapp-openapi-java-459929804.yaml](smartapp-openapi-java-459929804.yaml) |
 | unlimited-ocr-1273138090 | evidence_only | [unlimited-ocr-1273138090.md](unlimited-ocr-1273138090.md) | [unlimited-ocr-1273138090.yaml](unlimited-ocr-1273138090.yaml) |
 | unlimited-svg-1471167766 | evidence_only | [unlimited-svg-1471167766.md](unlimited-svg-1471167766.md) | [unlimited-svg-1471167766.yaml](unlimited-svg-1471167766.yaml) |
 | youtube-8m-95624764 | evidence_only | [youtube-8m-95624764.md](youtube-8m-95624764.md) | [youtube-8m-95624764.yaml](youtube-8m-95624764.yaml) |

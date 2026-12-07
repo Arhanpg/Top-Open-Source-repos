@@ -6,8 +6,8 @@
 - Repository: [Azure/co-op-translator](https://github.com/Azure/co-op-translator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/co-op-translator/blob/main/README.md)
-- README blob SHA: 43900c2ad3cd5b25186cab4bbea192f4c01c7f40
-- README bytes captured: 19951
+- README blob SHA: 888b1497e2823c2034514eaeae7b4c73acb0ff9f
+- README bytes captured: 20086
 - README truncated at capture limit: False
 - Repository ID: 859771176
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T05:23:55+00:00
+- Captured: 2026-12-07T12:30:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,366,165 |
+| Python | 1,422,259 |
 | JavaScript | 6,726 |
 | Dockerfile | 2,080 |
 | Shell | 137 |
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 670
-- Forks at capture: 111
-- Last updated: 2026-11-23T14:10:10Z
-- Last pushed: 2026-11-21T14:57:20Z
+- Stars at capture: 678
+- Forks at capture: 112
+- Last updated: 2026-12-05T12:09:54Z
+- Last pushed: 2026-12-05T21:46:41Z
 - Topics: azure, azure-ai-vision, azure-openai, co-op-translator, image-translation, localization, markdown-translation, multilingual-translation, open-source, python-package
 
 ## Required manual review

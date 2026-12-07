@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:43:11+00:00
+- Generated: 2026-12-07T16:10:42+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Jupyter Notebook, Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: create_vocab_proto.py, record_pb2.py
 - Git tree state: captured
-- Evidence fingerprint: f6ad647a409455fe36f7423a89c6b17ba6fae55dddadbda1274220477094f1ec
+- Evidence fingerprint: 1de3eb3bd1b67c883bb52f22ace9bfeb2a2c95e2b1ae3291467a3aaabd80f092
 
 ## Unverified / unknown
 

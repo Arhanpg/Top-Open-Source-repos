@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-07T02:24:56+00:00
+Updated: 2026-12-07T16:15:55+00:00
 
 ## Status counts
 
-- evidence_only: 82
+- evidence_only: 87
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -98,3 +98,8 @@ Updated: 2026-12-07T02:24:56+00:00
 | modernflux-384355482 | evidence_only | [modernflux-384355482.md](modernflux-384355482.md) | [modernflux-384355482.yaml](modernflux-384355482.yaml) |
 | msec-74927215 | evidence_only | [msec-74927215.md](msec-74927215.md) | [msec-74927215.yaml](msec-74927215.yaml) |
 | narrativesteward-1397060118 | evidence_only | [narrativesteward-1397060118.md](narrativesteward-1397060118.md) | [narrativesteward-1397060118.yaml](narrativesteward-1397060118.yaml) |
+| neuralnlp-neuralclassifier-195198896 | evidence_only | [neuralnlp-neuralclassifier-195198896.md](neuralnlp-neuralclassifier-195198896.md) | [neuralnlp-neuralclassifier-195198896.yaml](neuralnlp-neuralclassifier-195198896.yaml) |
+| objectdetection-onestagedet-162380695 | evidence_only | [objectdetection-onestagedet-162380695.md](objectdetection-onestagedet-162380695.md) | [objectdetection-onestagedet-162380695.yaml](objectdetection-onestagedet-162380695.yaml) |
+| omnievie-1469586867 | evidence_only | [omnievie-1469586867.md](omnievie-1469586867.md) | [omnievie-1469586867.yaml](omnievie-1469586867.yaml) |
+| oomdetector-115068418 | evidence_only | [oomdetector-115068418.md](oomdetector-115068418.md) | [oomdetector-115068418.yaml](oomdetector-115068418.yaml) |
+| opensourcetalent-366635554 | evidence_only | [opensourcetalent-366635554.md](opensourcetalent-366635554.md) | [opensourcetalent-366635554.yaml](opensourcetalent-366635554.yaml) |

@@ -6,8 +6,8 @@
 - Repository: [Azure/logicapps-sdk](https://github.com/Azure/logicapps-sdk)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/logicapps-sdk/blob/main/README.md)
-- README blob SHA: ccccc005537673e3d5eb42c32d6cf84f31ba3b83
-- README bytes captured: 14047
+- README blob SHA: 9d42539ff43e2f60c0e87319801f79a4eb6bcaf7
+- README bytes captured: 14119
 - README truncated at capture limit: False
 - Repository ID: 1095981724
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T12:28:53+00:00
+- Captured: 2026-12-07T13:48:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 48,288,123 |
+| C# | 48,296,169 |
 | PowerShell | 3,250 |
 
 ## Build and dependency manifest paths
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 0
 - Last updated: 2026-11-11T20:24:39Z
-- Last pushed: 2026-11-19T20:45:25Z
+- Last pushed: 2026-12-02T02:17:00Z
 - Topics: Not supplied
 
 ## Required manual review

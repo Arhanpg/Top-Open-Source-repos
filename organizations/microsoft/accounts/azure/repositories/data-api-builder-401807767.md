@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T22:17:43+00:00
+- Captured: 2026-12-07T12:52:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 12,875,192 |
+| C# | 12,918,115 |
 | TSQL | 61,143 |
 | JavaScript | 29,343 |
 | PowerShell | 28,601 |
@@ -108,10 +108,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1551
+- Stars at capture: 1555
 - Forks at capture: 389
-- Last updated: 2026-11-29T06:02:39Z
-- Last pushed: 2026-11-26T22:45:57Z
+- Last updated: 2026-12-04T03:04:54Z
+- Last pushed: 2026-12-05T01:09:30Z
 - Topics: api, azure, database, graphql, hacktoberfest, mcp, mcp-server, microsoft, rest
 
 ## Required manual review

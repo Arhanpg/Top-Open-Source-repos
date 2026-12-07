@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:04:12+00:00
+- Captured: 2026-12-07T11:56:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 9590
-- Forks at capture: 2463
-- Last updated: 2026-11-28T23:34:30Z
-- Last pushed: 2026-11-24T16:12:13Z
+- Stars at capture: 9592
+- Forks at capture: 2469
+- Last updated: 2026-12-05T11:40:37Z
+- Last pushed: 2026-12-01T16:10:04Z
 - Topics: aws, aws-sam, lambda, sam, sam-specification, serverless, serverless-application-model, serverless-applications
 
 ## Required manual review

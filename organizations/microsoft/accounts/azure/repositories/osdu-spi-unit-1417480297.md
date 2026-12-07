@@ -6,8 +6,8 @@
 - Repository: [Azure/osdu-spi-unit](https://github.com/Azure/osdu-spi-unit)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/osdu-spi-unit/blob/main/README.md)
-- README blob SHA: 878f6d728b6905c203677ab2ecf9965a664d57f9
-- README bytes captured: 6956
+- README blob SHA: dc25902cca8a8ea47432894a167039735532f3b6
+- README bytes captured: 7106
 - README truncated at capture limit: False
 - Repository ID: 1417480297
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T15:25:00+00:00
+- Captured: 2026-12-07T14:12:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,8 +56,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 1,508,696 |
-| Java | 885,561 |
-| Shell | 16,452 |
+| Java | 889,283 |
+| Shell | 19,000 |
 | Dockerfile | 11,365 |
 
 ## Build and dependency manifest paths
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-07T01:19:55Z
-- Last pushed: 2026-11-28T00:08:25Z
+- Last pushed: 2026-12-01T17:33:46Z
 - Topics: Not supplied
 
 ## Required manual review

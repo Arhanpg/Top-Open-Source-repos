@@ -6,8 +6,8 @@
 - Repository: [Azure/EdgeActionsSamples](https://github.com/Azure/EdgeActionsSamples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/EdgeActionsSamples/blob/main/README.md)
-- README blob SHA: 97048d9b7845f83d4df6223c38442715dfc28514
-- README bytes captured: 2378
+- README blob SHA: 190bd331eb1827fffa27c0520cc4c1415a76035a
+- README bytes captured: 2869
 - README truncated at capture limit: False
 - Repository ID: 952259319
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T22:20:54+00:00
+- Captured: 2026-12-07T12:59:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,6 +32,7 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - Azure Front Door Edge actions script samples
+- Adding a sample
 - Contributing
 - Trademarks
 
@@ -47,7 +48,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 7,809 |
+| JavaScript | 10,469 |
 
 ## Build and dependency manifest paths
 
@@ -67,7 +68,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 3
 - Last updated: 2026-11-24T21:46:06Z
-- Last pushed: 2026-11-24T22:03:42Z
+- Last pushed: 2026-12-04T18:34:40Z
 - Topics: Not supplied
 
 ## Required manual review

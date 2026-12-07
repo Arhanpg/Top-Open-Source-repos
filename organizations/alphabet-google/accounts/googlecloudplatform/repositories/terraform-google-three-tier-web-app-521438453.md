@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:55:13+00:00
+- Captured: 2026-12-07T12:59:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,8 +72,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 20,077 |
-| Go | 12,900 |
+| HCL | 19,372 |
+| Go | 12,792 |
 | Makefile | 3,201 |
 
 ## Build and dependency manifest paths
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 155
 - Forks at capture: 132
 - Last updated: 2026-11-16T13:28:04Z
-- Last pushed: 2026-11-24T15:13:36Z
+- Last pushed: 2026-11-30T17:51:19Z
 - Topics: cft-terraform, databases, serverless-computing
 
 ## Required manual review

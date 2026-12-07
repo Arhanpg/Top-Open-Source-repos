@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:35:11+00:00
+- Generated: 2026-12-07T16:01:07+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Jupyter Notebook, Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: awscli, boto3, botocore, iprogress, ipywidgets, opensearch-py, retrying
 - Build/package tools: pip requirements file
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: age
 - Manifests: requirements.txt
 - Sampled source files: agent.py, knowledge_base.py
 - Git tree state: captured
-- Evidence fingerprint: 53f2249085cf11470b68a65c1a9de4e08834c758300494c447d5a76030f89818
+- Evidence fingerprint: b1bc1eb307626e6bfeb21133fdff1ef40e9f2000881d8f87c8e95a1066c928d9
 
 ## Unverified / unknown
 

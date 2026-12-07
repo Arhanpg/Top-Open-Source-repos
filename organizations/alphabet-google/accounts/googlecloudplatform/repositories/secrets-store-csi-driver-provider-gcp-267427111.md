@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:38:25+00:00
+- Captured: 2026-12-07T12:27:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,7 +65,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 236,740 |
+| Go | 251,977 |
 | Go Template | 43,944 |
 | Shell | 16,958 |
 | Makefile | 2,791 |
@@ -94,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 266
 - Forks at capture: 71
 - Last updated: 2026-10-26T09:02:37Z
-- Last pushed: 2026-11-28T17:00:55Z
+- Last pushed: 2026-12-04T10:03:56Z
 - Topics: csi, gcp, gcp-secret-manager, google-cloud-platform, kubernetes, secrets
 
 ## Required manual review

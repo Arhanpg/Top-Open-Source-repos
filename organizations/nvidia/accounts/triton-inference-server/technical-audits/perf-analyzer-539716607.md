@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:22:10+00:00
+- Generated: 2026-12-07T16:12:45+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, pyproject.toml, genai-perf/pyproject.toml, src/CMakeLists.txt, src/client_backend/CMakeLists.txt, src/client_backend/dynamic_grpc/CMakeLists.txt
 - Sampled source files: src/perf_analyzer/cli.py, genai-perf/genai_perf/main.py, src/base_queue_ctx_id_tracker.h, src/client_backend/client_backend.cc
 - Git tree state: captured
-- Evidence fingerprint: 14dcf9aaeb0edce703e6367defdfb284a84398fe4e87a1463739886e423105ca
+- Evidence fingerprint: bca5b9bce8f3de9bafdfe4d543cbf07dd3b1615affa346f60dbcc49769d39cf1
 
 ## Unverified / unknown
 

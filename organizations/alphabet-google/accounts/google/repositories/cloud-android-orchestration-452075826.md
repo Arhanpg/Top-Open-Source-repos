@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T22:43:11+00:00
+- Captured: 2026-12-07T12:51:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,7 +48,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 315,692 |
+| Go | 318,198 |
 | TypeScript | 87,832 |
 | Shell | 18,397 |
 | HTML | 17,051 |
@@ -66,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Dockerfile (capture: captured)
-- go.mod (capture: captured) — dependency clues: cloud.google.com/go, cloud.google.com/go/compute, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/kms, cloud.google.com/go/secretmanager, cloud.google.com/go/spanner, github.com/Microsoft/go-winio, github.com/PaesslerAG/gval, github.com/PaesslerAG/jsonpath, github.com/cenkalti/backoff/v4, github.com/census-instrumentation/opencensus-proto, github.com/cespare/xxhash/v2, github.com/cncf/udpa/go, github.com/cncf/xds/go, github.com/davecgh/go-spew, github.com/distribution/reference, github.com/docker/distribution, github.com/docker/docker, github.com/docker/go-connections
+- go.mod (capture: captured) — dependency clues: cel.dev/expr, cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/kms, cloud.google.com/go/longrunning, cloud.google.com/go/secretmanager, cloud.google.com/go/spanner, github.com/GoogleCloudPlatform/grpc-gcp-go/grpcgcp, github.com/Microsoft/go-winio, github.com/PaesslerAG/gval, github.com/PaesslerAG/jsonpath, github.com/cenkalti/backoff/v4, github.com/census-instrumentation/opencensus-proto, github.com/cespare/xxhash/v2, github.com/cncf/udpa/go, github.com/cncf/xds/go
 - web/page0/package.json (capture: captured) — dependency clues: @angular/animations, @angular/build, @angular/cdk, @angular/cli, @angular/common, @angular/compiler, @angular/compiler-cli, @angular/core, @angular/forms, @angular/material, @angular/platform-browser, @angular/platform-browser-dynamic, @angular/router, @types/jasmine, @types/node, gts, jasmine-core, karma, karma-chrome-launcher, karma-coverage
 - web/page0/src/requirements.txt (capture: captured) — dependency clues: absl-py, flask
 
@@ -80,9 +80,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 76
-- Forks at capture: 41
+- Forks at capture: 42
 - Last updated: 2026-11-21T00:00:25Z
-- Last pushed: 2026-11-25T20:47:27Z
+- Last pushed: 2026-12-02T19:14:32Z
 - Topics: Not supplied
 
 ## Required manual review

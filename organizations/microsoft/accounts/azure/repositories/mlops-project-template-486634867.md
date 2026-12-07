@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T13:32:05+00:00
+- Captured: 2026-12-07T13:54:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 85
 - Forks at capture: 120
 - Last updated: 2026-08-02T18:24:09Z
-- Last pushed: 2026-07-25T08:21:30Z
+- Last pushed: 2026-12-04T10:47:47Z
 - Topics: azure, azuremachinelearning, azureml, deep-learning, devops, machine-learning, microsoft, mlops, mlops-environment, mlops-template, mlops-workflow
 
 ## Required manual review

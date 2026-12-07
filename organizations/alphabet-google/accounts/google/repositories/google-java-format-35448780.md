@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T10:37:26+00:00
+- Captured: 2026-12-07T14:06:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,031,137 |
+| Java | 1,034,318 |
 | Python | 6,061 |
 | Emacs Lisp | 4,234 |
 | Kotlin | 2,479 |
@@ -71,7 +71,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pom.xml (capture: captured) — dependency clues: auto-service, auto-service-annotations, auto-value, auto-value-annotations, central-publishing-maven-plugin, error_prone_annotations, error_prone_core, google-java-format-parent, guava, guava-testlib, jspecify, junit, maven-bundle-plugin, maven-compiler-plugin, maven-gpg-plugin, maven-jar-plugin, maven-javadoc-plugin, maven-source-plugin, maven-surefire-plugin, truth
+- pom.xml (capture: captured) — dependency clues: artifactregistry-maven-wagon, auto-service, auto-service-annotations, auto-value, auto-value-annotations, central-publishing-maven-plugin, error_prone_annotations, error_prone_core, google-java-format-parent, guava, guava-testlib, jspecify, junit, maven-bundle-plugin, maven-compiler-plugin, maven-deploy-plugin, maven-gpg-plugin, maven-jar-plugin, maven-javadoc-plugin, maven-source-plugin
 - core/pom.xml (capture: captured) — dependency clues: auto-service-annotations, auto-value-annotations, build-helper-maven-plugin, commonmark, commonmark-ext-gfm-tables, compile-testing, error_prone_annotations, google-java-format, google-java-format-parent, guava, guava-testlib, jspecify, junit, maven-jar-plugin, maven-javadoc-plugin, maven-shade-plugin, maven-shared-utils, native-maven-plugin, replacer, truth
 - eclipse_plugin/pom.xml (capture: captured) — dependency clues: google-java-format, google-java-format-eclipse-plugin, maven-compiler-plugin, maven-dependency-plugin, target-platform-configuration, tycho-maven-plugin, tycho-versions-plugin
 - idea_plugin/build.gradle.kts (capture: captured)
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 6233
+- Stars at capture: 6238
 - Forks at capture: 948
-- Last updated: 2026-11-28T14:36:48Z
-- Last pushed: 2026-11-28T21:46:09Z
+- Last updated: 2026-12-05T21:57:52Z
+- Last pushed: 2026-12-05T08:37:05Z
 - Topics: formatter, java
 
 ## Required manual review

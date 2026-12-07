@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-ptn-alz](https://github.com/Azure/terraform-azurerm-avm-ptn-alz)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-ptn-alz/blob/main/README.md)
-- README blob SHA: 92837664830bd00d1a9d6f1de2d384b63431d02d
-- README bytes captured: 54069
+- README blob SHA: 5f81ec63cbd2525b055a0abb794c75f48b3bb0a4
+- README bytes captured: 53328
 - README truncated at capture limit: False
 - Repository ID: 627965891
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T14:47:24+00:00
+- Captured: 2026-12-07T15:16:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -38,7 +38,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Unknown Values & Depends On
 - Using `_dependencies` variables
 - Using Provider Functions
-- OpenTofu Support
 - Requirements
 - Resources
 - Required Inputs
@@ -61,6 +60,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - <a name="input_policy_role_assignments_dependencies"></a> [policy\_role\_assignments\_dependencies](#input\_policy\_role\_assignments\_dependencies)
 - <a name="input_resource_types"></a> [resource\_types](#input\_resource\_types)
 - <a name="input_retries"></a> [retries](#input\_retries)
+- <a name="input_role_assignment_definition_lookup_enabled"></a> [role\_assignment\_definition\_lookup\_enabled](#input\_role\_assignment\_definition\_lookup\_enabled)
 
 ## README section evidence excerpts
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 139,868 |
+| HCL | 139,197 |
 | PowerShell | 706 |
 
 ## Build and dependency manifest paths
@@ -102,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 134
+- Stars at capture: 132
 - Forks at capture: 48
-- Last updated: 2026-11-24T23:05:56Z
-- Last pushed: 2026-11-27T17:17:05Z
+- Last updated: 2026-12-05T01:22:13Z
+- Last pushed: 2026-12-04T17:59:54Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

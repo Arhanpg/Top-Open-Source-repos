@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/model-distillation-finetuning-recipes](https://github.com/NVIDIA/model-distillation-finetuning-recipes)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/model-distillation-finetuning-recipes/blob/main/README.md)
-- README blob SHA: a83cf285678dad05f9bc7e408b89b27984225d41
-- README bytes captured: 7527
+- README blob SHA: 49211b0eb5673cc13e5d1c0408ebcc5582eb109e
+- README bytes captured: 7677
 - README truncated at capture limit: False
 - Repository ID: 1374755966
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:59:51+00:00
+- Captured: 2026-12-07T12:50:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,10 +57,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 413,404 |
+| Python | 432,170 |
 | Shell | 3,259 |
+| Dockerfile | 2,271 |
 | Jinja | 1,852 |
-| Dockerfile | 1,627 |
 
 ## Build and dependency manifest paths
 
@@ -79,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 7
-- Forks at capture: 3
-- Last updated: 2026-11-25T16:17:16Z
-- Last pushed: 2026-11-27T18:03:41Z
+- Forks at capture: 4
+- Last updated: 2026-12-01T11:03:10Z
+- Last pushed: 2026-12-02T20:24:03Z
 - Topics: Not supplied
 
 ## Required manual review

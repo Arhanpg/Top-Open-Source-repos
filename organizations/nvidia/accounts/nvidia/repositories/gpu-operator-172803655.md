@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/gpu-operator](https://github.com/NVIDIA/gpu-operator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/gpu-operator/blob/main/README.md)
-- README blob SHA: f8763e9278b8d951f4e09cbe1e452a79a4d8fecf
-- README bytes captured: 5270
+- README blob SHA: f22fda2fad83cda632b31c140e3d22cb784781bc
+- README bytes captured: 5700
 - README truncated at capture limit: False
 - Repository ID: 172803655
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:09:45+00:00
+- Captured: 2026-12-07T12:06:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,8 +55,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 2,154,128 |
-| Shell | 105,890 |
+| Go | 2,188,286 |
+| Shell | 108,927 |
 | Makefile | 17,107 |
 | Mustache | 7,494 |
 | Dockerfile | 7,104 |
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3002
-- Forks at capture: 602
-- Last updated: 2026-11-27T03:38:37Z
-- Last pushed: 2026-11-27T17:23:06Z
+- Stars at capture: 3006
+- Forks at capture: 606
+- Last updated: 2026-12-06T02:21:40Z
+- Last pushed: 2026-12-06T02:08:56Z
 - Topics: cuda, gpu, kubernetes, nvidia
 
 ## Required manual review

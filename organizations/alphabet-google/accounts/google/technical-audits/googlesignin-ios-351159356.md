@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:48:45+00:00
+- Generated: 2026-12-07T16:04:35+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Objective-C, Swift, Ruby
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Bundler manifest
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Gemfile
 - Sampled source files: GoogleSignIn/Sources/GIDAppCheck/Implementations/Fake/GIDAppCheckProviderFake.h, GoogleSignIn/Sources/GIDAppCheck/Implementations/Fake/GIDAppCheckProviderFake.m, GoogleSignIn/Sources/GIDAppCheck/Implementations/GIDAppCheck.h, GoogleSignIn/Sources/GIDAppCheck/Implementations/GIDAppCheck.m
 - Git tree state: captured
-- Evidence fingerprint: 3760328778e63ed2ac683e87236bfcfb1896eda9cbf41e0d75a32e2229bbafc9
+- Evidence fingerprint: 8e12bc24c6a322d225b7e213f108a1db97899bcab3abd714cccbefa230e67615
 
 ## Unverified / unknown
 

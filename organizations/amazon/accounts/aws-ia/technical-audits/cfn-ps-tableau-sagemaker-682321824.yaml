@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T16:00:52+00:00'
+evidence_fingerprint: 2b1fa5c8783963dbe5bf9c35c2fb015de64489e9a5833bd38c84dce16b76c1b5
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cfn-ps-tableau-sagemaker
+  repository_id: 682321824
+  url: https://github.com/aws-ia/cfn-ps-tableau-sagemaker
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:56:13Z'
+  stars: 2
+  readme_url: https://github.com/aws-ia/cfn-ps-tableau-sagemaker/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2185ecb690bf19db76ab216db16fff04c2edde51
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  - scripts/Authorizer/requirements.txt
+  - scripts/Evaluate/requirements.txt
+  - scripts/Info/requirements.txt
+  source_files_inspected:
+  - .project_automation/deprecation/entrypoint.sh
+  - .project_automation/deprovision/entrypoint.sh
+  - .project_automation/functional_tests/entrypoint.sh
+  - .project_automation/init/noop.sh
+  repository_tree:
+    status: captured
+    sha: 4bc968172b604ab866766c1559482f533cdb463b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-xray-sdk
+    - boto3
+    - csv
+    - io
+    - json
+    - logging
+    - re
+    - setuptools
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .project_automation/deprecation/entrypoint.sh,
+    .project_automation/deprovision/entrypoint.sh, .project_automation/functional_tests/entrypoint.sh, .project_automation/init/noop.sh'
+  setup_and_usage:
+  - 'Amazon SageMaker for Tableau - Quick Start: For architectural details, step-by-step instructions, and customization
+    options, see the deployment guide.'
+  - 'Amazon SageMaker for Tableau - Quick Start: To post feedback, submit feature ideas, or report bugs, use the
+    **Issues** section of this GitHub repo.'
+  - 'Amazon SageMaker for Tableau - Quick Start: To submit code for this Quick Start, see the AWS Quick Start Contributor''s
+    Kit.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cfn-ps-tableau-sagemaker/blob/main/README.md
+  path: README.md
+  blob_sha: 2185ecb690bf19db76ab216db16fff04c2edde51
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: 6ed770737f66fce33a512b38308ad61bfd87e5dc
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 5294774881be1b9eb3680dd8d8e63b5575487172
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: bf8f5df07afba4a616b18e473866c947266c7c92
+  retrieved: true
+- type: manifest
+  path: scripts/Authorizer/requirements.txt
+  blob_sha: df5c670cfd7f043342a878ed365c26d75a40872f
+  retrieved: true
+- type: manifest
+  path: scripts/Evaluate/requirements.txt
+  blob_sha: 24c1f52e8a53f3d048f693b411d97be786719a24
+  retrieved: true
+- type: manifest
+  path: scripts/Info/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    HTML: 73518
+    Python: 15342
+    Shell: 8040
+    Dockerfile: 778
+- type: Git tree
+  status: captured
+  sha: 4bc968172b604ab866766c1559482f533cdb463b
+  truncated: false
+- type: source_file
+  path: .project_automation/deprecation/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/deprovision/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/functional_tests/entrypoint.sh
+  blob_sha: 11185c7e015112c3f64904ab23d0d1764a40b76b
+  retrieved: true
+- type: source_file
+  path: .project_automation/init/noop.sh
+  blob_sha: 052b47d94e59d8c2c622e6c1749b6235213f9b73
+  retrieved: true

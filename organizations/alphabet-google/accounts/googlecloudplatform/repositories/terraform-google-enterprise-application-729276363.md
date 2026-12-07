@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/terraform-google-enterprise-application](https://github.com/GoogleCloudPlatform/terraform-google-enterprise-application)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/terraform-google-enterprise-application/blob/main/README.md)
-- README blob SHA: 954de934f6be57511a56fe2e097d94c42709ad29
-- README bytes captured: 11446
+- README blob SHA: b485180d91e623e6a2fce1849dcddca38cc28325
+- README bytes captured: 11606
 - README truncated at capture limit: False
 - Repository ID: 729276363
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:50:25+00:00
+- Captured: 2026-12-07T12:49:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,8 +79,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | templ | 749,248 |
-| Go | 654,900 |
-| HCL | 471,270 |
+| Go | 655,688 |
+| HCL | 471,327 |
 | Python | 36,110 |
 | Shell | 25,097 |
 | Dockerfile | 13,783 |
@@ -91,11 +91,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Makefile (capture: captured)
-- helpers/eab-deployer/go.mod (capture: captured) — dependency clues: cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, github.com/GoogleCloudPlatform/cloud-foundation-toolkit/infra/blueprint-test, github.com/GoogleCloudPlatform/terraform-google-enterprise-application/test/integration, github.com/agext/levenshtein, github.com/alexflint/go-filemutex, github.com/apparentlymart/go-textseg/v15, github.com/apparentlymart/go-textseg/v17, github.com/bgentry/go-netrc, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/felixge/httpsnoop, github.com/go-errors/errors, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/go-openapi/swag/cmdutils
+- helpers/eab-deployer/go.mod (capture: captured) — dependency clues: cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, github.com/GoogleCloudPlatform/cloud-foundation-toolkit/infra/blueprint-test, github.com/GoogleCloudPlatform/terraform-google-enterprise-application/test/integration, github.com/agext/levenshtein, github.com/alexflint/go-filemutex, github.com/apparentlymart/go-textseg/v15, github.com/apparentlymart/go-textseg/v17, github.com/bgentry/go-netrc, github.com/cespare/xxhash/v2, github.com/felixge/httpsnoop, github.com/go-errors/errors, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/go-openapi/swag/cmdutils, github.com/go-openapi/swag/conv
 - modules/hpc-ai-training-infra/Dockerfile (capture: captured)
 - modules/hpc-ai-training-infra/requirements.txt (capture: captured) — dependency clues: importlib_resources, protobuf, tensorflow-datasets
 - modules/hpc-monte-carlo-infra/Dockerfile (capture: captured)
-- test/integration/go.mod (capture: captured) — dependency clues: filippo.io/edwards25519, github.com/GoogleCloudPlatform/cloud-foundation-toolkit/infra/blueprint-test, github.com/agext/levenshtein, github.com/alexflint/go-filemutex, github.com/apparentlymart/go-textseg/v15, github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/feature/s3/manager, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/ini, github.com/aws/aws-sdk-go-v2/internal/v4a, github.com/aws/aws-sdk-go-v2/service/acm, github.com/aws/aws-sdk-go-v2/service/autoscaling, github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs, github.com/aws/aws-sdk-go-v2/service/dynamodb, github.com/aws/aws-sdk-go-v2/service/ec2
+- test/integration/go.mod (capture: captured) — dependency clues: filippo.io/edwards25519, github.com/GoogleCloudPlatform/cloud-foundation-toolkit/infra/blueprint-test, github.com/agext/levenshtein, github.com/alexflint/go-filemutex, github.com/apparentlymart/go-textseg/v15, github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/feature/s3/transfermanager, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/v4a, github.com/aws/aws-sdk-go-v2/service/acm, github.com/aws/aws-sdk-go-v2/service/autoscaling, github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs, github.com/aws/aws-sdk-go-v2/service/dynamodb, github.com/aws/aws-sdk-go-v2/service/ec2, github.com/aws/aws-sdk-go-v2/service/ecr
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -109,7 +109,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 81
 - Forks at capture: 38
 - Last updated: 2026-11-11T19:22:01Z
-- Last pushed: 2026-11-24T18:43:36Z
+- Last pushed: 2026-12-04T22:04:25Z
 - Topics: cft-terraform, end-to-end, operations
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Repository: [GoogleCloudPlatform/terraform-google-cloud-run](https://github.com/GoogleCloudPlatform/terraform-google-cloud-run)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/terraform-google-cloud-run/blob/main/README.md)
-- README blob SHA: 7f9510ea8116d8f937465b6aa4a50cb3998b91e5
+- README blob SHA: 9f9a45c02d37a41109c09b8251382d5db1062348
 - README bytes captured: 10344
 - README truncated at capture limit: False
 - Repository ID: 380773904
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:48:00+00:00
+- Captured: 2026-12-07T12:43:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,9 +61,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 192,006 |
+| HCL | 191,844 |
 | Go | 52,177 |
-| Makefile | 3,389 |
+| Makefile | 3,364 |
 | Ruby | 1,202 |
 
 ## Build and dependency manifest paths
@@ -71,7 +71,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Makefile (capture: captured)
-- test/integration/go.mod (capture: captured) — dependency clues: github.com/GoogleCloudPlatform/cloud-foundation-toolkit/infra/blueprint-test, github.com/agext/levenshtein, github.com/alexflint/go-filemutex, github.com/apparentlymart/go-textseg/v15, github.com/bgentry/go-netrc, github.com/davecgh/go-spew, github.com/go-errors/errors, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/google/gnostic-models, github.com/google/go-cmp, github.com/gruntwork-io/terratest, github.com/hashicorp/errwrap, github.com/hashicorp/go-cleanhttp, github.com/hashicorp/go-getter/v2, github.com/hashicorp/go-multierror, github.com/hashicorp/go-safetemp, github.com/hashicorp/go-version, github.com/hashicorp/hcl
+- test/integration/go.mod (capture: captured) — dependency clues: github.com/GoogleCloudPlatform/cloud-foundation-toolkit/infra/blueprint-test, github.com/agext/levenshtein, github.com/alexflint/go-filemutex, github.com/apparentlymart/go-textseg/v15, github.com/bgentry/go-netrc, github.com/davecgh/go-spew, github.com/go-errors/errors, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/go-openapi/swag/cmdutils, github.com/go-openapi/swag/conv, github.com/go-openapi/swag/fileutils, github.com/go-openapi/swag/jsonutils, github.com/go-openapi/swag/loading, github.com/go-openapi/swag/mangling, github.com/go-openapi/swag/netutils, github.com/go-openapi/swag/pools, github.com/go-openapi/swag/stringutils, github.com/go-openapi/swag/typeutils
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -83,9 +83,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 211
-- Forks at capture: 166
+- Forks at capture: 167
 - Last updated: 2026-10-27T13:17:02Z
-- Last pushed: 2026-11-24T04:03:53Z
+- Last pushed: 2026-12-04T18:02:26Z
 - Topics: cft-terraform, cloudrun, google-cloud-platform, serverless-computing, terraform-modules
 
 ## Required manual review

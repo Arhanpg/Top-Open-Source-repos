@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T23:18:47+00:00'
-evidence_fingerprint: b50738f0f8638b5da48d0f58efdc804920d701a64d3a26353b0a1f7a309ad519
+generated_at: '2026-12-07T16:11:00+00:00'
+evidence_fingerprint: 9615d1fb0930c7e8babe4910724f95af6a55fb601e11b155c940ed2d91d1badc
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -14,21 +14,21 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-22T07:52:06Z'
+  pushed_at: '2026-12-04T00:29:26Z'
   stars: 0
   readme_url: https://github.com/awslabs/ai-finance-persona-in-jupyter/blob/main/README.md
   readme_path: README.md
-  readme_sha: 867bcea9544c85f340fe57a751cbf6003c4a64f5
+  readme_sha: 893627ece6fdc746f57ebe869505feaa4967bf8b
   manifest_paths:
   - pyproject.toml
   source_files_inspected:
   - jupyter_ai_fintyche/cli.py
+  - install.sh
   - jupyter_ai_fintyche/__init__.py
   - jupyter_ai_fintyche/backends.py
-  - jupyter_ai_fintyche/core.py
   repository_tree:
     status: captured
-    sha: 29621db12033b7dd018899402b53372deabd6392
+    sha: 106e33e326f3f4ed38afefa8b0310b01bd6bf7cb
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -84,6 +84,7 @@ analysis:
   technology_stack:
     languages:
     - Python
+    - Jupyter Notebook
     frameworks_and_libraries: []
     dependencies:
     - PyPortfolioOpt
@@ -102,17 +103,17 @@ analysis:
     infrastructure: []
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: jupyter_ai_fintyche/cli.py,
-    jupyter_ai_fintyche/__init__.py, jupyter_ai_fintyche/backends.py, jupyter_ai_fintyche/core.py'
+    install.sh, jupyter_ai_fintyche/__init__.py, jupyter_ai_fintyche/backends.py'
   setup_and_usage:
-  - 'Usage: Mention @FinTyche in the Jupyter AI chat panel:'
-  - 'Usage: @FinTyche doc how do I price a European call option'
-  - 'Usage: @FinTyche run Date the fifteenth of June 2025'
-  - 'Usage: @FinTyche notebook VanillaOption price a European call, spot 100, strike 100, r 0.05, vol 0.20, maturing
-    25 Aug 2027 as call_demo'
-  - 'Usage: PyPortfolioOpt is driven the same way, through its /pyportpf-* commands (bare'
-  - 'Usage: pyportpf-list, pyportpf-doc, … spellings work too):'
-  - 'Usage: @FinTyche /pyportpf-list frontier'
-  - 'Usage: @FinTyche /pyportpf-doc how do I build a minimum-volatility portfolio'
+  - 'Developer installation: For a developer installation to extend this package, follow the next set of steps.'
+  - 'Developer installation: **Step 1 — development install of Jupyter AI.**'
+  - 'Developer installation: Download and run the install helper install.sh in the ai-finance-persona-in-jupyter
+    repository. When prompted, answer y'
+  - 'Developer installation: only for the Claude and boto3 components; the other ACP agents are not'
+  - 'Developer installation: **Step 2 — verify Jupyter AI runs.**'
+  - 'Developer installation: cd jupyter-ai-devrepo'
+  - 'Developer installation: source .venv/bin/activate'
+  - 'Developer installation: JupyterLab should open with the chat panel and the default Jupyternaut persona'
   limitations:
   - 'Security note: run and notebook run Python that a language model writes from your chat text. The'
   - 'Security note: code runs in your Jupyter server process, or in the fintyche process, with your user''s'
@@ -130,7 +131,7 @@ evidence_sources:
 - type: README
   url: https://github.com/awslabs/ai-finance-persona-in-jupyter/blob/main/README.md
   path: README.md
-  blob_sha: 867bcea9544c85f340fe57a751cbf6003c4a64f5
+  blob_sha: 893627ece6fdc746f57ebe869505feaa4967bf8b
   retrieved: true
 - type: manifest
   path: pyproject.toml
@@ -139,13 +140,18 @@ evidence_sources:
 - type: GitHub Languages API
   values:
     Python: 251264
+    Jupyter Notebook: 217054
 - type: Git tree
   status: captured
-  sha: 29621db12033b7dd018899402b53372deabd6392
+  sha: 106e33e326f3f4ed38afefa8b0310b01bd6bf7cb
   truncated: false
 - type: source_file
   path: jupyter_ai_fintyche/cli.py
   blob_sha: 325c709e4ce3854e2530937ef5267aa6034933bf
+  retrieved: true
+- type: source_file
+  path: install.sh
+  blob_sha: 04942ab68f4c33706a8c0c79479a0dcea4761f5f
   retrieved: true
 - type: source_file
   path: jupyter_ai_fintyche/__init__.py
@@ -154,8 +160,4 @@ evidence_sources:
 - type: source_file
   path: jupyter_ai_fintyche/backends.py
   blob_sha: 11dc8e9f52a72c5a0acdb4c1ceee07cb5ebfecb3
-  retrieved: true
-- type: source_file
-  path: jupyter_ai_fintyche/core.py
-  blob_sha: 2c809b17b15aad3d99a1217a208de7c7cf864bf2
   retrieved: true

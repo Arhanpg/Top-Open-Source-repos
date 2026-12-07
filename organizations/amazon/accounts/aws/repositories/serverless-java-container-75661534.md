@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T06:10:24+00:00
+- Captured: 2026-12-07T11:58:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,7 +52,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,048,363 |
+| Java | 1,071,184 |
 | Shell | 2,656 |
 | HTML | 165 |
 
@@ -77,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1564
-- Forks at capture: 577
+- Forks at capture: 578
 - Last updated: 2026-11-19T20:14:58Z
-- Last pushed: 2026-11-23T04:25:10Z
+- Last pushed: 2026-12-04T20:40:58Z
 - Topics: api, api-gateway, api-server, aws, aws-lambda, jersey, rest-api, serverless, sparkjava, sparkjava-framework, spring
 
 ## Required manual review

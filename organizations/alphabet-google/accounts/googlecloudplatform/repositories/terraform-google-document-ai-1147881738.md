@@ -6,7 +6,7 @@
 - Repository: [GoogleCloudPlatform/terraform-google-document-ai](https://github.com/GoogleCloudPlatform/terraform-google-document-ai)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/terraform-google-document-ai/blob/main/README.md)
-- README blob SHA: 2c84479841c01f640cfadd291d00f5e0a502323a
+- README blob SHA: 6ef5789f8a065250415000d0beec5bbaf9406cd6
 - README bytes captured: 3146
 - README truncated at capture limit: False
 - Repository ID: 1147881738
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:41:55+00:00
+- Captured: 2026-12-07T12:48:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 3
 - Last updated: 2026-11-12T07:17:49Z
-- Last pushed: 2026-11-12T06:38:34Z
+- Last pushed: 2026-12-03T05:57:13Z
 - Topics: cft-terraform
 
 ## Required manual review

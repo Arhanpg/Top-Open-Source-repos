@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T10:32:02+00:00
+- Captured: 2026-12-07T13:57:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,9 +71,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 453
-- Forks at capture: 119
+- Forks at capture: 121
 - Last updated: 2026-11-19T18:32:52Z
-- Last pushed: 2026-11-26T14:23:17Z
+- Last pushed: 2026-12-03T22:08:04Z
 - Topics: attestation, device-identifier, tpm, tpm2
 
 ## Required manual review

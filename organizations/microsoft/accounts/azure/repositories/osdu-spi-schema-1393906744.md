@@ -6,8 +6,8 @@
 - Repository: [Azure/osdu-spi-schema](https://github.com/Azure/osdu-spi-schema)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/osdu-spi-schema/blob/main/README.md)
-- README blob SHA: df2608922601c19fb395e2c6f0f3ef08d27fc787
-- README bytes captured: 8887
+- README blob SHA: deea7f6083a9280c9fe791222ac85feeee52340f
+- README bytes captured: 9037
 - README truncated at capture limit: False
 - Repository ID: 1393906744
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T15:21:48+00:00
+- Captured: 2026-12-07T14:08:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,7 +59,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Gherkin | 322,188 |
 | Python | 39,327 |
 | Dockerfile | 11,258 |
-| Shell | 7,498 |
+| Shell | 10,046 |
 
 ## Build and dependency manifest paths
 
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 1
 - Last updated: 2026-11-10T00:09:40Z
-- Last pushed: 2026-11-27T21:29:16Z
+- Last pushed: 2026-12-04T00:06:11Z
 - Topics: Not supplied
 
 ## Required manual review

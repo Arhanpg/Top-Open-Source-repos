@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-30T16:13:30+00:00'
-evidence_fingerprint: 0ea1f21b4fba6f7f5ebf032d3524acb51a0c58589475c43e1a2a901a2056d999
+generated_at: '2026-12-07T16:07:40+00:00'
+evidence_fingerprint: 9e94ae7c9d19a39834092fda60ca9108daac82b7f9c00444ed2a8bcbd2767bd8
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-26T10:12:51Z'
+  pushed_at: '2026-12-02T11:40:16Z'
   stars: 15
   readme_url: https://github.com/ai-dynamo/radixshmem/blob/main/README.md
   readme_path: README.md
@@ -31,7 +31,7 @@ repository_metadata:
   - src/indexer/component/aux_list.cpp
   repository_tree:
     status: captured
-    sha: 08f3837311d4a49a1b71b52e7315e494425d2cd1
+    sha: c38480156c682874760f25d12bb4354b01b0f1e8
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -99,11 +99,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: CMakeLists.txt
-  blob_sha: 95690137e4056b546b2cabb6f51276cc0eaec0fb
+  blob_sha: b6e81757f153ec56bb46639a75af4e85898f9ad8
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: 48b1c37c768f1e48698f42e6eda7118579a6c785
+  blob_sha: 2a3dc0939555bd403f545027ed1a75882b4869f9
   retrieved: true
 - type: manifest
   path: packaging/manylinux/Dockerfile
@@ -115,27 +115,27 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    C++: 1688706
-    Python: 629516
-    CMake: 45592
+    C++: 1724926
+    Python: 643548
+    CMake: 46680
     Go: 14744
     Shell: 7416
     Dockerfile: 3152
 - type: Git tree
   status: captured
-  sha: 08f3837311d4a49a1b71b52e7315e494425d2cd1
+  sha: c38480156c682874760f25d12bb4354b01b0f1e8
   truncated: false
 - type: source_file
   path: python/radixshmem/cli.py
-  blob_sha: 72d7864eddcc03aec2f8da77f7de52ae9501f9c5
+  blob_sha: 0ad114082c45e1dcbadb3546a3884a8506e67563
   retrieved: true
 - type: source_file
   path: python/radixshmem/server.py
-  blob_sha: 11b75e2d2242aa2ceb63b9edf021125b2d25cbf8
+  blob_sha: f26449f08a48f95d91c9015ad55a2abf27270df8
   retrieved: true
 - type: source_file
   path: src/indexer/client.cpp
-  blob_sha: c9ac92c048ac4a238ebebc515d96a0132e65837a
+  blob_sha: 0783f6983659a8430ccbf94289762a79806d5f33
   retrieved: true
 - type: source_file
   path: src/indexer/component/aux_list.cpp

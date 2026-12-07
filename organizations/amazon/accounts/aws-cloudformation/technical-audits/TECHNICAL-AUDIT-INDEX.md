@@ -1,10 +1,10 @@
 # Technical audits — aws-cloudformation
 
-Updated: 2026-12-07T02:24:55+00:00
+Updated: 2026-12-07T16:15:52+00:00
 
 ## Status counts
 
-- evidence_only: 124
+- evidence_only: 130
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -135,4 +135,10 @@ Updated: 2026-12-07T02:24:55+00:00
 | cfn-lint-atom-131912273 | evidence_only | [cfn-lint-atom-131912273.md](cfn-lint-atom-131912273.md) | [cfn-lint-atom-131912273.yaml](cfn-lint-atom-131912273.yaml) |
 | cfn-lint-visual-studio-code-131912342 | evidence_only | [cfn-lint-visual-studio-code-131912342.md](cfn-lint-visual-studio-code-131912342.md) | [cfn-lint-visual-studio-code-131912342.yaml](cfn-lint-visual-studio-code-131912342.yaml) |
 | cloudformation-cli-143929054 | evidence_only | [cloudformation-cli-143929054.md](cloudformation-cli-143929054.md) | [cloudformation-cli-143929054.yaml](cloudformation-cli-143929054.yaml) |
+| cloudformation-cli-go-plugin-163019574 | evidence_only | [cloudformation-cli-go-plugin-163019574.md](cloudformation-cli-go-plugin-163019574.md) | [cloudformation-cli-go-plugin-163019574.yaml](cloudformation-cli-go-plugin-163019574.yaml) |
+| cloudformation-cli-hooks-extension-745217524 | evidence_only | [cloudformation-cli-hooks-extension-745217524.md](cloudformation-cli-hooks-extension-745217524.md) | [cloudformation-cli-hooks-extension-745217524.yaml](cloudformation-cli-hooks-extension-745217524.yaml) |
+| cloudformation-cli-java-plugin-152624998 | evidence_only | [cloudformation-cli-java-plugin-152624998.md](cloudformation-cli-java-plugin-152624998.md) | [cloudformation-cli-java-plugin-152624998.yaml](cloudformation-cli-java-plugin-152624998.yaml) |
+| cloudformation-cli-java-plugin-testing-support-252536930 | evidence_only | [cloudformation-cli-java-plugin-testing-support-252536930.md](cloudformation-cli-java-plugin-testing-support-252536930.md) | [cloudformation-cli-java-plugin-testing-support-252536930.yaml](cloudformation-cli-java-plugin-testing-support-252536930.yaml) |
+| cloudformation-cli-python-plugin-162644504 | evidence_only | [cloudformation-cli-python-plugin-162644504.md](cloudformation-cli-python-plugin-162644504.md) | [cloudformation-cli-python-plugin-162644504.yaml](cloudformation-cli-python-plugin-162644504.yaml) |
+| cloudformation-cli-typescript-plugin-245881645 | evidence_only | [cloudformation-cli-typescript-plugin-245881645.md](cloudformation-cli-typescript-plugin-245881645.md) | [cloudformation-cli-typescript-plugin-245881645.yaml](cloudformation-cli-typescript-plugin-245881645.yaml) |
 | github-171341618 | insufficient_evidence | [github-171341618.md](github-171341618.md) | [github-171341618.yaml](github-171341618.yaml) |

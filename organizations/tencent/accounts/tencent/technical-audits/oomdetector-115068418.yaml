@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T15:59:31+00:00'
+evidence_fingerprint: 598602106fd493c3caa6c10a17ddd779dee76c74849c8d64b5fde82d04fd3854
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/OOMDetector
+  repository_id: 115068418
+  url: https://github.com/Tencent/OOMDetector
+  description: OOMDetector is a memory monitoring component for iOS which provides you with OOM monitoring, memory
+    allocation monitoring, memory leak detection and other functions.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-02-21T02:31:59Z'
+  stars: 2345
+  readme_url: https://github.com/Tencent/OOMDetector/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 08b06a2a1b631bd226765d214d3efe4b1b1981d5
+  manifest_paths: []
+  source_files_inspected:
+  - Demo/OOMDetectorDemo/AppDelegate.h
+  - Demo/OOMDetectorDemo/AppDelegate.m
+  - Demo/OOMDetectorDemo/DemoListViewController.h
+  - Demo/OOMDetectorDemo/DemoListViewController.m
+  repository_tree:
+    status: captured
+    sha: 2e134de8279a12193e00264eaa240e2a706a4ace
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: OOMDetector是一个iOS内存监控组件，应用此组件可以帮助你轻松实现OOM监控、大内存分配监控、内存泄漏检测等功能。
+  why_used: OOMDetector is a memory monitoring component for iOS which provides you with OOM monitoring, memory
+    allocation monitoring, memory leak detection and other functions.
+  core_features:
+  - name: 'OOM Monitoring : Monitoring OOM then dump stacks which cause OOM problems.'
+    description: 'OOM Monitoring : Monitoring OOM then dump stacks which cause OOM problems.'
+    evidence:
+    - README.md#Features
+  - name: 'Large Memory Allocation Monitoring : Monitoring large memory allocation then provides memory allocation
+      stacks for you.'
+    description: 'Large Memory Allocation Monitoring : Monitoring large memory allocation then provides memory allocation
+      stacks for you.'
+    evidence:
+    - README.md#Features
+  - name: 'Memory Leak Detecting : Detecting memory leak for both OC objects and c heap memory then provides memory
+      allocation stacks for you.'
+    description: 'Memory Leak Detecting : Detecting memory leak for both OC objects and c heap memory then provides
+      memory allocation stacks for you.'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Objective-C++
+    - Objective-C
+    - Ruby
+    - Python
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Demo/OOMDetectorDemo/AppDelegate.h,
+    Demo/OOMDetectorDemo/AppDelegate.m, Demo/OOMDetectorDemo/DemoListViewController.h, Demo/OOMDetectorDemo/DemoListViewController.m'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/OOMDetector/blob/master/README.md
+  path: README.md
+  blob_sha: 08b06a2a1b631bd226765d214d3efe4b1b1981d5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Objective-C++: 158116
+    Objective-C: 86508
+    Ruby: 8159
+    Python: 5187
+    C: 3722
+- type: Git tree
+  status: captured
+  sha: 2e134de8279a12193e00264eaa240e2a706a4ace
+  truncated: false
+- type: source_file
+  path: Demo/OOMDetectorDemo/AppDelegate.h
+  blob_sha: 053e66f2fc10d77294598bea2b475d9995213abd
+  retrieved: true
+- type: source_file
+  path: Demo/OOMDetectorDemo/AppDelegate.m
+  blob_sha: a1d390fe5e848e9b13c758bbb5e75a3dd79c5a66
+  retrieved: true
+- type: source_file
+  path: Demo/OOMDetectorDemo/DemoListViewController.h
+  blob_sha: 4f1e8f98657ff4143591a3c0f85f6203febfff1e
+  retrieved: true
+- type: source_file
+  path: Demo/OOMDetectorDemo/DemoListViewController.m
+  blob_sha: ceebcf55da3afb5bf6f01268504ab250e7f79d12
+  retrieved: true

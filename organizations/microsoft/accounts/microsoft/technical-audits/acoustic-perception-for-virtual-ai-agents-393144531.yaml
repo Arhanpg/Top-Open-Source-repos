@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T15:57:31+00:00'
+evidence_fingerprint: 5f4992d1268cc5aeb177610aa493d49a2f05f7ce96898a316ea58e22577eb74d
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Acoustic-Perception-for-Virtual-AI-Agents
+  repository_id: 393144531
+  url: https://github.com/microsoft/Acoustic-Perception-for-Virtual-AI-Agents
+  description: This repository contains source code demonstrating the techniques discussed in the associated paper,
+    "Efficient Acoustic Perception for Virtual AI Agents"
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-02-18T21:38:12Z'
+  stars: 12
+  readme_url: https://github.com/microsoft/Acoustic-Perception-for-Virtual-AI-Agents/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 981cca8c13783e21ded76544130227af3df2133c
+  manifest_paths: []
+  source_files_inspected:
+  - Config/OSS/Live/Events-EPCC.1-45783947.h
+  - Plugins/ProjectAcoustics/Content/Python/init_project_acoustics.py
+  - Plugins/ProjectAcoustics/Content/Python/init_unreal.py
+  - Plugins/ProjectAcoustics/Source/ProjectAcoustics/Classes/AcousticsData.h
+  repository_tree:
+    status: captured
+    sha: b6d72f3785f7774fe61ee087695e918f190c5456
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains code based on Microsoft Project Acoustics, and implements an acoustic perception algorithm
+    for Virtual AI agents described in this paper. Below is a demonstration of our method.
+  why_used: This repository contains source code demonstrating the techniques discussed in the associated paper,
+    "Efficient Acoustic Perception for Virtual AI Agents"
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Python
+    - C#
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Config/OSS/Live/Events-EPCC.1-45783947.h,
+    Plugins/ProjectAcoustics/Content/Python/init_project_acoustics.py, Plugins/ProjectAcoustics/Content/Python/init_unreal.py,
+    Plugins/ProjectAcoustics/Source/ProjectAcoustics/Classes/AcousticsData.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Acoustic-Perception-for-Virtual-AI-Agents/blob/main/README.md
+  path: README.md
+  blob_sha: 981cca8c13783e21ded76544130227af3df2133c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1411158
+    C: 50940
+    Python: 45444
+    C#: 12534
+    Batchfile: 1537
+- type: Git tree
+  status: captured
+  sha: b6d72f3785f7774fe61ee087695e918f190c5456
+  truncated: false
+- type: source_file
+  path: Config/OSS/Live/Events-EPCC.1-45783947.h
+  blob_sha: 4f664cba54afa6a622b40908faf9943d735fed8e
+  retrieved: true
+- type: source_file
+  path: Plugins/ProjectAcoustics/Content/Python/init_project_acoustics.py
+  blob_sha: b7a60b774abcd1b0d57a7f2c9bf9711dcc30bc5a
+  retrieved: true
+- type: source_file
+  path: Plugins/ProjectAcoustics/Content/Python/init_unreal.py
+  blob_sha: 8a788d1362ffba0b3eabf31bf308dbf3a7589b77
+  retrieved: true
+- type: source_file
+  path: Plugins/ProjectAcoustics/Source/ProjectAcoustics/Classes/AcousticsData.h
+  blob_sha: bf95870932b15cbc844b8b9ab2c09a8e8387bc54
+  retrieved: true

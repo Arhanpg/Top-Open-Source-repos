@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/NeMo-Relay-Plugins](https://github.com/NVIDIA/NeMo-Relay-Plugins)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/NeMo-Relay-Plugins/blob/main/README.md)
-- README blob SHA: d8500108899fac8c3413574d0d1b52a0713031aa
-- README bytes captured: 7871
+- README blob SHA: 3d61e92efecf265f7477fa32e221e38ec46b34d8
+- README bytes captured: 6399
 - README truncated at capture limit: False
 - Repository ID: 1353826079
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:25:04+00:00
+- Captured: 2026-12-07T13:06:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,8 +56,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 759,421 |
-| Python | 380,574 |
+| Rust | 693,462 |
+| Python | 329,617 |
 | Shell | 2,368 |
 
 ## Build and dependency manifest paths
@@ -65,9 +65,6 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - pyproject.toml (capture: captured) — dependency clues: jsonschema, tomli-w
-- plugins/example-python-grpc-worker-plugin/pyproject.toml (capture: captured) — dependency clues: nemo-relay-plugin
-- plugins/example-rust-grpc-worker-plugin/Cargo.toml (capture: captured) — dependency clues: futures-util, nemo-relay, nemo-relay-worker, serde, serde_json, sha2, tempfile, tokio, toml, uuid
-- plugins/example-rust-native-plugin/Cargo.toml (capture: captured) — dependency clues: futures, nemo-relay, nemo-relay-plugin, serde, serde_json, sha2, tempfile, tokio, toml
 - plugins/response-cache-plugin/Cargo.toml (capture: captured) — dependency clues: futures, nemo-relay-adaptive, nemo-relay-codecs, nemo-relay-model-pricing, nemo-relay-plugin, nemo-relay-plugin-host, nemo-relay-runtime, nemo-relay-types, redis, regex, serde, serde_json, serde_json_canonicalizer, sha2, tempfile, thiserror, tokio, tokio-stream, toml, uuid
 
 - Manifest scan truncated by GitHub: False
@@ -82,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 14
 - Forks at capture: 5
 - Last updated: 2026-11-24T16:24:01Z
-- Last pushed: 2026-11-23T22:17:08Z
+- Last pushed: 2026-12-03T16:30:24Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T06:04:19+00:00
+- Captured: 2026-12-07T14:22:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,12 +57,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 3,211,609 |
-| Shell | 1,490,472 |
-| PowerShell | 880,961 |
-| C# | 445,058 |
-| Python | 412,219 |
-| Jinja | 312,192 |
+| HCL | 3,234,994 |
+| Shell | 1,490,175 |
+| PowerShell | 619,791 |
+| C# | 443,864 |
+| Python | 423,753 |
+| Jinja | 316,262 |
 | HTML | 120,663 |
 | JavaScript | 30,302 |
 | Go Template | 28,005 |
@@ -92,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 148
 - Forks at capture: 173
 - Last updated: 2026-11-09T02:49:31Z
-- Last pushed: 2026-11-27T20:33:32Z
+- Last pushed: 2026-12-04T10:34:12Z
 - Topics: Not supplied
 
 ## Required manual review

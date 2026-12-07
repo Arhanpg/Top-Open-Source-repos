@@ -6,15 +6,15 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:12:08+00:00
+- Generated: 2026-12-07T15:55:15+00:00
 
 ## Project purpose
 
-A GitHub Action that triggers the AWS DevOps Release Testing Agent after deployment. It automatically runs UI or API tests against your application and reports results as a GitHub Check Run on your commit.
+> [!WARNING] > **This action is deprecated.** AWS DevOps Agent Release Testing was deprecated on 2026-12-02, and this action no longer triggers test executions. When it runs, it logs a deprecation warning and exits without contacting your Agent Space.
 
 ## Why this project is used
 
-A GitHub Action that triggers the AWS DevOps Release Testing Agent after deployment. It automatically runs UI or API tests against your application and reports results as a GitHub Check Run on your commit.
+> [!WARNING] > **This action is deprecated.** AWS DevOps Agent Release Testing was deprecated on 2026-12-02, and this action no longer triggers test executions. When it runs, it logs a deprecation warning and exits without contacting your Agent Space.
 
 ## Core features
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: TypeScript, Shell
+- Languages: Shell, TypeScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @actions/core, @actions/github, @types/node, @vercel/ncc, typescript
 - Build/package tools: npm-compatible manifest
@@ -41,18 +41,16 @@ No setup information established.
 
 ## Limitations and caveats
 
-- Limitations: - **Guest mode only** — no authenticated testing. If you need login flows, use a test profile.
-- Limitations: - **API specs must fit in the webhook payload** — for specs exceeding ~1MB, use a test profile instead.
 - Security: See CONTRIBUTING for more information.
 
 ## Evidence and provenance
 
 - README: https://github.com/aws-actions/devops-agent-qa/blob/main/README.md
-- README SHA: f954b06f60c3b2f1a9f4424d3c8ecbfbea7fab15
+- README SHA: 0c7bfe0ebccba5df40cd657222f2d8b05065321d
 - Manifests: package.json
 - Sampled source files: src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: be20208940b9a91aac6c1b96fa381cba9d6fd645ab8786b8703f71e3eb0fd469
+- Evidence fingerprint: 7ad1adf9f4dd9cb99f3784524ef41c8d8d758cfa07f4e972e867c3d90f5f7943
 
 ## Unverified / unknown
 

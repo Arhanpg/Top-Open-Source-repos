@@ -1,0 +1,74 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T16:02:27+00:00'
+evidence_fingerprint: 5cc9092077b6429e9fb57255b646ff92000a1bfa05e93b56a99337750cef2e73
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AcousticScatteringData
+  repository_id: 236407033
+  url: https://github.com/microsoft/AcousticScatteringData
+  description: Synthetic exterior acoustic scattering data and sample parsing code.
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-02-05T18:31:26Z'
+  stars: 19
+  readme_url: https://github.com/microsoft/AcousticScatteringData/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 18e2cf5b1e2a2d8d364d0041a4904ec6175ebd2a
+  manifest_paths: []
+  source_files_inspected:
+  - Visualization/dBMap2cMap.m
+  - Visualization/visualizeData.m
+  repository_tree:
+    status: captured
+    sha: c6702c2e08419a9d555511e5e8a052e860031190
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- page_type: sample & dataset languages: description: "Exterior acoustic scattering data suitable
+    for machine learning" urlFragment: "acoustic-scattering-data" ---'
+  why_used: Synthetic exterior acoustic scattering data and sample parsing code.
+  core_features: []
+  technology_stack:
+    languages:
+    - MATLAB
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Visualization/dBMap2cMap.m,
+    Visualization/visualizeData.m'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AcousticScatteringData/blob/master/README.md
+  path: README.md
+  blob_sha: 18e2cf5b1e2a2d8d364d0041a4904ec6175ebd2a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    MATLAB: 3034
+- type: Git tree
+  status: captured
+  sha: c6702c2e08419a9d555511e5e8a052e860031190
+  truncated: false
+- type: source_file
+  path: Visualization/dBMap2cMap.m
+  blob_sha: 8cdd72ea551f6fce5b2bf7290516095e6183591e
+  retrieved: true
+- type: source_file
+  path: Visualization/visualizeData.m
+  blob_sha: 5f6a28731f0f438b18b494e41d65f00aa1cd8af0
+  retrieved: true

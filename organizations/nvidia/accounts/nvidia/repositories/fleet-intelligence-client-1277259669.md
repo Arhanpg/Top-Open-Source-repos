@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/fleet-intelligence-client](https://github.com/NVIDIA/fleet-intelligence-client)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/fleet-intelligence-client/blob/main/README.md)
-- README blob SHA: a0cd16dc9c70379452fd6831fed7e00a3cce6626
-- README bytes captured: 4578
+- README blob SHA: 801af9c6ffd48048b16c3266f18f03968527aad2
+- README bytes captured: 4586
 - README truncated at capture limit: False
 - Repository ID: 1277259669
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T21:59:44+00:00
+- Captured: 2026-12-07T11:54:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 1,461,789 |
+| Go | 1,545,820 |
 | Shell | 31,230 |
 | Python | 13,587 |
 | PowerShell | 7,912 |
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 10
+- Stars at capture: 12
 - Forks at capture: 6
-- Last updated: 2026-11-26T07:23:00Z
-- Last pushed: 2026-11-26T01:03:30Z
+- Last updated: 2026-12-04T18:38:09Z
+- Last pushed: 2026-12-04T00:35:18Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T21:41:19+00:00
+- Captured: 2026-12-07T11:48:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 12
 - Last updated: 2022-01-03T06:24:51Z
-- Last pushed: 2021-01-18T21:23:42Z
+- Last pushed: 2026-12-02T16:59:58Z
 - Topics: azure-cosmos-db, azure-sdk-r, cosmos-db, nosql-database, r
 
 ## Required manual review

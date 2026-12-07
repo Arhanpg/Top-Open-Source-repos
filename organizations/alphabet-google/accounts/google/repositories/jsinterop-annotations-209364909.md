@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:29:43+00:00
+- Captured: 2026-12-07T14:36:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,7 +49,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Java | 24,653 |
 | Shell | 11,811 |
-| Starlark | 1,834 |
+| Starlark | 1,833 |
 
 ## Build and dependency manifest paths
 
@@ -67,9 +67,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 25
-- Forks at capture: 9
+- Forks at capture: 10
 - Last updated: 2026-11-02T22:56:47Z
-- Last pushed: 2026-11-23T15:25:27Z
+- Last pushed: 2026-12-04T18:55:17Z
 - Topics: gwt, j2cl, jsinterop
 
 ## Required manual review

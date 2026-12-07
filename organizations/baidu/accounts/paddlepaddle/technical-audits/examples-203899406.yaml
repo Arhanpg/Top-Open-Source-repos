@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T16:02:03+00:00'
+evidence_fingerprint: a0fc908805155f9c3ddbc8c5ab2d3cc4cd3a2b9d8c35d03f4992e5174ebcef41
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/examples
+  repository_id: 203899406
+  url: https://github.com/PaddlePaddle/examples
+  description: null
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-03-30T15:59:25Z'
+  stars: 17
+  readme_url: https://github.com/PaddlePaddle/examples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5c7844fb69d63a33fe0d3a57fb2934c9b56581e2
+  manifest_paths: []
+  source_files_inspected:
+  - api_examples/paddle/fluid/layers/data_0.py
+  - api_examples/paddle/fluid/layers/reduce_sum.py
+  - api_examples/paddle/fluid/layers/sequence_pad.py
+  - api_examples/paddle/fluid/prune_with_input.py
+  repository_tree:
+    status: captured
+    sha: 640e0cd0549c0047b467cc19f6b538b61d51aee3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Unknown from inspected evidence
+  why_used: Unknown from inspected evidence
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api_examples/paddle/fluid/layers/data_0.py,
+    api_examples/paddle/fluid/layers/reduce_sum.py, api_examples/paddle/fluid/layers/sequence_pad.py, api_examples/paddle/fluid/prune_with_input.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/examples/blob/master/README.md
+  path: README.md
+  blob_sha: 5c7844fb69d63a33fe0d3a57fb2934c9b56581e2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 16999
+- type: Git tree
+  status: captured
+  sha: 640e0cd0549c0047b467cc19f6b538b61d51aee3
+  truncated: false
+- type: source_file
+  path: api_examples/paddle/fluid/layers/data_0.py
+  blob_sha: 83bbc2b072454ff850588bdf3a88c20bd013875a
+  retrieved: true
+- type: source_file
+  path: api_examples/paddle/fluid/layers/reduce_sum.py
+  blob_sha: 9c84cb64bffe6ae79a3f42d21592eed00f5400c3
+  retrieved: true
+- type: source_file
+  path: api_examples/paddle/fluid/layers/sequence_pad.py
+  blob_sha: 9df6bdf1db7961beb94b6fd70f494a21840b8d8a
+  retrieved: true
+- type: source_file
+  path: api_examples/paddle/fluid/prune_with_input.py
+  blob_sha: edc11574bca5c115d8096bbbde5bb5cc93217729
+  retrieved: true

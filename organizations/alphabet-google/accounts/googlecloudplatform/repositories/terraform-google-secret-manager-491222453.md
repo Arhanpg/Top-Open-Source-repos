@@ -6,7 +6,7 @@
 - Repository: [GoogleCloudPlatform/terraform-google-secret-manager](https://github.com/GoogleCloudPlatform/terraform-google-secret-manager)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/terraform-google-secret-manager/blob/main/README.md)
-- README blob SHA: 5a85be147a72441b27f5002139e007579a481466
+- README blob SHA: 1dde9ad061b2d7e5b73154a82fe083af1034cf0d
 - README bytes captured: 4476
 - README truncated at capture limit: False
 - Repository ID: 491222453
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T20:04:55+00:00
+- Captured: 2026-12-07T12:55:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 54
 - Forks at capture: 45
 - Last updated: 2026-10-08T06:48:04Z
-- Last pushed: 2026-10-08T06:48:07Z
+- Last pushed: 2026-12-04T15:03:43Z
 - Topics: cft-terraform, gcp, kms, pubsub, security-identity, terraform-module
 
 ## Required manual review

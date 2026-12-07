@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:27:37+00:00
+- Captured: 2026-12-07T12:09:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,18 +51,18 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 57,566,187 |
-| Python | 10,947,678 |
+| Jupyter Notebook | 48,669,512 |
+| Python | 11,049,997 |
 | JavaScript | 474,136 |
 | HTML | 74,588 |
 | Shell | 71,019 |
-| Dockerfile | 70,488 |
+| Dockerfile | 70,489 |
 | PureBasic | 11,115 |
 | CSS | 8,971 |
 | Makefile | 2,751 |
 | Jinja | 1,892 |
 | HCL | 1,807 |
-| Procfile | 899 |
+| Procfile | 852 |
 
 ## Build and dependency manifest paths
 
@@ -85,9 +85,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 8171
-- Forks at capture: 6740
-- Last updated: 2026-11-28T15:40:54Z
-- Last pushed: 2026-11-27T17:37:54Z
+- Forks at capture: 6746
+- Last updated: 2026-12-05T14:56:13Z
+- Last pushed: 2026-12-05T01:38:42Z
 - Topics: python, samples
 
 ## Required manual review

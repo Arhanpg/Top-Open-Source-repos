@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-07T02:25:02+00:00
+Updated: 2026-12-07T16:15:48+00:00
 
 ## Status counts
 
-- evidence_only: 120
+- evidence_only: 126
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -134,4 +134,10 @@ Updated: 2026-12-07T02:25:02+00:00
 | cfn-ps-starrocks-starrocks-682288963 | evidence_only | [cfn-ps-starrocks-starrocks-682288963.md](cfn-ps-starrocks-starrocks-682288963.md) | [cfn-ps-starrocks-starrocks-682288963.yaml](cfn-ps-starrocks-starrocks-682288963.yaml) |
 | cfn-ps-sudo-consultants-serverless-wordpress-682326832 | evidence_only | [cfn-ps-sudo-consultants-serverless-wordpress-682326832.md](cfn-ps-sudo-consultants-serverless-wordpress-682326832.md) | [cfn-ps-sudo-consultants-serverless-wordpress-682326832.yaml](cfn-ps-sudo-consultants-serverless-wordpress-682326832.yaml) |
 | cfn-ps-sumo-logic-cloudsiem-682331170 | evidence_only | [cfn-ps-sumo-logic-cloudsiem-682331170.md](cfn-ps-sumo-logic-cloudsiem-682331170.md) | [cfn-ps-sumo-logic-cloudsiem-682331170.yaml](cfn-ps-sumo-logic-cloudsiem-682331170.yaml) |
+| cfn-ps-sumo-logic-log-centralization-682318761 | evidence_only | [cfn-ps-sumo-logic-log-centralization-682318761.md](cfn-ps-sumo-logic-log-centralization-682318761.md) | [cfn-ps-sumo-logic-log-centralization-682318761.yaml](cfn-ps-sumo-logic-log-centralization-682318761.yaml) |
+| cfn-ps-superwerker-682304252 | evidence_only | [cfn-ps-superwerker-682304252.md](cfn-ps-superwerker-682304252.md) | [cfn-ps-superwerker-682304252.yaml](cfn-ps-superwerker-682304252.yaml) |
+| cfn-ps-tableau-sagemaker-682321824 | evidence_only | [cfn-ps-tableau-sagemaker-682321824.md](cfn-ps-tableau-sagemaker-682321824.md) | [cfn-ps-tableau-sagemaker-682321824.yaml](cfn-ps-tableau-sagemaker-682321824.yaml) |
+| cfn-ps-tableau-server-659377139 | evidence_only | [cfn-ps-tableau-server-659377139.md](cfn-ps-tableau-server-659377139.md) | [cfn-ps-tableau-server-659377139.yaml](cfn-ps-tableau-server-659377139.yaml) |
+| cfn-ps-taskcat-ci-682325177 | evidence_only | [cfn-ps-taskcat-ci-682325177.md](cfn-ps-taskcat-ci-682325177.md) | [cfn-ps-taskcat-ci-682325177.yaml](cfn-ps-taskcat-ci-682325177.yaml) |
+| cfn-ps-thousandeyes-amazon-connect-682320170 | evidence_only | [cfn-ps-thousandeyes-amazon-connect-682320170.md](cfn-ps-thousandeyes-amazon-connect-682320170.md) | [cfn-ps-thousandeyes-amazon-connect-682320170.yaml](cfn-ps-thousandeyes-amazon-connect-682320170.yaml) |
 | github-411533239 | evidence_only | [github-411533239.md](github-411533239.md) | [github-411533239.yaml](github-411533239.yaml) |

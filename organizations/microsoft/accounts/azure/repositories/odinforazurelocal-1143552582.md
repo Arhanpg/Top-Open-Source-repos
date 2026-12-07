@@ -6,8 +6,8 @@
 - Repository: [Azure/odinforazurelocal](https://github.com/Azure/odinforazurelocal)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/odinforazurelocal/blob/main/README.md)
-- README blob SHA: 7cc019131dff7cd50f2edfa87b6cf0f7e62a60dd
-- README bytes captured: 20956
+- README blob SHA: 7ade42f01e715ddf95e353ed710424bae6197eef
+- README bytes captured: 20756
 - README truncated at capture limit: False
 - Repository ID: 1143552582
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Odin, the Norse god embodying strategic thinking and architecture, is your guide for Azure Local deployments. This Optimal Deployment and Infrastructure Navigator provides a decision tree interface to select an Azure Local deployment type, and instance design using validated architecture and network configuration.
+Odin, the Norse god embodying strategic thinking and architecture, is your guide for Azure Local deployments. This Optimal Deployment and Infrastructure Navigator (ODIN) tool provides a decision tree interface to size and select an Azure Local deployment type, and instance design using a validated network architecture and configuration.
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T14:42:32+00:00
+- Captured: 2026-12-07T14:00:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,12 +31,12 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- Version 0.23.09 - Available here: https://aka.ms/ODIN
+- Version 0.23.10 - Available here: https://aka.ms/ODIN
 - Table of Contents
 - Features
 - Core Functionality
 - What's New
-- Version 0.23.09 - Latest Release
+- Version 0.23.10 - December 3, 2026
 - Quick Start
 - Disconnected or Offline Access
 - Prerequisites Checklist
@@ -88,9 +88,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 3,149,402 |
-| HTML | 1,402,455 |
-| CSS | 159,333 |
+| JavaScript | 3,174,354 |
+| HTML | 1,403,280 |
+| CSS | 158,304 |
 | PowerShell | 2,261 |
 
 ## Build and dependency manifest paths
@@ -110,8 +110,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 20
 - Forks at capture: 12
-- Last updated: 2026-10-01T12:39:33Z
-- Last pushed: 2026-11-20T14:30:12Z
+- Last updated: 2026-12-03T09:05:57Z
+- Last pushed: 2026-12-04T20:46:19Z
 - Topics: azurelocal, sovereign-ai
 
 ## Required manual review

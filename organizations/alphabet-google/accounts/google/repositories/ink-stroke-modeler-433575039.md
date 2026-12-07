@@ -6,8 +6,8 @@
 - Repository: [google/ink-stroke-modeler](https://github.com/google/ink-stroke-modeler)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/ink-stroke-modeler/blob/main/README.md)
-- README blob SHA: 7e89f0d36e4ddb809ae5bf513a4380be509c49ad
-- README bytes captured: 37246
+- README blob SHA: fb17bdcd8f38d77abaa035183c3aa45ab8f5c47e
+- README bytes captured: 37248
 - README truncated at capture limit: False
 - Repository ID: 433575039
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T18:17:44+00:00
+- Captured: 2026-12-07T14:29:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | C++ | 495,062 |
-| Starlark | 16,758 |
+| Starlark | 16,759 |
 | CMake | 16,077 |
 | HTML | 192 |
 
@@ -99,9 +99,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 150
-- Forks at capture: 23
+- Forks at capture: 24
 - Last updated: 2026-11-12T12:56:57Z
-- Last pushed: 2026-08-02T15:57:37Z
+- Last pushed: 2026-12-02T20:57:30Z
 - Topics: Not supplied
 
 ## Required manual review

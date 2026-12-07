@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T16:00:03+00:00'
+evidence_fingerprint: 3d214029a364c20bfa6b8320e964fd47e7382fb3c8ed84dc193b15c10508558e
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/StructRL
+  repository_id: 1396077713
+  url: https://github.com/amazon-science/StructRL
+  description: 'Official implementation of "StructRL: Online Structured Reinforcement Learning for Long-Horizon
+    Vision-Language-Action Tasks "'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-30T07:30:14Z'
+  stars: 7
+  readme_url: https://github.com/amazon-science/StructRL/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 57a201104b1650bc88bbd5009a5027ee057267a8
+  manifest_paths: []
+  source_files_inspected:
+  - ablations/beta_sweep/sitecustomize.py
+  - ablations/ungated/sitecustomize.py
+  - ablations/ungated/test_ungated.py
+  - density/checkers/subtask_checker_n29.py
+  repository_tree:
+    status: captured
+    sha: 09d4dbbc43d61680da5d57782967b275fe4c4ef9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Ziyi Yin 1&dagger;* , Sangmin Woo 2&dagger; , Kang Zhou 2 , Sungyeon Kim 2 , Aosong Feng 2 , Haibo Ding
+    2 , Luke Huan 2
+  why_used: 'Official implementation of "StructRL: Online Structured Reinforcement Learning for Long-Horizon Vision-Language-Action
+    Tasks "'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ablations/beta_sweep/sitecustomize.py,
+    ablations/ungated/sitecustomize.py, ablations/ungated/test_ungated.py, density/checkers/subtask_checker_n29.py'
+  setup_and_usage:
+  - 'Getting started: **1. Get the code and the upstream projects** (details in docs/INSTALL.md):'
+  - 'Getting started: git clone https://github.com/amazon-science/StructRL.git && cd StructRL'
+  - 'Getting started: export PROJECT_ROOT=$PWD'
+  - 'Getting started: bash scripts/setup_upstream.sh # RoboCasa365 with GR00T-N1.5'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/StructRL/blob/main/README.md
+  path: README.md
+  blob_sha: 57a201104b1650bc88bbd5009a5027ee057267a8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 487091
+    Shell: 157669
+- type: Git tree
+  status: captured
+  sha: 09d4dbbc43d61680da5d57782967b275fe4c4ef9
+  truncated: false
+- type: source_file
+  path: ablations/beta_sweep/sitecustomize.py
+  blob_sha: c651c425e49781e53c10446fdc265664e495cdaf
+  retrieved: true
+- type: source_file
+  path: ablations/ungated/sitecustomize.py
+  blob_sha: 6466944c0590712083a7f419765d0eebea23a6c6
+  retrieved: true
+- type: source_file
+  path: ablations/ungated/test_ungated.py
+  blob_sha: 57a20f6182e0e6245e6fca62ef3cc0d5ecb6a7ae
+  retrieved: true
+- type: source_file
+  path: density/checkers/subtask_checker_n29.py
+  blob_sha: 4f402fa2ac4b7dc9cd07893d751ae4fe26deacc7
+  retrieved: true

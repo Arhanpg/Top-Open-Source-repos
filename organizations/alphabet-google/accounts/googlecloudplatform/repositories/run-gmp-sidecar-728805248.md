@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:33:37+00:00
+- Captured: 2026-12-07T12:18:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,17 +67,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 533,256 |
-| Makefile | 14,031 |
+| Go | 533,368 |
+| Makefile | 16,343 |
 | Shell | 5,295 |
-| Go Template | 3,463 |
-| Dockerfile | 2,041 |
+| Go Template | 3,607 |
+| PowerShell | 2,286 |
+| Dockerfile | 2,038 |
+| Batchfile | 166 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute, cloud.google.com/go/compute/metadata, cloud.google.com/go/logging, cloud.google.com/go/longrunning, cloud.google.com/go/monitoring, cloud.google.com/go/trace, github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/compute/armcompute/v5, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/network/armnetwork/v4, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/Code-Hex/go-generics-cache, github.com/DeRuina/timberjack, github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/collector, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/collector/googlemanagedprometheus
+- go.mod (capture: captured) — dependency clues: cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute, cloud.google.com/go/compute/metadata, cloud.google.com/go/logging, cloud.google.com/go/longrunning, cloud.google.com/go/monitoring, cloud.google.com/go/trace, github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/DeRuina/timberjack, github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/collector, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/collector/googlemanagedprometheus, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/trace, github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping, github.com/HdrHistogram/hdrhistogram-go
 - Makefile (capture: captured)
 - components/Makefile (capture: captured)
 - run-gmp-sidecar/Dockerfile (capture: captured)
@@ -96,7 +98,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 11
 - Last updated: 2026-10-23T18:02:25Z
-- Last pushed: 2026-11-25T15:22:14Z
+- Last pushed: 2026-12-04T14:33:33Z
 - Topics: Not supplied
 
 ## Required manual review

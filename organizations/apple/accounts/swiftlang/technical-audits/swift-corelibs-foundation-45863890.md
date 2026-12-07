@@ -3,10 +3,10 @@
 - Company: Apple
 - Account: swiftlang
 - Repository: https://github.com/swiftlang/swift-corelibs-foundation
-- Default branch: main
+- Default branch: release/6.5.x
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:18:10+00:00
+- Generated: 2026-12-07T16:06:45+00:00
 
 ## Project purpose
 
@@ -45,12 +45,12 @@ No explicit limitations extracted; this does not mean none exist.
 
 ## Evidence and provenance
 
-- README: https://github.com/swiftlang/swift-corelibs-foundation/blob/main/README.md
+- README: https://github.com/swiftlang/swift-corelibs-foundation/blob/release/6.5.x/README.md
 - README SHA: 5770ced9f8be454914213c85ea2492b123bdef00
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/_CFURLSessionInterface/CMakeLists.txt, Sources/_CFXMLInterface/CMakeLists.txt, Sources/CoreFoundation/CMakeLists.txt
 - Sampled source files: Package.swift, Sources/_CFURLSessionInterface/CFURLSessionInterface.c, Sources/_CFURLSessionInterface/include/CFURLSessionInterface.h, Sources/_CFXMLInterface/CFXMLInterface.c
 - Git tree state: captured
-- Evidence fingerprint: a0a725ee749191fb01dd66f2cffe7aeabdc3f745e8b694f42880c982da91c04b
+- Evidence fingerprint: 2b8707f185d0482811b695b0f20dbc8a723f6ec1961047bc94a9c1336084e5f1
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:47:11+00:00
+- Generated: 2026-12-07T16:15:23+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Jupyter Notebook, Batchfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aws-cdk-lib, constructs
 - Build/package tools: pip requirements file
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt
 - Sampled source files: app.py, lambda/lambda_function.py, sagemaker_s3_pipeline_stack.py
 - Git tree state: captured
-- Evidence fingerprint: a5df7150ec5def8ce490e3e2808881c51a3513b2c46102ca60c03baf2b5c230f
+- Evidence fingerprint: 3007109d9b951079a953a29587eb9d5b0a87620543336cc45d8a8f786d4563ab
 
 ## Unverified / unknown
 

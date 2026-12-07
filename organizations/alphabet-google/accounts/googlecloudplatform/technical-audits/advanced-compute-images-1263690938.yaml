@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T08:57:58+00:00'
-evidence_fingerprint: 1d38ec0358ac8672d70cf99cee6eef44a29ccb6f3d5f8a1855ba7ee49ae7e3ef
+generated_at: '2026-12-07T15:59:47+00:00'
+evidence_fingerprint: 25b9619fa70573369878cd4d49b64e754dfa1633536cb4e923f2fdc2560e6eec
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-24T03:37:13Z'
+  pushed_at: '2026-12-02T05:48:37Z'
   stars: 1
   readme_url: https://github.com/GoogleCloudPlatform/advanced-compute-images/blob/main/README.md
   readme_path: README.md
@@ -26,7 +26,7 @@ repository_metadata:
   - packer/waiter-script.sh
   repository_tree:
     status: captured
-    sha: 43bf1433873ce61095de1da09da7b0757939b6fa
+    sha: 40dfb4d5a1cdcba304b26c32e651102247c4dc82
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -63,12 +63,12 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Shell: 74180
+    Shell: 73948
     HCL: 42136
     Jinja: 7166
 - type: Git tree
   status: captured
-  sha: 43bf1433873ce61095de1da09da7b0757939b6fa
+  sha: 40dfb4d5a1cdcba304b26c32e651102247c4dc82
   truncated: false
 - type: source_file
   path: ansible/roles/core/google-hpc-compute/files/common/mpi-tuning.sh
@@ -76,7 +76,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: packer/startup-script.sh
-  blob_sha: 23ac7b1a4fecf9810c4221784dc891405b811674
+  blob_sha: 5c811aaef7639475940a1fc45e6eea717a9a0766
   retrieved: true
 - type: source_file
   path: packer/waiter-script.sh

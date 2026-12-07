@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/k8s-test-infra](https://github.com/NVIDIA/k8s-test-infra)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/k8s-test-infra/blob/main/README.md)
-- README blob SHA: 70d6bc637f6a74604f9f13193503578564bf6d78
-- README bytes captured: 5619
+- README blob SHA: ca6bbd154833028c6b7926f88df98910538eaf23
+- README bytes captured: 5690
 - README truncated at capture limit: False
 - Repository ID: 733665780
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:35:45+00:00
+- Captured: 2026-12-07T12:25:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,14 +57,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 6,656,587 |
-| C | 142,450 |
-| Shell | 136,303 |
-| Makefile | 58,508 |
-| Go Template | 28,888 |
-| Dockerfile | 19,778 |
+| Go | 8,119,219 |
+| C | 149,219 |
+| Shell | 137,536 |
+| Makefile | 60,473 |
+| Go Template | 40,698 |
+| Dockerfile | 24,373 |
 | Python | 15,362 |
-| Starlark | 12,001 |
+| Starlark | 12,440 |
 
 ## Build and dependency manifest paths
 
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - deployments/control-plane/Dockerfile (capture: captured)
 - deployments/devel/Dockerfile (capture: captured)
 - deployments/imex-binaries/Dockerfile (capture: captured)
-- deployments/nvml-mock/Dockerfile (capture: captured)
+- deployments/mokka-kwok/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 124
-- Forks at capture: 60
-- Last updated: 2026-11-27T16:19:02Z
-- Last pushed: 2026-11-29T08:36:36Z
+- Stars at capture: 129
+- Forks at capture: 62
+- Last updated: 2026-12-05T23:14:48Z
+- Last pushed: 2026-12-05T20:34:40Z
 - Topics: gpu, hardware-simulation, helm, k8s
 
 ## Required manual review

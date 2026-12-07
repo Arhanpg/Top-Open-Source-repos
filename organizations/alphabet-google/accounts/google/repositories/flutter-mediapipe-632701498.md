@@ -6,8 +6,8 @@
 - Repository: [google/flutter-mediapipe](https://github.com/google/flutter-mediapipe)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/flutter-mediapipe/blob/main/README.md)
-- README blob SHA: 10fb9c1be0922057b3e5b8a1586dc02080b7a905
-- README bytes captured: 9864
+- README blob SHA: f6c4dcb9505da04ebdb0e0dd22950fb4c3c716c8
+- README bytes captured: 9918
 - README truncated at capture limit: False
 - Repository ID: 632701498
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T10:26:31+00:00
+- Captured: 2026-12-07T13:45:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,16 +52,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Dart | 2,647,447 |
-| Python | 642,083 |
-| C++ | 210,869 |
-| JavaScript | 202,600 |
-| C | 185,440 |
+| Dart | 2,760,230 |
+| Python | 656,756 |
+| C | 318,714 |
+| JavaScript | 203,909 |
+| C++ | 114,481 |
 | CMake | 21,762 |
-| Java | 18,874 |
+| Shell | 15,021 |
+| Java | 14,625 |
 | Makefile | 9,094 |
 | Swift | 8,178 |
-| Shell | 6,357 |
 | PowerShell | 4,200 |
 | HTML | 3,965 |
 | Ruby | 805 |
@@ -88,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 307
-- Forks at capture: 31
-- Last updated: 2026-11-28T11:44:21Z
-- Last pushed: 2026-11-26T20:17:29Z
+- Stars at capture: 309
+- Forks at capture: 32
+- Last updated: 2026-12-04T10:55:40Z
+- Last pushed: 2026-12-04T04:04:18Z
 - Topics: Not supplied
 
 ## Required manual review

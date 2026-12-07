@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T22:02:20+00:00
+- Captured: 2026-12-07T11:57:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 2036
+- Stars at capture: 2040
 - Forks at capture: 1661
-- Last updated: 2026-11-19T21:57:14Z
-- Last pushed: 2026-11-16T19:50:55Z
+- Last updated: 2026-12-02T23:38:38Z
+- Last pushed: 2026-12-04T15:42:52Z
 - Topics: azure, azure-machine-learning, azureml, data-science, ml
 
 ## Required manual review

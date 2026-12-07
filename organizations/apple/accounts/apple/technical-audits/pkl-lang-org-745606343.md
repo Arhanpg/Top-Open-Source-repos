@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:52:41+00:00
+- Generated: 2026-12-07T16:06:37+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: CSS, JavaScript, TypeScript, Handlebars, Rust, Tree-sitter Query, HTML
+- Languages: CSS, TypeScript, JavaScript, Handlebars, Rust, Tree-sitter Query, HTML
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @antora/asciidoc-loader, @antora/cli, @antora/collector-extension, @antora/content-aggregator, @antora/content-classifier, @antora/document-converter, @antora/lunr-extension, @antora/navigation-builder, @antora/page-composer, @antora/playbook-builder, @antora/redirect-producer, @antora/site-generator, @antora/site-mapper, @antora/site-publisher, @antora/ui-loader, @asciidoctor/tabs, @types/highlight.js, @types/lodash, @types/node, @types/vinyl, asciidoctor, clap, fancy-ansi, feed, highlight.js, lodash, tree-sitter-highlight, tree-sitter-pkl, ts-node, typescript
 - Build/package tools: Gradle Kotlin build file, Cargo manifest, npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle.kts, package.json, buildSrc/build.gradle.kts, pkl-html-highlighter/Cargo.toml
 - Sampled source files: pkl-html-highlighter/src/main.rs, src/feed/index.ts, src/highlighter/index.ts, src/macros/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 8ed02e82e872a43fe0f6370a3fc1fd5e2467408ec2dc9cf4b60651d531e026c9
+- Evidence fingerprint: 533cfc824a908cc72cd7c162b0d07e1ed563dc29e7e04277984a0ed2ec07796d
 
 ## Unverified / unknown
 

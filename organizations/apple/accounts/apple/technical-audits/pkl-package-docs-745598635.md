@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T13:04:17+00:00
+- Generated: 2026-12-07T16:11:15+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle.kts
 - Sampled source files: src/main/kotlin/org/pkl/package_docs/GitHubClient.kt, src/main/kotlin/org/pkl/package_docs/Main.kt, src/main/kotlin/org/pkl/package_docs/PackageDocs.kt
 - Git tree state: captured
-- Evidence fingerprint: d8c096f5743dc966df7d3e21976f765545313d7817cb85fa41922265b9d7cce8
+- Evidence fingerprint: b63093aadb70aa649ca84bb4335c7de717005a72d199f9a8f3ef10b6c7b182dd
 
 ## Unverified / unknown
 

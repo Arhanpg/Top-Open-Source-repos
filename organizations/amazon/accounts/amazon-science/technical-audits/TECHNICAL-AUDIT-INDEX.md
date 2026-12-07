@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-07T02:24:57+00:00
+Updated: 2026-12-07T16:15:49+00:00
 
 ## Status counts
 
-- evidence_only: 124
+- evidence_only: 130
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -133,6 +133,12 @@ Updated: 2026-12-07T02:24:57+00:00
 | sigext-883253356 | evidence_only | [sigext-883253356.md](sigext-883253356.md) | [sigext-883253356.yaml](sigext-883253356.yaml) |
 | sop-bench-1147520119 | evidence_only | [sop-bench-1147520119.md](sop-bench-1147520119.md) | [sop-bench-1147520119.yaml](sop-bench-1147520119.yaml) |
 | speechworthyllms-938441530 | evidence_only | [speechworthyllms-938441530.md](speechworthyllms-938441530.md) | [speechworthyllms-938441530.yaml](speechworthyllms-938441530.yaml) |
+| spherical-diffusion-policy-1011952980 | evidence_only | [spherical-diffusion-policy-1011952980.md](spherical-diffusion-policy-1011952980.md) | [spherical-diffusion-policy-1011952980.yaml](spherical-diffusion-policy-1011952980.yaml) |
 | spider-1380180426 | evidence_only | [spider-1380180426.md](spider-1380180426.md) | [spider-1380180426.yaml](spider-1380180426.yaml) |
+| staminabench-1270532980 | evidence_only | [staminabench-1270532980.md](staminabench-1270532980.md) | [staminabench-1270532980.yaml](staminabench-1270532980.yaml) |
+| structrl-1396077713 | evidence_only | [structrl-1396077713.md](structrl-1396077713.md) | [structrl-1396077713.yaml](structrl-1396077713.yaml) |
 | swan-1230099901 | evidence_only | [swan-1230099901.md](swan-1230099901.md) | [swan-1230099901.yaml](swan-1230099901.yaml) |
 | swe-polybench-958230624 | evidence_only | [swe-polybench-958230624.md](swe-polybench-958230624.md) | [swe-polybench-958230624.yaml](swe-polybench-958230624.yaml) |
+| synthave-1381125750 | evidence_only | [synthave-1381125750.md](synthave-1381125750.md) | [synthave-1381125750.yaml](synthave-1381125750.yaml) |
+| throne-952772593 | evidence_only | [throne-952772593.md](throne-952772593.md) | [throne-952772593.yaml](throne-952772593.yaml) |
+| tiser-995403812 | evidence_only | [tiser-995403812.md](tiser-995403812.md) | [tiser-995403812.yaml](tiser-995403812.yaml) |
