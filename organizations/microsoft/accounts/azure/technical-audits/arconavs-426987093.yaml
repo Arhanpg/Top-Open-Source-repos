@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:59:03+00:00'
+evidence_fingerprint: e71ee46c51382a57971fcc46f81f13b2950b617e99c475ec84c8777386b67315
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ArcOnAVS
+  repository_id: 426987093
+  url: https://github.com/Azure/ArcOnAVS
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-15T12:32:24Z'
+  stars: 7
+  readme_url: https://github.com/Azure/ArcOnAVS/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e2d53077dc1cb4125c2df2167eafce61245594cc
+  manifest_paths: []
+  source_files_inspected:
+  - src/appliance_setup/avs/_avs_orchestrator.py
+  - src/appliance_setup/avs/avsarconboarder/__init__.py
+  - src/appliance_setup/avs/avsarconboarder/bundler/bundler.py
+  repository_tree:
+    status: captured
+    sha: dffce9b25c3a43fe1df4a75ec191e9e2f248f5e7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This helper script is provided to help you simplify the onboarding to ARC on Azure VMware Solution.
+  why_used: This helper script is provided to help you simplify the onboarding to ARC on Azure VMware Solution.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/appliance_setup/avs/__init__.py,
+    src/appliance_setup/avs/_avs_orchestrator.py, src/appliance_setup/avs/avsarconboarder/__init__.py, src/appliance_setup/avs/avsarconboarder/bundler/bundler.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ArcOnAVS/blob/main/README.md
+  path: README.md
+  blob_sha: e2d53077dc1cb4125c2df2167eafce61245594cc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 119881
+    PowerShell: 10239
+    Shell: 4557
+- type: Git tree
+  status: captured
+  sha: dffce9b25c3a43fe1df4a75ec191e9e2f248f5e7
+  truncated: false
+- type: source_file
+  path: src/appliance_setup/avs/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/appliance_setup/avs/_avs_orchestrator.py
+  blob_sha: 9db1f2cdf67831b4485efa4100546d93ff071a21
+  retrieved: true
+- type: source_file
+  path: src/appliance_setup/avs/avsarconboarder/__init__.py
+  blob_sha: 84bd1cedac91cf6b6501b8da75aa2dc2caab9586
+  retrieved: true
+- type: source_file
+  path: src/appliance_setup/avs/avsarconboarder/bundler/bundler.py
+  blob_sha: e9e46cf600c5693937ba3e8423e458a1dcb3915e
+  retrieved: true

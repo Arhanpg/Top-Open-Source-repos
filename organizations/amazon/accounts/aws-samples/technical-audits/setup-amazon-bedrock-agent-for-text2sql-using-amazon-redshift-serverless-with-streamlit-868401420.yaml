@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T08:02:07+00:00'
+evidence_fingerprint: 52d7cf56f5e34ef92c16531750145c562485412cae3fe1c61605e57f95ce96a8
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Setup-Amazon-Bedrock-Agent-for-Text2SQL-Using-Amazon-Redshift-Serverless-with-Streamlit
+  repository_id: 868401420
+  url: https://github.com/aws-samples/Setup-Amazon-Bedrock-Agent-for-Text2SQL-Using-Amazon-Redshift-Serverless-with-Streamlit
+  description: This project integrates AWS services to create a natural language interface for querying Amazon Redshift
+    Serverless databases. It utilizes Amazon Bedrock for AI-powered text-to-SQL conversion, AWS Lambda for database
+    operations, and a Streamlit frontend for user interaction. The system is deployed using AWS CloudFormation.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-04T11:35:20Z'
+  stars: 6
+  readme_url: https://github.com/aws-samples/Setup-Amazon-Bedrock-Agent-for-Text2SQL-Using-Amazon-Redshift-Serverless-with-Streamlit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3d245bb59b005f933e3f029ec0da32e7ee264571
+  manifest_paths:
+  - streamlit_app/requirements.txt
+  source_files_inspected:
+  - streamlit_app/app.py
+  - function/lambda_function.py
+  - function/redshift_serverless_functions.py
+  - restart_streamlit.sh
+  repository_tree:
+    status: captured
+    sha: c8e889c4df1cd485e466388c1873fd39cffc3b9c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project sets up an Amazon Bedrock agent with an action group that translates natural language to
+    SQL queries. It uses Amazon Redshift Serverless for data storage and querying, with a Streamlit frontend for
+    user interaction.
+  why_used: This project integrates AWS services to create a natural language interface for querying Amazon Redshift
+    Serverless databases. It utilizes Amazon Bedrock for AI-powered text-to-SQL conversion, AWS Lambda for database
+    operations, and a Streamlit frontend for user interaction. The system is deployed using AWS CloudFormation.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - boto3
+    - pandas
+    - streamlit
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: streamlit_app/app.py,
+    function/lambda_function.py, function/redshift_serverless_functions.py, restart_streamlit.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Setup-Amazon-Bedrock-Agent-for-Text2SQL-Using-Amazon-Redshift-Serverless-with-Streamlit/blob/main/README.md
+  path: README.md
+  blob_sha: 3d245bb59b005f933e3f029ec0da32e7ee264571
+  retrieved: true
+- type: manifest
+  path: streamlit_app/requirements.txt
+  blob_sha: 78ef3ffc7482fea9350162a66c86df135416a70f
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: c8e889c4df1cd485e466388c1873fd39cffc3b9c
+  truncated: false
+- type: source_file
+  path: streamlit_app/app.py
+  blob_sha: b8f2dc71a7e518c8affb1816bfa21397a0aeabbb
+  retrieved: true
+- type: source_file
+  path: function/lambda_function.py
+  blob_sha: 02f74690647a1827d10c1ec24259b28583e05ee6
+  retrieved: true
+- type: source_file
+  path: function/redshift_serverless_functions.py
+  blob_sha: 517e664db5abdeb3f54f04687310c0bc83fddd6f
+  retrieved: true
+- type: source_file
+  path: restart_streamlit.sh
+  blob_sha: d64ad138d12c6fb5065ec89c243da984b8fd4f9d
+  retrieved: true

@@ -1,0 +1,194 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:53:52+00:00'
+evidence_fingerprint: 0943dc79961a7b1a9b0a3e714baec65156faeca8509ca00352201302ba8ca72a
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Serverless-Retrieval-Augmented-Generation-RAG-on-AWS
+  repository_id: 769222714
+  url: https://github.com/aws-samples/Serverless-Retrieval-Augmented-Generation-RAG-on-AWS
+  description: A full-stack serverless RAG workflow. This is thought for running PoCs, prototypes and bootstrap
+    your MVP.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-18T23:01:43Z'
+  stars: 94
+  readme_url: https://github.com/aws-samples/Serverless-Retrieval-Augmented-Generation-RAG-on-AWS/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 87cffeebf8f64bb8b57d10fdb1c53976b5b173ef
+  manifest_paths:
+  - package.json
+  - lambda/document-processor/Dockerfile
+  - lambda/document-processor/requirements.txt
+  - lambda/inference/Dockerfile
+  - lambda/inference/package.json
+  - lambda/websocket-authorizer/package.json
+  source_files_inspected:
+  - lambda/document-processor/app.py
+  - lib/serverless-rag-on-aws-stack.ts
+  - lib/utils.ts
+  - resources/ui/src/App-configured.jsx
+  repository_tree:
+    status: captured
+    sha: c7b0da36e08743814c1fac6ab87c1499af3e5689
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: To learn more about this architecture, please refer to this article.
+  why_used: A full-stack serverless RAG workflow. This is thought for running PoCs, prototypes and bootstrap your
+    MVP.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/auth-construct'
+    - '@aws-crypto/sha256-js'
+    - '@aws-sdk/client-bedrock'
+    - '@aws-sdk/client-bedrock-runtime'
+    - '@aws-sdk/client-cognito-identity'
+    - '@aws-sdk/client-ssm'
+    - '@aws-sdk/credential-provider-node'
+    - '@aws-sdk/types'
+    - '@langchain/community'
+    - '@types/jest'
+    - '@types/js-yaml'
+    - '@types/node'
+    - PyYAML
+    - SQLAlchemy
+    - aiohttp
+    - aiosignal
+    - annotated-types
+    - anyio
+    - async-timeout
+    - attrs
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-jwt-verify
+    - aws-sdk
+    - boto3
+    - botocore
+    - cachetools
+    - certifi
+    - charset-normalizer
+    - click
+    - constructs
+    - dataclasses-json
+    - decorator
+    - deprecation
+    - esbuild
+    - exceptiongroup
+    - frozenlist
+    - greenlet
+    - idna
+    - jest
+    - jmespath
+    - js-yaml
+    - jsonpatch
+    - jsonpointer
+    - jsonwebtoken
+    - lancedb
+    - langchain
+    - langsmith
+    - marshmallow
+    - multidict
+    - mypy-extensions
+    - numpy
+    - packaging
+    - pyarrow
+    - pydantic
+    - pydantic_core
+    - pylance
+    - pypdf
+    - python-dateutil
+    - ratelimiter
+    - requests
+    - retry
+    - s3transfer
+    - semver
+    - six
+    - sniffio
+    - source-map-support
+    - tenacity
+    - tqdm
+    - ts-jest
+    - ts-node
+    - typescript
+    - typing-inspect
+    - typing_extensions
+    - urllib3
+    - vectordb
+    - yarl
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/document-processor/app.py,
+    lib/serverless-rag-on-aws-stack.ts, lib/utils.ts, resources/ui/src/App-configured.jsx'
+  setup_and_usage:
+  - 'Installation: nvm use # makes use of node 18'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Serverless-Retrieval-Augmented-Generation-RAG-on-AWS/blob/main/README.md
+  path: README.md
+  blob_sha: 87cffeebf8f64bb8b57d10fdb1c53976b5b173ef
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: cb007006b28f06d905ca2ac8a645743ba0ce0ca8
+  retrieved: true
+- type: manifest
+  path: lambda/document-processor/Dockerfile
+  blob_sha: 5649604e1e9fb582ee42174dec88354e5bfd6b6c
+  retrieved: true
+- type: manifest
+  path: lambda/document-processor/requirements.txt
+  blob_sha: 1814b8b048e8a8d4895369d29f74960056a3c4ae
+  retrieved: true
+- type: manifest
+  path: lambda/inference/Dockerfile
+  blob_sha: be1bc0fa7353f8b23875a1d5dd2535c70ecf9467
+  retrieved: true
+- type: manifest
+  path: lambda/inference/package.json
+  blob_sha: d59d83823ffef45ba0ca9d60fcc0220177dc6d82
+  retrieved: true
+- type: manifest
+  path: lambda/websocket-authorizer/package.json
+  blob_sha: 4af373072c95f889c574e6e833adad7156024cb9
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: c7b0da36e08743814c1fac6ab87c1499af3e5689
+  truncated: false
+- type: source_file
+  path: lambda/document-processor/app.py
+  blob_sha: 9dd247398bc828dadeb90fa2c3fd386e26026691
+  retrieved: true
+- type: source_file
+  path: lib/serverless-rag-on-aws-stack.ts
+  blob_sha: c9926e4867b564667dd2dee5ddfb2294fb1a03f4
+  retrieved: true
+- type: source_file
+  path: lib/utils.ts
+  blob_sha: b617f8cddb311ccbe94d7e27bf51b8cb6bc117d6
+  retrieved: true
+- type: source_file
+  path: resources/ui/src/App-configured.jsx
+  blob_sha: 906741f7e0b7d309ad1576a7050e67447eb3bcf2
+  retrieved: true

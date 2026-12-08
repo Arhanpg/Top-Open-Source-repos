@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T09:10:07+00:00'
-evidence_fingerprint: 8815ddb299691645ffc52afdd1b43cb171eebff2f427aecbe0e86d5d12bb8c2d
+generated_at: '2026-12-08T08:00:08+00:00'
+evidence_fingerprint: b06b5baefd5a878584c067e8a64b61f728b6596ebc692b4d1b5d5035b33e435e
 repository_metadata:
   company: SAP
   account: SAP
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-29T08:27:42Z'
-  stars: 29
+  pushed_at: '2026-12-05T22:24:41Z'
+  stars: 31
   readme_url: https://github.com/SAP/astonish/blob/main/README.md
   readme_path: README.md
   readme_sha: 7db4130f024735bccba290dfdf282a99be51bb3c
@@ -34,7 +34,7 @@ repository_metadata:
   - cmd/astonish-sandbox-entrypoint-script/main_test.go
   repository_tree:
     status: captured
-    sha: 53885fac50b2bd5c501dd1ed34bf181a237bbb3d
+    sha: af29a38de0232b658dc94e1bacdf29376f144004
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -47,14 +47,14 @@ analysis:
     languages:
     - Go
     - TypeScript
+    - Python
     - JavaScript
-    - CSS
     - Shell
+    - CSS
     - Makefile
     - Dockerfile
     - Go Template
     - HTML
-    - Tree-sitter Query
     frameworks_and_libraries: []
     dependencies:
     - '@codemirror/lang-javascript'
@@ -223,11 +223,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 64bdb566df03ebab99875d443bc698c0909639c3
+  blob_sha: af55f27ccc0d2f6d3f4ff4fcaf9dd280ae1af5e2
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: 8728cb7af9e46ec0cca367f6477d448592af563c
+  blob_sha: 2125fb412139554abdeac4e3c4c844f65118435b
   retrieved: true
 - type: manifest
   path: docs/Makefile
@@ -243,23 +243,23 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: web/package.json
-  blob_sha: 955162e582e651ac11bf3fcf28fbb50c3cbbda6a
+  blob_sha: 98224aa2ad10f3428e8e9e757c9101c2200da645
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 16308589
-    TypeScript: 3766509
+    Go: 33093153
+    TypeScript: 4598936
+    Python: 1207060
     JavaScript: 229316
+    Shell: 88761
     CSS: 58821
-    Shell: 47322
-    Makefile: 42978
-    Dockerfile: 25337
-    Go Template: 9506
+    Makefile: 44353
+    Dockerfile: 24666
+    Go Template: 12007
     HTML: 4196
-    Tree-sitter Query: 2220
 - type: Git tree
   status: captured
-  sha: 53885fac50b2bd5c501dd1ed34bf181a237bbb3d
+  sha: af29a38de0232b658dc94e1bacdf29376f144004
   truncated: false
 - type: source_file
   path: cmd/astonish-sandbox-entrypoint-script/main.go

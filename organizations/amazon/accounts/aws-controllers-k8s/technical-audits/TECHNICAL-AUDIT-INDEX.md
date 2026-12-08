@@ -1,10 +1,10 @@
 # Technical audits — aws-controllers-k8s
 
-Updated: 2026-12-07T16:15:54+00:00
+Updated: 2026-12-08T08:06:03+00:00
 
 ## Status counts
 
-- evidence_only: 99
+- evidence_only: 104
 
 ## Repository dossiers
 
@@ -76,6 +76,7 @@ Updated: 2026-12-07T16:15:54+00:00
 | lambda-controller-368898867 | evidence_only | [lambda-controller-368898867.md](lambda-controller-368898867.md) | [lambda-controller-368898867.yaml](lambda-controller-368898867.yaml) |
 | lambdacore-controller-1280533452 | evidence_only | [lambdacore-controller-1280533452.md](lambdacore-controller-1280533452.md) | [lambdacore-controller-1280533452.yaml](lambdacore-controller-1280533452.yaml) |
 | lambdamicrovms-controller-1278545669 | evidence_only | [lambdamicrovms-controller-1278545669.md](lambdamicrovms-controller-1278545669.md) | [lambdamicrovms-controller-1278545669.yaml](lambdamicrovms-controller-1278545669.yaml) |
+| lambdaweb-controller-1479994584 | evidence_only | [lambdaweb-controller-1479994584.md](lambdaweb-controller-1479994584.md) | [lambdaweb-controller-1479994584.yaml](lambdaweb-controller-1479994584.yaml) |
 | memorydb-controller-430855576 | evidence_only | [memorydb-controller-430855576.md](memorydb-controller-430855576.md) | [memorydb-controller-430855576.yaml](memorydb-controller-430855576.yaml) |
 | mq-controller-335394808 | evidence_only | [mq-controller-335394808.md](mq-controller-335394808.md) | [mq-controller-335394808.yaml](mq-controller-335394808.yaml) |
 | mwaa-controller-1140172848 | evidence_only | [mwaa-controller-1140172848.md](mwaa-controller-1140172848.md) | [mwaa-controller-1140172848.yaml](mwaa-controller-1140172848.yaml) |
@@ -109,3 +110,7 @@ Updated: 2026-12-07T16:15:54+00:00
 | sfn-controller-333629276 | evidence_only | [sfn-controller-333629276.md](sfn-controller-333629276.md) | [sfn-controller-333629276.yaml](sfn-controller-333629276.yaml) |
 | sns-controller-333621911 | evidence_only | [sns-controller-333621911.md](sns-controller-333621911.md) | [sns-controller-333621911.yaml](sns-controller-333621911.yaml) |
 | sqs-controller-335385618 | evidence_only | [sqs-controller-335385618.md](sqs-controller-335385618.md) | [sqs-controller-335385618.yaml](sqs-controller-335385618.yaml) |
+| ssm-controller-599711206 | evidence_only | [ssm-controller-599711206.md](ssm-controller-599711206.md) | [ssm-controller-599711206.yaml](ssm-controller-599711206.yaml) |
+| ssoadmin-controller-671596543 | evidence_only | [ssoadmin-controller-671596543.md](ssoadmin-controller-671596543.md) | [ssoadmin-controller-671596543.yaml](ssoadmin-controller-671596543.yaml) |
+| stats-1050076711 | evidence_only | [stats-1050076711.md](stats-1050076711.md) | [stats-1050076711.yaml](stats-1050076711.yaml) |
+| test-infra-337885273 | evidence_only | [test-infra-337885273.md](test-infra-337885273.md) | [test-infra-337885273.yaml](test-infra-337885273.yaml) |

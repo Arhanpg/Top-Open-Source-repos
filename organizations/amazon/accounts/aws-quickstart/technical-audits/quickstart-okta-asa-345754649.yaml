@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:40:31+00:00'
+evidence_fingerprint: f9e8cef356bec53f967077a3d7ed4dc377d22fe25dfed16d913dccab3413f50f
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-okta-asa
+  repository_id: 345754649
+  url: https://github.com/aws-quickstart/quickstart-okta-asa
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:51:27Z'
+  stars: 2
+  readme_url: https://github.com/aws-quickstart/quickstart-okta-asa/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e87b6cebc0896ff03b676a50a712b339d442a2db
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/auditing_configure.sh
+  - scripts/bastion_bootstrap.sh
+  - scripts/install_asa_bastion.sh
+  - scripts/install_asa_target.sh
+  repository_tree:
+    status: captured
+    sha: 0c27c400c607623de98232dd687c2bf89bc68fd8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/auditing_configure.sh,
+    scripts/bastion_bootstrap.sh, scripts/install_asa_bastion.sh, scripts/install_asa_target.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-okta-asa/blob/main/README.md
+  path: README.md
+  blob_sha: e87b6cebc0896ff03b676a50a712b339d442a2db
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 27152
+- type: Git tree
+  status: captured
+  sha: 0c27c400c607623de98232dd687c2bf89bc68fd8
+  truncated: false
+- type: source_file
+  path: scripts/auditing_configure.sh
+  blob_sha: 2a259248aea1f1234d079ab6e3c5c5fc6a76d869
+  retrieved: true
+- type: source_file
+  path: scripts/bastion_bootstrap.sh
+  blob_sha: b8136093ff963a1154f05a626ad71f539fd447a0
+  retrieved: true
+- type: source_file
+  path: scripts/install_asa_bastion.sh
+  blob_sha: 02bce238e27335dfd6bad9a85d51f2680c609181
+  retrieved: true
+- type: source_file
+  path: scripts/install_asa_target.sh
+  blob_sha: 91c1e57ba68dff61c9a0ad2628c86ee63057a520
+  retrieved: true

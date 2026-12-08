@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:50:32+00:00'
+evidence_fingerprint: b955fea2b9dfe3d8f4bdf966a3de55b4b53c766f7a575b581ddc5dc073b93fed
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/modulus
+  repository_id: 789967743
+  url: https://github.com/PaddlePaddle/modulus
+  description: Open-source deep-learning framework for building, training, and fine-tuning deep learning models
+    using state-of-the-art Physics-ML methods
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2024-05-24T06:27:01Z'
+  stars: 2
+  readme_url: https://github.com/PaddlePaddle/modulus/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 91aca5d653354f6264af977ac4776b01f4bdc388
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  - pyproject.toml
+  - docs/Makefile
+  - examples/additive_manufacturing/sintering_physics/requirements.txt
+  - examples/cfd/darcy_physics_informed/requirements.txt
+  source_files_inspected:
+  - modulus/__init__.py
+  - modulus/constants.py
+  - modulus/datapipes/__init__.py
+  - modulus/datapipes/benchmarks/__init__.py
+  repository_tree:
+    status: captured
+    sha: da14e5e49bd83930999968ae825f27f5e71422d7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Modulus is an open source deep-learning framework for building, training, and fine-tuning deep learning
+    models using state-of-the-art Physics-ML methods.
+  why_used: Open-source deep-learning framework for building, training, and fine-tuning deep learning models using
+    state-of-the-art Physics-ML methods
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - certifi
+    - fsspec
+    - gdown
+    - numpy
+    - nvidia_dali_cuda120
+    - nvtx
+    - onnx
+    - pytz
+    - s3fs
+    - setuptools
+    - tensorflow
+    - torch
+    - tqdm
+    - treelib
+    - xarray
+    - zarr
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: modulus/__init__.py,
+    modulus/constants.py, modulus/datapipes/__init__.py, modulus/datapipes/benchmarks/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/modulus/blob/main/README.md
+  path: README.md
+  blob_sha: 91aca5d653354f6264af977ac4776b01f4bdc388
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 7688fdca2255e80d643da03d629c88a7d1ac11c2
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 310ee92c2b60f3de6bb58f63270d321627f6ba37
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: a7a5ce49c56511f75fb092b731b3e9cb19d10254
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 4cad7a96a7d5b7769ac7309c4a9e50661917ac37
+  retrieved: true
+- type: manifest
+  path: examples/additive_manufacturing/sintering_physics/requirements.txt
+  blob_sha: 651ed5b7f1e0187d31e01c050f36c13c92129d0c
+  retrieved: true
+- type: manifest
+  path: examples/cfd/darcy_physics_informed/requirements.txt
+  blob_sha: 19387ace9ba323d20a1b0ae1ea966fdb910e242c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1832677
+    Dockerfile: 8631
+    Makefile: 2010
+    Shell: 403
+- type: Git tree
+  status: captured
+  sha: da14e5e49bd83930999968ae825f27f5e71422d7
+  truncated: false
+- type: source_file
+  path: modulus/__init__.py
+  blob_sha: df646b639d603d49e489d6d70742329ee80018ea
+  retrieved: true
+- type: source_file
+  path: modulus/constants.py
+  blob_sha: 3640881cff1edcc9bc630a0a6a40a2aa4613276a
+  retrieved: true
+- type: source_file
+  path: modulus/datapipes/__init__.py
+  blob_sha: b2f171d4ac67714720b86a020d4f77ac6d1bf5bc
+  retrieved: true
+- type: source_file
+  path: modulus/datapipes/benchmarks/__init__.py
+  blob_sha: b2f171d4ac67714720b86a020d4f77ac6d1bf5bc
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-07T16:15:49+00:00
+Updated: 2026-12-08T08:06:02+00:00
 
 ## Status counts
 
-- evidence_only: 82
+- evidence_only: 87
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -95,6 +95,11 @@ Updated: 2026-12-07T16:15:49+00:00
 | amazon-ssm-agent-selinux-574578031 | evidence_only | [amazon-ssm-agent-selinux-574578031.md](amazon-ssm-agent-selinux-574578031.md) | [amazon-ssm-agent-selinux-574578031.yaml](amazon-ssm-agent-selinux-574578031.yaml) |
 | amazon-ssm-document-language-service-293366546 | evidence_only | [amazon-ssm-document-language-service-293366546.md](amazon-ssm-document-language-service-293366546.md) | [amazon-ssm-document-language-service-293366546.yaml](amazon-ssm-document-language-service-293366546.yaml) |
 | amazon-states-language-service-245539731 | evidence_only | [amazon-states-language-service-245539731.md](amazon-states-language-service-245539731.md) | [amazon-states-language-service-245539731.yaml](amazon-states-language-service-245539731.yaml) |
+| amazon-vpc-cni-k8s-107597148 | evidence_only | [amazon-vpc-cni-k8s-107597148.md](amazon-vpc-cni-k8s-107597148.md) | [amazon-vpc-cni-k8s-107597148.yaml](amazon-vpc-cni-k8s-107597148.yaml) |
+| amazon-vpc-cni-plugins-172585033 | evidence_only | [amazon-vpc-cni-plugins-172585033.md](amazon-vpc-cni-plugins-172585033.md) | [amazon-vpc-cni-plugins-172585033.yaml](amazon-vpc-cni-plugins-172585033.yaml) |
+| amazon-vpc-resource-controller-k8s-300085572 | evidence_only | [amazon-vpc-resource-controller-k8s-300085572.md](amazon-vpc-resource-controller-k8s-300085572.md) | [amazon-vpc-resource-controller-k8s-300085572.yaml](amazon-vpc-resource-controller-k8s-300085572.yaml) |
+| aperf-520187897 | evidence_only | [aperf-520187897.md](aperf-520187897.md) | [aperf-520187897.yaml](aperf-520187897.yaml) |
+| api-models-aws-925366947 | evidence_only | [api-models-aws-925366947.md](api-models-aws-925366947.md) | [api-models-aws-925366947.yaml](api-models-aws-925366947.yaml) |
 | audit-plugin-for-mysql-491703714 | manual_reviewed | [audit-plugin-for-mysql-491703714.md](audit-plugin-for-mysql-491703714.md) | [audit-plugin-for-mysql-491703714.yaml](audit-plugin-for-mysql-491703714.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |

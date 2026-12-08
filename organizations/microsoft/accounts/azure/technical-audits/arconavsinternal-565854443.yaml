@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T08:03:11+00:00'
+evidence_fingerprint: 685232d82abcaa256b66fc24976a65021c11410aba629f0e534f3372947e236b
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ArcOnAVSInternal
+  repository_id: 565854443
+  url: https://github.com/Azure/ArcOnAVSInternal
+  description: 'Code for Automated Experience for enabling Azure Arc on AVS. This will be invoked by service. This
+    is not meant for direct usage. '
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-13T05:17:29Z'
+  stars: 1
+  readme_url: https://github.com/Azure/ArcOnAVSInternal/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5cd7cecfc87a7a3d4fe78421b6e04ba7d501b1b0
+  manifest_paths: []
+  source_files_inspected:
+  - src/appliance-onboarding-script/appliance_setup/avs/_avs_orchestrator.py
+  - src/appliance-onboarding-script/appliance_setup/avs/avsarconboarder/__init__.py
+  - src/appliance-onboarding-script/appliance_setup/avs/avsarconboarder/bundler/bundler.py
+  repository_tree:
+    status: captured
+    sha: a561d54123c32a1f41b3ac1a05a5849c579e1ac0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> This repo has been populated by an initial template to help get you started. Please > make sure to
+    update the content to build a great experience for community-building.'
+  why_used: Code for Automated Experience for enabling Azure Arc on AVS. This will be invoked by service. This is
+    not meant for direct usage.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/appliance-onboarding-script/appliance_setup/avs/__init__.py,
+    src/appliance-onboarding-script/appliance_setup/avs/_avs_orchestrator.py, src/appliance-onboarding-script/appliance_setup/avs/avsarconboarder/__init__.py,
+    src/appliance-onboarding-script/appliance_setup/avs/avsarconboarder/bundler/bundler.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ArcOnAVSInternal/blob/main/README.md
+  path: README.md
+  blob_sha: 5cd7cecfc87a7a3d4fe78421b6e04ba7d501b1b0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 132062
+    PowerShell: 7657
+    Shell: 3564
+- type: Git tree
+  status: captured
+  sha: a561d54123c32a1f41b3ac1a05a5849c579e1ac0
+  truncated: false
+- type: source_file
+  path: src/appliance-onboarding-script/appliance_setup/avs/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/appliance-onboarding-script/appliance_setup/avs/_avs_orchestrator.py
+  blob_sha: ad35359c73e4f0db5cc3ce834dd33add41fe9477
+  retrieved: true
+- type: source_file
+  path: src/appliance-onboarding-script/appliance_setup/avs/avsarconboarder/__init__.py
+  blob_sha: 84bd1cedac91cf6b6501b8da75aa2dc2caab9586
+  retrieved: true
+- type: source_file
+  path: src/appliance-onboarding-script/appliance_setup/avs/avsarconboarder/bundler/bundler.py
+  blob_sha: e9e46cf600c5693937ba3e8423e458a1dcb3915e
+  retrieved: true

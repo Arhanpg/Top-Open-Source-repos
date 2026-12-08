@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-07T16:15:48+00:00
+Updated: 2026-12-08T08:06:15+00:00
 
 ## Status counts
 
-- evidence_only: 126
+- evidence_only: 133
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -140,4 +140,11 @@ Updated: 2026-12-07T16:15:48+00:00
 | cfn-ps-tableau-server-659377139 | evidence_only | [cfn-ps-tableau-server-659377139.md](cfn-ps-tableau-server-659377139.md) | [cfn-ps-tableau-server-659377139.yaml](cfn-ps-tableau-server-659377139.yaml) |
 | cfn-ps-taskcat-ci-682325177 | evidence_only | [cfn-ps-taskcat-ci-682325177.md](cfn-ps-taskcat-ci-682325177.md) | [cfn-ps-taskcat-ci-682325177.yaml](cfn-ps-taskcat-ci-682325177.yaml) |
 | cfn-ps-thousandeyes-amazon-connect-682320170 | evidence_only | [cfn-ps-thousandeyes-amazon-connect-682320170.md](cfn-ps-thousandeyes-amazon-connect-682320170.md) | [cfn-ps-thousandeyes-amazon-connect-682320170.yaml](cfn-ps-thousandeyes-amazon-connect-682320170.yaml) |
+| cfn-ps-tmax-tibero-682662061 | evidence_only | [cfn-ps-tmax-tibero-682662061.md](cfn-ps-tmax-tibero-682662061.md) | [cfn-ps-tmax-tibero-682662061.yaml](cfn-ps-tmax-tibero-682662061.yaml) |
+| cfn-ps-trendmicro-deepsecurity-672001114 | evidence_only | [cfn-ps-trendmicro-deepsecurity-672001114.md](cfn-ps-trendmicro-deepsecurity-672001114.md) | [cfn-ps-trendmicro-deepsecurity-672001114.yaml](cfn-ps-trendmicro-deepsecurity-672001114.yaml) |
+| cfn-ps-uipath-automation-suite-703072716 | evidence_only | [cfn-ps-uipath-automation-suite-703072716.md](cfn-ps-uipath-automation-suite-703072716.md) | [cfn-ps-uipath-automation-suite-703072716.yaml](cfn-ps-uipath-automation-suite-703072716.yaml) |
+| cfn-ps-uipath-orchestrator-682306256 | evidence_only | [cfn-ps-uipath-orchestrator-682306256.md](cfn-ps-uipath-orchestrator-682306256.md) | [cfn-ps-uipath-orchestrator-682306256.yaml](cfn-ps-uipath-orchestrator-682306256.yaml) |
+| cfn-ps-uipath-robot-682291721 | evidence_only | [cfn-ps-uipath-robot-682291721.md](cfn-ps-uipath-robot-682291721.md) | [cfn-ps-uipath-robot-682291721.yaml](cfn-ps-uipath-robot-682291721.yaml) |
+| cfn-ps-vesoft-nebula-graph-cloud-682253432 | evidence_only | [cfn-ps-vesoft-nebula-graph-cloud-682253432.md](cfn-ps-vesoft-nebula-graph-cloud-682253432.md) | [cfn-ps-vesoft-nebula-graph-cloud-682253432.yaml](cfn-ps-vesoft-nebula-graph-cloud-682253432.yaml) |
+| cfn-ps-vmware-tanzu-application-platform-682324926 | evidence_only | [cfn-ps-vmware-tanzu-application-platform-682324926.md](cfn-ps-vmware-tanzu-application-platform-682324926.md) | [cfn-ps-vmware-tanzu-application-platform-682324926.yaml](cfn-ps-vmware-tanzu-application-platform-682324926.yaml) |
 | github-411533239 | evidence_only | [github-411533239.md](github-411533239.md) | [github-411533239.yaml](github-411533239.yaml) |

@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T08:06:00+00:00'
+evidence_fingerprint: 29a75a4eaff55f9c3bdd35a3e5d6597fd2aedf84b2bcce1155242f9efd27075b
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cfn-ps-vmware-tanzu-application-platform
+  repository_id: 682324926
+  url: https://github.com/aws-ia/cfn-ps-vmware-tanzu-application-platform
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T14:43:37Z'
+  stars: 1
+  readme_url: https://github.com/aws-ia/cfn-ps-vmware-tanzu-application-platform/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 95aa9a02587e880877e67c457db0c4348f00de3a
+  manifest_paths:
+  - Makefile
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  - ci/images/docker-image/Dockerfile
+  - ci/images/inclusive-lang-image/Dockerfile
+  source_files_inspected:
+  - tap-setup-scripts/src/cloud-init.sh
+  - tap-setup-scripts/src/functions.sh
+  - tap-setup-scripts/src/install-tools.sh
+  - tap-setup-scripts/src/tap-main.sh
+  repository_tree:
+    status: captured
+    sha: 1ce7f4b2ac2b1f03daafa2190213ff62d47871d9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: For architectural details, step-by-step instructions, and customization options, see the deployment guide.
+  why_used: For architectural details, step-by-step instructions, and customization options, see the deployment
+    guide.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Shell
+    - Python
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tap-setup-scripts/src/cloud-init.sh,
+    tap-setup-scripts/src/functions.sh, tap-setup-scripts/src/install-tools.sh, tap-setup-scripts/src/tap-main.sh'
+  setup_and_usage: []
+  limitations:
+  - 'VMware Tanzu Application Platform-Partner Solution: For architectural details, step-by-step instructions, and
+    customization options, see the deployment guide.'
+  - 'VMware Tanzu Application Platform-Partner Solution: To post feedback, submit feature ideas, or report bugs,
+    use the **Issues** section of this GitHub repo.'
+  - 'VMware Tanzu Application Platform-Partner Solution: To submit code for this Quick Start, see the AWS Partner
+    Solution Contributor''s Kit.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cfn-ps-vmware-tanzu-application-platform/blob/main/README.md
+  path: README.md
+  blob_sha: 95aa9a02587e880877e67c457db0c4348f00de3a
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: e984b71b719172853f30bdafc00bf8712f9d3713
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: 6ed770737f66fce33a512b38308ad61bfd87e5dc
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 8f713604dcc65604d6bc4e3861eaa0331aa9012e
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: e8d7c3202c6e2fb61ecf1f9eb168090e2e8c4d2e
+  retrieved: true
+- type: manifest
+  path: ci/images/docker-image/Dockerfile
+  blob_sha: 5f8aa129657044dbe8c445e0798b5fa8e96164e8
+  retrieved: true
+- type: manifest
+  path: ci/images/inclusive-lang-image/Dockerfile
+  blob_sha: 13b2d8c9ef63c3fd098f59c48fd773ef8d62bcb3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 117503
+    Shell: 82017
+    Python: 2783
+    Dockerfile: 2417
+    Makefile: 384
+- type: Git tree
+  status: captured
+  sha: 1ce7f4b2ac2b1f03daafa2190213ff62d47871d9
+  truncated: false
+- type: source_file
+  path: tap-setup-scripts/src/cloud-init.sh
+  blob_sha: e21f929cb7578056ecfffab7b84d59c8b01b5580
+  retrieved: true
+- type: source_file
+  path: tap-setup-scripts/src/functions.sh
+  blob_sha: 99b4c9ccd94346c5cdda307cce187303d2510ffc
+  retrieved: true
+- type: source_file
+  path: tap-setup-scripts/src/install-tools.sh
+  blob_sha: 9f678d829b77612324d28214fd465d8c5be184ae
+  retrieved: true
+- type: source_file
+  path: tap-setup-scripts/src/tap-main.sh
+  blob_sha: 31835ae39ed7bf7ddde5ab254d4051057ba5b97f
+  retrieved: true

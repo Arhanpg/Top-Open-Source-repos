@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:41:37+00:00
+- Generated: 2026-12-08T08:03:19+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: PowerShell, C#
+- Languages: PowerShell, Python, C#, JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: plugins/dotnet-codeflow/skills/flow-analysis/scripts/flow-health.cs, workflows/pr-docs-check/scripts/config.py, workflows/pr-docs-check/scripts/find_existing_draft.py, workflows/pr-docs-check/scripts/prepare_context.py
 - Git tree state: captured
-- Evidence fingerprint: da3ea90818e7cdee058da1a8d8f7789dcebb32796c23a66b4dbe694370cd2559
+- Evidence fingerprint: bde4a54b25e539f3c814bf72f8614d32817855c1edb7901c559868a1e4c33aa8
 
 ## Unverified / unknown
 

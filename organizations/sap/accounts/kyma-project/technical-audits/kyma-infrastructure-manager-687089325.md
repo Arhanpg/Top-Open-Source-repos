@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T18:45:32+00:00
+- Generated: 2026-12-08T08:04:07+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile
 - Sampled source files: cmd/main.go, hack/credentialbindings/main.go, cmd/main_test.go, pkg/auditlog/dedicated_client.go
 - Git tree state: captured
-- Evidence fingerprint: 82afed90db0615143d3b6eb0248cf4542a506d0535c84e8fee079e151ce77003
+- Evidence fingerprint: 765dadee6216c35abdf8fdc210a2d678cc0d569c6ea251fbc3638441dfb5c064
 
 ## Unverified / unknown
 

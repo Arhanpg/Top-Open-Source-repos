@@ -1,0 +1,219 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:49:03+00:00'
+evidence_fingerprint: 44b4e4aa26269c017b9324c72eef90f81425390a60516632bac7d3724fa44ab8
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/cloudformation-languageserver
+  repository_id: 1063392018
+  url: https://github.com/aws-cloudformation/cloudformation-languageserver
+  description: AWS CloudFormation Language Server
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T21:50:23Z'
+  stars: 25
+  readme_url: https://github.com/aws-cloudformation/cloudformation-languageserver/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1662055ad938e9b7674917788e7f72c9f5a88d7f
+  manifest_paths:
+  - package.json
+  - cfn-init/go.mod
+  source_files_inspected:
+  - cfn-init/cmd/main.go
+  - tst/resources/templates/artifact/code/app.py
+  - cfn-init/cmd/create.go
+  - cfn-init/cmd/create_test.go
+  repository_tree:
+    status: captured
+    sha: 7278bf401d19f87d27cb60fea882a1fec266879e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS CloudFormation Language Server provides auto-completion, validation, navigation, and refactoring
+    for CloudFormation templates. The server implements the Language Server Protocol (LSP) to enable code editors
+    to offer intelligent editing support for JSON and YAML Infrastructure as Code templates.
+  why_used: AWS CloudFormation Language Server
+  core_features:
+  - name: '**Multi-Format Support** - JSON and YAML CloudFormation template processing'
+    description: '**Multi-Format Support** - JSON and YAML CloudFormation template processing'
+    evidence:
+    - README.md#Advanced Capabilities
+  - name: '**Partial Parsing** - Completion in incomplete or malformed templates'
+    description: '**Partial Parsing** - Completion in incomplete or malformed templates'
+    evidence:
+    - README.md#Advanced Capabilities
+  - name: '**Regional Schemas** - Automatic schema retrieval and caching for different AWS regions'
+    description: '**Regional Schemas** - Automatic schema retrieval and caching for different AWS regions'
+    evidence:
+    - README.md#Advanced Capabilities
+  - name: '**Tree-sitter Parsing** - Fast and accurate syntax parsing'
+    description: '**Tree-sitter Parsing** - Fast and accurate syntax parsing'
+    evidence:
+    - README.md#Advanced Capabilities
+  technology_stack:
+    languages:
+    - TypeScript
+    - Go
+    - JavaScript
+    - Go Template
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-cloudcontrol'
+    - '@aws-sdk/client-cloudformation'
+    - '@aws-sdk/client-controlcatalog'
+    - '@aws-sdk/client-iam'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/client-sts'
+    - '@aws-sdk/credential-provider-node'
+    - '@aws-sdk/types'
+    - '@aws/cloudformation-guard'
+    - '@aws/cloudformation-validate'
+    - '@base2/pretty-print-object'
+    - '@eslint/js'
+    - '@opentelemetry/api'
+    - '@opentelemetry/exporter-metrics-otlp-http'
+    - '@opentelemetry/instrumentation-runtime-node'
+    - '@opentelemetry/resources'
+    - '@opentelemetry/sdk-metrics'
+    - '@smithy/util-waiter'
+    - '@tree-sitter-grammars/tree-sitter-yaml'
+    - '@types/archiver'
+    - '@types/js-yaml'
+    - '@types/luxon'
+    - '@types/node'
+    - '@types/proper-lockfile'
+    - '@types/semver'
+    - '@types/yargs'
+    - '@types/yauzl'
+    - '@vitest/coverage-v8'
+    - '@vitest/eslint-plugin'
+    - archiver
+    - async-mutex
+    - aws-sdk-client-mock
+    - axios
+    - copy-webpack-plugin
+    - cross-env
+    - deep-object-diff
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - eslint-plugin-promise
+    - eslint-plugin-security
+    - eslint-plugin-unicorn
+    - fast-deep-equal
+    - fuse.js
+    - github.com/davecgh/go-spew
+    - github.com/inconshreveable/mousetrap
+    - github.com/pmezard/go-difflib
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - gopkg.in/yaml.v3
+    - husky
+    - ini
+    - jose
+    - js-yaml
+    - jscpd
+    - lmdb
+    - lru-cache
+    - luxon
+    - minimatch
+    - node-loader
+    - partial-json
+    - pino
+    - pino-pretty
+    - prettier
+    - process
+    - proper-lockfile
+    - pyodide
+    - semver
+    - tree-sitter
+    - tree-sitter-json
+    - ts-essentials
+    - ts-loader
+    - ts-node
+    - ts-sinon
+    - tsx
+    - typescript
+    - typescript-eslint
+    - vitest
+    - vscode-languageserver
+    - vscode-languageserver-textdocument
+    - vscode-uri
+    - webpack
+    - webpack-bundle-analyzer
+    - webpack-cli
+    - webpack-node-externals
+    - worker-loader
+    - yaml
+    - yargs
+    - yauzl
+    - zod
+    build_and_package_tools:
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cfn-init/cmd/main.go,
+    tst/resources/templates/artifact/code/app.py, cfn-init/cmd/create.go, cfn-init/cmd/create_test.go'
+  setup_and_usage:
+  - 'Installation: For standalone editors like Neovim, Emacs, Helix, or Sublime Text, install the @aws/cloudformation-languageserver
+    package with npm install -g @aws/cloudformation-languageserver or download a platform build from GitHub Releases;
+    see the Installation Guide.'
+  - 'Installation: For JetBrains and Visual Studio Code, the language server is bundled with the ***AWS Toolkit***
+    extension.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/cloudformation-languageserver/blob/main/README.md
+  path: README.md
+  blob_sha: 1662055ad938e9b7674917788e7f72c9f5a88d7f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 3a031a9d74cf5819bf932ce6bd72bb8edaa5b721
+  retrieved: true
+- type: manifest
+  path: cfn-init/go.mod
+  blob_sha: be2235065b6bb6125cee25bf9d6c59c5be60b97e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 6436977
+    Go: 41320
+    JavaScript: 32183
+    Go Template: 112
+    Python: 90
+- type: Git tree
+  status: captured
+  sha: 7278bf401d19f87d27cb60fea882a1fec266879e
+  truncated: false
+- type: source_file
+  path: cfn-init/cmd/main.go
+  blob_sha: 02909cfc2334a0b89df46db99a0defa08c8dc0e7
+  retrieved: true
+- type: source_file
+  path: tst/resources/templates/artifact/code/app.py
+  blob_sha: 5aee2a7f57f12a3b9e82f02bd5d61deeb38a18ad
+  retrieved: true
+- type: source_file
+  path: cfn-init/cmd/create.go
+  blob_sha: 1c7cb3acdfdeb072e37b446002fd6de5d968daae
+  retrieved: true
+- type: source_file
+  path: cfn-init/cmd/create_test.go
+  blob_sha: d0e90c94e0b4eb73c90f7e5bc4aa558181bab317
+  retrieved: true

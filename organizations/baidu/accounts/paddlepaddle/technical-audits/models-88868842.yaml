@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:46:08+00:00'
+evidence_fingerprint: 73c3b681e28839aa7bc74878ad56028ebf61fab48cbf2880c9c47a4aa6636bc8
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/models
+  repository_id: 88868842
+  url: https://github.com/PaddlePaddle/models
+  description: Officially maintained, supported by PaddlePaddle, including CV, NLP, Speech, Rec, TS, big models
+    and so on.
+  default_branch: release/2.4
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-15T17:54:36Z'
+  stars: 6931
+  readme_url: https://github.com/PaddlePaddle/models/blob/release/2.4/README.md
+  readme_path: README.md
+  readme_sha: b8582f48df092d44c645bc2bb78ed640b3d4b9ff
+  manifest_paths:
+  - paddlecv/requirements.txt
+  - paddlecv/setup.py
+  - modelcenter/PP-HumanV2/requirements.txt
+  - modelcenter/PP-Vehicle/requirements.txt
+  - tutorials/reprod_log/requirements.txt
+  - tutorials/reprod_log/setup.py
+  source_files_inspected:
+  - modelcenter/ERNIE-UIE/APP/app.py
+  - modelcenter/PLSC-ViT/APP/app.py
+  - modelcenter/PP-ASR/APP/app.py
+  - modelcenter/PP-HelixFold/APP/app.py
+  repository_tree:
+    status: captured
+    sha: 9c112f583d6a10d3eccb773f74753dc1675d5b5b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 飞桨的产业级模型库，包含大量经过产业实践长期打磨的主流模型以及在国际竞赛中的夺冠模型；提供面向语义理解、图像分类、目标检测、图像分割、文字识别、语音合成等场景的多个端到端开发套件，满足企业低成本开发和快速集成的需求。飞桨的模型库是围绕国内企业实际研发流程量身定制打造的产业级模型库，服务企业遍布能源、金融、工业、农业等多个领域。
+  why_used: Officially maintained, supported by PaddlePaddle, including CV, NLP, Speech, Rec, TS, big models and
+    so on.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    - C++
+    - CMake
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - Cython
+    - Pillow
+    - PyYAML
+    - faiss-cpu
+    - filterpy
+    - lap
+    - motmetrics
+    - opencv-contrib-python
+    - opencv-python
+    - paddlenlp
+    - paddlespeech
+    - pyclipper
+    - pycocotools
+    - scipy
+    - setuptools
+    - shapely
+    - sklearn
+    - terminaltables
+    - tqdm
+    - typeguard
+    - visualdl
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: modelcenter/ERNIE-UIE/APP/app.py,
+    modelcenter/PLSC-ViT/APP/app.py, modelcenter/PP-ASR/APP/app.py, modelcenter/PP-HelixFold/APP/app.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/models/blob/release/2.4/README.md
+  path: README.md
+  blob_sha: b8582f48df092d44c645bc2bb78ed640b3d4b9ff
+  retrieved: true
+- type: manifest
+  path: paddlecv/requirements.txt
+  blob_sha: c52b7418af719e8b8021be9b8b9f226ca9d4f15b
+  retrieved: true
+- type: manifest
+  path: paddlecv/setup.py
+  blob_sha: 450611e98745ff861ee5ec6df8e4349855370ba1
+  retrieved: true
+- type: manifest
+  path: modelcenter/PP-HumanV2/requirements.txt
+  blob_sha: ae1b657ac7d37c3e5ae9c2230030f1f27c55504e
+  retrieved: true
+- type: manifest
+  path: modelcenter/PP-Vehicle/requirements.txt
+  blob_sha: ae1b657ac7d37c3e5ae9c2230030f1f27c55504e
+  retrieved: true
+- type: manifest
+  path: tutorials/reprod_log/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: tutorials/reprod_log/setup.py
+  blob_sha: 78a9e8c628d1e055219cb4e189391e96480b5ee7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3151195
+    Jupyter Notebook: 1808539
+    Shell: 70177
+    C++: 46835
+    CMake: 8248
+    Makefile: 2920
+- type: Git tree
+  status: captured
+  sha: 9c112f583d6a10d3eccb773f74753dc1675d5b5b
+  truncated: false
+- type: source_file
+  path: modelcenter/ERNIE-UIE/APP/app.py
+  blob_sha: acc9dd4debaa4d0dc34dd91397af81b6440056a2
+  retrieved: true
+- type: source_file
+  path: modelcenter/PLSC-ViT/APP/app.py
+  blob_sha: 7dc1791b13b83edfb30f29f7aaad69cdcbe6fde4
+  retrieved: true
+- type: source_file
+  path: modelcenter/PP-ASR/APP/app.py
+  blob_sha: 9a7fafc9b791a42b1d09384cadd2589f7947b50e
+  retrieved: true
+- type: source_file
+  path: modelcenter/PP-HelixFold/APP/app.py
+  blob_sha: 8613d07f865bbc09e5db5d8d229c7f774557b83e
+  retrieved: true

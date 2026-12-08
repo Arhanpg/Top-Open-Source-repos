@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:39:43+00:00'
+evidence_fingerprint: 4f946c6d6fdbf48f183a50ca70aa977e25fdf7c7bfae36dc9b379e45ba26a766
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-serverless-ember
+  repository_id: 85753186
+  url: https://github.com/amazon-archives/aws-serverless-ember
+  description: Example web application for building a Serverless EmberJS based web application using AWS JavaScript
+    SDK, Cognito User Pools, API Gateway, DynamoDB, and Lambda/S3.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-09T08:17:33Z'
+  stars: 77
+  readme_url: https://github.com/amazon-archives/aws-serverless-ember/blob/master/Readme.md
+  readme_path: Readme.md
+  readme_sha: 40e61d41f32363abd9a1c91ad80b77d6a4ae337f
+  manifest_paths:
+  - client/package.json
+  source_files_inspected:
+  - client/app/app.js
+  - client/app/controllers/index.js
+  - client/app/routes/index.js
+  - cloud/index.js
+  repository_tree:
+    status: captured
+    sha: 439f9c31980d6f45e48f93e426375d9bf9868595
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> NOTE: This sample uses the AWS CLI, CloudFormation, and the Cognito/JavaScript SDKs manually using
+    custom authorizers and Cognito User Pools. You can now automate most of these steps with the AWS Amplify CLI
+    and the AWS Amplify Library, which is now the recommended approach. This sample does still work well if you
+    want to manually manage these resources yourself with CloudFormation and the low level JavaScript SDK.'
+  why_used: Example web application for building a Serverless EmberJS based web application using AWS JavaScript
+    SDK, Cognito User Pools, API Gateway, DynamoDB, and Lambda/S3.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - Shell
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - broccoli-asset-rev
+    - ember-ajax
+    - ember-bootstrap
+    - ember-cli
+    - ember-cli-app-version
+    - ember-cli-babel
+    - ember-cli-dependency-checker
+    - ember-cli-deploy
+    - ember-cli-deploy-aws-pack
+    - ember-cli-htmlbars
+    - ember-cli-htmlbars-inline-precompile
+    - ember-cli-inject-live-reload
+    - ember-cli-jshint
+    - ember-cli-qunit
+    - ember-cli-release
+    - ember-cli-shims
+    - ember-cli-sri
+    - ember-cli-test-loader
+    - ember-cli-uglify
+    - ember-data
+    - ember-export-application-global
+    - ember-load-initializers
+    - ember-resolver
+    - ember-source
+    - ember-welcome-page
+    - loader.js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: client/app/app.js,
+    client/app/controllers/index.js, client/app/routes/index.js, cloud/index.js'
+  setup_and_usage:
+  - 'Installation: * git clone https://github.com/awslabs/aws-serverless-ember'
+  - 'Installation: * npm install && bower install'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-serverless-ember/blob/master/Readme.md
+  path: Readme.md
+  blob_sha: 40e61d41f32363abd9a1c91ad80b77d6a4ae337f
+  retrieved: true
+- type: manifest
+  path: client/package.json
+  blob_sha: 284afcb4717944ccabceaebc573ebc32f3563f4f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 41295
+    HTML: 7349
+    Shell: 1946
+    CSS: 1126
+- type: Git tree
+  status: captured
+  sha: 439f9c31980d6f45e48f93e426375d9bf9868595
+  truncated: false
+- type: source_file
+  path: client/app/app.js
+  blob_sha: f796e79d348a69f98c586a7b6d598c5346c08a4a
+  retrieved: true
+- type: source_file
+  path: client/app/controllers/index.js
+  blob_sha: c9ee8ba7cdec6e377a84e4b734c58220c331f92a
+  retrieved: true
+- type: source_file
+  path: client/app/routes/index.js
+  blob_sha: 5ac5c22e930a21f3861212a6815cb968dc3db9b5
+  retrieved: true
+- type: source_file
+  path: cloud/index.js
+  blob_sha: 33f9c8c9f6019f67a81e81420593d3ff00a30a5f
+  retrieved: true

@@ -1,0 +1,169 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:54:48+00:00'
+evidence_fingerprint: 248aa8da4a5fa125e39a913e18dc3f1ae89f7b6613452abbce11a7a37a0a1582
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/modulus-sym
+  repository_id: 789967943
+  url: https://github.com/PaddlePaddle/modulus-sym
+  description: Framework providing pythonic APIs, algorithms and utilities to be used with Modulus core to physics
+    inform model training as well as higher level abstraction for domain experts
+  default_branch: paddle
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2025-04-15T05:26:04Z'
+  stars: 1
+  readme_url: https://github.com/PaddlePaddle/modulus-sym/blob/paddle/README.md
+  readme_path: README.md
+  readme_sha: 7ec6d0054e0b41fe1556232a9dc596270f08f055
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  - pyproject.toml
+  - docs/Makefile
+  - examples/reservoir_simulation/2D/requirements.txt
+  - examples/reservoir_simulation/3D/requirements.txt
+  source_files_inspected:
+  - modulus/sym/__init__.py
+  - modulus/sym/constants.py
+  - modulus/sym/dataset/__init__.py
+  - modulus/sym/dataset/continuous.py
+  repository_tree:
+    status: captured
+    sha: 4bbb414fb2869d67fa7fd06ed45c76aa2113ed6d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > This branch(paddle) experimentally supports Paddle backend + CINN compiler > as almost
+    all the core code has been completely rewritten using the Paddle API. > > It is recommended to install **nightly-build(develop)**
+    Paddle before running any code in this branch.'
+  why_used: Framework providing pythonic APIs, algorithms and utilities to be used with Modulus core to physics
+    inform model training as well as higher level abstraction for domain experts
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Cython
+    - FyeldGenerator
+    - accelerate
+    - chaospy
+    - ema-pytorch
+    - gdown
+    - gstools
+    - h5py
+    - hydra-core
+    - joblib
+    - kneed
+    - mistune
+    - notebook
+    - numba
+    - numpy-stl
+    - opencv-python
+    - pillow
+    - pint
+    - py-cpuinfo
+    - pyDOE
+    - pyvista
+    - scikit-image
+    - scikit-learn
+    - scikit-mps
+    - symengine
+    - sympy
+    - tensorboard
+    - tensorboardX
+    - tensorflow
+    - termcolor
+    - typing
+    - vtk
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: modulus/sym/__init__.py,
+    modulus/sym/constants.py, modulus/sym/dataset/__init__.py, modulus/sym/dataset/continuous.py'
+  setup_and_usage:
+  - 'Installation: The recommended method for installing the latest version of Modulus Symbolic is using PyPi:'
+  - 'Installation: pip install nvidia-modulus.sym'
+  - 'Installation: Note, the above method only works for x86/amd64 based architectures. For installing Modulus Sym
+    on Arm based systems using pip,'
+  - 'Installation: Install VTK from source as shown here and then install Modulus-Sym and other dependencies'
+  - 'Installation: pip install nvidia-modulus.sym --no-deps'
+  - 'Installation: pip install "hydra-core>=1.2.0" "termcolor>=2.1.1" "chaospy>=4.3.7" "Cython==0.29.28" "numpy-stl==2.16.3"
+    "opencv-python==4.5.5.64" \'
+  - 'Installation: "scikit-learn==1.0.2" "symengine>=0.10.0" "sympy==1.12" "timm==0.5.4" "paddlepaddle-gpu" "transforms3d==0.3.1"
+    \'
+  - 'Installation: "typing==3.7.4.3" "pillow==10.0.1" "notebook==6.4.12" "mistune==2.0.3" "pint==0.19.2" "tensorboard>=2.8.0"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/modulus-sym/blob/paddle/README.md
+  path: README.md
+  blob_sha: 7ec6d0054e0b41fe1556232a9dc596270f08f055
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: ecbad55131f1a78d924f96fecd1bc07d3fc5eb32
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 77a20d70714e374039de16db6961c389815cb182
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 917307645749a5b4ea71cd57e1bc9a9038992447
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: bb8c302a9a9260b3dfaa060c93406c24ba259518
+  retrieved: true
+- type: manifest
+  path: examples/reservoir_simulation/2D/requirements.txt
+  blob_sha: 3db841fdc1c30dcaaa02c7d0b0e4c00c53a7b66d
+  retrieved: true
+- type: manifest
+  path: examples/reservoir_simulation/3D/requirements.txt
+  blob_sha: 3db841fdc1c30dcaaa02c7d0b0e4c00c53a7b66d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1509493
+    Dockerfile: 4459
+    Makefile: 1686
+    Shell: 933
+- type: Git tree
+  status: captured
+  sha: 4bbb414fb2869d67fa7fd06ed45c76aa2113ed6d
+  truncated: false
+- type: source_file
+  path: modulus/sym/__init__.py
+  blob_sha: df0b6f8337326241f11fb0f91f3e1793dfe5a1ee
+  retrieved: true
+- type: source_file
+  path: modulus/sym/constants.py
+  blob_sha: c9fa4441d7b70114f77a7c345787c3a97fe7cb40
+  retrieved: true
+- type: source_file
+  path: modulus/sym/dataset/__init__.py
+  blob_sha: f49a0847ba74b55f37783c701842fb885e2ee071
+  retrieved: true
+- type: source_file
+  path: modulus/sym/dataset/continuous.py
+  blob_sha: e027067b023443650fbf2f49890d5e6cb49893a9
+  retrieved: true

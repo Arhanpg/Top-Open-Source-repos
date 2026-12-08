@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T08:56:46+00:00
+- Generated: 2026-12-08T07:47:28+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, examples/sample-action-client/package.json, examples/telemetry-reporter-sample/package.json, examples/vscode-using-upgrade-tool/package.json, examples/vscode-using-workspace-api/package.json, packages/app-studio-remote-access/package.json
 - Sampled source files: projects/cloud-foundry-tools-api/packages/cloud-foundry-tools-api/src/index.ts, projects/code-snippet/packages/backend/src/webSocketServer/index.ts, projects/guided-development/packages/backend/src/webSocketServer/index.ts, projects/guided-development/packages/types/src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: b13754a19e8812d2c51c348bcb273d13c46045afbb939db5a15ca05af4985925
+- Evidence fingerprint: c967de4bad1c35cec9be32130c8d745d47b3d74ab63fb0bcac58c9a89fea2fa6
 
 ## Unverified / unknown
 

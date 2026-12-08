@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-07T16:15:49+00:00
+Updated: 2026-12-08T08:06:19+00:00
 
 ## Status counts
 
-- evidence_only: 130
+- evidence_only: 137
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -142,3 +142,10 @@ Updated: 2026-12-07T16:15:49+00:00
 | synthave-1381125750 | evidence_only | [synthave-1381125750.md](synthave-1381125750.md) | [synthave-1381125750.yaml](synthave-1381125750.yaml) |
 | throne-952772593 | evidence_only | [throne-952772593.md](throne-952772593.md) | [throne-952772593.yaml](throne-952772593.yaml) |
 | tiser-995403812 | evidence_only | [tiser-995403812.md](tiser-995403812.md) | [tiser-995403812.yaml](tiser-995403812.yaml) |
+| tn-eval-1005768885 | evidence_only | [tn-eval-1005768885.md](tn-eval-1005768885.md) | [tn-eval-1005768885.yaml](tn-eval-1005768885.yaml) |
+| tn-eval-data-1005773078 | evidence_only | [tn-eval-data-1005773078.md](tn-eval-data-1005773078.md) | [tn-eval-data-1005773078.yaml](tn-eval-data-1005773078.yaml) |
+| transitionflowmatching-1207284165 | evidence_only | [transitionflowmatching-1207284165.md](transitionflowmatching-1207284165.md) | [transitionflowmatching-1207284165.yaml](transitionflowmatching-1207284165.yaml) |
+| tsfm-biases-1185746753 | evidence_only | [tsfm-biases-1185746753.md](tsfm-biases-1185746753.md) | [tsfm-biases-1185746753.yaml](tsfm-biases-1185746753.yaml) |
+| tsfm-compression-1181250799 | evidence_only | [tsfm-compression-1181250799.md](tsfm-compression-1181250799.md) | [tsfm-compression-1181250799.yaml](tsfm-compression-1181250799.yaml) |
+| turbofuzzllm-974378731 | evidence_only | [turbofuzzllm-974378731.md](turbofuzzllm-974378731.md) | [turbofuzzllm-974378731.yaml](turbofuzzllm-974378731.yaml) |
+| vendster-1443721595 | evidence_only | [vendster-1443721595.md](vendster-1443721595.md) | [vendster-1443721595.yaml](vendster-1443721595.yaml) |

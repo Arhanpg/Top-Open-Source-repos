@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-07T16:15:59+00:00
+Updated: 2026-12-08T08:06:07+00:00
 
 ## Status counts
 
-- evidence_only: 132
+- evidence_only: 139
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -137,6 +137,13 @@ Updated: 2026-12-07T16:15:59+00:00
 | aws-serverless-auth-reference-app-72463633 | evidence_only | [aws-serverless-auth-reference-app-72463633.md](aws-serverless-auth-reference-app-72463633.md) | [aws-serverless-auth-reference-app-72463633.yaml](aws-serverless-auth-reference-app-72463633.yaml) |
 | aws-serverless-codepipeline-serverlessrepo-publish-146154438 | evidence_only | [aws-serverless-codepipeline-serverlessrepo-publish-146154438.md](aws-serverless-codepipeline-serverlessrepo-publish-146154438.md) | [aws-serverless-codepipeline-serverlessrepo-publish-146154438.yaml](aws-serverless-codepipeline-serverlessrepo-publish-146154438.yaml) |
 | aws-serverless-document-scanner-290317622 | evidence_only | [aws-serverless-document-scanner-290317622.md](aws-serverless-document-scanner-290317622.md) | [aws-serverless-document-scanner-290317622.yaml](aws-serverless-document-scanner-290317622.yaml) |
+| aws-serverless-ember-85753186 | evidence_only | [aws-serverless-ember-85753186.md](aws-serverless-ember-85753186.md) | [aws-serverless-ember-85753186.yaml](aws-serverless-ember-85753186.yaml) |
+| aws-serverless-event-fork-pipelines-154389027 | evidence_only | [aws-serverless-event-fork-pipelines-154389027.md](aws-serverless-event-fork-pipelines-154389027.md) | [aws-serverless-event-fork-pipelines-154389027.yaml](aws-serverless-event-fork-pipelines-154389027.yaml) |
+| aws-serverless-java-archetype-104244900 | evidence_only | [aws-serverless-java-archetype-104244900.md](aws-serverless-java-archetype-104244900.md) | [aws-serverless-java-archetype-104244900.yaml](aws-serverless-java-archetype-104244900.yaml) |
+| aws-serverless-oxygen-monitor-web-bluetooth-285119589 | evidence_only | [aws-serverless-oxygen-monitor-web-bluetooth-285119589.md](aws-serverless-oxygen-monitor-web-bluetooth-285119589.md) | [aws-serverless-oxygen-monitor-web-bluetooth-285119589.yaml](aws-serverless-oxygen-monitor-web-bluetooth-285119589.yaml) |
+| aws-serverless-sns-forwarder-143762022 | evidence_only | [aws-serverless-sns-forwarder-143762022.md](aws-serverless-sns-forwarder-143762022.md) | [aws-serverless-sns-forwarder-143762022.yaml](aws-serverless-sns-forwarder-143762022.yaml) |
+| aws-serverless-sqs-event-source-123649054 | evidence_only | [aws-serverless-sqs-event-source-123649054.md](aws-serverless-sqs-event-source-123649054.md) | [aws-serverless-sqs-event-source-123649054.yaml](aws-serverless-sqs-event-source-123649054.yaml) |
+| aws-serverlessrepo-python-149186606 | evidence_only | [aws-serverlessrepo-python-149186606.md](aws-serverlessrepo-python-149186606.md) | [aws-serverlessrepo-python-149186606.yaml](aws-serverlessrepo-python-149186606.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |

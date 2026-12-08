@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:19:34+00:00
+- Generated: 2026-12-08T07:44:32+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, pyproject.toml, requirements.txt, cdk/package.json, test-server/Makefile, test-server/cpp-v2-transition-server/CMakeLists.txt
 - Sampled source files: test-server/python-v4-server/src/main.py, test-server/cpp-v2-transition-server/main.cpp, test-server/cpp-v3-server/main.cpp, test-server/go-v3-transition-server/main.go
 - Git tree state: captured
-- Evidence fingerprint: ccfb1e45c3fb4ed670a3955cf4d44f953bd191ac903827ca641849a6751c28ef
+- Evidence fingerprint: 7bca780664edf02e510318c413163aaf882ff226e51f1c961bf57b671693abf7
 
 ## Unverified / unknown
 

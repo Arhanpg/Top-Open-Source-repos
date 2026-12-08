@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T18:57:28+00:00
+- Generated: 2026-12-08T07:41:52+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: tools/regenerate_android_app_docs.py
 - Git tree state: captured
-- Evidence fingerprint: e1e90a1ac3c0eff051286306b71c137755c46727575fb95af19cc2f9e1fc0abc
+- Evidence fingerprint: 44bbcb3afd43fc436762902d13eb8ded17b5a8acd2c543d10a570a15fec23bf8
 
 ## Unverified / unknown
 

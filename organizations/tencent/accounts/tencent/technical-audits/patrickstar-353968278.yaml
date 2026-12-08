@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T08:00:47+00:00'
+evidence_fingerprint: b047d7f09a407579873cb357a3115e6b7d45ce3bcaa8fdf7529730b403666065
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/PatrickStar
+  repository_id: 353968278
+  url: https://github.com/Tencent/PatrickStar
+  description: PatrickStar enables Larger, Faster, Greener Pretrained Models for NLP and democratizes AI for everyone.
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-18T06:52:32Z'
+  stars: 773
+  readme_url: https://github.com/Tencent/PatrickStar/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b789fc288e7888fe238e79a0bd9e1646445af09b
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - patrickstar/core/__init__.py
+  - patrickstar/core/chunk_data.py
+  - patrickstar/core/chunk_list.py
+  - patrickstar/core/chunk_tensor_index.py
+  repository_tree:
+    status: captured
+    sha: 1166d877e8efe783496a2c058dac2728d07febee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: See CHANGE_LOG.md.
+  why_used: PatrickStar enables Larger, Faster, Greener Pretrained Models for NLP and democratizes AI for everyone.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    frameworks_and_libraries: []
+    dependencies:
+    - ninja
+    - psutil
+    - pytest
+    - rich
+    - scipy
+    - torch
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: patrickstar/core/__init__.py,
+    patrickstar/core/chunk_data.py, patrickstar/core/chunk_list.py, patrickstar/core/chunk_tensor_index.py'
+  setup_and_usage:
+  - 'Installation: Note that PatrickStar requires gcc of version 7 or higher. You could also use NVIDIA NGC images,
+    the following image is tested:'
+  - 'Installation: docker pull nvcr.io/nvidia/pytorch:21.06-py3'
+  - 'Usage: PatrickStar is based on PyTorch, making it easy to migrate a pytorch project. Here is an example of
+    PatrickStar:'
+  - 'Usage: from patrickstar.runtime import initialize_engine'
+  - 'Usage: "betas": (0.9, 0.999),'
+  - 'Usage: "use_hybrid_adam": True,'
+  - 'Usage: "fp16": { # loss scaler params'
+  - 'Usage: "initial_scale_power": 2 ** 3,'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/PatrickStar/blob/master/README.md
+  path: README.md
+  blob_sha: b789fc288e7888fe238e79a0bd9e1646445af09b
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a242278e8383b7b764b87054fea7d378a0495a2c
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 3758e82f61501b2bd1b9ebb7577035020bcaa033
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 400940
+    C++: 47679
+- type: Git tree
+  status: captured
+  sha: 1166d877e8efe783496a2c058dac2728d07febee
+  truncated: false
+- type: source_file
+  path: patrickstar/core/__init__.py
+  blob_sha: 0a099223f2dde14bff1559b34153500f2980eae7
+  retrieved: true
+- type: source_file
+  path: patrickstar/core/chunk_data.py
+  blob_sha: 2a56f5e2119f08d531f2a746e0e73c82c1bcd647
+  retrieved: true
+- type: source_file
+  path: patrickstar/core/chunk_list.py
+  blob_sha: 9d36ba2925600769fdc5ec97042543f3eca14b76
+  retrieved: true
+- type: source_file
+  path: patrickstar/core/chunk_tensor_index.py
+  blob_sha: caa99c6731b043c07e1628c254e14e5b14a7c225
+  retrieved: true

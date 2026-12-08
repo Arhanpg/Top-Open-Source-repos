@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T07:11:47+00:00
+- Generated: 2026-12-08T08:03:59+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, pyproject.toml
 - Sampled source files: src/square.cc
 - Git tree state: captured
-- Evidence fingerprint: 65c4e0cc30ea93351e2c1aa3b6313144254c940749dfd48b5a6387b610a0a2d5
+- Evidence fingerprint: f45d0a9bf9aaeeeed3cc2ff2e01e8ed1f1261b0bf1522372eb85e8ee482eb4de
 
 ## Unverified / unknown
 

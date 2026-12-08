@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:58:48+00:00'
+evidence_fingerprint: ac23f8d9f8d40da3a66b0e32298d4dbf779dbd2b1ae8a0ad2e24c838ddd8c959
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/starlight
+  repository_id: 162548942
+  url: https://github.com/baidu/starlight
+  description: Java implementation for Baidu RPC, multi-protocol & high performance RPC.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-20T16:23:37Z'
+  stars: 975
+  readme_url: https://github.com/baidu/starlight/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fe6a957fec8d52406c7cd83877200d1351645220
+  manifest_paths:
+  - examples/pom.xml
+  - spring-cloud-starter-baidu-starlight/pom.xml
+  - starlight/pom.xml
+  - examples/demo-api/pom.xml
+  - examples/java-examples/pom.xml
+  - examples/spring-boot-examples/pom.xml
+  source_files_inspected:
+  - spring-cloud-starter-baidu-starlight/src/main/java/com/baidu/cloud/starlight/springcloud/client/annotation/RpcProxy.java
+  - spring-cloud-starter-baidu-starlight/src/main/java/com/baidu/cloud/starlight/springcloud/client/cluster/AbstractClusterClient.java
+  - spring-cloud-starter-baidu-starlight/src/main/java/com/baidu/cloud/starlight/springcloud/client/cluster/Cluster.java
+  - spring-cloud-starter-baidu-starlight/src/main/java/com/baidu/cloud/starlight/springcloud/client/cluster/ClusterSelector.java
+  repository_tree:
+    status: captured
+    sha: 0ab6bd2d1407e67f2b7ea945866cfa359b56e97a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Starlight 是一套面向云原生的微服务通信框架，兼容Spring生态，基于此可快速构建高效、稳定、可控、可观测的微服务应用，获得研发效率提升、业务稳定性增强等舒适体验。 核心特性如下：
+  why_used: Java implementation for Baidu RPC, multi-protocol & high performance RPC.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - cobertura-maven-plugin
+    - demo-api
+    - examples
+    - git-commit-id-plugin
+    - gson
+    - jacoco-maven-plugin
+    - java-examples
+    - junit
+    - maven-assembly-plugin
+    - maven-compiler-plugin
+    - maven-deploy-plugin
+    - maven-gpg-plugin
+    - maven-install-plugin
+    - maven-javadoc-plugin
+    - maven-release-plugin
+    - maven-site-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - nexus-staging-maven-plugin
+    - powermock-api-mockito2
+    - powermock-module-junit4
+    - protoc-jar-maven-plugin
+    - reflections
+    - spotless-maven-plugin
+    - spring-boot-configuration-processor
+    - spring-boot-dependencies
+    - spring-boot-examples
+    - spring-boot-maven-plugin
+    - spring-boot-starter-actuator
+    - spring-boot-starter-parent
+    - spring-boot-starter-test
+    - spring-boot-starter-web
+    - spring-cloud-baidu-thirdparty-commons
+    - spring-cloud-build
+    - spring-cloud-commons
+    - spring-cloud-dependencies
+    - spring-cloud-starter
+    - spring-cloud-starter-baidu-starlight
+    - spring-cloud-starter-consul-discovery
+    - spring-cloud-starter-loadbalancer
+    - starlight
+    - starlight-all
+    - system-rules
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: spring-cloud-starter-baidu-starlight/src/main/java/com/baidu/cloud/starlight/springcloud/client/annotation/RpcProxy.java,
+    spring-cloud-starter-baidu-starlight/src/main/java/com/baidu/cloud/starlight/springcloud/client/cluster/AbstractClusterClient.java,
+    spring-cloud-starter-baidu-starlight/src/main/java/com/baidu/cloud/starlight/springcloud/client/cluster/Cluster.java,
+    spring-cloud-starter-baidu-starlight/src/main/java/com/baidu/cloud/starlight/springcloud/client/cluster/ClusterSelector.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/starlight/blob/main/README.md
+  path: README.md
+  blob_sha: fe6a957fec8d52406c7cd83877200d1351645220
+  retrieved: true
+- type: manifest
+  path: examples/pom.xml
+  blob_sha: 71446816275561c826aba934516856b3be65992b
+  retrieved: true
+- type: manifest
+  path: spring-cloud-starter-baidu-starlight/pom.xml
+  blob_sha: ca5ee23836f0a0c463441e33f69d4cec8410ee46
+  retrieved: true
+- type: manifest
+  path: starlight/pom.xml
+  blob_sha: ae72e86b4f86eee3c759fcfc832c194d24a84f05
+  retrieved: true
+- type: manifest
+  path: examples/demo-api/pom.xml
+  blob_sha: 7270a1add8f74c511f82fe6843b4a6f3b20faa77
+  retrieved: true
+- type: manifest
+  path: examples/java-examples/pom.xml
+  blob_sha: f38f59de159515d1e168140992fe5e176cfde076
+  retrieved: true
+- type: manifest
+  path: examples/spring-boot-examples/pom.xml
+  blob_sha: 1207099d23ba7503511381d571edc3dc3810345f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1753230
+- type: Git tree
+  status: captured
+  sha: 0ab6bd2d1407e67f2b7ea945866cfa359b56e97a
+  truncated: false
+- type: source_file
+  path: spring-cloud-starter-baidu-starlight/src/main/java/com/baidu/cloud/starlight/springcloud/client/annotation/RpcProxy.java
+  blob_sha: b92dd1b86b921026f46a33ebb785fcf94d33ab44
+  retrieved: true
+- type: source_file
+  path: spring-cloud-starter-baidu-starlight/src/main/java/com/baidu/cloud/starlight/springcloud/client/cluster/AbstractClusterClient.java
+  blob_sha: a7d8f601037685e7beb71862896f2c8f75faa6b1
+  retrieved: true
+- type: source_file
+  path: spring-cloud-starter-baidu-starlight/src/main/java/com/baidu/cloud/starlight/springcloud/client/cluster/Cluster.java
+  blob_sha: 773db2cad6fa44b6bc3419813e0a8b2c0a2b9639
+  retrieved: true
+- type: source_file
+  path: spring-cloud-starter-baidu-starlight/src/main/java/com/baidu/cloud/starlight/springcloud/client/cluster/ClusterSelector.java
+  blob_sha: b70655907cf0ea7c3d294d682e6621cb776a38be
+  retrieved: true

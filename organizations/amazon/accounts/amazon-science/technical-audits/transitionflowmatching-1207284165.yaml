@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:57:11+00:00'
+evidence_fingerprint: a557b3be1155a3d02ebb0890463e094d172531937233948852cc1ab689805e2b
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/TransitionFlowMatching
+  repository_id: 1207284165
+  url: https://github.com/amazon-science/TransitionFlowMatching
+  description: 'Official implementation of "Demystifying Transition Matching: When and Why It Can Beat Flow Matching"
+    (AISTATS 2026). Code for image and video generation using Transition Matching.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-14T01:38:03Z'
+  stars: 12
+  readme_url: https://github.com/amazon-science/TransitionFlowMatching/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 97cb98b68e84484bfdd84add5e49bf49f5242277
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - TM-Video/main.py
+  - TM-Image/diffusion/__init__.py
+  - TM-Image/diffusion/diffusion_utils.py
+  - TM-Image/diffusion/gaussian_diffusion.py
+  repository_tree:
+    status: captured
+    sha: f804eb3facbe59328cd289bc7cae50e915092f43
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the official implementation of **Demystifying Transition Matching: When and
+    Why It Can Beat Flow Matching**, accepted to the Twenty-Ninth Annual Conference on Artificial Intelligence and
+    Statistics (AISTATS), 2026.'
+  why_used: 'Official implementation of "Demystifying Transition Matching: When and Why It Can Beat Flow Matching"
+    (AISTATS 2026). Code for image and video generation using Transition Matching.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - bezier
+    - click
+    - colorama
+    - diffusers
+    - easydict
+    - einops
+    - gdown
+    - h5py
+    - hydra-core
+    - imageio
+    - internetarchive
+    - lightning
+    - matplotlib
+    - moviepy
+    - numpy
+    - omegaconf
+    - openai-clip
+    - opencv-python
+    - pyiqa
+    - pytorchvideo
+    - pytubefix
+    - pyyaml
+    - roma
+    - rotary_embedding_torch
+    - scipy
+    - tensorboard
+    - tfrecord
+    - timm
+    - torch
+    - torchmetrics
+    - torchvision
+    - tqdm
+    - transformers
+    - wandb
+    - wandb-osh
+    - zmq
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: TM-Video/main.py,
+    TM-Image/diffusion/__init__.py, TM-Image/diffusion/diffusion_utils.py, TM-Image/diffusion/gaussian_diffusion.py'
+  setup_and_usage:
+  - 'Installation: conda create python=3.10 -n tm'
+  - 'Installation: pip install -r requirements.txt'
+  limitations:
+  - '🔒 Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/TransitionFlowMatching/blob/main/README.md
+  path: README.md
+  blob_sha: 97cb98b68e84484bfdd84add5e49bf49f5242277
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 40c9e21207c987f1aa82dbf398c77f28580071af
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1046352
+- type: Git tree
+  status: captured
+  sha: f804eb3facbe59328cd289bc7cae50e915092f43
+  truncated: false
+- type: source_file
+  path: TM-Video/main.py
+  blob_sha: 9c83a6335dea57c59f3a1f0cc4fa9fbf3d4ba22f
+  retrieved: true
+- type: source_file
+  path: TM-Image/diffusion/__init__.py
+  blob_sha: d08491cd1effb66958d13f0141f6db0f7af2e1d8
+  retrieved: true
+- type: source_file
+  path: TM-Image/diffusion/diffusion_utils.py
+  blob_sha: 86ef6a9ed81767302fbe36900013dfe1abaf25f4
+  retrieved: true
+- type: source_file
+  path: TM-Image/diffusion/gaussian_diffusion.py
+  blob_sha: de4fd7425e1357f4466d40e5d087822c6acfa388
+  retrieved: true

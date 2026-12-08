@@ -6,7 +6,7 @@
 - Default branch: dev
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T09:01:26+00:00
+- Generated: 2026-12-08T07:51:52+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: TypeScript, JavaScript, CSS, MDX, Shell
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @docusaurus/core, @docusaurus/module-type-aliases, @docusaurus/plugin-client-redirects, @docusaurus/plugin-content-docs, @docusaurus/preset-classic, @docusaurus/theme-mermaid, @docusaurus/tsconfig, @docusaurus/types, @easyops-cn/docusaurus-search-local, @emotion/react, @emotion/styled, @lexical/code, @lexical/link, @lexical/list, @lexical/react, @lexical/rich-text, @lexical/table, @mdx-js/react, @mui/icons-material, @mui/material, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/jest, @types/react, @types/react-slick, @types/three, @types/uuid, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @ui5/webcomponents, @ui5/webcomponents-fiori, @ui5/webcomponents-icons, @ui5/webcomponents-react, axios, chalk, clsx, cookie, cspell, docusaurus-plugin-image-zoom, dotenv, eslint, eslint-plugin-react, eslint-plugin-react-hooks, feed, front-matter, glob, gray-matter, identity-obj-proxy, jest, jest-environment-jsdom, jsdom, jwt-decode, lexical, lucide-react, mammoth, pako, particles.js, path-to-regexp, postcss, prism-react-renderer, qrcode, react, react-dom, react-icons, react-select, react-slick, slick-carousel, three, ts-jest, typescript, unist-util-visit, uuid, wrangler, zustand
+- Dependency names: @docusaurus/core, @docusaurus/module-type-aliases, @docusaurus/plugin-client-redirects, @docusaurus/plugin-content-docs, @docusaurus/preset-classic, @docusaurus/theme-mermaid, @docusaurus/tsconfig, @docusaurus/types, @easyops-cn/docusaurus-search-local, @emotion/react, @emotion/styled, @lexical/code, @lexical/link, @lexical/list, @lexical/react, @lexical/rich-text, @lexical/table, @mdx-js/react, @mui/icons-material, @mui/material, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/jest, @types/react, @types/react-slick, @types/three, @types/uuid, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @ui5/webcomponents, @ui5/webcomponents-fiori, @ui5/webcomponents-icons, @ui5/webcomponents-react, axios, chalk, clsx, cookie, cspell, docusaurus-plugin-image-zoom, dotenv, eslint, eslint-plugin-react, eslint-plugin-react-hooks, fast-check, feed, front-matter, glob, gray-matter, identity-obj-proxy, jest, jest-environment-jsdom, jsdom, jwt-decode, lexical, lucide-react, mammoth, pako, particles.js, path-to-regexp, postcss, prism-react-renderer, qrcode, react, react-dom, react-icons, react-select, react-slick, slick-carousel, three, ts-jest, typescript, unist-util-visit, uuid, wrangler, yaml, zustand
 - Build/package tools: npm-compatible manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -53,10 +53,10 @@ No setup information established.
 
 - README: https://github.com/SAP/architecture-center/blob/dev/README.md
 - README SHA: c975093b4a52d33c536502e595ed3de56b1b1a3e
-- Manifests: package.json, .github/workflows/cspell/package.json, .github/workflows/wrangler/package.json
+- Manifests: package.json, .github/workflows/cspell/package.json, .github/workflows/workflow-security/package.json, .github/workflows/wrangler/package.json
 - Sampled source files: src/components/Editor/core/index.ts, src/plugins/asset-types/index.js, src/plugins/docs-feed-generator/index.js, src/plugins/drawio-resources/index.js
 - Git tree state: captured
-- Evidence fingerprint: 89d8b47e2bd5ced41f0f007cfa081354daee57751c0784edbf4d908611380351
+- Evidence fingerprint: f3b2ccb7b8d0f986a6260f51a66220d37620a12a63fd1deda9e61c9ae5414f5a
 
 ## Unverified / unknown
 

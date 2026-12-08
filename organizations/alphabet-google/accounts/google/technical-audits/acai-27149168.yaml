@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:48:23+00:00'
+evidence_fingerprint: c33a18e2da3eb43bd0b4b04034aca30d11b9a8b53589f0074acc0bdf8c7ea038
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/acai
+  repository_id: 27149168
+  url: https://github.com/google/acai
+  description: Testing library for JUnit4 and Guice.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-03T19:37:14Z'
+  stars: 82
+  readme_url: https://github.com/google/acai/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9d29a89d1600698be8427650824d16d26bcf766c
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/google/acai/Acai.java
+  - src/main/java/com/google/acai/AcaiBoundFieldModule.java
+  - src/main/java/com/google/acai/AcaiInternal.java
+  - src/main/java/com/google/acai/AfterTest.java
+  repository_tree:
+    status: captured
+    sha: d40e7cfeb2db031c2ca35014af3bce146fdb81c8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Acai makes it easy to write functional tests of your application with JUnit 4 and Guice.
+  why_used: Testing library for JUnit4 and Guice.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - acai
+    - central-publishing-maven-plugin
+    - error_prone_core
+    - guava
+    - guava-testlib
+    - guice
+    - guice-testlib
+    - guiceberry
+    - jacoco-maven-plugin
+    - javax.inject
+    - junit
+    - maven-compiler-plugin
+    - maven-enforcer-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-release-plugin
+    - maven-source-plugin
+    - mockito-core
+    - truth
+    - versions-maven-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/acai/Acai.java,
+    src/main/java/com/google/acai/AcaiBoundFieldModule.java, src/main/java/com/google/acai/AcaiInternal.java, src/main/java/com/google/acai/AfterTest.java'
+  setup_and_usage:
+  - 'Installation: Add a dependency on com.google.acai:acai in your build system to fetch Acai'
+  - 'Installation: automatically from Maven Central. For example, with Maven add the following to'
+  - 'Installation: your dependencies in pom.xml:'
+  - 'Installation: See the [artifact details on Maven Central]('
+  - 'Installation: https://central.sonatype.com/artifact/com.google.acai/acai)'
+  - 'Installation: for dependency information for other build systems or to simply download the'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/acai/blob/master/README.md
+  path: README.md
+  blob_sha: 9d29a89d1600698be8427650824d16d26bcf766c
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 5bc123c47efd25a2bbb900cf488e718f8b4a7d46
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 85309
+- type: Git tree
+  status: captured
+  sha: d40e7cfeb2db031c2ca35014af3bce146fdb81c8
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/acai/Acai.java
+  blob_sha: cdedc0644f30bb84267b4d2f862ee1ff3d9716be
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/acai/AcaiBoundFieldModule.java
+  blob_sha: 0d81c790da5ef7eee088b47b61536a732b214782
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/acai/AcaiInternal.java
+  blob_sha: c35905950e9476acf11f366ebbea537b318f6552
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/acai/AfterTest.java
+  blob_sha: 2a9df38e8749effb7bd8baccb7d4a21f3a40bd2f
+  retrieved: true

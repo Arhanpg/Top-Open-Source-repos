@@ -1,10 +1,10 @@
 # Technical audits — paddlepaddle
 
-Updated: 2026-12-07T16:15:53+00:00
+Updated: 2026-12-08T08:06:21+00:00
 
 ## Status counts
 
-- evidence_only: 101
+- evidence_only: 107
 
 ## Repository dossiers
 
@@ -36,20 +36,26 @@ Updated: 2026-12-07T16:15:53+00:00
 | flycv-562479767 | evidence_only | [flycv-562479767.md](flycv-562479767.md) | [flycv-562479767.yaml](flycv-562479767.yaml) |
 | graphnet-1021826033 | evidence_only | [graphnet-1021826033.md](graphnet-1021826033.md) | [graphnet-1021826033.yaml](graphnet-1021826033.yaml) |
 | halops-1426644141 | evidence_only | [halops-1426644141.md](halops-1426644141.md) | [halops-1426644141.yaml](halops-1426644141.yaml) |
+| hapi-228297846 | evidence_only | [hapi-228297846.md](hapi-228297846.md) | [hapi-228297846.yaml](hapi-228297846.yaml) |
 | interpretdl-274012656 | evidence_only | [interpretdl-274012656.md](interpretdl-274012656.md) | [interpretdl-274012656.yaml](interpretdl-274012656.yaml) |
 | knover-276845708 | evidence_only | [knover-276845708.md](knover-276845708.md) | [knover-276845708.yaml](knover-276845708.yaml) |
 | litekit-302509341 | evidence_only | [litekit-302509341.md](litekit-302509341.md) | [litekit-302509341.yaml](litekit-302509341.yaml) |
 | metagym-196743910 | evidence_only | [metagym-196743910.md](metagym-196743910.md) | [metagym-196743910.yaml](metagym-196743910.yaml) |
 | mobile-98599362 | evidence_only | [mobile-98599362.md](mobile-98599362.md) | [mobile-98599362.yaml](mobile-98599362.yaml) |
+| models-88868842 | evidence_only | [models-88868842.md](models-88868842.md) | [models-88868842.yaml](models-88868842.yaml) |
+| modulus-789967743 | evidence_only | [modulus-789967743.md](modulus-789967743.md) | [modulus-789967743.yaml](modulus-789967743.yaml) |
+| modulus-sym-789967943 | evidence_only | [modulus-sym-789967943.md](modulus-sym-789967943.md) | [modulus-sym-789967943.yaml](modulus-sym-789967943.yaml) |
 | paconvert-608649692 | evidence_only | [paconvert-608649692.md](paconvert-608649692.md) | [paconvert-608649692.yaml](paconvert-608649692.yaml) |
 | paddle-65711522 | evidence_only | [paddle-65711522.md](paddle-65711522.md) | [paddle-65711522.yaml](paddle-65711522.yaml) |
 | paddle-bot-259220361 | evidence_only | [paddle-bot-259220361.md](paddle-bot-259220361.md) | [paddle-bot-259220361.yaml](paddle-bot-259220361.yaml) |
+| paddle-ce-latest-kpis-127693333 | evidence_only | [paddle-ce-latest-kpis-127693333.md](paddle-ce-latest-kpis-127693333.md) | [paddle-ce-latest-kpis-127693333.yaml](paddle-ce-latest-kpis-127693333.yaml) |
 | paddle-iluvatar-1150456403 | evidence_only | [paddle-iluvatar-1150456403.md](paddle-iluvatar-1150456403.md) | [paddle-iluvatar-1150456403.yaml](paddle-iluvatar-1150456403.yaml) |
 | paddle-inference-demo-261698998 | evidence_only | [paddle-inference-demo-261698998.md](paddle-inference-demo-261698998.md) | [paddle-inference-demo-261698998.yaml](paddle-inference-demo-261698998.yaml) |
 | paddle-js-250154445 | evidence_only | [paddle-js-250154445.md](paddle-js-250154445.md) | [paddle-js-250154445.yaml](paddle-js-250154445.yaml) |
 | paddle-lite-104208128 | evidence_only | [paddle-lite-104208128.md](paddle-lite-104208128.md) | [paddle-lite-104208128.yaml](paddle-lite-104208128.yaml) |
 | paddle-lite-demo-203514079 | evidence_only | [paddle-lite-demo-203514079.md](paddle-lite-demo-203514079.md) | [paddle-lite-demo-203514079.yaml](paddle-lite-demo-203514079.yaml) |
 | paddle-metax-1238495667 | evidence_only | [paddle-metax-1238495667.md](paddle-metax-1238495667.md) | [paddle-metax-1238495667.yaml](paddle-metax-1238495667.yaml) |
+| paddle-musa-1290740772 | evidence_only | [paddle-musa-1290740772.md](paddle-musa-1290740772.md) | [paddle-musa-1290740772.yaml](paddle-musa-1290740772.yaml) |
 | paddle2onnx-127058653 | evidence_only | [paddle2onnx-127058653.md](paddle2onnx-127058653.md) | [paddle2onnx-127058653.yaml](paddle2onnx-127058653.yaml) |
 | paddle3d-513813137 | evidence_only | [paddle3d-513813137.md](paddle3d-513813137.md) | [paddle3d-513813137.yaml](paddle3d-513813137.yaml) |
 | paddleapex-803635138 | evidence_only | [paddleapex-803635138.md](paddleapex-803635138.md) | [paddleapex-803635138.yaml](paddleapex-803635138.yaml) |

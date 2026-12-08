@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-07T16:15:57+00:00
+Updated: 2026-12-08T08:06:09+00:00
 
 ## Status counts
 
-- evidence_only: 83
+- evidence_only: 86
 - insufficient_evidence: 1
 - manual_reviewed: 2
 
@@ -80,7 +80,10 @@ Updated: 2026-12-07T16:15:57+00:00
 | gencmpclient-407515512 | evidence_only | [gencmpclient-407515512.md](gencmpclient-407515512.md) | [gencmpclient-407515512.yaml](gencmpclient-407515512.yaml) |
 | ghostwire-656753609 | evidence_only | [ghostwire-656753609.md](ghostwire-656753609.md) | [ghostwire-656753609.yaml](ghostwire-656753609.yaml) |
 | git-mirror-1002946021 | evidence_only | [git-mirror-1002946021.md](git-mirror-1002946021.md) | [git-mirror-1002946021.yaml](git-mirror-1002946021.yaml) |
+| gitbeaker-289942339 | evidence_only | [gitbeaker-289942339.md](gitbeaker-289942339.md) | [gitbeaker-289942339.yaml](gitbeaker-289942339.yaml) |
 | github-491935418 | evidence_only | [github-491935418.md](github-491935418.md) | [github-491935418.yaml](github-491935418.yaml) |
+| gitlab-plugin-54391374 | evidence_only | [gitlab-plugin-54391374.md](gitlab-plugin-54391374.md) | [gitlab-plugin-54391374.yaml](gitlab-plugin-54391374.yaml) |
+| gitlab-test-213886802 | evidence_only | [gitlab-test-213886802.md](gitlab-test-213886802.md) | [gitlab-test-213886802.yaml](gitlab-test-213886802.yaml) |
 | goscans-333107942 | evidence_only | [goscans-333107942.md](goscans-333107942.md) | [goscans-333107942.yaml](goscans-333107942.yaml) |
 | innersourcepatterns-951149338 | evidence_only | [innersourcepatterns-951149338.md](innersourcepatterns-951149338.md) | [innersourcepatterns-951149338.yaml](innersourcepatterns-951149338.yaml) |
 | jminizinc-59981531 | evidence_only | [jminizinc-59981531.md](jminizinc-59981531.md) | [jminizinc-59981531.yaml](jminizinc-59981531.yaml) |

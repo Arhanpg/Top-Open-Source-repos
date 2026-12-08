@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-07T16:15:57+00:00
+Updated: 2026-12-08T08:06:20+00:00
 
 ## Status counts
 
-- evidence_only: 109
+- evidence_only: 115
 - manual_reviewed: 3
 
 ## Repository dossiers
@@ -38,8 +38,14 @@ Updated: 2026-12-07T16:15:57+00:00
 | acousticscatteringdata-236407033 | evidence_only | [acousticscatteringdata-236407033.md](acousticscatteringdata-236407033.md) | [acousticscatteringdata-236407033.yaml](acousticscatteringdata-236407033.yaml) |
 | activateazurewithdevops-433564449 | evidence_only | [activateazurewithdevops-433564449.md](activateazurewithdevops-433564449.md) | [activateazurewithdevops-433564449.yaml](activateazurewithdevops-433564449.yaml) |
 | activedirectorydsc-reverse-125377789 | evidence_only | [activedirectorydsc-reverse-125377789.md](activedirectorydsc-reverse-125377789.md) | [activedirectorydsc-reverse-125377789.yaml](activedirectorydsc-reverse-125377789.yaml) |
+| activedirectorytiermodel-1038882662 | evidence_only | [activedirectorytiermodel-1038882662.md](activedirectorytiermodel-1038882662.md) | [activedirectorytiermodel-1038882662.yaml](activedirectorytiermodel-1038882662.yaml) |
 | acv-832980398 | evidence_only | [acv-832980398.md](acv-832980398.md) | [acv-832980398.yaml](acv-832980398.yaml) |
 | adaf-913728197 | evidence_only | [adaf-913728197.md](adaf-913728197.md) | [adaf-913728197.yaml](adaf-913728197.yaml) |
+| adam-617219055 | evidence_only | [adam-617219055.md](adam-617219055.md) | [adam-617219055.yaml](adam-617219055.yaml) |
+| adamix-496011321 | evidence_only | [adamix-496011321.md](adamix-496011321.md) | [adamix-496011321.yaml](adamix-496011321.yaml) |
+| adaptable-96660739 | evidence_only | [adaptable-96660739.md](adaptable-96660739.md) | [adaptable-96660739.yaml](adaptable-96660739.yaml) |
+| adaptivecards-75978731 | evidence_only | [adaptivecards-75978731.md](adaptivecards-75978731.md) | [adaptivecards-75978731.yaml](adaptivecards-75978731.yaml) |
+| adaptivecards-net-613995915 | evidence_only | [adaptivecards-net-613995915.md](adaptivecards-net-613995915.md) | [adaptivecards-net-613995915.yaml](adaptivecards-net-613995915.yaml) |
 | adbench-38539834 | evidence_only | [adbench-38539834.md](adbench-38539834.md) | [adbench-38539834.yaml](adbench-38539834.yaml) |
 | adlam-display-654246770 | evidence_only | [adlam-display-654246770.md](adlam-display-654246770.md) | [adlam-display-654246770.yaml](adlam-display-654246770.yaml) |
 | adu-150630983 | evidence_only | [adu-150630983.md](adu-150630983.md) | [adu-150630983.yaml](adu-150630983.yaml) |

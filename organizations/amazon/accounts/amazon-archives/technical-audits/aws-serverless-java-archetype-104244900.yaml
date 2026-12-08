@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:48:39+00:00'
+evidence_fingerprint: 13a74175a50f2c7b40dd2155f40ab54ae1dd1468af75204c145788332f25b763
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-serverless-java-archetype
+  repository_id: 104244900
+  url: https://github.com/amazon-archives/aws-serverless-java-archetype
+  description: Apache Maven Archetype for Serverless Application in Java.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-07-01T18:47:19Z'
+  stars: 20
+  readme_url: https://github.com/amazon-archives/aws-serverless-java-archetype/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bffef9d9da117ec9afae67881153080a4ff35320
+  manifest_paths:
+  - pom.xml
+  - src/main/resources/archetype-resources/pom.xml
+  source_files_inspected:
+  - src/main/resources/archetype-resources/src/main/java/__className__.java
+  repository_tree:
+    status: captured
+    sha: 4c33060a45b71966d8e32b3758cdc5b0591b52bc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is an Apache Maven Archetype to create a simple template for Serverless Java Application. It also
+    creates AWS Serverless Application Model (AWS SAM) template to deploy the application to AWS.
+  why_used: Apache Maven Archetype for Serverless Application in Java.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - ${artifactId}
+    - archetype-packaging
+    - aws-lambda-java-core
+    - aws-lambda-java-log4j2
+    - aws-serverless-java-archetype
+    - exec-maven-plugin
+    - log4j-api
+    - log4j-core
+    - maven-archetype-plugin
+    - maven-deploy-plugin
+    - maven-install-plugin
+    - maven-jar-plugin
+    - maven-shade-plugin
+    - maven-shade-plugin.log4j2-cachefile-transformer
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/resources/archetype-resources/src/main/java/__className__.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-serverless-java-archetype/blob/master/README.md
+  path: README.md
+  blob_sha: bffef9d9da117ec9afae67881153080a4ff35320
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: c438bdc60851dccb6cb23793831ef622c8a16917
+  retrieved: true
+- type: manifest
+  path: src/main/resources/archetype-resources/pom.xml
+  blob_sha: 98070b4bfafd4e40c34b4b94024c42116d2c10ea
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 3866
+- type: Git tree
+  status: captured
+  sha: 4c33060a45b71966d8e32b3758cdc5b0591b52bc
+  truncated: false
+- type: source_file
+  path: src/main/resources/archetype-resources/src/main/java/__className__.java
+  blob_sha: 3d23492707550b05a4729f53a789795ee3f82c4c
+  retrieved: true

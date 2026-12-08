@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:44:16+00:00'
+evidence_fingerprint: ac184db086f38442e73d7cf0fef66e75d0610e715865d3178d10c60b8118b890
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-serverless-event-fork-pipelines
+  repository_id: 154389027
+  url: https://github.com/amazon-archives/aws-serverless-event-fork-pipelines
+  description: AWS Event Fork Pipelines helps you build event-driven serverless applications by providing pipelines
+    for common event-handling requirements, such as event backup, analytics, and replay. The pipelines are based
+    on AWS SAM, and can be deployed directly from AWS SAR into your AWS account.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-06-03T23:59:24Z'
+  stars: 143
+  readme_url: https://github.com/amazon-archives/aws-serverless-event-fork-pipelines/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8ba8c35c84cc18138fc8f9e93fb28cff1956edac
+  manifest_paths:
+  - pipelines/event-replay-pipeline/Makefile
+  - pipelines/event-search-analytics-pipeline/Makefile
+  - pipelines/event-storage-backup-pipeline/Makefile
+  - util/sns-subscription-filter-policy-string/Makefile
+  - examples/ecommerce-app/checkout-api/Makefile
+  - examples/ecommerce-app/checkout-pipeline/Makefile
+  source_files_inspected:
+  - pipelines/event-replay-pipeline/src/config.py
+  - pipelines/event-replay-pipeline/src/lambdainit.py
+  - pipelines/event-replay-pipeline/src/lambdalogging.py
+  - pipelines/event-replay-pipeline/src/replay_messages.py
+  repository_tree:
+    status: captured
+    sha: 8b0b041dd88607b86ebe0310ca958fb28fb50786
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'AWS Event Fork Pipelines is an architectural pattern where an event source, such as an Amazon SNS topic,
+    is used to send events to multiple processing pipelines. The high-level architecture looks like this:'
+  why_used: AWS Event Fork Pipelines helps you build event-driven serverless applications by providing pipelines
+    for common event-handling requirements, such as event backup, analytics, and replay. The pipelines are based
+    on AWS SAM, and can be deployed directly from AWS SAR into your AWS account.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pipelines/event-replay-pipeline/src/config.py,
+    pipelines/event-replay-pipeline/src/lambdainit.py, pipelines/event-replay-pipeline/src/lambdalogging.py, pipelines/event-replay-pipeline/src/replay_messages.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-serverless-event-fork-pipelines/blob/master/README.md
+  path: README.md
+  blob_sha: 8ba8c35c84cc18138fc8f9e93fb28cff1956edac
+  retrieved: true
+- type: manifest
+  path: pipelines/event-replay-pipeline/Makefile
+  blob_sha: 33f9395c671fe4428feb4d8f3e7f81bf606d55b3
+  retrieved: true
+- type: manifest
+  path: pipelines/event-search-analytics-pipeline/Makefile
+  blob_sha: 4d46734950bba994f06903eac9d3599268c28555
+  retrieved: true
+- type: manifest
+  path: pipelines/event-storage-backup-pipeline/Makefile
+  blob_sha: 33f9395c671fe4428feb4d8f3e7f81bf606d55b3
+  retrieved: true
+- type: manifest
+  path: util/sns-subscription-filter-policy-string/Makefile
+  blob_sha: 33f9395c671fe4428feb4d8f3e7f81bf606d55b3
+  retrieved: true
+- type: manifest
+  path: examples/ecommerce-app/checkout-api/Makefile
+  blob_sha: 33f9395c671fe4428feb4d8f3e7f81bf606d55b3
+  retrieved: true
+- type: manifest
+  path: examples/ecommerce-app/checkout-pipeline/Makefile
+  blob_sha: 33f9395c671fe4428feb4d8f3e7f81bf606d55b3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 21640
+    Makefile: 5308
+- type: Git tree
+  status: captured
+  sha: 8b0b041dd88607b86ebe0310ca958fb28fb50786
+  truncated: false
+- type: source_file
+  path: pipelines/event-replay-pipeline/src/config.py
+  blob_sha: 516a634f56c6323bc7f9ec1c835cb9d7e97eb25c
+  retrieved: true
+- type: source_file
+  path: pipelines/event-replay-pipeline/src/lambdainit.py
+  blob_sha: f34260220c1597f74eda1c141e4abd07bceea172
+  retrieved: true
+- type: source_file
+  path: pipelines/event-replay-pipeline/src/lambdalogging.py
+  blob_sha: 6dbc8947a12176ec3fddf36b238de2828705738a
+  retrieved: true
+- type: source_file
+  path: pipelines/event-replay-pipeline/src/replay_messages.py
+  blob_sha: 29f7b1bca939d0c98a6ff77f0069cd8aedc96c9c
+  retrieved: true

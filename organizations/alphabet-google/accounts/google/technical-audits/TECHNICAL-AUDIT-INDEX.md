@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-07T16:16:00+00:00
+Updated: 2026-12-08T08:06:13+00:00
 
 ## Status counts
 
-- evidence_only: 98
+- evidence_only: 104
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -24,7 +24,13 @@ Updated: 2026-12-07T16:16:00+00:00
 | abpackage-91820777 | evidence_only | [abpackage-91820777.md](abpackage-91820777.md) | [abpackage-91820777.yaml](abpackage-91820777.yaml) |
 | abseil-cpp-binary-606252797 | evidence_only | [abseil-cpp-binary-606252797.md](abseil-cpp-binary-606252797.md) | [abseil-cpp-binary-606252797.yaml](abseil-cpp-binary-606252797.yaml) |
 | abstracttext-259457077 | evidence_only | [abstracttext-259457077.md](abstracttext-259457077.md) | [abstracttext-259457077.yaml](abstracttext-259457077.yaml) |
+| abstreet-128960784 | evidence_only | [abstreet-128960784.md](abstreet-128960784.md) | [abstreet-128960784.yaml](abstreet-128960784.yaml) |
+| acai-27149168 | evidence_only | [acai-27149168.md](acai-27149168.md) | [acai-27149168.yaml](acai-27149168.yaml) |
+| access-bridge-explorer-52811542 | evidence_only | [access-bridge-explorer-52811542.md](access-bridge-explorer-52811542.md) | [access-bridge-explorer-52811542.yaml](access-bridge-explorer-52811542.yaml) |
 | accessibility-test-framework-for-android-42338931 | manual_reviewed | [accessibility-test-framework-for-android-42338931.md](accessibility-test-framework-for-android-42338931.md) | [accessibility-test-framework-for-android-42338931.yaml](accessibility-test-framework-for-android-42338931.yaml) |
+| accname-274594289 | evidence_only | [accname-274594289.md](accname-274594289.md) | [accname-274594289.yaml](accname-274594289.yaml) |
+| accompanist-261392630 | evidence_only | [accompanist-261392630.md](accompanist-261392630.md) | [accompanist-261392630.yaml](accompanist-261392630.yaml) |
+| account-provisioning-for-google-apps-37750224 | evidence_only | [account-provisioning-for-google-apps-37750224.md](account-provisioning-for-google-apps-37750224.md) | [account-provisioning-for-google-apps-37750224.yaml](account-provisioning-for-google-apps-37750224.yaml) |
 | aeux-92198563 | evidence_only | [aeux-92198563.md](aeux-92198563.md) | [aeux-92198563.yaml](aeux-92198563.yaml) |
 | afl-198869255 | evidence_only | [afl-198869255.md](afl-198869255.md) | [afl-198869255.yaml](afl-198869255.yaml) |
 | allstar-460600860 | evidence_only | [allstar-460600860.md](allstar-460600860.md) | [allstar-460600860.yaml](allstar-460600860.yaml) |

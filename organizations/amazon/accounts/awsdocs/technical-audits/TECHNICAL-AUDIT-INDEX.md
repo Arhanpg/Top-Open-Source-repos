@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-07T16:15:56+00:00
+Updated: 2026-12-08T08:06:16+00:00
 
 ## Status counts
 
-- evidence_only: 124
+- evidence_only: 130
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -133,6 +133,12 @@ Updated: 2026-12-07T16:15:56+00:00
 | aws-android-developer-guide-55186603 | evidence_only | [aws-android-developer-guide-55186603.md](aws-android-developer-guide-55186603.md) | [aws-android-developer-guide-55186603.yaml](aws-android-developer-guide-55186603.yaml) |
 | aws-app-mesh-user-guide-159870858 | evidence_only | [aws-app-mesh-user-guide-159870858.md](aws-app-mesh-user-guide-159870858.md) | [aws-app-mesh-user-guide-159870858.yaml](aws-app-mesh-user-guide-159870858.yaml) |
 | aws-app-runner-developer-guide-375507814 | evidence_only | [aws-app-runner-developer-guide-375507814.md](aws-app-runner-developer-guide-375507814.md) | [aws-app-runner-developer-guide-375507814.yaml](aws-app-runner-developer-guide-375507814.yaml) |
+| aws-appconfig-user-guide-404491595 | evidence_only | [aws-appconfig-user-guide-404491595.md](aws-appconfig-user-guide-404491595.md) | [aws-appconfig-user-guide-404491595.yaml](aws-appconfig-user-guide-404491595.yaml) |
+| aws-artifact-user-guide-113923152 | evidence_only | [aws-artifact-user-guide-113923152.md](aws-artifact-user-guide-113923152.md) | [aws-artifact-user-guide-113923152.yaml](aws-artifact-user-guide-113923152.yaml) |
+| aws-auto-scaling-user-guide-119907067 | evidence_only | [aws-auto-scaling-user-guide-119907067.md](aws-auto-scaling-user-guide-119907067.md) | [aws-auto-scaling-user-guide-119907067.yaml](aws-auto-scaling-user-guide-119907067.yaml) |
+| aws-batch-user-guide-121414748 | evidence_only | [aws-batch-user-guide-121414748.md](aws-batch-user-guide-121414748.md) | [aws-batch-user-guide-121414748.yaml](aws-batch-user-guide-121414748.yaml) |
+| aws-blockchain-templates-developer-guide-130759049 | evidence_only | [aws-blockchain-templates-developer-guide-130759049.md](aws-blockchain-templates-developer-guide-130759049.md) | [aws-blockchain-templates-developer-guide-130759049.yaml](aws-blockchain-templates-developer-guide-130759049.yaml) |
+| aws-cdk-guide-161688059 | evidence_only | [aws-cdk-guide-161688059.md](aws-cdk-guide-161688059.md) | [aws-cdk-guide-161688059.yaml](aws-cdk-guide-161688059.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

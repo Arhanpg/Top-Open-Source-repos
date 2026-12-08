@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T16:03:46+00:00
+- Generated: 2026-12-08T07:51:27+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Dockerfile, pyproject.toml, examples/tls/Dockerfile
 - Sampled source files: src/cache_api.cc, src/redis_cache.cc, src/redis_cache.h, build.sh
 - Git tree state: captured
-- Evidence fingerprint: 70365d40f034185c2533a9899bddfd11902af9c96a5cfe4d36ef134e5d5f1e24
+- Evidence fingerprint: dc0610cdf41c0ef9c656f36ac69f29d23adb92a2db15f523b1f3b50d2a47161c
 
 ## Unverified / unknown
 

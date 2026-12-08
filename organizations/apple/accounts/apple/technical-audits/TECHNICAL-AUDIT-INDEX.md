@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-12-07T16:15:52+00:00
+Updated: 2026-12-08T08:06:07+00:00
 
 ## Status counts
 
-- evidence_only: 97
+- evidence_only: 98
 - insufficient_evidence: 1
 - manual_reviewed: 7
 
@@ -113,6 +113,7 @@ Updated: 2026-12-07T16:15:52+00:00
 | sample-cloudkit-encryption-357361705 | evidence_only | [sample-cloudkit-encryption-357361705.md](sample-cloudkit-encryption-357361705.md) | [sample-cloudkit-encryption-357361705.yaml](sample-cloudkit-encryption-357361705.yaml) |
 | sample-cloudkit-privatedb-357361804 | evidence_only | [sample-cloudkit-privatedb-357361804.md](sample-cloudkit-privatedb-357361804.md) | [sample-cloudkit-privatedb-357361804.yaml](sample-cloudkit-privatedb-357361804.yaml) |
 | sample-cloudkit-privatedb-sync-357360636 | evidence_only | [sample-cloudkit-privatedb-sync-357360636.md](sample-cloudkit-privatedb-sync-357360636.md) | [sample-cloudkit-privatedb-sync-357360636.yaml](sample-cloudkit-privatedb-sync-357360636.yaml) |
+| sample-cloudkit-queries-357361500 | evidence_only | [sample-cloudkit-queries-357361500.md](sample-cloudkit-queries-357361500.md) | [sample-cloudkit-queries-357361500.yaml](sample-cloudkit-queries-357361500.yaml) |
 | streamingsession-1159427075 | evidence_only | [streamingsession-1159427075.md](streamingsession-1159427075.md) | [streamingsession-1159427075.yaml](streamingsession-1159427075.yaml) |
 | swiftusd-1027849444 | evidence_only | [swiftusd-1027849444.md](swiftusd-1027849444.md) | [swiftusd-1027849444.yaml](swiftusd-1027849444.yaml) |
 | swiftusd-ast-answerer-1027849920 | evidence_only | [swiftusd-ast-answerer-1027849920.md](swiftusd-ast-answerer-1027849920.md) | [swiftusd-ast-answerer-1027849920.yaml](swiftusd-ast-answerer-1027849920.yaml) |

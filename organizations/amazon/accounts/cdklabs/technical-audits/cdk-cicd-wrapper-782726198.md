@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T09:08:23+00:00
+- Generated: 2026-12-08T08:02:32+00:00
 
 ## Project purpose
 
@@ -66,7 +66,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: pac
 - Manifests: package.json, samples/cdk-cicd-wrapper-example/package.json, samples/cdk-python-example/requirements.txt, samples/security-plugins-proof/package.json, packages/@cdklabs/cdk-cicd-wrapper-cli/package.json, packages/@cdklabs/cdk-cicd-wrapper/package.json
 - Sampled source files: packages/@cdklabs/cdk-cicd-wrapper-cli/src/index.ts, packages/@cdklabs/cdk-cicd-wrapper-cli/src/mcp/server.ts, packages/@cdklabs/cdk-cicd-wrapper/src/appconfig/index.ts, packages/@cdklabs/cdk-cicd-wrapper/src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 02ce0d188e139501cc64ad9940a1ef4fdcfdc10c373b302bd0fb3e56944afe5d
+- Evidence fingerprint: 0472f35471900db9db6fea3a677e2c4a51fd20e7b21691697348d6b2dd6ff5cf
 
 ## Unverified / unknown
 

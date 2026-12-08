@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-07T16:15:55+00:00
+Updated: 2026-12-08T08:06:11+00:00
 
 ## Status counts
 
-- evidence_only: 87
+- evidence_only: 93
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -103,3 +103,9 @@ Updated: 2026-12-07T16:15:55+00:00
 | omnievie-1469586867 | evidence_only | [omnievie-1469586867.md](omnievie-1469586867.md) | [omnievie-1469586867.yaml](omnievie-1469586867.yaml) |
 | oomdetector-115068418 | evidence_only | [oomdetector-115068418.md](oomdetector-115068418.md) | [oomdetector-115068418.yaml](oomdetector-115068418.yaml) |
 | opensourcetalent-366635554 | evidence_only | [opensourcetalent-366635554.md](opensourcetalent-366635554.md) | [opensourcetalent-366635554.yaml](opensourcetalent-366635554.yaml) |
+| patrickstar-353968278 | evidence_only | [patrickstar-353968278.md](patrickstar-353968278.md) | [patrickstar-353968278.yaml](patrickstar-353968278.yaml) |
+| pebble-58355714 | evidence_only | [pebble-58355714.md](pebble-58355714.md) | [pebble-58355714.yaml](pebble-58355714.yaml) |
+| points-gui-1148485360 | evidence_only | [points-gui-1148485360.md](points-gui-1148485360.md) | [points-gui-1148485360.yaml](points-gui-1148485360.yaml) |
+| points-reader-1038497145 | evidence_only | [points-reader-1038497145.md](points-reader-1038497145.md) | [points-reader-1038497145.yaml](points-reader-1038497145.yaml) |
+| points-seeker-1190172285 | evidence_only | [points-seeker-1190172285.md](points-seeker-1190172285.md) | [points-seeker-1190172285.yaml](points-seeker-1190172285.yaml) |
+| prd-generator-1473825059 | evidence_only | [prd-generator-1473825059.md](prd-generator-1473825059.md) | [prd-generator-1473825059.yaml](prd-generator-1473825059.yaml) |

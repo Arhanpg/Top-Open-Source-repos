@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T08:03:27+00:00'
+evidence_fingerprint: af3171d97d9f7529acdfd15650fefc060ee48a36f3edcc2045e322b87f84db35
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AdaptiveCards-.NET
+  repository_id: 613995915
+  url: https://github.com/microsoft/AdaptiveCards-.NET
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-19T22:57:31Z'
+  stars: 6
+  readme_url: https://github.com/microsoft/AdaptiveCards-.NET/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bc4fb1016bffd6e79dc0208a6c98f334cc4b7124
+  manifest_paths:
+  - Library/AdaptiveCards/package.json
+  source_files_inspected:
+  - Library/AdaptiveCards.Rendering.Wpf.Xceed/Properties/AssemblyInfo.cs
+  - Library/AdaptiveCards.Rendering.Wpf.Xceed/XceedAdaptiveCardRenderer.cs
+  - Library/AdaptiveCards.Rendering.Wpf.Xceed/XceedChoiceSetInput.cs
+  - Library/AdaptiveCards.Rendering.Wpf.Xceed/XceedDateInput.cs
+  repository_tree:
+    status: captured
+    sha: e4fcc9a851bc9ddfc93c68ba3df959ea3754d50b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Adaptive Cards are a new way for developers to exchange content in a common and consistent way. Get started
+    today by putting Adaptive Cards into Microsoft Teams, Outlook Actionable Messages, Cortana Skills, or Windows
+    Timeline -- or render cards inside your own apps by using our SDKs.
+  why_used: Adaptive Cards are a new way for developers to exchange content in a common and consistent way. Get
+    started today by putting Adaptive Cards into Microsoft Teams, Outlook Actionable Messages, Cortana Skills, or
+    Windows Timeline -- or render cards inside your own apps by using our SDKs.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Batchfile
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - com.unity.nuget.newtonsoft-json
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Library/AdaptiveCards.Rendering.Wpf.Xceed/Properties/AssemblyInfo.cs,
+    Library/AdaptiveCards.Rendering.Wpf.Xceed/XceedAdaptiveCardRenderer.cs, Library/AdaptiveCards.Rendering.Wpf.Xceed/XceedChoiceSetInput.cs,
+    Library/AdaptiveCards.Rendering.Wpf.Xceed/XceedDateInput.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AdaptiveCards-.NET/blob/main/README.md
+  path: README.md
+  blob_sha: bc4fb1016bffd6e79dc0208a6c98f334cc4b7124
+  retrieved: true
+- type: manifest
+  path: Library/AdaptiveCards/package.json
+  blob_sha: 8b1cc256088f2f17195cdfbfbcbbd4f18807ccfc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1050211
+    Batchfile: 3999
+    PowerShell: 1230
+- type: Git tree
+  status: captured
+  sha: e4fcc9a851bc9ddfc93c68ba3df959ea3754d50b
+  truncated: false
+- type: source_file
+  path: Library/AdaptiveCards.Rendering.Wpf.Xceed/Properties/AssemblyInfo.cs
+  blob_sha: 1b4bc46564f904aab56718781d10a4a18c20c10c
+  retrieved: true
+- type: source_file
+  path: Library/AdaptiveCards.Rendering.Wpf.Xceed/XceedAdaptiveCardRenderer.cs
+  blob_sha: fde674738d33550f4342a1f96c4e5df3e7eaf14a
+  retrieved: true
+- type: source_file
+  path: Library/AdaptiveCards.Rendering.Wpf.Xceed/XceedChoiceSetInput.cs
+  blob_sha: beadba6758fcd968d4081d4bc1f1ceec3ddcaf73
+  retrieved: true
+- type: source_file
+  path: Library/AdaptiveCards.Rendering.Wpf.Xceed/XceedDateInput.cs
+  blob_sha: b5a6213154a3cdee1dee53d31462d4396474f245
+  retrieved: true

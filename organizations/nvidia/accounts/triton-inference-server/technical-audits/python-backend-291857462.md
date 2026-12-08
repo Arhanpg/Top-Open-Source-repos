@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:28:42+00:00
+- Generated: 2026-12-08T07:42:40+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, pyproject.toml, .devcontainer/Dockerfile, src/shm_monitor/CMakeLists.txt
 - Sampled source files: src/correlation_id.cc, src/correlation_id.h, src/gpu_buffers.cc, src/gpu_buffers.h
 - Git tree state: captured
-- Evidence fingerprint: 712fe58061e7f73c7f76a5606f459f313c1eeceb7f48cc1ed6cefa5e83b2e29f
+- Evidence fingerprint: 4fb4bbe8d0fb92dec546071fd44083bbd6631a902287460f1ec72d7fdb4e68ee
 
 ## Unverified / unknown
 

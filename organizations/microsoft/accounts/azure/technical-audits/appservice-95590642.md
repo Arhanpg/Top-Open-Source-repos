@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T02:13:05+00:00
+- Generated: 2026-12-08T07:50:40+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Gemfile, package.json
 - Sampled source files: assets/js/_main.js, assets/js/lunr/lunr-en.js, assets/js/lunr/lunr-gr.js, assets/js/lunr/lunr-store.js
 - Git tree state: captured
-- Evidence fingerprint: ea269edb91011327c3e0983823fa63750aa9e826d3b52b5fef1e88626e30ad31
+- Evidence fingerprint: 22027cec378b2e171337c083ca079aba2d9518facea3bcc69dd63ebe60fb259a
 
 ## Unverified / unknown
 

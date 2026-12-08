@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:21:50+00:00
+- Generated: 2026-12-08T07:59:36+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, examples/cnn_qat/requirements.txt, examples/diffusers/requirements.txt, examples/gpt-oss/requirements.txt, examples/hf_ptq/requirements.txt, examples/llm_distill/requirements.txt
 - Sampled source files: modelopt/onnx/autocast/__main__.py, modelopt/onnx/graph_surgery/__main__.py, modelopt/onnx/quantization/__main__.py, modelopt/onnx/quantization/autotune/__main__.py
 - Git tree state: captured
-- Evidence fingerprint: 8aff392d4e57673b6608ad5787ab13ec40947343061eab62d5082f6f72710835
+- Evidence fingerprint: 78ddf39f3c78a3491e6d7391afa9c828be09e9264fea2ea3e2142c2d337c1613
 
 ## Unverified / unknown
 

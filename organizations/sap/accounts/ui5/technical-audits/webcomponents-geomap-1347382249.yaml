@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-28T06:54:32+00:00'
-evidence_fingerprint: a148dbf04b07f6cc47b6ba8f6a27607bb800b38bec4ee7b393d99895ded11a75
+generated_at: '2026-12-08T07:43:35+00:00'
+evidence_fingerprint: db6cada6d4578352e3964104170f8294c29f9be6be25f65bd2b54e52033c9fcb
 repository_metadata:
   company: SAP
   account: UI5
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-18T12:23:24Z'
+  pushed_at: '2026-12-03T14:02:46Z'
   stars: 0
   readme_url: https://github.com/UI5/webcomponents-geomap/blob/main/README.md
   readme_path: README.md
-  readme_sha: 08a74425b60a74bafe671338ba6b7af51192cd1b
+  readme_sha: fe0b69416404f3d8c0facbf2e5716971450d109b
   manifest_paths:
   - package.json
   - website/package.json
@@ -26,10 +26,10 @@ repository_metadata:
   - website/src/components/Editor/index.js
   - website/src/pages/index.js
   - lib/copy-css.js
-  - src/Assets.ts
+  - lib/copy-worker.js
   repository_tree:
     status: captured
-    sha: 627abb623d82aeca6024c617a883f006fff59531
+    sha: 8605498c7c953078e8b79b1ce6574b2c7408b3af
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -72,6 +72,7 @@ analysis:
     - conventional-changelog-conventionalcommits
     - cypress
     - cypress-ct-lit
+    - esbuild
     - eslint-plugin-cypress
     - husky
     - junit-report-merger
@@ -99,7 +100,7 @@ analysis:
     infrastructure: []
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: website/src/components/Editor/index.js,
-    website/src/pages/index.js, lib/copy-css.js, src/Assets.ts'
+    website/src/pages/index.js, lib/copy-css.js, lib/copy-worker.js'
   setup_and_usage: []
   limitations:
   - 'Content Security Policy (CSP) Requirements: This Web Component integrates MapLibre GL JS to provide interactive
@@ -117,11 +118,11 @@ evidence_sources:
 - type: README
   url: https://github.com/UI5/webcomponents-geomap/blob/main/README.md
   path: README.md
-  blob_sha: 08a74425b60a74bafe671338ba6b7af51192cd1b
+  blob_sha: fe0b69416404f3d8c0facbf2e5716971450d109b
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 13687e1773b203fd847f8611cff1c821e6931823
+  blob_sha: 249db8879b92e6edc0d99cbb4512baef8e84f232
   retrieved: true
 - type: manifest
   path: website/package.json
@@ -129,18 +130,18 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 725261
-    JavaScript: 670487
+    TypeScript: 727564
+    JavaScript: 672986
     HTML: 187960
     CSS: 15267
     MDX: 3341
 - type: Git tree
   status: captured
-  sha: 627abb623d82aeca6024c617a883f006fff59531
+  sha: 8605498c7c953078e8b79b1ce6574b2c7408b3af
   truncated: false
 - type: source_file
   path: website/src/components/Editor/index.js
-  blob_sha: f5a9d547b8d2cc9b6999a7076a54259453c054c3
+  blob_sha: 71d11862c51857b8a868e0c5a213cf335d419f67
   retrieved: true
 - type: source_file
   path: website/src/pages/index.js
@@ -151,6 +152,6 @@ evidence_sources:
   blob_sha: 720d39c7636a75f88cdb1e6b5f6d612bed18404b
   retrieved: true
 - type: source_file
-  path: src/Assets.ts
-  blob_sha: 4be313758fa4fed46b4fb9f21c33d157e0d2f621
+  path: lib/copy-worker.js
+  blob_sha: 9d73c81cc8be5ea73bf3575fb291209480cf1bee
   retrieved: true

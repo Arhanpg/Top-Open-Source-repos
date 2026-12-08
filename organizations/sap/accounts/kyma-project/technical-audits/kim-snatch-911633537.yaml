@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T08:56:38+00:00'
-evidence_fingerprint: e95eefd214bf7577342c24d863795f34c0e7ef3092576ac122ff59946cf7f52d
+generated_at: '2026-12-08T07:47:19+00:00'
+evidence_fingerprint: 10c378d2db459cf03e054d7bdbf4fac0d8986c28f8f28a01c6d16763fb7308d2
 repository_metadata:
   company: SAP
   account: kyma-project
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-27T12:54:47Z'
+  pushed_at: '2026-12-04T16:22:12Z'
   stars: 1
   readme_url: https://github.com/kyma-project/kim-snatch/blob/main/README.md
   readme_path: README.md
@@ -30,7 +30,7 @@ repository_metadata:
   - .devcontainer/post-install.sh
   repository_tree:
     status: captured
-    sha: cbf75e6ecc86c06f387af1faebd2ba5e54a366ce
+    sha: 1dcc1d283bbc1171a946db1f1745fc977a225778
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -85,6 +85,7 @@ analysis:
     - github.com/munnerz/goautoneg
     - github.com/onsi/ginkgo/v2
     - github.com/onsi/gomega
+    - github.com/pandatix/go-abnf
     - github.com/pmezard/go-difflib
     - github.com/prometheus/client_golang
     - github.com/prometheus/client_model
@@ -146,25 +147,25 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: fe2a09253ea6af9529dd4710d2158de68871cd1c
+  blob_sha: db9d766893193ea17e1a658d72988a6c92d8eeaa
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 3db746411876d7f607182307cb3152e7b38198f3
+  blob_sha: 39a3c65d4a9935da7d7c8739b72f558783c5a907
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: 208068f0c91aef5712c450f4e3abcf2bda832776
+  blob_sha: f8296d9fbf57ba85f35b59a60657d57f1bb1dea6
   retrieved: true
 - type: GitHub Languages API
   values:
     Go: 62758
-    Makefile: 10183
-    Dockerfile: 1347
+    Makefile: 10029
+    Dockerfile: 1491
     Shell: 603
 - type: Git tree
   status: captured
-  sha: cbf75e6ecc86c06f387af1faebd2ba5e54a366ce
+  sha: 1dcc1d283bbc1171a946db1f1745fc977a225778
   truncated: false
 - type: source_file
   path: cmd/main.go

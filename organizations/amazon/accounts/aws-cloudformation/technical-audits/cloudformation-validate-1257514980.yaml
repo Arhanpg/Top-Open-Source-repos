@@ -1,0 +1,208 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T08:05:45+00:00'
+evidence_fingerprint: 5518e2d44633627c3c7fa3bc8c9c4c58777826d8b3b1bc914416ec2005678153
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/cloudformation-validate
+  repository_id: 1257514980
+  url: https://github.com/aws-cloudformation/cloudformation-validate
+  description: AWS CloudFormation Validate
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T21:42:49Z'
+  stars: 12
+  readme_url: https://github.com/aws-cloudformation/cloudformation-validate/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2911d470dd2db7dd18aff3b6c0155ba7c838515b
+  manifest_paths:
+  - src/Cargo.toml
+  - src/bindings-go/Cargo.toml
+  - src/bindings-jvm/build.gradle.kts
+  - src/bindings-jvm/Cargo.toml
+  - src/bindings-python/Cargo.toml
+  - src/bindings-python/pyproject.toml
+  source_files_inspected:
+  - src/bindings-go/bench/main.go
+  - src/bindings-go/src/lib.rs
+  - src/bindings-jvm/src/lib.rs
+  - src/bindings-python/bench/__main__.py
+  repository_tree:
+    status: captured
+    sha: a6e9bfda4e53ce04eb9faf26b44a9187af8fed2b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Fast, offline, embeddable validation for AWS CloudFormation templates.
+  why_used: AWS CloudFormation Validate
+  core_features:
+  - name: '**Offline-first.** Rules and AWS resource schemas are baked into the binary. Nothing is fetched at runtime.'
+    description: '**Offline-first.** Rules and AWS resource schemas are baked into the binary. Nothing is fetched
+      at runtime.'
+    evidence:
+    - README.md#Features
+  - name: '**Structured diagnostics.** Every finding carries a stable rule ID, severity, precise source span (line/column),'
+    description: '**Structured diagnostics.** Every finding carries a stable rule ID, severity, precise source span
+      (line/column),'
+    evidence:
+    - README.md#Features
+  - name: '**Standalone engines.** The Rego and'
+    description: '**Standalone engines.** The Rego and'
+    evidence:
+    - README.md#Features
+  - name: '**Composite engine (default).** CEL evaluates every built-in rule plus your custom CEL and Guard rules,
+      while a'
+    description: '**Composite engine (default).** CEL evaluates every built-in rule plus your custom CEL and Guard
+      rules, while a'
+    evidence:
+    - README.md#Features
+  - name: '**Additional schemas.** Merge your own CloudFormation resource provider schemas on top of the bundled
+      ones, so'
+    description: '**Additional schemas.** Merge your own CloudFormation resource provider schemas on top of the
+      bundled ones, so'
+    evidence:
+    - README.md#Features
+  - name: '**Custom rules.** Extend validation with your own rules in CEL (JSON), Rego, or'
+    description: '**Custom rules.** Extend validation with your own rules in CEL (JSON), Rego, or'
+    evidence:
+    - README.md#Features
+  - name: '**AWS CLI command validation.** Model a create or update API call as CloudFormation resource state and
+      validate it'
+    description: '**AWS CLI command validation.** Model a create or update API call as CloudFormation resource state
+      and validate it'
+    evidence:
+    - README.md#Features
+  - name: '**Embeddable everywhere.** Use it from the CLI, Rust, Node.js, Python, Go, or the JVM.'
+    description: '**Embeddable everywhere.** Use it from the CLI, Rust, Node.js, Python, Go, or the JVM.'
+    evidence:
+    - README.md#Features
+  - name: '**Built into the AWS CDK.** aws-cdk-lib validates every synthesized template with this library by default
+      through'
+    description: '**Built into the AWS CDK.** aws-cdk-lib validates every synthesized template with this library
+      by default through'
+    evidence:
+    - README.md#Features
+  - name: '**Sub-second** validation for typical templates.'
+    description: '**Sub-second** validation for typical templates.'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Rust
+    - Python
+    - Open Policy Agent
+    - Go
+    - TypeScript
+    - Kotlin
+    - Shell
+    - C
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - cel-engine
+    - composite-engine
+    - data-source
+    - diagnostics
+    - rego-engine
+    - rules
+    - schema-validator
+    - serde
+    - serde_json
+    - template-model
+    - thiserror
+    - uniffi
+    - validation-engine
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Cargo manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/bindings-go/bench/main.go,
+    src/bindings-go/src/lib.rs, src/bindings-jvm/src/lib.rs, src/bindings-python/bench/__main__.py'
+  setup_and_usage:
+  - 'Installation: Use the prebuilt CLI, embed the Rust library, or install a published language binding; this source
+    repository is not'
+  - 'Installation: | Interface | Published artifact | Install |'
+  - 'Installation: |-----------|--------------------|---------|'
+  - 'Installation: | CLI binary | GitHub Releases | Download the newest binary for Linux, macOS, or Windows |'
+  - 'Installation: | Rust library | crates.io: cloudformation-validate | cargo add cloudformation-validate |'
+  - 'Installation: | Node.js | npm: @aws/cloudformation-validate | npm install @aws/cloudformation-validate |'
+  - 'Installation: | Python | PyPI / TestPyPI beta | python3 -m pip install cloudformation-validate |'
+  - 'Installation: | Go | Go module | go get github.com/aws-cloudformation/cloudformation-validate/src/bindings-go/go@latest
+    |'
+  limitations:
+  - 'Security: If you discover a potential security issue, please do **not** open a public GitHub issue. Report
+    it privately through'
+  - 'Security: AWS Vulnerability Reporting instead.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/cloudformation-validate/blob/main/README.md
+  path: README.md
+  blob_sha: 2911d470dd2db7dd18aff3b6c0155ba7c838515b
+  retrieved: true
+- type: manifest
+  path: src/Cargo.toml
+  blob_sha: d9395d26f0efcd4684fab5f827bc4a9713b3e3ca
+  retrieved: true
+- type: manifest
+  path: src/bindings-go/Cargo.toml
+  blob_sha: 4919d8817afd9d70668c832aa83662cf8f254ee4
+  retrieved: true
+- type: manifest
+  path: src/bindings-jvm/build.gradle.kts
+  blob_sha: 4e2fc36019dc00b39074666c9031f40193896ab8
+  retrieved: true
+- type: manifest
+  path: src/bindings-jvm/Cargo.toml
+  blob_sha: dab0c5f73cf3f85a21cd1644265283ab4d6acd88
+  retrieved: true
+- type: manifest
+  path: src/bindings-python/Cargo.toml
+  blob_sha: ab46b715fd8442c8d305e19eb32b050ffbb57076
+  retrieved: true
+- type: manifest
+  path: src/bindings-python/pyproject.toml
+  blob_sha: c00ecf8f77be1bf8a139a6cd81e9bbe1d3514d4c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 5227467
+    Python: 503636
+    Open Policy Agent: 313495
+    Go: 213818
+    TypeScript: 152289
+    Kotlin: 149391
+    Shell: 45803
+    C: 42934
+    Java: 16242
+- type: Git tree
+  status: captured
+  sha: a6e9bfda4e53ce04eb9faf26b44a9187af8fed2b
+  truncated: false
+- type: source_file
+  path: src/bindings-go/bench/main.go
+  blob_sha: 6da2b4f96c399cea6e4cf6be28344965cf67e3cc
+  retrieved: true
+- type: source_file
+  path: src/bindings-go/src/lib.rs
+  blob_sha: 5564cc3f7c6056f4819fc6aa0b45527358c79b7c
+  retrieved: true
+- type: source_file
+  path: src/bindings-jvm/src/lib.rs
+  blob_sha: abb73d1af6b4c83ee838b57c76d10bb5f35fff7b
+  retrieved: true
+- type: source_file
+  path: src/bindings-python/bench/__main__.py
+  blob_sha: 48b0a00b00c18466bce4a644287a42c78eef84a4
+  retrieved: true

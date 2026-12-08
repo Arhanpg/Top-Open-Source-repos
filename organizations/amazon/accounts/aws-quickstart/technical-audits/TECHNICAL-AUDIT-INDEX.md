@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-12-07T16:15:57+00:00
+Updated: 2026-12-08T08:06:09+00:00
 
 ## Status counts
 
-- evidence_only: 128
+- evidence_only: 134
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -141,3 +141,9 @@ Updated: 2026-12-07T16:15:57+00:00
 | quickstart-nubeva-tlsdecrypt-194915746 | evidence_only | [quickstart-nubeva-tlsdecrypt-194915746.md](quickstart-nubeva-tlsdecrypt-194915746.md) | [quickstart-nubeva-tlsdecrypt-194915746.yaml](quickstart-nubeva-tlsdecrypt-194915746.yaml) |
 | quickstart-nvidia-cheminformatics-447679628 | evidence_only | [quickstart-nvidia-cheminformatics-447679628.md](quickstart-nvidia-cheminformatics-447679628.md) | [quickstart-nvidia-cheminformatics-447679628.yaml](quickstart-nvidia-cheminformatics-447679628.yaml) |
 | quickstart-nvidia-cloudxr-346149230 | evidence_only | [quickstart-nvidia-cloudxr-346149230.md](quickstart-nvidia-cloudxr-346149230.md) | [quickstart-nvidia-cloudxr-346149230.yaml](quickstart-nvidia-cloudxr-346149230.yaml) |
+| quickstart-okta-asa-345754649 | evidence_only | [quickstart-okta-asa-345754649.md](quickstart-okta-asa-345754649.md) | [quickstart-okta-asa-345754649.yaml](quickstart-okta-asa-345754649.yaml) |
+| quickstart-poly-ccp-232866885 | evidence_only | [quickstart-poly-ccp-232866885.md](quickstart-poly-ccp-232866885.md) | [quickstart-poly-ccp-232866885.yaml](quickstart-poly-ccp-232866885.yaml) |
+| quickstart-progress-openedge-239020881 | evidence_only | [quickstart-progress-openedge-239020881.md](quickstart-progress-openedge-239020881.md) | [quickstart-progress-openedge-239020881.yaml](quickstart-progress-openedge-239020881.yaml) |
+| quickstart-qingcloud-kubesphere-266613989 | evidence_only | [quickstart-qingcloud-kubesphere-266613989.md](quickstart-qingcloud-kubesphere-266613989.md) | [quickstart-qingcloud-kubesphere-266613989.yaml](quickstart-qingcloud-kubesphere-266613989.yaml) |
+| quickstart-quantiphi-lex-kendra-backend-268630354 | evidence_only | [quickstart-quantiphi-lex-kendra-backend-268630354.md](quickstart-quantiphi-lex-kendra-backend-268630354.md) | [quickstart-quantiphi-lex-kendra-backend-268630354.yaml](quickstart-quantiphi-lex-kendra-backend-268630354.yaml) |
+| quickstart-qumulo-cloud-q-390481031 | evidence_only | [quickstart-qumulo-cloud-q-390481031.md](quickstart-qumulo-cloud-q-390481031.md) | [quickstart-qumulo-cloud-q-390481031.yaml](quickstart-qumulo-cloud-q-390481031.yaml) |

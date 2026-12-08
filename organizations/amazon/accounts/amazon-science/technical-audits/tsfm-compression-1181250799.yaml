@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:53:03+00:00'
+evidence_fingerprint: 2a2c1ae7f4dbf5fe5246f013cdd80e270e700f8ffbff6525d56e1d5b5e200042
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/TSFM-Compression
+  repository_id: 1181250799
+  url: https://github.com/amazon-science/TSFM-Compression
+  description: 'Official Implementation of Understanding Transformers for Time Series: Rank Structure, Flow-of-Ranks,
+    and Compressibility'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-14T04:43:02Z'
+  stars: 4
+  readme_url: https://github.com/amazon-science/TSFM-Compression/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c9524f0487a860768ccb894e77b1ddb396f683db
+  manifest_paths: []
+  source_files_inspected:
+  - comparison/compress_chronos.py
+  - comparison/compress_T5.py
+  - evaluation-scripts/evaluate.py
+  - T5-variants/configuration_t5.py
+  repository_tree:
+    status: captured
+    sha: d2e0ca8042cb738a12b01cfdd553a8a23e4b26f6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository is associated with the paper "Understanding Transformers for Time Series: Rank Structure,
+    Flow-of-ranks, and Compressibility" by Annan Yu, Danielle C. Maddix, Boran Han, Xiyuan Zhang, Abdul Fatir Ansari,
+    Oleksandr Shchur, Christos Faloutsos, Andrew Gordon Wilson, Michael W. Mahoney, and Yuyang Wang. It contains
+    codes that are used to investigate the role of a low-rank structure in time-series foundation models and how
+    it can be used to compress the models.'
+  why_used: 'Official Implementation of Understanding Transformers for Time Series: Rank Structure, Flow-of-Ranks,
+    and Compressibility'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: comparison/compress_chronos.py,
+    comparison/compress_T5.py, evaluation-scripts/evaluate.py, T5-variants/configuration_t5.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/TSFM-Compression/blob/main/README.md
+  path: README.md
+  blob_sha: c9524f0487a860768ccb894e77b1ddb396f683db
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 144012
+- type: Git tree
+  status: captured
+  sha: d2e0ca8042cb738a12b01cfdd553a8a23e4b26f6
+  truncated: false
+- type: source_file
+  path: comparison/compress_chronos.py
+  blob_sha: ba5539e77dff33a982d6b926726fbff9e35bf4b5
+  retrieved: true
+- type: source_file
+  path: comparison/compress_T5.py
+  blob_sha: f7b47cad001a7c745e480ca2a673a5eb9d4f8286
+  retrieved: true
+- type: source_file
+  path: evaluation-scripts/evaluate.py
+  blob_sha: 94d896d2ecc257b883ec1cd9fc0f20e731adcca6
+  retrieved: true
+- type: source_file
+  path: T5-variants/configuration_t5.py
+  blob_sha: 161b429d640abf47724b2e2b9e01a0336cbabebc
+  retrieved: true

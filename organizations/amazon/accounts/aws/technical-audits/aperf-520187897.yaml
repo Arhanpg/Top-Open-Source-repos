@@ -1,0 +1,194 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T08:01:28+00:00'
+evidence_fingerprint: 7c9a9dfe425371fb0f3631d6510d1f9fe31c08bb96c754b7b568bafba997084f
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aperf
+  repository_id: 520187897
+  url: https://github.com/aws/aperf
+  description: An all-in-one CLI tool for performance monitoring, analysis, and debugging.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T03:58:52Z'
+  stars: 253
+  readme_url: https://github.com/aws/aperf/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 510f9033908a82cdb14415e15abd0d8e3e7d5108
+  manifest_paths:
+  - Cargo.toml
+  - Dockerfile
+  - package.json
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - src/analytics/mod.rs
+  - src/computations/mod.rs
+  - src/data/common/mod.rs
+  - src/lib.rs
+  repository_tree:
+    status: captured
+    sha: cbce7ff84f127ebc03959d0fc1e09bfe899dbcd1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!NOTE] > Leave us feedback at https://github.com/aws/aperf/discussions/329'
+  why_used: An all-in-one CLI tool for performance monitoring, analysis, and debugging.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - TypeScript
+    - C
+    - Shell
+    - Dockerfile
+    - C++
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/preset-env'
+    - '@babel/preset-react'
+    - '@babel/preset-typescript'
+    - '@cloudscape-design/components'
+    - '@cloudscape-design/global-styles'
+    - '@types/plotly.js'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-plotly.js'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - anyhow
+    - aws-config
+    - babel-loader
+    - babel-plugin-react-compiler
+    - base64
+    - bincode
+    - cc
+    - chrono
+    - clap
+    - clap_complete
+    - css-loader
+    - csv-to-html
+    - ctor
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-prettier
+    - exmex
+    - flate2
+    - html-webpack-plugin
+    - include_dir
+    - indexmap
+    - infer
+    - itoa
+    - lazy_static
+    - libc
+    - log
+    - log4rs
+    - mini-css-extract-plugin
+    - nix
+    - numeric-sort
+    - plotly.js
+    - react
+    - react-dom
+    - react-markdown
+    - react-plotly.js
+    - regex
+    - rmcp
+    - rustix
+    - schemars
+    - serde
+    - serde_json
+    - strum
+    - strum_macros
+    - tar
+    - tempfile
+    - thiserror
+    - tokio
+    - typescript
+    - vergen
+    - versions
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/analytics/mod.rs,
+    src/computations/mod.rs, src/data/common/mod.rs, src/lib.rs'
+  setup_and_usage:
+  - 'Quick Start: echo "Download the latest APerf binary"'
+  - 'Quick Start: VERSION=$(curl -fsSLI -o /dev/null -w ''%{url_effective}'' \'
+  - 'Quick Start: https://github.com/aws/aperf/releases/latest | sed ''s#.*/tag/##'')'
+  - 'Quick Start: curl -fsSL "https://github.com/aws/aperf/releases/download/$VERSION/aperf-$VERSION-$ARCH.tar.gz"
+    | tar -xzf -'
+  - 'Quick Start: cd aperf-$VERSION-$ARCH'
+  - 'Quick Start: echo "Override perf_event_mux_interval_ms to reduce CPU overhead for PMU data collection"'
+  - 'Quick Start: echo 100 | sudo tee /sys/bus/event_source/devices/*/perf_event_mux_interval_ms'
+  - 'Quick Start: echo "Run APerf data collection for 10 seconds"'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aperf/blob/main/README.md
+  path: README.md
+  blob_sha: 510f9033908a82cdb14415e15abd0d8e3e7d5108
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 82bd9abf7dbcfcaf3338f53a0bd7aee3d060aec2
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: c0422fbac53053a49d0f5bf8503cb1ceb94cb617
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 6af87d3aea122416014ae92251bccd13a79a68c3
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 72b0e9d19adc7be2bccea94fe4f61b2033c600ac
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 1575990
+    TypeScript: 498113
+    C: 184147
+    Shell: 18896
+    Dockerfile: 4214
+    C++: 4073
+    JavaScript: 1928
+    HTML: 1885
+- type: Git tree
+  status: captured
+  sha: cbce7ff84f127ebc03959d0fc1e09bfe899dbcd1
+  truncated: false
+- type: source_file
+  path: src/analytics/mod.rs
+  blob_sha: a048abcee298bb5a8d17107a819aa3847c77ba8b
+  retrieved: true
+- type: source_file
+  path: src/computations/mod.rs
+  blob_sha: e9732a9092a606cda4e4b737af69d0cfa1184b3c
+  retrieved: true
+- type: source_file
+  path: src/data/common/mod.rs
+  blob_sha: 6883af71766e0f787917812e69a6f2b107365ff0
+  retrieved: true
+- type: source_file
+  path: src/lib.rs
+  blob_sha: 3c9f1e83bb2ac086b06f1e7855973286f2becc61
+  retrieved: true

@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:53:12+00:00'
+evidence_fingerprint: b7b14d285b947df8ebf6e49b2cbb45ec33975ac45713bab271509a3e95d35a1a
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-vpc-cni-plugins
+  repository_id: 172585033
+  url: https://github.com/aws/amazon-vpc-cni-plugins
+  description: VPC CNI plugins for Amazon ECS and EKS.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-18T20:20:28Z'
+  stars: 68
+  readme_url: https://github.com/aws/amazon-vpc-cni-plugins/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f029f716664d2723a681eb4942b224d5ef845733
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - vendor/go.opencensus.io/Makefile
+  - vendor/github.com/Microsoft/hcsshim/Makefile
+  - vendor/github.com/pkg/errors/Makefile
+  - vendor/github.com/vishvananda/netlink/Makefile
+  source_files_inspected:
+  - plugins/aws-appmesh/main.go
+  - plugins/ecs-serviceconnect/main.go
+  - plugins/vpc-branch-eni/main.go
+  - plugins/vpc-bridge/main.go
+  repository_tree:
+    status: captured
+    sha: aa9c7f70472870fb494b6586e3c0479e1413e058
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: VPC CNI plugins for Amazon ECS and Amazon EKS.
+  why_used: VPC CNI plugins for Amazon ECS and EKS.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Microsoft/go-winio
+    - github.com/Microsoft/hcsshim
+    - github.com/cihub/seelog
+    - github.com/containerd/cgroups/v3
+    - github.com/containerd/errdefs
+    - github.com/containernetworking/cni
+    - github.com/coreos/go-iptables
+    - github.com/davecgh/go-spew
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/sirupsen/logrus
+    - github.com/stretchr/testify
+    - github.com/vishvananda/netlink
+    - github.com/vishvananda/netns
+    - go.opencensus.io
+    - golang.org/x/mod
+    - golang.org/x/sys
+    - golang.org/x/tools
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: plugins/aws-appmesh/main.go,
+    plugins/ecs-serviceconnect/main.go, plugins/vpc-branch-eni/main.go, plugins/vpc-bridge/main.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security disclosures: If you think you’ve found a potential security issue, please do not post it in the Issues.
+    Instead, please follow the instructions here or email AWS security directly.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-vpc-cni-plugins/blob/master/README.md
+  path: README.md
+  blob_sha: f029f716664d2723a681eb4942b224d5ef845733
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 22ad8a8e32edcae8e673ab3934a2a61954f2ac07
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 8c7b161d4eaa7f9650ae1e6a7bc8ebd9b590393b
+  retrieved: true
+- type: manifest
+  path: vendor/go.opencensus.io/Makefile
+  blob_sha: d896edc996813d748604643f271b0bf0291ed2ce
+  retrieved: true
+- type: manifest
+  path: vendor/github.com/Microsoft/hcsshim/Makefile
+  blob_sha: de6435894894d7b516f5be37f5198e6805a251a0
+  retrieved: true
+- type: manifest
+  path: vendor/github.com/pkg/errors/Makefile
+  blob_sha: ce9d7cded649a1d1c40da875136344d2130f6bff
+  retrieved: true
+- type: manifest
+  path: vendor/github.com/vishvananda/netlink/Makefile
+  blob_sha: a0e68e7a9aaaacabaee2c01e1384c58de99a746a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 365501
+    Makefile: 7908
+- type: Git tree
+  status: captured
+  sha: aa9c7f70472870fb494b6586e3c0479e1413e058
+  truncated: false
+- type: source_file
+  path: plugins/aws-appmesh/main.go
+  blob_sha: 292bbf8bb13688261c4c2486f67ee38b2178c73e
+  retrieved: true
+- type: source_file
+  path: plugins/ecs-serviceconnect/main.go
+  blob_sha: 79f9722f160ffbc00719cf375ad983b0b445455d
+  retrieved: true
+- type: source_file
+  path: plugins/vpc-branch-eni/main.go
+  blob_sha: d3598958972aa4afd7d3e7f0b5f186035df3967a
+  retrieved: true
+- type: source_file
+  path: plugins/vpc-bridge/main.go
+  blob_sha: 6fb3c04f23390de48fb32ee0cbefdeb8f5e2062b
+  retrieved: true

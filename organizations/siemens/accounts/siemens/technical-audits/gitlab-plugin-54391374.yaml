@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T08:00:39+00:00'
+evidence_fingerprint: 00b43e76551e0eb108a6210c443f392ddaec54a7be077c0e26497b553fadf20c
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/gitlab-plugin
+  repository_id: 54391374
+  url: https://github.com/siemens/gitlab-plugin
+  description: A Jenkins plugin that emulates GitlabCI
+  default_branch: master
+  license_spdx: GPL-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2016-03-23T06:46:22Z'
+  stars: 1
+  readme_url: https://github.com/siemens/gitlab-plugin/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 78f1935e245424951f72e848272ec7273635bf3b
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/dabsquared/gitlabjenkins/data/Branch.java
+  - src/main/java/com/dabsquared/gitlabjenkins/data/Commit.java
+  - src/main/java/com/dabsquared/gitlabjenkins/data/LastCommit.java
+  - src/main/java/com/dabsquared/gitlabjenkins/data/ObjectAttributes.java
+  repository_tree:
+    status: captured
+    sha: ec322aba12d8bbb23791ca5fa15ab1d79e970456
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Overview ====== This plugin allows GitLab to trigger builds in Jenkins after code is pushed and/or after
+    a merge request is created.
+  why_used: A Jenkins plugin that emulates GitlabCI
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - git
+    - git-client
+    - gitlab-plugin
+    - gson
+    - java-gitlab-api
+    - junit
+    - maven-antrun-plugin
+    - maven-assembly-plugin
+    - maven-dependency-plugin
+    - maven-release-plugin
+    - maven-scm-provider-gitexe
+    - mockito-all
+    - org.eclipse.jgit
+    - plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/dabsquared/gitlabjenkins/data/Branch.java,
+    src/main/java/com/dabsquared/gitlabjenkins/data/Commit.java, src/main/java/com/dabsquared/gitlabjenkins/data/LastCommit.java,
+    src/main/java/com/dabsquared/gitlabjenkins/data/ObjectAttributes.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/gitlab-plugin/blob/master/README.md
+  path: README.md
+  blob_sha: 78f1935e245424951f72e848272ec7273635bf3b
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: fe438336f81882be1f1b078e9f1ebd4e445dd19b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 119537
+    HTML: 1014
+- type: Git tree
+  status: captured
+  sha: ec322aba12d8bbb23791ca5fa15ab1d79e970456
+  truncated: false
+- type: source_file
+  path: src/main/java/com/dabsquared/gitlabjenkins/data/Branch.java
+  blob_sha: ee24eadd34077449da90020897306ceeeacd6c8a
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/dabsquared/gitlabjenkins/data/Commit.java
+  blob_sha: 2bb0fd279e05ebf579b85a839a748ad6275c484f
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/dabsquared/gitlabjenkins/data/LastCommit.java
+  blob_sha: f7844b98da6d000ff29d9320cb04cbae3a25e614
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/dabsquared/gitlabjenkins/data/ObjectAttributes.java
+  blob_sha: 5fb16e4ed7dc9cdd4ae8b6e316e10775f1049a67
+  retrieved: true

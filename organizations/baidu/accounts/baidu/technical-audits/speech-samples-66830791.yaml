@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:50:24+00:00'
+evidence_fingerprint: 18c9c717319df58e3ff6a61cca6e6a1f5673c9977dc13e4b5f90aaec3d6c9c19
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/speech-samples
+  repository_id: 66830791
+  url: https://github.com/baidu/speech-samples
+  description: 百度语音示例
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-02-28T09:12:18Z'
+  stars: 49
+  readme_url: https://github.com/baidu/speech-samples/blob/master/egs/best-search/README.md
+  readme_path: egs/best-search/README.md
+  readme_sha: 53af82a954bf695ea2f238668071e707ea926684
+  manifest_paths:
+  - sdk/android/build.gradle
+  - sdk/android/eclipse/asr&wakeup/build.gradle
+  - rest api/asr/linux c/curl/include/Makefile
+  - sdk/android/eclipse/TTS/BaiduTtsSample/build.gradle
+  - rest api/asr/linux c/curl/include/curl/Makefile
+  source_files_inspected:
+  - rest api/asr/java/src/com/baidu/speech/serviceapi/Sample.java
+  - rest api/asr/java/src/org/json/JSONArray.java
+  - rest api/asr/java/src/org/json/JSONException.java
+  - rest api/asr/java/src/org/json/JSONObject.java
+  repository_tree:
+    status: captured
+    sha: 072f3faaf8ff70a7faec368b5fee889e7c77312a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Search.java是一个简单纠错演示demo
+  why_used: 百度语音示例
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - C
+    - Makefile
+    - C++
+    - CMake
+    - PHP
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: rest api/asr/java/src/com/baidu/speech/serviceapi/Sample.java,
+    rest api/asr/java/src/org/json/JSONArray.java, rest api/asr/java/src/org/json/JSONException.java, rest api/asr/java/src/org/json/JSONObject.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/speech-samples/blob/master/egs/best-search/README.md
+  path: egs/best-search/README.md
+  blob_sha: 53af82a954bf695ea2f238668071e707ea926684
+  retrieved: true
+- type: manifest
+  path: sdk/android/build.gradle
+  blob_sha: a3330d48570f3531e001e5e77b672c1de61f598c
+  retrieved: true
+- type: manifest
+  path: sdk/android/eclipse/asr&wakeup/build.gradle
+  blob_sha: 4f44e78da1769f2b746a35beb446a3c360d8d936
+  retrieved: true
+- type: manifest
+  path: rest api/asr/linux c/curl/include/Makefile
+  blob_sha: e667a61b0ebc21667e9f005bf066b02fe9087b59
+  retrieved: true
+- type: manifest
+  path: sdk/android/eclipse/TTS/BaiduTtsSample/build.gradle
+  blob_sha: a4f022bddf7351c39d0761adfd12d805a14a1920
+  retrieved: true
+- type: manifest
+  path: rest api/asr/linux c/curl/include/curl/Makefile
+  blob_sha: 06c8d5a2dd6bf1746afc9c2a69cd06841558d0a5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 215738
+    C: 166715
+    Makefile: 88369
+    C++: 64697
+    CMake: 7454
+    PHP: 3043
+- type: Git tree
+  status: captured
+  sha: 072f3faaf8ff70a7faec368b5fee889e7c77312a
+  truncated: false
+- type: source_file
+  path: rest api/asr/java/src/com/baidu/speech/serviceapi/Sample.java
+  blob_sha: cc0e6f33e01da1aeb2c98915d9a5f20596c42c2c
+  retrieved: true
+- type: source_file
+  path: rest api/asr/java/src/org/json/JSONArray.java
+  blob_sha: 3f05548d5404b0359ffd8937afec691b11890e4f
+  retrieved: true
+- type: source_file
+  path: rest api/asr/java/src/org/json/JSONException.java
+  blob_sha: 5eb8919d9ad44443eea88bb982d0a12644315e62
+  retrieved: true
+- type: source_file
+  path: rest api/asr/java/src/org/json/JSONObject.java
+  blob_sha: 9682cf7cd020989cedf98fb4133c9bcd638225f0
+  retrieved: true

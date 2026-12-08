@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:47:13+00:00
+- Generated: 2026-12-08T07:44:07+00:00
 
 ## Project purpose
 
@@ -60,7 +60,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cre
 - Manifests: go.mod
 - Sampled source files: credentials_test.go, database_sql_public_ip_test.go, database_sql_test.go, debug/debug.go
 - Git tree state: captured
-- Evidence fingerprint: bc4a7dda5ff9a6b8fe9f581dd15422e7ccb019edb974564f887e306edc6e0a5b
+- Evidence fingerprint: abbaf2f13a0e2ab7ee887a01b8fdcb175bc10773f0b15a970e5e4921b844e7ad
 
 ## Unverified / unknown
 

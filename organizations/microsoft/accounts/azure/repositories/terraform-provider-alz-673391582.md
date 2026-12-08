@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T17:56:15+00:00
+- Captured: 2026-12-08T04:54:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,8 +68,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 48
 - Forks at capture: 24
-- Last updated: 2026-11-04T05:38:55Z
-- Last pushed: 2026-11-24T13:04:00Z
+- Last updated: 2026-12-03T06:40:41Z
+- Last pushed: 2026-12-01T13:32:01Z
 - Topics: azure-landing-zones, terraform, terraform-provider
 
 ## Required manual review

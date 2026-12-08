@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T08:01:59+00:00'
+evidence_fingerprint: daf3ece32d6f50fc5c5b30a1516d77685a036f484cea4026ac597b28e1fb0106
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-qumulo-cloud-q
+  repository_id: 390481031
+  url: https://github.com/aws-quickstart/quickstart-qumulo-cloud-q
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:51:38Z'
+  stars: 0
+  readme_url: https://github.com/aws-quickstart/quickstart-qumulo-cloud-q/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c68a8295931877b1da76f9958b98042f0b6acb7b
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/functions-v6.sh
+  - scripts/provision.sh
+  - utilities/modify-instance-types.sh
+  - utilities/modify-vol-types.sh
+  repository_tree:
+    status: captured
+    sha: c366b9ea8a435436f6c6e0b37c4d19bb6a8d9d81
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/functions-v6.sh,
+    scripts/provision.sh, utilities/modify-instance-types.sh, utilities/modify-vol-types.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-qumulo-cloud-q/blob/main/README.md
+  path: README.md
+  blob_sha: c68a8295931877b1da76f9958b98042f0b6acb7b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 56718
+- type: Git tree
+  status: captured
+  sha: c366b9ea8a435436f6c6e0b37c4d19bb6a8d9d81
+  truncated: false
+- type: source_file
+  path: scripts/functions-v6.sh
+  blob_sha: 39b3c5832c6feb448ea45db7e22fbb0ad382a5a9
+  retrieved: true
+- type: source_file
+  path: scripts/provision.sh
+  blob_sha: a986969baa0d5f795c1e97958b36a67a1c0a1ecd
+  retrieved: true
+- type: source_file
+  path: utilities/modify-instance-types.sh
+  blob_sha: c7242e7208b59543431ce66d2df5f4b71fd54e97
+  retrieved: true
+- type: source_file
+  path: utilities/modify-vol-types.sh
+  blob_sha: f65f1bc24620d01bd984e0a48e9428fcc626ce13
+  retrieved: true

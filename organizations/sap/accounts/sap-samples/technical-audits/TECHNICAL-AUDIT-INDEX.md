@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-07T16:15:53+00:00
+Updated: 2026-12-08T08:06:14+00:00
 
 ## Status counts
 
-- evidence_only: 93
+- evidence_only: 99
 
 ## Repository dossiers
 
@@ -101,5 +101,11 @@ Updated: 2026-12-07T16:15:53+00:00
 | cap-microservices-workshop-1016074164 | evidence_only | [cap-microservices-workshop-1016074164.md](cap-microservices-workshop-1016074164.md) | [cap-microservices-workshop-1016074164.yaml](cap-microservices-workshop-1016074164.yaml) |
 | cap-nodejs-dev-env-1314055871 | evidence_only | [cap-nodejs-dev-env-1314055871.md](cap-nodejs-dev-env-1314055871.md) | [cap-nodejs-dev-env-1314055871.yaml](cap-nodejs-dev-env-1314055871.yaml) |
 | cap-service-integration-codejam-595268902 | evidence_only | [cap-service-integration-codejam-595268902.md](cap-service-integration-codejam-595268902.md) | [cap-service-integration-codejam-595268902.yaml](cap-service-integration-codejam-595268902.yaml) |
+| cap-sflight-359964170 | evidence_only | [cap-sflight-359964170.md](cap-sflight-359964170.md) | [cap-sflight-359964170.yaml](cap-sflight-359964170.yaml) |
+| cap-tour-hands-on-1263760148 | evidence_only | [cap-tour-hands-on-1263760148.md](cap-tour-hands-on-1263760148.md) | [cap-tour-hands-on-1263760148.yaml](cap-tour-hands-on-1263760148.yaml) |
+| case-1283736718 | evidence_only | [case-1283736718.md](case-1283736718.md) | [case-1283736718.yaml](case-1283736718.yaml) |
+| cf-autoscaler-custom-metrics-mtls-613476609 | evidence_only | [cf-autoscaler-custom-metrics-mtls-613476609.md](cf-autoscaler-custom-metrics-mtls-613476609.md) | [cf-autoscaler-custom-metrics-mtls-613476609.yaml](cf-autoscaler-custom-metrics-mtls-613476609.yaml) |
+| cf-mta-examples-224717257 | evidence_only | [cf-mta-examples-224717257.md](cf-mta-examples-224717257.md) | [cf-mta-examples-224717257.yaml](cf-mta-examples-224717257.yaml) |
+| cf-routing-samples-456621446 | evidence_only | [cf-routing-samples-456621446.md](cf-routing-samples-456621446.md) | [cf-routing-samples-456621446.yaml](cf-routing-samples-456621446.yaml) |
 | github-464904570 | evidence_only | [github-464904570.md](github-464904570.md) | [github-464904570.yaml](github-464904570.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

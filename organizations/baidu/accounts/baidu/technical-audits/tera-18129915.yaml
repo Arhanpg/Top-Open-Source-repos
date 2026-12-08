@@ -1,0 +1,177 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T08:02:56+00:00'
+evidence_fingerprint: 3cac9bfb01db59757f2969aec68fa9ee94ba2861a5123796d9878da38234dd08
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/tera
+  repository_id: 18129915
+  url: https://github.com/baidu/tera
+  description: An Internet-Scale Database.
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-05T12:31:05Z'
+  stars: 1904
+  readme_url: https://github.com/baidu/tera/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 145ff0d6fee2b4670738de29e8ee52336fb8d41d
+  manifest_paths:
+  - Makefile
+  - sql/Makefile
+  - example/docker/dockerfile
+  - sql/src/CMakeLists.txt
+  - src/leveldb/Makefile
+  - src/sample/Makefile
+  source_files_inspected:
+  - benchmark/ycsb4tera/tera/src/main/java/com/yahoo/ycsb/TeraDB.java
+  - sql/src/ha_tera.cc
+  - sql/src/ha_tera.h
+  - sql/src/ha_tera_format.cc
+  repository_tree:
+    status: captured
+    sha: b7e7f657b06bdab05cd4c4a50d4943a0c740c9dd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2015, Baidu, Inc.
+  why_used: An Internet-Scale Database.
+  core_features:
+  - name: Linear and modular scalability
+    description: Linear and modular scalability
+    evidence:
+    - README.md#Features
+  - name: Automatic and configurable sharding
+    description: Automatic and configurable sharding
+    evidence:
+    - README.md#Features
+  - name: Ranged and hashed sharding strategies
+    description: Ranged and hashed sharding strategies
+    evidence:
+    - README.md#Features
+  - name: Column-oriented storage and locality group support
+    description: Column-oriented storage and locality group support
+    evidence:
+    - README.md#Features
+  - name: Strictly consistent
+    description: Strictly consistent
+    evidence:
+    - README.md#Features
+  - name: Automatic failover support
+    description: Automatic failover support
+    evidence:
+    - README.md#Features
+  - name: Online schema change
+    description: Online schema change
+    evidence:
+    - README.md#Features
+  - name: Snapshot support
+    description: Snapshot support
+    evidence:
+    - README.md#Features
+  - name: Support RAMDISK/SSD/DFS tiered cache
+    description: Support RAMDISK/SSD/DFS tiered cache
+    evidence:
+    - README.md#Features
+  - name: Block cache and Bloom Filters for real-time queries
+    description: Block cache and Bloom Filters for real-time queries
+    evidence:
+    - README.md#Features
+  - name: Multi-type table support (RAMDISK/SSD/DISK table)
+    description: Multi-type table support (RAMDISK/SSD/DISK table)
+    evidence:
+    - README.md#Features
+  - name: Easy to use C++/Java/Python/REST-ful API
+    description: Easy to use C++/Java/Python/REST-ful API
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - C
+    - Java
+    - Shell
+    - Makefile
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: benchmark/ycsb4tera/tera/src/main/java/com/yahoo/ycsb/TeraDB.java,
+    sql/src/ha_tera.cc, sql/src/ha_tera.h, sql/src/ha_tera_format.cc'
+  setup_and_usage:
+  - 'Quick start: Use sh ./build.sh to build Tera.'
+  - 'Quick start: Pseudo Distributed Mode'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/tera/blob/master/README.md
+  path: README.md
+  blob_sha: 145ff0d6fee2b4670738de29e8ee52336fb8d41d
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: ce9ded82d2ba927bcbd332c944bc7ae850dff231
+  retrieved: true
+- type: manifest
+  path: sql/Makefile
+  blob_sha: c01e20cf91b297697908923842abfca09053633c
+  retrieved: true
+- type: manifest
+  path: example/docker/dockerfile
+  blob_sha: c752dd806b60e73858dbabb173ff91afab96bb6d
+  retrieved: true
+- type: manifest
+  path: sql/src/CMakeLists.txt
+  blob_sha: 18e6d06119dd7a8b8ae1b1015b793abe1f2777ae
+  retrieved: true
+- type: manifest
+  path: src/leveldb/Makefile
+  blob_sha: 322c29f9df3d7fa38c1bbe1748b11b4dd2057be3
+  retrieved: true
+- type: manifest
+  path: src/sample/Makefile
+  blob_sha: 02268f2ff8806bef4da9c8cba4664fbae0f04abb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 5158812
+    Python: 103317
+    C: 81666
+    Java: 39999
+    Shell: 34064
+    Makefile: 23944
+    CMake: 1040
+- type: Git tree
+  status: captured
+  sha: b7e7f657b06bdab05cd4c4a50d4943a0c740c9dd
+  truncated: false
+- type: source_file
+  path: benchmark/ycsb4tera/tera/src/main/java/com/yahoo/ycsb/TeraDB.java
+  blob_sha: e178e8a1063fcb617ef47a1ef05e13d356c16e85
+  retrieved: true
+- type: source_file
+  path: sql/src/ha_tera.cc
+  blob_sha: b03628c2603e66ca95b81facd937ffd67d3ab888
+  retrieved: true
+- type: source_file
+  path: sql/src/ha_tera.h
+  blob_sha: 21453e1aa3c375bfbfe00b8a45a876a7dbc48ab8
+  retrieved: true
+- type: source_file
+  path: sql/src/ha_tera_format.cc
+  blob_sha: dd5a9cef5e8c3b28e5a7b83c94d965dc170f6712
+  retrieved: true

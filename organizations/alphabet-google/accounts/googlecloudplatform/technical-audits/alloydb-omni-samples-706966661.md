@@ -6,7 +6,7 @@
 - Default branch: 1.7.0
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:58:49+00:00
+- Generated: 2026-12-08T07:52:48+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: k8s/helm/Dockerfile, webhooks/alloydb-mutating-wh/Dockerfile, webhooks/alloydb-mutating-wh/go.mod, webhooks/alloydb-nodeselector-mwh/Dockerfile, webhooks/alloydb-nodeselector-mwh/go.mod
 - Sampled source files: webhooks/alloydb-mutating-wh/main.go, webhooks/alloydb-nodeselector-mwh/main.go, debug-snapshot/snapshot.sh, experimental/pgrr/proxy.py
 - Git tree state: captured
-- Evidence fingerprint: 16621be9839723abd4dbd8210e8425801c3f9ba9ee994c8ab8442e35e9381182
+- Evidence fingerprint: ea959314cef185fbc04c33c6c22a66a87e2891bc295fbb64a8da4896225313ba
 
 ## Unverified / unknown
 

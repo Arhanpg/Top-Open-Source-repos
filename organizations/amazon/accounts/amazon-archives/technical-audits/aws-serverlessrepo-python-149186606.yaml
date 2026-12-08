@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T08:05:20+00:00'
+evidence_fingerprint: 23c37b10616072d0cfa2fae2a198a6e06dd58a01b12fdbebaa629aaba6b9c435
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-serverlessrepo-python
+  repository_id: 149186606
+  url: https://github.com/amazon-archives/aws-serverlessrepo-python
+  description: A Python library with convenience helpers for working with the AWS Serverless Application Repository.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-10-25T23:27:57Z'
+  stars: 24
+  readme_url: https://github.com/amazon-archives/aws-serverlessrepo-python/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2c7e579615e3662f040edb918287b314307d2986
+  manifest_paths:
+  - Makefile
+  - setup.py
+  source_files_inspected:
+  - serverlessrepo/__init__.py
+  - serverlessrepo/__version__.py
+  - serverlessrepo/application_metadata.py
+  - serverlessrepo/application_policy.py
+  repository_tree:
+    status: captured
+    sha: 7d053edcfb90abbfe61a267616c0b9572aaee900
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Python library with convenience helpers for working with the AWS Serverless Application Repository.
+  why_used: A Python library with convenience helpers for working with the AWS Serverless Application Repository.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: serverlessrepo/__init__.py,
+    serverlessrepo/__version__.py, serverlessrepo/application_metadata.py, serverlessrepo/application_policy.py'
+  setup_and_usage:
+  - 'Installation: Simply use pip to install the library:'
+  - 'Installation: pip install serverlessrepo'
+  - 'Basic Usage: The serverlessrepo module provides a simple interface for publishing applications and managing
+    application permissions. To get started, import the serverlessrepo module:'
+  - 'Basic Usage: import serverlessrepo'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-serverlessrepo-python/blob/master/README.md
+  path: README.md
+  blob_sha: 2c7e579615e3662f040edb918287b314307d2986
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: f6a8695175c365c1322eca9e631ca4593bbe10e1
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: b691127c3edf99d6a846851b7cfaa8a9c17d79fe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 65675
+    Makefile: 832
+- type: Git tree
+  status: captured
+  sha: 7d053edcfb90abbfe61a267616c0b9572aaee900
+  truncated: false
+- type: source_file
+  path: serverlessrepo/__init__.py
+  blob_sha: c4659315b08b189d8950039fcee9f87413d8ad7c
+  retrieved: true
+- type: source_file
+  path: serverlessrepo/__version__.py
+  blob_sha: b13f75f77f9aeaedb5eedf67bffc274568a8b500
+  retrieved: true
+- type: source_file
+  path: serverlessrepo/application_metadata.py
+  blob_sha: e75a12ca4fc6f159e48fa45283e229d59909c106
+  retrieved: true
+- type: source_file
+  path: serverlessrepo/application_policy.py
+  blob_sha: 9273c4e579784b1edb103d4085a694dab74ac82b
+  retrieved: true

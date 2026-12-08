@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:54:39+00:00'
+evidence_fingerprint: 9631ffa4813057a59414e955185d210fb8c876012a915d9687c03c014656ca98
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/spring-cloud-baidu
+  repository_id: 190135356
+  url: https://github.com/baidu/spring-cloud-baidu
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-21T06:12:46Z'
+  stars: 71
+  readme_url: https://github.com/baidu/spring-cloud-baidu/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 382d69ec25a11ceca4b9ca40973f9954486e546c
+  manifest_paths:
+  - spring-cloud-baidu-thirdparty/pom.xml
+  - spring-cloud-baidu-thirdparty/spring-cloud-baidu-thirdparty-commons/pom.xml
+  source_files_inspected:
+  - spring-cloud-baidu-thirdparty/spring-cloud-baidu-thirdparty-commons/src/main/java/com/baidu/cloud/thirdparty/Stub.java
+  repository_tree:
+    status: captured
+    sha: 1c20dab6a5cbad51c1449b458c6d1e89d999446e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Unknown from inspected evidence
+  why_used: Unknown from inspected evidence
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - async-http-client
+    - commons-lang3
+    - commons-pool2
+    - feign-spring4
+    - guava
+    - jackson-databind
+    - jackson-datatype-jsr310
+    - javax.servlet-api
+    - jug
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-release-plugin
+    - maven-shade-plugin
+    - maven-source-plugin
+    - netty-buffer
+    - netty-codec
+    - netty-codec-http
+    - netty-codec-http2
+    - netty-common
+    - netty-handler
+    - netty-reactive-streams
+    - netty-resolver
+    - netty-transport
+    - netty-transport-native-epoll
+    - netty-transport-native-unix-common
+    - nexus-staging-maven-plugin
+    - okhttp
+    - protobuf-java
+    - protobuf-java-util
+    - protostuff-api
+    - protostuff-collectionschema
+    - protostuff-core
+    - protostuff-runtime
+    - reactive-streams
+    - spring-cloud-baidu-thirdparty
+    - spring-cloud-baidu-thirdparty-commons
+    - spring-web
+    - spring-webmvc
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: spring-cloud-baidu-thirdparty/spring-cloud-baidu-thirdparty-commons/src/main/java/com/baidu/cloud/thirdparty/Stub.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/spring-cloud-baidu/blob/main/README.md
+  path: README.md
+  blob_sha: 382d69ec25a11ceca4b9ca40973f9954486e546c
+  retrieved: true
+- type: manifest
+  path: spring-cloud-baidu-thirdparty/pom.xml
+  blob_sha: 5ecc0375719295dfd6f5103ebb1297ca67443115
+  retrieved: true
+- type: manifest
+  path: spring-cloud-baidu-thirdparty/spring-cloud-baidu-thirdparty-commons/pom.xml
+  blob_sha: f0fd57f0b04a698734ccc1a4458b7224081dbf22
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 1c20dab6a5cbad51c1449b458c6d1e89d999446e
+  truncated: false
+- type: source_file
+  path: spring-cloud-baidu-thirdparty/spring-cloud-baidu-thirdparty-commons/src/main/java/com/baidu/cloud/thirdparty/Stub.java
+  blob_sha: c1543095cf8e5cda698146131539ad68c9570409
+  retrieved: true

@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:57:51+00:00'
+evidence_fingerprint: cd9029536330dc875a8590d9605018b4e21d1ee20084c7ab68470ef197d5d877
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-quantiphi-lex-kendra-backend
+  repository_id: 268630354
+  url: https://github.com/aws-quickstart/quickstart-quantiphi-lex-kendra-backend
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:51:36Z'
+  stars: 7
+  readme_url: https://github.com/aws-quickstart/quickstart-quantiphi-lex-kendra-backend/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2eb3b73d96bae706ebcbf8222ad57979e77db0d9
+  manifest_paths: []
+  source_files_inspected:
+  - functions/source/kendra_custom_resource/kendra_custom_resource.py
+  - functions/source/kendra_search_intent_handler_lambda/config.py
+  - functions/source/kendra_search_intent_handler_lambda/helpers.py
+  - functions/source/kendra_search_intent_handler_lambda/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: 33fb56033ce9d46bb385057f77e00ea469a22b61
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: functions/source/kendra_custom_resource/kendra_custom_resource.py,
+    functions/source/kendra_search_intent_handler_lambda/config.py, functions/source/kendra_search_intent_handler_lambda/helpers.py,
+    functions/source/kendra_search_intent_handler_lambda/lambda_function.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-quantiphi-lex-kendra-backend/blob/main/README.md
+  path: README.md
+  blob_sha: 2eb3b73d96bae706ebcbf8222ad57979e77db0d9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 36500
+- type: Git tree
+  status: captured
+  sha: 33fb56033ce9d46bb385057f77e00ea469a22b61
+  truncated: false
+- type: source_file
+  path: functions/source/kendra_custom_resource/kendra_custom_resource.py
+  blob_sha: c43d9a3698c4d6f5868df837088fd2ad44b538d2
+  retrieved: true
+- type: source_file
+  path: functions/source/kendra_search_intent_handler_lambda/config.py
+  blob_sha: 4df64c8392952506180dfceceec4d049a5fa96c4
+  retrieved: true
+- type: source_file
+  path: functions/source/kendra_search_intent_handler_lambda/helpers.py
+  blob_sha: 55bd6e2481e8bd228eeb076c0773aefaa097c133
+  retrieved: true
+- type: source_file
+  path: functions/source/kendra_search_intent_handler_lambda/lambda_function.py
+  blob_sha: 6766d18f8080ed09662349f1a92a29b011018c5b
+  retrieved: true

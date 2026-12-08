@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:39:28+00:00
+- Generated: 2026-12-08T07:49:52+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/awslabs/aidlc-workflows/blob/main/README.md
-- README SHA: e307901090f08e7bbfa6413979e3caa0b71245ae
+- README SHA: 9c4a60e68b2677615835ba931f25c12088deccbd
 - Manifests: package.json, pyproject.toml, tests/fixtures/brownfield-todo/package.json, tests/fixtures/v05-mr9-sensor-fire/failing-linter/package.json, tests/fixtures/v05-mr9-sensor-fire/failing-type-check/package.json, tests/fixtures/v05-mr9-sensor-fire/passing-typescript/package.json
 - Sampled source files: core/hooks/aidlc-deliver-stage-rules.ts, core/hooks/aidlc-fold-usage.ts, core/hooks/aidlc-log-subagent.ts, core/hooks/aidlc-rebuild-stage-graph.ts
 - Git tree state: captured
-- Evidence fingerprint: 564e5a747e5aa41822908e08399d2055c76df31021048d57fad3ad82ce5fb35d
+- Evidence fingerprint: bbc8532fe4cf891b0b47e3c720ce041e49d58604c5ca4e3351639546a96f0e02
 
 ## Unverified / unknown
 

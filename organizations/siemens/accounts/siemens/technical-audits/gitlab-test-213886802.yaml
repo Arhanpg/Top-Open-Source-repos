@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T08:04:48+00:00'
+evidence_fingerprint: 283795e585d7d4be9a859e3c84194b452ffc7389fce26ebd2c12c69cac9be444
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/gitlab-test
+  repository_id: 213886802
+  url: https://github.com/siemens/gitlab-test
+  description: null
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-07T13:15:20Z'
+  stars: 0
+  readme_url: https://github.com/siemens/gitlab-test/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c60514b6d3d6bf4bec1030f70026e34dfbd69ad5
+  manifest_paths: []
+  source_files_inspected:
+  - encoding/russian.rb
+  - files/js/application.js
+  - files/ruby/popen.rb
+  - files/ruby/regex.rb
+  repository_tree:
+    status: captured
+    sha: 86ec18bfe87ad42a782fdabd8310f9b7ac750f51
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: testme ======
+  why_used: testme ======
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - JavaScript
+    - HTML
+    - CoffeeScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: encoding/russian.rb,
+    files/js/application.js, files/ruby/popen.rb, files/ruby/regex.rb'
+  setup_and_usage:
+  - 'Usage in testing and development: gitlab-test is used to seed your local gdk GitLab application and is also
+    used in rspec tests.'
+  - 'Usage in testing and development: Because of this, when building and testing features that require a specific
+    type of file, you can'
+  - 'Usage in testing and development: add them to the gitlab-test repo in order to access that blob during development
+    or testing.'
+  - 'Usage in testing and development: 1. Push a new file on a new branch to gitlab-org/gitlab-test.'
+  - 'Usage in testing and development: 2. Execute rm -rf tmp/tests in your gitlab repo.'
+  - 'Usage in testing and development: 3. Add your branch and its head commit to the BRANCH_SHA hash in test_env.rb.'
+  - 'Usage in testing and development: In rspec, you can use create(:project) to create an instance of gitlab-test
+    that has a path of gitlabhq.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/gitlab-test/blob/master/README.md
+  path: README.md
+  blob_sha: c60514b6d3d6bf4bec1030f70026e34dfbd69ad5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 2943
+    JavaScript: 1014
+    HTML: 349
+    CoffeeScript: 107
+- type: Git tree
+  status: captured
+  sha: 86ec18bfe87ad42a782fdabd8310f9b7ac750f51
+  truncated: false
+- type: source_file
+  path: encoding/russian.rb
+  blob_sha: 570f8e1dfe8149c1d17002712310d43dfeb43159
+  retrieved: true
+- type: source_file
+  path: files/js/application.js
+  blob_sha: 4a393dbfe81113d35d9aedeb5c76f763190c1b2f
+  retrieved: true
+- type: source_file
+  path: files/ruby/popen.rb
+  blob_sha: 7e3e39ebb9b2bf433b4ad17313770fbe4051649c
+  retrieved: true
+- type: source_file
+  path: files/ruby/regex.rb
+  blob_sha: 0e90b92a15bd76d1c51c466d9edcd39a6c4a3c4c
+  retrieved: true

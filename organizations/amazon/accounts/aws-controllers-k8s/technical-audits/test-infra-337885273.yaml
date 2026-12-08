@@ -1,0 +1,201 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T08:05:52+00:00'
+evidence_fingerprint: 622bc91a9f2c550a9d1f6c75e0b66ba965ac881666515cf9f39588e8d5fe2af6
+repository_metadata:
+  company: Amazon
+  account: aws-controllers-k8s
+  full_name: aws-controllers-k8s/test-infra
+  repository_id: 337885273
+  url: https://github.com/aws-controllers-k8s/test-infra
+  description: Testing infrastructure and frameworks for ACK
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T16:01:15Z'
+  stars: 26
+  readme_url: https://github.com/aws-controllers-k8s/test-infra/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 31a6d695b9d03cd0538e5d1d9c87aeda070d40d4
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - requirements.txt
+  - setup.py
+  - soak/Dockerfile
+  - tools/requirements.txt
+  source_files_inspected:
+  - prow/jobs/tools/cmd/main.go
+  - prow/plugins/agent-plugin/cmd/webhook-server/main.go
+  - prow/agent-workflows/agents/workflows/__main__.py
+  - cd/lib/attribution.sh
+  repository_tree:
+    status: captured
+    sha: 91994987bc5eb3dab020c14ea8610fdefff41343
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a framework for functional integration (e2e) testing of AWS Controllers for
+    Kubernetes (ACK) service controllers.
+  why_used: Testing infrastructure and frameworks for ACK
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - Shell
+    - Go Template
+    - HCL
+    - Smarty
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - GitPython
+    - PyGitHub
+    - PyYAML
+    - boto3
+    - github.com/aquasecurity/go-version
+    - github.com/aws-controllers-k8s/code-generator
+    - github.com/aws-controllers-k8s/pkg
+    - github.com/aws/aws-sdk-go
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/service/cloudwatch
+    - github.com/aws/aws-sdk-go-v2/service/ecrpublic
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/davecgh/go-spew
+    - github.com/dlclark/regexp2
+    - github.com/fxamacker/cbor/v2
+    - github.com/gertd/go-pluralize
+    - github.com/go-logr/logr
+    - github.com/google/go-github/v63
+    - github.com/google/go-querystring
+    - github.com/iancoleman/strcase
+    - github.com/inconshreveable/mousetrap
+    - github.com/jmespath/go-jmespath
+    - github.com/json-iterator/go
+    - github.com/kubernetes-sigs/kro
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - github.com/x448/float16
+    - go.yaml.in/yaml/v2
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/text
+    - golang.org/x/xerrors
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v3
+    - ijson
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - kubernetes
+    - prettytable
+    - pytest-xdist
+    - sigs.k8s.io/json
+    - sigs.k8s.io/randfill
+    - sigs.k8s.io/structured-merge-diff/v6
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: prow/jobs/tools/cmd/main.go,
+    prow/plugins/agent-plugin/cmd/webhook-server/main.go, prow/agent-workflows/agents/workflows/__main__.py, cd/lib/attribution.sh'
+  setup_and_usage:
+  - 'Getting Started: To provide re-usable common functionality to each service''s integration test'
+  - 'Getting Started: suite, we provide the acktest Python module. This module contains'
+  - 'Getting Started: methods and classes for accessing aws and k8s resources, and for bootstrapping'
+  - 'Getting Started: common test prerequisites.'
+  - 'Getting Started: The common test module can be installed using pip through using the following'
+  - 'Getting Started: pip install git+https://github.com/aws-controllers-k8s/test-infra.git@main'
+  - 'Getting Started: Once installed, methods and classes are accessed by referencing the'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-controllers-k8s/test-infra/blob/main/README.md
+  path: README.md
+  blob_sha: 31a6d695b9d03cd0538e5d1d9c87aeda070d40d4
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 16a4353eae30948c45175ea2bcb334351706556c
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 01573fc4db15890b0b081f5d73c6004fb5392a66
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: cc9896d81621948d4058bae28b77b813a3fe6cd5
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: db9b22c5d6b2dfe6b76e7cfd942ed46156968b2d
+  retrieved: true
+- type: manifest
+  path: soak/Dockerfile
+  blob_sha: 38d6c882edd190e14119cff92f8bc5b9f3c0b224
+  retrieved: true
+- type: manifest
+  path: tools/requirements.txt
+  blob_sha: 4a1bf84d770879a11303131dc96e4246f0f3798b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 766729
+    Python: 374281
+    Shell: 291247
+    Go Template: 111227
+    HCL: 88918
+    Smarty: 5504
+    Makefile: 2242
+    Dockerfile: 1076
+- type: Git tree
+  status: captured
+  sha: 91994987bc5eb3dab020c14ea8610fdefff41343
+  truncated: false
+- type: source_file
+  path: prow/jobs/tools/cmd/main.go
+  blob_sha: eedb9122c9ae943c673c4ae1409cdf46e4262df7
+  retrieved: true
+- type: source_file
+  path: prow/plugins/agent-plugin/cmd/webhook-server/main.go
+  blob_sha: 08e8c3353f6ae51e1c4188eccaff17ce1472d128
+  retrieved: true
+- type: source_file
+  path: prow/agent-workflows/agents/workflows/__main__.py
+  blob_sha: 0c72ce89c527282bae9b3315d612d9aa6f0a8712
+  retrieved: true
+- type: source_file
+  path: cd/lib/attribution.sh
+  blob_sha: 6dc31659d512782b473330805e236cda9d852302
+  retrieved: true

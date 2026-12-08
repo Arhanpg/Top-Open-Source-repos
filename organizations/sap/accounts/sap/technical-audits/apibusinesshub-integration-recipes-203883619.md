@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T21:09:34+00:00
+- Generated: 2026-12-08T07:43:05+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Recipes/for/azure-integration-adapter/Project-Source/camel-azure/pom.xml, Recipes/for/cmis-integration-adapter/Project-Source/camel-cmis/pom.xml, Recipes/for/mongodb-integration-adapter/Project-Source/camel-mongodb/pom.xml, Recipes/for/pricefx-integration-adapter/Project-Source/pricefx-integration-adapter/pom.xml, Recipes/for/pricefx-integration-adapter/Project-Source/pricefx-sap-rabbitmq-connector/pom.xml, Recipes/for/rabbitmq-integration-adapter/Project-Source/camel-rabbitmq/pom.xml
 - Sampled source files: Recipes/for/azure-integration-adapter/Project-Source/camel-azure/src/main/java/org/apache/camel/component/azure/blob/BlobBlock.java, Recipes/for/azure-integration-adapter/Project-Source/camel-azure/src/main/java/org/apache/camel/component/azure/blob/BlobServiceComponent.java, Recipes/for/azure-integration-adapter/Project-Source/camel-azure/src/main/java/org/apache/camel/component/azure/blob/BlobServiceConfiguration.java, Recipes/for/azure-integration-adapter/Project-Source/camel-azure/src/main/java/org/apache/camel/component/azure/blob/BlobServiceConstants.java
 - Git tree state: captured
-- Evidence fingerprint: 7ba729d57dba7d6c7fc6429efc1ae38503b51bea791c163cd23d01d1333276d6
+- Evidence fingerprint: 122d68ca5ddca614be84a100b685760263f7437191d8ace91607b9a7e3f3a0bd
 
 ## Unverified / unknown
 

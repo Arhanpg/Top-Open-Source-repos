@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:44:00+00:00'
+evidence_fingerprint: 02abad3ee7def098b7d6e2457a58e1f3e833c9046fcc070fac699c15c38dcdc5
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/abstreet
+  repository_id: 128960784
+  url: https://github.com/google/abstreet
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-06-04T00:58:48Z'
+  stars: 36
+  readme_url: https://github.com/google/abstreet/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d5a66c735eed9e3142246ea211efdc0d4215f4d3
+  manifest_paths:
+  - Cargo.toml
+  - control/Cargo.toml
+  - convert_osm/Cargo.toml
+  - editor/Cargo.toml
+  - ezgui/Cargo.toml
+  - geom/Cargo.toml
+  source_files_inspected:
+  - control/src/lib.rs
+  - convert_osm/src/main.rs
+  - editor/src/main.rs
+  - editor/src/plugins/mod.rs
+  repository_tree:
+    status: captured
+    sha: 68c65dc7eadc38c164f04c2110560e08ce1a2420
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Development has moved to https://github.com/dabreegster/abstreet.
+  why_used: Development has moved to https://github.com/dabreegster/abstreet.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - aabb-quadtree
+    - byteorder
+    - control
+    - dimensioned
+    - ezgui
+    - geom
+    - map_model
+    - multimap
+    - ordered-float
+    - osm-xml
+    - piston
+    - piston2d-graphics
+    - piston2d-opengl_graphics
+    - pistoncore-glutin_window
+    - serde
+    - serde_derive
+    - serde_json
+    - sim
+    - structopt
+    - vecmath
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: control/src/lib.rs,
+    convert_osm/src/main.rs, editor/src/main.rs, editor/src/plugins/mod.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/abstreet/blob/master/README.md
+  path: README.md
+  blob_sha: d5a66c735eed9e3142246ea211efdc0d4215f4d3
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 66f2f710741ca1d78d63e501635f72d013fc9575
+  retrieved: true
+- type: manifest
+  path: control/Cargo.toml
+  blob_sha: 9e7e7ad2b81d8d04c60cd023949fcd4474c59cea
+  retrieved: true
+- type: manifest
+  path: convert_osm/Cargo.toml
+  blob_sha: 69415f597524b7408807ce83a5c6a92d1df130af
+  retrieved: true
+- type: manifest
+  path: editor/Cargo.toml
+  blob_sha: 06bf672d088f68d00d13d6224703736803a4f480
+  retrieved: true
+- type: manifest
+  path: ezgui/Cargo.toml
+  blob_sha: d9d1ad4073aeeee8da23fc1b92bc6c996b4daa3d
+  retrieved: true
+- type: manifest
+  path: geom/Cargo.toml
+  blob_sha: 765a2b974e3f4eb7854cfe120c80b1af599125fd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 269735
+    Shell: 1705
+- type: Git tree
+  status: captured
+  sha: 68c65dc7eadc38c164f04c2110560e08ce1a2420
+  truncated: false
+- type: source_file
+  path: control/src/lib.rs
+  blob_sha: ecda41cbc58f5cef300d07cc8239e57e113b9545
+  retrieved: true
+- type: source_file
+  path: convert_osm/src/main.rs
+  blob_sha: cdc125fc1e08bc96fd2bb8d300120bbf87f56115
+  retrieved: true
+- type: source_file
+  path: editor/src/main.rs
+  blob_sha: 4db7fb00be3400f0fe7b7945d2d2d9e342b7f97c
+  retrieved: true
+- type: source_file
+  path: editor/src/plugins/mod.rs
+  blob_sha: 17e0af61638ea32937a8b525ebd1507a936eb51d
+  retrieved: true

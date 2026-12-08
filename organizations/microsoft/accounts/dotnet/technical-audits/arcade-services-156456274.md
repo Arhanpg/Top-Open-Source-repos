@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:44:24+00:00
+- Generated: 2026-12-08T07:59:11+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: src/ProductConstructionService/ProductConstructionService.Api/Dockerfile
 - Sampled source files: src/Maestro/Maestro.Common/BuildUrlUtils.cs, src/Maestro/Maestro.Common/CompactConsoleLoggerFormatter.cs, src/Maestro/Maestro.Common/ConfigurationExtension.cs, src/Maestro/Maestro.Common/GitRepoUrlUtils.cs
 - Git tree state: captured
-- Evidence fingerprint: 4a218b0d0cf154db4a183fdc654aa1f37ba5afaca7850b9cb9a9b4efacb29250
+- Evidence fingerprint: bcb5bb3520f4fd7cbef3fd93e077726e8b33a77e56adece57159b2b444d4a632
 
 ## Unverified / unknown
 

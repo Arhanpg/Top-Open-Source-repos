@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T09:04:06+00:00
+- Generated: 2026-12-08T07:58:23+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json
 - Sampled source files: src/index.ts, src/activity.ts, src/persona.ts, src/util.ts
 - Git tree state: captured
-- Evidence fingerprint: 66ba2f4851bde15e0ac9b2572d0c706c7df2728256461b6be6d19d2fa9f5cee8
+- Evidence fingerprint: 0b2fdb1571c65969146c512f3e96805d52fa3bd48c3482d15dec7c75820ff9cd
 
 ## Unverified / unknown
 

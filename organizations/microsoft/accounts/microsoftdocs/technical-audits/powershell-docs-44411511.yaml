@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:59:27+00:00'
+evidence_fingerprint: d7b516ee00cf4329357f0b4854ca2d50d63d2df3f1b78ebf398421d8e9e22a06
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/PowerShell-Docs
+  repository_id: 44411511
+  url: https://github.com/MicrosoftDocs/PowerShell-Docs
+  description: The official PowerShell documentation sources
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T22:06:04Z'
+  stars: 2590
+  readme_url: https://github.com/MicrosoftDocs/PowerShell-Docs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c8230578cc6c25da132b4167f5cae14c4868011b
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: ba59afc28516bbd433439c77a2cdf9b40787540b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- ms.date: 05/13/2026 ---'
+  why_used: The official PowerShell documentation sources
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/PowerShell-Docs/blob/main/README.md
+  path: README.md
+  blob_sha: c8230578cc6c25da132b4167f5cae14c4868011b
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 933f0c12e67058b5b056c6691ce0d019b27cafec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 21050
+    Dockerfile: 243
+- type: Git tree
+  status: captured
+  sha: ba59afc28516bbd433439c77a2cdf9b40787540b
+  truncated: false

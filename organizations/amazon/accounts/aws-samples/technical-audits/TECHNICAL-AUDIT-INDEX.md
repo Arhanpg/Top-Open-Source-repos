@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-07T16:15:58+00:00
+Updated: 2026-12-08T08:06:04+00:00
 
 ## Status counts
 
-- evidence_only: 69
+- evidence_only: 75
 
 ## Repository dossiers
 
@@ -79,3 +79,9 @@ Updated: 2026-12-07T16:15:58+00:00
 | rent-a-room-751982094 | evidence_only | [rent-a-room-751982094.md](rent-a-room-751982094.md) | [rent-a-room-751982094.yaml](rent-a-room-751982094.yaml) |
 | sagemaker-seq2seq-wordpronunciation-125123613 | evidence_only | [sagemaker-seq2seq-wordpronunciation-125123613.md](sagemaker-seq2seq-wordpronunciation-125123613.md) | [sagemaker-seq2seq-wordpronunciation-125123613.yaml](sagemaker-seq2seq-wordpronunciation-125123613.yaml) |
 | sales-opportunity-classifier-with-amazon-bedrock-866296477 | evidence_only | [sales-opportunity-classifier-with-amazon-bedrock-866296477.md](sales-opportunity-classifier-with-amazon-bedrock-866296477.md) | [sales-opportunity-classifier-with-amazon-bedrock-866296477.yaml](sales-opportunity-classifier-with-amazon-bedrock-866296477.yaml) |
+| satellite-imagery-characterization-using-amazon-bedrock-generative-ai-models-829291783 | evidence_only | [satellite-imagery-characterization-using-amazon-bedrock-generative-ai-models-829291783.md](satellite-imagery-characterization-using-amazon-bedrock-generative-ai-models-829291783.md) | [satellite-imagery-characterization-using-amazon-bedrock-generative-ai-models-829291783.yaml](satellite-imagery-characterization-using-amazon-bedrock-generative-ai-models-829291783.yaml) |
+| securityhub-multiaccount-updatecontrols-417705596 | evidence_only | [securityhub-multiaccount-updatecontrols-417705596.md](securityhub-multiaccount-updatecontrols-417705596.md) | [securityhub-multiaccount-updatecontrols-417705596.yaml](securityhub-multiaccount-updatecontrols-417705596.yaml) |
+| serverless-cell-router-827345557 | evidence_only | [serverless-cell-router-827345557.md](serverless-cell-router-827345557.md) | [serverless-cell-router-827345557.yaml](serverless-cell-router-827345557.yaml) |
+| serverless-retrieval-augmented-generation-rag-on-aws-769222714 | evidence_only | [serverless-retrieval-augmented-generation-rag-on-aws-769222714.md](serverless-retrieval-augmented-generation-rag-on-aws-769222714.md) | [serverless-retrieval-augmented-generation-rag-on-aws-769222714.yaml](serverless-retrieval-augmented-generation-rag-on-aws-769222714.yaml) |
+| serverless-semantic-video-search-vector-database-and-a-multi-modal-generative-al-embeddings-model-801260136 | evidence_only | [serverless-semantic-video-search-vector-database-and-a-multi-modal-generative-al-embeddings-model-801260136.md](serverless-semantic-video-search-vector-database-and-a-multi-modal-generative-al-embeddings-model-801260136.md) | [serverless-semantic-video-search-vector-database-and-a-multi-modal-generative-al-embeddings-model-801260136.yaml](serverless-semantic-video-search-vector-database-and-a-multi-modal-generative-al-embeddings-model-801260136.yaml) |
+| setup-amazon-bedrock-agent-for-text2sql-using-amazon-redshift-serverless-with-streamlit-868401420 | evidence_only | [setup-amazon-bedrock-agent-for-text2sql-using-amazon-redshift-serverless-with-streamlit-868401420.md](setup-amazon-bedrock-agent-for-text2sql-using-amazon-redshift-serverless-with-streamlit-868401420.md) | [setup-amazon-bedrock-agent-for-text2sql-using-amazon-redshift-serverless-with-streamlit-868401420.yaml](setup-amazon-bedrock-agent-for-text2sql-using-amazon-redshift-serverless-with-streamlit-868401420.yaml) |

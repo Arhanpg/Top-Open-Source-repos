@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T08:02:39+00:00'
+evidence_fingerprint: e24b150cdae6b3c6f1fce49c74f141dd7846ad24644bba352c0a870534874712
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/sample-cloudkit-queries
+  repository_id: 357361500
+  url: https://github.com/apple/sample-cloudkit-queries
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-13T21:54:03Z'
+  stars: 120
+  readme_url: https://github.com/apple/sample-cloudkit-queries/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 150819f51d90177c6686ef8f0070ab24d7ca59e6
+  manifest_paths: []
+  source_files_inspected:
+  - Queries/Config.swift
+  - Queries/ContentView.swift
+  - Queries/QueriesApp.swift
+  - Queries/ViewModel.swift
+  repository_tree:
+    status: captured
+    sha: 6f04241f3795b1bc50df25b06ed219fb07e9db3c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project demonstrates use of CloudKit queries against a CloudKit Private Database. It shows how to
+    filter a set of records by using a predicate against a property — in this case, a set of Contact records with
+    a name property, and a BEGINSWITH predicate to query for records prefixed by a user-provided string.
+  why_used: This project demonstrates use of CloudKit queries against a CloudKit Private Database. It shows how
+    to filter a set of records by using a predicate against a property — in this case, a set of Contact records
+    with a name property, and a BEGINSWITH predicate to query for records prefixed by a user-provided string.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Queries/Config.swift,
+    Queries/ContentView.swift, Queries/QueriesApp.swift, Queries/ViewModel.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/sample-cloudkit-queries/blob/main/README.md
+  path: README.md
+  blob_sha: 150819f51d90177c6686ef8f0070ab24d7ca59e6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 15183
+- type: Git tree
+  status: captured
+  sha: 6f04241f3795b1bc50df25b06ed219fb07e9db3c
+  truncated: false
+- type: source_file
+  path: Queries/Config.swift
+  blob_sha: d4071f5473de71f36c2a3847cf2d6f4f9e964d3d
+  retrieved: true
+- type: source_file
+  path: Queries/ContentView.swift
+  blob_sha: b64d60d1dd1d5fceaea2167579412909369913e7
+  retrieved: true
+- type: source_file
+  path: Queries/QueriesApp.swift
+  blob_sha: 01dd1a671a676614071206befb11a09814266161
+  retrieved: true
+- type: source_file
+  path: Queries/ViewModel.swift
+  blob_sha: 7b82800392c378a3bf871e7d61a815d02ae3b8f4
+  retrieved: true

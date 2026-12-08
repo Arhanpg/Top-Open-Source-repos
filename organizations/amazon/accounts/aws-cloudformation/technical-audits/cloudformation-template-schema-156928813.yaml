@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T08:01:35+00:00'
+evidence_fingerprint: 62548268aaa5ae9f7d6505d59c0ba7ef9993c9125fef3160bd9dec5967e0b11b
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/cloudformation-template-schema
+  repository_id: 156928813
+  url: https://github.com/aws-cloudformation/cloudformation-template-schema
+  description: Inline syntax validation, documentation links and autocompletion for your CloudFormation templates.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-01T23:37:18Z'
+  stars: 147
+  readme_url: https://github.com/aws-cloudformation/cloudformation-template-schema/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 15089d5fdb815eb708b4748e6ad96afd65a0631f
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/aws/cfn/codegen/json/Main.java
+  - src/main/java/aws/cfn/codegen/AttributeType.java
+  - src/main/java/aws/cfn/codegen/CfnSpecification.java
+  - src/main/java/aws/cfn/codegen/CfnSpecificationException.java
+  repository_tree:
+    status: captured
+    sha: 8d526aa6fec9a700ee8381504be4da219876287c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The CloudFormation template schema is intended to improve the authoring experience for our customers.
+    It is a simple code process which converts our existing Resource Specifications files into a JSON Schema formatted
+    document. This schema can be integrated into many publicly available IDEs such as Visual Studio Code & PyCharm
+    to provide inline syntax checking and code completion.
+  why_used: Inline syntax validation, documentation links and autocompletion for your CloudFormation templates.
+  core_features:
+  - name: Complete type-safe template authoring with IntelliSense-based completion
+    description: Complete type-safe template authoring with IntelliSense-based completion
+    evidence:
+    - README.md#Key Features
+  - name: Support for both YAML and JSON templates
+    description: Support for both YAML and JSON templates
+    evidence:
+    - README.md#Key Features
+  - name: Errors flagged for missing required properties
+    description: Errors flagged for missing required properties
+    evidence:
+    - README.md#Key Features
+  - name: Integrated deep links to CloudFormation documentation for the resource or template section you are editing
+    description: Integrated deep links to CloudFormation documentation for the resource or template section you
+      are editing
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - args4j
+    - aws-cloudformation-template-schema
+    - compiler
+    - guava
+    - jackson-core
+    - jackson-databind
+    - jackson-dataformat-yaml
+    - junit
+    - log4j-core
+    - lombok
+    - maven-assembly-plugin
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-deploy-plugin
+    - maven-install-plugin
+    - maven-jar-plugin
+    - maven-specifications-plugin
+    - maven-surefire-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/aws/cfn/codegen/json/Main.java,
+    src/main/java/aws/cfn/codegen/AttributeType.java, src/main/java/aws/cfn/codegen/CfnSpecification.java, src/main/java/aws/cfn/codegen/CfnSpecificationException.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/cloudformation-template-schema/blob/master/README.md
+  path: README.md
+  blob_sha: 15089d5fdb815eb708b4748e6ad96afd65a0631f
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 2e3ce681bd193415a7262f4f8c6586e3c5eaaa3a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 49357
+- type: Git tree
+  status: captured
+  sha: 8d526aa6fec9a700ee8381504be4da219876287c
+  truncated: false
+- type: source_file
+  path: src/main/java/aws/cfn/codegen/json/Main.java
+  blob_sha: a6ebdfb5a4e659c06b3fc1249b0e298a44980e1b
+  retrieved: true
+- type: source_file
+  path: src/main/java/aws/cfn/codegen/AttributeType.java
+  blob_sha: fb50c4900e299b04c3b19629b927aa347fe940da
+  retrieved: true
+- type: source_file
+  path: src/main/java/aws/cfn/codegen/CfnSpecification.java
+  blob_sha: 227d96fdab78fb5c713043e633e585b5061b142c
+  retrieved: true
+- type: source_file
+  path: src/main/java/aws/cfn/codegen/CfnSpecificationException.java
+  blob_sha: 21a84bc01b08db4234250f3d9dfc76cf3090e134
+  retrieved: true

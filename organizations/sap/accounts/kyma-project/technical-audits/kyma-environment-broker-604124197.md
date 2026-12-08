@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T18:41:17+00:00
+- Generated: 2026-12-08T08:00:00+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, scripts/python/requirements.txt, testing/e2e/provisioning/Dockerfile, testing/e2e/provisioning/go.mod, testing/e2e/provisioning/Makefile
 - Sampled source files: cmd/accountcleanup/main.go, cmd/broker/main.go, cmd/deprovisionretrigger/main.go, cmd/environmentscleanup/main.go
 - Git tree state: captured
-- Evidence fingerprint: b6775b65f0638571e3c0310bd84a68a6a75facbd24acfda3e9e319fd02481a87
+- Evidence fingerprint: 33985ef88d8489baa8dc18bf4c21028de5206bfdeecd2a41de8a4ed1155b6026
 
 ## Unverified / unknown
 

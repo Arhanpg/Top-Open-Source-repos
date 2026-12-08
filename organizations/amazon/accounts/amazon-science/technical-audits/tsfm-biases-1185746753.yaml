@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:48:47+00:00'
+evidence_fingerprint: 1f953239cfc06f9e58f1d27d159bd9fe4e3a492222f68266fbb13dfcc79ddb83
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/TSFM-Biases
+  repository_id: 1185746753
+  url: https://github.com/amazon-science/TSFM-Biases
+  description: Official Implementation of Understanding the Implicit Biases of Design Choices for Time Series Foundation
+    Models
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-18T23:15:07Z'
+  stars: 3
+  readme_url: https://github.com/amazon-science/TSFM-Biases/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4f77b786ebf2bd4432eec28bbcc1c55f8583b3af
+  manifest_paths: []
+  source_files_inspected:
+  - evaluation/evaluate_offset.py
+  - evaluation/evaluate_scale.py
+  - hybrid-models/chronos-hybrid-I.py
+  - hybrid-models/chronos-hybrid-II.py
+  repository_tree:
+    status: captured
+    sha: 099c2a62bff8ba894f70e6b82bc0e7650df85ce1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is associated with the paper "Understanding the Implicit Biases of Design Choices for
+    Time Series Foundation Models" by Annan Yu, Danielle C. Maddix, Boran Han, Xiyuan Zhang, Abdul Fatir Ansari,
+    Oleksandr Shchur, Christos Faloutsos, Andrew Gordon Wilson, Michael W. Mahoney, and Yuyang Wang. It contains
+    codes that are used to investigate the biases one should be aware of when designing time-series foundation models.
+    It is organized as follows.
+  why_used: Official Implementation of Understanding the Implicit Biases of Design Choices for Time Series Foundation
+    Models
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evaluation/evaluate_offset.py,
+    evaluation/evaluate_scale.py, hybrid-models/chronos-hybrid-I.py, hybrid-models/chronos-hybrid-II.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/TSFM-Biases/blob/main/README.md
+  path: README.md
+  blob_sha: 4f77b786ebf2bd4432eec28bbcc1c55f8583b3af
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 141395
+    Python: 60289
+- type: Git tree
+  status: captured
+  sha: 099c2a62bff8ba894f70e6b82bc0e7650df85ce1
+  truncated: false
+- type: source_file
+  path: evaluation/evaluate_offset.py
+  blob_sha: 716153aa66ffb8a4ddb7bd9886b04dc8bb72369a
+  retrieved: true
+- type: source_file
+  path: evaluation/evaluate_scale.py
+  blob_sha: 2f7649afa6b52d629fe24305c5726f2879b7745c
+  retrieved: true
+- type: source_file
+  path: hybrid-models/chronos-hybrid-I.py
+  blob_sha: 30813608cda88c9bbabacf0773d99ab2f5d99d43
+  retrieved: true
+- type: source_file
+  path: hybrid-models/chronos-hybrid-II.py
+  blob_sha: caded928d175c93d7c14a975e95d6bdb086ae895
+  retrieved: true

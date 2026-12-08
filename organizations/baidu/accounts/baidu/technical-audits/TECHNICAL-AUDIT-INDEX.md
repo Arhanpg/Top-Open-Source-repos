@@ -1,10 +1,10 @@
 # Technical audits — baidu
 
-Updated: 2026-12-07T16:16:00+00:00
+Updated: 2026-12-08T08:06:05+00:00
 
 ## Status counts
 
-- evidence_only: 107
+- evidence_only: 113
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -123,6 +123,12 @@ Updated: 2026-12-07T16:16:00+00:00
 | smartapp-openapi-csharp-459929416 | evidence_only | [smartapp-openapi-csharp-459929416.md](smartapp-openapi-csharp-459929416.md) | [smartapp-openapi-csharp-459929416.yaml](smartapp-openapi-csharp-459929416.yaml) |
 | smartapp-openapi-go-459511305 | evidence_only | [smartapp-openapi-go-459511305.md](smartapp-openapi-go-459511305.md) | [smartapp-openapi-go-459511305.yaml](smartapp-openapi-go-459511305.yaml) |
 | smartapp-openapi-java-459929804 | evidence_only | [smartapp-openapi-java-459929804.md](smartapp-openapi-java-459929804.md) | [smartapp-openapi-java-459929804.yaml](smartapp-openapi-java-459929804.yaml) |
+| smartapp-openapi-php-459928950 | evidence_only | [smartapp-openapi-php-459928950.md](smartapp-openapi-php-459928950.md) | [smartapp-openapi-php-459928950.yaml](smartapp-openapi-php-459928950.yaml) |
+| sofa-pbrpc-18129895 | evidence_only | [sofa-pbrpc-18129895.md](sofa-pbrpc-18129895.md) | [sofa-pbrpc-18129895.yaml](sofa-pbrpc-18129895.yaml) |
+| speech-samples-66830791 | evidence_only | [speech-samples-66830791.md](speech-samples-66830791.md) | [speech-samples-66830791.yaml](speech-samples-66830791.yaml) |
+| spring-cloud-baidu-190135356 | evidence_only | [spring-cloud-baidu-190135356.md](spring-cloud-baidu-190135356.md) | [spring-cloud-baidu-190135356.yaml](spring-cloud-baidu-190135356.yaml) |
+| starlight-162548942 | evidence_only | [starlight-162548942.md](starlight-162548942.md) | [starlight-162548942.yaml](starlight-162548942.yaml) |
+| tera-18129915 | evidence_only | [tera-18129915.md](tera-18129915.md) | [tera-18129915.yaml](tera-18129915.yaml) |
 | unlimited-ocr-1273138090 | evidence_only | [unlimited-ocr-1273138090.md](unlimited-ocr-1273138090.md) | [unlimited-ocr-1273138090.yaml](unlimited-ocr-1273138090.yaml) |
 | unlimited-svg-1471167766 | evidence_only | [unlimited-svg-1471167766.md](unlimited-svg-1471167766.md) | [unlimited-svg-1471167766.yaml](unlimited-svg-1471167766.yaml) |
 | youtube-8m-95624764 | evidence_only | [youtube-8m-95624764.md](youtube-8m-95624764.md) | [youtube-8m-95624764.yaml](youtube-8m-95624764.yaml) |

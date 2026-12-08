@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:52:07+00:00'
+evidence_fingerprint: 3263d8731ad8220fdddccdd84aafeacaed9b4fd674d046c949f119726b8fcba3
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/case
+  repository_id: 1283736718
+  url: https://github.com/SAP-samples/case
+  description: Inference code for the paper "Enhancing Tabular Learners with Context-Aware Semantic Embeddings".
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T12:41:42Z'
+  stars: 3
+  readme_url: https://github.com/SAP-samples/case/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dd7292da1861a7027cd69c138982c9cf99a926ea
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - case/__init__.py
+  - case/config.py
+  - case/core.py
+  - case/embedding.py
+  repository_tree:
+    status: captured
+    sha: 0c5f03abcebc1c53bb58970937f45fda66153613
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Inference code described in the paper ["Enhancing Tabular Learners with Context-Aware Semantic Embeddings"](https://arxiv.org/abs/2608.03565).
+  why_used: Inference code for the paper "Enhancing Tabular Learners with Context-Aware Semantic Embeddings".
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - numpy
+    - pandas
+    - scikit-learn
+    - torch
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: case/__init__.py,
+    case/config.py, case/core.py, case/embedding.py'
+  setup_and_usage:
+  - 'Installation: Install the base package via uv:'
+  - 'Usage Example: To be able to run the examples below, please install'
+  - 'Usage Example: uv sync --extra examples'
+  - 'Usage Example: Our case wrapper provides a familiar, scikit-learn-compatible transformer interface to extract
+    context-aware semantic embeddings from tabular features, allowing downstream tabular learners to leverage LLM
+    world knowledge.'
+  - 'Usage Example: In the following, we are combining it with TabICLv2 and showcase a regression example, but it
+    will work with any tabular predictor of your choice, for both classification and regression problems:'
+  - 'Usage Example: from tabicl import TabICLRegressor'
+  - 'Usage Example: from case.embedding import CaseTransformer'
+  - 'Advanced Usage: If you want to use the CASE embeddings directly for another task, you may extract them as follows:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/case/blob/main/README.md
+  path: README.md
+  blob_sha: dd7292da1861a7027cd69c138982c9cf99a926ea
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: fb5dcc10f4df0bda607a35770e42bee5d426c0ec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 95893
+- type: Git tree
+  status: captured
+  sha: 0c5f03abcebc1c53bb58970937f45fda66153613
+  truncated: false
+- type: source_file
+  path: case/__init__.py
+  blob_sha: b3613fa8d294e64de76c50f3d4436ef9ae41844b
+  retrieved: true
+- type: source_file
+  path: case/config.py
+  blob_sha: e977779732ad1d5aef178b3eb8f99e6454b101a6
+  retrieved: true
+- type: source_file
+  path: case/core.py
+  blob_sha: 4125d19edfb6080b216c7402760ac19cdc069778
+  retrieved: true
+- type: source_file
+  path: case/embedding.py
+  blob_sha: 431a7118738605875ba9b041c8d47045a3575bf9
+  retrieved: true

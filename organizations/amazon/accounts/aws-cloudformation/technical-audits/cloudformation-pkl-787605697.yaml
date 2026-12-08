@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:53:19+00:00'
+evidence_fingerprint: a6c11782a3da41af0c79b85e98f0bd6a94c32ead8ddf1fb778ddbd47559a8e07
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/cloudformation-pkl
+  repository_id: 787605697
+  url: https://github.com/aws-cloudformation/cloudformation-pkl
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-11T00:09:39Z'
+  stars: 23
+  readme_url: https://github.com/aws-cloudformation/cloudformation-pkl/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6dbc0314dbf9d4ca5e25111651949c06aa79ffa6
+  manifest_paths: []
+  source_files_inspected:
+  - .github/workflows/pkl.sh
+  - scripts/gen-one-pkl.sh
+  - scripts/pkl-patterns.sh
+  - scripts/pklgen.sh
+  repository_tree:
+    status: captured
+    sha: 31f82e525130af82387c1b11b76a77cb3534b929
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Pkl is a configuration language created by Apple (https://pkl-lang.org/index.html). It is capable of
+    serializing to other formats like YAML, so it's possible to write a CloudFormation template with pkl. This repository
+    hosts the cloudformation.pkl package that can be imported into your projects to provide a type-safe authoring
+    experience. The package also has a set of high level patterns that you adapt for your own needs.
+  why_used: Pkl is a configuration language created by Apple (https://pkl-lang.org/index.html). It is capable of
+    serializing to other formats like YAML, so it's possible to write a CloudFormation template with pkl. This repository
+    hosts the cloudformation.pkl package that can be imported into your projects to provide a type-safe authoring
+    experience. The package also has a set of high level patterns that you adapt for your own needs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Pkl
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/workflows/pkl.sh,
+    scripts/gen-one-pkl.sh, scripts/pkl-patterns.sh, scripts/pklgen.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/cloudformation-pkl/blob/main/README.md
+  path: README.md
+  blob_sha: 6dbc0314dbf9d4ca5e25111651949c06aa79ffa6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Pkl: 4678036
+    Shell: 1862
+- type: Git tree
+  status: captured
+  sha: 31f82e525130af82387c1b11b76a77cb3534b929
+  truncated: false
+- type: source_file
+  path: .github/workflows/pkl.sh
+  blob_sha: cfc997b070b8ffabb67f52682ddae812056a6f46
+  retrieved: true
+- type: source_file
+  path: scripts/gen-one-pkl.sh
+  blob_sha: 3c3337bbc9feecb2f83f8c9e1db88db74e46ebef
+  retrieved: true
+- type: source_file
+  path: scripts/pkl-patterns.sh
+  blob_sha: f51c4b47f162131b8610691096270fceeccaddbd
+  retrieved: true
+- type: source_file
+  path: scripts/pklgen.sh
+  blob_sha: 08e316ab36c6673dbf931ef37fcff87e38960ff5
+  retrieved: true

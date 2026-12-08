@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-07T16:15:50+00:00
+Updated: 2026-12-08T08:06:04+00:00
 
 ## Status counts
 
-- evidence_only: 109
+- evidence_only: 115
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -124,3 +124,9 @@ Updated: 2026-12-07T16:15:50+00:00
 | officedocs-skypeforbusiness-test-pr-ru-ru-131065110 | evidence_only | [officedocs-skypeforbusiness-test-pr-ru-ru-131065110.md](officedocs-skypeforbusiness-test-pr-ru-ru-131065110.md) | [officedocs-skypeforbusiness-test-pr-ru-ru-131065110.yaml](officedocs-skypeforbusiness-test-pr-ru-ru-131065110.yaml) |
 | officedocs-skypeforbusiness-test-pr-zh-cn-131066566 | evidence_only | [officedocs-skypeforbusiness-test-pr-zh-cn-131066566.md](officedocs-skypeforbusiness-test-pr-zh-cn-131066566.md) | [officedocs-skypeforbusiness-test-pr-zh-cn-131066566.yaml](officedocs-skypeforbusiness-test-pr-zh-cn-131066566.yaml) |
 | officedocs-skypeforbusiness-test-pr-zh-tw-131065157 | evidence_only | [officedocs-skypeforbusiness-test-pr-zh-tw-131065157.md](officedocs-skypeforbusiness-test-pr-zh-tw-131065157.md) | [officedocs-skypeforbusiness-test-pr-zh-tw-131065157.yaml](officedocs-skypeforbusiness-test-pr-zh-tw-131065157.yaml) |
+| officedocs-support-de-de-283832167 | evidence_only | [officedocs-support-de-de-283832167.md](officedocs-support-de-de-283832167.md) | [officedocs-support-de-de-283832167.yaml](officedocs-support-de-de-283832167.yaml) |
+| playready-109300869 | evidence_only | [playready-109300869.md](playready-109300869.md) | [playready-109300869.yaml](playready-109300869.yaml) |
+| powershell-docs-44411511 | evidence_only | [powershell-docs-44411511.md](powershell-docs-44411511.md) | [powershell-docs-44411511.yaml](powershell-docs-44411511.yaml) |
+| powershell-docs-dsc-395208070 | evidence_only | [powershell-docs-dsc-395208070.md](powershell-docs-dsc-395208070.md) | [powershell-docs-dsc-395208070.yaml](powershell-docs-dsc-395208070.yaml) |
+| powershell-dsc-for-linux-97057755 | evidence_only | [powershell-dsc-for-linux-97057755.md](powershell-dsc-for-linux-97057755.md) | [powershell-dsc-for-linux-97057755.yaml](powershell-dsc-for-linux-97057755.yaml) |
+| ppe-0323-testpdf-350595973 | evidence_only | [ppe-0323-testpdf-350595973.md](ppe-0323-testpdf-350595973.md) | [ppe-0323-testpdf-350595973.yaml](ppe-0323-testpdf-350595973.yaml) |

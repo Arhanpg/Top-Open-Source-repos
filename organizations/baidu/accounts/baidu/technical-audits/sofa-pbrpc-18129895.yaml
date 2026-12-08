@@ -1,0 +1,181 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:46:00+00:00'
+evidence_fingerprint: 0eff41ef158ef26cfe3bb02c4dda1b30e42e8101583a3d95931768289d48dd6f
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/sofa-pbrpc
+  repository_id: 18129895
+  url: https://github.com/baidu/sofa-pbrpc
+  description: A light-weight RPC implement of google protobuf RPC framework.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-24T08:55:55Z'
+  stars: 2138
+  readme_url: https://github.com/baidu/sofa-pbrpc/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 002ea74bd53d7aec8c4592a2e6ef84735044494c
+  manifest_paths:
+  - Makefile
+  - python/setup.py
+  - unit-test/Makefile
+  - sample/compress_sample/Makefile
+  - sample/echo/Makefile
+  - sample/mock_sample/Makefile
+  source_files_inspected:
+  - src/compile_proto.sh
+  - src/rapidjson/document.h
+  - src/rapidjson/filestream.h
+  - src/rapidjson/internal/pow10.h
+  repository_tree:
+    status: captured
+    sha: 0678ea53bfeb4ce7d730c4849f5a8ecf494e2bb7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: sofa-pbrpc ==========
+  why_used: A light-weight RPC implement of google protobuf RPC framework.
+  core_features:
+  - name: High performace.
+    description: High performace.
+    evidence:
+    - README.md#Features
+  - name: Easy to use. Refer to sample code in './sample'.
+    description: Easy to use. Refer to sample code in './sample'.
+    evidence:
+    - README.md#Features
+  - name: Supports sync call and async call. Refer to './sample/echo'.
+    description: Supports sync call and async call. Refer to './sample/echo'.
+    evidence:
+    - README.md#Features
+  - name: Supports three level (service/method/request) timeout. Refer to './sample/timeout_sample'.
+    description: Supports three level (service/method/request) timeout. Refer to './sample/timeout_sample'.
+    evidence:
+    - README.md#Features
+  - name: Supports transparent compression. Refer to './sample/compress_sample'.
+    description: Supports transparent compression. Refer to './sample/compress_sample'.
+    evidence:
+    - README.md#Features
+  - name: Supports mock test. Refer to './sample/mock_sample'.
+    description: Supports mock test. Refer to './sample/mock_sample'.
+    evidence:
+    - README.md#Features
+  - name: Supports network flow control.
+    description: Supports network flow control.
+    evidence:
+    - README.md#Features
+  - name: Supports auto connecting and reconnecting.
+    description: Supports auto connecting and reconnecting.
+    evidence:
+    - README.md#Features
+  - name: Supports keep alive time of idle connections.
+    description: Supports keep alive time of idle connections.
+    evidence:
+    - README.md#Features
+  - name: Supports statistics for profiling.
+    description: Supports statistics for profiling.
+    evidence:
+    - README.md#Features
+  - name: Supports multi-server load balance and fault tolerance.
+    description: Supports multi-server load balance and fault tolerance.
+    evidence:
+    - README.md#Features
+  - name: Supports http protocol.
+    description: Supports http protocol.
+    evidence:
+    - README.md#Features
+  - name: Provides web monitor.
+    description: Provides web monitor.
+    evidence:
+    - README.md#Features
+  - name: Provides python client library.
+    description: Provides python client library.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Perl
+    - Makefile
+    - Shell
+    - Starlark
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/compile_proto.sh,
+    src/rapidjson/document.h, src/rapidjson/filestream.h, src/rapidjson/internal/pow10.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/sofa-pbrpc/blob/master/README.md
+  path: README.md
+  blob_sha: 002ea74bd53d7aec8c4592a2e6ef84735044494c
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: e1eb1538fd189a37f101b6eedd7ed9c53a047d6d
+  retrieved: true
+- type: manifest
+  path: python/setup.py
+  blob_sha: b6b241216791145402d862771d98724efbb66d30
+  retrieved: true
+- type: manifest
+  path: unit-test/Makefile
+  blob_sha: 5b151c8e4cda772071192275ec3bc2de59509046
+  retrieved: true
+- type: manifest
+  path: sample/compress_sample/Makefile
+  blob_sha: 8a9c9392ca9dfdd0b61264ef396b965aaf7a20fc
+  retrieved: true
+- type: manifest
+  path: sample/echo/Makefile
+  blob_sha: ee15715071ee6928dea04bdc6dba924a04a3d9a5
+  retrieved: true
+- type: manifest
+  path: sample/mock_sample/Makefile
+  blob_sha: 38ec00f7dec6b9e8fbd2e8f68a99d7f13013d240
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 3239898
+    Python: 23925
+    Perl: 22758
+    Makefile: 17814
+    Shell: 10278
+    Starlark: 5062
+    C: 1401
+- type: Git tree
+  status: captured
+  sha: 0678ea53bfeb4ce7d730c4849f5a8ecf494e2bb7
+  truncated: false
+- type: source_file
+  path: src/compile_proto.sh
+  blob_sha: 40c36d444e41b8209a221ed33ff2afe3bad972b6
+  retrieved: true
+- type: source_file
+  path: src/rapidjson/document.h
+  blob_sha: 83d95a33d08a674e6e9f3215a5b66e824ba9e8bf
+  retrieved: true
+- type: source_file
+  path: src/rapidjson/filestream.h
+  blob_sha: 885894963f6716d1caceac8ae9a633b59d687b76
+  retrieved: true
+- type: source_file
+  path: src/rapidjson/internal/pow10.h
+  blob_sha: bf3a9afb041125ae429c585ac45ac3577a68dee0
+  retrieved: true

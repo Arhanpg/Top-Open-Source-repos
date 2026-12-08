@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T02:16:33+00:00
+- Generated: 2026-12-08T07:54:55+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No setup information established.
 - Manifests: go.mod
 - Sampled source files: cmd/main.go, cmd/main_test.go, aggregation/aggregation.go, aggregation/aggregation_test.go
 - Git tree state: captured
-- Evidence fingerprint: e672dad18e71b112d137f39659512013dd0d08000737ac3e491fa87aa875cbb6
+- Evidence fingerprint: e9e15d2070111ff183194e4fa517152f92dd64929545a5f0e13652c09cb80c4b
 
 ## Unverified / unknown
 

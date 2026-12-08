@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-07T16:15:55+00:00
+Updated: 2026-12-08T08:06:17+00:00
 
 ## Status counts
 
-- evidence_only: 94
+- evidence_only: 96
 
 ## Repository dossiers
 
@@ -88,6 +88,8 @@ Updated: 2026-12-07T16:15:55+00:00
 | application-gateway-for-containers-migration-utility-1117786435 | evidence_only | [application-gateway-for-containers-migration-utility-1117786435.md](application-gateway-for-containers-migration-utility-1117786435.md) | [application-gateway-for-containers-migration-utility-1117786435.yaml](application-gateway-for-containers-migration-utility-1117786435.yaml) |
 | appservice-95590642 | evidence_only | [appservice-95590642.md](appservice-95590642.md) | [appservice-95590642.yaml](appservice-95590642.yaml) |
 | arcenabledserversgrouppolicy-427117222 | evidence_only | [arcenabledserversgrouppolicy-427117222.md](arcenabledserversgrouppolicy-427117222.md) | [arcenabledserversgrouppolicy-427117222.yaml](arcenabledserversgrouppolicy-427117222.yaml) |
+| arconavs-426987093 | evidence_only | [arconavs-426987093.md](arconavs-426987093.md) | [arconavs-426987093.yaml](arconavs-426987093.yaml) |
+| arconavsinternal-565854443 | evidence_only | [arconavsinternal-565854443.md](arconavsinternal-565854443.md) | [arconavsinternal-565854443.yaml](arconavsinternal-565854443.yaml) |
 | arm-private-deployment-383427875 | evidence_only | [arm-private-deployment-383427875.md](arm-private-deployment-383427875.md) | [arm-private-deployment-383427875.yaml](arm-private-deployment-383427875.yaml) |
 | armtemplates-238561155 | evidence_only | [armtemplates-238561155.md](armtemplates-238561155.md) | [armtemplates-238561155.yaml](armtemplates-238561155.yaml) |
 | aro-hcp-753101648 | evidence_only | [aro-hcp-753101648.md](aro-hcp-753101648.md) | [aro-hcp-753101648.yaml](aro-hcp-753101648.yaml) |

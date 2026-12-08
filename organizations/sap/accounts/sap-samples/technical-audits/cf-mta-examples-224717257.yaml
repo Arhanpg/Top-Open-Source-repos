@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T08:00:24+00:00'
+evidence_fingerprint: bf9f6695275da2cdcf00d9b66a3ad67daa594bac26828a7b95b9a5f8a18a1e53
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/cf-mta-examples
+  repository_id: 224717257
+  url: https://github.com/SAP-samples/cf-mta-examples
+  description: The repository contains multitarget application (MTA) examples for SAP BTP, Cloud Foundry environment.
+    Examples demonstrate how to achieve different goals using MTAs and show the capabilities of MTA deployment service
+    in the Cloud Foundry environment.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-10T09:08:08Z'
+  stars: 154
+  readme_url: https://github.com/SAP-samples/cf-mta-examples/blob/main/README.adoc
+  readme_path: README.adoc
+  readme_sha: 7b47fc5903ea3fb294ac04bdfd0e1f47104b54ff
+  manifest_paths:
+  - blue-green-deploy-legacy/hello-blue/backend/pom.xml
+  - blue-green-deploy-legacy/hello-blue/router/pom.xml
+  - blue-green-deploy-legacy/hello-green/backend/pom.xml
+  - blue-green-deploy-legacy/hello-green/router/pom.xml
+  - blue-green-deploy-strategy/hello-blue/backend/pom.xml
+  - blue-green-deploy-strategy/hello-blue/router/pom.xml
+  source_files_inspected:
+  - blue-green-deploy-legacy/hello-blue/backend/src/main/java/backend/Content.java
+  - blue-green-deploy-legacy/hello-blue/router/src/main/java/router/Hello.java
+  - blue-green-deploy-legacy/hello-green/backend/src/main/java/backend/Content.java
+  - blue-green-deploy-legacy/hello-green/router/src/main/java/router/Hello.java
+  repository_tree:
+    status: captured
+    sha: b0204a146c770eed487b98c10ee6750db6eb2074
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: image:https://api.reuse.software/badge/github.com/SAP-samples/cf-mta-examples["REUSE status", link="https://api.reuse.software/info/github.com/SAP-samples/cf-mta-examples"]
+  why_used: The repository contains multitarget application (MTA) examples for SAP BTP, Cloud Foundry environment.
+    Examples demonstrate how to achieve different goals using MTAs and show the capabilities of MTA deployment service
+    in the Cloud Foundry environment.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - hello-router
+    - jakarta.servlet-api
+    - maven-compiler-plugin
+    - maven-war-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: blue-green-deploy-legacy/hello-blue/backend/src/main/java/backend/Content.java,
+    blue-green-deploy-legacy/hello-blue/router/src/main/java/router/Hello.java, blue-green-deploy-legacy/hello-green/backend/src/main/java/backend/Content.java,
+    blue-green-deploy-legacy/hello-green/router/src/main/java/router/Hello.java'
+  setup_and_usage:
+  - 'Download and Installation: Clone the repository, following the link:https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository[instructions].'
+  limitations:
+  - 'Limitations: Most examples are generic for link:https://github.com/cloudfoundry-incubator/multiapps-controller[MultiApps
+    Controller] that is the standard MTA Deployment service for Cloud Foundry. Some, however are runnable only on
+    SAP Business Technology Platform Cloud Foundry, because of speciffic service offerings or functionalities available
+    only there.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/cf-mta-examples/blob/main/README.adoc
+  path: README.adoc
+  blob_sha: 7b47fc5903ea3fb294ac04bdfd0e1f47104b54ff
+  retrieved: true
+- type: manifest
+  path: blue-green-deploy-legacy/hello-blue/backend/pom.xml
+  blob_sha: b0590f275768d5e2da665c653fef5090af1ef9a9
+  retrieved: true
+- type: manifest
+  path: blue-green-deploy-legacy/hello-blue/router/pom.xml
+  blob_sha: b0590f275768d5e2da665c653fef5090af1ef9a9
+  retrieved: true
+- type: manifest
+  path: blue-green-deploy-legacy/hello-green/backend/pom.xml
+  blob_sha: b0590f275768d5e2da665c653fef5090af1ef9a9
+  retrieved: true
+- type: manifest
+  path: blue-green-deploy-legacy/hello-green/router/pom.xml
+  blob_sha: b0590f275768d5e2da665c653fef5090af1ef9a9
+  retrieved: true
+- type: manifest
+  path: blue-green-deploy-strategy/hello-blue/backend/pom.xml
+  blob_sha: b0590f275768d5e2da665c653fef5090af1ef9a9
+  retrieved: true
+- type: manifest
+  path: blue-green-deploy-strategy/hello-blue/router/pom.xml
+  blob_sha: 265bf108c79689658eb16e1422bb01f64520568d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 8216
+- type: Git tree
+  status: captured
+  sha: b0204a146c770eed487b98c10ee6750db6eb2074
+  truncated: false
+- type: source_file
+  path: blue-green-deploy-legacy/hello-blue/backend/src/main/java/backend/Content.java
+  blob_sha: 01e9f3b733b5565f23c545dc69a21556b2acb1a5
+  retrieved: true
+- type: source_file
+  path: blue-green-deploy-legacy/hello-blue/router/src/main/java/router/Hello.java
+  blob_sha: c6c1c667986995050202d37c98db1e9ddf61fb2c
+  retrieved: true
+- type: source_file
+  path: blue-green-deploy-legacy/hello-green/backend/src/main/java/backend/Content.java
+  blob_sha: 01e9f3b733b5565f23c545dc69a21556b2acb1a5
+  retrieved: true
+- type: source_file
+  path: blue-green-deploy-legacy/hello-green/router/src/main/java/router/Hello.java
+  blob_sha: c6c1c667986995050202d37c98db1e9ddf61fb2c
+  retrieved: true

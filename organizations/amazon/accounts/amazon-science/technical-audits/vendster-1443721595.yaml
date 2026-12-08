@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T08:05:28+00:00'
+evidence_fingerprint: 9c703fa42721cc931059ee7d26059b1d3eb0aad2ff10b1034e761da98622bca6
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/Vendster
+  repository_id: 1443721595
+  url: https://github.com/amazon-science/Vendster
+  description: An Evaluation Arena to Investigate How Forecasting Tool Quality Affects LLM Agent Behaviors in Buyer–Vendor
+    Negotiation
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T02:27:32Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/Vendster/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 53ebf0ffd0f738b14dd8ffb82e0b19bfc91b0584
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - vendster/core/__init__.py
+  - vendster/core/config.py
+  - vendster/core/factory.py
+  - vendster/core/interfaces.py
+  repository_tree:
+    status: captured
+    sha: 3c5ea0aa348befd31d1abcc10dfcaa4361d3ac56
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Vendster is a reusable buyer–vendor negotiation-arena benchmark for measuring how **demand-forecast quality
+    and bias affect LLM agent decisions**. In each episode a Buyer (who has a sales target and privately sees a
+    demand forecast) negotiates promotional discounts against a Vendor (who maximizes portfolio profit and privately
+    knows unit margins) over a basket of products. By varying only the forecast the Buyer sees — real time-series
+    models spanning the SOTA quality/bias landscape, plus a controlled bias/interval-width perturbation grid — and
+    holding the negotiation arena, demand data-generating process (DGP), and action space fixed, Vendster isolates
+    the causal effect of forecast information on negotiation outcomes. The reference instance (**Vendster-M5**)
+    is grounded in real M5 retail demand data.
+  why_used: An Evaluation Arena to Investigate How Forecasting Tool Quality Affects LLM Agent Behaviors in Buyer–Vendor
+    Negotiation
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TeX
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - botocore
+    - chronos-forecasting
+    - lightgbm
+    - matplotlib
+    - neuralforecast
+    - numpy
+    - pandas
+    - scikit-learn
+    - scipy
+    - statsforecast
+    - timesfm
+    - utilsforecast
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: vendster/core/__init__.py,
+    vendster/core/config.py, vendster/core/factory.py, vendster/core/interfaces.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/Vendster/blob/main/README.md
+  path: README.md
+  blob_sha: 53ebf0ffd0f738b14dd8ffb82e0b19bfc91b0584
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 7d698bec3a3d470e3dc51850ee02343d916a30ba
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 370927
+    TeX: 127254
+    Shell: 17977
+- type: Git tree
+  status: captured
+  sha: 3c5ea0aa348befd31d1abcc10dfcaa4361d3ac56
+  truncated: false
+- type: source_file
+  path: vendster/core/__init__.py
+  blob_sha: dad2b2f926803e70f9c61b21d14f9bf805184fe0
+  retrieved: true
+- type: source_file
+  path: vendster/core/config.py
+  blob_sha: 5b70e48410783d8cdb3c1025879c4a1b91105c4e
+  retrieved: true
+- type: source_file
+  path: vendster/core/factory.py
+  blob_sha: 41e69e096a3509677159cfa85b41a6a5c48e154a
+  retrieved: true
+- type: source_file
+  path: vendster/core/interfaces.py
+  blob_sha: 0ee41fc2aa2b8f34bc0bd4802c571143de9e17e0
+  retrieved: true

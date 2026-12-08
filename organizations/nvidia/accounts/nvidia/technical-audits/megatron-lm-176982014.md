@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:11:02+00:00
+- Generated: 2026-12-08T07:55:28+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, setup.py, docker/lts/requirements.txt, examples/mamba/Dockerfile, examples/multimodal/Dockerfile, megatron/core/requirements.txt
 - Sampled source files: megatron/core/tuning/__main__.py, megatron/inference/integrations/dynamo/__main__.py, megatron/inference/integrations/dynamo/main.py, megatron/core/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: dd775d68c571cb4f022f70fb5b8036463463e771ee14ec25ea10f3c7f60d7e80
+- Evidence fingerprint: 15b44fab1bc5db4c3ef8a61cb8cc2f55a92e9f2883f4921b78c9267fa4ae8014
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T23:31:10+00:00
+- Generated: 2026-12-08T07:40:55+00:00
 
 ## Project purpose
 
@@ -75,7 +75,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cha
 - Manifests: charts/inference-charts/docker/qwen3-vllm-neuron/Dockerfile
 - Sampled source files: charts/inference-charts/files/hf_s3_sync.py
 - Git tree state: captured
-- Evidence fingerprint: 5ba57cc3fa7d503eb385039e7891f6ffe436d2bf2bf43f0955db8ef1b1d7fa0e
+- Evidence fingerprint: c90b66e8ce0a1d3bb7764a555060c7ef9b208fa109ea779e638c9cab57aef2c3
 
 ## Unverified / unknown
 

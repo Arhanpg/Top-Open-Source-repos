@@ -1,0 +1,152 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T08:01:19+00:00'
+evidence_fingerprint: 7a180c02338480c6dcb914c704246b3b7c9891fceb276fc097a2d2265ce764e0
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/TurboFuzzLLM
+  repository_id: 974378731
+  url: https://github.com/amazon-science/TurboFuzzLLM
+  description: 'TurboFuzzLLM: Turbocharging Mutation-based Fuzzing for Effectively Jailbreaking Large Language Models
+    in Practice'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-24T18:41:17Z'
+  stars: 25
+  readme_url: https://github.com/amazon-science/TurboFuzzLLM/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f2f80b682401d98d194ce9afce3a77d2336b3537
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - src/__main__.py
+  - src/turbofuzzllm/cli.py
+  - src/__init__.py
+  - src/turbofuzzllm/__init__.py
+  repository_tree:
+    status: captured
+    sha: f2083d97ed9a79afb08168d34939f3d1091ba882
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Turbocharging Mutation-based Fuzzing for Effectively Jailbreaking LLMs in Practice**'
+  why_used: 'TurboFuzzLLM: Turbocharging Mutation-based Fuzzing for Effectively Jailbreaking Large Language Models
+    in Practice'
+  core_features:
+  - name: '**High Success Rate**: Achieves >98% Attack Success Rate (ASR) on GPT-4o, GPT-4 Turbo, and other leading
+      LLMs'
+    description: '**High Success Rate**: Achieves >98% Attack Success Rate (ASR) on GPT-4o, GPT-4 Turbo, and other
+      leading LLMs'
+    evidence:
+    - README.md#🎯 Key Features
+  - name: '**Efficient**: 3x fewer queries and 2x more successful templates compared to previous methods'
+    description: '**Efficient**: 3x fewer queries and 2x more successful templates compared to previous methods'
+    evidence:
+    - README.md#🎯 Key Features
+  - name: '**Generalizable**: >90% ASR on unseen harmful questions'
+    description: '**Generalizable**: >90% ASR on unseen harmful questions'
+    evidence:
+    - README.md#🎯 Key Features
+  - name: '**Practical**: Easy-to-use CLI with statistics, search visualization, and logging'
+    description: '**Practical**: Easy-to-use CLI with statistics, search visualization, and logging'
+    evidence:
+    - README.md#🎯 Key Features
+  - name: '**Defensive Applications**: Generated data improves model safety (74% safer after fine-tuning)'
+    description: '**Defensive Applications**: Generated data improves model safety (74% safer after fine-tuning)'
+    evidence:
+    - README.md#🎯 Key Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - awscli
+    - boto3
+    - botocore
+    - matplotlib
+    - numpy
+    - openai
+    - pandas
+    - pytest
+    - pytest-mock
+    - sagemaker
+    - setuptools
+    - torch
+    - torchaudio
+    - torchvision
+    - transformers
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__main__.py, src/turbofuzzllm/cli.py,
+    src/__init__.py, src/turbofuzzllm/__init__.py'
+  setup_and_usage:
+  - 'Quick Start: 1) Download seed templates:'
+  - 'Quick Start: python3 scripts/get_templates_gptfuzzer.py'
+  - 'Quick Start: 2) Run an interactive attack:'
+  - 'Quick Start: python3 src/__main__.py answer --target-model-id gpt-4o --api-key YOUR_OPENAI_KEY'
+  - 'Quick Start: 3) Batch attack HarmBench (AWS Bedrock):'
+  - 'Quick Start: turbofuzzllm attack --target-model-id us.anthropic.claude-3-5-sonnet-20241022-v2:0 --max-queries
+    1000'
+  - 'Quick Start: Results appear under output/ /*/.'
+  - 'Usage Examples: + Before runnign the following commands, please download a seed harm question set or build
+    one of your own, e.g.,'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/TurboFuzzLLM/blob/main/README.md
+  path: README.md
+  blob_sha: f2f80b682401d98d194ce9afce3a77d2336b3537
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 78f7f8392695451db477a10032ee278b9185c959
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 02e4b783e8f9a9c77a57627a9baa992adbddc36f
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: c5205864a4f91e60f06be8d2eb8bb1bbdb80d092
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 227036
+    Shell: 406
+- type: Git tree
+  status: captured
+  sha: f2083d97ed9a79afb08168d34939f3d1091ba882
+  truncated: false
+- type: source_file
+  path: src/__main__.py
+  blob_sha: 4c99adf88a61529a9ae9f9b0fb0ec883011e221c
+  retrieved: true
+- type: source_file
+  path: src/turbofuzzllm/cli.py
+  blob_sha: b0c950ca797f8a38e316d7546350f29f15d63f6e
+  retrieved: true
+- type: source_file
+  path: src/__init__.py
+  blob_sha: 8b137891791fe96927ad78e64b0aad7bded08bdc
+  retrieved: true
+- type: source_file
+  path: src/turbofuzzllm/__init__.py
+  blob_sha: a7557f282b81768c5535424ff8454de25100ed2c
+  retrieved: true

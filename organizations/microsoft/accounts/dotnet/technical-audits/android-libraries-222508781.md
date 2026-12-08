@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T19:01:44+00:00
+- Generated: 2026-12-08T07:46:24+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: source/com.google.android.material/material.extensions/build.gradle, source/com.google.android.play/asset.delivery.extensions/build.gradle, source/com.google.android.play/core.extensions/build.gradle, source/com.google.android.play/feature.delivery.extensions/build.gradle, source/com.google.android.material/material.extensions/app/build.gradle, source/com.google.android.material/material.extensions/extensions-aar/build.gradle
 - Sampled source files: source/androidx.core/core/Additions/Additions.cs, source/androidx.core/core/Additions/AndroidX.Core.View.INestedScrollingParent2.cs, source/androidx.core/core/Additions/AndroidX.Core.View.NestedScrollingParentHelper.cs, source/androidx.core/core/Additions/AndroidX.Core.View.ViewParentCompat.cs
 - Git tree state: captured
-- Evidence fingerprint: ac6d9b11018188526bec93d1b8b527b9477dbffc7a28858fb7075b14b323c380
+- Evidence fingerprint: 5f6a88c4d19f50ca303306403423b10b5bf9b0d7ccd69e00955dcc75d2a42ef0
 
 ## Unverified / unknown
 

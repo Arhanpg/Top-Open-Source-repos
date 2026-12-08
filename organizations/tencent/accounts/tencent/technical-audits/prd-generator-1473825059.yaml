@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:56:39+00:00'
+evidence_fingerprint: af3967499521ace635c62cbfd152dce476cfc43543f14d5bdea1e5b07b326a5f
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/PRD-Generator
+  repository_id: 1473825059
+  url: https://github.com/Tencent/PRD-Generator
+  description: An AI agent skill that turns a one-line requirement into a complete PRD, a clickable HTML prototype,
+    page-flow diagrams and automated quality checks.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T09:52:41Z'
+  stars: 6
+  readme_url: https://github.com/Tencent/PRD-Generator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 389acbd2c01dc6853407d1cb526ea128c38a4179
+  manifest_paths:
+  - requirements.txt
+  - scripts/lib/setup.py
+  source_files_inspected:
+  - scripts/lib/__init__.py
+  - scripts/lib/browser.py
+  - scripts/lib/bundle.py
+  - scripts/lib/check.py
+  repository_tree:
+    status: captured
+    sha: a85d91fa38040ec9254c4fdc333704a3a24490c5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**English** | 简体中文'
+  why_used: An AI agent skill that turns a one-line requirement into a complete PRD, a clickable HTML prototype,
+    page-flow diagrams and automated quality checks.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - CSS
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - playwright
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/lib/__init__.py,
+    scripts/lib/browser.py, scripts/lib/bundle.py, scripts/lib/check.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/PRD-Generator/blob/main/README.md
+  path: README.md
+  blob_sha: 389acbd2c01dc6853407d1cb526ea128c38a4179
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 8cffb8ed98ae350b287753b8a5c672b5430b63bd
+  retrieved: true
+- type: manifest
+  path: scripts/lib/setup.py
+  blob_sha: 49dd0829c13aa12799137725603f171c41bf1814
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 447540
+    CSS: 29733
+    HTML: 9828
+    JavaScript: 3108
+- type: Git tree
+  status: captured
+  sha: a85d91fa38040ec9254c4fdc333704a3a24490c5
+  truncated: false
+- type: source_file
+  path: scripts/lib/__init__.py
+  blob_sha: 01ce2469070e8abf40e75232cb08ab04b8f24841
+  retrieved: true
+- type: source_file
+  path: scripts/lib/browser.py
+  blob_sha: dd71dc1d73f1b9cc603291f2ca53ac0645065e31
+  retrieved: true
+- type: source_file
+  path: scripts/lib/bundle.py
+  blob_sha: a9ea0869060d5d5eb0b2839bf3a5367d4ebc3368
+  retrieved: true
+- type: source_file
+  path: scripts/lib/check.py
+  blob_sha: 74b40438e6188f51e818a318ad17063941cf4dfc
+  retrieved: true

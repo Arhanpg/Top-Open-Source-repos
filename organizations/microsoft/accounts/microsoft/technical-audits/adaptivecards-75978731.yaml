@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:59:20+00:00'
+evidence_fingerprint: ba818c801a4feaa6a7705701f32889ae1203daddf5b4f9cb9ebff43a94de0d87
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AdaptiveCards
+  repository_id: 75978731
+  url: https://github.com/microsoft/AdaptiveCards
+  description: A new way for developers to exchange card content in a common and consistent way.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T07:16:37Z'
+  stars: 1976
+  readme_url: https://github.com/microsoft/AdaptiveCards/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4f9bdf241ce5811f35d8be69105a74e53cbe5036
+  manifest_paths:
+  - source/android/build.gradle
+  - source/nodejs/package.json
+  - source/android/adaptivecards/build.gradle
+  - source/android/adaptivecards/CMakeLists.txt
+  - source/android/mobile/build.gradle
+  - source/android/mobilechatapp/build.gradle
+  source_files_inspected:
+  - source/nodejs/ac-typed-schema/src/markdown/index.ts
+  - source/nodejs/adaptivecards-aaf-testapp/src/app.ts
+  - source/nodejs/adaptivecards-designer-app/src/app.ts
+  - source/nodejs/adaptivecards-designer/src/containers/index.ts
+  repository_tree:
+    status: captured
+    sha: e71f89a82a189d103f759e66db5abbc0bb869f1f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Adaptive Cards are a new way for developers to exchange content in a common and consistent way. Get started
+    today by putting Adaptive Cards into Microsoft Teams, Outlook Actionable Messages, Cortana Skills, or Windows
+    Timeline -- or render cards inside your own apps by using our SDKs.
+  why_used: A new way for developers to exchange card content in a common and consistent way.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - '@types/trusted-types'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - async
+    - copy-webpack-plugin
+    - css-loader
+    - dotenv-webpack
+    - dts-generator
+    - eslint
+    - eslint-config-prettier
+    - html-webpack-plugin
+    - husky
+    - jest
+    - js-yaml
+    - json-loader
+    - lerna
+    - lint-staged
+    - markdown-it
+    - mini-css-extract-plugin
+    - nx
+    - prettier
+    - rimraf
+    - sass
+    - style-loader
+    - ts-jest
+    - ts-loader
+    - typescript
+    - uuid
+    - webpack
+    - webpack-cli
+    - webpack-concat-files-plugin
+    - webpack-dev-server
+    build_and_package_tools:
+    - Gradle build file
+    - CMake configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/nodejs/ac-typed-schema/src/markdown/index.ts,
+    source/nodejs/adaptivecards-aaf-testapp/src/app.ts, source/nodejs/adaptivecards-designer-app/src/app.ts, source/nodejs/adaptivecards-designer/src/containers/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AdaptiveCards/blob/main/README.md
+  path: README.md
+  blob_sha: 4f9bdf241ce5811f35d8be69105a74e53cbe5036
+  retrieved: true
+- type: manifest
+  path: source/android/build.gradle
+  blob_sha: 7b62a5d36deb457d2904aa59bebb0ee75b50b1bc
+  retrieved: true
+- type: manifest
+  path: source/nodejs/package.json
+  blob_sha: 1168bb399e0ed2425a7a6b39e9ea9cf415aaf214
+  retrieved: true
+- type: manifest
+  path: source/android/adaptivecards/build.gradle
+  blob_sha: adb19b1d516fa70b0462227f475850dd7308e10c
+  retrieved: true
+- type: manifest
+  path: source/android/adaptivecards/CMakeLists.txt
+  blob_sha: 4c57274696af48479dde08f18ba14da3cbd030fa
+  retrieved: true
+- type: manifest
+  path: source/android/mobile/build.gradle
+  blob_sha: 6eb24ac10cf4248660e87837ca37cb9e288747d2
+  retrieved: true
+- type: manifest
+  path: source/android/mobilechatapp/build.gradle
+  blob_sha: 609698fa550f827e1955d8ebfa1581aa25191b3e
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: e71f89a82a189d103f759e66db5abbc0bb869f1f
+  truncated: false
+- type: source_file
+  path: source/nodejs/ac-typed-schema/src/markdown/index.ts
+  blob_sha: 90f7271d51065c3a109166fa13a9f49cbb7de365
+  retrieved: true
+- type: source_file
+  path: source/nodejs/adaptivecards-aaf-testapp/src/app.ts
+  blob_sha: 1f8b8b2bafbff39a0bc87ba04428b223dba528eb
+  retrieved: true
+- type: source_file
+  path: source/nodejs/adaptivecards-designer-app/src/app.ts
+  blob_sha: 4cc1f3ec7a181f9ceecda9998b6611123b9b94cb
+  retrieved: true
+- type: source_file
+  path: source/nodejs/adaptivecards-designer/src/containers/index.ts
+  blob_sha: 917e10f65dee315932aafb98ffedd58d176a0f8b
+  retrieved: true

@@ -1,0 +1,220 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:44:40+00:00'
+evidence_fingerprint: a1d10493c20d8fc145f710b3033b755af6f8cf1c4cce0607778ba85de04b285a
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/cloudformation-guard
+  repository_id: 271888852
+  url: https://github.com/aws-cloudformation/cloudformation-guard
+  description: Guard offers a policy-as-code domain-specific language (DSL) to write rules and validate JSON- and
+    YAML-formatted data such as CloudFormation Templates, K8s configurations, and Terraform JSON plans/configurations
+    against those rules.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T21:30:14Z'
+  stars: 1396
+  readme_url: https://github.com/aws-cloudformation/cloudformation-guard/blob/main/README.md
+  readme_path: README.md
+  readme_sha: aa93e08bc8b3f0797d5a3173bcc0d6d7ecf40096
+  manifest_paths:
+  - Cargo.toml
+  - Dockerfile
+  - Makefile
+  - pyproject.toml
+  - .devcontainer/Dockerfile
+  - action/package.json
+  source_files_inspected:
+  - action/src/index.ts
+  - guard-examples/library/src/main.rs
+  - guard-ffi/src/lib.rs
+  - guard-lambda/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: f2b9d9b70b544d63aab20fd3ebbff714ae4ebd84
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Validate Cloud Environments with Policy-as-Code**'
+  why_used: Guard offers a policy-as-code domain-specific language (DSL) to write rules and validate JSON- and YAML-formatted
+    data such as CloudFormation Templates, K8s configurations, and Terraform JSON plans/configurations against those
+    rules.
+  core_features:
+  - name: '**Clauses:** Provides the foundational underpinning for Guard. They are assertions that evaluate to true
+      or false. You can combine clauses using Conjunctive Nor'
+    description: '**Clauses:** Provides the foundational underpinning for Guard. They are assertions that evaluate
+      to true or false. You can combine clauses using Conjunctive Normal Form. You can use them for direct assertions,
+      as part of filters to select values, or for conditional evaluations. To learn more read Guard: Clauses'
+    evidence:
+    - README.md#Features of Guard DSL
+  - name: '**Context-Aware Evaluations, this binding and Loops:** Automatic binding for context values when traversing
+      hierarchical data with support for implicit looping '
+    description: '**Context-Aware Evaluations, this binding and Loops:** Automatic binding for context values when
+      traversing hierarchical data with support for implicit looping over collections with an easy-to-use syntax.
+      Collections can arise from accessing an array of elements, values for a map along with a filter, or from a
+      query. To learn more read Guard: Context-Aware Evaluations, this and Loops'
+    evidence:
+    - README.md#Features of Guard DSL
+  - name: '**Query & Filtering:** Queries support simple decimal dotted format syntax to access properties in the
+      hierarchical data. Arrays/Collections are accessed using '
+    description: '**Query & Filtering:** Queries support simple decimal dotted format syntax to access properties
+      in the hierarchical data. Arrays/Collections are accessed using [] . Map or Struct’s values can use * for
+      accessing values for all keys. All collections can be further narrowed to target specific instances inside
+      the collection using filtering. To learn more read Guard: Query and Filtering'
+    evidence:
+    - README.md#Features of Guard DSL
+  - name: '**Variables, Projections, and Query Interpolation:** Guard supports single shot assignment to variables
+      using a **let** keyword for assignment. All variable ass'
+    description: '**Variables, Projections, and Query Interpolation:** Guard supports single shot assignment to
+      variables using a **let** keyword for assignment. All variable assignments resulting from a query is a list
+      (result set). One can also assign static literals to variables. Variables are assessed using a prefix **%**
+      and can be used inside the Query for interpolation. To learn more read Guard: Query, Projection and Interpolation'
+    evidence:
+    - README.md#Features of Guard DSL
+  - name: '**Complex Composition**: As stated earlier, clauses can be expressed in Conjunctive Normal Form. Clauses
+      on separates lines are ANDs. Disjunctions are expressed'
+    description: '**Complex Composition**: As stated earlier, clauses can be expressed in Conjunctive Normal Form.
+      Clauses on separates lines are ANDs. Disjunctions are expressed using the or|OR keyword. You can group clauses
+      in a named rule. You can then use named rules in other rules to create more advanced compositions. Furthermore,
+      you can have multiple files containing named rules that together form a category of checks for a specific
+      compliance like “ensure encryption at rest”. To learn more read Guard: Com'
+    evidence:
+    - README.md#Features of Guard DSL
+  technology_stack:
+    languages:
+    - Rust
+    - TypeScript
+    - JavaScript
+    - Shell
+    - Python
+    - PowerShell
+    - Dockerfile
+    - C
+    - Makefile
+    - Handlebars
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@actions/exec'
+    - '@actions/github'
+    - '@eslint/eslintrc'
+    - '@eslint/js'
+    - '@jest/globals'
+    - '@stylistic/eslint-plugin'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vercel/ncc'
+    - cfn-guard
+    - eslint
+    - eslint-plugin-github
+    - eslint-plugin-jest
+    - eslint-plugin-jsonc
+    - eslint-plugin-prettier
+    - globals
+    - jest
+    - make-coverage-badge
+    - prettier
+    - prettier-eslint
+    - ts-jest
+    - typescript
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: action/src/index.ts,
+    guard-examples/library/src/main.rs, guard-ffi/src/lib.rs, guard-lambda/src/lib.rs'
+  setup_and_usage:
+  - 'Cargo-based Installation: Now that you have rust and cargo installed, installation of cfn-guard is easy:'
+  - 'Cargo-based Installation: $ cargo install cfn-guard'
+  - 'Cargo-based Installation: Check help to see if it is working.'
+  - 'Cargo-based Installation: Guard is a general-purpose tool that provides a simple declarative syntax to define'
+  - 'Cargo-based Installation: policy-as-code as rules to validate against any structured hierarchical data (like
+    JSON/YAML).'
+  - 'Cargo-based Installation: Rules are composed of clauses expressed using Conjunctive Normal Form'
+  - 'Cargo-based Installation: (fancy way of saying it is a logical AND of OR clauses). Guard has deep'
+  - 'Cargo-based Installation: integration with CloudFormation templates for evaluation but is a general tool'
+  limitations:
+  - 'Description: CloudFormation - EC2 Security Group: Type: "AWS::EC2::SecurityGroup"'
+  - 'Description: CloudFormation - EC2 Security Group: 4. Run the validate command:'
+  - 'Description: CloudFormation - EC2 Security Group: cfn-guard validate -r security_groups.guard -i network.yaml
+    -d security_groups_fail.yaml'
+  - 'Description: CloudFormation - EC2 Security Group: - -r specifies the rule file'
+  - 'Description: CloudFormation - EC2 Security Group: - -i specifies the input parameter file'
+  - 'Description: CloudFormation - EC2 Security Group: - -d specifies the data file (template) to be validated'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/cloudformation-guard/blob/main/README.md
+  path: README.md
+  blob_sha: aa93e08bc8b3f0797d5a3173bcc0d6d7ecf40096
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 6af3734cc0be0ae1a807d167837d170cf6329d55
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 662670110e23af9b2067933faf2b027024c77908
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 17a2e80630f659bb1ff0b157a92782890714d995
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 9dca1749e7a0f0e0cd47f03c953e0d95bbce950e
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 09806aa834d9ad7bb9741bb1b0de6d2d33fd2ff3
+  retrieved: true
+- type: manifest
+  path: action/package.json
+  blob_sha: 9eb39b73fbde4f3d4e281af420baa0949e27f448
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 1710888
+    TypeScript: 53861
+    JavaScript: 22938
+    Shell: 11782
+    Python: 7841
+    PowerShell: 4127
+    Dockerfile: 1221
+    C: 966
+    Makefile: 810
+    Handlebars: 225
+- type: Git tree
+  status: captured
+  sha: f2b9d9b70b544d63aab20fd3ebbff714ae4ebd84
+  truncated: false
+- type: source_file
+  path: action/src/index.ts
+  blob_sha: 6a0ede7af45ba336d46c48839896b129f407b90f
+  retrieved: true
+- type: source_file
+  path: guard-examples/library/src/main.rs
+  blob_sha: 2a35c2e787ce2944ffdd6c43533c318814c8e636
+  retrieved: true
+- type: source_file
+  path: guard-ffi/src/lib.rs
+  blob_sha: f57a57023a55e02b9485ee1103eb7e82d2587a47
+  retrieved: true
+- type: source_file
+  path: guard-lambda/src/lib.rs
+  blob_sha: e36eff06b12fd859ec072cdb1be4017197dc032d
+  retrieved: true

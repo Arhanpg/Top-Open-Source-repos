@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T08:04:56+00:00'
+evidence_fingerprint: 24e337a315a70fc1e017826386fdfc5ec67ae711f8dfaf4f7bffe1edf4ea3635
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Pebble
+  repository_id: 58355714
+  url: https://github.com/Tencent/Pebble
+  description: Pebble分布式开发框架
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-10-24T03:47:29Z'
+  stars: 870
+  readme_url: https://github.com/Tencent/Pebble/blob/master/README.markdown
+  readme_path: README.markdown
+  readme_sha: 6009ae2f9917cc282a8ba498ff17a1a01dfd73b9
+  manifest_paths:
+  - example/hello_world/Makefile
+  - example/pebble_cmdline/Makefile
+  - example/pebble_ctrl_cmd/Makefile
+  - example/pebble_idl/Makefile
+  - example/pebble_server/Makefile
+  - example/protobuf_rpc/Makefile
+  source_files_inspected:
+  - tools/blade/src/blade/__main__.py
+  - src/client/pebble_client.cpp
+  - src/client/pebble_client.h
+  - src/common/base64.cpp
+  repository_tree:
+    status: captured
+    sha: c1a9c4af3ab511e28f247e6b48f1d9c3f60b3b5b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 项目目前是存档状态，感谢您对腾讯开源项目的关注！您可以继续fork后更新迭代，感谢理解和支持；如果您有其他疑问，建议请发送邮件：tencentopen@tencent.com 与我们联系
+  why_used: Pebble分布式开发框架
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Lex
+    - Makefile
+    - C
+    - Yacc
+    - Shell
+    - CMake
+    - Vim Script
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/blade/src/blade/__main__.py,
+    src/client/pebble_client.cpp, src/client/pebble_client.h, src/common/base64.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Pebble/blob/master/README.markdown
+  path: README.markdown
+  blob_sha: 6009ae2f9917cc282a8ba498ff17a1a01dfd73b9
+  retrieved: true
+- type: manifest
+  path: example/hello_world/Makefile
+  blob_sha: aeec140f4c1d993d20b2c910ae3d551c4aaed353
+  retrieved: true
+- type: manifest
+  path: example/pebble_cmdline/Makefile
+  blob_sha: 93688f3146f7a18e6bfc029b407126e9f3a28c68
+  retrieved: true
+- type: manifest
+  path: example/pebble_ctrl_cmd/Makefile
+  blob_sha: 058f6cf9c4d135b3a3c5c4dcd5a570ca213148a5
+  retrieved: true
+- type: manifest
+  path: example/pebble_idl/Makefile
+  blob_sha: e93d3fe0ffe1e0a68d8ad116ef8c864f99b39fbf
+  retrieved: true
+- type: manifest
+  path: example/pebble_server/Makefile
+  blob_sha: 211b89e3896bb360f2d93db4cd9742bffb42bb0c
+  retrieved: true
+- type: manifest
+  path: example/protobuf_rpc/Makefile
+  blob_sha: 4bddd4324b0fea3f12a59ed7ea1e7f99fa5372fb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 3290395
+    Python: 469008
+    Lex: 142350
+    Makefile: 114000
+    C: 34337
+    Yacc: 34118
+    Shell: 19222
+    CMake: 7596
+    Vim Script: 7287
+- type: Git tree
+  status: captured
+  sha: c1a9c4af3ab511e28f247e6b48f1d9c3f60b3b5b
+  truncated: false
+- type: source_file
+  path: tools/blade/src/blade/__main__.py
+  blob_sha: 527bce8ba9a597a3320c3c22b8061661448898b0
+  retrieved: true
+- type: source_file
+  path: src/client/pebble_client.cpp
+  blob_sha: 0b8b2f862287e9e7d8e74b110723a4f70f49ca7e
+  retrieved: true
+- type: source_file
+  path: src/client/pebble_client.h
+  blob_sha: 07de390fbb68c640d715113243cf21b6c5b0ddde
+  retrieved: true
+- type: source_file
+  path: src/common/base64.cpp
+  blob_sha: 632313b6882c40db1ebbed64dfe93e668151ac37
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — aws-cloudformation
 
-Updated: 2026-12-07T16:15:52+00:00
+Updated: 2026-12-08T08:06:06+00:00
 
 ## Status counts
 
-- evidence_only: 130
+- evidence_only: 137
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -141,4 +141,11 @@ Updated: 2026-12-07T16:15:52+00:00
 | cloudformation-cli-java-plugin-testing-support-252536930 | evidence_only | [cloudformation-cli-java-plugin-testing-support-252536930.md](cloudformation-cli-java-plugin-testing-support-252536930.md) | [cloudformation-cli-java-plugin-testing-support-252536930.yaml](cloudformation-cli-java-plugin-testing-support-252536930.yaml) |
 | cloudformation-cli-python-plugin-162644504 | evidence_only | [cloudformation-cli-python-plugin-162644504.md](cloudformation-cli-python-plugin-162644504.md) | [cloudformation-cli-python-plugin-162644504.yaml](cloudformation-cli-python-plugin-162644504.yaml) |
 | cloudformation-cli-typescript-plugin-245881645 | evidence_only | [cloudformation-cli-typescript-plugin-245881645.md](cloudformation-cli-typescript-plugin-245881645.md) | [cloudformation-cli-typescript-plugin-245881645.yaml](cloudformation-cli-typescript-plugin-245881645.yaml) |
+| cloudformation-coverage-roadmap-198678892 | evidence_only | [cloudformation-coverage-roadmap-198678892.md](cloudformation-coverage-roadmap-198678892.md) | [cloudformation-coverage-roadmap-198678892.yaml](cloudformation-coverage-roadmap-198678892.yaml) |
+| cloudformation-guard-271888852 | evidence_only | [cloudformation-guard-271888852.md](cloudformation-guard-271888852.md) | [cloudformation-guard-271888852.yaml](cloudformation-guard-271888852.yaml) |
+| cloudformation-languageserver-1063392018 | evidence_only | [cloudformation-languageserver-1063392018.md](cloudformation-languageserver-1063392018.md) | [cloudformation-languageserver-1063392018.yaml](cloudformation-languageserver-1063392018.yaml) |
+| cloudformation-pkl-787605697 | evidence_only | [cloudformation-pkl-787605697.md](cloudformation-pkl-787605697.md) | [cloudformation-pkl-787605697.yaml](cloudformation-pkl-787605697.yaml) |
+| cloudformation-resource-schema-165931629 | evidence_only | [cloudformation-resource-schema-165931629.md](cloudformation-resource-schema-165931629.md) | [cloudformation-resource-schema-165931629.yaml](cloudformation-resource-schema-165931629.yaml) |
+| cloudformation-template-schema-156928813 | evidence_only | [cloudformation-template-schema-156928813.md](cloudformation-template-schema-156928813.md) | [cloudformation-template-schema-156928813.yaml](cloudformation-template-schema-156928813.yaml) |
+| cloudformation-validate-1257514980 | evidence_only | [cloudformation-validate-1257514980.md](cloudformation-validate-1257514980.md) | [cloudformation-validate-1257514980.yaml](cloudformation-validate-1257514980.yaml) |
 | github-171341618 | insufficient_evidence | [github-171341618.md](github-171341618.md) | [github-171341618.yaml](github-171341618.yaml) |

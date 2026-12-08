@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T08:04:32+00:00'
+evidence_fingerprint: 88fc5bc8967e40acff977d9b4c5eeb66c4f063e8e840f044c1402c7b4b7a1c76
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/cf-routing-samples
+  repository_id: 456621446
+  url: https://github.com/SAP-samples/cf-routing-samples
+  description: Samples for the Cloud Foundry runtime on SAP BTP related to application routing topics such as HTTP/2
+    server examples for SAP BTP, Cloud Foundry runtime in various popular programming languages. The examples include
+    H2C and gRPC examples.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T11:02:54Z'
+  stars: 11
+  readme_url: https://github.com/SAP-samples/cf-routing-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cd229f932520920ec4dbcca47aef2fc8601e940c
+  manifest_paths:
+  - http2/build.gradle
+  - ip-allow-listing-route-service/go.mod
+  - http2/go-grpc/go.mod
+  - http2/go-http2/go.mod
+  - http2/node-grpc/package.json
+  - http2/node-http2/package.json
+  source_files_inspected:
+  - http2/go-grpc/main.go
+  - http2/go-http2/main.go
+  - http2/node-grpc/index.js
+  - http2/node-http2/index.js
+  repository_tree:
+    status: captured
+    sha: 0ef670240349e59a00cf2bf9e9f39d7577fcb35d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The SAP Business Technology Platform (BTP) provides a runtime environment for running your applications
+    at scale.
+  why_used: Samples for the Cloud Foundry runtime on SAP BTP related to application routing topics such as HTTP/2
+    server examples for SAP BTP, Cloud Foundry runtime in various popular programming languages. The examples include
+    H2C and gRPC examples.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - Java
+    - Ruby
+    - JavaScript
+    - Procfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@grpc/grpc-js'
+    - '@grpc/proto-loader'
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Gradle build file
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: http2/go-grpc/main.go,
+    http2/go-http2/main.go, http2/node-grpc/index.js, http2/node-http2/index.js'
+  setup_and_usage:
+  - 'Download and Installation: These samples are provided as source code and should be seen as starting point or
+    reference on how to approach or solve a particular requirement.'
+  - 'Download and Installation: The download from GitHub, either via Git or archive, is recommended.'
+  limitations:
+  - 'Known Issues: - HTTP/2 support is being rolled out globally but is not complete. In order to use the HTTP/2
+    samples, you need to enable a custom domain with HTTP/2 support. See our blog post HTTP/2 on the SAP BTP, Cloud
+    Foundry runtime for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/cf-routing-samples/blob/main/README.md
+  path: README.md
+  blob_sha: cd229f932520920ec4dbcca47aef2fc8601e940c
+  retrieved: true
+- type: manifest
+  path: http2/build.gradle
+  blob_sha: 4da6dbfd4d3449df4e50b0f7a99ba9422e1d67cf
+  retrieved: true
+- type: manifest
+  path: ip-allow-listing-route-service/go.mod
+  blob_sha: 46f52c893e81d5ab3dc7decc496ecb58b61830c6
+  retrieved: true
+- type: manifest
+  path: http2/go-grpc/go.mod
+  blob_sha: cfbfd778d6e3329c8fa108505ef2441a0f8ecfc6
+  retrieved: true
+- type: manifest
+  path: http2/go-http2/go.mod
+  blob_sha: 4904dc6b886e975f594f1e45c02954d9f24aa2c2
+  retrieved: true
+- type: manifest
+  path: http2/node-grpc/package.json
+  blob_sha: 7d1ab44c1594ef14da0fa4b0014a09fd7527d33f
+  retrieved: true
+- type: manifest
+  path: http2/node-http2/package.json
+  blob_sha: e131d15e14261d692c6a3e46a683b8126f551d8a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 10052
+    Python: 4611
+    Java: 2896
+    Ruby: 1599
+    JavaScript: 1013
+    Procfile: 148
+- type: Git tree
+  status: captured
+  sha: 0ef670240349e59a00cf2bf9e9f39d7577fcb35d
+  truncated: false
+- type: source_file
+  path: http2/go-grpc/main.go
+  blob_sha: 8c53c47a2e217812497fb0e775e0ffd7a7fdbdcf
+  retrieved: true
+- type: source_file
+  path: http2/go-http2/main.go
+  blob_sha: bf7d20e9099eeb1071d12a5d2fad9d7f0dc83320
+  retrieved: true
+- type: source_file
+  path: http2/node-grpc/index.js
+  blob_sha: 51b251c775eb88cace834b369b58f327d5c9442d
+  retrieved: true
+- type: source_file
+  path: http2/node-http2/index.js
+  blob_sha: f03d1ed4547b2b444e343df6359f28a920aa1a72
+  retrieved: true

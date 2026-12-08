@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T06:54:32+00:00
+- Generated: 2026-12-08T07:43:35+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: TypeScript, JavaScript, HTML, CSS, MDX
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @commitlint/cli, @commitlint/config-conventional, @cypress/code-coverage, @docusaurus/core, @docusaurus/module-type-aliases, @docusaurus/preset-classic, @docusaurus/tsconfig, @docusaurus/types, @maplibre/maplibre-gl-style-spec, @mdx-js/react, @semantic-release/changelog, @semantic-release/commit-analyzer, @semantic-release/git, @semantic-release/github, @semantic-release/npm, @semantic-release/release-notes-generator, @types/geojson, @ui5/webcomponents, @ui5/webcomponents-base, @ui5/webcomponents-icons, @ui5/webcomponents-icons-business-suite, @ui5/webcomponents-theming, @ui5/webcomponents-tools, clsx, conventional-changelog-conventionalcommits, cypress, cypress-ct-lit, eslint-plugin-cypress, husky, junit-report-merger, lit, maplibre-gl, npm-run-all, playground-elements, prism-react-renderer, raw-loader, react, react-dom, react-splitter-light, rimraf, semantic-release, tarts, terra-draw, terra-draw-maplibre-gl-adapter, typescript, vite-plugin-checker, vite-plugin-istanbul
+- Dependency names: @commitlint/cli, @commitlint/config-conventional, @cypress/code-coverage, @docusaurus/core, @docusaurus/module-type-aliases, @docusaurus/preset-classic, @docusaurus/tsconfig, @docusaurus/types, @maplibre/maplibre-gl-style-spec, @mdx-js/react, @semantic-release/changelog, @semantic-release/commit-analyzer, @semantic-release/git, @semantic-release/github, @semantic-release/npm, @semantic-release/release-notes-generator, @types/geojson, @ui5/webcomponents, @ui5/webcomponents-base, @ui5/webcomponents-icons, @ui5/webcomponents-icons-business-suite, @ui5/webcomponents-theming, @ui5/webcomponents-tools, clsx, conventional-changelog-conventionalcommits, cypress, cypress-ct-lit, esbuild, eslint-plugin-cypress, husky, junit-report-merger, lit, maplibre-gl, npm-run-all, playground-elements, prism-react-renderer, raw-loader, react, react-dom, react-splitter-light, rimraf, semantic-release, tarts, terra-draw, terra-draw-maplibre-gl-adapter, typescript, vite-plugin-checker, vite-plugin-istanbul
 - Build/package tools: npm-compatible manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: website/src/components/Editor/index.js, website/src/pages/index.js, lib/copy-css.js, src/Assets.ts
+Architecture is not interpreted in evidence-only mode. Sampled source files: website/src/components/Editor/index.js, website/src/pages/index.js, lib/copy-css.js, lib/copy-worker.js
 
 ## Setup and usage
 
@@ -48,11 +48,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/UI5/webcomponents-geomap/blob/main/README.md
-- README SHA: 08a74425b60a74bafe671338ba6b7af51192cd1b
+- README SHA: fe0b69416404f3d8c0facbf2e5716971450d109b
 - Manifests: package.json, website/package.json
-- Sampled source files: website/src/components/Editor/index.js, website/src/pages/index.js, lib/copy-css.js, src/Assets.ts
+- Sampled source files: website/src/components/Editor/index.js, website/src/pages/index.js, lib/copy-css.js, lib/copy-worker.js
 - Git tree state: captured
-- Evidence fingerprint: a148dbf04b07f6cc47b6ba8f6a27607bb800b38bec4ee7b393d99895ded11a75
+- Evidence fingerprint: db6cada6d4578352e3964104170f8294c29f9be6be25f65bd2b54e52033c9fcb
 
 ## Unverified / unknown
 

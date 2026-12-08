@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:17:10+00:00
+- Generated: 2026-12-08T07:58:31+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, docs/Makefile, docs/requirements.txt
 - Sampled source files: foundation-models-c/Sources/fm-c-example/main.c, src/apple_fm_sdk/__init__.py, src/apple_fm_sdk/c_helpers.py, src/apple_fm_sdk/core.py
 - Git tree state: captured
-- Evidence fingerprint: c80018365243d3ecfffc3b0ac6da4288176b410ab66250733df3968f062cfefd
+- Evidence fingerprint: 1940378bec26e39b5749e55fcadc7c5b220d3e06a17e6ff8a70f54ed89321da8
 
 ## Unverified / unknown
 

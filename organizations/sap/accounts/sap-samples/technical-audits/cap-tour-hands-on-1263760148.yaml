@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:47:44+00:00'
+evidence_fingerprint: cc3bfb8c3d8ffe1e8abf8223061f5627b9a44b60c016fca23d70f406f5189266
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/cap-tour-hands-on
+  repository_id: 1263760148
+  url: https://github.com/SAP-samples/cap-tour-hands-on
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-10T11:34:00Z'
+  stars: 7
+  readme_url: https://github.com/SAP-samples/cap-tour-hands-on/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4f917f22aeda9e93679b8b533bcf23b999b1c654
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  - baseproj/package.json
+  - exercises/02/assets/package.json
+  source_files_inspected:
+  - exercises/02/assets/receiver/server.js
+  - exercises/02/assets/emitter/srv/main.js
+  - exercises/04/assets/flags/cds-plugin.js
+  - exercises/05/assets/transitions.test.js
+  repository_tree:
+    status: captured
+    sha: 4f7f352fe6ad6adeae2be81ea751ef40e6decc6c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Explore some of CAP's facets, features & facilities in this series of hands-on exercises.
+  why_used: Explore some of CAP's facets, features & facilities in this series of hands-on exercises.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - JavaScript
+    - CAP CDS
+    - PowerShell
+    - Dockerfile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/sqlite'
+    - '@sap/cds'
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: exercises/02/assets/receiver/server.js,
+    exercises/02/assets/emitter/srv/main.js, exercises/04/assets/flags/cds-plugin.js, exercises/05/assets/transitions.test.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/cap-tour-hands-on/blob/main/README.md
+  path: README.md
+  blob_sha: 4f917f22aeda9e93679b8b533bcf23b999b1c654
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 79975cc6914c8eb04fa420dda6e58496bdb83cbd
+  retrieved: true
+- type: manifest
+  path: baseproj/package.json
+  blob_sha: e8abc6a111336ec6c8932a58936715c8c1c0c85f
+  retrieved: true
+- type: manifest
+  path: exercises/02/assets/package.json
+  blob_sha: 841fbe11bd710f5d5ce9667456afa0da4e700760
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 7082
+    JavaScript: 5575
+    CAP CDS: 2742
+    PowerShell: 1059
+    Dockerfile: 953
+    Batchfile: 423
+- type: Git tree
+  status: captured
+  sha: 4f7f352fe6ad6adeae2be81ea751ef40e6decc6c
+  truncated: false
+- type: source_file
+  path: exercises/02/assets/receiver/server.js
+  blob_sha: 39c82fe82b2738b7f51dc09de49f9f2b5017b363
+  retrieved: true
+- type: source_file
+  path: exercises/02/assets/emitter/srv/main.js
+  blob_sha: 741dbe815ddbc0411fc1bf18988b31e3aa3f657b
+  retrieved: true
+- type: source_file
+  path: exercises/04/assets/flags/cds-plugin.js
+  blob_sha: e4546838b483d248600d18ce5c7974e24dadc0cb
+  retrieved: true
+- type: source_file
+  path: exercises/05/assets/transitions.test.js
+  blob_sha: 422b12ea6729fa6ce6ad7629b3d3849f32cabeae
+  retrieved: true

@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:49:35+00:00'
+evidence_fingerprint: 31de14033af7929bf8424ae1bb933164f874f9e947c25140a0009525f9af31bd
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Serverless-Cell-Router
+  repository_id: 827345557
+  url: https://github.com/aws-samples/Serverless-Cell-Router
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-10T06:47:42Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/Serverless-Cell-Router/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a030c9b7d44d678900456c9cf5cb16b7eb8a0594
+  manifest_paths: []
+  source_files_inspected:
+  - Functions/Dispatcher.py
+  - Functions/DynamodbDummyData.py
+  - Functions/Mapper.py
+  - Functions/Scaler.py
+  repository_tree:
+    status: captured
+    sha: 4b98b4ed23b479044e73317d60afc1b09fdc812a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Artifact Link: https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/serverless-cell-router-architecture.html'
+  why_used: 'Artifact Link: https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/serverless-cell-router-architecture.html'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Functions/Dispatcher.py,
+    Functions/DynamodbDummyData.py, Functions/Mapper.py, Functions/Scaler.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Serverless-Cell-Router/blob/main/README.md
+  path: README.md
+  blob_sha: a030c9b7d44d678900456c9cf5cb16b7eb8a0594
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 4b98b4ed23b479044e73317d60afc1b09fdc812a
+  truncated: false
+- type: source_file
+  path: Functions/Dispatcher.py
+  blob_sha: 7f39c95e5505a80256653649c1679f562dbd5dc8
+  retrieved: true
+- type: source_file
+  path: Functions/DynamodbDummyData.py
+  blob_sha: 9a80a78f49430eadd85a44344152b5c158a0dbc3
+  retrieved: true
+- type: source_file
+  path: Functions/Mapper.py
+  blob_sha: 61713d0a06bb27030db04214e91a1729892f62e0
+  retrieved: true
+- type: source_file
+  path: Functions/Scaler.py
+  blob_sha: 9f4032e54063f3e5101bca873293ae558d031f7f
+  retrieved: true

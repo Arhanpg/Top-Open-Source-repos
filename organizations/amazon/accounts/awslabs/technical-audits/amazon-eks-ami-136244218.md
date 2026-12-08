@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T02:08:49+00:00
+- Generated: 2026-12-08T08:02:24+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: nod
 - Manifests: Makefile, nodeadm/go.mod, nodeadm/Makefile, .github/actions/bot/package.json, nodeadm/test/e2e/infra/Dockerfile, nodeadm/test/e2e/infra/requirements.txt
 - Sampled source files: nodeadm/cmd/nodeadm-internal/main.go, nodeadm/cmd/nodeadm-wasm/main.go, nodeadm/cmd/nodeadm/main.go, .github/actions/bot/index.js
 - Git tree state: captured
-- Evidence fingerprint: b645f4bd3284aad51806abfce435c2c853b32808bdb3a970c7694c73a31d1202
+- Evidence fingerprint: 3c5ef016933d2e0ded014e748272626596e2f4d724fe9d8fe0bc5115d572badf
 
 ## Unverified / unknown
 

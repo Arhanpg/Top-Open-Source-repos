@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:43:22+00:00
+- Generated: 2026-12-08T07:39:36+00:00
 
 ## Project purpose
 
@@ -52,11 +52,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cmd
 ## Evidence and provenance
 
 - README: https://github.com/GoogleCloudPlatform/alloydb-auth-proxy/blob/main/README.md
-- README SHA: f61b3fbbd3023b2b68287f1fe8623f2230788409
+- README SHA: ec50d4c2abce99be7adf23c0eb171bf95104ae7b
 - Manifests: Dockerfile, go.mod, Makefile, examples/go/Dockerfile, examples/go/go.mod, examples/multi-container/ruby/Dockerfile
 - Sampled source files: cmd/gendocs/main.go, main.go, cmd/config_test.go, cmd/errors.go
 - Git tree state: captured
-- Evidence fingerprint: 7069b9f8625ffa1b30bd3655aedcfe4cf9468a658dfc23aaf2ef4173d83f0b89
+- Evidence fingerprint: c3f526e52740456aa227abbe460c4664a661f17558c606cf769024546fe5136d
 
 ## Unverified / unknown
 

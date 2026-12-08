@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T18:58:25+00:00
+- Generated: 2026-12-08T08:04:16+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml, api-parent/pom.xml, bom/pom.xml, modules-bom/pom.xml, sap-service-operator/pom.xml, sap-spring-properties/pom.xml
 - Sampled source files: api-parent/access-api/src/main/java/com/sap/cloud/environment/servicebinding/api/DefaultServiceBindingAccessor.java, api-parent/access-api/src/main/java/com/sap/cloud/environment/servicebinding/api/exception/ServiceBindingAccessException.java, api-parent/access-api/src/main/java/com/sap/cloud/environment/servicebinding/api/ServiceBindingAccessor.java, api-parent/access-api/src/main/java/com/sap/cloud/environment/servicebinding/api/ServiceBindingMerger.java
 - Git tree state: captured
-- Evidence fingerprint: 8d7686e048ba9a518835615814f49f272a4fea34000d243c5c1431fc286e1fd4
+- Evidence fingerprint: b2578e258949e51709026350b1486e82ca3031e937fb8d3dfcb2498257a5c409
 
 ## Unverified / unknown
 

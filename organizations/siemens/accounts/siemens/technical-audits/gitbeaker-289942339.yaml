@@ -1,0 +1,187 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-08T07:56:32+00:00'
+evidence_fingerprint: bcf2decf709a0a16abe1a8cb709b116e833c80af1175d5216b97c38934629c36
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/gitbeaker
+  repository_id: 289942339
+  url: https://github.com/siemens/gitbeaker
+  description: 🤖 GitLab API NodeJS library with full support of all the Gitlab API services.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2020-09-27T20:24:41Z'
+  stars: 0
+  readme_url: https://github.com/siemens/gitbeaker/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0daad0b4a2888066bcc0dffbf30271ddc3603894
+  manifest_paths:
+  - package.json
+  - packages/gitbeaker-browser/package.json
+  - packages/gitbeaker-cli/package.json
+  - packages/gitbeaker-core/package.json
+  - packages/gitbeaker-node/package.json
+  - packages/gitbeaker-requester-utils/package.json
+  source_files_inspected:
+  - packages/gitbeaker-browser/src/index.ts
+  - packages/gitbeaker-cli/src/index.ts
+  - packages/gitbeaker-core/src/index.ts
+  - packages/gitbeaker-core/src/infrastructure/index.ts
+  repository_tree:
+    status: captured
+    sha: 41c73fd2bcbaf47ae67eb420ee67bd13027f2a01
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Core: Node: Browser CLI'
+  why_used: 🤖 GitLab API NodeJS library with full support of all the Gitlab API services.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - HTML
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - '@auto-it/all-contributors'
+    - '@auto-it/core'
+    - '@auto-it/first-time-contributor'
+    - '@auto-it/released'
+    - '@gitbeaker/core'
+    - '@gitbeaker/node'
+    - '@gitbeaker/requester-utils'
+    - '@rollup/plugin-commonjs'
+    - '@rollup/plugin-json'
+    - '@rollup/plugin-node-resolve'
+    - '@rollup/plugin-replace'
+    - '@types/expect-puppeteer'
+    - '@types/jest'
+    - '@types/jest-environment-puppeteer'
+    - '@types/node'
+    - '@types/puppeteer'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - all-contributors-cli
+    - auto
+    - chalk
+    - codecov
+    - eslint
+    - eslint-config-airbnb-base
+    - eslint-config-prettier
+    - eslint-plugin-import
+    - eslint-plugin-jest
+    - eslint-plugin-prettier
+    - esm
+    - form-data
+    - fs-extra
+    - get-param-names
+    - got
+    - husky
+    - jest
+    - jest-extended
+    - jest-puppeteer
+    - ky
+    - lerna
+    - li
+    - lint-staged
+    - node-fetch
+    - openpgp
+    - ora
+    - prettier
+    - puppeteer
+    - query-string
+    - rollup
+    - rollup-plugin-node-builtins
+    - rollup-plugin-node-globals
+    - rollup-plugin-preserve-shebangs
+    - rollup-plugin-terser
+    - rollup-plugin-typescript2
+    - strip-ansi
+    - sywac
+    - ts-jest
+    - ts-node
+    - typescript
+    - xcase
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/gitbeaker-browser/src/index.ts,
+    packages/gitbeaker-cli/src/index.ts, packages/gitbeaker-core/src/index.ts, packages/gitbeaker-core/src/infrastructure/index.ts'
+  setup_and_usage:
+  - 'Getting Started: // ES6 (>=node 10.16.0 LTS)'
+  - 'Getting Started: import { Gitlab } from ''@gitbeaker/node''; // All Resources'
+  - 'Getting Started: import { Projects } from ''@gitbeaker/node''; // Just the Project Resource'
+  - 'Getting Started: // ES5, assuming native or polyfilled Promise is available'
+  - 'Getting Started: const { Gitlab } = require(''@gitbeaker/node'');'
+  - 'Getting Started: // ES6 (>=node 10.16.0 LTS)'
+  - 'Getting Started: import { Gitlab } from ''@gitbeaker/browser''; // All Resources'
+  - 'Getting Started: import { Projects } from ''@gitbeaker/browser''; // Just the Project Resource'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/gitbeaker/blob/master/README.md
+  path: README.md
+  blob_sha: 0daad0b4a2888066bcc0dffbf30271ddc3603894
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 96bd59087afde2489f1dc112228eacb470f2fa1a
+  retrieved: true
+- type: manifest
+  path: packages/gitbeaker-browser/package.json
+  blob_sha: b0727fbeb8c1c7cdee14ca3c09d2e0a01a7f476e
+  retrieved: true
+- type: manifest
+  path: packages/gitbeaker-cli/package.json
+  blob_sha: c126ba5536b265244da0a452cea6b14db71fd39d
+  retrieved: true
+- type: manifest
+  path: packages/gitbeaker-core/package.json
+  blob_sha: c51928a88b2a39cb95f0164907cda9cfaa3fc83d
+  retrieved: true
+- type: manifest
+  path: packages/gitbeaker-node/package.json
+  blob_sha: 2a981c42de2c74ba66f78c4ac22bd226e84cd019
+  retrieved: true
+- type: manifest
+  path: packages/gitbeaker-requester-utils/package.json
+  blob_sha: a468d58fcce2053a3c43b9bba56ac511da7a668d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 373179
+    JavaScript: 5434
+    HTML: 236
+    Ruby: 174
+- type: Git tree
+  status: captured
+  sha: 41c73fd2bcbaf47ae67eb420ee67bd13027f2a01
+  truncated: false
+- type: source_file
+  path: packages/gitbeaker-browser/src/index.ts
+  blob_sha: f2b70fd8aea052fdb26516d841a3ee879d7ad7a6
+  retrieved: true
+- type: source_file
+  path: packages/gitbeaker-cli/src/index.ts
+  blob_sha: c138a0da236e2265f031b7588169a81bd2917709
+  retrieved: true
+- type: source_file
+  path: packages/gitbeaker-core/src/index.ts
+  blob_sha: d02167f29302420720c6e85f20f9230aeeb8ac66
+  retrieved: true
+- type: source_file
+  path: packages/gitbeaker-core/src/infrastructure/index.ts
+  blob_sha: 4099eb8cecd0c8ed25c7027fd981b82fe4d198a3
+  retrieved: true

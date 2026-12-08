@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T17:57:53+00:00
+- Captured: 2026-12-08T04:55:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MPL-2.0
-- Stars at capture: 245
+- Stars at capture: 247
 - Forks at capture: 106
-- Last updated: 2026-11-16T09:58:30Z
-- Last pushed: 2026-11-25T04:54:35Z
+- Last updated: 2026-12-01T14:29:13Z
+- Last pushed: 2026-12-04T05:46:30Z
 - Topics: azure, azure-resource-manager, terraform, terraform-provider
 
 ## Required manual review
