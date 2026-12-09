@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-09T01:02:46+00:00
+Updated: 2026-12-09T19:32:41+00:00
 
 ## Status counts
 
-- evidence_only: 103
+- evidence_only: 111
 
 ## Repository dossiers
 
@@ -105,9 +105,17 @@ Updated: 2026-12-09T01:02:46+00:00
 | asemigrationhelper-881263507 | evidence_only | [asemigrationhelper-881263507.md](asemigrationhelper-881263507.md) | [asemigrationhelper-881263507.yaml](asemigrationhelper-881263507.yaml) |
 | asteroid-557820422 | evidence_only | [asteroid-557820422.md](asteroid-557820422.md) | [asteroid-557820422.yaml](asteroid-557820422.yaml) |
 | atuniverse-152293606 | evidence_only | [atuniverse-152293606.md](atuniverse-152293606.md) | [atuniverse-152293606.yaml](atuniverse-152293606.yaml) |
+| automated-aegir-host-configuration-for-drupal-on-azure-vmss-401505826 | evidence_only | [automated-aegir-host-configuration-for-drupal-on-azure-vmss-401505826.md](automated-aegir-host-configuration-for-drupal-on-azure-vmss-401505826.md) | [automated-aegir-host-configuration-for-drupal-on-azure-vmss-401505826.yaml](automated-aegir-host-configuration-for-drupal-on-azure-vmss-401505826.yaml) |
 | automl-distributed-training-for-tabular-595350916 | evidence_only | [automl-distributed-training-for-tabular-595350916.md](automl-distributed-training-for-tabular-595350916.md) | [automl-distributed-training-for-tabular-595350916.yaml](automl-distributed-training-for-tabular-595350916.yaml) |
 | automl-vnext-preview-346187817 | evidence_only | [automl-vnext-preview-346187817.md](automl-vnext-preview-346187817.md) | [automl-vnext-preview-346187817.yaml](automl-vnext-preview-346187817.yaml) |
 | avdsessionhostreplacer-741428486 | evidence_only | [avdsessionhostreplacer-741428486.md](avdsessionhostreplacer-741428486.md) | [avdsessionhostreplacer-741428486.yaml](avdsessionhostreplacer-741428486.yaml) |
+| avere-143449454 | evidence_only | [avere-143449454.md](avere-143449454.md) | [avere-143449454.yaml](avere-143449454.yaml) |
+| averesdk-145904290 | evidence_only | [averesdk-145904290.md](averesdk-145904290.md) | [averesdk-145904290.yaml](averesdk-145904290.yaml) |
+| avnmpublicscripts-1012710282 | evidence_only | [avnmpublicscripts-1012710282.md](avnmpublicscripts-1012710282.md) | [avnmpublicscripts-1012710282.yaml](avnmpublicscripts-1012710282.yaml) |
+| azbulksetblobtier-358026969 | evidence_only | [azbulksetblobtier-358026969.md](azbulksetblobtier-358026969.md) | [azbulksetblobtier-358026969.yaml](azbulksetblobtier-358026969.yaml) |
+| azdatamaker-290825330 | evidence_only | [azdatamaker-290825330.md](azdatamaker-290825330.md) | [azdatamaker-290825330.yaml](azdatamaker-290825330.yaml) |
+| azfilesauthenticator-930796501 | evidence_only | [azfilesauthenticator-930796501.md](azfilesauthenticator-930796501.md) | [azfilesauthenticator-930796501.yaml](azfilesauthenticator-930796501.yaml) |
+| azfilesautovalidator-1250277126 | evidence_only | [azfilesautovalidator-1250277126.md](azfilesautovalidator-1250277126.md) | [azfilesautovalidator-1250277126.yaml](azfilesautovalidator-1250277126.yaml) |
 | aznfs-mount-582305699 | evidence_only | [aznfs-mount-582305699.md](aznfs-mount-582305699.md) | [aznfs-mount-582305699.yaml](aznfs-mount-582305699.yaml) |
 | azsmb-mount-1365298701 | evidence_only | [azsmb-mount-1365298701.md](azsmb-mount-1365298701.md) | [azsmb-mount-1365298701.yaml](azsmb-mount-1365298701.yaml) |
 | azverify-1198321564 | evidence_only | [azverify-1198321564.md](azverify-1198321564.md) | [azverify-1198321564.yaml](azverify-1198321564.yaml) |

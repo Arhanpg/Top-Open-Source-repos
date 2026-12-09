@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:16:40+00:00'
+evidence_fingerprint: 0e87b1b520b33d485593fce8708482c4c75acefbf8d205d67ca595a8c4d91ee6
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/ad_language_monitor
+  repository_id: 458273834
+  url: https://github.com/google/ad_language_monitor
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-29T15:28:23Z'
+  stars: 5
+  readme_url: https://github.com/google/ad_language_monitor/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ff34c8e3dfa98599e6ee6254cf30b8eacdceea98
+  manifest_paths:
+  - package.json
+  - appsscript/package.json
+  source_files_inspected:
+  - index.js
+  - appsscript/src/api.js
+  - appsscript/src/lib.js
+  - appsscript/webpack.gas.js
+  repository_tree:
+    status: captured
+    sha: b2d91a4c28e7c7dad8c9eb3f23e261f82ee78291
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This is not an officially supported Google product. It is a reference implementation.**'
+  why_used: '**This is not an officially supported Google product. It is a reference implementation.**'
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/polyfill'
+    - '@babel/preset-env'
+    - '@google-cloud/functions-framework'
+    - babel-loader
+    - copy-webpack-plugin
+    - eslint
+    - eslint-config-google
+    - express
+    - retext
+    - retext-equality
+    - vfile-reporter
+    - vfile-reporter-json
+    - webpack
+    - webpack-cli
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, appsscript/src/api.js,
+    appsscript/src/lib.js, appsscript/webpack.gas.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/ad_language_monitor/blob/main/README.md
+  path: README.md
+  blob_sha: ff34c8e3dfa98599e6ee6254cf30b8eacdceea98
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: dd41589041c207ba316857ca6ed9caa27697a4f6
+  retrieved: true
+- type: manifest
+  path: appsscript/package.json
+  blob_sha: 28689b1646bf7de006aa3607a549974bc90a435d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 7702
+- type: Git tree
+  status: captured
+  sha: b2d91a4c28e7c7dad8c9eb3f23e261f82ee78291
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: 55cd7d010e1ca984ff163936632cfd43fa966fc6
+  retrieved: true
+- type: source_file
+  path: appsscript/src/api.js
+  blob_sha: 9ae14570a7802ae5afbf49bf86ae93d23ab7d84e
+  retrieved: true
+- type: source_file
+  path: appsscript/src/lib.js
+  blob_sha: 8b78c1adc2631c282f547c7644f37026330ec682
+  retrieved: true
+- type: source_file
+  path: appsscript/webpack.gas.js
+  blob_sha: 2c3c4d5684c6f9ef83847cf109d76476d91aed4f
+  retrieved: true

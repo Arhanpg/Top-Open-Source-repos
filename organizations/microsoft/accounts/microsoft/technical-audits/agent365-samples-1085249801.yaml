@@ -1,0 +1,156 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:31:52+00:00'
+evidence_fingerprint: e7ad90a1bf814ce7f699952ef37f6a7b36ad02a46d89983a06a8c1fe2ba4b28e
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Agent365-Samples
+  repository_id: 1085249801
+  url: https://github.com/microsoft/Agent365-Samples
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T16:55:10Z'
+  stars: 114
+  readme_url: https://github.com/microsoft/Agent365-Samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 58d3e261d9045ae9f4ab646721305387e2943546
+  manifest_paths:
+  - python/observability-with-azure-monitor/pyproject.toml
+  - python/observability-with-langgraph/pyproject.toml
+  - python/observability-with-otlp/pyproject.toml
+  - scenarios/career-coach/package.json
+  - scenarios/chief-of-staff/package.json
+  - nodejs/autonomous/github-trending/package.json
+  source_files_inspected:
+  - nodejs/autonomous/github-trending/src/index.ts
+  - nodejs/claude/quickstart-before/src/index.ts
+  - nodejs/claude/sample-agent/src/index.ts
+  - nodejs/copilot-studio/sample-agent/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 441c0a86e862298afbcca2954b35c377c9015875
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains sample agents and prompts for building with the Microsoft Agent 365 SDK. The
+    Microsoft Agent 365 SDK extends the Microsoft 365 Agents SDK with enterprise-grade capabilities for building
+    sophisticated agents. It provides comprehensive tooling for observability, notifications, runtime utilities,
+    and development tools that help developers create production-ready agents for platforms including M365, Teams,
+    Copilot Studio, and Webchat.
+  why_used: This repository contains sample agents and prompts for building with the Microsoft Agent 365 SDK. The
+    Microsoft Agent 365 SDK extends the Microsoft 365 Agents SDK with enterprise-grade capabilities for building
+    sophisticated agents. It provides comprehensive tooling for observability, notifications, runtime utilities,
+    and development tools that help developers create production-ready agents for platforms including M365, Teams,
+    Copilot Studio, and Webchat.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/identity'
+    - '@azure/msal-node'
+    - '@microsoft/agents-a365-notifications'
+    - '@microsoft/agents-a365-runtime'
+    - '@microsoft/agents-a365-tooling'
+    - '@microsoft/agents-a365-tooling-extensions-openai'
+    - '@microsoft/agents-activity'
+    - '@microsoft/agents-hosting'
+    - '@microsoft/m365agentsplayground'
+    - '@microsoft/microsoft-graph-client'
+    - '@microsoft/opentelemetry'
+    - '@modelcontextprotocol/sdk'
+    - '@openai/agents'
+    - '@opentelemetry/resources'
+    - '@types/express'
+    - '@types/node'
+    - axios
+    - cron
+    - dotenv
+    - express
+    - isomorphic-fetch
+    - langchain-core
+    - langchain-openai
+    - langgraph
+    - microsoft-opentelemetry
+    - nodemon
+    - openai
+    - openai-agents
+    - opentelemetry-exporter-otlp-proto-http
+    - opentelemetry-sdk
+    - python-dotenv
+    - rimraf
+    - ts-node
+    - typescript
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nodejs/autonomous/github-trending/src/index.ts,
+    nodejs/claude/quickstart-before/src/index.ts, nodejs/claude/sample-agent/src/index.ts, nodejs/copilot-studio/sample-agent/src/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Agent365-Samples/blob/main/README.md
+  path: README.md
+  blob_sha: 58d3e261d9045ae9f4ab646721305387e2943546
+  retrieved: true
+- type: manifest
+  path: python/observability-with-azure-monitor/pyproject.toml
+  blob_sha: f7b74fad1b6a60489c7e8383d7dd07b022852db4
+  retrieved: true
+- type: manifest
+  path: python/observability-with-langgraph/pyproject.toml
+  blob_sha: d1256e29ff086c5333989d90fa17d2596d408ada
+  retrieved: true
+- type: manifest
+  path: python/observability-with-otlp/pyproject.toml
+  blob_sha: 96609d6474d2b3bc27c0a1ce265d0d84dae8d0b6
+  retrieved: true
+- type: manifest
+  path: scenarios/career-coach/package.json
+  blob_sha: 3b44b7b932ef5bee3f291b03ee18d6d5b84a7441
+  retrieved: true
+- type: manifest
+  path: scenarios/chief-of-staff/package.json
+  blob_sha: b0544791da0b773ec9e804af295d8c45cfc590ac
+  retrieved: true
+- type: manifest
+  path: nodejs/autonomous/github-trending/package.json
+  blob_sha: 033d5d5b15de995da332097e3e81718cb2f4a2f5
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 441c0a86e862298afbcca2954b35c377c9015875
+  truncated: false
+- type: source_file
+  path: nodejs/autonomous/github-trending/src/index.ts
+  blob_sha: 8368547cb87fcc12de56e9d28998fd1615272dbb
+  retrieved: true
+- type: source_file
+  path: nodejs/claude/quickstart-before/src/index.ts
+  blob_sha: add25d1924f5f1b537bec60dc03a5dc5d8d552e8
+  retrieved: true
+- type: source_file
+  path: nodejs/claude/sample-agent/src/index.ts
+  blob_sha: c396dd70d8988fb5eb8a5397c7f9c4bb97188cf9
+  retrieved: true
+- type: source_file
+  path: nodejs/copilot-studio/sample-agent/src/index.ts
+  blob_sha: d30e43b7606ed32b646c5aaa10f1227640f63e45
+  retrieved: true

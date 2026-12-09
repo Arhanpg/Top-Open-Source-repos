@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:20:56+00:00'
+evidence_fingerprint: 9a4aef6a9f3beab25fee4004a108766be52b5598540d6848b2b4a42fd51cee9f
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Upgrading-Your-AWS-SDK-for-Go-from-V1-to-V2-with-Amazon-Q
+  repository_id: 862932526
+  url: https://github.com/aws-samples/Upgrading-Your-AWS-SDK-for-Go-from-V1-to-V2-with-Amazon-Q
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-28T12:20:24Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/Upgrading-Your-AWS-SDK-for-Go-from-V1-to-V2-with-Amazon-Q/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 12f0fc60f582b7ab2c9557fd27692d3b2a1959a1
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - lambdafunction/main.go
+  - lib/dynamodb_stack.go
+  - go_sdk_amazon_q.go
+  - go_sdk_amazon_q_test.go
+  repository_tree:
+    status: captured
+    sha: 9b0ff5c0f092e6c4618912792033f5e688ccb687
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'To follow along with this tutorial, you should have the following prerequisites:'
+  why_used: 'To follow along with this tutorial, you should have the following prerequisites:'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Masterminds/semver/v3
+    - github.com/aws/aws-cdk-go/awscdk/v2
+    - github.com/aws/aws-lambda-go
+    - github.com/aws/aws-sdk-go
+    - github.com/aws/constructs-go/constructs/v10
+    - github.com/aws/jsii-runtime-go
+    - github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2
+    - github.com/cdklabs/awscdk-asset-kubectl-go/kubectlv20/v2
+    - github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv6/v2
+    - github.com/cdklabs/cdk-nag-go/cdknag/v2
+    - github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v36
+    - github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v38
+    - github.com/fatih/color
+    - github.com/jmespath/go-jmespath
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/yuin/goldmark
+    - golang.org/x/lint
+    - golang.org/x/mod
+    - golang.org/x/sys
+    - golang.org/x/tools
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambdafunction/main.go,
+    lib/dynamodb_stack.go, go_sdk_amazon_q.go, go_sdk_amazon_q_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Upgrading-Your-AWS-SDK-for-Go-from-V1-to-V2-with-Amazon-Q/blob/main/README.md
+  path: README.md
+  blob_sha: 12f0fc60f582b7ab2c9557fd27692d3b2a1959a1
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: a589e451c9c22a58a7faa73b7a5b31d4986fa71d
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: eac17c35103aa3499dd65660f36a902d21d742da
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 9b0ff5c0f092e6c4618912792033f5e688ccb687
+  truncated: false
+- type: source_file
+  path: lambdafunction/main.go
+  blob_sha: b2fd6002c93064610701306372c637d8592a53e8
+  retrieved: true
+- type: source_file
+  path: lib/dynamodb_stack.go
+  blob_sha: 88c3e40b0ef2db17e85152ccd0c93a341fa4f017
+  retrieved: true
+- type: source_file
+  path: go_sdk_amazon_q.go
+  blob_sha: 6bd2a898828ce7bd238c46fe14ab6ddc061d80a2
+  retrieved: true
+- type: source_file
+  path: go_sdk_amazon_q_test.go
+  blob_sha: 6a01f999b8e1263795118d276211122a493dbda4
+  retrieved: true

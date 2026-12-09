@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:25:12+00:00'
+evidence_fingerprint: 51089468fbaf9a2c8c9543ebb122c15bd436eecb9ae7ad7778e179f21e7e9d60
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Agent-Policy-Author
+  repository_id: 1402489311
+  url: https://github.com/microsoft/Agent-Policy-Author
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T15:17:34Z'
+  stars: 1
+  readme_url: https://github.com/microsoft/Agent-Policy-Author/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7a0e6bc6db71c8ba2158222103cdbb1882195d49
+  manifest_paths:
+  - pyproject.toml
+  - examples/incident-response-agent/pyproject.toml
+  source_files_inspected:
+  - src/policy_authoring/__main__.py
+  - src/policy_authoring/cli.py
+  - src/policy_authoring/__init__.py
+  - src/policy_authoring/adapters/__init__.py
+  repository_tree:
+    status: captured
+    sha: 2af418ac8ea257b57068937bd392c5824276fcdf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Agent Policy Author is an open-source, local CLI for authoring portable authorization policies for tool-using
+    agents. It statically analyzes an application, inventories agent actions, drafts editable canonical policies,
+    generates behavioral tests, records human review evidence, and compiles the reviewed policy to multiple enforcement
+    targets.
+  why_used: Agent Policy Author is an open-source, local CLI for authoring portable authorization policies for tool-using
+    agents. It statically analyzes an application, inventories agent actions, drafts editable canonical policies,
+    generates behavioral tests, records human review evidence, and compiles the reviewed policy to multiple enforcement
+    targets.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - jsonschema
+    - pydantic
+    - pyyaml
+    - textual
+    - tree-sitter
+    - tree-sitter-typescript
+    - tree-sitter-yaml
+    - typer
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/policy_authoring/__main__.py,
+    src/policy_authoring/cli.py, src/policy_authoring/__init__.py, src/policy_authoring/adapters/__init__.py'
+  setup_and_usage:
+  - 'Installation: Agent Policy Author supports Python 3.11 through 3.13.'
+  - 'Run without a persistent installation: uvx --from "git+https://github.com/microsoft/Agent-Policy-Author.git"'
+  - 'Quick start: The recommended workflow starts with workbench.'
+  - 'Quick start: policy-author workbench C:\src\my-agent'
+  - 'Quick start: On the first run, this creates C:\src\my-agent\.agent-policy, statically'
+  - 'Quick start: discovers actions, drafts canonical policies and tests, runs the canonical test'
+  - 'Quick start: suite, and opens a full-screen terminal workbench. The workbench is the primary'
+  - 'Quick start: - select a policy by clicking it in the left navigator or using the keyboard;'
+  limitations:
+  - 'Security and governance boundaries: The product uses these boundaries:'
+  - 'Security and governance boundaries: - source discovery is static, bounded, and non-executing;'
+  - 'Security and governance boundaries: - YAML input uses safe loading followed by strict model validation;'
+  - 'Security and governance boundaries: - generated artifact paths are resolved beneath configured roots;'
+  - 'Security and governance boundaries: - context attributes declare whether their source is authenticated,'
+  - 'Security and governance boundaries: resolver-provided, workflow-provided, model-provided, or untrusted;'
+  - 'Security and governance boundaries: - policy generation begins in needs_review;'
+  - 'Security and governance boundaries: - normal compilation requires current approval and test evidence;'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Agent-Policy-Author/blob/main/README.md
+  path: README.md
+  blob_sha: 7a0e6bc6db71c8ba2158222103cdbb1882195d49
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: ac131e72591b7dd98782cb9d886f3be145aa7567
+  retrieved: true
+- type: manifest
+  path: examples/incident-response-agent/pyproject.toml
+  blob_sha: 4cd9511198c3dcc3256c609f0bfc0205b943ec01
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 2af418ac8ea257b57068937bd392c5824276fcdf
+  truncated: false
+- type: source_file
+  path: src/policy_authoring/__main__.py
+  blob_sha: 6135668893fad388a99bee111bec9377eabc133a
+  retrieved: true
+- type: source_file
+  path: src/policy_authoring/cli.py
+  blob_sha: cd36397c97bbf793c0e3f5ae2cb70fd3a8eb6e4c
+  retrieved: true
+- type: source_file
+  path: src/policy_authoring/__init__.py
+  blob_sha: eb81854cad153c78a219de3d0a7eeca20a218a3c
+  retrieved: true
+- type: source_file
+  path: src/policy_authoring/adapters/__init__.py
+  blob_sha: 74152820e1472c27838a3ee51316ca90a7cd9c6d
+  retrieved: true

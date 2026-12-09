@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:41:06+00:00
+- Generated: 2026-12-09T19:28:08+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, Gemfile, Makefile, package.json
 - Sampled source files: _plugins/convert-header.rb, _plugins/liquid-in-yaml.rb, _plugins/packages.rb, assets/blog/improving-usability-of-c-libraries-in-swift/webgpu_apinotes.swift
 - Git tree state: captured
-- Evidence fingerprint: 42dd1b75fe2de86914d461bc16fce6bebf856b7103f6fc8f9e40d9c7d4a978af
+- Evidence fingerprint: 0b8c1d8ff156d845c421e4cbc5b79659ba7b52b2d177d69b3d9c0ff082e5e711
 
 ## Unverified / unknown
 

@@ -1,0 +1,191 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:31:04+00:00'
+evidence_fingerprint: 537e3cea2bf3983481faff8686f5e95b6237a7310dae79883063753587fa449f
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-kinesis-client-ruby
+  repository_id: 27615980
+  url: https://github.com/awslabs/amazon-kinesis-client-ruby
+  description: A Ruby interface for the Amazon Kinesis Client Library. Allows developers to easily create robust
+    application to process Amazon Kinesis streams in Ruby.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-23T22:14:03Z'
+  stars: 148
+  readme_url: https://github.com/awslabs/amazon-kinesis-client-ruby/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3a832a10ebc6af15511834df204dd525f659fa53
+  manifest_paths:
+  - Gemfile
+  - pom.xml
+  source_files_inspected:
+  - lib/aws/kclrb.rb
+  - lib/aws/kclrb/checkpointer.rb
+  - lib/aws/kclrb/io_proxy.rb
+  - lib/aws/kclrb/kcl_process.rb
+  repository_tree:
+    status: captured
+    sha: 31949441b81a037ac1ac095211e10a200d800fd8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This package provides an interface to the Amazon Kinesis Client Library''s (KCL) [MultiLangDaemon][multi-lang-daemon]
+    for the Ruby language. Developers can use the [Amazon KCL][amazon-kcl] to build distributed applications that
+    process streaming data reliably at scale. The [Amazon KCL][amazon-kcl] takes care of many of the complex tasks
+    associated with distributed computing, such as load-balancing across multiple instances, responding to instance
+    failures, checkpointing processed records, and reacting to changes in stream volume. This package wraps and
+    manages the interaction with the [MultiLangDaemon][multi-lang-daemon] which is part of the [Amazon KCL for Java][amazon-kcl-github]
+    so that developers can focus on implementing their record processor executable. A record processor in Ruby typically
+    looks something like:'
+  why_used: A Ruby interface for the Amazon Kinesis Client Library. Allows developers to easily create robust application
+    to process Amazon Kinesis streams in Ruby.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-kinesis-client
+    - amazon-kinesis-client-multilang
+    - animal-sniffer-annotations
+    - annotations
+    - apache-client
+    - arns
+    - auth
+    - aws-cbor-protocol
+    - aws-core
+    - aws-java-sdk-sts
+    - aws-json-protocol
+    - aws-query-protocol
+    - checker-qual
+    - checksums
+    - checksums-spi
+    - cloudwatch
+    - commons-beanutils
+    - commons-codec
+    - commons-collections
+    - commons-collections4
+    - commons-io
+    - commons-lang3
+    - commons-logging
+    - dynamodb
+    - dynamodb-enhanced
+    - dynamodb-lock-client
+    - endpoints-spi
+    - error_prone_annotations
+    - eventstream
+    - flow
+    - guava
+    - http-auth
+    - http-auth-aws
+    - http-auth-aws-eventstream
+    - http-auth-spi
+    - http-client-spi
+    - httpclient
+    - httpcore
+    - identity-spi
+    - ion-java
+    - j2objc-annotations
+    - jackson-annotations
+    - jackson-core
+    - jackson-databind
+    - jackson-dataformat-cbor
+    - jcommander
+    - joda-time
+    - json-utils
+    - jsr305
+    - kinesis
+    - logback-classic
+    - logback-core
+    - metrics-spi
+    - netty-buffer
+    - netty-codec
+    - netty-codec-base
+    - netty-codec-http
+    - netty-codec-http2
+    - netty-common
+    - netty-handler
+    - netty-nio-client
+    - netty-reactive-streams
+    - netty-reactive-streams-http
+    - netty-resolver
+    - netty-transport
+    - netty-transport-native-epoll
+    - netty-transport-native-unix-common
+    - opentelemetry-api
+    - opentelemetry-common
+    - opentelemetry-context
+    - profiles
+    - protobuf-java
+    - protocol-core
+    - reactive-streams
+    - regions
+    - retries
+    - retries-spi
+    - rxjava
+    - schema-registry-serde
+    - sdk-core
+    - slf4j-api
+    - smithy-rpcv2-protocol
+    - sts
+    - third-party-jackson-core
+    - third-party-jackson-dataformat-cbor
+    - utils
+    - utils-lite
+    build_and_package_tools:
+    - Bundler manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/aws/kclrb.rb,
+    lib/aws/kclrb/checkpointer.rb, lib/aws/kclrb/io_proxy.rb, lib/aws/kclrb/kcl_process.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-kinesis-client-ruby/blob/master/README.md
+  path: README.md
+  blob_sha: 3a832a10ebc6af15511834df204dd525f659fa53
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 1291498971d7aacd4e725c920b4435235d7484c8
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: e698242e66c7c6f5c03b5f2b783e64380a00a789
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 31694
+- type: Git tree
+  status: captured
+  sha: 31949441b81a037ac1ac095211e10a200d800fd8
+  truncated: false
+- type: source_file
+  path: lib/aws/kclrb.rb
+  blob_sha: 3cf534ad90acdc1e82d2a9cfa8180e0ecaf977c0
+  retrieved: true
+- type: source_file
+  path: lib/aws/kclrb/checkpointer.rb
+  blob_sha: b9296d177e4fb8e8adf846b4a2eb3d6a2c34cdea
+  retrieved: true
+- type: source_file
+  path: lib/aws/kclrb/io_proxy.rb
+  blob_sha: ec0cffcd8ffca072698f11b9e1ee82ba41dd9eb1
+  retrieved: true
+- type: source_file
+  path: lib/aws/kclrb/kcl_process.rb
+  blob_sha: 9811a02e632d89d2b67d56db63d3a5c8d6caa116
+  retrieved: true

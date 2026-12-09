@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:26:39+00:00'
+evidence_fingerprint: 0fd88bb38439a8e8615c1f78efe370c3ece3f19275fa152d30458fe1bca30876
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-cloudsql-native-mysql-eclipselink-jpa-demo-java
+  repository_id: 11293964
+  url: https://github.com/GoogleCloudPlatform/appengine-cloudsql-native-mysql-eclipselink-jpa-demo-java
+  description: 'Native MySQL Connections from App Engine (Java) '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-01-08T23:04:13Z'
+  stars: 5
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-cloudsql-native-mysql-eclipselink-jpa-demo-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f69ddc3b4440ad994e82b7ff5703c0eaf06a36e8
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/google/appengine/demos/EclipselinkJpaServlet.java
+  - src/main/java/com/google/appengine/demos/Greeting.java
+  repository_tree:
+    status: captured
+    sha: 808e687c6477da9e806183809ef3cd1a22d6a863
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo contains an example program that shows how to use EcliseLink JPA with native MySQL connections
+    to connect from Google App Engine to Google Cloud SQL both in development mode and on App Engine.
+  why_used: Native MySQL Connections from App Engine (Java)
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - appengine-api-1.0-sdk
+    - appengine-api-stubs
+    - appengine-maven-plugin
+    - appengine-testing
+    - jstl
+    - maven-compiler-plugin
+    - maven-war-plugin
+    - mysql-connector-java
+    - native-mysql-eclipselink-jpa
+    - org.eclipse.persistence.jpa
+    - servlet-api
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/appengine/demos/EclipselinkJpaServlet.java,
+    src/main/java/com/google/appengine/demos/Greeting.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-cloudsql-native-mysql-eclipselink-jpa-demo-java/blob/master/README.md
+  path: README.md
+  blob_sha: f69ddc3b4440ad994e82b7ff5703c0eaf06a36e8
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 7af6947edc4313b0925a2152d1d62aaa70e244dd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 4163
+- type: Git tree
+  status: captured
+  sha: 808e687c6477da9e806183809ef3cd1a22d6a863
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/appengine/demos/EclipselinkJpaServlet.java
+  blob_sha: 93c1030cc89b55eda62f93921e01c70d7607969f
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/appengine/demos/Greeting.java
+  blob_sha: 6f9a14d12cf40e91ed93bc7662cb13e58e3661ba
+  retrieved: true

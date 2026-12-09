@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:30:33+00:00'
+evidence_fingerprint: 5ecf2a63cd8f703a3dbd7838fcc527d449bdb9b339d9369f570ed13d11090997
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cloudformation-snowflake-resource-providers
+  repository_id: 505581661
+  url: https://github.com/aws-ia/cloudformation-snowflake-resource-providers
+  description: SnowFlake CFN Registry resource
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-07T22:16:10Z'
+  stars: 6
+  readme_url: https://github.com/aws-ia/cloudformation-snowflake-resource-providers/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8b044d14d3193a4249d230aaab699f3571345447
+  manifest_paths:
+  - package.json
+  - Snowflake-Common/package.json
+  - Snowflake-Database-Database/package.json
+  - Snowflake-Database-Grant/package.json
+  - Snowflake-Role-Grant/package.json
+  - Snowflake-Role-Role/package.json
+  source_files_inspected:
+  - Snowflake-Common/src/abstract-base-resource.ts
+  - Snowflake-Common/src/abstract-snowflake-resource.ts
+  - Snowflake-Common/src/snowflake-client.ts
+  - Snowflake-Common/src/util.ts
+  repository_tree:
+    status: captured
+    sha: 027b73fa2cbba0240d7e2c8deb7676e40f1de5c7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This collection of [AWS CloudFormation resource types][1] allow Snowflake to be controlled using [AWS
+    CloudFormation][2].
+  why_used: SnowFlake CFN Registry resource
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@amazon-web-services-cloudformation/cloudformation-cli-typescript-lib'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/snowflake-sdk'
+    - aws-sdk
+    - axios
+    - class-transformer
+    - jest
+    - snowflake-sdk
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Snowflake-Common/src/abstract-base-resource.ts,
+    Snowflake-Common/src/abstract-snowflake-resource.ts, Snowflake-Common/src/snowflake-client.ts, Snowflake-Common/src/util.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cloudformation-snowflake-resource-providers/blob/main/README.md
+  path: README.md
+  blob_sha: 8b044d14d3193a4249d230aaab699f3571345447
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 647b16b1c7448ef1a1b5263f2f53d69bcd307a98
+  retrieved: true
+- type: manifest
+  path: Snowflake-Common/package.json
+  blob_sha: 226d7a154a65a4cb6b6c247c5d6489f6a3207987
+  retrieved: true
+- type: manifest
+  path: Snowflake-Database-Database/package.json
+  blob_sha: 7bd558309d61f835107c2316df7356819690e59c
+  retrieved: true
+- type: manifest
+  path: Snowflake-Database-Grant/package.json
+  blob_sha: c4c8002a5f4f68ac83f650eb54424f12ec58eb8a
+  retrieved: true
+- type: manifest
+  path: Snowflake-Role-Grant/package.json
+  blob_sha: 9ff6674906073d1f4a1f74b778c5be91409c3176
+  retrieved: true
+- type: manifest
+  path: Snowflake-Role-Role/package.json
+  blob_sha: 01e1d376425deabe2c1256ff29960ff56d7b7b13
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 79471
+    Shell: 12090
+    Python: 1072
+    JavaScript: 232
+- type: Git tree
+  status: captured
+  sha: 027b73fa2cbba0240d7e2c8deb7676e40f1de5c7
+  truncated: false
+- type: source_file
+  path: Snowflake-Common/src/abstract-base-resource.ts
+  blob_sha: b3b7f77372f86e64588db9cc5cb6d9683c110b54
+  retrieved: true
+- type: source_file
+  path: Snowflake-Common/src/abstract-snowflake-resource.ts
+  blob_sha: 3d56fb105dd906c0dbbdc6cfa3937d937506468e
+  retrieved: true
+- type: source_file
+  path: Snowflake-Common/src/snowflake-client.ts
+  blob_sha: de3f11a03e8406dfd64e2da16ffa969f4f7a0b41
+  retrieved: true
+- type: source_file
+  path: Snowflake-Common/src/util.ts
+  blob_sha: 32300ac431d7368283097fcea97e3d36c3410425
+  retrieved: true

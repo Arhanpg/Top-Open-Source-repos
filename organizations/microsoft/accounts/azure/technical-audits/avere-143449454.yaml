@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:15:04+00:00'
+evidence_fingerprint: 6148065bc1603c14959f582bb05851e03e30e13553b74cff5f2317251e20424f
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Avere
+  repository_id: 143449454
+  url: https://github.com/Azure/Avere
+  description: Avere vFXT resources for an enterprise-scale NFS clustered file system built for the cloud.
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-14T16:36:19Z'
+  stars: 69
+  readme_url: https://github.com/Azure/Avere/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ff4030115b229b123d9caacda7d3f687c6f90ede
+  manifest_paths:
+  - go.mod
+  - test/requirements.txt
+  - src/terraform/providers/docker/Dockerfile
+  - src/terraform/providers/terraform-provider-avere/go.mod
+  source_files_inspected:
+  - src/go/cmd/blobuploader/main.go
+  - src/go/cmd/cachewarmer/cachewarmer-jobsubmitter/main.go
+  - src/go/cmd/cachewarmer/cachewarmer-manager/main.go
+  - src/go/cmd/cachewarmer/cachewarmer-worker/main.go
+  repository_tree:
+    status: captured
+    sha: 294bf9bc48ba317b0fa6f7ed3afd387c34b9d4c5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Avere vFXT is an enterprise-scale clustered file system built for the cloud. It provides scalability,
+    flexibility, and easy access to data stored in the cloud, in a datacenter, or both. High-performance computing
+    workloads are supported with automatic hot data caching close to Azure Compute resources. To learn more please
+    visit the Avere vFXT documentation page.
+  why_used: Avere vFXT resources for an enterprise-scale NFS clustered file system built for the cloud.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Go
+    - Shell
+    - Python
+    - PowerShell
+    - Smarty
+    - C#
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - azure.cosmosdb.table
+    - azure.mgmt.network
+    - azure.mgmt.resource
+    - azure.mgmt.storage
+    - azure.mgmt.subscription
+    - fabric
+    - github.com/Azure/azure-amqp-common-go/v3
+    - github.com/Azure/azure-event-hubs-go/v3
+    - github.com/Azure/azure-pipeline-go
+    - github.com/Azure/azure-sdk-for-go
+    - github.com/Azure/azure-storage-blob-go
+    - github.com/Azure/azure-storage-queue-go
+    - github.com/Azure/go-autorest/autorest
+    - github.com/Azure/go-autorest/autorest/azure/auth
+    - github.com/Azure/go-autorest/autorest/to
+    - github.com/google/uuid
+    - github.com/hashicorp/terraform-plugin-sdk/v2
+    - golang.org/x/crypto
+    - pytest
+    - scp
+    - sshtunnel
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/go/cmd/blobuploader/main.go,
+    src/go/cmd/cachewarmer/cachewarmer-jobsubmitter/main.go, src/go/cmd/cachewarmer/cachewarmer-manager/main.go,
+    src/go/cmd/cachewarmer/cachewarmer-worker/main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Avere/blob/main/README.md
+  path: README.md
+  blob_sha: ff4030115b229b123d9caacda7d3f687c6f90ede
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 5946737a1bfe359e728da5d18258862000becd64
+  retrieved: true
+- type: manifest
+  path: test/requirements.txt
+  blob_sha: 99c0636ee15bb93e2fb867e3b515cbb772985a75
+  retrieved: true
+- type: manifest
+  path: src/terraform/providers/docker/Dockerfile
+  blob_sha: 314d9ca7f994af38aa4742b3cdcc2aba4f07cd4c
+  retrieved: true
+- type: manifest
+  path: src/terraform/providers/terraform-provider-avere/go.mod
+  blob_sha: 27221b1fb8c6b2a1e65bb57d9936cf34cd9e5907
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 1129048
+    Go: 590787
+    Shell: 290055
+    Python: 139352
+    PowerShell: 96578
+    Smarty: 7343
+    C#: 1882
+    Dockerfile: 890
+- type: Git tree
+  status: captured
+  sha: 294bf9bc48ba317b0fa6f7ed3afd387c34b9d4c5
+  truncated: false
+- type: source_file
+  path: src/go/cmd/blobuploader/main.go
+  blob_sha: 85c303668f7a25524da7f00756cc25af8c7863bb
+  retrieved: true
+- type: source_file
+  path: src/go/cmd/cachewarmer/cachewarmer-jobsubmitter/main.go
+  blob_sha: 47f9d83d898044e2838fb78e38a08b812c258fde
+  retrieved: true
+- type: source_file
+  path: src/go/cmd/cachewarmer/cachewarmer-manager/main.go
+  blob_sha: a979c9572dfaa58f52a52ce47c96c93ce11d46e3
+  retrieved: true
+- type: source_file
+  path: src/go/cmd/cachewarmer/cachewarmer-worker/main.go
+  blob_sha: 4a2341000a2f24bf3cfb7fc9bb148c65f02cc3dd
+  retrieved: true

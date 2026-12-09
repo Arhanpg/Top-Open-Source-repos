@@ -1,0 +1,159 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:07:20+00:00'
+evidence_fingerprint: 50559486435a9080b7f598321880b5f99950300c487a6849919831a9c6e902f0
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-kinesis-agent
+  repository_id: 43982659
+  url: https://github.com/awslabs/amazon-kinesis-agent
+  description: 'Continuously monitors a set of log files  and sends new data to the Amazon Kinesis Stream and Amazon
+    Kinesis Firehose in near-real-time. '
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T00:52:25Z'
+  stars: 372
+  readme_url: https://github.com/awslabs/amazon-kinesis-agent/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5d63aa4ed3828502933bb1f10b7659526cdbeec4
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/com/amazon/kinesis/streaming/agent/Agent.java
+  - src/com/amazon/kinesis/streaming/agent/AgentAWSCredentialsProvider.java
+  - src/com/amazon/kinesis/streaming/agent/AgentAWSCredentialsProviderChain.java
+  - src/com/amazon/kinesis/streaming/agent/AgentContext.java
+  repository_tree:
+    status: captured
+    sha: 3b5b81231528acce4c3a8b2fe4caa53d45132707
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The **Amazon Kinesis Agent** is a stand-alone Java software application that offers an easier way to
+    collect and ingest data into [Amazon Kinesis][kinesis] services, including [Amazon Kinesis Streams][kinesis-stream]
+    and [Amazon Kinesis Firehose][kinesis-firehose].
+  why_used: Continuously monitors a set of log files  and sends new data to the Amazon Kinesis Stream and Amazon
+    Kinesis Firehose in near-real-time.
+  core_features:
+  - name: Monitors file patterns and sends new data records to delivery streams
+    description: Monitors file patterns and sends new data records to delivery streams
+    evidence:
+    - README.md#Features
+  - name: Handles file rotation, checkpointing, and retry upon failure
+    description: Handles file rotation, checkpointing, and retry upon failure
+    evidence:
+    - README.md#Features
+  - name: Delivers all data in a reliable, timely, and simpler manner
+    description: Delivers all data in a reliable, timely, and simpler manner
+    evidence:
+    - README.md#Features
+  - name: Emits Amazon CloudWatch metrics to help you better monitor and troubleshoot the streaming process
+    description: Emits Amazon CloudWatch metrics to help you better monitor and troubleshoot the streaming process
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-kinesis-agent
+    - aws-java-sdk-cloudwatch
+    - aws-java-sdk-core
+    - aws-java-sdk-ec2
+    - aws-java-sdk-kinesis
+    - aws-java-sdk-sts
+    - commons-cli
+    - commons-codec
+    - commons-lang3
+    - commons-logging-adapters
+    - commons-logging-api
+    - guava
+    - httpclient
+    - httpclient-cache
+    - httpcore
+    - httpcore-ab
+    - httpcore-nio
+    - httpmime
+    - jackson-annotations
+    - jackson-core
+    - jackson-databind
+    - jackson-dataformat-cbor
+    - jcommander
+    - joda-time
+    - jsr305
+    - log4j
+    - log4j-1.2-api
+    - log4j-core
+    - log4j-slf4j-impl
+    - lombok
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - mockito-all
+    - slf4j-api
+    - sqlite-jdbc
+    - testng
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/com/amazon/kinesis/streaming/agent/Agent.java,
+    src/com/amazon/kinesis/streaming/agent/AgentAWSCredentialsProvider.java, src/com/amazon/kinesis/streaming/agent/AgentAWSCredentialsProviderChain.java,
+    src/com/amazon/kinesis/streaming/agent/AgentContext.java'
+  setup_and_usage:
+  - 'Getting started: 1. **Sign up for AWS** &mdash; Before you begin, you need an AWS account. For more information
+    about creating an AWS account and retrieving your AWS credentials, see [AWS Account and Credentials][docs-signup]
+    in the AWS SDK for Java Developer Guide.'
+  - 'Getting started: 2. **Sign up for Amazon Kinesis** &mdash; Go to the Amazon Kinesis console to sign up for
+    the service and create a Amazon Kinesis stream or Firehose delivery stream. For more information, see [Create
+    an Amazon Kinesis Stream][kinesis-stream-create] in the *Amazon Kinesis Streams Developer Guide* or [Create
+    an Amazon Kinesis Firehose Delivery Stream'
+  - 'Getting started: 3. **Minimum requirements** &mdash; To start the Amazon Kinesis Agent, you need **Java 1.7+**.'
+  - 'Getting started: 4. **Using the Amazon Kinesis Agent** &mdash; For more information about using the Amazon
+    Kinesis Agent to deliver data to Streams and Firehose, see [Writing to Amazon Kinesis with Agents][kinesis-stream-agent-guide]
+    and [Writing to Delivery Streams with Agents][kinesis-firehose-agent-guide].'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-kinesis-agent/blob/master/README.md
+  path: README.md
+  blob_sha: 5d63aa4ed3828502933bb1f10b7659526cdbeec4
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 459d9d00f1b3c24dabce552bfba95d367bb8bc57
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1056533
+    Shell: 28053
+- type: Git tree
+  status: captured
+  sha: 3b5b81231528acce4c3a8b2fe4caa53d45132707
+  truncated: false
+- type: source_file
+  path: src/com/amazon/kinesis/streaming/agent/Agent.java
+  blob_sha: 430027434b3317f68bcec92b99894b6fe0eb2eed
+  retrieved: true
+- type: source_file
+  path: src/com/amazon/kinesis/streaming/agent/AgentAWSCredentialsProvider.java
+  blob_sha: aaa27310f48552d555ee2b41baefc7e0ff876f8f
+  retrieved: true
+- type: source_file
+  path: src/com/amazon/kinesis/streaming/agent/AgentAWSCredentialsProviderChain.java
+  blob_sha: 5a834fff23f9462551ae79b91dfb8d64f13ec2a8
+  retrieved: true
+- type: source_file
+  path: src/com/amazon/kinesis/streaming/agent/AgentContext.java
+  blob_sha: 711727d483e4817ebbcb047323478673c998bab2
+  retrieved: true

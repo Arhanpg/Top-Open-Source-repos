@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:11:44+00:00'
+evidence_fingerprint: 7afc5470145fb6d43f8e5b7a6e06c9770275ce87ecf718e3d7847aa59d90a6c8
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/crank
+  repository_id: 257738951
+  url: https://github.com/dotnet/crank
+  description: Benchmarking infrastructure for applications
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T00:23:00Z'
+  stars: 1079
+  readme_url: https://github.com/dotnet/crank/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b381a5de8d260d42a524e745cef480dea1a8b827
+  manifest_paths:
+  - docker/agent/Dockerfile
+  source_files_inspected:
+  - src/Microsoft.Crank.Agent/CGroup.cs
+  - src/Microsoft.Crank.Agent/CGroupV1.cs
+  - src/Microsoft.Crank.Agent/CGroupV2.cs
+  - src/Microsoft.Crank.Agent/CompositeRelayServer.cs
+  repository_tree:
+    status: captured
+    sha: 7de961f16fd52a52768e7c4dfa6975fcca9de0a5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Crank is the benchmarking infrastructure used by the .NET team to run benchmarks including (but not limited
+    to) scenarios from the TechEmpower Web Framework Benchmarks.
+  why_used: Benchmarking infrastructure for applications
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Shell
+    - Python
+    - CMake
+    - Dockerfile
+    - JavaScript
+    - Batchfile
+    - Lua
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Microsoft.Crank.Agent/CGroup.cs,
+    src/Microsoft.Crank.Agent/CGroupV1.cs, src/Microsoft.Crank.Agent/CGroupV2.cs, src/Microsoft.Crank.Agent/CompositeRelayServer.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/crank/blob/main/README.md
+  path: README.md
+  blob_sha: b381a5de8d260d42a524e745cef480dea1a8b827
+  retrieved: true
+- type: manifest
+  path: docker/agent/Dockerfile
+  blob_sha: b1f9fd868bdd902e58baae4f8b51c338dd9e96e5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1333502
+    PowerShell: 186367
+    Shell: 149913
+    Python: 17004
+    CMake: 15442
+    Dockerfile: 4770
+    JavaScript: 3240
+    Batchfile: 854
+    Lua: 191
+- type: Git tree
+  status: captured
+  sha: 7de961f16fd52a52768e7c4dfa6975fcca9de0a5
+  truncated: false
+- type: source_file
+  path: src/Microsoft.Crank.Agent/CGroup.cs
+  blob_sha: 1d71d6e1d0b9e71726582ae13e50e3f6a73d90fe
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Crank.Agent/CGroupV1.cs
+  blob_sha: c70d2d392d68ef6a0232470051aefb6ff7b80c25
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Crank.Agent/CGroupV2.cs
+  blob_sha: cc3ab3f9476d2029f3a2fd66238c0c417a7082b8
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Crank.Agent/CompositeRelayServer.cs
+  blob_sha: 22a77651866a9e76dfddd82ea0e0e62e54078dc9
+  retrieved: true

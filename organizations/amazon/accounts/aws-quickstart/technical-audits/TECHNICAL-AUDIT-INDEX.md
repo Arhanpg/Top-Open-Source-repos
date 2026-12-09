@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-12-09T01:02:51+00:00
+Updated: 2026-12-09T19:32:43+00:00
 
 ## Status counts
 
-- evidence_only: 141
+- evidence_only: 149
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -154,3 +154,11 @@ Updated: 2026-12-09T01:02:51+00:00
 | quickstart-sios-datakeeper-78595648 | evidence_only | [quickstart-sios-datakeeper-78595648.md](quickstart-sios-datakeeper-78595648.md) | [quickstart-sios-datakeeper-78595648.yaml](quickstart-sios-datakeeper-78595648.yaml) |
 | quickstart-sios-protection-suite-137371248 | evidence_only | [quickstart-sios-protection-suite-137371248.md](quickstart-sios-protection-suite-137371248.md) | [quickstart-sios-protection-suite-137371248.yaml](quickstart-sios-protection-suite-137371248.yaml) |
 | quickstart-snyk-security-250379589 | evidence_only | [quickstart-snyk-security-250379589.md](quickstart-snyk-security-250379589.md) | [quickstart-snyk-security-250379589.yaml](quickstart-snyk-security-250379589.yaml) |
+| quickstart-solace-pubsubplus-92192431 | evidence_only | [quickstart-solace-pubsubplus-92192431.md](quickstart-solace-pubsubplus-92192431.md) | [quickstart-solace-pubsubplus-92192431.yaml](quickstart-solace-pubsubplus-92192431.yaml) |
+| quickstart-splunk-enterprise-79591397 | evidence_only | [quickstart-splunk-enterprise-79591397.md](quickstart-splunk-enterprise-79591397.md) | [quickstart-splunk-enterprise-79591397.yaml](quickstart-splunk-enterprise-79591397.yaml) |
+| quickstart-starrocks-starrocks-505590359 | evidence_only | [quickstart-starrocks-starrocks-505590359.md](quickstart-starrocks-starrocks-505590359.md) | [quickstart-starrocks-starrocks-505590359.yaml](quickstart-starrocks-starrocks-505590359.yaml) |
+| quickstart-sudo-consultants-serverless-wordpress-394674135 | evidence_only | [quickstart-sudo-consultants-serverless-wordpress-394674135.md](quickstart-sudo-consultants-serverless-wordpress-394674135.md) | [quickstart-sudo-consultants-serverless-wordpress-394674135.yaml](quickstart-sudo-consultants-serverless-wordpress-394674135.yaml) |
+| quickstart-superwerker-329356552 | evidence_only | [quickstart-superwerker-329356552.md](quickstart-superwerker-329356552.md) | [quickstart-superwerker-329356552.yaml](quickstart-superwerker-329356552.yaml) |
+| quickstart-tableau-sagemaker-317697083 | evidence_only | [quickstart-tableau-sagemaker-317697083.md](quickstart-tableau-sagemaker-317697083.md) | [quickstart-tableau-sagemaker-317697083.yaml](quickstart-tableau-sagemaker-317697083.yaml) |
+| quickstart-tableau-server-73863986 | evidence_only | [quickstart-tableau-server-73863986.md](quickstart-tableau-server-73863986.md) | [quickstart-tableau-server-73863986.yaml](quickstart-tableau-server-73863986.yaml) |
+| quickstart-taosdata-tdengine-enterprise-596299472 | evidence_only | [quickstart-taosdata-tdengine-enterprise-596299472.md](quickstart-taosdata-tdengine-enterprise-596299472.md) | [quickstart-taosdata-tdengine-enterprise-596299472.yaml](quickstart-taosdata-tdengine-enterprise-596299472.yaml) |

@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:16:48+00:00'
+evidence_fingerprint: d6de0509eea73881bf821f9c2e41a5e21b5b14c884cc5fc1fe2d71d9c255f7ca
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-cloud-demo-portal
+  repository_id: 387629441
+  url: https://github.com/GoogleCloudPlatform/appengine-cloud-demo-portal
+  description: Cloud Demo Portal is an App Engine web application which has small demos.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-01T00:38:12Z'
+  stars: 13
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-cloud-demo-portal/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 27511431aabece02a0642efa7bfcedb134cf685e
+  manifest_paths:
+  - api/go.mod
+  - web/package.json
+  - api/dev/Dockerfile
+  source_files_inspected:
+  - api/main.go
+  - web/locales/index.ts
+  - api/pkg/client/clients.go
+  - api/pkg/handler/audio.go
+  repository_tree:
+    status: captured
+    sha: eff9d57f158f8b5627eb26113aa35f445a8e1c88
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Cloud Demo Portal is an App Engine web application which has small demos.
+  why_used: Cloud Demo Portal is an App Engine web application which has small demos.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Go
+    - HCL
+    - JavaScript
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@date-io/date-fns'
+    - '@material-ui/core'
+    - '@material-ui/data-grid'
+    - '@material-ui/icons'
+    - '@material-ui/lab'
+    - '@material-ui/pickers'
+    - '@next/eslint-plugin-next'
+    - '@types/chart.js'
+    - '@types/dom-mediacapture-record'
+    - '@types/gtag.js'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-syntax-highlighter'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - axios
+    - axios-case-converter
+    - chart.js
+    - cloud.google.com/go
+    - cloud.google.com/go/bigquery
+    - date-fns
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-jsx-a11y
+    - eslint-plugin-prettier
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - github.com/go-chi/chi/v5
+    - github.com/rs/zerolog
+    - golang.org/x/sync
+    - golang.org/x/text
+    - google.golang.org/api
+    - google.golang.org/genproto
+    - lint-staged
+    - next
+    - prettier
+    - react
+    - react-chartjs-2
+    - react-dom
+    - react-syntax-highlighter
+    - stylelint-config-prettier
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api/main.go, web/locales/index.ts,
+    api/pkg/client/clients.go, api/pkg/handler/audio.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-cloud-demo-portal/blob/main/README.md
+  path: README.md
+  blob_sha: 27511431aabece02a0642efa7bfcedb134cf685e
+  retrieved: true
+- type: manifest
+  path: api/go.mod
+  blob_sha: 7f1d87aa6fa64b7f32aa06f3526d53f39cd142d1
+  retrieved: true
+- type: manifest
+  path: web/package.json
+  blob_sha: 6b43c6d7133bc6a79cb9714b14ce896295e75390
+  retrieved: true
+- type: manifest
+  path: api/dev/Dockerfile
+  blob_sha: f1d7bcb96b563a0539ad76ec2b2d07985023efc6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 134015
+    Go: 49913
+    HCL: 6864
+    JavaScript: 2543
+    Dockerfile: 848
+    Shell: 181
+- type: Git tree
+  status: captured
+  sha: eff9d57f158f8b5627eb26113aa35f445a8e1c88
+  truncated: false
+- type: source_file
+  path: api/main.go
+  blob_sha: 1b374c70d8126edbe0054bab5d7f4e9cf723d6b8
+  retrieved: true
+- type: source_file
+  path: web/locales/index.ts
+  blob_sha: 0e933b6e04e58e299325bc90edd8a770247a577d
+  retrieved: true
+- type: source_file
+  path: api/pkg/client/clients.go
+  blob_sha: 901061629da5acee5f86e8001a7a85a0791fc61e
+  retrieved: true
+- type: source_file
+  path: api/pkg/handler/audio.go
+  blob_sha: a02cf6612775c2c219282329eb450fdfed9853e4
+  retrieved: true

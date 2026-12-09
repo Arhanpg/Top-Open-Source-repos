@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:11:52+00:00'
+evidence_fingerprint: ebd39aeea450cf418c6e26346a820a2af4c8904846baf0b8f89316f41878ab99
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AesCode
+  repository_id: 1309922042
+  url: https://github.com/microsoft/AesCode
+  description: 'Aesthetic code generation with decoupled cross-modal rewards: turning prompts into editable, verifiable
+    HTML/CSS infographics, with image generators as aesthetic guidance.'
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T23:31:59Z'
+  stars: 284
+  readme_url: https://github.com/microsoft/AesCode/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b1822d45408de3cab7a24e89a7d0342be259a2f2
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - site/app.js
+  - data_prep/build_graph_rubric.py
+  - data_prep/build_vgr.py
+  repository_tree:
+    status: captured
+    sha: 381936e6f2d12d9cf6de0c9e3afc16c80a326e54
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Generating information-rich visual artifacts as editable, verifiable code, with image generators as
+    a source of aesthetic guidance.**'
+  why_used: 'Aesthetic code generation with decoupled cross-modal rewards: turning prompts into editable, verifiable
+    HTML/CSS infographics, with image generators as aesthetic guidance.'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - ImageHash
+    - Pillow
+    - accelerate
+    - aiohttp
+    - aiolimiter
+    - anthropic
+    - beautifulsoup4
+    - codetiming
+    - cssutils
+    - datasets
+    - deepspeed
+    - einops
+    - flash-attn
+    - httpx
+    - hydra-core
+    - jsonschema
+    - numpy
+    - omegaconf
+    - openai
+    - opencv-python-headless
+    - pandas
+    - peft
+    - playwright
+    - protobuf
+    - pyarrow
+    - python-dotenv
+    - pyyaml
+    - qwen-vl-utils
+    - rapidfuzz
+    - ray
+    - requests
+    - scipy
+    - sentence-transformers
+    - sentencepiece
+    - tensorboard
+    - tensordict
+    - tiktoken
+    - torch
+    - torchvision
+    - tqdm
+    - transformers
+    - trl
+    - vllm
+    - wandb
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: site/app.js, data_prep/__init__.py,
+    data_prep/build_graph_rubric.py, data_prep/build_vgr.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AesCode/blob/main/README.md
+  path: README.md
+  blob_sha: b1822d45408de3cab7a24e89a7d0342be259a2f2
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 469cf3cf4192015d3d7a83936d7272056d21d7f6
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 381936e6f2d12d9cf6de0c9e3afc16c80a326e54
+  truncated: false
+- type: source_file
+  path: site/app.js
+  blob_sha: 12e4ea1478aca563381995b32419d9029df0e497
+  retrieved: true
+- type: source_file
+  path: data_prep/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: data_prep/build_graph_rubric.py
+  blob_sha: 7e5011f10fe8bcf500ca654610f05d177738efd8
+  retrieved: true
+- type: source_file
+  path: data_prep/build_vgr.py
+  blob_sha: 4133abaaef0c26d7d3af99409d3ce858b951524c
+  retrieved: true

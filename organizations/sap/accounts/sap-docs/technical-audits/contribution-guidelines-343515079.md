@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T21:20:16+00:00
+- Generated: 2026-12-09T19:22:43+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: .gi
 - Manifests: none
 - Sampled source files: .github/workflows/markdownlint/md901.js
 - Git tree state: captured
-- Evidence fingerprint: fcbf8564ecfa0fcc2cea60aad3df20ee748a54002b32c85d68903f10c9e00d50
+- Evidence fingerprint: 0d561cc96781c749c0fc2389eceefb2db417303ee8aec0c41799e0ac4fb02cf2
 
 ## Unverified / unknown
 

@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:20:07+00:00'
+evidence_fingerprint: a7eb78920d0dcd8ca103dff47c93211528d05438b93573674ee1ca338d4cada7
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-cloudsql-native-mysql-datanucleus-jdo-demo-java
+  repository_id: 11293940
+  url: https://github.com/GoogleCloudPlatform/appengine-cloudsql-native-mysql-datanucleus-jdo-demo-java
+  description: 'Native MySQL Connections from App Engine (Java) '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-01-08T23:05:18Z'
+  stars: 13
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-cloudsql-native-mysql-datanucleus-jdo-demo-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b98b3101577d1729104c5706c2d263bcb791cabf
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/google/appengine/demos/DatanucleusJdoServlet.java
+  - src/main/java/com/google/appengine/demos/Greeting.java
+  repository_tree:
+    status: captured
+    sha: 7231b7ef692f341e2a880e2836d387cf99ba72c5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo contains an example program that shows how to use DataNucles JDO with native MySQL connections
+    to connect from Google App Engine to Google Cloud SQL both in development mode and on App Engine.
+  why_used: Native MySQL Connections from App Engine (Java)
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - appengine-api-1.0-sdk
+    - appengine-api-stubs
+    - appengine-maven-plugin
+    - appengine-testing
+    - datanucleus-accessplatform-jdo-rdbms
+    - datanucleus-maven-plugin
+    - jdo-api
+    - jstl
+    - maven-compiler-plugin
+    - maven-war-plugin
+    - mysql-connector-java
+    - native-mysql-datanucleus-jdo
+    - servlet-api
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/appengine/demos/DatanucleusJdoServlet.java,
+    src/main/java/com/google/appengine/demos/Greeting.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-cloudsql-native-mysql-datanucleus-jdo-demo-java/blob/master/README.md
+  path: README.md
+  blob_sha: b98b3101577d1729104c5706c2d263bcb791cabf
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 3416d46ee59540aec971c781ef8fc390abc320af
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 5350
+- type: Git tree
+  status: captured
+  sha: 7231b7ef692f341e2a880e2836d387cf99ba72c5
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/appengine/demos/DatanucleusJdoServlet.java
+  blob_sha: 70f188d114784fa99f754f3e445b2b0e904a8b74
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/appengine/demos/Greeting.java
+  blob_sha: 50b1b7db98d5fdfb3b65580d9a51aa83d0c3cf87
+  retrieved: true

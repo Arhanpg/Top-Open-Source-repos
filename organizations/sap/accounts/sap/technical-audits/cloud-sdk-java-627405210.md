@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T01:59:37+00:00
+- Generated: 2026-12-09T19:25:53+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml, archetypes/pom.xml, cloudplatform/pom.xml, datamodel/pom.xml, s4hana/pom.xml, testutil/pom.xml
 - Sampled source files: archetypes/spring-boot3/src/main/resources/archetype-resources/application/src/main/java/__packageInPathFormat__/Application.java, archetypes/spring-boot4/src/main/resources/archetype-resources/application/src/main/java/__packageInPathFormat__/Application.java, archetypes/spring-boot3/src/main/resources/archetype-resources/application/src/main/java/__packageInPathFormat__/AsynchronousConfiguration.java, archetypes/spring-boot3/src/main/resources/archetype-resources/application/src/main/java/__packageInPathFormat__/controllers/HelloWorldController.java
 - Git tree state: captured
-- Evidence fingerprint: b4e05bfedc4330b23125c0de2d2aaf2627e6d00397cd449434552cbca87bb571
+- Evidence fingerprint: efe5784dc8b61245de19274dbd067f7429948569df303cf5fbb0e06b638e91fe
 
 ## Unverified / unknown
 

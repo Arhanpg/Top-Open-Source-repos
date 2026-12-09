@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-09T01:02:56+00:00
+Updated: 2026-12-09T19:32:44+00:00
 
 ## Status counts
 
-- evidence_only: 121
+- evidence_only: 129
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -136,3 +136,11 @@ Updated: 2026-12-09T01:02:56+00:00
 | reporting-services-70344942 | evidence_only | [reporting-services-70344942.md](reporting-services-70344942.md) | [reporting-services-70344942.yaml](reporting-services-70344942.yaml) |
 | sampletesttemplates-152160613 | evidence_only | [sampletesttemplates-152160613.md](sampletesttemplates-152160613.md) | [sampletesttemplates-152160613.yaml](sampletesttemplates-152160613.yaml) |
 | securitybenchmarks-232901521 | evidence_only | [securitybenchmarks-232901521.md](securitybenchmarks-232901521.md) | [securitybenchmarks-232901521.yaml](securitybenchmarks-232901521.yaml) |
+| shaya-test-sync-01-158185627 | evidence_only | [shaya-test-sync-01-158185627.md](shaya-test-sync-01-158185627.md) | [shaya-test-sync-01-158185627.yaml](shaya-test-sync-01-158185627.yaml) |
+| shaya-test-sync-02-158186220 | evidence_only | [shaya-test-sync-02-158186220.md](shaya-test-sync-02-158186220.md) | [shaya-test-sync-02-158186220.yaml](shaya-test-sync-02-158186220.yaml) |
+| shayaintrepo91953-02-191689636 | evidence_only | [shayaintrepo91953-02-191689636.md](shayaintrepo91953-02-191689636.md) | [shayaintrepo91953-02-191689636.yaml](shayaintrepo91953-02-191689636.yaml) |
+| shayaintrepo91953-04-192260751 | evidence_only | [shayaintrepo91953-04-192260751.md](shayaintrepo91953-04-192260751.md) | [shayaintrepo91953-04-192260751.yaml](shayaintrepo91953-04-192260751.yaml) |
+| shayaintrepo91953-07-192288789 | evidence_only | [shayaintrepo91953-07-192288789.md](shayaintrepo91953-07-192288789.md) | [shayaintrepo91953-07-192288789.yaml](shayaintrepo91953-07-192288789.yaml) |
+| shayaintrepo91953-191680999 | evidence_only | [shayaintrepo91953-191680999.md](shayaintrepo91953-191680999.md) | [shayaintrepo91953-191680999.yaml](shayaintrepo91953-191680999.yaml) |
+| simplerecorder-292131829 | evidence_only | [simplerecorder-292131829.md](simplerecorder-292131829.md) | [simplerecorder-292131829.yaml](simplerecorder-292131829.yaml) |
+| speech-181849255 | evidence_only | [speech-181849255.md](speech-181849255.md) | [speech-181849255.yaml](speech-181849255.yaml) |

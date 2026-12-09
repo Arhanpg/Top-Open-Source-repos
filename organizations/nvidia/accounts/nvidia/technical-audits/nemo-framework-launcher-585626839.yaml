@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:22:12+00:00'
+evidence_fingerprint: 0e29dd697b22ef25ef18661771d6a8a140fb14aa3d6a2fdc7f6186e0c74d94ff
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NeMo-Framework-Launcher
+  repository_id: 585626839
+  url: https://github.com/NVIDIA/NeMo-Framework-Launcher
+  description: Provides end-to-end model development pipelines for LLMs and Multimodal models that can be launched
+    on-prem or cloud-native.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-18T18:12:41Z'
+  stars: 520
+  readme_url: https://github.com/NVIDIA/NeMo-Framework-Launcher/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6bffce1b9be4f00dc618b979e32c53100c739112
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  - csp_tools/aws/Dockerfile
+  source_files_inspected:
+  - auto_configurator/main.py
+  - auto_configurator/tuning/main.py
+  - launcher_scripts/main.py
+  - auto_configurator/tuning/src/result_analysis.py
+  repository_tree:
+    status: captured
+    sha: 667849fc44e19bebb9fb3282d75aaaea7bdd7c42
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > NeMo Framework Launcher is compatible with NeMo version 1.0 only.'
+  why_used: Provides end-to-end model development pipelines for LLMs and Multimodal models that can be launched
+    on-prem or cloud-native.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - best_download
+    - dask
+    - hera
+    - huggingface_hub
+    - hydra-core
+    - img2dataset
+    - kubeflow-training
+    - kubernetes
+    - omegaconf
+    - pydantic
+    - pynvml
+    - pytablewriter
+    - requests
+    - tqdm
+    - zstandard
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: auto_configurator/main.py,
+    auto_configurator/tuning/main.py, launcher_scripts/main.py, auto_configurator/tuning/src/result_analysis.py'
+  setup_and_usage:
+  - 'Installation: The NeMo Framework Launcher should be installed on a head node or a local machine in a virtual
+    python environment.'
+  - 'Installation: git clone https://github.com/NVIDIA/NeMo-Framework-Launcher.git'
+  - 'Installation: cd NeMo-Framework-Launcher'
+  - 'Installation: pip install -r requirements.txt'
+  - 'Usage: The best way to get started with the NeMo Framework Launcher is go through'
+  - 'Usage: the NeMo Framework Playbooks'
+  - 'Usage: After everything is configured in the .yaml files, the Launcher can be run with:'
+  - 'Usage: Since the Launcher uses Hydra,'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NeMo-Framework-Launcher/blob/main/README.md
+  path: README.md
+  blob_sha: 6bffce1b9be4f00dc618b979e32c53100c739112
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 328bbadad7c4d846770667ffff162b83506c1121
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 2b219f6d01851fc108be966961902854aa6445c1
+  retrieved: true
+- type: manifest
+  path: csp_tools/aws/Dockerfile
+  blob_sha: 6d72061254362b80004d8421c30cdbc775b91614
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1202428
+    Shell: 34598
+    Dockerfile: 8830
+- type: Git tree
+  status: captured
+  sha: 667849fc44e19bebb9fb3282d75aaaea7bdd7c42
+  truncated: false
+- type: source_file
+  path: auto_configurator/main.py
+  blob_sha: bb221165b2ba6fbcf760b71f89c203107ca01aa7
+  retrieved: true
+- type: source_file
+  path: auto_configurator/tuning/main.py
+  blob_sha: 6bc6dd0a5e525570bc4d075b15ec76242e30fb0d
+  retrieved: true
+- type: source_file
+  path: launcher_scripts/main.py
+  blob_sha: eda6d0e452f3c2473ebff6ea0c4303f1dc287659
+  retrieved: true
+- type: source_file
+  path: auto_configurator/tuning/src/result_analysis.py
+  blob_sha: eb08a73cca418bf9f53ef4eed2c54c5200e3f6b7
+  retrieved: true

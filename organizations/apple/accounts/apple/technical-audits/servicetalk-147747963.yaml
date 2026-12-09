@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:07:37+00:00'
+evidence_fingerprint: 0e9f11b41261ba7557984e1be018e6b08fb5f1b53a208ff775a67e71fac2ad26
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/servicetalk
+  repository_id: 147747963
+  url: https://github.com/apple/servicetalk
+  description: A networking framework that evolves with your application
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T15:55:21Z'
+  stars: 1055
+  readme_url: https://github.com/apple/servicetalk/blob/main/README.adoc
+  readme_path: README.adoc
+  readme_sha: 2ca12f4b803747d10c98eb7640e5f1e179a637a3
+  manifest_paths:
+  - build.gradle
+  - buildSrc/build.gradle
+  - servicetalk-annotations/build.gradle
+  - servicetalk-benchmarks/build.gradle
+  - servicetalk-bom/build.gradle
+  - servicetalk-buffer-api/build.gradle
+  source_files_inspected:
+  - servicetalk-grpc-protoc/src/main/java/io/servicetalk/grpc/protoc/Main.java
+  - servicetalk-annotations/src/main/java/io/servicetalk/annotations/ElementsAreNonnullByDefault.java
+  - servicetalk-annotations/src/main/java/io/servicetalk/annotations/package-info.java
+  - servicetalk-benchmarks/src/jmh/java/io/servicetalk/benchmark/concurrent/AsyncContextFriendlyExecutor.java
+  repository_tree:
+    status: captured
+    sha: e84a010b87ff0d194c8daa0b5d23aa46b27d2912
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: = ServiceTalk
+  why_used: A networking framework that evolves with your application
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Groovy
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: servicetalk-grpc-protoc/src/main/java/io/servicetalk/grpc/protoc/Main.java,
+    servicetalk-annotations/src/main/java/io/servicetalk/annotations/ElementsAreNonnullByDefault.java, servicetalk-annotations/src/main/java/io/servicetalk/annotations/package-info.java,
+    servicetalk-benchmarks/src/jmh/java/io/servicetalk/benchmark/concurrent/AsyncContextFriendlyExecutor.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/servicetalk/blob/main/README.adoc
+  path: README.adoc
+  blob_sha: 2ca12f4b803747d10c98eb7640e5f1e179a637a3
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 4ed45050d0ddafe95abdb84abe9f64f26aa73cb0
+  retrieved: true
+- type: manifest
+  path: buildSrc/build.gradle
+  blob_sha: 05fad956b0b7f72d6aeca604f9877497eefb7d52
+  retrieved: true
+- type: manifest
+  path: servicetalk-annotations/build.gradle
+  blob_sha: f3f17467efe004e032244658369d81330d2a422a
+  retrieved: true
+- type: manifest
+  path: servicetalk-benchmarks/build.gradle
+  blob_sha: e27bdbd7cf48905f1a45117a1b1083c5e742cc9c
+  retrieved: true
+- type: manifest
+  path: servicetalk-bom/build.gradle
+  blob_sha: 53c2b51045f86920d3156306b271318864af327d
+  retrieved: true
+- type: manifest
+  path: servicetalk-buffer-api/build.gradle
+  blob_sha: c166151c38d735e2e7e12bd3a2d0b72616a8a21c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 17452426
+    Groovy: 40988
+    Shell: 28250
+    Dockerfile: 720
+- type: Git tree
+  status: captured
+  sha: e84a010b87ff0d194c8daa0b5d23aa46b27d2912
+  truncated: false
+- type: source_file
+  path: servicetalk-grpc-protoc/src/main/java/io/servicetalk/grpc/protoc/Main.java
+  blob_sha: 90bf0203eeebf06b0422daf7b34d03d5c7772b2a
+  retrieved: true
+- type: source_file
+  path: servicetalk-annotations/src/main/java/io/servicetalk/annotations/ElementsAreNonnullByDefault.java
+  blob_sha: 4d91d59874eeeb35dbc97e7837fbc0d6b55da21c
+  retrieved: true
+- type: source_file
+  path: servicetalk-annotations/src/main/java/io/servicetalk/annotations/package-info.java
+  blob_sha: 46180ea4c0112fe3a3cc9d5e185a06dd8cb01825
+  retrieved: true
+- type: source_file
+  path: servicetalk-benchmarks/src/jmh/java/io/servicetalk/benchmark/concurrent/AsyncContextFriendlyExecutor.java
+  blob_sha: 5586bbc283ff65e14664870184f78a7a771ab48f
+  retrieved: true

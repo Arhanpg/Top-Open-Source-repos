@@ -1,0 +1,80 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:24:11+00:00'
+evidence_fingerprint: 762abc7921a6b3ab141d4ecef38eafcb5e6dd7806ee2dbbda5a397d228130e5e
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Utilizing-Generative-AI-to-build-Fraud-Graphs-utilized-for-Credit-Card-Fraud-Use-Cases-via-GNN
+  repository_id: 858269988
+  url: https://github.com/aws-samples/Utilizing-Generative-AI-to-build-Fraud-Graphs-utilized-for-Credit-Card-Fraud-Use-Cases-via-GNN
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-25T14:39:48Z'
+  stars: 7
+  readme_url: https://github.com/aws-samples/Utilizing-Generative-AI-to-build-Fraud-Graphs-utilized-for-Credit-Card-Fraud-Use-Cases-via-GNN/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e24044227634018acb1c14ecb48a73f40f75c6d0
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: b523f55de153800aeb7d68ce7920c0c34f236caf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project demonstrates a comprehensive pipeline for creating a fraud detection knowledge graph using
+    Amazon Bedrock and LangChain. The pipeline leverages advanced technologies to process credit card transaction
+    data, generate a knowledge graph, and perform machine learning-based fraud detection.
+  why_used: This project demonstrates a comprehensive pipeline for creating a fraud detection knowledge graph using
+    Amazon Bedrock and LangChain. The pipeline leverages advanced technologies to process credit card transaction
+    data, generate a knowledge graph, and perform machine learning-based fraud detection.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Setup and Installation: 1. Set up AWS credentials and permissions'
+  - 'Setup and Installation: 2. Install required Python libraries:'
+  - 'Setup and Installation: pip install boto3 gremlinpython tqdm langchain langchain_experimental nest_asyncio'
+  - 'Setup and Installation: 3. Clone this repository:'
+  - 'Setup and Installation: git clone https://github.com/aws-samples/Utilizing-Generative-AI-to-build-Fraud-Graphs-utilized-for-Credit-Card-Fraud-Use-Cases-via-GNN.git'
+  - 'Setup and Installation: cd Utilizing-Generative-AI-to-build-Fraud-Graphs-utilized-for-Credit-Card-Fraud-Use-Cases-via-GNN'
+  - 'Setup and Installation: 4. Set up Amazon Neptune cluster using the CloudFormation template:'
+  - 'Setup and Installation: https://docs.aws.amazon.com/neptune/latest/userguide/machine-learning-quick-start.html'
+  limitations:
+  - 'Limitations and Future Improvements: - Scalability for extremely large datasets'
+  - 'Limitations and Future Improvements: - Limited to credit card transaction data'
+  - 'Limitations and Future Improvements: Potential improvements:'
+  - 'Limitations and Future Improvements: - Incorporate real-time streaming data processing'
+  - 'Limitations and Future Improvements: - Integrate additional data sources (e.g., customer profiles, merchant
+    information)'
+  - 'Limitations and Future Improvements: - Implement more advanced GNN architectures'
+  - 'Limitations and Future Improvements: - Develop a user-friendly interface for non-technical users'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Utilizing-Generative-AI-to-build-Fraud-Graphs-utilized-for-Credit-Card-Fraud-Use-Cases-via-GNN/blob/main/README.md
+  path: README.md
+  blob_sha: e24044227634018acb1c14ecb48a73f40f75c6d0
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: b523f55de153800aeb7d68ce7920c0c34f236caf
+  truncated: false

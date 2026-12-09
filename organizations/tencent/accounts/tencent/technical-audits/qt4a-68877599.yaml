@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:19:52+00:00'
+evidence_fingerprint: ce7e0e6037bffb3ba07e8ea5b496f103cc21068fe7cb8d19143bbce0fc359f74
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/QT4A
+  repository_id: 68877599
+  url: https://github.com/Tencent/QT4A
+  description: QTA driver for Android app
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-19T07:46:33Z'
+  stars: 332
+  readme_url: https://github.com/Tencent/QT4A/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 20aa49e37ddd3909ad558fe0dd34a66c3bf62cc9
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  - docs/requirements.txt
+  source_files_inspected:
+  - qt4a/__main__.py
+  - qt4a/__init__.py
+  - qt4a/andrcontrols.py
+  - qt4a/androidapp.py
+  repository_tree:
+    status: captured
+    sha: 83c17dedeb641c1efaa5d1a0d6994e0083762056
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: QT4A (Quick Test for Android) is a QTA test automation driver for Android application.
+  why_used: QTA driver for Android app
+  core_features:
+  - name: Support most versions of Android OS from 4.0 to 14(armeabi-v7a、arm64-v8a、x86、x86_64)
+    description: Support most versions of Android OS from 4.0 to 14(armeabi-v7a、arm64-v8a、x86、x86_64)
+    evidence:
+    - README.md#Features
+  - name: Multiple devices can be used simultaneously in a test
+    description: Multiple devices can be used simultaneously in a test
+    evidence:
+    - README.md#Features
+  - name: Support testing multi-process application, and multiple application can be tested simultaneously
+    description: Support testing multi-process application, and multiple application can be tested simultaneously
+    evidence:
+    - README.md#Features
+  - name: Support testting code obfuscated application
+    description: Support testting code obfuscated application
+    evidence:
+    - README.md#Features
+  - name: Support testing with custom controls
+    description: Support testing with custom controls
+    evidence:
+    - README.md#Features
+  - name: Support non-root devices
+    description: Support non-root devices
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - future
+    - pillow
+    - qtaf
+    - recommonmark
+    - six
+    - sphinx
+    - sphinx_rtd_theme
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: qt4a/__main__.py,
+    qt4a/__init__.py, qt4a/andrcontrols.py, qt4a/androidapp.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/QT4A/blob/master/README.md
+  path: README.md
+  blob_sha: 20aa49e37ddd3909ad558fe0dd34a66c3bf62cc9
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6d683529ce7d99fa6835872a3ecfe7d25fd63532
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: c01f116ee037147a75242390f4becfe9dd90e319
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 3fc812de43282aae6eb9bc62290dfd837fd9055e
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 2eae16f179911b169ff65dcf7f640494bfeca433
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 638700
+    Shell: 3510
+- type: Git tree
+  status: captured
+  sha: 83c17dedeb641c1efaa5d1a0d6994e0083762056
+  truncated: false
+- type: source_file
+  path: qt4a/__main__.py
+  blob_sha: 933d504f7b39996585315b3f98e857d263ea2484
+  retrieved: true
+- type: source_file
+  path: qt4a/__init__.py
+  blob_sha: 8496b0a5c61ac70a1be9df133b097bb9c6623a82
+  retrieved: true
+- type: source_file
+  path: qt4a/andrcontrols.py
+  blob_sha: a951554b7bb7a7a2cac05c7313d6cd88f80cf73a
+  retrieved: true
+- type: source_file
+  path: qt4a/androidapp.py
+  blob_sha: 27c5df4e2b0ad59577ba3ef1e2dd77c292c8d1b6
+  retrieved: true

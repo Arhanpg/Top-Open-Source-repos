@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:15:21+00:00'
+evidence_fingerprint: e6dff63a3abf04fe25f3a3b4157cb34df40f69824fb69c7d5832d07b7aff9597
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Agensh
+  repository_id: 1348005664
+  url: https://github.com/microsoft/Agensh
+  description: Multiagent Intelligence at Scale
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T08:41:27Z'
+  stars: 1003
+  readme_url: https://github.com/microsoft/Agensh/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4d699e65b8cebbfb6e9e8b5e003f2f77e2171bf6
+  manifest_paths:
+  - Makefile
+  - agent/Dockerfile
+  - board-service/Dockerfile
+  - board-service/requirements.txt
+  - mini-router/Dockerfile
+  - mini-router/package.json
+  source_files_inspected:
+  - board-service/main.py
+  - secret-service/main.py
+  - mini-router/src/acp_socket_channel.ts
+  - mini-router/src/board_client.ts
+  repository_tree:
+    status: captured
+    sha: 0676b810840540aa6fb72fa881e1121f04f10499
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ⚙️ **2026-10-29:** **Agensh** now supports Copilot, Codex, Claude Code, and Pi as single-agent backends.
+  why_used: Multiagent Intelligence at Scale
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - '@agentclientprotocol/sdk'
+    - '@types/node'
+    - '@types/ws'
+    - aiomysql
+    - cryptography
+    - fastapi
+    - mysql2
+    - pydantic
+    - starlette
+    - typescript
+    - uvicorn
+    - ws
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: board-service/main.py,
+    secret-service/main.py, mini-router/src/acp_socket_channel.ts, mini-router/src/board_client.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Agensh/blob/main/README.md
+  path: README.md
+  blob_sha: 4d699e65b8cebbfb6e9e8b5e003f2f77e2171bf6
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 48a92c910b0398c487aa02b44e55d9e7227c469b
+  retrieved: true
+- type: manifest
+  path: agent/Dockerfile
+  blob_sha: 28302fd6eb659623fae535cfbbb26db6c1c22f6d
+  retrieved: true
+- type: manifest
+  path: board-service/Dockerfile
+  blob_sha: c126a20ab850967b31b8cab28cc7de5c4cd7a6d0
+  retrieved: true
+- type: manifest
+  path: board-service/requirements.txt
+  blob_sha: 8be29912b944ba8cae257639bdbe69dcee17e934
+  retrieved: true
+- type: manifest
+  path: mini-router/Dockerfile
+  blob_sha: f8c34000ca1a94b78484cf75eebeec3a0b54bf01
+  retrieved: true
+- type: manifest
+  path: mini-router/package.json
+  blob_sha: 3ba81b173da5718e44a03defa7ae158dbac4c947
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 0676b810840540aa6fb72fa881e1121f04f10499
+  truncated: false
+- type: source_file
+  path: board-service/main.py
+  blob_sha: 7b53e4c0dfca0cce42bf921450b7ab0dd9ee3f5c
+  retrieved: true
+- type: source_file
+  path: secret-service/main.py
+  blob_sha: 094661ee6865cb704d407d5e3a9cddca7519c66c
+  retrieved: true
+- type: source_file
+  path: mini-router/src/acp_socket_channel.ts
+  blob_sha: 36dc97afeef0ae199a9069e344af5a906166b433
+  retrieved: true
+- type: source_file
+  path: mini-router/src/board_client.ts
+  blob_sha: 5bd1bb7f7a14df86d755ebf67ff498b86d0f8cad
+  retrieved: true

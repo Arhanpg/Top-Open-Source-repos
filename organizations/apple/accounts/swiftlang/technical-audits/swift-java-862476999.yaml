@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T23:23:19+00:00'
-evidence_fingerprint: fd24bd6560cbd11eb0f95ad06802221bdf2bd0db5992acdaccdb48271353b779
+generated_at: '2026-12-09T19:07:45+00:00'
+evidence_fingerprint: 85989d074d6db1db8278c4c66c40c9b65359904426371af631d387846f71ad32
 repository_metadata:
   company: Apple
   account: swiftlang
@@ -14,18 +14,18 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-27T06:48:44Z'
-  stars: 1255
+  pushed_at: '2026-12-05T05:16:01Z'
+  stars: 1256
   readme_url: https://github.com/swiftlang/swift-java/blob/main/README.md
   readme_path: README.md
-  readme_sha: 222322b03a50e6e0a91ffeff796a71dc0507eda7
+  readme_sha: 68249298a418d8b3dd0b42e9f087efefa7b8abba
   manifest_paths:
+  - build.gradle.kts
   - BuildLogic/build.gradle.kts
   - docker/Dockerfile
   - SwiftKitCore/build.gradle.kts
   - SwiftKitFFM/build.gradle.kts
-  - Samples/SwiftAndJavaJarFFMSampleLib/build.gradle.kts
-  - Samples/SwiftJavaExtractFFMSampleApp/build.gradle.kts
+  - SwiftKitNative/build.gradle.kts
   source_files_inspected:
   - BuildLogic/src/main/kotlin/swiftPackageDescribe.kt
   - BuildLogic/src/main/kotlin/utilities/javaLibraryPaths.kt
@@ -33,7 +33,7 @@ repository_metadata:
   - BuildLogic/src/main/kotlin/utilities/registerJextractTask.kt
   repository_tree:
     status: captured
-    sha: e400732de7b7adb10e2c649f3bb3d63eaae2b4a7
+    sha: e4e3adb4369a1dfe456779a487e07e62c19d0da7
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -68,7 +68,11 @@ evidence_sources:
 - type: README
   url: https://github.com/swiftlang/swift-java/blob/main/README.md
   path: README.md
-  blob_sha: 222322b03a50e6e0a91ffeff796a71dc0507eda7
+  blob_sha: 68249298a418d8b3dd0b42e9f087efefa7b8abba
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: 3536c66dd47b09280bfea796904b33fa08f9e997
   retrieved: true
 - type: manifest
   path: BuildLogic/build.gradle.kts
@@ -80,19 +84,15 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: SwiftKitCore/build.gradle.kts
-  blob_sha: f17364c2ac6727379d15941e70112d20dc4fd0ea
+  blob_sha: 309f940a9a477ca1eeac6149a982231d5ec703ea
   retrieved: true
 - type: manifest
   path: SwiftKitFFM/build.gradle.kts
-  blob_sha: 7d3bbd6199b1050cdb2355695be9f6cfa5bf56fc
+  blob_sha: 4227b0e3b1da835133efeda6fa8f32201b72680b
   retrieved: true
 - type: manifest
-  path: Samples/SwiftAndJavaJarFFMSampleLib/build.gradle.kts
-  blob_sha: 4bb342e5ff2fcee7c72058402c4468aaf20ccb22
-  retrieved: true
-- type: manifest
-  path: Samples/SwiftJavaExtractFFMSampleApp/build.gradle.kts
-  blob_sha: d34afb7ea36883ac6fa0c8849f05683c61a2ed7d
+  path: SwiftKitNative/build.gradle.kts
+  blob_sha: 1e493949572fb1e271c5408586224456d25e2573
   retrieved: true
 - type: GitHub Languages API
   values:
@@ -103,7 +103,7 @@ evidence_sources:
     Dockerfile: 932
 - type: Git tree
   status: captured
-  sha: e400732de7b7adb10e2c649f3bb3d63eaae2b4a7
+  sha: e4e3adb4369a1dfe456779a487e07e62c19d0da7
   truncated: false
 - type: source_file
   path: BuildLogic/src/main/kotlin/swiftPackageDescribe.kt
@@ -111,7 +111,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: BuildLogic/src/main/kotlin/utilities/javaLibraryPaths.kt
-  blob_sha: c3ec0fe922048ba276cb3e986fa821a800c0d534
+  blob_sha: 09f4744b052aaee7152ff70f7e602f91652ce325
   retrieved: true
 - type: source_file
   path: BuildLogic/src/main/kotlin/utilities/json.kt

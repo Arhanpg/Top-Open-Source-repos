@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:26:24+00:00'
+evidence_fingerprint: d579fa237d50f549dd48ac33ac2756fb9db62393c09a9e2713d4f527eded5927
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/QT4W
+  repository_id: 162979885
+  url: https://github.com/Tencent/QT4W
+  description: Web driver for QTA
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-07T06:52:13Z'
+  stars: 126
+  readme_url: https://github.com/Tencent/QT4W/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7bd2f57d5be7e9cb957d4ffd108768e837f41c9f
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  - docs/requirements.txt
+  source_files_inspected:
+  - qt4w/__init__.py
+  - qt4w/browser/__init__.py
+  - qt4w/browser/browser.py
+  - qt4w/util.py
+  repository_tree:
+    status: captured
+    sha: 7d44a6994f077120d8b542af6b478a183dfb2213
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: QT4W (Quick Test for Web) is a QTA test automation driver for Web.
+  why_used: Web driver for QTA
+  core_features:
+  - name: 'Android platform: support web automated testing based on webkit, X5 (used with [QT4A][1]).'
+    description: 'Android platform: support web automated testing based on webkit, X5 (used with [QT4A][1]).'
+    evidence:
+    - README.md#Features
+  - name: 'IOS platform: Support Web automation testing for embedded pages of IOS applications and browser applications
+      (used with [QT4I][2]).'
+    description: 'IOS platform: Support Web automation testing for embedded pages of IOS applications and browser
+      applications (used with [QT4I][2]).'
+    evidence:
+    - README.md#Features
+  - name: 'Windows platform: Supports web automation based on Chrome, IE kernel (used with QT4C),'
+    description: 'Windows platform: Supports web automation based on Chrome, IE kernel (used with QT4C),'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - markdown
+    - recommonmark
+    - six
+    - sphinx
+    - sphinx-markdown-tables
+    - sphinx_rtd_theme
+    - tornado
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: qt4w/__init__.py,
+    qt4w/browser/__init__.py, qt4w/browser/browser.py, qt4w/util.py'
+  setup_and_usage:
+  - 'Usage scenarios and installation: QT4W can be used for web applications or embedded page automation, which
+    cannot be used independently and needs to be used in conjunction with other native layer automation frameworks:'
+  - 'Usage scenarios and installation: * Android: use and installation, please refer to QT4A Document.'
+  - 'Usage scenarios and installation: * iOS: use and install, please refer to QT4i document.'
+  - 'Usage scenarios and installation: * Windows: use and install, please refer to QT4C document'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/QT4W/blob/master/README.md
+  path: README.md
+  blob_sha: 7bd2f57d5be7e9cb957d4ffd108768e837f41c9f
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6bdb186bef43defe1da0ed0dbb4eebedb1183f01
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 03ae1b5dea5237a95c5f5f9365f7fc0641e2d395
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 76ee525abc5382820320dc4093ca47080d1a72b6
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: b36c50cadc25f109734131b05412049ee33b4df8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 211043
+- type: Git tree
+  status: captured
+  sha: 7d44a6994f077120d8b542af6b478a183dfb2213
+  truncated: false
+- type: source_file
+  path: qt4w/__init__.py
+  blob_sha: c0308ef4b1ccd6fd090d886be3d98957f1f73a28
+  retrieved: true
+- type: source_file
+  path: qt4w/browser/__init__.py
+  blob_sha: 622a6c91380a6b6eb95ca7a6fd6633c67ea75336
+  retrieved: true
+- type: source_file
+  path: qt4w/browser/browser.py
+  blob_sha: 088cb8b294b5a0d13d65a826d932c685b538eeba
+  retrieved: true
+- type: source_file
+  path: qt4w/util.py
+  blob_sha: 72fb122f98cb6cae9cf70df49ba4dbec4ca06153
+  retrieved: true

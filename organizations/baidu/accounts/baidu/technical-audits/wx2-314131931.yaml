@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:14:56+00:00'
+evidence_fingerprint: 8ce3a2cbfda29df33add0c0d3cfefb3c6210448947be52fa8fb7560f7ae5adc5
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/wx2
+  repository_id: 314131931
+  url: https://github.com/baidu/wx2
+  description: 小程序互转工具
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-04-28T07:22:57Z'
+  stars: 118
+  readme_url: https://github.com/baidu/wx2/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b8c11ccb54e5d05e8bfe2104f101732e4336c64a
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.js
+  - src/util/index.js
+  - rules/bd2wx/api/index.js
+  - rules/bd2wx/index.js
+  repository_tree:
+    status: captured
+    sha: 24c5882178f196548f3cc886a30a3a58ae35c991
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: wx2，微信小程序转换工具
+  why_used: 小程序互转工具
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/generator'
+    - '@babel/parser'
+    - '@babel/plugin-proposal-function-bind'
+    - '@babel/plugin-transform-runtime'
+    - '@babel/preset-env'
+    - '@babel/preset-stage-0'
+    - '@babel/traverse'
+    - '@babel/types'
+    - babel-eslint
+    - babel-preset-env
+    - chalk
+    - commander
+    - cosmiconfig
+    - dependency-graph
+    - eslint
+    - eslint-plugin-babel
+    - fast-glob
+    - fs-extra
+    - glob
+    - gulp
+    - gulp-babel
+    - jest
+    - lodash
+    - mkdirp
+    - p-reduce
+    - postcss
+    - recursive-copy
+    - regexgen
+    - single-line-log
+    - stricter-htmlparser2
+    - superagent
+    - unified
+    - vfile
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.js, src/util/index.js,
+    rules/bd2wx/api/index.js, rules/bd2wx/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/wx2/blob/master/README.md
+  path: README.md
+  blob_sha: b8c11ccb54e5d05e8bfe2104f101732e4336c64a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: afc09025ebcbae62d4e2d8b8f499cf16fbf8a0c5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 151807
+    Shell: 1778
+    CSS: 413
+- type: Git tree
+  status: captured
+  sha: 24c5882178f196548f3cc886a30a3a58ae35c991
+  truncated: false
+- type: source_file
+  path: src/index.js
+  blob_sha: 271d4ea095b079f01c3dc01cf4503e65f58f47fa
+  retrieved: true
+- type: source_file
+  path: src/util/index.js
+  blob_sha: e91e18fa1f74263bcd9599c9273f2a9ae9ae27c5
+  retrieved: true
+- type: source_file
+  path: rules/bd2wx/api/index.js
+  blob_sha: fe5977026ab52b6d60a5bdb372e7a868fb68e0f4
+  retrieved: true
+- type: source_file
+  path: rules/bd2wx/index.js
+  blob_sha: 1d01e8d73807f6f255baf0f2a0686aaad5b2446a
+  retrieved: true

@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:26:47+00:00'
+evidence_fingerprint: 9b648cc9e2488c2f593683ee3895a3218a59c1e9692daa97acb9be29c6d0745e
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-summit-hackathon-2018
+  repository_id: 127940666
+  url: https://github.com/amazon-archives/aws-summit-hackathon-2018
+  description: Starter template and sample data for the 2018 AWS Summit hackathon
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-09T06:38:58Z'
+  stars: 13
+  readme_url: https://github.com/amazon-archives/aws-summit-hackathon-2018/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 390e680e08ec858c7528ac53492977e73e366368
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - app.js
+  - app.local.js
+  - lambda.js
+  repository_tree:
+    status: captured
+    sha: b927a8110d56784c461492812de3d9149c4513db
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: If you are new to Serverless or want a starting point for the AWS Summit hackathon, you can use this
+    starter project to help you get going. This repo also includes sample data which you can use in your hotel booking
+    app. This code contains a SAM template that defines the resources in your application, starter code for a Node.js
+    Lambda function and some instructions to get you off the ground. Feel free to use this template to get started,
+    though you are not required to use it. You are free to use other tools or libraries that you might be already
+    familiar with.
+  why_used: Starter template and sample data for the 2018 AWS Summit hackathon
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-serverless-express
+    - body-parser
+    - express
+    - pug
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.js, app.local.js,
+    lambda.js'
+  setup_and_usage:
+  - 'Getting Started: Here are the instructions to start using the starter project:'
+  - 'Getting Started: 1. Checkout the code: git clone day-one-space-tours'
+  - 'Getting Started: 1. cd day-one-space-tours'
+  - 'Getting Started: 1. You will need an Amazon S3 Bucket to be able to deploy the stack. Choose a bucket name
+    and create a bucket first using the command aws s3 mb s3:// This bucket name must be globally unique.'
+  - 'Getting Started: 1. Open package.json in an editor and replace the string in the package command script with
+    the bucket name you choose in previous step'
+  - 'Getting Started: 1. Now you are ready to get started with development. Use npm install to install required
+    modules and start coding!'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-summit-hackathon-2018/blob/master/README.md
+  path: README.md
+  blob_sha: 390e680e08ec858c7528ac53492977e73e366368
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 44e445b39e59b8088b08f6535623c1688291bce7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1848
+    HTML: 1023
+- type: Git tree
+  status: captured
+  sha: b927a8110d56784c461492812de3d9149c4513db
+  truncated: false
+- type: source_file
+  path: app.js
+  blob_sha: 6e8dc63a0e4e8b901be5cbd0141b1313e3420cbb
+  retrieved: true
+- type: source_file
+  path: app.local.js
+  blob_sha: e8d5ba1cbe82b695bffaa72b8839574e7d0a26e1
+  retrieved: true
+- type: source_file
+  path: lambda.js
+  blob_sha: 8a042b6890649a407153e9353001a042487ff924
+  retrieved: true

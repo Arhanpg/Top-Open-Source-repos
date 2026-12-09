@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:23:39+00:00'
+evidence_fingerprint: cf5ecf2787c521dcc59030b1427a1a0dcf730eb3da3e91c2b6bcc06a50359001
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/adaptive-feature-transfer
+  repository_id: 762022696
+  url: https://github.com/amazon-science/adaptive-feature-transfer
+  description: Official implementation of Adaptive Feature Transfer (AFT)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-12T05:23:43Z'
+  stars: 25
+  readme_url: https://github.com/amazon-science/adaptive-feature-transfer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 454f8e12e4879e13d84c1bf67c39e90c0c8fc4f9
+  manifest_paths: []
+  source_files_inspected:
+  - data.py
+  - LogME.py
+  - models.py
+  - prior.py
+  repository_tree:
+    status: captured
+    sha: b847cbe958c8412947e8535a631f9852eeb1127d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the code for the paper Transferring Knowledge from Large Foundation Models to
+    Small Downstream Models by Shikai Qiu, Boran Han, Danielle C. Maddix, Shuai Zhang, Yuyang Wang, and Andrew Gordon
+    Wilson.
+  why_used: Official implementation of Adaptive Feature Transfer (AFT)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data.py, LogME.py,
+    models.py, prior.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/adaptive-feature-transfer/blob/main/README.md
+  path: README.md
+  blob_sha: 454f8e12e4879e13d84c1bf67c39e90c0c8fc4f9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 76324
+    Shell: 374
+- type: Git tree
+  status: captured
+  sha: b847cbe958c8412947e8535a631f9852eeb1127d
+  truncated: false
+- type: source_file
+  path: data.py
+  blob_sha: 53565e6ff43df65ac409eb1439b412774f9954e5
+  retrieved: true
+- type: source_file
+  path: LogME.py
+  blob_sha: 356b3397d9d55a59b92f809fd6ee42cec4158f86
+  retrieved: true
+- type: source_file
+  path: models.py
+  blob_sha: f3540d9bdb0368322448f9568ae3958adb1279bd
+  retrieved: true
+- type: source_file
+  path: prior.py
+  blob_sha: 48ee266cda4c29dd14b9efbfc348f9c64f3e7ee6
+  retrieved: true

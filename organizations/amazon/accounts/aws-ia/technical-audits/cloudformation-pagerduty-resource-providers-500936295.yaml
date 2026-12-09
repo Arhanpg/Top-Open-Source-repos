@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:23:57+00:00'
+evidence_fingerprint: 4e7105d8d069f7a312b7cb2a8b4c54615fcaa8a54fbddee23afc9b875d5a008b
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cloudformation-pagerduty-resource-providers
+  repository_id: 500936295
+  url: https://github.com/aws-ia/cloudformation-pagerduty-resource-providers
+  description: PagerDuty CFN Registry resource
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-07T22:10:15Z'
+  stars: 9
+  readme_url: https://github.com/aws-ia/cloudformation-pagerduty-resource-providers/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e15afcbe6adbea4dbcba90e3d01fa489a545865f
+  manifest_paths:
+  - package.json
+  - PagerDuty-Common/package.json
+  - PagerDuty-EscalationPolicies-EscalationPolicy/package.json
+  - PagerDuty-ResponsePlays-ResponsePlay/package.json
+  - PagerDuty-Schedules-Schedule/package.json
+  - PagerDuty-Services-Integration/package.json
+  source_files_inspected:
+  - PagerDuty-Common/src/abstract-base-resource.test.ts
+  - PagerDuty-Common/src/abstract-base-resource.ts
+  - PagerDuty-Common/src/abstract-pager-duty-resource.test.ts
+  - PagerDuty-Common/src/abstract-pager-duty-resource.ts
+  repository_tree:
+    status: captured
+    sha: d22ac3fa8f69268913f3cb6ff9231d9c18cd480f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This collection of [AWS CloudFormation resource types][1] allow PagerDuty to be controlled using [AWS
+    CloudFormation][2].
+  why_used: PagerDuty CFN Registry resource
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@amazon-web-services-cloudformation/cloudformation-cli-typescript-lib'
+    - '@types/jest'
+    - '@types/node'
+    - aws-sdk
+    - axios
+    - class-transformer
+    - freemarker-parser
+    - jest
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: PagerDuty-Common/src/abstract-base-resource.test.ts,
+    PagerDuty-Common/src/abstract-base-resource.ts, PagerDuty-Common/src/abstract-pager-duty-resource.test.ts, PagerDuty-Common/src/abstract-pager-duty-resource.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cloudformation-pagerduty-resource-providers/blob/main/README.md
+  path: README.md
+  blob_sha: e15afcbe6adbea4dbcba90e3d01fa489a545865f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: dcdc22954c1887d38060d037b7f9888d0a9d6048
+  retrieved: true
+- type: manifest
+  path: PagerDuty-Common/package.json
+  blob_sha: dd33daefb71a144faf79f8c46d6b838b6cf45458
+  retrieved: true
+- type: manifest
+  path: PagerDuty-EscalationPolicies-EscalationPolicy/package.json
+  blob_sha: ad89452616cb3cf435d59cc2c651d0386e2d8f92
+  retrieved: true
+- type: manifest
+  path: PagerDuty-ResponsePlays-ResponsePlay/package.json
+  blob_sha: be7e4271cf24456dde99935d1bda804a2f65a6bd
+  retrieved: true
+- type: manifest
+  path: PagerDuty-Schedules-Schedule/package.json
+  blob_sha: fb4171096b74e8998b33c7cb90c5b2d00e3c8a19
+  retrieved: true
+- type: manifest
+  path: PagerDuty-Services-Integration/package.json
+  blob_sha: 154ce9e336d99807fac7ee194bf9682c5585e192
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 145806
+    Shell: 23288
+    Python: 1069
+    JavaScript: 232
+- type: Git tree
+  status: captured
+  sha: d22ac3fa8f69268913f3cb6ff9231d9c18cd480f
+  truncated: false
+- type: source_file
+  path: PagerDuty-Common/src/abstract-base-resource.test.ts
+  blob_sha: b719230771557297466eacd1f95ca5408e0644b8
+  retrieved: true
+- type: source_file
+  path: PagerDuty-Common/src/abstract-base-resource.ts
+  blob_sha: eaa889cd39153e35e7eef81e24c36b294877e546
+  retrieved: true
+- type: source_file
+  path: PagerDuty-Common/src/abstract-pager-duty-resource.test.ts
+  blob_sha: 28d7945bc2ed07466a5d11a99ef7b8b2cf944794
+  retrieved: true
+- type: source_file
+  path: PagerDuty-Common/src/abstract-pager-duty-resource.ts
+  blob_sha: cc62411684888797c47804700b3cff3fa4c7ecfe
+  retrieved: true

@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:29:36+00:00'
+evidence_fingerprint: efc3fc9fdbb1b0093818ca97f8566bd649a76039403bf6f3e02e64adcac94b0f
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/ix-icons
+  repository_id: 538633364
+  url: https://github.com/siemens/ix-icons
+  description: Icon library for @siemens/ix
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T09:58:27Z'
+  stars: 52
+  readme_url: https://github.com/siemens/ix-icons/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 87e679693437bef211021c1099937d5e85a65d3b
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/components.d.ts
+  - src/components/icon/icon.tsx
+  - src/components/icon/meta-tag.ts
+  repository_tree:
+    status: captured
+    sha: e031f8dfd3664081930dc4e00a2db0cd9d7a9be9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: 2022 Siemens AG'
+  why_used: Icon library for @siemens/ix
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - TypeScript
+    - SCSS
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@changesets/changelog-github'
+    - '@changesets/cli'
+    - '@playwright/test'
+    - '@stencil/core'
+    - '@stencil/sass'
+    - '@types/fs-extra'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/rimraf'
+    - fs-extra
+    - gulp
+    - gulp-svgo
+    - http-server
+    - jest
+    - jest-cli
+    - lodash
+    - puppeteer
+    - rimraf
+    - svgo
+    - tsx
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/components.d.ts,
+    src/components/icon/icon.tsx, src/components/icon/meta-tag.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/ix-icons/blob/main/README.md
+  path: README.md
+  blob_sha: 87e679693437bef211021c1099937d5e85a65d3b
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ffb38f9c37b02715b428713ef3f6ab5f2c7755bd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 66554
+    TypeScript: 46735
+    SCSS: 3661
+    JavaScript: 1838
+    CSS: 1457
+- type: Git tree
+  status: captured
+  sha: e031f8dfd3664081930dc4e00a2db0cd9d7a9be9
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 5684bbddf5a82aaa6e283cafae6633f6adc2a980
+  retrieved: true
+- type: source_file
+  path: src/components.d.ts
+  blob_sha: 95cba739edfc713fc566c61c19d5138c71bcc9f4
+  retrieved: true
+- type: source_file
+  path: src/components/icon/icon.tsx
+  blob_sha: 7fbf31534ac915a22ded2fd7dbcad1514e802963
+  retrieved: true
+- type: source_file
+  path: src/components/icon/meta-tag.ts
+  blob_sha: 868d2fa035f0e6d924e96880b3b2621846ccdb57
+  retrieved: true

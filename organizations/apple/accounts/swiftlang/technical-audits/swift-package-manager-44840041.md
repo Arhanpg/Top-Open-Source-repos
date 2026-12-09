@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:48:58+00:00
+- Generated: 2026-12-09T19:31:29+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, BuildSupport/SwiftSyntax/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/_AsyncFileSystem/CMakeLists.txt, Sources/Basics/CMakeLists.txt
 - Sampled source files: Fixtures/CFamilyTargets/SwiftCMixed/Sources/CExec/main.c, Fixtures/Miscellaneous/PkgConfig/SystemModuleUserClang/Sources/main.c, Fixtures/Miscellaneous/TestableExe/Sources/TestableExe3/main.c, Fixtures/XCBuild/ExecutableProducts/Bar/Sources/cbar/main.c
 - Git tree state: captured
-- Evidence fingerprint: 3231ae8d9ddbc92337f2ecd5449c55a01e4e012df827b49ebd0afc889772ae99
+- Evidence fingerprint: 4d7c8c4811b3ab92cb6329c394cd4af8a455a54e49db79c83353aef22477c829
 
 ## Unverified / unknown
 

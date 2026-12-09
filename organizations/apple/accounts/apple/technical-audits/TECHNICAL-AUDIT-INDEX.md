@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-12-09T01:02:53+00:00
+Updated: 2026-12-09T19:32:42+00:00
 
 ## Status counts
 
-- evidence_only: 105
+- evidence_only: 113
 - insufficient_evidence: 1
 - manual_reviewed: 7
 
@@ -121,7 +121,15 @@ Updated: 2026-12-09T01:02:53+00:00
 | sample-fbounds-safety-adoption-964381521 | evidence_only | [sample-fbounds-safety-adoption-964381521.md](sample-fbounds-safety-adoption-964381521.md) | [sample-fbounds-safety-adoption-964381521.yaml](sample-fbounds-safety-adoption-964381521.yaml) |
 | sample-food-truck-498435413 | evidence_only | [sample-food-truck-498435413.md](sample-food-truck-498435413.md) | [sample-food-truck-498435413.yaml](sample-food-truck-498435413.yaml) |
 | security-pcc-878036497 | evidence_only | [security-pcc-878036497.md](security-pcc-878036497.md) | [security-pcc-878036497.yaml](security-pcc-878036497.yaml) |
+| servicetalk-147747963 | evidence_only | [servicetalk-147747963.md](servicetalk-147747963.md) | [servicetalk-147747963.yaml](servicetalk-147747963.yaml) |
 | streamingsession-1159427075 | evidence_only | [streamingsession-1159427075.md](streamingsession-1159427075.md) | [streamingsession-1159427075.yaml](streamingsession-1159427075.yaml) |
+| swift-algorithms-300135838 | evidence_only | [swift-algorithms-300135838.md](swift-algorithms-300135838.md) | [swift-algorithms-300135838.yaml](swift-algorithms-300135838.yaml) |
+| swift-argument-parser-241928033 | evidence_only | [swift-argument-parser-241928033.md](swift-argument-parser-241928033.md) | [swift-argument-parser-241928033.yaml](swift-argument-parser-241928033.yaml) |
+| swift-asn1-559012777 | evidence_only | [swift-asn1-559012777.md](swift-asn1-559012777.md) | [swift-asn1-559012777.yaml](swift-asn1-559012777.yaml) |
+| swift-async-algorithms-446595498 | evidence_only | [swift-async-algorithms-446595498.md](swift-async-algorithms-446595498.md) | [swift-async-algorithms-446595498.yaml](swift-async-algorithms-446595498.yaml) |
+| swift-async-dns-resolver-289113850 | evidence_only | [swift-async-dns-resolver-289113850.md](swift-async-dns-resolver-289113850.md) | [swift-async-dns-resolver-289113850.yaml](swift-async-dns-resolver-289113850.yaml) |
+| swift-atomics-300450780 | evidence_only | [swift-atomics-300450780.md](swift-atomics-300450780.md) | [swift-atomics-300450780.yaml](swift-atomics-300450780.yaml) |
+| swift-binary-parsing-989682482 | evidence_only | [swift-binary-parsing-989682482.md](swift-binary-parsing-989682482.md) | [swift-binary-parsing-989682482.yaml](swift-binary-parsing-989682482.yaml) |
 | swiftusd-1027849444 | evidence_only | [swiftusd-1027849444.md](swiftusd-1027849444.md) | [swiftusd-1027849444.yaml](swiftusd-1027849444.yaml) |
 | swiftusd-ast-answerer-1027849920 | evidence_only | [swiftusd-ast-answerer-1027849920.md](swiftusd-ast-answerer-1027849920.md) | [swiftusd-ast-answerer-1027849920.yaml](swiftusd-ast-answerer-1027849920.yaml) |
 | swiftusd-tests-1027849686 | evidence_only | [swiftusd-tests-1027849686.md](swiftusd-tests-1027849686.md) | [swiftusd-tests-1027849686.yaml](swiftusd-tests-1027849686.yaml) |

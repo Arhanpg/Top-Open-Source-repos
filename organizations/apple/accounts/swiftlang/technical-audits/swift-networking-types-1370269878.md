@@ -6,15 +6,15 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:47:51+00:00
+- Generated: 2026-12-09T19:24:52+00:00
 
 ## Project purpose
 
-Unknown from inspected evidence
+Swift Networking Types is a Swift package of common value types for networking code, such as IP addresses and port numbers.
 
 ## Why this project is used
 
-Unknown from inspected evidence
+Swift Networking Types is a Swift package of common value types for networking code, such as IP addresses and port numbers.
 
 ## Core features
 
@@ -33,11 +33,12 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/NetworkingTypes/Port/Port.swift
+Architecture is not interpreted in evidence-only mode. Sampled source files: Benchmarks/Benchmarks/NetworkingTypesBenchmarks/Benchmarks.swift, Benchmarks/Package.swift, Package.swift, Sources/NetworkingTypes/IPAddress/IPAddress.swift
 
 ## Setup and usage
 
-No setup information established.
+- Usage: import NetworkingTypes
+- Usage: let address = IPAddress("2001:db8::1")
 
 ## Limitations and caveats
 
@@ -46,11 +47,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/swiftlang/swift-networking-types/blob/main/README.md
-- README SHA: 96ec79e193ec114939dd68de1689c3afdca13b94
+- README SHA: 6b50ea2d90019d9dc16b11687a95b2496af74611
 - Manifests: none
-- Sampled source files: Package.swift, Sources/NetworkingTypes/Port/Port.swift
+- Sampled source files: Benchmarks/Benchmarks/NetworkingTypesBenchmarks/Benchmarks.swift, Benchmarks/Package.swift, Package.swift, Sources/NetworkingTypes/IPAddress/IPAddress.swift
 - Git tree state: captured
-- Evidence fingerprint: 0ab1c1186be09f94af2dfa53a7a1e360668681e09883381d29ab0247407194de
+- Evidence fingerprint: b35907da1ebd1f480388bbb41f88f373817d4c5273628e3231ec64cef5ad1104
 
 ## Unverified / unknown
 

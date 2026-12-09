@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:06:49+00:00'
+evidence_fingerprint: 60147cda520440e5d366bead9b1fe13912d9b19a7b21f8f9e772b8c880ec49e4
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cloudformation-github-resource-providers
+  repository_id: 500539533
+  url: https://github.com/aws-ia/cloudformation-github-resource-providers
+  description: GitHub CFN Registry resource
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-18T00:31:04Z'
+  stars: 22
+  readme_url: https://github.com/aws-ia/cloudformation-github-resource-providers/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 941d57c949e0c1533c30a2a6ad6aefe8b208f7bf
+  manifest_paths:
+  - package.json
+  - GitHub-Common/package.json
+  - GitHub-Git-Tag/package.json
+  - GitHub-Organizations-Membership/package.json
+  - GitHub-Organizations-Secret/package.json
+  - GitHub-Repositories-Collaborator/package.json
+  source_files_inspected:
+  - GitHub-Common/src/abstract-base-resource.test.ts
+  - GitHub-Common/src/abstract-base-resource.ts
+  - GitHub-Common/src/abstract-github-resource.test.ts
+  - GitHub-Common/src/abstract-github-resource.ts
+  repository_tree:
+    status: captured
+    sha: 1993cf8069c776928f65b527d8ebb807323d82ce
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This collection of [AWS CloudFormation resource types][1] allow GitHub to be controlled using [AWS CloudFormation][2].
+  why_used: GitHub CFN Registry resource
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@amazon-web-services-cloudformation/cloudformation-cli-typescript-lib'
+    - '@octokit/core'
+    - '@octokit/plugin-paginate-rest'
+    - '@octokit/rest'
+    - '@octokit/types'
+    - '@types/jest'
+    - '@types/libsodium-wrappers'
+    - '@types/node'
+    - '@types/snowflake-sdk'
+    - aws-sdk
+    - class-transformer
+    - jest
+    - libsodium-wrappers
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: GitHub-Common/src/abstract-base-resource.test.ts,
+    GitHub-Common/src/abstract-base-resource.ts, GitHub-Common/src/abstract-github-resource.test.ts, GitHub-Common/src/abstract-github-resource.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cloudformation-github-resource-providers/blob/main/README.md
+  path: README.md
+  blob_sha: 941d57c949e0c1533c30a2a6ad6aefe8b208f7bf
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 78133dda94934275c722100557c7d3c371352516
+  retrieved: true
+- type: manifest
+  path: GitHub-Common/package.json
+  blob_sha: 8bd74b8bfe7aa08ef1d58664e65dc6ca03b4aae7
+  retrieved: true
+- type: manifest
+  path: GitHub-Git-Tag/package.json
+  blob_sha: c2ecb5b8f1e6ada604a5ab7aa77cc1685f81087c
+  retrieved: true
+- type: manifest
+  path: GitHub-Organizations-Membership/package.json
+  blob_sha: e8a4c93d37f7d0628d3ee230f743f05a4c93e8bb
+  retrieved: true
+- type: manifest
+  path: GitHub-Organizations-Secret/package.json
+  blob_sha: afaf0fa120c1a946b0bff5e0f42015e5afd97444
+  retrieved: true
+- type: manifest
+  path: GitHub-Repositories-Collaborator/package.json
+  blob_sha: cf019f5beecfb4177abcfeb5321e3a6b127bf03f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 143172
+    Shell: 21228
+    Python: 982
+    JavaScript: 232
+- type: Git tree
+  status: captured
+  sha: 1993cf8069c776928f65b527d8ebb807323d82ce
+  truncated: false
+- type: source_file
+  path: GitHub-Common/src/abstract-base-resource.test.ts
+  blob_sha: b719230771557297466eacd1f95ca5408e0644b8
+  retrieved: true
+- type: source_file
+  path: GitHub-Common/src/abstract-base-resource.ts
+  blob_sha: 10f5ad7d4d356e6003b5d082a02bcec776c31e99
+  retrieved: true
+- type: source_file
+  path: GitHub-Common/src/abstract-github-resource.test.ts
+  blob_sha: 7cfb78e06e13278e4a769646c43477c3a2935d3f
+  retrieved: true
+- type: source_file
+  path: GitHub-Common/src/abstract-github-resource.ts
+  blob_sha: 90444da2b27395e8e23877467ab34a79ab388d02
+  retrieved: true

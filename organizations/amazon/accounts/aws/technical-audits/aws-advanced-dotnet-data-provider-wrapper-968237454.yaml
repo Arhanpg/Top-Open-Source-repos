@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:06:40+00:00'
+evidence_fingerprint: a562a94a0a83a0e15fc6e529c571f6b3024151a4f19799e9e2f6919bc4b6f07e
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-advanced-dotnet-data-provider-wrapper
+  repository_id: 968237454
+  url: https://github.com/aws/aws-advanced-dotnet-data-provider-wrapper
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T00:19:41Z'
+  stars: 14
+  readme_url: https://github.com/aws/aws-advanced-dotnet-data-provider-wrapper/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 157fc9b90c2e8cb04e04aa83c3790488ab7e76bd
+  manifest_paths:
+  - test/integration/host/build.gradle.kts
+  source_files_inspected:
+  - AwsWrapperDataProvider.Benchmarks/src/ConnectionPluginManagerBenchmarks.cs
+  - AwsWrapperDataProvider.Benchmarks/src/Mocks/BenchmarkPlugin.cs
+  - AwsWrapperDataProvider.Benchmarks/src/Mocks/BenchmarkPluginFactory.cs
+  - AwsWrapperDataProvider.Benchmarks/src/Mocks/MockConnection.cs
+  repository_tree:
+    status: captured
+    sha: 8158b3d865ee3ea17c76ad0fd8b14456886ab77b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS Advanced .NET Data Provider Wrapper is complementary to existing .NET database drivers and aims
+    to extend their functionality to enable applications to take full advantage of the features of clustered databases
+    such as Amazon Aurora. The AWS Advanced .NET Data Provider Wrapper does not connect directly to any database,
+    but enables support of AWS and Aurora functionalities on top of an underlying .NET driver of the user's choice.
+  why_used: The AWS Advanced .NET Data Provider Wrapper is complementary to existing .NET database drivers and aims
+    to extend their functionality to enable applications to take full advantage of the features of clustered databases
+    such as Amazon Aurora. The AWS Advanced .NET Data Provider Wrapper does not connect directly to any database,
+    but enables support of AWS and Aurora functionalities on top of an underlying .NET driver of the user's choice.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Java
+    - PowerShell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AwsWrapperDataProvider.Benchmarks/src/ConnectionPluginManagerBenchmarks.cs,
+    AwsWrapperDataProvider.Benchmarks/src/Mocks/BenchmarkPlugin.cs, AwsWrapperDataProvider.Benchmarks/src/Mocks/BenchmarkPluginFactory.cs,
+    AwsWrapperDataProvider.Benchmarks/src/Mocks/MockConnection.cs'
+  setup_and_usage:
+  - 'Getting Started: For installation, connection configuration, and the full list of available plugins, see Using
+    the AWS Advanced .NET Data Provider Wrapper.'
+  - 'Getting Started: - Entity Framework Core integration'
+  - 'Getting Started: - NHibernate integration'
+  - 'Getting Started: - Release schedule and maintenance policy'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-advanced-dotnet-data-provider-wrapper/blob/main/README.md
+  path: README.md
+  blob_sha: 157fc9b90c2e8cb04e04aa83c3790488ab7e76bd
+  retrieved: true
+- type: manifest
+  path: test/integration/host/build.gradle.kts
+  blob_sha: ff05079f2d503cc6c95fdf06e56fa6fe3ae53a6a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 2912568
+    Java: 241557
+    PowerShell: 4519
+    HTML: 3616
+- type: Git tree
+  status: captured
+  sha: 8158b3d865ee3ea17c76ad0fd8b14456886ab77b
+  truncated: false
+- type: source_file
+  path: AwsWrapperDataProvider.Benchmarks/src/ConnectionPluginManagerBenchmarks.cs
+  blob_sha: a26f28d718bc0927a8ac685c204ff8c5936075e9
+  retrieved: true
+- type: source_file
+  path: AwsWrapperDataProvider.Benchmarks/src/Mocks/BenchmarkPlugin.cs
+  blob_sha: dd22d824270b421418e9dbc60780b72784331f9d
+  retrieved: true
+- type: source_file
+  path: AwsWrapperDataProvider.Benchmarks/src/Mocks/BenchmarkPluginFactory.cs
+  blob_sha: 2740bf39558017af6fd022543958d380e2347b01
+  retrieved: true
+- type: source_file
+  path: AwsWrapperDataProvider.Benchmarks/src/Mocks/MockConnection.cs
+  blob_sha: f593e3771bede2551fdff261964f968a4a5f2d97
+  retrieved: true

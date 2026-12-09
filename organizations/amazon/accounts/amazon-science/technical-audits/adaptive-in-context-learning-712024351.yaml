@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:26:55+00:00'
+evidence_fingerprint: 472fd1d834e0e572961a9baa82201c57a0ba2e356cf7dd58f5a21ebb7073cdaa
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/adaptive-in-context-learning
+  repository_id: 712024351
+  url: https://github.com/amazon-science/adaptive-in-context-learning
+  description: 'AdaICL: Which Examples to Annotate of In-Context Learning? Towards Effective and Efficient Selection'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-30T20:14:11Z'
+  stars: 19
+  readme_url: https://github.com/amazon-science/adaptive-in-context-learning/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 20ac1e1aceb51d671a340a6e6ee928f5f35f29cf
+  manifest_paths: []
+  source_files_inspected:
+  - algorithms.py
+  - annotation_methods.py
+  - get_task.py
+  - get_task_alternative.py
+  repository_tree:
+    status: captured
+    sha: 6e4dfd76dd96c066eb543351bcc9a0ae0671c38c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this work, we investigate an active learning approach for ICL, where there is a limited budget for
+    annotating examples. We propose a model-adaptive optimization-free algorithm, termed AdaICL, which identifies
+    examples that the model is uncertain about, and performs semantic diversity-based example selection. Diversity-based
+    sampling improves overall effectiveness, while uncertainty sampling improves budget efficiency and helps the
+    LLM learn new information. Moreover, AdaICL poses its sampling strategy as a Maximum Coverage problem, that
+    dynamically adapts based on the model’s feedback and can be approximately solved via greedy algorithms.
+  why_used: 'AdaICL: Which Examples to Annotate of In-Context Learning? Towards Effective and Efficient Selection'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: algorithms.py, annotation_methods.py,
+    get_task.py, get_task_alternative.py'
+  setup_and_usage:
+  - 'Installation: To establish the environment, run this code in the shell:'
+  - 'Installation: conda env create -f selective_annotation.yml'
+  - 'Installation: conda activate selective_annotation'
+  - 'Installation: We follow the general setup of Votek ( ).'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/adaptive-in-context-learning/blob/main/README.md
+  path: README.md
+  blob_sha: 20ac1e1aceb51d671a340a6e6ee928f5f35f29cf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 234643
+    Shell: 690
+- type: Git tree
+  status: captured
+  sha: 6e4dfd76dd96c066eb543351bcc9a0ae0671c38c
+  truncated: false
+- type: source_file
+  path: algorithms.py
+  blob_sha: a95326fab1c3eb9641374c2a59eef59175b69b99
+  retrieved: true
+- type: source_file
+  path: annotation_methods.py
+  blob_sha: 5058ab1ebf843d7266f61f2ff2207cd71c98164a
+  retrieved: true
+- type: source_file
+  path: get_task.py
+  blob_sha: 306f5ffafbe30f8feb8554dd667e78410651b70d
+  retrieved: true
+- type: source_file
+  path: get_task_alternative.py
+  blob_sha: 37de30be057d974a10b53cbc2eba7992fb11d7ab
+  retrieved: true

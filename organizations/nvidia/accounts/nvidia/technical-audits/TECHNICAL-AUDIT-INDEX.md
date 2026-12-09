@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-09T01:02:47+00:00
+Updated: 2026-12-09T19:32:47+00:00
 
 ## Status counts
 
-- evidence_only: 90
+- evidence_only: 98
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -96,6 +96,14 @@ Updated: 2026-12-09T01:02:47+00:00
 | model-optimizer-790916393 | evidence_only | [model-optimizer-790916393.md](model-optimizer-790916393.md) | [model-optimizer-790916393.yaml](model-optimizer-790916393.yaml) |
 | multi-model-workflows-887594680 | evidence_only | [multi-model-workflows-887594680.md](multi-model-workflows-887594680.md) | [multi-model-workflows-887594680.yaml](multi-model-workflows-887594680.yaml) |
 | nemo-agent-toolkit-944039567 | evidence_only | [nemo-agent-toolkit-944039567.md](nemo-agent-toolkit-944039567.md) | [nemo-agent-toolkit-944039567.yaml](nemo-agent-toolkit-944039567.yaml) |
+| nemo-agent-toolkit-examples-1028696219 | evidence_only | [nemo-agent-toolkit-examples-1028696219.md](nemo-agent-toolkit-examples-1028696219.md) | [nemo-agent-toolkit-examples-1028696219.yaml](nemo-agent-toolkit-examples-1028696219.yaml) |
+| nemo-agent-toolkit-ui-944725149 | evidence_only | [nemo-agent-toolkit-ui-944725149.md](nemo-agent-toolkit-ui-944725149.md) | [nemo-agent-toolkit-ui-944725149.yaml](nemo-agent-toolkit-ui-944725149.yaml) |
+| nemo-aligner-686160414 | evidence_only | [nemo-aligner-686160414.md](nemo-aligner-686160414.md) | [nemo-aligner-686160414.yaml](nemo-aligner-686160414.yaml) |
+| nemo-fabric-1270594015 | evidence_only | [nemo-fabric-1270594015.md](nemo-fabric-1270594015.md) | [nemo-fabric-1270594015.yaml](nemo-fabric-1270594015.yaml) |
+| nemo-framework-launcher-585626839 | evidence_only | [nemo-framework-launcher-585626839.md](nemo-framework-launcher-585626839.md) | [nemo-framework-launcher-585626839.yaml](nemo-framework-launcher-585626839.yaml) |
+| nemo-inspector-892831303 | evidence_only | [nemo-inspector-892831303.md](nemo-inspector-892831303.md) | [nemo-inspector-892831303.yaml](nemo-inspector-892831303.yaml) |
+| nemo-relay-1197824527 | evidence_only | [nemo-relay-1197824527.md](nemo-relay-1197824527.md) | [nemo-relay-1197824527.yaml](nemo-relay-1197824527.yaml) |
+| nemo-relay-plugins-1353826079 | evidence_only | [nemo-relay-plugins-1353826079.md](nemo-relay-plugins-1353826079.md) | [nemo-relay-plugins-1353826079.yaml](nemo-relay-plugins-1353826079.yaml) |
 | nppdx-1279262943 | evidence_only | [nppdx-1279262943.md](nppdx-1279262943.md) | [nppdx-1279262943.yaml](nppdx-1279262943.yaml) |
 | nv-kernels-772692705 | evidence_only | [nv-kernels-772692705.md](nv-kernels-772692705.md) | [nv-kernels-772692705.yaml](nv-kernels-772692705.yaml) |
 | nvflare-388876833 | evidence_only | [nvflare-388876833.md](nvflare-388876833.md) | [nvflare-388876833.yaml](nvflare-388876833.yaml) |

@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:07:03+00:00'
+evidence_fingerprint: 13c2e577228f7322ae2bd43994d98c72e2090caab0648142518df8a573e2b7ed
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Transfers_from_Legacy_Platform_into_Amazon_Connect
+  repository_id: 880980234
+  url: https://github.com/aws-samples/Transfers_from_Legacy_Platform_into_Amazon_Connect
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-30T17:58:03Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/Transfers_from_Legacy_Platform_into_Amazon_Connect/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 27292f26d15664504767c5d33e78249b523e5838
+  manifest_paths: []
+  source_files_inspected:
+  - IvrTest/rollingDnisShim_py.py
+  - Resource/rollingDnis_py.py
+  repository_tree:
+    status: captured
+    sha: 6805aecd19a9d63e9125545b0178ef0464df223a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Customers migrating from an existing on premises platform or CCaaS solution may need to transfer calls
+    from that legacy platform to Amazon Connect while maintaining context. Maintaining context when transferring
+    calls between platforms ensures that customers aren’t having to re-enter information that has been captured
+    in the legacy platform. Maintaining context when transferring calls between platforms reduces customer effort
+    and improves customer experience by not making customers start over when the call is transferred between platforms.
+    The recommended pattern to accomplish this with Amazon Connect is a technique known as rolling DNIS where a
+    pool of phone numbers are claimed within Amazon Connect that can be used as a unique identifier for these transfers.
+    Customers can use either direct dial(DID) or toll-free numbers(TFN). TFN offer carrier resiliency, but do have
+    a slightly higher '
+  why_used: 'Customers migrating from an existing on premises platform or CCaaS solution may need to transfer calls
+    from that legacy platform to Amazon Connect while maintaining context. Maintaining context when transferring
+    calls between platforms ensures that customers aren’t having to re-enter information that has been captured
+    in the legacy platform. Maintaining context when transferring calls between platforms reduces customer effort
+    and improves customer experience by not making customers start over when the call is transferred between platforms.
+    The recommended pattern to accomplish this with Amazon Connect is a technique known as rolling DNIS where a
+    pool of phone numbers are claimed within Amazon Connect that can be used as a unique identifier for these transfers.
+    Customers can use either direct dial(DID) or toll-free numbers(TFN). TFN offer carrier resiliency, but do have
+    a slightly higher '
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: IvrTest/rollingDnisShim_py.py,
+    Resource/rollingDnis_py.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Transfers_from_Legacy_Platform_into_Amazon_Connect/blob/main/README.md
+  path: README.md
+  blob_sha: 27292f26d15664504767c5d33e78249b523e5838
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 6805aecd19a9d63e9125545b0178ef0464df223a
+  truncated: false
+- type: source_file
+  path: IvrTest/rollingDnisShim_py.py
+  blob_sha: 294c108bbfff52ecc76606e55dc2c4fde038cd93
+  retrieved: true
+- type: source_file
+  path: Resource/rollingDnis_py.py
+  blob_sha: 8ca2c74b0ebe0bf8acf25141d3b96e6c76ed5e5e
+  retrieved: true

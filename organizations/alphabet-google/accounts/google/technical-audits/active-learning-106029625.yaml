@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:06:08+00:00'
+evidence_fingerprint: 8eb84cb961f287abfdf11cce71271ce6eebe15f7008eeb798b167df9800fc91f
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/active-learning
+  repository_id: 106029625
+  url: https://github.com/google/active-learning
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-05T01:29:18Z'
+  stars: 1160
+  readme_url: https://github.com/google/active-learning/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 41e2565daafbe3417e830dec27c709ae6d5db977
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - __init__.py
+  - run_experiment.py
+  - sampling_methods/__init__.py
+  - sampling_methods/bandit_discrete.py
+  repository_tree:
+    status: captured
+    sha: 75fc9cdf6bde2571dbad4ebb32d3a3ad5cd20f7f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is a python module for experimenting with different active learning algorithms. There are a few
+    key components to running active learning experiments:'
+  why_used: 'This is a python module for experimenting with different active learning algorithms. There are a few
+    key components to running active learning experiments:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - absl-py
+    - keras
+    - matplotlib
+    - numpy
+    - pandas
+    - scikit-learn
+    - scipy
+    - tensorflow
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, run_experiment.py,
+    sampling_methods/__init__.py, sampling_methods/bandit_discrete.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/active-learning/blob/master/README.md
+  path: README.md
+  blob_sha: 41e2565daafbe3417e830dec27c709ae6d5db977
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 59634c91046fe17b113149629db5b1c4dfc17061
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 126870
+- type: Git tree
+  status: captured
+  sha: 75fc9cdf6bde2571dbad4ebb32d3a3ad5cd20f7f
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: 3eeb30666a2de597a54eb3f24dcc159b9ac86b2a
+  retrieved: true
+- type: source_file
+  path: run_experiment.py
+  blob_sha: 818c723beff5a94e10c541c4bbb1cf47b2700738
+  retrieved: true
+- type: source_file
+  path: sampling_methods/__init__.py
+  blob_sha: 3eeb30666a2de597a54eb3f24dcc159b9ac86b2a
+  retrieved: true
+- type: source_file
+  path: sampling_methods/bandit_discrete.py
+  blob_sha: 44f1bf4e1d28f3032f91f8aa92046d0d7548b1fd
+  retrieved: true

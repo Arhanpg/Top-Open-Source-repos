@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:25:28+00:00'
+evidence_fingerprint: db0ca7e42b318b5cedb3502746b250666c99b61fb418f67a712e3a6cd04252a6
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NeMo-Inspector
+  repository_id: 892831303
+  url: https://github.com/NVIDIA/NeMo-Inspector
+  description: A tool for an analysis of LLM generations.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-13T11:52:46Z'
+  stars: 41
+  readme_url: https://github.com/NVIDIA/NeMo-Inspector/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a098c70a42eda679270ff1cf50c9f8da457e6257
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - nemo_inspector/__main__.py
+  - nemo_inspector/__init__.py
+  - nemo_inspector/assets/scripts/change_element_height.js
+  - nemo_inspector/assets/scripts/register_textarea.js
+  repository_tree:
+    status: captured
+    sha: 0f5394f19c42bbaf5e5855c60c9e736eb4008a03
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NeMo Inspector is a tool designed to help you analyze Large Language Model (LLM) generations. It lets
+    you explore and manipulate existing generations, apply filters, sorting criteria, and compute statistics.
+  why_used: A tool for an analysis of LLM generations.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - CSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nemo_inspector/__main__.py,
+    nemo_inspector/__init__.py, nemo_inspector/assets/scripts/change_element_height.js, nemo_inspector/assets/scripts/register_textarea.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NeMo-Inspector/blob/main/README.md
+  path: README.md
+  blob_sha: a098c70a42eda679270ff1cf50c9f8da457e6257
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: a56f14783f4d4344df205e78d64909770d967fd4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 161129
+    CSS: 2918
+    JavaScript: 2140
+- type: Git tree
+  status: captured
+  sha: 0f5394f19c42bbaf5e5855c60c9e736eb4008a03
+  truncated: false
+- type: source_file
+  path: nemo_inspector/__main__.py
+  blob_sha: 1572fdd48230d64818c714c2f07c3f8b67aa894f
+  retrieved: true
+- type: source_file
+  path: nemo_inspector/__init__.py
+  blob_sha: d9155f923f186a086a69de138e984e2fab2817ec
+  retrieved: true
+- type: source_file
+  path: nemo_inspector/assets/scripts/change_element_height.js
+  blob_sha: b789a4f2aa906a27d777d9156de62954591394c5
+  retrieved: true
+- type: source_file
+  path: nemo_inspector/assets/scripts/register_textarea.js
+  blob_sha: c124e8b24427c4300109c130c3ae464efcde7fd0
+  retrieved: true

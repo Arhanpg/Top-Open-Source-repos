@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-09T01:02:58+00:00
+Updated: 2026-12-09T19:32:40+00:00
 
 ## Status counts
 
-- evidence_only: 122
+- evidence_only: 130
 - manual_reviewed: 3
 
 ## Repository dossiers
@@ -56,8 +56,16 @@ Updated: 2026-12-09T01:02:58+00:00
 | adventureworksskiapp-54745974 | evidence_only | [adventureworksskiapp-54745974.md](adventureworksskiapp-54745974.md) | [adventureworksskiapp-54745974.yaml](adventureworksskiapp-54745974.yaml) |
 | adversarial-chatter-958806012 | evidence_only | [adversarial-chatter-958806012.md](adversarial-chatter-958806012.md) | [adversarial-chatter-958806012.yaml](adversarial-chatter-958806012.yaml) |
 | adversarialgmm-306104666 | evidence_only | [adversarialgmm-306104666.md](adversarialgmm-306104666.md) | [adversarialgmm-306104666.yaml](adversarialgmm-306104666.yaml) |
+| advocacyplatform-192029732 | evidence_only | [advocacyplatform-192029732.md](advocacyplatform-192029732.md) | [advocacyplatform-192029732.yaml](advocacyplatform-192029732.yaml) |
 | aec-challenge-292698088 | evidence_only | [aec-challenge-292698088.md](aec-challenge-292698088.md) | [aec-challenge-292698088.yaml](aec-challenge-292698088.yaml) |
+| aescode-1309922042 | evidence_only | [aescode-1309922042.md](aescode-1309922042.md) | [aescode-1309922042.yaml](aescode-1309922042.yaml) |
 | afun-demos-218607748 | evidence_only | [afun-demos-218607748.md](afun-demos-218607748.md) | [afun-demos-218607748.yaml](afun-demos-218607748.yaml) |
+| agensh-1348005664 | evidence_only | [agensh-1348005664.md](agensh-1348005664.md) | [agensh-1348005664.yaml](agensh-1348005664.yaml) |
+| agent-christine-1053006539 | evidence_only | [agent-christine-1053006539.md](agent-christine-1053006539.md) | [agent-christine-1053006539.yaml](agent-christine-1053006539.yaml) |
+| agent-for-contract-processing-solution-accelerator-948596761 | evidence_only | [agent-for-contract-processing-solution-accelerator-948596761.md](agent-for-contract-processing-solution-accelerator-948596761.md) | [agent-for-contract-processing-solution-accelerator-948596761.yaml](agent-for-contract-processing-solution-accelerator-948596761.yaml) |
+| agent-framework-samples-1064562021 | evidence_only | [agent-framework-samples-1064562021.md](agent-framework-samples-1064562021.md) | [agent-framework-samples-1064562021.yaml](agent-framework-samples-1064562021.yaml) |
+| agent-policy-author-1402489311 | evidence_only | [agent-policy-author-1402489311.md](agent-policy-author-1402489311.md) | [agent-policy-author-1402489311.yaml](agent-policy-author-1402489311.yaml) |
+| agent365-samples-1085249801 | evidence_only | [agent365-samples-1085249801.md](agent365-samples-1085249801.md) | [agent365-samples-1085249801.yaml](agent365-samples-1085249801.yaml) |
 | agic-installer-assistant-527419290 | evidence_only | [agic-installer-assistant-527419290.md](agic-installer-assistant-527419290.md) | [agic-installer-assistant-527419290.yaml](agic-installer-assistant-527419290.yaml) |
 | ahs-appservicedotnet-169285878 | evidence_only | [ahs-appservicedotnet-169285878.md](ahs-appservicedotnet-169285878.md) | [ahs-appservicedotnet-169285878.yaml](ahs-appservicedotnet-169285878.yaml) |
 | ai-206429675 | evidence_only | [ai-206429675.md](ai-206429675.md) | [ai-206429675.yaml](ai-206429675.yaml) |

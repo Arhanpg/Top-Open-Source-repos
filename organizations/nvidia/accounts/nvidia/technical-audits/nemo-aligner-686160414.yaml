@@ -1,0 +1,176 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:15:36+00:00'
+evidence_fingerprint: 84bcbfab84c36af09ed5328e929d659ee73808c1156ec3c76907360ba8f0036e
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NeMo-Aligner
+  repository_id: 686160414
+  url: https://github.com/NVIDIA/NeMo-Aligner
+  description: Scalable toolkit for efficient model alignment
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-06T21:58:57Z'
+  stars: 852
+  readme_url: https://github.com/NVIDIA/NeMo-Aligner/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8c942f87516db346c7d2399164f441bc29f3f626
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - setup.py
+  - setup/requirements.txt
+  source_files_inspected:
+  - conftest.py
+  - nemo_aligner/__init__.py
+  - nemo_aligner/algorithms/__init__.py
+  - nemo_aligner/algorithms/critic_server_trainer.py
+  repository_tree:
+    status: captured
+    sha: ec3e6055520750f85903bd2f2f8ac5a8f09df6ee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ⚠️ **As of 5/15/2025, this repository is no longer actively maintained. We recommend switching to NeMo
+    RL, a scalable and modular post-training library with seamless Hugging Face integration, Megatron Core optimizations,
+    and uses Ray as the scheduling backbone.** ⚠️
+  why_used: Scalable toolkit for efficient model alignment
+  core_features:
+  - name: '**SteerLM: Attribute Conditioned SFT as an (User-Steerable) alternative to RLHF.**'
+    description: '**SteerLM: Attribute Conditioned SFT as an (User-Steerable) alternative to RLHF.**'
+    evidence:
+    - README.md#Key Features
+  - name: Llama3-70B-SteerLM-Chat aligned with NeMo-Aligner.
+    description: Llama3-70B-SteerLM-Chat aligned with NeMo-Aligner.
+    evidence:
+    - README.md#Key Features
+  - name: Corresponding reward model Llama3-70B-SteerLM-RM.
+    description: Corresponding reward model Llama3-70B-SteerLM-RM.
+    evidence:
+    - README.md#Key Features
+  - name: Learn more at our SteerLM and HelpSteer2 papers.
+    description: Learn more at our SteerLM and HelpSteer2 papers.
+    evidence:
+    - README.md#Key Features
+  - name: '**Supervised Fine Tuning**'
+    description: '**Supervised Fine Tuning**'
+    evidence:
+    - README.md#Key Features
+  - name: '**Reward Model Training**'
+    description: '**Reward Model Training**'
+    evidence:
+    - README.md#Key Features
+  - name: '**Reinforcement Learning from Human Feedback using the PPO Algorithm**'
+    description: '**Reinforcement Learning from Human Feedback using the PPO Algorithm**'
+    evidence:
+    - README.md#Key Features
+  - name: Llama3-70B-PPO-Chat aligned with NeMo-Aligner using TRT-LLM.
+    description: Llama3-70B-PPO-Chat aligned with NeMo-Aligner using TRT-LLM.
+    evidence:
+    - README.md#Key Features
+  - name: '**Reinforcement Learning from Human Feedback using the REINFORCE Algorithm**'
+    description: '**Reinforcement Learning from Human Feedback using the REINFORCE Algorithm**'
+    evidence:
+    - README.md#Key Features
+  - name: Llama-3.1-Nemotron-70B-Instruct aligned with NeMo-Aligner using TRT-LLM.
+    description: Llama-3.1-Nemotron-70B-Instruct aligned with NeMo-Aligner using TRT-LLM.
+    evidence:
+    - README.md#Key Features
+  - name: '**Direct Preference Optimization** as described in Direct Preference Optimization: Your Language Model
+      is Secretly a Reward Model'
+    description: '**Direct Preference Optimization** as described in Direct Preference Optimization: Your Language
+      Model is Secretly a Reward Model'
+    evidence:
+    - README.md#Key Features
+  - name: Llama3-70B-DPO-Chat aligned with NeMo Aligner.
+    description: Llama3-70B-DPO-Chat aligned with NeMo Aligner.
+    evidence:
+    - README.md#Key Features
+  - name: '**Self-Play Fine-Tuning (SPIN)** as described in Self-Play Fine-Tuning Converts Weak Language Models
+      to Strong Language Models'
+    description: '**Self-Play Fine-Tuning (SPIN)** as described in Self-Play Fine-Tuning Converts Weak Language
+      Models to Strong Language Models'
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - jsonlines
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: conftest.py, nemo_aligner/__init__.py,
+    nemo_aligner/algorithms/__init__.py, nemo_aligner/algorithms/critic_server_trainer.py'
+  setup_and_usage:
+  - 'Quick start inside NeMo container: NeMo Aligner comes included with NeMo containers. On a machine with NVIDIA
+    GPUs and drivers installed run NeMo container:'
+  - 'Quick start inside NeMo container: docker run --gpus all -it --rm --shm-size=8g --ulimit memlock=-1 --ulimit
+    stack=67108864 nvcr.io/nvidia/nemo:24.07'
+  - 'Quick start inside NeMo container: Once you are inside the container, NeMo-Aligner is already installed and
+    together with NeMo and other tools can be found under /opt/ folder.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NeMo-Aligner/blob/main/README.md
+  path: README.md
+  blob_sha: 8c942f87516db346c7d2399164f441bc29f3f626
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 6eb6aad4027d5d2c3b9cf551d62f9cb97c63fd4e
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 09462e9d9f0c48fa173a6e9b4ded3979e5589878
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: cc38014553077736548ea05fc000ad4c0d7035f9
+  retrieved: true
+- type: manifest
+  path: setup/requirements.txt
+  blob_sha: 80758d8ad2f32b66ddc3abc0dbfa2a1fbf5a903e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 715005
+    Shell: 35393
+    Dockerfile: 5932
+- type: Git tree
+  status: captured
+  sha: ec3e6055520750f85903bd2f2f8ac5a8f09df6ee
+  truncated: false
+- type: source_file
+  path: conftest.py
+  blob_sha: c57b01f439dea4cd3a2467511398326e35b878df
+  retrieved: true
+- type: source_file
+  path: nemo_aligner/__init__.py
+  blob_sha: f3639afdd44005c4ee7eeb1911f002ad4adf4688
+  retrieved: true
+- type: source_file
+  path: nemo_aligner/algorithms/__init__.py
+  blob_sha: 4fc50543f1d247a021674eaea55ba5f4c224c56e
+  retrieved: true
+- type: source_file
+  path: nemo_aligner/algorithms/critic_server_trainer.py
+  blob_sha: d3a7e0d8cb9e4bdbf39c089e332a340f5436b94b
+  retrieved: true

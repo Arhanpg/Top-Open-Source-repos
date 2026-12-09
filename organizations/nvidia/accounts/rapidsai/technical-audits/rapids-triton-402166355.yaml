@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:15:44+00:00'
+evidence_fingerprint: 0f9b36ade5c2e629dfd8660a47c25fe28df7124f5bb8e5f81cdc8b9bc330517e
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/rapids-triton
+  repository_id: 402166355
+  url: https://github.com/rapidsai/rapids-triton
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-16T02:36:28Z'
+  stars: 7
+  readme_url: https://github.com/rapidsai/rapids-triton/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 59a49733636dc7088d0c2e2b95ceec4a7d198fc8
+  manifest_paths:
+  - Dockerfile
+  - cpp/CMakeLists.txt
+  - python/pyproject.toml
+  - python/setup.py
+  - cpp/src/CMakeLists.txt
+  - cpp/test/CMakeLists.txt
+  source_files_inspected:
+  - cpp/src/api.cc
+  - cpp/src/model.h
+  - cpp/src/names.h
+  - cpp/src/shared_state.h
+  repository_tree:
+    status: captured
+    sha: 619496c5e30441ee75cf2526c4ce1cebd688706b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright (c) 2021, NVIDIA CORPORATION.
+  why_used: Copyright (c) 2021, NVIDIA CORPORATION.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - CMake
+    - Shell
+    - Dockerfile
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cpp/src/api.cc, cpp/src/model.h,
+    cpp/src/names.h, cpp/src/shared_state.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/rapids-triton/blob/main/README.md
+  path: README.md
+  blob_sha: 59a49733636dc7088d0c2e2b95ceec4a7d198fc8
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 82fe4450286bfc72cbbd4c908f36f050e2c57f53
+  retrieved: true
+- type: manifest
+  path: cpp/CMakeLists.txt
+  blob_sha: bf252a56ce8a6b2e76f76d94d68ccbb0ebe45853
+  retrieved: true
+- type: manifest
+  path: python/pyproject.toml
+  blob_sha: 9787c3bdf008a57ae3cb2e27a8261eb3f134ff73
+  retrieved: true
+- type: manifest
+  path: python/setup.py
+  blob_sha: 2cfa713bb512266e55ccee72632661ae17fcc6d0
+  retrieved: true
+- type: manifest
+  path: cpp/src/CMakeLists.txt
+  blob_sha: 1d5904c26233efb50f29594c1090b878988041e3
+  retrieved: true
+- type: manifest
+  path: cpp/test/CMakeLists.txt
+  blob_sha: dbe92b2438df8ee758c5ef258f467450ed798ca5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 173710
+    Python: 38628
+    CMake: 17786
+    Shell: 7911
+    Dockerfile: 3853
+    C: 1187
+- type: Git tree
+  status: captured
+  sha: 619496c5e30441ee75cf2526c4ce1cebd688706b
+  truncated: false
+- type: source_file
+  path: cpp/src/api.cc
+  blob_sha: 7e62aa63fd8d527a08ef1de6c7f3187ce1158178
+  retrieved: true
+- type: source_file
+  path: cpp/src/model.h
+  blob_sha: 5ba95f13911e1aee2ad7c56e88e7d531983ad073
+  retrieved: true
+- type: source_file
+  path: cpp/src/names.h
+  blob_sha: 33d6fe0d747a1c38b17bec4f3fca26619b504fa4
+  retrieved: true
+- type: source_file
+  path: cpp/src/shared_state.h
+  blob_sha: b6f8981e67973d6eccebaf4a0d9fb7e952f995dd
+  retrieved: true

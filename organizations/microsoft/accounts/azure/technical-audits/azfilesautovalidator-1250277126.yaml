@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:31:36+00:00'
+evidence_fingerprint: 0572c9f61a1f88852c01be82ca00b744fb5cdc90e09dbedf5ad0be259909a763
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzFilesAutoValidator
+  repository_id: 1250277126
+  url: https://github.com/Azure/AzFilesAutoValidator
+  description: 'To gain access, please finish setting up this repository now at: '
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-03T13:01:50Z'
+  stars: 0
+  readme_url: https://github.com/Azure/AzFilesAutoValidator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b85e11cba72ab23dbdd0a1538ed5f71233ffc2ce
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - src/phase2/orchestrator.py
+  - src/phase2/pmc_packages.py
+  - src/phase2/run.py
+  repository_tree:
+    status: captured
+    sha: ffa1bc1ec9925dfa470266479b4489f243784bde
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The **AzNFS marketplace validation pipeline**. It discovers new Azure Marketplace Linux images, checks
+    whether the AzNFS package is published for them on PMC **production**, validates that the package actually installs
+    and works on each distro with **LISA**, and records a per-distro support decision — all unattended on a self-hosted
+    runner.
+  why_used: 'To gain access, please finish setting up this repository now at:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - azure-communication-email
+    - azure-identity
+    - azure-mgmt-compute
+    - requests
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/phase2/__init__.py,
+    src/phase2/orchestrator.py, src/phase2/pmc_packages.py, src/phase2/run.py'
+  setup_and_usage: []
+  limitations:
+  - 'Phase 2 — the three gates and the AzNFS support policy: For each image Phase 2 walks the version-indexed PMC
+    prod layout. Phase 2 only'
+  - 'Phase 2 — the three gates and the AzNFS support policy: ever writes three states to the DB — unknown, known_supported,'
+  - 'Phase 2 — the three gates and the AzNFS support policy: known_unsupported. pending_publish appears as a label
+    in the summary e-mail;'
+  - 'Phase 2 — the three gates and the AzNFS support policy: no code writes it today, but Phase 2 re-queues any
+    row found in that state. A'
+  - 'Phase 2 — the three gates and the AzNFS support policy: legacy pending_validation state was written by an older
+    version; those rows are'
+  - 'Phase 2 — the three gates and the AzNFS support policy: released back to unknown on the next run.'
+  - 'Phase 2 — the three gates and the AzNFS support policy: 1. **Gate 1 — repo exists?** GET / / /prod/ returns
+    200. If not,'
+  - 'Phase 2 — the three gates and the AzNFS support policy: the release is stored known_unsupported (reason: *prod
+    repo is missing*).'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzFilesAutoValidator/blob/master/README.md
+  path: README.md
+  blob_sha: b85e11cba72ab23dbdd0a1538ed5f71233ffc2ce
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 9d62a9e33f51007a6b202e32164220a3414ea31a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e5d95d9eea268c572f05343f4211086ce7bdb1d7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 454521
+    Shell: 7319
+- type: Git tree
+  status: captured
+  sha: ffa1bc1ec9925dfa470266479b4489f243784bde
+  truncated: false
+- type: source_file
+  path: src/phase2/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/phase2/orchestrator.py
+  blob_sha: 283a80aedb2b30a515d9be9b7f9ab4e816fe7107
+  retrieved: true
+- type: source_file
+  path: src/phase2/pmc_packages.py
+  blob_sha: 11aef79cef48d8b76b0f0b6809abcd86a67a25e5
+  retrieved: true
+- type: source_file
+  path: src/phase2/run.py
+  blob_sha: e7b6c64353af7f288af4cc991da68a3df345e488
+  retrieved: true

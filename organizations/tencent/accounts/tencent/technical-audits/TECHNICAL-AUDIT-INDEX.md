@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-09T01:02:49+00:00
+Updated: 2026-12-09T19:32:38+00:00
 
 ## Status counts
 
-- evidence_only: 99
+- evidence_only: 106
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -115,3 +115,10 @@ Updated: 2026-12-09T01:02:49+00:00
 | prd-generator-1473825059 | evidence_only | [prd-generator-1473825059.md](prd-generator-1473825059.md) | [prd-generator-1473825059.yaml](prd-generator-1473825059.yaml) |
 | pysc2tencentextension-162408212 | evidence_only | [pysc2tencentextension-162408212.md](pysc2tencentextension-162408212.md) | [pysc2tencentextension-162408212.yaml](pysc2tencentextension-162408212.yaml) |
 | qmui-android-88970564 | evidence_only | [qmui-android-88970564.md](qmui-android-88970564.md) | [qmui-android-88970564.yaml](qmui-android-88970564.yaml) |
+| qmui-ios-76934279 | evidence_only | [qmui-ios-76934279.md](qmui-ios-76934279.md) | [qmui-ios-76934279.yaml](qmui-ios-76934279.yaml) |
+| qmui-web-62634962 | evidence_only | [qmui-web-62634962.md](qmui-web-62634962.md) | [qmui-web-62634962.yaml](qmui-web-62634962.yaml) |
+| qmui-web-desktop-62635052 | evidence_only | [qmui-web-desktop-62635052.md](qmui-web-desktop-62635052.md) | [qmui-web-desktop-62635052.yaml](qmui-web-desktop-62635052.yaml) |
+| qt4a-68877599 | evidence_only | [qt4a-68877599.md](qt4a-68877599.md) | [qt4a-68877599.yaml](qt4a-68877599.yaml) |
+| qt4c-176942974 | evidence_only | [qt4c-176942974.md](qt4c-176942974.md) | [qt4c-176942974.yaml](qt4c-176942974.yaml) |
+| qt4i-68989155 | evidence_only | [qt4i-68989155.md](qt4i-68989155.md) | [qt4i-68989155.yaml](qt4i-68989155.yaml) |
+| qt4w-162979885 | evidence_only | [qt4w-162979885.md](qt4w-162979885.md) | [qt4w-162979885.yaml](qt4w-162979885.yaml) |

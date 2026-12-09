@@ -1,0 +1,179 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:21:12+00:00'
+evidence_fingerprint: 971b7500e9bacc1630d97b025aba2577bb0622c420d3dc4fc0abcbec3bef61bf
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-kinesis-client-net
+  repository_id: 34128772
+  url: https://github.com/awslabs/amazon-kinesis-client-net
+  description: This package provides an interface to the Amazon Kinesis Client Library (KCL) MultiLangDaemon for
+    the .NET Framework.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-20T21:50:54Z'
+  stars: 62
+  readme_url: https://github.com/awslabs/amazon-kinesis-client-net/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ea437b40d9ad92cb04c01b4a8d4ccf29acc5b0fb
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - .github/scripts/clean_up_stream_table.sh
+  - .github/scripts/create_stream.sh
+  - .github/scripts/manipulate_properties.sh
+  - .github/scripts/put_words_to_stream.sh
+  repository_tree:
+    status: captured
+    sha: 172fe166de2cc650ace27671ec28c38aaa42d93b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package provides an interface to the [Amazon Kinesis Client Library][amazon-kcl] (KCL) [MultiLangDaemon][multi-lang-daemon]
+    for the .NET Framework.
+  why_used: This package provides an interface to the Amazon Kinesis Client Library (KCL) MultiLangDaemon for the
+    .NET Framework.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-kinesis-client
+    - amazon-kinesis-client-multilang
+    - animal-sniffer-annotations
+    - annotations
+    - apache-client
+    - arns
+    - auth
+    - aws-cbor-protocol
+    - aws-core
+    - aws-java-sdk-sts
+    - aws-json-protocol
+    - aws-query-protocol
+    - checker-qual
+    - checksums
+    - checksums-spi
+    - cloudwatch
+    - commons-beanutils
+    - commons-codec
+    - commons-collections
+    - commons-collections4
+    - commons-io
+    - commons-lang3
+    - commons-logging
+    - dynamodb
+    - dynamodb-enhanced
+    - dynamodb-lock-client
+    - endpoints-spi
+    - error_prone_annotations
+    - eventstream
+    - flow
+    - guava
+    - http-auth
+    - http-auth-aws
+    - http-auth-aws-eventstream
+    - http-auth-spi
+    - http-client-spi
+    - httpclient
+    - httpcore
+    - identity-spi
+    - ion-java
+    - j2objc-annotations
+    - jackson-annotations
+    - jackson-core
+    - jackson-databind
+    - jackson-dataformat-cbor
+    - jcommander
+    - joda-time
+    - json-utils
+    - jsr305
+    - kinesis
+    - logback-classic
+    - logback-core
+    - metrics-spi
+    - netty-buffer
+    - netty-codec
+    - netty-codec-base
+    - netty-codec-http
+    - netty-codec-http2
+    - netty-common
+    - netty-handler
+    - netty-nio-client
+    - netty-reactive-streams
+    - netty-reactive-streams-http
+    - netty-resolver
+    - netty-transport
+    - netty-transport-native-epoll
+    - netty-transport-native-unix-common
+    - opentelemetry-api
+    - opentelemetry-common
+    - opentelemetry-context
+    - profiles
+    - protobuf-java
+    - protocol-core
+    - reactive-streams
+    - regions
+    - retries
+    - retries-spi
+    - rxjava
+    - schema-registry-serde
+    - sdk-core
+    - slf4j-api
+    - smithy-rpcv2-protocol
+    - sts
+    - third-party-jackson-core
+    - third-party-jackson-dataformat-cbor
+    - utils
+    - utils-lite
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/clean_up_stream_table.sh,
+    .github/scripts/create_stream.sh, .github/scripts/manipulate_properties.sh, .github/scripts/put_words_to_stream.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-kinesis-client-net/blob/master/README.md
+  path: README.md
+  blob_sha: ea437b40d9ad92cb04c01b4a8d4ccf29acc5b0fb
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: e698242e66c7c6f5c03b5f2b783e64380a00a789
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 80560
+- type: Git tree
+  status: captured
+  sha: 172fe166de2cc650ace27671ec28c38aaa42d93b
+  truncated: false
+- type: source_file
+  path: .github/scripts/clean_up_stream_table.sh
+  blob_sha: a5ff3a13dc0b4b308b4774909f5ed73cf4d47721
+  retrieved: true
+- type: source_file
+  path: .github/scripts/create_stream.sh
+  blob_sha: f0bbb243b50241426156c7cee108bdd50f56cadd
+  retrieved: true
+- type: source_file
+  path: .github/scripts/manipulate_properties.sh
+  blob_sha: 7fbebcf9d07ad99d78907048689164e5494d00da
+  retrieved: true
+- type: source_file
+  path: .github/scripts/put_words_to_stream.sh
+  blob_sha: 2fec3d26bf145c607bc90c7353ef4c0170bb59fc
+  retrieved: true

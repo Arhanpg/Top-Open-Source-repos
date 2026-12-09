@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:18:08+00:00'
+evidence_fingerprint: 7f005afd3c96fa6c1bbff8de22afaeccb443b1fe79fab2fd90d33e87c4a86033
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-asn1
+  repository_id: 559012777
+  url: https://github.com/apple/swift-asn1
+  description: An implementation of ASN.1 for Swift
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T13:07:29Z'
+  stars: 185
+  readme_url: https://github.com/apple/swift-asn1/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 06ef1ee2541b26234332d9165f86e151ba55c35d
+  manifest_paths:
+  - CMakeLists.txt
+  - Sources/CMakeLists.txt
+  - cmake/modules/CMakeLists.txt
+  - Sources/SwiftASN1/CMakeLists.txt
+  source_files_inspected:
+  - Benchmarks/Benchmarks/SwiftASN1Benchmark/Benchmarks.swift
+  - Benchmarks/Benchmarks/SwiftASN1Benchmark/CACertificates.swift
+  - Benchmarks/Benchmarks/SwiftASN1Benchmark/ParseWebPKI.swift
+  - Benchmarks/Package.swift
+  repository_tree:
+    status: captured
+    sha: e160b9a1dc315f9281399f854bcb457f33f14b43
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An implementation of ASN.1 types and DER serialization.
+  why_used: An implementation of ASN.1 for Swift
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Benchmarks/Benchmarks/SwiftASN1Benchmark/Benchmarks.swift,
+    Benchmarks/Benchmarks/SwiftASN1Benchmark/CACertificates.swift, Benchmarks/Benchmarks/SwiftASN1Benchmark/ParseWebPKI.swift,
+    Benchmarks/Package.swift'
+  setup_and_usage:
+  - 'Getting Started: To use swift-asn1, add the following dependency to your Package.swift:'
+  - 'Getting Started: .package(url: "https://github.com/apple/swift-asn1.git", .upToNextMajor(from: "1.0.0"))'
+  - 'Getting Started: You can then add the specific product dependency to your target:'
+  - 'Getting Started: .product(name: "SwiftASN1", package: "swift-asn1"),'
+  - 'Getting Started: Consult the documentation for'
+  - 'Getting Started: examples of how to use the code. A number of examples are also present in the repository itself.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-asn1/blob/main/README.md
+  path: README.md
+  blob_sha: 06ef1ee2541b26234332d9165f86e151ba55c35d
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: a4a3f9769b38b9c2a68e83b51630587662b10f9a
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: 8a0e6363dea7d921b494ae60c181d297b165b9d6
+  retrieved: true
+- type: manifest
+  path: cmake/modules/CMakeLists.txt
+  blob_sha: 19f17754b6e55c17d09872377903eebd45270d03
+  retrieved: true
+- type: manifest
+  path: Sources/SwiftASN1/CMakeLists.txt
+  blob_sha: 4babb0d1c2f82c553e43b2c5413fce3518272e93
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 375177
+    CMake: 7093
+    Shell: 902
+- type: Git tree
+  status: captured
+  sha: e160b9a1dc315f9281399f854bcb457f33f14b43
+  truncated: false
+- type: source_file
+  path: Benchmarks/Benchmarks/SwiftASN1Benchmark/Benchmarks.swift
+  blob_sha: 61b2f0478964b89b9d4bc0aa7dbb719c70fb246c
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Benchmarks/SwiftASN1Benchmark/CACertificates.swift
+  blob_sha: 17a090646837f82fe1e05f6d724d7c05eccd87b4
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Benchmarks/SwiftASN1Benchmark/ParseWebPKI.swift
+  blob_sha: adb6f0f290622ba68f3854aba8c1dfcc4138af90
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Package.swift
+  blob_sha: 34591ce261fe3564cafb7ff8c174f6723cd476a7
+  retrieved: true

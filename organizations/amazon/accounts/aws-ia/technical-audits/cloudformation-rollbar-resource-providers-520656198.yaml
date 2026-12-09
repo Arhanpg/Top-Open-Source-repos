@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:27:13+00:00'
+evidence_fingerprint: d6765b823455e54acfc9582694ee6d1e2cb52943aa36a30bafc4683359ba3322
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cloudformation-rollbar-resource-providers
+  repository_id: 520656198
+  url: https://github.com/aws-ia/cloudformation-rollbar-resource-providers
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-07T22:33:27Z'
+  stars: 2
+  readme_url: https://github.com/aws-ia/cloudformation-rollbar-resource-providers/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4c62257282e99f1ec74b2a8812c5e4c37656b622
+  manifest_paths:
+  - package.json
+  - Rollbar-Common/package.json
+  - Rollbar-Notifications-Rule/package.json
+  - Rollbar-Projects-AccessToken/package.json
+  - Rollbar-Projects-Project/package.json
+  - Rollbar-Teams-Membership/package.json
+  source_files_inspected:
+  - Rollbar-Common/src/abstract-base-resource.test.ts
+  - Rollbar-Common/src/abstract-base-resource.ts
+  - Rollbar-Common/src/abstract-rollbar-resource.test.ts
+  - Rollbar-Common/src/abstract-rollbar-resource.ts
+  repository_tree:
+    status: captured
+    sha: 426245b74d9c9859a520cabd858faf0f8fcf2aa8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This collection of [AWS CloudFormation resource types][1] allow Rollbar to be controlled using [AWS CloudFormation][2].
+  why_used: This collection of [AWS CloudFormation resource types][1] allow Rollbar to be controlled using [AWS
+    CloudFormation][2].
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@amazon-web-services-cloudformation/cloudformation-cli-typescript-lib'
+    - '@types/jest'
+    - '@types/node'
+    - aws-sdk
+    - axios
+    - class-transformer
+    - jest
+    - ts-jest
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Rollbar-Common/src/abstract-base-resource.test.ts,
+    Rollbar-Common/src/abstract-base-resource.ts, Rollbar-Common/src/abstract-rollbar-resource.test.ts, Rollbar-Common/src/abstract-rollbar-resource.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cloudformation-rollbar-resource-providers/blob/main/README.md
+  path: README.md
+  blob_sha: 4c62257282e99f1ec74b2a8812c5e4c37656b622
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 201cf701dd59c8c51e07ff2f93c3242221aeb332
+  retrieved: true
+- type: manifest
+  path: Rollbar-Common/package.json
+  blob_sha: 0ae20e7e4dea2a6b968dd07526c5ac9c6c89f496
+  retrieved: true
+- type: manifest
+  path: Rollbar-Notifications-Rule/package.json
+  blob_sha: 14c5e0eb4825547da8ac6f8c0c53411ad39da3df
+  retrieved: true
+- type: manifest
+  path: Rollbar-Projects-AccessToken/package.json
+  blob_sha: 3e87740e681447554f7433f08675e590182fdeb4
+  retrieved: true
+- type: manifest
+  path: Rollbar-Projects-Project/package.json
+  blob_sha: d4a401f38d32c64ef2d67801e252875f50440682
+  retrieved: true
+- type: manifest
+  path: Rollbar-Teams-Membership/package.json
+  blob_sha: 95f4d2310362461ea552bc598ea7decf4ed56007
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 111744
+    Shell: 20927
+    Python: 1068
+    JavaScript: 232
+- type: Git tree
+  status: captured
+  sha: 426245b74d9c9859a520cabd858faf0f8fcf2aa8
+  truncated: false
+- type: source_file
+  path: Rollbar-Common/src/abstract-base-resource.test.ts
+  blob_sha: 9cf5a692a756ffbf81dcc950d88df50a56b49676
+  retrieved: true
+- type: source_file
+  path: Rollbar-Common/src/abstract-base-resource.ts
+  blob_sha: 358388af459ec5e24f385fc580895c12a57cc4f8
+  retrieved: true
+- type: source_file
+  path: Rollbar-Common/src/abstract-rollbar-resource.test.ts
+  blob_sha: 1f1ced55e875a3b191abdc51113672c2a2957671
+  retrieved: true
+- type: source_file
+  path: Rollbar-Common/src/abstract-rollbar-resource.ts
+  blob_sha: 99cfc9992c6e37983a1f3a84899ac71a35caaac4
+  retrieved: true

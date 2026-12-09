@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:30:24+00:00'
+evidence_fingerprint: bff6fa6e7d4ccc99990cfc098b0147f61570e3cdb5aaea50e234975ebf1bd705
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-advanced-ruby-driver-wrapper
+  repository_id: 1233308150
+  url: https://github.com/aws/aws-advanced-ruby-driver-wrapper
+  description: The AWS Advanced Ruby Driver Wrapper is complementary to existing Ruby drivers and adapters and allows
+    an application to take advantage of the features of clustered databases such as Amazon Aurora.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T20:17:37Z'
+  stars: 28
+  readme_url: https://github.com/aws/aws-advanced-ruby-driver-wrapper/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2c57f746afbc83e94c0ed716b7923be3539a2d26
+  manifest_paths:
+  - Gemfile
+  - spec/integration/host/build.gradle.kts
+  source_files_inspected:
+  - lib/aws_advanced_ruby_driver_wrapper.rb
+  - lib/aws_advanced_ruby_driver_wrapper/active_record/aws_action_cable_postgresql_support.rb
+  - lib/aws_advanced_ruby_driver_wrapper/active_record/aws_connection_handler.rb
+  - lib/aws_advanced_ruby_driver_wrapper/active_record/aws_mysql2_adapter.rb
+  repository_tree:
+    status: captured
+    sha: 5d7b7bb74a1e0651122e80a65cd61e4089dd054b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The **AWS Advanced Ruby Driver Wrapper** is complementary to an existing Ruby database driver and aims
+    to extend the functionality of the driver to enable applications to take full advantage of the features of clustered
+    databases such as Amazon Aurora. In other words, the AWS Advanced Ruby Driver Wrapper does not connect directly
+    to any database, but enables support of AWS and Aurora functionalities on top of an underlying Ruby driver of
+    the user's choice. This approach enables service-specific enhancements without requiring users to change their
+    workflow with their existing Ruby drivers and tooling.
+  why_used: The AWS Advanced Ruby Driver Wrapper is complementary to existing Ruby drivers and adapters and allows
+    an application to take advantage of the features of clustered databases such as Amazon Aurora.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - Java
+    - PLpgSQL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/aws_advanced_ruby_driver_wrapper.rb,
+    lib/aws_advanced_ruby_driver_wrapper/active_record/aws_action_cable_postgresql_support.rb, lib/aws_advanced_ruby_driver_wrapper/active_record/aws_connection_handler.rb,
+    lib/aws_advanced_ruby_driver_wrapper/active_record/aws_mysql2_adapter.rb'
+  setup_and_usage:
+  - 'Installation: Add this line to your application''s Gemfile:'
+  - 'Installation: gem ''aws_advanced_ruby_driver_wrapper'''
+  - 'Installation: For MySQL users, also install one of the underlying drivers:'
+  - 'Getting Started: The wrapper registers three ActiveRecord adapters — aws_mysql2, aws_trilogy and aws_postgresql
+    — that are drop-in replacements for the standard mysql2, trilogy and postgresql adapters.'
+  - 'Getting Started: Require the appropriate entry point for your database:'
+  - 'Quick start: 1. Download or copy SKILL.md from the latest release, or the whole skills/ruby-wrapper-configuration-assistant
+    folder. The copy on main can describe changes that aren''t released yet; it marks them [Unreleased], and the
+    AI won''t recommend them for a released gem version.'
+  - 'Quick start: 2. Add it to your AI tool:'
+  - 'Quick start: - **Tools that support Agent Skills** (Kiro, Cursor, Claude Code, GitHub Copilot in VS Code, and
+    others): copy the ruby-wrapper-configuration-assistant folder (or create a folder with that name and save SKILL.md
+    in it) into one of the tool''s skills directories. The folder name must match the name field at the top of the
+    file (ruby-wrapper-configura'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-advanced-ruby-driver-wrapper/blob/main/README.md
+  path: README.md
+  blob_sha: 2c57f746afbc83e94c0ed716b7923be3539a2d26
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 3d49fb717187699ddbc6d71bf902a2643bcb3c83
+  retrieved: true
+- type: manifest
+  path: spec/integration/host/build.gradle.kts
+  blob_sha: 0dafd1ee66a7b895faf5bade607ab0056e784145
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 3153875
+    Java: 297599
+    PLpgSQL: 2167
+- type: Git tree
+  status: captured
+  sha: 5d7b7bb74a1e0651122e80a65cd61e4089dd054b
+  truncated: false
+- type: source_file
+  path: lib/aws_advanced_ruby_driver_wrapper.rb
+  blob_sha: 0efb654805926254999938caab341aa05919ed29
+  retrieved: true
+- type: source_file
+  path: lib/aws_advanced_ruby_driver_wrapper/active_record/aws_action_cable_postgresql_support.rb
+  blob_sha: 903c367d54532ac84e83be4fea3bc3b071b980fa
+  retrieved: true
+- type: source_file
+  path: lib/aws_advanced_ruby_driver_wrapper/active_record/aws_connection_handler.rb
+  blob_sha: 785f0809b0a22f4e011a282f013a6f0de30bc8e9
+  retrieved: true
+- type: source_file
+  path: lib/aws_advanced_ruby_driver_wrapper/active_record/aws_mysql2_adapter.rb
+  blob_sha: a90b3c08fe834047b26ab7931523c4e24dd67157
+  retrieved: true

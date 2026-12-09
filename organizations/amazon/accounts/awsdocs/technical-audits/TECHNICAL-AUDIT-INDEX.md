@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-09T01:02:52+00:00
+Updated: 2026-12-09T19:32:45+00:00
 
 ## Status counts
 
-- evidence_only: 137
+- evidence_only: 145
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -146,6 +146,14 @@ Updated: 2026-12-09T01:02:52+00:00
 | aws-client-vpn-user-guide-162766413 | evidence_only | [aws-client-vpn-user-guide-162766413.md](aws-client-vpn-user-guide-162766413.md) | [aws-client-vpn-user-guide-162766413.yaml](aws-client-vpn-user-guide-162766413.yaml) |
 | aws-cloud-map-developer-guide-256846515 | evidence_only | [aws-cloud-map-developer-guide-256846515.md](aws-cloud-map-developer-guide-256846515.md) | [aws-cloud-map-developer-guide-256846515.yaml](aws-cloud-map-developer-guide-256846515.yaml) |
 | aws-cloud9-user-guide-116439929 | evidence_only | [aws-cloud9-user-guide-116439929.md](aws-cloud9-user-guide-116439929.md) | [aws-cloud9-user-guide-116439929.yaml](aws-cloud9-user-guide-116439929.yaml) |
+| aws-cloudformation-user-guide-115147155 | evidence_only | [aws-cloudformation-user-guide-115147155.md](aws-cloudformation-user-guide-115147155.md) | [aws-cloudformation-user-guide-115147155.yaml](aws-cloudformation-user-guide-115147155.yaml) |
+| aws-cloudhsm-user-guide-110871140 | evidence_only | [aws-cloudhsm-user-guide-110871140.md](aws-cloudhsm-user-guide-110871140.md) | [aws-cloudhsm-user-guide-110871140.yaml](aws-cloudhsm-user-guide-110871140.yaml) |
+| aws-cloudtrail-user-guide-123324598 | evidence_only | [aws-cloudtrail-user-guide-123324598.md](aws-cloudtrail-user-guide-123324598.md) | [aws-cloudtrail-user-guide-123324598.yaml](aws-cloudtrail-user-guide-123324598.yaml) |
+| aws-codeartifact-user-guide-279382969 | evidence_only | [aws-codeartifact-user-guide-279382969.md](aws-codeartifact-user-guide-279382969.md) | [aws-codeartifact-user-guide-279382969.yaml](aws-codeartifact-user-guide-279382969.yaml) |
+| aws-codebuild-user-guide-123008341 | evidence_only | [aws-codebuild-user-guide-123008341.md](aws-codebuild-user-guide-123008341.md) | [aws-codebuild-user-guide-123008341.yaml](aws-codebuild-user-guide-123008341.yaml) |
+| aws-codecommit-user-guide-123160167 | evidence_only | [aws-codecommit-user-guide-123160167.md](aws-codecommit-user-guide-123160167.md) | [aws-codecommit-user-guide-123160167.yaml](aws-codecommit-user-guide-123160167.yaml) |
+| aws-codedeploy-user-guide-115057593 | evidence_only | [aws-codedeploy-user-guide-115057593.md](aws-codedeploy-user-guide-115057593.md) | [aws-codedeploy-user-guide-115057593.yaml](aws-codedeploy-user-guide-115057593.yaml) |
+| aws-codepipeline-user-guide-115057467 | evidence_only | [aws-codepipeline-user-guide-115057467.md](aws-codepipeline-user-guide-115057467.md) | [aws-codepipeline-user-guide-115057467.yaml](aws-codepipeline-user-guide-115057467.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

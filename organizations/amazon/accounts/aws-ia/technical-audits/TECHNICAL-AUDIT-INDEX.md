@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-09T01:02:54+00:00
+Updated: 2026-12-09T19:32:45+00:00
 
 ## Status counts
 
-- evidence_only: 140
+- evidence_only: 148
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -154,4 +154,12 @@ Updated: 2026-12-09T01:02:54+00:00
 | cloudformation-databricks-resource-providers-505578670 | evidence_only | [cloudformation-databricks-resource-providers-505578670.md](cloudformation-databricks-resource-providers-505578670.md) | [cloudformation-databricks-resource-providers-505578670.yaml](cloudformation-databricks-resource-providers-505578670.yaml) |
 | cloudformation-dynatrace-resource-providers-500936480 | evidence_only | [cloudformation-dynatrace-resource-providers-500936480.md](cloudformation-dynatrace-resource-providers-500936480.md) | [cloudformation-dynatrace-resource-providers-500936480.yaml](cloudformation-dynatrace-resource-providers-500936480.yaml) |
 | cloudformation-fastly-resource-providers-505579394 | evidence_only | [cloudformation-fastly-resource-providers-505579394.md](cloudformation-fastly-resource-providers-505579394.md) | [cloudformation-fastly-resource-providers-505579394.yaml](cloudformation-fastly-resource-providers-505579394.yaml) |
+| cloudformation-github-resource-providers-500539533 | evidence_only | [cloudformation-github-resource-providers-500539533.md](cloudformation-github-resource-providers-500539533.md) | [cloudformation-github-resource-providers-500539533.yaml](cloudformation-github-resource-providers-500539533.yaml) |
+| cloudformation-gitlab-resource-providers-500539744 | evidence_only | [cloudformation-gitlab-resource-providers-500539744.md](cloudformation-gitlab-resource-providers-500539744.md) | [cloudformation-gitlab-resource-providers-500539744.yaml](cloudformation-gitlab-resource-providers-500539744.yaml) |
+| cloudformation-laceworks-resource-providers-520655544 | evidence_only | [cloudformation-laceworks-resource-providers-520655544.md](cloudformation-laceworks-resource-providers-520655544.md) | [cloudformation-laceworks-resource-providers-520655544.yaml](cloudformation-laceworks-resource-providers-520655544.yaml) |
+| cloudformation-newrelic-resource-providers-500539952 | evidence_only | [cloudformation-newrelic-resource-providers-500539952.md](cloudformation-newrelic-resource-providers-500539952.md) | [cloudformation-newrelic-resource-providers-500539952.yaml](cloudformation-newrelic-resource-providers-500539952.yaml) |
+| cloudformation-okta-resource-providers-500936140 | evidence_only | [cloudformation-okta-resource-providers-500936140.md](cloudformation-okta-resource-providers-500936140.md) | [cloudformation-okta-resource-providers-500936140.yaml](cloudformation-okta-resource-providers-500936140.yaml) |
+| cloudformation-pagerduty-resource-providers-500936295 | evidence_only | [cloudformation-pagerduty-resource-providers-500936295.md](cloudformation-pagerduty-resource-providers-500936295.md) | [cloudformation-pagerduty-resource-providers-500936295.yaml](cloudformation-pagerduty-resource-providers-500936295.yaml) |
+| cloudformation-rollbar-resource-providers-520656198 | evidence_only | [cloudformation-rollbar-resource-providers-520656198.md](cloudformation-rollbar-resource-providers-520656198.md) | [cloudformation-rollbar-resource-providers-520656198.yaml](cloudformation-rollbar-resource-providers-520656198.yaml) |
+| cloudformation-snowflake-resource-providers-505581661 | evidence_only | [cloudformation-snowflake-resource-providers-505581661.md](cloudformation-snowflake-resource-providers-505581661.md) | [cloudformation-snowflake-resource-providers-505581661.yaml](cloudformation-snowflake-resource-providers-505581661.yaml) |
 | github-411533239 | evidence_only | [github-411533239.md](github-411533239.md) | [github-411533239.yaml](github-411533239.yaml) |

@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:13:52+00:00'
+evidence_fingerprint: a7ec29ac4431abe426a923ec09ade0cef56a8008b26ec122a8644be780d47cfd
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cloudformation-laceworks-resource-providers
+  repository_id: 520655544
+  url: https://github.com/aws-ia/cloudformation-laceworks-resource-providers
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-07T22:33:31Z'
+  stars: 1
+  readme_url: https://github.com/aws-ia/cloudformation-laceworks-resource-providers/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8956485b5362682a87842fe580fde466642e2e15
+  manifest_paths:
+  - package.json
+  - Lacework-Agents-Token/package.json
+  - Lacework-Alerts-Channel/package.json
+  - Lacework-Alerts-Profile/package.json
+  - Lacework-Alerts-Rule/package.json
+  - Lacework-Common/package.json
+  source_files_inspected:
+  - Lacework-Agents-Token/src/handlers.ts
+  - Lacework-Agents-Token/src/models.ts
+  - Lacework-Alerts-Channel/src/handlers.ts
+  - Lacework-Alerts-Channel/src/models.ts
+  repository_tree:
+    status: captured
+    sha: f007715d3c270efb1008f09d509f4fae5ebba1ec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This collection of CloudFormation resource types allow Lacework to be controlled using AWS CloudFormation.
+  why_used: This collection of CloudFormation resource types allow Lacework to be controlled using AWS CloudFormation.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@amazon-web-services-cloudformation/cloudformation-cli-typescript-lib'
+    - '@types/jest'
+    - '@types/node'
+    - aws-sdk
+    - axios
+    - class-transformer
+    - jest
+    - ts-jest
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Lacework-Agents-Token/src/handlers.ts,
+    Lacework-Agents-Token/src/models.ts, Lacework-Alerts-Channel/src/handlers.ts, Lacework-Alerts-Channel/src/models.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cloudformation-laceworks-resource-providers/blob/main/README.md
+  path: README.md
+  blob_sha: 8956485b5362682a87842fe580fde466642e2e15
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c7f5c40bc5c54166e70f1c2a12bcadadb3dff15c
+  retrieved: true
+- type: manifest
+  path: Lacework-Agents-Token/package.json
+  blob_sha: fc073c277c673ca7a5f13a0167129c1391fdf4d7
+  retrieved: true
+- type: manifest
+  path: Lacework-Alerts-Channel/package.json
+  blob_sha: 31773f58efb612ec088e698217655a2381097a6d
+  retrieved: true
+- type: manifest
+  path: Lacework-Alerts-Profile/package.json
+  blob_sha: 1fa65ddd6df8ab1b112a0529392f78477479a15a
+  retrieved: true
+- type: manifest
+  path: Lacework-Alerts-Rule/package.json
+  blob_sha: b360d5f24c763388493bb06a081e44c74ac580ca
+  retrieved: true
+- type: manifest
+  path: Lacework-Common/package.json
+  blob_sha: 7cb370f398cb0fbf8fa8ea2ee05a4322fabd0f91
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 112285
+    JavaScript: 458
+- type: Git tree
+  status: captured
+  sha: f007715d3c270efb1008f09d509f4fae5ebba1ec
+  truncated: false
+- type: source_file
+  path: Lacework-Agents-Token/src/handlers.ts
+  blob_sha: 9cc92db198ce21479c7a4027ff74cc39e8f16437
+  retrieved: true
+- type: source_file
+  path: Lacework-Agents-Token/src/models.ts
+  blob_sha: c3ce38b94f7d59d87fbc7736f6f65935027cd1d5
+  retrieved: true
+- type: source_file
+  path: Lacework-Alerts-Channel/src/handlers.ts
+  blob_sha: 071b60ee3b59294cebf2697d8bb3c2c908d73eee
+  retrieved: true
+- type: source_file
+  path: Lacework-Alerts-Channel/src/models.ts
+  blob_sha: 3acd3170cbef35499365af8f817465a8cff58d84
+  retrieved: true

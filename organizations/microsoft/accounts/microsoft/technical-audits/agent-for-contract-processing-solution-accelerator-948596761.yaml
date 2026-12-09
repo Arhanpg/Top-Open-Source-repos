@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:28:31+00:00'
+evidence_fingerprint: 6e81978952134070b1dd9f07f0862b79e3520cbd0c49ef58b37f969005f0cdf6
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Agent-for-Contract-Processing-Solution-Accelerator
+  repository_id: 948596761
+  url: https://github.com/microsoft/Agent-for-Contract-Processing-Solution-Accelerator
+  description: Solution Accelerator to show how to deploy an Agent configured in Copilot Studio to streamline NDA
+    document creation, management and signing.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-01T20:20:22Z'
+  stars: 48
+  readme_url: https://github.com/microsoft/Agent-for-Contract-Processing-Solution-Accelerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8b75d40d0db431b781174440d05fc171534cdca4
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 6d0305332d6109d4f65c4caeccab869cf9e825ba
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This solution streamlines contract management by creating, finding, managing and sharing contracts which
+    lead to saving time and resources by automating contract processing workflows. The solution leverages Copilot
+    Studio, Dataverse, Power Automate, SharePoint, Microsoft Teams and a 3rd party e-signature connector.
+  why_used: Solution Accelerator to show how to deploy an Agent configured in Copilot Studio to streamline NDA document
+    creation, management and signing.
+  core_features:
+  - name: '**Generate contracts**'
+    description: '**Generate contracts**'
+    evidence:
+    - README.md#Key features
+  - name: '**Search and summarize**'
+    description: '**Search and summarize**'
+    evidence:
+    - README.md#Key features
+  - name: '**Automate processes**'
+    description: '**Automate processes**'
+    evidence:
+    - README.md#Key features
+  - name: '**Extend and integrate**'
+    description: '**Extend and integrate**'
+    evidence:
+    - README.md#Key features
+  - name: '**Converse naturally**'
+    description: '**Converse naturally**'
+    evidence:
+    - README.md#Key features
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Security guidelines: You may want to ensure that you configure any Copilot Studio actions, and any Connections
+    used in Power automate flows, to use the authentication that is appropriate for your organization and scenario.'
+  - 'Security guidelines: Depending on your desired security model, you may wish to select user authentication for
+    actions rather than agent author authentication. For power automate flows, you may wish to configure connections
+    to use the credentials of run-only users, or with a specific connection that you create.'
+  - 'Security guidelines: Please note that this solution leverages a custom Dataverse table called ''NDA Agreements''
+    which stores metadata related to the generated NDA document. Creation of a security role to manage Account,
+    Contact and NDA agreement table access for end users is recommended based on organizational best practices and
+    needs.'
+  - 'Security guidelines: Also note that this solution leverages a SharePoint site and document library for the
+    storage of unsigned, signed, and template NDA Agreements. Ensure that the security settings for your site and
+    library are managed in accordance with your organizational best practices and needs. See Managing SharePoint
+    Online Security for more details.'
+  - 'Security guidelines: See these resources for more details on setting up authentication:'
+  - 'Security guidelines: * Configure user authentication for actions'
+  - 'Security guidelines: * Manage owners and users in your flows with Power automate'
+  - 'Security guidelines: * Managing SharePoint Online Security'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Agent-for-Contract-Processing-Solution-Accelerator/blob/main/README.md
+  path: README.md
+  blob_sha: 8b75d40d0db431b781174440d05fc171534cdca4
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 6d0305332d6109d4f65c4caeccab869cf9e825ba
+  truncated: false

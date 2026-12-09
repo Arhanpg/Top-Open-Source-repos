@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:29:52+00:00'
+evidence_fingerprint: 8f2f0c11f2e41b48f4380876232ee791b47b6219801d6ec40a6873408c926751
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/addlicense
+  repository_id: 62048325
+  url: https://github.com/google/addlicense
+  description: A program which ensures source code files have copyright license headers by scanning directory patterns
+    recursively
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-28T18:50:02Z'
+  stars: 891
+  readme_url: https://github.com/google/addlicense/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c74ccbf02ae3546ebed15014068c7f864a98fb2e
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - testdata/expected/Gemfile
+  - testdata/initial/Gemfile
+  source_files_inspected:
+  - main.go
+  - main_test.go
+  - testdata/expected/file.c
+  - testdata/expected/file.cc
+  repository_tree:
+    status: captured
+    sha: 87c31a87f8738b5b09e13b5adca7bebf2f626a03
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The program ensures source code files have copyright license headers by scanning directory patterns recursively.
+  why_used: A program which ensures source code files have copyright license headers by scanning directory patterns
+    recursively
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/bmatcuk/doublestar/v4
+    - golang.org/x/sync
+    build_and_package_tools:
+    - Docker build configuration
+    - Bundler manifest
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, main_test.go,
+    testdata/expected/file.c, testdata/expected/file.cc'
+  setup_and_usage:
+  - 'usage: addlicense [flags] pattern [pattern ...]'
+  - 'usage: -c copyright holder (default "Google LLC")'
+  - 'usage: -check check only mode: verify presence of license headers and exit with non-zero code if missing'
+  - 'usage: -ignore file patterns to ignore, for example: -ignore **/*.go -ignore vendor/**'
+  - 'usage: -l license type: apache, bsd, mit, mpl (default "apache")'
+  - 'usage: -s Include SPDX identifier in license header. Set -s=only to only include SPDX identifier.'
+  - 'usage: -v verbose mode: print the name of the files that are modified'
+  - 'usage: -y copyright year(s) (default is the current year)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/addlicense/blob/master/README.md
+  path: README.md
+  blob_sha: c74ccbf02ae3546ebed15014068c7f864a98fb2e
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 39ef329822e9a8524303fa09c78fa7599f689250
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: c2be124834635de5f7594e3c9c5c79b7e53bc7c4
+  retrieved: true
+- type: manifest
+  path: testdata/expected/Gemfile
+  blob_sha: 6975e59788eb10d66d5ef33a0481e97a88304660
+  retrieved: true
+- type: manifest
+  path: testdata/initial/Gemfile
+  blob_sha: 08b85bf4582a9eb213e255eeffc7c1734382b903
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 36699
+    Dockerfile: 345
+- type: Git tree
+  status: captured
+  sha: 87c31a87f8738b5b09e13b5adca7bebf2f626a03
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: e80f49847f81fd824891bd686a688cbe0dc3214e
+  retrieved: true
+- type: source_file
+  path: main_test.go
+  blob_sha: 963717c38cdfa56aef5d4d9c3f2099e6b052693d
+  retrieved: true
+- type: source_file
+  path: testdata/expected/file.c
+  blob_sha: 6617a5602581d3367bf9e6f76c153018c22e1e84
+  retrieved: true
+- type: source_file
+  path: testdata/expected/file.cc
+  blob_sha: da7223195edebec2ade2c98b1e048f8098c6b835
+  retrieved: true

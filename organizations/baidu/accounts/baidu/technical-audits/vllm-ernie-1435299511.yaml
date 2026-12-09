@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:07:52+00:00'
+evidence_fingerprint: 88a2a9c7222fc45525736614b5bc2e0725772d46b51a821559aac8f80e2f813a
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/vLLM-ERNIE
+  repository_id: 1435299511
+  url: https://github.com/baidu/vLLM-ERNIE
+  description: vLLM-based inference plugin for the open-source ERNIE models.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T08:14:45Z'
+  stars: 42
+  readme_url: https://github.com/baidu/vLLM-ERNIE/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 27b5bc5a1cb155a025fb56845733eed099469393
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/vllm_ernie/__init__.py
+  - src/vllm_ernie/models/__init__.py
+  - src/vllm_ernie/models/ernie5_5/__init__.py
+  - src/vllm_ernie/models/ernie5_5/config.py
+  repository_tree:
+    status: captured
+    sha: 52faf2e0071c955c2b071f17d2aa1578bab96756
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'vLLM plugin for ERNIE models, one package per model under src/vllm_ernie/models/. It currently serves
+    ERNIE 5.5 (Ernie5_5_MoeForCausalLM: HCA + MLA-DSA, mHC, MoE), base and chat checkpoints, with ECHO (MTP) and
+    DSpark speculative decoding, the ERNIE chat renderer and the ernie5 reasoning / tool-call parsers. It runs on
+    the released vLLM **0.32.0** wheel, unmodified, on NVIDIA GPUs only.'
+  why_used: vLLM-based inference plugin for the open-source ERNIE models.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - vllm
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/vllm_ernie/__init__.py,
+    src/vllm_ernie/models/__init__.py, src/vllm_ernie/models/ernie5_5/__init__.py, src/vllm_ernie/models/ernie5_5/config.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/vLLM-ERNIE/blob/main/README.md
+  path: README.md
+  blob_sha: 27b5bc5a1cb155a025fb56845733eed099469393
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: ef70dfa59636712d2a728c8fa2785f5ed4a15f9a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 363861
+- type: Git tree
+  status: captured
+  sha: 52faf2e0071c955c2b071f17d2aa1578bab96756
+  truncated: false
+- type: source_file
+  path: src/vllm_ernie/__init__.py
+  blob_sha: b506de64e0875666874b8673534132de4d29538e
+  retrieved: true
+- type: source_file
+  path: src/vllm_ernie/models/__init__.py
+  blob_sha: 208f01a7cb5ee04c88d276fec2082cd4e830884b
+  retrieved: true
+- type: source_file
+  path: src/vllm_ernie/models/ernie5_5/__init__.py
+  blob_sha: 29455108b615eb0426d1638cedc839efd45c61b0
+  retrieved: true
+- type: source_file
+  path: src/vllm_ernie/models/ernie5_5/config.py
+  blob_sha: 9c9fb1cd56ed259a9e78365d2139c7517e309792
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:45:12+00:00
+- Generated: 2026-12-09T19:22:29+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, listener/go.mod, listener/Makefile, runtime-watcher/Dockerfile, runtime-watcher/go.mod, runtime-watcher/Makefile
 - Sampled source files: runtime-watcher/main.go, listener/pkg/metrics/metrics.go, listener/pkg/v2/certificate/parse_certificate.go, listener/pkg/v2/certificate/parse_certificate_test.go
 - Git tree state: captured
-- Evidence fingerprint: f63af15e1e199bbcdfe3ff0c8828d8fd544ebb0fde4807f82797b910897216c1
+- Evidence fingerprint: dc04066302276389c083ce7ed277360fb1918197542533b7be4c2e2399c93429
 
 ## Unverified / unknown
 

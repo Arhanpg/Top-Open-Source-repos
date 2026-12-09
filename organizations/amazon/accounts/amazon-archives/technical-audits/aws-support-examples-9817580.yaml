@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:30:07+00:00'
+evidence_fingerprint: 2120d257ace99995fd6da8f78cc924f52d433a21d70cb22ea3ea7aa810a17721
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-support-examples
+  repository_id: 9817580
+  url: https://github.com/amazon-archives/aws-support-examples
+  description: ARCHIVED
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2013-05-02T17:17:46Z'
+  stars: 6
+  readme_url: https://github.com/amazon-archives/aws-support-examples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b330daeeb73a6d60a3b33ad67846a14726b31a9e
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazon/aws/supportapi/samples/TrustedAdvisorStats.java
+  repository_tree:
+    status: captured
+    sha: 1ebefb71a0fb1e2906226f59dd46998c03d418d9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: aws-support-examples ====================
+  why_used: ARCHIVED
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-java-sdk
+    - exec-maven-plugin
+    - maven-compiler-plugin
+    - supportApiSamples
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazon/aws/supportapi/samples/TrustedAdvisorStats.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-support-examples/blob/master/README.md
+  path: README.md
+  blob_sha: b330daeeb73a6d60a3b33ad67846a14726b31a9e
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 58540fac65e4fca1bf493375aa7ec7f55c14306f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 4719
+- type: Git tree
+  status: captured
+  sha: 1ebefb71a0fb1e2906226f59dd46998c03d418d9
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazon/aws/supportapi/samples/TrustedAdvisorStats.java
+  blob_sha: 502d1a5f528a2d67c2bf73cc9d9b8ed23e75801f
+  retrieved: true

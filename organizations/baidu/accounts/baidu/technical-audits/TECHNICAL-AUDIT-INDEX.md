@@ -1,10 +1,10 @@
 # Technical audits — baidu
 
-Updated: 2026-12-09T01:02:56+00:00
+Updated: 2026-12-09T19:32:33+00:00
 
 ## Status counts
 
-- evidence_only: 120
+- evidence_only: 123
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -138,4 +138,7 @@ Updated: 2026-12-09T01:02:56+00:00
 | unit-uskit-160358563 | evidence_only | [unit-uskit-160358563.md](unit-uskit-160358563.md) | [unit-uskit-160358563.yaml](unit-uskit-160358563.yaml) |
 | unlimited-ocr-1273138090 | evidence_only | [unlimited-ocr-1273138090.md](unlimited-ocr-1273138090.md) | [unlimited-ocr-1273138090.yaml](unlimited-ocr-1273138090.yaml) |
 | unlimited-svg-1471167766 | evidence_only | [unlimited-svg-1471167766.md](unlimited-svg-1471167766.md) | [unlimited-svg-1471167766.yaml](unlimited-svg-1471167766.yaml) |
+| vllm-ernie-1435299511 | evidence_only | [vllm-ernie-1435299511.md](vllm-ernie-1435299511.md) | [vllm-ernie-1435299511.yaml](vllm-ernie-1435299511.yaml) |
+| vllm-kunlun-1113487064 | evidence_only | [vllm-kunlun-1113487064.md](vllm-kunlun-1113487064.md) | [vllm-kunlun-1113487064.yaml](vllm-kunlun-1113487064.yaml) |
+| wx2-314131931 | evidence_only | [wx2-314131931.md](wx2-314131931.md) | [wx2-314131931.yaml](wx2-314131931.yaml) |
 | youtube-8m-95624764 | evidence_only | [youtube-8m-95624764.md](youtube-8m-95624764.md) | [youtube-8m-95624764.yaml](youtube-8m-95624764.yaml) |

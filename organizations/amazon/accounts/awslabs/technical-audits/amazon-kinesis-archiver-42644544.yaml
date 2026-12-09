@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:14:24+00:00'
+evidence_fingerprint: c6f93f7858db6ebff22df8027c548a9299e8147ef5d9ea6dac458a761faeb715
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-kinesis-archiver
+  repository_id: 42644544
+  url: https://github.com/awslabs/amazon-kinesis-archiver
+  description: An AWS Lambda module and node.js library to facilitate Amazon Kinesis archival and replay
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-02T08:46:01Z'
+  stars: 31
+  readme_url: https://github.com/awslabs/amazon-kinesis-archiver/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 628639ed8aa1435fdc619c7516a6130fac0b6cbc
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - index.js
+  - lib/archive-access.js
+  - lib/common.js
+  - lib/constants.js
+  repository_tree:
+    status: captured
+    sha: e14f19afe7a7fb248b09ed629ceb3fefdcae7952
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Kinesis provides a family of services for working with streaming data at any scale. Kinesis Streams
+    enables you to build custom applications that process or analyse streaming data for specialised needs. By default,
+    Records of a Stream are accessible for up to 24 hours from the time they are added to the Stream. You can raise
+    this limit to up to 7 days by enabling extended data retention, and you can also send your Kinesis Streams data
+    to Kinesis Firehose for long term backup on Amazon S3.
+  why_used: An AWS Lambda module and node.js library to facilitate Amazon Kinesis archival and replay
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - async
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, lib/archive-access.js,
+    lib/common.js, lib/constants.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-kinesis-archiver/blob/master/README.md
+  path: README.md
+  blob_sha: 628639ed8aa1435fdc619c7516a6130fac0b6cbc
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 74e35641c24761b0daa051672b0e8d5e8ca99319
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 61447
+    Shell: 2384
+- type: Git tree
+  status: captured
+  sha: e14f19afe7a7fb248b09ed629ceb3fefdcae7952
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: 6ecbff699d28278e2c5cc2597588323bccdbc473
+  retrieved: true
+- type: source_file
+  path: lib/archive-access.js
+  blob_sha: fb4694229ad76b0aee82ba858706a93961d7f5a3
+  retrieved: true
+- type: source_file
+  path: lib/common.js
+  blob_sha: c72c719a431676f692c13e629fe12f27c8d80621
+  retrieved: true
+- type: source_file
+  path: lib/constants.js
+  blob_sha: ce89b651c927f9b59f16ad76b788b8d79a532579
+  retrieved: true

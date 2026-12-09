@@ -1,0 +1,168 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:16:16+00:00'
+evidence_fingerprint: 051114367f056d8e6dba193d6c6ad0015c6d1da9b18a5e3ccb4952e59886b7a7
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/cloud-commerce-sample-setup
+  repository_id: 238085695
+  url: https://github.com/SAP-samples/cloud-commerce-sample-setup
+  description: Find the sample manifest.json and configuration files that you can use to build out your commerce
+    repository in SAP Commerce Cloud.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T13:26:55Z'
+  stars: 109
+  readme_url: https://github.com/SAP-samples/cloud-commerce-sample-setup/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d5338aaddeeb099daf40976ca804586fcef5d3ae
+  manifest_paths:
+  - js-storefront/b2bspastore/package.json
+  - js-storefront/spartacusstore/package.json
+  source_files_inspected:
+  - js-storefront/b2bspastore/src/server.ts
+  - js-storefront/spartacusstore/src/server.ts
+  - core-customize/hybris/bin/custom/spartacussampledata/src/de/hybris/platform/spartacussampledata/constants/SpartacussampledataConstants.java
+  - core-customize/hybris/bin/custom/spartacussampledata/src/de/hybris/platform/spartacussampledata/setup/impl/SpaSampleDataImportService.java
+  repository_tree:
+    status: captured
+    sha: 059aa2a13dee2c20affdea2c7953a1112b12b65b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This sample repository contains the files and folders that are required to set up SAP Commerce Cloud.
+  why_used: Find the sample manifest.json and configuration files that you can use to build out your commerce repository
+    in SAP Commerce Cloud.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Java
+    - SCSS
+    - HTML
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular-devkit/core'
+    - '@angular-devkit/schematics'
+    - '@angular/build'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/platform-browser'
+    - '@angular/platform-server'
+    - '@angular/router'
+    - '@angular/service-worker'
+    - '@angular/ssr'
+    - '@fontsource/open-sans'
+    - '@fortawesome/fontawesome-free'
+    - '@ng-select/ng-select'
+    - '@ngrx/effects'
+    - '@ngrx/router-store'
+    - '@ngrx/store'
+    - '@schematics/angular'
+    - '@spartacus/asm'
+    - '@spartacus/assets'
+    - '@spartacus/cart'
+    - '@spartacus/checkout'
+    - '@spartacus/core'
+    - '@spartacus/customer-ticketing'
+    - '@spartacus/order'
+    - '@spartacus/organization'
+    - '@spartacus/pdf-invoices'
+    - '@spartacus/pickup-in-store'
+    - '@spartacus/product'
+    - '@spartacus/product-configurator'
+    - '@spartacus/qualtrics'
+    - '@spartacus/schematics'
+    - '@spartacus/setup'
+    - '@spartacus/skills'
+    - '@spartacus/smartedit'
+    - '@spartacus/storefinder'
+    - '@spartacus/storefront'
+    - '@spartacus/styles'
+    - '@spartacus/tracking'
+    - '@spartacus/user'
+    - '@types/express'
+    - '@types/node'
+    - angular-oauth2-oidc
+    - express
+    - i18next
+    - i18next-http-backend
+    - i18next-resources-to-backend
+    - jsdom
+    - jsonc-parser
+    - ngx-infinite-scroll
+    - parse5
+    - prettier
+    - rxjs
+    - tslib
+    - typescript
+    - vitest
+    - zone.js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: js-storefront/b2bspastore/src/server.ts,
+    js-storefront/spartacusstore/src/server.ts, core-customize/hybris/bin/custom/spartacussampledata/src/de/hybris/platform/spartacussampledata/constants/SpartacussampledataConstants.java,
+    core-customize/hybris/bin/custom/spartacussampledata/src/de/hybris/platform/spartacussampledata/setup/impl/SpaSampleDataImportService.java'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: The repository must be a public-facing repository. You cannot use a private repository to host
+    SAP Commerce Cloud configurations.'
+  - 'Known Issues: There are no known issues at this time.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/cloud-commerce-sample-setup/blob/main/README.md
+  path: README.md
+  blob_sha: d5338aaddeeb099daf40976ca804586fcef5d3ae
+  retrieved: true
+- type: manifest
+  path: js-storefront/b2bspastore/package.json
+  blob_sha: f837dc463ffb675290ff510b6df85897c7523d75
+  retrieved: true
+- type: manifest
+  path: js-storefront/spartacusstore/package.json
+  blob_sha: b658ab7cab87cf7b3f519864cefc2476097192a2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 78374
+    Java: 15237
+    SCSS: 7803
+    HTML: 845
+    Go Template: 489
+- type: Git tree
+  status: captured
+  sha: 059aa2a13dee2c20affdea2c7953a1112b12b65b
+  truncated: false
+- type: source_file
+  path: js-storefront/b2bspastore/src/server.ts
+  blob_sha: d639c69f92f2d849a1568c4e2a013c15c6140271
+  retrieved: true
+- type: source_file
+  path: js-storefront/spartacusstore/src/server.ts
+  blob_sha: d639c69f92f2d849a1568c4e2a013c15c6140271
+  retrieved: true
+- type: source_file
+  path: core-customize/hybris/bin/custom/spartacussampledata/src/de/hybris/platform/spartacussampledata/constants/SpartacussampledataConstants.java
+  blob_sha: 7a942f7370853d24cc74760709200e8b00112d1f
+  retrieved: true
+- type: source_file
+  path: core-customize/hybris/bin/custom/spartacussampledata/src/de/hybris/platform/spartacussampledata/setup/impl/SpaSampleDataImportService.java
+  blob_sha: eed5805ef1a58d68098fb0e945293562536fe013
+  retrieved: true

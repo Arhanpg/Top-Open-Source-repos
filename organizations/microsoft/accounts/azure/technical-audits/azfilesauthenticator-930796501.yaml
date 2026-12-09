@@ -1,0 +1,169 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:28:17+00:00'
+evidence_fingerprint: 106033309898c5c720a573fb5fc39849cfdbf686f2bab01e90a2bd29c90257d6
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzFilesAuthenticator
+  repository_id: 930796501
+  url: https://github.com/Azure/AzFilesAuthenticator
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T08:56:43Z'
+  stars: 1
+  readme_url: https://github.com/Azure/AzFilesAuthenticator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eab0e1aeea437637834c039dbfe1232cf6518ef3
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/azfilesauth.cpp
+  - src/azfilesauthmanager.py
+  - deploy/EV2_PMC/ServiceGroupRoot/Packages/ShellExt/start.sh
+  - include/azfilesauth.h
+  repository_tree:
+    status: captured
+    sha: a6cd92e9ba520a8dce5165e69262a54aadbeaeeb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  core_features:
+  - name: '**Automatic Monitoring & Refresh:** Checks ticket expiration every minute and proactively refreshes tickets
+      5 minutes before they expire.'
+    description: '**Automatic Monitoring & Refresh:** Checks ticket expiration every minute and proactively refreshes
+      tickets 5 minutes before they expire.'
+    evidence:
+    - README.md#Features
+  - name: '**Managed Identity Support:** Automatically detects if a mount was created using a Managed Identity (System
+      or User Assigned) and refreshes the token accordingl'
+    description: '**Managed Identity Support:** Automatically detects if a mount was created using a Managed Identity
+      (System or User Assigned) and refreshes the token accordingly.'
+    evidence:
+    - README.md#Features
+  - name: '**System Assigned Managed Identity:** If the mount was created using the system-assigned identity, the
+      daemon will automatically fetch a new token from IMDS and'
+    description: '**System Assigned Managed Identity:** If the mount was created using the system-assigned identity,
+      the daemon will automatically fetch a new token from IMDS and update the Kerberos ticket.'
+    evidence:
+    - README.md#Features
+  - name: '**User Assigned Managed Identity:** If the mount was created using a user-assigned identity (via --imds-client-id),
+      the daemon will use the associated Client ID'
+    description: '**User Assigned Managed Identity:** If the mount was created using a user-assigned identity (via
+      --imds-client-id), the daemon will use the associated Client ID to fetch the correct token and update the
+      ticket.'
+    evidence:
+    - README.md#Features
+  - name: '**Systemd Integration:** Runs as a standard system service.'
+    description: '**Systemd Integration:** Runs as a standard system service.'
+    evidence:
+    - README.md#Features
+  - name: '**Builds** the package inside a Docker container (using Dockerfiles in test/build/)'
+    description: '**Builds** the package inside a Docker container (using Dockerfiles in test/build/)'
+    evidence:
+    - README.md#What It Does
+  - name: '**Extracts** the built .deb or .rpm to test/artifacts/ /'
+    description: '**Extracts** the built .deb or .rpm to test/artifacts/ /'
+    evidence:
+    - README.md#What It Does
+  - name: '**Installs** the package on a clean distro image (using Dockerfiles in test/distro_run/)'
+    description: '**Installs** the package on a clean distro image (using Dockerfiles in test/distro_run/)'
+    evidence:
+    - README.md#What It Does
+  - name: '**Validates** installed files, libraries, binaries, config, and systemd service'
+    description: '**Validates** installed files, libraries, binaries, config, and systemd service'
+    evidence:
+    - README.md#What It Does
+  - name: '**Runs** azfilesauthmanager --version and verifies the output'
+    description: '**Runs** azfilesauthmanager --version and verifies the output'
+    evidence:
+    - README.md#What It Does
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Shell
+    - Dockerfile
+    - Makefile
+    - M4
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - azure-core
+    - azure-identity
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/azfilesauth.cpp,
+    src/azfilesauthmanager.py, deploy/EV2_PMC/ServiceGroupRoot/Packages/ShellExt/start.sh, include/azfilesauth.h'
+  setup_and_usage:
+  - 'Installation: You can install the Azure Files Authentication Manager from Microsoft packages or build it from
+    source.'
+  - 'Installation & Usage: The azfilesrefresh service is installed automatically with the package.'
+  - 'Installation & Usage: **Start the service:**'
+  - 'Installation & Usage: sudo systemctl start azfilesrefresh'
+  - 'Installation & Usage: **Start and enable the service to persist across reboots:**'
+  - 'Installation & Usage: sudo systemctl enable --now azfilesrefresh'
+  - 'Installation & Usage: > **Important:** Without enable, the service will not restart after a reboot and your
+    Kerberos tickets will expire, causing mount failures.'
+  - 'Installation & Usage: **Check the status:**'
+  limitations:
+  - 'Security Notes: - All operations performed by the Azure Files Authentication Manager tool require root privileges
+    to ensure secure handling of authentication credentials.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzFilesAuthenticator/blob/main/README.md
+  path: README.md
+  blob_sha: eab0e1aeea437637834c039dbfe1232cf6518ef3
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 87d9d409b9a68eb861b68b1c43be26f00a5a866a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 103967
+    C++: 85249
+    Shell: 33380
+    Dockerfile: 16085
+    Makefile: 2644
+    M4: 914
+    C: 145
+- type: Git tree
+  status: captured
+  sha: a6cd92e9ba520a8dce5165e69262a54aadbeaeeb
+  truncated: false
+- type: source_file
+  path: src/azfilesauth.cpp
+  blob_sha: 47801fd90b2f45657858ca1ac7156e21389a8dc6
+  retrieved: true
+- type: source_file
+  path: src/azfilesauthmanager.py
+  blob_sha: 89ca83589a1ceace9134f91baaab519847e3b534
+  retrieved: true
+- type: source_file
+  path: deploy/EV2_PMC/ServiceGroupRoot/Packages/ShellExt/start.sh
+  blob_sha: fd1f75b0eb88fb88e13995312776891d35dd9680
+  retrieved: true
+- type: source_file
+  path: include/azfilesauth.h
+  blob_sha: 2d254c3a10966430058e730a1e44d093854d7418
+  retrieved: true

@@ -1,0 +1,200 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:24:28+00:00'
+evidence_fingerprint: afac7e5a4369759e9a151053b2558a7f49fd6726363cbabc42c89bd5cf28c299
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-kinesis-client-nodejs
+  repository_id: 31987680
+  url: https://github.com/awslabs/amazon-kinesis-client-nodejs
+  description: 'Amazon Kinesis Client Library for Node.js '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T02:19:41Z'
+  stars: 303
+  readme_url: https://github.com/awslabs/amazon-kinesis-client-nodejs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0dc417e18da89c98cc7fea896e8c4ac12e890811
+  manifest_paths:
+  - package.json
+  - pom.xml
+  source_files_inspected:
+  - index.js
+  - lib/kcl/action_handler.js
+  - lib/kcl/checkpointer.js
+  - lib/kcl/io_handler.js
+  repository_tree:
+    status: captured
+    sha: 43e5de1867340c9966357fe92473713034fd6472
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package provides an interface to the [Amazon Kinesis Client Library][amazon-kcl] (KCL) [MultiLangDaemon][multi-lang-daemon]
+    for the Node.js framework.
+  why_used: Amazon Kinesis Client Library for Node.js
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-kinesis-client
+    - amazon-kinesis-client-multilang
+    - animal-sniffer-annotations
+    - annotations
+    - apache-client
+    - arns
+    - async
+    - auth
+    - aws-cbor-protocol
+    - aws-core
+    - aws-java-sdk-sts
+    - aws-json-protocol
+    - aws-query-protocol
+    - aws-sdk
+    - chai
+    - checker-qual
+    - checksums
+    - checksums-spi
+    - cloudwatch
+    - commander
+    - commons-beanutils
+    - commons-codec
+    - commons-collections
+    - commons-collections4
+    - commons-io
+    - commons-lang3
+    - commons-logging
+    - dynamodb
+    - dynamodb-enhanced
+    - dynamodb-lock-client
+    - endpoints-spi
+    - error_prone_annotations
+    - eventstream
+    - flow
+    - grunt
+    - grunt-cli
+    - grunt-contrib-clean
+    - grunt-contrib-jshint
+    - grunt-jsdoc
+    - grunt-mocha-test
+    - guava
+    - http-auth
+    - http-auth-aws
+    - http-auth-aws-eventstream
+    - http-auth-spi
+    - http-client-spi
+    - httpclient
+    - httpcore
+    - identity-spi
+    - ink-docstrap
+    - ion-java
+    - j2objc-annotations
+    - jackson-annotations
+    - jackson-core
+    - jackson-databind
+    - jackson-dataformat-cbor
+    - jcommander
+    - joda-time
+    - json-utils
+    - jsr305
+    - kinesis
+    - log4js
+    - logback-classic
+    - logback-core
+    - metrics-spi
+    - mocha
+    - netty-buffer
+    - netty-codec
+    - netty-codec-base
+    - netty-codec-http
+    - netty-codec-http2
+    - netty-common
+    - netty-handler
+    - netty-nio-client
+    - netty-reactive-streams
+    - netty-reactive-streams-http
+    - netty-resolver
+    - netty-transport
+    - netty-transport-native-epoll
+    - netty-transport-native-unix-common
+    - opentelemetry-api
+    - opentelemetry-common
+    - opentelemetry-context
+    - profiles
+    - protobuf-java
+    - protocol-core
+    - reactive-streams
+    - regions
+    - retries
+    - retries-spi
+    - rxjava
+    - schema-registry-serde
+    - sdk-core
+    - sinon
+    - slf4j-api
+    - smithy-rpcv2-protocol
+    - sts
+    - third-party-jackson-core
+    - third-party-jackson-dataformat-cbor
+    - utils
+    - utils-lite
+    - xml-js
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, lib/kcl/action_handler.js,
+    lib/kcl/checkpointer.js, lib/kcl/io_handler.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-kinesis-client-nodejs/blob/master/README.md
+  path: README.md
+  blob_sha: 0dc417e18da89c98cc7fea896e8c4ac12e890811
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 70cf29879acefa055d88aef2397f98fe61f798bf
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: fcb888359a4911228a7bf6214a7cd16aa24dbc69
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 46355
+    Batchfile: 165
+- type: Git tree
+  status: captured
+  sha: 43e5de1867340c9966357fe92473713034fd6472
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: 35581ad2f985054770d88b33652d0bc22795586d
+  retrieved: true
+- type: source_file
+  path: lib/kcl/action_handler.js
+  blob_sha: 70c39a38f2d584e8989d5f17b539f5b1e86fffb0
+  retrieved: true
+- type: source_file
+  path: lib/kcl/checkpointer.js
+  blob_sha: 3f066ca219ad06d8fdd151d7089e3bed031641bf
+  retrieved: true
+- type: source_file
+  path: lib/kcl/io_handler.js
+  blob_sha: ae3888363e82caaa68c62da198ebb79c1e3d10a0
+  retrieved: true

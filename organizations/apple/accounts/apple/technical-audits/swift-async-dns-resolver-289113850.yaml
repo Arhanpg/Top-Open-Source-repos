@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:24:43+00:00'
+evidence_fingerprint: 04aa391ab0f225d4c697cbc004939556fa823ebd06d185fe69554d390068478c
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-async-dns-resolver
+  repository_id: 289113850
+  url: https://github.com/apple/swift-async-dns-resolver
+  description: A Swift library for asynchronous DNS requests, wrapping c-ares with Swift-friendly APIs and data
+    structures.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-02T09:30:27Z'
+  stars: 164
+  readme_url: https://github.com/apple/swift-async-dns-resolver/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2fd4b542c9cceffa0dbeb86c9c46a87677206b6d
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - Sources/AsyncDNSResolver/AsyncDNSResolver.swift
+  - Sources/AsyncDNSResolver/c-ares/AresChannel.swift
+  - Sources/AsyncDNSResolver/c-ares/AresOptions.swift
+  repository_tree:
+    status: captured
+    sha: 226ea173ffc0ce5b72b4b74fe0e2c05a766430a6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Swift library for asynchronous DNS queries.
+  why_used: A Swift library for asynchronous DNS requests, wrapping c-ares with Swift-friendly APIs and data structures.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/AsyncDNSResolver/AsyncDNSResolver.swift,
+    Sources/AsyncDNSResolver/c-ares/AresChannel.swift, Sources/AsyncDNSResolver/c-ares/AresOptions.swift'
+  setup_and_usage:
+  - 'Usage: Add the package dependency in your Package.swift:'
+  - 'Usage: url: "https://github.com/apple/swift-async-dns-resolver",'
+  - 'Usage: .upToNextMajor(from: "0.1.0")'
+  - 'Usage: Next, in your target, add AsyncDNSResolver to your dependencies:'
+  - 'Usage: .target(name: "MyTarget", dependencies: ['
+  - 'Usage: .product(name: "AsyncDNSResolver", package: "swift-async-dns-resolver"),'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-async-dns-resolver/blob/main/README.md
+  path: README.md
+  blob_sha: 2fd4b542c9cceffa0dbeb86c9c46a87677206b6d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 126232
+    C: 17833
+- type: Git tree
+  status: captured
+  sha: 226ea173ffc0ce5b72b4b74fe0e2c05a766430a6
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 5f446a891157daad318154fae938e61154a168a8
+  retrieved: true
+- type: source_file
+  path: Sources/AsyncDNSResolver/AsyncDNSResolver.swift
+  blob_sha: ff66f9eb27aa8aac54955ae6ea8e867db66d647c
+  retrieved: true
+- type: source_file
+  path: Sources/AsyncDNSResolver/c-ares/AresChannel.swift
+  blob_sha: e4e2ef899c5ff12b740bbb316f09a741184507f3
+  retrieved: true
+- type: source_file
+  path: Sources/AsyncDNSResolver/c-ares/AresOptions.swift
+  blob_sha: 65f57192c012ed6d2e70ee2140f652a16e7793d9
+  retrieved: true

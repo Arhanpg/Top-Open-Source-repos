@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:12:56+00:00'
+evidence_fingerprint: 54a3f419f2eca3fcfb3259049292db278e087986dc58bd5e049afaa01fabbc0c
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/isar-demo
+  repository_id: 1024852794
+  url: https://github.com/siemens/isar-demo
+  description: Demo project for the build system Isar
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-28T09:08:19Z'
+  stars: 6
+  readme_url: https://github.com/siemens/isar-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9834c49027cd468f73758ac4e00c877631582869
+  manifest_paths:
+  - meta-demo/recipes-app/custom-app/custom-app-1.0/Makefile
+  source_files_inspected:
+  - meta-demo/recipes-app/custom-app/custom-app-1.0/main.c
+  - meta-demo/recipes-app/wfx-example/files/create-job.sh
+  - meta-demo/recipes-support/swupdate-confirm/files/swupdate-confirm.sh
+  - start-qemu.sh
+  repository_tree:
+    status: captured
+    sha: 224db67b86be98f0e140180f7399879ee60ba64f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright 2025 Siemens AG SPDX-License-Identifier: MIT -->'
+  why_used: Demo project for the build system Isar
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - BitBake
+    - Makefile
+    - C
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: meta-demo/recipes-app/custom-app/custom-app-1.0/main.c,
+    meta-demo/recipes-app/wfx-example/files/create-job.sh, meta-demo/recipes-support/swupdate-confirm/files/swupdate-confirm.sh,
+    start-qemu.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/isar-demo/blob/main/README.md
+  path: README.md
+  blob_sha: 9834c49027cd468f73758ac4e00c877631582869
+  retrieved: true
+- type: manifest
+  path: meta-demo/recipes-app/custom-app/custom-app-1.0/Makefile
+  blob_sha: 712add47d28ede952aeaed784a5f968f518aee96
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 30140
+    BitBake: 9753
+    Makefile: 558
+    C: 208
+    Go Template: 108
+- type: Git tree
+  status: captured
+  sha: 224db67b86be98f0e140180f7399879ee60ba64f
+  truncated: false
+- type: source_file
+  path: meta-demo/recipes-app/custom-app/custom-app-1.0/main.c
+  blob_sha: 24577a474d4d2554a534ad2bfcb5e957ea915a36
+  retrieved: true
+- type: source_file
+  path: meta-demo/recipes-app/wfx-example/files/create-job.sh
+  blob_sha: bedb424954be6c6c8239aff3b34de724a122eb97
+  retrieved: true
+- type: source_file
+  path: meta-demo/recipes-support/swupdate-confirm/files/swupdate-confirm.sh
+  blob_sha: 7ba13583ff37f4f4a9c36d3fa0ce4bf513ba9824
+  retrieved: true
+- type: source_file
+  path: start-qemu.sh
+  blob_sha: 3c15358909ecf9f7a402953450df9dac45a6b3f1
+  retrieved: true

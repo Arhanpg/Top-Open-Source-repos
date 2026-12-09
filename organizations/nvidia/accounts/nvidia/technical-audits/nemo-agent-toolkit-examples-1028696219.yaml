@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:08:34+00:00'
+evidence_fingerprint: 1c22431b996b900b479c086ae37c949fe3436a662bb13a0ae674eab1c1e7fab3
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NeMo-Agent-Toolkit-Examples
+  repository_id: 1028696219
+  url: https://github.com/NVIDIA/NeMo-Agent-Toolkit-Examples
+  description: Community examples utilizing NVIDIA NeMo Agent Toolkit.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-12T00:06:30Z'
+  stars: 35
+  readme_url: https://github.com/NVIDIA/NeMo-Agent-Toolkit-Examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 516d2b984528757c7d5aa2ae05d2fbbc2f7bde83
+  manifest_paths:
+  - pyproject.toml
+  - examples/agent_identity_tool/pyproject.toml
+  - examples/currency_agent_a2a/pyproject.toml
+  - examples/k8s_infra_monitor/pyproject.toml
+  - examples/kaggle_mcp/pyproject.toml
+  - examples/mcp_rag_demo/pyproject.toml
+  source_files_inspected:
+  - ci/scripts/bootstrap_local_ci.sh
+  - ci/scripts/checks.sh
+  - ci/scripts/common.sh
+  - ci/scripts/copyright.py
+  repository_tree:
+    status: captured
+    sha: 5890f0912d56df351cef4f368e6a3ade9a685147
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2025-2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+    SPDX-License-Identifier: Apache-2.0'
+  why_used: Community examples utilizing NVIDIA NeMo Agent Toolkit.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - httpx
+    - langchain-nvidia-ai-endpoints
+    - mcp-server-time
+    - nvidia-nat
+    - pymilvus
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci/scripts/bootstrap_local_ci.sh,
+    ci/scripts/checks.sh, ci/scripts/common.sh, ci/scripts/copyright.py'
+  setup_and_usage:
+  - 'Getting Started: Each example is a self-contained directory that contains a README with instructions for running
+    the example.'
+  - 'Getting Started: All examples require a local clone of this repository, uv, and a Python 3.11+ environment.
+    Please follow the instructions below to get started.'
+  - 'Getting Started: 1. Clone the repository'
+  - 'Getting Started: git clone https://github.com/NVIDIA/NeMo-Agent-Toolkit-Examples.git'
+  - 'Getting Started: cd NeMo-Agent-Toolkit-Examples'
+  - 'Getting Started: 1. Fetch the data sets by downloading the LFS files.'
+  - 'Getting Started: 1. Install uv using the instructions here.'
+  - 'Getting Started: 1. Create a new environment using the following command:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NeMo-Agent-Toolkit-Examples/blob/main/README.md
+  path: README.md
+  blob_sha: 516d2b984528757c7d5aa2ae05d2fbbc2f7bde83
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 2b6a086a84b495effb930b7348aec28e71d2c3e3
+  retrieved: true
+- type: manifest
+  path: examples/agent_identity_tool/pyproject.toml
+  blob_sha: ca7d3064819b4b3fdce280d1d6fb23d3988c2275
+  retrieved: true
+- type: manifest
+  path: examples/currency_agent_a2a/pyproject.toml
+  blob_sha: 8c2a3f431bcfac15b70058379cca5ff48361d40c
+  retrieved: true
+- type: manifest
+  path: examples/k8s_infra_monitor/pyproject.toml
+  blob_sha: bed1ebd3f3eda836e31d7499fcf5dd720fee58a1
+  retrieved: true
+- type: manifest
+  path: examples/kaggle_mcp/pyproject.toml
+  blob_sha: 84954e9f3a3060ea5954d2ddb81bc3f22557770d
+  retrieved: true
+- type: manifest
+  path: examples/mcp_rag_demo/pyproject.toml
+  blob_sha: 6b467ee9e570be73150f3dd5d14234e299fe0202
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 37559
+    Shell: 17546
+- type: Git tree
+  status: captured
+  sha: 5890f0912d56df351cef4f368e6a3ade9a685147
+  truncated: false
+- type: source_file
+  path: ci/scripts/bootstrap_local_ci.sh
+  blob_sha: fcd74d56cbfffa7f3c45e724348be43dc953b171
+  retrieved: true
+- type: source_file
+  path: ci/scripts/checks.sh
+  blob_sha: c7744024a7cc302814038be07517cec4241315ce
+  retrieved: true
+- type: source_file
+  path: ci/scripts/common.sh
+  blob_sha: 77601b0bc5317f8cec31d7f05e582f167cb72264
+  retrieved: true
+- type: source_file
+  path: ci/scripts/copyright.py
+  blob_sha: dc7568e6cdeeb177b37f526f349f49474df588f4
+  retrieved: true

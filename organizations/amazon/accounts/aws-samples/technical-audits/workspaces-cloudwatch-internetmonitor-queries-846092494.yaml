@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:30:47+00:00'
+evidence_fingerprint: bba2f6570dfe16121c780813a3511430f2aa9d88d28b718ee07e92e2450549ac
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/WorkSpaces-CloudWatch-InternetMonitor-Queries
+  repository_id: 846092494
+  url: https://github.com/aws-samples/WorkSpaces-CloudWatch-InternetMonitor-Queries
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-22T21:16:14Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/WorkSpaces-CloudWatch-InternetMonitor-Queries/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1595a274ef318cbb7e8d021210ef9924c70f5cdc
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 9ab1c50fa90670a6cc990390e0579aede7dcf401
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository hosts a PowerShell module to help administrators query the CloudWatch Internet Monitor
+    Logs and get insights into the WorkSpaces connected to a specific ISP, ASN, City, State or Country. Administrators
+    can gather information on active health events WorkSpace administrators can with calling Get-ConnectedWSLocations
+    to see details on where users are connecting to WorkSpaces. In addition, the Get-ImpactedWorkSpaces will show
+    details on specific users specified in the parameters. For information on WorkSpaces Clients that are in Technical
+    Guidance or End of Life, Get-WksEolClients will return details on the WorkSpaces, and optionally on the user
+    connecting to the WorkSpace. Finally, the Get-CWLogResults will allow further custom queries to dive into the
+    logs.
+  why_used: This repository hosts a PowerShell module to help administrators query the CloudWatch Internet Monitor
+    Logs and get insights into the WorkSpaces connected to a specific ISP, ASN, City, State or Country. Administrators
+    can gather information on active health events WorkSpace administrators can with calling Get-ConnectedWSLocations
+    to see details on where users are connecting to WorkSpaces. In addition, the Get-ImpactedWorkSpaces will show
+    details on specific users specified in the parameters. For information on WorkSpaces Clients that are in Technical
+    Guidance or End of Life, Get-WksEolClients will return details on the WorkSpaces, and optionally on the user
+    connecting to the WorkSpace. Finally, the Get-CWLogResults will allow further custom queries to dive into the
+    logs.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: To review cmdlet usage, you can run Get-Help against the cmdlets after importing the module. For example:'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/WorkSpaces-CloudWatch-InternetMonitor-Queries/blob/main/README.md
+  path: README.md
+  blob_sha: 1595a274ef318cbb7e8d021210ef9924c70f5cdc
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 9ab1c50fa90670a6cc990390e0579aede7dcf401
+  truncated: false

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:35:52+00:00
+- Generated: 2026-12-09T19:21:36+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/CAtomic/CMakeLists.txt, Sources/Markdown/CMakeLists.txt
 - Sampled source files: Package.swift, Package@swift-5.7.swift, Snippets/Formatting/CondenseAutolinks.swift, Snippets/Formatting/CustomLinePrefix.swift
 - Git tree state: captured
-- Evidence fingerprint: 18997f5bd743523106de0aaabbca02eedac1d7f63543c8043ab4175fa3f19590
+- Evidence fingerprint: 5f55c90f5c8fbaa6b290c2094947bb0702989dc5ee66f2c35cd89d5decc59a81
 
 ## Unverified / unknown
 

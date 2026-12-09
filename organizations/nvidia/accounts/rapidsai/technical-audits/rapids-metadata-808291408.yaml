@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:12:16+00:00'
+evidence_fingerprint: 47874f5ea09f6c07cd2748168067d85dca746c70403109c7c57c1c2acc256436
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/rapids-metadata
+  repository_id: 808291408
+  url: https://github.com/rapidsai/rapids-metadata
+  description: Metadata about RAPIDS libraries
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T02:51:58Z'
+  stars: 2
+  readme_url: https://github.com/rapidsai/rapids-metadata/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f8033315c5f669383c9c58f25699f2b25871c2c3
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/rapids_metadata/__init__.py
+  - src/rapids_metadata/json.py
+  - src/rapids_metadata/metadata.py
+  - src/rapids_metadata/rapids_version.py
+  repository_tree:
+    status: captured
+    sha: 050f921b19ee4ba820750d40388d123084b539df
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: rapids-metadata is a repository where information about the structure of the RAPIDS project itself is
+    kept. This information is split into RAPIDS versions, which in turn are split into RAPIDS repositories, which
+    are further split into RAPIDS packages (both Python packages and Conda packages.)
+  why_used: Metadata about RAPIDS libraries
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - packaging
+    - pydantic
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/rapids_metadata/__init__.py,
+    src/rapids_metadata/json.py, src/rapids_metadata/metadata.py, src/rapids_metadata/rapids_version.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/rapids-metadata/blob/main/README.md
+  path: README.md
+  blob_sha: f8033315c5f669383c9c58f25699f2b25871c2c3
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 467981b70640008a232bbf2abaed4bb29e226bd1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 57036
+    Shell: 1510
+- type: Git tree
+  status: captured
+  sha: 050f921b19ee4ba820750d40388d123084b539df
+  truncated: false
+- type: source_file
+  path: src/rapids_metadata/__init__.py
+  blob_sha: 2474e3f9816f045b2efbf8e86e39158ad62fd273
+  retrieved: true
+- type: source_file
+  path: src/rapids_metadata/json.py
+  blob_sha: 005e937721932282d736f78d8a4755d0e1191279
+  retrieved: true
+- type: source_file
+  path: src/rapids_metadata/metadata.py
+  blob_sha: f730def26363cd4ee1feed5a9d45109ef66d7277
+  retrieved: true
+- type: source_file
+  path: src/rapids_metadata/rapids_version.py
+  blob_sha: cefa8d019c007d58311af5755b57400b45580364
+  retrieved: true

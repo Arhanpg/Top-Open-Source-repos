@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:20:41+00:00'
+evidence_fingerprint: 9aeca3f1e8043c79607e492cbb7b11340ba5831559fa69a2be55eb2728743a07
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cloudformation-okta-resource-providers
+  repository_id: 500936140
+  url: https://github.com/aws-ia/cloudformation-okta-resource-providers
+  description: Okta CFN Registry resource
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-07T22:10:16Z'
+  stars: 3
+  readme_url: https://github.com/aws-ia/cloudformation-okta-resource-providers/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 05dc168399be289bb37f5766c032ef632200be35
+  manifest_paths:
+  - package.json
+  - Okta-Application/package.json
+  - Okta-Common/package.json
+  - Okta-Group-Application-Association/package.json
+  - Okta-Group-Membership/package.json
+  - Okta-Group/package.json
+  source_files_inspected:
+  - Okta-Application/src/handlers.ts
+  - Okta-Application/src/models.ts
+  - Okta-Common/src/abstract-base-resource.ts
+  - Okta-Common/src/abstract-okta-resource.ts
+  repository_tree:
+    status: captured
+    sha: b2e0b0444c47f280372a2b8cb71df00b4871219c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This collection of [AWS CloudFormation resource types][1] allow Okta to be controlled using [AWS CloudFormation][2].
+  why_used: Okta CFN Registry resource
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@amazon-web-services-cloudformation/cloudformation-cli-typescript-lib'
+    - '@types/jest'
+    - '@types/node'
+    - aws-sdk
+    - axios
+    - class-transformer
+    - freemarker-parser
+    - jest
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Okta-Application/src/handlers.ts,
+    Okta-Application/src/models.ts, Okta-Common/src/abstract-base-resource.ts, Okta-Common/src/abstract-okta-resource.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cloudformation-okta-resource-providers/blob/main/README.md
+  path: README.md
+  blob_sha: 05dc168399be289bb37f5766c032ef632200be35
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: bfa7ae9e3786aadffbcce7b1ad1bb1b165fb0091
+  retrieved: true
+- type: manifest
+  path: Okta-Application/package.json
+  blob_sha: 827c123a3afacd1256e52115193de19784f32677
+  retrieved: true
+- type: manifest
+  path: Okta-Common/package.json
+  blob_sha: d2ba0a6d9c66eb7476420a9456a763b3c9e5dc9c
+  retrieved: true
+- type: manifest
+  path: Okta-Group-Application-Association/package.json
+  blob_sha: f8eb24c610d312a9e45dfb8353afaff3aafe1b1f
+  retrieved: true
+- type: manifest
+  path: Okta-Group-Membership/package.json
+  blob_sha: 83bfd430ae06f68375c6f87bd89ac2867805e387
+  retrieved: true
+- type: manifest
+  path: Okta-Group/package.json
+  blob_sha: afaea7c66a28e6976166278f2fccba37ba918c64
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 71643
+    Shell: 20206
+    Python: 974
+- type: Git tree
+  status: captured
+  sha: b2e0b0444c47f280372a2b8cb71df00b4871219c
+  truncated: false
+- type: source_file
+  path: Okta-Application/src/handlers.ts
+  blob_sha: f6acb0096dda37b555953d328034cb02a62408db
+  retrieved: true
+- type: source_file
+  path: Okta-Application/src/models.ts
+  blob_sha: d9e880fdbfb346634c669c7a04c857b69c24fd22
+  retrieved: true
+- type: source_file
+  path: Okta-Common/src/abstract-base-resource.ts
+  blob_sha: 8b11eaa44f42b93a589408753bd3cc94c77a92ba
+  retrieved: true
+- type: source_file
+  path: Okta-Common/src/abstract-okta-resource.ts
+  blob_sha: b2e1be55bfe3a74b7f5de0e1313ca36d12067f9e
+  retrieved: true

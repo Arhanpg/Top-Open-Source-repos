@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-09T01:02:52+00:00
+Updated: 2026-12-09T19:32:39+00:00
 
 ## Status counts
 
-- evidence_only: 94
+- evidence_only: 102
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -108,6 +108,14 @@ Updated: 2026-12-09T01:02:52+00:00
 | aws-actionmailbox-ses-ruby-886835078 | evidence_only | [aws-actionmailbox-ses-ruby-886835078.md](aws-actionmailbox-ses-ruby-886835078.md) | [aws-actionmailbox-ses-ruby-886835078.yaml](aws-actionmailbox-ses-ruby-886835078.yaml) |
 | aws-actionmailer-ses-ruby-886834487 | evidence_only | [aws-actionmailer-ses-ruby-886834487.md](aws-actionmailer-ses-ruby-886834487.md) | [aws-actionmailer-ses-ruby-886834487.yaml](aws-actionmailer-ses-ruby-886834487.yaml) |
 | aws-activejob-sqs-ruby-886836289 | evidence_only | [aws-activejob-sqs-ruby-886836289.md](aws-activejob-sqs-ruby-886836289.md) | [aws-activejob-sqs-ruby-886836289.yaml](aws-activejob-sqs-ruby-886836289.yaml) |
+| aws-advanced-dotnet-data-provider-wrapper-968237454 | evidence_only | [aws-advanced-dotnet-data-provider-wrapper-968237454.md](aws-advanced-dotnet-data-provider-wrapper-968237454.md) | [aws-advanced-dotnet-data-provider-wrapper-968237454.yaml](aws-advanced-dotnet-data-provider-wrapper-968237454.yaml) |
+| aws-advanced-drivers-827481542 | evidence_only | [aws-advanced-drivers-827481542.md](aws-advanced-drivers-827481542.md) | [aws-advanced-drivers-827481542.yaml](aws-advanced-drivers-827481542.yaml) |
+| aws-advanced-go-wrapper-919551730 | evidence_only | [aws-advanced-go-wrapper-919551730.md](aws-advanced-go-wrapper-919551730.md) | [aws-advanced-go-wrapper-919551730.yaml](aws-advanced-go-wrapper-919551730.yaml) |
+| aws-advanced-jdbc-wrapper-507121102 | evidence_only | [aws-advanced-jdbc-wrapper-507121102.md](aws-advanced-jdbc-wrapper-507121102.md) | [aws-advanced-jdbc-wrapper-507121102.yaml](aws-advanced-jdbc-wrapper-507121102.yaml) |
+| aws-advanced-nodejs-wrapper-761426618 | evidence_only | [aws-advanced-nodejs-wrapper-761426618.md](aws-advanced-nodejs-wrapper-761426618.md) | [aws-advanced-nodejs-wrapper-761426618.yaml](aws-advanced-nodejs-wrapper-761426618.yaml) |
+| aws-advanced-odbc-wrapper-1023848080 | evidence_only | [aws-advanced-odbc-wrapper-1023848080.md](aws-advanced-odbc-wrapper-1023848080.md) | [aws-advanced-odbc-wrapper-1023848080.yaml](aws-advanced-odbc-wrapper-1023848080.yaml) |
+| aws-advanced-python-wrapper-644880826 | evidence_only | [aws-advanced-python-wrapper-644880826.md](aws-advanced-python-wrapper-644880826.md) | [aws-advanced-python-wrapper-644880826.yaml](aws-advanced-python-wrapper-644880826.yaml) |
+| aws-advanced-ruby-driver-wrapper-1233308150 | evidence_only | [aws-advanced-ruby-driver-wrapper-1233308150.md](aws-advanced-ruby-driver-wrapper-1233308150.md) | [aws-advanced-ruby-driver-wrapper-1233308150.yaml](aws-advanced-ruby-driver-wrapper-1233308150.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

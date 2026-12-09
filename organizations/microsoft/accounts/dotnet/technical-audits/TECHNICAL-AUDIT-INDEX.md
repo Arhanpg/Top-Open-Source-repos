@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-09T01:02:47+00:00
+Updated: 2026-12-09T19:32:36+00:00
 
 ## Status counts
 
-- evidence_only: 90
+- evidence_only: 98
 
 ## Repository dossiers
 
@@ -67,7 +67,15 @@ Updated: 2026-12-09T01:02:47+00:00
 | corefx-tools-43313931 | evidence_only | [corefx-tools-43313931.md](corefx-tools-43313931.md) | [corefx-tools-43313931.yaml](corefx-tools-43313931.yaml) |
 | corefxlab-29504192 | evidence_only | [corefxlab-29504192.md](corefxlab-29504192.md) | [corefxlab-29504192.yaml](corefxlab-29504192.yaml) |
 | corert-42552143 | evidence_only | [corert-42552143.md](corert-42552143.md) | [corert-42552143.yaml](corert-42552143.yaml) |
+| cpython-620010603 | evidence_only | [cpython-620010603.md](cpython-620010603.md) | [cpython-620010603.yaml](cpython-620010603.yaml) |
+| crank-257738951 | evidence_only | [crank-257738951.md](crank-257738951.md) | [crank-257738951.yaml](crank-257738951.yaml) |
+| csharp-notebooks-390149963 | evidence_only | [csharp-notebooks-390149963.md](csharp-notebooks-390149963.md) | [csharp-notebooks-390149963.yaml](csharp-notebooks-390149963.yaml) |
+| csharp-tmlanguage-76976036 | evidence_only | [csharp-tmlanguage-76976036.md](csharp-tmlanguage-76976036.md) | [csharp-tmlanguage-76976036.yaml](csharp-tmlanguage-76976036.yaml) |
+| csharplang-75990888 | evidence_only | [csharplang-75990888.md](csharplang-75990888.md) | [csharplang-75990888.yaml](csharplang-75990888.yaml) |
+| csharpstandard-306088085 | evidence_only | [csharpstandard-306088085.md](csharpstandard-306088085.md) | [csharpstandard-306088085.yaml](csharpstandard-306088085.yaml) |
+| cssparser-277650086 | evidence_only | [cssparser-277650086.md](cssparser-277650086.md) | [cssparser-277650086.yaml](cssparser-277650086.yaml) |
 | datagridextensions-61982799 | evidence_only | [datagridextensions-61982799.md](datagridextensions-61982799.md) | [datagridextensions-61982799.yaml](datagridextensions-61982799.yaml) |
+| datalab-319806503 | evidence_only | [datalab-319806503.md](datalab-319806503.md) | [datalab-319806503.yaml](datalab-319806503.yaml) |
 | docker-dotnet-23337905 | evidence_only | [docker-dotnet-23337905.md](docker-dotnet-23337905.md) | [docker-dotnet-23337905.yaml](docker-dotnet-23337905.yaml) |
 | entityframework-apidocs-69378996 | evidence_only | [entityframework-apidocs-69378996.md](entityframework-apidocs-69378996.md) | [entityframework-apidocs-69378996.yaml](entityframework-apidocs-69378996.yaml) |
 | entityframework-docs-36473762 | evidence_only | [entityframework-docs-36473762.md](entityframework-docs-36473762.md) | [entityframework-docs-36473762.yaml](entityframework-docs-36473762.yaml) |

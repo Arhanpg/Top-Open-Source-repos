@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:21:27+00:00'
+evidence_fingerprint: e70b1b52a2f8e7539745f234a75f12c6941c8cf838645b62bbfb4b47cef17282
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-async-algorithms
+  repository_id: 446595498
+  url: https://github.com/apple/swift-async-algorithms
+  description: Async Algorithms for Swift
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T11:46:09Z'
+  stars: 3719
+  readme_url: https://github.com/apple/swift-async-algorithms/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c49c9c6cca223ee79d208f3e0ec192b780fd8534
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - Package@swift-5.7.swift
+  - Package@swift-5.8.swift
+  - Sources/_CAsyncSequenceValidationSupport/_CAsyncSequenceValidationSupport.h
+  repository_tree:
+    status: captured
+    sha: 35bf2d545d4d702e6f6c3fc18cca43cbc37778bf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Swift Async Algorithms** is an open-source package of asynchronous sequence and advanced algorithms
+    that involve concurrency, along with their related types.'
+  why_used: Async Algorithms for Swift
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Package@swift-5.7.swift,
+    Package@swift-5.8.swift, Sources/_CAsyncSequenceValidationSupport/_CAsyncSequenceValidationSupport.h'
+  setup_and_usage:
+  - 'Getting Started: ⚠️ Please note that this package requires Xcode 14 on macOS hosts. Previous versions of Xcode
+    do not contain the required Swift version.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-async-algorithms/blob/main/README.md
+  path: README.md
+  blob_sha: c49c9c6cca223ee79d208f3e0ec192b780fd8534
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 1030520
+    C++: 8774
+- type: Git tree
+  status: captured
+  sha: 35bf2d545d4d702e6f6c3fc18cca43cbc37778bf
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 80d03d6db6498e70a6527b0a63fd64276ffd0db9
+  retrieved: true
+- type: source_file
+  path: Package@swift-5.7.swift
+  blob_sha: 16a250d5607b09542a07db52dad80134ac165750
+  retrieved: true
+- type: source_file
+  path: Package@swift-5.8.swift
+  blob_sha: b50a0d75471e8ea6973466c2bff3aa4cbb546899
+  retrieved: true
+- type: source_file
+  path: Sources/_CAsyncSequenceValidationSupport/_CAsyncSequenceValidationSupport.h
+  blob_sha: df0ccecd940d8d4bc93a65169d775f3f3d4ef70e
+  retrieved: true

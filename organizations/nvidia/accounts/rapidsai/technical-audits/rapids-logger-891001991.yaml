@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:08:40+00:00'
+evidence_fingerprint: 45cc17cfb8a2d8195aaea5104c9d6d68f9890da625d129109d674d524c8670b1
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/rapids-logger
+  repository_id: 891001991
+  url: https://github.com/rapidsai/rapids-logger
+  description: A logging interface for RAPIDS built on spdlog
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T19:11:31Z'
+  stars: 2
+  readme_url: https://github.com/rapidsai/rapids-logger/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 331389f76d54ec80da575b8b34ee666b0d54ed80
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - tests/CMakeLists.txt
+  - python/rapids-logger/CMakeLists.txt
+  - python/rapids-logger/pyproject.toml
+  - tests/template/CMakeLists.txt
+  source_files_inspected:
+  - src/logger.cpp
+  - ci/build_conda.sh
+  - ci/build_dynamic.sh
+  - ci/build_static.sh
+  repository_tree:
+    status: captured
+    sha: 4fdbc1f553db8786d6c7988a7f247af70b557a69
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The rapids-logger project defines an easy way to produce a project-specific logger using the excellent
+    spdlog package. This project has two primary goals: 1. Ensure that projects wishing to provide their own logger
+    may do so easily without needing to reimplement their own custom wrappers around spdlog. 2. Ensure that custom
+    logger implementations based on spdlog do not leak any spdlog (or fmt) symbols, allowing the safe coexistence
+    of different projects in the same environment even if they use different versions of spdlog.'
+  why_used: A logging interface for RAPIDS built on spdlog
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Shell
+    - Python
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/logger.cpp, ci/build_conda.sh,
+    ci/build_dynamic.sh, ci/build_static.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/rapids-logger/blob/main/README.md
+  path: README.md
+  blob_sha: 331389f76d54ec80da575b8b34ee666b0d54ed80
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 2b1ef28da717d3cd5bf4759720a95af59aae89d9
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 6caa9c82d5a38ba6632076c0fa5aab756a8efdd8
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: f92dd2fddeca83e4c40cc855c757dd84d90b3dd2
+  retrieved: true
+- type: manifest
+  path: python/rapids-logger/CMakeLists.txt
+  blob_sha: 6f503c5892948222d15b5af8cd47da2dbe2709b7
+  retrieved: true
+- type: manifest
+  path: python/rapids-logger/pyproject.toml
+  blob_sha: a943016631ff06801037250078c5e93dea1d4c98
+  retrieved: true
+- type: manifest
+  path: tests/template/CMakeLists.txt
+  blob_sha: 5203538c260b708d37ada84fd213b02e3737ea8b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 29559
+    CMake: 21693
+    Shell: 12103
+    Python: 2771
+    C: 622
+- type: Git tree
+  status: captured
+  sha: 4fdbc1f553db8786d6c7988a7f247af70b557a69
+  truncated: false
+- type: source_file
+  path: src/logger.cpp
+  blob_sha: 9f79eb32dc180cba907f61e4a0211421bc646079
+  retrieved: true
+- type: source_file
+  path: ci/build_conda.sh
+  blob_sha: 867c417715ff0d900ca672642c324a607c00ccae
+  retrieved: true
+- type: source_file
+  path: ci/build_dynamic.sh
+  blob_sha: e864c025ed483a1dd15c6d687263085e8ce3cbeb
+  retrieved: true
+- type: source_file
+  path: ci/build_static.sh
+  blob_sha: 4c03e985c9d13b164cdfb5ca9a6b28433d0b3f48
+  retrieved: true

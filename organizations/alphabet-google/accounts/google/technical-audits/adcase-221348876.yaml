@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:26:32+00:00'
+evidence_fingerprint: 7609fd2ff24db617b214ed10730e08158fff0a8082b4088fe671d5dda9829319
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/adcase
+  repository_id: 221348876
+  url: https://github.com/google/adcase
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-04-08T13:38:02Z'
+  stars: 7
+  readme_url: https://github.com/google/adcase/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 62ba39d9617020a93b2bb44301f7000f7d1cb15f
+  manifest_paths:
+  - src/requirements.txt
+  - src/lib/adcase/setup.py
+  source_files_inspected:
+  - src/main.py
+  - src/lib/adcase/build.py
+  - src/lib/adcase/builder.py
+  - src/lib/adcase/db.py
+  repository_tree:
+    status: captured
+    sha: 9a738884f611e1f947312a1d775e2a8e8a076b43
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is not an officially supported Google product
+  why_used: This is not an officially supported Google product
+  core_features:
+  - name: Modify tpl/header.html with correct value for google-signin-client_id (OAuth Client ID). This is
+    description: Modify tpl/header.html with correct value for google-signin-client_id (OAuth Client ID). This is
+    evidence:
+    - README.md#Backend (Python builder) implementation highlights
+  - name: Immediately after deploying the application, access endpoint /builder/setup in order to configure the
+      **database**.
+    description: Immediately after deploying the application, access endpoint /builder/setup in order to configure
+      the **database**.
+    evidence:
+    - README.md#Backend (Python builder) implementation highlights
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - google-cloud-storage
+    - pymysql
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py, src/lib/adcase/build.py,
+    src/lib/adcase/builder.py, src/lib/adcase/db.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/adcase/blob/master/README.md
+  path: README.md
+  blob_sha: 62ba39d9617020a93b2bb44301f7000f7d1cb15f
+  retrieved: true
+- type: manifest
+  path: src/requirements.txt
+  blob_sha: b355fea8fe7f64d86e6a54c06097f483070a2557
+  retrieved: true
+- type: manifest
+  path: src/lib/adcase/setup.py
+  blob_sha: ebb9fd7e28b0cc69729ac63848ab777de02bd8b5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 84162
+    JavaScript: 45095
+    HTML: 43162
+    CSS: 3070
+- type: Git tree
+  status: captured
+  sha: 9a738884f611e1f947312a1d775e2a8e8a076b43
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: ff22eac3c6df58989dcf8491893b716b33a63035
+  retrieved: true
+- type: source_file
+  path: src/lib/adcase/build.py
+  blob_sha: ef2b592146ef488d8de482edf5dc259738e66048
+  retrieved: true
+- type: source_file
+  path: src/lib/adcase/builder.py
+  blob_sha: c769191dbfd4c0cfb089f677b613df62e128e169
+  retrieved: true
+- type: source_file
+  path: src/lib/adcase/db.py
+  blob_sha: f32b570cb84080f82b717391ed2d0648832f065e
+  retrieved: true

@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:14:07+00:00'
+evidence_fingerprint: 65a67cf0f9d76f92b5215d1b49ab95a9d1b7c03b8dc32bf0bc41f9f5893f583f
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Unlock-GenAI-Powered-Insights-from-Your-Amazon-RDS-PostGreSQL-Data-with-Amazon-Q-Business
+  repository_id: 860634933
+  url: https://github.com/aws-samples/Unlock-GenAI-Powered-Insights-from-Your-Amazon-RDS-PostGreSQL-Data-with-Amazon-Q-Business
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-17T19:28:56Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/Unlock-GenAI-Powered-Insights-from-Your-Amazon-RDS-PostGreSQL-Data-with-Amazon-Q-Business/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7fef4b8ec5f5e60dc977b72489797920f3ec1ac8
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 75fa984108b4f48304d61a5a36e9182f8eeaa70e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This CloudFormation template sets up the infrastructure required to enable Amazon Q Business to connect
+    to and analyze data from an Amazon RDS (PostgreSQL) database. Specifically, the template performs the following
+    tasks:'
+  why_used: 'This CloudFormation template sets up the infrastructure required to enable Amazon Q Business to connect
+    to and analyze data from an Amazon RDS (PostgreSQL) database. Specifically, the template performs the following
+    tasks:'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Security Considerations: - The bastion host security group allows SSH access from any IP (0.0.0.0/0). Consider
+    restricting this to specific IP ranges for improved security.'
+  - 'Security Considerations: - Regularly rotate the database credentials and EC2 key pair.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Unlock-GenAI-Powered-Insights-from-Your-Amazon-RDS-PostGreSQL-Data-with-Amazon-Q-Business/blob/main/README.md
+  path: README.md
+  blob_sha: 7fef4b8ec5f5e60dc977b72489797920f3ec1ac8
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 75fa984108b4f48304d61a5a36e9182f8eeaa70e
+  truncated: false

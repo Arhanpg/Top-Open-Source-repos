@@ -1,0 +1,217 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:28:49+00:00'
+evidence_fingerprint: 571c6663d368f5b194b793852ffd12f9058a5e4d615fcb38c399289d172e619f
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NeMo-Relay
+  repository_id: 1197824527
+  url: https://github.com/NVIDIA/NeMo-Relay
+  description: Multi-language agent runtime and library for execution scope management, lifecycle events, and middleware
+    on tool and LLM calls.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-06T08:18:51Z'
+  stars: 279
+  readme_url: https://github.com/NVIDIA/NeMo-Relay/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 724d7cb3b73d9cf5a3210c4cb56839e6ba44765b
+  manifest_paths:
+  - Cargo.toml
+  - package.json
+  - pyproject.toml
+  - crates/adaptive/Cargo.toml
+  - crates/builtins/Cargo.toml
+  - crates/cli/Cargo.toml
+  source_files_inspected:
+  - crates/adaptive/src/acg/mod.rs
+  - crates/adaptive/src/acg/request_surfaces/mod.rs
+  - crates/adaptive/src/acg/translation/mod.rs
+  - crates/adaptive/src/learner/mod.rs
+  repository_tree:
+    status: captured
+    sha: bfca1b9613c989044727c1f45be39bd5b6c5f6c8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier:
+    Apache-2.0 -->'
+  why_used: Multi-language agent runtime and library for execution scope management, lifecycle events, and middleware
+    on tool and LLM calls.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Python
+    - Go
+    - JavaScript
+    - TypeScript
+    - C
+    - Shell
+    - Just
+    - Standard ML
+    - PowerShell
+    - HTML
+    - CSS
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - async-stream
+    - axum
+    - base64
+    - bytes
+    - chrono
+    - clap
+    - clap_complete
+    - console
+    - dialoguer
+    - dotenvy
+    - fern-api
+    - flate2
+    - fs2
+    - futures-util
+    - h2
+    - http
+    - http-body-util
+    - hyper
+    - hyper-rustls
+    - hyper-util
+    - jsonschema
+    - listeners
+    - log
+    - nemo-relay-adaptive
+    - nemo-relay-builtins
+    - nemo-relay-codecs
+    - nemo-relay-diagnostics
+    - nemo-relay-logging
+    - nemo-relay-model-pricing
+    - nemo-relay-observability
+    - nemo-relay-pii-redaction
+    - nemo-relay-plugin
+    - nemo-relay-plugin-host
+    - nemo-relay-resource-metrics
+    - nemo-relay-runtime
+    - nemo-relay-types
+    - opentelemetry
+    - opentelemetry_sdk
+    - percent-encoding
+    - rcgen
+    - redis
+    - regex
+    - reqwest
+    - ring
+    - rustls
+    - semver
+    - serde
+    - serde-saphyr
+    - serde_json
+    - serde_json_canonicalizer
+    - sha2
+    - shell-words
+    - strum
+    - subtle
+    - syn
+    - tar
+    - tdigest
+    - tempfile
+    - thiserror
+    - tokio
+    - tokio-rustls
+    - tokio-stream
+    - tokio-tungstenite
+    - toml
+    - toml_edit
+    - tower
+    - tower-service
+    - typescript
+    - uuid
+    - zip
+    - zstd
+    build_and_package_tools:
+    - Cargo manifest
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: crates/adaptive/src/acg/mod.rs,
+    crates/adaptive/src/acg/request_surfaces/mod.rs, crates/adaptive/src/acg/translation/mod.rs, crates/adaptive/src/learner/mod.rs'
+  setup_and_usage:
+  - 'Quickstart: > Browse the full Quick Starts'
+  - 'Quickstart: > for coding agents, frameworks, and application APIs. The walkthrough below'
+  - 'Quickstart: > records a local coding-agent session with Relay''s observability plugin.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NeMo-Relay/blob/main/README.md
+  path: README.md
+  blob_sha: 724d7cb3b73d9cf5a3210c4cb56839e6ba44765b
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: e769ea5b0761dcc7f87f0af52fafd3a6fccdcc2f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 604f135af4d0c8a00d9ad83bbbf8d65c5e06e04b
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: ac56630722919958860bb31613f7b6d26428563d
+  retrieved: true
+- type: manifest
+  path: crates/adaptive/Cargo.toml
+  blob_sha: da5205789012f1fe2becf73784e2d33d1f1c1f6d
+  retrieved: true
+- type: manifest
+  path: crates/builtins/Cargo.toml
+  blob_sha: 10164297ccb76d25be41dddb1478ba57925c67e5
+  retrieved: true
+- type: manifest
+  path: crates/cli/Cargo.toml
+  blob_sha: de97a26f799e196bebe8f948a6f8537f46f9d825
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 23478023
+    Python: 3634787
+    Go: 1296152
+    JavaScript: 871013
+    TypeScript: 581701
+    C: 181559
+    Shell: 130854
+    Just: 98492
+    Standard ML: 56019
+    PowerShell: 51297
+    HTML: 7659
+    CSS: 6377
+    Batchfile: 434
+- type: Git tree
+  status: captured
+  sha: bfca1b9613c989044727c1f45be39bd5b6c5f6c8
+  truncated: false
+- type: source_file
+  path: crates/adaptive/src/acg/mod.rs
+  blob_sha: fdd64a827bf277680c4aaa641e8170e8ca7a0544
+  retrieved: true
+- type: source_file
+  path: crates/adaptive/src/acg/request_surfaces/mod.rs
+  blob_sha: 94a7b876ef28425717a8834c5a5545976914a507
+  retrieved: true
+- type: source_file
+  path: crates/adaptive/src/acg/translation/mod.rs
+  blob_sha: e4a9c34f43159ce65ea5e31c715833d00b07e833
+  retrieved: true
+- type: source_file
+  path: crates/adaptive/src/learner/mod.rs
+  blob_sha: 6912b29907416c314c8d6b7d0addc6786f2b5881
+  retrieved: true

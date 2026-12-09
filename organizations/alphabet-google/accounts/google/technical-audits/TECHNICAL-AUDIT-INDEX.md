@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-09T01:02:53+00:00
+Updated: 2026-12-09T19:32:48+00:00
 
 ## Status counts
 
-- evidence_only: 111
+- evidence_only: 119
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -38,6 +38,14 @@ Updated: 2026-12-09T01:02:53+00:00
 | actions-on-google-pq2-template-sdk-293970418 | evidence_only | [actions-on-google-pq2-template-sdk-293970418.md](actions-on-google-pq2-template-sdk-293970418.md) | [actions-on-google-pq2-template-sdk-293970418.yaml](actions-on-google-pq2-template-sdk-293970418.yaml) |
 | actions-on-google-template-sdk-414369576 | evidence_only | [actions-on-google-template-sdk-414369576.md](actions-on-google-template-sdk-414369576.md) | [actions-on-google-template-sdk-414369576.yaml](actions-on-google-template-sdk-414369576.yaml) |
 | actions-on-google-trivia-template-sdk-300098548 | evidence_only | [actions-on-google-trivia-template-sdk-300098548.md](actions-on-google-trivia-template-sdk-300098548.md) | [actions-on-google-trivia-template-sdk-300098548.yaml](actions-on-google-trivia-template-sdk-300098548.yaml) |
+| active-learning-106029625 | evidence_only | [active-learning-106029625.md](active-learning-106029625.md) | [active-learning-106029625.yaml](active-learning-106029625.yaml) |
+| active-qa-140437270 | evidence_only | [active-qa-140437270.md](active-qa-140437270.md) | [active-qa-140437270.yaml](active-qa-140437270.yaml) |
+| ad-language-monitor-458273834 | evidence_only | [ad-language-monitor-458273834.md](ad-language-monitor-458273834.md) | [ad-language-monitor-458273834.yaml](ad-language-monitor-458273834.yaml) |
+| ad-manager-alerter-620372452 | evidence_only | [ad-manager-alerter-620372452.md](ad-manager-alerter-620372452.md) | [ad-manager-alerter-620372452.yaml](ad-manager-alerter-620372452.yaml) |
+| adapt-googleanalytics-77634620 | evidence_only | [adapt-googleanalytics-77634620.md](adapt-googleanalytics-77634620.md) | [adapt-googleanalytics-77634620.yaml](adapt-googleanalytics-77634620.yaml) |
+| adb-sync-23320304 | evidence_only | [adb-sync-23320304.md](adb-sync-23320304.md) | [adb-sync-23320304.yaml](adb-sync-23320304.yaml) |
+| adcase-221348876 | evidence_only | [adcase-221348876.md](adcase-221348876.md) | [adcase-221348876.yaml](adcase-221348876.yaml) |
+| addlicense-62048325 | evidence_only | [addlicense-62048325.md](addlicense-62048325.md) | [addlicense-62048325.yaml](addlicense-62048325.yaml) |
 | aeux-92198563 | evidence_only | [aeux-92198563.md](aeux-92198563.md) | [aeux-92198563.yaml](aeux-92198563.yaml) |
 | afl-198869255 | evidence_only | [afl-198869255.md](afl-198869255.md) | [afl-198869255.yaml](afl-198869255.yaml) |
 | allstar-460600860 | evidence_only | [allstar-460600860.md](allstar-460600860.md) | [allstar-460600860.yaml](allstar-460600860.yaml) |

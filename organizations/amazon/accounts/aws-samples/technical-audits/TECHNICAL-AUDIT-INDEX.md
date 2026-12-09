@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-09T01:02:56+00:00
+Updated: 2026-12-09T19:32:34+00:00
 
 ## Status counts
 
-- evidence_only: 82
+- evidence_only: 90
 
 ## Repository dossiers
 
@@ -92,3 +92,11 @@ Updated: 2026-12-09T01:02:56+00:00
 | supercharge-your-ai-team-with-amazon-sagemaker-studio-693715273 | evidence_only | [supercharge-your-ai-team-with-amazon-sagemaker-studio-693715273.md](supercharge-your-ai-team-with-amazon-sagemaker-studio-693715273.md) | [supercharge-your-ai-team-with-amazon-sagemaker-studio-693715273.yaml](supercharge-your-ai-team-with-amazon-sagemaker-studio-693715273.yaml) |
 | tensorflow-in-sagemaker-workshop-197634024 | evidence_only | [tensorflow-in-sagemaker-workshop-197634024.md](tensorflow-in-sagemaker-workshop-197634024.md) | [tensorflow-in-sagemaker-workshop-197634024.yaml](tensorflow-in-sagemaker-workshop-197634024.yaml) |
 | time-series-forecasting-with-llm-based-foundation-models-and-scalable-aiops-on-aws-902589766 | evidence_only | [time-series-forecasting-with-llm-based-foundation-models-and-scalable-aiops-on-aws-902589766.md](time-series-forecasting-with-llm-based-foundation-models-and-scalable-aiops-on-aws-902589766.md) | [time-series-forecasting-with-llm-based-foundation-models-and-scalable-aiops-on-aws-902589766.yaml](time-series-forecasting-with-llm-based-foundation-models-and-scalable-aiops-on-aws-902589766.yaml) |
+| transfers-from-legacy-platform-into-amazon-connect-880980234 | evidence_only | [transfers-from-legacy-platform-into-amazon-connect-880980234.md](transfers-from-legacy-platform-into-amazon-connect-880980234.md) | [transfers-from-legacy-platform-into-amazon-connect-880980234.yaml](transfers-from-legacy-platform-into-amazon-connect-880980234.yaml) |
+| trusted-mobile-device-request-management-with-edge-compute-898481784 | evidence_only | [trusted-mobile-device-request-management-with-edge-compute-898481784.md](trusted-mobile-device-request-management-with-edge-compute-898481784.md) | [trusted-mobile-device-request-management-with-edge-compute-898481784.yaml](trusted-mobile-device-request-management-with-edge-compute-898481784.yaml) |
+| unlock-genai-powered-insights-from-your-amazon-rds-postgresql-data-with-amazon-q-business-860634933 | evidence_only | [unlock-genai-powered-insights-from-your-amazon-rds-postgresql-data-with-amazon-q-business-860634933.md](unlock-genai-powered-insights-from-your-amazon-rds-postgresql-data-with-amazon-q-business-860634933.md) | [unlock-genai-powered-insights-from-your-amazon-rds-postgresql-data-with-amazon-q-business-860634933.yaml](unlock-genai-powered-insights-from-your-amazon-rds-postgresql-data-with-amazon-q-business-860634933.yaml) |
+| update-amis-for-asgs-by-using-ssm-automation-aws-lambda-and-ssm-parameter-store-838971221 | evidence_only | [update-amis-for-asgs-by-using-ssm-automation-aws-lambda-and-ssm-parameter-store-838971221.md](update-amis-for-asgs-by-using-ssm-automation-aws-lambda-and-ssm-parameter-store-838971221.md) | [update-amis-for-asgs-by-using-ssm-automation-aws-lambda-and-ssm-parameter-store-838971221.yaml](update-amis-for-asgs-by-using-ssm-automation-aws-lambda-and-ssm-parameter-store-838971221.yaml) |
+| upgrading-your-aws-sdk-for-go-from-v1-to-v2-with-amazon-q-862932526 | evidence_only | [upgrading-your-aws-sdk-for-go-from-v1-to-v2-with-amazon-q-862932526.md](upgrading-your-aws-sdk-for-go-from-v1-to-v2-with-amazon-q-862932526.md) | [upgrading-your-aws-sdk-for-go-from-v1-to-v2-with-amazon-q-862932526.yaml](upgrading-your-aws-sdk-for-go-from-v1-to-v2-with-amazon-q-862932526.yaml) |
+| utilizing-generative-ai-to-build-fraud-graphs-utilized-for-credit-card-fraud-use-cases-via-gnn-858269988 | evidence_only | [utilizing-generative-ai-to-build-fraud-graphs-utilized-for-credit-card-fraud-use-cases-via-gnn-858269988.md](utilizing-generative-ai-to-build-fraud-graphs-utilized-for-credit-card-fraud-use-cases-via-gnn-858269988.md) | [utilizing-generative-ai-to-build-fraud-graphs-utilized-for-credit-card-fraud-use-cases-via-gnn-858269988.yaml](utilizing-generative-ai-to-build-fraud-graphs-utilized-for-credit-card-fraud-use-cases-via-gnn-858269988.yaml) |
+| visualize-amazon-workspaces-utilization-with-amazon-quicksight-902045761 | evidence_only | [visualize-amazon-workspaces-utilization-with-amazon-quicksight-902045761.md](visualize-amazon-workspaces-utilization-with-amazon-quicksight-902045761.md) | [visualize-amazon-workspaces-utilization-with-amazon-quicksight-902045761.yaml](visualize-amazon-workspaces-utilization-with-amazon-quicksight-902045761.yaml) |
+| workspaces-cloudwatch-internetmonitor-queries-846092494 | evidence_only | [workspaces-cloudwatch-internetmonitor-queries-846092494.md](workspaces-cloudwatch-internetmonitor-queries-846092494.md) | [workspaces-cloudwatch-internetmonitor-queries-846092494.yaml](workspaces-cloudwatch-internetmonitor-queries-846092494.yaml) |

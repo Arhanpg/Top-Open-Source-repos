@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:10:56+00:00'
+evidence_fingerprint: ea855a1fb5659694204ca0b2024c5ecfdccd00d10ad4ef1c7acd13df526d2a01
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-kinesis-aggregators
+  repository_id: 24699684
+  url: https://github.com/awslabs/amazon-kinesis-aggregators
+  description: Amazon Kinesis Aggregators provides a simple way to create real time aggregations of data on Amazon
+    Kinesis.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-04-30T08:46:10Z'
+  stars: 151
+  readme_url: https://github.com/awslabs/amazon-kinesis-aggregators/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 862383f3f974d0f44e4ef9929106754219fa31b0
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/services/kinesis/aggregators/AggregateData.java
+  - src/main/java/com/amazonaws/services/kinesis/aggregators/AggregatorGroup.java
+  - src/main/java/com/amazonaws/services/kinesis/aggregators/AggregatorsConstants.java
+  - src/main/java/com/amazonaws/services/kinesis/aggregators/AggregatorType.java
+  repository_tree:
+    status: captured
+    sha: 7581b1c38b4c75e1b2cced650f54d4506c7af41f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '----'
+  why_used: Amazon Kinesis Aggregators provides a simple way to create real time aggregations of data on Amazon
+    Kinesis.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-kinesis-aggregators
+    - amazon-kinesis-client
+    - aws-java-sdk
+    - aws-java-sdk-cloudwatch
+    - aws-java-sdk-cloudwatchmetrics
+    - aws-java-sdk-core
+    - aws-java-sdk-dynamodb
+    - aws-java-sdk-kinesis
+    - build-helper-maven-plugin
+    - commons-collections
+    - commons-httpclient
+    - commons-io
+    - commons-logging
+    - jackson-core
+    - jackson-databind
+    - javax.servlet-api
+    - joda-time
+    - maven-assembly-plugin
+    - maven-compiler-plugin
+    - maven-javadoc-plugin
+    - maven-license-plugin
+    - maven-surefire-plugin
+    - maven-war-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/services/kinesis/aggregators/AggregateData.java,
+    src/main/java/com/amazonaws/services/kinesis/aggregators/AggregatorGroup.java, src/main/java/com/amazonaws/services/kinesis/aggregators/AggregatorsConstants.java,
+    src/main/java/com/amazonaws/services/kinesis/aggregators/AggregatorType.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-kinesis-aggregators/blob/master/README.md
+  path: README.md
+  blob_sha: 862383f3f974d0f44e4ef9929106754219fa31b0
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: dc12d1f450b7fd55d46906efa7064ff3b4646de6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 359875
+    CSS: 2016
+    HTML: 811
+- type: Git tree
+  status: captured
+  sha: 7581b1c38b4c75e1b2cced650f54d4506c7af41f
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesis/aggregators/AggregateData.java
+  blob_sha: cb72e857aac8308c0b07f34eac0c04b9d4ea5085
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesis/aggregators/AggregatorGroup.java
+  blob_sha: c0d359819a8e7939af4cf4282b6b12de58c5edb0
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesis/aggregators/AggregatorsConstants.java
+  blob_sha: 02a4ceb85327feb7a2713db77f1bb3e68bdecb2b
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesis/aggregators/AggregatorType.java
+  blob_sha: 8d0d9800da82bc50f6bf3b4659905cc493fb94d6
+  retrieved: true

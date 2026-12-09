@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:32:17+00:00'
+evidence_fingerprint: 11aea80eacab4ada2432fa0bec9b567863971d2126a9320b76567261bf68cec6
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/rapidsmpf
+  repository_id: 892685865
+  url: https://github.com/rapidsai/rapidsmpf
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T18:17:30Z'
+  stars: 37
+  readme_url: https://github.com/rapidsai/rapidsmpf/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ba4e240f9e520507a7e92e7139c511af1672a9ae
+  manifest_paths:
+  - pyproject.toml
+  - .devcontainer/Dockerfile
+  - cpp/CMakeLists.txt
+  - docs/Makefile
+  - cpp/benchmarks/CMakeLists.txt
+  - cpp/examples/CMakeLists.txt
+  source_files_inspected:
+  - cpp/include/rapidsmpf/streaming/core/actor.hpp
+  - cpp/include/rapidsmpf/streaming/core/channel.hpp
+  - cpp/include/rapidsmpf/streaming/core/context.hpp
+  - cpp/include/rapidsmpf/streaming/core/coro_executor.hpp
+  repository_tree:
+    status: captured
+    sha: 79518c31e24e1debdaf7cbb244badd439fc73fe2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Collection of multi-GPU, distributed memory algorithms. RapidsMPF provides a unified framework for asynchronous,
+    multi-GPU pipelines using simple streaming primitives built using NVIDIA CUDA-X components.
+  why_used: Collection of multi-GPU, distributed memory algorithms. RapidsMPF provides a unified framework for asynchronous,
+    multi-GPU pipelines using simple streaming primitives built using NVIDIA CUDA-X components.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Cython
+    - Python
+    - CMake
+    - Shell
+    - Cuda
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cpp/include/rapidsmpf/streaming/core/actor.hpp,
+    cpp/include/rapidsmpf/streaming/core/channel.hpp, cpp/include/rapidsmpf/streaming/core/context.hpp, cpp/include/rapidsmpf/streaming/core/coro_executor.hpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/rapidsmpf/blob/main/README.md
+  path: README.md
+  blob_sha: ba4e240f9e520507a7e92e7139c511af1672a9ae
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 30c45f8e3a48cf1749beb0f81accd5c7af98a771
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 7a9ff10f9b2df32bef0b60e746858e90e6f2143d
+  retrieved: true
+- type: manifest
+  path: cpp/CMakeLists.txt
+  blob_sha: 2f12507fdd83a8fa3cd011f18b14b89b911b6e1d
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 41044d0e754f1ec47c1c78f29497e295f930c71a
+  retrieved: true
+- type: manifest
+  path: cpp/benchmarks/CMakeLists.txt
+  blob_sha: 25c4084a4debea79ccd8cad26ce2ccbb332a676a
+  retrieved: true
+- type: manifest
+  path: cpp/examples/CMakeLists.txt
+  blob_sha: f8474e660bf09ef699424ab95c3cedab92f0538f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 2148877
+    Cython: 414942
+    Python: 314875
+    CMake: 115451
+    Shell: 51397
+    Cuda: 26010
+    Dockerfile: 1611
+- type: Git tree
+  status: captured
+  sha: 79518c31e24e1debdaf7cbb244badd439fc73fe2
+  truncated: false
+- type: source_file
+  path: cpp/include/rapidsmpf/streaming/core/actor.hpp
+  blob_sha: fe1f448cd9ab658fa9866ab0015640bafa6c74f3
+  retrieved: true
+- type: source_file
+  path: cpp/include/rapidsmpf/streaming/core/channel.hpp
+  blob_sha: b893f325a0c9fe72020123406e8f853cbbfd5e45
+  retrieved: true
+- type: source_file
+  path: cpp/include/rapidsmpf/streaming/core/context.hpp
+  blob_sha: 6913ad78ae10e373d3d37aa2cf7b00bd88f521f8
+  retrieved: true
+- type: source_file
+  path: cpp/include/rapidsmpf/streaming/core/coro_executor.hpp
+  blob_sha: a68d7bb9dc17324d2aba3a8aa4455fba48f5d78f
+  retrieved: true

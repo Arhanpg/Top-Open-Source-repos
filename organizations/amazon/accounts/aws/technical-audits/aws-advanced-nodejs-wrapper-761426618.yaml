@@ -1,0 +1,198 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:20:32+00:00'
+evidence_fingerprint: 0a6b07f176a2cfc7ae47430a7dbf0057168af6315fc5d9221cdf9fc243640c88
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-advanced-nodejs-wrapper
+  repository_id: 761426618
+  url: https://github.com/aws/aws-advanced-nodejs-wrapper
+  description: The AWS Advanced NodeJS Wrapper is complementary to an existing NodeJS driver and aims to extend
+    the functionality of the driver to enable applications to take full advantage of the features of clustered databases
+    such as Amazon Aurora.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T00:11:53Z'
+  stars: 39
+  readme_url: https://github.com/aws/aws-advanced-nodejs-wrapper/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cb0352c783b0c74126eada5dee72e8e05a5c4962
+  manifest_paths:
+  - package.json
+  - examples/javascript_example/package.json
+  - examples/prisma_example/package.json
+  - examples/typescript_example/package.json
+  - tests/integration/host/build.gradle.kts
+  source_files_inspected:
+  - common/lib/index.ts
+  - mysql/lib/index.ts
+  - pg/lib/index.ts
+  - index.ts
+  repository_tree:
+    status: captured
+    sha: 53cb49093c23a5b575f032b84014e85e0403dc9c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The wrapper is complementary to an existing NodeJS driver and aims to extend the functionality of the
+    driver to enable applications to take full advantage of the features of clustered databases such as Amazon Aurora.
+    In other words, the AWS Advanced NodeJS Wrapper does not connect directly to any database, but enables support
+    of AWS and Aurora functionalities on top of an underlying NodeJS driver of the user's choice.
+  why_used: The AWS Advanced NodeJS Wrapper is complementary to an existing NodeJS driver and aims to extend the
+    functionality of the driver to enable applications to take full advantage of the features of clustered databases
+    such as Amazon Aurora.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Java
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-rds'
+    - '@aws-sdk/client-secrets-manager'
+    - '@aws-sdk/client-sts'
+    - '@aws-sdk/client-xray'
+    - '@aws-sdk/credential-providers'
+    - '@aws-sdk/rds-signer'
+    - '@babel/cli'
+    - '@babel/core'
+    - '@babel/node'
+    - '@opentelemetry/api'
+    - '@opentelemetry/context-async-hooks'
+    - '@opentelemetry/exporter-metrics-otlp-grpc'
+    - '@opentelemetry/exporter-trace-otlp-grpc'
+    - '@opentelemetry/id-generator-aws-xray'
+    - '@opentelemetry/instrumentation-aws-sdk'
+    - '@opentelemetry/instrumentation-http'
+    - '@opentelemetry/propagator-aws-xray'
+    - '@opentelemetry/resources'
+    - '@opentelemetry/sdk-metrics'
+    - '@opentelemetry/sdk-node'
+    - '@opentelemetry/semantic-conventions'
+    - '@prisma/client'
+    - '@prisma/driver-adapter-utils'
+    - '@smithy/types'
+    - '@types/jest'
+    - '@types/lodash'
+    - '@types/node'
+    - '@types/node-fetch'
+    - '@types/pg'
+    - '@types/tough-cookie'
+    - '@typescript-eslint/eslint-plugin'
+    - ascii-table
+    - async-mutex
+    - aws-advanced-nodejs-wrapper
+    - aws-xray-sdk
+    - axios
+    - axios-cookiejar-support
+    - babel-plugin-transform-rewrite-imports
+    - benny
+    - copyfiles
+    - cross-env
+    - dotenv
+    - entities
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-header
+    - eslint-plugin-prettier
+    - generate-license-file
+    - globals
+    - http-cookie-agent
+    - jest-html-reporter
+    - libpg-query
+    - lint-staged
+    - mysql2
+    - node-fetch
+    - pg
+    - prettier
+    - prisma
+    - querystring
+    - rimraf
+    - tough-cookie
+    - toxiproxy-node-client
+    - ts-jest
+    - ts-mockito
+    - ts-node
+    - tsx
+    - typescript
+    - util
+    - winston
+    - xlsx
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: common/lib/index.ts,
+    mysql/lib/index.ts, pg/lib/index.ts, index.ts'
+  setup_and_usage:
+  - 'Getting Started: For more information on how to download the AWS Advanced NodeJS Wrapper, minimum requirements
+    to use it,'
+  - 'Getting Started: and how to integrate it within your project and with your NodeJS driver of choice, please
+    visit the'
+  - 'Getting Started: Getting Started page.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-advanced-nodejs-wrapper/blob/main/README.md
+  path: README.md
+  blob_sha: cb0352c783b0c74126eada5dee72e8e05a5c4962
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e741ab6fc169d0382ddc3c7556773d8ca36916ac
+  retrieved: true
+- type: manifest
+  path: examples/javascript_example/package.json
+  blob_sha: 80808c11369fb9d024217a7a706a1cc2668c9519
+  retrieved: true
+- type: manifest
+  path: examples/prisma_example/package.json
+  blob_sha: 9f8498580c265b36e642392f713f2efa5ad3c493
+  retrieved: true
+- type: manifest
+  path: examples/typescript_example/package.json
+  blob_sha: 975dca20f575094e6ebf85a47d846fa131819709
+  retrieved: true
+- type: manifest
+  path: tests/integration/host/build.gradle.kts
+  blob_sha: 345b749519d362142c9649cdd5831865e6c8859b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 2070954
+    Java: 170380
+    HTML: 41832
+    JavaScript: 14085
+- type: Git tree
+  status: captured
+  sha: 53cb49093c23a5b575f032b84014e85e0403dc9c
+  truncated: false
+- type: source_file
+  path: common/lib/index.ts
+  blob_sha: 7dc07e8e55ef8e092e2668df2e8c88004330b453
+  retrieved: true
+- type: source_file
+  path: mysql/lib/index.ts
+  blob_sha: ec4595311e8b0c62314d445533d69a94f3b083b6
+  retrieved: true
+- type: source_file
+  path: pg/lib/index.ts
+  blob_sha: ec4595311e8b0c62314d445533d69a94f3b083b6
+  retrieved: true
+- type: source_file
+  path: index.ts
+  blob_sha: fb989139546ec080c8ba608e2ef926afb8c20c15
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-09T01:02:57+00:00
+Updated: 2026-12-09T19:32:46+00:00
 
 ## Status counts
 
-- evidence_only: 144
+- evidence_only: 152
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -14,6 +14,14 @@ Updated: 2026-12-09T01:02:57+00:00
 | ab-binding-eval-1239019873 | evidence_only | [ab-binding-eval-1239019873.md](ab-binding-eval-1239019873.md) | [ab-binding-eval-1239019873.yaml](ab-binding-eval-1239019873.yaml) |
 | abstractive-factual-tradeoff-612349945 | evidence_only | [abstractive-factual-tradeoff-612349945.md](abstractive-factual-tradeoff-612349945.md) | [abstractive-factual-tradeoff-612349945.yaml](abstractive-factual-tradeoff-612349945.yaml) |
 | acclaim-1196420669 | evidence_only | [acclaim-1196420669.md](acclaim-1196420669.md) | [acclaim-1196420669.yaml](acclaim-1196420669.yaml) |
+| acibench-hallucination-annotations-989159388 | evidence_only | [acibench-hallucination-annotations-989159388.md](acibench-hallucination-annotations-989159388.md) | [acibench-hallucination-annotations-989159388.yaml](acibench-hallucination-annotations-989159388.yaml) |
+| active-sampling-for-minmax-fairness-504440704 | evidence_only | [active-sampling-for-minmax-fairness-504440704.md](active-sampling-for-minmax-fairness-504440704.md) | [active-sampling-for-minmax-fairness-504440704.yaml](active-sampling-for-minmax-fairness-504440704.yaml) |
+| adamw-sr-1071223670 | evidence_only | [adamw-sr-1071223670.md](adamw-sr-1071223670.md) | [adamw-sr-1071223670.yaml](adamw-sr-1071223670.yaml) |
+| adapt-image-models-551604976 | evidence_only | [adapt-image-models-551604976.md](adapt-image-models-551604976.md) | [adapt-image-models-551604976.yaml](adapt-image-models-551604976.yaml) |
+| adaptive-abtester-938884898 | evidence_only | [adaptive-abtester-938884898.md](adaptive-abtester-938884898.md) | [adaptive-abtester-938884898.yaml](adaptive-abtester-938884898.yaml) |
+| adaptive-feature-transfer-762022696 | evidence_only | [adaptive-feature-transfer-762022696.md](adaptive-feature-transfer-762022696.md) | [adaptive-feature-transfer-762022696.yaml](adaptive-feature-transfer-762022696.yaml) |
+| adaptive-in-context-learning-712024351 | evidence_only | [adaptive-in-context-learning-712024351.md](adaptive-in-context-learning-712024351.md) | [adaptive-in-context-learning-712024351.yaml](adaptive-in-context-learning-712024351.yaml) |
+| adaptive-layerwise-perturbation-1239038712 | evidence_only | [adaptive-layerwise-perturbation-1239038712.md](adaptive-layerwise-perturbation-1239038712.md) | [adaptive-layerwise-perturbation-1239038712.yaml](adaptive-layerwise-perturbation-1239038712.yaml) |
 | adarec-1114901609 | evidence_only | [adarec-1114901609.md](adarec-1114901609.md) | [adarec-1114901609.yaml](adarec-1114901609.yaml) |
 | adaslot-845882750 | evidence_only | [adaslot-845882750.md](adaslot-845882750.md) | [adaslot-845882750.yaml](adaslot-845882750.yaml) |
 | agentoccam-894128209 | evidence_only | [agentoccam-894128209.md](agentoccam-894128209.md) | [agentoccam-894128209.yaml](agentoccam-894128209.yaml) |

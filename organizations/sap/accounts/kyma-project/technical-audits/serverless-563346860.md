@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:42:26+00:00
+- Generated: 2026-12-09T19:25:45+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, hack/Makefile, components/buildless-serverless/Dockerfile, components/buildless-serverless/Makefile, components/operator/Dockerfile
 - Sampled source files: components/buildless-serverless/cmd/jobinit/main.go, components/buildless-serverless/cmd/main.go, components/operator/main.go, components/runtimes/nodejs26/sdk/index.js
 - Git tree state: captured
-- Evidence fingerprint: 8e5cc8517ab1d466722aa96332a0e9b54bbfefe02f6e981ee77558a214094752
+- Evidence fingerprint: ad58e7b0ef366d57c2f8db354940c81af5d5e8c52cd962e5b69b12a87a6d5cd9
 
 ## Unverified / unknown
 

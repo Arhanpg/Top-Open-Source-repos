@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-09T01:02:55+00:00
+Updated: 2026-12-09T19:32:48+00:00
 
 ## Status counts
 
-- evidence_only: 97
+- evidence_only: 105
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -83,6 +83,14 @@ Updated: 2026-12-09T01:02:55+00:00
 | app2run-550521114 | evidence_only | [app2run-550521114.md](app2run-550521114.md) | [app2run-550521114.yaml](app2run-550521114.yaml) |
 | appengine-angular-gotodos-10309562 | evidence_only | [appengine-angular-gotodos-10309562.md](appengine-angular-gotodos-10309562.md) | [appengine-angular-gotodos-10309562.yaml](appengine-angular-gotodos-10309562.yaml) |
 | appengine-blobstoremgmt-python-132497899 | evidence_only | [appengine-blobstoremgmt-python-132497899.md](appengine-blobstoremgmt-python-132497899.md) | [appengine-blobstoremgmt-python-132497899.yaml](appengine-blobstoremgmt-python-132497899.yaml) |
+| appengine-blobstoremigrator-python-37172204 | evidence_only | [appengine-blobstoremigrator-python-37172204.md](appengine-blobstoremigrator-python-37172204.md) | [appengine-blobstoremigrator-python-37172204.yaml](appengine-blobstoremigrator-python-37172204.yaml) |
+| appengine-bottle-skeleton-16292523 | evidence_only | [appengine-bottle-skeleton-16292523.md](appengine-bottle-skeleton-16292523.md) | [appengine-bottle-skeleton-16292523.yaml](appengine-bottle-skeleton-16292523.yaml) |
+| appengine-cakephp-starter-app-37839708 | evidence_only | [appengine-cakephp-starter-app-37839708.md](appengine-cakephp-starter-app-37839708.md) | [appengine-cakephp-starter-app-37839708.yaml](appengine-cakephp-starter-app-37839708.yaml) |
+| appengine-cloud-demo-portal-387629441 | evidence_only | [appengine-cloud-demo-portal-387629441.md](appengine-cloud-demo-portal-387629441.md) | [appengine-cloud-demo-portal-387629441.yaml](appengine-cloud-demo-portal-387629441.yaml) |
+| appengine-cloudsql-native-mysql-datanucleus-jdo-demo-java-11293940 | evidence_only | [appengine-cloudsql-native-mysql-datanucleus-jdo-demo-java-11293940.md](appengine-cloudsql-native-mysql-datanucleus-jdo-demo-java-11293940.md) | [appengine-cloudsql-native-mysql-datanucleus-jdo-demo-java-11293940.yaml](appengine-cloudsql-native-mysql-datanucleus-jdo-demo-java-11293940.yaml) |
+| appengine-cloudsql-native-mysql-datanucleus-jpa-demo-java-11293957 | evidence_only | [appengine-cloudsql-native-mysql-datanucleus-jpa-demo-java-11293957.md](appengine-cloudsql-native-mysql-datanucleus-jpa-demo-java-11293957.md) | [appengine-cloudsql-native-mysql-datanucleus-jpa-demo-java-11293957.yaml](appengine-cloudsql-native-mysql-datanucleus-jpa-demo-java-11293957.yaml) |
+| appengine-cloudsql-native-mysql-eclipselink-jpa-demo-java-11293964 | evidence_only | [appengine-cloudsql-native-mysql-eclipselink-jpa-demo-java-11293964.md](appengine-cloudsql-native-mysql-eclipselink-jpa-demo-java-11293964.md) | [appengine-cloudsql-native-mysql-eclipselink-jpa-demo-java-11293964.yaml](appengine-cloudsql-native-mysql-eclipselink-jpa-demo-java-11293964.yaml) |
+| appengine-cloudsql-native-mysql-hibernate-jpa-demo-java-11292311 | evidence_only | [appengine-cloudsql-native-mysql-hibernate-jpa-demo-java-11292311.md](appengine-cloudsql-native-mysql-hibernate-jpa-demo-java-11292311.md) | [appengine-cloudsql-native-mysql-hibernate-jpa-demo-java-11292311.yaml](appengine-cloudsql-native-mysql-hibernate-jpa-demo-java-11292311.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |
 | bq-otel-exporter-1438789232 | evidence_only | [bq-otel-exporter-1438789232.md](bq-otel-exporter-1438789232.md) | [bq-otel-exporter-1438789232.yaml](bq-otel-exporter-1438789232.yaml) |

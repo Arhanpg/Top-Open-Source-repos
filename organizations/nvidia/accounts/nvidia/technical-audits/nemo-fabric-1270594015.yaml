@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:18:57+00:00'
+evidence_fingerprint: e418f79b4f1b98ca9433f9a8207d6bf556daed3e8457353189582f4a70052fb6
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NeMo-Fabric
+  repository_id: 1270594015
+  url: https://github.com/NVIDIA/NeMo-Fabric
+  description: NVIDIA NeMo Fabric
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-06T08:18:32Z'
+  stars: 85
+  readme_url: https://github.com/NVIDIA/NeMo-Fabric/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1e02463b1b5768ac3ee36424f5021243270c9ade
+  manifest_paths:
+  - Cargo.toml
+  - pyproject.toml
+  - docs/package.json
+  - adapter-contract/python/pyproject.toml
+  - adapter-contract/typescript/package.json
+  - adapters/typescript/package.json
+  source_files_inspected:
+  - adapter-contract/typescript/src/index.ts
+  - adapters/typescript/common/src/index.ts
+  - crates/fabric-cli/src/lib.rs
+  - crates/fabric-cli/src/main.rs
+  repository_tree:
+    status: captured
+    sha: 5b520bd9ea40a4e431abca8a2a3a9567b009dba3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier:
+    Apache-2.0 -->'
+  why_used: NVIDIA NeMo Fabric
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Rust
+    - JavaScript
+    - TypeScript
+    - Just
+    - Shell
+    - Standard ML
+    - Go Template
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - fern-api
+    - json-schema-to-typescript
+    - nemo-fabric
+    - nemo-fabric-adapter-contract
+    - nemo-fabric-evidence
+    - nemo-fabric-runtime
+    - typescript
+    - zod
+    build_and_package_tools:
+    - Cargo manifest
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: adapter-contract/typescript/src/index.ts,
+    adapters/typescript/common/src/index.ts, crates/fabric-cli/src/lib.rs, crates/fabric-cli/src/main.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NeMo-Fabric/blob/main/README.md
+  path: README.md
+  blob_sha: 1e02463b1b5768ac3ee36424f5021243270c9ade
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: e00a5a3f22887f403d90093233b67ec4fff0db9d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 999533a0b343489963d544f18c7e794f4621ebf2
+  retrieved: true
+- type: manifest
+  path: docs/package.json
+  blob_sha: 586b906a1506d45e73023772882662a24d56f18a
+  retrieved: true
+- type: manifest
+  path: adapter-contract/python/pyproject.toml
+  blob_sha: 9b9aee5828219002d81c07a4cded362a863528f9
+  retrieved: true
+- type: manifest
+  path: adapter-contract/typescript/package.json
+  blob_sha: 5abe72ea4a659faaacc45de209761d070e6a1583
+  retrieved: true
+- type: manifest
+  path: adapters/typescript/package.json
+  blob_sha: 97d5ef254eb3f1c1c8944ab6c0f30e51af9cf1c2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5578768
+    Rust: 1654527
+    JavaScript: 829558
+    TypeScript: 614554
+    Just: 25315
+    Shell: 17558
+    Standard ML: 10158
+    Go Template: 5752
+    Dockerfile: 1762
+- type: Git tree
+  status: captured
+  sha: 5b520bd9ea40a4e431abca8a2a3a9567b009dba3
+  truncated: false
+- type: source_file
+  path: adapter-contract/typescript/src/index.ts
+  blob_sha: 9b1c7a731e6b8d6c1464a03c45bebe9947cfa197
+  retrieved: true
+- type: source_file
+  path: adapters/typescript/common/src/index.ts
+  blob_sha: 1c52b239fa55e7296414a927bda38ad9bb162463
+  retrieved: true
+- type: source_file
+  path: crates/fabric-cli/src/lib.rs
+  blob_sha: 1ff9b6c8c9546cec4766e97b3069839409e08fe3
+  retrieved: true
+- type: source_file
+  path: crates/fabric-cli/src/main.rs
+  blob_sha: 4fc11efcd1d30e52cbfbac499127c5f08ee833d0
+  retrieved: true

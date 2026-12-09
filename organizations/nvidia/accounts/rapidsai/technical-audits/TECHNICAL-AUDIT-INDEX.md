@@ -1,10 +1,10 @@
 # Technical audits — rapidsai
 
-Updated: 2026-12-09T01:02:48+00:00
+Updated: 2026-12-09T19:32:40+00:00
 
 ## Status counts
 
-- evidence_only: 95
+- evidence_only: 103
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -102,8 +102,16 @@ Updated: 2026-12-09T01:02:48+00:00
 | ptxcompiler-427097615 | evidence_only | [ptxcompiler-427097615.md](ptxcompiler-427097615.md) | [ptxcompiler-427097615.yaml](ptxcompiler-427097615.yaml) |
 | pynvjitlink-663118722 | evidence_only | [pynvjitlink-663118722.md](pynvjitlink-663118722.md) | [pynvjitlink-663118722.yaml](pynvjitlink-663118722.yaml) |
 | quent-1162795461 | evidence_only | [quent-1162795461.md](quent-1162795461.md) | [quent-1162795461.yaml](quent-1162795461.yaml) |
+| rapids-ai-155035426 | evidence_only | [rapids-ai-155035426.md](rapids-ai-155035426.md) | [rapids-ai-155035426.yaml](rapids-ai-155035426.yaml) |
 | rapids-build-backend-770563129 | evidence_only | [rapids-build-backend-770563129.md](rapids-build-backend-770563129.md) | [rapids-build-backend-770563129.yaml](rapids-build-backend-770563129.yaml) |
 | rapids-cli-861883423 | evidence_only | [rapids-cli-861883423.md](rapids-cli-861883423.md) | [rapids-cli-861883423.yaml](rapids-cli-861883423.yaml) |
 | rapids-cmake-362502909 | evidence_only | [rapids-cmake-362502909.md](rapids-cmake-362502909.md) | [rapids-cmake-362502909.yaml](rapids-cmake-362502909.yaml) |
 | rapids-dask-dependency-680155854 | evidence_only | [rapids-dask-dependency-680155854.md](rapids-dask-dependency-680155854.md) | [rapids-dask-dependency-680155854.yaml](rapids-dask-dependency-680155854.yaml) |
 | rapids-examples-333182843 | evidence_only | [rapids-examples-333182843.md](rapids-examples-333182843.md) | [rapids-examples-333182843.yaml](rapids-examples-333182843.yaml) |
+| rapids-logger-891001991 | evidence_only | [rapids-logger-891001991.md](rapids-logger-891001991.md) | [rapids-logger-891001991.yaml](rapids-logger-891001991.yaml) |
+| rapids-metadata-808291408 | evidence_only | [rapids-metadata-808291408.md](rapids-metadata-808291408.md) | [rapids-metadata-808291408.yaml](rapids-metadata-808291408.yaml) |
+| rapids-triton-402166355 | evidence_only | [rapids-triton-402166355.md](rapids-triton-402166355.md) | [rapids-triton-402166355.yaml](rapids-triton-402166355.yaml) |
+| rapids-triton-linear-example-402166974 | evidence_only | [rapids-triton-linear-example-402166974.md](rapids-triton-linear-example-402166974.md) | [rapids-triton-linear-example-402166974.yaml](rapids-triton-linear-example-402166974.yaml) |
+| rapids-triton-pca-example-436324416 | evidence_only | [rapids-triton-pca-example-436324416.md](rapids-triton-pca-example-436324416.md) | [rapids-triton-pca-example-436324416.yaml](rapids-triton-pca-example-436324416.yaml) |
+| rapids-triton-template-402166678 | evidence_only | [rapids-triton-template-402166678.md](rapids-triton-template-402166678.md) | [rapids-triton-template-402166678.yaml](rapids-triton-template-402166678.yaml) |
+| rapidsmpf-892685865 | evidence_only | [rapidsmpf-892685865.md](rapidsmpf-892685865.md) | [rapidsmpf-892685865.yaml](rapidsmpf-892685865.yaml) |

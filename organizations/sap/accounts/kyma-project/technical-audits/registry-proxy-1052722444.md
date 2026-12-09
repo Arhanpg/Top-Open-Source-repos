@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:37:13+00:00
+- Generated: 2026-12-09T19:15:53+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, components/connection/Dockerfile, components/connection/Makefile, components/operator/Dockerfile, components/operator/Makefile
 - Sampled source files: components/connection/cmd/main.go, components/operator/cmd/main.go, components/registry-proxy/cmd/main.go, components/connection/internal/server/server.go
 - Git tree state: captured
-- Evidence fingerprint: 7976e881f453f1fa6cd5eef81d97eb1fcb89fc462f6817fafe7bfdbbb41d5bda
+- Evidence fingerprint: 4f9ed60a853b52b561b386d56fa84bd12a0cd7e776f0eb4686163c57ec2af524
 
 ## Unverified / unknown
 

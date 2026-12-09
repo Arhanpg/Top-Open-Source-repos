@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:54:01+00:00
+- Generated: 2026-12-09T19:32:24+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile
 - Sampled source files: cmd/subscriptioncleanup/main.go, cmd/subscriptioncleanup/cloudprovider/alicloud.go, cmd/subscriptioncleanup/cloudprovider/aws.go, cmd/subscriptioncleanup/cloudprovider/azure.go
 - Git tree state: captured
-- Evidence fingerprint: e194595d3c7149227ada25a30907ff275e98140d0b69643e872d2e842a4106f4
+- Evidence fingerprint: 6afe5dc73eae4fe4f6f7d163fcbce8b474c0ebeae852432094937e197433e4ae
 
 ## Unverified / unknown
 

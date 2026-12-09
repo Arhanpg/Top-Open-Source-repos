@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:23:31+00:00'
+evidence_fingerprint: 6b227c1fcb756687c2786653e474ef8a12a71db65bfef09bfb3fafd2c51fb933
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-ssm-java-caching-client
+  repository_id: 207877186
+  url: https://github.com/amazon-archives/aws-ssm-java-caching-client
+  description: ' A Java client-side caching library for AWS Systems Manager Parameter Store.'
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-08-23T20:34:12Z'
+  stars: 13
+  readme_url: https://github.com/amazon-archives/aws-ssm-java-caching-client/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f56c4ff5ce44795bd438ef6542d942d35c2f3f88
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/software/amazon/serverless/ssmcachingclient/SsmParameterCachingClient.java
+  repository_tree:
+    status: captured
+    sha: 9288033403557feafd972b97c47486f99855672d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: aws-ssm-java-caching-client is a Java client-side caching library for AWS Systems Manager Parameter Store.
+    Note, this client wraps the Java SDK V2 version of the AWS SSM client.
+  why_used: A Java client-side caching library for AWS Systems Manager Parameter Store.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - assertj-core
+    - aws-ssm-java-caching-client
+    - bom
+    - coveralls-maven-plugin
+    - jacoco-maven-plugin
+    - junit
+    - log4j-api
+    - log4j-core
+    - log4j-slf4j-impl
+    - lombok
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - mockito-core
+    - nexus-staging-maven-plugin
+    - slf4j-api
+    - ssm
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/software/amazon/serverless/ssmcachingclient/SsmParameterCachingClient.java'
+  setup_and_usage:
+  - 'Basic Usage: The following example creates a basic caching client that will load and cache individual SSM Parameters
+    on demand. In this example, the time-to-live of the cached Parameter values is set to 1 minute.'
+  - 'Basic Usage: SsmClient ssm = SsmClient.create();'
+  - 'Basic Usage: // cache parameter values for 1 minute before reloading them from SSM'
+  - 'Basic Usage: SsmParameterCachingClient client = new SsmParameterCachingClient(ssm, Duration.ofMinutes(1));'
+  - 'Basic Usage: // simple string parameter'
+  - 'Basic Usage: String stringParameter = client.getAsString("string_param");'
+  - 'Basic Usage: // SecureString parameters are decrypted on load'
+  - 'Basic Usage: String secureStringParameter = client.getAsString("secure_string_param");'
+  limitations:
+  - 'Security Considerations: AWS SSM Parameter Store allows storing SecureString parameters, which are encrypted
+    within AWS SSM. The caching client calls SSM with decryption enabled, meaning the decrypted values will be stored
+    in-memory in plain text. The library does not log decrypted values.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-ssm-java-caching-client/blob/master/README.md
+  path: README.md
+  blob_sha: f56c4ff5ce44795bd438ef6542d942d35c2f3f88
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 967f38b204b1054ef5cc8c7615f429d0b6225049
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 25854
+- type: Git tree
+  status: captured
+  sha: 9288033403557feafd972b97c47486f99855672d
+  truncated: false
+- type: source_file
+  path: src/main/java/software/amazon/serverless/ssmcachingclient/SsmParameterCachingClient.java
+  blob_sha: 149806547fcb3132a311f8cf2ab06c10729fb110
+  retrieved: true

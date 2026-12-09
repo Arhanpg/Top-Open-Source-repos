@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:14:41+00:00'
+evidence_fingerprint: 0bb0af460726460600c609836964ffa74aad30bcadd60c5aa65d6778b624ebfb
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-argument-parser
+  repository_id: 241928033
+  url: https://github.com/apple/swift-argument-parser
+  description: Straightforward, type-safe argument parsing for Swift
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T16:39:58Z'
+  stars: 3822
+  readme_url: https://github.com/apple/swift-argument-parser/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b8dda6777b24d30d6f7c13c3cd4c862c4b753b16
+  manifest_paths:
+  - CMakeLists.txt
+  - Examples/CMakeLists.txt
+  - Sources/CMakeLists.txt
+  - Tests/CMakeLists.txt
+  - cmake/modules/CMakeLists.txt
+  - Sources/ArgumentParser/CMakeLists.txt
+  source_files_inspected:
+  - Tools/generate-manual/DSL/Core/Container.swift
+  - Tools/generate-manual/DSL/Core/Empty.swift
+  - Tools/generate-manual/DSL/Core/ForEach.swift
+  - Tools/generate-manual/DSL/Core/MDocASTNodeWrapper.swift
+  repository_tree:
+    status: captured
+    sha: 94f4b751c5e0d671c3517d77a3362b3f51e749d4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Begin by declaring a type that defines the information that you need to collect from the command line.
+    Decorate each stored property with one of ArgumentParser's property wrappers, and then declare conformance to
+    ParsableCommand and add the @main attribute. (Note, for async renditions of run, conform to AsyncParsableCommand
+    rather than ParsableCommand.) Finally, implement your command's logic in the run() method.
+  why_used: Straightforward, type-safe argument parsing for Swift
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    - Roff
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Tools/generate-manual/DSL/Core/Container.swift,
+    Tools/generate-manual/DSL/Core/Empty.swift, Tools/generate-manual/DSL/Core/ForEach.swift, Tools/generate-manual/DSL/Core/MDocASTNodeWrapper.swift'
+  setup_and_usage:
+  - 'Usage: Begin by declaring a type that defines the information'
+  - 'Usage: that you need to collect from the command line.'
+  - 'Usage: Decorate each stored property with one of ArgumentParser''s property wrappers,'
+  - 'Usage: and then declare conformance to ParsableCommand and add the @main attribute.'
+  - 'Usage: (Note, for async renditions of run, conform to AsyncParsableCommand rather'
+  - 'Usage: than ParsableCommand.)'
+  - 'Usage: Finally, implement your command''s logic in the run() method.'
+  - 'Usage: import ArgumentParser'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-argument-parser/blob/main/README.md
+  path: README.md
+  blob_sha: b8dda6777b24d30d6f7c13c3cd4c862c4b753b16
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 044d91baee8380b83b85e432fe59a9edf6bd0302
+  retrieved: true
+- type: manifest
+  path: Examples/CMakeLists.txt
+  blob_sha: 77821be474be12c8023402a150d8ec6c7eb73491
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: b1772e671ffba52918635c567f097b6dfe71fc04
+  retrieved: true
+- type: manifest
+  path: Tests/CMakeLists.txt
+  blob_sha: 20530e99ac06d6d0c4d62f363dadc578308c8071
+  retrieved: true
+- type: manifest
+  path: cmake/modules/CMakeLists.txt
+  blob_sha: d628b084f9804cb291b3e84ea515cef3183f586f
+  retrieved: true
+- type: manifest
+  path: Sources/ArgumentParser/CMakeLists.txt
+  blob_sha: 6b3d074dd34ec931daddf796354ffdcb734a8f74
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 1063126
+    Shell: 84899
+    Roff: 17688
+    CMake: 11058
+- type: Git tree
+  status: captured
+  sha: 94f4b751c5e0d671c3517d77a3362b3f51e749d4
+  truncated: false
+- type: source_file
+  path: Tools/generate-manual/DSL/Core/Container.swift
+  blob_sha: b788802e7b6ec036f56e9cf9314a38024961f6ed
+  retrieved: true
+- type: source_file
+  path: Tools/generate-manual/DSL/Core/Empty.swift
+  blob_sha: 9ce4d995a04ac9e5a9c793ecfdb1701baca959dc
+  retrieved: true
+- type: source_file
+  path: Tools/generate-manual/DSL/Core/ForEach.swift
+  blob_sha: 656e1c5a3cb0ab3d1158cc5e82d06816816df7de
+  retrieved: true
+- type: source_file
+  path: Tools/generate-manual/DSL/Core/MDocASTNodeWrapper.swift
+  blob_sha: 63e63cc562313d37a4c4636d19fac02a83d53294
+  retrieved: true

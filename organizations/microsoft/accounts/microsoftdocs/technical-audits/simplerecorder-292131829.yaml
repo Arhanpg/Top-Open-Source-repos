@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:28:39+00:00'
+evidence_fingerprint: 5cef8c1f01af37c4a31b1b4a9c95370d5a4cb25bcc7b7cd021c4aa535758c66f
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/SimpleRecorder
+  repository_id: 292131829
+  url: https://github.com/MicrosoftDocs/SimpleRecorder
+  description: A sample app demonstrating the use of Windows.Graphics.Capture APIs to capture the screen to a video
+    file.
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-06-25T11:11:06Z'
+  stars: 71
+  readme_url: https://github.com/MicrosoftDocs/SimpleRecorder/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cfe1517ba2768b67c24f959056c50aea600bcc29
+  manifest_paths: []
+  source_files_inspected:
+  - CaptureEncoder/CaptureFrameWait.cs
+  - CaptureEncoder/Direct3D11Helpers.cs
+  - CaptureEncoder/Encoder.cs
+  - CaptureEncoder/Properties/AssemblyInfo.cs
+  repository_tree:
+    status: captured
+    sha: 24f2ef69cc8677f608e9ed3082f067cf4ac05378
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This sample illustrates a simple UWP app that uses APIs from the Windows.Graphics.Capture namespace to
+    capture the contents of the screen or window to a video file. For more a walkthrough of the concepts and techniques
+    used in this sample, see Screen capture to video
+  why_used: A sample app demonstrating the use of Windows.Graphics.Capture APIs to capture the screen to a video
+    file.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: CaptureEncoder/CaptureFrameWait.cs,
+    CaptureEncoder/Direct3D11Helpers.cs, CaptureEncoder/Encoder.cs, CaptureEncoder/Properties/AssemblyInfo.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/SimpleRecorder/blob/main/README.md
+  path: README.md
+  blob_sha: cfe1517ba2768b67c24f959056c50aea600bcc29
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 33507
+- type: Git tree
+  status: captured
+  sha: 24f2ef69cc8677f608e9ed3082f067cf4ac05378
+  truncated: false
+- type: source_file
+  path: CaptureEncoder/CaptureFrameWait.cs
+  blob_sha: 627bb96157ef65873f7a8372e76a7f721bc7f919
+  retrieved: true
+- type: source_file
+  path: CaptureEncoder/Direct3D11Helpers.cs
+  blob_sha: ed54c659295d1efa7a0f12f32377443a29d82738
+  retrieved: true
+- type: source_file
+  path: CaptureEncoder/Encoder.cs
+  blob_sha: f8074e975e30001f5a0d9f702e1a3084bcf6817a
+  retrieved: true
+- type: source_file
+  path: CaptureEncoder/Properties/AssemblyInfo.cs
+  blob_sha: 3cf7ddd771425b663577350b58ba23500377ae9a
+  retrieved: true

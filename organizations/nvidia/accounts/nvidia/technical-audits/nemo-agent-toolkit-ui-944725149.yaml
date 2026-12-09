@@ -1,0 +1,209 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:12:08+00:00'
+evidence_fingerprint: 0da9a04f08f0051b64bdcef0eb122415682318c96cb3c2d9d8e173a608f766ef
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NeMo-Agent-Toolkit-UI
+  repository_id: 944725149
+  url: https://github.com/NVIDIA/NeMo-Agent-Toolkit-UI
+  description: The NVIDIA NeMo Agent Toolkit UI streamlines interacting with NeMo Agent Toolkit workflows in an
+    easy-to-use web application.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T21:47:18Z'
+  stars: 110
+  readme_url: https://github.com/NVIDIA/NeMo-Agent-Toolkit-UI/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b65441cbe9afc272f64cb52dc4cb3af76a3e0b94
+  manifest_paths:
+  - Dockerfile
+  - package.json
+  source_files_inspected:
+  - components/Buttons/SidebarActionButton/index.ts
+  - components/Folder/index.ts
+  - components/MCP/index.ts
+  - components/Search/index.ts
+  repository_tree:
+    status: captured
+    sha: 9e33c0691150178efbe7329ce369c1ecc424943e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!WARNING] > **End-of-Life Notice** > > NVIDIA NeMo Agent Toolkit has reached end of life. The project
+    no longer accepts contributions or receives updates. > See the Migration Guide for alternatives.'
+  why_used: The NVIDIA NeMo Agent Toolkit UI streamlines interacting with NeMo Agent Toolkit workflows in an easy-to-use
+    web application.
+  core_features:
+  - name: 🎨 Modern and responsive user interface
+    description: 🎨 Modern and responsive user interface
+    evidence:
+    - README.md#Features
+  - name: 🔄 Real-time streaming responses
+    description: 🔄 Real-time streaming responses
+    evidence:
+    - README.md#Features
+  - name: 🤝 Human-in-the-loop workflow support
+    description: 🤝 Human-in-the-loop workflow support
+    evidence:
+    - README.md#Features
+  - name: 🌙 Light/Dark theme
+    description: 🌙 Light/Dark theme
+    evidence:
+    - README.md#Features
+  - name: 💡 Customizable prompt suggestions
+    description: 💡 Customizable prompt suggestions
+    evidence:
+    - README.md#Features
+  - name: 🔌 WebSocket and HTTP API integration
+    description: 🔌 WebSocket and HTTP API integration
+    evidence:
+    - README.md#Features
+  - name: 🐳 Docker support
+    description: 🐳 Docker support
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Dockerfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@datadog/browser-rum'
+    - '@dqbd/tiktoken'
+    - '@mozilla/readability'
+    - '@radix-ui/react-select'
+    - '@tabler/icons-react'
+    - '@tailwindcss/typography'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@trivago/prettier-plugin-sort-imports'
+    - '@types/http-proxy'
+    - '@types/jsdom'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-syntax-highlighter'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - autoprefixer
+    - chart.js
+    - concurrently
+    - detect-port
+    - dotenv
+    - endent
+    - eslint
+    - eslint-config-next
+    - eventsource-parser
+    - file-saver
+    - form-data
+    - gpt-3-encoder
+    - html-to-image
+    - http-proxy
+    - i18next
+    - i18next-fs-backend
+    - jest
+    - jest-environment-jsdom
+    - jsdom
+    - jsonwebtoken
+    - jwt-decode
+    - lodash
+    - lucide-react
+    - next
+    - next-auth
+    - next-i18next
+    - next-runtime-env
+    - node-fetch
+    - postcss
+    - prettier
+    - prettier-plugin-tailwindcss
+    - react
+    - react-bootstrap-modal
+    - react-chartjs-2
+    - react-dom
+    - react-force-graph-2d
+    - react-hot-toast
+    - react-i18next
+    - react-markdown
+    - react-query
+    - react-syntax-highlighter
+    - recharts
+    - rehype-mathjax
+    - rehype-raw
+    - remark-gfm
+    - remark-math
+    - remark-unwrap-images
+    - tailwindcss
+    - ts-jest
+    - typescript
+    - uuid
+    - whatwg-fetch
+    - ws
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: components/Buttons/SidebarActionButton/index.ts,
+    components/Folder/index.ts, components/MCP/index.ts, components/Search/index.ts'
+  setup_and_usage:
+  - 'Installation: Clone the repository:'
+  - 'Installation: git clone git@github.com:NVIDIA/NeMo-Agent-Toolkit-UI.git'
+  - 'Installation: cd NeMo-Agent-Toolkit-UI'
+  - 'Installation: Install dependencies:'
+  - 'Quick Start: Simple Calculator Example: This example demonstrates an agent workflow using HTTP streaming with
+    intermediate step visualization.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NeMo-Agent-Toolkit-UI/blob/main/README.md
+  path: README.md
+  blob_sha: b65441cbe9afc272f64cb52dc4cb3af76a3e0b94
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: a278cd17e4770ef07a25c7ff27561a7450bc4d92
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: f566499342fe802a91596afe823af267b0f417a7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 620383
+    JavaScript: 55414
+    Dockerfile: 2975
+    CSS: 1264
+- type: Git tree
+  status: captured
+  sha: 9e33c0691150178efbe7329ce369c1ecc424943e
+  truncated: false
+- type: source_file
+  path: components/Buttons/SidebarActionButton/index.ts
+  blob_sha: 1fce00e46cd649fea08ed9e7c6c136ac86fe1528
+  retrieved: true
+- type: source_file
+  path: components/Folder/index.ts
+  blob_sha: 93815b95914fc635a5115e34f481a495652559ac
+  retrieved: true
+- type: source_file
+  path: components/MCP/index.ts
+  blob_sha: 996c3d9a67f032c7c6985e14e3504054d7a724ae
+  retrieved: true
+- type: source_file
+  path: components/Search/index.ts
+  blob_sha: 85bb434b226e3b40d04bc31093a62537be728fc1
+  retrieved: true

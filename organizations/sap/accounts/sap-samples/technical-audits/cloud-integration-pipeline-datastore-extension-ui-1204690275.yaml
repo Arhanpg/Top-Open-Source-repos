@@ -1,0 +1,185 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:22:52+00:00'
+evidence_fingerprint: 61970d56a75efbd99677d74aab6616082ed7e8106d22d65736d48b4579918cb4
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/cloud-integration-pipeline-datastore-extension-ui
+  repository_id: 1204690275
+  url: https://github.com/SAP-samples/cloud-integration-pipeline-datastore-extension-ui
+  description: The UI provides a simplified and user-friendly approach to accessing on-demand APIs from the datastore
+    extension package for error handling, resending, moving and cancelling messages.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T09:08:41Z'
+  stars: 3
+  readme_url: https://github.com/SAP-samples/cloud-integration-pipeline-datastore-extension-ui/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9acf8fadb26cbc893e123ae17b8acd28db6f959b
+  manifest_paths:
+  - package.json
+  - app/datastores-ui/package.json
+  source_files_inspected:
+  - app/datastores-ui/webapp/Component.js
+  - app/datastores-ui/webapp/ext/ControllerExt.js
+  - app/datastores-ui/webapp/ext/CustomActions.js
+  - srv/service.js
+  repository_tree:
+    status: captured
+    sha: 165fff1f08dc75845b666aca0ebbe72a38a3d50b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a CAP/SAP Fiori Elements application for managing datastore entries. The application uses the
+    Process Integration Pipeline Extension - Restart via Data Store package.
+  why_used: The UI provides a simplified and user-friendly approach to accessing on-demand APIs from the datastore
+    extension package for error handling, resending, moving and cancelling messages.
+  core_features:
+  - name: '**Multi-Tenant Support**: Switch between multiple SAP Cloud Integration environments (DEV, RTE, Pre-Prod,
+      etc.) without redeployment using the "Select Tenant" b'
+    description: '**Multi-Tenant Support**: Switch between multiple SAP Cloud Integration environments (DEV, RTE,
+      Pre-Prod, etc.) without redeployment using the "Select Tenant" button'
+    evidence:
+    - README.md#Features
+  - name: '**Datastore Overview**: View all **global** datastores with message counts and overdue message indicators'
+    description: '**Datastore Overview**: View all **global** datastores with message counts and overdue message
+      indicators'
+    evidence:
+    - README.md#Features
+  - name: '**Datastore Entry Overview**: View all messages of a datastore and their properties (Scenario ID, Processing
+      Stage, Receiver, Number of Restarts, etc.)'
+    description: '**Datastore Entry Overview**: View all messages of a datastore and their properties (Scenario
+      ID, Processing Stage, Receiver, Number of Restarts, etc.)'
+    evidence:
+    - README.md#Features
+  - name: '**Filtering**: Filter datastores and entries by various criteria'
+    description: '**Filtering**: Filter datastores and entries by various criteria'
+    evidence:
+    - README.md#Features
+  - name: '**Bulk Operations**: Apply operations to multiple selected entries or all filtered entries at once'
+    description: '**Bulk Operations**: Apply operations to multiple selected entries or all filtered entries at
+      once'
+    evidence:
+    - README.md#Features
+  - name: '**Restart**: Retry failed message processing'
+    description: '**Restart**: Retry failed message processing'
+    evidence:
+    - README.md#Features
+  - name: '**Delete**: Permanently remove message'
+    description: '**Delete**: Permanently remove message'
+    evidence:
+    - README.md#Features
+  - name: '**Move to No-Retry datastore**: Move entries to a No-Retry datastore'
+    description: '**Move to No-Retry datastore**: Move entries to a No-Retry datastore'
+    evidence:
+    - README.md#Features
+  - name: '**Move to Datastore**: Move entries to any target datastore'
+    description: '**Move to Datastore**: Move entries to any target datastore'
+    evidence:
+    - README.md#Features
+  - name: '**Error Analysis**: Inspect error messages, HTTP response headers, and metadata per message'
+    description: '**Error Analysis**: Inspect error messages, HTTP response headers, and metadata per message'
+    evidence:
+    - README.md#Features
+  - name: '**Payload Decoding**: Decode base64-encoded message payloads on demand'
+    description: '**Payload Decoding**: Decode base64-encoded message payloads on demand'
+    evidence:
+    - README.md#Features
+  - name: '**Detail Page Actions**: Restart, delete, and move actions directly on the detail page of each message'
+    description: '**Detail Page Actions**: Restart, delete, and move actions directly on the detail page of each
+      message'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - JavaScript
+    - CAP CDS
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/cds-types'
+    - '@cap-js/sqlite'
+    - '@sap-cloud-sdk/http-client'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - '@sap/ux-ui5-tooling'
+    - '@sap/xssec'
+    - '@ui5/cli'
+    - dotenv
+    - express
+    - mbt
+    - rimraf
+    - ui5-task-zipper
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/datastores-ui/webapp/Component.js,
+    app/datastores-ui/webapp/ext/ControllerExt.js, app/datastores-ui/webapp/ext/CustomActions.js, srv/service.js'
+  setup_and_usage:
+  - 'Quick Start (local): 1. **Clone the repository**'
+  - 'Quick Start (local): git clone https://github.com/SAP-samples/cloud-integration-pipeline-datastore-extension-ui.git'
+  - 'Quick Start (local): cd cloud-integration-pipeline-datastore-extension-ui'
+  - 'Quick Start (local): 2. **Install dependencies**'
+  - 'Quick Start (local): 3. **Configure credentials**'
+  - 'Quick Start (local): Edit .env and set TENANTS_CONFIG to a JSON array with your OAuth credentials and API endpoint
+    for each tenant. See CONFIGURATION.md for the exact format and where to find the credentials.'
+  - 'Quick Start (local): > **Important**: The TENANTS_CONFIG value must be on a single line in the .env file.'
+  - 'Quick Start (local): 4. **Start the application**'
+  limitations:
+  - 'Known Issues: - Filter operators starts with, ends with, and not equal to are not supported for datastore entries.
+    Supported operators are: contains, equal to, and between.'
+  - 'Known Issues: - Closing the filter banner does not refresh the data in the datastore entries table, in this
+    case you need to refresh the page to reset the table (alternatively, remove the filters in the filter menu instead
+    of closing the banner in the first place)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/cloud-integration-pipeline-datastore-extension-ui/blob/main/README.md
+  path: README.md
+  blob_sha: 9acf8fadb26cbc893e123ae17b8acd28db6f959b
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 56053bc5b21458a9d0cb4b5cf0d089489b82b234
+  retrieved: true
+- type: manifest
+  path: app/datastores-ui/package.json
+  blob_sha: b34b51a7c7cbb4378c546512de5c8dca34d0ba74
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 87153
+    CAP CDS: 10489
+    HTML: 1087
+    CSS: 159
+- type: Git tree
+  status: captured
+  sha: 165fff1f08dc75845b666aca0ebbe72a38a3d50b
+  truncated: false
+- type: source_file
+  path: app/datastores-ui/webapp/Component.js
+  blob_sha: 20ee97f06d60766ae7266c34ab16c4c911e27676
+  retrieved: true
+- type: source_file
+  path: app/datastores-ui/webapp/ext/ControllerExt.js
+  blob_sha: cf3c869ae4dba094bfab6c325cf133987b48e11a
+  retrieved: true
+- type: source_file
+  path: app/datastores-ui/webapp/ext/CustomActions.js
+  blob_sha: a9860418221d5588c3843136d86ed054d49724f2
+  retrieved: true
+- type: source_file
+  path: srv/service.js
+  blob_sha: 47c5a9183fcb86c4669b187987860733b452f36f
+  retrieved: true

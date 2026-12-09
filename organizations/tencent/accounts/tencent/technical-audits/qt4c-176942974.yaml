@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:23:08+00:00'
+evidence_fingerprint: 2e7ccf61cf2e9854f8b063ffe6dbef6649886ef9a6251fca7f246b0b785e24aa
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/QT4C
+  repository_id: 176942974
+  url: https://github.com/Tencent/QT4C
+  description: qta automation framework for pc client
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-07T09:28:59Z'
+  stars: 70
+  readme_url: https://github.com/Tencent/QT4C/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5e24ac85d669bc6ef4fafbf04122321b93511116
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  - docs/requirements.txt
+  source_files_inspected:
+  - qt4c/app.py
+  - browser/__init__.py
+  - browser/chrome.py
+  - browser/firefox.py
+  repository_tree:
+    status: captured
+    sha: 2e756148d10b85ec0fd634a2af5592cfe40d9db9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: QT4C (Quick Test for Client) is a QTA test automation driver for Win32 client application.
+  why_used: qta automation framework for pc client
+  core_features:
+  - name: Powerful UI driver, support Windows native controls, Web controls, Accessibility controls
+    description: Powerful UI driver, support Windows native controls, Web controls, Accessibility controls
+    evidence:
+    - README.md#Features
+  - name: Writing maintainable functional tests with QTA QPath technology and QTA UI framework
+    description: Writing maintainable functional tests with QTA QPath technology and QTA UI framework
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - comtypes
+    - pywin32
+    - qtaf
+    - recommonmark
+    - sphinx
+    - sphinx-autoapi
+    - sphinx_rtd_theme
+    - websocket-client
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: qt4c/app.py, browser/__init__.py,
+    browser/chrome.py, browser/firefox.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/QT4C/blob/master/README.md
+  path: README.md
+  blob_sha: 5e24ac85d669bc6ef4fafbf04122321b93511116
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 8d82572383ed80cc5e613c9e5a2f9a9c00b9da35
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 5dd973993afe3af7169ee56494bcc762419f3751
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 7898ae1dfa3257be8b4d16d0b1e601c1ef406494
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: e2569d0b92c2376c1384ecd0804a23c0ae344ac8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 267558
+- type: Git tree
+  status: captured
+  sha: 2e756148d10b85ec0fd634a2af5592cfe40d9db9
+  truncated: false
+- type: source_file
+  path: qt4c/app.py
+  blob_sha: 60ee4233428b537437f7c8195f1047f0c802df5a
+  retrieved: true
+- type: source_file
+  path: browser/__init__.py
+  blob_sha: cd8ab8fbb00a89dc9e774a9b34cff7dfa5c745be
+  retrieved: true
+- type: source_file
+  path: browser/chrome.py
+  blob_sha: b533cd5597fc9fd2ffd881d096145969ed75b673
+  retrieved: true
+- type: source_file
+  path: browser/firefox.py
+  blob_sha: 3642a5e2ceda69c3d3740d938637cd70ffc1f157
+  retrieved: true

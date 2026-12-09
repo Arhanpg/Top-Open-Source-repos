@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:11:11+00:00'
+evidence_fingerprint: 6bb31deb21eabf3a9a870af73cd7534eb7f2447b0e60c723cb82e5db7a520393
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-algorithms
+  repository_id: 300135838
+  url: https://github.com/apple/swift-algorithms
+  description: Commonly used sequence and collection algorithms for Swift
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-17T00:25:43Z'
+  stars: 6343
+  readme_url: https://github.com/apple/swift-algorithms/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c648234658f4464d2e58fa13bcf363292e8471d7
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - Scripts/format.sh
+  - Sources/Algorithms/AdjacentPairs.swift
+  - Sources/Algorithms/Chain.swift
+  repository_tree:
+    status: captured
+    sha: c85c8b93db50f7daf69517651fc7772165dd5f3c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Swift Algorithms** is an open-source package of sequence and collection algorithms, along with their
+    related types.'
+  why_used: Commonly used sequence and collection algorithms for Swift
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Scripts/format.sh,
+    Sources/Algorithms/AdjacentPairs.swift, Sources/Algorithms/Chain.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-algorithms/blob/main/README.md
+  path: README.md
+  blob_sha: c648234658f4464d2e58fa13bcf363292e8471d7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 445976
+    Shell: 744
+- type: Git tree
+  status: captured
+  sha: c85c8b93db50f7daf69517651fc7772165dd5f3c
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 68a4c3df82ffddf438afda330075f977eef88c4f
+  retrieved: true
+- type: source_file
+  path: Scripts/format.sh
+  blob_sha: 9cf301ab620f53f5ace75a548f86790f0b57c9cc
+  retrieved: true
+- type: source_file
+  path: Sources/Algorithms/AdjacentPairs.swift
+  blob_sha: 5b81f8cfd9aa3a6994074fef8c2c4fbc34d515c7
+  retrieved: true
+- type: source_file
+  path: Sources/Algorithms/Chain.swift
+  blob_sha: 2cda16f156406a4a0ccb69804cd8c67d4e92596a
+  retrieved: true

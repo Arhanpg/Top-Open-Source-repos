@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-09T01:02:50+00:00
+Updated: 2026-12-09T19:32:37+00:00
 
 ## Status counts
 
-- evidence_only: 91
+- evidence_only: 98
 - insufficient_evidence: 2
 - manual_reviewed: 2
 
@@ -92,6 +92,13 @@ Updated: 2026-12-09T01:02:50+00:00
 | ieddata-657043674 | evidence_only | [ieddata-657043674.md](ieddata-657043674.md) | [ieddata-657043674.yaml](ieddata-657043674.yaml) |
 | industrialbenchmark-70696374 | evidence_only | [industrialbenchmark-70696374.md](industrialbenchmark-70696374.md) | [industrialbenchmark-70696374.yaml](industrialbenchmark-70696374.yaml) |
 | innersourcepatterns-951149338 | evidence_only | [innersourcepatterns-951149338.md](innersourcepatterns-951149338.md) | [innersourcepatterns-951149338.yaml](innersourcepatterns-951149338.yaml) |
+| isar-82517539 | evidence_only | [isar-82517539.md](isar-82517539.md) | [isar-82517539.yaml](isar-82517539.yaml) |
+| isar-demo-1024852794 | evidence_only | [isar-demo-1024852794.md](isar-demo-1024852794.md) | [isar-demo-1024852794.yaml](isar-demo-1024852794.yaml) |
+| isar-riscv-349332570 | evidence_only | [isar-riscv-349332570.md](isar-riscv-349332570.md) | [isar-riscv-349332570.yaml](isar-riscv-349332570.yaml) |
+| ix-538633339 | evidence_only | [ix-538633339.md](ix-538633339.md) | [ix-538633339.yaml](ix-538633339.yaml) |
+| ix-blazor-601922018 | evidence_only | [ix-blazor-601922018.md](ix-blazor-601922018.md) | [ix-blazor-601922018.yaml](ix-blazor-601922018.yaml) |
+| ix-docs-538633376 | evidence_only | [ix-docs-538633376.md](ix-docs-538633376.md) | [ix-docs-538633376.yaml](ix-docs-538633376.yaml) |
+| ix-icons-538633364 | evidence_only | [ix-icons-538633364.md](ix-icons-538633364.md) | [ix-icons-538633364.yaml](ix-icons-538633364.yaml) |
 | jminizinc-59981531 | evidence_only | [jminizinc-59981531.md](jminizinc-59981531.md) | [jminizinc-59981531.yaml](jminizinc-59981531.yaml) |
 | keyboard-2222018 | evidence_only | [keyboard-2222018.md](keyboard-2222018.md) | [keyboard-2222018.yaml](keyboard-2222018.yaml) |
 | large-scale-discovery-333108553 | evidence_only | [large-scale-discovery-333108553.md](large-scale-discovery-333108553.md) | [large-scale-discovery-333108553.yaml](large-scale-discovery-333108553.yaml) |

@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:08:16+00:00'
+evidence_fingerprint: 6b2487a4c876d70e43a25912885414fd4ae0e11bfbe87bc8bfc84634ca6e6290
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AdvocacyPlatform
+  repository_id: 192029732
+  url: https://github.com/microsoft/AdvocacyPlatform
+  description: The Advocacy Platform is a cloud solution to automate the acquisition of case decisions, court hearings
+    and location information from the EOIR hotline. Additionally, this solution helps NGOs working with Asylum seeker
+    families at risk of deportation to allocate legal professionals/volunteers more efficiently.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-09T19:33:02Z'
+  stars: 28
+  readme_url: https://github.com/microsoft/AdvocacyPlatform/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ec56e67bbb2b777f2bd5ea6d2f9cbecbd74bbb56
+  manifest_paths: []
+  source_files_inspected:
+  - API/Microsoft.AdvocacyPlatform.Clients/Azure/AzureBlobStorageClient.cs
+  - API/Microsoft.AdvocacyPlatform.Clients/Azure/AzureKeyVaultSecretStore.cs
+  - API/Microsoft.AdvocacyPlatform.Clients/Azure/AzureTranscriber.cs
+  - API/Microsoft.AdvocacyPlatform.Clients/DataExtractors/LuisDataExtractor.cs
+  repository_tree:
+    status: captured
+    sha: 5afaaba1f06d940b69fa4f84cdeba6f47352fe56
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'To get started using the Advocacy Platform please refer to the following sections of this documentation:
+    1. Installation process 2. Software dependencies 3. Latest releases 3. Components 4. API references 5. How To
+    Guide'
+  why_used: The Advocacy Platform is a cloud solution to automate the acquisition of case decisions, court hearings
+    and location information from the EOIR hotline. Additionally, this solution helps NGOs working with Asylum seeker
+    families at risk of deportation to allocate legal professionals/volunteers more efficiently.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - CSS
+    - PowerShell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: API/Microsoft.AdvocacyPlatform.Clients/Azure/AzureBlobStorageClient.cs,
+    API/Microsoft.AdvocacyPlatform.Clients/Azure/AzureKeyVaultSecretStore.cs, API/Microsoft.AdvocacyPlatform.Clients/Azure/AzureTranscriber.cs,
+    API/Microsoft.AdvocacyPlatform.Clients/DataExtractors/LuisDataExtractor.cs'
+  setup_and_usage:
+  - 'Getting Started: To get started using the Advocacy Platform please refer to the following sections of this
+    documentation:'
+  - 'Getting Started: 1. Installation process'
+  - 'Getting Started: 2. Software dependencies'
+  limitations:
+  - 'Advocacy Platform: [](https://dev.azure.com/AdvocacyPlatform/AdvocacyPlatform/_build/latest?definitionId=1&branchName=master)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AdvocacyPlatform/blob/master/README.md
+  path: README.md
+  blob_sha: ec56e67bbb2b777f2bd5ea6d2f9cbecbd74bbb56
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1919682
+    CSS: 187256
+    PowerShell: 40306
+    HTML: 4042
+- type: Git tree
+  status: captured
+  sha: 5afaaba1f06d940b69fa4f84cdeba6f47352fe56
+  truncated: false
+- type: source_file
+  path: API/Microsoft.AdvocacyPlatform.Clients/Azure/AzureBlobStorageClient.cs
+  blob_sha: 58c880778d3a65b34458d42610d7edb9d404a72b
+  retrieved: true
+- type: source_file
+  path: API/Microsoft.AdvocacyPlatform.Clients/Azure/AzureKeyVaultSecretStore.cs
+  blob_sha: d171ca080c72398a16c1804a71ba53f72f79a1ca
+  retrieved: true
+- type: source_file
+  path: API/Microsoft.AdvocacyPlatform.Clients/Azure/AzureTranscriber.cs
+  blob_sha: b5de043c5ddfabb3301ad6a665e0a64f345ca202
+  retrieved: true
+- type: source_file
+  path: API/Microsoft.AdvocacyPlatform.Clients/DataExtractors/LuisDataExtractor.cs
+  blob_sha: 694921459e24df8282ef6c1920fb4567fed1a0a5
+  retrieved: true

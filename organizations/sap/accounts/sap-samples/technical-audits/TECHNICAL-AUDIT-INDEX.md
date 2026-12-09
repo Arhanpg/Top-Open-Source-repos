@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-09T01:02:50+00:00
+Updated: 2026-12-09T19:32:42+00:00
 
 ## Status counts
 
-- evidence_only: 105
+- evidence_only: 112
 
 ## Repository dossiers
 
@@ -113,5 +113,12 @@ Updated: 2026-12-09T01:02:50+00:00
 | cloud-btp-cli-api-codejam-477784554 | evidence_only | [cloud-btp-cli-api-codejam-477784554.md](cloud-btp-cli-api-codejam-477784554.md) | [cloud-btp-cli-api-codejam-477784554.yaml](cloud-btp-cli-api-codejam-477784554.yaml) |
 | cloud-cap-hana-swapi-317608315 | evidence_only | [cloud-cap-hana-swapi-317608315.md](cloud-cap-hana-swapi-317608315.md) | [cloud-cap-hana-swapi-317608315.yaml](cloud-cap-hana-swapi-317608315.yaml) |
 | cloud-cap-samples-java-260284970 | evidence_only | [cloud-cap-samples-java-260284970.md](cloud-cap-samples-java-260284970.md) | [cloud-cap-samples-java-260284970.yaml](cloud-cap-samples-java-260284970.yaml) |
+| cloud-cap-with-javascript-basics-674383626 | evidence_only | [cloud-cap-with-javascript-basics-674383626.md](cloud-cap-with-javascript-basics-674383626.md) | [cloud-cap-with-javascript-basics-674383626.yaml](cloud-cap-with-javascript-basics-674383626.yaml) |
+| cloud-cf-feature-flags-sample-101639955 | evidence_only | [cloud-cf-feature-flags-sample-101639955.md](cloud-cf-feature-flags-sample-101639955.md) | [cloud-cf-feature-flags-sample-101639955.yaml](cloud-cf-feature-flags-sample-101639955.yaml) |
+| cloud-commerce-sample-setup-238085695 | evidence_only | [cloud-commerce-sample-setup-238085695.md](cloud-commerce-sample-setup-238085695.md) | [cloud-commerce-sample-setup-238085695.yaml](cloud-commerce-sample-setup-238085695.yaml) |
+| cloud-dqm-sample-payloads-74119660 | evidence_only | [cloud-dqm-sample-payloads-74119660.md](cloud-dqm-sample-payloads-74119660.md) | [cloud-dqm-sample-payloads-74119660.yaml](cloud-dqm-sample-payloads-74119660.yaml) |
+| cloud-integration-pipeline-datastore-extension-ui-1204690275 | evidence_only | [cloud-integration-pipeline-datastore-extension-ui-1204690275.md](cloud-integration-pipeline-datastore-extension-ui-1204690275.md) | [cloud-integration-pipeline-datastore-extension-ui-1204690275.yaml](cloud-integration-pipeline-datastore-extension-ui-1204690275.yaml) |
+| cloud-mdk-samples-314381626 | evidence_only | [cloud-mdk-samples-314381626.md](cloud-mdk-samples-314381626.md) | [cloud-mdk-samples-314381626.yaml](cloud-mdk-samples-314381626.yaml) |
+| cloud-mdk-tutorial-samples-229114789 | evidence_only | [cloud-mdk-tutorial-samples-229114789.md](cloud-mdk-tutorial-samples-229114789.md) | [cloud-mdk-tutorial-samples-229114789.yaml](cloud-mdk-tutorial-samples-229114789.yaml) |
 | github-464904570 | evidence_only | [github-464904570.md](github-464904570.md) | [github-464904570.yaml](github-464904570.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

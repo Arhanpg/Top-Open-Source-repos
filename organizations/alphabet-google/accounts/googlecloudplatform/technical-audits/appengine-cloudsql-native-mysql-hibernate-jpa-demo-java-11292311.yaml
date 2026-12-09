@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:29:59+00:00'
+evidence_fingerprint: 6ea91b94e69863c8dbf14960e47897930e6786aa5724bb8755b0d0bf9475949e
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-cloudsql-native-mysql-hibernate-jpa-demo-java
+  repository_id: 11292311
+  url: https://github.com/GoogleCloudPlatform/appengine-cloudsql-native-mysql-hibernate-jpa-demo-java
+  description: Native MySQL Connections from App Engine (Java)
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-02-15T07:52:51Z'
+  stars: 30
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-cloudsql-native-mysql-hibernate-jpa-demo-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 252f67ad8d9ea95b56d97f82fd92a0ee34143594
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/google/appengine/demos/Greeting.java
+  - src/main/java/com/google/appengine/demos/HibernateJpaServlet.java
+  repository_tree:
+    status: captured
+    sha: fdf7d8190178c32043be8e0d8e72653ef31535d1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo contains an example program that shows how to use Hibernate JPA with native MySQL connections
+    to connect from Google App Engine to Google Cloud SQL both in development mode and on App Engine.
+  why_used: Native MySQL Connections from App Engine (Java)
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - appengine-api-1.0-sdk
+    - appengine-api-stubs
+    - appengine-maven-plugin
+    - appengine-testing
+    - hibernate-entitymanager
+    - jstl
+    - maven-compiler-plugin
+    - maven-war-plugin
+    - mysql-connector-java
+    - native-mysql-hibernate-jpa
+    - servlet-api
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/appengine/demos/Greeting.java,
+    src/main/java/com/google/appengine/demos/HibernateJpaServlet.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-cloudsql-native-mysql-hibernate-jpa-demo-java/blob/master/README.md
+  path: README.md
+  blob_sha: 252f67ad8d9ea95b56d97f82fd92a0ee34143594
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: f050ad9032e11737cb92f8ce08d95e4c8abe9c4e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 4481
+- type: Git tree
+  status: captured
+  sha: fdf7d8190178c32043be8e0d8e72653ef31535d1
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/appengine/demos/Greeting.java
+  blob_sha: d5afb58552c1f5caa339b9ae92287ba82f67c765
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/appengine/demos/HibernateJpaServlet.java
+  blob_sha: 4a608e805e0fd8bc6e868db8db5b00cdd8005022
+  retrieved: true

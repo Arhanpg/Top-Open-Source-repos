@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:10:08+00:00'
+evidence_fingerprint: f6da2dd7d4d7581f2592f3562ef1515d431334b3f837066700e71770408d0f61
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/active-sampling-for-minmax-fairness
+  repository_id: 504440704
+  url: https://github.com/amazon-science/active-sampling-for-minmax-fairness
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-14T11:58:50Z'
+  stars: 4
+  readme_url: https://github.com/amazon-science/active-sampling-for-minmax-fairness/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a9124fc0eae8f831c59f8f7385dbd607e284fe21
+  manifest_paths: []
+  source_files_inspected:
+  - algorithms/algorithm_2.py
+  - algorithms/algorithm_2_MLP.py
+  - algorithms/algorithm_3.py
+  - algorithms/baseline.py
+  repository_tree:
+    status: captured
+    sha: bcdc786ee23d36a3f668b4c260132f53d0e5bda7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code for our ICML 2022 paper Active Sampling for Min-Max Fairness.
+  why_used: This repository contains code for our ICML 2022 paper Active Sampling for Min-Max Fairness.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: algorithms/algorithm_2.py,
+    algorithms/algorithm_2_MLP.py, algorithms/algorithm_3.py, algorithms/baseline.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/active-sampling-for-minmax-fairness/blob/main/README.md
+  path: README.md
+  blob_sha: a9124fc0eae8f831c59f8f7385dbd607e284fe21
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 89105
+- type: Git tree
+  status: captured
+  sha: bcdc786ee23d36a3f668b4c260132f53d0e5bda7
+  truncated: false
+- type: source_file
+  path: algorithms/algorithm_2.py
+  blob_sha: 31b0790ce46d49e9a615ff087c72c5914d62438e
+  retrieved: true
+- type: source_file
+  path: algorithms/algorithm_2_MLP.py
+  blob_sha: e1b1daad4da752dca85dad7785e50dba69ee4d89
+  retrieved: true
+- type: source_file
+  path: algorithms/algorithm_3.py
+  blob_sha: 34fec4fdc699bd775b4e604a98e963892d372b17
+  retrieved: true
+- type: source_file
+  path: algorithms/baseline.py
+  blob_sha: 67b595dd3a165fc2c7df1ced0136325b5031bef4
+  retrieved: true

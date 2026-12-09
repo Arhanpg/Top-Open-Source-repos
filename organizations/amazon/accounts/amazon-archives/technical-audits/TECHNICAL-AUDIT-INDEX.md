@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-09T01:02:51+00:00
+Updated: 2026-12-09T19:32:35+00:00
 
 ## Status counts
 
-- evidence_only: 146
+- evidence_only: 154
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -151,6 +151,14 @@ Updated: 2026-12-09T01:02:51+00:00
 | aws-servicebroker-dynamodb-111018563 | evidence_only | [aws-servicebroker-dynamodb-111018563.md](aws-servicebroker-dynamodb-111018563.md) | [aws-servicebroker-dynamodb-111018563.yaml](aws-servicebroker-dynamodb-111018563.yaml) |
 | aws-servicebroker-elasticache-111018685 | evidence_only | [aws-servicebroker-elasticache-111018685.md](aws-servicebroker-elasticache-111018685.md) | [aws-servicebroker-elasticache-111018685.yaml](aws-servicebroker-elasticache-111018685.yaml) |
 | aws-servicebroker-emr-111018881 | evidence_only | [aws-servicebroker-emr-111018881.md](aws-servicebroker-emr-111018881.md) | [aws-servicebroker-emr-111018881.yaml](aws-servicebroker-emr-111018881.yaml) |
+| aws-servicebroker-r53-111018932 | evidence_only | [aws-servicebroker-r53-111018932.md](aws-servicebroker-r53-111018932.md) | [aws-servicebroker-r53-111018932.yaml](aws-servicebroker-r53-111018932.yaml) |
+| aws-servicebroker-rds-111019009 | evidence_only | [aws-servicebroker-rds-111019009.md](aws-servicebroker-rds-111019009.md) | [aws-servicebroker-rds-111019009.yaml](aws-servicebroker-rds-111019009.yaml) |
+| aws-servicebroker-s3-111019154 | evidence_only | [aws-servicebroker-s3-111019154.md](aws-servicebroker-s3-111019154.md) | [aws-servicebroker-s3-111019154.yaml](aws-servicebroker-s3-111019154.yaml) |
+| aws-servicebroker-sns-111019442 | evidence_only | [aws-servicebroker-sns-111019442.md](aws-servicebroker-sns-111019442.md) | [aws-servicebroker-sns-111019442.yaml](aws-servicebroker-sns-111019442.yaml) |
+| aws-servicebroker-sqs-111019581 | evidence_only | [aws-servicebroker-sqs-111019581.md](aws-servicebroker-sqs-111019581.md) | [aws-servicebroker-sqs-111019581.yaml](aws-servicebroker-sqs-111019581.yaml) |
+| aws-ssm-java-caching-client-207877186 | evidence_only | [aws-ssm-java-caching-client-207877186.md](aws-ssm-java-caching-client-207877186.md) | [aws-ssm-java-caching-client-207877186.yaml](aws-ssm-java-caching-client-207877186.yaml) |
+| aws-summit-hackathon-2018-127940666 | evidence_only | [aws-summit-hackathon-2018-127940666.md](aws-summit-hackathon-2018-127940666.md) | [aws-summit-hackathon-2018-127940666.yaml](aws-summit-hackathon-2018-127940666.yaml) |
+| aws-support-examples-9817580 | evidence_only | [aws-support-examples-9817580.md](aws-support-examples-9817580.md) | [aws-support-examples-9817580.yaml](aws-support-examples-9817580.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |

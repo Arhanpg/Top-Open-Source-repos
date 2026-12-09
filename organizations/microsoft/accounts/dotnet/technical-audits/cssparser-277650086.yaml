@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:28:23+00:00'
+evidence_fingerprint: ed427c0760e741f471a882f009c999de666d4fa2821a42e9f1b6a80fe13167db
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/cssparser
+  repository_id: 277650086
+  url: https://github.com/dotnet/cssparser
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-14T16:04:44Z'
+  stars: 17
+  readme_url: https://github.com/dotnet/cssparser/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c0a213700d51011f8ee2958e63155447f72343d6
+  manifest_paths: []
+  source_files_inspected:
+  - src/Microsoft.Css.Parser/Classify/ClassificationTypes.cs
+  - src/Microsoft.Css.Parser/Classify/ClassifyContext.cs
+  - src/Microsoft.Css.Parser/Debug.cs
+  - src/Microsoft.Css.Parser/Document/CssTree.cs
+  repository_tree:
+    status: captured
+    sha: 28b95ed21e274ca12b9d9a069ba65d894d2573f2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a CSS parser that is used for ASP.NET scenarios.
+  why_used: This repository contains a CSS parser that is used for ASP.NET scenarios.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Microsoft.Css.Parser/Classify/ClassificationTypes.cs,
+    src/Microsoft.Css.Parser/Classify/ClassifyContext.cs, src/Microsoft.Css.Parser/Debug.cs, src/Microsoft.Css.Parser/Document/CssTree.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/cssparser/blob/main/README.md
+  path: README.md
+  blob_sha: c0a213700d51011f8ee2958e63155447f72343d6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 643916
+    CSS: 267134
+- type: Git tree
+  status: captured
+  sha: 28b95ed21e274ca12b9d9a069ba65d894d2573f2
+  truncated: false
+- type: source_file
+  path: src/Microsoft.Css.Parser/Classify/ClassificationTypes.cs
+  blob_sha: cb56f8c53dcf589bfd3d2e48d5b637f16abe9e13
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Css.Parser/Classify/ClassifyContext.cs
+  blob_sha: e205de31dd64fd48d5f4b65fc0cc762c01c61294
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Css.Parser/Debug.cs
+  blob_sha: db0ddb5e4e6b6e54991e6a620ddc0761cfdd51df
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Css.Parser/Document/CssTree.cs
+  blob_sha: 485945f07863c4099522dee15c1ecc7ccbffc7f5
+  retrieved: true

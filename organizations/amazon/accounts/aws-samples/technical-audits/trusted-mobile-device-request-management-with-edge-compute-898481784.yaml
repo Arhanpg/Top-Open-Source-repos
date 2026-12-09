@@ -1,0 +1,74 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T19:10:39+00:00'
+evidence_fingerprint: 0758a6d0652d2a3c2f5f37fbfc1198c42427a3674a2b5d25b3698da712014397
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Trusted-Mobile-Device-Request-Management-with-Edge-Compute
+  repository_id: 898481784
+  url: https://github.com/aws-samples/Trusted-Mobile-Device-Request-Management-with-Edge-Compute
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-04T14:30:48Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/Trusted-Mobile-Device-Request-Management-with-Edge-Compute/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ff8b680287df590df9410cf86edd6f45b7167f64
+  manifest_paths: []
+  source_files_inspected:
+  - function.js
+  - request_checksum.js
+  repository_tree:
+    status: captured
+    sha: 39efacdbf76506bd79a78f6d61ec157a3a597d1f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code samples for implementing secure header validation for AWS CloudFront. The
+    primary goal is to ensure that incoming requests have a valid checksum, thereby providing a layer of security
+    against tampered or unauthorized requests.
+  why_used: This repository contains code samples for implementing secure header validation for AWS CloudFront.
+    The primary goal is to ensure that incoming requests have a valid checksum, thereby providing a layer of security
+    against tampered or unauthorized requests.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: function.js, request_checksum.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Trusted-Mobile-Device-Request-Management-with-Edge-Compute/blob/main/README.md
+  path: README.md
+  blob_sha: ff8b680287df590df9410cf86edd6f45b7167f64
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 39efacdbf76506bd79a78f6d61ec157a3a597d1f
+  truncated: false
+- type: source_file
+  path: function.js
+  blob_sha: 9909f145193d44f5c1b608fc984d52a617ac6af2
+  retrieved: true
+- type: source_file
+  path: request_checksum.js
+  blob_sha: cfa6a79222578a54e3cb35024573bd2e11cc7a30
+  retrieved: true
