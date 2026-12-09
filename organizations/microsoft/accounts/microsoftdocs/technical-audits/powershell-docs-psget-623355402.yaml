@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:43:07+00:00'
+evidence_fingerprint: 316252e2e802f166b105a03cedb8b15dc205cf2dfbc42e6116794c8c3b71551f
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/PowerShell-Docs-PSGet
+  repository_id: 623355402
+  url: https://github.com/MicrosoftDocs/PowerShell-Docs-PSGet
+  description: The official documentation for PowerShellGet and PowerShell Gallery
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-28T22:06:31Z'
+  stars: 56
+  readme_url: https://github.com/MicrosoftDocs/PowerShell-Docs-PSGet/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b53d69cf7de049233deef8391b9dbd0764b06191
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 4e9799f11c430c43dcb57b5e326dee62ed13fab7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- ms.date: 01/27/2026 ---'
+  why_used: The official documentation for PowerShellGet and PowerShell Gallery
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/PowerShell-Docs-PSGet/blob/main/README.md
+  path: README.md
+  blob_sha: b53d69cf7de049233deef8391b9dbd0764b06191
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 933f0c12e67058b5b056c6691ce0d019b27cafec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 243
+- type: Git tree
+  status: captured
+  sha: 4e9799f11c430c43dcb57b5e326dee62ed13fab7
+  truncated: false

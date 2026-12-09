@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:49:55+00:00'
+evidence_fingerprint: e8c3dfd79147c5a6186bc06014f2a22f76d23ef4ed3661fb0431d617ef998297
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Smart-Content-Processor-with-RAG-for-Safe-Learning
+  repository_id: 923400010
+  url: https://github.com/aws-samples/Smart-Content-Processor-with-RAG-for-Safe-Learning
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-20T03:42:49Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/Smart-Content-Processor-with-RAG-for-Safe-Learning/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 581aeb0ddf0383dbe42826fe5aea3e7b3fddf783
+  manifest_paths:
+  - Requirements.txt
+  source_files_inspected:
+  - utility.py
+  repository_tree:
+    status: captured
+    sha: 84210da4f927daeabf4ea08d67291bb69acb04f4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: README.md
+  why_used: README.md
+  core_features:
+  - name: '**Content Filtering**: As this project is designed for the EdTech domain, relevant filters are implemented
+      to restrict content input/output.'
+    description: '**Content Filtering**: As this project is designed for the EdTech domain, relevant filters are
+      implemented to restrict content input/output.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Bedrock Guardrails**: Used for content moderation and filtering.'
+    description: '**Bedrock Guardrails**: Used for content moderation and filtering.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Content Categories**: Filters are applied for hate speech, violence, insults, and sexual content. The
+      strength of these filters can be tuned.'
+    description: '**Content Categories**: Filters are applied for hate speech, violence, insults, and sexual content.
+      The strength of these filters can be tuned.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Denied Topics**: Functionality to prevent answering questions on certain topics.'
+    description: '**Denied Topics**: Functionality to prevent answering questions on certain topics.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Grounding Check**: Enabled in Bedrock to validate model responses.'
+    description: '**Grounding Check**: Enabled in Bedrock to validate model responses.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Relevancy Check**: Used to ensure model responses are relevant to user queries and block irrelevant
+      messages.'
+    description: '**Relevancy Check**: Used to ensure model responses are relevant to user queries and block irrelevant
+      messages.'
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - Requirements
+    - awscli
+    - boto3
+    - botocore
+    - langchain
+    - opensearch-py
+    - retrying
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: utility.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Smart-Content-Processor-with-RAG-for-Safe-Learning/blob/main/README.md
+  path: README.md
+  blob_sha: 581aeb0ddf0383dbe42826fe5aea3e7b3fddf783
+  retrieved: true
+- type: manifest
+  path: Requirements.txt
+  blob_sha: 4d110061bec639152487270216357c3a8f713ed9
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 84210da4f927daeabf4ea08d67291bb69acb04f4
+  truncated: false
+- type: source_file
+  path: utility.py
+  blob_sha: 82c03e70fbb8b3b44fae00e24c0715ddb4991159
+  retrieved: true

@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:38:19+00:00'
+evidence_fingerprint: 7b11128befa20b2eab10c68d52cdf0688db17d722e860aa370858a4af33d28af
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/terminator
+  repository_id: 14164993
+  url: https://github.com/baidu/terminator
+  description: Service Virtualization
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2016-11-04T09:57:44Z'
+  stars: 77
+  readme_url: https://github.com/baidu/terminator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 139f5e15ae2963ff05dcae36d329ef38e6cbfabd
+  manifest_paths: []
+  source_files_inspected:
+  - src/com/baidu/terminator/manager/action/BaseAction.java
+  - src/com/baidu/terminator/manager/action/LinkAction.java
+  - src/com/baidu/terminator/manager/action/LinkControlAction.java
+  - src/com/baidu/terminator/manager/action/LogAction.java
+  repository_tree:
+    status: captured
+    sha: 076a086cb09cd8f3b13b7d2db14510d8dea234fb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Terminator - Service Virtualization ==========
+  why_used: Service Virtualization
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/com/baidu/terminator/manager/action/BaseAction.java,
+    src/com/baidu/terminator/manager/action/LinkAction.java, src/com/baidu/terminator/manager/action/LinkControlAction.java,
+    src/com/baidu/terminator/manager/action/LogAction.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/terminator/blob/master/README.md
+  path: README.md
+  blob_sha: 139f5e15ae2963ff05dcae36d329ef38e6cbfabd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 387758
+    JavaScript: 52219
+    CSS: 46598
+- type: Git tree
+  status: captured
+  sha: 076a086cb09cd8f3b13b7d2db14510d8dea234fb
+  truncated: false
+- type: source_file
+  path: src/com/baidu/terminator/manager/action/BaseAction.java
+  blob_sha: 25083603ff9c0fde03996900309bd80c8c6d896d
+  retrieved: true
+- type: source_file
+  path: src/com/baidu/terminator/manager/action/LinkAction.java
+  blob_sha: 40178f18543af598958d78d1e689aa0bf1d2041a
+  retrieved: true
+- type: source_file
+  path: src/com/baidu/terminator/manager/action/LinkControlAction.java
+  blob_sha: 270d6ced8aa897a91afa1c079cd9a1cb1053f46f
+  retrieved: true
+- type: source_file
+  path: src/com/baidu/terminator/manager/action/LogAction.java
+  blob_sha: 2b1c74cdfbcc0855677d8d35f39b3e4fc6bb84dc
+  retrieved: true

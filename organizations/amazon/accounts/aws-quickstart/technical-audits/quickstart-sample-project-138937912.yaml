@@ -1,0 +1,67 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:49:47+00:00'
+evidence_fingerprint: 0e6c0a6b1a4b37ff53b6a989a5e72e10d67f35a2420ef52c0c2a1a5fadf74438
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-sample-project
+  repository_id: 138937912
+  url: https://github.com/aws-quickstart/quickstart-sample-project
+  description: QuickStart Sample Project
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-03-26T22:37:55Z'
+  stars: 6
+  readme_url: null
+  readme_path: null
+  readme_sha: null
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/scripts_userdata.sh
+  repository_tree:
+    status: captured
+    sha: 19b7d05471af79b693ae67820897dccfb79d9726
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: QuickStart Sample Project
+  why_used: QuickStart Sample Project
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/scripts_userdata.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: low
+evidence_sources:
+- type: README
+  url: null
+  path: null
+  blob_sha: null
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    Shell: 143
+- type: Git tree
+  status: captured
+  sha: 19b7d05471af79b693ae67820897dccfb79d9726
+  truncated: false
+- type: source_file
+  path: scripts/scripts_userdata.sh
+  blob_sha: a84a81f14cdb1da09666c7337cd8e220de03ef44
+  retrieved: true

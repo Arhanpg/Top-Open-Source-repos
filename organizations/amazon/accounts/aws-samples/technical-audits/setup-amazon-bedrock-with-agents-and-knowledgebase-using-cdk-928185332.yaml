@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:37:31+00:00'
+evidence_fingerprint: bd5e930fe81da8ad08f64f4f3affc0d2c87d7324889b1e39c42ee8f45f55f9c5
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Setup-Amazon-Bedrock-with-Agents-and-KnowledgeBase-using-CDK
+  repository_id: 928185332
+  url: https://github.com/aws-samples/Setup-Amazon-Bedrock-with-Agents-and-KnowledgeBase-using-CDK
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-18T08:44:58Z'
+  stars: 17
+  readme_url: https://github.com/aws-samples/Setup-Amazon-Bedrock-with-Agents-and-KnowledgeBase-using-CDK/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6cb6e2193f78f2d6875eabb62e89e1263511628e
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/bedrock-setup-stack.ts
+  - lib/config.ts
+  - lib/stacks/bedrock-stack.ts
+  - lib/stacks/opensearch-stack.ts
+  repository_tree:
+    status: captured
+    sha: a80a9f408df31ca433677237896b94398edca9bc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This CDK application deploys OpenSearch Serverless collection for vector storage, configures necessary
+    security policies, and integrates with Amazon Bedrock and Bedrock Agent. This shows how to automate the setup
+    of Amazon Bedrock with agents and knowledge base using CDK
+  why_used: This CDK application deploys OpenSearch Serverless collection for vector storage, configures necessary
+    security policies, and integrates with Amazon Bedrock and Bedrock Agent. This shows how to automate the setup
+    of Amazon Bedrock with agents and knowledge base using CDK
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - constructs
+    - jest
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/bedrock-setup-stack.ts,
+    lib/config.ts, lib/stacks/bedrock-stack.ts, lib/stacks/opensearch-stack.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Setup-Amazon-Bedrock-with-Agents-and-KnowledgeBase-using-CDK/blob/main/README.md
+  path: README.md
+  blob_sha: 6cb6e2193f78f2d6875eabb62e89e1263511628e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: fb892c144da23df041ff37620470415705bb8e9f
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: a80a9f408df31ca433677237896b94398edca9bc
+  truncated: false
+- type: source_file
+  path: lib/bedrock-setup-stack.ts
+  blob_sha: 66c45cb2c07f2bdf62a13fb0b975d1ddc1299301
+  retrieved: true
+- type: source_file
+  path: lib/config.ts
+  blob_sha: 2f34a5ec661e565db6a10d95599bfdba7c832981
+  retrieved: true
+- type: source_file
+  path: lib/stacks/bedrock-stack.ts
+  blob_sha: 8fbae799ebc4b25c3bbdfcd0cc16a3a25fbbd40c
+  retrieved: true
+- type: source_file
+  path: lib/stacks/opensearch-stack.ts
+  blob_sha: b90ead4941439a773294630518a4c16917407ba4
+  retrieved: true

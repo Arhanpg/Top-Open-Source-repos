@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:57:24+00:00'
+evidence_fingerprint: f1c208a185a0ceeabe44d65fcfec65541448a2c6de443ee4835d2f2793bff0b9
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cloudformation-dynatrace-resource-providers
+  repository_id: 500936480
+  url: https://github.com/aws-ia/cloudformation-dynatrace-resource-providers
+  description: Dynatrace CFN Registry resource
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-07T22:10:17Z'
+  stars: 6
+  readme_url: https://github.com/aws-ia/cloudformation-dynatrace-resource-providers/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b670916038ee6813eca6a8aaad81fe220ca338a4
+  manifest_paths:
+  - package.json
+  - Dynatrace-Automation-SiteReliabilityGuardian/package.json
+  - Dynatrace-Automation-Workflow/package.json
+  - Dynatrace-Common/package.json
+  - Dynatrace-Configuration-Dashboard/package.json
+  - Dynatrace-Environment-Metric/package.json
+  source_files_inspected:
+  - Dynatrace-Automation-SiteReliabilityGuardian/src/handlers.ts
+  - Dynatrace-Automation-SiteReliabilityGuardian/src/models.ts
+  - Dynatrace-Automation-Workflow/src/handlers.ts
+  - Dynatrace-Automation-Workflow/src/models.ts
+  repository_tree:
+    status: captured
+    sha: 0920615833e4bfa48c25bb8b37d704ca130e4585
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This collection of [AWS CloudFormation resource types][1] allow Dynatrace to be controlled using [AWS
+    CloudFormation][2].
+  why_used: Dynatrace CFN Registry resource
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@amazon-web-services-cloudformation/cloudformation-cli-typescript-lib'
+    - '@dynatrace-sdk/client-automation'
+    - '@types/jest'
+    - '@types/node'
+    - aws-sdk
+    - axios
+    - class-transformer
+    - freemarker-parser
+    - jest
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Dynatrace-Automation-SiteReliabilityGuardian/src/handlers.ts,
+    Dynatrace-Automation-SiteReliabilityGuardian/src/models.ts, Dynatrace-Automation-Workflow/src/handlers.ts, Dynatrace-Automation-Workflow/src/models.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cloudformation-dynatrace-resource-providers/blob/main/README.md
+  path: README.md
+  blob_sha: b670916038ee6813eca6a8aaad81fe220ca338a4
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 3cb5d30b98ee4be929ef84ffcdd8c1f0055930f4
+  retrieved: true
+- type: manifest
+  path: Dynatrace-Automation-SiteReliabilityGuardian/package.json
+  blob_sha: aaf53a7cd0dc7b470e19f9431e209b8b6fa1be2a
+  retrieved: true
+- type: manifest
+  path: Dynatrace-Automation-Workflow/package.json
+  blob_sha: b93154ba54c23898bba0b0d13e585a3d64b142fa
+  retrieved: true
+- type: manifest
+  path: Dynatrace-Common/package.json
+  blob_sha: e88e23959c84118a4d7b3690edc9c47eb2406d9d
+  retrieved: true
+- type: manifest
+  path: Dynatrace-Configuration-Dashboard/package.json
+  blob_sha: 55527c5fc571662dae0b2a7c6ef8d04b89122d34
+  retrieved: true
+- type: manifest
+  path: Dynatrace-Environment-Metric/package.json
+  blob_sha: 6d5c57d8e545c126219555d3700a9079b2dff32e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 195804
+    Shell: 21001
+    Python: 1341
+    JavaScript: 232
+- type: Git tree
+  status: captured
+  sha: 0920615833e4bfa48c25bb8b37d704ca130e4585
+  truncated: false
+- type: source_file
+  path: Dynatrace-Automation-SiteReliabilityGuardian/src/handlers.ts
+  blob_sha: ef7577b921e5f7514dced403fb77ace2a447b2da
+  retrieved: true
+- type: source_file
+  path: Dynatrace-Automation-SiteReliabilityGuardian/src/models.ts
+  blob_sha: 5b337c2c9447c141bca74e07bcaee38d13ce976f
+  retrieved: true
+- type: source_file
+  path: Dynatrace-Automation-Workflow/src/handlers.ts
+  blob_sha: 3d1ed646ad49965a1212944ae3d57356a50ef286
+  retrieved: true
+- type: source_file
+  path: Dynatrace-Automation-Workflow/src/models.ts
+  blob_sha: 37793eac4e2ec7928cf152161e2914c0326afe1d
+  retrieved: true

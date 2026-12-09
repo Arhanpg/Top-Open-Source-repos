@@ -1,10 +1,10 @@
 # Technical audits — aws-controllers-k8s
 
-Updated: 2026-12-08T08:06:03+00:00
+Updated: 2026-12-09T01:02:55+00:00
 
 ## Status counts
 
-- evidence_only: 104
+- evidence_only: 108
 
 ## Repository dossiers
 
@@ -114,3 +114,7 @@ Updated: 2026-12-08T08:06:03+00:00
 | ssoadmin-controller-671596543 | evidence_only | [ssoadmin-controller-671596543.md](ssoadmin-controller-671596543.md) | [ssoadmin-controller-671596543.yaml](ssoadmin-controller-671596543.yaml) |
 | stats-1050076711 | evidence_only | [stats-1050076711.md](stats-1050076711.md) | [stats-1050076711.yaml](stats-1050076711.yaml) |
 | test-infra-337885273 | evidence_only | [test-infra-337885273.md](test-infra-337885273.md) | [test-infra-337885273.yaml](test-infra-337885273.yaml) |
+| transfer-controller-980858201 | evidence_only | [transfer-controller-980858201.md](transfer-controller-980858201.md) | [transfer-controller-980858201.yaml](transfer-controller-980858201.yaml) |
+| vpclattice-controller-1381978253 | evidence_only | [vpclattice-controller-1381978253.md](vpclattice-controller-1381978253.md) | [vpclattice-controller-1381978253.yaml](vpclattice-controller-1381978253.yaml) |
+| wafv2-controller-782217960 | evidence_only | [wafv2-controller-782217960.md](wafv2-controller-782217960.md) | [wafv2-controller-782217960.yaml](wafv2-controller-782217960.yaml) |
+| workspacesapplications-controller-1260677241 | evidence_only | [workspacesapplications-controller-1260677241.md](workspacesapplications-controller-1260677241.md) | [workspacesapplications-controller-1260677241.yaml](workspacesapplications-controller-1260677241.yaml) |

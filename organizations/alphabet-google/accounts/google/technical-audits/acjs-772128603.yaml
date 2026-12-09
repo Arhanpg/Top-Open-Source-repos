@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:36:20+00:00'
+evidence_fingerprint: 483ab1547806da6c3a53380ec76e95cd391ae7ac72d218377489f70d00cd4d37
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/acjs
+  repository_id: 772128603
+  url: https://github.com/google/acjs
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-19T00:20:01Z'
+  stars: 10
+  readme_url: https://github.com/google/acjs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 678dc521854a94347c34b21d352da8d65efbac79
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  source_files_inspected:
+  - main.go
+  - authz/logic.go
+  - authz/logic_test.go
+  - authz/server.go
+  repository_tree:
+    status: captured
+    sha: 7d6d414b4ac5c71c958e924db19701de90a1e1fb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This is not an officially supported Google product.**'
+  why_used: '**This is not an officially supported Google product.**'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Smarty
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go/compute
+    - cloud.google.com/go/compute/metadata
+    - github.com/Microsoft/go-winio
+    - github.com/dlclark/regexp2
+    - github.com/dop251/goja
+    - github.com/dop251/goja_nodejs
+    - github.com/evanphx/json-patch
+    - github.com/go-logr/logr
+    - github.com/go-sourcemap/sourcemap
+    - github.com/gogo/protobuf
+    - github.com/golang/glog
+    - github.com/golang/protobuf
+    - github.com/google/ctrdac
+    - github.com/google/gofuzz
+    - github.com/google/pprof
+    - github.com/json-iterator/go
+    - github.com/mattbaird/jsonpatch
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/pkg/errors
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/appengine
+    - google.golang.org/protobuf
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/klog/v2
+    - k8s.io/utils
+    - sigs.k8s.io/json
+    - sigs.k8s.io/structured-merge-diff/v4
+    - toolman.org/net/peercred
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, authz/logic.go,
+    authz/logic_test.go, authz/server.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/acjs/blob/main/README.md
+  path: README.md
+  blob_sha: 678dc521854a94347c34b21d352da8d65efbac79
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: ace93bce2b709a6f5665f9fc23616ead11947ffb
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 500acad0c59032acce7357d95a1725e6541ed8f6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 94085
+    Smarty: 1456
+    Dockerfile: 582
+- type: Git tree
+  status: captured
+  sha: 7d6d414b4ac5c71c958e924db19701de90a1e1fb
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 46491a351a523a2ff76fbe621a2bc7b27d14a5db
+  retrieved: true
+- type: source_file
+  path: authz/logic.go
+  blob_sha: 514914e63cc9003f06b47335edd35f6dada03c3a
+  retrieved: true
+- type: source_file
+  path: authz/logic_test.go
+  blob_sha: 9c25bd6e6e58b5635d016bd7bd094c3c888e457b
+  retrieved: true
+- type: source_file
+  path: authz/server.go
+  blob_sha: ccf13d972600c017e0c2886f77c50e011982c71c
+  retrieved: true

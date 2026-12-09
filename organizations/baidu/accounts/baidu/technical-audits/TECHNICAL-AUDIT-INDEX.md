@@ -1,10 +1,10 @@
 # Technical audits — baidu
 
-Updated: 2026-12-08T08:06:05+00:00
+Updated: 2026-12-09T01:02:56+00:00
 
 ## Status counts
 
-- evidence_only: 113
+- evidence_only: 120
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -129,6 +129,13 @@ Updated: 2026-12-08T08:06:05+00:00
 | spring-cloud-baidu-190135356 | evidence_only | [spring-cloud-baidu-190135356.md](spring-cloud-baidu-190135356.md) | [spring-cloud-baidu-190135356.yaml](spring-cloud-baidu-190135356.yaml) |
 | starlight-162548942 | evidence_only | [starlight-162548942.md](starlight-162548942.md) | [starlight-162548942.yaml](starlight-162548942.yaml) |
 | tera-18129915 | evidence_only | [tera-18129915.md](tera-18129915.md) | [tera-18129915.yaml](tera-18129915.yaml) |
+| terminator-14164993 | evidence_only | [terminator-14164993.md](terminator-14164993.md) | [terminator-14164993.yaml](terminator-14164993.yaml) |
+| titan-dex-194606378 | evidence_only | [titan-dex-194606378.md](titan-dex-194606378.md) | [titan-dex-194606378.yaml](titan-dex-194606378.yaml) |
+| titan-hotfix-194606332 | evidence_only | [titan-hotfix-194606332.md](titan-hotfix-194606332.md) | [titan-hotfix-194606332.yaml](titan-hotfix-194606332.yaml) |
+| ttm-202491980 | evidence_only | [ttm-202491980.md](ttm-202491980.md) | [ttm-202491980.yaml](ttm-202491980.yaml) |
+| uid-generator-86289901 | evidence_only | [uid-generator-86289901.md](uid-generator-86289901.md) | [uid-generator-86289901.yaml](uid-generator-86289901.yaml) |
+| unit-dmkit-137069140 | evidence_only | [unit-dmkit-137069140.md](unit-dmkit-137069140.md) | [unit-dmkit-137069140.yaml](unit-dmkit-137069140.yaml) |
+| unit-uskit-160358563 | evidence_only | [unit-uskit-160358563.md](unit-uskit-160358563.md) | [unit-uskit-160358563.yaml](unit-uskit-160358563.yaml) |
 | unlimited-ocr-1273138090 | evidence_only | [unlimited-ocr-1273138090.md](unlimited-ocr-1273138090.md) | [unlimited-ocr-1273138090.yaml](unlimited-ocr-1273138090.yaml) |
 | unlimited-svg-1471167766 | evidence_only | [unlimited-svg-1471167766.md](unlimited-svg-1471167766.md) | [unlimited-svg-1471167766.yaml](unlimited-svg-1471167766.yaml) |
 | youtube-8m-95624764 | evidence_only | [youtube-8m-95624764.md](youtube-8m-95624764.md) | [youtube-8m-95624764.yaml](youtube-8m-95624764.yaml) |

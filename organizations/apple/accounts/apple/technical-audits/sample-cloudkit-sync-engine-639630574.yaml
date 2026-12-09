@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:42:11+00:00'
+evidence_fingerprint: a4998b527346166a398ed749734397b9e483349260a998beeb95b43d12dbe2ff
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/sample-cloudkit-sync-engine
+  repository_id: 639630574
+  url: https://github.com/apple/sample-cloudkit-sync-engine
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-12T09:41:13Z'
+  stars: 270
+  readme_url: https://github.com/apple/sample-cloudkit-sync-engine/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 09e67c539670df441eb3d3e115ae7fa370b4a936
+  manifest_paths: []
+  source_files_inspected:
+  - SyncEngine/ContactsList.swift
+  - SyncEngine/DataModel.swift
+  - SyncEngine/Logger.swift
+  - SyncEngine/SyncedDatabase.swift
+  repository_tree:
+    status: captured
+    sha: 1e2bb8ebfd2f0f8225269a45ec6787f89c908717
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project demonstrates using CKSyncEngine to sync data in an app.
+  why_used: This project demonstrates using CKSyncEngine to sync data in an app.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: SyncEngine/ContactsList.swift,
+    SyncEngine/DataModel.swift, SyncEngine/Logger.swift, SyncEngine/SyncedDatabase.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/sample-cloudkit-sync-engine/blob/main/README.md
+  path: README.md
+  blob_sha: 09e67c539670df441eb3d3e115ae7fa370b4a936
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 45116
+- type: Git tree
+  status: captured
+  sha: 1e2bb8ebfd2f0f8225269a45ec6787f89c908717
+  truncated: false
+- type: source_file
+  path: SyncEngine/ContactsList.swift
+  blob_sha: cd5c4df56b4a684d9efa41716e0b224ea865b161
+  retrieved: true
+- type: source_file
+  path: SyncEngine/DataModel.swift
+  blob_sha: 72d9d895d1330928cf59c2f22bdbf6cfdc77f3eb
+  retrieved: true
+- type: source_file
+  path: SyncEngine/Logger.swift
+  blob_sha: f4620312d7f717f00ec77f27e06454155281a92b
+  retrieved: true
+- type: source_file
+  path: SyncEngine/SyncedDatabase.swift
+  blob_sha: c1a472305be52281789d0e74b52ff5ee74aada8e
+  retrieved: true

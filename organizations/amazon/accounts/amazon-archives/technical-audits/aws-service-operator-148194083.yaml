@@ -1,0 +1,179 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:44:53+00:00'
+evidence_fingerprint: ee32e156f2fce5cfa3c670822ae110ea5ebf8edb8f854668969f86c82f6a1099
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-service-operator
+  repository_id: 148194083
+  url: https://github.com/amazon-archives/aws-service-operator
+  description: AWS Service Operator allows you to create AWS resources using kubectl.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-11-07T14:59:02Z'
+  stars: 725
+  readme_url: https://github.com/amazon-archives/aws-service-operator/blob/master/readme.adoc
+  readme_path: readme.adoc
+  readme_sha: 34548dd977e804104e694313db1b6a9329277f7d
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - code-generation/go.mod
+  - code-generation/Makefile
+  - vendor/gopkg.in/yaml.v2/go.mod
+  source_files_inspected:
+  - cmd/aws-service-operator/main.go
+  - code-generation/cmd/aws-service-operator-codegen/main.go
+  - cmd/aws-service-operator/completion.go
+  - cmd/aws-service-operator/server.go
+  repository_tree:
+    status: captured
+    sha: f1f5a0b059482f8563726b8bd3309c787829f3e5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: See link:https://github.com/aws/aws-service-operator-k8s[aws/aws-service-operator-k8s].
+  why_used: AWS Service Operator allows you to create AWS resources using kubectl.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Smarty
+    - Makefile
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-sdk-go
+    - github.com/beorn7/perks
+    - github.com/christopherhein/go-version
+    - github.com/davecgh/go-spew
+    - github.com/fsnotify/fsnotify
+    - github.com/ghodss/yaml
+    - github.com/go-ini/ini
+    - github.com/gogo/protobuf
+    - github.com/golang/glog
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/google/btree
+    - github.com/google/gofuzz
+    - github.com/googleapis/gnostic
+    - github.com/gregjones/httpcache
+    - github.com/hashicorp/golang-lru
+    - github.com/hashicorp/hcl
+    - github.com/iancoleman/strcase
+    - github.com/imdario/mergo
+    - github.com/inconshreveable/mousetrap
+    - github.com/jmespath/go-jmespath
+    - github.com/json-iterator/go
+    - github.com/magiconair/properties
+    - github.com/matttproud/golang_protobuf_extensions
+    - github.com/mitchellh/go-homedir
+    - github.com/mitchellh/mapstructure
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/pelletier/go-toml
+    - github.com/petar/GoLLRB
+    - github.com/peterbourgon/diskv
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/sirupsen/logrus
+    - github.com/spf13/afero
+    - github.com/spf13/cast
+    - github.com/spf13/cobra
+    - github.com/spf13/jwalterweatherman
+    - github.com/spf13/pflag
+    - github.com/spf13/viper
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v2
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/code-generator
+    - k8s.io/gengo
+    - k8s.io/kube-openapi
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/aws-service-operator/main.go,
+    code-generation/cmd/aws-service-operator-codegen/main.go, cmd/aws-service-operator/completion.go, cmd/aws-service-operator/server.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-service-operator/blob/master/readme.adoc
+  path: readme.adoc
+  blob_sha: 34548dd977e804104e694313db1b6a9329277f7d
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 6e6632fd0cdc0facdec35c20e10a674afd22fc3f
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 4d16d2599171b97bc4dd86ecfba81cd27cbab65f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: e2c9ac1c023b3446c892e9ce04ebdfa91c870937
+  retrieved: true
+- type: manifest
+  path: code-generation/go.mod
+  blob_sha: f608c8ba202888eb0eac9bf448c1cf4e314480b6
+  retrieved: true
+- type: manifest
+  path: code-generation/Makefile
+  blob_sha: d3584e58145054e8660ef280e07b3cdecdb85b75
+  retrieved: true
+- type: manifest
+  path: vendor/gopkg.in/yaml.v2/go.mod
+  blob_sha: 1934e876945021c3ac47d0aab161477e43ae35a4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 434793
+    Smarty: 1973
+    Makefile: 1386
+    Shell: 816
+    Dockerfile: 226
+- type: Git tree
+  status: captured
+  sha: f1f5a0b059482f8563726b8bd3309c787829f3e5
+  truncated: false
+- type: source_file
+  path: cmd/aws-service-operator/main.go
+  blob_sha: 04d4bf53a35f88308f952a88630cd69cf2b3581d
+  retrieved: true
+- type: source_file
+  path: code-generation/cmd/aws-service-operator-codegen/main.go
+  blob_sha: d01dace5c15f4232d4fea62415fb0b38e010dbd6
+  retrieved: true
+- type: source_file
+  path: cmd/aws-service-operator/completion.go
+  blob_sha: 46b5e7f8004558f185c233c4117ee094cb1bdbad
+  retrieved: true
+- type: source_file
+  path: cmd/aws-service-operator/server.go
+  blob_sha: de95ac75f75eac78dbe641b1255d2addb196b0ab
+  retrieved: true

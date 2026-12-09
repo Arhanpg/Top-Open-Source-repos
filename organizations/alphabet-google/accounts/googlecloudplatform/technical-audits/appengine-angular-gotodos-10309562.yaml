@@ -1,0 +1,74 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:56:43+00:00'
+evidence_fingerprint: d38d8b9d8e204a553fd1840eae0970211d666c3fa5ef8e0b180828618e3227f5
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-angular-gotodos
+  repository_id: 10309562
+  url: https://github.com/GoogleCloudPlatform/appengine-angular-gotodos
+  description: Go/App Engine backend for the popular Angular.js todo example
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2013-05-30T09:15:10Z'
+  stars: 111
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-angular-gotodos/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fa185620244adc5658e932ae1a3a821c84317cdf
+  manifest_paths: []
+  source_files_inspected:
+  - gotodos.go
+  - js/todo.js
+  repository_tree:
+    status: captured
+    sha: b1eae39a22edf038793d00654c3a36032a096b5e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: appengine-angular-gotodos =========================
+  why_used: Go/App Engine backend for the popular Angular.js todo example
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gotodos.go, js/todo.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-angular-gotodos/blob/master/README.md
+  path: README.md
+  blob_sha: fa185620244adc5658e932ae1a3a821c84317cdf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 3613
+    JavaScript: 1825
+- type: Git tree
+  status: captured
+  sha: b1eae39a22edf038793d00654c3a36032a096b5e
+  truncated: false
+- type: source_file
+  path: gotodos.go
+  blob_sha: 7b9ea2429804b4cbe1438cf5e4663d96b083eb19
+  retrieved: true
+- type: source_file
+  path: js/todo.js
+  blob_sha: 7475f2d3e8a1a3c9521daa521e13bfe10d30055d
+  retrieved: true

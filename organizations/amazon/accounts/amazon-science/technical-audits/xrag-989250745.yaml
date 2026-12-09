@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:44:59+00:00'
+evidence_fingerprint: 663efc1813ec1505c55559c4efeb2ab44dfe014254e8850c52d226830c7fef64
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/XRAG
+  repository_id: 989250745
+  url: https://github.com/amazon-science/XRAG
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-25T16:25:57Z'
+  stars: 5
+  readme_url: https://github.com/amazon-science/XRAG/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dd79631e4f0114660e4b925f54291fd8496c9b03
+  manifest_paths: []
+  source_files_inspected:
+  - src/batch_rag_main.py
+  - src/batch_rag_packed.py
+  - src/computron.py
+  - src/evaluation/doc_translator.py
+  repository_tree:
+    status: captured
+    sha: 97f806ae6eda7d8e40ad6451db0c42ab91e3eeb0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the code and data for the paper **"XRAG: Cross-lingual Retrieval-Augmented
+    Generation"** (arxiv).'
+  why_used: 'This repository contains the code and data for the paper **"XRAG: Cross-lingual Retrieval-Augmented
+    Generation"** (arxiv).'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/batch_rag_main.py,
+    src/batch_rag_packed.py, src/computron.py, src/evaluation/doc_translator.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/XRAG/blob/main/README.md
+  path: README.md
+  blob_sha: dd79631e4f0114660e4b925f54291fd8496c9b03
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 360043
+    Shell: 15807
+- type: Git tree
+  status: captured
+  sha: 97f806ae6eda7d8e40ad6451db0c42ab91e3eeb0
+  truncated: false
+- type: source_file
+  path: src/batch_rag_main.py
+  blob_sha: f461a75e4dba9b66d5b83b9ae81abd75cbf86af9
+  retrieved: true
+- type: source_file
+  path: src/batch_rag_packed.py
+  blob_sha: d1ec29fdd777d48974e17cc067f5abe6a7210329
+  retrieved: true
+- type: source_file
+  path: src/computron.py
+  blob_sha: 45217fc0ad247d1ef02cfa0ad2d4aacb6987d127
+  retrieved: true
+- type: source_file
+  path: src/evaluation/doc_translator.py
+  blob_sha: 1b66ad529d48f63c0a4fb4b8e51506597c713a0e
+  retrieved: true

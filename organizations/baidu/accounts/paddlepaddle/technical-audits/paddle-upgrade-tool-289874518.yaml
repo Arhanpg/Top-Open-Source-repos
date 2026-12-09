@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:38:28+00:00'
+evidence_fingerprint: 722539ca9278c4d9dfc92996c3d22e22f984b58e3f4cc970ecda0cea95da089a
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/paddle_upgrade_tool
+  repository_id: 289874518
+  url: https://github.com/PaddlePaddle/paddle_upgrade_tool
+  description: upgrade paddle-1.x to paddle-2.0
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-03-09T06:02:20Z'
+  stars: 12
+  readme_url: https://github.com/PaddlePaddle/paddle_upgrade_tool/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e9d3d9f9c5dfc163f082e930cf03786e3cace86a
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - paddle_upgrade_tool/__main__.py
+  - paddle_upgrade_tool/main.py
+  - bowler/__init__.py
+  - bowler/helpers.py
+  repository_tree:
+    status: captured
+    sha: f879b732bf9aa0f644c1bc2e7c9085c3f69ee4fd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Upgrade your python model from paddle-1.x to paddle-2.
+  why_used: upgrade paddle-1.x to paddle-2.0
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: paddle_upgrade_tool/__main__.py,
+    paddle_upgrade_tool/main.py, bowler/__init__.py, bowler/helpers.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/paddle_upgrade_tool/blob/master/README.md
+  path: README.md
+  blob_sha: e9d3d9f9c5dfc163f082e930cf03786e3cace86a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: setup.py
+  blob_sha: ccc9ff2705a5b5ed85305ff623da9019b46712f8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 419751
+- type: Git tree
+  status: captured
+  sha: f879b732bf9aa0f644c1bc2e7c9085c3f69ee4fd
+  truncated: false
+- type: source_file
+  path: paddle_upgrade_tool/__main__.py
+  blob_sha: 78b0571fd78631cf71c0736ea8db08a39ae3ed0c
+  retrieved: true
+- type: source_file
+  path: paddle_upgrade_tool/main.py
+  blob_sha: f27a9bac4f7902f2d20b8dd5eaa03122eb250bef
+  retrieved: true
+- type: source_file
+  path: bowler/__init__.py
+  blob_sha: e5f965fba2082f840a2cc791995a2265c881ba7d
+  retrieved: true
+- type: source_file
+  path: bowler/helpers.py
+  blob_sha: ad0e1dfb69988cbf9da781afb9a6533d3287d933
+  retrieved: true

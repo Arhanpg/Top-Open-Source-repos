@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:45:20+00:00
+- Generated: 2026-12-09T00:55:49+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile, website/package.json
 - Sampled source files: main.go, pkg/client/clientset/versioned/clientset.go, pkg/client/clientset/versioned/fake/clientset_generated.go, pkg/client/clientset/versioned/fake/doc.go
 - Git tree state: captured
-- Evidence fingerprint: d6dae239f46a0c2c1e4602b1e3071df0f154d027a245056208e2c27a59a173e3
+- Evidence fingerprint: 577508efb16943d4850821569a6cbbee39bbf8ff6dcb979029e221288c0c5b79
 
 ## Unverified / unknown
 

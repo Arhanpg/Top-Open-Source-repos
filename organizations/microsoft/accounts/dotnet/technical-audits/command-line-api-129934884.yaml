@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-05T15:10:38+00:00'
-evidence_fingerprint: 379ee008f8abeea9326fb3fbe1e2a01693d97ac023c7cb079074cd0aa635d40b
+generated_at: '2026-12-09T00:58:43+00:00'
+evidence_fingerprint: 71dd9b8ef96e0a8af0078033d43af912cba1cd06377985d528b01e7e43ee67b3
 repository_metadata:
   company: Microsoft
   account: dotnet
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-28T16:24:53Z'
-  stars: 3681
+  pushed_at: '2026-12-04T21:52:41Z'
+  stars: 3682
   readme_url: https://github.com/dotnet/command-line-api/blob/main/README.md
   readme_path: README.md
   readme_sha: 334618c4e64b51829c7dcca5c9bfc92c34376e6c
@@ -24,10 +24,10 @@ repository_metadata:
   - src/System.CommandLine.ApiCompatibility.Tests/ApiCompatibilityApprovalTests.cs
   - src/System.CommandLine.ApiCompatibility.Tests/ApiContract.cs
   - src/System.CommandLine.Benchmarks/Categories.cs
-  - src/System.CommandLine.Benchmarks/CommandLine/Perf_Parser_CustomScenarios.cs
+  - src/System.CommandLine.Benchmarks/CommandLine/Perf_LazySubcommands.cs
   repository_tree:
     status: captured
-    sha: 8a7f6446b9c4a56d648fad1e98801ab704b7e81c
+    sha: c560643633a91d7fe11a5f92b2610d4b065c2382
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -53,7 +53,7 @@ analysis:
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/System.CommandLine.ApiCompatibility.Tests/ApiCompatibilityApprovalTests.cs,
     src/System.CommandLine.ApiCompatibility.Tests/ApiContract.cs, src/System.CommandLine.Benchmarks/Categories.cs,
-    src/System.CommandLine.Benchmarks/CommandLine/Perf_Parser_CustomScenarios.cs'
+    src/System.CommandLine.Benchmarks/CommandLine/Perf_LazySubcommands.cs'
   setup_and_usage: []
   limitations: []
   unknowns:
@@ -70,14 +70,14 @@ evidence_sources:
   values:
     C#: 1063102
     Shell: 180048
-    PowerShell: 157181
+    PowerShell: 157688
     Python: 17130
     CMake: 14295
     Batchfile: 843
     Nushell: 294
 - type: Git tree
   status: captured
-  sha: 8a7f6446b9c4a56d648fad1e98801ab704b7e81c
+  sha: c560643633a91d7fe11a5f92b2610d4b065c2382
   truncated: false
 - type: source_file
   path: src/System.CommandLine.ApiCompatibility.Tests/ApiCompatibilityApprovalTests.cs
@@ -92,6 +92,6 @@ evidence_sources:
   blob_sha: f6e53dfa02fd296a1335f6a370442f5165912db1
   retrieved: true
 - type: source_file
-  path: src/System.CommandLine.Benchmarks/CommandLine/Perf_Parser_CustomScenarios.cs
-  blob_sha: 0aa02b9eb97e0ca74cdf72155dd1ad8667578925
+  path: src/System.CommandLine.Benchmarks/CommandLine/Perf_LazySubcommands.cs
+  blob_sha: 91912d511ec3abf3c75a2212efa2add3e50b6ec0
   retrieved: true

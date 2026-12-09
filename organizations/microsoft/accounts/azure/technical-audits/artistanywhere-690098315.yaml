@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:46:51+00:00'
+evidence_fingerprint: d7ed3b1f389721b8a77b55b6c0625d57ff8aa1bce3774ed9a7b93937a0db439e
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ArtistAnywhere
+  repository_id: 690098315
+  url: https://github.com/Azure/ArtistAnywhere
+  description: Azure Artist Anywhere (AAA) is a modular and flexible Infrastructure as Code (IaC) deployment framework
+    for Azure High-Performance Compute (HPC) workloads in strategic industries & verticals, such as Media Rendering,
+    Semiconductor Design & Artist / Engineer Workstations (VDI).
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-16T17:31:34Z'
+  stars: 8
+  readme_url: https://github.com/Azure/ArtistAnywhere/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b3cd97c4594b1239d4c45ca6c67cf8bf8e3efb9b
+  manifest_paths: []
+  source_files_inspected:
+  - 0.Foundation/functions.sh
+  - 2.Image/Linux/customize.gpu.sh
+  - 2.Image/Linux/customize.job.manager.sh
+  - 2.Image/Linux/customize.job.processor.sh
+  repository_tree:
+    status: captured
+    sha: 0ff56e2d4ad247ac450e03e9730fcdc37b1b8157
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure Artist Anywhere (AAA) is a *modular and flexible* Infrastructure as Code (IaC) solution deployment
+    framework for Azure HPC & Azure AI Infrastructure workloads. Enable remote user creativity with Azure global
+    scale and AI-enabled Compute Fleet clusters with up to 10,000 Standard VMs & Spot VMs distributed across multiple
+    regions per request.
+  why_used: Azure Artist Anywhere (AAA) is a modular and flexible Infrastructure as Code (IaC) deployment framework
+    for Azure High-Performance Compute (HPC) workloads in strategic industries & verticals, such as Media Rendering,
+    Semiconductor Design & Artist / Engineer Workstations (VDI).
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - PowerShell
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 0.Foundation/functions.sh,
+    2.Image/Linux/customize.gpu.sh, 2.Image/Linux/customize.job.manager.sh, 2.Image/Linux/customize.job.processor.sh'
+  setup_and_usage:
+  - 'Local Installation Process: The following local installation process is required for deployment orchestration.'
+  - 'Local Installation Process: 1. Make sure the Azure CLI is installed locally and accessible in your PATH environment
+    variable.'
+  - 'Local Installation Process: 1. Make sure the Terraform CLI is installed locally and accessible in your PATH
+    environment variable.'
+  - 'Local Installation Process: 1. Clone this GitHub repository to your local workstation for module configuration
+    and deployment.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ArtistAnywhere/blob/main/README.md
+  path: README.md
+  blob_sha: b3cd97c4594b1239d4c45ca6c67cf8bf8e3efb9b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 387924
+    Shell: 30195
+    PowerShell: 28875
+    Python: 5647
+- type: Git tree
+  status: captured
+  sha: 0ff56e2d4ad247ac450e03e9730fcdc37b1b8157
+  truncated: false
+- type: source_file
+  path: 0.Foundation/functions.sh
+  blob_sha: 11d8d36d556f8d9bb44e4aefd35affb30a2f0576
+  retrieved: true
+- type: source_file
+  path: 2.Image/Linux/customize.gpu.sh
+  blob_sha: 5a3dffef27cae03446f282658ef1cfbb198d49b0
+  retrieved: true
+- type: source_file
+  path: 2.Image/Linux/customize.job.manager.sh
+  blob_sha: 2acb553529d1154f2f88a1d2c08ff65f29b7846d
+  retrieved: true
+- type: source_file
+  path: 2.Image/Linux/customize.job.processor.sh
+  blob_sha: c4b22f0b5bed7b08be2a32e796d25235e8bbaa83
+  retrieved: true

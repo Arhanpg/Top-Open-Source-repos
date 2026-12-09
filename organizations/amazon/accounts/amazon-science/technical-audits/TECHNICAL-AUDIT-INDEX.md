@@ -1,16 +1,19 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-08T08:06:19+00:00
+Updated: 2026-12-09T01:02:57+00:00
 
 ## Status counts
 
-- evidence_only: 137
+- evidence_only: 144
 - insufficient_evidence: 1
 
 ## Repository dossiers
 
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
+| ab-binding-eval-1239019873 | evidence_only | [ab-binding-eval-1239019873.md](ab-binding-eval-1239019873.md) | [ab-binding-eval-1239019873.yaml](ab-binding-eval-1239019873.yaml) |
+| abstractive-factual-tradeoff-612349945 | evidence_only | [abstractive-factual-tradeoff-612349945.md](abstractive-factual-tradeoff-612349945.md) | [abstractive-factual-tradeoff-612349945.yaml](abstractive-factual-tradeoff-612349945.yaml) |
+| acclaim-1196420669 | evidence_only | [acclaim-1196420669.md](acclaim-1196420669.md) | [acclaim-1196420669.yaml](acclaim-1196420669.yaml) |
 | adarec-1114901609 | evidence_only | [adarec-1114901609.md](adarec-1114901609.md) | [adarec-1114901609.yaml](adarec-1114901609.yaml) |
 | adaslot-845882750 | evidence_only | [adaslot-845882750.md](adaslot-845882750.md) | [adaslot-845882750.yaml](adaslot-845882750.yaml) |
 | agentoccam-894128209 | evidence_only | [agentoccam-894128209.md](agentoccam-894128209.md) | [agentoccam-894128209.yaml](agentoccam-894128209.yaml) |
@@ -149,3 +152,7 @@ Updated: 2026-12-08T08:06:19+00:00
 | tsfm-compression-1181250799 | evidence_only | [tsfm-compression-1181250799.md](tsfm-compression-1181250799.md) | [tsfm-compression-1181250799.yaml](tsfm-compression-1181250799.yaml) |
 | turbofuzzllm-974378731 | evidence_only | [turbofuzzllm-974378731.md](turbofuzzllm-974378731.md) | [turbofuzzllm-974378731.yaml](turbofuzzllm-974378731.yaml) |
 | vendster-1443721595 | evidence_only | [vendster-1443721595.md](vendster-1443721595.md) | [vendster-1443721595.yaml](vendster-1443721595.yaml) |
+| videolisa-891490994 | evidence_only | [videolisa-891490994.md](videolisa-891490994.md) | [videolisa-891490994.yaml](videolisa-891490994.yaml) |
+| vila-865638917 | evidence_only | [vila-865638917.md](vila-865638917.md) | [vila-865638917.yaml](vila-865638917.yaml) |
+| xplainrecommendation-1353867861 | evidence_only | [xplainrecommendation-1353867861.md](xplainrecommendation-1353867861.md) | [xplainrecommendation-1353867861.yaml](xplainrecommendation-1353867861.yaml) |
+| xrag-989250745 | evidence_only | [xrag-989250745.md](xrag-989250745.md) | [xrag-989250745.yaml](xrag-989250745.yaml) |

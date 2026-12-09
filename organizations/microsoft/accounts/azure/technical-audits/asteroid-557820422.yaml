@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:50:59+00:00'
+evidence_fingerprint: 66310c3c136ddc4de2c697b5ea86659c13764e6ea09a82021e4e08c1020f8ba7
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Asteroid
+  repository_id: 557820422
+  url: https://github.com/Azure/Asteroid
+  description: Accelerate clients' journey to the cloud
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-31T11:50:10Z'
+  stars: 10
+  readme_url: https://github.com/Azure/Asteroid/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e1ff57145d346e3014ce2db407ef91f659699201
+  manifest_paths:
+  - react-gh/package.json
+  source_files_inspected:
+  - react-gh/src/components/buttons/AlertClicked.tsx
+  - react-gh/src/components/buttons/ExplanationButton.tsx
+  - react-gh/src/components/Card.tsx
+  - react-gh/src/components/Chat.tsx
+  repository_tree:
+    status: captured
+    sha: a4b6839232904c4830e1eb1fc0c79bda6153f98a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**ASTEROID** - **A**zure**S**tart**T**ool**E**nabling**R**apid**O**nboarding**I**nsteadof**D**evastation'
+  why_used: Accelerate clients' journey to the cloud
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@fluentui/azure-themes'
+    - '@fluentui/example-data'
+    - '@fluentui/merge-styles'
+    - '@fluentui/react'
+    - '@fluentui/react-components'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/body-parser'
+    - '@types/estree'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-router'
+    - '@types/react-router-dom'
+    - gh-pages
+    - npm
+    - react
+    - react-code-blocks
+    - react-components
+    - react-dom
+    - react-router-dom
+    - react-scripts
+    - scheduler
+    - typescript
+    - web-vitals
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: react-gh/src/components/buttons/AlertClicked.tsx,
+    react-gh/src/components/buttons/ExplanationButton.tsx, react-gh/src/components/Card.tsx, react-gh/src/components/Chat.tsx'
+  setup_and_usage:
+  - 'Getting Started: To get started with the Asteroid tool, navigate to the Asteroid website.'
+  - 'Getting Started: Answer a few questions about your organization, while the tool decides for you the suitable
+    template in the background.'
+  - 'Getting Started: After the template selection, fine-tune the parameters and settings for each of the critical
+    design areas in the template. The user can adjust the parameters on-fly.'
+  - 'Getting Started: Review and deploy the configuration of the landing zone using either the List view or Code
+    view. The List view displays the configuration in a user-friendly format, while the Code view displays the configuration
+    in code format.'
+  - 'Getting Started: When you are all set and satisfied with the configuration of the landing zone, you can copy
+    the template and proceed to deployment!'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Asteroid/blob/main/README.md
+  path: README.md
+  blob_sha: e1ff57145d346e3014ce2db407ef91f659699201
+  retrieved: true
+- type: manifest
+  path: react-gh/package.json
+  blob_sha: d935ca20789218b016fb5390c65c28e6fdb36358
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 41969
+    HTML: 1721
+    CSS: 676
+- type: Git tree
+  status: captured
+  sha: a4b6839232904c4830e1eb1fc0c79bda6153f98a
+  truncated: false
+- type: source_file
+  path: react-gh/src/components/buttons/AlertClicked.tsx
+  blob_sha: f716507576003bda1774fa553996b784d0029a32
+  retrieved: true
+- type: source_file
+  path: react-gh/src/components/buttons/ExplanationButton.tsx
+  blob_sha: 47b819adad06a7b34bf50ffd5138c1c83d66bafd
+  retrieved: true
+- type: source_file
+  path: react-gh/src/components/Card.tsx
+  blob_sha: 1fc0defec10102901a03608dcc03e748a9b73fb0
+  retrieved: true
+- type: source_file
+  path: react-gh/src/components/Chat.tsx
+  blob_sha: 9ae77f692e0fbe6108bf78b5b6271464d2eca623
+  retrieved: true

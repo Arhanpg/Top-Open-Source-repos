@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-12-08T08:06:07+00:00
+Updated: 2026-12-09T01:02:53+00:00
 
 ## Status counts
 
-- evidence_only: 98
+- evidence_only: 105
 - insufficient_evidence: 1
 - manual_reviewed: 7
 
@@ -114,6 +114,13 @@ Updated: 2026-12-08T08:06:07+00:00
 | sample-cloudkit-privatedb-357361804 | evidence_only | [sample-cloudkit-privatedb-357361804.md](sample-cloudkit-privatedb-357361804.md) | [sample-cloudkit-privatedb-357361804.yaml](sample-cloudkit-privatedb-357361804.yaml) |
 | sample-cloudkit-privatedb-sync-357360636 | evidence_only | [sample-cloudkit-privatedb-sync-357360636.md](sample-cloudkit-privatedb-sync-357360636.md) | [sample-cloudkit-privatedb-sync-357360636.yaml](sample-cloudkit-privatedb-sync-357360636.yaml) |
 | sample-cloudkit-queries-357361500 | evidence_only | [sample-cloudkit-queries-357361500.md](sample-cloudkit-queries-357361500.md) | [sample-cloudkit-queries-357361500.yaml](sample-cloudkit-queries-357361500.yaml) |
+| sample-cloudkit-sharing-357361948 | evidence_only | [sample-cloudkit-sharing-357361948.md](sample-cloudkit-sharing-357361948.md) | [sample-cloudkit-sharing-357361948.yaml](sample-cloudkit-sharing-357361948.yaml) |
+| sample-cloudkit-sync-engine-639630574 | evidence_only | [sample-cloudkit-sync-engine-639630574.md](sample-cloudkit-sync-engine-639630574.md) | [sample-cloudkit-sync-engine-639630574.yaml](sample-cloudkit-sync-engine-639630574.yaml) |
+| sample-cloudkit-tooling-357362030 | evidence_only | [sample-cloudkit-tooling-357362030.md](sample-cloudkit-tooling-357362030.md) | [sample-cloudkit-tooling-357362030.yaml](sample-cloudkit-tooling-357362030.yaml) |
+| sample-cloudkit-zonesharing-491273896 | evidence_only | [sample-cloudkit-zonesharing-491273896.md](sample-cloudkit-zonesharing-491273896.md) | [sample-cloudkit-zonesharing-491273896.yaml](sample-cloudkit-zonesharing-491273896.yaml) |
+| sample-fbounds-safety-adoption-964381521 | evidence_only | [sample-fbounds-safety-adoption-964381521.md](sample-fbounds-safety-adoption-964381521.md) | [sample-fbounds-safety-adoption-964381521.yaml](sample-fbounds-safety-adoption-964381521.yaml) |
+| sample-food-truck-498435413 | evidence_only | [sample-food-truck-498435413.md](sample-food-truck-498435413.md) | [sample-food-truck-498435413.yaml](sample-food-truck-498435413.yaml) |
+| security-pcc-878036497 | evidence_only | [security-pcc-878036497.md](security-pcc-878036497.md) | [security-pcc-878036497.yaml](security-pcc-878036497.yaml) |
 | streamingsession-1159427075 | evidence_only | [streamingsession-1159427075.md](streamingsession-1159427075.md) | [streamingsession-1159427075.yaml](streamingsession-1159427075.yaml) |
 | swiftusd-1027849444 | evidence_only | [swiftusd-1027849444.md](swiftusd-1027849444.md) | [swiftusd-1027849444.yaml](swiftusd-1027849444.yaml) |
 | swiftusd-ast-answerer-1027849920 | evidence_only | [swiftusd-ast-answerer-1027849920.md](swiftusd-ast-answerer-1027849920.md) | [swiftusd-ast-answerer-1027849920.yaml](swiftusd-ast-answerer-1027849920.yaml) |

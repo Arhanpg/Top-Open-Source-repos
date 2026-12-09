@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:39:55+00:00'
+evidence_fingerprint: 2c70941be71cd72796e88c363bb923b773df84d5acd47ebab09942765974373b
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/cf-sample-app-nodejs
+  repository_id: 99003745
+  url: https://github.com/SAP-samples/cf-sample-app-nodejs
+  description: Introduction to Cloud Foundry app deployment and management concepts.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-06-05T07:47:32Z'
+  stars: 52
+  readme_url: https://github.com/SAP-samples/cf-sample-app-nodejs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3e6087589236c411da1d4fcce3fe4bb234247df0
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - server.js
+  - app/vcap_application.js
+  - app/vcap_services.js
+  - public/javascripts/ping.js
+  repository_tree:
+    status: captured
+    sha: b0dbf7021b9f771d509df5f3105f623ff19023cb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: status](https://api.reuse.software/badge/github.com/SAP-samples/cf-sample-app-nodejs)](https://api.reuse.software/info/github.com/SAP-samples/cf-sample-app-nodejs)
+  why_used: Introduction to Cloud Foundry app deployment and management concepts.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - CSS
+    - Pug
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - express
+    - jade
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: server.js, app/vcap_application.js,
+    app/vcap_services.js, public/javascripts/ping.js'
+  setup_and_usage:
+  - 'Getting started: Please see the instructions in the first tutorial in the group mentioned above,'
+  - 'Getting started: specifically [Download and Prepare App for Cloud Foundry'
+  - 'Getting started: Deployment](https://developers.sap.com/tutorials/cp-cf-dev-01-prepare-app.html).'
+  - 'Download and installation: See the instructions in the first tutorial of the group mentioned above.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/cf-sample-app-nodejs/blob/main/README.md
+  path: README.md
+  blob_sha: 3e6087589236c411da1d4fcce3fe4bb234247df0
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 343770134bfec60aecc8f56c566d469926840a29
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 212510
+    CSS: 8524
+    Pug: 6139
+    JavaScript: 3320
+- type: Git tree
+  status: captured
+  sha: b0dbf7021b9f771d509df5f3105f623ff19023cb
+  truncated: false
+- type: source_file
+  path: server.js
+  blob_sha: d8fabbe0c9cd96e0bd87d30af3ec4a1261f9b62c
+  retrieved: true
+- type: source_file
+  path: app/vcap_application.js
+  blob_sha: 520ba2a4da0128c2f85dbd890fb66c9920d1efc4
+  retrieved: true
+- type: source_file
+  path: app/vcap_services.js
+  blob_sha: 638482b9f6513917680d2ef90716c8fb5643927f
+  retrieved: true
+- type: source_file
+  path: public/javascripts/ping.js
+  blob_sha: e05fbfd89d1cf19f6713ecd4996b146327791682
+  retrieved: true

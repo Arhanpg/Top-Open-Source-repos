@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-08T08:06:07+00:00
+Updated: 2026-12-09T01:02:51+00:00
 
 ## Status counts
 
-- evidence_only: 139
+- evidence_only: 146
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -144,6 +144,13 @@ Updated: 2026-12-08T08:06:07+00:00
 | aws-serverless-sns-forwarder-143762022 | evidence_only | [aws-serverless-sns-forwarder-143762022.md](aws-serverless-sns-forwarder-143762022.md) | [aws-serverless-sns-forwarder-143762022.yaml](aws-serverless-sns-forwarder-143762022.yaml) |
 | aws-serverless-sqs-event-source-123649054 | evidence_only | [aws-serverless-sqs-event-source-123649054.md](aws-serverless-sqs-event-source-123649054.md) | [aws-serverless-sqs-event-source-123649054.yaml](aws-serverless-sqs-event-source-123649054.yaml) |
 | aws-serverlessrepo-python-149186606 | evidence_only | [aws-serverlessrepo-python-149186606.md](aws-serverlessrepo-python-149186606.md) | [aws-serverlessrepo-python-149186606.yaml](aws-serverlessrepo-python-149186606.yaml) |
+| aws-service-catalog-react-components-144338499 | evidence_only | [aws-service-catalog-react-components-144338499.md](aws-service-catalog-react-components-144338499.md) | [aws-service-catalog-react-components-144338499.yaml](aws-service-catalog-react-components-144338499.yaml) |
+| aws-service-catalog-validation-pipeline-100980286 | evidence_only | [aws-service-catalog-validation-pipeline-100980286.md](aws-service-catalog-validation-pipeline-100980286.md) | [aws-service-catalog-validation-pipeline-100980286.yaml](aws-service-catalog-validation-pipeline-100980286.yaml) |
+| aws-service-operator-148194083 | evidence_only | [aws-service-operator-148194083.md](aws-service-operator-148194083.md) | [aws-service-operator-148194083.yaml](aws-service-operator-148194083.yaml) |
+| aws-servicebroker-athena-111019659 | evidence_only | [aws-servicebroker-athena-111019659.md](aws-servicebroker-athena-111019659.md) | [aws-servicebroker-athena-111019659.yaml](aws-servicebroker-athena-111019659.yaml) |
+| aws-servicebroker-dynamodb-111018563 | evidence_only | [aws-servicebroker-dynamodb-111018563.md](aws-servicebroker-dynamodb-111018563.md) | [aws-servicebroker-dynamodb-111018563.yaml](aws-servicebroker-dynamodb-111018563.yaml) |
+| aws-servicebroker-elasticache-111018685 | evidence_only | [aws-servicebroker-elasticache-111018685.md](aws-servicebroker-elasticache-111018685.md) | [aws-servicebroker-elasticache-111018685.yaml](aws-servicebroker-elasticache-111018685.yaml) |
+| aws-servicebroker-emr-111018881 | evidence_only | [aws-servicebroker-emr-111018881.md](aws-servicebroker-emr-111018881.md) | [aws-servicebroker-emr-111018881.yaml](aws-servicebroker-emr-111018881.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |

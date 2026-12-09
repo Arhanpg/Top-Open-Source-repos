@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:53:07+00:00'
+evidence_fingerprint: 059f70bf49bc9f30096fb68d29f9b5c9df16e5eee567508cbb7e3831677502cc
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/ab-binding-eval
+  repository_id: 1239019873
+  url: https://github.com/amazon-science/ab-binding-eval
+  description: Code to support "A Systematic Evaluation Framework for Universal Antibody–Antigen Binding Affinity
+    Prediction and Candidate Recommendation"
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-24T23:23:36Z'
+  stars: 3
+  readme_url: https://github.com/amazon-science/ab-binding-eval/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 002f583e6b379a59135dff3a62332e64c3717aa4
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - data/sample_alphabind_pairs.py
+  - evaluation_src/graphinity_ft/dataset_alphabind_sample.py
+  - evaluation_src/graphinity_ft/egnn.py
+  - evaluation_src/graphinity_ft/egnn_model_alphabind.py
+  repository_tree:
+    status: captured
+    sha: 9dc0236b9d9c9872fc620be29f73ce8b21a24f02
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the training code for **MochiBind** and the evaluation framework used to benchmark
+    baseline models for **antigen–antibody binding affinity prediction**, including **Graphinity**, **GeoDock**,
+    and **Boltz2**. For details, refer to publication: A Systematic Evaluation Framework for Universal Antibody–Antigen
+    Binding Affinity Prediction and Candidate Recommendation.'
+  why_used: Code to support "A Systematic Evaluation Framework for Universal Antibody–Antigen Binding Affinity Prediction
+    and Candidate Recommendation"
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - biopython
+    - boto3
+    - ipykernel
+    - joblib
+    - jupyter
+    - matplotlib
+    - numpy
+    - pandas
+    - pytorch-lightning
+    - scipy
+    - statsmodels
+    - torch
+    - tqdm
+    - transformers
+    - trueskill
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data/sample_alphabind_pairs.py,
+    evaluation_src/graphinity_ft/dataset_alphabind_sample.py, evaluation_src/graphinity_ft/egnn.py, evaluation_src/graphinity_ft/egnn_model_alphabind.py'
+  setup_and_usage:
+  - 'Installation and First Run: Create a clean Python environment, then install the core MochiBind requirements:'
+  - 'Installation and First Run: conda create -n mochibind python=3.10'
+  - 'Installation and First Run: conda activate mochibind'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/ab-binding-eval/blob/main/README.md
+  path: README.md
+  blob_sha: 002f583e6b379a59135dff3a62332e64c3717aa4
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 8fdd170bb3600149d275e9008eb9c8441ebdb88d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 82704
+    Jupyter Notebook: 62670
+- type: Git tree
+  status: captured
+  sha: 9dc0236b9d9c9872fc620be29f73ce8b21a24f02
+  truncated: false
+- type: source_file
+  path: data/sample_alphabind_pairs.py
+  blob_sha: 1d735b716cebb807c3e2971ebd9c276097e763d5
+  retrieved: true
+- type: source_file
+  path: evaluation_src/graphinity_ft/dataset_alphabind_sample.py
+  blob_sha: e35f92483c1d43658f8dd20e574896218a1b3fb3
+  retrieved: true
+- type: source_file
+  path: evaluation_src/graphinity_ft/egnn.py
+  blob_sha: 2c836ee63d463dc4148f97349083729fe0f85db4
+  retrieved: true
+- type: source_file
+  path: evaluation_src/graphinity_ft/egnn_model_alphabind.py
+  blob_sha: 66f4e12ee2441505ef71cf7ed27b852156d28f53
+  retrieved: true

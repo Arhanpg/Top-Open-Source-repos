@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:33:20+00:00
+- Generated: 2026-12-09T00:47:57+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml, cf-java-logging-support-bom/pom.xml, cf-java-logging-support-core/pom.xml, cf-java-logging-support-log4j2/pom.xml, cf-java-logging-support-logback/pom.xml, cf-java-logging-support-opentelemetry-agent-extension/pom.xml
 - Sampled source files: cf-java-logging-support-core/src/main/java/com/sap/hcp/cf/logging/common/converter/LineWriter.java, cf-java-logging-support-core/src/main/java/com/sap/hcp/cf/logging/common/converter/StacktraceLines.java, cf-java-logging-support-core/src/main/java/com/sap/hcp/cf/logging/common/customfields/CustomField.java, cf-java-logging-support-core/src/main/java/com/sap/hcp/cf/logging/common/Defaults.java
 - Git tree state: captured
-- Evidence fingerprint: 295a28cd9d4ea61157889f6e4cc7886ab8f3314473d3870c843b5a067f62aa6d
+- Evidence fingerprint: a86e559a8a8a20cbd6db4553e5842a668c8a3465595fa11cd28effb82354852a
 
 ## Unverified / unknown
 

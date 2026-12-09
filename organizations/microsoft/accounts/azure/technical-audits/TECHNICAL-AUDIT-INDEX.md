@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-08T08:06:17+00:00
+Updated: 2026-12-09T01:02:46+00:00
 
 ## Status counts
 
-- evidence_only: 96
+- evidence_only: 103
 
 ## Repository dossiers
 
@@ -88,8 +88,10 @@ Updated: 2026-12-08T08:06:17+00:00
 | application-gateway-for-containers-migration-utility-1117786435 | evidence_only | [application-gateway-for-containers-migration-utility-1117786435.md](application-gateway-for-containers-migration-utility-1117786435.md) | [application-gateway-for-containers-migration-utility-1117786435.yaml](application-gateway-for-containers-migration-utility-1117786435.yaml) |
 | appservice-95590642 | evidence_only | [appservice-95590642.md](appservice-95590642.md) | [appservice-95590642.yaml](appservice-95590642.yaml) |
 | arcenabledserversgrouppolicy-427117222 | evidence_only | [arcenabledserversgrouppolicy-427117222.md](arcenabledserversgrouppolicy-427117222.md) | [arcenabledserversgrouppolicy-427117222.yaml](arcenabledserversgrouppolicy-427117222.yaml) |
+| archivefeaturesupport-428270611 | evidence_only | [archivefeaturesupport-428270611.md](archivefeaturesupport-428270611.md) | [archivefeaturesupport-428270611.yaml](archivefeaturesupport-428270611.yaml) |
 | arconavs-426987093 | evidence_only | [arconavs-426987093.md](arconavs-426987093.md) | [arconavs-426987093.yaml](arconavs-426987093.yaml) |
 | arconavsinternal-565854443 | evidence_only | [arconavsinternal-565854443.md](arconavsinternal-565854443.md) | [arconavsinternal-565854443.yaml](arconavsinternal-565854443.yaml) |
+| arcresourcebridge-523905994 | evidence_only | [arcresourcebridge-523905994.md](arcresourcebridge-523905994.md) | [arcresourcebridge-523905994.yaml](arcresourcebridge-523905994.yaml) |
 | arm-private-deployment-383427875 | evidence_only | [arm-private-deployment-383427875.md](arm-private-deployment-383427875.md) | [arm-private-deployment-383427875.yaml](arm-private-deployment-383427875.yaml) |
 | armtemplates-238561155 | evidence_only | [armtemplates-238561155.md](armtemplates-238561155.md) | [armtemplates-238561155.yaml](armtemplates-238561155.yaml) |
 | aro-hcp-753101648 | evidence_only | [aro-hcp-753101648.md](aro-hcp-753101648.md) | [aro-hcp-753101648.yaml](aro-hcp-753101648.yaml) |
@@ -97,9 +99,14 @@ Updated: 2026-12-08T08:06:17+00:00
 | aro-rp-224878780 | evidence_only | [aro-rp-224878780.md](aro-rp-224878780.md) | [aro-rp-224878780.yaml](aro-rp-224878780.yaml) |
 | aro-tools-899771273 | evidence_only | [aro-tools-899771273.md](aro-tools-899771273.md) | [aro-tools-899771273.yaml](aro-tools-899771273.yaml) |
 | aropbmmpubsec-421061849 | evidence_only | [aropbmmpubsec-421061849.md](aropbmmpubsec-421061849.md) | [aropbmmpubsec-421061849.yaml](aropbmmpubsec-421061849.yaml) |
+| artistanywhere-690098315 | evidence_only | [artistanywhere-690098315.md](artistanywhere-690098315.md) | [artistanywhere-690098315.yaml](artistanywhere-690098315.yaml) |
 | asc-go-libs-408366494 | evidence_only | [asc-go-libs-408366494.md](asc-go-libs-408366494.md) | [asc-go-libs-408366494.yaml](asc-go-libs-408366494.yaml) |
 | ase-automation-for-ap5gc-742141381 | evidence_only | [ase-automation-for-ap5gc-742141381.md](ase-automation-for-ap5gc-742141381.md) | [ase-automation-for-ap5gc-742141381.yaml](ase-automation-for-ap5gc-742141381.yaml) |
 | asemigrationhelper-881263507 | evidence_only | [asemigrationhelper-881263507.md](asemigrationhelper-881263507.md) | [asemigrationhelper-881263507.yaml](asemigrationhelper-881263507.yaml) |
+| asteroid-557820422 | evidence_only | [asteroid-557820422.md](asteroid-557820422.md) | [asteroid-557820422.yaml](asteroid-557820422.yaml) |
+| atuniverse-152293606 | evidence_only | [atuniverse-152293606.md](atuniverse-152293606.md) | [atuniverse-152293606.yaml](atuniverse-152293606.yaml) |
+| automl-distributed-training-for-tabular-595350916 | evidence_only | [automl-distributed-training-for-tabular-595350916.md](automl-distributed-training-for-tabular-595350916.md) | [automl-distributed-training-for-tabular-595350916.yaml](automl-distributed-training-for-tabular-595350916.yaml) |
+| automl-vnext-preview-346187817 | evidence_only | [automl-vnext-preview-346187817.md](automl-vnext-preview-346187817.md) | [automl-vnext-preview-346187817.yaml](automl-vnext-preview-346187817.yaml) |
 | avdsessionhostreplacer-741428486 | evidence_only | [avdsessionhostreplacer-741428486.md](avdsessionhostreplacer-741428486.md) | [avdsessionhostreplacer-741428486.yaml](avdsessionhostreplacer-741428486.yaml) |
 | aznfs-mount-582305699 | evidence_only | [aznfs-mount-582305699.md](aznfs-mount-582305699.md) | [aznfs-mount-582305699.yaml](aznfs-mount-582305699.yaml) |
 | azsmb-mount-1365298701 | evidence_only | [azsmb-mount-1365298701.md](azsmb-mount-1365298701.md) | [azsmb-mount-1365298701.yaml](azsmb-mount-1365298701.yaml) |

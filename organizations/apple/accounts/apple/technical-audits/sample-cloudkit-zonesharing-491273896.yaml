@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:50:27+00:00'
+evidence_fingerprint: 68645302c16d4a7f8ba90c4129ab152f072f073d1fee9d292e81f1682c3d9306
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/sample-cloudkit-zonesharing
+  repository_id: 491273896
+  url: https://github.com/apple/sample-cloudkit-zonesharing
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-13T21:53:34Z'
+  stars: 59
+  readme_url: https://github.com/apple/sample-cloudkit-zonesharing/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 23d0cc25864864ef3681d5218b4667c9560969b2
+  manifest_paths: []
+  source_files_inspected:
+  - ZoneSharing/App/AppDelegate.swift
+  - ZoneSharing/App/Config.swift
+  - ZoneSharing/App/SceneDelegate.swift
+  - ZoneSharing/Models/Contact.swift
+  repository_tree:
+    status: captured
+    sha: 67bb58a6c1379472927c86954665911fec5fb3a7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project demonstrates sharing CloudKit records across user accounts with the zone sharing model,
+    as opposed to the hierarchical model used by the other CloudKit Sharing sample project here. This project extends
+    the Sharing sample by organizing Contacts into groups using CloudKit Record Zones, and implements sharing those
+    zones with other users. Participating users will have access to any Contact record in that zone.
+  why_used: This project demonstrates sharing CloudKit records across user accounts with the zone sharing model,
+    as opposed to the hierarchical model used by the other CloudKit Sharing sample project here. This project extends
+    the Sharing sample by organizing Contacts into groups using CloudKit Record Zones, and implements sharing those
+    zones with other users. Participating users will have access to any Contact record in that zone.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ZoneSharing/App/AppDelegate.swift,
+    ZoneSharing/App/Config.swift, ZoneSharing/App/SceneDelegate.swift, ZoneSharing/Models/Contact.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/sample-cloudkit-zonesharing/blob/main/README.md
+  path: README.md
+  blob_sha: 23d0cc25864864ef3681d5218b4667c9560969b2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 23682
+- type: Git tree
+  status: captured
+  sha: 67bb58a6c1379472927c86954665911fec5fb3a7
+  truncated: false
+- type: source_file
+  path: ZoneSharing/App/AppDelegate.swift
+  blob_sha: 578a16db65d20abceed9eb6df836681a78811bc8
+  retrieved: true
+- type: source_file
+  path: ZoneSharing/App/Config.swift
+  blob_sha: 57b6c68c559ec64550f1ebff35558cdca9d8a1f5
+  retrieved: true
+- type: source_file
+  path: ZoneSharing/App/SceneDelegate.swift
+  blob_sha: 4717b91767dc779394fbad0edd5732ed2af48ebe
+  retrieved: true
+- type: source_file
+  path: ZoneSharing/Models/Contact.swift
+  blob_sha: 3507fca33b09760f11dc55d6c6ecf443633c3700
+  retrieved: true

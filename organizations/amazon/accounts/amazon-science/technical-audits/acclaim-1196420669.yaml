@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T01:00:52+00:00'
+evidence_fingerprint: 5e791947cd8b6906d1bdc0c3ed4122fc87f241458a93e05a0be5a9e9f07a0025
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/acclaim
+  repository_id: 1196420669
+  url: https://github.com/amazon-science/acclaim
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-14T01:17:15Z'
+  stars: 8
+  readme_url: https://github.com/amazon-science/acclaim/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7b55a683596cf288f912364687a1c7b9f2b0a50e
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - src/compiler_agent/agent.py
+  - src/compiler_agent/analysis.py
+  - src/compiler_agent/clang_tools.py
+  - src/compiler_agent/level_agents.py
+  repository_tree:
+    status: captured
+    sha: 4f4080993ca1aa6be497c944e658d3540f8df669
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'CompilerAgent is a multi-agent system for producing optimized low-level code by combining LLM-based
+    optimization with traditional compilers. The current implementation focuses on the CPU use case: the input is
+    a C source code file and the output is an x86 assembly file (that can easily be converted to a binary by an
+    assembler). The architecture involves 5 agents. First, a planning agent that chooses which levels of abstraction
+    (source, IR, assembly) should be optimized. Next, three level-specific agents (one for each level) that perform
+    optimization at the given level. Finally, a testing agent runs the produced code to generate feedback about
+    correctness and performance.'
+  why_used: 'CompilerAgent is a multi-agent system for producing optimized low-level code by combining LLM-based
+    optimization with traditional compilers. The current implementation focuses on the CPU use case: the input is
+    a C source code file and the output is an x86 assembly file (that can easily be converted to a binary by an
+    assembler). The architecture involves 5 agents. First, a planning agent that chooses which levels of abstraction
+    (source, IR, assembly) should be optimized. Next, three level-specific agents (one for each level) that perform
+    optimization at the given level. Finally, a testing agent runs the produced code to generate feedback about
+    correctness and performance.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - clang
+    - dotenv
+    - iniconfig
+    - litellm
+    - matplotlib
+    - mypy
+    - mypy-extensions
+    - packaging
+    - pluggy
+    - pygments
+    - pytest
+    - scipy
+    - strands-agents
+    - strands-agents-tools
+    - tabulate
+    - typing-extensions
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/compiler_agent/agent.py,
+    src/compiler_agent/analysis.py, src/compiler_agent/clang_tools.py, src/compiler_agent/level_agents.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/acclaim/blob/main/README.md
+  path: README.md
+  blob_sha: 7b55a683596cf288f912364687a1c7b9f2b0a50e
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 3f51903bf5e6f5818c29e4f86eb18d5b84e8a07e
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 9edad2e8ef460b96c545ad3c039b4607de2320b4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 66984
+    Shell: 3312
+- type: Git tree
+  status: captured
+  sha: 4f4080993ca1aa6be497c944e658d3540f8df669
+  truncated: false
+- type: source_file
+  path: src/compiler_agent/agent.py
+  blob_sha: daa3568444b2be949ae7134bbf21a0e8046b7674
+  retrieved: true
+- type: source_file
+  path: src/compiler_agent/analysis.py
+  blob_sha: ac0512fc01873236ae2aa167e67c0cf097029168
+  retrieved: true
+- type: source_file
+  path: src/compiler_agent/clang_tools.py
+  blob_sha: 328832b17c6563bdf80a65659a9ff2c975aa87cb
+  retrieved: true
+- type: source_file
+  path: src/compiler_agent/level_agents.py
+  blob_sha: 712f0bba27f2ed6a16e75c0d7c609677a378998c
+  retrieved: true

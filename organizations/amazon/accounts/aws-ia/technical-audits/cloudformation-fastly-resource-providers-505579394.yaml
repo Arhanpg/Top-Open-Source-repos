@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T01:01:16+00:00'
+evidence_fingerprint: ebd66f9a8fe0782eba3214a89aace19477fd5b05ab7a3860a6be8d581fc57886
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cloudformation-fastly-resource-providers
+  repository_id: 505579394
+  url: https://github.com/aws-ia/cloudformation-fastly-resource-providers
+  description: Fastly CFN Registry resource
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-18T15:28:50Z'
+  stars: 2
+  readme_url: https://github.com/aws-ia/cloudformation-fastly-resource-providers/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ec517e5e22b76ef1d2272c1252485c4612bcc773
+  manifest_paths:
+  - package.json
+  - Fastly-Common/package.json
+  - Fastly-Dictionary-Dictionary/package.json
+  - Fastly-Dictionary-DictionaryItem/package.json
+  - Fastly-Logging-S3/package.json
+  - Fastly-Logging-Splunk/package.json
+  source_files_inspected:
+  - Fastly-Common/src/abstract-base-resource.test.ts
+  - Fastly-Common/src/abstract-base-resource.ts
+  - Fastly-Common/src/abstract-fastly-resource.test.ts
+  - Fastly-Common/src/abstract-fastly-resource.ts
+  repository_tree:
+    status: captured
+    sha: c017de7c263a30e92fe17fa6bca13c3d10a0fceb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This collection of [AWS CloudFormation resource types][1] allow Fastly to be controlled using [AWS CloudFormation][2].
+  why_used: Fastly CFN Registry resource
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@amazon-web-services-cloudformation/cloudformation-cli-typescript-lib'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/snowflake-sdk'
+    - aws-sdk
+    - class-transformer
+    - fastly
+    - jest
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Fastly-Common/src/abstract-base-resource.test.ts,
+    Fastly-Common/src/abstract-base-resource.ts, Fastly-Common/src/abstract-fastly-resource.test.ts, Fastly-Common/src/abstract-fastly-resource.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cloudformation-fastly-resource-providers/blob/main/README.md
+  path: README.md
+  blob_sha: ec517e5e22b76ef1d2272c1252485c4612bcc773
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ce97e895cd304fcc0be2a80bd506d173739ad550
+  retrieved: true
+- type: manifest
+  path: Fastly-Common/package.json
+  blob_sha: de1083de4fccdae4491d7177e4d6cd18dd188fc3
+  retrieved: true
+- type: manifest
+  path: Fastly-Dictionary-Dictionary/package.json
+  blob_sha: 60d6bb56369723123c28e33b5d82c142eaa943b5
+  retrieved: true
+- type: manifest
+  path: Fastly-Dictionary-DictionaryItem/package.json
+  blob_sha: 30feaec83a67458f47b9515ac8331edc14e134b2
+  retrieved: true
+- type: manifest
+  path: Fastly-Logging-S3/package.json
+  blob_sha: af61f9afd2f79b437c20bd8e2e542958a95882ad
+  retrieved: true
+- type: manifest
+  path: Fastly-Logging-Splunk/package.json
+  blob_sha: df6c2ff648466b061b41f30de980f5e82ad41e27
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 181184
+    Shell: 30960
+    Python: 1929
+    JavaScript: 232
+- type: Git tree
+  status: captured
+  sha: c017de7c263a30e92fe17fa6bca13c3d10a0fceb
+  truncated: false
+- type: source_file
+  path: Fastly-Common/src/abstract-base-resource.test.ts
+  blob_sha: b719230771557297466eacd1f95ca5408e0644b8
+  retrieved: true
+- type: source_file
+  path: Fastly-Common/src/abstract-base-resource.ts
+  blob_sha: fe43982b9c8a48ca2ccb4762c13f3c703c3cbc2b
+  retrieved: true
+- type: source_file
+  path: Fastly-Common/src/abstract-fastly-resource.test.ts
+  blob_sha: e5bb2ac9c9ce12aa358a9189ac01a569972978f7
+  retrieved: true
+- type: source_file
+  path: Fastly-Common/src/abstract-fastly-resource.ts
+  blob_sha: 28bbe7110d3071409a89ac042ca7dbb849f3b38c
+  retrieved: true

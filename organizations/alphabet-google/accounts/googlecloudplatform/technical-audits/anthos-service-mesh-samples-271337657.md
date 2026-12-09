@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:19:10+00:00
+- Generated: 2026-12-09T00:40:36+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: docs/helloserver/loadgen/Dockerfile, docs/helloserver/loadgen/requirements.txt, docs/helloserver/server/Dockerfile
 - Sampled source files: demos/asm-mcp-multi-clusters/terraform/lab_materials/vars.sh, demos/asm-mcp-multi-clusters/terraform/sh/prepare-lab.sh
 - Git tree state: captured
-- Evidence fingerprint: 003fb97f51d54bdb04fc6dc8e87770a8643b2a7cbda994a5349c9e475e879eab
+- Evidence fingerprint: a917efbfb01f24ad77fe909d793c53903e6bc0eaab28a08a721896c979a76bdd
 
 ## Unverified / unknown
 

@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T01:00:21+00:00'
+evidence_fingerprint: 9c3fd4b2f95d520d463c777d829152d8fb59fc7bf6b1c639ebb385b469ac85e5
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/QMUI_Android
+  repository_id: 88970564
+  url: https://github.com/Tencent/QMUI_Android
+  description: 提高 Android UI 开发效率的 UI 库
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-05T06:18:02Z'
+  stars: 14473
+  readme_url: https://github.com/Tencent/QMUI_Android/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a7d1de701e0686cf85185b5a125c0b4e1a3d31de
+  manifest_paths:
+  - build.gradle.kts
+  - arch-annotation/build.gradle.kts
+  - arch-compiler/build.gradle.kts
+  - arch/build.gradle.kts
+  - compiler/build.gradle.kts
+  - compose-core/build.gradle.kts
+  source_files_inspected:
+  - arch-annotation/src/main/java/com/qmuiteam/qmui/arch/annotation/ActivityScheme.java
+  - arch-annotation/src/main/java/com/qmuiteam/qmui/arch/annotation/FragmentContainerParam.java
+  - arch-annotation/src/main/java/com/qmuiteam/qmui/arch/annotation/FragmentScheme.java
+  - arch-annotation/src/main/java/com/qmuiteam/qmui/arch/annotation/LatestVisitRecord.java
+  repository_tree:
+    status: captured
+    sha: 20c7ef5553583e8a595c2bf88bc6dd73db6e1fdb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: QMUI Android 的设计目的是用于辅助快速搭建一个具备基本设计还原效果的 Android 项目，同时利用自身提供的丰富控件及兼容处理，让开发者能专注于业务需求而无需耗费精力在基础代码的设计上。不管是新项目的创建，或是已有项目的维护，均可使开发效率和项目质量得到大幅度提升。
+  why_used: 提高 Android UI 开发效率的 UI 库
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Kotlin
+    - HTML
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: arch-annotation/src/main/java/com/qmuiteam/qmui/arch/annotation/ActivityScheme.java,
+    arch-annotation/src/main/java/com/qmuiteam/qmui/arch/annotation/FragmentContainerParam.java, arch-annotation/src/main/java/com/qmuiteam/qmui/arch/annotation/FragmentScheme.java,
+    arch-annotation/src/main/java/com/qmuiteam/qmui/arch/annotation/LatestVisitRecord.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/QMUI_Android/blob/master/README.md
+  path: README.md
+  blob_sha: a7d1de701e0686cf85185b5a125c0b4e1a3d31de
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: e5fcb871d707427ed061810e59162f928adabb2b
+  retrieved: true
+- type: manifest
+  path: arch-annotation/build.gradle.kts
+  blob_sha: e57f392df4875162e0292b75fca442d59812e07a
+  retrieved: true
+- type: manifest
+  path: arch-compiler/build.gradle.kts
+  blob_sha: da860209d8f01d19efbf395da7d7e330dc5af368
+  retrieved: true
+- type: manifest
+  path: arch/build.gradle.kts
+  blob_sha: 6b9782c83184b3d2ada46f3ad4ebfb2f747f445d
+  retrieved: true
+- type: manifest
+  path: compiler/build.gradle.kts
+  blob_sha: 4dc88e87802a885412a6c68550dde66efa76ad8e
+  retrieved: true
+- type: manifest
+  path: compose-core/build.gradle.kts
+  blob_sha: f90b7725ec7923496d5cea0a168fc6e1e4d76eb6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 3007289
+    Kotlin: 664558
+    HTML: 2971
+    JavaScript: 2887
+    Shell: 1483
+- type: Git tree
+  status: captured
+  sha: 20c7ef5553583e8a595c2bf88bc6dd73db6e1fdb
+  truncated: false
+- type: source_file
+  path: arch-annotation/src/main/java/com/qmuiteam/qmui/arch/annotation/ActivityScheme.java
+  blob_sha: d02da91b3079b9038cf27d334eb3a80f80c52492
+  retrieved: true
+- type: source_file
+  path: arch-annotation/src/main/java/com/qmuiteam/qmui/arch/annotation/FragmentContainerParam.java
+  blob_sha: 2f16df2b376457128043270b5881c17fc5cc3ec9
+  retrieved: true
+- type: source_file
+  path: arch-annotation/src/main/java/com/qmuiteam/qmui/arch/annotation/FragmentScheme.java
+  blob_sha: 61e105dc86aeaccbafde41f1b6485e442a695c33
+  retrieved: true
+- type: source_file
+  path: arch-annotation/src/main/java/com/qmuiteam/qmui/arch/annotation/LatestVisitRecord.java
+  blob_sha: 03b36a009dd8c71e296e5406609f5eb8953b1476
+  retrieved: true

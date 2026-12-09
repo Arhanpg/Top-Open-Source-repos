@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-08T08:06:14+00:00
+Updated: 2026-12-09T01:02:50+00:00
 
 ## Status counts
 
-- evidence_only: 99
+- evidence_only: 105
 
 ## Repository dossiers
 
@@ -107,5 +107,11 @@ Updated: 2026-12-08T08:06:14+00:00
 | cf-autoscaler-custom-metrics-mtls-613476609 | evidence_only | [cf-autoscaler-custom-metrics-mtls-613476609.md](cf-autoscaler-custom-metrics-mtls-613476609.md) | [cf-autoscaler-custom-metrics-mtls-613476609.yaml](cf-autoscaler-custom-metrics-mtls-613476609.yaml) |
 | cf-mta-examples-224717257 | evidence_only | [cf-mta-examples-224717257.md](cf-mta-examples-224717257.md) | [cf-mta-examples-224717257.yaml](cf-mta-examples-224717257.yaml) |
 | cf-routing-samples-456621446 | evidence_only | [cf-routing-samples-456621446.md](cf-routing-samples-456621446.md) | [cf-routing-samples-456621446.yaml](cf-routing-samples-456621446.yaml) |
+| cf-sample-app-nodejs-99003745 | evidence_only | [cf-sample-app-nodejs-99003745.md](cf-sample-app-nodejs-99003745.md) | [cf-sample-app-nodejs-99003745.yaml](cf-sample-app-nodejs-99003745.yaml) |
+| cloud-abap-rap-265066428 | evidence_only | [cloud-abap-rap-265066428.md](cloud-abap-rap-265066428.md) | [cloud-abap-rap-265066428.yaml](cloud-abap-rap-265066428.yaml) |
+| cloud-alm-api-examples-381765857 | evidence_only | [cloud-alm-api-examples-381765857.md](cloud-alm-api-examples-381765857.md) | [cloud-alm-api-examples-381765857.yaml](cloud-alm-api-examples-381765857.yaml) |
+| cloud-btp-cli-api-codejam-477784554 | evidence_only | [cloud-btp-cli-api-codejam-477784554.md](cloud-btp-cli-api-codejam-477784554.md) | [cloud-btp-cli-api-codejam-477784554.yaml](cloud-btp-cli-api-codejam-477784554.yaml) |
+| cloud-cap-hana-swapi-317608315 | evidence_only | [cloud-cap-hana-swapi-317608315.md](cloud-cap-hana-swapi-317608315.md) | [cloud-cap-hana-swapi-317608315.yaml](cloud-cap-hana-swapi-317608315.yaml) |
+| cloud-cap-samples-java-260284970 | evidence_only | [cloud-cap-samples-java-260284970.md](cloud-cap-samples-java-260284970.md) | [cloud-cap-samples-java-260284970.yaml](cloud-cap-samples-java-260284970.yaml) |
 | github-464904570 | evidence_only | [github-464904570.md](github-464904570.md) | [github-464904570.yaml](github-464904570.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

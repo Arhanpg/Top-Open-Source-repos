@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:41:07+00:00'
+evidence_fingerprint: b0f3f64c27ac24acf2bc7594602b0cd38c8dff98a2e0e7c154c64ce0b1f7a4d3
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/custom-resource-helper
+  repository_id: 169458597
+  url: https://github.com/aws-cloudformation/custom-resource-helper
+  description: Simplify best practice Custom Resource creation, sending responses to CloudFormation and providing
+    exception, timeout trapping, and detailed configurable logging.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-29T19:55:04Z'
+  stars: 382
+  readme_url: https://github.com/aws-cloudformation/custom-resource-helper/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eae5ce92606a263cd3579de1e5a165f4e014f029
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - crhelper/__init__.py
+  - crhelper/log_helper.py
+  - crhelper/resource_helper.py
+  - crhelper/utils.py
+  repository_tree:
+    status: captured
+    sha: 6722898be959afd45d5f276b8011551d681ca2b2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Simplify best practice Custom Resource creation, sending responses to CloudFormation and providing exception,
+    timeout trapping, and detailed configurable logging.
+  why_used: Simplify best practice Custom Resource creation, sending responses to CloudFormation and providing exception,
+    timeout trapping, and detailed configurable logging.
+  core_features:
+  - name: Dead simple to use, reduces the complexity of writing a CloudFormation custom resource
+    description: Dead simple to use, reduces the complexity of writing a CloudFormation custom resource
+    evidence:
+    - README.md#Features
+  - name: Guarantees that CloudFormation will get a response even if an exception is raised
+    description: Guarantees that CloudFormation will get a response even if an exception is raised
+    evidence:
+    - README.md#Features
+  - name: Returns meaningful errors to CloudFormation Stack events in the case of a failure
+    description: Returns meaningful errors to CloudFormation Stack events in the case of a failure
+    evidence:
+    - README.md#Features
+  - name: Polling enables run times longer than the lambda 15 minute limit
+    description: Polling enables run times longer than the lambda 15 minute limit
+    evidence:
+    - README.md#Features
+  - name: JSON logging that includes request id's, stack id's and request type to assist in tracing logs relevant
+      to a
+    description: JSON logging that includes request id's, stack id's and request type to assist in tracing logs
+      relevant to a
+    evidence:
+    - README.md#Features
+  - name: Catches function timeouts and sends CloudFormation a failure response
+    description: Catches function timeouts and sends CloudFormation a failure response
+    evidence:
+    - README.md#Features
+  - name: Static typing (mypy) compatible
+    description: Static typing (mypy) compatible
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: crhelper/__init__.py,
+    crhelper/log_helper.py, crhelper/resource_helper.py, crhelper/utils.py'
+  setup_and_usage:
+  - 'Installation: Install into the root folder of your lambda function'
+  - 'Installation: cd my-lambda-function/'
+  - 'Installation: pip install crhelper -t .'
+  - 'Example Usage: This blog covers usage in more detail.'
+  - 'Example Usage: from __future__ import print_function'
+  - 'Example Usage: from crhelper import CfnResource'
+  - 'Example Usage: logger = logging.getLogger(__name__)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/custom-resource-helper/blob/main/README.md
+  path: README.md
+  blob_sha: eae5ce92606a263cd3579de1e5a165f4e014f029
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 496db7799da1533ad7651313cc516e12b424808f
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 28227ecefae8b7f344874e3e0a1d0f8cbb13b97d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 46743
+- type: Git tree
+  status: captured
+  sha: 6722898be959afd45d5f276b8011551d681ca2b2
+  truncated: false
+- type: source_file
+  path: crhelper/__init__.py
+  blob_sha: 7ac4e3f41ec0edb5daa70c771b0693ba5923689a
+  retrieved: true
+- type: source_file
+  path: crhelper/log_helper.py
+  blob_sha: cd3a3e681d876ea381cbcb68f3e01dae15e554f5
+  retrieved: true
+- type: source_file
+  path: crhelper/resource_helper.py
+  blob_sha: b16928bc45103d862b972c536d65848872e7d4a7
+  retrieved: true
+- type: source_file
+  path: crhelper/utils.py
+  blob_sha: 7894b0bf1565b0387e2af1f02c0fd45d8ab31342
+  retrieved: true

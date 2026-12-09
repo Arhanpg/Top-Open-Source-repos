@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:56:28+00:00'
+evidence_fingerprint: c4c09f1103fa19ee8b53cab46c1ffbaf65814708540408b63ffcd3e479a8cab4
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/PySC2TencentExtension
+  repository_id: 162408212
+  url: https://github.com/Tencent/PySC2TencentExtension
+  description: null
+  default_branch: dev-open
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-11-30T02:22:16Z'
+  stars: 25
+  readme_url: https://github.com/Tencent/PySC2TencentExtension/blob/dev-open/README.md
+  readme_path: README.md
+  readme_sha: 8b8ae994d63f818430a90360ca2114e52d18c811
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - pysc2/lib/__init__.py
+  - pysc2/lib/actions.py
+  - pysc2/lib/colors.py
+  - pysc2/lib/data_raw.py
+  repository_tree:
+    status: captured
+    sha: d0bb33059f182e57ec8a914838eb1328b5b97ed4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Note: the original Deepmind PySC2 README can be found here.**'
+  why_used: '**Note: the original Deepmind PySC2 README can be found here.**'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pysc2/lib/__init__.py,
+    pysc2/lib/actions.py, pysc2/lib/colors.py, pysc2/lib/data_raw.py'
+  setup_and_usage:
+  - 'Installation: git clone the repo, cd to the folder, and run'
+  - 'Installation: **Note: the in-place -e . installation is REQUIRED,**'
+  - 'Installation: as we have binaries (i.e., the tech_tree data) shipped with the fork'
+  - 'Installation: and the -e . in-place installation makes life easier.'
+  - 'Installation: **Note also** that you need pip uninstall the original Deempind PySC2 before installing/using
+    our fork.'
+  - 'Installation: Doning so would not be a problem,'
+  - 'Installation: as this fork is compatible with the original Deepmind PySC2.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/PySC2TencentExtension/blob/dev-open/README.md
+  path: README.md
+  blob_sha: 8b8ae994d63f818430a90360ca2114e52d18c811
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 847c734eae9b6588963eee75dd7b5a2502a95045
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 589092
+- type: Git tree
+  status: captured
+  sha: d0bb33059f182e57ec8a914838eb1328b5b97ed4
+  truncated: false
+- type: source_file
+  path: pysc2/lib/__init__.py
+  blob_sha: 119cfe252eb2ba4b6302dfae84c02e03180bb261
+  retrieved: true
+- type: source_file
+  path: pysc2/lib/actions.py
+  blob_sha: ce6e53d35872e6873ef588fad4c5194051a53c30
+  retrieved: true
+- type: source_file
+  path: pysc2/lib/colors.py
+  blob_sha: fa67c888aaa3386cd77f81b75fa1c23b92744aec
+  retrieved: true
+- type: source_file
+  path: pysc2/lib/data_raw.py
+  blob_sha: b960e3a6ef0d090269e9bbf22092e8dc71c78dde
+  retrieved: true

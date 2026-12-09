@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:58:11+00:00'
+evidence_fingerprint: 03acbbf720eb4a69de7c57c6e84fd82c62a02915a1889336553ea0c98294e862
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/sample-food-truck
+  repository_id: 498435413
+  url: https://github.com/apple/sample-food-truck
+  description: SwiftUI sample code from WWDC22
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-18T13:14:11Z'
+  stars: 1852
+  readme_url: https://github.com/apple/sample-food-truck/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9e49721a21104453487329fada359b4d25faf41d
+  manifest_paths: []
+  source_files_inspected:
+  - App/Account/AccountView.swift
+  - App/Account/SignUpView.swift
+  - App/App.swift
+  - App/City/CityView.swift
+  repository_tree:
+    status: captured
+    sha: 1ad91dc9d969793ff96336c571fb191e2046067b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Create a single codebase and app target for Mac, iPad, and iPhone.
+  why_used: SwiftUI sample code from WWDC22
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: App/Account/AccountView.swift,
+    App/Account/SignUpView.swift, App/App.swift, App/City/CityView.swift'
+  setup_and_usage: []
+  limitations:
+  - 'Food Truck: Building a SwiftUI multiplatform app: Create a single codebase and app target for Mac, iPad, and
+    iPhone.'
+  - 'Create a multiplatform app: Food Truck is a multiplatform app, and there are no separate targets to run on
+    macOS or iOS. Instead, there is only one app target that builds for macOS, iPadOS, and iOS.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/sample-food-truck/blob/main/README.md
+  path: README.md
+  blob_sha: 9e49721a21104453487329fada359b4d25faf41d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 283270
+- type: Git tree
+  status: captured
+  sha: 1ad91dc9d969793ff96336c571fb191e2046067b
+  truncated: false
+- type: source_file
+  path: App/Account/AccountView.swift
+  blob_sha: 71acb5926563e001db78556752be10d75a7b9279
+  retrieved: true
+- type: source_file
+  path: App/Account/SignUpView.swift
+  blob_sha: 5c454c006951dbcecca0678cf9d0986709c96299
+  retrieved: true
+- type: source_file
+  path: App/App.swift
+  blob_sha: d72e7ca89eb661fbc84ee20e9499ca2846be82cd
+  retrieved: true
+- type: source_file
+  path: App/City/CityView.swift
+  blob_sha: 5ed9a4554b3dad37cb2d26cd6afcf04cee15826c
+  retrieved: true

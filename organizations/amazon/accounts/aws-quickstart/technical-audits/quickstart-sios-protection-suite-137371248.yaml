@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:57:31+00:00'
+evidence_fingerprint: 6eb470bd2a454918e6d24757846c8a06317c143af5b25088da5d0ba17c4fb96a
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-sios-protection-suite
+  repository_id: 137371248
+  url: https://github.com/aws-quickstart/quickstart-sios-protection-suite
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:51:52Z'
+  stars: 0
+  readme_url: https://github.com/aws-quickstart/quickstart-sios-protection-suite/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 178410ed94371f2629db171f7863d3280cc7399d
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/init-host.sh
+  - scripts/set-hostname.sh
+  repository_tree:
+    status: captured
+    sha: f8163bc2df4cfa80f05bf3e428311dfda56ff768
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - Perl
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/init-host.sh,
+    scripts/set-hostname.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-sios-protection-suite/blob/main/README.md
+  path: README.md
+  blob_sha: 178410ed94371f2629db171f7863d3280cc7399d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Perl: 12865
+    Shell: 500
+- type: Git tree
+  status: captured
+  sha: f8163bc2df4cfa80f05bf3e428311dfda56ff768
+  truncated: false
+- type: source_file
+  path: scripts/init-host.sh
+  blob_sha: 35599c4caf81c4925795fe7baea6f045e43420a4
+  retrieved: true
+- type: source_file
+  path: scripts/set-hostname.sh
+  blob_sha: 8cb589324e3138f59a0b4cb80f46395be7b9ed26
+  retrieved: true

@@ -1,0 +1,167 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:45:16+00:00'
+evidence_fingerprint: e7460443cdf4a4f05a1177e1923181a012561326d35b3c3a9b0b33673e297021
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/iac-model-evaluation
+  repository_id: 801128805
+  url: https://github.com/aws-cloudformation/iac-model-evaluation
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-19T16:32:22Z'
+  stars: 12
+  readme_url: https://github.com/aws-cloudformation/iac-model-evaluation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: de7d68283ec8e3c9d0714116463e16523159c837
+  manifest_paths:
+  - requirements.txt
+  - cdk/python/requirements.txt
+  - cdk/go/api_gateway/go.mod
+  - cdk/go/bucket/go.mod
+  - cdk/go/cloudfront/go.mod
+  - cdk/go/dynamodb_table/go.mod
+  source_files_inspected:
+  - cdk/go/api_gateway/lambda/main.go
+  - cdk/go/lambda/lambda/main.go
+  - cdk/python/alb/app.py
+  - cdk/python/api-gateway/app.py
+  repository_tree:
+    status: captured
+    sha: e424e239cf43c9599137eafe2fc14835fb07ce91
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains high quality samples of IaC code that can be used to validate trained models.
+    It is meant to be excluded from training data.
+  why_used: This repository contains high quality samples of IaC code that can be used to validate trained models.
+    It is meant to be excluded from training data.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    - TypeScript
+    - JavaScript
+    - Go
+    - Java
+    - Batchfile
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk-lib
+    - black
+    - cfn-lint
+    - checkov
+    - constructs
+    - github.com/Masterminds/semver/v3
+    - github.com/aws/aws-cdk-go/awscdk/v2
+    - github.com/aws/aws-lambda-go
+    - github.com/aws/constructs-go/constructs/v10
+    - github.com/aws/jsii-runtime-go
+    - github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2
+    - github.com/cdklabs/awscdk-asset-kubectl-go/kubectlv20/v2
+    - github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv6/v2
+    - github.com/fatih/color
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/yuin/goldmark
+    - golang.org/x/lint
+    - golang.org/x/mod
+    - golang.org/x/sys
+    - golang.org/x/tools
+    - pylint
+    build_and_package_tools:
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdk/go/api_gateway/lambda/main.go,
+    cdk/go/lambda/lambda/main.go, cdk/python/alb/app.py, cdk/python/api-gateway/app.py'
+  setup_and_usage:
+  - '**Contributing - Getting Started** 🚀: Get familiar with the repo. The goal is to have examples for CDK, CFN,
+    and TF'
+  - '**Contributing - Getting Started** 🚀: for all languages where applicable (e.g. JSON/YAML for CFN, all languages
+    for'
+  - '**Contributing - Getting Started** 🚀: CDK) so if a resource is already created but is in written in a different'
+  - '**Contributing - Getting Started** 🚀: language, feel free to add support for a different one. Similar applies
+    for'
+  - '**Contributing - Getting Started** 🚀: Terraform. We need examples for both the aws and awscc providers.'
+  - '**Contributing - Getting Started** 🚀: *Important:* Make sure every code block has a comment above it! These
+    comments'
+  - '**Contributing - Getting Started** 🚀: need to be what you would expect a developer to type in as a prompt to'
+  - '**Contributing - Getting Started** 🚀: Amazon Q inline code completions.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/iac-model-evaluation/blob/main/README.md
+  path: README.md
+  blob_sha: de7d68283ec8e3c9d0714116463e16523159c837
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 7e26523ad4be2f7920c55a762b3ea77adbf8629e
+  retrieved: true
+- type: manifest
+  path: cdk/python/requirements.txt
+  blob_sha: e191ab258a0988c6abde4b4b087a3f68dfa0aca7
+  retrieved: true
+- type: manifest
+  path: cdk/go/api_gateway/go.mod
+  blob_sha: b0beb4a699d6ec4d55e69b868f78ab46ac46994d
+  retrieved: true
+- type: manifest
+  path: cdk/go/bucket/go.mod
+  blob_sha: 2d670af2e79e8fccff7bebe855d47c99304d9a25
+  retrieved: true
+- type: manifest
+  path: cdk/go/cloudfront/go.mod
+  blob_sha: b9991cdfa565ad4ec218e62a0cb27f803a6412b7
+  retrieved: true
+- type: manifest
+  path: cdk/go/dynamodb_table/go.mod
+  blob_sha: d0e6003e2eacb46acc51f0591cc4793d2ea55416
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 242239
+    Python: 176271
+    TypeScript: 119867
+    JavaScript: 48857
+    Go: 42477
+    Java: 18997
+    Batchfile: 17069
+    Shell: 2721
+    HTML: 212
+- type: Git tree
+  status: captured
+  sha: e424e239cf43c9599137eafe2fc14835fb07ce91
+  truncated: false
+- type: source_file
+  path: cdk/go/api_gateway/lambda/main.go
+  blob_sha: 7c846ae9e78fe7eed2c20d21fb2b1d697f0aa0bd
+  retrieved: true
+- type: source_file
+  path: cdk/go/lambda/lambda/main.go
+  blob_sha: 7c846ae9e78fe7eed2c20d21fb2b1d697f0aa0bd
+  retrieved: true
+- type: source_file
+  path: cdk/python/alb/app.py
+  blob_sha: a8ea2eae6be0d0addeac2253b5d0c6d884e73d6d
+  retrieved: true
+- type: source_file
+  path: cdk/python/api-gateway/app.py
+  blob_sha: 0b939f38c90e351929b096590e6283dc90b1c969
+  retrieved: true

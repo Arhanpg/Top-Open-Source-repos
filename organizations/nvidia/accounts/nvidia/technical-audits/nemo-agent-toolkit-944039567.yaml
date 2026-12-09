@@ -1,0 +1,236 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:59:08+00:00'
+evidence_fingerprint: 39715dbf2d84e2d8ad6294e2b9251eed263f2c7733bcda7edd2a5a88cbe7256d
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NeMo-Agent-Toolkit
+  repository_id: 944039567
+  url: https://github.com/NVIDIA/NeMo-Agent-Toolkit
+  description: The NVIDIA NeMo Agent toolkit is an open-source library for efficiently connecting and optimizing
+    teams of AI agents.
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T18:22:52Z'
+  stars: 2722
+  readme_url: https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 8b2e2ec0ee813756b2dd90f10c87b875cd7c115d
+  manifest_paths:
+  - pyproject.toml
+  - docker/Dockerfile
+  - docs/Makefile
+  - examples/a365_example/pyproject.toml
+  - examples/agents/pyproject.toml
+  - examples/documentation_guides/pyproject.toml
+  source_files_inspected:
+  - packages/nvidia_nat_core/src/nat/cli/main.py
+  - packages/nvidia_nat_core/src/nat/front_ends/fastapi/main.py
+  - packages/nvidia_nat_a2a/src/nat/plugins/a2a/__init__.py
+  - packages/nvidia_nat_a2a/src/nat/plugins/a2a/auth/__init__.py
+  repository_tree:
+    status: captured
+    sha: beef2a864ee83fc419ae9be0713be1989971c2ed
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2024-2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+    SPDX-License-Identifier: Apache-2.0'
+  why_used: The NVIDIA NeMo Agent toolkit is an open-source library for efficiently connecting and optimizing teams
+    of AI agents.
+  core_features:
+  - name: '**AI Coding Agent Skills:** Use focused NeMo Agent Toolkit skills to give coding agents task-specific
+      guidance for building, evaluating, optimizing, and observi'
+    description: '**AI Coding Agent Skills:** Use focused NeMo Agent Toolkit skills to give coding agents task-specific
+      guidance for building, evaluating, optimizing, and observing workflows.'
+    evidence:
+    - README.md#🔥 New Features
+  - name: '**Dynamo Runtime Intelligence:** _(experimental)_ Automatically infer per-request latency sensitivity
+      from agent profiles and apply runtime hints for cache cont'
+    description: '**Dynamo Runtime Intelligence:** _(experimental)_ Automatically infer per-request latency sensitivity
+      from agent profiles and apply runtime hints for cache control, load-aware routing, and priority-aware serving.'
+    evidence:
+    - README.md#🔥 New Features
+  - name: '**Agent Performance Primitives (APP):** Introduce framework-agnostic performance primitives that accelerate
+      graph-based agent frameworks such as LangChain, Crew'
+    description: '**Agent Performance Primitives (APP):** Introduce framework-agnostic performance primitives that
+      accelerate graph-based agent frameworks such as LangChain, CrewAI, and Agno with parallel execution, speculative
+      branching, and node-level priority routing.'
+    evidence:
+    - README.md#🔥 New Features
+  - name: '**Public Plugin API for Third-Party Tools:** Build provider-managed integrations against the public NeMo
+      Agent Toolkit plugin API instead of framework-specific '
+    description: '**Public Plugin API for Third-Party Tools:** Build provider-managed integrations against the public
+      NeMo Agent Toolkit plugin API instead of framework-specific internal packages. Thank you to the maintainers
+      of externally managed plugins including NeMo-Agent-Toolkit-Tavily, NeMo-Agent-Toolkit-Redis, NeMo-Agent-Toolkit-ATR,
+      NeMo-Agent-Toolkit-Memanto, AffixIO NeMo Plugin, NeMo-Agent-Toolkit-hol-guard, and NeMo-Agent-Toolkit-bhived.
+      This new workflow is intended to help third-party package maintai'
+    evidence:
+    - README.md#🔥 New Features
+  - name: '**LangSmith Native Integration:** Observe end-to-end agent execution with native LangSmith tracing, run
+      evaluation experiments, compare outcomes, and manage pro'
+    description: '**LangSmith Native Integration:** Observe end-to-end agent execution with native LangSmith tracing,
+      run evaluation experiments, compare outcomes, and manage prompt versions across development and production
+      workflows.'
+    evidence:
+    - README.md#🔥 New Features
+  - name: '**FastMCP Workflow Publishing:** Publish NeMo Agent Toolkit workflows as MCP servers using the FastMCP
+      server runtime to simplify MCP-native deployment and inte'
+    description: '**FastMCP Workflow Publishing:** Publish NeMo Agent Toolkit workflows as MCP servers using the
+      FastMCP server runtime to simplify MCP-native deployment and integration.'
+    evidence:
+    - README.md#🔥 New Features
+  - name: '**Migration notice:** 1.5.0 simplifies package installation and dependency management. See the Migration
+      Guide.'
+    description: '**Migration notice:** 1.5.0 simplifies package installation and dependency management. See the
+      Migration Guide.'
+    evidence:
+    - README.md#🔥 New Features
+  - name: '🛠️ **Building Agents**: Accelerate your agent development with tools that make it easier to get your
+      agent into production.'
+    description: '🛠️ **Building Agents**: Accelerate your agent development with tools that make it easier to get
+      your agent into production.'
+    evidence:
+    - README.md#✨ Key Features
+  - name: 🧩 **Framework Agnostic:** Work side-by-side with agentic frameworks to add the instrumentation necessary
+      for observing, profiling, and optimizing your agents. U
+    description: 🧩 **Framework Agnostic:** Work side-by-side with agentic frameworks to add the instrumentation
+      necessary for observing, profiling, and optimizing your agents. Use the toolkit with popular frameworks such
+      as LangChain, LlamaIndex, CrewAI, Microsoft Semantic Kernel, and Google ADK, as well as custom enterprise
+      agentic frameworks and simple Python agents.
+    evidence:
+    - README.md#✨ Key Features
+  - name: 🔁 **Reusability:** Build components once and use them multiple times to maximize the value from development
+      effort.
+    description: 🔁 **Reusability:** Build components once and use them multiple times to maximize the value from
+      development effort.
+    evidence:
+    - README.md#✨ Key Features
+  - name: ⚡ **Customization:** Start with a pre-built agent, tool, or workflow, and customize it to your needs.
+    description: ⚡ **Customization:** Start with a pre-built agent, tool, or workflow, and customize it to your
+      needs.
+    evidence:
+    - README.md#✨ Key Features
+  - name: 💬 **Built-In User Interface:** Use the NeMo Agent Toolkit UI chat interface to interact with your agents,
+      visualize output, and debug workflows.
+    description: 💬 **Built-In User Interface:** Use the NeMo Agent Toolkit UI chat interface to interact with your
+      agents, visualize output, and debug workflows.
+    evidence:
+    - README.md#✨ Key Features
+  - name: 📈 **Agent Insights:** Utilize NeMo Agent Toolkit instrumentation to better understand how your agents
+      function at runtime.
+    description: 📈 **Agent Insights:** Utilize NeMo Agent Toolkit instrumentation to better understand how your
+      agents function at runtime.
+    evidence:
+    - README.md#✨ Key Features
+  - name: 📊 **Profiling:** Profile entire workflows from the agent level all the way down to individual tokens to
+      identify bottlenecks, analyze token efficiency, and guid
+    description: 📊 **Profiling:** Profile entire workflows from the agent level all the way down to individual tokens
+      to identify bottlenecks, analyze token efficiency, and guide developers in optimizing their agents.
+    evidence:
+    - README.md#✨ Key Features
+  - name: 🔎 **Observability:** Track performance, trace execution flows, and gain insights into your agent behaviors
+      in production.
+    description: 🔎 **Observability:** Track performance, trace execution flows, and gain insights into your agent
+      behaviors in production.
+    evidence:
+    - README.md#✨ Key Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - nvidia-nat
+    - nvidia-nat-a365
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/nvidia_nat_core/src/nat/cli/main.py,
+    packages/nvidia_nat_core/src/nat/front_ends/fastapi/main.py, packages/nvidia_nat_a2a/src/nat/plugins/a2a/__init__.py,
+    packages/nvidia_nat_a2a/src/nat/plugins/a2a/auth/__init__.py'
+  setup_and_usage:
+  - '🚀 Installation: Before you begin using NeMo Agent Toolkit, ensure that you have Python 3.11, 3.12, or 3.13
+    installed on your system.'
+  - '🚀 Installation: > For users who want to run the examples, it''s required to clone the repository and install
+    from source to get the necessary files required to run the examples. Please refer to the Examples documentation
+    for more information.'
+  - '🚀 Installation: To install the latest stable version of NeMo Agent Toolkit from PyPI, run the following command:'
+  - '🚀 Installation: pip install nvidia-nat'
+  - '🚀 Installation: NeMo Agent Toolkit has many optional dependencies that can be installed with the core package.
+    Optional dependencies are grouped by framework. For example, to install the LangChain/LangGraph plugin, run
+    the following:'
+  - '🚀 Installation: pip install "nvidia-nat[langchain]"'
+  - '🚀 Installation: Detailed installation instructions, including the full list of optional dependencies and their
+    conflicts, can be found in the Installation Guide.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/develop/README.md
+  path: README.md
+  blob_sha: 8b2e2ec0ee813756b2dd90f10c87b875cd7c115d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 2e2f876048183ed1e0bdf6388f83fc2e076ee97a
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: ff7f0e8b28e6405a059ecb23d3247360fc1b0a59
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 54bec626c180912d965ff08c2b290c13bef52358
+  retrieved: true
+- type: manifest
+  path: examples/a365_example/pyproject.toml
+  blob_sha: 52cedbe90d4139b6f03ce10633857c297e89dd3d
+  retrieved: true
+- type: manifest
+  path: examples/agents/pyproject.toml
+  blob_sha: 6f9a7bba0a6596ff213ce30dd04b05f3d34a0ebf
+  retrieved: true
+- type: manifest
+  path: examples/documentation_guides/pyproject.toml
+  blob_sha: a22cc37f15b07cc42c316cb8342fc1c2edc32564
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 13188083
+    Shell: 48165
+    Dockerfile: 4819
+    Jinja: 3351
+- type: Git tree
+  status: captured
+  sha: beef2a864ee83fc419ae9be0713be1989971c2ed
+  truncated: false
+- type: source_file
+  path: packages/nvidia_nat_core/src/nat/cli/main.py
+  blob_sha: 97ed9e99d2e4b70b6308b830c1239ab9105de1fb
+  retrieved: true
+- type: source_file
+  path: packages/nvidia_nat_core/src/nat/front_ends/fastapi/main.py
+  blob_sha: 400f0fc8a690e2a4061fd7eee67f784585523fcc
+  retrieved: true
+- type: source_file
+  path: packages/nvidia_nat_a2a/src/nat/plugins/a2a/__init__.py
+  blob_sha: 3bcc1c39bb477a45e2f11fad41030a1dbdc5a51f
+  retrieved: true
+- type: source_file
+  path: packages/nvidia_nat_a2a/src/nat/plugins/a2a/auth/__init__.py
+  blob_sha: 10c331ab0fdeacf71aa9e34b73d855e0477ea61c
+  retrieved: true

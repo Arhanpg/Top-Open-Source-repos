@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-08T08:06:16+00:00
+Updated: 2026-12-09T01:02:52+00:00
 
 ## Status counts
 
-- evidence_only: 130
+- evidence_only: 137
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -139,6 +139,13 @@ Updated: 2026-12-08T08:06:16+00:00
 | aws-batch-user-guide-121414748 | evidence_only | [aws-batch-user-guide-121414748.md](aws-batch-user-guide-121414748.md) | [aws-batch-user-guide-121414748.yaml](aws-batch-user-guide-121414748.yaml) |
 | aws-blockchain-templates-developer-guide-130759049 | evidence_only | [aws-blockchain-templates-developer-guide-130759049.md](aws-blockchain-templates-developer-guide-130759049.md) | [aws-blockchain-templates-developer-guide-130759049.yaml](aws-blockchain-templates-developer-guide-130759049.yaml) |
 | aws-cdk-guide-161688059 | evidence_only | [aws-cdk-guide-161688059.md](aws-cdk-guide-161688059.md) | [aws-cdk-guide-161688059.yaml](aws-cdk-guide-161688059.yaml) |
+| aws-certificate-user-guide-114181725 | evidence_only | [aws-certificate-user-guide-114181725.md](aws-certificate-user-guide-114181725.md) | [aws-certificate-user-guide-114181725.yaml](aws-certificate-user-guide-114181725.yaml) |
+| aws-chatbot-admin-guide-200288436 | evidence_only | [aws-chatbot-admin-guide-200288436.md](aws-chatbot-admin-guide-200288436.md) | [aws-chatbot-admin-guide-200288436.yaml](aws-chatbot-admin-guide-200288436.yaml) |
+| aws-cli-user-guide-114500768 | evidence_only | [aws-cli-user-guide-114500768.md](aws-cli-user-guide-114500768.md) | [aws-cli-user-guide-114500768.yaml](aws-cli-user-guide-114500768.yaml) |
+| aws-client-vpn-administrator-guide-162765981 | evidence_only | [aws-client-vpn-administrator-guide-162765981.md](aws-client-vpn-administrator-guide-162765981.md) | [aws-client-vpn-administrator-guide-162765981.yaml](aws-client-vpn-administrator-guide-162765981.yaml) |
+| aws-client-vpn-user-guide-162766413 | evidence_only | [aws-client-vpn-user-guide-162766413.md](aws-client-vpn-user-guide-162766413.md) | [aws-client-vpn-user-guide-162766413.yaml](aws-client-vpn-user-guide-162766413.yaml) |
+| aws-cloud-map-developer-guide-256846515 | evidence_only | [aws-cloud-map-developer-guide-256846515.md](aws-cloud-map-developer-guide-256846515.md) | [aws-cloud-map-developer-guide-256846515.yaml](aws-cloud-map-developer-guide-256846515.yaml) |
+| aws-cloud9-user-guide-116439929 | evidence_only | [aws-cloud9-user-guide-116439929.md](aws-cloud9-user-guide-116439929.md) | [aws-cloud9-user-guide-116439929.yaml](aws-cloud9-user-guide-116439929.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

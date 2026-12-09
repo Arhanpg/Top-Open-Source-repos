@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:46:36+00:00'
+evidence_fingerprint: 26fe11a69979e2570cd0027b5c89c2b7302c0a2a40c5e6a2a1c2803022120014
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/titan-hotfix
+  repository_id: 194606332
+  url: https://github.com/baidu/titan-hotfix
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-13T11:19:33Z'
+  stars: 132
+  readme_url: https://github.com/baidu/titan-hotfix/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4ff0d0193e949d03bf96b4cd2d328af10b65b285
+  manifest_paths:
+  - build.gradle
+  - buildSrc/build.gradle
+  - titan-core/build.gradle
+  - titan-sample/build.gradle
+  - build-system/titan-gradle-plugin/build.gradle
+  - external/apktool/build.gradle
+  source_files_inspected:
+  - external/apktool/src/main/java/com/baidu/titan/apktool/Apktool.java
+  - titan-core/src/main/java/com/baidu/titan/core/component/AndroidComponentFlag.java
+  - titan-core/src/main/java/com/baidu/titan/core/component/AndroidComponentMarker.java
+  - titan-core/src/main/java/com/baidu/titan/core/Constant.java
+  repository_tree:
+    status: captured
+    sha: 281ffc78545165d128b0aa3a09af8270327f8d64
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Titan是一个Android平台上的热修复解决方案，无需发版就可以修复线上问题。具有全Android版本兼容性、轻量性、实时生效、极高修复成功率、多维度修复等特性。
+  why_used: Titan是一个Android平台上的热修复解决方案，无需发版就可以修复线上问题。具有全Android版本兼容性、轻量性、实时生效、极高修复成功率、多维度修复等特性。
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Smali
+    - Groovy
+    - Shell
+    - Kotlin
+    - AIDL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: external/apktool/src/main/java/com/baidu/titan/apktool/Apktool.java,
+    titan-core/src/main/java/com/baidu/titan/core/component/AndroidComponentFlag.java, titan-core/src/main/java/com/baidu/titan/core/component/AndroidComponentMarker.java,
+    titan-core/src/main/java/com/baidu/titan/core/Constant.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/titan-hotfix/blob/master/README.md
+  path: README.md
+  blob_sha: 4ff0d0193e949d03bf96b4cd2d328af10b65b285
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 19e16da16abe72d3f9acfe4c011979c72f9c53bf
+  retrieved: true
+- type: manifest
+  path: buildSrc/build.gradle
+  blob_sha: d63204c94f34371dcd95729d2320eff70beada0c
+  retrieved: true
+- type: manifest
+  path: titan-core/build.gradle
+  blob_sha: b5f45abd4947703134ab22a026276966ca85222a
+  retrieved: true
+- type: manifest
+  path: titan-sample/build.gradle
+  blob_sha: b898b1d67f8d130b895bfb6203079c38c9e331e5
+  retrieved: true
+- type: manifest
+  path: build-system/titan-gradle-plugin/build.gradle
+  blob_sha: 0334d4a0c56ccc85a849a436fd788c01db97dc0c
+  retrieved: true
+- type: manifest
+  path: external/apktool/build.gradle
+  blob_sha: 892a56839f690b86eda6fdcb05e91bd78b79b3c0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1502371
+    Smali: 485181
+    Groovy: 55994
+    Shell: 4514
+    Kotlin: 1660
+    AIDL: 565
+- type: Git tree
+  status: captured
+  sha: 281ffc78545165d128b0aa3a09af8270327f8d64
+  truncated: false
+- type: source_file
+  path: external/apktool/src/main/java/com/baidu/titan/apktool/Apktool.java
+  blob_sha: 9fd50479565b9d1d86cf4e49510f8046cbe5963b
+  retrieved: true
+- type: source_file
+  path: titan-core/src/main/java/com/baidu/titan/core/component/AndroidComponentFlag.java
+  blob_sha: 1802e34dd2913297318702d2495fc07ff0fb81b6
+  retrieved: true
+- type: source_file
+  path: titan-core/src/main/java/com/baidu/titan/core/component/AndroidComponentMarker.java
+  blob_sha: aaa9a37f92f38812a53c23612fe837683cc2187c
+  retrieved: true
+- type: source_file
+  path: titan-core/src/main/java/com/baidu/titan/core/Constant.java
+  blob_sha: 034ed1d4779d06615942388600c524edf7ac0f42
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T07:06:41+00:00
+- Generated: 2026-12-09T01:00:05+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: JavaScript, TypeScript, Vue, CAP CDS, HTML, CSS, Shell, PowerShell, HCL, EJS
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @aws-sdk/client-s3, @aws-sdk/lib-storage, @axe-core/playwright, @cap-js-community/websocket, @cap-js/ai, @cap-js/attachments, @cap-js/audit-logging, @cap-js/cds-test, @cap-js/change-tracking, @cap-js/data-inspector, @cap-js/graphql, @cap-js/hana, @cap-js/mcp, @cap-js/ord, @cap-js/sqlite, @cap-js/telemetry, @grpc/grpc-js, @imgly/background-removal, @lhci/cli, @mediapipe/tasks-vision, @opentelemetry/exporter-metrics-otlp-grpc, @opentelemetry/exporter-trace-otlp-grpc, @sap-ai-sdk/foundation-models, @sap-ai-sdk/orchestration, @sap-cloud-sdk/connectivity, @sap-theming/theming-base-content, @sap-tutorials/cds-alert-notification, @sap/approuter, @sap/cds, @sap/cds-dk, @sap/hdi-deploy, @sap/xsenv, @sap/xssec, @socket.io/redis-adapter, @tutorials/content, @tutorials/core, @tutorials/mcp, @types/sanitize-html, @ui5/webcomponents, @ui5/webcomponents-fiori, @ui5/webcomponents-icons, @vitejs/plugin-vue, @vue/test-utils, ajv, archiver, canvas-confetti, cds-caching, cds-swagger-ui-express, cheerio, cron-parser, cropperjs, cross-env, csv-parse, csv-stringify, dompurify, ejs, esbuild, exceljs, express, fundamental-styles, graphology, graphology-layout-forceatlas2, gray-matter, happy-dom, hdb, hugo-extended, jose, js-yaml, jsqr, konva, markdown-it, mermaid, multer, node-sql-parser, nodemailer, onnxruntime-web, passport, patch-package, playwright-core, postcss, postcss-cli, postcss-import, probe-image-size, qrcode, sanitize-html, sap.tutorials.admin.accomplishments, sap.tutorials.admin.accounts, sap.tutorials.admin.changelog, sap.tutorials.admin.events, sap.tutorials.admin.groups, sap.tutorials.admin.joule, sap.tutorials.admin.missions, sap.tutorials.admin.operations, sap.tutorials.admin.prizes, sap.tutorials.admin.tags, sap.tutorials.admin.tutorials, sharp, shiki, sigma, socket.io, socket.io-client, tar, three, tsx, typescript, undici, vite, vite-plugin-css-injected-by-js, vitepress, vitest, vue, vue-virtual-scroller, yaml, yauzl
+- Dependency names: @aws-sdk/client-s3, @aws-sdk/lib-storage, @axe-core/playwright, @cap-js-community/websocket, @cap-js/ai, @cap-js/attachments, @cap-js/audit-logging, @cap-js/cds-test, @cap-js/change-tracking, @cap-js/data-inspector, @cap-js/graphql, @cap-js/hana, @cap-js/mcp, @cap-js/ord, @cap-js/sqlite, @cap-js/telemetry, @grpc/grpc-js, @imgly/background-removal, @lhci/cli, @mediapipe/tasks-vision, @opentelemetry/exporter-metrics-otlp-grpc, @opentelemetry/exporter-trace-otlp-grpc, @sap-ai-sdk/foundation-models, @sap-ai-sdk/orchestration, @sap-cloud-sdk/connectivity, @sap-theming/theming-base-content, @sap-tutorials/cds-alert-notification, @sap/approuter, @sap/cds, @sap/cds-dk, @sap/hdi-deploy, @sap/xsenv, @sap/xssec, @socket.io/redis-adapter, @tutorials/core, @tutorials/mcp, @types/sanitize-html, @ui5/cli, @ui5/webcomponents, @ui5/webcomponents-fiori, @ui5/webcomponents-icons, @vitejs/plugin-vue, @vue/test-utils, ajv, archiver, canvas-confetti, cds-caching, cds-swagger-ui-express, cheerio, cron-parser, cropperjs, cross-env, csv-parse, csv-stringify, dompurify, ejs, esbuild, exceljs, express, fundamental-styles, graphology, graphology-layout-forceatlas2, gray-matter, happy-dom, hdb, ioredis, jose, js-yaml, jsqr, konva, markdown-it, mermaid, multer, node-sql-parser, nodemailer, onnxruntime-web, passport, patch-package, playwright-core, postcss, postcss-cli, postcss-import, probe-image-size, qrcode, sanitize-html, sap.tutorials.admin.accomplishments, sap.tutorials.admin.accounts, sap.tutorials.admin.changelog, sap.tutorials.admin.events, sap.tutorials.admin.groups, sap.tutorials.admin.joule, sap.tutorials.admin.missions, sap.tutorials.admin.operations, sap.tutorials.admin.prizes, sap.tutorials.admin.tags, sap.tutorials.admin.tutorials, sharp, shiki, sigma, socket.io, socket.io-client, tar, three, tsx, typescript, undici, vite, vite-plugin-css-injected-by-js, vitepress, vitest, vue, vue-virtual-scroller, ws, yaml, yauzl, zod
 - Build/package tools: npm-compatible manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -54,10 +54,10 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: hug
 
 - README: https://github.com/sap-tutorials/tutorials-ims/blob/main/README.md
 - README SHA: c2e1b21992b2da5fc00dab073dd7bec843c136f8
-- Manifests: package.json, approuter/package.json, db-qa/package.json, hugo-apps/package.json, srv-mcp/package.json, srv-qa/package.json
+- Manifests: package.json, approuter-activity-badges/package.json, approuter/package.json, db-qa/package.json, hugo-apps/package.json, srv-mcp/package.json
 - Sampled source files: hugo-apps/src/channels-directory/index.ts, hugo-apps/src/channels-health/index.ts, hugo-apps/src/homepage-bands/index.ts, hugo-apps/src/homepage-explainers/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 887de575ff1e74235037c3a09b314e67152c9d1b54221f5e537095d1927d20cf
+- Evidence fingerprint: aabce1452f359bae082399ad17b3aec7e3bf4602bad2b49dc69235fe312f5c47
 
 ## Unverified / unknown
 

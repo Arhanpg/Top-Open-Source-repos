@@ -1,0 +1,69 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:41:39+00:00'
+evidence_fingerprint: c73c71a92f9dcd7c9748628ede60cab1347257dcf6c6b5eb28e269141743dc19
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Simplify-natural-language-query-with-Anthropic-Claude-on-Amazon-Bedrock
+  repository_id: 818985594
+  url: https://github.com/aws-samples/Simplify-natural-language-query-with-Anthropic-Claude-on-Amazon-Bedrock
+  description: Utilize the multimodal capabilities of Anthropic Claude on Amazon Bedrock to simplify the natural
+    language query by feeding entity relationship diagram (ERD).
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-09T14:13:13Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/Simplify-natural-language-query-with-Anthropic-Claude-on-Amazon-Bedrock/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4893f7a4364d570944675b20df9d700be46d8ba3
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 4b4b1607bbcac7109a4e64c51a22255806f6d79f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Despite the advancement of foundation model, which can generate complex SQL statement, the main issue
+    is the foundation model lacks the understanding of organization's data schema. Each organization has different
+    naming convension, as such we need a way to feed the data schema and make the foundation model understands it.
+    This repository provides the use case example of using Anthropic Claude's multi-modal capabilities to do **NLQ**
+    (or Natural Language Query). By feeding the database's entity relationship diagram (or ERD) into image channel
+    and user's question into text channel, Anthropic Claude foundation model can understand your data schema and
+    use those information to generate the specific SQL according to the user's question.
+  why_used: Utilize the multimodal capabilities of Anthropic Claude on Amazon Bedrock to simplify the natural language
+    query by feeding entity relationship diagram (ERD).
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Simplify-natural-language-query-with-Anthropic-Claude-on-Amazon-Bedrock/blob/main/README.md
+  path: README.md
+  blob_sha: 4893f7a4364d570944675b20df9d700be46d8ba3
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 4b4b1607bbcac7109a4e64c51a22255806f6d79f
+  truncated: false

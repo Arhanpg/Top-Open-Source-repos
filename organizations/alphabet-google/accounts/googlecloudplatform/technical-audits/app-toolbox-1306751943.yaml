@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:48:51+00:00'
+evidence_fingerprint: b104c695ff70255e440d8e378215f72117c46495f0c6a242d2c57921354b237f
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/app-toolbox
+  repository_id: 1306751943
+  url: https://github.com/GoogleCloudPlatform/app-toolbox
+  description: Production-safe profiling and eBPF diagnostic toolbox for live containers on GKE and Container-Optimized
+    OS (COS) hosts without restarting target pods.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-06T14:53:10Z'
+  stars: 10
+  readme_url: https://github.com/GoogleCloudPlatform/app-toolbox/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2db2581b47010931ebb84c9d532a993308f287e7
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - app-collector.sh
+  - container-exec.py
+  repository_tree:
+    status: captured
+    sha: 0fd50c4d2adcd2c2812f2b690820c70c14e2f244
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2026 Google LLC
+  why_used: Production-safe profiling and eBPF diagnostic toolbox for live containers on GKE and Container-Optimized
+    OS (COS) hosts without restarting target pods.
+  core_features:
+  - name: '**Java**: Zero-copy JDK Flight Recorder (JFR) profiling via jattach (Production-safe, works on read-only
+      containers, no files written/copied to container filesy'
+    description: '**Java**: Zero-copy JDK Flight Recorder (JFR) profiling via jattach (Production-safe, works on
+      read-only containers, no files written/copied to container filesystem).'
+    evidence:
+    - README.md#Features
+  - name: '**Python**: py-spy (Optimized with --nonblocking and --idle for production safety).'
+    description: '**Python**: py-spy (Optimized with --nonblocking and --idle for production safety).'
+    evidence:
+    - README.md#Features
+  - name: '**Golang**: eBPF-based on-CPU profiling via bpftrace (sampling user stacks at 99Hz).'
+    description: '**Golang**: eBPF-based on-CPU profiling via bpftrace (sampling user stacks at 99Hz).'
+    evidence:
+    - README.md#Features
+  - name: '**Node.js**: Fallback to eBPF-based off-CPU profiling.'
+    description: '**Node.js**: Fallback to eBPF-based off-CPU profiling.'
+    evidence:
+    - README.md#Features
+  - name: '**eBPF Diagnostics**: CO-RE (Compile Once - Run Everywhere) versions of biolatency, tcpretrans, and offcputime
+      via bpftrace (No kernel headers needed!).'
+    description: '**eBPF Diagnostics**: CO-RE (Compile Once - Run Everywhere) versions of biolatency, tcpretrans,
+      and offcputime via bpftrace (No kernel headers needed!).'
+    evidence:
+    - README.md#Features
+  - name: '**Auto-Packaging**: Results are saved in a unique directory, compressed into a .tar.xz file, and checksummed
+      with SHA-256.'
+    description: '**Auto-Packaging**: Results are saved in a unique directory, compressed into a .tar.xz file, and
+      checksummed with SHA-256.'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app-collector.sh,
+    container-exec.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/app-toolbox/blob/main/README.md
+  path: README.md
+  blob_sha: 2db2581b47010931ebb84c9d532a993308f287e7
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 5f70fda1181107a1c27a00cf43b3754a4729abc8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 10134
+    Python: 2375
+    Dockerfile: 1389
+- type: Git tree
+  status: captured
+  sha: 0fd50c4d2adcd2c2812f2b690820c70c14e2f244
+  truncated: false
+- type: source_file
+  path: app-collector.sh
+  blob_sha: 1c4279118df935749b4af018f70b4f752ce1a879
+  retrieved: true
+- type: source_file
+  path: container-exec.py
+  blob_sha: 0024d7b031c4e10976a111d717f6bd56cd113e7a
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — rapidsai
 
-Updated: 2026-12-08T08:06:17+00:00
+Updated: 2026-12-09T01:02:48+00:00
 
 ## Status counts
 
-- evidence_only: 92
+- evidence_only: 95
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -104,3 +104,6 @@ Updated: 2026-12-08T08:06:17+00:00
 | quent-1162795461 | evidence_only | [quent-1162795461.md](quent-1162795461.md) | [quent-1162795461.yaml](quent-1162795461.yaml) |
 | rapids-build-backend-770563129 | evidence_only | [rapids-build-backend-770563129.md](rapids-build-backend-770563129.md) | [rapids-build-backend-770563129.yaml](rapids-build-backend-770563129.yaml) |
 | rapids-cli-861883423 | evidence_only | [rapids-cli-861883423.md](rapids-cli-861883423.md) | [rapids-cli-861883423.yaml](rapids-cli-861883423.yaml) |
+| rapids-cmake-362502909 | evidence_only | [rapids-cmake-362502909.md](rapids-cmake-362502909.md) | [rapids-cmake-362502909.yaml](rapids-cmake-362502909.yaml) |
+| rapids-dask-dependency-680155854 | evidence_only | [rapids-dask-dependency-680155854.md](rapids-dask-dependency-680155854.md) | [rapids-dask-dependency-680155854.yaml](rapids-dask-dependency-680155854.yaml) |
+| rapids-examples-333182843 | evidence_only | [rapids-examples-333182843.md](rapids-examples-333182843.md) | [rapids-examples-333182843.yaml](rapids-examples-333182843.yaml) |

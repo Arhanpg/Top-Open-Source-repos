@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:10:38+00:00
+- Generated: 2026-12-09T00:58:43+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: src/System.CommandLine.ApiCompatibility.Tests/ApiCompatibilityApprovalTests.cs, src/System.CommandLine.ApiCompatibility.Tests/ApiContract.cs, src/System.CommandLine.Benchmarks/Categories.cs, src/System.CommandLine.Benchmarks/CommandLine/Perf_Parser_CustomScenarios.cs
+Architecture is not interpreted in evidence-only mode. Sampled source files: src/System.CommandLine.ApiCompatibility.Tests/ApiCompatibilityApprovalTests.cs, src/System.CommandLine.ApiCompatibility.Tests/ApiContract.cs, src/System.CommandLine.Benchmarks/Categories.cs, src/System.CommandLine.Benchmarks/CommandLine/Perf_LazySubcommands.cs
 
 ## Setup and usage
 
@@ -48,9 +48,9 @@ No explicit limitations extracted; this does not mean none exist.
 - README: https://github.com/dotnet/command-line-api/blob/main/README.md
 - README SHA: 334618c4e64b51829c7dcca5c9bfc92c34376e6c
 - Manifests: none
-- Sampled source files: src/System.CommandLine.ApiCompatibility.Tests/ApiCompatibilityApprovalTests.cs, src/System.CommandLine.ApiCompatibility.Tests/ApiContract.cs, src/System.CommandLine.Benchmarks/Categories.cs, src/System.CommandLine.Benchmarks/CommandLine/Perf_Parser_CustomScenarios.cs
+- Sampled source files: src/System.CommandLine.ApiCompatibility.Tests/ApiCompatibilityApprovalTests.cs, src/System.CommandLine.ApiCompatibility.Tests/ApiContract.cs, src/System.CommandLine.Benchmarks/Categories.cs, src/System.CommandLine.Benchmarks/CommandLine/Perf_LazySubcommands.cs
 - Git tree state: captured
-- Evidence fingerprint: 379ee008f8abeea9326fb3fbe1e2a01693d97ac023c7cb079074cd0aa635d40b
+- Evidence fingerprint: 71dd9b8ef96e0a8af0078033d43af912cba1cd06377985d528b01e7e43ee67b3
 
 ## Unverified / unknown
 

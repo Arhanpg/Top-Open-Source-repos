@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-08T08:06:13+00:00
+Updated: 2026-12-09T01:02:53+00:00
 
 ## Status counts
 
-- evidence_only: 104
+- evidence_only: 111
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -31,6 +31,13 @@ Updated: 2026-12-08T08:06:13+00:00
 | accname-274594289 | evidence_only | [accname-274594289.md](accname-274594289.md) | [accname-274594289.yaml](accname-274594289.yaml) |
 | accompanist-261392630 | evidence_only | [accompanist-261392630.md](accompanist-261392630.md) | [accompanist-261392630.yaml](accompanist-261392630.yaml) |
 | account-provisioning-for-google-apps-37750224 | evidence_only | [account-provisioning-for-google-apps-37750224.md](account-provisioning-for-google-apps-37750224.md) | [account-provisioning-for-google-apps-37750224.yaml](account-provisioning-for-google-apps-37750224.yaml) |
+| acjs-772128603 | evidence_only | [acjs-772128603.md](acjs-772128603.md) | [acjs-772128603.yaml](acjs-772128603.yaml) |
+| acme-46423194 | evidence_only | [acme-46423194.md](acme-46423194.md) | [acme-46423194.yaml](acme-46423194.yaml) |
+| across-302680760 | evidence_only | [across-302680760.md](across-302680760.md) | [across-302680760.yaml](across-302680760.yaml) |
+| actions-on-google-flashcards-template-sdk-300098557 | evidence_only | [actions-on-google-flashcards-template-sdk-300098557.md](actions-on-google-flashcards-template-sdk-300098557.md) | [actions-on-google-flashcards-template-sdk-300098557.yaml](actions-on-google-flashcards-template-sdk-300098557.yaml) |
+| actions-on-google-pq2-template-sdk-293970418 | evidence_only | [actions-on-google-pq2-template-sdk-293970418.md](actions-on-google-pq2-template-sdk-293970418.md) | [actions-on-google-pq2-template-sdk-293970418.yaml](actions-on-google-pq2-template-sdk-293970418.yaml) |
+| actions-on-google-template-sdk-414369576 | evidence_only | [actions-on-google-template-sdk-414369576.md](actions-on-google-template-sdk-414369576.md) | [actions-on-google-template-sdk-414369576.yaml](actions-on-google-template-sdk-414369576.yaml) |
+| actions-on-google-trivia-template-sdk-300098548 | evidence_only | [actions-on-google-trivia-template-sdk-300098548.md](actions-on-google-trivia-template-sdk-300098548.md) | [actions-on-google-trivia-template-sdk-300098548.yaml](actions-on-google-trivia-template-sdk-300098548.yaml) |
 | aeux-92198563 | evidence_only | [aeux-92198563.md](aeux-92198563.md) | [aeux-92198563.yaml](aeux-92198563.yaml) |
 | afl-198869255 | evidence_only | [afl-198869255.md](afl-198869255.md) | [afl-198869255.yaml](afl-198869255.yaml) |
 | allstar-460600860 | evidence_only | [allstar-460600860.md](allstar-460600860.md) | [allstar-460600860.yaml](allstar-460600860.yaml) |

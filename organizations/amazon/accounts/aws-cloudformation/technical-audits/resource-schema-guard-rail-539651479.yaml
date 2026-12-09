@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T01:01:08+00:00'
+evidence_fingerprint: b1eda2a8a822080fded48277ed6be71430763d33299d7ae5c7e8962ea885b5fb
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/resource-schema-guard-rail
+  repository_id: 539651479
+  url: https://github.com/aws-cloudformation/resource-schema-guard-rail
+  description: The CloudFormation Resource Schema Guard Rail allows you to evaluate resource schema compliance against
+    CloudFormation enforced best practices
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-17T12:46:11Z'
+  stars: 12
+  readme_url: https://github.com/aws-cloudformation/resource-schema-guard-rail/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f6ba6c2b1abfd98806294dddc2b27422e4566311
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - intellij-extension/build.gradle.kts
+  - vscode-extension/package.json
+  source_files_inspected:
+  - src/cli.py
+  - intellij-extension/src/main/kotlin/com/amazon/guardrail/CloudFormationSchemaFetcher.kt
+  - intellij-extension/src/main/kotlin/com/amazon/guardrail/DataModels.kt
+  - intellij-extension/src/main/kotlin/com/amazon/guardrail/GuardRailAnnotator.kt
+  repository_tree:
+    status: captured
+    sha: 73d063aedca52149855f4d89c8dcf4c36ad449bb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS CloudFormation Resource Schema Guard Rail is an open-source tool, which uses CloudFormation Guard
+    policy-as-code evaluation engine to assess resource schema compliance. It validates json resource schemas against
+    the AWS CloudFormation modeling best practices.
+  why_used: The CloudFormation Resource Schema Guard Rail allows you to evaluate resource schema compliance against
+    CloudFormation enforced best practices
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Kotlin
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - '@types/vscode'
+    - StrEnum
+    - c8
+    - cfn_guard_rs
+    - coverage
+    - deepdiff
+    - jsonc-parser
+    - jsonschema
+    - pip
+    - pre-commit
+    - pylint
+    - pytest
+    - pytest-cov
+    - pytest-random-order
+    - rich
+    - typescript
+    - wheel
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cli.py, intellij-extension/src/main/kotlin/com/amazon/guardrail/CloudFormationSchemaFetcher.kt,
+    intellij-extension/src/main/kotlin/com/amazon/guardrail/DataModels.kt, intellij-extension/src/main/kotlin/com/amazon/guardrail/GuardRailAnnotator.kt'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/resource-schema-guard-rail/blob/main/README.md
+  path: README.md
+  blob_sha: f6ba6c2b1abfd98806294dddc2b27422e4566311
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: c74fb32f7dfa168e09aac261ec542773686396ea
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 4c499f2c57e8c730ad44e0710e311e018c29eb9d
+  retrieved: true
+- type: manifest
+  path: intellij-extension/build.gradle.kts
+  blob_sha: f5c4c80896eb2cd8fb5d7f6e4700ab4f6fbf5f43
+  retrieved: true
+- type: manifest
+  path: vscode-extension/package.json
+  blob_sha: 42db24224bc2b8a4b3f0571edd4050cde5292bc4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 177677
+    TypeScript: 72648
+    Kotlin: 65791
+    Shell: 117
+- type: Git tree
+  status: captured
+  sha: 73d063aedca52149855f4d89c8dcf4c36ad449bb
+  truncated: false
+- type: source_file
+  path: src/cli.py
+  blob_sha: 6028d4cff15e87f4816c42ff4f2928a533cb2822
+  retrieved: true
+- type: source_file
+  path: intellij-extension/src/main/kotlin/com/amazon/guardrail/CloudFormationSchemaFetcher.kt
+  blob_sha: 722cb50664b825f52eb2c7754189f935a5028e97
+  retrieved: true
+- type: source_file
+  path: intellij-extension/src/main/kotlin/com/amazon/guardrail/DataModels.kt
+  blob_sha: e8a517113882fdbd767b51e5c887473179122d52
+  retrieved: true
+- type: source_file
+  path: intellij-extension/src/main/kotlin/com/amazon/guardrail/GuardRailAnnotator.kt
+  blob_sha: e37931d218d3111f9013780d3566eceed4320913
+  retrieved: true

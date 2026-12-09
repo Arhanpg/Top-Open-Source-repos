@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:58:52+00:00'
+evidence_fingerprint: 4d7223d72d9dce9f4eeaabae304284664ffda641ff2e84cbd6799c61fac3dd89
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Adversarial-Chatter
+  repository_id: 958806012
+  url: https://github.com/microsoft/Adversarial-Chatter
+  description: null
+  default_branch: main
+  license_spdx: GPL-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-22T17:12:43Z'
+  stars: 6
+  readme_url: https://github.com/microsoft/Adversarial-Chatter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4bae53971902f479106dd8c2eebd46376b9ce153
+  manifest_paths:
+  - ADV_CHAT/requirements.txt
+  - Data/requirements.txt
+  - GlitchyWeb/package.json
+  - GlitchyWeb/server/package.json
+  source_files_inspected:
+  - GlitchyWeb/server/server.js
+  - GlitchyWeb/src/server.ts
+  - GlitchyWeb/src/app/app.component.spec.ts
+  - GlitchyWeb/src/app/app.component.ts
+  repository_tree:
+    status: captured
+    sha: 4a3ba978d5f5eeebc6aabb6c8271369788be6e6a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 1. Clone Repo
+  why_used: 1. Clone Repo
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - TypeScript
+    - HTML
+    - JavaScript
+    - CSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular-devkit/build-angular'
+    - '@angular/animations'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/platform-server'
+    - '@angular/router'
+    - '@angular/ssr'
+    - '@types/crypto-js'
+    - '@types/express'
+    - '@types/jasmine'
+    - '@types/mssql'
+    - '@types/node'
+    - bcrypt
+    - bcryptjs
+    - body-parser
+    - cors
+    - crypto-js
+    - dotenv
+    - express
+    - express-validator
+    - jasmine-core
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - mssql
+    - rxjs
+    - tslib
+    - typescript
+    - zone.js
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: GlitchyWeb/server/server.js,
+    GlitchyWeb/src/server.ts, GlitchyWeb/src/app/app.component.spec.ts, GlitchyWeb/src/app/app.component.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Adversarial-Chatter/blob/main/README.md
+  path: README.md
+  blob_sha: 4bae53971902f479106dd8c2eebd46376b9ce153
+  retrieved: true
+- type: manifest
+  path: ADV_CHAT/requirements.txt
+  blob_sha: cc921d13fca845ef6285ceb8f095c311908a67aa
+  retrieved: true
+- type: manifest
+  path: Data/requirements.txt
+  blob_sha: f85b34bf7e13bf0f28fc0913efd9a9c7dd45eee9
+  retrieved: true
+- type: manifest
+  path: GlitchyWeb/package.json
+  blob_sha: cb9d7a72ee272a3bb31e53b9826d330c9850982b
+  retrieved: true
+- type: manifest
+  path: GlitchyWeb/server/package.json
+  blob_sha: d86a8dec787d08760f3dfb7b6919bb9d29f9165b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 107251
+    Python: 25237
+    TypeScript: 23156
+    HTML: 7282
+    JavaScript: 4833
+    CSS: 4204
+    Shell: 155
+- type: Git tree
+  status: captured
+  sha: 4a3ba978d5f5eeebc6aabb6c8271369788be6e6a
+  truncated: false
+- type: source_file
+  path: GlitchyWeb/server/server.js
+  blob_sha: 1cedc0725a672de64958ffde15340d089ab5dd04
+  retrieved: true
+- type: source_file
+  path: GlitchyWeb/src/server.ts
+  blob_sha: f4f53b827ccc37b87baf334b919d819e5987b3e2
+  retrieved: true
+- type: source_file
+  path: GlitchyWeb/src/app/app.component.spec.ts
+  blob_sha: 4fe1a6da66025be9964d4130cc38167a9009a738
+  retrieved: true
+- type: source_file
+  path: GlitchyWeb/src/app/app.component.ts
+  blob_sha: b38f724a5b6e626cbe534fc3186c9bad52f6285d
+  retrieved: true

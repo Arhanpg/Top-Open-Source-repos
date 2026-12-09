@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-08T08:06:08+00:00
+Updated: 2026-12-09T01:02:44+00:00
 
 ## Status counts
 
-- evidence_only: 93
+- evidence_only: 100
 
 ## Repository dossiers
 
@@ -69,6 +69,13 @@ Updated: 2026-12-08T08:06:08+00:00
 | amazon-eks-serverless-drainer-198470006 | evidence_only | [amazon-eks-serverless-drainer-198470006.md](amazon-eks-serverless-drainer-198470006.md) | [amazon-eks-serverless-drainer-198470006.yaml](amazon-eks-serverless-drainer-198470006.yaml) |
 | amazon-emr-cli-612397727 | evidence_only | [amazon-emr-cli-612397727.md](amazon-emr-cli-612397727.md) | [amazon-emr-cli-612397727.yaml](amazon-emr-cli-612397727.yaml) |
 | amazon-emr-on-eks-custom-image-cli-398078954 | evidence_only | [amazon-emr-on-eks-custom-image-cli-398078954.md](amazon-emr-on-eks-custom-image-cli-398078954.md) | [amazon-emr-on-eks-custom-image-cli-398078954.yaml](amazon-emr-on-eks-custom-image-cli-398078954.yaml) |
+| amazon-emr-serverless-image-cli-576427204 | evidence_only | [amazon-emr-serverless-image-cli-576427204.md](amazon-emr-serverless-image-cli-576427204.md) | [amazon-emr-serverless-image-cli-576427204.yaml](amazon-emr-serverless-image-cli-576427204.yaml) |
+| amazon-emr-user-role-mapper-280275042 | evidence_only | [amazon-emr-user-role-mapper-280275042.md](amazon-emr-user-role-mapper-280275042.md) | [amazon-emr-user-role-mapper-280275042.yaml](amazon-emr-user-role-mapper-280275042.yaml) |
+| amazon-emr-vscode-toolkit-533434556 | evidence_only | [amazon-emr-vscode-toolkit-533434556.md](amazon-emr-vscode-toolkit-533434556.md) | [amazon-emr-vscode-toolkit-533434556.yaml](amazon-emr-vscode-toolkit-533434556.yaml) |
+| amazon-guardduty-tester-120012982 | evidence_only | [amazon-guardduty-tester-120012982.md](amazon-guardduty-tester-120012982.md) | [amazon-guardduty-tester-120012982.yaml](amazon-guardduty-tester-120012982.yaml) |
+| amazon-inspector-agent-autodeploy-65852355 | evidence_only | [amazon-inspector-agent-autodeploy-65852355.md](amazon-inspector-agent-autodeploy-65852355.md) | [amazon-inspector-agent-autodeploy-65852355.yaml](amazon-inspector-agent-autodeploy-65852355.yaml) |
+| amazon-inspector-auto-remediate-64496501 | evidence_only | [amazon-inspector-auto-remediate-64496501.md](amazon-inspector-auto-remediate-64496501.md) | [amazon-inspector-auto-remediate-64496501.yaml](amazon-inspector-auto-remediate-64496501.yaml) |
+| amazon-inspector-finding-forwarder-63461880 | evidence_only | [amazon-inspector-finding-forwarder-63461880.md](amazon-inspector-finding-forwarder-63461880.md) | [amazon-inspector-finding-forwarder-63461880.yaml](amazon-inspector-finding-forwarder-63461880.yaml) |
 | autocorrode-957787612 | evidence_only | [autocorrode-957787612.md](autocorrode-957787612.md) | [autocorrode-957787612.yaml](autocorrode-957787612.yaml) |
 | autohelix-1292818025 | evidence_only | [autohelix-1292818025.md](autohelix-1292818025.md) | [autohelix-1292818025.yaml](autohelix-1292818025.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |

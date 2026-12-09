@@ -1,0 +1,169 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:52:36+00:00'
+evidence_fingerprint: 3e4b3de962c4d8e4df0c8e5f1d57d96fe111f73ef9d0d50337877fba85f38ca6
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/PowerFL-AnonGBDT
+  repository_id: 1080877160
+  url: https://github.com/Tencent/PowerFL-AnonGBDT
+  description: Practical Anonymous Two-Party Gradient Boosting Decision Tree
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-18T21:23:27Z'
+  stars: 4
+  readme_url: https://github.com/Tencent/PowerFL-AnonGBDT/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cf7e797fed0a732303d219e9547baba4516efd4b
+  manifest_paths:
+  - Dockerfile
+  - artifact/pyproject.toml
+  - artifact/requirements.txt
+  - artifact/setup.py
+  - artifact/docs/Makefile
+  - artifact/docs/requirements.txt
+  source_files_inspected:
+  - artifact/libspu/compiler/core/core.cc
+  - artifact/libspu/compiler/core/core.h
+  - artifact/libspu/core/bit_utils.cc
+  - artifact/libspu/core/bit_utils.h
+  repository_tree:
+    status: captured
+    sha: 2d5dca1cdbc0cedef18868b86cf0db106cb16bd8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[SP 2026] Official code of the paper "Practical Anonymous Two-Party Gradient Boosting Decision Tree".'
+  why_used: Practical Anonymous Two-Party Gradient Boosting Decision Tree
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Jupyter Notebook
+    - Python
+    - Starlark
+    - MLIR
+    - Shell
+    - Cuda
+    - Go Template
+    - C
+    - Makefile
+    - Dockerfile
+    - Linker Script
+    frameworks_and_libraries: []
+    dependencies:
+    - cachetools
+    - cloudpickle
+    - grpcio
+    - jax
+    - linkify-it-py
+    - mdutils
+    - multiprocess
+    - myst-parser
+    - nbsphinx
+    - numpy
+    - protobuf
+    - pydata-sphinx-theme
+    - pytablewriter
+    - rstcheck
+    - sphinx
+    - sphinx-autobuild
+    - sphinx-markdown-parser
+    - sphinxcontrib-actdiag
+    - sphinxcontrib-blockdiag
+    - sphinxcontrib-mermaid
+    - sphinxcontrib-nwdiag
+    - sphinxcontrib-seqdiag
+    - spu
+    - tabulate
+    - termcolor
+    - xlsxwriter
+    - xlwt
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: artifact/libspu/compiler/core/core.cc,
+    artifact/libspu/compiler/core/core.h, artifact/libspu/core/bit_utils.cc, artifact/libspu/core/bit_utils.h'
+  setup_and_usage:
+  - 'Usage Guide: Evaluation guides are in the claims folder, here, we iluustarte the usage of the three binaries.'
+  - 'Usage Guide: We use the following naming convention throughout:'
+  - 'Usage Guide: - party 0 / P0 / Alice / role=0'
+  - 'Usage Guide: - party 1 / P1 / Bob / role=1'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/PowerFL-AnonGBDT/blob/main/README.md
+  path: README.md
+  blob_sha: cf7e797fed0a732303d219e9547baba4516efd4b
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: f0eeafcb8000964ad1e209ab772248bcbd1f118f
+  retrieved: true
+- type: manifest
+  path: artifact/pyproject.toml
+  blob_sha: 755860384496b011be9db629ed810dd812237af7
+  retrieved: true
+- type: manifest
+  path: artifact/requirements.txt
+  blob_sha: 5a96fef3db41848fe879037ca9a894bc72d18950
+  retrieved: true
+- type: manifest
+  path: artifact/setup.py
+  blob_sha: 46870b184efceb9c64b526eb0f3ead2ba7b283c7
+  retrieved: true
+- type: manifest
+  path: artifact/docs/Makefile
+  blob_sha: 73c50368658e3233f4ee5902ffe91dbc7da6c874
+  retrieved: true
+- type: manifest
+  path: artifact/docs/requirements.txt
+  blob_sha: 2ef84d3b0a55fa3bf37bbfe4d71e5c56e1e65ddd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 4189935
+    Jupyter Notebook: 1189338
+    Python: 1033184
+    Starlark: 215005
+    MLIR: 88386
+    Shell: 34723
+    Cuda: 9545
+    Go Template: 2153
+    C: 1753
+    Makefile: 1276
+    Dockerfile: 581
+    Linker Script: 120
+- type: Git tree
+  status: captured
+  sha: 2d5dca1cdbc0cedef18868b86cf0db106cb16bd8
+  truncated: false
+- type: source_file
+  path: artifact/libspu/compiler/core/core.cc
+  blob_sha: 32c3a47afdb81d2fbef7fb99b31cc7f5b8ab6efc
+  retrieved: true
+- type: source_file
+  path: artifact/libspu/compiler/core/core.h
+  blob_sha: 78dfde02beb438a0c551c9a7de45c05b1775c0ec
+  retrieved: true
+- type: source_file
+  path: artifact/libspu/core/bit_utils.cc
+  blob_sha: 2daa5e5b7a32927b3819227263a59963654790d3
+  retrieved: true
+- type: source_file
+  path: artifact/libspu/core/bit_utils.h
+  blob_sha: f60c36b939a5c348a671470536cd1b4b69288c4a
+  retrieved: true

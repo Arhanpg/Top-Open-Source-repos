@@ -1,0 +1,194 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:40:12+00:00'
+evidence_fingerprint: 732ab3d5f3a64861b7cf71e1b6a9967e1fe943ff06155f36938461907e611716
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/gitleaks
+  repository_id: 202314582
+  url: https://github.com/siemens/gitleaks
+  description: Audit git repos for secrets 🔑
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-01-27T11:40:37Z'
+  stars: 4
+  readme_url: https://github.com/siemens/gitleaks/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6411f28303ff7606a5bedcf37cd2881df32c2aaa
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/generate/config/main.go
+  - main.go
+  - testdata/archives/files/main.go
+  - testdata/repos/nogit/main.go
+  repository_tree:
+    status: captured
+    sha: 64a995025c5622dbd1f787efca8d6b1f8c44f004
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ┌─○───┐ │ │╲ │ │ │ ○ │ │ ○ ░ │ └─░───┘
+  why_used: Audit git repos for secrets 🔑
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Go Template
+    - Shell
+    - Makefile
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - dario.cat/mergo
+    - github.com/BobuSumisu/aho-corasick
+    - github.com/Masterminds/goutils
+    - github.com/Masterminds/semver/v3
+    - github.com/Masterminds/sprig/v3
+    - github.com/STARRY-S/zip
+    - github.com/andybalholm/brotli
+    - github.com/aymanbagabas/go-osc52/v2
+    - github.com/bodgit/plumbing
+    - github.com/bodgit/sevenzip
+    - github.com/bodgit/windows
+    - github.com/charmbracelet/lipgloss
+    - github.com/davecgh/go-spew
+    - github.com/dsnet/compress
+    - github.com/fatih/semgroup
+    - github.com/fsnotify/fsnotify
+    - github.com/gitleaks/go-gitdiff
+    - github.com/google/go-cmp
+    - github.com/google/uuid
+    - github.com/h2non/filetype
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-multierror
+    - github.com/hashicorp/go-version
+    - github.com/hashicorp/golang-lru/v2
+    - github.com/hashicorp/hcl
+    - github.com/huandu/xstrings
+    - github.com/inconshreveable/mousetrap
+    - github.com/klauspost/compress
+    - github.com/klauspost/pgzip
+    - github.com/lucasb-eyer/go-colorful
+    - github.com/lucasjones/reggen
+    - github.com/magiconair/properties
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-runewidth
+    - github.com/mholt/archives
+    - github.com/minio/minlz
+    - github.com/mitchellh/copystructure
+    - github.com/mitchellh/mapstructure
+    - github.com/mitchellh/reflectwalk
+    - github.com/muesli/reflow
+    - github.com/muesli/termenv
+    - github.com/nwaples/rardecode/v2
+    - github.com/pelletier/go-toml/v2
+    - github.com/pierrec/lz4/v4
+    - github.com/pmezard/go-difflib
+    - github.com/rivo/uniseg
+    - github.com/rs/zerolog
+    - github.com/sagikazarmark/locafero
+    - github.com/sagikazarmark/slog-shim
+    - github.com/shopspring/decimal
+    - github.com/sorairolake/lzip-go
+    - github.com/sourcegraph/conc
+    - github.com/spf13/afero
+    - github.com/spf13/cast
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/spf13/viper
+    - github.com/stretchr/testify
+    - github.com/subosito/gotenv
+    - github.com/tetratelabs/wazero
+    - github.com/therootcompany/xz
+    - github.com/ulikunitz/xz
+    - github.com/wasilibs/go-re2
+    - github.com/wasilibs/wazero-helpers
+    - go.uber.org/multierr
+    - go4.org
+    - golang.org/x/crypto
+    - golang.org/x/exp
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - gopkg.in/ini.v1
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/generate/config/main.go,
+    main.go, testdata/archives/files/main.go, testdata/repos/nogit/main.go'
+  setup_and_usage:
+  - 'Getting Started: Gitleaks can be installed using Homebrew, Docker, or Go. Gitleaks is also available in binary
+    form for many popular platforms and OS types on the releases page. In addition, Gitleaks can be implemented
+    as a pre-commit hook directly in your repo or as a GitHub action using Gitleaks-Action.'
+  - 'Usage: Gitleaks scans code, past or present, for secrets'
+  - 'Usage: completion Generate the autocompletion script for the specified shell'
+  - 'Usage: dir scan directories or files for secrets'
+  - 'Usage: git scan git repositories for secrets'
+  - 'Usage: help Help about any command'
+  - 'Usage: stdin detect secrets from stdin'
+  - 'Usage: version display gitleaks version'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/gitleaks/blob/master/README.md
+  path: README.md
+  blob_sha: 6411f28303ff7606a5bedcf37cd2881df32c2aaa
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 9a9f1faf79c9c289696f38bd9a051ab4a2109e1f
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: a413f1db7da7392e681cdb5ac561451c07c23efe
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 7c7112cce785c0d3fb8b632c7b73e3ae19b175ed
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 691928
+    Go Template: 137825
+    Shell: 2496
+    Makefile: 831
+    Python: 769
+    Dockerfile: 463
+- type: Git tree
+  status: captured
+  sha: 64a995025c5622dbd1f787efca8d6b1f8c44f004
+  truncated: false
+- type: source_file
+  path: cmd/generate/config/main.go
+  blob_sha: f5a9b96b8e68f673cf98444e4833b172c42c05c1
+  retrieved: true
+- type: source_file
+  path: main.go
+  blob_sha: af1e9b8344cf76e51f9021c38813f647100384fe
+  retrieved: true
+- type: source_file
+  path: testdata/archives/files/main.go
+  blob_sha: acbef43fdb053ec01e8e16697536d47853460cbc
+  retrieved: true
+- type: source_file
+  path: testdata/repos/nogit/main.go
+  blob_sha: acbef43fdb053ec01e8e16697536d47853460cbc
+  retrieved: true

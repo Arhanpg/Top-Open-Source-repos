@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T01:59:29+00:00
+- Generated: 2026-12-09T00:43:24+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, tests/examples/verify-pyproject-license/fail/main/pyproject.toml, tests/examples/verify-pyproject-license/pass/main/pyproject.toml
 - Sampled source files: src/rapids_pre_commit_hooks/__init__.py, src/rapids_pre_commit_hooks/hooks/__init__.py, src/rapids_pre_commit_hooks/hooks/alpha_spec.py, src/rapids_pre_commit_hooks/hooks/codeowners.py
 - Git tree state: captured
-- Evidence fingerprint: 6b3cd6cc0ef8495feaf034d5b95ded73385bb2d140133a5c223a4510afcc42b5
+- Evidence fingerprint: cfa66413c0e3839ed2f5696192de34780d7ff99d6384bf26f84e24f7998aaf45
 
 ## Unverified / unknown
 

@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T01:02:05+00:00'
+evidence_fingerprint: 13b9f55e0ffc9a68584331c8cf98f284d93065059ed89edccc3a86a2160d6ed8
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/security-pcc
+  repository_id: 878036497
+  url: https://github.com/apple/security-pcc
+  description: Private Cloud Compute (PCC)
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-23T17:08:32Z'
+  stars: 1361
+  readme_url: https://github.com/apple/security-pcc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e7f2700aa6c914e0cc5e40bff6651b74e478f145
+  manifest_paths:
+  - aea-stream-downloader/Dockerfile
+  - cloudassetdownloader-GoogleCloud/Dockerfile
+  - cloudassetdownloader-GoogleCloud/Makefile
+  - CloudMetrics/Makefile
+  - CPAgent/Dockerfile
+  - EHProbe/Makefile
+  source_files_inspected:
+  - AppleCIOMesh/VirtMesh/Guest/MeshAPICompatibility/main.cpp
+  - cloudassetdownloader-GoogleCloud/Sources/CloudAssetDownloaderAPI/Server/CloudAssetDownloaderAPIServer.swift
+  - cloudassetdownloader-GoogleCloud/Sources/CloudAssetDownloaderAPI/Server/CloudAssetDownloaderAPIServerStateMachine.swift
+  - CPAgent/Sources/CPAgent/Server/HTTPServer.swift
+  repository_tree:
+    status: captured
+    sha: 8348f753608a621c2a7c922389adb000b2497477
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This source code accompanies the Private Cloud Compute (PCC) Security Guide.
+  why_used: Private Cloud Compute (PCC)
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - C
+    - C++
+    - Open Policy Agent
+    - Objective-C++
+    - Objective-C
+    - Shell
+    - Dockerfile
+    - Makefile
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AppleCIOMesh/VirtMesh/Guest/MeshAPICompatibility/main.cpp,
+    cloudassetdownloader-GoogleCloud/Sources/CloudAssetDownloaderAPI/Server/CloudAssetDownloaderAPIServer.swift,
+    cloudassetdownloader-GoogleCloud/Sources/CloudAssetDownloaderAPI/Server/CloudAssetDownloaderAPIServerStateMachine.swift,
+    CPAgent/Sources/CPAgent/Server/HTTPServer.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/security-pcc/blob/main/README.md
+  path: README.md
+  blob_sha: e7f2700aa6c914e0cc5e40bff6651b74e478f145
+  retrieved: true
+- type: manifest
+  path: aea-stream-downloader/Dockerfile
+  blob_sha: 43d6e1c4694f86c2c0d16fe77c0c9493f97329a1
+  retrieved: true
+- type: manifest
+  path: cloudassetdownloader-GoogleCloud/Dockerfile
+  blob_sha: 651de3bb4cde29471ced833239e51f997ea7e879
+  retrieved: true
+- type: manifest
+  path: cloudassetdownloader-GoogleCloud/Makefile
+  blob_sha: 9a9f8367da4f4ab01af0059d5e672170b39592d2
+  retrieved: true
+- type: manifest
+  path: CloudMetrics/Makefile
+  blob_sha: 2d5666758639344e2c180e9e14842b2e93abc37c
+  retrieved: true
+- type: manifest
+  path: CPAgent/Dockerfile
+  blob_sha: 914cec0f1b6016281d7e92b870a47bea52211fc8
+  retrieved: true
+- type: manifest
+  path: EHProbe/Makefile
+  blob_sha: ad09be93509638b94eb3a067a0664cf64a8a8f4e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 27542722
+    C: 6596818
+    C++: 1217238
+    Open Policy Agent: 502034
+    Objective-C++: 399784
+    Objective-C: 241612
+    Shell: 109179
+    Dockerfile: 27754
+    Makefile: 15140
+    Python: 4823
+- type: Git tree
+  status: captured
+  sha: 8348f753608a621c2a7c922389adb000b2497477
+  truncated: false
+- type: source_file
+  path: AppleCIOMesh/VirtMesh/Guest/MeshAPICompatibility/main.cpp
+  blob_sha: 8315b5151d8e601de4a263c4826ebe761a7be0e7
+  retrieved: true
+- type: source_file
+  path: cloudassetdownloader-GoogleCloud/Sources/CloudAssetDownloaderAPI/Server/CloudAssetDownloaderAPIServer.swift
+  blob_sha: 8109e15dd281f5e974c1993747ab03349c395482
+  retrieved: true
+- type: source_file
+  path: cloudassetdownloader-GoogleCloud/Sources/CloudAssetDownloaderAPI/Server/CloudAssetDownloaderAPIServerStateMachine.swift
+  blob_sha: c38c74d3ea3d760a873ea20bb63e7b39597ef0c1
+  retrieved: true
+- type: source_file
+  path: CPAgent/Sources/CPAgent/Server/HTTPServer.swift
+  blob_sha: 8432ee16965540a087e3e595340e859dd7ac0c5c
+  retrieved: true

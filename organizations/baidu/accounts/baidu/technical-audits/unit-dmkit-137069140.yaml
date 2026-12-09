@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:58:28+00:00'
+evidence_fingerprint: 21d59a1727ff906fec708aaccb747a858985fcb1833c4036e5611ce3adf2310e
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/unit-dmkit
+  repository_id: 137069140
+  url: https://github.com/baidu/unit-dmkit
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2019-08-14T08:00:34Z'
+  stars: 321
+  readme_url: https://github.com/baidu/unit-dmkit/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b6f18f36cdf62e51f565bed96d62213e5e7ae7fd
+  manifest_paths:
+  - CMakeLists.txt
+  - Dockerfile
+  source_files_inspected:
+  - src/app_container.cpp
+  - src/app_container.h
+  - src/app_log.h
+  - src/application_base.h
+  repository_tree:
+    status: captured
+    sha: 906e827888094f5ed1b4e178874d00f300f467e6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: DMKit作为UNIT的开源对话管理模块，可以无缝对接UNIT的理解能力，并赋予开发者多状态的复杂对话流程管理能力，还可以低成本对接外部知识库，迅速丰富话术信息量。
+  why_used: DMKit作为UNIT的开源对话管理模块，可以无缝对接UNIT的理解能力，并赋予开发者多状态的复杂对话流程管理能力，还可以低成本对接外部知识库，迅速丰富话术信息量。
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - C
+    - CMake
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/app_container.cpp,
+    src/app_container.h, src/app_log.h, src/application_base.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/unit-dmkit/blob/master/README.md
+  path: README.md
+  blob_sha: b6f18f36cdf62e51f565bed96d62213e5e7ae7fd
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 9175224d6e13996e1f88ef943433b9ca0f0c8115
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: dffc1d0cad163ce72bc86c2899bbc30ded6e50d8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 156200
+    Python: 21539
+    C: 3856
+    CMake: 3819
+    Shell: 1379
+    Dockerfile: 303
+- type: Git tree
+  status: captured
+  sha: 906e827888094f5ed1b4e178874d00f300f467e6
+  truncated: false
+- type: source_file
+  path: src/app_container.cpp
+  blob_sha: 71df1d3c893a3c611b837406f19d37cc45e2dcaa
+  retrieved: true
+- type: source_file
+  path: src/app_container.h
+  blob_sha: 9ba8820f75f66a49939eca7058b8049ad889ae83
+  retrieved: true
+- type: source_file
+  path: src/app_log.h
+  blob_sha: 2944635a6d3e8d1919594aacc2d4422311e6c2c3
+  retrieved: true
+- type: source_file
+  path: src/application_base.h
+  blob_sha: d1407e62895fe2a0df780f867e142b41227757e1
+  retrieved: true

@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:57:39+00:00'
+evidence_fingerprint: fc323284572ddd22c7e61533597ffef07fa169ccd185bfd4a66b661557a06c09
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/TensorFlow-in-SageMaker-workshop
+  repository_id: 197634024
+  url: https://github.com/aws-samples/TensorFlow-in-SageMaker-workshop
+  description: Running your TensorFlow models in Amazon SageMaker
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-09-23T10:40:18Z'
+  stars: 33
+  readme_url: https://github.com/aws-samples/TensorFlow-in-SageMaker-workshop/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0b38b15ff7d54784f74f796b5639f415f31ec350
+  manifest_paths: []
+  source_files_inspected:
+  - generate_cifar10_tfrecords.py
+  - training_script/cifar10_keras.py
+  repository_tree:
+    status: captured
+    sha: df5fabf520c1d20e579306f81ddc9ff4e5a76259
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: TensorFlow™ enables developers to quickly and easily get started with deep learning in the cloud. The
+    framework has broad support in the industry and has become a popular choice for deep learning research and application
+    development, particularly in areas such as computer vision, natural language understanding and speech translation.
+    You can get started on AWS with a fully-managed TensorFlow experience with Amazon SageMaker, a platform to build,
+    train, and deploy machine learning models at scale.
+  why_used: Running your TensorFlow models in Amazon SageMaker
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: generate_cifar10_tfrecords.py,
+    training_script/cifar10_keras.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/TensorFlow-in-SageMaker-workshop/blob/master/README.md
+  path: README.md
+  blob_sha: 0b38b15ff7d54784f74f796b5639f415f31ec350
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: df5fabf520c1d20e579306f81ddc9ff4e5a76259
+  truncated: false
+- type: source_file
+  path: generate_cifar10_tfrecords.py
+  blob_sha: 6f3affd0cb5a6c5ed4139f669a5e88e7d7e12f4e
+  retrieved: true
+- type: source_file
+  path: training_script/cifar10_keras.py
+  blob_sha: 94d2fe7385d0a2ff4a8a9c7f2ca338f2f560bdc8
+  retrieved: true

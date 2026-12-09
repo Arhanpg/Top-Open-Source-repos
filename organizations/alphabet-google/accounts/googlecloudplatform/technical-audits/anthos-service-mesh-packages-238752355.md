@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:15:34+00:00
+- Generated: 2026-12-09T00:36:28+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, asmcli/Dockerfile
 - Sampled source files: asmcli/lib/checks.sh, asmcli/lib/config.sh, asmcli/lib/context.sh, asmcli/lib/installation_dependencies.sh
 - Git tree state: captured
-- Evidence fingerprint: 90a85c229498fc8148bf60bbfb1183b0333e3144cc1216e44968323c28228c00
+- Evidence fingerprint: f8348654956a7fcc95917042e970dc31f01c33b6c2fc8942a53e7b974832670e
 
 ## Unverified / unknown
 

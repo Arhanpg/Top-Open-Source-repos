@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:40:19+00:00'
+evidence_fingerprint: 0b6459f7f9312bddc69497ddf393b07bd32c64a024e912bd8b9debd8b54b7c62
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/PhoenixGo
+  repository_id: 132723022
+  url: https://github.com/Tencent/PhoenixGo
+  description: Go AI program which implements the AlphaGo Zero paper
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2019-03-11T11:19:25Z'
+  stars: 2917
+  readme_url: https://github.com/Tencent/PhoenixGo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ea9506a5ed4a2eb57c1e9b217bc775b3435dd15a
+  manifest_paths: []
+  source_files_inspected:
+  - common/errordef.h
+  - common/go_comm.cc
+  - common/go_comm.h
+  - common/go_state.cc
+  repository_tree:
+    status: captured
+    sha: 59a9a50273649c8dc9fe5498aeef767b4bfcbf7b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**PhoenixGo** is a Go AI program which implements the AlphaGo Zero paper "Mastering the game of Go without
+    human knowledge". It is also known as "BensonDarr" and "金毛测试" in FoxGo, "cronus" in CGOS, and the champion of
+    World AI Go Tournament 2018 held in Fuzhou China.'
+  why_used: Go AI program which implements the AlphaGo Zero paper
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Shell
+    - C
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: common/errordef.h,
+    common/go_comm.cc, common/go_comm.h, common/go_state.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/PhoenixGo/blob/master/README.md
+  path: README.md
+  blob_sha: ea9506a5ed4a2eb57c1e9b217bc775b3435dd15a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 165016
+    Python: 72433
+    Shell: 2702
+    C: 1328
+    Batchfile: 666
+- type: Git tree
+  status: captured
+  sha: 59a9a50273649c8dc9fe5498aeef767b4bfcbf7b
+  truncated: false
+- type: source_file
+  path: common/errordef.h
+  blob_sha: 8d91f1158107566e8a6236cc06d31a62ccad5f36
+  retrieved: true
+- type: source_file
+  path: common/go_comm.cc
+  blob_sha: 6c7ef72a4d2bff4dcc12b76119ea170b7653af5b
+  retrieved: true
+- type: source_file
+  path: common/go_comm.h
+  blob_sha: 1e2af1cde7bffa116778e4fded0d19746ebdf0e5
+  retrieved: true
+- type: source_file
+  path: common/go_state.cc
+  blob_sha: fb5d8dcfebd5f2b7fb123aa9dec193501c43c74e
+  retrieved: true

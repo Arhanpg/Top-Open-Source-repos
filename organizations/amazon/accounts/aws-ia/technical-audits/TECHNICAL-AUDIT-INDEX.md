@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-08T08:06:15+00:00
+Updated: 2026-12-09T01:02:54+00:00
 
 ## Status counts
 
-- evidence_only: 133
+- evidence_only: 140
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -147,4 +147,11 @@ Updated: 2026-12-08T08:06:15+00:00
 | cfn-ps-uipath-robot-682291721 | evidence_only | [cfn-ps-uipath-robot-682291721.md](cfn-ps-uipath-robot-682291721.md) | [cfn-ps-uipath-robot-682291721.yaml](cfn-ps-uipath-robot-682291721.yaml) |
 | cfn-ps-vesoft-nebula-graph-cloud-682253432 | evidence_only | [cfn-ps-vesoft-nebula-graph-cloud-682253432.md](cfn-ps-vesoft-nebula-graph-cloud-682253432.md) | [cfn-ps-vesoft-nebula-graph-cloud-682253432.yaml](cfn-ps-vesoft-nebula-graph-cloud-682253432.yaml) |
 | cfn-ps-vmware-tanzu-application-platform-682324926 | evidence_only | [cfn-ps-vmware-tanzu-application-platform-682324926.md](cfn-ps-vmware-tanzu-application-platform-682324926.md) | [cfn-ps-vmware-tanzu-application-platform-682324926.yaml](cfn-ps-vmware-tanzu-application-platform-682324926.yaml) |
+| cloudformation-aws-marketplace-saas-381568549 | evidence_only | [cloudformation-aws-marketplace-saas-381568549.md](cloudformation-aws-marketplace-saas-381568549.md) | [cloudformation-aws-marketplace-saas-381568549.yaml](cloudformation-aws-marketplace-saas-381568549.yaml) |
+| cloudformation-base-eks-645520530 | evidence_only | [cloudformation-base-eks-645520530.md](cloudformation-base-eks-645520530.md) | [cloudformation-base-eks-645520530.yaml](cloudformation-base-eks-645520530.yaml) |
+| cloudformation-bigid-resource-providers-505582245 | evidence_only | [cloudformation-bigid-resource-providers-505582245.md](cloudformation-bigid-resource-providers-505582245.md) | [cloudformation-bigid-resource-providers-505582245.yaml](cloudformation-bigid-resource-providers-505582245.yaml) |
+| cloudformation-cloudflare-resource-providers-505576703 | evidence_only | [cloudformation-cloudflare-resource-providers-505576703.md](cloudformation-cloudflare-resource-providers-505576703.md) | [cloudformation-cloudflare-resource-providers-505576703.yaml](cloudformation-cloudflare-resource-providers-505576703.yaml) |
+| cloudformation-databricks-resource-providers-505578670 | evidence_only | [cloudformation-databricks-resource-providers-505578670.md](cloudformation-databricks-resource-providers-505578670.md) | [cloudformation-databricks-resource-providers-505578670.yaml](cloudformation-databricks-resource-providers-505578670.yaml) |
+| cloudformation-dynatrace-resource-providers-500936480 | evidence_only | [cloudformation-dynatrace-resource-providers-500936480.md](cloudformation-dynatrace-resource-providers-500936480.md) | [cloudformation-dynatrace-resource-providers-500936480.yaml](cloudformation-dynatrace-resource-providers-500936480.yaml) |
+| cloudformation-fastly-resource-providers-505579394 | evidence_only | [cloudformation-fastly-resource-providers-505579394.md](cloudformation-fastly-resource-providers-505579394.md) | [cloudformation-fastly-resource-providers-505579394.yaml](cloudformation-fastly-resource-providers-505579394.yaml) |
 | github-411533239 | evidence_only | [github-411533239.md](github-411533239.md) | [github-411533239.yaml](github-411533239.yaml) |

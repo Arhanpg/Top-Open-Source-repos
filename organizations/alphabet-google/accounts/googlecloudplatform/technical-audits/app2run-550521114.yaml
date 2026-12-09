@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:52:51+00:00'
+evidence_fingerprint: f18d42a1b610604e801cacccb7067152bec9e4a34999febcbdc8bbb7968576a3
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/app2run
+  repository_id: 550521114
+  url: https://github.com/GoogleCloudPlatform/app2run
+  description: app2run is a python CLI tool to translate App Engine configuration into compatible Cloud Run configuration,
+    it aims to help App Engine users to migrate their App Engine applications to Cloud Run.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-01-20T18:57:00Z'
+  stars: 14
+  readme_url: https://github.com/GoogleCloudPlatform/app2run/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c7744489d610a1af4ee257016f84bcbf380b7c84
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - app2run/main.py
+  - app2run/commands/list_incompatible_features.py
+  repository_tree:
+    status: captured
+    sha: 6790568734bf6ff8f1f1227c5dec4620a4f66673
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: app2run is a Python CLI tool to assist migration of App Engine applications to Cloud Run. The tool supports
+    planning, and early testing by identifying the use of incompatible features (features not supported on Cloud
+    Run), and translates your App Engine app.yaml file or a deployed App Engine app into a comparable Cloud Run
+    service configuration with minimal changes.
+  why_used: app2run is a python CLI tool to translate App Engine configuration into compatible Cloud Run configuration,
+    it aims to help App Engine users to migrate their App Engine applications to Cloud Run.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app2run/main.py, app2run/__init__.py,
+    app2run/commands/__init__.py, app2run/commands/list_incompatible_features.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/app2run/blob/main/README.md
+  path: README.md
+  blob_sha: c7744489d610a1af4ee257016f84bcbf380b7c84
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 87c50fd9d31b8e8581eead5961be314aabd20d49
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 191183
+    HTML: 845
+- type: Git tree
+  status: captured
+  sha: 6790568734bf6ff8f1f1227c5dec4620a4f66673
+  truncated: false
+- type: source_file
+  path: app2run/main.py
+  blob_sha: b5e53f5aa09e6bf3c24bf3948249c2ef72bb6ddb
+  retrieved: true
+- type: source_file
+  path: app2run/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: app2run/commands/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: app2run/commands/list_incompatible_features.py
+  blob_sha: 350e0fd49dea6578a63a3c98edc90ddb073c8c5c
+  retrieved: true

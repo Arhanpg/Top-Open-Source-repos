@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:42:28+00:00'
+evidence_fingerprint: bd29ac0ba346e2982901e891e2314e21e87a8235f15dffd858e5e12765bb3a2c
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/titan-dex
+  repository_id: 194606378
+  url: https://github.com/baidu/titan-dex
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-11T13:18:54Z'
+  stars: 218
+  readme_url: https://github.com/baidu/titan-dex/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7d605559bd58a3ec0ad478510526d8c7a6a2a301
+  manifest_paths:
+  - build.gradle
+  - buildSrc/build.gradle
+  - dex-analyzer/build.gradle
+  - dex-core/build.gradle
+  - dex-extensions/build.gradle
+  - dex-io/build.gradle
+  source_files_inspected:
+  - dex-lib/src/main/java/com/baidu/titan/dexlib/dx/command/annotool/Main.java
+  - dex-lib/src/main/java/com/baidu/titan/dexlib/dx/command/dexer/Main.java
+  - dex-lib/src/main/java/com/baidu/titan/dexlib/dx/command/dump/Main.java
+  - dex-lib/src/main/java/com/baidu/titan/dexlib/dx/command/findusages/Main.java
+  repository_tree:
+    status: captured
+    sha: e16cd9f20499f0fcb37baada06e593e282cff644
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Titan-Dex是面向Android Dalvik(ART)字节码（bytecode）格式的操纵框架，可以在二进制格式下实现修改已有的类，或者动态生成新的类。 功能类似于著名的针对JVM字节码格式的ASM框架，在Android平台上从JVM
+    Class格式到Dex格式要经过dx、d8等工具的转换， 有些情况下会造成期望结果的失真，而Titan-Dex针对Dalvik(ART)字节码格式，可以所操纵就所得的效果，在有些场景下更加适合，比如在Titan-Hotfix,还有classes.dex体积分析与优化等项目中就使用了Titan-Dex。
+    基于Titan-Dex最基础的操纵框架能力，还包含了一系列的字节码转换、代码流图分析、multi-dex分包等工具集合。
+  why_used: Titan-Dex是面向Android Dalvik(ART)字节码（bytecode）格式的操纵框架，可以在二进制格式下实现修改已有的类，或者动态生成新的类。 功能类似于著名的针对JVM字节码格式的ASM框架，在Android平台上从JVM
+    Class格式到Dex格式要经过dx、d8等工具的转换， 有些情况下会造成期望结果的失真，而Titan-Dex针对Dalvik(ART)字节码格式，可以所操纵就所得的效果，在有些场景下更加适合，比如在Titan-Hotfix,还有classes.dex体积分析与优化等项目中就使用了Titan-Dex。
+    基于Titan-Dex最基础的操纵框架能力，还包含了一系列的字节码转换、代码流图分析、multi-dex分包等工具集合。
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dex-lib/src/main/java/com/baidu/titan/dexlib/dx/command/annotool/Main.java,
+    dex-lib/src/main/java/com/baidu/titan/dexlib/dx/command/dexer/Main.java, dex-lib/src/main/java/com/baidu/titan/dexlib/dx/command/dump/Main.java,
+    dex-lib/src/main/java/com/baidu/titan/dexlib/dx/command/findusages/Main.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/titan-dex/blob/master/README.md
+  path: README.md
+  blob_sha: 7d605559bd58a3ec0ad478510526d8c7a6a2a301
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: ae630d99624b8b89b659741d2f96c54bcec02afe
+  retrieved: true
+- type: manifest
+  path: buildSrc/build.gradle
+  blob_sha: caac53cd345536a6559fe237cb4f802ac25999bc
+  retrieved: true
+- type: manifest
+  path: dex-analyzer/build.gradle
+  blob_sha: 28a9704d4f7a7cd9ef3115725eb6ba26eddb0959
+  retrieved: true
+- type: manifest
+  path: dex-core/build.gradle
+  blob_sha: 46226e04bbf9936aa6656a751c5e1e2f9b0c2e37
+  retrieved: true
+- type: manifest
+  path: dex-extensions/build.gradle
+  blob_sha: f9891f9918ea6d3ce9d6cd1b28fb36d5466cde4f
+  retrieved: true
+- type: manifest
+  path: dex-io/build.gradle
+  blob_sha: 448c72014721f5478f61e44c722f043581c9e4a4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 3646518
+    HTML: 2300
+- type: Git tree
+  status: captured
+  sha: e16cd9f20499f0fcb37baada06e593e282cff644
+  truncated: false
+- type: source_file
+  path: dex-lib/src/main/java/com/baidu/titan/dexlib/dx/command/annotool/Main.java
+  blob_sha: c0764ce3a73113d993b75b2a3bf35e3d60854eef
+  retrieved: true
+- type: source_file
+  path: dex-lib/src/main/java/com/baidu/titan/dexlib/dx/command/dexer/Main.java
+  blob_sha: bff96e5c5f4289f914c285aa37f78b84d01b3427
+  retrieved: true
+- type: source_file
+  path: dex-lib/src/main/java/com/baidu/titan/dexlib/dx/command/dump/Main.java
+  blob_sha: 524e56da19f37f1e38d043690f42481f2ee293bc
+  retrieved: true
+- type: source_file
+  path: dex-lib/src/main/java/com/baidu/titan/dexlib/dx/command/findusages/Main.java
+  blob_sha: 10143ae1cb0d7254527e1ba86b62687db1a948dc
+  retrieved: true

@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:53:16+00:00'
+evidence_fingerprint: fa07f9bd830c8e1c482b0bbc3fd810927b09fda9c0f73d1885660fc553ddd4a6
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-actionmailbox-ses-ruby
+  repository_id: 886835078
+  url: https://github.com/aws/aws-actionmailbox-ses-ruby
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T21:44:08Z'
+  stars: 10
+  readme_url: https://github.com/aws/aws-actionmailbox-ses-ruby/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3541f57bc58a54657943a0cc427b0a264ba07334
+  manifest_paths:
+  - Gemfile
+  - spec/dummy/Gemfile
+  source_files_inspected:
+  - app/controllers/action_mailbox/ingresses/ses/inbound_emails_controller.rb
+  - lib/aws-actionmailbox-ses.rb
+  - lib/aws/action_mailbox/ses/engine.rb
+  - lib/aws/action_mailbox/ses/rspec.rb
+  repository_tree:
+    status: captured
+    sha: e888f1ca7ce7aa7d662c5a041964aca40389da09
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This gem contains an ActionMailbox ingress using Amazon SES, SNS, and S3.
+  why_used: This gem contains an ActionMailbox ingress using Amazon SES, SNS, and S3.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/controllers/action_mailbox/ingresses/ses/inbound_emails_controller.rb,
+    lib/aws-actionmailbox-ses.rb, lib/aws/action_mailbox/ses/engine.rb, lib/aws/action_mailbox/ses/rspec.rb'
+  setup_and_usage:
+  - 'Installation: Add this gem to your Rails project''s Gemfile:'
+  - 'Installation: gem ''aws-sdk-rails'', ''~> 5'''
+  - 'Installation: gem ''aws-actionmailbox-ses'', ''~> 0'''
+  - 'Installation: Then run bundle install.'
+  - 'Installation: This gem also brings in the following AWS gems:'
+  - 'Installation: You will have to ensure that you provide credentials for the SDK to use. See the'
+  - 'Installation: latest AWS SDK for Ruby Docs'
+  - 'Installation: If you''re running your Rails application on Amazon EC2, the AWS SDK will'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-actionmailbox-ses-ruby/blob/main/README.md
+  path: README.md
+  blob_sha: 3541f57bc58a54657943a0cc427b0a264ba07334
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 6e072d3411a6e40e177a5ad9cfc1268e7dc0beb2
+  retrieved: true
+- type: manifest
+  path: spec/dummy/Gemfile
+  blob_sha: 16a4c011d830e7db5d65bef1280e60c9a73bc559
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 38302
+    HTML: 1059
+- type: Git tree
+  status: captured
+  sha: e888f1ca7ce7aa7d662c5a041964aca40389da09
+  truncated: false
+- type: source_file
+  path: app/controllers/action_mailbox/ingresses/ses/inbound_emails_controller.rb
+  blob_sha: b9ed9d23f2f3182a4a04773d702f732eda03e0b4
+  retrieved: true
+- type: source_file
+  path: lib/aws-actionmailbox-ses.rb
+  blob_sha: f23d200426cd148aecf797e7310a3f638cd900c7
+  retrieved: true
+- type: source_file
+  path: lib/aws/action_mailbox/ses/engine.rb
+  blob_sha: f88f2a23093e4ee1b7b3f95a353ff6d4859fe0aa
+  retrieved: true
+- type: source_file
+  path: lib/aws/action_mailbox/ses/rspec.rb
+  blob_sha: 30bd366d846b5aa2d26a34817318765f3916a270
+  retrieved: true

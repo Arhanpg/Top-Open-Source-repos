@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-28T07:06:41+00:00'
-evidence_fingerprint: 887de575ff1e74235037c3a09b314e67152c9d1b54221f5e537095d1927d20cf
+generated_at: '2026-12-09T01:00:05+00:00'
+evidence_fingerprint: aabce1452f359bae082399ad17b3aec7e3bf4602bad2b49dc69235fe312f5c47
 repository_metadata:
   company: SAP
   account: sap-tutorials
@@ -14,18 +14,18 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-22T16:05:33Z'
+  pushed_at: '2026-12-06T09:09:13Z'
   stars: 15
   readme_url: https://github.com/sap-tutorials/tutorials-ims/blob/main/README.md
   readme_path: README.md
   readme_sha: c2e1b21992b2da5fc00dab073dd7bec843c136f8
   manifest_paths:
   - package.json
+  - approuter-activity-badges/package.json
   - approuter/package.json
   - db-qa/package.json
   - hugo-apps/package.json
   - srv-mcp/package.json
-  - srv-qa/package.json
   source_files_inspected:
   - hugo-apps/src/channels-directory/index.ts
   - hugo-apps/src/channels-health/index.ts
@@ -33,7 +33,7 @@ repository_metadata:
   - hugo-apps/src/homepage-explainers/index.ts
   repository_tree:
     status: captured
-    sha: c4d82ad151cfea0a307fc9c51906ad401ddc5504
+    sha: 2238404b447167b4fade6086e629f784d0d9fe23
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -92,10 +92,10 @@ analysis:
     - '@sap/xsenv'
     - '@sap/xssec'
     - '@socket.io/redis-adapter'
-    - '@tutorials/content'
     - '@tutorials/core'
     - '@tutorials/mcp'
     - '@types/sanitize-html'
+    - '@ui5/cli'
     - '@ui5/webcomponents'
     - '@ui5/webcomponents-fiori'
     - '@ui5/webcomponents-icons'
@@ -123,7 +123,7 @@ analysis:
     - gray-matter
     - happy-dom
     - hdb
-    - hugo-extended
+    - ioredis
     - jose
     - js-yaml
     - jsqr
@@ -170,8 +170,10 @@ analysis:
     - vitest
     - vue
     - vue-virtual-scroller
+    - ws
     - yaml
     - yauzl
+    - zod
     build_and_package_tools:
     - npm-compatible manifest
     runtimes: []
@@ -209,11 +211,15 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 932650946666be2f00a5c45f085ff62016470c2c
+  blob_sha: dbdbc716793367a16c41dd6d2b02979d0a276746
+  retrieved: true
+- type: manifest
+  path: approuter-activity-badges/package.json
+  blob_sha: 7b6635c3364c7198f7ef1c91752c4b77fde997a3
   retrieved: true
 - type: manifest
   path: approuter/package.json
-  blob_sha: 9117a18769a8d472037714ef4e516e170361f602
+  blob_sha: 86a9692390f30b95f9b8d6d7678ab129d9c8d79d
   retrieved: true
 - type: manifest
   path: db-qa/package.json
@@ -221,23 +227,19 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: hugo-apps/package.json
-  blob_sha: 6515f2559844b3f7186f399d624844a7f38edfe7
+  blob_sha: 47fbedff81acb2a5c4dee57aea86b59e9a89bad7
   retrieved: true
 - type: manifest
   path: srv-mcp/package.json
-  blob_sha: aedc7125fc39de58ae53e76e666b0ecc11aef060
-  retrieved: true
-- type: manifest
-  path: srv-qa/package.json
-  blob_sha: 48de30c65e3f93b214a2559f8fcfda30bb039177
+  blob_sha: e60a3bec70886298c84882a6a462fa0ff052128a
   retrieved: true
 - type: GitHub Languages API
   values:
-    JavaScript: 13110525
-    TypeScript: 5124634
+    JavaScript: 14514527
+    TypeScript: 5144401
     Vue: 1290288
-    CAP CDS: 661336
-    HTML: 613383
+    CAP CDS: 668523
+    HTML: 616125
     CSS: 446694
     Shell: 29855
     PowerShell: 15137
@@ -245,7 +247,7 @@ evidence_sources:
     EJS: 8933
 - type: Git tree
   status: captured
-  sha: c4d82ad151cfea0a307fc9c51906ad401ddc5504
+  sha: 2238404b447167b4fade6086e629f784d0d9fe23
   truncated: false
 - type: source_file
   path: hugo-apps/src/channels-directory/index.ts

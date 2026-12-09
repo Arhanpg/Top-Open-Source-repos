@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:53:24+00:00'
+evidence_fingerprint: 0840bcdce1e6dfc118a0d858be42ff8a409a6d620553825c254d4b6e18ad4a5a
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/resource-provider-enhanced-schemas
+  repository_id: 1242796371
+  url: https://github.com/aws-cloudformation/resource-provider-enhanced-schemas
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T20:24:39Z'
+  stars: 3
+  readme_url: https://github.com/aws-cloudformation/resource-provider-enhanced-schemas/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 24b9b553f52bd8a57f25639f3a1c35b0084ea6a9
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/cfn_schemas/cli.py
+  - src/cfn_schemas/__init__.py
+  - src/cfn_schemas/assembly.py
+  - src/cfn_schemas/audit.py
+  repository_tree:
+    status: captured
+    sha: f082c564d999d6dbd8ae708a736dcb52b459d45c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Enhanced AWS CloudFormation resource provider schemas with additional validation constraints extracted
+    from AWS APIs, Smithy models, and expert knowledge.
+  why_used: Enhanced AWS CloudFormation resource provider schemas with additional validation constraints extracted
+    from AWS APIs, Smithy models, and expert knowledge.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - regex
+    - requests
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cfn_schemas/cli.py,
+    src/cfn_schemas/__init__.py, src/cfn_schemas/assembly.py, src/cfn_schemas/audit.py'
+  setup_and_usage:
+  - 'Usage: Download the latest schemas from the latest release:'
+  - 'Usage: - **schemas-cfn-lint.zip** — Content-addressed schemas with per-region mappings and custom validation
+    keywords'
+  - 'Usage: - **schemas-standard.zip** — Flat per-resource-type schemas with standard JSON Schema keywords'
+  - 'Usage: - **patches.zip** — Raw human-authored patch overlays (custom validation keywords)'
+  - 'Usage: - **patches-standard.zip** — Patch overlays with custom keywords translated to standard JSON Schema,
+    for consumers that overlay patches onto a base schema but only support Draft-7'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/resource-provider-enhanced-schemas/blob/main/README.md
+  path: README.md
+  blob_sha: 24b9b553f52bd8a57f25639f3a1c35b0084ea6a9
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: f645a7966ebf9df89f597c3f6a3529e5fd431fef
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 240717
+- type: Git tree
+  status: captured
+  sha: f082c564d999d6dbd8ae708a736dcb52b459d45c
+  truncated: false
+- type: source_file
+  path: src/cfn_schemas/cli.py
+  blob_sha: c6df9f878ab27f9f8fab3b26ae8e7d1bd05ec1cb
+  retrieved: true
+- type: source_file
+  path: src/cfn_schemas/__init__.py
+  blob_sha: 44b9acd852e15656ddd208908b03a0eb4af25975
+  retrieved: true
+- type: source_file
+  path: src/cfn_schemas/assembly.py
+  blob_sha: 740374cb44d3a68b416fe6e994328f650e5f3589
+  retrieved: true
+- type: source_file
+  path: src/cfn_schemas/audit.py
+  blob_sha: 22dfd282a4dac4f7a78ed6b3c7ffc373cb537d73
+  retrieved: true

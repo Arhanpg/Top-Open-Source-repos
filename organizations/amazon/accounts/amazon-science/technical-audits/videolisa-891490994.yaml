@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:40:51+00:00'
+evidence_fingerprint: 9f2ef1704f19f3eca2e743afbb3abfb4fc166ee26244b43e1bb1c3c282d3327a
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/VideoLISA
+  repository_id: 891490994
+  url: https://github.com/amazon-science/VideoLISA
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-11T16:17:29Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/VideoLISA/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 35dcbeca3e0224941e568e37cd38246da6d81f54
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - evaluation/mevis_val_u/eval_mevis.py
+  - evaluation/mevis_val_u/inference_mevis.py
+  - evaluation/mevis_val_u/metrics.py
+  - evaluation/mevis_val_u/run_eval_mevis.sh
+  repository_tree:
+    status: captured
+    sha: c48aa2d478033c081296f9e1b0c5205437fe7ee1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Zechen Bai 1 &nbsp; Tong He 2 &nbsp; Haiyang Mei 1 &nbsp; Pichao Wang 2 &nbsp; Ziteng Gao 1 &nbsp; Joya
+    Chen 1 &nbsp; Lei Liu 2 &nbsp; Zheng Zhang 2 &nbsp; Mike Zheng Shou 1 &nbsp;
+  why_used: Zechen Bai 1 &nbsp; Tong He 2 &nbsp; Haiyang Mei 1 &nbsp; Pichao Wang 2 &nbsp; Ziteng Gao 1 &nbsp; Joya
+    Chen 1 &nbsp; Lei Liu 2 &nbsp; Zheng Zhang 2 &nbsp; Mike Zheng Shou 1 &nbsp;
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - bitsandbytes
+    - deepspeed
+    - einops
+    - einops-exts
+    - fastapi
+    - gradio
+    - gradio_client
+    - httpx
+    - markdown2
+    - ninja
+    - numpy
+    - opencv-python
+    - peft
+    - pycocotools
+    - pydantic
+    - requests
+    - scikit-image
+    - scikit-learn
+    - sentencepiece
+    - shortuuid
+    - tensorboard
+    - timm
+    - tokenizers
+    - torch
+    - torchvision
+    - transformers
+    - uvicorn
+    - wandb
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evaluation/mevis_val_u/eval_mevis.py,
+    evaluation/mevis_val_u/inference_mevis.py, evaluation/mevis_val_u/metrics.py, evaluation/mevis_val_u/run_eval_mevis.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/VideoLISA/blob/main/README.md
+  path: README.md
+  blob_sha: 35dcbeca3e0224941e568e37cd38246da6d81f54
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 52091eb2304cf3b7704b996ffc226b5e5970ff95
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 395202
+    Shell: 3346
+- type: Git tree
+  status: captured
+  sha: c48aa2d478033c081296f9e1b0c5205437fe7ee1
+  truncated: false
+- type: source_file
+  path: evaluation/mevis_val_u/eval_mevis.py
+  blob_sha: bd550085f805f52715e77e8320b68e0a66781109
+  retrieved: true
+- type: source_file
+  path: evaluation/mevis_val_u/inference_mevis.py
+  blob_sha: 147d79462deafa12947970d92c201b860cf6313a
+  retrieved: true
+- type: source_file
+  path: evaluation/mevis_val_u/metrics.py
+  blob_sha: a2f7810e3f86042ee8886131aacab26cd6fae2ec
+  retrieved: true
+- type: source_file
+  path: evaluation/mevis_val_u/run_eval_mevis.sh
+  blob_sha: 7384838b51d3753836e114a24af203f0591717af
+  retrieved: true

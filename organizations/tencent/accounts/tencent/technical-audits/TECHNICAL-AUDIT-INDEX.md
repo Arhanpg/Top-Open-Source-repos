@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-08T08:06:11+00:00
+Updated: 2026-12-09T01:02:49+00:00
 
 ## Status counts
 
-- evidence_only: 93
+- evidence_only: 99
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -105,7 +105,13 @@ Updated: 2026-12-08T08:06:11+00:00
 | opensourcetalent-366635554 | evidence_only | [opensourcetalent-366635554.md](opensourcetalent-366635554.md) | [opensourcetalent-366635554.yaml](opensourcetalent-366635554.yaml) |
 | patrickstar-353968278 | evidence_only | [patrickstar-353968278.md](patrickstar-353968278.md) | [patrickstar-353968278.yaml](patrickstar-353968278.yaml) |
 | pebble-58355714 | evidence_only | [pebble-58355714.md](pebble-58355714.md) | [pebble-58355714.yaml](pebble-58355714.yaml) |
+| phoenixgo-132723022 | evidence_only | [phoenixgo-132723022.md](phoenixgo-132723022.md) | [phoenixgo-132723022.yaml](phoenixgo-132723022.yaml) |
+| playcoder-1213102235 | evidence_only | [playcoder-1213102235.md](playcoder-1213102235.md) | [playcoder-1213102235.yaml](playcoder-1213102235.yaml) |
+| pocketflow-155518202 | evidence_only | [pocketflow-155518202.md](pocketflow-155518202.md) | [pocketflow-155518202.yaml](pocketflow-155518202.yaml) |
 | points-gui-1148485360 | evidence_only | [points-gui-1148485360.md](points-gui-1148485360.md) | [points-gui-1148485360.yaml](points-gui-1148485360.yaml) |
 | points-reader-1038497145 | evidence_only | [points-reader-1038497145.md](points-reader-1038497145.md) | [points-reader-1038497145.yaml](points-reader-1038497145.yaml) |
 | points-seeker-1190172285 | evidence_only | [points-seeker-1190172285.md](points-seeker-1190172285.md) | [points-seeker-1190172285.yaml](points-seeker-1190172285.yaml) |
+| powerfl-anongbdt-1080877160 | evidence_only | [powerfl-anongbdt-1080877160.md](powerfl-anongbdt-1080877160.md) | [powerfl-anongbdt-1080877160.yaml](powerfl-anongbdt-1080877160.yaml) |
 | prd-generator-1473825059 | evidence_only | [prd-generator-1473825059.md](prd-generator-1473825059.md) | [prd-generator-1473825059.yaml](prd-generator-1473825059.yaml) |
+| pysc2tencentextension-162408212 | evidence_only | [pysc2tencentextension-162408212.md](pysc2tencentextension-162408212.md) | [pysc2tencentextension-162408212.yaml](pysc2tencentextension-162408212.yaml) |
+| qmui-android-88970564 | evidence_only | [qmui-android-88970564.md](qmui-android-88970564.md) | [qmui-android-88970564.yaml](qmui-android-88970564.yaml) |

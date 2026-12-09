@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T18:58:16+00:00
+- Generated: 2026-12-09T00:43:40+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, logging/go.mod, installation/base/go.mod, installation/chart/go.mod, .github/actions/test-rbac-propagation/go.mod
 - Sampled source files: .github/actions/test-rbac-propagation/main.go, installation/base/annotation/disclaimer.go, installation/base/annotation/disclaimer_test.go, installation/base/resource/delete.go
 - Git tree state: captured
-- Evidence fingerprint: 3fc1c8a22e12f72b6bfe6da2e8537d5daf438767ffbe703ef1631880ca339dba
+- Evidence fingerprint: 02cfe8d51105d4cfb6ae92b1efbe3cf3de39df00acd493e074325c027c91bf2d
 
 ## Unverified / unknown
 

@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:52:15+00:00'
+evidence_fingerprint: 55fe550dac8d6fa807d659806402410a6f1d531eb6025db5a3de6a93bdb7b264
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/cloud-btp-cli-api-codejam
+  repository_id: 477784554
+  url: https://github.com/SAP-samples/cloud-btp-cli-api-codejam
+  description: Material for the CodeJam on the CLI and APIs for the SAP Business Technology Platform.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-05T07:46:39Z'
+  stars: 29
+  readme_url: https://github.com/SAP-samples/cloud-btp-cli-api-codejam/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b93396ceae178b12ee9f095d7cee8b45724f8e44
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - exercises/06-core-services-api-creds/lib.sh
+  - exercises/07-core-services-api-call/lib.sh
+  - scripts/lib.sh
+  repository_tree:
+    status: captured
+    sha: 8ea4129ee1a4c92e1e7e84ed6b02765ce58fd7d9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the material for the "Hands-on with the btp CLI and APIs" CodeJam, a CodeJam
+    within the SAP CodeJam group.
+  why_used: Material for the CodeJam on the CLI and APIs for the SAP Business Technology Platform.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: exercises/06-core-services-api-creds/lib.sh,
+    exercises/07-core-services-api-call/lib.sh, scripts/lib.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/cloud-btp-cli-api-codejam/blob/main/README.md
+  path: README.md
+  blob_sha: b93396ceae178b12ee9f095d7cee8b45724f8e44
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: b2350eef8dc86571226c7484c88b7afc461f5e79
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 5003
+    Dockerfile: 1909
+- type: Git tree
+  status: captured
+  sha: 8ea4129ee1a4c92e1e7e84ed6b02765ce58fd7d9
+  truncated: false
+- type: source_file
+  path: exercises/06-core-services-api-creds/lib.sh
+  blob_sha: 49feab9812947b56ffa3d06cf107bb0b4a501001
+  retrieved: true
+- type: source_file
+  path: exercises/07-core-services-api-call/lib.sh
+  blob_sha: 49feab9812947b56ffa3d06cf107bb0b4a501001
+  retrieved: true
+- type: source_file
+  path: scripts/lib.sh
+  blob_sha: fe255a2c74d772735af5de6ff0315b7e6b8027bd
+  retrieved: true

@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:50:52+00:00'
+evidence_fingerprint: 7272dc89866041325d90662dbb888ad353fb95ddbd63beb26ca51613d45b4786
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/warp-transducer
+  repository_id: 580415405
+  url: https://github.com/PaddlePaddle/warp-transducer
+  description: A fast parallel implementation of RNN Transducer.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2022-12-21T14:49:33Z'
+  stars: 2
+  readme_url: https://github.com/PaddlePaddle/warp-transducer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 11263ef6cebde4f08818507251ba4b1be75fafb0
+  manifest_paths:
+  - CMakeLists.txt
+  - pytorch_binding/setup.py
+  source_files_inspected:
+  - pytorch_binding/src/binding.cpp
+  - src/rnnt_entrypoint.cpp
+  - build.sh
+  - include/detail/cpu_rnnt.h
+  repository_tree:
+    status: captured
+    sha: 13487095c319371a25ac8c8f54822312b8b56eb2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A fast parallel implementation of RNN Transducer (Graves 2013 joint network), on both CPU and GPU.
+  why_used: A fast parallel implementation of RNN Transducer.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Jupyter Notebook
+    - Cuda
+    - Python
+    - CMake
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pytorch_binding/src/binding.cpp,
+    src/rnnt_entrypoint.cpp, build.sh, include/detail/cpu_rnnt.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/warp-transducer/blob/master/README.md
+  path: README.md
+  blob_sha: 11263ef6cebde4f08818507251ba4b1be75fafb0
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: e961d0217b25c1361f40aab54f685628078c10d8
+  retrieved: true
+- type: manifest
+  path: pytorch_binding/setup.py
+  blob_sha: ad960ea2786f9d926945095b47f41518a46d6101
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 90319
+    Jupyter Notebook: 35504
+    Cuda: 28004
+    Python: 23981
+    CMake: 10300
+    C: 8530
+    Shell: 591
+- type: Git tree
+  status: captured
+  sha: 13487095c319371a25ac8c8f54822312b8b56eb2
+  truncated: false
+- type: source_file
+  path: pytorch_binding/src/binding.cpp
+  blob_sha: aef85f21541730429676857b26dca02e30ce083b
+  retrieved: true
+- type: source_file
+  path: src/rnnt_entrypoint.cpp
+  blob_sha: 5641482b8092c77342f58bd98fcfecab6690d227
+  retrieved: true
+- type: source_file
+  path: build.sh
+  blob_sha: 96ea726bc533bba7351661240ad88975a681faf0
+  retrieved: true
+- type: source_file
+  path: include/detail/cpu_rnnt.h
+  blob_sha: 71015efaaa636ac713975ae8cfae9e4723d88ace
+  retrieved: true

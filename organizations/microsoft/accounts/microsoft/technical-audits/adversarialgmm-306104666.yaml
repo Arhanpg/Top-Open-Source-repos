@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T01:02:44+00:00'
+evidence_fingerprint: 88acad8bfa865ba49671e8342e8a2b04ccaa97a45c2e227f6ad4911011034f78
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AdversarialGMM
+  repository_id: 306104666
+  url: https://github.com/microsoft/AdversarialGMM
+  description: Minimax Estimation of Conditional Moment Models
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-12T18:16:19Z'
+  stars: 33
+  readme_url: https://github.com/microsoft/AdversarialGMM/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 18ee765a9a45d9cfa3ebaa4c61e2def0bac0e50a
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - deepgmm/baselines/abstract_baseline.py
+  - deepgmm/baselines/agmm/deep_gmm.py
+  repository_tree:
+    status: captured
+    sha: a93ce0dbb557f9e3a0218fe22bf80d7fe42c84a2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Code for replication of experiments in the paper:'
+  why_used: Minimax Estimation of Conditional Moment Models
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deepgmm/baselines/__init__.py,
+    deepgmm/baselines/abstract_baseline.py, deepgmm/baselines/agmm/__init__.py, deepgmm/baselines/agmm/deep_gmm.py'
+  setup_and_usage:
+  - 'Installation: Before running any script you need to install the mliv package by running:'
+  - 'Installation: python setup.py develop'
+  - 'Installation: The main dependencies of the package are, cvxopt, scikit-learn, numpy, pytorch.'
+  - 'Installation: cvxopt is installed by running the setup.py command above. The rest need to be installed independently.'
+  limitations:
+  - 'Security: Microsoft takes the security of our software products and services seriously, which includes all
+    source code repositories managed through our GitHub organizations, which include Microsoft, Azure, DotNet, AspNet,
+    Xamarin, and our GitHub organizations.'
+  - 'Security: If you believe you have found a security vulnerability in any Microsoft-owned repository that meets
+    Microsoft''s Microsoft''s definition of a security vulnerability), please report it to us as described below.'
+  - 'Reporting Security Issues: **Please do not report security vulnerabilities through public GitHub issues.**'
+  - 'Reporting Security Issues: Instead, please report them to the Microsoft Security Response Center (MSRC) at
+    https://msrc.microsoft.com/create-report.'
+  - 'Reporting Security Issues: If you prefer to submit without logging in, send email to secure@microsoft.com.
+    If possible, encrypt your message with our PGP key; please download it from the the Microsoft Security Response
+    Center PGP Key page.'
+  - 'Reporting Security Issues: You should receive a response within 24 hours. If for some reason you do not, please
+    follow up via email to ensure we received your original message. Additional information can be found at microsoft.com/msrc.'
+  - 'Reporting Security Issues: Please include the requested information listed below (as much as you can provide)
+    to help us better understand the nature and scope of the possible issue:'
+  - 'Reporting Security Issues: * Type of issue (e.g. buffer overflow, SQL injection, cross-site scripting, etc.)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AdversarialGMM/blob/main/README.md
+  path: README.md
+  blob_sha: 18ee765a9a45d9cfa3ebaa4c61e2def0bac0e50a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: d3f5a12faa99758192ecc4ed3fc22c9249232e86
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: b80351d95aff3b3c8a0f08e38986d250c80eb7f5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 481017
+    Jupyter Notebook: 102427
+    Shell: 1141
+- type: Git tree
+  status: captured
+  sha: a93ce0dbb557f9e3a0218fe22bf80d7fe42c84a2
+  truncated: false
+- type: source_file
+  path: deepgmm/baselines/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: deepgmm/baselines/abstract_baseline.py
+  blob_sha: ee4d1953b28332d2b0bf14f251466ce500ffea86
+  retrieved: true
+- type: source_file
+  path: deepgmm/baselines/agmm/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: deepgmm/baselines/agmm/deep_gmm.py
+  blob_sha: 64824134b07ce251416514ab4aefb0d6afb1ecd0
+  retrieved: true

@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:36:59+00:00'
+evidence_fingerprint: 63d65997b922edc5ab302c24750e3de196b8612e01a1e0d1c742caa0caf985c5
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/cloudformation-vscode
+  repository_id: 1063436367
+  url: https://github.com/aws-cloudformation/cloudformation-vscode
+  description: AWS CloudFormation VSCode
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-30T08:29:02Z'
+  stars: 4
+  readme_url: https://github.com/aws-cloudformation/cloudformation-vscode/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 20017bdf080b4a8dbdc86c0295e8088001ad87d9
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/auth/AwsCredentials.ts
+  - src/commands/Commands.ts
+  - src/extension.ts
+  - src/inlineCompletion/InlineCompletionProvider.ts
+  repository_tree:
+    status: captured
+    sha: 74da911144e8b6dcb2fdfd2aff3d45bdf0ad1913
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Language support for AWS CloudFormation templates in JSON and YAML, powered by the AWS CloudFormation
+    Language Server.
+  why_used: AWS CloudFormation VSCode
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@base2/pretty-print-object'
+    - '@eslint/js'
+    - '@types/node'
+    - '@types/semver'
+    - '@types/vscode'
+    - '@types/yauzl'
+    - '@vitest/coverage-v8'
+    - '@vitest/eslint-plugin'
+    - '@vscode/vsce'
+    - axios
+    - cross-env
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - eslint-plugin-promise
+    - eslint-plugin-security
+    - eslint-plugin-unicorn
+    - husky
+    - jscpd
+    - prettier
+    - semver
+    - ts-essentials
+    - ts-loader
+    - tsx
+    - typescript
+    - typescript-eslint
+    - vitest
+    - vscode-languageclient
+    - webpack
+    - webpack-bundle-analyzer
+    - webpack-cli
+    - yauzl
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/auth/AwsCredentials.ts,
+    src/commands/Commands.ts, src/extension.ts, src/inlineCompletion/InlineCompletionProvider.ts'
+  setup_and_usage:
+  - 'Getting started: 1. Install the extension (see Installation).'
+  - 'Getting started: 2. Open a CloudFormation template. The language server starts automatically and diagnostics
+    appear in the editor and'
+  - 'Getting started: 3. Pick the AWS region whose resource schemas you want to validate against: click the AWS
+    Region item in the status'
+  - 'Getting started: bar or run AWS CloudFormation: Update Region. The default is us-east-1, and the choice is
+    remembered across'
+  - 'Installation: Install **AWS CloudFormation** from the Visual Studio Code Marketplace or Open VSX, or download
+    the .vsix package'
+  - 'Installation: from the releases page and install it with'
+  - 'Installation: code --install-extension aws-iac-vscode.vsix or **Extensions: Install from VSIX...** in VS Code.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/cloudformation-vscode/blob/main/README.md
+  path: README.md
+  blob_sha: 20017bdf080b4a8dbdc86c0295e8088001ad87d9
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: bda8e4ba07f71e74d3544da2de24aaa4adbf83e4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 258720
+    JavaScript: 10004
+- type: Git tree
+  status: captured
+  sha: 74da911144e8b6dcb2fdfd2aff3d45bdf0ad1913
+  truncated: false
+- type: source_file
+  path: src/auth/AwsCredentials.ts
+  blob_sha: 5de39f470d0e97ac1a0950604f15439f60b78a89
+  retrieved: true
+- type: source_file
+  path: src/commands/Commands.ts
+  blob_sha: de5162fda49a0496dc9793a8dbdca9bdb6e9e498
+  retrieved: true
+- type: source_file
+  path: src/extension.ts
+  blob_sha: 5b4ccc30eb6f5c65cc4f756e1cf9a8c09ccf6c93
+  retrieved: true
+- type: source_file
+  path: src/inlineCompletion/InlineCompletionProvider.ts
+  blob_sha: 44d2f3576d16583f246b57e87e2de445834425d6
+  retrieved: true

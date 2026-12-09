@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:53:22+00:00
+- Generated: 2026-12-09T00:38:45+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No setup information established.
 - Manifests: package.json, .devcontainer/Dockerfile, eng/skill-evals/evaluation-tools/package.json, src/Components/dotnet-runtime-js/package.json, src/Components/Web.JS/package.json, src/Mvc/build/package.json
 - Sampled source files: src/Components/benchmarkapps/Wasm.Performance/TestApp/wwwroot/benchmarks/index.js, src/Components/Web.JS/src/JSInterop/index.ts, src/Components/Web.JS/src/Validation/index.ts, src/Identity/samples/IdentitySample.PasskeyUI/wwwroot/app.js
 - Git tree state: captured
-- Evidence fingerprint: 26727e963dd3d15533c22cee4e237ffa22cedae4f6dcf59235bc948d2bc5e414
+- Evidence fingerprint: 9c17c589ecef5675e76b83d8c632fdefb0c4c94e40c4b26965c53a28975c976b
 
 ## Unverified / unknown
 

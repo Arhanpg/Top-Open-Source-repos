@@ -1,0 +1,162 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:55:16+00:00'
+evidence_fingerprint: 517f6328e90462dee2343eac21d336c55616192274530a3ac2bbad2d49b3b3d4
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NVTX
+  repository_id: 249518217
+  url: https://github.com/NVIDIA/NVTX
+  description: The NVIDIA® Tools Extension SDK (NVTX) is a C-based Application Programming Interface (API) for annotating
+    events, code ranges, and resources in your applications.
+  default_branch: dev
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-02T21:19:18Z'
+  stars: 574
+  readme_url: https://github.com/NVIDIA/NVTX/blob/dev/README.md
+  readme_path: README.md
+  readme_sha: 07940f3f543f086c6d715004a7791993a1369b3e
+  manifest_paths:
+  - CMakeLists.txt
+  - c/CMakeLists.txt
+  - python/pyproject.toml
+  - python/setup.py
+  - rust/Cargo.toml
+  - tests/CMakeLists.txt
+  source_files_inspected:
+  - python/src/nvtx/__main__.py
+  - rust/crates/nvtx-sys/src/lib.rs
+  - rust/src/lib.rs
+  - c/src/nvtxw3_loader.c
+  repository_tree:
+    status: captured
+    sha: ff94b6db34aa9c7f1f88598d25e97c4659299e0b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVTX is a cross-platform API for annotating source code to provide contextual information to developer
+    tools.
+  why_used: The NVIDIA® Tools Extension SDK (NVTX) is a C-based Application Programming Interface (API) for annotating
+    events, code ranges, and resources in your applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Python
+    - Cython
+    - Rust
+    - CMake
+    - CSS
+    - Shell
+    - PowerShell
+    - Cuda
+    - Batchfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - color-name
+    - gettid
+    - nvtx-sys
+    - spin
+    - tracing
+    - tracing-core
+    - tracing-subscriber
+    - widestring
+    build_and_package_tools:
+    - Cargo manifest
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: python/src/nvtx/__main__.py,
+    rust/crates/nvtx-sys/src/lib.rs, rust/src/lib.rs, c/src/nvtxw3_loader.c'
+  setup_and_usage: []
+  limitations:
+  - 'Which platforms does NVTX support?: NVTX was designed to work on:'
+  - 'Which platforms does NVTX support?: - Linux and other POSIX-like platforms (including cygwin)'
+  - 'Which platforms does NVTX support?: Both 64-bit and 32-bit processes are supported. There are no restrictions
+    on CPU architecture.'
+  - 'Which platforms does NVTX support?: NVTX *may* work on other POSIX-like platforms, but support is not guaranteed.
+    NVTX relies on the platform''s standard API to load a dynamic library (.dll) or shared object (.so). Platforms
+    without dynamic library functionality cannot support NVTX.'
+  - 'Which platforms does NVTX support?: NVTX is _not_ supported in GPU code, such as __device__ functions in CUDA.
+    While NVTX for GPU may intuitively seem useful, keep in mind that GPUs are best utilized with thousands or millions
+    of threads running the same function in parallel. A tool tracing ranges in every thread would produce an unreasonably
+    large amount of data, and would incur lar'
+  - 'Which platforms does NVTX support?: See the documentation for individual tools to see which platforms they
+    support.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NVTX/blob/dev/README.md
+  path: README.md
+  blob_sha: 07940f3f543f086c6d715004a7791993a1369b3e
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 6213240c55e1a57c78b3174d8ff3432eafd41604
+  retrieved: true
+- type: manifest
+  path: c/CMakeLists.txt
+  blob_sha: d875ff5fd9374a27198afb7b699388f87ca82401
+  retrieved: true
+- type: manifest
+  path: python/pyproject.toml
+  blob_sha: 67a1d4c3570d50f9b7c1ac6cf0d455e4f819b808
+  retrieved: true
+- type: manifest
+  path: python/setup.py
+  blob_sha: 8b29891a478396ea3e057fe8e9386b32ca47eabd
+  retrieved: true
+- type: manifest
+  path: rust/Cargo.toml
+  blob_sha: 2989f8991d4c8736738e06337337799acbee7d3d
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: e2c165cbfd47b5447078e9e5eaa7e6fc9e9c3054
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 793494
+    C: 554169
+    Python: 227066
+    Cython: 189395
+    Rust: 184257
+    CMake: 83001
+    CSS: 23692
+    Shell: 22179
+    PowerShell: 11394
+    Cuda: 2530
+    Batchfile: 993
+    Makefile: 634
+- type: Git tree
+  status: captured
+  sha: ff94b6db34aa9c7f1f88598d25e97c4659299e0b
+  truncated: false
+- type: source_file
+  path: python/src/nvtx/__main__.py
+  blob_sha: 7f5d5ab09ba9c0ba50005b24734dc1886ed27291
+  retrieved: true
+- type: source_file
+  path: rust/crates/nvtx-sys/src/lib.rs
+  blob_sha: 8eceec5bc68b934613d3892ac6ae274e40cf92bf
+  retrieved: true
+- type: source_file
+  path: rust/src/lib.rs
+  blob_sha: 2144e9dc2d3173da8aed22e17ad14a7a246896f0
+  retrieved: true
+- type: source_file
+  path: c/src/nvtxw3_loader.c
+  blob_sha: 7a76ad54c4d78d1d9ecae7a9dd23592bb8f6edda
+  retrieved: true

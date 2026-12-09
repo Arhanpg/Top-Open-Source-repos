@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-08T08:06:20+00:00
+Updated: 2026-12-09T01:02:58+00:00
 
 ## Status counts
 
-- evidence_only: 115
+- evidence_only: 122
 - manual_reviewed: 3
 
 ## Repository dossiers
@@ -47,8 +47,15 @@ Updated: 2026-12-08T08:06:20+00:00
 | adaptivecards-75978731 | evidence_only | [adaptivecards-75978731.md](adaptivecards-75978731.md) | [adaptivecards-75978731.yaml](adaptivecards-75978731.yaml) |
 | adaptivecards-net-613995915 | evidence_only | [adaptivecards-net-613995915.md](adaptivecards-net-613995915.md) | [adaptivecards-net-613995915.yaml](adaptivecards-net-613995915.yaml) |
 | adbench-38539834 | evidence_only | [adbench-38539834.md](adbench-38539834.md) | [adbench-38539834.yaml](adbench-38539834.yaml) |
+| addingspeechtobots-169991818 | evidence_only | [addingspeechtobots-169991818.md](addingspeechtobots-169991818.md) | [addingspeechtobots-169991818.yaml](addingspeechtobots-169991818.yaml) |
+| addoutlookjapanholiday-173016559 | evidence_only | [addoutlookjapanholiday-173016559.md](addoutlookjapanholiday-173016559.md) | [addoutlookjapanholiday-173016559.yaml](addoutlookjapanholiday-173016559.yaml) |
+| addressing-signal-delay-in-deep-rl-804239518 | evidence_only | [addressing-signal-delay-in-deep-rl-804239518.md](addressing-signal-delay-in-deep-rl-804239518.md) | [addressing-signal-delay-in-deep-rl-804239518.yaml](addressing-signal-delay-in-deep-rl-804239518.yaml) |
 | adlam-display-654246770 | evidence_only | [adlam-display-654246770.md](adlam-display-654246770.md) | [adlam-display-654246770.yaml](adlam-display-654246770.yaml) |
 | adu-150630983 | evidence_only | [adu-150630983.md](adu-150630983.md) | [adu-150630983.yaml](adu-150630983.yaml) |
+| advanced-threat-analytics-95923092 | evidence_only | [advanced-threat-analytics-95923092.md](advanced-threat-analytics-95923092.md) | [advanced-threat-analytics-95923092.yaml](advanced-threat-analytics-95923092.yaml) |
+| adventureworksskiapp-54745974 | evidence_only | [adventureworksskiapp-54745974.md](adventureworksskiapp-54745974.md) | [adventureworksskiapp-54745974.yaml](adventureworksskiapp-54745974.yaml) |
+| adversarial-chatter-958806012 | evidence_only | [adversarial-chatter-958806012.md](adversarial-chatter-958806012.md) | [adversarial-chatter-958806012.yaml](adversarial-chatter-958806012.yaml) |
+| adversarialgmm-306104666 | evidence_only | [adversarialgmm-306104666.md](adversarialgmm-306104666.md) | [adversarialgmm-306104666.yaml](adversarialgmm-306104666.yaml) |
 | aec-challenge-292698088 | evidence_only | [aec-challenge-292698088.md](aec-challenge-292698088.md) | [aec-challenge-292698088.yaml](aec-challenge-292698088.yaml) |
 | afun-demos-218607748 | evidence_only | [afun-demos-218607748.md](afun-demos-218607748.md) | [afun-demos-218607748.yaml](afun-demos-218607748.yaml) |
 | agic-installer-assistant-527419290 | evidence_only | [agic-installer-assistant-527419290.md](agic-installer-assistant-527419290.md) | [agic-installer-assistant-527419290.yaml](agic-installer-assistant-527419290.yaml) |

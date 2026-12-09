@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:50:12+00:00'
+evidence_fingerprint: 8794919d211d79c4b435415d888e3b5bc682e861580e113dd53f77578896e888
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-guardduty-tester
+  repository_id: 120012982
+  url: https://github.com/awslabs/amazon-guardduty-tester
+  description: This repository can be used to generate and evaluate findings detected by Amazon GuardDuty
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T17:36:39Z'
+  stars: 439
+  readme_url: https://github.com/awslabs/amazon-guardduty-tester/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 57fcb1534664c0f246e47157424968b5e2f3c82e
+  manifest_paths:
+  - package.json
+  - lib/common/testResources/Dockerfile
+  - lib/common/compute/lambda/cfn_on_event/requirements.txt
+  - lib/common/compute/lambda/setting_restore/requirements.txt
+  - lib/common/compute/lambda/tester_lambda/requirements.txt
+  source_files_inspected:
+  - lib/common/access/iam/cfn-action-lambda-role.ts
+  - lib/common/access/iam/debian-role.ts
+  - lib/common/access/iam/driver-role.ts
+  - lib/common/access/iam/ecs-task-execution-role.ts
+  repository_tree:
+    status: captured
+    sha: 94d1d9b05603071b5a63be934a8b8289e57b5d6a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains scripts and guidance that can be used as a proof-of-concept to generate Amazon
+    GuardDuty findings related to real AWS resources. There are multiple tests that can be run independently or
+    together depending on the findings you are looking to generate. These scripts do not generate examples for every
+    possible GuardDuty finding type but do help provide insight that can help in understanding how to view and respond
+    to GuardDuty findings for resources deployed in your environment.
+  why_used: This repository can be used to generate and evaluate findings detected by Amazon GuardDuty
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - TypeScript
+    - JavaScript
+    - PHP
+    - Java
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/lambda-layer-kubectl-v32'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws_lambda_powertools
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - eslint-config-standard-with-typescript
+    - eslint-plugin-import
+    - eslint-plugin-n
+    - eslint-plugin-prettier
+    - eslint-plugin-promise
+    - eslint-plugin-simple-import-sort
+    - jest
+    - prettier
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    - urllib3
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/common/access/iam/cfn-action-lambda-role.ts,
+    lib/common/access/iam/debian-role.ts, lib/common/access/iam/driver-role.ts, lib/common/access/iam/ecs-task-execution-role.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-guardduty-tester/blob/master/README.md
+  path: README.md
+  blob_sha: 57fcb1534664c0f246e47157424968b5e2f3c82e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e0fe3f0c8926caef505eaab9340169e15f27546a
+  retrieved: true
+- type: manifest
+  path: lib/common/testResources/Dockerfile
+  blob_sha: 29c1fee046694dddcc21661c072e46a0dc917abe
+  retrieved: true
+- type: manifest
+  path: lib/common/compute/lambda/cfn_on_event/requirements.txt
+  blob_sha: 64d9e2d3915f99e8a390c176fd149797ccb3cbc4
+  retrieved: true
+- type: manifest
+  path: lib/common/compute/lambda/setting_restore/requirements.txt
+  blob_sha: bda5e63ae862e240964989ed1ccdde56789e3ccd
+  retrieved: true
+- type: manifest
+  path: lib/common/compute/lambda/tester_lambda/requirements.txt
+  blob_sha: bda5e63ae862e240964989ed1ccdde56789e3ccd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 161514
+    Python: 124507
+    TypeScript: 98834
+    JavaScript: 3404
+    PHP: 1466
+    Java: 957
+    Dockerfile: 218
+- type: Git tree
+  status: captured
+  sha: 94d1d9b05603071b5a63be934a8b8289e57b5d6a
+  truncated: false
+- type: source_file
+  path: lib/common/access/iam/cfn-action-lambda-role.ts
+  blob_sha: 5d75ffc5b65b5269b8c4754f963bf2f37afe17fc
+  retrieved: true
+- type: source_file
+  path: lib/common/access/iam/debian-role.ts
+  blob_sha: 0a38014233185a8d499ebe40a030250295fcf029
+  retrieved: true
+- type: source_file
+  path: lib/common/access/iam/driver-role.ts
+  blob_sha: 6404494fa89aeacace2be25e769fe79b65973a6d
+  retrieved: true
+- type: source_file
+  path: lib/common/access/iam/ecs-task-execution-role.ts
+  blob_sha: 840a5d1f623788d6ff44380a82d7a417c023a0aa
+  retrieved: true

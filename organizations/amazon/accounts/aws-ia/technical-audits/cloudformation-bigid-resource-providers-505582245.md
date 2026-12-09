@@ -1,0 +1,64 @@
+# aws-ia/cloudformation-bigid-resource-providers
+
+- Company: Amazon
+- Account: aws-ia
+- Repository: https://github.com/aws-ia/cloudformation-bigid-resource-providers
+- Default branch: main
+- Audit status: evidence_only
+- Confidence: medium
+- Generated: 2026-12-09T00:45:32+00:00
+
+## Project purpose
+
+This collection of CloudFormation resource types allow BigID to be controlled using AWS CloudFormation.
+
+## Why this project is used
+
+BigID CFN Registry resource
+
+## Core features
+
+No separately supported feature list extracted.
+
+## Technology stack
+
+- Languages: TypeScript, JavaScript
+- Frameworks/libraries: Unknown / not established
+- Dependency names: @amazon-web-services-cloudformation/cloudformation-cli-typescript-lib, @types/jest, @types/node, aws-sdk, axios, class-transformer, jest, ts-jest, typescript
+- Build/package tools: npm-compatible manifest
+- Runtimes: Unknown / not established
+- Databases/storage: Unknown / not established
+- Infrastructure: Unknown / not established
+- Platforms: Unknown / not established
+
+## Architecture
+
+Architecture is not interpreted in evidence-only mode. Sampled source files: BigID-Common/src/abstract-base-resource.test.ts, BigID-Common/src/abstract-base-resource.ts, BigID-Common/src/abstract-bigid-datasource-resource.test.ts, BigID-Common/src/abstract-bigid-datasource-resource.ts
+
+## Setup and usage
+
+No setup information established.
+
+## Limitations and caveats
+
+No explicit limitations extracted; this does not mean none exist.
+
+## Evidence and provenance
+
+- README: https://github.com/aws-ia/cloudformation-bigid-resource-providers/blob/main/README.md
+- README SHA: aa194f53e03e7b48510eb1419aec5d643ddcc676
+- Manifests: package.json, BigID-Common/package.json, BigID-DataSource-DynamoDB/package.json, BigID-DataSource-S3/package.json
+- Sampled source files: BigID-Common/src/abstract-base-resource.test.ts, BigID-Common/src/abstract-base-resource.ts, BigID-Common/src/abstract-bigid-datasource-resource.test.ts, BigID-Common/src/abstract-bigid-datasource-resource.ts
+- Git tree state: captured
+- Evidence fingerprint: 7e9b206de5a04edf0236da638ced8e3ac8318c1fe5002576a71aa8943a26714e
+
+## Unverified / unknown
+
+- Semantic feature and architecture interpretation is pending.
+- Framework, database, runtime and infrastructure require direct evidence.
+
+> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
+
+---
+
+Generated from upstream repository evidence; verify source links before relying on interpretations.

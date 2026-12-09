@@ -1,0 +1,175 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:41:56+00:00'
+evidence_fingerprint: 2f6b3717e63c182f775fa4a2da4da5732de55b5656a1205977e86c06668177a9
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-emr-user-role-mapper
+  repository_id: 280275042
+  url: https://github.com/awslabs/amazon-emr-user-role-mapper
+  description: Application to securely map users on a multi tenant Amazon EMR cluster to different IAM Roles and
+    then assume the mapped Role.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-24T00:20:17Z'
+  stars: 23
+  readme_url: https://github.com/awslabs/amazon-emr-user-role-mapper/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4a1bf517362367045ec633f8a96ab51ac34be564
+  manifest_paths:
+  - pom.xml
+  - emr-user-role-mapper-application/pom.xml
+  - emr-user-role-mapper-credentials-provider/pom.xml
+  - emr-user-role-mapper-interface/pom.xml
+  - emr-user-role-mapper-s3storagebasedauthorizationmanager/pom.xml
+  source_files_inspected:
+  - emr-user-role-mapper-application/src/main/java/com/amazon/aws/emr/api/MetadataController.java
+  - emr-user-role-mapper-application/src/main/java/com/amazon/aws/emr/api/RequestFilter.java
+  - emr-user-role-mapper-application/src/main/java/com/amazon/aws/emr/ApplicationConfiguration.java
+  - emr-user-role-mapper-application/src/main/java/com/amazon/aws/emr/common/Constants.java
+  repository_tree:
+    status: captured
+    sha: f4f21581bd1f16487791d05b798dd1c4ad82593b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This capability is intended to enable customers to use multi-tenant EMR clusters and provide their users
+    from different organizations/departments to have segregated access to data in AWS. This application runs a proxy
+    over the Instance Metadata Service available on EMR/EC2 hosts. The application determines the end user using
+    the OS information for the connecting socket, and then invokes the mapping framework to map the user/group.
+  why_used: Application to securely map users on a multi tenant Amazon EMR cluster to different IAM Roles and then
+    assume the mapped Role.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-emr-user-role-mapper
+    - aws-glue-datacatalog-client-common
+    - aws-java-sdk-core
+    - aws-java-sdk-iam
+    - aws-java-sdk-s3
+    - aws-java-sdk-sts
+    - emr-user-role-mapper-application
+    - emr-user-role-mapper-provider
+    - gson
+    - guava
+    - hadoop-common
+    - hamcrest
+    - hamcrest-core
+    - hamcrest-library
+    - hive-common
+    - hive-exec
+    - hive-metastore
+    - hive-service
+    - httpclient
+    - jacoco-maven-plugin
+    - javax.servlet-api
+    - jersey-common
+    - jersey-container-jetty-http
+    - jersey-container-jetty-servlet
+    - jersey-hk2
+    - jersey-server
+    - jersey-test-framework-core
+    - jersey-test-framework-provider-grizzly2
+    - jetty-server
+    - jetty-servlet
+    - jetty-util
+    - junit
+    - lombok
+    - maven-assembly-plugin
+    - maven-compiler-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - powermock-api-mockito2
+    - powermock-module-junit4
+    - s3storagebasedauthorizationmanager
+    - slf4j-api
+    - slf4j-log4j12
+    - systems-platform
+    - urm-credentials-provider
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: emr-user-role-mapper-application/src/main/java/com/amazon/aws/emr/api/MetadataController.java,
+    emr-user-role-mapper-application/src/main/java/com/amazon/aws/emr/api/RequestFilter.java, emr-user-role-mapper-application/src/main/java/com/amazon/aws/emr/ApplicationConfiguration.java,
+    emr-user-role-mapper-application/src/main/java/com/amazon/aws/emr/common/Constants.java'
+  setup_and_usage:
+  - 'Validating the Installation: If launching on EMR release 5.29 or later, or EC2 running Amazon Linux 2, run:'
+  - 'Validating the Installation: [hadoop@ip-172-31-35-38 ~]$ sudo systemctl status emr-user-role-mapper'
+  - 'Validating the Installation: ● emr-user-role-mapper.service - EMR process to map users to AWS IAM Roles.'
+  - 'Validating the Installation: Loaded: loaded (/etc/systemd/system/emr-user-role-mapper.service; enabled; vendor
+    preset: disabled)'
+  - 'Validating the Installation: Active: active (running) since Thu 2020-12-17 19:09:50 UTC; 6min ago'
+  - 'Validating the Installation: Process: 7284 ExecStart=/usr/bin/emr-user-role-mapper (code=exited, status=0/SUCCESS)'
+  - 'Validating the Installation: Main PID: 7293 (java)'
+  - 'Validating the Installation: If launching on EMR release 5.28 or earlier (EC2 using Amazon Linux 1 is not supported)
+    run:'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  - 'Limitations: URM does not work with tcp6 and IMDSv6 currently. Please do not use URM on installations that
+    use tcp6 traffic along with IMDSv6.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-emr-user-role-mapper/blob/master/README.md
+  path: README.md
+  blob_sha: 4a1bf517362367045ec633f8a96ab51ac34be564
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 265e9e2f6639c6b223450d87abca3752ce24248e
+  retrieved: true
+- type: manifest
+  path: emr-user-role-mapper-application/pom.xml
+  blob_sha: 025e8625117fb1640a85bc8e6226a45f5f11de6e
+  retrieved: true
+- type: manifest
+  path: emr-user-role-mapper-credentials-provider/pom.xml
+  blob_sha: 49a9604d65e17b2fa121a7af60cd2bd87733b31b
+  retrieved: true
+- type: manifest
+  path: emr-user-role-mapper-interface/pom.xml
+  blob_sha: e50e8611069daaf7751def4a47edf420c8bfa615
+  retrieved: true
+- type: manifest
+  path: emr-user-role-mapper-s3storagebasedauthorizationmanager/pom.xml
+  blob_sha: 18cf4e1d6c869c451ac9f04f49084e02eaef228d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 231104
+    Shell: 12568
+- type: Git tree
+  status: captured
+  sha: f4f21581bd1f16487791d05b798dd1c4ad82593b
+  truncated: false
+- type: source_file
+  path: emr-user-role-mapper-application/src/main/java/com/amazon/aws/emr/api/MetadataController.java
+  blob_sha: 41e2ee11d7e6714f2e9c02db880ee899112432c2
+  retrieved: true
+- type: source_file
+  path: emr-user-role-mapper-application/src/main/java/com/amazon/aws/emr/api/RequestFilter.java
+  blob_sha: 7bbdedb430d1d4fe1cf2193806d44838e4021c65
+  retrieved: true
+- type: source_file
+  path: emr-user-role-mapper-application/src/main/java/com/amazon/aws/emr/ApplicationConfiguration.java
+  blob_sha: cc27301e02e9112d4ebac23fbba51d70635f4571
+  retrieved: true
+- type: source_file
+  path: emr-user-role-mapper-application/src/main/java/com/amazon/aws/emr/common/Constants.java
+  blob_sha: 50fc23bee24ed2e4d1f9994491e2cd566c14ced4
+  retrieved: true

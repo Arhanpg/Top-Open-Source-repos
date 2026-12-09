@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:45:47+00:00'
+evidence_fingerprint: 151f573da83c293c23f79f8e8f14bbea9c2103d376a07b151878fad638f6943a
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Simulating-Complex-Systems-with-LLM-Driven-Agents
+  repository_id: 876820432
+  url: https://github.com/aws-samples/Simulating-Complex-Systems-with-LLM-Driven-Agents
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-29T15:55:19Z'
+  stars: 7
+  readme_url: https://github.com/aws-samples/Simulating-Complex-Systems-with-LLM-Driven-Agents/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a46f27e2fc0c963f3abcc38f30b2c55c5a9705c2
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - energyABM_LLM_ollama.py
+  - pcluster_mode/bootstrap.sh
+  - pcluster_mode/rm_ollama_models.sh
+  - pcluster_mode/update_compute_nodes.py
+  repository_tree:
+    status: captured
+    sha: b70b4179115ddc51c2c9865042d733ca9d1b3756
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code for an advanced Agent-Based Model (ABM) simulation of energy supply chains,
+    incorporating Large Language Models (LLMs) to represent complex decision-making processes of various agents,
+    including energy producers and utilities. The simulation aims to capture nuanced behaviors, including emotional
+    responses and intricate interactions, going beyond traditional mathematical rule-based ABMs. This is NOT a validated
+    model and serves as an example for someone to learn from. Please see the blog which discuss this repo in more
+    details.
+  why_used: This repository contains code for an advanced Agent-Based Model (ABM) simulation of energy supply chains,
+    incorporating Large Language Models (LLMs) to represent complex decision-making processes of various agents,
+    including energy producers and utilities. The simulation aims to capture nuanced behaviors, including emotional
+    responses and intricate interactions, going beyond traditional mathematical rule-based ABMs. This is NOT a validated
+    model and serves as an example for someone to learn from. Please see the blog which discuss this repo in more
+    details.
+  core_features:
+  - name: Integration of LLMs for agent decision-making
+    description: Integration of LLMs for agent decision-making
+    evidence:
+    - README.md#Key Features
+  - name: Scalable architecture using AWS ParallelCluster and Ray
+    description: Scalable architecture using AWS ParallelCluster and Ray
+    evidence:
+    - README.md#Key Features
+  - name: Ollama for fast LLM inference
+    description: Ollama for fast LLM inference
+    evidence:
+    - README.md#Key Features
+  - name: Customizable agent personas (e.g., environmentally conscious, greedy, depressed)
+    description: Customizable agent personas (e.g., environmentally conscious, greedy, depressed)
+    evidence:
+    - README.md#Key Features
+  - name: Analysis of market dynamics, including price competition and regulation effects
+    description: Analysis of market dynamics, including price competition and regulation effects
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - joblib
+    - langchain_ollama
+    - networkx
+    - numpy
+    - pandas
+    - plotly
+    - ray
+    - streamlit
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: energyABM_LLM_ollama.py,
+    pcluster_mode/bootstrap.sh, pcluster_mode/rm_ollama_models.sh, pcluster_mode/update_compute_nodes.py'
+  setup_and_usage:
+  - 'Usage: 1. Run the main simulation script: python energyABM_LLM_ollama.py'
+  - 'Usage: - To change the number of companies or number of timesteps in the simulation, modify the call to the
+    function run_simulation() at the end of the script:'
+  - 'Usage: if __name__ == "__main__":'
+  - 'Usage: run_simulation(num_companies=20, num_steps=50)'
+  - 'Usage: print("Simulation completed. Check the generated PKL files for saved data.")'
+  - 'Usage: In this example, run_simulation() is called with 20 companies over 50 time steps.'
+  - 'Usage: - The simulations should output a series of .pkl files containing the results of the simulations (i.e.
+    simulated data).'
+  - 'Usage: 2. Analyze results using provided streamlit app. Notice that streamlit creates a server on the head
+    node. You will need to use port forwarding to enable viewing from your local browser. One possible solution
+    is through the use of VisualStudioCode.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Simulating-Complex-Systems-with-LLM-Driven-Agents/blob/main/README.md
+  path: README.md
+  blob_sha: a46f27e2fc0c963f3abcc38f30b2c55c5a9705c2
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 5ccc9409fcf5dc74dec3c89d18e3830a58503fac
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: b70b4179115ddc51c2c9865042d733ca9d1b3756
+  truncated: false
+- type: source_file
+  path: energyABM_LLM_ollama.py
+  blob_sha: 5666521d438bb5437649420d4fd7472558837524
+  retrieved: true
+- type: source_file
+  path: pcluster_mode/bootstrap.sh
+  blob_sha: 38b8d1ee22287024c47f64e8ed5c5191f135bcf8
+  retrieved: true
+- type: source_file
+  path: pcluster_mode/rm_ollama_models.sh
+  blob_sha: d5bf53a66aa82d967283acc2f01fa09a673ac573
+  retrieved: true
+- type: source_file
+  path: pcluster_mode/update_compute_nodes.py
+  blob_sha: 212a6f61be9bfcfd776015bcfb18930f08e4047c
+  retrieved: true

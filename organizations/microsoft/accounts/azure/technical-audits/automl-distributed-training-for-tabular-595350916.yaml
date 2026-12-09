@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:58:36+00:00'
+evidence_fingerprint: 0aed468088b5c55ace34782b20f488efcc0a9dad0f9f227c006f9ee3641d53c7
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AutoML-Distributed-Training-For-Tabular
+  repository_id: 595350916
+  url: https://github.com/Azure/AutoML-Distributed-Training-For-Tabular
+  description: This is the github repo to demonstrate how to use distributed training feature in AutoML to train
+    large scale tabular dataset.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-09T22:06:37Z'
+  stars: 3
+  readme_url: https://github.com/Azure/AutoML-Distributed-Training-For-Tabular/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 61da91db36994c7cb9236091204bee2802300d3a
+  manifest_paths:
+  - requirements.txt
+  - workflows/basic/requirements.txt
+  source_files_inspected:
+  - workflows/basic/src/train.py
+  - cleanup.py
+  - notebooks/forecasting-distributed-tcn/helper.py
+  - notebooks/forecasting-distributed-tcn/infer.py
+  repository_tree:
+    status: captured
+    sha: b49dc73f213f93a16a3c6ba4dc604ddc2c13fca8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Features contained in this repository are in private preview. Preview versions are provided without
+    a service level agreement, and they are not recommended for production workloads. Certain features might not
+    be supported or might have constrained capabilities. For more information, see Supplemental Terms of Use for
+    Microsoft Azure Previews.**'
+  why_used: This is the github repo to demonstrate how to use distributed training feature in AutoML to train large
+    scale tabular dataset.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - azureml-core
+    - azureml-dataprep
+    - azureml-mlflow
+    - black
+    - lightgbm
+    - matplotlib
+    - papermill
+    - scikit-learn
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: workflows/basic/src/train.py,
+    cleanup.py, notebooks/forecasting-distributed-tcn/helper.py, notebooks/forecasting-distributed-tcn/infer.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AutoML-Distributed-Training-For-Tabular/blob/main/README.md
+  path: README.md
+  blob_sha: 61da91db36994c7cb9236091204bee2802300d3a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 494d5c0d0ea4cb96da4687538deff90bdb87a13d
+  retrieved: true
+- type: manifest
+  path: workflows/basic/requirements.txt
+  blob_sha: f088531a82c7c91a114fa354f5f913c8a1be7159
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 76655
+    Python: 23739
+- type: Git tree
+  status: captured
+  sha: b49dc73f213f93a16a3c6ba4dc604ddc2c13fca8
+  truncated: false
+- type: source_file
+  path: workflows/basic/src/train.py
+  blob_sha: d42e86a4f91d9b3de62882468e5081df452da7c1
+  retrieved: true
+- type: source_file
+  path: cleanup.py
+  blob_sha: 3b6b98bf4343a5afec1855c666ac4887bf907e2a
+  retrieved: true
+- type: source_file
+  path: notebooks/forecasting-distributed-tcn/helper.py
+  blob_sha: ea826880a9194422fb9db6517246c6b832b2354f
+  retrieved: true
+- type: source_file
+  path: notebooks/forecasting-distributed-tcn/infer.py
+  blob_sha: 5001d80efba10d06fb53a161d642ee995536633d
+  retrieved: true

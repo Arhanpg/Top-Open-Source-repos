@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:54:59+00:00'
+evidence_fingerprint: 88986971ff0335a0d67390932403752da216f4971d5df1616470f5fa4bde3f2b
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AdventureWorksSkiApp
+  repository_id: 54745974
+  url: https://github.com/microsoft/AdventureWorksSkiApp
+  description: The AdventureWorks Ski App provides a sample application that can be used to demonstrate the value
+    of building in intelligence into an existing application. This app was first demoed at //build 2016.
+  default_branch: intelligent
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-07T21:31:27Z'
+  stars: 74
+  readme_url: https://github.com/microsoft/AdventureWorksSkiApp/blob/intelligent/README.md
+  readme_path: README.md
+  readme_sha: 21bc32e201f25880f1d93757447b9a95faa54dff
+  manifest_paths:
+  - src/SkiResort.Web/package.json
+  source_files_inspected:
+  - src/SkiResort.Web/src/app/app.ts
+  - src/SkiResort.API/Controllers/LiftsController.cs
+  - src/SkiResort.API/Controllers/RentalsController.cs
+  - src/SkiResort.API/Controllers/ReportsController.cs
+  repository_tree:
+    status: captured
+    sha: 12f2a10ea39a893d5d03cf90b1e4dfe495b567a7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Prerequisites =============
+  why_used: The AdventureWorks Ski App provides a sample application that can be used to demonstrate the value of
+    building in intelligence into an existing application. This app was first demoed at //build 2016.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - TypeScript
+    - SCSS
+    - PowerShell
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - es6-promise
+    - express
+    - gulp
+    - gulp-angular-templatecache
+    - gulp-autoprefixer
+    - gulp-minify-css
+    - gulp-ng-annotate
+    - gulp-rename
+    - gulp-sass
+    - gulp-scss-lint
+    - gulp-sourcemaps
+    - gulp-tslint
+    - gulp-typescript
+    - gulp-util
+    - ionic-sdk
+    - jquery
+    - lodash
+    - run-sequence
+    - tslint
+    - typescript
+    - typings
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/SkiResort.Web/src/app/app.ts,
+    src/SkiResort.API/Controllers/LiftsController.cs, src/SkiResort.API/Controllers/RentalsController.cs, src/SkiResort.API/Controllers/ReportsController.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AdventureWorksSkiApp/blob/intelligent/README.md
+  path: README.md
+  blob_sha: 21bc32e201f25880f1d93757447b9a95faa54dff
+  retrieved: true
+- type: manifest
+  path: src/SkiResort.Web/package.json
+  blob_sha: b515210e34ef4057e6c8ae5f2d6bdcca78618602
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 4665122
+    HTML: 85930
+    TypeScript: 66276
+    SCSS: 29753
+    PowerShell: 26856
+    JavaScript: 16887
+    CSS: 517
+- type: Git tree
+  status: captured
+  sha: 12f2a10ea39a893d5d03cf90b1e4dfe495b567a7
+  truncated: false
+- type: source_file
+  path: src/SkiResort.Web/src/app/app.ts
+  blob_sha: e55e03db0f453886a1ceb554fa621fbd4453e91c
+  retrieved: true
+- type: source_file
+  path: src/SkiResort.API/Controllers/LiftsController.cs
+  blob_sha: 4c12bd4fd542748cbb03bf97b2e954d0337d1fcf
+  retrieved: true
+- type: source_file
+  path: src/SkiResort.API/Controllers/RentalsController.cs
+  blob_sha: 20e8a382d3d1d4c927800a71c57ef0ed44e9b4c3
+  retrieved: true
+- type: source_file
+  path: src/SkiResort.API/Controllers/ReportsController.cs
+  blob_sha: a5c5bb6cd41c0df3cb637896b12400451d719945
+  retrieved: true

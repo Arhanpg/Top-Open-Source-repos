@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:42:59+00:00'
+evidence_fingerprint: 91eec0b0cdf87a1746085b29de2e36e5b6e5384a8326f8b3aa3bde4a560ebecd
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AddingSpeechToBots
+  repository_id: 169991818
+  url: https://github.com/microsoft/AddingSpeechToBots
+  description: Adding Speech to Conversational Bots
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-02-12T19:22:21Z'
+  stars: 16
+  readme_url: https://github.com/microsoft/AddingSpeechToBots/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d03b8b97b707d0996b5c1653f81c150b6c058e99
+  manifest_paths: []
+  source_files_inspected:
+  - JFK-Example/bot1/EchoWithCounterBot.cs
+  - JFK-Example/bot1/Program.cs
+  - JFK-Example/bot1/Startup.cs
+  - JFK-Example/bot2/EchoWithCounterBot.cs
+  repository_tree:
+    status: captured
+    sha: ad79538d3bf7502343b2f37b3739c00f2d9349c3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains the walk through for a 2 hour tutorial on adding speech to bots.
+  why_used: Adding Speech to Conversational Bots
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: JFK-Example/bot1/EchoWithCounterBot.cs,
+    JFK-Example/bot1/Program.cs, JFK-Example/bot1/Startup.cs, JFK-Example/bot2/EchoWithCounterBot.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AddingSpeechToBots/blob/master/README.md
+  path: README.md
+  blob_sha: d03b8b97b707d0996b5c1653f81c150b6c058e99
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 132180
+    HTML: 21600
+    JavaScript: 533
+- type: Git tree
+  status: captured
+  sha: ad79538d3bf7502343b2f37b3739c00f2d9349c3
+  truncated: false
+- type: source_file
+  path: JFK-Example/bot1/EchoWithCounterBot.cs
+  blob_sha: 83a971bd145ed3faab25eb8fb2502bf47f7c9b81
+  retrieved: true
+- type: source_file
+  path: JFK-Example/bot1/Program.cs
+  blob_sha: b418d01050730ee41be00d4ebf520175112e2f59
+  retrieved: true
+- type: source_file
+  path: JFK-Example/bot1/Startup.cs
+  blob_sha: 8f5837a110eb7dcbc7ffc41f2cea43f67c19748d
+  retrieved: true
+- type: source_file
+  path: JFK-Example/bot2/EchoWithCounterBot.cs
+  blob_sha: 3c4e01ad0dbf6bb9ba187374ad9f1bfbdd8fff09
+  retrieved: true

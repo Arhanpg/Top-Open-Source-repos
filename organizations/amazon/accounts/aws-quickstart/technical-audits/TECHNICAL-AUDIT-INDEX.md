@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-12-08T08:06:09+00:00
+Updated: 2026-12-09T01:02:51+00:00
 
 ## Status counts
 
-- evidence_only: 134
+- evidence_only: 141
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -147,3 +147,10 @@ Updated: 2026-12-08T08:06:09+00:00
 | quickstart-qingcloud-kubesphere-266613989 | evidence_only | [quickstart-qingcloud-kubesphere-266613989.md](quickstart-qingcloud-kubesphere-266613989.md) | [quickstart-qingcloud-kubesphere-266613989.yaml](quickstart-qingcloud-kubesphere-266613989.yaml) |
 | quickstart-quantiphi-lex-kendra-backend-268630354 | evidence_only | [quickstart-quantiphi-lex-kendra-backend-268630354.md](quickstart-quantiphi-lex-kendra-backend-268630354.md) | [quickstart-quantiphi-lex-kendra-backend-268630354.yaml](quickstart-quantiphi-lex-kendra-backend-268630354.yaml) |
 | quickstart-qumulo-cloud-q-390481031 | evidence_only | [quickstart-qumulo-cloud-q-390481031.md](quickstart-qumulo-cloud-q-390481031.md) | [quickstart-qumulo-cloud-q-390481031.yaml](quickstart-qumulo-cloud-q-390481031.yaml) |
+| quickstart-salesforce-connect-appsync-rds-postgresql-607793509 | evidence_only | [quickstart-salesforce-connect-appsync-rds-postgresql-607793509.md](quickstart-salesforce-connect-appsync-rds-postgresql-607793509.md) | [quickstart-salesforce-connect-appsync-rds-postgresql-607793509.yaml](quickstart-salesforce-connect-appsync-rds-postgresql-607793509.yaml) |
+| quickstart-salesforce-health-cloud-virtual-care-475881799 | evidence_only | [quickstart-salesforce-health-cloud-virtual-care-475881799.md](quickstart-salesforce-health-cloud-virtual-care-475881799.md) | [quickstart-salesforce-health-cloud-virtual-care-475881799.yaml](quickstart-salesforce-health-cloud-virtual-care-475881799.yaml) |
+| quickstart-salesforce-industries-virtual-calls-576029353 | evidence_only | [quickstart-salesforce-industries-virtual-calls-576029353.md](quickstart-salesforce-industries-virtual-calls-576029353.md) | [quickstart-salesforce-industries-virtual-calls-576029353.yaml](quickstart-salesforce-industries-virtual-calls-576029353.yaml) |
+| quickstart-sample-project-138937912 | evidence_only | [quickstart-sample-project-138937912.md](quickstart-sample-project-138937912.md) | [quickstart-sample-project-138937912.yaml](quickstart-sample-project-138937912.yaml) |
+| quickstart-sios-datakeeper-78595648 | evidence_only | [quickstart-sios-datakeeper-78595648.md](quickstart-sios-datakeeper-78595648.md) | [quickstart-sios-datakeeper-78595648.yaml](quickstart-sios-datakeeper-78595648.yaml) |
+| quickstart-sios-protection-suite-137371248 | evidence_only | [quickstart-sios-protection-suite-137371248.md](quickstart-sios-protection-suite-137371248.md) | [quickstart-sios-protection-suite-137371248.yaml](quickstart-sios-protection-suite-137371248.yaml) |
+| quickstart-snyk-security-250379589 | evidence_only | [quickstart-snyk-security-250379589.md](quickstart-snyk-security-250379589.md) | [quickstart-snyk-security-250379589.yaml](quickstart-snyk-security-250379589.yaml) |

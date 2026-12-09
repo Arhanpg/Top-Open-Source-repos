@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-08T08:06:02+00:00
+Updated: 2026-12-09T01:02:52+00:00
 
 ## Status counts
 
-- evidence_only: 87
+- evidence_only: 94
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -100,7 +100,14 @@ Updated: 2026-12-08T08:06:02+00:00
 | amazon-vpc-resource-controller-k8s-300085572 | evidence_only | [amazon-vpc-resource-controller-k8s-300085572.md](amazon-vpc-resource-controller-k8s-300085572.md) | [amazon-vpc-resource-controller-k8s-300085572.yaml](amazon-vpc-resource-controller-k8s-300085572.yaml) |
 | aperf-520187897 | evidence_only | [aperf-520187897.md](aperf-520187897.md) | [aperf-520187897.yaml](aperf-520187897.yaml) |
 | api-models-aws-925366947 | evidence_only | [api-models-aws-925366947.md](api-models-aws-925366947.md) | [api-models-aws-925366947.yaml](api-models-aws-925366947.yaml) |
+| apprunner-roadmap-366496810 | evidence_only | [apprunner-roadmap-366496810.md](apprunner-roadmap-366496810.md) | [apprunner-roadmap-366496810.yaml](apprunner-roadmap-366496810.yaml) |
 | audit-plugin-for-mysql-491703714 | manual_reviewed | [audit-plugin-for-mysql-491703714.md](audit-plugin-for-mysql-491703714.md) | [audit-plugin-for-mysql-491703714.yaml](audit-plugin-for-mysql-491703714.yaml) |
+| autopkg-recipes-519351563 | evidence_only | [autopkg-recipes-519351563.md](autopkg-recipes-519351563.md) | [autopkg-recipes-519351563.yaml](autopkg-recipes-519351563.yaml) |
+| awesome-redshift-610443383 | evidence_only | [awesome-redshift-610443383.md](awesome-redshift-610443383.md) | [awesome-redshift-610443383.yaml](awesome-redshift-610443383.yaml) |
+| aws-actiondispatch-dynamodb-ruby-886837118 | evidence_only | [aws-actiondispatch-dynamodb-ruby-886837118.md](aws-actiondispatch-dynamodb-ruby-886837118.md) | [aws-actiondispatch-dynamodb-ruby-886837118.yaml](aws-actiondispatch-dynamodb-ruby-886837118.yaml) |
+| aws-actionmailbox-ses-ruby-886835078 | evidence_only | [aws-actionmailbox-ses-ruby-886835078.md](aws-actionmailbox-ses-ruby-886835078.md) | [aws-actionmailbox-ses-ruby-886835078.yaml](aws-actionmailbox-ses-ruby-886835078.yaml) |
+| aws-actionmailer-ses-ruby-886834487 | evidence_only | [aws-actionmailer-ses-ruby-886834487.md](aws-actionmailer-ses-ruby-886834487.md) | [aws-actionmailer-ses-ruby-886834487.yaml](aws-actionmailer-ses-ruby-886834487.yaml) |
+| aws-activejob-sqs-ruby-886836289 | evidence_only | [aws-activejob-sqs-ruby-886836289.md](aws-activejob-sqs-ruby-886836289.md) | [aws-activejob-sqs-ruby-886836289.yaml](aws-activejob-sqs-ruby-886836289.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

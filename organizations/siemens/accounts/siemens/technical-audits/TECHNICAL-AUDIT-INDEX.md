@@ -1,11 +1,11 @@
 # Technical audits — siemens
 
-Updated: 2026-12-08T08:06:09+00:00
+Updated: 2026-12-09T01:02:50+00:00
 
 ## Status counts
 
-- evidence_only: 86
-- insufficient_evidence: 1
+- evidence_only: 91
+- insufficient_evidence: 2
 - manual_reviewed: 2
 
 ## Repository dossiers
@@ -84,7 +84,13 @@ Updated: 2026-12-08T08:06:09+00:00
 | github-491935418 | evidence_only | [github-491935418.md](github-491935418.md) | [github-491935418.yaml](github-491935418.yaml) |
 | gitlab-plugin-54391374 | evidence_only | [gitlab-plugin-54391374.md](gitlab-plugin-54391374.md) | [gitlab-plugin-54391374.yaml](gitlab-plugin-54391374.yaml) |
 | gitlab-test-213886802 | evidence_only | [gitlab-test-213886802.md](gitlab-test-213886802.md) | [gitlab-test-213886802.yaml](gitlab-test-213886802.yaml) |
+| gitleaks-202314582 | evidence_only | [gitleaks-202314582.md](gitleaks-202314582.md) | [gitleaks-202314582.yaml](gitleaks-202314582.yaml) |
+| go-97448358 | evidence_only | [go-97448358.md](go-97448358.md) | [go-97448358.yaml](go-97448358.yaml) |
+| go-attestation-520920881 | evidence_only | [go-attestation-520920881.md](go-attestation-520920881.md) | [go-attestation-520920881.yaml](go-attestation-520920881.yaml) |
 | goscans-333107942 | evidence_only | [goscans-333107942.md](goscans-333107942.md) | [goscans-333107942.yaml](goscans-333107942.yaml) |
+| hybrid-ot-runtime-1361223353 | insufficient_evidence | [hybrid-ot-runtime-1361223353.md](hybrid-ot-runtime-1361223353.md) | [hybrid-ot-runtime-1361223353.yaml](hybrid-ot-runtime-1361223353.yaml) |
+| ieddata-657043674 | evidence_only | [ieddata-657043674.md](ieddata-657043674.md) | [ieddata-657043674.yaml](ieddata-657043674.yaml) |
+| industrialbenchmark-70696374 | evidence_only | [industrialbenchmark-70696374.md](industrialbenchmark-70696374.md) | [industrialbenchmark-70696374.yaml](industrialbenchmark-70696374.yaml) |
 | innersourcepatterns-951149338 | evidence_only | [innersourcepatterns-951149338.md](innersourcepatterns-951149338.md) | [innersourcepatterns-951149338.yaml](innersourcepatterns-951149338.yaml) |
 | jminizinc-59981531 | evidence_only | [jminizinc-59981531.md](jminizinc-59981531.md) | [jminizinc-59981531.yaml](jminizinc-59981531.yaml) |
 | keyboard-2222018 | evidence_only | [keyboard-2222018.md](keyboard-2222018.md) | [keyboard-2222018.yaml](keyboard-2222018.yaml) |

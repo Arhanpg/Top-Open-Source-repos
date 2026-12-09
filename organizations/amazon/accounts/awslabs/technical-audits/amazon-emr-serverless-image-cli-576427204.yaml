@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:37:47+00:00'
+evidence_fingerprint: 07c3b67c58460aba5b49a450e58f5df355e78a5a748bce60aa245b53da754108
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-emr-serverless-image-cli
+  repository_id: 576427204
+  url: https://github.com/awslabs/amazon-emr-serverless-image-cli
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-05T21:06:14Z'
+  stars: 3
+  readme_url: https://github.com/awslabs/amazon-emr-serverless-image-cli/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 89452adf0669324bc9412246a445c8faf698071a
+  manifest_paths:
+  - setup.py
+  - installer/pyinstaller/requirements.txt
+  source_files_inspected:
+  - amazon_emr_serverless_image_cli/__main__.py
+  - amazon_emr_serverless_image_cli/cli/cli.py
+  - amazon_emr_serverless_image_cli/__init__.py
+  repository_tree:
+    status: captured
+    sha: cdfffc0a18ee1fb46c53e2db27f733909a3c3026
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon EMR Serverless provides support for Custom Images, a capability that enables you to customize
+    the Docker container images used for running Apache Spark and Apache Hive applications on Amazon EMR Serverless.
+    Custom images enables you to install and configure packages specific to your workload that are not available
+    in the public distribution of EMR’s runtimes into a single immutable container. An immutable container promotes
+    portability and simplifies dependency management for each workload and enables you to integrate developing applications
+    for EMR Serverless with your own continuous integration (CI) pipeline.
+  why_used: Amazon EMR Serverless provides support for Custom Images, a capability that enables you to customize
+    the Docker container images used for running Apache Spark and Apache Hive applications on Amazon EMR Serverless.
+    Custom images enables you to install and configure packages specific to your workload that are not available
+    in the public distribution of EMR’s runtimes into a single immutable container. An immutable container promotes
+    portability and simplifies dependency management for each workload and enables you to integrate developing applications
+    for EMR Serverless with your own continuous integration (CI) pipeline.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - pyinstaller
+    - setuptools
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: amazon_emr_serverless_image_cli/__main__.py,
+    amazon_emr_serverless_image_cli/cli/cli.py, amazon_emr_serverless_image_cli/__init__.py, amazon_emr_serverless_image_cli/cli/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: If you discover a potential security issue in this project, or think you may have discovered a security
+    issue, we request you to notify AWS Security via our vulnerability reporting page. Please do not create a public
+    GitHub issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-emr-serverless-image-cli/blob/main/README.md
+  path: README.md
+  blob_sha: 89452adf0669324bc9412246a445c8faf698071a
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 8ab824cc7c6794bf18e5d66aa39ad7d73fc731f7
+  retrieved: true
+- type: manifest
+  path: installer/pyinstaller/requirements.txt
+  blob_sha: d4592f84dd904a7c808182e9ea93c49ec4881910
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 53069
+    Shell: 3124
+    Batchfile: 1167
+- type: Git tree
+  status: captured
+  sha: cdfffc0a18ee1fb46c53e2db27f733909a3c3026
+  truncated: false
+- type: source_file
+  path: amazon_emr_serverless_image_cli/__main__.py
+  blob_sha: 58595e40363931670871e7186f2b4b30caef0967
+  retrieved: true
+- type: source_file
+  path: amazon_emr_serverless_image_cli/cli/cli.py
+  blob_sha: 6b29ed98c11f1ab75533f77ed4c5a43fa33aa825
+  retrieved: true
+- type: source_file
+  path: amazon_emr_serverless_image_cli/__init__.py
+  blob_sha: f102a9cadfa89ce554b3b26d2b90bfba2e05273c
+  retrieved: true
+- type: source_file
+  path: amazon_emr_serverless_image_cli/cli/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

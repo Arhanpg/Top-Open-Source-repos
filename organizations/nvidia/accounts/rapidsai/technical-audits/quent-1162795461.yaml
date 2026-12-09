@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T02:13:45+00:00'
-evidence_fingerprint: 235fa7bfaee7e0e549fd751426608ee9b2c9e79dfa3a89df53aed666a07c75b3
+generated_at: '2026-12-09T00:47:32+00:00'
+evidence_fingerprint: 77e69d6900052546c4afd519799bd849545d1f2b0b302d3e569488b393663547
 repository_metadata:
   company: NVIDIA
   account: rapidsai
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-27T15:27:36Z'
+  pushed_at: '2026-12-04T23:47:01Z'
   stars: 15
   readme_url: https://github.com/rapidsai/quent/blob/main/README.md
   readme_path: README.md
-  readme_sha: 1b2189f12e25acfc2f8ac9878e3a6eab6dbaff1f
+  readme_sha: 6bafd4e038536a5927745922d8745062185b5a7f
   manifest_paths:
   - Cargo.toml
   - Dockerfile
@@ -33,7 +33,7 @@ repository_metadata:
   - benchmarks/implementations/rust/common/src/lib.rs
   repository_tree:
     status: captured
-    sha: e04e788517b24dbd8477888168034e3bc9b12a47
+    sha: ad11b64542472287e71f1fa6e4a03310c99e501b
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -45,9 +45,9 @@ analysis:
     - Rust
     - TypeScript
     - Svelte
-    - JavaScript
     - Python
     - C++
+    - JavaScript
     - CSS
     - Shell
     - HTML
@@ -145,11 +145,11 @@ evidence_sources:
 - type: README
   url: https://github.com/rapidsai/quent/blob/main/README.md
   path: README.md
-  blob_sha: 1b2189f12e25acfc2f8ac9878e3a6eab6dbaff1f
+  blob_sha: 6bafd4e038536a5927745922d8745062185b5a7f
   retrieved: true
 - type: manifest
   path: Cargo.toml
-  blob_sha: 40e3e98a418af9b91482491a83540db847f0d9d8
+  blob_sha: 34cd714b9b25480ebce6b2cc903b644188cf4812
   retrieved: true
 - type: manifest
   path: Dockerfile
@@ -161,7 +161,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: ui/package.json
-  blob_sha: c6ceb72df290b345efa255668384556dcc81f1dc
+  blob_sha: d13ef60f7ec03e5c3c964235adf745628564493b
   retrieved: true
 - type: manifest
   path: benchmarks/bench/Cargo.toml
@@ -173,21 +173,21 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Rust: 2515917
-    TypeScript: 2490476
+    Rust: 2779896
+    TypeScript: 2514259
     Svelte: 131167
-    JavaScript: 40103
-    Python: 32334
-    C++: 31022
+    Python: 32977
+    C++: 31896
+    JavaScript: 28731
     CSS: 27907
     Shell: 3711
-    HTML: 1719
+    HTML: 1718
     Dockerfile: 1599
     C: 1250
     Nix: 1114
 - type: Git tree
   status: captured
-  sha: e04e788517b24dbd8477888168034e3bc9b12a47
+  sha: ad11b64542472287e71f1fa6e4a03310c99e501b
   truncated: false
 - type: source_file
   path: benchmarks/bench/src/frameworks/mod.rs

@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:46:44+00:00'
+evidence_fingerprint: 751d36284a135aed8ede30575b6e751d0698b2eb86b84c441ea4b3ba3ce3d294
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/tape
+  repository_id: 137793455
+  url: https://github.com/PaddlePaddle/tape
+  description: null
+  default_branch: develop
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-14T09:42:14Z'
+  stars: 14
+  readme_url: https://github.com/PaddlePaddle/tape/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: b35aa48c7b47a7ba9eeeeee9e23e6aa614082441
+  manifest_paths:
+  - CMakeLists.txt
+  - src/CMakeLists.txt
+  - src/example/CMakeLists.txt
+  - src/example/cifar/CMakeLists.txt
+  - src/example/mnist/CMakeLists.txt
+  source_files_inspected:
+  - src/backward.cc
+  - src/example/cifar/create_cifar_recordio.py
+  - src/example/cifar/fluid_cifar_benchmark.py
+  - src/example/cifar/test_cifar.cc
+  repository_tree:
+    status: captured
+    sha: 3a4c5603ada731d6ac9d27afe0abba99de2c7960
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: PaddlePaddle Fluid is targeting the autodiff without tape, which, however, is very challenging and we
+    are still way from there. DyNet and PyTorch provide a good design idea, the *tape*, that significantly eases
+    the challenge. Also, DyNet provides a C++ API that is as convenient as Python but with higher efficiency and
+    could conveniently integrate with industrial/production systems. This package, tape, combines the good of
+  why_used: PaddlePaddle Fluid is targeting the autodiff without tape, which, however, is very challenging and we
+    are still way from there. DyNet and PyTorch provide a good design idea, the *tape*, that significantly eases
+    the challenge. Also, DyNet provides a C++ API that is as convenient as Python but with higher efficiency and
+    could conveniently integrate with industrial/production systems. This package, tape, combines the good of
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/backward.cc, src/example/cifar/create_cifar_recordio.py,
+    src/example/cifar/fluid_cifar_benchmark.py, src/example/cifar/test_cifar.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/tape/blob/develop/README.md
+  path: README.md
+  blob_sha: b35aa48c7b47a7ba9eeeeee9e23e6aa614082441
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: a1b295d859411ab7c26e32ad504d53e1bf961485
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: df22279c5d78ec4687d966d6bb5c9522363cc308
+  retrieved: true
+- type: manifest
+  path: src/example/CMakeLists.txt
+  blob_sha: ef6fe977ac79a5b8db349c901941cf10951884c7
+  retrieved: true
+- type: manifest
+  path: src/example/cifar/CMakeLists.txt
+  blob_sha: 8b6111aa4e3c1569b27f8a7df893543bf007830e
+  retrieved: true
+- type: manifest
+  path: src/example/mnist/CMakeLists.txt
+  blob_sha: 8289195fadb3a049734bc8d598f0c2985be0fde9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 80252
+    Python: 11300
+    CMake: 5183
+- type: Git tree
+  status: captured
+  sha: 3a4c5603ada731d6ac9d27afe0abba99de2c7960
+  truncated: false
+- type: source_file
+  path: src/backward.cc
+  blob_sha: 537a5c4a79980a9a7316a60cec9496b71a580e4a
+  retrieved: true
+- type: source_file
+  path: src/example/cifar/create_cifar_recordio.py
+  blob_sha: 4a4cce331ab08ddbc32bdcea33e8e6e348b8b7cb
+  retrieved: true
+- type: source_file
+  path: src/example/cifar/fluid_cifar_benchmark.py
+  blob_sha: 36d079b7677e503a76a2ce10182ead3ec51fb998
+  retrieved: true
+- type: source_file
+  path: src/example/cifar/test_cifar.cc
+  blob_sha: 9aff095dc0492c44c8e26674fa292a2cbc7dfd35
+  retrieved: true

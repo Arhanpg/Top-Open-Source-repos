@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:49:40+00:00'
+evidence_fingerprint: 8e99c1e14d59bea58c9146f83f53cb34d11fea7350390be23f5520b95953d2f0
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cloudformation-cloudflare-resource-providers
+  repository_id: 505576703
+  url: https://github.com/aws-ia/cloudformation-cloudflare-resource-providers
+  description: Cloudflare CFN Registry resource
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-07T22:16:04Z'
+  stars: 13
+  readme_url: https://github.com/aws-ia/cloudformation-cloudflare-resource-providers/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 69a6160b299a4a1d02970f812acfaf4a08730650
+  manifest_paths:
+  - package.json
+  - Cloudflare-Common/package.json
+  - Cloudflare-Dns-Record/package.json
+  - Cloudflare-LoadBalancer-LoadBalancer/package.json
+  - Cloudflare-LoadBalancer-Monitor/package.json
+  - Cloudflare-LoadBalancer-Pool/package.json
+  source_files_inspected:
+  - Cloudflare-Common/src/abstract-base-resource.test.ts
+  - Cloudflare-Common/src/abstract-base-resource.ts
+  - Cloudflare-Common/src/abstract-cloudflare-resource.test.ts
+  - Cloudflare-Common/src/abstract-cloudflare-resource.ts
+  repository_tree:
+    status: captured
+    sha: 4ccaf0adf98b132e6f91242a10b578b9bbfc1421
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This collection of [AWS CloudFormation resource types][1] allow Cloudflare to be controlled using [AWS
+    CloudFormation][2].
+  why_used: Cloudflare CFN Registry resource
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@amazon-web-services-cloudformation/cloudformation-cli-typescript-lib'
+    - '@types/jest'
+    - '@types/node'
+    - aws-sdk
+    - axios
+    - class-transformer
+    - freemarker-parser
+    - jest
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Cloudflare-Common/src/abstract-base-resource.test.ts,
+    Cloudflare-Common/src/abstract-base-resource.ts, Cloudflare-Common/src/abstract-cloudflare-resource.test.ts,
+    Cloudflare-Common/src/abstract-cloudflare-resource.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cloudformation-cloudflare-resource-providers/blob/main/README.md
+  path: README.md
+  blob_sha: 69a6160b299a4a1d02970f812acfaf4a08730650
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c50cc4b306764c9e61eed7a314d642bbf8c729e8
+  retrieved: true
+- type: manifest
+  path: Cloudflare-Common/package.json
+  blob_sha: 2be1f29ac176597173572918805ff67e8106b03d
+  retrieved: true
+- type: manifest
+  path: Cloudflare-Dns-Record/package.json
+  blob_sha: d0e887c2f0d8262180b683a9d8937b5173bb8982
+  retrieved: true
+- type: manifest
+  path: Cloudflare-LoadBalancer-LoadBalancer/package.json
+  blob_sha: deb1fcdddc1c21fec5eba9d82f5eb66d37101624
+  retrieved: true
+- type: manifest
+  path: Cloudflare-LoadBalancer-Monitor/package.json
+  blob_sha: 3ede0d7803b687f4f65a66274a5bbbb958bfd16c
+  retrieved: true
+- type: manifest
+  path: Cloudflare-LoadBalancer-Pool/package.json
+  blob_sha: eef4537a035df196e7b5a6b106d4d2c45efc4707
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 95566
+    Shell: 12700
+    Python: 1074
+    JavaScript: 232
+- type: Git tree
+  status: captured
+  sha: 4ccaf0adf98b132e6f91242a10b578b9bbfc1421
+  truncated: false
+- type: source_file
+  path: Cloudflare-Common/src/abstract-base-resource.test.ts
+  blob_sha: b719230771557297466eacd1f95ca5408e0644b8
+  retrieved: true
+- type: source_file
+  path: Cloudflare-Common/src/abstract-base-resource.ts
+  blob_sha: fda528d146627a0e99e996e2d76dc63aa67698fd
+  retrieved: true
+- type: source_file
+  path: Cloudflare-Common/src/abstract-cloudflare-resource.test.ts
+  blob_sha: 09e49ffc24ddda9ea6dc859a4c1cd8b3e08271f5
+  retrieved: true
+- type: source_file
+  path: Cloudflare-Common/src/abstract-cloudflare-resource.ts
+  blob_sha: 80f6a6b31fe7697085f006e5b1b65ff7e60e2baf
+  retrieved: true

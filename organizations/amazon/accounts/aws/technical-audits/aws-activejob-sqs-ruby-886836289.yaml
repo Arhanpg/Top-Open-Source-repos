@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T01:00:59+00:00'
+evidence_fingerprint: 7672c5f173286e473a78d8ccf710d52a8343000a7bf4b4b6a646d7d2ebf111fa
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-activejob-sqs-ruby
+  repository_id: 886836289
+  url: https://github.com/aws/aws-activejob-sqs-ruby
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T21:44:13Z'
+  stars: 39
+  readme_url: https://github.com/aws/aws-activejob-sqs-ruby/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c4f7291708a4cf6376afec74a11c98caecaabfc0
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - lib/active_job/queue_adapters/sqs_adapter.rb
+  - lib/active_job/queue_adapters/sqs_adapter/params.rb
+  - lib/active_job/queue_adapters/sqs_async_adapter.rb
+  - lib/aws-activejob-sqs.rb
+  repository_tree:
+    status: captured
+    sha: 01b1e9a7ba678cc2da9bcde65f8981c6aa925706
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This gem contains ActiveJob adapters for Amazon Simple Queue Service (SQS).
+  why_used: This gem contains ActiveJob adapters for Amazon Simple Queue Service (SQS).
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/active_job/queue_adapters/sqs_adapter.rb,
+    lib/active_job/queue_adapters/sqs_adapter/params.rb, lib/active_job/queue_adapters/sqs_async_adapter.rb, lib/aws-activejob-sqs.rb'
+  setup_and_usage:
+  - 'Installation: Add this gem to your Rails project''s Gemfile:'
+  - 'Installation: gem ''aws-activejob-sqs'', ''~> 1'''
+  - 'Installation: gem ''aws-sdk-rails'', ''~> 5'''
+  - 'Installation: Then run bundle install.'
+  - 'Installation: This gem also brings in the following AWS gems:'
+  - 'Installation: You will have to ensure that you provide credentials for the SDK to use. See the'
+  - 'Installation: latest AWS SDK for Ruby Docs'
+  - 'Installation: If you''re running your Rails application on Amazon EC2, the AWS SDK will'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-activejob-sqs-ruby/blob/main/README.md
+  path: README.md
+  blob_sha: c4f7291708a4cf6376afec74a11c98caecaabfc0
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 7b810e5ec2f7219a45832c571ec0f9f3186d7fe0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 97898
+    HTML: 1059
+- type: Git tree
+  status: captured
+  sha: 01b1e9a7ba678cc2da9bcde65f8981c6aa925706
+  truncated: false
+- type: source_file
+  path: lib/active_job/queue_adapters/sqs_adapter.rb
+  blob_sha: 853701789466d41c442e03776766d57596033518
+  retrieved: true
+- type: source_file
+  path: lib/active_job/queue_adapters/sqs_adapter/params.rb
+  blob_sha: 974c9b0940d3fa17a4674910da57ebe2cbba1c1a
+  retrieved: true
+- type: source_file
+  path: lib/active_job/queue_adapters/sqs_async_adapter.rb
+  blob_sha: 49bcc380753ffe657f3bab46765e448e3f18a88b
+  retrieved: true
+- type: source_file
+  path: lib/aws-activejob-sqs.rb
+  blob_sha: 37a2476b19e3a2ee35da78d455c0e43284c92aba
+  retrieved: true

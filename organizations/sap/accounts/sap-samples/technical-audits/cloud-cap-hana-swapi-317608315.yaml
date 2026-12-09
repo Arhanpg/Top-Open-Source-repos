@@ -1,0 +1,194 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:56:05+00:00'
+evidence_fingerprint: f65c9c09ab522daf02f5e2265f9e1f873b1dda5bd70e906cd6f4d5e265c65cff
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/cloud-cap-hana-swapi
+  repository_id: 317608315
+  url: https://github.com/SAP-samples/cloud-cap-hana-swapi
+  description: SAP Cloud Application Programming Model fun sample to demonstrate many-to-many relationships.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-14T19:55:49Z'
+  stars: 89
+  readme_url: https://github.com/SAP-samples/cloud-cap-hana-swapi/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7cb4a30108859a340e603f99aeb13d2de871bfe4
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  - cap/package.json
+  - site/package.json
+  - cap/apis/package.json
+  - scripts/scraper/package.json
+  - cap/app/galaxy/package.json
+  source_files_inspected:
+  - cap/app/viewer/app.js
+  - cap/@cds-models/_/index.js
+  - cap/@cds-models/_/index.ts
+  - cap/@cds-models/cds/outbox/index.js
+  repository_tree:
+    status: captured
+    sha: e1e395a9cc3c046740606d5a1d27324510f60b54
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SWAPI - the Star Wars API. This sample is based upon the sample at swapi.dev which in turn was based
+    upon swapi.co. The original source can be found at https://github.com/Juriy/swapi.
+  why_used: SAP Cloud Application Programming Model fun sample to demonstrate many-to-many relationships.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - CAP CDS
+    - HTML
+    - Vue
+    - Go Template
+    - Jupyter Notebook
+    - CSS
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js-community/odata-v2-adapter'
+    - '@cap-js/ai'
+    - '@cap-js/cds-test'
+    - '@cap-js/cds-typer'
+    - '@cap-js/change-tracking'
+    - '@cap-js/data-inspector'
+    - '@cap-js/graphql'
+    - '@cap-js/hana'
+    - '@cap-js/mcp'
+    - '@cap-js/notifications'
+    - '@cap-js/ord'
+    - '@cap-js/postgres'
+    - '@cap-js/sqlite'
+    - '@cap-js/telemetry'
+    - '@sap-cloud-sdk/resilience'
+    - '@sap/cds'
+    - '@sap/cds-common-content'
+    - '@sap/cds-fiori'
+    - '@sap/dev-cap-tools'
+    - '@sap/eslint-plugin-cds'
+    - '@sap/hdi-deploy'
+    - '@sap/xb-msg-amqp-v100'
+    - '@tonejs/midi'
+    - '@ui5/webcomponents'
+    - '@ui5/webcomponents-fiori'
+    - '@ui5/webcomponents-icons'
+    - '@vitejs/plugin-vue'
+    - cds-swagger-ui-express
+    - cors
+    - d3
+    - eslint
+    - express
+    - mermaid
+    - p-throttle
+    - stringify-changelog
+    - tone
+    - uuid
+    - vite
+    - vitepress
+    - vitepress-plugin-mermaid
+    - vitest
+    - vue
+    - wtf_wikipedia
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cap/app/viewer/app.js,
+    cap/@cds-models/_/index.js, cap/@cds-models/_/index.ts, cap/@cds-models/cds/outbox/index.js'
+  setup_and_usage:
+  - 'Download and Installation: The rest of the operations can be performed within the cap folder and there are
+    scripts in the package.json file for major operations.'
+  - 'Download and Installation: You can use npm run build to perform the cds build and should be run before deployment
+    to HANA or whenever you make changes to the data model.'
+  - 'Download and Installation: You can run npm run hana to deploy the content to your HANA database. Just be sure
+    from the terminal that you are logged into the cf/xs cli and targeting the Account/Org/Space where you want
+    the content to live. By default this command will create an HDI Container instance named **starwars**. **Note**:
+    due to some strange circumstances in the lates'
+  limitations:
+  - 'Known Issues: If you receive an error like the following when running the convertData script'
+  - 'Known Issues: [Error: SQLITE_BUSY: database is locked] {'
+  - 'Known Issues: query: ''DELETE FROM star_wars_People'''
+  - 'Known Issues: This is caused by the parallel nature of the loading of the data in SQLite. The default script
+    with its parallel loading works fine when you use HANA as the target persistence. However if you are using SQLite
+    for your tempoary testing persistence, then you can use the alternative convertDataLite script instead.'
+  - 'Known Issues: **Note**: due to some strange circumstances in the latest versions of CAP it seems the /gen/srv
+    folder is getting cleared after any deployment to HANA. Therefore just execute a cds build or npm run build
+    after any deployment to restore the /gen folder until we find the root cause of this issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/cloud-cap-hana-swapi/blob/main/README.md
+  path: README.md
+  blob_sha: 7cb4a30108859a340e603f99aeb13d2de871bfe4
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 3f080bc4e5155ad9202ec056ff4bd3d0bb932a29
+  retrieved: true
+- type: manifest
+  path: cap/package.json
+  blob_sha: 200d20d0ecbd556bd58edaabee56dbe1e7805d02
+  retrieved: true
+- type: manifest
+  path: site/package.json
+  blob_sha: 6ccbf7586ccff359164723fb0879e54c359d3f14
+  retrieved: true
+- type: manifest
+  path: cap/apis/package.json
+  blob_sha: 238eb95cecbdbfa098ff82af25873ee1aec3c4d9
+  retrieved: true
+- type: manifest
+  path: scripts/scraper/package.json
+  blob_sha: d5f6c867704b18ae5c5fd915469aa64b3640f2bd
+  retrieved: true
+- type: manifest
+  path: cap/app/galaxy/package.json
+  blob_sha: c0260da749561f979960a76ef5bbd1b3f9586a0b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 307402
+    TypeScript: 296194
+    CAP CDS: 219974
+    HTML: 48252
+    Vue: 44684
+    Go Template: 26465
+    Jupyter Notebook: 20809
+    CSS: 3847
+    Shell: 3243
+    Dockerfile: 1456
+- type: Git tree
+  status: captured
+  sha: e1e395a9cc3c046740606d5a1d27324510f60b54
+  truncated: false
+- type: source_file
+  path: cap/app/viewer/app.js
+  blob_sha: b2f00396ad69d9ec7db492d290e203fcc9812522
+  retrieved: true
+- type: source_file
+  path: cap/@cds-models/_/index.js
+  blob_sha: 6f8e99acd84f7312ca60b4bba912d1b86d853118
+  retrieved: true
+- type: source_file
+  path: cap/@cds-models/_/index.ts
+  blob_sha: 5a5b5814747cd84b644c3f8be612c7db27beb56a
+  retrieved: true
+- type: source_file
+  path: cap/@cds-models/cds/outbox/index.js
+  blob_sha: f58b1d212173dd2501542f2b7926c4046b8a7bad
+  retrieved: true

@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:38:03+00:00'
+evidence_fingerprint: 1c03f2d28f23837bf6e5d7f6f666cd920aceffd12d57a1c84a9e54d06b68cf18
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/sample-cloudkit-sharing
+  repository_id: 357361948
+  url: https://github.com/apple/sample-cloudkit-sharing
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-13T21:53:48Z'
+  stars: 334
+  readme_url: https://github.com/apple/sample-cloudkit-sharing/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 32e756f430f8462b4043ab9a826b54111605b905
+  manifest_paths: []
+  source_files_inspected:
+  - Sharing/App/AppDelegate.swift
+  - Sharing/App/Config.swift
+  - Sharing/App/SceneDelegate.swift
+  - Sharing/Models/Contact.swift
+  repository_tree:
+    status: captured
+    sha: d04db5d7be93021d35dbc768aaec26fdd5e13397
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project demonstrates sharing CloudKit records across user accounts. It shows how to initiate a share
+    from one user account, and accept the share and subsequently view shared data on another account.
+  why_used: This project demonstrates sharing CloudKit records across user accounts. It shows how to initiate a
+    share from one user account, and accept the share and subsequently view shared data on another account.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Sharing/App/AppDelegate.swift,
+    Sharing/App/Config.swift, Sharing/App/SceneDelegate.swift, Sharing/Models/Contact.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/sample-cloudkit-sharing/blob/main/README.md
+  path: README.md
+  blob_sha: 32e756f430f8462b4043ab9a826b54111605b905
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 22812
+- type: Git tree
+  status: captured
+  sha: d04db5d7be93021d35dbc768aaec26fdd5e13397
+  truncated: false
+- type: source_file
+  path: Sharing/App/AppDelegate.swift
+  blob_sha: 7a92bf09c6f6574fb62c28431c507ec0443dbe38
+  retrieved: true
+- type: source_file
+  path: Sharing/App/Config.swift
+  blob_sha: cfcc150580e6fc25d5fc4b1293a7db830d2b5013
+  retrieved: true
+- type: source_file
+  path: Sharing/App/SceneDelegate.swift
+  blob_sha: 8a3941bc2201aa4ebb7b63cb53a3aabffa054bae
+  retrieved: true
+- type: source_file
+  path: Sharing/Models/Contact.swift
+  blob_sha: 6e66818cf05f90a603728b99493fd722b910a388
+  retrieved: true

@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T01:00:35+00:00'
+evidence_fingerprint: 522adfcccf8550cb2c5da64d6a7f6fbf1d2636ea8bb945f6a900d1873a4b5d41
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-blobstoremgmt-python
+  repository_id: 132497899
+  url: https://github.com/GoogleCloudPlatform/appengine-blobstoremgmt-python
+  description: This tool provides a graphic user interface that can be used to manage blobs stored in the Google
+    App Engine Blobstore API
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-05-07T18:10:30Z'
+  stars: 2
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-blobstoremgmt-python/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c958c9e25ad46b18727dd746d80af49387d89c20
+  manifest_paths: []
+  source_files_inspected:
+  - src/main.py
+  - src/templates/index.js
+  - src/app/._models.py
+  - src/app/__init__.py
+  repository_tree:
+    status: captured
+    sha: d16174eea25bb24fc2af0a316c27c1ef04d7a39d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is not an officially supported Google product and will not be continually maintained. This tool
+    is an App Engine app run by a customer, and therefore has no SLA.
+  why_used: This tool provides a graphic user interface that can be used to manage blobs stored in the Google App
+    Engine Blobstore API
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py, src/templates/index.js,
+    src/app/._models.py, src/app/__init__.py'
+  setup_and_usage:
+  - 'Getting Started: These instructions will deploy a new App Engine service to your project,'
+  - 'Getting Started: called blob-management.'
+  - 'Getting Started: To deploy, run the following commands:'
+  - 'Getting Started: $ gcloud config set project [your-project-id]'
+  - 'Getting Started: $ gcloud app deploy src/app.yaml'
+  - 'Getting Started: When the deployment is complete, you can access the tool at the following'
+  - 'Getting Started: https://blob-management-dot-[your-project-id].appspot.com'
+  - 'Getting Started: **Note:** While this app is written in Python, because it is a stand-alone service,'
+  limitations:
+  - 'Application security: The endpoints of the service are configured as login: admin, so only certain'
+  - 'Application security: users in your project will be able to access them. By default, all project'
+  - 'Application security: Owners, Editors, and Viewers, as well as users with the App Engine Admin role'
+  - 'Application security: **Note:** because of the above, this means that project Viewers will be able to'
+  - 'Application security: create, update, and delete blobs rather than simply being able to view them. If this'
+  - 'Application security: is not desired behavior, you can modify the blob-management service to implement'
+  - 'Application security: additional fine-grained authorization.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-blobstoremgmt-python/blob/master/README.md
+  path: README.md
+  blob_sha: c958c9e25ad46b18727dd746d80af49387d89c20
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 15277
+    JavaScript: 14352
+    HTML: 9719
+- type: Git tree
+  status: captured
+  sha: d16174eea25bb24fc2af0a316c27c1ef04d7a39d
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: f704a2cf5b5e1689076d0448825bb78481f3bd45
+  retrieved: true
+- type: source_file
+  path: src/templates/index.js
+  blob_sha: 4333050f7002fb459add083c5ce5b4fff86085b0
+  retrieved: true
+- type: source_file
+  path: src/app/._models.py
+  blob_sha: 0eea21e4388200485959746b4135f58d45711883
+  retrieved: true
+- type: source_file
+  path: src/app/__init__.py
+  blob_sha: 38b15f7811d5a397c816aaf7343b44bcc7837ae5
+  retrieved: true

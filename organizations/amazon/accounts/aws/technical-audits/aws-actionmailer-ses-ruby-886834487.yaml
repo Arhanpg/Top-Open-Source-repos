@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:57:07+00:00'
+evidence_fingerprint: 96de788a6554f12761d0714d9fec93151a70da96c0decf65435918ef709534da
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-actionmailer-ses-ruby
+  repository_id: 886834487
+  url: https://github.com/aws/aws-actionmailer-ses-ruby
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T21:44:17Z'
+  stars: 21
+  readme_url: https://github.com/aws/aws-actionmailer-ses-ruby/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 163236bde9e35a9e2206d6d829343ccecaad1dac
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - lib/aws-actionmailer-ses.rb
+  - lib/aws/action_mailer/railtie.rb
+  - lib/aws/action_mailer/ses/mailer.rb
+  - lib/aws/action_mailer/ses_v2/mailer.rb
+  repository_tree:
+    status: captured
+    sha: 7db47324fb52da23d0fc57692a263a0355f7a2d6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This gem contains ActionMailer delivery method classes with Amazon SES and SESV2. See the API documentation
+    for the full reference.
+  why_used: This gem contains ActionMailer delivery method classes with Amazon SES and SESV2. See the API documentation
+    for the full reference.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/aws-actionmailer-ses.rb,
+    lib/aws/action_mailer/railtie.rb, lib/aws/action_mailer/ses/mailer.rb, lib/aws/action_mailer/ses_v2/mailer.rb'
+  setup_and_usage:
+  - 'Installation: Add this gem to your Rails project''s Gemfile:'
+  - 'Installation: gem ''aws-sdk-rails'', ''~> 5'''
+  - 'Installation: gem ''aws-actionmailer-ses'', ''~> 1'''
+  - 'Installation: Then run bundle install.'
+  - 'Installation: This gem also brings in the following AWS gems:'
+  - 'Installation: You will have to ensure that you provide credentials for the SDK to use. See the'
+  - 'Installation: latest AWS SDK for Ruby Docs'
+  - 'Installation: If you''re running your Rails application on Amazon EC2, the AWS SDK will'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-actionmailer-ses-ruby/blob/main/README.md
+  path: README.md
+  blob_sha: 163236bde9e35a9e2206d6d829343ccecaad1dac
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 042b77975a28ef1ccc2c743bf5db38469688cefc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 27153
+    HTML: 1059
+- type: Git tree
+  status: captured
+  sha: 7db47324fb52da23d0fc57692a263a0355f7a2d6
+  truncated: false
+- type: source_file
+  path: lib/aws-actionmailer-ses.rb
+  blob_sha: 877bdb15d6063697bac1058c6e3c1dd8276dab60
+  retrieved: true
+- type: source_file
+  path: lib/aws/action_mailer/railtie.rb
+  blob_sha: 8ed91198455e2fd7bdb328c543e566b80cfdeaff
+  retrieved: true
+- type: source_file
+  path: lib/aws/action_mailer/ses/mailer.rb
+  blob_sha: 05255ae047feede4ddb7313dc278dffcc844873c
+  retrieved: true
+- type: source_file
+  path: lib/aws/action_mailer/ses_v2/mailer.rb
+  blob_sha: f54634e012921452c8d8f22d2066021c8cb392b6
+  retrieved: true

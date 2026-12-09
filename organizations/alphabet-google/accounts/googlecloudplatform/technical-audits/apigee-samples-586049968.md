@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T02:07:29+00:00
+- Generated: 2026-12-09T00:44:44+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/GoogleCloudPlatform/apigee-samples/blob/main/README.md
-- README SHA: d4c7db1a1ac65f0cfe2f970e95b993f6c4760072
+- README SHA: bd2c24d440c887ebd4dcb15769adb502b193c8d9
 - Manifests: apigee-mcp/Dockerfile, apigee-mcp/package.json, apiproduct-operations/package.json, authorize-idp-access-tokens/package.json, basic-caching/package.json, basic-quota/package.json
 - Sampled source files: apigee-mcp/src/index.ts, cloud-functions/app/app.js, cloud-run/app/app.js, grpc-web/app/cmd/main.go
 - Git tree state: captured
-- Evidence fingerprint: 5d822a646415048c4ab9336a911ef6667172948370eb8cb83dc04fcf035342f3
+- Evidence fingerprint: 2763f769802ca5e6b2bed23e88fc2ec182d519443b7377e3adc985afb0a22c88
 
 ## Unverified / unknown
 

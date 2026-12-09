@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:50:43+00:00'
+evidence_fingerprint: 9886c99d64de21852c2de75df378ebc1b46967b6cdf019e48de696b3b1b37802
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/ttm
+  repository_id: 202491980
+  url: https://github.com/baidu/ttm
+  description: null
+  default_branch: master
+  license_spdx: GPL-3.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-03-24T06:30:14Z'
+  stars: 18
+  readme_url: https://github.com/baidu/ttm/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 836c14e86e0b988afafcc8b40c5ab120a8efa08b
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - bce_ttm.c
+  - bce_ttm.h
+  - testtools/ttm_test.c
+  repository_tree:
+    status: captured
+    sha: 6866b413d0b54d3b9af88d45198e44bdd4076bc6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: TTM模块用来支持服务端应用程序获取客户端真实源IP。客户端的数据包经过高防IP转发后，会将数据包的源地址和端口号，改成高防IP回源的地址和端口号。 如果高防IP转发报文时将客户端真实源IP和端口号添加到TCP报文的tcp
+    option字段。源站加载TTM模块后，TTM模块通过Hook Linux内核TCP协议栈的相关函数， 从TCP报文的tcp option字段中解析出客户端真实源IP和端口号。服务端应用程序调用getpeername或者accept获取到的就是客户端真实源IP和端口号。
+  why_used: TTM模块用来支持服务端应用程序获取客户端真实源IP。客户端的数据包经过高防IP转发后，会将数据包的源地址和端口号，改成高防IP回源的地址和端口号。 如果高防IP转发报文时将客户端真实源IP和端口号添加到TCP报文的tcp
+    option字段。源站加载TTM模块后，TTM模块通过Hook Linux内核TCP协议栈的相关函数， 从TCP报文的tcp option字段中解析出客户端真实源IP和端口号。服务端应用程序调用getpeername或者accept获取到的就是客户端真实源IP和端口号。
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bce_ttm.c, bce_ttm.h,
+    testtools/ttm_test.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/ttm/blob/master/README.md
+  path: README.md
+  blob_sha: 836c14e86e0b988afafcc8b40c5ab120a8efa08b
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: f354a1b1d969c46a3c3ea4682c47f6d0088d1bb1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 31720
+    Makefile: 219
+- type: Git tree
+  status: captured
+  sha: 6866b413d0b54d3b9af88d45198e44bdd4076bc6
+  truncated: false
+- type: source_file
+  path: bce_ttm.c
+  blob_sha: 4befb724c9e6a88c400883163673e0a49bba3c41
+  retrieved: true
+- type: source_file
+  path: bce_ttm.h
+  blob_sha: 5ecc42b0abc00349c81a91ca01cc602f45a1b5d2
+  retrieved: true
+- type: source_file
+  path: testtools/ttm_test.c
+  blob_sha: d27a176e17787b51aeb4fc5a2520e7f0ca63e8cd
+  retrieved: true

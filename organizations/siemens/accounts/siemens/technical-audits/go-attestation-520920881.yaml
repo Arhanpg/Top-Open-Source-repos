@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:48:27+00:00'
+evidence_fingerprint: cfc435395b28353451b2415f7bf74cf3e5f03927536eda28ea1b83156c04cbdf
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/go-attestation
+  repository_id: 520920881
+  url: https://github.com/siemens/go-attestation
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2022-09-19T13:59:15Z'
+  stars: 0
+  readme_url: https://github.com/siemens/go-attestation/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ce4675f5aad43b7d6e351545b7db78f7683291af
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - attest/activation.go
+  - attest/activation_test.go
+  - attest/application_key.go
+  - attest/application_key_test.go
+  repository_tree:
+    status: captured
+    sha: 1a1a502ab25a74960909cda778e8044a8946ac71
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Go-Attestation ==============
+  why_used: Go-Attestation ==============
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/google/go-cmp
+    - github.com/google/go-tpm
+    - github.com/google/go-tpm-tools
+    - github.com/google/go-tspi
+    - golang.org/x/sys
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: attest/activation.go,
+    attest/activation_test.go, attest/application_key.go, attest/application_key_test.go'
+  setup_and_usage:
+  - 'Installation: The go-attestation package is installable using go get: go get github.com/google/go-attestation/attest'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/go-attestation/blob/master/README.md
+  path: README.md
+  blob_sha: ce4675f5aad43b7d6e351545b7db78f7683291af
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: ba23cd590f9e2ecd3a49d054a607f1548dfb522f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 351482
+    Shell: 7478
+- type: Git tree
+  status: captured
+  sha: 1a1a502ab25a74960909cda778e8044a8946ac71
+  truncated: false
+- type: source_file
+  path: attest/activation.go
+  blob_sha: 752968ea55f66cb447c9ada9e8bfd6cc68a9817b
+  retrieved: true
+- type: source_file
+  path: attest/activation_test.go
+  blob_sha: 16e258663be15ffa10562819adddec48aa416fb4
+  retrieved: true
+- type: source_file
+  path: attest/application_key.go
+  blob_sha: 2ee710d0ca96639e6408734471d6888c7b65229e
+  retrieved: true
+- type: source_file
+  path: attest/application_key_test.go
+  blob_sha: 775223ac50f34589cf5bea3ea5109ec3d8aed62f
+  retrieved: true

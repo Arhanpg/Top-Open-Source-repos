@@ -1,0 +1,176 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:52:44+00:00'
+evidence_fingerprint: 17b7c435cca4492c51e55e51c995673b14e3456d6a3986eb3b03d6404531864b
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/actions-on-google-pq2-template-sdk
+  repository_id: 293970418
+  url: https://github.com/google/actions-on-google-pq2-template-sdk
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-09-11T20:55:14Z'
+  stars: 14
+  readme_url: https://github.com/google/actions-on-google-pq2-template-sdk/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ef8bd8050b858fadb25c0c5555294501ad70242a
+  manifest_paths:
+  - canvas/package.json
+  - converter/package.json
+  - functions/package.json
+  source_files_inspected:
+  - canvas/src/action/index.js
+  - canvas/src/App.js
+  - canvas/src/component/background/index.js
+  - canvas/src/component/basic/index.js
+  repository_tree:
+    status: captured
+    sha: f56529116e2b85fee36fb96f22a1651f8633187c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project contains the source code for the conversion from the Personality Quiz 2.0 template to the
+    Actions Builder platform.
+  why_used: This project contains the source code for the conversion from the Personality Quiz 2.0 template to the
+    Actions Builder platform.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@assistant/conversation'
+    - '@google-cloud/logging-winston'
+    - autoprefixer
+    - babel-core
+    - babel-eslint
+    - babel-loader
+    - babel-preset-react-app
+    - babel-runtime
+    - case-sensitive-paths-webpack-plugin
+    - chai
+    - chalk
+    - colors
+    - css-loader
+    - dotenv
+    - dotenv-expand
+    - esdoc
+    - esdoc-ecmascript-proposal-plugin
+    - esdoc-jsx-plugin
+    - esdoc-react-plugin
+    - esdoc-standard-plugin
+    - eslint
+    - eslint-config-google
+    - eslint-config-prettier
+    - eslint-config-react
+    - eslint-config-react-app
+    - eslint-loader
+    - eslint-plugin-flowtype
+    - eslint-plugin-import
+    - eslint-plugin-jsx-a11y
+    - eslint-plugin-prettier
+    - eslint-plugin-promise
+    - eslint-plugin-react
+    - extract-text-webpack-plugin
+    - file-loader
+    - firebase-admin
+    - firebase-functions
+    - fit-rect
+    - flags
+    - fs-extra
+    - googleapis
+    - gsap
+    - html-webpack-plugin
+    - joi
+    - js-yaml
+    - jsdoc
+    - jsonfile
+    - mocha
+    - moment-timezone
+    - nyc
+    - object-assign
+    - postcss-flexbugs-fixes
+    - postcss-loader
+    - prettier
+    - raf
+    - react
+    - react-dev-utils
+    - react-dom
+    - react-redux
+    - redux
+    - rewire
+    - sinon
+    - sinon-chai
+    - sprintf-js
+    - style-loader
+    - url-loader
+    - webpack
+    - webpack-dev-server
+    - whatwg-fetch
+    - winston
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: canvas/src/action/index.js,
+    canvas/src/App.js, canvas/src/component/background/index.js, canvas/src/component/basic/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/actions-on-google-pq2-template-sdk/blob/master/README.md
+  path: README.md
+  blob_sha: ef8bd8050b858fadb25c0c5555294501ad70242a
+  retrieved: true
+- type: manifest
+  path: canvas/package.json
+  blob_sha: f98329d48d09b71d25761ee886ec689f42ba3651
+  retrieved: true
+- type: manifest
+  path: converter/package.json
+  blob_sha: 6b907596191b324e5e39d68dc5ebafc196e6eb28
+  retrieved: true
+- type: manifest
+  path: functions/package.json
+  blob_sha: a72ffe333195870d31ba5ce6bc1452e9a010fd78
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 359914
+    CSS: 12159
+    Shell: 2016
+    HTML: 1141
+- type: Git tree
+  status: captured
+  sha: f56529116e2b85fee36fb96f22a1651f8633187c
+  truncated: false
+- type: source_file
+  path: canvas/src/action/index.js
+  blob_sha: 397c702b5ddc83df077e23a3b3c66bc41e8ac64c
+  retrieved: true
+- type: source_file
+  path: canvas/src/App.js
+  blob_sha: 35797bc01177f33e821b292b9239c24b863f71cb
+  retrieved: true
+- type: source_file
+  path: canvas/src/component/background/index.js
+  blob_sha: ca955e7d564cad4584b53a3ffea04762d97340a7
+  retrieved: true
+- type: source_file
+  path: canvas/src/component/basic/index.js
+  blob_sha: 68fa2dc67a0f28526d9b7a986fb8147f82372c8f
+  retrieved: true

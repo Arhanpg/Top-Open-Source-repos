@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:37:20+00:00
+- Generated: 2026-12-09T00:52:01+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, docs/Gemfile, sample/cf-nodejs-logging-support-sample/package.json, sample/winston-sample/package.json, tools/token-creator/package.json, src/performance-test/test-app/package.json
 - Sampled source files: src/index.ts, src/performance-test/test-app/app.js, sample/cf-nodejs-logging-support-sample/app.js, src/lib/config/config.ts
 - Git tree state: captured
-- Evidence fingerprint: 73c3fdc68fa4c99ef2eaa132c780005e5714db73bdb0eaa2abe8771b412a21e7
+- Evidence fingerprint: 01466c97c332e6928b7761ee2d745dd4fb602c52c925e2e4101a1378b6895fb6
 
 ## Unverified / unknown
 

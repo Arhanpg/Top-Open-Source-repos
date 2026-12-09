@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:54:20+00:00'
+evidence_fingerprint: 233e6523ccf60172d2640111eef97de352aed34506206975349c148a14c42f57
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/sample-fbounds-safety-adoption
+  repository_id: 964381521
+  url: https://github.com/apple/sample-fbounds-safety-adoption
+  description: Sample Adoption of the Bounds Safety Extension in C
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-20T23:39:36Z'
+  stars: 6
+  readme_url: https://github.com/apple/sample-fbounds-safety-adoption/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5974a00cb99764eb063e16efc56dab7692164c5a
+  manifest_paths:
+  - giflib/Makefile
+  - giflib/doc/Makefile
+  - giflib/tests/makefile
+  source_files_inspected:
+  - giflib/dgif_lib.c
+  - giflib/doc/gifstandard/gif89a.js
+  - giflib/egif_lib.c
+  - giflib/getarg.c
+  repository_tree:
+    status: captured
+    sha: 247f13882f47f10ae5c5cb490ef41feff444a19a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Bounds Safety Extension (-fbounds-safety) is a language extension for C that enforces bounds safety
+    to prevent out-of-bounds memory access. This repository provides sample and real-world code examples demonstrating
+    how to adopt the extension, including how to enable it and add bounds annotations.
+  why_used: Sample Adoption of the Bounds Safety Extension in C
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - C
+    - Roff
+    - Makefile
+    - CSS
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: giflib/dgif_lib.c,
+    giflib/doc/gifstandard/gif89a.js, giflib/egif_lib.c, giflib/getarg.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/sample-fbounds-safety-adoption/blob/main/README.md
+  path: README.md
+  blob_sha: 5974a00cb99764eb063e16efc56dab7692164c5a
+  retrieved: true
+- type: manifest
+  path: giflib/Makefile
+  blob_sha: 9233728d6d5f35007e5cb1cda79f15aacbc3d9ab
+  retrieved: true
+- type: manifest
+  path: giflib/doc/Makefile
+  blob_sha: b34ece026678c23d11b7a8592b46f167f1bf7015
+  retrieved: true
+- type: manifest
+  path: giflib/tests/makefile
+  blob_sha: 1683a68be02732beeb58a708822e7c04265273ff
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 324758
+    C: 313342
+    Roff: 44697
+    Makefile: 13284
+    CSS: 1206
+    JavaScript: 418
+    Shell: 391
+- type: Git tree
+  status: captured
+  sha: 247f13882f47f10ae5c5cb490ef41feff444a19a
+  truncated: false
+- type: source_file
+  path: giflib/dgif_lib.c
+  blob_sha: 7cdb88f1119a98074e8ea7dac35e38e9f4697621
+  retrieved: true
+- type: source_file
+  path: giflib/doc/gifstandard/gif89a.js
+  blob_sha: 78e0fea0a14dcea50a26a1fbdd70953703f3cba4
+  retrieved: true
+- type: source_file
+  path: giflib/egif_lib.c
+  blob_sha: 34cf18304bf96c78200ceb5713897bcdeac56263
+  retrieved: true
+- type: source_file
+  path: giflib/getarg.c
+  blob_sha: 5c1b0dce7d542ef9833ea331f3e754afc58aa174
+  retrieved: true

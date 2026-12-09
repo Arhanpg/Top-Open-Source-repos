@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-08T08:06:04+00:00
+Updated: 2026-12-09T01:02:56+00:00
 
 ## Status counts
 
-- evidence_only: 115
+- evidence_only: 121
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -128,5 +128,11 @@ Updated: 2026-12-08T08:06:04+00:00
 | playready-109300869 | evidence_only | [playready-109300869.md](playready-109300869.md) | [playready-109300869.yaml](playready-109300869.yaml) |
 | powershell-docs-44411511 | evidence_only | [powershell-docs-44411511.md](powershell-docs-44411511.md) | [powershell-docs-44411511.yaml](powershell-docs-44411511.yaml) |
 | powershell-docs-dsc-395208070 | evidence_only | [powershell-docs-dsc-395208070.md](powershell-docs-dsc-395208070.md) | [powershell-docs-dsc-395208070.yaml](powershell-docs-dsc-395208070.yaml) |
+| powershell-docs-modules-345578854 | evidence_only | [powershell-docs-modules-345578854.md](powershell-docs-modules-345578854.md) | [powershell-docs-modules-345578854.yaml](powershell-docs-modules-345578854.yaml) |
+| powershell-docs-psget-623355402 | evidence_only | [powershell-docs-psget-623355402.md](powershell-docs-psget-623355402.md) | [powershell-docs-psget-623355402.yaml](powershell-docs-psget-623355402.yaml) |
 | powershell-dsc-for-linux-97057755 | evidence_only | [powershell-dsc-for-linux-97057755.md](powershell-dsc-for-linux-97057755.md) | [powershell-dsc-for-linux-97057755.yaml](powershell-dsc-for-linux-97057755.yaml) |
 | ppe-0323-testpdf-350595973 | evidence_only | [ppe-0323-testpdf-350595973.md](ppe-0323-testpdf-350595973.md) | [ppe-0323-testpdf-350595973.yaml](ppe-0323-testpdf-350595973.yaml) |
+| previewcontentfornetworkwatcher-501641895 | evidence_only | [previewcontentfornetworkwatcher-501641895.md](previewcontentfornetworkwatcher-501641895.md) | [previewcontentfornetworkwatcher-501641895.yaml](previewcontentfornetworkwatcher-501641895.yaml) |
+| reporting-services-70344942 | evidence_only | [reporting-services-70344942.md](reporting-services-70344942.md) | [reporting-services-70344942.yaml](reporting-services-70344942.yaml) |
+| sampletesttemplates-152160613 | evidence_only | [sampletesttemplates-152160613.md](sampletesttemplates-152160613.md) | [sampletesttemplates-152160613.yaml](sampletesttemplates-152160613.yaml) |
+| securitybenchmarks-232901521 | evidence_only | [securitybenchmarks-232901521.md](securitybenchmarks-232901521.md) | [securitybenchmarks-232901521.yaml](securitybenchmarks-232901521.yaml) |

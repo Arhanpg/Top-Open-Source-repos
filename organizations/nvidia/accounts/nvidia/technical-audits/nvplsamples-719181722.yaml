@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:43:16+00:00'
+evidence_fingerprint: cce0ad2799b5d5b8ee87f11b0f332711d3237ebba5bffff38fadcd2ce499fe31
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NVPLSamples
+  repository_id: 719181722
+  url: https://github.com/NVIDIA/NVPLSamples
+  description: 'NVIDIA Performance Libraries: Sample code'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-28T23:00:19Z'
+  stars: 25
+  readme_url: https://github.com/NVIDIA/NVPLSamples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 21b36837bf2c7c893a4182bb6d6ac7fbed026117
+  manifest_paths:
+  - nvpl_blas/CMakeLists.txt
+  - nvpl_fft/CMakeLists.txt
+  - nvpl_lapack/CMakeLists.txt
+  - nvpl_rand/CMakeLists.txt
+  - nvpl_scalapack/CMakeLists.txt
+  - nvpl_sparse/CMakeLists.txt
+  source_files_inspected:
+  - nvpl_blas/c/caxpby.c
+  - nvpl_blas/c/caxpy.c
+  - nvpl_blas/c/ccopy.c
+  - nvpl_blas/c/cdotc.c
+  repository_tree:
+    status: captured
+    sha: 45c13a79adb5973d4514a01305b39eab4ca43e5c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The NVIDIA Performance Libraries (NVPL) are a collection of high-performance mathematical libraries optimized
+    for NVIDIA aarch64 CPUs.
+  why_used: 'NVIDIA Performance Libraries: Sample code'
+  core_features: []
+  technology_stack:
+    languages:
+    - Fortran
+    - C
+    - C++
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nvpl_blas/c/caxpby.c,
+    nvpl_blas/c/caxpy.c, nvpl_blas/c/ccopy.c, nvpl_blas/c/cdotc.c'
+  setup_and_usage:
+  - 'Installation: * Latest release: **NVPL-26.10**'
+  - 'CMake Usage: NVPL provides [CMake Package'
+  - 'CMake Usage: Config](https://cmake.org/cmake/help/latest/manual/cmake-packages.7.html)'
+  - 'CMake Usage: files for each component library.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NVPLSamples/blob/main/README.md
+  path: README.md
+  blob_sha: 21b36837bf2c7c893a4182bb6d6ac7fbed026117
+  retrieved: true
+- type: manifest
+  path: nvpl_blas/CMakeLists.txt
+  blob_sha: d455bd94bfae293a62f4ea8d732f73b46a8c6859
+  retrieved: true
+- type: manifest
+  path: nvpl_fft/CMakeLists.txt
+  blob_sha: daf10bc070914cd415fb0f1a25557ec358184d5c
+  retrieved: true
+- type: manifest
+  path: nvpl_lapack/CMakeLists.txt
+  blob_sha: acbb95d8d67f3355854c8f73237c9914ee2155b1
+  retrieved: true
+- type: manifest
+  path: nvpl_rand/CMakeLists.txt
+  blob_sha: ba720d4fc61c0d9e89b19c740181d34475cc8e07
+  retrieved: true
+- type: manifest
+  path: nvpl_scalapack/CMakeLists.txt
+  blob_sha: cb53d0c66074d2a0925020b23a0c964c70f85c2a
+  retrieved: true
+- type: manifest
+  path: nvpl_sparse/CMakeLists.txt
+  blob_sha: 7e8b338c94626631d5da6736413a70a8a3a5ff48
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Fortran: 474010
+    C: 430465
+    C++: 250393
+    CMake: 38313
+- type: Git tree
+  status: captured
+  sha: 45c13a79adb5973d4514a01305b39eab4ca43e5c
+  truncated: false
+- type: source_file
+  path: nvpl_blas/c/caxpby.c
+  blob_sha: 31804cc954ebb9d40d39fd9fa1e5d47f2d28723b
+  retrieved: true
+- type: source_file
+  path: nvpl_blas/c/caxpy.c
+  blob_sha: b24a0384dddfdd25c26529e2bafac0859c8a8ab2
+  retrieved: true
+- type: source_file
+  path: nvpl_blas/c/ccopy.c
+  blob_sha: 5a019daf3aff73a7d70db06f19617d0299f9ece2
+  retrieved: true
+- type: source_file
+  path: nvpl_blas/c/cdotc.c
+  blob_sha: 5607b34ed046c2eef3b4052517b9e4f34745e54a
+  retrieved: true

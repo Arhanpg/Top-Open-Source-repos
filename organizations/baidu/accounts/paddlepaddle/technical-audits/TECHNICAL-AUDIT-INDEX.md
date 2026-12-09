@@ -1,10 +1,10 @@
 # Technical audits — paddlepaddle
 
-Updated: 2026-12-08T08:06:21+00:00
+Updated: 2026-12-09T01:02:45+00:00
 
 ## Status counts
 
-- evidence_only: 107
+- evidence_only: 111
 
 ## Repository dossiers
 
@@ -56,6 +56,7 @@ Updated: 2026-12-08T08:06:21+00:00
 | paddle-lite-demo-203514079 | evidence_only | [paddle-lite-demo-203514079.md](paddle-lite-demo-203514079.md) | [paddle-lite-demo-203514079.yaml](paddle-lite-demo-203514079.yaml) |
 | paddle-metax-1238495667 | evidence_only | [paddle-metax-1238495667.md](paddle-metax-1238495667.md) | [paddle-metax-1238495667.yaml](paddle-metax-1238495667.yaml) |
 | paddle-musa-1290740772 | evidence_only | [paddle-musa-1290740772.md](paddle-musa-1290740772.md) | [paddle-musa-1290740772.yaml](paddle-musa-1290740772.yaml) |
+| paddle-upgrade-tool-289874518 | evidence_only | [paddle-upgrade-tool-289874518.md](paddle-upgrade-tool-289874518.md) | [paddle-upgrade-tool-289874518.yaml](paddle-upgrade-tool-289874518.yaml) |
 | paddle2onnx-127058653 | evidence_only | [paddle2onnx-127058653.md](paddle2onnx-127058653.md) | [paddle2onnx-127058653.yaml](paddle2onnx-127058653.yaml) |
 | paddle3d-513813137 | evidence_only | [paddle3d-513813137.md](paddle3d-513813137.md) | [paddle3d-513813137.yaml](paddle3d-513813137.yaml) |
 | paddleapex-803635138 | evidence_only | [paddleapex-803635138.md](paddleapex-803635138.md) | [paddleapex-803635138.yaml](paddleapex-803635138.yaml) |
@@ -109,11 +110,14 @@ Updated: 2026-12-08T08:06:21+00:00
 | research-240226378 | evidence_only | [research-240226378.md](research-240226378.md) | [research-240226378.yaml](research-240226378.yaml) |
 | rocketqa-403829741 | evidence_only | [rocketqa-403829741.md](rocketqa-403829741.md) | [rocketqa-403829741.yaml](rocketqa-403829741.yaml) |
 | serving-178685945 | evidence_only | [serving-178685945.md](serving-178685945.md) | [serving-178685945.yaml](serving-178685945.yaml) |
+| talks-88800008 | evidence_only | [talks-88800008.md](talks-88800008.md) | [talks-88800008.yaml](talks-88800008.yaml) |
+| tape-137793455 | evidence_only | [tape-137793455.md](tape-137793455.md) | [tape-137793455.yaml](tape-137793455.yaml) |
 | trustai-469388758 | evidence_only | [trustai-469388758.md](trustai-469388758.md) | [trustai-469388758.yaml](trustai-469388758.yaml) |
 | tst-1155514485 | evidence_only | [tst-1155514485.md](tst-1155514485.md) | [tst-1155514485.yaml](tst-1155514485.yaml) |
 | vha-1418433121 | evidence_only | [vha-1418433121.md](vha-1418433121.md) | [vha-1418433121.yaml](vha-1418433121.yaml) |
 | vimer-423716718 | evidence_only | [vimer-423716718.md](vimer-423716718.md) | [vimer-423716718.yaml](vimer-423716718.yaml) |
 | visiontools-75912778 | evidence_only | [visiontools-75912778.md](visiontools-75912778.md) | [visiontools-75912778.yaml](visiontools-75912778.yaml) |
 | visualdl-114885555 | evidence_only | [visualdl-114885555.md](visualdl-114885555.md) | [visualdl-114885555.yaml](visualdl-114885555.yaml) |
+| warp-transducer-580415405 | evidence_only | [warp-transducer-580415405.md](warp-transducer-580415405.md) | [warp-transducer-580415405.yaml](warp-transducer-580415405.yaml) |
 | x2paddle-164796418 | evidence_only | [x2paddle-164796418.md](x2paddle-164796418.md) | [x2paddle-164796418.yaml](x2paddle-164796418.yaml) |
 | xworld-101101544 | evidence_only | [xworld-101101544.md](xworld-101101544.md) | [xworld-101101544.yaml](xworld-101101544.yaml) |

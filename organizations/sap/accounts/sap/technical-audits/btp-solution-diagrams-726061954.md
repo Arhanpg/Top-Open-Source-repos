@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T19:02:38+00:00
+- Generated: 2026-12-09T00:39:40+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json, guideline/package.json
 - Sampled source files: guideline/src/plugins/init-ui5-theme/index.js, guideline/src/components/HomepageFeatures/index.tsx, guideline/src/pages/index.tsx, guideline/src/sections/Guideline.tsx
 - Git tree state: captured
-- Evidence fingerprint: 55a174d3a164df7f58d244857224d54f7b4e0af6beb5ec0a1e77a23d888c0806
+- Evidence fingerprint: 14ec1281dab5237c95a3811e968d0c480b3be2c327be1d1ba5934457126d10b1
 
 ## Unverified / unknown
 

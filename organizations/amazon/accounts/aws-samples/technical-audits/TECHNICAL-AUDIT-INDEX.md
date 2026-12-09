@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-08T08:06:04+00:00
+Updated: 2026-12-09T01:02:56+00:00
 
 ## Status counts
 
-- evidence_only: 75
+- evidence_only: 82
 
 ## Repository dossiers
 
@@ -85,3 +85,10 @@ Updated: 2026-12-08T08:06:04+00:00
 | serverless-retrieval-augmented-generation-rag-on-aws-769222714 | evidence_only | [serverless-retrieval-augmented-generation-rag-on-aws-769222714.md](serverless-retrieval-augmented-generation-rag-on-aws-769222714.md) | [serverless-retrieval-augmented-generation-rag-on-aws-769222714.yaml](serverless-retrieval-augmented-generation-rag-on-aws-769222714.yaml) |
 | serverless-semantic-video-search-vector-database-and-a-multi-modal-generative-al-embeddings-model-801260136 | evidence_only | [serverless-semantic-video-search-vector-database-and-a-multi-modal-generative-al-embeddings-model-801260136.md](serverless-semantic-video-search-vector-database-and-a-multi-modal-generative-al-embeddings-model-801260136.md) | [serverless-semantic-video-search-vector-database-and-a-multi-modal-generative-al-embeddings-model-801260136.yaml](serverless-semantic-video-search-vector-database-and-a-multi-modal-generative-al-embeddings-model-801260136.yaml) |
 | setup-amazon-bedrock-agent-for-text2sql-using-amazon-redshift-serverless-with-streamlit-868401420 | evidence_only | [setup-amazon-bedrock-agent-for-text2sql-using-amazon-redshift-serverless-with-streamlit-868401420.md](setup-amazon-bedrock-agent-for-text2sql-using-amazon-redshift-serverless-with-streamlit-868401420.md) | [setup-amazon-bedrock-agent-for-text2sql-using-amazon-redshift-serverless-with-streamlit-868401420.yaml](setup-amazon-bedrock-agent-for-text2sql-using-amazon-redshift-serverless-with-streamlit-868401420.yaml) |
+| setup-amazon-bedrock-with-agents-and-knowledgebase-using-cdk-928185332 | evidence_only | [setup-amazon-bedrock-with-agents-and-knowledgebase-using-cdk-928185332.md](setup-amazon-bedrock-with-agents-and-knowledgebase-using-cdk-928185332.md) | [setup-amazon-bedrock-with-agents-and-knowledgebase-using-cdk-928185332.yaml](setup-amazon-bedrock-with-agents-and-knowledgebase-using-cdk-928185332.yaml) |
+| simplify-natural-language-query-with-anthropic-claude-on-amazon-bedrock-818985594 | evidence_only | [simplify-natural-language-query-with-anthropic-claude-on-amazon-bedrock-818985594.md](simplify-natural-language-query-with-anthropic-claude-on-amazon-bedrock-818985594.md) | [simplify-natural-language-query-with-anthropic-claude-on-amazon-bedrock-818985594.yaml](simplify-natural-language-query-with-anthropic-claude-on-amazon-bedrock-818985594.yaml) |
+| simulating-complex-systems-with-llm-driven-agents-876820432 | evidence_only | [simulating-complex-systems-with-llm-driven-agents-876820432.md](simulating-complex-systems-with-llm-driven-agents-876820432.md) | [simulating-complex-systems-with-llm-driven-agents-876820432.yaml](simulating-complex-systems-with-llm-driven-agents-876820432.yaml) |
+| smart-content-processor-with-rag-for-safe-learning-923400010 | evidence_only | [smart-content-processor-with-rag-for-safe-learning-923400010.md](smart-content-processor-with-rag-for-safe-learning-923400010.md) | [smart-content-processor-with-rag-for-safe-learning-923400010.yaml](smart-content-processor-with-rag-for-safe-learning-923400010.yaml) |
+| supercharge-your-ai-team-with-amazon-sagemaker-studio-693715273 | evidence_only | [supercharge-your-ai-team-with-amazon-sagemaker-studio-693715273.md](supercharge-your-ai-team-with-amazon-sagemaker-studio-693715273.md) | [supercharge-your-ai-team-with-amazon-sagemaker-studio-693715273.yaml](supercharge-your-ai-team-with-amazon-sagemaker-studio-693715273.yaml) |
+| tensorflow-in-sagemaker-workshop-197634024 | evidence_only | [tensorflow-in-sagemaker-workshop-197634024.md](tensorflow-in-sagemaker-workshop-197634024.md) | [tensorflow-in-sagemaker-workshop-197634024.yaml](tensorflow-in-sagemaker-workshop-197634024.yaml) |
+| time-series-forecasting-with-llm-based-foundation-models-and-scalable-aiops-on-aws-902589766 | evidence_only | [time-series-forecasting-with-llm-based-foundation-models-and-scalable-aiops-on-aws-902589766.md](time-series-forecasting-with-llm-based-foundation-models-and-scalable-aiops-on-aws-902589766.md) | [time-series-forecasting-with-llm-based-foundation-models-and-scalable-aiops-on-aws-902589766.yaml](time-series-forecasting-with-llm-based-foundation-models-and-scalable-aiops-on-aws-902589766.yaml) |

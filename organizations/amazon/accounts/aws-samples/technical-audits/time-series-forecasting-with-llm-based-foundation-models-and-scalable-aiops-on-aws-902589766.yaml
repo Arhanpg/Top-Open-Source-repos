@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T01:01:31+00:00'
+evidence_fingerprint: aac8279113ac61d8ced3e2f4202de7a317ab34f5c65a3fec0ad351d8d7184822
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Time-series-forecasting-with-LLM-based-foundation-models-and-scalable-AIOps-on-AWS
+  repository_id: 902589766
+  url: https://github.com/aws-samples/Time-series-forecasting-with-LLM-based-foundation-models-and-scalable-AIOps-on-AWS
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-25T16:36:39Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/Time-series-forecasting-with-LLM-based-foundation-models-and-scalable-AIOps-on-AWS/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 89885c5ad63742c19f82a061adbed198aac26e88
+  manifest_paths:
+  - src/model/requirements.txt
+  source_files_inspected:
+  - src/model/chronos.py
+  - src/model/chronostraining.py
+  - src/model/endpoint_serving.py
+  - src/processing/chronos.py
+  repository_tree:
+    status: captured
+    sha: 14e8b4dee1af19f86990318a7ccfc5e92cc5c310
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This solution demonstrates how to integrate Chronos, a cutting-edge family of time series models, into
+    Amazon SageMaker Pipelines. Chronos leverages large language model (LLM) architectures to provide accurate zero-shot
+    forecasts across multiple domains.
+  why_used: This solution demonstrates how to integrate Chronos, a cutting-edge family of time series models, into
+    Amazon SageMaker Pipelines. Chronos leverages large language model (LLM) architectures to provide accurate zero-shot
+    forecasts across multiple domains.
+  core_features:
+  - name: Utilizes Chronos, a foundation model pre-trained on diverse datasets
+    description: Utilizes Chronos, a foundation model pre-trained on diverse datasets
+    evidence:
+    - README.md#Key Features
+  - name: Converts time series data into a discrete vocabulary for LLM processing
+    description: Converts time series data into a discrete vocabulary for LLM processing
+    evidence:
+    - README.md#Key Features
+  - name: Outperforms task-specific models on most benchmarked datasets
+    description: Outperforms task-specific models on most benchmarked datasets
+    evidence:
+    - README.md#Key Features
+  - name: Enables efficient forecasting with minimal data-specific tuning
+    description: Enables efficient forecasting with minimal data-specific tuning
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - gluonts
+    - huggingface_hub
+    - pyarrow
+    - safetensors
+    - tensorboard
+    - tensorboardX
+    - transformers
+    - typer
+    - typer_config
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/model/chronos.py,
+    src/model/chronostraining.py, src/model/endpoint_serving.py, src/processing/chronos.py'
+  setup_and_usage:
+  - 'Getting Started: 1. Clone the repository on Amazon SageMaker.'
+  - 'Getting Started: 2. Open the chronos_pipeline.ipynb Jupyter Notebook.'
+  - 'Getting Started: 3. Select Python 3 kernel with Pytorch 2.1.0 Python 3.10 CPU Optimized image.'
+  - 'Getting Started: 4. Run each cell in the chronos_pipeline.ipynb Jupyter Notebook to train, hyperparameter tune,
+    and register a Chronos model.'
+  - 'Getting Started: 5. Open the chronos_pipeline_endpoint_inference.ipynb Jupyter Notebook.'
+  - 'Getting Started: 3. Select Python 3 kernel with Pytorch 2.1.0 Python 3.10 CPU Optimized image.'
+  - 'Getting Started: 4. Run each cell in the chronos_pipeline_endpoint_inference.ipynb Jupyter Notebook to deploy
+    and inference the model.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Time-series-forecasting-with-LLM-based-foundation-models-and-scalable-AIOps-on-AWS/blob/main/README.md
+  path: README.md
+  blob_sha: 89885c5ad63742c19f82a061adbed198aac26e88
+  retrieved: true
+- type: manifest
+  path: src/model/requirements.txt
+  blob_sha: 3734a12063acd16fd1d556f40fecf0b481c15587
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 14e8b4dee1af19f86990318a7ccfc5e92cc5c310
+  truncated: false
+- type: source_file
+  path: src/model/chronos.py
+  blob_sha: 3b2bb588eb7eafaa752a3d2de9ed42d7bddd90c5
+  retrieved: true
+- type: source_file
+  path: src/model/chronostraining.py
+  blob_sha: ce232c0e8573b6335523e0c8e4dc14fb51b5724b
+  retrieved: true
+- type: source_file
+  path: src/model/endpoint_serving.py
+  blob_sha: f4a6b241ac98b50bf538c43c022104176081a016
+  retrieved: true
+- type: source_file
+  path: src/processing/chronos.py
+  blob_sha: 9d07b273ad4ab76dba7e539b7c41835168cb8970
+  retrieved: true

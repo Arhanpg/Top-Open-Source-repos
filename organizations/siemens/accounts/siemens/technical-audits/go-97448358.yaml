@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:44:21+00:00'
+evidence_fingerprint: 8ee49c806245488f9053edb4ad54d95202bc4a439899351a96d5cc5e8d8853c8
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/go
+  repository_id: 97448358
+  url: https://github.com/siemens/go
+  description: The Go programming language
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2017-07-30T09:11:07Z'
+  stars: 3
+  readme_url: https://github.com/siemens/go/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 57492b3fb03fa08261e29710d3341dbe7778568e
+  manifest_paths:
+  - src/runtime/Makefile
+  - src/go/doc/Makefile
+  - test/bench/garbage/Makefile
+  - src/cmd/vendor/golang.org/x/arch/arm/armasm/Makefile
+  - src/cmd/vendor/golang.org/x/arch/x86/x86asm/Makefile
+  - src/cmd/vendor/golang.org/x/arch/arm/armasm/testdata/Makefile
+  source_files_inspected:
+  - misc/cgo/testplugin/altpath/src/plugin-mismatch/main.go
+  - misc/cgo/testplugin/src/iface/main.go
+  - misc/cgo/testplugin/src/issue18676/main.go
+  - misc/cgo/testplugin/src/issue19534/main.go
+  repository_tree:
+    status: captured
+    sha: 999a64b3e42a975efb4cf3984556a3dd2edc9e3d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Go is an open source programming language that makes it easy to build simple, reliable, and efficient
+    software.
+  why_used: The Go programming language
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Assembly
+    - HTML
+    - C
+    - Shell
+    - Perl
+    - Python
+    - Batchfile
+    - JavaScript
+    - Protocol Buffer
+    - C++
+    - Logos
+    - Makefile
+    - Awk
+    - Fortran
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: misc/cgo/testplugin/altpath/src/plugin-mismatch/main.go,
+    misc/cgo/testplugin/src/iface/main.go, misc/cgo/testplugin/src/issue18676/main.go, misc/cgo/testplugin/src/issue19534/main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/go/blob/master/README.md
+  path: README.md
+  blob_sha: 57492b3fb03fa08261e29710d3341dbe7778568e
+  retrieved: true
+- type: manifest
+  path: src/runtime/Makefile
+  blob_sha: 55087def044236037c11981b7cea4c60f89e079a
+  retrieved: true
+- type: manifest
+  path: src/go/doc/Makefile
+  blob_sha: ca4948f91c2554737fd2ce7c1130a4eb7ac2f286
+  retrieved: true
+- type: manifest
+  path: test/bench/garbage/Makefile
+  blob_sha: c10ef0a0f8c19a781a2724da60c79bcce105032a
+  retrieved: true
+- type: manifest
+  path: src/cmd/vendor/golang.org/x/arch/arm/armasm/Makefile
+  blob_sha: a3f57001f6edfdc4f61a2232bd6f8363fce16734
+  retrieved: true
+- type: manifest
+  path: src/cmd/vendor/golang.org/x/arch/x86/x86asm/Makefile
+  blob_sha: 9eb4557c11d49b2a77d4628abbe486bf9841e310
+  retrieved: true
+- type: manifest
+  path: src/cmd/vendor/golang.org/x/arch/arm/armasm/testdata/Makefile
+  blob_sha: 1adab68517b0ad41daad8af6754365f264582a25
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 36151740
+    Assembly: 2629936
+    HTML: 1806598
+    C: 191575
+    Shell: 70372
+    Perl: 34799
+    Python: 13239
+    Batchfile: 7351
+    JavaScript: 2550
+    Protocol Buffer: 2015
+    C++: 1370
+    Logos: 1248
+    Makefile: 748
+    Awk: 450
+    Fortran: 394
+    CSS: 8
+- type: Git tree
+  status: captured
+  sha: 999a64b3e42a975efb4cf3984556a3dd2edc9e3d
+  truncated: false
+- type: source_file
+  path: misc/cgo/testplugin/altpath/src/plugin-mismatch/main.go
+  blob_sha: 8aacafc45303eebbe24c76ca5f5adecb09015231
+  retrieved: true
+- type: source_file
+  path: misc/cgo/testplugin/src/iface/main.go
+  blob_sha: 5e7e4d8b4802141f2e81d2bbb7b9676e0af390e4
+  retrieved: true
+- type: source_file
+  path: misc/cgo/testplugin/src/issue18676/main.go
+  blob_sha: c75409dafe7fd73e3a85401b158b5a1675d9d44a
+  retrieved: true
+- type: source_file
+  path: misc/cgo/testplugin/src/issue19534/main.go
+  blob_sha: de263b6f0f2b159dc52ef4401dea2c0c863aa2b2
+  retrieved: true

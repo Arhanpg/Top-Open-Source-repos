@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-09T00:51:36+00:00'
+evidence_fingerprint: 0c39d171d4ecb4d92860445785ae2dabff7413dd11fbb87e83fbe741b94e5fad
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/rapids-cmake
+  repository_id: 362502909
+  url: https://github.com/rapidsai/rapids-cmake
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T18:37:48Z'
+  stars: 49
+  readme_url: https://github.com/rapidsai/rapids-cmake/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a0fea17c8cb3704b02c70bf53ae86d2d349d32ea
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - docs/Makefile
+  - testing/CMakeLists.txt
+  - examples/conda-support/CMakeLists.txt
+  - examples/cuda-features/CMakeLists.txt
+  source_files_inspected:
+  - testing/cmake/write_git_revision-custom-prefix/main.cpp
+  - testing/cmake/write_git_revision-dirty/main.cpp
+  - testing/cmake/write_git_revision-embed/main.cpp
+  - testing/cmake/write_git_revision-no-git/main.cpp
+  repository_tree:
+    status: captured
+    sha: 0ab8a2480d00ac381d003de8690fc4c5f1f25729
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a collection of CMake modules that are useful for all CUDA RAPIDS projects. By sharing the code
+    in a single place it makes rolling out CMake fixes easier.
+  why_used: This is a collection of CMake modules that are useful for all CUDA RAPIDS projects. By sharing the code
+    in a single place it makes rolling out CMake fixes easier.
+  core_features: []
+  technology_stack:
+    languages:
+    - CMake
+    - C++
+    - Shell
+    - Cuda
+    - C
+    - Cython
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: testing/cmake/write_git_revision-custom-prefix/main.cpp,
+    testing/cmake/write_git_revision-dirty/main.cpp, testing/cmake/write_git_revision-embed/main.cpp, testing/cmake/write_git_revision-no-git/main.cpp'
+  setup_and_usage:
+  - 'Installation: The rapids-cmake module is designed to be acquired via CMake''s [Fetch'
+  - 'Installation: Content](https://cmake.org/cmake/help/latest/module/FetchContent.html) into your project.'
+  - 'Installation: cmake_minimum_required(...)'
+  - 'Installation: if(NOT EXISTS ${CMAKE_CURRENT_BINARY_DIR}/ _RAPIDS.cmake)'
+  - 'Installation: file(DOWNLOAD https://raw.githubusercontent.com/rapidsai/rapids-cmake/main/RAPIDS.cmake'
+  - 'Installation: ${CMAKE_CURRENT_BINARY_DIR}/ _RAPIDS.cmake)'
+  - 'Installation: include(${CMAKE_CURRENT_BINARY_DIR}/ _RAPIDS.cmake)'
+  - 'Installation: include(rapids-cmake)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/rapids-cmake/blob/main/README.md
+  path: README.md
+  blob_sha: a0fea17c8cb3704b02c70bf53ae86d2d349d32ea
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 19bf9df018927a57f4c319ebc6587f714181eaac
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 994fe26e6ccc04c9e1041e15379f4d0178e6f607
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 9d479271e69d48753f4b5035485041878fc0da27
+  retrieved: true
+- type: manifest
+  path: testing/CMakeLists.txt
+  blob_sha: e41866a25e64e05e523b8f002ac18b617a36fac9
+  retrieved: true
+- type: manifest
+  path: examples/conda-support/CMakeLists.txt
+  blob_sha: 076407fdbbc0d7a0d5d7b306087e0823e6aae01d
+  retrieved: true
+- type: manifest
+  path: examples/cuda-features/CMakeLists.txt
+  blob_sha: 4e0efa69352dd029e5efd7372b56ccf41cce023f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CMake: 968503
+    C++: 16630
+    Shell: 9434
+    Cuda: 5802
+    C: 2108
+    Cython: 770
+- type: Git tree
+  status: captured
+  sha: 0ab8a2480d00ac381d003de8690fc4c5f1f25729
+  truncated: false
+- type: source_file
+  path: testing/cmake/write_git_revision-custom-prefix/main.cpp
+  blob_sha: 57eb18ead894fff59494f71d7eb6f37d5144b46c
+  retrieved: true
+- type: source_file
+  path: testing/cmake/write_git_revision-dirty/main.cpp
+  blob_sha: 3de2018d2f458375285669d10d5c2c86f85b90ff
+  retrieved: true
+- type: source_file
+  path: testing/cmake/write_git_revision-embed/main.cpp
+  blob_sha: 84b1c94ab9f2b5291ed34b1ef6ce28925f9846e3
+  retrieved: true
+- type: source_file
+  path: testing/cmake/write_git_revision-no-git/main.cpp
+  blob_sha: 8e1ebf025f8545cbb0305eb0d5a6fc83794c5f57
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — aws-cloudformation
 
-Updated: 2026-12-08T08:06:06+00:00
+Updated: 2026-12-09T01:02:47+00:00
 
 ## Status counts
 
-- evidence_only: 137
+- evidence_only: 144
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -148,4 +148,11 @@ Updated: 2026-12-08T08:06:06+00:00
 | cloudformation-resource-schema-165931629 | evidence_only | [cloudformation-resource-schema-165931629.md](cloudformation-resource-schema-165931629.md) | [cloudformation-resource-schema-165931629.yaml](cloudformation-resource-schema-165931629.yaml) |
 | cloudformation-template-schema-156928813 | evidence_only | [cloudformation-template-schema-156928813.md](cloudformation-template-schema-156928813.md) | [cloudformation-template-schema-156928813.yaml](cloudformation-template-schema-156928813.yaml) |
 | cloudformation-validate-1257514980 | evidence_only | [cloudformation-validate-1257514980.md](cloudformation-validate-1257514980.md) | [cloudformation-validate-1257514980.yaml](cloudformation-validate-1257514980.yaml) |
+| cloudformation-vscode-1063436367 | evidence_only | [cloudformation-vscode-1063436367.md](cloudformation-vscode-1063436367.md) | [cloudformation-vscode-1063436367.yaml](cloudformation-vscode-1063436367.yaml) |
+| custom-resource-helper-169458597 | evidence_only | [custom-resource-helper-169458597.md](custom-resource-helper-169458597.md) | [custom-resource-helper-169458597.yaml](custom-resource-helper-169458597.yaml) |
 | github-171341618 | insufficient_evidence | [github-171341618.md](github-171341618.md) | [github-171341618.yaml](github-171341618.yaml) |
+| iac-model-evaluation-801128805 | evidence_only | [iac-model-evaluation-801128805.md](iac-model-evaluation-801128805.md) | [iac-model-evaluation-801128805.yaml](iac-model-evaluation-801128805.yaml) |
+| rain-185874127 | evidence_only | [rain-185874127.md](rain-185874127.md) | [rain-185874127.yaml](rain-185874127.yaml) |
+| resource-provider-enhanced-schemas-1242796371 | evidence_only | [resource-provider-enhanced-schemas-1242796371.md](resource-provider-enhanced-schemas-1242796371.md) | [resource-provider-enhanced-schemas-1242796371.yaml](resource-provider-enhanced-schemas-1242796371.yaml) |
+| resource-providers-list-384258187 | evidence_only | [resource-providers-list-384258187.md](resource-providers-list-384258187.md) | [resource-providers-list-384258187.yaml](resource-providers-list-384258187.yaml) |
+| resource-schema-guard-rail-539651479 | evidence_only | [resource-schema-guard-rail-539651479.md](resource-schema-guard-rail-539651479.md) | [resource-schema-guard-rail-539651479.yaml](resource-schema-guard-rail-539651479.yaml) |

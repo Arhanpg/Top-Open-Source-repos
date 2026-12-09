@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T23:10:37+00:00
+- Generated: 2026-12-09T01:01:56+00:00
 
 ## Project purpose
 
@@ -68,7 +68,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json, .devcontainer/Dockerfile
 - Sampled source files: src/index.ts, assets/form/main.py, assets/glossaries/main.py, assets/glossary_terms/main.py
 - Git tree state: captured
-- Evidence fingerprint: 0cde3e76d4dad5b542fa819c77ff7d26f8449bb759fd7081c99e8d353d2e295c
+- Evidence fingerprint: 9304276e7018c12af9ac28e9ef08c89b6a2366000c9d26d710612e47356cadd7
 
 ## Unverified / unknown
 
