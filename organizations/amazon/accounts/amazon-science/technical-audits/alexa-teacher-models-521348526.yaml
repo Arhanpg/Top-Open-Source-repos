@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:12:43+00:00'
+evidence_fingerprint: 268c8e728384c08d74ce5f3683f68b3fbf9782ff39e02ed4486ff47530230f3f
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/alexa-teacher-models
+  repository_id: 521348526
+  url: https://github.com/amazon-science/alexa-teacher-models
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-15T20:54:24Z'
+  stars: 362
+  readme_url: https://github.com/amazon-science/alexa-teacher-models/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1a8564f7d62029ff31c690c325e3bd6432ec9cd0
+  manifest_paths:
+  - pyproject.toml
+  - setup.py
+  source_files_inspected:
+  - alexa_teacher_models/__init__.py
+  - alexa_teacher_models/configuration_atm.py
+  - alexa_teacher_models/modeling_atm.py
+  repository_tree:
+    status: captured
+    sha: 3a2bd9a5eac4806f3afba9ad7e77860c26579dc2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the official Alexa Teacher Model program github page.
+  why_used: This is the official Alexa Teacher Model program github page.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: alexa_teacher_models/__init__.py,
+    alexa_teacher_models/configuration_atm.py, alexa_teacher_models/modeling_atm.py, alexa_teacher_models/scripts/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/alexa-teacher-models/blob/main/README.md
+  path: README.md
+  blob_sha: 1a8564f7d62029ff31c690c325e3bd6432ec9cd0
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: f72342271d4e77965e1596196fa8142c7592d284
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 606849326a4002007fd42060b51e69a19c18675c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 166393
+- type: Git tree
+  status: captured
+  sha: 3a2bd9a5eac4806f3afba9ad7e77860c26579dc2
+  truncated: false
+- type: source_file
+  path: alexa_teacher_models/__init__.py
+  blob_sha: 150cc1613428e323cea328b9c5419ee503eb1b4f
+  retrieved: true
+- type: source_file
+  path: alexa_teacher_models/configuration_atm.py
+  blob_sha: 1e191b148adbd92a9ea1786e7a43396c71834d14
+  retrieved: true
+- type: source_file
+  path: alexa_teacher_models/modeling_atm.py
+  blob_sha: 62a764f21f9b750b5dbc1765f71c90a27ac845e3
+  retrieved: true
+- type: source_file
+  path: alexa_teacher_models/scripts/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

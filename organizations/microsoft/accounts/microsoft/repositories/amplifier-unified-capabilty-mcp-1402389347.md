@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-unified-capabilty-mcp](https://github.com/microsoft/amplifier-unified-capabilty-mcp)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-unified-capabilty-mcp/blob/main/README.md)
-- README blob SHA: 0cfa941771e0a503df8fcbaa68814d1bb237d266
-- README bytes captured: 4455
+- README blob SHA: c610fd47983aa41aa09281a8fe6b5c45924d0339
+- README bytes captured: 4751
 - README truncated at capture limit: False
 - Repository ID: 1402389347
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T19:03:02+00:00
+- Captured: 2026-12-10T12:01:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,7 +54,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 356,636 |
-| TypeScript | 72,566 |
+| TypeScript | 78,097 |
 | JavaScript | 3,544 |
 
 ## Build and dependency manifest paths
@@ -74,9 +74,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 0
-- Forks at capture: 0
+- Forks at capture: 1
 - Last updated: 2026-11-16T00:02:25Z
-- Last pushed: 2026-11-16T00:28:36Z
+- Last pushed: 2026-12-01T20:34:36Z
 - Topics: Not supplied
 
 ## Required manual review

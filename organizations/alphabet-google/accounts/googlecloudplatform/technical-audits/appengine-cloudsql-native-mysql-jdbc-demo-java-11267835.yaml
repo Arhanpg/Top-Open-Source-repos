@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T12:55:53+00:00'
+evidence_fingerprint: 9282a5ef6e86dc63c9867587279b4b3f470b092c92d6c1f7ea1b16ba66274714
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-cloudsql-native-mysql-jdbc-demo-java
+  repository_id: 11267835
+  url: https://github.com/GoogleCloudPlatform/appengine-cloudsql-native-mysql-jdbc-demo-java
+  description: Native MySQL Connections from App Engine (Java)
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-01-08T23:06:10Z'
+  stars: 6
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-cloudsql-native-mysql-jdbc-demo-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c64165ad98dd2ea107234774f661f7fd6512db78
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/google/appengine/demos/JdbcServlet.java
+  repository_tree:
+    status: captured
+    sha: ae5d997f8fc6b92394fef67b256527e99a8bb74a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo contains an example program that shows how to use JDBC with native MySQL connections to connect
+    from Google App Engine to Google Cloud SQL both in development mode and on App Engine.
+  why_used: Native MySQL Connections from App Engine (Java)
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - appengine-api-1.0-sdk
+    - appengine-api-stubs
+    - appengine-maven-plugin
+    - appengine-testing
+    - jstl
+    - maven-compiler-plugin
+    - maven-war-plugin
+    - mysql-connector-java
+    - native-mysql-jdbc
+    - servlet-api
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/appengine/demos/JdbcServlet.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-cloudsql-native-mysql-jdbc-demo-java/blob/master/README.md
+  path: README.md
+  blob_sha: c64165ad98dd2ea107234774f661f7fd6512db78
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 5d3e9ab1c2ccb1b50e183c059a6b333ce11f181f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 2092
+- type: Git tree
+  status: captured
+  sha: ae5d997f8fc6b92394fef67b256527e99a8bb74a
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/appengine/demos/JdbcServlet.java
+  blob_sha: b13bd33921b26b3349b7cab8b635e08ec728150b
+  retrieved: true

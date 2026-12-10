@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-module-provider-github-copilot](https://github.com/microsoft/amplifier-module-provider-github-copilot)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-module-provider-github-copilot/blob/main/README.md)
-- README blob SHA: c90b63248509eff51b024117e609ecab758e92c2
-- README bytes captured: 27854
+- README blob SHA: 498eaf1191b4627c015d3d0a046387caa3b67d97
+- README bytes captured: 28894
 - README truncated at capture limit: False
 - Repository ID: 1154712758
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T06:20:11+00:00
+- Captured: 2026-12-10T11:55:52+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Provides access to Anthropic Streaming support (always on; **Linux/macOS:** The provider uses a **Python 3.11+** **GitHub Copilot The context values in
+> Provides access to Anthropic Streaming support (on by **Linux/macOS:** The provider shares one **Python 3.11+** **GitHub Copilot The context values in
 
 ### README headings
 
@@ -72,7 +72,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Features and capabilities: Features
 
-> Streaming support (always on;
+> Streaming support (on by
 
 ### Getting started and usage: Quick Start (Recommended Order)
 
@@ -80,7 +80,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Architecture and design: Architecture
 
-> The provider uses a
+> The provider shares one
 
 ### Technology and requirements: Prerequisites
 
@@ -96,7 +96,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,338,574 |
+| Python | 2,378,617 |
 | Makefile | 4,713 |
 
 ## Build and dependency manifest paths
@@ -104,7 +104,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Makefile (capture: captured)
-- pyproject.toml (capture: captured) — dependency clues: amplifier-core, github-copilot-sdk, packaging, pyright, pytest, pytest-asyncio, pytest-cov, pyyaml, ruff
+- pyproject.toml (capture: captured) — dependency clues: amplifier-core, microsoft-copilot-sdk, packaging, pyright, pytest, pytest-asyncio, pytest-cov, pyyaml, ruff
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -116,9 +116,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 4
-- Forks at capture: 12
+- Forks at capture: 13
 - Last updated: 2026-11-11T21:59:03Z
-- Last pushed: 2026-11-17T23:02:36Z
+- Last pushed: 2026-11-24T08:54:42Z
 - Topics: Not supplied
 
 ## Required manual review

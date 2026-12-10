@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T23:19:51+00:00
+- Generated: 2026-12-10T13:11:07+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Dockerfile, Shell, Bicep, Go Template
 - Frameworks/libraries: Unknown / not established
 - Dependency names: agent-framework-core, agent-framework-github-copilot, fastapi, httpx, mcp, opentelemetry-api, opentelemetry-sdk, pydantic, pydantic-settings, structlog, uvicorn
 - Build/package tools: Docker build configuration, Python project manifest
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: pyproject.toml, src/agents/inventory/Dockerfile, src/agents/logistics/Dockerfile, src/agents/orchestrator/Dockerfile, src/agents/pricing/Dockerfile, src/agents/supplier/Dockerfile
 - Sampled source files: src/agents/inventory/server.py, src/agents/logistics/server.py, src/agents/orchestrator/server.py, src/agents/pricing/server.py
 - Git tree state: captured
-- Evidence fingerprint: 2ee2eeb5825a5f270af7478558e9d67efba37a7b10be03b89e8f97e6e97e9fe5
+- Evidence fingerprint: 262c4d810ab4e8479f705f947b62a92eb01c580c0dcca1474f62bb66a85f3634
 
 ## Unverified / unknown
 

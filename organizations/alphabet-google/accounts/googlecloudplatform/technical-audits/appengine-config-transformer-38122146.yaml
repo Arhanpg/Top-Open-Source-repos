@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T12:59:14+00:00'
+evidence_fingerprint: eec4118f4d151625545aa3d4efb6f8a97d867fd8a37b596b5a165e870afad82c
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-config-transformer
+  repository_id: 38122146
+  url: https://github.com/GoogleCloudPlatform/appengine-config-transformer
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-10-19T16:37:34Z'
+  stars: 8
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-config-transformer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 683e1d8f9288e24cc2a23589879af957822b27de
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - yaml_conversion/lib/__init__.py
+  - yaml_conversion/lib/google/__init__.py
+  - yaml_conversion/lib/google/appengine/__init__.py
+  - yaml_conversion/lib/google/appengine/api/__init__.py
+  repository_tree:
+    status: captured
+    sha: 6174e0f1dd15b4eae3168cdc966fb4094b297261
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2015 Google Inc. All rights reserved.
+  why_used: Copyright 2015 Google Inc. All rights reserved.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: yaml_conversion/lib/__init__.py,
+    yaml_conversion/lib/google/__init__.py, yaml_conversion/lib/google/appengine/__init__.py, yaml_conversion/lib/google/appengine/api/__init__.py'
+  setup_and_usage:
+  - 'Example Installation:: 1. Download and install the App Engine SDK for Python.'
+  - 'Example Installation:: 1. Install the ''yaml'' library:'
+  - 'Example Installation:: sudo apt-get install python-yaml'
+  - 'Example Installation:: 1. Clone the appengine-config-transformer project:'
+  - 'Example Installation:: git clone https://github.com/GoogleCloudPlatform/appengine-config-transformer.git'
+  - 'Usage:: ./convert_yaml.py app.yaml > app.json'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-config-transformer/blob/master/README.md
+  path: README.md
+  blob_sha: 683e1d8f9288e24cc2a23589879af957822b27de
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: f559accdd985dcb333d7ce430038127c7e301281
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 215481
+- type: Git tree
+  status: captured
+  sha: 6174e0f1dd15b4eae3168cdc966fb4094b297261
+  truncated: false
+- type: source_file
+  path: yaml_conversion/lib/__init__.py
+  blob_sha: 3927a17b0634f22ad368b88d54dba9286e7ece51
+  retrieved: true
+- type: source_file
+  path: yaml_conversion/lib/google/__init__.py
+  blob_sha: 3927a17b0634f22ad368b88d54dba9286e7ece51
+  retrieved: true
+- type: source_file
+  path: yaml_conversion/lib/google/appengine/__init__.py
+  blob_sha: 3927a17b0634f22ad368b88d54dba9286e7ece51
+  retrieved: true
+- type: source_file
+  path: yaml_conversion/lib/google/appengine/api/__init__.py
+  blob_sha: 3927a17b0634f22ad368b88d54dba9286e7ece51
+  retrieved: true

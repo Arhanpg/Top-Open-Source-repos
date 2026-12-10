@@ -1,0 +1,238 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:12:20+00:00'
+evidence_fingerprint: ac24ac10e3e0a48f9fe208ff9c97ac28339802c50bd54fd3f8f3b852f4004694
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/adk-docs
+  repository_id: 958830661
+  url: https://github.com/google/adk-docs
+  description: An open-source, code-first toolkit for building, evaluating, and deploying sophisticated AI agents
+    with flexibility and control.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T05:05:03Z'
+  stars: 1553
+  readme_url: https://github.com/google/adk-docs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: acd73b2c3492b884a84ea5f584b41f11961fc713
+  manifest_paths:
+  - requirements.txt
+  - examples/go/go.mod
+  - examples/kotlin/build.gradle.kts
+  - tools/feature-matrix/go.mod
+  - examples/java/cloud-run/Dockerfile
+  - examples/java/cloud-run/pom.xml
+  source_files_inspected:
+  - tools/feature-matrix/main.go
+  - hooks/pagefind.py
+  - scripts/integrations.py
+  - tools/go-snippets/check_go_snippets.sh
+  repository_tree:
+    status: captured
+    sha: 7cd4e00817afd9322ec47aa262336123db66ead7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**An open-source, code-first toolkit for building, evaluating, and deploying sophisticated AI agents
+    with flexibility and control.**'
+  why_used: An open-source, code-first toolkit for building, evaluating, and deploying sophisticated AI agents with
+    flexibility and control.
+  core_features:
+  - name: '**Rich Tool Ecosystem**: Utilize pre-built tools, custom functions,'
+    description: '**Rich Tool Ecosystem**: Utilize pre-built tools, custom functions,'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Code-First Development**: Define agent logic, tools, and orchestration'
+    description: '**Code-First Development**: Define agent logic, tools, and orchestration'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Modular Multi-Agent Systems**: Design scalable applications by composing'
+    description: '**Modular Multi-Agent Systems**: Design scalable applications by composing'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Tracing and Monitoring**: Built-in agent observability for debugging and optimizing'
+    description: '**Tracing and Monitoring**: Built-in agent observability for debugging and optimizing'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Deploy Anywhere**: Easily containerize and deploy agents on Cloud Run or GKE, or'
+    description: '**Deploy Anywhere**: Easily containerize and deploy agents on Cloud Run or GKE, or'
+    evidence:
+    - README.md#✨ Key Features
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - HTML
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - adk-agents
+    - click
+    - cloud.google.com/go
+    - cloud.google.com/go/ai
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/longrunning
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp
+    - github.com/a2aproject/a2a-go
+    - github.com/a2aproject/a2a-go/v2
+    - github.com/awalterschulze/gographviz
+    - github.com/aymanbagabas/go-osc52/v2
+    - github.com/cenkalti/backoff/v5
+    - github.com/cespare/xxhash/v2
+    - github.com/charmbracelet/colorprofile
+    - github.com/charmbracelet/lipgloss
+    - github.com/charmbracelet/log
+    - github.com/charmbracelet/x/ansi
+    - github.com/charmbracelet/x/cellbuf
+    - github.com/charmbracelet/x/term
+    - github.com/felixge/httpsnoop
+    - github.com/go-logfmt/logfmt
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/google/generative-ai-go
+    - github.com/google/go-cmp
+    - github.com/google/jsonschema-go
+    - github.com/google/s2a-go
+    - github.com/google/safehtml
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/gorilla/mux
+    - github.com/gorilla/websocket
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/hashicorp/golang-lru/v2
+    - github.com/lucasb-eyer/go-colorful
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-runewidth
+    - github.com/mitchellh/mapstructure
+    - github.com/muesli/termenv
+    - github.com/rivo/uniseg
+    - github.com/xo/terminfo
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/detectors/gcp
+    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploghttp
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp
+    - go.opentelemetry.io/otel/log
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/sdk/log
+    - go.opentelemetry.io/otel/trace
+    - go.opentelemetry.io/proto/otlp
+    - golang.org/x/crypto
+    - golang.org/x/exp
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - google-adk
+    - google-adk-dev
+    - google.golang.org/adk/v2
+    - google.golang.org/api
+    - google.golang.org/genai
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - maven-compiler-plugin
+    - mkdocs-linkcheck
+    - mkdocs-llmstxt
+    - mkdocs-macros-plugin
+    - mkdocs-material
+    - mkdocs-redirects
+    - pagefind
+    - rsc.io/omap
+    - rsc.io/ordered
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Docker build configuration
+    - Go module manifest
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/feature-matrix/main.go,
+    hooks/pagefind.py, scripts/integrations.py, tools/go-snippets/check_go_snippets.sh'
+  setup_and_usage:
+  - '🚀 Usage: You can use Agent Development Kit (ADK) with your preferred language:'
+  - '🚀 Usage: - **Get started with ADK Python**'
+  - '🚀 Usage: - **Get started with ADK TypeScript**'
+  - '🚀 Usage: - **Get started with ADK Go**'
+  - '🚀 Usage: - **Get started with ADK Java**'
+  - '🚀 Usage: - **Get started with ADK Kotlin**'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/adk-docs/blob/main/README.md
+  path: README.md
+  blob_sha: acd73b2c3492b884a84ea5f584b41f11961fc713
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 8b8ea1c5f1ca81e6a28c6cac0d7b59ce7ab35208
+  retrieved: true
+- type: manifest
+  path: examples/go/go.mod
+  blob_sha: dbb14b723a13cbd9d55e41c5b3ac6c2cf818fb2c
+  retrieved: true
+- type: manifest
+  path: examples/kotlin/build.gradle.kts
+  blob_sha: 9e51fc9fb156880c22a729820b27ee93cb1e4f3c
+  retrieved: true
+- type: manifest
+  path: tools/feature-matrix/go.mod
+  blob_sha: 4022e26347919ef2a480cefcb44f9ed2783a9d49
+  retrieved: true
+- type: manifest
+  path: examples/java/cloud-run/Dockerfile
+  blob_sha: 1df0cd9831d5a9525b42950af59fdcda79fedb77
+  retrieved: true
+- type: manifest
+  path: examples/java/cloud-run/pom.xml
+  blob_sha: d76893dbf2c3714a504f8d4e732893cfb5cb6634
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 50738
+    Python: 34106
+    HTML: 14537
+    Go: 2653
+- type: Git tree
+  status: captured
+  sha: 7cd4e00817afd9322ec47aa262336123db66ead7
+  truncated: false
+- type: source_file
+  path: tools/feature-matrix/main.go
+  blob_sha: b94cff815a202fd4b23a2dbca013e6e545d12f07
+  retrieved: true
+- type: source_file
+  path: hooks/pagefind.py
+  blob_sha: 39bed92481bccff4a2942502b2bb59557f28a05b
+  retrieved: true
+- type: source_file
+  path: scripts/integrations.py
+  blob_sha: 12aa146e1a17e6d85208948f9953ea8ee97471d4
+  retrieved: true
+- type: source_file
+  path: tools/go-snippets/check_go_snippets.sh
+  blob_sha: 7243324e5f64143ddc12c53fa058dd3a416239ed
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-09T19:32:48+00:00
+Updated: 2026-12-10T13:22:21+00:00
 
 ## Status counts
 
-- evidence_only: 119
+- evidence_only: 128
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -46,6 +46,15 @@ Updated: 2026-12-09T19:32:48+00:00
 | adb-sync-23320304 | evidence_only | [adb-sync-23320304.md](adb-sync-23320304.md) | [adb-sync-23320304.yaml](adb-sync-23320304.yaml) |
 | adcase-221348876 | evidence_only | [adcase-221348876.md](adcase-221348876.md) | [adcase-221348876.yaml](adcase-221348876.yaml) |
 | addlicense-62048325 | evidence_only | [addlicense-62048325.md](addlicense-62048325.md) | [addlicense-62048325.yaml](addlicense-62048325.yaml) |
+| address-geocoder-js-88582010 | evidence_only | [address-geocoder-js-88582010.md](address-geocoder-js-88582010.md) | [address-geocoder-js-88582010.yaml](address-geocoder-js-88582010.yaml) |
+| adh-deployment-manager-412469420 | evidence_only | [adh-deployment-manager-412469420.md](adh-deployment-manager-412469420.md) | [adh-deployment-manager-412469420.yaml](adh-deployment-manager-412469420.yaml) |
+| adiantum-143328579 | evidence_only | [adiantum-143328579.md](adiantum-143328579.md) | [adiantum-143328579.yaml](adiantum-143328579.yaml) |
+| adjuice-1324764120 | evidence_only | [adjuice-1324764120.md](adjuice-1324764120.md) | [adjuice-1324764120.yaml](adjuice-1324764120.yaml) |
+| adk-conformance-1075597235 | evidence_only | [adk-conformance-1075597235.md](adk-conformance-1075597235.md) | [adk-conformance-1075597235.yaml](adk-conformance-1075597235.yaml) |
+| adk-docs-958830661 | evidence_only | [adk-docs-958830661.md](adk-docs-958830661.md) | [adk-docs-958830661.yaml](adk-docs-958830661.yaml) |
+| adk-go-978236277 | evidence_only | [adk-go-978236277.md](adk-go-978236277.md) | [adk-go-978236277.yaml](adk-go-978236277.yaml) |
+| adk-java-978236265 | evidence_only | [adk-java-978236265.md](adk-java-978236265.md) | [adk-java-978236265.yaml](adk-java-978236265.yaml) |
+| adk-js-1037704023 | evidence_only | [adk-js-1037704023.md](adk-js-1037704023.md) | [adk-js-1037704023.yaml](adk-js-1037704023.yaml) |
 | aeux-92198563 | evidence_only | [aeux-92198563.md](aeux-92198563.md) | [aeux-92198563.yaml](aeux-92198563.yaml) |
 | afl-198869255 | evidence_only | [afl-198869255.md](afl-198869255.md) | [afl-198869255.yaml](afl-198869255.yaml) |
 | allstar-460600860 | evidence_only | [allstar-460600860.md](allstar-460600860.md) | [allstar-460600860.yaml](allstar-460600860.yaml) |

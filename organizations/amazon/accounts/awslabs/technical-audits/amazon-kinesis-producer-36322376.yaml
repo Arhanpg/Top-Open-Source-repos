@@ -1,0 +1,157 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:06:59+00:00'
+evidence_fingerprint: 9c3216f0c5864d4780b3d15649114d084d9e76de8aaac4b66a112eb12d6d422b
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-kinesis-producer
+  repository_id: 36322376
+  url: https://github.com/awslabs/amazon-kinesis-producer
+  description: Amazon Kinesis Producer Library
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T21:24:56Z'
+  stars: 415
+  readme_url: https://github.com/awslabs/amazon-kinesis-producer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 95170e701e9a707df403e78f0913f73427db6fa2
+  manifest_paths:
+  - CMakeLists.txt
+  - java/amazon-kinesis-producer-sample/pom.xml
+  - java/amazon-kinesis-producer/pom.xml
+  source_files_inspected:
+  - aws/kinesis/core/aggregator.h
+  - aws/kinesis/core/attempt.h
+  - aws/kinesis/core/collector.h
+  - aws/kinesis/core/configuration.h
+  repository_tree:
+    status: captured
+    sha: 54c500fbfc4fbdedddaa020e79ecf05cf464f91b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '>[!Important] > ### KPL 1.1.0 adds support for service-managed partition keys > KPL 1.1.0 adds support
+    for Service-Managed Partition Keys, a Kinesis Data Streams feature you opt-into and enable by setting a stream''s
+    RecordDistributionStrategy to AUTO. With it enabled, the service assigns each record to a shard. KPL aggregation
+    is not supported on these streams. Sending aggregated records to a stream using service-managed partition keys
+    can cause records to be silently dropped by KCL consumers during deaggregation, with no error surfaced by the
+    producer or consumer. If you use this feature, grant kinesis:DescribeStreamSummary to the identity KPL uses,
+    or set setRecordDistributionStrategyDefault to AUTO, so KPL does not aggregate for them. By default, setRecordDistributionStrategyDefault
+    is UNSET, which allows backward compatibility for customers simply upgrading their KPL version without '
+  why_used: Amazon Kinesis Producer Library
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Java
+    - CMake
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-kinesis-client
+    - amazon-kinesis-producer
+    - amazon-kinesis-producer-sample
+    - auth
+    - aws-java-sdk-sts
+    - cloudwatch
+    - commons-io
+    - commons-lang3
+    - guava
+    - hibernate-validator
+    - hibernate-validator-annotation-processor
+    - jackson-core
+    - jackson-databind
+    - javax.el
+    - javax.el-api
+    - junit
+    - logback-classic
+    - lombok
+    - maven-compiler-plugin
+    - maven-javadoc-plugin
+    - maven-shade-plugin
+    - maven-source-plugin
+    - mockito-core
+    - mockserver-netty-no-dependencies
+    - os-maven-plugin
+    - protobuf-java
+    - protobuf-maven-plugin
+    - schema-registry-serde
+    - slf4j-api
+    - slf4j-simple
+    - sts
+    - validation-api
+    build_and_package_tools:
+    - CMake configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws/kinesis/core/aggregator.h,
+    aws/kinesis/core/attempt.h, aws/kinesis/core/collector.h, aws/kinesis/core/configuration.h'
+  setup_and_usage: []
+  limitations:
+  - 'Supported Platforms and Languages: The KPL is written in C++ and runs as a child process to the main user process.
+    Precompiled native binaries are bundled with the Java release and are managed by the Java wrapper.'
+  - 'Supported Platforms and Languages: The Java package should run without the need to install any additional native
+    libraries on the following operating systems:'
+  - 'Supported Platforms and Languages: + Linux distributions with glibc 2.9 or later'
+  - 'Supported Platforms and Languages: + Apple OS X 10.13 and later'
+  - 'Supported Platforms and Languages: Note the release is 64-bit only.'
+  - 'Supported Platforms and Languages: [kinesis-developer-guide]: http://docs.aws.amazon.com/kinesis/latest/dev/introduction.html'
+  - 'Supported Platforms and Languages: [amazon-kinesis]: http://aws.amazon.com/kinesis'
+  - 'Supported Platforms and Languages: [amazon-kpl-docs]: http://docs.aws.amazon.com/kinesis/latest/dev/developing-producers-with-kpl.html'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-kinesis-producer/blob/master/README.md
+  path: README.md
+  blob_sha: 95170e701e9a707df403e78f0913f73427db6fa2
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 36df863b072663f829158bc06ddbc4a0a20f3763
+  retrieved: true
+- type: manifest
+  path: java/amazon-kinesis-producer-sample/pom.xml
+  blob_sha: 63ab62c6e22e0670d1c37c5484eb32454679649a
+  retrieved: true
+- type: manifest
+  path: java/amazon-kinesis-producer/pom.xml
+  blob_sha: d821859aaf14d0423bf2a4671f64ca7d4db29548
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 548941
+    Java: 344258
+    CMake: 10575
+    Shell: 8244
+    Python: 4143
+- type: Git tree
+  status: captured
+  sha: 54c500fbfc4fbdedddaa020e79ecf05cf464f91b
+  truncated: false
+- type: source_file
+  path: aws/kinesis/core/aggregator.h
+  blob_sha: 1dcf2966a4f2824109e2254d43048d8c2b437176
+  retrieved: true
+- type: source_file
+  path: aws/kinesis/core/attempt.h
+  blob_sha: ffa81f8eb91f863a820de502d1c3c8e82e03d82c
+  retrieved: true
+- type: source_file
+  path: aws/kinesis/core/collector.h
+  blob_sha: fe0ee4eb89b884412c0d2b581589712597ece0ab
+  retrieved: true
+- type: source_file
+  path: aws/kinesis/core/configuration.h
+  blob_sha: f73be23df74b280d4f9f7ccda379d7b108c43d36
+  retrieved: true

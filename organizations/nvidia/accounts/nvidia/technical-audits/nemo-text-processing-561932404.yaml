@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:08:03+00:00'
+evidence_fingerprint: 31eb7d27e1359abff8a2060efa46f9cf0c7d5b980fdfd51ea0d53d9953112839
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NeMo-text-processing
+  repository_id: 561932404
+  url: https://github.com/NVIDIA/NeMo-text-processing
+  description: NeMo text processing for ASR and TTS
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T20:27:21Z'
+  stars: 520
+  readme_url: https://github.com/NVIDIA/NeMo-text-processing/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5932c6495dbf3b3ba1cced1eb813e074586ced8b
+  manifest_paths:
+  - pyproject.toml
+  - tools/text_processing_deployment/Dockerfile
+  source_files_inspected:
+  - nemo_text_processing/__init__.py
+  - nemo_text_processing/fst_alignment/__init__.py
+  - nemo_text_processing/fst_alignment/alignment.cpp
+  - nemo_text_processing/fst_alignment/alignment.py
+  repository_tree:
+    status: captured
+    sha: 9297da3b9e9842c13c7a354ecf2ea480c5a3953e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**NeMo Text Processing** =========================='
+  why_used: NeMo text processing for ASR and TTS
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    - C++
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - inflect
+    - joblib
+    - pynini
+    - regex
+    - sacremoses
+    - tqdm
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nemo_text_processing/__init__.py,
+    nemo_text_processing/fst_alignment/__init__.py, nemo_text_processing/fst_alignment/alignment.cpp, nemo_text_processing/fst_alignment/alignment.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NeMo-text-processing/blob/main/README.md
+  path: README.md
+  blob_sha: 5932c6495dbf3b3ba1cced1eb813e074586ced8b
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: fbf7f9f429b5ba7530eba4f8e7f4042b2b60f1b4
+  retrieved: true
+- type: manifest
+  path: tools/text_processing_deployment/Dockerfile
+  blob_sha: 972bab75e78ea58ba95e0dc39c62e62e5ea84386
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4035802
+    Jupyter Notebook: 274186
+    Shell: 80182
+    C++: 6649
+    Dockerfile: 1967
+- type: Git tree
+  status: captured
+  sha: 9297da3b9e9842c13c7a354ecf2ea480c5a3953e
+  truncated: false
+- type: source_file
+  path: nemo_text_processing/__init__.py
+  blob_sha: bc443be41c4c3fcf0764eb9fd3e1828d63f8438c
+  retrieved: true
+- type: source_file
+  path: nemo_text_processing/fst_alignment/__init__.py
+  blob_sha: 236f66016e5febec126bb9d7814fd6c9088f4d38
+  retrieved: true
+- type: source_file
+  path: nemo_text_processing/fst_alignment/alignment.cpp
+  blob_sha: 4395a82fd89d0031e4dd056ca965e4e96072bc4b
+  retrieved: true
+- type: source_file
+  path: nemo_text_processing/fst_alignment/alignment.py
+  blob_sha: 8a61b9f2b640d5a283c40d6416d308d3cab92057
+  retrieved: true

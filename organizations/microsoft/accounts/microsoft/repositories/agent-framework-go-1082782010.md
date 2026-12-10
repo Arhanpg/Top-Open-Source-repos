@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T22:04:13+00:00
+- Captured: 2026-12-10T11:27:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 8,039,568 |
+| Go | 8,103,919 |
 
 ## Build and dependency manifest paths
 
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 697
-- Forks at capture: 75
-- Last updated: 2026-11-23T14:52:09Z
-- Last pushed: 2026-11-23T06:02:30Z
+- Stars at capture: 719
+- Forks at capture: 81
+- Last updated: 2026-12-06T06:18:17Z
+- Last pushed: 2026-12-04T09:05:36Z
 - Topics: Not supplied
 
 ## Required manual review

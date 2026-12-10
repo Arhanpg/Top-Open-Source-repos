@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:13:14+00:00'
+evidence_fingerprint: b7bb77e3b96571bb84d403758661a431637c24c0b85054bd91f33edf3c2dc044
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/ac-multi-region-apis
+  repository_id: 543338695
+  url: https://github.com/aws-samples/ac-multi-region-apis
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-15T19:18:32Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/ac-multi-region-apis/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7ddf058b19e5975ee0bcd513397591da4f3bb4d3
+  manifest_paths: []
+  source_files_inspected:
+  - website-creator/index.js
+  - website-creator/js/gr.js
+  - website-creator/website-helper.js
+  repository_tree:
+    status: captured
+    sha: b2fc7327c106aa8b57b42f1f57011e4eb64ca58d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo shows how you can leverage Amazon Connect Global Resiliency APIs and manage Traffic Distribution
+    Groups(TDG), Claim a phone number to a TDG, Percentage allocate traffic between 2 regions etc.
+  why_used: This demo shows how you can leverage Amazon Connect Global Resiliency APIs and manage Traffic Distribution
+    Groups(TDG), Claim a phone number to a TDG, Percentage allocate traffic between 2 regions etc.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: website-creator/index.js,
+    website-creator/js/gr.js, website-creator/website-helper.js'
+  setup_and_usage:
+  - 'Usage: Use sam to build, invoke and deploy the function.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/ac-multi-region-apis/blob/main/README.md
+  path: README.md
+  blob_sha: 7ddf058b19e5975ee0bcd513397591da4f3bb4d3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 43889
+    HTML: 19159
+    CSS: 8479
+- type: Git tree
+  status: captured
+  sha: b2fc7327c106aa8b57b42f1f57011e4eb64ca58d
+  truncated: false
+- type: source_file
+  path: website-creator/index.js
+  blob_sha: 8719c4bd34266d07f3ab8e26e929378dbb401afc
+  retrieved: true
+- type: source_file
+  path: website-creator/js/gr.js
+  blob_sha: 9d9f856a12aed2c91a5a8520a1591aa413271388
+  retrieved: true
+- type: source_file
+  path: website-creator/website-helper.js
+  blob_sha: 82e24853fb4ef3641b4883705a15581132ee5897
+  retrieved: true

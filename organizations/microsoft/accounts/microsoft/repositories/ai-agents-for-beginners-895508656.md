@@ -6,8 +6,8 @@
 - Repository: [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/ai-agents-for-beginners/blob/main/README.md)
-- README blob SHA: 3479a3bc8f2245906aacfd4279cb6276cd277386
-- README bytes captured: 20380
+- README blob SHA: 814c60392609abba3a7b0bfe3e0c761aa5c50576
+- README bytes captured: 20881
 - README truncated at capture limit: False
 - Repository ID: 895508656
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T02:15:54+00:00
+- Captured: 2026-12-10T11:39:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,9 +66,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 52,937,961 |
-| Python | 129,199 |
-| C# | 64,006 |
+| Jupyter Notebook | 50,015,268 |
+| Python | 92,468 |
+| C# | 62,957 |
 | PowerShell | 7,239 |
 | Dockerfile | 229 |
 
@@ -76,9 +76,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- requirements.txt (capture: captured) — dependency clues: a2a-sdk, agent-framework-core, agent-framework-foundry, agent-framework-openai, agent-framework-orchestrations, azure-ai-projects, azure-identity, azure-search-documents, chromadb, foundry-local-sdk, httpx, ipykernel, jcs, mcp, nest-asyncio, numpy, openai, pandas, pillow, pynacl
+- requirements.txt (capture: captured) — dependency clues: agent-framework-core, agent-framework-foundry, agent-framework-openai, agent-framework-orchestrations, azure-ai-projects, azure-identity, azure-search-documents, chromadb, foundry-local-sdk, httpx, ipykernel, jcs, mcp, nest-asyncio, numpy, openai, pandas, pillow, pynacl, python-dotenv
 - .devcontainer/Dockerfile (capture: captured)
 - 18-securing-ai-agents/code_samples/requirements.txt (capture: captured) — dependency clues: ipykernel, jcs, pynacl
+- 11-agentic-protocols/code_samples/github-mcp/requirements.txt (capture: captured) — dependency clues: agent-framework-core, agent-framework-foundry, azure-identity, azure-search-documents, chainlit, mcp, python-dotenv, requests
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -89,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 80846
-- Forks at capture: 26426
-- Last updated: 2026-11-23T19:04:51Z
-- Last pushed: 2026-11-17T09:24:01Z
+- Stars at capture: 81992
+- Forks at capture: 26806
+- Last updated: 2026-12-06T08:49:22Z
+- Last pushed: 2026-12-05T20:29:01Z
 - Topics: agentic-ai, agentic-framework, agentic-rag, ai-agents, ai-agents-framework, autogen, foundry, foundry-local, generative-ai, microsoft-foundry, semantic-kernel
 
 ## Required manual review

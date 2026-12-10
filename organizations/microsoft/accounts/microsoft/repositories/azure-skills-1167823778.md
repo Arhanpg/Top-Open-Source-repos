@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T03:38:06+00:00
+- Captured: 2026-12-10T12:28:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,11 +80,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 222,499 |
-| Shell | 194,450 |
-| PowerShell | 193,239 |
-| Python | 170,184 |
-| TypeScript | 51,797 |
+| JavaScript | 327,205 |
+| Shell | 198,350 |
+| PowerShell | 197,063 |
+| Python | 174,315 |
+| TypeScript | 51,879 |
 | Astro | 27,464 |
 | Dockerfile | 16,842 |
 | Bicep | 14,509 |
@@ -108,10 +108,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1669
-- Forks at capture: 274
-- Last updated: 2026-11-23T12:10:09Z
-- Last pushed: 2026-11-20T17:30:47Z
+- Stars at capture: 1694
+- Forks at capture: 283
+- Last updated: 2026-12-06T08:29:15Z
+- Last pushed: 2026-12-04T16:26:27Z
 - Topics: agent-skills
 
 ## Required manual review

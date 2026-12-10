@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:07:15+00:00'
+evidence_fingerprint: 99b9400908ec06bec6984ed64350128eca6a1a3b434d06a487bed8956968b826
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-clang-tools-extra
+  repository_id: 159256892
+  url: https://github.com/apple/swift-clang-tools-extra
+  description: null
+  default_branch: stable
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-11-01T13:48:02Z'
+  stars: 15
+  readme_url: https://github.com/apple/swift-clang-tools-extra/blob/stable/README.txt
+  readme_path: README.txt
+  readme_sha: 97762536a02587f52cb4f5d22524681c6f14a468
+  manifest_paths:
+  - CMakeLists.txt
+  - clang-apply-replacements/CMakeLists.txt
+  - clang-change-namespace/CMakeLists.txt
+  - clang-doc/CMakeLists.txt
+  - clang-include-fixer/CMakeLists.txt
+  - clang-move/CMakeLists.txt
+  source_files_inspected:
+  - clang-apply-replacements/lib/Tooling/ApplyReplacements.cpp
+  - clangd/clients/clangd-vscode/src/extension.ts
+  - clang-apply-replacements/include/clang-apply-replacements/Tooling/ApplyReplacements.h
+  - clang-apply-replacements/tool/ClangApplyReplacementsMain.cpp
+  repository_tree:
+    status: captured
+    sha: ff82e6d3d245b1cf96e0d527b2fe20fe8c45f80f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The swift-clang-tools-extra repository is frozen and is preserved for historical purposes only. Active
+    development is now happening in the following repository: https://github.com/apple/llvm-project'
+  why_used: 'The swift-clang-tools-extra repository is frozen and is preserved for historical purposes only. Active
+    development is now happening in the following repository: https://github.com/apple/llvm-project'
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - C#
+    - CMake
+    - C
+    - Emacs Lisp
+    - Objective-C
+    - Objective-C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: clang-apply-replacements/lib/Tooling/ApplyReplacements.cpp,
+    clangd/clients/clangd-vscode/src/extension.ts, clang-apply-replacements/include/clang-apply-replacements/Tooling/ApplyReplacements.h,
+    clang-apply-replacements/tool/ClangApplyReplacementsMain.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-clang-tools-extra/blob/stable/README.txt
+  path: README.txt
+  blob_sha: 97762536a02587f52cb4f5d22524681c6f14a468
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: dbb89e6257ff675769dc87815ee3fb68cc7d12a5
+  retrieved: true
+- type: manifest
+  path: clang-apply-replacements/CMakeLists.txt
+  blob_sha: 02da0851a72bec173d59265b195f5c1385905ebb
+  retrieved: true
+- type: manifest
+  path: clang-change-namespace/CMakeLists.txt
+  blob_sha: 178306423eb78079730eb448691c5d4f89843bad
+  retrieved: true
+- type: manifest
+  path: clang-doc/CMakeLists.txt
+  blob_sha: 1d70bb08feaad1003c5a3c2d0a8fe119bdee2be4
+  retrieved: true
+- type: manifest
+  path: clang-include-fixer/CMakeLists.txt
+  blob_sha: f27f7403ea6af06b8374df73be2efee38ca49aab
+  retrieved: true
+- type: manifest
+  path: clang-move/CMakeLists.txt
+  blob_sha: c63127ea3258284bf4f170bfabffc03e9312bd57
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 6623310
+    Python: 86517
+    C#: 62451
+    CMake: 45295
+    C: 41260
+    Emacs Lisp: 22660
+    Objective-C: 22468
+    Objective-C++: 5605
+- type: Git tree
+  status: captured
+  sha: ff82e6d3d245b1cf96e0d527b2fe20fe8c45f80f
+  truncated: false
+- type: source_file
+  path: clang-apply-replacements/lib/Tooling/ApplyReplacements.cpp
+  blob_sha: 6a8366465ca1cae58d59bfaa28e264244607413e
+  retrieved: true
+- type: source_file
+  path: clangd/clients/clangd-vscode/src/extension.ts
+  blob_sha: 4202a6113129090e30b97f1be93cf076f264b946
+  retrieved: true
+- type: source_file
+  path: clang-apply-replacements/include/clang-apply-replacements/Tooling/ApplyReplacements.h
+  blob_sha: 34f5c75db79b047eb9b8c02884f06accbf94a7eb
+  retrieved: true
+- type: source_file
+  path: clang-apply-replacements/tool/ClangApplyReplacementsMain.cpp
+  blob_sha: ffd1e65c790bb27c624f6d37d5781e8d7e1d1291
+  retrieved: true

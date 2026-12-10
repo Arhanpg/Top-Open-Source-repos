@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-smart-tool-creator](https://github.com/microsoft/amplifier-smart-tool-creator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-smart-tool-creator/blob/main/README.md)
-- README blob SHA: 7ef24cdaeee8af0a620c52d41e63785b7d423413
-- README bytes captured: 6658
+- README blob SHA: 72d60ddb7fc4d9219dc92c33bae1c2b28dd74348
+- README bytes captured: 8964
 - README truncated at capture limit: False
 - Repository ID: 1398701726
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T18:42:27+00:00
+- Captured: 2026-12-10T11:58:30+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Smart Tool Creator builds smart-tool-creator add-smart-capability "Given an Ask your agent: Then
+> Smart Tool Creator builds Ask your agent: Then smart-tool-creator researching-a-domain-skill smart-tool-creator designing-a-smart-tool-skill
 
 ### README headings
 
@@ -39,11 +39,17 @@ This is repository-owner metadata, not an independently verified technical summa
 - Check the install; needs no credentials
 - Interface
 - Print the tool's manifest as JSON
-- Scaffold a new smart tool into ./incident-postmortem, optionally with an Agent Skill and the repository it will be pushed to. Specify a specific directory with --directory
+- List the models the model-backed capabilities can run on
+- Scaffold a new smart tool into ./incident-postmortem, optionally with an Agent Skill and the repository it will be pushed to. Specify a specific directory with --directory, and add --mcp-app for an MCP App
+- Review a smart tool: the conformance kit, then the spec adherence and best practices reviews (model-backed)
 - Run the conformance kit against a smart tool
 - Review a smart tool against the parts of the spec the kit cannot decide, and get suggestions (model-backed)
 - The same review through Amplifier Agent on another model
-- Add one model-backed capability to an existing smart tool, verified against that tool's own checks (model-backed)
+- Suggest what the author may improve beyond the spec; never a failure (model-backed)
+- Build a smart tool, in a new directory or in place in an existing repository, or extend one, with one agent; continue it later with --resume <build_id> (model-backed)
+- The same build in a process of its own; it prints the build's id and how to follow it
+- Watch, steer, or cancel a running build, find builds again, and read one with its report
+- Print the skills for researching a domain, designing a smart tool, and building one of its capabilities
 - Contributing
 - Trademarks
 
@@ -55,13 +61,13 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > Smart Tool Creator builds
 
-### Features and capabilities: Add one model-backed capability to an existing smart tool, verified against that tool's own checks (model-backed)
-
-> smart-tool-creator add-smart-capability "Given an
-
 ### Getting started and usage: Quickstart
 
 > Ask your agent: Then
+
+### Architecture and design: Print the skills for researching a domain, designing a smart tool, and building one of its capabilities
+
+> smart-tool-creator researching-a-domain-skill smart-tool-creator designing-a-smart-tool-skill
 
 ## GitHub language statistics
 
@@ -69,17 +75,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 296,450 |
-| Liquid | 154,179 |
-| CSS | 46,326 |
-| JavaScript | 6,316 |
+| Python | 693,945 |
+| Liquid | 357,141 |
+| CSS | 46,425 |
+| JavaScript | 7,572 |
+| TypeScript | 3,050 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: amplifier-agent, amplifier-smart-tool-creator, claude-agent-sdk, github-copilot-sdk, jsonschema, openai-codex, pydantic, python-liquid, pyyaml, typer
+- pyproject.toml (capture: captured) — dependency clues: amplifier-agent, amplifier-smart-tool-creator, claude-agent-sdk, jsonschema, microsoft-copilot-sdk, openai-codex, platformdirs, psutil, pydantic, python-liquid, pyyaml, typer
 - site/requirements.txt (capture: captured) — dependency clues: PyYAML, markdown-it-py
+- src/smart_tool_creator/capabilities/init/templates/uv-python/mcp-app/app/package.json (capture: captured) — dependency clues: @eslint/js, @modelcontextprotocol/client, @modelcontextprotocol/core, @modelcontextprotocol/ext-apps, @tailwindcss/vite, @types/node, @types/react, @types/react-dom, @vitejs/plugin-react, eslint, eslint-config-prettier, eslint-plugin-better-tailwindcss, eslint-plugin-react-hooks, eslint-plugin-react-refresh, globals, prettier, prettier-plugin-tailwindcss, react, react-dom, tailwindcss
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -90,10 +98,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1
-- Forks at capture: 0
-- Last updated: 2026-11-17T19:09:20Z
-- Last pushed: 2026-11-19T12:21:02Z
+- Stars at capture: 2
+- Forks at capture: 1
+- Last updated: 2026-11-26T05:42:29Z
+- Last pushed: 2026-12-04T17:00:39Z
 - Topics: Not supplied
 
 ## Required manual review

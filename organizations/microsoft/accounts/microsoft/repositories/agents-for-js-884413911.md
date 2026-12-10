@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T01:00:18+00:00
+- Captured: 2026-12-10T11:36:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 3,887,854 |
+| TypeScript | 4,000,917 |
 | JavaScript | 375,302 |
 | PowerShell | 9,229 |
 | HTML | 714 |
@@ -86,7 +86,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @microsoft/api-extractor, @microsoft/m365agentsplayground, @microsoft/microsoft-graph-client, @microsoft/microsoft-graph-types, @rushstack/terminal, @types/debug, @types/express, @types/node, @types/sinon, @typescript/native, diff, esbuild, eslint, knip, neostandard, nerdbank-gitversioning, npm-run-all, sinon, ts-semver-checks-core, tsx
+- package.json (capture: captured) — dependency clues: @microsoft/api-extractor, @microsoft/m365agentsplayground, @microsoft/microsoft-graph-client, @microsoft/microsoft-graph-types, @microsoft/teams.api, @rushstack/terminal, @types/debug, @types/express, @types/node, @types/sinon, @typescript/native, diff, esbuild, eslint, knip, neostandard, nerdbank-gitversioning, npm-run-all, sinon, ts-semver-checks-core
 - samples/package.json (capture: captured) — dependency clues: tsx
 - packages/agents-activity/package.json (capture: captured) — dependency clues: zod
 - packages/agents-copilotstudio-client/package.json (capture: captured) — dependency clues: @microsoft/agents-activity, @microsoft/agents-telemetry, eventsource-client, rxjs
@@ -103,9 +103,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 91
-- Forks at capture: 40
-- Last updated: 2026-11-14T12:58:37Z
-- Last pushed: 2026-11-19T19:14:26Z
+- Forks at capture: 42
+- Last updated: 2026-11-30T15:10:35Z
+- Last pushed: 2026-12-04T22:14:45Z
 - Topics: Not supplied
 
 ## Required manual review

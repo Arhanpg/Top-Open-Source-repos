@@ -6,8 +6,8 @@
 - Repository: [microsoft/azure-devops-extension-sdk](https://github.com/microsoft/azure-devops-extension-sdk)
 - Default branch: master
 - README: [Open upstream README](https://github.com/microsoft/azure-devops-extension-sdk/blob/master/README.md)
-- README blob SHA: dfd181e9619e4395c3bc0a20fd4aba60c267dff5
-- README bytes captured: 6919
+- README blob SHA: 12cf3b61e1a20e9d7c619aeff26ea5c14876a9de
+- README bytes captured: 8170
 - README truncated at capture limit: False
 - Repository ID: 148538039
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T20:35:43+00:00
+- Captured: 2026-12-10T12:21:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -44,6 +44,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - API
 - Nested App Authentication (NAA)
 - Prerequisites
+- Using one app registration for multiple extensions
 - Usage
 - Consent
 - Cleanup
@@ -90,9 +91,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 160
-- Forks at capture: 53
+- Forks at capture: 54
 - Last updated: 2026-10-03T21:14:03Z
-- Last pushed: 2026-11-18T20:03:27Z
+- Last pushed: 2026-12-04T19:03:15Z
 - Topics: Not supplied
 
 ## Required manual review

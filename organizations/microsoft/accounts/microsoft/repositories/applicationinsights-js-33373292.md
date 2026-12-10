@@ -6,8 +6,8 @@
 - Repository: [microsoft/ApplicationInsights-JS](https://github.com/microsoft/ApplicationInsights-JS)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/ApplicationInsights-JS/blob/main/README.md)
-- README blob SHA: 3932db6ee5e8d9a42fed730188a58e1898115991
-- README bytes captured: 103380
+- README blob SHA: 6d8c5386539233a21f14cf79b55228fa64d74a86
+- README bytes captured: 104592
 - README truncated at capture limit: False
 - Repository ID: 33373292
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T03:06:55+00:00
+- Captured: 2026-12-10T12:07:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,6 +49,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Sending Telemetry to the Azure Portal
 - OpenTelemetry Tracing API
 - Setting Up Autocollection
+- Dependency duration
 - Telemetry Initializers
 - Example: [Setting Cloud Role Name](https://docs.microsoft.com/en-us/azure/azure-monitor/app/app-map#set-cloud-role-name)
 - Example: Filtering
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Feature
 - Available Feature Flags
 - How to Enable a Feature
-- ExtensionConfig
 
 ## README section evidence excerpts
 
@@ -80,10 +80,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 6,943,570 |
-| JavaScript | 4,074,895 |
+| TypeScript | 7,089,009 |
+| JavaScript | 4,074,973 |
 | PowerShell | 173,029 |
-| HTML | 128,239 |
+| HTML | 129,553 |
 | CSS | 7,441 |
 | Shell | 1,544 |
 | Batchfile | 392 |
@@ -108,10 +108,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 687
-- Forks at capture: 266
-- Last updated: 2026-11-21T20:48:32Z
-- Last pushed: 2026-11-20T07:24:41Z
+- Stars at capture: 688
+- Forks at capture: 267
+- Last updated: 2026-12-03T06:56:09Z
+- Last pushed: 2026-12-04T22:31:38Z
 - Topics: analytics, application-insights, azure, javascript, monitoring, observability, pageviews, sdk, typescript, usage
 
 ## Required manual review

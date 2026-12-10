@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:16:18+00:00'
+evidence_fingerprint: ebffe476e713274efb6ff2db301f6b068746d3b690c4a36b7261dff6ba580dd9
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/ac-phonenumber-api
+  repository_id: 482012047
+  url: https://github.com/aws-samples/ac-phonenumber-api
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-31T19:15:20Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/ac-phonenumber-api/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a42616933dcaa798385e6d114588b878b6005580
+  manifest_paths:
+  - website-creator/package.json
+  source_files_inspected:
+  - website-creator/index.js
+  - website-creator/js/amazon-cognito-identity.min.js
+  - website-creator/js/aws-cognito-helper.js
+  - website-creator/js/phonenumber.js
+  repository_tree:
+    status: captured
+    sha: 5c6e2c24c55f77e24cc33418db935138fcc06cc3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo shows how you can leverage Amazon Connect api to search user's by different techniques.
+  why_used: This demo shows how you can leverage Amazon Connect api to search user's by different techniques.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: website-creator/index.js,
+    website-creator/js/amazon-cognito-identity.min.js, website-creator/js/aws-cognito-helper.js, website-creator/js/phonenumber.js'
+  setup_and_usage:
+  - 'Usage: Use sam to build, invoke and deploy the function.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/ac-phonenumber-api/blob/main/README.md
+  path: README.md
+  blob_sha: a42616933dcaa798385e6d114588b878b6005580
+  retrieved: true
+- type: manifest
+  path: website-creator/package.json
+  blob_sha: 8e43237f1560b04f7c0a303242e83216fcebe135
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 6387524
+    HTML: 15525
+    CSS: 8479
+- type: Git tree
+  status: captured
+  sha: 5c6e2c24c55f77e24cc33418db935138fcc06cc3
+  truncated: false
+- type: source_file
+  path: website-creator/index.js
+  blob_sha: ce312f681f5a74457a45e2d5cf6144f20753ed58
+  retrieved: true
+- type: source_file
+  path: website-creator/js/amazon-cognito-identity.min.js
+  blob_sha: 6b7c42fa44dafc9c219dfe363d62b1f65b198a13
+  retrieved: true
+- type: source_file
+  path: website-creator/js/aws-cognito-helper.js
+  blob_sha: 8acfda0e219377688f97024866b1d0263bed4bf3
+  retrieved: true
+- type: source_file
+  path: website-creator/js/phonenumber.js
+  blob_sha: 8e122a0abf2d6b1a8b14d13ba6c8a9b899c58346
+  retrieved: true

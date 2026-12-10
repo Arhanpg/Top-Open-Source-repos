@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:15:15+00:00'
+evidence_fingerprint: 469889a1af7774fa8d17e153d68c623e798d2b90f733f5eb7bc1c1ea1f680f2b
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/RapidView
+  repository_id: 107961570
+  url: https://github.com/Tencent/RapidView
+  description: RapidView is an android ui and lightapp development framework
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-07T11:28:05Z'
+  stars: 967
+  readme_url: https://github.com/Tencent/RapidView/blob/master/readme.md
+  readme_path: readme.md
+  readme_sha: 79b90f8ca709bb98ef05261653066a18961187b7
+  manifest_paths:
+  - rapidview-sample/build.gradle
+  - rapidstudio_vscode_extension/rapidstudio/package.json
+  - rapidview-sample/app/build.gradle
+  - rapidview-sample/rapidview-core/build.gradle
+  - luaj_virtual_machine/examples/android/build.gradle
+  - luaj_virtual_machine/examples/maven/pom.xml
+  source_files_inspected:
+  - luaj_virtual_machine/src/core/org/luaj/vm2/Buffer.java
+  - luaj_virtual_machine/src/core/org/luaj/vm2/compiler/Constants.java
+  - luaj_virtual_machine/src/core/org/luaj/vm2/compiler/DumpState.java
+  - luaj_virtual_machine/src/core/org/luaj/vm2/compiler/FuncState.java
+  repository_tree:
+    status: captured
+    sha: f648730b312b9d1f091a8ba84da1f2d8cba39555
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '>RapidView是一套用于开发Android客户端界面、逻辑以及功能的开发组件。布局文件(XML)及逻辑文件(Lua)可以运行时执行，主要用以解决Android客户端界面、逻辑快速更新以及快速开发的诉求。RapidView的XML语法规则与Android原生XML类似，而写逻辑的Lua部分除语言语法规则外，可以直接使用我们提供的Java
+    API以及Android原生API，因此熟悉Android客户端开发的开发者上手成本会非常小。 > >除了解决动态更新问题外，RapidView希望Android开发者能够以更快的速度开发产品功能需求，因此我们在语法和开发方式上做了一些改变，期望开发者能够实现：小功能极速开发、大功能极速上线。
+    > >RapidView希望为开发者带来更小的安装包增量以及更加简单、易于维护和修改的组件库，RapidView的代码组件约180KB(30KB组件+150KB luaj)。'
+  why_used: RapidView is an android ui and lightapp development framework
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Lua
+    - TypeScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/mocha'
+    - '@types/node'
+    - execa
+    - junit
+    - luaj-jse
+    - maven-example
+    - typescript
+    - vscode
+    - vscode-languageclient
+    - xml2js
+    build_and_package_tools:
+    - Gradle build file
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: luaj_virtual_machine/src/core/org/luaj/vm2/Buffer.java,
+    luaj_virtual_machine/src/core/org/luaj/vm2/compiler/Constants.java, luaj_virtual_machine/src/core/org/luaj/vm2/compiler/DumpState.java,
+    luaj_virtual_machine/src/core/org/luaj/vm2/compiler/FuncState.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/RapidView/blob/master/readme.md
+  path: readme.md
+  blob_sha: 79b90f8ca709bb98ef05261653066a18961187b7
+  retrieved: true
+- type: manifest
+  path: rapidview-sample/build.gradle
+  blob_sha: 80bb0e56b9ddaac46ea30201bdcb5d06ee53010f
+  retrieved: true
+- type: manifest
+  path: rapidstudio_vscode_extension/rapidstudio/package.json
+  blob_sha: c6f9d5ea58d702037458b583ed9e9890033d4642
+  retrieved: true
+- type: manifest
+  path: rapidview-sample/app/build.gradle
+  blob_sha: 1c0e90b3c5c87aa6f1cc1fa9eced4e17497eda7b
+  retrieved: true
+- type: manifest
+  path: rapidview-sample/rapidview-core/build.gradle
+  blob_sha: fdb93e8e3035cbdb26f497acb5a6cced2d9fc190
+  retrieved: true
+- type: manifest
+  path: luaj_virtual_machine/examples/android/build.gradle
+  blob_sha: 0ce835d613b0645e08a7610fe44d27299ab30cae
+  retrieved: true
+- type: manifest
+  path: luaj_virtual_machine/examples/maven/pom.xml
+  blob_sha: 85025c436b40cf00df4a531687f36e92c761bab8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 2391673
+    Lua: 162055
+    TypeScript: 51168
+    Shell: 913
+- type: Git tree
+  status: captured
+  sha: f648730b312b9d1f091a8ba84da1f2d8cba39555
+  truncated: false
+- type: source_file
+  path: luaj_virtual_machine/src/core/org/luaj/vm2/Buffer.java
+  blob_sha: 0a1117c4cbee8d3ee15ee6332d1c5410f25bce50
+  retrieved: true
+- type: source_file
+  path: luaj_virtual_machine/src/core/org/luaj/vm2/compiler/Constants.java
+  blob_sha: 50f2c2eb45879bc7c8e1d13da8cf27116b661a67
+  retrieved: true
+- type: source_file
+  path: luaj_virtual_machine/src/core/org/luaj/vm2/compiler/DumpState.java
+  blob_sha: cc213315fd335c60119e6857d943e55ce7640fff
+  retrieved: true
+- type: source_file
+  path: luaj_virtual_machine/src/core/org/luaj/vm2/compiler/FuncState.java
+  blob_sha: 2717f36987a959cbbe9c08637c8e559b2174a113
+  retrieved: true

@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:20:10+00:00'
+evidence_fingerprint: e0e286655f49fd95f6d0da32515e105680388879c4abab5d8e37715ed7c9221a
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzPolicyFactory
+  repository_id: 1177597597
+  url: https://github.com/Azure/AzPolicyFactory
+  description: AzPolicyFactory is a Infrastructure as Code solution for deploying Azure Policy resources using Azure
+    Bicep
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T01:12:45Z'
+  stars: 23
+  readme_url: https://github.com/Azure/AzPolicyFactory/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f3e170ea4372fae3d00888f3b6a11ee846da3b5d
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 3ed62cf1d4a5150c80ab9249092468801ce6668d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**AzPolicyFactory** — Infrastructure as Code (IaC) solutions for Azure Policy resources.'
+  why_used: AzPolicyFactory is a Infrastructure as Code solution for deploying Azure Policy resources using Azure
+    Bicep
+  core_features:
+  - name: Supports both Azure DevOps pipelines and GitHub Actions workflows for maximum flexibility and compatibility
+      with different CI/CD platforms.
+    description: Supports both Azure DevOps pipelines and GitHub Actions workflows for maximum flexibility and compatibility
+      with different CI/CD platforms.
+    evidence:
+    - README.md#Feature Highlights
+  - name: Comprehensive set of Bicep modules and templates for deploying Azure Policy resources, following best
+      practices for modularity, reusability, and maintainability
+    description: Comprehensive set of Bicep modules and templates for deploying Azure Policy resources, following
+      best practices for modularity, reusability, and maintainability.
+    evidence:
+    - README.md#Feature Highlights
+  - name: Comprehensive set of tests and validation at different stages of the CI/CD pipelines to ensure the quality
+      and correctness of the Azure Policy resources being d
+    description: Comprehensive set of tests and validation at different stages of the CI/CD pipelines to ensure
+      the quality and correctness of the Azure Policy resources being deployed.
+    evidence:
+    - README.md#Feature Highlights
+  - name: Follows industry best practices for Azure Policy management, safe deployment, code scan, and PR validation
+      to ensure that the Azure Policy resources are deploye
+    description: Follows industry best practices for Azure Policy management, safe deployment, code scan, and PR
+      validation to ensure that the Azure Policy resources are deployed in a secure and compliant manner.
+    evidence:
+    - README.md#Feature Highlights
+  - name: Unit tests for every policy resource being deployed.
+    description: Unit tests for every policy resource being deployed.
+    evidence:
+    - README.md#Feature Highlights
+  - name: '**Policy Integration Tests** to validate the functionality and effectiveness of the deployed Azure Policy
+      resources in enforcing the desired governance and comp'
+    description: '**Policy Integration Tests** to validate the functionality and effectiveness of the deployed Azure
+      Policy resources in enforcing the desired governance and compliance requirements.'
+    evidence:
+    - README.md#Feature Highlights
+  technology_stack:
+    languages:
+    - PowerShell
+    - Bicep
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzPolicyFactory/blob/main/README.md
+  path: README.md
+  blob_sha: f3e170ea4372fae3d00888f3b6a11ee846da3b5d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 428263
+    Bicep: 207193
+    HCL: 7778
+- type: Git tree
+  status: captured
+  sha: 3ed62cf1d4a5150c80ab9249092468801ce6668d
+  truncated: false

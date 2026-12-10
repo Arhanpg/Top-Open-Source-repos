@@ -1,11 +1,11 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-09T19:32:45+00:00
+Updated: 2026-12-10T13:22:31+00:00
 
 ## Status counts
 
-- evidence_only: 148
-- insufficient_evidence: 4
+- evidence_only: 156
+- insufficient_evidence: 5
 
 ## Repository dossiers
 
@@ -162,4 +162,13 @@ Updated: 2026-12-09T19:32:45+00:00
 | cloudformation-pagerduty-resource-providers-500936295 | evidence_only | [cloudformation-pagerduty-resource-providers-500936295.md](cloudformation-pagerduty-resource-providers-500936295.md) | [cloudformation-pagerduty-resource-providers-500936295.yaml](cloudformation-pagerduty-resource-providers-500936295.yaml) |
 | cloudformation-rollbar-resource-providers-520656198 | evidence_only | [cloudformation-rollbar-resource-providers-520656198.md](cloudformation-rollbar-resource-providers-520656198.md) | [cloudformation-rollbar-resource-providers-520656198.yaml](cloudformation-rollbar-resource-providers-520656198.yaml) |
 | cloudformation-snowflake-resource-providers-505581661 | evidence_only | [cloudformation-snowflake-resource-providers-505581661.md](cloudformation-snowflake-resource-providers-505581661.md) | [cloudformation-snowflake-resource-providers-505581661.yaml](cloudformation-snowflake-resource-providers-505581661.yaml) |
+| cloudformation-tines-guardduty-609320083 | evidence_only | [cloudformation-tines-guardduty-609320083.md](cloudformation-tines-guardduty-609320083.md) | [cloudformation-tines-guardduty-609320083.yaml](cloudformation-tines-guardduty-609320083.yaml) |
+| cloudformation-vmware-resource-providers-596759648 | evidence_only | [cloudformation-vmware-resource-providers-596759648.md](cloudformation-vmware-resource-providers-596759648.md) | [cloudformation-vmware-resource-providers-596759648.yaml](cloudformation-vmware-resource-providers-596759648.yaml) |
+| copier-terraform-repo-template-506321084 | evidence_only | [copier-terraform-repo-template-506321084.md](copier-terraform-repo-template-506321084.md) | [copier-terraform-repo-template-506321084.yaml](copier-terraform-repo-template-506321084.yaml) |
+| ecs-blueprints-488662737 | evidence_only | [ecs-blueprints-488662737.md](ecs-blueprints-488662737.md) | [ecs-blueprints-488662737.yaml](ecs-blueprints-488662737.yaml) |
+| ecs-consul-mesh-extension-424390517 | evidence_only | [ecs-consul-mesh-extension-424390517.md](ecs-consul-mesh-extension-424390517.md) | [ecs-consul-mesh-extension-424390517.yaml](ecs-consul-mesh-extension-424390517.yaml) |
 | github-411533239 | evidence_only | [github-411533239.md](github-411533239.md) | [github-411533239.yaml](github-411533239.yaml) |
+| lambda-copyzips-689005498 | insufficient_evidence | [lambda-copyzips-689005498.md](lambda-copyzips-689005498.md) | [lambda-copyzips-689005498.yaml](lambda-copyzips-689005498.yaml) |
+| pre-commit-configs-462498358 | evidence_only | [pre-commit-configs-462498358.md](pre-commit-configs-462498358.md) | [pre-commit-configs-462498358.yaml](pre-commit-configs-462498358.yaml) |
+| pre-commit-hooks-468009423 | evidence_only | [pre-commit-hooks-468009423.md](pre-commit-hooks-468009423.md) | [pre-commit-hooks-468009423.yaml](pre-commit-hooks-468009423.yaml) |
+| pre-commit-terraform-469851851 | evidence_only | [pre-commit-terraform-469851851.md](pre-commit-terraform-469851851.md) | [pre-commit-terraform-469851851.yaml](pre-commit-terraform-469851851.yaml) |

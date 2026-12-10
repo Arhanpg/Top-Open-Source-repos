@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:18:18+00:00'
+evidence_fingerprint: 689fcbc0c14d2cab7b9017ba0c1a4e3e9a7a39be2eccc314aae159b1f1273524
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Real-SR
+  repository_id: 290983604
+  url: https://github.com/Tencent/Real-SR
+  description: Real-World Super-Resolution via Kernel Estimation and Noise Injection
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-01-16T18:34:03Z'
+  stars: 826
+  readme_url: https://github.com/Tencent/Real-SR/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1446eefe9d0fe9624a1a8abab96395e6bd0a4477
+  manifest_paths: []
+  source_files_inspected:
+  - codes/data/__init__.py
+  - codes/data/data_loader.py
+  - codes/data/data_sampler.py
+  repository_tree:
+    status: captured
+    sha: 7356e9b9e87aa4175614a89959a885be11796374
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Real-World Super-Resolution via Kernel Estimation and Noise Injection (CVPR 2020 Workshops)
+  why_used: Real-World Super-Resolution via Kernel Estimation and Noise Injection
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: codes/__init__.py,
+    codes/data/__init__.py, codes/data/data_loader.py, codes/data/data_sampler.py'
+  setup_and_usage:
+  - 'Dependencies and Installation: This code is based on BasicSR.'
+  - 'Dependencies and Installation: - Python 3 (Recommend to use Anaconda)'
+  - 'Dependencies and Installation: - Python packages: pip install numpy opencv-python lmdb pyyaml'
+  - 'Dependencies and Installation: - PyTorch >= 1.1: pip install tb-nightly future'
+  - 'Dependencies and Installation: - PyTorch == 1.0: pip install tensorboardX'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Real-SR/blob/master/README.md
+  path: README.md
+  blob_sha: 1446eefe9d0fe9624a1a8abab96395e6bd0a4477
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 144273
+- type: Git tree
+  status: captured
+  sha: 7356e9b9e87aa4175614a89959a885be11796374
+  truncated: false
+- type: source_file
+  path: codes/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: codes/data/__init__.py
+  blob_sha: 6e3b98eacb53d6b87caa3935fc15617ea1b64e1a
+  retrieved: true
+- type: source_file
+  path: codes/data/data_loader.py
+  blob_sha: 610ce262f77e741b8cecde819c88ed62f4220ece
+  retrieved: true
+- type: source_file
+  path: codes/data/data_sampler.py
+  blob_sha: cd9f92f4301e6b08282b0b5273c11b581d0344b1
+  retrieved: true

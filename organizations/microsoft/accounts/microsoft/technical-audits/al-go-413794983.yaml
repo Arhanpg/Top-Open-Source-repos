@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T14:49:32+00:00'
-evidence_fingerprint: 140e17792455f4cb1759aec1704b7e10a52210a877d1db6736d5496341b1e6ce
+generated_at: '2026-12-10T13:17:22+00:00'
+evidence_fingerprint: af066fe7be44370f7e10f344174331a60b0b5bace35a9e7e39a56c0856c5d5c4
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -24,7 +24,7 @@ repository_metadata:
   source_files_inspected: []
   repository_tree:
     status: captured
-    sha: f631af2cd833e6eaedf6c8befd4babafd68115fc
+    sha: b0e0d8a1b2abd6f0384279fd3d14868e9d3ebcaf
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -33,7 +33,9 @@ analysis:
   why_used: The plug-and-play DevOps solution for Business Central app development on GitHub
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - PowerShell
+    - AL
     frameworks_and_libraries: []
     dependencies:
     - '@github/copilot'
@@ -66,11 +68,13 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Actions/package.json
-  blob_sha: 9048ee1be612ad010af80175af9c00f623582ec2
+  blob_sha: da18d20e8394876f2857bb9d3de69082eb0be521
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    PowerShell: 3204214
+    AL: 3205
 - type: Git tree
   status: captured
-  sha: f631af2cd833e6eaedf6c8befd4babafd68115fc
+  sha: b0e0d8a1b2abd6f0384279fd3d14868e9d3ebcaf
   truncated: false

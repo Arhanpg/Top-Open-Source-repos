@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:17:55+00:00'
+evidence_fingerprint: cd7581021037ac421a867e082fb0392a8af671036df05681e7ecef50a04e2ad3
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/commerce-gradle-plugin
+  repository_id: 138153541
+  url: https://github.com/SAP/commerce-gradle-plugin
+  description: Gradle plugins for the full development lifecycle of a SAP Commerce project
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T01:36:10Z'
+  stars: 38
+  readme_url: https://github.com/SAP/commerce-gradle-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3a29741a0cbc85e20c83073d9aad0e4359362e63
+  manifest_paths:
+  - build.gradle.kts
+  - build-plugin/build.gradle.kts
+  - buildSrc/build.gradle.kts
+  - cloud-plugin/build.gradle.kts
+  - manualTest/build.gradle.kts
+  - plugin-commons/build.gradle.kts
+  source_files_inspected:
+  - cloud-plugin/src/integrationTest/groovy/mpern/sap/commerce/ccv2/validation/TestExtensionResolver.java
+  - cloud-plugin/src/main/java/mpern/sap/commerce/ccv2/CCv2Extension.java
+  - cloud-plugin/src/main/java/mpern/sap/commerce/ccv2/CloudV2Plugin.java
+  - cloud-plugin/src/main/java/mpern/sap/commerce/ccv2/model/Addon.java
+  repository_tree:
+    status: captured
+    sha: 7ec90579f9c3b18c10dc8a9925b2e899d69faeca
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Bootstrap, configure and build your SAP Commerce (Hybris) project using Gradle 5+.
+  why_used: Gradle plugins for the full development lifecycle of a SAP Commerce project
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Groovy
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cloud-plugin/src/integrationTest/groovy/mpern/sap/commerce/ccv2/validation/TestExtensionResolver.java,
+    cloud-plugin/src/main/java/mpern/sap/commerce/ccv2/CCv2Extension.java, cloud-plugin/src/main/java/mpern/sap/commerce/ccv2/CloudV2Plugin.java,
+    cloud-plugin/src/main/java/mpern/sap/commerce/ccv2/model/Addon.java'
+  setup_and_usage:
+  - 'Getting Started: Here is how you get started with the plugins for your SAP Commerce project.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/commerce-gradle-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: 3a29741a0cbc85e20c83073d9aad0e4359362e63
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: 8b07799b00d37d8a76aa28f822ef8f3c5d273146
+  retrieved: true
+- type: manifest
+  path: build-plugin/build.gradle.kts
+  blob_sha: a3623654bf94c6b127b7c783c96d85558c24d52f
+  retrieved: true
+- type: manifest
+  path: buildSrc/build.gradle.kts
+  blob_sha: 50d959335753a68e65baaa63661378c13283dda0
+  retrieved: true
+- type: manifest
+  path: cloud-plugin/build.gradle.kts
+  blob_sha: ce62ac9f03edbf86652488715d1d129980a7f7b8
+  retrieved: true
+- type: manifest
+  path: manualTest/build.gradle.kts
+  blob_sha: 78de3dda38e0555e97eccaeaaff55f4c1913a547
+  retrieved: true
+- type: manifest
+  path: plugin-commons/build.gradle.kts
+  blob_sha: d74aed105f460e2a90a5bb30eb910553a7d38028
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 168972
+    Groovy: 98193
+    Shell: 574
+- type: Git tree
+  status: captured
+  sha: 7ec90579f9c3b18c10dc8a9925b2e899d69faeca
+  truncated: false
+- type: source_file
+  path: cloud-plugin/src/integrationTest/groovy/mpern/sap/commerce/ccv2/validation/TestExtensionResolver.java
+  blob_sha: c03be23e4ecf7dfe098db5027764e5a89c64267b
+  retrieved: true
+- type: source_file
+  path: cloud-plugin/src/main/java/mpern/sap/commerce/ccv2/CCv2Extension.java
+  blob_sha: 6101bf29fe0cf06b79c23ca1b5a70b901012331b
+  retrieved: true
+- type: source_file
+  path: cloud-plugin/src/main/java/mpern/sap/commerce/ccv2/CloudV2Plugin.java
+  blob_sha: 19c02f9d8cf19dfabc64d8601f698c6e636b2a08
+  retrieved: true
+- type: source_file
+  path: cloud-plugin/src/main/java/mpern/sap/commerce/ccv2/model/Addon.java
+  blob_sha: 504378ea2232145f6a08e8005c5496b9c83fd5fd
+  retrieved: true

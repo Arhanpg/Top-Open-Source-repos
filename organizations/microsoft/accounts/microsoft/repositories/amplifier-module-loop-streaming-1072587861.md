@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-module-loop-streaming](https://github.com/microsoft/amplifier-module-loop-streaming)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-module-loop-streaming/blob/main/README.md)
-- README blob SHA: 0791c17eb639b07e7b74c2516249b29e58dc2079
-- README bytes captured: 37858
+- README blob SHA: 4f5f1928b4a7da67cf188ee125590db83e8126f8
+- README bytes captured: 39526
 - README truncated at capture limit: False
 - Repository ID: 1072587861
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T06:11:11+00:00
+- Captured: 2026-12-10T11:54:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,7 +85,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,232,620 |
+| Python | 1,267,560 |
 
 ## Build and dependency manifest paths
 
@@ -103,9 +103,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 6
-- Forks at capture: 10
+- Forks at capture: 11
 - Last updated: 2026-11-01T06:12:48Z
-- Last pushed: 2026-11-19T00:39:22Z
+- Last pushed: 2026-11-30T08:39:32Z
 - Topics: Not supplied
 
 ## Required manual review

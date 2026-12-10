@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:04:19+00:00'
+evidence_fingerprint: 927712866817ea4353d59f4149bf96765ef64b08be8a0d51c2e6f879b9b6c0d1
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/dev-proxy
+  repository_id: 534755927
+  url: https://github.com/dotnet/dev-proxy
+  description: Simulate API failures, throttling, and chaos — all from your command line.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T13:31:48Z'
+  stars: 857
+  readme_url: https://github.com/dotnet/dev-proxy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 24edf66eed83d112753f6e66cb9d0f3583ba08ad
+  manifest_paths:
+  - Dockerfile
+  - tests/clients/python/requirements.txt
+  - features/test/dev-proxy/no_trust_certificate/Dockerfile
+  - features/test/dev-proxy/non_root_user/Dockerfile
+  source_files_inspected:
+  - features/src/dev-proxy/install.sh
+  - features/src/dev-proxy/scripts/post-create.sh
+  - features/src/dev-proxy/scripts/trust-cert.sh
+  - .github/skills/upgrade-devproxy-version/scripts/upgrade-version.sh
+  repository_tree:
+    status: captured
+    sha: bedc38bb3a0b8755977cecb38af7ecb2cd8bbf97
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Test beyond the happy path
+  why_used: Simulate API failures, throttling, and chaos — all from your command line.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    - JavaScript
+    - PowerShell
+    - Inno Setup
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - anyio
+    - certifi
+    - exceptiongroup
+    - h11
+    - httpcore
+    - httpx
+    - idna
+    - typing_extensions
+    - websockets
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: features/src/dev-proxy/install.sh,
+    features/src/dev-proxy/scripts/post-create.sh, features/src/dev-proxy/scripts/trust-cert.sh, .github/skills/upgrade-devproxy-version/scripts/upgrade-version.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/dev-proxy/blob/main/README.md
+  path: README.md
+  blob_sha: 24edf66eed83d112753f6e66cb9d0f3583ba08ad
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: b01a19ffaf42d72da37b91860d5b241700e6a0a5
+  retrieved: true
+- type: manifest
+  path: tests/clients/python/requirements.txt
+  blob_sha: 3e036342d603b08a5faa1f616d2b4f022983f6bb
+  retrieved: true
+- type: manifest
+  path: features/test/dev-proxy/no_trust_certificate/Dockerfile
+  blob_sha: e7b3a543f8a321a9922bde7061a7eb518188b580
+  retrieved: true
+- type: manifest
+  path: features/test/dev-proxy/non_root_user/Dockerfile
+  blob_sha: e7b3a543f8a321a9922bde7061a7eb518188b580
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 3072936
+    Shell: 47397
+    JavaScript: 10317
+    PowerShell: 9796
+    Inno Setup: 5497
+    Python: 3871
+    Dockerfile: 2257
+- type: Git tree
+  status: captured
+  sha: bedc38bb3a0b8755977cecb38af7ecb2cd8bbf97
+  truncated: false
+- type: source_file
+  path: features/src/dev-proxy/install.sh
+  blob_sha: d19313d60782aee8a142d68c34b419b40fc7a6cf
+  retrieved: true
+- type: source_file
+  path: features/src/dev-proxy/scripts/post-create.sh
+  blob_sha: a791f94f09c487fc43962f621136adaf72a2a4da
+  retrieved: true
+- type: source_file
+  path: features/src/dev-proxy/scripts/trust-cert.sh
+  blob_sha: 57958021dfb6227f50a32a74e1eba998cb437e2b
+  retrieved: true
+- type: source_file
+  path: .github/skills/upgrade-devproxy-version/scripts/upgrade-version.sh
+  blob_sha: bc438bf045104c888e90e9e7f74060a66bcbf5c9
+  retrieved: true

@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T12:56:18+00:00'
+evidence_fingerprint: 0c10069bfd507e9e536fe9c50d4d3d0795fc66bbb47855864ca940339b53ee45
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-advanced-wrapper-docs
+  repository_id: 1366642691
+  url: https://github.com/aws/aws-advanced-wrapper-docs
+  description: A single documentation site for the AWS Advanced Wrapper family.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-06T03:24:56Z'
+  stars: 1
+  readme_url: https://github.com/aws/aws-advanced-wrapper-docs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1c9226bd09745518161698a743ef54d950e2e7bf
+  manifest_paths:
+  - requirements.txt
+  - site/package.json
+  source_files_inspected:
+  - site/src/components/ConfigBuilder/index.js
+  - site/src/components/WrapperSwitcher/index.js
+  - site/src/pages/index.js
+  - site/src/clientModules/hashScroll.js
+  repository_tree:
+    status: captured
+    sha: 348369611733ae6f7e7571b71b3c25cb7a7d2668
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A single documentation site for the **AWS Advanced Wrapper** family.
+  why_used: A single documentation site for the AWS Advanced Wrapper family.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jinja
+    - JavaScript
+    - Python
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@docusaurus/core'
+    - '@docusaurus/preset-classic'
+    - '@docusaurus/theme-mermaid'
+    - '@mdx-js/react'
+    - '@mermaid-js/layout-elk'
+    - Jinja2
+    - PyYAML
+    - clsx
+    - prism-react-renderer
+    - react
+    - react-dom
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: site/src/components/ConfigBuilder/index.js,
+    site/src/components/WrapperSwitcher/index.js, site/src/pages/index.js, site/src/clientModules/hashScroll.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-advanced-wrapper-docs/blob/main/README.md
+  path: README.md
+  blob_sha: 1c9226bd09745518161698a743ef54d950e2e7bf
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 1615204e1cda7f96379aabc1b8d1141d6ac80344
+  retrieved: true
+- type: manifest
+  path: site/package.json
+  blob_sha: 6fba62113defc4674c1e10e9f87487bea5f86cf8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jinja: 94351
+    JavaScript: 53965
+    Python: 37739
+    CSS: 8099
+- type: Git tree
+  status: captured
+  sha: 348369611733ae6f7e7571b71b3c25cb7a7d2668
+  truncated: false
+- type: source_file
+  path: site/src/components/ConfigBuilder/index.js
+  blob_sha: 5f0df3c5080eb763892571e47570cb63e0b8f76c
+  retrieved: true
+- type: source_file
+  path: site/src/components/WrapperSwitcher/index.js
+  blob_sha: 10f096cc0d0443bfd53a3c8cd99c2c75164c1152
+  retrieved: true
+- type: source_file
+  path: site/src/pages/index.js
+  blob_sha: 3c947218404cbb2c40f5f90d1d52d7f853f99f7c
+  retrieved: true
+- type: source_file
+  path: site/src/clientModules/hashScroll.js
+  blob_sha: ab5c4dd344d362a979c4f6b810adf401c0c611f2
+  retrieved: true

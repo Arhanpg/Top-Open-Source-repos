@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:12:35+00:00'
+evidence_fingerprint: d6e88ee35ef6f043157602441c59879d29bfe026ace61b8e748ecfbccd9a4d88
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-waf-sample
+  repository_id: 49898371
+  url: https://github.com/amazon-archives/aws-waf-sample
+  description: This repository contains example scripts and sets of rules for the AWS WAF service. Please be aware
+    that the applicability of these examples to specific workloads may vary.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-09T08:11:23Z'
+  stars: 506
+  readme_url: https://github.com/amazon-archives/aws-waf-sample/blob/master/README.md
+  readme_path: README.md
+  readme_sha: dd60daf33b77705e6b1c7337a9cdb40b7a220b97
+  manifest_paths:
+  - waf-bad-bot-blocking/package.json
+  - waf-reputation-lists/lambda/package.json
+  - waf-tor-blocking/lambda/package.json
+  - waf-reputation-lists/lambda/node_modules/async/package.json
+  - waf-reputation-lists/lambda/node_modules/aws-sdk/package.json
+  - waf-reputation-lists/lambda/node_modules/sax/package.json
+  source_files_inspected:
+  - waf-reputation-lists/lambda/index.js
+  - waf-tor-blocking/lambda/index.js
+  - waf-bad-bot-blocking/function.js
+  - waf-bad-bot-blocking/Gruntfile.js
+  repository_tree:
+    status: captured
+    sha: b2c2a8c3820721827f426560cef78dfa737d4198
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Examples of sets of rules for the AWS WAF service and scripts to automate the management and configuration
+    of AWS WAF rule sets. These examples include SDK usage, AWS CloudFormation templates and automations using AWS
+    Lambda functions.
+  why_used: This repository contains example scripts and sets of rules for the AWS WAF service. Please be aware
+    that the applicability of these examples to specific workloads may vary.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - async
+    - aws-sdk
+    - benchmark
+    - bluebird
+    - browserify
+    - chai
+    - coffee-script
+    - coffeeify
+    - coveralls
+    - cucumber
+    - es6-promise
+    - eslint
+    - grunt
+    - grunt-aws-lambda
+    - grunt-pack
+    - istanbul
+    - jscs
+    - jshint
+    - karma
+    - karma-browserify
+    - karma-firefox-launcher
+    - karma-mocha
+    - karma-mocha-reporter
+    - lodash
+    - mkdirp
+    - mocha
+    - native-promise-only
+    - nodeunit
+    - npm
+    - nyc
+    - repl.history
+    - rsvp
+    - sax
+    - semver
+    - uglify-js
+    - validator
+    - xml2js
+    - xmlbuilder
+    - xyz
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: waf-reputation-lists/lambda/index.js,
+    waf-tor-blocking/lambda/index.js, waf-bad-bot-blocking/function.js, waf-bad-bot-blocking/Gruntfile.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-waf-sample/blob/master/README.md
+  path: README.md
+  blob_sha: dd60daf33b77705e6b1c7337a9cdb40b7a220b97
+  retrieved: true
+- type: manifest
+  path: waf-bad-bot-blocking/package.json
+  blob_sha: 7bb79d68268c7ef75f294976c6743aabecf18c15
+  retrieved: true
+- type: manifest
+  path: waf-reputation-lists/lambda/package.json
+  blob_sha: bd1dac79948fe63113f545d9afbb3d7cc2bc701c
+  retrieved: true
+- type: manifest
+  path: waf-tor-blocking/lambda/package.json
+  blob_sha: e7ad3f94da82ca4a74d891f7ad0b593e3ac113dc
+  retrieved: true
+- type: manifest
+  path: waf-reputation-lists/lambda/node_modules/async/package.json
+  blob_sha: 2e03bf256058c3fe432e59fc3d02d07209d3045a
+  retrieved: true
+- type: manifest
+  path: waf-reputation-lists/lambda/node_modules/aws-sdk/package.json
+  blob_sha: 66c408fc72b555fdc8b04290568715444cdd1ff2
+  retrieved: true
+- type: manifest
+  path: waf-reputation-lists/lambda/node_modules/sax/package.json
+  blob_sha: 1c58d2e118bcaecea53d8110788f916e1eed8404
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 39034
+    JavaScript: 31924
+- type: Git tree
+  status: captured
+  sha: b2c2a8c3820721827f426560cef78dfa737d4198
+  truncated: false
+- type: source_file
+  path: waf-reputation-lists/lambda/index.js
+  blob_sha: 5c521753be72a9fe4d9cfe02ee66c3f60b1310f1
+  retrieved: true
+- type: source_file
+  path: waf-tor-blocking/lambda/index.js
+  blob_sha: d4d2dd68f8534b61b8a98d85e7d5981b24023cf3
+  retrieved: true
+- type: source_file
+  path: waf-bad-bot-blocking/function.js
+  blob_sha: 8c311387183aa0b7876b155286d638e9bcc2cc32
+  retrieved: true
+- type: source_file
+  path: waf-bad-bot-blocking/Gruntfile.js
+  blob_sha: 54ab500ba68c356b558db193428f90722eae5210
+  retrieved: true

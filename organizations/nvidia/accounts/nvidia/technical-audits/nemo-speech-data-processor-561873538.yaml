@@ -1,0 +1,138 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:04:44+00:00'
+evidence_fingerprint: 41956cc9d8bd9f7bdb056a3364e2c6175a7fdf4e0dcd4fe784a41d2eb96a4f5b
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NeMo-speech-data-processor
+  repository_id: 561873538
+  url: https://github.com/NVIDIA/NeMo-speech-data-processor
+  description: A toolkit for processing speech data and creating speech datasets
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-29T10:21:05Z'
+  stars: 226
+  readme_url: https://github.com/NVIDIA/NeMo-speech-data-processor/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7e77846a91a172f9018f337271005164021b25dc
+  manifest_paths:
+  - setup.py
+  - docker/Dockerfile
+  - docs/Makefile
+  source_files_inspected:
+  - main.py
+  - __init__.py
+  - dataset_configs/spanish/mls/unique_processors/clean_roman_numerals.py
+  - dataset_configs/spanish_pc/fisher/unique_processors/create_initial_manifest_fisher_spanish.py
+  repository_tree:
+    status: captured
+    sha: 7f29f76ec769395922ac9476fa13a0a518f143ae
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Speech Data Processor (SDP) is a toolkit designed to simplify the processing of speech datasets.
+    It minimizes the boilerplate code required and allows for easy sharing of processing steps. SDP's philosophy
+    is to represent processing operations as 'processor' classes, which take in a path to a NeMo-style data manifest
+    as input (or a path to the raw data directory if you do not have a NeMo-style manifest to start with), apply
+    some processing to it, and then save the output manifest file.
+  why_used: A toolkit for processing speech data and creating speech datasets
+  core_features:
+  - name: '**Creating Manifests:** Generate manifests for your datasets.'
+    description: '**Creating Manifests:** Generate manifests for your datasets.'
+    evidence:
+    - README.md#Features
+  - name: '**Running ASR Inference:** Automatically run ASR inference to remove utterances where the reference text
+      differs greatly from ASR predictions.'
+    description: '**Running ASR Inference:** Automatically run ASR inference to remove utterances where the reference
+      text differs greatly from ASR predictions.'
+    evidence:
+    - README.md#Features
+  - name: '**Text Transformations:** Apply text-based transformations to lines in the manifest.'
+    description: '**Text Transformations:** Apply text-based transformations to lines in the manifest.'
+    evidence:
+    - README.md#Features
+  - name: '**Removing Inaccurate Transcripts:** Remove lines from the manifest which may contain inaccurate transcripts.'
+    description: '**Removing Inaccurate Transcripts:** Remove lines from the manifest which may contain inaccurate
+      transcripts.'
+    evidence:
+    - README.md#Features
+  - name: '**Custom Processors:** Write your own processor classes if the provided ones do not meet your needs.'
+    description: '**Custom Processors:** Write your own processor classes if the provided ones do not meet your
+      needs.'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, __init__.py,
+    dataset_configs/spanish/mls/unique_processors/clean_roman_numerals.py, dataset_configs/spanish_pc/fisher/unique_processors/create_initial_manifest_fisher_spanish.py'
+  setup_and_usage:
+  - 'Installation: SDP is officially supported for Python 3.10, but might work for other versions.'
+  - 'Installation: 1. Clone the repository:'
+  - 'Installation: git clone https://github.com/NVIDIA/NeMo-speech-data-processor.git'
+  - 'Installation: cd NeMo-speech-data-processor'
+  - 'Installation: 2. Install dependencies:'
+  - 'Installation: pip install -r requirements/main.txt'
+  - 'Installation: 3. Optional: If you need to use ASR, NLP parts, or NeMo Text Processing, follow the NeMo installation
+    instructions:'
+  - 'Usage: 1. Create a Configuration YAML File:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NeMo-speech-data-processor/blob/main/README.md
+  path: README.md
+  blob_sha: 7e77846a91a172f9018f337271005164021b25dc
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: d36842562f669d849b5dd4eec6704509c474968e
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: e224faf9c492c334e6014ac2ee1c5947813ae84d
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d0c6da0f1635ffd2a86e53b9021e8430af73b3ea
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1012136
+    Dockerfile: 1047
+- type: Git tree
+  status: captured
+  sha: 7f29f76ec769395922ac9476fa13a0a518f143ae
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: b9116dc312bf6755b67a09bef76ac1fc696f9bc6
+  retrieved: true
+- type: source_file
+  path: __init__.py
+  blob_sha: 2db92b2574167fb3436c079fd7941450ae0c316b
+  retrieved: true
+- type: source_file
+  path: dataset_configs/spanish/mls/unique_processors/clean_roman_numerals.py
+  blob_sha: 6a1be975cece116b2b9e0e847e8f73a909fc6352
+  retrieved: true
+- type: source_file
+  path: dataset_configs/spanish_pc/fisher/unique_processors/create_initial_manifest_fisher_spanish.py
+  blob_sha: 8a878894996e1deb566e5b4c235b48ed0e1d1b52
+  retrieved: true

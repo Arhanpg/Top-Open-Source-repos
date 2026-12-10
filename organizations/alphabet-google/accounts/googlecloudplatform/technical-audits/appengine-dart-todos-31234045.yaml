@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:05:54+00:00'
+evidence_fingerprint: 1a5ad9408b20ff32eed9503d47c82282119d60159d5cae59afaa47396d2f94ca
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-dart-todos
+  repository_id: 31234045
+  url: https://github.com/GoogleCloudPlatform/appengine-dart-todos
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-01-13T00:32:03Z'
+  stars: 12
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-dart-todos/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3b4d65df3909195295c7eeb3a382922b2a870ab4
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - web/bower_components/todomvc-common/base.js
+  repository_tree:
+    status: captured
+    sha: 67a19230b2147bc00573e365056a15c1a3297450
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> TodoMVC backend and frontend using the appengine Dart package.'
+  why_used: '> TodoMVC backend and frontend using the appengine Dart package.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Dart
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: web/bower_components/todomvc-common/base.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-dart-todos/blob/master/README.md
+  path: README.md
+  blob_sha: 3b4d65df3909195295c7eeb3a382922b2a870ab4
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: b9517974ebcc124ed0589c83cc628361338da027
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dart: 21559
+    HTML: 2532
+- type: Git tree
+  status: captured
+  sha: 67a19230b2147bc00573e365056a15c1a3297450
+  truncated: false
+- type: source_file
+  path: web/bower_components/todomvc-common/base.js
+  blob_sha: ee2b6b5a2ca379f6a4dcc92aee14ce14d76eeba6
+  retrieved: true

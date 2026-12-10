@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:20:42+00:00'
+evidence_fingerprint: 296d9722104ed2a645befcfb485818c655aaf3e847ca9c1064d29058ac6b53af
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NsightSystemsPlugins
+  repository_id: 1149770146
+  url: https://github.com/NVIDIA/NsightSystemsPlugins
+  description: This repository holds references to 3rd party Nsight Systems plugins
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-11T13:31:01Z'
+  stars: 10
+  readme_url: https://github.com/NVIDIA/NsightSystemsPlugins/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 14b3f6c1ad9298ba9ac70818f3e7ffd378d92769
+  manifest_paths:
+  - scripts/requirements.txt
+  source_files_inspected:
+  - scripts/BuildHTMLFromJSONFiles.py
+  - scripts/run_build_worklow_locally.sh
+  repository_tree:
+    status: captured
+    sha: d724bc0616b8ae27b62c0fbbb5fab21b57032e41
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA Nsight Systems is a multi-node, system-wide performance analysis tool.
+  why_used: This repository holds references to 3rd party Nsight Systems plugins
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - pathlib
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/BuildHTMLFromJSONFiles.py,
+    scripts/run_build_worklow_locally.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NsightSystemsPlugins/blob/main/README.md
+  path: README.md
+  blob_sha: 14b3f6c1ad9298ba9ac70818f3e7ffd378d92769
+  retrieved: true
+- type: manifest
+  path: scripts/requirements.txt
+  blob_sha: 2072f4bc1b87af29e7d4a59d707049406500e4dd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 11619
+    Shell: 485
+- type: Git tree
+  status: captured
+  sha: d724bc0616b8ae27b62c0fbbb5fab21b57032e41
+  truncated: false
+- type: source_file
+  path: scripts/BuildHTMLFromJSONFiles.py
+  blob_sha: 754abe5e25c7330b9709992ef96b5ce3be86735a
+  retrieved: true
+- type: source_file
+  path: scripts/run_build_worklow_locally.sh
+  blob_sha: ec42b32cbfbbe312a167d9655690e0f6a5516040
+  retrieved: true

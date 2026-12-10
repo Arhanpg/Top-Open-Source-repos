@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-client-macos](https://github.com/microsoft/amplifier-client-macos)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-client-macos/blob/main/README.md)
-- README blob SHA: d18dea519d103d59ddf712139f45ee9805953838
-- README bytes captured: 7737
+- README blob SHA: 0e71ef0fb1258aef1695a834585f4ca9287ac9b9
+- README bytes captured: 8733
 - README truncated at capture limit: False
 - Repository ID: 1427360020
 - Evidence state: evidence captured; manual review pending
@@ -23,17 +23,18 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T04:54:47+00:00
+- Captured: 2026-12-10T11:51:52+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Download Amplifier-macOS.dmg from Official
+> Amplifier brings your host's workspace into Mac windows, with quick chat, notifications and **Tempo**, an optional floating companion. Each connected computer keeps its own sign-in.
 
 ### README headings
 
 - Amplifier for Mac
-- Install
+- Get started
 - Stay close to your work
+- Updates and repair
 - Direction
 - Build and contribute
 - License and artwork
@@ -45,9 +46,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Getting started and usage: Install
+### Introduction: Amplifier for Mac
 
-> Download Amplifier-macOS.dmg from Official
+> Amplifier brings your host's workspace into Mac windows, with quick chat, notifications and **Tempo**, an optional floating companion. Each connected computer keeps its own sign-in.
 
 ## GitHub language statistics
 
@@ -55,9 +56,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 385,756 |
-| Python | 21,507 |
-| Shell | 13,804 |
+| Swift | 1,441,193 |
+| Python | 654,059 |
+| C | 35,266 |
+| Shell | 20,788 |
 
 ## Build and dependency manifest paths
 
@@ -75,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 1
-- Forks at capture: 0
+- Forks at capture: 1
 - Last updated: 2026-11-22T04:36:30Z
-- Last pushed: 2026-11-19T01:37:37Z
+- Last pushed: 2026-12-05T16:49:39Z
 - Topics: amplifier, macos, native-client, swift
 
 ## Required manual review

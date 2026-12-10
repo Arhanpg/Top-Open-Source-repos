@@ -6,8 +6,8 @@
 - Repository: [microsoft/AI-Solution-Review](https://github.com/microsoft/AI-Solution-Review)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/AI-Solution-Review/blob/main/README.md)
-- README blob SHA: 301f799a4214218ece8bdd77aab6a2809c1624fa
-- README bytes captured: 12566
+- README blob SHA: f5a8b3faadc45091965f3af338f6fe1d8eb9ee33
+- README bytes captured: 12565
 - README truncated at capture limit: False
 - Repository ID: 1361828208
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T04:37:30+00:00
+- Captured: 2026-12-10T11:41:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 4
-- Forks at capture: 1
+- Forks at capture: 3
 - Last updated: 2026-11-18T18:31:58Z
-- Last pushed: 2026-11-19T18:01:34Z
+- Last pushed: 2026-12-02T20:43:31Z
 - Topics: agent-evaluation, ai-agents, copilot-studio, dataverse, declarative-agents, microsoft-copilot, power-platform
 
 ## Required manual review

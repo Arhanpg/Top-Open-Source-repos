@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-client-web](https://github.com/microsoft/amplifier-client-web)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-client-web/blob/main/README.md)
-- README blob SHA: 38026b96460c6c5ae9db90853e627ef9270d2f1f
-- README bytes captured: 11008
+- README blob SHA: 5d68332fb77c2d84adf3f717170608d643993f90
+- README bytes captured: 19988
 - README truncated at capture limit: False
 - Repository ID: 1451883461
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T04:56:47+00:00
+- Captured: 2026-12-10T11:52:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,12 +33,18 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Amplifier Web Client
 - Get started
+- Computers and screen sharing
+- Switching between chats
+- Cancel a response
+- Finding settings
+- Applying a prepared update
 - Suggested messages
 - Check and build
 - Unified delivery
 - Where this fits
 - Contributing
 - Trademarks
+- Shared models and queued messages
 
 ## README section evidence excerpts
 
@@ -54,9 +60,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 6,156,954 |
-| CSS | 345,310 |
-| HTML | 5,789 |
+| JavaScript | 10,570,943 |
+| CSS | 365,854 |
+| Python | 45,699 |
+| HTML | 6,618 |
 
 ## Build and dependency manifest paths
 
@@ -73,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 0
-- Forks at capture: 0
-- Last updated: 2026-11-15T23:45:25Z
-- Last pushed: 2026-11-23T17:44:37Z
+- Stars at capture: 1
+- Forks at capture: 1
+- Last updated: 2026-12-01T08:04:32Z
+- Last pushed: 2026-12-06T05:06:40Z
 - Topics: Not supplied
 
 ## Required manual review

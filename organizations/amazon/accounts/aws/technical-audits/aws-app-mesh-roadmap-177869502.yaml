@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:06:18+00:00'
+evidence_fingerprint: 964be08503457cf0200a0a986b6fc98916d02ef9e2901c915564552856e4771f
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-app-mesh-roadmap
+  repository_id: 177869502
+  url: https://github.com/aws/aws-app-mesh-roadmap
+  description: AWS App Mesh is a service mesh that you can use with your microservices to manage service to service
+    communication
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-24T15:17:36Z'
+  stars: 344
+  readme_url: https://github.com/aws/aws-app-mesh-roadmap/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c5732407f483b0a22c9501f2619e7c4bbbbad640
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 55187827e8f61d0323efdd894670a3e0f5b357f5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*After careful consideration, we have made the decision to discontinue support for AWS App Mesh, effective
+    September 30th, 2026. Until this date, existing AWS App Mesh customers will be able to use the service as normal,
+    including creating new resources and onboarding new accounts via the AWS CLI and AWS CloudFormation. Additionally,
+    AWS will continue to provide critical security and availability updates to AWS App Mesh during this period.
+    However, starting from September 24th, 2024, new customers will be unable to onboard to AWS App Mesh.*'
+  why_used: AWS App Mesh is a service mesh that you can use with your microservices to manage service to service
+    communication
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Security disclosures: If you think you’ve found a potential security issue, please do not post it in the Issues.
+    Instead, please follow the instructions here or email AWS security directly.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-app-mesh-roadmap/blob/main/README.md
+  path: README.md
+  blob_sha: c5732407f483b0a22c9501f2619e7c4bbbbad640
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 55187827e8f61d0323efdd894670a3e0f5b357f5
+  truncated: false

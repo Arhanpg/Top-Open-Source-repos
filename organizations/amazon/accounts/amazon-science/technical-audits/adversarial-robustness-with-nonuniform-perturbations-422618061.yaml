@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T12:59:29+00:00'
+evidence_fingerprint: bf77fc432c4e8b79904035198c558f590e3d4012befecd70deb81114306376d9
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/adversarial-robustness-with-nonuniform-perturbations
+  repository_id: 422618061
+  url: https://github.com/amazon-science/adversarial-robustness-with-nonuniform-perturbations
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-12T00:55:36Z'
+  stars: 9
+  readme_url: https://github.com/amazon-science/adversarial-robustness-with-nonuniform-perturbations/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9323c316f76f46bb3c7c85aaf4d50ff3dc19714a
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - NonuniformRobustness.py
+  repository_tree:
+    status: captured
+    sha: 5e0e8b86f7e304c690682c92eac65166152d44ab
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository hosts the code to replicate experiments of the paper Adversarial Robustness with Non-uniform
+    Perturbations for malware use-case.
+  why_used: This repository hosts the code to replicate experiments of the paper Adversarial Robustness with Non-uniform
+    Perturbations for malware use-case.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - lightgbm
+    - numpy
+    - pandas
+    - scikit-learn
+    - scipy
+    - torch
+    - torchvision
+    - tqdm
+    - xgboost
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: NonuniformRobustness.py'
+  setup_and_usage:
+  - 'Installation: Please first refer to https://github.com/elastic/ember and follow the instructions to download
+    2018 version of EMBER dataset and install ember package.'
+  - 'Installation: After installing ember, use pip to install the required packages for this project:'
+  - 'Installation: pip install -r requirements.txt'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/adversarial-robustness-with-nonuniform-perturbations/blob/main/README.md
+  path: README.md
+  blob_sha: 9323c316f76f46bb3c7c85aaf4d50ff3dc19714a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 7cd1b5e8d5e70b621bc9a254b4bd9ef566ae401e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 12222
+    Jupyter Notebook: 5966
+- type: Git tree
+  status: captured
+  sha: 5e0e8b86f7e304c690682c92eac65166152d44ab
+  truncated: false
+- type: source_file
+  path: NonuniformRobustness.py
+  blob_sha: cf6b3615c8f3a763b95f048d88f188c9985314b3
+  retrieved: true

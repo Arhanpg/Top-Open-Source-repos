@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:56:25+00:00
+- Generated: 2026-12-10T13:07:07+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json, lambdas/fabric/package.json
 - Sampled source files: src/index.ts, src/client.ts, src/identity.ts, src/network.ts
 - Git tree state: captured
-- Evidence fingerprint: 5ccda9d15f6ccbff6d3a683ef5f5dc9d9328c6ae39d816879e72bf1cfcd15d6c
+- Evidence fingerprint: 57cb392032c3d2ce151a429dd43dedc1fa5c82a41e517876d193421dc88fff6c
 
 ## Unverified / unknown
 

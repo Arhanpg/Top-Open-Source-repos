@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:10:02+00:00'
+evidence_fingerprint: e22530db786f2f5c39b0d0cc4f021e28657eae0a8d4b83126b70edf8314118fe
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/ac-contactflowapi
+  repository_id: 288821300
+  url: https://github.com/aws-samples/ac-contactflowapi
+  description: This repository provides example of using Amazon Connect contact flow api's to add/update/describe
+    a contact flow in an Amazon Connect instance .
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-29T01:49:25Z'
+  stars: 10
+  readme_url: https://github.com/aws-samples/ac-contactflowapi/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 909c728c50914c4e3855e6e6e6affecdc5964b0b
+  manifest_paths:
+  - website-creator/package.json
+  source_files_inspected:
+  - website-creator/index.js
+  - website-creator/js/connectflows.js
+  - website-creator/website-helper.js
+  repository_tree:
+    status: captured
+    sha: 63505ea6181e254fcd9ff5091290baa24e55d1fb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo shows how you can leverage Amazon Connect api's to manage contact flows.
+  why_used: This repository provides example of using Amazon Connect contact flow api's to add/update/describe a
+    contact flow in an Amazon Connect instance .
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: website-creator/index.js,
+    website-creator/js/connectflows.js, website-creator/website-helper.js'
+  setup_and_usage:
+  - 'Usage: Use sam to build, invoke and deploy the function.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/ac-contactflowapi/blob/master/README.md
+  path: README.md
+  blob_sha: 909c728c50914c4e3855e6e6e6affecdc5964b0b
+  retrieved: true
+- type: manifest
+  path: website-creator/package.json
+  blob_sha: 495181be6d2a2e015539aa1259ae0e9aceae6323
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 36863
+    HTML: 15673
+    CSS: 8479
+- type: Git tree
+  status: captured
+  sha: 63505ea6181e254fcd9ff5091290baa24e55d1fb
+  truncated: false
+- type: source_file
+  path: website-creator/index.js
+  blob_sha: ce312f681f5a74457a45e2d5cf6144f20753ed58
+  retrieved: true
+- type: source_file
+  path: website-creator/js/connectflows.js
+  blob_sha: 7e7c2b80bb42292c8cf6b1d71e05ccf98188756c
+  retrieved: true
+- type: source_file
+  path: website-creator/website-helper.js
+  blob_sha: 41a5199ab18145bb318efa6fa54776b95a4455fc
+  retrieved: true

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T02:58:07+00:00
+- Captured: 2026-12-10T12:26:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,8 +59,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 16,859,586 |
-| PowerShell | 5,740,838 |
+| TypeScript | 17,039,068 |
+| PowerShell | 5,804,061 |
 | JavaScript | 376,565 |
 | C# | 179,922 |
 | HTML | 96,477 |
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3659
-- Forks at capture: 2692
-- Last updated: 2026-11-23T04:17:05Z
-- Last pushed: 2026-11-23T18:07:57Z
+- Stars at capture: 3660
+- Forks at capture: 2702
+- Last updated: 2026-12-03T09:26:23Z
+- Last pushed: 2026-12-04T17:28:43Z
 - Topics: Not supplied
 
 ## Required manual review

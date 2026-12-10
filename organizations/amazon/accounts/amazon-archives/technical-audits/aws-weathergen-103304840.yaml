@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:15:38+00:00'
+evidence_fingerprint: 062e581855057a3a9bdd9cbf355d4711b9e02159ed660a8110d0c45d763a06a6
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-weathergen
+  repository_id: 103304840
+  url: https://github.com/amazon-archives/aws-weathergen
+  description: This software provides a starter kit for users to be able to take a range of data and have this data
+    published on to arbitrary MQTT topics for consumption by any application able to ingest such a stream. This
+    includes AWS IoT.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-08-05T20:18:18Z'
+  stars: 76
+  readme_url: https://github.com/amazon-archives/aws-weathergen/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ec15b37b7dc9f217f2c88a81ffaf804a69295a5e
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/modules/cbuffer.js
+  - lib/modules/cloudWatchLogger.js
+  - lib/modules/gaussian.js
+  - lib/modules/log.js
+  repository_tree:
+    status: captured
+    sha: 76976c5514a16dba8ed74fcd5b0fe0376b6f6b8b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Generating streams of weather data with mqtt is made simple using this application.
+  why_used: This software provides a starter kit for users to be able to take a range of data and have this data
+    published on to arbitrary MQTT topics for consumption by any application able to ingest such a stream. This
+    includes AWS IoT.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Q
+    - aws-iot-device-sdk
+    - aws-sdk
+    - bootstrap
+    - bunyan
+    - bunyan-format
+    - cli
+    - cookie-parser
+    - distributions-normal
+    - forever
+    - forever-monitor
+    - lodash
+    - mosca
+    - nvm-help
+    - q
+    - randgen
+    - randomstring
+    - request
+    - restify
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/modules/cbuffer.js,
+    lib/modules/cloudWatchLogger.js, lib/modules/gaussian.js, lib/modules/log.js'
+  setup_and_usage:
+  - 'Local Installation: - After cloning this repository, the application dependencies must be installed. you can
+    use either NPM or yarn.'
+  - 'Local Installation: npm install or yarn install'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-weathergen/blob/master/README.md
+  path: README.md
+  blob_sha: ec15b37b7dc9f217f2c88a81ffaf804a69295a5e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 708c10e067c0ac9682a0860ad95434ca2d1428e2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 55781
+    Shell: 1078
+- type: Git tree
+  status: captured
+  sha: 76976c5514a16dba8ed74fcd5b0fe0376b6f6b8b
+  truncated: false
+- type: source_file
+  path: lib/modules/cbuffer.js
+  blob_sha: 79339d93a58b2740d6e2ecbdc61bcb2f4e07cd31
+  retrieved: true
+- type: source_file
+  path: lib/modules/cloudWatchLogger.js
+  blob_sha: 714fa4ab5ec1df8913e908e3b0c8135af4943a54
+  retrieved: true
+- type: source_file
+  path: lib/modules/gaussian.js
+  blob_sha: 843aa6fd9c295f8538311b250fc214c2e1ab2a4e
+  retrieved: true
+- type: source_file
+  path: lib/modules/log.js
+  blob_sha: 98b7a171161589dbc07b71523e0c31e2fd97d5cb
+  retrieved: true

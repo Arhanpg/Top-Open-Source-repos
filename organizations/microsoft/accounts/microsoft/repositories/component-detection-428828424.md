@@ -6,7 +6,7 @@
 - Repository: [microsoft/component-detection](https://github.com/microsoft/component-detection)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/component-detection/blob/main/README.md)
-- README blob SHA: 1073aac64f9a168b3ebf77f61d3e66050fbe51ee
+- README blob SHA: f4d8658a4639b19c2a455153f1b9b4a78869df3b
 - README bytes captured: 9468
 - README truncated at capture limit: False
 - Repository ID: 428828424
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T13:55:33+00:00
+- Captured: 2026-12-10T12:49:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 3,900,665 |
+| C# | 3,896,790 |
 | Java | 14,602 |
 | PowerShell | 8,092 |
 | Python | 3,814 |
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 563
-- Forks at capture: 143
-- Last updated: 2026-11-25T05:00:05Z
-- Last pushed: 2026-11-21T01:36:18Z
+- Stars at capture: 565
+- Forks at capture: 145
+- Last updated: 2026-12-06T07:51:13Z
+- Last pushed: 2026-12-02T22:00:16Z
 - Topics: dependencies, package-management, sbom, software-bill-of-materials, software-composition-analysis, static-analysis
 
 ## Required manual review

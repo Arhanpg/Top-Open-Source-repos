@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-module-provider-anthropic](https://github.com/microsoft/amplifier-module-provider-anthropic)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-module-provider-anthropic/blob/main/README.md)
-- README blob SHA: b56c67dd75123486fdc328d0e5b045c04bd03940
-- README bytes captured: 57442
+- README blob SHA: e04292a84b4f5a451ec9af5136a47fad2ef05e62
+- README bytes captured: 60327
 - README truncated at capture limit: False
 - Repository ID: 1072546547
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T06:12:59+00:00
+- Captured: 2026-12-10T11:55:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,601,714 |
+| Python | 1,708,732 |
 | Shell | 11,294 |
 
 ## Build and dependency manifest paths
@@ -103,9 +103,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 3
-- Forks at capture: 15
+- Forks at capture: 16
 - Last updated: 2026-11-11T21:58:56Z
-- Last pushed: 2026-11-23T10:11:42Z
+- Last pushed: 2026-12-03T03:15:28Z
 - Topics: Not supplied
 
 ## Required manual review

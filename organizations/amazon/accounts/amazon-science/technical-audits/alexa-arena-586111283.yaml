@@ -1,0 +1,175 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:09:31+00:00'
+evidence_fingerprint: 874d668a1a9e97e24b3a1277bd625242990ce7ca91daa9b6139cc971dd3d9b00
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/alexa-arena
+  repository_id: 586111283
+  url: https://github.com/amazon-science/alexa-arena
+  description: null
+  default_branch: main
+  license_spdx: LGPL-2.1
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-11T14:53:54Z'
+  stars: 110
+  readme_url: https://github.com/amazon-science/alexa-arena/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5d6d4de14447f978978c62f002f88015509717d2
+  manifest_paths:
+  - modeling/ns_model/requirements.txt
+  - modeling/vision_model/requirements.txt
+  - modeling/vl_model/requirements.txt
+  - web_tool/front-end/package.json
+  source_files_inspected:
+  - web_tool/server.py
+  - web_tool/front-end/src/components/App.jsx
+  - web_tool/front-end/src/components/DropDown.jsx
+  - web_tool/front-end/src/components/PlayConsole.jsx
+  repository_tree:
+    status: captured
+    sha: dd57d351a82f0068de0886ab1ed0cbf64f7f03b9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: '---'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - JavaScript
+    - SCSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cloudscape-design/collection-hooks'
+    - '@cloudscape-design/components'
+    - '@cloudscape-design/design-tokens'
+    - '@cloudscape-design/global-styles'
+    - '@vitejs/plugin-react'
+    - GPUtil
+    - GitPython
+    - Pillow
+    - babel-eslint
+    - boto3
+    - certifi
+    - charset-normalizer
+    - colorama
+    - docopt
+    - dotmap
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-prettier
+    - eslint-plugin-react
+    - etaprogress
+    - filelock
+    - ftfy
+    - gitdb
+    - gtimer
+    - idna
+    - jsonpickle
+    - lmdb
+    - loguru
+    - matplotlib
+    - munch
+    - networkx
+    - numpy
+    - onnx
+    - onnxruntime-gpu
+    - opencv-python
+    - p-tqdm
+    - packaging
+    - pandas
+    - prettier
+    - py-cpuinfo
+    - python-dateutil
+    - pytz
+    - react
+    - react-dom
+    - react-router-dom
+    - regex
+    - requests
+    - revtok
+    - sacred
+    - sass
+    - scikit-video
+    - scipy
+    - six
+    - smmap
+    - termcolor
+    - tqdm
+    - typing_extensions
+    - urllib3
+    - vite
+    - vocab
+    - wrapt
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: web_tool/server.py,
+    web_tool/front-end/src/components/App.jsx, web_tool/front-end/src/components/DropDown.jsx, web_tool/front-end/src/components/PlayConsole.jsx'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/alexa-arena/blob/main/README.md
+  path: README.md
+  blob_sha: 5d6d4de14447f978978c62f002f88015509717d2
+  retrieved: true
+- type: manifest
+  path: modeling/ns_model/requirements.txt
+  blob_sha: 0737cee74f0a801dc35cb29660af75bcc2e2e620
+  retrieved: true
+- type: manifest
+  path: modeling/vision_model/requirements.txt
+  blob_sha: 8fad3eb3a6e9e4a9cff97c9482c8364eb5ea7cb5
+  retrieved: true
+- type: manifest
+  path: modeling/vl_model/requirements.txt
+  blob_sha: 6ff57dd93d4dcfaa57a42160374c13cde20b83b6
+  retrieved: true
+- type: manifest
+  path: web_tool/front-end/package.json
+  blob_sha: d486d3869708b0c2c6d2c948be6224d5c5b47816
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 528729
+    Shell: 10752
+    JavaScript: 10356
+    SCSS: 4712
+    HTML: 478
+- type: Git tree
+  status: captured
+  sha: dd57d351a82f0068de0886ab1ed0cbf64f7f03b9
+  truncated: false
+- type: source_file
+  path: web_tool/server.py
+  blob_sha: 71a751e273a32448b796d45379512d99c322e6e4
+  retrieved: true
+- type: source_file
+  path: web_tool/front-end/src/components/App.jsx
+  blob_sha: e0c6c0cb9ee3efbffa863a0bd7f0cbebd30e674f
+  retrieved: true
+- type: source_file
+  path: web_tool/front-end/src/components/DropDown.jsx
+  blob_sha: a86febc4fd7d473d08d10686383a63b92cc2e1c7
+  retrieved: true
+- type: source_file
+  path: web_tool/front-end/src/components/PlayConsole.jsx
+  blob_sha: e2207536f4d847389c73afd20b5e9e07f1ff5d60
+  retrieved: true

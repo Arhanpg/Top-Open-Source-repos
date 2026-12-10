@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:56:41+00:00
+- Generated: 2026-12-10T12:57:22+00:00
 
 ## Project purpose
 
@@ -64,7 +64,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Ben
 - Manifests: none
 - Sampled source files: Benchmarks/Benchmarks/IOBenchmarks/Benchmarks.swift, Benchmarks/Benchmarks/IOBenchmarks/ExecutorEnqueue.swift, Benchmarks/Benchmarks/IOBenchmarks/FileIO.swift, Benchmarks/Benchmarks/IOBenchmarks/TCPConnect.swift
 - Git tree state: captured
-- Evidence fingerprint: 0cc89218b2812884daa620b34eb632cbdd1d4471c04930baad1cd9bbaf8f234c
+- Evidence fingerprint: 1fc07a0a3e8e614246feb4ad5c7ab79220e2db3c3fe0dfba0e7316467472cb45
 
 ## Unverified / unknown
 

@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:22:11+00:00'
+evidence_fingerprint: 300351866479fa043f1dd174ed6dc95012306c05388e7d429ee3a91c40efaaf6
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/pre-commit-terraform
+  repository_id: 469851851
+  url: https://github.com/aws-ia/pre-commit-terraform
+  description: pre-commit git hooks to take care of Terraform configurations
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2022-03-31T15:37:46Z'
+  stars: 5
+  readme_url: https://github.com/aws-ia/pre-commit-terraform/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f11f95b1be2f06b7a7e973aef67e30544193f91a
+  manifest_paths:
+  - Dockerfile
+  - setup.py
+  - tests/Dockerfile
+  source_files_inspected:
+  - hooks/__init__.py
+  - hooks/_common.sh
+  - hooks/infracost_breakdown.sh
+  - hooks/terraform_docs.sh
+  repository_tree:
+    status: captured
+    sha: 5dc301063d9679b90446cc1b672e0e9cef8ed6d5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Want to contribute? Check open issues and contributing notes.
+  why_used: pre-commit git hooks to take care of Terraform configurations
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hooks/__init__.py,
+    hooks/_common.sh, hooks/infracost_breakdown.sh, hooks/terraform_docs.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/pre-commit-terraform/blob/master/README.md
+  path: README.md
+  blob_sha: f11f95b1be2f06b7a7e973aef67e30544193f91a
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 1848460084e645f816d287dd83edf8b2f04ed4c5
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 2d88425b98a096eecc2fea370ae8485f2fe4387e
+  retrieved: true
+- type: manifest
+  path: tests/Dockerfile
+  blob_sha: ec77d18af3f797591992e25dfa55e3dc453c472b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 65985
+    Dockerfile: 8362
+    Python: 2991
+- type: Git tree
+  status: captured
+  sha: 5dc301063d9679b90446cc1b672e0e9cef8ed6d5
+  truncated: false
+- type: source_file
+  path: hooks/__init__.py
+  blob_sha: ff01067a938b965b28271e2e9b21a2f4cb9780d0
+  retrieved: true
+- type: source_file
+  path: hooks/_common.sh
+  blob_sha: d0f1deda9ef102c45f75bacbf436ec67cb3d393c
+  retrieved: true
+- type: source_file
+  path: hooks/infracost_breakdown.sh
+  blob_sha: 7596a674260647cc0c096900da864c3b94e76514
+  retrieved: true
+- type: source_file
+  path: hooks/terraform_docs.sh
+  blob_sha: 92c514eb39ae6903520ac69f95789a8b48bd44c0
+  retrieved: true

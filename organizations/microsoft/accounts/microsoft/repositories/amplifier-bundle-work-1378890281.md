@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-bundle-work](https://github.com/microsoft/amplifier-bundle-work)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-bundle-work/blob/main/README.md)
-- README blob SHA: 5ff0113925e49c2935f228bcca49d82b7d0652d2
-- README bytes captured: 16673
+- README blob SHA: 1895932ab1bdea126b9e2c97892dbcd923942873
+- README bytes captured: 15796
 - README truncated at capture limit: False
 - Repository ID: 1378890281
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T04:50:47+00:00
+- Captured: 2026-12-10T11:51:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,7 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Amplifier Work
 - Select the bundle
-- UI-use development candidate
+- Computer control belongs to the host
 - Work with Python edit feedback
 - Work + Amplifier development
 - Extend an existing bundle
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 106,905 |
+| Python | 108,382 |
 
 ## Build and dependency manifest paths
 
@@ -76,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 0
-- Forks at capture: 0
+- Forks at capture: 1
 - Last updated: 2026-11-02T22:44:19Z
-- Last pushed: 2026-11-23T17:43:40Z
+- Last pushed: 2026-11-30T03:39:38Z
 - Topics: Not supplied
 
 ## Required manual review

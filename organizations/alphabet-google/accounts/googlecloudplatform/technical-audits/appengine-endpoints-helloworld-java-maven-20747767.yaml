@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:21:38+00:00'
+evidence_fingerprint: ecae24c33879b45a3f8f95cfb41e5893bf454019fad9402315082397ee03fb7b
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-endpoints-helloworld-java-maven
+  repository_id: 20747767
+  url: https://github.com/GoogleCloudPlatform/appengine-endpoints-helloworld-java-maven
+  description: A skeleton application for Google Cloud Endpoints in Java
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-03-03T19:34:07Z'
+  stars: 15
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-endpoints-helloworld-java-maven/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9383beff39dd4f8c2100d784c8703b824f9bd9fc
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/example/helloworld/Bar.java
+  - src/main/java/com/example/helloworld/BarTransformer.java
+  - src/main/java/com/example/helloworld/Constants.java
+  - src/main/java/com/example/helloworld/MyBean.java
+  repository_tree:
+    status: captured
+    sha: 8ae02b7b67d541e56b37ac990fe5502dfaa84678
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: endpoints-skeleton ==================
+  why_used: A skeleton application for Google Cloud Endpoints in Java
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - appengine-api-1.0-sdk
+    - appengine-api-stubs
+    - appengine-endpoints
+    - appengine-maven-plugin
+    - appengine-testing
+    - helloworld
+    - javax.inject
+    - junit
+    - maven-war-plugin
+    - mockito-all
+    - servlet-api
+    - versions-maven-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/example/helloworld/Bar.java,
+    src/main/java/com/example/helloworld/BarTransformer.java, src/main/java/com/example/helloworld/Constants.java,
+    src/main/java/com/example/helloworld/MyBean.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-endpoints-helloworld-java-maven/blob/master/README.md
+  path: README.md
+  blob_sha: 9383beff39dd4f8c2100d784c8703b824f9bd9fc
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 2f253708569230c2671313c56e81f25fb53cc52c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 8923
+- type: Git tree
+  status: captured
+  sha: 8ae02b7b67d541e56b37ac990fe5502dfaa84678
+  truncated: false
+- type: source_file
+  path: src/main/java/com/example/helloworld/Bar.java
+  blob_sha: df4dad666ed550bf8d6f39b487b1a2ba1f508991
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/example/helloworld/BarTransformer.java
+  blob_sha: 2d22b4ed51d686600b330cbc6ec039aee3b025aa
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/example/helloworld/Constants.java
+  blob_sha: ff9f762e240484153498f0671c90cbac4d858e9c
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/example/helloworld/MyBean.java
+  blob_sha: 92aef481cee7b7284960dfe36ab6259fd5ec90b5
+  retrieved: true

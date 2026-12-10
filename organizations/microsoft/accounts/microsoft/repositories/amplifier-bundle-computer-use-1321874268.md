@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T03:14:47+00:00
+- Captured: 2026-12-10T11:49:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,8 +75,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,396,110 |
+| Python | 2,494,489 |
 | PowerShell | 71,332 |
+| JavaScript | 4,967 |
 
 ## Build and dependency manifest paths
 
@@ -84,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - tests/requirements.txt (capture: captured) — dependency clues: amplifier-core, httpx, httpx2, jsonschema, pytest, pytest-asyncio
 - modules/hook-computer-use/pyproject.toml (capture: captured)
-- modules/tool-computer-use/pyproject.toml (capture: captured) — dependency clues: pillow, pyobjc-framework-Cocoa, pyobjc-framework-Quartz, python-xlib, pyyaml
+- modules/tool-computer-use/pyproject.toml (capture: captured) — dependency clues: mcp, pillow, pyobjc-framework-Cocoa, pyobjc-framework-Quartz, python-xlib, pyyaml
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -96,9 +97,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 2
-- Forks at capture: 2
+- Forks at capture: 3
 - Last updated: 2026-11-12T06:10:28Z
-- Last pushed: 2026-11-14T00:24:00Z
+- Last pushed: 2026-11-30T02:18:12Z
 - Topics: Not supplied
 
 ## Required manual review

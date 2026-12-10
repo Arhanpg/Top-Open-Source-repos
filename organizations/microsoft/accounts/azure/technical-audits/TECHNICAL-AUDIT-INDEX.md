@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-09T19:32:41+00:00
+Updated: 2026-12-10T13:22:18+00:00
 
 ## Status counts
 
-- evidence_only: 111
+- evidence_only: 119
 
 ## Repository dossiers
 
@@ -116,7 +116,15 @@ Updated: 2026-12-09T19:32:41+00:00
 | azdatamaker-290825330 | evidence_only | [azdatamaker-290825330.md](azdatamaker-290825330.md) | [azdatamaker-290825330.yaml](azdatamaker-290825330.yaml) |
 | azfilesauthenticator-930796501 | evidence_only | [azfilesauthenticator-930796501.md](azfilesauthenticator-930796501.md) | [azfilesauthenticator-930796501.yaml](azfilesauthenticator-930796501.yaml) |
 | azfilesautovalidator-1250277126 | evidence_only | [azfilesautovalidator-1250277126.md](azfilesautovalidator-1250277126.md) | [azfilesautovalidator-1250277126.yaml](azfilesautovalidator-1250277126.yaml) |
+| azfilessmbmiclient-887494111 | evidence_only | [azfilessmbmiclient-887494111.md](azfilessmbmiclient-887494111.md) | [azfilessmbmiclient-887494111.yaml](azfilessmbmiclient-887494111.yaml) |
+| azloadbalancermigration-539999987 | evidence_only | [azloadbalancermigration-539999987.md](azloadbalancermigration-539999987.md) | [azloadbalancermigration-539999987.yaml](azloadbalancermigration-539999987.yaml) |
+| azmigrate-hydration-435829766 | evidence_only | [azmigrate-hydration-435829766.md](azmigrate-hydration-435829766.md) | [azmigrate-hydration-435829766.yaml](azmigrate-hydration-435829766.yaml) |
+| azmultiprotocolaccess-677055031 | evidence_only | [azmultiprotocolaccess-677055031.md](azmultiprotocolaccess-677055031.md) | [azmultiprotocolaccess-677055031.yaml](azmultiprotocolaccess-677055031.yaml) |
 | aznfs-mount-582305699 | evidence_only | [aznfs-mount-582305699.md](aznfs-mount-582305699.md) | [aznfs-mount-582305699.yaml](aznfs-mount-582305699.yaml) |
+| azops-192940692 | evidence_only | [azops-192940692.md](azops-192940692.md) | [azops-192940692.yaml](azops-192940692.yaml) |
+| azops-accelerator-340073599 | evidence_only | [azops-accelerator-340073599.md](azops-accelerator-340073599.md) | [azops-accelerator-340073599.yaml](azops-accelerator-340073599.yaml) |
+| azops-gitlab-starter-587753333 | evidence_only | [azops-gitlab-starter-587753333.md](azops-gitlab-starter-587753333.md) | [azops-gitlab-starter-587753333.yaml](azops-gitlab-starter-587753333.yaml) |
+| azpolicyfactory-1177597597 | evidence_only | [azpolicyfactory-1177597597.md](azpolicyfactory-1177597597.md) | [azpolicyfactory-1177597597.yaml](azpolicyfactory-1177597597.yaml) |
 | azsmb-mount-1365298701 | evidence_only | [azsmb-mount-1365298701.md](azsmb-mount-1365298701.md) | [azsmb-mount-1365298701.yaml](azsmb-mount-1365298701.yaml) |
 | azverify-1198321564 | evidence_only | [azverify-1198321564.md](azverify-1198321564.md) | [azverify-1198321564.yaml](azverify-1198321564.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |

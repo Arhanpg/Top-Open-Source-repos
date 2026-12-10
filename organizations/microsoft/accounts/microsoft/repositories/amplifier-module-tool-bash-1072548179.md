@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-module-tool-bash](https://github.com/microsoft/amplifier-module-tool-bash)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-module-tool-bash/blob/main/README.md)
-- README blob SHA: 282c5ec5a8be67d468a6258d98bfb9efdc0780d1
-- README bytes captured: 18579
+- README blob SHA: 3b7601aaa562cb3eed1a86ef40d30b526e0160b5
+- README bytes captured: 22211
 - README truncated at capture limit: False
 - Repository ID: 1072548179
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T06:38:11+00:00
+- Captured: 2026-12-10T11:57:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -40,6 +40,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contract
 - Tools Provided
 - `bash`
+- Windows orphan protection
+- Windows command time limits and cancellation
 - Configuration
 - Optional managed process sessions
 - All actions must use the host's ordinary tool dispatcher and approval hooks.
@@ -59,8 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Agent uses bash tool
 - Dependencies
 - Contributing
-- Trademarks
-- Optional operation observer capability
 
 ## README section evidence excerpts
 
@@ -88,7 +88,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 387,200 |
+| Python | 455,356 |
 
 ## Build and dependency manifest paths
 
@@ -106,9 +106,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 2
-- Forks at capture: 5
+- Forks at capture: 6
 - Last updated: 2026-10-22T11:37:08Z
-- Last pushed: 2026-10-28T17:05:26Z
+- Last pushed: 2026-12-02T17:05:02Z
 - Topics: Not supplied
 
 ## Required manual review

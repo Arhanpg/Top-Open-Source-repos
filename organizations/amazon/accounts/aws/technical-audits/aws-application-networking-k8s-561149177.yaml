@@ -1,0 +1,245 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:09:39+00:00'
+evidence_fingerprint: b7fc972f7cf97edd8ff007d38a49427323f281dbec9c057e9ece5d132a773558
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-application-networking-k8s
+  repository_id: 561149177
+  url: https://github.com/aws/aws-application-networking-k8s
+  description: A Kubernetes controller for Amazon VPC Lattice
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T07:07:24Z'
+  stars: 281
+  readme_url: https://github.com/aws/aws-application-networking-k8s/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 74a7dc34fe882498ce3033ea84d74034c6328498
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - requirements.txt
+  - test/go.mod
+  source_files_inspected:
+  - cmd/aws-application-networking-k8s/main.go
+  - pkg/apis/applicationnetworking/v1alpha1/accesslogpolicy_types.go
+  - pkg/apis/applicationnetworking/v1alpha1/authpolicy_types.go
+  - pkg/apis/applicationnetworking/v1alpha1/common.go
+  repository_tree:
+    status: captured
+    sha: d1684b3d5eb7c2edd0f20ac4984426fcd44dc6e6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Amazon VPC Lattice Gateway API Controller is an implementation of the Kubernetes Gateway API. This
+    project is designed to run in a Kubernetes cluster and orchestrates AWS VPC Lattice resources using Kubernetes
+    Custom Resource Definitions like Gateway and HTTPRoute.
+  why_used: A Kubernetes controller for Amazon VPC Lattice
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - Go Template
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Babel
+    - Jinja2
+    - Markdown
+    - MarkupSafe
+    - PyYAML
+    - Pygments
+    - certifi
+    - charset-normalizer
+    - click
+    - colorama
+    - ghp-import
+    - github.com/Masterminds/semver/v3
+    - github.com/Pallinder/go-randomdata
+    - github.com/aws/aws-application-networking-k8s
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/acm
+    - github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs
+    - github.com/aws/aws-sdk-go-v2/service/ec2
+    - github.com/aws/aws-sdk-go-v2/service/firehose
+    - github.com/aws/aws-sdk-go-v2/service/iam
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/checksum
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/internal/s3shared
+    - github.com/aws/aws-sdk-go-v2/service/ram
+    - github.com/aws/aws-sdk-go-v2/service/resourcegroupstaggingapi
+    - github.com/aws/aws-sdk-go-v2/service/route53
+    - github.com/aws/aws-sdk-go-v2/service/s3
+    - github.com/aws/aws-sdk-go-v2/service/signin
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/aws-sdk-go-v2/service/vpclattice
+    - github.com/aws/smithy-go
+    - github.com/beorn7/perks
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch
+    - github.com/evanphx/json-patch/v5
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonname
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/go-task/slim-sprig/v3
+    - github.com/gogo/protobuf
+    - github.com/google/btree
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/google/uuid
+    - github.com/gorilla/websocket
+    - github.com/hashicorp/golang-lru/v2
+    - github.com/imdario/mergo
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/mailru/easyjson
+    - github.com/miekg/dns
+    - github.com/moby/spdystream
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/mxk/go-flowrate
+    - github.com/nxadm/tail
+    - github.com/onsi/ginkgo
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/samber/lo
+    - github.com/sirupsen/logrus
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - github.com/x448/float16
+    - go.uber.org/mock
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - gomodules.xyz/jsonpatch/v2
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - gopkg.in/tomb.v1
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/aws-application-networking-k8s/main.go,
+    pkg/apis/applicationnetworking/v1alpha1/accesslogpolicy_types.go, pkg/apis/applicationnetworking/v1alpha1/authpolicy_types.go,
+    pkg/apis/applicationnetworking/v1alpha1/common.go'
+  setup_and_usage:
+  - 'Getting started: Once you have a good understanding of the API at a higher-level, check out'
+  - 'Getting started: [getting started][getting-started] to install your first Gateway controller and try out'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-application-networking-k8s/blob/main/README.md
+  path: README.md
+  blob_sha: 74a7dc34fe882498ce3033ea84d74034c6328498
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 27e673a9b60453d09930c488079b87fc4d2f2eea
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 4749cef9d784e200d986bb5db88b9b486bee306f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 5469c8280f67180cc183d5beeedea992665db85c
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 1e030940ac7f420d240f05b74ee46da4e7070425
+  retrieved: true
+- type: manifest
+  path: test/go.mod
+  blob_sha: 74c2004a863fca4d55f09cf7b36e1e7228faf2d7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 2492053
+    Shell: 36493
+    Makefile: 10927
+    Go Template: 6476
+    Dockerfile: 1052
+- type: Git tree
+  status: captured
+  sha: d1684b3d5eb7c2edd0f20ac4984426fcd44dc6e6
+  truncated: false
+- type: source_file
+  path: cmd/aws-application-networking-k8s/main.go
+  blob_sha: 45da283f03f020e61dccee6c14a2cb06e80bd228
+  retrieved: true
+- type: source_file
+  path: pkg/apis/applicationnetworking/v1alpha1/accesslogpolicy_types.go
+  blob_sha: 4a479e2099859712b9b6e6ca3365ff768e34a5cf
+  retrieved: true
+- type: source_file
+  path: pkg/apis/applicationnetworking/v1alpha1/authpolicy_types.go
+  blob_sha: ee3c21249ae26eaad213af4b24f00673fed4c0d6
+  retrieved: true
+- type: source_file
+  path: pkg/apis/applicationnetworking/v1alpha1/common.go
+  blob_sha: 4c69f21d9d8161725e812ca2edc8d704ec06c68d
+  retrieved: true

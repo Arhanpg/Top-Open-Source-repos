@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T05:08:08+00:00
+- Captured: 2026-12-10T12:31:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,15 +61,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 36,364,807 |
-| Shell | 1,010,429 |
+| Python | 1,139,289 |
+| Shell | 1,010,783 |
 | C | 399,220 |
 | Emacs Lisp | 311,905 |
 | Roff | 261,805 |
 | Perl | 166,196 |
 | BitBake | 144,347 |
 | HTML | 103,495 |
-| Ruby | 74,065 |
+| Ruby | 60,997 |
 | C++ | 55,082 |
 | Lua | 43,440 |
 | Java | 40,908 |
@@ -83,6 +83,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Go Template | 7,548 |
 | TeX | 4,473 |
 | Vim Script | 4,353 |
+| METAFONT | 3,802 |
 | Dockerfile | 2,541 |
 | sed | 2,264 |
 | OCaml | 1,396 |
@@ -100,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - scripts/batch-triage/Dockerfile (capture: captured)
 - scripts/mcps/requirements.txt (capture: captured) — dependency clues: mcp, python-dotenv
-- base/images/tests/pyproject.toml (capture: captured) — dependency clues: pytest, python-on-whales
+- base/images/tests/pyproject.toml (capture: captured) — dependency clues: pefile, pytest, python-on-whales
 - scripts/ci/ado/requirements.txt (capture: captured) — dependency clues: azure-devops
 - scripts/ci/control-tower/requirements.txt (capture: captured) — dependency clues: azure-identity, requests
 - scripts/ci/pre-commit/requirements.txt (capture: captured) — dependency clues: lychee-bin, pre-commit
@@ -114,10 +115,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 5382
-- Forks at capture: 718
-- Last updated: 2026-11-22T07:08:41Z
-- Last pushed: 2026-11-23T18:54:06Z
+- Stars at capture: 5386
+- Forks at capture: 719
+- Last updated: 2026-12-05T23:35:06Z
+- Last pushed: 2026-12-06T08:00:59Z
 - Topics: Not supplied
 
 ## Required manual review

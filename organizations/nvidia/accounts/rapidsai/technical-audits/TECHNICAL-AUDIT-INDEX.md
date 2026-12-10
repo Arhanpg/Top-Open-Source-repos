@@ -1,10 +1,10 @@
 # Technical audits — rapidsai
 
-Updated: 2026-12-09T19:32:40+00:00
+Updated: 2026-12-10T13:22:31+00:00
 
 ## Status counts
 
-- evidence_only: 103
+- evidence_only: 111
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -115,3 +115,11 @@ Updated: 2026-12-09T19:32:40+00:00
 | rapids-triton-pca-example-436324416 | evidence_only | [rapids-triton-pca-example-436324416.md](rapids-triton-pca-example-436324416.md) | [rapids-triton-pca-example-436324416.yaml](rapids-triton-pca-example-436324416.yaml) |
 | rapids-triton-template-402166678 | evidence_only | [rapids-triton-template-402166678.md](rapids-triton-template-402166678.md) | [rapids-triton-template-402166678.yaml](rapids-triton-template-402166678.yaml) |
 | rapidsmpf-892685865 | evidence_only | [rapidsmpf-892685865.md](rapidsmpf-892685865.md) | [rapidsmpf-892685865.yaml](rapidsmpf-892685865.yaml) |
+| ray-rapids-899102111 | evidence_only | [ray-rapids-899102111.md](ray-rapids-899102111.md) | [ray-rapids-899102111.yaml](ray-rapids-899102111.yaml) |
+| rmm-160453496 | evidence_only | [rmm-160453496.md](rmm-160453496.md) | [rmm-160453496.yaml](rmm-160453496.yaml) |
+| rmm-test-20260127-123442-1143569006 | evidence_only | [rmm-test-20260127-123442-1143569006.md](rmm-test-20260127-123442-1143569006.md) | [rmm-test-20260127-123442-1143569006.yaml](rmm-test-20260127-123442-1143569006.yaml) |
+| roc-449763738 | evidence_only | [roc-449763738.md](roc-449763738.md) | [roc-449763738.yaml](roc-449763738.yaml) |
+| rvc-435903405 | evidence_only | [rvc-435903405.md](rvc-435903405.md) | [rvc-435903405.yaml](rvc-435903405.yaml) |
+| sccache-1008625734 | evidence_only | [sccache-1008625734.md](sccache-1008625734.md) | [sccache-1008625734.yaml](sccache-1008625734.yaml) |
+| scikit-learn-nv-597093512 | evidence_only | [scikit-learn-nv-597093512.md](scikit-learn-nv-597093512.md) | [scikit-learn-nv-597093512.yaml](scikit-learn-nv-597093512.yaml) |
+| shared-actions-700964337 | evidence_only | [shared-actions-700964337.md](shared-actions-700964337.md) | [shared-actions-700964337.yaml](shared-actions-700964337.yaml) |

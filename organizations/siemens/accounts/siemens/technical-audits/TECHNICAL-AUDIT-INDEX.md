@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-09T19:32:37+00:00
+Updated: 2026-12-10T13:22:36+00:00
 
 ## Status counts
 
-- evidence_only: 98
+- evidence_only: 106
 - insufficient_evidence: 2
 - manual_reviewed: 2
 
@@ -99,9 +99,17 @@ Updated: 2026-12-09T19:32:37+00:00
 | ix-blazor-601922018 | evidence_only | [ix-blazor-601922018.md](ix-blazor-601922018.md) | [ix-blazor-601922018.yaml](ix-blazor-601922018.yaml) |
 | ix-docs-538633376 | evidence_only | [ix-docs-538633376.md](ix-docs-538633376.md) | [ix-docs-538633376.yaml](ix-docs-538633376.yaml) |
 | ix-icons-538633364 | evidence_only | [ix-icons-538633364.md](ix-icons-538633364.md) | [ix-icons-538633364.yaml](ix-icons-538633364.yaml) |
+| ix-starter-704223356 | evidence_only | [ix-starter-704223356.md](ix-starter-704223356.md) | [ix-starter-704223356.yaml](ix-starter-704223356.yaml) |
+| jailhouse-13720762 | evidence_only | [jailhouse-13720762.md](jailhouse-13720762.md) | [jailhouse-13720762.yaml](jailhouse-13720762.yaml) |
+| jailhouse-images-120919008 | evidence_only | [jailhouse-images-120919008.md](jailhouse-images-120919008.md) | [jailhouse-images-120919008.yaml](jailhouse-images-120919008.yaml) |
 | jminizinc-59981531 | evidence_only | [jminizinc-59981531.md](jminizinc-59981531.md) | [jminizinc-59981531.yaml](jminizinc-59981531.yaml) |
+| jquery-ui-12669622 | evidence_only | [jquery-ui-12669622.md](jquery-ui-12669622.md) | [jquery-ui-12669622.yaml](jquery-ui-12669622.yaml) |
+| k3-rti-wdt-274060880 | evidence_only | [k3-rti-wdt-274060880.md](k3-rti-wdt-274060880.md) | [k3-rti-wdt-274060880.yaml](k3-rti-wdt-274060880.yaml) |
+| kaniko-334956616 | evidence_only | [kaniko-334956616.md](kaniko-334956616.md) | [kaniko-334956616.yaml](kaniko-334956616.yaml) |
+| kas-94209109 | evidence_only | [kas-94209109.md](kas-94209109.md) | [kas-94209109.yaml](kas-94209109.yaml) |
 | keyboard-2222018 | evidence_only | [keyboard-2222018.md](keyboard-2222018.md) | [keyboard-2222018.yaml](keyboard-2222018.yaml) |
 | large-scale-discovery-333108553 | evidence_only | [large-scale-discovery-333108553.md](large-scale-discovery-333108553.md) | [large-scale-discovery-333108553.yaml](large-scale-discovery-333108553.yaml) |
+| libconnman-qt-6683811 | evidence_only | [libconnman-qt-6683811.md](libconnman-qt-6683811.md) | [libconnman-qt-6683811.yaml](libconnman-qt-6683811.yaml) |
 | licensedb-751958497 | evidence_only | [licensedb-751958497.md](licensedb-751958497.md) | [licensedb-751958497.yaml](licensedb-751958497.yaml) |
 | lightweightcmpra-305635143 | evidence_only | [lightweightcmpra-305635143.md](lightweightcmpra-305635143.md) | [lightweightcmpra-305635143.yaml](lightweightcmpra-305635143.yaml) |
 | m-fit-87358330 | evidence_only | [m-fit-87358330.md](m-fit-87358330.md) | [m-fit-87358330.yaml](m-fit-87358330.yaml) |

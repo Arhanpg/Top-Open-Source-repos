@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-09T19:32:48+00:00
+Updated: 2026-12-10T13:22:20+00:00
 
 ## Status counts
 
-- evidence_only: 105
+- evidence_only: 114
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -91,6 +91,15 @@ Updated: 2026-12-09T19:32:48+00:00
 | appengine-cloudsql-native-mysql-datanucleus-jpa-demo-java-11293957 | evidence_only | [appengine-cloudsql-native-mysql-datanucleus-jpa-demo-java-11293957.md](appengine-cloudsql-native-mysql-datanucleus-jpa-demo-java-11293957.md) | [appengine-cloudsql-native-mysql-datanucleus-jpa-demo-java-11293957.yaml](appengine-cloudsql-native-mysql-datanucleus-jpa-demo-java-11293957.yaml) |
 | appengine-cloudsql-native-mysql-eclipselink-jpa-demo-java-11293964 | evidence_only | [appengine-cloudsql-native-mysql-eclipselink-jpa-demo-java-11293964.md](appengine-cloudsql-native-mysql-eclipselink-jpa-demo-java-11293964.md) | [appengine-cloudsql-native-mysql-eclipselink-jpa-demo-java-11293964.yaml](appengine-cloudsql-native-mysql-eclipselink-jpa-demo-java-11293964.yaml) |
 | appengine-cloudsql-native-mysql-hibernate-jpa-demo-java-11292311 | evidence_only | [appengine-cloudsql-native-mysql-hibernate-jpa-demo-java-11292311.md](appengine-cloudsql-native-mysql-hibernate-jpa-demo-java-11292311.md) | [appengine-cloudsql-native-mysql-hibernate-jpa-demo-java-11292311.yaml](appengine-cloudsql-native-mysql-hibernate-jpa-demo-java-11292311.yaml) |
+| appengine-cloudsql-native-mysql-jdbc-demo-java-11267835 | evidence_only | [appengine-cloudsql-native-mysql-jdbc-demo-java-11267835.md](appengine-cloudsql-native-mysql-jdbc-demo-java-11267835.md) | [appengine-cloudsql-native-mysql-jdbc-demo-java-11267835.yaml](appengine-cloudsql-native-mysql-jdbc-demo-java-11267835.yaml) |
+| appengine-config-transformer-38122146 | evidence_only | [appengine-config-transformer-38122146.md](appengine-config-transformer-38122146.md) | [appengine-config-transformer-38122146.yaml](appengine-config-transformer-38122146.yaml) |
+| appengine-custom-runtimes-samples-50942456 | evidence_only | [appengine-custom-runtimes-samples-50942456.md](appengine-custom-runtimes-samples-50942456.md) | [appengine-custom-runtimes-samples-50942456.yaml](appengine-custom-runtimes-samples-50942456.yaml) |
+| appengine-dart-todos-31234045 | evidence_only | [appengine-dart-todos-31234045.md](appengine-dart-todos-31234045.md) | [appengine-dart-todos-31234045.yaml](appengine-dart-todos-31234045.yaml) |
+| appengine-django-skeleton-14054606 | evidence_only | [appengine-django-skeleton-14054606.md](appengine-django-skeleton-14054606.md) | [appengine-django-skeleton-14054606.yaml](appengine-django-skeleton-14054606.yaml) |
+| appengine-enable-remote-api-python-7654789 | evidence_only | [appengine-enable-remote-api-python-7654789.md](appengine-enable-remote-api-python-7654789.md) | [appengine-enable-remote-api-python-7654789.yaml](appengine-enable-remote-api-python-7654789.yaml) |
+| appengine-endpoints-helloendpoints-ios-12251344 | evidence_only | [appengine-endpoints-helloendpoints-ios-12251344.md](appengine-endpoints-helloendpoints-ios-12251344.md) | [appengine-endpoints-helloendpoints-ios-12251344.yaml](appengine-endpoints-helloendpoints-ios-12251344.yaml) |
+| appengine-endpoints-helloendpoints-java-maven-10251075 | evidence_only | [appengine-endpoints-helloendpoints-java-maven-10251075.md](appengine-endpoints-helloendpoints-java-maven-10251075.md) | [appengine-endpoints-helloendpoints-java-maven-10251075.yaml](appengine-endpoints-helloendpoints-java-maven-10251075.yaml) |
+| appengine-endpoints-helloworld-java-maven-20747767 | evidence_only | [appengine-endpoints-helloworld-java-maven-20747767.md](appengine-endpoints-helloworld-java-maven-20747767.md) | [appengine-endpoints-helloworld-java-maven-20747767.yaml](appengine-endpoints-helloworld-java-maven-20747767.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |
 | bq-otel-exporter-1438789232 | evidence_only | [bq-otel-exporter-1438789232.md](bq-otel-exporter-1438789232.md) | [bq-otel-exporter-1438789232.yaml](bq-otel-exporter-1438789232.yaml) |

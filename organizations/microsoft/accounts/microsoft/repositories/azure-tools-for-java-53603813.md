@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T04:10:08+00:00
+- Captured: 2026-12-10T12:29:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 9,880,890 |
+| Java | 9,882,455 |
 | Kotlin | 824,684 |
 | JavaScript | 281,098 |
 | Gherkin | 113,024 |
@@ -94,9 +94,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 263
-- Forks at capture: 187
+- Forks at capture: 188
 - Last updated: 2026-11-02T02:09:15Z
-- Last pushed: 2026-11-02T02:23:27Z
+- Last pushed: 2026-12-03T01:25:47Z
 - Topics: Not supplied
 
 ## Required manual review

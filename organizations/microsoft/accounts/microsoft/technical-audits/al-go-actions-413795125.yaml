@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-03T14:28:35+00:00'
-evidence_fingerprint: 72eb66ddca6353c3a4dc68561f76d53bd95d64e2e45c001ecc51c1cdb03020b7
+generated_at: '2026-12-10T13:20:26+00:00'
+evidence_fingerprint: 7bfa2a4081c5afc6cc1d6eff5b7f6cffdc414b464925876856020f51bbaaeb8b
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -32,7 +32,9 @@ analysis:
   why_used: This repository contains a set of GitHub actions used by the AL-Go for GitHub templates.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - PowerShell
+    - AL
     frameworks_and_libraries: []
     dependencies:
     - '@github/copilot'
@@ -60,7 +62,9 @@ evidence_sources:
   blob_sha: a9eeb0efaae342ae43695ce57434957c0c8c0794
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    PowerShell: 1173151
+    AL: 959
 - type: Git tree
   status: captured
   sha: e0084ba14d3ebad710009a139d000a1312363052

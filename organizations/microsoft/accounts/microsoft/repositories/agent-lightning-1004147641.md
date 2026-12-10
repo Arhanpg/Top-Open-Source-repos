@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T22:33:38+00:00
+- Captured: 2026-12-10T11:29:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 402,874 |
+| Python | 405,965 |
 | Shell | 4,532 |
 
 ## Build and dependency manifest paths
@@ -91,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 18996
-- Forks at capture: 1726
-- Last updated: 2026-11-23T14:41:24Z
-- Last pushed: 2026-11-12T03:27:22Z
+- Stars at capture: 19033
+- Forks at capture: 1738
+- Last updated: 2026-12-06T08:57:34Z
+- Last pushed: 2026-11-26T06:47:45Z
 - Topics: agent, agentic-ai, llm, mlops, reinforcement-learning
 
 ## Required manual review

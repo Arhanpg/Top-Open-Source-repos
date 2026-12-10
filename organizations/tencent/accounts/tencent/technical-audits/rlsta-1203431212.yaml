@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:08:59+00:00'
+evidence_fingerprint: 32fab952c15866440420b76bdf138c6c6502dd1229b870512d24f5c6a1014786
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/RLSTA
+  repository_id: 1203431212
+  url: https://github.com/Tencent/RLSTA
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-07T03:18:05Z'
+  stars: 2
+  readme_url: https://github.com/Tencent/RLSTA/blob/main/README.md
+  readme_path: README.md
+  readme_sha: af8f27eb4ac3016a403f69e4d319f372664c1077
+  manifest_paths: []
+  source_files_inspected:
+  - conversation_simulator/__init__.py
+  - conversation_simulator/base.py
+  - conversation_simulator/llm_simulator.py
+  - conversation_simulator/mt_add.py
+  repository_tree:
+    status: captured
+    sha: bc79832cecf27d89db36f9be00180c95089eb243
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A generalizable training framework designed to break *Contextual Inertia* in multi-turn LLM interactions.
+    RLSTA leverages the model's superior single-turn capabilities as internal reward signals, applicable to diverse
+    interaction scenarios including both incremental information addition (**MT-Add**) and error correction (**MT-Refine**).
+  why_used: A generalizable training framework designed to break *Contextual Inertia* in multi-turn LLM interactions.
+    RLSTA leverages the model's superior single-turn capabilities as internal reward signals, applicable to diverse
+    interaction scenarios including both incremental information addition (**MT-Add**) and error correction (**MT-Refine**).
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: conversation_simulator/__init__.py,
+    conversation_simulator/base.py, conversation_simulator/llm_simulator.py, conversation_simulator/mt_add.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/RLSTA/blob/main/README.md
+  path: README.md
+  blob_sha: af8f27eb4ac3016a403f69e4d319f372664c1077
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 303713
+    Shell: 26065
+- type: Git tree
+  status: captured
+  sha: bc79832cecf27d89db36f9be00180c95089eb243
+  truncated: false
+- type: source_file
+  path: conversation_simulator/__init__.py
+  blob_sha: c7fcae56b0248c1b0ee1a530779a35b85b56cc2b
+  retrieved: true
+- type: source_file
+  path: conversation_simulator/base.py
+  blob_sha: c3ab76857ebc2303a4e0e4c13d2a109433b6c8ca
+  retrieved: true
+- type: source_file
+  path: conversation_simulator/llm_simulator.py
+  blob_sha: c8c0537863be8a70e66f84f7106e1f080c951604
+  retrieved: true
+- type: source_file
+  path: conversation_simulator/mt_add.py
+  blob_sha: 26d412bdfbb479042f5d41fc5c01392f8131b088
+  retrieved: true

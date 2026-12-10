@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-09T19:32:36+00:00
+Updated: 2026-12-10T13:22:34+00:00
 
 ## Status counts
 
-- evidence_only: 98
+- evidence_only: 106
 
 ## Repository dossiers
 
@@ -76,7 +76,15 @@ Updated: 2026-12-09T19:32:36+00:00
 | cssparser-277650086 | evidence_only | [cssparser-277650086.md](cssparser-277650086.md) | [cssparser-277650086.yaml](cssparser-277650086.yaml) |
 | datagridextensions-61982799 | evidence_only | [datagridextensions-61982799.md](datagridextensions-61982799.md) | [datagridextensions-61982799.yaml](datagridextensions-61982799.yaml) |
 | datalab-319806503 | evidence_only | [datalab-319806503.md](datalab-319806503.md) | [datalab-319806503.yaml](datalab-319806503.yaml) |
+| deployment-tools-273029276 | evidence_only | [deployment-tools-273029276.md](deployment-tools-273029276.md) | [deployment-tools-273029276.yaml](deployment-tools-273029276.yaml) |
+| designs-87844614 | evidence_only | [designs-87844614.md](designs-87844614.md) | [designs-87844614.yaml](designs-87844614.yaml) |
+| dev-proxy-534755927 | evidence_only | [dev-proxy-534755927.md](dev-proxy-534755927.md) | [dev-proxy-534755927.yaml](dev-proxy-534755927.yaml) |
+| diagnostics-126257942 | evidence_only | [diagnostics-126257942.md](diagnostics-126257942.md) | [diagnostics-126257942.yaml](diagnostics-126257942.yaml) |
+| dnceng-630222392 | evidence_only | [dnceng-630222392.md](dnceng-630222392.md) | [dnceng-630222392.yaml](dnceng-630222392.yaml) |
+| dnceng-shared-630217768 | evidence_only | [dnceng-shared-630217768.md](dnceng-shared-630217768.md) | [dnceng-shared-630217768.yaml](dnceng-shared-630217768.yaml) |
+| docfx-38007053 | evidence_only | [docfx-38007053.md](docfx-38007053.md) | [docfx-38007053.yaml](docfx-38007053.yaml) |
 | docker-dotnet-23337905 | evidence_only | [docker-dotnet-23337905.md](docker-dotnet-23337905.md) | [docker-dotnet-23337905.yaml](docker-dotnet-23337905.yaml) |
+| docker-tools-89951797 | evidence_only | [docker-tools-89951797.md](docker-tools-89951797.md) | [docker-tools-89951797.yaml](docker-tools-89951797.yaml) |
 | entityframework-apidocs-69378996 | evidence_only | [entityframework-apidocs-69378996.md](entityframework-apidocs-69378996.md) | [entityframework-apidocs-69378996.yaml](entityframework-apidocs-69378996.yaml) |
 | entityframework-docs-36473762 | evidence_only | [entityframework-docs-36473762.md](entityframework-docs-36473762.md) | [entityframework-docs-36473762.yaml](entityframework-docs-36473762.yaml) |
 | github-596679563 | evidence_only | [github-596679563.md](github-596679563.md) | [github-596679563.yaml](github-596679563.yaml) |

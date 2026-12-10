@@ -6,8 +6,8 @@
 - Repository: [microsoft/azure-solution-hub](https://github.com/microsoft/azure-solution-hub)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/azure-solution-hub/blob/main/README.md)
-- README blob SHA: 9db0075ec6f72a492a8d1759bd052304ebebc0bc
-- README bytes captured: 11945
+- README blob SHA: 4760b53c444fd8301d63c767ae35597d99d9a96d
+- README bytes captured: 15576
 - README truncated at capture limit: False
 - Repository ID: 1259023506
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T03:44:05+00:00
+- Captured: 2026-12-10T12:28:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -44,6 +44,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - AI & 데이터
 - 새 워크샵 제목 (배지1 / 배지2)
 - 폴더형 워크샵 제목 (배지)
+- 태그 분류와 등록자 입력 최소화
 - 신규 기능 업데이트 (자동)
 - 로컬에서 미리보기
 - 방법 1: 라이브 리로드 (파일 저장 시 자동 새로고침)
@@ -67,14 +68,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 43,663 |
-| HTML | 390 |
+| HTML | 2,908,513 |
+| JavaScript | 301,933 |
+| Python | 290,262 |
+| PowerShell | 3,701 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - package.json (capture: captured) — dependency clues: @xmldom/xmldom, js-yaml, marked
+- skills/deep-navy-html-to-pptx/package.json (capture: captured) — dependency clues: playwright, pptxgenjs, sharp
+- skills/deep-navy-html-to-pptx/requirements.txt (capture: captured) — dependency clues: lxml
+- skills/deep-navy-md-to-html/package.json (capture: captured) — dependency clues: playwright
+- skills/deep-navy-md-to-pptx/package.json (capture: captured) — dependency clues: playwright, pptxgenjs, sharp
+- skills/deep-navy-md-to-pptx/requirements.txt (capture: captured) — dependency clues: lxml
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -86,9 +94,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 2
-- Forks at capture: 5
-- Last updated: 2026-11-11T22:09:47Z
-- Last pushed: 2026-11-22T21:01:35Z
+- Forks at capture: 7
+- Last updated: 2026-12-03T08:18:34Z
+- Last pushed: 2026-12-05T21:01:45Z
 - Topics: Not supplied
 
 ## Required manual review

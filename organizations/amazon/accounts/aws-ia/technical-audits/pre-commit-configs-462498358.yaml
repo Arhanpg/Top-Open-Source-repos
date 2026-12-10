@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:16:02+00:00'
+evidence_fingerprint: bd69a4a4a23315fe9697623a7959c0e741f1e5df59978372022a14977ac3e09b
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/pre-commit-configs
+  repository_id: 462498358
+  url: https://github.com/aws-ia/pre-commit-configs
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-13T21:34:59Z'
+  stars: 12
+  readme_url: https://github.com/aws-ia/pre-commit-configs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1be9543c9548591dace4279863f6fb7cb831fb4b
+  manifest_paths: []
+  source_files_inspected:
+  - hooks/hook-wrapper.sh
+  repository_tree:
+    status: captured
+    sha: 9819e482e89f21e80932d71ad2eac205289f5b6a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo serves as a centralized place to define pre-commit hooks in-use across AWS-IA repositories.
+    The primary mission of this project is to serve the needs of repositories with-in this org.
+  why_used: This repo serves as a centralized place to define pre-commit hooks in-use across AWS-IA repositories.
+    The primary mission of this project is to serve the needs of repositories with-in this org.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hooks/hook-wrapper.sh'
+  setup_and_usage:
+  - 'Installation: .pre-commit-config.yaml'
+  - 'Installation: minimum_pre_commit_version: "2.6.0"'
+  - 'Installation: repo: https://github.com/aws-ia/pre-commit-hooks'
+  - 'Installation: - id: aws-ia-meta-hook'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/pre-commit-configs/blob/main/README.md
+  path: README.md
+  blob_sha: 1be9543c9548591dace4279863f6fb7cb831fb4b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 1191
+    Shell: 206
+- type: Git tree
+  status: captured
+  sha: 9819e482e89f21e80932d71ad2eac205289f5b6a
+  truncated: false
+- type: source_file
+  path: hooks/hook-wrapper.sh
+  blob_sha: 2eba326255558098ae6c8e23e78fb0e3046ec50d
+  retrieved: true

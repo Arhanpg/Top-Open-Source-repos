@@ -1,0 +1,226 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T12:58:03+00:00'
+evidence_fingerprint: dd9df517a22d3446b314b838b29ad3db870c21804e7372a7d441282a6bd74767
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NeMo-Retriever
+  repository_id: 846145923
+  url: https://github.com/NVIDIA/NeMo-Retriever
+  description: NeMo Retriever Library is a scalable, performance-oriented document content and metadata extraction
+    microservice. NeMo Retriever Library uses specialized NVIDIA NIM microservices to find, contextualize, and extract
+    text, tables, charts and images that you can use in downstream generative applications.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-06T06:45:43Z'
+  stars: 3016
+  readme_url: https://github.com/NVIDIA/NeMo-Retriever/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8d686a578f77fa199af130f71054068093803548
+  manifest_paths:
+  - Dockerfile
+  - .devcontainer/Dockerfile
+  - docs/Makefile
+  - docs/requirements.txt
+  - nemo_retriever/pyproject.toml
+  - retrieval-bench/pyproject.toml
+  source_files_inspected:
+  - nemo_retriever/src/nemo_retriever/__main__.py
+  - nemo_retriever/src/nemo_retriever/cli/ingest/app.py
+  - nemo_retriever/src/nemo_retriever/cli/main.py
+  - nemo_retriever/src/nemo_retriever/cli/query/app.py
+  repository_tree:
+    status: captured
+    sha: 8ffd85100ecc39c3d733b94c0314681016880123
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2024, NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier:
+    Apache-2.0 -->'
+  why_used: NeMo Retriever Library is a scalable, performance-oriented document content and metadata extraction
+    microservice. NeMo Retriever Library uses specialized NVIDIA NIM microservices to find, contextualize, and extract
+    text, tables, charts and images that you can use in downstream generative applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - Go Template
+    - Jinja
+    - Shell
+    - Dockerfile
+    - Standard ML
+    - HTML
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - PyStemmer
+    - aiofiles
+    - autodoc_pydantic
+    - backoff
+    - bm25s
+    - click
+    - datasets
+    - debugpy
+    - fastapi
+    - fastmcp
+    - ffmpeg-python
+    - filelock
+    - fsspec
+    - httpx
+    - huggingface-hub
+    - jinja2
+    - lancedb
+    - langchain-nvidia-ai-endpoints
+    - litellm
+    - make
+    - markitdown
+    - mike
+    - mkdocs
+    - mkdocs-gen-files
+    - mkdocs-include-dir-to-nav
+    - mkdocs-jupyter
+    - mkdocs-literate-nav
+    - mkdocs-macros-plugin
+    - mkdocs-material
+    - mkdocs-minify-plugin
+    - mkdocs-redirects
+    - mkdocs-site-urls
+    - mkdocstrings
+    - myst-parser
+    - nltk
+    - numpy
+    - nvidia-riva-client
+    - nvidia-sphinx-theme
+    - nvtx
+    - opentelemetry-api
+    - opentelemetry-exporter-otlp-proto-grpc
+    - opentelemetry-sdk
+    - pandas
+    - pillow
+    - prometheus-fastapi-instrumentator
+    - pydantic
+    - pylance
+    - pymdown-extensions
+    - pypdfium2
+    - python-dotenv
+    - python-multipart
+    - pytrec_eval
+    - pyyaml
+    - ray
+    - requests
+    - rich
+    - s3fs
+    - sphinx
+    - sphinx-markdown-builder
+    - sphinx-rtd-theme
+    - swagger-plugin-for-sphinx
+    - tokenizers
+    - torch
+    - torchvision
+    - tqdm
+    - transformers
+    - typer
+    - universal-pathlib
+    - urllib3
+    - uvicorn
+    - vidore-benchmark
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nemo_retriever/src/nemo_retriever/__main__.py,
+    nemo_retriever/src/nemo_retriever/cli/ingest/app.py, nemo_retriever/src/nemo_retriever/cli/main.py, nemo_retriever/src/nemo_retriever/cli/query/app.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security Considerations: - NeMo Retriever Extraction doesn''t generate any code that may require sandboxing.'
+  - 'Security Considerations: - NeMo Retriever Extraction is shared as a reference and is provided "as is". The
+    security in the production environment is the responsibility of the end users deploying it. When deploying in
+    a production environment, please have security experts review any potential risks and threats; define the trust
+    boundaries, implement logging and monitoring c'
+  - 'Security Considerations: - A frontend that handles AuthN & AuthZ should be in place as missing AuthN & AuthZ
+    could provide ungated access to customer models if directly exposed to e.g. the internet, resulting in either
+    cost to the customer, resource exhaustion, or denial of service.'
+  - 'Security Considerations: - NeMo Retriever Extraction doesn''t require any privileged access to the system.'
+  - 'Security Considerations: - The end users are responsible for ensuring the availability of their deployment.'
+  - 'Security Considerations: - The end users are responsible for building the container images and keeping them
+    up to date.'
+  - 'Security Considerations: - The end users are responsible for ensuring that OSS packages used by the developer
+    blueprint are current.'
+  - 'Security Considerations: - The logs from nginx proxy, backend, and demo app are printed to standard out. They
+    can include input prompts and output completions for development purposes. The end users are advised to handle
+    logging securely and avoid information leakage for production use cases.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NeMo-Retriever/blob/main/README.md
+  path: README.md
+  blob_sha: 8d686a578f77fa199af130f71054068093803548
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: fc48ca9ccfdda3a8af64ce028ffd9034b09cd228
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 90f485711e2191af77ddf74d7e6138e029031bc5
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d8dc4c63804fef2c7278865a157aea21fd2b4a9c
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: adad4c0a79e2e1c29d49a8a38c0c3e56b17404ca
+  retrieved: true
+- type: manifest
+  path: nemo_retriever/pyproject.toml
+  blob_sha: e6671bdffe31bd3994e3d3ff71159dabf53dc0ff
+  retrieved: true
+- type: manifest
+  path: retrieval-bench/pyproject.toml
+  blob_sha: 3e6f81a072a17e742c8638c0c1ab4a5277f06776
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 7526049
+    JavaScript: 54461
+    Go Template: 34500
+    Jinja: 33598
+    Shell: 13137
+    Dockerfile: 12114
+    Standard ML: 9174
+    HTML: 8034
+    Jupyter Notebook: 5030
+- type: Git tree
+  status: captured
+  sha: 8ffd85100ecc39c3d733b94c0314681016880123
+  truncated: false
+- type: source_file
+  path: nemo_retriever/src/nemo_retriever/__main__.py
+  blob_sha: d5ddeac8eab9af49e16eb52ee66d06b8bd1a77ab
+  retrieved: true
+- type: source_file
+  path: nemo_retriever/src/nemo_retriever/cli/ingest/app.py
+  blob_sha: 6d4b066d9445f29b30aac42311421e65a315ec22
+  retrieved: true
+- type: source_file
+  path: nemo_retriever/src/nemo_retriever/cli/main.py
+  blob_sha: 74d65073c082836957d82828147a4bd2c380c417
+  retrieved: true
+- type: source_file
+  path: nemo_retriever/src/nemo_retriever/cli/query/app.py
+  blob_sha: 9468c65e42c1b21b954f29290a3c160a91b92ce6
+  retrieved: true

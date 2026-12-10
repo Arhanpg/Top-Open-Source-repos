@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:04:51+00:00'
+evidence_fingerprint: c38169cd5c24af0d1df50005a1155b275a6fee3d37324ef4be09a0952772d8bb
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/rmm-test-20260127-123442
+  repository_id: 1143569006
+  url: https://github.com/rapidsai/rmm-test-20260127-123442
+  description: Test clone of rapidsai/rmm - SAFE TO DELETE
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-27T18:36:32Z'
+  stars: 0
+  readme_url: https://github.com/rapidsai/rmm-test-20260127-123442/blob/main/README.md
+  readme_path: README.md
+  readme_sha: faef5b22f2389668551e0ecaaeb236b01e82bc9a
+  manifest_paths:
+  - pyproject.toml
+  - .devcontainer/Dockerfile
+  - cpp/CMakeLists.txt
+  - docs/Makefile
+  - cpp/benchmarks/CMakeLists.txt
+  - cpp/tests/CMakeLists.txt
+  source_files_inspected:
+  - cpp/src/aligned.cpp
+  - cpp/src/cuda_device.cpp
+  - cpp/src/cuda_stream.cpp
+  - cpp/src/cuda_stream_pool.cpp
+  repository_tree:
+    status: captured
+    sha: 506915eca7f42a20d82bcb08bbee905cd5298579
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**NOTE:** For the latest stable README.md ensure you are on the main branch.'
+  why_used: Test clone of rapidsai/rmm - SAFE TO DELETE
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Cython
+    - Cuda
+    - CMake
+    - Shell
+    - HTML
+    - C
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cpp/src/aligned.cpp,
+    cpp/src/cuda_device.cpp, cpp/src/cuda_stream.cpp, cpp/src/cuda_stream_pool.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/rmm-test-20260127-123442/blob/main/README.md
+  path: README.md
+  blob_sha: faef5b22f2389668551e0ecaaeb236b01e82bc9a
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 79cc29f12315d9514092112a7ffa44f7b10ee3cc
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 2253e6271d54054480c6c88ae9dce3cc15ae240f
+  retrieved: true
+- type: manifest
+  path: cpp/CMakeLists.txt
+  blob_sha: 6063ebd070422211594fb34e1910026f94f14ccc
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 4c6a7f0e43a0d0a4f0ca2712f3055ba36d93e07d
+  retrieved: true
+- type: manifest
+  path: cpp/benchmarks/CMakeLists.txt
+  blob_sha: 8aa50055dc8573735ad4d0b2de4c94ff2de4da7e
+  retrieved: true
+- type: manifest
+  path: cpp/tests/CMakeLists.txt
+  blob_sha: 0d0f5eaa1040ab7bde57fdaf77cf9434c2502a5c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 792067
+    Python: 119687
+    Cython: 101465
+    Cuda: 44228
+    CMake: 34762
+    Shell: 34575
+    HTML: 2352
+    C: 1649
+    Dockerfile: 1368
+- type: Git tree
+  status: captured
+  sha: 506915eca7f42a20d82bcb08bbee905cd5298579
+  truncated: false
+- type: source_file
+  path: cpp/src/aligned.cpp
+  blob_sha: 9c67d4f21764164e39fcd3baa2a437a7e79731f3
+  retrieved: true
+- type: source_file
+  path: cpp/src/cuda_device.cpp
+  blob_sha: 9bb0253556395ac0ab38f8044b7206cd82741268
+  retrieved: true
+- type: source_file
+  path: cpp/src/cuda_stream.cpp
+  blob_sha: 7fb9598439716185b85afe5c62f83ad45eaea7e7
+  retrieved: true
+- type: source_file
+  path: cpp/src/cuda_stream_pool.cpp
+  blob_sha: 47f363351254f5935e9eee70976ddb29b26b377d
+  retrieved: true

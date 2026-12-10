@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:13:06+00:00'
+evidence_fingerprint: 2d31df164078bd87cde88a4262acb01946129b0453bf91c4752c0a914e077b52
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-trendmicro-deepsecurity
+  repository_id: 58955758
+  url: https://github.com/aws-quickstart/quickstart-trendmicro-deepsecurity
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:52:21Z'
+  stars: 16
+  readme_url: https://github.com/aws-quickstart/quickstart-trendmicro-deepsecurity/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dd4b2076321bff2482c5ded6e6c5ad4c983f977d
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/add-aws-account-with-instance-role.sh
+  - scripts/create-console-listener.sh
+  - scripts/create-dsm-db.py
+  - scripts/end-mp-web-installer.sh
+  repository_tree:
+    status: captured
+    sha: a736a44f7ff67fe9740e6c5264885613e8859c7c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/add-aws-account-with-instance-role.sh,
+    scripts/create-console-listener.sh, scripts/create-dsm-db.py, scripts/end-mp-web-installer.sh'
+  setup_and_usage: []
+  limitations:
+  - 'This repository has been deprecated in favor of https://github.com/aws-ia/cfn-ps-trendmicro-deepsecurity.:
+    ***We will archive this repository and keep it publicly available until May 1, 2024.***'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-trendmicro-deepsecurity/blob/main/README.md
+  path: README.md
+  blob_sha: dd4b2076321bff2482c5ded6e6c5ad4c983f977d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 19996
+    Python: 659
+- type: Git tree
+  status: captured
+  sha: a736a44f7ff67fe9740e6c5264885613e8859c7c
+  truncated: false
+- type: source_file
+  path: scripts/add-aws-account-with-instance-role.sh
+  blob_sha: f670fff55aa52d735b167b507d1614ded2f930ad
+  retrieved: true
+- type: source_file
+  path: scripts/create-console-listener.sh
+  blob_sha: e693bb0ab1e033ab2968e3606cb2d54a9dfb394b
+  retrieved: true
+- type: source_file
+  path: scripts/create-dsm-db.py
+  blob_sha: b527be208d68be588f4279f8ce8040ef5867be1a
+  retrieved: true
+- type: source_file
+  path: scripts/end-mp-web-installer.sh
+  blob_sha: 8727e6709446fd7e4379fea9a06edcf0076776c5
+  retrieved: true

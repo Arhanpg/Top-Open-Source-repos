@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-09T19:32:42+00:00
+Updated: 2026-12-10T13:22:29+00:00
 
 ## Status counts
 
-- evidence_only: 112
+- evidence_only: 120
 
 ## Repository dossiers
 
@@ -120,5 +120,13 @@ Updated: 2026-12-09T19:32:42+00:00
 | cloud-integration-pipeline-datastore-extension-ui-1204690275 | evidence_only | [cloud-integration-pipeline-datastore-extension-ui-1204690275.md](cloud-integration-pipeline-datastore-extension-ui-1204690275.md) | [cloud-integration-pipeline-datastore-extension-ui-1204690275.yaml](cloud-integration-pipeline-datastore-extension-ui-1204690275.yaml) |
 | cloud-mdk-samples-314381626 | evidence_only | [cloud-mdk-samples-314381626.md](cloud-mdk-samples-314381626.md) | [cloud-mdk-samples-314381626.yaml](cloud-mdk-samples-314381626.yaml) |
 | cloud-mdk-tutorial-samples-229114789 | evidence_only | [cloud-mdk-tutorial-samples-229114789.md](cloud-mdk-tutorial-samples-229114789.md) | [cloud-mdk-tutorial-samples-229114789.yaml](cloud-mdk-tutorial-samples-229114789.yaml) |
+| cloud-sample-webhooks-145862971 | evidence_only | [cloud-sample-webhooks-145862971.md](cloud-sample-webhooks-145862971.md) | [cloud-sample-webhooks-145862971.yaml](cloud-sample-webhooks-145862971.yaml) |
+| cloud-sdk-ios-specs-172288823 | evidence_only | [cloud-sdk-ios-specs-172288823.md](cloud-sdk-ios-specs-172288823.md) | [cloud-sdk-ios-specs-172288823.yaml](cloud-sdk-ios-specs-172288823.yaml) |
+| codejam-cap-llm-830891532 | evidence_only | [codejam-cap-llm-830891532.md](codejam-cap-llm-830891532.md) | [codejam-cap-llm-830891532.yaml](codejam-cap-llm-830891532.yaml) |
+| codejam-code-based-agents-1134276266 | evidence_only | [codejam-code-based-agents-1134276266.md](codejam-code-based-agents-1134276266.md) | [codejam-code-based-agents-1134276266.yaml](codejam-code-based-agents-1134276266.yaml) |
+| commerce-cloud-erp-extensibility-samples-1216980144 | evidence_only | [commerce-cloud-erp-extensibility-samples-1216980144.md](commerce-cloud-erp-extensibility-samples-1216980144.md) | [commerce-cloud-erp-extensibility-samples-1216980144.yaml](commerce-cloud-erp-extensibility-samples-1216980144.yaml) |
+| concur-event-subscription-service-947176739 | evidence_only | [concur-event-subscription-service-947176739.md](concur-event-subscription-service-947176739.md) | [concur-event-subscription-service-947176739.yaml](concur-event-subscription-service-947176739.yaml) |
+| concur-expense-quick-expense-use-case-1080531095 | evidence_only | [concur-expense-quick-expense-use-case-1080531095.md](concur-expense-quick-expense-use-case-1080531095.md) | [concur-expense-quick-expense-use-case-1080531095.yaml](concur-expense-quick-expense-use-case-1080531095.yaml) |
+| concur-extract-apis-657730260 | evidence_only | [concur-extract-apis-657730260.md](concur-extract-apis-657730260.md) | [concur-extract-apis-657730260.yaml](concur-extract-apis-657730260.yaml) |
 | github-464904570 | evidence_only | [github-464904570.md](github-464904570.md) | [github-464904570.yaml](github-464904570.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

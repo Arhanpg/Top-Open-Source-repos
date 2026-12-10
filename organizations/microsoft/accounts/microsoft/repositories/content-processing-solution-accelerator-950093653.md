@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T14:39:33+00:00
+- Captured: 2026-12-10T12:53:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -119,9 +119,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 254
-- Forks at capture: 211
+- Forks at capture: 215
 - Last updated: 2026-11-19T18:24:32Z
-- Last pushed: 2026-11-23T12:46:08Z
+- Last pushed: 2026-12-02T00:30:05Z
 - Topics: ai-azd-templates, ai-foundry, azd-templates, azure-ai-content-understanding, azure-ai-foundry, azure-ai-services, azure-openai, cosmos-db
 
 ## Required manual review

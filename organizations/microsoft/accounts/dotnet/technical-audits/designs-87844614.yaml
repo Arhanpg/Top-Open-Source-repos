@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:00:57+00:00'
+evidence_fingerprint: 43555c472289cd1c67924e2fe09a6231ab51a07276b80c2ce642e237be3cfacb
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/designs
+  repository_id: 87844614
+  url: https://github.com/dotnet/designs
+  description: This repo is used for reviewing new .NET designs.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-12T22:28:27Z'
+  stars: 943
+  readme_url: https://github.com/dotnet/designs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f7ec6a680f49f11e17c3992484b819ef83b2965a
+  manifest_paths: []
+  source_files_inspected:
+  - tools/update-index/Program.cs
+  repository_tree:
+    status: captured
+    sha: 1f289cc9b2e661ba7fac383c12175c08e23bcd03
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repo contains design proposals for the .NET platform. For a complete listing, see INDEX.md. This
+    repo focuses on designs for the runtime, framework, and the SDK. For others, see:'
+  why_used: This repo is used for reviewing new .NET designs.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/update-index/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/designs/blob/main/README.md
+  path: README.md
+  blob_sha: f7ec6a680f49f11e17c3992484b819ef83b2965a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 10697
+    Shell: 143
+    Batchfile: 68
+- type: Git tree
+  status: captured
+  sha: 1f289cc9b2e661ba7fac383c12175c08e23bcd03
+  truncated: false
+- type: source_file
+  path: tools/update-index/Program.cs
+  blob_sha: e2b423ea519dea5b7b27da6c74feb9948b035340
+  retrieved: true

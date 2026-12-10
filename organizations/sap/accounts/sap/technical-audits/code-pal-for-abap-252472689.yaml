@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:11:38+00:00'
+evidence_fingerprint: e5bec08e26af07a9923de4e8b241c4269e31297f27a6bef83ce36997664b9dfa
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/code-pal-for-abap
+  repository_id: 252472689
+  url: https://github.com/SAP/code-pal-for-abap
+  description: code pal for ABAP is a highly configurable engine, fully integrated into the ABAP development framework
+    ensuring Cloud’s built-in quality.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-21T07:17:08Z'
+  stars: 445
+  readme_url: https://github.com/SAP/code-pal-for-abap/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a837912941aa40a6684e968083b08d87b2181ca6
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 18caeb6bdc90a6554cb76bc0e77757f15f665e53
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This tool provides a set of checks to help adhering to the Clean ABAP style guide. While not all recommendations
+    from the guide can be checked by static code analysis and in certain situations strict adherence to the guide
+    might not be recommended, this provides robust automated support at least for a subset of recommendations.
+  why_used: code pal for ABAP is a highly configurable engine, fully integrated into the ABAP development framework
+    ensuring Cloud’s built-in quality.
+  core_features:
+  - name: Supported by Code Inspector (SCI / SCII) and ABAP Test Cockpit (ATC) (SE80 / Eclipse);
+    description: Supported by Code Inspector (SCI / SCII) and ABAP Test Cockpit (ATC) (SE80 / Eclipse);
+    evidence:
+    - README.md#Features
+  - name: Ignores automatically generated code;
+    description: Ignores automatically generated code;
+    evidence:
+    - README.md#Features
+  - name: Supports exemptions;
+    description: Supports exemptions;
+    evidence:
+    - README.md#Features
+  - name: Provides a new user-friendly way to create variants (Profile Management);
+    description: Provides a new user-friendly way to create variants (Profile Management);
+    evidence:
+    - README.md#Features
+  - name: 'Allows configuration based on:'
+    description: 'Allows configuration based on:'
+    evidence:
+    - README.md#Features
+  - name: Severity / Priority;
+    description: Severity / Priority;
+    evidence:
+    - README.md#Features
+  - name: Validity for productive code, test code, or both;
+    description: Validity for productive code, test code, or both;
+    evidence:
+    - README.md#Features
+  - name: Validity for objects created since a specific date;
+    description: Validity for objects created since a specific date;
+    evidence:
+    - README.md#Features
+  - name: Validity period;
+    description: Validity period;
+    evidence:
+    - README.md#Features
+  - name: Allow / Deny exemption.
+    description: Allow / Deny exemption.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - ABAP
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/code-pal-for-abap/blob/master/README.md
+  path: README.md
+  blob_sha: a837912941aa40a6684e968083b08d87b2181ca6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    ABAP: 761584
+- type: Git tree
+  status: captured
+  sha: 18caeb6bdc90a6554cb76bc0e77757f15f665e53
+  truncated: false

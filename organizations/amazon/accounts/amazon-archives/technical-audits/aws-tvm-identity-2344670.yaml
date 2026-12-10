@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:02:42+00:00'
+evidence_fingerprint: aafd7d798c29aa7e31b11cb5202bdd5933b791ccf9a2d17f25db6f2ef611ec87
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-tvm-identity
+  repository_id: 2344670
+  url: https://github.com/amazon-archives/aws-tvm-identity
+  description: 'ARCHIVED: Token Vending Machine for Identity Registration'
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-07-17T02:01:10Z'
+  stars: 38
+  readme_url: https://github.com/amazon-archives/aws-tvm-identity/blob/master/README
+  readme_path: README
+  readme_sha: f649173740326247ef24980ecf1ecd6409959fef
+  manifest_paths: []
+  source_files_inspected:
+  - src/com/amazonaws/admin/BaseAdmin.java
+  - src/com/amazonaws/admin/CountDevices.java
+  - src/com/amazonaws/admin/CountUsers.java
+  - src/com/amazonaws/admin/DeleteUser.java
+  repository_tree:
+    status: captured
+    sha: 8de67632d60dd5be9c2178092e3b17cb3b16c584
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ARCHIVED --------
+  why_used: 'ARCHIVED: Token Vending Machine for Identity Registration'
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/com/amazonaws/admin/BaseAdmin.java,
+    src/com/amazonaws/admin/CountDevices.java, src/com/amazonaws/admin/CountUsers.java, src/com/amazonaws/admin/DeleteUser.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-tvm-identity/blob/master/README
+  path: README
+  blob_sha: f649173740326247ef24980ecf1ecd6409959fef
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 95436
+    CSS: 6277
+- type: Git tree
+  status: captured
+  sha: 8de67632d60dd5be9c2178092e3b17cb3b16c584
+  truncated: false
+- type: source_file
+  path: src/com/amazonaws/admin/BaseAdmin.java
+  blob_sha: 9bfcb733585de2671ab32adcd1c8801f76dab00e
+  retrieved: true
+- type: source_file
+  path: src/com/amazonaws/admin/CountDevices.java
+  blob_sha: 97a736ded184fd11855b4385facc74e2f6cafbcf
+  retrieved: true
+- type: source_file
+  path: src/com/amazonaws/admin/CountUsers.java
+  blob_sha: eaa71b6b81d6e8215630ebf539b72addd57fd942
+  retrieved: true
+- type: source_file
+  path: src/com/amazonaws/admin/DeleteUser.java
+  blob_sha: 57418167a3de12290d5790943f5544e5a8ef01c0
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T13:04:25+00:00
+- Generated: 2026-12-10T13:00:42+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: Docker/Dockerfile, Sources/SwiftSDKGenerator/Dockerfiles/Ubuntu/22.04/Dockerfile
 - Sampled source files: Package.swift, Sources/AsyncProcess/ChunkSequence.swift, Sources/AsyncProcess/EOFSequence.swift, Sources/AsyncProcess/FileContentStream.swift
 - Git tree state: captured
-- Evidence fingerprint: 134b736bd6e1d123832d96bbbdbf7b444589182d7fc5c0a49f4a504664c32f09
+- Evidence fingerprint: 87e8701b99844a5e81c92cf9f6545a5a5b7b30eb1083367f6a3a174ace68bd20
 
 ## Unverified / unknown
 

@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:06:27+00:00'
+evidence_fingerprint: ad9e1297936216f8e4336c6fb37f409d0b957660bc2090c135ccc2db44ac2d97
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/ecs-blueprints
+  repository_id: 488662737
+  url: https://github.com/aws-ia/ecs-blueprints
+  description: Configure and deploy complete ECS solutions with Terraform or CDK
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T18:14:23Z'
+  stars: 303
+  readme_url: https://github.com/aws-ia/ecs-blueprints/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bcfa5c6847c5d406dcf212cb71f8c397c9c0ab90
+  manifest_paths:
+  - cdk/Makefile
+  - cdk/requirements.txt
+  - application-code/container-queue-proc/Dockerfile
+  - application-code/data-pipeline-task/Dockerfile
+  - application-code/data-pipeline-task/requirements.txt
+  - application-code/ecsdemo-cicd/Dockerfile
+  source_files_inspected:
+  - application-code/container-queue-proc/src/app.py
+  - application-code/ecsdemo-queue-proc/src/app.py
+  - application-code/ecsdemo-cicd/app.py
+  - application-code/ecsdemo-nodejs/server.js
+  repository_tree:
+    status: captured
+    sha: 801338452c703ace0c2295de285f3a121ac1cc3a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to Amazon ECS Blueprints!
+  why_used: Configure and deploy complete ECS solutions with Terraform or CDK
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    - JavaScript
+    - EJS
+    - TypeScript
+    - Shell
+    - CSS
+    - Dockerfile
+    - HTML
+    - Batchfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk-lib
+    - boto3
+    - cdklabs.generative-ai-cdk-constructs
+    - constructs
+    - python-dotenv
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: application-code/container-queue-proc/src/app.py,
+    application-code/ecsdemo-queue-proc/src/app.py, application-code/ecsdemo-cicd/app.py, application-code/ecsdemo-nodejs/server.js'
+  setup_and_usage:
+  - 'Quick Start for ECS Blueprints for Terraform: Please refer ECS Blueprints Workshop in detail.'
+  - 'Quick Start for ECS Blueprints for Terraform: * Fork this repository.'
+  - 'Quick Start for ECS Blueprints for Terraform: * Clone your forked repository to your workstation.'
+  - 'Quick Start for ECS Blueprints for Terraform: git clone https://github.com/ /ecs-blueprints.git'
+  - 'Quick Start for ECS Blueprints for Terraform: * Start with a self-contained pattern, which creates and destroys
+    its own VPC, cluster, and'
+  - 'Quick Start for ECS Blueprints for Terraform: service in one Terraform root.'
+  - 'Quick Start for ECS Blueprints for Terraform: cd ecs-blueprints/terraform/patterns/service-connect'
+  - 'Quick Start for ECS Blueprints for Terraform: terraform apply --auto-approve'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/ecs-blueprints/blob/main/README.md
+  path: README.md
+  blob_sha: bcfa5c6847c5d406dcf212cb71f8c397c9c0ab90
+  retrieved: true
+- type: manifest
+  path: cdk/Makefile
+  blob_sha: abe33d04c42d447a507db6eb61476c046b26acbd
+  retrieved: true
+- type: manifest
+  path: cdk/requirements.txt
+  blob_sha: 08d4bce5d93553438a8226a8ec030ec49e426596
+  retrieved: true
+- type: manifest
+  path: application-code/container-queue-proc/Dockerfile
+  blob_sha: eeee8aac4cd9086ea8b5c94c5b0c2102c067d687
+  retrieved: true
+- type: manifest
+  path: application-code/data-pipeline-task/Dockerfile
+  blob_sha: 6a08c6063216013c0f0cf80a42ac8aeb6de2dac6
+  retrieved: true
+- type: manifest
+  path: application-code/data-pipeline-task/requirements.txt
+  blob_sha: a48a8586c17691cee719284103735052518dd030
+  retrieved: true
+- type: manifest
+  path: application-code/ecsdemo-cicd/Dockerfile
+  blob_sha: 423c6a2d2cd5c53f4d0d027daa23a7124fafe159
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 370758
+    Python: 284597
+    JavaScript: 37499
+    EJS: 17516
+    TypeScript: 16630
+    Shell: 15140
+    CSS: 4760
+    Dockerfile: 3846
+    HTML: 872
+    Batchfile: 437
+    Makefile: 59
+- type: Git tree
+  status: captured
+  sha: 801338452c703ace0c2295de285f3a121ac1cc3a
+  truncated: false
+- type: source_file
+  path: application-code/container-queue-proc/src/app.py
+  blob_sha: 75ad8d245233aae16fe2d45f299b824afe62f6e4
+  retrieved: true
+- type: source_file
+  path: application-code/ecsdemo-queue-proc/src/app.py
+  blob_sha: 601fd6d44433af91ac6c2ad752f32b531b526651
+  retrieved: true
+- type: source_file
+  path: application-code/ecsdemo-cicd/app.py
+  blob_sha: 4de0c936b8ab0c52a33e3eecf06863636715b4cf
+  retrieved: true
+- type: source_file
+  path: application-code/ecsdemo-nodejs/server.js
+  blob_sha: da1b2af62e8109a576bfe14ac438f752ba1c8504
+  retrieved: true

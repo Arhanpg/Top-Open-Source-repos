@@ -1,0 +1,237 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T12:59:39+00:00'
+evidence_fingerprint: 8fbb3e52a2c9c368f7aebfd8fdc0c038f74a25ceb26fb204d0edcfe1b1effab2
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-app-mesh-controller-for-k8s
+  repository_id: 174389100
+  url: https://github.com/aws/aws-app-mesh-controller-for-k8s
+  description: A controller to help manage App Mesh resources for a Kubernetes cluster.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-17T01:28:29Z'
+  stars: 185
+  readme_url: https://github.com/aws/aws-app-mesh-controller-for-k8s/blob/master/docs/README.md
+  readme_path: docs/README.md
+  readme_sha: 6c89eb7df9af9aecefbee59bff735ea9e788fdee
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - test/integration/test_app/backend/Dockerfile
+  - test/integration/test_app/backend/requirements.txt
+  - test/integration/test_app/frontend/Dockerfile
+  source_files_inspected:
+  - main.go
+  - mocks/apimachinery/pkg/conversion/mock_scope.go
+  - mocks/aws-app-mesh-controller-for-k8s/pkg/cloudmap/mock_resource_manager.go
+  - mocks/aws-app-mesh-controller-for-k8s/pkg/gatewayroute/mock_resource_manager.go
+  repository_tree:
+    status: captured
+    sha: cad30b1df3bb30f6588e301e56b40b183a82a6b0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'AWS App Mesh Controller For K8s is a controller to help manage App Mesh resources for a Kubernetes cluster
+    and injecting sidecars to Kubernetes Pods. The controller watches custom resources for changes and reflects
+    those changes into the App Mesh API. The controller maintains the custom resources (CRDs): meshes, virtualnodes,
+    virtualrouters, virtualservices, virtualgateways and gatewayroutes. The custom resources map to App Mesh API
+    objects.'
+  why_used: A controller to help manage App Mesh resources for a Kubernetes cluster.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - Dockerfile
+    - Go Template
+    - Python
+    - Mustache
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-xray-sdk
+    - flask
+    - github.com/AdaLogics/go-fuzz-headers
+    - github.com/Azure/go-ansiterm
+    - github.com/BurntSushi/toml
+    - github.com/MakeNowJust/heredoc
+    - github.com/Masterminds/goutils
+    - github.com/Masterminds/semver/v3
+    - github.com/Masterminds/sprig/v3
+    - github.com/Masterminds/squirrel
+    - github.com/asaskevich/govalidator
+    - github.com/aws/aws-sdk-go
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/chai2010/gettext-go
+    - github.com/containerd/containerd
+    - github.com/containerd/errdefs
+    - github.com/containerd/log
+    - github.com/containerd/platforms
+    - github.com/cyphar/filepath-securejoin
+    - github.com/davecgh/go-spew
+    - github.com/distribution/reference
+    - github.com/docker/cli
+    - github.com/docker/distribution
+    - github.com/docker/docker
+    - github.com/docker/docker-credential-helpers
+    - github.com/docker/go-connections
+    - github.com/docker/go-metrics
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch
+    - github.com/evanphx/json-patch/v5
+    - github.com/exponent-io/jsonpath
+    - github.com/fatih/color
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-errors/errors
+    - github.com/go-gorp/gorp/v3
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-task/slim-sprig/v3
+    - github.com/gobwas/glob
+    - github.com/gogo/protobuf
+    - github.com/golang/mock
+    - github.com/golang/protobuf
+    - github.com/google/btree
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/gofuzz
+    - github.com/google/pprof
+    - github.com/google/shlex
+    - github.com/google/uuid
+    - github.com/gorilla/mux
+    - github.com/gorilla/websocket
+    - github.com/gosuri/uitable
+    - github.com/gregjones/httpcache
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-multierror
+    - github.com/huandu/xstrings
+    - github.com/imdario/mergo
+    - github.com/inconshreveable/mousetrap
+    - github.com/jmespath/go-jmespath
+    - github.com/jmoiron/sqlx
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/klauspost/compress
+    - github.com/lann/builder
+    - github.com/lann/ps
+    - github.com/lib/pq
+    - github.com/liggitt/tabwriter
+    - github.com/mailru/easyjson
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-runewidth
+    - github.com/mitchellh/copystructure
+    - github.com/mitchellh/go-wordwrap
+    - github.com/mitchellh/reflectwalk
+    - github.com/moby/locker
+    - github.com/moby/spdystream
+    - github.com/moby/term
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/monochromegane/go-gitignore
+    - github.com/munnerz/goautoneg
+    - github.com/mxk/go-flowrate
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/peterbourgon/diskv
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/rubenv/sql-migrate
+    - gunicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, mocks/apimachinery/pkg/conversion/mock_scope.go,
+    mocks/aws-app-mesh-controller-for-k8s/pkg/cloudmap/mock_resource_manager.go, mocks/aws-app-mesh-controller-for-k8s/pkg/gatewayroute/mock_resource_manager.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security disclosures: If you think you’ve found a potential security issue, please do not post it in the Issues.
+    Instead, please follow the instructions here or email AWS security directly.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-app-mesh-controller-for-k8s/blob/master/docs/README.md
+  path: docs/README.md
+  blob_sha: 6c89eb7df9af9aecefbee59bff735ea9e788fdee
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: fb7fc8ad6c53da07df7f13756a748b3af04e78c4
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 7fba9e22279b48c1d683e8a0c118e36b0067f48c
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 387aff38c77c060cdb260408ba24953495d45afa
+  retrieved: true
+- type: manifest
+  path: test/integration/test_app/backend/Dockerfile
+  blob_sha: 03978283a04e46aa86bfe765ccd41a910726845e
+  retrieved: true
+- type: manifest
+  path: test/integration/test_app/backend/requirements.txt
+  blob_sha: 8a7e54ec144270a6f810e6d57363bc4036112507
+  retrieved: true
+- type: manifest
+  path: test/integration/test_app/frontend/Dockerfile
+  blob_sha: 03978283a04e46aa86bfe765ccd41a910726845e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 2361439
+    Shell: 40100
+    Makefile: 4664
+    Dockerfile: 3498
+    Go Template: 3210
+    Python: 3052
+    Mustache: 2405
+- type: Git tree
+  status: captured
+  sha: cad30b1df3bb30f6588e301e56b40b183a82a6b0
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 8e373ae567149f1c998e7900fe2dd6154962e6e2
+  retrieved: true
+- type: source_file
+  path: mocks/apimachinery/pkg/conversion/mock_scope.go
+  blob_sha: 317d1d6f0afb08d1d0702f12b98d5cafe6d4f63e
+  retrieved: true
+- type: source_file
+  path: mocks/aws-app-mesh-controller-for-k8s/pkg/cloudmap/mock_resource_manager.go
+  blob_sha: 693300076a2e6dd10308a8518fda3e255efbc844
+  retrieved: true
+- type: source_file
+  path: mocks/aws-app-mesh-controller-for-k8s/pkg/gatewayroute/mock_resource_manager.go
+  blob_sha: 50c29d441b8a1ab0e6153a0c353bb283d080dd69
+  retrieved: true

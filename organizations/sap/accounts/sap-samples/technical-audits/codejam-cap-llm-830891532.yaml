@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:05:23+00:00'
+evidence_fingerprint: 4899d35280fd7144e5f2bdb0c3bcb5f7256f841247f2605ff1c75a6559af2f3d
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/codejam-cap-llm
+  repository_id: 830891532
+  url: https://github.com/SAP-samples/codejam-cap-llm
+  description: This repository contains the content for the CAP and Generative AI Hub CodeJam. It includes exercises,
+    guides and the training project.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T11:38:23Z'
+  stars: 34
+  readme_url: https://github.com/SAP-samples/codejam-cap-llm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 31f09295ff7704df3ddeaf3431df2a007ddd8527
+  manifest_paths:
+  - .devcontainer/DOCKERFILE
+  - job-posting-service/package.json
+  - final-project/job-posting-service/package.json
+  source_files_inspected:
+  - final-project/job-posting-service/srv/helper/ai-helper.js
+  - final-project/job-posting-service/srv/helper/db-utils.js
+  - final-project/job-posting-service/srv/job-posting-service.js
+  repository_tree:
+    status: captured
+    sha: b233902432e5abe95e875cc03645c951a70a71e1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the material for the "Expose SAP AI Core capabilities with the SAP Cloud Application
+    Programming Model" CodeJam.
+  why_used: This repository contains the content for the CAP and Generative AI Hub CodeJam. It includes exercises,
+    guides and the training project.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CAP CDS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/hana'
+    - '@cap-js/sqlite'
+    - '@langchain/classic'
+    - '@sap-ai-sdk/langchain'
+    - '@sap-ai-sdk/orchestration'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - eslint
+    - langchain
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: final-project/job-posting-service/srv/helper/ai-helper.js,
+    final-project/job-posting-service/srv/helper/db-utils.js, final-project/job-posting-service/srv/job-posting-service.js,
+    job-posting-service/srv/helper/ai-helper.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/codejam-cap-llm/blob/main/README.md
+  path: README.md
+  blob_sha: 31f09295ff7704df3ddeaf3431df2a007ddd8527
+  retrieved: true
+- type: manifest
+  path: .devcontainer/DOCKERFILE
+  blob_sha: fb4f640ac4d3757c403ecd9a08ced0c79cf83352
+  retrieved: true
+- type: manifest
+  path: job-posting-service/package.json
+  blob_sha: 301a802cd7279a54eb2f9b199af13ef0a01c8950
+  retrieved: true
+- type: manifest
+  path: final-project/job-posting-service/package.json
+  blob_sha: 142c1dff6c4f75fe07dabb573a4395d57b0dc0a5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 11280
+    CAP CDS: 1470
+- type: Git tree
+  status: captured
+  sha: b233902432e5abe95e875cc03645c951a70a71e1
+  truncated: false
+- type: source_file
+  path: final-project/job-posting-service/srv/helper/ai-helper.js
+  blob_sha: 0f681d913ceebc042dc29d68968b81ba7bcfa33d
+  retrieved: true
+- type: source_file
+  path: final-project/job-posting-service/srv/helper/db-utils.js
+  blob_sha: 399e3ed40435ab5c9f637e63901730a2801e7af9
+  retrieved: true
+- type: source_file
+  path: final-project/job-posting-service/srv/job-posting-service.js
+  blob_sha: e4b81fb8c9aea62ab33f621a08921401a3b3c8d9
+  retrieved: true
+- type: source_file
+  path: job-posting-service/srv/helper/ai-helper.js
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

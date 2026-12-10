@@ -1,0 +1,246 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:14:44+00:00'
+evidence_fingerprint: 0d1fcc5ef3cc3e835197279a652ef0fe7c1f368edc27b2bdeeb9b948f7074f2e
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/sccache
+  repository_id: 1008625734
+  url: https://github.com/rapidsai/sccache
+  description: Sccache is a ccache-like tool. It is used as a compiler wrapper and avoids compilation when possible.
+    Sccache has the capability to utilize caching in remote storage environments, including various cloud storage
+    options, or alternatively, in local storage.
+  default_branch: rapids
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-01T18:07:31Z'
+  stars: 2
+  readme_url: https://github.com/rapidsai/sccache/blob/rapids/README.md
+  readme_path: README.md
+  readme_sha: d7dea5ccada403870170c4fdc72b7fe41343f42a
+  manifest_paths:
+  - Cargo.toml
+  - .devcontainer/Dockerfile
+  - tests/integration/Makefile
+  - tests/test-crate/Cargo.toml
+  - tests/integration/cmake-hip/CMakeLists.txt
+  - tests/integration/cmake-modules/CMakeLists.txt
+  source_files_inspected:
+  - src/bin/sccache-dist/cmdline/mod.rs
+  - src/bin/sccache-dist/main.rs
+  - src/cache/mod.rs
+  - src/compiler/mod.rs
+  repository_tree:
+    status: captured
+    sha: 698d70690387966858eaf0dc205acdd6d4a2e819
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: sccache - Shared Compilation Cache ==================================
+  why_used: Sccache is a ccache-like tool. It is used as a compiler wrapper and avoids compilation when possible.
+    Sccache has the capability to utilize caching in remote storage environments, including various cloud storage
+    options, or alternatively, in local storage.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - C++
+    - Shell
+    - Cuda
+    - Makefile
+    - Dockerfile
+    - Nix
+    - C
+    - Assembly
+    - CMake
+    - HIP
+    - M4
+    frameworks_and_libraries: []
+    dependencies:
+    - anyhow
+    - ar
+    - assert_cmd
+    - async-compression
+    - async-stream
+    - async-trait
+    - axum
+    - axum-extra
+    - axum-server
+    - backon
+    - base64
+    - bincode
+    - blake3
+    - byteorder
+    - bytes
+    - cached
+    - cc
+    - celery
+    - chrono
+    - clap
+    - directories
+    - divan
+    - dunce
+    - encoding_rs
+    - env_logger
+    - filetime
+    - flate2
+    - fs-err
+    - futures
+    - gzp
+    - http
+    - http-body-util
+    - hyper
+    - hyper-rustls
+    - hyper-util
+    - is_executable
+    - itertools
+    - itoa
+    - jobserver
+    - jwt
+    - libc
+    - linked-hash-map
+    - log
+    - memchr
+    - memmap2
+    - metrics
+    - metrics-exporter-dogstatsd
+    - metrics-exporter-prometheus
+    - metrics-util
+    - mime
+    - nix
+    - notify-debouncer-full
+    - object
+    - opendal
+    - opendal-http-transport-reqwest
+    - opendal-layer-logging
+    - pastey
+    - predicates
+    - rand
+    - regex
+    - reqwest
+    - rustix
+    - rustls
+    - rustls-native-certs
+    - semver
+    - serde
+    - serde-env
+    - serde-patch
+    - serde_json
+    - serde_path_to_error
+    - serde_with
+    - serial_test
+    - sha2
+    - shlex
+    - strip-ansi-escapes
+    - sysinfo
+    - syslog
+    - tar
+    - temp-env
+    - tempfile
+    - test-case
+    - thirtyfour
+    - tokio
+    - tokio-retry2
+    - tokio-serde
+    - tokio-stream
+    - tokio-util
+    - toml
+    - tower
+    - tower-http
+    - tracing
+    - tracing-subscriber
+    - typed-path
+    - unit-prefix
+    - url
+    - uuid
+    - version-compare
+    - walkdir
+    - which
+    - winsplit
+    - zip
+    build_and_package_tools:
+    - Cargo manifest
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/bin/sccache-dist/cmdline/mod.rs,
+    src/bin/sccache-dist/main.rs, src/cache/mod.rs, src/compiler/mod.rs'
+  setup_and_usage:
+  - 'Installation: There are prebuilt x86-64 binaries available for Windows, Linux (a portable binary compiled against
+    musl), and macOS on the releases page. Several package managers also include sccache packages, you can install
+    the latest release from source using cargo, or build directly from a source checkout.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/sccache/blob/rapids/README.md
+  path: README.md
+  blob_sha: d7dea5ccada403870170c4fdc72b7fe41343f42a
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 434d771f70bb206bbefce1405aa679c999c6e6e3
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 56bfccc2b6178dce5e3f788d07587ac235578383
+  retrieved: true
+- type: manifest
+  path: tests/integration/Makefile
+  blob_sha: 7fd1c7f137de68a43243275555999794d59c2c9e
+  retrieved: true
+- type: manifest
+  path: tests/test-crate/Cargo.toml
+  blob_sha: 613f488048665429d5741ddbb7f4c735d378bbe6
+  retrieved: true
+- type: manifest
+  path: tests/integration/cmake-hip/CMakeLists.txt
+  blob_sha: 16a2195eaa8b18ef0510714fe2c8e74ff2219c24
+  retrieved: true
+- type: manifest
+  path: tests/integration/cmake-modules/CMakeLists.txt
+  blob_sha: 039af1d8a1cd3eae2e0f02d7bafafc63b61ded76
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 2232664
+    C++: 103643
+    Shell: 80656
+    Cuda: 11653
+    Makefile: 9257
+    Dockerfile: 3437
+    Nix: 2442
+    C: 1013
+    Assembly: 734
+    CMake: 696
+    HIP: 621
+    M4: 509
+- type: Git tree
+  status: captured
+  sha: 698d70690387966858eaf0dc205acdd6d4a2e819
+  truncated: false
+- type: source_file
+  path: src/bin/sccache-dist/cmdline/mod.rs
+  blob_sha: b3c22c02a275dcad530e2c30f9d43af91867c4e1
+  retrieved: true
+- type: source_file
+  path: src/bin/sccache-dist/main.rs
+  blob_sha: c80e5d37856aa93738fc66715e1e1b5dc52e8a33
+  retrieved: true
+- type: source_file
+  path: src/cache/mod.rs
+  blob_sha: abd7d5f8a9b4c7c1e376aa7d9a7bd423bf100466
+  retrieved: true
+- type: source_file
+  path: src/compiler/mod.rs
+  blob_sha: e31be9e690b83b5bf92545afdf9207fb35b11f48
+  retrieved: true

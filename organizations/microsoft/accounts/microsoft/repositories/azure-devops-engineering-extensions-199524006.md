@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T20:28:31+00:00
+- Captured: 2026-12-10T12:20:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,9 +73,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 25
-- Forks at capture: 27
+- Forks at capture: 28
 - Last updated: 2026-10-03T21:19:00Z
-- Last pushed: 2026-11-17T06:57:39Z
+- Last pushed: 2026-12-01T19:44:06Z
 - Topics: azuredevops-extension
 
 ## Required manual review

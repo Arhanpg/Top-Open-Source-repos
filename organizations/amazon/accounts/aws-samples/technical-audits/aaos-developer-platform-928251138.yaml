@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:03:22+00:00'
+evidence_fingerprint: cae6d06e5a76b87a18b6f10abb4056a815832fc517b36bcc76208204cda684ef
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/aaos-developer-platform
+  repository_id: 928251138
+  url: https://github.com/aws-samples/aaos-developer-platform
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-16T09:57:22Z'
+  stars: 16
+  readme_url: https://github.com/aws-samples/aaos-developer-platform/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fb228a04bd007b4a83010992c545ac76ac16a26e
+  manifest_paths:
+  - ci-images/aws-cli-kubectl-adb/Dockerfile
+  - ci-images/base-cuttlefish/Dockerfile
+  - ci-images/target-cuttlefish/Dockerfile
+  source_files_inspected:
+  - ci-images/base-cuttlefish/loop.sh
+  - deploy.sh
+  repository_tree:
+    status: captured
+    sha: 624e4fd29130f4d2aece402bb37f4ede90fbeec7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project aims to provide a solution to build, run and test Android Automotive OS in the Cloud. The
+    project relies on Android Cuttlefish Device to run virtual Android devices. The devices run in a Kubernetes
+    cluster using Karpenter to provide the underlying infrastructure.
+  why_used: This project aims to provide a solution to build, run and test Android Automotive OS in the Cloud. The
+    project relies on Android Cuttlefish Device to run virtual Android devices. The devices run in a Kubernetes
+    cluster using Karpenter to provide the underlying infrastructure.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci-images/base-cuttlefish/loop.sh,
+    deploy.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: This code is provided as a Proof of Concept, some work should be done before deploying it to a production
+    environment. You can use tools like Checkov to harden the code before running it in production.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/aaos-developer-platform/blob/main/README.md
+  path: README.md
+  blob_sha: fb228a04bd007b4a83010992c545ac76ac16a26e
+  retrieved: true
+- type: manifest
+  path: ci-images/aws-cli-kubectl-adb/Dockerfile
+  blob_sha: 8e80e4c81d799dcedf4e721b4548d83d24238d2f
+  retrieved: true
+- type: manifest
+  path: ci-images/base-cuttlefish/Dockerfile
+  blob_sha: 129c6c5c5d10927d03fee58da63e0914bb4bf4d8
+  retrieved: true
+- type: manifest
+  path: ci-images/target-cuttlefish/Dockerfile
+  blob_sha: 6f1be404ec1e4a87a75527250f0b83300d3e925b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 11708
+    Dockerfile: 3453
+    Shell: 836
+- type: Git tree
+  status: captured
+  sha: 624e4fd29130f4d2aece402bb37f4ede90fbeec7
+  truncated: false
+- type: source_file
+  path: ci-images/base-cuttlefish/loop.sh
+  blob_sha: af8bbd730734f3e9f95113af9c132ace9cc7a1b3
+  retrieved: true
+- type: source_file
+  path: deploy.sh
+  blob_sha: 8ac4646a9e0aabb8dfd66e915171e67917f2257d
+  retrieved: true

@@ -6,8 +6,8 @@
 - Repository: [microsoft/aibast-agents-library](https://github.com/microsoft/aibast-agents-library)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/aibast-agents-library/blob/main/README.md)
-- README blob SHA: 1666d06c1144642f860b63b56ebaed96e615977d
-- README bytes captured: 11627
+- README blob SHA: b1abd6292f18b08a4911af4b92343482c1206eb4
+- README bytes captured: 12165
 - README truncated at capture limit: False
 - Repository ID: 1078372937
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T05:26:13+00:00
+- Captured: 2026-12-10T11:42:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,6 +36,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - How It Works
 - Write an Agent
 - Browse the AIBAST Agent Library
+- A flight recorder for your AI
 - The Stack: Brainstem → Azure → Copilot Studio
 - 🧠 Tier 1: The Brainstem (local)
 - ☁️ Tier 2: The Spinal Cord (Azure)
@@ -70,7 +71,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HTML | 58,811,706 |
+| HTML | 58,813,626 |
 | Python | 7,520,523 |
 | JavaScript | 1,197,177 |
 | CSS | 437,542 |
@@ -98,9 +99,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 10
-- Forks at capture: 9
+- Forks at capture: 11
 - Last updated: 2026-11-21T22:40:28Z
-- Last pushed: 2026-11-23T05:28:56Z
+- Last pushed: 2026-12-06T05:26:23Z
 - Topics: Not supplied
 
 ## Required manual review

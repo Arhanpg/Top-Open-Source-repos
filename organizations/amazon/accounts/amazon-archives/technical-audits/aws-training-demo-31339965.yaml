@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T12:56:02+00:00'
+evidence_fingerprint: 13a1d8fcf23dc9df30d420fd282a3a1fbccbb19e136c8695ff5c504edda11bfd
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-training-demo
+  repository_id: 31339965
+  url: https://github.com/amazon-archives/aws-training-demo
+  description: AWS Technical Trainers Demos
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-04-09T21:26:39Z'
+  stars: 128
+  readme_url: https://github.com/amazon-archives/aws-training-demo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 91c969b57f67a5fe91faa2e8aa38a638b8b54931
+  manifest_paths:
+  - self-paced-lab/spl49/pom.xml
+  - course/developing/sample_code/pom.xml
+  source_files_inspected:
+  - course/developing/sample_code/src/main/java/com/awstrainers/devcourse/sdkdemos/AsyncDemo.java
+  - misc/aws-daleks/src/main/scala/aws/daleks/eager/EagerAWSDaleks.scala
+  - misc/aws-daleks/src/main/scala/aws/daleks/eager/EagerBeanstalkDalek.scala
+  - misc/aws-daleks/src/main/scala/aws/daleks/eager/EagerCloudFormationDalek.scala
+  repository_tree:
+    status: captured
+    sha: 95f2a4ff7037662fe079ae10522816f60805aa89
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains demos managed by the AWS Technical Trainers community.
+  why_used: AWS Technical Trainers Demos
+  core_features: []
+  technology_stack:
+    languages:
+    - Scala
+    - Shell
+    - Java
+    - Python
+    - JavaScript
+    - Swift
+    - HTML
+    - CSS
+    - Objective-C
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - JavaEEDemo
+    - aws-java-sdk
+    - commons-logging
+    - devcoursedemos
+    - javaee-api
+    - junit
+    - log4j
+    - mail
+    - maven-compiler-plugin
+    - maven-war-plugin
+    - mediaclouder
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: course/developing/sample_code/src/main/java/com/awstrainers/devcourse/sdkdemos/AsyncDemo.java,
+    misc/aws-daleks/src/main/scala/aws/daleks/eager/EagerAWSDaleks.scala, misc/aws-daleks/src/main/scala/aws/daleks/eager/EagerBeanstalkDalek.scala,
+    misc/aws-daleks/src/main/scala/aws/daleks/eager/EagerCloudFormationDalek.scala'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-training-demo/blob/master/README.md
+  path: README.md
+  blob_sha: 91c969b57f67a5fe91faa2e8aa38a638b8b54931
+  retrieved: true
+- type: manifest
+  path: self-paced-lab/spl49/pom.xml
+  blob_sha: d1840521e2c70829c598b030389570fac417c473
+  retrieved: true
+- type: manifest
+  path: course/developing/sample_code/pom.xml
+  blob_sha: b10ccbaa928f6d71d592f133de226a84752b4c04
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Scala: 37042
+    Shell: 32184
+    Java: 22526
+    Python: 12271
+    JavaScript: 9207
+    Swift: 7632
+    HTML: 5954
+    CSS: 2370
+    Objective-C: 817
+    Ruby: 115
+- type: Git tree
+  status: captured
+  sha: 95f2a4ff7037662fe079ae10522816f60805aa89
+  truncated: false
+- type: source_file
+  path: course/developing/sample_code/src/main/java/com/awstrainers/devcourse/sdkdemos/AsyncDemo.java
+  blob_sha: 74c9792ceec7d7e196ece757f685080546c8d1cf
+  retrieved: true
+- type: source_file
+  path: misc/aws-daleks/src/main/scala/aws/daleks/eager/EagerAWSDaleks.scala
+  blob_sha: 54aa3476cffe1d0b57b45db563c376a1a2ce8bfb
+  retrieved: true
+- type: source_file
+  path: misc/aws-daleks/src/main/scala/aws/daleks/eager/EagerBeanstalkDalek.scala
+  blob_sha: 94eadb76e757179edd5d3d8ce7965b51307b687a
+  retrieved: true
+- type: source_file
+  path: misc/aws-daleks/src/main/scala/aws/daleks/eager/EagerCloudFormationDalek.scala
+  blob_sha: 146a60167299d8c81fbddcb94adbed9c933739e2
+  retrieved: true

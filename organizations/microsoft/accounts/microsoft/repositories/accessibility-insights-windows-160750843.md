@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/accessibility-insights-windows/blob/main/README.md)
 - README blob SHA: 9a3bb92a05acd3b24ae304fc41a17ed0cacbebf1
+- README bytes captured: 3832
+- README truncated at capture limit: False
 - Repository ID: 160750843
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:40:33+00:00
+- Captured: 2026-12-10T11:23:01+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Licensed under the MIT License. --> Accessibility Insights for Windows is the project for Accessibility tools on the Windows platform. You can download and install the application from https://accessibilityinsights.io. You can find more information on how to set up your development environment here. - Clone the repository using one of the following commands git clone https://github.com/Microsoft/accessibility-insights-windows.git or git clone git@github.com:Microsoft/accessibility-insights-windows.git - Select the created directory cd accessibility-insights-windows - Use the `src/AccessibilityInsights.sln` file to open the solution. The MSI project is used to package all the code into an installer that can be used to install Accessibility Insights for Windows. This
+> Licensed under the MIT You can download and If you believe you
 
 ### README headings
 
@@ -42,6 +44,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - FAQ
 - Data/Telemetry
 - Reporting security vulnerabilities
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> Licensed under the MIT
+
+### Getting started and usage: Installing Accessibility Insights for Windows
+
+> You can download and
+
+### Limitations and security: Reporting security vulnerabilities
+
+> If you believe you
 
 ## GitHub language statistics
 
@@ -75,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 557
-- Forks at capture: 117
-- Last updated: 2026-11-17T22:03:05Z
-- Last pushed: 2026-09-15T04:25:11Z
+- Stars at capture: 556
+- Forks at capture: 118
+- Last updated: 2026-12-04T03:30:23Z
+- Last pushed: 2026-12-04T11:22:09Z
 - Topics: accessibility, accessibility-insights, hacktoberfest, microsoft, tool, windows
 
 ## Required manual review

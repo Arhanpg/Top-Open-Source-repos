@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:18:11+00:00'
+evidence_fingerprint: 53d3d3e87adef75d1bfc918bd9ddccfd3c1c5f743eb235e00e9ca88503852230
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/kas
+  repository_id: 94209109
+  url: https://github.com/siemens/kas
+  description: Setup tool for bitbake based projects
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-03T06:35:38Z'
+  stars: 619
+  readme_url: https://github.com/siemens/kas/blob/master/README.rst
+  readme_path: README.rst
+  readme_sha: 0d959619481d64247829f862cdbff392aaf98ff8
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - setup.py
+  - docs/Makefile
+  - docs/requirements.txt
+  source_files_inspected:
+  - kas/__main__.py
+  - kas/__init__.py
+  - kas/__version__.py
+  - kas/attestation.py
+  repository_tree:
+    status: captured
+    sha: ead7afeb6497e72b14d3dde09d52dfacf958ca13
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Setup tool for bitbake based projects =====================================
+  why_used: Setup tool for bitbake based projects
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - CommonMark
+    - colorlog
+    - distro
+    - gitpython
+    - jsonschema
+    - pyyaml
+    - sphinx
+    - sphinx-argparse
+    - sphinx-rtd-theme
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: kas/__main__.py, kas/__init__.py,
+    kas/__version__.py, kas/attestation.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/kas/blob/master/README.rst
+  path: README.rst
+  blob_sha: 0d959619481d64247829f862cdbff392aaf98ff8
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 6784b58f9cb1d2a24c1f089f4fbc4ec281c33bc6
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 6e6b181919766bfd64944ac72338f46fcd095b2f
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 8052e58bd60e9c46458412078ab518579299b3af
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: e81685040fd4d4f11e456634bc05e8e690be9529
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 8f56f00a849ff9018ae57621f3045820a0ec5d54
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 353059
+    Shell: 51328
+    Dockerfile: 7544
+- type: Git tree
+  status: captured
+  sha: ead7afeb6497e72b14d3dde09d52dfacf958ca13
+  truncated: false
+- type: source_file
+  path: kas/__main__.py
+  blob_sha: 0c4b68eae625ea71b6861c0ae4466b92183e8fba
+  retrieved: true
+- type: source_file
+  path: kas/__init__.py
+  blob_sha: 3137e8b4d3a8d04e407756016217ed06c7568879
+  retrieved: true
+- type: source_file
+  path: kas/__version__.py
+  blob_sha: 1939ef81b6412d86bf0fdc1a1a3dbc525dea628c
+  retrieved: true
+- type: source_file
+  path: kas/attestation.py
+  blob_sha: abfe06c362e19ae299277e25fa6fe350dea04022
+  retrieved: true

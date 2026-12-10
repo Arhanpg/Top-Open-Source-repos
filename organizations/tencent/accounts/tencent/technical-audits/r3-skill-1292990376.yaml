@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:02:18+00:00'
+evidence_fingerprint: bf47411e6d8bd0f43fe60123486b712eb1239a21bed17b1a5d63d0ebe7e2b227
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/R3-Skill
+  repository_id: 1292990376
+  url: https://github.com/Tencent/R3-Skill
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-08T03:24:38Z'
+  stars: 30
+  readme_url: https://github.com/Tencent/R3-Skill/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6726a6e7397c656b7db46b18cf9f0e9f97f30065
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - infer.py
+  - reproduce.py
+  repository_tree:
+    status: captured
+    sha: 78c66bece9726607cc7648212c51b1a3c449e683
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A query-conditional benchmark (**R3-Skill**) and a two-stage retriever (**R3-Embedding + R3-Reranker**)
+    for LLM agent skill routing.
+  why_used: A query-conditional benchmark (**R3-Skill**) and a two-stage retriever (**R3-Embedding + R3-Reranker**)
+    for LLM agent skill routing.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - numpy
+    - sentence-transformers
+    - torch
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: infer.py, reproduce.py'
+  setup_and_usage:
+  - '5. Quick start: pip install -r requirements.txt'
+  - '5. Quick start: Download the released model weights and place them under:'
+  - '5. Quick start: pip install -U huggingface_hub'
+  - '5. Quick start: hf download tencent/R3-embedding-0.6b --local-dir models/r3-embedding'
+  - '5. Quick start: hf download tencent/R3-rerank-0.6b --local-dir models/r3-reranker'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/R3-Skill/blob/main/README.md
+  path: README.md
+  blob_sha: 6726a6e7397c656b7db46b18cf9f0e9f97f30065
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 36a691049a501fa17e3d4f61b7c85c0e2cf5fe29
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 13556
+- type: Git tree
+  status: captured
+  sha: 78c66bece9726607cc7648212c51b1a3c449e683
+  truncated: false
+- type: source_file
+  path: infer.py
+  blob_sha: 3182acd2defc88ffed6fbcb66c04b16caa3d942b
+  retrieved: true
+- type: source_file
+  path: reproduce.py
+  blob_sha: 3626a15978f4252ed19454ba857e472a4a1f0df6
+  retrieved: true

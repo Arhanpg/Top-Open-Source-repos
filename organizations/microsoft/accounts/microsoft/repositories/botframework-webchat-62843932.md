@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:22:33+00:00
+- Captured: 2026-12-10T12:37:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,7 +77,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | HTML | 4,013,743 |
-| TypeScript | 2,987,132 |
+| TypeScript | 2,987,029 |
 | JavaScript | 864,670 |
 | CSS | 231,320 |
 | Makefile | 3,936 |
@@ -107,8 +107,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 1785
 - Forks at capture: 1599
-- Last updated: 2026-11-19T20:03:38Z
-- Last pushed: 2026-11-23T18:47:00Z
+- Last updated: 2026-11-28T23:35:02Z
+- Last pushed: 2026-12-04T23:06:20Z
 - Topics: adaptive-cards, azure-bot-services, bot, bot-framework, chat, chatbot, conversational-ai, conversational-ui
 
 ## Required manual review

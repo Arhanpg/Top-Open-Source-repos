@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-09T19:32:39+00:00
+Updated: 2026-12-10T13:22:19+00:00
 
 ## Status counts
 
-- evidence_only: 102
+- evidence_only: 111
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -116,6 +116,15 @@ Updated: 2026-12-09T19:32:39+00:00
 | aws-advanced-odbc-wrapper-1023848080 | evidence_only | [aws-advanced-odbc-wrapper-1023848080.md](aws-advanced-odbc-wrapper-1023848080.md) | [aws-advanced-odbc-wrapper-1023848080.yaml](aws-advanced-odbc-wrapper-1023848080.yaml) |
 | aws-advanced-python-wrapper-644880826 | evidence_only | [aws-advanced-python-wrapper-644880826.md](aws-advanced-python-wrapper-644880826.md) | [aws-advanced-python-wrapper-644880826.yaml](aws-advanced-python-wrapper-644880826.yaml) |
 | aws-advanced-ruby-driver-wrapper-1233308150 | evidence_only | [aws-advanced-ruby-driver-wrapper-1233308150.md](aws-advanced-ruby-driver-wrapper-1233308150.md) | [aws-advanced-ruby-driver-wrapper-1233308150.yaml](aws-advanced-ruby-driver-wrapper-1233308150.yaml) |
+| aws-advanced-wrapper-docs-1366642691 | evidence_only | [aws-advanced-wrapper-docs-1366642691.md](aws-advanced-wrapper-docs-1366642691.md) | [aws-advanced-wrapper-docs-1366642691.yaml](aws-advanced-wrapper-docs-1366642691.yaml) |
+| aws-app-mesh-controller-for-k8s-174389100 | evidence_only | [aws-app-mesh-controller-for-k8s-174389100.md](aws-app-mesh-controller-for-k8s-174389100.md) | [aws-app-mesh-controller-for-k8s-174389100.yaml](aws-app-mesh-controller-for-k8s-174389100.yaml) |
+| aws-app-mesh-examples-158870838 | evidence_only | [aws-app-mesh-examples-158870838.md](aws-app-mesh-examples-158870838.md) | [aws-app-mesh-examples-158870838.yaml](aws-app-mesh-examples-158870838.yaml) |
+| aws-app-mesh-roadmap-177869502 | evidence_only | [aws-app-mesh-roadmap-177869502.md](aws-app-mesh-roadmap-177869502.md) | [aws-app-mesh-roadmap-177869502.yaml](aws-app-mesh-roadmap-177869502.yaml) |
+| aws-application-networking-k8s-561149177 | evidence_only | [aws-application-networking-k8s-561149177.md](aws-application-networking-k8s-561149177.md) | [aws-application-networking-k8s-561149177.yaml](aws-application-networking-k8s-561149177.yaml) |
+| aws-appsync-community-172143182 | evidence_only | [aws-appsync-community-172143182.md](aws-appsync-community-172143182.md) | [aws-appsync-community-172143182.yaml](aws-appsync-community-172143182.yaml) |
+| aws-aspnet-cognito-identity-provider-151462119 | evidence_only | [aws-aspnet-cognito-identity-provider-151462119.md](aws-aspnet-cognito-identity-provider-151462119.md) | [aws-aspnet-cognito-identity-provider-151462119.yaml](aws-aspnet-cognito-identity-provider-151462119.yaml) |
+| aws-auto-scaling-custom-resource-134911404 | evidence_only | [aws-auto-scaling-custom-resource-134911404.md](aws-auto-scaling-custom-resource-134911404.md) | [aws-auto-scaling-custom-resource-134911404.yaml](aws-auto-scaling-custom-resource-134911404.yaml) |
+| aws-bedrock-token-generator-java-1007229125 | evidence_only | [aws-bedrock-token-generator-java-1007229125.md](aws-bedrock-token-generator-java-1007229125.md) | [aws-bedrock-token-generator-java-1007229125.yaml](aws-bedrock-token-generator-java-1007229125.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:52:46+00:00
+- Generated: 2026-12-10T13:07:47+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript, PowerShell, Jupyter Notebook, Python, TypeScript, CSS, C#, Bicep, HTML, MATLAB
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @azure/identity, @eslint/js, @inquirer/prompts, @microsoft/managed-apps, @microsoft/managed-apps-cli, @microsoft/managed-apps-vite-plugin, @microsoft/rayfin-cli, @types/node, @types/papaparse, @types/react, @types/react-dom, @vitejs/plugin-react, eslint, eslint-plugin-react-hooks, eslint-plugin-react-refresh, globals, papaparse, react, react-dom, typescript, typescript-eslint, vite, vite-plugin-singlefile, vitest
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Archive/app/package.json, Archive/installer/package.json, Archive/installer/managed-cli/package.json
 - Sampled source files: Archive/installer/src/server.js, Archive/installer/src/web/app.js, Archive/app/eslint.config.js, Archive/app/src/App.tsx
 - Git tree state: captured
-- Evidence fingerprint: c645f1c8f5a41efee6b27e818605a1a16ca44ec48cd768ab9a538b79eadeab01
+- Evidence fingerprint: d367c44e02e30b6730c4e6bdac618f888c37f5c5f5ce68f40591486f25942a76
 
 ## Unverified / unknown
 

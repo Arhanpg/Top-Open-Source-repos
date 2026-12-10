@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:18:58+00:00'
+evidence_fingerprint: ad8a84c76607baf7baff138d3cfc163ef8946a4c18a9656ad2879071dbdf3675
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-auto-scaling-custom-resource
+  repository_id: 134911404
+  url: https://github.com/aws/aws-auto-scaling-custom-resource
+  description: Libraries, samples, and tools to help AWS customers onboard with custom resource auto scaling.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-17T04:01:30Z'
+  stars: 88
+  readme_url: https://github.com/aws/aws-auto-scaling-custom-resource/blob/master/README.md
+  readme_path: README.md
+  readme_sha: af6d3f530fec12d8ca4e9b7bcff3e63890864cb8
+  manifest_paths:
+  - sample-api-server/api_home/Dockerfile
+  source_files_inspected:
+  - sample-api-server/api_home/usr/lib/cgi-bin/api.py
+  - sample-api-server/api_home/scripts/setup.sh
+  repository_tree:
+    status: captured
+    sha: b8c675655e31d92934d0da2d8e376545f918aed7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This *aws-auto-scaling-custom-resource* repository contains AWS CloudFormation templates and instructions
+    to build, test, and remove automatic scaling for custom resources by using AWS serverless functions. In this
+    context, a *custom resource* is an object that allows you to use the automatic scaling features of Application
+    Auto Scaling with your own application or service.
+  why_used: Libraries, samples, and tools to help AWS customers onboard with custom resource auto scaling.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sample-api-server/api_home/usr/lib/cgi-bin/api.py,
+    sample-api-server/api_home/scripts/setup.sh'
+  setup_and_usage:
+  - 'Getting Started with Application Auto Scaling Custom Resources: This *aws-auto-scaling-custom-resource* repository
+    contains AWS CloudFormation templates and instructions to build, test, and remove automatic scaling for custom
+    resources by using AWS serverless functions. In this context, a *custom resource* is an object that allows you
+    to use the automatic scaling features of Application Auto Scaling with your o'
+  - 'Getting Started with Application Auto Scaling Custom Resources: An AWS CloudFormation template is a JSON or
+    YAML-formatted text file that describes the AWS infrastructure needed to run an application or service along
+    with any interconnections among infrastructure components. The included AWS CloudFormation template launches
+    a collection of AWS resources, including a new Amazon API Gateway REST API, as a stack. '
+  - 'Getting Started with Application Auto Scaling Custom Resources: When everything is deployed and configured,
+    you''ll have the following environment in your AWS account.'
+  - 'Getting Started with Application Auto Scaling Custom Resources: You can use the *aws-auto-scaling-custom-resource*
+    repository and the following procedures as the starting point for your customizations. More information about
+    this approach to custom resource auto scaling is detailed in this Auto Scaling Production Services on Titus
+    blog post.'
+  - 'Getting Started with Application Auto Scaling Custom Resources: If you encounter an issue with the CloudFormation
+    template, or if you are unsure how to solve a problem, we want to hear about it. Please create a GitHub issue.
+    We welcome all feedback, pull requests, and other contributions.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-auto-scaling-custom-resource/blob/master/README.md
+  path: README.md
+  blob_sha: af6d3f530fec12d8ca4e9b7bcff3e63890864cb8
+  retrieved: true
+- type: manifest
+  path: sample-api-server/api_home/Dockerfile
+  blob_sha: a8025c0e59113d7a8e75fdeff9103db196875ebb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6551
+    Shell: 1748
+    Dockerfile: 532
+    HTML: 117
+- type: Git tree
+  status: captured
+  sha: b8c675655e31d92934d0da2d8e376545f918aed7
+  truncated: false
+- type: source_file
+  path: sample-api-server/api_home/usr/lib/cgi-bin/api.py
+  blob_sha: 5955fc6f25929587aff0cb72a59a8d080307e9bb
+  retrieved: true
+- type: source_file
+  path: sample-api-server/api_home/scripts/setup.sh
+  blob_sha: 8f7e4a33e1ded936c03d403be6ae3147bf819e85
+  retrieved: true

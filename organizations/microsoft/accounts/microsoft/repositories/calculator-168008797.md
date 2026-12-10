@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:15:33+00:00
+- Captured: 2026-12-10T12:40:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,8 +64,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 1,483,050 |
-| C++ | 930,331 |
+| C# | 1,497,187 |
+| C++ | 936,664 |
 | C | 36,701 |
 | PowerShell | 13,596 |
 | Shell | 1,286 |
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 31102
-- Forks at capture: 5837
-- Last updated: 2026-11-28T23:44:00Z
-- Last pushed: 2026-10-23T21:15:23Z
+- Stars at capture: 31103
+- Forks at capture: 5839
+- Last updated: 2026-12-05T21:21:08Z
+- Last pushed: 2026-12-04T21:14:10Z
 - Topics: cpp, csharp, uwp, windows, windows-10, windows-11, xaml
 
 ## Required manual review

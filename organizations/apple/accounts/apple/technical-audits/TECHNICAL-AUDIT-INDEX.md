@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-12-09T19:32:42+00:00
+Updated: 2026-12-10T13:22:24+00:00
 
 ## Status counts
 
-- evidence_only: 113
+- evidence_only: 121
 - insufficient_evidence: 1
 - manual_reviewed: 7
 
@@ -130,6 +130,14 @@ Updated: 2026-12-09T19:32:42+00:00
 | swift-async-dns-resolver-289113850 | evidence_only | [swift-async-dns-resolver-289113850.md](swift-async-dns-resolver-289113850.md) | [swift-async-dns-resolver-289113850.yaml](swift-async-dns-resolver-289113850.yaml) |
 | swift-atomics-300450780 | evidence_only | [swift-atomics-300450780.md](swift-atomics-300450780.md) | [swift-atomics-300450780.yaml](swift-atomics-300450780.yaml) |
 | swift-binary-parsing-989682482 | evidence_only | [swift-binary-parsing-989682482.md](swift-binary-parsing-989682482.md) | [swift-binary-parsing-989682482.yaml](swift-binary-parsing-989682482.yaml) |
+| swift-cassandra-client-523839737 | evidence_only | [swift-cassandra-client-523839737.md](swift-cassandra-client-523839737.md) | [swift-cassandra-client-523839737.yaml](swift-cassandra-client-523839737.yaml) |
+| swift-certificates-550482660 | evidence_only | [swift-certificates-550482660.md](swift-certificates-550482660.md) | [swift-certificates-550482660.yaml](swift-certificates-550482660.yaml) |
+| swift-clang-45423447 | evidence_only | [swift-clang-45423447.md](swift-clang-45423447.md) | [swift-clang-45423447.yaml](swift-clang-45423447.yaml) |
+| swift-clang-tools-extra-159256892 | evidence_only | [swift-clang-tools-extra-159256892.md](swift-clang-tools-extra-159256892.md) | [swift-clang-tools-extra-159256892.yaml](swift-clang-tools-extra-159256892.yaml) |
+| swift-cluster-membership-284813535 | evidence_only | [swift-cluster-membership-284813535.md](swift-cluster-membership-284813535.md) | [swift-cluster-membership-284813535.yaml](swift-cluster-membership-284813535.yaml) |
+| swift-collections-339202510 | evidence_only | [swift-collections-339202510.md](swift-collections-339202510.md) | [swift-collections-339202510.yaml](swift-collections-339202510.yaml) |
+| swift-collections-benchmark-349577257 | evidence_only | [swift-collections-benchmark-349577257.md](swift-collections-benchmark-349577257.md) | [swift-collections-benchmark-349577257.yaml](swift-collections-benchmark-349577257.yaml) |
+| swift-compiler-rt-50524437 | evidence_only | [swift-compiler-rt-50524437.md](swift-compiler-rt-50524437.md) | [swift-compiler-rt-50524437.yaml](swift-compiler-rt-50524437.yaml) |
 | swiftusd-1027849444 | evidence_only | [swiftusd-1027849444.md](swiftusd-1027849444.md) | [swiftusd-1027849444.yaml](swiftusd-1027849444.yaml) |
 | swiftusd-ast-answerer-1027849920 | evidence_only | [swiftusd-ast-answerer-1027849920.md](swiftusd-ast-answerer-1027849920.md) | [swiftusd-ast-answerer-1027849920.yaml](swiftusd-ast-answerer-1027849920.yaml) |
 | swiftusd-tests-1027849686 | evidence_only | [swiftusd-tests-1027849686.md](swiftusd-tests-1027849686.md) | [swiftusd-tests-1027849686.yaml](swiftusd-tests-1027849686.yaml) |

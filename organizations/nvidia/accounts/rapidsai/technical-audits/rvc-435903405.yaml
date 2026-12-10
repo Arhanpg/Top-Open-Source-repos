@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:11:31+00:00'
+evidence_fingerprint: ee12a08c2f5894556760dc62d87e075b56b2dd13f7265e338525ce82fc356139
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/rvc
+  repository_id: 435903405
+  url: https://github.com/rapidsai/rvc
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-27T22:20:11Z'
+  stars: 5
+  readme_url: https://github.com/rapidsai/rvc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b8be8156ca11bf3e6f564a21fd4a2e0d3ed77199
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/rvc_cli/rvc.go
+  - cmd/rvc_serverless/rvc_serverless.go
+  - pkg/rvc/rvc.go
+  - pkg/rvc/rvc_test.go
+  repository_tree:
+    status: captured
+    sha: 64dc95eae09331d8c6895207cf1c88b9b39c4032
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: rvc (_RAPIDS version converter_) is a tool built with Golang that automatically convert a RAPIDS version
+    (CalVer) to a ucxx version (SemVer) and vice versa.
+  why_used: rvc (_RAPIDS version converter_) is a tool built with Golang that automatically convert a RAPIDS version
+    (CalVer) to a ucxx version (SemVer) and vice versa.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-lambda-go
+    - github.com/davecgh/go-spew
+    - github.com/pmezard/go-difflib
+    - github.com/stretchr/testify
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/rvc_cli/rvc.go,
+    cmd/rvc_serverless/rvc_serverless.go, pkg/rvc/rvc.go, pkg/rvc/rvc_test.go'
+  setup_and_usage:
+  - 'Installation: Download the latest binary from GitHub and add it to one of your PATH directories:'
+  - 'Installation: wget https://github.com/rapidsai/rvc/releases/latest/download/rvc -O rvc'
+  - 'Installation: sudo mv ./rvc /usr/local/bin'
+  - 'Usage: -rapids and ucx-py options are mutually exclusive.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/rvc/blob/main/README.md
+  path: README.md
+  blob_sha: b8be8156ca11bf3e6f564a21fd4a2e0d3ed77199
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 433c94e859ff38dd153e2844681a693e61a78461
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 2884b8df32f8c93412cfbd149e0633ec2b961d40
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 8103
+    Go: 7500
+    Makefile: 690
+- type: Git tree
+  status: captured
+  sha: 64dc95eae09331d8c6895207cf1c88b9b39c4032
+  truncated: false
+- type: source_file
+  path: cmd/rvc_cli/rvc.go
+  blob_sha: b70c024575b5a20c8a18dcc0f2594bac1b1912cb
+  retrieved: true
+- type: source_file
+  path: cmd/rvc_serverless/rvc_serverless.go
+  blob_sha: bcf921a79d74fd9263e575afd2e5105a39d34a1c
+  retrieved: true
+- type: source_file
+  path: pkg/rvc/rvc.go
+  blob_sha: d652f5a5c389d613209114c55076654933745c21
+  retrieved: true
+- type: source_file
+  path: pkg/rvc/rvc_test.go
+  blob_sha: fde46b7ca80174aeaed059c03e9ad928d4d7c6fb
+  retrieved: true

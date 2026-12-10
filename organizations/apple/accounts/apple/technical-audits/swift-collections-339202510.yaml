@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:13:47+00:00'
+evidence_fingerprint: 761f46b737e85c697eda5f40ebcb49dfc56c03b23ae09ec3a9596e7b7e4937b6
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-collections
+  repository_id: 339202510
+  url: https://github.com/apple/swift-collections
+  description: Commonly used data structures for Swift
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T21:51:54Z'
+  stars: 4563
+  readme_url: https://github.com/apple/swift-collections/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3ed4c5d12bd0789f835b3e6223b2884daa650b5a
+  manifest_paths:
+  - CMakeLists.txt
+  - Sources/CMakeLists.txt
+  - cmake/modules/CMakeLists.txt
+  - Sources/BasicContainers/CMakeLists.txt
+  - Sources/BitCollections/CMakeLists.txt
+  - Sources/Collections/CMakeLists.txt
+  source_files_inspected:
+  - Benchmarks/Sources/CppBenchmarks/src/CustomHash.h
+  - Benchmarks/Sources/CppBenchmarks/src/DequeBenchmarks.cpp
+  - Benchmarks/Sources/CppBenchmarks/src/Hashing.cpp
+  - Benchmarks/Sources/CppBenchmarks/src/MapBenchmarks.cpp
+  repository_tree:
+    status: captured
+    sha: 278d5a637c401cadc1cb05fc6c5614e6daecfaac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Swift Collections** is an open-source package of data structure implementations for the Swift programming
+    language.'
+  why_used: Commonly used data structures for Swift
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Python
+    - CMake
+    - C++
+    - Shell
+    - Rust
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Benchmarks/Sources/CppBenchmarks/src/CustomHash.h,
+    Benchmarks/Sources/CppBenchmarks/src/DequeBenchmarks.cpp, Benchmarks/Sources/CppBenchmarks/src/Hashing.cpp,
+    Benchmarks/Sources/CppBenchmarks/src/MapBenchmarks.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-collections/blob/main/README.md
+  path: README.md
+  blob_sha: 3ed4c5d12bd0789f835b3e6223b2884daa650b5a
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 0fb2d7fd9b58934a7dbe526b3101ca108bcea57e
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: 9cb5006b87e1dd09511e65a7cc3e3df989e069f5
+  retrieved: true
+- type: manifest
+  path: cmake/modules/CMakeLists.txt
+  blob_sha: 9e58cf7fe6ec022a41395e30a4d20ed1f4a3d416
+  retrieved: true
+- type: manifest
+  path: Sources/BasicContainers/CMakeLists.txt
+  blob_sha: e1fb563a2349f135a13a5b1eb2ef21e4afa7a119
+  retrieved: true
+- type: manifest
+  path: Sources/BitCollections/CMakeLists.txt
+  blob_sha: c608de4734324d71bcb2f996f43fea8a5bf76a02
+  retrieved: true
+- type: manifest
+  path: Sources/Collections/CMakeLists.txt
+  blob_sha: d49a87be5b1e713bdf1de51f9c1269635fb8e34b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 4750367
+    Python: 50327
+    CMake: 47577
+    C++: 34757
+    Shell: 12217
+    Rust: 2693
+    C: 936
+- type: Git tree
+  status: captured
+  sha: 278d5a637c401cadc1cb05fc6c5614e6daecfaac
+  truncated: false
+- type: source_file
+  path: Benchmarks/Sources/CppBenchmarks/src/CustomHash.h
+  blob_sha: 3b1147bcc0e56191369d820aa702ff83078f404f
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Sources/CppBenchmarks/src/DequeBenchmarks.cpp
+  blob_sha: b951f40171e24e76ff6deee328efcb829d233035
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Sources/CppBenchmarks/src/Hashing.cpp
+  blob_sha: 5e6df93d81315a4cc87f0baa5f41e18193b62272
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Sources/CppBenchmarks/src/MapBenchmarks.cpp
+  blob_sha: 965e5253467110c49ea722f41605c5b33bfabe63
+  retrieved: true

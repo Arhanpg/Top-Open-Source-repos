@@ -1,10 +1,10 @@
 # Technical audits — swiftlang
 
-Updated: 2026-12-09T19:32:35+00:00
+Updated: 2026-12-10T13:22:26+00:00
 
 ## Status counts
 
-- evidence_only: 82
+- evidence_only: 83
 
 ## Repository dossiers
 
@@ -76,6 +76,7 @@ Updated: 2026-12-09T19:32:35+00:00
 | swift-sdk-generator-596282217 | evidence_only | [swift-sdk-generator-596282217.md](swift-sdk-generator-596282217.md) | [swift-sdk-generator-596282217.yaml](swift-sdk-generator-596282217.yaml) |
 | swift-se0270-range-set-238744366 | evidence_only | [swift-se0270-range-set-238744366.md](swift-se0270-range-set-238744366.md) | [swift-se0270-range-set-238744366.yaml](swift-se0270-range-set-238744366.yaml) |
 | swift-se0288-is-power-404417247 | evidence_only | [swift-se0288-is-power-404417247.md](swift-se0288-is-power-404417247.md) | [swift-se0288-is-power-404417247.yaml](swift-se0288-is-power-404417247.yaml) |
+| swift-serialization-1465099900 | evidence_only | [swift-serialization-1465099900.md](swift-serialization-1465099900.md) | [swift-serialization-1465099900.yaml](swift-serialization-1465099900.yaml) |
 | swift-server-todos-tutorial-995168504 | evidence_only | [swift-server-todos-tutorial-995168504.md](swift-server-todos-tutorial-995168504.md) | [swift-server-todos-tutorial-995168504.yaml](swift-server-todos-tutorial-995168504.yaml) |
 | swift-source-compat-suite-78574614 | evidence_only | [swift-source-compat-suite-78574614.md](swift-source-compat-suite-78574614.md) | [swift-source-compat-suite-78574614.yaml](swift-source-compat-suite-78574614.yaml) |
 | swift-standard-library-preview-238084703 | evidence_only | [swift-standard-library-preview-238084703.md](swift-standard-library-preview-238084703.md) | [swift-standard-library-preview-238084703.yaml](swift-standard-library-preview-238084703.yaml) |

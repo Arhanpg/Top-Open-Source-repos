@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-09T19:32:45+00:00
+Updated: 2026-12-10T13:22:22+00:00
 
 ## Status counts
 
-- evidence_only: 145
+- evidence_only: 153
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -154,6 +154,14 @@ Updated: 2026-12-09T19:32:45+00:00
 | aws-codecommit-user-guide-123160167 | evidence_only | [aws-codecommit-user-guide-123160167.md](aws-codecommit-user-guide-123160167.md) | [aws-codecommit-user-guide-123160167.yaml](aws-codecommit-user-guide-123160167.yaml) |
 | aws-codedeploy-user-guide-115057593 | evidence_only | [aws-codedeploy-user-guide-115057593.md](aws-codedeploy-user-guide-115057593.md) | [aws-codedeploy-user-guide-115057593.yaml](aws-codedeploy-user-guide-115057593.yaml) |
 | aws-codepipeline-user-guide-115057467 | evidence_only | [aws-codepipeline-user-guide-115057467.md](aws-codepipeline-user-guide-115057467.md) | [aws-codepipeline-user-guide-115057467.yaml](aws-codepipeline-user-guide-115057467.yaml) |
+| aws-codestar-user-guide-122519958 | evidence_only | [aws-codestar-user-guide-122519958.md](aws-codestar-user-guide-122519958.md) | [aws-codestar-user-guide-122519958.yaml](aws-codestar-user-guide-122519958.yaml) |
+| aws-config-developer-guide-135743614 | evidence_only | [aws-config-developer-guide-135743614.md](aws-config-developer-guide-135743614.md) | [aws-config-developer-guide-135743614.yaml](aws-config-developer-guide-135743614.yaml) |
+| aws-control-tower-guide-193992748 | evidence_only | [aws-control-tower-guide-193992748.md](aws-control-tower-guide-193992748.md) | [aws-control-tower-guide-193992748.yaml](aws-control-tower-guide-193992748.yaml) |
+| aws-cost-management-user-guide-113923027 | evidence_only | [aws-cost-management-user-guide-113923027.md](aws-cost-management-user-guide-113923027.md) | [aws-cost-management-user-guide-113923027.yaml](aws-cost-management-user-guide-113923027.yaml) |
+| aws-cpp-developer-guide-66300714 | evidence_only | [aws-cpp-developer-guide-66300714.md](aws-cpp-developer-guide-66300714.md) | [aws-cpp-developer-guide-66300714.yaml](aws-cpp-developer-guide-66300714.yaml) |
+| aws-cryptography-overview-developer-guide-161683636 | evidence_only | [aws-cryptography-overview-developer-guide-161683636.md](aws-cryptography-overview-developer-guide-161683636.md) | [aws-cryptography-overview-developer-guide-161683636.yaml](aws-cryptography-overview-developer-guide-161683636.yaml) |
+| aws-cur-user-guide-236627929 | evidence_only | [aws-cur-user-guide-236627929.md](aws-cur-user-guide-236627929.md) | [aws-cur-user-guide-236627929.yaml](aws-cur-user-guide-236627929.yaml) |
+| aws-data-exchange-user-guide-224023192 | evidence_only | [aws-data-exchange-user-guide-224023192.md](aws-data-exchange-user-guide-224023192.md) | [aws-data-exchange-user-guide-224023192.yaml](aws-data-exchange-user-guide-224023192.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

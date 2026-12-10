@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:19:07+00:00'
+evidence_fingerprint: ad86218a0d708bfb95940015dc499cb9ba75167ea246b7277f6d85db7c44828b
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/pre-commit-hooks
+  repository_id: 468009423
+  url: https://github.com/aws-ia/pre-commit-hooks
+  description: Custom pre-commit hooks
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-02T23:04:59Z'
+  stars: 5
+  readme_url: null
+  readme_path: null
+  readme_sha: null
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - custom_py_hooks/validate_semantic_version.py
+  - hooks/submodule-sanity-check.sh
+  - setup.py
+  repository_tree:
+    status: captured
+    sha: f65fccad60eb1036b9cb59b07f41ddabb912b0f0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Custom pre-commit hooks
+  why_used: Custom pre-commit hooks
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: custom_py_hooks/__init__.py,
+    custom_py_hooks/validate_semantic_version.py, hooks/submodule-sanity-check.sh, setup.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: low
+evidence_sources:
+- type: README
+  url: null
+  path: null
+  blob_sha: null
+  retrieved: false
+- type: manifest
+  path: setup.py
+  blob_sha: 3d93aefb2da505dba9c0114404cfaaeee5ad0d3f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 769
+    Shell: 109
+- type: Git tree
+  status: captured
+  sha: f65fccad60eb1036b9cb59b07f41ddabb912b0f0
+  truncated: false
+- type: source_file
+  path: custom_py_hooks/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: custom_py_hooks/validate_semantic_version.py
+  blob_sha: 2d4d44ab94f93acaf956fdbe69d237c3562cc594
+  retrieved: true
+- type: source_file
+  path: hooks/submodule-sanity-check.sh
+  blob_sha: 5db0a7469e1c2f15e3f04c30eb328480053075af
+  retrieved: true
+- type: source_file
+  path: setup.py
+  blob_sha: 3d93aefb2da505dba9c0114404cfaaeee5ad0d3f
+  retrieved: true

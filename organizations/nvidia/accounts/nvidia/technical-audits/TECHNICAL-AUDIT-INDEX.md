@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-09T19:32:47+00:00
+Updated: 2026-12-10T13:22:28+00:00
 
 ## Status counts
 
-- evidence_only: 98
+- evidence_only: 106
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -104,7 +104,15 @@ Updated: 2026-12-09T19:32:47+00:00
 | nemo-inspector-892831303 | evidence_only | [nemo-inspector-892831303.md](nemo-inspector-892831303.md) | [nemo-inspector-892831303.yaml](nemo-inspector-892831303.yaml) |
 | nemo-relay-1197824527 | evidence_only | [nemo-relay-1197824527.md](nemo-relay-1197824527.md) | [nemo-relay-1197824527.yaml](nemo-relay-1197824527.yaml) |
 | nemo-relay-plugins-1353826079 | evidence_only | [nemo-relay-plugins-1353826079.md](nemo-relay-plugins-1353826079.md) | [nemo-relay-plugins-1353826079.yaml](nemo-relay-plugins-1353826079.yaml) |
+| nemo-retriever-846145923 | evidence_only | [nemo-retriever-846145923.md](nemo-retriever-846145923.md) | [nemo-retriever-846145923.yaml](nemo-retriever-846145923.yaml) |
+| nemo-speech-cpp-1301504857 | evidence_only | [nemo-speech-cpp-1301504857.md](nemo-speech-cpp-1301504857.md) | [nemo-speech-cpp-1301504857.yaml](nemo-speech-cpp-1301504857.yaml) |
+| nemo-speech-data-processor-561873538 | evidence_only | [nemo-speech-data-processor-561873538.md](nemo-speech-data-processor-561873538.md) | [nemo-speech-data-processor-561873538.yaml](nemo-speech-data-processor-561873538.yaml) |
+| nemo-text-processing-561932404 | evidence_only | [nemo-text-processing-561932404.md](nemo-text-processing-561932404.md) | [nemo-text-processing-561932404.yaml](nemo-text-processing-561932404.yaml) |
+| nemoclaw-1182547092 | evidence_only | [nemoclaw-1182547092.md](nemoclaw-1182547092.md) | [nemoclaw-1182547092.yaml](nemoclaw-1182547092.yaml) |
+| nemotron-cortexa-1025051196 | evidence_only | [nemotron-cortexa-1025051196.md](nemotron-cortexa-1025051196.md) | [nemotron-cortexa-1025051196.yaml](nemotron-cortexa-1025051196.yaml) |
+| nomos-1246889904 | evidence_only | [nomos-1246889904.md](nomos-1246889904.md) | [nomos-1246889904.yaml](nomos-1246889904.yaml) |
 | nppdx-1279262943 | evidence_only | [nppdx-1279262943.md](nppdx-1279262943.md) | [nppdx-1279262943.yaml](nppdx-1279262943.yaml) |
+| nsightsystemsplugins-1149770146 | evidence_only | [nsightsystemsplugins-1149770146.md](nsightsystemsplugins-1149770146.md) | [nsightsystemsplugins-1149770146.yaml](nsightsystemsplugins-1149770146.yaml) |
 | nv-kernels-772692705 | evidence_only | [nv-kernels-772692705.md](nv-kernels-772692705.md) | [nv-kernels-772692705.yaml](nv-kernels-772692705.yaml) |
 | nvflare-388876833 | evidence_only | [nvflare-388876833.md](nvflare-388876833.md) | [nvflare-388876833.yaml](nvflare-388876833.yaml) |
 | nvidia-ai-enterprise-azureml-639108663 | evidence_only | [nvidia-ai-enterprise-azureml-639108663.md](nvidia-ai-enterprise-azureml-639108663.md) | [nvidia-ai-enterprise-azureml-639108663.yaml](nvidia-ai-enterprise-azureml-639108663.yaml) |

@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-09T19:32:38+00:00
+Updated: 2026-12-10T13:22:23+00:00
 
 ## Status counts
 
-- evidence_only: 106
+- evidence_only: 114
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -122,3 +122,11 @@ Updated: 2026-12-09T19:32:38+00:00
 | qt4c-176942974 | evidence_only | [qt4c-176942974.md](qt4c-176942974.md) | [qt4c-176942974.yaml](qt4c-176942974.yaml) |
 | qt4i-68989155 | evidence_only | [qt4i-68989155.md](qt4i-68989155.md) | [qt4i-68989155.yaml](qt4i-68989155.yaml) |
 | qt4w-162979885 | evidence_only | [qt4w-162979885.md](qt4w-162979885.md) | [qt4w-162979885.yaml](qt4w-162979885.yaml) |
+| qtaf-68911733 | evidence_only | [qtaf-68911733.md](qtaf-68911733.md) | [qtaf-68911733.yaml](qtaf-68911733.yaml) |
+| r3-skill-1292990376 | evidence_only | [r3-skill-1292990376.md](r3-skill-1292990376.md) | [r3-skill-1292990376.yaml](r3-skill-1292990376.yaml) |
+| raif-1021345950 | evidence_only | [raif-1021345950.md](raif-1021345950.md) | [raif-1021345950.yaml](raif-1021345950.yaml) |
+| rapidview-107961570 | evidence_only | [rapidview-107961570.md](rapidview-107961570.md) | [rapidview-107961570.yaml](rapidview-107961570.yaml) |
+| real-sr-290983604 | evidence_only | [real-sr-290983604.md](real-sr-290983604.md) | [real-sr-290983604.yaml](real-sr-290983604.yaml) |
+| rlsta-1203431212 | evidence_only | [rlsta-1203431212.md](rlsta-1203431212.md) | [rlsta-1203431212.yaml](rlsta-1203431212.yaml) |
+| romem-1215739103 | evidence_only | [romem-1215739103.md](romem-1215739103.md) | [romem-1215739103.yaml](romem-1215739103.yaml) |
+| rvms-bench-1180395093 | evidence_only | [rvms-bench-1180395093.md](rvms-bench-1180395093.md) | [rvms-bench-1180395093.yaml](rvms-bench-1180395093.yaml) |

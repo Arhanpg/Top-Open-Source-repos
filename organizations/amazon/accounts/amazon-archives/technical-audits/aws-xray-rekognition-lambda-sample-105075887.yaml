@@ -1,0 +1,205 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:21:47+00:00'
+evidence_fingerprint: 4d3309d1fde712b7f2d7fee2d0d6b5592f5c25617ea2716cfe5bc161d773bb62
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-xray-rekognition-lambda-sample
+  repository_id: 105075887
+  url: https://github.com/amazon-archives/aws-xray-rekognition-lambda-sample
+  description: Sample demonstrating AWS X-Ray instrumentation on Amazon Rekognition apps written on AWS Lambda
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-09T04:42:43Z'
+  stars: 17
+  readme_url: https://github.com/amazon-archives/aws-xray-rekognition-lambda-sample/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c72fed50841d21c737be3699d6087789cb7f3889
+  manifest_paths:
+  - Lambda/package.json
+  - Lambda/node_modules/async-listener/package.json
+  - Lambda/node_modules/async/package.json
+  - Lambda/node_modules/aws-sdk/package.json
+  - Lambda/node_modules/aws-xray-sdk-core/package.json
+  - Lambda/node_modules/base64-js/package.json
+  source_files_inspected:
+  - Client/jquery-3.2.1.min.js
+  - Client/xrayoperations.js
+  - Cloudformation/install.py
+  - Cloudformation/uninstall.py
+  repository_tree:
+    status: captured
+    sha: 884ba2d8926c2dcf0e50a530829334c8a31e790e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Table of Contents =================
+  why_used: Sample demonstrating AWS X-Ray instrumentation on Amazon Rekognition apps written on AWS Lambda
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - async
+    - aws-sdk
+    - aws-xray-sdk-core
+    - babel-cli
+    - babel-core
+    - babel-plugin-add-module-exports
+    - babel-plugin-istanbul
+    - babel-plugin-transform-es2015-modules-commonjs
+    - babel-preset-es2015
+    - babel-preset-es2017
+    - babelify
+    - benchmark
+    - bluebird
+    - browserify
+    - buffer
+    - chai
+    - cheerio
+    - codecov
+    - coffee-script
+    - coffeeify
+    - continuation-local-storage
+    - coveralls
+    - crypto-browserify
+    - cucumber
+    - es6-promise
+    - eslint
+    - events
+    - fs
+    - fs-extra
+    - gh-pages-deploy
+    - grunt
+    - grunt-contrib-clean
+    - grunt-jsdoc
+    - http
+    - insert-module-globals
+    - istanbul
+    - jasmine
+    - jasmine-core
+    - jmespath
+    - jsdoc
+    - json-loader
+    - karma
+    - karma-browserify
+    - karma-firefox-launcher
+    - karma-jasmine
+    - karma-mocha
+    - karma-mocha-reporter
+    - karma-phantomjs-launcher
+    - lodash
+    - mocha
+    - moment
+    - native-promise-only
+    - nock
+    - nyc
+    - pkginfo
+    - querystring
+    - recursive-readdir
+    - repl.history
+    - rimraf
+    - rollup
+    - rollup-plugin-node-resolve
+    - rollup-plugin-npm
+    - rsvp
+    - sax
+    - semver
+    - shimmer
+    - sinon
+    - sinon-chai
+    - standard
+    - tap
+    - tape
+    - typescript
+    - uglify-js
+    - underscore
+    - url
+    - uuid
+    - vinyl-buffer
+    - vinyl-source-stream
+    - watchify
+    - webpack
+    - winston
+    - xml2js
+    - xmlbuilder
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Client/jquery-3.2.1.min.js,
+    Client/xrayoperations.js, Cloudformation/install.py, Cloudformation/uninstall.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-xray-rekognition-lambda-sample/blob/master/README.md
+  path: README.md
+  blob_sha: c72fed50841d21c737be3699d6087789cb7f3889
+  retrieved: true
+- type: manifest
+  path: Lambda/package.json
+  blob_sha: 8a889da43298effe68563eb297d1b91d8a9b00cd
+  retrieved: true
+- type: manifest
+  path: Lambda/node_modules/async-listener/package.json
+  blob_sha: 7fcfca56099406fcd74911f961a37a185c83f099
+  retrieved: true
+- type: manifest
+  path: Lambda/node_modules/async/package.json
+  blob_sha: 0da5891ff52d9780d99a4e2edf4f6904ad44006c
+  retrieved: true
+- type: manifest
+  path: Lambda/node_modules/aws-sdk/package.json
+  blob_sha: 05b18c2dbc1f3f6ae0da700a7984d78f8fbcccd4
+  retrieved: true
+- type: manifest
+  path: Lambda/node_modules/aws-xray-sdk-core/package.json
+  blob_sha: 36172afbc786bbf7151ebf8d5ba8ef2a8e7f33f7
+  retrieved: true
+- type: manifest
+  path: Lambda/node_modules/base64-js/package.json
+  blob_sha: 6ca882ddfaa03478ea7c7086cf636774710166ad
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 18281
+    Python: 4525
+    CSS: 1526
+    HTML: 950
+- type: Git tree
+  status: captured
+  sha: 884ba2d8926c2dcf0e50a530829334c8a31e790e
+  truncated: false
+- type: source_file
+  path: Client/jquery-3.2.1.min.js
+  blob_sha: 644d35e274fd64ddaf6d12af813e820c424176a9
+  retrieved: true
+- type: source_file
+  path: Client/xrayoperations.js
+  blob_sha: 1293771de962a93b882031ed8c7af8ff63373121
+  retrieved: true
+- type: source_file
+  path: Cloudformation/install.py
+  blob_sha: 83f9fd51a646e4bb5206b01dc604f77e44c98171
+  retrieved: true
+- type: source_file
+  path: Cloudformation/uninstall.py
+  blob_sha: cde18e1ae3ccfe4335539bc7bcd0954ba077c74d
+  retrieved: true

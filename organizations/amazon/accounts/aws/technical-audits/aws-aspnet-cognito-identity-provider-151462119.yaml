@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:15:54+00:00'
+evidence_fingerprint: 958c10a31587de0f953aa98f2e56331896d99814890ba6455c68ad81e150ef97
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-aspnet-cognito-identity-provider
+  repository_id: 151462119
+  url: https://github.com/aws/aws-aspnet-cognito-identity-provider
+  description: ASP.NET Core Identity Provider for Amazon Cognito
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-21T17:06:39Z'
+  stars: 227
+  readme_url: https://github.com/aws/aws-aspnet-cognito-identity-provider/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f04ee5bea0f67881955fd93c5861d1e242ada574
+  manifest_paths: []
+  source_files_inspected:
+  - samples/Samples/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  - samples/Samples/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  - src/Amazon.AspNetCore.Identity.Cognito/CognitoAttribute.cs
+  - src/Amazon.AspNetCore.Identity.Cognito/CognitoAttributeFilterType.cs
+  repository_tree:
+    status: captured
+    sha: 47449c9d7b071692bbc41bb110b14ab139fe1ef8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ASP.NET Core Identity Provider for Amazon Cognito simplifies using Amazon Cognito as a membership storage
+    solution for building ASP.NET Core web applications using ASP.NET Core Identity.
+  why_used: ASP.NET Core Identity Provider for Amazon Cognito
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/Samples/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js,
+    samples/Samples/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js, src/Amazon.AspNetCore.Identity.Cognito/CognitoAttribute.cs,
+    src/Amazon.AspNetCore.Identity.Cognito/CognitoAttributeFilterType.cs'
+  setup_and_usage:
+  - 'Getting Started: Follow the examples below to see how the library can be integrated into your web application.'
+  - 'Getting Started: This library extends the ASP.NET Core Identity membership system by using Amazon Cognito as
+    a Custom Storage Provider for ASP.NET Identity.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-aspnet-cognito-identity-provider/blob/main/README.md
+  path: README.md
+  blob_sha: f04ee5bea0f67881955fd93c5861d1e242ada574
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 243158
+- type: Git tree
+  status: captured
+  sha: 47449c9d7b071692bbc41bb110b14ab139fe1ef8
+  truncated: false
+- type: source_file
+  path: samples/Samples/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: 6af3efad07803f24e47c9255afd95ac702eebe37
+  retrieved: true
+- type: source_file
+  path: samples/Samples/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  blob_sha: 5f6e039b62e1c1c9f6583a11608bdc8ec8bf9d6c
+  retrieved: true
+- type: source_file
+  path: src/Amazon.AspNetCore.Identity.Cognito/CognitoAttribute.cs
+  blob_sha: 674d677fbb8e1631cfcc7500667599f66d197ede
+  retrieved: true
+- type: source_file
+  path: src/Amazon.AspNetCore.Identity.Cognito/CognitoAttributeFilterType.cs
+  blob_sha: bf1339c048e1dbf11397501ca089689dcfd23dde
+  retrieved: true

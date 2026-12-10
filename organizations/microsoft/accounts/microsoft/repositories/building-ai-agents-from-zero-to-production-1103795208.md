@@ -6,8 +6,8 @@
 - Repository: [microsoft/Building-AI-Agents-From-Zero-To-Production](https://github.com/microsoft/Building-AI-Agents-From-Zero-To-Production)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/Building-AI-Agents-From-Zero-To-Production/blob/main/README.md)
-- README blob SHA: 04d664ee925147a6ba9eb2c4c8fa1f829d101d2d
-- README bytes captured: 15861
+- README blob SHA: 593dc6c2221b2e28e91df0006ca75b4b08fbe5ea
+- README bytes captured: 18350
 - README truncated at capture limit: False
 - Repository ID: 1103795208
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:50:25+00:00
+- Captured: 2026-12-10T12:39:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -38,6 +38,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - 🌱 Getting Started
 - Meet Other Learners, Get Your Questions Answered
 - What You Need
+- Develop in a Container
 - 🗃️ Lessons
 - 🎒 Other Courses
 - LangChain
@@ -68,13 +69,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | CSS | 2,791 |
 | Bicep | 2,085 |
 | HTML | 1,063 |
-| Dockerfile | 929 |
+| Dockerfile | 1,046 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - requirements.txt (capture: captured) — dependency clues: a2a-sdk, agent-framework, agent-framework-a2a, agent-framework-devui, agent-framework-foundry, azure-ai-agents, azure-ai-projects, azure-identity, python-dotenv, uvicorn
+- .devcontainer/Dockerfile (capture: captured)
 - lesson-4-agentdeployment/chatkit-server/requirements.txt (capture: captured) — dependency clues: azure-ai-projects, azure-identity, fastapi, openai-chatkit, uvicorn
 - lesson-4-agentdeployment/hosted-agent/Dockerfile (capture: captured)
 - lesson-4-agentdeployment/hosted-agent/requirements.txt (capture: captured) — dependency clues: agent-framework, agent-framework-foundry, azure-ai-agentserver-agentframework, azure-ai-projects, azure-identity, azure-monitor-opentelemetry, opentelemetry-api, opentelemetry-sdk
@@ -89,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 203
-- Forks at capture: 72
-- Last updated: 2026-11-27T04:55:26Z
-- Last pushed: 2026-10-30T17:14:49Z
+- Stars at capture: 204
+- Forks at capture: 74
+- Last updated: 2026-12-01T20:51:24Z
+- Last pushed: 2026-12-05T12:26:59Z
 - Topics: Not supplied
 
 ## Required manual review

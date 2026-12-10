@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-09T19:32:34+00:00
+Updated: 2026-12-10T13:22:37+00:00
 
 ## Status counts
 
-- evidence_only: 90
+- evidence_only: 98
 
 ## Repository dossiers
 
@@ -13,6 +13,14 @@ Updated: 2026-12-09T19:32:34+00:00
 | 1click-hpc-352679494 | evidence_only | [1click-hpc-352679494.md](1click-hpc-352679494.md) | [1click-hpc-352679494.yaml](1click-hpc-352679494.yaml) |
 | 42dot-cdk-fleetmanagement-system-821622560 | evidence_only | [42dot-cdk-fleetmanagement-system-821622560.md](42dot-cdk-fleetmanagement-system-821622560.md) | [42dot-cdk-fleetmanagement-system-821622560.yaml](42dot-cdk-fleetmanagement-system-821622560.yaml) |
 | 5g-observability-workshop-using-amazon-sagemaker-614864107 | evidence_only | [5g-observability-workshop-using-amazon-sagemaker-614864107.md](5g-observability-workshop-using-amazon-sagemaker-614864107.md) | [5g-observability-workshop-using-amazon-sagemaker-614864107.yaml](5g-observability-workshop-using-amazon-sagemaker-614864107.yaml) |
+| a-technical-guide-to-building-a-data-platform-for-secure-health-data-use-921128407 | evidence_only | [a-technical-guide-to-building-a-data-platform-for-secure-health-data-use-921128407.md](a-technical-guide-to-building-a-data-platform-for-secure-health-data-use-921128407.md) | [a-technical-guide-to-building-a-data-platform-for-secure-health-data-use-921128407.yaml](a-technical-guide-to-building-a-data-platform-for-secure-health-data-use-921128407.yaml) |
+| a2rl-sagemaker-544650229 | evidence_only | [a2rl-sagemaker-544650229.md](a2rl-sagemaker-544650229.md) | [a2rl-sagemaker-544650229.yaml](a2rl-sagemaker-544650229.yaml) |
+| aaos-developer-platform-928251138 | evidence_only | [aaos-developer-platform-928251138.md](aaos-developer-platform-928251138.md) | [aaos-developer-platform-928251138.yaml](aaos-developer-platform-928251138.yaml) |
+| ab-testing-at-edge-402349117 | evidence_only | [ab-testing-at-edge-402349117.md](ab-testing-at-edge-402349117.md) | [ab-testing-at-edge-402349117.yaml](ab-testing-at-edge-402349117.yaml) |
+| ac-contactflowapi-288821300 | evidence_only | [ac-contactflowapi-288821300.md](ac-contactflowapi-288821300.md) | [ac-contactflowapi-288821300.yaml](ac-contactflowapi-288821300.yaml) |
+| ac-multi-region-apis-543338695 | evidence_only | [ac-multi-region-apis-543338695.md](ac-multi-region-apis-543338695.md) | [ac-multi-region-apis-543338695.yaml](ac-multi-region-apis-543338695.yaml) |
+| ac-phonenumber-api-482012047 | evidence_only | [ac-phonenumber-api-482012047.md](ac-phonenumber-api-482012047.md) | [ac-phonenumber-api-482012047.yaml](ac-phonenumber-api-482012047.yaml) |
+| ac-queueapi-334243388 | evidence_only | [ac-queueapi-334243388.md](ac-queueapi-334243388.md) | [ac-queueapi-334243388.yaml](ac-queueapi-334243388.yaml) |
 | accelerate-migration-portfolio-assessment-using-amazon-bedrock-866171946 | evidence_only | [accelerate-migration-portfolio-assessment-using-amazon-bedrock-866171946.md](accelerate-migration-portfolio-assessment-using-amazon-bedrock-866171946.md) | [accelerate-migration-portfolio-assessment-using-amazon-bedrock-866171946.yaml](accelerate-migration-portfolio-assessment-using-amazon-bedrock-866171946.yaml) |
 | acm-flag-ca-issuer-863571445 | evidence_only | [acm-flag-ca-issuer-863571445.md](acm-flag-ca-issuer-863571445.md) | [acm-flag-ca-issuer-863571445.yaml](acm-flag-ca-issuer-863571445.yaml) |
 | ai-agents-for-education-852983045 | evidence_only | [ai-agents-for-education-852983045.md](ai-agents-for-education-852983045.md) | [ai-agents-for-education-852983045.yaml](ai-agents-for-education-852983045.yaml) |

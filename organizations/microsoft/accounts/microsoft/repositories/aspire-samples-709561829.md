@@ -6,8 +6,8 @@
 - Repository: [microsoft/aspire-samples](https://github.com/microsoft/aspire-samples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/aspire-samples/blob/main/README.md)
-- README blob SHA: 1aff3c9bbc79eebecb2fa0ca336578f10c4108fb
-- README bytes captured: 11709
+- README blob SHA: 2c7630b5ef0463840dd21b600a55d51b1d2b2947
+- README bytes captured: 11951
 - README truncated at capture limit: False
 - Repository ID: 709561829
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:25:43+00:00
+- Captured: 2026-12-10T12:11:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,8 +64,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 43,340 |
-| Shell | 3,871 |
+| C# | 70,684 |
+| PowerShell | 10,015 |
+| Shell | 4,898 |
 | Batchfile | 443 |
 
 ## Build and dependency manifest paths
@@ -88,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1200
-- Forks at capture: 348
-- Last updated: 2026-11-21T20:13:07Z
-- Last pushed: 2026-11-23T15:23:57Z
+- Stars at capture: 1208
+- Forks at capture: 350
+- Last updated: 2026-12-05T23:19:34Z
+- Last pushed: 2026-12-06T04:59:27Z
 - Topics: apphost, aspire, azure, cloud-native, containers, csharp, distributed-apps, docker, fastapi, go, hacktoberfest, javascript, microservices, nodejs, observability, opentelemetry, otel, python, typescript
 
 ## Required manual review

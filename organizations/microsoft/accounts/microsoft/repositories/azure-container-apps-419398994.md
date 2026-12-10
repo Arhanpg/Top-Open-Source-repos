@@ -6,8 +6,8 @@
 - Repository: [microsoft/azure-container-apps](https://github.com/microsoft/azure-container-apps)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/azure-container-apps/blob/main/README.md)
-- README blob SHA: 2f378fc7d822df4de835a6943801529421e33768
-- README bytes captured: 3195
+- README blob SHA: 0608a55d8f7b054fbdcb8b24e619ab76ef2bc6cc
+- README bytes captured: 3202
 - README truncated at capture limit: False
 - Repository ID: 419398994
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T19:56:07+00:00
+- Captured: 2026-12-10T12:18:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,10 +51,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Bicep | 78,952 |
-| HTML | 66,501 |
+| HTML | 66,532 |
 | Python | 43,464 |
 | PowerShell | 23,239 |
-| JavaScript | 9,508 |
+| JavaScript | 10,432 |
 | CSS | 7,911 |
 | Shell | 7,530 |
 | Dockerfile | 872 |
@@ -80,9 +80,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 451
-- Forks at capture: 58
-- Last updated: 2026-11-18T22:23:42Z
-- Last pushed: 2026-11-18T23:51:55Z
+- Forks at capture: 60
+- Last updated: 2026-12-02T22:11:49Z
+- Last pushed: 2026-12-05T22:45:02Z
 - Topics: Not supplied
 
 ## Required manual review

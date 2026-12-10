@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:00:18+00:00'
+evidence_fingerprint: fac79c052b9f3e07d2b66f2369763152d854b63f3ff9cbbd136bfd6fdd1d924f
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-kinesis-connector-flink-state-migrator
+  repository_id: 771356421
+  url: https://github.com/awslabs/amazon-kinesis-connector-flink-state-migrator
+  description: Migrate from Amazon Kinesis Connector (Flink 1.8/11) to Apache Flink Kinesis connector (Flink 1.13+)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-26T21:54:07Z'
+  stars: 1
+  readme_url: https://github.com/awslabs/amazon-kinesis-connector-flink-state-migrator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4d7e286b20801d221bc82bf1d936532a6d77a9da
+  manifest_paths:
+  - pom.xml
+  - amazon-kinesis-connector-flink-state-migrator/pom.xml
+  source_files_inspected:
+  - amazon-kinesis-connector-flink-state-migrator/src/main/java/software/amazon/kinesis/connectors/flink/FlinkKinesisConsumerMigrator.java
+  - amazon-kinesis-connector-flink-state-migrator/src/main/java/software/amazon/kinesis/connectors/flink/migrator/FlinkKinesisConsumerMigratorFunctionInitializationContext.java
+  - amazon-kinesis-connector-flink-state-migrator/src/main/java/software/amazon/kinesis/connectors/flink/migrator/FlinkKinesisConsumerMigratorOperatorStateStore.java
+  - amazon-kinesis-connector-flink-state-migrator/src/main/java/software/amazon/kinesis/connectors/flink/migrator/FlinkKinesisConsumerMigratorUtil.java
+  repository_tree:
+    status: captured
+    sha: d6b3c49212e2cdd4fe772734e71aca09405e0704
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This library helps you upgrade your Apache Flink applications, without dropping state, from the Amazon
+    Kinesis Connector (i.e. the package software.amazon.kinesis.connectors) to the Apache Flink Kinesis connector
+    (org.apache.flink.streaming.connectors.kinesis). This will be necessary, for instance, if you are looking to
+    upgrade your Flink Runtime from Flink 1.8/1.11 to Flink 1.13+.
+  why_used: Migrate from Amazon Kinesis Connector (Flink 1.8/11) to Apache Flink Kinesis connector (Flink 1.13+)
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-kinesis-connector-flink-state-migrator
+    - amazon-kinesis-connector-flink-state-migrator-parent
+    - assertj-core
+    - flink-connector-base
+    - flink-connector-kinesis
+    - flink-runtime
+    - flink-streaming-java
+    - flink-table-api-java-bridge
+    - flink-test-utils-junit
+    - junit-jupiter-api
+    - lombok
+    - mockito-core
+    - mockito-junit-jupiter
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: amazon-kinesis-connector-flink-state-migrator/src/main/java/software/amazon/kinesis/connectors/flink/FlinkKinesisConsumerMigrator.java,
+    amazon-kinesis-connector-flink-state-migrator/src/main/java/software/amazon/kinesis/connectors/flink/migrator/FlinkKinesisConsumerMigratorFunctionInitializationContext.java,
+    amazon-kinesis-connector-flink-state-migrator/src/main/java/software/amazon/kinesis/connectors/flink/migrator/FlinkKinesisConsumerMigratorOperatorStateStore.java,
+    amazon-kinesis-connector-flink-state-migrator/src/main/java/software/amazon/kinesis/connectors/flink/migrator/FlinkKinesisConsumerMigratorUtil.java'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-kinesis-connector-flink-state-migrator/blob/main/README.md
+  path: README.md
+  blob_sha: 4d7e286b20801d221bc82bf1d936532a6d77a9da
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: c33bb0b1099d98a6307574f17c98acd2ca1b764b
+  retrieved: true
+- type: manifest
+  path: amazon-kinesis-connector-flink-state-migrator/pom.xml
+  blob_sha: edf9a0b2f88f260fc6271975ebcb801cce3c18f5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 35729
+- type: Git tree
+  status: captured
+  sha: d6b3c49212e2cdd4fe772734e71aca09405e0704
+  truncated: false
+- type: source_file
+  path: amazon-kinesis-connector-flink-state-migrator/src/main/java/software/amazon/kinesis/connectors/flink/FlinkKinesisConsumerMigrator.java
+  blob_sha: 69967b6d88f8e8b341f682ba10ebf966527e1077
+  retrieved: true
+- type: source_file
+  path: amazon-kinesis-connector-flink-state-migrator/src/main/java/software/amazon/kinesis/connectors/flink/migrator/FlinkKinesisConsumerMigratorFunctionInitializationContext.java
+  blob_sha: 92967188fe2373590b519f5a5516a610bd78f4df
+  retrieved: true
+- type: source_file
+  path: amazon-kinesis-connector-flink-state-migrator/src/main/java/software/amazon/kinesis/connectors/flink/migrator/FlinkKinesisConsumerMigratorOperatorStateStore.java
+  blob_sha: b08312184dbfd559b544625984ba778da0d0a81d
+  retrieved: true
+- type: source_file
+  path: amazon-kinesis-connector-flink-state-migrator/src/main/java/software/amazon/kinesis/connectors/flink/migrator/FlinkKinesisConsumerMigratorUtil.java
+  blob_sha: 064c4f5cd9c4c13b26fe17b61f24d8c8403355de
+  retrieved: true

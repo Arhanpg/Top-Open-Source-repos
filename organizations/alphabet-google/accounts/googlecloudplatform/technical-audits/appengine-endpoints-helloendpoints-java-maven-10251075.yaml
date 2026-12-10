@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:18:34+00:00'
+evidence_fingerprint: 2764c0750993ec7dacc59061025b85e694ecf7750f10c83375b113a9e24f2b0d
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-endpoints-helloendpoints-java-maven
+  repository_id: 10251075
+  url: https://github.com/GoogleCloudPlatform/appengine-endpoints-helloendpoints-java-maven
+  description: A "hello world" application for Google Cloud Endpoints in Java
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-09-07T23:48:08Z'
+  stars: 50
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-endpoints-helloendpoints-java-maven/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 27721806c09a8d8a5446b02fe2e0e392a9862cae
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/example/helloendpoints/Constants.java
+  - src/main/java/com/example/helloendpoints/Greetings.java
+  - src/main/java/com/example/helloendpoints/HelloGreeting.java
+  - src/main/webapp/js/base.js
+  repository_tree:
+    status: captured
+    sha: 02bca951fa21e6fde332c0b4c9014e0235cd10a1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is no longer actively maintained, and remains here as an archive of this work.
+  why_used: A "hello world" application for Google Cloud Endpoints in Java
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - Java
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - appengine-api-1.0-sdk
+    - appengine-api-stubs
+    - appengine-endpoints
+    - appengine-maven-plugin
+    - appengine-testing
+    - helloendpoints
+    - javax.inject
+    - jdo-api
+    - junit
+    - maven-compiler-plugin
+    - maven-war-plugin
+    - mockito-all
+    - servlet-api
+    - versions-maven-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/example/helloendpoints/Constants.java,
+    src/main/java/com/example/helloendpoints/Greetings.java, src/main/java/com/example/helloendpoints/HelloGreeting.java,
+    src/main/webapp/js/base.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-endpoints-helloendpoints-java-maven/blob/master/README.md
+  path: README.md
+  blob_sha: 27721806c09a8d8a5446b02fe2e0e392a9862cae
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 2e9fb6e933f04682ea7917e0847689a566252aed
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 5619
+    HTML: 3019
+    Java: 2957
+    CSS: 474
+- type: Git tree
+  status: captured
+  sha: 02bca951fa21e6fde332c0b4c9014e0235cd10a1
+  truncated: false
+- type: source_file
+  path: src/main/java/com/example/helloendpoints/Constants.java
+  blob_sha: 926ed1f5e865f1e6b945d3e9c2cda92b439b47ed
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/example/helloendpoints/Greetings.java
+  blob_sha: b19b08536764ca7a62c57e8d744de6ea0d8ad7c0
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/example/helloendpoints/HelloGreeting.java
+  blob_sha: 85ee120e67a0d307a33057add069279e1b03aed6
+  retrieved: true
+- type: source_file
+  path: src/main/webapp/js/base.js
+  blob_sha: 20fae44e81a0dd992d4e92a9fa16909638ad755a
+  retrieved: true

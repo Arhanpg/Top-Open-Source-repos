@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T12:59:54+00:00'
+evidence_fingerprint: 2048d9a84d4ff6a18581094d612d48bb1633fd5ca8fa3047320d023131e10879
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-thousandeyes-amazon-connect
+  repository_id: 459837140
+  url: https://github.com/aws-quickstart/quickstart-thousandeyes-amazon-connect
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:52:15Z'
+  stars: 1
+  readme_url: https://github.com/aws-quickstart/quickstart-thousandeyes-amazon-connect/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 288518a496c02b0ed979dd249010abeeb8d3508d
+  manifest_paths:
+  - functions/source/thousandeyes-connect/Dockerfile
+  - functions/source/thousandeyes-connect/package.json
+  source_files_inspected:
+  - functions/source/thousandeyes-connect/handler.js
+  - softphone-client/js/common.js
+  repository_tree:
+    status: captured
+    sha: 030fe7a78cc643ed32c8940db4ed59e820b802a2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - axios
+    - serverless-domain-manager
+    - serverless-offline
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: functions/source/thousandeyes-connect/handler.js,
+    softphone-client/js/common.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-thousandeyes-amazon-connect/blob/main/README.md
+  path: README.md
+  blob_sha: 288518a496c02b0ed979dd249010abeeb8d3508d
+  retrieved: true
+- type: manifest
+  path: functions/source/thousandeyes-connect/Dockerfile
+  blob_sha: d004936d72b3efb2f556d4af6b1515c7a8c899e7
+  retrieved: true
+- type: manifest
+  path: functions/source/thousandeyes-connect/package.json
+  blob_sha: 1e8b1c33adbde48734a021600839c8326d9465dd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1014885
+    HTML: 9452
+    Dockerfile: 519
+- type: Git tree
+  status: captured
+  sha: 030fe7a78cc643ed32c8940db4ed59e820b802a2
+  truncated: false
+- type: source_file
+  path: functions/source/thousandeyes-connect/handler.js
+  blob_sha: 33802256b59f8881298e7e150c3df7ffe6d54689
+  retrieved: true
+- type: source_file
+  path: softphone-client/js/common.js
+  blob_sha: ea92d7c006d7fdd5342b8a6d5952225137595c7f
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-09T19:32:44+00:00
+Updated: 2026-12-10T13:22:25+00:00
 
 ## Status counts
 
-- evidence_only: 129
+- evidence_only: 137
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -144,3 +144,11 @@ Updated: 2026-12-09T19:32:44+00:00
 | shayaintrepo91953-191680999 | evidence_only | [shayaintrepo91953-191680999.md](shayaintrepo91953-191680999.md) | [shayaintrepo91953-191680999.yaml](shayaintrepo91953-191680999.yaml) |
 | simplerecorder-292131829 | evidence_only | [simplerecorder-292131829.md](simplerecorder-292131829.md) | [simplerecorder-292131829.yaml](simplerecorder-292131829.yaml) |
 | speech-181849255 | evidence_only | [speech-181849255.md](speech-181849255.md) | [speech-181849255.yaml](speech-181849255.yaml) |
+| speechserviceprivatepreview-182180748 | evidence_only | [speechserviceprivatepreview-182180748.md](speechserviceprivatepreview-182180748.md) | [speechserviceprivatepreview-182180748.yaml](speechserviceprivatepreview-182180748.yaml) |
+| supportarticles-docs-333969870 | evidence_only | [supportarticles-docs-333969870.md](supportarticles-docs-333969870.md) | [supportarticles-docs-333969870.yaml](supportarticles-docs-333969870.yaml) |
+| teamblogfeedback-123196629 | evidence_only | [teamblogfeedback-123196629.md](teamblogfeedback-123196629.md) | [teamblogfeedback-123196629.yaml](teamblogfeedback-123196629.yaml) |
+| teams-auto-attendant-and-call-queue-backup-and-bulk-provisioning-tools-907645271 | evidence_only | [teams-auto-attendant-and-call-queue-backup-and-bulk-provisioning-tools-907645271.md](teams-auto-attendant-and-call-queue-backup-and-bulk-provisioning-tools-907645271.md) | [teams-auto-attendant-and-call-queue-backup-and-bulk-provisioning-tools-907645271.yaml](teams-auto-attendant-and-call-queue-backup-and-bulk-provisioning-tools-907645271.yaml) |
+| train-package-azure-ml-module-for-iot-edge-295705698 | evidence_only | [train-package-azure-ml-module-for-iot-edge-295705698.md](train-package-azure-ml-module-for-iot-edge-295705698.md) | [train-package-azure-ml-module-for-iot-edge-295705698.yaml](train-package-azure-ml-module-for-iot-edge-295705698.yaml) |
+| vba-docs-130898701 | evidence_only | [vba-docs-130898701.md](vba-docs-130898701.md) | [vba-docs-130898701.yaml](vba-docs-130898701.yaml) |
+| virtualization-documentation-39787532 | evidence_only | [virtualization-documentation-39787532.md](virtualization-documentation-39787532.md) | [virtualization-documentation-39787532.yaml](virtualization-documentation-39787532.yaml) |
+| vpatj-664903038 | evidence_only | [vpatj-664903038.md](vpatj-664903038.md) | [vpatj-664903038.yaml](vpatj-664903038.yaml) |

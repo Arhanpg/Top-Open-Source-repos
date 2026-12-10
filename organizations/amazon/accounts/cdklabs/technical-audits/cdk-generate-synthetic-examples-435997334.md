@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:48:41+00:00
+- Generated: 2026-12-10T13:03:47+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json
 - Sampled source files: src/assemblies.ts, src/cdk-generate-synthetic-examples.ts, src/code.ts
 - Git tree state: captured
-- Evidence fingerprint: b25ccec27498a9e1c810c26caec3f209355eeef6f617b47cee6b9a957085619c
+- Evidence fingerprint: 09317397520c31a8dfac9607635cbb3ec68549528ffb1285a4625c343fa75ec9
 
 ## Unverified / unknown
 

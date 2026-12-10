@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:14:35+00:00'
+evidence_fingerprint: 9a7524e89c39781e165df7c2310f9b30a6a7914a616ac586abf421b82148c25e
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Nemotron-CORTEXA
+  repository_id: 1025051196
+  url: https://github.com/NVIDIA/Nemotron-CORTEXA
+  description: Nemotron-CORTEXA is an open-source software engineering agent that fixes GitHub issues.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-07T21:50:47Z'
+  stars: 29
+  readme_url: https://github.com/NVIDIA/Nemotron-CORTEXA/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 13fb7307d6b4506ccc2a8a4a82a998918cc69cb2
+  manifest_paths:
+  - pyproject.toml
+  - docker/Dockerfile
+  - docker/requirements.txt
+  source_files_inspected:
+  - src/cortexa/evaluate/eval_instance.py
+  - src/cortexa/evaluate/eval_util.py
+  repository_tree:
+    status: captured
+    sha: 36712fc11f434aaa2bb83d257d62e416e7cf5ff5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is the official codebase for the ICML 2025 paper: Nemotron-CORTEXA: Enhancing LLM Agents for Software
+    Engineering Tasks via Improved Localization and Solution Diversity. Please see this blogpost for a high-level
+    overview.'
+  why_used: Nemotron-CORTEXA is an open-source software engineering agent that fixes GitHub issues.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - datasets
+    - docker
+    - filelock
+    - jsonschema
+    - langchain-community
+    - networkx
+    - openai
+    - paramiko
+    - python-lsp-jsonrpc
+    - python-lsp-server
+    - scikit-learn
+    - scipy
+    - sentence-transformers
+    - swebench
+    - tiktoken
+    - torch
+    - transformers
+    - tree_sitter
+    - tree_sitter_python
+    - unidiff
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cortexa/__init__.py,
+    src/cortexa/evaluate/__init__.py, src/cortexa/evaluate/eval_instance.py, src/cortexa/evaluate/eval_util.py'
+  setup_and_usage:
+  - 'Installation: Download the repo and install the repo with'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Nemotron-CORTEXA/blob/main/README.md
+  path: README.md
+  blob_sha: 13fb7307d6b4506ccc2a8a4a82a998918cc69cb2
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: b630ce82c415698c6357e68ddf3565f7822181ef
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 8b80715c532f1d87854f7c0f5b1169b93389daf7
+  retrieved: true
+- type: manifest
+  path: docker/requirements.txt
+  blob_sha: 6a534ac2e1dfa95aaf2bac94aab117a81215cac6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 460677
+    Dockerfile: 131
+- type: Git tree
+  status: captured
+  sha: 36712fc11f434aaa2bb83d257d62e416e7cf5ff5
+  truncated: false
+- type: source_file
+  path: src/cortexa/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/cortexa/evaluate/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/cortexa/evaluate/eval_instance.py
+  blob_sha: 971faf390d6e6320f74b1471826e7bea3bc573f6
+  retrieved: true
+- type: source_file
+  path: src/cortexa/evaluate/eval_util.py
+  blob_sha: 2f7b1825374f8e62f290bdfdc4c37a60f3356f58
+  retrieved: true

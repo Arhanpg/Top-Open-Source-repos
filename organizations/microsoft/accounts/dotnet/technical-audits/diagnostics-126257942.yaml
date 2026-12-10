@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:07:40+00:00'
+evidence_fingerprint: 61ee66f97a6acffff8f8e9c837316dd905a523385f915f9b68736226ea949bec
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/diagnostics
+  repository_id: 126257942
+  url: https://github.com/dotnet/diagnostics
+  description: This repository contains the source code for various .NET Core runtime diagnostic tools and documents.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-06T08:04:17Z'
+  stars: 1335
+  readme_url: https://github.com/dotnet/diagnostics/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b27cb6a2a6688bf86e35e3cc677f560a15d4d686
+  manifest_paths:
+  - CMakeLists.txt
+  - .devcontainer/Dockerfile
+  - src/CMakeLists.txt
+  - src/dbgshim/CMakeLists.txt
+  - src/dbi/CMakeLists.txt
+  - src/shared/CMakeLists.txt
+  source_files_inspected:
+  - documentation/tutorial/src/triggerdump/CounterPayload.cs
+  - documentation/tutorial/src/triggerdump/Program.cs
+  - documentation/tutorial/src/uniquestacks/UniqueStack.cs
+  - eng/release/DiagnosticsReleaseTool/Core/FileMapping.cs
+  repository_tree:
+    status: captured
+    sha: df69c2d476667d850ede8d5ac46b8baaa06194cd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: .NET Core Diagnostics Repo ==========================
+  why_used: This repository contains the source code for various .NET Core runtime diagnostic tools and documents.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C#
+    - C
+    - CMake
+    - Shell
+    - PowerShell
+    - Assembly
+    - Python
+    - Batchfile
+    - Pawn
+    - PHP
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: documentation/tutorial/src/triggerdump/CounterPayload.cs,
+    documentation/tutorial/src/triggerdump/Program.cs, documentation/tutorial/src/uniquestacks/UniqueStack.cs, eng/release/DiagnosticsReleaseTool/Core/FileMapping.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/diagnostics/blob/main/README.md
+  path: README.md
+  blob_sha: b27cb6a2a6688bf86e35e3cc677f560a15d4d686
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 882f5b3e05d2287178355c0b5259aff5617f562d
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 536be65eecb78bca749ae1f75bc50983a4b9656e
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: 9cc90dbd499617973db52f2bb092f889b9a89cb3
+  retrieved: true
+- type: manifest
+  path: src/dbgshim/CMakeLists.txt
+  blob_sha: 74b32bbd2c4e46d6c848e928d8d31a2d2e607805
+  retrieved: true
+- type: manifest
+  path: src/dbi/CMakeLists.txt
+  blob_sha: 3fd2095ea1309860bdd742804bd2e5d6cd30f3f8
+  retrieved: true
+- type: manifest
+  path: src/shared/CMakeLists.txt
+  blob_sha: c932407971c7476b5c552d8afe3531807f654c3b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 23053064
+    C#: 10199136
+    C: 4035281
+    CMake: 461037
+    Shell: 249830
+    PowerShell: 230789
+    Assembly: 193161
+    Python: 80673
+    Batchfile: 53855
+    Pawn: 17414
+    PHP: 3380
+    Dockerfile: 658
+- type: Git tree
+  status: captured
+  sha: df69c2d476667d850ede8d5ac46b8baaa06194cd
+  truncated: false
+- type: source_file
+  path: documentation/tutorial/src/triggerdump/CounterPayload.cs
+  blob_sha: bb13ee8c494c92bb23f436d274360028a437a7dc
+  retrieved: true
+- type: source_file
+  path: documentation/tutorial/src/triggerdump/Program.cs
+  blob_sha: 59cd12a03584f2ae27ab0fc2750216adda531812
+  retrieved: true
+- type: source_file
+  path: documentation/tutorial/src/uniquestacks/UniqueStack.cs
+  blob_sha: 7b9de776936cb8806b5182e405e7b112c7224bf6
+  retrieved: true
+- type: source_file
+  path: eng/release/DiagnosticsReleaseTool/Core/FileMapping.cs
+  blob_sha: 92dad88c7f77d38c1405c9e9789e7cb7c32c2e51
+  retrieved: true

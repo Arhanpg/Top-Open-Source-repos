@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:27:07+00:00
+- Captured: 2026-12-10T12:11:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 97
-- Forks at capture: 12
-- Last updated: 2026-11-22T14:33:06Z
-- Last pushed: 2026-11-23T06:18:01Z
+- Stars at capture: 106
+- Forks at capture: 13
+- Last updated: 2026-12-04T22:48:09Z
+- Last pushed: 2026-12-05T17:01:30Z
 - Topics: ai, ai-agents, ai-coding-agents, ai-skills, ai-tools, aspire, coding-agents, developer-tools, distributed-applications, github-copilot, official, skills
 
 ## Required manual review

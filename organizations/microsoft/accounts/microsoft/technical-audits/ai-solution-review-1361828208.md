@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:46:13+00:00
+- Generated: 2026-12-10T13:04:26+00:00
 
 ## Project purpose
 
@@ -43,8 +43,8 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: non
 - Quick start: it on can be analyzed.
 - Quick start: 3. **Import the solution** into the environment that holds
 - Quick start: the agents you want reviewed.
-- Quick start: 4. **Run the setup app once** to connect the solution
-- Quick start: and start its review workflow.
+- Quick start: 4. **Open Agent Review Center directly** after import.
+- Quick start: You do not need to run Copilot Agent Kit Installer first.
 
 ## Limitations and caveats
 
@@ -53,11 +53,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/microsoft/AI-Solution-Review/blob/main/README.md
-- README SHA: 3af9020ca84802fef87f79a396b96c93b1fa880f
+- README SHA: f5a8b3faadc45091965f3af338f6fe1d8eb9ee33
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 477cad3aaa91c61229a9916ae3d03d65cc9231b2410c2d8d2d53340557871737
+- Evidence fingerprint: 9d38ba5bead1c26b5ac890c386f1d9ce237177a768ab488b82eb2c90b75b5fa5
 
 ## Unverified / unknown
 

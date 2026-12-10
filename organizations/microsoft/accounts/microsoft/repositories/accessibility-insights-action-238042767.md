@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/accessibility-insights-action/blob/main/README.md)
 - README blob SHA: c150e8ff268e325f3ebd103f2403ab703d152ee6
+- README bytes captured: 1383
+- README truncated at capture limit: False
 - Repository ID: 238042767
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,17 +23,25 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:40:24+00:00
+- Captured: 2026-12-10T11:21:49+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Copyright (c) Microsoft Corporation. All rights reserved. Licensed under the MIT License. --> The Accessibility Insights Azure DevOps (ADO) extension helps integrate automated accessibility tests in your Azure pipeline. You can configure the ADO extension to scan a single page or crawl an entire site. This can work for static HTML files in your repository, a local web server, or remote URLs. It is currently only available for Microsoft internal teams. The ADO extension uses the axe-core rules engine to scan websites and web apps for common accessibility issues. While automated checks can detect some common accessibility problems such as
+> Copyright (c) Microsoft Corporation.
 
 ### README headings
 
 - ![Product Logo](./icons/brand-blue-48px.png) Accessibility Insights Azure DevOps (ADO) extension
 - About
 - Contributing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> Copyright (c) Microsoft Corporation.
 
 ## GitHub language statistics
 
@@ -63,9 +73,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 100
-- Forks at capture: 47
+- Forks at capture: 48
 - Last updated: 2026-11-17T19:38:02Z
-- Last pushed: 2026-11-23T09:38:47Z
+- Last pushed: 2026-12-04T14:07:24Z
 - Topics: Not supplied
 
 ## Required manual review

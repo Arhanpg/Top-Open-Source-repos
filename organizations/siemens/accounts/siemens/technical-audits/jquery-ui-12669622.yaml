@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:08:51+00:00'
+evidence_fingerprint: 081af4e6ec5744b115945bfb115b18b120950118f2b38c67bc295da4de0322dd
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/jquery-ui
+  repository_id: 12669622
+  url: https://github.com/siemens/jquery-ui
+  description: The official jQuery user interface library.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2013-09-06T18:52:32Z'
+  stars: 0
+  readme_url: https://github.com/siemens/jquery-ui/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d02a939365b9d211a32dc8958f52082940dcbf55
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - demos/autocomplete/search.php
+  - demos/datepicker/jquery.ui.datepicker-ar.js
+  - demos/datepicker/jquery.ui.datepicker-fr.js
+  - demos/datepicker/jquery.ui.datepicker-he.js
+  repository_tree:
+    status: captured
+    sha: db184ca84905afc256f67b3426c20cde7a4061b5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: jQuery UI - Interactions and Widgets for the web ================================
+  why_used: The official jQuery user interface library.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - grunt
+    - grunt-compare-size
+    - grunt-contrib-concat
+    - grunt-contrib-csslint
+    - grunt-contrib-cssmin
+    - grunt-contrib-jshint
+    - grunt-contrib-qunit
+    - grunt-contrib-uglify
+    - grunt-git-authors
+    - grunt-html
+    - rimraf
+    - testswarm
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demos/autocomplete/search.php,
+    demos/datepicker/jquery.ui.datepicker-ar.js, demos/datepicker/jquery.ui.datepicker-fr.js, demos/datepicker/jquery.ui.datepicker-he.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/jquery-ui/blob/master/README.md
+  path: README.md
+  blob_sha: d02a939365b9d211a32dc8958f52082940dcbf55
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 4a931661294429e2f09588a7ed9b1544a49595e3
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: db184ca84905afc256f67b3426c20cde7a4061b5
+  truncated: false
+- type: source_file
+  path: demos/autocomplete/search.php
+  blob_sha: 835772deea82afe72aa84aa57c9dc9a087c60b1e
+  retrieved: true
+- type: source_file
+  path: demos/datepicker/jquery.ui.datepicker-ar.js
+  blob_sha: cef0f08fd2d96a403fe8112e5d840f1a83461eb0
+  retrieved: true
+- type: source_file
+  path: demos/datepicker/jquery.ui.datepicker-fr.js
+  blob_sha: 2d06743a66121bc35ecb665db5d50079bf376db4
+  retrieved: true
+- type: source_file
+  path: demos/datepicker/jquery.ui.datepicker-he.js
+  blob_sha: b9e8deec5fd7087d3258b0669f487482193e60e4
+  retrieved: true

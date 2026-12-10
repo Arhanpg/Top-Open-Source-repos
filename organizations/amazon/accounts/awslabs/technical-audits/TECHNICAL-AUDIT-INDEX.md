@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-09T19:32:49+00:00
+Updated: 2026-12-10T13:22:32+00:00
 
 ## Status counts
 
-- evidence_only: 108
+- evidence_only: 116
 
 ## Repository dossiers
 
@@ -84,6 +84,14 @@ Updated: 2026-12-09T19:32:49+00:00
 | amazon-kinesis-client-nodejs-31987680 | evidence_only | [amazon-kinesis-client-nodejs-31987680.md](amazon-kinesis-client-nodejs-31987680.md) | [amazon-kinesis-client-nodejs-31987680.yaml](amazon-kinesis-client-nodejs-31987680.yaml) |
 | amazon-kinesis-client-python-25538034 | evidence_only | [amazon-kinesis-client-python-25538034.md](amazon-kinesis-client-python-25538034.md) | [amazon-kinesis-client-python-25538034.yaml](amazon-kinesis-client-python-25538034.yaml) |
 | amazon-kinesis-client-ruby-27615980 | evidence_only | [amazon-kinesis-client-ruby-27615980.md](amazon-kinesis-client-ruby-27615980.md) | [amazon-kinesis-client-ruby-27615980.yaml](amazon-kinesis-client-ruby-27615980.yaml) |
+| amazon-kinesis-connector-flink-300016177 | evidence_only | [amazon-kinesis-connector-flink-300016177.md](amazon-kinesis-connector-flink-300016177.md) | [amazon-kinesis-connector-flink-300016177.yaml](amazon-kinesis-connector-flink-300016177.yaml) |
+| amazon-kinesis-connector-flink-state-migrator-771356421 | evidence_only | [amazon-kinesis-connector-flink-state-migrator-771356421.md](amazon-kinesis-connector-flink-state-migrator-771356421.md) | [amazon-kinesis-connector-flink-state-migrator-771356421.yaml](amazon-kinesis-connector-flink-state-migrator-771356421.yaml) |
+| amazon-kinesis-data-generator-86621991 | evidence_only | [amazon-kinesis-data-generator-86621991.md](amazon-kinesis-data-generator-86621991.md) | [amazon-kinesis-data-generator-86621991.yaml](amazon-kinesis-data-generator-86621991.yaml) |
+| amazon-kinesis-producer-36322376 | evidence_only | [amazon-kinesis-producer-36322376.md](amazon-kinesis-producer-36322376.md) | [amazon-kinesis-producer-36322376.yaml](amazon-kinesis-producer-36322376.yaml) |
+| amazon-kinesis-scaling-utils-25568008 | evidence_only | [amazon-kinesis-scaling-utils-25568008.md](amazon-kinesis-scaling-utils-25568008.md) | [amazon-kinesis-scaling-utils-25568008.yaml](amazon-kinesis-scaling-utils-25568008.yaml) |
+| amazon-kinesis-video-streams-dcep-949789349 | evidence_only | [amazon-kinesis-video-streams-dcep-949789349.md](amazon-kinesis-video-streams-dcep-949789349.md) | [amazon-kinesis-video-streams-dcep-949789349.yaml](amazon-kinesis-video-streams-dcep-949789349.yaml) |
+| amazon-kinesis-video-streams-ice-791304625 | evidence_only | [amazon-kinesis-video-streams-ice-791304625.md](amazon-kinesis-video-streams-ice-791304625.md) | [amazon-kinesis-video-streams-ice-791304625.yaml](amazon-kinesis-video-streams-ice-791304625.yaml) |
+| amazon-kinesis-video-streams-pic-234406508 | evidence_only | [amazon-kinesis-video-streams-pic-234406508.md](amazon-kinesis-video-streams-pic-234406508.md) | [amazon-kinesis-video-streams-pic-234406508.yaml](amazon-kinesis-video-streams-pic-234406508.yaml) |
 | autocorrode-957787612 | evidence_only | [autocorrode-957787612.md](autocorrode-957787612.md) | [autocorrode-957787612.yaml](autocorrode-957787612.yaml) |
 | autohelix-1292818025 | evidence_only | [autohelix-1292818025.md](autohelix-1292818025.md) | [autohelix-1292818025.yaml](autohelix-1292818025.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |

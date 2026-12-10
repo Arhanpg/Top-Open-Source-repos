@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:15:30+00:00'
+evidence_fingerprint: be9354cc726d65f01006eb0972c2807ea8caee0f2293b4496ef2a2deeb47a73d
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-endpoints-helloendpoints-ios
+  repository_id: 12251344
+  url: https://github.com/GoogleCloudPlatform/appengine-endpoints-helloendpoints-ios
+  description: A "hello world" iOS client for Google Cloud Endpoints
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-01-09T00:52:55Z'
+  stars: 8
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-endpoints-helloendpoints-ios/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bd6ee022a1d8e81bceae91169961ac70160d6d0b
+  manifest_paths: []
+  source_files_inspected:
+  - Hello Endpoints/Hello Endpoints/AppDelegate.h
+  - Hello Endpoints/Hello Endpoints/AppDelegate.m
+  - Hello Endpoints/Hello Endpoints/GreetingsListViewController.h
+  - Hello Endpoints/Hello Endpoints/GreetingsListViewController.m
+  repository_tree:
+    status: captured
+    sha: e1ecf3b9dc96bf7d0b1d05ea6a70d4ac055fa698
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: appengine-endpoints-helloworld-ios =================================
+  why_used: A "hello world" iOS client for Google Cloud Endpoints
+  core_features: []
+  technology_stack:
+    languages:
+    - Objective-C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Hello Endpoints/Hello
+    Endpoints/AppDelegate.h, Hello Endpoints/Hello Endpoints/AppDelegate.m, Hello Endpoints/Hello Endpoints/GreetingsListViewController.h,
+    Hello Endpoints/Hello Endpoints/GreetingsListViewController.m'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-endpoints-helloendpoints-ios/blob/master/README.md
+  path: README.md
+  blob_sha: bd6ee022a1d8e81bceae91169961ac70160d6d0b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Objective-C: 14773
+- type: Git tree
+  status: captured
+  sha: e1ecf3b9dc96bf7d0b1d05ea6a70d4ac055fa698
+  truncated: false
+- type: source_file
+  path: Hello Endpoints/Hello Endpoints/AppDelegate.h
+  blob_sha: 8364a5fa72d3aedc9a3e768ef70623d50337261e
+  retrieved: true
+- type: source_file
+  path: Hello Endpoints/Hello Endpoints/AppDelegate.m
+  blob_sha: 7bfe9e842efec28eec9dad6950b1f0da40d9e966
+  retrieved: true
+- type: source_file
+  path: Hello Endpoints/Hello Endpoints/GreetingsListViewController.h
+  blob_sha: 7acf640a7cb8211df57d1e27d2132fc8fb2ef568
+  retrieved: true
+- type: source_file
+  path: Hello Endpoints/Hello Endpoints/GreetingsListViewController.m
+  blob_sha: 9b20476aa0b58a16ebb3815b6b01e7833e52acb3
+  retrieved: true

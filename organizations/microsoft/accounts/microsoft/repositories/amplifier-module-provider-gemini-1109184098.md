@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-module-provider-gemini](https://github.com/microsoft/amplifier-module-provider-gemini)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-module-provider-gemini/blob/main/README.md)
-- README blob SHA: f99441e0146e9b4a01af11bd1118a2b15d8df021
-- README bytes captured: 49419
+- README blob SHA: 1447d9269a2c96d3fd3b62568d235a9fdc75912b
+- README bytes captured: 49642
 - README truncated at capture limit: False
 - Repository ID: 1109184098
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T06:18:23+00:00
+- Captured: 2026-12-10T11:55:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 802,631 |
+| Python | 858,158 |
 | Makefile | 133 |
 
 ## Build and dependency manifest paths
@@ -104,9 +104,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 3
-- Forks at capture: 7
+- Forks at capture: 8
 - Last updated: 2026-11-11T23:41:23Z
-- Last pushed: 2026-11-18T21:38:22Z
+- Last pushed: 2026-12-04T19:17:01Z
 - Topics: Not supplied
 
 ## Required manual review

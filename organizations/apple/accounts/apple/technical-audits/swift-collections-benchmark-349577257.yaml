@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:16:50+00:00'
+evidence_fingerprint: d4384bb9b84323a0e254abfa8eeab7bf011bf8366ca122684dc00a19a8b5d5ad
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-collections-benchmark
+  repository_id: 349577257
+  url: https://github.com/apple/swift-collections-benchmark
+  description: A benchmarking tool for Swift Collection algorithms
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-17T00:29:52Z'
+  stars: 372
+  readme_url: https://github.com/apple/swift-collections-benchmark/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 86a9d3aacb7b58d1305b5f579ce56cfd7f9af42d
+  manifest_paths: []
+  source_files_inspected:
+  - Documentation/Example/Package.swift
+  - Documentation/Example/Sources/kalimba-benchmark/main.swift
+  - Documentation/Example/Sources/Kalimba/Kalimba.swift
+  - Package.swift
+  repository_tree:
+    status: captured
+    sha: 12636c46f4d110cb39893c93cfae47b870e78992
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package lets you collect and easily visualize performance data about data structure implementations
+    and collection algorithms. It was created to help develop the [Swift Collections] package, but it's useful for
+    so much more!
+  why_used: A benchmarking tool for Swift Collection algorithms
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Documentation/Example/Package.swift,
+    Documentation/Example/Sources/kalimba-benchmark/main.swift, Documentation/Example/Sources/Kalimba/Kalimba.swift,
+    Package.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-collections-benchmark/blob/main/README.md
+  path: README.md
+  blob_sha: 86a9d3aacb7b58d1305b5f579ce56cfd7f9af42d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 312945
+- type: Git tree
+  status: captured
+  sha: 12636c46f4d110cb39893c93cfae47b870e78992
+  truncated: false
+- type: source_file
+  path: Documentation/Example/Package.swift
+  blob_sha: f2f4adfad974055a8a39ce924c1ed74ab41b1d12
+  retrieved: true
+- type: source_file
+  path: Documentation/Example/Sources/kalimba-benchmark/main.swift
+  blob_sha: da2e88a020ee5598fef70f3ec395e44e5b1efb05
+  retrieved: true
+- type: source_file
+  path: Documentation/Example/Sources/Kalimba/Kalimba.swift
+  blob_sha: 17774bedf92d352cf0829abd8a038d8d7e0d21af
+  retrieved: true
+- type: source_file
+  path: Package.swift
+  blob_sha: 43e581f13653d132df249c88d30bda76b2b8ca39
+  retrieved: true

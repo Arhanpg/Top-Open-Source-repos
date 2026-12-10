@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T12:56:58+00:00'
+evidence_fingerprint: 3fb947cb61820427e121e8e97d44b422ec5c36d5374e10a85ea6ecc5987c148a
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-kinesis-connector-flink
+  repository_id: 300016177
+  url: https://github.com/awslabs/amazon-kinesis-connector-flink
+  description: This is a fork of the Apache Flink Kinesis connector adding Enhanced Fanout support for Flink 1.8/1.11
+    on KDA.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-01T23:20:17Z'
+  stars: 24
+  readme_url: https://github.com/awslabs/amazon-kinesis-connector-flink/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bd787a3d98078d7094954ce0133f7e92b0f32051
+  manifest_paths:
+  - pom.xml
+  - amazon-kinesis-connector-flink/pom.xml
+  - amazon-kinesis-sql-connector-flink/pom.xml
+  source_files_inspected:
+  - amazon-kinesis-connector-flink/src/main/java/software/amazon/kinesis/connectors/flink/config/AWSConfigConstants.java
+  - amazon-kinesis-connector-flink/src/main/java/software/amazon/kinesis/connectors/flink/config/ConsumerConfigConstants.java
+  - amazon-kinesis-connector-flink/src/main/java/software/amazon/kinesis/connectors/flink/config/ProducerConfigConstants.java
+  - amazon-kinesis-connector-flink/src/main/java/software/amazon/kinesis/connectors/flink/FixedKinesisPartitioner.java
+  repository_tree:
+    status: captured
+    sha: 483be37e91dfa7e9e7b7b5106c756ca9162472c6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a fork of the official Apache Flink Kinesis Connector.
+  why_used: This is a fork of the Apache Flink Kinesis connector adding Enhanced Fanout support for Flink 1.8/1.11
+    on KDA.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-kinesis-aggregator
+    - amazon-kinesis-client
+    - amazon-kinesis-connector-flink
+    - amazon-kinesis-connector-flink-parent
+    - amazon-kinesis-producer
+    - amazon-kinesis-sql-connector-flink
+    - aws-java-sdk-bom
+    - aws-java-sdk-cloudwatch
+    - aws-java-sdk-dynamodb
+    - aws-java-sdk-kinesis
+    - aws-java-sdk-kms
+    - aws-java-sdk-s3
+    - aws-java-sdk-sts
+    - bom
+    - dynamodb-streams-kinesis-adapter
+    - flink-connectors
+    - flink-core
+    - flink-runtime_${scala.binary.version}
+    - flink-streaming-java_${scala.binary.version}
+    - flink-table-api-java-bridge_${scala.binary.version}
+    - flink-table-common
+    - flink-table-runtime-blink_${scala.binary.version}
+    - flink-test-utils-junit
+    - flink-test-utils_${scala.binary.version}
+    - flink-tests
+    - guava
+    - httpclient
+    - httpcore
+    - jackson-annotations
+    - jackson-core
+    - jackson-databind
+    - jackson-dataformat-cbor
+    - jacoco-maven-plugin
+    - jaxb-api
+    - kinesis
+    - maven-checkstyle-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - netty-nio-client
+    - sts
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: amazon-kinesis-connector-flink/src/main/java/software/amazon/kinesis/connectors/flink/config/AWSConfigConstants.java,
+    amazon-kinesis-connector-flink/src/main/java/software/amazon/kinesis/connectors/flink/config/ConsumerConfigConstants.java,
+    amazon-kinesis-connector-flink/src/main/java/software/amazon/kinesis/connectors/flink/config/ProducerConfigConstants.java,
+    amazon-kinesis-connector-flink/src/main/java/software/amazon/kinesis/connectors/flink/FixedKinesisPartitioner.java'
+  setup_and_usage:
+  - 'Quickstart: You no longer need to build the Kinesis Connector from source.'
+  - 'Quickstart: Add the following dependency to your project to start using the connector.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-kinesis-connector-flink/blob/master/README.md
+  path: README.md
+  blob_sha: bd787a3d98078d7094954ce0133f7e92b0f32051
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 4b0d56dd7b35d6fa71a8e0e995b6dbb31a9a7dd5
+  retrieved: true
+- type: manifest
+  path: amazon-kinesis-connector-flink/pom.xml
+  blob_sha: 11eb796a5310f3af7b2acee648e766a477803a8a
+  retrieved: true
+- type: manifest
+  path: amazon-kinesis-sql-connector-flink/pom.xml
+  blob_sha: bf6768541ae36e589d016ae774f45d9e1c55628d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 981198
+    Shell: 221
+- type: Git tree
+  status: captured
+  sha: 483be37e91dfa7e9e7b7b5106c756ca9162472c6
+  truncated: false
+- type: source_file
+  path: amazon-kinesis-connector-flink/src/main/java/software/amazon/kinesis/connectors/flink/config/AWSConfigConstants.java
+  blob_sha: 0491c7dff2bdad8a3b86f9ef131bebae050684a5
+  retrieved: true
+- type: source_file
+  path: amazon-kinesis-connector-flink/src/main/java/software/amazon/kinesis/connectors/flink/config/ConsumerConfigConstants.java
+  blob_sha: 42018828639a95a93dfce6dce32ee37dfa49a1a6
+  retrieved: true
+- type: source_file
+  path: amazon-kinesis-connector-flink/src/main/java/software/amazon/kinesis/connectors/flink/config/ProducerConfigConstants.java
+  blob_sha: b107253525cbcf8fb50038456172ea3eae44b430
+  retrieved: true
+- type: source_file
+  path: amazon-kinesis-connector-flink/src/main/java/software/amazon/kinesis/connectors/flink/FixedKinesisPartitioner.java
+  blob_sha: 269a6eb329a847881b71bbc901eba06145deaad5
+  retrieved: true

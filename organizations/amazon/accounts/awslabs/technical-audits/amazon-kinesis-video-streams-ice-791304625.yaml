@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:16:35+00:00'
+evidence_fingerprint: 0c4373585072b50d6ffe6461cfa91b18499297fe351bd3d0c044224ed5104207
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-kinesis-video-streams-ice
+  repository_id: 791304625
+  url: https://github.com/awslabs/amazon-kinesis-video-streams-ice
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-22T06:23:05Z'
+  stars: 4
+  readme_url: https://github.com/awslabs/amazon-kinesis-video-streams-ice/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 48b9d78ab00a1ceac16a48fd2dc2628f7b22f652
+  manifest_paths:
+  - CMakeLists.txt
+  - test/coverity/CMakeLists.txt
+  - test/unit-test/CMakeLists.txt
+  source_files_inspected:
+  - source/ice_api.c
+  - source/include/ice_api.h
+  - source/include/ice_api_private.h
+  - source/include/ice_data_types.h
+  repository_tree:
+    status: captured
+    sha: 4057be37d9fe9e1865c0afb691061c53076e7d4b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The goal of the Interactive Connectivity Establishment ( ICE ) library is to enable bi-directional peer-to-peer
+    communication between two nodes.
+  why_used: The goal of the Interactive Connectivity Establishment ( ICE ) library is to enable bi-directional peer-to-peer
+    communication between two nodes.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/ice_api.c,
+    source/include/ice_api.h, source/include/ice_api_private.h, source/include/ice_data_types.h'
+  setup_and_usage: []
+  limitations:
+  - 'Platform Prerequisites: - For running unit tests:'
+  - 'Platform Prerequisites: - C99 compiler like gcc.'
+  - 'Platform Prerequisites: - CMake 3.13.0 or later.'
+  - 'Platform Prerequisites: - Ruby 2.0.0 or later (It is required for the CMock test framework that we'
+  - 'Platform Prerequisites: - For running the coverage target, gcov and lcov are required.'
+  - 'Security: See CONTRIBUTING for more'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-kinesis-video-streams-ice/blob/main/README.md
+  path: README.md
+  blob_sha: 48b9d78ab00a1ceac16a48fd2dc2628f7b22f652
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 2aba9414743593767c194385200c0c4d9f95cb0f
+  retrieved: true
+- type: manifest
+  path: test/coverity/CMakeLists.txt
+  blob_sha: 04e93a1449682bae9686c758e0fe82a5f615f684
+  retrieved: true
+- type: manifest
+  path: test/unit-test/CMakeLists.txt
+  blob_sha: e301be6c30fa465baa930e072392f7e445bcf3e4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 1102138
+    CMake: 32872
+- type: Git tree
+  status: captured
+  sha: 4057be37d9fe9e1865c0afb691061c53076e7d4b
+  truncated: false
+- type: source_file
+  path: source/ice_api.c
+  blob_sha: 8bbf7cccb2af10756f4c4d405032d022e24ddc89
+  retrieved: true
+- type: source_file
+  path: source/include/ice_api.h
+  blob_sha: 1d9b6d1ba868b687c1652d450fe08ff3ca8b0068
+  retrieved: true
+- type: source_file
+  path: source/include/ice_api_private.h
+  blob_sha: 5bb655ee9930436bb6133b725a0c7ef033114e47
+  retrieved: true
+- type: source_file
+  path: source/include/ice_data_types.h
+  blob_sha: 7ab210b740b1d9db64fd7a150dedab5e352353ce
+  retrieved: true

@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T12:57:14+00:00'
+evidence_fingerprint: 05cc1b7f12ea8415483d9f1a5b792400dcc55e3cbcf942fbe4b34b2d14a346a7
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-cassandra-client
+  repository_id: 523839737
+  url: https://github.com/apple/swift-cassandra-client
+  description: Cassandra client in Swift
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T23:59:01Z'
+  stars: 130
+  readme_url: https://github.com/apple/swift-cassandra-client/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7887ef10c22560653f754d332b13ecd8a15bae72
+  manifest_paths:
+  - .github/cassandra/Dockerfile
+  source_files_inspected:
+  - Sources/CDataStaxDriver/custom/src/ssl/ssl_openssl_impl.cpp
+  - Package.swift
+  - Sources/CassandraClient/Batch.swift
+  - Sources/CassandraClient/CassandraClient.swift
+  repository_tree:
+    status: captured
+    sha: e78b0e2ad613d1ab2930306598bfaebf63599feb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CassandraClient is a Cassandra client in Swift. The client is based on DataStax Cassandra C++ Driver,
+    wrapping it with Swift friendly APIs and data structures.
+  why_used: Cassandra client in Swift
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - C++
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Sources/CDataStaxDriver/custom/src/ssl/ssl_openssl_impl.cpp,
+    Package.swift, Sources/CassandraClient/Batch.swift, Sources/CassandraClient/CassandraClient.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-cassandra-client/blob/main/README.md
+  path: README.md
+  blob_sha: 7887ef10c22560653f754d332b13ecd8a15bae72
+  retrieved: true
+- type: manifest
+  path: .github/cassandra/Dockerfile
+  blob_sha: bb359b6673ed4b06e52b8b50783dd417e84e356e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 874756
+    C++: 22334
+    C: 6395
+- type: Git tree
+  status: captured
+  sha: e78b0e2ad613d1ab2930306598bfaebf63599feb
+  truncated: false
+- type: source_file
+  path: Sources/CDataStaxDriver/custom/src/ssl/ssl_openssl_impl.cpp
+  blob_sha: cfefb6899dde9ff1da64e08ad621213066de161d
+  retrieved: true
+- type: source_file
+  path: Package.swift
+  blob_sha: a73673a4b05e408df97fcf9750621652e10dd132
+  retrieved: true
+- type: source_file
+  path: Sources/CassandraClient/Batch.swift
+  blob_sha: ca02c00ece2fb870c5bda4e8cd07a936fadb931a
+  retrieved: true
+- type: source_file
+  path: Sources/CassandraClient/CassandraClient.swift
+  blob_sha: 18fb226b563ed4c91bc50c5bdfcac518fef9b46d
+  retrieved: true

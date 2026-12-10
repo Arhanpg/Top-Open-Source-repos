@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:11:22+00:00'
+evidence_fingerprint: b9ec028713bef711d47495f5e555d9a3305ba7e0db5050dd668b8de874cc91c9
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NemoClaw
+  repository_id: 1182547092
+  url: https://github.com/NVIDIA/NemoClaw
+  description: Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell
+    with managed inference
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-06T08:01:42Z'
+  stars: 23156
+  readme_url: https://github.com/NVIDIA/NemoClaw/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0fd39113e28cc764e1a5c430d6bf37a8078f2224
+  manifest_paths: []
+  source_files_inspected:
+  - install.sh
+  - uninstall.sh
+  repository_tree:
+    status: captured
+    sha: 3a992194a0d1115c5475db5e0c9c77a1d8ba4372
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NemoClaw v1 (Agent Configs) is now the default branch of this repository, and NemoClaw Classic (v0) lives
+    on the v0 branch.
+  why_used: Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with
+    managed inference
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - Python
+    - Dockerfile
+    - JavaScript
+    - PowerShell
+    - C
+    - Rust
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: install.sh, uninstall.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NemoClaw/blob/main/README.md
+  path: README.md
+  blob_sha: 0fd39113e28cc764e1a5c430d6bf37a8078f2224
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 69036888
+    Shell: 1920062
+    Python: 1330855
+    Dockerfile: 379776
+    JavaScript: 139282
+    PowerShell: 80161
+    C: 25876
+    Rust: 14976
+    CSS: 1695
+- type: Git tree
+  status: captured
+  sha: 3a992194a0d1115c5475db5e0c9c77a1d8ba4372
+  truncated: false
+- type: source_file
+  path: install.sh
+  blob_sha: 91f420d171bc7b85808ba83c663c3010a1767d33
+  retrieved: true
+- type: source_file
+  path: uninstall.sh
+  blob_sha: 8720f320594451a3e033806b69018ac0dad2ad65
+  retrieved: true

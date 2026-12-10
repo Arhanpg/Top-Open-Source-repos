@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:05:30+00:00'
+evidence_fingerprint: 28f82d7716b0a7b44fc66977aa9991618be5d2654f3211ad302051b7efa01fb2
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/jailhouse-images
+  repository_id: 120919008
+  url: https://github.com/siemens/jailhouse-images
+  description: Jailhouse demonstration and testing images
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-18T21:44:11Z'
+  stars: 64
+  readme_url: https://github.com/siemens/jailhouse-images/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b5895e31bcdb3c9bf45957175cc5a327696eddc2
+  manifest_paths: []
+  source_files_inspected:
+  - recipes-core/non-root-initramfs/files/build-ivshmem-demo.sh
+  - recipes-jailhouse/jailhouse/files/apic-ipc127e-demo.c
+  - recipes-jailhouse/jailhouse/files/ipc127e.c
+  - recipes-jailhouse/jailhouse/files/ipc127e_0.12.c
+  repository_tree:
+    status: captured
+    sha: a8762d0a156bee68e3dffb0c4c82430e78c7cfa4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Jailhouse Reference Images ==========================
+  why_used: Jailhouse demonstration and testing images
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Shell
+    - BitBake
+    - Makefile
+    - NASL
+    - C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: recipes-core/non-root-initramfs/files/build-ivshmem-demo.sh,
+    recipes-jailhouse/jailhouse/files/apic-ipc127e-demo.c, recipes-jailhouse/jailhouse/files/ipc127e.c, recipes-jailhouse/jailhouse/files/ipc127e_0.12.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/jailhouse-images/blob/master/README.md
+  path: README.md
+  blob_sha: b5895e31bcdb3c9bf45957175cc5a327696eddc2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 112206
+    Shell: 18018
+    BitBake: 13674
+    Makefile: 4376
+    NASL: 2434
+    C++: 1485
+- type: Git tree
+  status: captured
+  sha: a8762d0a156bee68e3dffb0c4c82430e78c7cfa4
+  truncated: false
+- type: source_file
+  path: recipes-core/non-root-initramfs/files/build-ivshmem-demo.sh
+  blob_sha: 7a248dcd59bd86bedea9a84895d4ebe1b6f01acf
+  retrieved: true
+- type: source_file
+  path: recipes-jailhouse/jailhouse/files/apic-ipc127e-demo.c
+  blob_sha: 8503a0032e908d5af32c932f3a802516ef280ac9
+  retrieved: true
+- type: source_file
+  path: recipes-jailhouse/jailhouse/files/ipc127e.c
+  blob_sha: 7486baa6664abb9c9a54d34f77f28ddb804a5e8b
+  retrieved: true
+- type: source_file
+  path: recipes-jailhouse/jailhouse/files/ipc127e_0.12.c
+  blob_sha: 021e4baf66ff6416bb503295654289397d72b380
+  retrieved: true

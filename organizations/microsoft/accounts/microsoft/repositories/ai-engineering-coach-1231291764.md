@@ -6,8 +6,8 @@
 - Repository: [microsoft/AI-Engineering-Coach](https://github.com/microsoft/AI-Engineering-Coach)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/AI-Engineering-Coach/blob/main/README.md)
-- README blob SHA: 6ae11c64622de79c4a6bc842a6f96e8934d3ada6
-- README bytes captured: 14312
+- README blob SHA: a992fb201c0077563a673d141c2085f56a8b27fe
+- README bytes captured: 15309
 - README truncated at capture limit: False
 - Repository ID: 1231291764
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T02:59:09+00:00
+- Captured: 2026-12-10T11:39:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,6 +36,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Path 1 -- Dev Container build (no local Node.js/npm)
 - Path 2 -- Local build
 - Install the built VSIX
+- Which build is installed?
 - Run as a canvas in the GitHub Copilot app
 - Prerequisite: Node.js 22 or 24 on `PATH`
 - Install into another project (apm)
@@ -76,10 +77,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 4,875,839 |
-| CSS | 239,010 |
-| HTML | 73,914 |
-| JavaScript | 23,057 |
+| TypeScript | 5,728,989 |
+| CSS | 262,162 |
+| JavaScript | 92,287 |
+| HTML | 75,777 |
 | Shell | 2,175 |
 | Dockerfile | 435 |
 
@@ -99,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 4436
+- Stars at capture: 4464
 - Forks at capture: 619
-- Last updated: 2026-11-23T01:37:25Z
-- Last pushed: 2026-11-23T17:44:15Z
+- Last updated: 2026-12-06T08:22:02Z
+- Last pushed: 2026-12-02T01:15:48Z
 - Topics: Not supplied
 
 ## Required manual review

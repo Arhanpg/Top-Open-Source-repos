@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-09T19:32:35+00:00
+Updated: 2026-12-10T13:22:36+00:00
 
 ## Status counts
 
-- evidence_only: 154
+- evidence_only: 163
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -159,6 +159,15 @@ Updated: 2026-12-09T19:32:35+00:00
 | aws-ssm-java-caching-client-207877186 | evidence_only | [aws-ssm-java-caching-client-207877186.md](aws-ssm-java-caching-client-207877186.md) | [aws-ssm-java-caching-client-207877186.yaml](aws-ssm-java-caching-client-207877186.yaml) |
 | aws-summit-hackathon-2018-127940666 | evidence_only | [aws-summit-hackathon-2018-127940666.md](aws-summit-hackathon-2018-127940666.md) | [aws-summit-hackathon-2018-127940666.yaml](aws-summit-hackathon-2018-127940666.yaml) |
 | aws-support-examples-9817580 | evidence_only | [aws-support-examples-9817580.md](aws-support-examples-9817580.md) | [aws-support-examples-9817580.yaml](aws-support-examples-9817580.yaml) |
+| aws-training-demo-31339965 | evidence_only | [aws-training-demo-31339965.md](aws-training-demo-31339965.md) | [aws-training-demo-31339965.yaml](aws-training-demo-31339965.yaml) |
+| aws-tvm-anonymous-2344662 | evidence_only | [aws-tvm-anonymous-2344662.md](aws-tvm-anonymous-2344662.md) | [aws-tvm-anonymous-2344662.yaml](aws-tvm-anonymous-2344662.yaml) |
+| aws-tvm-identity-2344670 | evidence_only | [aws-tvm-identity-2344670.md](aws-tvm-identity-2344670.md) | [aws-tvm-identity-2344670.yaml](aws-tvm-identity-2344670.yaml) |
+| aws-vpc-flow-log-appender-88891819 | evidence_only | [aws-vpc-flow-log-appender-88891819.md](aws-vpc-flow-log-appender-88891819.md) | [aws-vpc-flow-log-appender-88891819.yaml](aws-vpc-flow-log-appender-88891819.yaml) |
+| aws-vpn-monitor-66097112 | evidence_only | [aws-vpn-monitor-66097112.md](aws-vpn-monitor-66097112.md) | [aws-vpn-monitor-66097112.yaml](aws-vpn-monitor-66097112.yaml) |
+| aws-waf-sample-49898371 | evidence_only | [aws-waf-sample-49898371.md](aws-waf-sample-49898371.md) | [aws-waf-sample-49898371.yaml](aws-waf-sample-49898371.yaml) |
+| aws-weathergen-103304840 | evidence_only | [aws-weathergen-103304840.md](aws-weathergen-103304840.md) | [aws-weathergen-103304840.yaml](aws-weathergen-103304840.yaml) |
+| aws-week-in-review-64957885 | evidence_only | [aws-week-in-review-64957885.md](aws-week-in-review-64957885.md) | [aws-week-in-review-64957885.yaml](aws-week-in-review-64957885.yaml) |
+| aws-xray-rekognition-lambda-sample-105075887 | evidence_only | [aws-xray-rekognition-lambda-sample-105075887.md](aws-xray-rekognition-lambda-sample-105075887.md) | [aws-xray-rekognition-lambda-sample-105075887.yaml](aws-xray-rekognition-lambda-sample-105075887.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |

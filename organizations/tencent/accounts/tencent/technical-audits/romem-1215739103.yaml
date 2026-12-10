@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:21:23+00:00'
+evidence_fingerprint: 171ab79483b91a5bdead49d2d70a8d31011fc03fe2efc3d81a184a3c1ccb6da7
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/RoMem
+  repository_id: 1215739103
+  url: https://github.com/Tencent/RoMem
+  description: 'RoMem: Continuous Phase Rotation for Temporal Knowledge Graphs and Agentic Memory (EMNLP 2026 Main)'
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-27T08:55:08Z'
+  stars: 11
+  readme_url: https://github.com/Tencent/RoMem/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 26512e6984ce94aaf5b4431e4900519be7be9a6e
+  manifest_paths:
+  - baselines/tkge/ChronoR-main/requirements.txt
+  - baselines/tkge/de-simple-master/requirements.txt
+  - baselines/tkge/KnowledgeGraphEmbedding-master/requirements.txt
+  source_files_inspected:
+  - baselines/tkge/de-simple-master/main.py
+  - baselines/tkge/ChronoR-main/datasets.py
+  - baselines/tkge/ChronoR-main/learner.py
+  - baselines/tkge/ChronoR-main/models.py
+  repository_tree:
+    status: captured
+    sha: 523cc2bec837d503534331cf31a134a05e2d2c17
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Continuous Phase Rotation and Geometric Shadowing for Agentic Memory**'
+  why_used: 'RoMem: Continuous Phase Rotation for Temporal Knowledge Graphs and Agentic Memory (EMNLP 2026 Main)'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - numpy
+    - pytorch
+    - scikit-learn
+    - scipy
+    - torch
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: baselines/tkge/de-simple-master/main.py,
+    baselines/tkge/ChronoR-main/datasets.py, baselines/tkge/ChronoR-main/learner.py, baselines/tkge/ChronoR-main/models.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/RoMem/blob/main/README.md
+  path: README.md
+  blob_sha: 26512e6984ce94aaf5b4431e4900519be7be9a6e
+  retrieved: true
+- type: manifest
+  path: baselines/tkge/ChronoR-main/requirements.txt
+  blob_sha: cfbe052b2c78596a17810e5778f590d1e9c35057
+  retrieved: true
+- type: manifest
+  path: baselines/tkge/de-simple-master/requirements.txt
+  blob_sha: 8f8c6aa57d553a56c008832f04b3ae66b3ea88a3
+  retrieved: true
+- type: manifest
+  path: baselines/tkge/KnowledgeGraphEmbedding-master/requirements.txt
+  blob_sha: 7ff64685b5293b658d748a7e4cd48462eb6342b5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1459105
+    Shell: 21678
+- type: Git tree
+  status: captured
+  sha: 523cc2bec837d503534331cf31a134a05e2d2c17
+  truncated: false
+- type: source_file
+  path: baselines/tkge/de-simple-master/main.py
+  blob_sha: 51e079241e5bfaa5b14e5a51258fdb4e314dd7b5
+  retrieved: true
+- type: source_file
+  path: baselines/tkge/ChronoR-main/datasets.py
+  blob_sha: ec17ac17437c494e2ee106308a47037e3ed54ea4
+  retrieved: true
+- type: source_file
+  path: baselines/tkge/ChronoR-main/learner.py
+  blob_sha: d2d4d998c15831812ff17b10fae5dff632b80a83
+  retrieved: true
+- type: source_file
+  path: baselines/tkge/ChronoR-main/models.py
+  blob_sha: 5982161746612e9dd2bd43b38e34de585e1576e5
+  retrieved: true

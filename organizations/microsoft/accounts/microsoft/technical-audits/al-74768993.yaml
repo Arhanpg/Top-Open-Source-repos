@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T14:42:00+00:00'
-evidence_fingerprint: 992340d89ffcc0afe56ffb3dc04f44b8e817aa4a2eb3c956ba0d2e77acbe572c
+generated_at: '2026-12-10T13:14:18+00:00'
+evidence_fingerprint: 0d553c93fe321a0ecc9b4f263b17b1db820f3a9322315346e237bf3213ec1e35
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -43,7 +43,9 @@ analysis:
     Marketplace or as part of the AL Developer Preview builds for Dynamics 365 Business Central.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - PowerShell
+    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - minimist
@@ -72,7 +74,9 @@ evidence_sources:
   blob_sha: 20053d9cc63052af46dfcfff1c3f58f04b0feb72
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    PowerShell: 39047
+    JavaScript: 7735
 - type: Git tree
   status: captured
   sha: 7077e84d3b79de5bb00e8a718c051eebb70112f9

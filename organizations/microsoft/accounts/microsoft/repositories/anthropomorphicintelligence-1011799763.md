@@ -6,8 +6,8 @@
 - Repository: [microsoft/AnthropomorphicIntelligence](https://github.com/microsoft/AnthropomorphicIntelligence)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/AnthropomorphicIntelligence/blob/main/README.md)
-- README blob SHA: e8bb490b3dc4f2c2db9014bebf6543a71dbeb282
-- README bytes captured: 12311
+- README blob SHA: b733e4322b4c2f06e7132eb188b09a61f0706246
+- README bytes captured: 13983
 - README truncated at capture limit: False
 - Repository ID: 1011799763
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T20:03:51+00:00
+- Captured: 2026-12-10T12:03:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -43,6 +43,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - 5. [PersonaArena: Role-Play Simulation and Evaluation](./PersonaArena/README.md)
 - 6. [HumanLLM: Towards Personalized Understanding and Simulation of Human Nature](./HumanLLM/README.md)
 - 7. [Proact-VL: A Proactive VideoLLM for Real-Time AI Companions](./Proact-VL/README.md)
+- 8. [Social-R1: Enhancing Social Reasoning in LLMs through Trajectory-Level Reinforcement Learning](https://github.com/jincenziwu/SocialR1)
 - Contributing
 - Trademarks
 - Privacy
@@ -62,8 +63,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,072,743 |
-| Shell | 113,550 |
+| Python | 2,284,447 |
+| Shell | 134,766 |
 | JavaScript | 22,529 |
 | CSS | 12,716 |
 | HTML | 9,242 |
@@ -88,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 156
-- Forks at capture: 20
-- Last updated: 2026-11-19T05:06:06Z
-- Last pushed: 2026-07-05T14:56:18Z
+- Stars at capture: 160
+- Forks at capture: 21
+- Last updated: 2026-12-06T08:24:38Z
+- Last pushed: 2026-12-04T05:35:39Z
 - Topics: Not supplied
 
 ## Required manual review

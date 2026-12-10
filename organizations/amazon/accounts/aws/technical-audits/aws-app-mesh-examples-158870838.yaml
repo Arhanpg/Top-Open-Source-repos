@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:02:59+00:00'
+evidence_fingerprint: bd859f4457eabb84e882fb932e3e28eb0f660c0d43e8c5238bc2cdf9d4c1f6b9
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-app-mesh-examples
+  repository_id: 158870838
+  url: https://github.com/aws/aws-app-mesh-examples
+  description: AWS App Mesh is a service mesh that you can use with your microservices to manage service to service
+    communication.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-25T18:30:07Z'
+  stars: 867
+  readme_url: https://github.com/aws/aws-app-mesh-examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2ff19f05b0bd42741e5649260fd74c66541c4030
+  manifest_paths:
+  - blogs/ecs-canary-deployments-pipeline/Makefile
+  - blogs/ecs-canary-deployments-pipeline/requirements.txt
+  - blogs/eks-multi-account-spire/Dockerfile
+  - walkthroughs/howto-grpc-ingress-gateway/Dockerfile
+  - walkthroughs/howto-k8s-grpc-ingress-v2/Dockerfile
+  - blogs/eks-bulkhead-pattern-circuit-breaker/price-app/Dockerfile
+  source_files_inspected:
+  - walkthroughs/howto-circuit-breakers/src/colorteller/main.go
+  - walkthroughs/howto-ecs-basics/src/colorapp/main.go
+  - walkthroughs/howto-ecs-basics/src/feapp/main.go
+  - walkthroughs/howto-external-traffic/src/colorteller_with_external_traffic/main.go
+  repository_tree:
+    status: captured
+    sha: 1ba042a2ac65efef65735316005a0e72cc6895cb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*After careful consideration, we have made the decision to discontinue support for AWS App Mesh, effective
+    September 30th, 2026. Until this date, existing AWS App Mesh customers will be able to use the service as normal,
+    including creating new resources and onboarding new accounts via the AWS CLI and AWS CloudFormation. Additionally,
+    AWS will continue to provide critical security and availability updates to AWS App Mesh during this period.
+    However, starting from September 24th, 2024, new customers will be unable to onboard to AWS App Mesh.*'
+  why_used: AWS App Mesh is a service mesh that you can use with your microservices to manage service to service
+    communication.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Go
+    - Python
+    - Dockerfile
+    - Ruby
+    - JavaScript
+    - HTML
+    - TypeScript
+    - Mustache
+    - SCSS
+    - Makefile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - botocore
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: walkthroughs/howto-circuit-breakers/src/colorteller/main.go,
+    walkthroughs/howto-ecs-basics/src/colorapp/main.go, walkthroughs/howto-ecs-basics/src/feapp/main.go, walkthroughs/howto-external-traffic/src/colorteller_with_external_traffic/main.go'
+  setup_and_usage:
+  - 'Getting started: For help getting started with App Mesh, take a look at the examples in this repo.'
+  limitations:
+  - 'Security disclosures: If you think you’ve found a potential security issue, please do not post it in the Issues.
+    Instead, please follow the instructions here or email AWS security directly.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-app-mesh-examples/blob/main/README.md
+  path: README.md
+  blob_sha: 2ff19f05b0bd42741e5649260fd74c66541c4030
+  retrieved: true
+- type: manifest
+  path: blogs/ecs-canary-deployments-pipeline/Makefile
+  blob_sha: ab1c6f65c2a4c59eb39465f54a73902b10bb37e2
+  retrieved: true
+- type: manifest
+  path: blogs/ecs-canary-deployments-pipeline/requirements.txt
+  blob_sha: 09626d733395af3f59cdfc83a4b25e88913d76ed
+  retrieved: true
+- type: manifest
+  path: blogs/eks-multi-account-spire/Dockerfile
+  blob_sha: 5634e398a617debde8066a882dd1f7a462ce646f
+  retrieved: true
+- type: manifest
+  path: walkthroughs/howto-grpc-ingress-gateway/Dockerfile
+  blob_sha: b8a9518ec4da95d8c600cf14866e6273a3a97907
+  retrieved: true
+- type: manifest
+  path: walkthroughs/howto-k8s-grpc-ingress-v2/Dockerfile
+  blob_sha: 7badb75ffbc29762939281a1740d8abf04862a3d
+  retrieved: true
+- type: manifest
+  path: blogs/eks-bulkhead-pattern-circuit-breaker/price-app/Dockerfile
+  blob_sha: a4a66537436f04f6931616f67754491da1b1d1fb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 396686
+    Go: 92992
+    Python: 67325
+    Dockerfile: 56706
+    Ruby: 34084
+    JavaScript: 13230
+    HTML: 10364
+    TypeScript: 8225
+    Mustache: 3654
+    SCSS: 747
+    Makefile: 652
+    CSS: 322
+- type: Git tree
+  status: captured
+  sha: 1ba042a2ac65efef65735316005a0e72cc6895cb
+  truncated: false
+- type: source_file
+  path: walkthroughs/howto-circuit-breakers/src/colorteller/main.go
+  blob_sha: ecdd9e0c491bf034d46b5270f6b0ba51742cfb56
+  retrieved: true
+- type: source_file
+  path: walkthroughs/howto-ecs-basics/src/colorapp/main.go
+  blob_sha: 381d8dfb5d0b6bd7cb20f4d8fa74a8e88d377fb9
+  retrieved: true
+- type: source_file
+  path: walkthroughs/howto-ecs-basics/src/feapp/main.go
+  blob_sha: 5e3fcc0c076d799ebe22a6f65ff0be4ef32d79b3
+  retrieved: true
+- type: source_file
+  path: walkthroughs/howto-external-traffic/src/colorteller_with_external_traffic/main.go
+  blob_sha: f98d40ba52e3350d5a8cbfac861bb315b8346026
+  retrieved: true

@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:02:50+00:00'
+evidence_fingerprint: c6b6e31190b7c68a489e674c0e9206e68663d5d89af051ee08836b1136e9c708
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/agent-ecc
+  repository_id: 1428081306
+  url: https://github.com/amazon-science/agent-ecc
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-23T22:03:38Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/agent-ecc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d5b39babefb56ce5b52aab7fc944b6db1a097d1c
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/agent_ecc/__init__.py
+  - src/agent_ecc/adapters/__init__.py
+  - src/agent_ecc/adapters/appworld.py
+  - src/agent_ecc/adapters/swebench.py
+  repository_tree:
+    status: captured
+    sha: 4565c669a22b2740acdaf865b0fc5b98c66d2100
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Version-consistent experience consumption for agent training.** Validate recorded experience against
+    a chosen verifier version, re-evaluate it when needed, and track what each training step actually consumes.'
+  why_used: '**Version-consistent experience consumption for agent training.** Validate recorded experience against
+    a chosen verifier version, re-evaluate it when needed, and track what each training step actually consumes.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/agent_ecc/__init__.py,
+    src/agent_ecc/adapters/__init__.py, src/agent_ecc/adapters/appworld.py, src/agent_ecc/adapters/swebench.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/agent-ecc/blob/main/README.md
+  path: README.md
+  blob_sha: d5b39babefb56ce5b52aab7fc944b6db1a097d1c
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 57a85ddb4f8b322e9ad54ff3372a5effbf8805ee
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 759274
+- type: Git tree
+  status: captured
+  sha: 4565c669a22b2740acdaf865b0fc5b98c66d2100
+  truncated: false
+- type: source_file
+  path: src/agent_ecc/__init__.py
+  blob_sha: aa73e372aa01acf731ed502e14f65455bb64f158
+  retrieved: true
+- type: source_file
+  path: src/agent_ecc/adapters/__init__.py
+  blob_sha: 318b6553567f0501eadc22c744ff11464d0dec4c
+  retrieved: true
+- type: source_file
+  path: src/agent_ecc/adapters/appworld.py
+  blob_sha: 25f64d11621bc373ce63d7c9fd3d7251d9dd158a
+  retrieved: true
+- type: source_file
+  path: src/agent_ecc/adapters/swebench.py
+  blob_sha: bd34c63c2fe8780d801acfd9667259cc43dc4a61
+  retrieved: true

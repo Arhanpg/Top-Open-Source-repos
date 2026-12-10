@@ -6,8 +6,8 @@
 - Repository: [microsoft/agentic-loops](https://github.com/microsoft/agentic-loops)
 - Default branch: master
 - README: [Open upstream README](https://github.com/microsoft/agentic-loops/blob/master/README.md)
-- README blob SHA: 68d62e50af0036ce95a4a431cc045957dca35530
-- README bytes captured: 10137
+- README blob SHA: 83ff434f07cff565f8bbdf399f73e2f036893c71
+- README bytes captured: 9583
 - README truncated at capture limit: False
 - Repository ID: 1322272746
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T00:12:05+00:00
+- Captured: 2026-12-10T11:34:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,7 +36,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Workflows
 - The loops
 - Install
-- Additional user skills
+- User skills
 - Writing styles
 - Source layout
 - Installed layout
@@ -72,10 +72,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 8
-- Forks at capture: 1
-- Last updated: 2026-11-21T07:41:11Z
-- Last pushed: 2026-11-20T21:03:28Z
+- Stars at capture: 9
+- Forks at capture: 3
+- Last updated: 2026-11-29T08:11:10Z
+- Last pushed: 2026-11-27T18:21:43Z
 - Topics: agentic-coding, agentic-workflow, agents, self-improvement
 
 ## Required manual review

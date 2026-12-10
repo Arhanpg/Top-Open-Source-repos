@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T12:59:22+00:00'
+evidence_fingerprint: 03b7998e1ff454995a08443ae3f35885ba0f5719d71251193603736ab49ff17a
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-tvm-anonymous
+  repository_id: 2344662
+  url: https://github.com/amazon-archives/aws-tvm-anonymous
+  description: 'ARCHIVED: Token Vending Machine for Anonymous Registration'
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-07-17T02:00:46Z'
+  stars: 34
+  readme_url: https://github.com/amazon-archives/aws-tvm-anonymous/blob/master/README
+  readme_path: README
+  readme_sha: d17c6138c2e0d34f4f6ca6dfb09b9ca391c04488
+  manifest_paths: []
+  source_files_inspected:
+  - src/com/amazonaws/admin/BaseAdmin.java
+  - src/com/amazonaws/admin/CountDevices.java
+  - src/com/amazonaws/tvm/AESEncryption.java
+  - src/com/amazonaws/tvm/anonymous/AnonymousTokenVendingMachine.java
+  repository_tree:
+    status: captured
+    sha: 48a3c0a23fed3b23c1ee9474b66606903de8fd48
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ARCHIVED --------
+  why_used: 'ARCHIVED: Token Vending Machine for Anonymous Registration'
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/com/amazonaws/admin/BaseAdmin.java,
+    src/com/amazonaws/admin/CountDevices.java, src/com/amazonaws/tvm/AESEncryption.java, src/com/amazonaws/tvm/anonymous/AnonymousTokenVendingMachine.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-tvm-anonymous/blob/master/README
+  path: README
+  blob_sha: d17c6138c2e0d34f4f6ca6dfb09b9ca391c04488
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 49101
+    CSS: 6277
+- type: Git tree
+  status: captured
+  sha: 48a3c0a23fed3b23c1ee9474b66606903de8fd48
+  truncated: false
+- type: source_file
+  path: src/com/amazonaws/admin/BaseAdmin.java
+  blob_sha: 9bfcb733585de2671ab32adcd1c8801f76dab00e
+  retrieved: true
+- type: source_file
+  path: src/com/amazonaws/admin/CountDevices.java
+  blob_sha: 97a736ded184fd11855b4385facc74e2f6cafbcf
+  retrieved: true
+- type: source_file
+  path: src/com/amazonaws/tvm/AESEncryption.java
+  blob_sha: fcde96c7ab69a55c8c3f12e6041eb825eb5b632b
+  retrieved: true
+- type: source_file
+  path: src/com/amazonaws/tvm/anonymous/AnonymousTokenVendingMachine.java
+  blob_sha: e5a0b9a89b704432b829b41812efd6f760941017
+  retrieved: true

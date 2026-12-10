@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:52:46+00:00'
-evidence_fingerprint: c645f1c8f5a41efee6b27e818605a1a16ca44ec48cd768ab9a538b79eadeab01
+generated_at: '2026-12-10T13:07:47+00:00'
+evidence_fingerprint: d367c44e02e30b6730c4e6bdac618f888c37f5c5f5ce68f40591486f25942a76
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -44,7 +44,17 @@ analysis:
     never leaves your tenant.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - PowerShell
+    - Jupyter Notebook
+    - Python
+    - TypeScript
+    - CSS
+    - C#
+    - Bicep
+    - HTML
+    - MATLAB
     frameworks_and_libraries: []
     dependencies:
     - '@azure/identity'
@@ -104,7 +114,17 @@ evidence_sources:
   blob_sha: 5db30af468d782c58bce7a592386b7e2dc85ee15
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 2249276
+    PowerShell: 658644
+    Jupyter Notebook: 410997
+    Python: 377595
+    TypeScript: 127831
+    CSS: 49229
+    C#: 25790
+    Bicep: 14880
+    HTML: 2982
+    MATLAB: 800
 - type: Git tree
   status: captured
   sha: 810b62e9efb2af69da722e25e488ad6137677ba2

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/accessibility-insights-web/blob/main/README.md)
 - README blob SHA: 1572d3dca6e558c5e652c4b75eb59e3b00e224db
+- README bytes captured: 4086
+- README truncated at capture limit: False
 - Repository ID: 160750261
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:40:31+00:00
+- Captured: 2026-12-10T11:22:37+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Copyright (c) Microsoft Corporation. All rights reserved. Licensed under the MIT License. --> This repository contains the code for **Accessibility Insights for Web**, which is a browser extension for Google Chrome and Microsoft Edge. It is used for assessing the accessibility of web sites and web applications. - !Canary Logo Canary (released continuously) - !Insider Logo Insider (on feature completion) - !Production Logo Production (after validation in Insider) By opting into telemetry, you help the community develop inclusive software. We collect anonymized data to identify the top accessibility issues found by the users. This will help focus the accessibility tools
+> Copyright (c) Microsoft Corporation. !Canary Logo Canary (released If you believe you
 
 ### README headings
 
@@ -37,6 +39,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - FAQ
 - Contributing
 - Code of Conduct
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> Copyright (c) Microsoft Corporation.
+
+### Getting started and usage: Install Accessibility Insights for Web
+
+> !Canary Logo Canary (released
+
+### Limitations and security: Reporting security vulnerabilities
+
+> If you believe you
 
 ## GitHub language statistics
 
@@ -72,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 965
-- Forks at capture: 185
-- Last updated: 2026-11-19T21:11:57Z
-- Last pushed: 2026-11-03T05:20:56Z
+- Stars at capture: 964
+- Forks at capture: 187
+- Last updated: 2026-12-04T23:31:27Z
+- Last pushed: 2026-12-02T12:47:37Z
 - Topics: accessibility, accessibility-insights, chromeextension, hacktoberfest, reactjs, typescript
 
 ## Required manual review

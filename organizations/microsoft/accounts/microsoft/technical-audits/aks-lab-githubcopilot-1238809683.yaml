@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T23:19:51+00:00'
-evidence_fingerprint: 2ee2eeb5825a5f270af7478558e9d67efba37a7b10be03b89e8f97e6e97e9fe5
+generated_at: '2026-12-10T13:11:07+00:00'
+evidence_fingerprint: 262c4d810ab4e8479f705f947b62a92eb01c580c0dcca1474f62bb66a85f3634
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -46,7 +46,12 @@ analysis:
     are all authored by 6 GitHub Copilot Custom Coding Agents using Microsoft Agent Framework + Copilot SDK.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Dockerfile
+    - Shell
+    - Bicep
+    - Go Template
     frameworks_and_libraries: []
     dependencies:
     - agent-framework-core
@@ -114,7 +119,12 @@ evidence_sources:
   blob_sha: 6b462923e451e610f94eba5ac6e7c97e3fed7b42
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 78567
+    Dockerfile: 3513
+    Shell: 2662
+    Bicep: 2624
+    Go Template: 319
 - type: Git tree
   status: captured
   sha: a3e4e9e19e1688b4c65878e29bc2b404bd329d31

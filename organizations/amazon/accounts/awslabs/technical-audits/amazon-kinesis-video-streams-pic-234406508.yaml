@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:19:39+00:00'
+evidence_fingerprint: f14396c4a349307de55f3ebd07516bfe1a6b8d54139229a86800118e7158cf3e
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-kinesis-video-streams-pic
+  repository_id: 234406508
+  url: https://github.com/awslabs/amazon-kinesis-video-streams-pic
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T23:46:14Z'
+  stars: 54
+  readme_url: https://github.com/awslabs/amazon-kinesis-video-streams-pic/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f280cfc0a72f3859e5cd8beea9e07145e2d67062
+  manifest_paths:
+  - CMakeLists.txt
+  - src/CMakeLists.txt
+  - tst/CMakeLists.txt
+  - src/client/CMakeLists.txt
+  - src/common/CMakeLists.txt
+  - src/duration/CMakeLists.txt
+  source_files_inspected:
+  - src/client/include/com/amazonaws/kinesis/video/client/Include.h
+  - src/client/src/AckParser.c
+  - src/client/src/AckParser.h
+  - src/client/src/AuthIntegration.c
+  repository_tree:
+    status: captured
+    sha: 6b3340ddcac1f0a98e1b28550542cf3a5056f87b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Kinesis Video Streams PIC
+  why_used: Amazon Kinesis Video Streams PIC
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/client/include/com/amazonaws/kinesis/video/client/Include.h,
+    src/client/src/AckParser.c, src/client/src/AckParser.h, src/client/src/AuthIntegration.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-kinesis-video-streams-pic/blob/master/README.md
+  path: README.md
+  blob_sha: f280cfc0a72f3859e5cd8beea9e07145e2d67062
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 4da137ea4b91232d3d8a634ad52ba415ccf6c77b
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: dfb665184962af47380dc629cadd5d41b20a9919
+  retrieved: true
+- type: manifest
+  path: tst/CMakeLists.txt
+  blob_sha: 403c10629c8473ac140875a9fc6d4400b98c2dea
+  retrieved: true
+- type: manifest
+  path: src/client/CMakeLists.txt
+  blob_sha: f4a1dd1c689acc8cb3d754fe7532fe6339090df6
+  retrieved: true
+- type: manifest
+  path: src/common/CMakeLists.txt
+  blob_sha: e5f4608dd5bd5e24af299a50acbe5e0cf0a2752e
+  retrieved: true
+- type: manifest
+  path: src/duration/CMakeLists.txt
+  blob_sha: 073c2eca3e89afe1272f9fc40789169ff92f3847
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1472319
+    C: 1387672
+    CMake: 14936
+    Shell: 3499
+- type: Git tree
+  status: captured
+  sha: 6b3340ddcac1f0a98e1b28550542cf3a5056f87b
+  truncated: false
+- type: source_file
+  path: src/client/include/com/amazonaws/kinesis/video/client/Include.h
+  blob_sha: 3d153ad1f2bfcee6f05886a470f6d26aa7d7027a
+  retrieved: true
+- type: source_file
+  path: src/client/src/AckParser.c
+  blob_sha: e2e492e0049bf6d07ac97b2949e7c94d17eeffac
+  retrieved: true
+- type: source_file
+  path: src/client/src/AckParser.h
+  blob_sha: 9858357e057b25dcd6ab222e9142948390ac6d89
+  retrieved: true
+- type: source_file
+  path: src/client/src/AuthIntegration.c
+  blob_sha: 2ab00bfa113caa8365a350a002d7ee99343a2229
+  retrieved: true

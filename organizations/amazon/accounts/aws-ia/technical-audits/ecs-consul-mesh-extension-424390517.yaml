@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:09:46+00:00'
+evidence_fingerprint: 5866b77ccfa81b8972292df59bd4b63917ffd2736b5c67c3bcd20577f36410b7
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/ecs-consul-mesh-extension
+  repository_id: 424390517
+  url: https://github.com/aws-ia/ecs-consul-mesh-extension
+  description: Amazon ECS Hashicorp Consul extension
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-19T05:14:38Z'
+  stars: 2
+  readme_url: https://github.com/aws-ia/ecs-consul-mesh-extension/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 017985d117c073b3a96a9881a80fc0d8892d47c5
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/index.ts
+  - lib/consul-mesh-extension.ts
+  - jest.config.js
+  repository_tree:
+    status: captured
+    sha: 319b5867ea8bab2498ee8664fe83e50208ce9303
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo provides CDK service extension to deploy consul service mesh on ECS.
+  why_used: Amazon ECS Hashicorp Consul extension
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk-containers/ecs-service-extensions'
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-ec2'
+    - '@aws-cdk/core'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/index.ts, lib/consul-mesh-extension.ts,
+    jest.config.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/ecs-consul-mesh-extension/blob/main/README.md
+  path: README.md
+  blob_sha: 017985d117c073b3a96a9881a80fc0d8892d47c5
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 38c08f1c83998abfe06398de6bd9341eeb5a3e94
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 71701
+    JavaScript: 157
+- type: Git tree
+  status: captured
+  sha: 319b5867ea8bab2498ee8664fe83e50208ce9303
+  truncated: false
+- type: source_file
+  path: lib/index.ts
+  blob_sha: 08859770a016bc23d29de02eb0e5d16889a7da9f
+  retrieved: true
+- type: source_file
+  path: lib/consul-mesh-extension.ts
+  blob_sha: 2530c83c180dbb83ef7c72a5ebcfa7cc52b7ef8c
+  retrieved: true
+- type: source_file
+  path: jest.config.js
+  blob_sha: 08263b8954a4237f482c48466fa39295f5ac347b
+  retrieved: true

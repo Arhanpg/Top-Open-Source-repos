@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:52:19+00:00
+- Captured: 2026-12-10T12:13:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -99,9 +99,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 80
-- Forks at capture: 25
+- Forks at capture: 26
 - Last updated: 2026-11-14T22:32:54Z
-- Last pushed: 2026-11-13T14:41:31Z
+- Last pushed: 2026-12-05T20:29:15Z
 - Topics: css, cssframework, design-system, front-end, microsoft-learn
 
 ## Required manual review

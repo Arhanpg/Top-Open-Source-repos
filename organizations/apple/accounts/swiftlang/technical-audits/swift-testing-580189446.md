@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:06:34+00:00
+- Generated: 2026-12-10T13:20:03+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: CMakeLists.txt, Dockerfile, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/_TestDiscovery/CMakeLists.txt, Sources/_TestingInternals/CMakeLists.txt
 - Sampled source files: Sources/Embedded/Showcase/Main/Main.c, Package.swift, Sources/_TestDiscovery/Additions/WinSDKAdditions.swift, Sources/_TestDiscovery/DiscoverableAsTestContent.swift
 - Git tree state: captured
-- Evidence fingerprint: cf4bf0d6c067ac2ae753d1b172811293051a5414661a9ee0d12f786339b24c9a
+- Evidence fingerprint: 388d8c84819359c1259f0fc09dbd12ddf401af9c136c71fc64a9af8d75b3711b
 
 ## Unverified / unknown
 

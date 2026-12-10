@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:44:50+00:00
+- Generated: 2026-12-10T13:00:28+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Cargo.toml, cdk-from-cfn-macros/Cargo.toml, cdk-from-cfn-testing-end-to-end/Cargo.toml, cdk-from-cfn-testing/Cargo.toml, wasm-tests/package.json, cdk-from-cfn-testing/boilerplate/golang/go.mod
 - Sampled source files: cdk-from-cfn-macros/src/lib.rs, cdk-from-cfn-testing-end-to-end/src/client/mod.rs, cdk-from-cfn-testing-end-to-end/src/controller/helpers/mod.rs, cdk-from-cfn-testing-end-to-end/src/controller/mod.rs
 - Git tree state: captured
-- Evidence fingerprint: f9a4251978fe4e48d00664069a37fd10e34a0a39bb3c7c2607ca31b968ca4dc7
+- Evidence fingerprint: 75a43daed127e6ece7d35ea1d007b70b271bfed5ea7e84a56ea0c7fa16ffaa97
 
 ## Unverified / unknown
 

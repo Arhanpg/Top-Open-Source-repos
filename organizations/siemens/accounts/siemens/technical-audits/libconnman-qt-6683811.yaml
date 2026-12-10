@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:21:14+00:00'
+evidence_fingerprint: c2b6f318cd6add1e483b10048ab5d180cb7c8c1ddf7e0fdbbe48016538bf6607
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/libconnman-qt
+  repository_id: 6683811
+  url: https://github.com/siemens/libconnman-qt
+  description: null
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2013-01-24T16:37:33Z'
+  stars: 1
+  readme_url: https://github.com/siemens/libconnman-qt/blob/master/README.rst
+  readme_path: README.rst
+  readme_sha: 80cdd187b1669cc05d9a3467c8dd393772ac5c5d
+  manifest_paths: []
+  source_files_inspected:
+  - libconnman-qt/clockmodel.cpp
+  - libconnman-qt/clockmodel.h
+  - libconnman-qt/clockproxy.cpp
+  - libconnman-qt/clockproxy.h
+  repository_tree:
+    status: captured
+    sha: 931344433c87df2cb9bc63dc21000b3636a5530f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Qt bindings for ConnMan =======================
+  why_used: Qt bindings for ConnMan =======================
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - JavaScript
+    - Prolog
+    - Shell
+    - Emacs Lisp
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: libconnman-qt/clockmodel.cpp,
+    libconnman-qt/clockmodel.h, libconnman-qt/clockproxy.cpp, libconnman-qt/clockproxy.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/libconnman-qt/blob/master/README.rst
+  path: README.rst
+  blob_sha: 80cdd187b1669cc05d9a3467c8dd393772ac5c5d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 60582
+    JavaScript: 14513
+    Prolog: 2192
+    Shell: 1207
+    Emacs Lisp: 136
+- type: Git tree
+  status: captured
+  sha: 931344433c87df2cb9bc63dc21000b3636a5530f
+  truncated: false
+- type: source_file
+  path: libconnman-qt/clockmodel.cpp
+  blob_sha: 1836efbcea790b5ab1258f229f509ba3ae68e24e
+  retrieved: true
+- type: source_file
+  path: libconnman-qt/clockmodel.h
+  blob_sha: 5ee7e127ae3b198609a75ce446bc788b0ab170ce
+  retrieved: true
+- type: source_file
+  path: libconnman-qt/clockproxy.cpp
+  blob_sha: 96fa59cb1aab45d43445d5430d2bc4b54bb4cd1e
+  retrieved: true
+- type: source_file
+  path: libconnman-qt/clockproxy.h
+  blob_sha: 518b5851cd8539c376c74c0fa33750cd45ecb8a0
+  retrieved: true

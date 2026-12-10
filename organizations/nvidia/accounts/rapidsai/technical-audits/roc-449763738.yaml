@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:08:11+00:00'
+evidence_fingerprint: 8cfe06a09f80a4d602424fcbbe4e5590c226f77848104dfa0a0f4cc2435b1b18
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/roc
+  repository_id: 449763738
+  url: https://github.com/rapidsai/roc
+  description: 'GitHub utilities for the RAPIDS Ops team '
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-17T17:31:56Z'
+  stars: 3
+  readme_url: https://github.com/rapidsai/roc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 34a73ae4621ba0eae2d7fe0dd8e2fa4d1d7d2eeb
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - vendor/gopkg.in/ini.v1/Makefile
+  - vendor/github.com/apex/log/Makefile
+  - vendor/github.com/hashicorp/hcl/Makefile
+  - vendor/github.com/pelletier/go-toml/Dockerfile
+  source_files_inspected:
+  - cmd/roc/main.go
+  - cmd/roc/prcommitmsg.go
+  - pkg/github/commitmessage.go
+  - pkg/github/commitmessage_test.go
+  repository_tree:
+    status: captured
+    sha: fa1dac71d0f2be4e55476d6e3c42daf43927f820
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: roc (rapids-ops-cli) is a command-line tool for the RAPIDS Ops team to add a bit of automation and convenience
+    to routine manual tasks related to the RAPIDSAI GitHub org.
+  why_used: GitHub utilities for the RAPIDS Ops team
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/apex/log
+    - github.com/cli/browser
+    - github.com/cli/oauth
+    - github.com/davecgh/go-spew
+    - github.com/fatih/color
+    - github.com/fsnotify/fsnotify
+    - github.com/golang/protobuf
+    - github.com/google/go-github/v42
+    - github.com/google/go-querystring
+    - github.com/hashicorp/hcl
+    - github.com/inconshreveable/mousetrap
+    - github.com/magiconair/properties
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mitchellh/go-homedir
+    - github.com/mitchellh/mapstructure
+    - github.com/pelletier/go-toml
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/spf13/afero
+    - github.com/spf13/cast
+    - github.com/spf13/cobra
+    - github.com/spf13/jwalterweatherman
+    - github.com/spf13/pflag
+    - github.com/spf13/viper
+    - github.com/stretchr/testify
+    - github.com/subosito/gotenv
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/appengine
+    - google.golang.org/protobuf
+    - gopkg.in/ini.v1
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/roc/main.go, cmd/roc/prcommitmsg.go,
+    pkg/github/commitmessage.go, pkg/github/commitmessage_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/roc/blob/main/README.md
+  path: README.md
+  blob_sha: 34a73ae4621ba0eae2d7fe0dd8e2fa4d1d7d2eeb
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 06b982600d870eed7a9b5881521e5bd1fc4eb45a
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: f868d43ea36103b1fa99d7ee62c8e5a281247f42
+  retrieved: true
+- type: manifest
+  path: vendor/gopkg.in/ini.v1/Makefile
+  blob_sha: f3b0dae2d298d1c32ef67471c3ce84d3f782f1c7
+  retrieved: true
+- type: manifest
+  path: vendor/github.com/apex/log/Makefile
+  blob_sha: f948e88ec12d0d3ba02446b154927902d17c55fa
+  retrieved: true
+- type: manifest
+  path: vendor/github.com/hashicorp/hcl/Makefile
+  blob_sha: 84fd743f5cc28a747e8004be2adad093e5ca65cf
+  retrieved: true
+- type: manifest
+  path: vendor/github.com/pelletier/go-toml/Dockerfile
+  blob_sha: fffdb01666887f455904e3e52ab8cc1d6e90ade4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 9414
+    Makefile: 1894
+- type: Git tree
+  status: captured
+  sha: fa1dac71d0f2be4e55476d6e3c42daf43927f820
+  truncated: false
+- type: source_file
+  path: cmd/roc/main.go
+  blob_sha: 8a40d636654dda95806433dbfcb8f15995c106b5
+  retrieved: true
+- type: source_file
+  path: cmd/roc/prcommitmsg.go
+  blob_sha: 1f1118416da8392d7d35ef6ab05b2a969916bf28
+  retrieved: true
+- type: source_file
+  path: pkg/github/commitmessage.go
+  blob_sha: 9e1d144a7fe5e821101c9a8b5bcce55de21fc8d6
+  retrieved: true
+- type: source_file
+  path: pkg/github/commitmessage_test.go
+  blob_sha: 7d3afe12d1b0632b0275b785fd27a36a7abaaf06
+  retrieved: true

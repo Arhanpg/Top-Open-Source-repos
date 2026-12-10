@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-09T19:32:46+00:00
+Updated: 2026-12-10T13:22:30+00:00
 
 ## Status counts
 
-- evidence_only: 152
+- evidence_only: 161
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -24,9 +24,18 @@ Updated: 2026-12-09T19:32:46+00:00
 | adaptive-layerwise-perturbation-1239038712 | evidence_only | [adaptive-layerwise-perturbation-1239038712.md](adaptive-layerwise-perturbation-1239038712.md) | [adaptive-layerwise-perturbation-1239038712.yaml](adaptive-layerwise-perturbation-1239038712.yaml) |
 | adarec-1114901609 | evidence_only | [adarec-1114901609.md](adarec-1114901609.md) | [adarec-1114901609.yaml](adarec-1114901609.yaml) |
 | adaslot-845882750 | evidence_only | [adaslot-845882750.md](adaslot-845882750.md) | [adaslot-845882750.yaml](adaslot-845882750.yaml) |
+| adasum-489049656 | evidence_only | [adasum-489049656.md](adasum-489049656.md) | [adasum-489049656.yaml](adasum-489049656.yaml) |
+| adversarial-robustness-with-nonuniform-perturbations-422618061 | evidence_only | [adversarial-robustness-with-nonuniform-perturbations-422618061.md](adversarial-robustness-with-nonuniform-perturbations-422618061.md) | [adversarial-robustness-with-nonuniform-perturbations-422618061.yaml](adversarial-robustness-with-nonuniform-perturbations-422618061.yaml) |
+| agent-ecc-1428081306 | evidence_only | [agent-ecc-1428081306.md](agent-ecc-1428081306.md) | [agent-ecc-1428081306.yaml](agent-ecc-1428081306.yaml) |
+| agentic-forking-path-1196196648 | evidence_only | [agentic-forking-path-1196196648.md](agentic-forking-path-1196196648.md) | [agentic-forking-path-1196196648.yaml](agentic-forking-path-1196196648.yaml) |
 | agentoccam-894128209 | evidence_only | [agentoccam-894128209.md](agentoccam-894128209.md) | [agentoccam-894128209.yaml](agentoccam-894128209.yaml) |
 | ai-reinforced-recommendations-963594413 | evidence_only | [ai-reinforced-recommendations-963594413.md](ai-reinforced-recommendations-963594413.md) | [ai-reinforced-recommendations-963594413.yaml](ai-reinforced-recommendations-963594413.yaml) |
+| alexa-arena-586111283 | evidence_only | [alexa-arena-586111283.md](alexa-arena-586111283.md) | [alexa-arena-586111283.yaml](alexa-arena-586111283.yaml) |
+| alexa-teacher-models-521348526 | evidence_only | [alexa-teacher-models-521348526.md](alexa-teacher-models-521348526.md) | [alexa-teacher-models-521348526.yaml](alexa-teacher-models-521348526.yaml) |
 | alodlm-1402442823 | evidence_only | [alodlm-1402442823.md](alodlm-1402442823.md) | [alodlm-1402442823.yaml](alodlm-1402442823.yaml) |
+| amazon-alexa-language-assisted-product-search-526398567 | evidence_only | [amazon-alexa-language-assisted-product-search-526398567.md](amazon-alexa-language-assisted-product-search-526398567.md) | [amazon-alexa-language-assisted-product-search-526398567.yaml](amazon-alexa-language-assisted-product-search-526398567.yaml) |
+| amazon-multilingual-counterfactual-dataset-401606666 | evidence_only | [amazon-multilingual-counterfactual-dataset-401606666.md](amazon-multilingual-counterfactual-dataset-401606666.md) | [amazon-multilingual-counterfactual-dataset-401606666.yaml](amazon-multilingual-counterfactual-dataset-401606666.yaml) |
+| amazon-rtrextractor-738369620 | evidence_only | [amazon-rtrextractor-738369620.md](amazon-rtrextractor-738369620.md) | [amazon-rtrextractor-738369620.yaml](amazon-rtrextractor-738369620.yaml) |
 | anollm-large-language-models-for-tabular-anomaly-detection-935119051 | evidence_only | [anollm-large-language-models-for-tabular-anomaly-detection-935119051.md](anollm-large-language-models-for-tabular-anomaly-detection-935119051.md) | [anollm-large-language-models-for-tabular-anomaly-detection-935119051.yaml](anollm-large-language-models-for-tabular-anomaly-detection-935119051.yaml) |
 | approximately-aligned-decoding-1071184657 | evidence_only | [approximately-aligned-decoding-1071184657.md](approximately-aligned-decoding-1071184657.md) | [approximately-aligned-decoding-1071184657.yaml](approximately-aligned-decoding-1071184657.yaml) |
 | atod-1376041039 | evidence_only | [atod-1376041039.md](atod-1376041039.md) | [atod-1376041039.yaml](atod-1376041039.yaml) |

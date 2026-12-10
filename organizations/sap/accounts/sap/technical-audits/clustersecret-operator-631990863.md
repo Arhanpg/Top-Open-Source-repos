@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T02:20:49+00:00
+- Generated: 2026-12-10T13:01:47+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, website/package.json, build/controller/Dockerfile, build/webhook/Dockerfile
 - Sampled source files: cmd/controller/main.go, cmd/webhook/main.go, pkg/apis/core.cs.sap.com/v1alpha1/doc.go, pkg/apis/core.cs.sap.com/v1alpha1/register.go
 - Git tree state: captured
-- Evidence fingerprint: 59b26b7c5161db9e106551c3f0321f416033dd29a7c35a3de931221fa52b99c8
+- Evidence fingerprint: 64a4230ae354ba17bb7934fc38f0555f1f0b756e92ad0f49f33c6472a8961472
 
 ## Unverified / unknown
 

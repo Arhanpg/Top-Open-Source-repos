@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T03:02:46+00:00
+- Captured: 2026-12-10T11:40:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 71206
-- Forks at capture: 13860
-- Last updated: 2026-11-23T19:13:40Z
-- Last pushed: 2026-11-15T19:46:34Z
+- Stars at capture: 71604
+- Forks at capture: 13997
+- Last updated: 2026-12-06T08:17:30Z
+- Last pushed: 2026-12-03T03:05:33Z
 - Topics: ai, artificial-intelligence, cnn, computer-vision, deep-learning, gan, machine-learning, microsoft-for-beginners, nlp, rnn
 
 ## Required manual review

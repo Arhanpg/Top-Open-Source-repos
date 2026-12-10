@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T14:59:14+00:00
+- Generated: 2026-12-10T13:13:55+00:00
 
 ## Project purpose
 
@@ -62,7 +62,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Pac
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/_SubprocessCShims/CMakeLists.txt, Sources/Subprocess/CMakeLists.txt
 - Sampled source files: Package.swift, scripts/prep-linux-swift.sh, scripts/test-using-qemu.sh, Sources/_SubprocessCShims/include/process_shims.h
 - Git tree state: captured
-- Evidence fingerprint: 4a83b03a48c9539060559a89616837d6c2f349210b299dec4410c19beba791cd
+- Evidence fingerprint: 976fd0fc78fd9bcad0f08e1aa713fe3fbda743ca047f25988bb34d39764f7638
 
 ## Unverified / unknown
 

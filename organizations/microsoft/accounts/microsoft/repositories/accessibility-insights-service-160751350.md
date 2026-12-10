@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/accessibility-insights-service/blob/main/README.md)
 - README blob SHA: db80703b66b5878e21c90dc65ccb9c4f091f0d80
+- README bytes captured: 4218
+- README truncated at capture limit: False
 - Repository ID: 160751350
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:40:29+00:00
+- Captured: 2026-12-10T11:22:13+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Copyright (c) Microsoft Corporation. All rights reserved. Licensed under the MIT License. --> Accessibility Insights Service is a service that can be used to scan websites for accessibility issues on a periodic basis. It is TypeScript project with shell scripts for install and update scenarios. This project can be run in an Azure environment and can be set up easily using the install scripts provided. - Git - Node.js v16 - TypeScript - Yarn v3 - Visual Studio Code - Docker Desktop - Ubuntu, WSL, Git Bash, or similar Linux environment - Clone the repository git clone https://github.com/Microsoft/accessibility-insights-service.git - Select
+> Copyright (c) Microsoft Corporation. Run yarn to install Git Node.js v16 TypeScript If you believe you
 
 ### README headings
 
@@ -47,15 +49,35 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contact us
 - Reporting security vulnerabilities
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> Copyright (c) Microsoft Corporation.
+
+### Getting started and usage: 2. Install packages
+
+> Run yarn to install
+
+### Technology and requirements: Prerequisites
+
+> Git Node.js v16 TypeScript
+
+### Limitations and security: Reporting security vulnerabilities
+
+> If you believe you
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 2,470,404 |
-| Shell | 179,878 |
-| JavaScript | 71,316 |
+| TypeScript | 2,470,471 |
+| Shell | 182,350 |
+| JavaScript | 71,576 |
 | PowerShell | 22,571 |
 | Dockerfile | 6,754 |
 | HTML | 4,857 |
@@ -82,9 +104,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 79
-- Forks at capture: 54
-- Last updated: 2026-11-10T16:55:56Z
-- Last pushed: 2026-11-17T05:09:13Z
+- Forks at capture: 55
+- Last updated: 2026-12-04T23:29:10Z
+- Last pushed: 2026-12-04T18:22:11Z
 - Topics: accessibility-insights
 
 ## Required manual review

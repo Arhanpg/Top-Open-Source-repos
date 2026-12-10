@@ -6,8 +6,8 @@
 - Repository: [microsoft/ConsumptionCentral-for-Microsoft-Copilot](https://github.com/microsoft/ConsumptionCentral-for-Microsoft-Copilot)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/ConsumptionCentral-for-Microsoft-Copilot/blob/main/README.md)
-- README blob SHA: 5da4b9c525346433e4fd96ff415962479ecab83a
-- README bytes captured: 12419
+- README blob SHA: 953c4123e2b18453f4e6a1871fbe88f94eae7009
+- README bytes captured: 12940
 - README truncated at capture limit: False
 - Repository ID: 1329147530
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T14:30:45+00:00
+- Captured: 2026-12-10T12:51:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,11 +57,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 3,250,295 |
-| JavaScript | 2,962,815 |
-| Python | 352,993 |
-| Jupyter Notebook | 347,301 |
-| PowerShell | 210,323 |
+| TypeScript | 3,347,797 |
+| JavaScript | 3,095,178 |
+| Python | 362,355 |
+| Jupyter Notebook | 358,061 |
+| PowerShell | 210,558 |
+| DAX | 155,930 |
 | CSS | 73,352 |
 | C# | 23,375 |
 | Wolfram Language | 6,305 |
@@ -86,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 36
-- Forks at capture: 15
-- Last updated: 2026-11-26T21:09:06Z
-- Last pushed: 2026-11-29T04:32:53Z
+- Stars at capture: 37
+- Forks at capture: 16
+- Last updated: 2026-12-04T19:43:27Z
+- Last pushed: 2026-12-06T04:32:15Z
 - Topics: azure-ai, chargeback, copilot, copilot-studio, cost-management, finops, github-copilot, microsoft-copilot, power-bi, viva-insights
 
 ## Required manual review

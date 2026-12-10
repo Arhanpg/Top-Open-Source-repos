@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-bundle-context-intelligence](https://github.com/microsoft/amplifier-bundle-context-intelligence)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-bundle-context-intelligence/blob/main/README.md)
-- README blob SHA: 0aad2d001e47c71c89d65b04504f7ccab2fbb7dd
-- README bytes captured: 88840
+- README blob SHA: 598057ea3c3c70866761a361e22766f75d125b1e
+- README bytes captured: 91316
 - README truncated at capture limit: False
 - Repository ID: 1191655881
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T03:18:48+00:00
+- Captured: 2026-12-10T11:49:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,8 +59,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Workspace via coordinator.config
 - Accessing resolved values
 - Configuration reference
+- Recording hook switch
 - Server forwarding — `destinations`
-- ~/.amplifier/settings.yaml — route different projects to different servers
 
 ## README section evidence excerpts
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,307,188 |
+| Python | 3,326,588 |
 | Shell | 40,428 |
 
 ## Build and dependency manifest paths
@@ -107,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 5
-- Forks at capture: 7
-- Last updated: 2026-11-06T20:52:27Z
-- Last pushed: 2026-11-23T18:24:10Z
+- Stars at capture: 4
+- Forks at capture: 8
+- Last updated: 2026-11-23T23:38:08Z
+- Last pushed: 2026-11-25T22:44:10Z
 - Topics: Not supplied
 
 ## Required manual review

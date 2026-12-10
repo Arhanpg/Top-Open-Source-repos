@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:04:13+00:00'
+evidence_fingerprint: 4cda59ed9c1cc5495495046235d4a32c6885e11cc08c5ffd2902309c1f30a32a
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzMigrate-Hydration
+  repository_id: 435829766
+  url: https://github.com/Azure/AzMigrate-Hydration
+  description: Azure Migrate - Hydration Scripts
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-26T07:10:17Z'
+  stars: 4
+  readme_url: https://github.com/Azure/AzMigrate-Hydration/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 722bb431f465dec30c6b8b99f5945944671054ce
+  manifest_paths:
+  - host/Makefile
+  - host/AzureRecoveryLib/Makefile
+  - host/AzureRecoveryUtil/Makefile
+  - host/common/Makefile
+  - host/config/Makefile
+  - host/curlwrapperlib/Makefile
+  source_files_inspected:
+  - thirdparty/ace-6.4.6/ACE_wrappers/apps/JAWS/server/main.cpp
+  - thirdparty/boost/boost_1_78_0/doc/html/boost_asio/example/cpp03/http/server/main.cpp
+  - thirdparty/boost/boost_1_78_0/doc/html/boost_asio/example/cpp11/http/server/main.cpp
+  - thirdparty/boost/boost_1_78_0/libs/asio/example/cpp03/http/server/main.cpp
+  repository_tree:
+    status: captured
+    sha: 24e27560ad3980541339d77f286879201dd40425
+    truncated: true
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project provides the source code for Azure Migrate hydration scripts. Hydration provides the capability
+    to patch a VM disk brought onto azure with the necessary configuration changes to make the VM bootable on Azure,
+    and necessary adjustments made > for VM to be acquire a connectable state on Azure platform. Hydration aditionally
+    makes confiuration changes to make VM Azure environment friendly by redirectly the console output to Azure's
+    Serial Console, and install the VM Guest agent, required for VM extensions and post deployment configuration
+    of a VM.
+  why_used: Azure Migrate - Hydration Scripts
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Shell
+    - PowerShell
+    - Makefile
+    - Perl
+    - C
+    - Batchfile
+    - VBScript
+    - CSS
+    - Roff
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: thirdparty/ace-6.4.6/ACE_wrappers/apps/JAWS/server/main.cpp,
+    thirdparty/boost/boost_1_78_0/doc/html/boost_asio/example/cpp03/http/server/main.cpp, thirdparty/boost/boost_1_78_0/doc/html/boost_asio/example/cpp11/http/server/main.cpp,
+    thirdparty/boost/boost_1_78_0/libs/asio/example/cpp03/http/server/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzMigrate-Hydration/blob/main/README.md
+  path: README.md
+  blob_sha: 722bb431f465dec30c6b8b99f5945944671054ce
+  retrieved: true
+- type: manifest
+  path: host/Makefile
+  blob_sha: 2238ac8344ee664cbb4b19b48a43be0b4632fc87
+  retrieved: true
+- type: manifest
+  path: host/AzureRecoveryLib/Makefile
+  blob_sha: c1b8c8dcbb0c3ef40095c7d858403a61f5ba77c6
+  retrieved: true
+- type: manifest
+  path: host/AzureRecoveryUtil/Makefile
+  blob_sha: a1554e60e0566589d6cbac5b79ad498f43015bf0
+  retrieved: true
+- type: manifest
+  path: host/common/Makefile
+  blob_sha: ff78a836eb739a0a70459f440c1673a047fb8519
+  retrieved: true
+- type: manifest
+  path: host/config/Makefile
+  blob_sha: d5b54ee5fe0cbb082300f3f4aec1f089845e4d39
+  retrieved: true
+- type: manifest
+  path: host/curlwrapperlib/Makefile
+  blob_sha: a681df9e6271645157422c1fea6c2b48f5f05e54
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 5070748
+    Shell: 968316
+    PowerShell: 161230
+    Makefile: 124935
+    Perl: 102504
+    C: 96964
+    Batchfile: 31422
+    VBScript: 26907
+    CSS: 12330
+    Roff: 2090
+    C#: 423
+- type: Git tree
+  status: captured
+  sha: 24e27560ad3980541339d77f286879201dd40425
+  truncated: true
+- type: source_file
+  path: thirdparty/ace-6.4.6/ACE_wrappers/apps/JAWS/server/main.cpp
+  blob_sha: ba09f3ffd139fec83294752a018c6e8a5761632b
+  retrieved: true
+- type: source_file
+  path: thirdparty/boost/boost_1_78_0/doc/html/boost_asio/example/cpp03/http/server/main.cpp
+  blob_sha: 887c821b0a0f5e72ff81af84f5f864e9710db75a
+  retrieved: true
+- type: source_file
+  path: thirdparty/boost/boost_1_78_0/doc/html/boost_asio/example/cpp11/http/server/main.cpp
+  blob_sha: 0072cf4b1b7fb3e39680ec387bd57dd781010faa
+  retrieved: true
+- type: source_file
+  path: thirdparty/boost/boost_1_78_0/libs/asio/example/cpp03/http/server/main.cpp
+  blob_sha: 887c821b0a0f5e72ff81af84f5f864e9710db75a
+  retrieved: true

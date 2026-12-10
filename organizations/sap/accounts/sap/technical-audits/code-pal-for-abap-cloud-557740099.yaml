@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:14:50+00:00'
+evidence_fingerprint: d3c66f0622dc9aa61e942617813265c1f1216d9c08c0604e124e013547a2f0a5
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/code-pal-for-abap-cloud
+  repository_id: 557740099
+  url: https://github.com/SAP/code-pal-for-abap-cloud
+  description: Code Pal for ABAP - Cloud Edition helps ABAP developers adhere to clean code standards
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-04T11:17:11Z'
+  stars: 55
+  readme_url: https://github.com/SAP/code-pal-for-abap-cloud/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 44680179e5b1df61ed6306a5117c1c60945f3de1
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 78c7ad45cb7dc5013d2d4f78a721113ec844e77e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Code Pal is a project that provides ATC checks to assist ABAP programmers in adhering to the Clean ABAP
+    style guide. This is a version of that project that provides ATC checks that can be executed in an ABAP Cloud
+    ("Steampunk") environment. The legacy version for SAP_BASIS releases starting at 7.40 is here.
+  why_used: Code Pal for ABAP - Cloud Edition helps ABAP developers adhere to clean code standards
+  core_features:
+  - name: Providing automated quick fixes for many findings in ADT
+    description: Providing automated quick fixes for many findings in ADT
+    evidence:
+    - README.md#Features
+  - name: Enabling all checks to run in a remote check scenario.
+    description: Enabling all checks to run in a remote check scenario.
+    evidence:
+    - README.md#Features
+  - name: All code lives in the /CC4A/ (Clean Code for ABAP) namespace so collisions with Y*/Z* objects from other
+      projects are avoided. You can get namespace keys at SAP
+    description: All code lives in the /CC4A/ (Clean Code for ABAP) namespace so collisions with Y*/Z* objects from
+      other projects are avoided. You can get namespace keys at SAP for Me to use that namespace in an on Premise
+      customer ABAP enviroment.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - ABAP
+    - ABAP CDS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/code-pal-for-abap-cloud/blob/main/README.md
+  path: README.md
+  blob_sha: 44680179e5b1df61ed6306a5117c1c60945f3de1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    ABAP: 519707
+    ABAP CDS: 334
+- type: Git tree
+  status: captured
+  sha: 78c7ad45cb7dc5013d2d4f78a721113ec844e77e
+  truncated: false

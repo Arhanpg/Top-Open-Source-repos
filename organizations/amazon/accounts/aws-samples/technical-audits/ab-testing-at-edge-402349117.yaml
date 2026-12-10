@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:06:42+00:00'
+evidence_fingerprint: f72322beb0cbf4720c5190f8825dc0866ff394aaffcb111b8b3bc651ccbaf9cc
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/ab-testing-at-edge
+  repository_id: 402349117
+  url: https://github.com/aws-samples/ab-testing-at-edge
+  description: Implement an A/B testing solution at edge using AWS Lambda@Edge, Amazon CloudFront Functions, Amazon
+    CloudFront KeyValueStore and Amazon DynamoDB
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-24T01:30:16Z'
+  stars: 35
+  readme_url: https://github.com/aws-samples/ab-testing-at-edge/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a8d35040fa56de4ec386eabc3f2c8c99f5cd0ac2
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - resources/module_1/request/index.js
+  - resources/module_2/request/index.js
+  - resources/module_2/response/index.js
+  - resources/module_3_2/request/index.js
+  repository_tree:
+    status: captured
+    sha: 4f11a93a7f343c9a989cbb37c2f1e72236781802
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Demonstrate how to implement an A/B testing solution for an e-commerce website.
+  why_used: Implement an A/B testing solution at edge using AWS Lambda@Edge, Amazon CloudFront Functions, Amazon
+    CloudFront KeyValueStore and Amazon DynamoDB
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - TypeScript
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - '@types/prettier'
+    - aws-cdk
+    - aws-cdk-lib
+    - constructs
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: resources/module_1/request/index.js,
+    resources/module_2/request/index.js, resources/module_2/response/index.js, resources/module_3_2/request/index.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/ab-testing-at-edge/blob/main/README.md
+  path: README.md
+  blob_sha: a8d35040fa56de4ec386eabc3f2c8c99f5cd0ac2
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 940641cf2a6572b6deaa589696659125f1b70b0d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 68203
+    TypeScript: 37991
+    JavaScript: 16363
+    Shell: 1008
+- type: Git tree
+  status: captured
+  sha: 4f11a93a7f343c9a989cbb37c2f1e72236781802
+  truncated: false
+- type: source_file
+  path: resources/module_1/request/index.js
+  blob_sha: 073c4c8334ca2d4e6f9bf3914b94c5e6f5b15011
+  retrieved: true
+- type: source_file
+  path: resources/module_2/request/index.js
+  blob_sha: 8bb2532b7d669c9de41feafe89c1ba3d08eb8435
+  retrieved: true
+- type: source_file
+  path: resources/module_2/response/index.js
+  blob_sha: fcb6456575ed9f7f7c6f00b728d86cb7e915355c
+  retrieved: true
+- type: source_file
+  path: resources/module_3_2/request/index.js
+  blob_sha: 5caf3d7fa40f4e4221da1af7fa4c4861e44de052
+  retrieved: true

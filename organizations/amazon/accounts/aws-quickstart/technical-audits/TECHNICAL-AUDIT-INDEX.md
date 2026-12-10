@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-12-09T19:32:43+00:00
+Updated: 2026-12-10T13:22:34+00:00
 
 ## Status counts
 
-- evidence_only: 149
+- evidence_only: 158
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -162,3 +162,12 @@ Updated: 2026-12-09T19:32:43+00:00
 | quickstart-tableau-sagemaker-317697083 | evidence_only | [quickstart-tableau-sagemaker-317697083.md](quickstart-tableau-sagemaker-317697083.md) | [quickstart-tableau-sagemaker-317697083.yaml](quickstart-tableau-sagemaker-317697083.yaml) |
 | quickstart-tableau-server-73863986 | evidence_only | [quickstart-tableau-server-73863986.md](quickstart-tableau-server-73863986.md) | [quickstart-tableau-server-73863986.yaml](quickstart-tableau-server-73863986.yaml) |
 | quickstart-taosdata-tdengine-enterprise-596299472 | evidence_only | [quickstart-taosdata-tdengine-enterprise-596299472.md](quickstart-taosdata-tdengine-enterprise-596299472.md) | [quickstart-taosdata-tdengine-enterprise-596299472.yaml](quickstart-taosdata-tdengine-enterprise-596299472.yaml) |
+| quickstart-taskcat-ci-143324452 | evidence_only | [quickstart-taskcat-ci-143324452.md](quickstart-taskcat-ci-143324452.md) | [quickstart-taskcat-ci-143324452.yaml](quickstart-taskcat-ci-143324452.yaml) |
+| quickstart-thousandeyes-amazon-connect-459837140 | evidence_only | [quickstart-thousandeyes-amazon-connect-459837140.md](quickstart-thousandeyes-amazon-connect-459837140.md) | [quickstart-thousandeyes-amazon-connect-459837140.yaml](quickstart-thousandeyes-amazon-connect-459837140.yaml) |
+| quickstart-titian-mosaic-128856142 | evidence_only | [quickstart-titian-mosaic-128856142.md](quickstart-titian-mosaic-128856142.md) | [quickstart-titian-mosaic-128856142.yaml](quickstart-titian-mosaic-128856142.yaml) |
+| quickstart-tmax-tibero-477859853 | evidence_only | [quickstart-tmax-tibero-477859853.md](quickstart-tmax-tibero-477859853.md) | [quickstart-tmax-tibero-477859853.yaml](quickstart-tmax-tibero-477859853.yaml) |
+| quickstart-trend-micro-cloudone-helm-resource-provider-370451834 | evidence_only | [quickstart-trend-micro-cloudone-helm-resource-provider-370451834.md](quickstart-trend-micro-cloudone-helm-resource-provider-370451834.md) | [quickstart-trend-micro-cloudone-helm-resource-provider-370451834.yaml](quickstart-trend-micro-cloudone-helm-resource-provider-370451834.yaml) |
+| quickstart-trendmicro-deepsecurity-58955758 | evidence_only | [quickstart-trendmicro-deepsecurity-58955758.md](quickstart-trendmicro-deepsecurity-58955758.md) | [quickstart-trendmicro-deepsecurity-58955758.yaml](quickstart-trendmicro-deepsecurity-58955758.yaml) |
+| quickstart-uipath-automation-suite-426325843 | evidence_only | [quickstart-uipath-automation-suite-426325843.md](quickstart-uipath-automation-suite-426325843.md) | [quickstart-uipath-automation-suite-426325843.yaml](quickstart-uipath-automation-suite-426325843.yaml) |
+| quickstart-uipath-orchestrator-249541082 | evidence_only | [quickstart-uipath-orchestrator-249541082.md](quickstart-uipath-orchestrator-249541082.md) | [quickstart-uipath-orchestrator-249541082.yaml](quickstart-uipath-orchestrator-249541082.yaml) |
+| quickstart-uipath-robot-314392603 | evidence_only | [quickstart-uipath-robot-314392603.md](quickstart-uipath-robot-314392603.md) | [quickstart-uipath-robot-314392603.yaml](quickstart-uipath-robot-314392603.yaml) |

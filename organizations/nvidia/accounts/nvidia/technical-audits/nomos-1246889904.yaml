@@ -1,0 +1,167 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:17:39+00:00'
+evidence_fingerprint: fd68ea92c75942141d19ce7aea349d32cce1ae3075e49a48664d82429e09153e
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Nomos
+  repository_id: 1246889904
+  url: https://github.com/NVIDIA/Nomos
+  description: Stops AI agents from taking unwanted or overeager actions. Nomos reviews each proposed action against
+    the agent's own context (its permissions, task, justification, blast radius and signed receipts of what it has
+    observed) using OPA policy and an LLM council. Approved actions get a signed, single-use Writ; the executor
+    runs exactly that.
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T01:10:52Z'
+  stars: 32
+  readme_url: https://github.com/NVIDIA/Nomos/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: d11c0cceb32565372e445100061448d687a43576
+  manifest_paths:
+  - pyproject.toml
+  - agent_signup/requirements.txt
+  - demo/requirements.txt
+  - deploy/Dockerfile
+  - monitor/requirements.txt
+  - deploy/assurance/Dockerfile
+  source_files_inspected:
+  - demo/server/main.py
+  - integrations/openshell/src/lib.rs
+  - integrations/openshell/src/main.rs
+  - integrations/openshell/tools/test-destination/src/test_destination/server.py
+  repository_tree:
+    status: captured
+    sha: 7c548a144e451d81bdeb60c5fbd5a446587166b1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier:
+    Apache-2.0 -->'
+  why_used: Stops AI agents from taking unwanted or overeager actions. Nomos reviews each proposed action against
+    the agent's own context (its permissions, task, justification, blast radius and signed receipts of what it has
+    observed) using OPA policy and an LLM council. Approved actions get a signed, single-use Writ; the executor
+    runs exactly that.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Rust
+    - Shell
+    - JavaScript
+    - CSS
+    - HTML
+    - Go Template
+    - Open Policy Agent
+    - Dockerfile
+    - Makefile
+    - PLpgSQL
+    frameworks_and_libraries: []
+    dependencies:
+    - anyio
+    - cryptography
+    - fastapi
+    - httpx
+    - mcp
+    - psycopg
+    - pydantic
+    - pydantic-settings
+    - pyjwt
+    - python-multipart
+    - pyyaml
+    - redis
+    - starlette
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demo/server/main.py,
+    integrations/openshell/src/lib.rs, integrations/openshell/src/main.rs, integrations/openshell/tools/test-destination/src/test_destination/server.py'
+  setup_and_usage: []
+  limitations:
+  - 'Contributing, security and license: This project is not currently accepting contributions; see'
+  - 'Contributing, security and license: MAINTAINERS.md for the maintenance and release process. Report'
+  - 'Contributing, security and license: vulnerabilities as described in SECURITY.md.'
+  - 'Contributing, security and license: Apache License 2.0; see LICENSE. This project downloads and installs'
+  - 'Contributing, security and license: additional third-party open source software. Review their license terms
+    before'
+  - 'Contributing, security and license: use; see LICENSE-THIRD-PARTY.'
+  - 'Contributing, security and license: Nomos is built for integration with NVIDIA NeMo Agent Toolkit and speaks
+    MCP for'
+  - 'Contributing, security and license: broad agent compatibility. Its kernel follows John Lakos''s levelized design.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Nomos/blob/develop/README.md
+  path: README.md
+  blob_sha: d11c0cceb32565372e445100061448d687a43576
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: e505b1be31853527e01031aec096a528488494d6
+  retrieved: true
+- type: manifest
+  path: agent_signup/requirements.txt
+  blob_sha: a16545657b843b9bd718bf6b93039ca3213b1ff3
+  retrieved: true
+- type: manifest
+  path: demo/requirements.txt
+  blob_sha: 44589bbc680903574e9e0a25535961d405a979a1
+  retrieved: true
+- type: manifest
+  path: deploy/Dockerfile
+  blob_sha: 0858a23fbb28889517f83321d1f1bc3a011e1e1b
+  retrieved: true
+- type: manifest
+  path: monitor/requirements.txt
+  blob_sha: 07017d01d84347c3810113b28215d0e74ced1f5e
+  retrieved: true
+- type: manifest
+  path: deploy/assurance/Dockerfile
+  blob_sha: e248b16a974aa5fb4980f375d062910ccdffc221
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4722588
+    Rust: 230330
+    Shell: 197026
+    JavaScript: 107474
+    CSS: 46490
+    HTML: 30189
+    Go Template: 25198
+    Open Policy Agent: 19469
+    Dockerfile: 7017
+    Makefile: 1536
+    PLpgSQL: 1342
+- type: Git tree
+  status: captured
+  sha: 7c548a144e451d81bdeb60c5fbd5a446587166b1
+  truncated: false
+- type: source_file
+  path: demo/server/main.py
+  blob_sha: 99d200969f4bf0c9a976a0bc62102346176c5449
+  retrieved: true
+- type: source_file
+  path: integrations/openshell/src/lib.rs
+  blob_sha: e2d2f9c07bd95e303b9b35f447250bafb7b7789a
+  retrieved: true
+- type: source_file
+  path: integrations/openshell/src/main.rs
+  blob_sha: c6ab8e93ff2ab94a504caed6cec8dc5017ea4a34
+  retrieved: true
+- type: source_file
+  path: integrations/openshell/tools/test-destination/src/test_destination/server.py
+  blob_sha: f401947cbb70ae0c50c28a0877ed9fd23a4f36b5
+  retrieved: true

@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:02:12+00:00'
+evidence_fingerprint: 7eea774266dd79cacc0d17be9dbd50bfa08d934776c978d3bbf3e3034629098e
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/jailhouse
+  repository_id: 13720762
+  url: https://github.com/siemens/jailhouse
+  description: Linux-based partitioning hypervisor
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-18T14:16:54Z'
+  stars: 1979
+  readme_url: https://github.com/siemens/jailhouse/blob/master/README.md
+  readme_path: README.md
+  readme_sha: dc2c3afa718ec409cdc1ea479ecac728a939c148
+  manifest_paths:
+  - Makefile
+  - setup.py
+  - configs/Makefile
+  - driver/Makefile
+  - hypervisor/Makefile
+  - inmates/Makefile
+  source_files_inspected:
+  - driver/main.c
+  - inmates/lib/alloc.c
+  - inmates/lib/arm-common/gic-v2.c
+  - inmates/lib/arm-common/gic-v3.c
+  repository_tree:
+    status: captured
+    sha: 0805f31f6efa3acefba699f343cb0250f233c66a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: JAILHOUSE =========
+  why_used: Linux-based partitioning hypervisor
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Python
+    - Assembly
+    - Makefile
+    - Shell
+    - Roff
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: driver/main.c, inmates/lib/alloc.c,
+    inmates/lib/arm-common/gic-v2.c, inmates/lib/arm-common/gic-v3.c'
+  setup_and_usage:
+  - 'Installation: It is recommended to install all of Jailhouse on your target machine. That will'
+  - 'Installation: take care of a kernel module, the firmware, tools etc. Just call'
+  - 'Installation: from the top-level directory.'
+  - 'Installation: The traditional Linux cross-compilation (i.e. ARCH= and CROSS_COMPILE=) and'
+  - 'Installation: installation (i.e. DESTDIR=) flags are supported as well.'
+  - 'Running without Installation: Except for the hypervisor image jailhouse*.bin, that has to be available in'
+  - 'Running without Installation: the firmware search path, you can run Jailhouse from the build directory.'
+  - 'Running without Installation: If you cannot or do not want to use make install, you can either install just'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/jailhouse/blob/master/README.md
+  path: README.md
+  blob_sha: dc2c3afa718ec409cdc1ea479ecac728a939c148
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 74017395f8c7412e801357d0621d706079a73c96
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 790f71f72b8ab5e76fc63f9becf5d1218cbb87be
+  retrieved: true
+- type: manifest
+  path: configs/Makefile
+  blob_sha: 327043b71298b7ba4e994ffbe8f5008c09b9602f
+  retrieved: true
+- type: manifest
+  path: driver/Makefile
+  blob_sha: 8dded8483d61700f4fddd87bb506a8147fc49848
+  retrieved: true
+- type: manifest
+  path: hypervisor/Makefile
+  blob_sha: bb761b8f7746fe20a142cf5a08772bb137d69075
+  retrieved: true
+- type: manifest
+  path: inmates/Makefile
+  blob_sha: b4d4366cb9d7c5dd29c0448dbdcf25f6b016b241
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 1635618
+    Python: 114194
+    Assembly: 41821
+    Makefile: 32075
+    Shell: 24744
+    Roff: 11893
+- type: Git tree
+  status: captured
+  sha: 0805f31f6efa3acefba699f343cb0250f233c66a
+  truncated: false
+- type: source_file
+  path: driver/main.c
+  blob_sha: c8572470911933d088e3e9cc48394a95c11047cf
+  retrieved: true
+- type: source_file
+  path: inmates/lib/alloc.c
+  blob_sha: 5da6828a8f41d5e834d77f0d4016b68fbde3ca4e
+  retrieved: true
+- type: source_file
+  path: inmates/lib/arm-common/gic-v2.c
+  blob_sha: 55d9606342da87549cbb2861c53418660170252b
+  retrieved: true
+- type: source_file
+  path: inmates/lib/arm-common/gic-v3.c
+  blob_sha: cd202a46dd75149e39608ba78b24b34383c0a4d5
+  retrieved: true

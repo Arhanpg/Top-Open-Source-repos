@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T00:19:42+00:00
+- Captured: 2026-12-10T11:34:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,12 +68,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 3,795,176 |
-| Python | 3,218,825 |
+| TypeScript | 3,812,861 |
+| Python | 3,245,359 |
 | JavaScript | 571,707 |
 | HTML | 246,878 |
 | CSS | 58,378 |
-| Dockerfile | 5,371 |
+| Dockerfile | 6,365 |
 | TeX | 3,681 |
 | Mermaid | 3,062 |
 
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - Admin-Dashboard/backend/Dockerfile (capture: captured)
 - Admin-Dashboard/backend/pyproject.toml (capture: captured) — dependency clues: azure-ai-evaluation, azure-ai-projects, azure-core, azure-cosmos, azure-identity, azure-search-documents, azure-storage-blob, fastapi, json-repair, openai, pydantic, pydantic-settings, pyjwt, python-dotenv, starlette, uvicorn
+- Admin-Dashboard/backend/requirements.txt (capture: captured) — dependency clues: aiohappyeyeballs, aiohttp, aiosignal, annotated-doc, annotated-types, anyio, attrs, azure-ai-evaluation, azure-ai-projects, azure-core, azure-cosmos, azure-identity, azure-search-documents, azure-storage-blob, certifi, cffi, charset-normalizer, click, cloudpickle, colorama
 - Admin-Dashboard/frontend/Dockerfile (capture: captured)
 - Admin-Dashboard/frontend/package.json (capture: captured) — dependency clues: @playwright/test, @radix-ui/react-dialog, @radix-ui/react-select, @radix-ui/react-slot, @tailwindcss/typography, @types/node, @types/react, @types/react-dom, @vitejs/plugin-react, autoprefixer, class-variance-authority, clsx, katex, lucide-react, postcss, react, react-dom, react-markdown, react-router-dom, rehype-autolink-headings
 - Agentic Shiksha Platform/Backend/Dockerfile (capture: captured)
-- Agentic Shiksha Platform/Backend/pyproject.toml (capture: captured) — dependency clues: Pillow, PyMuPDF, aiofiles, aiohttp, anyio, azure-ai-agents, azure-ai-documentintelligence, azure-ai-projects, azure-core, azure-cosmos, azure-identity, azure-search-documents, azure-storage-blob, dulwich, fastapi, httpx, litellm, msal, openai, pdf2image
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -98,9 +98,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 1
-- Forks at capture: 1
+- Forks at capture: 2
 - Last updated: 2026-10-08T06:54:37Z
-- Last pushed: 2026-11-16T15:36:41Z
+- Last pushed: 2026-12-05T23:43:39Z
 - Topics: agent-memory, agentic-ai, ai-in-education, azure-ai-foundry, guardrails, multi-agent-systems, personalized-learning, teaching-assistants
 
 ## Required manual review

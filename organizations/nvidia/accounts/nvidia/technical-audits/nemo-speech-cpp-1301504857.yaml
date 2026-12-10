@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:01:23+00:00'
+evidence_fingerprint: 994d4739cee522eab86eaab5476c5de1525c53ea3bc8a28a7f2a312f646212e8
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NeMo-Speech.cpp
+  repository_id: 1301504857
+  url: https://github.com/NVIDIA/NeMo-Speech.cpp
+  description: 'NeMo-Speech.cpp is a lightweight C++ inference runtime for Speech models '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T08:48:42Z'
+  stars: 287
+  readme_url: https://github.com/NVIDIA/NeMo-Speech.cpp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fb5be89470deacd512e158c082b10145e2ee1c28
+  manifest_paths:
+  - CMakeLists.txt
+  - requirements.txt
+  - app/CMakeLists.txt
+  - docker/Dockerfile
+  - examples/CMakeLists.txt
+  - proto/CMakeLists.txt
+  source_files_inspected:
+  - app/main.cpp
+  - app/bench.cpp
+  - app/bench.h
+  - app/bench_asr.cpp
+  repository_tree:
+    status: captured
+    sha: 68ebedbc5ce24f69b342fc011cc729557471450c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Models &nbsp;|&nbsp; Installation &nbsp;|&nbsp; Quick Start &nbsp;|&nbsp; Documentation &nbsp;|&nbsp;
+    API Reference
+  why_used: NeMo-Speech.cpp is a lightweight C++ inference runtime for Speech models
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Cuda
+    - CMake
+    - Shell
+    - PowerShell
+    - C
+    - Dockerfile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - gguf
+    - huggingface-hub
+    - librosa
+    - numpy
+    - protobuf
+    - safetensors
+    - sentencepiece
+    - silero-vad
+    - torch
+    - torchaudio
+    - transformers
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/main.cpp, app/bench.cpp,
+    app/bench.h, app/bench_asr.cpp'
+  setup_and_usage:
+  - 'Installation: > **For the best performance, build natively from source.** A native build is compiled for'
+  - 'Installation: > your machine. Tagged releases are cut periodically and can trail the main branch; for'
+  - 'Installation: > prebuilt binaries of the latest main, pass --channel nightly (-Channel nightly on'
+  - 'Installation: > Windows) to install the nightly prerelease, which is rebuilt daily. See'
+  - 'Installation: Install the nemo-speech CLI for the detected platform and backend:'
+  - 'Installation: On Linux or macOS, run:'
+  - 'Installation: curl -fsSL https://github.com/NVIDIA/NeMo-Speech.cpp/raw/main/scripts/install.sh | sh'
+  - 'Installation: Open a new shell after installation so the updated user PATH takes effect.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NeMo-Speech.cpp/blob/main/README.md
+  path: README.md
+  blob_sha: fb5be89470deacd512e158c082b10145e2ee1c28
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: dce0d9175ef8157f6ca120f515d1141ddb63be7e
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 353e01c697fd69baef75a5460f5510d8aea7fe70
+  retrieved: true
+- type: manifest
+  path: app/CMakeLists.txt
+  blob_sha: be7cfbca4cc1027052e9bedd883a2f9d0b3f10ba
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 8032e9a6dd38b441dd49d444e987ab8c1199bb2c
+  retrieved: true
+- type: manifest
+  path: examples/CMakeLists.txt
+  blob_sha: 20672d8cbb2df95f685581bc3fa61182068fd1d5
+  retrieved: true
+- type: manifest
+  path: proto/CMakeLists.txt
+  blob_sha: 1898c8976d8420b18fad13e9504ccb493fc6e9b9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 4079844
+    Python: 710087
+    Cuda: 282694
+    CMake: 124087
+    Shell: 65734
+    PowerShell: 57806
+    C: 57275
+    Dockerfile: 15387
+    JavaScript: 1349
+- type: Git tree
+  status: captured
+  sha: 68ebedbc5ce24f69b342fc011cc729557471450c
+  truncated: false
+- type: source_file
+  path: app/main.cpp
+  blob_sha: bec4db12b09daffd2267ef42739d8de1bccb6098
+  retrieved: true
+- type: source_file
+  path: app/bench.cpp
+  blob_sha: 40b443fd863ebd3de5be744b4fdfaf632de1c536
+  retrieved: true
+- type: source_file
+  path: app/bench.h
+  blob_sha: f79e5811acfc10f5ac93080772dcece3c296e78f
+  retrieved: true
+- type: source_file
+  path: app/bench_asr.cpp
+  blob_sha: 990dc513a05494146057e5bf6c292c2dedc0a7a3
+  retrieved: true

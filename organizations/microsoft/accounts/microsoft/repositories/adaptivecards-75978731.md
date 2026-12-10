@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:44:40+00:00
+- Captured: 2026-12-10T11:24:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,7 +73,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | PowerShell | 18,240 |
 | SCSS | 16,661 |
 | HTML | 13,635 |
-| Batchfile | 10,418 |
+| Batchfile | 10,420 |
 | CMake | 7,236 |
 | Swift | 2,989 |
 | Ruby | 2,986 |
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1974
-- Forks at capture: 596
-- Last updated: 2026-11-19T20:15:15Z
-- Last pushed: 2026-11-23T11:06:57Z
+- Stars at capture: 1976
+- Forks at capture: 597
+- Last updated: 2026-11-28T09:33:53Z
+- Last pushed: 2026-11-27T07:16:37Z
 - Topics: adaptive, adaptive-cards, adaptivecards, android, bot-framework, bots, cards, ios, timeline, uwp, windows, windows-uwp, wpf, xamarin, xaml
 
 ## Required manual review

@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:08:43+00:00'
+evidence_fingerprint: 3b341d662ea64dc6dc5a62e173d26c10fb648bb4de536ff48737e1589729844b
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/codejam-code-based-agents
+  repository_id: 1134276266
+  url: https://github.com/SAP-samples/codejam-code-based-agents
+  description: Learn how to write code-based agents using Python, JavaScript and well-known industry standard frameworks.
+    Learn how to deploy your code-based agent to SAP BTP, Kyma runtime, orchestrate them using Joule and integrate
+    into the SAP ecosystem.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T14:59:22Z'
+  stars: 71
+  readme_url: https://github.com/SAP-samples/codejam-code-based-agents/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f2a4edc32a2db60b29e958b124d39779934690be
+  manifest_paths:
+  - project/JavaScript/solution/package.json
+  - project/JavaScript/starter-project/package.json
+  - project/Python-LangGraph/solution/requirements.txt
+  - project/Python/solution/requirements.txt
+  source_files_inspected:
+  - project/JavaScript/solution/src/server.ts
+  - project/Python-LangGraph/solution/main.py
+  - project/Python-LangGraph/solution/server.py
+  - project/Python/solution/main.py
+  repository_tree:
+    status: captured
+    sha: 6813824cc3f3f50bfb6615b4bee2768ada6781c0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the material for the "Build code-based AI Agents on SAP Business Technology
+    Platform" CodeJam.
+  why_used: Learn how to write code-based agents using Python, JavaScript and well-known industry standard frameworks.
+    Learn how to deploy your code-based agent to SAP BTP, Kyma runtime, orchestrate them using Joule and integrate
+    into the SAP ecosystem.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@a2a-js/sdk'
+    - '@langchain/core'
+    - '@langchain/langgraph'
+    - '@sap-ai-sdk/ai-api'
+    - '@sap-ai-sdk/foundation-models'
+    - '@sap-ai-sdk/orchestration'
+    - '@sap-ai-sdk/rpt'
+    - '@types/cors'
+    - '@types/express'
+    - '@types/node'
+    - PyYAML
+    - a2a-sdk
+    - axios
+    - cfenv
+    - cors
+    - crewai
+    - dotenv
+    - express
+    - httpx
+    - langchain-core
+    - langchain-litellm
+    - langgraph
+    - langgraph-supervisor
+    - litellm
+    - pydantic
+    - python-dotenv
+    - requests
+    - sap-ai-sdk-base
+    - sap-ai-sdk-core
+    - sap-ai-sdk-gen
+    - sap-xssec
+    - tsx
+    - typescript
+    - uvicorn
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: project/JavaScript/solution/src/server.ts,
+    project/Python-LangGraph/solution/main.py, project/Python-LangGraph/solution/server.py, project/Python/solution/main.py'
+  setup_and_usage: []
+  limitations:
+  - 'CodeJam - Build code-based AI Agents on SAP Business Technology Platform: [](https://api.reuse.software/info/github.com/SAP-samples/codejam-code-based-agents)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/codejam-code-based-agents/blob/main/README.md
+  path: README.md
+  blob_sha: f2a4edc32a2db60b29e958b124d39779934690be
+  retrieved: true
+- type: manifest
+  path: project/JavaScript/solution/package.json
+  blob_sha: 76feb0d470f164705b996e433d59e9cf8d744dd5
+  retrieved: true
+- type: manifest
+  path: project/JavaScript/starter-project/package.json
+  blob_sha: fd813ed31e8b4c7efcaff890714e34f67af30df8
+  retrieved: true
+- type: manifest
+  path: project/Python-LangGraph/solution/requirements.txt
+  blob_sha: 1ec41cebcdc0dd6d65e9c924e2791fde82e1350c
+  retrieved: true
+- type: manifest
+  path: project/Python/solution/requirements.txt
+  blob_sha: 833a1e6ef99df06255d90df4e7d24cf5d362aef4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 53667
+    TypeScript: 27734
+- type: Git tree
+  status: captured
+  sha: 6813824cc3f3f50bfb6615b4bee2768ada6781c0
+  truncated: false
+- type: source_file
+  path: project/JavaScript/solution/src/server.ts
+  blob_sha: 45540f7ed67ef2f0342b99597fb669d1bc494ca2
+  retrieved: true
+- type: source_file
+  path: project/Python-LangGraph/solution/main.py
+  blob_sha: ccb4b54e9608fd064c8be8c1732e2921462c104d
+  retrieved: true
+- type: source_file
+  path: project/Python-LangGraph/solution/server.py
+  blob_sha: 3f4dd5c646562d2f9ecd104044e981f97645ae1f
+  retrieved: true
+- type: source_file
+  path: project/Python/solution/main.py
+  blob_sha: c73f3d8b654744363c13f948ccf401bdd150441e
+  retrieved: true

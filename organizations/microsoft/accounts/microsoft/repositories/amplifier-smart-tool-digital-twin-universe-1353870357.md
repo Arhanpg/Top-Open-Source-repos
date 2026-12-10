@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-smart-tool-digital-twin-universe](https://github.com/microsoft/amplifier-smart-tool-digital-twin-universe)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-smart-tool-digital-twin-universe/blob/main/README.md)
-- README blob SHA: 2f2f8c9aae642a64d8b7a2b03fdf2e8a7dbff451
-- README bytes captured: 7802
+- README blob SHA: 2550e2d0da9f26a483574261a901901fe547fea8
+- README bytes captured: 7799
 - README truncated at capture limit: False
 - Repository ID: 1353870357
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T18:44:15+00:00
+- Captured: 2026-12-10T11:58:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,9 +72,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HTML | 767,450 |
-| Python | 709,565 |
-| TypeScript | 60,156 |
+| HTML | 770,273 |
+| Python | 759,737 |
+| TypeScript | 61,441 |
 | CSS | 51,479 |
 | JavaScript | 7,199 |
 | Dockerfile | 6,795 |
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: amplifier-agent, certifi, claude-agent-sdk, digital-twin-universe, fastapi, filelock, github-copilot-sdk, jsonschema, mcp, openai-codex, pydantic, python-liquid, python-on-whales, pyyaml, typer, uvicorn
+- pyproject.toml (capture: captured) — dependency clues: amplifier-agent, certifi, claude-agent-sdk, digital-twin-universe, fastapi, filelock, jsonschema, mcp, microsoft-copilot-sdk, openai-codex, pydantic, python-liquid, python-on-whales, pyyaml, typer, uvicorn
 - dashboard/package.json (capture: captured) — dependency clues: @babel/core, @base-ui/react, @eslint/js, @fontsource-variable/outfit, @modelcontextprotocol/client, @modelcontextprotocol/core, @modelcontextprotocol/ext-apps, @rolldown/plugin-babel, @tailwindcss/vite, @types/babel__core, @types/node, @types/react, @types/react-dom, @vitejs/plugin-react, babel-plugin-react-compiler, class-variance-authority, clsx, eslint, eslint-config-prettier, eslint-plugin-react-hooks
 - site/requirements.txt (capture: captured) — dependency clues: PyYAML, markdown-it-py
 - .agents/digital-twin-universe/self-validation/Dockerfile (capture: captured)
@@ -101,9 +101,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 3
-- Forks at capture: 1
+- Forks at capture: 2
 - Last updated: 2026-11-17T19:09:18Z
-- Last pushed: 2026-11-19T12:08:53Z
+- Last pushed: 2026-12-03T22:37:44Z
 - Topics: Not supplied
 
 ## Required manual review

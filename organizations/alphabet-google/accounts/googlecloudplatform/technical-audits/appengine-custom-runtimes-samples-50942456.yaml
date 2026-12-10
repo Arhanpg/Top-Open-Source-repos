@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:02:35+00:00'
+evidence_fingerprint: 32a92977a559fb3d6573d9c8fc2d4dcc8e049979caa202a5205a9105b8f31123
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-custom-runtimes-samples
+  repository_id: 50942456
+  url: https://github.com/GoogleCloudPlatform/appengine-custom-runtimes-samples
+  description: Samples for creating custom runtimes on Google App Engine Flexible
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-03T11:38:04Z'
+  stars: 120
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-custom-runtimes-samples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 10ee6e854a2d64feed61806be6ca068117ce5f3b
+  manifest_paths:
+  - elixir/Dockerfile
+  - nginx/Dockerfile
+  - perl/Dockerfile
+  - ruby/Dockerfile
+  - ruby/Gemfile
+  - swift/Dockerfile
+  source_files_inspected:
+  - ruby/app.rb
+  - ruby/test.rb
+  - swift/Package.swift
+  - swift/Sources/main.swift
+  repository_tree:
+    status: captured
+    sha: e0911eda6a52842a7f23206534796fda5c6304dd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: These are samples for creating custom runtimes on Google App Engine Flexible. These samples are typically
+    referenced from the docs.
+  why_used: Samples for creating custom runtimes on Google App Engine Flexible
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    - Ruby
+    - Elixir
+    - HTML
+    - Swift
+    - Perl
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ruby/app.rb, ruby/test.rb,
+    swift/Package.swift, swift/Sources/main.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-custom-runtimes-samples/blob/master/README.md
+  path: README.md
+  blob_sha: 10ee6e854a2d64feed61806be6ca068117ce5f3b
+  retrieved: true
+- type: manifest
+  path: elixir/Dockerfile
+  blob_sha: c2e97c0950e39582f7c2fc0f654fe905ec0f581e
+  retrieved: true
+- type: manifest
+  path: nginx/Dockerfile
+  blob_sha: 6581352e7d6efde09a99e1470272f7d1fb1c4bdc
+  retrieved: true
+- type: manifest
+  path: perl/Dockerfile
+  blob_sha: 55d68988aa76614118802195c942d009b40013ef
+  retrieved: true
+- type: manifest
+  path: ruby/Dockerfile
+  blob_sha: 2bed2d11c1dea08ccec6403354a745cf483bab01
+  retrieved: true
+- type: manifest
+  path: ruby/Gemfile
+  blob_sha: e63a2936cdb73f39276fb037039200acb1cedcc3
+  retrieved: true
+- type: manifest
+  path: swift/Dockerfile
+  blob_sha: f86526701fcf491c907d34f11756b80f7a7702ec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 2405
+    Ruby: 1985
+    Elixir: 797
+    HTML: 757
+    Swift: 633
+    Perl: 155
+- type: Git tree
+  status: captured
+  sha: e0911eda6a52842a7f23206534796fda5c6304dd
+  truncated: false
+- type: source_file
+  path: ruby/app.rb
+  blob_sha: 189a69a47608779fa9dcbcbb91bd95cdeb83500d
+  retrieved: true
+- type: source_file
+  path: ruby/test.rb
+  blob_sha: bf7abe83f1e8e36579632dd30b1745fbeb6bf387
+  retrieved: true
+- type: source_file
+  path: swift/Package.swift
+  blob_sha: e229dd1c75be83bef4fece078030f51dfd7c428f
+  retrieved: true
+- type: source_file
+  path: swift/Sources/main.swift
+  blob_sha: b65c43be3ef2f57d4140849fd0351237cf5ba145
+  retrieved: true

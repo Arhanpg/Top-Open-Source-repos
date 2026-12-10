@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T02:16:54+00:00
+- Generated: 2026-12-10T13:07:23+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: build_incremental.py, builder.py, common.py, project.py
 - Git tree state: captured
-- Evidence fingerprint: 2601722c9044da415beb481ecd4f2250b676419fce5fe937cea98b25c4f8d637
+- Evidence fingerprint: 7992985c8865058cb609ff1161249a5f8bc7b4713033406489dc49fa0acb5bb7
 
 ## Unverified / unknown
 

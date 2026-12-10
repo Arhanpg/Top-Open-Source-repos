@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T19:24:55+00:00
+- Captured: 2026-12-10T12:17:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -104,9 +104,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 17
-- Forks at capture: 6
+- Forks at capture: 7
 - Last updated: 2026-11-18T20:35:14Z
-- Last pushed: 2026-11-16T09:23:42Z
+- Last pushed: 2026-11-30T09:23:06Z
 - Topics: agentic-retrieval, azure-ai-search, foundry-iq, github-pages, knowledge-sources, mcp-server, microsoft-fabric
 
 ## Required manual review

@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:09:55+00:00'
+evidence_fingerprint: f9d6d0c0c5a1dd45976c9a82b28c572e26a3d7fd2293111d49a534630dc723b0
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-trend-micro-cloudone-helm-resource-provider
+  repository_id: 370451834
+  url: https://github.com/aws-quickstart/quickstart-trend-micro-cloudone-helm-resource-provider
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-03-28T15:25:10Z'
+  stars: 2
+  readme_url: https://github.com/aws-quickstart/quickstart-trend-micro-cloudone-helm-resource-provider/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 416c59be99c67477edda6f8a8492a59de3dc4477
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/main.go
+  - vpc/main.go
+  - cmd/resource/action.go
+  - cmd/resource/model.go
+  repository_tree:
+    status: captured
+    sha: 73bf2d3278ae085daa0bfbf02827b1b34d21d13b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An AWS CloudFormation resource type that deploys Trend Micro Cloud One Container Security into EKS clusters
+    using helm.
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws-cloudformation/cloudformation-cli-go-plugin
+    - github.com/aws-quickstart/quickstart-helm-resource-provider
+    - github.com/aws/aws-lambda-go
+    - github.com/aws/aws-sdk-go
+    - github.com/stretchr/testify
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/main.go, vpc/main.go,
+    cmd/resource/action.go, cmd/resource/model.go'
+  setup_and_usage:
+  - 'Usage: Properties and return values for the resource type are documented here.'
+  - 'Usage: Documentation for the helm chart and it''s values are available here.'
+  limitations:
+  - 'Deploy Trend Micro Cloud One Container Security fetching credentials stored in AWS Secrets Manager: AWSTemplateFormatVersion:
+    "2010-09-09"'
+  - 'Deploy Trend Micro Cloud One Container Security fetching credentials stored in AWS Secrets Manager: Type: "TrendMicro::CloudOneContainer::Helm"'
+  - 'Deploy Trend Micro Cloud One Container Security fetching credentials stored in AWS Secrets Manager: ClusterID:
+    my-cluster-name'
+  - 'Deploy Trend Micro Cloud One Container Security fetching credentials stored in AWS Secrets Manager: Name: trendmicro-cloudone'
+  - 'Deploy Trend Micro Cloud One Container Security fetching credentials stored in AWS Secrets Manager: Namespace:
+    trendmicro-cloudone'
+  - 'Deploy Trend Micro Cloud One Container Security fetching credentials stored in AWS Secrets Manager: cloudOne.admissionController.apiKey:
+    {{resolve:secretsmanager:cloudone-api:SecretString:api-key}}'
+  - 'Deploy Trend Micro Cloud One Container Security fetching credentials stored in AWS Secrets Manager: cloudOne.runtimeSecurity.apiKey:
+    {{resolve:secretsmanager:cloudone-api:SecretString:api-key}}'
+  - 'Deploy Trend Micro Cloud One Container Security fetching credentials stored in AWS Secrets Manager: cloudOne.runtimeSecurity.secret:
+    {{resolve:secretsmanager:cloudone-api:SecretString:api-secret}}'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-trend-micro-cloudone-helm-resource-provider/blob/main/README.md
+  path: README.md
+  blob_sha: 416c59be99c67477edda6f8a8492a59de3dc4477
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: f9bf1405a97e7bca7a4c1050833d4f97db6b66b7
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 5098c2821f5244bfb7883c2fe58df574daa685d4
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 722d0dd6ef39ebf832bdf227c8cf74eaea447eae
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 8592
+    Makefile: 1621
+    Dockerfile: 319
+- type: Git tree
+  status: captured
+  sha: 73bf2d3278ae085daa0bfbf02827b1b34d21d13b
+  truncated: false
+- type: source_file
+  path: cmd/main.go
+  blob_sha: 5ae7487a5a92a17ac57a55223988cb121a72832e
+  retrieved: true
+- type: source_file
+  path: vpc/main.go
+  blob_sha: 09f4513c2c893a1630890f5d42f315321737fc17
+  retrieved: true
+- type: source_file
+  path: cmd/resource/action.go
+  blob_sha: bce5b23f584de0eebfe2efb378b4dd0fbc135f9c
+  retrieved: true
+- type: source_file
+  path: cmd/resource/model.go
+  blob_sha: c627a7f649bbb198d75272bb85d6cfa09b7db5bd
+  retrieved: true

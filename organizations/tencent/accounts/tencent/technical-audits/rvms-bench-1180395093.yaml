@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:12:10+00:00'
+evidence_fingerprint: 33044ee8b42d46ba6d9dfbcfb932b345f9c6c4b160ca1e8e078596416fd9be7c
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/RVMS-Bench
+  repository_id: 1180395093
+  url: https://github.com/Tencent/RVMS-Bench
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-13T04:07:32Z'
+  stars: 27
+  readme_url: https://github.com/Tencent/RVMS-Bench/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5def2cf75c01a2e47e4e932938daa05ec3d36d91
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - evaluation.py
+  - grounding.py
+  - pipeline.py
+  - run_inference.py
+  repository_tree:
+    status: captured
+    sha: 3ef358aa45b0862b5a933712e62e2577fc686cf5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **⚠️ Note:** This is a **reference implementation**. Maintenance is scheduled for **one year** from
+    the date of release. For long-term updates and continued development, please refer to the official repository:
+    **https://github.com/yutao1024/RACLO**.'
+  why_used: '> **⚠️ Note:** This is a **reference implementation**. Maintenance is scheduled for **one year** from
+    the date of release. For long-term updates and continued development, please refer to the official repository:
+    **https://github.com/yutao1024/RACLO**.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - anthropic
+    - google-genai
+    - google-generativeai
+    - moviepy
+    - numpy
+    - openai
+    - pillow
+    - requests
+    - yt-dlp
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evaluation.py, grounding.py,
+    pipeline.py, run_inference.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/RVMS-Bench/blob/main/README.md
+  path: README.md
+  blob_sha: 5def2cf75c01a2e47e4e932938daa05ec3d36d91
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: ea0060da1a128fe6cdce0dd3b16dfee1d0168a8e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 77399
+- type: Git tree
+  status: captured
+  sha: 3ef358aa45b0862b5a933712e62e2577fc686cf5
+  truncated: false
+- type: source_file
+  path: evaluation.py
+  blob_sha: 17e63dc69fae20d5e46097414347e07f0407295a
+  retrieved: true
+- type: source_file
+  path: grounding.py
+  blob_sha: a64c80be57bafa93d0677490780e23785484ab2e
+  retrieved: true
+- type: source_file
+  path: pipeline.py
+  blob_sha: 4cf06ba769603aa5968fbd34ef15188ee063ac5b
+  retrieved: true
+- type: source_file
+  path: run_inference.py
+  blob_sha: 45d23e43e246036dcc52002abcfd76ad0d2e83bd
+  retrieved: true

@@ -6,8 +6,8 @@
 - Repository: [microsoft/ai-agent-runbooks](https://github.com/microsoft/ai-agent-runbooks)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/ai-agent-runbooks/blob/main/README.md)
-- README blob SHA: 86ea18e812a7549ee7f499189a2ef4b17a9d7034
-- README bytes captured: 24339
+- README blob SHA: 90cd9af0ff29051864adaa11efda067f88fa374c
+- README bytes captured: 26840
 - README truncated at capture limit: False
 - Repository ID: 1187534482
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T02:12:18+00:00
+- Captured: 2026-12-10T11:38:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 78
-- Forks at capture: 27
-- Last updated: 2026-11-13T02:26:46Z
-- Last pushed: 2026-11-23T11:10:53Z
+- Stars at capture: 81
+- Forks at capture: 31
+- Last updated: 2026-12-03T16:23:37Z
+- Last pushed: 2026-12-03T10:53:27Z
 - Topics: Not supplied
 
 ## Required manual review

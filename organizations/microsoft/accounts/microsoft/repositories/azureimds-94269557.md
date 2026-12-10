@@ -6,8 +6,8 @@
 - Repository: [microsoft/azureimds](https://github.com/microsoft/azureimds)
 - Default branch: master
 - README: [Open upstream README](https://github.com/microsoft/azureimds/blob/master/README.md)
-- README blob SHA: 8727f6340b0704904bdb1d044d3f15d84cf488df
-- README bytes captured: 295
+- README blob SHA: 1ea2fe34dd1e094c049d77418f1c5594e7560938
+- README bytes captured: 3397
 - README truncated at capture limit: False
 - Repository ID: 94269557
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T05:04:05+00:00
+- Captured: 2026-12-10T12:31:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,6 +32,7 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - Azure Instance Metadata Samples
+- C# attestation validation
 
 ## README section evidence excerpts
 
@@ -47,13 +48,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 10,720 |
-| C# | 7,568 |
+| PowerShell | 17,006 |
+| Java | 14,430 |
+| Python | 12,798 |
+| C# | 10,391 |
 | C++ | 6,634 |
-| PowerShell | 4,308 |
-| Python | 4,055 |
-| Ruby | 2,309 |
-| Shell | 1,923 |
+| Shell | 3,190 |
+| Ruby | 3,123 |
 | JavaScript | 974 |
 | Visual Basic .NET | 878 |
 | Go | 722 |
@@ -75,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 58
-- Forks at capture: 38
+- Forks at capture: 39
 - Last updated: 2026-10-03T21:08:25Z
-- Last pushed: 2026-09-10T21:02:32Z
+- Last pushed: 2026-12-04T22:13:53Z
 - Topics: Not supplied
 
 ## Required manual review

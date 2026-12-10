@@ -1,0 +1,158 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:17:15+00:00'
+evidence_fingerprint: 7d4aaa5e88cf3ef0738204e0c7be0e91be2b2f3315c6050bb4e1b5d858d4a817
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/docfx
+  repository_id: 38007053
+  url: https://github.com/dotnet/docfx
+  description: Static site generator for .NET API documentation.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T06:41:24Z'
+  stars: 4451
+  readme_url: https://github.com/dotnet/docfx/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 89e97fa45bfe307bc5c22a19d4796584abbf2515
+  manifest_paths:
+  - Dockerfile
+  - templates/package.json
+  source_files_inspected:
+  - samples/csharp/src/CSharp10.cs
+  - samples/csharp/src/CSharp11.cs
+  - samples/csharp/src/CSharp12.cs
+  - samples/csharp/src/CSharp13.cs
+  repository_tree:
+    status: captured
+    sha: 1fee98c8f73f346942371c13f3b97d39c96f9417
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Build your technical documentation site with docfx, with landing pages, markdown, API reference docs
+    for .NET, REST API and more.
+  why_used: Static site generator for .NET API documentation.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - JavaScript
+    - TypeScript
+    - PowerShell
+    - CSS
+    - SCSS
+    - Go Template
+    - XSLT
+    - Dockerfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@default/anchor-js'
+    - '@default/bootstrap'
+    - '@default/highlight.js'
+    - '@default/lunr'
+    - '@default/mark.js'
+    - '@default/twbs-pagination'
+    - '@default/url'
+    - '@eslint/js'
+    - '@types/lunr'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@websanova/url'
+    - anchor-js
+    - bootstrap
+    - bootstrap-icons
+    - browser-sync
+    - esbuild
+    - esbuild-sass-plugin
+    - eslint
+    - highlight.js
+    - idb-keyval
+    - jquery
+    - lit-html
+    - lunr
+    - lunr-languages
+    - mathjax
+    - mermaid
+    - neostandard
+    - rtlcss
+    - stylelint
+    - stylelint-config-recommended-scss
+    - stylelint-config-standard-scss
+    - tsx
+    - typescript
+    - yargs
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/csharp/src/CSharp10.cs,
+    samples/csharp/src/CSharp11.cs, samples/csharp/src/CSharp12.cs, samples/csharp/src/CSharp13.cs'
+  setup_and_usage:
+  - 'Getting Started: 1. Install docfx as a global tool:'
+  - 'Getting Started: dotnet tool install -g docfx'
+  - 'Getting Started: 2. Create and start a website locally:'
+  - 'Getting Started: docfx build docfx_project\docfx.json --serve'
+  - 'Getting Started: 3. Go to https://localhost:8080 to see the sample site.'
+  - 'Getting Started: For more information, refer to Getting Started.'
+  - 'Getting Started: See SDK compatibility observations for measured package/SDK combinations and their test evidence.'
+  - 'Getting Started: > Docfx publishes nightly builds to GitHub Packages, this allows you to stay up-to-date with
+    the latest developments in Docfx.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/docfx/blob/main/README.md
+  path: README.md
+  blob_sha: 89e97fa45bfe307bc5c22a19d4796584abbf2515
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: ec5ca671b1c4bcc312f56e7c9fa779a2a6479899
+  retrieved: true
+- type: manifest
+  path: templates/package.json
+  blob_sha: 7234e392d69f3a21bebcac78c3ea3101c96de20e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 3556143
+    JavaScript: 174469
+    TypeScript: 98638
+    PowerShell: 28779
+    CSS: 19020
+    SCSS: 15593
+    Go Template: 12216
+    XSLT: 5867
+    Dockerfile: 1105
+    HTML: 71
+- type: Git tree
+  status: captured
+  sha: 1fee98c8f73f346942371c13f3b97d39c96f9417
+  truncated: false
+- type: source_file
+  path: samples/csharp/src/CSharp10.cs
+  blob_sha: ee3239bd24ed5978fef948c424b0eba71ea16aef
+  retrieved: true
+- type: source_file
+  path: samples/csharp/src/CSharp11.cs
+  blob_sha: c7f6741985eb5165aec0967f2e2d119a091d021e
+  retrieved: true
+- type: source_file
+  path: samples/csharp/src/CSharp12.cs
+  blob_sha: f8b480780ba18ece21cc5ce66a4041dfe2bc2d3a
+  retrieved: true
+- type: source_file
+  path: samples/csharp/src/CSharp13.cs
+  blob_sha: c2130e60950f12324e4e6b386b0ce38f79aca8f4
+  retrieved: true

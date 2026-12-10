@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T09:16:28+00:00
+- Captured: 2026-12-10T11:24:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,15 +51,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 74,876 |
+| TypeScript | 101,027 |
 | JavaScript | 7,630 |
-| Shell | 3,273 |
+| Shell | 3,305 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: beachball, lage, prettier, typescript
+- package.json (capture: captured) — dependency clues: beachball, lage, nano-staged, prettier, typescript
 - packages/ado-npm-auth-lib/package.json (capture: captured) — dependency clues: @microsoft/eslint-plugin-sdl, @npmcli/config, @rnx-kit/eslint-plugin, @types/js-yaml, @types/node, @types/npmcli__config, @types/yargs, azureauth, esbuild, eslint, js-yaml, tslib, typescript, vitest, workspace-tools, yargs
 - packages/ado-npm-auth/package.json (capture: captured) — dependency clues: @microsoft/ado-npm-auth-lib, @microsoft/eslint-plugin-sdl, @rnx-kit/eslint-plugin, @types/node, azureauth, esbuild, eslint, typescript, yargs
 - packages/node-azureauth/package.json (capture: captured) — dependency clues: @types/decompress, @types/node, decompress, esbuild, execa, node-downloader-helper, prettier, typescript, vite, vitest
@@ -75,9 +75,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 23
-- Forks at capture: 23
+- Forks at capture: 25
 - Last updated: 2026-11-03T19:08:21Z
-- Last pushed: 2026-11-03T19:17:40Z
+- Last pushed: 2026-12-03T01:20:58Z
 - Topics: Not supplied
 
 ## Required manual review

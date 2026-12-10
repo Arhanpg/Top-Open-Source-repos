@@ -1,0 +1,233 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:15:08+00:00'
+evidence_fingerprint: ac4ac1dc22c6c46e83249d40a37d43a64b3af02c1075e8e1635cbe12276b47c8
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/kaniko
+  repository_id: 334956616
+  url: https://github.com/siemens/kaniko
+  description: Build Container Images In Kubernetes
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2025-08-05T18:00:58Z'
+  stars: 2
+  readme_url: https://github.com/siemens/kaniko/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 10fb58ab6726582ed2afd413aa18732cf75d70d8
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - deploy/Dockerfile
+  - integration/benchmark_fs/Dockerfile
+  - vendor/go.opencensus.io/Makefile
+  - integration/dockerfiles-with-context/issue-1020/Dockerfile
+  source_files_inspected:
+  - cmd/executor/main.go
+  - cmd/warmer/main.go
+  - cmd/executor/cmd/root.go
+  - cmd/executor/cmd/root_test.go
+  repository_tree:
+    status: captured
+    sha: ea8cb1f6f6a82c07ec58fdc2309b7bb929dc677c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The code remains available for historic purposes.
+  why_used: Build Container Images In Kubernetes
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Dockerfile
+    - Python
+    - Makefile
+    - Starlark
+    frameworks_and_libraries: []
+    dependencies:
+    - cel.dev/expr
+    - cloud.google.com/go
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/monitoring
+    - cloud.google.com/go/storage
+    - dario.cat/mergo
+    - github.com/Azure/azure-sdk-for-go
+    - github.com/Azure/azure-sdk-for-go/sdk/azcore
+    - github.com/Azure/azure-sdk-for-go/sdk/internal
+    - github.com/Azure/azure-sdk-for-go/sdk/storage/azblob
+    - github.com/Azure/go-ansiterm
+    - github.com/Azure/go-autorest
+    - github.com/Azure/go-autorest/autorest
+    - github.com/Azure/go-autorest/autorest/adal
+    - github.com/Azure/go-autorest/autorest/azure/auth
+    - github.com/Azure/go-autorest/autorest/azure/cli
+    - github.com/Azure/go-autorest/autorest/date
+    - github.com/Azure/go-autorest/logger
+    - github.com/Azure/go-autorest/tracing
+    - github.com/GoogleCloudPlatform/docker-credential-gcr/v2
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping
+    - github.com/Microsoft/go-winio
+    - github.com/Microsoft/hcsshim
+    - github.com/ProtonMail/go-crypto
+    - github.com/agext/levenshtein
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/feature/s3/manager
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/ecr
+    - github.com/aws/aws-sdk-go-v2/service/ecrpublic
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/checksum
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/internal/s3shared
+    - github.com/aws/aws-sdk-go-v2/service/s3
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/awslabs/amazon-ecr-credential-helper/ecr-login
+    - github.com/beorn7/perks
+    - github.com/cespare/xxhash/v2
+    - github.com/chrismellard/docker-credential-acr-env
+    - github.com/cloudflare/circl
+    - github.com/cncf/xds/go
+    - github.com/containerd/cgroups/v3
+    - github.com/containerd/containerd
+    - github.com/containerd/containerd/api
+    - github.com/containerd/containerd/v2
+    - github.com/containerd/continuity
+    - github.com/containerd/errdefs
+    - github.com/containerd/errdefs/pkg
+    - github.com/containerd/fifo
+    - github.com/containerd/log
+    - github.com/containerd/platforms
+    - github.com/containerd/plugin
+    - github.com/containerd/stargz-snapshotter/estargz
+    - github.com/containerd/ttrpc
+    - github.com/containerd/typeurl/v2
+    - github.com/cyphar/filepath-securejoin
+    - github.com/dimchansky/utfbom
+    - github.com/distribution/reference
+    - github.com/docker/cli
+    - github.com/docker/distribution
+    - github.com/docker/docker
+    - github.com/docker/docker-credential-helpers
+    - github.com/docker/go-connections
+    - github.com/docker/go-events
+    - github.com/docker/go-metrics
+    - github.com/docker/go-units
+    - github.com/ePirat/docker-credential-gitlabci
+    - github.com/emirpasic/gods
+    - github.com/envoyproxy/go-control-plane/envoy
+    - github.com/envoyproxy/protoc-gen-validate
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/go-git/gcfg
+    - github.com/go-git/go-billy/v5
+    - github.com/go-git/go-git/v5
+    - github.com/go-jose/go-jose/v4
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/gogo/protobuf
+    - github.com/golang-jwt/jwt/v4
+    - github.com/golang/groupcache
+    - github.com/golang/mock
+    - github.com/golang/protobuf
+    - github.com/google/go-cmp
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/executor/main.go,
+    cmd/warmer/main.go, cmd/executor/cmd/root.go, cmd/executor/cmd/root_test.go'
+  setup_and_usage: []
+  limitations:
+  - 'Known Issues: - kaniko does not support building Windows containers.'
+  - 'Known Issues: - Running kaniko in any Docker image other than the official kaniko image is not'
+  - 'Known Issues: supported due to implementation details.'
+  - 'Known Issues: - This includes copying the kaniko executables from the official image into'
+  - 'Known Issues: another image (e.g. a Jenkins CI agent).'
+  - 'Known Issues: - In particular, it cannot use chroot or bind-mount because its container must'
+  - 'Known Issues: not require privilege, so it unpacks directly into its own container root'
+  - 'Known Issues: and may overwrite anything already there.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/kaniko/blob/master/README.md
+  path: README.md
+  blob_sha: 10fb58ab6726582ed2afd413aa18732cf75d70d8
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 105f4dbca4e543f1a5ec4c2a5e5385f7102d5d30
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 0dace6e11985d776deddd43c8c563dd24151f8ac
+  retrieved: true
+- type: manifest
+  path: deploy/Dockerfile
+  blob_sha: b631963ad6f39c37e12f15f7c566ffb177f7cf58
+  retrieved: true
+- type: manifest
+  path: integration/benchmark_fs/Dockerfile
+  blob_sha: 9a70889f14a98f519995ea42746a861a1d52ecd0
+  retrieved: true
+- type: manifest
+  path: vendor/go.opencensus.io/Makefile
+  blob_sha: d896edc996813d748604643f271b0bf0291ed2ce
+  retrieved: true
+- type: manifest
+  path: integration/dockerfiles-with-context/issue-1020/Dockerfile
+  blob_sha: d8d6e5c4f07f77884f3ab4cbd7b2a6864213189e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 708853
+    Shell: 24595
+    Dockerfile: 9904
+    Python: 5643
+    Makefile: 3945
+    Starlark: 2545
+- type: Git tree
+  status: captured
+  sha: ea8cb1f6f6a82c07ec58fdc2309b7bb929dc677c
+  truncated: false
+- type: source_file
+  path: cmd/executor/main.go
+  blob_sha: f3dea300bf37e2a9d803cd021e1e8869b72a5325
+  retrieved: true
+- type: source_file
+  path: cmd/warmer/main.go
+  blob_sha: c91eba44a4a5ba6ee2324d4028192123773941cb
+  retrieved: true
+- type: source_file
+  path: cmd/executor/cmd/root.go
+  blob_sha: 7f0339c5df1e49292ddf09cb0516555c8290cc04
+  retrieved: true
+- type: source_file
+  path: cmd/executor/cmd/root_test.go
+  blob_sha: 79e8ea12280c1b4512dee529c6dc7a303bbb9ae8
+  retrieved: true

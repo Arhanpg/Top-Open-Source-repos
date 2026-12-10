@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:02:58+00:00
+- Generated: 2026-12-10T13:16:59+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Swift, CMake, C, Starlark, Shell
+- Languages: Swift, CMake, Starlark, C, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/_SwiftLibraryPluginProviderCShims/CMakeLists.txt, Sources/_SwiftSyntaxCShims/CMakeLists.txt, Sources/SwiftBasicFormat/CMakeLists.txt
 - Sampled source files: Sources/_InstructionCounter/src/InstructionsExecuted.c, SwiftParserCLI/Sources/InstructionCounter/src/InstructionsExecuted.c, CodeGeneration/Package.swift, CodeGeneration/Sources/generate-swift-syntax/ChildNodeChoices.swift
 - Git tree state: captured
-- Evidence fingerprint: e0af4d5da07553cd4b54d7eb0f45696bcc0aa622f30b617766cc01b3a0a1bf66
+- Evidence fingerprint: 4e3c140fd155343d2616d9e735587f469a9beae56e3277a80ef83c9acc23c823
 
 ## Unverified / unknown
 

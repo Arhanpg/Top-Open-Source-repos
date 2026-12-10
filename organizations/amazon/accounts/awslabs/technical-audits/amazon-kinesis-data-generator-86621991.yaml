@@ -1,0 +1,207 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T13:03:39+00:00'
+evidence_fingerprint: 78ac231abee05873b525dc4a146e099c9612764766cd2f8d7826a22c2f11eab3
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-kinesis-data-generator
+  repository_id: 86621991
+  url: https://github.com/awslabs/amazon-kinesis-data-generator
+  description: A UI that simplifies testing with Amazon Kinesis Streams and Firehose. Create and save record templates,
+    and easily send data to Amazon Kinesis.
+  default_branch: mainline
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-21T18:52:45Z'
+  stars: 210
+  readme_url: https://github.com/awslabs/amazon-kinesis-data-generator/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: 72d2020b241d86514146cf6f2324983a2e64cf49
+  manifest_paths:
+  - setup/package.json
+  - setup/node_modules/amazon-cognito-identity-js/package.json
+  - setup/node_modules/async/package.json
+  - setup/node_modules/available-typed-arrays/package.json
+  - setup/node_modules/aws-sdk/package.json
+  - setup/node_modules/base64-js/package.json
+  source_files_inspected:
+  - deploy/deploy.sh
+  - setup/createCognitoPool.js
+  - web/js/amazon-cognito-identity.min.js
+  - web/js/producer.js
+  repository_tree:
+    status: captured
+    sha: 90d5ca541f05c2da04aa4d89f314e0fa6264c817
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Easily send data to your Kinesis Stream or Kinesis Firehose
+  why_used: A UI that simplifies testing with Amazon Kinesis Streams and Firehose. Create and save record templates,
+    and easily send data to Amazon Kinesis.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-crypto/sha256-js'
+    - '@babel/core'
+    - '@babel/eslint-parser'
+    - '@ljharb/eslint-config'
+    - '@react-native-async-storage/async-storage'
+    - '@types/node'
+    - amazon-cognito-identity-js
+    - array.prototype.every
+    - async
+    - aud
+    - auto-changelog
+    - aws-sdk
+    - babel-minify
+    - babel-plugin-add-module-exports
+    - babel-plugin-istanbul
+    - babel-plugin-syntax-async-generators
+    - babel-plugin-transform-es2015-modules-commonjs
+    - babel-preset-es2015
+    - babel-preset-es2017
+    - babel-register
+    - babelify
+    - benchmark
+    - bluebird
+    - browserify
+    - buffer
+    - chai
+    - cheerio
+    - codecov
+    - coffeeify
+    - coffeescript
+    - compression-webpack-plugin
+    - cross-env
+    - cucumber
+    - es6-promise
+    - eslint
+    - eslint-plugin-prefer-arrow
+    - evalmd
+    - events
+    - fast-base64-decode
+    - fs-extra
+    - genversion
+    - hash-test-vectors
+    - ieee754
+    - insert-module-globals
+    - isarray
+    - isomorphic-unfetch
+    - istanbul
+    - jasmine
+    - jasmine-core
+    - jmespath
+    - js-cookie
+    - jsdoc
+    - json-loader
+    - karma
+    - karma-browserify
+    - karma-chrome-launcher
+    - karma-firefox-launcher
+    - karma-jasmine
+    - karma-mocha
+    - karma-mocha-reporter
+    - karma-safari-launcher
+    - mocha
+    - native-promise-only
+    - nyc
+    - querystring
+    - react
+    - repl.history
+    - rimraf
+    - rollup
+    - rollup-plugin-node-resolve
+    - rollup-plugin-npm
+    - rsvp
+    - safe-publish-latest
+    - sax
+    - semver
+    - standard
+    - tape
+    - typescript
+    - uglify-js
+    - url
+    - util
+    - uuid
+    - webpack
+    - xml2js
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deploy/deploy.sh,
+    setup/createCognitoPool.js, web/js/amazon-cognito-identity.min.js, web/js/producer.js'
+  setup_and_usage:
+  - 'Getting Started: The easiest and recommended approach is to use the Github-hosted version of this project.
+    The second method is to clone/download this project and host it in your own S3 bucket.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-kinesis-data-generator/blob/mainline/README.md
+  path: README.md
+  blob_sha: 72d2020b241d86514146cf6f2324983a2e64cf49
+  retrieved: true
+- type: manifest
+  path: setup/package.json
+  blob_sha: 8d4e60a91d9ecedc485ac78d67b4b783123b31f4
+  retrieved: true
+- type: manifest
+  path: setup/node_modules/amazon-cognito-identity-js/package.json
+  blob_sha: d1abee955904993a25e1c83b1db89fe350251750
+  retrieved: true
+- type: manifest
+  path: setup/node_modules/async/package.json
+  blob_sha: af989051b5b9de291f77d1a09cf51adc5c325415
+  retrieved: true
+- type: manifest
+  path: setup/node_modules/available-typed-arrays/package.json
+  blob_sha: 1787d423b25c828e4ad278c1b97ea823fb7ff584
+  retrieved: true
+- type: manifest
+  path: setup/node_modules/aws-sdk/package.json
+  blob_sha: 8162e9e795ff63d3dde408ad8147fa9ef0073902
+  retrieved: true
+- type: manifest
+  path: setup/node_modules/base64-js/package.json
+  blob_sha: c3972e39f2be5d735a25578c1f9adcc3b26e8068
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1079831
+    HTML: 42111
+    Shell: 207
+- type: Git tree
+  status: captured
+  sha: 90d5ca541f05c2da04aa4d89f314e0fa6264c817
+  truncated: false
+- type: source_file
+  path: deploy/deploy.sh
+  blob_sha: ba6b41d961b3db3c4b0b0f01b3534dc6e5017125
+  retrieved: true
+- type: source_file
+  path: setup/createCognitoPool.js
+  blob_sha: 8e49c6e7553645ed115004078477745dc12a5fd4
+  retrieved: true
+- type: source_file
+  path: web/js/amazon-cognito-identity.min.js
+  blob_sha: 6b7c42fa44dafc9c219dfe363d62b1f65b198a13
+  retrieved: true
+- type: source_file
+  path: web/js/producer.js
+  blob_sha: e7ae12aa7422b5079dd9dda1848296cf15b6c376
+  retrieved: true

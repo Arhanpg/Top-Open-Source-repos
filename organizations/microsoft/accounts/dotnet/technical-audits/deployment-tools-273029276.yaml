@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-10T12:57:39+00:00'
+evidence_fingerprint: 97119ec6e7e3c88a9e15f34b35cc09b2763677202cd146510053ebc3882df932
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/deployment-tools
+  repository_id: 273029276
+  url: https://github.com/dotnet/deployment-tools
+  description: This repo contains the code to build the .NET deployment tools and installers for all supported platforms,
+    as well as the sources to .NET deployment tools.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T02:07:32Z'
+  stars: 214
+  readme_url: https://github.com/dotnet/deployment-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 82406924b8e4121e7fbf691c805c7e0871d17147
+  manifest_paths:
+  - src/clickonce/native/CMakeLists.txt
+  - src/clickonce/native/projects/CMakeLists.txt
+  - src/clickonce/native/projects/NetCoreCheck/CMakeLists.txt
+  - src/clickonce/native/projects/NetCoreCheck/CA/CMakeLists.txt
+  - src/clickonce/native/projects/NetCoreCheck/EXE/CMakeLists.txt
+  source_files_inspected:
+  - src/clickonce/launcher/Constants.cs
+  - src/clickonce/launcher/HostFinder.cs
+  - src/clickonce/launcher/LauncherException.cs
+  - src/clickonce/launcher/Logger.cs
+  repository_tree:
+    status: captured
+    sha: 9eae3d731401a7c76509cfd4e131218e88e454b6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains the code to build the .NET deployment tools and installers for all supported platforms,
+    as well as the sources to .NET deployment tools.
+  why_used: This repo contains the code to build the .NET deployment tools and installers for all supported platforms,
+    as well as the sources to .NET deployment tools.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    - PowerShell
+    - CMake
+    - C++
+    - C
+    - Python
+    - Batchfile
+    - Awk
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/clickonce/launcher/Constants.cs,
+    src/clickonce/launcher/HostFinder.cs, src/clickonce/launcher/LauncherException.cs, src/clickonce/launcher/Logger.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Reporting security issues and security bugs: Security issues and bugs should be reported privately, via email,
+    to the Microsoft Security Response Center (MSRC) . You should receive a response within 24 hours. If for some
+    reason you do not, please follow up via email to ensure we received your original message. Further information,
+    including the MSRC PGP key, can be found in the Security TechC'
+  - 'Reporting security issues and security bugs: Also see info about related Microsoft .NET Core and ASP.NET Core
+    Bug Bounty Program.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/deployment-tools/blob/main/README.md
+  path: README.md
+  blob_sha: 82406924b8e4121e7fbf691c805c7e0871d17147
+  retrieved: true
+- type: manifest
+  path: src/clickonce/native/CMakeLists.txt
+  blob_sha: fb007ca64fd8327942e421736f2e5c62f42f33a9
+  retrieved: true
+- type: manifest
+  path: src/clickonce/native/projects/CMakeLists.txt
+  blob_sha: e94384e7b6100b88bdffa36f94a077933187da98
+  retrieved: true
+- type: manifest
+  path: src/clickonce/native/projects/NetCoreCheck/CMakeLists.txt
+  blob_sha: d8a3d1bb0a7eb93c53ecbe6ffc583fdc235c34a7
+  retrieved: true
+- type: manifest
+  path: src/clickonce/native/projects/NetCoreCheck/CA/CMakeLists.txt
+  blob_sha: 2c251c971a4c75739f6fdaf42f271d895d395f4a
+  retrieved: true
+- type: manifest
+  path: src/clickonce/native/projects/NetCoreCheck/EXE/CMakeLists.txt
+  blob_sha: 944834ab64b1fce5a6b41994b374ebbe366b2aaa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 368291
+    Shell: 195498
+    PowerShell: 155487
+    CMake: 83219
+    C++: 47818
+    C: 42425
+    Python: 17004
+    Batchfile: 10540
+    Awk: 888
+- type: Git tree
+  status: captured
+  sha: 9eae3d731401a7c76509cfd4e131218e88e454b6
+  truncated: false
+- type: source_file
+  path: src/clickonce/launcher/Constants.cs
+  blob_sha: 68bfd3b24a5ad9023bdd3044940c6c1b965bb90f
+  retrieved: true
+- type: source_file
+  path: src/clickonce/launcher/HostFinder.cs
+  blob_sha: 10fe45a2ffd338d41a308b2a56f5c93ae25f051c
+  retrieved: true
+- type: source_file
+  path: src/clickonce/launcher/LauncherException.cs
+  blob_sha: a2d2384640a94e6f3eaab9259ea20cd2f32c75e9
+  retrieved: true
+- type: source_file
+  path: src/clickonce/launcher/Logger.cs
+  blob_sha: d196997eda6d0e5f91a278ac04c16090ef833eca
+  retrieved: true
