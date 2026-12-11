@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:36:34+00:00'
+evidence_fingerprint: f96508b53004ec33141bd064ed8c83fb2c05926f6e4a88bb8eac4bd78628c78f
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/dotNext
+  repository_id: 161804617
+  url: https://github.com/dotnet/dotNext
+  description: Next generation API for .NET
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-06T09:20:34Z'
+  stars: 1970
+  readme_url: https://github.com/dotnet/dotNext/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f282893fa749de349220308192fd82a113a65100
+  manifest_paths: []
+  source_files_inspected:
+  - src/cluster/DotNext.AspNetCore.Cluster/Assembly.cs
+  - src/cluster/DotNext.AspNetCore.Cluster/ExceptionMessages.cs
+  - src/cluster/DotNext.AspNetCore.Cluster/Net/Cluster/Consensus/Raft/ClusterMemberConfiguration.cs
+  - src/cluster/DotNext.AspNetCore.Cluster/Net/Cluster/Consensus/Raft/Http/AppendEntriesMessage.cs
+  repository_tree:
+    status: captured
+    sha: 943bf7280c75bf2efe2ec21ea52acb3ad8a6d084
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: .NEXT ====
+  why_used: Next generation API for .NET
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cluster/DotNext.AspNetCore.Cluster/Assembly.cs,
+    src/cluster/DotNext.AspNetCore.Cluster/ExceptionMessages.cs, src/cluster/DotNext.AspNetCore.Cluster/Net/Cluster/Consensus/Raft/ClusterMemberConfiguration.cs,
+    src/cluster/DotNext.AspNetCore.Cluster/Net/Cluster/Consensus/Raft/Http/AppendEntriesMessage.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Release & Support Policy: The libraries are versioned according to Semantic Versioning 2.0.'
+  - 'Release & Support Policy: | Version | .NET compatibility | Support Level |'
+  - 'Release & Support Policy: | ---- | ---- | ---- |'
+  - 'Release & Support Policy: | 0.x | .NET Standard 2.0 | :x: |'
+  - 'Release & Support Policy: | 1.x | .NET Standard 2.0 | :x: |'
+  - 'Release & Support Policy: | 2.x | .NET Standard 2.1 | :x: |'
+  - 'Release & Support Policy: | 3.x | .NET Standard 2.1, .NET 5 | :x: |'
+  - 'Release & Support Policy: | 4.x | .NET 6 | :x: |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/dotNext/blob/master/README.md
+  path: README.md
+  blob_sha: f282893fa749de349220308192fd82a113a65100
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 6346045
+- type: Git tree
+  status: captured
+  sha: 943bf7280c75bf2efe2ec21ea52acb3ad8a6d084
+  truncated: false
+- type: source_file
+  path: src/cluster/DotNext.AspNetCore.Cluster/Assembly.cs
+  blob_sha: fca82b2821d6a026a7115b584805aefc3cfb40aa
+  retrieved: true
+- type: source_file
+  path: src/cluster/DotNext.AspNetCore.Cluster/ExceptionMessages.cs
+  blob_sha: 32c64d1e596b72ce3275d0a7845af9d88a7cb75c
+  retrieved: true
+- type: source_file
+  path: src/cluster/DotNext.AspNetCore.Cluster/Net/Cluster/Consensus/Raft/ClusterMemberConfiguration.cs
+  blob_sha: bd66952cd6b28900a55ddcdc81a36770a2244068
+  retrieved: true
+- type: source_file
+  path: src/cluster/DotNext.AspNetCore.Cluster/Net/Cluster/Consensus/Raft/Http/AppendEntriesMessage.cs
+  blob_sha: 2fce3652e0baa43cc5c2e2ee3be36a1e2c376db0
+  retrieved: true

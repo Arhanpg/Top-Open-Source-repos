@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T07:08:31+00:00
+- Captured: 2026-12-11T07:21:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 136
-- Forks at capture: 44
-- Last updated: 2026-11-03T16:39:27Z
-- Last pushed: 2026-11-25T07:54:45Z
+- Stars at capture: 137
+- Forks at capture: 45
+- Last updated: 2026-12-02T04:02:33Z
+- Last pushed: 2026-12-02T07:54:56Z
 - Topics: azure-data-factory, azure-synapse, data-factory, fabric, functional-tests, microsoft-fabric, test, testing-framework, unit-tests
 
 ## Required manual review

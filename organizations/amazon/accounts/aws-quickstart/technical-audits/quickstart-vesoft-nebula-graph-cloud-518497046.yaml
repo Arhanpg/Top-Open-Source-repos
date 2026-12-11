@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:11:15+00:00'
+evidence_fingerprint: 5edb2eb37cc554f1206253d6b3247807e0a438eb2abefcdd305909f2e5c5196d
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-vesoft-nebula-graph-cloud
+  repository_id: 518497046
+  url: https://github.com/aws-quickstart/quickstart-vesoft-nebula-graph-cloud
+  description: NebulaGraph Database on AWS—Partner Solution.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:47:28Z'
+  stars: 1
+  readme_url: https://github.com/aws-quickstart/quickstart-vesoft-nebula-graph-cloud/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 61a065d3b97f173bc7afc737079ee2325d41baf9
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - scripts/analytics-install.sh
+  - scripts/dashboard-install.sh
+  - scripts/exchange-install.sh
+  - scripts/explorer-install.sh
+  repository_tree:
+    status: captured
+    sha: 72622476b9adb12e5d658f35a9e0f7e70347ef62
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: NebulaGraph Database on AWS—Partner Solution.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/analytics-install.sh,
+    scripts/dashboard-install.sh, scripts/exchange-install.sh, scripts/explorer-install.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-vesoft-nebula-graph-cloud/blob/main/README.md
+  path: README.md
+  blob_sha: 61a065d3b97f173bc7afc737079ee2325d41baf9
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 6438f348585ca73325180b996901ee0023426456
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 42961
+    Python: 7752
+    Makefile: 2619
+- type: Git tree
+  status: captured
+  sha: 72622476b9adb12e5d658f35a9e0f7e70347ef62
+  truncated: false
+- type: source_file
+  path: scripts/analytics-install.sh
+  blob_sha: 6d347f68dbf8af3605d8f0b2cdf960a174f0f0dd
+  retrieved: true
+- type: source_file
+  path: scripts/dashboard-install.sh
+  blob_sha: a27a65bee64bbcdb6c06a7a216da8b9c884256c7
+  retrieved: true
+- type: source_file
+  path: scripts/exchange-install.sh
+  blob_sha: 4e348d55d2240762670835844d797f79ac7a5e37
+  retrieved: true
+- type: source_file
+  path: scripts/explorer-install.sh
+  blob_sha: e0a1e2be9ea3ad56b3dcb3ca0f1b157f7708c566
+  retrieved: true

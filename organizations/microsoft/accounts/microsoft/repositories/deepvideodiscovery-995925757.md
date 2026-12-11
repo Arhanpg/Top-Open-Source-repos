@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T08:18:55+00:00
+- Captured: 2026-12-11T07:26:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 430
-- Forks at capture: 21
-- Last updated: 2026-11-25T08:24:56Z
-- Last pushed: 2025-11-03T07:42:09Z
+- Stars at capture: 429
+- Forks at capture: 22
+- Last updated: 2026-11-29T16:42:50Z
+- Last pushed: 2026-12-03T09:03:56Z
 - Topics: agent, deepresearch, video-processing, video-understanding
 
 ## Required manual review

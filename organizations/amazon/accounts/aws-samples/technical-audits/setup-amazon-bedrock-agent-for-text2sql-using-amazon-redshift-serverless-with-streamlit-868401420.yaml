@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-08T08:02:07+00:00'
-evidence_fingerprint: 52d7cf56f5e34ef92c16531750145c562485412cae3fe1c61605e57f95ce96a8
+generated_at: '2026-12-11T11:26:39+00:00'
+evidence_fingerprint: a1c0d19b8497f87f3eb546dd6e50552b600cedd6d17bf0c669e4abc4285dd098
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -42,7 +42,9 @@ analysis:
     operations, and a Streamlit frontend for user interaction. The system is deployed using AWS CloudFormation.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
     frameworks_and_libraries: []
     dependencies:
     - Pillow
@@ -75,7 +77,9 @@ evidence_sources:
   blob_sha: 78ef3ffc7482fea9350162a66c86df135416a70f
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 25321
+    Shell: 635
 - type: Git tree
   status: captured
   sha: c8e889c4df1cd485e466388c1873fd39cffc3b9c

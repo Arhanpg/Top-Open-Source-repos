@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:11:55+00:00'
+evidence_fingerprint: b8cccb886ccbf838fe465136e620598684fd96dee7cb2578fccf42d58bec985f
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-configuration
+  repository_id: 1062815729
+  url: https://github.com/apple/swift-configuration
+  description: API package for reading configuration.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T08:31:01Z'
+  stars: 830
+  readme_url: https://github.com/apple/swift-configuration/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5325284e303ed6f0a7cdc9ae02b501208e840ed8
+  manifest_paths:
+  - Examples/reloading-example/Dockerfile
+  source_files_inspected:
+  - Benchmarks/Package.swift
+  - Benchmarks/Sources/Benchmarks.swift
+  - Package.swift
+  - Scripts/generate_boilerplate_files_with_gyb.sh
+  repository_tree:
+    status: captured
+    sha: 49758e834d58087cde2bf747f46658d43779a248
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Swift library for reading configuration in applications and libraries.
+  why_used: API package for reading configuration.
+  core_features:
+  - name: '3 access patterns: synchronous, asynchronous, and watching'
+    description: '3 access patterns: synchronous, asynchronous, and watching'
+    evidence:
+    - README.md#Key features
+  - name: Provider hierarchy
+    description: Provider hierarchy
+    evidence:
+    - README.md#Key features
+  - name: Hot reloading/watching value updates
+    description: Hot reloading/watching value updates
+    evidence:
+    - README.md#Key features
+  - name: Namespacing and scoped readers
+    description: Namespacing and scoped readers
+    evidence:
+    - README.md#Key features
+  - name: Debugging and troubleshooting
+    description: Debugging and troubleshooting
+    evidence:
+    - README.md#Key features
+  - name: Redaction of secrets
+    description: Redaction of secrets
+    evidence:
+    - README.md#Key features
+  - name: Consistent snapshots
+    description: Consistent snapshots
+    evidence:
+    - README.md#Key features
+  - name: Custom key syntax
+    description: Custom key syntax
+    evidence:
+    - README.md#Key features
+  technology_stack:
+    languages:
+    - Swift
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Benchmarks/Package.swift,
+    Benchmarks/Sources/Benchmarks.swift, Package.swift, Scripts/generate_boilerplate_files_with_gyb.sh'
+  setup_and_usage:
+  - 'Quick start: Add the dependency to your Package.swift:'
+  - 'Quick start: .package(url: "https://github.com/apple/swift-configuration", from: "1.0.0")'
+  - 'Quick start: Add the library dependency to your target:'
+  - 'Quick start: .product(name: "Configuration", package: "swift-configuration")'
+  - 'Quick start: Import and use in your code:'
+  - 'Quick start: let config = ConfigReader(provider: EnvironmentVariablesProvider())'
+  - 'Quick start: let httpTimeout = config.int(forKey: "http.timeout", default: 60)'
+  - 'Quick start: print("The HTTP timeout is: \(httpTimeout)")'
+  limitations:
+  - 'Supported platforms and minimum versions: The library is supported on Apple platforms, Linux, Windows, and
+    Android.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-configuration/blob/main/README.md
+  path: README.md
+  blob_sha: 5325284e303ed6f0a7cdc9ae02b501208e840ed8
+  retrieved: true
+- type: manifest
+  path: Examples/reloading-example/Dockerfile
+  blob_sha: 2a31aec22b901a0061fbf433cff49eb2acab3a21
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 1269947
+    Python: 41000
+    Shell: 6771
+- type: Git tree
+  status: captured
+  sha: 49758e834d58087cde2bf747f46658d43779a248
+  truncated: false
+- type: source_file
+  path: Benchmarks/Package.swift
+  blob_sha: c40d2011ee0f91b5385a7a7882ad7308af24b237
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Sources/Benchmarks.swift
+  blob_sha: 89ef2432b3440b196eac2a1d64efcd593f2b90d3
+  retrieved: true
+- type: source_file
+  path: Package.swift
+  blob_sha: 591d0c83a4d0851ee9c01734c6c1b12b09dadd42
+  retrieved: true
+- type: source_file
+  path: Scripts/generate_boilerplate_files_with_gyb.sh
+  blob_sha: 7083fd76f6e74bfb2d743b8f4906bebf009b9a35
+  retrieved: true

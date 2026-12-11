@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-05T15:10:06+00:00'
-evidence_fingerprint: 7060f365e88a7081251fa42a7e5b436976f8db5ee7f67ed81fec827d6ae37647
+generated_at: '2026-12-11T11:12:03+00:00'
+evidence_fingerprint: 965acf7c38e13546aa904725dc0cb6b84d1a7e39efaa9f69e401a60c25671990
 repository_metadata:
   company: Apple
   account: swiftlang
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-10-27T17:11:36Z'
+  pushed_at: '2026-12-02T01:36:07Z'
   stars: 0
   readme_url: https://github.com/swiftlang/swift-toolchain-cas-plugin/blob/main/README.md
   readme_path: README.md
@@ -37,7 +37,11 @@ analysis:
     service implementing a gRPC API (see Sources/CompilationCacheServiceModel).
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Swift
+    - C++
+    - C
+    - Shell
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -60,7 +64,11 @@ evidence_sources:
   blob_sha: 2a8a471d8d867bc16482baec9fd4c742b0e916ee
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Swift: 359606
+    C++: 27132
+    C: 22376
+    Shell: 1802
 - type: Git tree
   status: captured
   sha: 8fa43b3ab05422f60c84dfc3eab589ec3d8a7aa1

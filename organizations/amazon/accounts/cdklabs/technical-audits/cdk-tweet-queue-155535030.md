@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T01:58:09+00:00
+- Generated: 2026-12-11T11:33:12+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: lib/index.ts, lib/poller/index.ts, lib/__tests__/integ-test.ts, lib/__tests__/tweet-queue.test.ts
 - Git tree state: captured
-- Evidence fingerprint: b9cd7a27ce56a4ea0d30432af9f40fa3ea69979ca2e62b4cc7823a96b4dab991
+- Evidence fingerprint: f17fa234e3d8ec0f493ac187aa2abc3d9fb056e5cf26392c9f7f9a045d0cc353
 
 ## Unverified / unknown
 

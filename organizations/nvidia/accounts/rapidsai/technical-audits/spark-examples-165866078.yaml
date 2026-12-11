@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:15:55+00:00'
+evidence_fingerprint: 14254ae57df1cfb069fb7e796f81a3be57b609105d4fcbea0b92f1cf4becff21
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/spark-examples
+  repository_id: 165866078
+  url: https://github.com/rapidsai/spark-examples
+  description: '[ARCHIVED] Moved to github.com/NVIDIA/spark-xgboost-examples'
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-07-15T14:38:42Z'
+  stars: 72
+  readme_url: https://github.com/rapidsai/spark-examples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a1fabedfdda85d511d13f13928c2c910c787c231
+  manifest_paths:
+  - Dockerfile
+  - examples/apps/scala/pom.xml
+  source_files_inspected:
+  - getting-started-guides/csp/gcp/spark-gpu/internal/install-gpu-driver-debian.sh
+  - getting-started-guides/csp/gcp/spark-gpu/internal/install-gpu-driver-ubuntu.sh
+  - getting-started-guides/csp/gcp/spark-gpu/rapids.sh
+  repository_tree:
+    status: captured
+    sha: 92a73f8df24a4692e467c31a8693af81832fe8e6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo provides docs and example applications that demonstrate the RAPIDS.ai GPU-accelerated XGBoost-Spark
+    project.
+  why_used: '[ARCHIVED] Moved to github.com/NVIDIA/spark-xgboost-examples'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cudf
+    - maven-assembly-plugin
+    - maven-scala-plugin
+    - sample_xgboost_apps
+    - scala-library
+    - scalatest-maven-plugin
+    - scalatest_${scala.binary.version}
+    - spark-mllib_${scala.binary.version}
+    - spark-sql_${scala.binary.version}
+    - xgboost4j-spark_2.x
+    - xgboost4j_2.x
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: getting-started-guides/csp/gcp/spark-gpu/internal/install-gpu-driver-debian.sh,
+    getting-started-guides/csp/gcp/spark-gpu/internal/install-gpu-driver-ubuntu.sh, getting-started-guides/csp/gcp/spark-gpu/rapids.sh'
+  setup_and_usage:
+  - 'Getting Started Guides: Try one of the Getting Started guides below. Please note that they target the Mortgage
+    dataset as written, but with a few changes to EXAMPLE_CLASS, trainDataPath, and evalDataPath, they can be easily
+    adapted to the Taxi or Agaricus datasets.'
+  - 'Getting Started Guides: You can get a small size datasets for each example in the datasets folder. These datasets
+    are only provided for convenience. In order to test for performance, please prepare a larger dataset by following
+    Preparing Datasets. We also provide a larger dataset: Morgage Dataset (1 GB uncompressed), which is used in
+    the guides below.'
+  - 'Getting Started Guides: - Building applications'
+  - 'Getting Started Guides: - Getting started on on-prem clusters'
+  - 'Getting Started Guides: - Standalone cluster for Scala'
+  - 'Getting Started Guides: - Standalone cluster for Python'
+  - 'Getting Started Guides: - Getting started on cloud service providers'
+  - 'Getting Started Guides: - Google Cloud Platform'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/spark-examples/blob/master/README.md
+  path: README.md
+  blob_sha: a1fabedfdda85d511d13f13928c2c910c787c231
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 17e596ca2cf65fbf01438a914dbeff33c1ef13fa
+  retrieved: true
+- type: manifest
+  path: examples/apps/scala/pom.xml
+  blob_sha: ed34557d7cf4d775ee5ac79be67576e3300da198
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 69754
+    Shell: 5298
+    Dockerfile: 2782
+- type: Git tree
+  status: captured
+  sha: 92a73f8df24a4692e467c31a8693af81832fe8e6
+  truncated: false
+- type: source_file
+  path: getting-started-guides/csp/gcp/spark-gpu/internal/install-gpu-driver-debian.sh
+  blob_sha: 371171ebe2c0ef10910df951abf822ff75cb55f4
+  retrieved: true
+- type: source_file
+  path: getting-started-guides/csp/gcp/spark-gpu/internal/install-gpu-driver-ubuntu.sh
+  blob_sha: a04a660bca428b4414fb72682a23d033afad5830
+  retrieved: true
+- type: source_file
+  path: getting-started-guides/csp/gcp/spark-gpu/rapids.sh
+  blob_sha: 491aa601bb2281a23d4e9e3354d231c654771c7d
+  retrieved: true

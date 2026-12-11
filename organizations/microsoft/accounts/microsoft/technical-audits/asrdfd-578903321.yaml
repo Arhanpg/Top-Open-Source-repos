@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-05T15:17:58+00:00'
-evidence_fingerprint: 0b5824571d7c9bebea8f04c6eb08746391f370e9e12448c299471491421f97a9
+generated_at: '2026-12-11T11:21:35+00:00'
+evidence_fingerprint: 2b718351784268d2650904e724b1845e2922e1f35f8f82459893c3956e003238
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -40,7 +40,10 @@ analysis:
     block tracking functionality used in Microsoft's Azure Site Recovery (ASR) product.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - C
+    - Makefile
+    - Shell
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -67,7 +70,10 @@ evidence_sources:
   blob_sha: 3ca286af6ca943ec4c8e023a93eced3103a94aea
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C: 1579752
+    Makefile: 11977
+    Shell: 717
 - type: Git tree
   status: captured
   sha: 036c690b02845f0b24d9122f6dce098596e665cd

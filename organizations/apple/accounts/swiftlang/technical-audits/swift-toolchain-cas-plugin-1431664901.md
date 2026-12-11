@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:10:06+00:00
+- Generated: 2026-12-11T11:12:03+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Swift, C++, C, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: ThirdParty/libb2/src/blake2-config.h, ThirdParty/libb2/src/blake2-impl.h, ThirdParty/libb2/src/blake2.h, ThirdParty/libb2/src/blake2b-load-sse2.h
 - Git tree state: captured
-- Evidence fingerprint: 7060f365e88a7081251fa42a7e5b436976f8db5ee7f67ed81fec827d6ae37647
+- Evidence fingerprint: 965acf7c38e13546aa904725dc0cb6b84d1a7e39efaa9f69e401a60c25671990
 
 ## Unverified / unknown
 

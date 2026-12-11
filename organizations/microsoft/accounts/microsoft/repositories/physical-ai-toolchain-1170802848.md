@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T23:49:41+00:00
+- Captured: 2026-12-11T10:05:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,16 +86,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 8,163,252 |
+| Python | 9,144,119 |
 | TypeScript | 2,762,631 |
-| PowerShell | 1,903,417 |
-| Shell | 1,459,424 |
-| HCL | 562,581 |
-| JavaScript | 439,846 |
-| Dockerfile | 23,139 |
+| PowerShell | 1,931,115 |
+| Shell | 1,657,175 |
+| HCL | 590,421 |
+| JavaScript | 440,347 |
+| Dockerfile | 26,433 |
 | Bicep | 19,857 |
-| Go Template | 17,120 |
-| Go | 9,670 |
+| Go Template | 19,770 |
+| Go | 9,822 |
 | CSS | 5,557 |
 | Mermaid | 4,736 |
 | HTML | 675 |
@@ -108,7 +108,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - pyproject.toml (capture: captured)
 - .devcontainer/Dockerfile (capture: captured)
 - data-pipeline/pyproject.toml (capture: captured) — dependency clues: pydantic
-- evaluation/pyproject.toml (capture: captured) — dependency clues: azure-ai-ml, azure-core, azure-identity, azure-storage-blob, diffusers, gymnasium, lerobot, marshmallow, matplotlib, mlflow-skinny, numpy, onnx, onnxruntime-gpu, onnxscript, packaging, psutil, pynvml, pyperclip, tensordict, toml
+- evaluation/pyproject.toml (capture: captured) — dependency clues: Pillow, azure-ai-ml, azure-core, azure-identity, azure-storage-blob, diffusers, gymnasium, lerobot, marshmallow, matplotlib, mlflow-skinny, numpy, onnx, onnxruntime-gpu, onnxscript, packaging, psutil, pynvml, pyperclip, tensordict
 - AVOPS/carla-cosmos/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -120,10 +120,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 139
-- Forks at capture: 71
-- Last updated: 2026-11-28T21:33:17Z
-- Last pushed: 2026-11-26T02:57:59Z
+- Stars at capture: 140
+- Forks at capture: 76
+- Last updated: 2026-11-30T10:26:27Z
+- Last pushed: 2026-12-06T08:32:50Z
 - Topics: Not supplied
 
 ## Required manual review

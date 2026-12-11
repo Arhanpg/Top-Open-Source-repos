@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:18:55+00:00'
+evidence_fingerprint: 99d2b54ece815c49f4ccbe8dd868faa96255fe9cb328ba7ef05fbd5b2a148afd
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/spdx-license-builder
+  repository_id: 1089656592
+  url: https://github.com/rapidsai/spdx-license-builder
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-11T01:51:27Z'
+  stars: 1
+  readme_url: https://github.com/rapidsai/spdx-license-builder/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 50a93edaa6678d581735f68cde3b9de165c4c580
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/spdx_license_builder/__main__.py
+  - src/spdx_license_builder/cli.py
+  - src/spdx_license_builder/__init__.py
+  - src/spdx_license_builder/cache.py
+  repository_tree:
+    status: captured
+    sha: 270bec47e65b4a849e2b84721209caab95537f56
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Extract and manage license information from projects using SPDX headers and LICENSE files.
+  why_used: Extract and manage license information from projects using SPDX headers and LICENSE files.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - certifi
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/spdx_license_builder/__main__.py,
+    src/spdx_license_builder/cli.py, src/spdx_license_builder/__init__.py, src/spdx_license_builder/cache.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/spdx-license-builder/blob/main/README.md
+  path: README.md
+  blob_sha: 50a93edaa6678d581735f68cde3b9de165c4c580
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: cbfd75d6186c5734345e7abf47f7e2300a792492
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 313012
+- type: Git tree
+  status: captured
+  sha: 270bec47e65b4a849e2b84721209caab95537f56
+  truncated: false
+- type: source_file
+  path: src/spdx_license_builder/__main__.py
+  blob_sha: 5d5d2cad37c7491862dddc5bbd3febf6ebbc676f
+  retrieved: true
+- type: source_file
+  path: src/spdx_license_builder/cli.py
+  blob_sha: e2a5579f22ee63f41e7b12ce3e5b40044104aa6e
+  retrieved: true
+- type: source_file
+  path: src/spdx_license_builder/__init__.py
+  blob_sha: aee666d286803ac9ebe9bad24e1dfec4b6759df2
+  retrieved: true
+- type: source_file
+  path: src/spdx_license_builder/cache.py
+  blob_sha: 03681fd03286d42451b54228231b1bb71202f875
+  retrieved: true

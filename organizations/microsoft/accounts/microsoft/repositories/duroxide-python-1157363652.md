@@ -6,8 +6,8 @@
 - Repository: [microsoft/duroxide-python](https://github.com/microsoft/duroxide-python)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/duroxide-python/blob/main/README.md)
-- README blob SHA: 45fa6f40cb35e12bd5a82f628a051ec3617a5818
-- README bytes captured: 12099
+- README blob SHA: 6e3f2ce2875bcdee0de14f55b963d3f72524b8f6
+- README bytes captured: 12378
 - README truncated at capture limit: False
 - Repository ID: 1157363652
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T18:30:03+00:00
+- Captured: 2026-12-11T07:41:58+00:00
 
 ### Short excerpt (up to 300 words)
 
-> **Generator-based orchestrations** — yield pip install duroxide Prebuilt pip install maturin pytest Microsoft takes the security
+> **Generator-based orchestrations** — yield pip install duroxide Starting pip install maturin pytest Microsoft takes the security
 
 ### README headings
 
@@ -72,7 +72,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Getting started and usage: Installation
 
-> pip install duroxide Prebuilt
+> pip install duroxide Starting
 
 ### Technology and requirements: Install build tools and test dependencies
 
@@ -88,7 +88,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 289,789 |
+| Python | 294,655 |
 | Rust | 106,088 |
 | PowerShell | 2,482 |
 | Shell | 2,274 |
@@ -110,9 +110,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 33
-- Forks at capture: 20
+- Forks at capture: 21
 - Last updated: 2026-11-09T20:16:43Z
-- Last pushed: 2026-11-25T01:01:59Z
+- Last pushed: 2026-12-04T11:48:01Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-12-10T13:22:24+00:00
+Updated: 2026-12-11T11:36:59+00:00
 
 ## Status counts
 
-- evidence_only: 121
+- evidence_only: 130
 - insufficient_evidence: 1
 - manual_reviewed: 7
 
@@ -138,6 +138,15 @@ Updated: 2026-12-10T13:22:24+00:00
 | swift-collections-339202510 | evidence_only | [swift-collections-339202510.md](swift-collections-339202510.md) | [swift-collections-339202510.yaml](swift-collections-339202510.yaml) |
 | swift-collections-benchmark-349577257 | evidence_only | [swift-collections-benchmark-349577257.md](swift-collections-benchmark-349577257.md) | [swift-collections-benchmark-349577257.yaml](swift-collections-benchmark-349577257.yaml) |
 | swift-compiler-rt-50524437 | evidence_only | [swift-compiler-rt-50524437.md](swift-compiler-rt-50524437.md) | [swift-compiler-rt-50524437.yaml](swift-compiler-rt-50524437.yaml) |
+| swift-configuration-1062815729 | evidence_only | [swift-configuration-1062815729.md](swift-configuration-1062815729.md) | [swift-configuration-1062815729.yaml](swift-configuration-1062815729.yaml) |
+| swift-container-plugin-853023965 | evidence_only | [swift-container-plugin-853023965.md](swift-container-plugin-853023965.md) | [swift-container-plugin-853023965.yaml](swift-container-plugin-853023965.yaml) |
+| swift-crypto-198488246 | evidence_only | [swift-crypto-198488246.md](swift-crypto-198488246.md) | [swift-crypto-198488246.yaml](swift-crypto-198488246.yaml) |
+| swift-distributed-actors-198488210 | evidence_only | [swift-distributed-actors-198488210.md](swift-distributed-actors-198488210.md) | [swift-distributed-actors-198488210.yaml](swift-distributed-actors-198488210.yaml) |
+| swift-distributed-tracing-298375779 | evidence_only | [swift-distributed-tracing-298375779.md](swift-distributed-tracing-298375779.md) | [swift-distributed-tracing-298375779.yaml](swift-distributed-tracing-298375779.yaml) |
+| swift-distributed-tracing-baggage-core-298376073 | evidence_only | [swift-distributed-tracing-baggage-core-298376073.md](swift-distributed-tracing-baggage-core-298376073.md) | [swift-distributed-tracing-baggage-core-298376073.yaml](swift-distributed-tracing-baggage-core-298376073.yaml) |
+| swift-distributed-tracing-extras-303914465 | evidence_only | [swift-distributed-tracing-extras-303914465.md](swift-distributed-tracing-extras-303914465.md) | [swift-distributed-tracing-extras-303914465.yaml](swift-distributed-tracing-extras-303914465.yaml) |
+| swift-homomorphic-encryption-816358583 | evidence_only | [swift-homomorphic-encryption-816358583.md](swift-homomorphic-encryption-816358583.md) | [swift-homomorphic-encryption-816358583.yaml](swift-homomorphic-encryption-816358583.yaml) |
+| swift-homomorphic-encryption-protobuf-816361380 | evidence_only | [swift-homomorphic-encryption-protobuf-816361380.md](swift-homomorphic-encryption-protobuf-816361380.md) | [swift-homomorphic-encryption-protobuf-816361380.yaml](swift-homomorphic-encryption-protobuf-816361380.yaml) |
 | swiftusd-1027849444 | evidence_only | [swiftusd-1027849444.md](swiftusd-1027849444.md) | [swiftusd-1027849444.yaml](swiftusd-1027849444.yaml) |
 | swiftusd-ast-answerer-1027849920 | evidence_only | [swiftusd-ast-answerer-1027849920.md](swiftusd-ast-answerer-1027849920.md) | [swiftusd-ast-answerer-1027849920.yaml](swiftusd-ast-answerer-1027849920.yaml) |
 | swiftusd-tests-1027849686 | evidence_only | [swiftusd-tests-1027849686.md](swiftusd-tests-1027849686.md) | [swiftusd-tests-1027849686.yaml](swiftusd-tests-1027849686.yaml) |

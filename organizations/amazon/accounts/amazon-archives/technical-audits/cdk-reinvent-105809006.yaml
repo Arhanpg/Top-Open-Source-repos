@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:19:51+00:00'
+evidence_fingerprint: 8f45eaffaee293eabd6af7deded43e595052540dd6277cfba133430f8d8fca04
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/cdk-reinvent
+  repository_id: 105809006
+  url: https://github.com/amazon-archives/cdk-reinvent
+  description: AWS re:Invent 2018 DEV372 "Infrastructure is Code" demo
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-09-08T15:54:07Z'
+  stars: 15
+  readme_url: https://github.com/amazon-archives/cdk-reinvent/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1aeb9c78a2b1ef4fce670ca3a1a267cb64b41b92
+  manifest_paths:
+  - hello-cdk/package.json
+  source_files_inspected:
+  - hello-cdk/lambda/index.ts
+  - hello-cdk/lib/queue-recorder.ts
+  - hello-cdk/bin/hello-cdk.ts
+  repository_tree:
+    status: captured
+    sha: a58ac1946302bee7a52b1317a88c0e2e14c11311
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**ARCHIVED: This repository is no longer maintained. You may still follow the instructions in this README
+    to try out the CDK.**'
+  why_used: AWS re:Invent 2018 DEV372 "Infrastructure is Code" demo
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-dynamodb'
+    - '@aws-cdk/aws-lambda'
+    - '@aws-cdk/aws-lambda-event-sources'
+    - '@aws-cdk/aws-sns'
+    - '@aws-cdk/aws-sqs'
+    - '@aws-cdk/cdk'
+    - '@types/node'
+    - aws-cdk
+    - cdk-tweet-queue
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hello-cdk/lambda/index.ts,
+    hello-cdk/lib/queue-recorder.ts, hello-cdk/bin/hello-cdk.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/cdk-reinvent/blob/master/README.md
+  path: README.md
+  blob_sha: 1aeb9c78a2b1ef4fce670ca3a1a267cb64b41b92
+  retrieved: true
+- type: manifest
+  path: hello-cdk/package.json
+  blob_sha: 6ca10c405c8bb517160d99ad6c1af334aaa185b2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1439
+    JavaScript: 837
+- type: Git tree
+  status: captured
+  sha: a58ac1946302bee7a52b1317a88c0e2e14c11311
+  truncated: false
+- type: source_file
+  path: hello-cdk/lambda/index.ts
+  blob_sha: d8be70e545e3942af44155aa2d6c92b6c697b5a4
+  retrieved: true
+- type: source_file
+  path: hello-cdk/lib/queue-recorder.ts
+  blob_sha: 17ba474df7c7b1ce6341988ac25359f18a535c0a
+  retrieved: true
+- type: source_file
+  path: hello-cdk/bin/hello-cdk.ts
+  blob_sha: a74684b106a8e354cfa024f6a49356d9f950e954
+  retrieved: true

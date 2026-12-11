@@ -6,8 +6,8 @@
 - Repository: [microsoft/entra-apps-identifier-uri-protection](https://github.com/microsoft/entra-apps-identifier-uri-protection)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/entra-apps-identifier-uri-protection/blob/main/README.md)
-- README blob SHA: 0e19f27d97b3eb6c2e7b656774600b5c7ef893a4
-- README bytes captured: 11309
+- README blob SHA: 86ab040fef4f79357610b224de27b964eddd9a99
+- README bytes captured: 4611
 - README truncated at capture limit: False
 - Repository ID: 994826015
 - Evidence state: evidence captured; manual review pending
@@ -23,15 +23,15 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:03:29+00:00
+- Captured: 2026-12-11T07:49:10+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Microsoft Entra ID has To follow this article,
+> ai-usage: ai-assisted Review the app management
 
 ### README headings
 
-- Secure your tenant from insecure identifier URI configurations on Entra applications
+- Identifier URI protection scripts (obsolete)
 - Mitigation overview
 - Prerequisites
 - Check if the protection is enabled
@@ -42,20 +42,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - How to grant exemptions
 - Grant an app an exemption
 - Grant a user, service, or process an exemption
-- Additional prerequisites
-- Grant the exemption
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: Mitigation overview
+### Project overview: Introduction
 
-> Microsoft Entra ID has
+> ai-usage: ai-assisted
 
 ### Technology and requirements: Prerequisites
 
-> To follow this article,
+> Review the app management
 
 ## GitHub language statistics
 
@@ -81,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Unknown
 - Stars at capture: 11
-- Forks at capture: 3
+- Forks at capture: 4
 - Last updated: 2026-11-06T17:17:18Z
-- Last pushed: 2025-07-23T22:11:06Z
+- Last pushed: 2026-12-05T21:48:40Z
 - Topics: Not supplied
 
 ## Required manual review

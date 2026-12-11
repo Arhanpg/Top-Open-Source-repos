@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:53:52+00:00
+- Generated: 2026-12-11T11:20:32+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript, TypeScript, Python, CSS, Shell, Dockerfile, HTML
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-amplify/auth-construct, @aws-crypto/sha256-js, @aws-sdk/client-bedrock, @aws-sdk/client-bedrock-runtime, @aws-sdk/client-cognito-identity, @aws-sdk/client-ssm, @aws-sdk/credential-provider-node, @aws-sdk/types, @langchain/community, @types/jest, @types/js-yaml, @types/node, PyYAML, SQLAlchemy, aiohttp, aiosignal, annotated-types, anyio, async-timeout, attrs, aws-cdk, aws-cdk-lib, aws-jwt-verify, aws-sdk, boto3, botocore, cachetools, certifi, charset-normalizer, click, constructs, dataclasses-json, decorator, deprecation, esbuild, exceptiongroup, frozenlist, greenlet, idna, jest, jmespath, js-yaml, jsonpatch, jsonpointer, jsonwebtoken, lancedb, langchain, langsmith, marshmallow, multidict, mypy-extensions, numpy, packaging, pyarrow, pydantic, pydantic_core, pylance, pypdf, python-dateutil, ratelimiter, requests, retry, s3transfer, semver, six, sniffio, source-map-support, tenacity, tqdm, ts-jest, ts-node, typescript, typing-inspect, typing_extensions, urllib3, vectordb, yarl
 - Build/package tools: Docker build configuration, npm-compatible manifest, pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, lambda/document-processor/Dockerfile, lambda/document-processor/requirements.txt, lambda/inference/Dockerfile, lambda/inference/package.json, lambda/websocket-authorizer/package.json
 - Sampled source files: lambda/document-processor/app.py, lib/serverless-rag-on-aws-stack.ts, lib/utils.ts, resources/ui/src/App-configured.jsx
 - Git tree state: captured
-- Evidence fingerprint: 0943dc79961a7b1a9b0a3e714baec65156faeca8509ca00352201302ba8ca72a
+- Evidence fingerprint: cc6914fa89565c266c100debebe0ad38f4ec84c34f33704960e09f9fe8dd5818
 
 ## Unverified / unknown
 

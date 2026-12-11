@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:10:43+00:00'
+evidence_fingerprint: dddc8902e76ea87618644c4be7de84efcdb0a160ed4f5b033668a0b9492db664
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/awscli-cookbook
+  repository_id: 26977431
+  url: https://github.com/amazon-archives/awscli-cookbook
+  description: 'ARCHIVED: Installs the AWS Command Line Interface tools and provides a set of LWRPs for use within
+    chef cookbooks.'
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-03-27T23:18:20Z'
+  stars: 39
+  readme_url: https://github.com/amazon-archives/awscli-cookbook/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 823ffa7952d6ac6018af0dbf66e2702977cfef7f
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - attributes/default.rb
+  - libraries/matchers.rb
+  - metadata.rb
+  - providers/s3_file.rb
+  repository_tree:
+    status: captured
+    sha: 68269c61427e7ac2e64098a9463bac4dcab7540a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*** DEPRECATED *** =================='
+  why_used: 'ARCHIVED: Installs the AWS Command Line Interface tools and provides a set of LWRPs for use within
+    chef cookbooks.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: attributes/default.rb,
+    libraries/matchers.rb, metadata.rb, providers/s3_file.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/awscli-cookbook/blob/master/README.md
+  path: README.md
+  blob_sha: 823ffa7952d6ac6018af0dbf66e2702977cfef7f
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 27e9075a160e2c47a2f1f84f3d03313f96bb21c4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 18729
+- type: Git tree
+  status: captured
+  sha: 68269c61427e7ac2e64098a9463bac4dcab7540a
+  truncated: false
+- type: source_file
+  path: attributes/default.rb
+  blob_sha: 9731bb5256d99903d831e6aea0ace75b40a37b3a
+  retrieved: true
+- type: source_file
+  path: libraries/matchers.rb
+  blob_sha: b50719b8aacd3f7970a3ebb3fe5b684a22d9f0e3
+  retrieved: true
+- type: source_file
+  path: metadata.rb
+  blob_sha: 267eef96b11a949e48c6514451f2178bb4bba85c
+  retrieved: true
+- type: source_file
+  path: providers/s3_file.rb
+  blob_sha: 2007a9da92d6c782ce4ff1d0866f815c5e92c30d
+  retrieved: true

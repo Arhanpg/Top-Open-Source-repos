@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-10T13:22:25+00:00
+Updated: 2026-12-11T11:37:01+00:00
 
 ## Status counts
 
-- evidence_only: 137
+- evidence_only: 146
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -15,6 +15,11 @@ Updated: 2026-12-10T13:22:25+00:00
 | advertising-407287681 | evidence_only | [advertising-407287681.md](advertising-407287681.md) | [advertising-407287681.yaml](advertising-407287681.yaml) |
 | advertising-docs-101114335 | evidence_only | [advertising-docs-101114335.md](advertising-docs-101114335.md) | [advertising-docs-101114335.yaml](advertising-docs-101114335.yaml) |
 | agent-skills-1142983380 | evidence_only | [agent-skills-1142983380.md](agent-skills-1142983380.md) | [agent-skills-1142983380.yaml](agent-skills-1142983380.yaml) |
+| ai-builder-214268860 | evidence_only | [ai-builder-214268860.md](ai-builder-214268860.md) | [ai-builder-214268860.yaml](ai-builder-214268860.yaml) |
+| ai-fundamentals-249556851 | evidence_only | [ai-fundamentals-249556851.md](ai-fundamentals-249556851.md) | [ai-fundamentals-249556851.yaml](ai-fundamentals-249556851.yaml) |
+| altspace-vr-350874977 | evidence_only | [altspace-vr-350874977.md](altspace-vr-350874977.md) | [altspace-vr-350874977.yaml](altspace-vr-350874977.yaml) |
+| anyscale-on-azure-docs-1260577842 | evidence_only | [anyscale-on-azure-docs-1260577842.md](anyscale-on-azure-docs-1260577842.md) | [anyscale-on-azure-docs-1260577842.yaml](anyscale-on-azure-docs-1260577842.yaml) |
+| aog-codesample-230393507 | evidence_only | [aog-codesample-230393507.md](aog-codesample-230393507.md) | [aog-codesample-230393507.yaml](aog-codesample-230393507.yaml) |
 | atadocs-50697836 | evidence_only | [atadocs-50697836.md](atadocs-50697836.md) | [atadocs-50697836.yaml](atadocs-50697836.yaml) |
 | azure-machinelearning-datascience-84980193 | evidence_only | [azure-machinelearning-datascience-84980193.md](azure-machinelearning-datascience-84980193.md) | [azure-machinelearning-datascience-84980193.yaml](azure-machinelearning-datascience-84980193.yaml) |
 | azure-maya-mystery-challenge-1-257689547 | evidence_only | [azure-maya-mystery-challenge-1-257689547.md](azure-maya-mystery-challenge-1-257689547.md) | [azure-maya-mystery-challenge-1-257689547.yaml](azure-maya-mystery-challenge-1-257689547.yaml) |
@@ -152,3 +157,7 @@ Updated: 2026-12-10T13:22:25+00:00
 | vba-docs-130898701 | evidence_only | [vba-docs-130898701.md](vba-docs-130898701.md) | [vba-docs-130898701.yaml](vba-docs-130898701.yaml) |
 | virtualization-documentation-39787532 | evidence_only | [virtualization-documentation-39787532.md](virtualization-documentation-39787532.md) | [virtualization-documentation-39787532.yaml](virtualization-documentation-39787532.yaml) |
 | vpatj-664903038 | evidence_only | [vpatj-664903038.md](vpatj-664903038.md) | [vpatj-664903038.yaml](vpatj-664903038.yaml) |
+| wdac-toolkit-222558613 | evidence_only | [wdac-toolkit-222558613.md](wdac-toolkit-222558613.md) | [wdac-toolkit-222558613.yaml](wdac-toolkit-222558613.yaml) |
+| wsl-54581275 | evidence_only | [wsl-54581275.md](wsl-54581275.md) | [wsl-54581275.yaml](wsl-54581275.yaml) |
+| xandr-docs-959369406 | evidence_only | [xandr-docs-959369406.md](xandr-docs-959369406.md) | [xandr-docs-959369406.yaml](xandr-docs-959369406.yaml) |
+| xboxlive-api-92339726 | evidence_only | [xboxlive-api-92339726.md](xboxlive-api-92339726.md) | [xboxlive-api-92339726.yaml](xboxlive-api-92339726.yaml) |

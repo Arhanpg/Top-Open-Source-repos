@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:35:13+00:00'
+evidence_fingerprint: e77be3973dd9100a011d9af5c04674c678dfe759475a06ff75c51d9ffd760c3f
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/auto-rag-eval
+  repository_id: 803206335
+  url: https://github.com/amazon-science/auto-rag-eval
+  description: Code repo for the ICML 2024 paper "Automated Evaluation of Retrieval-Augmented Language Models with
+    Task-Specific Exam Generation"
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-13T20:50:39Z'
+  stars: 92
+  readme_url: https://github.com/amazon-science/auto-rag-eval/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c3bb3857a7947272f9dc0949347bc27e9aca8c6b
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - auto-rag-eval/__init__.py
+  - auto-rag-eval/Data/Arxiv/preprocessor.py
+  - auto-rag-eval/Data/SecFilings/preprocessor.py
+  - auto-rag-eval/Data/StackExchange/preprocessor.py
+  repository_tree:
+    status: captured
+    sha: c078e6334241e3c8e14e623b97264e3bd7e447a8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is the companion of the ICML 2024 paper Automated Evaluation of Retrieval-Augmented Language
+    Models with Task-Specific Exam Generation (Blog)
+  why_used: Code repo for the ICML 2024 paper "Automated Evaluation of Retrieval-Augmented Language Models with
+    Task-Specific Exam Generation"
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: auto-rag-eval/__init__.py,
+    auto-rag-eval/Data/Arxiv/preprocessor.py, auto-rag-eval/Data/SecFilings/preprocessor.py, auto-rag-eval/Data/StackExchange/preprocessor.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/auto-rag-eval/blob/main/README.md
+  path: README.md
+  blob_sha: c3bb3857a7947272f9dc0949347bc27e9aca8c6b
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 01df8a12aad3e136525a55274bed2ac6876e9ab7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 161241
+    Jupyter Notebook: 42368
+    Shell: 2229
+- type: Git tree
+  status: captured
+  sha: c078e6334241e3c8e14e623b97264e3bd7e447a8
+  truncated: false
+- type: source_file
+  path: auto-rag-eval/__init__.py
+  blob_sha: 97fa08f7610c2c4a8b9f392e95b3e3e98c306967
+  retrieved: true
+- type: source_file
+  path: auto-rag-eval/Data/Arxiv/preprocessor.py
+  blob_sha: a2af6ed5f5385b94bbefccf227208c2d4dc8c340
+  retrieved: true
+- type: source_file
+  path: auto-rag-eval/Data/SecFilings/preprocessor.py
+  blob_sha: 009576bfcce66fa1686ca2dcad5c7714371938cf
+  retrieved: true
+- type: source_file
+  path: auto-rag-eval/Data/StackExchange/preprocessor.py
+  blob_sha: 449d6057d6a4469cc7b501553fca00e7ef006a55
+  retrieved: true

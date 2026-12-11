@@ -6,8 +6,8 @@
 - Repository: [microsoft/copilot-insights](https://github.com/microsoft/copilot-insights)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/copilot-insights/blob/main/README.md)
-- README blob SHA: 91a2be7faa6ac3a61671a98f2c51e28d6efe46fd
-- README bytes captured: 23927
+- README blob SHA: 0f4b1af83d38faea74887982659256b6aa3562b3
+- README bytes captured: 25117
 - README truncated at capture limit: False
 - Repository ID: 1402145568
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T15:22:47+00:00
+- Captured: 2026-12-11T07:13:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,8 +64,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 241,293 |
-| PowerShell | 135,309 |
+| TypeScript | 416,303 |
+| PowerShell | 201,026 |
+| Go | 62,312 |
 | Bicep | 24,356 |
 | CSS | 20,658 |
 | HTML | 8,272 |
@@ -77,6 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - Dockerfile (capture: captured)
 - apps/insights/package.json (capture: captured) — dependency clues: @azure/msal-browser, @modelcontextprotocol/sdk, @types/node, jose, typescript, zod
+- collector/components/go.mod (capture: captured) — dependency clues: github.com/cespare/xxhash/v2, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/go-viper/mapstructure/v2, github.com/gobwas/glob, github.com/google/uuid, github.com/hashicorp/go-version, github.com/json-iterator/go, github.com/knadh/koanf/maps, github.com/knadh/koanf/providers/confmap, github.com/knadh/koanf/v2, github.com/mitchellh/copystructure, github.com/mitchellh/reflectwalk, github.com/modern-go/concurrent, github.com/modern-go/reflect2, github.com/stretchr/testify, go.opentelemetry.io/auto/sdk, go.opentelemetry.io/collector/component, go.opentelemetry.io/collector/component/componentstatus, go.opentelemetry.io/collector/component/componenttest
 - extensions/project-context/package.json (capture: captured) — dependency clues: @types/node, @types/vscode, typescript
 
 - Manifest scan truncated by GitHub: False
@@ -89,9 +91,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 2
-- Forks at capture: 0
+- Forks at capture: 1
 - Last updated: 2026-11-09T23:08:04Z
-- Last pushed: 2026-11-20T10:34:55Z
+- Last pushed: 2026-12-04T10:43:46Z
 - Topics: Not supplied
 
 ## Required manual review

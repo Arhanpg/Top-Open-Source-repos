@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:32:24+00:00'
+evidence_fingerprint: b3bebeb541bf64987425549a7ea6ccbafa74ac30c6c496b26fc6c75d2174142c
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-cdk-rfcs
+  repository_id: 105809752
+  url: https://github.com/aws/aws-cdk-rfcs
+  description: RFCs for the AWS CDK
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-06T07:31:18Z'
+  stars: 571
+  readme_url: https://github.com/aws/aws-cdk-rfcs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 068e0f6eb538c0864025ca227ec2df2d8974e929
+  manifest_paths:
+  - tools/linters/package.json
+  - tools/rfc-render/package.json
+  source_files_inspected:
+  - lint.sh
+  - render-table.sh
+  - tools/rfc-render/fetch-issues.js
+  - tools/rfc-render/inject-table.js
+  repository_tree:
+    status: captured
+    sha: 6da92821472c256e1b977926e6ed32fcb8b76554
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo is a place to propose and track major upcoming changes to [AWS CDK], [jsii], and other related
+    projects. It also is a great place to learn about the current and future state of the libraries and to discover
+    projects for contribution.
+  why_used: RFCs for the AWS CDK
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@octokit/rest'
+    - markdownlint-cli
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lint.sh, render-table.sh,
+    tools/rfc-render/fetch-issues.js, tools/rfc-render/inject-table.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-cdk-rfcs/blob/main/README.md
+  path: README.md
+  blob_sha: 068e0f6eb538c0864025ca227ec2df2d8974e929
+  retrieved: true
+- type: manifest
+  path: tools/linters/package.json
+  blob_sha: 247a87d7b17e2c1fce22171b261b15aa0ff58707
+  retrieved: true
+- type: manifest
+  path: tools/rfc-render/package.json
+  blob_sha: 23bf753862b79460414407a1672388269cdf7d77
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 6399
+    Shell: 442
+- type: Git tree
+  status: captured
+  sha: 6da92821472c256e1b977926e6ed32fcb8b76554
+  truncated: false
+- type: source_file
+  path: lint.sh
+  blob_sha: 4221abaa2028bcdd941372fbaef4ddcb9f5d5bf1
+  retrieved: true
+- type: source_file
+  path: render-table.sh
+  blob_sha: 369323160db285442aa7bf8d69e70683e73c3162
+  retrieved: true
+- type: source_file
+  path: tools/rfc-render/fetch-issues.js
+  blob_sha: 2469ba36687320e048e53dc70cc58cb7b933fa9c
+  retrieved: true
+- type: source_file
+  path: tools/rfc-render/inject-table.js
+  blob_sha: 3e763620e3cf19a409ea8af4360de148f6af6b70
+  retrieved: true

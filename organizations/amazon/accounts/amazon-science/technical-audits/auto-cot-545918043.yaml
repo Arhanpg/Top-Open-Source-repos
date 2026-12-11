@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:32:16+00:00'
+evidence_fingerprint: f9c753ab0053ec1b2063e5215cf75550840fd26ddb05190e7d6e95d86ac38b98
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/auto-cot
+  repository_id: 545918043
+  url: https://github.com/amazon-science/auto-cot
+  description: Official implementation for "Automatic Chain of Thought Prompting in Large Language Models" (stay
+    tuned & more will be updated)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-13T12:25:02Z'
+  stars: 2055
+  readme_url: https://github.com/amazon-science/auto-cot/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1746f8511c82a4045ce8ff2bc013ce2a83fd7855
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - api.py
+  - run_demo.py
+  - run_inference.py
+  - utils.py
+  repository_tree:
+    status: captured
+    sha: af4a71942a0f250c3b4a495c466c4d6c0b43ba8f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Cheer AI up with the "let's think step by step" prompt? More plz. *Let’s think not just step by step,
+    but also one by one.*
+  why_used: Official implementation for "Automatic Chain of Thought Prompting in Large Language Models" (stay tuned
+    & more will be updated)
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - jupyter
+    - matplotlib
+    - sentence-transformers
+    - sklearn
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api.py, run_demo.py,
+    run_inference.py, utils.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/auto-cot/blob/main/README.md
+  path: README.md
+  blob_sha: 1746f8511c82a4045ce8ff2bc013ce2a83fd7855
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 2b14069bec9a757ad013b3463bddfddb5afb1fe9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 47730
+    Python: 32547
+- type: Git tree
+  status: captured
+  sha: af4a71942a0f250c3b4a495c466c4d6c0b43ba8f
+  truncated: false
+- type: source_file
+  path: api.py
+  blob_sha: 4990cae7d006590c1a1c3c08d877c178c5417e8f
+  retrieved: true
+- type: source_file
+  path: run_demo.py
+  blob_sha: c997bcdc1e647937bc9dc27e7b63a3302c3fdddd
+  retrieved: true
+- type: source_file
+  path: run_inference.py
+  blob_sha: 9d7db82f13322ca85e35a0bfdadebf906c16bee9
+  retrieved: true
+- type: source_file
+  path: utils.py
+  blob_sha: a1b978d68e32fc7772f91fc018c828af224c03fb
+  retrieved: true

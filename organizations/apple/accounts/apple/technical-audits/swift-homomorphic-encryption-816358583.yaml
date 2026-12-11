@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:33:20+00:00'
+evidence_fingerprint: 1604231d4b76f5770aa32f9cd103ed5faa3860b821f3f829070b6139307fdef9
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-homomorphic-encryption
+  repository_id: 816358583
+  url: https://github.com/apple/swift-homomorphic-encryption
+  description: Homomorphic Encryption library and applications in Swift
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T23:42:21Z'
+  stars: 668
+  readme_url: https://github.com/apple/swift-homomorphic-encryption/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 241b8025a8ee48e14af93a6a9fd6a2fcfc81d29b
+  manifest_paths: []
+  source_files_inspected:
+  - Benchmarks/PolyBenchmark/PolyBenchmark.swift
+  - Benchmarks/PrivateInformationRetrievalBenchmark/PirBenchmark.swift
+  - Benchmarks/PrivateNearestNeighborSearchBenchmark/PnnsBenchmark.swift
+  - Benchmarks/RlweBenchmark/RlweBenchmark.swift
+  repository_tree:
+    status: captured
+    sha: c170fbbbe28065759f3f21595ffad9633b560728
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*Swift Homomorphic Encryption* is a Swift implementation of homomorphic encryption (HE) and applications
+    including Private Information Retrieval (PIR).'
+  why_used: Homomorphic Encryption library and applications in Swift
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Benchmarks/PolyBenchmark/PolyBenchmark.swift,
+    Benchmarks/PrivateInformationRetrievalBenchmark/PirBenchmark.swift, Benchmarks/PrivateNearestNeighborSearchBenchmark/PnnsBenchmark.swift,
+    Benchmarks/RlweBenchmark/RlweBenchmark.swift'
+  setup_and_usage: []
+  limitations:
+  - 'Supported Platforms: Swift Homomorphic Encryption aims to support all of the platforms where Swift is supported.'
+  - 'Supported Platforms: > Swift Homomorphic Encryption relies on SystemRandomNumberGenerator as a cryptographically
+    secure random number generator, which may have platform-dependent behavior.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-homomorphic-encryption/blob/main/README.md
+  path: README.md
+  blob_sha: 241b8025a8ee48e14af93a6a9fd6a2fcfc81d29b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 2224325
+    Shell: 15000
+    C: 1816
+- type: Git tree
+  status: captured
+  sha: c170fbbbe28065759f3f21595ffad9633b560728
+  truncated: false
+- type: source_file
+  path: Benchmarks/PolyBenchmark/PolyBenchmark.swift
+  blob_sha: 8c9e7a1eb264ae5a39a70c29685d4ab9346d8af9
+  retrieved: true
+- type: source_file
+  path: Benchmarks/PrivateInformationRetrievalBenchmark/PirBenchmark.swift
+  blob_sha: 519edbbf31ed8340c9f491f26fb1153b031acd70
+  retrieved: true
+- type: source_file
+  path: Benchmarks/PrivateNearestNeighborSearchBenchmark/PnnsBenchmark.swift
+  blob_sha: 56fbcab0439dcdd07f7fa8caa5fc125fff27af6e
+  retrieved: true
+- type: source_file
+  path: Benchmarks/RlweBenchmark/RlweBenchmark.swift
+  blob_sha: 204a086c721a168b72ba4f8a36fc854de7a03137
+  retrieved: true

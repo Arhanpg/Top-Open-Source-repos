@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:34:50+00:00'
+evidence_fingerprint: 55ffe0afdffb4cb2bc9df368bbe25c22d27a4cce9de5586d18a3863bdb31408f
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/ads-placement-excluder
+  repository_id: 527620570
+  url: https://github.com/google/ads-placement-excluder
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-24T14:32:06Z'
+  stars: 10
+  readme_url: https://github.com/google/ads-placement-excluder/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4f3eb2f37e00eac785f90d57ab906e9d0975abd4
+  manifest_paths:
+  - src/google_ads_accounts/requirements.txt
+  - src/google_ads_excluder/requirements.txt
+  - src/google_ads_report/requirements.txt
+  - src/youtube_channel/requirements.txt
+  source_files_inspected:
+  - src/google_ads_accounts/main.py
+  - src/google_ads_excluder/main.py
+  - src/google_ads_report/main.py
+  - src/youtube_channel/main.py
+  repository_tree:
+    status: captured
+    sha: cebe1ecec5fcc68aa8eab247ebc539337a9f4082
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: It is manual and challenging to detect YouTube channel placements which might be spam (low performance
+    with high cost), and exclude them from future advertising. Google Ads does not currently provide enough granularity
+    to identify all spam channels.
+  why_used: It is manual and challenging to detect YouTube channel placements which might be spam (low performance
+    with high cost), and exclude them from future advertising. Google Ads does not currently provide enough granularity
+    to identify all spam channels.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - google-ads
+    - google-api-python-client
+    - google-auth
+    - google-auth-httplib2
+    - google-auth-oauthlib
+    - google-cloud-bigquery
+    - google-cloud-pubsub
+    - google-cloud-storage
+    - google-cloud-translate
+    - jsonschema
+    - numpy
+    - pandas
+    - pydata-google-auth
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/google_ads_accounts/main.py,
+    src/google_ads_excluder/main.py, src/google_ads_report/main.py, src/youtube_channel/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/ads-placement-excluder/blob/main/README.md
+  path: README.md
+  blob_sha: 4f3eb2f37e00eac785f90d57ab906e9d0975abd4
+  retrieved: true
+- type: manifest
+  path: src/google_ads_accounts/requirements.txt
+  blob_sha: 4830fff97b76f43e6ab1feffe71caf2ca9e80446
+  retrieved: true
+- type: manifest
+  path: src/google_ads_excluder/requirements.txt
+  blob_sha: 8478be1281906ddfc81d30db0719140ea53cf5bb
+  retrieved: true
+- type: manifest
+  path: src/google_ads_report/requirements.txt
+  blob_sha: 3507db66c6c9c4ff0fdd841c47ad46be512797a5
+  retrieved: true
+- type: manifest
+  path: src/youtube_channel/requirements.txt
+  blob_sha: c02c595009be0008df5b5223c31680b09d78a259
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 60053
+    HCL: 14160
+- type: Git tree
+  status: captured
+  sha: cebe1ecec5fcc68aa8eab247ebc539337a9f4082
+  truncated: false
+- type: source_file
+  path: src/google_ads_accounts/main.py
+  blob_sha: 28a31803d865b3684095891e67dfa4a3a315634c
+  retrieved: true
+- type: source_file
+  path: src/google_ads_excluder/main.py
+  blob_sha: 3641c5187be628531f5536f639599f8de2d66465
+  retrieved: true
+- type: source_file
+  path: src/google_ads_report/main.py
+  blob_sha: 3551d6030c3ee1e64f612ff5e68d5356770633a5
+  retrieved: true
+- type: source_file
+  path: src/youtube_channel/main.py
+  blob_sha: 38db21896369761d29c56abb9b1ce0edf39687c8
+  retrieved: true

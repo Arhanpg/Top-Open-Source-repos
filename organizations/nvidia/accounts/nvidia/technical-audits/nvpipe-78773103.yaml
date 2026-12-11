@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:15:47+00:00'
+evidence_fingerprint: c4660b2bf3af2f128fe2963e9d007756d4ad7ec3d73b9186937f19941d1035ba
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NvPipe
+  repository_id: 78773103
+  url: https://github.com/NVIDIA/NvPipe
+  description: NVIDIA-accelerated zero latency video compression library for interactive remoting applications
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-06-03T11:07:01Z'
+  stars: 395
+  readme_url: https://github.com/NVIDIA/NvPipe/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6d356713baed5ad36185b75df16edf468dcbb9f6
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 691ea76bb390bee1310e9c5bf9e42581618693d2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Deprecation Notice ============
+  why_used: NVIDIA-accelerated zero latency video compression library for interactive remoting applications
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NvPipe/blob/master/README.md
+  path: README.md
+  blob_sha: 6d356713baed5ad36185b75df16edf468dcbb9f6
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: c0cf22383a926580d44940fc04ac24c348be90f7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 40887
+    CMake: 6086
+- type: Git tree
+  status: captured
+  sha: 691ea76bb390bee1310e9c5bf9e42581618693d2
+  truncated: false

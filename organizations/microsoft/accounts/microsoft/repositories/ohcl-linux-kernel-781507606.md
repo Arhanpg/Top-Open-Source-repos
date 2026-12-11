@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T21:59:42+00:00
+- Captured: 2026-12-11T09:49:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,17 +47,18 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 1,376,304,748 |
-| Assembly | 9,691,587 |
+| C | 1,376,309,317 |
+| Assembly | 9,601,243 |
 | Shell | 5,596,207 |
 | Python | 3,739,063 |
-| Makefile | 2,807,160 |
+| Makefile | 2,806,778 |
 | Rust | 2,366,124 |
 | Perl | 1,220,897 |
 | C++ | 186,601 |
 | SmPL | 168,786 |
 | Yacc | 129,701 |
 | Roff | 100,591 |
+| HLASM | 90,344 |
 | Awk | 75,335 |
 | Lex | 71,455 |
 | Jinja | 30,579 |
@@ -94,9 +95,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 24
-- Forks at capture: 27
+- Forks at capture: 28
 - Last updated: 2026-11-03T02:45:27Z
-- Last pushed: 2026-11-29T08:40:02Z
+- Last pushed: 2026-12-04T18:30:32Z
 - Topics: Not supplied
 
 ## Required manual review

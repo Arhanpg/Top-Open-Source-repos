@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:29:11+00:00'
+evidence_fingerprint: f4daeb01cad3fc58aeecb8563d8452c5b5d1f0a903f09847b59c61e9e443f8dd
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/auction-gym
+  repository_id: 506742955
+  url: https://github.com/amazon-science/auction-gym
+  description: AuctionGym is a simulation environment that enables reproducible evaluation of bandit and reinforcement
+    learning methods for online advertising auctions.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-11T14:51:59Z'
+  stars: 205
+  readme_url: https://github.com/amazon-science/auction-gym/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4949ce6ce300161c197f198ad6bf29871e24fb17
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/main.py
+  - src/Agent.py
+  - src/Auction.py
+  - src/AuctionAllocation.py
+  repository_tree:
+    status: captured
+    sha: 301d3fc1439567b41b4e9fd3910d083929903325
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the source code for AuctionGym: a simulation environment that enables reproducible
+    offline evaluation of bandit and reinforcement learning approaches to ad allocation and bidding in online advertising
+    auctions.'
+  why_used: AuctionGym is a simulation environment that enables reproducible evaluation of bandit and reinforcement
+    learning methods for online advertising auctions.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - cycler
+    - fonttools
+    - joblib
+    - kiwisolver
+    - llvmlite
+    - matplotlib
+    - numba
+    - numpy
+    - packaging
+    - pandas
+    - pyparsing
+    - python-dateutil
+    - pytz
+    - scikit-learn
+    - scipy
+    - seaborn
+    - six
+    - threadpoolctl
+    - torch
+    - tqdm
+    - typing_extensions
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py, src/Agent.py,
+    src/Auction.py, src/AuctionAllocation.py'
+  setup_and_usage:
+  - 'Getting Started: We provide two introductory and exploratory notebooks. To open them, run jupyter notebook
+    in the main directory and navigate to src.'
+  - 'Getting Started: " *Getting Started with AuctionGym (1. Effects of Competition)* " simulates second-price auctions
+    with varying levels of competition, visualising the effects on advertiser welfare and surplus, and revenue for
+    the auctioneer.'
+  - 'Getting Started: Analogosuly, " *Getting Started with AuctionGym (2. Effects of Bid Shading)* " simulates first-price
+    auctions where bidders bid truthfully vs. when they shade their bids in a value-based manner.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/auction-gym/blob/main/README.md
+  path: README.md
+  blob_sha: 4949ce6ce300161c197f198ad6bf29871e24fb17
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e206bf844b4752606ff29a5e5ab9ca94569d496e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 127527
+    Python: 66177
+- type: Git tree
+  status: captured
+  sha: 301d3fc1439567b41b4e9fd3910d083929903325
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: b646eca100d2b99c8db15346b08412624e3ded1f
+  retrieved: true
+- type: source_file
+  path: src/Agent.py
+  blob_sha: 386488bc530e4c2df3252cf68a1fe5d2a3a66221
+  retrieved: true
+- type: source_file
+  path: src/Auction.py
+  blob_sha: 5b0cd73ce823d44b3209d73b0e4433bdc26a61af
+  retrieved: true
+- type: source_file
+  path: src/AuctionAllocation.py
+  blob_sha: f6a2ac59d1d379a3428b07e7e51222b429b55a29
+  retrieved: true

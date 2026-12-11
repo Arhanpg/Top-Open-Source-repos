@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T15:03:14+00:00'
-evidence_fingerprint: fe3ecc3f74365176341e584d10ac7c10ce30a738d73cc4d4303ab64ba9dcc273
+generated_at: '2026-12-11T11:24:41+00:00'
+evidence_fingerprint: 0781d4053e7d7d61cbdb9e4016365d320982939f586e1442a3a8a32c4ce91a75
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -20,7 +20,7 @@ repository_metadata:
   stars: 204
   readme_url: https://github.com/microsoft/AZD-for-beginners/blob/main/README.md
   readme_path: README.md
-  readme_sha: d81dd9d27098b81150f978885009492a13c2885e
+  readme_sha: b5e526f2daa9b27b1610596041d4372e6b4d3564
   manifest_paths:
   - examples/azure-openai-chat/src/requirements.txt
   - examples/container-app/simple-flask-api/src/Dockerfile
@@ -34,7 +34,7 @@ repository_metadata:
   - validate-setup.sh
   repository_tree:
     status: captured
-    sha: 71e248e87039e8d31595ac50f0110b5ec57421db
+    sha: be73bff3f5736bd31077e1984d2b37ef3e74bf37
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -82,16 +82,20 @@ analysis:
     evidence:
     - 'README.md#📖 Deep Dive: AZD Capabilities'
   technology_stack:
-    languages: []
+    languages:
+    - CSS
+    - PowerShell
+    - Shell
+    - HTML
     frameworks_and_libraries: []
     dependencies:
     - Flask
     - Werkzeug
+    - azure-identity
     - gunicorn
+    - microsoft-opentelemetry
     - openai
-    - opencensus-ext-azure
     - pyodbc
-    - python-dotenv
     build_and_package_tools:
     - Docker build configuration
     - pip requirements file
@@ -119,37 +123,41 @@ evidence_sources:
 - type: README
   url: https://github.com/microsoft/AZD-for-beginners/blob/main/README.md
   path: README.md
-  blob_sha: d81dd9d27098b81150f978885009492a13c2885e
+  blob_sha: b5e526f2daa9b27b1610596041d4372e6b4d3564
   retrieved: true
 - type: manifest
   path: examples/azure-openai-chat/src/requirements.txt
-  blob_sha: 084bb93cc1a7ed0a6d9d209bed59640dc4c70fab
+  blob_sha: f29ec649dfa2b45f037c0d06dd7c3802273a8848
   retrieved: true
 - type: manifest
   path: examples/container-app/simple-flask-api/src/Dockerfile
-  blob_sha: 4fc5b08c15dca2cc325f50593ab241bbe377de7a
+  blob_sha: e9bc5854f7858b1376a75c7afb790b0753a1f36d
   retrieved: true
 - type: manifest
   path: examples/container-app/simple-flask-api/src/requirements.txt
-  blob_sha: 97e38de89e474ef1f1e9a518e297c469fa3624a8
+  blob_sha: 6519a45e108e948b8991a50993e9a4dc87cfc5c5
   retrieved: true
 - type: manifest
   path: examples/database-app/src/web/Dockerfile
-  blob_sha: 7332a482e58cfefdb3e72cf0ecda312967f85b03
+  blob_sha: 76af683cf8ece3f5aa4e2d9c67a384b7c08972a3
   retrieved: true
 - type: manifest
   path: examples/database-app/src/web/requirements.txt
-  blob_sha: b28ea4e44d5d4d81000f526ec8f2b45dff5179be
+  blob_sha: 0e6ae14602a79e9402a32fac921c2512d6cd8e32
   retrieved: true
 - type: manifest
   path: examples/container-app/microservices/src/api-gateway/Dockerfile
-  blob_sha: 385d3f9a286710ed4a0064fc8fd8cbcbde6319ca
+  blob_sha: 682c4477eadaa59011776244180ec1cc11d62ec3
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    CSS: 5885
+    PowerShell: 3005
+    Shell: 2259
+    HTML: 1015
 - type: Git tree
   status: captured
-  sha: 71e248e87039e8d31595ac50f0110b5ec57421db
+  sha: be73bff3f5736bd31077e1984d2b37ef3e74bf37
   truncated: false
 - type: source_file
   path: .github/scripts/check_links.py

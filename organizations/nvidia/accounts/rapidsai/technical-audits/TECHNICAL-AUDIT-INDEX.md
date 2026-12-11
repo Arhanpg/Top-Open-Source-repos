@@ -1,11 +1,11 @@
 # Technical audits — rapidsai
 
-Updated: 2026-12-10T13:22:31+00:00
+Updated: 2026-12-11T11:37:03+00:00
 
 ## Status counts
 
-- evidence_only: 111
-- insufficient_evidence: 1
+- evidence_only: 118
+- insufficient_evidence: 2
 
 ## Repository dossiers
 
@@ -123,3 +123,11 @@ Updated: 2026-12-10T13:22:31+00:00
 | sccache-1008625734 | evidence_only | [sccache-1008625734.md](sccache-1008625734.md) | [sccache-1008625734.yaml](sccache-1008625734.yaml) |
 | scikit-learn-nv-597093512 | evidence_only | [scikit-learn-nv-597093512.md](scikit-learn-nv-597093512.md) | [scikit-learn-nv-597093512.yaml](scikit-learn-nv-597093512.yaml) |
 | shared-actions-700964337 | evidence_only | [shared-actions-700964337.md](shared-actions-700964337.md) | [shared-actions-700964337.yaml](shared-actions-700964337.yaml) |
+| shared-workflows-514321691 | evidence_only | [shared-workflows-514321691.md](shared-workflows-514321691.md) | [shared-workflows-514321691.yaml](shared-workflows-514321691.yaml) |
+| spark-examples-165866078 | evidence_only | [spark-examples-165866078.md](spark-examples-165866078.md) | [spark-examples-165866078.yaml](spark-examples-165866078.yaml) |
+| spdx-license-builder-1089656592 | evidence_only | [spdx-license-builder-1089656592.md](spdx-license-builder-1089656592.md) | [spdx-license-builder-1089656592.yaml](spdx-license-builder-1089656592.yaml) |
+| sphinx-theme-644068203 | evidence_only | [sphinx-theme-644068203.md](sphinx-theme-644068203.md) | [sphinx-theme-644068203.yaml](sphinx-theme-644068203.yaml) |
+| test-ci-permissions-674359126 | insufficient_evidence | [test-ci-permissions-674359126.md](test-ci-permissions-674359126.md) | [test-ci-permissions-674359126.yaml](test-ci-permissions-674359126.yaml) |
+| test-installer-462375758 | evidence_only | [test-installer-462375758.md](test-installer-462375758.md) | [test-installer-462375758.yaml](test-installer-462375758.yaml) |
+| thirdparty-cub-168033463 | evidence_only | [thirdparty-cub-168033463.md](thirdparty-cub-168033463.md) | [thirdparty-cub-168033463.yaml](thirdparty-cub-168033463.yaml) |
+| thirdparty-freestanding-213737037 | evidence_only | [thirdparty-freestanding-213737037.md](thirdparty-freestanding-213737037.md) | [thirdparty-freestanding-213737037.yaml](thirdparty-freestanding-213737037.yaml) |

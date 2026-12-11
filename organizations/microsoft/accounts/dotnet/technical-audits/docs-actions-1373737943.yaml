@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:15:24+00:00'
+evidence_fingerprint: 9f850a83b3f83d34f78e474a183e0cfbfe29f55572b677b5243c214c1f9ef66a
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/docs-actions
+  repository_id: 1373737943
+  url: https://github.com/dotnet/docs-actions
+  description: Provides shared actions for use by repos that publish docs to learn.microsoft.com.
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T16:45:27Z'
+  stars: 0
+  readme_url: https://github.com/dotnet/docs-actions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8aa19de4ae91f863bee5f512f55e3cf957ee54e4
+  manifest_paths:
+  - docs-verifier/Dockerfile
+  - ops-build-reporter/package.json
+  - status-checker/package.json
+  - dependabot-bot/src/dependabot-bot/Dockerfile
+  source_files_inspected:
+  - dependabot-bot/src/dependabot-bot/Extensions/StringBuilderExtensions.cs
+  - dependabot-bot/src/dependabot-bot/GlobalUsings.cs
+  - dependabot-bot/src/dependabot-bot/Program.cs
+  - dependabot-bot/src/dependabot-bot/Program.Regex.cs
+  repository_tree:
+    status: captured
+    sha: 1ea2b6e0f1b176e6097e1d47877c6dd7575e9819
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains GitHub Actions maintained by the .NET docs team:'
+  why_used: Provides shared actions for use by repos that publish docs to learn.microsoft.com.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - TypeScript
+    - PowerShell
+    - Dockerfile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@actions/github'
+    - '@types/jest'
+    - '@types/node'
+    - '@vercel/ncc'
+    - jest
+    - jest-circus
+    - js-yaml
+    - prettier
+    - ts-jest
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dependabot-bot/src/dependabot-bot/Extensions/StringBuilderExtensions.cs,
+    dependabot-bot/src/dependabot-bot/GlobalUsings.cs, dependabot-bot/src/dependabot-bot/Program.cs, dependabot-bot/src/dependabot-bot/Program.Regex.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/docs-actions/blob/main/README.md
+  path: README.md
+  blob_sha: 8aa19de4ae91f863bee5f512f55e3cf957ee54e4
+  retrieved: true
+- type: manifest
+  path: docs-verifier/Dockerfile
+  blob_sha: 5822e2c400f020dcc3045c65f446f85060ab6768
+  retrieved: true
+- type: manifest
+  path: ops-build-reporter/package.json
+  blob_sha: 2d323c83bee6e16da5e8bda5511662920b599532
+  retrieved: true
+- type: manifest
+  path: status-checker/package.json
+  blob_sha: f51e99bbab4e67fba5612038029bc068bce8846b
+  retrieved: true
+- type: manifest
+  path: dependabot-bot/src/dependabot-bot/Dockerfile
+  blob_sha: 65ee78a49072ef347facca56ff3a93c8df4b1bf2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 130770
+    TypeScript: 92756
+    PowerShell: 3850
+    Dockerfile: 722
+    JavaScript: 566
+- type: Git tree
+  status: captured
+  sha: 1ea2b6e0f1b176e6097e1d47877c6dd7575e9819
+  truncated: false
+- type: source_file
+  path: dependabot-bot/src/dependabot-bot/Extensions/StringBuilderExtensions.cs
+  blob_sha: 6e9ddf1e3a36b7b89c766e3124a2c8e0d0a97cca
+  retrieved: true
+- type: source_file
+  path: dependabot-bot/src/dependabot-bot/GlobalUsings.cs
+  blob_sha: bfcf21f865f54f440e00230f96dd8d7281978a56
+  retrieved: true
+- type: source_file
+  path: dependabot-bot/src/dependabot-bot/Program.cs
+  blob_sha: 25936ca9343488665f76173449a4e89bc51f6b43
+  retrieved: true
+- type: source_file
+  path: dependabot-bot/src/dependabot-bot/Program.Regex.cs
+  blob_sha: d253edf565aee90e16fd53866d6468ac990ace8f
+  retrieved: true

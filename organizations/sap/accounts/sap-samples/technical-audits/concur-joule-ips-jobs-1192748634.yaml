@@ -1,0 +1,65 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:16:10+00:00'
+evidence_fingerprint: 6966b2d7472404ce7ed78f32f7c918f423aba5c9ff255a2dfe1e2f0514ebc35b
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/concur-joule-ips-jobs
+  repository_id: 1192748634
+  url: https://github.com/SAP-samples/concur-joule-ips-jobs
+  description: Pre-configured IPS jobs that can be imported into Cloud Identity Services to simplify Joule enablement
+    by provisioning users to the local identity directory and provisioning the SAP Global ID back to Concur.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-20T15:29:00Z'
+  stars: 2
+  readme_url: https://github.com/SAP-samples/concur-joule-ips-jobs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d7a706047a009520bcc02a421bf217f7971b3a3f
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 0c714d870d34a3c74db2b48bdc701a3f4e131a09
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: These are pre-configured provisioning jobs that you can import into Identity Provisioning. They require
+    minimal configuration, based on your specific needs. The jobs will first source users from Concur and create
+    them in the local identity directory of your Cloud Identity instance. They will then provision the SAP Global
+    ID back to the corresponding user in Concur. The Global ID is a prerequisite for using Joule and Task Center.
+  why_used: Pre-configured IPS jobs that can be imported into Cloud Identity Services to simplify Joule enablement
+    by provisioning users to the local identity directory and provisioning the SAP Global ID back to Concur.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/concur-joule-ips-jobs/blob/main/README.md
+  path: README.md
+  blob_sha: d7a706047a009520bcc02a421bf217f7971b3a3f
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 0c714d870d34a3c74db2b48bdc701a3f4e131a09
+  truncated: false

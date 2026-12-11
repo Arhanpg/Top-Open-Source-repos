@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T13:50:10+00:00
+- Captured: 2026-12-11T09:42:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,7 +73,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PowerShell | 2,132,230 |
+| PowerShell | 2,142,495 |
 | AL | 25,042 |
 
 ## Build and dependency manifest paths
@@ -91,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 464
-- Forks at capture: 272
-- Last updated: 2026-11-23T18:30:10Z
-- Last pushed: 2026-11-27T07:46:17Z
+- Stars at capture: 463
+- Forks at capture: 273
+- Last updated: 2026-12-02T05:43:45Z
+- Last pushed: 2026-12-04T09:11:18Z
 - Topics: bcopensource, docker, microsoft, msdyn365bc, powershell
 
 ## Required manual review

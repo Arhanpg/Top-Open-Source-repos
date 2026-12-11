@@ -1,0 +1,167 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:28:32+00:00'
+evidence_fingerprint: 81e4028161a5644715804e2450245a43e4352f518d4509fe4cd64ac30d88991b
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/lint
+  repository_id: 900730404
+  url: https://github.com/siemens/lint
+  description: Collection of linter configuration files and plugins used at Siemens.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T13:15:39Z'
+  stars: 12
+  readme_url: https://github.com/siemens/lint/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b7eb7a803ee0e1524c1411de8b20853059db5f85
+  manifest_paths:
+  - package.json
+  - api-linter/package.json
+  - commitlint-config/package.json
+  - eslint-config-angular/package.json
+  - eslint-config-typescript/package.json
+  - eslint-plugin-defaultvalue/package.json
+  source_files_inspected:
+  - api-linter/src/index.js
+  - eslint-plugin-defaultvalue/lib/index.ts
+  - prettier-config/index.js
+  - api-linter/rulesets/functions/lib/composed-schema.js
+  repository_tree:
+    status: captured
+    sha: 3e24b16683c3c747456aa9c554fef202b4cd4b0e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Siemens Lint helps you to improve and keep the code quality of your project on a high level. It provides
+    presets and plugins for various linters used at Siemens.
+  why_used: Collection of linter configuration files and plugins used at Siemens.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@eslint/js'
+    - '@jamietanna/spectral-test-harness'
+    - '@microsoft/tsdoc'
+    - '@microsoft/tsdoc-config'
+    - '@stoplight/spectral-core'
+    - '@stoplight/spectral-functions'
+    - '@stoplight/spectral-parsers'
+    - '@stoplight/spectral-ref-resolver'
+    - '@stoplight/spectral-ruleset-bundler'
+    - '@stoplight/spectral-runtime'
+    - '@stoplight/types'
+    - '@types/node'
+    - '@typescript-eslint/rule-tester'
+    - '@typescript-eslint/utils'
+    - angular-eslint
+    - commander
+    - cpy-cli
+    - eslint
+    - eslint-plugin-headers
+    - eslint-plugin-perfectionist
+    - eslint-plugin-prefer-arrow
+    - eslint-plugin-tsdoc
+    - globals
+    - handlebars
+    - husky
+    - jest
+    - js-yaml
+    - jsonpath-plus
+    - postcss-scss
+    - prettier
+    - rimraf
+    - semantic-release
+    - stylelint
+    - stylelint-scss
+    - tsx
+    - typescript
+    - typescript-eslint
+    - underscore
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api-linter/src/index.js,
+    eslint-plugin-defaultvalue/lib/index.ts, prettier-config/index.js, api-linter/rulesets/functions/lib/composed-schema.js'
+  setup_and_usage:
+  - 'Installation: Install @siemens/*-config* and their peer dependencies in your project (whichever you need):'
+  - 'Installation: npm install @siemens/stylelint-config-scss --save-dev --save-exact'
+  - 'Installation: npm install @siemens/commitlint-config --save-dev --save-exact'
+  - 'Installation: npm install @siemens/prettier-config --save-dev --save-exact'
+  - 'Installation: npm install @siemens/eslint-config-typescript --save-dev --save-exact'
+  - 'Installation: npm install @siemens/eslint-config-angular --save-dev --save-exact'
+  - 'Installation: **_Note_** _You should specify the exact versions of the packages above and'
+  - 'Installation: their peer dependencies like eslint and its plugins, stylelint,'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/lint/blob/main/README.md
+  path: README.md
+  blob_sha: b7eb7a803ee0e1524c1411de8b20853059db5f85
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ff13b1cc82535fe17af68a7b64430e5bafd9bd6e
+  retrieved: true
+- type: manifest
+  path: api-linter/package.json
+  blob_sha: 4872be416bb48e8ece525a9d6ec09edd8ef35bc8
+  retrieved: true
+- type: manifest
+  path: commitlint-config/package.json
+  blob_sha: fa20fa6cea26680766415e4ff098e15246eab819
+  retrieved: true
+- type: manifest
+  path: eslint-config-angular/package.json
+  blob_sha: 78598e1266f0837524caa82c505b29eb3a344662
+  retrieved: true
+- type: manifest
+  path: eslint-config-typescript/package.json
+  blob_sha: 6a544958e42b3fd0e7a61e6bea7bccd3a65d793b
+  retrieved: true
+- type: manifest
+  path: eslint-plugin-defaultvalue/package.json
+  blob_sha: 8a54e612fec8e5b1f52e0697ecbcc531cb5801cc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 102600
+    TypeScript: 38247
+    HTML: 6060
+- type: Git tree
+  status: captured
+  sha: 3e24b16683c3c747456aa9c554fef202b4cd4b0e
+  truncated: false
+- type: source_file
+  path: api-linter/src/index.js
+  blob_sha: b524a54acac21e544fbffa1968b5e360608099d8
+  retrieved: true
+- type: source_file
+  path: eslint-plugin-defaultvalue/lib/index.ts
+  blob_sha: 66af88a4e28191cc346e92737dd812c22d112e6b
+  retrieved: true
+- type: source_file
+  path: prettier-config/index.js
+  blob_sha: 1475bd0a55f393ca5d86d499ba11d09dd0e51417
+  retrieved: true
+- type: source_file
+  path: api-linter/rulesets/functions/lib/composed-schema.js
+  blob_sha: ff6f1e3eafc78411473fb8d5961a9bfd25e5bc78
+  retrieved: true

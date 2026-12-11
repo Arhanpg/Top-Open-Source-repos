@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:31:19+00:00'
+evidence_fingerprint: 762482f5298d254d53a9f1df3c0c6911d9315d43bc7b95030b5fa6c5a52e97f2
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/crossplane-provider-docs
+  repository_id: 1164654658
+  url: https://github.com/SAP/crossplane-provider-docs
+  description: Provide a unified documentation platform for supported Crossplane providers. Enable seamless community
+    contribution through shared workflows, standardized guidelines, and core project resources.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-06T07:01:24Z'
+  stars: 2
+  readme_url: https://github.com/SAP/crossplane-provider-docs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c234a6e7f5e34d5403adf7dfed347cfefa593d8c
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/pages/index.js
+  - src/components/Badge.jsx
+  - src/components/Roadmap.jsx
+  - src/plugins/remark-image-light.js
+  repository_tree:
+    status: captured
+    sha: f0b66f836f259fb97195d6001b46221d21d7f6d8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is the **central place for all Crossplane providers documentation** that are related
+    to this project, built and hosted as a static website (powered by Docusaurus).
+  why_used: Provide a unified documentation platform for supported Crossplane providers. Enable seamless community
+    contribution through shared workflows, standardized guidelines, and core project resources.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@docusaurus/core'
+    - '@docusaurus/preset-classic'
+    - react
+    - react-dom
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/pages/index.js,
+    src/components/Badge.jsx, src/components/Roadmap.jsx, src/plugins/remark-image-light.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/crossplane-provider-docs/blob/main/README.md
+  path: README.md
+  blob_sha: c234a6e7f5e34d5403adf7dfed347cfefa593d8c
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 100861fbe07c7f600b8433087c97ca07dd83346e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 32494
+    CSS: 21324
+- type: Git tree
+  status: captured
+  sha: f0b66f836f259fb97195d6001b46221d21d7f6d8
+  truncated: false
+- type: source_file
+  path: src/pages/index.js
+  blob_sha: 935f7d541331975ccf3ab56bbf3e7b95745b7853
+  retrieved: true
+- type: source_file
+  path: src/components/Badge.jsx
+  blob_sha: a43b27570029ddceae10618d5eaa38c07f4d87d3
+  retrieved: true
+- type: source_file
+  path: src/components/Roadmap.jsx
+  blob_sha: 380b8e7a51dd0ca304a19f51bce43cf5016a3f8c
+  retrieved: true
+- type: source_file
+  path: src/plugins/remark-image-light.js
+  blob_sha: 146ff5cf4c3130209cd60b37e88ad820ca8a7c57
+  retrieved: true

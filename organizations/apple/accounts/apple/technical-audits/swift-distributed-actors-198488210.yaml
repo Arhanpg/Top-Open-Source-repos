@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:21:03+00:00'
+evidence_fingerprint: b49f662cd4ea90328dbaa9f5e68aed56457badf8aa0f6e1a95dd2cbc577da9df
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-distributed-actors
+  repository_id: 198488210
+  url: https://github.com/apple/swift-distributed-actors
+  description: Peer-to-peer cluster implementation for Swift Distributed Actors
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-16T10:46:38Z'
+  stars: 682
+  readme_url: https://github.com/apple/swift-distributed-actors/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c0ba0c5e4dfa38669ba347ff01c488c416693d55
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - IntegrationTests/tests_01_cluster/it_Clustered_swim_suspension_reachability/main.swift
+  - IntegrationTests/tests_01_cluster/it_Clustered_swim_ungraceful_shutdown/main.swift
+  - IntegrationTests/tests_01_cluster/shared.sh
+  - IntegrationTests/tests_01_cluster/test_01_suspend_causes_unreachable_unsuspend_causes_reachable.sh
+  repository_tree:
+    status: captured
+    sha: b859847aed3be5f04c4a49e5105eb0018857354e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A peer-to-peer cluster actor system implementation for Swift.
+  why_used: Peer-to-peer cluster implementation for Swift Distributed Actors
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    - TLA
+    - C
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: IntegrationTests/tests_01_cluster/it_Clustered_swim_suspension_reachability/main.swift,
+    IntegrationTests/tests_01_cluster/it_Clustered_swim_ungraceful_shutdown/main.swift, IntegrationTests/tests_01_cluster/shared.sh,
+    IntegrationTests/tests_01_cluster/test_01_suspend_causes_unreachable_unsuspend_causes_reachable.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-distributed-actors/blob/main/README.md
+  path: README.md
+  blob_sha: c0ba0c5e4dfa38669ba347ff01c488c416693d55
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: cbfca4cbc8ccc931dab03a3f30fefd18b4388028
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 2973285
+    Shell: 25679
+    TLA: 9640
+    C: 7720
+    Dockerfile: 39
+- type: Git tree
+  status: captured
+  sha: b859847aed3be5f04c4a49e5105eb0018857354e
+  truncated: false
+- type: source_file
+  path: IntegrationTests/tests_01_cluster/it_Clustered_swim_suspension_reachability/main.swift
+  blob_sha: c8f1e211913fb22d1fd3429d7a2de1cf7169084a
+  retrieved: true
+- type: source_file
+  path: IntegrationTests/tests_01_cluster/it_Clustered_swim_ungraceful_shutdown/main.swift
+  blob_sha: 50529d07fd554fd6d903685577f05d524f457a9b
+  retrieved: true
+- type: source_file
+  path: IntegrationTests/tests_01_cluster/shared.sh
+  blob_sha: 43b19fc034a15ae5c76a5a8258e5e8e388c0a923
+  retrieved: true
+- type: source_file
+  path: IntegrationTests/tests_01_cluster/test_01_suspend_causes_unreachable_unsuspend_causes_reachable.sh
+  blob_sha: c328c2340df4cd63873e43fa543d2f9b3459acfb
+  retrieved: true

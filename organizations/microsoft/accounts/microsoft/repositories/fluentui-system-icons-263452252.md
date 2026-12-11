@@ -6,7 +6,7 @@
 - Repository: [microsoft/fluentui-system-icons](https://github.com/microsoft/fluentui-system-icons)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/fluentui-system-icons/blob/main/README.md)
-- README blob SHA: a45453f154ac9e05cbe7e9ce4d5f3ab818d9c214
+- README blob SHA: 362b8afa03533a16a442823b4b23d1f712b74552
 - README bytes captured: 5446
 - README truncated at capture limit: False
 - Repository ID: 263452252
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T11:29:40+00:00
+- Captured: 2026-12-11T08:06:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,12 +65,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HTML | 7,282,269 |
+| HTML | 7,387,003 |
 | Dart | 5,124,521 |
-| Swift | 3,569,654 |
-| CSS | 2,035,170 |
-| JavaScript | 508,546 |
-| TypeScript | 482,127 |
+| Swift | 3,626,024 |
+| CSS | 2,065,117 |
+| JavaScript | 508,495 |
+| TypeScript | 482,123 |
 | MDX | 38,874 |
 | Python | 29,479 |
 | Shell | 12,457 |
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 11020
+- Stars at capture: 11030
 - Forks at capture: 819
-- Last updated: 2026-11-29T08:02:24Z
-- Last pushed: 2026-11-27T20:13:29Z
+- Last updated: 2026-12-06T03:50:05Z
+- Last pushed: 2026-12-04T20:14:36Z
 - Topics: android, design, fluent, flutter, icons, ios, react
 
 ## Required manual review

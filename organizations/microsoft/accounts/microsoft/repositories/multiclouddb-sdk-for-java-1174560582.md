@@ -6,8 +6,8 @@
 - Repository: [microsoft/multiclouddb-sdk-for-java](https://github.com/microsoft/multiclouddb-sdk-for-java)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/multiclouddb-sdk-for-java/blob/main/README.md)
-- README blob SHA: ad0bec863c0560b89d3b04fbe3078edc4206e216
-- README bytes captured: 36159
+- README blob SHA: 4f56fdef41dd362f982aefcb4b14b48e818ce15f
+- README bytes captured: 35528
 - README truncated at capture limit: False
 - Repository ID: 1174560582
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T13:24:35+00:00
+- Captured: 2026-12-11T09:40:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,8 +84,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,865,476 |
-| PowerShell | 181,891 |
+| Java | 1,779,324 |
+| PowerShell | 194,389 |
 
 ## Build and dependency manifest paths
 
@@ -93,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - pom.xml (capture: captured) — dependency clues: azure-core, azure-cosmos, azure-identity, azure-json, dynamodb, flatten-maven-plugin, google-cloud-spanner, jcl-over-slf4j, junit-jupiter, logback-classic, maven-compiler-plugin, maven-enforcer-plugin, maven-jar-plugin, maven-javadoc-plugin, maven-shade-plugin, maven-source-plugin, maven-surefire-plugin, mockito-core, mockito-junit-jupiter, moditect-maven-plugin
 - multiclouddb-api/pom.xml (capture: captured) — dependency clues: jackson-databind, junit-jupiter, logback-classic, maven-javadoc-plugin, maven-source-plugin, maven-surefire-plugin, mockito-core, multiclouddb-api, multiclouddb-sdk-java-parent, slf4j-api
-- multiclouddb-conformance/pom.xml (capture: captured) — dependency clues: azure-cosmos, azure-identity, dynamodb, exec-maven-plugin, google-cloud-spanner, gson, jackson-databind, jcl-over-slf4j, junit-jupiter, logback-classic, maven-compiler-plugin, maven-dependency-plugin, maven-surefire-plugin, mockito-core, multiclouddb-api, multiclouddb-conformance, multiclouddb-provider-cosmos, multiclouddb-provider-dynamo, multiclouddb-provider-spanner, multiclouddb-sdk-java-parent
+- multiclouddb-conformance/pom.xml (capture: captured) — dependency clues: azure-cosmos, azure-identity, dynamodb, exec-maven-plugin, google-cloud-spanner, gson, jackson-databind, jcl-over-slf4j, junit-jupiter, logback-classic, maven-compiler-plugin, maven-dependency-plugin, maven-enforcer-plugin, maven-surefire-plugin, mockito-core, multiclouddb-api, multiclouddb-conformance, multiclouddb-provider-cosmos, multiclouddb-provider-dynamo, multiclouddb-provider-spanner
 - multiclouddb-e2e/pom.xml (capture: captured) — dependency clues: exec-maven-plugin, jcl-over-slf4j, junit-jupiter, logback-classic, mockito-core, multiclouddb-api, multiclouddb-e2e, multiclouddb-provider-cosmos, multiclouddb-provider-dynamo, multiclouddb-provider-spanner, multiclouddb-sdk-java-parent
 - multiclouddb-provider-cosmos/pom.xml (capture: captured) — dependency clues: azure-cosmos, azure-identity, junit-jupiter, logback-classic, maven-jar-plugin, maven-javadoc-plugin, maven-shade-plugin, maven-source-plugin, maven-surefire-plugin, mockito-core, moditect-maven-plugin, multiclouddb-api, multiclouddb-provider-cosmos, multiclouddb-sdk-java-parent
 - multiclouddb-provider-dynamo/pom.xml (capture: captured) — dependency clues: dynamodb, junit-jupiter, logback-classic, maven-jar-plugin, maven-javadoc-plugin, maven-shade-plugin, maven-source-plugin, maven-surefire-plugin, mockito-core, moditect-maven-plugin, multiclouddb-api, multiclouddb-provider-dynamo, multiclouddb-sdk-java-parent, sso, ssooidc, sts
@@ -108,9 +108,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 7
-- Forks at capture: 7
+- Forks at capture: 8
 - Last updated: 2026-10-27T18:05:04Z
-- Last pushed: 2026-11-20T23:44:23Z
+- Last pushed: 2026-12-05T00:11:26Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T13:09:23+00:00
+- Captured: 2026-12-11T09:33:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,11 +47,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 67,507,940 |
-| Python | 8,238,863 |
-| C++ | 1,742,044 |
+| C | 67,545,247 |
+| Python | 8,239,088 |
+| C++ | 1,767,091 |
 | Rich Text Format | 1,356,984 |
-| Assembly | 1,113,447 |
+| Assembly | 1,114,833 |
 | GAP | 410,039 |
 | DenizenScript | 104,838 |
 | Makefile | 74,479 |
@@ -89,9 +89,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 292
-- Forks at capture: 203
+- Forks at capture: 204
 - Last updated: 2026-11-12T03:34:49Z
-- Last pushed: 2026-11-29T03:50:15Z
+- Last pushed: 2026-12-04T02:00:25Z
 - Topics: firmware, projectmu, uefi, uefi-development
 
 ## Required manual review

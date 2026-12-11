@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T16:37:16+00:00
+- Captured: 2026-12-11T07:35:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,13 +84,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Ruby | 965,389 |
+| Ruby | 993,465 |
 | Go | 457,816 |
-| Shell | 372,583 |
+| Shell | 375,963 |
 | PowerShell | 347,197 |
 | Python | 140,666 |
-| Bicep | 37,654 |
-| HCL | 24,064 |
+| Bicep | 38,286 |
+| HCL | 33,295 |
 | C# | 17,888 |
 | Makefile | 12,004 |
 | Mustache | 10,239 |
@@ -122,7 +122,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 174
 - Forks at capture: 121
 - Last updated: 2026-11-12T06:12:13Z
-- Last pushed: 2026-11-25T10:04:25Z
+- Last pushed: 2026-12-06T04:27:44Z
 - Topics: aks, azure, cloud, containers, hybrid, kubernetes, loganalytics, logging, metrics, monitoring
 
 ## Required manual review

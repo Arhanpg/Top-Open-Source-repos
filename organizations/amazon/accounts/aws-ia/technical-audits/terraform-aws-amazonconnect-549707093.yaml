@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:29:26+00:00'
+evidence_fingerprint: 6e03340a7b3679ae8988e295ebd2e2fe78fb8885e558b42417e9b4297748e328
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-amazonconnect
+  repository_id: 549707093
+  url: https://github.com/aws-ia/terraform-aws-amazonconnect
+  description: 'Amazon Connect '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-10-14T16:01:28Z'
+  stars: 17
+  readme_url: https://github.com/aws-ia/terraform-aws-amazonconnect/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1e8ac3807ec7b877e9dd08772322430e73266abf
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 858b9d4f4350d62bf3737c068be55277b141e9d4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This module can be used to deploy an Amazon Connect instance and all supporting resources, such as Hours
+    of Operation, queues, etc (full list below). It also supports passing in an existing instance ID, and creating
+    supporting resources associated to it. Common deployment examples can be found in the ./examples directory.
+  why_used: Amazon Connect
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Go
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: The example below is the basic usage of this module and will create an Amazon Connect instance.'
+  - 'Usage: module "amazon_connect" {'
+  - 'Usage: source = "aws-ia/amazonconnect/aws"'
+  - 'Usage: instance_identity_management_type = "CONNECT_MANAGED"'
+  - 'Usage: instance_inbound_calls_enabled = true'
+  - 'Usage: instance_outbound_calls_enabled = true'
+  - 'Usage: instance_alias = "my-instance-alias"'
+  - 'Usage Examples: * Instance w/ S3 Storage Configuration'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-amazonconnect/blob/main/README.md
+  path: README.md
+  blob_sha: 1e8ac3807ec7b877e9dd08772322430e73266abf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 42650
+    Go: 10114
+    JavaScript: 168
+- type: Git tree
+  status: captured
+  sha: 858b9d4f4350d62bf3737c068be55277b141e9d4
+  truncated: false

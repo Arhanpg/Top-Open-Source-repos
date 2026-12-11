@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:57:59+00:00
+- Generated: 2026-12-11T11:23:35+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript, Python, HTML, CSS
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-amplify/ui-react, @cloudscape-design/components, @cloudscape-design/global-styles, @types/react, @types/react-dom, @vitejs/plugin-react, aws-amplify, buffer, eslint, eslint-plugin-react, eslint-plugin-react-hooks, eslint-plugin-react-refresh, react, react-dom, react-hls-player, react-router-dom, react-webcam, vite
 - Build/package tools: npm-compatible manifest
@@ -51,7 +51,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: amp
 - Manifests: package.json, amplify/backend/function/CalculateVectorEmbeddingForImagesInS3IndexInOpensearch/src/setup.py, amplify/backend/function/frontendf6b68d3c/src/setup.py
 - Sampled source files: amplify/backend/function/CalculateVectorEmbeddingForImagesInS3IndexInOpensearch/src/index.py, amplify/backend/function/CalculateVectorEmbeddingForImagesInS3IndexInOpensearch/src/setup.py, amplify/backend/function/frontendf6b68d3c/src/index.py, amplify/backend/function/frontendf6b68d3c/src/setup.py
 - Git tree state: captured
-- Evidence fingerprint: c46a52d53367ad2046490bb39496d0f57d18b6583a684cc6077dd1d1bbbf4bf9
+- Evidence fingerprint: 6298916cb884aa75e13638e81f23ea44590c4938eeb333552069ef0936ce4aac
 
 ## Unverified / unknown
 

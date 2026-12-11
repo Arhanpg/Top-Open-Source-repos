@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-10T13:22:20+00:00
+Updated: 2026-12-11T11:37:04+00:00
 
 ## Status counts
 
-- evidence_only: 114
+- evidence_only: 123
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -100,6 +100,15 @@ Updated: 2026-12-10T13:22:20+00:00
 | appengine-endpoints-helloendpoints-ios-12251344 | evidence_only | [appengine-endpoints-helloendpoints-ios-12251344.md](appengine-endpoints-helloendpoints-ios-12251344.md) | [appengine-endpoints-helloendpoints-ios-12251344.yaml](appengine-endpoints-helloendpoints-ios-12251344.yaml) |
 | appengine-endpoints-helloendpoints-java-maven-10251075 | evidence_only | [appengine-endpoints-helloendpoints-java-maven-10251075.md](appengine-endpoints-helloendpoints-java-maven-10251075.md) | [appengine-endpoints-helloendpoints-java-maven-10251075.yaml](appengine-endpoints-helloendpoints-java-maven-10251075.yaml) |
 | appengine-endpoints-helloworld-java-maven-20747767 | evidence_only | [appengine-endpoints-helloworld-java-maven-20747767.md](appengine-endpoints-helloworld-java-maven-20747767.md) | [appengine-endpoints-helloworld-java-maven-20747767.yaml](appengine-endpoints-helloworld-java-maven-20747767.yaml) |
+| appengine-endpoints-tictactoe-android-7966546 | evidence_only | [appengine-endpoints-tictactoe-android-7966546.md](appengine-endpoints-tictactoe-android-7966546.md) | [appengine-endpoints-tictactoe-android-7966546.yaml](appengine-endpoints-tictactoe-android-7966546.yaml) |
+| appengine-endpoints-tictactoe-ios-8016882 | evidence_only | [appengine-endpoints-tictactoe-ios-8016882.md](appengine-endpoints-tictactoe-ios-8016882.md) | [appengine-endpoints-tictactoe-ios-8016882.yaml](appengine-endpoints-tictactoe-ios-8016882.yaml) |
+| appengine-endpoints-tictactoe-java-7805090 | evidence_only | [appengine-endpoints-tictactoe-java-7805090.md](appengine-endpoints-tictactoe-java-7805090.md) | [appengine-endpoints-tictactoe-java-7805090.yaml](appengine-endpoints-tictactoe-java-7805090.yaml) |
+| appengine-endpoints-tictactoe-java-maven-9891166 | evidence_only | [appengine-endpoints-tictactoe-java-maven-9891166.md](appengine-endpoints-tictactoe-java-maven-9891166.md) | [appengine-endpoints-tictactoe-java-maven-9891166.yaml](appengine-endpoints-tictactoe-java-maven-9891166.yaml) |
+| appengine-endpoints-tictactoe-python-7926780 | evidence_only | [appengine-endpoints-tictactoe-python-7926780.md](appengine-endpoints-tictactoe-python-7926780.md) | [appengine-endpoints-tictactoe-python-7926780.yaml](appengine-endpoints-tictactoe-python-7926780.yaml) |
+| appengine-gcs-client-24478161 | evidence_only | [appengine-gcs-client-24478161.md](appengine-gcs-client-24478161.md) | [appengine-gcs-client-24478161.yaml](appengine-gcs-client-24478161.yaml) |
+| appengine-googleanalytics-java-19381776 | evidence_only | [appengine-googleanalytics-java-19381776.md](appengine-googleanalytics-java-19381776.md) | [appengine-googleanalytics-java-19381776.yaml](appengine-googleanalytics-java-19381776.yaml) |
+| appengine-goshorten-10378876 | evidence_only | [appengine-goshorten-10378876.md](appengine-goshorten-10378876.md) | [appengine-goshorten-10378876.yaml](appengine-goshorten-10378876.yaml) |
+| appengine-guestbook-go-20572674 | evidence_only | [appengine-guestbook-go-20572674.md](appengine-guestbook-go-20572674.md) | [appengine-guestbook-go-20572674.yaml](appengine-guestbook-go-20572674.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |
 | bq-otel-exporter-1438789232 | evidence_only | [bq-otel-exporter-1438789232.md](bq-otel-exporter-1438789232.md) | [bq-otel-exporter-1438789232.yaml](bq-otel-exporter-1438789232.yaml) |

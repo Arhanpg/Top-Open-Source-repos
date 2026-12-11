@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T11:48:38+00:00
+- Captured: 2026-12-11T09:25:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -115,14 +115,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 142
 - Forks at capture: 533
-- Last updated: 2026-11-06T06:36:51Z
-- Last pushed: 2026-11-26T11:11:26Z
+- Last updated: 2026-12-03T06:13:54Z
+- Last pushed: 2026-12-03T06:13:35Z
 - Topics: ai-azd-templates, ai-foundry, azd-templates, cosmos-db
 
 ## Required manual review

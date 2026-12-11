@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T02:02:01+00:00
+- Generated: 2026-12-11T11:24:15+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Experimental/PlaygroundRuntime/PlaygroundRuntime/PCMacroRuntime.swift, Experimental/PlaygroundRuntime/PlaygroundRuntime/PlaygroundTransformRuntime.swift, Legacy/PlaygroundLogger/build.py, Legacy/PlaygroundLogger/PlaygroundLogger/BytesStorage.swift
 - Git tree state: captured
-- Evidence fingerprint: 6d10a8eea799d8361daab8201f1a234ba29e8c4a9fb42db4b286944d813f53fa
+- Evidence fingerprint: 6240e34dd5e1ae1ac2b811c6620e7d13972f76273f6cea2f2d4f3313e989d8c7
 
 ## Unverified / unknown
 

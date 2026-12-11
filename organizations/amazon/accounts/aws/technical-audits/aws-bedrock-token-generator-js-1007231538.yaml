@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:10:59+00:00'
+evidence_fingerprint: 9c999d3768e14c0d8a9c4580fb392436ec1b1f6794bddc268331e810014d5aaf
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-bedrock-token-generator-js
+  repository_id: 1007231538
+  url: https://github.com/aws/aws-bedrock-token-generator-js
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-24T18:48:12Z'
+  stars: 3
+  readme_url: https://github.com/aws/aws-bedrock-token-generator-js/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8e1282cbf51f81a01170cb26ca35e4b83378c5cc
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/BedrockTokenGenerator.spec.ts
+  - src/BedrockTokenGenerator.ts
+  - src/getToken.spec.ts
+  repository_tree:
+    status: captured
+    sha: 3de095af404ec30352e36cfef83ea5668ca4fe8e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A lightweight library for generating short-term bearer tokens for AWS Bedrock API authentication.
+  why_used: A lightweight library for generating short-term bearer tokens for AWS Bedrock API authentication.
+  core_features:
+  - name: '✅ **Simple API**: Async functions that generate bearer tokens'
+    description: '✅ **Simple API**: Async functions that generate bearer tokens'
+    evidence:
+    - README.md#Features
+  - name: '✅ **Secure**: Uses AWS SigV4 signing with configurable token expiration (up to 12 hours)'
+    description: '✅ **Secure**: Uses AWS SigV4 signing with configurable token expiration (up to 12 hours)'
+    evidence:
+    - README.md#Features
+  - name: '✅ **AWS SDK Integration**: Seamlessly works with AWS credential providers'
+    description: '✅ **AWS SDK Integration**: Seamlessly works with AWS credential providers'
+    evidence:
+    - README.md#Features
+  - name: '✅ **Lightweight**: Minimal dependencies, focused functionality'
+    description: '✅ **Lightweight**: Minimal dependencies, focused functionality'
+    evidence:
+    - README.md#Features
+  - name: '✅ **Well-tested**: Comprehensive unit tests with multiple scenarios'
+    description: '✅ **Well-tested**: Comprehensive unit tests with multiple scenarios'
+    evidence:
+    - README.md#Features
+  - name: '✅ **TypeScript**: Full type definitions for better IDE experience'
+    description: '✅ **TypeScript**: Full type definitions for better IDE experience'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/credential-providers'
+    - '@aws-sdk/util-format-url'
+    - '@smithy/config-resolver'
+    - '@smithy/hash-node'
+    - '@smithy/invalid-dependency'
+    - '@smithy/node-config-provider'
+    - '@smithy/protocol-http'
+    - '@smithy/signature-v4'
+    - '@smithy/types'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - eslint
+    - jest
+    - prettier
+    - ts-jest
+    - typedoc
+    - typedoc-plugin-markdown
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/BedrockTokenGenerator.spec.ts,
+    src/BedrockTokenGenerator.ts, src/getToken.spec.ts'
+  setup_and_usage:
+  - 'Installation: npm install @aws/bedrock-token-generator'
+  limitations:
+  - 'Security Considerations: - **Token Expiration**: The token has a default expiration of 12 hour. If the expiresInSeconds
+    parameter is specified during token creation, the expiration can be configured up to a maximum of 12 hours.
+    However, the actual token validity period will always'
+  - 'Security Considerations: be the minimum of the requested expiration time and the AWS credentials'' expiry time.
+    The token must be generated again once it expires,'
+  - 'Security Considerations: as it cannot be refreshed or extended.'
+  - 'Security Considerations: - **Secure Storage**: Store tokens securely and avoid logging them'
+  - 'Security Considerations: - **Credential Management**: Use IAM roles and temporary credentials when possible'
+  - 'Security Considerations: - **Network Security**: Always use HTTPS when transmitting tokens'
+  - 'Security Considerations: - **Principle of Least Privilege**: Ensure underlying credentials have minimal required
+    permissions'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-bedrock-token-generator-js/blob/main/README.md
+  path: README.md
+  blob_sha: 8e1282cbf51f81a01170cb26ca35e4b83378c5cc
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 7b9234f7528b57da5cdeeb7c8324f4bce6ef0e2b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 35062
+    JavaScript: 506
+- type: Git tree
+  status: captured
+  sha: 3de095af404ec30352e36cfef83ea5668ca4fe8e
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: bb2372ba7a3ed9f97f362a8ef20645afd39a2a75
+  retrieved: true
+- type: source_file
+  path: src/BedrockTokenGenerator.spec.ts
+  blob_sha: d66ff518ed021f42ae272b56b239afee0792a08b
+  retrieved: true
+- type: source_file
+  path: src/BedrockTokenGenerator.ts
+  blob_sha: dbe010669a28db6b712552de165817697cda92bb
+  retrieved: true
+- type: source_file
+  path: src/getToken.spec.ts
+  blob_sha: 1218fefd214b33432288debaa452b1cd28d95f2e
+  retrieved: true

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T00:28:00+00:00
+- Captured: 2026-12-11T09:08:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -107,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 198912
-- Forks at capture: 15123
-- Last updated: 2026-11-29T08:53:22Z
-- Last pushed: 2026-11-07T00:14:01Z
+- Stars at capture: 199985
+- Forks at capture: 15249
+- Last updated: 2026-12-06T09:00:19Z
+- Last pushed: 2026-12-03T04:59:30Z
 - Topics: autogen, autogen-extension, langchain, markdown, microsoft-office, openai, pdf
 
 ## Required manual review

@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-10T13:22:23+00:00
+Updated: 2026-12-11T11:37:00+00:00
 
 ## Status counts
 
-- evidence_only: 114
+- evidence_only: 122
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -130,3 +130,11 @@ Updated: 2026-12-10T13:22:23+00:00
 | rlsta-1203431212 | evidence_only | [rlsta-1203431212.md](rlsta-1203431212.md) | [rlsta-1203431212.yaml](rlsta-1203431212.yaml) |
 | romem-1215739103 | evidence_only | [romem-1215739103.md](romem-1215739103.md) | [romem-1215739103.yaml](romem-1215739103.yaml) |
 | rvms-bench-1180395093 | evidence_only | [rvms-bench-1180395093.md](rvms-bench-1180395093.md) | [rvms-bench-1180395093.yaml](rvms-bench-1180395093.yaml) |
+| scriptx-349344200 | evidence_only | [scriptx-349344200.md](scriptx-349344200.md) | [scriptx-349344200.yaml](scriptx-349344200.yaml) |
+| selfevolvingagent-1000667790 | evidence_only | [selfevolvingagent-1000667790.md](selfevolvingagent-1000667790.md) | [selfevolvingagent-1000667790.yaml](selfevolvingagent-1000667790.yaml) |
+| sequential-hidden-decoding-1177654943 | evidence_only | [sequential-hidden-decoding-1177654943.md](sequential-hidden-decoding-1177654943.md) | [sequential-hidden-decoding-1177654943.yaml](sequential-hidden-decoding-1177654943.yaml) |
+| sessionanalytics-615140867 | evidence_only | [sessionanalytics-615140867.md](sessionanalytics-615140867.md) | [sessionanalytics-615140867.yaml](sessionanalytics-615140867.yaml) |
+| shadow-191744942 | evidence_only | [shadow-191744942.md](shadow-191744942.md) | [shadow-191744942.yaml](shadow-191744942.yaml) |
+| shugyo-1468365864 | evidence_only | [shugyo-1468365864.md](shugyo-1468365864.md) | [shugyo-1468365864.yaml](shugyo-1468365864.yaml) |
+| skillhone-1263731684 | evidence_only | [skillhone-1263731684.md](skillhone-1263731684.md) | [skillhone-1263731684.yaml](skillhone-1263731684.yaml) |
+| skills-know-their-neighbors-1317873812 | evidence_only | [skills-know-their-neighbors-1317873812.md](skills-know-their-neighbors-1317873812.md) | [skills-know-their-neighbors-1317873812.yaml](skills-know-their-neighbors-1317873812.yaml) |

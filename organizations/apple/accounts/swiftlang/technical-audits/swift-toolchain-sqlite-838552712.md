@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:17:18+00:00
+- Generated: 2026-12-11T11:15:07+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt
 - Sampled source files: Package.swift, Sources/CSQLite/include/sqlite3ext.h, update.sh
 - Git tree state: captured
-- Evidence fingerprint: 6bfd8bdc2b73233988db4ac52b0852082ac1161b032f134d88d6ded793613663
+- Evidence fingerprint: 8a4e789589fc6664c8ae318290428b979edcf5850c2602330112c555bcff29d6
 
 ## Unverified / unknown
 

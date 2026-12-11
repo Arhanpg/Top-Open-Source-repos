@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:34:33+00:00'
+evidence_fingerprint: f3840812c72bed4bd1487254f80f43000394a84acf065d834f3d4b1e6c50bb62
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/linux-baseline
+  repository_id: 403644145
+  url: https://github.com/siemens/linux-baseline
+  description: DevSec Linux Baseline - InSpec Profile
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2021-11-04T14:13:32Z'
+  stars: 0
+  readme_url: https://github.com/siemens/linux-baseline/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8aa8c3a14d87bd893076751c5994759a6af1fe0d
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - controls/os_spec.rb
+  - controls/package_spec.rb
+  - controls/sysctl_spec.rb
+  - libraries/suid_blacklist.rb
+  repository_tree:
+    status: captured
+    sha: 83db5cd0b18417d5a6ad3b0efb09a4a589a24efa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: DevSec Linux Baseline =====================
+  why_used: DevSec Linux Baseline - InSpec Profile
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: controls/os_spec.rb,
+    controls/package_spec.rb, controls/sysctl_spec.rb, libraries/suid_blacklist.rb'
+  setup_and_usage:
+  - 'Standalone Usage: This Compliance Profile requires InSpec for execution:'
+  - 'Standalone Usage: $ git clone https://github.com/dev-sec/linux-baseline'
+  - 'Standalone Usage: $ inspec exec linux-baseline'
+  - 'Standalone Usage: You can also execute the profile directly from Github:'
+  - 'Standalone Usage: $ inspec exec https://github.com/dev-sec/linux-baseline'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/linux-baseline/blob/master/README.md
+  path: README.md
+  blob_sha: 8aa8c3a14d87bd893076751c5994759a6af1fe0d
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: a076fc46058b42da07c28ffef8bae5e5517ccc9a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 32722
+- type: Git tree
+  status: captured
+  sha: 83db5cd0b18417d5a6ad3b0efb09a4a589a24efa
+  truncated: false
+- type: source_file
+  path: controls/os_spec.rb
+  blob_sha: ec2bbf9981690aa5e4763361b84d4eeac3af5196
+  retrieved: true
+- type: source_file
+  path: controls/package_spec.rb
+  blob_sha: 7e05e6b0c2eade1ab80e02bce0438d1e372a6130
+  retrieved: true
+- type: source_file
+  path: controls/sysctl_spec.rb
+  blob_sha: 462be17b3bb0946c0656fd92c1725ca16f34a7c3
+  retrieved: true
+- type: source_file
+  path: libraries/suid_blacklist.rb
+  blob_sha: 315532466d6eea4df7d326138d47c66a18c73a90
+  retrieved: true

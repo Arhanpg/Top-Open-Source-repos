@@ -6,8 +6,8 @@
 - Repository: [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/ML-For-Beginners/blob/main/README.md)
-- README blob SHA: b4669359167ec6995991a01cbfa981119e885cea
-- README bytes captured: 31876
+- README blob SHA: ad584d7fd8eb7dc9c1b07a2d6bee86b7d1b253b3
+- README bytes captured: 31934
 - README truncated at capture limit: False
 - Repository ID: 343965132
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T11:23:26+00:00
+- Captured: 2026-12-11T09:22:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,11 +65,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 310,643,476 |
-| HTML | 69,312,552 |
-| Python | 54,534 |
-| Vue | 3,931 |
-| JavaScript | 1,960 |
+| Jupyter Notebook | 310,649,190 |
+| HTML | 69,313,645 |
+| Python | 66,101 |
+| JavaScript | 4,049 |
+| Vue | 3,774 |
 | Dockerfile | 1,371 |
 | CSS | 394 |
 
@@ -79,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - package.json (capture: captured) — dependency clues: docsify-to-pdf
 - .devcontainer/Dockerfile (capture: captured)
-- quiz-app/package.json (capture: captured) — dependency clues: @vue/cli-plugin-babel, @vue/cli-plugin-eslint, @vue/cli-service, babel-eslint, core-js, eslint, eslint-plugin-vue, vue, vue-i18n, vue-router, vue-template-compiler
+- quiz-app/package.json (capture: captured) — dependency clues: @eslint/js, @vitejs/plugin-vue, @vue/compiler-sfc, eslint, eslint-plugin-vue, vite, vue, vue-eslint-parser, vue-i18n, vue-router
 - 3-Web-App/1-Web-App/solution/web-app/requirements.txt (capture: captured) — dependency clues: flask, numpy, pandas, scikit-learn
 
 - Manifest scan truncated by GitHub: False
@@ -91,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 92527
-- Forks at capture: 22992
-- Last updated: 2026-11-29T07:18:43Z
-- Last pushed: 2026-11-07T00:35:05Z
+- Stars at capture: 92644
+- Forks at capture: 23025
+- Last updated: 2026-12-06T07:34:02Z
+- Last pushed: 2026-12-02T08:03:58Z
 - Topics: data-science, education, machine-learning, machine-learning-algorithms, machinelearning, machinelearning-python, microsoft-for-beginners, ml, python, r, scikit-learn, scikit-learn-python
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T13:18:58+00:00
+- Captured: 2026-12-11T09:38:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,9 +70,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 86
-- Forks at capture: 64
+- Forks at capture: 65
 - Last updated: 2026-11-20T10:11:24Z
-- Last pushed: 2026-11-26T03:39:57Z
+- Last pushed: 2026-12-02T15:34:02Z
 - Topics: firmware, ovmf, projectmu, qemu, uefi, uefi-development
 
 ## Required manual review

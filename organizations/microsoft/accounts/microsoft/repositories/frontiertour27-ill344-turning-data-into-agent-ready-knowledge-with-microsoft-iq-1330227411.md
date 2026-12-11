@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T12:07:14+00:00
+- Captured: 2026-12-11T08:14:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,8 +59,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 140,379 |
-| Jupyter Notebook | 90,928 |
+| Python | 141,379 |
+| Jupyter Notebook | 86,599 |
 | PowerShell | 47,462 |
 | Bicep | 17,820 |
 | Shell | 1,481 |
@@ -81,9 +81,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 16
-- Forks at capture: 9
+- Forks at capture: 10
 - Last updated: 2026-11-11T06:17:50Z
-- Last pushed: 2026-11-24T14:06:48Z
+- Last pushed: 2026-12-04T21:37:44Z
 - Topics: agent-grounding, agentic-retrieval, ai-agents, ai-tour, ai-tour-2027, azure-ai-search, azure-openai, fabric-iq, foundry-iq, hands-on-lab, microsoft, microsoft-agent-framework, microsoft-iq, model-context-protocol, python, retrieval-augmented-generation, work-iq
 
 ## Required manual review

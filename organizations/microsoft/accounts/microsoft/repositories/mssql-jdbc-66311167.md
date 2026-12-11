@@ -6,7 +6,7 @@
 - Repository: [microsoft/mssql-jdbc](https://github.com/microsoft/mssql-jdbc)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/mssql-jdbc/blob/main/README.md)
-- README blob SHA: 4582613b5cd69bd7dd3e823df8b37d9dcf90221b
+- README blob SHA: a31bd021fe5a4472bb2501924ec68a8a813146d9
 - README bytes captured: 17903
 - README truncated at capture limit: False
 - Repository ID: 66311167
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T12:56:11+00:00
+- Captured: 2026-12-11T09:31:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,7 +77,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 11,733,596 |
+| Java | 11,798,317 |
 
 ## Build and dependency manifest paths
 
@@ -99,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1137
-- Forks at capture: 480
-- Last updated: 2026-11-19T20:07:01Z
-- Last pushed: 2026-11-27T11:08:36Z
+- Stars at capture: 1139
+- Forks at capture: 481
+- Last updated: 2026-12-02T08:29:14Z
+- Last pushed: 2026-12-04T10:42:23Z
 - Topics: Not supplied
 
 ## Required manual review

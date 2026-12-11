@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-10T13:22:30+00:00
+Updated: 2026-12-11T11:37:01+00:00
 
 ## Status counts
 
-- evidence_only: 161
+- evidence_only: 170
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -35,10 +35,19 @@ Updated: 2026-12-10T13:22:30+00:00
 | alodlm-1402442823 | evidence_only | [alodlm-1402442823.md](alodlm-1402442823.md) | [alodlm-1402442823.yaml](alodlm-1402442823.yaml) |
 | amazon-alexa-language-assisted-product-search-526398567 | evidence_only | [amazon-alexa-language-assisted-product-search-526398567.md](amazon-alexa-language-assisted-product-search-526398567.md) | [amazon-alexa-language-assisted-product-search-526398567.yaml](amazon-alexa-language-assisted-product-search-526398567.yaml) |
 | amazon-multilingual-counterfactual-dataset-401606666 | evidence_only | [amazon-multilingual-counterfactual-dataset-401606666.md](amazon-multilingual-counterfactual-dataset-401606666.md) | [amazon-multilingual-counterfactual-dataset-401606666.yaml](amazon-multilingual-counterfactual-dataset-401606666.yaml) |
+| amazon-od3-738208311 | evidence_only | [amazon-od3-738208311.md](amazon-od3-738208311.md) | [amazon-od3-738208311.yaml](amazon-od3-738208311.yaml) |
 | amazon-rtrextractor-738369620 | evidence_only | [amazon-rtrextractor-738369620.md](amazon-rtrextractor-738369620.md) | [amazon-rtrextractor-738369620.yaml](amazon-rtrextractor-738369620.yaml) |
+| ammo-1340020562 | evidence_only | [ammo-1340020562.md](ammo-1340020562.md) | [ammo-1340020562.yaml](ammo-1340020562.yaml) |
 | anollm-large-language-models-for-tabular-anomaly-detection-935119051 | evidence_only | [anollm-large-language-models-for-tabular-anomaly-detection-935119051.md](anollm-large-language-models-for-tabular-anomaly-detection-935119051.md) | [anollm-large-language-models-for-tabular-anomaly-detection-935119051.yaml](anollm-large-language-models-for-tabular-anomaly-detection-935119051.yaml) |
+| anti-aliasing-transformer-439156864 | evidence_only | [anti-aliasing-transformer-439156864.md](anti-aliasing-transformer-439156864.md) | [anti-aliasing-transformer-439156864.yaml](anti-aliasing-transformer-439156864.yaml) |
+| application-eval-data-944658156 | evidence_only | [application-eval-data-944658156.md](application-eval-data-944658156.md) | [application-eval-data-944658156.yaml](application-eval-data-944658156.yaml) |
 | approximately-aligned-decoding-1071184657 | evidence_only | [approximately-aligned-decoding-1071184657.md](approximately-aligned-decoding-1071184657.md) | [approximately-aligned-decoding-1071184657.yaml](approximately-aligned-decoding-1071184657.yaml) |
+| assaying-ood-555295765 | evidence_only | [assaying-ood-555295765.md](assaying-ood-555295765.md) | [assaying-ood-555295765.yaml](assaying-ood-555295765.yaml) |
 | atod-1376041039 | evidence_only | [atod-1376041039.md](atod-1376041039.md) | [atod-1376041039.yaml](atod-1376041039.yaml) |
+| attune-1416133018 | evidence_only | [attune-1416133018.md](attune-1416133018.md) | [attune-1416133018.yaml](attune-1416133018.yaml) |
+| auction-gym-506742955 | evidence_only | [auction-gym-506742955.md](auction-gym-506742955.md) | [auction-gym-506742955.yaml](auction-gym-506742955.yaml) |
+| auto-cot-545918043 | evidence_only | [auto-cot-545918043.md](auto-cot-545918043.md) | [auto-cot-545918043.yaml](auto-cot-545918043.yaml) |
+| auto-rag-eval-803206335 | evidence_only | [auto-rag-eval-803206335.md](auto-rag-eval-803206335.md) | [auto-rag-eval-803206335.yaml](auto-rag-eval-803206335.yaml) |
 | autogda-efficient-grounding-verification-in-rag-935069903 | evidence_only | [autogda-efficient-grounding-verification-in-rag-935069903.md](autogda-efficient-grounding-verification-in-rag-935069903.md) | [autogda-efficient-grounding-verification-in-rag-935069903.yaml](autogda-efficient-grounding-verification-in-rag-935069903.yaml) |
 | automatic-table-to-graph-generation-938371770 | evidence_only | [automatic-table-to-graph-generation-938371770.md](automatic-table-to-graph-generation-938371770.md) | [automatic-table-to-graph-generation-938371770.yaml](automatic-table-to-graph-generation-938371770.yaml) |
 | automating-relational-machine-learning-1167127630 | evidence_only | [automating-relational-machine-learning-1167127630.md](automating-relational-machine-learning-1167127630.md) | [automating-relational-machine-learning-1167127630.yaml](automating-relational-machine-learning-1167127630.yaml) |

@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-10T13:22:36+00:00
+Updated: 2026-12-11T11:37:01+00:00
 
 ## Status counts
 
-- evidence_only: 106
+- evidence_only: 114
 - insufficient_evidence: 2
 - manual_reviewed: 2
 
@@ -110,8 +110,16 @@ Updated: 2026-12-10T13:22:36+00:00
 | keyboard-2222018 | evidence_only | [keyboard-2222018.md](keyboard-2222018.md) | [keyboard-2222018.yaml](keyboard-2222018.yaml) |
 | large-scale-discovery-333108553 | evidence_only | [large-scale-discovery-333108553.md](large-scale-discovery-333108553.md) | [large-scale-discovery-333108553.yaml](large-scale-discovery-333108553.yaml) |
 | libconnman-qt-6683811 | evidence_only | [libconnman-qt-6683811.md](libconnman-qt-6683811.md) | [libconnman-qt-6683811.yaml](libconnman-qt-6683811.yaml) |
+| libmodbus-161632711 | evidence_only | [libmodbus-161632711.md](libmodbus-161632711.md) | [libmodbus-161632711.yaml](libmodbus-161632711.yaml) |
+| libsecutils-396832797 | evidence_only | [libsecutils-396832797.md](libsecutils-396832797.md) | [libsecutils-396832797.yaml](libsecutils-396832797.yaml) |
+| libuta-292233568 | evidence_only | [libuta-292233568.md](libuta-292233568.md) | [libuta-292233568.yaml](libuta-292233568.yaml) |
 | licensedb-751958497 | evidence_only | [licensedb-751958497.md](licensedb-751958497.md) | [licensedb-751958497.yaml](licensedb-751958497.yaml) |
+| lichos-build-system-1469862819 | evidence_only | [lichos-build-system-1469862819.md](lichos-build-system-1469862819.md) | [lichos-build-system-1469862819.yaml](lichos-build-system-1469862819.yaml) |
 | lightweightcmpra-305635143 | evidence_only | [lightweightcmpra-305635143.md](lightweightcmpra-305635143.md) | [lightweightcmpra-305635143.yaml](lightweightcmpra-305635143.yaml) |
+| link-checker-service-299242914 | evidence_only | [link-checker-service-299242914.md](link-checker-service-299242914.md) | [link-checker-service-299242914.yaml](link-checker-service-299242914.yaml) |
+| lint-900730404 | evidence_only | [lint-900730404.md](lint-900730404.md) | [lint-900730404.yaml](lint-900730404.yaml) |
+| linux-5166314 | evidence_only | [linux-5166314.md](linux-5166314.md) | [linux-5166314.yaml](linux-5166314.yaml) |
+| linux-baseline-403644145 | evidence_only | [linux-baseline-403644145.md](linux-baseline-403644145.md) | [linux-baseline-403644145.yaml](linux-baseline-403644145.yaml) |
 | m-fit-87358330 | evidence_only | [m-fit-87358330.md](m-fit-87358330.md) | [m-fit-87358330.yaml](m-fit-87358330.yaml) |
 | netarchtest-236915772 | evidence_only | [netarchtest-236915772.md](netarchtest-236915772.md) | [netarchtest-236915772.yaml](netarchtest-236915772.yaml) |
 | ooasp-515188934 | evidence_only | [ooasp-515188934.md](ooasp-515188934.md) | [ooasp-515188934.yaml](ooasp-515188934.yaml) |

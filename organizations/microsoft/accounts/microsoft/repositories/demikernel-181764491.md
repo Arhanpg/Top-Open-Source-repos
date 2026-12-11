@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T08:30:56+00:00
+- Captured: 2026-12-11T07:27:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1239
+- Stars at capture: 1240
 - Forks at capture: 157
-- Last updated: 2026-11-27T11:41:39Z
-- Last pushed: 2026-07-23T20:52:29Z
+- Last updated: 2026-12-03T07:20:59Z
+- Last pushed: 2026-12-02T17:18:36Z
 - Topics: dpdk, kernel-bypass, libos, linux, network, rdma, spdk
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T15:54:02+00:00
+- Captured: 2026-12-11T07:30:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,6 +72,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- Samples/Desktop/D3D12LinearAlgebra/CMakeLists.txt (capture: captured)
+- Samples/Desktop/D3D12LinearAlgebra/sin-network/CMakeLists.txt (capture: captured)
+- Samples/Desktop/D3D12LinearAlgebra/sin-network/requirements.txt (capture: captured) — dependency clues: numpy
+- Samples/Desktop/D3D12LinearAlgebra/xor-network/CMakeLists.txt (capture: captured)
 - Samples/Desktop/D3D12Raytracing/src/D3D12RaytracingClusteredGeometry/D3D12RaytracingClusteredGeometry.sln (capture: captured)
 - Samples/Desktop/D3D12Raytracing/src/D3D12RaytracingPartitionedTLAS/D3D12RaytracingPartitionedTLAS.sln (capture: captured)
 
@@ -84,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 6890
-- Forks at capture: 2178
-- Last updated: 2026-11-28T01:46:57Z
-- Last pushed: 2026-10-28T19:05:33Z
+- Stars at capture: 6895
+- Forks at capture: 2180
+- Last updated: 2026-12-06T08:05:19Z
+- Last pushed: 2026-12-01T22:01:21Z
 - Topics: Not supplied
 
 ## Required manual review

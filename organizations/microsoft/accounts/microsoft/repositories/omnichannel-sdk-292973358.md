@@ -6,8 +6,8 @@
 - Repository: [microsoft/omnichannel-sdk](https://github.com/microsoft/omnichannel-sdk)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/omnichannel-sdk/blob/main/README.md)
-- README blob SHA: a6eeac550c64f0bebfeed9a2c1d672e6d1b9d4e8
-- README bytes captured: 7422
+- README blob SHA: f07c9b548275a342d766bae3c7694f34ee6a89ca
+- README bytes captured: 8156
 - README truncated at capture limit: False
 - Repository ID: 292973358
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T22:06:11+00:00
+- Captured: 2026-12-11T09:51:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,8 +74,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 307,303 |
-| JavaScript | 5,861 |
+| TypeScript | 322,255 |
+| JavaScript | 5,875 |
 
 ## Build and dependency manifest paths
 
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 24
 - Forks at capture: 40
 - Last updated: 2026-11-11T17:47:24Z
-- Last pushed: 2026-11-17T22:16:25Z
+- Last pushed: 2026-12-05T22:15:58Z
 - Topics: Not supplied
 
 ## Required manual review

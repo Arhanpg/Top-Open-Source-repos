@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T01:51:40+00:00
+- Captured: 2026-12-11T09:19:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,9 +78,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 822
-- Forks at capture: 89
-- Last updated: 2026-11-25T16:59:55Z
-- Last pushed: 2026-11-13T18:42:19Z
+- Forks at capture: 90
+- Last updated: 2026-12-04T21:26:03Z
+- Last pushed: 2026-11-30T19:08:16Z
 - Topics: analyzers, csharp, unity3d
 
 ## Required manual review

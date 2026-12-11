@@ -1,0 +1,138 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:34:02+00:00'
+evidence_fingerprint: d6b3eb1233439651b9d748437c21fb4cb76b2ad4283cc5ca5c94d1fd69c66085
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/OpenSMA
+  repository_id: 1057626920
+  url: https://github.com/NVIDIA/OpenSMA
+  description: Open-source SMA firmware
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T23:14:33Z'
+  stars: 15
+  readme_url: https://github.com/NVIDIA/OpenSMA/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c6e31cd930caccf68813e53ef1e9d8254a9d7ac5
+  manifest_paths:
+  - corepdk/modules/spdm/src/app/libspdm/CMakeLists.txt
+  - corepdk/modules/spdm/src/app/libspdm/library/spdm_common_lib/CMakeLists.txt
+  - corepdk/modules/spdm/src/app/libspdm/library/spdm_crypt_lib/CMakeLists.txt
+  - corepdk/modules/spdm/src/app/libspdm/library/spdm_requester_lib/CMakeLists.txt
+  - corepdk/modules/spdm/src/app/libspdm/library/spdm_responder_lib/CMakeLists.txt
+  - corepdk/modules/spdm/src/app/libspdm/library/spdm_secured_message_lib/CMakeLists.txt
+  source_files_inspected:
+  - corepdk/modules/mctp-cpp/src/main.cpp
+  - corepdk/modules/pldm-fd/src/main.cpp
+  - corepdk/modules/spdm/src/main.cpp
+  - corepdk/ubs/src/selftests/cdoc/src/main.cpp
+  repository_tree:
+    status: captured
+    sha: 1f12447a8b53672ae231fe31aeb81da1506dc89f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Instructions to build helloworld FW
+  why_used: Open-source SMA firmware
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - Ada
+    - CMake
+    - Makefile
+    - Python
+    - CSS
+    - Shell
+    - Linker Script
+    - Assembly
+    - Dockerfile
+    - Perl
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: corepdk/modules/mctp-cpp/src/main.cpp,
+    corepdk/modules/pldm-fd/src/main.cpp, corepdk/modules/spdm/src/main.cpp, corepdk/ubs/src/selftests/cdoc/src/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/OpenSMA/blob/main/README.md
+  path: README.md
+  blob_sha: c6e31cd930caccf68813e53ef1e9d8254a9d7ac5
+  retrieved: true
+- type: manifest
+  path: corepdk/modules/spdm/src/app/libspdm/CMakeLists.txt
+  blob_sha: 9909b25b4327f9e7509dc041b6de86614e8059d7
+  retrieved: true
+- type: manifest
+  path: corepdk/modules/spdm/src/app/libspdm/library/spdm_common_lib/CMakeLists.txt
+  blob_sha: db3e44c47c0cb96848ea3eacbed63c4e556f5dfb
+  retrieved: true
+- type: manifest
+  path: corepdk/modules/spdm/src/app/libspdm/library/spdm_crypt_lib/CMakeLists.txt
+  blob_sha: cebd1fedc83770ae8d8c40a89a22d01067d80d12
+  retrieved: true
+- type: manifest
+  path: corepdk/modules/spdm/src/app/libspdm/library/spdm_requester_lib/CMakeLists.txt
+  blob_sha: b0131ccb966ba90334ea5ff50e2a72dc75fecd3e
+  retrieved: true
+- type: manifest
+  path: corepdk/modules/spdm/src/app/libspdm/library/spdm_responder_lib/CMakeLists.txt
+  blob_sha: 066ca2968a8a72e6cfa038e32203b80c3fa5e8e9
+  retrieved: true
+- type: manifest
+  path: corepdk/modules/spdm/src/app/libspdm/library/spdm_secured_message_lib/CMakeLists.txt
+  blob_sha: 77ab662b8fdf1fd34b30b1cd0bba39afdfe2730a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 13198307
+    C++: 6535671
+    Ada: 405154
+    CMake: 316670
+    Makefile: 225711
+    Python: 177456
+    CSS: 153558
+    Shell: 138066
+    Linker Script: 109623
+    Assembly: 20187
+    Dockerfile: 3870
+    Perl: 3455
+    HTML: 270
+- type: Git tree
+  status: captured
+  sha: 1f12447a8b53672ae231fe31aeb81da1506dc89f
+  truncated: false
+- type: source_file
+  path: corepdk/modules/mctp-cpp/src/main.cpp
+  blob_sha: 18a3cc18ded4042e2428f4352c54ccd371d3e4dd
+  retrieved: true
+- type: source_file
+  path: corepdk/modules/pldm-fd/src/main.cpp
+  blob_sha: d0bcb5982ffcd2ec1edeb43069ac57dc8e811cf0
+  retrieved: true
+- type: source_file
+  path: corepdk/modules/spdm/src/main.cpp
+  blob_sha: 076c4e83e0676c8ca9bb60ae6c1ef56a24090de2
+  retrieved: true
+- type: source_file
+  path: corepdk/ubs/src/selftests/cdoc/src/main.cpp
+  blob_sha: d0bcb5982ffcd2ec1edeb43069ac57dc8e811cf0
+  retrieved: true

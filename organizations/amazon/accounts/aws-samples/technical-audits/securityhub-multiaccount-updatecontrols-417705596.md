@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:45:11+00:00
+- Generated: 2026-12-11T11:14:27+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: SH-UpdateControls.py, utils.py
 - Git tree state: captured
-- Evidence fingerprint: 8081130c3ac1103d2da489265f1348bcd04de6fd1da47569da05dde3cebb70c9
+- Evidence fingerprint: 23ec2711f2a839a941f1164e0cd0adb2ca054d36fea607ff3ba1ceabb09f283c
 
 ## Unverified / unknown
 

@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:16:20+00:00'
+evidence_fingerprint: 53e1837868116313eb76750b22bd33243b395a42170f9724f78e89aabadd58c7
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/libsecutils
+  repository_id: 396832797
+  url: https://github.com/siemens/libsecutils
+  description: Wrapper library for commonly used OpenSSL features, providing a simpler, more application-oriented
+    API.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T09:18:21Z'
+  stars: 6
+  readme_url: https://github.com/siemens/libsecutils/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7a09b423f9f7cedc3e18f4cd0bad5011816c09a2
+  manifest_paths:
+  - CMakeLists.txt
+  - coverage/Makefile
+  - src/CMakeLists.txt
+  - src/libsecutils/CMakeLists.txt
+  - src/util/CMakeLists.txt
+  - src/libsecutils/include/CMakeLists.txt
+  source_files_inspected:
+  - src/libsecutils/include/secutils/basic.h
+  - src/libsecutils/include/secutils/certstatus/cdp_util.h
+  - src/libsecutils/include/secutils/certstatus/certstatus.h
+  - src/libsecutils/include/secutils/certstatus/crl_mgmt.h
+  repository_tree:
+    status: captured
+    sha: b76d7fb46f28a68340dbb1f3d89964bfc3f1adec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The library provides easier access to some of the functions provided by OpenSSL. It does not attempt
+    to wrap its data types but adds some functionality for file access, file protection, configuration handling,
+    HTTP and TLS connections, certificate verification and status checking with CRLs and/or OCSP, and logging. The
+    Unified Trust Anchor (UTA) library can be used for enhanced file protection.
+  why_used: Wrapper library for commonly used OpenSSL features, providing a simpler, more application-oriented API.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - CMake
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/libsecutils/include/secutils/basic.h,
+    src/libsecutils/include/secutils/certstatus/cdp_util.h, src/libsecutils/include/secutils/certstatus/certstatus.h,
+    src/libsecutils/include/secutils/certstatus/crl_mgmt.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/libsecutils/blob/master/README.md
+  path: README.md
+  blob_sha: 7a09b423f9f7cedc3e18f4cd0bad5011816c09a2
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 527c238797591b0d63ab28ae454e658c03674812
+  retrieved: true
+- type: manifest
+  path: coverage/Makefile
+  blob_sha: 2f892021f0bb17fd073143df5f509fc9ca3e2abd
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: 6cb8290a7ad8df6465a2e3984c51bc56603de5b2
+  retrieved: true
+- type: manifest
+  path: src/libsecutils/CMakeLists.txt
+  blob_sha: 87133b81a8f2078617808158ae270f73df787df6
+  retrieved: true
+- type: manifest
+  path: src/util/CMakeLists.txt
+  blob_sha: cf67170ff0e662933ae63947b5db5b8a9e83bae4
+  retrieved: true
+- type: manifest
+  path: src/libsecutils/include/CMakeLists.txt
+  blob_sha: d86b8c43585f18d1c552f32aa96d1e09b4c1aa83
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 516936
+    CMake: 30847
+    Makefile: 18563
+- type: Git tree
+  status: captured
+  sha: b76d7fb46f28a68340dbb1f3d89964bfc3f1adec
+  truncated: false
+- type: source_file
+  path: src/libsecutils/include/secutils/basic.h
+  blob_sha: e8ba9c48922fe5cbf4e9ddf2e4d7a3fa6bcfb434
+  retrieved: true
+- type: source_file
+  path: src/libsecutils/include/secutils/certstatus/cdp_util.h
+  blob_sha: c34215ae73ff1b00a7b0073dd7955aa543d66d42
+  retrieved: true
+- type: source_file
+  path: src/libsecutils/include/secutils/certstatus/certstatus.h
+  blob_sha: 21533ea42ef2b97659d812c5eba3caf08b1f896d
+  retrieved: true
+- type: source_file
+  path: src/libsecutils/include/secutils/certstatus/crl_mgmt.h
+  blob_sha: 1eac35fa0ed3de81a7b13a3022af3e243461ae5a
+  retrieved: true

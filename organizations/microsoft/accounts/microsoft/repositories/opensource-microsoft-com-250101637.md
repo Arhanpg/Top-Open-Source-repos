@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T22:40:19+00:00
+- Captured: 2026-12-11T09:55:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1208
-- Forks at capture: 602
-- Last updated: 2026-11-28T14:23:51Z
-- Last pushed: 2026-11-19T05:03:06Z
+- Stars at capture: 1210
+- Forks at capture: 604
+- Last updated: 2026-12-05T23:19:07Z
+- Last pushed: 2026-12-05T19:37:48Z
 - Topics: open-source, ospo, site
 
 ## Required manual review

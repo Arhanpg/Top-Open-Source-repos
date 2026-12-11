@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-09T19:11:52+00:00'
-evidence_fingerprint: ebd39aeea450cf418c6e26346a820a2af4c8904846baf0b8f89316f41878ab99
+generated_at: '2026-12-11T11:30:48+00:00'
+evidence_fingerprint: d9e383dbf2c87f1ecafd448ccc84b2f89b73b8aa2afabc88ddad78d09b7af635
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -38,7 +38,12 @@ analysis:
     HTML/CSS infographics, with image generators as aesthetic guidance.'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - JavaScript
+    - Shell
+    - HTML
+    - CSS
     frameworks_and_libraries: []
     dependencies:
     - ImageHash
@@ -110,7 +115,12 @@ evidence_sources:
   blob_sha: 469cf3cf4192015d3d7a83936d7272056d21d7f6
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 985227
+    JavaScript: 112944
+    Shell: 51144
+    HTML: 19400
+    CSS: 4791
 - type: Git tree
   status: captured
   sha: 381936e6f2d12d9cf6de0c9e3afc16c80a326e54

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-04T12:25:16+00:00
+- Captured: 2026-12-11T08:49:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -91,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 60
 - Forks at capture: 60
 - Last updated: 2026-10-03T21:16:29Z
-- Last pushed: 2026-11-25T22:45:21Z
+- Last pushed: 2026-12-03T03:41:26Z
 - Topics: azure, azure-cosmos-db, confluent-hub, cosmos, cosmosdb, kafka, kafka-connect, kafka-connector, sink, sink-connector, source, source-connector
 
 ## Required manual review

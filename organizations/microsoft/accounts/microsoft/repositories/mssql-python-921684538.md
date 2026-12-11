@@ -6,8 +6,8 @@
 - Repository: [microsoft/mssql-python](https://github.com/microsoft/mssql-python)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/mssql-python/blob/main/README.md)
-- README blob SHA: 93bd917e133a41cc814c99350523a6cdf566f4d4
-- README bytes captured: 57336
+- README blob SHA: d93cd236159aea52c5d10bb9059b2b1408227b03
+- README bytes captured: 67307
 - README truncated at capture limit: False
 - Repository ID: 921684538
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T12:56:59+00:00
+- Captured: 2026-12-11T09:31:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,14 +53,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Text encoding
 - Cursor size and native buffer limits
 - Native JSON (preview)
+- JSON procedure output parameters
+- dbo.UpdateDocument: @result JSON OUTPUT, @document JSON OUTPUT
+- Existing internal async cursor, compatible core, and JSON-capable server:
 - Native vector values
 - dbo.EchoEmbedding: @input VECTOR(3), @output VECTOR(3) OUTPUT,
 - @inout VECTOR(3) OUTPUT
-- Enable the full v2 matrix only after provisioning a compatible driver/server:
-- Batch parameter inference
-- Getting Started Examples
-- Establish a connection
-- Specify connection string (semicolon-delimited key=value format preserved)
+- dbo.Embeddings already exists: (id INT, embedding VECTOR(3, FLOAT16)).
+- Use a separate source connection and an existing destination table.
 
 ## README section evidence excerpts
 
@@ -84,9 +84,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,134,508 |
-| C++ | 864,380 |
-| Shell | 39,374 |
+| Python | 5,239,937 |
+| C++ | 881,592 |
+| Shell | 39,460 |
 | CMake | 20,460 |
 | Batchfile | 14,697 |
 | PowerShell | 5,717 |
@@ -111,10 +111,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 484
-- Forks at capture: 64
-- Last updated: 2026-11-24T07:03:49Z
-- Last pushed: 2026-11-28T13:32:47Z
+- Stars at capture: 485
+- Forks at capture: 67
+- Last updated: 2026-12-05T23:51:42Z
+- Last pushed: 2026-12-04T08:09:22Z
 - Topics: microsoft, microsoft-sql-server, python, sql-server
 
 ## Required manual review

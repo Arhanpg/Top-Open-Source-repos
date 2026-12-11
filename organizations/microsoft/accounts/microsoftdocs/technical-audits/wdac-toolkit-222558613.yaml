@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:12:36+00:00'
+evidence_fingerprint: 4349190e8c70de66b852d18cd0c58994c841c5a50daf8bacdbf893edd2f704e1
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/WDAC-Toolkit
+  repository_id: 222558613
+  url: https://github.com/MicrosoftDocs/WDAC-Toolkit
+  description: 'Documentation and tools to access Windows Defender Application Control (WDAC) technology. '
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-12T05:26:17Z'
+  stars: 299
+  readme_url: https://github.com/MicrosoftDocs/WDAC-Toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 57e9764e1367598f2dbfb3696611a54eddf5172b
+  manifest_paths: []
+  source_files_inspected:
+  - AppLocker-Policy-Converter/app/AppLocker-Policy-Converter/AppLocker-Policy-Converter/AppLocker.cs
+  - AppLocker-Policy-Converter/app/AppLocker-Policy-Converter/AppLocker-Policy-Converter/cipolicy.cs
+  - AppLocker-Policy-Converter/app/AppLocker-Policy-Converter/AppLocker-Policy-Converter/Helper.cs
+  - AppLocker-Policy-Converter/app/AppLocker-Policy-Converter/AppLocker-Policy-Converter/Program.cs
+  repository_tree:
+    status: captured
+    sha: dda5abf49af6003fd095ff0261411d7803eb2e9b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The WDAC Policy Wizard is a tool developed by the Microsoft Windows Defender Application Control (WDAC)
+    feature team to enable IT professionals in creating powerful WDAC policies for deployment.
+  why_used: Documentation and tools to access Windows Defender Application Control (WDAC) technology.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AppLocker-Policy-Converter/app/AppLocker-Policy-Converter/AppLocker-Policy-Converter/AppLocker.cs,
+    AppLocker-Policy-Converter/app/AppLocker-Policy-Converter/AppLocker-Policy-Converter/cipolicy.cs, AppLocker-Policy-Converter/app/AppLocker-Policy-Converter/AppLocker-Policy-Converter/Helper.cs,
+    AppLocker-Policy-Converter/app/AppLocker-Policy-Converter/AppLocker-Policy-Converter/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/WDAC-Toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: 57e9764e1367598f2dbfb3696611a54eddf5172b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1241913
+    PowerShell: 83662
+- type: Git tree
+  status: captured
+  sha: dda5abf49af6003fd095ff0261411d7803eb2e9b
+  truncated: false
+- type: source_file
+  path: AppLocker-Policy-Converter/app/AppLocker-Policy-Converter/AppLocker-Policy-Converter/AppLocker.cs
+  blob_sha: 134b31704e4fdaeb1444963115a6830d4283e506
+  retrieved: true
+- type: source_file
+  path: AppLocker-Policy-Converter/app/AppLocker-Policy-Converter/AppLocker-Policy-Converter/cipolicy.cs
+  blob_sha: 13998465092c7f3c4b01ad6043f8ada4546f09a3
+  retrieved: true
+- type: source_file
+  path: AppLocker-Policy-Converter/app/AppLocker-Policy-Converter/AppLocker-Policy-Converter/Helper.cs
+  blob_sha: 3305ccb99d22590df27cdda09d82a0054fe79dfc
+  retrieved: true
+- type: source_file
+  path: AppLocker-Policy-Converter/app/AppLocker-Policy-Converter/AppLocker-Policy-Converter/Program.cs
+  blob_sha: e15c24215232f81ad823e5121ff0ca6568b3ed72
+  retrieved: true

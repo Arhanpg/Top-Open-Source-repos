@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:26:07+00:00'
+evidence_fingerprint: bd45569d5ddb5f7f7efb3a826c3fa3a41e615bc7e256fe261a21e383ec63197f
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/attune
+  repository_id: 1416133018
+  url: https://github.com/amazon-science/attune
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-05T23:59:06Z'
+  stars: 12
+  readme_url: https://github.com/amazon-science/attune/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b6bdf3d8d86430aa2d595a2ec322dfdbec125cd4
+  manifest_paths: []
+  source_files_inspected:
+  - skill/scripts/profile_analyzer/cli.py
+  - harness/command_guard.py
+  - harness/convergence.py
+  - harness/hooks/pretooluse_guard.py
+  repository_tree:
+    status: captured
+    sha: 7be1b6871bc3e921d7455501efd6df71bee0894e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'ATTUNE turns a coding agent into a training-throughput tuner. Give it a working training recipe and
+    a GPU-hour budget: it runs short benchmark jobs, profiles them, and changes one setting at a time to make the
+    recipe faster. A correctness gate checks that a faster recipe still trains the same model before it ships.'
+  why_used: 'ATTUNE turns a coding agent into a training-throughput tuner. Give it a working training recipe and
+    a GPU-hour budget: it runs short benchmark jobs, profiles them, and changes one setting at a time to make the
+    recipe faster. A correctness gate checks that a faster recipe still trains the same model before it ships.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: skill/scripts/profile_analyzer/cli.py,
+    harness/command_guard.py, harness/convergence.py, harness/hooks/pretooluse_guard.py'
+  setup_and_usage:
+  - 'Quick start: 1. Run the tests (no cluster needed):'
+  - 'Quick start: python3 -m pytest harness/tests skill/scripts/profile_analyzer/tests skill/scripts/tests'
+  - 'Quick start: 2. Configure: cp config.example.env config.env, fill in your cluster, storage, image and run prefix,
+    then'
+  - 'Quick start: set -a; . config.env; set +a.'
+  - 'Quick start: 3. Point ATTUNE at your baseline recipe (ATTUNE_BASELINE_YAML), your dataset (AUTOTUNE_DATASET,
+    AUTOTUNE_GBS)'
+  - 'Quick start: and a read-only pod for run logs (AUTOTUNE_LOG_POD).'
+  - 'Quick start: 4. Launch a campaign: AUTOTUNE_GPUH_BUDGET=100 harness/launch_campaign.sh . Resume with'
+  - 'Quick start: --session . The leaderboard is in RESULTS.md, and the final report names the shipped recipe.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/attune/blob/main/README.md
+  path: README.md
+  blob_sha: b6bdf3d8d86430aa2d595a2ec322dfdbec125cd4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 905014
+    Shell: 47657
+- type: Git tree
+  status: captured
+  sha: 7be1b6871bc3e921d7455501efd6df71bee0894e
+  truncated: false
+- type: source_file
+  path: skill/scripts/profile_analyzer/cli.py
+  blob_sha: e3e4704e39ae2b13675664689b86b6f513788b1a
+  retrieved: true
+- type: source_file
+  path: harness/command_guard.py
+  blob_sha: 8fe452570293ea5866a59425c653df44d40eddce
+  retrieved: true
+- type: source_file
+  path: harness/convergence.py
+  blob_sha: 46ba7cb9c12d532915760951cf23e0778f120f37
+  retrieved: true
+- type: source_file
+  path: harness/hooks/pretooluse_guard.py
+  blob_sha: 82aabd4c9ea1ebd1230f8728ed2f08246c26120f
+  retrieved: true

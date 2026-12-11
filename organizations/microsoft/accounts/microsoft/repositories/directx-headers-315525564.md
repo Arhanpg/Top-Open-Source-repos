@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T15:54:49+00:00
+- Captured: 2026-12-11T07:31:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,8 +53,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 3,038,896 |
-| C++ | 1,107,409 |
+| C | 3,176,955 |
+| C++ | 1,111,361 |
 | CMake | 9,511 |
 | Meson | 3,875 |
 
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 753
+- Stars at capture: 754
 - Forks at capture: 209
-- Last updated: 2026-11-27T18:55:16Z
-- Last pushed: 2026-11-25T03:33:25Z
+- Last updated: 2026-12-06T08:07:21Z
+- Last pushed: 2026-12-03T14:40:23Z
 - Topics: d3d12, directx, directx12, microsoft, wsl
 
 ## Required manual review

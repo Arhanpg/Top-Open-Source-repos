@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T12:59:38+00:00
+- Captured: 2026-12-11T08:20:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -107,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 9
-- Forks at capture: 4
-- Last updated: 2026-10-26T04:47:32Z
-- Last pushed: 2026-11-13T13:24:10Z
+- Stars at capture: 10
+- Forks at capture: 5
+- Last updated: 2026-12-01T03:56:54Z
+- Last pushed: 2026-12-03T01:48:17Z
 - Topics: advisories, cve, github-advisory-database, mcp, model-context-protocol, security, typescript
 
 ## Required manual review

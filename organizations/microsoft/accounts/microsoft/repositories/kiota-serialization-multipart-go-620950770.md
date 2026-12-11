@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-04T22:19:03+00:00
+- Captured: 2026-12-11T08:55:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,9 +68,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 8
-- Forks at capture: 5
+- Forks at capture: 6
 - Last updated: 2026-11-11T14:27:59Z
-- Last pushed: 2026-11-26T01:13:00Z
+- Last pushed: 2026-12-04T11:41:56Z
 - Topics: go, kiota
 
 ## Required manual review

@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:23:03+00:00'
+evidence_fingerprint: eae5d6ee865be403a48286c435243c011317206dd39377b9cfd3acc50b4f72b1
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/assaying-ood
+  repository_id: 555295765
+  url: https://github.com/amazon-science/assaying-ood
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-20T15:13:14Z'
+  stars: 9
+  readme_url: https://github.com/amazon-science/assaying-ood/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 06814500f793b890a9709e971e648b0c6d1d5d75
+  manifest_paths:
+  - pyproject.toml
+  - docs/Makefile
+  source_files_inspected:
+  - src/ood_inspector/__init__.py
+  - src/ood_inspector/adaptation.py
+  - src/ood_inspector/api/__init__.py
+  - src/ood_inspector/api/adaptation_config.py
+  repository_tree:
+    status: captured
+    sha: 53a6ec011d12415097af5927cd928e09f9f155eb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The *Assaying Out-of-Distribution Inspector* is a library to evaluate robustness, generalization and
+    fairness properties of neural networks. It is highly configurable with the goal of speeding up and standardizing
+    the robustness testing process of neural networks. It includes a transfer learning classification benchmark
+    for long-tail tasks with 40+ data sets each with multiple real out-of-distribution (OOD) test sets as well as
+    fairness data sets. For evaluation it supports standard accuracy metrics, calibration error, adversarial attacks,
+    demographic parity, explanation infidelity, synthetic corruptions on both in- and out-of-distribution data.
+    For fine-tuning it supports several augmentation strategies (>10 standard transformations plus popular methods
+    such as auto-augment, random-augment, generalized MixUp, and AugMix).
+  why_used: The *Assaying Out-of-Distribution Inspector* is a library to evaluate robustness, generalization and
+    fairness properties of neural networks. It is highly configurable with the goal of speeding up and standardizing
+    the robustness testing process of neural networks. It includes a transfer learning classification benchmark
+    for long-tail tasks with 40+ data sets each with multiple real out-of-distribution (OOD) test sets as well as
+    fairness data sets. For evaluation it supports standard accuracy metrics, calibration error, adversarial attacks,
+    demographic parity, explanation infidelity, synthetic corruptions on both in- and out-of-distribution data.
+    For fine-tuning it supports several augmentation strategies (>10 standard transformations plus popular methods
+    such as auto-augment, random-augment, generalized MixUp, and AugMix).
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ood_inspector/__init__.py,
+    src/ood_inspector/adaptation.py, src/ood_inspector/api/__init__.py, src/ood_inspector/api/adaptation_config.py'
+  setup_and_usage:
+  - 'General usage: All experiments are executed using Hydra. They can be either run from the'
+  - 'General usage: command line (CLI) or via yaml files.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/assaying-ood/blob/main/README.md
+  path: README.md
+  blob_sha: 06814500f793b890a9709e971e648b0c6d1d5d75
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 9065380e673df1ee55ce6197f99d4f39331fe78e
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d0c3cbf1020d5c292abdedf27627c6abe25e2293
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 307116
+    Shell: 11651
+- type: Git tree
+  status: captured
+  sha: 53a6ec011d12415097af5927cd928e09f9f155eb
+  truncated: false
+- type: source_file
+  path: src/ood_inspector/__init__.py
+  blob_sha: a66067f71966f3dd4ee4da56d78d76d8d02c6bb1
+  retrieved: true
+- type: source_file
+  path: src/ood_inspector/adaptation.py
+  blob_sha: 6308ec0a805edf03814858b0b47951204d53e1c0
+  retrieved: true
+- type: source_file
+  path: src/ood_inspector/api/__init__.py
+  blob_sha: b81dda7cd2abe01b99f6946c56571af05b4405b4
+  retrieved: true
+- type: source_file
+  path: src/ood_inspector/api/adaptation_config.py
+  blob_sha: d5b3ad08c29ad890159e68ea2e91b9815de6cb6b
+  retrieved: true

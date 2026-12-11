@@ -6,8 +6,8 @@
 - Repository: [microsoft/durabletask-python](https://github.com/microsoft/durabletask-python)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/durabletask-python/blob/main/README.md)
-- README blob SHA: 4ec9704d4592420d0bcd3a01f2ad12b3c5fc02e9
-- README bytes captured: 5592
+- README blob SHA: 90ba41ad92fa5ae227d581dbb3a4201cd2a35019
+- README bytes captured: 7974
 - README truncated at capture limit: False
 - Repository ID: 627664515
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T18:26:52+00:00
+- Captured: 2026-12-11T07:41:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,6 +36,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - References
 - Optional Features
 - Orchestration ID Reuse
+- Async Orchestrators
 - Task Hub Query Filters
 - Set Serialization
 - Entity IDs
@@ -57,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,146,751 |
+| Python | 3,395,620 |
 | Makefile | 1,583 |
 
 ## Build and dependency manifest paths
@@ -81,9 +82,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 40
-- Forks at capture: 36
+- Forks at capture: 38
 - Last updated: 2026-11-11T19:50:41Z
-- Last pushed: 2026-11-27T21:34:25Z
+- Last pushed: 2026-12-04T22:45:05Z
 - Topics: Not supplied
 
 ## Required manual review

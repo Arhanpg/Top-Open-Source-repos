@@ -6,8 +6,8 @@
 - Repository: [microsoft/fabric-sdk-go](https://github.com/microsoft/fabric-sdk-go)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/fabric-sdk-go/blob/main/README.md)
-- README blob SHA: 6f1b081ada63bc051e9529c36726acb83b8774f5
-- README bytes captured: 19207
+- README blob SHA: 5e09fd30053695c848509d2d58c1c03f44eb1433
+- README bytes captured: 19856
 - README truncated at capture limit: False
 - Repository ID: 730959320
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T22:44:11+00:00
+- Captured: 2026-12-11T07:56:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,7 +78,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 42,692 |
+| Go | 44,515 |
 
 ## Build and dependency manifest paths
 
@@ -96,9 +96,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 20
-- Forks at capture: 6
+- Forks at capture: 7
 - Last updated: 2026-11-10T14:54:07Z
-- Last pushed: 2026-11-24T08:54:58Z
+- Last pushed: 2026-12-01T02:04:52Z
 - Topics: api-client, fabric, go, golang, microsoft-fabric, sdk, sdk-go
 
 ## Required manual review

@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:22:55+00:00'
+evidence_fingerprint: baed4cb6e93db599bf88ccd6d3a62dd1d598961655326a7b65896cf1c4340921
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/certlint
+  repository_id: 49677306
+  url: https://github.com/amazon-archives/certlint
+  description: X.509 certificate linter
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-02-13T14:29:15Z'
+  stars: 159
+  readme_url: https://github.com/amazon-archives/certlint/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e7f6550991082e84bc0ba828ea6377b7c7cf326f
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - lib/certlint.rb
+  - lib/certlint/cablint.rb
+  - lib/certlint/certextlint.rb
+  - lib/certlint/certlint.rb
+  repository_tree:
+    status: captured
+    sha: ced355db21bb02299417e8dbaba6f3ac0f444964
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: X.509 certificate linter
+  why_used: X.509 certificate linter
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Ruby
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/certlint.rb, lib/certlint/cablint.rb,
+    lib/certlint/certextlint.rb, lib/certlint/certlint.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/certlint/blob/master/README.md
+  path: README.md
+  blob_sha: e7f6550991082e84bc0ba828ea6377b7c7cf326f
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 81a2acce7bf1273dce272105875fe3ab9df60b56
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 1214283
+    Ruby: 135594
+    Shell: 448
+- type: Git tree
+  status: captured
+  sha: ced355db21bb02299417e8dbaba6f3ac0f444964
+  truncated: false
+- type: source_file
+  path: lib/certlint.rb
+  blob_sha: bc2601c4b55adb9e5fcc95687d572c27594045cc
+  retrieved: true
+- type: source_file
+  path: lib/certlint/cablint.rb
+  blob_sha: c204310d5ccfbd878f7c4dbeefd57793f832951b
+  retrieved: true
+- type: source_file
+  path: lib/certlint/certextlint.rb
+  blob_sha: 336445a0b5ce5ea01021b928de39e5d70d4a84ed
+  retrieved: true
+- type: source_file
+  path: lib/certlint/certlint.rb
+  blob_sha: 2a4529189e06b08731f089ddef8d1c16055b3f7a
+  retrieved: true

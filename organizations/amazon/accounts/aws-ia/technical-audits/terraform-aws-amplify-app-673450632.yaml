@@ -1,0 +1,152 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:32:32+00:00'
+evidence_fingerprint: 2894882baf338b7d55efde80b799be26456d548fbe5bd7298b66b13dcec6dc07
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-amplify-app
+  repository_id: 673450632
+  url: https://github.com/aws-ia/terraform-aws-amplify-app
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-08T16:16:58Z'
+  stars: 1
+  readme_url: https://github.com/aws-ia/terraform-aws-amplify-app/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a38b56f672c10346e9c4f0e1c607962894da6bdc
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  source_files_inspected:
+  - .project_automation/deprecation/entrypoint.sh
+  - .project_automation/deprovision/entrypoint.sh
+  - .project_automation/functional_tests/entrypoint.sh
+  - .project_automation/init/noop.sh
+  repository_tree:
+    status: captured
+    sha: 7272c5f7d8e013db79e18264161f8cb3163002a4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: hcl // This is a template file for a basic deployment. // Modify the parameters below with actual values
+    module "sample-qs" { // location of the module - can be local or git repo source = "aws-ia/amplify-app/aws"
+  why_used: hcl // This is a template file for a basic deployment. // Modify the parameters below with actual values
+    module "sample-qs" { // location of the module - can be local or git repo source = "aws-ia/amplify-app/aws"
+  core_features:
+  - name: Conditional and Dynamic Resource Creation
+    description: Conditional and Dynamic Resource Creation
+    evidence:
+    - README.md#Features
+  - name: Automatic and Manual Branch Creation Support
+    description: Automatic and Manual Branch Creation Support
+    evidence:
+    - README.md#Features
+  - name: Automatic and Manual Branch Deletion Support
+    description: Automatic and Manual Branch Deletion Support
+    evidence:
+    - README.md#Features
+  - name: Automatic Build for Branches Support
+    description: Automatic Build for Branches Support
+    evidence:
+    - README.md#Features
+  - name: Customizable Automatic Branch Creation Patterns Support
+    description: Customizable Automatic Branch Creation Patterns Support
+    evidence:
+    - README.md#Features
+  - name: Pull Request Previews Support
+    description: Pull Request Previews Support
+    evidence:
+    - README.md#Features
+  - name: CodeCommit, GitHub, GitLab support with examples
+    description: CodeCommit, GitHub, GitLab support with examples
+    evidence:
+    - README.md#Features
+  - name: '**Related workshop for deeper explanation**'
+    description: '**Related workshop for deeper explanation**'
+    evidence:
+    - README.md#Features
+  - name: '**Automated Deployment of AWS Amplify Apps with Terraform**'
+    description: '**Automated Deployment of AWS Amplify Apps with Terraform**'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - Dockerfile
+    - Go
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .project_automation/deprecation/entrypoint.sh,
+    .project_automation/deprovision/entrypoint.sh, .project_automation/functional_tests/entrypoint.sh, .project_automation/init/noop.sh'
+  setup_and_usage:
+  - 'Basic Usage - CodeCommit Repo with Automatic Branch Creation: // This is a template file for a basic deployment.'
+  - 'Basic Usage - CodeCommit Repo with Automatic Branch Creation: // Modify the parameters below with actual values'
+  - 'Basic Usage - CodeCommit Repo with Automatic Branch Creation: // location of the module - can be local or git
+    repo'
+  - 'Basic Usage - CodeCommit Repo with Automatic Branch Creation: source = "aws-ia/amplify-app/aws"'
+  - 'Basic Usage - CodeCommit Repo with Automatic Branch Creation: create_codecommit_repo = true'
+  - 'Basic Usage - CodeCommit Repo with Automatic Branch Creation: lookup_existing_codecommit_repo = false'
+  - 'Basic Usage - CodeCommit Repo with Automatic Branch Creation: // see /examples for sample_build_spec'
+  - 'Basic Usage - CodeCommit Repo with Automatic Branch Creation: path_to_build_spec = "/path/to/your/build/spec/file"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-amplify-app/blob/main/README.md
+  path: README.md
+  blob_sha: a38b56f672c10346e9c4f0e1c607962894da6bdc
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: adc8ede8b145c1461661076ac8d2b814f3a88f69
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 65b750142539770f9ed874376849368441677f7e
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: dee8968a59804384257039807cd1219b19b31cf6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 14106
+    Shell: 4450
+    Dockerfile: 2303
+    Go: 359
+- type: Git tree
+  status: captured
+  sha: 7272c5f7d8e013db79e18264161f8cb3163002a4
+  truncated: false
+- type: source_file
+  path: .project_automation/deprecation/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/deprovision/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/functional_tests/entrypoint.sh
+  blob_sha: f603f9b2ed7e642ecc31b4e46dc0750a6a07e310
+  retrieved: true
+- type: source_file
+  path: .project_automation/init/noop.sh
+  blob_sha: 052b47d94e59d8c2c622e6c1749b6235213f9b73
+  retrieved: true

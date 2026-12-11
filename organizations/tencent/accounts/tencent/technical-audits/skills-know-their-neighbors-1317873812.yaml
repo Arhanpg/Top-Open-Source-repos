@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:34:41+00:00'
+evidence_fingerprint: 893e5bd6f5512f7272f797340ac89762f5032a4864ed711d5e8aff0f303d3653
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Skills-Know-Their-Neighbors
+  repository_id: 1317873812
+  url: https://github.com/Tencent/Skills-Know-Their-Neighbors
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-06T04:11:00Z'
+  stars: 11
+  readme_url: https://github.com/Tencent/Skills-Know-Their-Neighbors/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9b5bc41c1239ce0881b0c07ab09293d9478dff40
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - code/retrieve.py
+  - code/verify.py
+  - run_all.sh
+  repository_tree:
+    status: captured
+    sha: 77db998ee0abe00cb78edeff58e63160bf50957f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Reproducibility package for *Skills Know Their Neighbors: Cluster-Contrastive Capability Pages for Skill
+    Retrieval*.'
+  why_used: 'Reproducibility package for *Skills Know Their Neighbors: Cluster-Contrastive Capability Pages for
+    Skill Retrieval*.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - numpy
+    - scipy
+    - sentence-transformers
+    - torch
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: code/retrieve.py,
+    code/verify.py, run_all.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Skills-Know-Their-Neighbors/blob/main/README.md
+  path: README.md
+  blob_sha: 9b5bc41c1239ce0881b0c07ab09293d9478dff40
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 117fb0d1c4bc6a73c1079fb866daf375d440ed2b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 18754
+    Shell: 2729
+- type: Git tree
+  status: captured
+  sha: 77db998ee0abe00cb78edeff58e63160bf50957f
+  truncated: false
+- type: source_file
+  path: code/retrieve.py
+  blob_sha: d548129d8060fddfb7e9fa02be72878fd0f36880
+  retrieved: true
+- type: source_file
+  path: code/verify.py
+  blob_sha: dcef03c34ea37dc90fbd70fbfdc262ba9e34d9ab
+  retrieved: true
+- type: source_file
+  path: run_all.sh
+  blob_sha: b187ee8aed5dfb444fa504f8ee50a3c986312742
+  retrieved: true

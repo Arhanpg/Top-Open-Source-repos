@@ -1,0 +1,165 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:28:00+00:00'
+evidence_fingerprint: a6c9610051d82dc6a0c28455af6d1f597d1d48418338c323c0e2fd288bfa68ce
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/OWL
+  repository_id: 1076526906
+  url: https://github.com/NVIDIA/OWL
+  description: The OptiX Wrappers Library
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-12T15:50:51Z'
+  stars: 48
+  readme_url: https://github.com/NVIDIA/OWL/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7c3a5ac3c7322f3d339f2b3b750526a4f40ffe62
+  manifest_paths:
+  - CMakeLists.txt
+  - 3rdParty/CMakeLists.txt
+  - owl/CMakeLists.txt
+  - prime/CMakeLists.txt
+  - samples/CMakeLists.txt
+  - 3rdParty/stb_image/CMakeLists.txt
+  source_files_inspected:
+  - .github/action-scripts/install_cuda_ubuntu.sh
+  - 3rdParty/optix/include/internal/optix_device_impl.h
+  - 3rdParty/optix/include/internal/optix_device_impl_transformations.h
+  - 3rdParty/optix/include/internal/optix_micromap_impl.h
+  repository_tree:
+    status: captured
+    sha: 5af3c1b69dddf8adf54041fd3aae748b49a5e224
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Build Status:'
+  why_used: The OptiX Wrappers Library
+  core_features:
+  - name: multi-level instancing
+    description: multi-level instancing
+    evidence:
+    - README.md#OWL Features
+  - name: accel structure refitting (compaction is always on)
+    description: accel structure refitting (compaction is always on)
+    evidence:
+    - README.md#OWL Features
+  - name: multiple raygen programs and multiple ray types
+    description: multiple raygen programs and multiple ray types
+    evidence:
+    - README.md#OWL Features
+  - name: motion blur, including instance motion blur
+    description: motion blur, including instance motion blur
+    evidence:
+    - README.md#OWL Features
+  - name: multi-GPU support, including proper handling of entities that might
+    description: multi-GPU support, including proper handling of entities that might
+    evidence:
+    - README.md#OWL Features
+  - name: async launches
+    description: async launches
+    evidence:
+    - README.md#OWL Features
+  - name: different buffer types including pinned and managed memory, and
+    description: different buffer types including pinned and managed memory, and
+    evidence:
+    - README.md#OWL Features
+  - name: textures, with different formats and filter modes
+    description: textures, with different formats and filter modes
+    evidence:
+    - README.md#OWL Features
+  - name: triangle mesh and user-defined geometry types (curves to be supported soon)
+    description: triangle mesh and user-defined geometry types (curves to be supported soon)
+    evidence:
+    - README.md#OWL Features
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Cuda
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/action-scripts/install_cuda_ubuntu.sh,
+    3rdParty/optix/include/internal/optix_device_impl.h, 3rdParty/optix/include/internal/optix_device_impl_transformations.h,
+    3rdParty/optix/include/internal/optix_micromap_impl.h'
+  setup_and_usage: []
+  limitations:
+  - 'Building OWL / Supported Platforms: General Requirements:'
+  - 'Building OWL / Supported Platforms: - OptiX. We ship a recent optix.h with OWL, but you still need OptiX'
+  - 'Building OWL / Supported Platforms: in the driver to run it.'
+  - 'Building OWL / Supported Platforms: - CUDA version 12 and newer.'
+  - 'Building OWL / Supported Platforms: - a C++11 capable compiler (regular gcc on CentOS, Ubuntu, or any'
+  - 'Building OWL / Supported Platforms: other Linux should do; as should VS on Windows)'
+  - 'Building OWL / Supported Platforms: To build OWL locally:'
+  - 'Building OWL / Supported Platforms: - Ubuntu (OWL was originally developed on 18 and 20, but today is'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/OWL/blob/main/README.md
+  path: README.md
+  blob_sha: 7c3a5ac3c7322f3d339f2b3b750526a4f40ffe62
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 80f1df93d2df01482ab579f69d1ec54370427c13
+  retrieved: true
+- type: manifest
+  path: 3rdParty/CMakeLists.txt
+  blob_sha: 1f6de6a495a9fae4fde83b3bf80375064944b97e
+  retrieved: true
+- type: manifest
+  path: owl/CMakeLists.txt
+  blob_sha: cd0c5c283cb71c9db6bc7b386d5e09a11d25babb
+  retrieved: true
+- type: manifest
+  path: prime/CMakeLists.txt
+  blob_sha: f74874d698a682828c9ac34f6cbf54351c3909c3
+  retrieved: true
+- type: manifest
+  path: samples/CMakeLists.txt
+  blob_sha: 18d79900e6b7efb6421dcde332d823010272350b
+  retrieved: true
+- type: manifest
+  path: 3rdParty/stb_image/CMakeLists.txt
+  blob_sha: 667284555516a3a9b34c524c1d355b87fb787453
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 556882
+    C: 106440
+    Cuda: 72880
+    CMake: 37488
+- type: Git tree
+  status: captured
+  sha: 5af3c1b69dddf8adf54041fd3aae748b49a5e224
+  truncated: false
+- type: source_file
+  path: .github/action-scripts/install_cuda_ubuntu.sh
+  blob_sha: 7dcb39631a08bf931e45813d4ab1a876790f54b2
+  retrieved: true
+- type: source_file
+  path: 3rdParty/optix/include/internal/optix_device_impl.h
+  blob_sha: aea57d4a98f118fb00b34a6e3a92fc7e58ad0c7f
+  retrieved: true
+- type: source_file
+  path: 3rdParty/optix/include/internal/optix_device_impl_transformations.h
+  blob_sha: cf3be4724e8b4a850e4e1f5bc9979b2dd6f38d7f
+  retrieved: true
+- type: source_file
+  path: 3rdParty/optix/include/internal/optix_micromap_impl.h
+  blob_sha: f6827568cca8d2200bdc082328491d3ca05171d8
+  retrieved: true

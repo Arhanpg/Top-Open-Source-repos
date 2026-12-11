@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T05:33:18+00:00
+- Captured: 2026-12-11T07:17:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,9 +74,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 35
-- Forks at capture: 10
+- Forks at capture: 11
 - Last updated: 2026-11-19T12:37:00Z
-- Last pushed: 2026-09-17T09:16:43Z
+- Last pushed: 2026-12-04T02:13:38Z
 - Topics: command, command-query-response-segregation, cqrs, cqrs-framework, ddd, domain-driven-design, event, mediatr, mediatr-extension, mediatr-library, query
 
 ## Required manual review

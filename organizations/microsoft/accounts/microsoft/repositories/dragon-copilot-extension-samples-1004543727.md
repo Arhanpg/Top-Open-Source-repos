@@ -6,8 +6,8 @@
 - Repository: [microsoft/dragon-copilot-extension-samples](https://github.com/microsoft/dragon-copilot-extension-samples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/dragon-copilot-extension-samples/blob/main/README.md)
-- README blob SHA: 844cb7b8c0c1b1f00d24391b8dee027943c277f8
-- README bytes captured: 5785
+- README blob SHA: 3a8a8b4fba8b0c6374ee381826a2c3670b8c78b7
+- README bytes captured: 6181
 - README truncated at capture limit: False
 - Repository ID: 1004543727
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T17:16:29+00:00
+- Captured: 2026-12-11T07:37:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,12 +65,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 700,556 |
-| C# | 327,689 |
+| TypeScript | 758,086 |
+| C# | 352,818 |
 | Python | 57,758 |
 | CSS | 25,235 |
-| JavaScript | 6,579 |
-| Dockerfile | 3,508 |
+| JavaScript | 18,241 |
+| Dockerfile | 4,987 |
 | HTML | 345 |
 
 ## Build and dependency manifest paths
@@ -78,11 +78,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - tools/dragon-copilot-cli/package.json (capture: captured) — dependency clues: @inquirer/prompts, @types/archiver, @types/fs-extra, @types/jest, @types/js-yaml, @types/node, @typescript/native, ajv, ajv-formats, archiver, chalk, commander, esbuild, fs-extra, jest, js-yaml, postject, rimraf, ts-jest, ts-node
+- physician/tools/conversational-eval/package.json (capture: captured) — dependency clues: playwright
 - radiologists/tools/extensions-sandbox/package.json (capture: captured) — dependency clues: concurrently, jsdom
 - physician/src/models/Dragon.Copilot.Physician.Models/Dragon.Copilot.Physician.Models.csproj (capture: captured)
 - radiologists/src/models/Dragon.Copilot.Radiologists.Models/Dragon.Copilot.Radiologists.Models.csproj (capture: captured)
 - radiologists/tools/extensions-sandbox/client/package.json (capture: captured) — dependency clues: @codemirror/lang-json, @codemirror/lang-yaml, @codemirror/language, @codemirror/state, @codemirror/view, @fluentui/react-components, @fluentui/react-icons, @testing-library/dom, @testing-library/jest-dom, @testing-library/react, @types/react, @types/react-dom, @vitejs/plugin-react, extensions-sandbox-shared, jsdom, react, react-dom, rimraf, typescript, vite
-- radiologists/tools/extensions-sandbox/server/package.json (capture: captured) — dependency clues: @types/cors, @types/express, @types/js-yaml, @types/multer, @types/node, ajv, ajv-formats, cors, express, extensions-sandbox-shared, js-yaml, multer, rimraf, tsx, typescript, vitest
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -94,9 +94,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 18
-- Forks at capture: 18
+- Forks at capture: 19
 - Last updated: 2026-11-05T18:20:43Z
-- Last pushed: 2026-11-23T19:57:29Z
+- Last pushed: 2026-11-30T04:09:06Z
 - Topics: Not supplied
 
 ## Required manual review

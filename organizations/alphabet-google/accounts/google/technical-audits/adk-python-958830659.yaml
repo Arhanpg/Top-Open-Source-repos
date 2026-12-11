@@ -1,0 +1,202 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:13:32+00:00'
+evidence_fingerprint: d8e9c568a9d478036d241e333005449e06e81a60a3094675d1eede62d28ba14f
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/adk-python
+  repository_id: 958830659
+  url: https://github.com/google/adk-python
+  description: An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI
+    agents with flexibility and control.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T21:51:37Z'
+  stars: 22567
+  readme_url: https://github.com/google/adk-python/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c26675ea57aaa38ccd5348625af5909c4de15b5f
+  manifest_paths:
+  - pyproject.toml
+  - contributing/samples/adk_team/adk_knowledge_agent/requirements.txt
+  - contributing/samples/integrations/authn-adk-all-in-one/requirements.txt
+  - contributing/samples/integrations/langchain_youtube_search_agent/requirements.txt
+  - contributing/samples/multimodal/computer_use/requirements.txt
+  - src/google/adk/telemetry/setup.py
+  source_files_inspected:
+  - contributing/samples/core/runner_debug_example/main.py
+  - src/google/adk/apps/app.py
+  - src/google/adk/cli/__main__.py
+  - src/google/adk/cli/cli.py
+  repository_tree:
+    status: captured
+    sha: a9acd43e46ada4e0695327b24b35a8a7b66dc36f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'An open-source, code-first Python framework for building, evaluating, and deploying sophisticated AI
+    agents with flexibility and control. Important Links: ADK in other languages:'
+  why_used: An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents
+    with flexibility and control.
+  core_features:
+  - name: '**Workflow Runtime**: A graph-based execution engine for composing'
+    description: '**Workflow Runtime**: A graph-based execution engine for composing'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Task API**: Structured agent-to-agent delegation with multi-turn task'
+    description: '**Task API**: Structured agent-to-agent delegation with multi-turn task'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Modular Multi-Agent Systems**: Design scalable applications by composing'
+    description: '**Modular Multi-Agent Systems**: Design scalable applications by composing'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Rich Tool Ecosystem**: Utilize pre-built tools, custom functions,'
+    description: '**Rich Tool Ecosystem**: Utilize pre-built tools, custom functions,'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Code-First Development**: Define agent logic, tools, and orchestration'
+    description: '**Code-First Development**: Define agent logic, tools, and orchestration'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Agent Config**: Build agents without code. Check out the'
+    description: '**Agent Config**: Build agents without code. Check out the'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Tool Confirmation**: A tool confirmation flow (HITL) that can guard tool execution with explicit confirmation
+      and custom input.'
+    description: '**Tool Confirmation**: A tool confirmation flow (HITL) that can guard tool execution with explicit
+      confirmation and custom input.'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Deploy Anywhere**: Easily containerize and deploy agents on Cloud Run or'
+    description: '**Deploy Anywhere**: Easily containerize and deploy agents on Cloud Run or'
+    evidence:
+    - README.md#✨ Key Features
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - HTML
+    - JavaScript
+    - HCL
+    - Shell
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - PyJWT
+    - aiosqlite
+    - authlib
+    - browserbase
+    - click
+    - cryptography
+    - fastapi
+    - flask-cors
+    - google-adk
+    - google-auth
+    - google-genai
+    - graphviz
+    - httpx
+    - jsonschema
+    - opentelemetry-api
+    - opentelemetry-sdk
+    - packaging
+    - playwright
+    - pydantic
+    - python-dotenv
+    - python-multipart
+    - pyyaml
+    - requests
+    - rich
+    - starlette
+    - tenacity
+    - termcolor
+    - typing-extensions
+    - uvicorn
+    - watchdog
+    - websockets
+    - youtube_search
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: contributing/samples/core/runner_debug_example/main.py,
+    src/google/adk/apps/app.py, src/google/adk/cli/__main__.py, src/google/adk/cli/cli.py'
+  setup_and_usage:
+  - 'Quick Start: > **Beginner Note:** ADK applications are built using two main classes:'
+  - 'Quick Start: > **Agent** (defines an AI''s instructions, tools, and behavior) and'
+  - 'Quick Start: > **Workflow** (orchestrates agents and tasks in a graph-based flow).'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/adk-python/blob/main/README.md
+  path: README.md
+  blob_sha: c26675ea57aaa38ccd5348625af5909c4de15b5f
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 37db0083de624601a06590b2e9fa6781654344aa
+  retrieved: true
+- type: manifest
+  path: contributing/samples/adk_team/adk_knowledge_agent/requirements.txt
+  blob_sha: 0573996b59c54b698afae6cdab1ddbd75dfd93d3
+  retrieved: true
+- type: manifest
+  path: contributing/samples/integrations/authn-adk-all-in-one/requirements.txt
+  blob_sha: ab3f2b33cbc1f304b862a284dbf6a35344c92dab
+  retrieved: true
+- type: manifest
+  path: contributing/samples/integrations/langchain_youtube_search_agent/requirements.txt
+  blob_sha: 31eedf6f7cbc87421c91ac22b6dfd58a3b353e49
+  retrieved: true
+- type: manifest
+  path: contributing/samples/multimodal/computer_use/requirements.txt
+  blob_sha: 5b1df138320b912c5df97802f9c883e634486c32
+  retrieved: true
+- type: manifest
+  path: src/google/adk/telemetry/setup.py
+  blob_sha: bdcd00eeb14b6ed03cebfdf4ce8f11bc29fad888
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 29383994
+    Jupyter Notebook: 308624
+    HTML: 80683
+    JavaScript: 37874
+    HCL: 14805
+    Shell: 14523
+    CSS: 13274
+    Dockerfile: 833
+- type: Git tree
+  status: captured
+  sha: a9acd43e46ada4e0695327b24b35a8a7b66dc36f
+  truncated: false
+- type: source_file
+  path: contributing/samples/core/runner_debug_example/main.py
+  blob_sha: 195f12cbcba614b33b01b5f7fd74244dc8cdb741
+  retrieved: true
+- type: source_file
+  path: src/google/adk/apps/app.py
+  blob_sha: a2b10f78ec28331489ab0b6b3d550bf3b2589900
+  retrieved: true
+- type: source_file
+  path: src/google/adk/cli/__main__.py
+  blob_sha: be96dddfd38c630076ac6d016f7d184c53ddd794
+  retrieved: true
+- type: source_file
+  path: src/google/adk/cli/cli.py
+  blob_sha: 1b04f4fcd988bf09e49414fd1c1a5bf3bf67ca76
+  retrieved: true

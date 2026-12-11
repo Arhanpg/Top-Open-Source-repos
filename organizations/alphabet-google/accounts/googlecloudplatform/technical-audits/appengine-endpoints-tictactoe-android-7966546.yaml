@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:10:36+00:00'
+evidence_fingerprint: 32ad7631c32585d67f470e0d3f506ad580324a8a9221c3d9dc54c75b6848a8c5
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-endpoints-tictactoe-android
+  repository_id: 7966546
+  url: https://github.com/GoogleCloudPlatform/appengine-endpoints-tictactoe-android
+  description: A simple client for a Tic Tac Toe game using Google Cloud Endpoints and Android.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-01-18T00:41:20Z'
+  stars: 90
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-endpoints-tictactoe-android/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 384af1869eccc4a013dbee188f5bc67318a186e7
+  manifest_paths:
+  - build.gradle
+  - app/build.gradle
+  source_files_inspected:
+  - app/src/main/java/com/google/api/services/tictactoe/model/Board.java
+  - app/src/main/java/com/google/api/services/tictactoe/model/Score.java
+  - app/src/main/java/com/google/api/services/tictactoe/model/ScoreCollection.java
+  - app/src/main/java/com/google/api/services/tictactoe/model/User.java
+  repository_tree:
+    status: captured
+    sha: cf31b77945ba2de5d76eb62068ac4d2120965535
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: appengine-endpoints-tictactoe-android =====================================
+  why_used: A simple client for a Tic Tac Toe game using Google Cloud Endpoints and Android.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/src/main/java/com/google/api/services/tictactoe/model/Board.java,
+    app/src/main/java/com/google/api/services/tictactoe/model/Score.java, app/src/main/java/com/google/api/services/tictactoe/model/ScoreCollection.java,
+    app/src/main/java/com/google/api/services/tictactoe/model/User.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-endpoints-tictactoe-android/blob/master/README.md
+  path: README.md
+  blob_sha: 384af1869eccc4a013dbee188f5bc67318a186e7
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 833eee9a253590a953f5f6037e8b38ab91e0160b
+  retrieved: true
+- type: manifest
+  path: app/build.gradle
+  blob_sha: 0ead6eee51efa0b77f50ef09353c64ab03ab9cfe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 54515
+- type: Git tree
+  status: captured
+  sha: cf31b77945ba2de5d76eb62068ac4d2120965535
+  truncated: false
+- type: source_file
+  path: app/src/main/java/com/google/api/services/tictactoe/model/Board.java
+  blob_sha: 57a275baa1fdf4334f4590b0f29c9c1b8b1dca6d
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/com/google/api/services/tictactoe/model/Score.java
+  blob_sha: 6583057d060edf57c6cbbd7c0da8560c1381b3d1
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/com/google/api/services/tictactoe/model/ScoreCollection.java
+  blob_sha: 8b80bc109a381f9148d84deafb716f0e402e9b51
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/com/google/api/services/tictactoe/model/User.java
+  blob_sha: b71310635e881d7fd68e10a20c7461178332c690
+  retrieved: true

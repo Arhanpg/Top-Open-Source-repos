@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T11:21:01+00:00
+- Captured: 2026-12-11T09:21:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 6078
-- Forks at capture: 2078
-- Last updated: 2026-11-29T03:11:32Z
-- Last pushed: 2026-07-24T02:46:21Z
+- Stars at capture: 6079
+- Forks at capture: 2077
+- Last updated: 2026-12-04T21:19:31Z
+- Last pushed: 2026-12-03T17:52:38Z
 - Topics: hololens, holotoolkit, holotoolkit-unity, mixed-reality, mixedrealitytoolkit, mixedrealitytoolkit-unity, mrtk, openvr, unity
 
 ## Required manual review

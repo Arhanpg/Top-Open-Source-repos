@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-08T07:53:52+00:00'
-evidence_fingerprint: 0943dc79961a7b1a9b0a3e714baec65156faeca8509ca00352201302ba8ca72a
+generated_at: '2026-12-11T11:20:32+00:00'
+evidence_fingerprint: cc6914fa89565c266c100debebe0ad38f4ec84c34f33704960e09f9fe8dd5818
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -43,7 +43,14 @@ analysis:
     MVP.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - TypeScript
+    - Python
+    - CSS
+    - Shell
+    - Dockerfile
+    - HTML
     frameworks_and_libraries: []
     dependencies:
     - '@aws-amplify/auth-construct'
@@ -171,7 +178,14 @@ evidence_sources:
   blob_sha: 4af373072c95f889c574e6e833adad7156024cb9
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 85625
+    TypeScript: 26842
+    Python: 20170
+    CSS: 1900
+    Shell: 856
+    Dockerfile: 602
+    HTML: 363
 - type: Git tree
   status: captured
   sha: c7b0da36e08743814c1fac6ab87c1499af3e5689

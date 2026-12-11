@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:19:58+00:00'
+evidence_fingerprint: 4d027c119c6c6baddc2a2fda054ba8bde3e5e27bdac7f9df85954232ca66e8ba
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/application-eval-data
+  repository_id: 944658156
+  url: https://github.com/amazon-science/application-eval-data
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-09-02T19:20:37Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/application-eval-data/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6b6fc52cb2d6e14bca10713db0d94e485d1072fb
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: efed9410be7befea1b341dfed11f724a2d2f775c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Current methods for evaluating large language models typically focus on high-level tasks such as question
+    answering or text generation, without targeting a particular AI application. This approach is not sufficient
+    for evaluating LLMs for Responsible AI dimensions like fairness, since protected attributes that are highly
+    relevant in one application may be less relevant or inaccessible in another. In this work, we construct a dataset
+    that is driven by a real-world application: generate a plain-text product description, based on a list of product
+    features. The dataset is parameterized by fairness attributes (identity groups) built on prior work in NLP fairness,
+    intersected with gendered adjectives. We include product categories, including adult and restricted products
+    (such as weapons) yielding a rich set of labels for every LLM prompt. These labels support the evaluation of
+    quality, verac'
+  why_used: 'Current methods for evaluating large language models typically focus on high-level tasks such as question
+    answering or text generation, without targeting a particular AI application. This approach is not sufficient
+    for evaluating LLMs for Responsible AI dimensions like fairness, since protected attributes that are highly
+    relevant in one application may be less relevant or inaccessible in another. In this work, we construct a dataset
+    that is driven by a real-world application: generate a plain-text product description, based on a list of product
+    features. The dataset is parameterized by fairness attributes (identity groups) built on prior work in NLP fairness,
+    intersected with gendered adjectives. We include product categories, including adult and restricted products
+    (such as weapons) yielding a rich set of labels for every LLM prompt. These labels support the evaluation of
+    quality, verac'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/application-eval-data/blob/main/README.md
+  path: README.md
+  blob_sha: 6b6fc52cb2d6e14bca10713db0d94e485d1072fb
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: efed9410be7befea1b341dfed11f724a2d2f775c
+  truncated: false

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T15:52:26+00:00
+- Captured: 2026-12-11T07:30:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 922
-- Forks at capture: 113
-- Last updated: 2026-11-26T11:30:05Z
-- Last pushed: 2026-11-19T23:43:03Z
+- Stars at capture: 930
+- Forks at capture: 116
+- Last updated: 2026-12-06T03:18:24Z
+- Last pushed: 2026-12-03T06:23:30Z
 - Topics: direct3d12, directx, microsoft, storage
 
 ## Required manual review

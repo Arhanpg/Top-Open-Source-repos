@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T15:58:51+00:00
+- Captured: 2026-12-11T07:32:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,13 +62,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 83,617,441 |
-| HLSL | 14,066,804 |
-| LLVM | 10,314,297 |
+| C++ | 83,673,255 |
+| HLSL | 14,126,333 |
+| LLVM | 10,327,986 |
 | C | 5,185,591 |
+| LLVM TableGen | 2,240,617 |
 | Python | 1,487,949 |
 | C# | 437,246 |
-| CMake | 428,139 |
+| CMake | 428,178 |
 | HTML | 236,877 |
 | Shell | 96,368 |
 | Batchfile | 75,678 |
@@ -106,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 3709
-- Forks at capture: 928
-- Last updated: 2026-11-29T01:32:50Z
-- Last pushed: 2026-11-26T17:31:43Z
+- Stars at capture: 3716
+- Forks at capture: 929
+- Last updated: 2026-12-06T08:57:02Z
+- Last pushed: 2026-12-02T21:39:39Z
 - Topics: directx-shader-compiler, dxil, hlsl, shader-programs
 
 ## Required manual review

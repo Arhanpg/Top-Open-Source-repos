@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:49:35+00:00
+- Generated: 2026-12-11T11:17:31+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Functions/Dispatcher.py, Functions/DynamodbDummyData.py, Functions/Mapper.py, Functions/Scaler.py
 - Git tree state: captured
-- Evidence fingerprint: 31de14033af7929bf8424ae1bb933164f874f9e947c25140a0009525f9af31bd
+- Evidence fingerprint: 25c817bf3f30e2ee20a9377194683d1634e826a40e79d4031bd53761456f1159
 
 ## Unverified / unknown
 

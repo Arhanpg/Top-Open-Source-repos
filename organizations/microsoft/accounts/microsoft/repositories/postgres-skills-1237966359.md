@@ -6,8 +6,8 @@
 - Repository: [microsoft/postgres-skills](https://github.com/microsoft/postgres-skills)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/postgres-skills/blob/main/README.md)
-- README blob SHA: 198bdc35c2904409ddac5fe314af3068a554b076
-- README bytes captured: 29011
+- README blob SHA: e6a598ff8db196ab1f6e6555f40b8a3a04b1eb5b
+- README bytes captured: 31137
 - README truncated at capture limit: False
 - Repository ID: 1237966359
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T00:20:05+00:00
+- Captured: 2026-12-11T10:10:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Sub-skill Catalog
 - PostgreSQL Foundational (11 sub-skills)
 - Azure Database for PostgreSQL (12 sub-skills)
-- Graph on PostgreSQL — Apache AGE (pg-graph, 11 sub-skills)
+- Graph on PostgreSQL — Apache AGE (pg-graph, 12 sub-skills)
+- Knowledge graph construction on HorizonDB
 - Automated Neo4j migration flow
 - Contributing
 - License
@@ -74,8 +75,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 985,398 |
-| Python | 212,813 |
+| JavaScript | 999,852 |
+| Python | 216,770 |
 
 ## Build and dependency manifest paths
 
@@ -94,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 62
-- Forks at capture: 10
-- Last updated: 2026-11-28T00:06:12Z
-- Last pushed: 2026-11-21T02:53:41Z
+- Stars at capture: 65
+- Forks at capture: 12
+- Last updated: 2026-12-03T09:56:31Z
+- Last pushed: 2026-12-03T22:27:09Z
 - Topics: Not supplied
 
 ## Required manual review

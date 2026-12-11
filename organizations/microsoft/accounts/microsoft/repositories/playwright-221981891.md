@@ -6,8 +6,8 @@
 - Repository: [microsoft/playwright](https://github.com/microsoft/playwright)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/playwright/blob/main/README.md)
-- README blob SHA: a330992e13d0a2721bfc7acc5bf09dce441ccbb5
-- README bytes captured: 11280
+- README blob SHA: db5e7ac20e9566f378e469d9dfb71392ad5564b9
+- README bytes captured: 11282
 - README truncated at capture limit: False
 - Repository ID: 221981891
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T00:02:53+00:00
+- Captured: 2026-12-11T10:06:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,13 +72,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 13,028,745 |
-| HTML | 506,112 |
+| TypeScript | 13,120,519 |
+| HTML | 506,518 |
 | CSS | 313,924 |
 | C++ | 98,574 |
-| JavaScript | 73,517 |
+| JavaScript | 76,139 |
 | Objective-C | 66,998 |
-| Shell | 50,372 |
+| Shell | 50,474 |
 | Java | 20,119 |
 | C | 10,845 |
 | PowerShell | 6,117 |
@@ -108,10 +108,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 101285
-- Forks at capture: 7003
-- Last updated: 2026-11-29T08:31:26Z
-- Last pushed: 2026-11-27T09:20:10Z
+- Stars at capture: 101921
+- Forks at capture: 7090
+- Last updated: 2026-12-06T08:41:24Z
+- Last pushed: 2026-12-05T09:01:46Z
 - Topics: automation, chrome, chromium, e2e-testing, electron, end-to-end-testing, firefox, javascript, playwright, test, test-automation, testing, testing-tools, web, webkit
 
 ## Required manual review

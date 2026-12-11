@@ -6,8 +6,8 @@
 - Repository: [microsoft/power-pages-samples](https://github.com/microsoft/power-pages-samples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/power-pages-samples/blob/main/README.md)
-- README blob SHA: 5b26d158f7f83750f5fd7f636d5ab79eb27e7c03
-- README bytes captured: 10682
+- README blob SHA: 3b75176e1692b51a6ac53349a66e7823faf15c04
+- README bytes captured: 11631
 - README truncated at capture limit: False
 - Repository ID: 1000107194
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T00:28:05+00:00
+- Captured: 2026-12-11T10:11:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -39,6 +39,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Full applications (`samples/spa/apps/`)
 - Single-topic snippets (`samples/spa/snippets/`)
 - Server logic (`samples/server-logic/`)
+- Power Pages SDK (`samples/power-pages-sdk/`)
 - Sample categories
 - Resources
 - Contributing
@@ -68,12 +69,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- samples/power-pages-sdk/311-mobile-app/app/package.json (capture: captured) — dependency clues: @babel/core, @babel/preset-env, @babel/runtime, @react-native/babel-preset, @react-native/eslint-config, @react-native/metro-config, @react-native/typescript-config, @types/react, eslint, prettier, react, react-native, react-native-app-auth, react-native-image-picker, react-native-keychain, react-native-safe-area-context, react-native-svg, react-native-url-polyfill, typescript
+- samples/power-pages-sdk/311-mobile-app/sdk-test/package.json (capture: captured)
+- samples/power-pages-sdk/311-mobile-app/site/package.json (capture: captured) — dependency clues: @types/leaflet, @types/leaflet.markercluster, @types/react, @types/react-dom, @vitejs/plugin-react, leaflet, leaflet.markercluster, lucide-react, react, react-dom, react-router-dom, typescript, vite, zod
 - samples/spa/snippets/authentication/package.json (capture: captured) — dependency clues: @types/react, @types/react-dom, @vitejs/plugin-react, playwright, react, react-dom, react-router-dom, typescript, vite
 - samples/spa/snippets/cloud-flow/package.json (capture: captured) — dependency clues: @types/react, @types/react-dom, @vitejs/plugin-react, react, react-dom, typescript, vite
 - samples/spa/snippets/environment-variables/package.json (capture: captured) — dependency clues: @types/react, @types/react-dom, @vitejs/plugin-react, react, react-dom, typescript, vite
-- samples/spa/snippets/fluent-ui/package.json (capture: captured) — dependency clues: @fluentui/react-components, @fluentui/react-icons, @types/react, @types/react-dom, @vitejs/plugin-react, react, react-dom, typescript, vite
-- samples/spa/snippets/localization/package.json (capture: captured) — dependency clues: @emotion/react, @emotion/styled, @mui/icons-material, @mui/material, @types/node, @types/react, @types/react-dom, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vitejs/plugin-react, eslint, eslint-plugin-react-hooks, eslint-plugin-react-refresh, i18next, react, react-dom, react-i18next, react-router-dom, typescript, vite
-- samples/spa/apps/car-sales-website/angular/package.json (capture: captured) — dependency clues: @angular-devkit/build-angular, @angular/animations, @angular/cdk, @angular/cli, @angular/common, @angular/compiler, @angular/compiler-cli, @angular/core, @angular/forms, @angular/material, @angular/platform-browser, @angular/platform-browser-dynamic, @angular/router, @types/jasmine, jasmine-core, karma, karma-chrome-launcher, karma-coverage, karma-jasmine, karma-jasmine-html-reporter
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -84,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 52
-- Forks at capture: 31
-- Last updated: 2026-11-17T08:55:25Z
-- Last pushed: 2026-11-28T23:05:48Z
+- Stars at capture: 53
+- Forks at capture: 32
+- Last updated: 2026-12-01T16:57:31Z
+- Last pushed: 2026-12-05T23:05:42Z
 - Topics: power-pages, samples, websites
 
 ## Required manual review

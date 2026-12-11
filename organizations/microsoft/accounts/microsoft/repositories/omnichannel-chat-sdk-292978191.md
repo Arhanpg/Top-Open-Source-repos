@@ -6,8 +6,8 @@
 - Repository: [microsoft/omnichannel-chat-sdk](https://github.com/microsoft/omnichannel-chat-sdk)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/omnichannel-chat-sdk/blob/main/README.md)
-- README blob SHA: 9976a70737cc00107b09a7042a5c08526385f967
-- README bytes captured: 53246
+- README blob SHA: d5f74c41c989672dd54e4e5e7b188df1df81f1a5
+- README bytes captured: 53308
 - README truncated at capture limit: False
 - Repository ID: 292978191
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T22:04:59+00:00
+- Captured: 2026-12-11T09:50:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,750,116 |
+| TypeScript | 1,788,448 |
 | JavaScript | 19,145 |
 | HTML | 577 |
 
@@ -103,7 +103,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 67
 - Forks at capture: 63
 - Last updated: 2026-11-09T21:28:11Z
-- Last pushed: 2026-11-24T16:15:18Z
+- Last pushed: 2026-12-05T21:44:00Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T01:30:06+00:00
+- Captured: 2026-12-11T10:22:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,9 +64,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 2,792,200 |
+| C# | 2,793,971 |
 | Python | 241,223 |
-| PowerShell | 27,350 |
+| PowerShell | 27,746 |
 | Shell | 180 |
 | ASP.NET | 110 |
 
@@ -91,9 +91,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 1306
-- Forks at capture: 1496
+- Forks at capture: 1502
 - Last updated: 2026-11-28T21:17:01Z
-- Last pushed: 2026-11-25T12:51:31Z
+- Last pushed: 2026-12-04T17:11:21Z
 - Topics: connector, hacktoberfest, logicapps, microsoft, power-platform, powerapps, powerautomate
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T15:58:01+00:00
+- Captured: 2026-12-11T07:32:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 862
+- Stars at capture: 864
 - Forks at capture: 174
-- Last updated: 2026-11-25T22:25:32Z
-- Last pushed: 2026-11-12T22:35:32Z
+- Last updated: 2026-12-06T08:07:13Z
+- Last pushed: 2026-12-01T21:17:40Z
 - Topics: cpp-library, desktop, directx, directx-11, directx-12, directxmesh, geometry-processing, microsoft, uwp, xbox
 
 ## Required manual review

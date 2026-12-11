@@ -1,0 +1,185 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:26:16+00:00'
+evidence_fingerprint: ceea94accdba52e4e195bcfee15e07ea2e952c89d76c6f27c3e93dee746e65c3
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-cdk-cli-testing
+  repository_id: 865943635
+  url: https://github.com/aws/aws-cdk-cli-testing
+  description: Tests for the AWS CDK CLI
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-22T11:29:50Z'
+  stars: 8
+  readme_url: https://github.com/aws/aws-cdk-cli-testing/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d43124be830786b847efc8525e7f68cd0dfc1564
+  manifest_paths:
+  - package.json
+  - packages/@aws-cdk-testing/cli-integ/package.json
+  - packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/app/docker/Dockerfile
+  - packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/sam_cdk_integ_app/src/docker/DockerImageFunctionConstruct/Dockerfile
+  - packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/sam_cdk_integ_app/src/docker/DockerImageFunctionConstruct/package.json
+  - packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/sam_cdk_integ_app/src/go/GoFunctionConstruct/go.mod
+  source_files_inspected:
+  - packages/@aws-cdk-testing/cli-integ/lib/index.ts
+  - packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/app/app.js
+  - packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/app/lambda/index.js
+  - packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/sam_cdk_integ_app/src/docker/DockerImageFunctionConstruct/app.js
+  repository_tree:
+    status: captured
+    sha: 3b105c7f8e1a0efe1d8b644b728b0e40308edd6b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the integration tests of the AWS CDK CLI repository.
+  why_used: Tests for the AWS CDK CLI
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    - Dockerfile
+    - Go
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-cloudformation'
+    - '@aws-sdk/client-codeartifact'
+    - '@aws-sdk/client-ecr'
+    - '@aws-sdk/client-ecr-public'
+    - '@aws-sdk/client-ecs'
+    - '@aws-sdk/client-iam'
+    - '@aws-sdk/client-lambda'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/client-sns'
+    - '@aws-sdk/client-sso'
+    - '@aws-sdk/client-sts'
+    - '@aws-sdk/credential-providers'
+    - '@cdklabs/cdk-atmosphere-client'
+    - '@cdklabs/eslint-plugin'
+    - '@octokit/rest'
+    - '@smithy/types'
+    - '@smithy/util-retry'
+    - '@stylistic/eslint-plugin'
+    - '@types/fs-extra'
+    - '@types/glob'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/semver'
+    - '@types/yargs'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - axios
+    - cdklabs-projen-project-types
+    - chalk
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-jest
+    - eslint-plugin-prettier
+    - fs-extra
+    - glob
+    - jest
+    - jest-junit
+    - make-runnable
+    - mockttp
+    - node-pty
+    - npm
+    - p-queue
+    - prettier
+    - projen
+    - semver
+    - sinon
+    - ts-jest
+    - ts-mock-imports
+    - ts-node
+    - typescript
+    - unique-names-generator
+    - yaml
+    - yargs
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/@aws-cdk-testing/cli-integ/lib/index.ts,
+    packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/app/app.js, packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/app/lambda/index.js,
+    packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/sam_cdk_integ_app/src/docker/DockerImageFunctionConstruct/app.js'
+  setup_and_usage:
+  - 'Usage: --use-cli-release=2.175.0 \'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-cdk-cli-testing/blob/main/README.md
+  path: README.md
+  blob_sha: d43124be830786b847efc8525e7f68cd0dfc1564
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 15711eb560e6bf66e8947a4afe3417efaa62c02a
+  retrieved: true
+- type: manifest
+  path: packages/@aws-cdk-testing/cli-integ/package.json
+  blob_sha: d7a95728317dce7cab335f656e921fe37f44d45a
+  retrieved: true
+- type: manifest
+  path: packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/app/docker/Dockerfile
+  blob_sha: a7e84d32f529d8fdadf53cb598d2a5b6cb732dfe
+  retrieved: true
+- type: manifest
+  path: packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/sam_cdk_integ_app/src/docker/DockerImageFunctionConstruct/Dockerfile
+  blob_sha: 52bc1cd0050025020fb9e8f1b4cca2a098eda96c
+  retrieved: true
+- type: manifest
+  path: packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/sam_cdk_integ_app/src/docker/DockerImageFunctionConstruct/package.json
+  blob_sha: 09669ff5fbe66103f03e29d7fac2fd482e458215
+  retrieved: true
+- type: manifest
+  path: packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/sam_cdk_integ_app/src/go/GoFunctionConstruct/go.mod
+  blob_sha: ac54bd0c328a19ce1dfc4f8e92fdfcd9a5213615
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 355935
+    JavaScript: 46209
+    Shell: 10685
+    Dockerfile: 373
+    Go: 355
+    Python: 347
+- type: Git tree
+  status: captured
+  sha: 3b105c7f8e1a0efe1d8b644b728b0e40308edd6b
+  truncated: false
+- type: source_file
+  path: packages/@aws-cdk-testing/cli-integ/lib/index.ts
+  blob_sha: 83ebb03379a766e63169922ce72423ae814ccc3a
+  retrieved: true
+- type: source_file
+  path: packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/app/app.js
+  blob_sha: 269b5cdf361331c3ce09de4b54db9e597efe9151
+  retrieved: true
+- type: source_file
+  path: packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/app/lambda/index.js
+  blob_sha: 14f22d487ab081e383609481d7e35e9d01f9776a
+  retrieved: true
+- type: source_file
+  path: packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/sam_cdk_integ_app/src/docker/DockerImageFunctionConstruct/app.js
+  blob_sha: c67f24bcdf6002981a426d919839960163f4a010
+  retrieved: true

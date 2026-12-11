@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-09T19:15:21+00:00'
-evidence_fingerprint: e6dff63a3abf04fe25f3a3b4157cb34df40f69824fb69c7d5832d07b7aff9597
+generated_at: '2026-12-11T11:33:46+00:00'
+evidence_fingerprint: 5dacbe720740e0308d96cf508c327c31d5c734a4e05c249c5f82a6d48012010b
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -41,7 +41,14 @@ analysis:
   why_used: Multiagent Intelligence at Scale
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
+    - TypeScript
+    - JavaScript
+    - Dockerfile
+    - Makefile
+    - Go Template
     frameworks_and_libraries: []
     dependencies:
     - '@agentclientprotocol/sdk'
@@ -103,7 +110,14 @@ evidence_sources:
   blob_sha: 3ba81b173da5718e44a03defa7ae158dbac4c947
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 622439
+    Shell: 133053
+    TypeScript: 111776
+    JavaScript: 111592
+    Dockerfile: 8799
+    Makefile: 5821
+    Go Template: 2106
 - type: Git tree
   status: captured
   sha: 0676b810840540aa6fb72fa881e1121f04f10499

@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:31:12+00:00'
+evidence_fingerprint: 48f975ddbf09d54a3de51a28173b97f7c51766edfd1e5399e48306aebc3ade09
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/thirdparty-cub
+  repository_id: 168033463
+  url: https://github.com/rapidsai/thirdparty-cub
+  description: CUB is a flexible library of cooperative threadblock primitives and other utilities for CUDA kernel
+    programming.
+  default_branch: 1.8.0
+  license_spdx: BSD-3-Clause
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2019-01-28T20:48:26Z'
+  stars: 0
+  readme_url: https://github.com/rapidsai/thirdparty-cub/blob/1.8.0/README.md
+  readme_path: README.md
+  readme_sha: d2a338e76765be9bb335ebab6c99ef3846e69885
+  manifest_paths:
+  - experimental/Makefile
+  - test/Makefile
+  - tune/Makefile
+  - examples/block/Makefile
+  - examples/device/Makefile
+  source_files_inspected:
+  - experimental/histogram/histogram_cub.h
+  - experimental/histogram/histogram_gmem_atomics.h
+  - experimental/histogram/histogram_smem_atomics.h
+  - experimental/sparse_matrix.h
+  repository_tree:
+    status: captured
+    sha: 7b4ffbf48089d370670fe938ae6edd8fa4fb95dc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Current release: v1.8.0 (02/16/2018)'
+  why_used: CUB is a flexible library of cooperative threadblock primitives and other utilities for CUDA kernel
+    programming.
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - C++
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: experimental/histogram/histogram_cub.h,
+    experimental/histogram/histogram_gmem_atomics.h, experimental/histogram/histogram_smem_atomics.h, experimental/sparse_matrix.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/thirdparty-cub/blob/1.8.0/README.md
+  path: README.md
+  blob_sha: d2a338e76765be9bb335ebab6c99ef3846e69885
+  retrieved: true
+- type: manifest
+  path: experimental/Makefile
+  blob_sha: 7165d93320c0d45af4e6aadc7c7f96af22c89d97
+  retrieved: true
+- type: manifest
+  path: test/Makefile
+  blob_sha: 958760a87c068922e6f1840f1cef0f254ea1a698
+  retrieved: true
+- type: manifest
+  path: tune/Makefile
+  blob_sha: 926b340fe4af77d77663281c5874e11fe3a41be4
+  retrieved: true
+- type: manifest
+  path: examples/block/Makefile
+  blob_sha: b173c2a02f2c77b8b6f51546e2ed422d2d02d4d2
+  retrieved: true
+- type: manifest
+  path: examples/device/Makefile
+  blob_sha: fea1494e823291746dfcfbfd6ca68822aa3824fe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 2658531
+    C++: 125290
+    Makefile: 37952
+    Shell: 749
+- type: Git tree
+  status: captured
+  sha: 7b4ffbf48089d370670fe938ae6edd8fa4fb95dc
+  truncated: false
+- type: source_file
+  path: experimental/histogram/histogram_cub.h
+  blob_sha: 07c2e4aa2db26a2f788003e950cb8c82f40a7846
+  retrieved: true
+- type: source_file
+  path: experimental/histogram/histogram_gmem_atomics.h
+  blob_sha: 3308a2851bec88a0b04c17413a92861a74298b89
+  retrieved: true
+- type: source_file
+  path: experimental/histogram/histogram_smem_atomics.h
+  blob_sha: 2c70702e2e267ac070ae2d2d04c73bfb6e6b2e88
+  retrieved: true
+- type: source_file
+  path: experimental/sparse_matrix.h
+  blob_sha: 1fb52333118c1a2d316ba4f0c6391ce69af0a5b8
+  retrieved: true

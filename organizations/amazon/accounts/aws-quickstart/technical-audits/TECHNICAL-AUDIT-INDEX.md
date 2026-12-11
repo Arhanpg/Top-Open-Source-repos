@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-12-10T13:22:34+00:00
+Updated: 2026-12-11T11:37:06+00:00
 
 ## Status counts
 
-- evidence_only: 158
+- evidence_only: 167
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -171,3 +171,12 @@ Updated: 2026-12-10T13:22:34+00:00
 | quickstart-uipath-automation-suite-426325843 | evidence_only | [quickstart-uipath-automation-suite-426325843.md](quickstart-uipath-automation-suite-426325843.md) | [quickstart-uipath-automation-suite-426325843.yaml](quickstart-uipath-automation-suite-426325843.yaml) |
 | quickstart-uipath-orchestrator-249541082 | evidence_only | [quickstart-uipath-orchestrator-249541082.md](quickstart-uipath-orchestrator-249541082.md) | [quickstart-uipath-orchestrator-249541082.yaml](quickstart-uipath-orchestrator-249541082.yaml) |
 | quickstart-uipath-robot-314392603 | evidence_only | [quickstart-uipath-robot-314392603.md](quickstart-uipath-robot-314392603.md) | [quickstart-uipath-robot-314392603.yaml](quickstart-uipath-robot-314392603.yaml) |
+| quickstart-vesoft-nebula-graph-cloud-518497046 | evidence_only | [quickstart-vesoft-nebula-graph-cloud-518497046.md](quickstart-vesoft-nebula-graph-cloud-518497046.md) | [quickstart-vesoft-nebula-graph-cloud-518497046.yaml](quickstart-vesoft-nebula-graph-cloud-518497046.yaml) |
+| quickstart-vmware-tanzu-application-platform-474078337 | evidence_only | [quickstart-vmware-tanzu-application-platform-474078337.md](quickstart-vmware-tanzu-application-platform-474078337.md) | [quickstart-vmware-tanzu-application-platform-474078337.yaml](quickstart-vmware-tanzu-application-platform-474078337.yaml) |
+| quickstart-workshop-labs-169634617 | evidence_only | [quickstart-workshop-labs-169634617.md](quickstart-workshop-labs-169634617.md) | [quickstart-workshop-labs-169634617.yaml](quickstart-workshop-labs-169634617.yaml) |
+| s3-endpoints-and-cfn-239634951 | evidence_only | [s3-endpoints-and-cfn-239634951.md](s3-endpoints-and-cfn-239634951.md) | [s3-endpoints-and-cfn-239634951.yaml](s3-endpoints-and-cfn-239634951.yaml) |
+| terraform-aws-ecs-fargate-125544512 | evidence_only | [terraform-aws-ecs-fargate-125544512.md](terraform-aws-ecs-fargate-125544512.md) | [terraform-aws-ecs-fargate-125544512.yaml](terraform-aws-ecs-fargate-125544512.yaml) |
+| terraform-aws-label-107440131 | evidence_only | [terraform-aws-label-107440131.md](terraform-aws-label-107440131.md) | [terraform-aws-label-107440131.yaml](terraform-aws-label-107440131.yaml) |
+| terraform-aws-rds-aurora-286642341 | evidence_only | [terraform-aws-rds-aurora-286642341.md](terraform-aws-rds-aurora-286642341.md) | [terraform-aws-rds-aurora-286642341.yaml](terraform-aws-rds-aurora-286642341.yaml) |
+| terraform-aws-tfc-workspace-248323005 | evidence_only | [terraform-aws-tfc-workspace-248323005.md](terraform-aws-tfc-workspace-248323005.md) | [terraform-aws-tfc-workspace-248323005.yaml](terraform-aws-tfc-workspace-248323005.yaml) |
+| terraform-aws-transit-gateway-193154803 | evidence_only | [terraform-aws-transit-gateway-193154803.md](terraform-aws-transit-gateway-193154803.md) | [terraform-aws-transit-gateway-193154803.yaml](terraform-aws-transit-gateway-193154803.yaml) |

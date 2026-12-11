@@ -6,8 +6,8 @@
 - Repository: [microsoft/omnichannel-amsclient](https://github.com/microsoft/omnichannel-amsclient)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/omnichannel-amsclient/blob/main/README.md)
-- README blob SHA: a5a8c3bc72562880053c1477fa31eb754018163e
-- README bytes captured: 8991
+- README blob SHA: 6ac5c9352ddbf9421bb568bb1a21807e32ad3b18
+- README bytes captured: 10714
 - README truncated at capture limit: False
 - Repository ID: 386428102
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T22:04:35+00:00
+- Captured: 2026-12-11T09:50:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 103,027 |
+| TypeScript | 133,645 |
 | JavaScript | 1,448 |
 | HTML | 108 |
 
@@ -100,9 +100,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 8
-- Forks at capture: 11
+- Forks at capture: 12
 - Last updated: 2026-10-03T21:43:43Z
-- Last pushed: 2026-11-13T16:54:34Z
+- Last pushed: 2026-12-05T23:08:27Z
 - Topics: Not supplied
 
 ## Required manual review

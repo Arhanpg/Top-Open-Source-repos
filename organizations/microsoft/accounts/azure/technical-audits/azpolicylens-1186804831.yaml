@@ -1,0 +1,67 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:12:10+00:00'
+evidence_fingerprint: 7147559c32b01c1b9628f4009948219512bcff27b77875939411093c52aa0f1c
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzPolicyLens
+  repository_id: 1186804831
+  url: https://github.com/Azure/AzPolicyLens
+  description: AzPolicyLens is a solution that automatically generates wiki documentation for Azure policy. The
+    goal is to ensure that all policies are well-documented, making it easier for the various teams to understand
+    and manage them, as well as providing clarity for customers to understand the policies applied to their resources.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-07T03:03:22Z'
+  stars: 50
+  readme_url: https://github.com/Azure/AzPolicyLens/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2d32279b3757ea44041aa83184547719a10ee913
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 47f4a9500eb81a7ab3d6f756db9cd9f1e4a04ed6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Azure Policy can feel overwhelming due to its complexity and the sheer volume of policies that need
+    to be managed. Organizations often struggle with:'
+  why_used: AzPolicyLens is a solution that automatically generates wiki documentation for Azure policy. The goal
+    is to ensure that all policies are well-documented, making it easier for the various teams to understand and
+    manage them, as well as providing clarity for customers to understand the policies applied to their resources.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzPolicyLens/blob/main/README.md
+  path: README.md
+  blob_sha: 2d32279b3757ea44041aa83184547719a10ee913
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 581387
+- type: Git tree
+  status: captured
+  sha: 47f4a9500eb81a7ab3d6f756db9cd9f1e4a04ed6
+  truncated: false

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-04T22:14:16+00:00
+- Captured: 2026-12-11T08:54:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,12 +52,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Go | 1,112,611 |
 | Ruby | 990,525 |
-| C# | 957,300 |
 | Java | 950,236 |
 | TypeScript | 718,408 |
 | Python | 711,423 |
 | PHP | 697,509 |
 | Swift | 134,574 |
+| C# | 43,876 |
 | Dart | 17,820 |
 | PowerShell | 14,252 |
 | JavaScript | 3,292 |
@@ -85,9 +85,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 117
-- Forks at capture: 41
+- Forks at capture: 42
 - Last updated: 2026-11-11T21:59:46Z
-- Last pushed: 2026-11-27T21:12:54Z
+- Last pushed: 2026-12-04T21:13:34Z
 - Topics: kiota
 
 ## Required manual review

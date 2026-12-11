@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:16:28+00:00'
+evidence_fingerprint: d2a2cfae34b6e68406900d04b199f645b9c1ffae89eb190d96b9efff14963c67
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/ScriptX
+  repository_id: 349344200
+  url: https://github.com/Tencent/ScriptX
+  description: A versatile script engine abstraction layer.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-07T17:39:58Z'
+  stars: 510
+  readme_url: https://github.com/Tencent/ScriptX/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ba3df45f04333e017d8299c9a5728c15a26daa7d
+  manifest_paths:
+  - CMakeLists.txt
+  - test/CMakeLists.txt
+  - backend/JavaScriptCore/CMakeLists.txt
+  - backend/Lua/CMakeLists.txt
+  - backend/Python/CMakeLists.txt
+  - backend/QuickJs/CMakeLists.txt
+  source_files_inspected:
+  - src/Engine.cc
+  - src/Engine.h
+  - src/Engine.hpp
+  - src/Exception.h
+  repository_tree:
+    status: captured
+    sha: 99038f5d2cea655b5ff6891571a23389901eb70b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: A versatile script engine abstraction layer.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - C
+    - Shell
+    - HTML
+    - Objective-C++
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Engine.cc, src/Engine.h,
+    src/Engine.hpp, src/Exception.h'
+  setup_and_usage:
+  - 'Getting started: Some important classes in ScriptX:'
+  - 'Getting started: 3. Value, Null, Object, String, Number, Boolean, Function, Array, ByteBuffer, Unsupported'
+  - 'Getting started: 4. Local , Local , Local , Local , Local , Local , Local , Local , Local , Local'
+  - 'Getting started: Before officially using ScriptX, please spend half an hour **read carefully** the project
+    documents, and be familiar with several concepts in ScriptX.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/ScriptX/blob/main/README.md
+  path: README.md
+  blob_sha: ba3df45f04333e017d8299c9a5728c15a26daa7d
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 56fc7980361c389038001f2fef36eab31ff13333
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: e277e827603626d6a76220c5230efd51526ae4cb
+  retrieved: true
+- type: manifest
+  path: backend/JavaScriptCore/CMakeLists.txt
+  blob_sha: 8795249dd9ef77bc62d3700ca88c2b596f47bcd0
+  retrieved: true
+- type: manifest
+  path: backend/Lua/CMakeLists.txt
+  blob_sha: 62320ede29c502f9217cec79ef1a584427cde58d
+  retrieved: true
+- type: manifest
+  path: backend/Python/CMakeLists.txt
+  blob_sha: 6d96b276d6fb1ecd9d8a42b278e187c10c99b4cf
+  retrieved: true
+- type: manifest
+  path: backend/QuickJs/CMakeLists.txt
+  blob_sha: 2397dd9f3c8277ab45147ca762987b9436f9e0d3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 907101
+    CMake: 29338
+    C: 6576
+    Shell: 6303
+    HTML: 4203
+    Objective-C++: 3045
+    JavaScript: 1061
+- type: Git tree
+  status: captured
+  sha: 99038f5d2cea655b5ff6891571a23389901eb70b
+  truncated: false
+- type: source_file
+  path: src/Engine.cc
+  blob_sha: 7082a2bfdbe14f6449c7db864b5a62ca31b6e734
+  retrieved: true
+- type: source_file
+  path: src/Engine.h
+  blob_sha: 8dfdf0adc2b720a504316e2d8f0a1807930d5b59
+  retrieved: true
+- type: source_file
+  path: src/Engine.hpp
+  blob_sha: e94daa0091efb633884b02065e1567a4d4931149
+  retrieved: true
+- type: source_file
+  path: src/Exception.h
+  blob_sha: 7c1a0256f662dc086afae86deffd03a11a1df6c7
+  retrieved: true

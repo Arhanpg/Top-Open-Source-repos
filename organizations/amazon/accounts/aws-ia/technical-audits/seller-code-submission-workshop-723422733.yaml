@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:11:08+00:00'
+evidence_fingerprint: a5e53afbb7e40a0f45f798c2408887323c5e2fa64c02959b4738a6c199e1812b
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/seller-code-submission-workshop
+  repository_id: 723422733
+  url: https://github.com/aws-ia/seller-code-submission-workshop
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-25T16:23:13Z'
+  stars: 1
+  readme_url: https://github.com/aws-ia/seller-code-submission-workshop/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 79db6a838aea0a2cbe8f62fd68b3f8d97c4f64b8
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  source_files_inspected:
+  - .project_automation/deprecation/entrypoint.sh
+  - .project_automation/deprovision/entrypoint.sh
+  - .project_automation/functional_tests/entrypoint.sh
+  - .project_automation/init/noop.sh
+  repository_tree:
+    status: captured
+    sha: 71b6e9c466a1ec4f6833c6cdc0af4af6257aa0c8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Unknown from inspected evidence
+  why_used: Unknown from inspected evidence
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .project_automation/deprecation/entrypoint.sh,
+    .project_automation/deprovision/entrypoint.sh, .project_automation/functional_tests/entrypoint.sh, .project_automation/init/noop.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/seller-code-submission-workshop/blob/main/README.md
+  path: README.md
+  blob_sha: 79db6a838aea0a2cbe8f62fd68b3f8d97c4f64b8
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: f9e34a8ccee6396ac9fcaf266d236fab12b70932
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 46494e83efad4e7869fc67a662d2be1df902a210
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: 4f5b5b5346c8adbf23d5a6bfe9dcbd09ad3237ce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 2178
+    Dockerfile: 525
+- type: Git tree
+  status: captured
+  sha: 71b6e9c466a1ec4f6833c6cdc0af4af6257aa0c8
+  truncated: false
+- type: source_file
+  path: .project_automation/deprecation/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/deprovision/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/functional_tests/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/init/noop.sh
+  blob_sha: 052b47d94e59d8c2c622e6c1749b6235213f9b73
+  retrieved: true

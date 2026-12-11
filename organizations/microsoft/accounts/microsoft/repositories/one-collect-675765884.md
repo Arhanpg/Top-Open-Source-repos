@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T22:09:47+00:00
+- Captured: 2026-12-11T09:51:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,7 +53,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 1,818,698 |
+| Rust | 1,996,233 |
+| C# | 4,443 |
 | Roff | 4,361 |
 | C | 3,655 |
 | Shell | 1,204 |
@@ -64,10 +65,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- one_collect/Cargo.toml (capture: captured) — dependency clues: anyhow, chrono, cpp_demangle, criterion, flate2, protobuf, rhai, rustc-demangle, sha1, tracing, twox-hash, windows-sys
+- one_collect/Cargo.toml (capture: captured) — dependency clues: anyhow, chrono, cpp_demangle, criterion, flate2, protobuf, quick-xml, rhai, rustc-demangle, sha1, tracing, twox-hash, windows-sys
 - record-trace/Cargo.toml (capture: captured) — dependency clues: ctrlc, engine, tracing
 - record-trace/engine/Cargo.toml (capture: captured) — dependency clues: anyhow, clap, one_collect, tracing, tracing-subscriber
 - record-trace/ffi/Cargo.toml (capture: captured) — dependency clues: engine, tracing
+- one_collect/test_assets/eventsource/EsFixture/EsFixture.csproj (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -79,9 +81,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 33
-- Forks at capture: 18
+- Forks at capture: 19
 - Last updated: 2026-11-24T22:06:54Z
-- Last pushed: 2026-11-25T22:23:19Z
+- Last pushed: 2026-12-03T23:23:25Z
 - Topics: Not supplied
 
 ## Required manual review

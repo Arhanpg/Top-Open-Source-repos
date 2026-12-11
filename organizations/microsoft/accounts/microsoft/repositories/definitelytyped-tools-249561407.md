@@ -6,8 +6,8 @@
 - Repository: [microsoft/DefinitelyTyped-tools](https://github.com/microsoft/DefinitelyTyped-tools)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/DefinitelyTyped-tools/blob/main/README.md)
-- README blob SHA: 904871fc4ac3b0f059d8f2afcfcd9749eaa490f6
-- README bytes captured: 4938
+- README blob SHA: 5215a8cc1842fd2bce7b0ed7436e83b2e568afd4
+- README bytes captured: 5036
 - README truncated at capture limit: False
 - Repository ID: 249561407
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T08:26:56+00:00
+- Captured: 2026-12-11T07:26:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,8 +52,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 707,113 |
-| JavaScript | 20,659 |
+| TypeScript | 708,076 |
+| JavaScript | 27,117 |
 | Shell | 1,808 |
 
 ## Build and dependency manifest paths
@@ -77,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 420
-- Forks at capture: 239
+- Forks at capture: 240
 - Last updated: 2026-11-23T23:02:57Z
-- Last pushed: 2026-11-25T00:21:07Z
+- Last pushed: 2026-12-04T20:18:28Z
 - Topics: Not supplied
 
 ## Required manual review

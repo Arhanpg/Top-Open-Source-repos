@@ -1,0 +1,258 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:20:09+00:00'
+evidence_fingerprint: ec9b392a297e2aa768f6fb3bbeaddbd62d113140cd088bd627e3ed184115f00f
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-cdk
+  repository_id: 105808767
+  url: https://github.com/aws/aws-cdk
+  description: The AWS Cloud Development Kit is a framework for defining cloud infrastructure in code
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T01:47:57Z'
+  stars: 13001
+  readme_url: https://github.com/aws/aws-cdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5b31e7346c7cb26ed77fbeb83fe005d8018663fd
+  manifest_paths:
+  - package.json
+  - .devcontainer/Dockerfile
+  - packages/aws-cdk-lib/package.json
+  - packages/awslint/package.json
+  - packages/@aws-cdk-testing/framework-integ/package.json
+  - packages/@aws-cdk/app-staging-synthesizer-alpha/package.json
+  source_files_inspected:
+  - packages/@aws-cdk/app-staging-synthesizer-alpha/lib/index.ts
+  - packages/@aws-cdk/aws-amplify-alpha/lib/app.ts
+  - packages/@aws-cdk/aws-amplify-alpha/lib/index.ts
+  - packages/@aws-cdk/aws-applicationsignals-alpha/lib/index.ts
+  repository_tree:
+    status: captured
+    sha: f4dc16c17782c81ebd19eface8de137a6919e0ea
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The **AWS Cloud Development Kit (AWS CDK)** is an open-source software development framework to define
+    cloud infrastructure in code and provision it through AWS CloudFormation.
+  why_used: The AWS Cloud Development Kit is a framework for defining cloud infrastructure in code
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Python
+    - Shell
+    - Dockerfile
+    - Open Policy Agent
+    - Alloy
+    - Velocity Template Language
+    - Go
+    - C#
+    - HTML
+    - Ruby
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/asset-awscli-v1'
+    - '@aws-cdk/asset-node-proxy-agent-v6'
+    - '@aws-cdk/aws-custom-resource-sdk-adapter'
+    - '@aws-cdk/aws-service-spec'
+    - '@aws-cdk/cdk-build-tools'
+    - '@aws-cdk/check-peer-dependencies'
+    - '@aws-cdk/cloud-assembly-api'
+    - '@aws-cdk/cloud-assembly-schema'
+    - '@aws-cdk/custom-resource-handlers'
+    - '@aws-cdk/eslint-config'
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@aws-cdk/lambda-layer-kubectl-v24'
+    - '@aws-cdk/lambda-layer-kubectl-v29'
+    - '@aws-cdk/lambda-layer-kubectl-v30'
+    - '@aws-cdk/lambda-layer-kubectl-v31'
+    - '@aws-cdk/lambda-layer-kubectl-v32'
+    - '@aws-cdk/lambda-layer-kubectl-v33'
+    - '@aws-cdk/lambda-layer-kubectl-v34'
+    - '@aws-cdk/lambda-layer-kubectl-v35'
+    - '@aws-cdk/lambda-layer-kubectl-v36'
+    - '@aws-cdk/lambda-layer-kubectl-v37'
+    - '@aws-cdk/lazify'
+    - '@aws-cdk/pkglint'
+    - '@aws-cdk/region-info'
+    - '@aws-cdk/spec2cdk'
+    - '@aws-sdk/client-account'
+    - '@aws-sdk/client-acm'
+    - '@aws-sdk/client-bedrock-agentcore'
+    - '@aws-sdk/client-bedrock-agentcore-control'
+    - '@aws-sdk/client-cloudwatch-logs'
+    - '@aws-sdk/client-codepipeline'
+    - '@aws-sdk/client-cognito-identity-provider'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/client-ec2'
+    - '@aws-sdk/client-ecr'
+    - '@aws-sdk/client-eks'
+    - '@aws-sdk/client-iam'
+    - '@aws-sdk/client-lambda'
+    - '@aws-sdk/client-rds'
+    - '@aws-sdk/client-route-53'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/client-secrets-manager'
+    - '@aws-sdk/client-sfn'
+    - '@aws-sdk/client-ssm'
+    - '@aws-sdk/client-sts'
+    - '@aws-sdk/credential-providers'
+    - '@aws/cloudformation-validate'
+    - '@balena/dockerignore'
+    - '@jsii/spec'
+    - '@nx/workspace'
+    - '@smithy/node-http-handler'
+    - '@smithy/types'
+    - '@smithy/util-stream'
+    - '@types/aws-lambda'
+    - '@types/fs-extra'
+    - '@types/jest'
+    - '@types/lodash'
+    - '@types/mime-types'
+    - '@types/node'
+    - '@types/prettier'
+    - '@types/punycode'
+    - '@types/yargs'
+    - '@yarnpkg/lockfile'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-sdk-client-mock
+    - aws-sdk-client-mock-jest
+    - aws-sdk-js-codemod
+    - axios
+    - case
+    - cdk-generate-synthetic-examples
+    - cdk8s
+    - cdk8s-plus-27
+    - chalk
+    - change-case
+    - constructs
+    - conventional-changelog-cli
+    - delay
+    - esbuild
+    - fast-check
+    - fs-extra
+    - graceful-fs
+    - ignore
+    - jest
+    - jest-each
+    - jest-environment-node
+    - jest-junit
+    - jsii-diff
+    - jsii-pacmak
+    - jsii-reflect
+    - jsii-rosetta
+    - jsonschema
+    - lambda-tester
+    - lerna
+    - lodash
+    - mime-types
+    - minimatch
+    - nock
+    - nx
+    - punycode
+    - semver
+    - sinon
+    - standard-version
+    - string-width
+    - tar
+    - ts-jest
+    - ts-mock-imports
+    - ts-node
+    - typescript
+    - typescript-json-schema
+    - yaml
+    - yargs
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/@aws-cdk/app-staging-synthesizer-alpha/lib/index.ts,
+    packages/@aws-cdk/aws-amplify-alpha/lib/app.ts, packages/@aws-cdk/aws-amplify-alpha/lib/index.ts, packages/@aws-cdk/aws-applicationsignals-alpha/lib/index.ts'
+  setup_and_usage:
+  - 'Getting Started: For a detailed walkthrough, see Tutorial: Create your first AWS CDK app in the AWS CDK Developer
+    Guide.'
+  limitations:
+  - 'Security model: The AWS CDK has a documented security model that describes what it protects against and'
+  - 'Security model: what it expects from you. See Security for the AWS CDK'
+  - 'Security model: in the Developer Guide.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-cdk/blob/main/README.md
+  path: README.md
+  blob_sha: 5b31e7346c7cb26ed77fbeb83fe005d8018663fd
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 501dd387bee5de8db401e1a9af9967d1e8f0bfdc
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: dd8422e6528a618f8fa1ca5cc72d11d00ef6b640
+  retrieved: true
+- type: manifest
+  path: packages/aws-cdk-lib/package.json
+  blob_sha: 5a200a2b1e2fa2dc6b34552d0533839584207c63
+  retrieved: true
+- type: manifest
+  path: packages/awslint/package.json
+  blob_sha: 5ef31fcddf585e592889aee96269c0bf5b277f48
+  retrieved: true
+- type: manifest
+  path: packages/@aws-cdk-testing/framework-integ/package.json
+  blob_sha: 3a3a128c6601769958c968ffda8db4f45e6c2364
+  retrieved: true
+- type: manifest
+  path: packages/@aws-cdk/app-staging-synthesizer-alpha/package.json
+  blob_sha: 92fe40ef0463b27172ffdf5cb4b2abd6d1460247
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 42864127
+    JavaScript: 253528
+    Python: 225363
+    Shell: 76772
+    Dockerfile: 12799
+    Open Policy Agent: 7338
+    Alloy: 6348
+    Velocity Template Language: 2978
+    Go: 1103
+    C#: 501
+    HTML: 393
+    Ruby: 135
+    Batchfile: 127
+- type: Git tree
+  status: captured
+  sha: f4dc16c17782c81ebd19eface8de137a6919e0ea
+  truncated: false
+- type: source_file
+  path: packages/@aws-cdk/app-staging-synthesizer-alpha/lib/index.ts
+  blob_sha: 2a5055670e09d75c87f9acdf9d48f5f3e0bbae10
+  retrieved: true
+- type: source_file
+  path: packages/@aws-cdk/aws-amplify-alpha/lib/app.ts
+  blob_sha: c832750fb7093fbbe4f473f326093a6bf4ce1c5c
+  retrieved: true
+- type: source_file
+  path: packages/@aws-cdk/aws-amplify-alpha/lib/index.ts
+  blob_sha: c7a17e7b1029d2fa19db1e29c54054ef4496a8bc
+  retrieved: true
+- type: source_file
+  path: packages/@aws-cdk/aws-applicationsignals-alpha/lib/index.ts
+  blob_sha: a1a19a160235e939074bd6954f8d7085a661f732
+  retrieved: true

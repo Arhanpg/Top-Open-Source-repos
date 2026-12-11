@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:14:59+00:00'
+evidence_fingerprint: 33167397e9c91b10693f0f00ebd267d3a5f85713e8bf94915b3a90c379c9ae0c
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-container-plugin
+  repository_id: 853023965
+  url: https://github.com/apple/swift-container-plugin
+  description: Build and publish container images using Swift Package Manager
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-03T14:32:35Z'
+  stars: 397
+  readme_url: https://github.com/apple/swift-container-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b293b7fad99c0edafaa46978a63724b0ccf6eb27
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - Plugins/ContainerImageBuilder/main.swift
+  - Plugins/ContainerImageBuilder/Pipe+lines.swift
+  - Plugins/ContainerImageBuilder/runner.swift
+  repository_tree:
+    status: captured
+    sha: 2ded2ceee13372dc18352e550e95716727b22862
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Build and publish container images using Swift Package Manager.
+  why_used: Build and publish container images using Swift Package Manager
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Plugins/ContainerImageBuilder/main.swift,
+    Plugins/ContainerImageBuilder/Pipe+lines.swift, Plugins/ContainerImageBuilder/runner.swift'
+  setup_and_usage:
+  - 'Usage: Swift Container Plugin can package any executable product defined in Package.swift in a container image
+    and publish it to a container registry.'
+  limitations:
+  - 'Platforms and requirements: * Swift Container Plugin runs on macOS and Linux and requires Swift 6.0 or later.'
+  - 'Platforms and requirements: * On macOS you must install a cross-compilation Swift SDK, such as the Swift Static
+    Linux SDK, in order to build executables which can run on Linux-based cloud infrastructure.'
+  - 'Platforms and requirements: * A container runtime is not required to build an image, but one must be available
+    wherever the image is to be run.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-container-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: b293b7fad99c0edafaa46978a63724b0ccf6eb27
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 267782
+    Shell: 11209
+- type: Git tree
+  status: captured
+  sha: 2ded2ceee13372dc18352e550e95716727b22862
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 9857f5452ffd3025b76cd9e907a5102026c64629
+  retrieved: true
+- type: source_file
+  path: Plugins/ContainerImageBuilder/main.swift
+  blob_sha: f8f0aff129c961688dbb16dc99528d8b9839841f
+  retrieved: true
+- type: source_file
+  path: Plugins/ContainerImageBuilder/Pipe+lines.swift
+  blob_sha: 904588ee24c90ee4f7df27a932bcd2224d107116
+  retrieved: true
+- type: source_file
+  path: Plugins/ContainerImageBuilder/runner.swift
+  blob_sha: ad33d5b6f2e3bdb19c28eb6a21489bb0c90d00cd
+  retrieved: true

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T22:47:38+00:00
+- Captured: 2026-12-11T07:57:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,9 +68,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 49
-- Forks at capture: 20
+- Forks at capture: 21
 - Last updated: 2026-11-12T11:37:04Z
-- Last pushed: 2026-11-23T21:34:27Z
+- Last pushed: 2026-11-30T21:33:56Z
 - Topics: fabric, microsoft-fabric, quickstart, quickstarts, terraform, terraform-modules
 
 ## Required manual review

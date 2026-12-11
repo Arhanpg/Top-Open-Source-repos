@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-10T13:22:29+00:00
+Updated: 2026-12-11T11:37:05+00:00
 
 ## Status counts
 
-- evidence_only: 120
+- evidence_only: 128
 
 ## Repository dossiers
 
@@ -128,5 +128,13 @@ Updated: 2026-12-10T13:22:29+00:00
 | concur-event-subscription-service-947176739 | evidence_only | [concur-event-subscription-service-947176739.md](concur-event-subscription-service-947176739.md) | [concur-event-subscription-service-947176739.yaml](concur-event-subscription-service-947176739.yaml) |
 | concur-expense-quick-expense-use-case-1080531095 | evidence_only | [concur-expense-quick-expense-use-case-1080531095.md](concur-expense-quick-expense-use-case-1080531095.md) | [concur-expense-quick-expense-use-case-1080531095.yaml](concur-expense-quick-expense-use-case-1080531095.yaml) |
 | concur-extract-apis-657730260 | evidence_only | [concur-extract-apis-657730260.md](concur-extract-apis-657730260.md) | [concur-extract-apis-657730260.yaml](concur-extract-apis-657730260.yaml) |
+| concur-invoice-apis-795387127 | evidence_only | [concur-invoice-apis-795387127.md](concur-invoice-apis-795387127.md) | [concur-invoice-apis-795387127.yaml](concur-invoice-apis-795387127.yaml) |
+| concur-joule-ips-jobs-1192748634 | evidence_only | [concur-joule-ips-jobs-1192748634.md](concur-joule-ips-jobs-1192748634.md) | [concur-joule-ips-jobs-1192748634.yaml](concur-joule-ips-jobs-1192748634.yaml) |
+| concur-web-services-authentication-589718865 | evidence_only | [concur-web-services-authentication-589718865.md](concur-web-services-authentication-589718865.md) | [concur-web-services-authentication-589718865.yaml](concur-web-services-authentication-589718865.yaml) |
+| concur-web-services-expense-782351341 | evidence_only | [concur-web-services-expense-782351341.md](concur-web-services-expense-782351341.md) | [concur-web-services-expense-782351341.yaml](concur-web-services-expense-782351341.yaml) |
+| concur-web-services-financial-integration-service-599276075 | evidence_only | [concur-web-services-financial-integration-service-599276075.md](concur-web-services-financial-integration-service-599276075.md) | [concur-web-services-financial-integration-service-599276075.yaml](concur-web-services-financial-integration-service-599276075.yaml) |
+| concur-web-services-list-715745633 | evidence_only | [concur-web-services-list-715745633.md](concur-web-services-list-715745633.md) | [concur-web-services-list-715745633.yaml](concur-web-services-list-715745633.yaml) |
+| concur-web-services-retrieving-receipt-for-specific-country-714020337 | evidence_only | [concur-web-services-retrieving-receipt-for-specific-country-714020337.md](concur-web-services-retrieving-receipt-for-specific-country-714020337.md) | [concur-web-services-retrieving-receipt-for-specific-country-714020337.yaml](concur-web-services-retrieving-receipt-for-specific-country-714020337.yaml) |
+| connecting-systems-services-integration-suite-codejam-527657585 | evidence_only | [connecting-systems-services-integration-suite-codejam-527657585.md](connecting-systems-services-integration-suite-codejam-527657585.md) | [connecting-systems-services-integration-suite-codejam-527657585.yaml](connecting-systems-services-integration-suite-codejam-527657585.yaml) |
 | github-464904570 | evidence_only | [github-464904570.md](github-464904570.md) | [github-464904570.yaml](github-464904570.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T12:09:38+00:00
+- Captured: 2026-12-11T08:15:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,6 +63,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | JavaScript | 33,460 |
 | PowerShell | 32,288 |
 | Shell | 28,522 |
+| DAX | 7,712 |
 | CSS | 6,434 |
 | HTML | 285 |
 
@@ -84,9 +85,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 3
-- Forks at capture: 2
+- Forks at capture: 3
 - Last updated: 2026-11-10T10:41:45Z
-- Last pushed: 2026-11-26T08:05:47Z
+- Last pushed: 2026-12-02T04:28:36Z
 - Topics: agentic-engineering, ai-tour, ai-tour-2027, app-development, backend-as-a-service, data-governance, fabric-iq, github-copilot, microsoft, microsoft-fabric, production-apps, rayfin
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T12:05:14+00:00
+- Captured: 2026-12-11T08:13:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -91,9 +91,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 4
-- Forks at capture: 5
+- Forks at capture: 8
 - Last updated: 2026-10-27T21:45:10Z
-- Last pushed: 2026-11-24T20:17:02Z
+- Last pushed: 2026-11-30T20:15:27Z
 - Topics: agent-optimizer, agentops, ai-agents, ai-evaluation, ai-tour, ai-tour-2027, cost-optimization, github-copilot, microsoft, microsoft-foundry, model-router, model-selection, observability
 
 ## Required manual review

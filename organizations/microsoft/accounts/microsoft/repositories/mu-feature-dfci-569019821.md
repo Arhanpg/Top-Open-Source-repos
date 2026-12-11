@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T13:12:34+00:00
+- Captured: 2026-12-11T09:35:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,9 +71,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 23
-- Forks at capture: 29
+- Forks at capture: 30
 - Last updated: 2026-11-04T18:35:36Z
-- Last pushed: 2026-11-26T01:18:30Z
+- Last pushed: 2026-12-04T02:02:20Z
 - Topics: firmware, mdm, projectmu, uefi
 
 ## Required manual review

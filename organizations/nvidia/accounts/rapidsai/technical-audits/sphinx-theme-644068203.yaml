@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:21:59+00:00'
+evidence_fingerprint: 99bb0b7306c3234d75d86f277967491a8f59d90ac6857148f7e1208f50d5f8e2
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/sphinx-theme
+  repository_id: 644068203
+  url: https://github.com/rapidsai/sphinx-theme
+  description: This repository contains a Sphinx theme used for RAPIDS documentation
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-28T01:22:40Z'
+  stars: 1
+  readme_url: https://github.com/rapidsai/sphinx-theme/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 41cbf7ba6a283b214a08b1d9b25ab5f282611b1b
+  manifest_paths:
+  - pyproject.toml
+  - docs/Makefile
+  source_files_inspected:
+  - rapidsai_sphinx_theme/__init__.py
+  repository_tree:
+    status: captured
+    sha: d0965c78da2e0a0fe572569ac3c11748db11f080
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **Warning** > Work In Progress & Experimental'
+  why_used: This repository contains a Sphinx theme used for RAPIDS documentation
+  core_features: []
+  technology_stack:
+    languages:
+    - CSS
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - pydata-sphinx-theme
+    - sphinx
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: rapidsai_sphinx_theme/__init__.py,
+    rapidsai_sphinx_theme/static/rapidsai.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/sphinx-theme/blob/main/README.md
+  path: README.md
+  blob_sha: 41cbf7ba6a283b214a08b1d9b25ab5f282611b1b
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 972e26423cc36a8b967ec0d047b143303489d206
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d0c3cbf1020d5c292abdedf27627c6abe25e2293
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CSS: 2269
+    Python: 1159
+- type: Git tree
+  status: captured
+  sha: d0965c78da2e0a0fe572569ac3c11748db11f080
+  truncated: false
+- type: source_file
+  path: rapidsai_sphinx_theme/__init__.py
+  blob_sha: 28358b2ab047a6841fdafa2ea56d032ab00c8616
+  retrieved: true
+- type: source_file
+  path: rapidsai_sphinx_theme/static/rapidsai.js
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

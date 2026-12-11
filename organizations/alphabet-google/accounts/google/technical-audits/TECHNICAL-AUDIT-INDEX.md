@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-10T13:22:21+00:00
+Updated: 2026-12-11T11:37:08+00:00
 
 ## Status counts
 
-- evidence_only: 128
+- evidence_only: 137
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -55,6 +55,15 @@ Updated: 2026-12-10T13:22:21+00:00
 | adk-go-978236277 | evidence_only | [adk-go-978236277.md](adk-go-978236277.md) | [adk-go-978236277.yaml](adk-go-978236277.yaml) |
 | adk-java-978236265 | evidence_only | [adk-java-978236265.md](adk-java-978236265.md) | [adk-java-978236265.yaml](adk-java-978236265.yaml) |
 | adk-js-1037704023 | evidence_only | [adk-js-1037704023.md](adk-js-1037704023.md) | [adk-js-1037704023.yaml](adk-js-1037704023.yaml) |
+| adk-kotlin-1236885787 | evidence_only | [adk-kotlin-1236885787.md](adk-kotlin-1236885787.md) | [adk-kotlin-1236885787.yaml](adk-kotlin-1236885787.yaml) |
+| adk-python-958830659 | evidence_only | [adk-python-958830659.md](adk-python-958830659.md) | [adk-python-958830659.yaml](adk-python-958830659.yaml) |
+| adk-python-community-1037704035 | evidence_only | [adk-python-community-1037704035.md](adk-python-community-1037704035.md) | [adk-python-community-1037704035.yaml](adk-python-community-1037704035.yaml) |
+| adk-recipes-958830671 | evidence_only | [adk-recipes-958830671.md](adk-recipes-958830671.md) | [adk-recipes-958830671.yaml](adk-recipes-958830671.yaml) |
+| adk-web-978236290 | evidence_only | [adk-web-978236290.md](adk-web-978236290.md) | [adk-web-978236290.yaml](adk-web-978236290.yaml) |
+| ads-account-structure-script-305937854 | evidence_only | [ads-account-structure-script-305937854.md](ads-account-structure-script-305937854.md) | [ads-account-structure-script-305937854.yaml](ads-account-structure-script-305937854.yaml) |
+| ads-api-report-fetcher-458255798 | evidence_only | [ads-api-report-fetcher-458255798.md](ads-api-report-fetcher-458255798.md) | [ads-api-report-fetcher-458255798.yaml](ads-api-report-fetcher-458255798.yaml) |
+| ads-bi-suite-636518093 | evidence_only | [ads-bi-suite-636518093.md](ads-bi-suite-636518093.md) | [ads-bi-suite-636518093.yaml](ads-bi-suite-636518093.yaml) |
+| ads-placement-excluder-527620570 | evidence_only | [ads-placement-excluder-527620570.md](ads-placement-excluder-527620570.md) | [ads-placement-excluder-527620570.yaml](ads-placement-excluder-527620570.yaml) |
 | aeux-92198563 | evidence_only | [aeux-92198563.md](aeux-92198563.md) | [aeux-92198563.yaml](aeux-92198563.yaml) |
 | afl-198869255 | evidence_only | [afl-198869255.md](afl-198869255.md) | [afl-198869255.yaml](afl-198869255.yaml) |
 | allstar-460600860 | evidence_only | [allstar-460600860.md](allstar-460600860.md) | [allstar-460600860.yaml](allstar-460600860.yaml) |

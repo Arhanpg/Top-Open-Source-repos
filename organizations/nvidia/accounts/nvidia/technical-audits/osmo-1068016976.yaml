@@ -1,0 +1,271 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:24:56+00:00'
+evidence_fingerprint: 743a6b8c437e801633f25f27d24b2b9ed34682181aab808c5472e349c80f77f1
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/OSMO
+  repository_id: 1068016976
+  url: https://github.com/NVIDIA/OSMO
+  description: The developer-first platform for scaling complex Physical AI workloads across heterogeneous compute—unifying
+    training GPUs, simulation clusters, and edge devices in a simple YAML
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T22:05:24Z'
+  stars: 296
+  readme_url: https://github.com/NVIDIA/OSMO/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c3b4cbb1595f289df6d4a02ea21383f406191634
+  manifest_paths:
+  - docs/Makefile
+  - src/go.mod
+  - src/requirements.txt
+  - bzl/linting/requirements.txt
+  - bzl/mypy/requirements.txt
+  - src/tests/requirements.txt
+  source_files_inspected:
+  - src/cli/app.py
+  - src/cli/cli.py
+  - src/runtime/cmd/bootstrap_step/main.go
+  - src/service/authz_sidecar/main.go
+  repository_tree:
+    status: captured
+    sha: 9b6b7714a0b28d24f56e838c4ed6f2e73fae8214
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2025 NVIDIA CORPORATION & AFFILIATES. All rights reserved.'
+  why_used: The developer-first platform for scaling complex Physical AI workloads across heterogeneous compute—unifying
+    training GPUs, simulation clusters, and edge devices in a simple YAML
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Shell
+    - Go
+    - Starlark
+    - Go Template
+    - CSS
+    - HTML
+    - HCL
+    - JavaScript
+    - Dockerfile
+    - Jinja
+    - jq
+    frameworks_and_libraries: []
+    dependencies:
+    - aiofiles
+    - amqp
+    - anyio
+    - authlib
+    - azure-identity
+    - azure-storage-blob
+    - bcrypt
+    - boto3
+    - botocore
+    - certifi
+    - cryptography
+    - dario.cat/mergo
+    - dnspython
+    - fastapi
+    - fastmcp-slim
+    - github.com/Azure/go-ansiterm
+    - github.com/Microsoft/go-winio
+    - github.com/cenkalti/backoff/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/cncf/xds/go
+    - github.com/conduitio/bwlimit
+    - github.com/containerd/errdefs
+    - github.com/containerd/errdefs/pkg
+    - github.com/containerd/log
+    - github.com/containerd/platforms
+    - github.com/cpuguy83/dockercfg
+    - github.com/creack/pty
+    - github.com/davecgh/go-spew
+    - github.com/dgryski/go-rendezvous
+    - github.com/distribution/reference
+    - github.com/docker/go-connections
+    - github.com/docker/go-units
+    - github.com/ebitengine/purego
+    - github.com/envoyproxy/go-control-plane/envoy
+    - github.com/envoyproxy/protoc-gen-validate
+    - github.com/felixge/httpsnoop
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-ole/go-ole
+    - github.com/gokrazy/rsync
+    - github.com/google/renameio/v2
+    - github.com/google/shlex
+    - github.com/google/uuid
+    - github.com/gorilla/websocket
+    - github.com/jackc/pgpassfile
+    - github.com/jackc/pgservicefile
+    - github.com/jackc/pgx/v5
+    - github.com/jackc/puddle/v2
+    - github.com/klauspost/compress
+    - github.com/landlock-lsm/go-landlock
+    - github.com/lufia/plan9stats
+    - github.com/magiconair/properties
+    - github.com/mmcloughlin/md4
+    - github.com/moby/docker-image-spec
+    - github.com/moby/go-archive
+    - github.com/moby/moby/api
+    - github.com/moby/moby/client
+    - github.com/moby/patternmatcher
+    - github.com/moby/sys/sequential
+    - github.com/moby/sys/user
+    - github.com/moby/sys/userns
+    - github.com/moby/term
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/planetscale/vtprotobuf
+    - github.com/pmezard/go-difflib
+    - github.com/power-devops/perfstat
+    - github.com/redis/go-redis/v9
+    - github.com/shirou/gopsutil/v4
+    - github.com/sirupsen/logrus
+    - github.com/stretchr/testify
+    - github.com/testcontainers/testcontainers-go
+    - github.com/testcontainers/testcontainers-go/modules/postgres
+    - github.com/tklauser/go-sysconf
+    - github.com/tklauser/numcpus
+    - github.com/yusufpapurcu/wmi
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/trace
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/yaml.v3
+    - griffelib
+    - h11
+    - httpx
+    - idna
+    - ijson
+    - jinja2
+    - joserfc
+    - jsonref
+    - jwcrypto
+    - kernel.org/pub/linux/libs/security/libcap/psx
+    - kombu
+    - kubernetes
+    - lark
+    - macholib
+    - mcp
+    - mypy
+    - mypy-boto3-iam
+    - mypy-boto3-s3
+    - mypy-boto3-sts
+    - oauthlib
+    - opentelemetry-exporter-prometheus
+    - opentelemetry-instrumentation-fastapi
+    - opentelemetry-sdk
+    - packaging
+    - psycopg2-binary
+    - py-key-value-aio
+    - pydantic
+    - pydantic-settings
+    - pyinstaller
+    build_and_package_tools:
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cli/app.py, src/cli/cli.py,
+    src/runtime/cmd/bootstrap_step/main.go, src/service/authz_sidecar/main.go'
+  setup_and_usage: []
+  limitations:
+  - 'For Platform & Infrastructure Engineers: Scale infrastructure independently. Add compute backends without disrupting
+    developers.'
+  - 'For Platform & Infrastructure Engineers: - ✅ **Centralized Control Plane** – Single pane of glass for heterogeneous
+    compute across clouds and regions'
+  - 'For Platform & Infrastructure Engineers: - ✅ **Plug-and-Play Backends** – Register new Kubernetes clusters
+    dynamically via CLI'
+  - 'For Platform & Infrastructure Engineers: - ✅ **Geographic Distribution** – Deploy compute wherever it''s available—cloud,
+    on-prem, edge'
+  - 'For Platform & Infrastructure Engineers: - ✅ **Zero-Downtime Changes** – Scale GPU compute clusters without
+    affecting users or their workflows'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/OSMO/blob/main/README.md
+  path: README.md
+  blob_sha: c3b4cbb1595f289df6d4a02ea21383f406191634
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 4962553208830176d5ee4171d6cf69f304d01005
+  retrieved: true
+- type: manifest
+  path: src/go.mod
+  blob_sha: c01ab1980fa13ee01e787ce1b9d36fa574ab30d2
+  retrieved: true
+- type: manifest
+  path: src/requirements.txt
+  blob_sha: f38e2a927de2a68d6d2621e451858713185dfacf
+  retrieved: true
+- type: manifest
+  path: bzl/linting/requirements.txt
+  blob_sha: fd01ef31fd91a84baaf5a084b6ae4c9b7b16acef
+  retrieved: true
+- type: manifest
+  path: bzl/mypy/requirements.txt
+  blob_sha: 7061ac884a7fce36f2c7106fb5dcd1ac8f46d081
+  retrieved: true
+- type: manifest
+  path: src/tests/requirements.txt
+  blob_sha: db983269b003fb32c8a35e031e3676c14215c6f9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 7525576
+    TypeScript: 4937594
+    Shell: 671895
+    Go: 511691
+    Starlark: 314849
+    Go Template: 207336
+    CSS: 138655
+    HTML: 98864
+    HCL: 81551
+    JavaScript: 47626
+    Dockerfile: 9049
+    Jinja: 2961
+    jq: 1342
+- type: Git tree
+  status: captured
+  sha: 9b6b7714a0b28d24f56e838c4ed6f2e73fae8214
+  truncated: false
+- type: source_file
+  path: src/cli/app.py
+  blob_sha: a770e2856c2a2e52dc2bb09a8b3296d5246797f2
+  retrieved: true
+- type: source_file
+  path: src/cli/cli.py
+  blob_sha: 0f4c0af57c829f349727d01f06fb4ec1a0021a73
+  retrieved: true
+- type: source_file
+  path: src/runtime/cmd/bootstrap_step/main.go
+  blob_sha: a0067a075a81c7b5f43e05f984914ad859ca42c3
+  retrieved: true
+- type: source_file
+  path: src/service/authz_sidecar/main.go
+  blob_sha: 4b5a3beec45c97250ca295fdc3561fe27bbce76e
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-10T13:22:18+00:00
+Updated: 2026-12-11T11:37:03+00:00
 
 ## Status counts
 
-- evidence_only: 119
+- evidence_only: 128
 
 ## Repository dossiers
 
@@ -125,7 +125,16 @@ Updated: 2026-12-10T13:22:18+00:00
 | azops-accelerator-340073599 | evidence_only | [azops-accelerator-340073599.md](azops-accelerator-340073599.md) | [azops-accelerator-340073599.yaml](azops-accelerator-340073599.yaml) |
 | azops-gitlab-starter-587753333 | evidence_only | [azops-gitlab-starter-587753333.md](azops-gitlab-starter-587753333.md) | [azops-gitlab-starter-587753333.yaml](azops-gitlab-starter-587753333.yaml) |
 | azpolicyfactory-1177597597 | evidence_only | [azpolicyfactory-1177597597.md](azpolicyfactory-1177597597.md) | [azpolicyfactory-1177597597.yaml](azpolicyfactory-1177597597.yaml) |
+| azpolicylens-1186804831 | evidence_only | [azpolicylens-1186804831.md](azpolicylens-1186804831.md) | [azpolicylens-1186804831.yaml](azpolicylens-1186804831.yaml) |
+| azregionselection-988293735 | evidence_only | [azregionselection-988293735.md](azregionselection-988293735.md) | [azregionselection-988293735.yaml](azregionselection-988293735.yaml) |
+| azreplicate-286843752 | evidence_only | [azreplicate-286843752.md](azreplicate-286843752.md) | [azreplicate-286843752.yaml](azreplicate-286843752.yaml) |
 | azsmb-mount-1365298701 | evidence_only | [azsmb-mount-1365298701.md](azsmb-mount-1365298701.md) | [azsmb-mount-1365298701.yaml](azsmb-mount-1365298701.yaml) |
+| azstorageopensourcerepotemplate-676680644 | evidence_only | [azstorageopensourcerepotemplate-676680644.md](azstorageopensourcerepotemplate-676680644.md) | [azstorageopensourcerepotemplate-676680644.yaml](azstorageopensourcerepotemplate-676680644.yaml) |
+| azure-ai-camp-238554513 | evidence_only | [azure-ai-camp-238554513.md](azure-ai-camp-238554513.md) | [azure-ai-camp-238554513.yaml](azure-ai-camp-238554513.yaml) |
+| azure-apache-migration-tool-38465456 | evidence_only | [azure-apache-migration-tool-38465456.md](azure-apache-migration-tool-38465456.md) | [azure-apache-migration-tool-38465456.yaml](azure-apache-migration-tool-38465456.yaml) |
+| azure-appservices-diagnostics-124717436 | evidence_only | [azure-appservices-diagnostics-124717436.md](azure-appservices-diagnostics-124717436.md) | [azure-appservices-diagnostics-124717436.yaml](azure-appservices-diagnostics-124717436.yaml) |
+| azure-blazor-static-samples-405884339 | evidence_only | [azure-blazor-static-samples-405884339.md](azure-blazor-static-samples-405884339.md) | [azure-blazor-static-samples-405884339.yaml](azure-blazor-static-samples-405884339.yaml) |
+| azure-center-for-sap-solutions-465256329 | evidence_only | [azure-center-for-sap-solutions-465256329.md](azure-center-for-sap-solutions-465256329.md) | [azure-center-for-sap-solutions-465256329.yaml](azure-center-for-sap-solutions-465256329.yaml) |
 | azverify-1198321564 | evidence_only | [azverify-1198321564.md](azverify-1198321564.md) | [azverify-1198321564.yaml](azverify-1198321564.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

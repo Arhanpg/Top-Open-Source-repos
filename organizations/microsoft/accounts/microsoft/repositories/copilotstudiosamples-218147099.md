@@ -6,8 +6,8 @@
 - Repository: [microsoft/CopilotStudioSamples](https://github.com/microsoft/CopilotStudioSamples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/CopilotStudioSamples/blob/main/README.md)
-- README blob SHA: dfde9e66b5f5ddca7221f50d1fc5b24ac5b7cd99
-- README bytes captured: 7431
+- README blob SHA: b9541acd8b10bd6731499a5c94c90cf83ca74d06
+- README bytes captured: 9331
 - README truncated at capture limit: False
 - Repository ID: 218147099
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T15:42:48+00:00
+- Captured: 2026-12-11T07:15:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,6 +32,7 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - Microsoft Copilot Studio Samples
+- Employee Self-Service samples have moved
 - Overview
 - Useful links for Microsoft Copilot Studio
 - Microsoft Copilot Studio and Agents SDK links
@@ -95,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 809
-- Forks at capture: 495
-- Last updated: 2026-11-24T01:30:05Z
-- Last pushed: 2026-11-26T14:25:45Z
+- Stars at capture: 808
+- Forks at capture: 496
+- Last updated: 2026-11-30T00:00:12Z
+- Last pushed: 2026-12-04T21:02:08Z
 - Topics: Not supplied
 
 ## Required manual review

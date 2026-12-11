@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:30:15+00:00'
+evidence_fingerprint: 0ef6f03811561baba6257171fd3190b8c6a0dfd0295bcbf3c460860dc03e18a9
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-distributed-tracing-extras
+  repository_id: 303914465
+  url: https://github.com/apple/swift-distributed-tracing-extras
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-30T11:45:54Z'
+  stars: 36
+  readme_url: https://github.com/apple/swift-distributed-tracing-extras/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 42b78afad50ef0058a35cd0ae24b22a6ed412277
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - Sources/TracingOpenTelemetrySemanticConventions/SpanAttributes+CloudEventsSemantics.swift
+  - Sources/TracingOpenTelemetrySemanticConventions/SpanAttributes+CodeSemantics.swift
+  - Sources/TracingOpenTelemetrySemanticConventions/SpanAttributes+DatabaseSemantics.swift
+  repository_tree:
+    status: captured
+    sha: 89ee07cd4d3e2891c0150750e51227f08f78545e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!Important] > Swift Distributed Tracing Extras is now **deprecated and read-only**. OpenTelemetry
+    semantic conventions moved to > swift-otel/swift-otel-semantic-conventions.'
+  why_used: '> [!Important] > Swift Distributed Tracing Extras is now **deprecated and read-only**. OpenTelemetry
+    semantic conventions moved to > swift-otel/swift-otel-semantic-conventions.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/TracingOpenTelemetrySemanticConventions/SpanAttributes+CloudEventsSemantics.swift,
+    Sources/TracingOpenTelemetrySemanticConventions/SpanAttributes+CodeSemantics.swift, Sources/TracingOpenTelemetrySemanticConventions/SpanAttributes+DatabaseSemantics.swift'
+  setup_and_usage:
+  - 'Getting Started: This module is complementary to swift-distributed-tracing so you will want to depend on it
+    (the API package).'
+  - 'Getting Started: Then, you can depend on the extras package:'
+  - 'Getting Started: .package(url: "https://github.com/apple/swift-distributed-tracing.git", from: "..."),'
+  - 'Getting Started: .package(url: "https://github.com/apple/swift-distributed-tracing-extras.git", from: "..."),'
+  - 'Getting Started: > If you are writing an application, rather than a library, you''ll also want to depend on
+    a specific tracer implementation. For available implementations refer to the swift-distributed-tracing README.md.'
+  - 'Usage: The OpenTelemetry Semantic Conventions package provides span attributes to work with [OpenTelemetry''s'
+  - 'Usage: semantic conventions](https://github.com/open-telemetry/opentelemetry-specification/tree/v1.11.0/specification/trace/semantic_conventions).'
+  - 'Usage: Semantic attributes enable users of swift-distributed-tracing to'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-distributed-tracing-extras/blob/main/README.md
+  path: README.md
+  blob_sha: 42b78afad50ef0058a35cd0ae24b22a6ed412277
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 123594
+- type: Git tree
+  status: captured
+  sha: 89ee07cd4d3e2891c0150750e51227f08f78545e
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: d8f0cd48774fc832cc0f34f637d8cb9374cc80ac
+  retrieved: true
+- type: source_file
+  path: Sources/TracingOpenTelemetrySemanticConventions/SpanAttributes+CloudEventsSemantics.swift
+  blob_sha: 245e288652e1e3290de647d4299599e1c41789ed
+  retrieved: true
+- type: source_file
+  path: Sources/TracingOpenTelemetrySemanticConventions/SpanAttributes+CodeSemantics.swift
+  blob_sha: 40ba2c743ab694554a6c7a1261cf85fac311de71
+  retrieved: true
+- type: source_file
+  path: Sources/TracingOpenTelemetrySemanticConventions/SpanAttributes+DatabaseSemantics.swift
+  blob_sha: 734ca3df67b4898bee62cc0bb60e053574c6bfe9
+  retrieved: true

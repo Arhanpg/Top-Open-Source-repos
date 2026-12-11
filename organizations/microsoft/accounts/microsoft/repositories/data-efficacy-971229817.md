@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T07:07:43+00:00
+- Captured: 2026-12-11T07:21:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,9 +88,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 56
-- Forks at capture: 7
+- Forks at capture: 8
 - Last updated: 2026-11-17T07:15:51Z
-- Last pushed: 2026-11-17T07:11:06Z
+- Last pushed: 2026-12-03T05:55:21Z
 - Topics: data-efficacy, data-efficiency, data-ordering, data-organization, data-scoring, llm-training
 
 ## Required manual review

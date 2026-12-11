@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T00:07:17+00:00
+- Captured: 2026-12-11T10:08:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,7 +63,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 554,501 |
+| TypeScript | 554,528 |
 | JavaScript | 12,313 |
 | CSS | 4,309 |
 
@@ -71,7 +71,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @babel/core, @babel/helper-plugin-utils, @babel/plugin-proposal-decorators, @babel/preset-typescript, @babel/traverse, @playwright/test, @types/babel__core, @types/babel__helper-plugin-utils, @types/babel__traverse, @types/glob, @types/node, @types/stack-utils, @types/vscode, @types/which, @types/ws, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vscode/l10n-dev, @vscode/test-electron, @vscode/vsce
+- package.json (capture: captured) — dependency clues: @babel/core, @babel/helper-plugin-utils, @babel/plugin-proposal-decorators, @babel/preset-typescript, @babel/traverse, @playwright/test, @types/babel__core, @types/babel__helper-plugin-utils, @types/babel__traverse, @types/node, @types/stack-utils, @types/vscode, @types/which, @types/ws, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vscode/l10n-dev, @vscode/test-electron, @vscode/vsce, esbuild
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -83,9 +83,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 497
-- Forks at capture: 122
+- Forks at capture: 123
 - Last updated: 2026-11-28T23:40:09Z
-- Last pushed: 2026-11-26T23:24:09Z
+- Last pushed: 2026-12-04T19:13:01Z
 - Topics: playwright, testing, typescript, vscode, vscode-extension
 
 ## Required manual review

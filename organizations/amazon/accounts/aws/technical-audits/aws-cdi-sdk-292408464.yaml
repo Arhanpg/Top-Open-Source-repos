@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:17:07+00:00'
+evidence_fingerprint: ed393033a42685828598d977521b63f9ee77815bcbf4bc56123782c6bb6f5066
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-cdi-sdk
+  repository_id: 292408464
+  url: https://github.com/aws/aws-cdi-sdk
+  description: 'AWS Cloud Digital Interface (CDI) SDK. Documentation at: https://aws.github.io/aws-cdi-sdk/mainline/index.html'
+  default_branch: mainline
+  license_spdx: BSD-2-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-14T17:55:01Z'
+  stars: 63
+  readme_url: https://github.com/aws/aws-cdi-sdk/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: 49485da375018ee53b118aba4ce1bfad5b00f890
+  manifest_paths:
+  - Makefile
+  - aws-cpp-sdk-cdi/CMakeLists.txt
+  source_files_inspected:
+  - src/cdi/adapter.c
+  - src/cdi/adapter_api.h
+  - src/cdi/adapter_control_interface.c
+  - src/cdi/adapter_control_interface.h
+  repository_tree:
+    status: captured
+    sha: be7c48b8359ecbc90c48842c1002e4ebc6734078
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS Cloud Digital Interface (CDI) Software Development Kit (SDK) is a set of libraries and documentation
+    for you to build live video solutions on AWS. The AWS CDI SDK provides access to the network performance, reliability,
+    and uncompressed video capabilities required to build applications including TV channel playout, live video
+    production switching, motion graphic insertion, multi-viewers, video frame rate and color space conversion,
+    forensic watermarking, and video decoding and encoding. If you are developing a distributed live video application
+    that runs across multiple compute instances, integrating the AWS CDI SDK into your software application can
+    give you the tools and performance you need. The AWS CDI SDK contains libraries that can be easily integrated
+    into your application.
+  why_used: 'AWS Cloud Digital Interface (CDI) SDK. Documentation at: https://aws.github.io/aws-cdi-sdk/mainline/index.html'
+  core_features:
+  - name: 'Transfers data between EC2 instances. This includes data of any format: raw packetized video, audio,
+      ancillary data, frame buffers, or compressed data.'
+    description: 'Transfers data between EC2 instances. This includes data of any format: raw packetized video,
+      audio, ancillary data, frame buffers, or compressed data.'
+    evidence:
+    - README.md#Features
+  - name: Schedules and sends packetized streams to remote hosts designed for high reliability for transfer of data
+      using Scalable Reliable Datagram (SRD).
+    description: Schedules and sends packetized streams to remote hosts designed for high reliability for transfer
+      of data using Scalable Reliable Datagram (SRD).
+    evidence:
+    - README.md#Features
+  - name: A single instance of the AWS CDI SDK supports multiple transmitters and receivers.
+    description: A single instance of the AWS CDI SDK supports multiple transmitters and receivers.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - Makefile
+    - PowerShell
+    - Batchfile
+    - CMake
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cdi/adapter.c,
+    src/cdi/adapter_api.h, src/cdi/adapter_control_interface.c, src/cdi/adapter_control_interface.h'
+  setup_and_usage:
+  - 'AWS CDI SDK CPU usage: When using the EFA, a user space poll mode network driver is employed. Each receive
+    connection uses a thread that is dedicated to constantly polling the network interface for received packets
+    and processing them when they arrive. A similar thread is used on the transmit side. This thread is put to sleep
+    when no transmitted packets are awaiting ackn'
+  - 'AWS CDI SDK CPU usage: Note that when using a shared thread that contains both transmit and receive connections
+    the thread will be constantly running in order to process the receive connections.'
+  - 'AWS CDI SDK CPU usage: When using a thread dedicated to a single connection, general guidance is that receiving
+    a 2160p60 stream (20736000 bytes per frame) consumes approximately 80% of a CPU core while 1080p60 requires
+    about 20%. The load scales roughly linearly with the number of packets processed. Therefore, 2160p60 should
+    be about four times that of 1080p60.'
+  - 'AWS CDI SDK CPU usage: The AWS CDI SDK has other threads running besides the poll threads to perform processing,
+    such as packetization and execution of application callback functions.'
+  limitations:
+  - 'Known issues, limitations and performance: Community reported issues may be found here.'
+  - 'Known issues: * The maximum data rate supported is approximately 12 Gbps per stream and has been tested with
+    an aggregate of up to 50 Gbps across all streams, in either direction. This assumes the largest size instance
+    that supports EFA, for example, c5n.18xlarge.'
+  - 'Known issues: * Windows compilation of the cdi_test application under the *Debug* configuration does not support
+    4K bandwidth.'
+  - 'Known limitations: * Payload frame rates have been tested up to 60 FPS.'
+  - 'Known limitations: * The maximum payload size tested is 20736000 bytes allowing a 4k video (3840x2160) at 60
+    frames per second and 3 bytes per pixel.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-cdi-sdk/blob/mainline/README.md
+  path: README.md
+  blob_sha: 49485da375018ee53b118aba4ce1bfad5b00f890
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: dc1fdb7e16e6560ab5a8b96470028215b4e401d1
+  retrieved: true
+- type: manifest
+  path: aws-cpp-sdk-cdi/CMakeLists.txt
+  blob_sha: 9ca16793a1dad5078fc651363a3e6a2c751557ee
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 2409883
+    C++: 106412
+    Makefile: 28028
+    PowerShell: 8337
+    Batchfile: 4142
+    CMake: 1840
+    Python: 1718
+- type: Git tree
+  status: captured
+  sha: be7c48b8359ecbc90c48842c1002e4ebc6734078
+  truncated: false
+- type: source_file
+  path: src/cdi/adapter.c
+  blob_sha: adac536ae40bbaf960b7ed43e3ac6384082c44b4
+  retrieved: true
+- type: source_file
+  path: src/cdi/adapter_api.h
+  blob_sha: 9726d84a2217addced0f9439ffbf513cd907b1aa
+  retrieved: true
+- type: source_file
+  path: src/cdi/adapter_control_interface.c
+  blob_sha: c68660387d80dfa5173d93db7f4bfb82184cd7e4
+  retrieved: true
+- type: source_file
+  path: src/cdi/adapter_control_interface.h
+  blob_sha: 671fa9fbda065b9f3f5bb0a9ab01bc699c6b9b91
+  retrieved: true

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T01:23:41+00:00
+- Captured: 2026-12-11T10:20:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,7 +54,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 226,804 |
+| TypeScript | 228,065 |
 | JavaScript | 63,806 |
 | C# | 4,860 |
 | Shell | 25 |
@@ -79,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 314
-- Forks at capture: 71
+- Forks at capture: 72
 - Last updated: 2026-11-24T14:50:38Z
-- Last pushed: 2026-11-23T06:06:31Z
+- Last pushed: 2026-11-30T06:06:59Z
 - Topics: azure-devops, azure-devops-extension, ci-cd, dataverse, powerplattform
 
 ## Required manual review

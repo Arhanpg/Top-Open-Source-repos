@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-10T13:22:25+00:00
+Updated: 2026-12-11T11:37:02+00:00
 
 ## Status counts
 
-- evidence_only: 78
+- evidence_only: 86
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -91,6 +91,14 @@ Updated: 2026-12-10T13:22:25+00:00
 | code-pal-for-abap-cloud-557740099 | evidence_only | [code-pal-for-abap-cloud-557740099.md](code-pal-for-abap-cloud-557740099.md) | [code-pal-for-abap-cloud-557740099.yaml](code-pal-for-abap-cloud-557740099.yaml) |
 | commerce-gradle-plugin-138153541 | evidence_only | [commerce-gradle-plugin-138153541.md](commerce-gradle-plugin-138153541.md) | [commerce-gradle-plugin-138153541.yaml](commerce-gradle-plugin-138153541.yaml) |
 | common-data-model-928418889 | evidence_only | [common-data-model-928418889.md](common-data-model-928418889.md) | [common-data-model-928418889.yaml](common-data-model-928418889.yaml) |
+| component-operator-805253055 | evidence_only | [component-operator-805253055.md](component-operator-805253055.md) | [component-operator-805253055.yaml](component-operator-805253055.yaml) |
+| component-operator-runtime-631987592 | evidence_only | [component-operator-runtime-631987592.md](component-operator-runtime-631987592.md) | [component-operator-runtime-631987592.yaml](component-operator-runtime-631987592.yaml) |
+| configuration-tools-for-gitops-618473673 | evidence_only | [configuration-tools-for-gitops-618473673.md](configuration-tools-for-gitops-618473673.md) | [configuration-tools-for-gitops-618473673.yaml](configuration-tools-for-gitops-618473673.yaml) |
+| contextual-bandit-agent-router-1277138389 | evidence_only | [contextual-bandit-agent-router-1277138389.md](contextual-bandit-agent-router-1277138389.md) | [contextual-bandit-agent-router-1277138389.yaml](contextual-bandit-agent-router-1277138389.yaml) |
+| crossplane-provider-btp-858123220 | evidence_only | [crossplane-provider-btp-858123220.md](crossplane-provider-btp-858123220.md) | [crossplane-provider-btp-858123220.yaml](crossplane-provider-btp-858123220.yaml) |
+| crossplane-provider-cloudfoundry-982620614 | evidence_only | [crossplane-provider-cloudfoundry-982620614.md](crossplane-provider-cloudfoundry-982620614.md) | [crossplane-provider-cloudfoundry-982620614.yaml](crossplane-provider-cloudfoundry-982620614.yaml) |
+| crossplane-provider-docs-1164654658 | evidence_only | [crossplane-provider-docs-1164654658.md](crossplane-provider-docs-1164654658.md) | [crossplane-provider-docs-1164654658.yaml](crossplane-provider-docs-1164654658.yaml) |
+| crossplane-provider-hana-1099201783 | evidence_only | [crossplane-provider-hana-1099201783.md](crossplane-provider-hana-1099201783.md) | [crossplane-provider-hana-1099201783.yaml](crossplane-provider-hana-1099201783.yaml) |
 | github-358244620 | evidence_only | [github-358244620.md](github-358244620.md) | [github-358244620.yaml](github-358244620.yaml) |
 | infrabox-126344645 | evidence_only | [infrabox-126344645.md](infrabox-126344645.md) | [infrabox-126344645.yaml](infrabox-126344645.yaml) |
 | infrabox-cli-129266255 | evidence_only | [infrabox-cli-129266255.md](infrabox-cli-129266255.md) | [infrabox-cli-129266255.yaml](infrabox-cli-129266255.yaml) |

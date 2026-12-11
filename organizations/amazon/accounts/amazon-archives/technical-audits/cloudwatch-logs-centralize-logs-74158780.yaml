@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:32:08+00:00'
+evidence_fingerprint: 55ceddc8fc3272b0d3ae44d173194bb5f49c3537ec8cc43a65245286357c0de2
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/cloudwatch-logs-centralize-logs
+  repository_id: 74158780
+  url: https://github.com/amazon-archives/cloudwatch-logs-centralize-logs
+  description: Sample code - A Lambda function that helps in centralizing logs from Elastic Load Balancing (ELB)
+    using Amazon S3 bucket triggers.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-10-18T14:35:37Z'
+  stars: 79
+  readme_url: https://github.com/amazon-archives/cloudwatch-logs-centralize-logs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 92a2099de5831394c21b3afc7ed08ee49b790a3f
+  manifest_paths: []
+  source_files_inspected:
+  - index.js
+  - classic-index.js
+  repository_tree:
+    status: captured
+    sha: d1066e44175a578e69e370d377244d09d4514796
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2016- Amazon.com, Inc. or its affiliates. All Rights Reserved.
+  why_used: Sample code - A Lambda function that helps in centralizing logs from Elastic Load Balancing (ELB) using
+    Amazon S3 bucket triggers.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, classic-index.js'
+  setup_and_usage: []
+  limitations:
+  - 'Known Limitations: This Lambda function has the following limitation:'
+  - 'Known Limitations: * Currently describeLogStreams is called at every Lambda invocation. But describeLogStreams
+    has a limit of 5 transactions per second (TPS/account/region). This can be resolved by modifying the Lambda
+    function to create log group and log stream only if we get a ResourceNotFound error from calling putLogEvents.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/cloudwatch-logs-centralize-logs/blob/master/README.md
+  path: README.md
+  blob_sha: 92a2099de5831394c21b3afc7ed08ee49b790a3f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 16844
+- type: Git tree
+  status: captured
+  sha: d1066e44175a578e69e370d377244d09d4514796
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: 2bea98dddaff40585e5aa582c6287850cb9f4238
+  retrieved: true
+- type: source_file
+  path: classic-index.js
+  blob_sha: 59566df5232688dc2652e746726fd1061b96090c
+  retrieved: true

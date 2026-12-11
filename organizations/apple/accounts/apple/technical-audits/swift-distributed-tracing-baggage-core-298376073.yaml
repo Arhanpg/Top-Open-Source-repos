@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:27:11+00:00'
+evidence_fingerprint: 60d45b622394fecfbd5d8aade3645e1241c81e75bd48a9382c867fd516a99314
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-distributed-tracing-baggage-core
+  repository_id: 298376073
+  url: https://github.com/apple/swift-distributed-tracing-baggage-core
+  description: Minimal context propagation container
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-05T03:32:04Z'
+  stars: 14
+  readme_url: https://github.com/apple/swift-distributed-tracing-baggage-core/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bb7263213513608ad2af16f452ffadb7bc0a2e52
+  manifest_paths:
+  - docker/Dockerfile
+  source_files_inspected:
+  - Package.swift
+  - Package@swift-5.0.swift
+  - Package@swift-5.1.swift
+  - Package@swift-5.2.swift
+  repository_tree:
+    status: captured
+    sha: f0822e340aa611af0143c5b1493ede75512d1ee2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> 📔 **NOTE**: It is very unlikely that you want to depend on _this_ package itself. > > Most libraries
+    and projects should depend on and use the https://github.com/apple/swift-distributed-tracing-baggage package
+    instead, > unless avoiding the SwiftLog dependency is necessary.'
+  why_used: Minimal context propagation container
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    - Ruby
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Package@swift-5.0.swift,
+    Package@swift-5.1.swift, Package@swift-5.2.swift'
+  setup_and_usage:
+  - 'Usage: Please refer to Swift Distributed Tracing Baggage for the intended usage,'
+  - 'Usage: and detailed guidelines.'
+  - 'Usage: Alternatively, please refer to the API documentation of the Baggage type.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-distributed-tracing-baggage-core/blob/main/README.md
+  path: README.md
+  blob_sha: bb7263213513608ad2af16f452ffadb7bc0a2e52
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 9048b4d92449ca15ff7efd9cc89824c090c0baed
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 25518
+    Shell: 14881
+    Ruby: 6946
+    Dockerfile: 1078
+- type: Git tree
+  status: captured
+  sha: f0822e340aa611af0143c5b1493ede75512d1ee2
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: c9d7aadc79bc213350bff03b97976b7d7325dc7c
+  retrieved: true
+- type: source_file
+  path: Package@swift-5.0.swift
+  blob_sha: 79d6508107e87a1b0bccaee184edcca6c30e13bb
+  retrieved: true
+- type: source_file
+  path: Package@swift-5.1.swift
+  blob_sha: 79d6508107e87a1b0bccaee184edcca6c30e13bb
+  retrieved: true
+- type: source_file
+  path: Package@swift-5.2.swift
+  blob_sha: 79d6508107e87a1b0bccaee184edcca6c30e13bb
+  retrieved: true

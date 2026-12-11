@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-04T22:11:03+00:00
+- Captured: 2026-12-11T08:53:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 256,331 |
+| Go | 258,650 |
 | Dockerfile | 1,044 |
 
 ## Build and dependency manifest paths
@@ -70,9 +70,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 21
-- Forks at capture: 24
+- Forks at capture: 25
 - Last updated: 2026-11-13T19:04:08Z
-- Last pushed: 2026-11-26T15:51:40Z
+- Last pushed: 2026-12-04T11:08:04Z
 - Topics: go, golang, http, kiota, openapi, sdk-go
 
 ## Required manual review

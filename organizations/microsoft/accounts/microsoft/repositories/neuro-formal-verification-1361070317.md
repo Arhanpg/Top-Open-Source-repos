@@ -6,8 +6,8 @@
 - Repository: [microsoft/neuro-formal-verification](https://github.com/microsoft/neuro-formal-verification)
 - Default branch: dev
 - README: [Open upstream README](https://github.com/microsoft/neuro-formal-verification/blob/dev/README.md)
-- README blob SHA: c9127ade5e53fae035d8ad8a124f1d49c4f14808
-- README bytes captured: 7391
+- README blob SHA: b0b3f6fb8d89cb492308369bdb43e2159d93cc13
+- README bytes captured: 7416
 - README truncated at capture limit: False
 - Repository ID: 1361070317
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T14:00:59+00:00
+- Captured: 2026-12-11T09:43:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,7 +54,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,704,251 |
+| Python | 1,842,712 |
 | HTML | 8,788 |
 | Dockerfile | 2,525 |
 | JavaScript | 1,122 |
@@ -76,11 +76,11 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 14
-- Forks at capture: 5
-- Last updated: 2026-11-25T12:48:16Z
-- Last pushed: 2026-11-28T08:28:04Z
-- Topics: ai-agents, automated-reasoning, code-review, dafny, formal-code-reasoning, formal-methods, formal-verification, github-agentic-workflows, large-language-models, lean, neuro-formal-verification, program-verification, research-artifact
+- Stars at capture: 17
+- Forks at capture: 7
+- Last updated: 2026-12-05T00:33:02Z
+- Last pushed: 2026-12-05T02:49:04Z
+- Topics: ai-agents, automated-reasoning, code-review, dafny, formal-code-reasoning, formal-methods, formal-verification, github-agentic-workflows, intent-formalization, language-agnostic-verification, large-language-models, lean, neuro-formal-verification, program-verification, research-artifact
 
 ## Required manual review
 

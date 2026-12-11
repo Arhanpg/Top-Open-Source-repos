@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-10T13:22:31+00:00
+Updated: 2026-12-11T11:37:04+00:00
 
 ## Status counts
 
-- evidence_only: 156
+- evidence_only: 165
 - insufficient_evidence: 5
 
 ## Repository dossiers
@@ -172,3 +172,12 @@ Updated: 2026-12-10T13:22:31+00:00
 | pre-commit-configs-462498358 | evidence_only | [pre-commit-configs-462498358.md](pre-commit-configs-462498358.md) | [pre-commit-configs-462498358.yaml](pre-commit-configs-462498358.yaml) |
 | pre-commit-hooks-468009423 | evidence_only | [pre-commit-hooks-468009423.md](pre-commit-hooks-468009423.md) | [pre-commit-hooks-468009423.yaml](pre-commit-hooks-468009423.yaml) |
 | pre-commit-terraform-469851851 | evidence_only | [pre-commit-terraform-469851851.md](pre-commit-terraform-469851851.md) | [pre-commit-terraform-469851851.yaml](pre-commit-terraform-469851851.yaml) |
+| seller-code-submission-workshop-723422733 | evidence_only | [seller-code-submission-workshop-723422733.md](seller-code-submission-workshop-723422733.md) | [seller-code-submission-workshop-723422733.yaml](seller-code-submission-workshop-723422733.yaml) |
+| standards-terraform-404467916 | evidence_only | [standards-terraform-404467916.md](standards-terraform-404467916.md) | [standards-terraform-404467916.yaml](standards-terraform-404467916.yaml) |
+| taskcat-73759774 | evidence_only | [taskcat-73759774.md](taskcat-73759774.md) | [taskcat-73759774.yaml](taskcat-73759774.yaml) |
+| terraform-adobe-magento-406115080 | evidence_only | [terraform-adobe-magento-406115080.md](terraform-adobe-magento-406115080.md) | [terraform-adobe-magento-406115080.yaml](terraform-adobe-magento-406115080.yaml) |
+| terraform-aws-agentcore-950469407 | evidence_only | [terraform-aws-agentcore-950469407.md](terraform-aws-agentcore-950469407.md) | [terraform-aws-agentcore-950469407.yaml](terraform-aws-agentcore-950469407.yaml) |
+| terraform-aws-amazon-vpc-lattice-module-648783070 | evidence_only | [terraform-aws-amazon-vpc-lattice-module-648783070.md](terraform-aws-amazon-vpc-lattice-module-648783070.md) | [terraform-aws-amazon-vpc-lattice-module-648783070.yaml](terraform-aws-amazon-vpc-lattice-module-648783070.yaml) |
+| terraform-aws-amazonconnect-549707093 | evidence_only | [terraform-aws-amazonconnect-549707093.md](terraform-aws-amazonconnect-549707093.md) | [terraform-aws-amazonconnect-549707093.yaml](terraform-aws-amazonconnect-549707093.yaml) |
+| terraform-aws-amplify-app-673450632 | evidence_only | [terraform-aws-amplify-app-673450632.md](terraform-aws-amplify-app-673450632.md) | [terraform-aws-amplify-app-673450632.yaml](terraform-aws-amplify-app-673450632.yaml) |
+| terraform-aws-bedrock-755298187 | evidence_only | [terraform-aws-bedrock-755298187.md](terraform-aws-bedrock-755298187.md) | [terraform-aws-bedrock-755298187.yaml](terraform-aws-bedrock-755298187.yaml) |

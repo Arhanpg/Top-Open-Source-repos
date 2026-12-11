@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-10T13:22:32+00:00
+Updated: 2026-12-11T11:37:06+00:00
 
 ## Status counts
 
-- evidence_only: 116
+- evidence_only: 125
 
 ## Repository dossiers
 
@@ -92,6 +92,15 @@ Updated: 2026-12-10T13:22:32+00:00
 | amazon-kinesis-video-streams-dcep-949789349 | evidence_only | [amazon-kinesis-video-streams-dcep-949789349.md](amazon-kinesis-video-streams-dcep-949789349.md) | [amazon-kinesis-video-streams-dcep-949789349.yaml](amazon-kinesis-video-streams-dcep-949789349.yaml) |
 | amazon-kinesis-video-streams-ice-791304625 | evidence_only | [amazon-kinesis-video-streams-ice-791304625.md](amazon-kinesis-video-streams-ice-791304625.md) | [amazon-kinesis-video-streams-ice-791304625.yaml](amazon-kinesis-video-streams-ice-791304625.yaml) |
 | amazon-kinesis-video-streams-pic-234406508 | evidence_only | [amazon-kinesis-video-streams-pic-234406508.md](amazon-kinesis-video-streams-pic-234406508.md) | [amazon-kinesis-video-streams-pic-234406508.yaml](amazon-kinesis-video-streams-pic-234406508.yaml) |
+| amazon-kinesis-video-streams-producer-c-234406406 | evidence_only | [amazon-kinesis-video-streams-producer-c-234406406.md](amazon-kinesis-video-streams-producer-c-234406406.md) | [amazon-kinesis-video-streams-producer-c-234406406.yaml](amazon-kinesis-video-streams-producer-c-234406406.yaml) |
+| amazon-kinesis-video-streams-producer-sdk-cpp-111009045 | evidence_only | [amazon-kinesis-video-streams-producer-sdk-cpp-111009045.md](amazon-kinesis-video-streams-producer-sdk-cpp-111009045.md) | [amazon-kinesis-video-streams-producer-sdk-cpp-111009045.yaml](amazon-kinesis-video-streams-producer-sdk-cpp-111009045.yaml) |
+| amazon-kinesis-video-streams-producer-sdk-java-111381358 | evidence_only | [amazon-kinesis-video-streams-producer-sdk-java-111381358.md](amazon-kinesis-video-streams-producer-sdk-java-111381358.md) | [amazon-kinesis-video-streams-producer-sdk-java-111381358.yaml](amazon-kinesis-video-streams-producer-sdk-java-111381358.yaml) |
+| amazon-kinesis-video-streams-rtcp-826723846 | evidence_only | [amazon-kinesis-video-streams-rtcp-826723846.md](amazon-kinesis-video-streams-rtcp-826723846.md) | [amazon-kinesis-video-streams-rtcp-826723846.yaml](amazon-kinesis-video-streams-rtcp-826723846.yaml) |
+| amazon-kinesis-video-streams-rtp-791242188 | evidence_only | [amazon-kinesis-video-streams-rtp-791242188.md](amazon-kinesis-video-streams-rtp-791242188.md) | [amazon-kinesis-video-streams-rtp-791242188.yaml](amazon-kinesis-video-streams-rtp-791242188.yaml) |
+| amazon-kinesis-video-streams-sdp-734289091 | evidence_only | [amazon-kinesis-video-streams-sdp-734289091.md](amazon-kinesis-video-streams-sdp-734289091.md) | [amazon-kinesis-video-streams-sdp-734289091.yaml](amazon-kinesis-video-streams-sdp-734289091.yaml) |
+| amazon-kinesis-video-streams-signaling-768955872 | evidence_only | [amazon-kinesis-video-streams-signaling-768955872.md](amazon-kinesis-video-streams-signaling-768955872.md) | [amazon-kinesis-video-streams-signaling-768955872.yaml](amazon-kinesis-video-streams-signaling-768955872.yaml) |
+| amazon-kinesis-video-streams-stun-756447629 | evidence_only | [amazon-kinesis-video-streams-stun-756447629.md](amazon-kinesis-video-streams-stun-756447629.md) | [amazon-kinesis-video-streams-stun-756447629.yaml](amazon-kinesis-video-streams-stun-756447629.yaml) |
+| amazon-kinesis-video-streams-webrtc-sdk-android-220545256 | evidence_only | [amazon-kinesis-video-streams-webrtc-sdk-android-220545256.md](amazon-kinesis-video-streams-webrtc-sdk-android-220545256.md) | [amazon-kinesis-video-streams-webrtc-sdk-android-220545256.yaml](amazon-kinesis-video-streams-webrtc-sdk-android-220545256.yaml) |
 | autocorrode-957787612 | evidence_only | [autocorrode-957787612.md](autocorrode-957787612.md) | [autocorrode-957787612.yaml](autocorrode-957787612.yaml) |
 | autohelix-1292818025 | evidence_only | [autohelix-1292818025.md](autohelix-1292818025.md) | [autohelix-1292818025.yaml](autohelix-1292818025.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |

@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:22:47+00:00'
+evidence_fingerprint: a827c71e1a94a49245971a6290265be041c648fc696e606b6c3acfa52bc0dfc5
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-endpoints-tictactoe-python
+  repository_id: 7926780
+  url: https://github.com/GoogleCloudPlatform/appengine-endpoints-tictactoe-python
+  description: A simple backend for a Tic Tac Toe game using Google Cloud Endpoints, App Engine, and Python.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2013-12-11T01:16:04Z'
+  stars: 86
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-endpoints-tictactoe-python/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1561f47e4c7a46b7ae6df7e6f023c33ccf4c7586
+  manifest_paths: []
+  source_files_inspected:
+  - models.py
+  - static/js/base.js
+  - static/js/render.js
+  - tictactoe_api.py
+  repository_tree:
+    status: captured
+    sha: f940f319420275aa52e6ff23e0ba5149bbbfa059
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: appengine-endpoints-tictactoe-python ====================================
+  why_used: A simple backend for a Tic Tac Toe game using Google Cloud Endpoints, App Engine, and Python.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: models.py, static/js/base.js,
+    static/js/render.js, tictactoe_api.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-endpoints-tictactoe-python/blob/master/README.md
+  path: README.md
+  blob_sha: 1561f47e4c7a46b7ae6df7e6f023c33ccf4c7586
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 13878
+    Python: 10121
+    CSS: 2708
+- type: Git tree
+  status: captured
+  sha: f940f319420275aa52e6ff23e0ba5149bbbfa059
+  truncated: false
+- type: source_file
+  path: models.py
+  blob_sha: 251c0732480ee9f31fcf68e28dfc8cea11224aca
+  retrieved: true
+- type: source_file
+  path: static/js/base.js
+  blob_sha: e135236300f36e1cfb8b39b7cf508e43451ff57e
+  retrieved: true
+- type: source_file
+  path: static/js/render.js
+  blob_sha: 28e1dda62126f0b379c8d367248a4807e4df3a02
+  retrieved: true
+- type: source_file
+  path: tictactoe_api.py
+  blob_sha: 612575af80f5fc3f603b6008dc5bed75927cda74
+  retrieved: true

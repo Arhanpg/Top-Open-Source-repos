@@ -6,8 +6,8 @@
 - Repository: [microsoft/fabric-cicd](https://github.com/microsoft/fabric-cicd)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/fabric-cicd/blob/main/README.md)
-- README blob SHA: ccd4d37c46eb58da0832b113e5ca47b1d1cd0464
-- README bytes captured: 2333
+- README blob SHA: 41a685fa066ce1bb1f2756543e7c5d49bc420d46
+- README bytes captured: 2466
 - README truncated at capture limit: False
 - Repository ID: 898171798
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T22:28:50+00:00
+- Captured: 2026-12-11T07:54:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,633,670 |
+| Python | 1,766,119 |
 | PowerShell | 4,553 |
 | Shell | 3,520 |
 
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 354
-- Forks at capture: 192
-- Last updated: 2026-11-27T08:52:47Z
-- Last pushed: 2026-11-29T07:04:36Z
+- Stars at capture: 355
+- Forks at capture: 196
+- Last updated: 2026-12-04T12:22:33Z
+- Last pushed: 2026-12-06T08:02:08Z
 - Topics: Not supplied
 
 ## Required manual review

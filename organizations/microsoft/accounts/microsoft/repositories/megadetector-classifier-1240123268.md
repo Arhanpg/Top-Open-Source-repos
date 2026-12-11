@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T01:02:00+00:00
+- Captured: 2026-12-11T09:12:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,9 +87,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 7
-- Forks at capture: 5
-- Last updated: 2026-11-28T10:37:43Z
-- Last pushed: 2026-06-24T19:03:08Z
+- Forks at capture: 6
+- Last updated: 2026-12-02T17:22:38Z
+- Last pushed: 2026-12-02T20:53:40Z
 - Topics: ai-for-good, biodiversity, camera-traps, computer-vision, conservation, conservation-ai, fine-tuning, machine-learning, megadetector, megadetector-classifier, pytorch, species-classification, species-identification, wildlife-classification, wildlife-monitoring
 
 ## Required manual review

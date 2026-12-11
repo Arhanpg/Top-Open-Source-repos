@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:13:15+00:00'
+evidence_fingerprint: 9f6d921a64ae15895ce9206fd4de03d7447b25636bae65a3f970de445f76c06b
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/libmodbus
+  repository_id: 161632711
+  url: https://github.com/siemens/libmodbus
+  description: A Modbus library for Linux, Mac OS X, FreeBSD, QNX and Windows
+  default_branch: master
+  license_spdx: LGPL-2.1
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2018-12-17T08:35:29Z'
+  stars: 2
+  readme_url: https://github.com/siemens/libmodbus/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c8be6ebb430f3024e00b3ef3587d0eac0bd4bcde
+  manifest_paths: []
+  source_files_inspected:
+  - src/modbus-data.c
+  - src/modbus-private.h
+  - src/modbus-rtu-private.h
+  - src/modbus-rtu.c
+  repository_tree:
+    status: captured
+    sha: bf8aacc4cd9f5e3e222bd800035e7ef1e6a378ee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A groovy modbus library =======================
+  why_used: A Modbus library for Linux, Mac OS X, FreeBSD, QNX and Windows
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - M4
+    - JavaScript
+    - Makefile
+    - Shell
+    - Emacs Lisp
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/modbus-data.c,
+    src/modbus-private.h, src/modbus-rtu-private.h, src/modbus-rtu.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/libmodbus/blob/master/README.md
+  path: README.md
+  blob_sha: c8be6ebb430f3024e00b3ef3587d0eac0bd4bcde
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 206111
+    M4: 6401
+    JavaScript: 4773
+    Makefile: 2584
+    Shell: 668
+    Emacs Lisp: 96
+- type: Git tree
+  status: captured
+  sha: bf8aacc4cd9f5e3e222bd800035e7ef1e6a378ee
+  truncated: false
+- type: source_file
+  path: src/modbus-data.c
+  blob_sha: 38ff5c14d86fe289660cc7baf2f6a3712b870ad9
+  retrieved: true
+- type: source_file
+  path: src/modbus-private.h
+  blob_sha: 2c601c49509d40c44d7c8701e8770524358656b8
+  retrieved: true
+- type: source_file
+  path: src/modbus-rtu-private.h
+  blob_sha: a1d047355991815f1a16779337a8c44634c26ae3
+  retrieved: true
+- type: source_file
+  path: src/modbus-rtu.c
+  blob_sha: 190298e30196091a083438cb8262437b375e3392
+  retrieved: true

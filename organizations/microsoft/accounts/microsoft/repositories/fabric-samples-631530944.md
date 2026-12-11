@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T22:43:36+00:00
+- Captured: 2026-12-11T07:56:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Jupyter Notebook | 85,359,696 |
 | Python | 116,390 |
-| PowerShell | 94,358 |
+| PowerShell | 102,332 |
 | JavaScript | 36,337 |
 | Shell | 22,504 |
 | Power Query | 9,157 |
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 653
-- Forks at capture: 562
-- Last updated: 2026-11-26T18:46:30Z
-- Last pushed: 2026-10-23T05:48:44Z
+- Stars at capture: 655
+- Forks at capture: 567
+- Last updated: 2026-12-04T17:40:32Z
+- Last pushed: 2026-11-30T17:21:33Z
 - Topics: Not supplied
 
 ## Required manual review

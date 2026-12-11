@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T16:00:25+00:00
+- Captured: 2026-12-11T07:33:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 1,868,490 |
+| C++ | 1,868,686 |
 | HLSL | 133,776 |
 | C# | 64,973 |
 | PowerShell | 49,188 |
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 2879
+- Stars at capture: 2883
 - Forks at capture: 540
-- Last updated: 2026-11-29T08:44:32Z
-- Last pushed: 2026-11-03T21:52:16Z
+- Last updated: 2026-12-04T16:58:39Z
+- Last pushed: 2026-12-01T21:34:41Z
 - Topics: cpp-library, desktop, directx, directx-11, directxtk, graphics, microsoft, uwp, xbox
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [microsoft/CoworkDashboard](https://github.com/microsoft/CoworkDashboard)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/CoworkDashboard/blob/main/README.md)
-- README blob SHA: 82ab40fa7c58cbc9383cd08f5b076f01b485a387
-- README bytes captured: 11413
+- README blob SHA: 01ba6f55375ed8c761937cdf0bcca2e4d9c5cae7
+- README bytes captured: 12151
 - README truncated at capture limit: False
 - Repository ID: 1293597065
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T05:18:06+00:00
+- Captured: 2026-12-11T07:16:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,8 +55,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 342,904 |
+| Python | 349,777 |
 | CSS | 17,714 |
+| JavaScript | 4,232 |
 
 ## Build and dependency manifest paths
 
@@ -73,10 +74,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 14
-- Forks at capture: 6
-- Last updated: 2026-11-05T22:38:24Z
-- Last pushed: 2026-11-05T22:38:19Z
+- Stars at capture: 15
+- Forks at capture: 7
+- Last updated: 2026-12-01T00:07:10Z
+- Last pushed: 2026-12-02T23:24:48Z
 - Topics: Not supplied
 
 ## Required manual review

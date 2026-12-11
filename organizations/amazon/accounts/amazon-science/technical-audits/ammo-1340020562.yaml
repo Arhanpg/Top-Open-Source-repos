@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:13:56+00:00'
+evidence_fingerprint: 6b872f529202f2533b7cbb46aa51e2bbd3c31cfce3d366676b286382da16fa48
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/ammo
+  repository_id: 1340020562
+  url: https://github.com/amazon-science/ammo
+  description: Multi-agent system that autonomously optimizes vLLM GPU kernels for a specific deployment — model,
+    hardware, dtype, parallelism — over multi-hour unattended campaigns
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-10T12:14:31Z'
+  stars: 9
+  readme_url: https://github.com/amazon-science/ammo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 11c82a46814d884d87e6db356218dac3e1b58ed8
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  source_files_inspected:
+  - app.py
+  - main.py
+  - ai_cli_session/.claude/hooks/_ammo_is_lead.sh
+  - ai_cli_session/.claude/hooks/_ammo_msg_identity.sh
+  repository_tree:
+    status: captured
+    sha: 34485b92c9f0f188db6191c60fabf16027295f7e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> This code is being released solely for academic and scientific > reproducibility purposes, in support
+    of the methods and findings described > in the associated publication. Pull requests are not being accepted
+    in > order to maintain the code exactly as it was used in the paper.'
+  why_used: Multi-agent system that autonomously optimizes vLLM GPU kernels for a specific deployment — model, hardware,
+    dtype, parallelism — over multi-hour unattended campaigns
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - JavaScript
+    - HTML
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - jsonschema
+    - numpy
+    - pytest
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, main.py, ai_cli_session/.claude/hooks/_ammo_is_lead.sh,
+    ai_cli_session/.claude/hooks/_ammo_msg_identity.sh'
+  setup_and_usage:
+  - 'Quick Start: git clone ammo-server'
+  limitations:
+  - 'Security: information on reporting security issues.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/ammo/blob/main/README.md
+  path: README.md
+  blob_sha: 11c82a46814d884d87e6db356218dac3e1b58ed8
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: b7d95a5974df8a7be8701562718b132a4d4d22f0
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 142b6ddbf01a47906d0d5dc7b30908574e9bbd54
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 7549920
+    Shell: 544616
+    JavaScript: 509421
+    HTML: 402179
+    CSS: 262766
+    Dockerfile: 13362
+- type: Git tree
+  status: captured
+  sha: 34485b92c9f0f188db6191c60fabf16027295f7e
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: 22536a10c652e7ebea256e30b6f8368a599f785d
+  retrieved: true
+- type: source_file
+  path: main.py
+  blob_sha: da5a79eace03a3b7898f0c82eea0e5f50e1bed61
+  retrieved: true
+- type: source_file
+  path: ai_cli_session/.claude/hooks/_ammo_is_lead.sh
+  blob_sha: 3a562c314e50dde3248889ff48e4f259a7ed7d3a
+  retrieved: true
+- type: source_file
+  path: ai_cli_session/.claude/hooks/_ammo_msg_identity.sh
+  blob_sha: 8b18b0ca154a1933044592311aaf748e5f8a8dbf
+  retrieved: true

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T07:50:55+00:00
+- Captured: 2026-12-11T07:23:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,10 +64,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,123,191 |
+| Python | 1,172,560 |
 | TypeScript | 64,167 |
 | TSQL | 49,055 |
-| Shell | 41,367 |
+| Shell | 41,542 |
 | PowerShell | 9,632 |
 | Go Template | 5,171 |
 
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 72
-- Forks at capture: 42
-- Last updated: 2026-11-11T19:53:27Z
-- Last pushed: 2026-11-26T21:39:36Z
+- Stars at capture: 73
+- Forks at capture: 43
+- Last updated: 2026-12-02T17:59:12Z
+- Last pushed: 2026-12-04T23:46:50Z
 - Topics: dbt, fabric, spark
 
 ## Required manual review

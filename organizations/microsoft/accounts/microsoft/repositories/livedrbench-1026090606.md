@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-04T23:22:39+00:00
+- Captured: 2026-12-11T09:03:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,9 +74,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 22
-- Forks at capture: 5
+- Forks at capture: 6
 - Last updated: 2026-09-16T14:54:06Z
-- Last pushed: 2025-10-16T12:07:38Z
+- Last pushed: 2026-12-03T08:15:06Z
 - Topics: deep-research, reasoning-agents, reasoning-benchmark
 
 ## Required manual review

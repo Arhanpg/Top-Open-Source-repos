@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-09T00:45:47+00:00'
-evidence_fingerprint: 151f573da83c293c23f79f8e8f14bbea9c2103d376a07b151878fad638f6943a
+generated_at: '2026-12-11T11:35:46+00:00'
+evidence_fingerprint: f8116b764d44daf01d05d4893974e55e7b14957e8701badee98c1913fb2c1efe
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -66,7 +66,9 @@ analysis:
     evidence:
     - README.md#Key Features
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
     frameworks_and_libraries: []
     dependencies:
     - joblib
@@ -114,7 +116,9 @@ evidence_sources:
   blob_sha: 5ccc9409fcf5dc74dec3c89d18e3830a58503fac
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 37325
+    Shell: 1458
 - type: Git tree
   status: captured
   sha: b70b4179115ddc51c2c9865042d733ca9d1b3756

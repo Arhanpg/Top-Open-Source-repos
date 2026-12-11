@@ -6,8 +6,8 @@
 - Repository: [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/generative-ai-for-beginners/blob/main/README.md)
-- README blob SHA: fa5df207f527f518c32e789897d1fb5da8eedd90
-- README bytes captured: 24618
+- README blob SHA: ff74232ceb12f2b30bfd9cbb166c065ea69330d8
+- README bytes captured: 25094
 - README truncated at capture limit: False
 - Repository ID: 655806940
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T12:37:15+00:00
+- Captured: 2026-12-11T08:18:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,7 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - 21 Lessons teaching everything you need to know to start building Generative AI applications
 - 🌐 Multi-Language Support
-- Translations maintained with [Co-op Translator](https://github.com/Azure/co-op-translator)
+- Translations maintained with [Co-op Translator](https://github.com/Azure/co-op-translator?WT.mc_id=academic-105485-koreyst)
 - Generative AI for Beginners (Version 3) - A Course
 - 🌱 Getting Started
 - What You Need
@@ -67,10 +67,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 33,782,708 |
-| Python | 81,983 |
-| JavaScript | 20,735 |
-| TypeScript | 12,154 |
+| Jupyter Notebook | 33,364,685 |
+| Python | 93,881 |
+| JavaScript | 24,002 |
+| TypeScript | 12,231 |
+| C# | 2,365 |
 | Shell | 2,145 |
 | PowerShell | 1,721 |
 | Batchfile | 1,573 |
@@ -80,7 +81,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @types/node, docsify-to-pdf, openai
+- package.json (capture: captured) — dependency clues: @types/node, markdown-it, openai, playwright
 - pyproject.toml (capture: captured) — dependency clues: black, isort, mypy, openai, pytest, pytest-cov, python-dotenv, requests, ruff, tiktoken
 - requirements.txt (capture: captured) — dependency clues: ipywidgets, matplotlib, mistral-common, numpy, openai, pandas, python-dotenv, scikit-learn, tiktoken, tqdm
 - 09-building-image-applications/requirements.txt (capture: captured) — dependency clues: openai, pillow, python-dotenv, requests
@@ -96,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 124511
-- Forks at capture: 67204
-- Last updated: 2026-11-29T07:55:43Z
-- Last pushed: 2026-11-26T03:43:40Z
+- Stars at capture: 124947
+- Forks at capture: 67508
+- Last updated: 2026-12-06T08:53:00Z
+- Last pushed: 2026-12-06T06:39:21Z
 - Topics: ai, azure, chatgpt, dall-e, generative-ai, generativeai, gpt, language-model, llms, microsoft-for-beginners, openai, prompt-engineering, semantic-search, transformers
 
 ## Required manual review

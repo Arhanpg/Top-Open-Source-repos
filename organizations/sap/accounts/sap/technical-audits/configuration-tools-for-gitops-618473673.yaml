@@ -1,0 +1,158 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:19:03+00:00'
+evidence_fingerprint: afa5f1598a3fe1aa3ab1fce2e202ed9a2a3c766d746fbd3089f4edf09d08a18d
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/configuration-tools-for-gitops
+  repository_id: 618473673
+  url: https://github.com/SAP/configuration-tools-for-gitops
+  description: This repository provides CoCo, a configuration management tool for dealing with many services across
+    a large number of target environments. CoCo helps to align configurations and identify deviations (between environments
+    as well as different commits).
+  default_branch: v2
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-09T08:47:07Z'
+  stars: 6
+  readme_url: https://github.com/SAP/configuration-tools-for-gitops/blob/v2/README.md
+  readme_path: README.md
+  readme_sha: cfab8e3bff34cf4d9d8f241a61f6f0f4304418da
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/coco/main.go
+  - cmd/coco/commands/dependencies.go
+  - cmd/coco/commands/generate.go
+  - cmd/coco/commands/generateCustom.go
+  repository_tree:
+    status: captured
+    sha: 55ebd8246ba561fadb8620a89eb31a99d9dc7d47
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CoCo (configuration control or officially known as configuration-tools-for-gitops) is a command line
+    interface designed to help with configuration file management - especially for GitOps environments.
+  why_used: This repository provides CoCo, a configuration management tool for dealing with many services across
+    a large number of target environments. CoCo helps to align configurations and identify deviations (between environments
+    as well as different commits).
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - dario.cat/mergo
+    - github.com/Masterminds/goutils
+    - github.com/Masterminds/semver/v3
+    - github.com/Masterminds/sprig/v3
+    - github.com/Microsoft/go-winio
+    - github.com/ProtonMail/go-crypto
+    - github.com/cloudflare/circl
+    - github.com/cyphar/filepath-securejoin
+    - github.com/emirpasic/gods
+    - github.com/fatih/color
+    - github.com/fsnotify/fsnotify
+    - github.com/go-git/gcfg
+    - github.com/go-git/go-billy/v5
+    - github.com/go-git/go-git/v5
+    - github.com/go-viper/mapstructure/v2
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/google/go-github/v51
+    - github.com/google/go-querystring
+    - github.com/google/uuid
+    - github.com/huandu/xstrings
+    - github.com/inconshreveable/mousetrap
+    - github.com/jbenet/go-context
+    - github.com/kevinburke/ssh_config
+    - github.com/klauspost/cpuid/v2
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mitchellh/copystructure
+    - github.com/mitchellh/reflectwalk
+    - github.com/pelletier/go-toml/v2
+    - github.com/pjbgf/sha1cd
+    - github.com/sagikazarmark/locafero
+    - github.com/sergi/go-diff
+    - github.com/shopspring/decimal
+    - github.com/skeema/knownhosts
+    - github.com/spf13/afero
+    - github.com/spf13/cast
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/spf13/viper
+    - github.com/subosito/gotenv
+    - github.com/xanzy/ssh-agent
+    - github.com/yourbasic/graph
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/exp
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/protobuf
+    - gopkg.in/warnings.v0
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/coco/main.go,
+    cmd/coco/commands/dependencies.go, cmd/coco/commands/generate.go, cmd/coco/commands/generateCustom.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/configuration-tools-for-gitops/blob/v2/README.md
+  path: README.md
+  blob_sha: cfab8e3bff34cf4d9d8f241a61f6f0f4304418da
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: ba8a28f82cc7bddaa527bf72dc86bb7c3353e8ce
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 81fc32725701eb88337ed236deed423c7c50008a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 281134
+    Makefile: 3066
+    Shell: 2281
+- type: Git tree
+  status: captured
+  sha: 55ebd8246ba561fadb8620a89eb31a99d9dc7d47
+  truncated: false
+- type: source_file
+  path: cmd/coco/main.go
+  blob_sha: 32d86d1783d97438c962890c516b9925791ad772
+  retrieved: true
+- type: source_file
+  path: cmd/coco/commands/dependencies.go
+  blob_sha: 3de5ddb14693f7d2eee65574354a2b83bd91eb61
+  retrieved: true
+- type: source_file
+  path: cmd/coco/commands/generate.go
+  blob_sha: f53b2a596db284cc26d49c97f228bd922c6d3193
+  retrieved: true
+- type: source_file
+  path: cmd/coco/commands/generateCustom.go
+  blob_sha: c9f7c37b2c06f8bda98d828fcc9c38db3aa33924
+  retrieved: true

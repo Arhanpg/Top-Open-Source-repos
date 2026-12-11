@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:20:47+00:00'
+evidence_fingerprint: 82658e829d7b1019846642b555ef12014b6320794bf9fb2d94adda1c565b13c0
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-kinesis-video-streams-rtcp
+  repository_id: 826723846
+  url: https://github.com/awslabs/amazon-kinesis-video-streams-rtcp
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-21T10:34:29Z'
+  stars: 2
+  readme_url: https://github.com/awslabs/amazon-kinesis-video-streams-rtcp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 50144f3c88a321bc010dc6feb1aa3448fcb71d3c
+  manifest_paths:
+  - CMakeLists.txt
+  - test/coverity/CMakeLists.txt
+  - test/unit-test/CMakeLists.txt
+  source_files_inspected:
+  - source/include/rtcp_api.h
+  - source/include/rtcp_data_types.h
+  - source/include/rtcp_endianness.h
+  - source/include/rtcp_twcc_manager.h
+  repository_tree:
+    status: captured
+    sha: 62305c51c0a7c1803af5945a78aad6990280a0b7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The goal of this library is to provide Real-Time Transport Control Protocol (RTCP) serialization and
+    deserialization functionalities. The library supports creating and parsing the following RTCP packets:'
+  why_used: 'The goal of this library is to provide Real-Time Transport Control Protocol (RTCP) serialization and
+    deserialization functionalities. The library supports creating and parsing the following RTCP packets:'
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/include/rtcp_api.h,
+    source/include/rtcp_data_types.h, source/include/rtcp_endianness.h, source/include/rtcp_twcc_manager.h'
+  setup_and_usage: []
+  limitations:
+  - 'Platform Prerequisites: - For running unit tests:'
+  - 'Platform Prerequisites: - C99 compiler like gcc.'
+  - 'Platform Prerequisites: - CMake 3.13.0 or later.'
+  - 'Platform Prerequisites: - Ruby 2.0.0 or later (It is required for the CMock test framework that we'
+  - 'Platform Prerequisites: - For running the coverage target, gcov and lcov are required.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-kinesis-video-streams-rtcp/blob/main/README.md
+  path: README.md
+  blob_sha: 50144f3c88a321bc010dc6feb1aa3448fcb71d3c
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: b0382ecb43251ffb78f127e69d6beb50b133a757
+  retrieved: true
+- type: manifest
+  path: test/coverity/CMakeLists.txt
+  blob_sha: bc74753a3fcf6cd7814787552883fa952ab979d2
+  retrieved: true
+- type: manifest
+  path: test/unit-test/CMakeLists.txt
+  blob_sha: 0a4b409b00e91128fa0263893385e9d30a73fefa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 243055
+    CMake: 27231
+- type: Git tree
+  status: captured
+  sha: 62305c51c0a7c1803af5945a78aad6990280a0b7
+  truncated: false
+- type: source_file
+  path: source/include/rtcp_api.h
+  blob_sha: a33c46f02189bf3859bb0f364f68c63f63e63f47
+  retrieved: true
+- type: source_file
+  path: source/include/rtcp_data_types.h
+  blob_sha: ff594f0d872ac8d67088c3a3befaf624d84dd399
+  retrieved: true
+- type: source_file
+  path: source/include/rtcp_endianness.h
+  blob_sha: c25b8c3ea5b2f5d21d79714ecfece14502cf6eba
+  retrieved: true
+- type: source_file
+  path: source/include/rtcp_twcc_manager.h
+  blob_sha: 8ab18f035aee4de285ac4b1036f24cb85806ffe1
+  retrieved: true

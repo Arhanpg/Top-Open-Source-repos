@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T22:39:31+00:00
+- Captured: 2026-12-11T09:55:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 536
 - Forks at capture: 143
 - Last updated: 2026-11-28T15:03:15Z
-- Last pushed: 2026-11-27T01:13:33Z
+- Last pushed: 2026-12-04T17:41:49Z
 - Topics: github, github-app, management, microsoft, ospo, portal
 
 ## Required manual review

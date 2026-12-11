@@ -1,0 +1,225 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:28:48+00:00'
+evidence_fingerprint: 27a6028ad25b9d32b5d732b38e4cb67276247a526a504948cf9863189f560c0f
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/ads-api-report-fetcher
+  repository_id: 458255798
+  url: https://github.com/google/ads-api-report-fetcher
+  description: Google Ads API Report Fetcher (gaarf)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T11:21:55Z'
+  stars: 65
+  readme_url: https://github.com/google/ads-api-report-fetcher/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ba417779e1d35e131b24bdb07fcf797e61c1829d
+  manifest_paths:
+  - js/Dockerfile
+  - js/package.json
+  - py/Dockerfile
+  - py/pyproject.toml
+  - py/requirements.txt
+  - gcp/create-gaarf-wf/package.json
+  source_files_inspected:
+  - gcp/create-gaarf-wf/src/index.ts
+  - gcp/functions/src/index.ts
+  - js/apps-script/src/index.ts
+  - js/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 028aabf381b38376643ddbd1e02d73d71b50d771
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Google Ads API Report Fetcher (gaarf)
+  why_used: Google Ads API Report Fetcher (gaarf)
+  core_features:
+  - name: expressions (${...})
+    description: expressions (${...})
+    evidence:
+    - README.md#Query syntax and features
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - JavaScript
+    - Shell
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/bigquery'
+    - '@google-cloud/logging'
+    - '@google-cloud/logging-winston'
+    - '@google-cloud/storage'
+    - '@istanbuljs/nyc-config-typescript'
+    - '@js-joda/core'
+    - '@types/async'
+    - '@types/clui'
+    - '@types/figlet'
+    - '@types/glob'
+    - '@types/inquirer'
+    - '@types/js-yaml'
+    - '@types/lodash-es'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/nunjucks'
+    - '@types/prompts'
+    - '@types/yargs'
+    - annotated-types
+    - async
+    - axios
+    - cachetools
+    - certifi
+    - chalk
+    - charset-normalizer
+    - clui
+    - csv
+    - csv-stringify
+    - date-fns
+    - eval-type-backport
+    - figlet
+    - find-up
+    - garf-core
+    - garf-executors
+    - garf-io
+    - glob
+    - google-ads
+    - google-ads-api-report-fetcher
+    - google-api-core
+    - google-auth
+    - google-auth-library
+    - google-auth-oauthlib
+    - google-oauth-authenticator
+    - googleapis-common-protos
+    - grpcio
+    - grpcio-status
+    - gts
+    - idna
+    - inquirer
+    - jinja2
+    - js-yaml
+    - lodash-es
+    - markdown-it-py
+    - markupsafe
+    - mathjs
+    - mdurl
+    - minimist
+    - mocha
+    - npm-run-all
+    - nunjucks
+    - nyc
+    - oauthlib
+    - prompts
+    - proto-plus
+    - protobuf
+    - pyasn1
+    - pyasn1-modules
+    - pydantic
+    - pydantic-core
+    - pygments
+    - python-dateutil
+    - pyyaml
+    - requests
+    - requests-oauthlib
+    - rich
+    - rsa
+    - shx
+    - six
+    - smart-open
+    - smart_open
+    - table
+    - tenacity
+    - ts-node
+    - typescript
+    - typing-extensions
+    - typing-inspection
+    - urllib3
+    - winston
+    - yargs
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gcp/create-gaarf-wf/src/index.ts,
+    gcp/functions/src/index.ts, js/apps-script/src/index.ts, js/src/index.ts'
+  setup_and_usage:
+  - 'Getting started: Google Ads API Report Fetcher has two versions - Python and Node.js.'
+  - 'Getting started: Please explore the relevant section to install and run the tool:'
+  - 'Getting started: * Getting started with gaarf in Python'
+  - 'Getting started: * Getting started with gaarf in Node.js'
+  - 'Getting started: Both versions have similar command line arguments and query syntax.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/ads-api-report-fetcher/blob/main/README.md
+  path: README.md
+  blob_sha: ba417779e1d35e131b24bdb07fcf797e61c1829d
+  retrieved: true
+- type: manifest
+  path: js/Dockerfile
+  blob_sha: 5b2d15845f3769dad2951057e9d8da3540e43a58
+  retrieved: true
+- type: manifest
+  path: js/package.json
+  blob_sha: e5b980458a3282f825259d8a7ee9f7de4d378bfb
+  retrieved: true
+- type: manifest
+  path: py/Dockerfile
+  blob_sha: e3ae0f3e0ccbd7a4b58c1c7a465e531561bd4e55
+  retrieved: true
+- type: manifest
+  path: py/pyproject.toml
+  blob_sha: 981475f0c1207971854cf2c7519a937363fb08c1
+  retrieved: true
+- type: manifest
+  path: py/requirements.txt
+  blob_sha: b022ba2a307ae7d1c09abbcdcf52132725127d8a
+  retrieved: true
+- type: manifest
+  path: gcp/create-gaarf-wf/package.json
+  blob_sha: 7f0df3d77a1515fda865fbc312b1b43bf5b2f4b2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 398746
+    Python: 222633
+    JavaScript: 104429
+    Shell: 24972
+    HTML: 17863
+    Dockerfile: 736
+- type: Git tree
+  status: captured
+  sha: 028aabf381b38376643ddbd1e02d73d71b50d771
+  truncated: false
+- type: source_file
+  path: gcp/create-gaarf-wf/src/index.ts
+  blob_sha: 2215f8ca3e77b7b15e3a775695778e5f1aea7cb8
+  retrieved: true
+- type: source_file
+  path: gcp/functions/src/index.ts
+  blob_sha: 269ad053b119e7efc23317d62fd14c8b546edae8
+  retrieved: true
+- type: source_file
+  path: js/apps-script/src/index.ts
+  blob_sha: 6207a8f9bd2423fce94e578a93d828b2aaf7e9fe
+  retrieved: true
+- type: source_file
+  path: js/src/index.ts
+  blob_sha: 8c246e91138ad1de5ec7b2d62f674f4e154a12b9
+  retrieved: true

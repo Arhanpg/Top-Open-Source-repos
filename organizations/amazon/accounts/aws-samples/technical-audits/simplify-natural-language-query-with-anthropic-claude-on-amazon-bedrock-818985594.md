@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:41:39+00:00
+- Generated: 2026-12-11T11:32:47+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Jupyter Notebook
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: c73c71a92f9dcd7c9748628ede60cab1347257dcf6c6b5eb28e269141743dc19
+- Evidence fingerprint: cab643181f1eee069b3f288f7e7846ebdcf0f697619ba160031d50e12e8cda8a
 
 ## Unverified / unknown
 

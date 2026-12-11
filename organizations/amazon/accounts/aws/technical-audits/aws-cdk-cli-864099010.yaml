@@ -1,0 +1,264 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:23:12+00:00'
+evidence_fingerprint: 26ac46cffb7961ab514809337ced7f7d0c02ae113e55231fd7358b7f17b9d1ff
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-cdk-cli
+  repository_id: 864099010
+  url: https://github.com/aws/aws-cdk-cli
+  description: AWS CDK Toolkit
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T19:58:26Z'
+  stars: 111
+  readme_url: https://github.com/aws/aws-cdk-cli/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0e29feeaeabbdfc73fc3932135c767a2215a16b9
+  manifest_paths:
+  - package.json
+  - packages/aws-cdk/package.json
+  - packages/cdk-assets/package.json
+  - packages/cdk/package.json
+  - packages/@aws-cdk-testing/cli-integ/package.json
+  - packages/@aws-cdk/cdk-assets-lib/package.json
+  source_files_inspected:
+  - packages/@aws-cdk-testing/cli-integ/lib/index.ts
+  - packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/app/app.js
+  - packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/app/lambda/index.js
+  - packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/sam_cdk_integ_app/src/docker/DockerImageFunctionConstruct/app.js
+  repository_tree:
+    status: captured
+    sha: de51b6cdb19d5e809887ad571d936ce7dd4caa7b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The **AWS Cloud Development Kit (AWS CDK)** is an open-source software development framework to define
+    cloud infrastructure in code and provision it through AWS CloudFormation.
+  why_used: AWS CDK Toolkit
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    - Go
+    - Java
+    - Python
+    - C#
+    - HTML
+    - Mermaid
+    - F#
+    - Batchfile
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/cdk-assets-lib'
+    - '@aws-cdk/cdk-explorer'
+    - '@aws-cdk/cli-plugin-contract'
+    - '@aws-cdk/cloud-assembly-api'
+    - '@aws-cdk/cloud-assembly-schema'
+    - '@aws-cdk/cloudformation-diff'
+    - '@aws-cdk/cx-api'
+    - '@aws-cdk/private-tools'
+    - '@aws-cdk/toolkit-lib'
+    - '@aws-cdk/user-input-gen'
+    - '@aws-cdk/yarn-cling'
+    - '@aws-sdk/client-appsync'
+    - '@aws-sdk/client-bedrock-agentcore-control'
+    - '@aws-sdk/client-cloudcontrol'
+    - '@aws-sdk/client-cloudformation'
+    - '@aws-sdk/client-cloudwatch'
+    - '@aws-sdk/client-cloudwatch-logs'
+    - '@aws-sdk/client-codeartifact'
+    - '@aws-sdk/client-codebuild'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/client-ec2'
+    - '@aws-sdk/client-ecr'
+    - '@aws-sdk/client-ecr-public'
+    - '@aws-sdk/client-ecs'
+    - '@aws-sdk/client-elastic-load-balancing-v2'
+    - '@aws-sdk/client-iam'
+    - '@aws-sdk/client-kms'
+    - '@aws-sdk/client-lambda'
+    - '@aws-sdk/client-route-53'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/client-secrets-manager'
+    - '@aws-sdk/client-sfn'
+    - '@aws-sdk/client-sns'
+    - '@aws-sdk/client-ssm'
+    - '@aws-sdk/client-sso'
+    - '@aws-sdk/client-sts'
+    - '@aws-sdk/credential-providers'
+    - '@aws-sdk/ec2-metadata-service'
+    - '@aws-sdk/lib-storage'
+    - '@cdklabs/cdk-atmosphere-client'
+    - '@cdklabs/eslint-plugin'
+    - '@octokit/rest'
+    - '@smithy/config-resolver'
+    - '@smithy/core'
+    - '@smithy/middleware-endpoint'
+    - '@smithy/node-config-provider'
+    - '@smithy/property-provider'
+    - '@smithy/shared-ini-file-loader'
+    - '@smithy/smithy-client'
+    - '@smithy/types'
+    - '@smithy/util-retry'
+    - '@smithy/util-waiter'
+    - '@stylistic/eslint-plugin'
+    - '@types/fs-extra'
+    - '@types/jest'
+    - '@types/mime'
+    - '@types/mockery'
+    - '@types/node'
+    - '@types/picomatch'
+    - '@types/promptly'
+    - '@types/semver'
+    - '@types/sinon'
+    - '@types/yargs'
+    - '@types/yazl'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@yarnpkg/types'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-sdk-client-mock
+    - aws-sdk-client-mock-jest
+    - camelcase
+    - cdk-from-cfn
+    - cdklabs-projen-project-types
+    - chalk
+    - chokidar
+    - commit-and-tag-version
+    - constructs
+    - cross-spawn
+    - decamelize
+    - enquirer
+    - esbuild
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-jest
+    - eslint-plugin-jsdoc
+    - eslint-plugin-prettier
+    - fast-check
+    - fast-glob
+    - fs-extra
+    - graceful-fs
+    - jest
+    - jest-environment-node
+    - jest-junit
+    - jest-mock
+    - jszip
+    - license-checker-rseidelsohn
+    - make-runnable
+    - mime
+    - mockttp
+    - nock
+    - node-backpack
+    - node-pty
+    - npm
+    - nx
+    - p-limit
+    - p-queue
+    - picomatch
+    - prettier
+    - projen
+    - promptly
+    - proxy-agent
+    - semver
+    - sinon
+    - strip-ansi
+    - ts-jest
+    - ts-mock-imports
+    - tsx
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/@aws-cdk-testing/cli-integ/lib/index.ts,
+    packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/app/app.js, packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/app/lambda/index.js,
+    packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/sam_cdk_integ_app/src/docker/DockerImageFunctionConstruct/app.js'
+  setup_and_usage: []
+  limitations:
+  - 'Compatibility: The CLI is always able to process CDK apps using a version of the Construct Library'
+  - 'Compatibility: released before it. We recommend you always keep the CLI version up-to-date to get the'
+  - 'Compatibility: For more details on the compatibility model and specific versions that work together,'
+  - 'Compatibility: see COMPATIBILITY.md.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-cdk-cli/blob/main/README.md
+  path: README.md
+  blob_sha: 0e29feeaeabbdfc73fc3932135c767a2215a16b9
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 5dc32d49a6d120ac17d2c78c05b8ff0c120de4ff
+  retrieved: true
+- type: manifest
+  path: packages/aws-cdk/package.json
+  blob_sha: c1cbd0d6e3701e916a919c916458a19c287d1303
+  retrieved: true
+- type: manifest
+  path: packages/cdk-assets/package.json
+  blob_sha: 899bb37e5884cf3040eeecdc1fd561f36a6ea1ca
+  retrieved: true
+- type: manifest
+  path: packages/cdk/package.json
+  blob_sha: 96f71c5d41caf9488cc8f7e267cf49fa5090115e
+  retrieved: true
+- type: manifest
+  path: packages/@aws-cdk-testing/cli-integ/package.json
+  blob_sha: fb19cceb73019326f42892cd233d274240c865da
+  retrieved: true
+- type: manifest
+  path: packages/@aws-cdk/cdk-assets-lib/package.json
+  blob_sha: b36b807b0092fe56025244c00724720907499bd0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 7525046
+    JavaScript: 99353
+    Shell: 17026
+    Go: 10183
+    Java: 7170
+    Python: 5837
+    C#: 4995
+    HTML: 1372
+    Mermaid: 1171
+    F#: 1046
+    Batchfile: 1001
+    CSS: 944
+    Dockerfile: 574
+- type: Git tree
+  status: captured
+  sha: de51b6cdb19d5e809887ad571d936ce7dd4caa7b
+  truncated: false
+- type: source_file
+  path: packages/@aws-cdk-testing/cli-integ/lib/index.ts
+  blob_sha: e84167973b4a9c92064689e400988a339c243d7b
+  retrieved: true
+- type: source_file
+  path: packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/app/app.js
+  blob_sha: 8b5e62759c0cdb41ac25000bb2d8abd8ab5c8a3c
+  retrieved: true
+- type: source_file
+  path: packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/app/lambda/index.js
+  blob_sha: 14f22d487ab081e383609481d7e35e9d01f9776a
+  retrieved: true
+- type: source_file
+  path: packages/@aws-cdk-testing/cli-integ/resources/cdk-apps/sam_cdk_integ_app/src/docker/DockerImageFunctionConstruct/app.js
+  blob_sha: c67f24bcdf6002981a426d919839960163f4a010
+  retrieved: true

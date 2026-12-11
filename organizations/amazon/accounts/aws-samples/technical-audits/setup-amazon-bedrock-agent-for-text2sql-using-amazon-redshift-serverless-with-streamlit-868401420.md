@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T08:02:07+00:00
+- Generated: 2026-12-11T11:26:39+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Pillow, boto3, pandas, streamlit
 - Build/package tools: pip requirements file
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: streamlit_app/requirements.txt
 - Sampled source files: streamlit_app/app.py, function/lambda_function.py, function/redshift_serverless_functions.py, restart_streamlit.sh
 - Git tree state: captured
-- Evidence fingerprint: 52d7cf56f5e34ef92c16531750145c562485412cae3fe1c61605e57f95ce96a8
+- Evidence fingerprint: a1c0d19b8497f87f3eb546dd6e50552b600cedd6d17bf0c669e4abc4285dd098
 
 ## Unverified / unknown
 

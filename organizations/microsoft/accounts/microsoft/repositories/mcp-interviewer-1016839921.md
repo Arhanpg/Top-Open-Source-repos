@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T00:46:24+00:00
+- Captured: 2026-12-11T09:11:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -106,9 +106,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 158
-- Forks at capture: 22
+- Forks at capture: 23
 - Last updated: 2026-11-07T20:57:26Z
-- Last pushed: 2026-11-16T20:03:29Z
+- Last pushed: 2026-12-03T03:10:55Z
 - Topics: agentic-ai, evaluation, linter, llm, mcp
 
 ## Required manual review

@@ -1,0 +1,159 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:36:58+00:00'
+evidence_fingerprint: b45e5a95d7df0dcc4884568e480cd1ffe05bf6a14656965c506d1f2b3132a470
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/OpenSeq2Seq
+  repository_id: 102903563
+  url: https://github.com/NVIDIA/OpenSeq2Seq
+  description: Toolkit for efficient experimentation with Speech Recognition, Text2Speech and NLP
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-11T15:50:05Z'
+  stars: 1559
+  readme_url: https://github.com/NVIDIA/OpenSeq2Seq/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ddd522b52a5177a3dab95738c79b30c02c67a2d8
+  manifest_paths:
+  - requirements.txt
+  - decoders/setup.py
+  - docs/sources/Makefile
+  source_files_inspected:
+  - ctc_decoder_with_lm/alphabet.h
+  - ctc_decoder_with_lm/beam_search.cc
+  - ctc_decoder_with_lm/beam_search.h
+  - ctc_decoder_with_lm/ctc-test.py
+  repository_tree:
+    status: captured
+    sha: 6cc240cae1d418cd784a60d98356d05dd92fa319
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: OpenSeq2Seq main goal is to allow researchers to most effectively explore various sequence-to-sequence
+    models. The efficiency is achieved by fully supporting distributed and mixed-precision training. OpenSeq2Seq
+    is built using TensorFlow and provides all the necessary building blocks for training encoder-decoder models
+    for neural machine translation, automatic speech recognition, speech synthesis, and language modeling.
+  why_used: Toolkit for efficient experimentation with Speech Recognition, Text2Speech and NLP
+  core_features:
+  - name: Neural Machine Translation
+    description: Neural Machine Translation
+    evidence:
+    - README.md#Features
+  - name: Automatic Speech Recognition
+    description: Automatic Speech Recognition
+    evidence:
+    - README.md#Features
+  - name: Speech Synthesis
+    description: Speech Synthesis
+    evidence:
+    - README.md#Features
+  - name: Language Modeling
+    description: Language Modeling
+    evidence:
+    - README.md#Features
+  - name: NLP tasks (sentiment analysis)
+    description: NLP tasks (sentiment analysis)
+    evidence:
+    - README.md#Features
+  - name: Data-parallel distributed training
+    description: Data-parallel distributed training
+    evidence:
+    - README.md#Features
+  - name: Mixed precision training for NVIDIA Volta/Turing GPUs
+    description: Mixed precision training for NVIDIA Volta/Turing GPUs
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Shell
+    - Jupyter Notebook
+    - Perl
+    - Makefile
+    - Starlark
+    - SWIG
+    frameworks_and_libraries: []
+    dependencies:
+    - h5py
+    - joblib
+    - librosa
+    - matplotlib
+    - mpi4py
+    - nltk
+    - numpy
+    - pandas
+    - python_speech_features
+    - resampy
+    - sacrebleu
+    - sentencepiece
+    - six
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ctc_decoder_with_lm/alphabet.h,
+    ctc_decoder_with_lm/beam_search.cc, ctc_decoder_with_lm/beam_search.h, ctc_decoder_with_lm/ctc-test.py'
+  setup_and_usage:
+  - 'Documentation and installation instructions: https://nvidia.github.io/OpenSeq2Seq/'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/OpenSeq2Seq/blob/master/README.md
+  path: README.md
+  blob_sha: ddd522b52a5177a3dab95738c79b30c02c67a2d8
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: c569869b4dd2938748a858ff3769da932a82f9f4
+  retrieved: true
+- type: manifest
+  path: decoders/setup.py
+  blob_sha: 36ad4ae023fbf92249080b554eb7b529c4ed1f3e
+  retrieved: true
+- type: manifest
+  path: docs/sources/Makefile
+  blob_sha: 417fe2a0b149f603832abdd4dc070f30a331a502
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1495763
+    C++: 92314
+    Shell: 33600
+    Jupyter Notebook: 9264
+    Perl: 4826
+    Makefile: 2370
+    Starlark: 1807
+    SWIG: 1249
+- type: Git tree
+  status: captured
+  sha: 6cc240cae1d418cd784a60d98356d05dd92fa319
+  truncated: false
+- type: source_file
+  path: ctc_decoder_with_lm/alphabet.h
+  blob_sha: 1624703b638b83386b5e94a8423dbe630528c2af
+  retrieved: true
+- type: source_file
+  path: ctc_decoder_with_lm/beam_search.cc
+  blob_sha: 2f4219a3cbfa7703c332330c4c2da80b1a267fd6
+  retrieved: true
+- type: source_file
+  path: ctc_decoder_with_lm/beam_search.h
+  blob_sha: e5b1c2aa308eb57c78c98685026c0c6fcba4e4c4
+  retrieved: true
+- type: source_file
+  path: ctc_decoder_with_lm/ctc-test.py
+  blob_sha: d84a223b3ecc3c028fe76e2657e18716d2bef9bd
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-10T13:22:19+00:00
+Updated: 2026-12-11T11:37:05+00:00
 
 ## Status counts
 
-- evidence_only: 111
+- evidence_only: 120
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -125,6 +125,15 @@ Updated: 2026-12-10T13:22:19+00:00
 | aws-aspnet-cognito-identity-provider-151462119 | evidence_only | [aws-aspnet-cognito-identity-provider-151462119.md](aws-aspnet-cognito-identity-provider-151462119.md) | [aws-aspnet-cognito-identity-provider-151462119.yaml](aws-aspnet-cognito-identity-provider-151462119.yaml) |
 | aws-auto-scaling-custom-resource-134911404 | evidence_only | [aws-auto-scaling-custom-resource-134911404.md](aws-auto-scaling-custom-resource-134911404.md) | [aws-auto-scaling-custom-resource-134911404.yaml](aws-auto-scaling-custom-resource-134911404.yaml) |
 | aws-bedrock-token-generator-java-1007229125 | evidence_only | [aws-bedrock-token-generator-java-1007229125.md](aws-bedrock-token-generator-java-1007229125.md) | [aws-bedrock-token-generator-java-1007229125.yaml](aws-bedrock-token-generator-java-1007229125.yaml) |
+| aws-bedrock-token-generator-js-1007231538 | evidence_only | [aws-bedrock-token-generator-js-1007231538.md](aws-bedrock-token-generator-js-1007231538.md) | [aws-bedrock-token-generator-js-1007231538.yaml](aws-bedrock-token-generator-js-1007231538.yaml) |
+| aws-bedrock-token-generator-python-1005222844 | evidence_only | [aws-bedrock-token-generator-python-1005222844.md](aws-bedrock-token-generator-python-1005222844.md) | [aws-bedrock-token-generator-python-1005222844.yaml](aws-bedrock-token-generator-python-1005222844.yaml) |
+| aws-cdi-sdk-292408464 | evidence_only | [aws-cdi-sdk-292408464.md](aws-cdi-sdk-292408464.md) | [aws-cdi-sdk-292408464.yaml](aws-cdi-sdk-292408464.yaml) |
+| aws-cdk-105808767 | evidence_only | [aws-cdk-105808767.md](aws-cdk-105808767.md) | [aws-cdk-105808767.yaml](aws-cdk-105808767.yaml) |
+| aws-cdk-cli-864099010 | evidence_only | [aws-cdk-cli-864099010.md](aws-cdk-cli-864099010.md) | [aws-cdk-cli-864099010.yaml](aws-cdk-cli-864099010.yaml) |
+| aws-cdk-cli-testing-865943635 | evidence_only | [aws-cdk-cli-testing-865943635.md](aws-cdk-cli-testing-865943635.md) | [aws-cdk-cli-testing-865943635.yaml](aws-cdk-cli-testing-865943635.yaml) |
+| aws-cdk-go-332034665 | evidence_only | [aws-cdk-go-332034665.md](aws-cdk-go-332034665.md) | [aws-cdk-go-332034665.yaml](aws-cdk-go-332034665.yaml) |
+| aws-cdk-rfcs-105809752 | evidence_only | [aws-cdk-rfcs-105809752.md](aws-cdk-rfcs-105809752.md) | [aws-cdk-rfcs-105809752.yaml](aws-cdk-rfcs-105809752.yaml) |
+| aws-cli-6780767 | evidence_only | [aws-cli-6780767.md](aws-cli-6780767.md) | [aws-cli-6780767.yaml](aws-cli-6780767.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

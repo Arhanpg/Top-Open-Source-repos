@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-04T22:10:16+00:00
+- Captured: 2026-12-11T08:52:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 84
-- Forks at capture: 57
+- Forks at capture: 58
 - Last updated: 2026-11-11T14:04:16Z
-- Last pushed: 2026-11-26T16:00:35Z
+- Last pushed: 2026-12-04T14:55:48Z
 - Topics: dotnet, kiota
 
 ## Required manual review

@@ -1,0 +1,249 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:19:28+00:00'
+evidence_fingerprint: 407fa10f03785ebff6b16c99f03e796e84bbb8bce14efb87d8b938936231e1fd
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/SelfEvolvingAgent
+  repository_id: 1000667790
+  url: https://github.com/Tencent/SelfEvolvingAgent
+  description: Research works from Tencent AI Lab regarding self-evolving agents
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-30T03:58:20Z'
+  stars: 101
+  readme_url: https://github.com/Tencent/SelfEvolvingAgent/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 96d2e61a49aa014c0681a1e2bd7862228e809524
+  manifest_paths:
+  - VScan/pyproject.toml
+  - WebEvolver/cognitive_kernel_v2/package.json
+  - WebEvolver/cognitive_kernel_v2/backend/Dockerfile
+  - WebEvolver/cognitive_kernel_v2/backend/requirements.txt
+  - WebEvolver/cognitive_kernel_v2/frontend/Dockerfile
+  - WebEvolver/cognitive_kernel_v2/frontend/package.json
+  source_files_inspected:
+  - VScan/llava/serve/cli.py
+  - WebEvolver/cognitive_kernel_v2/backend/main.py
+  - WebEvolver/cognitive_kernel_v2/web/server.js
+  - WebEvolver/cognitive_kernel_v2/frontend/src/App.tsx
+  repository_tree:
+    status: captured
+    sha: 9c079e2b777ad6c6c66aa6b530865f6b5cf8385f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'We present the code of our academic papers of self-evolving agent:'
+  why_used: Research works from Tencent AI Lab regarding self-evolving agents
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - JavaScript
+    - Shell
+    - HTML
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/uuid'
+    - '@vitejs/plugin-react'
+    - Jinja2
+    - MarkupSafe
+    - PyMuPDF
+    - PyMuPDFb
+    - PyPDF2
+    - PyYAML
+    - Pygments
+    - SQLAlchemy
+    - accelerate
+    - aiohttp
+    - aioprocessing
+    - aiosignal
+    - annotated-types
+    - antd
+    - antd-img-crop
+    - anyio
+    - async-timeout
+    - attrs
+    - axios
+    - bcrypt
+    - bitsandbytes
+    - bs4
+    - certifi
+    - cffi
+    - charset-normalizer
+    - click
+    - cryptography
+    - distro
+    - dnspython
+    - docx2txt
+    - ecdsa
+    - einops
+    - einops-exts
+    - email_validator
+    - exceptiongroup
+    - faiss-cpu
+    - fastapi
+    - fastapi-cli
+    - frozenlist
+    - ftfy
+    - gradio
+    - gradio_client
+    - greenlet
+    - h11
+    - h5py
+    - html2canvas
+    - httpcore
+    - httptools
+    - httpx
+    - idna
+    - imageio
+    - joblib
+    - lxml
+    - markdown-it-py
+    - markdown2
+    - mdurl
+    - moment
+    - multidict
+    - nest-asyncio
+    - nltk
+    - numpy
+    - openai
+    - opencv-python-headless
+    - openpyxl
+    - orjson
+    - passlib
+    - pdfminer.six
+    - peft
+    - pillow
+    - pip
+    - protobuf
+    - psycopg2-binary
+    - pyasn1
+    - pycparser
+    - pydantic
+    - pydantic_core
+    - python-dateutil
+    - python-docx
+    - python-dotenv
+    - python-jose
+    - python-multipart
+    - react
+    - react-code-blocks
+    - react-dom
+    - react-pro-sidebar
+    - recharts
+    - regex
+    - requests
+    - rich
+    - rsa
+    - sanic
+    - sass
+    - scikit-image
+    - scikit-learn
+    - scipy
+    - sentencepiece
+    - setuptools
+    - shellingham
+    - shortuuid
+    - six
+    - sniffio
+    - starlette
+    - timm
+    - tokenizers
+    - torch
+    - torchvision
+    - tqdm
+    - transformers
+    - typer
+    - typescript
+    - typing_extensions
+    - ujson
+    - urllib3
+    - uuid
+    - uvicorn
+    - uvloop
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: VScan/llava/serve/cli.py,
+    WebEvolver/cognitive_kernel_v2/backend/main.py, WebEvolver/cognitive_kernel_v2/web/server.js, WebEvolver/cognitive_kernel_v2/frontend/src/App.tsx'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/SelfEvolvingAgent/blob/main/README.md
+  path: README.md
+  blob_sha: 96d2e61a49aa014c0681a1e2bd7862228e809524
+  retrieved: true
+- type: manifest
+  path: VScan/pyproject.toml
+  blob_sha: 8544b59c1144258417ce12b6464d3ec62872aee4
+  retrieved: true
+- type: manifest
+  path: WebEvolver/cognitive_kernel_v2/package.json
+  blob_sha: 88a459b22c0f56304584762abac22cc92d78e49a
+  retrieved: true
+- type: manifest
+  path: WebEvolver/cognitive_kernel_v2/backend/Dockerfile
+  blob_sha: c4adc17b908a888797b3e13203bd43e20a743fef
+  retrieved: true
+- type: manifest
+  path: WebEvolver/cognitive_kernel_v2/backend/requirements.txt
+  blob_sha: 86608736c68f89e9c977250ef3846512ac10adef
+  retrieved: true
+- type: manifest
+  path: WebEvolver/cognitive_kernel_v2/frontend/Dockerfile
+  blob_sha: 92248f24ad74a9650944b051ea0458a5ea745d1e
+  retrieved: true
+- type: manifest
+  path: WebEvolver/cognitive_kernel_v2/frontend/package.json
+  blob_sha: 6b11f5bba66d5bdb90482270d2814885c5aa17ac
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1206195
+    TypeScript: 93626
+    JavaScript: 66834
+    Shell: 21865
+    HTML: 8049
+    CSS: 1942
+    Dockerfile: 1718
+- type: Git tree
+  status: captured
+  sha: 9c079e2b777ad6c6c66aa6b530865f6b5cf8385f
+  truncated: false
+- type: source_file
+  path: VScan/llava/serve/cli.py
+  blob_sha: 5ecb30d5654b6a3f7162bcc25d3b09a855cd7789
+  retrieved: true
+- type: source_file
+  path: WebEvolver/cognitive_kernel_v2/backend/main.py
+  blob_sha: da034f8ad5ac2a9ba0ca4d876d91bddba3349e35
+  retrieved: true
+- type: source_file
+  path: WebEvolver/cognitive_kernel_v2/web/server.js
+  blob_sha: 9fd2aeffbcc58df8bd3698b72158a5b0f08679aa
+  retrieved: true
+- type: source_file
+  path: WebEvolver/cognitive_kernel_v2/frontend/src/App.tsx
+  blob_sha: fa811f21d9b2505e0889a30975aab75d283e0274
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T14:58:58+00:00
+- Generated: 2026-12-11T11:20:55+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: cdkpipelinesgithub/go.mod
 - Sampled source files: cdkpipelinesgithub/main.go, cdkpipelinesgithub/AddGitHubStageOptions.go, cdkpipelinesgithub/AwsCredentials.go, cdkpipelinesgithub/AwsCredentials__checks.go
 - Git tree state: captured
-- Evidence fingerprint: 8cfd2f7b529d41a0d553cf022bfaa130f4706174e811639e95fd1609dd0f4423
+- Evidence fingerprint: 3834226ed674144d95c2686a338749d5f95638c76f8706be90b7fed530daedbb
 
 ## Unverified / unknown
 

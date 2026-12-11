@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:24:23+00:00'
+evidence_fingerprint: cb01a5544b0d05a6cbad1a775f73744ded01dd8133352218bb60409d22e49acf
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-AI-Camp
+  repository_id: 238554513
+  url: https://github.com/Azure/Azure-AI-Camp
+  description: Azure AI Camp - 2 day workshop on Databricks and Azure ML
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-23T04:44:57Z'
+  stars: 20
+  readme_url: https://github.com/Azure/Azure-AI-Camp/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9053addf0c452c67eeb45bd55d82ec14ce2bfa50
+  manifest_paths: []
+  source_files_inspected:
+  - day1/2.1.ImageClassificationWithPyTorch/alternative/pytorch_train_transfer_blob.py
+  - day1/2.1.ImageClassificationWithPyTorch/pytorch_score.py
+  - day1/2.1.ImageClassificationWithPyTorch/pytorch_train_transfer_dataset.py
+  - day1/2.1.ImageClassificationWithPyTorch/scripts/remove_random.py
+  repository_tree:
+    status: captured
+    sha: 9bb3cb5982a170af001d6e8b235f6d37f84a52a1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Through the Azure AI Camp, the ML practitioner will learn how to use Azure ML, Databricks, ML on the
+    Edge and other Microsoft AI technologies to unlock insights on big datasets and deploy AI services to the cloud
+    and edge. It is designed as a hands-on workshop experience, recommended in instructor-led format or on-demand
+    learning by using the documentation and resources provided for guidance.
+  why_used: Azure AI Camp - 2 day workshop on Databricks and Azure ML
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: day1/2.1.ImageClassificationWithPyTorch/alternative/pytorch_train_transfer_blob.py,
+    day1/2.1.ImageClassificationWithPyTorch/pytorch_score.py, day1/2.1.ImageClassificationWithPyTorch/pytorch_train_transfer_dataset.py,
+    day1/2.1.ImageClassificationWithPyTorch/scripts/remove_random.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-AI-Camp/blob/master/README.md
+  path: README.md
+  blob_sha: 9053addf0c452c67eeb45bd55d82ec14ce2bfa50
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 82428
+    Python: 27100
+    Shell: 4531
+- type: Git tree
+  status: captured
+  sha: 9bb3cb5982a170af001d6e8b235f6d37f84a52a1
+  truncated: false
+- type: source_file
+  path: day1/2.1.ImageClassificationWithPyTorch/alternative/pytorch_train_transfer_blob.py
+  blob_sha: 96dbeebe7e7f3d10d98f15ecfbb6cc7dc88342bb
+  retrieved: true
+- type: source_file
+  path: day1/2.1.ImageClassificationWithPyTorch/pytorch_score.py
+  blob_sha: 24f25b09f04c62adf8a148e23aa89067e6f60c70
+  retrieved: true
+- type: source_file
+  path: day1/2.1.ImageClassificationWithPyTorch/pytorch_train_transfer_dataset.py
+  blob_sha: 81eb40c1673019caf85f0b7fe654b8e8c6e00743
+  retrieved: true
+- type: source_file
+  path: day1/2.1.ImageClassificationWithPyTorch/scripts/remove_random.py
+  blob_sha: f30345601f351b723700b435a15f406162cdee8f
+  retrieved: true

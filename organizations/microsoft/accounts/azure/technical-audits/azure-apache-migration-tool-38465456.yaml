@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:27:27+00:00'
+evidence_fingerprint: c011f0896a2c4ac0c15bc392b266e0e53c5af2a40051eb3be1d0d4218841a1af
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-Apache-Migration-Tool
+  repository_id: 38465456
+  url: https://github.com/Azure/Azure-Apache-Migration-Tool
+  description: Azure Apache Migration Tool
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-28T16:48:17Z'
+  stars: 7
+  readme_url: https://github.com/Azure/Azure-Apache-Migration-Tool/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ece035f88f7fe1bf26218890ebe8905df44510ab
+  manifest_paths: []
+  source_files_inspected:
+  - read_drupal_settings.php
+  - read_joomla_settings.php
+  - read_wp_settings.php
+  repository_tree:
+    status: captured
+    sha: ab96c3447cc642a4c45eb33693ce92591df19bdd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Azure Apache Migration Migration Tool is a tool that allows customers to move their existing sites
+    hosted on Linux servers running Apache into the cloud on Azure websites. For more information check out movemetothecloud.net.
+  why_used: Azure Apache Migration Tool
+  core_features: []
+  technology_stack:
+    languages:
+    - Perl
+    - PHP
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: read_drupal_settings.php,
+    read_joomla_settings.php, read_wp_settings.php'
+  setup_and_usage:
+  - 'Installation: Make sure that all prerequisites are installed, and then run:'
+  - 'Installation: wget https://github.com/Azure/Azure-Apache-Migration-Tool/archive/master.zip'
+  - 'Installation: cd Azure-Apache-Migration-Tool-master'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-Apache-Migration-Tool/blob/master/README.md
+  path: README.md
+  blob_sha: ece035f88f7fe1bf26218890ebe8905df44510ab
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Perl: 1931768
+    PHP: 1929
+- type: Git tree
+  status: captured
+  sha: ab96c3447cc642a4c45eb33693ce92591df19bdd
+  truncated: false
+- type: source_file
+  path: read_drupal_settings.php
+  blob_sha: f44af68a5c1c832d6abbea6bae3fd05885cfec54
+  retrieved: true
+- type: source_file
+  path: read_joomla_settings.php
+  blob_sha: 0ac02f177c6d42aa324f6e4b002489cbf67c54b7
+  retrieved: true
+- type: source_file
+  path: read_wp_settings.php
+  blob_sha: c5fb061393f7d248d4948ce08a2beeb2bc9bf80c
+  retrieved: true

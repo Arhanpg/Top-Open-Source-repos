@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-10T13:22:22+00:00
+Updated: 2026-12-11T11:37:05+00:00
 
 ## Status counts
 
-- evidence_only: 153
+- evidence_only: 162
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -162,6 +162,15 @@ Updated: 2026-12-10T13:22:22+00:00
 | aws-cryptography-overview-developer-guide-161683636 | evidence_only | [aws-cryptography-overview-developer-guide-161683636.md](aws-cryptography-overview-developer-guide-161683636.md) | [aws-cryptography-overview-developer-guide-161683636.yaml](aws-cryptography-overview-developer-guide-161683636.yaml) |
 | aws-cur-user-guide-236627929 | evidence_only | [aws-cur-user-guide-236627929.md](aws-cur-user-guide-236627929.md) | [aws-cur-user-guide-236627929.yaml](aws-cur-user-guide-236627929.yaml) |
 | aws-data-exchange-user-guide-224023192 | evidence_only | [aws-data-exchange-user-guide-224023192.md](aws-data-exchange-user-guide-224023192.md) | [aws-data-exchange-user-guide-224023192.yaml](aws-data-exchange-user-guide-224023192.yaml) |
+| aws-data-pipeline-developer-guide-119722419 | evidence_only | [aws-data-pipeline-developer-guide-119722419.md](aws-data-pipeline-developer-guide-119722419.md) | [aws-data-pipeline-developer-guide-119722419.yaml](aws-data-pipeline-developer-guide-119722419.yaml) |
+| aws-datasync-user-guide-482951525 | evidence_only | [aws-datasync-user-guide-482951525.md](aws-datasync-user-guide-482951525.md) | [aws-datasync-user-guide-482951525.yaml](aws-datasync-user-guide-482951525.yaml) |
+| aws-deep-learning-amis-115550823 | evidence_only | [aws-deep-learning-amis-115550823.md](aws-deep-learning-amis-115550823.md) | [aws-deep-learning-amis-115550823.yaml](aws-deep-learning-amis-115550823.yaml) |
+| aws-deep-learning-containers-534440947 | evidence_only | [aws-deep-learning-containers-534440947.md](aws-deep-learning-containers-534440947.md) | [aws-deep-learning-containers-534440947.yaml](aws-deep-learning-containers-534440947.yaml) |
+| aws-deeplens-user-guide-122131742 | evidence_only | [aws-deeplens-user-guide-122131742.md](aws-deeplens-user-guide-122131742.md) | [aws-deeplens-user-guide-122131742.yaml](aws-deeplens-user-guide-122131742.yaml) |
+| aws-deepracer-developer-guide-210472281 | evidence_only | [aws-deepracer-developer-guide-210472281.md](aws-deepracer-developer-guide-210472281.md) | [aws-deepracer-developer-guide-210472281.yaml](aws-deepracer-developer-guide-210472281.yaml) |
+| aws-direct-connect-user-guide-119906447 | evidence_only | [aws-direct-connect-user-guide-119906447.md](aws-direct-connect-user-guide-119906447.md) | [aws-direct-connect-user-guide-119906447.yaml](aws-direct-connect-user-guide-119906447.yaml) |
+| aws-directory-service-admin-guide-110872803 | evidence_only | [aws-directory-service-admin-guide-110872803.md](aws-directory-service-admin-guide-110872803.md) | [aws-directory-service-admin-guide-110872803.yaml](aws-directory-service-admin-guide-110872803.yaml) |
+| aws-dms-step-by-step-114793488 | evidence_only | [aws-dms-step-by-step-114793488.md](aws-dms-step-by-step-114793488.md) | [aws-dms-step-by-step-114793488.yaml](aws-dms-step-by-step-114793488.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

@@ -6,8 +6,8 @@
 - Repository: [microsoft/playwright-python](https://github.com/microsoft/playwright-python)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/playwright-python/blob/main/README.md)
-- README blob SHA: fea5ae4b4f5f06e95be2cd52d6f8ceb58e97b86b
-- README bytes captured: 2330
+- README blob SHA: e430d8af61132934ec139826da888fd16a5140b7
+- README bytes captured: 2892
 - README truncated at capture limit: False
 - Repository ID: 276414382
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T00:06:05+00:00
+- Captured: 2026-12-11T10:08:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -34,6 +34,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - 🎭 [Playwright](https://playwright.dev) for Python [![PyPI](https://badge.fury.io/py/playwright.svg)](https://pypi.python.org/pypi/playwright/) [![Join Discord](https://img.shields.io/badge/join-discord-infomational)](https://aka.ms/playwright/discord)
 - Documentation
 - API Reference
+- Regular expressions
 - Example
 - Other languages
 
@@ -51,9 +52,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 9,773,038 |
-| HTML | 461,648 |
-| JavaScript | 308,340 |
+| Python | 9,780,965 |
+| HTML | 462,054 |
+| JavaScript | 308,815 |
 | CSS | 34,627 |
 | Shell | 15,216 |
 
@@ -75,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 15138
-- Forks at capture: 1258
-- Last updated: 2026-11-28T22:06:15Z
-- Last pushed: 2026-11-27T09:49:06Z
+- Stars at capture: 15157
+- Forks at capture: 1263
+- Last updated: 2026-12-05T07:58:16Z
+- Last pushed: 2026-12-04T22:42:41Z
 - Topics: chromium, firefox, playwright, webkit
 
 ## Required manual review

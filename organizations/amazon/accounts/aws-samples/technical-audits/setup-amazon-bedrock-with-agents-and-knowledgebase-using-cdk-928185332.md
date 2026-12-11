@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:37:31+00:00
+- Generated: 2026-12-11T11:29:43+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript, JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @types/jest, @types/node, aws-cdk, aws-cdk-lib, constructs, jest, ts-jest, ts-node, typescript
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json
 - Sampled source files: lib/bedrock-setup-stack.ts, lib/config.ts, lib/stacks/bedrock-stack.ts, lib/stacks/opensearch-stack.ts
 - Git tree state: captured
-- Evidence fingerprint: bd5e930fe81da8ad08f64f4f3affc0d2c87d7324889b1e39c42ee8f45f55f9c5
+- Evidence fingerprint: e823dcfdd71ad23089d66385badf6976528426a13c617c0d317421eff3634120
 
 ## Unverified / unknown
 

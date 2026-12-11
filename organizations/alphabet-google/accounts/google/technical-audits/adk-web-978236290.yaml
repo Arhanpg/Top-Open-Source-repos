@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:22:39+00:00'
+evidence_fingerprint: 2a81c7a3f8e305a0383324e84c9b15f848611a538a5f58990f3c4b3d42181700
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/adk-web
+  repository_id: 978236290
+  url: https://github.com/google/adk-web
+  description: 'Agent Development Kit Web (adk web) is the built-in developer UI that is integrated with Agent Development
+    Kit for easier agent development and debugging. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T17:35:03Z'
+  stars: 1083
+  readme_url: https://github.com/google/adk-web/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 939b967850eaae490876072b80ce4934a6563ff0
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/app/app-routing.module.ts
+  - src/app/app.component.spec.ts
+  - src/app/app.component.ts
+  - src/app/components/a2ui-canvas/a2ui-canvas.component.spec.ts
+  repository_tree:
+    status: captured
+    sha: bbe4ca33ba5e66920415f2acc024dfeed1806b7a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Agent Development Kit Web is the built-in developer UI that integrated with Google Agent Development
+    Kit for easier agent development and debug. Important Links:'
+  why_used: Agent Development Kit Web (adk web) is the built-in developer UI that is integrated with Agent Development
+    Kit for easier agent development and debugging.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - SCSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@a2ui/angular'
+    - '@a2ui/web_core'
+    - '@angular-devkit/build-angular'
+    - '@angular/animations'
+    - '@angular/cdk'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/material'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/router'
+    - '@types/jasmine'
+    - '@viz-js/viz'
+    - jasmine-core
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - mermaid
+    - ngx-markdown
+    - ngx-vflow
+    - prismjs
+    - rxjs
+    - safevalues
+    - string-to-color
+    - tslib
+    - typescript
+    - uuidv7
+    - vanilla-jsoneditor
+    - zod
+    - zone.js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/app/app-routing.module.ts,
+    src/app/app.component.spec.ts, src/app/app.component.ts, src/app/components/a2ui-canvas/a2ui-canvas.component.spec.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/adk-web/blob/main/README.md
+  path: README.md
+  blob_sha: 939b967850eaae490876072b80ce4934a6563ff0
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: fa191ce4574338b66105b73142aec2bb3669d24f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1421532
+    HTML: 229986
+    SCSS: 179614
+    JavaScript: 5863
+- type: Git tree
+  status: captured
+  sha: bbe4ca33ba5e66920415f2acc024dfeed1806b7a
+  truncated: false
+- type: source_file
+  path: src/app/app-routing.module.ts
+  blob_sha: d71480453be29582eef92da72f30c70b671d7754
+  retrieved: true
+- type: source_file
+  path: src/app/app.component.spec.ts
+  blob_sha: 00b4e8cec018390c410b3a9b28d06025cbf9d4b4
+  retrieved: true
+- type: source_file
+  path: src/app/app.component.ts
+  blob_sha: 490830ac5c23f50f6a8a213278d6770de755a976
+  retrieved: true
+- type: source_file
+  path: src/app/components/a2ui-canvas/a2ui-canvas.component.spec.ts
+  blob_sha: c0ef9f763eeb2e823f96b3cb2b8fa4f63a47bb76
+  retrieved: true

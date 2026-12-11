@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T18:20:28+00:00
+- Captured: 2026-12-11T07:38:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 290
-- Forks at capture: 46
+- Forks at capture: 47
 - Last updated: 2026-11-23T20:38:18Z
-- Last pushed: 2026-10-29T14:29:03Z
+- Last pushed: 2026-12-05T22:31:58Z
 - Topics: azure-functions, durable-functions, vscode-extension
 
 ## Required manual review

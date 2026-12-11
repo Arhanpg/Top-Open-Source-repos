@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:31:44+00:00'
+evidence_fingerprint: a82be70d7c1ba2f2ed604bd6b032f36472d1a7a972aa5298df4a453d1473d9c9
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/SkillHone
+  repository_id: 1263731684
+  url: https://github.com/Tencent/SkillHone
+  description: Continual agent skill evolution through persistent decision history. Whole-skill optimisation (SKILL.md
+    + scripts + references) with every decision landing as a local Git issue / PR / wiki. Runs on any agentskills.io
+    runtime — Claude Code, Codex, OpenClaw, Hermes.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-04T17:41:15Z'
+  stars: 203
+  readme_url: https://github.com/Tencent/SkillHone/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b7d5f3916d167b7ea033675fda534d1215b0db69
+  manifest_paths:
+  - package.json
+  - skills/skillhone/assets/requirements.txt
+  source_files_inspected:
+  - src/web/app.ts
+  - src/cli.ts
+  - src/core/agent.ts
+  - src/core/benchmark.ts
+  repository_tree:
+    status: captured
+    sha: e5d54695b93389d353cb9416ec71eb18eab1866f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Continually improve your Agent Skills — and keep what was learned.**'
+  why_used: Continual agent skill evolution through persistent decision history. Whole-skill optimisation (SKILL.md
+    + scripts + references) with every decision landing as a local Git issue / PR / wiki. Runs on any agentskills.io
+    runtime — Claude Code, Codex, OpenClaw, Hermes.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - CSS
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - PyYAML
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/web/app.ts, src/cli.ts,
+    src/core/agent.ts, src/core/benchmark.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/SkillHone/blob/main/README.md
+  path: README.md
+  blob_sha: b7d5f3916d167b7ea033675fda534d1215b0db69
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 32de71c76ade51f4f5066e534162ee53f2aab1f7
+  retrieved: true
+- type: manifest
+  path: skills/skillhone/assets/requirements.txt
+  blob_sha: 32cc1866f7b70e0a4a2896503ee80083f51b2364
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 458772
+    JavaScript: 60505
+    CSS: 30436
+    Python: 13188
+    HTML: 4343
+- type: Git tree
+  status: captured
+  sha: e5d54695b93389d353cb9416ec71eb18eab1866f
+  truncated: false
+- type: source_file
+  path: src/web/app.ts
+  blob_sha: 4c4fa995ef4e54676c7384dddc770366b5f274f8
+  retrieved: true
+- type: source_file
+  path: src/cli.ts
+  blob_sha: 42ca5d8652c3407483fa56db27d924262889d5aa
+  retrieved: true
+- type: source_file
+  path: src/core/agent.ts
+  blob_sha: aefb4ff290fd5b0d0398c0fc7de13bdd471065bb
+  retrieved: true
+- type: source_file
+  path: src/core/benchmark.ts
+  blob_sha: 472fc4a580a5878a9bd00ab933e7f3c574f5bb86
+  retrieved: true

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T13:09:15+00:00
+- Captured: 2026-12-11T08:22:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,9 +83,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 3
-- Forks at capture: 0
+- Forks at capture: 1
 - Last updated: 2026-11-12T23:53:15Z
-- Last pushed: 2026-11-12T05:12:35Z
+- Last pushed: 2026-12-04T15:23:29Z
 - Topics: agentic-ai, app-modernization, azure-ai-foundry, github, github-advanced-security, github-copilot, github-enterprise, industry-solutions, solution-engineering
 
 ## Required manual review

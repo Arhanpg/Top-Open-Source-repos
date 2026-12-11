@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T12:37:39+00:00
+- Captured: 2026-12-11T08:19:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -99,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3266
-- Forks at capture: 2292
-- Last updated: 2026-11-29T01:11:31Z
-- Last pushed: 2026-11-27T03:06:14Z
+- Stars at capture: 3287
+- Forks at capture: 2308
+- Last updated: 2026-12-05T20:58:34Z
+- Last pushed: 2026-12-04T03:06:04Z
 - Topics: ai, azure-ai, codespaces, github-models, semantic-kernel
 
 ## Required manual review

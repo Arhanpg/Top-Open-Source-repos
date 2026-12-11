@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T06:22:55+00:00
+- Captured: 2026-12-11T07:19:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,9 +93,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 293
-- Forks at capture: 56
+- Forks at capture: 57
 - Last updated: 2026-11-10T23:48:16Z
-- Last pushed: 2026-11-29T07:54:33Z
+- Last pushed: 2026-12-06T06:57:55Z
 - Topics: ctstraffic, network-analysis, networking, overlapped-io, performance, performance-analysis, performance-testing, rio, sockets, tcp, tcp-client, tcp-server, udp, winsock, winsock2
 
 ## Required manual review

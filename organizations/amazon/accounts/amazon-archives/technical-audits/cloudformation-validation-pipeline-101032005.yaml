@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:26:00+00:00'
+evidence_fingerprint: e3f7199856c636963979634c3d323eafcf7641528a2d20030560ec1ed2eb1ff8
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/cloudformation-validation-pipeline
+  repository_id: 101032005
+  url: https://github.com/amazon-archives/cloudformation-validation-pipeline
+  description: WARNING- This package is no longer supported and will be replaced in the near future. An automated
+    CI/CD Pipeline solution to help accelerate AWS CloudFormation template development
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-02-18T14:24:19Z'
+  stars: 61
+  readme_url: https://github.com/amazon-archives/cloudformation-validation-pipeline/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5408a296cb17703ca9501b93ac0c0dfe3e5da218
+  manifest_paths:
+  - setup.py
+  - code/lambda_functions/ami_check/requirements.txt
+  - code/lambda_functions/anon_reporting/requirements.txt
+  - code/lambda_functions/cleanup_on_stack_delete/requirements.txt
+  - code/lambda_functions/create_stack/requirements.txt
+  - code/lambda_functions/deploy_to_s3/requirements.txt
+  source_files_inspected:
+  - code/lambda_functions/lib/awsclients/__init__.py
+  - code/lambda_functions/lib/awsclients/awsclients.py
+  - code/lambda_functions/lib/cfnpipeline/__init__.py
+  - code/lambda_functions/lib/cfnpipeline/cfnpipeline.py
+  repository_tree:
+    status: captured
+    sha: b171a4528f6388e85988410f82f48d390152dff1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Usage -----
+  why_used: WARNING- This package is no longer supported and will be replaced in the near future. An automated CI/CD
+    Pipeline solution to help accelerate AWS CloudFormation template development
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - awsclients
+    - cfnpipeline
+    - crhelper
+    - logger
+    - pyyaml
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: code/lambda_functions/lib/awsclients/__init__.py,
+    code/lambda_functions/lib/awsclients/awsclients.py, code/lambda_functions/lib/cfnpipeline/__init__.py, code/lambda_functions/lib/cfnpipeline/cfnpipeline.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/cloudformation-validation-pipeline/blob/master/README.md
+  path: README.md
+  blob_sha: 5408a296cb17703ca9501b93ac0c0dfe3e5da218
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: c60b2d54f569645bbf75f593497ef948229f38e7
+  retrieved: true
+- type: manifest
+  path: code/lambda_functions/ami_check/requirements.txt
+  blob_sha: 5b4c11dd03ec454909270cf6ea7fd097ab4ba574
+  retrieved: true
+- type: manifest
+  path: code/lambda_functions/anon_reporting/requirements.txt
+  blob_sha: 832072fd1092bb7d8e7cc2604bd0f65752bf3379
+  retrieved: true
+- type: manifest
+  path: code/lambda_functions/cleanup_on_stack_delete/requirements.txt
+  blob_sha: 832072fd1092bb7d8e7cc2604bd0f65752bf3379
+  retrieved: true
+- type: manifest
+  path: code/lambda_functions/create_stack/requirements.txt
+  blob_sha: 5b4c11dd03ec454909270cf6ea7fd097ab4ba574
+  retrieved: true
+- type: manifest
+  path: code/lambda_functions/deploy_to_s3/requirements.txt
+  blob_sha: 5b4c11dd03ec454909270cf6ea7fd097ab4ba574
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 344102
+- type: Git tree
+  status: captured
+  sha: b171a4528f6388e85988410f82f48d390152dff1
+  truncated: false
+- type: source_file
+  path: code/lambda_functions/lib/awsclients/__init__.py
+  blob_sha: 9afa54cb7588515734ac2f23d77e221d9f5b3c06
+  retrieved: true
+- type: source_file
+  path: code/lambda_functions/lib/awsclients/awsclients.py
+  blob_sha: dd3c3f898f093c07ad2e3d23b7557a8225c12c91
+  retrieved: true
+- type: source_file
+  path: code/lambda_functions/lib/cfnpipeline/__init__.py
+  blob_sha: 5f16683f898600c8529b4953e7883bca4c48f968
+  retrieved: true
+- type: source_file
+  path: code/lambda_functions/lib/cfnpipeline/cfnpipeline.py
+  blob_sha: 351c8b76ed6bec345dc918d38985af0bcd7af018
+  retrieved: true

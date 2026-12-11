@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T15:59:37+00:00
+- Captured: 2026-12-11T07:33:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,11 +58,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 2,524,196 |
+| C++ | 2,530,410 |
 | C | 371,139 |
 | HLSL | 192,426 |
 | PowerShell | 51,012 |
-| CMake | 40,687 |
+| CMake | 40,684 |
 | Batchfile | 8,081 |
 
 ## Build and dependency manifest paths
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 2189
-- Forks at capture: 511
-- Last updated: 2026-11-29T06:41:03Z
-- Last pushed: 2026-11-21T04:06:50Z
+- Stars at capture: 2195
+- Forks at capture: 513
+- Last updated: 2026-12-06T08:07:14Z
+- Last pushed: 2026-12-01T21:31:06Z
 - Topics: cpp, cpp-library, dds, direct3d, direct3d-texture-resources, directx, directx-11, directx-12, directxtex, microsoft, textures, wic-codec, xbox
 
 ## Required manual review

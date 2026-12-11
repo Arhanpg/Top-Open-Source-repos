@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-10T13:22:36+00:00
+Updated: 2026-12-11T11:36:59+00:00
 
 ## Status counts
 
-- evidence_only: 163
+- evidence_only: 172
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -168,7 +168,16 @@ Updated: 2026-12-10T13:22:36+00:00
 | aws-weathergen-103304840 | evidence_only | [aws-weathergen-103304840.md](aws-weathergen-103304840.md) | [aws-weathergen-103304840.yaml](aws-weathergen-103304840.yaml) |
 | aws-week-in-review-64957885 | evidence_only | [aws-week-in-review-64957885.md](aws-week-in-review-64957885.md) | [aws-week-in-review-64957885.yaml](aws-week-in-review-64957885.yaml) |
 | aws-xray-rekognition-lambda-sample-105075887 | evidence_only | [aws-xray-rekognition-lambda-sample-105075887.md](aws-xray-rekognition-lambda-sample-105075887.md) | [aws-xray-rekognition-lambda-sample-105075887.yaml](aws-xray-rekognition-lambda-sample-105075887.yaml) |
+| awscli-cookbook-26977431 | evidence_only | [awscli-cookbook-26977431.md](awscli-cookbook-26977431.md) | [awscli-cookbook-26977431.yaml](awscli-cookbook-26977431.yaml) |
+| awsmobile-cli-105589884 | evidence_only | [awsmobile-cli-105589884.md](awsmobile-cli-105589884.md) | [awsmobile-cli-105589884.yaml](awsmobile-cli-105589884.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
+| cdc-neo4j-msk-neptune-260741469 | evidence_only | [cdc-neo4j-msk-neptune-260741469.md](cdc-neo4j-msk-neptune-260741469.md) | [cdc-neo4j-msk-neptune-260741469.yaml](cdc-neo4j-msk-neptune-260741469.yaml) |
+| cdk-reinvent-105809006 | evidence_only | [cdk-reinvent-105809006.md](cdk-reinvent-105809006.md) | [cdk-reinvent-105809006.yaml](cdk-reinvent-105809006.yaml) |
+| certlint-49677306 | evidence_only | [certlint-49677306.md](certlint-49677306.md) | [certlint-49677306.yaml](certlint-49677306.yaml) |
+| cloudformation-validation-pipeline-101032005 | evidence_only | [cloudformation-validation-pipeline-101032005.md](cloudformation-validation-pipeline-101032005.md) | [cloudformation-validation-pipeline-101032005.yaml](cloudformation-validation-pipeline-101032005.yaml) |
+| cloudsearchable-12601144 | evidence_only | [cloudsearchable-12601144.md](cloudsearchable-12601144.md) | [cloudsearchable-12601144.yaml](cloudsearchable-12601144.yaml) |
+| cloudwatch-logs-centralize-logs-74158780 | evidence_only | [cloudwatch-logs-centralize-logs-74158780.md](cloudwatch-logs-centralize-logs-74158780.md) | [cloudwatch-logs-centralize-logs-74158780.yaml](cloudwatch-logs-centralize-logs-74158780.yaml) |
+| cloudwatch-logs-subscription-consumer-37868356 | evidence_only | [cloudwatch-logs-subscription-consumer-37868356.md](cloudwatch-logs-subscription-consumer-37868356.md) | [cloudwatch-logs-subscription-consumer-37868356.yaml](cloudwatch-logs-subscription-consumer-37868356.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |
 | template-apache-2-0-207914588 | evidence_only | [template-apache-2-0-207914588.md](template-apache-2-0-207914588.md) | [template-apache-2-0-207914588.yaml](template-apache-2-0-207914588.yaml) |

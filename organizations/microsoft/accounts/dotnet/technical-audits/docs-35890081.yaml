@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:12:21+00:00'
+evidence_fingerprint: 08928c1a373585b3e511dd654c8f38d979c5f66cd567b0b2a5b222606e77ac8f
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/docs
+  repository_id: 35890081
+  url: https://github.com/dotnet/docs
+  description: This repository contains .NET Documentation.
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T20:40:56Z'
+  stars: 4789
+  readme_url: https://github.com/dotnet/docs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4ca20697bd531e4ea3d366a7606b7235db8cbe4f
+  manifest_paths:
+  - docs/devops/snippets/create-dotnet-github-action/Dockerfile
+  - docs/core/diagnostics/snippets/resource-monitoring-with-manual-metrics/Dockerfile
+  - docs/core/docker/snippets/App/Dockerfile
+  - docs/core/extensions/snippets/workers/background-service/Dockerfile
+  - docs/core/extensions/snippets/workers/cloud-service/Dockerfile
+  - samples/snippets/cpp/VS_Snippets_CLR/AsyncDelegateExamples/cpp/makefile
+  source_files_inspected:
+  - samples/snippets/core/testing/unit-testing-best-practices/csharp/after/StringCalculatorTests.cs
+  - samples/snippets/core/testing/unit-testing-best-practices/csharp/before/StringCalculatorTests.cs
+  - samples/snippets/core/testing/unit-testing-best-practices/csharp/unit-testing-best-practices/StringCalculator.cs
+  - samples/snippets/core/testing/unit-testing-using-dotnet-test/csharp/PrimeService.Tests/PrimeService_IsPrimeShould.cs
+  repository_tree:
+    status: captured
+    sha: b354f950fd530d75d91268dabf06a39f2fc0bd61
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the conceptual documentation for .NET. The .NET documentation site is built
+    from multiple repositories:'
+  why_used: This repository contains .NET Documentation.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/snippets/core/testing/unit-testing-best-practices/csharp/after/StringCalculatorTests.cs,
+    samples/snippets/core/testing/unit-testing-best-practices/csharp/before/StringCalculatorTests.cs, samples/snippets/core/testing/unit-testing-best-practices/csharp/unit-testing-best-practices/StringCalculator.cs,
+    samples/snippets/core/testing/unit-testing-using-dotnet-test/csharp/PrimeService.Tests/PrimeService_IsPrimeShould.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/docs/blob/main/README.md
+  path: README.md
+  blob_sha: 4ca20697bd531e4ea3d366a7606b7235db8cbe4f
+  retrieved: true
+- type: manifest
+  path: docs/devops/snippets/create-dotnet-github-action/Dockerfile
+  blob_sha: 3db8aca2038ed185073ee5dff80d0d5338119ff4
+  retrieved: true
+- type: manifest
+  path: docs/core/diagnostics/snippets/resource-monitoring-with-manual-metrics/Dockerfile
+  blob_sha: 442b1f460efc73a8d14f9ed3d5bfa77486572e6c
+  retrieved: true
+- type: manifest
+  path: docs/core/docker/snippets/App/Dockerfile
+  blob_sha: e9765199b5bc327bc345c43dd2d08bfcb4cb4ce2
+  retrieved: true
+- type: manifest
+  path: docs/core/extensions/snippets/workers/background-service/Dockerfile
+  blob_sha: a5ba1027b2e99416a2aedd0f38fd658d000a274f
+  retrieved: true
+- type: manifest
+  path: docs/core/extensions/snippets/workers/cloud-service/Dockerfile
+  blob_sha: db42a44d28171360836ff6ac7abf30925c6d2c01
+  retrieved: true
+- type: manifest
+  path: samples/snippets/cpp/VS_Snippets_CLR/AsyncDelegateExamples/cpp/makefile
+  blob_sha: 9cde86e7cc894fdabb6dc018c9df3681e9755eec
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: b354f950fd530d75d91268dabf06a39f2fc0bd61
+  truncated: false
+- type: source_file
+  path: samples/snippets/core/testing/unit-testing-best-practices/csharp/after/StringCalculatorTests.cs
+  blob_sha: befbf96ecb61dd82c1b257779924cc9e25680500
+  retrieved: true
+- type: source_file
+  path: samples/snippets/core/testing/unit-testing-best-practices/csharp/before/StringCalculatorTests.cs
+  blob_sha: 9d4b487e755983a5278a28bedcd21cf5d42cdd64
+  retrieved: true
+- type: source_file
+  path: samples/snippets/core/testing/unit-testing-best-practices/csharp/unit-testing-best-practices/StringCalculator.cs
+  blob_sha: 350c3ce06620d12743bd159903cc3052cc505496
+  retrieved: true
+- type: source_file
+  path: samples/snippets/core/testing/unit-testing-using-dotnet-test/csharp/PrimeService.Tests/PrimeService_IsPrimeShould.cs
+  blob_sha: 3c7f5ee43ae65e56d3377348c2a0dd2595fcaf87
+  retrieved: true

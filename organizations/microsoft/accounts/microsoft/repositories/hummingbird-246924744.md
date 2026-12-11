@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-04T09:29:57+00:00
+- Captured: 2026-12-11T08:37:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,9 +96,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 3556
-- Forks at capture: 299
-- Last updated: 2026-11-27T19:04:24Z
-- Last pushed: 2026-09-14T20:22:40Z
+- Forks at capture: 301
+- Last updated: 2026-12-06T03:40:55Z
+- Last pushed: 2026-12-04T01:35:17Z
 - Topics: machine-learning, neural-networks, pytorch, scikit-learn, tensor-computation
 
 ## Required manual review

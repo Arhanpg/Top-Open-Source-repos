@@ -6,8 +6,8 @@
 - Repository: [microsoft/inflatelib](https://github.com/microsoft/inflatelib)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/inflatelib/blob/main/README.md)
-- README blob SHA: 5f24ce0c2f10a4c32bf5fd017cfff33757034c5c
-- README bytes captured: 9591
+- README blob SHA: ccc8ee94015866b1105def1dc8e3af67ed06c468
+- README bytes captured: 9216
 - README truncated at capture limit: False
 - Repository ID: 956775279
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-04T11:06:22+00:00
+- Captured: 2026-12-11T08:42:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,7 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 264,058 |
+| C++ | 264,096 |
 | C | 157,882 |
 | CMake | 37,823 |
 | Batchfile | 23,807 |
@@ -82,9 +82,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 12
-- Forks at capture: 5
+- Forks at capture: 6
 - Last updated: 2026-11-06T18:32:11Z
-- Last pushed: 2026-11-06T18:32:06Z
+- Last pushed: 2026-12-05T01:13:49Z
 - Topics: Not supplied
 
 ## Required manual review

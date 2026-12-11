@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:19:19+00:00'
+evidence_fingerprint: b237cc28322e6041d707784513201a75a4fefa09b4efaa750abde46b50e73525
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/libuta
+  repository_id: 292233568
+  url: https://github.com/siemens/libuta
+  description: Unified Trust Anchor Library
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-24T15:41:28Z'
+  stars: 24
+  readme_url: https://github.com/siemens/libuta/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 29648f8e1e5fae56c570255a5d7110c0afb3ff37
+  manifest_paths:
+  - libuta_rust/Cargo.toml
+  source_files_inspected:
+  - libuta_rust/src/lib.rs
+  - libuta_rust/src/bindings.h
+  - libuta_rust/src/bindings.rs
+  - src/lib/tpm_ibm.c
+  repository_tree:
+    status: captured
+    sha: dcf599f5e316bc3db50bc1dc20a7da336ffa177a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright 2020-2026 Siemens'
+  why_used: Unified Trust Anchor Library
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Rust
+    - Shell
+    - M4
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - bindgen
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: libuta_rust/src/lib.rs,
+    libuta_rust/src/bindings.h, libuta_rust/src/bindings.rs, src/lib/tpm_ibm.c'
+  setup_and_usage:
+  - 'Getting Started: The following instructions will get you a copy of the project up and running on'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/libuta/blob/master/README.md
+  path: README.md
+  blob_sha: 29648f8e1e5fae56c570255a5d7110c0afb3ff37
+  retrieved: true
+- type: manifest
+  path: libuta_rust/Cargo.toml
+  blob_sha: de01067cb091d0e56e44d1c1dc932e9805e2d127
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 106992
+    Rust: 22450
+    Shell: 20775
+    M4: 7407
+    Makefile: 3768
+- type: Git tree
+  status: captured
+  sha: dcf599f5e316bc3db50bc1dc20a7da336ffa177a
+  truncated: false
+- type: source_file
+  path: libuta_rust/src/lib.rs
+  blob_sha: e6dafe01dd809b7b6d96be3c460469ef65ef4aa9
+  retrieved: true
+- type: source_file
+  path: libuta_rust/src/bindings.h
+  blob_sha: 175123f50fae342bdfaa7b35a7807763ebfbc530
+  retrieved: true
+- type: source_file
+  path: libuta_rust/src/bindings.rs
+  blob_sha: 24bbe274d8ea9ab8be9e1b1cfc7ba7c6161f0aa2
+  retrieved: true
+- type: source_file
+  path: src/lib/tpm_ibm.c
+  blob_sha: f1182c68b354c82034c90070d11a9383afb9b885
+  retrieved: true

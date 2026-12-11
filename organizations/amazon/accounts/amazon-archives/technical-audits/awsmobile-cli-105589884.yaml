@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:13:48+00:00'
+evidence_fingerprint: d14d7cbcec7e9bfc855c4a112670c75442b143a820900e212a10a2d78f4bfdc6
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/awsmobile-cli
+  repository_id: 105589884
+  url: https://github.com/amazon-archives/awsmobile-cli
+  description: CLI experience for Frontend developers in the JavaScript ecosystem.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-30T20:09:30Z'
+  stars: 142
+  readme_url: https://github.com/amazon-archives/awsmobile-cli/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9c78b0afacd2f82bdb9248c81e111f7b3b323fe8
+  manifest_paths:
+  - package.json
+  - lib/feature-operations/backend-templates/cloud-api/dynamo-api/files/package.json
+  - lib/feature-operations/backend-templates/cloud-api/lambda-package/files/package.json
+  source_files_inspected:
+  - __tests__/lib/aws-operations/aws-client.test.js
+  - __tests__/lib/aws-operations/aws-config-info-manager.test.js
+  - __tests__/lib/aws-operations/aws-config-manager.test.js
+  - __tests__/lib/aws-operations/aws-config-new-user.test.js
+  repository_tree:
+    status: captured
+    sha: 0f219ec967d5b3571cc21b9501aabeef32403433
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **Important**: The following content applies if you are already using the AWS Mobile CLI to configure
+    your backend. If you are building a new mobile or web app, or you''re adding cloud capabilities to your existing
+    app, use the new AWS Amplify CLI instead. With the new Amplify CLI, you can use all of the features described
+    in Announcing the AWS Amplify CLI toolchain, including AWS CloudFormation functionality that provides additional
+    workflows.'
+  why_used: CLI experience for Frontend developers in the JavaScript ecosystem.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-cognito-identity-js
+    - archiver
+    - aws-amplify
+    - aws-sdk
+    - aws-serverless-express
+    - body-parser
+    - chalk
+    - codecov
+    - commander
+    - deep-equal
+    - download-git-repo
+    - express
+    - extract-zip
+    - fs-extra
+    - graphql
+    - http
+    - https
+    - inquirer
+    - jest
+    - js-yaml
+    - mime-types
+    - mockirer
+    - moment
+    - n-readlines
+    - opn
+    - ora
+    - os
+    - path
+    - util
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __tests__/lib/aws-operations/aws-client.test.js,
+    __tests__/lib/aws-operations/aws-config-info-manager.test.js, __tests__/lib/aws-operations/aws-config-manager.test.js,
+    __tests__/lib/aws-operations/aws-config-new-user.test.js'
+  setup_and_usage:
+  - 'Installation: The easiest way to install is using npm or yarn'
+  - 'Installation: npm install -g awsmobile-cli'
+  - 'Installation: yarn global add awsmobile-cli'
+  - 'Getting Started: To create a new Mobile Hub project and pull the project configuration into your app, run the
+    following command on your terminal.'
+  - 'Getting Started: Running this command enables your Mobile Hub project with two default features: (1) Analytics,
+    for receiving the analytics sent from your app and (2) Hosting and Streaming for easily hosting your app in
+    the cloud. The command also adds the AWS Amplify JavaScript library to your app so you can easily integrate
+    Analytics, as well as other features pr'
+  - 'Usage: Go to the AWS Mobile Docs to learn more about the usage of the awsmobile-cli and some sample codes to
+    get your app up and running.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/awsmobile-cli/blob/master/README.md
+  path: README.md
+  blob_sha: 9c78b0afacd2f82bdb9248c81e111f7b3b323fe8
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 6644541f6bc5eb788042094d4b8b6908f800ef06
+  retrieved: true
+- type: manifest
+  path: lib/feature-operations/backend-templates/cloud-api/dynamo-api/files/package.json
+  blob_sha: 9ae7dafda4be4738f08cb469d641ef800c655155
+  retrieved: true
+- type: manifest
+  path: lib/feature-operations/backend-templates/cloud-api/lambda-package/files/package.json
+  blob_sha: 9ae7dafda4be4738f08cb469d641ef800c655155
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1091571
+    TypeScript: 13387
+    Shell: 1308
+- type: Git tree
+  status: captured
+  sha: 0f219ec967d5b3571cc21b9501aabeef32403433
+  truncated: false
+- type: source_file
+  path: __tests__/lib/aws-operations/aws-client.test.js
+  blob_sha: 68048f3f9382e893abf11543a59771551ea393c0
+  retrieved: true
+- type: source_file
+  path: __tests__/lib/aws-operations/aws-config-info-manager.test.js
+  blob_sha: 7ef291ca3398295234f1e1171d05ae98619286e9
+  retrieved: true
+- type: source_file
+  path: __tests__/lib/aws-operations/aws-config-manager.test.js
+  blob_sha: 898b2a07e13409d32caea34cb9bb13ec146b7a97
+  retrieved: true
+- type: source_file
+  path: __tests__/lib/aws-operations/aws-config-new-user.test.js
+  blob_sha: 015cd92069947659b9588d0885a9ca2ea1225de8
+  retrieved: true

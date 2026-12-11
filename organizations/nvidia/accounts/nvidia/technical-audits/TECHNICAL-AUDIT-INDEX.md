@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-10T13:22:28+00:00
+Updated: 2026-12-11T11:37:07+00:00
 
 ## Status counts
 
-- evidence_only: 106
+- evidence_only: 115
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -113,12 +113,21 @@ Updated: 2026-12-10T13:22:28+00:00
 | nomos-1246889904 | evidence_only | [nomos-1246889904.md](nomos-1246889904.md) | [nomos-1246889904.yaml](nomos-1246889904.yaml) |
 | nppdx-1279262943 | evidence_only | [nppdx-1279262943.md](nppdx-1279262943.md) | [nppdx-1279262943.yaml](nppdx-1279262943.yaml) |
 | nsightsystemsplugins-1149770146 | evidence_only | [nsightsystemsplugins-1149770146.md](nsightsystemsplugins-1149770146.md) | [nsightsystemsplugins-1149770146.yaml](nsightsystemsplugins-1149770146.yaml) |
+| nurec-1396422519 | evidence_only | [nurec-1396422519.md](nurec-1396422519.md) | [nurec-1396422519.yaml](nurec-1396422519.yaml) |
 | nv-kernels-772692705 | evidence_only | [nv-kernels-772692705.md](nv-kernels-772692705.md) | [nv-kernels-772692705.yaml](nv-kernels-772692705.yaml) |
 | nvflare-388876833 | evidence_only | [nvflare-388876833.md](nvflare-388876833.md) | [nvflare-388876833.yaml](nvflare-388876833.yaml) |
 | nvidia-ai-enterprise-azureml-639108663 | evidence_only | [nvidia-ai-enterprise-azureml-639108663.md](nvidia-ai-enterprise-azureml-639108663.md) | [nvidia-ai-enterprise-azureml-639108663.yaml](nvidia-ai-enterprise-azureml-639108663.yaml) |
+| nvidia-comms-perf-suite-1059593972 | evidence_only | [nvidia-comms-perf-suite-1059593972.md](nvidia-comms-perf-suite-1059593972.md) | [nvidia-comms-perf-suite-1059593972.yaml](nvidia-comms-perf-suite-1059593972.yaml) |
 | nvidia-genai-creator-toolkit-1203177756 | evidence_only | [nvidia-genai-creator-toolkit-1203177756.md](nvidia-genai-creator-toolkit-1203177756.md) | [nvidia-genai-creator-toolkit-1203177756.yaml](nvidia-genai-creator-toolkit-1203177756.yaml) |
 | nvidiaopticalflowsdk-186455511 | evidence_only | [nvidiaopticalflowsdk-186455511.md](nvidiaopticalflowsdk-186455511.md) | [nvidiaopticalflowsdk-186455511.yaml](nvidiaopticalflowsdk-186455511.yaml) |
+| nvpipe-78773103 | evidence_only | [nvpipe-78773103.md](nvpipe-78773103.md) | [nvpipe-78773103.yaml](nvpipe-78773103.yaml) |
 | nvplsamples-719181722 | evidence_only | [nvplsamples-719181722.md](nvplsamples-719181722.md) | [nvplsamples-719181722.yaml](nvplsamples-719181722.yaml) |
 | nvsentinel-1057960049 | evidence_only | [nvsentinel-1057960049.md](nvsentinel-1057960049.md) | [nvsentinel-1057960049.yaml](nvsentinel-1057960049.yaml) |
 | nvsm-189448307 | evidence_only | [nvsm-189448307.md](nvsm-189448307.md) | [nvsm-189448307.yaml](nvsm-189448307.yaml) |
 | nvtx-249518217 | evidence_only | [nvtx-249518217.md](nvtx-249518217.md) | [nvtx-249518217.yaml](nvtx-249518217.yaml) |
+| o-ran-archive-409711853 | evidence_only | [o-ran-archive-409711853.md](o-ran-archive-409711853.md) | [o-ran-archive-409711853.yaml](o-ran-archive-409711853.yaml) |
+| openenterpriseriskmanagementguidance-1415185139 | evidence_only | [openenterpriseriskmanagementguidance-1415185139.md](openenterpriseriskmanagementguidance-1415185139.md) | [openenterpriseriskmanagementguidance-1415185139.yaml](openenterpriseriskmanagementguidance-1415185139.yaml) |
+| openseq2seq-102903563 | evidence_only | [openseq2seq-102903563.md](openseq2seq-102903563.md) | [openseq2seq-102903563.yaml](openseq2seq-102903563.yaml) |
+| opensma-1057626920 | evidence_only | [opensma-1057626920.md](opensma-1057626920.md) | [opensma-1057626920.yaml](opensma-1057626920.yaml) |
+| osmo-1068016976 | evidence_only | [osmo-1068016976.md](osmo-1068016976.md) | [osmo-1068016976.yaml](osmo-1068016976.yaml) |
+| owl-1076526906 | evidence_only | [owl-1076526906.md](owl-1076526906.md) | [owl-1076526906.yaml](owl-1076526906.yaml) |

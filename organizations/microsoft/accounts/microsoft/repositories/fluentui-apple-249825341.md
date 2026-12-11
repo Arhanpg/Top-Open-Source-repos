@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T11:26:26+00:00
+- Captured: 2026-12-11T08:05:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,9 +75,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 982
-- Forks at capture: 182
+- Forks at capture: 183
 - Last updated: 2026-11-28T18:07:05Z
-- Last pushed: 2026-11-25T18:42:03Z
+- Last pushed: 2026-12-01T06:55:44Z
 - Topics: appkit, cocoa, fluentui-apple, ios, macos, microsoft, uikit
 
 ## Required manual review

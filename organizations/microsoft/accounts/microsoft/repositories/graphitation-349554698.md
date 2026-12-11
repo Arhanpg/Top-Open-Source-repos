@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T13:46:27+00:00
+- Captured: 2026-12-11T08:29:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,7 +48,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 5,323,766 |
+| TypeScript | 5,324,168 |
 | JavaScript | 13,940 |
 | Shell | 1,699 |
 | CSS | 303 |
@@ -73,10 +73,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 153
-- Forks at capture: 48
-- Last updated: 2026-11-12T16:26:54Z
-- Last pushed: 2026-11-28T17:58:04Z
+- Stars at capture: 154
+- Forks at capture: 49
+- Last updated: 2026-12-03T15:12:12Z
+- Last pushed: 2026-12-04T16:53:50Z
 - Topics: graphql, tooling, typescript
 
 ## Required manual review

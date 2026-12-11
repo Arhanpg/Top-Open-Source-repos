@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T08:06:55+00:00
+- Captured: 2026-12-11T07:25:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 60
-- Forks at capture: 23
-- Last updated: 2026-10-03T21:22:25Z
-- Last pushed: 2023-08-30T22:03:33Z
+- Stars at capture: 61
+- Forks at capture: 25
+- Last updated: 2026-12-02T03:14:47Z
+- Last pushed: 2026-12-03T05:08:10Z
 - Topics: bdds, binary-decision-diagrams, verification
 
 ## Required manual review

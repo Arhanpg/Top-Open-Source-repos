@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T18:34:03+00:00
+- Captured: 2026-12-11T07:42:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,10 +70,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 174
+- Stars at capture: 175
 - Forks at capture: 23
-- Last updated: 2026-11-18T13:31:51Z
-- Last pushed: 2026-11-01T20:34:44Z
+- Last updated: 2026-12-01T00:29:09Z
+- Last pushed: 2026-12-01T01:15:04Z
 - Topics: directx, directx-11, directx-12, directx-sdk, microsoft
 
 ## Required manual review

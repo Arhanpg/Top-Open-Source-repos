@@ -6,8 +6,8 @@
 - Repository: [microsoft/frontiertour27-BRK390-building-ai-applications-with-microsoft-databases-and-fabric](https://github.com/microsoft/frontiertour27-BRK390-building-ai-applications-with-microsoft-databases-and-fabric)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/frontiertour27-BRK390-building-ai-applications-with-microsoft-databases-and-fabric/blob/main/README.md)
-- README blob SHA: 74c35f5237807e12264811ced3eaa1923d799370
-- README bytes captured: 9203
+- README blob SHA: 61cd48b760d625c0736e92b792704b482ccabba3
+- README bytes captured: 9332
 - README truncated at capture limit: False
 - Repository ID: 1330226734
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T12:05:38+00:00
+- Captured: 2026-12-11T08:13:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,035,760 |
+| TypeScript | 1,037,611 |
 | JavaScript | 177,663 |
 | Python | 119,123 |
 | PowerShell | 99,176 |
@@ -72,6 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | HTML | 18,308 |
 | CSS | 6,672 |
 | Bicep | 5,636 |
+| DAX | 4,238 |
 
 ## Build and dependency manifest paths
 
@@ -81,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - data/package.json (capture: captured)
 - src/caldova-decisions/pyproject.toml (capture: captured) — dependency clues: PyJWT, azure-cosmos-agent-memory, fastapi, mcp, microsoft-teams-apps, prompty, psycopg, uvicorn
 - src/caldova-insights/package.json (capture: captured) — dependency clues: @eslint/js, @microsoft/fabric-app-data, @microsoft/fabric-app-data-cli, @microsoft/fabric-app-data-cli-proxy, @microsoft/fabric-app-data-embed-client, @microsoft/fabric-app-data-proxy, @microsoft/fabric-datagrid, @microsoft/fabric-visuals, @microsoft/fabric-visuals-core, @microsoft/rayfin-auth, @microsoft/rayfin-auth-provider-fabric, @microsoft/rayfin-cli, @microsoft/rayfin-client, @microsoft/rayfin-core, @microsoft/rayfin-data, @microsoft/rayfin-functions, @microsoft/rayfin-lib, @microsoft/rayfin-local-dev, @microsoft/rayfin-mcp, @tailwindcss/vite
-- src/caldova-insights/rayfin/functions/package.json (capture: captured) — dependency clues: @microsoft/fabric-user-data-functions, rimraf, typescript
+- src/caldova-insights/rayfin/functions/package.json (capture: captured) — dependency clues: @microsoft/fabric-user-data-functions, @types/node, rimraf, typescript
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -92,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1
+- Stars at capture: 2
 - Forks at capture: 3
-- Last updated: 2026-10-30T16:36:03Z
-- Last pushed: 2026-11-24T00:41:31Z
+- Last updated: 2026-12-05T19:53:56Z
+- Last pushed: 2026-12-02T04:39:50Z
 - Topics: agent-memory, agentic-ai, ai-tour, ai-tour-2027, azure-cosmos-db, azure-horizondb, azure-sql, data-governance, data-integration, fabric-iq, microsoft, microsoft-fabric, onelake, rayfin, semantic-models
 
 ## Required manual review

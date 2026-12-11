@@ -6,8 +6,8 @@
 - Repository: [microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/mcp-for-beginners/blob/main/README.md)
-- README blob SHA: 06e449d21e9f188a5535d2be6e9b84773beb3c4f
-- README bytes captured: 33978
+- README blob SHA: 17462880716d204db1cb3084f63a307f485b574f
+- README bytes captured: 36992
 - README truncated at capture limit: False
 - Repository ID: 960665821
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T00:45:15+00:00
+- Captured: 2026-12-11T09:10:31+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,17 +69,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
+| Python | 1,225,415 |
 | Jupyter Notebook | 1,062,129 |
-| Python | 375,485 |
-| TypeScript | 173,245 |
-| Java | 120,840 |
-| C# | 80,676 |
+| TypeScript | 443,875 |
+| Java | 239,821 |
+| C# | 167,145 |
+| Rust | 114,391 |
 | JavaScript | 42,551 |
-| Rust | 40,612 |
 | HTML | 13,759 |
+| Bicep | 6,881 |
 | CSS | 5,781 |
+| PowerShell | 4,246 |
 | PLpgSQL | 3,921 |
-| Dockerfile | 2,168 |
+| Dockerfile | 2,761 |
 
 ## Build and dependency manifest paths
 
@@ -87,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - 05-AdvancedTopics/requirements.txt (capture: captured) — dependency clues: azure-ai-ml, azure-ai-projects, azure-identity, httpx, mcp, openai, pydantic, python-dotenv
 - 10-StreamliningAIWorkflowsBuildingAnMCPServerWithAIToolkit/pyproject.toml (capture: captured) — dependency clues: debugpy, httpx2, mcp, openai, playwright, pytest
+- .github/conformance/requirements.txt (capture: captured) — dependency clues: mcp, uvicorn
 - 05-AdvancedTopics/mcp-oauth2-demo/Dockerfile (capture: captured)
 - 05-AdvancedTopics/mcp-oauth2-demo/pom.xml (capture: captured) — dependency clues: lombok, mcp-oauth2-demo, spring-ai-bom, spring-ai-starter-mcp-server-webmvc, spring-boot-maven-plugin, spring-boot-starter-parent, spring-boot-starter-security-oauth2-authorization-server, spring-boot-starter-security-oauth2-resource-server, spring-boot-starter-test, spring-boot-starter-webmvc
 - 11-MCPServerHandsOnLabs/solution/Dockerfile (capture: captured)
-- 11-MCPServerHandsOnLabs/solution/requirements.txt (capture: captured) — dependency clues: asyncpg, azure-core, azure-identity, httpx2, mcp, pydantic
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -101,10 +103,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 17761
-- Forks at capture: 5714
-- Last updated: 2026-11-29T08:08:03Z
-- Last pushed: 2026-11-21T00:09:34Z
+- Stars at capture: 17806
+- Forks at capture: 5724
+- Last updated: 2026-12-06T08:10:00Z
+- Last pushed: 2026-12-05T14:07:28Z
 - Topics: csharp, java, javascript, javascript-applications, mcp, mcp-client, mcp-security, mcp-server, model, model-context-protocol, modelcontextprotocol, python, rust, typescript
 
 ## Required manual review

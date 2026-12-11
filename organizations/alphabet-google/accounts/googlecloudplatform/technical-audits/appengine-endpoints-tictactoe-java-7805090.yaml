@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:16:43+00:00'
+evidence_fingerprint: 937576cc856ef3c4162349324b2a07bab33c51dde416fa020d5f0c7a1231575b
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-endpoints-tictactoe-java
+  repository_id: 7805090
+  url: https://github.com/GoogleCloudPlatform/appengine-endpoints-tictactoe-java
+  description: A simple backend for a Tic Tac Toe game using Google Cloud Endpoints, App Engine, and Java.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-07-17T21:34:53Z'
+  stars: 96
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-endpoints-tictactoe-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8c861cfd96541de870a431d382423ce3cd24e541
+  manifest_paths: []
+  source_files_inspected:
+  - src/com/google/devrel/samples/ttt/Board.java
+  - src/com/google/devrel/samples/ttt/PMF.java
+  - src/com/google/devrel/samples/ttt/Score.java
+  - src/com/google/devrel/samples/ttt/spi/BoardV1.java
+  repository_tree:
+    status: captured
+    sha: 5300d777d9b750de6b03529a074a72ee49cbabe2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: appengine-endpoints-backend-java ================================
+  why_used: A simple backend for a Tic Tac Toe game using Google Cloud Endpoints, App Engine, and Java.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Java
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/com/google/devrel/samples/ttt/Board.java,
+    src/com/google/devrel/samples/ttt/PMF.java, src/com/google/devrel/samples/ttt/Score.java, src/com/google/devrel/samples/ttt/spi/BoardV1.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-endpoints-tictactoe-java/blob/master/README.md
+  path: README.md
+  blob_sha: 8c861cfd96541de870a431d382423ce3cd24e541
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 13878
+    Java: 12668
+    CSS: 2708
+    HTML: 1686
+- type: Git tree
+  status: captured
+  sha: 5300d777d9b750de6b03529a074a72ee49cbabe2
+  truncated: false
+- type: source_file
+  path: src/com/google/devrel/samples/ttt/Board.java
+  blob_sha: bfdb3eaa20b962eee69cd5da19c01c195434dfaf
+  retrieved: true
+- type: source_file
+  path: src/com/google/devrel/samples/ttt/PMF.java
+  blob_sha: 8ee296573eee549b0b94426d7b41e7e9f413a439
+  retrieved: true
+- type: source_file
+  path: src/com/google/devrel/samples/ttt/Score.java
+  blob_sha: b276527931ab8d1e956bc892534586f30c7eebb6
+  retrieved: true
+- type: source_file
+  path: src/com/google/devrel/samples/ttt/spi/BoardV1.java
+  blob_sha: c3f7897e2eab9be8e3505e958070bb7a821a420d
+  retrieved: true

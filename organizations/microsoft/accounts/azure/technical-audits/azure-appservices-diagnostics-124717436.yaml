@@ -1,0 +1,158 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:30:32+00:00'
+evidence_fingerprint: 456197a23e1d56928350894acd1edf42c5cdd0a8f3ddd5fd980e837e3b60719e
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-AppServices-Diagnostics
+  repository_id: 124717436
+  url: https://github.com/Azure/Azure-AppServices-Diagnostics
+  description: Azure App Service Diagnostics provides developers ability to write various diagnostics features which
+    helps customers to diagnose and troubleshoot their applications hosted on app services.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-04-25T18:02:08Z'
+  stars: 41
+  readme_url: https://github.com/Azure/Azure-AppServices-Diagnostics/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eb298fedf012a9da6f9a74c59e66dc8be6a8ea34
+  manifest_paths:
+  - src/LanguageServer/Dockerfile
+  - src/LanguageServer/package.json
+  - src/Diagnostics.AIProjects/SearchAPI/requirements.txt
+  - src/Diagnostics.AIProjects/TrainingAPI/__app__/requirements.txt
+  source_files_inspected:
+  - src/LanguageServer/src/server.js
+  - src/Diagnostics.AIProjects/SearchAPI/AppConfig/__init__.py
+  - src/Diagnostics.AIProjects/SearchAPI/AppConfig/appconfig.py
+  repository_tree:
+    status: captured
+    sha: bf2c22080188d5ec1715dba679d8a4ef5114c72b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project has been migrated over into an internal repository. While we may not be tracking or accepting
+    new issues here in this repo, please feel free to use our feedback channel in our Diagnose and Solve blade in
+    Azure Portal
+  why_used: Azure App Service Diagnostics provides developers ability to write various diagnostics features which
+    helps customers to diagnose and troubleshoot their applications hosted on app services.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Python
+    - PowerShell
+    - Dockerfile
+    - Batchfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/express'
+    - '@types/node'
+    - '@types/vscode'
+    - '@types/ws'
+    - Flask
+    - adal
+    - azure-functions
+    - azure-storage
+    - azure-storage-blob
+    - cryptography
+    - css-loader
+    - express
+    - flask_cors
+    - gensim
+    - googletrans
+    - nltk
+    - pyemd
+    - pyemd-0.5.1-cp36-cp36m-win_amd64.whl
+    - pyjwt
+    - pytz
+    - pywin32
+    - request-light
+    - requests
+    - rimraf
+    - source-map-loader
+    - style-loader
+    - vscode-json-languageservice
+    - vscode-languageserver
+    - vscode-ws-jsonrpc
+    - ws
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/LanguageServer/src/server.js,
+    src/Diagnostics.AIProjects/SearchAPI/AppConfig/__init__.py, src/Diagnostics.AIProjects/SearchAPI/AppConfig/appconfig.py,
+    src/Diagnostics.AIProjects/SearchAPI/AuthModule/__init__.py'
+  setup_and_usage:
+  - 'Getting Started: - Open App Service Diagnostics'
+  - 'Getting Started: - Using the interactive interface'
+  - 'Getting Started: - Understanding the diagnostic reports'
+  - 'Getting Started: - Health checkup Graphs'
+  - 'Getting Started: - Diagnotics tools for Windows Web app'
+  - 'Getting Started: - Change analysis: Correlate code changes to application issues'
+  - 'Getting Started: This project has adopted the Microsoft Open Source Code of Conduct.'
+  - 'Getting Started: For more information see the Code of Conduct FAQ or'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-AppServices-Diagnostics/blob/main/README.md
+  path: README.md
+  blob_sha: eb298fedf012a9da6f9a74c59e66dc8be6a8ea34
+  retrieved: true
+- type: manifest
+  path: src/LanguageServer/Dockerfile
+  blob_sha: e92cf05cb81c482393f5ef2362c2e4f6e311ef2a
+  retrieved: true
+- type: manifest
+  path: src/LanguageServer/package.json
+  blob_sha: d17f0d85e2ca70bad4e85b03bcc9f281e624cc1c
+  retrieved: true
+- type: manifest
+  path: src/Diagnostics.AIProjects/SearchAPI/requirements.txt
+  blob_sha: 4c9611fd49be4c109e6f2372a598d982f6557c4a
+  retrieved: true
+- type: manifest
+  path: src/Diagnostics.AIProjects/TrainingAPI/__app__/requirements.txt
+  blob_sha: b0a83719abf7e5927907dc3eb30bb0f2eab83f89
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1937917
+    Python: 100373
+    PowerShell: 15507
+    Dockerfile: 1384
+    Batchfile: 1003
+    HTML: 28
+- type: Git tree
+  status: captured
+  sha: bf2c22080188d5ec1715dba679d8a4ef5114c72b
+  truncated: false
+- type: source_file
+  path: src/LanguageServer/src/server.js
+  blob_sha: 265dccaec70dc8c84a70c4ce957ad9a1c0f1ff4d
+  retrieved: true
+- type: source_file
+  path: src/Diagnostics.AIProjects/SearchAPI/AppConfig/__init__.py
+  blob_sha: 5ff7dcc4cfc5953ac12db8ee358404d22f1ed6fb
+  retrieved: true
+- type: source_file
+  path: src/Diagnostics.AIProjects/SearchAPI/AppConfig/appconfig.py
+  blob_sha: 2b4f43754748791e963bc08acbefc2f8d5a77dfa
+  retrieved: true
+- type: source_file
+  path: src/Diagnostics.AIProjects/SearchAPI/AuthModule/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

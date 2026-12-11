@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:12:44+00:00'
+evidence_fingerprint: ee459b9beb00b1c17dd17a8799f7b1281eabd70f171a99c7f9ac3d63b035a8e4
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NuRec
+  repository_id: 1396422519
+  url: https://github.com/NVIDIA/NuRec
+  description: NVIDIA Omniverse NuRec provides neural reconstruction APIs and libraries to reconstruct and render
+    interactive simulations from real-world data.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T19:53:04Z'
+  stars: 67
+  readme_url: https://github.com/NVIDIA/NuRec/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 48875af4ac0ca318b9c26ba0c44a12e964296aa0
+  manifest_paths:
+  - pyproject.toml
+  - deps/npm/package.json
+  - nurec/grpc/release/requirements.txt
+  - nurec/libs/packed_ops/setup.py
+  - nurec/libs/pytorch3d_knn/setup.py
+  - nurec/libs/ray_utils/CMakeLists.txt
+  source_files_inspected:
+  - nurec/run/main.py
+  - nurec/utils/cli.py
+  - skills/nurec-onboard/lib/__init__.py
+  - skills/nurec-onboard/lib/claude_autorun_test.py
+  repository_tree:
+    status: captured
+    sha: 4c14cc6b5473af3986d1dd00dc89f75052f9cd56
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2023-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+    SPDX-License-Identifier: Apache-2.0 -->'
+  why_used: NVIDIA Omniverse NuRec provides neural reconstruction APIs and libraries to reconstruct and render interactive
+    simulations from real-world data.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Cuda
+    - Slang
+    - Starlark
+    - C++
+    - Shell
+    - CMake
+    - Lua
+    - C
+    - Jinja
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - grpcio
+    - grpcio-tools
+    - prettier
+    - protobuf
+    build_and_package_tools:
+    - CMake configuration
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nurec/run/main.py,
+    nurec/utils/cli.py, skills/nurec-onboard/lib/__init__.py, skills/nurec-onboard/lib/claude_autorun_test.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: To report a security vulnerability, please follow the process described in SECURITY.md.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NuRec/blob/main/README.md
+  path: README.md
+  blob_sha: 48875af4ac0ca318b9c26ba0c44a12e964296aa0
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 3bbea06c060d3df69e3b27d2206d6a56d61a870a
+  retrieved: true
+- type: manifest
+  path: deps/npm/package.json
+  blob_sha: c0045d5f040d0c5adfd3643e962c3b8d9497e0cb
+  retrieved: true
+- type: manifest
+  path: nurec/grpc/release/requirements.txt
+  blob_sha: 8045319299fa70e448dd6318f49dc3d35a503f9d
+  retrieved: true
+- type: manifest
+  path: nurec/libs/packed_ops/setup.py
+  blob_sha: 2fa374cfefe63d81ffa807ab87ba384f11b13559
+  retrieved: true
+- type: manifest
+  path: nurec/libs/pytorch3d_knn/setup.py
+  blob_sha: 77c26d932588070959821e180c2ba9579fb6d377
+  retrieved: true
+- type: manifest
+  path: nurec/libs/ray_utils/CMakeLists.txt
+  blob_sha: 483d5c6848ce814037af166224aaca42bb07cd7c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 19159436
+    Cuda: 684128
+    Slang: 454268
+    Starlark: 420304
+    C++: 220568
+    Shell: 115149
+    CMake: 16895
+    Lua: 9814
+    C: 9434
+    Jinja: 2303
+    JavaScript: 282
+- type: Git tree
+  status: captured
+  sha: 4c14cc6b5473af3986d1dd00dc89f75052f9cd56
+  truncated: false
+- type: source_file
+  path: nurec/run/main.py
+  blob_sha: 1002412b4c57bf0f30dd123ae69dba02e967e46a
+  retrieved: true
+- type: source_file
+  path: nurec/utils/cli.py
+  blob_sha: 54542f0d9d2a16fa50efaf7f8de66f865ae8bd61
+  retrieved: true
+- type: source_file
+  path: skills/nurec-onboard/lib/__init__.py
+  blob_sha: 52a7a9daf028f654d6a02f65c99cc609a57b492f
+  retrieved: true
+- type: source_file
+  path: skills/nurec-onboard/lib/claude_autorun_test.py
+  blob_sha: 57d7f9262b72fa1854f0f9747d9083ff6d49e9ae
+  retrieved: true

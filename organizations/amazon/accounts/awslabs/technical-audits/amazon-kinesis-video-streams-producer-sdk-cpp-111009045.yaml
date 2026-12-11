@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:14:43+00:00'
+evidence_fingerprint: ff28cd514e227aebb90495f78853f72324d90cb0100f06e176a3f09869964bc7
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-kinesis-video-streams-producer-sdk-cpp
+  repository_id: 111009045
+  url: https://github.com/awslabs/amazon-kinesis-video-streams-producer-sdk-cpp
+  description: Amazon Kinesis Video Streams Producer SDK for C++ is for developers to install and customize for
+    their connected camera and other devices to securely stream video, audio, and time-encoded data to Kinesis Video
+    Streams.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T01:13:45Z'
+  stars: 419
+  readme_url: https://github.com/awslabs/amazon-kinesis-video-streams-producer-sdk-cpp/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e540df084dfa93c26a2ca6113366ec530511d7eb
+  manifest_paths:
+  - CMakeLists.txt
+  - src/CMakeLists.txt
+  - tst/CMakeLists.txt
+  source_files_inspected:
+  - tst/main.cpp
+  - src/Auth.cpp
+  - src/Auth.h
+  - src/CachingEndpointOnlyCallbackProvider.cpp
+  repository_tree:
+    status: captured
+    sha: 43d21b246a7e264e21474ef6c41e963389eb054c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Kinesis Video Streams C++ Producer, kvssink GStreamer Plugin, and Java Native Interface
+  why_used: Amazon Kinesis Video Streams Producer SDK for C++ is for developers to install and customize for their
+    connected camera and other devices to securely stream video, audio, and time-encoded data to Kinesis Video Streams.
+  core_features:
+  - name: C++ SDK with sample programs
+    description: C++ SDK with sample programs
+    evidence:
+    - README.md#Key Features
+  - name: GStreamer plugin (kvssink) and samples
+    description: GStreamer plugin (kvssink) and samples
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tst/main.cpp, src/Auth.cpp,
+    src/Auth.h, src/CachingEndpointOnlyCallbackProvider.cpp'
+  setup_and_usage:
+  - 'Quick Start: The following instructions describe the SDK and samples setup for Mac, Linux, and Windows platforms.
+    For dedicated Raspberry Pi instructions, see Use the C++ producer SDK on Raspberry Pi and Raspberry Pi setup
+    guide.'
+  - 'Verify GStreamer Installation: Run the following command to display the GStreamer version to confirm the installation
+    was successful:'
+  - 'Verify GStreamer Installation: gst-launch-1.0 --gst-version'
+  - 'Verify GStreamer Installation: GStreamer Core Library version 1.24.9'
+  limitations:
+  - 'Additional Platform-Specific Instructions: We have FAQs and platform specific instructions for Windows, MacOS
+    and Linux.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-kinesis-video-streams-producer-sdk-cpp/blob/master/README.md
+  path: README.md
+  blob_sha: e540df084dfa93c26a2ca6113366ec530511d7eb
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: eafc15ad3196d9454ea618650e7287b3d10f3d3a
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: b5a83c49fbf3df4919d0bfd2002fc066920bdea2
+  retrieved: true
+- type: manifest
+  path: tst/CMakeLists.txt
+  blob_sha: 13005a3a5de6a2426a0ae5d62744e5c19b082f59
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 408027
+    CMake: 18318
+- type: Git tree
+  status: captured
+  sha: 43d21b246a7e264e21474ef6c41e963389eb054c
+  truncated: false
+- type: source_file
+  path: tst/main.cpp
+  blob_sha: 5c4a19abf40c9aba3b7c3b8d94c8334e44ddd437
+  retrieved: true
+- type: source_file
+  path: src/Auth.cpp
+  blob_sha: d34c8c3035e55f5efe7290a4e435a7114404c865
+  retrieved: true
+- type: source_file
+  path: src/Auth.h
+  blob_sha: c00a88781fcbf1798bb71deb4b1037f17467f7ba
+  retrieved: true
+- type: source_file
+  path: src/CachingEndpointOnlyCallbackProvider.cpp
+  blob_sha: 2cb5050c591f0e747d83036d934008005d2b334e
+  retrieved: true

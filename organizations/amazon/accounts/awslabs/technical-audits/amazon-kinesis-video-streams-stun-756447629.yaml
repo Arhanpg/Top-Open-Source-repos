@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:33:04+00:00'
+evidence_fingerprint: def1d500f9cb2a211cb855f5580e9f72a280beb3bfaa1a225b40ccaa5737547e
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-kinesis-video-streams-stun
+  repository_id: 756447629
+  url: https://github.com/awslabs/amazon-kinesis-video-streams-stun
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-18T04:53:42Z'
+  stars: 5
+  readme_url: https://github.com/awslabs/amazon-kinesis-video-streams-stun/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1b6ca7142dbc9a2c461495a8b03508fb4f3adae0
+  manifest_paths:
+  - CMakeLists.txt
+  - test/coverity/CMakeLists.txt
+  - test/unit-test/CMakeLists.txt
+  source_files_inspected:
+  - source/include/stun_data_types.h
+  - source/include/stun_deserializer.h
+  - source/include/stun_endianness.h
+  - source/include/stun_serializer.h
+  repository_tree:
+    status: captured
+    sha: 67ab2f5dd2398e0016129e88bb9503e692cf3e0e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The goal of the Session Traversal Utilities for NAT (STUN) library is to provide STUN Serializer and
+    Deserializer functionalities.
+  why_used: The goal of the Session Traversal Utilities for NAT (STUN) library is to provide STUN Serializer and
+    Deserializer functionalities.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/include/stun_data_types.h,
+    source/include/stun_deserializer.h, source/include/stun_endianness.h, source/include/stun_serializer.h'
+  setup_and_usage: []
+  limitations:
+  - 'Platform Prerequisites: - For running unit tests:'
+  - 'Platform Prerequisites: - C99 compiler like gcc.'
+  - 'Platform Prerequisites: - CMake 3.13.0 or later.'
+  - 'Platform Prerequisites: - Ruby 2.0.0 or later (It is required for the CMock test framework that we'
+  - 'Platform Prerequisites: - For running the coverage target, gcov and lcov are required.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-kinesis-video-streams-stun/blob/main/README.md
+  path: README.md
+  blob_sha: 1b6ca7142dbc9a2c461495a8b03508fb4f3adae0
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 56ca4f4d930c0ad1b6e9bd40aea0d86b44995bd2
+  retrieved: true
+- type: manifest
+  path: test/coverity/CMakeLists.txt
+  blob_sha: 50386c5930e4e3ba98e37c8bbc2b910bf352f903
+  retrieved: true
+- type: manifest
+  path: test/unit-test/CMakeLists.txt
+  blob_sha: 13709fe95eb6dda99f550496acaaa5643d03ba74
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 373529
+    CMake: 27057
+- type: Git tree
+  status: captured
+  sha: 67ab2f5dd2398e0016129e88bb9503e692cf3e0e
+  truncated: false
+- type: source_file
+  path: source/include/stun_data_types.h
+  blob_sha: 1197b2ea049aefc609c761124184ad9c64544e82
+  retrieved: true
+- type: source_file
+  path: source/include/stun_deserializer.h
+  blob_sha: 9fc87be44b650f1749bc5e4e6aa7b5f66ac8f515
+  retrieved: true
+- type: source_file
+  path: source/include/stun_endianness.h
+  blob_sha: 5c0782e18332a467114482fa5cf1574f3f7e10f7
+  retrieved: true
+- type: source_file
+  path: source/include/stun_serializer.h
+  blob_sha: dac87ad194e7762b1d91f45bdf9abc9143b6c363
+  retrieved: true

@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:18:04+00:00'
+evidence_fingerprint: d6864dfab2e5d807d65532696e34ef01ca8b7ff5cb6f0fcffb2cfcc736bc6d50
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-crypto
+  repository_id: 198488246
+  url: https://github.com/apple/swift-crypto
+  description: Open-source implementation of a substantial portion of the API of Apple CryptoKit suitable for use
+    on all Swift supported platforms.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T10:07:07Z'
+  stars: 1747
+  readme_url: https://github.com/apple/swift-crypto/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ea015a0c6b8756c4d478d031bdcd50891dad1662
+  manifest_paths:
+  - CMakeLists.txt
+  - Sources/CMakeLists.txt
+  - cmake/modules/CMakeLists.txt
+  - Sources/CCryptoBoringSSL/CMakeLists.txt
+  - Sources/Crypto/CMakeLists.txt
+  - Sources/CryptoBoringWrapper/CMakeLists.txt
+  source_files_inspected:
+  - Benchmarks/Benchmarks/Benchmarks.swift
+  - Benchmarks/Package.swift
+  - Package.swift
+  - scripts/build-asm.py
+  repository_tree:
+    status: captured
+    sha: 4c74369808ba2446907a7abc35816806ea168b9c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Swift Crypto is an open-source implementation of a substantial portion of the API of Apple CryptoKit
+    suitable for use on Linux and ARM64 Windows platforms. It enables cross-platform or server applications with
+    the advantages of CryptoKit.
+  why_used: Open-source implementation of a substantial portion of the API of Apple CryptoKit suitable for use on
+    all Swift supported platforms.
+  core_features: []
+  technology_stack:
+    languages:
+    - Assembly
+    - C++
+    - C
+    - Swift
+    - NASL
+    - Python
+    - Shell
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Benchmarks/Benchmarks/Benchmarks.swift,
+    Benchmarks/Package.swift, Package.swift, scripts/build-asm.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: If you believe you have identified a vulnerability in Swift Crypto, please report that vulnerability
+    to Apple through the usual channel.'
+  - 'Compatibility: Swift Crypto follows SemVer 2.0.0. Our public API is the same as that of CryptoKit (except where
+    we lack an implementation entirely), as well as everything in the Server and Staging namespaces. Any symbol
+    beginning with an underscore, and any product beginning with an underscore, is not subject to semantic versioning:
+    these APIs may change without '
+  - 'Compatibility: What this means for you is that you should depend on Swift Crypto with a version range that
+    covers everything from the minimum Swift Crypto version you require up to the next major version.'
+  - 'Compatibility: In SwiftPM that can be easily done specifying for example from: "1.0.0" meaning that you support
+    Swift Crypto in every version starting from 1.0.0 up to (excluding) 2.0.0.'
+  - 'Compatibility: SemVer and Swift Crypto''s Public API guarantees should result in a working program without
+    having to worry about testing every single version for compatibility.'
+  - 'Compatibility: Swift Crypto 2.0.0 was released in September 2021. The only breaking change between Swift Crypto
+    2.0.0 and 1.0.0 was the addition of new cases in the CryptoError enumeration. For most users, then, it''s safe
+    to depend on either the 1.0.0 _or_ 2.0.0 series of releases.'
+  - 'Compatibility: Swift Crypto 3.0.0 was released in September 2023. Again the only breaking change was the addition
+    of new cases in the CryptoError enumeration, so most users can safely depend on the 1.0.0, 2.0.0, or 3.0.0 series
+    of releases.'
+  - 'Compatibility: Swift Crypto 4.0.0 was released in September 2025. Again the only breaking change was the addition
+    of new cases in the CryptoError enumeration, so most users can safely depend on the 1.0.0, 2.0.0, 3.0.0, or
+    4.0.0 series of releases. Note that in this release _CryptoExtras was renamed to CryptoExtras. The old products
+    and targets have been kept arou'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-crypto/blob/main/README.md
+  path: README.md
+  blob_sha: ea015a0c6b8756c4d478d031bdcd50891dad1662
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 7334106aa783cd2a639044c2baf13d3eda8f0238
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: 3803cfe6de7fb42049911b66b23d2d401cb9b92f
+  retrieved: true
+- type: manifest
+  path: cmake/modules/CMakeLists.txt
+  blob_sha: d0ab5134d9c7552056d48f091b337dcce3af3f20
+  retrieved: true
+- type: manifest
+  path: Sources/CCryptoBoringSSL/CMakeLists.txt
+  blob_sha: 7e58e0d8670b7783b5352221cff603078fdbd1cf
+  retrieved: true
+- type: manifest
+  path: Sources/Crypto/CMakeLists.txt
+  blob_sha: 8f3f3e44b3287d5662abfc50820ac94a99d44539
+  retrieved: true
+- type: manifest
+  path: Sources/CryptoBoringWrapper/CMakeLists.txt
+  blob_sha: bd9b91294e054bafa9a2bdaeaddbab9ef431f017
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Assembly: 5055595
+    C++: 3573938
+    C: 3511690
+    Swift: 2021865
+    NASL: 182259
+    Python: 45272
+    Shell: 26223
+    CMake: 19276
+- type: Git tree
+  status: captured
+  sha: 4c74369808ba2446907a7abc35816806ea168b9c
+  truncated: false
+- type: source_file
+  path: Benchmarks/Benchmarks/Benchmarks.swift
+  blob_sha: 399432948bd98e58473c501deca08f23fbeb9da2
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Package.swift
+  blob_sha: 0a91bbddcb241b86aae46d30dbe126ea6e8017c8
+  retrieved: true
+- type: source_file
+  path: Package.swift
+  blob_sha: 47e0b95fd276fd53d54ef9312a0b9e24accce4f6
+  retrieved: true
+- type: source_file
+  path: scripts/build-asm.py
+  blob_sha: 306d26001b6aa6b6f1caf38b8019ce5f0ea2a3d4
+  retrieved: true

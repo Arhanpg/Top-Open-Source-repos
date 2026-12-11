@@ -6,8 +6,8 @@
 - Repository: [microsoft/durabletask-java](https://github.com/microsoft/durabletask-java)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/durabletask-java/blob/main/README.md)
-- README blob SHA: a4cea09dabe95310db6eb9f0a76c8b0630385c4c
-- README bytes captured: 12247
+- README blob SHA: 292e8b1c94b999e5aa99781873ca42a36b011935
+- README bytes captured: 16227
 - README truncated at capture limit: False
 - Repository ID: 452823832
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T18:22:51+00:00
+- Captured: 2026-12-11T07:39:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -40,6 +40,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Eternal monitoring orchestration
 - Maven Central packages
 - Azure Durable Task Scheduler authentication
+- Worker recovery and rolling upgrades
 - Token audience
 - Government-cloud example and credential authority
 - Getting started with Azure Functions
@@ -60,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 2,257,202 |
+| Java | 2,300,304 |
 | PowerShell | 4,728 |
 | Dockerfile | 504 |
 
@@ -85,9 +86,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 29
-- Forks at capture: 19
+- Forks at capture: 20
 - Last updated: 2026-11-04T00:39:43Z
-- Last pushed: 2026-11-18T22:34:34Z
+- Last pushed: 2026-12-04T22:45:02Z
 - Topics: Not supplied
 
 ## Required manual review

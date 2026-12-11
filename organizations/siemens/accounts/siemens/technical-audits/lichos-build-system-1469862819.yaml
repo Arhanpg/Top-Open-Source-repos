@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:22:23+00:00'
+evidence_fingerprint: 36163a9dc422c1c321a6ee73a13bc3ef68ae914808dd5c78085485e8f31d3e37
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/lichos-build-system
+  repository_id: 1469862819
+  url: https://github.com/siemens/lichos-build-system
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T13:12:19Z'
+  stars: 1
+  readme_url: https://github.com/siemens/lichos-build-system/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 80e711108e628dd0824c40d1451e22e3939cdc44
+  manifest_paths:
+  - pyproject.toml
+  - lichoscli/commands/setup.py
+  source_files_inspected:
+  - lichoscli/__main__.py
+  - lichoscli/cli.py
+  - lichoscli/core/__init__.py
+  - lichoscli/core/config.py
+  repository_tree:
+    status: captured
+    sha: 05d7d151634b9000731f95946360965152b0de71
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: lichoscli coordinates distribution development using a general purpose set of tools like a git hosting
+    platform with CI, a container runtime and a package repository. A team that already operates these services
+    can reuse them for package builds and multi-package changes. It integrates all of that to provide a distribution-relevant
+    view in one place.
+  why_used: lichoscli coordinates distribution development using a general purpose set of tools like a git hosting
+    platform with CI, a container runtime and a package repository. A team that already operates these services
+    can reuse them for package builds and multi-package changes. It integrates all of that to provide a distribution-relevant
+    view in one place.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - GitPython
+    - argcomplete
+    - cachetools
+    - diskcache
+    - packaging
+    - python-dateutil
+    - python-gitlab
+    - pyyaml
+    - requests
+    - xdg
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lichoscli/__main__.py,
+    lichoscli/cli.py, lichoscli/core/__init__.py, lichoscli/core/config.py'
+  setup_and_usage:
+  - 'Installation: lichoscli needs Python 3.10 or newer and Git, and installs with'
+  - 'Installation: pipx. INSTALL.md covers installing it'
+  - 'Installation: and setting up shell completion.'
+  - 'Quick start: After running lichoscli setup list the packages of a distribution:'
+  - 'Quick start: $ lichoscli --host salsa.debian.org --pkg-group systemd-team list'
+  - 'Quick start: Name Type Enabled Branch'
+  - 'Quick start: ----------------- ------------------- ------- -------------'
+  - 'Quick start: casync debian/salsa-ci.yml enabled master'
+  limitations:
+  - 'lichoscli - git hosting platform CLI tool for Linux package and distro development: lichoscli coordinates distribution
+    development using a general purpose set of tools like a git hosting platform'
+  - 'lichoscli - git hosting platform CLI tool for Linux package and distro development: with CI, a container runtime
+    and a package repository. A team that already'
+  - 'lichoscli - git hosting platform CLI tool for Linux package and distro development: operates these services
+    can reuse them for package builds and multi-package'
+  - 'lichoscli - git hosting platform CLI tool for Linux package and distro development: changes. It integrates
+    all of that to provide a distribution-relevant view in one place.'
+  - 'lichoscli - git hosting platform CLI tool for Linux package and distro development: | Distribution need | Provided
+    by | Supported today |'
+  - 'lichoscli - git hosting platform CLI tool for Linux package and distro development: | Package sources, review,
+    permissions | Git hosting platform | GitLab |'
+  - 'lichoscli - git hosting platform CLI tool for Linux package and distro development: | Build farm and build
+    logs | The platform''s CI | GitLab CI |'
+  - 'lichoscli - git hosting platform CLI tool for Linux package and distro development: | Build environment, locally
+    and in CI | Container runtime | Docker, Podman |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/lichos-build-system/blob/main/README.md
+  path: README.md
+  blob_sha: 80e711108e628dd0824c40d1451e22e3939cdc44
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 3c199c61dff823db1365911d1b73c4e908b80d83
+  retrieved: true
+- type: manifest
+  path: lichoscli/commands/setup.py
+  blob_sha: df40f068bc13f4a29d7817a3657de7fdabe48155
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1011490
+    Shell: 22025
+- type: Git tree
+  status: captured
+  sha: 05d7d151634b9000731f95946360965152b0de71
+  truncated: false
+- type: source_file
+  path: lichoscli/__main__.py
+  blob_sha: f3a3e8213539801596661a49d77cb16e9cf16215
+  retrieved: true
+- type: source_file
+  path: lichoscli/cli.py
+  blob_sha: 86415e394572c4f5f65ee0ef6fcc2af64a15329d
+  retrieved: true
+- type: source_file
+  path: lichoscli/core/__init__.py
+  blob_sha: 48dbe30c27895474d4e4ddb3d3b265b3dfae35b5
+  retrieved: true
+- type: source_file
+  path: lichoscli/core/config.py
+  blob_sha: 6646f14cced7b8290d92dccf8e57fb429c46017a
+  retrieved: true

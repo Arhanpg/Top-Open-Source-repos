@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:25:12+00:00
+- Generated: 2026-12-11T11:36:42+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: jsonschema, pydantic, pyyaml, textual, tree-sitter, tree-sitter-typescript, tree-sitter-yaml, typer
 - Build/package tools: Python project manifest
@@ -64,7 +64,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: pyproject.toml, examples/incident-response-agent/pyproject.toml
 - Sampled source files: src/policy_authoring/__main__.py, src/policy_authoring/cli.py, src/policy_authoring/__init__.py, src/policy_authoring/adapters/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 51089468fbaf9a2c8c9543ebb122c15bd436eecb9ae7ad7778e179f21e7e9d60
+- Evidence fingerprint: b58c0dc29b30ff61d29acb0ff66a1efee21d68c78bd884fb14cab039a59416b7
 
 ## Unverified / unknown
 

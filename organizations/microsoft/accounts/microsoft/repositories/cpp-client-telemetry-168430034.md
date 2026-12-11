@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T05:26:55+00:00
+- Captured: 2026-12-11T07:17:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,9 +59,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | C | 22,773,303 |
-| C++ | 4,244,150 |
+| C++ | 4,244,170 |
 | Java | 413,999 |
-| CMake | 193,885 |
+| CMake | 193,442 |
 | Assembly | 137,975 |
 | C# | 126,317 |
 | Objective-C++ | 115,819 |
@@ -70,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Swift | 66,852 |
 | Objective-C | 64,235 |
 | Batchfile | 59,736 |
-| Python | 48,415 |
+| Python | 48,502 |
 | Pascal | 42,407 |
 | Makefile | 31,558 |
 | HTML | 29,894 |
@@ -79,7 +79,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Dockerfile | 9,194 |
 | Roff | 7,802 |
 | JavaScript | 5,299 |
-| CLIPS | 5,291 |
+| CLLE | 5,291 |
 | Perl | 3,895 |
 | SAS | 1,847 |
 | Module Management System | 1,545 |
@@ -108,7 +108,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 104
 - Forks at capture: 70
 - Last updated: 2026-11-06T21:01:57Z
-- Last pushed: 2026-11-19T19:51:13Z
+- Last pushed: 2026-12-05T15:11:04Z
 - Topics: android, c, cpp, ios, mac, macos, telemetry, telemetry-collection, windows, xamarin
 
 ## Required manual review

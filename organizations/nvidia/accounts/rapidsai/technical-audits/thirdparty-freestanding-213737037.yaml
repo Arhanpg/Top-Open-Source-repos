@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:34:09+00:00'
+evidence_fingerprint: f3eb7877706c267f3ba6ab4a7184370fda1d6e1997257517ed41d1132b9a212e
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/thirdparty-freestanding
+  repository_id: 213737037
+  url: https://github.com/rapidsai/thirdparty-freestanding
+  description: null
+  default_branch: cudf
+  license_spdx: null
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2020-07-17T19:22:51Z'
+  stars: 1
+  readme_url: https://github.com/rapidsai/thirdparty-freestanding/blob/cudf/README.md
+  readme_path: README.md
+  readme_sha: b526680b8e82e5773f6dd19bf8a4bcb2f1a112fd
+  manifest_paths: []
+  source_files_inspected:
+  - samples/benchmark.cpp
+  - samples/books.sh
+  - samples/linux.sh
+  - samples/linux_clang.sh
+  repository_tree:
+    status: captured
+    sha: 5b3e98106bd09a1511e9ca77ad7f20592928e75d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Implements the eponymous subset of C++ with some exceptions.
+  why_used: Implements the eponymous subset of C++ with some exceptions.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/benchmark.cpp,
+    samples/books.sh, samples/linux.sh, samples/linux_clang.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/thirdparty-freestanding/blob/cudf/README.md
+  path: README.md
+  blob_sha: b526680b8e82e5773f6dd19bf8a4bcb2f1a112fd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 21930
+    Shell: 48
+- type: Git tree
+  status: captured
+  sha: 5b3e98106bd09a1511e9ca77ad7f20592928e75d
+  truncated: false
+- type: source_file
+  path: samples/benchmark.cpp
+  blob_sha: 3173455652ecc69824e95f25946cb0945cd35f2d
+  retrieved: true
+- type: source_file
+  path: samples/books.sh
+  blob_sha: 7e86092a381e2a8d1a4a7c108252879456627285
+  retrieved: true
+- type: source_file
+  path: samples/linux.sh
+  blob_sha: 1ea7614f7d0b364628c7215d03a0d4403cefccfc
+  retrieved: true
+- type: source_file
+  path: samples/linux_clang.sh
+  blob_sha: 7723a246081af093586fc80f2bfdbc381f36b6fd
+  retrieved: true

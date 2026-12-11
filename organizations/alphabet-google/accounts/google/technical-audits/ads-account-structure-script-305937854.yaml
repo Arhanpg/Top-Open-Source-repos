@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-11T11:25:43+00:00'
+evidence_fingerprint: 14bcbea2de281a42ba76f4e8a4a7661ca3e7a2e4640e0620fb06985513e3ad1c
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/ads-account-structure-script
+  repository_id: 305937854
+  url: https://github.com/google/ads-account-structure-script
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-03T17:27:37Z'
+  stars: 30
+  readme_url: https://github.com/google/ads-account-structure-script/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ffe8ddcd44984663a8f3d4cd96e61e33e8b6f082
+  manifest_paths: []
+  source_files_inspected:
+  - structurescript.js
+  repository_tree:
+    status: captured
+    sha: 8558516bff04b4576ea64f8a6ae61f68cc5e817b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Search advertising has changed, in large part thanks to machine-learning. Over the years, Google has
+    incorporated more and more machine-learning into products like Smart Bidding, DSA, RSA, Optimized Ad rotation,
+    DDA, Ad extension selection, Semantic Keywords, etc.
+  why_used: Search advertising has changed, in large part thanks to machine-learning. Over the years, Google has
+    incorporated more and more machine-learning into products like Smart Bidding, DSA, RSA, Optimized Ad rotation,
+    DDA, Ad extension selection, Semantic Keywords, etc.
+  core_features:
+  - name: Reports can be created at different levels
+    description: Reports can be created at different levels
+    evidence:
+    - README.md#**Features**
+  - name: For all accounts in a MCC
+    description: For all accounts in a MCC
+    evidence:
+    - README.md#**Features**
+  - name: For a list of accounts in a MCC
+    description: For a list of accounts in a MCC
+    evidence:
+    - README.md#**Features**
+  - name: For a specific account (this level of analysis adds campaign level reporting and a landing page report)
+    description: For a specific account (this level of analysis adds campaign level reporting and a landing page
+      report)
+    evidence:
+    - README.md#**Features**
+  - name: Choice of the period for the analysis
+    description: Choice of the period for the analysis
+    evidence:
+    - README.md#**Features**
+  - name: 'Default: previous week'
+    description: 'Default: previous week'
+    evidence:
+    - README.md#**Features**
+  - name: 'Custom: period of your choice'
+    description: 'Custom: period of your choice'
+    evidence:
+    - README.md#**Features**
+  - name: KPI can be compared between two periods
+    description: KPI can be compared between two periods
+    evidence:
+    - README.md#**Features**
+  - name: Impressions and conversions thresholds can be modified
+    description: Impressions and conversions thresholds can be modified
+    evidence:
+    - README.md#**Features**
+  - name: URL parameters are by default ignored for landing pages analysis, this setting can be switched
+    description: URL parameters are by default ignored for landing pages analysis, this setting can be switched
+    evidence:
+    - README.md#**Features**
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: structurescript.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/ads-account-structure-script/blob/master/README.md
+  path: README.md
+  blob_sha: ffe8ddcd44984663a8f3d4cd96e61e33e8b6f082
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 58126
+- type: Git tree
+  status: captured
+  sha: 8558516bff04b4576ea64f8a6ae61f68cc5e817b
+  truncated: false
+- type: source_file
+  path: structurescript.js
+  blob_sha: 8c28220d2a0fca92bb7487e9b04d7f865bd10aef
+  retrieved: true

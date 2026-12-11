@@ -6,8 +6,8 @@
 - Repository: [microsoft/frontier-fabric-governance-rvas](https://github.com/microsoft/frontier-fabric-governance-rvas)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/frontier-fabric-governance-rvas/blob/main/README.md)
-- README blob SHA: c035baf1726095aaf3467493810545690151ae3e
-- README bytes captured: 8958
+- README blob SHA: 775ef56cc37750151fac31330d8f64d805eabb11
+- README bytes captured: 12944
 - README truncated at capture limit: False
 - Repository ID: 1255945409
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T12:01:38+00:00
+- Captured: 2026-12-11T08:11:36+00:00
 
 ### Short excerpt (up to 300 words)
 
-> A Microsoft Fabric tenant
+> A Fabric tenant where
 
 ### README headings
 
@@ -48,7 +48,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Technology and requirements: Prerequisites
 
-> A Microsoft Fabric tenant
+> A Fabric tenant where
 
 ## GitHub language statistics
 
@@ -56,13 +56,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HTML | 505,703 |
+| HTML | 1,397,761 |
+| Python | 66,364 |
 | CSS | 62,864 |
-| Python | 51,192 |
-| JavaScript | 32,518 |
+| JavaScript | 32,575 |
 | HCL | 11,732 |
 | Bicep | 8,611 |
 | Shell | 4,488 |
+| Jupyter Notebook | 4,244 |
 
 ## Build and dependency manifest paths
 
@@ -82,9 +83,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 3
-- Forks at capture: 7
+- Forks at capture: 8
 - Last updated: 2026-11-24T09:43:39Z
-- Last pushed: 2026-11-28T02:35:37Z
+- Last pushed: 2026-12-05T23:35:49Z
 - Topics: Not supplied
 
 ## Required manual review

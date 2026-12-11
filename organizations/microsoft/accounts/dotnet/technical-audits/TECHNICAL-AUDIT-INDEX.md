@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-10T13:22:34+00:00
+Updated: 2026-12-11T11:37:02+00:00
 
 ## Status counts
 
-- evidence_only: 106
+- evidence_only: 115
 
 ## Repository dossiers
 
@@ -85,6 +85,15 @@ Updated: 2026-12-10T13:22:34+00:00
 | docfx-38007053 | evidence_only | [docfx-38007053.md](docfx-38007053.md) | [docfx-38007053.yaml](docfx-38007053.yaml) |
 | docker-dotnet-23337905 | evidence_only | [docker-dotnet-23337905.md](docker-dotnet-23337905.md) | [docker-dotnet-23337905.yaml](docker-dotnet-23337905.yaml) |
 | docker-tools-89951797 | evidence_only | [docker-tools-89951797.md](docker-tools-89951797.md) | [docker-tools-89951797.yaml](docker-tools-89951797.yaml) |
+| docs-35890081 | evidence_only | [docs-35890081.md](docs-35890081.md) | [docs-35890081.yaml](docs-35890081.yaml) |
+| docs-actions-1373737943 | evidence_only | [docs-actions-1373737943.md](docs-actions-1373737943.md) | [docs-actions-1373737943.yaml](docs-actions-1373737943.yaml) |
+| docs-aspire-717213617 | evidence_only | [docs-aspire-717213617.md](docs-aspire-717213617.md) | [docs-aspire-717213617.yaml](docs-aspire-717213617.yaml) |
+| docs-automation-1438991852 | evidence_only | [docs-automation-1438991852.md](docs-automation-1438991852.md) | [docs-automation-1438991852.yaml](docs-automation-1438991852.yaml) |
+| docs-desktop-285925007 | evidence_only | [docs-desktop-285925007.md](docs-desktop-285925007.md) | [docs-desktop-285925007.yaml](docs-desktop-285925007.yaml) |
+| docs-maui-374764410 | evidence_only | [docs-maui-374764410.md](docs-maui-374764410.md) | [docs-maui-374764410.yaml](docs-maui-374764410.yaml) |
+| docs-mobile-652702438 | evidence_only | [docs-mobile-652702438.md](docs-mobile-652702438.md) | [docs-mobile-652702438.yaml](docs-mobile-652702438.yaml) |
+| docs-tools-377331068 | evidence_only | [docs-tools-377331068.md](docs-tools-377331068.md) | [docs-tools-377331068.yaml](docs-tools-377331068.yaml) |
+| dotnext-161804617 | evidence_only | [dotnext-161804617.md](dotnext-161804617.md) | [dotnext-161804617.yaml](dotnext-161804617.yaml) |
 | entityframework-apidocs-69378996 | evidence_only | [entityframework-apidocs-69378996.md](entityframework-apidocs-69378996.md) | [entityframework-apidocs-69378996.yaml](entityframework-apidocs-69378996.yaml) |
 | entityframework-docs-36473762 | evidence_only | [entityframework-docs-36473762.md](entityframework-docs-36473762.md) | [entityframework-docs-36473762.yaml](entityframework-docs-36473762.yaml) |
 | github-596679563 | evidence_only | [github-596679563.md](github-596679563.md) | [github-596679563.yaml](github-596679563.yaml) |

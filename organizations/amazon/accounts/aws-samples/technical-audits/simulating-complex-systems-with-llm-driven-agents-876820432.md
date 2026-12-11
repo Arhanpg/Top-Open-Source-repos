@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:45:47+00:00
+- Generated: 2026-12-11T11:35:46+00:00
 
 ## Project purpose
 
@@ -31,7 +31,7 @@ This repository contains code for an advanced Agent-Based Model (ABM) simulation
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: joblib, langchain_ollama, networkx, numpy, pandas, plotly, ray, streamlit
 - Build/package tools: pip requirements file
@@ -66,7 +66,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt
 - Sampled source files: energyABM_LLM_ollama.py, pcluster_mode/bootstrap.sh, pcluster_mode/rm_ollama_models.sh, pcluster_mode/update_compute_nodes.py
 - Git tree state: captured
-- Evidence fingerprint: 151f573da83c293c23f79f8e8f14bbea9c2103d376a07b151878fad638f6943a
+- Evidence fingerprint: f8116b764d44daf01d05d4893974e55e7b14957e8701badee98c1913fb2c1efe
 
 ## Unverified / unknown
 
