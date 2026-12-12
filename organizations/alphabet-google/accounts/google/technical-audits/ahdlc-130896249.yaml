@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:18:10+00:00'
+evidence_fingerprint: 3eeddd3295edbb82325b2ed5f586702beb63437a4bdbfc809e6530339ea3efb1
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/ahdlc
+  repository_id: 130896249
+  url: https://github.com/google/ahdlc
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-04-27T03:30:47Z'
+  stars: 14
+  readme_url: https://github.com/google/ahdlc/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7f87a3d8f1e19447f86ff5284b54d09a0f0764e7
+  manifest_paths:
+  - CMakeLists.txt
+  - src/CMakeLists.txt
+  - src/lib/CMakeLists.txt
+  - src/unit_tests/CMakeLists.txt
+  source_files_inspected:
+  - src/lib/crc_16.c
+  - src/lib/frame_layer.c
+  - src/lib/inc/crc_16.h
+  - src/lib/inc/frame_layer.h
+  repository_tree:
+    status: captured
+    sha: 732c10f3e86b420f044155ad20ac33edeedde557
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is not an officially supported Google product
+  why_used: This is not an officially supported Google product
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - CMake
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/lib/crc_16.c,
+    src/lib/frame_layer.c, src/lib/inc/crc_16.h, src/lib/inc/frame_layer.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/ahdlc/blob/master/README.md
+  path: README.md
+  blob_sha: 7f87a3d8f1e19447f86ff5284b54d09a0f0764e7
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 8b3562ca5f046b1664e6addb8417ab3f83a5be92
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: 4b5298624aa028c88ca0fa8a85baf2e34bb14f7d
+  retrieved: true
+- type: manifest
+  path: src/lib/CMakeLists.txt
+  blob_sha: c67e6c1bcd49828d950375b277f10b9a97b2aecb
+  retrieved: true
+- type: manifest
+  path: src/unit_tests/CMakeLists.txt
+  blob_sha: 9fb2eed47d1b6eaecc63062de171773c42b69aaa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 21998
+    C++: 15907
+    CMake: 3597
+    Python: 520
+- type: Git tree
+  status: captured
+  sha: 732c10f3e86b420f044155ad20ac33edeedde557
+  truncated: false
+- type: source_file
+  path: src/lib/crc_16.c
+  blob_sha: 8afe54dfd586b9747b24501e6da8fc89242d2333
+  retrieved: true
+- type: source_file
+  path: src/lib/frame_layer.c
+  blob_sha: e5d40601b4e5d4d4ddadd5df83d790e9b393bd8a
+  retrieved: true
+- type: source_file
+  path: src/lib/inc/crc_16.h
+  blob_sha: d2c63870b3d7e2103ff92547ab81e3a9951d4601
+  retrieved: true
+- type: source_file
+  path: src/lib/inc/frame_layer.h
+  blob_sha: 8600692f890437f5a09dbb13ae6350eb2af6b07e
+  retrieved: true

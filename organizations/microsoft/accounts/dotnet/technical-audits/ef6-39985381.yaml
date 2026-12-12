@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:27:46+00:00'
+evidence_fingerprint: 790066baa7651d4f622cc0cfe895d10ba24dfcbf9a50a5cd1acf07a23d43bd4c
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/ef6
+  repository_id: 39985381
+  url: https://github.com/dotnet/ef6
+  description: This is the codebase for Entity Framework 6 (previously maintained at https://entityframework.codeplex.com).
+    Entity Framework Core is maintained at https://github.com/dotnet/efcore.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T07:16:11Z'
+  stars: 1444
+  readme_url: https://github.com/dotnet/ef6/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b727248b85111ddef64e0a6bf3a45738e08f5470
+  manifest_paths: []
+  source_files_inspected:
+  - src/Common/AssemblyExtensions.cs
+  - src/Common/ByteExtensions.cs
+  - src/Common/Check.cs
+  - src/Common/DatabaseName.cs
+  repository_tree:
+    status: captured
+    sha: a2cde446df23a71b17c37da9a423d8e576f5db3c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Entity Framework 6 (EF6) is a tried and tested object-relational mapper for .NET with many years of feature
+    development and stabilization. It eliminates the need for most of the data-access code that developers usually
+    need to write.
+  why_used: This is the codebase for Entity Framework 6 (previously maintained at https://entityframework.codeplex.com).
+    Entity Framework Core is maintained at https://github.com/dotnet/efcore.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Shell
+    - Yacc
+    - Visual Basic .NET
+    - Python
+    - CMake
+    - Batchfile
+    - Lex
+    - TSQL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Common/AssemblyExtensions.cs,
+    src/Common/ByteExtensions.cs, src/Common/Check.cs, src/Common/DatabaseName.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/ef6/blob/main/README.md
+  path: README.md
+  blob_sha: b727248b85111ddef64e0a6bf3a45738e08f5470
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 31075179
+    PowerShell: 212870
+    Shell: 157034
+    Yacc: 58189
+    Visual Basic .NET: 38049
+    Python: 17130
+    CMake: 14295
+    Batchfile: 5358
+    Lex: 4419
+    TSQL: 754
+- type: Git tree
+  status: captured
+  sha: a2cde446df23a71b17c37da9a423d8e576f5db3c
+  truncated: false
+- type: source_file
+  path: src/Common/AssemblyExtensions.cs
+  blob_sha: 05c964f3a62bfda206f51a46f0b5eec77019f635
+  retrieved: true
+- type: source_file
+  path: src/Common/ByteExtensions.cs
+  blob_sha: 859a01eadf78d9d2f7be34283480edaa95e4c09a
+  retrieved: true
+- type: source_file
+  path: src/Common/Check.cs
+  blob_sha: a0c25eaf8d5c4d83733bc29c1092a0e7e10427aa
+  retrieved: true
+- type: source_file
+  path: src/Common/DatabaseName.cs
+  blob_sha: 7c604d41afcb2b7bf624a8081043ae28b42bb48b
+  retrieved: true

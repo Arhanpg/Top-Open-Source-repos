@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:24:02+00:00'
+evidence_fingerprint: 5072ca6957e945f12f6b4d21279c7f62aea51282ef3e094ecde866f9451e7caa
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-dax-go-v2
+  repository_id: 933992722
+  url: https://github.com/aws/aws-dax-go-v2
+  description: AWS DAX SDK for the Go programming language. https://aws.amazon.com/dynamodb/dax
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-05T11:14:11Z'
+  stars: 8
+  readme_url: https://github.com/aws/aws-dax-go-v2/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6c4c00e93e220cfab902928a8bdc6e0c5e9ccda3
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - dax/api.go
+  - dax/api_test.go
+  - dax/batch_get_item_paginator.go
+  - dax/internal/cbor/attrval.go
+  repository_tree:
+    status: captured
+    sha: 0fb2574023c045adc83875946b65e553c28b1111
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: aws-dax-go-v2 is the official AWS DAX SDK for the Go programming language. https://aws.amazon.com/dynamodb/dax
+  why_used: AWS DAX SDK for the Go programming language. https://aws.amazon.com/dynamodb/dax
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/antlr4-go/antlr/v4
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/service/dynamodb
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/davecgh/go-spew
+    - github.com/gofrs/uuid
+    - github.com/jmespath/go-jmespath
+    - github.com/pmezard/go-difflib
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - golang.org/x/exp
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dax/api.go, dax/api_test.go,
+    dax/batch_get_item_paginator.go, dax/internal/cbor/attrval.go'
+  setup_and_usage:
+  - 'Getting started: The best way to get started working with the SDK is to use go get to add the SDK'
+  - 'Getting started: to your Go Workspace manually.'
+  - 'Getting started: go get github.com/aws/aws-dax-go-v2'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-dax-go-v2/blob/main/README.md
+  path: README.md
+  blob_sha: 6c4c00e93e220cfab902928a8bdc6e0c5e9ccda3
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: da37e0a9ce17ade13f72dd0b9c5efb8bb1cf6630
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 618643
+- type: Git tree
+  status: captured
+  sha: 0fb2574023c045adc83875946b65e553c28b1111
+  truncated: false
+- type: source_file
+  path: dax/api.go
+  blob_sha: 4992353d4de6d65583938886014b9481a561579d
+  retrieved: true
+- type: source_file
+  path: dax/api_test.go
+  blob_sha: 837fda3b3d827cbee60dda494a63415f36459b92
+  retrieved: true
+- type: source_file
+  path: dax/batch_get_item_paginator.go
+  blob_sha: 570ec70359deddc15c1a3d9f795eb907bf7f2ef3
+  retrieved: true
+- type: source_file
+  path: dax/internal/cbor/attrval.go
+  blob_sha: 59a90259efd1aa672c10e9c3094401561708c38f
+  retrieved: true

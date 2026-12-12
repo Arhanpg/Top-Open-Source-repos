@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:24:11+00:00
+- Generated: 2026-12-12T17:05:04+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Jupyter Notebook
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -63,7 +63,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: non
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 762abc7921a6b3ab141d4ecef38eafcb5e6dd7806ee2dbbda5a397d228130e5e
+- Evidence fingerprint: b11bf46f90fc8c166f875996704f4664eba6d4cebdf7b236de8a1ffd5f37cc5c
 
 ## Unverified / unknown
 

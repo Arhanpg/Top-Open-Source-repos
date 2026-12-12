@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:14:02+00:00'
+evidence_fingerprint: 694c4c39d483108b861071d410068a6cd3524dbe2d09def55433f93ca9fd86e2
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-mmio
+  repository_id: 690795422
+  url: https://github.com/apple/swift-mmio
+  description: Define and operate on type safe MMIO
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T18:34:46Z'
+  stars: 278
+  readme_url: https://github.com/apple/swift-mmio/blob/main/README.md
+  readme_path: README.md
+  readme_sha: afa5b4495ac54e79b9cbba82127eb48c00517669
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - Package.swift
+  - Plugins/SVD2SwiftPlugin/FileKind.swift
+  - Plugins/SVD2SwiftPlugin/SourceModuleTarget+FileKind.swift
+  - Plugins/SVD2SwiftPlugin/SVD2SwiftPlugin.swift
+  repository_tree:
+    status: captured
+    sha: 6e1c6826e21c2587836a6c3bd429c856e978556c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Swift MMIO** is an open source package for defining and operating on memory mapped IO directly in
+    Swift.'
+  why_used: Define and operate on type safe MMIO
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - C
+    - C++
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Plugins/SVD2SwiftPlugin/FileKind.swift,
+    Plugins/SVD2SwiftPlugin/SourceModuleTarget+FileKind.swift, Plugins/SVD2SwiftPlugin/SVD2SwiftPlugin.swift'
+  setup_and_usage:
+  - 'Example Usage: @RegisterBlock(offset: 0x0)'
+  - 'Example Usage: @RegisterBlock(offset: 0x4)'
+  - 'Example Usage: @Register(bitWidth: 32)'
+  - 'Example Usage: @ReadWrite(bits: 12, as: Bool.self)'
+  - 'Example Usage: @Register(bitWidth: 32)'
+  - 'Example Usage: @ReadWrite(bits: 0..<4)'
+  - 'Example Usage: var prescaler: PRESCALER'
+  - 'Example Usage: let control = Control(unsafeAddress: 0x1000)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-mmio/blob/main/README.md
+  path: README.md
+  blob_sha: afa5b4495ac54e79b9cbba82127eb48c00517669
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: fc7f8aa310b04192c4bb910c321eb20961cdd9fd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 811075
+    C: 517555
+    C++: 60603
+    Makefile: 1090
+- type: Git tree
+  status: captured
+  sha: 6e1c6826e21c2587836a6c3bd429c856e978556c
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 203fdead2b20dcd24b27d62ac05adb178e6bc42d
+  retrieved: true
+- type: source_file
+  path: Plugins/SVD2SwiftPlugin/FileKind.swift
+  blob_sha: dafcd9e53e9dfd4b99aa09ca7a074d218458ad85
+  retrieved: true
+- type: source_file
+  path: Plugins/SVD2SwiftPlugin/SourceModuleTarget+FileKind.swift
+  blob_sha: 51394239241b65609da2f9d856d422c88c3fd50b
+  retrieved: true
+- type: source_file
+  path: Plugins/SVD2SwiftPlugin/SVD2SwiftPlugin.swift
+  blob_sha: b6007d0682608d1931fd2a1cbfdcfe4c8f81d5ba
+  retrieved: true

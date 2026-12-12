@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-12-12T03:11:44+00:00
+Updated: 2026-12-12T17:30:52+00:00
 
 ## Status counts
 
-- evidence_only: 139
+- evidence_only: 149
 - insufficient_evidence: 1
 - manual_reviewed: 7
 
@@ -156,6 +156,16 @@ Updated: 2026-12-12T03:11:44+00:00
 | swift-llbuild2-265292941 | evidence_only | [swift-llbuild2-265292941.md](swift-llbuild2-265292941.md) | [swift-llbuild2-265292941.yaml](swift-llbuild2-265292941.yaml) |
 | swift-lldb-44838862 | evidence_only | [swift-lldb-44838862.md](swift-lldb-44838862.md) | [swift-lldb-44838862.yaml](swift-lldb-44838862.yaml) |
 | swift-llvm-45423417 | evidence_only | [swift-llvm-45423417.md](swift-llvm-45423417.md) | [swift-llvm-45423417.yaml](swift-llvm-45423417.yaml) |
+| swift-log-170177511 | evidence_only | [swift-log-170177511.md](swift-log-170177511.md) | [swift-log-170177511.yaml](swift-log-170177511.yaml) |
+| swift-log-oslog-1331185982 | evidence_only | [swift-log-oslog-1331185982.md](swift-log-oslog-1331185982.md) | [swift-log-oslog-1331185982.yaml](swift-log-oslog-1331185982.yaml) |
+| swift-metrics-179602089 | evidence_only | [swift-metrics-179602089.md](swift-metrics-179602089.md) | [swift-metrics-179602089.yaml](swift-metrics-179602089.yaml) |
+| swift-mmio-690795422 | evidence_only | [swift-mmio-690795422.md](swift-mmio-690795422.md) | [swift-mmio-690795422.yaml](swift-mmio-690795422.yaml) |
+| swift-network-evolution-1253020811 | evidence_only | [swift-network-evolution-1253020811.md](swift-network-evolution-1253020811.md) | [swift-network-evolution-1253020811.yaml](swift-network-evolution-1253020811.yaml) |
+| swift-nio-120498971 | evidence_only | [swift-nio-120498971.md](swift-nio-120498971.md) | [swift-nio-120498971.yaml](swift-nio-120498971.yaml) |
+| swift-nio-examples-148514210 | evidence_only | [swift-nio-examples-148514210.md](swift-nio-examples-148514210.md) | [swift-nio-examples-148514210.yaml](swift-nio-examples-148514210.yaml) |
+| swift-nio-extras-133407752 | evidence_only | [swift-nio-extras-133407752.md](swift-nio-extras-133407752.md) | [swift-nio-extras-133407752.yaml](swift-nio-extras-133407752.yaml) |
+| swift-nio-http2-123651404 | evidence_only | [swift-nio-http2-123651404.md](swift-nio-http2-123651404.md) | [swift-nio-http2-123651404.yaml](swift-nio-http2-123651404.yaml) |
+| swift-nio-http3-1266597683 | evidence_only | [swift-nio-http3-1266597683.md](swift-nio-http3-1266597683.md) | [swift-nio-http3-1266597683.yaml](swift-nio-http3-1266597683.yaml) |
 | swiftusd-1027849444 | evidence_only | [swiftusd-1027849444.md](swiftusd-1027849444.md) | [swiftusd-1027849444.yaml](swiftusd-1027849444.yaml) |
 | swiftusd-ast-answerer-1027849920 | evidence_only | [swiftusd-ast-answerer-1027849920.md](swiftusd-ast-answerer-1027849920.md) | [swiftusd-ast-answerer-1027849920.yaml](swiftusd-ast-answerer-1027849920.yaml) |
 | swiftusd-tests-1027849686 | evidence_only | [swiftusd-tests-1027849686.md](swiftusd-tests-1027849686.md) | [swiftusd-tests-1027849686.yaml](swiftusd-tests-1027849686.yaml) |

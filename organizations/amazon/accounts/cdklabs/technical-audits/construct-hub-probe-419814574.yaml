@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:05:29+00:00'
+evidence_fingerprint: 11d1ddebc487362dcac9b0744a4efeb1ba057f0534d0d8d065eec02647ce041e
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/construct-hub-probe
+  repository_id: 419814574
+  url: https://github.com/cdklabs/construct-hub-probe
+  description: Probe package intended to test construct hub instances
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-06T09:05:13Z'
+  stars: 3
+  readme_url: https://github.com/cdklabs/construct-hub-probe/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6a9aab68e64389267351def0b692eb5135b62bf0
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - .projenrc.ts
+  repository_tree:
+    status: captured
+    sha: 17aea77b061e20bfa688f72458e197bb8f130a6c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a package intended to be used a probe to test construct hub instances. It automatically
+    publishes a new version every 2 hours, allowing for construct hub canaries to verify its availability on construct
+    hub instances.
+  why_used: Probe package intended to test construct hub instances
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@stylistic/eslint-plugin'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - projen
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, .projenrc.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/construct-hub-probe/blob/main/README.md
+  path: README.md
+  blob_sha: 6a9aab68e64389267351def0b692eb5135b62bf0
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: d2c3c4453b484515cf33a55d067c85244a6ccb83
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 2704
+- type: Git tree
+  status: captured
+  sha: 17aea77b061e20bfa688f72458e197bb8f130a6c
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: f3a587641d236fd80d0c962d55a513a373bc4b7f
+  retrieved: true
+- type: source_file
+  path: .projenrc.ts
+  blob_sha: a73d2f3355322c331c4ab3ef65eafc3ca1304ee2
+  retrieved: true

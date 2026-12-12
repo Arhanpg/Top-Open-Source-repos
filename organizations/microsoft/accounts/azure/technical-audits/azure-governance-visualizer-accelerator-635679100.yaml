@@ -1,0 +1,66 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:05:44+00:00'
+evidence_fingerprint: 54704a2f646cc322de91d9fd245cf23427c974d88535254cbd7ec04277f8bc9b
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-Governance-Visualizer-Accelerator
+  repository_id: 635679100
+  url: https://github.com/Azure/Azure-Governance-Visualizer-Accelerator
+  description: An accelerator to help you deploy AzGovViz in your own environments quickly.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-18T09:52:57Z'
+  stars: 145
+  readme_url: https://github.com/Azure/Azure-Governance-Visualizer-Accelerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c8ce4254df3eb237a6b2f94811619e04506f0de0
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: fedf00765ad07c313c0ff97d383101a2078fb876
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure Governance Visualizer is a PowerShell based script that iterates your Azure tenant's management
+    group hierarchy down to the subscription level. It captures most relevant Azure governance capabilities such
+    as Azure Policy, role-based access control (RBAC), Blueprints, and a lot more. From the collected data Azure
+    Governance Visualizer provides visibility on your HierarchyMap, creates a TenantSummary, creates DefinitionInsights
+    and builds granular ScopeInsights on management groups and subscriptions.
+  why_used: An accelerator to help you deploy AzGovViz in your own environments quickly.
+  core_features: []
+  technology_stack:
+    languages:
+    - Bicep
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-Governance-Visualizer-Accelerator/blob/main/README.md
+  path: README.md
+  blob_sha: c8ce4254df3eb237a6b2f94811619e04506f0de0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Bicep: 3197
+- type: Git tree
+  status: captured
+  sha: fedf00765ad07c313c0ff97d383101a2078fb876
+  truncated: false

@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-12T03:11:42+00:00
+Updated: 2026-12-12T17:31:03+00:00
 
 ## Status counts
 
-- evidence_only: 123
+- evidence_only: 132
 - insufficient_evidence: 2
 - manual_reviewed: 2
 
@@ -130,6 +130,15 @@ Updated: 2026-12-12T03:11:42+00:00
 | meta-iot2050-262497269 | evidence_only | [meta-iot2050-262497269.md](meta-iot2050-262497269.md) | [meta-iot2050-262497269.yaml](meta-iot2050-262497269.yaml) |
 | meta-nodejs-47122672 | evidence_only | [meta-nodejs-47122672.md](meta-nodejs-47122672.md) | [meta-nodejs-47122672.yaml](meta-nodejs-47122672.yaml) |
 | meta-openembedded-21092976 | evidence_only | [meta-openembedded-21092976.md](meta-openembedded-21092976.md) | [meta-openembedded-21092976.yaml](meta-openembedded-21092976.yaml) |
+| micropython-130697764 | evidence_only | [micropython-130697764.md](micropython-130697764.md) | [micropython-130697764.yaml](micropython-130697764.yaml) |
+| mkdocs-material-453130303 | evidence_only | [mkdocs-material-453130303.md](mkdocs-material-453130303.md) | [mkdocs-material-453130303.yaml](mkdocs-material-453130303.yaml) |
+| mkdocs-siemens-453076498 | evidence_only | [mkdocs-siemens-453076498.md](mkdocs-siemens-453076498.md) | [mkdocs-siemens-453076498.yaml](mkdocs-siemens-453076498.yaml) |
+| mobydig-656753679 | evidence_only | [mobydig-656753679.md](mobydig-656753679.md) | [mobydig-656753679.yaml](mobydig-656753679.yaml) |
+| mod-auth-mellon-195278404 | evidence_only | [mod-auth-mellon-195278404.md](mod-auth-mellon-195278404.md) | [mod-auth-mellon-195278404.yaml](mod-auth-mellon-195278404.yaml) |
+| modular-application-creator-use-cases-787889632 | evidence_only | [modular-application-creator-use-cases-787889632.md](modular-application-creator-use-cases-787889632.md) | [modular-application-creator-use-cases-787889632.yaml](modular-application-creator-use-cases-787889632.yaml) |
+| mongoose-5764706 | evidence_only | [mongoose-5764706.md](mongoose-5764706.md) | [mongoose-5764706.yaml](mongoose-5764706.yaml) |
+| mraa-92581196 | evidence_only | [mraa-92581196.md](mraa-92581196.md) | [mraa-92581196.yaml](mraa-92581196.yaml) |
+| ms-rest-js-229085681 | evidence_only | [ms-rest-js-229085681.md](ms-rest-js-229085681.md) | [ms-rest-js-229085681.yaml](ms-rest-js-229085681.yaml) |
 | netarchtest-236915772 | evidence_only | [netarchtest-236915772.md](netarchtest-236915772.md) | [netarchtest-236915772.yaml](netarchtest-236915772.yaml) |
 | ooasp-515188934 | evidence_only | [ooasp-515188934.md](ooasp-515188934.md) | [ooasp-515188934.yaml](ooasp-515188934.yaml) |
 | oocsp-59981547 | evidence_only | [oocsp-59981547.md](oocsp-59981547.md) | [oocsp-59981547.yaml](oocsp-59981547.yaml) |

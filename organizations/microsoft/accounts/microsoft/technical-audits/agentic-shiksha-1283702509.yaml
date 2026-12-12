@@ -1,0 +1,218 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:11:39+00:00'
+evidence_fingerprint: 7a00a2d79d9655ec3744a44c653b6fdca95ae34dee0afa86418faccd56d51d26
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Agentic-Shiksha
+  repository_id: 1283702509
+  url: https://github.com/microsoft/Agentic-Shiksha
+  description: Agentic Shiksha is an AI-powered teaching-and-learning platform that operationalizes the Ekalaiva
+    framework, offering course-specific Teaching Assistant agents to transform education from knowledge transmission
+    into knowledge transformation.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T23:43:39Z'
+  stars: 1
+  readme_url: https://github.com/microsoft/Agentic-Shiksha/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 33fd84c42bce1047ca9efe868e5302cc735adba4
+  manifest_paths:
+  - Admin-Dashboard/backend/Dockerfile
+  - Admin-Dashboard/backend/pyproject.toml
+  - Admin-Dashboard/backend/requirements.txt
+  - Admin-Dashboard/frontend/Dockerfile
+  - Admin-Dashboard/frontend/package.json
+  - Agentic Shiksha Platform/Backend/Dockerfile
+  source_files_inspected:
+  - Admin-Dashboard/backend/admin_backend/app.py
+  - Admin-Dashboard/backend/main.py
+  - Agentic Shiksha Platform/Backend/backend/app.py
+  - Agentic Shiksha Platform/Backend/utils/tikzgeom/__main__.py
+  repository_tree:
+    status: captured
+    sha: a4eacbcad278298e82ee65910772bdd067ddb7a0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Agentic Shiksha helps teachers build AI teaching assistants for their courses.** Teachers shape the
+    course and review the teaching approach. The agents use course concepts, common misconceptions, and evidence
+    from learner interactions to guide what to ask, explain, or practise next.'
+  why_used: Agentic Shiksha is an AI-powered teaching-and-learning platform that operationalizes the Ekalaiva framework,
+    offering course-specific Teaching Assistant agents to transform education from knowledge transmission into knowledge
+    transformation.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - JavaScript
+    - HTML
+    - CSS
+    - Dockerfile
+    - TeX
+    - Mermaid
+    frameworks_and_libraries: []
+    dependencies:
+    - '@playwright/test'
+    - '@radix-ui/react-dialog'
+    - '@radix-ui/react-select'
+    - '@radix-ui/react-slot'
+    - '@tailwindcss/typography'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - aiohappyeyeballs
+    - aiohttp
+    - aiosignal
+    - annotated-doc
+    - annotated-types
+    - anyio
+    - attrs
+    - autoprefixer
+    - azure-ai-evaluation
+    - azure-ai-projects
+    - azure-core
+    - azure-cosmos
+    - azure-identity
+    - azure-search-documents
+    - azure-storage-blob
+    - certifi
+    - cffi
+    - charset-normalizer
+    - class-variance-authority
+    - click
+    - cloudpickle
+    - clsx
+    - colorama
+    - cryptography
+    - defusedxml
+    - distro
+    - fastapi
+    - frozenlist
+    - h11
+    - httpcore
+    - httpx
+    - idna
+    - isodate
+    - jinja2
+    - jiter
+    - joblib
+    - json-repair
+    - katex
+    - lucide-react
+    - markupsafe
+    - msal
+    - msal-extensions
+    - msrest
+    - multidict
+    - nltk
+    - numpy
+    - openai
+    - postcss
+    - pydantic
+    - pydantic-settings
+    - pyjwt
+    - python-dotenv
+    - react
+    - react-dom
+    - react-markdown
+    - react-router-dom
+    - rehype-autolink-headings
+    - rehype-highlight
+    - rehype-katex
+    - rehype-raw
+    - rehype-sanitize
+    - rehype-slug
+    - remark-gfm
+    - remark-math
+    - starlette
+    - tailwind-merge
+    - tailwindcss
+    - tailwindcss-animate
+    - typescript
+    - uvicorn
+    - vite
+    - zustand
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Admin-Dashboard/backend/admin_backend/app.py,
+    Admin-Dashboard/backend/main.py, Agentic Shiksha Platform/Backend/backend/app.py, Agentic Shiksha Platform/Backend/utils/tikzgeom/__main__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Agentic-Shiksha/blob/main/README.md
+  path: README.md
+  blob_sha: 33fd84c42bce1047ca9efe868e5302cc735adba4
+  retrieved: true
+- type: manifest
+  path: Admin-Dashboard/backend/Dockerfile
+  blob_sha: 3de7b5f7f10cfa3d04e90bd987cd99b74e6a88ec
+  retrieved: true
+- type: manifest
+  path: Admin-Dashboard/backend/pyproject.toml
+  blob_sha: 791493eb0e560bd4cdb19e032df3a997dc18690f
+  retrieved: true
+- type: manifest
+  path: Admin-Dashboard/backend/requirements.txt
+  blob_sha: 97ea49401fa8626af5275f58726237874938ae03
+  retrieved: true
+- type: manifest
+  path: Admin-Dashboard/frontend/Dockerfile
+  blob_sha: 8bf369d6e020333ba9e5310147fa6f68b459f336
+  retrieved: true
+- type: manifest
+  path: Admin-Dashboard/frontend/package.json
+  blob_sha: 883958c8c9cf4a0219aa5b0975d8067bc89d4d62
+  retrieved: true
+- type: manifest
+  path: Agentic Shiksha Platform/Backend/Dockerfile
+  blob_sha: 26299c429aef38e8683857a80169d9c18bd94d31
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 3812861
+    Python: 3245359
+    JavaScript: 571707
+    HTML: 246878
+    CSS: 58378
+    Dockerfile: 6365
+    TeX: 3681
+    Mermaid: 3062
+- type: Git tree
+  status: captured
+  sha: a4eacbcad278298e82ee65910772bdd067ddb7a0
+  truncated: false
+- type: source_file
+  path: Admin-Dashboard/backend/admin_backend/app.py
+  blob_sha: 95bfa6f04bd2a5f9396b8985650b427147bdbf56
+  retrieved: true
+- type: source_file
+  path: Admin-Dashboard/backend/main.py
+  blob_sha: 5a90e11dcedf9dc22369b03f3ce004ccd6abe9c8
+  retrieved: true
+- type: source_file
+  path: Agentic Shiksha Platform/Backend/backend/app.py
+  blob_sha: bd5a0090610cdc58a5064a0f8250b13472c518fe
+  retrieved: true
+- type: source_file
+  path: Agentic Shiksha Platform/Backend/utils/tikzgeom/__main__.py
+  blob_sha: eb53e2f31b2f703ad32ef64b8a41faa3e7d18e08
+  retrieved: true

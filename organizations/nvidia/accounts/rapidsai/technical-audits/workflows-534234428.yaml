@@ -1,0 +1,67 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:06:25+00:00'
+evidence_fingerprint: 0f62a1eddf31c081b180eb17ce47ca88c18274073f6eabba40cd1a3cbc355e60
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/workflows
+  repository_id: 534234428
+  url: https://github.com/rapidsai/workflows
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T03:19:12Z'
+  stars: 6
+  readme_url: https://github.com/rapidsai/workflows/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3fdd8adfe0f8e3cce2bb5cedab028014ab04b7e6
+  manifest_paths: []
+  source_files_inspected:
+  - ci/cleanup_images.sh
+  repository_tree:
+    status: captured
+    sha: d1f1fcc937d1b35cc0fc6c3dbe632e0a33097eb3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains RAPIDS nightly build/test workflows.
+  why_used: This repository contains RAPIDS nightly build/test workflows.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci/cleanup_images.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/workflows/blob/main/README.md
+  path: README.md
+  blob_sha: 3fdd8adfe0f8e3cce2bb5cedab028014ab04b7e6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 1549
+- type: Git tree
+  status: captured
+  sha: d1f1fcc937d1b35cc0fc6c3dbe632e0a33097eb3
+  truncated: false
+- type: source_file
+  path: ci/cleanup_images.sh
+  blob_sha: a87f29ac38882bf340e158c9567c0fcf4e8c9e13
+  retrieved: true

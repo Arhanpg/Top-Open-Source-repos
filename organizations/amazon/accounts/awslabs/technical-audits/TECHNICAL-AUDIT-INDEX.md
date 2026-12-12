@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-12T03:11:45+00:00
+Updated: 2026-12-12T17:30:55+00:00
 
 ## Status counts
 
-- evidence_only: 134
+- evidence_only: 144
 
 ## Repository dossiers
 
@@ -110,6 +110,16 @@ Updated: 2026-12-12T03:11:45+00:00
 | amazon-lookout-for-vision-python-sdk-342347125 | evidence_only | [amazon-lookout-for-vision-python-sdk-342347125.md](amazon-lookout-for-vision-python-sdk-342347125.md) | [amazon-lookout-for-vision-python-sdk-342347125.yaml](amazon-lookout-for-vision-python-sdk-342347125.yaml) |
 | amazon-managed-blockchain-client-templates-169644569 | evidence_only | [amazon-managed-blockchain-client-templates-169644569.md](amazon-managed-blockchain-client-templates-169644569.md) | [amazon-managed-blockchain-client-templates-169644569.yaml](amazon-managed-blockchain-client-templates-169644569.yaml) |
 | amazon-mission-solutions-auth-server-1046397504 | evidence_only | [amazon-mission-solutions-auth-server-1046397504.md](amazon-mission-solutions-auth-server-1046397504.md) | [amazon-mission-solutions-auth-server-1046397504.yaml](amazon-mission-solutions-auth-server-1046397504.yaml) |
+| amazon-msk-config-detector-636274190 | evidence_only | [amazon-msk-config-detector-636274190.md](amazon-msk-config-detector-636274190.md) | [amazon-msk-config-detector-636274190.yaml](amazon-msk-config-detector-636274190.yaml) |
+| amazon-msk-data-generator-399592418 | evidence_only | [amazon-msk-data-generator-399592418.md](amazon-msk-data-generator-399592418.md) | [amazon-msk-data-generator-399592418.yaml](amazon-msk-data-generator-399592418.yaml) |
+| amazon-neptune-tools-121473558 | evidence_only | [amazon-neptune-tools-121473558.md](amazon-neptune-tools-121473558.md) | [amazon-neptune-tools-121473558.yaml](amazon-neptune-tools-121473558.yaml) |
+| amazon-personalize-optimizer-using-amazon-pinpoint-events-241503017 | evidence_only | [amazon-personalize-optimizer-using-amazon-pinpoint-events-241503017.md](amazon-personalize-optimizer-using-amazon-pinpoint-events-241503017.md) | [amazon-personalize-optimizer-using-amazon-pinpoint-events-241503017.yaml](amazon-personalize-optimizer-using-amazon-pinpoint-events-241503017.yaml) |
+| amazon-pinpoint-preference-center-311496520 | evidence_only | [amazon-pinpoint-preference-center-311496520.md](amazon-pinpoint-preference-center-311496520.md) | [amazon-pinpoint-preference-center-311496520.yaml](amazon-pinpoint-preference-center-311496520.yaml) |
+| amazon-qldb-driver-dotnet-235915371 | evidence_only | [amazon-qldb-driver-dotnet-235915371.md](amazon-qldb-driver-dotnet-235915371.md) | [amazon-qldb-driver-dotnet-235915371.yaml](amazon-qldb-driver-dotnet-235915371.yaml) |
+| amazon-qldb-driver-go-240100150 | evidence_only | [amazon-qldb-driver-go-240100150.md](amazon-qldb-driver-go-240100150.md) | [amazon-qldb-driver-go-240100150.yaml](amazon-qldb-driver-go-240100150.yaml) |
+| amazon-qldb-driver-java-215422483 | evidence_only | [amazon-qldb-driver-java-215422483.md](amazon-qldb-driver-java-215422483.md) | [amazon-qldb-driver-java-215422483.yaml](amazon-qldb-driver-java-215422483.yaml) |
+| amazon-qldb-driver-js-381142348 | evidence_only | [amazon-qldb-driver-js-381142348.md](amazon-qldb-driver-js-381142348.md) | [amazon-qldb-driver-js-381142348.yaml](amazon-qldb-driver-js-381142348.yaml) |
+| amazon-qldb-driver-nodejs-215408788 | evidence_only | [amazon-qldb-driver-nodejs-215408788.md](amazon-qldb-driver-nodejs-215408788.md) | [amazon-qldb-driver-nodejs-215408788.yaml](amazon-qldb-driver-nodejs-215408788.yaml) |
 | autocorrode-957787612 | evidence_only | [autocorrode-957787612.md](autocorrode-957787612.md) | [autocorrode-957787612.yaml](autocorrode-957787612.yaml) |
 | autohelix-1292818025 | evidence_only | [autohelix-1292818025.md](autohelix-1292818025.md) | [autohelix-1292818025.yaml](autohelix-1292818025.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |

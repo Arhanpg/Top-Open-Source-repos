@@ -1,0 +1,69 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:19:37+00:00'
+evidence_fingerprint: e1cf4172ee4808554328f4d4c5ad0da05cab22f60c6f55436d53c8aefd65afab
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-Landing-Zones
+  repository_id: 722211383
+  url: https://github.com/Azure/Azure-Landing-Zones
+  description: Azure Landing Zones documentation
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T12:49:28Z'
+  stars: 107
+  readme_url: https://github.com/Azure/Azure-Landing-Zones/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 891af1ee7e9a9ac36e4fa486d4ebdecab33d9087
+  manifest_paths:
+  - Makefile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 038b10d9ff5fb3f017e448d2a78b38d68b5754ab
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This site contains documentation for the Azure landing zone software:'
+  why_used: Azure Landing Zones documentation
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-Landing-Zones/blob/main/README.md
+  path: README.md
+  blob_sha: 891af1ee7e9a9ac36e4fa486d4ebdecab33d9087
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: fc37773e58098685e32a6aa3aad0970ee044d3af
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 44595
+    Makefile: 94
+- type: Git tree
+  status: captured
+  sha: 038b10d9ff5fb3f017e448d2a78b38d68b5754ab
+  truncated: false

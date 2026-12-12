@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:18:17+00:00'
+evidence_fingerprint: 8eaba0b41fb812b63e04e4ff49a47c12d14765931994a2989f08a6ca8b2255f8
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-photoalbum-example
+  repository_id: 76149755
+  url: https://github.com/GoogleCloudPlatform/appengine-photoalbum-example
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-03T11:56:05Z'
+  stars: 28
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-photoalbum-example/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a5e00d687dcec0fd623a9edced0acac388082fa6
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  repository_tree:
+    status: captured
+    sha: b4b01824f5f091c7cd3543c4400dba263b947ae8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Disclaimer: This is not an official Google product.'
+  why_used: 'Disclaimer: This is not an official Google product.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - google-cloud-core
+    - google-cloud-datastore
+    - google-cloud-storage
+    - google-cloud-translate
+    - google-cloud-vision
+    - pytz
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-photoalbum-example/blob/master/README.md
+  path: README.md
+  blob_sha: a5e00d687dcec0fd623a9edced0acac388082fa6
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 0149f331f586d9ceac14596cbdd176d92266d3db
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4724
+    HTML: 2429
+- type: Git tree
+  status: captured
+  sha: b4b01824f5f091c7cd3543c4400dba263b947ae8
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 0f17a911077beb5b9b1af1650a7d254a26078707
+  retrieved: true

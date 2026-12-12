@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:05:21+00:00'
+evidence_fingerprint: 421356c9c4c98f52ff9c7a2261b8a22b8977b76e7cfa80b927215c0f5dac0366
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-msk-config-detector
+  repository_id: 636274190
+  url: https://github.com/awslabs/amazon-msk-config-detector
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-14T20:24:52Z'
+  stars: 15
+  readme_url: https://github.com/awslabs/amazon-msk-config-detector/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7b7c7afdfba1207e26349ed0060143fd6db1fb26
+  manifest_paths: []
+  source_files_inspected:
+  - mskConfigDetector.py
+  repository_tree:
+    status: captured
+    sha: 67f67cdcf7d856c47e1cbc462a9a3b6a1f494cda
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: MSKConfigDetector is a tool that analyzes your Kafka cluster configuration and makes recommendations
+    based on the instance type, storage configuration and topic configuration. Using Amazon MSK best practices guideline,
+    the tool clearly indicates which configuration changes are necessary, taking into account factors such as instance
+    type, local storage, tiered storage, segment size and retention period of your Kafka cluster running with Amazon
+    Managed Streaming for Apache Kafka (MSK). Additionally, the tool can detect storage and partition imbalances
+    on your cluster, and provide specific recommendations for correcting these imbalances.
+  why_used: MSKConfigDetector is a tool that analyzes your Kafka cluster configuration and makes recommendations
+    based on the instance type, storage configuration and topic configuration. Using Amazon MSK best practices guideline,
+    the tool clearly indicates which configuration changes are necessary, taking into account factors such as instance
+    type, local storage, tiered storage, segment size and retention period of your Kafka cluster running with Amazon
+    Managed Streaming for Apache Kafka (MSK). Additionally, the tool can detect storage and partition imbalances
+    on your cluster, and provide specific recommendations for correcting these imbalances.
+  core_features:
+  - name: The tool detects the broker type (m5.xlarge..), number of brokers, storage mode (local, provisioned, tiered),
+      and the number of availability zones (AZs).
+    description: The tool detects the broker type (m5.xlarge..), number of brokers, storage mode (local, provisioned,
+      tiered), and the number of availability zones (AZs).
+    evidence:
+    - README.md#Current features
+  - name: Based on the instance type, the tool recommends an appropriate provisioned throughput configuration.
+    description: Based on the instance type, the tool recommends an appropriate provisioned throughput configuration.
+    evidence:
+    - README.md#Current features
+  - name: 'Provides the current configuration of the cluster and provides recommendations for the following configurations
+      based on the instance type and storage mode:'
+    description: 'Provides the current configuration of the cluster and provides recommendations for the following
+      configurations based on the instance type and storage mode:'
+    evidence:
+    - README.md#Current features
+  - name: num.io.threads
+    description: num.io.threads
+    evidence:
+    - README.md#Current features
+  - name: num.network.threads
+    description: num.network.threads
+    evidence:
+    - README.md#Current features
+  - name: remote.log.reader.threads
+    description: remote.log.reader.threads
+    evidence:
+    - README.md#Current features
+  - name: log.segment.bytes
+    description: log.segment.bytes
+    evidence:
+    - README.md#Current features
+  - name: num.replica.fetchers
+    description: num.replica.fetchers
+    evidence:
+    - README.md#Current features
+  - name: 'Provides the current topic configuration for each topic and provides recommendations for the following
+      configurations :'
+    description: 'Provides the current topic configuration for each topic and provides recommendations for the following
+      configurations :'
+    evidence:
+    - README.md#Current features
+  - name: replication factor
+    description: replication factor
+    evidence:
+    - README.md#Current features
+  - name: min.insync.replicas
+    description: min.insync.replicas
+    evidence:
+    - README.md#Current features
+  - name: segment.bytes
+    description: segment.bytes
+    evidence:
+    - README.md#Current features
+  - name: Provides recommended per broker partition count and current partition count per broker to identify any
+      partition imbalance.
+    description: Provides recommended per broker partition count and current partition count per broker to identify
+      any partition imbalance.
+    evidence:
+    - README.md#Current features
+  - name: Provides information about the disk usage per broker to identify any disk usage imbalance.
+    description: Provides information about the disk usage per broker to identify any disk usage imbalance.
+    evidence:
+    - README.md#Current features
+  - name: This tool is designed to work with Amazon MSK **provisioned** clusters and supports **PlainText** and
+      **SASL/SCRAM** authentication.
+    description: This tool is designed to work with Amazon MSK **provisioned** clusters and supports **PlainText**
+      and **SASL/SCRAM** authentication.
+    evidence:
+    - README.md#Current features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mskConfigDetector.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-msk-config-detector/blob/main/README.md
+  path: README.md
+  blob_sha: 7b7c7afdfba1207e26349ed0060143fd6db1fb26
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 21132
+- type: Git tree
+  status: captured
+  sha: 67f67cdcf7d856c47e1cbc462a9a3b6a1f494cda
+  truncated: false
+- type: source_file
+  path: mskConfigDetector.py
+  blob_sha: 3598001c88fe2028f71a86cc9a0e28c17a39a26b
+  retrieved: true

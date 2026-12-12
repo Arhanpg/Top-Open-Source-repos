@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-12T03:11:52+00:00
+Updated: 2026-12-12T17:30:51+00:00
 
 ## Status counts
 
-- evidence_only: 171
+- evidence_only: 181
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -180,6 +180,16 @@ Updated: 2026-12-12T03:11:52+00:00
 | aws-elemental-mediaconnect-user-guide-168238621 | evidence_only | [aws-elemental-mediaconnect-user-guide-168238621.md](aws-elemental-mediaconnect-user-guide-168238621.md) | [aws-elemental-mediaconnect-user-guide-168238621.yaml](aws-elemental-mediaconnect-user-guide-168238621.yaml) |
 | aws-elemental-mediaconvert-user-guide-118490092 | evidence_only | [aws-elemental-mediaconvert-user-guide-118490092.md](aws-elemental-mediaconvert-user-guide-118490092.md) | [aws-elemental-mediaconvert-user-guide-118490092.yaml](aws-elemental-mediaconvert-user-guide-118490092.yaml) |
 | aws-elemental-medialive-user-guide-120348783 | evidence_only | [aws-elemental-medialive-user-guide-120348783.md](aws-elemental-medialive-user-guide-120348783.md) | [aws-elemental-medialive-user-guide-120348783.yaml](aws-elemental-medialive-user-guide-120348783.yaml) |
+| aws-elemental-mediapackage-user-guide-119572570 | evidence_only | [aws-elemental-mediapackage-user-guide-119572570.md](aws-elemental-mediapackage-user-guide-119572570.md) | [aws-elemental-mediapackage-user-guide-119572570.yaml](aws-elemental-mediapackage-user-guide-119572570.yaml) |
+| aws-elemental-mediastore-user-guide-118681362 | evidence_only | [aws-elemental-mediastore-user-guide-118681362.md](aws-elemental-mediastore-user-guide-118681362.md) | [aws-elemental-mediastore-user-guide-118681362.yaml](aws-elemental-mediastore-user-guide-118681362.yaml) |
+| aws-elemental-mediatailor-user-guide-119906653 | evidence_only | [aws-elemental-mediatailor-user-guide-119906653.md](aws-elemental-mediatailor-user-guide-119906653.md) | [aws-elemental-mediatailor-user-guide-119906653.yaml](aws-elemental-mediatailor-user-guide-119906653.yaml) |
+| aws-encryption-sdk-docs-110870783 | evidence_only | [aws-encryption-sdk-docs-110870783.md](aws-encryption-sdk-docs-110870783.md) | [aws-encryption-sdk-docs-110870783.yaml](aws-encryption-sdk-docs-110870783.yaml) |
+| aws-example-apps-90418951 | evidence_only | [aws-example-apps-90418951.md](aws-example-apps-90418951.md) | [aws-example-apps-90418951.yaml](aws-example-apps-90418951.yaml) |
+| aws-freertos-docs-133549681 | evidence_only | [aws-freertos-docs-133549681.md](aws-freertos-docs-133549681.md) | [aws-freertos-docs-133549681.yaml](aws-freertos-docs-133549681.yaml) |
+| aws-global-accelerator-dev-guide-171744054 | evidence_only | [aws-global-accelerator-dev-guide-171744054.md](aws-global-accelerator-dev-guide-171744054.md) | [aws-global-accelerator-dev-guide-171744054.yaml](aws-global-accelerator-dev-guide-171744054.yaml) |
+| aws-glue-developer-guide-114794229 | evidence_only | [aws-glue-developer-guide-114794229.md](aws-glue-developer-guide-114794229.md) | [aws-glue-developer-guide-114794229.yaml](aws-glue-developer-guide-114794229.yaml) |
+| aws-glue-user-guide-298687759 | evidence_only | [aws-glue-user-guide-298687759.md](aws-glue-user-guide-298687759.md) | [aws-glue-user-guide-298687759.yaml](aws-glue-user-guide-298687759.yaml) |
+| aws-go-developer-guide-66958678 | evidence_only | [aws-go-developer-guide-66958678.md](aws-go-developer-guide-66958678.md) | [aws-go-developer-guide-66958678.yaml](aws-go-developer-guide-66958678.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

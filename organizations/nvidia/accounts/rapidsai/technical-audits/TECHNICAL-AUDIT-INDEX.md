@@ -1,10 +1,10 @@
 # Technical audits — rapidsai
 
-Updated: 2026-12-12T03:11:56+00:00
+Updated: 2026-12-12T17:30:59+00:00
 
 ## Status counts
 
-- evidence_only: 127
+- evidence_only: 131
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -140,3 +140,7 @@ Updated: 2026-12-12T03:11:56+00:00
 | velox-963963822 | evidence_only | [velox-963963822.md](velox-963963822.md) | [velox-963963822.yaml](velox-963963822.yaml) |
 | velox-testing-1024489913 | evidence_only | [velox-testing-1024489913.md](velox-testing-1024489913.md) | [velox-testing-1024489913.yaml](velox-testing-1024489913.yaml) |
 | wholegraph-483301328 | evidence_only | [wholegraph-483301328.md](wholegraph-483301328.md) | [wholegraph-483301328.yaml](wholegraph-483301328.yaml) |
+| workflows-534234428 | evidence_only | [workflows-534234428.md](workflows-534234428.md) | [workflows-534234428.yaml](workflows-534234428.yaml) |
+| xgboost-156279925 | evidence_only | [xgboost-156279925.md](xgboost-156279925.md) | [xgboost-156279925.yaml](xgboost-156279925.yaml) |
+| xgboost-conda-187692776 | evidence_only | [xgboost-conda-187692776.md](xgboost-conda-187692776.md) | [xgboost-conda-187692776.yaml](xgboost-conda-187692776.yaml) |
+| xgboost-feedstock-659443745 | evidence_only | [xgboost-feedstock-659443745.md](xgboost-feedstock-659443745.md) | [xgboost-feedstock-659443745.yaml](xgboost-feedstock-659443745.yaml) |

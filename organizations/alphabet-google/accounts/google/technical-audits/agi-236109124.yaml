@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:12:42+00:00'
+evidence_fingerprint: e09204060f1f1f1711b34d5c7afc028d1ef708304173938bac2d32dc514f9724
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/agi
+  repository_id: 236109124
+  url: https://github.com/google/agi
+  description: Android GPU Inspector
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-13T19:32:30Z'
+  stars: 1082
+  readme_url: https://github.com/google/agi/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 75661fdf8e86102399f392bafb8dbe46b270f533
+  manifest_paths:
+  - requirements.txt
+  - gapil/langsvr/vscode/package.json
+  - tools/build/python/requirements.txt
+  source_files_inspected:
+  - cmd/agi/main.go
+  - cmd/apic/main.go
+  - cmd/benchmark/main.go
+  - cmd/device-info/main.cpp
+  repository_tree:
+    status: captured
+    sha: de586f9f05191dc2488f9581f27a519e7636c58f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Visit gpuinspector.dev for information about Android GPU Inspector.
+  why_used: Android GPU Inspector
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Java
+    - C++
+    - Starlark
+    - Python
+    - HTML
+    - NASL
+    - C
+    - Shell
+    - Batchfile
+    - GLSL
+    - Objective-C++
+    - Smarty
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - astroid
+    - attrs
+    - dill
+    - exceptiongroup
+    - flake8
+    - iniconfig
+    - isort
+    - lazy-object-proxy
+    - mccabe
+    - mypy
+    - mypy-extensions
+    - packaging
+    - platformdirs
+    - pluggy
+    - pycodestyle
+    - pyflakes
+    - pylint
+    - pytest
+    - setuptools
+    - tomli
+    - typing-extensions
+    - vscode-languageclient
+    - wrapt
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/agi/main.go, cmd/apic/main.go,
+    cmd/benchmark/main.go, cmd/device-info/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/agi/blob/main/README.md
+  path: README.md
+  blob_sha: 75661fdf8e86102399f392bafb8dbe46b270f533
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 7a3294e065c5e2cb1c308811cde685e822bdee2d
+  retrieved: true
+- type: manifest
+  path: gapil/langsvr/vscode/package.json
+  blob_sha: 48cb76b7b1bb6e72bd6065fd1ae8f9f455ecf866
+  retrieved: true
+- type: manifest
+  path: tools/build/python/requirements.txt
+  blob_sha: 4494cbf5b0b1d84d5a70703dcf9a9c9b0928d07a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 5740674
+    Java: 2457787
+    C++: 1389687
+    Starlark: 492630
+    Python: 350627
+    HTML: 122631
+    NASL: 46254
+    C: 43530
+    Shell: 38445
+    Batchfile: 12642
+    GLSL: 11134
+    Objective-C++: 3911
+    Smarty: 3202
+    JavaScript: 2171
+- type: Git tree
+  status: captured
+  sha: de586f9f05191dc2488f9581f27a519e7636c58f
+  truncated: false
+- type: source_file
+  path: cmd/agi/main.go
+  blob_sha: a351e026769bbb0f7124c7b5150ad6d5070e6501
+  retrieved: true
+- type: source_file
+  path: cmd/apic/main.go
+  blob_sha: ca292f3cf772c0277d5f2a21f8641c08e5e1a87f
+  retrieved: true
+- type: source_file
+  path: cmd/benchmark/main.go
+  blob_sha: 6c1c7c192b58b96e77fa377734a907011b510f6d
+  retrieved: true
+- type: source_file
+  path: cmd/device-info/main.cpp
+  blob_sha: c89aefdaac9ffb51163136504bba9b3e55e266ce
+  retrieved: true

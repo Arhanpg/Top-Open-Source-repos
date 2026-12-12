@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:26:33+00:00'
+evidence_fingerprint: e40558826fb467083e53e21cdcf8d8ce8fa4f252078b0f90ad23e09e4549d744
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/ca-map
+  repository_id: 1130027944
+  url: https://github.com/amazon-science/ca-map
+  description: 'Code to support the publication entitled "Context-aware Multi-Property Antibody Predictor: a Novel
+    Framework Integrating Text and Protein Language Models"'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-14T18:36:47Z'
+  stars: 7
+  readme_url: https://github.com/amazon-science/ca-map/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1915312404da1dd83910b65dbf22d1ddde949e54
+  manifest_paths: []
+  source_files_inspected:
+  - dataset.py
+  - datasetDevProp.py
+  - inference_exp/inference_exp8.py
+  - model_mamba.py
+  repository_tree:
+    status: captured
+    sha: 9b48a46cfd86de6711e6baaed5b4c93f685a4e13
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains code to support the publication entitled "Context-aware Multi-Property Antibody
+    Predictor: a Novel Framework Integrating Text and Protein Language Models". The acronym of this repository stands
+    for CA-MAP: Context-aware Multi-Property Antibody Predictor'
+  why_used: 'Code to support the publication entitled "Context-aware Multi-Property Antibody Predictor: a Novel
+    Framework Integrating Text and Protein Language Models"'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dataset.py, datasetDevProp.py,
+    inference_exp/inference_exp8.py, model_mamba.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/ca-map/blob/main/README.md
+  path: README.md
+  blob_sha: 1915312404da1dd83910b65dbf22d1ddde949e54
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 87885
+- type: Git tree
+  status: captured
+  sha: 9b48a46cfd86de6711e6baaed5b4c93f685a4e13
+  truncated: false
+- type: source_file
+  path: dataset.py
+  blob_sha: 4c53ae8b6a46f0c6f02b013b143d2a78a7d5cd4e
+  retrieved: true
+- type: source_file
+  path: datasetDevProp.py
+  blob_sha: 3f7db17af2a09e780ec8460410ba3e0a548f0bc7
+  retrieved: true
+- type: source_file
+  path: inference_exp/inference_exp8.py
+  blob_sha: 275a5e1d0db1709e6f5cbc112bf554fc0040a387
+  retrieved: true
+- type: source_file
+  path: model_mamba.py
+  blob_sha: c3f89ba8c93a6b9b5b90e37c938d130d33d69cdb
+  retrieved: true

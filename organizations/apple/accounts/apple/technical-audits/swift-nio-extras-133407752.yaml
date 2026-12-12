@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:24:49+00:00'
+evidence_fingerprint: 952bfb7acf7ab07d908ec40bc1eb07147c9821f5f28f9788b064467c3c629787
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-nio-extras
+  repository_id: 133407752
+  url: https://github.com/apple/swift-nio-extras
+  description: Useful code around SwiftNIO.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T16:36:45Z'
+  stars: 251
+  readme_url: https://github.com/apple/swift-nio-extras/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f4c3d42b2b0cba2b8cd47ddd4b9897d456e783fc
+  manifest_paths: []
+  source_files_inspected:
+  - dev/vendor-zlib.sh
+  - Package.swift
+  - Sources/CNIOExtrasZlib/adler32.c
+  - Sources/CNIOExtrasZlib/crc32.c
+  repository_tree:
+    status: captured
+    sha: 9b6cf1f1c89fcb45b2ef8a42079f4f1da4aa0414
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NIOExtras is a good place for code that is related to NIO but not core. It can also be used to incubate
+    APIs for tasks that are possible with core-NIO but are cumbersome today.
+  why_used: Useful code around SwiftNIO.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dev/vendor-zlib.sh,
+    Package.swift, Sources/CNIOExtrasZlib/adler32.c, Sources/CNIOExtrasZlib/crc32.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-nio-extras/blob/main/README.md
+  path: README.md
+  blob_sha: f4c3d42b2b0cba2b8cd47ddd4b9897d456e783fc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 1161056
+    C: 1032084
+    Shell: 7178
+- type: Git tree
+  status: captured
+  sha: 9b6cf1f1c89fcb45b2ef8a42079f4f1da4aa0414
+  truncated: false
+- type: source_file
+  path: dev/vendor-zlib.sh
+  blob_sha: ca83384a3bf3a319d5effe2e01b7b6cff4f4dae6
+  retrieved: true
+- type: source_file
+  path: Package.swift
+  blob_sha: a90bc6d27cef40f54edf88a9718b0aed29c6bf2c
+  retrieved: true
+- type: source_file
+  path: Sources/CNIOExtrasZlib/adler32.c
+  blob_sha: 8612246bb0bd695cf3dc441383a2941bd9e0a971
+  retrieved: true
+- type: source_file
+  path: Sources/CNIOExtrasZlib/crc32.c
+  blob_sha: 2a91584a60276f3958625fc3955cea1fbf228ece
+  retrieved: true

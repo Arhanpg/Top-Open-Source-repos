@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:22:25+00:00'
+evidence_fingerprint: 1afe2ce2b4daf1bc3ab9756e9ff128e621403372f32054aba09a9304556944be
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/eShop
+  repository_id: 706944893
+  url: https://github.com/dotnet/eShop
+  description: A reference .NET application implementing an eCommerce site
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T21:59:26Z'
+  stars: 11059
+  readme_url: https://github.com/dotnet/eShop/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 40951b6add05ceb11db099cd2f985e6d2ee91298
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/Basket.API/Extensions/Extensions.cs
+  - src/Basket.API/Extensions/ServerCallContextIdentityExtensions.cs
+  - src/Basket.API/GlobalUsings.cs
+  - src/Basket.API/Grpc/BasketService.cs
+  repository_tree:
+    status: captured
+    sha: 4e827fef7504ba4f6a17770899c9a03fa7e272ec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A reference .NET application implementing an e-commerce website using a services-based architecture with
+    Aspire.
+  why_used: A reference .NET application implementing an eCommerce site
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - CSS
+    - HTML
+    - JavaScript
+    - TypeScript
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@playwright/test'
+    - '@types/node'
+    - dotenv
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Basket.API/Extensions/Extensions.cs,
+    src/Basket.API/Extensions/ServerCallContextIdentityExtensions.cs, src/Basket.API/GlobalUsings.cs, src/Basket.API/Grpc/BasketService.cs'
+  setup_and_usage:
+  - 'Getting Started: This version of eShop is based on .NET 11.'
+  - 'Getting Started: Previous eShop versions:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/eShop/blob/main/README.md
+  path: README.md
+  blob_sha: 40951b6add05ceb11db099cd2f985e6d2ee91298
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: f1214e4517a58700c98f440bdf056e893b5f210a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 838680
+    CSS: 133362
+    HTML: 102684
+    JavaScript: 44608
+    TypeScript: 7929
+    PowerShell: 3563
+- type: Git tree
+  status: captured
+  sha: 4e827fef7504ba4f6a17770899c9a03fa7e272ec
+  truncated: false
+- type: source_file
+  path: src/Basket.API/Extensions/Extensions.cs
+  blob_sha: da178834772be980a756e51dc7d58b66f2191856
+  retrieved: true
+- type: source_file
+  path: src/Basket.API/Extensions/ServerCallContextIdentityExtensions.cs
+  blob_sha: bcebda3dbd32f70055a6c8261e145fc870aa51cc
+  retrieved: true
+- type: source_file
+  path: src/Basket.API/GlobalUsings.cs
+  blob_sha: 6631d191a389324a0cdc6ab4ae57f71ccaa27277
+  retrieved: true
+- type: source_file
+  path: src/Basket.API/Grpc/BasketService.cs
+  blob_sha: 3f1deda6764d1342620e3cb47d5ee04404555c6a
+  retrieved: true

@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:11:05+00:00'
+evidence_fingerprint: ada534bbfc024bcf741267ac9e58b71edb5979e639f55822e8a7e8bfde04dce5
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/decdk
+  repository_id: 449346854
+  url: https://github.com/cdklabs/decdk
+  description: Define AWS CDK applications declaratively
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-04T00:19:48Z'
+  stars: 61
+  readme_url: https://github.com/cdklabs/decdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 34bf022bbe81812c0b3eba194f6a36ecf583124c
+  manifest_paths:
+  - package.json
+  - test/schema/fixture/package.json
+  source_files_inspected:
+  - src/error-handling/index.ts
+  - src/evaluate/index.ts
+  - src/index.ts
+  - src/parser/template/index.ts
+  repository_tree:
+    status: captured
+    sha: b3260bcbd195aa397e9726dd67a3c6f8ae67e16c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Define AWS CDK applications declaratively.
+  why_used: Define AWS CDK applications declaratively
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/fs-extra'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/semver'
+    - '@types/yaml'
+    - '@types/yargs'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - cdklabs-projen-project-types
+    - chalk
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - expect
+    - fast-check
+    - fs-extra
+    - jsii
+    - jsii-reflect
+    - jsonschema
+    - mocha
+    - mocha-expect-snapshot
+    - nyc
+    - prettier
+    - projen
+    - semver
+    - ts-node
+    - typescript
+    - yaml
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/error-handling/index.ts,
+    src/evaluate/index.ts, src/index.ts, src/parser/template/index.ts'
+  setup_and_usage:
+  - 'Getting Started: Install the AWS CDK CLI and the decdk tool:'
+  - 'Getting Started: npm i -g aws-cdk decdk'
+  - 'Getting Started: This is optional (but highly recommended): You can use decdk-schema to generate a JSON schema
+    and use it for IDE'
+  - 'Getting Started: completion and validation:'
+  - 'Getting Started: decdk-schema > cdk.schema.json'
+  - 'Getting Started: Okay, we are ready to begin with a simple example. Create a file called hello.json:'
+  - 'Getting Started: "$schema": "./cdk.schema.json",'
+  - 'Getting Started: "Type": "aws-cdk-lib.aws_sqs.Queue",'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/decdk/blob/main/README.md
+  path: README.md
+  blob_sha: 34bf022bbe81812c0b3eba194f6a36ecf583124c
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 8a6dfe2644b0646335769323f3dfe1f975676f22
+  retrieved: true
+- type: manifest
+  path: test/schema/fixture/package.json
+  blob_sha: 9ad19513ce63b61789d7be434c6c71a17ef3db7c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 342304
+    Shell: 260
+    JavaScript: 157
+- type: Git tree
+  status: captured
+  sha: b3260bcbd195aa397e9726dd67a3c6f8ae67e16c
+  truncated: false
+- type: source_file
+  path: src/error-handling/index.ts
+  blob_sha: 0ec7e4db878aa6048041485d96883fdd910903e4
+  retrieved: true
+- type: source_file
+  path: src/evaluate/index.ts
+  blob_sha: a678ef89de0723fe19b1ca5b9bc2272ec06fb0c3
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: 18f2e1443adebe8315a6a15859fdd3dabe2d7b8c
+  retrieved: true
+- type: source_file
+  path: src/parser/template/index.ts
+  blob_sha: 550fa0b2590c9647842b085f9c724e523e2254a6
+  retrieved: true

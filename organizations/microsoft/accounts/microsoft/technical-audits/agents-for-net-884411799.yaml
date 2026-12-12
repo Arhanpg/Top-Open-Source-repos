@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:30:33+00:00'
+evidence_fingerprint: f4b11c6b005374e77403a950fcc8ed747d89f9d1bca3d4f90b9be819a9039269
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Agents-for-net
+  repository_id: 884411799
+  url: https://github.com/microsoft/Agents-for-net
+  description: This repository is for active development of the Microsoft 365 Agent SDK components for .NET
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T15:58:07Z'
+  stars: 187
+  readme_url: https://github.com/microsoft/Agents-for-net/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9f222e834b61f3d4e6c9e965615612b8e454d87d
+  manifest_paths: []
+  source_files_inspected:
+  - src/libraries/Authentication/Authentication.EntraAuthSidecar/AssemblyInfo.cs
+  - src/libraries/Authentication/Authentication.EntraAuthSidecar/HealthChecks/SidecarHealthCheck.cs
+  - src/libraries/Authentication/Authentication.EntraAuthSidecar/HealthChecks/SidecarHealthCheckBuilderExtensions.cs
+  - src/libraries/Authentication/Authentication.EntraAuthSidecar/HealthChecks/SidecarStartupHealthCheck.cs
+  repository_tree:
+    status: captured
+    sha: 2c7c44508ab10e100133fe375ac41d25ab86732d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Microsoft 365 Agent SDK simplifies building full stack, multichannel, trusted agents for platforms
+    including M365, Teams, Copilot Studio, and Webchat. We also offer integrations with 3rd parties such as Facebook
+    Messenger, Slack, or Twilio. The SDK provides developers with the building blocks to create agents that handle
+    user interactions, orchestrate requests, reason responses, and collaborate with other agents.
+  why_used: This repository is for active development of the Microsoft 365 Agent SDK components for .NET
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    - HTML
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/libraries/Authentication/Authentication.EntraAuthSidecar/AssemblyInfo.cs,
+    src/libraries/Authentication/Authentication.EntraAuthSidecar/HealthChecks/SidecarHealthCheck.cs, src/libraries/Authentication/Authentication.EntraAuthSidecar/HealthChecks/SidecarHealthCheckBuilderExtensions.cs,
+    src/libraries/Authentication/Authentication.EntraAuthSidecar/HealthChecks/SidecarStartupHealthCheck.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Agents-for-net/blob/main/README.md
+  path: README.md
+  blob_sha: 9f222e834b61f3d4e6c9e965615612b8e454d87d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 11569814
+    Shell: 32580
+    HTML: 24559
+    PowerShell: 2682
+- type: Git tree
+  status: captured
+  sha: 2c7c44508ab10e100133fe375ac41d25ab86732d
+  truncated: false
+- type: source_file
+  path: src/libraries/Authentication/Authentication.EntraAuthSidecar/AssemblyInfo.cs
+  blob_sha: 73667bce81e3ef190403895c7c8e722ec6b43875
+  retrieved: true
+- type: source_file
+  path: src/libraries/Authentication/Authentication.EntraAuthSidecar/HealthChecks/SidecarHealthCheck.cs
+  blob_sha: 7c13fd151085765609b7b07edb0d2f6ee018d20c
+  retrieved: true
+- type: source_file
+  path: src/libraries/Authentication/Authentication.EntraAuthSidecar/HealthChecks/SidecarHealthCheckBuilderExtensions.cs
+  blob_sha: 612a9bac0e74540a2c04afe36d8f93c055af6856
+  retrieved: true
+- type: source_file
+  path: src/libraries/Authentication/Authentication.EntraAuthSidecar/HealthChecks/SidecarStartupHealthCheck.cs
+  blob_sha: ed61108e488264097eb38605709e49c302cde0d3
+  retrieved: true

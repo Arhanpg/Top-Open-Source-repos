@@ -1,0 +1,159 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:24:10+00:00'
+evidence_fingerprint: 35764386f6515af162055af2882ade209a7be3a3d8a77cc956a380a74a31e72b
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-iam-identity-center
+  repository_id: 659412747
+  url: https://github.com/aws-ia/terraform-aws-iam-identity-center
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-10T15:43:59Z'
+  stars: 88
+  readme_url: https://github.com/aws-ia/terraform-aws-iam-identity-center/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 12ff1ef96100c54b16d51de19ff55e31377659a9
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  source_files_inspected:
+  - .config/functional_tests/post-entrypoint-helpers.sh
+  - .config/functional_tests/pre-entrypoint-helpers.sh
+  - .config/static_tests/post-entrypoint-helpers.sh
+  - .config/static_tests/pre-entrypoint-helpers.sh
+  repository_tree:
+    status: captured
+    sha: bb482adb8be7ddc6c33bf3976539c5bc7c9a414f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'hcl sso_groups = { Admin : { group_name = "Admin" group_description = "Admin IAM Identity Center Group"
+    }, }'
+  why_used: 'hcl sso_groups = { Admin : { group_name = "Admin" group_description = "Admin IAM Identity Center Group"
+    }, }'
+  core_features:
+  - name: Dynamic User Creation
+    description: Dynamic User Creation
+    evidence:
+    - README.md#Features
+  - name: Dynamic Group Creation
+    description: Dynamic Group Creation
+    evidence:
+    - README.md#Features
+  - name: Dynamic Group Membership Creation
+    description: Dynamic Group Membership Creation
+    evidence:
+    - README.md#Features
+  - name: Dynamic Permission Set Creation
+    description: Dynamic Permission Set Creation
+    evidence:
+    - README.md#Features
+  - name: Dynamic Account Assignment Creation
+    description: Dynamic Account Assignment Creation
+    evidence:
+    - README.md#Features
+  - name: Dynamic Reference of Existing Users
+    description: Dynamic Reference of Existing Users
+    evidence:
+    - README.md#Features
+  - name: Dynamic Reference of Existing Groups
+    description: Dynamic Reference of Existing Groups
+    evidence:
+    - README.md#Features
+  - name: AWS Managed Policy Support
+    description: AWS Managed Policy Support
+    evidence:
+    - README.md#Features
+  - name: Customer Managed Policy Support
+    description: Customer Managed Policy Support
+    evidence:
+    - README.md#Features
+  - name: Dynamic Application Creation (with Portal Options, Users and Groups assignments and Assignments Access
+      Scopes configuration)
+    description: Dynamic Application Creation (with Portal Options, Users and Groups assignments and Assignments
+      Access Scopes configuration)
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .config/functional_tests/post-entrypoint-helpers.sh,
+    .config/functional_tests/pre-entrypoint-helpers.sh, .config/static_tests/post-entrypoint-helpers.sh, .config/static_tests/pre-entrypoint-helpers.sh'
+  setup_and_usage:
+  - 'Basic Usage - Create Users and Groups with AWS Managed Policies: // This is a template file for a basic deployment.'
+  - 'Basic Usage - Create Users and Groups with AWS Managed Policies: // Modify the parameters below with actual
+    values'
+  - 'Basic Usage - Create Users and Groups with AWS Managed Policies: module "aws-iam-identity-center" {'
+  - 'Basic Usage - Create Users and Groups with AWS Managed Policies: source = "aws-ia/iam-identity-center/aws"'
+  - 'Basic Usage - Create Users and Groups with AWS Managed Policies: // Create desired GROUPS in IAM Identity Center'
+  - 'Basic Usage - Create Users and Groups with AWS Managed Policies: group_description = "Admin IAM Identity Center
+    Group"'
+  - 'Basic Usage - Create Users and Groups with AWS Managed Policies: group_description = "Dev IAM Identity Center
+    Group"'
+  - 'Basic Usage - Create Users and Groups with AWS Managed Policies: group_description = "QA IAM Identity Center
+    Group"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-iam-identity-center/blob/main/README.md
+  path: README.md
+  blob_sha: 12ff1ef96100c54b16d51de19ff55e31377659a9
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: f3d5a48fdb118812448266d88bb4ab9dfd78246c
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 65b750142539770f9ed874376849368441677f7e
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: 11e2da9f832797db275356d29ba03caf08c12eda
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 40498
+    Shell: 9861
+    Dockerfile: 1974
+- type: Git tree
+  status: captured
+  sha: bb482adb8be7ddc6c33bf3976539c5bc7c9a414f
+  truncated: false
+- type: source_file
+  path: .config/functional_tests/post-entrypoint-helpers.sh
+  blob_sha: 9ed42cda12113736d813154c03be510d418806cf
+  retrieved: true
+- type: source_file
+  path: .config/functional_tests/pre-entrypoint-helpers.sh
+  blob_sha: 944bb220d0a8e092b5424bccee79209489e8a0b4
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/post-entrypoint-helpers.sh
+  blob_sha: 25fbae1aa44f0e84ef79b958b3e5a8f9dd55800b
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/pre-entrypoint-helpers.sh
+  blob_sha: d24d7a6d08f7a444e1488c8e26a60f6356a7d3cc
+  retrieved: true

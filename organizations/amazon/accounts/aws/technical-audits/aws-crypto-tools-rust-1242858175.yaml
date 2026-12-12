@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:07:39+00:00'
+evidence_fingerprint: b0639fc8f5d5d0e96985900d5ebba08e5de7590e2648eebbb85d675fef7ad471
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-crypto-tools-rust
+  repository_id: 1242858175
+  url: https://github.com/aws/aws-crypto-tools-rust
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T08:20:48Z'
+  stars: 0
+  readme_url: https://github.com/aws/aws-crypto-tools-rust/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 89cf1d5e6a77340061ace31566097c5a9d7fce83
+  manifest_paths:
+  - esdk/Cargo.toml
+  - esdk/Makefile
+  - mpl/Cargo.toml
+  - prim/Cargo.toml
+  - prim/Makefile
+  - xtask/Cargo.toml
+  source_files_inspected:
+  - esdk/performance-tests/src/main.rs
+  - esdk/shims/aws-esdk-cpp/src/lib.rs
+  - esdk/shims/aws-esdk-cpp/test-server/src/lib.rs
+  - esdk/shims/aws-esdk-cpp/test-server/src/main.rs
+  repository_tree:
+    status: captured
+    sha: 603bcbca09014641c53010a9c7f00c412d6a8f06
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '📣 Note: This repository contains all projects supported in Rust by the @aws/aws-crypto-tools team.'
+  why_used: '📣 Note: This repository contains all projects supported in Rust by the @aws/aws-crypto-tools team.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - C++
+    - Python
+    - Makefile
+    - Shell
+    - CMake
+    frameworks_and_libraries: []
+    dependencies:
+    - async-trait
+    - aws-config
+    - aws-crypto-mpl
+    - aws-lc-rs
+    - aws-mpl-primitives
+    - aws-sdk-dynamodb
+    - aws-sdk-kms
+    - aws-smithy-http-client
+    - aws-smithy-runtime-api
+    - aws-smithy-types
+    - aws-types
+    - base64
+    - lru
+    - pem
+    - rand
+    - serde
+    - time
+    - tokio
+    - toml
+    - uuid
+    - zeroize
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: esdk/performance-tests/src/main.rs,
+    esdk/shims/aws-esdk-cpp/src/lib.rs, esdk/shims/aws-esdk-cpp/test-server/src/lib.rs, esdk/shims/aws-esdk-cpp/test-server/src/main.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Security: If you discover a potential security issue in this project'
+  - 'Security: we ask that you notify AWS/Amazon Security via our'
+  - 'Security: vulnerability reporting page.'
+  - 'Security: Please **do not** create a public GitHub issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-crypto-tools-rust/blob/main/README.md
+  path: README.md
+  blob_sha: 89cf1d5e6a77340061ace31566097c5a9d7fce83
+  retrieved: true
+- type: manifest
+  path: esdk/Cargo.toml
+  blob_sha: fb25057bf2d1c35221f233aa82d8b1c955097f88
+  retrieved: true
+- type: manifest
+  path: esdk/Makefile
+  blob_sha: 5a318cb6e5611b199b3a2a837c402f49afeabbf0
+  retrieved: true
+- type: manifest
+  path: mpl/Cargo.toml
+  blob_sha: 11522a8865dbc76ab25b83c4cebaffe33ff58fec
+  retrieved: true
+- type: manifest
+  path: prim/Cargo.toml
+  blob_sha: 53a6390f4670404ce979f6d7e866f07bd3a0806f
+  retrieved: true
+- type: manifest
+  path: prim/Makefile
+  blob_sha: 5ed48c993fd671d5565d4dc75cfed327ab781a0d
+  retrieved: true
+- type: manifest
+  path: xtask/Cargo.toml
+  blob_sha: b1610821a3742b9fdea0076679a1484150bcfc4d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 3057889
+    C++: 256354
+    Python: 89105
+    Makefile: 28821
+    Shell: 3723
+    CMake: 3403
+- type: Git tree
+  status: captured
+  sha: 603bcbca09014641c53010a9c7f00c412d6a8f06
+  truncated: false
+- type: source_file
+  path: esdk/performance-tests/src/main.rs
+  blob_sha: a19d0cffa6444cec82b868aae7b8909bb5619a18
+  retrieved: true
+- type: source_file
+  path: esdk/shims/aws-esdk-cpp/src/lib.rs
+  blob_sha: 2dc587ed959d1d7938526a690f4a9cc8f5029854
+  retrieved: true
+- type: source_file
+  path: esdk/shims/aws-esdk-cpp/test-server/src/lib.rs
+  blob_sha: befd816f09c27efaea1cc36d37d18360e325a466
+  retrieved: true
+- type: source_file
+  path: esdk/shims/aws-esdk-cpp/test-server/src/main.rs
+  blob_sha: 20ec0fc85301a50dda0d186124af948af48f6a77
+  retrieved: true

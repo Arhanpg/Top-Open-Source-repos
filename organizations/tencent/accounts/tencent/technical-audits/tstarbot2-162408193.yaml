@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:28:41+00:00'
+evidence_fingerprint: 08280d3924d658aea5438e84e04279b7fd2ff86f20e5cf88eef23d8f01e3950a
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/TStarBot2
+  repository_id: 162408193
+  url: https://github.com/Tencent/TStarBot2
+  description: null
+  default_branch: dev-open
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-06-25T00:19:51Z'
+  stars: 45
+  readme_url: https://github.com/Tencent/TStarBot2/blob/dev-open/README.md
+  readme_path: README.md
+  readme_sha: eb1febed0fe7137f322ea5c29b10cf37167ddd3c
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - setup.py
+  - tstarbot/act/act_mgr.py
+  repository_tree:
+    status: captured
+    sha: ed80283ffe43e4f57f77bdde48e07d4d11edc7d8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A rule-based Star Craft II bot. Compatible with pysc2.agents.
+  why_used: A rule-based Star Craft II bot. Compatible with pysc2.agents.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: setup.py, tstarbot/__init__.py,
+    tstarbot/act/__init__.py, tstarbot/act/act_mgr.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/TStarBot2/blob/dev-open/README.md
+  path: README.md
+  blob_sha: eb1febed0fe7137f322ea5c29b10cf37167ddd3c
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 784032ae73c32e1b8b0833faeae3a28b1c13ac9c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 388369
+- type: Git tree
+  status: captured
+  sha: ed80283ffe43e4f57f77bdde48e07d4d11edc7d8
+  truncated: false
+- type: source_file
+  path: setup.py
+  blob_sha: 784032ae73c32e1b8b0833faeae3a28b1c13ac9c
+  retrieved: true
+- type: source_file
+  path: tstarbot/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: tstarbot/act/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: tstarbot/act/act_mgr.py
+  blob_sha: afccf3fab948a655564a55f67583e91467f28b07
+  retrieved: true

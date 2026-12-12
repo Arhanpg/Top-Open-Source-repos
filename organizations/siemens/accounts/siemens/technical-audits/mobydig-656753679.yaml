@@ -1,0 +1,198 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:15:13+00:00'
+evidence_fingerprint: cf6df02e8684779b17582c67a608a46ad46b1027e3d8a47a0a88b95f45f3ca62
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/mobydig
+  repository_id: 656753679
+  url: https://github.com/siemens/mobydig
+  description: '[Edgeshark] Diagnose the reachability of other containers on Docker custom networks from the perspective
+    of a container.'
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-14T03:30:50Z'
+  stars: 1
+  readme_url: https://github.com/siemens/mobydig/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 40ccbdd31a092044e683a34fdc26db8bd1adc1a0
+  manifest_paths:
+  - go.mod
+  - deployment/mobydigger/Dockerfile
+  source_files_inspected:
+  - cmd/mobydig/main.go
+  - cmd/mobydig/cmdroot.go
+  - cmd/mobydig/cmdroot_test.go
+  - cmd/mobydig/color.go
+  repository_tree:
+    status: captured
+    sha: f07ca16e8c259fa0521ec7813217cbe04241e5ef
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'mobydig (_dig_ as in DNS dig) is a consumable Golang module (including a demo CLI) for diagnosing the
+    reachability of other containers on Docker custom networks directly reachable from a particular Docker container:
+    containers and (Docker compose) services?'
+  why_used: '[Edgeshark] Diagnose the reachability of other containers on Docker custom networks from the perspective
+    of a container.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Masterminds/semver/v3
+    - github.com/Microsoft/go-winio
+    - github.com/Microsoft/hcsshim
+    - github.com/aymanbagabas/go-osc52/v2
+    - github.com/cenkalti/backoff/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/containerd/cgroups/v3
+    - github.com/containerd/containerd/api
+    - github.com/containerd/containerd/v2
+    - github.com/containerd/continuity
+    - github.com/containerd/errdefs
+    - github.com/containerd/errdefs/pkg
+    - github.com/containerd/fifo
+    - github.com/containerd/log
+    - github.com/containerd/log/otel
+    - github.com/containerd/platforms
+    - github.com/containerd/plugin
+    - github.com/containerd/ttrpc
+    - github.com/containerd/typeurl/v2
+    - github.com/distribution/reference
+    - github.com/docker/go-connections
+    - github.com/docker/go-units
+    - github.com/felixge/httpsnoop
+    - github.com/gammazero/deque
+    - github.com/gammazero/workerpool
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-task/slim-sprig/v3
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/google/uuid
+    - github.com/inconshreveable/mousetrap
+    - github.com/klauspost/compress
+    - github.com/lucasb-eyer/go-colorful
+    - github.com/mattn/go-isatty
+    - github.com/miekg/dns
+    - github.com/moby/docker-image-spec
+    - github.com/moby/locker
+    - github.com/moby/moby/api
+    - github.com/moby/moby/client
+    - github.com/moby/sys/mountinfo
+    - github.com/moby/sys/signal
+    - github.com/moby/sys/user
+    - github.com/moby/sys/userns
+    - github.com/muesli/termenv
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/opencontainers/runtime-spec
+    - github.com/pkg/errors
+    - github.com/prometheus-community/pro-bing
+    - github.com/rivo/uniseg
+    - github.com/sirupsen/logrus
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/thediveo/cpus
+    - github.com/thediveo/faf
+    - github.com/thediveo/fdooze
+    - github.com/thediveo/go-mntinfo
+    - github.com/thediveo/go-plugger/v3
+    - github.com/thediveo/ioctl
+    - github.com/thediveo/lxkns
+    - github.com/thediveo/namspill
+    - github.com/thediveo/nonstd
+    - github.com/thediveo/procfsroot
+    - github.com/thediveo/safe
+    - github.com/thediveo/success
+    - github.com/thediveo/testily
+    - github.com/thediveo/whalewatcher/v2
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/trace
+    - go.yaml.in/yaml/v3
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/tools
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - k8s.io/cri-api
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/mobydig/main.go,
+    cmd/mobydig/cmdroot.go, cmd/mobydig/cmdroot_test.go, cmd/mobydig/color.go'
+  setup_and_usage:
+  - 'Usage: Think of mobydig as a (pure Go) combination of dig and ping in order to'
+  - 'Usage: dig up the IP addresses associated with other containers and services and then'
+  - 'Usage: to (in)validate these IP addresses. But without the need to install dig and'
+  - 'Usage: ping into your containers. This module is designed for consumption by other'
+  - 'Usage: modules and thus the mobydig command rather is a show case.'
+  - 'Usage: In the following example, the container named test_test_1 is taken as the'
+  - 'Usage: starting point. mobydig first determines the custom networks test_test_1 is'
+  - 'Usage: connected to, then all other containers also attached to at least one of these'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/mobydig/blob/main/README.md
+  path: README.md
+  blob_sha: 40ccbdd31a092044e683a34fdc26db8bd1adc1a0
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: c7f47614d745cbc3c1a91007c5f754543e9ff929
+  retrieved: true
+- type: manifest
+  path: deployment/mobydigger/Dockerfile
+  blob_sha: 7419e85751eb84648ce76a87b456eeaa363d8b7a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 123108
+    Dockerfile: 960
+    Shell: 808
+- type: Git tree
+  status: captured
+  sha: f07ca16e8c259fa0521ec7813217cbe04241e5ef
+  truncated: false
+- type: source_file
+  path: cmd/mobydig/main.go
+  blob_sha: 7ab17cabc57d3126df98e0f496b0cead08bd14ff
+  retrieved: true
+- type: source_file
+  path: cmd/mobydig/cmdroot.go
+  blob_sha: b3511ba3271cba74bcb446c25d8dc17ac669719f
+  retrieved: true
+- type: source_file
+  path: cmd/mobydig/cmdroot_test.go
+  blob_sha: 3df8a255065e949b5d2ae9ca9118243d684539eb
+  retrieved: true
+- type: source_file
+  path: cmd/mobydig/color.go
+  blob_sha: 7e9c62b30b2f892e054bf6ba2baa562a59451098
+  retrieved: true

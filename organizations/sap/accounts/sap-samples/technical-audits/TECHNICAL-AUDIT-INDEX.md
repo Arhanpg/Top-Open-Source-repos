@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-12T03:11:46+00:00
+Updated: 2026-12-12T17:30:57+00:00
 
 ## Status counts
 
-- evidence_only: 137
+- evidence_only: 146
 
 ## Repository dossiers
 
@@ -145,5 +145,14 @@ Updated: 2026-12-12T03:11:46+00:00
 | digital-manufacturing-extension-samples-248290661 | evidence_only | [digital-manufacturing-extension-samples-248290661.md](digital-manufacturing-extension-samples-248290661.md) | [digital-manufacturing-extension-samples-248290661.yaml](digital-manufacturing-extension-samples-248290661.yaml) |
 | dojo-786975195 | evidence_only | [dojo-786975195.md](dojo-786975195.md) | [dojo-786975195.yaml](dojo-786975195.yaml) |
 | e-mobility-driver-app-1068649316 | evidence_only | [e-mobility-driver-app-1068649316.md](e-mobility-driver-app-1068649316.md) | [e-mobility-driver-app-1068649316.yaml](e-mobility-driver-app-1068649316.yaml) |
+| easy-extension-samples-653251764 | evidence_only | [easy-extension-samples-653251764.md](easy-extension-samples-653251764.md) | [easy-extension-samples-653251764.yaml](easy-extension-samples-653251764.yaml) |
+| evaluationcode-2026-disasm-rca-1274095926 | evidence_only | [evaluationcode-2026-disasm-rca-1274095926.md](evaluationcode-2026-disasm-rca-1274095926.md) | [evaluationcode-2026-disasm-rca-1274095926.yaml](evaluationcode-2026-disasm-rca-1274095926.yaml) |
+| event-driven-integrations-codejam-730670717 | evidence_only | [event-driven-integrations-codejam-730670717.md](event-driven-integrations-codejam-730670717.md) | [event-driven-integrations-codejam-730670717.yaml](event-driven-integrations-codejam-730670717.yaml) |
+| event-driven-integrations-e-bite-827136700 | evidence_only | [event-driven-integrations-e-bite-827136700.md](event-driven-integrations-e-bite-827136700.md) | [event-driven-integrations-e-bite-827136700.yaml](event-driven-integrations-e-bite-827136700.yaml) |
+| event-mesh-client-java-samples-140482108 | evidence_only | [event-mesh-client-java-samples-140482108.md](event-mesh-client-java-samples-140482108.md) | [event-mesh-client-java-samples-140482108.yaml](event-mesh-client-java-samples-140482108.yaml) |
+| event-mesh-client-nodejs-samples-140482198 | evidence_only | [event-mesh-client-nodejs-samples-140482198.md](event-mesh-client-nodejs-samples-140482198.md) | [event-mesh-client-nodejs-samples-140482198.yaml](event-mesh-client-nodejs-samples-140482198.yaml) |
+| explaining-sparse-autoencoder-latents-with-domain-adapted-llms-1443499052 | evidence_only | [explaining-sparse-autoencoder-latents-with-domain-adapted-llms-1443499052.md](explaining-sparse-autoencoder-latents-with-domain-adapted-llms-1443499052.md) | [explaining-sparse-autoencoder-latents-with-domain-adapted-llms-1443499052.yaml](explaining-sparse-autoencoder-latents-with-domain-adapted-llms-1443499052.yaml) |
+| fiori-abap-fullstack-ai-tutorial-1392360651 | evidence_only | [fiori-abap-fullstack-ai-tutorial-1392360651.md](fiori-abap-fullstack-ai-tutorial-1392360651.md) | [fiori-abap-fullstack-ai-tutorial-1392360651.yaml](fiori-abap-fullstack-ai-tutorial-1392360651.yaml) |
+| fiori-cap-fullstack-ai-tutorial-1452529503 | evidence_only | [fiori-cap-fullstack-ai-tutorial-1452529503.md](fiori-cap-fullstack-ai-tutorial-1452529503.md) | [fiori-cap-fullstack-ai-tutorial-1452529503.yaml](fiori-cap-fullstack-ai-tutorial-1452529503.yaml) |
 | github-464904570 | evidence_only | [github-464904570.md](github-464904570.md) | [github-464904570.yaml](github-464904570.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

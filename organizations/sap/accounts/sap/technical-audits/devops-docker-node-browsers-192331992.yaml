@@ -1,0 +1,79 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:12:09+00:00'
+evidence_fingerprint: 7adbed1c51e126ab9ce4a4f38650078c751ba49908b3b4032140675c4298b6bf
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/devops-docker-node-browsers
+  repository_id: 192331992
+  url: https://github.com/SAP/devops-docker-node-browsers
+  description: Dockerfile for an image with node and web browsers. This image is intended to be used for end-to-end
+    tests of web applications in Jenkins pipelines.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T12:03:39Z'
+  stars: 11
+  readme_url: https://github.com/SAP/devops-docker-node-browsers/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 547581316b0ccd8b2ddff85f775722a112e944e7
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - runTests.sh
+  repository_tree:
+    status: captured
+    sha: 9a04f03619aafa9a2a5137e8516727e2cd110c44
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **⚠️ Important Notice:** The GitHub Container Registry (ghcr.io) for this project is no longer being
+    updated. Please use the Docker Hub registry instead: docker pull ppiper/node-browsers'
+  why_used: Dockerfile for an image with node and web browsers. This image is intended to be used for end-to-end
+    tests of web applications in Jenkins pipelines.
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: runTests.sh'
+  setup_and_usage:
+  - 'Usage: See this blog post for usage of this image in a Jenkins pipeline based on ppiper/jenkins-master.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/devops-docker-node-browsers/blob/master/README.md
+  path: README.md
+  blob_sha: 547581316b0ccd8b2ddff85f775722a112e944e7
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: eeee0f3f6ac0cce88353731af4c5d343dd6a98ee
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 657
+    Shell: 592
+- type: Git tree
+  status: captured
+  sha: 9a04f03619aafa9a2a5137e8516727e2cd110c44
+  truncated: false
+- type: source_file
+  path: runTests.sh
+  blob_sha: fa1cbdf5bbe151933ad3d91568222d7276ae8850
+  retrieved: true

@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:14:25+00:00'
+evidence_fingerprint: 22ad9fa48e14cf023b4d21fe0286865ca70c07520f0abf594091c67f61653924
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AgenticCookBook
+  repository_id: 807060479
+  url: https://github.com/microsoft/AgenticCookBook
+  description: The “Agentic Cookbook for Generative AI Agent usage” is a comprehensive guide designed to empower
+    users with the knowledge and tools to effectively implement and utilize Generative AI Agents within their workflows.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-21T22:04:19Z'
+  stars: 162
+  readme_url: https://github.com/microsoft/AgenticCookBook/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8c4f032a07407c6b2d2e67d331d633ca3d006593
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - 01_agents_and_conversation/main.py
+  - 03_agents_that_learn/main.py
+  - 05_travel_agency_with_front_and_back_office/main.py
+  - 05_travel_agency_with_front_and_back_office/tools/travel_tools.py
+  repository_tree:
+    status: captured
+    sha: a3c56da8a5742f30b3b699c1de1339b57f720c13
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The cookbooks are focused on conversational agents, all the samples are using the Autogen framework.
+  why_used: The “Agentic Cookbook for Generative AI Agent usage” is a comprehensive guide designed to empower users
+    with the knowledge and tools to effectively implement and utilize Generative AI Agents within their workflows.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - PyMuPDF
+    - chromadb
+    - duckdb
+    - langchainhub
+    - llama-index
+    - llama-index-core
+    - llama-index-embeddings-azure-openai
+    - llama-index-llms-azure-openai
+    - llama-index-llms-llama-cpp
+    - llama-index-llms-openai
+    - llama-index-multi-modal-llms-azure-openai
+    - llama-index-postprocessor-rankgpt-rerank
+    - llama-index-readers-file
+    - llama-index-readers-smart-pdf-loader
+    - llama-index-readers-web
+    - llama-index-readers-wikipedia
+    - llama-index-tools-wikipedia
+    - llmsherpa
+    - matplotlib
+    - meteostat
+    - openmeteo-requests
+    - pandas
+    - pika
+    - pillow
+    - poppler-utils
+    - pyautogen
+    - pydub
+    - pypdf
+    - requests-cache
+    - retry-requests
+    - wikipedia
+    - yfinance
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 01_agents_and_conversation/main.py,
+    03_agents_that_learn/main.py, 05_travel_agency_with_front_and_back_office/main.py, 05_travel_agency_with_front_and_back_office/tools/travel_tools.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AgenticCookBook/blob/main/README.md
+  path: README.md
+  blob_sha: 8c4f032a07407c6b2d2e67d331d633ca3d006593
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 9f74fa74cb62d0cee50f62c91608cbad8f39b255
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 18357
+- type: Git tree
+  status: captured
+  sha: a3c56da8a5742f30b3b699c1de1339b57f720c13
+  truncated: false
+- type: source_file
+  path: 01_agents_and_conversation/main.py
+  blob_sha: 245d66aa98171ec9e3366d311fe835fcea118f13
+  retrieved: true
+- type: source_file
+  path: 03_agents_that_learn/main.py
+  blob_sha: 7af0f6cf96c728bfcad28f3700169c20411bfc86
+  retrieved: true
+- type: source_file
+  path: 05_travel_agency_with_front_and_back_office/main.py
+  blob_sha: 5cc909b13743ac8a992fc883653dabf746903afe
+  retrieved: true
+- type: source_file
+  path: 05_travel_agency_with_front_and_back_office/tools/travel_tools.py
+  blob_sha: 6ce461d42c1df3b3394d47025c8cc526f1751df6
+  retrieved: true

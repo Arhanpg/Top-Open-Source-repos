@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-12T03:11:47+00:00
+Updated: 2026-12-12T17:30:53+00:00
 
 ## Status counts
 
-- evidence_only: 147
+- evidence_only: 157
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -76,6 +76,16 @@ Updated: 2026-12-12T03:11:47+00:00
 | agent-security-cli-1406988971 | evidence_only | [agent-security-cli-1406988971.md](agent-security-cli-1406988971.md) | [agent-security-cli-1406988971.yaml](agent-security-cli-1406988971.yaml) |
 | agent-shell-tools-1189778129 | evidence_only | [agent-shell-tools-1189778129.md](agent-shell-tools-1189778129.md) | [agent-shell-tools-1189778129.yaml](agent-shell-tools-1189778129.yaml) |
 | agentmesh-1217128906 | evidence_only | [agentmesh-1217128906.md](agentmesh-1217128906.md) | [agentmesh-1217128906.yaml](agentmesh-1217128906.yaml) |
+| agents-cli-1205137520 | evidence_only | [agents-cli-1205137520.md](agents-cli-1205137520.md) | [agents-cli-1205137520.yaml](agents-cli-1205137520.yaml) |
+| agents-cli-extensions-1452376236 | evidence_only | [agents-cli-extensions-1452376236.md](agents-cli-extensions-1452376236.md) | [agents-cli-extensions-1452376236.yaml](agents-cli-extensions-1452376236.yaml) |
+| agera-48175620 | evidence_only | [agera-48175620.md](agera-48175620.md) | [agera-48175620.yaml](agera-48175620.yaml) |
+| agi-236109124 | evidence_only | [agi-236109124.md](agi-236109124.md) | [agi-236109124.yaml](agi-236109124.yaml) |
+| agi-dev-releases-236109129 | evidence_only | [agi-dev-releases-236109129.md](agi-dev-releases-236109129.md) | [agi-dev-releases-236109129.yaml](agi-dev-releases-236109129.yaml) |
+| ahdlc-130896249 | evidence_only | [ahdlc-130896249.md](ahdlc-130896249.md) | [ahdlc-130896249.yaml](ahdlc-130896249.yaml) |
+| ai-abap-assistant-eclipse-plugin-sample-1231235757 | evidence_only | [ai-abap-assistant-eclipse-plugin-sample-1231235757.md](ai-abap-assistant-eclipse-plugin-sample-1231235757.md) | [ai-abap-assistant-eclipse-plugin-sample-1231235757.yaml](ai-abap-assistant-eclipse-plugin-sample-1231235757.yaml) |
+| ai-abap-assistant-sample-931092939 | evidence_only | [ai-abap-assistant-sample-931092939.md](ai-abap-assistant-sample-931092939.md) | [ai-abap-assistant-sample-931092939.yaml](ai-abap-assistant-sample-931092939.yaml) |
+| ai-assisted-display-creative-650497492 | evidence_only | [ai-assisted-display-creative-650497492.md](ai-assisted-display-creative-650497492.md) | [ai-assisted-display-creative-650497492.yaml](ai-assisted-display-creative-650497492.yaml) |
+| ai-weather-climate-375155731 | evidence_only | [ai-weather-climate-375155731.md](ai-weather-climate-375155731.md) | [ai-weather-climate-375155731.yaml](ai-weather-climate-375155731.yaml) |
 | allstar-460600860 | evidence_only | [allstar-460600860.md](allstar-460600860.md) | [allstar-460600860.yaml](allstar-460600860.yaml) |
 | androidforegroundcompat-214567896 | manual_reviewed | [androidforegroundcompat-214567896.md](androidforegroundcompat-214567896.md) | [androidforegroundcompat-214567896.yaml](androidforegroundcompat-214567896.yaml) |
 | appspeedindex-27512198 | evidence_only | [appspeedindex-27512198.md](appspeedindex-27512198.md) | [appspeedindex-27512198.yaml](appspeedindex-27512198.yaml) |

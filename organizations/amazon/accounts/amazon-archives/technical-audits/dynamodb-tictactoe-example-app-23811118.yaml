@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:12:57+00:00'
+evidence_fingerprint: 39ec067aeac623b4134acff40e6387c3a5961d4b8be58c8a2c37e309180fff40
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/dynamodb-tictactoe-example-app
+  repository_id: 23811118
+  url: https://github.com/amazon-archives/dynamodb-tictactoe-example-app
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-30T20:19:25Z'
+  stars: 49
+  readme_url: https://github.com/amazon-archives/dynamodb-tictactoe-example-app/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a448226c59328c0a81fe500639caa14781f1df4b
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - application.py
+  - dynamodb/connectionManager.py
+  - dynamodb/gameController.py
+  repository_tree:
+    status: captured
+    sha: 927f3f2e356876ac5e784f97a432471138ec1ec0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: TicTacToe is a lightweight application that runs on Python and depends on two packages, Flask(0.9) and
+    Boto(2.27). If you want in depth information about the application and DynamoDB check out Tic Tac Toe on DynamoDB.
+  why_used: TicTacToe is a lightweight application that runs on Python and depends on two packages, Flask(0.9) and
+    Boto(2.27). If you want in depth information about the application and DynamoDB check out Tic Tac Toe on DynamoDB.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - boto
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: application.py, dynamodb/__init__.py,
+    dynamodb/connectionManager.py, dynamodb/gameController.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/dynamodb-tictactoe-example-app/blob/master/README.md
+  path: README.md
+  blob_sha: a448226c59328c0a81fe500639caa14781f1df4b
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 5c007a4305b743dd389cce6f0e6890ed68830147
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 34690
+    HTML: 11967
+    CSS: 584
+- type: Git tree
+  status: captured
+  sha: 927f3f2e356876ac5e784f97a432471138ec1ec0
+  truncated: false
+- type: source_file
+  path: application.py
+  blob_sha: d5d9bea1ec9554ca2359ac8a4ec9562d16747b80
+  retrieved: true
+- type: source_file
+  path: dynamodb/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: dynamodb/connectionManager.py
+  blob_sha: 3f2b00b7e96f7ac1a3b95f18f369c8f8ff6976cf
+  retrieved: true
+- type: source_file
+  path: dynamodb/gameController.py
+  blob_sha: 33dcf3b63e26729d8cedc9b27011a4030eef1d53
+  retrieved: true

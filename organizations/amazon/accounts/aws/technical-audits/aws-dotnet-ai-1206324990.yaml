@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:26:42+00:00'
+evidence_fingerprint: e53fd2ed6622296b6631b2c0ebf0c7cd12e091d8b46e7e3d0122f45178704c71
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-dotnet-ai
+  repository_id: 1206324990
+  url: https://github.com/aws/aws-dotnet-ai
+  description: .NET libraries for building AI agents and integrating generative AI on AWS, including Amazon Bedrock
+    and Amazon Bedrock AgentCore
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T02:01:26Z'
+  stars: 12
+  readme_url: https://github.com/aws/aws-dotnet-ai/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c0a1e8f44aa04bba24df1b6b7fc4c382c5b509da
+  manifest_paths:
+  - sampleapps/AnnotationsSample/Dockerfile
+  - sampleapps/AnnotationsStreamingAgent/Dockerfile
+  - sampleapps/MicrosoftAgentFrameworkSample/Dockerfile
+  - sampleapps/NativeAotAnnotations/Dockerfile
+  - sampleapps/NativeAotExtensions/Dockerfile
+  - sampleapps/RemoteMcpAgent/Dockerfile
+  source_files_inspected:
+  - src/AWS.AgentCore.Testing/wwwroot/app.js
+  - src/AWS.AgentCore.Hosting/AgentCoreMemoryProvider.cs
+  - src/AWS.AgentCore.Hosting/AgentCoreOptions.cs
+  - src/AWS.AgentCore.Hosting/AgentCoreRuntimeContext.cs
+  repository_tree:
+    status: captured
+    sha: 4b7b2d6d61dc505f1f51bac1d48661f2d9cfb833
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains .NET libraries for building AI agents on AWS. Built on top of Microsoft Agent
+    Framework and Amazon Bedrock AgentCore, these packages provide a zero-friction path from local development to
+    production deployment.
+  why_used: .NET libraries for building AI agents and integrating generative AI on AWS, including Amazon Bedrock
+    and Amazon Bedrock AgentCore
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - JavaScript
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AWS.AgentCore.Testing/wwwroot/app.js,
+    src/AWS.AgentCore.Hosting/AgentCoreMemoryProvider.cs, src/AWS.AgentCore.Hosting/AgentCoreOptions.cs, src/AWS.AgentCore.Hosting/AgentCoreRuntimeContext.cs'
+  setup_and_usage:
+  - 'Quick Start: dotnet new web -n MyAgent'
+  - 'Quick Start: dotnet add package AWS.AgentCore.Hosting'
+  - 'Quick Start: See the AWS.AgentCore.Hosting README for complete getting-started instructions and code samples.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-dotnet-ai/blob/main/README.md
+  path: README.md
+  blob_sha: c0a1e8f44aa04bba24df1b6b7fc4c382c5b509da
+  retrieved: true
+- type: manifest
+  path: sampleapps/AnnotationsSample/Dockerfile
+  blob_sha: 0a0a631bbfa3c2e25cc5782b87ffbb6c5311a9ab
+  retrieved: true
+- type: manifest
+  path: sampleapps/AnnotationsStreamingAgent/Dockerfile
+  blob_sha: e40c1ce686b1c2c4da7d52bf4a0a0e286151d9c7
+  retrieved: true
+- type: manifest
+  path: sampleapps/MicrosoftAgentFrameworkSample/Dockerfile
+  blob_sha: 456eb64d170048c25986fb2c3d18fdf19f733909
+  retrieved: true
+- type: manifest
+  path: sampleapps/NativeAotAnnotations/Dockerfile
+  blob_sha: 65adb9f5ec94dcc24c122ec28eb24f141b594ebf
+  retrieved: true
+- type: manifest
+  path: sampleapps/NativeAotExtensions/Dockerfile
+  blob_sha: a85a9b3f3b48488eb9d07b330ceb7fb4accee560
+  retrieved: true
+- type: manifest
+  path: sampleapps/RemoteMcpAgent/Dockerfile
+  blob_sha: 7dbe11fd2a4c99a9269f4906075c680b0ca52300
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1200430
+    HTML: 69649
+    JavaScript: 52870
+    CSS: 50769
+    Dockerfile: 6708
+- type: Git tree
+  status: captured
+  sha: 4b7b2d6d61dc505f1f51bac1d48661f2d9cfb833
+  truncated: false
+- type: source_file
+  path: src/AWS.AgentCore.Testing/wwwroot/app.js
+  blob_sha: 42adbd564a26234f87baf19d54b342fd9e5670f0
+  retrieved: true
+- type: source_file
+  path: src/AWS.AgentCore.Hosting/AgentCoreMemoryProvider.cs
+  blob_sha: bf73646b8792c6d9732c75978253ffca9087d849
+  retrieved: true
+- type: source_file
+  path: src/AWS.AgentCore.Hosting/AgentCoreOptions.cs
+  blob_sha: f8768c92c84d7a124572b4b9956791bdcacfe682
+  retrieved: true
+- type: source_file
+  path: src/AWS.AgentCore.Hosting/AgentCoreRuntimeContext.cs
+  blob_sha: 02bdb149d91d8b9f47070027c0627c7183e3df85
+  retrieved: true

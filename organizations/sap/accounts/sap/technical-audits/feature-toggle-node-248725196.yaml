@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:28:17+00:00'
+evidence_fingerprint: 0009a330788e69254e1f6a88655579b49bedf4d3a1781eb519f266618be94307
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/feature-toggle-node
+  repository_id: 248725196
+  url: https://github.com/SAP/feature-toggle-node
+  description: A Node.js module for enabling or disabling Node.js-based SAP Business Application Studio features.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-25T13:08:14Z'
+  stars: 3
+  readme_url: https://github.com/SAP/feature-toggle-node/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ecf677f2d0f94b7946e924cab09f167209b543bf
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/api.ts
+  - src/cache.ts
+  - src/client.ts
+  - src/current_context.ts
+  repository_tree:
+    status: captured
+    sha: e41edd83c7aa4842db32950e16e331fb560ae18f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Node.js module for enabling or disabling Node.js-based SAP Business Application Studio features.
+  why_used: A Node.js module for enabling or disabling Node.js-based SAP Business Application Studio features.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@istanbuljs/nyc-config-typescript'
+    - '@types/chai'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/rimraf'
+    - '@types/sinon'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - chai
+    - coveralls
+    - cz-conventional-changelog
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-prettier
+    - husky
+    - mocha
+    - node-cache
+    - npm-run-all
+    - nyc
+    - prettier
+    - rimraf
+    - sinon
+    - source-map-support
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/api.ts, src/cache.ts,
+    src/client.ts, src/current_context.ts'
+  setup_and_usage:
+  - 'Download and Installation: Install the feature-toggle-node as a dependency.'
+  - 'Download and Installation: 1. Import the extension into your SAP Business Application Studio.'
+  - 'Download and Installation: 2. Open the command prompt at the root of your extension.'
+  - 'Download and Installation: 3. Add the feature-toggle-node to the dependency section of your ''package.json''
+    file by entering the following in the command prompt:'
+  - 'Download and Installation: $ npm install @sap-devx/feature-toggle-node --save'
+  - 'Usage: Use the feature-toggle-node as follows:'
+  - 'Usage: import { isFeatureEnabled } from "@sap-devx/feature-toggle-node";'
+  - 'Usage: if (await isFeatureEnabled("EXTENSION_NAME", "FEATURE_TOGGLE_NAME")) {'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/feature-toggle-node/blob/master/README.md
+  path: README.md
+  blob_sha: ecf677f2d0f94b7946e924cab09f167209b543bf
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c0b58af1ae11e0cc2e360d3147646af85f6c812d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 28473
+- type: Git tree
+  status: captured
+  sha: e41edd83c7aa4842db32950e16e331fb560ae18f
+  truncated: false
+- type: source_file
+  path: src/api.ts
+  blob_sha: f7803af41b393cd3577c5f613b65bcb9fdf4a388
+  retrieved: true
+- type: source_file
+  path: src/cache.ts
+  blob_sha: 14d796c556c3ac9213b469aab7f01a015a6463d0
+  retrieved: true
+- type: source_file
+  path: src/client.ts
+  blob_sha: e2cd232c1d19b1e1c35caca493f57fc9358c5901
+  retrieved: true
+- type: source_file
+  path: src/current_context.ts
+  blob_sha: 0c62b62edfc6d3e57ebfcd5e3796077b898284aa
+  retrieved: true

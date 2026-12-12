@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:29:22+00:00'
+evidence_fingerprint: 7ad17a6c038b57ec6154741a7c03bdbb2ad325e91bb3ddf773d13be34ccf1917
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-dotnet-deploy
+  repository_id: 292420057
+  url: https://github.com/aws/aws-dotnet-deploy
+  description: Opinionated tooling that simplifies deployment of .NET applications to AWS.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T01:16:40Z'
+  stars: 158
+  readme_url: https://github.com/aws/aws-dotnet-deploy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9652a51ef429fd31b6dab32b61b150806b75407d
+  manifest_paths:
+  - testapps/ConsoleAppArmDeployment/Dockerfile
+  - testapps/ConsoleAppService/Dockerfile
+  - testapps/ConsoleAppTask/Dockerfile
+  - testapps/ContosoUniversityBackendService/Dockerfile
+  - testapps/WebAppArmWithDocker/Dockerfile
+  - testapps/WebAppNet8WithCustomDockerFile/Dockerfile
+  source_files_inspected:
+  - src/AWS.Deploy.CLI/App.cs
+  - src/AWS.Deploy.CLI/AWSCredentialsFactory.cs
+  - src/AWS.Deploy.CLI/AWSUtilities.cs
+  - src/AWS.Deploy.CLI/CloudFormation/StackEventMonitor.cs
+  repository_tree:
+    status: captured
+    sha: ece21c456b3a67b560108d5de8571a456b56737c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the AWS Deploy Tool for .NET CLI - the opinionated tooling that simplifies deployment
+    of .NET applications. The tool suggests the right AWS compute service to deploy your application to. It then
+    builds and packages your application as required by the chosen compute service, generates the deployment infrastructure,
+    deploys your application by using the appropriate deployment engine (Cloud Development Kit (CDK) or native service
+    APIs), and displays the endpoint.
+  why_used: Opinionated tooling that simplifies deployment of .NET applications to AWS.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - CSS
+    - Dockerfile
+    - PowerShell
+    - JavaScript
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AWS.Deploy.CLI/App.cs,
+    src/AWS.Deploy.CLI/AWSCredentialsFactory.cs, src/AWS.Deploy.CLI/AWSUtilities.cs, src/AWS.Deploy.CLI/CloudFormation/StackEventMonitor.cs'
+  setup_and_usage:
+  - 'Getting started: The deployment tool is distributed as a .NET Tool from NuGet.org. The installation of the
+    tool is managed with the dotnet CLI.'
+  limitations:
+  - 'Elastic Beanstalk backwards compatibility support: Currently, the AWS Visual Studio toolkit allows users to
+    deploy their ASP.NET Core web applications to Elastic Beanstalk using a wizard that uses the AWS .NET SDK on
+    the backend to perform the deployment. This process creates the necessary Elastic Beanstalk resources such as
+    a Beanstalk Application and Beanstalk Environment using the AWS .NET SDK.'
+  - 'Elastic Beanstalk backwards compatibility support: The deployment tool uses AWS CDK to perform the deployments
+    to AWS which create a CloudFormation stack that manages all the Elastic Beanstalk resources. In addition to
+    CloudFormation stacks, the tool supports deployments to the existing Elastic Beanstalk environments that were
+    created using the the older version of the AWS Toolkit for Visual Studio'
+  - 'Elastic Beanstalk backwards compatibility support: The deployment tool will detect existing Elastic Beanstalk
+    environments in your AWS account and list them alongside the CloudFormation stacks. You can deploy your application
+    to an existing Beanstalk environment and update the necessary environment settings. The deployment will be performed
+    using the AWS .NET SDK.'
+  - 'Elastic Beanstalk backwards compatibility support: Note: Deploying to existing Beanstalk Environments will
+    not migrate your existing resources to CloudFormation. To create a new CloudFormation stack, you need to explicitly
+    deploy your application to the new deployment target.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-dotnet-deploy/blob/main/README.md
+  path: README.md
+  blob_sha: 9652a51ef429fd31b6dab32b61b150806b75407d
+  retrieved: true
+- type: manifest
+  path: testapps/ConsoleAppArmDeployment/Dockerfile
+  blob_sha: 12b5b261530bd88396324121d28da8a8d1475b19
+  retrieved: true
+- type: manifest
+  path: testapps/ConsoleAppService/Dockerfile
+  blob_sha: 938cd2f6857d2836abf39ba581ea9e3387e8b2d6
+  retrieved: true
+- type: manifest
+  path: testapps/ConsoleAppTask/Dockerfile
+  blob_sha: de499548e1d61a03b71356cf8d93e031bd56b6c8
+  retrieved: true
+- type: manifest
+  path: testapps/ContosoUniversityBackendService/Dockerfile
+  blob_sha: f85c24e8afd928d8f8e82a160b2bcc1bfb507870
+  retrieved: true
+- type: manifest
+  path: testapps/WebAppArmWithDocker/Dockerfile
+  blob_sha: 817a376558ef2dc549d5f78f8f6c2ce119f7a819
+  retrieved: true
+- type: manifest
+  path: testapps/WebAppNet8WithCustomDockerFile/Dockerfile
+  blob_sha: 9f4a22b13c87c407673712e78d61c6e34c6de7f5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 2459594
+    HTML: 73830
+    CSS: 31777
+    Dockerfile: 12486
+    PowerShell: 4363
+    JavaScript: 2512
+    Shell: 112
+    Batchfile: 91
+- type: Git tree
+  status: captured
+  sha: ece21c456b3a67b560108d5de8571a456b56737c
+  truncated: false
+- type: source_file
+  path: src/AWS.Deploy.CLI/App.cs
+  blob_sha: 12e125d17a8ab2caf5ce5cf9b5cc82df1fe58ca6
+  retrieved: true
+- type: source_file
+  path: src/AWS.Deploy.CLI/AWSCredentialsFactory.cs
+  blob_sha: 88bc48be9c4dd5aba68f3f420fb941be818d2ad3
+  retrieved: true
+- type: source_file
+  path: src/AWS.Deploy.CLI/AWSUtilities.cs
+  blob_sha: 997773e3aac4d8abeaa1f01fd6f0b2ed7402fa4c
+  retrieved: true
+- type: source_file
+  path: src/AWS.Deploy.CLI/CloudFormation/StackEventMonitor.cs
+  blob_sha: a640c54cd66c291408679fde0625b0824e986697
+  retrieved: true

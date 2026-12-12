@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-12T03:11:39+00:00
+Updated: 2026-12-12T17:30:57+00:00
 
 ## Status counts
 
-- evidence_only: 133
+- evidence_only: 143
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -119,6 +119,16 @@ Updated: 2026-12-12T03:11:39+00:00
 | appengine-java-vm-runtime-25889832 | evidence_only | [appengine-java-vm-runtime-25889832.md](appengine-java-vm-runtime-25889832.md) | [appengine-java-vm-runtime-25889832.yaml](appengine-java-vm-runtime-25889832.yaml) |
 | appengine-java-vm-sudoku-sample-26001960 | evidence_only | [appengine-java-vm-sudoku-sample-26001960.md](appengine-java-vm-sudoku-sample-26001960.md) | [appengine-java-vm-sudoku-sample-26001960.yaml](appengine-java-vm-sudoku-sample-26001960.yaml) |
 | appengine-last-across-the-finish-line-python-6764870 | evidence_only | [appengine-last-across-the-finish-line-python-6764870.md](appengine-last-across-the-finish-line-python-6764870.md) | [appengine-last-across-the-finish-line-python-6764870.yaml](appengine-last-across-the-finish-line-python-6764870.yaml) |
+| appengine-mapreduce-24478117 | evidence_only | [appengine-mapreduce-24478117.md](appengine-mapreduce-24478117.md) | [appengine-mapreduce-24478117.yaml](appengine-mapreduce-24478117.yaml) |
+| appengine-maven-archetypes-java-19361874 | evidence_only | [appengine-maven-archetypes-java-19361874.md](appengine-maven-archetypes-java-19361874.md) | [appengine-maven-archetypes-java-19361874.yaml](appengine-maven-archetypes-java-19361874.yaml) |
+| appengine-maven-plugin-41381464 | evidence_only | [appengine-maven-plugin-41381464.md](appengine-maven-plugin-41381464.md) | [appengine-maven-plugin-41381464.yaml](appengine-maven-plugin-41381464.yaml) |
+| appengine-modules-sample-java-11341720 | evidence_only | [appengine-modules-sample-java-11341720.md](appengine-modules-sample-java-11341720.md) | [appengine-modules-sample-java-11341720.yaml](appengine-modules-sample-java-11341720.yaml) |
+| appengine-opencv-sudoku-python-15295388 | evidence_only | [appengine-opencv-sudoku-python-15295388.md](appengine-opencv-sudoku-python-15295388.md) | [appengine-opencv-sudoku-python-15295388.yaml](appengine-opencv-sudoku-python-15295388.yaml) |
+| appengine-photoalbum-example-76149755 | evidence_only | [appengine-photoalbum-example-76149755.md](appengine-photoalbum-example-76149755.md) | [appengine-photoalbum-example-76149755.yaml](appengine-photoalbum-example-76149755.yaml) |
+| appengine-php-12945096 | evidence_only | [appengine-php-12945096.md](appengine-php-12945096.md) | [appengine-php-12945096.yaml](appengine-php-12945096.yaml) |
+| appengine-php-extension-45057585 | evidence_only | [appengine-php-extension-45057585.md](appengine-php-extension-45057585.md) | [appengine-php-extension-45057585.yaml](appengine-php-extension-45057585.yaml) |
+| appengine-php-guestbook-19628771 | evidence_only | [appengine-php-guestbook-19628771.md](appengine-php-guestbook-19628771.md) | [appengine-php-guestbook-19628771.yaml](appengine-php-guestbook-19628771.yaml) |
+| appengine-php-sdk-37571179 | evidence_only | [appengine-php-sdk-37571179.md](appengine-php-sdk-37571179.md) | [appengine-php-sdk-37571179.yaml](appengine-php-sdk-37571179.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |
 | bq-otel-exporter-1438789232 | evidence_only | [bq-otel-exporter-1438789232.md](bq-otel-exporter-1438789232.md) | [bq-otel-exporter-1438789232.yaml](bq-otel-exporter-1438789232.yaml) |

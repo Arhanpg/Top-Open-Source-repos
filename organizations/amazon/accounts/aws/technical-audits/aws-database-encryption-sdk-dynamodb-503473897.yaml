@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:18:42+00:00'
+evidence_fingerprint: 6d5fc97fb33f1a87c45a13ac789f6de8c7c88d5f718fe4cba3a85428c9763e7f
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-database-encryption-sdk-dynamodb
+  repository_id: 503473897
+  url: https://github.com/aws/aws-database-encryption-sdk-dynamodb
+  description: AWS Database Encryption SDK for DynamoDB
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T03:15:27Z'
+  stars: 42
+  readme_url: https://github.com/aws/aws-database-encryption-sdk-dynamodb/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8c121a23785101627012c6e69f21db5dfb4279d0
+  manifest_paths:
+  - Makefile
+  - DynamoDbEncryption/Makefile
+  - Examples/Makefile
+  - TestVectors/Makefile
+  - test-server/java-v3-server/build.gradle.kts
+  - test-server/rust-v1-server/Cargo.toml
+  source_files_inspected:
+  - db-esdk-performance-testing/benchmarks/rust/src/main.rs
+  - DynamoDbEncryption/runtimes/rust/src/lib.rs
+  - releases/rust/db_esdk/src/lib.rs
+  - test-server/rust-v1-server/src/main.rs
+  repository_tree:
+    status: captured
+    sha: 758dd045d70a8313e44d60ac8c0aa8b3b8410450
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '📣 Note: This repository contains the source code and related files for all language implementations
+    of the AWS Database Encryption SDK for DynamoDB. See our supported languages section for more information.'
+  why_used: AWS Database Encryption SDK for DynamoDB
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - C#
+    - Java
+    - Dafny
+    - Smithy
+    - Go
+    - Makefile
+    - JavaScript
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-config
+    - aws-db-esdk
+    - aws-sdk-dynamodb
+    - aws-sdk-kms
+    - axum
+    - ciborium
+    - serde
+    - serde_bytes
+    - tokio
+    - uuid
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: db-esdk-performance-testing/benchmarks/rust/src/main.rs,
+    DynamoDbEncryption/runtimes/rust/src/lib.rs, releases/rust/db_esdk/src/lib.rs, test-server/rust-v1-server/src/main.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Security: If you discover a potential security issue in this project'
+  - 'Security: we ask that you notify AWS/Amazon Security via our'
+  - 'Security: vulnerability reporting page.'
+  - 'Security: Please **do not** create a public GitHub issue.'
+  - 'Support Policy: See Support Policy for details'
+  - 'Support Policy: on the current support status of all major versions of this library.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-database-encryption-sdk-dynamodb/blob/main/README.md
+  path: README.md
+  blob_sha: 8c121a23785101627012c6e69f21db5dfb4279d0
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 62dc15f8979e01ae246231d4af986c8537ac91e3
+  retrieved: true
+- type: manifest
+  path: DynamoDbEncryption/Makefile
+  blob_sha: a466a7fbe6b6c365412c67920fa42c013bc4b21e
+  retrieved: true
+- type: manifest
+  path: Examples/Makefile
+  blob_sha: 009b25b1f84896dc77a88e7a112e749a5fe184fb
+  retrieved: true
+- type: manifest
+  path: TestVectors/Makefile
+  blob_sha: 5fe3c632a97f6256be456bcb205c76be434790b6
+  retrieved: true
+- type: manifest
+  path: test-server/java-v3-server/build.gradle.kts
+  blob_sha: bb4f7c27bf62e4d6a9dc053e991def6a4e92bc6f
+  retrieved: true
+- type: manifest
+  path: test-server/rust-v1-server/Cargo.toml
+  blob_sha: 593beb1c84efed2d70f7c326420078759bd7b11e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 19939117
+    C#: 2199833
+    Java: 1981812
+    Dafny: 1588117
+    Smithy: 80102
+    Go: 52348
+    Makefile: 32494
+    JavaScript: 20089
+    Python: 7137
+    Shell: 6703
+- type: Git tree
+  status: captured
+  sha: 758dd045d70a8313e44d60ac8c0aa8b3b8410450
+  truncated: false
+- type: source_file
+  path: db-esdk-performance-testing/benchmarks/rust/src/main.rs
+  blob_sha: d04495fd0b2ed64ba03217d087e00121beb72b2e
+  retrieved: true
+- type: source_file
+  path: DynamoDbEncryption/runtimes/rust/src/lib.rs
+  blob_sha: 8f3b32d89ee73712b7a7808c10dae23bf42c920e
+  retrieved: true
+- type: source_file
+  path: releases/rust/db_esdk/src/lib.rs
+  blob_sha: 5fabecb2402811b0d9e5c63a1386adc36a44ba55
+  retrieved: true
+- type: source_file
+  path: test-server/rust-v1-server/src/main.rs
+  blob_sha: c6f91e5d5d8dc910b03ef4ee842db948fa580257
+  retrieved: true

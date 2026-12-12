@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:10:09+00:00'
+evidence_fingerprint: 776ae705e55aca8524267cef3bf068f2decb2bf9aee7d1fcd3cdead6a17013e4
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/dynamodb-online-index-violation-detector
+  repository_id: 29273598
+  url: https://github.com/amazon-archives/dynamodb-online-index-violation-detector
+  description: A tool for Amazon DynamoDB to find violations on an online GSI's hash key and range key.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-07-16T21:27:42Z'
+  stars: 10
+  readme_url: https://github.com/amazon-archives/dynamodb-online-index-violation-detector/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ae5f832940ce4714315422d86c9a113c142d4aae
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/services/dynamodbv2/online/index/AttributeValueConverter.java
+  - src/main/java/com/amazonaws/services/dynamodbv2/online/index/AWSConnection.java
+  - src/main/java/com/amazonaws/services/dynamodbv2/online/index/Correction.java
+  - src/main/java/com/amazonaws/services/dynamodbv2/online/index/CorrectionReader.java
+  repository_tree:
+    status: captured
+    sha: 0b88822bf135f87cbafe7a244dd1b4d7358c12cc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: For an overview of the DynamoDB Online Index Violation Detector Tool, please refer to the AWS DynamoDB
+    Documentation.
+  why_used: A tool for Amazon DynamoDB to find violations on an online GSI's hash key and range key.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-java-sdk
+    - commons-cli
+    - commons-csv
+    - dynamodb-online-index-violation-detector
+    - guava
+    - jms
+    - jmxri
+    - jmxtools
+    - junit
+    - log4j
+    - maven-assembly-plugin
+    - maven-surefire-plugin
+    - mockito-all
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/services/dynamodbv2/online/index/AttributeValueConverter.java,
+    src/main/java/com/amazonaws/services/dynamodbv2/online/index/AWSConnection.java, src/main/java/com/amazonaws/services/dynamodbv2/online/index/Correction.java,
+    src/main/java/com/amazonaws/services/dynamodbv2/online/index/CorrectionReader.java'
+  setup_and_usage:
+  - 'Getting Started: To download the code and to build and create a runnable jar, use the following commands:'
+  - 'Getting Started: git clone https://github.com/awslabs/dynamodb-online-index-violation-detector.git'
+  - 'Getting Started: cd dynamodb-online-index-violation-detector'
+  - 'Getting Started: This will generate a jar named ViolationDetector.jar in the dynamodb-online-index-violation-detector
+    directory.'
+  - 'Usage: You can run the generated jar named ViolationDetector.jar to start detecting and correcting violations
+    on any DynamoDB table.'
+  - 'Usage: java -jar ViolationDetector.jar [options]'
+  limitations:
+  - 'Limitations: - The ''recordDetails'' option with value set as ''true'' does not work for binary attribute values
+    that cannot be encoded using UTF-8 character set.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/dynamodb-online-index-violation-detector/blob/master/README.md
+  path: README.md
+  blob_sha: ae5f832940ce4714315422d86c9a113c142d4aae
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 34642716172343a6fbfecd090badbf6b00cf88ec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 399944
+- type: Git tree
+  status: captured
+  sha: 0b88822bf135f87cbafe7a244dd1b4d7358c12cc
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodbv2/online/index/AttributeValueConverter.java
+  blob_sha: 1b83a4a06d606a29d9fb8d5234198d1079526f07
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodbv2/online/index/AWSConnection.java
+  blob_sha: 27e689ba40b59d53d9565d558cdc0f6e2fdf6a96
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodbv2/online/index/Correction.java
+  blob_sha: 7e65c9f0beb6ddfb05178ffdc8a64c9e8d3c65e0
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodbv2/online/index/CorrectionReader.java
+  blob_sha: 7fdf865f9a2c39c89de4db53829b4fd2cbc25d48
+  retrieved: true

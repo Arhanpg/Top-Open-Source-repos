@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:17:46+00:00'
+evidence_fingerprint: 0146cee6df927a3e07a3437d43e1128bd0057a58ab8096feb57b866615eb5c68
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/event-mesh-client-java-samples
+  repository_id: 140482108
+  url: https://github.com/SAP-samples/event-mesh-client-java-samples
+  description: Samples based on the Java messaging client for SAP Event Mesh (formerly Enterprise Messaging in SAP
+    Cloud Platform).
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-15T15:49:47Z'
+  stars: 19
+  readme_url: https://github.com/SAP-samples/event-mesh-client-java-samples/blob/main/README.adoc
+  readme_path: README.adoc
+  readme_sha: b23b5f0feb067e2ebdeec26b9a1c444a568b3628
+  manifest_paths:
+  - pom.xml
+  - emjapi-samples-jms-p2p/pom.xml
+  - emjapi-samples-jms-pubsub/pom.xml
+  source_files_inspected:
+  - emjapi-samples-jms-p2p/src/main/java/com/sap/xbem/sample/sapcp/jms/p2p/Application.java
+  - emjapi-samples-jms-pubsub/src/main/java/com/sap/xbem/sample/sapcp/jms/p2p/Application.java
+  - emjapi-samples-jms-p2p/src/main/java/com/sap/xbem/sample/sapcp/jms/p2p/config/MessagingServiceConfig.java
+  - emjapi-samples-jms-p2p/src/main/java/com/sap/xbem/sample/sapcp/jms/p2p/config/TokenRequest.java
+  repository_tree:
+    status: captured
+    sha: f305d06ef082864839e51c63a1ada2fe9e864e35
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: = Messaging Client Java - Samples for SAP Event Mesh
+  why_used: Samples based on the Java messaging client for SAP Event Mesh (formerly Enterprise Messaging in SAP
+    Cloud Platform).
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - emjapi-core
+    - emjapi-extension-sap-cp-jms
+    - emjapi-samples
+    - emjapi-samples-jms-p2p
+    - emjapi-samples-jms-pubsub
+    - java-cfenv-boot
+    - junit
+    - spring-boot-maven-plugin
+    - spring-boot-starter-parent
+    - spring-boot-starter-web
+    - spring-boot-starter-webflux
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: emjapi-samples-jms-p2p/src/main/java/com/sap/xbem/sample/sapcp/jms/p2p/Application.java,
+    emjapi-samples-jms-pubsub/src/main/java/com/sap/xbem/sample/sapcp/jms/p2p/Application.java, emjapi-samples-jms-p2p/src/main/java/com/sap/xbem/sample/sapcp/jms/p2p/config/MessagingServiceConfig.java,
+    emjapi-samples-jms-p2p/src/main/java/com/sap/xbem/sample/sapcp/jms/p2p/config/TokenRequest.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/event-mesh-client-java-samples/blob/main/README.adoc
+  path: README.adoc
+  blob_sha: b23b5f0feb067e2ebdeec26b9a1c444a568b3628
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 82a9cb290d405f6f847f0d245d556bcdf3c0674b
+  retrieved: true
+- type: manifest
+  path: emjapi-samples-jms-p2p/pom.xml
+  blob_sha: 9721fb95d5840495a4cf922874b2c4660256b79b
+  retrieved: true
+- type: manifest
+  path: emjapi-samples-jms-pubsub/pom.xml
+  blob_sha: 6bce5141254e1504c1d72b54d101f69a9b6aff85
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 22027
+    HTML: 536
+- type: Git tree
+  status: captured
+  sha: f305d06ef082864839e51c63a1ada2fe9e864e35
+  truncated: false
+- type: source_file
+  path: emjapi-samples-jms-p2p/src/main/java/com/sap/xbem/sample/sapcp/jms/p2p/Application.java
+  blob_sha: 983c38af9d7b02eccbe9b44c4d20f4e8e3244792
+  retrieved: true
+- type: source_file
+  path: emjapi-samples-jms-pubsub/src/main/java/com/sap/xbem/sample/sapcp/jms/p2p/Application.java
+  blob_sha: 4b6b3dac5dc9a45022b27a9ab89d7e5fc1e11558
+  retrieved: true
+- type: source_file
+  path: emjapi-samples-jms-p2p/src/main/java/com/sap/xbem/sample/sapcp/jms/p2p/config/MessagingServiceConfig.java
+  blob_sha: 91762ee295bf58ea95714142d73202bcac770711
+  retrieved: true
+- type: source_file
+  path: emjapi-samples-jms-p2p/src/main/java/com/sap/xbem/sample/sapcp/jms/p2p/config/TokenRequest.java
+  blob_sha: 956efde6c7e5d45b5de1c5a326e281a6fc955d75
+  retrieved: true

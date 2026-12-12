@@ -1,0 +1,69 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:18:49+00:00'
+evidence_fingerprint: acce1227829d3d7930298012287711407dd2bb7d05088b9066eea2db20a9797d
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-globalnetwork
+  repository_id: 377595691
+  url: https://github.com/aws-ia/terraform-aws-globalnetwork
+  description: AWS Global Network Module
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-20T16:33:11Z'
+  stars: 26
+  readme_url: https://github.com/aws-ia/terraform-aws-globalnetwork/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 823fa9a7211d5bcc9577444366d73ae0b15d67af
+  manifest_paths: []
+  source_files_inspected:
+  - lambda_function.py
+  repository_tree:
+    status: captured
+    sha: 7a6a80aec4affdf81639a7aa2abe4752d921a3bd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: hcl-terraform
+  why_used: AWS Global Network Module
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda_function.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-globalnetwork/blob/main/README.md
+  path: README.md
+  blob_sha: 823fa9a7211d5bcc9577444366d73ae0b15d67af
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 409260
+    Python: 1107
+- type: Git tree
+  status: captured
+  sha: 7a6a80aec4affdf81639a7aa2abe4752d921a3bd
+  truncated: false
+- type: source_file
+  path: lambda_function.py
+  blob_sha: ea007d447d7ef49b317b96492a5c5db376154285
+  retrieved: true

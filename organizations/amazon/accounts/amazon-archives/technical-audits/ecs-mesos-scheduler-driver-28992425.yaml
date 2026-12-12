@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:26:25+00:00'
+evidence_fingerprint: 560db8f278c393ad1052464b6db9abe40e1af8411934254c9d70d6856dcb2388
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/ecs-mesos-scheduler-driver
+  repository_id: 28992425
+  url: https://github.com/amazon-archives/ecs-mesos-scheduler-driver
+  description: Amazon ECS Scheduler Driver
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-30T20:10:47Z'
+  stars: 173
+  readme_url: https://github.com/amazon-archives/ecs-mesos-scheduler-driver/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2a2ec17e241e7e1de014e227953b4fe03fda52b2
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/ecs/sample/ECSSchedulerDriver.java
+  repository_tree:
+    status: captured
+    sha: 68fce28b7ead7cd2822b0d5fd3113b3cf707e404
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Amazon EC2 Container Service (Amazon ECS) Scheduler Driver is an initial proof of concept of how
+    we could start integrating Apache Mesos with ECS. This proof of concept demonstrates how Mesos schedulers (frameworks)
+    could schedule workloads on ECS. It demonstrates the potential for Amazon ECS to integrate with the Mesos ecosystem,
+    which would allow you to use Mesos schedulers like Marathon and Chronos to launch tasks on Amazon ECS. This
+    is an example of what can be done with Amazon ECS, and is not recommended for production use. We are working
+    with the Mesos community to develop a more robust integration between Apache Mesos and Amazon ECS.
+  why_used: Amazon ECS Scheduler Driver
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-ecs-scheduler-driver
+    - aws-java-sdk
+    - maven-compiler-plugin
+    - mesos
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/ecs/sample/ECSSchedulerDriver.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/ecs-mesos-scheduler-driver/blob/master/README.md
+  path: README.md
+  blob_sha: 2a2ec17e241e7e1de014e227953b4fe03fda52b2
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 329d587528ea427b840eca896dec47b27031cc4c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 22000
+- type: Git tree
+  status: captured
+  sha: 68fce28b7ead7cd2822b0d5fd3113b3cf707e404
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/ecs/sample/ECSSchedulerDriver.java
+  blob_sha: 426e212e912cb6ddb9c29bcf9c722abc479e479f
+  retrieved: true

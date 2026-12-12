@@ -1,0 +1,65 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:26:48+00:00'
+evidence_fingerprint: cbbef09f4731a6637744290e5678e6997ca471f002d83d3df3ecbf1e17721822
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-ipam
+  repository_id: 433173172
+  url: https://github.com/aws-ia/terraform-aws-ipam
+  description: Terraform Module for create AWS IPAM Resources
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-20T15:21:26Z'
+  stars: 59
+  readme_url: https://github.com/aws-ia/terraform-aws-ipam/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9b6856c30602675aadd5cffeee4dc954e86c39ba
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 8a7e98ce7eabe0362b55653522f3aa8197d6eb38
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This module helps deploy AWS IPAM including IPAM Pools, Provisioned CIDRs, and can help with sharing
+    those pools via AWS RAM.
+  why_used: Terraform Module for create AWS IPAM Resources
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Go
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-ipam/blob/main/README.md
+  path: README.md
+  blob_sha: 9b6856c30602675aadd5cffeee4dc954e86c39ba
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 18463
+    Go: 2291
+- type: Git tree
+  status: captured
+  sha: 8a7e98ce7eabe0362b55653522f3aa8197d6eb38
+  truncated: false

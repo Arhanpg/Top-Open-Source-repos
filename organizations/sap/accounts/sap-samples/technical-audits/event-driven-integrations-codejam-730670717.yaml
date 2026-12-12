@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:12:18+00:00'
+evidence_fingerprint: adcb7e9608d2584857c7fb6a41601af91601a0930c35bfca22b4199b51fd510a
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/event-driven-integrations-codejam
+  repository_id: 730670717
+  url: https://github.com/SAP-samples/event-driven-integrations-codejam
+  description: In this SAP CodeJam we will look at SAP Integration Suite, advanced event mesh and how we can use
+    it to connect our systems and services following an Event-driven architecture approach.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-08T11:18:09Z'
+  stars: 21
+  readme_url: https://github.com/SAP-samples/event-driven-integrations-codejam/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ed4d24025bed63b7d884b6ffa281f5b94d2bdd74
+  manifest_paths:
+  - Gemfile
+  - requirements.txt
+  - .devcontainer/Dockerfile
+  - exercises/08-cloudevents-sdk/code/package.json
+  - exercises/10-consume-message-from-CAP/code/edi-codejam-cap-processor/Dockerfile
+  - exercises/10-consume-message-from-CAP/code/edi-codejam-cap-processor/package.json
+  source_files_inspected:
+  - .sap/code/08-cloud-events-sdk/app.js
+  - .sap/code/10-consume-message-from-CAP/server.js
+  - exercises/08-cloudevents-sdk/code/app.js
+  - exercises/10-consume-message-from-CAP/code/edi-codejam-cap-processor/srv/server.js
+  repository_tree:
+    status: captured
+    sha: f1fae13c0b5ca6811e9755cc0b587dac285ef6c1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: In this SAP CodeJam we will look at SAP Integration Suite, advanced event mesh and how we can use it
+    to connect our systems and services following an Event-driven architecture approach.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - JavaScript
+    - CAP CDS
+    - Python
+    - Shell
+    - Ruby
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/sqlite'
+    - '@sap/cds'
+    - '@sap/ux-specification'
+    - ajv
+    - ajv-formats
+    - amqp10
+    - beautifulsoup4
+    - cloudevents
+    - dotenv
+    - express
+    - jsonschema
+    - qrcode
+    - requests
+    - solace-pubsubplus
+    - solclientjs
+    - sqlite3
+    build_and_package_tools:
+    - Docker build configuration
+    - Bundler manifest
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .sap/code/08-cloud-events-sdk/app.js,
+    .sap/code/10-consume-message-from-CAP/server.js, exercises/08-cloudevents-sdk/code/app.js, exercises/10-consume-message-from-CAP/code/edi-codejam-cap-processor/srv/server.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/event-driven-integrations-codejam/blob/main/README.md
+  path: README.md
+  blob_sha: ed4d24025bed63b7d884b6ffa281f5b94d2bdd74
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 6b794faca63f56288d7af8ba8eb3b59f48e5a553
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f5310185f97f775ac82396964d8be25b7f719233
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 60773acfdcead602487dce81c3679fd1c517c2e3
+  retrieved: true
+- type: manifest
+  path: exercises/08-cloudevents-sdk/code/package.json
+  blob_sha: b1bbc5eb0ec64b08f211daa5ce3096b0aece2408
+  retrieved: true
+- type: manifest
+  path: exercises/10-consume-message-from-CAP/code/edi-codejam-cap-processor/Dockerfile
+  blob_sha: 218caa817f9a22c0addfae8eb1ec4df767988fd1
+  retrieved: true
+- type: manifest
+  path: exercises/10-consume-message-from-CAP/code/edi-codejam-cap-processor/package.json
+  blob_sha: 46bcf66b42cf174998e52656d39a2e8098f2bb8a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 268841
+    JavaScript: 25558
+    CAP CDS: 7663
+    Python: 4260
+    Shell: 2719
+    Ruby: 1383
+    Dockerfile: 643
+- type: Git tree
+  status: captured
+  sha: f1fae13c0b5ca6811e9755cc0b587dac285ef6c1
+  truncated: false
+- type: source_file
+  path: .sap/code/08-cloud-events-sdk/app.js
+  blob_sha: 3093a647ac3edad8b160f45ecefde4a31915801f
+  retrieved: true
+- type: source_file
+  path: .sap/code/10-consume-message-from-CAP/server.js
+  blob_sha: d98b7bc6615700894d113760ae66a45a04f32c14
+  retrieved: true
+- type: source_file
+  path: exercises/08-cloudevents-sdk/code/app.js
+  blob_sha: 60c2647074225b88610d1a7f853ab980b5da8978
+  retrieved: true
+- type: source_file
+  path: exercises/10-consume-message-from-CAP/code/edi-codejam-cap-processor/srv/server.js
+  blob_sha: 71f5ac339ee7383e1f9b2c04fa2f665f07f0225d
+  retrieved: true

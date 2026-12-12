@@ -1,0 +1,171 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:09:06+00:00'
+evidence_fingerprint: a421c3bc6f72ab9cbb5fcb190228f888e582d9ec24c3637b0745426ade00ffd7
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Q2RTX
+  repository_id: 189627391
+  url: https://github.com/NVIDIA/Q2RTX
+  description: NVIDIA’s implementation of RTX ray-tracing in Quake II
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-11T04:41:41Z'
+  stars: 1319
+  readme_url: https://github.com/NVIDIA/Q2RTX/blob/master/readme.md
+  readme_path: readme.md
+  readme_sha: ee41d1a06420fa26fc8b9a5cbe480383b0ec8a21
+  manifest_paths:
+  - CMakeLists.txt
+  - extern/CMakeLists.txt
+  - src/CMakeLists.txt
+  source_files_inspected:
+  - src/client/main.c
+  - src/client/sound/main.c
+  - src/refresh/gl/main.c
+  - src/server/main.c
+  repository_tree:
+    status: captured
+    sha: 02d792718bc23ae6d20a88ae9040733612bc1710
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This repository is no longer maintained.**'
+  why_used: NVIDIA’s implementation of RTX ray-tracing in Quake II
+  core_features:
+  - name: Caustics approximation and coloring of light that passes through tinted glass
+    description: Caustics approximation and coloring of light that passes through tinted glass
+    evidence:
+    - README.md#Features
+  - name: Cutting-edge denoising technology
+    description: Cutting-edge denoising technology
+    evidence:
+    - README.md#Features
+  - name: Cylindrical projection mode
+    description: Cylindrical projection mode
+    evidence:
+    - README.md#Features
+  - name: Dynamic lighting for items such as blinking lights, signs, switches, elevators and moving objects
+    description: Dynamic lighting for items such as blinking lights, signs, switches, elevators and moving objects
+    evidence:
+    - README.md#Features
+  - name: Dynamic real-time "time of day" lighting
+    description: Dynamic real-time "time of day" lighting
+    evidence:
+    - README.md#Features
+  - name: Flare gun and other high-detail weapons
+    description: Flare gun and other high-detail weapons
+    evidence:
+    - README.md#Features
+  - name: High-quality screenshot mode
+    description: High-quality screenshot mode
+    evidence:
+    - README.md#Features
+  - name: Multi-GPU (SLI) support
+    description: Multi-GPU (SLI) support
+    evidence:
+    - README.md#Features
+  - name: Multiplayer modes (deathmatch and cooperative)
+    description: Multiplayer modes (deathmatch and cooperative)
+    evidence:
+    - README.md#Features
+  - name: Optional two-bounce indirect illumination
+    description: Optional two-bounce indirect illumination
+    evidence:
+    - README.md#Features
+  - name: Particles, laser beams, and new explosion sprites
+    description: Particles, laser beams, and new explosion sprites
+    evidence:
+    - README.md#Features
+  - name: Physically based materials, including roughness, metallic, emissive, and normal maps
+    description: Physically based materials, including roughness, metallic, emissive, and normal maps
+    evidence:
+    - README.md#Features
+  - name: Player avatar (casting shadows, visible in reflections)
+    description: Player avatar (casting shadows, visible in reflections)
+    evidence:
+    - README.md#Features
+  - name: Recursive reflections and refractions on water and glass, mirror, and screen surfaces
+    description: Recursive reflections and refractions on water and glass, mirror, and screen surfaces
+    evidence:
+    - README.md#Features
+  - name: Procedural environments (sky, mountains, clouds that react to lighting; also space)
+    description: Procedural environments (sky, mountains, clouds that react to lighting; also space)
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C
+    - GLSL
+    - CMake
+    - Python
+    - NSIS
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/client/main.c,
+    src/client/sound/main.c, src/refresh/gl/main.c, src/server/main.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Q2RTX/blob/master/readme.md
+  path: readme.md
+  blob_sha: ee41d1a06420fa26fc8b9a5cbe480383b0ec8a21
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: d4eda265e7d1859979d9a514d6a38b9704a11490
+  retrieved: true
+- type: manifest
+  path: extern/CMakeLists.txt
+  blob_sha: 9b77e66f879e8f15c411228712fa9a4c61239d78
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: 398297bdaeba345445632622d13d194474d1aed8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 6437707
+    GLSL: 91749
+    CMake: 30945
+    Python: 10724
+    NSIS: 7241
+    Shell: 2879
+    Batchfile: 879
+- type: Git tree
+  status: captured
+  sha: 02d792718bc23ae6d20a88ae9040733612bc1710
+  truncated: false
+- type: source_file
+  path: src/client/main.c
+  blob_sha: 9a3d00ac2e035c035c562b739fbcc4f35ab6c8d7
+  retrieved: true
+- type: source_file
+  path: src/client/sound/main.c
+  blob_sha: c5ddf219d9d11af76c8b2db1995a9456a081f4e3
+  retrieved: true
+- type: source_file
+  path: src/refresh/gl/main.c
+  blob_sha: 575047853a01047eb13df8fd2bb963ac5fb7c98c
+  retrieved: true
+- type: source_file
+  path: src/server/main.c
+  blob_sha: e7ee7529ea43e63440553e21ed1cc55ee10a79a6
+  retrieved: true

@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:22:09+00:00'
+evidence_fingerprint: 2e8d63e4630c234825ab4d0806357507b88a93c254953e745cce61c283265c7f
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-nio-examples
+  repository_id: 148514210
+  url: https://github.com/apple/swift-nio-examples
+  description: examples of how to use swift-nio
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-07T15:01:20Z'
+  stars: 256
+  readme_url: https://github.com/apple/swift-nio-examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4c2bcad1b946c12d05587e88ebd69565e48316c3
+  manifest_paths: []
+  source_files_inspected:
+  - backpressure-file-io-channel/Package.swift
+  - backpressure-file-io-channel/Sources/BackpressureChannelToFileIO/FileIOChannelWriteCoordinator.swift
+  - backpressure-file-io-channel/Sources/BackpressureChannelToFileIO/SaveEverythingHTTPServer.swift
+  - backpressure-file-io-channel/Sources/BackpressureChannelToFileIODemo/main.swift
+  repository_tree:
+    status: captured
+    sha: 3db5db2999082d27586f3665c99dc4bdc7024e37
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The point of this repository is to be a collection of ready-to-use SwiftNIO example apps. The other apple/swift-nio
+    repositories contain libraries which do sometimes contain example code but usually not whole applications.
+  why_used: examples of how to use swift-nio
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backpressure-file-io-channel/Package.swift,
+    backpressure-file-io-channel/Sources/BackpressureChannelToFileIO/FileIOChannelWriteCoordinator.swift, backpressure-file-io-channel/Sources/BackpressureChannelToFileIO/SaveEverythingHTTPServer.swift,
+    backpressure-file-io-channel/Sources/BackpressureChannelToFileIODemo/main.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-nio-examples/blob/main/README.md
+  path: README.md
+  blob_sha: 4c2bcad1b946c12d05587e88ebd69565e48316c3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 275858
+    Shell: 4120
+- type: Git tree
+  status: captured
+  sha: 3db5db2999082d27586f3665c99dc4bdc7024e37
+  truncated: false
+- type: source_file
+  path: backpressure-file-io-channel/Package.swift
+  blob_sha: 989c197bee10dc59bf60fb9b6e9612bb37245273
+  retrieved: true
+- type: source_file
+  path: backpressure-file-io-channel/Sources/BackpressureChannelToFileIO/FileIOChannelWriteCoordinator.swift
+  blob_sha: 681bf65ac9dda1b6e55c21ed5d289004f22858be
+  retrieved: true
+- type: source_file
+  path: backpressure-file-io-channel/Sources/BackpressureChannelToFileIO/SaveEverythingHTTPServer.swift
+  blob_sha: bca132e01c5523c4731bca3c519ce42fad08c578
+  retrieved: true
+- type: source_file
+  path: backpressure-file-io-channel/Sources/BackpressureChannelToFileIODemo/main.swift
+  blob_sha: 54d8bac30cc19963e5253c8612fa2139cd2a1b3a
+  retrieved: true

@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:14:09+00:00'
+evidence_fingerprint: 93612bffbef6a9eee2bcd44478621009f797704fb398a468f97a89899b048a69
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-IoT-Security-Agent-CS
+  repository_id: 178157165
+  url: https://github.com/Azure/Azure-IoT-Security-Agent-CS
+  description: Secure Azure IoT solutions end to end
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-07T20:23:15Z'
+  stars: 11
+  readme_url: https://github.com/Azure/Azure-IoT-Security-Agent-CS/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9cd0a9c3200e2bd5991d50567423066ebc426101
+  manifest_paths: []
+  source_files_inspected:
+  - src/Agent/AgentAssemblySharedInfo.cs
+  - src/Agent/Core/AgentBase.cs
+  - src/Agent/Core/AgentTelemetry/Counter.cs
+  - src/Agent/Core/AgentTelemetry/CounterType.cs
+  repository_tree:
+    status: captured
+    sha: 541dbc790f06820a801224932fc05b2b9b2e0c01
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: title="Azure Security Center for IoT" width="100" height="158">
+  why_used: Secure Azure IoT solutions end to end
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    - PowerShell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Agent/AgentAssemblySharedInfo.cs,
+    src/Agent/Core/AgentBase.cs, src/Agent/Core/AgentTelemetry/Counter.cs, src/Agent/Core/AgentTelemetry/CounterType.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Security Agent - C: ASC for IoT provides reference architecture for security agents that log, process, aggregate,
+    and send security data through IoT hub.'
+  - 'Security Agent - C: Security agents are designed to work in a constrained IoT environment, and are highly customizable
+    in terms of values they provide when compared to the resources they consume.'
+  - 'Security Agent - C: Security agents support the following IoT solution features:'
+  - 'Security Agent - C: - Collect raw security events from the underlying OS (Linux, Windows). To learn more about
+    available security data collectors, see ASC for IoT agent configuration.'
+  - 'Security Agent - C: - Aggregate raw security events into messages sent through IoT hub.'
+  - 'Security Agent - C: - Authenticate with existing device identity, or a dedicated module identity. See Security
+    agent authentication methods to learn more.'
+  - 'Security Agent - C: - Configure remotely through use of the atpforiot module twin. To learn more, see Configure
+    an ASC for IoT agent.'
+  - 'Security Agent - C: In this repository, you will find source code and binaries of C#-based security agents
+    for Linux and Windows.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-IoT-Security-Agent-CS/blob/master/README.md
+  path: README.md
+  blob_sha: 9cd0a9c3200e2bd5991d50567423066ebc426101
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 709348
+    Shell: 18240
+    PowerShell: 9859
+    Batchfile: 1654
+- type: Git tree
+  status: captured
+  sha: 541dbc790f06820a801224932fc05b2b9b2e0c01
+  truncated: false
+- type: source_file
+  path: src/Agent/AgentAssemblySharedInfo.cs
+  blob_sha: d7777fb1b377fd9522545c53a2a65f821a144296
+  retrieved: true
+- type: source_file
+  path: src/Agent/Core/AgentBase.cs
+  blob_sha: 96e99808b76125650565262cecea1e6e33391f70
+  retrieved: true
+- type: source_file
+  path: src/Agent/Core/AgentTelemetry/Counter.cs
+  blob_sha: b885b301579c3d117497a620431a34f6ff0848c0
+  retrieved: true
+- type: source_file
+  path: src/Agent/Core/AgentTelemetry/CounterType.cs
+  blob_sha: e9e42a8e3897b2999bb3a67135cd3b88986c5355
+  retrieved: true

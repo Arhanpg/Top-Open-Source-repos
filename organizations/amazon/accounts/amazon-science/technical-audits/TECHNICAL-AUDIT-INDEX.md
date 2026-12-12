@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-12T03:11:54+00:00
+Updated: 2026-12-12T17:31:01+00:00
 
 ## Status counts
 
-- evidence_only: 180
+- evidence_only: 190
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -65,10 +65,20 @@ Updated: 2026-12-12T03:11:54+00:00
 | benchproofer-1415967247 | evidence_only | [benchproofer-1415967247.md](benchproofer-1415967247.md) | [benchproofer-1415967247.yaml](benchproofer-1415967247.yaml) |
 | beyondcorrelation-904499362 | evidence_only | [beyondcorrelation-904499362.md](beyondcorrelation-904499362.md) | [beyondcorrelation-904499362.yaml](beyondcorrelation-904499362.yaml) |
 | bias-bounties-488743531 | evidence_only | [bias-bounties-488743531.md](bias-bounties-488743531.md) | [bias-bounties-488743531.yaml](bias-bounties-488743531.yaml) |
+| bigdetection-465210616 | evidence_only | [bigdetection-465210616.md](bigdetection-465210616.md) | [bigdetection-465210616.yaml](bigdetection-465210616.yaml) |
+| bio-mqm-dataset-757762778 | evidence_only | [bio-mqm-dataset-757762778.md](bio-mqm-dataset-757762778.md) | [bio-mqm-dataset-757762778.yaml](bio-mqm-dataset-757762778.yaml) |
 | blurringblockboundaries-1477592368 | evidence_only | [blurringblockboundaries-1477592368.md](blurringblockboundaries-1477592368.md) | [blurringblockboundaries-1477592368.yaml](blurringblockboundaries-1477592368.yaml) |
+| bo-early-stopping-507845416 | evidence_only | [bo-early-stopping-507845416.md](bo-early-stopping-507845416.md) | [bo-early-stopping-507845416.yaml](bo-early-stopping-507845416.yaml) |
+| bold-343917958 | evidence_only | [bold-343917958.md](bold-343917958.md) | [bold-343917958.yaml](bold-343917958.yaml) |
+| boon-598683410 | evidence_only | [boon-598683410.md](boon-598683410.md) | [boon-598683410.yaml](boon-598683410.yaml) |
+| boostedadassp-781160324 | evidence_only | [boostedadassp-781160324.md](boostedadassp-781160324.md) | [boostedadassp-781160324.yaml](boostedadassp-781160324.yaml) |
 | bopro-iclr-2025-940306804 | evidence_only | [bopro-iclr-2025-940306804.md](bopro-iclr-2025-940306804.md) | [bopro-iclr-2025-940306804.yaml](bopro-iclr-2025-940306804.yaml) |
 | buggy-aware-codelm-853481244 | evidence_only | [buggy-aware-codelm-853481244.md](buggy-aware-codelm-853481244.md) | [buggy-aware-codelm-853481244.yaml](buggy-aware-codelm-853481244.yaml) |
+| buggy-code-completion-725331940 | evidence_only | [buggy-code-completion-725331940.md](buggy-code-completion-725331940.md) | [buggy-code-completion-725331940.yaml](buggy-code-completion-725331940.yaml) |
 | byokg-naacl24-780143645 | evidence_only | [byokg-naacl24-780143645.md](byokg-naacl24-780143645.md) | [byokg-naacl24-780143645.yaml](byokg-naacl24-780143645.yaml) |
+| c2f-seg-734183459 | evidence_only | [c2f-seg-734183459.md](c2f-seg-734183459.md) | [c2f-seg-734183459.yaml](c2f-seg-734183459.yaml) |
+| ca-map-1130027944 | evidence_only | [ca-map-1130027944.md](ca-map-1130027944.md) | [ca-map-1130027944.yaml](ca-map-1130027944.yaml) |
+| cadical-499660589 | evidence_only | [cadical-499660589.md](cadical-499660589.md) | [cadical-499660589.yaml](cadical-499660589.yaml) |
 | cdsl-naacl2025-929160276 | evidence_only | [cdsl-naacl2025-929160276.md](cdsl-naacl2025-929160276.md) | [cdsl-naacl2025-929160276.yaml](cdsl-naacl2025-929160276.yaml) |
 | ceret-llm-refine-779371193 | evidence_only | [ceret-llm-refine-779371193.md](ceret-llm-refine-779371193.md) | [ceret-llm-refine-779371193.yaml](ceret-llm-refine-779371193.yaml) |
 | chaitea-chat-interaction-autocomplete-895491284 | evidence_only | [chaitea-chat-interaction-autocomplete-895491284.md](chaitea-chat-interaction-autocomplete-895491284.md) | [chaitea-chat-interaction-autocomplete-895491284.yaml](chaitea-chat-interaction-autocomplete-895491284.yaml) |

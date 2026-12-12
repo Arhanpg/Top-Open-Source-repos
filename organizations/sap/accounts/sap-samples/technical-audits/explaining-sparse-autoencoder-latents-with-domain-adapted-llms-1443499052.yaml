@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:23:05+00:00'
+evidence_fingerprint: 9d4b712ae4f81bc8625e37d73024807fe8999b83a7da19bd0a7be8e36091806b
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/explaining-sparse-autoencoder-latents-with-domain-adapted-llms
+  repository_id: 1443499052
+  url: https://github.com/SAP-samples/explaining-sparse-autoencoder-latents-with-domain-adapted-llms
+  description: '"Explaining Sparse Autoencoder Latents With Domain Adapted LLMS" aims to investigate how to best
+    explain features of an LLM.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-04T17:39:28Z'
+  stars: 1
+  readme_url: https://github.com/SAP-samples/explaining-sparse-autoencoder-latents-with-domain-adapted-llms/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e372fe43cf39afb8a761b362ccc0768d9bb82875
+  manifest_paths:
+  - Interpretability-App/requirements.txt
+  source_files_inspected:
+  - Interpretability-App/viewer/app.py
+  - Interpretability-App/pipeline/run_manager.py
+  - Interpretability-App/scripts/00_generate_dataset/generate_dataset.py
+  - Interpretability-App/scripts/01_collect_activations/collect_activations.py
+  repository_tree:
+    status: captured
+    sha: 8b271ef14fd174d76674fa057b3759a777bdabbc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the code and experimental results for our work on **explaining sparse autoencoder
+    (SAE) latents using domain-adapted large language models**.
+  why_used: '"Explaining Sparse Autoencoder Latents With Domain Adapted LLMS" aims to investigate how to best explain
+    features of an LLM.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - JavaScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - datasets
+    - flask
+    - generative-ai-hub-sdk
+    - huggingface-hub
+    - matplotlib
+    - numpy
+    - pandas
+    - python-dotenv
+    - requests
+    - safetensors
+    - scikit-learn
+    - scipy
+    - sentencepiece
+    - torch
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Interpretability-App/viewer/app.py,
+    Interpretability-App/pipeline/run_manager.py, Interpretability-App/scripts/00_generate_dataset/generate_dataset.py,
+    Interpretability-App/scripts/01_collect_activations/collect_activations.py'
+  setup_and_usage:
+  - 'Download and Installation: git clone https://github.com/SAP-samples/explaining-sparse-autoencoder-latents-with-domain-adapted-llms.git'
+  - 'Download and Installation: cd explaining-sparse-autoencoder-latents-with-domain-adapted-llms'
+  limitations:
+  - 'Known Issues: - The pipeline scripts under Paper-Code/ contain absolute cluster paths, SLURM'
+  - 'Known Issues: directives, and internal model checkpoint names from the original research environment. They
+    are'
+  - 'Known Issues: provided for transparency and reproducibility and are expected to be adapted before use elsewhere.'
+  - 'Known Issues: - Some result files under Paper-Results/ are large (up to ~64 MB).'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/explaining-sparse-autoencoder-latents-with-domain-adapted-llms/blob/main/README.md
+  path: README.md
+  blob_sha: e372fe43cf39afb8a761b362ccc0768d9bb82875
+  retrieved: true
+- type: manifest
+  path: Interpretability-App/requirements.txt
+  blob_sha: 9bd35bb6d09592ce8996721cda19b8925fa7c2d2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 510533
+    Shell: 135888
+    JavaScript: 48339
+    CSS: 20336
+    HTML: 16407
+- type: Git tree
+  status: captured
+  sha: 8b271ef14fd174d76674fa057b3759a777bdabbc
+  truncated: false
+- type: source_file
+  path: Interpretability-App/viewer/app.py
+  blob_sha: f117bb749a3b62f0c76687ba652a567afb7960d2
+  retrieved: true
+- type: source_file
+  path: Interpretability-App/pipeline/run_manager.py
+  blob_sha: 028f0a37d432ac6c99a5cfdefa37b6abd6d9b85c
+  retrieved: true
+- type: source_file
+  path: Interpretability-App/scripts/00_generate_dataset/generate_dataset.py
+  blob_sha: 2fd5b51a8f71431962d7ba8b5320253aa980b80a
+  retrieved: true
+- type: source_file
+  path: Interpretability-App/scripts/01_collect_activations/collect_activations.py
+  blob_sha: c7607db03fecf0418216bcadccb7ac45e8a5a40c
+  retrieved: true

@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:30:26+00:00'
+evidence_fingerprint: 4711f3c5f14f1a9e46b840e6e788c80e08eb44556ec93de57404cdfd16a7d85e
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/ef6tools
+  repository_id: 317711432
+  url: https://github.com/dotnet/ef6tools
+  description: This is the codebase for the Entity Framework 6 and LINQ-To-SQL designers.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-09T07:42:55Z'
+  stars: 36
+  readme_url: https://github.com/dotnet/ef6tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 63e4514b71efd546d1d1992ec763e05d1fa4b028
+  manifest_paths: []
+  source_files_inspected:
+  - src/Common/AssemblyExtensions.cs
+  - src/Common/ByteExtensions.cs
+  - src/Common/Check.cs
+  - src/Common/DatabaseName.cs
+  repository_tree:
+    status: captured
+    sha: 89a345220cf08bea6e90973e060d4709e290ccf7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Entity Framework 6 (EF6) is an object-relational mapper that enables .NET developers to work with relational
+    data using domain-specific objects. It eliminates the need for most of the data-access code that developers
+    usually need to write.
+  why_used: This is the codebase for the Entity Framework 6 and LINQ-To-SQL designers.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - 1C Enterprise
+    - Rich Text Format
+    - Visual Basic .NET
+    - Smalltalk
+    - ASL
+    - PowerShell
+    - Batchfile
+    - TSQL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Common/AssemblyExtensions.cs,
+    src/Common/ByteExtensions.cs, src/Common/Check.cs, src/Common/DatabaseName.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/ef6tools/blob/main/README.md
+  path: README.md
+  blob_sha: 63e4514b71efd546d1d1992ec763e05d1fa4b028
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 14265533
+    1C Enterprise: 278755
+    Rich Text Format: 111918
+    Visual Basic .NET: 86006
+    Smalltalk: 49580
+    ASL: 37930
+    PowerShell: 4241
+    Batchfile: 671
+    TSQL: 530
+- type: Git tree
+  status: captured
+  sha: 89a345220cf08bea6e90973e060d4709e290ccf7
+  truncated: false
+- type: source_file
+  path: src/Common/AssemblyExtensions.cs
+  blob_sha: d88d46bcf5ea602253c90d1f6915a69b4ca5d708
+  retrieved: true
+- type: source_file
+  path: src/Common/ByteExtensions.cs
+  blob_sha: 8ac1f0820249e26a2ce96ca9ceb92efcce768ded
+  retrieved: true
+- type: source_file
+  path: src/Common/Check.cs
+  blob_sha: 68c513613656d958fb3d15504d96e03779fbeddc
+  retrieved: true
+- type: source_file
+  path: src/Common/DatabaseName.cs
+  blob_sha: 56e056f264c784f8a18b2b1563467a915c74e336
+  retrieved: true

@@ -1,0 +1,200 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:04:18+00:00'
+evidence_fingerprint: d81f939949d56af3a20d6c440f6cbb2ead8de3e181da682fb8e7744726c10c1b
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/agents-cli
+  repository_id: 1205137520
+  url: https://github.com/google/agents-cli
+  description: The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying
+    AI agents on Google Cloud.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T14:12:06Z'
+  stars: 6524
+  readme_url: https://github.com/google/agents-cli/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9cab6edc6aee5f86b5f31e0ae79ccfed303eb4dd
+  manifest_paths:
+  - pyproject.toml
+  - docs/package.json
+  - extensions/claude/template/Dockerfile
+  - extensions/claude/template/pyproject.toml
+  - extensions/langchain/template/pyproject.toml
+  - src/google/agents/cli/scaffold/agents/adk_go/Dockerfile
+  source_files_inspected:
+  - src/google/agents/cli/main.py
+  - src/google/agents/cli/scaffold/agents/adk_go/main.go
+  - src/google/agents/cli/scaffold/agents/adk_java/src/main/java/{{cookiecutter.java_package_path}}/Main.java
+  - src/google/agents/cli/scaffold/agents/adk_ts/app/server.ts
+  repository_tree:
+    status: captured
+    sha: c0179d2fee5df5b64e05688426fd21ce5f25d20d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying
+    AI agents on Google Cloud.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    - Go
+    - Kotlin
+    - Java
+    - Makefile
+    - TypeScript
+    - Dockerfile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@shikijs/rehype'
+    - PyYAML
+    - a2a-sdk
+    - anyio
+    - astro
+    - asyncpg
+    - backoff
+    - claude-agent-sdk
+    - click
+    - cookiecutter
+    - fastapi
+    - filelock
+    - gcsfs
+    - github-slugger
+    - google-auth
+    - google-cloud-aiplatform
+    - google-cloud-bigquery
+    - google-cloud-logging
+    - google-cloud-resource-manager
+    - gray-matter
+    - hast-util-to-string
+    - httpx
+    - jinja2
+    - js-yaml
+    - langchain
+    - langchain-core
+    - langchain-google-genai
+    - langgraph
+    - langgraph-checkpoint-postgres
+    - langgraph-cli
+    - openinference-instrumentation-claude-agent-sdk
+    - opentelemetry-exporter-gcp-logging
+    - opentelemetry-exporter-gcp-trace
+    - opentelemetry-exporter-otlp-proto-http
+    - opentelemetry-instrumentation-genai-langchain
+    - opentelemetry-instrumentation-google-genai
+    - opentelemetry-resourcedetector-gcp
+    - opentelemetry-util-genai
+    - packaging
+    - pagefind
+    - pandas
+    - pathspec
+    - protobuf
+    - psutil
+    - psycopg
+    - psycopg-pool
+    - pydantic
+    - pyopenssl
+    - python-dotenv
+    - rehype-raw
+    - rehype-slug
+    - rehype-stringify
+    - remark-gfm
+    - remark-parse
+    - remark-rehype
+    - requests
+    - rich
+    - shiki
+    - starlette
+    - tomlkit
+    - tqdm
+    - unified
+    - unist-util-visit
+    - uvicorn
+    - websockets
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/google/agents/cli/main.py,
+    src/google/agents/cli/scaffold/agents/adk_go/main.go, src/google/agents/cli/scaffold/agents/adk_java/src/main/java/{{cookiecutter.java_package_path}}/Main.java,
+    src/google/agents/cli/scaffold/agents/adk_ts/app/server.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/agents-cli/blob/main/README.md
+  path: README.md
+  blob_sha: 9cab6edc6aee5f86b5f31e0ae79ccfed303eb4dd
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 09f29e22074da5335fe67add9edf2dcf62a3ffc8
+  retrieved: true
+- type: manifest
+  path: docs/package.json
+  blob_sha: 1cffee5246deb0f0a8159eb9acfb24b1d435177a
+  retrieved: true
+- type: manifest
+  path: extensions/claude/template/Dockerfile
+  blob_sha: feaaf5e2e1da67daeecac63ec795ee0b32035605
+  retrieved: true
+- type: manifest
+  path: extensions/claude/template/pyproject.toml
+  blob_sha: 0dd02ec152c1fcc3b532db64aa63730a027befeb
+  retrieved: true
+- type: manifest
+  path: extensions/langchain/template/pyproject.toml
+  blob_sha: 57b3c189b13ac4a4c11b2b084e4fcc7b320a338b
+  retrieved: true
+- type: manifest
+  path: src/google/agents/cli/scaffold/agents/adk_go/Dockerfile
+  blob_sha: f14553eb42b6e843300133b6a761f2e4ff66931a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2515312
+    HCL: 200921
+    Go: 64611
+    Kotlin: 51375
+    Java: 46767
+    Makefile: 27722
+    TypeScript: 21306
+    Dockerfile: 15363
+    JavaScript: 571
+- type: Git tree
+  status: captured
+  sha: c0179d2fee5df5b64e05688426fd21ce5f25d20d
+  truncated: false
+- type: source_file
+  path: src/google/agents/cli/main.py
+  blob_sha: f41ef145fd4271e1df09e98d0bdca3cfa0bbd3f2
+  retrieved: true
+- type: source_file
+  path: src/google/agents/cli/scaffold/agents/adk_go/main.go
+  blob_sha: a42f9cd0975dcc49b3e16e07d88356349aae9ea9
+  retrieved: true
+- type: source_file
+  path: src/google/agents/cli/scaffold/agents/adk_java/src/main/java/{{cookiecutter.java_package_path}}/Main.java
+  blob_sha: 72e74e94da384c0c6e8122444729c92a32b7ab10
+  retrieved: true
+- type: source_file
+  path: src/google/agents/cli/scaffold/agents/adk_ts/app/server.ts
+  blob_sha: 1e27c84591d00837b8258026760c6189544773a6
+  retrieved: true

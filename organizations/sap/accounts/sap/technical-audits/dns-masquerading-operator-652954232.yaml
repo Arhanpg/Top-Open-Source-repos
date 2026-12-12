@@ -1,0 +1,200 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:14:58+00:00'
+evidence_fingerprint: f1617674d9e652774d26f0ec746e8fb1982fe9ecd14cfa6b27e3f15107ebfdb2
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/dns-masquerading-operator
+  repository_id: 652954232
+  url: https://github.com/SAP/dns-masquerading-operator
+  description: DNS masquerading for Kubernetes clusters
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-06T02:12:18Z'
+  stars: 2
+  readme_url: https://github.com/SAP/dns-masquerading-operator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3ade27e81bb213758c697426d6e120c4f65078c7
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - main.go
+  - pkg/client/clientset/versioned/clientset.go
+  - pkg/client/clientset/versioned/fake/clientset_generated.go
+  - pkg/client/clientset/versioned/fake/doc.go
+  repository_tree:
+    status: captured
+    sha: 4dd6912336371bdf4fc95f263d59c219624d1147
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Some Kubernetes providers offer a mechanism to enhance configuration of the cluster-internal DNS (which
+    is usually coredns). For example:'
+  why_used: DNS masquerading for Kubernetes clusters
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Masterminds/semver/v3
+    - github.com/beorn7/perks
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch/v5
+    - github.com/fatih/color
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/go-task/slim-sprig/v3
+    - github.com/gobuffalo/flect
+    - github.com/golang/protobuf
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/google/uuid
+    - github.com/gorilla/websocket
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-multierror
+    - github.com/inconshreveable/mousetrap
+    - github.com/json-iterator/go
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/moby/spdystream
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/sap/go-generics
+    - github.com/spf13/afero
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/x448/float16
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - gomodules.xyz/jsonpatch/v2
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - istio.io/api
+    - istio.io/client-go
+    - k8s.io/api
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/code-generator
+    - k8s.io/gengo/v2
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/streaming
+    - k8s.io/utils
+    - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/controller-runtime/tools/setup-envtest
+    - sigs.k8s.io/controller-tools
+    - sigs.k8s.io/json
+    - sigs.k8s.io/randfill
+    - sigs.k8s.io/structured-merge-diff/v6
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, pkg/client/clientset/versioned/clientset.go,
+    pkg/client/clientset/versioned/fake/clientset_generated.go, pkg/client/clientset/versioned/fake/doc.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/dns-masquerading-operator/blob/main/README.md
+  path: README.md
+  blob_sha: 3ade27e81bb213758c697426d6e120c4f65078c7
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 84428d92aad701d1b989e59601ad5c69f1fd5148
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 441a21f79d7e7d8e16891676b4fdebd01f26ac6c
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: b3399ed94cdde6c31e70b33631b143b807ebdd05
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 100395
+    Makefile: 5474
+    Shell: 4300
+    Dockerfile: 1035
+- type: Git tree
+  status: captured
+  sha: 4dd6912336371bdf4fc95f263d59c219624d1147
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: de2ff417da0ef015dd298405746fb94d9926e40c
+  retrieved: true
+- type: source_file
+  path: pkg/client/clientset/versioned/clientset.go
+  blob_sha: b45070f292f0550a34596fcae0d727d0b5620eb6
+  retrieved: true
+- type: source_file
+  path: pkg/client/clientset/versioned/fake/clientset_generated.go
+  blob_sha: 2b2ec0e874b0a8742deb92e310b820d885569c42
+  retrieved: true
+- type: source_file
+  path: pkg/client/clientset/versioned/fake/doc.go
+  blob_sha: f9ea3be864d4184a1029b945f49dcb119e2dc57b
+  retrieved: true

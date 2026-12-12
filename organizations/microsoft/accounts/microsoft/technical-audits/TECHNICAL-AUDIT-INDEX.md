@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-12T03:11:37+00:00
+Updated: 2026-12-12T17:30:50+00:00
 
 ## Status counts
 
-- evidence_only: 138
+- evidence_only: 148
 - manual_reviewed: 3
 
 ## Repository dossiers
@@ -73,7 +73,17 @@ Updated: 2026-12-12T03:11:37+00:00
 | agentasjudge-1000105387 | evidence_only | [agentasjudge-1000105387.md](agentasjudge-1000105387.md) | [agentasjudge-1000105387.yaml](agentasjudge-1000105387.yaml) |
 | agentevaluator-for-copilot-studio-1291443474 | evidence_only | [agentevaluator-for-copilot-studio-1291443474.md](agentevaluator-for-copilot-studio-1291443474.md) | [agentevaluator-for-copilot-studio-1291443474.yaml](agentevaluator-for-copilot-studio-1291443474.yaml) |
 | agenthosting-cli-1406409896 | evidence_only | [agenthosting-cli-1406409896.md](agenthosting-cli-1406409896.md) | [agenthosting-cli-1406409896.yaml](agenthosting-cli-1406409896.yaml) |
+| agentic-shiksha-1283702509 | evidence_only | [agentic-shiksha-1283702509.md](agentic-shiksha-1283702509.md) | [agentic-shiksha-1283702509.yaml](agentic-shiksha-1283702509.yaml) |
+| agenticcookbook-807060479 | evidence_only | [agenticcookbook-807060479.md](agenticcookbook-807060479.md) | [agenticcookbook-807060479.yaml](agenticcookbook-807060479.yaml) |
 | agentplatformadvisor-1204134887 | evidence_only | [agentplatformadvisor-1204134887.md](agentplatformadvisor-1204134887.md) | [agentplatformadvisor-1204134887.yaml](agentplatformadvisor-1204134887.yaml) |
+| agentrx-1179342776 | evidence_only | [agentrx-1179342776.md](agentrx-1179342776.md) | [agentrx-1179342776.yaml](agentrx-1179342776.yaml) |
+| agents-883315339 | evidence_only | [agents-883315339.md](agents-883315339.md) | [agents-883315339.yaml](agents-883315339.yaml) |
+| agents-for-enhanced-customer-care-solution-accelerator-924884794 | evidence_only | [agents-for-enhanced-customer-care-solution-accelerator-924884794.md](agents-for-enhanced-customer-care-solution-accelerator-924884794.md) | [agents-for-enhanced-customer-care-solution-accelerator-924884794.yaml](agents-for-enhanced-customer-care-solution-accelerator-924884794.yaml) |
+| agents-for-js-884413911 | evidence_only | [agents-for-js-884413911.md](agents-for-js-884413911.md) | [agents-for-js-884413911.yaml](agents-for-js-884413911.yaml) |
+| agents-for-net-884411799 | evidence_only | [agents-for-net-884411799.md](agents-for-net-884411799.md) | [agents-for-net-884411799.yaml](agents-for-net-884411799.yaml) |
+| agents-league-aisf-regulations-1239214607 | evidence_only | [agents-league-aisf-regulations-1239214607.md](agents-league-aisf-regulations-1239214607.md) | [agents-league-aisf-regulations-1239214607.yaml](agents-league-aisf-regulations-1239214607.yaml) |
+| agents-m365copilot-951112046 | evidence_only | [agents-m365copilot-951112046.md](agents-m365copilot-951112046.md) | [agents-m365copilot-951112046.yaml](agents-m365copilot-951112046.yaml) |
+| agentschema-1087506697 | evidence_only | [agentschema-1087506697.md](agentschema-1087506697.md) | [agentschema-1087506697.yaml](agentschema-1087506697.yaml) |
 | agic-installer-assistant-527419290 | evidence_only | [agic-installer-assistant-527419290.md](agic-installer-assistant-527419290.md) | [agic-installer-assistant-527419290.yaml](agic-installer-assistant-527419290.yaml) |
 | ahs-appservicedotnet-169285878 | evidence_only | [ahs-appservicedotnet-169285878.md](ahs-appservicedotnet-169285878.md) | [ahs-appservicedotnet-169285878.yaml](ahs-appservicedotnet-169285878.yaml) |
 | ai-206429675 | evidence_only | [ai-206429675.md](ai-206429675.md) | [ai-206429675.yaml](ai-206429675.yaml) |

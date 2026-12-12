@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:07:22+00:00'
+evidence_fingerprint: 3fb6018038cf1f080259bd96963a605d074cd0d30ff5c7da4a0705b429239d5a
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/dynamodb-key-diagnostics-library
+  repository_id: 139190646
+  url: https://github.com/amazon-archives/dynamodb-key-diagnostics-library
+  description: ' DynamoDB Key Diagnostics Library is a Java DynamoDB client wrapper that automatically logs your
+    key usage information to Kinesis as your application reads/writes data from/to DynamoDB.'
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-10-13T23:58:49Z'
+  stars: 14
+  readme_url: https://github.com/amazon-archives/dynamodb-key-diagnostics-library/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 367b6ac4cee2b1af871011198a91861c3a34b92a
+  manifest_paths:
+  - pom.xml
+  - samples/movies/pom.xml
+  source_files_inspected:
+  - resources/python/src/diagnostics/hot_key_logger_lambda.py
+  - samples/movies/src/main/java/com/amazonaws/services/dynamodb/diagnostics/demo/MovieApplication.java
+  - src/main/java/com/amazonaws/services/dynamodb/diagnostics/DynamoDBKeyDiagnosticsClient.java
+  repository_tree:
+    status: captured
+    sha: 37cb098ec58be7017fa7cfcbeb17b7cfda573201
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: DynamoDB Key Diagnostics Library is a Java DynamoDB client wrapper that automatically logs your key usage
+    information to Kinesis as your application reads/writes data from/to DynamoDB. You can then use Kinesis Data
+    Analytics to feed into CloudWatch to monitor and alarm if any single key gets too hot, and to feed into S3/Athena/QuickSight
+    to report on your detailed key usage and have heatmaps to help diagnose your application.
+  why_used: DynamoDB Key Diagnostics Library is a Java DynamoDB client wrapper that automatically logs your key
+    usage information to Kinesis as your application reads/writes data from/to DynamoDB.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-kinesis-client
+    - annotations
+    - aws-java-sdk-core
+    - aws-java-sdk-dynamodb
+    - aws-java-sdk-kinesis
+    - build-helper-maven-plugin
+    - com.fasterxml.jackson.core
+    - commons-lang3
+    - commons-logging
+    - commons-math3
+    - docker-maven-plugin
+    - dynamodb-key-diagnostics-library
+    - dynamodb-key-diagnostics-library-demo
+    - exec-maven-plugin
+    - findbugs-maven-plugin
+    - google-collections
+    - gson
+    - guava
+    - hamcrest-all
+    - jmespath-java
+    - jsr305
+    - junit
+    - lombok
+    - maven-assembly-plugin
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-enforcer-plugin
+    - maven-failsafe-plugin
+    - maven-gpg-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - slf4j-log4j12
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: resources/python/src/diagnostics/__init__.py,
+    resources/python/src/diagnostics/hot_key_logger_lambda.py, samples/movies/src/main/java/com/amazonaws/services/dynamodb/diagnostics/demo/MovieApplication.java,
+    src/main/java/com/amazonaws/services/dynamodb/diagnostics/DynamoDBKeyDiagnosticsClient.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/dynamodb-key-diagnostics-library/blob/master/README.md
+  path: README.md
+  blob_sha: 367b6ac4cee2b1af871011198a91861c3a34b92a
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 3d28f36e7e807b0a03fafc749b370ef4e059927a
+  retrieved: true
+- type: manifest
+  path: samples/movies/pom.xml
+  blob_sha: e792f2ccf06f6ee00aadc32b2750b6da578d405c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 110647
+    Python: 10569
+- type: Git tree
+  status: captured
+  sha: 37cb098ec58be7017fa7cfcbeb17b7cfda573201
+  truncated: false
+- type: source_file
+  path: resources/python/src/diagnostics/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: resources/python/src/diagnostics/hot_key_logger_lambda.py
+  blob_sha: 61f3b1972e035a08e35c0c3a777c9a7ea0cc6b53
+  retrieved: true
+- type: source_file
+  path: samples/movies/src/main/java/com/amazonaws/services/dynamodb/diagnostics/demo/MovieApplication.java
+  blob_sha: f8ad0489fd420da0bf541b2f2ac344944be872cb
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodb/diagnostics/DynamoDBKeyDiagnosticsClient.java
+  blob_sha: 99fb9f65e13384ed827ac25ea93f783f720ac4df
+  retrieved: true

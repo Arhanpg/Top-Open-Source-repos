@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:20:42+00:00'
+evidence_fingerprint: c49aa0f79e4a0d05f131ffa3bf0b48956395478f0b212f78a84173b2cbc88f29
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/TSW
+  repository_id: 132575923
+  url: https://github.com/Tencent/TSW
+  description: Tencent Server Web
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-17T02:37:42Z'
+  stars: 1801
+  readme_url: https://github.com/Tencent/TSW/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2fc29f94e0b94c0a273090a74fcb6c7949d183d9
+  manifest_paths:
+  - package.json
+  - benchmark/Makefile
+  - benchmark/package.json
+  - examples/esm/package.json
+  - examples/https/package.json
+  - examples/koa/package.json
+  source_files_inspected:
+  - lib/core/logger/index.ts
+  repository_tree:
+    status: captured
+    sha: ae481c5f623b78ecbdc6e84e1789a51b5889ea1d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Tencent Server Web(TSW) 是一套面向 WEB 前端开发者，以提升问题定位效率为初衷，提供 **染色抓包** 和 **全息日志** 的 Node.js 基础设施。TSW 关注业务的运维监控能力，适用于
+    http、https 协议的业务场景，可无缝与现有应用（Koa、Express）进行整合。
+  why_used: Tencent Server Web
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@semantic-release/exec'
+    - '@tswjs/open-platform-plugin'
+    - '@tswjs/tsw'
+    - '@types/lodash'
+    - '@types/node'
+    - '@types/yargs'
+    - '@vitest/coverage-v8'
+    - axios
+    - chalk
+    - eslint
+    - eslint-plugin-jsdoc
+    - husky
+    - ip
+    - koa
+    - lint-staged
+    - lodash
+    - semantic-release
+    - typescript
+    - typescript-eslint
+    - vitest
+    - winston
+    - winston-transport
+    - xl_close_port
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/__test__/__fixtures__/error-plugin/index.ts,
+    lib/__test__/__fixtures__/no-plugin/index.ts, lib/__test__/__fixtures__/normal-plugin/index.ts, lib/core/logger/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/TSW/blob/master/README.md
+  path: README.md
+  blob_sha: 2fc29f94e0b94c0a273090a74fcb6c7949d183d9
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 406d360f9ca0d0153f315a97476372e364161708
+  retrieved: true
+- type: manifest
+  path: benchmark/Makefile
+  blob_sha: 967da1e1e35ccff95e72877b36b0811045932b31
+  retrieved: true
+- type: manifest
+  path: benchmark/package.json
+  blob_sha: 3ab1d533876b72990a0efba9f6c9d46c8ae770bd
+  retrieved: true
+- type: manifest
+  path: examples/esm/package.json
+  blob_sha: 2736f2a564f19b474b827458313b27ad294cb055
+  retrieved: true
+- type: manifest
+  path: examples/https/package.json
+  blob_sha: 0bd0d0f763b3468baee09edf124039a95db6f35f
+  retrieved: true
+- type: manifest
+  path: examples/koa/package.json
+  blob_sha: 23ea5aea9e70ae77fd1a3c3accfc0e7c4b36c3f4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 80324
+    JavaScript: 5065
+    Shell: 208
+    Makefile: 203
+- type: Git tree
+  status: captured
+  sha: ae481c5f623b78ecbdc6e84e1789a51b5889ea1d
+  truncated: false
+- type: source_file
+  path: lib/__test__/__fixtures__/error-plugin/index.ts
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: lib/__test__/__fixtures__/no-plugin/index.ts
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: lib/__test__/__fixtures__/normal-plugin/index.ts
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: lib/core/logger/index.ts
+  blob_sha: 95da0bc12d5cf589c17c953b4e09fc9966a7fd32
+  retrieved: true

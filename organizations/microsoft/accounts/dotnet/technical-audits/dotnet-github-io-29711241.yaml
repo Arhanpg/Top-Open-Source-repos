@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:19:45+00:00'
+evidence_fingerprint: 8ff889a705c3bcfe3613ff103c85d913c06cc6bc4626f932d8fc0424d8119f4f
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/dotnet.github.io
+  repository_id: 29711241
+  url: https://github.com/dotnet/dotnet.github.io
+  description: The source for the dotnet.github.io site
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-03-26T06:13:16Z'
+  stars: 45
+  readme_url: https://github.com/dotnet/dotnet.github.io/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6766c439800626699cd93ee31e51fbe7c91d1ac4
+  manifest_paths: []
+  source_files_inspected:
+  - native/troubleshooter/rdgenerate.js
+  repository_tree:
+    status: captured
+    sha: d4f439b614a0f36e061bd14978f93adb84071a3b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This site contains information about the .NET Core project, as well as guides, links to community and
+    other things.
+  why_used: The source for the dotnet.github.io site
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - CSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: native/troubleshooter/rdgenerate.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/dotnet.github.io/blob/master/README.md
+  path: README.md
+  blob_sha: 6766c439800626699cd93ee31e51fbe7c91d1ac4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 31966
+    CSS: 16705
+    JavaScript: 9190
+- type: Git tree
+  status: captured
+  sha: d4f439b614a0f36e061bd14978f93adb84071a3b
+  truncated: false
+- type: source_file
+  path: native/troubleshooter/rdgenerate.js
+  blob_sha: 21e91f5f385cd4691d9045aade354bbf00c15ae7
+  retrieved: true

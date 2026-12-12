@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-12T03:11:50+00:00
+Updated: 2026-12-12T17:30:55+00:00
 
 ## Status counts
 
-- evidence_only: 94
+- evidence_only: 103
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -109,6 +109,15 @@ Updated: 2026-12-12T03:11:50+00:00
 | curated-resources-for-domain-driven-design-542962192 | evidence_only | [curated-resources-for-domain-driven-design-542962192.md](curated-resources-for-domain-driven-design-542962192.md) | [curated-resources-for-domain-driven-design-542962192.yaml](curated-resources-for-domain-driven-design-542962192.yaml) |
 | custom-agentic-cookbook-1333028578 | evidence_only | [custom-agentic-cookbook-1333028578.md](custom-agentic-cookbook-1333028578.md) | [custom-agentic-cookbook-1333028578.yaml](custom-agentic-cookbook-1333028578.yaml) |
 | cx-translate-1371058225 | evidence_only | [cx-translate-1371058225.md](cx-translate-1371058225.md) | [cx-translate-1371058225.yaml](cx-translate-1371058225.yaml) |
+| data-attribute-recommendation-python-sdk-263647575 | evidence_only | [data-attribute-recommendation-python-sdk-263647575.md](data-attribute-recommendation-python-sdk-263647575.md) | [data-attribute-recommendation-python-sdk-263647575.yaml](data-attribute-recommendation-python-sdk-263647575.yaml) |
+| devops-docker-cf-cli-192331817 | evidence_only | [devops-docker-cf-cli-192331817.md](devops-docker-cf-cli-192331817.md) | [devops-docker-cf-cli-192331817.yaml](devops-docker-cf-cli-192331817.yaml) |
+| devops-docker-node-browsers-192331992 | evidence_only | [devops-docker-node-browsers-192331992.md](devops-docker-node-browsers-192331992.md) | [devops-docker-node-browsers-192331992.yaml](devops-docker-node-browsers-192331992.yaml) |
+| dns-masquerading-operator-652954232 | evidence_only | [dns-masquerading-operator-652954232.md](dns-masquerading-operator-652954232.md) | [dns-masquerading-operator-652954232.yaml](dns-masquerading-operator-652954232.yaml) |
+| dns-masquerading-operator-cop-652954251 | evidence_only | [dns-masquerading-operator-cop-652954251.md](dns-masquerading-operator-cop-652954251.md) | [dns-masquerading-operator-cop-652954251.yaml](dns-masquerading-operator-cop-652954251.yaml) |
+| dns-masquerading-operator-helm-652954239 | evidence_only | [dns-masquerading-operator-helm-652954239.md](dns-masquerading-operator-helm-652954239.md) | [dns-masquerading-operator-helm-652954239.yaml](dns-masquerading-operator-helm-652954239.yaml) |
+| e-mobility-charging-stations-simulator-493726338 | evidence_only | [e-mobility-charging-stations-simulator-493726338.md](e-mobility-charging-stations-simulator-493726338.md) | [e-mobility-charging-stations-simulator-493726338.yaml](e-mobility-charging-stations-simulator-493726338.yaml) |
+| eslint-config-886628077 | evidence_only | [eslint-config-886628077.md](eslint-config-886628077.md) | [eslint-config-886628077.yaml](eslint-config-886628077.yaml) |
+| feature-toggle-node-248725196 | evidence_only | [feature-toggle-node-248725196.md](feature-toggle-node-248725196.md) | [feature-toggle-node-248725196.yaml](feature-toggle-node-248725196.yaml) |
 | github-358244620 | evidence_only | [github-358244620.md](github-358244620.md) | [github-358244620.yaml](github-358244620.yaml) |
 | infrabox-126344645 | evidence_only | [infrabox-126344645.md](infrabox-126344645.md) | [infrabox-126344645.yaml](infrabox-126344645.yaml) |
 | infrabox-cli-129266255 | evidence_only | [infrabox-cli-129266255.md](infrabox-cli-129266255.md) | [infrabox-cli-129266255.yaml](infrabox-cli-129266255.yaml) |

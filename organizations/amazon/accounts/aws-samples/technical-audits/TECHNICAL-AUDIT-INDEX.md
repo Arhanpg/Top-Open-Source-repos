@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-12T03:11:43+00:00
+Updated: 2026-12-12T17:31:01+00:00
 
 ## Status counts
 
-- evidence_only: 98
+- evidence_only: 105
 
 ## Repository dossiers
 
@@ -21,7 +21,14 @@ Updated: 2026-12-12T03:11:43+00:00
 | ac-multi-region-apis-543338695 | evidence_only | [ac-multi-region-apis-543338695.md](ac-multi-region-apis-543338695.md) | [ac-multi-region-apis-543338695.yaml](ac-multi-region-apis-543338695.yaml) |
 | ac-phonenumber-api-482012047 | evidence_only | [ac-phonenumber-api-482012047.md](ac-phonenumber-api-482012047.md) | [ac-phonenumber-api-482012047.yaml](ac-phonenumber-api-482012047.yaml) |
 | ac-queueapi-334243388 | evidence_only | [ac-queueapi-334243388.md](ac-queueapi-334243388.md) | [ac-queueapi-334243388.yaml](ac-queueapi-334243388.yaml) |
+| ac-quickconnectapi-328016947 | evidence_only | [ac-quickconnectapi-328016947.md](ac-quickconnectapi-328016947.md) | [ac-quickconnectapi-328016947.yaml](ac-quickconnectapi-328016947.yaml) |
+| ac-recordingapis-281779712 | evidence_only | [ac-recordingapis-281779712.md](ac-recordingapis-281779712.md) | [ac-recordingapis-281779712.yaml](ac-recordingapis-281779712.yaml) |
+| ac-routingprofilesapi-285388784 | evidence_only | [ac-routingprofilesapi-285388784.md](ac-routingprofilesapi-285388784.md) | [ac-routingprofilesapi-285388784.yaml](ac-routingprofilesapi-285388784.yaml) |
+| ac-searchusers-452368585 | evidence_only | [ac-searchusers-452368585.md](ac-searchusers-452368585.md) | [ac-searchusers-452368585.yaml](ac-searchusers-452368585.yaml) |
+| ac-userhierarchyapi-310426197 | evidence_only | [ac-userhierarchyapi-310426197.md](ac-userhierarchyapi-310426197.md) | [ac-userhierarchyapi-310426197.yaml](ac-userhierarchyapi-310426197.yaml) |
+| accelerate-ipv6-adoption-on-aws-with-amazon-vpc-lattice-682720328 | evidence_only | [accelerate-ipv6-adoption-on-aws-with-amazon-vpc-lattice-682720328.md](accelerate-ipv6-adoption-on-aws-with-amazon-vpc-lattice-682720328.md) | [accelerate-ipv6-adoption-on-aws-with-amazon-vpc-lattice-682720328.yaml](accelerate-ipv6-adoption-on-aws-with-amazon-vpc-lattice-682720328.yaml) |
 | accelerate-migration-portfolio-assessment-using-amazon-bedrock-866171946 | evidence_only | [accelerate-migration-portfolio-assessment-using-amazon-bedrock-866171946.md](accelerate-migration-portfolio-assessment-using-amazon-bedrock-866171946.md) | [accelerate-migration-portfolio-assessment-using-amazon-bedrock-866171946.yaml](accelerate-migration-portfolio-assessment-using-amazon-bedrock-866171946.yaml) |
+| accelerate-protect-website-using-cloudfront-and-aws-waf-667261184 | evidence_only | [accelerate-protect-website-using-cloudfront-and-aws-waf-667261184.md](accelerate-protect-website-using-cloudfront-and-aws-waf-667261184.md) | [accelerate-protect-website-using-cloudfront-and-aws-waf-667261184.yaml](accelerate-protect-website-using-cloudfront-and-aws-waf-667261184.yaml) |
 | acm-flag-ca-issuer-863571445 | evidence_only | [acm-flag-ca-issuer-863571445.md](acm-flag-ca-issuer-863571445.md) | [acm-flag-ca-issuer-863571445.yaml](acm-flag-ca-issuer-863571445.yaml) |
 | ai-agents-for-education-852983045 | evidence_only | [ai-agents-for-education-852983045.md](ai-agents-for-education-852983045.md) | [ai-agents-for-education-852983045.yaml](ai-agents-for-education-852983045.yaml) |
 | ai-search-with-amazon-opensearch-service-539582988 | evidence_only | [ai-search-with-amazon-opensearch-service-539582988.md](ai-search-with-amazon-opensearch-service-539582988.md) | [ai-search-with-amazon-opensearch-service-539582988.yaml](ai-search-with-amazon-opensearch-service-539582988.yaml) |

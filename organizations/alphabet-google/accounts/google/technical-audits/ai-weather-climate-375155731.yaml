@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:26:10+00:00'
+evidence_fingerprint: bd70d8ca45c112c6aa4dfacf1b0fd1b87925d2c347b5b51bf7d9e55223fa564b
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/ai-weather-climate
+  repository_id: 375155731
+  url: https://github.com/google/ai-weather-climate
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-07-28T22:45:05Z'
+  stars: 18
+  readme_url: https://github.com/google/ai-weather-climate/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8c158a6cbe8258d363f8074fc2c69936507d454f
+  manifest_paths: []
+  source_files_inspected:
+  - beam/create_examples.py
+  - beam/create_examples_test.py
+  - beam/daily_climatology.py
+  - beam/daily_climatology_test.py
+  repository_tree:
+    status: captured
+    sha: 3a5fae2fde6bdef2c201b8cedb877f0cbf06b27b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code for ML applied to various avenues in the weather and climate domain.
+  why_used: This repository contains code for ML applied to various avenues in the weather and climate domain.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: beam/create_examples.py,
+    beam/create_examples_test.py, beam/daily_climatology.py, beam/daily_climatology_test.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/ai-weather-climate/blob/main/README.md
+  path: README.md
+  blob_sha: 8c158a6cbe8258d363f8074fc2c69936507d454f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 73412
+    Jupyter Notebook: 36106
+- type: Git tree
+  status: captured
+  sha: 3a5fae2fde6bdef2c201b8cedb877f0cbf06b27b
+  truncated: false
+- type: source_file
+  path: beam/create_examples.py
+  blob_sha: c189861a0cc155e8b1a5268c945df5dfce57f1bd
+  retrieved: true
+- type: source_file
+  path: beam/create_examples_test.py
+  blob_sha: 340d57dbbda23c81cc64cfce0d27f47572d1dca4
+  retrieved: true
+- type: source_file
+  path: beam/daily_climatology.py
+  blob_sha: 76a865d0826131b6adc1ad05a6994bd764006316
+  retrieved: true
+- type: source_file
+  path: beam/daily_climatology_test.py
+  blob_sha: 77c7b90f0d560e4adcbcca800c743a946868d21e
+  retrieved: true

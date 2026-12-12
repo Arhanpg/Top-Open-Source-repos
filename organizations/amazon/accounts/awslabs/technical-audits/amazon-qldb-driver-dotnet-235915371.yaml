@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:19:13+00:00'
+evidence_fingerprint: f226834da961a144d0d242367c2c20300c64838c88cc33c09ec5a5bf71226d66
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-qldb-driver-dotnet
+  repository_id: 235915371
+  url: https://github.com/awslabs/amazon-qldb-driver-dotnet
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-21T07:29:20Z'
+  stars: 10
+  readme_url: https://github.com/awslabs/amazon-qldb-driver-dotnet/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f6b66eae2ccaa4541ccaff1b6db6bfbd93f0c501
+  manifest_paths: []
+  source_files_inspected:
+  - Amazon.QLDB.Driver.IntegrationTests/AsyncSessionManagementTests.cs
+  - Amazon.QLDB.Driver.IntegrationTests/AsyncStatementExecutionTests.cs
+  - Amazon.QLDB.Driver.IntegrationTests/SessionManagementTests.cs
+  - Amazon.QLDB.Driver.IntegrationTests/StatementExecutionTests.cs
+  repository_tree:
+    status: captured
+    sha: ea123289042c3b02f60a80a48b190fff91ad2dad
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the .NET driver for Amazon Quantum Ledger Database (QLDB), which allows .NET developers to write
+    software that makes use of AmazonQLDB.
+  why_used: This is the .NET driver for Amazon Quantum Ledger Database (QLDB), which allows .NET developers to write
+    software that makes use of AmazonQLDB.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Amazon.QLDB.Driver.IntegrationTests/AsyncSessionManagementTests.cs,
+    Amazon.QLDB.Driver.IntegrationTests/AsyncStatementExecutionTests.cs, Amazon.QLDB.Driver.IntegrationTests/SessionManagementTests.cs,
+    Amazon.QLDB.Driver.IntegrationTests/StatementExecutionTests.cs'
+  setup_and_usage:
+  - 'Getting Started: Please see the Quickstart guide for the Amazon QLDB Driver for .Net.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-qldb-driver-dotnet/blob/master/README.md
+  path: README.md
+  blob_sha: f6b66eae2ccaa4541ccaff1b6db6bfbd93f0c501
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 426514
+- type: Git tree
+  status: captured
+  sha: ea123289042c3b02f60a80a48b190fff91ad2dad
+  truncated: false
+- type: source_file
+  path: Amazon.QLDB.Driver.IntegrationTests/AsyncSessionManagementTests.cs
+  blob_sha: fcc42123e82d375bb23bdbc9fecd92865270ddba
+  retrieved: true
+- type: source_file
+  path: Amazon.QLDB.Driver.IntegrationTests/AsyncStatementExecutionTests.cs
+  blob_sha: 0313a5295fe2af14016bd3fcc76e46b2076a9fe4
+  retrieved: true
+- type: source_file
+  path: Amazon.QLDB.Driver.IntegrationTests/SessionManagementTests.cs
+  blob_sha: 949c52db5f8d04d26037bf1b25ad5a60dbf195d3
+  retrieved: true
+- type: source_file
+  path: Amazon.QLDB.Driver.IntegrationTests/StatementExecutionTests.cs
+  blob_sha: 49ad6db6e55dba2b0342e06e0b6876e29ec94f0b
+  retrieved: true

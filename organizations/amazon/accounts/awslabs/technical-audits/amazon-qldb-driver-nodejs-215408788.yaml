@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:29:53+00:00'
+evidence_fingerprint: d13b8cebdd788526f612d5b1226ead4bc6c1776e6bd79f6e96c32e55dfd12b1b
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-qldb-driver-nodejs
+  repository_id: 215408788
+  url: https://github.com/awslabs/amazon-qldb-driver-nodejs
+  description: A NodeJs implementation of a driver for Amazon QLDB.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-17T14:04:01Z'
+  stars: 54
+  readme_url: https://github.com/awslabs/amazon-qldb-driver-nodejs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f035c1ceffcc69f2d928d3781dc1429e4fd68d59
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - index.ts
+  - src/Communicator.ts
+  - src/errors/Errors.ts
+  - src/integrationtest/SessionManagement.test.ts
+  repository_tree:
+    status: captured
+    sha: 5bb771319f0eb5db996b969e1fd74ab7ecf93c6e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the Node.js driver for Amazon Quantum Ledger Database (QLDB), which allows Node.js developers
+    to write software that makes use of Amazon QLDB.
+  why_used: A NodeJs implementation of a driver for Amazon QLDB.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-qldb'
+    - '@aws-sdk/client-qldb-session'
+    - '@smithy/node-http-handler'
+    - '@smithy/smithy-client'
+    - '@types/chai'
+    - '@types/chai-as-promised'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/sinon'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - chai
+    - chai-as-promised
+    - cross-env
+    - eslint
+    - eslint-plugin-jsdoc
+    - grunt
+    - ion-hash-js
+    - ion-js
+    - jsbi
+    - mocha
+    - mocha-param
+    - nyc
+    - semaphore-async-await
+    - sinon
+    - ts-node
+    - typedoc
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.ts, src/Communicator.ts,
+    src/errors/Errors.ts, src/integrationtest/SessionManagement.test.ts'
+  setup_and_usage:
+  - 'Getting Started: Please see the Quickstart guide for the Amazon QLDB Driver for Node.js.'
+  - 'Getting Started: To use the driver, in your package that wishes to use the driver, run the following:'
+  - 'Getting Started: npm install amazon-qldb-driver-nodejs'
+  - 'Getting Started: The driver also has @aws-sdk/client-qldb-session, ion-js and jsbi as peer dependencies. Thus,
+    they must also be dependencies of the package that will be using the driver as a dependency.'
+  - 'Getting Started: npm install @aws-sdk/client-qldb-session'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-qldb-driver-nodejs/blob/master/README.md
+  path: README.md
+  blob_sha: f035c1ceffcc69f2d928d3781dc1429e4fd68d59
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 2dcdd18ce26c8ac23f09768f11445b11d54647b2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 227878
+- type: Git tree
+  status: captured
+  sha: 5bb771319f0eb5db996b969e1fd74ab7ecf93c6e
+  truncated: false
+- type: source_file
+  path: index.ts
+  blob_sha: 97d6d492bcde58d445ad137e790b9f17a290dcc9
+  retrieved: true
+- type: source_file
+  path: src/Communicator.ts
+  blob_sha: 5dfbe7e812177d8d1b1a885bfd9edc09bd871e3a
+  retrieved: true
+- type: source_file
+  path: src/errors/Errors.ts
+  blob_sha: e14a5ca10589f7899c0be56f94f787daaee24e19
+  retrieved: true
+- type: source_file
+  path: src/integrationtest/SessionManagement.test.ts
+  blob_sha: 3b51f002a56855de4894f9ccd212f5bc079aa32e
+  retrieved: true

@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:06:51+00:00'
+evidence_fingerprint: b623ac013dbc50226824221bdbc5fdc3aba48799422391fdaea1d23ec3617d52
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/micropython
+  repository_id: 130697764
+  url: https://github.com/siemens/micropython
+  description: MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2019-01-09T21:54:44Z'
+  stars: 2
+  readme_url: https://github.com/siemens/micropython/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5a62472c38ae58efafb8430f7612fb3c58d02ff6
+  manifest_paths:
+  - docs/Makefile
+  - mpy-cross/Makefile
+  - examples/embedding/Makefile
+  - ports/bare-arm/Makefile
+  - ports/cc3200/Makefile
+  - ports/esp32/Makefile
+  source_files_inspected:
+  - mpy-cross/main.c
+  - ports/bare-arm/main.c
+  - ports/cc3200/bootmgr/main.c
+  - ports/cc3200/main.c
+  repository_tree:
+    status: captured
+    sha: cc3c449a1400d27f037dab0396d13b139259abf3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The MicroPython project =======================
+  why_used: MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Python
+    - C++
+    - Makefile
+    - Assembly
+    - Shell
+    - Objective-C
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mpy-cross/main.c,
+    ports/bare-arm/main.c, ports/cc3200/bootmgr/main.c, ports/cc3200/main.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/micropython/blob/master/README.md
+  path: README.md
+  blob_sha: 5a62472c38ae58efafb8430f7612fb3c58d02ff6
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: e9c128e900788686c17f7d852628a9a8a50fa34a
+  retrieved: true
+- type: manifest
+  path: mpy-cross/Makefile
+  blob_sha: c42c2c5abb6d83b188358588bbe9c2745c1bf2d6
+  retrieved: true
+- type: manifest
+  path: examples/embedding/Makefile
+  blob_sha: 99f239a7c5af8ad83e32b8dafacc5b5fad3bfc01
+  retrieved: true
+- type: manifest
+  path: ports/bare-arm/Makefile
+  blob_sha: a515db80e0aa2f496a7048396d5d62cdacad677f
+  retrieved: true
+- type: manifest
+  path: ports/cc3200/Makefile
+  blob_sha: 81531b1084a2c000b126d7ac95c06e676c4db99b
+  retrieved: true
+- type: manifest
+  path: ports/esp32/Makefile
+  blob_sha: 39ecced428b96a739f0aa4b9a7f9039c9e022c3f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 13002084
+    Python: 924024
+    C++: 582923
+    Makefile: 132118
+    Assembly: 122184
+    Shell: 16169
+    Objective-C: 7450
+    CMake: 844
+- type: Git tree
+  status: captured
+  sha: cc3c449a1400d27f037dab0396d13b139259abf3
+  truncated: false
+- type: source_file
+  path: mpy-cross/main.c
+  blob_sha: d819f74f12b556da741e7000f186832e9d5b7e0f
+  retrieved: true
+- type: source_file
+  path: ports/bare-arm/main.c
+  blob_sha: b96fb47ace61a50e1322ae730b51a11f2a36ddc4
+  retrieved: true
+- type: source_file
+  path: ports/cc3200/bootmgr/main.c
+  blob_sha: cfb8dec21d38ee01f50154ffabcee1a7d4c88f63
+  retrieved: true
+- type: source_file
+  path: ports/cc3200/main.c
+  blob_sha: e2299e14604da069683f0489f3258964e274fcb3
+  retrieved: true

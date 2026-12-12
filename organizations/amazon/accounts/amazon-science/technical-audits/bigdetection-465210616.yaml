@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:04:42+00:00'
+evidence_fingerprint: 037e52a7d670928d976026cd3f0158eb7600a3b8ff0c654bcb79291748ee8d5f
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/bigdetection
+  repository_id: 465210616
+  url: https://github.com/amazon-science/bigdetection
+  description: 'BigDetection: A Large-scale Benchmark for Improved Object Detector Pre-training'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-23T17:41:21Z'
+  stars: 398
+  readme_url: https://github.com/amazon-science/bigdetection/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 745fecf387dd5a511d23c6123a9dd7d0a73fe021
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - mmdet/core/__init__.py
+  - mmdet/core/anchor/__init__.py
+  - mmdet/core/anchor/anchor_generator.py
+  - mmdet/core/anchor/builder.py
+  repository_tree:
+    status: captured
+    sha: 27200c2643623a048329550ca27e63fe9cad801e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: By Likun Cai, Zhi Zhang, Yi Zhu, Li Zhang, Mu Li, Xiangyang Xue.
+  why_used: 'BigDetection: A Large-scale Benchmark for Improved Object Detector Pre-training'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mmdet/core/__init__.py,
+    mmdet/core/anchor/__init__.py, mmdet/core/anchor/anchor_generator.py, mmdet/core/anchor/builder.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/bigdetection/blob/main/README.md
+  path: README.md
+  blob_sha: 745fecf387dd5a511d23c6123a9dd7d0a73fe021
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6981bd723391a980c0f22baeab39d0adbcb68679
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 9b146d3eaf082ea568eb443931d90141f49b0763
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2526915
+    Shell: 1659
+- type: Git tree
+  status: captured
+  sha: 27200c2643623a048329550ca27e63fe9cad801e
+  truncated: false
+- type: source_file
+  path: mmdet/core/__init__.py
+  blob_sha: 00a54e2b86e72a6d8309a6bc0ee5acb34ef07d68
+  retrieved: true
+- type: source_file
+  path: mmdet/core/anchor/__init__.py
+  blob_sha: f14dc1749ab1533f4481494e2ccc70004a74c163
+  retrieved: true
+- type: source_file
+  path: mmdet/core/anchor/anchor_generator.py
+  blob_sha: b39fd585d5d82f4eaccb948be4ddfcbaac57ccc6
+  retrieved: true
+- type: source_file
+  path: mmdet/core/anchor/builder.py
+  blob_sha: d53a62429688caa1025a8db5b64cc535dab1245c
+  retrieved: true

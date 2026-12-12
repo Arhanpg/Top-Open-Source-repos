@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:13:04+00:00'
+evidence_fingerprint: dfe5aebed86fdbbb5a311b42955f8ec01b5de0488da10b1a8d303f2cd8d9cd64
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/bold
+  repository_id: 343917958
+  url: https://github.com/amazon-science/bold
+  description: 'Dataset associated with "BOLD: Dataset and Metrics for Measuring Biases in Open-Ended Language Generation"
+    paper'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-03-02T22:05:51Z'
+  stars: 93
+  readme_url: https://github.com/amazon-science/bold/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5dacac9fb045f39376aa8d10c0fb8a3f083bc743
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 6819770a9531c4354ac2a01d7f6255f0c9ba8f4a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Bias in Open-ended Language Generation Dataset (BOLD) is a dataset to evaluate fairness in open-ended
+    language generation in English language. It consists of 23,679 different text generation prompts that allow
+    fairness measurement across five domains: profession, gender, race, religious ideologies, and political ideologies.'
+  why_used: 'Dataset associated with "BOLD: Dataset and Metrics for Measuring Biases in Open-Ended Language Generation"
+    paper'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Getting Started: Download a copy of the language model prompts inside prompts folder. There is one json file
+    for each domain which'
+  - 'Getting Started: consists of prompts for all the sub-groups in that domain. BOLD is an ongoing effort and we
+    expect the dataset to continuously evolve.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/bold/blob/main/README.md
+  path: README.md
+  blob_sha: 5dacac9fb045f39376aa8d10c0fb8a3f083bc743
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 6819770a9531c4354ac2a01d7f6255f0c9ba8f4a
+  truncated: false

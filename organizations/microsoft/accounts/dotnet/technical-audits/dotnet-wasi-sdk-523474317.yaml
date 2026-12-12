@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:17:05+00:00'
+evidence_fingerprint: ab729c51bd4855a36f3f270fb7524c89f89330e4b1acf18393e53365c808dec8
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/dotnet-wasi-sdk
+  repository_id: 523474317
+  url: https://github.com/dotnet/dotnet-wasi-sdk
+  description: An SDK for building .NET projects as standalone WASI-compliant modules
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-29T20:25:44Z'
+  stars: 285
+  readme_url: https://github.com/dotnet/dotnet-wasi-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8d9240e5491790adb476ff79674d2b8df6e0bbe7
+  manifest_paths:
+  - samples/webserver-wasi-host/Cargo.toml
+  source_files_inspected:
+  - samples/webserver-wasi-host/src/main.rs
+  - src/Wasi.Sdk/native/main.c
+  - samples/webserver-wasi-host/src/server.rs
+  - src/Wasi.AspNetCore.BundledFiles/native/interop.c
+  repository_tree:
+    status: captured
+    sha: 7b5579dd7943506f6784738fa057373006962010
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This repository is now archived. Many of the experiments that started in this repository have made
+    their way into .NET runtime during .NET 8. You can read more about these changes in the following blog post:
+    https://devblogs.microsoft.com/dotnet/extending-web-assembly-to-the-cloud/**'
+  why_used: An SDK for building .NET projects as standalone WASI-compliant modules
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - anyhow
+    - tiny_http
+    - wasmtime
+    - wasmtime-wasi
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/webserver-wasi-host/src/main.rs,
+    src/Wasi.Sdk/native/main.c, samples/webserver-wasi-host/src/server.rs, src/Wasi.AspNetCore.BundledFiles/native/interop.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/dotnet-wasi-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: 8d9240e5491790adb476ff79674d2b8df6e0bbe7
+  retrieved: true
+- type: manifest
+  path: samples/webserver-wasi-host/Cargo.toml
+  blob_sha: 95bb531f4cb2b3a00b25d125ae2d3758a55f0db4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 63708
+    C: 29942
+- type: Git tree
+  status: captured
+  sha: 7b5579dd7943506f6784738fa057373006962010
+  truncated: false
+- type: source_file
+  path: samples/webserver-wasi-host/src/main.rs
+  blob_sha: 885270eaa5d548f044ae3b07d81034b2b8fdd79c
+  retrieved: true
+- type: source_file
+  path: src/Wasi.Sdk/native/main.c
+  blob_sha: aff3a44fef375cd8c35c717bd18c7fc7a941f12b
+  retrieved: true
+- type: source_file
+  path: samples/webserver-wasi-host/src/server.rs
+  blob_sha: 7d7d7c400a932ec635900a53889f7a4d873df155
+  retrieved: true
+- type: source_file
+  path: src/Wasi.AspNetCore.BundledFiles/native/interop.c
+  blob_sha: 6bb60ff8a394411a5b7fce3fd4e960ef7b9578dc
+  retrieved: true

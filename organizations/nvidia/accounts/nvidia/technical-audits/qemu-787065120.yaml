@@ -1,0 +1,161 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:14:43+00:00'
+evidence_fingerprint: 92825ad7e9568b9c0c2bce7e820634c187af17080ede303303791aa8fe139008
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/QEMU
+  repository_id: 787065120
+  url: https://github.com/NVIDIA/QEMU
+  description: NVIDIA fork of QEMU
+  default_branch: iommufd_vcmdq
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T22:42:02Z'
+  stars: 18
+  readme_url: https://github.com/NVIDIA/QEMU/blob/iommufd_vcmdq/README.rst
+  readme_path: README.rst
+  readme_sha: db97c257e16f110963b9a5bcb352daa85fd76404
+  manifest_paths:
+  - Makefile
+  - docs/requirements.txt
+  - python/Makefile
+  - python/setup.py
+  - roms/Makefile
+  - .gitlab-ci.d/opensbi/Dockerfile
+  source_files_inspected:
+  - bsd-user/main.c
+  - contrib/elf2dmp/main.c
+  - contrib/ivshmem-client/main.c
+  - contrib/ivshmem-server/main.c
+  repository_tree:
+    status: captured
+    sha: 5fcfe4f5a82f61680fbd273105a095a016d3e9af
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: =========== DISCLAIM ===========
+  why_used: NVIDIA fork of QEMU
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - Python
+    - Shell
+    - Assembly
+    - Meson
+    - Haxe
+    - Perl
+    - Objective-C
+    - Makefile
+    - POV-Ray SDL
+    - SourcePawn
+    - SmPL
+    - Yacc
+    - Pawn
+    - Lex
+    - NASL
+    - NSIS
+    - Dockerfile
+    - GLSL
+    - GDB
+    - Vim Script
+    - Emacs Lisp
+    frameworks_and_libraries: []
+    dependencies:
+    - sphinx
+    - sphinx_rtd_theme
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bsd-user/main.c, contrib/elf2dmp/main.c,
+    contrib/ivshmem-client/main.c, contrib/ivshmem-server/main.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/QEMU/blob/iommufd_vcmdq/README.rst
+  path: README.rst
+  blob_sha: db97c257e16f110963b9a5bcb352daa85fd76404
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 02a257584ba709f8aec0f575b87ea0f5f3d18a05
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 02583f209aa6fda6c2b4d14140f48ca7500dbb4a
+  retrieved: true
+- type: manifest
+  path: python/Makefile
+  blob_sha: 1fa4ba2498e6bebe179c8df13bd02aa2a46eef0a
+  retrieved: true
+- type: manifest
+  path: python/setup.py
+  blob_sha: c5bc45919a4d8988640a5c80cc71fe53b9dce609
+  retrieved: true
+- type: manifest
+  path: roms/Makefile
+  blob_sha: dfed2b216a1ea23e5b837faff4e8906850b3a859
+  retrieved: true
+- type: manifest
+  path: .gitlab-ci.d/opensbi/Dockerfile
+  blob_sha: 5ccf4151f4a1fca9489b238a8778029e230efdb2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 73423494
+    C++: 10689462
+    Python: 3646621
+    Shell: 1388908
+    Assembly: 527792
+    Meson: 449195
+    Haxe: 353106
+    Perl: 222283
+    Objective-C: 109447
+    Makefile: 107783
+    POV-Ray SDL: 97177
+    SourcePawn: 85013
+    SmPL: 32545
+    Yacc: 29658
+    Pawn: 29452
+    Lex: 23760
+    NASL: 7436
+    NSIS: 6906
+    Dockerfile: 1012
+    GLSL: 585
+    GDB: 470
+    Vim Script: 220
+    Emacs Lisp: 75
+- type: Git tree
+  status: captured
+  sha: 5fcfe4f5a82f61680fbd273105a095a016d3e9af
+  truncated: false
+- type: source_file
+  path: bsd-user/main.c
+  blob_sha: cc980e6f4015b9bfedb63120de3364f155dbbd6b
+  retrieved: true
+- type: source_file
+  path: contrib/elf2dmp/main.c
+  blob_sha: d046a72ae67f00025bdc9ed51648b589567b7db8
+  retrieved: true
+- type: source_file
+  path: contrib/ivshmem-client/main.c
+  blob_sha: 21f38f3fec8e37a20b8f0e467714bdc19909a795
+  retrieved: true
+- type: source_file
+  path: contrib/ivshmem-server/main.c
+  blob_sha: 5901f17707e0577db184b5f593439f58dbd52189
+  retrieved: true

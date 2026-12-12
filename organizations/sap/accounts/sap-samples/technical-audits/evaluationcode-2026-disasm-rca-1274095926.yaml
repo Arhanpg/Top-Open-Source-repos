@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:09:29+00:00'
+evidence_fingerprint: 93f8e914cd8f0008ccea64919231596750b785172e1f6690c4b0fedf2962a8a5
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/evaluationcode-2026-disasm-rca
+  repository_id: 1274095926
+  url: https://github.com/SAP-samples/evaluationcode-2026-disasm-rca
+  description: Implements LLM-based and text-based evaluation metrics for assessing automated root cause analysis
+    of segmentation faults in SAP HANA, as described in our research paper.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-05T23:53:06Z'
+  stars: 0
+  readme_url: https://github.com/SAP-samples/evaluationcode-2026-disasm-rca/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 77285377138a2dec8384fa13cfddd6d01a01992b
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/core/llm.py
+  - src/core/parser.py
+  repository_tree:
+    status: captured
+    sha: c64ba1959700a0d7c35e08db66fae4e6a84335be
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides the implementation of the evaluation metrics used in our ASE 2026 paper (link
+    will be added). The evaluation pipeline involves multiple LLM-based and text-based metrics whose implementation
+    details are non-trivial to reproduce from the paper description alone; we provide this code to support reproducibility.
+  why_used: Implements LLM-based and text-based evaluation metrics for assessing automated root cause analysis of
+    segmentation faults in SAP HANA, as described in our research paper.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - bert-score
+    - evaluate
+    - generative-ai-hub-sdk
+    - pysbd
+    - torch
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/core/__init__.py,
+    src/core/llm.py, src/core/parser.py'
+  setup_and_usage:
+  - 'Download and Installation: git clone https://github.com/SAP-samples/evaluationcode-2026-disasm-rca.git'
+  - 'Download and Installation: cd evaluationcode-2026-disasm-rca'
+  - 'Download and Installation: > **Note:** This project uses SAP AI Core services via generative-ai-hub-sdk.'
+  - 'Download and Installation: > Running the evaluation requires access to SAP AI Core, which is available to SAP
+    employees only.'
+  - 'Download and Installation: > The code is provided for transparency and reproducibility of the methodology described
+    in the paper.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/evaluationcode-2026-disasm-rca/blob/main/README.md
+  path: README.md
+  blob_sha: 77285377138a2dec8384fa13cfddd6d01a01992b
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 3f5aa835ccf0fdcd2866bac35422f344d8c63939
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 24084
+- type: Git tree
+  status: captured
+  sha: c64ba1959700a0d7c35e08db66fae4e6a84335be
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/core/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/core/llm.py
+  blob_sha: 656e4613b5ea706b7c39db16f475f260529e914f
+  retrieved: true
+- type: source_file
+  path: src/core/parser.py
+  blob_sha: bbcd5096fcc00a2e8b4473c77f6379363ca9b9c7
+  retrieved: true

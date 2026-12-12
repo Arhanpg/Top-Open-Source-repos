@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:22:49+00:00'
+evidence_fingerprint: e4685191d709f60c26c21abf3ed435594a0ff7ee35a19cf2465da37a77329968
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/RAD-MMM-phonemizer
+  repository_id: 699552026
+  url: https://github.com/NVIDIA/RAD-MMM-phonemizer
+  description: text processing helpers for RAD-MMM
+  default_branch: main
+  license_spdx: GPL-3.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-01T21:15:48Z'
+  stars: 5
+  readme_url: https://github.com/NVIDIA/RAD-MMM-phonemizer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9752332a37fd2e4a83790ebd5da0bb5eaf398f81
+  manifest_paths:
+  - docker/Dockerfile
+  source_files_inspected:
+  - generate_language_dict.py
+  - phonemize_text.py
+  - scripting_utils.py
+  - tts_text_processing/abbreviations.py
+  repository_tree:
+    status: captured
+    sha: 7fc6897d751ed15fcbea0f0dd9f1f307e910d47d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides helper functionality to phonemize textual data from multiple language. We utilize
+    (only USE and NOT MODIFY) the tool phonemizer (https://github.com/bootphon/phonemizer/) with GPL License to
+    phonemize the textual data.
+  why_used: text processing helpers for RAD-MMM
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: generate_language_dict.py,
+    phonemize_text.py, scripting_utils.py, tts_text_processing/abbreviations.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/RAD-MMM-phonemizer/blob/main/README.md
+  path: README.md
+  blob_sha: 9752332a37fd2e4a83790ebd5da0bb5eaf398f81
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 28a5eabc57a99412e52b3bd333480cccd0e28e8f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 67006
+    Dockerfile: 1800
+- type: Git tree
+  status: captured
+  sha: 7fc6897d751ed15fcbea0f0dd9f1f307e910d47d
+  truncated: false
+- type: source_file
+  path: generate_language_dict.py
+  blob_sha: d37f75ae953f35ce6d715bc6fa5c5c05e3c3413c
+  retrieved: true
+- type: source_file
+  path: phonemize_text.py
+  blob_sha: 8edc3762cd5f7871a80a2f8c027717044a14e1ae
+  retrieved: true
+- type: source_file
+  path: scripting_utils.py
+  blob_sha: e902bc52cdfe1b428dda769a4d02e88945274438
+  retrieved: true
+- type: source_file
+  path: tts_text_processing/abbreviations.py
+  blob_sha: 3e867b4a9f2ae10c48d9257158540d5753333a7d
+  retrieved: true

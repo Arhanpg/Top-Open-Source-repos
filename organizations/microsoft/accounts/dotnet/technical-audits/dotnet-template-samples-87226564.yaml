@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:14:17+00:00'
+evidence_fingerprint: 4c27f8d13c73ccf9481d11cbbd2343ed59d1d7c496d30c86eb496d5c30acc127
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/dotnet-template-samples
+  repository_id: 87226564
+  url: https://github.com/dotnet/dotnet-template-samples
+  description: Samples showing how to create templates using the Template Engine for dotnet new and Visual Studio
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-11-25T02:22:01Z'
+  stars: 320
+  readme_url: https://github.com/dotnet/dotnet-template-samples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ead6c896aec9efb29f0907952d3e60393bd7567d
+  manifest_paths: []
+  source_files_inspected:
+  - 03-optional-page/MyProject.StarterWeb/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  - 03-optional-page/MyProject.StarterWeb/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  - 01-basic-template/MyProject.Con/Program.cs
+  - 02-add-parameters/MyProject.Con/Program.cs
+  repository_tree:
+    status: captured
+    sha: d6788ecbbd4ee11bec7082c1527dfce2a5b5f586
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains samples of templates created using the Template Engine. Custom templates can
+    be used from dotnet new today. We are working on integrating these templates into Visaul Studio as well.
+  why_used: Samples showing how to create templates using the Template Engine for dotnet new and Visual Studio
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - CSS
+    - F#
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 03-optional-page/MyProject.StarterWeb/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js,
+    03-optional-page/MyProject.StarterWeb/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js,
+    01-basic-template/MyProject.Con/Program.cs, 02-add-parameters/MyProject.Con/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/dotnet-template-samples/blob/master/README.md
+  path: README.md
+  blob_sha: ead6c896aec9efb29f0907952d3e60393bd7567d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 12629
+    CSS: 1502
+    F#: 164
+    JavaScript: 34
+- type: Git tree
+  status: captured
+  sha: d6788ecbbd4ee11bec7082c1527dfce2a5b5f586
+  truncated: false
+- type: source_file
+  path: 03-optional-page/MyProject.StarterWeb/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: 1b0de12496131b2f845ea06a3b5adc0f8f050c99
+  retrieved: true
+- type: source_file
+  path: 03-optional-page/MyProject.StarterWeb/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  blob_sha: be9a38a4cfce80e5889936027710102e3773cf1e
+  retrieved: true
+- type: source_file
+  path: 01-basic-template/MyProject.Con/Program.cs
+  blob_sha: c76fa91ce8b5deceddc6906d7c0f5b18ba62f4f2
+  retrieved: true
+- type: source_file
+  path: 02-add-parameters/MyProject.Con/Program.cs
+  blob_sha: 160483fd90cdcc04f658eb2bdd61d248f0663137
+  retrieved: true

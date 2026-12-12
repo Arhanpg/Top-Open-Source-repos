@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:16:41+00:00'
+evidence_fingerprint: a38eabd79e08b8c183a5963709930c55e2038993d269493cb94dacee0389a0ef
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/eslint-rules
+  repository_id: 867121658
+  url: https://github.com/cdklabs/eslint-rules
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T22:06:38Z'
+  stars: 3
+  readme_url: https://github.com/cdklabs/eslint-rules/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8c15e1a5832eba07f69138459cbb34a37484ac38
+  manifest_paths:
+  - package.json
+  - test/rules/fixtures/node_modules/@aws-cdk/aws-kinesisfirehose-alpha/package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/private/import-cache.ts
+  - src/private/is-prod-file.ts
+  - src/private/match-ast.ts
+  repository_tree:
+    status: captured
+    sha: b4b531c95e1e41c0f39bc7846b44e4823f9a7bc6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Eslint plugin for the CDK repository. Contains rules that need to be applied specific to the CDK repository.
+  why_used: Eslint plugin for the CDK repository. Contains rules that need to be applied specific to the CDK repository.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/compat'
+    - '@eslint/eslintrc'
+    - '@eslint/js'
+    - '@stylistic/eslint-plugin'
+    - '@types/estree'
+    - '@types/fs-extra'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/parser'
+    - '@typescript-eslint/rule-tester'
+    - '@typescript-eslint/utils'
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - fs-extra
+    - globals
+    - jest
+    - jest-junit
+    - projen
+    - ts-jest
+    - ts-node
+    - typescript
+    - typescript-eslint
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/private/import-cache.ts,
+    src/private/is-prod-file.ts, src/private/match-ast.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/eslint-rules/blob/main/README.md
+  path: README.md
+  blob_sha: 8c15e1a5832eba07f69138459cbb34a37484ac38
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b4d107a261300e888ec55c307a3b1be08a8c444f
+  retrieved: true
+- type: manifest
+  path: test/rules/fixtures/node_modules/@aws-cdk/aws-kinesisfirehose-alpha/package.json
+  blob_sha: d2b8742203215aaab660a84332ed2bcfaae915d7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 59623
+    JavaScript: 4843
+- type: Git tree
+  status: captured
+  sha: b4b531c95e1e41c0f39bc7846b44e4823f9a7bc6
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: a6d1387b0dee09ae0c99e30beaa468e5e63b8c39
+  retrieved: true
+- type: source_file
+  path: src/private/import-cache.ts
+  blob_sha: 99e9d978c66c53d78678fd41dad9d41b2be9fe33
+  retrieved: true
+- type: source_file
+  path: src/private/is-prod-file.ts
+  blob_sha: 989b0c79602eae34463b5a7ee8d724c9253efc8e
+  retrieved: true
+- type: source_file
+  path: src/private/match-ast.ts
+  blob_sha: 8755d1b1d1ee92424cfd1db21bb7f3a2f879c31b
+  retrieved: true

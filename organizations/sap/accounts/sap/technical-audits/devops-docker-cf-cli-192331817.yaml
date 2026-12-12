@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:09:21+00:00'
+evidence_fingerprint: 25df3f8f422f5ef8e393b90ce7c7ed1a9ea9f6176156d53df5f2c74de021473d
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/devops-docker-cf-cli
+  repository_id: 192331817
+  url: https://github.com/SAP/devops-docker-cf-cli
+  description: Dockerfile for the Cloud Foundry command line client that can be used in Continuous Delivery pipelines
+    for SAP development projects with project "Piper" or any other CD tool.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-18T08:33:22Z'
+  stars: 8
+  readme_url: https://github.com/SAP/devops-docker-cf-cli/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f3a0c4d00c19e5d915bb535e4756d5ff1e1b2fed
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 0f8763de2bbd4c38bee2b546182f669d4e9fb3a3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This _Dockerfile_ can be used in _Continuous Delivery_ (CD) pipelines for SAP development projects. The
+    image is optimized for use with project "Piper" on Jenkins. Docker containers simplify your CD tool setup, encapsulating
+    tools and environments that are required to execute pipeline steps.
+  why_used: Dockerfile for the Cloud Foundry command line client that can be used in Continuous Delivery pipelines
+    for SAP development projects with project "Piper" or any other CD tool.
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: Recommended usage of this image is via cloudFoundryDeploy pipeline step.'
+  - 'Usage: For using the cf tool via this image, it can be invoked like in this command'
+  - 'Usage: docker run ppiper/cf-cli cf --help'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/devops-docker-cf-cli/blob/master/README.md
+  path: README.md
+  blob_sha: f3a0c4d00c19e5d915bb535e4756d5ff1e1b2fed
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: d73a56f0cd369ba034a6d522ec1dfb7890ec06c1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 2002
+- type: Git tree
+  status: captured
+  sha: 0f8763de2bbd4c38bee2b546182f669d4e9fb3a3
+  truncated: false

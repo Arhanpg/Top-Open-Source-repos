@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:08:59+00:00'
+evidence_fingerprint: 8eefcc98010291b44a8f538d14b43bb4baefa9c9e2e147787e8044b033813225
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/azure-docs-powershell
+  repository_id: 65505914
+  url: https://github.com/MicrosoftDocs/azure-docs-powershell
+  description: Repository for Azure PowerShell cmdlet documentation published on learn.microsoft.com
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T22:01:04Z'
+  stars: 271
+  readme_url: https://github.com/MicrosoftDocs/azure-docs-powershell/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3f9327ae3ae888856f5e1a2a120caa59c17bd9fb
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 992b9bbe5dc33b1d172bd8ccf649135c75daa054
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the official product documentation for Azure PowerShell, published on [learn.microsoft.com][azps-docs].
+  why_used: Repository for Azure PowerShell cmdlet documentation published on learn.microsoft.com
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/azure-docs-powershell/blob/main/README.md
+  path: README.md
+  blob_sha: 3f9327ae3ae888856f5e1a2a120caa59c17bd9fb
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 933f0c12e67058b5b056c6691ce0d019b27cafec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 243
+- type: Git tree
+  status: captured
+  sha: 992b9bbe5dc33b1d172bd8ccf649135c75daa054
+  truncated: false

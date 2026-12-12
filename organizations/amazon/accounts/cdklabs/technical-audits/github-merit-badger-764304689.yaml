@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:24:42+00:00'
+evidence_fingerprint: 2833831021bda40b5f4388bb2e805667bda094b21425e00807c3b41dee48cbfc
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/github-merit-badger
+  repository_id: 764304689
+  url: https://github.com/cdklabs/github-merit-badger
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-06T00:03:20Z'
+  stars: 4
+  readme_url: https://github.com/cdklabs/github-merit-badger/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ee09d874c7cd9ad2e2818151b29f8d4b343cb076
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/achievement-badger.ts
+  - src/badger.ts
+  - src/leaderboard-badger.ts
+  repository_tree:
+    status: captured
+    sha: 86aba890b6872a34eeac8b9926260f4e67547000
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the GitHub Merit Badger! This is a GitHub Action that can add well-known merit badges to pull
+    requests that come in to your repository. It will gamify contributions and galvanize the open-source community
+    to contribute more and more to your project!
+  why_used: Welcome to the GitHub Merit Badger! This is a GitHub Action that can add well-known merit badges to
+    pull requests that come in to your repository. It will gamify contributions and galvanize the open-source community
+    to contribute more and more to your project!
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@actions/github'
+    - '@stylistic/eslint-plugin'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vercel/ncc'
+    - constructs
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - heap-js
+    - jest
+    - jest-junit
+    - projen
+    - projen-github-action-typescript
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/achievement-badger.ts,
+    src/badger.ts, src/leaderboard-badger.ts'
+  setup_and_usage:
+  - 'Getting Started: This Action is meant to be run on pull requests only. The below example calls this'
+  - 'Getting Started: GitHub Action with the following rules:'
+  - 'Getting Started: - Contributors with no merged PRs in the repository are labeled first-time-contributor.'
+  - 'Getting Started: - Contributors with 1 - 4 merged PRs are labeled repeat-contributor.'
+  - 'Getting Started: - Contributors with 5+ merged PRs are labeled allstar-contributor.'
+  - 'Getting Started: name: add-merit-badger'
+  - 'Getting Started: runs-on: ubuntu-latest'
+  - 'Getting Started: - uses: cdklabs/github-merit-badger@main'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/github-merit-badger/blob/main/README.md
+  path: README.md
+  blob_sha: ee09d874c7cd9ad2e2818151b29f8d4b343cb076
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e33bc73fd4feb32553a1e8046aefce91ca3a8dd6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 20000
+- type: Git tree
+  status: captured
+  sha: 86aba890b6872a34eeac8b9926260f4e67547000
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: f6a648f91b27a7aaa74da9f91df566ac53f94882
+  retrieved: true
+- type: source_file
+  path: src/achievement-badger.ts
+  blob_sha: 79f809d35a0a2926b510b5f397c0984e2e849b0b
+  retrieved: true
+- type: source_file
+  path: src/badger.ts
+  blob_sha: 3eca56b0de4faa7f5b92f1adcbbea1f751c66df2
+  retrieved: true
+- type: source_file
+  path: src/leaderboard-badger.ts
+  blob_sha: 2de0c578da9269fcfc3c189f76e9c8f5d0b4b1b5
+  retrieved: true

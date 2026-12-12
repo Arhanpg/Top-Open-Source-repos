@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:23:13+00:00'
+evidence_fingerprint: 0f0f0b69c174112f89030c3f033127facb12dbb79256757bd03ea09e95c2ce36
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/mongoose
+  repository_id: 5764706
+  url: https://github.com/siemens/mongoose
+  description: Mongoose web server
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2012-09-13T16:39:03Z'
+  stars: 3
+  readme_url: https://github.com/siemens/mongoose/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8d99499d9088f45e1ff8d30af78f46f36710fe6d
+  manifest_paths:
+  - Makefile
+  - examples/Makefile
+  source_files_inspected:
+  - main.c
+  - bindings/csharp/example.cs
+  - bindings/csharp/mongoose.cs
+  - bindings/python/example.py
+  repository_tree:
+    status: captured
+    sha: 8798d8bb05a0ffccee86ebc9c9a19b48436c16aa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Overview --------
+  why_used: Mongoose web server
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Perl
+    - C#
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.c, bindings/csharp/example.cs,
+    bindings/csharp/mongoose.cs, bindings/python/example.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/mongoose/blob/master/README.md
+  path: README.md
+  blob_sha: 8d99499d9088f45e1ff8d30af78f46f36710fe6d
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 93b7e432545ea1a37091c137b3c8944de3e5bbf9
+  retrieved: true
+- type: manifest
+  path: examples/Makefile
+  blob_sha: d8a674884ef1af76310dc1e23f75194383e9542e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 201749
+    Perl: 22596
+    C#: 8264
+    Python: 7714
+    JavaScript: 2980
+- type: Git tree
+  status: captured
+  sha: 8798d8bb05a0ffccee86ebc9c9a19b48436c16aa
+  truncated: false
+- type: source_file
+  path: main.c
+  blob_sha: 1028b43e6cfed932a5c3437407ba0d5b8cddda53
+  retrieved: true
+- type: source_file
+  path: bindings/csharp/example.cs
+  blob_sha: 7e294fc722eb75e280d42f34ad0b3dc1e300f307
+  retrieved: true
+- type: source_file
+  path: bindings/csharp/mongoose.cs
+  blob_sha: efdbb6b1cb4eb339cee5f58d4990ee836227f496
+  retrieved: true
+- type: source_file
+  path: bindings/python/example.py
+  blob_sha: 1a82dc0d96650286a78ddd49274e40c402958a92
+  retrieved: true

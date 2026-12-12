@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-12T03:11:51+00:00
+Updated: 2026-12-12T17:30:56+00:00
 
 ## Status counts
 
-- evidence_only: 155
+- evidence_only: 165
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -30,6 +30,16 @@ Updated: 2026-12-12T03:11:51+00:00
 | azure-dev-docs-199069788 | evidence_only | [azure-dev-docs-199069788.md](azure-dev-docs-199069788.md) | [azure-dev-docs-199069788.yaml](azure-dev-docs-199069788.yaml) |
 | azure-digitaltwins-rest-api-255699041 | evidence_only | [azure-digitaltwins-rest-api-255699041.md](azure-digitaltwins-rest-api-255699041.md) | [azure-digitaltwins-rest-api-255699041.yaml](azure-digitaltwins-rest-api-255699041.yaml) |
 | azure-docs-72685026 | evidence_only | [azure-docs-72685026.md](azure-docs-72685026.md) | [azure-docs-72685026.yaml](azure-docs-72685026.yaml) |
+| azure-docs-cli-65390815 | evidence_only | [azure-docs-cli-65390815.md](azure-docs-cli-65390815.md) | [azure-docs-cli-65390815.yaml](azure-docs-cli-65390815.yaml) |
+| azure-docs-powershell-65505914 | evidence_only | [azure-docs-powershell-65505914.md](azure-docs-powershell-65505914.md) | [azure-docs-powershell-65505914.yaml](azure-docs-powershell-65505914.yaml) |
+| azure-docs-pr-template-727874435 | evidence_only | [azure-docs-pr-template-727874435.md](azure-docs-pr-template-727874435.md) | [azure-docs-pr-template-727874435.yaml](azure-docs-pr-template-727874435.yaml) |
+| azure-docs-sdk-cpp-974639473 | evidence_only | [azure-docs-sdk-cpp-974639473.md](azure-docs-sdk-cpp-974639473.md) | [azure-docs-sdk-cpp-974639473.yaml](azure-docs-sdk-cpp-974639473.yaml) |
+| azure-docs-sdk-dotnet-63614240 | evidence_only | [azure-docs-sdk-dotnet-63614240.md](azure-docs-sdk-dotnet-63614240.md) | [azure-docs-sdk-dotnet-63614240.yaml](azure-docs-sdk-dotnet-63614240.yaml) |
+| azure-docs-sdk-go-116188777 | evidence_only | [azure-docs-sdk-go-116188777.md](azure-docs-sdk-go-116188777.md) | [azure-docs-sdk-go-116188777.yaml](azure-docs-sdk-go-116188777.yaml) |
+| azure-docs-sdk-java-63614079 | evidence_only | [azure-docs-sdk-java-63614079.md](azure-docs-sdk-java-63614079.md) | [azure-docs-sdk-java-63614079.yaml](azure-docs-sdk-java-63614079.yaml) |
+| azure-docs-sdk-node-78446840 | evidence_only | [azure-docs-sdk-node-78446840.md](azure-docs-sdk-node-78446840.md) | [azure-docs-sdk-node-78446840.yaml](azure-docs-sdk-node-78446840.yaml) |
+| azure-docs-sdk-node-archive-961820928 | evidence_only | [azure-docs-sdk-node-archive-961820928.md](azure-docs-sdk-node-archive-961820928.md) | [azure-docs-sdk-node-archive-961820928.yaml](azure-docs-sdk-node-archive-961820928.yaml) |
+| azure-docs-sdk-python-92255956 | evidence_only | [azure-docs-sdk-python-92255956.md](azure-docs-sdk-python-92255956.md) | [azure-docs-sdk-python-92255956.yaml](azure-docs-sdk-python-92255956.yaml) |
 | azure-machinelearning-datascience-84980193 | evidence_only | [azure-machinelearning-datascience-84980193.md](azure-machinelearning-datascience-84980193.md) | [azure-machinelearning-datascience-84980193.yaml](azure-machinelearning-datascience-84980193.yaml) |
 | azure-maya-mystery-challenge-1-257689547 | evidence_only | [azure-maya-mystery-challenge-1-257689547.md](azure-maya-mystery-challenge-1-257689547.md) | [azure-maya-mystery-challenge-1-257689547.yaml](azure-maya-mystery-challenge-1-257689547.yaml) |
 | azure-maya-mystery-challenge-2-281763715 | evidence_only | [azure-maya-mystery-challenge-2-281763715.md](azure-maya-mystery-challenge-2-281763715.md) | [azure-maya-mystery-challenge-2-281763715.yaml](azure-maya-mystery-challenge-2-281763715.yaml) |

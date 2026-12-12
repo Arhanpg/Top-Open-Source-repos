@@ -1,0 +1,168 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:11:30+00:00'
+evidence_fingerprint: 716a9bb5f8cf0fad8ffa33fc5cf80fa94cf94c4c5edf523b8dcac2b6b9c7e3db
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/dotnet-operator-sdk
+  repository_id: 261514821
+  url: https://github.com/dotnet/dotnet-operator-sdk
+  description: KubeOps is a Kubernetes operator sdk in dotnet. Strongly inspired by kubebuilder.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-06T06:05:13Z'
+  stars: 377
+  readme_url: https://github.com/dotnet/dotnet-operator-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c5078eb9cacfdda065e6d354ec878bdcf3adebfc
+  manifest_paths:
+  - .release/package.json
+  - docs/package.json
+  source_files_inspected:
+  - src/KubeOps.Abstractions/Builder/EntityLoggingScopeEnricherBuilderExtensions.cs
+  - src/KubeOps.Abstractions/Builder/FieldManagerName.cs
+  - src/KubeOps.Abstractions/Builder/IOperatorBuilder.cs
+  - src/KubeOps.Abstractions/Builder/KubeOpsGeneratedRegistrationsAttribute.cs
+  repository_tree:
+    status: captured
+    sha: f478b9bb9eecba4d72e21c46f2e9d2cb39c4e9f2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Build Kubernetes Operators in .NET with Ease**'
+  why_used: KubeOps is a Kubernetes operator sdk in dotnet. Strongly inspired by kubebuilder.
+  core_features:
+  - name: '**Define CRDs in C#:** Model your Custom Resource Definitions (CRDs) using plain C# classes and attributes.'
+    description: '**Define CRDs in C#:** Model your Custom Resource Definitions (CRDs) using plain C# classes and
+      attributes.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Controller Logic:** Implement reconciliation logic using the IEntityController interface.'
+    description: '**Controller Logic:** Implement reconciliation logic using the IEntityController interface.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Finalizers:** Add cleanup logic before resource deletion with IEntityFinalizer .'
+    description: '**Finalizers:** Add cleanup logic before resource deletion with IEntityFinalizer .'
+    evidence:
+    - README.md#Key Features
+  - name: '**Webhooks:** Create Admission (validating/mutating) and Conversion webhooks integrated with ASP.NET
+      Core.'
+    description: '**Webhooks:** Create Admission (validating/mutating) and Conversion webhooks integrated with ASP.NET
+      Core.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Code Generation:** Includes Roslyn source generators and a CLI tool (kubeops) to automate boilerplate
+      code for CRDs, controllers, and RBAC rules.'
+    description: '**Code Generation:** Includes Roslyn source generators and a CLI tool (kubeops) to automate boilerplate
+      code for CRDs, controllers, and RBAC rules.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Enhanced Kubernetes Client:** Provides convenience methods built on top of the official client library.'
+    description: '**Enhanced Kubernetes Client:** Provides convenience methods built on top of the official client
+      library.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Leader Election:** Automatic handling for high-availability operator deployments.'
+    description: '**Leader Election:** Automatic handling for high-availability operator deployments.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Metrics:** Built-in OpenTelemetry metrics for the reconciliation queue, reconciler, and watchers, exportable
+      via any OpenTelemetry exporter.'
+    description: '**Metrics:** Built-in OpenTelemetry metrics for the reconciliation queue, reconciler, and watchers,
+      exportable via any OpenTelemetry exporter.'
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - C#
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@docusaurus/core'
+    - '@docusaurus/faster'
+    - '@docusaurus/module-type-aliases'
+    - '@docusaurus/plugin-client-redirects'
+    - '@docusaurus/preset-classic'
+    - '@docusaurus/theme-mermaid'
+    - '@docusaurus/types'
+    - '@easyops-cn/docusaurus-search-local'
+    - '@mdx-js/react'
+    - '@semantic-release/commit-analyzer'
+    - '@semantic-release/github'
+    - '@semantic-release/release-notes-generator'
+    - clsx
+    - conventional-changelog-conventionalcommits
+    - conventional-commits-parser
+    - patch-package
+    - prism-react-renderer
+    - react
+    - react-dom
+    - semantic-release
+    - semantic-release-net
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/KubeOps.Abstractions/Builder/EntityLoggingScopeEnricherBuilderExtensions.cs,
+    src/KubeOps.Abstractions/Builder/FieldManagerName.cs, src/KubeOps.Abstractions/Builder/IOperatorBuilder.cs,
+    src/KubeOps.Abstractions/Builder/KubeOpsGeneratedRegistrationsAttribute.cs'
+  setup_and_usage:
+  - 'Getting Started: There are two ways to start building an operator with KubeOps:'
+  - 'Getting Started: 1. **Using the normal dotnet console template:**'
+  - 'Getting Started: # Create a new console project'
+  - 'Getting Started: dotnet new console -n MyOperator'
+  - 'Getting Started: # Add the KubeOps.Operator package'
+  - 'Getting Started: dotnet add package KubeOps.Operator'
+  - 'Getting Started: 2. **Using the project templates:**'
+  - 'Getting Started: # Install the templates'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/dotnet-operator-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: c5078eb9cacfdda065e6d354ec878bdcf3adebfc
+  retrieved: true
+- type: manifest
+  path: .release/package.json
+  blob_sha: efce938e18e67a764607bb26e51ddf05d0b39dcc
+  retrieved: true
+- type: manifest
+  path: docs/package.json
+  blob_sha: 2c7468cad5a38c742cbddfdb3c26173b2f16cc52
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 2014071
+    JavaScript: 5507
+    Shell: 136
+- type: Git tree
+  status: captured
+  sha: f478b9bb9eecba4d72e21c46f2e9d2cb39c4e9f2
+  truncated: false
+- type: source_file
+  path: src/KubeOps.Abstractions/Builder/EntityLoggingScopeEnricherBuilderExtensions.cs
+  blob_sha: f880c9cdfc0d47cbfde51ae74853129744f2aec5
+  retrieved: true
+- type: source_file
+  path: src/KubeOps.Abstractions/Builder/FieldManagerName.cs
+  blob_sha: 74d3cbd663ca39d21969a8d2cc0fe374c6184b4f
+  retrieved: true
+- type: source_file
+  path: src/KubeOps.Abstractions/Builder/IOperatorBuilder.cs
+  blob_sha: 5fffb7c2a6c778a75f09a1b4e385a12cbeb405f7
+  retrieved: true
+- type: source_file
+  path: src/KubeOps.Abstractions/Builder/KubeOpsGeneratedRegistrationsAttribute.cs
+  blob_sha: 91601e56bc439afdf04603f7db2e09f03f5820cc
+  retrieved: true

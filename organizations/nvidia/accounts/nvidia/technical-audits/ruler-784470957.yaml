@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:28:09+00:00'
+evidence_fingerprint: e2d45e6411953380d3fd0bdccaa17ebb0e4de2073b720291dc2fc848a67f9552
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/RULER
+  repository_id: 784470957
+  url: https://github.com/NVIDIA/RULER
+  description: 'This repo contains the source code for RULER: What’s the Real Context Size of Your Long-Context
+    Language Models?'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-03T17:25:22Z'
+  stars: 1649
+  readme_url: https://github.com/NVIDIA/RULER/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e546bfdb8593f0963d00f524e27ab84782d2d2a6
+  manifest_paths:
+  - docker/Dockerfile
+  - docker/requirements.txt
+  source_files_inspected:
+  - scripts/config_models.sh
+  - scripts/config_tasks.sh
+  - scripts/data/manifest_utils.py
+  - scripts/data/prepare.py
+  repository_tree:
+    status: captured
+    sha: a4fbcebf2cb24e468adfa9402f71ab4fa1214168
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains code for our paper RULER: What’s the Real Context Size of Your Long-Context
+    Language Models. RULER generates synthetic examples to evaluate long-context language models with configurable
+    sequence length and task complexity. We benchmark 17 open-source models across 4 task categories (in total 13
+    tasks) in RULER, evaluating long-context capabilities beyond simple in-context recall. Here are our main results.'
+  why_used: 'This repo contains the source code for RULER: What’s the Real Context Size of Your Long-Context Language
+    Models?'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - flask
+    - flask_restful
+    - google-generativeai
+    - html2text
+    - huggingface_hub
+    - nemo-toolkit
+    - openai
+    - sshtunnel_requests
+    - tenacity
+    - tiktoken
+    - transformer_engine
+    - transformers
+    - tritonclient
+    - vllm
+    - wonderwords
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/config_models.sh,
+    scripts/config_tasks.sh, scripts/data/manifest_utils.py, scripts/data/prepare.py'
+  setup_and_usage: []
+  limitations:
+  - '🛠️ Limitations: While tasks in RULER are designed to be configurable, we only evaluate the above models with
+    13 task configurations. These tasks were selected because most models can achieve good (some almost perfect)
+    performance at short context size (<= 4K), which leaves ample room to observe degradation as we extend the input
+    length. We did not include more com'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/RULER/blob/main/README.md
+  path: README.md
+  blob_sha: e546bfdb8593f0963d00f524e27ab84782d2d2a6
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 4c6033f587089d7195668628b4408bf078c6e68e
+  retrieved: true
+- type: manifest
+  path: docker/requirements.txt
+  blob_sha: f518f8110925ec032a471c065d16858e20179ea5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 126654
+    Shell: 9394
+    Dockerfile: 1089
+- type: Git tree
+  status: captured
+  sha: a4fbcebf2cb24e468adfa9402f71ab4fa1214168
+  truncated: false
+- type: source_file
+  path: scripts/config_models.sh
+  blob_sha: 394ccf327ab4eeb472622d21967c84816c7226de
+  retrieved: true
+- type: source_file
+  path: scripts/config_tasks.sh
+  blob_sha: 2948008000e0c1c95815029b87b9886a05b8f073
+  retrieved: true
+- type: source_file
+  path: scripts/data/manifest_utils.py
+  blob_sha: 63153f8579e05cbde77006558e09f1990238bd8b
+  retrieved: true
+- type: source_file
+  path: scripts/data/prepare.py
+  blob_sha: 4d106c46b7faa1deb1540b9e04a8bb2b71c01b4b
+  retrieved: true

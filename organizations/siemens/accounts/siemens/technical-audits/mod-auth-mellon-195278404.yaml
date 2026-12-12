@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:17:53+00:00'
+evidence_fingerprint: e9c0389172421786274f0dfd014d294f94c8ef82f7e152c71e2c4396693d1107
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/mod_auth_mellon
+  repository_id: 195278404
+  url: https://github.com/siemens/mod_auth_mellon
+  description: An Apache module with a simple SAML 2.0 service provider
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2020-02-13T13:33:52Z'
+  stars: 0
+  readme_url: https://github.com/siemens/mod_auth_mellon/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4f793371e9be5e96667ecb49fea84e7e9e761dbd
+  manifest_paths: []
+  source_files_inspected:
+  - auth_mellon.h
+  - auth_mellon_cache.c
+  - auth_mellon_compat.h
+  - auth_mellon_config.c
+  repository_tree:
+    status: captured
+    sha: 210f5d2c29252635afc1cf3e54aadc542e5385c3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: mod_auth_mellon is an authentication module for Apache. It authenticates the user against a SAML 2.0
+    IdP, and grants access to directories depending on attributes received from the IdP.
+  why_used: An Apache module with a simple SAML 2.0 service provider
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - M4
+    - Shell
+    - Makefile
+    - Emacs Lisp
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: auth_mellon.h, auth_mellon_cache.c,
+    auth_mellon_compat.h, auth_mellon_config.c'
+  setup_and_usage: []
+  limitations:
+  - 'Reporting security vulnerabilities: For reporting security vulnerabilities in mod_auth_mellon, please contact'
+  - 'Reporting security vulnerabilities: the maintainers directly at the following email address:'
+  - 'Reporting security vulnerabilities: This allows us to coordinate the disclosure of the vulnerability with the'
+  - 'Reporting security vulnerabilities: fixes for the vulnerability.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/mod_auth_mellon/blob/master/README.md
+  path: README.md
+  blob_sha: 4f793371e9be5e96667ecb49fea84e7e9e761dbd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 429558
+    M4: 3697
+    Shell: 2701
+    Makefile: 1965
+    Emacs Lisp: 76
+- type: Git tree
+  status: captured
+  sha: 210f5d2c29252635afc1cf3e54aadc542e5385c3
+  truncated: false
+- type: source_file
+  path: auth_mellon.h
+  blob_sha: 8bb802318fd000770efd5015f718176c1513f25b
+  retrieved: true
+- type: source_file
+  path: auth_mellon_cache.c
+  blob_sha: b2ab7c41c6f6bea21d388ea1dc5045aaf63ec506
+  retrieved: true
+- type: source_file
+  path: auth_mellon_compat.h
+  blob_sha: dba25c0e0b4c52467a16a829582f209064890c08
+  retrieved: true
+- type: source_file
+  path: auth_mellon_config.c
+  blob_sha: f1a9d125e2fba29951f56c2bff462f5707cef2c8
+  retrieved: true

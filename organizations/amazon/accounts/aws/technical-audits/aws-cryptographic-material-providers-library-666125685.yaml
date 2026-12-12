@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:10:26+00:00'
+evidence_fingerprint: 82c3234efda7d0c377ab98d2618f1cefd467cb93c210e3e124f84d81fd5b321d
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-cryptographic-material-providers-library
+  repository_id: 666125685
+  url: https://github.com/aws/aws-cryptographic-material-providers-library
+  description: AWS Cryptographic Material Providers Library
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T21:02:49Z'
+  stars: 19
+  readme_url: https://github.com/aws/aws-cryptographic-material-providers-library/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 345cfabf0914947e2056372d5e6a7100f9d5a7d1
+  manifest_paths:
+  - Makefile
+  - AwsCryptographicMaterialProviders/Makefile
+  - AwsCryptographyPrimitives/Makefile
+  - ComAmazonawsDynamodb/Makefile
+  - ComAmazonawsKms/Makefile
+  - StandardLibrary/Makefile
+  source_files_inspected:
+  - AwsCryptographicMaterialProviders/runtimes/rust/src/lib.rs
+  - AwsCryptographyPrimitives/runtimes/rust/src/lib.rs
+  - ComAmazonawsDynamodb/runtimes/rust/src/lib.rs
+  - ComAmazonawsKms/runtimes/rust/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: 906adf3ffb3f523e95e1faea416dfafbb6cc604a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '📣 Note: This repository contains the source code and related files for all language implementations
+    of the AWS Cryptographic Material Providers Library. See our supported languages section for more information.'
+  why_used: AWS Cryptographic Material Providers Library
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Go
+    - C#
+    - Java
+    - Python
+    - Dafny
+    - Smithy
+    - Makefile
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AwsCryptographicMaterialProviders/runtimes/rust/src/lib.rs,
+    AwsCryptographyPrimitives/runtimes/rust/src/lib.rs, ComAmazonawsDynamodb/runtimes/rust/src/lib.rs, ComAmazonawsKms/runtimes/rust/src/lib.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Security: If you discover a potential security issue in this project'
+  - 'Security: we ask that you notify AWS/Amazon Security via our'
+  - 'Security: vulnerability reporting page.'
+  - 'Security: Please **do not** create a public GitHub issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-cryptographic-material-providers-library/blob/main/README.md
+  path: README.md
+  blob_sha: 345cfabf0914947e2056372d5e6a7100f9d5a7d1
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: a2846988b48d94ae42d395aa8f035f2fcc1dab3d
+  retrieved: true
+- type: manifest
+  path: AwsCryptographicMaterialProviders/Makefile
+  blob_sha: bfeb910931bbb9067347b998f9cebe1ac9df1d4d
+  retrieved: true
+- type: manifest
+  path: AwsCryptographyPrimitives/Makefile
+  blob_sha: 798467fb5569a9c418f680bd0cae3aa5456c096d
+  retrieved: true
+- type: manifest
+  path: ComAmazonawsDynamodb/Makefile
+  blob_sha: ec086af87171908b80f870692735cf5a8c1ca3a1
+  retrieved: true
+- type: manifest
+  path: ComAmazonawsKms/Makefile
+  blob_sha: 50be78ade9b40524179feb55923c33b4fe8a795a
+  retrieved: true
+- type: manifest
+  path: StandardLibrary/Makefile
+  blob_sha: 5e933ae9d24229bb0d1ce27d0f76c8c58f17a2fa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 11351893
+    Go: 5742912
+    C#: 4176494
+    Java: 2730663
+    Python: 2637440
+    Dafny: 2396438
+    Smithy: 88928
+    Makefile: 35570
+    JavaScript: 28605
+    Shell: 9656
+- type: Git tree
+  status: captured
+  sha: 906adf3ffb3f523e95e1faea416dfafbb6cc604a
+  truncated: false
+- type: source_file
+  path: AwsCryptographicMaterialProviders/runtimes/rust/src/lib.rs
+  blob_sha: f3d8384ad1f728b0927cb17503363a5acf3d139a
+  retrieved: true
+- type: source_file
+  path: AwsCryptographyPrimitives/runtimes/rust/src/lib.rs
+  blob_sha: f2e37fc39ec4c4b94f3ca1f9d7954c9e47d7c095
+  retrieved: true
+- type: source_file
+  path: ComAmazonawsDynamodb/runtimes/rust/src/lib.rs
+  blob_sha: 0ef3b246c0711dc42844330b2ed481f80b8ebae5
+  retrieved: true
+- type: source_file
+  path: ComAmazonawsKms/runtimes/rust/src/lib.rs
+  blob_sha: aaaf0c73d89bd44593a5bc07c5fdd6c755839881
+  retrieved: true

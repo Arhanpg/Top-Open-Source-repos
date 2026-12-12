@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:30:45+00:00'
+evidence_fingerprint: 29e33ab88ae41f0bccde8ae543d3486d8d5036dd00b1092bc5f619296ce2233e
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/azure-docs-sdk-python
+  repository_id: 92255956
+  url: https://github.com/MicrosoftDocs/azure-docs-sdk-python
+  description: Azure Python SDK documentation, hosted on docs.microsoft.com.
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-06T06:12:02Z'
+  stars: 174
+  readme_url: https://github.com/MicrosoftDocs/azure-docs-sdk-python/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d3f7c6c25b62027ac253de9cc29f82830b165346
+  manifest_paths: []
+  source_files_inspected:
+  - ci_scripts/conf.py
+  - ci_scripts/generate_doc.py
+  - ci_scripts/generate_xrefmap.py
+  - ci_scripts/postprocess_toc_yml.py
+  repository_tree:
+    status: captured
+    sha: 97077b21af7d569c242b5331f4b47def46db3052
+    truncated: true
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is for reference documentation only. Conceptual documentation has moved to https://github.com/microsoftdocs/azure-dev-docs
+    - please file issues and make pull requests there.
+  why_used: Azure Python SDK documentation, hosted on docs.microsoft.com.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci_scripts/conf.py,
+    ci_scripts/generate_doc.py, ci_scripts/generate_xrefmap.py, ci_scripts/postprocess_toc_yml.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/azure-docs-sdk-python/blob/main/README.md
+  path: README.md
+  blob_sha: d3f7c6c25b62027ac253de9cc29f82830b165346
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 13275
+- type: Git tree
+  status: captured
+  sha: 97077b21af7d569c242b5331f4b47def46db3052
+  truncated: true
+- type: source_file
+  path: ci_scripts/conf.py
+  blob_sha: c77d1d4475466fb36db949af7b12c75040394220
+  retrieved: true
+- type: source_file
+  path: ci_scripts/generate_doc.py
+  blob_sha: e4d9d5cb1441fc90cce7749f0cc949767b41e652
+  retrieved: true
+- type: source_file
+  path: ci_scripts/generate_xrefmap.py
+  blob_sha: 3f23198df57fad7257649ba8ca5927e2031bed6d
+  retrieved: true
+- type: source_file
+  path: ci_scripts/postprocess_toc_yml.py
+  blob_sha: cda06d31f5fb5cabf09580b2cbb5238411c3c481
+  retrieved: true

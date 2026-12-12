@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:27:14+00:00'
+evidence_fingerprint: 09e981501ab779266df0ff523a23ee89aa262b93cbea597f69f6fc2dc136bcc7
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-qldb-driver-js
+  repository_id: 381142348
+  url: https://github.com/awslabs/amazon-qldb-driver-js
+  description: A JavaScript implementation of a driver for Amazon QLDB.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-08T17:43:10Z'
+  stars: 2
+  readme_url: https://github.com/awslabs/amazon-qldb-driver-js/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ee63208bf4f3b5ba1b7308c16eafd84900e749ac
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - index.ts
+  - src/Communicator.ts
+  - src/errors/Errors.ts
+  - src/integrationtest/SessionManagement.test.ts
+  repository_tree:
+    status: captured
+    sha: 02e35e2dbab6822026f5d7a4584421ed6f801dc3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the JavaScript driver for Amazon Quantum Ledger Database (QLDB), which allows JavaScript and
+    TypeScript developers to access AmazonQLDB in their Node.js, web, and mobile web applications.
+  why_used: A JavaScript implementation of a driver for Amazon QLDB.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/chai'
+    - '@types/chai-as-promised'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/sinon'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-sdk
+    - chai
+    - chai-as-promised
+    - cross-env
+    - eslint
+    - eslint-plugin-jsdoc
+    - grunt
+    - ion-hash-js
+    - ion-js
+    - jsbi
+    - mocha
+    - mocha-param
+    - nyc
+    - semaphore-async-await
+    - sinon
+    - ts-node
+    - typedoc
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.ts, src/Communicator.ts,
+    src/errors/Errors.ts, src/integrationtest/SessionManagement.test.ts'
+  setup_and_usage:
+  - 'Usage with TypeScript 3.8.x: Development of the driver requires TypeScript 3.8.x. It will be automatically
+    installed as a dependency. It is also recommended to use TypeScript when using the driver.'
+  - 'Usage with TypeScript 3.8.x: Please see the link below for more detail on TypeScript 3.8.x:'
+  - 'Getting Started: To use the driver, in your package that wishes to use the driver, run the following:'
+  - 'Getting Started: npm install amazon-qldb-driver-js'
+  - 'Getting Started: The driver also has aws-sdk, ion-js and jsbi as peer dependencies. Thus, they must also be
+    dependencies of the package that will be using the driver as a dependency.'
+  - 'Getting Started: Then from within your package, you can now use the driver by importing it. This example shows
+    usage in TypeScript specifying the QLDB ledger name and a specific region:'
+  - 'Getting Started: const { CognitoIdentityClient } = require("@aws-sdk/client-cognito-identity");'
+  - 'Getting Started: import { QldbDriver } from "amazon-qldb-driver-js";'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-qldb-driver-js/blob/main/README.md
+  path: README.md
+  blob_sha: ee63208bf4f3b5ba1b7308c16eafd84900e749ac
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 589e780259d58c4223257098ba5d256831c4d6f8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 179382
+- type: Git tree
+  status: captured
+  sha: 02e35e2dbab6822026f5d7a4584421ed6f801dc3
+  truncated: false
+- type: source_file
+  path: index.ts
+  blob_sha: 4b3bf0f9a2ed5250dad75ea4fafd85897cc8e6ed
+  retrieved: true
+- type: source_file
+  path: src/Communicator.ts
+  blob_sha: 6086221a99647f8d640ab9ac0e1d9066dda427f6
+  retrieved: true
+- type: source_file
+  path: src/errors/Errors.ts
+  blob_sha: c770e1de4113f0821ce96cc0e2a1e1e4ecd26e90
+  retrieved: true
+- type: source_file
+  path: src/integrationtest/SessionManagement.test.ts
+  blob_sha: a2356f19d2d0586a776dc5265a31eb13da0e3f1b
+  retrieved: true

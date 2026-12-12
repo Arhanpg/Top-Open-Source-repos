@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-12T03:11:41+00:00
+Updated: 2026-12-12T17:30:54+00:00
 
 ## Status counts
 
-- evidence_only: 182
+- evidence_only: 192
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -188,6 +188,16 @@ Updated: 2026-12-12T03:11:41+00:00
 | dynamodb-data-replication-to-aurora-90290817 | evidence_only | [dynamodb-data-replication-to-aurora-90290817.md](dynamodb-data-replication-to-aurora-90290817.md) | [dynamodb-data-replication-to-aurora-90290817.yaml](dynamodb-data-replication-to-aurora-90290817.yaml) |
 | dynamodb-geo-12602719 | evidence_only | [dynamodb-geo-12602719.md](dynamodb-geo-12602719.md) | [dynamodb-geo-12602719.yaml](dynamodb-geo-12602719.yaml) |
 | dynamodb-import-export-tool-40615243 | evidence_only | [dynamodb-import-export-tool-40615243.md](dynamodb-import-export-tool-40615243.md) | [dynamodb-import-export-tool-40615243.yaml](dynamodb-import-export-tool-40615243.yaml) |
+| dynamodb-janusgraph-storage-backend-41064139 | evidence_only | [dynamodb-janusgraph-storage-backend-41064139.md](dynamodb-janusgraph-storage-backend-41064139.md) | [dynamodb-janusgraph-storage-backend-41064139.yaml](dynamodb-janusgraph-storage-backend-41064139.yaml) |
+| dynamodb-key-diagnostics-library-139190646 | evidence_only | [dynamodb-key-diagnostics-library-139190646.md](dynamodb-key-diagnostics-library-139190646.md) | [dynamodb-key-diagnostics-library-139190646.yaml](dynamodb-key-diagnostics-library-139190646.yaml) |
+| dynamodb-online-index-violation-detector-29273598 | evidence_only | [dynamodb-online-index-violation-detector-29273598.md](dynamodb-online-index-violation-detector-29273598.md) | [dynamodb-online-index-violation-detector-29273598.yaml](dynamodb-online-index-violation-detector-29273598.yaml) |
+| dynamodb-tictactoe-example-app-23811118 | evidence_only | [dynamodb-tictactoe-example-app-23811118.md](dynamodb-tictactoe-example-app-23811118.md) | [dynamodb-tictactoe-example-app-23811118.yaml](dynamodb-tictactoe-example-app-23811118.yaml) |
+| ebs-snapshot-scheduler-72045026 | evidence_only | [ebs-snapshot-scheduler-72045026.md](ebs-snapshot-scheduler-72045026.md) | [ebs-snapshot-scheduler-72045026.yaml](ebs-snapshot-scheduler-72045026.yaml) |
+| ec2-scheduler-59853336 | evidence_only | [ec2-scheduler-59853336.md](ec2-scheduler-59853336.md) | [ec2-scheduler-59853336.yaml](ec2-scheduler-59853336.yaml) |
+| ec2-spot-montecarlo-workshop-110730526 | evidence_only | [ec2-spot-montecarlo-workshop-110730526.md](ec2-spot-montecarlo-workshop-110730526.md) | [ec2-spot-montecarlo-workshop-110730526.yaml](ec2-spot-montecarlo-workshop-110730526.yaml) |
+| ecs-cloudwatch-logs-35289478 | evidence_only | [ecs-cloudwatch-logs-35289478.md](ecs-cloudwatch-logs-35289478.md) | [ecs-cloudwatch-logs-35289478.yaml](ecs-cloudwatch-logs-35289478.yaml) |
+| ecs-mesos-scheduler-driver-28992425 | evidence_only | [ecs-mesos-scheduler-driver-28992425.md](ecs-mesos-scheduler-driver-28992425.md) | [ecs-mesos-scheduler-driver-28992425.yaml](ecs-mesos-scheduler-driver-28992425.yaml) |
+| ecs-mxnet-example-85223732 | evidence_only | [ecs-mxnet-example-85223732.md](ecs-mxnet-example-85223732.md) | [ecs-mxnet-example-85223732.yaml](ecs-mxnet-example-85223732.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |
 | template-apache-2-0-207914588 | evidence_only | [template-apache-2-0-207914588.md](template-apache-2-0-207914588.md) | [template-apache-2-0-207914588.yaml](template-apache-2-0-207914588.yaml) |

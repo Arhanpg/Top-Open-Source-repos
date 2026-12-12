@@ -1,0 +1,176 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:23:22+00:00'
+evidence_fingerprint: 64ab100c2a7a4899d524a9cc76a46e547df84430cd5371e6f415173bf1938ea6
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/TSeer
+  repository_id: 125463234
+  url: https://github.com/Tencent/TSeer
+  description: A high available service discovery & registration & fault-tolerance framework
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-14T02:26:37Z'
+  stars: 672
+  readme_url: https://github.com/Tencent/TSeer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5b7d720a7e1626b29455abccd3edc157343557fa
+  manifest_paths:
+  - build/CMakeLists.txt
+  - examples/CMakeLists.txt
+  - TseerAgent/CMakeLists.txt
+  - TseerServer/CMakeLists.txt
+  - web/pom.xml
+  - api/cplus/CMakeLists.txt
+  source_files_inspected:
+  - api/cplus/src/cache_manager.cpp
+  - api/cplus/src/cache_manager.h
+  - api/cplus/src/conn.cpp
+  - api/cplus/src/conn.h
+  repository_tree:
+    status: captured
+    sha: 681ab82bb2dee7b22c798974cda090673a57825a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: "\uFEFFClick me switch to English version"
+  why_used: A high available service discovery & registration & fault-tolerance framework
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - JavaScript
+    - Java
+    - CSS
+    - FreeMarker
+    - Shell
+    - Python
+    - CMake
+    - C
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - commons-collections
+    - commons-dbcp
+    - commons-fileupload
+    - commons-io
+    - commons-lang3
+    - dom4j
+    - dozer
+    - dozer-spring
+    - freemarker
+    - guava
+    - hibernate-validator
+    - httpclient
+    - httpmime
+    - jackson-annotations
+    - jackson-core
+    - jackson-databind
+    - java-hamcrest
+    - javax.servlet-api
+    - json
+    - jsoup
+    - junit
+    - log4j
+    - mockito-core
+    - mybatis
+    - mybatis-spring
+    - mysql-connector-java
+    - pagehelper
+    - seer
+    - slf4j-api
+    - slf4j-log4j12
+    - spring-aop
+    - spring-aspects
+    - spring-beans
+    - spring-context
+    - spring-context-support
+    - spring-core
+    - spring-jdbc
+    - spring-orm
+    - spring-test
+    - spring-tx
+    - spring-web
+    - spring-webmvc
+    - tars-client
+    build_and_package_tools:
+    - CMake configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api/cplus/src/cache_manager.cpp,
+    api/cplus/src/cache_manager.h, api/cplus/src/conn.cpp, api/cplus/src/conn.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/TSeer/blob/master/README.md
+  path: README.md
+  blob_sha: 5b7d720a7e1626b29455abccd3edc157343557fa
+  retrieved: true
+- type: manifest
+  path: build/CMakeLists.txt
+  blob_sha: 81d52cdaa2d045fab7e0c8f24d716adef1baa197
+  retrieved: true
+- type: manifest
+  path: examples/CMakeLists.txt
+  blob_sha: 8cdc3110f13ef662ff6484b621be235c2d7d6931
+  retrieved: true
+- type: manifest
+  path: TseerAgent/CMakeLists.txt
+  blob_sha: 81fe0090c27ed5fe499d9aef217fe27744956c69
+  retrieved: true
+- type: manifest
+  path: TseerServer/CMakeLists.txt
+  blob_sha: 6c269c1c8a4fca63905cc0ac9bd327582ae00d1a
+  retrieved: true
+- type: manifest
+  path: web/pom.xml
+  blob_sha: ed1e0ff67dc16415b0e22b5747da8489803e4d12
+  retrieved: true
+- type: manifest
+  path: api/cplus/CMakeLists.txt
+  blob_sha: a1c5e69f0559ff881487bd9c683cbc4fc8b21cb4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1337523
+    JavaScript: 833539
+    Java: 360049
+    CSS: 270030
+    FreeMarker: 53255
+    Shell: 18479
+    Python: 17369
+    CMake: 6833
+    C: 5995
+    Batchfile: 817
+- type: Git tree
+  status: captured
+  sha: 681ab82bb2dee7b22c798974cda090673a57825a
+  truncated: false
+- type: source_file
+  path: api/cplus/src/cache_manager.cpp
+  blob_sha: b52399fef473ba1fdd6a91670014cabee37c56ef
+  retrieved: true
+- type: source_file
+  path: api/cplus/src/cache_manager.h
+  blob_sha: dc70f203682fc98cf378e4210216fa67af4532e2
+  retrieved: true
+- type: source_file
+  path: api/cplus/src/conn.cpp
+  blob_sha: 3f72eee8e84bec60ce4a01e590ce74545dd4662f
+  retrieved: true
+- type: source_file
+  path: api/cplus/src/conn.h
+  blob_sha: fb22e6841b64dcac7d105342f6c171c62611c526
+  retrieved: true

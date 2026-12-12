@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-12T03:11:52+00:00
+Updated: 2026-12-12T17:30:52+00:00
 
 ## Status counts
 
-- evidence_only: 137
+- evidence_only: 147
 
 ## Repository dossiers
 
@@ -144,6 +144,16 @@ Updated: 2026-12-12T03:11:52+00:00
 | azure-extensionremoval-tool-858050218 | evidence_only | [azure-extensionremoval-tool-858050218.md](azure-extensionremoval-tool-858050218.md) | [azure-extensionremoval-tool-858050218.yaml](azure-extensionremoval-tool-858050218.yaml) |
 | azure-functions-55558713 | evidence_only | [azure-functions-55558713.md](azure-functions-55558713.md) | [azure-functions-55558713.yaml](azure-functions-55558713.yaml) |
 | azure-governance-visualizer-618521509 | evidence_only | [azure-governance-visualizer-618521509.md](azure-governance-visualizer-618521509.md) | [azure-governance-visualizer-618521509.yaml](azure-governance-visualizer-618521509.yaml) |
+| azure-governance-visualizer-accelerator-635679100 | evidence_only | [azure-governance-visualizer-accelerator-635679100.md](azure-governance-visualizer-accelerator-635679100.md) | [azure-governance-visualizer-accelerator-635679100.yaml](azure-governance-visualizer-accelerator-635679100.yaml) |
+| azure-hacks-872827218 | evidence_only | [azure-hacks-872827218.md](azure-hacks-872827218.md) | [azure-hacks-872827218.yaml](azure-hacks-872827218.yaml) |
+| azure-iot-security-178156530 | evidence_only | [azure-iot-security-178156530.md](azure-iot-security-178156530.md) | [azure-iot-security-178156530.yaml](azure-iot-security-178156530.yaml) |
+| azure-iot-security-agent-cs-178157165 | evidence_only | [azure-iot-security-agent-cs-178157165.md](azure-iot-security-agent-cs-178157165.md) | [azure-iot-security-agent-cs-178157165.yaml](azure-iot-security-agent-cs-178157165.yaml) |
+| azure-kusto-render-732627360 | evidence_only | [azure-kusto-render-732627360.md](azure-kusto-render-732627360.md) | [azure-kusto-render-732627360.yaml](azure-kusto-render-732627360.yaml) |
+| azure-landing-zones-722211383 | evidence_only | [azure-landing-zones-722211383.md](azure-landing-zones-722211383.md) | [azure-landing-zones-722211383.yaml](azure-landing-zones-722211383.yaml) |
+| azure-landing-zones-library-764046303 | evidence_only | [azure-landing-zones-library-764046303.md](azure-landing-zones-library-764046303.md) | [azure-landing-zones-library-764046303.yaml](azure-landing-zones-library-764046303.yaml) |
+| azure-lighthouse-samples-176806864 | evidence_only | [azure-lighthouse-samples-176806864.md](azure-lighthouse-samples-176806864.md) | [azure-lighthouse-samples-176806864.yaml](azure-lighthouse-samples-176806864.yaml) |
+| azure-machine-learning-adoption-framework-392968877 | evidence_only | [azure-machine-learning-adoption-framework-392968877.md](azure-machine-learning-adoption-framework-392968877.md) | [azure-machine-learning-adoption-framework-392968877.yaml](azure-machine-learning-adoption-framework-392968877.yaml) |
+| azure-ml-interpretability-2020-263697929 | evidence_only | [azure-ml-interpretability-2020-263697929.md](azure-ml-interpretability-2020-263697929.md) | [azure-ml-interpretability-2020-263697929.yaml](azure-ml-interpretability-2020-263697929.yaml) |
 | azverify-1198321564 | evidence_only | [azverify-1198321564.md](azverify-1198321564.md) | [azverify-1198321564.yaml](azverify-1198321564.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

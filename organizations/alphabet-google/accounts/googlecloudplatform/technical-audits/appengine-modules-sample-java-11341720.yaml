@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:12:50+00:00'
+evidence_fingerprint: 2bef0fc9b6d059a2aea5c847ee53609f7c6994524f296e1be59c7e863e025468
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-modules-sample-java
+  repository_id: 11341720
+  url: https://github.com/GoogleCloudPlatform/appengine-modules-sample-java
+  description: App Engine Modules usage, packaged as an EAR (Entreprise Archive) Maven project
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-03-09T21:25:27Z'
+  stars: 61
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-modules-sample-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4956ebcd31554769be364bb1b0acaf77cb13b020
+  manifest_paths:
+  - build.gradle
+  - pom.xml
+  - appengine-modules-ear/build.gradle
+  - appengine-modules-ear/pom.xml
+  - appengine-modules-guestbook/build.gradle
+  - appengine-modules-guestbook/pom.xml
+  source_files_inspected:
+  - appengine-modules-guestbook/src/main/java/com/google/appengine/demos/guestbook/GuestbookServlet.java
+  - appengine-modules-guestbook/src/main/java/com/google/appengine/demos/guestbook/SignGuestbookServlet.java
+  - appengine-modules-shardedcounter/src/main/java/com/google/appengine/demos/shardedcounter/java/v1/CounterPage.java
+  - appengine-modules-shardedcounter/src/main/java/com/google/appengine/demos/shardedcounter/java/v1/ShardedCounter.java
+  repository_tree:
+    status: captured
+    sha: 11fc82aad25a52fabe18f0a29d82153e27e12402
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is no longer actively developed or maintained.
+  why_used: App Engine Modules usage, packaged as an EAR (Entreprise Archive) Maven project
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - appengine-api-1.0-sdk
+    - appengine-api-stubs
+    - appengine-maven-plugin
+    - appengine-modules-ear
+    - appengine-modules-guestbook
+    - appengine-modules-sample-java
+    - appengine-modules-shardedcounter
+    - appengine-testing
+    - jstl
+    - junit
+    - maven-compiler-plugin
+    - maven-ear-plugin
+    - maven-war-plugin
+    - mockito-all
+    - servlet-api
+    build_and_package_tools:
+    - Gradle build file
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: appengine-modules-guestbook/src/main/java/com/google/appengine/demos/guestbook/GuestbookServlet.java,
+    appengine-modules-guestbook/src/main/java/com/google/appengine/demos/guestbook/SignGuestbookServlet.java, appengine-modules-shardedcounter/src/main/java/com/google/appengine/demos/shardedcounter/java/v1/CounterPage.java,
+    appengine-modules-shardedcounter/src/main/java/com/google/appengine/demos/shardedcounter/java/v1/ShardedCounter.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-modules-sample-java/blob/master/README.md
+  path: README.md
+  blob_sha: 4956ebcd31554769be364bb1b0acaf77cb13b020
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 03da3bb2088c60ae2867679690726cea0bee370d
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 83fd1addffa6dcc1bbf5b3947d4f37f4675727c9
+  retrieved: true
+- type: manifest
+  path: appengine-modules-ear/build.gradle
+  blob_sha: 27160ae7af4c45812ac2f8d2ac2bdd14f9738bef
+  retrieved: true
+- type: manifest
+  path: appengine-modules-ear/pom.xml
+  blob_sha: 5a0f00b4aa921bf2169aff236e5b1b1dad2495a3
+  retrieved: true
+- type: manifest
+  path: appengine-modules-guestbook/build.gradle
+  blob_sha: 3dfa6b6351f1793a5ddc06f309eb09a4466d487a
+  retrieved: true
+- type: manifest
+  path: appengine-modules-guestbook/pom.xml
+  blob_sha: 8d62ffdd62888fb4ae237ad9ce391c46eba0d4fe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 64184
+    HTML: 573
+    CSS: 89
+- type: Git tree
+  status: captured
+  sha: 11fc82aad25a52fabe18f0a29d82153e27e12402
+  truncated: false
+- type: source_file
+  path: appengine-modules-guestbook/src/main/java/com/google/appengine/demos/guestbook/GuestbookServlet.java
+  blob_sha: d1c79af9988bf88ca52cfa5aaa17e4615c3dd8f7
+  retrieved: true
+- type: source_file
+  path: appengine-modules-guestbook/src/main/java/com/google/appengine/demos/guestbook/SignGuestbookServlet.java
+  blob_sha: 7bb38da0b3e14ca33aa8ef4cae587dff4b4baaba
+  retrieved: true
+- type: source_file
+  path: appengine-modules-shardedcounter/src/main/java/com/google/appengine/demos/shardedcounter/java/v1/CounterPage.java
+  blob_sha: 87af40573c1d70bb110088fdce330e60a0b35b90
+  retrieved: true
+- type: source_file
+  path: appengine-modules-shardedcounter/src/main/java/com/google/appengine/demos/shardedcounter/java/v1/ShardedCounter.java
+  blob_sha: f2137061842bf831856e9d8e410f6258cd2d5dd2
+  retrieved: true

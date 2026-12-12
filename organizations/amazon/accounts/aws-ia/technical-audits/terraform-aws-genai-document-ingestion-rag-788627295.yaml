@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:16:11+00:00'
+evidence_fingerprint: e19c265848a788dcef96be59d7677ef9645d462a8a6534daf17a49939b612345
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-genai-document-ingestion-rag
+  repository_id: 788627295
+  url: https://github.com/aws-ia/terraform-aws-genai-document-ingestion-rag
+  description: RAG ingestion pipeline module with Amazon OpenSearch and Bedrock
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-19T20:21:57Z'
+  stars: 12
+  readme_url: https://github.com/aws-ia/terraform-aws-genai-document-ingestion-rag/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 90ecb3763b92f8264c0c50d3f8eb7e8889892e44
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  - lambda/summarization/document_reader/Dockerfile
+  - lambda/summarization/document_reader/requirements.txt
+  - lambda/summarization/input_validator/Dockerfile
+  source_files_inspected:
+  - lambda/aws-qa-appsync-opensearch/question_answering/src/adapters/__init__.py
+  - lambda/aws-qa-appsync-opensearch/question_answering/src/adapters/base/__init__.py
+  - lambda/aws-qa-appsync-opensearch/question_answering/src/adapters/base/base.py
+  - lambda/aws-qa-appsync-opensearch/question_answering/src/adapters/bedrock/__init__.py
+  repository_tree:
+    status: captured
+    sha: cc8966f096651493e65a9b419dbc768204c5435a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: RAG ingestion pipeline module with Amazon OpenSearch and Bedrock
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-lambda-powertools
+    - aws-xray-sdk
+    - langchain
+    - langchain-community
+    - pypdf
+    - redis
+    - requests
+    - requests-aws4auth
+    - urllib3
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/aws-qa-appsync-opensearch/question_answering/src/adapters/__init__.py,
+    lambda/aws-qa-appsync-opensearch/question_answering/src/adapters/base/__init__.py, lambda/aws-qa-appsync-opensearch/question_answering/src/adapters/base/base.py,
+    lambda/aws-qa-appsync-opensearch/question_answering/src/adapters/bedrock/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: When you build systems on AWS infrastructure, security responsibilities are shared between you and
+    AWS. This shared responsibility model reduces your operational burden because AWS operates, manages, and controls
+    the components including the host operating system, virtualization layer, and physical security of the facilities
+    in which the services o'
+  - 'Security: This module requires you to provide an existing Amazon Cognito User Pool and a provisioned Amazon
+    OpenSearch cluster. Please refer to the official documentation on best practices to secure those services:'
+  - 'Security: - Amazon OpenSearch Service'
+  - 'Security: Optionnaly, you can provide existing resources to the constructs (marked optional in the module pattern
+    props). If you chose to do so, please refer to the official documentation on best practices to secure each service:'
+  - 'Security: - Amazon Simple Storage Service'
+  - 'Security: - AWS Secrets Manager'
+  - 'Security: If you grant access to a user to your account where this module is deployed, this user may access
+    information stored by the module (Amazon Simple Storage Service buckets, Amazon OpenSearch cluster, Amazon CloudWatch
+    logs). To help secure your AWS resources, please follow the best practices for AWS Identity and Access Management
+    (IAM).'
+  - 'Security: AWS CloudTrail provides a number of security features to consider as you develop and implement your
+    own security policies. Please follow the related best practices through the official documentation.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-genai-document-ingestion-rag/blob/main/README.md
+  path: README.md
+  blob_sha: 90ecb3763b92f8264c0c50d3f8eb7e8889892e44
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: 0ea68b7d0492aaa5e0b425c31cadbdeec604deaa
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 65b750142539770f9ed874376849368441677f7e
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: 72d6b4fd2646b95d3d066d7205a3f2d6d1293a25
+  retrieved: true
+- type: manifest
+  path: lambda/summarization/document_reader/Dockerfile
+  blob_sha: c497be77a363a205594565cfd0c259f95de85899
+  retrieved: true
+- type: manifest
+  path: lambda/summarization/document_reader/requirements.txt
+  blob_sha: 8aa61b398e9f8a180b639a31d2af3f33c68af887
+  retrieved: true
+- type: manifest
+  path: lambda/summarization/input_validator/Dockerfile
+  blob_sha: c497be77a363a205594565cfd0c259f95de85899
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 208010
+    HCL: 166161
+    Shell: 11575
+    Dockerfile: 6495
+- type: Git tree
+  status: captured
+  sha: cc8966f096651493e65a9b419dbc768204c5435a
+  truncated: false
+- type: source_file
+  path: lambda/aws-qa-appsync-opensearch/question_answering/src/adapters/__init__.py
+  blob_sha: 29b63d22d5dc6edbf116cdd135c2c29e617d9695
+  retrieved: true
+- type: source_file
+  path: lambda/aws-qa-appsync-opensearch/question_answering/src/adapters/base/__init__.py
+  blob_sha: e3ae8d72e9351a731b629d9ccaec7755159d92b0
+  retrieved: true
+- type: source_file
+  path: lambda/aws-qa-appsync-opensearch/question_answering/src/adapters/base/base.py
+  blob_sha: f885b431e46b09d70e9e8c8fd90990d3a0362f57
+  retrieved: true
+- type: source_file
+  path: lambda/aws-qa-appsync-opensearch/question_answering/src/adapters/bedrock/__init__.py
+  blob_sha: b00feb1c78e680162904e4aeeb21f2a8bdefdad1
+  retrieved: true

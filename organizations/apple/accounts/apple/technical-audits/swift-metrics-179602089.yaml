@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:11:15+00:00'
+evidence_fingerprint: c5bd9cb327bc4c4755b04f639381f9580e8be28edeb518b27e71e559c72b5210
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-metrics
+  repository_id: 179602089
+  url: https://github.com/apple/swift-metrics
+  description: Metrics API for Swift
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T12:07:30Z'
+  stars: 799
+  readme_url: https://github.com/apple/swift-metrics/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9c06ceda2686c0219473bda50105d749f54f4000
+  manifest_paths:
+  - CMakeLists.txt
+  - Sources/CMakeLists.txt
+  - cmake/modules/CMakeLists.txt
+  - Sources/CoreMetrics/CMakeLists.txt
+  - Sources/Metrics/CMakeLists.txt
+  - Sources/MetricsTestKit/CMakeLists.txt
+  source_files_inspected:
+  - Package.swift
+  - Sources/CoreMetrics/Locks.swift
+  - Sources/CoreMetrics/MappingMetricsFactory.swift
+  - Sources/CoreMetrics/Metrics.swift
+  repository_tree:
+    status: captured
+    sha: 3306250f469b3cd36892048a8809a13d84113ebc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Metrics API package for Swift.
+  why_used: Metrics API for Swift
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/CoreMetrics/Locks.swift,
+    Sources/CoreMetrics/MappingMetricsFactory.swift, Sources/CoreMetrics/Metrics.swift'
+  setup_and_usage:
+  - 'Getting started: If you have a server-side Swift application, or maybe a cross-platform (e.g. Linux, macOS)
+    application or library, and you would like to emit metrics, targeting this metrics API package is a great idea.
+    Below you''ll find all you need to know to get started.'
+  - 'Correct metrics usage pattern: Metrics objects should be created **once**, with pre-defined labels and dimensions
+    known at initialization time, and'
+  - 'Correct metrics usage pattern: reused for the lifetime of the component. Creating new metric objects on every
+    request or operation is an antipattern:'
+  - 'Correct metrics usage pattern: - It can lead to **unbounded memory allocation** if the labels or dimensions
+    are unbounded (e.g. per-request IDs),'
+  - 'Correct metrics usage pattern: causing unbounded cardinality in the metrics backend.'
+  - 'Correct metrics usage pattern: - It is **slow** and can become a bottleneck for fast parallel execution, since
+    metric creation typically involves'
+  - 'Correct metrics usage pattern: factory synchronization and backend registration.'
+  - 'Correct metrics usage pattern: // ❌ Creating metrics on demand — unbounded cardinality when dimensions vary
+    per-request'
+  limitations:
+  - 'Security: Please see the security process for details on the security process.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-metrics/blob/main/README.md
+  path: README.md
+  blob_sha: 9c06ceda2686c0219473bda50105d749f54f4000
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: e684c85a9d57ef885cf95756aaf8629e09cdc6d9
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: cf6ae2057436ce0ebc90f64fb229fbb7d97ab3ab
+  retrieved: true
+- type: manifest
+  path: cmake/modules/CMakeLists.txt
+  blob_sha: 1c02804cfdf8566527c04c57e9af8e6bf75a29e2
+  retrieved: true
+- type: manifest
+  path: Sources/CoreMetrics/CMakeLists.txt
+  blob_sha: 10e1cc50d38c3ee8c64be2091afd6fb13e3ed9f0
+  retrieved: true
+- type: manifest
+  path: Sources/Metrics/CMakeLists.txt
+  blob_sha: 724102090d226e55ed0f73e05d2155c79d3bc0c6
+  retrieved: true
+- type: manifest
+  path: Sources/MetricsTestKit/CMakeLists.txt
+  blob_sha: 904fec17be6f0dfaed0c9c3330aec28fc93b97ee
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 235263
+    CMake: 8929
+- type: Git tree
+  status: captured
+  sha: 3306250f469b3cd36892048a8809a13d84113ebc
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 9490b682d8d6150ee1e4b7308cecb8b6e6fe73b2
+  retrieved: true
+- type: source_file
+  path: Sources/CoreMetrics/Locks.swift
+  blob_sha: dc33789999066bbedbc3f5e6c8e5eb8ad43c0551
+  retrieved: true
+- type: source_file
+  path: Sources/CoreMetrics/MappingMetricsFactory.swift
+  blob_sha: 7ce471f50f2b46f58fc91b220d0b128906b22dfe
+  retrieved: true
+- type: source_file
+  path: Sources/CoreMetrics/Metrics.swift
+  blob_sha: d4817726460e9f2369aeb7ef41c675faa9660f49
+  retrieved: true

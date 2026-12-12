@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:13:29+00:00'
+evidence_fingerprint: 56277cecfaa6159375af80f4b8d5834c3a4978d8d4e2ff0f0b5a85968df90012
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/ac-quickconnectapi
+  repository_id: 328016947
+  url: https://github.com/aws-samples/ac-quickconnectapi
+  description: Amazon Connect quick connect API's demo
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-30T15:41:08Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/ac-quickconnectapi/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8f6f70de39e2d072fa4794d73da85b5aea44fc85
+  manifest_paths:
+  - website-creator/package.json
+  source_files_inspected:
+  - website-creator/index.js
+  - website-creator/js/quickconnect.js
+  - website-creator/website-helper.js
+  repository_tree:
+    status: captured
+    sha: 44abf61f3112219ca24c3c9d9082bb07e0d8adfd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo shows how you can leverage Amazon Connect api's to manage quick connects under your instance.
+  why_used: Amazon Connect quick connect API's demo
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: website-creator/index.js,
+    website-creator/js/quickconnect.js, website-creator/website-helper.js'
+  setup_and_usage:
+  - 'Usage: Use sam to build, invoke and deploy the function.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/ac-quickconnectapi/blob/main/README.md
+  path: README.md
+  blob_sha: 8f6f70de39e2d072fa4794d73da85b5aea44fc85
+  retrieved: true
+- type: manifest
+  path: website-creator/package.json
+  blob_sha: 8e43237f1560b04f7c0a303242e83216fcebe135
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 33485
+    HTML: 14401
+    CSS: 8479
+- type: Git tree
+  status: captured
+  sha: 44abf61f3112219ca24c3c9d9082bb07e0d8adfd
+  truncated: false
+- type: source_file
+  path: website-creator/index.js
+  blob_sha: ce312f681f5a74457a45e2d5cf6144f20753ed58
+  retrieved: true
+- type: source_file
+  path: website-creator/js/quickconnect.js
+  blob_sha: f563629d5554f80b7f062dc430c09a9878fc1e38
+  retrieved: true
+- type: source_file
+  path: website-creator/website-helper.js
+  blob_sha: 41a5199ab18145bb318efa6fa54776b95a4455fc
+  retrieved: true

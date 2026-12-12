@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-12T03:11:49+00:00
+Updated: 2026-12-12T17:31:00+00:00
 
 ## Status counts
 
-- evidence_only: 124
+- evidence_only: 134
 
 ## Repository dossiers
 
@@ -102,9 +102,19 @@ Updated: 2026-12-12T03:11:49+00:00
 | dotnet-docker-46298331 | evidence_only | [dotnet-docker-46298331.md](dotnet-docker-46298331.md) | [dotnet-docker-46298331.yaml](dotnet-docker-46298331.yaml) |
 | dotnet-docker-nightly-53157907 | evidence_only | [dotnet-docker-nightly-53157907.md](dotnet-docker-nightly-53157907.md) | [dotnet-docker-nightly-53157907.yaml](dotnet-docker-nightly-53157907.yaml) |
 | dotnet-docker-samples-69698802 | evidence_only | [dotnet-docker-samples-69698802.md](dotnet-docker-samples-69698802.md) | [dotnet-docker-samples-69698802.yaml](dotnet-docker-samples-69698802.yaml) |
+| dotnet-github-io-29711241 | evidence_only | [dotnet-github-io-29711241.md](dotnet-github-io-29711241.md) | [dotnet-github-io-29711241.yaml](dotnet-github-io-29711241.yaml) |
+| dotnet-maui-api-docs-444237742 | evidence_only | [dotnet-maui-api-docs-444237742.md](dotnet-maui-api-docs-444237742.md) | [dotnet-maui-api-docs-444237742.yaml](dotnet-maui-api-docs-444237742.yaml) |
+| dotnet-monitor-338982445 | evidence_only | [dotnet-monitor-338982445.md](dotnet-monitor-338982445.md) | [dotnet-monitor-338982445.yaml](dotnet-monitor-338982445.yaml) |
+| dotnet-operator-sdk-261514821 | evidence_only | [dotnet-operator-sdk-261514821.md](dotnet-operator-sdk-261514821.md) | [dotnet-operator-sdk-261514821.yaml](dotnet-operator-sdk-261514821.yaml) |
+| dotnet-template-samples-87226564 | evidence_only | [dotnet-template-samples-87226564.md](dotnet-template-samples-87226564.md) | [dotnet-template-samples-87226564.yaml](dotnet-template-samples-87226564.yaml) |
+| dotnet-wasi-sdk-523474317 | evidence_only | [dotnet-wasi-sdk-523474317.md](dotnet-wasi-sdk-523474317.md) | [dotnet-wasi-sdk-523474317.yaml](dotnet-wasi-sdk-523474317.yaml) |
 | dotnext-161804617 | evidence_only | [dotnext-161804617.md](dotnext-161804617.md) | [dotnext-161804617.yaml](dotnext-161804617.yaml) |
+| ef6-39985381 | evidence_only | [ef6-39985381.md](ef6-39985381.md) | [ef6-39985381.yaml](ef6-39985381.yaml) |
+| ef6tools-317711432 | evidence_only | [ef6tools-317711432.md](ef6tools-317711432.md) | [ef6tools-317711432.yaml](ef6tools-317711432.yaml) |
 | entityframework-apidocs-69378996 | evidence_only | [entityframework-apidocs-69378996.md](entityframework-apidocs-69378996.md) | [entityframework-apidocs-69378996.yaml](entityframework-apidocs-69378996.yaml) |
 | entityframework-docs-36473762 | evidence_only | [entityframework-docs-36473762.md](entityframework-docs-36473762.md) | [entityframework-docs-36473762.yaml](entityframework-docs-36473762.yaml) |
+| eshop-706944893 | evidence_only | [eshop-706944893.md](eshop-706944893.md) | [eshop-706944893.yaml](eshop-706944893.yaml) |
+| eshopsupport-794031785 | evidence_only | [eshopsupport-794031785.md](eshopsupport-794031785.md) | [eshopsupport-794031785.yaml](eshopsupport-794031785.yaml) |
 | github-596679563 | evidence_only | [github-596679563.md](github-596679563.md) | [github-596679563.yaml](github-596679563.yaml) |
 | httprepl-191466073 | evidence_only | [httprepl-191466073.md](httprepl-191466073.md) | [httprepl-191466073.yaml](httprepl-191466073.yaml) |
 | ilmerge-67747274 | evidence_only | [ilmerge-67747274.md](ilmerge-67747274.md) | [ilmerge-67747274.yaml](ilmerge-67747274.yaml) |

@@ -1,0 +1,166 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:27:55+00:00'
+evidence_fingerprint: 0ab1b341f5b5ef944ee44cac32d876328b9753fb9ebd2167f695d9bd74354d66
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Agents-for-js
+  repository_id: 884413911
+  url: https://github.com/microsoft/Agents-for-js
+  description: This repository is for active development of the Microsoft 365 Agent SDK components for JavaScript
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T22:14:45Z'
+  stars: 91
+  readme_url: https://github.com/microsoft/Agents-for-js/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a3eb313592d830262b35ef86f4217ec612dcb0df
+  manifest_paths:
+  - package.json
+  - samples/package.json
+  - packages/agents-activity/package.json
+  - packages/agents-copilotstudio-client/package.json
+  - packages/agents-hosting-dialogs/package.json
+  - packages/agents-hosting-directline-namedpipes/package.json
+  source_files_inspected:
+  - packages/agents-activity/src/index.ts
+  - packages/agents-copilotstudio-client/src/index.ts
+  - packages/agents-copilotstudio-client/src/observability/index.ts
+  - packages/agents-hosting-dialogs/src/choices/index.ts
+  repository_tree:
+    status: captured
+    sha: 9c90ca4620bdc39763a0404e642a4193cbe2066d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Microsoft 365 Agent SDK simplifies building full stack, multichannel, trusted agents for platforms
+    including M365, Teams, Copilot Studio, and Webchat. We also offer integrations with 3rd parties such as Facebook
+    Messenger, Slack, or Twilio. The SDK provides developers with the building blocks to create agents that handle
+    user interactions, orchestrate requests, reason responses, and collaborate with other agents.
+  why_used: This repository is for active development of the Microsoft 365 Agent SDK components for JavaScript
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - PowerShell
+    - HTML
+    - Dockerfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@microsoft/agents-activity'
+    - '@microsoft/agents-hosting'
+    - '@microsoft/agents-telemetry'
+    - '@microsoft/api-extractor'
+    - '@microsoft/m365agentsplayground'
+    - '@microsoft/microsoft-graph-client'
+    - '@microsoft/microsoft-graph-types'
+    - '@microsoft/recognizers-text-choice'
+    - '@microsoft/recognizers-text-date-time'
+    - '@microsoft/recognizers-text-number'
+    - '@microsoft/recognizers-text-suite'
+    - '@microsoft/teams.api'
+    - '@rushstack/terminal'
+    - '@types/debug'
+    - '@types/express'
+    - '@types/node'
+    - '@types/sinon'
+    - '@typescript/native'
+    - dependency-graph
+    - diff
+    - esbuild
+    - eslint
+    - eventsource-client
+    - globalize
+    - jsonwebtoken
+    - knip
+    - neostandard
+    - nerdbank-gitversioning
+    - npm-run-all
+    - rxjs
+    - sinon
+    - ts-semver-checks-core
+    - tsx
+    - typedoc
+    - typescript
+    - yaml
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/agents-activity/src/index.ts,
+    packages/agents-copilotstudio-client/src/index.ts, packages/agents-copilotstudio-client/src/observability/index.ts,
+    packages/agents-hosting-dialogs/src/choices/index.ts'
+  setup_and_usage:
+  - 'Getting Started: The best way to get started with these packages is to look at the samples available in https://github.com/microsoft/Agents'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Agents-for-js/blob/main/README.md
+  path: README.md
+  blob_sha: a3eb313592d830262b35ef86f4217ec612dcb0df
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c56beb2b55c2681d882296fed328cff767043a2b
+  retrieved: true
+- type: manifest
+  path: samples/package.json
+  blob_sha: 2566edceab82961ed65ebe856910e43c9cfa69b0
+  retrieved: true
+- type: manifest
+  path: packages/agents-activity/package.json
+  blob_sha: 27e12afbaa4517df78837bdee35d1f4e0cdd8e6d
+  retrieved: true
+- type: manifest
+  path: packages/agents-copilotstudio-client/package.json
+  blob_sha: 1de5e99ab0a20ed4eedf11130a2b2c9258c0769f
+  retrieved: true
+- type: manifest
+  path: packages/agents-hosting-dialogs/package.json
+  blob_sha: 9d708c25644d38f9b06c5afb8ea78edcd72b3608
+  retrieved: true
+- type: manifest
+  path: packages/agents-hosting-directline-namedpipes/package.json
+  blob_sha: f488843709c781dae1d035659a26917d2cd50270
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 4000917
+    JavaScript: 375302
+    PowerShell: 9229
+    HTML: 714
+    Dockerfile: 652
+    CSS: 97
+- type: Git tree
+  status: captured
+  sha: 9c90ca4620bdc39763a0404e642a4193cbe2066d
+  truncated: false
+- type: source_file
+  path: packages/agents-activity/src/index.ts
+  blob_sha: 76204a39ab4040d1cc15e7f4e7fb1f231b8fbb78
+  retrieved: true
+- type: source_file
+  path: packages/agents-copilotstudio-client/src/index.ts
+  blob_sha: bbfac6297d642c4f1b1b96bc4928d64eb1798765
+  retrieved: true
+- type: source_file
+  path: packages/agents-copilotstudio-client/src/observability/index.ts
+  blob_sha: 034c9e744376878532a9ef61404cc9824843650f
+  retrieved: true
+- type: source_file
+  path: packages/agents-hosting-dialogs/src/choices/index.ts
+  blob_sha: 431c6d1deec6e26faaa72aa3e11019920abd93cf
+  retrieved: true

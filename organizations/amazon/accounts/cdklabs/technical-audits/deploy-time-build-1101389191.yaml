@@ -1,0 +1,163 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:13:55+00:00'
+evidence_fingerprint: 018dffb3ca173c0b382db72032ac5913a249568f4c502078e6a52bbd9b15c494
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/deploy-time-build
+  repository_id: 1101389191
+  url: https://github.com/cdklabs/deploy-time-build
+  description: Run build on CDK deployment time
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T00:23:54Z'
+  stars: 12
+  readme_url: https://github.com/cdklabs/deploy-time-build/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 52948eb4ac8f8da45e1990338e2bdb335af909b5
+  manifest_paths:
+  - package.json
+  - example/example-app/package.json
+  - example/example-image/Dockerfile
+  - lambda/trigger-codebuild/package.json
+  - test/integ.container-image-build.ts.snapshot/asset.27d689e5b89504940c061916e0e9be8cc0a0f37417918f37e94199237655d0bb/Dockerfile
+  - test/integ.nodejs-build.ts.snapshot/asset.657a7f55c12b1b65fa1771aa6a43166cc7568399770ab8ff597aa97e52656994/package.json
+  source_files_inspected:
+  - src/index.ts
+  - example/index.ts
+  - lambda/trigger-codebuild/index.ts
+  - example/example-app/src/App.tsx
+  repository_tree:
+    status: captured
+    sha: 43ea4ab51ac5184cde2f3c3e321fad9116a187de
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'AWS CDK L3 construct that allows you to run a build job for specific purposes. Currently this library
+    supports the following use cases:'
+  why_used: Run build on CDK deployment time
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - CSS
+    - Dockerfile
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@aws-sdk/client-codebuild'
+    - '@stylistic/eslint-plugin'
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vitejs/plugin-react'
+    - aws-cdk
+    - aws-cdk-lib
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - esbuild
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - projen
+    - react
+    - react-dom
+    - ts-jest
+    - ts-node
+    - typescript
+    - vite
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, example/index.ts,
+    lambda/trigger-codebuild/index.ts, example/example-app/src/App.tsx'
+  setup_and_usage:
+  - 'Usage: npm i @cdklabs/deploy-time-build'
+  - 'Usage: This library defines several L3 constructs for specific use cases. Here is the usage for each case.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/deploy-time-build/blob/main/README.md
+  path: README.md
+  blob_sha: 52948eb4ac8f8da45e1990338e2bdb335af909b5
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: bdf4a66e338509b4734409e4823b2f40b8d0aa53
+  retrieved: true
+- type: manifest
+  path: example/example-app/package.json
+  blob_sha: 18937c3bcda3bd80ed8ab5bd498c056a24c2cd72
+  retrieved: true
+- type: manifest
+  path: example/example-image/Dockerfile
+  blob_sha: fd219a17200450b89630845b5d982c5d4c7820b1
+  retrieved: true
+- type: manifest
+  path: lambda/trigger-codebuild/package.json
+  blob_sha: 134ac27ea0e52c87eec4c9546e7e05c7d3cea56d
+  retrieved: true
+- type: manifest
+  path: test/integ.container-image-build.ts.snapshot/asset.27d689e5b89504940c061916e0e9be8cc0a0f37417918f37e94199237655d0bb/Dockerfile
+  blob_sha: fd219a17200450b89630845b5d982c5d4c7820b1
+  retrieved: true
+- type: manifest
+  path: test/integ.nodejs-build.ts.snapshot/asset.657a7f55c12b1b65fa1771aa6a43166cc7568399770ab8ff597aa97e52656994/package.json
+  blob_sha: 18937c3bcda3bd80ed8ab5bd498c056a24c2cd72
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 86810
+    JavaScript: 37392
+    CSS: 1950
+    Dockerfile: 1715
+    Shell: 1002
+    HTML: 590
+- type: Git tree
+  status: captured
+  sha: 43ea4ab51ac5184cde2f3c3e321fad9116a187de
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 4375e3fbe45dd331ef0052691a1ec169e759710d
+  retrieved: true
+- type: source_file
+  path: example/index.ts
+  blob_sha: 8f0268a436e56062b36ba14f4f00ed3df9a37a0d
+  retrieved: true
+- type: source_file
+  path: lambda/trigger-codebuild/index.ts
+  blob_sha: a6e1f0fdab761818d68839217230abbca1f2ecf7
+  retrieved: true
+- type: source_file
+  path: example/example-app/src/App.tsx
+  blob_sha: fd53161d616afa272015732de0504725b997d7e3
+  retrieved: true

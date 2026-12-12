@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:24:34+00:00'
+evidence_fingerprint: bfa119380cbf4bf3e87af4214d8dbddebf13ea8260e4f1a6765b658595b872bb
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-qldb-driver-java
+  repository_id: 215422483
+  url: https://github.com/awslabs/amazon-qldb-driver-java
+  description: A Java implementation of a driver for Amazon QLDB.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-14T22:23:44Z'
+  stars: 13
+  readme_url: https://github.com/awslabs/amazon-qldb-driver-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 391d0bafe04b6f8b0e51344e41418123e801e757
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/software/amazon/qldb/BackoffStrategy.java
+  - src/main/java/software/amazon/qldb/BufferedResult.java
+  - src/main/java/software/amazon/qldb/DefaultQldbTransactionBackoffStrategy.java
+  - src/main/java/software/amazon/qldb/exceptions/Errors.java
+  repository_tree:
+    status: captured
+    sha: 461d9a81596b2567dce4ed15800a11f0ab40bd8a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the Java driver for Amazon Quantum Ledger Database (QLDB), which allows Java developers to write
+    software that makes use of Amazon QLDB.
+  why_used: A Java implementation of a driver for Amazon QLDB.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-qldb-driver-java
+    - apache-client
+    - checkstyle
+    - findbugs-maven-plugin
+    - ion-hash-java
+    - ion-java
+    - jacoco-maven-plugin
+    - junit-jupiter
+    - maven-antrun-plugin
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-jxr-plugin
+    - maven-pmd-plugin
+    - maven-site-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - nexus-staging-maven-plugin
+    - properties-maven-plugin
+    - qldb
+    - qldbsession
+    - slf4j-api
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/software/amazon/qldb/BackoffStrategy.java,
+    src/main/java/software/amazon/qldb/BufferedResult.java, src/main/java/software/amazon/qldb/DefaultQldbTransactionBackoffStrategy.java,
+    src/main/java/software/amazon/qldb/exceptions/Errors.java'
+  setup_and_usage:
+  - 'Getting Started: Please see the Quickstart guide for the Amazon QLDB Driver for Java.'
+  - 'Getting Started: 1. **Sign up for AWS** &mdash; Before you begin, you need an AWS account. For more information
+    about creating an AWS account and retrieving your AWS credentials, see Accessing Amazon QLDB in the Amazon QLDB
+    Developer Guide.'
+  - 'Getting Started: 1. **Install the QLDB driver** &mdash; The driver binaries are in Maven Central. For more
+    information, see Amazon QLDB documentation for the Java driver section of the Amazon QLDB documentation for
+    the Java Driver.'
+  - 'Getting Started: 1. **Using the Amazon QLDB Driver for Java** &mdash; The best way to get familiar with the
+    Amazon QLDB Driver for Java is to read Getting Started with the Amazon QLDB Driver in the Amazon QLDB Developer
+    Guide.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-qldb-driver-java/blob/master/README.md
+  path: README.md
+  blob_sha: 391d0bafe04b6f8b0e51344e41418123e801e757
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: af732c4acfcf846caecfd2bd49e971782f0978e5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 296284
+- type: Git tree
+  status: captured
+  sha: 461d9a81596b2567dce4ed15800a11f0ab40bd8a
+  truncated: false
+- type: source_file
+  path: src/main/java/software/amazon/qldb/BackoffStrategy.java
+  blob_sha: a0f964dabcc8fed4a0fba3e09d050e3e5afe1379
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/qldb/BufferedResult.java
+  blob_sha: a682b56a2089b3b0a9447fb523f290fddbe04a8a
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/qldb/DefaultQldbTransactionBackoffStrategy.java
+  blob_sha: 40fce3d699421bf7180cf0ace1737c4fea59cf90
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/qldb/exceptions/Errors.java
+  blob_sha: 235ea9e088ed7759d2554610e617213c25340820
+  retrieved: true

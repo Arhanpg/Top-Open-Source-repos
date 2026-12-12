@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:30:17+00:00'
+evidence_fingerprint: dfb4c3f796487d9de67d686ddc08eb20bf7487704b81b320d008c206eb2b7935
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-Machine-Learning-Adoption-Framework
+  repository_id: 392968877
+  url: https://github.com/Azure/Azure-Machine-Learning-Adoption-Framework
+  description: this repo provides best practice guidance, plan template, solution assessment tool etc. to help Machine
+    Learning Studio(classic) customer adopt Azure Machine Learning.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-23T02:46:51Z'
+  stars: 20
+  readme_url: https://github.com/Azure/Azure-Machine-Learning-Adoption-Framework/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f61edaaca53219282a552163f166a7545acd408f
+  manifest_paths:
+  - automated_assessment/setup.py
+  - web-service-migration-example/realtime/r-example/Dockerfile
+  source_files_inspected:
+  - automated_assessment/azext_mlclassicextension/__init__.py
+  - automated_assessment/azext_mlclassicextension/api_client.py
+  - automated_assessment/azext_mlclassicextension/errors.py
+  - automated_assessment/azext_mlclassicextension/workspace.py
+  repository_tree:
+    status: captured
+    sha: c16a16c7aa7173adeffa8c781695b05862a4cc96
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Microsoft initiative to support Azure Machine Learning customer adoption through migration from Machine
+    Learning Studio(classic).
+  why_used: this repo provides best practice guidance, plan template, solution assessment tool etc. to help Machine
+    Learning Studio(classic) customer adopt Azure Machine Learning.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - PowerShell
+    - R
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: automated_assessment/azext_mlclassicextension/__init__.py,
+    automated_assessment/azext_mlclassicextension/api_client.py, automated_assessment/azext_mlclassicextension/errors.py,
+    automated_assessment/azext_mlclassicextension/workspace.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-Machine-Learning-Adoption-Framework/blob/main/README.md
+  path: README.md
+  blob_sha: f61edaaca53219282a552163f166a7545acd408f
+  retrieved: true
+- type: manifest
+  path: automated_assessment/setup.py
+  blob_sha: 78effa36a0458be37be5561a864c799f8c3262e0
+  retrieved: true
+- type: manifest
+  path: web-service-migration-example/realtime/r-example/Dockerfile
+  blob_sha: 8b7829406efc907a53482a8522cd125e4e09a547
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 16494
+    PowerShell: 9717
+    R: 1243
+    Dockerfile: 419
+- type: Git tree
+  status: captured
+  sha: c16a16c7aa7173adeffa8c781695b05862a4cc96
+  truncated: false
+- type: source_file
+  path: automated_assessment/azext_mlclassicextension/__init__.py
+  blob_sha: dd62febc456e1f3430b8d948f1788b12330615d0
+  retrieved: true
+- type: source_file
+  path: automated_assessment/azext_mlclassicextension/api_client.py
+  blob_sha: a8d991c96d160ba99483297fdf415a0d3037a1d9
+  retrieved: true
+- type: source_file
+  path: automated_assessment/azext_mlclassicextension/errors.py
+  blob_sha: 633c81a9ac4cde52aaf110fcdf8db5ed084bd7a2
+  retrieved: true
+- type: source_file
+  path: automated_assessment/azext_mlclassicextension/workspace.py
+  blob_sha: b125878acb26cb0843909c455082ca8e562b4ad2
+  retrieved: true

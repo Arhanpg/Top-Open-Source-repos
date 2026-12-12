@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:06:34+00:00'
+evidence_fingerprint: 494360a351cf75f8cdf8750144c77de94dc9474caa29dc61d9cf4ea1e48f0178
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/data-attribute-recommendation-python-sdk
+  repository_id: 263647575
+  url: https://github.com/SAP/data-attribute-recommendation-python-sdk
+  description: A client SDK for the Data Attribute Recommendation service on SAP Business Technology Platform (SAP
+    BTP). Part of SAP AI Business Services.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-30T11:18:13Z'
+  stars: 21
+  readme_url: https://github.com/SAP/data-attribute-recommendation-python-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cc83cf4ead7ce2dc50139ef443bf77992c20fee8
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  - docs/requirements.txt
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 9c7cdafbd4527ecfe38f91855677f5f39a8768e6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A client SDK for the Data Attribute Recommendation service on SAP Business Technology Platform (SAP BTP).
+    Part of [SAP AI Business Services].
+  why_used: A client SDK for the Data Attribute Recommendation service on SAP Business Technology Platform (SAP
+    BTP). Part of SAP AI Business Services.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - aenum
+    - ai-api-client-sdk
+    - cfenv
+    - requests
+    - sphinx
+    - sphinx_rtd_theme
+    - typing-extensions
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sap/__init__.py, sap/aibus/__init__.py,
+    sap/aibus/dar/__init__.py, sap/aibus/dar/client/__init__.py'
+  setup_and_usage:
+  - 'Download and Installation: The SDK is installable from the Python Package Index ([PyPI]). The easiest way'
+  - 'Download and Installation: to install the SDK is via [pip and virtual environments]. With a virtual environment'
+  - 'Download and Installation: (virtualenv), the installation process is isolated to a single directory and will'
+  - 'Download and Installation: not influence any other projects you may have.'
+  - 'Download and Installation: If you are familiar with Python and associated tooling, simply execute:'
+  - 'Download and Installation: $ python3 -m virtualenv dar-sdk-venv'
+  - 'Download and Installation: $ source dar-sdk-venv/bin/activate/'
+  - 'Download and Installation: (dar-sdk-venv) $ pip install data-attribute-recommendation-sdk'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/data-attribute-recommendation-python-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: cc83cf4ead7ce2dc50139ef443bf77992c20fee8
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 7f1e44134e0acb8b905f2ee164eceb81f9602093
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: ba701c8e57fe35a46bba6ef8c9ce3b7789614f2d
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: b3d07ba51ba218c2b426519d7ea6a3fe9b436826
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 4fdec424c7bcdd463a8419e4e84930daac45508e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 670769
+    Python: 275541
+- type: Git tree
+  status: captured
+  sha: 9c7cdafbd4527ecfe38f91855677f5f39a8768e6
+  truncated: false
+- type: source_file
+  path: sap/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: sap/aibus/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: sap/aibus/dar/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: sap/aibus/dar/client/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

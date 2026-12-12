@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:21:13+00:00'
+evidence_fingerprint: 36b4df891d99e74806fd77259af2fa87002a9b9335f53a51294d9a338faa4764
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/buggy-code-completion
+  repository_id: 725331940
+  url: https://github.com/amazon-science/buggy-code-completion
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-13T19:58:18Z'
+  stars: 4
+  readme_url: https://github.com/amazon-science/buggy-code-completion/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 15bbeec2ea5e0f18d7bf9db3bd0a0c388c9368de
+  manifest_paths: []
+  source_files_inspected:
+  - src/baselines.py
+  - src/combine.py
+  - src/comp_fix.py
+  - src/completor.py
+  repository_tree:
+    status: captured
+    sha: debbd18d27ea46e5807b4e33298745494c986ca9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This folder contains implementations and scripts for the NeurIPS 2023 paper "Large Language Models of
+    Code Fail at Completing Code with Potential Bugs".
+  why_used: This folder contains implementations and scripts for the NeurIPS 2023 paper "Large Language Models of
+    Code Fail at Completing Code with Potential Bugs".
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/baselines.py,
+    src/combine.py, src/comp_fix.py, src/completor.py'
+  setup_and_usage:
+  - 'Installation: pip install transformers==4.14.1'
+  - 'Installation: pip install accelerate'
+  - 'Installation: pip install code-tokenize'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/buggy-code-completion/blob/main/README.md
+  path: README.md
+  blob_sha: 15bbeec2ea5e0f18d7bf9db3bd0a0c388c9368de
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 48385
+    Shell: 2768
+- type: Git tree
+  status: captured
+  sha: debbd18d27ea46e5807b4e33298745494c986ca9
+  truncated: false
+- type: source_file
+  path: src/baselines.py
+  blob_sha: 23619358f6f4b530b1b1256f297dc516e26ab04a
+  retrieved: true
+- type: source_file
+  path: src/combine.py
+  blob_sha: 63d86147545aee652e25f0ac85dc443d8bf9830e
+  retrieved: true
+- type: source_file
+  path: src/comp_fix.py
+  blob_sha: 151792033e0a52399ba44aa28bf6006ea1cf415f
+  retrieved: true
+- type: source_file
+  path: src/completor.py
+  blob_sha: 7b177dad8ae28e9f951d01f93427f1fa5a49aa20
+  retrieved: true

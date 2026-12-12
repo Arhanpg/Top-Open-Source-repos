@@ -1,0 +1,173 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:17:14+00:00'
+evidence_fingerprint: b229bde692e1603c7ba7f167f92dc9473bc63f851576ffcf3944d3296ac067b9
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Agents
+  repository_id: 883315339
+  url: https://github.com/microsoft/Agents
+  description: The Microsoft 365 Agent SDK simplifies building full stack, multichannel, trusted agents for platforms
+    including M365, Teams, Copilot Studio, and Webchat.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T23:13:31Z'
+  stars: 1125
+  readme_url: https://github.com/microsoft/Agents/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4159396944bfa7de3c333684739d8fc7ea822489
+  manifest_paths:
+  - package.json
+  - schema/package.json
+  - automation/teams-sample-sync/package.json
+  - samples/dotnet/entra-agent-id-sidecar/Dockerfile
+  - samples/nodejs/auto-signin/package.json
+  - samples/nodejs/azure-ai-streaming/package.json
+  source_files_inspected:
+  - automation/teams-sample-sync/reference/nodejs/src/index.ts
+  - automation/teams-sample-sync/reference/python/src/main.py
+  - samples/nodejs/auto-signin/src/index.ts
+  - samples/nodejs/azure-ai-streaming/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 000243624df03ed5c8365f287725a4efc0d4030a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: With the Microsoft 365 Agents SDK, you can create agents deployable to channels of your choice, such
+    as Microsoft 365 Copilot, Microsoft Teams, Web & Custom Apps and more, with scaffolding to handle the required
+    communication. Developers can use the AI Services of their choice, and make the agents they build available
+    using the channel management capabilities of the SDK.
+  why_used: The Microsoft 365 Agent SDK simplifies building full stack, multichannel, trusted agents for platforms
+    including M365, Teams, Copilot Studio, and Webchat.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - C#
+    - TypeSpec
+    - JavaScript
+    - PowerShell
+    - Bicep
+    - Roff
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@ai-sdk/azure'
+    - '@eslint/js'
+    - '@github/copilot-sdk'
+    - '@microsoft/agents-hosting-express'
+    - '@microsoft/m365agentsplayground'
+    - '@microsoft/microsoft-graph-client'
+    - '@microsoft/microsoft-graph-types'
+    - '@types/node'
+    - '@types/semver'
+    - adaptivecards-templating
+    - ai
+    - ajv
+    - eslint
+    - express
+    - fast-xml-parser
+    - minimatch
+    - neostandard
+    - semver
+    - tsx
+    - typescript
+    - typescript-eslint
+    - typescript-parser
+    - yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: automation/teams-sample-sync/reference/nodejs/src/index.ts,
+    automation/teams-sample-sync/reference/python/src/main.py, samples/nodejs/auto-signin/src/index.ts, samples/nodejs/azure-ai-streaming/src/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Related SDKs and Agent Platforms: - **Semantic Kernel**. Semantic Kernel'
+  - 'Related SDKs and Agent Platforms: is an SDK that integrates Large Language Models (LLMs) like'
+  - 'Related SDKs and Agent Platforms: with conventional programming languages like C#, Python, and Java. Semantic
+    Kernel achieves this'
+  - 'Related SDKs and Agent Platforms: by allowing you to define plugins'
+  - 'Related SDKs and Agent Platforms: that can be chained together'
+  - 'Related SDKs and Agent Platforms: in just a few lines of code.'
+  - 'Related SDKs and Agent Platforms: - **Azure AI Foundry**. Provides the core backend agent functionality, providing
+    reasoning, retrieval augmentation, observability, among other core functions. Developers can leverage the Azure
+    AI Agent Service or build their agent functionality with individual components from this SDK.'
+  - 'Related SDKs and Agent Platforms: - **Copilot Studio**. Copilot Studio is an agent building platform that can
+    be used with the Microsoft 365 Agents SDK to integrate your agent into your applications & create multi-agent
+    patterns with Copilot Studio Agents. To get started, go to the samples folder in this repo and select the Copilot
+    Studio Client sample in your chosen language.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Agents/blob/main/README.md
+  path: README.md
+  blob_sha: 4159396944bfa7de3c333684739d8fc7ea822489
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ccb7fdaa3301637975080cee7f4e435236c0f0e7
+  retrieved: true
+- type: manifest
+  path: schema/package.json
+  blob_sha: 64585d70c4596b8e9b5c28c3a027f35da09d8174
+  retrieved: true
+- type: manifest
+  path: automation/teams-sample-sync/package.json
+  blob_sha: 9612e85255a8c390ddfed4eac37d226a939c8a60
+  retrieved: true
+- type: manifest
+  path: samples/dotnet/entra-agent-id-sidecar/Dockerfile
+  blob_sha: af6db5de9670ec6a43c386da699ab18363e53572
+  retrieved: true
+- type: manifest
+  path: samples/nodejs/auto-signin/package.json
+  blob_sha: 2d4e01b8896c228075f8ab7fe6f76f447f8acfc9
+  retrieved: true
+- type: manifest
+  path: samples/nodejs/azure-ai-streaming/package.json
+  blob_sha: 19c9b849a9545bae9253df4ebad7dd976dd66566
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 402592
+    Python: 140174
+    C#: 62640
+    TypeSpec: 53885
+    JavaScript: 46673
+    PowerShell: 29656
+    Bicep: 15362
+    Roff: 1579
+    HTML: 183
+- type: Git tree
+  status: captured
+  sha: 000243624df03ed5c8365f287725a4efc0d4030a
+  truncated: false
+- type: source_file
+  path: automation/teams-sample-sync/reference/nodejs/src/index.ts
+  blob_sha: 809429d5a2fca60913b7010e9b129a12abbca6cf
+  retrieved: true
+- type: source_file
+  path: automation/teams-sample-sync/reference/python/src/main.py
+  blob_sha: 62ff1a787e17c4ac1e3e5011ac621c884b2dc907
+  retrieved: true
+- type: source_file
+  path: samples/nodejs/auto-signin/src/index.ts
+  blob_sha: 2acc98b242a51590315659a714a9c2a02952944a
+  retrieved: true
+- type: source_file
+  path: samples/nodejs/azure-ai-streaming/src/index.ts
+  blob_sha: a99a20adda0f9249de9bef4c16d6ace4b9f6c5f7
+  retrieved: true

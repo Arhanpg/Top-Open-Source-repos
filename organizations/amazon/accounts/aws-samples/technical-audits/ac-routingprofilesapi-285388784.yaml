@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:18:57+00:00'
+evidence_fingerprint: 0915c1e2407e485e459bc00b92ebbc78edf09b7e6ec6bc854dc784be38be3e07
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/ac-routingprofilesapi
+  repository_id: 285388784
+  url: https://github.com/aws-samples/ac-routingprofilesapi
+  description: This repository provides example of using Amazon Connect api's to add/update/describe a routing profile
+    under an instance.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-29T01:16:13Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/ac-routingprofilesapi/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c3e238c153293ee7934fcbfba06da2b07b0584b5
+  manifest_paths:
+  - package.json
+  - website-creator/package.json
+  source_files_inspected:
+  - website-creator/index.js
+  - website-creator/js/rpapi.js
+  - website-creator/website-helper.js
+  repository_tree:
+    status: captured
+    sha: 9998b39e946e5b2a5a4edc3f96c79fd528c80956
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo shows how you can leverage Amazon Connect api's to manage routing profiles.
+  why_used: This repository provides example of using Amazon Connect api's to add/update/describe a routing profile
+    under an instance.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: website-creator/index.js,
+    website-creator/js/rpapi.js, website-creator/website-helper.js'
+  setup_and_usage:
+  - 'Usage: Use sam to build, invoke and deploy the function.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/ac-routingprofilesapi/blob/master/README.md
+  path: README.md
+  blob_sha: c3e238c153293ee7934fcbfba06da2b07b0584b5
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 74eea7c3ca860fb4466a92c7f475a131b8aca98c
+  retrieved: true
+- type: manifest
+  path: website-creator/package.json
+  blob_sha: 8e43237f1560b04f7c0a303242e83216fcebe135
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 41594
+    HTML: 14204
+    CSS: 8479
+- type: Git tree
+  status: captured
+  sha: 9998b39e946e5b2a5a4edc3f96c79fd528c80956
+  truncated: false
+- type: source_file
+  path: website-creator/index.js
+  blob_sha: ce312f681f5a74457a45e2d5cf6144f20753ed58
+  retrieved: true
+- type: source_file
+  path: website-creator/js/rpapi.js
+  blob_sha: 4fa33aaf650eb04033ed6e8c7730ae78f58f811d
+  retrieved: true
+- type: source_file
+  path: website-creator/website-helper.js
+  blob_sha: 41a5199ab18145bb318efa6fa54776b95a4455fc
+  retrieved: true

@@ -1,0 +1,190 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:04:34+00:00'
+evidence_fingerprint: c0ef77b11fc0dbc85a90bb3f54b211645d2f08a462031e1a4d8bfcf5fe1845ae
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/dynamodb-janusgraph-storage-backend
+  repository_id: 41064139
+  url: https://github.com/amazon-archives/dynamodb-janusgraph-storage-backend
+  description: The Amazon DynamoDB Storage Backend for JanusGraph
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-30T17:36:09Z'
+  stars: 444
+  readme_url: https://github.com/amazon-archives/dynamodb-janusgraph-storage-backend/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a961fb8a8ea80efc3feb37ea4d7a6749859cd05c
+  manifest_paths:
+  - pom.xml
+  - src/test/resources/dynamodb-janusgraph-docker/Dockerfile
+  - src/test/resources/dynamodb-local-docker/Dockerfile
+  source_files_inspected:
+  - src/main/java/com/amazon/janusgraph/diskstorage/dynamodb/AbstractDynamoDbStore.java
+  - src/main/java/com/amazon/janusgraph/diskstorage/dynamodb/AwsStore.java
+  - src/main/java/com/amazon/janusgraph/diskstorage/dynamodb/BackendDataModel.java
+  - src/main/java/com/amazon/janusgraph/diskstorage/dynamodb/BackendNotFoundException.java
+  repository_tree:
+    status: captured
+    sha: 54a7e8afb0737018784a99bf2a926a912e231929
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> JanusGraph: Distributed Graph Database is a scalable graph database optimized for > storing and querying
+    graphs containing hundreds of billions of vertices and > edges distributed across a multi-machine cluster. JanusGraph
+    is a transactional > database that can support thousands of concurrent users executing complex > graph traversals
+    in real time. -- JanusGraph Homepage'
+  why_used: The Amazon DynamoDB Storage Backend for JanusGraph
+  core_features:
+  - name: AWS managed authentication and authorization.
+    description: AWS managed authentication and authorization.
+    evidence:
+    - README.md#Features
+  - name: Configure table prefix to allow multiple graphs to be stored in a single
+    description: Configure table prefix to allow multiple graphs to be stored in a single
+    evidence:
+    - README.md#Features
+  - name: Full graph traversals with rate limited table scans.
+    description: Full graph traversals with rate limited table scans.
+    evidence:
+    - README.md#Features
+  - name: Flexible data model allows configuration between single-item and
+    description: Flexible data model allows configuration between single-item and
+    evidence:
+    - README.md#Features
+  - name: Test graph locally with DynamoDB Local.
+    description: Test graph locally with DynamoDB Local.
+    evidence:
+    - README.md#Features
+  - name: Integrated with JanusGraph metrics.
+    description: Integrated with JanusGraph metrics.
+    evidence:
+    - README.md#Features
+  - name: JanusGraph 0.2.0 and TinkerPop 3.2.6 compatibility.
+    description: JanusGraph 0.2.0 and TinkerPop 3.2.6 compatibility.
+    evidence:
+    - README.md#Features
+  - name: Upgrade compatibility from Titan 1.0.0.
+    description: Upgrade compatibility from Titan 1.0.0.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-java-sdk-core
+    - aws-java-sdk-dynamodb
+    - commons-codec
+    - commons-collections
+    - commons-configuration
+    - commons-io
+    - commons-lang
+    - commons-lang3
+    - commons-logging
+    - docker-maven-plugin
+    - download-maven-plugin
+    - dynamodb-janusgraph-storage-backend
+    - exec-maven-plugin
+    - findbugs
+    - findbugs-maven-plugin
+    - gremlin-core
+    - guava
+    - hamcrest-core
+    - jackson-core
+    - jackson-databind
+    - jackson-dataformat-cbor
+    - janusgraph-core
+    - janusgraph-test
+    - jsr305
+    - junit
+    - junit-benchmarks
+    - log4j
+    - lombok
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-enforcer-plugin
+    - maven-failsafe-plugin
+    - maven-pmd-plugin
+    - maven-resources-plugin
+    - maven-surefire-plugin
+    - metrics-core
+    - metrics-ganglia
+    - metrics-graphite
+    - mockito-all
+    - mockito-core
+    - objenesis
+    - opencsv
+    - process-exec-maven-plugin
+    - slf4j-api
+    - slf4j-log4j12
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazon/janusgraph/diskstorage/dynamodb/AbstractDynamoDbStore.java,
+    src/main/java/com/amazon/janusgraph/diskstorage/dynamodb/AwsStore.java, src/main/java/com/amazon/janusgraph/diskstorage/dynamodb/BackendDataModel.java,
+    src/main/java/com/amazon/janusgraph/diskstorage/dynamodb/BackendNotFoundException.java'
+  setup_and_usage:
+  - 'Getting Started: This example populates a JanusGraph database backed by DynamoDB Local using'
+  - 'Getting Started: Marvel Universe Social Graph.'
+  - 'Getting Started: The graph has a vertex per comic book character with an edge to each of the'
+  - 'Getting Started: comic books in which they appeared.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/dynamodb-janusgraph-storage-backend/blob/master/README.md
+  path: README.md
+  blob_sha: a961fb8a8ea80efc3feb37ea4d7a6749859cd05c
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 0c507cf001a03acac72441fdf88fa3913f01c619
+  retrieved: true
+- type: manifest
+  path: src/test/resources/dynamodb-janusgraph-docker/Dockerfile
+  blob_sha: 573f699fc0b0f01c60e70d3edaa60d23969d0992
+  retrieved: true
+- type: manifest
+  path: src/test/resources/dynamodb-local-docker/Dockerfile
+  blob_sha: 1132b5208235ac0db11ff73ceffc8f9181c56cbd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 448144
+    Shell: 15140
+    Dockerfile: 1935
+- type: Git tree
+  status: captured
+  sha: 54a7e8afb0737018784a99bf2a926a912e231929
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazon/janusgraph/diskstorage/dynamodb/AbstractDynamoDbStore.java
+  blob_sha: 05805124aead5c077824a170623669259addc82c
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/janusgraph/diskstorage/dynamodb/AwsStore.java
+  blob_sha: bb7ac440ba7aac7d912c302acb855a6e8e26db81
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/janusgraph/diskstorage/dynamodb/BackendDataModel.java
+  blob_sha: 49459d95e430ebcf3baff9044c3560da636774ff
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/janusgraph/diskstorage/dynamodb/BackendNotFoundException.java
+  blob_sha: 8189804a74bb78517b7daef326ad08e59275b89b
+  retrieved: true

@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:04:26+00:00'
+evidence_fingerprint: b0adff5cf0319d85f4c5a0cb92250f69298a0dd23274e867ed1663fa87700a8f
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-mapreduce
+  repository_id: 24478117
+  url: https://github.com/GoogleCloudPlatform/appengine-mapreduce
+  description: A library for running MapReduce jobs on App Engine
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-04T05:42:26Z'
+  stars: 235
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-mapreduce/blob/master/README.md
+  readme_path: README.md
+  readme_sha: df6589fc9a68c268c8b84537877511ffc6c54f01
+  manifest_paths:
+  - java/pom.xml
+  - python/src/requirements.txt
+  - python/src/setup.py
+  source_files_inspected:
+  - python/src/mapreduce/main.py
+  - python/demo/main.py
+  - java/example/src/com/google/appengine/demos/mapreduce/bigqueryload/RandomBigQueryDataCreator.java
+  - java/example/src/com/google/appengine/demos/mapreduce/bigqueryload/RandomDataLoadServlet.java
+  repository_tree:
+    status: captured
+    sha: a65ce3abf5ff8bf263236739a2eb301cea79d6c2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AppEngine Mapreduce library ===========================
+  why_used: A library for running MapReduce jobs on App Engine
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Java
+    - JavaScript
+    - HTML
+    - CSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - GoogleAppEngineCloudStorageClient
+    - GoogleAppEnginePipeline
+    - Graphy
+    - appengine-api-1.0-sdk
+    - appengine-api-stubs
+    - appengine-gcs-client
+    - appengine-mapreduce
+    - appengine-pipeline
+    - appengine-testing
+    - charts4j
+    - easymock
+    - fastutil
+    - google-api-client
+    - google-api-client-appengine
+    - google-api-services-bigquery
+    - google-http-client
+    - google-http-client-gson
+    - guava
+    - guava-jdk5
+    - jackson-core
+    - jackson-databind
+    - joda-time
+    - json
+    - junit
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-release-plugin
+    - maven-site-plugin
+    - mock
+    - mox
+    - pg8000
+    - protobuf-java
+    - servlet-api
+    - simplejson
+    - site-maven-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: python/src/mapreduce/main.py,
+    python/demo/main.py, java/example/src/com/google/appengine/demos/mapreduce/bigqueryload/RandomBigQueryDataCreator.java,
+    java/example/src/com/google/appengine/demos/mapreduce/bigqueryload/RandomDataLoadServlet.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-mapreduce/blob/master/README.md
+  path: README.md
+  blob_sha: df6589fc9a68c268c8b84537877511ffc6c54f01
+  retrieved: true
+- type: manifest
+  path: java/pom.xml
+  blob_sha: 48b21d5f770a8ce2931927494e3dc5c97e36ae8c
+  retrieved: true
+- type: manifest
+  path: python/src/requirements.txt
+  blob_sha: 693b92a9e809e396fe5d3c7a7f7cd5ff00a8f0a3
+  retrieved: true
+- type: manifest
+  path: python/src/setup.py
+  blob_sha: 361edf89b58f934e30876eb7a9d7ad2f7e427140
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1106692
+    Java: 1044335
+    JavaScript: 58331
+    HTML: 11973
+    CSS: 3112
+    Shell: 2416
+- type: Git tree
+  status: captured
+  sha: a65ce3abf5ff8bf263236739a2eb301cea79d6c2
+  truncated: false
+- type: source_file
+  path: python/src/mapreduce/main.py
+  blob_sha: b7cb4515bbd82604208dfe049df34c8e95b2eca7
+  retrieved: true
+- type: source_file
+  path: python/demo/main.py
+  blob_sha: c60ec3f9f48c3e8512b0ce213fbd3ff29eed1d26
+  retrieved: true
+- type: source_file
+  path: java/example/src/com/google/appengine/demos/mapreduce/bigqueryload/RandomBigQueryDataCreator.java
+  blob_sha: 7219cff2baa32500d5f87ed5c5c056827ee9b83c
+  retrieved: true
+- type: source_file
+  path: java/example/src/com/google/appengine/demos/mapreduce/bigqueryload/RandomDataLoadServlet.java
+  blob_sha: c4d154eb8844715987ef3040449cfbc0bf484a1e
+  retrieved: true

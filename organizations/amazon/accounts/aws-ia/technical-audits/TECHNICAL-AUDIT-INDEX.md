@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-12T03:11:49+00:00
+Updated: 2026-12-12T17:30:59+00:00
 
 ## Status counts
 
-- evidence_only: 175
+- evidence_only: 185
 - insufficient_evidence: 5
 
 ## Repository dossiers
@@ -191,3 +191,13 @@ Updated: 2026-12-12T03:11:49+00:00
 | terraform-aws-ecs-fargate-376225786 | evidence_only | [terraform-aws-ecs-fargate-376225786.md](terraform-aws-ecs-fargate-376225786.md) | [terraform-aws-ecs-fargate-376225786.yaml](terraform-aws-ecs-fargate-376225786.yaml) |
 | terraform-aws-eks-ack-addons-537170929 | evidence_only | [terraform-aws-eks-ack-addons-537170929.md](terraform-aws-eks-ack-addons-537170929.md) | [terraform-aws-eks-ack-addons-537170929.yaml](terraform-aws-eks-ack-addons-537170929.yaml) |
 | terraform-aws-eks-blueprints-355360954 | evidence_only | [terraform-aws-eks-blueprints-355360954.md](terraform-aws-eks-blueprints-355360954.md) | [terraform-aws-eks-blueprints-355360954.yaml](terraform-aws-eks-blueprints-355360954.yaml) |
+| terraform-aws-eks-blueprints-addon-507044307 | evidence_only | [terraform-aws-eks-blueprints-addon-507044307.md](terraform-aws-eks-blueprints-addon-507044307.md) | [terraform-aws-eks-blueprints-addon-507044307.yaml](terraform-aws-eks-blueprints-addon-507044307.yaml) |
+| terraform-aws-eks-blueprints-addons-599280414 | evidence_only | [terraform-aws-eks-blueprints-addons-599280414.md](terraform-aws-eks-blueprints-addons-599280414.md) | [terraform-aws-eks-blueprints-addons-599280414.yaml](terraform-aws-eks-blueprints-addons-599280414.yaml) |
+| terraform-aws-eks-blueprints-teams-599279331 | evidence_only | [terraform-aws-eks-blueprints-teams-599279331.md](terraform-aws-eks-blueprints-teams-599279331.md) | [terraform-aws-eks-blueprints-teams-599279331.yaml](terraform-aws-eks-blueprints-teams-599279331.yaml) |
+| terraform-aws-eks-data-addons-636304757 | evidence_only | [terraform-aws-eks-data-addons-636304757.md](terraform-aws-eks-data-addons-636304757.md) | [terraform-aws-eks-data-addons-636304757.yaml](terraform-aws-eks-data-addons-636304757.yaml) |
+| terraform-aws-genai-document-ingestion-rag-788627295 | evidence_only | [terraform-aws-genai-document-ingestion-rag-788627295.md](terraform-aws-genai-document-ingestion-rag-788627295.md) | [terraform-aws-genai-document-ingestion-rag-788627295.yaml](terraform-aws-genai-document-ingestion-rag-788627295.yaml) |
+| terraform-aws-globalnetwork-377595691 | evidence_only | [terraform-aws-globalnetwork-377595691.md](terraform-aws-globalnetwork-377595691.md) | [terraform-aws-globalnetwork-377595691.yaml](terraform-aws-globalnetwork-377595691.yaml) |
+| terraform-aws-guardduty-633606562 | evidence_only | [terraform-aws-guardduty-633606562.md](terraform-aws-guardduty-633606562.md) | [terraform-aws-guardduty-633606562.yaml](terraform-aws-guardduty-633606562.yaml) |
+| terraform-aws-iam-identity-center-659412747 | evidence_only | [terraform-aws-iam-identity-center-659412747.md](terraform-aws-iam-identity-center-659412747.md) | [terraform-aws-iam-identity-center-659412747.yaml](terraform-aws-iam-identity-center-659412747.yaml) |
+| terraform-aws-ipam-433173172 | evidence_only | [terraform-aws-ipam-433173172.md](terraform-aws-ipam-433173172.md) | [terraform-aws-ipam-433173172.yaml](terraform-aws-ipam-433173172.yaml) |
+| terraform-aws-label-376222271 | evidence_only | [terraform-aws-label-376222271.md](terraform-aws-label-376222271.md) | [terraform-aws-label-376222271.yaml](terraform-aws-label-376222271.yaml) |

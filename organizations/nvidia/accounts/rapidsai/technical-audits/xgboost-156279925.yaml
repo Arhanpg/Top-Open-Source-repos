@@ -1,0 +1,187 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:09:14+00:00'
+evidence_fingerprint: 8ea710326ebf97b4a1faf329b5ee9397f8c6302689c5772aa226b9409daae935
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/xgboost
+  repository_id: 156279925
+  url: https://github.com/rapidsai/xgboost
+  description: Fork of dmlc/xgboost for RAPIDS + XGBoost integration
+  default_branch: branch-23.06
+  license_spdx: Apache-2.0
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2023-05-19T13:52:14Z'
+  stars: 29
+  readme_url: https://github.com/rapidsai/xgboost/blob/branch-23.06/README.md
+  readme_path: README.md
+  readme_sha: b4a895c00bed8aac4f52e4294260f786cfa23562
+  manifest_paths:
+  - CMakeLists.txt
+  - Makefile
+  - doc/Makefile
+  - doc/requirements.txt
+  - jvm-packages/CMakeLists.txt
+  - jvm-packages/pom.xml
+  source_files_inspected:
+  - jvm-packages/xgboost4j-example/src/main/java/ml/dmlc/xgboost4j/java/example/BasicWalkThrough.java
+  - jvm-packages/xgboost4j-example/src/main/java/ml/dmlc/xgboost4j/java/example/BoostFromPrediction.java
+  - jvm-packages/xgboost4j-example/src/main/java/ml/dmlc/xgboost4j/java/example/CrossValidation.java
+  - jvm-packages/xgboost4j-example/src/main/java/ml/dmlc/xgboost4j/java/example/CustomObjective.java
+  repository_tree:
+    status: captured
+    sha: 4c3466e96e2045c610bde50a9ebfeabcbfa2ec6c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ===========
+  why_used: Fork of dmlc/xgboost for RAPIDS + XGBoost integration
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Cuda
+    - Scala
+    - R
+    - Java
+    - CMake
+    - Shell
+    - C
+    - Makefile
+    - PowerShell
+    - CSS
+    - Dockerfile
+    - M4
+    - Batchfile
+    - Groovy
+    - TeX
+    frameworks_and_libraries: []
+    dependencies:
+    - breathe
+    - cloudpickle
+    - commons-logging
+    - graphviz
+    - kryo
+    - matplotlib
+    - maven-assembly-plugin
+    - maven-checkstyle-plugin
+    - maven-deploy-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-project-info-reports-plugin
+    - maven-release-plugin
+    - maven-s3-wagon
+    - maven-site-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mock
+    - nexus-staging-maven-plugin
+    - numpy
+    - pyspark
+    - recommonmark
+    - scala-compiler
+    - scala-library
+    - scala-maven-plugin
+    - scala-reflect
+    - scalactic_${scala.binary.version}
+    - scalastyle-maven-plugin
+    - scalatest-maven-plugin
+    - scalatest_${scala.binary.version}
+    - scikit-learn
+    - sh
+    - site-maven-plugin
+    - sphinx
+    - sphinx-gallery
+    - sphinx_rtd_theme
+    - xgboost-jvm_2.12
+    - xgboost_ray
+    build_and_package_tools:
+    - CMake configuration
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: jvm-packages/xgboost4j-example/src/main/java/ml/dmlc/xgboost4j/java/example/BasicWalkThrough.java,
+    jvm-packages/xgboost4j-example/src/main/java/ml/dmlc/xgboost4j/java/example/BoostFromPrediction.java, jvm-packages/xgboost4j-example/src/main/java/ml/dmlc/xgboost4j/java/example/CrossValidation.java,
+    jvm-packages/xgboost4j-example/src/main/java/ml/dmlc/xgboost4j/java/example/CustomObjective.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/xgboost/blob/branch-23.06/README.md
+  path: README.md
+  blob_sha: b4a895c00bed8aac4f52e4294260f786cfa23562
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: eb3e89b4d29d459d9e6f02dc2ba5c9ce14ca29bc
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: c4411de3cdc0fe4cf33f20094b71862cfbc84db6
+  retrieved: true
+- type: manifest
+  path: doc/Makefile
+  blob_sha: 40bba2a280dbf702d78295537fa75b8fc00c4e6b
+  retrieved: true
+- type: manifest
+  path: doc/requirements.txt
+  blob_sha: 7c02a860c02c7f4e46ec11273bbd44adaae3d7bd
+  retrieved: true
+- type: manifest
+  path: jvm-packages/CMakeLists.txt
+  blob_sha: 247c443789c35ab5fb999d32ff936bb16e4c1fd6
+  retrieved: true
+- type: manifest
+  path: jvm-packages/pom.xml
+  blob_sha: 1e813349246e0d28c479c8eef117aebc8eaea18e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 2181326
+    Python: 1172230
+    Cuda: 859904
+    Scala: 478235
+    R: 341792
+    Java: 206549
+    CMake: 52519
+    Shell: 47196
+    C: 23067
+    Makefile: 12500
+    PowerShell: 4314
+    CSS: 3812
+    Dockerfile: 2364
+    M4: 2131
+    Batchfile: 1383
+    Groovy: 1251
+    TeX: 913
+- type: Git tree
+  status: captured
+  sha: 4c3466e96e2045c610bde50a9ebfeabcbfa2ec6c
+  truncated: false
+- type: source_file
+  path: jvm-packages/xgboost4j-example/src/main/java/ml/dmlc/xgboost4j/java/example/BasicWalkThrough.java
+  blob_sha: 7e4fe6806f3be9f9094946d14f182f175d782578
+  retrieved: true
+- type: source_file
+  path: jvm-packages/xgboost4j-example/src/main/java/ml/dmlc/xgboost4j/java/example/BoostFromPrediction.java
+  blob_sha: 7eb9e99f095d454128228ca669bd33fff87651d2
+  retrieved: true
+- type: source_file
+  path: jvm-packages/xgboost4j-example/src/main/java/ml/dmlc/xgboost4j/java/example/CrossValidation.java
+  blob_sha: dbe5f368c11cbc037021b672334c6bb21d5b8a36
+  retrieved: true
+- type: source_file
+  path: jvm-packages/xgboost4j-example/src/main/java/ml/dmlc/xgboost4j/java/example/CustomObjective.java
+  blob_sha: 6d529974c740152616a56d92dd502f5f8afe3e13
+  retrieved: true

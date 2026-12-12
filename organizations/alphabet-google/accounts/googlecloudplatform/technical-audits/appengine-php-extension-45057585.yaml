@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:23:37+00:00'
+evidence_fingerprint: e9a9aba34482708993de0684dc5072aa556a230b4c047e12c9445cf3711f771a
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-php-extension
+  repository_id: 45057585
+  url: https://github.com/GoogleCloudPlatform/appengine-php-extension
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-05-12T21:26:51Z'
+  stars: 17
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-php-extension/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c87f8983a20c53216f3b939e4c95197f60d1b450
+  manifest_paths: []
+  source_files_inspected:
+  - gae_runtime_module.cc
+  - gae_runtime_module.h
+  - gae_runtime_module_stub.cc
+  - gae_runtime_module_stub.h
+  repository_tree:
+    status: captured
+    sha: 50f0c51932bf50f7e9f9ef189ad65cb5751c583e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the GAE PHP runtime extension, which enables emulation of the App Engine environment
+    for local development.
+  why_used: This repository contains the GAE PHP runtime extension, which enables emulation of the App Engine environment
+    for local development.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Protocol Buffer
+    - M4
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gae_runtime_module.cc,
+    gae_runtime_module.h, gae_runtime_module_stub.cc, gae_runtime_module_stub.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-php-extension/blob/master/README.md
+  path: README.md
+  blob_sha: c87f8983a20c53216f3b939e4c95197f60d1b450
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 141830
+    Protocol Buffer: 7507
+    M4: 2229
+- type: Git tree
+  status: captured
+  sha: 50f0c51932bf50f7e9f9ef189ad65cb5751c583e
+  truncated: false
+- type: source_file
+  path: gae_runtime_module.cc
+  blob_sha: a36c9bfbbd03c0b1c3eaf0a20341ee219235ae1a
+  retrieved: true
+- type: source_file
+  path: gae_runtime_module.h
+  blob_sha: 8d6e89d29c82b33fd27bbbdccf929fdab6219d47
+  retrieved: true
+- type: source_file
+  path: gae_runtime_module_stub.cc
+  blob_sha: 6462b52f9ef86e37c376d47c89f8e7fb2b8f1148
+  retrieved: true
+- type: source_file
+  path: gae_runtime_module_stub.h
+  blob_sha: 9a582a5fb9789823ee4dda881591ba7419ff23bd
+  retrieved: true

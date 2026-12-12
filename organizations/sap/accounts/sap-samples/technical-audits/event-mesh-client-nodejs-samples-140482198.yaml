@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:20:25+00:00'
+evidence_fingerprint: 37292657ab04352041e87f151ab026ac96bc81febc867b7de582e520bd9f799c
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/event-mesh-client-nodejs-samples
+  repository_id: 140482198
+  url: https://github.com/SAP-samples/event-mesh-client-nodejs-samples
+  description: Samples based on the Node.js messaging client for SAP Event Mesh (formerly Enterprise Messaging in
+    SAP Cloud Platform).
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T12:13:48Z'
+  stars: 15
+  readme_url: https://github.com/SAP-samples/event-mesh-client-nodejs-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 37ab81816009c420b76adc68f8b31d2bf525795a
+  manifest_paths:
+  - event-simulator/package.json
+  - xb-msg-amqp-v100-samples/package.json
+  source_files_inspected:
+  - xb-msg-amqp-v100-samples/src/consumer.js
+  - xb-msg-amqp-v100-samples/src/producer.js
+  - xb-msg-amqp-v100-samples/src/tools.js
+  - event-simulator/config.js
+  repository_tree:
+    status: captured
+    sha: d1c823da5d0070fced56827139bda7e94df2bf94
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'WARNING: The REST endpoints in these samples have *no authentication or authorization*. They are intentionally
+    minimal to focus on the messaging concepts. *Do not deploy these sample applications to a publicly reachable
+    route without first adding authentication*. Any caller that can reach the deployed application URL can publish
+    or consume messages using the application''s bound Event Mesh credentials.'
+  why_used: Samples based on the Node.js messaging client for SAP Event Mesh (formerly Enterprise Messaging in SAP
+    Cloud Platform).
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sap/xb-msg'
+    - '@sap/xb-msg-amqp-v100'
+    - '@sap/xb-msg-env'
+    - '@sap/xsenv'
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: xb-msg-amqp-v100-samples/src/consumer.js,
+    xb-msg-amqp-v100-samples/src/producer.js, xb-msg-amqp-v100-samples/src/tools.js, event-simulator/config.js'
+  setup_and_usage:
+  - 'Download and Installation: To download and install the samples just clone this repository via git clone'
+  - 'Download and Installation: For details on how to configure and run the samples please take a look into the
+    README in the corresponding samples directory.'
+  limitations:
+  - 'Security Notice: WARNING: The REST endpoints in these samples have *no authentication or authorization*. They
+    are intentionally minimal to focus on the messaging concepts. *Do not deploy these sample applications to a
+    publicly reachable route without first adding authentication*. Any caller that can reach the deployed application
+    URL can publish or consume messages'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/event-mesh-client-nodejs-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 37ab81816009c420b76adc68f8b31d2bf525795a
+  retrieved: true
+- type: manifest
+  path: event-simulator/package.json
+  blob_sha: 00e3d7765bfc9e9bba6ece3339e124d48f7eaf3d
+  retrieved: true
+- type: manifest
+  path: xb-msg-amqp-v100-samples/package.json
+  blob_sha: e09cdc029ac6e1f27069a3fd16b2440b8b7b4ae5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 32951
+- type: Git tree
+  status: captured
+  sha: d1c823da5d0070fced56827139bda7e94df2bf94
+  truncated: false
+- type: source_file
+  path: xb-msg-amqp-v100-samples/src/consumer.js
+  blob_sha: afb34f7ec7ef353396f892b91187ca251e6734d7
+  retrieved: true
+- type: source_file
+  path: xb-msg-amqp-v100-samples/src/producer.js
+  blob_sha: 89ea0772f5691ec536151748f99631dcd8771715
+  retrieved: true
+- type: source_file
+  path: xb-msg-amqp-v100-samples/src/tools.js
+  blob_sha: 3ea0b77f466096adfa1ba9f5ccb40f90b5a00725
+  retrieved: true
+- type: source_file
+  path: event-simulator/config.js
+  blob_sha: ca0550ce8370ae9b42ef94999e6e2e760bca2647
+  retrieved: true

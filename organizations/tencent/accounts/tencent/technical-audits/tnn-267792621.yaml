@@ -1,0 +1,174 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:12:34+00:00'
+evidence_fingerprint: dee8123904667b7a1971dfef9b1b2d524be14b9228204bdd350bfdd8d935bc0e
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/TNN
+  repository_id: 267792621
+  url: https://github.com/Tencent/TNN
+  description: 'TNN: developed by Tencent Youtu Lab and Guangying Lab, a uniform deep learning inference framework
+    for mobile、desktop and server. TNN is distinguished by several outstanding features, including its cross-platform
+    capability, high performance, model compression and code pruning. Based on ncnn and Rapidnet, TNN further strengthens
+    the support and performance optimization for mobile devices, and also draws on the advantages of good extensibility
+    and high performance from existed open source efforts. TNN has been deployed in multiple Apps from Tencent,
+    such as Mobile QQ, Weishi, Pitu, etc. Contributions are welcome to work in collaborative with us and make TNN
+    a better framework. '
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-09T07:33:14Z'
+  stars: 4666
+  readme_url: https://github.com/Tencent/TNN/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 281e74745c384891efd8679aa5db6636fbfcffab
+  manifest_paths:
+  - CMakeLists.txt
+  - Dockerfile
+  - doc/Makefile
+  - doc/requirements.txt
+  - test/CMakeLists.txt
+  - examples/android/build.gradle
+  source_files_inspected:
+  - tools/onnx2tnn/onnx-converter/onnx_optimizer/__main__.py
+  - tools/onnx2tnn/onnx-converter/pybind11/pybind11/__main__.py
+  - benchmark/benchmark_android/benchmark_app/benchmark/src/main/java/com/tencent/tnn/benchmark/BenchmarkModel.java
+  - benchmark/benchmark_android/benchmark_app/benchmark/src/main/java/com/tencent/tnn/benchmark/FileUtils.java
+  repository_tree:
+    status: captured
+    sha: ac0e8aa4f70e67986ea3afff43d5a07954a9cc44
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 中文版本
+  why_used: 'TNN: developed by Tencent Youtu Lab and Guangying Lab, a uniform deep learning inference framework
+    for mobile、desktop and server. TNN is distinguished by several outstanding features, including its cross-platform
+    capability, high performance, model compression and code pruning. Based on ncnn and Rapidnet, TNN further strengthens
+    the support and performance optimization for mobile devices, and also draws on the advantages of good extensibility
+    and high performance from existed open source efforts. TNN has been deployed in multiple Apps from Tencent,
+    such as Mobile QQ, Weishi, Pitu, etc. Contributions are welcome to work in collaborative with us and make TNN
+    a better framework.'
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Objective-C++
+    - Python
+    - Assembly
+    - Cuda
+    - Metal
+    - Shell
+    - CMake
+    - Objective-C
+    - Batchfile
+    - Makefile
+    - Java
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - recommonmark
+    - sphinx
+    - sphinx_markdown_tables
+    - sphinx_rtd_theme
+    build_and_package_tools:
+    - Gradle build file
+    - CMake configuration
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/onnx2tnn/onnx-converter/onnx_optimizer/__main__.py,
+    tools/onnx2tnn/onnx-converter/pybind11/pybind11/__main__.py, benchmark/benchmark_android/benchmark_app/benchmark/src/main/java/com/tencent/tnn/benchmark/BenchmarkModel.java,
+    benchmark/benchmark_android/benchmark_app/benchmark/src/main/java/com/tencent/tnn/benchmark/FileUtils.java'
+  setup_and_usage:
+  - 'Quick Start: It is very simple to use TNN. If you have a trained model, the model can be deployed on the target
+    platform through three steps.'
+  - 'Quick Start: 1. Convert the trained model into a TNN model. We provide a wealth of tools to help you complete
+    this step, whether you are using Tensorflow, Pytorch, or Caffe, you can easily complete the conversion.'
+  - 'Quick Start: Detailed hands-on tutorials can be found here How to Create a TNN Model.'
+  - 'Quick Start: 2. When you have finished converting the model, the second step is to compile the TNN engine of
+    the target platform. You can choose among different acceleration solutions such as ARM/OpenCL/Metal/NPU/X86/CUDA
+    according to the hardware support.'
+  - 'Quick Start: For these platforms, TNN provides convenient one-click scripts to compile. For detailed steps,
+    please refer to How to Compile TNN.'
+  - 'Quick Start: 3. The final step is to use the compiled TNN engine for inference. You can make program calls
+    to TNN inside your application. We provide a rich and detailed demo as a reference to help you complete.'
+  - 'Quick Start: * Run an Android Demo'
+  - 'Quick Start: * Run an Linux/Windows Demo'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/TNN/blob/master/README.md
+  path: README.md
+  blob_sha: 281e74745c384891efd8679aa5db6636fbfcffab
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: e50f270da3106827f3d1a55c113419f726b61c74
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 30d5296d87d024609941593e7cdd054c4d79c1b6
+  retrieved: true
+- type: manifest
+  path: doc/Makefile
+  blob_sha: 298ea9e213e8c4c11f0431077510d4e325733c65
+  retrieved: true
+- type: manifest
+  path: doc/requirements.txt
+  blob_sha: f11fa32f6f465f7b002d7fd37cbd78203206d8d7
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: a87ebda8e4ae801d89b739e7b7fccce1c6867295
+  retrieved: true
+- type: manifest
+  path: examples/android/build.gradle
+  blob_sha: 18ae16509b3898ce9a9eaecc6034dbaa877e7961
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 10932841
+    C: 1727105
+    Objective-C++: 621054
+    Python: 579749
+    Assembly: 443500
+    Cuda: 428457
+    Metal: 364561
+    Shell: 134257
+    CMake: 105877
+    Objective-C: 28964
+    Batchfile: 22096
+    Makefile: 7417
+    Java: 4979
+    Dockerfile: 1211
+- type: Git tree
+  status: captured
+  sha: ac0e8aa4f70e67986ea3afff43d5a07954a9cc44
+  truncated: false
+- type: source_file
+  path: tools/onnx2tnn/onnx-converter/onnx_optimizer/__main__.py
+  blob_sha: 0a5af90f29f4448679f497da374b8d9fded887d3
+  retrieved: true
+- type: source_file
+  path: tools/onnx2tnn/onnx-converter/pybind11/pybind11/__main__.py
+  blob_sha: 89b263a8ad2461e5e039c3d00d1505393a1a0ab3
+  retrieved: true
+- type: source_file
+  path: benchmark/benchmark_android/benchmark_app/benchmark/src/main/java/com/tencent/tnn/benchmark/BenchmarkModel.java
+  blob_sha: 74af129ca8852c4cd42ea8057d05c2ba25825b8f
+  retrieved: true
+- type: source_file
+  path: benchmark/benchmark_android/benchmark_app/benchmark/src/main/java/com/tencent/tnn/benchmark/FileUtils.java
+  blob_sha: 043c6b320697dfa585c8222fb152f2c448c160e3
+  retrieved: true

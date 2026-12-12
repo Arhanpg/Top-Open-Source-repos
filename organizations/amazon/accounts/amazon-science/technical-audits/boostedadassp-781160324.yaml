@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:18:33+00:00'
+evidence_fingerprint: efc9d4ca424dfef5b5fe0ab9b97258ef318d2c4e3f392bda7de628396623ee06
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/boostedadassp
+  repository_id: 781160324
+  url: https://github.com/amazon-science/boostedadassp
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-02T21:29:43Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/boostedadassp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 42f54e5853875ce68219d1a29e7e384a1e40fc21
+  manifest_paths: []
+  source_files_inspected:
+  - BoostedAdaSSP.py
+  - run_regression.py
+  repository_tree:
+    status: captured
+    sha: dba0912a4506a8e1c854ea247da19c108f58215c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains code pieces for our algorithm --- Boosted AdaSSP. It is a differentially private linear
+    regression model that uses gradient boosting on top of AdaSSP to improve its performance.
+  why_used: This repo contains code pieces for our algorithm --- Boosted AdaSSP. It is a differentially private
+    linear regression model that uses gradient boosting on top of AdaSSP to improve its performance.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: BoostedAdaSSP.py,
+    run_regression.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/boostedadassp/blob/main/README.md
+  path: README.md
+  blob_sha: 42f54e5853875ce68219d1a29e7e384a1e40fc21
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 7753
+- type: Git tree
+  status: captured
+  sha: dba0912a4506a8e1c854ea247da19c108f58215c
+  truncated: false
+- type: source_file
+  path: BoostedAdaSSP.py
+  blob_sha: 1e5b82a61221e2ab5e315a6f032ad98a00aef046
+  retrieved: true
+- type: source_file
+  path: run_regression.py
+  blob_sha: 43aa374adcc63b767f803763d1d0fec03217c7dc
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-12T03:11:55+00:00
+Updated: 2026-12-12T17:31:03+00:00
 
 ## Status counts
 
-- evidence_only: 131
+- evidence_only: 140
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -147,3 +147,12 @@ Updated: 2026-12-12T03:11:55+00:00
 | tcandon-router-1129569614 | evidence_only | [tcandon-router-1129569614.md](tcandon-router-1129569614.md) | [tcandon-router-1129569614.yaml](tcandon-router-1129569614.yaml) |
 | tclainit-552887400 | evidence_only | [tclainit-552887400.md](tclainit-552887400.md) | [tclainit-552887400.yaml](tclainit-552887400.yaml) |
 | tdsframework-962423805 | evidence_only | [tdsframework-962423805.md](tdsframework-962423805.md) | [tdsframework-962423805.yaml](tdsframework-962423805.yaml) |
+| tface-369133108 | evidence_only | [tface-369133108.md](tface-369133108.md) | [tface-369133108.yaml](tface-369133108.yaml) |
+| th-covid19-international-250423021 | evidence_only | [th-covid19-international-250423021.md](th-covid19-international-250423021.md) | [th-covid19-international-250423021.yaml](th-covid19-international-250423021.yaml) |
+| tnn-267792621 | evidence_only | [tnn-267792621.md](tnn-267792621.md) | [tnn-267792621.yaml](tnn-267792621.yaml) |
+| tpat-464319944 | evidence_only | [tpat-464319944.md](tpat-464319944.md) | [tpat-464319944.yaml](tpat-464319944.yaml) |
+| tseer-125463234 | evidence_only | [tseer-125463234.md](tseer-125463234.md) | [tseer-125463234.yaml](tseer-125463234.yaml) |
+| tsifdef-1365170707 | evidence_only | [tsifdef-1365170707.md](tsifdef-1365170707.md) | [tsifdef-1365170707.yaml](tsifdef-1365170707.yaml) |
+| tstarbot1-162408157 | evidence_only | [tstarbot1-162408157.md](tstarbot1-162408157.md) | [tstarbot1-162408157.yaml](tstarbot1-162408157.yaml) |
+| tstarbot2-162408193 | evidence_only | [tstarbot2-162408193.md](tstarbot2-162408193.md) | [tstarbot2-162408193.yaml](tstarbot2-162408193.yaml) |
+| tsw-132575923 | evidence_only | [tsw-132575923.md](tsw-132575923.md) | [tsw-132575923.yaml](tsw-132575923.yaml) |

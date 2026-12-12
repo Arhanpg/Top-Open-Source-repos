@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:08:25+00:00'
+evidence_fingerprint: 911f4237375d1011cb78b11c4f416d03756e1de1cbceb5e0383301c136dcef07
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-log-oslog
+  repository_id: 1331185982
+  url: https://github.com/apple/swift-log-oslog
+  description: A privacy aware Swift Log backend that writes to OSLog.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T10:31:31Z'
+  stars: 35
+  readme_url: https://github.com/apple/swift-log-oslog/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f6584eae09e63c913c26f0dbedd8dcd92060c698
+  manifest_paths: []
+  source_files_inspected:
+  - Benchmarks/OSLog/Benchmarks/OSLogBenchmarks/Benchmarks.swift
+  - Benchmarks/OSLog/Benchmarks/OSLogBenchmarks/Bridge.swift
+  - Benchmarks/OSLog/Benchmarks/OSLogBenchmarks/Pure.swift
+  - Benchmarks/OSLog/Package.swift
+  repository_tree:
+    status: captured
+    sha: 0490f731d80659183643e105304052e296f764fa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A swift-log backend implementation for Darwin OSLog.
+  why_used: A privacy aware Swift Log backend that writes to OSLog.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Benchmarks/OSLog/Benchmarks/OSLogBenchmarks/Benchmarks.swift,
+    Benchmarks/OSLog/Benchmarks/OSLogBenchmarks/Bridge.swift, Benchmarks/OSLog/Benchmarks/OSLogBenchmarks/Pure.swift,
+    Benchmarks/OSLog/Package.swift'
+  setup_and_usage:
+  - 'Usage: Add dependency to the Package.swift:'
+  - 'Usage: .package(url: "https://github.com/apple/swift-log-oslog", .upToNextMinor(from: "0.1.0"))'
+  - 'Usage: .product(name: "SensitivityAttribute", package: "swift-log-oslog")'
+  - 'Usage: Then import SensitivityAttribute and start logging:'
+  - 'Usage: import SensitivityAttribute'
+  - 'Usage: let redactingLogger = Logger(label: "my_app", factory: { label in'
+  - 'Usage: wrapping: StreamLogHandler.standardOutput(label: label)'
+  - 'Usage: redactingLogger.info("Hello, world", metadata: ['
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-log-oslog/blob/main/README.md
+  path: README.md
+  blob_sha: f6584eae09e63c913c26f0dbedd8dcd92060c698
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 68183
+- type: Git tree
+  status: captured
+  sha: 0490f731d80659183643e105304052e296f764fa
+  truncated: false
+- type: source_file
+  path: Benchmarks/OSLog/Benchmarks/OSLogBenchmarks/Benchmarks.swift
+  blob_sha: 0f9de3076ea29f58ba7244bc0909b2ab3f80b2db
+  retrieved: true
+- type: source_file
+  path: Benchmarks/OSLog/Benchmarks/OSLogBenchmarks/Bridge.swift
+  blob_sha: 20ef4306b2311a641abc0877be52dbe3d2c41627
+  retrieved: true
+- type: source_file
+  path: Benchmarks/OSLog/Benchmarks/OSLogBenchmarks/Pure.swift
+  blob_sha: 3c174e5c56f2dd4a0c49e2654b94282c0fa2b5ce
+  retrieved: true
+- type: source_file
+  path: Benchmarks/OSLog/Package.swift
+  blob_sha: 911a1101ce54f38658da82b08b99d91928d7f358
+  retrieved: true

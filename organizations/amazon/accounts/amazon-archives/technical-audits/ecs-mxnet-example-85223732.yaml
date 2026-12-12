@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:29:05+00:00'
+evidence_fingerprint: 4637901c9756e2b17a3bc5588aae96d04e07fa88f63d756ab3c3a540657f15bf
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/ecs-mxnet-example
+  repository_id: 85223732
+  url: https://github.com/amazon-archives/ecs-mxnet-example
+  description: 'An example project to deploy MXNet inference API with Docker on Amazon ECS. Uses CodePipeline and
+    CodeBuild to build the image to deploy to ECS. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-30T20:20:13Z'
+  stars: 49
+  readme_url: https://github.com/amazon-archives/ecs-mxnet-example/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4e03b95104d82e0e92274b1cfdd4626434476a60
+  manifest_paths:
+  - image-classification-predict/Dockerfile
+  - image-classification-predict/config/requirements.txt
+  source_files_inspected:
+  - image-classification-predict/app/app2.py
+  repository_tree:
+    status: captured
+    sha: 050ed415d41682b5d3dfb08d7a3d7edfb38b63d4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project will create an automated workflow that will provision, configure and orchestrate a pipeline
+    triggering deployment of any changes to your mxnet model or application code. You will orchestrate all of the
+    changes into a deployment pipeline to achieve continuous delivery using CodePipeline and CodeBuild. You can
+    deploy new MXNet APIs and make those available to your users in just minutes, not days or weeks.
+  why_used: An example project to deploy MXNet inference API with Docker on Amazon ECS. Uses CodePipeline and CodeBuild
+    to build the image to deploy to ECS.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - Jinja2
+    - Werkzeug
+    - boto3
+    - certifi
+    - gunicorn
+    - requests
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: image-classification-predict/app/app2.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/ecs-mxnet-example/blob/master/README.md
+  path: README.md
+  blob_sha: 4e03b95104d82e0e92274b1cfdd4626434476a60
+  retrieved: true
+- type: manifest
+  path: image-classification-predict/Dockerfile
+  blob_sha: 17782f4e5d7687ef862524b37690b1899e4592d1
+  retrieved: true
+- type: manifest
+  path: image-classification-predict/config/requirements.txt
+  blob_sha: 3e4eb63fae84d0b23412531c694e9bdec7e3f52d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3093
+- type: Git tree
+  status: captured
+  sha: 050ed415d41682b5d3dfb08d7a3d7edfb38b63d4
+  truncated: false
+- type: source_file
+  path: image-classification-predict/app/app2.py
+  blob_sha: f94635fa5497029844c87b59820c148d45ed26a7
+  retrieved: true

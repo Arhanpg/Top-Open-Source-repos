@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:24:17+00:00'
+evidence_fingerprint: 083ec0aac7960c5bac22264afe7cd23ee7f2c8b84d337837521afb048e291167
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/ac-userhierarchyapi
+  repository_id: 310426197
+  url: https://github.com/aws-samples/ac-userhierarchyapi
+  description: Amazon Connect user hirerachies API's demo
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-29T01:42:49Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/ac-userhierarchyapi/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cc11255deba31237deed3d49d5e3aa723f07ed68
+  manifest_paths: []
+  source_files_inspected:
+  - website-creator/index.js
+  - website-creator/js/userhierarchy.js
+  - website-creator/website-helper.js
+  repository_tree:
+    status: captured
+    sha: aeb377d7c656d6d664250bfc405df3dd5fe2bf3f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo shows how you can leverage Amazon Connect api's to manage user hirerachies.
+  why_used: Amazon Connect user hirerachies API's demo
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: website-creator/index.js,
+    website-creator/js/userhierarchy.js, website-creator/website-helper.js'
+  setup_and_usage:
+  - 'Usage: Use sam to build, invoke and deploy the function.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/ac-userhierarchyapi/blob/main/README.md
+  path: README.md
+  blob_sha: cc11255deba31237deed3d49d5e3aa723f07ed68
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 5524337
+    HTML: 11878
+    CSS: 8479
+- type: Git tree
+  status: captured
+  sha: aeb377d7c656d6d664250bfc405df3dd5fe2bf3f
+  truncated: false
+- type: source_file
+  path: website-creator/index.js
+  blob_sha: ce312f681f5a74457a45e2d5cf6144f20753ed58
+  retrieved: true
+- type: source_file
+  path: website-creator/js/userhierarchy.js
+  blob_sha: f805384f9d9044195b482ae31b972f756796510a
+  retrieved: true
+- type: source_file
+  path: website-creator/website-helper.js
+  blob_sha: 41a5199ab18145bb318efa6fa54776b95a4455fc
+  retrieved: true

@@ -1,0 +1,80 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:13:21+00:00'
+evidence_fingerprint: eafc83bc6b9469866bfea19595cc7404ba8070001139f97a5ab5e220ff5fe0d5
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-eks-data-addons
+  repository_id: 636304757
+  url: https://github.com/aws-ia/terraform-aws-eks-data-addons
+  description: 'Terraform Module: Deploy Data/ML Addons Helm Charts on EKS 🚀'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-07T15:41:51Z'
+  stars: 46
+  readme_url: https://github.com/aws-ia/terraform-aws-eks-data-addons/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 54bf61b6f9cf043f6c26f49ac17f1a3cb1d41a62
+  manifest_paths:
+  - helm-charts/mlflow-tracking/Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 0f1cf17ab77f3516cb380abf0eacf66edbe7bb57
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Terraform Module: :rocket: Data & AI/ML Kubernetes Add-ons :gear:'
+  why_used: 'Terraform Module: Deploy Data/ML Addons Helm Charts on EKS 🚀'
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Smarty
+    - Mustache
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: Create Addon with the following example using Terraform registry. Checkout the complete example under
+    test folder.'
+  - 'Usage: module "eks_data_addons" {'
+  - 'Usage: source = "aws-ia/eks-data-addons/aws"'
+  - 'Usage: version = "~> 1.0" # ensure to update this to the latest/desired version'
+  - 'Usage: oidc_provider_arn = module.eks.oidc_provider_arn'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-eks-data-addons/blob/main/README.md
+  path: README.md
+  blob_sha: 54bf61b6f9cf043f6c26f49ac17f1a3cb1d41a62
+  retrieved: true
+- type: manifest
+  path: helm-charts/mlflow-tracking/Dockerfile
+  blob_sha: db38130bac189a6ef2a4e24e0e2f310f4dbc127b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 125982
+    Smarty: 2209
+    Mustache: 1744
+    Dockerfile: 497
+- type: Git tree
+  status: captured
+  sha: 0f1cf17ab77f3516cb380abf0eacf66edbe7bb57
+  truncated: false

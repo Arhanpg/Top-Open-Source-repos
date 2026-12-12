@@ -1,0 +1,236 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:17:30+00:00'
+evidence_fingerprint: 81eb7a90088daa882211994a6a04f21648b3bb22c3224734e6f2ba4c55c170bc
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Quantum-Calibration-Agent-Blueprint
+  repository_id: 1197581194
+  url: https://github.com/NVIDIA/Quantum-Calibration-Agent-Blueprint
+  description: This is a reference agent blueprint for AI-powered quantum device calibration. It provides an intelligent
+    agent interface for discovering, executing, and analyzing quantum calibration experiments with support for automated
+    workflows and vision-based analysis.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-23T07:39:27Z'
+  stars: 77
+  readme_url: https://github.com/NVIDIA/Quantum-Calibration-Agent-Blueprint/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b22efe3dee55ee451696dd6c167fc9eb845ccf73
+  manifest_paths:
+  - pyproject.toml
+  - ui/Dockerfile
+  - ui/package.json
+  source_files_inspected:
+  - cli.py
+  - server.py
+  - ui/components/Apparatus/index.ts
+  - ui/components/Buttons/SidebarActionButton/index.ts
+  repository_tree:
+    status: captured
+    sha: 7b045f785e992054c5a5b475e1f2776e83ed8a40
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Part of NVIDIA Ising. This is a reference agent blueprint for AI-powered quantum device calibration.
+    It provides an intelligent agent interface for discovering, executing, and analyzing quantum calibration experiments
+    with support for automated workflows and vision-based analysis.
+  why_used: This is a reference agent blueprint for AI-powered quantum device calibration. It provides an intelligent
+    agent interface for discovering, executing, and analyzing quantum calibration experiments with support for automated
+    workflows and vision-based analysis.
+  core_features:
+  - name: '**Interactive TUI**: Rich terminal interface for conversational experiment management'
+    description: '**Interactive TUI**: Rich terminal interface for conversational experiment management'
+    evidence:
+    - README.md#Key Features
+  - name: '**Web UI**: Browser-based chat interface with experiment visualization'
+    description: '**Web UI**: Browser-based chat interface with experiment visualization'
+    evidence:
+    - README.md#Key Features
+  - name: '**CLI Commands**: Direct command-line access to all functionality'
+    description: '**CLI Commands**: Direct command-line access to all functionality'
+    evidence:
+    - README.md#Key Features
+  - name: '**Experiment Scripts**: Write Python experiments with automatic parameter discovery'
+    description: '**Experiment Scripts**: Write Python experiments with automatic parameter discovery'
+    evidence:
+    - README.md#Key Features
+  - name: '**Workflow Engine**: JSON-based workflow definitions with state tracking'
+    description: '**Workflow Engine**: JSON-based workflow definitions with state tracking'
+    evidence:
+    - README.md#Key Features
+  - name: '**VLM Integration**: Analyze plots and experimental data visually'
+    description: '**VLM Integration**: Analyze plots and experimental data visually'
+    evidence:
+    - README.md#Key Features
+  - name: '**History Tracking**: Complete experiment history with SQLite indexing'
+    description: '**History Tracking**: Complete experiment history with SQLite indexing'
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - JavaScript
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@datadog/browser-rum'
+    - '@dqbd/tiktoken'
+    - '@mozilla/readability'
+    - '@playwright/test'
+    - '@radix-ui/react-select'
+    - '@tabler/icons-react'
+    - '@tailwindcss/typography'
+    - '@tanstack/react-query'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@trivago/prettier-plugin-sort-imports'
+    - '@types/dagre'
+    - '@types/http-proxy'
+    - '@types/jsdom'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-plotly.js'
+    - '@types/react-syntax-highlighter'
+    - '@types/uuid'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - autoprefixer
+    - chart.js
+    - concurrently
+    - dagre
+    - deepagents
+    - deepagents-cli
+    - detect-port
+    - dotenv
+    - endent
+    - eslint
+    - eslint-config-next
+    - eventsource-parser
+    - fastapi
+    - file-saver
+    - form-data
+    - gpt-3-encoder
+    - h5py
+    - html-to-image
+    - http-proxy
+    - httpx
+    - i18next
+    - jest
+    - jest-environment-jsdom
+    - jsdom
+    - jsonwebtoken
+    - jwt-decode
+    - kaleido
+    - langchain-core
+    - langchain-nvidia-ai-endpoints
+    - lodash
+    - lucide-react
+    - next
+    - next-auth
+    - next-i18next
+    - next-runtime-env
+    - node-fetch
+    - plotly
+    - plotly.js
+    - postcss
+    - prettier
+    - prettier-plugin-tailwindcss
+    - python-dotenv
+    - pyyaml
+    - react
+    - react-bootstrap-modal
+    - react-chartjs-2
+    - react-dom
+    - react-force-graph-2d
+    - react-hot-toast
+    - react-i18next
+    - react-markdown
+    - react-plotly.js
+    - react-resizable-panels
+    - react-syntax-highlighter
+    - reactflow
+    - recharts
+    - rehype-mathjax
+    - rehype-raw
+    - remark-gfm
+    - remark-math
+    - remark-unwrap-images
+    - rich
+    - tailwindcss
+    - ts-jest
+    - typer
+    - typescript
+    - uuid
+    - uvicorn
+    - whatwg-fetch
+    - ws
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cli.py, server.py,
+    ui/components/Apparatus/index.ts, ui/components/Buttons/SidebarActionButton/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Quantum-Calibration-Agent-Blueprint/blob/main/README.md
+  path: README.md
+  blob_sha: b22efe3dee55ee451696dd6c167fc9eb845ccf73
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 5b9abe66b88acf264dee01f32cede02041108456
+  retrieved: true
+- type: manifest
+  path: ui/Dockerfile
+  blob_sha: 93876ae0f3969480f242f646e915306cbbcaa7af
+  retrieved: true
+- type: manifest
+  path: ui/package.json
+  blob_sha: f289d1eaf2afad92afd76efb19fa25b77cd22639
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 923525
+    Python: 542822
+    JavaScript: 82233
+    CSS: 22185
+    Dockerfile: 3660
+- type: Git tree
+  status: captured
+  sha: 7b045f785e992054c5a5b475e1f2776e83ed8a40
+  truncated: false
+- type: source_file
+  path: cli.py
+  blob_sha: 89fa397f1a0c7f03c424a2ecf47acce092236bba
+  retrieved: true
+- type: source_file
+  path: server.py
+  blob_sha: d4df97c1e4c7e44c837f071d15b015f84dffdc9c
+  retrieved: true
+- type: source_file
+  path: ui/components/Apparatus/index.ts
+  blob_sha: e8b3c187e19b86893857d75fb279892b6ba3be80
+  retrieved: true
+- type: source_file
+  path: ui/components/Buttons/SidebarActionButton/index.ts
+  blob_sha: 9d7f01ec654ce04c9df9bdd5428cc5ba2a38fc6d
+  retrieved: true

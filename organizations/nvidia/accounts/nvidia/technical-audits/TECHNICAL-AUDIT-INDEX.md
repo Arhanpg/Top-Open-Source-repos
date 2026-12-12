@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-12T03:11:36+00:00
+Updated: 2026-12-12T17:30:58+00:00
 
 ## Status counts
 
-- evidence_only: 124
+- evidence_only: 134
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -140,3 +140,13 @@ Updated: 2026-12-12T03:11:36+00:00
 | prbench-70196956 | evidence_only | [prbench-70196956.md](prbench-70196956.md) | [prbench-70196956.yaml](prbench-70196956.yaml) |
 | proviz-ai-samples-408905087 | evidence_only | [proviz-ai-samples-408905087.md](proviz-ai-samples-408905087.md) | [proviz-ai-samples-408905087.yaml](proviz-ai-samples-408905087.yaml) |
 | pva-solutions-1402202315 | evidence_only | [pva-solutions-1402202315.md](pva-solutions-1402202315.md) | [pva-solutions-1402202315.yaml](pva-solutions-1402202315.yaml) |
+| pyprof-245519329 | evidence_only | [pyprof-245519329.md](pyprof-245519329.md) | [pyprof-245519329.yaml](pyprof-245519329.yaml) |
+| q2rtx-189627391 | evidence_only | [q2rtx-189627391.md](q2rtx-189627391.md) | [q2rtx-189627391.yaml](q2rtx-189627391.yaml) |
+| qcaleval-1209001499 | evidence_only | [qcaleval-1209001499.md](qcaleval-1209001499.md) | [qcaleval-1209001499.yaml](qcaleval-1209001499.yaml) |
+| qemu-787065120 | evidence_only | [qemu-787065120.md](qemu-787065120.md) | [qemu-787065120.yaml](qemu-787065120.yaml) |
+| quantum-calibration-agent-blueprint-1197581194 | evidence_only | [quantum-calibration-agent-blueprint-1197581194.md](quantum-calibration-agent-blueprint-1197581194.md) | [quantum-calibration-agent-blueprint-1197581194.yaml](quantum-calibration-agent-blueprint-1197581194.yaml) |
+| rad-mmm-699554139 | evidence_only | [rad-mmm-699554139.md](rad-mmm-699554139.md) | [rad-mmm-699554139.yaml](rad-mmm-699554139.yaml) |
+| rad-mmm-phonemizer-699552026 | evidence_only | [rad-mmm-phonemizer-699552026.md](rad-mmm-phonemizer-699552026.md) | [rad-mmm-phonemizer-699552026.yaml](rad-mmm-phonemizer-699552026.yaml) |
+| rivermax-571669996 | evidence_only | [rivermax-571669996.md](rivermax-571669996.md) | [rivermax-571669996.yaml](rivermax-571669996.yaml) |
+| rtx-ai-toolkit-808729288 | evidence_only | [rtx-ai-toolkit-808729288.md](rtx-ai-toolkit-808729288.md) | [rtx-ai-toolkit-808729288.yaml](rtx-ai-toolkit-808729288.yaml) |
+| ruler-784470957 | evidence_only | [ruler-784470957.md](ruler-784470957.md) | [ruler-784470957.yaml](ruler-784470957.yaml) |

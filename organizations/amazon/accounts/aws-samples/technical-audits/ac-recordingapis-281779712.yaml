@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:16:17+00:00'
+evidence_fingerprint: 5e35d7b572caba6f107ae9688f29b13f57ce8b7d249924d6f5639c0dfa2c6d8c
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/ac-recordingapis
+  repository_id: 281779712
+  url: https://github.com/aws-samples/ac-recordingapis
+  description: Amazon Connect API's for start/stop/pause/resume a voice call recording
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-08T23:00:33Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/ac-recordingapis/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 591694134a4354392fbb62169d470d1f3d7c0773
+  manifest_paths:
+  - recording-lambda/package.json
+  - website-creator/package.json
+  source_files_inspected:
+  - recording-lambda/index.js
+  - website-creator/index.js
+  - website-creator/js/clipboard.min.js
+  - website-creator/website-helper.js
+  repository_tree:
+    status: captured
+    sha: e9ceffb582c73cfd9f65774990beb7b22ca4df97
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo shows how you can leverage Amazon Connect api's to start/stop/pause/resume call recordings
+    when the agent is on call with the customer. These api's come very handy, when accepting PCI/PII type of data
+    from the customers, where agent can manually pause/resume or programatically pause/resume the recording. The
+    sample html page demo's shows both versions.
+  why_used: Amazon Connect API's for start/stop/pause/resume a voice call recording
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - aws
+    - sdk
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: recording-lambda/index.js,
+    website-creator/index.js, website-creator/js/clipboard.min.js, website-creator/website-helper.js'
+  setup_and_usage:
+  - 'Usage: Ensure you are under directory "recording-lambda"'
+  - 'Usage: Run this command to init npm'
+  - 'Usage: Run this command to install the latest version aws-sdk and nodejs modules'
+  - 'Usage: npm install --save aws-sdk'
+  - 'Usage: Use sam to build, invoke and deploy the function.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/ac-recordingapis/blob/master/README.md
+  path: README.md
+  blob_sha: 591694134a4354392fbb62169d470d1f3d7c0773
+  retrieved: true
+- type: manifest
+  path: recording-lambda/package.json
+  blob_sha: 5e8e3146d6652c594df9b3085af19f41b6e7efb9
+  retrieved: true
+- type: manifest
+  path: website-creator/package.json
+  blob_sha: 495181be6d2a2e015539aa1259ae0e9aceae6323
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1091879
+    HTML: 28530
+    CSS: 13884
+- type: Git tree
+  status: captured
+  sha: e9ceffb582c73cfd9f65774990beb7b22ca4df97
+  truncated: false
+- type: source_file
+  path: recording-lambda/index.js
+  blob_sha: 229143beff70461bc420ea5e4e097c379ac5076c
+  retrieved: true
+- type: source_file
+  path: website-creator/index.js
+  blob_sha: 9469a9fa3453a6d7954b2c95e6eba48c18d2c3b7
+  retrieved: true
+- type: source_file
+  path: website-creator/js/clipboard.min.js
+  blob_sha: 6788dec9d2e85404277004fb55a190f6e71dfc53
+  retrieved: true
+- type: source_file
+  path: website-creator/website-helper.js
+  blob_sha: e2b28bc5331fedd64b1ed556d5de102b6747546a
+  retrieved: true

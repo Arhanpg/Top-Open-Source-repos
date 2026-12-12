@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:21:21+00:00'
+evidence_fingerprint: 47f59976028add94622476864464b99b80600670c2a4c0924c4617a959a6bbac
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-dax-go
+  repository_id: 138091954
+  url: https://github.com/aws/aws-dax-go
+  description: AWS DAX SDK for the Go programming language. https://aws.amazon.com/dynamodb/dax
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-10T05:05:19Z'
+  stars: 44
+  readme_url: https://github.com/aws/aws-dax-go/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4891cee6ddd50db6634db4af064b50de1ee72863
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - dax/api.go
+  - dax/api_test.go
+  - dax/internal/cbor/attrval.go
+  - dax/internal/cbor/attrval_test.go
+  repository_tree:
+    status: captured
+    sha: 3347fa7b63d0180d3b71db6cc5d9191b1bd826df
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: aws-dax-go is the official AWS DAX SDK for the Go programming language. https://aws.amazon.com/dynamodb/dax
+  why_used: AWS DAX SDK for the Go programming language. https://aws.amazon.com/dynamodb/dax
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/antlr/antlr4
+    - github.com/aws/aws-sdk-go
+    - github.com/davecgh/go-spew
+    - github.com/gofrs/uuid
+    - github.com/jmespath/go-jmespath
+    - github.com/pmezard/go-difflib
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dax/api.go, dax/api_test.go,
+    dax/internal/cbor/attrval.go, dax/internal/cbor/attrval_test.go'
+  setup_and_usage:
+  - 'Getting started: The best way to get started working with the SDK is to use go get to add the SDK'
+  - 'Getting started: to your Go Workspace manually.'
+  - 'Getting started: go get github.com/aws/aws-dax-go'
+  - 'Getting started: You could also use Dep to add the SDK to your'
+  - 'Getting started: application''s dependencies. Using Dep will simplify your update story and help'
+  - 'Getting started: your application keep pinned to a specific version of the SDK.'
+  - 'Getting started: dep ensure -add github.com/aws/aws-dax-go'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-dax-go/blob/master/README.md
+  path: README.md
+  blob_sha: 4891cee6ddd50db6634db4af064b50de1ee72863
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 1d9c32a9a066fea2ba4665fcbea975072548af82
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 65c42dc76d802a07639aa8836f5086af49dd08f3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 513173
+    Makefile: 1803
+- type: Git tree
+  status: captured
+  sha: 3347fa7b63d0180d3b71db6cc5d9191b1bd826df
+  truncated: false
+- type: source_file
+  path: dax/api.go
+  blob_sha: 9b7b6a783b8a8e302881743123618e0f566fd883
+  retrieved: true
+- type: source_file
+  path: dax/api_test.go
+  blob_sha: bae104d35ccfa8a623652454c3a22a5d9f8cfeb4
+  retrieved: true
+- type: source_file
+  path: dax/internal/cbor/attrval.go
+  blob_sha: 80d3bb6d14f007a7947874db5405f425fc57cfa5
+  retrieved: true
+- type: source_file
+  path: dax/internal/cbor/attrval_test.go
+  blob_sha: 681af3633b8efd38767f1b4da7bd363489309335
+  retrieved: true

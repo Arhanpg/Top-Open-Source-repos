@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:19:31+00:00'
+evidence_fingerprint: cef57296a0d78e3569a8fedbf45fde149c3b3dcc7d8be7b0fc7cf4ba5b8dfba2
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-nio
+  repository_id: 120498971
+  url: https://github.com/apple/swift-nio
+  description: Event-driven network application framework for high performance protocol servers & clients, non-blocking.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T09:49:02Z'
+  stars: 8562
+  readme_url: https://github.com/apple/swift-nio/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 60b03eb2cb0ecaf0f2ee6f198c440f74ea4278b2
+  manifest_paths:
+  - CMakeLists.txt
+  - Sources/CMakeLists.txt
+  - cmake/modules/CMakeLists.txt
+  - Sources/_NIOBase64/CMakeLists.txt
+  - Sources/_NIOConcurrency/CMakeLists.txt
+  - Sources/_NIODataStructures/CMakeLists.txt
+  source_files_inspected:
+  - IntegrationTests/allocation-counter-tests-framework/template/Sources/bootstrapDoHook/main.c
+  - IntegrationTests/allocation-counter-tests-framework/template/Sources/bootstrapDoNotHook/main.c
+  - IntegrationTests/allocation-counter-tests-framework/template/AtomicCounter/Sources/AtomicCounter/src/atomic-counter.c
+  - IntegrationTests/allocation-counter-tests-framework/template/HookedFunctionsDoHook/Sources/HookedFunctions/src/hooked-functions-darwin.c
+  repository_tree:
+    status: captured
+    sha: 4be999413b40718b1a62870d346d5bc870654d04
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SwiftNIO is a cross-platform asynchronous event-driven network application framework for rapid development
+    of maintainable high performance protocol servers & clients.
+  why_used: Event-driven network application framework for high performance protocol servers & clients, non-blocking.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - C
+    - Shell
+    - CMake
+    - C++
+    - Python
+    - Ruby
+    - DTrace
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: IntegrationTests/allocation-counter-tests-framework/template/Sources/bootstrapDoHook/main.c,
+    IntegrationTests/allocation-counter-tests-framework/template/Sources/bootstrapDoNotHook/main.c, IntegrationTests/allocation-counter-tests-framework/template/AtomicCounter/Sources/AtomicCounter/src/atomic-counter.c,
+    IntegrationTests/allocation-counter-tests-framework/template/HookedFunctionsDoHook/Sources/HookedFunctions/src/hooked-functions-darwin.c'
+  setup_and_usage:
+  - 'Example Usage: There are currently several example projects that demonstrate how to use SwiftNIO.'
+  - 'Example Usage: - **chat client** https://github.com/apple/swift-nio/tree/main/Sources/NIOChatClient'
+  - 'Example Usage: - **chat server** https://github.com/apple/swift-nio/tree/main/Sources/NIOChatServer'
+  - 'Example Usage: - **echo client** https://github.com/apple/swift-nio/tree/main/Sources/NIOEchoClient'
+  - 'Example Usage: - **echo server** https://github.com/apple/swift-nio/tree/main/Sources/NIOEchoServer'
+  - 'Example Usage: - **UDP echo client** https://github.com/apple/swift-nio/tree/main/Sources/NIOUDPEchoClient'
+  - 'Example Usage: - **UDP echo server** https://github.com/apple/swift-nio/tree/main/Sources/NIOUDPEchoServer'
+  - 'Example Usage: - **HTTP client** https://github.com/apple/swift-nio/tree/main/Sources/NIOHTTP1Client'
+  limitations:
+  - 'Supported Platforms: SwiftNIO aims to support all of the platforms where Swift is supported. Currently, it
+    is developed and tested on macOS and Linux, and is known to support the following operating system versions:'
+  - 'Supported Platforms: * macOS 10.9+, iOS 7+; (macOS 10.14+, iOS 12+, tvOS 12+ or watchOS 6+ with [swift-nio-transport-services][repo-nio-transport-services])'
+  - 'Supported Platforms: SwiftNIO has experimental support on OpenBSD for all SwiftNIO libraries _except_ for _NIOFileSystem,
+    which is not yet supported. You can use all other SwiftNIO libraries on OpenBSD by adding them as dependencies
+    in Package.swift.'
+  - 'Compatibility: SwiftNIO follows SemVer 2.0.0 with a separate document declaring SwiftNIO''s Public API.'
+  - 'Compatibility: What this means for you is that you should depend on SwiftNIO with a version range that covers
+    everything from the minimum SwiftNIO version you require up to the next major version.'
+  - 'Compatibility: In SwiftPM that can be easily done specifying for example from: "2.0.0" meaning that you support
+    SwiftNIO in every version starting from 2.0.0 up to (excluding) 3.0.0.'
+  - 'Compatibility: SemVer and SwiftNIO''s Public API guarantees should result in a working program without having
+    to worry about testing every single version for compatibility.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-nio/blob/main/README.md
+  path: README.md
+  blob_sha: 60b03eb2cb0ecaf0f2ee6f198c440f74ea4278b2
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 854db791bd3c0e76fa8f5411edf02e0721624e4f
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: 4ca6bf0180de5f978cc1038a794f6b465419239c
+  retrieved: true
+- type: manifest
+  path: cmake/modules/CMakeLists.txt
+  blob_sha: 9a6dda8437d8a8e60dee8cb8abb504e7106aaffc
+  retrieved: true
+- type: manifest
+  path: Sources/_NIOBase64/CMakeLists.txt
+  blob_sha: d0e6261991fc81c541194edaca8c596444d03bab
+  retrieved: true
+- type: manifest
+  path: Sources/_NIOConcurrency/CMakeLists.txt
+  blob_sha: 4bf30aba9ce1788fa2ebd85f540d7153e8531f43
+  retrieved: true
+- type: manifest
+  path: Sources/_NIODataStructures/CMakeLists.txt
+  blob_sha: e132794d2566ea86657abd63b80e499daa5ff65e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 8269056
+    C: 440601
+    Shell: 180573
+    CMake: 48636
+    C++: 31953
+    Python: 7102
+    Ruby: 4971
+    DTrace: 2369
+    PowerShell: 2188
+- type: Git tree
+  status: captured
+  sha: 4be999413b40718b1a62870d346d5bc870654d04
+  truncated: false
+- type: source_file
+  path: IntegrationTests/allocation-counter-tests-framework/template/Sources/bootstrapDoHook/main.c
+  blob_sha: d42c2e5c2691ecbc6cf4ee56f1bb3dbe4916ba0a
+  retrieved: true
+- type: source_file
+  path: IntegrationTests/allocation-counter-tests-framework/template/Sources/bootstrapDoNotHook/main.c
+  blob_sha: cb80776c7149479689d2ac243b7212037af9e373
+  retrieved: true
+- type: source_file
+  path: IntegrationTests/allocation-counter-tests-framework/template/AtomicCounter/Sources/AtomicCounter/src/atomic-counter.c
+  blob_sha: 05daeaffe17161a0f10b62d29090f06113a227df
+  retrieved: true
+- type: source_file
+  path: IntegrationTests/allocation-counter-tests-framework/template/HookedFunctionsDoHook/Sources/HookedFunctions/src/hooked-functions-darwin.c
+  blob_sha: e9d430cd6741be10248ccfb812280c51881897b4
+  retrieved: true

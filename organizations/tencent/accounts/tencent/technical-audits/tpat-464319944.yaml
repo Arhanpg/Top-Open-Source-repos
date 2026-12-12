@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:15:21+00:00'
+evidence_fingerprint: da5809de06148ed058d26d00e10d75790a26ee5acfbd1356866b44626a2d41cf
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/TPAT
+  repository_id: 464319944
+  url: https://github.com/Tencent/TPAT
+  description: TensorRT Plugin Autogen Tool
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-07T11:19:57Z'
+  stars: 365
+  readme_url: https://github.com/Tencent/TPAT/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c03b2f543b95b7aaf973dff8951c8ae152f136d2
+  manifest_paths:
+  - Dockerfile
+  - python/trt_plugin/Makefile
+  source_files_inspected:
+  - python/__init__.py
+  - python/cuda_kernel.py
+  - python/onnx_modified.py
+  - python/onnx_to_plugin.py
+  repository_tree:
+    status: captured
+    sha: 61cb77ca9aa51787ea1f59866a652af4f46ce851
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '1. Automatically generate high-performance TensorRT plugins for unsupported operators or replacing inefficient
+    kernels. 2. End-to-end command line tool. No requirement for any CUDA programming knowledge. Users only need
+    to provide the ONNX model and assign the node names or types to auto-generate TensorRT plugin. 3. The performance
+    of auto-generated TensorRT plugins in real cases:'
+  why_used: TensorRT Plugin Autogen Tool
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: python/__init__.py,
+    python/cuda_kernel.py, python/onnx_modified.py, python/onnx_to_plugin.py'
+  setup_and_usage:
+  - 'Usage: TPAT provides a Python function and command line for usage.'
+  limitations:
+  - 'Known issues: * **Only support dynamic BatchSize**'
+  - 'Known issues: * Opeartors with int8/float16/double inputs/outputs are not supported'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/TPAT/blob/main/README.md
+  path: README.md
+  blob_sha: c03b2f543b95b7aaf973dff8951c8ae152f136d2
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 243698ef19d65f3b057ec8d6d9b32fdac7a4c17a
+  retrieved: true
+- type: manifest
+  path: python/trt_plugin/Makefile
+  blob_sha: ead82b43128aefbe43f94927e7507cb96b42053c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 209895
+    Makefile: 17822
+    Dockerfile: 1222
+- type: Git tree
+  status: captured
+  sha: 61cb77ca9aa51787ea1f59866a652af4f46ce851
+  truncated: false
+- type: source_file
+  path: python/__init__.py
+  blob_sha: 9b5b14dec6077b62a9bbac2c5506b711e69a9b8c
+  retrieved: true
+- type: source_file
+  path: python/cuda_kernel.py
+  blob_sha: 22ea7f03677e5e6c98586ae9659aee47d1c8e506
+  retrieved: true
+- type: source_file
+  path: python/onnx_modified.py
+  blob_sha: 842808f10a92e4e7f82a160f4f2b025bb6b5ca13
+  retrieved: true
+- type: source_file
+  path: python/onnx_to_plugin.py
+  blob_sha: 8da5f2bbb868bfa7ff172047668eb5ce059ad67d
+  retrieved: true

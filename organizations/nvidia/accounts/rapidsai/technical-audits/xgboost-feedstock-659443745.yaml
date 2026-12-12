@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:14:49+00:00'
+evidence_fingerprint: c923eea12006531e6ee011e2e178fc95f60792e253a63d0ae1a41bd4998df887
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/xgboost-feedstock
+  repository_id: 659443745
+  url: https://github.com/rapidsai/xgboost-feedstock
+  description: A conda-smithy repository for xgboost.
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2026-08-07T01:09:34Z'
+  stars: 1
+  readme_url: https://github.com/rapidsai/xgboost-feedstock/blob/main/README.md
+  readme_path: README.md
+  readme_sha: efd9715f88580ad8763fbdbb1c75962fd59e7a67
+  manifest_paths: []
+  source_files_inspected:
+  - .scripts/build_steps.sh
+  - .scripts/free_disk_space.sh
+  - .scripts/logging_utils.sh
+  - .scripts/run_docker_build.sh
+  repository_tree:
+    status: captured
+    sha: c718acd10982d34c1c960d9db5ca463a7f2103a8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: About xgboost-feedstock =======================
+  why_used: A conda-smithy repository for xgboost.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - R
+    - Batchfile
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .scripts/build_steps.sh,
+    .scripts/free_disk_space.sh, .scripts/logging_utils.sh, .scripts/run_docker_build.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Search all versions available on your platform:: mamba repoquery search libxgboost --channel rapidsai-nightly'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/xgboost-feedstock/blob/main/README.md
+  path: README.md
+  blob_sha: efd9715f88580ad8763fbdbb1c75962fd59e7a67
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 1958
+    R: 1892
+    Batchfile: 1217
+    Python: 736
+- type: Git tree
+  status: captured
+  sha: c718acd10982d34c1c960d9db5ca463a7f2103a8
+  truncated: false
+- type: source_file
+  path: .scripts/build_steps.sh
+  blob_sha: 080fd52b0346703bfe96521a9ce9ec9c913dd517
+  retrieved: true
+- type: source_file
+  path: .scripts/free_disk_space.sh
+  blob_sha: 5c716a9421f7372f287b08f836d9b770a5894955
+  retrieved: true
+- type: source_file
+  path: .scripts/logging_utils.sh
+  blob_sha: aff009f0c53a856bf31f12912c2a371c2302d266
+  retrieved: true
+- type: source_file
+  path: .scripts/run_docker_build.sh
+  blob_sha: 326762f38b804346f7ee8dd4254be9ca63ba6414
+  retrieved: true

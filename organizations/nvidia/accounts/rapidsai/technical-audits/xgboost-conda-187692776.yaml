@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:12:01+00:00'
+evidence_fingerprint: cf13e1336911d38e1da75a95a501f9a73460259993f524c7dc48e276c7fd6c28
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/xgboost-conda
+  repository_id: 187692776
+  url: https://github.com/rapidsai/xgboost-conda
+  description: Conda recipes for xgboost
+  default_branch: branch-23.08
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-04T19:31:24Z'
+  stars: 12
+  readme_url: https://github.com/rapidsai/xgboost-conda/blob/branch-23.08/README.md
+  readme_path: README.md
+  readme_sha: e5825299105cdfd43f1119d1b0c8e4c5d0054df3
+  manifest_paths: []
+  source_files_inspected:
+  - ci/build_python.sh
+  - ci/release/update-version.sh
+  - ci/test_python.sh
+  - recipes/xgboost/build.sh
+  repository_tree:
+    status: captured
+    sha: 0f69fc7df0b42e3d5fe512cf441470c4800708f1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Please see https://github.com/rapidsai/xgboost-feedstock
+  why_used: Conda recipes for xgboost
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Shell
+    - R
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci/build_python.sh,
+    ci/release/update-version.sh, ci/test_python.sh, recipes/xgboost/build.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/xgboost-conda/blob/branch-23.08/README.md
+  path: README.md
+  blob_sha: e5825299105cdfd43f1119d1b0c8e4c5d0054df3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 16656
+    Shell: 5520
+    R: 1601
+    Python: 736
+- type: Git tree
+  status: captured
+  sha: 0f69fc7df0b42e3d5fe512cf441470c4800708f1
+  truncated: false
+- type: source_file
+  path: ci/build_python.sh
+  blob_sha: 8dd02acfb74fde102f690cb5e0d3c5cdcf9bd574
+  retrieved: true
+- type: source_file
+  path: ci/release/update-version.sh
+  blob_sha: 24d25c5eee2ff0b9a60996a3642a16039bc4bbdc
+  retrieved: true
+- type: source_file
+  path: ci/test_python.sh
+  blob_sha: 271878e6f2f2ee7c9b6d300710cd0ad1218ef649
+  retrieved: true
+- type: source_file
+  path: recipes/xgboost/build.sh
+  blob_sha: 6dacc8bcf8dd6a0af5917a19a12634839ba3bf5c
+  retrieved: true

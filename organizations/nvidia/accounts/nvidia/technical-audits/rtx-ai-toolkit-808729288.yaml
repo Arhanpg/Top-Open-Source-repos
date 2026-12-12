@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:25:29+00:00'
+evidence_fingerprint: 0a7b8cb592036b5afd3233fe2f6ad2a697dcd559a02d0758861a6d2a851bb094
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/RTX-AI-Toolkit
+  repository_id: 808729288
+  url: https://github.com/NVIDIA/RTX-AI-Toolkit
+  description: 'The NVIDIA RTX™ AI Toolkit is a suite of tools and SDKs for Windows developers to customize, optimize,
+    and deploy AI models across RTX PCs and cloud. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-24T18:09:03Z'
+  stars: 187
+  readme_url: https://github.com/NVIDIA/RTX-AI-Toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 114ce61f21d64296e371297101f42550b4e16e92
+  manifest_paths:
+  - examples/node-llama-cpp-app/package.json
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 7c788e7ce0c7c1099bb7be22e2550d57c62595c5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > As of 11/21/2025 this project has been deprecated. RTX-AI_Toolkit is not maintained
+    anymore.'
+  why_used: The NVIDIA RTX™ AI Toolkit is a suite of tools and SDKs for Windows developers to customize, optimize,
+    and deploy AI models across RTX PCs and cloud.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - '@langchain/community'
+    - '@langchain/core'
+    - '@tavily/core'
+    - '@types/markdown-it'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/semver'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vitejs/plugin-react'
+    - birpc
+    - classnames
+    - dotenv
+    - electron
+    - electron-builder
+    - eslint
+    - eslint-plugin-import
+    - eslint-plugin-jsdoc
+    - eslint-plugin-react-hooks
+    - eslint-plugin-react-refresh
+    - highlight.js
+    - lifecycle-utils
+    - markdown-it
+    - node-llama-cpp
+    - pdf-parse
+    - react
+    - react-dom
+    - rimraf
+    - semver
+    - typescript
+    - vite
+    - vite-plugin-electron
+    - vite-plugin-electron-renderer
+    - zx
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Getting Started: NVIDIA RTX AI Toolkit includes 2 primary phases: Model Customization and Model Deployment.
+    Each phase is tailored to guide you through the necessary steps to effectively customize and deploy your AI
+    models.'
+  - 'Getting Started: Currently, we support an end-to-end workflow for customizing LLMs using PEFT (Parameter Efficient
+    Fine-Tuning) techniques such as LoRA and(Low-Rank Adaptation of Large Language Models) and QLoRA on your RTX
+    PC and deploying using NVIDIA TensorRT-LLM, ONNX-Runtime, llama.cpp, or as NIM endpoints in the cloud.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/RTX-AI-Toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: 114ce61f21d64296e371297101f42550b4e16e92
+  retrieved: true
+- type: manifest
+  path: examples/node-llama-cpp-app/package.json
+  blob_sha: 1198eb8584020736f15b49d66d4661497c0efd7f
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 7c788e7ce0c7c1099bb7be22e2550d57c62595c5
+  truncated: false

@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-12T03:11:43+00:00
+Updated: 2026-12-12T17:30:51+00:00
 
 ## Status counts
 
-- evidence_only: 130
+- evidence_only: 140
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -144,6 +144,16 @@ Updated: 2026-12-12T03:11:43+00:00
 | aws-corewcf-extensions-551251945 | evidence_only | [aws-corewcf-extensions-551251945.md](aws-corewcf-extensions-551251945.md) | [aws-corewcf-extensions-551251945.yaml](aws-corewcf-extensions-551251945.yaml) |
 | aws-crt-kotlin-267704046 | evidence_only | [aws-crt-kotlin-267704046.md](aws-crt-kotlin-267704046.md) | [aws-crt-kotlin-267704046.yaml](aws-crt-kotlin-267704046.yaml) |
 | aws-crypto-tools-commons-1242808783 | evidence_only | [aws-crypto-tools-commons-1242808783.md](aws-crypto-tools-commons-1242808783.md) | [aws-crypto-tools-commons-1242808783.yaml](aws-crypto-tools-commons-1242808783.yaml) |
+| aws-crypto-tools-java-1242856191 | evidence_only | [aws-crypto-tools-java-1242856191.md](aws-crypto-tools-java-1242856191.md) | [aws-crypto-tools-java-1242856191.yaml](aws-crypto-tools-java-1242856191.yaml) |
+| aws-crypto-tools-rust-1242858175 | evidence_only | [aws-crypto-tools-rust-1242858175.md](aws-crypto-tools-rust-1242858175.md) | [aws-crypto-tools-rust-1242858175.yaml](aws-crypto-tools-rust-1242858175.yaml) |
+| aws-cryptographic-material-providers-library-666125685 | evidence_only | [aws-cryptographic-material-providers-library-666125685.md](aws-cryptographic-material-providers-library-666125685.md) | [aws-cryptographic-material-providers-library-666125685.yaml](aws-cryptographic-material-providers-library-666125685.yaml) |
+| aws-cryptographic-material-providers-library-java-636875920 | evidence_only | [aws-cryptographic-material-providers-library-java-636875920.md](aws-cryptographic-material-providers-library-java-636875920.md) | [aws-cryptographic-material-providers-library-java-636875920.yaml](aws-cryptographic-material-providers-library-java-636875920.yaml) |
+| aws-cryptographic-material-providers-library-net-665740874 | evidence_only | [aws-cryptographic-material-providers-library-net-665740874.md](aws-cryptographic-material-providers-library-net-665740874.md) | [aws-cryptographic-material-providers-library-net-665740874.yaml](aws-cryptographic-material-providers-library-net-665740874.yaml) |
+| aws-database-encryption-sdk-dynamodb-503473897 | evidence_only | [aws-database-encryption-sdk-dynamodb-503473897.md](aws-database-encryption-sdk-dynamodb-503473897.md) | [aws-database-encryption-sdk-dynamodb-503473897.yaml](aws-database-encryption-sdk-dynamodb-503473897.yaml) |
+| aws-dax-go-138091954 | evidence_only | [aws-dax-go-138091954.md](aws-dax-go-138091954.md) | [aws-dax-go-138091954.yaml](aws-dax-go-138091954.yaml) |
+| aws-dax-go-v2-933992722 | evidence_only | [aws-dax-go-v2-933992722.md](aws-dax-go-v2-933992722.md) | [aws-dax-go-v2-933992722.yaml](aws-dax-go-v2-933992722.yaml) |
+| aws-dotnet-ai-1206324990 | evidence_only | [aws-dotnet-ai-1206324990.md](aws-dotnet-ai-1206324990.md) | [aws-dotnet-ai-1206324990.yaml](aws-dotnet-ai-1206324990.yaml) |
+| aws-dotnet-deploy-292420057 | evidence_only | [aws-dotnet-deploy-292420057.md](aws-dotnet-deploy-292420057.md) | [aws-dotnet-deploy-292420057.yaml](aws-dotnet-deploy-292420057.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

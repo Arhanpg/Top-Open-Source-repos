@@ -1,10 +1,10 @@
 # Technical audits — cdklabs
 
-Updated: 2026-12-12T03:11:40+00:00
+Updated: 2026-12-12T17:31:02+00:00
 
 ## Status counts
 
-- evidence_only: 90
+- evidence_only: 100
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -101,4 +101,14 @@ Updated: 2026-12-12T03:11:40+00:00
 | cloud-assembly-schema-go-840062403 | evidence_only | [cloud-assembly-schema-go-840062403.md](cloud-assembly-schema-go-840062403.md) | [cloud-assembly-schema-go-840062403.yaml](cloud-assembly-schema-go-840062403.yaml) |
 | construct-hub-360088782 | evidence_only | [construct-hub-360088782.md](construct-hub-360088782.md) | [construct-hub-360088782.yaml](construct-hub-360088782.yaml) |
 | construct-hub-cli-421357469 | evidence_only | [construct-hub-cli-421357469.md](construct-hub-cli-421357469.md) | [construct-hub-cli-421357469.yaml](construct-hub-cli-421357469.yaml) |
+| construct-hub-probe-419814574 | evidence_only | [construct-hub-probe-419814574.md](construct-hub-probe-419814574.md) | [construct-hub-probe-419814574.yaml](construct-hub-probe-419814574.yaml) |
+| construct-hub-webapp-360092127 | evidence_only | [construct-hub-webapp-360092127.md](construct-hub-webapp-360092127.md) | [construct-hub-webapp-360092127.yaml](construct-hub-webapp-360092127.yaml) |
+| decdk-449346854 | evidence_only | [decdk-449346854.md](decdk-449346854.md) | [decdk-449346854.yaml](decdk-449346854.yaml) |
+| deploy-time-build-1101389191 | evidence_only | [deploy-time-build-1101389191.md](deploy-time-build-1101389191.md) | [deploy-time-build-1101389191.yaml](deploy-time-build-1101389191.yaml) |
+| eslint-rules-867121658 | evidence_only | [eslint-rules-867121658.md](eslint-rules-867121658.md) | [eslint-rules-867121658.yaml](eslint-rules-867121658.yaml) |
+| genai-idp-1050285890 | evidence_only | [genai-idp-1050285890.md](genai-idp-1050285890.md) | [genai-idp-1050285890.yaml](genai-idp-1050285890.yaml) |
+| generative-ai-cdk-constructs-go-839596182 | evidence_only | [generative-ai-cdk-constructs-go-839596182.md](generative-ai-cdk-constructs-go-839596182.md) | [generative-ai-cdk-constructs-go-839596182.yaml](generative-ai-cdk-constructs-go-839596182.yaml) |
 | github-744758625 | insufficient_evidence | [github-744758625.md](github-744758625.md) | [github-744758625.yaml](github-744758625.yaml) |
+| github-merit-badger-764304689 | evidence_only | [github-merit-badger-764304689.md](github-merit-badger-764304689.md) | [github-merit-badger-764304689.yaml](github-merit-badger-764304689.yaml) |
+| issue-reprioritization-manager-764310430 | evidence_only | [issue-reprioritization-manager-764310430.md](issue-reprioritization-manager-764310430.md) | [issue-reprioritization-manager-764310430.yaml](issue-reprioritization-manager-764310430.yaml) |
+| jsii-docgen-257217645 | evidence_only | [jsii-docgen-257217645.md](jsii-docgen-257217645.md) | [jsii-docgen-257217645.yaml](jsii-docgen-257217645.yaml) |

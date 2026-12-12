@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:15:53+00:00'
+evidence_fingerprint: d93fe66a4a11405178a7a5d47b70677161adb82a3e1dc9df8fafa86f85c7c825
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/boon
+  repository_id: 598683410
+  url: https://github.com/amazon-science/boon
+  description: Datasets and code for results presented in the BOON paper
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-02T01:37:01Z'
+  stars: 46
+  readme_url: https://github.com/amazon-science/boon/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f270d93eceb67505e55f99dfa9df39c9fe9b2b47
+  manifest_paths: []
+  source_files_inspected:
+  - src/models/base/__init__.py
+  - src/models/base/FNO1d.py
+  - src/models/base/FNO2d.py
+  - src/models/base/FNO3d.py
+  repository_tree:
+    status: captured
+    sha: 40d25cd7fa71ae54dc627adc6b67e4b9a6d550fb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Nadim Saad*, Gaurav Gupta*, Shima Alizadeh, Danielle C. Maddix\ **Guiding continuous operator learning
+    through Physics-based boundary constraints,**\ International Conference on Learning Representations, 2023\ (*equal
+    contribution authors)
+  why_used: Datasets and code for results presented in the BOON paper
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/models/base/__init__.py,
+    src/models/base/FNO1d.py, src/models/base/FNO2d.py, src/models/base/FNO3d.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/boon/blob/main/README.md
+  path: README.md
+  blob_sha: f270d93eceb67505e55f99dfa9df39c9fe9b2b47
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 149331
+    Python: 59312
+- type: Git tree
+  status: captured
+  sha: 40d25cd7fa71ae54dc627adc6b67e4b9a6d550fb
+  truncated: false
+- type: source_file
+  path: src/models/base/__init__.py
+  blob_sha: 552f480c9952c41046372b9500649b150986d596
+  retrieved: true
+- type: source_file
+  path: src/models/base/FNO1d.py
+  blob_sha: c027c73bc6b4c6446bb9399d9525405b7fd61e31
+  retrieved: true
+- type: source_file
+  path: src/models/base/FNO2d.py
+  blob_sha: 55a9393fde9d62395daa84d90f74d798c1cb84a2
+  retrieved: true
+- type: source_file
+  path: src/models/base/FNO3d.py
+  blob_sha: 1d57dffbfe73c9007d547809f22be69212dbc674
+  retrieved: true

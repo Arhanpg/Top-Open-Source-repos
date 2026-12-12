@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:26:02+00:00'
+evidence_fingerprint: 0151e2f0cf7750da566083661ba3daa7b3787b67d719f6f29f8e1a59b9fce079
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/TStarBot1
+  repository_id: 162408157
+  url: https://github.com/Tencent/TStarBot1
+  description: null
+  default_branch: dev-open
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-07T11:43:22Z'
+  stars: 51
+  readme_url: https://github.com/Tencent/TStarBot1/blob/dev-open/README.md
+  readme_path: README.md
+  readme_sha: a206531675b7eaab66bf0722ef6962409b539431
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - sc2learner/agents/dqn_agent.py
+  - sc2learner/agents/dqn_networks.py
+  repository_tree:
+    status: captured
+    sha: 4981f4614c6fa66a56b5f590eb0706ca42960323
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*SC2Learner* is a *macro-action*-based StarCraft-II reinforcement learning research platform. It exposes
+    the re-designed StarCraft-II action space, which has more than one hundred discrete macro actions, based on
+    the raw APIs exposed by DeepMind and Blizzard''s PySC2. The macro action space relieves the learning algorithms
+    from a disastrous burden of directly handling a massive number of atomic keyboard and mouse operations, making
+    learning more tractable. The environments and wrappers strictly follow the interface of OpenAI Gym, making it
+    easier to be adapted to many off-the-shelf reinforcement learning algorithms and implementations.'
+  why_used: '*SC2Learner* is a *macro-action*-based StarCraft-II reinforcement learning research platform. It exposes
+    the re-designed StarCraft-II action space, which has more than one hundred discrete macro actions, based on
+    the raw APIs exposed by DeepMind and Blizzard''s PySC2. The macro action space relieves the learning algorithms
+    from a disastrous burden of directly handling a massive number of atomic keyboard and mouse operations, making
+    learning more tractable. The environments and wrappers strictly follow the interface of OpenAI Gym, making it
+    easier to be adapted to many off-the-shelf reinforcement learning algorithms and implementations.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sc2learner/__init__.py,
+    sc2learner/agents/__init__.py, sc2learner/agents/dqn_agent.py, sc2learner/agents/dqn_networks.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/TStarBot1/blob/dev-open/README.md
+  path: README.md
+  blob_sha: a206531675b7eaab66bf0722ef6962409b539431
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 352567fe7d6669d7edb9689cc952e17e14fa967c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 183724
+- type: Git tree
+  status: captured
+  sha: 4981f4614c6fa66a56b5f590eb0706ca42960323
+  truncated: false
+- type: source_file
+  path: sc2learner/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: sc2learner/agents/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: sc2learner/agents/dqn_agent.py
+  blob_sha: c70a56ec6633d25cd0609f9d49d8c40ee68ecf6b
+  retrieved: true
+- type: source_file
+  path: sc2learner/agents/dqn_networks.py
+  blob_sha: 6ac6b68192dfe7afa1486d5f6a5852338ee2941d
+  retrieved: true

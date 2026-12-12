@@ -1,0 +1,167 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T17:25:06+00:00'
+evidence_fingerprint: abe3cc3acb67dd1f43710c28c4212be8f72396826641150e7c4f932f3c1bcb4a
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/eShopSupport
+  repository_id: 794031785
+  url: https://github.com/dotnet/eShopSupport
+  description: A reference .NET application using AI for a customer support ticketing system
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-16T16:27:15Z'
+  stars: 667
+  readme_url: https://github.com/dotnet/eShopSupport/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 68ca2ba5cb8a6ee9938c08e3c78324017fb8b6e9
+  manifest_paths:
+  - src/PythonInference/requirements.txt
+  source_files_inspected:
+  - src/PythonInference/main.py
+  - src/AppHost/Ollama/OllamaResource.cs
+  - src/AppHost/Ollama/OllamaResourceExtensions.cs
+  - src/AppHost/Program.cs
+  repository_tree:
+    status: captured
+    sha: 10b9662cf6a25674d4fcbe05bb3f89c87c3ff2b9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'A sample .NET application showcasing common use cases and development practices for build AI solutions
+    in .NET (Generative AI, specifically). This sample demonstrates a customer support application for an e-commerce
+    website using a services-based architecture with .NET Aspire. It includes support for the following AI use cases:'
+  why_used: A reference .NET application using AI for a customer support ticketing system
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - C#
+    - CSS
+    - HTML
+    - Less
+    - Python
+    - SCSS
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - MarkupSafe
+    - PyYAML
+    - Pygments
+    - annotated-types
+    - anyio
+    - certifi
+    - charset-normalizer
+    - click
+    - colorama
+    - dnspython
+    - email_validator
+    - exceptiongroup
+    - fastapi
+    - fastapi-cli
+    - filelock
+    - fsspec
+    - h11
+    - httpcore
+    - httptools
+    - httpx
+    - huggingface-hub
+    - idna
+    - intel-openmp
+    - joblib
+    - markdown-it-py
+    - mdurl
+    - mkl
+    - mpmath
+    - networkx
+    - numpy
+    - orjson
+    - packaging
+    - pillow
+    - pydantic
+    - pydantic_core
+    - python-dotenv
+    - python-multipart
+    - regex
+    - requests
+    - rich
+    - safetensors
+    - scikit-learn
+    - scipy
+    - sentence-transformers
+    - shellingham
+    - sniffio
+    - starlette
+    - sympy
+    - tbb
+    - threadpoolctl
+    - tokenizers
+    - torch
+    - torchaudio
+    - torchvision
+    - tqdm
+    - transformers
+    - typer
+    - typing_extensions
+    - ujson
+    - urllib3
+    - uvicorn
+    - watchfiles
+    - websockets
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/PythonInference/main.py,
+    src/AppHost/Ollama/OllamaResource.cs, src/AppHost/Ollama/OllamaResourceExtensions.cs, src/AppHost/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/eShopSupport/blob/main/README.md
+  path: README.md
+  blob_sha: 68ca2ba5cb8a6ee9938c08e3c78324017fb8b6e9
+  retrieved: true
+- type: manifest
+  path: src/PythonInference/requirements.txt
+  blob_sha: 6787bba84ea261fb11d2700a0156bcc44daee4c9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 4059500
+    C#: 305183
+    CSS: 207177
+    HTML: 129556
+    Less: 53867
+    Python: 1095
+    SCSS: 693
+- type: Git tree
+  status: captured
+  sha: 10b9662cf6a25674d4fcbe05bb3f89c87c3ff2b9
+  truncated: false
+- type: source_file
+  path: src/PythonInference/main.py
+  blob_sha: dfb8bca4cf3452ddc8c5887b8ed89c09ef1693e3
+  retrieved: true
+- type: source_file
+  path: src/AppHost/Ollama/OllamaResource.cs
+  blob_sha: 20ebd5c0fdf1f8677661a52183e912dccf34470d
+  retrieved: true
+- type: source_file
+  path: src/AppHost/Ollama/OllamaResourceExtensions.cs
+  blob_sha: 6ab41852dab0083300d155d4a894dabc5c07c013
+  retrieved: true
+- type: source_file
+  path: src/AppHost/Program.cs
+  blob_sha: e49e09d20bcaaf311556199ef117931dc064f36a
+  retrieved: true
