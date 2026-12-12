@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-11T11:37:03+00:00
+Updated: 2026-12-12T03:11:52+00:00
 
 ## Status counts
 
-- evidence_only: 128
+- evidence_only: 137
 
 ## Repository dossiers
 
@@ -135,6 +135,15 @@ Updated: 2026-12-11T11:37:03+00:00
 | azure-appservices-diagnostics-124717436 | evidence_only | [azure-appservices-diagnostics-124717436.md](azure-appservices-diagnostics-124717436.md) | [azure-appservices-diagnostics-124717436.yaml](azure-appservices-diagnostics-124717436.yaml) |
 | azure-blazor-static-samples-405884339 | evidence_only | [azure-blazor-static-samples-405884339.md](azure-blazor-static-samples-405884339.md) | [azure-blazor-static-samples-405884339.yaml](azure-blazor-static-samples-405884339.yaml) |
 | azure-center-for-sap-solutions-465256329 | evidence_only | [azure-center-for-sap-solutions-465256329.md](azure-center-for-sap-solutions-465256329.md) | [azure-center-for-sap-solutions-465256329.yaml](azure-center-for-sap-solutions-465256329.yaml) |
+| azure-china-migration-playbook-203099222 | evidence_only | [azure-china-migration-playbook-203099222.md](azure-china-migration-playbook-203099222.md) | [azure-china-migration-playbook-203099222.yaml](azure-china-migration-playbook-203099222.yaml) |
+| azure-cloudintelligence-solutionauthoringworkspace-76419779 | evidence_only | [azure-cloudintelligence-solutionauthoringworkspace-76419779.md](azure-cloudintelligence-solutionauthoringworkspace-76419779.md) | [azure-cloudintelligence-solutionauthoringworkspace-76419779.yaml](azure-cloudintelligence-solutionauthoringworkspace-76419779.yaml) |
+| azure-data-factory-integration-runtime-in-windows-container-285486340 | evidence_only | [azure-data-factory-integration-runtime-in-windows-container-285486340.md](azure-data-factory-integration-runtime-in-windows-container-285486340.md) | [azure-data-factory-integration-runtime-in-windows-container-285486340.yaml](azure-data-factory-integration-runtime-in-windows-container-285486340.yaml) |
+| azure-data-service-notebook-131842865 | evidence_only | [azure-data-service-notebook-131842865.md](azure-data-service-notebook-131842865.md) | [azure-data-service-notebook-131842865.yaml](azure-data-service-notebook-131842865.yaml) |
+| azure-datafactory-24960549 | evidence_only | [azure-datafactory-24960549.md](azure-datafactory-24960549.md) | [azure-datafactory-24960549.yaml](azure-datafactory-24960549.yaml) |
+| azure-extended-zones-1157388458 | evidence_only | [azure-extended-zones-1157388458.md](azure-extended-zones-1157388458.md) | [azure-extended-zones-1157388458.yaml](azure-extended-zones-1157388458.yaml) |
+| azure-extensionremoval-tool-858050218 | evidence_only | [azure-extensionremoval-tool-858050218.md](azure-extensionremoval-tool-858050218.md) | [azure-extensionremoval-tool-858050218.yaml](azure-extensionremoval-tool-858050218.yaml) |
+| azure-functions-55558713 | evidence_only | [azure-functions-55558713.md](azure-functions-55558713.md) | [azure-functions-55558713.yaml](azure-functions-55558713.yaml) |
+| azure-governance-visualizer-618521509 | evidence_only | [azure-governance-visualizer-618521509.md](azure-governance-visualizer-618521509.md) | [azure-governance-visualizer-618521509.yaml](azure-governance-visualizer-618521509.yaml) |
 | azverify-1198321564 | evidence_only | [azverify-1198321564.md](azverify-1198321564.md) | [azverify-1198321564.yaml](azverify-1198321564.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

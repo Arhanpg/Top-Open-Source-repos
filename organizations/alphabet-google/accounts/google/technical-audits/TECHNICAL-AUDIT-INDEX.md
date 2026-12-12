@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-11T11:37:08+00:00
+Updated: 2026-12-12T03:11:47+00:00
 
 ## Status counts
 
-- evidence_only: 137
+- evidence_only: 147
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -63,9 +63,19 @@ Updated: 2026-12-11T11:37:08+00:00
 | ads-account-structure-script-305937854 | evidence_only | [ads-account-structure-script-305937854.md](ads-account-structure-script-305937854.md) | [ads-account-structure-script-305937854.yaml](ads-account-structure-script-305937854.yaml) |
 | ads-api-report-fetcher-458255798 | evidence_only | [ads-api-report-fetcher-458255798.md](ads-api-report-fetcher-458255798.md) | [ads-api-report-fetcher-458255798.yaml](ads-api-report-fetcher-458255798.yaml) |
 | ads-bi-suite-636518093 | evidence_only | [ads-bi-suite-636518093.md](ads-bi-suite-636518093.md) | [ads-bi-suite-636518093.yaml](ads-bi-suite-636518093.yaml) |
+| ads-oneshop-850984503 | evidence_only | [ads-oneshop-850984503.md](ads-oneshop-850984503.md) | [ads-oneshop-850984503.yaml](ads-oneshop-850984503.yaml) |
 | ads-placement-excluder-527620570 | evidence_only | [ads-placement-excluder-527620570.md](ads-placement-excluder-527620570.md) | [ads-placement-excluder-527620570.yaml](ads-placement-excluder-527620570.yaml) |
+| ads-privacy-259973195 | evidence_only | [ads-privacy-259973195.md](ads-privacy-259973195.md) | [ads-privacy-259973195.yaml](ads-privacy-259973195.yaml) |
+| aegis-cipher-384468836 | evidence_only | [aegis-cipher-384468836.md](aegis-cipher-384468836.md) | [aegis-cipher-384468836.yaml](aegis-cipher-384468836.yaml) |
+| aetherux-1455479132 | evidence_only | [aetherux-1455479132.md](aetherux-1455479132.md) | [aetherux-1455479132.yaml](aetherux-1455479132.yaml) |
 | aeux-92198563 | evidence_only | [aeux-92198563.md](aeux-92198563.md) | [aeux-92198563.yaml](aeux-92198563.yaml) |
 | afl-198869255 | evidence_only | [afl-198869255.md](afl-198869255.md) | [afl-198869255.yaml](afl-198869255.yaml) |
+| agamotto-505928522 | evidence_only | [agamotto-505928522.md](agamotto-505928522.md) | [agamotto-505928522.yaml](agamotto-505928522.yaml) |
+| agata-54163195 | evidence_only | [agata-54163195.md](agata-54163195.md) | [agata-54163195.yaml](agata-54163195.yaml) |
+| agency-ads-management-solutions-277670222 | evidence_only | [agency-ads-management-solutions-277670222.md](agency-ads-management-solutions-277670222.md) | [agency-ads-management-solutions-277670222.yaml](agency-ads-management-solutions-277670222.yaml) |
+| agent-security-cli-1406988971 | evidence_only | [agent-security-cli-1406988971.md](agent-security-cli-1406988971.md) | [agent-security-cli-1406988971.yaml](agent-security-cli-1406988971.yaml) |
+| agent-shell-tools-1189778129 | evidence_only | [agent-shell-tools-1189778129.md](agent-shell-tools-1189778129.md) | [agent-shell-tools-1189778129.yaml](agent-shell-tools-1189778129.yaml) |
+| agentmesh-1217128906 | evidence_only | [agentmesh-1217128906.md](agentmesh-1217128906.md) | [agentmesh-1217128906.yaml](agentmesh-1217128906.yaml) |
 | allstar-460600860 | evidence_only | [allstar-460600860.md](allstar-460600860.md) | [allstar-460600860.yaml](allstar-460600860.yaml) |
 | androidforegroundcompat-214567896 | manual_reviewed | [androidforegroundcompat-214567896.md](androidforegroundcompat-214567896.md) | [androidforegroundcompat-214567896.yaml](androidforegroundcompat-214567896.yaml) |
 | appspeedindex-27512198 | evidence_only | [appspeedindex-27512198.md](appspeedindex-27512198.md) | [appspeedindex-27512198.yaml](appspeedindex-27512198.yaml) |

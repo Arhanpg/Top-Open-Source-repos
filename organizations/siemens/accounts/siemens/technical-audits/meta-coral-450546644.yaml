@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:56:35+00:00'
+evidence_fingerprint: 70b08583dc7039e8cd8940d7c7f6c168cd5a82697401d678e3ee4f4b830febd2
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/meta-coral
+  repository_id: 450546644
+  url: https://github.com/siemens/meta-coral
+  description: ISAR Layer for Coral TPU
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-12T17:56:42Z'
+  stars: 7
+  readme_url: https://github.com/siemens/meta-coral/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9dafdcc4edad40f538e9e3710b52fc12a7f79562
+  manifest_paths: []
+  source_files_inspected:
+  - recipes-framework/tensorflow/files/tensorflow-959e9b2a0c06df945f9fb66bd367af8832ca0d28/debian/bazel-batch.sh
+  - recipes-python/pycoral/files/git/debian/bazel-batch.sh
+  repository_tree:
+    status: captured
+    sha: fc21773508b6570e64bfc6e0be49e235fe9ca9b4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Legend:**'
+  why_used: ISAR Layer for Coral TPU
+  core_features: []
+  technology_stack:
+    languages:
+    - Smarty
+    - Makefile
+    - Shell
+    - BitBake
+    - Starlark
+    - NASL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: recipes-framework/tensorflow/files/tensorflow-959e9b2a0c06df945f9fb66bd367af8832ca0d28/debian/bazel-batch.sh,
+    recipes-python/pycoral/files/git/debian/bazel-batch.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Compatibility: This layer is only compatible with debian bullseye.'
+  - 'Compatibility: Implementing support for debian bookworm is currently blocked incompatibilities with gcc-11,
+    e.g. in bazel-bootstrap.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/meta-coral/blob/main/README.md
+  path: README.md
+  blob_sha: 9dafdcc4edad40f538e9e3710b52fc12a7f79562
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Smarty: 32717
+    Makefile: 19874
+    Shell: 15446
+    BitBake: 11224
+    Starlark: 3637
+    NASL: 1294
+- type: Git tree
+  status: captured
+  sha: fc21773508b6570e64bfc6e0be49e235fe9ca9b4
+  truncated: false
+- type: source_file
+  path: recipes-framework/tensorflow/files/tensorflow-959e9b2a0c06df945f9fb66bd367af8832ca0d28/debian/bazel-batch.sh
+  blob_sha: 4c2c1f599201e88369d1ed9fa239abcede18d1bc
+  retrieved: true
+- type: source_file
+  path: recipes-python/pycoral/files/git/debian/bazel-batch.sh
+  blob_sha: 4c2c1f599201e88369d1ed9fa239abcede18d1bc
+  retrieved: true

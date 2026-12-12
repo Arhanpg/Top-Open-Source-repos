@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-11T11:37:07+00:00
+Updated: 2026-12-12T03:11:36+00:00
 
 ## Status counts
 
-- evidence_only: 115
+- evidence_only: 124
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -128,6 +128,15 @@ Updated: 2026-12-11T11:37:07+00:00
 | o-ran-archive-409711853 | evidence_only | [o-ran-archive-409711853.md](o-ran-archive-409711853.md) | [o-ran-archive-409711853.yaml](o-ran-archive-409711853.yaml) |
 | openenterpriseriskmanagementguidance-1415185139 | evidence_only | [openenterpriseriskmanagementguidance-1415185139.md](openenterpriseriskmanagementguidance-1415185139.md) | [openenterpriseriskmanagementguidance-1415185139.yaml](openenterpriseriskmanagementguidance-1415185139.yaml) |
 | openseq2seq-102903563 | evidence_only | [openseq2seq-102903563.md](openseq2seq-102903563.md) | [openseq2seq-102903563.yaml](openseq2seq-102903563.yaml) |
+| openshell-community-1169689728 | evidence_only | [openshell-community-1169689728.md](openshell-community-1169689728.md) | [openshell-community-1169689728.yaml](openshell-community-1169689728.yaml) |
+| openshell-research-1278417269 | evidence_only | [openshell-research-1278417269.md](openshell-research-1278417269.md) | [openshell-research-1278417269.yaml](openshell-research-1278417269.yaml) |
 | opensma-1057626920 | evidence_only | [opensma-1057626920.md](opensma-1057626920.md) | [opensma-1057626920.yaml](opensma-1057626920.yaml) |
+| optix-apps-239562369 | evidence_only | [optix-apps-239562369.md](optix-apps-239562369.md) | [optix-apps-239562369.yaml](optix-apps-239562369.yaml) |
 | osmo-1068016976 | evidence_only | [osmo-1068016976.md](osmo-1068016976.md) | [osmo-1068016976.yaml](osmo-1068016976.yaml) |
 | owl-1076526906 | evidence_only | [owl-1076526906.md](owl-1076526906.md) | [owl-1076526906.yaml](owl-1076526906.yaml) |
+| personal-ai-router-1287563862 | evidence_only | [personal-ai-router-1287563862.md](personal-ai-router-1287563862.md) | [personal-ai-router-1287563862.yaml](personal-ai-router-1287563862.yaml) |
+| pixelview-273047309 | evidence_only | [pixelview-273047309.md](pixelview-273047309.md) | [pixelview-273047309.yaml](pixelview-273047309.yaml) |
+| pldm-unpack-684624108 | evidence_only | [pldm-unpack-684624108.md](pldm-unpack-684624108.md) | [pldm-unpack-684624108.yaml](pldm-unpack-684624108.yaml) |
+| prbench-70196956 | evidence_only | [prbench-70196956.md](prbench-70196956.md) | [prbench-70196956.yaml](prbench-70196956.yaml) |
+| proviz-ai-samples-408905087 | evidence_only | [proviz-ai-samples-408905087.md](proviz-ai-samples-408905087.md) | [proviz-ai-samples-408905087.yaml](proviz-ai-samples-408905087.yaml) |
+| pva-solutions-1402202315 | evidence_only | [pva-solutions-1402202315.md](pva-solutions-1402202315.md) | [pva-solutions-1402202315.yaml](pva-solutions-1402202315.yaml) |

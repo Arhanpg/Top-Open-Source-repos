@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:54:28+00:00'
+evidence_fingerprint: a42225ffd88c7051aec5f22475b257ece966d25aaf3f0ed2d1979995161f3a6d
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-codebuild-docker-images
+  repository_id: 89520887
+  url: https://github.com/aws/aws-codebuild-docker-images
+  description: Official AWS CodeBuild repository for managed Docker images http://docs.aws.amazon.com/codebuild/latest/userguide/build-env-ref.html
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-30T14:28:47Z'
+  stars: 1164
+  readme_url: https://github.com/aws/aws-codebuild-docker-images/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 457df342c57621e2c73c5daf52886d975f5cae5f
+  manifest_paths:
+  - Makefile
+  - al-lambda/aarch64/corretto11/Dockerfile
+  - al-lambda/aarch64/corretto17/Dockerfile
+  - al-lambda/aarch64/corretto21/Dockerfile
+  - al-lambda/aarch64/corretto25/Dockerfile
+  - al-lambda/aarch64/dotnet10/Dockerfile
+  source_files_inspected:
+  - al/aarch64/standard/3.0/dockerd-entrypoint.sh
+  - al/aarch64/standard/4.0/dockerd-entrypoint.sh
+  - al/x86_64/standard/5.0/dockerd-entrypoint.sh
+  - al/x86_64/standard/6.0/dockerd-entrypoint.sh
+  repository_tree:
+    status: captured
+    sha: f8bf35e4016d428c15c57bb72b8fd4047cd53628
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository holds Dockerfiles of official AWS CodeBuild curated Docker images. Please refer to the
+    AWS CodeBuild User Guide for list of environments supported by AWS CodeBuild.
+  why_used: Official AWS CodeBuild repository for managed Docker images http://docs.aws.amazon.com/codebuild/latest/userguide/build-env-ref.html
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: al/aarch64/standard/3.0/dockerd-entrypoint.sh,
+    al/aarch64/standard/4.0/dockerd-entrypoint.sh, al/x86_64/standard/5.0/dockerd-entrypoint.sh, al/x86_64/standard/6.0/dockerd-entrypoint.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-codebuild-docker-images/blob/master/README.md
+  path: README.md
+  blob_sha: 457df342c57621e2c73c5daf52886d975f5cae5f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: ec64fbcb60cde9239d7e7649c9c044ff52bdd265
+  retrieved: true
+- type: manifest
+  path: al-lambda/aarch64/corretto11/Dockerfile
+  blob_sha: eba0c9a771e1ab48c1be356e990ed93e5b113794
+  retrieved: true
+- type: manifest
+  path: al-lambda/aarch64/corretto17/Dockerfile
+  blob_sha: 2d870509bfb667d806073c587e4569bb170a0235
+  retrieved: true
+- type: manifest
+  path: al-lambda/aarch64/corretto21/Dockerfile
+  blob_sha: 944a2d2bf8a6bdbfcedde8bc8f80b61237f81f40
+  retrieved: true
+- type: manifest
+  path: al-lambda/aarch64/corretto25/Dockerfile
+  blob_sha: 47c48db76dea5da4b3953ce70ce0f3067a2fc086
+  retrieved: true
+- type: manifest
+  path: al-lambda/aarch64/dotnet10/Dockerfile
+  blob_sha: 02d93c0acb1e8367756ce29fa7404c2b14df0e7e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 987196
+    Shell: 44477
+    Makefile: 406
+- type: Git tree
+  status: captured
+  sha: f8bf35e4016d428c15c57bb72b8fd4047cd53628
+  truncated: false
+- type: source_file
+  path: al/aarch64/standard/3.0/dockerd-entrypoint.sh
+  blob_sha: f827b15e6b7005b2c2b69543dffc8e835152dca4
+  retrieved: true
+- type: source_file
+  path: al/aarch64/standard/4.0/dockerd-entrypoint.sh
+  blob_sha: f827b15e6b7005b2c2b69543dffc8e835152dca4
+  retrieved: true
+- type: source_file
+  path: al/x86_64/standard/5.0/dockerd-entrypoint.sh
+  blob_sha: e0352bdb746f00ca31da9b3ea5821c3d86882af5
+  retrieved: true
+- type: source_file
+  path: al/x86_64/standard/6.0/dockerd-entrypoint.sh
+  blob_sha: a7aaee614618e91111f0c0c2079cdf1ca88b081d
+  retrieved: true

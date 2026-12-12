@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T16:52:51+00:00
+- Captured: 2026-12-12T02:32:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,10 +57,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
+| Python | 205,479 |
 | Shell | 192,018 |
-| Python | 188,520 |
 | HCL | 74,812 |
-| Makefile | 21,764 |
+| Makefile | 21,953 |
 | PowerShell | 4,154 |
 | Jinja | 1,784 |
 | Smarty | 1,435 |
@@ -87,8 +87,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT-0
 - Stars at capture: 98
 - Forks at capture: 42
-- Last updated: 2026-11-05T07:01:01Z
-- Last pushed: 2026-11-20T19:46:26Z
+- Last updated: 2026-12-02T19:10:26Z
+- Last pushed: 2026-12-02T18:51:57Z
 - Topics: aws, batch, cloudformation, fsx-lustre, parallelcluster, pcs, res, slurm, terraform
 
 ## Required manual review

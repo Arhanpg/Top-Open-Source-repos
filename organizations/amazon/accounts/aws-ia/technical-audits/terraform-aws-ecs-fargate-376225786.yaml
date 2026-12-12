@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:05:51+00:00'
+evidence_fingerprint: 1d3a0be65e43da0097fa8a6a996b1daa6521203703f3bed56bb7fcb4e5fdcef1
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-ecs-fargate
+  repository_id: 376225786
+  url: https://github.com/aws-ia/terraform-aws-ecs-fargate
+  description: AWS ECS Fargate Module
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-20T01:22:12Z'
+  stars: 29
+  readme_url: https://github.com/aws-ia/terraform-aws-ecs-fargate/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d8121bfe54508a1ba7482338aecfb44f98e7ec0a
+  manifest_paths:
+  - test/go.mod
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: db367b5f05bab0e49b8224c7c0a7e33bfabbf266
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> Note: This module is in alpha state and is likely to contain bugs and updates may introduce breaking
+    changes. It is not recommended for production use at this time.'
+  why_used: AWS ECS Fargate Module
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/agext/levenshtein
+    - github.com/apparentlymart/go-textseg/v13
+    - github.com/davecgh/go-spew
+    - github.com/gruntwork-io/terratest
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-multierror
+    - github.com/hashicorp/hcl/v2
+    - github.com/hashicorp/terraform-json
+    - github.com/jinzhu/copier
+    - github.com/mattn/go-zglob
+    - github.com/mitchellh/go-wordwrap
+    - github.com/pmezard/go-difflib
+    - github.com/stretchr/testify
+    - github.com/tmccombs/hcl2json
+    - github.com/zclconf/go-cty
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-ecs-fargate/blob/main/README.md
+  path: README.md
+  blob_sha: d8121bfe54508a1ba7482338aecfb44f98e7ec0a
+  retrieved: true
+- type: manifest
+  path: test/go.mod
+  blob_sha: ce917fa0320cc29cd6c53eb512d822183e708c20
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 20438
+    Go: 1024
+- type: Git tree
+  status: captured
+  sha: db367b5f05bab0e49b8224c7c0a7e33bfabbf266
+  truncated: false

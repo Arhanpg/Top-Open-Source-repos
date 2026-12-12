@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:56:03+00:00'
+evidence_fingerprint: 74107e2e3d25668760c6740d246b2a85b025825b3dca7f482094e3f2dfbc601c
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/PLDM-unpack
+  repository_id: 684624108
+  url: https://github.com/NVIDIA/PLDM-unpack
+  description: Tool to unpack or parse PLDM (Platform Level Data Model v1.3.0 or lesser) firmware update files.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-14T23:35:59Z'
+  stars: 24
+  readme_url: https://github.com/NVIDIA/PLDM-unpack/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 296acb923f631a166585d60a2ef89c6d3010fded
+  manifest_paths: []
+  source_files_inspected:
+  - fwpkg_unpack.py
+  repository_tree:
+    status: captured
+    sha: c1a831bb6d6942fd32f0ece475bb57363fae7a72
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> SPDX-FileCopyrightText: Copyright (c) 2023-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+    > > SPDX-License-Identifier: MIT'
+  why_used: Tool to unpack or parse PLDM (Platform Level Data Model v1.3.0 or lesser) firmware update files.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: fwpkg_unpack.py'
+  setup_and_usage:
+  - 'Usage: The tool supports the following options:'
+  - 'Usage: usage: python3 fwpkg_unpack.py --help'
+  - 'Usage: usage: fwpkg-unpack [-h] [--unpack] [--show_pkg_content] [--show_all_metadata] [--dump_builder_json]
+    [--outdir OUTDIR] [--version] [--verbose] [file]'
+  - 'Usage: NVIDIA fwpkg-unpack v4.1.4 The firmware package unpack tool performs parsing of the firmware package
+    and unpacking. The unpacker will extract all firmware images'
+  - 'Usage: from the package and create bin files for each.'
+  - 'Usage: positional arguments:'
+  - 'Usage: file Provide firmware package filename to unpack.'
+  - 'Usage: -h, --help show this help message and exit'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/PLDM-unpack/blob/main/README.md
+  path: README.md
+  blob_sha: 296acb923f631a166585d60a2ef89c6d3010fded
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 53743
+- type: Git tree
+  status: captured
+  sha: c1a831bb6d6942fd32f0ece475bb57363fae7a72
+  truncated: false
+- type: source_file
+  path: fwpkg_unpack.py
+  blob_sha: 3b48a47097dd1e9870f09d1f85459de79f853107
+  retrieved: true

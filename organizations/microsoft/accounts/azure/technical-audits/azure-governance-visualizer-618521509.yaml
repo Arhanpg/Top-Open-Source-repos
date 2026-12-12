@@ -1,0 +1,152 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:09:27+00:00'
+evidence_fingerprint: feb3fea1ab60664f245d1a17ccd658a7c02559ff6d68ec3a09df101b71154301
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-Governance-Visualizer
+  repository_id: 618521509
+  url: https://github.com/Azure/Azure-Governance-Visualizer
+  description: Azure Governance Visualizer aka AzGovViz is a PowerShell script that captures Azure Governance related
+    information such as Azure Policy, RBAC (a lot more) by polling Azure ARM, Storage and Microsoft Graph APIs.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T03:54:47Z'
+  stars: 191
+  readme_url: https://github.com/Azure/Azure-Governance-Visualizer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0b0960ac248fcc29486802b15eb011640d4157a9
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 9cceb9f21686d807424c9f98c8a0084c2ca16751
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: _Do you want to get granular insights on your technical Azure Governance implementation and document
+    it in CSV, HTML, Markdown, and JSON?_
+  why_used: Azure Governance Visualizer aka AzGovViz is a PowerShell script that captures Azure Governance related
+    information such as Azure Policy, RBAC (a lot more) by polling Azure ARM, Storage and Microsoft Graph APIs.
+  core_features:
+  - name: '**Hierarchy of Azure Management Groups**'
+    description: '**Hierarchy of Azure Management Groups**'
+    evidence:
+    - README.md#Features
+  - name: Builds a visual hierarchy of your Management Group setup including counts on linked Azure subscriptions,
+      Azure Policy assignments, scoped policy/set definitions
+    description: Builds a visual hierarchy of your Management Group setup including counts on linked Azure subscriptions,
+      Azure Policy assignments, scoped policy/set definitions and role assignments per Management Group
+    evidence:
+    - README.md#Features
+  - name: '**Azure Policy**'
+    description: '**Azure Policy**'
+    evidence:
+    - README.md#Features
+  - name: Custom policy definitions
+    description: Custom policy definitions
+    evidence:
+    - README.md#Features
+  - name: Scope information
+    description: Scope information
+    evidence:
+    - README.md#Features
+  - name: Policy effect
+    description: Policy effect
+    evidence:
+    - README.md#Features
+  - name: If policy effect is DeployIfNotExists (DINE) will show the specified Azure RBAC role
+    description: If policy effect is DeployIfNotExists (DINE) will show the specified Azure RBAC role
+    evidence:
+    - README.md#Features
+  - name: List of assignments
+    description: List of assignments
+    evidence:
+    - README.md#Features
+  - name: Usage in custom PolicySet definitions
+    description: Usage in custom PolicySet definitions
+    evidence:
+    - README.md#Features
+  - name: System metadata 'createdOn, createdBy, updatedOn, updatedBy' ('createdBy', 'updatedBy' identity is fully
+      resolved)
+    description: System metadata 'createdOn, createdBy, updatedOn, updatedBy' ('createdBy', 'updatedBy' identity
+      is fully resolved)
+    evidence:
+    - README.md#Features
+  - name: Orphaned custom policy definitions
+    description: Orphaned custom policy definitions
+    evidence:
+    - README.md#Features
+  - name: 'List of custom policy definitions that matches the following criteria:'
+    description: 'List of custom policy definitions that matches the following criteria:'
+    evidence:
+    - README.md#Features
+  - name: Policy definition is not used in any custom PolicySet definition
+    description: Policy definition is not used in any custom PolicySet definition
+    evidence:
+    - README.md#Features
+  - name: No policy assignment exists for the policy definition
+    description: No policy assignment exists for the policy definition
+    evidence:
+    - README.md#Features
+  - name: Custom PolicySet definitions
+    description: Custom PolicySet definitions
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - PowerShell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Security: &#9995; **Take care**: Azure Governance Visualizer creates very detailed information about your Azure
+    Governance setup. In your organization''s best interest the **outputs should be protected from not authorized
+    access!**'
+  - 'Security: &#9757; **Be aware**: Any _member_ user of the tenant can execute/run the script against the Management
+    Group (and below) if the _member_ user has the Azure RBAC role ''Reader'' assigned at management froup (this
+    of course also applies for the root Management Group). More important: also _guest_ users can execute/run the
+    script if your tenant is not '
+  - 'Security: 🛡️ **Collaborate with the security team**: Azure Defender for Cloud may alert Azure Governance Visualizer
+    resource queries as suspicious activity:'
+  - 'Known issues: Working with Git and Windows cloning from your AzDO repository you may experience the following
+    error:'
+  - 'Known issues: fatal: cannot create directory at ''output/JSON_...'': Filename too long'
+  - 'Known issues: To work around that issue you may want to enable longpaths support.'
+  - 'Known issues: **Note the caveats!**'
+  - 'Known issues: git config --system core.longpaths true'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-Governance-Visualizer/blob/master/README.md
+  path: README.md
+  blob_sha: 0b0960ac248fcc29486802b15eb011640d4157a9
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: aaa2c6976ef961983bd2b85b69f6e8312d5e0cc3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 4253876
+    Dockerfile: 304
+- type: Git tree
+  status: captured
+  sha: 9cceb9f21686d807424c9f98c8a0084c2ca16751
+  truncated: false

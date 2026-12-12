@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:54:20+00:00'
+evidence_fingerprint: 63be1e89122cb35b08e876671a6df0ec7017879dccca3f1a3c74bd7e2ac0a68a
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/aws-intent-detect-neg-implicature-dataset
+  repository_id: 842479947
+  url: https://github.com/amazon-science/aws-intent-detect-neg-implicature-dataset
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-29T16:10:02Z'
+  stars: 1
+  readme_url: https://github.com/amazon-science/aws-intent-detect-neg-implicature-dataset/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 723c9d9c74e7cfce7eac4a00621a2d903c1c2cd3
+  manifest_paths:
+  - pyproject.toml
+  - setup.py
+  - IntentSemanticEncoder/requirements.txt
+  source_files_inspected:
+  - doc/conf.py
+  - IntentSemanticEncoder/build_toolkit/brain_storm_scenarios.py
+  - IntentSemanticEncoder/build_toolkit/calc_gpt4_acc.py
+  - IntentSemanticEncoder/build_toolkit/generate_implicature.py
+  repository_tree:
+    status: captured
+    sha: c3d726022a45c4a9472c4a778e02c8a2a3b869c5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Conversational systems often rely on embedding models for intent classification and intent clustering
+    tasks. The advent of Large Language Models (LLMs), which enable instructional embeddings allowing one to adjust
+    semantics over the embedding space using prompts, are being viewed as a panacea for these downstream conversational
+    tasks. However, traditional evaluation benchmarks rely solely on task metrics that don’t particularly measure
+    gaps related to semantic understanding. Thus, we propose an intent semantic toolkit that gives a more holistic
+    view of intent embedding models by considering three tasks– (1) intent classification, (2) intent clustering,
+    and (3) a novel triplet task. The triplet task gauges the model’s understanding of two semantic concepts paramount
+    in real-world conversational systems– negation and implicature. We observe that current embedding models fare
+    poorly in sema
+  why_used: Conversational systems often rely on embedding models for intent classification and intent clustering
+    tasks. The advent of Large Language Models (LLMs), which enable instructional embeddings allowing one to adjust
+    semantics over the embedding space using prompts, are being viewed as a panacea for these downstream conversational
+    tasks. However, traditional evaluation benchmarks rely solely on task metrics that don’t particularly measure
+    gaps related to semantic understanding. Thus, we propose an intent semantic toolkit that gives a more holistic
+    view of intent embedding models by considering three tasks– (1) intent classification, (2) intent clustering,
+    and (3) a novel triplet task. The triplet task gauges the model’s understanding of two semantic concepts paramount
+    in real-world conversational systems– negation and implicature. We observe that current embedding models fare
+    poorly in sema
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - InstructorEmbedding
+    - absl-py
+    - allennlp
+    - bert-score
+    - boto3
+    - cached-path
+    - evaluate
+    - nltk
+    - numpy
+    - openai
+    - pyinflect
+    - pytorch-metric-learning
+    - regex
+    - rouge-score
+    - sacrebleu
+    - sentence-transformers
+    - spacy
+    - textacy
+    - torch
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: doc/conf.py, IntentSemanticEncoder/build_toolkit/brain_storm_scenarios.py,
+    IntentSemanticEncoder/build_toolkit/calc_gpt4_acc.py, IntentSemanticEncoder/build_toolkit/generate_implicature.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/aws-intent-detect-neg-implicature-dataset/blob/main/README.md
+  path: README.md
+  blob_sha: 723c9d9c74e7cfce7eac4a00621a2d903c1c2cd3
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 3a61562c61acc15acd7c81367d8b83756190085c
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: cead64994361116496c5261b26e1da959ddc4742
+  retrieved: true
+- type: manifest
+  path: IntentSemanticEncoder/requirements.txt
+  blob_sha: 345e56856e9b954a056ebb24dff2d5e082f5a800
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 411935
+    Shell: 198521
+- type: Git tree
+  status: captured
+  sha: c3d726022a45c4a9472c4a778e02c8a2a3b869c5
+  truncated: false
+- type: source_file
+  path: doc/conf.py
+  blob_sha: 4eb2c0c270c0417d7a77d62c2575cd08b4cb76ec
+  retrieved: true
+- type: source_file
+  path: IntentSemanticEncoder/build_toolkit/brain_storm_scenarios.py
+  blob_sha: 63c9da73fcee6af2d3261269c4e5c31c1d46b889
+  retrieved: true
+- type: source_file
+  path: IntentSemanticEncoder/build_toolkit/calc_gpt4_acc.py
+  blob_sha: 3cb78bdae8bc263b51ee2cf10e549f31f2015d32
+  retrieved: true
+- type: source_file
+  path: IntentSemanticEncoder/build_toolkit/generate_implicature.py
+  blob_sha: 2c9dc9c84ff2df386cd0a571dd0dc445ac805b75
+  retrieved: true

@@ -1,0 +1,152 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:49:55+00:00'
+evidence_fingerprint: 437766e1ce7faa0943913ca0a6af197e6cb0aebae3a9b80d7c381d294a59a56c
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Agent365-devTools
+  repository_id: 1089991391
+  url: https://github.com/microsoft/Agent365-devTools
+  description: The Microsoft Agent 365 DevTools CLI is a command-line interface tool designed to streamline the
+    development, deployment, and management of Microsoft Agent 365 applications.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T17:05:29Z'
+  stars: 61
+  readme_url: https://github.com/microsoft/Agent365-devTools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 80b43f1b6b8b0bda142c7420a8afba64ed608ec3
+  manifest_paths:
+  - autoTriage/requirements.txt
+  source_files_inspected:
+  - src/Microsoft.Agents.A365.DevTools.Cli/Commands/CleanupCommand.cs
+  - src/Microsoft.Agents.A365.DevTools.Cli/Commands/CreateInstanceCommand.cs
+  - src/Microsoft.Agents.A365.DevTools.Cli/Commands/DevelopCommand.cs
+  - src/Microsoft.Agents.A365.DevTools.Cli/Commands/DevelopMcpCommand.cs
+  repository_tree:
+    status: captured
+    sha: 4dbf4bd2f870c48021029aa6949daa21522f7339
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **Note:** > Use the information in this README to contribute to this open-source project. To learn
+    about using this CLI in your projects, refer to the Microsoft Agent 365 CLI documentation.'
+  why_used: The Microsoft Agent 365 DevTools CLI is a command-line interface tool designed to streamline the development,
+    deployment, and management of Microsoft Agent 365 applications.
+  core_features:
+  - name: '**develop**: Manage MCP tool servers for agent development'
+    description: '**develop**: Manage MCP tool servers for agent development'
+    evidence:
+    - README.md#Features
+  - name: '**develop-mcp**: Manage MCP servers in Dataverse environments, register external MCP servers, grant agent
+      identities access to them, and evaluate MCP tool schem'
+    description: '**develop-mcp**: Manage MCP servers in Dataverse environments, register external MCP servers,
+      grant agent identities access to them, and evaluate MCP tool schema quality'
+    evidence:
+    - README.md#Features
+  - name: '**setup**: Register your agent blueprint and configure permissions in Microsoft Entra ID'
+    description: '**setup**: Register your agent blueprint and configure permissions in Microsoft Entra ID'
+    evidence:
+    - README.md#Features
+  - name: '**publish**: Update agent manifest IDs and package the manifest for upload to the Microsoft 365 Admin
+      Center. After uploading, hire your agent through Teams to '
+    description: '**publish**: Update agent manifest IDs and package the manifest for upload to the Microsoft 365
+      Admin Center. After uploading, hire your agent through Teams to complete onboarding.'
+    evidence:
+    - README.md#Features
+  - name: '**logs**: Export redacted CLI diagnostic logs safe to share with Microsoft support'
+    description: '**logs**: Export redacted CLI diagnostic logs safe to share with Microsoft support'
+    evidence:
+    - README.md#Features
+  - name: '**query-entra**: Query Microsoft Entra ID for agent information (scopes, permissions, consent status)'
+    description: '**query-entra**: Query Microsoft Entra ID for agent information (scopes, permissions, consent
+      status)'
+    evidence:
+    - README.md#Features
+  - name: '**cleanup**: Clean up ALL resources (blueprint, instance, other Azure resources)'
+    description: '**cleanup**: Clean up ALL resources (blueprint, instance, other Azure resources)'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Python
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - PyGithub
+    - PyYAML
+    - aiohttp
+    - azure-devops
+    - fastapi
+    - httpx
+    - openai
+    - pytest
+    - pytest-asyncio
+    - python-dotenv
+    - requests
+    - uvicorn
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Microsoft.Agents.A365.DevTools.Cli/Commands/CleanupCommand.cs,
+    src/Microsoft.Agents.A365.DevTools.Cli/Commands/CreateInstanceCommand.cs, src/Microsoft.Agents.A365.DevTools.Cli/Commands/DevelopCommand.cs,
+    src/Microsoft.Agents.A365.DevTools.Cli/Commands/DevelopMcpCommand.cs'
+  setup_and_usage:
+  - 'Update an existing installation: dotnet tool update --global Microsoft.Agents.A365.DevTools.Cli'
+  - 'Update an existing installation: To try v3 before its stable release, include preview versions with --prerelease:'
+  - 'Update an existing installation: dotnet tool update --global Microsoft.Agents.A365.DevTools.Cli --prerelease'
+  - 'Update an existing installation: Run a365 --version to confirm the installed version.'
+  - 'Update an existing installation: > **Upgrading from 2.x to v3?** Install the .NET 10 SDK first. CLI v3 doesn''t
+    start on a machine that only has .NET 8 or .NET 9. See CHANGELOG.md for the changes.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Agent365-devTools/blob/main/README.md
+  path: README.md
+  blob_sha: 80b43f1b6b8b0bda142c7420a8afba64ed608ec3
+  retrieved: true
+- type: manifest
+  path: autoTriage/requirements.txt
+  blob_sha: d0f4a47a3dd5bfc91f2b6c89b2125343e76e170a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 4863414
+    PowerShell: 1287425
+    Python: 465205
+    HTML: 35915
+    Shell: 4811
+- type: Git tree
+  status: captured
+  sha: 4dbf4bd2f870c48021029aa6949daa21522f7339
+  truncated: false
+- type: source_file
+  path: src/Microsoft.Agents.A365.DevTools.Cli/Commands/CleanupCommand.cs
+  blob_sha: 303562a0ccdec9374f052cc0d869608d9f7fe0a0
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Agents.A365.DevTools.Cli/Commands/CreateInstanceCommand.cs
+  blob_sha: a6034c501f0ff416ddfceab0d0bd45ff703b3268
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Agents.A365.DevTools.Cli/Commands/DevelopCommand.cs
+  blob_sha: ec07e440d6ea134994c1aa7ad8a316ad6ec746bd
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Agents.A365.DevTools.Cli/Commands/DevelopMcpCommand.cs
+  blob_sha: de0d6b7fead381f2a27f056c17bfd2cd54779faa
+  retrieved: true

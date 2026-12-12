@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:02:03+00:00'
+evidence_fingerprint: 57b74de54285f6598423d764138b42707dec057e598b0cc967c87d9a68564891
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/dbt-sap-hana-cloud
+  repository_id: 895456173
+  url: https://github.com/SAP-samples/dbt-sap-hana-cloud
+  description: dbt-sap-hana-cloud
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-28T07:12:11Z'
+  stars: 8
+  readme_url: https://github.com/SAP-samples/dbt-sap-hana-cloud/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 58f9e1dbb79fc31b49ca4ce7484161efb9daceb2
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - dbt/adapters/saphanacloud/__init__.py
+  - dbt/adapters/saphanacloud/__version__.py
+  - dbt/adapters/saphanacloud/column.py
+  - dbt/adapters/saphanacloud/connection_helper.py
+  repository_tree:
+    status: captured
+    sha: 3b44f7e480286c2c850ce1090d1611ab6b267653
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The DBT SAP HANA Cloud Adapter allows seamless integration of dbt with SAP HANA Cloud, enabling data
+    transformation, modeling, and orchestration.
+  why_used: dbt-sap-hana-cloud
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - dbt-adapters
+    - dbt-common
+    - dbt-core
+    - hdbcli
+    - python
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dbt/adapters/saphanacloud/__init__.py,
+    dbt/adapters/saphanacloud/__version__.py, dbt/adapters/saphanacloud/column.py, dbt/adapters/saphanacloud/connection_helper.py'
+  setup_and_usage:
+  - 'Download and Installation: **Step 1.** Install dbt-sap-hana-cloud adapter'
+  - 'Download and Installation: 1. Clone the dbt-sap-hana-cloud repositroy'
+  - 'Download and Installation: 2. Navigate to the cloned repository'
+  - 'Download and Installation: > cd /path/to/dbt-sap-hana-cloud'
+  - 'Download and Installation: 3. for installation use the below command'
+  - 'Download and Installation: **Step 2.** Create a dbt project'
+  - 'Download and Installation: - Initialize a New dbt Project in a different location'
+  - 'Download and Installation: choose dbt-saphanacloud from the list and add the fields asked after the selection'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/dbt-sap-hana-cloud/blob/main/README.md
+  path: README.md
+  blob_sha: 58f9e1dbb79fc31b49ca4ce7484161efb9daceb2
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 940156d43b0984043f8204fae5a11a64b91229bb
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 87f59ad857abf85f63912b207ff26d721a0346cc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 149369
+- type: Git tree
+  status: captured
+  sha: 3b44f7e480286c2c850ce1090d1611ab6b267653
+  truncated: false
+- type: source_file
+  path: dbt/adapters/saphanacloud/__init__.py
+  blob_sha: b70b15fa11c7ddde65f121bd34fb9cee5b9b6c0e
+  retrieved: true
+- type: source_file
+  path: dbt/adapters/saphanacloud/__version__.py
+  blob_sha: 11a716ec1fe4f36653675acca024c79bd97102d3
+  retrieved: true
+- type: source_file
+  path: dbt/adapters/saphanacloud/column.py
+  blob_sha: bafa7463ffb656f24db184a17374a73ea976bd06
+  retrieved: true
+- type: source_file
+  path: dbt/adapters/saphanacloud/connection_helper.py
+  blob_sha: 7d191a0119ad23cea14736e1868b1a7c65ef2913
+  retrieved: true

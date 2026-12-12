@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:06:14+00:00'
+evidence_fingerprint: 510dea319f3518cb698ecd8f7f857722cb776a816480fb6be0abc10ed1ccea97
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-managed-blockchain-client-templates
+  repository_id: 169644569
+  url: https://github.com/awslabs/amazon-managed-blockchain-client-templates
+  description: AWS CloudFormation templates to provision Amazon EC2 instances and install and configure clients
+    for use with blockchain frameworks in Amazon Managed Blockchain
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-12-17T18:52:12Z'
+  stars: 45
+  readme_url: https://github.com/awslabs/amazon-managed-blockchain-client-templates/blob/master/README.md
+  readme_path: README.md
+  readme_sha: cd51fcb4a899d9161663ca9c43135d373770c7ed
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: b295adc919eb0d0e2bb4fea2f6194c4d18054713
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Amazon Managed Blockchain Client Templates enables developers to easily launch client hosts on Amazon
+    EC2 to interact with blockchain networks created by Amazon Managed Blockchain . Each template is an AWS CloudFormation
+    template that provisions an Amazon EC2 instance and installs and configures client software to work with you
+    Amazon Managed Blockchain resources.
+  why_used: AWS CloudFormation templates to provision Amazon EC2 instances and install and configure clients for
+    use with blockchain frameworks in Amazon Managed Blockchain
+  core_features:
+  - name: Allows you to select the instance type used for your client host
+    description: Allows you to select the instance type used for your client host
+    evidence:
+    - README.md#Features
+  - name: Configures the client software with endpoint information your provide for your Amazon Managed Blockchain
+      resources
+    description: Configures the client software with endpoint information your provide for your Amazon Managed Blockchain
+      resources
+    evidence:
+    - README.md#Features
+  - name: Configures TLS encryption for the client
+    description: Configures TLS encryption for the client
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Getting Started: Before creating your client host, you will need to create several resources:'
+  - 'Getting Started: * The Amazon VPC and subnet, Amazon EC2 key pair, Amazon EC2 security group, and an IAM instance
+    profile for the Amazon EC2 instance provisioned.'
+  - 'Getting Started: * The Amazon VPC subnet for the Amazon EC2 instance must have connectivity to the internet,
+    because it will download required libraries from the internet.'
+  - 'Getting Started: * An Amazon Managed Blockchain network with a peer node to provide the endpoint information
+    for the client configuration.'
+  - 'Getting Started: Load and run the AWS CloudFormation template in your account.'
+  - 'Getting Started: SSH to the newly created instance to use the client and interact with you Amazon Managed Blockchain
+    resources.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-managed-blockchain-client-templates/blob/master/README.md
+  path: README.md
+  blob_sha: cd51fcb4a899d9161663ca9c43135d373770c7ed
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: b295adc919eb0d0e2bb4fea2f6194c4d18054713
+  truncated: false

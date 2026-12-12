@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-04T23:36:07+00:00
+- Captured: 2026-12-12T02:39:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 2
 - Last updated: 2026-04-02T02:44:38Z
-- Last pushed: 2026-02-19T21:32:47Z
+- Last pushed: 2026-12-02T01:03:10Z
 - Topics: ai, aiml, amazon, amazon-bedrock, amazon-bedrock-knowledge-bases, aws, bedrock, dotnet, dotnet-core, fraud-detection, ml, polly
 
 ## Required manual review

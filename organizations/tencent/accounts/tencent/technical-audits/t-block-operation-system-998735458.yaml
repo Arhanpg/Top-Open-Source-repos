@@ -1,0 +1,254 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:53:48+00:00'
+evidence_fingerprint: 469ebd45d1139159ffade8b13362a6d8054eb739dfb9e5cdc3ff4fe978f576d4
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/T-Block-Operation-System
+  repository_id: 998735458
+  url: https://github.com/Tencent/T-Block-Operation-System
+  description: null
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-21T07:43:32Z'
+  stars: 29
+  readme_url: https://github.com/Tencent/T-Block-Operation-System/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6076dc9c12af8f2fff3e3340c00d509bd0dd1825
+  manifest_paths:
+  - Dockerfile
+  - agent/go.mod
+  - alarm-compute/go.mod
+  - alarm-manage/go.mod
+  - alarm-server/go.mod
+  - cgi/go.mod
+  source_files_inspected:
+  - web/src/feature/adaptor/menu-config/icons/index.ts
+  - web/src/feature/component/tedge-components/table-layout-context/base-curd/index.ts
+  - web/src/feature/component/tedge-components/table-layout-context/curd-form-modal/index.ts
+  - web/src/feature/component/tedge-components/table-layout-context/pagination/index.ts
+  repository_tree:
+    status: captured
+    sha: 00caf4f20b08c015dd93602e69503443ffb11c10
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: TBOS是腾讯自研的机房动环监控系统，采用微服务架构设计，包含边缘采集、数据处理、告警计算、配置管理等多个核心模块，支持大规模机房的统一监控管理。
+  why_used: TBOS是腾讯自研的机房动环监控系统，采用微服务架构设计，包含边缘采集、数据处理、告警计算、配置管理等多个核心模块，支持大规模机房的统一监控管理。
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Vue
+    - JavaScript
+    - TypeScript
+    - CSS
+    - Shell
+    - HTML
+    - SCSS
+    - Dockerfile
+    - GLSL
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/BurntSushi/toml
+    - github.com/IBM/sarama
+    - github.com/RussellLuo/timingwheel
+    - github.com/Workiva/go-datastructures
+    - github.com/andybalholm/brotli
+    - github.com/avast/retry-go
+    - github.com/bytedance/gopkg
+    - github.com/bytedance/sonic
+    - github.com/bytedance/sonic/loader
+    - github.com/cespare/xxhash
+    - github.com/cespare/xxhash/v2
+    - github.com/cloudwego/base64x
+    - github.com/davecgh/go-spew
+    - github.com/dgryski/go-rendezvous
+    - github.com/eapache/go-resiliency
+    - github.com/eapache/go-xerial-snappy
+    - github.com/eapache/queue
+    - github.com/expr-lang/expr
+    - github.com/frankban/quicktest
+    - github.com/fsnotify/fsnotify
+    - github.com/gabriel-vasile/mimetype
+    - github.com/gin-contrib/sse
+    - github.com/gin-gonic/gin
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-playground/assert/v2
+    - github.com/go-playground/form/v4
+    - github.com/go-playground/locales
+    - github.com/go-playground/universal-translator
+    - github.com/go-playground/validator/v10
+    - github.com/goburrow/modbus
+    - github.com/goburrow/serial
+    - github.com/goccy/go-json
+    - github.com/goccy/go-yaml
+    - github.com/gofrs/uuid
+    - github.com/golang-jwt/jwt
+    - github.com/golang/mock
+    - github.com/golang/protobuf
+    - github.com/golang/snappy
+    - github.com/google/btree
+    - github.com/google/flatbuffers
+    - github.com/google/go-cmp
+    - github.com/google/uuid
+    - github.com/gopcua/opcua
+    - github.com/gorilla/websocket
+    - github.com/gosnmp/gosnmp
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-multierror
+    - github.com/hashicorp/go-uuid
+    - github.com/imdario/mergo
+    - github.com/jcmturner/aescts/v2
+    - github.com/jcmturner/dnsutils/v2
+    - github.com/jcmturner/gofork
+    - github.com/jcmturner/gokrb5/v8
+    - github.com/jcmturner/rpc/v2
+    - github.com/jinzhu/inflection
+    - github.com/jinzhu/now
+    - github.com/json-iterator/go
+    - github.com/klauspost/compress
+    - github.com/klauspost/cpuid/v2
+    - github.com/kr/pretty
+    - github.com/kr/text
+    - github.com/leodido/go-urn
+    - github.com/lestrrat-go/strftime
+    - github.com/mattn/go-isatty
+    - github.com/mitchellh/mapstructure
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/mohae/deepcopy
+    - github.com/panjf2000/ants/v2
+    - github.com/pelletier/go-toml/v2
+    - github.com/peterbourgon/diskv/v3
+    - github.com/pierrec/lz4/v4
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/quic-go/qpack
+    - github.com/quic-go/quic-go
+    - github.com/rcrowley/go-metrics
+    - github.com/redis/go-redis/v9
+    - github.com/richardlehane/mscfb
+    - github.com/richardlehane/msoleps
+    - github.com/robfig/cron
+    - github.com/robfig/cron/v3
+    - github.com/rogpeppe/fastuuid
+    - github.com/rogpeppe/go-internal
+    - github.com/samber/lo
+    - github.com/segmentio/kafka-go
+    - github.com/shabbyrobe/xmlwriter
+    - github.com/spf13/cast
+    - github.com/stretchr/testify
+    - github.com/tealeg/xlsx/v3
+    - github.com/tiendc/go-deepcopy
+    - github.com/twitchyliquid64/golang-asm
+    - github.com/ugorji/go/codec
+    - github.com/valyala/bytebufferpool
+    - github.com/valyala/fasthttp
+    - github.com/xdg-go/pbkdf2
+    - github.com/xdg-go/scram
+    - github.com/xdg-go/stringprep
+    - github.com/xuri/efp
+    - github.com/xuri/excelize/v2
+    - github.com/xuri/nfp
+    - go.bug.st/serial
+    - go.mongodb.org/mongo-driver/v2
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/trace
+    - go.uber.org/atomic
+    - go.uber.org/automaxprocs
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - golang.org/x/arch
+    - golang.org/x/crypto
+    - golang.org/x/exp
+    - golang.org/x/net
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - gonum.org/v1/gonum
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: web/src/feature/adaptor/menu-config/icons/index.ts,
+    web/src/feature/component/tedge-components/table-layout-context/base-curd/index.ts, web/src/feature/component/tedge-components/table-layout-context/curd-form-modal/index.ts,
+    web/src/feature/component/tedge-components/table-layout-context/pagination/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/T-Block-Operation-System/blob/master/README.md
+  path: README.md
+  blob_sha: 6076dc9c12af8f2fff3e3340c00d509bd0dd1825
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: f970cf6e8cdf96fc7f3e1af2b59ca01d9975807f
+  retrieved: true
+- type: manifest
+  path: agent/go.mod
+  blob_sha: c7f163e2f77968f897bdba80d9f36f7e1d7bcec1
+  retrieved: true
+- type: manifest
+  path: alarm-compute/go.mod
+  blob_sha: 4c7b9b7f43acbe0fa7af271af97c1325bdfbbac3
+  retrieved: true
+- type: manifest
+  path: alarm-manage/go.mod
+  blob_sha: bbc0790be4a5ac77597483bc7516e9dd4c3e021b
+  retrieved: true
+- type: manifest
+  path: alarm-server/go.mod
+  blob_sha: e9a4813c69f4d1e93902fd6032d64ab54960482b
+  retrieved: true
+- type: manifest
+  path: cgi/go.mod
+  blob_sha: 93d520871653b088e7719ca58d59c7b12dd40069
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 3357888
+    Vue: 1434798
+    JavaScript: 1022087
+    TypeScript: 267433
+    CSS: 149089
+    Shell: 36571
+    HTML: 26338
+    SCSS: 18957
+    Dockerfile: 1683
+    GLSL: 1152
+- type: Git tree
+  status: captured
+  sha: 00caf4f20b08c015dd93602e69503443ffb11c10
+  truncated: false
+- type: source_file
+  path: web/src/feature/adaptor/menu-config/icons/index.ts
+  blob_sha: 740e95e685f6c7d6ef96804e8ef34182b488bd3a
+  retrieved: true
+- type: source_file
+  path: web/src/feature/component/tedge-components/table-layout-context/base-curd/index.ts
+  blob_sha: accf9be15e9b071f79acc75c9fec2ca5bd7884ba
+  retrieved: true
+- type: source_file
+  path: web/src/feature/component/tedge-components/table-layout-context/curd-form-modal/index.ts
+  blob_sha: 2b2231573ebeec6f60f7ac79b7a7727514711926
+  retrieved: true
+- type: source_file
+  path: web/src/feature/component/tedge-components/table-layout-context/pagination/index.ts
+  blob_sha: d94b762c756882ff616b7168f69969c2e56c9972
+  retrieved: true

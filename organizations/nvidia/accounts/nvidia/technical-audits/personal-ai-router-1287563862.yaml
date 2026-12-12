@@ -1,0 +1,201 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:04:24+00:00'
+evidence_fingerprint: a1bd89e383bdaba56a3fcbb0ad9b1d92836cab4e10a913f6f493f89c5b14f4be
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Personal-AI-Router
+  repository_id: 1287563862
+  url: https://github.com/NVIDIA/Personal-AI-Router
+  description: Router that virtually distributes inference across connected devices in the home.
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T19:14:41Z'
+  stars: 1824
+  readme_url: https://github.com/NVIDIA/Personal-AI-Router/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 0419fc971892037d76486d6c8e56b78de3b51b90
+  manifest_paths:
+  - Makefile
+  - desktop/package.json
+  - scripts/collectlogs/go.mod
+  - scripts/inference-dispatcher/go.mod
+  - services/eap-noob/go.mod
+  - services/nvpair-cluster-manager/go.mod
+  source_files_inspected:
+  - desktop/src/electron/connector/index.ts
+  - desktop/src/electron/index.ts
+  - desktop/src/electron/ipc/index.ts
+  - desktop/src/electron/updater/index.ts
+  repository_tree:
+    status: captured
+    sha: e304f4724f5baad8308665b3b435661a0523a49a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier:
+    Apache-2.0 -->'
+  why_used: Router that virtually distributes inference across connected devices in the home.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - TypeScript
+    - CSS
+    - JavaScript
+    - Python
+    - Shell
+    - NSIS
+    - Swift
+    - PowerShell
+    - Batchfile
+    - Makefile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@electron-toolkit/eslint-config-prettier'
+    - '@electron-toolkit/eslint-config-ts'
+    - '@electron-toolkit/tsconfig'
+    - '@electron-toolkit/utils'
+    - '@fiahfy/icns'
+    - '@nvidia/foundations-react-core'
+    - '@tailwindcss/postcss'
+    - '@tailwindcss/vite'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - '@vitest/coverage-v8'
+    - axios
+    - eapnoob
+    - electron
+    - electron-builder
+    - electron-log
+    - electron-updater
+    - electron-vite
+    - eslint
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - eslint-plugin-react-refresh
+    - github.com/Microsoft/go-winio
+    - github.com/cenkalti/backoff
+    - github.com/grandcat/zeroconf
+    - github.com/miekg/dns
+    - github.com/stretchr/testify
+    - go.yaml.in/yaml/v3
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/tools
+    - jsdom
+    - knip
+    - license-checker-rseidelsohn
+    - lucide-react
+    - nvpair-shared
+    - overlayscrollbars
+    - overlayscrollbars-react
+    - postcss
+    - prettier
+    - react
+    - react-dom
+    - react-flip-toolkit
+    - tailwindcss
+    - tsx
+    - typescript
+    - vite
+    - vitest
+    - zustand
+    build_and_package_tools:
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: desktop/src/electron/connector/index.ts,
+    desktop/src/electron/index.ts, desktop/src/electron/ipc/index.ts, desktop/src/electron/updater/index.ts'
+  setup_and_usage:
+  - 'Quick start: Download a released build and use the desktop application. That is the path we'
+  - 'Quick start: recommend and the one the rest of this guide assumes. Building from source and'
+  - 'Quick start: the terminal interface both exist for good reasons — changing PAIR, and machines'
+  - 'Quick start: with no desktop — but neither is the ordinary way in. Those are covered in'
+  - 'Quick start: Building and running PAIR from source and'
+  limitations:
+  - 'Platform support: - [ ] Full support for Windows ARM64 systems.'
+  - 'Platform support: - [ ] DGX Station support.'
+  - 'Security: PAIR includes local HTTP endpoints, LAN discovery, a PIN-based trust bootstrap,'
+  - 'Security: and cluster networking. Read SECURITY.md before deploying it on'
+  - 'Security: an untrusted or shared network. Do not report vulnerabilities in a public issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Personal-AI-Router/blob/develop/README.md
+  path: README.md
+  blob_sha: 0419fc971892037d76486d6c8e56b78de3b51b90
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 496354b3417db4427cc703d6914d73555ce92cfe
+  retrieved: true
+- type: manifest
+  path: desktop/package.json
+  blob_sha: 308c232c87219872a1f3cce07d70a6b17f40d633
+  retrieved: true
+- type: manifest
+  path: scripts/collectlogs/go.mod
+  blob_sha: f57cf8d84688e07f3359b146eacadb5f1917f4ec
+  retrieved: true
+- type: manifest
+  path: scripts/inference-dispatcher/go.mod
+  blob_sha: 114c726b2b52d1dec239bf0a1048802fc20bc5aa
+  retrieved: true
+- type: manifest
+  path: services/eap-noob/go.mod
+  blob_sha: a626aa6873c0c79c57a24de5602c3891ff955a16
+  retrieved: true
+- type: manifest
+  path: services/nvpair-cluster-manager/go.mod
+  blob_sha: 313597df3f95da46f3c24d108c78defdfa045e6d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 6659080
+    TypeScript: 1941550
+    CSS: 382523
+    JavaScript: 69682
+    Python: 63234
+    Shell: 50885
+    NSIS: 48220
+    Swift: 27796
+    PowerShell: 16906
+    Batchfile: 15130
+    Makefile: 6366
+    HTML: 1287
+- type: Git tree
+  status: captured
+  sha: e304f4724f5baad8308665b3b435661a0523a49a
+  truncated: false
+- type: source_file
+  path: desktop/src/electron/connector/index.ts
+  blob_sha: c35d991f63706e51a31e4acbb8fe9e838b6aa151
+  retrieved: true
+- type: source_file
+  path: desktop/src/electron/index.ts
+  blob_sha: bc1eb4dc77557615993da97ff97d32f5ae974ffd
+  retrieved: true
+- type: source_file
+  path: desktop/src/electron/ipc/index.ts
+  blob_sha: 5eb693a0ebd992787c202cd50d877243c36b7512
+  retrieved: true
+- type: source_file
+  path: desktop/src/electron/updater/index.ts
+  blob_sha: f207211389f8b0275b12f4f439dc0e29c604bf7f
+  retrieved: true

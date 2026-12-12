@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:03:47+00:00'
+evidence_fingerprint: ca6d3f3a13f7d40d30e6cc898c669a479d4a14469586c84b5464014ebb9e3479
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-llbuild2
+  repository_id: 265292941
+  url: https://github.com/apple/swift-llbuild2
+  description: A fresh take on a low-level build system API.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-02T21:59:48Z'
+  stars: 306
+  readme_url: https://github.com/apple/swift-llbuild2/blob/main/README.md
+  readme_path: README.md
+  readme_sha: faaf7fee2984fe596eb38aa886fdf6c361a9bfb4
+  manifest_paths:
+  - Makefile
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - Package.swift
+  - Sources/FXAsyncSupport/AsyncProcess/ChunkSequence.swift
+  - Sources/FXAsyncSupport/AsyncProcess/EOFSequence.swift
+  - Sources/FXAsyncSupport/AsyncProcess/FileContentStream.swift
+  repository_tree:
+    status: captured
+    sha: e930c490f96e70f75214a1b4c9756ddd58182dd8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**llbuild2** is an experimental, Swift native, fully async, NIO futures-based low level build system.
+    Started as the **cevobuild** experiment in **llbuild**, this repository aims to continue that exploration.'
+  why_used: A fresh take on a low-level build system API.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - C
+    - Makefile
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/FXAsyncSupport/AsyncProcess/ChunkSequence.swift,
+    Sources/FXAsyncSupport/AsyncProcess/EOFSequence.swift, Sources/FXAsyncSupport/AsyncProcess/FileContentStream.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-llbuild2/blob/main/README.md
+  path: README.md
+  blob_sha: faaf7fee2984fe596eb38aa886fdf6c361a9bfb4
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: cf65fe8e3ce1150902d88fdb6c582cd66883a050
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 5196d6e4493ba24e26cdfd302705cba90fd76ada
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 925115
+    C: 152704
+    Makefile: 1842
+    Shell: 1214
+    Dockerfile: 129
+- type: Git tree
+  status: captured
+  sha: e930c490f96e70f75214a1b4c9756ddd58182dd8
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 1cbc1bcc00d3e57a03bef7bed433510a61b7ffd9
+  retrieved: true
+- type: source_file
+  path: Sources/FXAsyncSupport/AsyncProcess/ChunkSequence.swift
+  blob_sha: 872b0cce948e993e0dcb6fb35d93b20d2817afe4
+  retrieved: true
+- type: source_file
+  path: Sources/FXAsyncSupport/AsyncProcess/EOFSequence.swift
+  blob_sha: 7882f2ee40a3c655cbb50515e012ecf19037b27c
+  retrieved: true
+- type: source_file
+  path: Sources/FXAsyncSupport/AsyncProcess/FileContentStream.swift
+  blob_sha: 97edd25407fb3083846d9a8ccc86125ccbed159e
+  retrieved: true

@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:07:11+00:00'
+evidence_fingerprint: 8c7f1b86bbe2929917267a2d105ba0884a128e138f25f8cb801f0b86322461ee
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/PixelView
+  repository_id: 273047309
+  url: https://github.com/NVIDIA/PixelView
+  description: A compact and extensible image viewer
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-06-22T16:51:53Z'
+  stars: 11
+  readme_url: https://github.com/NVIDIA/PixelView/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e1d4bb31ea49b4d69735e96bef7447803cf3454c
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - PixelView/__main__.py
+  - PixelView/cli.py
+  - PixelView/utils/cli.py
+  - PixelView/__init__.py
+  repository_tree:
+    status: captured
+    sha: 356e9051d08a864caecfc15eac7be9466c75e126
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A compact and extensible image viewer
+  why_used: A compact and extensible image viewer
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: PixelView/__main__.py,
+    PixelView/cli.py, PixelView/utils/cli.py, PixelView/__init__.py'
+  setup_and_usage:
+  - 'Installation: * Install the requirements listed above'
+  - 'Installation: * Clone PixelView and install it'
+  - 'Installation: git clone https://github.com/NVIDIA/PixelView.git'
+  - 'Installation: > **Note:** In Windows you need to have the ''Scripts'' directory within your python installation
+    on your path if you want to invoke it just by ''PixelView''. Alternatively you can invoke it by ''python3 -m
+    PixelView'' as well.'
+  - 'Usage: PixelView supports PNG (24bit rgb and 32bit rgba) as well as its own format, which is simply a flat
+    rgb(a) 8bits per channel with a single line ascii header at the top.'
+  - 'Usage: The examples below use rgba format so that the earlier commands generate some single color images and
+    the commands later on, reads them. This is so that it is possible to copy and paste each command in order as
+    they are and see them work (except for the couple that have a syntax place holder, easily identifiable by the
+    " " symbols), to provide a sm'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/PixelView/blob/master/README.md
+  path: README.md
+  blob_sha: e1d4bb31ea49b4d69735e96bef7447803cf3454c
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: f56c6d6a90e48adcccb2ce866e0c785409a3a90c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 86390
+- type: Git tree
+  status: captured
+  sha: 356e9051d08a864caecfc15eac7be9466c75e126
+  truncated: false
+- type: source_file
+  path: PixelView/__main__.py
+  blob_sha: d74780cafac56350616b1530cb5abd4a6d5e8560
+  retrieved: true
+- type: source_file
+  path: PixelView/cli.py
+  blob_sha: cecbd126de656dad6714b2005bc6bd8ebd3ac138
+  retrieved: true
+- type: source_file
+  path: PixelView/utils/cli.py
+  blob_sha: c323a33cabdb4fdbc90eca38f77e28dc768f9e69
+  retrieved: true
+- type: source_file
+  path: PixelView/__init__.py
+  blob_sha: 2d0b06cf65b0fedad9bf9f7a652d9832d8a26c3c
+  retrieved: true

@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:58:36+00:00'
+evidence_fingerprint: 4128875e01e9776973e0c1ced27b07ed2503fb43d17511d0b13a05ddf840a6ec
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Agent365-python
+  repository_id: 1079038183
+  url: https://github.com/microsoft/Agent365-python
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-06T08:22:16Z'
+  stars: 43
+  readme_url: https://github.com/microsoft/Agent365-python/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6c3f6aa85ff906c33418b799069d4486aef3f0dc
+  manifest_paths:
+  - pyproject.toml
+  - setup.py
+  - versioning/pyproject.toml
+  - libraries/microsoft-agents-a365-notifications/pyproject.toml
+  - libraries/microsoft-agents-a365-notifications/setup.py
+  - libraries/microsoft-agents-a365-runtime/pyproject.toml
+  source_files_inspected:
+  - generate_dependency_diagram.py
+  - libraries/microsoft-agents-a365-notifications/build_backend_shim.py
+  - libraries/microsoft-agents-a365-notifications/microsoft_agents_a365/notifications/__init__.py
+  - libraries/microsoft-agents-a365-notifications/microsoft_agents_a365/notifications/agent_notification.py
+  repository_tree:
+    status: captured
+    sha: 9d86950f070aedb7c59107e1f4b244d6a7c61bfa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **Observability has moved.** This repository no longer builds or releases the Agent365 observability
+    packages. Use Microsoft OpenTelemetry Distro (microsoft-opentelemetry on PyPI). Existing consumers must follow
+    the **Observability migration guide**; this is not a drop-in replacement. Notifications, Runtime, and Tooling
+    remain here.'
+  why_used: '> **Observability has moved.** This repository no longer builds or releases the Agent365 observability
+    packages. Use Microsoft OpenTelemetry Distro (microsoft-opentelemetry on PyPI). Existing consumers must follow
+    the **Observability migration guide**; this is not a drop-in replacement. Notifications, Runtime, and Tooling
+    remain here.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - PyJWT
+    - microsoft-agents-activity
+    - microsoft-agents-hosting-core
+    - opentelemetry-api
+    - pydantic
+    - typing-extensions
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: generate_dependency_diagram.py,
+    libraries/microsoft-agents-a365-notifications/build_backend_shim.py, libraries/microsoft-agents-a365-notifications/microsoft_agents_a365/notifications/__init__.py,
+    libraries/microsoft-agents-a365-notifications/microsoft_agents_a365/notifications/agent_notification.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Agent365-python/blob/main/README.md
+  path: README.md
+  blob_sha: 6c3f6aa85ff906c33418b799069d4486aef3f0dc
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 7c68c49ee532e1ada0f46cbaa59a6f051c6dabd5
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 858013bf3943dad1374422602b59e85293e0d6c6
+  retrieved: true
+- type: manifest
+  path: versioning/pyproject.toml
+  blob_sha: 4fe34d37be6a7473172b9e2a3d9a1b53ff316664
+  retrieved: true
+- type: manifest
+  path: libraries/microsoft-agents-a365-notifications/pyproject.toml
+  blob_sha: 047206f3d7402e05b4941d52d41d42ccf8c31b56
+  retrieved: true
+- type: manifest
+  path: libraries/microsoft-agents-a365-notifications/setup.py
+  blob_sha: 8fa3ad8dead66519fa13a084c0b91e631dde33e7
+  retrieved: true
+- type: manifest
+  path: libraries/microsoft-agents-a365-runtime/pyproject.toml
+  blob_sha: e4b57957ea7b26afb05a64ca9453266cd0ade1ce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 649184
+    PowerShell: 387
+- type: Git tree
+  status: captured
+  sha: 9d86950f070aedb7c59107e1f4b244d6a7c61bfa
+  truncated: false
+- type: source_file
+  path: generate_dependency_diagram.py
+  blob_sha: 76083c31a5cfe944968f8e48bcd2b9d07cfd9e4c
+  retrieved: true
+- type: source_file
+  path: libraries/microsoft-agents-a365-notifications/build_backend_shim.py
+  blob_sha: ec04035596ac2fc2e77a1d6bc382ac6494d60116
+  retrieved: true
+- type: source_file
+  path: libraries/microsoft-agents-a365-notifications/microsoft_agents_a365/notifications/__init__.py
+  blob_sha: 6a0749b527d8d13c79e32b69fd561a2ccaa62ced
+  retrieved: true
+- type: source_file
+  path: libraries/microsoft-agents-a365-notifications/microsoft_agents_a365/notifications/agent_notification.py
+  blob_sha: 7266eb4843544b5cb8935cdd368a2ce8d3ebe9b9
+  retrieved: true

@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:01:08+00:00'
+evidence_fingerprint: 0d17cc4f2ee38a22a8e4d799a09602874783b76f614eb9ff5a9a6c3334acf4df
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-Extended-Zones
+  repository_id: 1157388458
+  url: https://github.com/Azure/Azure-Extended-Zones
+  description: The Azure Extended Zones public repository provides a discussion and community space for guidance
+    coupled with Azure best practices for organizations to define their Azure architecture
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T19:34:03Z'
+  stars: 0
+  readme_url: https://github.com/Azure/Azure-Extended-Zones/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c19c9fa71f40b566c3078248c67f5d2662b2a6de
+  manifest_paths: []
+  source_files_inspected:
+  - pricing-calculator/scripts/extract_catalog.py
+  - pricing-calculator/scripts/fetch_pricing_api.py
+  - pricing-calculator/scripts/hypothesis_test.py
+  - pricing-calculator/scripts/inline_catalog.py
+  repository_tree:
+    status: captured
+    sha: 393f6f4b904852d4286a2e7c188a129e5944e48d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is the community and collaboration space for **Azure Extended Zones**.
+  why_used: The Azure Extended Zones public repository provides a discussion and community space for guidance coupled
+    with Azure best practices for organizations to define their Azure architecture
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pricing-calculator/scripts/extract_catalog.py,
+    pricing-calculator/scripts/fetch_pricing_api.py, pricing-calculator/scripts/hypothesis_test.py, pricing-calculator/scripts/inline_catalog.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-Extended-Zones/blob/main/README.md
+  path: README.md
+  blob_sha: c19c9fa71f40b566c3078248c67f5d2662b2a6de
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 883582
+    Python: 51480
+    PowerShell: 2866
+- type: Git tree
+  status: captured
+  sha: 393f6f4b904852d4286a2e7c188a129e5944e48d
+  truncated: false
+- type: source_file
+  path: pricing-calculator/scripts/extract_catalog.py
+  blob_sha: d8180facf372edd18163bbec4ba5c22dda3eeb7b
+  retrieved: true
+- type: source_file
+  path: pricing-calculator/scripts/fetch_pricing_api.py
+  blob_sha: 282a0fcb0d995e0861818aba075d1c4b6fcda22a
+  retrieved: true
+- type: source_file
+  path: pricing-calculator/scripts/hypothesis_test.py
+  blob_sha: d1ba6dacdb9dbf96d14d4dbd91d99a1ba83601b6
+  retrieved: true
+- type: source_file
+  path: pricing-calculator/scripts/inline_catalog.py
+  blob_sha: 4a6018f00a67fa80e3cc09635d648736ec3a920c
+  retrieved: true

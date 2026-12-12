@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:11:03+00:00'
+evidence_fingerprint: b2fdd75a0504b9b80e6eeae9032020f3d7ab14590bd59837ff9014b0b8691017
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/dynamodb-import-export-tool
+  repository_id: 40615243
+  url: https://github.com/amazon-archives/dynamodb-import-export-tool
+  description: Exports DynamoDB items via parallel scan into a blocking queue, then consumes the queue and import
+    DynamoDB items into a replica table using asynchronous writes.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-07-30T22:13:07Z'
+  stars: 88
+  readme_url: https://github.com/amazon-archives/dynamodb-import-export-tool/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a4fb28320749eedcc824e5a88b443a1206fab973
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/dynamodb/bootstrap/AbstractLogConsumer.java
+  - src/main/java/com/amazonaws/dynamodb/bootstrap/AbstractLogProvider.java
+  - src/main/java/com/amazonaws/dynamodb/bootstrap/AttributeValueMixIn.java
+  - src/main/java/com/amazonaws/dynamodb/bootstrap/BlockingQueueConsumer.java
+  repository_tree:
+    status: captured
+    sha: f7d24ca7809f827359124fbb7ec6948274704f07
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The DynamoDB Import Export Tool is designed to perform parallel scans on the source table, store scan
+    results in a queue, then consume the queue by writing the items asynchronously to a destination table.
+  why_used: Exports DynamoDB items via parallel scan into a blocking queue, then consumes the queue and import DynamoDB
+    items into a replica table using asynchronous writes.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-java-sdk-dynamodb
+    - commons-logging
+    - dynamodb-import-export-tool
+    - easymock
+    - guava
+    - jcommander
+    - log4j
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-shade-plugin
+    - powermock-api-easymock
+    - powermock-module-junit4
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/dynamodb/bootstrap/AbstractLogConsumer.java,
+    src/main/java/com/amazonaws/dynamodb/bootstrap/AbstractLogProvider.java, src/main/java/com/amazonaws/dynamodb/bootstrap/AttributeValueMixIn.java,
+    src/main/java/com/amazonaws/dynamodb/bootstrap/BlockingQueueConsumer.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/dynamodb-import-export-tool/blob/master/README.md
+  path: README.md
+  blob_sha: a4fb28320749eedcc824e5a88b443a1206fab973
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 2ea6f4dd409c34d860dd645d7008ff6df72eac61
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 71345
+- type: Git tree
+  status: captured
+  sha: f7d24ca7809f827359124fbb7ec6948274704f07
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/dynamodb/bootstrap/AbstractLogConsumer.java
+  blob_sha: 6038b84960e45e413868b9373687d7e05b374fe3
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/dynamodb/bootstrap/AbstractLogProvider.java
+  blob_sha: c07a7d36b8a57a689c42c5133de73670d2da9118
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/dynamodb/bootstrap/AttributeValueMixIn.java
+  blob_sha: 56c2b16789ec35500141f920630a78d333453a17
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/dynamodb/bootstrap/BlockingQueueConsumer.java
+  blob_sha: fe3ac57681de49cdc8197cdefac29a675b2edd3c
+  retrieved: true

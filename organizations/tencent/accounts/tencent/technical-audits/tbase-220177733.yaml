@@ -1,0 +1,158 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:02:20+00:00'
+evidence_fingerprint: cc26918248354f2a046ef739562aa8f4c1dc9b0cd22bdce00c6dc46a5886e57b
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/TBase
+  repository_id: 220177733
+  url: https://github.com/Tencent/TBase
+  description: TBase is an enterprise-level distributed HTAP database. Through a single database cluster to provide
+    users with highly consistent distributed database services and high-performance data warehouse services, a set
+    of integrated enterprise-level solutions is formed.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-07T12:59:19Z'
+  stars: 1442
+  readme_url: https://github.com/Tencent/TBase/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ea80ec3092cff63601e8c8f1ec183616bd474492
+  manifest_paths:
+  - Makefile
+  - config/Makefile
+  - contrib/Makefile
+  - doc/Makefile
+  - src/Makefile
+  - contrib/adminpack/Makefile
+  source_files_inspected:
+  - src/backend/main/main.c
+  - src/backend/access/brin/brin.c
+  - src/backend/access/brin/brin_inclusion.c
+  - src/backend/access/brin/brin_minmax.c
+  repository_tree:
+    status: captured
+    sha: fc89fc37bd4d69a19dc5bf060b4b378eb7a63853
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ___
+  why_used: TBase is an enterprise-level distributed HTAP database. Through a single database cluster to provide
+    users with highly consistent distributed database services and high-performance data warehouse services, a set
+    of integrated enterprise-level solutions is formed.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - PLpgSQL
+    - Perl
+    - Yacc
+    - Makefile
+    - Lex
+    - Shell
+    - Ruby
+    - Python
+    - M4
+    - PLSQL
+    - Roff
+    - Batchfile
+    - XS
+    - Emacs Lisp
+    - DTrace
+    - Assembly
+    - sed
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/backend/main/main.c,
+    src/backend/access/brin/brin.c, src/backend/access/brin/brin_inclusion.c, src/backend/access/brin/brin_minmax.c'
+  setup_and_usage:
+  - 'Installation: Use PGXC\_CTL tool to build a cluster, for example: a cluster with a global transaction management
+    node (GTM), a coordinator(COORDINATOR) and two data nodes (DATANODE).'
+  - 'Usage: $ psql -h ${CoordinateNode_IP} -p ${CoordinateNode_PORT} -U ${pgxcOwner} -d postgres'
+  - 'Usage: postgres=# create default node group default_group with (dn001,dn002);'
+  - 'Usage: postgres=# create sharding group to group default_group;'
+  - 'Usage: CREATE SHARDING GROUP'
+  - 'Usage: postgres=# create table foo(id bigint, str text) distribute by shard(id);'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/TBase/blob/master/README.md
+  path: README.md
+  blob_sha: ea80ec3092cff63601e8c8f1ec183616bd474492
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 6e4bbbf7bb8188deb892927ea26135adcc2dde0d
+  retrieved: true
+- type: manifest
+  path: config/Makefile
+  blob_sha: 67e7998f5564886b0849510102332a8d5695e6a5
+  retrieved: true
+- type: manifest
+  path: contrib/Makefile
+  blob_sha: 14745884bee2df987d59a888dda63d4c404fd9ea
+  retrieved: true
+- type: manifest
+  path: doc/Makefile
+  blob_sha: aee3cc09654d792944c8ecffc308e626ce88e886
+  retrieved: true
+- type: manifest
+  path: src/Makefile
+  blob_sha: 79cfeeb7102c6efd1d48ba35afdc158ecb96a9bd
+  retrieved: true
+- type: manifest
+  path: contrib/adminpack/Makefile
+  blob_sha: f065f84bfb1114ca4685520293a6be75d71539fa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 53374298
+    PLpgSQL: 2194716
+    Perl: 859984
+    Yacc: 646039
+    Makefile: 327913
+    Lex: 208082
+    Shell: 166075
+    Ruby: 130558
+    Python: 115958
+    M4: 93402
+    PLSQL: 79429
+    Roff: 30385
+    Batchfile: 10341
+    XS: 6988
+    Emacs Lisp: 3488
+    DTrace: 3435
+    Assembly: 3265
+    sed: 1231
+- type: Git tree
+  status: captured
+  sha: fc89fc37bd4d69a19dc5bf060b4b378eb7a63853
+  truncated: false
+- type: source_file
+  path: src/backend/main/main.c
+  blob_sha: 679afb3129620f6aa54b0fe01c2549ca574f2787
+  retrieved: true
+- type: source_file
+  path: src/backend/access/brin/brin.c
+  blob_sha: 2086e67ab3c4f2aa23eca9d81086fda8adee3372
+  retrieved: true
+- type: source_file
+  path: src/backend/access/brin/brin_inclusion.c
+  blob_sha: a9436bf2f3a30949c372489a7e95ee863893202d
+  retrieved: true
+- type: source_file
+  path: src/backend/access/brin/brin_minmax.c
+  blob_sha: 10e635ee05a48b89715210866cfc941a7546c42b
+  retrieved: true

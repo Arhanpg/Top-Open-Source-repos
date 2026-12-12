@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:50:51+00:00'
+evidence_fingerprint: 8826c08b689d6c5928ef223ff7f74fde4fe391a982c3b57e79cf43ecf7b1d90a
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/StableToken
+  repository_id: 1156771432
+  url: https://github.com/Tencent/StableToken
+  description: '[ICLR 2026] StableToken: A state-of-the-art noise-robust semantic speech tokenizer featuring Voting-LFQ
+    for resilient SpeechLLMs.'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-27T12:43:20Z'
+  stars: 35
+  readme_url: https://github.com/Tencent/StableToken/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 857c49a3507a229c78f7472910e18ad722e08251
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/cosyvoice/bin/inference.py
+  - src/cosyvoice/bin/train.py
+  repository_tree:
+    status: captured
+    sha: 812aa5955b784f6e463f1e319bf81a572a077551
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '&nbsp; &nbsp;'
+  why_used: '[ICLR 2026] StableToken: A state-of-the-art noise-robust semantic speech tokenizer featuring Voting-LFQ
+    for resilient SpeechLLMs.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - HyperPyYAML
+    - conformer
+    - datasets
+    - diffusers
+    - gdown
+    - hydra-core
+    - jiwer
+    - librosa
+    - lightning
+    - matplotlib
+    - numpy
+    - omegaconf
+    - pyarrow
+    - rich
+    - ruamel-yaml
+    - scipy
+    - soundfile
+    - torch
+    - torchaudio
+    - transformers
+    - wget
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cosyvoice/__init__.py,
+    src/cosyvoice/bin/inference.py, src/cosyvoice/bin/train.py, src/cosyvoice/cli/__init__.py'
+  setup_and_usage:
+  - 'Installation: git clone --recursive https://github.com/Tencent/StableToken.git'
+  - 'Installation: cd StableToken && pip install -r requirements.txt'
+  - 'Installation: Detailed Installation Guide Using Conda (Click to expand)'
+  - 'Installation: 1. **Clone the repository with submodules**:'
+  - 'Installation: git clone --recursive https://github.com/Tencent/StableToken.git'
+  - 'Installation: If you have already cloned without --recursive:'
+  - 'Installation: 2. **Create a conda environment**:'
+  - 'Installation: conda create -n stabletoken python=3.10.13 -y'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/StableToken/blob/main/README.md
+  path: README.md
+  blob_sha: 857c49a3507a229c78f7472910e18ad722e08251
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: bb43b7b2f8cbadcc2f634c6a9588344c3ee611b0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 594185
+- type: Git tree
+  status: captured
+  sha: 812aa5955b784f6e463f1e319bf81a572a077551
+  truncated: false
+- type: source_file
+  path: src/cosyvoice/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/cosyvoice/bin/inference.py
+  blob_sha: 6b777fa1cba925f9786db60b7efa15dcd189adeb
+  retrieved: true
+- type: source_file
+  path: src/cosyvoice/bin/train.py
+  blob_sha: 2f4c9fee8415823f26ae7d11a3b81ee24b6f31ea
+  retrieved: true
+- type: source_file
+  path: src/cosyvoice/cli/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

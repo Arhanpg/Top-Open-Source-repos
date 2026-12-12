@@ -1,0 +1,165 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:05:20+00:00'
+evidence_fingerprint: 2bf3031bfdf508a7da41d5f0a46a0793eed5d9c18b5a6884375427824d930471
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-java-vm-runtime
+  repository_id: 25889832
+  url: https://github.com/GoogleCloudPlatform/appengine-java-vm-runtime
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-06-28T12:56:07Z'
+  stars: 68
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-java-vm-runtime/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c20e2ec1634ac532ebfe290347fb9e93f72c1130
+  manifest_paths:
+  - pom.xml
+  - appengine-java-logging/pom.xml
+  - appengine-jetty-managed-runtime/pom.xml
+  - appengine-managed-runtime/pom.xml
+  - gke-debian-openjdk/pom.xml
+  - gke-jetty/pom.xml
+  source_files_inspected:
+  - appengine-java-logging/src/main/java/com/google/apphosting/logging/JsonFormatter.java
+  - appengine-java-logging/src/main/java/com/google/apphosting/logging/LogContext.java
+  - appengine-jetty-managed-runtime/src/main/docker/jetty_run.sh
+  - appengine-jetty-managed-runtime/src/main/java/com/google/apphosting/runtime/jetty9/SaveSessionFilter.java
+  repository_tree:
+    status: captured
+    sha: a3aeab4af70948e95d6bf4277d2ddd05404f0af9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'We''ve moved! ===================== Note that the maintenance of OpenJDK and the Jetty Docker images
+    has moved to new GitHub repositories:'
+  why_used: 'We''ve moved! ===================== Note that the maintenance of OpenJDK and the Jetty Docker images
+    has moved to new GitHub repositories:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - AMPL
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - apache-jsp
+    - appengine-api-1.0-sdk
+    - appengine-api-stubs
+    - appengine-java-logging
+    - appengine-java-vm-runtime
+    - appengine-jetty-managed-runtime
+    - appengine-managed-runtime
+    - appengine-testing
+    - commons-codec
+    - commons-httpclient
+    - commons-logging
+    - docker-maven-plugin
+    - easymock
+    - free-port-finder
+    - gke-debian-openjdk
+    - gke-jetty
+    - gson
+    - hamcrest-core
+    - httpclient
+    - httpcore
+    - javaee-web-api
+    - jetty-distribution
+    - jetty-quickstart
+    - jetty-security
+    - jetty-webapp
+    - junit
+    - maven-antrun-plugin
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-deploy-plugin
+    - maven-enforcer-plugin
+    - maven-gpg-plugin
+    - maven-install-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-release-plugin
+    - maven-resources-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-all
+    - mockito-core
+    - testwebapp
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: appengine-java-logging/src/main/java/com/google/apphosting/logging/JsonFormatter.java,
+    appengine-java-logging/src/main/java/com/google/apphosting/logging/LogContext.java, appengine-jetty-managed-runtime/src/main/docker/jetty_run.sh,
+    appengine-jetty-managed-runtime/src/main/java/com/google/apphosting/runtime/jetty9/SaveSessionFilter.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-java-vm-runtime/blob/master/README.md
+  path: README.md
+  blob_sha: c20e2ec1634ac532ebfe290347fb9e93f72c1130
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: b8325011722e756c38409b9654c028ff57c600d3
+  retrieved: true
+- type: manifest
+  path: appengine-java-logging/pom.xml
+  blob_sha: a2899a053cf2f3eded0129be262ee0dd6a59b1a0
+  retrieved: true
+- type: manifest
+  path: appengine-jetty-managed-runtime/pom.xml
+  blob_sha: e9119a8a89fc42b7046c038b546513fe8ff4c139
+  retrieved: true
+- type: manifest
+  path: appengine-managed-runtime/pom.xml
+  blob_sha: c922b730188e677f50741daacb07a55218269448
+  retrieved: true
+- type: manifest
+  path: gke-debian-openjdk/pom.xml
+  blob_sha: bf4a0f6917833caff14071ce7b0c5a4e8b23e2ff
+  retrieved: true
+- type: manifest
+  path: gke-jetty/pom.xml
+  blob_sha: d0080780dcf72d658d52d9f54662833b35a1c5f9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 798466
+    Shell: 3806
+    AMPL: 1815
+    HTML: 102
+- type: Git tree
+  status: captured
+  sha: a3aeab4af70948e95d6bf4277d2ddd05404f0af9
+  truncated: false
+- type: source_file
+  path: appengine-java-logging/src/main/java/com/google/apphosting/logging/JsonFormatter.java
+  blob_sha: 9fec754a5f5f40652f5a5a6ae8a667a60618af67
+  retrieved: true
+- type: source_file
+  path: appengine-java-logging/src/main/java/com/google/apphosting/logging/LogContext.java
+  blob_sha: 97a687ca2c55c6dca127b0ae903f0a6d4b6a444c
+  retrieved: true
+- type: source_file
+  path: appengine-jetty-managed-runtime/src/main/docker/jetty_run.sh
+  blob_sha: 98bd76aa2454cb85b4297370dfba1e2bfff5c59b
+  retrieved: true
+- type: source_file
+  path: appengine-jetty-managed-runtime/src/main/java/com/google/apphosting/runtime/jetty9/SaveSessionFilter.java
+  blob_sha: 42618f07db37e9a249a2d21b2d8630a12288a2bd
+  retrieved: true

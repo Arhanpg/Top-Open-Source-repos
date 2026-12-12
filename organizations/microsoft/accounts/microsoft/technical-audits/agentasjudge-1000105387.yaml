@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:01:23+00:00'
+evidence_fingerprint: 589de1be567d1b0a876feb2b4e55dc58c686741a04a343c824816508296c36fd
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AgentAsJudge
+  repository_id: 1000105387
+  url: https://github.com/microsoft/AgentAsJudge
+  description: An agentic evaluation framework
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-11T17:24:24Z'
+  stars: 24
+  readme_url: https://github.com/microsoft/AgentAsJudge/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 551a7f295b008d63ab4c324cf528bc6901195913
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  - agent_llm_evaluation/agent_llm_evaluation/inner_monologue.py
+  - agent_llm_evaluation/agent_llm_evaluation/monologue_qulaity_metric.py
+  - agent_llm_evaluation/agent_llm_evaluation/plot_results.py
+  repository_tree:
+    status: captured
+    sha: e441769b1c818ba047cce39deb134cb93bcb7410
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project evaluates the agentic quality of text samples using a multi-agent reasoning pipeline. It
+    leverages Azure OpenAI services and a set of predefined prompts to assess the quality of content on a scale
+    of 1 to 5, providing constructive feedback and scoring.
+  why_used: An agentic evaluation framework
+  core_features:
+  - name: '**Multi-Agent Evaluation**: Includes discussion, criticism, and ranking agents to evaluate text samples.'
+    description: '**Multi-Agent Evaluation**: Includes discussion, criticism, and ranking agents to evaluate text
+      samples.'
+    evidence:
+    - README.md#Features Offered
+  - name: '**Customizable Prompts**: Prompts for agents can be tailored to specific evaluation needs.'
+    description: '**Customizable Prompts**: Prompts for agents can be tailored to specific evaluation needs.'
+    evidence:
+    - README.md#Features Offered
+  - name: '**Scoring and Feedback**: Provides a score (1–10) and detailed feedback for each sample.'
+    description: '**Scoring and Feedback**: Provides a score (1–10) and detailed feedback for each sample.'
+    evidence:
+    - README.md#Features Offered
+  - name: '**Azure Integration**: Utilizes Azure OpenAI services for model inference.'
+    description: '**Azure Integration**: Utilizes Azure OpenAI services for model inference.'
+    evidence:
+    - README.md#Features Offered
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - PyJWT
+    - annotated-types
+    - anyio
+    - autogen-agentchat
+    - autogen-core
+    - autogen-ext
+    - azure-core
+    - azure-identity
+    - certifi
+    - cffi
+    - charset-normalizer
+    - colorama
+    - cryptography
+    - distro
+    - h11
+    - httpcore
+    - httpx
+    - idna
+    - importlib_metadata
+    - jiter
+    - jsonref
+    - load-dotenv
+    - msal
+    - msal-extensions
+    - openai
+    - opentelemetry-api
+    - pillow
+    - protobuf
+    - pycparser
+    - pydantic
+    - pydantic_core
+    - python-dotenv
+    - regex
+    - requests
+    - six
+    - sniffio
+    - tiktoken
+    - tqdm
+    - typing-inspection
+    - typing_extensions
+    - urllib3
+    - zipp
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, agent_llm_evaluation/agent_llm_evaluation/inner_monologue.py,
+    agent_llm_evaluation/agent_llm_evaluation/monologue_qulaity_metric.py, agent_llm_evaluation/agent_llm_evaluation/plot_results.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AgentAsJudge/blob/main/README.md
+  path: README.md
+  blob_sha: 551a7f295b008d63ab4c324cf528bc6901195913
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 9d763da6e38d0df49090e4c0cc2b25600de76415
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 20671
+- type: Git tree
+  status: captured
+  sha: e441769b1c818ba047cce39deb134cb93bcb7410
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 4d0a4a993a25af485e5d19c7e7bf7200d7985669
+  retrieved: true
+- type: source_file
+  path: agent_llm_evaluation/agent_llm_evaluation/inner_monologue.py
+  blob_sha: 3f05825df423317819fe83c260e042207f946e92
+  retrieved: true
+- type: source_file
+  path: agent_llm_evaluation/agent_llm_evaluation/monologue_qulaity_metric.py
+  blob_sha: 9d37560c8e9ee7e876131c803ec881ad942df860
+  retrieved: true
+- type: source_file
+  path: agent_llm_evaluation/agent_llm_evaluation/plot_results.py
+  blob_sha: 9dda32736cc46944c60954be54694680f27becb3
+  retrieved: true

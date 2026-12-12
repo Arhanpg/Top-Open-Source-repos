@@ -1,0 +1,193 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:48:27+00:00'
+evidence_fingerprint: faafe937d1eed2289837f4b2fc43d24e4684d089ec00c084083b5c5b4ea4433c
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/avgen-eval-toolkit
+  repository_id: 708256530
+  url: https://github.com/amazon-science/avgen-eval-toolkit
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-05T18:29:50Z'
+  stars: 20
+  readme_url: https://github.com/amazon-science/avgen-eval-toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f05ed803f8ef4922c52e034e1448174ba2b62432
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - PEAVS/av_features_extraction/main.py
+  - audio_metrics/clap_score.py
+  - audio_metrics/fad.py
+  repository_tree:
+    status: captured
+    sha: 3450baf7b63b585262c7e7a0b9dea4f19b790dd5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Paper: Perceptual Evaluation of Audio-Visual Synchrony Grounded in Viewers'' Opinion Scores'
+  why_used: 'Paper: Perceptual Evaluation of Audio-Visual Synchrony Grounded in Viewers'' Opinion Scores'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Brotli
+    - GitPython
+    - Pillow
+    - PySocks
+    - PyWavelets
+    - PyYAML
+    - Pygments
+    - Wave
+    - appdirs
+    - asttokens
+    - audioread
+    - backcall
+    - braceexpand
+    - certifi
+    - cffi
+    - charset-normalizer
+    - click
+    - contourpy
+    - cupy-cuda11x
+    - cycler
+    - decorator
+    - docker-pycreds
+    - executing
+    - fastrlock
+    - ffmpeg-progress-yield
+    - ffmpeg-python
+    - ffmpeg-quality-metrics
+    - filelock
+    - fonttools
+    - fsspec
+    - ftfy
+    - future
+    - gitdb
+    - h5py
+    - huggingface-hub
+    - idna
+    - imageio
+    - imageio-ffmpeg
+    - importlib-metadata
+    - importlib-resources
+    - ipdb
+    - ipython
+    - jedi
+    - joblib
+    - kiwisolver
+    - laion-clap
+    - lazy_loader
+    - librosa
+    - lightning-utilities
+    - llvmlite
+    - lpips
+    - matplotlib
+    - matplotlib-inline
+    - moviepy
+    - msgpack
+    - networkx
+    - numba
+    - numpy
+    - omegaconf
+    - opencv-python
+    - packaging
+    - pandas
+    - parso
+    - pathtools
+    - pesq
+    - pexpect
+    - pickleshare
+    - pooch
+    - proglog
+    - progressbar
+    - prompt-toolkit
+    - protobuf
+    - psutil
+    - ptyprocess
+    - pure-eval
+    - pycparser
+    - pyparsing
+    - pystoi
+    - python-dateutil
+    - pytz
+    - regex
+    - requests
+    - resampy
+    - safetensors
+    - scikit-image
+    - scikit-learn
+    - scipy
+    - sentry-sdk
+    - setproctitle
+    - six
+    - smmap
+    - soundfile
+    - soxr
+    - ssr-eval
+    - stack-data
+    - threadpoolctl
+    - tifffile
+    - tokenizers
+    - tomli
+    - torch
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: PEAVS/av_features_extraction/main.py,
+    audio_metrics/__init__.py, audio_metrics/clap_score.py, audio_metrics/fad.py'
+  setup_and_usage:
+  - 'Getting Started: 2. **Run the script**:'
+  - 'Getting Started: python3 [YOUR SCRIPT NAME].py --input_path [PATH_TO_MEDIA_FOLDER] --dest_path [PATH_TO_DESTINATION_FOLDER]
+    --media_type [TYPE_OF_MEDIA] [OTHER_OPTIONS]'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/avgen-eval-toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: f05ed803f8ef4922c52e034e1448174ba2b62432
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: b8871b3ac702f5eb37840a5a9db02c669bad7aaf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 360029
+    Shell: 1893
+- type: Git tree
+  status: captured
+  sha: 3450baf7b63b585262c7e7a0b9dea4f19b790dd5
+  truncated: false
+- type: source_file
+  path: PEAVS/av_features_extraction/main.py
+  blob_sha: cdbe0b7467e2ed89aa52f72b4b85d52b1d40caf4
+  retrieved: true
+- type: source_file
+  path: audio_metrics/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: audio_metrics/clap_score.py
+  blob_sha: 498c53932f34e231dddd721202343c7bdc3c3a34
+  retrieved: true
+- type: source_file
+  path: audio_metrics/fad.py
+  blob_sha: 532ee5614791d9626db1466cc772301a8af71381
+  retrieved: true

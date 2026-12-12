@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:50:59+00:00'
+evidence_fingerprint: dc570e1e128ff2c76418cffbc73fe0599bf95d22e550c353c9e406c6c80c1a35
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/aegis_cipher
+  repository_id: 384468836
+  url: https://github.com/google/aegis_cipher
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-14T10:07:22Z'
+  stars: 24
+  readme_url: https://github.com/google/aegis_cipher/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 515507991b423f48b8f63299bd3a57cfd559dc3c
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected:
+  - aegis128L.cc
+  - aegis128L.h
+  - aegis128L_benchmark.cc
+  - aegis128L_test.cc
+  repository_tree:
+    status: captured
+    sha: ebfedca25ea6b68d8ffaf9310eaa257a69ee2cc5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'AEGIS is an AEAD cipher family as specified in [AEGIS: A Fast Authenticated Encryption Algorithm](http://competitions.cr.yp.to/round1/aegisv1.pdf).'
+  why_used: 'AEGIS is an AEAD cipher family as specified in [AEGIS: A Fast Authenticated Encryption Algorithm](http://competitions.cr.yp.to/round1/aegisv1.pdf).'
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aegis128L.cc, aegis128L.h,
+    aegis128L_benchmark.cc, aegis128L_test.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/aegis_cipher/blob/master/README.md
+  path: README.md
+  blob_sha: 515507991b423f48b8f63299bd3a57cfd559dc3c
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 98756b792c84c9ceb197cc11a9b83087af148ac0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 55222
+    CMake: 1441
+    C: 886
+- type: Git tree
+  status: captured
+  sha: ebfedca25ea6b68d8ffaf9310eaa257a69ee2cc5
+  truncated: false
+- type: source_file
+  path: aegis128L.cc
+  blob_sha: f708f41e4cec27aee51dc899b53713d22b5ef991
+  retrieved: true
+- type: source_file
+  path: aegis128L.h
+  blob_sha: 183a3f7be52149099f2031177971c6d39f4e1699
+  retrieved: true
+- type: source_file
+  path: aegis128L_benchmark.cc
+  blob_sha: cb7a4091dd2ee449ada4faae918405684e4e0ac7
+  retrieved: true
+- type: source_file
+  path: aegis128L_test.cc
+  blob_sha: 3ce3abe8df9e4954abb1fc34a9593d64cce1009b
+  retrieved: true

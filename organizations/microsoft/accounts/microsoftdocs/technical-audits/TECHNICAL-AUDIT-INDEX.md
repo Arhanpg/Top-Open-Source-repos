@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-11T11:37:01+00:00
+Updated: 2026-12-12T03:11:51+00:00
 
 ## Status counts
 
-- evidence_only: 146
+- evidence_only: 155
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -20,7 +20,16 @@ Updated: 2026-12-11T11:37:01+00:00
 | altspace-vr-350874977 | evidence_only | [altspace-vr-350874977.md](altspace-vr-350874977.md) | [altspace-vr-350874977.yaml](altspace-vr-350874977.yaml) |
 | anyscale-on-azure-docs-1260577842 | evidence_only | [anyscale-on-azure-docs-1260577842.md](anyscale-on-azure-docs-1260577842.md) | [anyscale-on-azure-docs-1260577842.yaml](anyscale-on-azure-docs-1260577842.yaml) |
 | aog-codesample-230393507 | evidence_only | [aog-codesample-230393507.md](aog-codesample-230393507.md) | [aog-codesample-230393507.yaml](aog-codesample-230393507.yaml) |
+| archive-template-206262891 | evidence_only | [archive-template-206262891.md](archive-template-206262891.md) | [archive-template-206262891.yaml](archive-template-206262891.yaml) |
+| ascii-animation-sample-592409081 | evidence_only | [ascii-animation-sample-592409081.md](ascii-animation-sample-592409081.md) | [ascii-animation-sample-592409081.yaml](ascii-animation-sample-592409081.yaml) |
+| aspire-docs-samples-778508004 | evidence_only | [aspire-docs-samples-778508004.md](aspire-docs-samples-778508004.md) | [aspire-docs-samples-778508004.yaml](aspire-docs-samples-778508004.yaml) |
 | atadocs-50697836 | evidence_only | [atadocs-50697836.md](atadocs-50697836.md) | [atadocs-50697836.yaml](atadocs-50697836.yaml) |
+| azure-cloud-services-files-83071807 | evidence_only | [azure-cloud-services-files-83071807.md](azure-cloud-services-files-83071807.md) | [azure-cloud-services-files-83071807.yaml](azure-cloud-services-files-83071807.yaml) |
+| azure-cognitive-services-js-284306595 | evidence_only | [azure-cognitive-services-js-284306595.md](azure-cognitive-services-js-284306595.md) | [azure-cognitive-services-js-284306595.yaml](azure-cognitive-services-js-284306595.yaml) |
+| azure-compute-docs-844223677 | evidence_only | [azure-compute-docs-844223677.md](azure-compute-docs-844223677.md) | [azure-compute-docs-844223677.yaml](azure-compute-docs-844223677.yaml) |
+| azure-dev-docs-199069788 | evidence_only | [azure-dev-docs-199069788.md](azure-dev-docs-199069788.md) | [azure-dev-docs-199069788.yaml](azure-dev-docs-199069788.yaml) |
+| azure-digitaltwins-rest-api-255699041 | evidence_only | [azure-digitaltwins-rest-api-255699041.md](azure-digitaltwins-rest-api-255699041.md) | [azure-digitaltwins-rest-api-255699041.yaml](azure-digitaltwins-rest-api-255699041.yaml) |
+| azure-docs-72685026 | evidence_only | [azure-docs-72685026.md](azure-docs-72685026.md) | [azure-docs-72685026.yaml](azure-docs-72685026.yaml) |
 | azure-machinelearning-datascience-84980193 | evidence_only | [azure-machinelearning-datascience-84980193.md](azure-machinelearning-datascience-84980193.md) | [azure-machinelearning-datascience-84980193.yaml](azure-machinelearning-datascience-84980193.yaml) |
 | azure-maya-mystery-challenge-1-257689547 | evidence_only | [azure-maya-mystery-challenge-1-257689547.md](azure-maya-mystery-challenge-1-257689547.md) | [azure-maya-mystery-challenge-1-257689547.yaml](azure-maya-mystery-challenge-1-257689547.yaml) |
 | azure-maya-mystery-challenge-2-281763715 | evidence_only | [azure-maya-mystery-challenge-2-281763715.md](azure-maya-mystery-challenge-2-281763715.md) | [azure-maya-mystery-challenge-2-281763715.yaml](azure-maya-mystery-challenge-2-281763715.yaml) |

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/amazon-cloudfront-secure-static-site](https://github.com/aws-samples/amazon-cloudfront-secure-static-site)
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws-samples/amazon-cloudfront-secure-static-site/blob/master/README.md)
-- README blob SHA: e76bcf112ed8110c2a569dc88f4b8e079e53e91c
-- README bytes captured: 11206
+- README blob SHA: 3b4b058924906fedbb1b3d61a1619a65d2d6d0b4
+- README bytes captured: 12682
 - README truncated at capture limit: False
 - Repository ID: 262669099
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T05:36:39+00:00
+- Captured: 2026-12-12T02:22:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,6 +36,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Solution details
 - S3 configuration
 - CloudFront configuration
+- Route 53 records
+- Access logging
 - ACM configuration
 - CloudFront Response Header Policy
 - Prerequisites
@@ -66,9 +68,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 2,711 |
+| JavaScript | 2,844 |
 | HTML | 1,480 |
-| Makefile | 1,024 |
+| Makefile | 1,007 |
 | CSS | 631 |
 
 ## Build and dependency manifest paths
@@ -87,9 +89,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 414
-- Forks at capture: 144
+- Forks at capture: 145
 - Last updated: 2026-11-22T05:13:17Z
-- Last pushed: 2025-12-12T12:37:23Z
+- Last pushed: 2026-12-02T11:18:44Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,0 +1,199 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:46:20+00:00'
+evidence_fingerprint: 7251476579b24800b967b65e72d1c94c5887e91450482818764557dd47589ab0
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-kinesis-video-streams-webrtc-sdk-c
+  repository_id: 204783139
+  url: https://github.com/awslabs/amazon-kinesis-video-streams-webrtc-sdk-c
+  description: Amazon Kinesis Video Streams Webrtc SDK is for developers to install and customize realtime communication
+    between devices and enable secure streaming of video, audio to Kinesis Video Streams.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T00:16:06Z'
+  stars: 1210
+  readme_url: https://github.com/awslabs/amazon-kinesis-video-streams-webrtc-sdk-c/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3d22ff123b8bea06c30a804848715b90d94c80e2
+  manifest_paths:
+  - CMakeLists.txt
+  - bench/CMakeLists.txt
+  - samples/CMakeLists.txt
+  - src/CMakeLists.txt
+  - tst/CMakeLists.txt
+  - scripts/profile-stats/requirements.txt
+  source_files_inspected:
+  - bench/main.cpp
+  - tst/main.cpp
+  - src/include/com/amazonaws/kinesis/video/webrtcclient/NullableDefs.h
+  - src/include/com/amazonaws/kinesis/video/webrtcclient/Stats.h
+  repository_tree:
+    status: captured
+    sha: 3fd000468039995630202e0d0dc4dc960a8416f5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Kinesis Video Streams C WebRTC SDK
+  why_used: Amazon Kinesis Video Streams Webrtc SDK is for developers to install and customize realtime communication
+    between devices and enable secure streaming of video, audio to Kinesis Video Streams.
+  core_features:
+  - name: Audio/Video Support
+    description: Audio/Video Support
+    evidence:
+    - README.md#Key Features
+  - name: G.711 PCM (A-law)
+    description: G.711 PCM (A-law)
+    evidence:
+    - README.md#Key Features
+  - name: G.711 PCM (µ-law)
+    description: G.711 PCM (µ-law)
+    evidence:
+    - README.md#Key Features
+  - name: Developer Controlled Media Pipeline
+    description: Developer Controlled Media Pipeline
+    evidence:
+    - README.md#Key Features
+  - name: Raw Media for Input/Output
+    description: Raw Media for Input/Output
+    evidence:
+    - README.md#Key Features
+  - name: Callbacks for Congestion Control, FIR and PLI (set on RtcRtpTransceiver)
+    description: Callbacks for Congestion Control, FIR and PLI (set on RtcRtpTransceiver)
+    evidence:
+    - README.md#Key Features
+  - name: STUN/TURN Support
+    description: STUN/TURN Support
+    evidence:
+    - README.md#Key Features
+  - name: Signaling Client Included
+    description: Signaling Client Included
+    evidence:
+    - README.md#Key Features
+  - name: KVS Provides STUN/TURN and Signaling Backend
+    description: KVS Provides STUN/TURN and Signaling Backend
+    evidence:
+    - README.md#Key Features
+  - name: Connect with Android/iOS/Web using pre-made samples
+    description: Connect with Android/iOS/Web using pre-made samples
+    evidence:
+    - README.md#Key Features
+  - name: Storage for WebRTC [NEW]
+    description: Storage for WebRTC [NEW]
+    evidence:
+    - README.md#Key Features
+  - name: Ingest media into a Kinesis Video Stream.
+    description: Ingest media into a Kinesis Video Stream.
+    evidence:
+    - README.md#Key Features
+  - name: Tested on Linux/MacOS
+    description: Tested on Linux/MacOS
+    evidence:
+    - README.md#Key Features
+  - name: Tested on x64, ARMv5
+    description: Tested on x64, ARMv5
+    evidence:
+    - README.md#Key Features
+  - name: Build system designed for pleasant cross-compilation
+    description: Build system designed for pleasant cross-compilation
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - CMake
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - tabulate
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bench/main.cpp, tst/main.cpp,
+    src/include/com/amazonaws/kinesis/video/webrtcclient/NullableDefs.h, src/include/com/amazonaws/kinesis/video/webrtcclient/Stats.h'
+  setup_and_usage:
+  - 'Tracing high memory and/or cpu usage: If you would like to specifically find the code path that causes high
+    memory and/or cpu usage, you need to recompile the SDK with this command:'
+  - 'Tracing high memory and/or cpu usage: cmake .. -DLINK_PROFILER=ON'
+  - 'Tracing high memory and/or cpu usage: The flag will link the SDK with gperftools profiler.'
+  limitations:
+  - 'Known issues:: Our GStreamer samples leverage MatroskaMux to receive media from its peer and save it to a file.
+    However, MatroskaMux is designed for scenarios where the media''s format remains constant throughout streaming.
+    When the media''s format changes mid-streaming (referred to as "caps changes"), MatroskaMux encounters limitations,
+    its behavior cannot be pred'
+  - 'Known issues:: matroskamux matroska-mux.c:1134:gst_matroska_mux_video_pad_setcaps: error: Caps changes are
+    not supported by Matroska'
+  - 'Known issues:: To address this issue, users need to adapt the pipeline to utilize components capable of managing
+    dynamic changes in media formats. This might involve integrating different muxers or customizing the pipeline
+    to handle caps changes effectively.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-kinesis-video-streams-webrtc-sdk-c/blob/main/README.md
+  path: README.md
+  blob_sha: 3d22ff123b8bea06c30a804848715b90d94c80e2
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: e473962398cfc2975e8be1a099b2deaddf085329
+  retrieved: true
+- type: manifest
+  path: bench/CMakeLists.txt
+  blob_sha: b74103d12e52be213015bde3fb77cff5d727b419
+  retrieved: true
+- type: manifest
+  path: samples/CMakeLists.txt
+  blob_sha: dc806c2f9d8e95bd15b0a71e0139a7b8262722c4
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: 8ac842d59a4a726a96e9008fd3331453da04561b
+  retrieved: true
+- type: manifest
+  path: tst/CMakeLists.txt
+  blob_sha: 6633fa9009d5ab85970a02e87d5ce3a55def9537
+  retrieved: true
+- type: manifest
+  path: scripts/profile-stats/requirements.txt
+  blob_sha: a00a1bbfbe410ca27f55fab4ca2ca76a847a8ffa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 1708741
+    C++: 1167807
+    CMake: 36425
+    Shell: 17789
+    Python: 3929
+- type: Git tree
+  status: captured
+  sha: 3fd000468039995630202e0d0dc4dc960a8416f5
+  truncated: false
+- type: source_file
+  path: bench/main.cpp
+  blob_sha: b97009e7b74a10675af700ca6fc3a30729a09fa8
+  retrieved: true
+- type: source_file
+  path: tst/main.cpp
+  blob_sha: 58f16314c3594310cad2f28d95a2f4b0e03d02fe
+  retrieved: true
+- type: source_file
+  path: src/include/com/amazonaws/kinesis/video/webrtcclient/NullableDefs.h
+  blob_sha: 4337287aafb079b843c6b4bfee5d9ebc7e522ceb
+  retrieved: true
+- type: source_file
+  path: src/include/com/amazonaws/kinesis/video/webrtcclient/Stats.h
+  blob_sha: bf47b8b0c2671799b642cf96c76b4fbcdd490588
+  retrieved: true

@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:50:27+00:00'
+evidence_fingerprint: ec6453bcbb6d254615b7cb02c90284db1121650427451fcc5b098355e95b8c38
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cs-actions
+  repository_id: 693010043
+  url: https://github.com/SAP/cs-actions
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-18T06:11:56Z'
+  stars: 2
+  readme_url: https://github.com/SAP/cs-actions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 101cc0e319f96f799c486f8c119434647e99a194
+  manifest_paths:
+  - get-highest-tag/Makefile
+  - get-highest-tag/package.json
+  source_files_inspected:
+  - get-highest-tag/src/index.js
+  - generate-release-notes-action/generate-release-notes.sh
+  repository_tree:
+    status: captured
+    sha: 3144a615b1e899dc1e11ed33b88ae94d8742a68c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains actions used by SAP Cloud Solutions (cs), i.e. by these repositories. The actions
+    in this repository are not intended for general use (outside the mentioned repositories).
+  why_used: This repository contains actions used by SAP Cloud Solutions (cs), i.e. by these repositories. The actions
+    in this repository are not intended for general use (outside the mentioned repositories).
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - JavaScript
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@actions/github'
+    - semver
+    - simple-git
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: get-highest-tag/src/index.js,
+    generate-release-notes-action/generate-release-notes.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cs-actions/blob/main/README.md
+  path: README.md
+  blob_sha: 101cc0e319f96f799c486f8c119434647e99a194
+  retrieved: true
+- type: manifest
+  path: get-highest-tag/Makefile
+  blob_sha: 5e0372278f88ebe2903893445f3f0b1c01b3ce50
+  retrieved: true
+- type: manifest
+  path: get-highest-tag/package.json
+  blob_sha: bf94a499561f75db0af5870b34bf917908f74fbd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 5373
+    JavaScript: 971
+    Makefile: 79
+- type: Git tree
+  status: captured
+  sha: 3144a615b1e899dc1e11ed33b88ae94d8742a68c
+  truncated: false
+- type: source_file
+  path: get-highest-tag/src/index.js
+  blob_sha: e4379f077d3d00140f9f8e7d0aae1430f8e89310
+  retrieved: true
+- type: source_file
+  path: generate-release-notes-action/generate-release-notes.sh
+  blob_sha: 9658c7affe996b2b0eff7c89896a27f54f6bb46d
+  retrieved: true

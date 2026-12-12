@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:48:35+00:00'
+evidence_fingerprint: 679635f9839fbd3ad9adcec68cd55dc526d2297b827d374378fc09cecf532d71
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-cloudtrail-processing-library
+  repository_id: 16625735
+  url: https://github.com/aws/aws-cloudtrail-processing-library
+  description: The AWS CloudTrail Processing Library helps Java developers to easily consume and process log files
+    from AWS CloudTrail.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-17T15:50:23Z'
+  stars: 96
+  readme_url: https://github.com/aws/aws-cloudtrail-processing-library/blob/master/README.rst
+  readme_path: README.rst
+  readme_sha: 8b83239a70fba974a67693fe4cbf9c75905bc650
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/services/cloudtrail/processinglibrary/AWSCloudTrailProcessingExecutor.java
+  - src/main/java/com/amazonaws/services/cloudtrail/processinglibrary/configuration/ClientConfiguration.java
+  - src/main/java/com/amazonaws/services/cloudtrail/processinglibrary/configuration/package-info.java
+  - src/main/java/com/amazonaws/services/cloudtrail/processinglibrary/configuration/ProcessingConfiguration.java
+  repository_tree:
+    status: captured
+    sha: 51bdeed369c75064cca01d87f9e8b957216f8b5c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '.. |library| replace:: AWS CloudTrail Processing Library .. |ct| replace:: AWS CloudTrail .. |sqs| replace::
+    Amazon SQS .. |s3| replace:: Amazon S3'
+  why_used: The AWS CloudTrail Processing Library helps Java developers to easily consume and process log files
+    from AWS CloudTrail.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - apache-client
+    - aws-cloudtrail-processing-library
+    - bom
+    - jackson-core
+    - jackson-databind
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - s3
+    - sqs
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/services/cloudtrail/processinglibrary/AWSCloudTrailProcessingExecutor.java,
+    src/main/java/com/amazonaws/services/cloudtrail/processinglibrary/configuration/ClientConfiguration.java, src/main/java/com/amazonaws/services/cloudtrail/processinglibrary/configuration/package-info.java,
+    src/main/java/com/amazonaws/services/cloudtrail/processinglibrary/configuration/ProcessingConfiguration.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-cloudtrail-processing-library/blob/master/README.rst
+  path: README.rst
+  blob_sha: 8b83239a70fba974a67693fe4cbf9c75905bc650
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: d04d2f41566fd27c20bc9de71bac4ffdcb743ea6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 323287
+- type: Git tree
+  status: captured
+  sha: 51bdeed369c75064cca01d87f9e8b957216f8b5c
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/services/cloudtrail/processinglibrary/AWSCloudTrailProcessingExecutor.java
+  blob_sha: 7e5548559f56aa957146d48d0729a3bde7f1979c
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/cloudtrail/processinglibrary/configuration/ClientConfiguration.java
+  blob_sha: f7ca2fd4f1719846fd0fddbcded95c4d4bbb8a5e
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/cloudtrail/processinglibrary/configuration/package-info.java
+  blob_sha: ffc1b32f3f3d7c7b35b73f46eea2b29ecb964e8b
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/cloudtrail/processinglibrary/configuration/ProcessingConfiguration.java
+  blob_sha: 21d7fdc22508a86b67911be42bc30bf268549775
+  retrieved: true

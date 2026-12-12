@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:07:20+00:00'
+evidence_fingerprint: 2f82e2e6809a006e1bbe1d20181607c9f6b1d3786243f9f5e561b3f5696c4868
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/velox-testing
+  repository_id: 1024489913
+  url: https://github.com/rapidsai/velox-testing
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T08:05:24Z'
+  stars: 13
+  readme_url: https://github.com/rapidsai/velox-testing/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ba64b4ad42b04219334c8f162314eef0abad8b7c
+  manifest_paths:
+  - pyproject.toml
+  - .devcontainer/Dockerfile
+  - benchmark_data_tools/requirements.txt
+  - benchmark_reporting_tools/requirements.txt
+  - template_rendering/requirements.txt
+  - presto/testing/requirements.txt
+  source_files_inspected:
+  - scripts/workflow_status/lib/ai.py
+  - scripts/workflow_status/lib/config.py
+  - scripts/workflow_status/lib/formatting.py
+  repository_tree:
+    status: captured
+    sha: e900faf41b29a2d450b37f5b97ead4a5fb8d3c81
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains infrastructure for Velox, Presto, and Spark Gluten functional and benchmark
+    testing. The scripts in this repository are intended to be usable by CI/CD systems, such as GitHub Actions,
+    as well as usable for local development and testing.
+  why_used: This repository contains infrastructure for Velox, Presto, and Spark Gluten functional and benchmark
+    testing. The scripts in this repository are intended to be usable by CI/CD systems, such as GitHub Actions,
+    as well as usable for local development and testing.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - Dockerfile
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - Pygments
+    - certifi
+    - charset-normalizer
+    - click
+    - duckdb
+    - httpx
+    - idna
+    - iniconfig
+    - packaging
+    - pandas
+    - pluggy
+    - presto-python-client
+    - psutil
+    - pyarrow
+    - pytest
+    - requests
+    - simple-term-menu
+    - six
+    - sqlglot
+    - urllib3
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/workflow_status/lib/__init__.py,
+    scripts/workflow_status/lib/ai.py, scripts/workflow_status/lib/config.py, scripts/workflow_status/lib/formatting.py'
+  setup_and_usage:
+  - 'sccache Usage: sccache has been integrated to significantly accelerate both Velox and Presto native builds
+    using remote S3 caching and optional distributed compilation. On cache hits, pre-compiled object files are downloaded
+    from S3 instead of recompiling, significantly speeding up builds across machines and repeat runs.'
+  - 'sccache Usage: The fork rapidsai/sccache is integrated and configured for use with the rapidsai GitHub organization.
+    The sccache scripts are located in scripts/sccache/ and shared by both Velox and Presto build pipelines.'
+  - 'Quick Start (Pre-built JAR): Alternatively, a pre-built static JAR file for CPU can be downloaded directly.
+    A convenience script is provided:'
+  - 'Quick Start (Pre-built JAR): cd velox-testing/spark_gluten/scripts'
+  - 'Quick Start (Pre-built JAR): ./download_gluten.sh # Downloads Gluten JAR to testing/spark-gluten-install/'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/velox-testing/blob/main/README.md
+  path: README.md
+  blob_sha: ba64b4ad42b04219334c8f162314eef0abad8b7c
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: c75c42c7b96172db4f8cc27373842073f2d5aa2d
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: a1926ee1bf799a34aab73432f46f86a2cc06e02a
+  retrieved: true
+- type: manifest
+  path: benchmark_data_tools/requirements.txt
+  blob_sha: c4e8f889396d4eb2750691cf9475bb22ce3d6f10
+  retrieved: true
+- type: manifest
+  path: benchmark_reporting_tools/requirements.txt
+  blob_sha: d4ed1efa4381207b07c39898de1d258b3ac3c967
+  retrieved: true
+- type: manifest
+  path: template_rendering/requirements.txt
+  blob_sha: ab427eee52587bf69b07fcb7fe491cd1e75bb162
+  retrieved: true
+- type: manifest
+  path: presto/testing/requirements.txt
+  blob_sha: 8803ecb21e72baf8fb83d09768e723cde57a8d39
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 440050
+    Python: 361593
+    Dockerfile: 32001
+    Jinja: 7967
+- type: Git tree
+  status: captured
+  sha: e900faf41b29a2d450b37f5b97ead4a5fb8d3c81
+  truncated: false
+- type: source_file
+  path: scripts/workflow_status/lib/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: scripts/workflow_status/lib/ai.py
+  blob_sha: a115a6e597fc4780eef6585bcb2eb7082a9753db
+  retrieved: true
+- type: source_file
+  path: scripts/workflow_status/lib/config.py
+  blob_sha: f327f286cfbf442ef0751ce8703a57d620e7d6fc
+  retrieved: true
+- type: source_file
+  path: scripts/workflow_status/lib/formatting.py
+  blob_sha: 66b20c2eb3e0534ca97793a466310f7d182373cd
+  retrieved: true

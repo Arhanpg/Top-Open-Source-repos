@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:47:16+00:00'
+evidence_fingerprint: a8c676de42cd4b1e7d67336c7a275041328df21087b6de506472e2c48e5c1204
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/OpenShell-Community
+  repository_id: 1169689728
+  url: https://github.com/NVIDIA/OpenShell-Community
+  description: OpenShell is the safe, private runtime for autonomous AI agents.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-23T21:23:14Z'
+  stars: 194
+  readme_url: https://github.com/NVIDIA/OpenShell-Community/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1dc681e12068c7553e87d958e6aca52b108e0df5
+  manifest_paths:
+  - sandboxes/base/Dockerfile
+  - sandboxes/droid/Dockerfile
+  - sandboxes/gemini/Dockerfile
+  - sandboxes/nvidia-gpu/Dockerfile
+  - sandboxes/ollama/Dockerfile
+  - sandboxes/pi/Dockerfile
+  source_files_inspected:
+  - sandboxes/ollama/entrypoint.sh
+  - sandboxes/ollama/update-ollama.sh
+  - scripts/check_license_headers.py
+  repository_tree:
+    status: captured
+    sha: ff69c1c41a9fdb68cd42ba3998fb3f945f72941f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > This repository is retired and will be archived. Its sandbox images, policies, > provider
+    profiles, and other artifacts are no longer maintained or supported. > Existing files remain available as historical
+    examples, but you should not > depend on this repository or its published images for new deployments.'
+  why_used: OpenShell is the safe, private runtime for autonomous AI agents.
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sandboxes/ollama/entrypoint.sh,
+    sandboxes/ollama/update-ollama.sh, scripts/check_license_headers.py'
+  setup_and_usage: []
+  limitations:
+  - 'License and security: Existing content remains available under the Apache 2.0 License.'
+  - 'License and security: Report security vulnerabilities through the current OpenShell'
+  - 'License and security: through a public issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/OpenShell-Community/blob/main/README.md
+  path: README.md
+  blob_sha: 1dc681e12068c7553e87d958e6aca52b108e0df5
+  retrieved: true
+- type: manifest
+  path: sandboxes/base/Dockerfile
+  blob_sha: 45698a8dd6786959e75ed4de6802aff9e9468cf7
+  retrieved: true
+- type: manifest
+  path: sandboxes/droid/Dockerfile
+  blob_sha: b40e16e5dff596da3e74d9eebaae78a46b5d3fe6
+  retrieved: true
+- type: manifest
+  path: sandboxes/gemini/Dockerfile
+  blob_sha: 0e22377083d42c3ef1d485f33f2ff55b3d63386d
+  retrieved: true
+- type: manifest
+  path: sandboxes/nvidia-gpu/Dockerfile
+  blob_sha: 4df8e0834ca2f2d2cb5dc4f178b674e551d72940
+  retrieved: true
+- type: manifest
+  path: sandboxes/ollama/Dockerfile
+  blob_sha: 312018286cedae0c4e33877b0f4738658702d08c
+  retrieved: true
+- type: manifest
+  path: sandboxes/pi/Dockerfile
+  blob_sha: 009652c2cf37d0086c4e1987ec5fcf2fbc3a1974
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 15302
+    Python: 7299
+    Shell: 3330
+- type: Git tree
+  status: captured
+  sha: ff69c1c41a9fdb68cd42ba3998fb3f945f72941f
+  truncated: false
+- type: source_file
+  path: sandboxes/ollama/entrypoint.sh
+  blob_sha: 611d8a86046fa0715f345a75c27f9162eb434316
+  retrieved: true
+- type: source_file
+  path: sandboxes/ollama/update-ollama.sh
+  blob_sha: 1588317cf2fcfc8a3facd467a6b0f2f0a2f36531
+  retrieved: true
+- type: source_file
+  path: scripts/check_license_headers.py
+  blob_sha: 7c19fcdaaee1788edd360390b41763f53d0ae4ba
+  retrieved: true

@@ -1,0 +1,138 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:11:20+00:00'
+evidence_fingerprint: 32821deaaf764370e537b9af71c60f52fdb19a644cc4e258d1952528ad7951e1
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-crypto-tools-commons
+  repository_id: 1242808783
+  url: https://github.com/aws/aws-crypto-tools-commons
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T00:33:19Z'
+  stars: 1
+  readme_url: https://github.com/aws/aws-crypto-tools-commons/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6fc2e1109dbbbf83c8eca48cc4abd1a2f1f54707
+  manifest_paths:
+  - dbesdk/test-server/Makefile
+  - esdk/test-server/Makefile
+  - mpl/test-server/Makefile
+  - primitives/test-server/Makefile
+  - test-server-common/orchestrator/build.gradle.kts
+  - test-server-common/tests-support/build.gradle.kts
+  source_files_inspected:
+  - esdk/test-server/cdk/lib/esdk-test-server-kms-stack.ts
+  - test-server-common/orchestrator/src/main/java/aws/cryptography/testserver/orchestrator/config/CommonsConfiguration.java
+  - test-server-common/orchestrator/src/main/java/aws/cryptography/testserver/orchestrator/config/CommonsConfigurationValidation.java
+  - test-server-common/orchestrator/src/main/java/aws/cryptography/testserver/orchestrator/config/ConfigurationEntry.java
+  repository_tree:
+    status: captured
+    sha: 4350d7d768c417baee5ce649a5a7666aabb219ad
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '📣 Note: This repository contains all common references used to build the following projects owned by
+    the @aws/aws-crypto-tools team.'
+  why_used: '📣 Note: This repository contains all common references used to build the following projects owned by
+    the @aws/aws-crypto-tools team.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - HTML
+    - JavaScript
+    - Smithy
+    - CSS
+    - Makefile
+    - Shell
+    - Python
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: esdk/test-server/cdk/lib/esdk-test-server-kms-stack.ts,
+    test-server-common/orchestrator/src/main/java/aws/cryptography/testserver/orchestrator/config/CommonsConfiguration.java,
+    test-server-common/orchestrator/src/main/java/aws/cryptography/testserver/orchestrator/config/CommonsConfigurationValidation.java,
+    test-server-common/orchestrator/src/main/java/aws/cryptography/testserver/orchestrator/config/ConfigurationEntry.java'
+  setup_and_usage: []
+  limitations:
+  - 'Security: If you discover a potential security issue in this project'
+  - 'Security: we ask that you notify AWS/Amazon Security via our'
+  - 'Security: vulnerability reporting page.'
+  - 'Security: Please **do not** create a public GitHub issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-crypto-tools-commons/blob/main/README.md
+  path: README.md
+  blob_sha: 6fc2e1109dbbbf83c8eca48cc4abd1a2f1f54707
+  retrieved: true
+- type: manifest
+  path: dbesdk/test-server/Makefile
+  blob_sha: 8fbf2b94ffd04e9e0d5e892aace7327cfddedada
+  retrieved: true
+- type: manifest
+  path: esdk/test-server/Makefile
+  blob_sha: b83f8f1cb0037ccb05a586b807fb125fbcda26bd
+  retrieved: true
+- type: manifest
+  path: mpl/test-server/Makefile
+  blob_sha: 0e8f31c6587a5d7d39b7226ad369486a7f0d3a97
+  retrieved: true
+- type: manifest
+  path: primitives/test-server/Makefile
+  blob_sha: ebda41850b412d2b4ae6725bca91d57edda9ed79
+  retrieved: true
+- type: manifest
+  path: test-server-common/orchestrator/build.gradle.kts
+  blob_sha: 87ee43a19e2755ea350a035703571978491dfe09
+  retrieved: true
+- type: manifest
+  path: test-server-common/tests-support/build.gradle.kts
+  blob_sha: 578663c868c2e6d0aac13c5d863b5e6dce6d954f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 2303292
+    HTML: 183522
+    JavaScript: 158690
+    Smithy: 127335
+    CSS: 57164
+    Makefile: 56484
+    Shell: 46925
+    Python: 39618
+    TypeScript: 23054
+- type: Git tree
+  status: captured
+  sha: 4350d7d768c417baee5ce649a5a7666aabb219ad
+  truncated: false
+- type: source_file
+  path: esdk/test-server/cdk/lib/esdk-test-server-kms-stack.ts
+  blob_sha: 57020faa09a38efaace55b02980465c395b9f525
+  retrieved: true
+- type: source_file
+  path: test-server-common/orchestrator/src/main/java/aws/cryptography/testserver/orchestrator/config/CommonsConfiguration.java
+  blob_sha: 2f462aade13d139734208fa71fd78e6c1a56daf1
+  retrieved: true
+- type: source_file
+  path: test-server-common/orchestrator/src/main/java/aws/cryptography/testserver/orchestrator/config/CommonsConfigurationValidation.java
+  blob_sha: 3a68d989d695bc39da8a78ddcd548d0da52f597e
+  retrieved: true
+- type: source_file
+  path: test-server-common/orchestrator/src/main/java/aws/cryptography/testserver/orchestrator/config/ConfigurationEntry.java
+  blob_sha: 863692ef69e34ba3a30d313b782832b82a5c370f
+  retrieved: true

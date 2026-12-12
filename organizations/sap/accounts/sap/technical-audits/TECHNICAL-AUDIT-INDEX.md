@@ -1,10 +1,11 @@
 # Technical audits — sap
 
-Updated: 2026-12-11T11:37:02+00:00
+Updated: 2026-12-12T03:11:50+00:00
 
 ## Status counts
 
-- evidence_only: 86
+- evidence_only: 94
+- insufficient_evidence: 1
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -99,6 +100,15 @@ Updated: 2026-12-11T11:37:02+00:00
 | crossplane-provider-cloudfoundry-982620614 | evidence_only | [crossplane-provider-cloudfoundry-982620614.md](crossplane-provider-cloudfoundry-982620614.md) | [crossplane-provider-cloudfoundry-982620614.yaml](crossplane-provider-cloudfoundry-982620614.yaml) |
 | crossplane-provider-docs-1164654658 | evidence_only | [crossplane-provider-docs-1164654658.md](crossplane-provider-docs-1164654658.md) | [crossplane-provider-docs-1164654658.yaml](crossplane-provider-docs-1164654658.yaml) |
 | crossplane-provider-hana-1099201783 | evidence_only | [crossplane-provider-hana-1099201783.md](crossplane-provider-hana-1099201783.md) | [crossplane-provider-hana-1099201783.yaml](crossplane-provider-hana-1099201783.yaml) |
+| crossplane-shared-workflows-1375823317 | evidence_only | [crossplane-shared-workflows-1375823317.md](crossplane-shared-workflows-1375823317.md) | [crossplane-shared-workflows-1375823317.yaml](crossplane-shared-workflows-1375823317.yaml) |
+| cs-actions-693010043 | evidence_only | [cs-actions-693010043.md](cs-actions-693010043.md) | [cs-actions-693010043.yaml](cs-actions-693010043.yaml) |
+| csn-interop-pr-preview-1193726228 | insufficient_evidence | [csn-interop-pr-preview-1193726228.md](csn-interop-pr-preview-1193726228.md) | [csn-interop-pr-preview-1193726228.yaml](csn-interop-pr-preview-1193726228.yaml) |
+| csn-interop-renderer-935893869 | evidence_only | [csn-interop-renderer-935893869.md](csn-interop-renderer-935893869.md) | [csn-interop-renderer-935893869.yaml](csn-interop-renderer-935893869.yaml) |
+| csn-interop-specification-906247088 | evidence_only | [csn-interop-specification-906247088.md](csn-interop-specification-906247088.md) | [csn-interop-specification-906247088.yaml](csn-interop-specification-906247088.yaml) |
+| csv-validator-1209516242 | evidence_only | [csv-validator-1209516242.md](csv-validator-1209516242.md) | [csv-validator-1209516242.yaml](csv-validator-1209516242.yaml) |
+| curated-resources-for-domain-driven-design-542962192 | evidence_only | [curated-resources-for-domain-driven-design-542962192.md](curated-resources-for-domain-driven-design-542962192.md) | [curated-resources-for-domain-driven-design-542962192.yaml](curated-resources-for-domain-driven-design-542962192.yaml) |
+| custom-agentic-cookbook-1333028578 | evidence_only | [custom-agentic-cookbook-1333028578.md](custom-agentic-cookbook-1333028578.md) | [custom-agentic-cookbook-1333028578.yaml](custom-agentic-cookbook-1333028578.yaml) |
+| cx-translate-1371058225 | evidence_only | [cx-translate-1371058225.md](cx-translate-1371058225.md) | [cx-translate-1371058225.yaml](cx-translate-1371058225.yaml) |
 | github-358244620 | evidence_only | [github-358244620.md](github-358244620.md) | [github-358244620.yaml](github-358244620.yaml) |
 | infrabox-126344645 | evidence_only | [infrabox-126344645.md](infrabox-126344645.md) | [infrabox-126344645.yaml](infrabox-126344645.yaml) |
 | infrabox-cli-129266255 | evidence_only | [infrabox-cli-129266255.md](infrabox-cli-129266255.md) | [infrabox-cli-129266255.yaml](infrabox-cli-129266255.yaml) |

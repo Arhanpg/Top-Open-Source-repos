@@ -1,0 +1,156 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:53:40+00:00'
+evidence_fingerprint: 7cac597ec0a60933e8cfa3d1536c3da802abc090b2e8c1bd763a13d755b351e2
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/mcuboot
+  repository_id: 963338037
+  url: https://github.com/siemens/mcuboot
+  description: Secure boot for 32-bit Microcontrollers!
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2025-07-04T09:07:38Z'
+  stars: 2
+  readme_url: https://github.com/siemens/mcuboot/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8473fc40c7dc29112a67b7c787d07aef0a660566
+  manifest_paths:
+  - Cargo.toml
+  - go.mod
+  - ci/requirements.txt
+  - docs/Gemfile
+  - ptest/Cargo.toml
+  - scripts/requirements.txt
+  source_files_inspected:
+  - boot/mynewt/src/main.c
+  - ptest/src/main.rs
+  - samples/runtime-source/zephyr/app/src/main.c
+  - samples/zephyr/hello-world/src/main.c
+  repository_tree:
+    status: captured
+    sha: 2dd07aac33acb6bd315996091f28a3c66974f749
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[pypi]: https://pypi.org/project/imgtool/ [coverity]: https://scan.coverity.com/projects/mcuboot [sim]:
+    https://github.com/mcu-tools/mcuboot/actions?query=workflow:Sim [mynewt]: https://github.com/mcu-tools/mcuboot/actions?query=workflow:Mynewt
+    [espressif]: https://github.com/mcu-tools/mcuboot/actions?query=workflow:Espressif [imgtool]: https://github.com/mcu-tools/mcuboot/actions?query=workflow:imgtool
+    [travis]: https://travis-ci.org/mcu-tools/mcuboot [license]: https://github.com/mcu-tools/mcuboot/blob/main/LICENSE'
+  why_used: Secure boot for 32-bit Microcontrollers!
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Rust
+    - Python
+    - Linker Script
+    - CMake
+    - Assembly
+    - Makefile
+    - Shell
+    - C++
+    - Dockerfile
+    - Nix
+    frameworks_and_libraries: []
+    dependencies:
+    - cbor2
+    - chrono
+    - clap
+    - click
+    - cryptography
+    - env_logger
+    - failure
+    - intelhex
+    - log
+    - num_cpus
+    - pytest
+    - pyyaml
+    - setuptools
+    - std-semaphore
+    - tomli
+    - yaml-rust
+    build_and_package_tools:
+    - Cargo manifest
+    - Bundler manifest
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: boot/mynewt/src/main.c,
+    ptest/src/main.rs, samples/runtime-source/zephyr/app/src/main.c, samples/zephyr/hello-world/src/main.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/mcuboot/blob/main/README.md
+  path: README.md
+  blob_sha: 8473fc40c7dc29112a67b7c787d07aef0a660566
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 185777f579fffc781b68c064429791ef02b4329d
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 8d87521c7fba18e0a3278b7c0543c1eccd40ba41
+  retrieved: true
+- type: manifest
+  path: ci/requirements.txt
+  blob_sha: aab392a3ac2a3ae1794813476de45cc84d69af8a
+  retrieved: true
+- type: manifest
+  path: docs/Gemfile
+  blob_sha: b88481b276a866cc544f9a2b16e997a451c3b986
+  retrieved: true
+- type: manifest
+  path: ptest/Cargo.toml
+  blob_sha: bb38f933206cb3b8b0ba54c4d94e8d8c415ce2e0
+  retrieved: true
+- type: manifest
+  path: scripts/requirements.txt
+  blob_sha: 33b11bb54086e926ef5e49da41b53f6d7ee31258
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 4036811
+    Rust: 213376
+    Python: 157675
+    Linker Script: 81636
+    CMake: 78296
+    Assembly: 52937
+    Makefile: 37892
+    Shell: 31544
+    C++: 17359
+    Dockerfile: 1255
+    Nix: 683
+- type: Git tree
+  status: captured
+  sha: 2dd07aac33acb6bd315996091f28a3c66974f749
+  truncated: false
+- type: source_file
+  path: boot/mynewt/src/main.c
+  blob_sha: 9c92c019bad007046b3e3a9ce31c45641cd08f46
+  retrieved: true
+- type: source_file
+  path: ptest/src/main.rs
+  blob_sha: 9a75ccb74df2f04a97d3f897189b786e9c571205
+  retrieved: true
+- type: source_file
+  path: samples/runtime-source/zephyr/app/src/main.c
+  blob_sha: 03e16e2cf382ca7f0179d321478ef04185054b24
+  retrieved: true
+- type: source_file
+  path: samples/zephyr/hello-world/src/main.c
+  blob_sha: cc38d23eebbfbc38f7bd8062e81c83f53412b43b
+  retrieved: true

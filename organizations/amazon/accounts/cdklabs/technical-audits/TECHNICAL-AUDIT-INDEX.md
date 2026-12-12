@@ -1,10 +1,10 @@
 # Technical audits — cdklabs
 
-Updated: 2026-12-11T11:37:02+00:00
+Updated: 2026-12-12T03:11:40+00:00
 
 ## Status counts
 
-- evidence_only: 84
+- evidence_only: 90
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -95,4 +95,10 @@ Updated: 2026-12-11T11:37:02+00:00
 | cdk-watchful-194738138 | evidence_only | [cdk-watchful-194738138.md](cdk-watchful-194738138.md) | [cdk-watchful-194738138.yaml](cdk-watchful-194738138.yaml) |
 | cdklabs-projen-project-types-576069259 | evidence_only | [cdklabs-projen-project-types-576069259.md](cdklabs-projen-project-types-576069259.md) | [cdklabs-projen-project-types-576069259.yaml](cdklabs-projen-project-types-576069259.yaml) |
 | cfn-resources-321299368 | evidence_only | [cfn-resources-321299368.md](cfn-resources-321299368.md) | [cfn-resources-321299368.yaml](cfn-resources-321299368.yaml) |
+| cfunctions-319943499 | evidence_only | [cfunctions-319943499.md](cfunctions-319943499.md) | [cfunctions-319943499.yaml](cfunctions-319943499.yaml) |
+| close-stale-prs-764309669 | evidence_only | [close-stale-prs-764309669.md](close-stale-prs-764309669.md) | [close-stale-prs-764309669.yaml](close-stale-prs-764309669.yaml) |
+| cloud-assembly-schema-821051730 | evidence_only | [cloud-assembly-schema-821051730.md](cloud-assembly-schema-821051730.md) | [cloud-assembly-schema-821051730.yaml](cloud-assembly-schema-821051730.yaml) |
+| cloud-assembly-schema-go-840062403 | evidence_only | [cloud-assembly-schema-go-840062403.md](cloud-assembly-schema-go-840062403.md) | [cloud-assembly-schema-go-840062403.yaml](cloud-assembly-schema-go-840062403.yaml) |
+| construct-hub-360088782 | evidence_only | [construct-hub-360088782.md](construct-hub-360088782.md) | [construct-hub-360088782.yaml](construct-hub-360088782.yaml) |
+| construct-hub-cli-421357469 | evidence_only | [construct-hub-cli-421357469.md](construct-hub-cli-421357469.md) | [construct-hub-cli-421357469.yaml](construct-hub-cli-421357469.yaml) |
 | github-744758625 | insufficient_evidence | [github-744758625.md](github-744758625.md) | [github-744758625.yaml](github-744758625.yaml) |

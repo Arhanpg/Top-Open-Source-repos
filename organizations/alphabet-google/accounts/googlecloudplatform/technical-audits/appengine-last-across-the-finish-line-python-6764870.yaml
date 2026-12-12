@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:10:55+00:00'
+evidence_fingerprint: 3088310e3eaaf42a3f79dd5e3612bd813f26ae9bba74a977403b75a2a405ba93
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-last-across-the-finish-line-python
+  repository_id: 6764870
+  url: https://github.com/GoogleCloudPlatform/appengine-last-across-the-finish-line-python
+  description: '"Last Across the Finish Line" is an example application that uses the Task Queue API to showcase
+    a pattern for tracking asynchronous batch workers and notifying a user when all the workers have completed.'
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2013-12-11T01:16:14Z'
+  stars: 16
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-last-across-the-finish-line-python/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2e44094c3da6d27e6f2b1664864a8d4295f5d471
+  manifest_paths: []
+  source_files_inspected:
+  - main.py
+  - display.py
+  - models.py
+  repository_tree:
+    status: captured
+    sha: dce18f3eea51be7134d461f7f03cffae08ae7856
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '"Last Across the Finish Line" is an example application that uses the Task Queue API to showcase a pattern
+    for tracking asynchronous batch workers and notifying a user when all the workers have completed.'
+  why_used: '"Last Across the Finish Line" is an example application that uses the Task Queue API to showcase a
+    pattern for tracking asynchronous batch workers and notifying a user when all the workers have completed.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, display.py,
+    models.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-last-across-the-finish-line-python/blob/master/README.md
+  path: README.md
+  blob_sha: 2e44094c3da6d27e6f2b1664864a8d4295f5d471
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 13123
+- type: Git tree
+  status: captured
+  sha: dce18f3eea51be7134d461f7f03cffae08ae7856
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 9924a7b14476321aeedcdf6429139a0c70c465ff
+  retrieved: true
+- type: source_file
+  path: display.py
+  blob_sha: a929a88b589a5a2ad9a3ea00085d154f224e5c42
+  retrieved: true
+- type: source_file
+  path: models.py
+  blob_sha: e256db5c3b640cc40ef89820e24d777b94fabccd
+  retrieved: true

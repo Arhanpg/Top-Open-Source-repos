@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:58:19+00:00'
+evidence_fingerprint: 1bad3adaf67bc66222726ef8eba5bcbb2af50e87150002b7580c3d30394dba43
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-DataFactory
+  repository_id: 24960549
+  url: https://github.com/Azure/Azure-DataFactory
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-29T09:46:43Z'
+  stars: 529
+  readme_url: https://github.com/Azure/Azure-DataFactory/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dd91eaa884b859d4faf10a77e1153a21c06e8053
+  manifest_paths:
+  - SamplesV2/DataIntegrationInABox/TwitterHashtagSandbox/requirements.txt
+  source_files_inspected:
+  - .github/actions/validate-template/src/format.ts
+  - .github/actions/validate-template/src/main.ts
+  - .github/actions/validate-template/src/Result.ts
+  - .github/actions/validate-template/src/Template.ts
+  repository_tree:
+    status: captured
+    sha: 633318e8f8a7a2e1b0ff50e67c3b689b09b1e501
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This folder contains samples for the Azure Data Factory
+  why_used: This folder contains samples for the Azure Data Factory
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - Jupyter Notebook
+    - Batchfile
+    - Python
+    - HTML
+    - Bicep
+    - C#
+    - TSQL
+    frameworks_and_libraries: []
+    dependencies:
+    - tweepy
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/actions/validate-template/src/format.ts,
+    .github/actions/validate-template/src/main.ts, .github/actions/validate-template/src/Result.ts, .github/actions/validate-template/src/Template.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-DataFactory/blob/main/README.md
+  path: README.md
+  blob_sha: dd91eaa884b859d4faf10a77e1153a21c06e8053
+  retrieved: true
+- type: manifest
+  path: SamplesV2/DataIntegrationInABox/TwitterHashtagSandbox/requirements.txt
+  blob_sha: 6ab02f748ef6bf34d9bf1c19c2040ea4721408e0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 108400
+    Jupyter Notebook: 31103
+    Batchfile: 18658
+    Python: 13002
+    HTML: 9370
+    Bicep: 8126
+    C#: 5812
+    TSQL: 4807
+- type: Git tree
+  status: captured
+  sha: 633318e8f8a7a2e1b0ff50e67c3b689b09b1e501
+  truncated: false
+- type: source_file
+  path: .github/actions/validate-template/src/format.ts
+  blob_sha: 9b696fdde4db994507540c7a9e274a26d50ad1aa
+  retrieved: true
+- type: source_file
+  path: .github/actions/validate-template/src/main.ts
+  blob_sha: 8e47c84ba264f8842dfad1ceb41b46c1e6d3f89b
+  retrieved: true
+- type: source_file
+  path: .github/actions/validate-template/src/Result.ts
+  blob_sha: 8151ef480ec329b1406afac0a292b1c8265cf3dd
+  retrieved: true
+- type: source_file
+  path: .github/actions/validate-template/src/Template.ts
+  blob_sha: 882e6300a1d81809b30126d290e6e0d74d0b4358
+  retrieved: true

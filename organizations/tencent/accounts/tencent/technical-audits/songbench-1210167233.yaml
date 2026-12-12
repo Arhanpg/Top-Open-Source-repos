@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:47:55+00:00'
+evidence_fingerprint: 751bff3e28e5424d3abe2ac83def0244ae549a26cc81f032801df8d88d2bd9f2
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/SongBench
+  repository_id: 1210167233
+  url: https://github.com/Tencent/SongBench
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-30T06:21:50Z'
+  stars: 68
+  readme_url: https://github.com/Tencent/SongBench/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 91dd4b22e8a15f99a1a0d8517acbc8b79242b128
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - eval.py
+  - model.py
+  repository_tree:
+    status: captured
+    sha: 690f06728b4af072c9fc9159a43bde7e8222fdf0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: '---'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - hydra-core
+    - librosa
+    - muq
+    - torch
+    - torchaudio
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: eval.py, model.py'
+  setup_and_usage:
+  - 'Installation: git clone https://github.com/Tencent/SongBench.git'
+  - 'Installation: pip install -r requirements.txt'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/SongBench/blob/main/README.md
+  path: README.md
+  blob_sha: 91dd4b22e8a15f99a1a0d8517acbc8b79242b128
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 7015e72bbe6ba4e9ecfb4b8bf024589d3693b5cb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 8690
+- type: Git tree
+  status: captured
+  sha: 690f06728b4af072c9fc9159a43bde7e8222fdf0
+  truncated: false
+- type: source_file
+  path: eval.py
+  blob_sha: 714d95ea0b3d340afe21355fa1820d35fa701170
+  retrieved: true
+- type: source_file
+  path: model.py
+  blob_sha: 143a4633ddab0094eda312fe211352fc15eedc04
+  retrieved: true

@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:00:19+00:00'
+evidence_fingerprint: d108d2fda09b097b1eb88deadc2dd27b6ce02e3690875ab90c55afd89a9ff5c1
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-ec2-image-builder
+  repository_id: 632676322
+  url: https://github.com/aws-ia/terraform-aws-ec2-image-builder
+  description: Terraform module for EC2 Image Builder
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-08T16:16:19Z'
+  stars: 25
+  readme_url: https://github.com/aws-ia/terraform-aws-ec2-image-builder/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e513aa085f8583b6fe5a5b6e7759b4274d48efce
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  source_files_inspected:
+  - .config/functional_tests/post-entrypoint-helpers.sh
+  - .config/functional_tests/pre-entrypoint-helpers.sh
+  - .config/static_tests/post-entrypoint-helpers.sh
+  - .config/static_tests/pre-entrypoint-helpers.sh
+  repository_tree:
+    status: captured
+    sha: ba9804b38d608d8183ca3a90e83a1a9fbba62dcf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This terraform module can be used to deploy AWS EC2 Image Builder.
+  why_used: Terraform module for EC2 Image Builder
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .config/functional_tests/post-entrypoint-helpers.sh,
+    .config/functional_tests/pre-entrypoint-helpers.sh, .config/static_tests/post-entrypoint-helpers.sh, .config/static_tests/pre-entrypoint-helpers.sh'
+  setup_and_usage:
+  - 'Usage: The example below builds an EC2 Image using EC2 Image Builder in an existing VPC and Subnets.'
+  - 'Usage: EC2 Image Builder simplifies the building, testing, and deployment of Virtual Machine and container
+    images for use on AWS or on-premises.'
+  - 'Usage: EC2 Image Builder supporting resources EC2 Key Pair, IAM role and Security groups are created by this
+    module by default.'
+  - 'Usage: This module allows you to bring your own EC2 Key Pair, additional IAM Policy and Security group.'
+  - 'Usage: The following is a basic example, see examples folder for more complete examples:'
+  - 'Usage: module "ec2-image-builder" {'
+  - 'Usage: source = "aws-ia/ec2-image-builder/aws"'
+  - 'Usage: name = "basic-ec2-image"'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-ec2-image-builder/blob/main/README.md
+  path: README.md
+  blob_sha: e513aa085f8583b6fe5a5b6e7759b4274d48efce
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: f3d5a48fdb118812448266d88bb4ab9dfd78246c
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 65b750142539770f9ed874376849368441677f7e
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: fadb1a9cfab03f3b739aee9fddde04ea4cde9958
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 18758
+    Shell: 9653
+    Dockerfile: 1974
+- type: Git tree
+  status: captured
+  sha: ba9804b38d608d8183ca3a90e83a1a9fbba62dcf
+  truncated: false
+- type: source_file
+  path: .config/functional_tests/post-entrypoint-helpers.sh
+  blob_sha: 9ed42cda12113736d813154c03be510d418806cf
+  retrieved: true
+- type: source_file
+  path: .config/functional_tests/pre-entrypoint-helpers.sh
+  blob_sha: a1bc78c43e9e5cd6193bb42ca938e6ceba6eae40
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/post-entrypoint-helpers.sh
+  blob_sha: 25fbae1aa44f0e84ef79b958b3e5a8f9dd55800b
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/pre-entrypoint-helpers.sh
+  blob_sha: d24d7a6d08f7a444e1488c8e26a60f6356a7d3cc
+  retrieved: true

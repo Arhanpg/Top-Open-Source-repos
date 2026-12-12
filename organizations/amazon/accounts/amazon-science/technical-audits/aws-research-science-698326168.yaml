@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:57:15+00:00'
+evidence_fingerprint: d384926eaea53ca256063b2d18f94f32235b56c71449024d70e82cb1ff0aa20f
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/aws-research-science
+  repository_id: 698326168
+  url: https://github.com/amazon-science/aws-research-science
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-17T19:19:16Z'
+  stars: 26
+  readme_url: https://github.com/amazon-science/aws-research-science/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 733d9031f2c7788bd7d762318b75b89edf8e998d
+  manifest_paths:
+  - DivideAndCalculate/requirements.txt
+  - GreedyLR/training/fine-tune/archive/requirements.txt
+  source_files_inspected:
+  - benchmarks/benchmark.py
+  - benchmarks/benchmark_oai_saas.py
+  - benchmarks/evals/aime_2025.py
+  - benchmarks/evals/eval_utils.py
+  repository_tree:
+    status: captured
+    sha: 2e19072da00d5abe027b62188d53849d34eb51dc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CORAL (Customer Obsessed Research at Amazon Lab) is a data science research group at Amazon focused on
+    developing cutting-edge machine learning and artificial intelligence solutions to enhance customer experiences.
+    Our work spans various domains, including natural language processing, computer vision, and reinforcement learning.
+  why_used: CORAL (Customer Obsessed Research at Amazon Lab) is a data science research group at Amazon focused
+    on developing cutting-edge machine learning and artificial intelligence solutions to enhance customer experiences.
+    Our work spans various domains, including natural language processing, computer vision, and reinforcement learning.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - bitsandbytes
+    - datasets
+    - einops
+    - ipykernel
+    - ipywidgets
+    - numexpr
+    - peft
+    - py7zr
+    - sagemaker
+    - scipy
+    - seaborn
+    - sentence-transformers
+    - tensorboardX
+    - torch
+    - transformers
+    - trl
+    - unsloth
+    - vllm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: benchmarks/benchmark.py,
+    benchmarks/benchmark_oai_saas.py, benchmarks/evals/aime_2025.py, benchmarks/evals/eval_utils.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/aws-research-science/blob/main/README.md
+  path: README.md
+  blob_sha: 733d9031f2c7788bd7d762318b75b89edf8e998d
+  retrieved: true
+- type: manifest
+  path: DivideAndCalculate/requirements.txt
+  blob_sha: 8c13ff4f0a8cec53602306ffd6ee4f60a5a3a4da
+  retrieved: true
+- type: manifest
+  path: GreedyLR/training/fine-tune/archive/requirements.txt
+  blob_sha: 0b0371636c69d5f5bfdbcf53f0ad8410413c591f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 15407052
+    Python: 974414
+    Shell: 75794
+- type: Git tree
+  status: captured
+  sha: 2e19072da00d5abe027b62188d53849d34eb51dc
+  truncated: false
+- type: source_file
+  path: benchmarks/benchmark.py
+  blob_sha: ff96a157dabea8db0537fe426844c1e56a8d5450
+  retrieved: true
+- type: source_file
+  path: benchmarks/benchmark_oai_saas.py
+  blob_sha: 4a4422a0aa6ab86bf9ee3bb0497f9dcf615d95e2
+  retrieved: true
+- type: source_file
+  path: benchmarks/evals/aime_2025.py
+  blob_sha: 195ad2f6dbc37578c4f904143ea9c918054931b7
+  retrieved: true
+- type: source_file
+  path: benchmarks/evals/eval_utils.py
+  blob_sha: 779b54e061c87e93db43cb1f27d875231a90a9d3
+  retrieved: true

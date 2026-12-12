@@ -6,8 +6,8 @@
 - Repository: [aws-samples/online-identity-verification](https://github.com/aws-samples/online-identity-verification)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/online-identity-verification/blob/main/README.md)
-- README blob SHA: b6341431fa84dc522d87165aadeec02ba776fc2d
-- README bytes captured: 5536
+- README blob SHA: 5a03c32f68f380b9a3ac6f3d782006662b62c346
+- README bytes captured: 7398
 - README truncated at capture limit: False
 - Repository ID: 773403553
 - Evidence state: evidence captured; manual review pending
@@ -23,21 +23,24 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T23:45:29+00:00
+- Captured: 2026-12-12T02:43:32+00:00
 
 ### Short excerpt (up to 300 words)
 
-> export RFL_STACK_NAME=Rfl-Prod Face Liveness uses multiple
+> export RFL_STACK_NAME=Rfl-Prod Face Liveness uses multiple This repository is sample
 
 ### README headings
 
 - Amazon Rekognition online identity verification
+- Security notice
+- Use the app
+- Run the tests
 - Architecture
 - Components
 - Prerequisites
 - Setup the AWS CLI
 - Solution Deployment
-- Customers can deploy multiple instances (Prod vs Dev)
+- You can deploy multiple instances (e.g. Dev and Test)
 - If this value is not set then it defaults to 'Rfl-Prod'
 - You control this functionality by setting the Landing Zone Name value
 - Running this command will install any dependencies (brew, yum, or apt required)
@@ -58,14 +61,18 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > Face Liveness uses multiple
 
+### Limitations and security: Security notice
+
+> This repository is sample
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 50,162 |
-| JavaScript | 34,002 |
+| Python | 62,975 |
+| JavaScript | 37,404 |
 | Shell | 6,875 |
 | HTML | 950 |
 | CSS | 638 |
@@ -92,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 0
 - Last updated: 2026-07-22T07:11:53Z
-- Last pushed: 2026-07-22T07:11:24Z
+- Last pushed: 2026-12-01T01:25:00Z
 - Topics: Not supplied
 
 ## Required manual review

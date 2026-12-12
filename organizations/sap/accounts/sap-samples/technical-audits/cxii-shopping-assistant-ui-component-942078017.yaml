@@ -1,0 +1,167 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:50:36+00:00'
+evidence_fingerprint: dec9d53a4442fd882384b2cba0eb855f243acaa45cd83ca9e301fba28175b72f
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/cxii-shopping-assistant-ui-component
+  repository_id: 942078017
+  url: https://github.com/SAP-samples/cxii-shopping-assistant-ui-component
+  description: Shopping Assistant is an Spartacus Component (SAP Composable Storefront) providing Chat UI for SAP
+    CX AI Toolkit's Shopping Assistant APIs.
+  default_branch: jdk21
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-13T15:44:33Z'
+  stars: 8
+  readme_url: https://github.com/SAP-samples/cxii-shopping-assistant-ui-component/blob/jdk21/README.md
+  readme_path: README.md
+  readme_sha: 3b19d61545c43ff4b1a48ec1120a653b799b7196
+  manifest_paths:
+  - cxai-assistant-angular-lib/package.json
+  - cxai-assistant-angular-lib/projects/cxai-ask-product/package.json
+  - cxai-assistant-angular-lib/projects/cxai-assistant/package.json
+  - cxai-assistant-angular-lib/projects/spartacus-adapters/package.json
+  - cxai-assistant-angular-lib/projects/cxai-ask-product/feature/package.json
+  - cxai-assistant-angular-lib/projects/cxai-ask-product/root/package.json
+  source_files_inspected:
+  - cxai-assistant-angular-lib/projects/spartacus-adapters/src/lib/index.ts
+  - cxai-assistant-angular-lib/projects/cxai-ask-product/feature/index.ts
+  - cxai-assistant-angular-lib/projects/cxai-ask-product/root/assets/translations/en/index.ts
+  - cxai-assistant-angular-lib/projects/cxai-ask-product/root/index.ts
+  repository_tree:
+    status: captured
+    sha: 5e4e093b1d64d4c06c5872e5d272e067a243ff4d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Spartacus library to use CXII Assistant and Ask Product API.
+  why_used: Shopping Assistant is an Spartacus Component (SAP Composable Storefront) providing Chat UI for SAP CX
+    AI Toolkit's Shopping Assistant APIs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - TypeScript
+    - SCSS
+    - HTML
+    - JavaScript
+    - Shell
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular-devkit/schematics'
+    - '@angular/animations'
+    - '@angular/build'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/elements'
+    - '@angular/forms'
+    - '@angular/platform-browser'
+    - '@spartacus/cart'
+    - '@spartacus/core'
+    - '@spartacus/order'
+    - '@spartacus/schematics'
+    - '@spartacus/storefront'
+    - '@types/jasmine'
+    - angular-eslint
+    - concurrently
+    - cpx
+    - eslint
+    - jasmine-core
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - karma-spec-reporter
+    - ng-packagr
+    - ng-samurai
+    - prettier
+    - rxjs
+    - tslib
+    - typescript
+    - typescript-eslint
+    - zone.js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cxai-assistant-angular-lib/projects/spartacus-adapters/src/lib/index.ts,
+    cxai-assistant-angular-lib/projects/cxai-ask-product/feature/index.ts, cxai-assistant-angular-lib/projects/cxai-ask-product/root/assets/translations/en/index.ts,
+    cxai-assistant-angular-lib/projects/cxai-ask-product/root/index.ts'
+  setup_and_usage:
+  - 'Quick Start Guide :rocket:: This guide allows you to quickly connect the component with your Spartacus application
+    using default backend extensions.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/cxii-shopping-assistant-ui-component/blob/jdk21/README.md
+  path: README.md
+  blob_sha: 3b19d61545c43ff4b1a48ec1120a653b799b7196
+  retrieved: true
+- type: manifest
+  path: cxai-assistant-angular-lib/package.json
+  blob_sha: ddf9d03891fae8de34046adf94662d0ddb13552f
+  retrieved: true
+- type: manifest
+  path: cxai-assistant-angular-lib/projects/cxai-ask-product/package.json
+  blob_sha: 4f73756c9b7a5c539e6b81aa6cf6a1990e52ee8c
+  retrieved: true
+- type: manifest
+  path: cxai-assistant-angular-lib/projects/cxai-assistant/package.json
+  blob_sha: 53a4da99563f029ee0d16127d086c5e4d809e7ac
+  retrieved: true
+- type: manifest
+  path: cxai-assistant-angular-lib/projects/spartacus-adapters/package.json
+  blob_sha: 30e777b36eb9fc3aa07064edec0231fe0a2b69ca
+  retrieved: true
+- type: manifest
+  path: cxai-assistant-angular-lib/projects/cxai-ask-product/feature/package.json
+  blob_sha: 8cde7dd7b5c62583113a6de478a9f1dd32e73afa
+  retrieved: true
+- type: manifest
+  path: cxai-assistant-angular-lib/projects/cxai-ask-product/root/package.json
+  blob_sha: 8cde7dd7b5c62583113a6de478a9f1dd32e73afa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 178906
+    TypeScript: 166246
+    SCSS: 17918
+    HTML: 14597
+    JavaScript: 3719
+    Shell: 1511
+    CSS: 443
+- type: Git tree
+  status: captured
+  sha: 5e4e093b1d64d4c06c5872e5d272e067a243ff4d
+  truncated: false
+- type: source_file
+  path: cxai-assistant-angular-lib/projects/spartacus-adapters/src/lib/index.ts
+  blob_sha: f310515815257b61a3c10dc90b8a1d6a13b79499
+  retrieved: true
+- type: source_file
+  path: cxai-assistant-angular-lib/projects/cxai-ask-product/feature/index.ts
+  blob_sha: 7e1a213e3ea5be25db77fafea5d1e6a033ba8ad3
+  retrieved: true
+- type: source_file
+  path: cxai-assistant-angular-lib/projects/cxai-ask-product/root/assets/translations/en/index.ts
+  blob_sha: dc2d969700fcb868ac50230bf200d79a6f80e302
+  retrieved: true
+- type: source_file
+  path: cxai-assistant-angular-lib/projects/cxai-ask-product/root/index.ts
+  blob_sha: 7e1a213e3ea5be25db77fafea5d1e6a033ba8ad3
+  retrieved: true

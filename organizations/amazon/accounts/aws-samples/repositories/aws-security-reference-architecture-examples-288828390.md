@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-security-reference-architecture-examples](https://github.com/aws-samples/aws-security-reference-architecture-examples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-security-reference-architecture-examples/blob/main/README.md)
-- README blob SHA: 459465187bd45218e9572c632381c28defa41fc4
-- README bytes captured: 32563
+- README blob SHA: 33c40c71ffe61382b12b6991a0a4a277626b7ab6
+- README bytes captured: 13700
 - README truncated at capture limit: False
 - Repository ID: 288828390
 - Evidence state: evidence captured; manual review pending
@@ -23,36 +23,26 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T12:45:51+00:00
+- Captured: 2026-12-12T02:35:45+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This repository contains code Copyright Amazon.com, Inc. or Copyright Amazon.com, Inc. or Copyright Amazon.com, Inc. or
+> This repository contains code **Now available:** Security Architect **Now available:** Security Architect **Now available:** Security Architect
 
 ### README headings
 
-- AWS Security Reference Architecture Examples<!-- omit in toc -->
-- <!-- omit in toc -->
-- ⚠️ AWS SRA Code Library & Control Tower 4.0: Compatibility Notice<!-- omit in toc -->
-- Table of Contents<!-- omit in toc -->
+- AWS Security Reference Architecture Examples
 - Introduction
 - Getting started
-- Deployment with CloudFormation
-- Using AWS SRA in AWS Control Tower Environments
-- AWS SRA Easy Setup with an AWS Control Tower Landing Zone (Recommended)
-- Manual Setup in AWS Control Tower Environments
-- Using AWS SRA in AWS Organizations Environments with CloudFormation
-- Easy Setup in AWS Organizations Environments (Recommended)
-- Manual Setup in AWS Organizations
-- Easy Setup with CloudFormation Details
-- Quick Setup with CloudFormation (Deprecated)
-- Deployment with Terraform
-- Example Solutions
-- Utils
-- Environment Setup
-- Repository and Solution Naming Convention
-- Frequently Asked Questions
-- License Summary
+- Before you begin
+- Easy Setup (recommended)
+- Manual setup
+- Terraform
+- Solutions
+- Utilities
+- Repository and solution layout
+- Frequently asked questions
+- License summary
 
 ## README section evidence excerpts
 
@@ -62,17 +52,17 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > This repository contains code
 
-### Getting started and usage: AWS Security Reference Architecture Examples<!-- omit in toc -->
+### Getting started and usage: AWS Security Reference Architecture Examples
 
-> Copyright Amazon.com, Inc. or
+> **Now available:** Security Architect
 
-### Architecture and design: AWS Security Reference Architecture Examples<!-- omit in toc -->
+### Architecture and design: AWS Security Reference Architecture Examples
 
-> Copyright Amazon.com, Inc. or
+> **Now available:** Security Architect
 
-### Limitations and security: AWS Security Reference Architecture Examples<!-- omit in toc -->
+### Limitations and security: AWS Security Reference Architecture Examples
 
-> Copyright Amazon.com, Inc. or
+> **Now available:** Security Architect
 
 ## GitHub language statistics
 
@@ -80,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,325,986 |
+| Python | 1,343,341 |
 | HCL | 332,190 |
 | Shell | 24,895 |
 
@@ -104,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1171
+- Stars at capture: 1172
 - Forks at capture: 305
-- Last updated: 2026-11-25T21:13:57Z
-- Last pushed: 2026-11-27T06:13:46Z
+- Last updated: 2026-12-03T20:36:55Z
+- Last pushed: 2026-12-04T20:19:52Z
 - Topics: aws, aws-cloudformation, aws-control-tower, aws-security, aws-security-automation
 
 ## Required manual review

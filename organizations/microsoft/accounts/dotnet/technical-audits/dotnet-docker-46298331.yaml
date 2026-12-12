@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:04:04+00:00'
+evidence_fingerprint: decfd66a2edef74f9eaa76924d016ed2be524c65f73ebdd08e9c285d130462a3
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/dotnet-docker
+  repository_id: 46298331
+  url: https://github.com/dotnet/dotnet-docker
+  description: Official container images for .NET
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T02:45:45Z'
+  stars: 4881
+  readme_url: https://github.com/dotnet/dotnet-docker/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a0d711e2d7fb9baa39c53f0da67806317207af1b
+  manifest_paths:
+  - samples/AspNetCoreNativeAot/Dockerfile
+  - samples/AspNetCoreRazorApp/Dockerfile
+  - samples/ConsoleApp/Dockerfile
+  - samples/ConsoleAppSelfContained/Dockerfile
+  - samples/ConsoleAppWithGlobalization/Dockerfile
+  - samples/MultiProjectApp/Dockerfile
+  source_files_inspected:
+  - .github/extensions/branch-manager/web/app.js
+  - .github/extensions/branch-manager/web/port.js
+  - .github/extensions/branch-manager/web/util.js
+  - eng/announcement-templates/Render.cs
+  repository_tree:
+    status: captured
+    sha: 5881189238266dc0000b78e52842223771e9987a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: .NET is a general purpose development platform maintained by Microsoft and the .NET community on GitHub.
+    It is cross-platform, supports Windows, macOS, and Linux, and can be used in device, cloud, and embedded/IoT
+    scenarios.
+  why_used: Official container images for .NET
+  core_features:
+  - name: 'dotnet/sdk: .NET SDK'
+    description: 'dotnet/sdk: .NET SDK'
+    evidence:
+    - README.md#Featured Repos
+  - name: 'dotnet/aspnet: ASP.NET Core Runtime'
+    description: 'dotnet/aspnet: ASP.NET Core Runtime'
+    evidence:
+    - README.md#Featured Repos
+  - name: 'dotnet/runtime: .NET Runtime'
+    description: 'dotnet/runtime: .NET Runtime'
+    evidence:
+    - README.md#Featured Repos
+  - name: 'dotnet/runtime-deps: .NET Runtime Dependencies'
+    description: 'dotnet/runtime-deps: .NET Runtime Dependencies'
+    evidence:
+    - README.md#Featured Repos
+  - name: 'dotnet/monitor: .NET Monitor Tool'
+    description: 'dotnet/monitor: .NET Monitor Tool'
+    evidence:
+    - README.md#Featured Repos
+  - name: 'dotnet/samples: .NET Samples'
+    description: 'dotnet/samples: .NET Samples'
+    evidence:
+    - README.md#Featured Repos
+  technology_stack:
+    languages:
+    - C#
+    - Dockerfile
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/extensions/branch-manager/web/app.js,
+    .github/extensions/branch-manager/web/port.js, .github/extensions/branch-manager/web/util.js, eng/announcement-templates/Render.cs'
+  setup_and_usage:
+  - 'Usage: The .NET Docker samples show various ways to use .NET and Docker together. See Introduction to .NET
+    and Docker to learn more.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/dotnet-docker/blob/main/README.md
+  path: README.md
+  blob_sha: a0d711e2d7fb9baa39c53f0da67806317207af1b
+  retrieved: true
+- type: manifest
+  path: samples/AspNetCoreNativeAot/Dockerfile
+  blob_sha: fe4e711a6eb8866fac22c5250b5d45d982f8ef83
+  retrieved: true
+- type: manifest
+  path: samples/AspNetCoreRazorApp/Dockerfile
+  blob_sha: 583b6a53cea6383158fa0b3e25b6db25cbbf29fd
+  retrieved: true
+- type: manifest
+  path: samples/ConsoleApp/Dockerfile
+  blob_sha: 98c76468929e134a7522be3a0e10b23e791282f4
+  retrieved: true
+- type: manifest
+  path: samples/ConsoleAppSelfContained/Dockerfile
+  blob_sha: d31b06796d639fe9e95075fecf62fe3ea3cf8c75
+  retrieved: true
+- type: manifest
+  path: samples/ConsoleAppWithGlobalization/Dockerfile
+  blob_sha: e5d575d5cb0db36f59abdf86a95e737ce881f880
+  retrieved: true
+- type: manifest
+  path: samples/MultiProjectApp/Dockerfile
+  blob_sha: 925048cbc477602e3e31df2265c7270803e2168a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 585461
+    Dockerfile: 461504
+    PowerShell: 51301
+- type: Git tree
+  status: captured
+  sha: 5881189238266dc0000b78e52842223771e9987a
+  truncated: false
+- type: source_file
+  path: .github/extensions/branch-manager/web/app.js
+  blob_sha: 0a68c6af8a87462e557b3ffb3aec7ab1f71e9c83
+  retrieved: true
+- type: source_file
+  path: .github/extensions/branch-manager/web/port.js
+  blob_sha: 6127c31530987a4679940dd8bca480226fc35e08
+  retrieved: true
+- type: source_file
+  path: .github/extensions/branch-manager/web/util.js
+  blob_sha: 4168cb14f26f7ce94a833339dda1c96d8320261b
+  retrieved: true
+- type: source_file
+  path: eng/announcement-templates/Render.cs
+  blob_sha: 78d334d4162b85be06efe13865505fbedb944403
+  retrieved: true

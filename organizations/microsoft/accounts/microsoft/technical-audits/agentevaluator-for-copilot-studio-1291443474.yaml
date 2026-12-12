@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:04:11+00:00'
+evidence_fingerprint: f13a7feb830e2e1f8f001ec33d45f9cdf6516c395e3c89dadeb6e3ff94bb050f
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AgentEvaluator-for-Copilot-Studio
+  repository_id: 1291443474
+  url: https://github.com/microsoft/AgentEvaluator-for-Copilot-Studio
+  description: Power BI template for Copilot Studio / Dataverse agent analytics - measure AI business value from
+    Dataverse-logged agent activity.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-02T18:07:26Z'
+  stars: 13
+  readme_url: https://github.com/microsoft/AgentEvaluator-for-Copilot-Studio/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ec36107cbef00350b5c0766c45499cd2e0bd81bf
+  manifest_paths: []
+  source_files_inspected:
+  - fabric/notebooks/samples/smoketest_files_mode.py
+  - tools/generate_sample_data.py
+  - tools/validate_sample_data.py
+  repository_tree:
+    status: captured
+    sha: 271c97106df6bff3102eb6da139eabc2e13a1104
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: All reports and guides can be found on the Analytics Hub.
+  why_used: Power BI template for Copilot Studio / Dataverse agent analytics - measure AI business value from Dataverse-logged
+    agent activity.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: fabric/notebooks/samples/smoketest_files_mode.py,
+    tools/generate_sample_data.py, tools/validate_sample_data.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AgentEvaluator-for-Copilot-Studio/blob/main/README.md
+  path: README.md
+  blob_sha: ec36107cbef00350b5c0766c45499cd2e0bd81bf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 100177
+    Python: 42650
+- type: Git tree
+  status: captured
+  sha: 271c97106df6bff3102eb6da139eabc2e13a1104
+  truncated: false
+- type: source_file
+  path: fabric/notebooks/samples/smoketest_files_mode.py
+  blob_sha: 7f5439d6fb859ea77ec2fe960e8548d56696cbd9
+  retrieved: true
+- type: source_file
+  path: tools/generate_sample_data.py
+  blob_sha: bfa425c674405843426d7d6198c6960ddbaeed27
+  retrieved: true
+- type: source_file
+  path: tools/validate_sample_data.py
+  blob_sha: 23473be3a5886605d2fdcb84a59c960dc0908b46
+  retrieved: true

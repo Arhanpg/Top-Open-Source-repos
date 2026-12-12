@@ -1,0 +1,67 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:54:03+00:00'
+evidence_fingerprint: 0d46824132af377b6e3ee5383ff599a0b5bfb324e764b0010ad7846b32f0f6ea
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-helloworld-php
+  repository_id: 11620791
+  url: https://github.com/GoogleCloudPlatform/appengine-helloworld-php
+  description: Simple Hello World application for Google App Engine (PHP)
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-03-03T18:42:37Z'
+  stars: 2
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-helloworld-php/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7aac2d3e4f2aa36620f28d9fc7b8c657626ac1c5
+  manifest_paths: []
+  source_files_inspected:
+  - helloworld.php
+  repository_tree:
+    status: captured
+    sha: 5f6d0af1eb66499852a1256ef9eb7548099d3357
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Simple Hello World application for Google App Engine (PHP)
+  why_used: Simple Hello World application for Google App Engine (PHP)
+  core_features: []
+  technology_stack:
+    languages:
+    - PHP
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: helloworld.php'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-helloworld-php/blob/master/README.md
+  path: README.md
+  blob_sha: 7aac2d3e4f2aa36620f28d9fc7b8c657626ac1c5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PHP: 30
+- type: Git tree
+  status: captured
+  sha: 5f6d0af1eb66499852a1256ef9eb7548099d3357
+  truncated: false
+- type: source_file
+  path: helloworld.php
+  blob_sha: 911f16607e42b65fc5f02f6cc615ea5768408ff2
+  retrieved: true

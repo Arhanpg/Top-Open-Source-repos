@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-11T11:36:59+00:00
+Updated: 2026-12-12T03:11:41+00:00
 
 ## Status counts
 
-- evidence_only: 172
+- evidence_only: 182
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -178,6 +178,16 @@ Updated: 2026-12-11T11:36:59+00:00
 | cloudsearchable-12601144 | evidence_only | [cloudsearchable-12601144.md](cloudsearchable-12601144.md) | [cloudsearchable-12601144.yaml](cloudsearchable-12601144.yaml) |
 | cloudwatch-logs-centralize-logs-74158780 | evidence_only | [cloudwatch-logs-centralize-logs-74158780.md](cloudwatch-logs-centralize-logs-74158780.md) | [cloudwatch-logs-centralize-logs-74158780.yaml](cloudwatch-logs-centralize-logs-74158780.yaml) |
 | cloudwatch-logs-subscription-consumer-37868356 | evidence_only | [cloudwatch-logs-subscription-consumer-37868356.md](cloudwatch-logs-subscription-consumer-37868356.md) | [cloudwatch-logs-subscription-consumer-37868356.yaml](cloudwatch-logs-subscription-consumer-37868356.yaml) |
+| cognito-sample-nodejs-25262218 | evidence_only | [cognito-sample-nodejs-25262218.md](cognito-sample-nodejs-25262218.md) | [cognito-sample-nodejs-25262218.yaml](cognito-sample-nodejs-25262218.yaml) |
+| cost-optimization-ec2-right-sizing-72662422 | evidence_only | [cost-optimization-ec2-right-sizing-72662422.md](cost-optimization-ec2-right-sizing-72662422.md) | [cost-optimization-ec2-right-sizing-72662422.yaml](cost-optimization-ec2-right-sizing-72662422.yaml) |
+| cost-optimization-monitor-72581596 | evidence_only | [cost-optimization-monitor-72581596.md](cost-optimization-monitor-72581596.md) | [cost-optimization-monitor-72581596.yaml](cost-optimization-monitor-72581596.yaml) |
+| data-pipeline-samples-39263327 | evidence_only | [data-pipeline-samples-39263327.md](data-pipeline-samples-39263327.md) | [data-pipeline-samples-39263327.yaml](data-pipeline-samples-39263327.yaml) |
+| debug-k8s-apps-215910727 | evidence_only | [debug-k8s-apps-215910727.md](debug-k8s-apps-215910727.md) | [debug-k8s-apps-215910727.yaml](debug-k8s-apps-215910727.yaml) |
+| deploy-manage-microservices-on-ecs-and-fargate-150614284 | evidence_only | [deploy-manage-microservices-on-ecs-and-fargate-150614284.md](deploy-manage-microservices-on-ecs-and-fargate-150614284.md) | [deploy-manage-microservices-on-ecs-and-fargate-150614284.yaml](deploy-manage-microservices-on-ecs-and-fargate-150614284.yaml) |
+| dynamodb-adaptive-capacity-demo-106864803 | evidence_only | [dynamodb-adaptive-capacity-demo-106864803.md](dynamodb-adaptive-capacity-demo-106864803.md) | [dynamodb-adaptive-capacity-demo-106864803.yaml](dynamodb-adaptive-capacity-demo-106864803.yaml) |
+| dynamodb-data-replication-to-aurora-90290817 | evidence_only | [dynamodb-data-replication-to-aurora-90290817.md](dynamodb-data-replication-to-aurora-90290817.md) | [dynamodb-data-replication-to-aurora-90290817.yaml](dynamodb-data-replication-to-aurora-90290817.yaml) |
+| dynamodb-geo-12602719 | evidence_only | [dynamodb-geo-12602719.md](dynamodb-geo-12602719.md) | [dynamodb-geo-12602719.yaml](dynamodb-geo-12602719.yaml) |
+| dynamodb-import-export-tool-40615243 | evidence_only | [dynamodb-import-export-tool-40615243.md](dynamodb-import-export-tool-40615243.md) | [dynamodb-import-export-tool-40615243.yaml](dynamodb-import-export-tool-40615243.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |
 | template-apache-2-0-207914588 | evidence_only | [template-apache-2-0-207914588.md](template-apache-2-0-207914588.md) | [template-apache-2-0-207914588.yaml](template-apache-2-0-207914588.yaml) |

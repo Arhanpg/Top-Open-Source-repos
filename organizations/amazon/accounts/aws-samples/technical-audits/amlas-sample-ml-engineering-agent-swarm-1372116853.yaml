@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:29:04+00:00'
-evidence_fingerprint: e7ec213cafd45af54831eeb92c6be299acf8789e2c1b31d2f51c4c842fa1ff29
+generated_at: '2026-12-12T02:46:03+00:00'
+evidence_fingerprint: 26bb6c6670f67a84078996e5a4387d5e40950746ed516eab0ef9a86951d4a96d
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -42,7 +42,12 @@ analysis:
     in the ML lifecycle.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Rust
+    - Shell
+    - CSS
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - anyio
@@ -121,7 +126,12 @@ evidence_sources:
   blob_sha: e09ce1308675924dd3ae6c381d73b539b6992c9d
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 12306311
+    Rust: 254504
+    Shell: 158903
+    CSS: 8262
+    Dockerfile: 2470
 - type: Git tree
   status: captured
   sha: 007691545d90df77df61e297ed96191557f2ce53

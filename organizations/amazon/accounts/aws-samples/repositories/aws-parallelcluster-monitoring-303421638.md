@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T11:17:50+00:00
+- Captured: 2026-12-12T02:34:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -118,7 +118,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 41
 - Forks at capture: 30
 - Last updated: 2026-11-27T01:46:41Z
-- Last pushed: 2026-11-27T11:47:28Z
+- Last pushed: 2026-11-30T19:32:02Z
 - Topics: aws, aws-parallelcluster, gpu, grafana-dashboard, hpc, metrics, monitoring, parallelcluster, res, slurm
 
 ## Required manual review

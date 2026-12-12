@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:51:15+00:00'
+evidence_fingerprint: 6708713dbd274c9b37434fa36bcf02586490d2abf598d124705ba4eeb00c7ec6
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/cost-optimization-monitor
+  repository_id: 72581596
+  url: https://github.com/amazon-archives/cost-optimization-monitor
+  description: Cost Optimization Monitor solution as a reference deployment which provides dashboard and reporting
+    capabilities giving customers a single-pane-of-glass view of their current AWS service inventory.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-06-11T13:39:46Z'
+  stars: 62
+  readme_url: https://github.com/amazon-archives/cost-optimization-monitor/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3f3d2a7183725f5c03ebf28ec8e6b0019ee13be2
+  manifest_paths:
+  - source/es_tools/setup.py
+  source_files_inspected:
+  - deployment/build-s3-dist.sh
+  - deployment/run-unit-tests.sh
+  - source/es_tools/es_tools/__init__.py
+  - source/es_tools/es_tools/es_config.py
+  repository_tree:
+    status: captured
+    sha: 7a5c8717a67d1fd2303c4a22a8c5cdf6633fc3e5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Source code for the AWS solution "Cost Optimization: Monitor".'
+  why_used: Cost Optimization Monitor solution as a reference deployment which provides dashboard and reporting
+    capabilities giving customers a single-pane-of-glass view of their current AWS service inventory.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deployment/build-s3-dist.sh,
+    deployment/run-unit-tests.sh, source/es_tools/es_tools/__init__.py, source/es_tools/es_tools/es_config.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/cost-optimization-monitor/blob/master/README.md
+  path: README.md
+  blob_sha: 3f3d2a7183725f5c03ebf28ec8e6b0019ee13be2
+  retrieved: true
+- type: manifest
+  path: source/es_tools/setup.py
+  blob_sha: 8ab43f1658bf252f55846c333dbd4c1457f911db
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 20775
+    Shell: 3953
+- type: Git tree
+  status: captured
+  sha: 7a5c8717a67d1fd2303c4a22a8c5cdf6633fc3e5
+  truncated: false
+- type: source_file
+  path: deployment/build-s3-dist.sh
+  blob_sha: b2d0e27715d2d1b9287e419790f7687a7c3dd68b
+  retrieved: true
+- type: source_file
+  path: deployment/run-unit-tests.sh
+  blob_sha: 0b2c2a1d8d69e693f0fb524abce5ad1816c6e6f8
+  retrieved: true
+- type: source_file
+  path: source/es_tools/es_tools/__init__.py
+  blob_sha: ff6b02f6880fcb929c897b8de01d21d587d9611b
+  retrieved: true
+- type: source_file
+  path: source/es_tools/es_tools/es_config.py
+  blob_sha: efb55a071653e067d9956182d80138aee1af71b7
+  retrieved: true

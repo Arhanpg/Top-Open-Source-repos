@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:52:27+00:00'
+evidence_fingerprint: 8c512105b4566d05921181325ef68c63d2ae13458d95cbcf8971b4dc5361d289
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-http-types
+  repository_id: 567482582
+  url: https://github.com/apple/swift-http-types
+  description: Version-independent HTTP currency types for Swift
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-17T00:43:58Z'
+  stars: 1043
+  readme_url: https://github.com/apple/swift-http-types/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1c81260f0726a679e29ac70bac9ab88ecb4831f7
+  manifest_paths: []
+  source_files_inspected:
+  - Benchmarks/Benchmarks/HTTPFieldsBenchmarks/Benchmarks.swift
+  - Benchmarks/Benchmarks/HTTPFieldsBenchmarks/HTTPFieldsScalingBenchmarks.swift
+  - Benchmarks/Benchmarks/HTTPFieldsBenchmarks/HTTPFieldsScalingFixtures.swift
+  - Benchmarks/Benchmarks/HTTPTypesFoundationBenchmarks/Benchmarks.swift
+  repository_tree:
+    status: captured
+    sha: 299a0baa8e4f37a126587239e7fea960e47ea043
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Swift HTTP Types are version-independent HTTP currency types designed for both clients and servers. They
+    provide a common set of representations for HTTP requests and responses, focusing on modern HTTP features.
+  why_used: Version-independent HTTP currency types for Swift
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Benchmarks/Benchmarks/HTTPFieldsBenchmarks/Benchmarks.swift,
+    Benchmarks/Benchmarks/HTTPFieldsBenchmarks/HTTPFieldsScalingBenchmarks.swift, Benchmarks/Benchmarks/HTTPFieldsBenchmarks/HTTPFieldsScalingFixtures.swift,
+    Benchmarks/Benchmarks/HTTPTypesFoundationBenchmarks/Benchmarks.swift'
+  setup_and_usage:
+  - 'Getting Started: Add the following dependency clause to your Package.swift:'
+  - 'Getting Started: .package(url: "https://github.com/apple/swift-http-types.git", from: "1.0.0")'
+  - 'Getting Started: The HTTPTypes library exposes the core HTTP currency types, including HTTPRequest, HTTPResponse,
+    and HTTPFields, as well as the HTTP/2 and HTTP/3 error code types HTTP2ErrorCode and HTTP3ErrorCode.'
+  - 'Getting Started: The HTTPTypesFoundation library provides conveniences for using new HTTP types with Foundation,
+    including bidirectional convertors between the new types and Foundation URL types, and URLSession convenience
+    methods with the new types.'
+  - 'Getting Started: The NIOHTTPTypes, NIOHTTPTypesHTTP1, and NIOHTTPTypesHTTP2 libraries provide channel handlers
+    for translating the version-specific NIO HTTP types with the new HTTP types. They can be found in swift-nio-extras.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-http-types/blob/main/README.md
+  path: README.md
+  blob_sha: 1c81260f0726a679e29ac70bac9ab88ecb4831f7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 235628
+    Shell: 2441
+- type: Git tree
+  status: captured
+  sha: 299a0baa8e4f37a126587239e7fea960e47ea043
+  truncated: false
+- type: source_file
+  path: Benchmarks/Benchmarks/HTTPFieldsBenchmarks/Benchmarks.swift
+  blob_sha: e4cec5d83bd85366d3ac770422bddad8a18e1c35
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Benchmarks/HTTPFieldsBenchmarks/HTTPFieldsScalingBenchmarks.swift
+  blob_sha: c513ca7f9b1ba5d7fe48f32b5abebdfc283377c2
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Benchmarks/HTTPFieldsBenchmarks/HTTPFieldsScalingFixtures.swift
+  blob_sha: 447a4b2ddc4e905f6fb4784d97e42eefec2cc493
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Benchmarks/HTTPTypesFoundationBenchmarks/Benchmarks.swift
+  blob_sha: 01d8b98317e48294d7e8ffba35717281619edde1
+  retrieved: true

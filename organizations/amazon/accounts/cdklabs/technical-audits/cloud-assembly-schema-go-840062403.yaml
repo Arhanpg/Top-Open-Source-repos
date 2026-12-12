@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:03:39+00:00'
+evidence_fingerprint: 6ef9f5c094bd0ec9379f07a8b48f7b94805791c0e931c9bf7ec884e3da18b7b2
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cloud-assembly-schema-go
+  repository_id: 840062403
+  url: https://github.com/cdklabs/cloud-assembly-schema-go
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T21:56:12Z'
+  stars: 0
+  readme_url: https://github.com/cdklabs/cloud-assembly-schema-go/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 847260ca5152a8bc296dc62b079cd4828de63e8a
+  manifest_paths:
+  - awscdkcloudassemblyschema/go.mod
+  source_files_inspected:
+  - awscdkcloudassemblyschema/main.go
+  - awscdkcloudassemblyschema/AmiContextQuery.go
+  - awscdkcloudassemblyschema/ArtifactManifest.go
+  - awscdkcloudassemblyschema/ArtifactMetadataEntryType.go
+  repository_tree:
+    status: captured
+    sha: a578c5445281e973cfcfb0f84fb4d389147db2bc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'TODO: Fill this README out!'
+  why_used: 'TODO: Fill this README out!'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/jsii-runtime-go
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: awscdkcloudassemblyschema/main.go,
+    awscdkcloudassemblyschema/AmiContextQuery.go, awscdkcloudassemblyschema/ArtifactManifest.go, awscdkcloudassemblyschema/ArtifactMetadataEntryType.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cloud-assembly-schema-go/blob/main/README.md
+  path: README.md
+  blob_sha: 847260ca5152a8bc296dc62b079cd4828de63e8a
+  retrieved: true
+- type: manifest
+  path: awscdkcloudassemblyschema/go.mod
+  blob_sha: b14c8d9ae055ade8d0eef6567dda0f4185e413e8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 193605
+- type: Git tree
+  status: captured
+  sha: a578c5445281e973cfcfb0f84fb4d389147db2bc
+  truncated: false
+- type: source_file
+  path: awscdkcloudassemblyschema/main.go
+  blob_sha: e36a023842576e2a8f66488ad1ff517667358e94
+  retrieved: true
+- type: source_file
+  path: awscdkcloudassemblyschema/AmiContextQuery.go
+  blob_sha: 2a1d2ffda36ab4ac0f515ff61227cf397007ce64
+  retrieved: true
+- type: source_file
+  path: awscdkcloudassemblyschema/ArtifactManifest.go
+  blob_sha: 0372b07a305e802e73aec5b076aac8d0e2954ee8
+  retrieved: true
+- type: source_file
+  path: awscdkcloudassemblyschema/ArtifactMetadataEntryType.go
+  blob_sha: ffa56881ead4f5190b1ccc20980a4f9e1f9c6ab6
+  retrieved: true

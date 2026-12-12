@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-organizations-tag-inventory](https://github.com/aws-samples/aws-organizations-tag-inventory)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-organizations-tag-inventory/blob/main/README.md)
-- README blob SHA: 0fe757508b4e87ae68eadbd9034efd8f3481cc7e
-- README bytes captured: 11480
+- README blob SHA: 6bf9207e90f1ef4477ac8342e6dbed0918a259b8
+- README bytes captured: 13665
 - README truncated at capture limit: False
 - Repository ID: 674297141
 - Evidence state: evidence captured; manual review pending
@@ -23,15 +23,19 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T11:13:26+00:00
+- Captured: 2026-12-12T02:34:20+00:00
 
 ### Short excerpt (up to 300 words)
 
-> The solution consists of All accounts (central and Per the Search API
+> The solution consists of All accounts (central and This repository is provided
 
 ### README headings
 
 - aws-organizations-tag-inventory
+- Security notice
+- Known issue: unscoped write access to the central tag-inventory bucket
+- If you have already deployed this sample
+- Reporting security issues
 - Architecture
 - Spoke Account State Machine
 - Deployment
@@ -57,9 +61,9 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > All accounts (central and
 
-### Limitations and security: A note on AWS Resource Explorer Search API limitations
+### Limitations and security: Security notice
 
-> Per the Search API
+> This repository is provided
 
 ## GitHub language statistics
 
@@ -86,8 +90,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT-0
 - Stars at capture: 25
 - Forks at capture: 12
-- Last updated: 2026-11-12T00:42:02Z
-- Last pushed: 2024-02-28T18:36:46Z
+- Last updated: 2026-12-04T21:14:08Z
+- Last pushed: 2026-12-04T21:12:49Z
 - Topics: aws, awsorganizations, awstagging
 
 ## Required manual review

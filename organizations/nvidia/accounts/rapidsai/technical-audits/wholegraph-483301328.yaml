@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:10:08+00:00'
+evidence_fingerprint: 9d18cfaac24eeeff24a344fc62a55107c654c044d97ef0f547adc9cb65f288d7
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/wholegraph
+  repository_id: 483301328
+  url: https://github.com/rapidsai/wholegraph
+  description: WholeGraph - large scale Graph Neural Networks
+  default_branch: branch-24.12
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-25T14:53:02Z'
+  stars: 106
+  readme_url: https://github.com/rapidsai/wholegraph/blob/branch-24.12/README.md
+  readme_path: README.md
+  readme_sha: be59257fe8bdeae1a440381b5e6b856b77daae1b
+  manifest_paths:
+  - cpp/CMakeLists.txt
+  - cpp/bench/CMakeLists.txt
+  - cpp/tests/CMakeLists.txt
+  - python/pylibwholegraph/CMakeLists.txt
+  - python/pylibwholegraph/pyproject.toml
+  - python/pylibwholegraph/pylibwholegraph/binding/CMakeLists.txt
+  source_files_inspected:
+  - cpp/src/cuda_macros.cpp
+  - cpp/src/cuda_macros.hpp
+  - cpp/src/error.hpp
+  - cpp/src/graph_ops/append_unique.cpp
+  repository_tree:
+    status: captured
+    sha: 37fdb55c53f4153a1bb6a7260bdc6c0014123183
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > This repo is deprecated and replaced by https://github.com/rapidsai/cugraph-gnn'
+  why_used: WholeGraph - large scale Graph Neural Networks
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - C++
+    - Python
+    - Cython
+    - C
+    - CMake
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - numpy
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cpp/src/cuda_macros.cpp,
+    cpp/src/cuda_macros.hpp, cpp/src/error.hpp, cpp/src/graph_ops/append_unique.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/wholegraph/blob/branch-24.12/README.md
+  path: README.md
+  blob_sha: be59257fe8bdeae1a440381b5e6b856b77daae1b
+  retrieved: true
+- type: manifest
+  path: cpp/CMakeLists.txt
+  blob_sha: 7abad48c963cd70bc5b36e5fddf3765d7cfb9e04
+  retrieved: true
+- type: manifest
+  path: cpp/bench/CMakeLists.txt
+  blob_sha: 7736c04be972e1e551293e52ed81d0e351921c7f
+  retrieved: true
+- type: manifest
+  path: cpp/tests/CMakeLists.txt
+  blob_sha: 04d5973c28a19d59575c91d5868f7e84e0a105bf
+  retrieved: true
+- type: manifest
+  path: python/pylibwholegraph/CMakeLists.txt
+  blob_sha: f9cb546796f086db223609048b616c1564cb3c42
+  retrieved: true
+- type: manifest
+  path: python/pylibwholegraph/pyproject.toml
+  blob_sha: 689ac021a75d9102d47e36cd3295c9ed6a94c236
+  retrieved: true
+- type: manifest
+  path: python/pylibwholegraph/pylibwholegraph/binding/CMakeLists.txt
+  blob_sha: 536722883fe372ecca9567f25d1d204dbfbf9390
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 856431
+    C++: 676927
+    Python: 267384
+    Cython: 98128
+    C: 81927
+    CMake: 31573
+    Shell: 23498
+    HTML: 2352
+- type: Git tree
+  status: captured
+  sha: 37fdb55c53f4153a1bb6a7260bdc6c0014123183
+  truncated: false
+- type: source_file
+  path: cpp/src/cuda_macros.cpp
+  blob_sha: 6fcd2adc2bcfb8772fa45720de1f381229a797f1
+  retrieved: true
+- type: source_file
+  path: cpp/src/cuda_macros.hpp
+  blob_sha: fdaa5ee8eadc2e6312617275fb12f409d7ad4e7c
+  retrieved: true
+- type: source_file
+  path: cpp/src/error.hpp
+  blob_sha: 00c499dd96cf05f3849ccdfa699a7bcd1c2612a9
+  retrieved: true
+- type: source_file
+  path: cpp/src/graph_ops/append_unique.cpp
+  blob_sha: 2577638c1f371a98df372e21dd85ca7c06efc47d
+  retrieved: true

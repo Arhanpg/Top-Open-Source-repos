@@ -1,0 +1,156 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:04:48+00:00'
+evidence_fingerprint: 3fdc9371c5091c290b72c2bf5bb28089e7f6dce5d36d538760e23ad14b29f443
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/digital-manufacturing-extension-samples
+  repository_id: 248290661
+  url: https://github.com/SAP-samples/digital-manufacturing-extension-samples
+  description: Use these sample extensions to learn how to build your own extensions on top of SAP Digital Manufacturing.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T19:28:22Z'
+  stars: 61
+  readme_url: https://github.com/SAP-samples/digital-manufacturing-extension-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8729da4860310b84772d2505e4e8399975e34bdc
+  manifest_paths:
+  - dm-archive/AuditlogUIExtension/package.json
+  - dm-coreplugin-extensions/plugins/package.json
+  - dm-extension-scenarios/cap-custom-plugins/package.json
+  - dm-inapp-service-extensions/dm-custom-api/package.json
+  - dm-inapp-service-extensions/sample-service-extension/package.json
+  - dm-sidebyside-extension/SideBySide_MaintPersonnelId_CF/package.json
+  source_files_inspected:
+  - dm-inapp-service-extensions/api-mssql-nodejs/app/server.js
+  - dm-sidebyside-extension/SideBySide_MaintPersonnelIdAndReasonCode/api-nodejs/app/server.js
+  - dm-extension-scenarios/advanced-audit-log-viewer/AuditlogMSExtension/srv/server.js
+  - dm-inapp-service-extensions/dm-custom-api/index.js
+  repository_tree:
+    status: captured
+    sha: 366469ee052f453be2f0fe73139c109f034bccad
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SAP Digital Manufacturing provides an out-of-the-box Manufacturing Execution System (MES) to run production
+    on the shop floor. However, based on the experience gained from customer and partner projects, we also know
+    that a successful MES must have the capability to be extended. With the new releases of Digital Manufacturing,
+    the options for extensibility have made a significant step forward. Using the sample extensions provided will
+    allow you to learn and understand how to build your own extensions to use with SAP Digital Manufacturing.
+  why_used: Use these sample extensions to learn how to build your own extensions on top of SAP Digital Manufacturing.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - XSLT
+    - HTML
+    - CSS
+    - Dockerfile
+    - TSQL
+    - Java
+    - Shell
+    - CAP CDS
+    - Groovy
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/sqlite'
+    - '@sap-cloud-sdk/http-client'
+    - '@sap-cloud-sdk/resilience'
+    - '@sap/approuter'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - '@sap/logging'
+    - '@sap/xsenv'
+    - '@sap/xssec'
+    - '@ui5/cli'
+    - axios
+    - body-parser
+    - express
+    - generator-dmcpodplugin
+    - mbt
+    - passport
+    - qs
+    - rimraf
+    - sap-cf-axios
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dm-inapp-service-extensions/api-mssql-nodejs/app/server.js,
+    dm-sidebyside-extension/SideBySide_MaintPersonnelIdAndReasonCode/api-nodejs/app/server.js, dm-extension-scenarios/advanced-audit-log-viewer/AuditlogMSExtension/srv/server.js,
+    dm-inapp-service-extensions/dm-custom-api/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/digital-manufacturing-extension-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 8729da4860310b84772d2505e4e8399975e34bdc
+  retrieved: true
+- type: manifest
+  path: dm-archive/AuditlogUIExtension/package.json
+  blob_sha: a9cc662268dfbf5d41a96bd1dd327033de334f43
+  retrieved: true
+- type: manifest
+  path: dm-coreplugin-extensions/plugins/package.json
+  blob_sha: 5b956017270950e3b4e9fd429364430d0f8f6285
+  retrieved: true
+- type: manifest
+  path: dm-extension-scenarios/cap-custom-plugins/package.json
+  blob_sha: dea6067554f54a9304d06ea999b46364b6dbe2e1
+  retrieved: true
+- type: manifest
+  path: dm-inapp-service-extensions/dm-custom-api/package.json
+  blob_sha: 47cfb05de9286d1e1e6d35c411f1ef1085837c5b
+  retrieved: true
+- type: manifest
+  path: dm-inapp-service-extensions/sample-service-extension/package.json
+  blob_sha: aad9d7c14bc48e0fcff981dfd2f29d134ab7c942
+  retrieved: true
+- type: manifest
+  path: dm-sidebyside-extension/SideBySide_MaintPersonnelId_CF/package.json
+  blob_sha: 208e141db99f5811a0e51d84d6a9f0ef16520c28
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 877511
+    XSLT: 290915
+    HTML: 79505
+    CSS: 7864
+    Dockerfile: 1672
+    TSQL: 1542
+    Java: 1516
+    Shell: 690
+    CAP CDS: 681
+    Groovy: 674
+- type: Git tree
+  status: captured
+  sha: 366469ee052f453be2f0fe73139c109f034bccad
+  truncated: false
+- type: source_file
+  path: dm-inapp-service-extensions/api-mssql-nodejs/app/server.js
+  blob_sha: 74d2d47f503a0c09f4c17f8a16619fb1ac58ce95
+  retrieved: true
+- type: source_file
+  path: dm-sidebyside-extension/SideBySide_MaintPersonnelIdAndReasonCode/api-nodejs/app/server.js
+  blob_sha: 547672a0245b252523cc062804eee649a76247e6
+  retrieved: true
+- type: source_file
+  path: dm-extension-scenarios/advanced-audit-log-viewer/AuditlogMSExtension/srv/server.js
+  blob_sha: 2be4af56c1498c5e07431dc3042cd5e76ad7fdb9
+  retrieved: true
+- type: source_file
+  path: dm-inapp-service-extensions/dm-custom-api/index.js
+  blob_sha: d5a93987f33980d914cf3ae2bb8d6b9885ab850d
+  retrieved: true

@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:00:11+00:00'
+evidence_fingerprint: 7f3bcd642308cbe7b1c2cc7fd9e4d7ac580cfb04a382170163bddffd43965a00
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-codeguru-cli
+  repository_id: 439319434
+  url: https://github.com/aws/aws-codeguru-cli
+  description: Command line wrapper to interact with CodeGuru Reviewer
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-13T19:53:18Z'
+  stars: 23
+  readme_url: https://github.com/aws/aws-codeguru-cli/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a7a923235bbf58503f0a8c0a97f17eace118b4b4
+  manifest_paths:
+  - build.gradle
+  source_files_inspected:
+  - src/main/java/com/amazonaws/gurureviewercli/Main.java
+  - src/main/java/com/amazonaws/gurureviewercli/adapter/ArtifactAdapter.java
+  - src/main/java/com/amazonaws/gurureviewercli/adapter/AssociationAdapter.java
+  - src/main/java/com/amazonaws/gurureviewercli/adapter/GitAdapter.java
+  repository_tree:
+    status: captured
+    sha: 63d87305b2eecfc97b49bf6824babaacfc0aa67b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Simple CLI wrapper for CodeGuru reviewer that provides a one-line command to scan a local clone of a
+    repository and receive results. This CLI wraps the AWS CLI commands to communicate with AWS CodeGuru Reviewer.
+    Using CodeGuru Reviewer may generate metering fees in your AWS account. See the CodeGuru Reviewer pricing for
+    details.
+  why_used: Command line wrapper to interact with CodeGuru Reviewer
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Perl
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/gurureviewercli/Main.java,
+    src/main/java/com/amazonaws/gurureviewercli/adapter/ArtifactAdapter.java, src/main/java/com/amazonaws/gurureviewercli/adapter/AssociationAdapter.java,
+    src/main/java/com/amazonaws/gurureviewercli/adapter/GitAdapter.java'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-codeguru-cli/blob/main/README.md
+  path: README.md
+  blob_sha: a7a923235bbf58503f0a8c0a97f17eace118b4b4
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 9c68b7b43c6a099c2437192a2e5a499f465b7b5d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 152562
+    Shell: 63732
+    Perl: 13308
+- type: Git tree
+  status: captured
+  sha: 63d87305b2eecfc97b49bf6824babaacfc0aa67b
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/gurureviewercli/Main.java
+  blob_sha: 46c3e047b90d4d4f2f8621e82564bf56c779f468
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/gurureviewercli/adapter/ArtifactAdapter.java
+  blob_sha: 10ddf6c4e6eb4f835bf99701242e072030586c78
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/gurureviewercli/adapter/AssociationAdapter.java
+  blob_sha: 2d593dc7ad78c1a91fcba7214eb7de0f862cc830
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/gurureviewercli/adapter/GitAdapter.java
+  blob_sha: d27e56362c03f4e5251a6bbb01e0f5e6c36c40b2
+  retrieved: true

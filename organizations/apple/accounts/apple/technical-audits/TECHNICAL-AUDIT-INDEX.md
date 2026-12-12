@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-12-11T11:36:59+00:00
+Updated: 2026-12-12T03:11:44+00:00
 
 ## Status counts
 
-- evidence_only: 130
+- evidence_only: 139
 - insufficient_evidence: 1
 - manual_reviewed: 7
 
@@ -147,6 +147,15 @@ Updated: 2026-12-11T11:36:59+00:00
 | swift-distributed-tracing-extras-303914465 | evidence_only | [swift-distributed-tracing-extras-303914465.md](swift-distributed-tracing-extras-303914465.md) | [swift-distributed-tracing-extras-303914465.yaml](swift-distributed-tracing-extras-303914465.yaml) |
 | swift-homomorphic-encryption-816358583 | evidence_only | [swift-homomorphic-encryption-816358583.md](swift-homomorphic-encryption-816358583.md) | [swift-homomorphic-encryption-816358583.yaml](swift-homomorphic-encryption-816358583.yaml) |
 | swift-homomorphic-encryption-protobuf-816361380 | evidence_only | [swift-homomorphic-encryption-protobuf-816361380.md](swift-homomorphic-encryption-protobuf-816361380.md) | [swift-homomorphic-encryption-protobuf-816361380.yaml](swift-homomorphic-encryption-protobuf-816361380.yaml) |
+| swift-http-api-proposal-1100714333 | evidence_only | [swift-http-api-proposal-1100714333.md](swift-http-api-proposal-1100714333.md) | [swift-http-api-proposal-1100714333.yaml](swift-http-api-proposal-1100714333.yaml) |
+| swift-http-structured-headers-276707246 | evidence_only | [swift-http-structured-headers-276707246.md](swift-http-structured-headers-276707246.md) | [swift-http-structured-headers-276707246.yaml](swift-http-structured-headers-276707246.yaml) |
+| swift-http-types-567482582 | evidence_only | [swift-http-types-567482582.md](swift-http-types-567482582.md) | [swift-http-types-567482582.yaml](swift-http-types-567482582.yaml) |
+| swift-internals-50141247 | evidence_only | [swift-internals-50141247.md](swift-internals-50141247.md) | [swift-internals-50141247.yaml](swift-internals-50141247.yaml) |
+| swift-issues-484929857 | evidence_only | [swift-issues-484929857.md](swift-issues-484929857.md) | [swift-issues-484929857.yaml](swift-issues-484929857.yaml) |
+| swift-libcxx-159257562 | evidence_only | [swift-libcxx-159257562.md](swift-libcxx-159257562.md) | [swift-libcxx-159257562.yaml](swift-libcxx-159257562.yaml) |
+| swift-llbuild2-265292941 | evidence_only | [swift-llbuild2-265292941.md](swift-llbuild2-265292941.md) | [swift-llbuild2-265292941.yaml](swift-llbuild2-265292941.yaml) |
+| swift-lldb-44838862 | evidence_only | [swift-lldb-44838862.md](swift-lldb-44838862.md) | [swift-lldb-44838862.yaml](swift-lldb-44838862.yaml) |
+| swift-llvm-45423417 | evidence_only | [swift-llvm-45423417.md](swift-llvm-45423417.md) | [swift-llvm-45423417.yaml](swift-llvm-45423417.yaml) |
 | swiftusd-1027849444 | evidence_only | [swiftusd-1027849444.md](swiftusd-1027849444.md) | [swiftusd-1027849444.yaml](swiftusd-1027849444.yaml) |
 | swiftusd-ast-answerer-1027849920 | evidence_only | [swiftusd-ast-answerer-1027849920.md](swiftusd-ast-answerer-1027849920.md) | [swiftusd-ast-answerer-1027849920.yaml](swiftusd-ast-answerer-1027849920.yaml) |
 | swiftusd-tests-1027849686 | evidence_only | [swiftusd-tests-1027849686.md](swiftusd-tests-1027849686.md) | [swiftusd-tests-1027849686.yaml](swiftusd-tests-1027849686.yaml) |

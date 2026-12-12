@@ -6,8 +6,8 @@
 - Repository: [aws-samples/amazon-ecs-configmaps-example](https://github.com/aws-samples/amazon-ecs-configmaps-example)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/amazon-ecs-configmaps-example/blob/main/README.md)
-- README blob SHA: b472a4dbf2f2ac654af1c04d2a2bf8ffd3bbbe90
-- README bytes captured: 7423
+- README blob SHA: 771a6b0222a242ca0cbef557783789df0b5bb51e
+- README bytes captured: 8163
 - README truncated at capture limit: False
 - Repository ID: 528423951
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T04:46:11+00:00
+- Captured: 2026-12-12T02:23:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,11 +35,12 @@ This is repository-owner metadata, not an independently verified technical summa
 - init container
 - Building the init container:
 - Build the Container Image
-- Push the Container Image to the Image Repository
+- Create a docker-container builder for multi-platform zstd builds (one-time setup)
+- Build and push a multi-platform image with zstd compressed layers
 - Example
 - Create the Task Definition
-- Ensure to replace the S3 Bucket created by the Cloudformation Template
-- To then run the task you need to pass back in an existing resources.
+- Upload index.html to the S3 bucket created by the CloudFormation template
+- To then run the task you need to pass in existing resources.
 - License
 
 ## README section evidence excerpts
@@ -56,8 +57,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 1,330 |
-| Dockerfile | 735 |
+| Shell | 1,638 |
+| Dockerfile | 732 |
 
 ## Build and dependency manifest paths
 
@@ -77,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 14
 - Forks at capture: 4
 - Last updated: 2026-05-22T13:11:45Z
-- Last pushed: 2024-12-09T13:54:05Z
+- Last pushed: 2026-11-26T11:39:54Z
 - Topics: Not supplied
 
 ## Required manual review

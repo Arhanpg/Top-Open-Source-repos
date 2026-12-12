@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T17:04:03+00:00
+- Captured: 2026-12-12T02:32:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -91,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 73
 - Forks at capture: 24
 - Last updated: 2026-09-29T12:12:06Z
-- Last pushed: 2026-10-30T05:33:55Z
+- Last pushed: 2026-12-05T23:06:02Z
 - Topics: aws-sso, aws-sso-for-enterprise
 
 ## Required manual review

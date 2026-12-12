@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:02:35+00:00'
+evidence_fingerprint: d8cfffc5daec77c5c99b6059370b002f976a112cefec70c3b3eacbc66bc00dc3
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-java-vm-hello
+  repository_id: 16163869
+  url: https://github.com/GoogleCloudPlatform/appengine-java-vm-hello
+  description: VM Runtime Java simple 'hello world' app
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-05-18T22:37:22Z'
+  stars: 12
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-java-vm-hello/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 128f34ea6e96e472bf2b890e69c9367a26f00785
+  manifest_paths:
+  - pom.xml
+  - java-repo-tools/pom.xml
+  - java-repo-tools/test/pom.xml
+  source_files_inspected:
+  - src/main/java/com/google/appengine/demos/hello/server/HelloInfo.java
+  repository_tree:
+    status: captured
+    sha: b01ad58f6db2f24d6316f0de71babe7fe308ae0b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is no longer actively developed or maintained.
+  why_used: VM Runtime Java simple 'hello world' app
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - appengine-api-1.0-sdk
+    - cobertura-maven-plugin
+    - coveralls-maven-plugin
+    - gcloud-maven-plugin
+    - hello
+    - junit
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-failsafe-plugin
+    - maven-surefire-plugin
+    - maven-war-plugin
+    - servlet-api
+    - shared-configuration
+    - shared-configuration-test
+    - truth
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/appengine/demos/hello/server/HelloInfo.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-java-vm-hello/blob/master/README.md
+  path: README.md
+  blob_sha: 128f34ea6e96e472bf2b890e69c9367a26f00785
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 1992b887379bf24a9c67b394c2181276921863e9
+  retrieved: true
+- type: manifest
+  path: java-repo-tools/pom.xml
+  blob_sha: e86bda86f7b7513b893f1bc1114e1b1f42f1afa7
+  retrieved: true
+- type: manifest
+  path: java-repo-tools/test/pom.xml
+  blob_sha: 96f42c5f06a4da82aa9fc80a1a9aa225ab53e578
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 4642
+- type: Git tree
+  status: captured
+  sha: b01ad58f6db2f24d6316f0de71babe7fe308ae0b
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/appengine/demos/hello/server/HelloInfo.java
+  blob_sha: 5732cc4b308c29b2a22b9da3fef9b558966c2bb5
+  retrieved: true

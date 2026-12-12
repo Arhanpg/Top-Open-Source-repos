@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:48:11+00:00'
+evidence_fingerprint: 9576362e214ab75caaf4646bfb83d0552d488b63b87311f11b49b253c547cbe5
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-guestbook-python
+  repository_id: 6730561
+  url: https://github.com/GoogleCloudPlatform/appengine-guestbook-python
+  description: Guestbook is an example application showing basic usage of Google App Engine
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T20:44:40Z'
+  stars: 241
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-guestbook-python/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4b743306e694db31bf396d1130860fadef344c40
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - bootstrap/js/bootstrap.js
+  - bootstrap/js/bootstrap.min.js
+  - e2e/test_e2e.py
+  - guestbook.py
+  repository_tree:
+    status: captured
+    sha: 438912982b03938aece1537802789c1b2af6b867
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is no longer actively developed or maintained.
+  why_used: Guestbook is an example application showing basic usage of Google App Engine
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bootstrap/js/bootstrap.js,
+    bootstrap/js/bootstrap.min.js, e2e/test_e2e.py, guestbook.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-guestbook-python/blob/master/README.md
+  path: README.md
+  blob_sha: 4b743306e694db31bf396d1130860fadef344c40
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 3f172f246a8607eee9776cc8d6b18250bf1a6a4d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5055
+    HTML: 2539
+    Makefile: 888
+- type: Git tree
+  status: captured
+  sha: 438912982b03938aece1537802789c1b2af6b867
+  truncated: false
+- type: source_file
+  path: bootstrap/js/bootstrap.js
+  blob_sha: c298ee42e30383099fae3b4930e3ca6b0bf51384
+  retrieved: true
+- type: source_file
+  path: bootstrap/js/bootstrap.min.js
+  blob_sha: 95c5ac5ee61d40a7d6ede857d834fdbee88e9c5f
+  retrieved: true
+- type: source_file
+  path: e2e/test_e2e.py
+  blob_sha: 1028a570c13b39576b88423d8f9c8ebcb1bf10c0
+  retrieved: true
+- type: source_file
+  path: guestbook.py
+  blob_sha: 1fc0bc499442b755598e5c25d4b98603f31e289f
+  retrieved: true

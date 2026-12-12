@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:09:03+00:00'
+evidence_fingerprint: 67255f11058566dadcc0f019e16a17b694338ff8a30f8e54b9b7ad80bb5547cb
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-mission-solutions-auth-server
+  repository_id: 1046397504
+  url: https://github.com/awslabs/amazon-mission-solutions-auth-server
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T18:07:46Z'
+  stars: 4
+  readme_url: https://github.com/awslabs/amazon-mission-solutions-auth-server/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 37d5d9040f0bf9510a6f46df71aba10d59314352
+  manifest_paths:
+  - cdk/package.json
+  - docker/Dockerfile
+  - cdk/lambda/keycloak-config/package.json
+  source_files_inspected:
+  - cdk/bin/app.ts
+  - cdk/index.ts
+  - cdk/lambda/keycloak-config/index.ts
+  - cdk/lambda/keycloak-config/src/aws-utils.ts
+  repository_tree:
+    status: captured
+    sha: 365acc65ce1e0d8bfdff3a6a1caab6c45d889180
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A complete authentication server for Amazon Mission Solutions (AMS) using Keycloak, deployed with AWS
+    CDK.
+  why_used: A complete authentication server for Amazon Mission Solutions (AMS) using Keycloak, deployed with AWS
+    CDK.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - JavaScript
+    - Dockerfile
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-secrets-manager'
+    - '@aws-sdk/client-ssm'
+    - '@eslint/js'
+    - '@types/babel__core'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - aws-cdk-lib
+    - axios
+    - cdk-nag
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-import
+    - eslint-plugin-jest
+    - eslint-plugin-prettier
+    - eslint-plugin-simple-import-sort
+    - fast-check
+    - globals
+    - jest
+    - jose
+    - prettier
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdk/bin/app.ts, cdk/index.ts,
+    cdk/lambda/keycloak-config/index.ts, cdk/lambda/keycloak-config/src/aws-utils.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: - All credentials are stored in AWS Secrets Manager'
+  - 'Security: - Keycloak admin password is randomly generated during deployment'
+  - 'Security: - Database is encrypted at rest and in transit'
+  - 'Security: - TLS is required for public-facing deployments (HTTP-only allowed for internal deployments)'
+  - 'Security: - Automatic ACM certificate creation with DNS validation when hosted zone is provided'
+  - 'Security: - ACM handles automatic certificate renewal (no manual intervention needed)'
+  - 'Security: - Private subnets are used for all resources except the load balancer'
+  - 'Security: - Least-privilege IAM policies for all resources'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-mission-solutions-auth-server/blob/main/README.md
+  path: README.md
+  blob_sha: 37d5d9040f0bf9510a6f46df71aba10d59314352
+  retrieved: true
+- type: manifest
+  path: cdk/package.json
+  blob_sha: c034a12002ceb39d26abba0b16d3fe957377c166
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: ed5675d8d5c3938a2d40c45706be9672752761d8
+  retrieved: true
+- type: manifest
+  path: cdk/lambda/keycloak-config/package.json
+  blob_sha: a8616a5f58549c0e6b79d9ab71a4f29cbb4d7c32
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 437791
+    Shell: 9360
+    JavaScript: 7837
+    Dockerfile: 4624
+    Python: 4327
+- type: Git tree
+  status: captured
+  sha: 365acc65ce1e0d8bfdff3a6a1caab6c45d889180
+  truncated: false
+- type: source_file
+  path: cdk/bin/app.ts
+  blob_sha: ae7313818844ee60e5949bd8d75615f07713715a
+  retrieved: true
+- type: source_file
+  path: cdk/index.ts
+  blob_sha: 60249737a03f88672f742b5a2fe7481bcba2ccc9
+  retrieved: true
+- type: source_file
+  path: cdk/lambda/keycloak-config/index.ts
+  blob_sha: 1dd66099a3f58b6e7e5fe0f16193f745ffc14237
+  retrieved: true
+- type: source_file
+  path: cdk/lambda/keycloak-config/src/aws-utils.ts
+  blob_sha: 9b5b61d0478f761d9c558113d5a1392ef51dea3e
+  retrieved: true

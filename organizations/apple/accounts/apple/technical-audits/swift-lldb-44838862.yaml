@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:06:32+00:00'
+evidence_fingerprint: 91589c2321606f7c95f500dc55450eef018a9940fece65fe0d23dce94e854787
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-lldb
+  repository_id: 44838862
+  url: https://github.com/apple/swift-lldb
+  description: This is the version of LLDB that supports the Swift programming language & REPL.
+  default_branch: stable
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-08T12:16:37Z'
+  stars: 672
+  readme_url: https://github.com/apple/swift-lldb/blob/stable/README.md
+  readme_path: README.md
+  readme_sha: bec580e17353c64b79526063c4e15331d41ae19f
+  manifest_paths:
+  - CMakeLists.txt
+  - docs/CMakeLists.txt
+  - lit/CMakeLists.txt
+  - scripts/CMakeLists.txt
+  - source/CMakeLists.txt
+  - test/CMakeLists.txt
+  source_files_inspected:
+  - lit/Reproducer/Modules/Inputs/main.cpp
+  - lit/Settings/Inputs/main.c
+  - lit/Watchpoint/Inputs/main.cpp
+  - scripts/swig_bot_lib/server.py
+  repository_tree:
+    status: captured
+    sha: 4d28185e7a78a569f9a449f39f183cac3024f711
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The swift-lldb repository is frozen and is preserved for historical purposes only. Active development
+    is now happening in the following repository: https://github.com/apple/llvm-project'
+  why_used: This is the version of LLDB that supports the Swift programming language & REPL.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Swift
+    - C
+    - CMake
+    - Assembly
+    - Objective-C
+    - Makefile
+    - Perl
+    - Objective-C++
+    - Vim Script
+    - Shell
+    - LLVM
+    - DTrace
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lit/Reproducer/Modules/Inputs/main.cpp,
+    lit/Settings/Inputs/main.c, lit/Watchpoint/Inputs/main.cpp, scripts/swig_bot_lib/server.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-lldb/blob/stable/README.md
+  path: README.md
+  blob_sha: bec580e17353c64b79526063c4e15331d41ae19f
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: b206ed5fdcf5a1fd16697eff58c28273077131ca
+  retrieved: true
+- type: manifest
+  path: docs/CMakeLists.txt
+  blob_sha: bfdd50badf6578d841a3f63edcf38b3b1a051034
+  retrieved: true
+- type: manifest
+  path: lit/CMakeLists.txt
+  blob_sha: c45718ff23b3628bf5783cac61e4f44e41234039
+  retrieved: true
+- type: manifest
+  path: scripts/CMakeLists.txt
+  blob_sha: 6a461dd3b168a7883a674c6682acb3755896118e
+  retrieved: true
+- type: manifest
+  path: source/CMakeLists.txt
+  blob_sha: d229f74904a881fee8669ff29678077cdce77864
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: e2727a9eb18a7da12d31406724e83e6925b8341d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 27687071
+    Python: 4680483
+    Swift: 260786
+    C: 198536
+    CMake: 172176
+    Assembly: 130449
+    Objective-C: 106821
+    Makefile: 106804
+    Perl: 72175
+    Objective-C++: 25658
+    Vim Script: 8434
+    Shell: 6573
+    LLVM: 6106
+    DTrace: 334
+- type: Git tree
+  status: captured
+  sha: 4d28185e7a78a569f9a449f39f183cac3024f711
+  truncated: false
+- type: source_file
+  path: lit/Reproducer/Modules/Inputs/main.cpp
+  blob_sha: e6a331bb405baa365d18754b58a613aa0e20b8cc
+  retrieved: true
+- type: source_file
+  path: lit/Settings/Inputs/main.c
+  blob_sha: c029ddd96cd52ed9871ee1d4b55a17f07fbea5b5
+  retrieved: true
+- type: source_file
+  path: lit/Watchpoint/Inputs/main.cpp
+  blob_sha: 9bc5724b9c88c19d0b56a1d86054e1c00ddfc139
+  retrieved: true
+- type: source_file
+  path: scripts/swig_bot_lib/server.py
+  blob_sha: 57fb8d9db4e9de3a9f44d20e846b7de563cfdfe1
+  retrieved: true

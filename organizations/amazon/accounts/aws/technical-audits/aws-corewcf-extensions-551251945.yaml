@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:05:43+00:00'
+evidence_fingerprint: 31716d4dc18811b145bd22e4b84c3b7a2feb537a459b5bc04a08c714cab925c6
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-corewcf-extensions
+  repository_id: 551251945
+  url: https://github.com/aws/aws-corewcf-extensions
+  description: AWS CoreWCF Extensions is a collection of extension libraries for CoreWCF and WCF that provide cloud-native
+    binding for Amazon SQS.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-20T16:46:32Z'
+  stars: 11
+  readme_url: https://github.com/aws/aws-corewcf-extensions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fdbf33055ead7484db2c859754f2ad312104234f
+  manifest_paths: []
+  source_files_inspected:
+  - sample/Server/Program.cs
+  - src/AWS.CoreWCF.Extensions/Common/AmazonServiceExtensions.cs
+  - src/AWS.CoreWCF.Extensions/Common/BasicPolicyTemplates.cs
+  - src/AWS.CoreWCF.Extensions/Common/CreateQueueRequestExtensions.cs
+  repository_tree:
+    status: captured
+    sha: 5808704ff150249df23a18af39c4b36ac7bd67d1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS CoreWCF Extensions is a collection of extension libraries for CoreWCF and WCF that provide cloud-native
+    binding for Amazon SQS.
+  why_used: AWS CoreWCF Extensions is a collection of extension libraries for CoreWCF and WCF that provide cloud-native
+    binding for Amazon SQS.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sample/Server/Program.cs,
+    src/AWS.CoreWCF.Extensions/Common/AmazonServiceExtensions.cs, src/AWS.CoreWCF.Extensions/Common/BasicPolicyTemplates.cs,
+    src/AWS.CoreWCF.Extensions/Common/CreateQueueRequestExtensions.cs'
+  setup_and_usage:
+  - 'Getting Started: For a Full Example, see the sample app.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-corewcf-extensions/blob/main/README.md
+  path: README.md
+  blob_sha: fdbf33055ead7484db2c859754f2ad312104234f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 212187
+    Shell: 493
+- type: Git tree
+  status: captured
+  sha: 5808704ff150249df23a18af39c4b36ac7bd67d1
+  truncated: false
+- type: source_file
+  path: sample/Server/Program.cs
+  blob_sha: 0e14ff0ac80f3b8bb71fae568ceed361b1cdb915
+  retrieved: true
+- type: source_file
+  path: src/AWS.CoreWCF.Extensions/Common/AmazonServiceExtensions.cs
+  blob_sha: 797dc4de992537e68c25e1c9d9a7483e13753a77
+  retrieved: true
+- type: source_file
+  path: src/AWS.CoreWCF.Extensions/Common/BasicPolicyTemplates.cs
+  blob_sha: f3d70f70ca4682af95d2f30c88543ec74a3052c4
+  retrieved: true
+- type: source_file
+  path: src/AWS.CoreWCF.Extensions/Common/CreateQueueRequestExtensions.cs
+  blob_sha: 3ee5ea5334f5521d888f0bb748ed0b2eb75190c0
+  retrieved: true

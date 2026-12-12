@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:58:03+00:00'
+evidence_fingerprint: dd3a309de57e09d28f137ea9c59bae55857638bf340509c08925232469fead7a
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/close-stale-prs
+  repository_id: 764309669
+  url: https://github.com/cdklabs/close-stale-prs
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-06T00:08:29Z'
+  stars: 1
+  readme_url: https://github.com/cdklabs/close-stale-prs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 848e3e7396241a944b10b3198cdaff690648233a
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/stale-prs.ts
+  - .projenrc.ts
+  repository_tree:
+    status: captured
+    sha: aba03577579b22ff8118c6ce97023ea185ffa920
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Common "stale issue/PR" GitHub Actions will trigger on any activity from either side.
+  why_used: Common "stale issue/PR" GitHub Actions will trigger on any activity from either side.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@actions/github'
+    - '@octokit/graphql'
+    - '@stylistic/eslint-plugin'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vercel/ncc'
+    - constructs
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - projen
+    - projen-github-action-typescript
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/stale-prs.ts,
+    .projenrc.ts'
+  setup_and_usage:
+  - 'Usage: Configure an action that runs once per day:'
+  - 'Usage: # Cron format: min hr day month dow'
+  - 'Usage: rix0rrr/close-stale-prs:'
+  - 'Usage: runs-on: ubuntu-latest'
+  - 'Usage: - uses: rix0rrr/close-stale-prs@main'
+  - 'Usage: github-token: ${{ secrets.GITHUB_TOKEN }}'
+  - 'Usage: important-checks-regex: build1|build2'
+  - 'Usage: skip-labels: label1,label2'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/close-stale-prs/blob/main/README.md
+  path: README.md
+  blob_sha: 848e3e7396241a944b10b3198cdaff690648233a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 0747011bc4223d788acf8cf222b6256e47b1f5d7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 16891
+- type: Git tree
+  status: captured
+  sha: aba03577579b22ff8118c6ce97023ea185ffa920
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 1845aa69aee0af5e685af0dd99e49ea7f9a683e9
+  retrieved: true
+- type: source_file
+  path: src/stale-prs.ts
+  blob_sha: 6382b4d1fd14cfaeba002c31ee6ef7c0da1c56a2
+  retrieved: true
+- type: source_file
+  path: .projenrc.ts
+  blob_sha: bde597b704e31d5202dc5e16c569480fb24ba5c2
+  retrieved: true

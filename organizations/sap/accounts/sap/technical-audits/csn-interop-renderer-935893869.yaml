@@ -1,0 +1,152 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:56:19+00:00'
+evidence_fingerprint: 77712604fe1c125a468695546e411e8e65838d5f01fdbf1c8ce2498f7787a582
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/csn-interop-renderer
+  repository_id: 935893869
+  url: https://github.com/SAP/csn-interop-renderer
+  description: Converts documents defined using CSN Interoperability Specification into markdown/HTML human readable
+    documentation pages
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T13:16:39Z'
+  stars: 2
+  readme_url: https://github.com/SAP/csn-interop-renderer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8443347b3bbae6d301a9ae5456b740ce30002cea
+  manifest_paths:
+  - package.json
+  - website/package.json
+  source_files_inspected:
+  - src/components/csn-renderer/index.ts
+  - src/index.ts
+  - src/types/index.ts
+  - src/__tests__/cli.test.ts
+  repository_tree:
+    status: captured
+    sha: 95abe2190c1dcc3541e3267a5df70b275429119a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Converts documents defined using CSN Interoperability Specification into markdown/HTML human readable
+    documentation pages.
+  why_used: Converts documents defined using CSN Interoperability Specification into markdown/HTML human readable
+    documentation pages
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - CSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@docusaurus/core'
+    - '@docusaurus/module-type-aliases'
+    - '@docusaurus/preset-classic'
+    - '@docusaurus/tsconfig'
+    - '@docusaurus/types'
+    - '@expo/spawn-async'
+    - '@monaco-editor/react'
+    - '@open-resource-discovery/ui-components'
+    - '@sap/csn-interop-renderer'
+    - '@sap/csn-interop-specification'
+    - '@sap/eslint-config'
+    - '@tsconfig/docusaurus'
+    - '@tsconfig/node22'
+    - '@types/jest'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/tmp'
+    - classnames
+    - clsx
+    - commander
+    - dompurify
+    - eslint
+    - husky
+    - is-ci
+    - jest
+    - jest-cli
+    - jest-environment-jsdom
+    - jest-junit
+    - jest-watch-typeahead
+    - json-schema-library
+    - lint-staged
+    - marked
+    - marked-gfm-heading-id
+    - monaco-editor
+    - prettier
+    - prism-react-renderer
+    - react
+    - react-dom
+    - react-markdown
+    - rehype-raw
+    - rehype-slug
+    - remark-gfm
+    - rimraf
+    - tmp
+    - ts-jest
+    - tsx
+    - typescript
+    - vite
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/components/csn-renderer/index.ts,
+    src/index.ts, src/types/index.ts, src/__tests__/cli.test.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/csn-interop-renderer/blob/main/README.md
+  path: README.md
+  blob_sha: 8443347b3bbae6d301a9ae5456b740ce30002cea
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 899950901e7c9986da38c39711c1a407bc1e10ec
+  retrieved: true
+- type: manifest
+  path: website/package.json
+  blob_sha: f1554d76b9d0b7bcc2621cb924dd5acb559ae601
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 182491
+    CSS: 36930
+    JavaScript: 4530
+- type: Git tree
+  status: captured
+  sha: 95abe2190c1dcc3541e3267a5df70b275429119a
+  truncated: false
+- type: source_file
+  path: src/components/csn-renderer/index.ts
+  blob_sha: b0d4c2fc2ac94226a5a3712313612f1322977cab
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: c0681d9a71c0822dc0ea1cd21722f984f236cb2b
+  retrieved: true
+- type: source_file
+  path: src/types/index.ts
+  blob_sha: c8ced71ea0b232a3e87db4f282b6ddf618633484
+  retrieved: true
+- type: source_file
+  path: src/__tests__/cli.test.ts
+  blob_sha: b05f6fd0f638bced367841eb024c144088674172
+  retrieved: true

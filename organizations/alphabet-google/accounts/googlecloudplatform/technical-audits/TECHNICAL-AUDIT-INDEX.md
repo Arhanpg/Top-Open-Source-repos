@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-11T11:37:04+00:00
+Updated: 2026-12-12T03:11:39+00:00
 
 ## Status counts
 
-- evidence_only: 123
+- evidence_only: 133
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -109,6 +109,16 @@ Updated: 2026-12-11T11:37:04+00:00
 | appengine-googleanalytics-java-19381776 | evidence_only | [appengine-googleanalytics-java-19381776.md](appengine-googleanalytics-java-19381776.md) | [appengine-googleanalytics-java-19381776.yaml](appengine-googleanalytics-java-19381776.yaml) |
 | appengine-goshorten-10378876 | evidence_only | [appengine-goshorten-10378876.md](appengine-goshorten-10378876.md) | [appengine-goshorten-10378876.yaml](appengine-goshorten-10378876.yaml) |
 | appengine-guestbook-go-20572674 | evidence_only | [appengine-guestbook-go-20572674.md](appengine-guestbook-go-20572674.md) | [appengine-guestbook-go-20572674.yaml](appengine-guestbook-go-20572674.yaml) |
+| appengine-guestbook-java-6988091 | evidence_only | [appengine-guestbook-java-6988091.md](appengine-guestbook-java-6988091.md) | [appengine-guestbook-java-6988091.yaml](appengine-guestbook-java-6988091.yaml) |
+| appengine-guestbook-python-6730561 | evidence_only | [appengine-guestbook-python-6730561.md](appengine-guestbook-python-6730561.md) | [appengine-guestbook-python-6730561.yaml](appengine-guestbook-python-6730561.yaml) |
+| appengine-guestbook-python-cloudsql-6804357 | evidence_only | [appengine-guestbook-python-cloudsql-6804357.md](appengine-guestbook-python-cloudsql-6804357.md) | [appengine-guestbook-python-cloudsql-6804357.yaml](appengine-guestbook-python-cloudsql-6804357.yaml) |
+| appengine-helloworld-php-11620791 | evidence_only | [appengine-helloworld-php-11620791.md](appengine-helloworld-php-11620791.md) | [appengine-helloworld-php-11620791.yaml](appengine-helloworld-php-11620791.yaml) |
+| appengine-java-standard-436425883 | evidence_only | [appengine-java-standard-436425883.md](appengine-java-standard-436425883.md) | [appengine-java-standard-436425883.yaml](appengine-java-standard-436425883.yaml) |
+| appengine-java-vm-cdi-numberguess-26391860 | evidence_only | [appengine-java-vm-cdi-numberguess-26391860.md](appengine-java-vm-cdi-numberguess-26391860.md) | [appengine-java-vm-cdi-numberguess-26391860.yaml](appengine-java-vm-cdi-numberguess-26391860.yaml) |
+| appengine-java-vm-hello-16163869 | evidence_only | [appengine-java-vm-hello-16163869.md](appengine-java-vm-hello-16163869.md) | [appengine-java-vm-hello-16163869.yaml](appengine-java-vm-hello-16163869.yaml) |
+| appengine-java-vm-runtime-25889832 | evidence_only | [appengine-java-vm-runtime-25889832.md](appengine-java-vm-runtime-25889832.md) | [appengine-java-vm-runtime-25889832.yaml](appengine-java-vm-runtime-25889832.yaml) |
+| appengine-java-vm-sudoku-sample-26001960 | evidence_only | [appengine-java-vm-sudoku-sample-26001960.md](appengine-java-vm-sudoku-sample-26001960.md) | [appengine-java-vm-sudoku-sample-26001960.yaml](appengine-java-vm-sudoku-sample-26001960.yaml) |
+| appengine-last-across-the-finish-line-python-6764870 | evidence_only | [appengine-last-across-the-finish-line-python-6764870.md](appengine-last-across-the-finish-line-python-6764870.md) | [appengine-last-across-the-finish-line-python-6764870.yaml](appengine-last-across-the-finish-line-python-6764870.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |
 | bq-otel-exporter-1438789232 | evidence_only | [bq-otel-exporter-1438789232.md](bq-otel-exporter-1438789232.md) | [bq-otel-exporter-1438789232.yaml](bq-otel-exporter-1438789232.yaml) |

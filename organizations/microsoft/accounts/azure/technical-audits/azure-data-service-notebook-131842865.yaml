@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:55:31+00:00'
+evidence_fingerprint: 28a7bccdc7a9b7b2a9745482875e188661ea366f2252af52eaae224338f6d272
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-Data-Service-Notebook
+  repository_id: 131842865
+  url: https://github.com/Azure/Azure-Data-Service-Notebook
+  description: Magic functions for using Jupyter Notebook with Azure Data Service
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-28T16:45:38Z'
+  stars: 6
+  readme_url: https://github.com/Azure/Azure-Data-Service-Notebook/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d9c25748d20e4854ead36db9bfdee3bcb3f515dc
+  manifest_paths:
+  - adlmagics/setup.py
+  source_files_inspected:
+  - adlmagics/adlmagics/__init__.py
+  - adlmagics/adlmagics/adlmagics_main.py
+  - adlmagics/adlmagics/converters/dataframe_converter.py
+  repository_tree:
+    status: captured
+    sha: 1d4b8d8a957d7b02be70e3e0c38092f47aff344a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure Data Service Notebook is a set of extentions for working with Azure Data Service (e.g. Azure Data
+    Lake, HDIsight, CosmosDB, Azure SQL and Azure Data Warehouse etc.) using Jupyter Notebook.
+  why_used: Magic functions for using Jupyter Notebook with Azure Data Service
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: adlmagics/adlmagics/__init__.py,
+    adlmagics/adlmagics/adlmagics_main.py, adlmagics/adlmagics/converters/__init__.py, adlmagics/adlmagics/converters/dataframe_converter.py'
+  setup_and_usage:
+  - 'Installation: - Download and Install python 3.6+'
+  - 'Installation: - Install adlmagic extention :'
+  - 'Installation: pip install --no-cache-dir adlmagics'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-Data-Service-Notebook/blob/master/README.md
+  path: README.md
+  blob_sha: d9c25748d20e4854ead36db9bfdee3bcb3f515dc
+  retrieved: true
+- type: manifest
+  path: adlmagics/setup.py
+  blob_sha: a00ee23dba180612e19961e43cffe49f2cad886c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 137484
+    Python: 111905
+- type: Git tree
+  status: captured
+  sha: 1d4b8d8a957d7b02be70e3e0c38092f47aff344a
+  truncated: false
+- type: source_file
+  path: adlmagics/adlmagics/__init__.py
+  blob_sha: f71c7c547c5784ada99fdc35a9188f398ce31ecd
+  retrieved: true
+- type: source_file
+  path: adlmagics/adlmagics/adlmagics_main.py
+  blob_sha: 27f5b22f4011155a67ce267a26bf5d2d27c8298e
+  retrieved: true
+- type: source_file
+  path: adlmagics/adlmagics/converters/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: adlmagics/adlmagics/converters/dataframe_converter.py
+  blob_sha: e6d0363a3f55cc1b85c80d1456da27c7e4ca0ff0
+  retrieved: true

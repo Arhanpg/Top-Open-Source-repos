@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:54:12+00:00'
+evidence_fingerprint: bd5982343000f52e496be64c075346d1d10d760e78a244aef5449065e0a1eb5f
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/data-pipeline-samples
+  repository_id: 39263327
+  url: https://github.com/amazon-archives/data-pipeline-samples
+  description: This repository hosts sample pipelines
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-05-08T20:06:15Z'
+  stars: 469
+  readme_url: https://github.com/amazon-archives/data-pipeline-samples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 373c4ea709305fd20c18e06c746b3606f181f5b3
+  manifest_paths:
+  - requirements.txt
+  - samples/DynamoDBExportJava/pom.xml
+  - samples/HadoopTerasort/setup.py
+  - samples/helloworld/setup.py
+  - samples/RDStoRedshiftSqoop/setup/Setup.py
+  - samples/RDStoS3/setup/Setup.py
+  source_files_inspected:
+  - samples/DynamoDBExportJava/src/main/java/com/amazonaws/datapipelinesamples/ddbexport/Main.java
+  - samples/DynamoDBExportJava/src/main/java/com/amazonaws/datapipelinesamples/ddbexport/CommandLineArgParser.java
+  - samples/DynamoDBExportJava/src/main/java/com/amazonaws/datapipelinesamples/ddbexport/DDBExportPipelineCreator.java
+  - samples/DynamoDBExportJava/src/main/java/com/amazonaws/datapipelinesamples/ddbexport/DDBExportPipelineObjectCreator.java
+  repository_tree:
+    status: captured
+    sha: 4573fa0438c3d82204257dbf6daea6167a23f632
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: THIS IS A WORK IN PROGRESS =====================
+  why_used: This repository hosts sample pipelines
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - DynamoDBExportSample
+    - aws-java-sdk
+    - awscli
+    - boto3
+    - botocore
+    - colorama
+    - commons-cli
+    - docutils
+    - futures
+    - guava
+    - jmespath
+    - log4j-api
+    - log4j-core
+    - maven-compiler-plugin
+    - maven-shade-plugin
+    - pyasn1
+    - python-dateutil
+    - rsa
+    - six
+    - wheel
+    build_and_package_tools:
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/DynamoDBExportJava/src/main/java/com/amazonaws/datapipelinesamples/ddbexport/Main.java,
+    samples/DynamoDBExportJava/src/main/java/com/amazonaws/datapipelinesamples/ddbexport/CommandLineArgParser.java,
+    samples/DynamoDBExportJava/src/main/java/com/amazonaws/datapipelinesamples/ddbexport/DDBExportPipelineCreator.java,
+    samples/DynamoDBExportJava/src/main/java/com/amazonaws/datapipelinesamples/ddbexport/DDBExportPipelineObjectCreator.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/data-pipeline-samples/blob/master/README.md
+  path: README.md
+  blob_sha: 373c4ea709305fd20c18e06c746b3606f181f5b3
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 03c538112fd27a881723f4e8eff25a93efc33e77
+  retrieved: true
+- type: manifest
+  path: samples/DynamoDBExportJava/pom.xml
+  blob_sha: 63990fd16189c7ad47f6d4d6112bedab220a268e
+  retrieved: true
+- type: manifest
+  path: samples/HadoopTerasort/setup.py
+  blob_sha: 3bf3df31a04dd1ff8e51a032887ba8e7c617e028
+  retrieved: true
+- type: manifest
+  path: samples/helloworld/setup.py
+  blob_sha: 601458ca6ae36e35dbc3a83c03c4aee320b1af25
+  retrieved: true
+- type: manifest
+  path: samples/RDStoRedshiftSqoop/setup/Setup.py
+  blob_sha: eac430a1e2af75c6c3a19a2e04cb7d5e130af1ea
+  retrieved: true
+- type: manifest
+  path: samples/RDStoS3/setup/Setup.py
+  blob_sha: 884d956e769e847d36a0946b4303346843c11715
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4980
+- type: Git tree
+  status: captured
+  sha: 4573fa0438c3d82204257dbf6daea6167a23f632
+  truncated: false
+- type: source_file
+  path: samples/DynamoDBExportJava/src/main/java/com/amazonaws/datapipelinesamples/ddbexport/Main.java
+  blob_sha: 40131bf2a1ef42bf8ae64bc3a2eaa2664f030be3
+  retrieved: true
+- type: source_file
+  path: samples/DynamoDBExportJava/src/main/java/com/amazonaws/datapipelinesamples/ddbexport/CommandLineArgParser.java
+  blob_sha: 286e03e873c865aa26893669b83e4782e01d7e4c
+  retrieved: true
+- type: source_file
+  path: samples/DynamoDBExportJava/src/main/java/com/amazonaws/datapipelinesamples/ddbexport/DDBExportPipelineCreator.java
+  blob_sha: c9598450a9e41d990ee7020e181c6cfa36c069ce
+  retrieved: true
+- type: source_file
+  path: samples/DynamoDBExportJava/src/main/java/com/amazonaws/datapipelinesamples/ddbexport/DDBExportPipelineObjectCreator.java
+  blob_sha: d0447ef7c4d68580cb5d45a0cf31c0f427162f92
+  retrieved: true

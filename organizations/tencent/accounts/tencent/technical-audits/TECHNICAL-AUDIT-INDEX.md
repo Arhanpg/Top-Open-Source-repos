@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-11T11:37:00+00:00
+Updated: 2026-12-12T03:11:55+00:00
 
 ## Status counts
 
-- evidence_only: 122
+- evidence_only: 131
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -138,3 +138,12 @@ Updated: 2026-12-11T11:37:00+00:00
 | shugyo-1468365864 | evidence_only | [shugyo-1468365864.md](shugyo-1468365864.md) | [shugyo-1468365864.yaml](shugyo-1468365864.yaml) |
 | skillhone-1263731684 | evidence_only | [skillhone-1263731684.md](skillhone-1263731684.md) | [skillhone-1263731684.yaml](skillhone-1263731684.yaml) |
 | skills-know-their-neighbors-1317873812 | evidence_only | [skills-know-their-neighbors-1317873812.md](skills-know-their-neighbors-1317873812.md) | [skills-know-their-neighbors-1317873812.yaml](skills-know-their-neighbors-1317873812.yaml) |
+| songbench-1210167233 | evidence_only | [songbench-1210167233.md](songbench-1210167233.md) | [songbench-1210167233.yaml](songbench-1210167233.yaml) |
+| stabletoken-1156771432 | evidence_only | [stabletoken-1156771432.md](stabletoken-1156771432.md) | [stabletoken-1156771432.yaml](stabletoken-1156771432.yaml) |
+| t-block-operation-system-998735458 | evidence_only | [t-block-operation-system-998735458.md](t-block-operation-system-998735458.md) | [t-block-operation-system-998735458.yaml](t-block-operation-system-998735458.yaml) |
+| tad-sim-836582547 | evidence_only | [tad-sim-836582547.md](tad-sim-836582547.md) | [tad-sim-836582547.yaml](tad-sim-836582547.yaml) |
+| taihri-1195909712 | evidence_only | [taihri-1195909712.md](taihri-1195909712.md) | [taihri-1195909712.yaml](taihri-1195909712.yaml) |
+| tbase-220177733 | evidence_only | [tbase-220177733.md](tbase-220177733.md) | [tbase-220177733.yaml](tbase-220177733.yaml) |
+| tcandon-router-1129569614 | evidence_only | [tcandon-router-1129569614.md](tcandon-router-1129569614.md) | [tcandon-router-1129569614.yaml](tcandon-router-1129569614.yaml) |
+| tclainit-552887400 | evidence_only | [tclainit-552887400.md](tclainit-552887400.md) | [tclainit-552887400.yaml](tclainit-552887400.yaml) |
+| tdsframework-962423805 | evidence_only | [tdsframework-962423805.md](tdsframework-962423805.md) | [tdsframework-962423805.yaml](tdsframework-962423805.yaml) |

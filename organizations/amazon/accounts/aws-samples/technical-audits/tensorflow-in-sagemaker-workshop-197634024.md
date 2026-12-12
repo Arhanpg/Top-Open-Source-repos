@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:57:39+00:00
+- Generated: 2026-12-12T02:54:51+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Jupyter Notebook, Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: generate_cifar10_tfrecords.py, training_script/cifar10_keras.py
 - Git tree state: captured
-- Evidence fingerprint: fc323284572ddd22c7e61533597ffef07fa169ccd185bfd4a66b661557a06c09
+- Evidence fingerprint: 679fab9d1af3566e5b401a98a0d8113a148fccdb56290e2faf0c89458e0f732e
 
 ## Unverified / unknown
 

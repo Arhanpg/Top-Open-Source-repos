@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-11T11:37:01+00:00
+Updated: 2026-12-12T03:11:54+00:00
 
 ## Status counts
 
-- evidence_only: 170
+- evidence_only: 180
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -49,12 +49,22 @@ Updated: 2026-12-11T11:37:01+00:00
 | auto-cot-545918043 | evidence_only | [auto-cot-545918043.md](auto-cot-545918043.md) | [auto-cot-545918043.yaml](auto-cot-545918043.yaml) |
 | auto-rag-eval-803206335 | evidence_only | [auto-rag-eval-803206335.md](auto-rag-eval-803206335.md) | [auto-rag-eval-803206335.yaml](auto-rag-eval-803206335.yaml) |
 | autogda-efficient-grounding-verification-in-rag-935069903 | evidence_only | [autogda-efficient-grounding-verification-in-rag-935069903.md](autogda-efficient-grounding-verification-in-rag-935069903.md) | [autogda-efficient-grounding-verification-in-rag-935069903.yaml](autogda-efficient-grounding-verification-in-rag-935069903.yaml) |
+| automated-diagnosis-of-silent-errors-in-llm-inference-1436159210 | evidence_only | [automated-diagnosis-of-silent-errors-in-llm-inference-1436159210.md](automated-diagnosis-of-silent-errors-in-llm-inference-1436159210.md) | [automated-diagnosis-of-silent-errors-in-llm-inference-1436159210.yaml](automated-diagnosis-of-silent-errors-in-llm-inference-1436159210.yaml) |
 | automatic-table-to-graph-generation-938371770 | evidence_only | [automatic-table-to-graph-generation-938371770.md](automatic-table-to-graph-generation-938371770.md) | [automatic-table-to-graph-generation-938371770.yaml](automatic-table-to-graph-generation-938371770.yaml) |
 | automating-relational-machine-learning-1167127630 | evidence_only | [automating-relational-machine-learning-1167127630.md](automating-relational-machine-learning-1167127630.md) | [automating-relational-machine-learning-1167127630.yaml](automating-relational-machine-learning-1167127630.yaml) |
+| avgen-eval-toolkit-708256530 | evidence_only | [avgen-eval-toolkit-708256530.md](avgen-eval-toolkit-708256530.md) | [avgen-eval-toolkit-708256530.yaml](avgen-eval-toolkit-708256530.yaml) |
+| aws-dialogue-qa-pair-generation-554843572 | evidence_only | [aws-dialogue-qa-pair-generation-554843572.md](aws-dialogue-qa-pair-generation-554843572.md) | [aws-dialogue-qa-pair-generation-554843572.yaml](aws-dialogue-qa-pair-generation-554843572.yaml) |
+| aws-intent-detect-neg-implicature-dataset-842479947 | evidence_only | [aws-intent-detect-neg-implicature-dataset-842479947.md](aws-intent-detect-neg-implicature-dataset-842479947.md) | [aws-intent-detect-neg-implicature-dataset-842479947.yaml](aws-intent-detect-neg-implicature-dataset-842479947.yaml) |
+| aws-research-science-698326168 | evidence_only | [aws-research-science-698326168.md](aws-research-science-698326168.md) | [aws-research-science-698326168.yaml](aws-research-science-698326168.yaml) |
 | aws-swing-571593771 | evidence_only | [aws-swing-571593771.md](aws-swing-571593771.md) | [aws-swing-571593771.yaml](aws-swing-571593771.yaml) |
+| azcausal-650218147 | evidence_only | [azcausal-650218147.md](azcausal-650218147.md) | [azcausal-650218147.yaml](azcausal-650218147.yaml) |
+| background-summaries-719806019 | evidence_only | [background-summaries-719806019.md](background-summaries-719806019.md) | [background-summaries-719806019.yaml](background-summaries-719806019.yaml) |
+| barrier-free-synch-proof-1349337047 | evidence_only | [barrier-free-synch-proof-1349337047.md](barrier-free-synch-proof-1349337047.md) | [barrier-free-synch-proof-1349337047.yaml](barrier-free-synch-proof-1349337047.yaml) |
 | bartgraphsumm-399244873 | evidence_only | [bartgraphsumm-399244873.md](bartgraphsumm-399244873.md) | [bartgraphsumm-399244873.yaml](bartgraphsumm-399244873.yaml) |
+| bears-920176297 | evidence_only | [bears-920176297.md](bears-920176297.md) | [bears-920176297.yaml](bears-920176297.yaml) |
 | benchproofer-1415967247 | evidence_only | [benchproofer-1415967247.md](benchproofer-1415967247.md) | [benchproofer-1415967247.yaml](benchproofer-1415967247.yaml) |
 | beyondcorrelation-904499362 | evidence_only | [beyondcorrelation-904499362.md](beyondcorrelation-904499362.md) | [beyondcorrelation-904499362.yaml](beyondcorrelation-904499362.yaml) |
+| bias-bounties-488743531 | evidence_only | [bias-bounties-488743531.md](bias-bounties-488743531.md) | [bias-bounties-488743531.yaml](bias-bounties-488743531.yaml) |
 | blurringblockboundaries-1477592368 | evidence_only | [blurringblockboundaries-1477592368.md](blurringblockboundaries-1477592368.md) | [blurringblockboundaries-1477592368.yaml](blurringblockboundaries-1477592368.yaml) |
 | bopro-iclr-2025-940306804 | evidence_only | [bopro-iclr-2025-940306804.md](bopro-iclr-2025-940306804.md) | [bopro-iclr-2025-940306804.yaml](bopro-iclr-2025-940306804.yaml) |
 | buggy-aware-codelm-853481244 | evidence_only | [buggy-aware-codelm-853481244.md](buggy-aware-codelm-853481244.md) | [buggy-aware-codelm-853481244.yaml](buggy-aware-codelm-853481244.yaml) |

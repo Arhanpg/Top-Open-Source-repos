@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:58:27+00:00'
+evidence_fingerprint: 851ff7538fde9ad749a6a730e3ba1227f84de4c90cbcf7c89984e20cc9488136
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/dotnet-cli-archiver
+  repository_id: 95840821
+  url: https://github.com/dotnet/dotnet-cli-archiver
+  description: null
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-01-05T02:21:12Z'
+  stars: 6
+  readme_url: https://github.com/dotnet/dotnet-cli-archiver/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 874fc2d6cb59d1cc9f7f290b101402fe6f431dcb
+  manifest_paths: []
+  source_files_inspected:
+  - src/Microsoft.DotNet.Archive/CompressionUtility.cs
+  - src/Microsoft.DotNet.Archive/ConsoleProgressReport.cs
+  - src/Microsoft.DotNet.Archive/IndexedArchive.cs
+  - src/Microsoft.DotNet.Archive/LocalizableStrings.Designer.cs
+  repository_tree:
+    status: captured
+    sha: 0730799682e346278bca27054bcd852ce5fb541d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Unknown from inspected evidence
+  why_used: Unknown from inspected evidence
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    - PowerShell
+    - Groovy
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Microsoft.DotNet.Archive/CompressionUtility.cs,
+    src/Microsoft.DotNet.Archive/ConsoleProgressReport.cs, src/Microsoft.DotNet.Archive/IndexedArchive.cs, src/Microsoft.DotNet.Archive/LocalizableStrings.Designer.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/dotnet-cli-archiver/blob/master/README.md
+  path: README.md
+  blob_sha: 874fc2d6cb59d1cc9f7f290b101402fe6f431dcb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 124063
+    Shell: 9493
+    PowerShell: 9298
+    Groovy: 2231
+    Batchfile: 490
+- type: Git tree
+  status: captured
+  sha: 0730799682e346278bca27054bcd852ce5fb541d
+  truncated: false
+- type: source_file
+  path: src/Microsoft.DotNet.Archive/CompressionUtility.cs
+  blob_sha: 285799116be7b13a2820579cba5cd2d4c909de13
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DotNet.Archive/ConsoleProgressReport.cs
+  blob_sha: 9e4557809b14ece582adf6e3be34e309cbc6ae81
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DotNet.Archive/IndexedArchive.cs
+  blob_sha: 9d8cbdfa0d72f9b0444171c02a6165ae1a2dcc55
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DotNet.Archive/LocalizableStrings.Designer.cs
+  blob_sha: e1d4960eaa3923e75c896d2ea19201794dc07a8e
+  retrieved: true

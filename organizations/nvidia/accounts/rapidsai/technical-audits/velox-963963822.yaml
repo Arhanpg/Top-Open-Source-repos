@@ -1,0 +1,173 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:04:32+00:00'
+evidence_fingerprint: 26c78104a2f0fd06d76ace9c30815f89fc9b02695154541521885c67b90ddb61
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/velox
+  repository_id: 963963822
+  url: https://github.com/rapidsai/velox
+  description: A fork of Velox with RAPIDS cuDF as a GPU-accelerated backend. This will be upstreamed to Velox.
+  default_branch: velox-cudf
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-05T05:32:25Z'
+  stars: 8
+  readme_url: https://github.com/rapidsai/velox/blob/velox-cudf/README.md
+  readme_path: README.md
+  readme_sha: 6b8706f4d7a89c33eed60299f1de6faa15be016d
+  manifest_paths:
+  - CMakeLists.txt
+  - Makefile
+  - pyproject.toml
+  - scripts/CMakeLists.txt
+  - velox/CMakeLists.txt
+  - website/package.json
+  source_files_inspected:
+  - website/src/components/HomepageFeatures/index.js
+  - website/src/components/VeloxConBanner/index.js
+  - website/src/pages/index.js
+  - velox/expression/Main.cpp
+  repository_tree:
+    status: captured
+    sha: 7db596117f9ab1484cc2778bb203960709b957c8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Velox is a composable execution engine distributed as an open source C++ library. It provides reusable,
+    extensible, and high-performance data processing components that can be (re-)used to build data management systems
+    focused on different analytical workloads, including batch, interactive, stream processing, and AI/ML. Velox
+    was created by Meta and it is currently developed in partnership with IBM/Ahana, Intel, Voltron Data, Microsoft,
+    ByteDance and many other companies.
+  why_used: A fork of Velox with RAPIDS cuDF as a GPU-accelerated backend. This will be upstreamed to Velox.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - CMake
+    - Python
+    - C
+    - MDX
+    - HTML
+    - Shell
+    - Thrift
+    - JavaScript
+    - Dockerfile
+    - Metal
+    - Yacc
+    - CSS
+    - Makefile
+    - LLVM
+    - HCL
+    - Java
+    - Objective-C++
+    - Objective-C
+    - Nix
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@docusaurus/core'
+    - '@docusaurus/module-type-aliases'
+    - '@docusaurus/plugin-google-gtag'
+    - '@docusaurus/preset-classic'
+    - '@mdx-js/react'
+    - axios
+    - clsx
+    - prism-react-renderer
+    - pyarrow
+    - react
+    - react-dom
+    build_and_package_tools:
+    - CMake configuration
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: website/src/components/HomepageFeatures/index.js,
+    website/src/components/VeloxConBanner/index.js, website/src/pages/index.js, velox/expression/Main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/velox/blob/velox-cudf/README.md
+  path: README.md
+  blob_sha: 6b8706f4d7a89c33eed60299f1de6faa15be016d
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 410f283974b8e27c288169d5ce8df427d969e54e
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 8a603af936e98760581eb604f55508a8f9d3f193
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: d22044ea01b2fab7b6b825ad914e3c7d795e73dc
+  retrieved: true
+- type: manifest
+  path: scripts/CMakeLists.txt
+  blob_sha: 7a06f0a34147fd7582c889b2134ab53fe0b03492
+  retrieved: true
+- type: manifest
+  path: velox/CMakeLists.txt
+  blob_sha: 693a9f1afad801e273bef1b5dbf29708e1a9f00d
+  retrieved: true
+- type: manifest
+  path: website/package.json
+  blob_sha: 5034b791198c4637a98d3fd412d2d589b7fb6a49
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 68825370
+    Cuda: 861400
+    CMake: 714938
+    Python: 681571
+    C: 348991
+    MDX: 304474
+    HTML: 188095
+    Shell: 119893
+    Thrift: 39389
+    JavaScript: 30843
+    Dockerfile: 19603
+    Metal: 17358
+    Yacc: 15934
+    CSS: 10481
+    Makefile: 9897
+    LLVM: 7547
+    HCL: 4484
+    Java: 4204
+    Objective-C++: 3272
+    Objective-C: 2556
+    Nix: 2100
+    Batchfile: 795
+- type: Git tree
+  status: captured
+  sha: 7db596117f9ab1484cc2778bb203960709b957c8
+  truncated: false
+- type: source_file
+  path: website/src/components/HomepageFeatures/index.js
+  blob_sha: beb1752ef728c3314bcd582e3c12e51b7b6df2af
+  retrieved: true
+- type: source_file
+  path: website/src/components/VeloxConBanner/index.js
+  blob_sha: 26200142756009828e71f9110cc85a53b1bb7082
+  retrieved: true
+- type: source_file
+  path: website/src/pages/index.js
+  blob_sha: b5d265f9c44af92b25b097dc20fcb3cf71630a51
+  retrieved: true
+- type: source_file
+  path: velox/expression/Main.cpp
+  blob_sha: 3b55575663ed0ff9f3248592a0217b196a8a70d7
+  retrieved: true

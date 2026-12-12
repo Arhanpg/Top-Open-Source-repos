@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-site-to-site-vpn-private-ip-vpn](https://github.com/aws-samples/aws-site-to-site-vpn-private-ip-vpn)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-site-to-site-vpn-private-ip-vpn/blob/main/README.md)
-- README blob SHA: 2cacff076aa6a3a6d5b5a54179b49b0fd9ed363a
-- README bytes captured: 2565
+- README blob SHA: 14ffb6da6d6a831d693f451d080605ccba3c7845
+- README bytes captured: 5766
 - README truncated at capture limit: False
 - Repository ID: 510259646
 - Evidence state: evidence captured; manual review pending
@@ -23,15 +23,19 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T13:29:50+00:00
+- Captured: 2026-12-12T02:36:44+00:00
 
 ### Short excerpt (up to 300 words)
 
-> See CONTRIBUTING for more
+> The Direct Connect gateway See CONTRIBUTING for more
 
 ### README headings
 
 - AWS Site-to-Site VPN Private IP VPN
+- Routing design
+- Customer gateway prerequisite
+- Upgrading from an earlier version
+- Deleting the deployment
 - References
 - Security
 - License
@@ -39,6 +43,10 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Architecture and design: Routing design
+
+> The Direct Connect gateway
 
 ### Limitations and security: Security
 
@@ -50,15 +58,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 23,019 |
-| TypeScript | 12,489 |
+| TypeScript | 67,827 |
+| HCL | 53,149 |
 | JavaScript | 157 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- cdk/package.json (capture: captured) — dependency clues: @types/jest, @types/jquery, @types/node, @types/prettier, aws-cdk, aws-cdk-lib, constructs, jest, source-map-support, ts-jest, ts-node, typescript
+- cdk/package.json (capture: captured) — dependency clues: @types/jest, @types/js-yaml, @types/node, aws-cdk, aws-cdk-lib, constructs, jest, js-yaml, source-map-support, ts-jest, ts-node, typescript
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -70,9 +78,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 16
-- Forks at capture: 8
+- Forks at capture: 9
 - Last updated: 2025-07-29T15:50:37Z
-- Last pushed: 2026-11-25T22:08:44Z
+- Last pushed: 2026-12-03T09:36:33Z
 - Topics: Not supplied
 
 ## Required manual review

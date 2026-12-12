@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-09T00:53:47+00:00'
-evidence_fingerprint: 84ad0741843e214ac35813e100f77dc3de5f236de4264d840a1ade067810501b
+generated_at: '2026-12-12T02:51:55+00:00'
+evidence_fingerprint: 97d048d65db58154cd4261ef5c8c8c4a622fd3af8cec0667f025a7ee32dcc0be
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -48,7 +48,10 @@ analysis:
     any direct access to the AWS console hosting these SageMaker Domains.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
     frameworks_and_libraries: []
     dependencies:
     - '@aws-sdk/client-sagemaker'
@@ -109,7 +112,10 @@ evidence_sources:
   blob_sha: f9f55f2a7e612c03aed9d8b2bbede44c97aaf701
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 99943
+    JavaScript: 2350
+    Shell: 1840
 - type: Git tree
   status: captured
   sha: 5db95cd03d3089b948a0b5e724194c465aadcd18

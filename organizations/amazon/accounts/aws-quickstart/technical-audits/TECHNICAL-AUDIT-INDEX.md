@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-12-11T11:37:06+00:00
+Updated: 2026-12-12T03:11:38+00:00
 
 ## Status counts
 
-- evidence_only: 167
+- evidence_only: 171
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -180,3 +180,7 @@ Updated: 2026-12-11T11:37:06+00:00
 | terraform-aws-rds-aurora-286642341 | evidence_only | [terraform-aws-rds-aurora-286642341.md](terraform-aws-rds-aurora-286642341.md) | [terraform-aws-rds-aurora-286642341.yaml](terraform-aws-rds-aurora-286642341.yaml) |
 | terraform-aws-tfc-workspace-248323005 | evidence_only | [terraform-aws-tfc-workspace-248323005.md](terraform-aws-tfc-workspace-248323005.md) | [terraform-aws-tfc-workspace-248323005.yaml](terraform-aws-tfc-workspace-248323005.yaml) |
 | terraform-aws-transit-gateway-193154803 | evidence_only | [terraform-aws-transit-gateway-193154803.md](terraform-aws-transit-gateway-193154803.md) | [terraform-aws-transit-gateway-193154803.yaml](terraform-aws-transit-gateway-193154803.yaml) |
+| terraform-aws-vpc-286618302 | evidence_only | [terraform-aws-vpc-286618302.md](terraform-aws-vpc-286618302.md) | [terraform-aws-vpc-286618302.yaml](terraform-aws-vpc-286618302.yaml) |
+| terraform-hashicorp-cts-alb-listener-nia-147831882 | evidence_only | [terraform-hashicorp-cts-alb-listener-nia-147831882.md](terraform-hashicorp-cts-alb-listener-nia-147831882.md) | [terraform-hashicorp-cts-alb-listener-nia-147831882.yaml](terraform-hashicorp-cts-alb-listener-nia-147831882.yaml) |
+| workshop-hashicorp-vault-274764051 | evidence_only | [workshop-hashicorp-vault-274764051.md](workshop-hashicorp-vault-274764051.md) | [workshop-hashicorp-vault-274764051.yaml](workshop-hashicorp-vault-274764051.yaml) |
+| workshop-terraform-modules-281783551 | evidence_only | [workshop-terraform-modules-281783551.md](workshop-terraform-modules-281783551.md) | [workshop-terraform-modules-281783551.yaml](workshop-terraform-modules-281783551.yaml) |

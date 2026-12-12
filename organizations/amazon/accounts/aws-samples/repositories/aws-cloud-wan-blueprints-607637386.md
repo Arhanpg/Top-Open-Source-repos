@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-cloud-wan-blueprints](https://github.com/aws-samples/aws-cloud-wan-blueprints)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-cloud-wan-blueprints/blob/main/README.md)
-- README blob SHA: eb7605fc71c7277cf38703dd78a47aee246584fc
-- README bytes captured: 19256
+- README blob SHA: d7cbf854f6231ee7acf35b7ba481918d92cd0a3b
+- README bytes captured: 19176
 - README truncated at capture limit: False
 - Repository ID: 607637386
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T15:14:24+00:00
+- Captured: 2026-12-12T02:31:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 85,456 |
+| HCL | 112,329 |
 | Makefile | 30,014 |
 
 ## Build and dependency manifest paths
@@ -90,9 +90,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 46
-- Forks at capture: 13
+- Forks at capture: 14
 - Last updated: 2026-11-23T08:17:40Z
-- Last pushed: 2026-11-21T18:52:54Z
+- Last pushed: 2026-12-06T00:24:32Z
 - Topics: aws-cloud-wan, aws-networking, aws-networking-infrastructure, cloud-wan, cloudformation, terraform
 
 ## Required manual review

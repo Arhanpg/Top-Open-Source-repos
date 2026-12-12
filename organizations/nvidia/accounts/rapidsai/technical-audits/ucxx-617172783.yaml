@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:01:48+00:00'
+evidence_fingerprint: 8f110b08795bbe3a18cbfea5cb04bf2faa3ededb4d18c7ae1f2a44f2f8220995
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/ucxx
+  repository_id: 617172783
+  url: https://github.com/rapidsai/ucxx
+  description: null
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T17:26:48Z'
+  stars: 73
+  readme_url: https://github.com/rapidsai/ucxx/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c4848702c65cebb7ce358dadb898a3e6f5a9b781
+  manifest_paths:
+  - pyproject.toml
+  - .devcontainer/Dockerfile
+  - cpp/CMakeLists.txt
+  - cpp/benchmarks/CMakeLists.txt
+  - cpp/examples/CMakeLists.txt
+  - cpp/python/CMakeLists.txt
+  source_files_inspected:
+  - cpp/python/src/exception.cpp
+  - cpp/python/src/future.cpp
+  - cpp/python/src/notifier.cpp
+  - cpp/python/src/python_future.cpp
+  repository_tree:
+    status: captured
+    sha: 088b2f3e23c0a81268dc0dd641f970af7c10186b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: UCXX is an object-oriented C++ interface for UCX, with native support for Python bindings.
+  why_used: UCXX is an object-oriented C++ interface for UCX, with native support for Python bindings.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Cython
+    - Shell
+    - CMake
+    - Dockerfile
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cpp/python/src/exception.cpp,
+    cpp/python/src/future.cpp, cpp/python/src/notifier.cpp, cpp/python/src/python_future.cpp'
+  setup_and_usage:
+  - 'Building and testing against a custom UCX installation: UCXX''s conda packages and wheels depend on UCX from
+    conda-forge and the libucx-cu* wheels, respectively. To run UCXX''s CI scripts against a UCX installation provided
+    by other means (e.g., built from source), set UCXX_NO_LIBUCX=true. This is intended for testing only and has
+    several non-obvious requirements and limitations (for example, UCX''s locati'
+  - 'Basic Usage: Below is an example of running a server first, followed by the client connecting to the server
+    on the localhost (same as 127.0.0.1). Both processes specify a list of parameters, which are the message size
+    in bytes (-s 1000000000), the number of iterations to perform (-n 10) and the progress mode (-P polling).'
+  - 'Basic Usage: $ UCX_TCP_CM_REUSEADDR=y ./benchmarks/ucxx_perftest -s 1000000000 -n 10 -P polling &'
+  - 'Basic Usage: $ ./benchmarks/ucxx_perftest -s 1000000000 -n 10 -P polling localhost'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/ucxx/blob/main/README.md
+  path: README.md
+  blob_sha: c4848702c65cebb7ce358dadb898a3e6f5a9b781
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 872b95aa004e900afc8aa1e367812d93bc18acf7
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 9dabba0155e811cbcfa554bfd8ef64d1220351dc
+  retrieved: true
+- type: manifest
+  path: cpp/CMakeLists.txt
+  blob_sha: 1135e4782122c97d4408a6ac76257a4e412f9169
+  retrieved: true
+- type: manifest
+  path: cpp/benchmarks/CMakeLists.txt
+  blob_sha: 663ff58c53dabbe590c46cbf1f2c6c505f92f9a5
+  retrieved: true
+- type: manifest
+  path: cpp/examples/CMakeLists.txt
+  blob_sha: 06d7dc3d787fe2b83d78b5b1ed87476371d74c48
+  retrieved: true
+- type: manifest
+  path: cpp/python/CMakeLists.txt
+  blob_sha: bcc4bcd26d401a11a906e2ce50e2345cf00f2edf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 972336
+    Python: 498012
+    Cython: 100515
+    Shell: 81870
+    CMake: 37553
+    Dockerfile: 1463
+    C: 1241
+- type: Git tree
+  status: captured
+  sha: 088b2f3e23c0a81268dc0dd641f970af7c10186b
+  truncated: false
+- type: source_file
+  path: cpp/python/src/exception.cpp
+  blob_sha: aba183c652abee87842c92153f816a883ca7de37
+  retrieved: true
+- type: source_file
+  path: cpp/python/src/future.cpp
+  blob_sha: 8da64042f5775c3d82500fded03a1d57db92fe52
+  retrieved: true
+- type: source_file
+  path: cpp/python/src/notifier.cpp
+  blob_sha: 3a3422f1ec2e95400d8834fcfc1626135298752d
+  retrieved: true
+- type: source_file
+  path: cpp/python/src/python_future.cpp
+  blob_sha: 650a43490bda68be0a244ba98e30ac3e1f7fd8d7
+  retrieved: true

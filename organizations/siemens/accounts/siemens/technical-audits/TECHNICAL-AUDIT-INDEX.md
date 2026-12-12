@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-11T11:37:01+00:00
+Updated: 2026-12-12T03:11:42+00:00
 
 ## Status counts
 
-- evidence_only: 114
+- evidence_only: 123
 - insufficient_evidence: 2
 - manual_reviewed: 2
 
@@ -120,7 +120,16 @@ Updated: 2026-12-11T11:37:01+00:00
 | lint-900730404 | evidence_only | [lint-900730404.md](lint-900730404.md) | [lint-900730404.yaml](lint-900730404.yaml) |
 | linux-5166314 | evidence_only | [linux-5166314.md](linux-5166314.md) | [linux-5166314.yaml](linux-5166314.yaml) |
 | linux-baseline-403644145 | evidence_only | [linux-baseline-403644145.md](linux-baseline-403644145.md) | [linux-baseline-403644145.yaml](linux-baseline-403644145.yaml) |
+| linux-entra-sso-817845651 | evidence_only | [linux-entra-sso-817845651.md](linux-entra-sso-817845651.md) | [linux-entra-sso-817845651.yaml](linux-entra-sso-817845651.yaml) |
+| logstash-output-s3-221916283 | evidence_only | [logstash-output-s3-221916283.md](logstash-output-s3-221916283.md) | [logstash-output-s3-221916283.yaml](logstash-output-s3-221916283.yaml) |
 | m-fit-87358330 | evidence_only | [m-fit-87358330.md](m-fit-87358330.md) | [m-fit-87358330.yaml](m-fit-87358330.yaml) |
+| mcuboot-963338037 | evidence_only | [mcuboot-963338037.md](mcuboot-963338037.md) | [mcuboot-963338037.yaml](mcuboot-963338037.yaml) |
+| meta-coral-450546644 | evidence_only | [meta-coral-450546644.md](meta-coral-450546644.md) | [meta-coral-450546644.yaml](meta-coral-450546644.yaml) |
+| meta-efibootguard-102642113 | evidence_only | [meta-efibootguard-102642113.md](meta-efibootguard-102642113.md) | [meta-efibootguard-102642113.yaml](meta-efibootguard-102642113.yaml) |
+| meta-iot2000-69577263 | evidence_only | [meta-iot2000-69577263.md](meta-iot2000-69577263.md) | [meta-iot2000-69577263.yaml](meta-iot2000-69577263.yaml) |
+| meta-iot2050-262497269 | evidence_only | [meta-iot2050-262497269.md](meta-iot2050-262497269.md) | [meta-iot2050-262497269.yaml](meta-iot2050-262497269.yaml) |
+| meta-nodejs-47122672 | evidence_only | [meta-nodejs-47122672.md](meta-nodejs-47122672.md) | [meta-nodejs-47122672.yaml](meta-nodejs-47122672.yaml) |
+| meta-openembedded-21092976 | evidence_only | [meta-openembedded-21092976.md](meta-openembedded-21092976.md) | [meta-openembedded-21092976.yaml](meta-openembedded-21092976.yaml) |
 | netarchtest-236915772 | evidence_only | [netarchtest-236915772.md](netarchtest-236915772.md) | [netarchtest-236915772.yaml](netarchtest-236915772.yaml) |
 | ooasp-515188934 | evidence_only | [ooasp-515188934.md](ooasp-515188934.md) | [ooasp-515188934.yaml](ooasp-515188934.yaml) |
 | oocsp-59981547 | evidence_only | [oocsp-59981547.md](oocsp-59981547.md) | [oocsp-59981547.yaml](oocsp-59981547.yaml) |

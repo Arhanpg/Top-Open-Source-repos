@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:50:19+00:00'
+evidence_fingerprint: 8c95a4afc712a8c9c784ecd5c3d83b022dc7ed73b29d4587ee7dba3a7f6757c4
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/trigger-workflow-and-wait
+  repository_id: 804422232
+  url: https://github.com/rapidsai/trigger-workflow-and-wait
+  description: Trigger a workflow in another (or same) repository and wait for the job to finish.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2026-06-03T01:32:50Z'
+  stars: 0
+  readme_url: https://github.com/rapidsai/trigger-workflow-and-wait/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 17c31cc7d221444feb2a5382279db3b9204e9d95
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - entrypoint.sh
+  repository_tree:
+    status: captured
+    sha: 1be643fe49d57db967fd1d05932263141e4fc52f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!CAUTION] > Use of this fork was discontinued in https://github.com/rapidsai/workflows/issues/118.
+    > See that issue for details.'
+  why_used: Trigger a workflow in another (or same) repository and wait for the job to finish.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: entrypoint.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/trigger-workflow-and-wait/blob/master/README.md
+  path: README.md
+  blob_sha: 17c31cc7d221444feb2a5382279db3b9204e9d95
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 4fec086e5f5683d48f3e3800b9b9bfd7d8ee5809
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 6335
+    Dockerfile: 153
+- type: Git tree
+  status: captured
+  sha: 1be643fe49d57db967fd1d05932263141e4fc52f
+  truncated: false
+- type: source_file
+  path: entrypoint.sh
+  blob_sha: 14759da2271ccaaaf351526e0485bd2d8dda9fbd
+  retrieved: true

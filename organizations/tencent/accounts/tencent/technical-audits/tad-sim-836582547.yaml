@@ -1,0 +1,157 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:56:45+00:00'
+evidence_fingerprint: 8001f65e1a2b33e0fddfeeeec89f3c6548a5d6e1513ccc2d62bc78891200bb79
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/TAD_Sim
+  repository_id: 836582547
+  url: https://github.com/Tencent/TAD_Sim
+  description: 腾讯自动驾驶仿真系统 TAD Sim (Tencent Autonomous Driving Simulation) 单机版是腾讯自动驾驶以建立更加安全和高效的自动驾驶测试工具为目标, 为自动驾驶系统研发和验证而量身定做的跨平台分布式系统.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T09:03:50Z'
+  stars: 470
+  readme_url: https://github.com/Tencent/TAD_Sim/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 08b6610434e9b3dcdb23163544a37d24c320fc49
+  manifest_paths:
+  - Dockerfile
+  - simapp/package.json
+  - adapter/lcm/CMakeLists.txt
+  - adapter/osi/CMakeLists.txt
+  - adapter/ros2/CMakeLists.txt
+  - co_simulation/carsim/CMakeLists.txt
+  source_files_inspected:
+  - simapp/desktop/src/main/index.js
+  - simapp/map-editor/src/locales/index.ts
+  - simapp/map-editor/src/main2d/index.ts
+  - simapp/map-editor/src/main3d/dispatcher/index.ts
+  repository_tree:
+    status: captured
+    sha: 1ce9c959a8ff582286151e8bf1d1b0e6667ddea8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 腾讯自动驾驶仿真系统 **TAD Sim** (Tencent Autonomous Driving Simulation) **单机版** 是腾讯自动驾驶以建立更加安全和高效的自动驾驶测试工具为目标,
+    为自动驾驶系统研发和验证而量身定做的跨平台分布式系统.
+  why_used: 腾讯自动驾驶仿真系统 TAD Sim (Tencent Autonomous Driving Simulation) 单机版是腾讯自动驾驶以建立更加安全和高效的自动驾驶测试工具为目标, 为自动驾驶系统研发和验证而量身定做的跨平台分布式系统.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - TypeScript
+    - Vue
+    - C
+    - JavaScript
+    - Python
+    - Go
+    - CMake
+    - Batchfile
+    - M
+    - C#
+    - Shell
+    - Less
+    - Dockerfile
+    - Cuda
+    - MATLAB
+    - Makefile
+    - HTML
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@antfu/eslint-config'
+    - '@types/node'
+    - eslint
+    - typescript
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: simapp/desktop/src/main/index.js,
+    simapp/map-editor/src/locales/index.ts, simapp/map-editor/src/main2d/index.ts, simapp/map-editor/src/main3d/dispatcher/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/TAD_Sim/blob/main/README.md
+  path: README.md
+  blob_sha: 08b6610434e9b3dcdb23163544a37d24c320fc49
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: a04e4d3e67824bc46bea120a3f75d730b2457c99
+  retrieved: true
+- type: manifest
+  path: simapp/package.json
+  blob_sha: 4deb24f8edfac7d4978127c557b9191417f6c376
+  retrieved: true
+- type: manifest
+  path: adapter/lcm/CMakeLists.txt
+  blob_sha: eeee706d21527641754f265dafc95645a3578764
+  retrieved: true
+- type: manifest
+  path: adapter/osi/CMakeLists.txt
+  blob_sha: 263ccc26038f024eca8b0753c1a6e0f349b421b5
+  retrieved: true
+- type: manifest
+  path: adapter/ros2/CMakeLists.txt
+  blob_sha: e5763381edad0bff22062b6086e07cadd1ffadb6
+  retrieved: true
+- type: manifest
+  path: co_simulation/carsim/CMakeLists.txt
+  blob_sha: 44d81ddb5814ad76ac90592844d81989d0cb3d88
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 22089522
+    TypeScript: 1975354
+    Vue: 1933477
+    C: 1872408
+    JavaScript: 1640350
+    Python: 507053
+    Go: 383316
+    CMake: 265817
+    Batchfile: 103223
+    M: 73910
+    C#: 73364
+    Shell: 69706
+    Less: 46498
+    Dockerfile: 25899
+    Cuda: 25870
+    MATLAB: 20191
+    Makefile: 4071
+    HTML: 3874
+    PowerShell: 1148
+- type: Git tree
+  status: captured
+  sha: 1ce9c959a8ff582286151e8bf1d1b0e6667ddea8
+  truncated: false
+- type: source_file
+  path: simapp/desktop/src/main/index.js
+  blob_sha: 3e178545e10697194107405bc681ef067745544f
+  retrieved: true
+- type: source_file
+  path: simapp/map-editor/src/locales/index.ts
+  blob_sha: b104a3bf23fa15cd0a538bdd83aeebf765ecadf4
+  retrieved: true
+- type: source_file
+  path: simapp/map-editor/src/main2d/index.ts
+  blob_sha: 15b55d246e31d502f23191ac0be2eed304a661eb
+  retrieved: true
+- type: source_file
+  path: simapp/map-editor/src/main3d/dispatcher/index.ts
+  blob_sha: 1fb1798194afd7dbec3367f6698586973d0d9b81
+  retrieved: true

@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:06:48+00:00'
+evidence_fingerprint: 198ab63d60799cf017db32453878dce2d167ee0079a3f9d25a31f1c4d16308cb
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/dotnet-docker-nightly
+  repository_id: 53157907
+  url: https://github.com/dotnet/dotnet-docker-nightly
+  description: This repository has moved to the nightly branch of dotnet/dotnet-docker.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-02-15T21:34:33Z'
+  stars: 35
+  readme_url: https://github.com/dotnet/dotnet-docker-nightly/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1bdf88741b2a2633de4925d3c7da85f203f9f821
+  manifest_paths:
+  - update-dependencies/Dockerfile
+  - 1.0/runtime-deps/jessie/amd64/Dockerfile
+  - 1.0/runtime/jessie/amd64/Dockerfile
+  - 1.0/runtime/nanoserver-sac2016/amd64/Dockerfile
+  - 1.1/runtime/jessie/amd64/Dockerfile
+  - 1.1/runtime/nanoserver-sac2016/amd64/Dockerfile
+  source_files_inspected:
+  - update-dependencies/DockerfileShaUpdater.cs
+  - update-dependencies/Options.cs
+  - update-dependencies/Program.cs
+  repository_tree:
+    status: captured
+    sha: d7b74bf786974e0bd422e53c6eab08ab119632ae
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository has moved to the nightly branch of dotnet/dotnet-docker.
+  why_used: This repository has moved to the nightly branch of dotnet/dotnet-docker.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Groovy
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: update-dependencies/DockerfileShaUpdater.cs,
+    update-dependencies/Options.cs, update-dependencies/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/dotnet-docker-nightly/blob/master/README.md
+  path: README.md
+  blob_sha: 1bdf88741b2a2633de4925d3c7da85f203f9f821
+  retrieved: true
+- type: manifest
+  path: update-dependencies/Dockerfile
+  blob_sha: 5f020dd8f872dbd9f218aba16eeac09ffc4513b4
+  retrieved: true
+- type: manifest
+  path: 1.0/runtime-deps/jessie/amd64/Dockerfile
+  blob_sha: 70b88732289389341374d76100c8181f4288a080
+  retrieved: true
+- type: manifest
+  path: 1.0/runtime/jessie/amd64/Dockerfile
+  blob_sha: 6dc02ec344178d7c5720eac1d4bcb114211eca0c
+  retrieved: true
+- type: manifest
+  path: 1.0/runtime/nanoserver-sac2016/amd64/Dockerfile
+  blob_sha: e17eb6b20a8f5c3196fc5b8a543027f6dfbba7f3
+  retrieved: true
+- type: manifest
+  path: 1.1/runtime/jessie/amd64/Dockerfile
+  blob_sha: 07d08faa79dc2a47894a06c9a622b3d4166baed9
+  retrieved: true
+- type: manifest
+  path: 1.1/runtime/nanoserver-sac2016/amd64/Dockerfile
+  blob_sha: d6f19b442d788e4d4ba97d98909835b2904daf75
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 32050
+    PowerShell: 6995
+    Groovy: 1828
+- type: Git tree
+  status: captured
+  sha: d7b74bf786974e0bd422e53c6eab08ab119632ae
+  truncated: false
+- type: source_file
+  path: update-dependencies/DockerfileShaUpdater.cs
+  blob_sha: 095edef01b28e0fc0b1250bc23c8fa218953d0ed
+  retrieved: true
+- type: source_file
+  path: update-dependencies/Options.cs
+  blob_sha: 0d52b38434e716fa5df562a01f0c7cef959e7851
+  retrieved: true
+- type: source_file
+  path: update-dependencies/Program.cs
+  blob_sha: 6f87267217795ecd8ebbc998b035942789e6b7ef
+  retrieved: true

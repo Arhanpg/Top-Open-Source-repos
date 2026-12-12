@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:01:55+00:00'
+evidence_fingerprint: f2e860bace4ea96a24382a47c3064e7afa2cbad0503e2a40406c808419f693a4
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/csv-validator
+  repository_id: 1209516242
+  url: https://github.com/SAP/csv-validator
+  description: The tool validates CSV files in a format that is consumable by SAP SuccessFactors integration center
+    in its initial use case, but the tool can be used for other SAP solutions. Comma-separated values (CSV) are
+    plain text files (.csv) used for storing structured, tabular data, where each line represents a row and commas
+    separate fields.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-17T06:21:42Z'
+  stars: 5
+  readme_url: https://github.com/SAP/csv-validator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d92e90c96e83bc503b64da4fe93958d7b77c7748
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - webapp/Component.js
+  - webapp/controller/App.controller.js
+  - webapp/controller/Main.controller.js
+  - webapp/js/csv-validator.js
+  repository_tree:
+    status: captured
+    sha: ce75b5248c5227691c441bf2b4684785beb43ad4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The tool validates CSV files in a format that is consumable by SAP SuccessFactors integration center
+    in its initial use case, but the tool can be used for other SAP solutions. Comma-separated values (CSV) are
+    plain text files (.csv) used for storing structured, tabular data, where each line represents a row and commas
+    separate fields. CSV validation is used for data exchange.
+  why_used: The tool validates CSV files in a format that is consumable by SAP SuccessFactors integration center
+    in its initial use case, but the tool can be used for other SAP solutions. Comma-separated values (CSV) are
+    plain text files (.csv) used for storing structured, tabular data, where each line represents a row and commas
+    separate fields.
+  core_features:
+  - name: '**Auto-correction**: Generates corrected content with proper quoting, escaped characters, and cleaned
+      data'
+    description: '**Auto-correction**: Generates corrected content with proper quoting, escaped characters, and
+      cleaned data'
+    evidence:
+    - 'README.md#Additional Features:'
+  - name: '**Preview generation**: Creates a preview of first 10 data rows for review'
+    description: '**Preview generation**: Creates a preview of first 10 data rows for review'
+    evidence:
+    - 'README.md#Additional Features:'
+  - name: '**Statistics**: Provides detailed stats (line count, column count, empty lines, max field length, etc.)'
+    description: '**Statistics**: Provides detailed stats (line count, column count, empty lines, max field length,
+      etc.)'
+    evidence:
+    - 'README.md#Additional Features:'
+  - name: '**Row-level tracking**: Identifies specific problematic rows with suggested fixes'
+    description: '**Row-level tracking**: Identifies specific problematic rows with suggested fixes'
+    evidence:
+    - 'README.md#Additional Features:'
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sap/ux-ui5-tooling'
+    - '@ui5/cli'
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: webapp/Component.js,
+    webapp/controller/App.controller.js, webapp/controller/Main.controller.js, webapp/js/csv-validator.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/csv-validator/blob/main/README.md
+  path: README.md
+  blob_sha: d92e90c96e83bc503b64da4fe93958d7b77c7748
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 5343ab490761bbddef0be5b56a414dc79f1213a7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 55738
+    HTML: 4758
+    CSS: 762
+- type: Git tree
+  status: captured
+  sha: ce75b5248c5227691c441bf2b4684785beb43ad4
+  truncated: false
+- type: source_file
+  path: webapp/Component.js
+  blob_sha: 7c4f1cc47aabdd338597507e1ca80c851ff1a3ef
+  retrieved: true
+- type: source_file
+  path: webapp/controller/App.controller.js
+  blob_sha: 05c31093b26630a01181eee806d17436061c60ab
+  retrieved: true
+- type: source_file
+  path: webapp/controller/Main.controller.js
+  blob_sha: 70a7bb62c909eafdd23b545b68b0e265c1053e0f
+  retrieved: true
+- type: source_file
+  path: webapp/js/csv-validator.js
+  blob_sha: 890a78a488c60e084846cd1d61f7d07a44213c87
+  retrieved: true

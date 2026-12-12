@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:55:07+00:00'
+evidence_fingerprint: 96c2c8ff93032a23fff935affba1782c3fd3317b17c0a131baa7a7e108519220
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-kinesis-video-streams-webrtc-sdk-js
+  repository_id: 208369104
+  url: https://github.com/awslabs/amazon-kinesis-video-streams-webrtc-sdk-js
+  description: JS SDK for interfacing with the Amazon Kinesis Video Streams Signaling Service.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T22:07:48Z'
+  stars: 317
+  readme_url: https://github.com/awslabs/amazon-kinesis-video-streams-webrtc-sdk-js/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c0b65d1988fe55bf05612da5d5f17879d4582997
+  manifest_paths:
+  - package.json
+  - aws-sdk-build/package.json
+  - eslint/package.json
+  source_files_inspected:
+  - src/index.ts
+  - aws-sdk-build/index.js
+  - eslint/index.js
+  - src/fips.spec.ts
+  repository_tree:
+    status: captured
+    sha: 4842d946b38d3cd5ccc74f3df47596e4aded3ed6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Kinesis Video Streams WebRTC SDK for JavaScript
+  why_used: JS SDK for interfacing with the Amazon Kinesis Video Streams Signaling Service.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-kinesis-video'
+    - '@aws-sdk/client-kinesis-video-signaling'
+    - '@aws-sdk/client-kinesis-video-webrtc-storage'
+    - '@eslint/eslintrc'
+    - '@eslint/js'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-kvs-webrtc
+    - eslint-plugin-prettier
+    - fork-ts-checker-webpack-plugin
+    - isomorphic-webcrypto
+    - jest
+    - jest-environment-jsdom
+    - jsdom
+    - license-webpack-plugin
+    - prettier
+    - terser-webpack-plugin
+    - ts-jest
+    - ts-loader
+    - tslib
+    - typescript
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    - webpack-merge
+    - ws
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, aws-sdk-build/index.js,
+    eslint/index.js, src/fips.spec.ts'
+  setup_and_usage:
+  - 'Getting Started: You can start by trying out the SDK with a webcam on the example WebRTC test page.'
+  - 'Getting Started: It is also recommended to develop familiarity with the WebRTC protocols and KVS Signaling
+    Channel APIs. See the following resources:'
+  - 'Getting Started: * KVS WebRTC Developer Guide'
+  - 'Getting Started: * KVS API Reference Guide'
+  - 'Getting Started: The first step in using the SDK in your own application is to follow the Installing instructions
+    above to install the SDK.'
+  - 'Getting Started: From there, see the Usage section below for guidance on using the SDK to build a WebRTC application.'
+  - 'Getting Started: Also refer to the examples directory for examples on how to write an end-to-end WebRTC application
+    that uses the SDK.'
+  - 'Usage: This section demonstrates how to use this SDK along with the AWS SDK for JS (version 2.585.0+) to build
+    a web-based viewer application.'
+  limitations:
+  - 'Compatibility: The SDK is supported in the following browsers / environments:'
+  - 'Compatibility: | Chrome | Edge | Firefox | IE | Safari | Android Webview | Android Chrome | iOS Safari | NodeJS
+    |'
+  - 'Compatibility: | ------ | ---- | ------- | --- | ------ | --------------- | -------------- | ---------- | ------
+    |'
+  - 'Compatibility: | 52 | 12 | 36 | No | 11 | 53 | 52 | 11 | 8 |'
+  - 'Compatibility: To increase WebRTC API compatibility between different browsers, it''s highly recommended to
+    use adapter.js.'
+  - 'Compatibility: Following is a quote from adapter.js docs:'
+  - 'Compatibility: > adapter.js is a shim to insulate apps from spec changes and prefix differences in WebRTC.'
+  - 'Compatibility: The prefix differences are mostly gone these days but differences in behaviour between browsers
+    remain.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-kinesis-video-streams-webrtc-sdk-js/blob/master/README.md
+  path: README.md
+  blob_sha: c0b65d1988fe55bf05612da5d5f17879d4582997
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 9c210d3478f129a9ef418daa04daf63dd96b778b
+  retrieved: true
+- type: manifest
+  path: aws-sdk-build/package.json
+  blob_sha: 0a7a4b491dd9ddd3a6ad5952bd7928252d809f01
+  retrieved: true
+- type: manifest
+  path: eslint/package.json
+  blob_sha: 9fc8fe0f0050732263ea1fa009aa4a79d397986f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 81375
+    JavaScript: 14393
+- type: Git tree
+  status: captured
+  sha: 4842d946b38d3cd5ccc74f3df47596e4aded3ed6
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: b6fdadc71adc676cf56b0474780b0e7fe87f5502
+  retrieved: true
+- type: source_file
+  path: aws-sdk-build/index.js
+  blob_sha: 78a78a7704bafabfcc326d710728280b2e453c9d
+  retrieved: true
+- type: source_file
+  path: eslint/index.js
+  blob_sha: f905140833a8d62a54e22fa57f17c0f0e5a959c4
+  retrieved: true
+- type: source_file
+  path: src/fips.spec.ts
+  blob_sha: 8b505204db34c28bc83e4b4e61a0e43579992113
+  retrieved: true

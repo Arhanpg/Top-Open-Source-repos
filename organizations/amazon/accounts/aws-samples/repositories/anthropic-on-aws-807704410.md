@@ -6,8 +6,8 @@
 - Repository: [aws-samples/anthropic-on-aws](https://github.com/aws-samples/anthropic-on-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/anthropic-on-aws/blob/main/README.md)
-- README blob SHA: 01e7cebffe1e5555030b1b95789de0d65ad8dd77
-- README bytes captured: 1461
+- README blob SHA: 2bf8222de7eb4611064ca07c82035c9664aead94
+- README bytes captured: 1730
 - README truncated at capture limit: False
 - Repository ID: 807704410
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:38:08+00:00
+- Captured: 2026-12-12T02:28:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,14 +52,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Jupyter Notebook | 18,251,415 |
 | JavaScript | 1,415,039 |
-| Python | 1,072,731 |
-| TypeScript | 801,980 |
-| Shell | 211,077 |
-| Dockerfile | 20,678 |
+| Python | 1,336,885 |
+| TypeScript | 818,877 |
+| Shell | 276,987 |
+| Dockerfile | 37,821 |
 | CSS | 13,842 |
 | Velocity Template Language | 8,020 |
 | Go | 3,665 |
 | HTML | 1,483 |
+| Cedar | 762 |
 
 ## Build and dependency manifest paths
 
@@ -70,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - classification-with-intercom/package.json (capture: captured) — dependency clues: @aws-sdk/client-bedrock-runtime, @aws-sdk/client-secrets-manager, @stylistic/eslint-plugin, @types/aws-lambda, @types/node, @types/node-fetch, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-cdk, aws-cdk-lib, constructs, dotenv, esbuild, eslint, eslint-import-resolver-typescript, eslint-plugin-import, node-fetch, ts-node, typescript
 - claude-agent-sdk-dynamic-skills-on-agentcore/requirements.txt (capture: captured) — dependency clues: anthropic, bedrock-agentcore, boto3, pyyaml
 - claude-code-on-lambda-microvm/package.json (capture: captured) — dependency clues: @aws-crypto/sha256-js, @aws-sdk/client-cloudformation, @aws-sdk/client-dynamodb, @aws-sdk/client-lambda, @aws-sdk/client-lambda-core, @aws-sdk/client-lambda-microvms, @aws-sdk/client-s3, @aws-sdk/client-ssm, @aws-sdk/credential-provider-node, @aws-sdk/lib-dynamodb, @aws-sdk/s3-request-presigner, @smithy/protocol-http, @smithy/signature-v4, @types/archiver, @types/aws-lambda, @types/node, @types/ws, @xterm/addon-fit, @xterm/xterm, archiver
-- claude-tools-chatbot/package.json (capture: captured) — dependency clues: @stylistic/eslint-plugin, @types/aws-lambda, @types/fs-extra, @types/jest, @types/mocha, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-cdk, aws-cdk-lib, cdk-nag, constructs, dotenv, esbuild, eslint, eslint-import-resolver-typescript, eslint-plugin-import, fs-extra, ts-node, typescript
+- claude-managed-agents-approvals/requirements.txt (capture: captured) — dependency clues: boto3
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -81,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 443
+- Stars at capture: 445
 - Forks at capture: 125
-- Last updated: 2026-11-10T23:06:19Z
-- Last pushed: 2026-11-21T22:04:58Z
+- Last updated: 2026-12-03T23:48:25Z
+- Last pushed: 2026-12-02T22:11:12Z
 - Topics: Not supplied
 
 ## Required manual review

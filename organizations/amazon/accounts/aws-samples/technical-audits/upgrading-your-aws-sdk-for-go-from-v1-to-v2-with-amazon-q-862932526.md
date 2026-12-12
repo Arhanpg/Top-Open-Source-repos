@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:20:56+00:00
+- Generated: 2026-12-12T03:11:35+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Go, Makefile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: github.com/Masterminds/semver/v3, github.com/aws/aws-cdk-go/awscdk/v2, github.com/aws/aws-lambda-go, github.com/aws/aws-sdk-go, github.com/aws/constructs-go/constructs/v10, github.com/aws/jsii-runtime-go, github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2, github.com/cdklabs/awscdk-asset-kubectl-go/kubectlv20/v2, github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv6/v2, github.com/cdklabs/cdk-nag-go/cdknag/v2, github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v36, github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v38, github.com/fatih/color, github.com/jmespath/go-jmespath, github.com/mattn/go-colorable, github.com/mattn/go-isatty, github.com/yuin/goldmark, golang.org/x/lint, golang.org/x/mod, golang.org/x/sys, golang.org/x/tools
 - Build/package tools: Go module manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile
 - Sampled source files: lambdafunction/main.go, lib/dynamodb_stack.go, go_sdk_amazon_q.go, go_sdk_amazon_q_test.go
 - Git tree state: captured
-- Evidence fingerprint: 9a4aef6a9f3beab25fee4004a108766be52b5598540d6848b2b4a42fd51cee9f
+- Evidence fingerprint: d1bd3026e6fdf57b3e3977bda8f423dea5e75c984fc3ee8ea38465067f479b06
 
 ## Unverified / unknown
 

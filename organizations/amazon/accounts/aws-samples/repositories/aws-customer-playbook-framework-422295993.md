@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T06:38:31+00:00
+- Captured: 2026-12-12T02:31:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 679
-- Forks at capture: 126
-- Last updated: 2026-11-26T08:11:25Z
-- Last pushed: 2026-11-28T23:08:22Z
+- Stars at capture: 678
+- Forks at capture: 128
+- Last updated: 2026-12-05T01:27:56Z
+- Last pushed: 2026-12-05T23:07:46Z
 - Topics: aws, incident-response, playbooks
 
 ## Required manual review

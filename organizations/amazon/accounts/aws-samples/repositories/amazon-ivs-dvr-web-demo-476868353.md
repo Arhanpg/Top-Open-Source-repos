@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T22:12:51+00:00
+- Captured: 2026-12-12T02:24:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 23
 - Forks at capture: 12
 - Last updated: 2026-10-02T02:06:50Z
-- Last pushed: 2026-10-30T00:27:33Z
+- Last pushed: 2026-11-27T00:18:20Z
 - Topics: amazon-cdk, amazon-cloudfront, amazon-ivs, amazon-s3, aws, dvr, dvr-video, ivs-lowlatency, ivs-vod, livestream, lvl-300, video-streaming, web
 
 ## Required manual review

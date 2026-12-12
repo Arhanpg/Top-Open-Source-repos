@@ -6,8 +6,8 @@
 - Repository: [aws-samples/api-gw-http-only-cookie-auth](https://github.com/aws-samples/api-gw-http-only-cookie-auth)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/api-gw-http-only-cookie-auth/blob/main/README.md)
-- README blob SHA: 693de5c096426a9007eb93ab819672098b31e6a1
-- README bytes captured: 5664
+- README blob SHA: b933bb0065e3eba781072828bec0e62d8fbf73d7
+- README bytes captured: 8087
 - README truncated at capture limit: False
 - Repository ID: 528540271
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:58:07+00:00
+- Captured: 2026-12-12T02:29:08+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,7 +35,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Pre-requisites
 - Deployment
 - Testing
-- Unit tests
+- Automated tests
+- Continuous integration
 - Tear down
 - Security
 - License
@@ -54,15 +55,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 28,293 |
-| JavaScript | 5,052 |
-| Shell | 510 |
+| TypeScript | 42,020 |
+| JavaScript | 6,336 |
+| Shell | 733 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @types/jest, @types/node, aws-cdk, aws-cdk-lib, constructs, jest, source-map-support, ts-jest, ts-node, typescript
+- package.json (capture: captured) — dependency clues: @eslint/js, @types/jest, @types/node, aws-cdk, aws-cdk-lib, constructs, eslint, eslint-plugin-jest, globals, jest, prettier, source-map-support, ts-jest, ts-node, typescript, typescript-eslint
 - src/oAuth2Authorizer/package.json (capture: captured) — dependency clues: aws-jwt-verify
 - src/oAuth2Callback/package.json (capture: captured) — dependency clues: axios, qs
 
@@ -78,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 24
 - Forks at capture: 0
 - Last updated: 2026-10-23T15:01:43Z
-- Last pushed: 2026-10-23T15:01:37Z
+- Last pushed: 2026-12-06T03:52:19Z
 - Topics: api-gateway, aws, cognito, http-only-cookies
 
 ## Required manual review

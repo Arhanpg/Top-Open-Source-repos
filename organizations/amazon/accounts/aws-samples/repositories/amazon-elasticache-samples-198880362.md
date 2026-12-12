@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T19:24:51+00:00
+- Captured: 2026-12-12T02:24:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,7 +64,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | JavaScript | 644,076 |
 | Go | 549,397 |
 | Java | 292,484 |
-| Shell | 270,678 |
+| Shell | 275,716 |
 | CSS | 139,162 |
 | HTML | 52,820 |
 | HCL | 50,089 |
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 97
 - Forks at capture: 66
 - Last updated: 2026-11-19T08:09:41Z
-- Last pushed: 2026-11-23T18:02:46Z
+- Last pushed: 2026-12-05T01:41:25Z
 - Topics: amazon, caching, database, elasticache, elasticache-memcached, elasticache-redis, hacktoberfest, in-memory-database, memcached, nosql, redis, sessions
 
 ## Required manual review

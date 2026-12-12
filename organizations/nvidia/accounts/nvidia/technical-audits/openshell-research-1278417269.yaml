@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:50:12+00:00'
+evidence_fingerprint: 7c4d412a830efe14c1c4c443667b10f2bd210289be0913bd6ca1317e221e0146
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/OpenShell-Research
+  repository_id: 1278417269
+  url: https://github.com/NVIDIA/OpenShell-Research
+  description: 🧪 OpenShell's Research Journal
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T17:36:30Z'
+  stars: 49
+  readme_url: https://github.com/NVIDIA/OpenShell-Research/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bb90a9c9c85966282bd5e9fca39f27ccfc82294b
+  manifest_paths:
+  - projects/research/long-horizon-agent-evals/package.json
+  - projects/tools/cedar-lexer/Makefile
+  - projects/tools/cedar-lexer/pyproject.toml
+  - projects/tools/openshell-agent-runner/Makefile
+  - projects/tools/openshell-agent-runner/pyproject.toml
+  - projects/tools/openshell-exporter/Dockerfile
+  source_files_inspected:
+  - projects/tools/openshell-agent-runner/src/openshell_agent_runner/cli.py
+  - projects/tools/openshell-exporter/cmd/healthcheck/main.go
+  - projects/tools/openshell-exporter/cmd/openshell-event-exporter/main.go
+  - projects/tools/openshell-middleware-manager/src/openshell_middleware_manager/cli.py
+  repository_tree:
+    status: captured
+    sha: 1673d23c4b2fd36a09988d9f8ea75d6f7aaa3192
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: OpenShell Research is where we build, document, and share research engineering work that uses OpenShell
+    as its runtime.
+  why_used: 🧪 OpenShell's Research Journal
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Go
+    - TypeScript
+    - Rust
+    - Shell
+    - JavaScript
+    - CSS
+    - HTML
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@nvidia/openshell-sdk'
+    - '@types/node'
+    - jsonschema
+    - pydantic
+    - pygments
+    - pyyaml
+    - tsx
+    - typer
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: projects/tools/openshell-agent-runner/src/openshell_agent_runner/cli.py,
+    projects/tools/openshell-exporter/cmd/healthcheck/main.go, projects/tools/openshell-exporter/cmd/openshell-event-exporter/main.go,
+    projects/tools/openshell-middleware-manager/src/openshell_middleware_manager/cli.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/OpenShell-Research/blob/main/README.md
+  path: README.md
+  blob_sha: bb90a9c9c85966282bd5e9fca39f27ccfc82294b
+  retrieved: true
+- type: manifest
+  path: projects/research/long-horizon-agent-evals/package.json
+  blob_sha: edbc5dbdae90e5d5c147525ae2c226f777c2db78
+  retrieved: true
+- type: manifest
+  path: projects/tools/cedar-lexer/Makefile
+  blob_sha: 6ad14a4faa75d03141cfe767df19aa751c7367ab
+  retrieved: true
+- type: manifest
+  path: projects/tools/cedar-lexer/pyproject.toml
+  blob_sha: 332cb83936919d070cfe0a8c5be3199285c79754
+  retrieved: true
+- type: manifest
+  path: projects/tools/openshell-agent-runner/Makefile
+  blob_sha: 097f8125455c813f38db2538d1ca9a81806a19d8
+  retrieved: true
+- type: manifest
+  path: projects/tools/openshell-agent-runner/pyproject.toml
+  blob_sha: e3b48ea4a72618c68750de627cade0e2125b9718
+  retrieved: true
+- type: manifest
+  path: projects/tools/openshell-exporter/Dockerfile
+  blob_sha: 3e2161fe7e36cf465ee56508e74610eec82334ca
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1373661
+    Go: 439740
+    TypeScript: 157911
+    Rust: 77614
+    Shell: 63843
+    JavaScript: 46470
+    CSS: 19736
+    HTML: 19200
+    Makefile: 6830
+    Dockerfile: 3026
+- type: Git tree
+  status: captured
+  sha: 1673d23c4b2fd36a09988d9f8ea75d6f7aaa3192
+  truncated: false
+- type: source_file
+  path: projects/tools/openshell-agent-runner/src/openshell_agent_runner/cli.py
+  blob_sha: ff3f043e6a131ec83842b4674843c7b8f3df9915
+  retrieved: true
+- type: source_file
+  path: projects/tools/openshell-exporter/cmd/healthcheck/main.go
+  blob_sha: 6e3688aeeadf46dac31a2c086954e8d9f74c5f5c
+  retrieved: true
+- type: source_file
+  path: projects/tools/openshell-exporter/cmd/openshell-event-exporter/main.go
+  blob_sha: 0f7c54a1c9ee0c6e1eb624d95f05a33b69bd6ae4
+  retrieved: true
+- type: source_file
+  path: projects/tools/openshell-middleware-manager/src/openshell_middleware_manager/cli.py
+  blob_sha: d864a6c1a1d9b4b6042c1d4636c6c5e84d0102c3
+  retrieved: true

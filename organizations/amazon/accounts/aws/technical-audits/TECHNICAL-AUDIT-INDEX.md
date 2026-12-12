@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-11T11:37:05+00:00
+Updated: 2026-12-12T03:11:43+00:00
 
 ## Status counts
 
-- evidence_only: 120
+- evidence_only: 130
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -134,6 +134,16 @@ Updated: 2026-12-11T11:37:05+00:00
 | aws-cdk-go-332034665 | evidence_only | [aws-cdk-go-332034665.md](aws-cdk-go-332034665.md) | [aws-cdk-go-332034665.yaml](aws-cdk-go-332034665.yaml) |
 | aws-cdk-rfcs-105809752 | evidence_only | [aws-cdk-rfcs-105809752.md](aws-cdk-rfcs-105809752.md) | [aws-cdk-rfcs-105809752.yaml](aws-cdk-rfcs-105809752.yaml) |
 | aws-cli-6780767 | evidence_only | [aws-cli-6780767.md](aws-cli-6780767.md) | [aws-cli-6780767.yaml](aws-cli-6780767.yaml) |
+| aws-cloud-map-mcs-controller-for-k8s-408620399 | evidence_only | [aws-cloud-map-mcs-controller-for-k8s-408620399.md](aws-cloud-map-mcs-controller-for-k8s-408620399.md) | [aws-cloud-map-mcs-controller-for-k8s-408620399.yaml](aws-cloud-map-mcs-controller-for-k8s-408620399.yaml) |
+| aws-cloudtrail-processing-library-16625735 | evidence_only | [aws-cloudtrail-processing-library-16625735.md](aws-cloudtrail-processing-library-16625735.md) | [aws-cloudtrail-processing-library-16625735.yaml](aws-cloudtrail-processing-library-16625735.yaml) |
+| aws-cloudwatch-synthetics-sdk-java-972808859 | evidence_only | [aws-cloudwatch-synthetics-sdk-java-972808859.md](aws-cloudwatch-synthetics-sdk-java-972808859.md) | [aws-cloudwatch-synthetics-sdk-java-972808859.yaml](aws-cloudwatch-synthetics-sdk-java-972808859.yaml) |
+| aws-codebuild-docker-images-89520887 | evidence_only | [aws-codebuild-docker-images-89520887.md](aws-codebuild-docker-images-89520887.md) | [aws-codebuild-docker-images-89520887.yaml](aws-codebuild-docker-images-89520887.yaml) |
+| aws-codedeploy-agent-25610229 | evidence_only | [aws-codedeploy-agent-25610229.md](aws-codedeploy-agent-25610229.md) | [aws-codedeploy-agent-25610229.yaml](aws-codedeploy-agent-25610229.yaml) |
+| aws-codeguru-cli-439319434 | evidence_only | [aws-codeguru-cli-439319434.md](aws-codeguru-cli-439319434.md) | [aws-codeguru-cli-439319434.yaml](aws-codeguru-cli-439319434.yaml) |
+| aws-connected-device-framework-391202982 | evidence_only | [aws-connected-device-framework-391202982.md](aws-connected-device-framework-391202982.md) | [aws-connected-device-framework-391202982.yaml](aws-connected-device-framework-391202982.yaml) |
+| aws-corewcf-extensions-551251945 | evidence_only | [aws-corewcf-extensions-551251945.md](aws-corewcf-extensions-551251945.md) | [aws-corewcf-extensions-551251945.yaml](aws-corewcf-extensions-551251945.yaml) |
+| aws-crt-kotlin-267704046 | evidence_only | [aws-crt-kotlin-267704046.md](aws-crt-kotlin-267704046.md) | [aws-crt-kotlin-267704046.yaml](aws-crt-kotlin-267704046.yaml) |
+| aws-crypto-tools-commons-1242808783 | evidence_only | [aws-crypto-tools-commons-1242808783.md](aws-crypto-tools-commons-1242808783.md) | [aws-crypto-tools-commons-1242808783.yaml](aws-crypto-tools-commons-1242808783.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

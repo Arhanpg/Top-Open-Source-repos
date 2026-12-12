@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:17:35+00:00
+- Generated: 2026-12-12T03:08:47+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: lambda/Automation-UpdateSsmParam.py
 - Git tree state: captured
-- Evidence fingerprint: 2ce783e1b48618be8ec149ba5a4d1af879f61a13abda7b9bba8b3b6b84ba7482
+- Evidence fingerprint: 5d120e203bcb853ed9cd5c4b1fb705f74478e95e98d3e6974cbd48089402c89d
 
 ## Unverified / unknown
 

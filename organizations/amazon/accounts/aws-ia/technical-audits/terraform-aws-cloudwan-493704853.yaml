@@ -1,0 +1,63 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:45:46+00:00'
+evidence_fingerprint: 84f94fc108d5fca7fb8a5669cc18168d3e5136e2c56a4d3fafb64df8f90bbc46
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-cloudwan
+  repository_id: 493704853
+  url: https://github.com/aws-ia/terraform-aws-cloudwan
+  description: AWS Terraform Module for creating AWS CloudWAN
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-14T06:38:32Z'
+  stars: 20
+  readme_url: https://github.com/aws-ia/terraform-aws-cloudwan/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f025945f8dad784e194b82f78544d32a5f19caba
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: be0b54736dddd386e175acb58051f2292cd8b1c8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This module can be used to deploy an AWS Cloud WAN network - with the Core Network as main resource.
+    A Global Network (the high-level container for the Core Network), can also be created if required.
+  why_used: AWS Terraform Module for creating AWS CloudWAN
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-cloudwan/blob/main/README.md
+  path: README.md
+  blob_sha: f025945f8dad784e194b82f78544d32a5f19caba
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 56987
+- type: Git tree
+  status: captured
+  sha: be0b54736dddd386e175acb58051f2292cd8b1c8
+  truncated: false

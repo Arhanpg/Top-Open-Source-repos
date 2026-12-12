@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T22:32:14+00:00
+- Captured: 2026-12-12T02:21:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,13 +70,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,065,769 |
+| Python | 3,569,094 |
 | Jupyter Notebook | 796,818 |
+| Shell | 233,810 |
 | TypeScript | 222,429 |
-| Shell | 218,730 |
+| HTML | 126,808 |
 | JavaScript | 71,170 |
 | CSS | 48,126 |
-| HTML | 43,203 |
 | Dockerfile | 30,706 |
 | Makefile | 3,822 |
 | Nextflow | 1,897 |
@@ -86,11 +86,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - docs/package.json (capture: captured) — dependency clues: @astrojs/mdx, @astrojs/starlight, astro, mermaid, sharp
+- oncology-semantic-hub/requirements.txt (capture: captured) — dependency clues: boto3, botocore, certifi, charset-normalizer, idna, jmespath, numpy, pandas, pyarrow, python-dateutil, requests, s3transfer, six, urllib3
 - ui/Dockerfile (capture: captured)
 - ui/package.json (capture: captured) — dependency clues: @aws-sdk/client-bedrock, @aws-sdk/client-bedrock-agent, @aws-sdk/client-bedrock-agent-runtime, @aws-sdk/client-bedrock-runtime, @aws-sdk/credential-providers, @tailwindcss/postcss, @types/node, @types/react, @types/react-dom, aws-cdk, dotenv, framer-motion, next, react, react-dom, tailwindcss, typescript
 - agentcore_template/agent/requirements.txt (capture: captured) — dependency clues: PyJWT, PyYAML, aws-opentelemetry-distro, bedrock-agentcore, bedrock-agentcore-starter-toolkit, boto3, botocore, fastmcp, mcp, pydantic, requests, strands-agents, strands-agents-tools, streamlit, streamlit-cookies-controller, uv
 - agents_catalog/00-Notebook-environment/requirements.txt (capture: captured) — dependency clues: awscli, boto3, botocore, datasets, matplotlib, opensearch-py, retrying, rich, termcolor
-- agents_catalog/24-Deep-Research-Agent/pyproject.toml (capture: captured) — dependency clues: bedrock-agentcore, boto3, strands-agents
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 277
-- Forks at capture: 116
-- Last updated: 2026-11-13T22:11:49Z
-- Last pushed: 2026-11-20T00:22:34Z
+- Stars at capture: 276
+- Forks at capture: 117
+- Last updated: 2026-11-30T19:46:23Z
+- Last pushed: 2026-12-06T05:13:50Z
 - Topics: Not supplied
 
 ## Required manual review

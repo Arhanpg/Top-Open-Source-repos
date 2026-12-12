@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:55:48+00:00'
+evidence_fingerprint: 5a837e5c7a5b01521e548ad1f719286c9151937873c248fc5e1882313219a59d
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Agent365-nodejs
+  repository_id: 1083990329
+  url: https://github.com/microsoft/Agent365-nodejs
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T17:56:17Z'
+  stars: 24
+  readme_url: https://github.com/microsoft/Agent365-nodejs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 17fd99460b778c15379cb6891e6a490faebeae7c
+  manifest_paths:
+  - package.json
+  - tests/package.json
+  - packages/agents-a365-notifications/package.json
+  - packages/agents-a365-runtime/package.json
+  - packages/agents-a365-tooling-extensions-claude/package.json
+  - packages/agents-a365-tooling-extensions-langchain/package.json
+  source_files_inspected:
+  - packages/agents-a365-notifications/src/extensions/index.ts
+  - packages/agents-a365-notifications/src/index.ts
+  - packages/agents-a365-notifications/src/models/index.ts
+  - packages/agents-a365-runtime/src/configuration/index.ts
+  repository_tree:
+    status: captured
+    sha: 7c1f0cd6489f9cfb9959f2135945079d435133c2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> #### Note: > Use the information in this README to contribute to this open-source project. To learn
+    about using this SDK in your projects, refer to the Microsoft Agent 365 developer documentation.'
+  why_used: '> #### Note: > Use the information in this README to contribute to this open-source project. To learn
+    about using this SDK in your projects, refer to the Microsoft Agent 365 developer documentation.'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@anthropic-ai/claude-agent-sdk'
+    - '@azure/identity'
+    - '@eslint/js'
+    - '@langchain/core'
+    - '@langchain/langgraph'
+    - '@langchain/mcp-adapters'
+    - '@microsoft/agents-a365-runtime'
+    - '@microsoft/agents-a365-tooling'
+    - '@microsoft/agents-activity'
+    - '@microsoft/agents-hosting'
+    - '@modelcontextprotocol/sdk'
+    - '@openai/agents'
+    - '@openai/agents-openai'
+    - '@types/jest'
+    - '@types/jsonwebtoken'
+    - '@types/node'
+    - '@types/uuid'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - cross-env
+    - eslint
+    - globals
+    - hono
+    - jest
+    - jiti
+    - jsonwebtoken
+    - langchain
+    - nerdbank-gitversioning
+    - openai
+    - rimraf
+    - ts-jest
+    - typescript
+    - typescript-eslint
+    - uuid
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/agents-a365-notifications/src/extensions/index.ts,
+    packages/agents-a365-notifications/src/index.ts, packages/agents-a365-notifications/src/models/index.ts, packages/agents-a365-runtime/src/configuration/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Agent365-nodejs/blob/main/README.md
+  path: README.md
+  blob_sha: 17fd99460b778c15379cb6891e6a490faebeae7c
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 12ce12e500e623cf2c63219881f65f88926e3b23
+  retrieved: true
+- type: manifest
+  path: tests/package.json
+  blob_sha: 2d03cbf3ee239266fdb71cfe331b86f79cf0a5cd
+  retrieved: true
+- type: manifest
+  path: packages/agents-a365-notifications/package.json
+  blob_sha: b77935b25456499cb5165f406a2d23436c75810f
+  retrieved: true
+- type: manifest
+  path: packages/agents-a365-runtime/package.json
+  blob_sha: 06b138738cc5b5036f870a4a82b811f8b930f4e6
+  retrieved: true
+- type: manifest
+  path: packages/agents-a365-tooling-extensions-claude/package.json
+  blob_sha: 30cc01bf5e141afa048dc6213b5e72e82d585d9b
+  retrieved: true
+- type: manifest
+  path: packages/agents-a365-tooling-extensions-langchain/package.json
+  blob_sha: 2bfa1a5710c0e251ab5988dfac6e0fb5ac2b0fbf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 530099
+    JavaScript: 22503
+- type: Git tree
+  status: captured
+  sha: 7c1f0cd6489f9cfb9959f2135945079d435133c2
+  truncated: false
+- type: source_file
+  path: packages/agents-a365-notifications/src/extensions/index.ts
+  blob_sha: aba2c3333ca771b2623ad249aa0aa5f62cfc4501
+  retrieved: true
+- type: source_file
+  path: packages/agents-a365-notifications/src/index.ts
+  blob_sha: 3cc0a6368dba60b0ee43c26277012998ef62cb00
+  retrieved: true
+- type: source_file
+  path: packages/agents-a365-notifications/src/models/index.ts
+  blob_sha: b516bbb829ee37165db4fb3c481328b4168dee9b
+  retrieved: true
+- type: source_file
+  path: packages/agents-a365-runtime/src/configuration/index.ts
+  blob_sha: ff77a4f1eddab639736cf3c055101105be96bd5a
+  retrieved: true

@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:51:47+00:00'
+evidence_fingerprint: b9bbfc523d09077dba907d8f0032f3cb9e9dc20b354a633c196239fecaeb01c1
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/workshop-hashicorp-vault
+  repository_id: 274764051
+  url: https://github.com/aws-quickstart/workshop-hashicorp-vault
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-01T21:15:31Z'
+  stars: 2
+  readme_url: https://github.com/aws-quickstart/workshop-hashicorp-vault/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1daeae93c65602b80417eec8efaf994fe35a6603
+  manifest_paths:
+  - workshop_content/spring-petclinic/pom.xml
+  source_files_inspected:
+  - workshop_content/spring-petclinic/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
+  - workshop_content/spring-petclinic/src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
+  - workshop_content/spring-petclinic/src/main/java/org/springframework/samples/petclinic/model/package-info.java
+  - workshop_content/spring-petclinic/src/main/java/org/springframework/samples/petclinic/model/Person.java
+  repository_tree:
+    status: captured
+    sha: e1b9a2ecb5ab15265f077d694eceb91277c8b5d7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Unknown from inspected evidence
+  why_used: Unknown from inspected evidence
+  core_features: []
+  technology_stack:
+    languages:
+    - CSS
+    - Java
+    - HCL
+    - HTML
+    - Shell
+    - Less
+    frameworks_and_libraries: []
+    dependencies:
+    - HikariCP
+    - bootstrap
+    - cache-api
+    - ehcache
+    - git-commit-id-plugin
+    - hsqldb
+    - jacoco-maven-plugin
+    - jquery
+    - jquery-ui
+    - junit-jupiter-engine
+    - junit-vintage-engine
+    - mockito-core
+    - mockito-junit-jupiter
+    - mysql-connector-java
+    - spring-boot-devtools
+    - spring-boot-maven-plugin
+    - spring-boot-starter-actuator
+    - spring-boot-starter-cache
+    - spring-boot-starter-data-jpa
+    - spring-boot-starter-parent
+    - spring-boot-starter-test
+    - spring-boot-starter-thymeleaf
+    - spring-boot-starter-web
+    - spring-petclinic
+    - webjars-locator-core
+    - wro4j-maven-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: workshop_content/spring-petclinic/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java,
+    workshop_content/spring-petclinic/src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java,
+    workshop_content/spring-petclinic/src/main/java/org/springframework/samples/petclinic/model/package-info.java,
+    workshop_content/spring-petclinic/src/main/java/org/springframework/samples/petclinic/model/Person.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/workshop-hashicorp-vault/blob/main/README.md
+  path: README.md
+  blob_sha: 1daeae93c65602b80417eec8efaf994fe35a6603
+  retrieved: true
+- type: manifest
+  path: workshop_content/spring-petclinic/pom.xml
+  blob_sha: 52407df4fcfd19675fe9feb6d440354db7b0370d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CSS: 152399
+    Java: 90426
+    HCL: 49750
+    HTML: 31256
+    Shell: 27926
+    Less: 8584
+- type: Git tree
+  status: captured
+  sha: e1b9a2ecb5ab15265f077d694eceb91277c8b5d7
+  truncated: false
+- type: source_file
+  path: workshop_content/spring-petclinic/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
+  blob_sha: 8350eb744dd9a4ef4d4ca8a7912d697d0cd3e31b
+  retrieved: true
+- type: source_file
+  path: workshop_content/spring-petclinic/src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
+  blob_sha: cc596a19404be820a052cd6a6d8cef661b2fe733
+  retrieved: true
+- type: source_file
+  path: workshop_content/spring-petclinic/src/main/java/org/springframework/samples/petclinic/model/package-info.java
+  blob_sha: 13c1673d50fb48afc340e76422c0362dff7b0070
+  retrieved: true
+- type: source_file
+  path: workshop_content/spring-petclinic/src/main/java/org/springframework/samples/petclinic/model/Person.java
+  blob_sha: 883376fbcdfe54b78b2058a10382514c0f7e9cb8
+  retrieved: true

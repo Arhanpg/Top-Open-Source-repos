@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T03:45:42+00:00
+- Captured: 2026-12-12T02:26:08+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 4
 - Last updated: 2026-10-02T02:07:00Z
-- Last pushed: 2026-10-30T00:17:26Z
+- Last pushed: 2026-11-27T00:09:26Z
 - Topics: amazon-ivs, ivs-lowlatency, lvl-300, react, serverless, web
 
 ## Required manual review

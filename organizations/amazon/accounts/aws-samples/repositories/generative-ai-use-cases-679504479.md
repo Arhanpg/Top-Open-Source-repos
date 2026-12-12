@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T11:46:26+00:00
+- Captured: 2026-12-12T02:40:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,11 +66,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 3,284,698 |
+| TypeScript | 3,461,074 |
 | Python | 108,414 |
 | JavaScript | 31,967 |
 | Shell | 23,101 |
-| CSS | 9,947 |
+| CSS | 11,515 |
 | PowerShell | 5,799 |
 | Dockerfile | 3,384 |
 | HTML | 1,915 |
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 1405
-- Forks at capture: 439
-- Last updated: 2026-11-27T23:13:36Z
-- Last pushed: 2026-11-28T12:40:39Z
+- Stars at capture: 1406
+- Forks at capture: 440
+- Last updated: 2026-12-03T17:52:54Z
+- Last pushed: 2026-12-06T09:02:26Z
 - Topics: aws, bedrock, chatbot, claude, generative-ai, image-generation, lambda, llm, rag, react, sagemaker, typescript
 
 ## Required manual review

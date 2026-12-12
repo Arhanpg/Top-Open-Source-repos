@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:00:51+00:00'
+evidence_fingerprint: 7c4274859e5ed3a149c56c73e413bc809bef40c446e793cea689c3a1c8f5b820
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cloud-assembly-schema
+  repository_id: 821051730
+  url: https://github.com/cdklabs/cloud-assembly-schema
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-27T11:42:50Z'
+  stars: 2
+  readme_url: https://github.com/cdklabs/cloud-assembly-schema/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 48165edb5aff5cce5fc25019093cd397ef3fbb6c
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/assets/index.ts
+  - lib/cloud-assembly/index.ts
+  - lib/index.ts
+  - lib/integ-tests/commands/index.ts
+  repository_tree:
+    status: captured
+    sha: 755ca8180a0da41d160a65aa3d584a36fa6d1497
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!WARNING] > This repository contains historic versions of the Cloud Assembly Schema. > The current
+    versions of the Cloud Assembly Schema can be found here: aws/aws-cdk-cli'
+  why_used: '> [!WARNING] > This repository contains historic versions of the Cloud Assembly Schema. > The current
+    versions of the Cloud Assembly Schema can be found here: aws/aws-cdk-cli'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - '@types/semver'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-pacmak
+    - jsii-rosetta
+    - jsonschema
+    - mock-fs
+    - prettier
+    - projen
+    - semver
+    - ts-jest
+    - ts-node
+    - tsx
+    - typescript
+    - typescript-json-schema
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/assets/index.ts,
+    lib/cloud-assembly/index.ts, lib/index.ts, lib/integ-tests/commands/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cloud-assembly-schema/blob/main/README.md
+  path: README.md
+  blob_sha: 48165edb5aff5cce5fc25019093cd397ef3fbb6c
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 9a45fb73829ebeaa9fddb65020614fd815857b6a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 89889
+- type: Git tree
+  status: captured
+  sha: 755ca8180a0da41d160a65aa3d584a36fa6d1497
+  truncated: false
+- type: source_file
+  path: lib/assets/index.ts
+  blob_sha: 49c126e3f2d9bfc84845e15d76e9ff5440d57468
+  retrieved: true
+- type: source_file
+  path: lib/cloud-assembly/index.ts
+  blob_sha: 9905f44e9e2c47423ac05698933e6dbc0fa7d319
+  retrieved: true
+- type: source_file
+  path: lib/index.ts
+  blob_sha: 5fd6eb6ceda0710667233c6cff2f14baf6dca49e
+  retrieved: true
+- type: source_file
+  path: lib/integ-tests/commands/index.ts
+  blob_sha: 528980446938b246c9a6dae4d7a2be78e0c0784a
+  retrieved: true

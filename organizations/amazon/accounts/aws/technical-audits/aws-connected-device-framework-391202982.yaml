@@ -1,0 +1,240 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:03:00+00:00'
+evidence_fingerprint: e1aae4b1f9d4f1b95e9cf90d89186f2dfa24f1c9159be05034844205baa0d5c2
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-connected-device-framework
+  repository_id: 391202982
+  url: https://github.com/aws/aws-connected-device-framework
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-07T19:22:18Z'
+  stars: 65
+  readme_url: https://github.com/aws/aws-connected-device-framework/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 16fba0e221468697a262fcfefa9e6bad1aa7071f
+  manifest_paths:
+  - package.json
+  - source/package.json
+  - source/packages/integration-tests/package.json
+  - source/infrastructure/lambdaLayers/openssl/Dockerfile
+  - source/packages/services/assetlibrary-export/package.json
+  - source/packages/services/assetlibrary/package.json
+  source_files_inspected:
+  - source/packages/libraries/clients/assetlibrary-client/src/index.ts
+  - source/packages/libraries/clients/assetlibraryhistory-client/src/index.ts
+  - source/packages/libraries/clients/bulkcerts-client/src/index.ts
+  - source/packages/libraries/clients/commandandcontrol-client/src/index.ts
+  repository_tree:
+    status: captured
+    sha: ec98688ce069fa1ca9347bbcceb080ac244407d7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This repository has been archived, and no additional maintenance, development, bug fixes, or security
+    fixes should be expected. No issues or pull requests will be addressed on this repository going forward. This
+    repository remains visible for historical reference, but we do not support or recommend usage of the contents
+    of this repository. If you fork this repository, please be mindful to respect the licensing and copyright attribution
+    of its contents, as archiving the repository does not change the ownership or permissions of the contents.**'
+  why_used: '**This repository has been archived, and no additional maintenance, development, bug fixes, or security
+    fixes should be expected. No issues or pull requests will be addressed on this repository going forward. This
+    repository remains visible for historical reference, but we do not support or recommend usage of the contents
+    of this repository. If you fork this repository, please be mindful to respect the licensing and copyright attribution
+    of its contents, as archiving the repository does not change the ownership or permissions of the contents.**'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Gherkin
+    - Shell
+    - JavaScript
+    - Io
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-cloudformation'
+    - '@aws-sdk/client-ec2'
+    - '@aws-sdk/client-greengrassv2'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/s3-request-presigner'
+    - '@awssolutions/cdf-assetlibrary-client'
+    - '@awssolutions/cdf-assetlibraryhistory-client'
+    - '@awssolutions/cdf-attribution'
+    - '@awssolutions/cdf-commandandcontrol-client'
+    - '@awssolutions/cdf-commands-client'
+    - '@awssolutions/cdf-config-inject'
+    - '@awssolutions/cdf-device-patcher-client'
+    - '@awssolutions/cdf-errors'
+    - '@awssolutions/cdf-express-middleware'
+    - '@awssolutions/cdf-greengrass2-provisioning-client'
+    - '@awssolutions/cdf-lambda-invoke'
+    - '@awssolutions/cdf-lambda-zip'
+    - '@awssolutions/cdf-logger'
+    - '@awssolutions/cdf-notifications-client'
+    - '@awssolutions/cdf-organizationmanager-client'
+    - '@awssolutions/cdf-provisioning-client'
+    - '@awssolutions/eslint-config-custom'
+    - '@awssolutions/simple-cdf-logger'
+    - '@cucumber/cucumber'
+    - '@types/atob'
+    - '@types/body-parser'
+    - '@types/chai'
+    - '@types/chai-string'
+    - '@types/chai-uuid'
+    - '@types/cors'
+    - '@types/deep-equal-in-any-order'
+    - '@types/dotenv-flow'
+    - '@types/express'
+    - '@types/express-serve-static-core'
+    - '@types/express-version-request'
+    - '@types/jest'
+    - '@types/js-yaml'
+    - '@types/json-stable-stringify'
+    - '@types/jsonpath-plus'
+    - '@types/jsonwebtoken'
+    - '@types/lodash'
+    - '@types/luxon'
+    - '@types/node'
+    - '@types/prettyjson'
+    - '@types/shortid'
+    - '@typescript-eslint/eslint-plugin'
+    - ajv
+    - async-local-storage
+    - atob
+    - aws-iot-device-sdk-v2
+    - aws-sdk
+    - axios
+    - body-parser
+    - chai
+    - chai-string
+    - chai-uuid
+    - cors
+    - deep-equal-in-any-order
+    - dotenv
+    - dotenv-flow
+    - eslint
+    - express
+    - express-version-request
+    - fast-json-patch
+    - gremlin
+    - inversify
+    - inversify-binding-decorators
+    - inversify-express-utils
+    - jest
+    - jest-create-mock-instance
+    - jest-express
+    - jest-haste-map
+    - jest-mock
+    - jest-mock-extended
+    - jest-resolve
+    - js-yaml
+    - json-stable-stringify
+    - json-to-pretty-yaml
+    - jsonpath-plus
+    - jsonwebtoken
+    - jszip
+    - just-clone
+    - lodash
+    - logform
+    - luxon
+    - mime
+    - moment
+    - node-cache
+    - nodemon
+    - nyc
+    - ow
+    - p-limit
+    - prettyjson
+    - readable-stream
+    - reflect-metadata
+    - replace-in-file
+    - serverless-http
+    - shortid
+    - shx
+    - superagent
+    - ts-jest
+    - typed-rest-client
+    - typescript
+    - winston
+    - winston-transport
+    - yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/packages/libraries/clients/assetlibrary-client/src/index.ts,
+    source/packages/libraries/clients/assetlibraryhistory-client/src/index.ts, source/packages/libraries/clients/bulkcerts-client/src/index.ts,
+    source/packages/libraries/clients/commandandcontrol-client/src/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-connected-device-framework/blob/main/README.md
+  path: README.md
+  blob_sha: 16fba0e221468697a262fcfefa9e6bad1aa7071f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 963a5721ea779887d59b221be5a38885d310f31c
+  retrieved: true
+- type: manifest
+  path: source/package.json
+  blob_sha: ce05d3e2250262d4a4dec19692b183290ace99a0
+  retrieved: true
+- type: manifest
+  path: source/packages/integration-tests/package.json
+  blob_sha: cf9959e25d36905a9b91bd16f5791ded26bc622b
+  retrieved: true
+- type: manifest
+  path: source/infrastructure/lambdaLayers/openssl/Dockerfile
+  blob_sha: 1877322a46663ed582b341b01521994e5f934fe4
+  retrieved: true
+- type: manifest
+  path: source/packages/services/assetlibrary-export/package.json
+  blob_sha: cd3af7534e09d357f1d80f0b06b308e2b3c940e6
+  retrieved: true
+- type: manifest
+  path: source/packages/services/assetlibrary/package.json
+  blob_sha: 31a35f3ad8b266ddd58fd6d73603b5102bdf05a7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 5028658
+    Gherkin: 280285
+    Shell: 121182
+    JavaScript: 13134
+    Io: 7994
+    Dockerfile: 6493
+- type: Git tree
+  status: captured
+  sha: ec98688ce069fa1ca9347bbcceb080ac244407d7
+  truncated: false
+- type: source_file
+  path: source/packages/libraries/clients/assetlibrary-client/src/index.ts
+  blob_sha: 4bfc05803993383e67cf9a3c5545eef1021f33db
+  retrieved: true
+- type: source_file
+  path: source/packages/libraries/clients/assetlibraryhistory-client/src/index.ts
+  blob_sha: 86bee2755944a6f99bfdc41b86a5481ec1fed1ee
+  retrieved: true
+- type: source_file
+  path: source/packages/libraries/clients/bulkcerts-client/src/index.ts
+  blob_sha: ed142f191701e68142a5eb09b3f0e1171916cd57
+  retrieved: true
+- type: source_file
+  path: source/packages/libraries/clients/commandandcontrol-client/src/index.ts
+  blob_sha: 9606161a726f416167d12c67786fe422d8ac4bc5
+  retrieved: true

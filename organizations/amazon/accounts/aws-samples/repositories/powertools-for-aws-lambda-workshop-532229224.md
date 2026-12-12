@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-No GitHub description supplied.
+Repository for Powertools for AWS Lambda workshop(s)
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T00:31:05+00:00
+- Captured: 2026-12-12T02:43:44+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 54
+- Stars at capture: 55
 - Forks at capture: 20
-- Last updated: 2026-11-02T10:28:21Z
-- Last pushed: 2026-11-24T10:04:50Z
+- Last updated: 2026-12-02T17:55:53Z
+- Last pushed: 2026-12-02T17:56:49Z
 - Topics: Not supplied
 
 ## Required manual review

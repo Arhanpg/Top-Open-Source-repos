@@ -6,8 +6,8 @@
 - Repository: [aws-samples/amazon-ai-samples](https://github.com/aws-samples/amazon-ai-samples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/amazon-ai-samples/blob/main/README.md)
-- README blob SHA: 49de2b58d2f371b3500ce08550e08e264011f7bf
-- README bytes captured: 11660
+- README blob SHA: 3a72664562b8172f57c3f0f59f418f2ea3a81257
+- README bytes captured: 12665
 - README truncated at capture limit: False
 - Repository ID: 899609759
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T08:58:53+00:00
+- Captured: 2026-12-12T02:21:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,6 +36,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Where to start
 - Highlights by folder
 - Multimodal understanding
+- Ergo
 - Speech-to-speech (Nova Sonic)
 - Text-to-speech (Amazon Polly)
 - Multimodal embeddings
@@ -69,12 +70,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Jupyter Notebook | 20,783,068 |
-| Python | 3,542,918 |
+| Python | 3,586,764 |
 | TypeScript | 906,249 |
-| JavaScript | 582,125 |
+| JavaScript | 595,780 |
 | CSS | 215,636 |
+| Shell | 203,834 |
 | HTML | 195,779 |
-| Shell | 188,815 |
 | Java | 77,766 |
 | C# | 44,505 |
 | Ruby | 26,475 |
@@ -101,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 460
-- Forks at capture: 270
-- Last updated: 2026-11-21T00:27:26Z
-- Last pushed: 2026-11-21T00:19:09Z
+- Stars at capture: 470
+- Forks at capture: 272
+- Last updated: 2026-12-06T04:06:34Z
+- Last pushed: 2026-12-05T17:50:29Z
 - Topics: Not supplied
 
 ## Required manual review

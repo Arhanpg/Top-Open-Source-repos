@@ -1,0 +1,64 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:08:38+00:00'
+evidence_fingerprint: c2301ab1ba8ca9e14c3a37df5bfbd1490481fd215daaee8bdddc09147a0e5d4b
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-eks-ack-addons
+  repository_id: 537170929
+  url: https://github.com/aws-ia/terraform-aws-eks-ack-addons
+  description: Terraform AWS module which provisions ACK addons on EKS
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T15:24:06Z'
+  stars: 54
+  readme_url: https://github.com/aws-ia/terraform-aws-eks-ack-addons/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8faf8dd48e7342c26b0f396c301a133083d8c584
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 5ec5ad924c3300b1b32f133601ea15c159c761bd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Terraform module which provisions AWS controllers for Kubernetes on EKS.
+  why_used: Terraform AWS module which provisions ACK addons on EKS
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: module "eks_ack_addons" {'
+  - 'Usage: source = "aws-ia/eks-ack-addons/aws"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-eks-ack-addons/blob/main/README.md
+  path: README.md
+  blob_sha: 8faf8dd48e7342c26b0f396c301a133083d8c584
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 210281
+- type: Git tree
+  status: captured
+  sha: 5ec5ad924c3300b1b32f133601ea15c159c761bd
+  truncated: false

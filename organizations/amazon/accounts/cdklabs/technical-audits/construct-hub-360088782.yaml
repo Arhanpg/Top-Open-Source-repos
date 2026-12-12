@@ -1,0 +1,181 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:06:23+00:00'
+evidence_fingerprint: 381a3ab1c77e7cbbdf27e336ec3aeed33201c2bb553647a021c3dd0f94c25faa
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/construct-hub
+  repository_id: 360088782
+  url: https://github.com/cdklabs/construct-hub
+  description: AWS CDK construct library that can be used to deploy instances of the Construct Hub in any AWS Account.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T22:28:21Z'
+  stars: 240
+  readme_url: https://github.com/cdklabs/construct-hub/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b166ff44b93713089cae3ddd5fb3c18f7477a2df
+  manifest_paths:
+  - package.json
+  - __mocks__/package.json
+  source_files_inspected:
+  - src/backend/catalog-builder/index.ts
+  - src/backend/deny-list/index.ts
+  - src/backend/ecs-task-monitor/index.ts
+  - src/backend/feed-builder/index.ts
+  repository_tree:
+    status: captured
+    sha: 1475bd40e72bdf7fcda96ed7cd0812a97c998731
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project maintains a [AWS Cloud Development Kit][aws-cdk] construct library that can be used to deploy
+    instances of the Construct Hub in any AWS Account.
+  why_used: AWS CDK construct library that can be used to deploy instances of the Construct Hub in any AWS Account.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-servicecatalogappregistry-alpha'
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@aws-sdk/client-cloudwatch'
+    - '@aws-sdk/client-codeartifact'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/client-ecs'
+    - '@aws-sdk/client-lambda'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/client-sfn'
+    - '@aws-sdk/client-sqs'
+    - '@jsii/spec'
+    - '@octokit/rest'
+    - '@smithy/types'
+    - '@smithy/util-retry'
+    - '@smithy/util-stream'
+    - '@types/aws-lambda'
+    - '@types/fs-extra'
+    - '@types/jest'
+    - '@types/markdown-it'
+    - '@types/markdown-it-emoji'
+    - '@types/node'
+    - '@types/semver'
+    - '@types/tough-cookie'
+    - '@types/uuid'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - async-sema
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-embedded-metrics
+    - aws-sdk-client-mock
+    - aws-sdk-client-mock-jest
+    - aws-xray-sdk-core
+    - case
+    - cdk-dia
+    - cdk-watchful
+    - cdklabs-projen-project-types
+    - chalk
+    - commit-and-tag-version
+    - construct-hub-webapp
+    - constructs
+    - dotenv
+    - esbuild
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - feed
+    - fs-extra
+    - glob
+    - got
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - markdown-it
+    - markdown-it-emoji
+    - nock
+    - normalize-registry-metadata
+    - prettier
+    - projen
+    - semver
+    - spdx-license-list
+    - streamcount
+    - streamx
+    - tar-stream
+    - ts-node
+    - typescript
+    - uuid
+    - yaml
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/backend/catalog-builder/index.ts,
+    src/backend/deny-list/index.ts, src/backend/ecs-task-monitor/index.ts, src/backend/feed-builder/index.ts'
+  setup_and_usage:
+  - ':question: Getting Started: > The public instance of ConstructHub is Generally Available.'
+  - ':question: Getting Started: > Self-hosted ConstructHub instances are however in active development and'
+  - ':question: Getting Started: > should be considered *experimental*. Breaking changes to the public API of'
+  - ':question: Getting Started: > this package are expected to be released without prior notice, and the'
+  - ':question: Getting Started: > infrastructure and operational posture of ConstructHub instances may also'
+  - ':question: Getting Started: > significantly change.'
+  - ':question: Getting Started: > You are welcome to deploy self-hosted instances of ConstructHub for evaluation'
+  - ':question: Getting Started: > purposes, and we welcome any feedback (good or bad) from your experience in'
+  limitations:
+  - ':cop: Security: See CONTRIBUTING for more'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/construct-hub/blob/main/README.md
+  path: README.md
+  blob_sha: b166ff44b93713089cae3ddd5fb3c18f7477a2df
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 861cf9c2d9380d9d4c7b20c3068e9a74d6616438
+  retrieved: true
+- type: manifest
+  path: __mocks__/package.json
+  blob_sha: b1a3534607bd62c8e22cca8f7d4d54494d10ab32
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1191952
+    JavaScript: 1671
+- type: Git tree
+  status: captured
+  sha: 1475bd40e72bdf7fcda96ed7cd0812a97c998731
+  truncated: false
+- type: source_file
+  path: src/backend/catalog-builder/index.ts
+  blob_sha: b0ead96f6313518ba73879b2edcb620430f90ba9
+  retrieved: true
+- type: source_file
+  path: src/backend/deny-list/index.ts
+  blob_sha: 9260ba9d56a4020df78f9c0ce8aa5de1083d13ca
+  retrieved: true
+- type: source_file
+  path: src/backend/ecs-task-monitor/index.ts
+  blob_sha: 4ba6181d01d676ce83baf2ccd37e7cddd4404c2f
+  retrieved: true
+- type: source_file
+  path: src/backend/feed-builder/index.ts
+  blob_sha: 554eff38b4dca7de02863dbd54e148aae66ba8c8
+  retrieved: true

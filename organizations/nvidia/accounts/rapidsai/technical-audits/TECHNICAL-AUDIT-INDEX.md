@@ -1,10 +1,10 @@
 # Technical audits — rapidsai
 
-Updated: 2026-12-11T11:37:03+00:00
+Updated: 2026-12-12T03:11:56+00:00
 
 ## Status counts
 
-- evidence_only: 118
+- evidence_only: 127
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -131,3 +131,12 @@ Updated: 2026-12-11T11:37:03+00:00
 | test-installer-462375758 | evidence_only | [test-installer-462375758.md](test-installer-462375758.md) | [test-installer-462375758.yaml](test-installer-462375758.yaml) |
 | thirdparty-cub-168033463 | evidence_only | [thirdparty-cub-168033463.md](thirdparty-cub-168033463.md) | [thirdparty-cub-168033463.yaml](thirdparty-cub-168033463.yaml) |
 | thirdparty-freestanding-213737037 | evidence_only | [thirdparty-freestanding-213737037.md](thirdparty-freestanding-213737037.md) | [thirdparty-freestanding-213737037.yaml](thirdparty-freestanding-213737037.yaml) |
+| thirdparty-libcxx-220040535 | evidence_only | [thirdparty-libcxx-220040535.md](thirdparty-libcxx-220040535.md) | [thirdparty-libcxx-220040535.yaml](thirdparty-libcxx-220040535.yaml) |
+| trigger-workflow-and-wait-804422232 | evidence_only | [trigger-workflow-and-wait-804422232.md](trigger-workflow-and-wait-804422232.md) | [trigger-workflow-and-wait-804422232.yaml](trigger-workflow-and-wait-804422232.yaml) |
+| ucx-py-149822197 | evidence_only | [ucx-py-149822197.md](ucx-py-149822197.md) | [ucx-py-149822197.yaml](ucx-py-149822197.yaml) |
+| ucx-split-feedstock-619937993 | evidence_only | [ucx-split-feedstock-619937993.md](ucx-split-feedstock-619937993.md) | [ucx-split-feedstock-619937993.yaml](ucx-split-feedstock-619937993.yaml) |
+| ucx-wheels-790907942 | evidence_only | [ucx-wheels-790907942.md](ucx-wheels-790907942.md) | [ucx-wheels-790907942.yaml](ucx-wheels-790907942.yaml) |
+| ucxx-617172783 | evidence_only | [ucxx-617172783.md](ucxx-617172783.md) | [ucxx-617172783.yaml](ucxx-617172783.yaml) |
+| velox-963963822 | evidence_only | [velox-963963822.md](velox-963963822.md) | [velox-963963822.yaml](velox-963963822.yaml) |
+| velox-testing-1024489913 | evidence_only | [velox-testing-1024489913.md](velox-testing-1024489913.md) | [velox-testing-1024489913.yaml](velox-testing-1024489913.yaml) |
+| wholegraph-483301328 | evidence_only | [wholegraph-483301328.md](wholegraph-483301328.md) | [wholegraph-483301328.yaml](wholegraph-483301328.yaml) |

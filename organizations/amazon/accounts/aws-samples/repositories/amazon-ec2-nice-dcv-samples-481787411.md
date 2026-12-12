@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T03:56:11+00:00
+- Captured: 2026-12-12T02:23:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 60
 - Forks at capture: 5
 - Last updated: 2026-11-12T11:48:05Z
-- Last pushed: 2026-11-19T01:43:25Z
+- Last pushed: 2026-12-06T05:44:15Z
 - Topics: almalinux, amazonlinux2, aws-backup, centos, cloudformation, cloudwatch-agent, cuda, cudnn, dcv, debian, dlami, ec2, nvidia, nvidia-container-toolkit, rhel, rockylinux, sles, ubuntu, ubuntu-pro
 
 ## Required manual review

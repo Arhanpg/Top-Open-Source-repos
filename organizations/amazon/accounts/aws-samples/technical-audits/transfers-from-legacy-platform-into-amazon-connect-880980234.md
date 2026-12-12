@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:07:03+00:00
+- Generated: 2026-12-12T03:00:27+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: IvrTest/rollingDnisShim_py.py, Resource/rollingDnis_py.py
 - Git tree state: captured
-- Evidence fingerprint: 13c2e577228f7322ae2bd43994d98c72e2090caab0648142518df8a573e2b7ed
+- Evidence fingerprint: 7389e33ac1580bc38424ff98ffded4f0f4cff4cc47b551a1a31b4a2ab1b983ec
 
 ## Unverified / unknown
 

@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:53:08+00:00'
+evidence_fingerprint: 1678f7f825302acb401afb5968afe85ce47f6d598e9909d5a5122f51a8663da3
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/OptiX_Apps
+  repository_id: 239562369
+  url: https://github.com/NVIDIA/OptiX_Apps
+  description: Advanced Samples for the NVIDIA OptiX 7 Ray Tracing SDK
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-15T21:02:18Z'
+  stars: 363
+  readme_url: https://github.com/NVIDIA/OptiX_Apps/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1fd7347952f9315424eeb18b0e9a14274dcd0284
+  manifest_paths:
+  - CMakeLists.txt
+  - apps/CMakeLists.txt
+  - apps/bench_shared/CMakeLists.txt
+  - apps/bench_shared_offscreen/CMakeLists.txt
+  - apps/GLTF_renderer/CMakeLists.txt
+  - apps/intro_denoiser/CMakeLists.txt
+  source_files_inspected:
+  - apps/bench_shared/src/main.cpp
+  - apps/bench_shared_offscreen/src/main.cpp
+  - apps/intro_denoiser/src/main.cpp
+  - apps/intro_driver/src/main.cpp
+  repository_tree:
+    status: captured
+    sha: ebaf7c81f56064ce58018a5ba2cc130b314e3512
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Advanced Samples for the NVIDIA OptiX 7 Ray Tracing SDK
+  why_used: Advanced Samples for the NVIDIA OptiX 7 Ray Tracing SDK
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Cuda
+    - CMake
+    - Batchfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: apps/bench_shared/src/main.cpp,
+    apps/bench_shared_offscreen/src/main.cpp, apps/intro_denoiser/src/main.cpp, apps/intro_driver/src/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/OptiX_Apps/blob/master/README.md
+  path: README.md
+  blob_sha: 1fd7347952f9315424eeb18b0e9a14274dcd0284
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 0f94f08958f4bcea1728fb68db3f1a16cf06d0ce
+  retrieved: true
+- type: manifest
+  path: apps/CMakeLists.txt
+  blob_sha: 08d71dd7e1312f87d2ce18a627e02cdf8e9cdeb2
+  retrieved: true
+- type: manifest
+  path: apps/bench_shared/CMakeLists.txt
+  blob_sha: 157174540c53d7385bd9589fc9e444fd42150bfd
+  retrieved: true
+- type: manifest
+  path: apps/bench_shared_offscreen/CMakeLists.txt
+  blob_sha: 3a6b7ff433a6fd99fa0353c9bd6bea90d16a40c9
+  retrieved: true
+- type: manifest
+  path: apps/GLTF_renderer/CMakeLists.txt
+  blob_sha: 65e23092f1b615345618397913279cc0a20493c2
+  retrieved: true
+- type: manifest
+  path: apps/intro_denoiser/CMakeLists.txt
+  blob_sha: b261770ea47bd8f3ad7c082ab1eeb9fc097f85ea
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 30468514
+    C: 5649628
+    Cuda: 1385180
+    CMake: 195217
+    Batchfile: 5017
+    Shell: 4489
+- type: Git tree
+  status: captured
+  sha: ebaf7c81f56064ce58018a5ba2cc130b314e3512
+  truncated: false
+- type: source_file
+  path: apps/bench_shared/src/main.cpp
+  blob_sha: 5b3dbe0b0fe218f608cbceb130f6d595ee54ac66
+  retrieved: true
+- type: source_file
+  path: apps/bench_shared_offscreen/src/main.cpp
+  blob_sha: a6352c06208172bf5f478e1c111115797c0862ef
+  retrieved: true
+- type: source_file
+  path: apps/intro_denoiser/src/main.cpp
+  blob_sha: 5d36c2aca3172876c894fc7642f980c6c977a2b3
+  retrieved: true
+- type: source_file
+  path: apps/intro_driver/src/main.cpp
+  blob_sha: f9407bee858d6e8c88e248a15f9c21c3cea7c218
+  retrieved: true

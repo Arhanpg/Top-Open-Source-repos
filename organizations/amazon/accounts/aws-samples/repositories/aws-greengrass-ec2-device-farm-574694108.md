@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T16:30:27+00:00
+- Captured: 2026-12-12T02:32:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 4
 - Last updated: 2026-11-04T22:20:29Z
-- Last pushed: 2026-11-18T03:15:28Z
+- Last pushed: 2026-12-01T11:37:40Z
 - Topics: aws-cdk, aws-ec2, cdk, ec2, greengrass, iot, testing
 
 ## Required manual review

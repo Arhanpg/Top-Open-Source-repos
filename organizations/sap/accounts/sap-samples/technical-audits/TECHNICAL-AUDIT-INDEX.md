@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-11T11:37:05+00:00
+Updated: 2026-12-12T03:11:46+00:00
 
 ## Status counts
 
-- evidence_only: 128
+- evidence_only: 137
 
 ## Repository dossiers
 
@@ -136,5 +136,14 @@ Updated: 2026-12-11T11:37:05+00:00
 | concur-web-services-list-715745633 | evidence_only | [concur-web-services-list-715745633.md](concur-web-services-list-715745633.md) | [concur-web-services-list-715745633.yaml](concur-web-services-list-715745633.yaml) |
 | concur-web-services-retrieving-receipt-for-specific-country-714020337 | evidence_only | [concur-web-services-retrieving-receipt-for-specific-country-714020337.md](concur-web-services-retrieving-receipt-for-specific-country-714020337.md) | [concur-web-services-retrieving-receipt-for-specific-country-714020337.yaml](concur-web-services-retrieving-receipt-for-specific-country-714020337.yaml) |
 | connecting-systems-services-integration-suite-codejam-527657585 | evidence_only | [connecting-systems-services-integration-suite-codejam-527657585.md](connecting-systems-services-integration-suite-codejam-527657585.md) | [connecting-systems-services-integration-suite-codejam-527657585.yaml](connecting-systems-services-integration-suite-codejam-527657585.yaml) |
+| cross-stack-partner-reference-extension-1109807221 | evidence_only | [cross-stack-partner-reference-extension-1109807221.md](cross-stack-partner-reference-extension-1109807221.md) | [cross-stack-partner-reference-extension-1109807221.yaml](cross-stack-partner-reference-extension-1109807221.yaml) |
+| cxii-shopping-assistant-ui-component-942078017 | evidence_only | [cxii-shopping-assistant-ui-component-942078017.md](cxii-shopping-assistant-ui-component-942078017.md) | [cxii-shopping-assistant-ui-component-942078017.yaml](cxii-shopping-assistant-ui-component-942078017.yaml) |
+| data-intelligence-data-quality-551672187 | evidence_only | [data-intelligence-data-quality-551672187.md](data-intelligence-data-quality-551672187.md) | [data-intelligence-data-quality-551672187.yaml](data-intelligence-data-quality-551672187.yaml) |
+| data-warehouse-cloud-connectors-516443553 | evidence_only | [data-warehouse-cloud-connectors-516443553.md](data-warehouse-cloud-connectors-516443553.md) | [data-warehouse-cloud-connectors-516443553.yaml](data-warehouse-cloud-connectors-516443553.yaml) |
+| datasphere-content-202610276 | evidence_only | [datasphere-content-202610276.md](datasphere-content-202610276.md) | [datasphere-content-202610276.yaml](datasphere-content-202610276.yaml) |
+| dbt-sap-hana-cloud-895456173 | evidence_only | [dbt-sap-hana-cloud-895456173.md](dbt-sap-hana-cloud-895456173.md) | [dbt-sap-hana-cloud-895456173.yaml](dbt-sap-hana-cloud-895456173.yaml) |
+| digital-manufacturing-extension-samples-248290661 | evidence_only | [digital-manufacturing-extension-samples-248290661.md](digital-manufacturing-extension-samples-248290661.md) | [digital-manufacturing-extension-samples-248290661.yaml](digital-manufacturing-extension-samples-248290661.yaml) |
+| dojo-786975195 | evidence_only | [dojo-786975195.md](dojo-786975195.md) | [dojo-786975195.yaml](dojo-786975195.yaml) |
+| e-mobility-driver-app-1068649316 | evidence_only | [e-mobility-driver-app-1068649316.md](e-mobility-driver-app-1068649316.md) | [e-mobility-driver-app-1068649316.yaml](e-mobility-driver-app-1068649316.yaml) |
 | github-464904570 | evidence_only | [github-464904570.md](github-464904570.md) | [github-464904570.yaml](github-464904570.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

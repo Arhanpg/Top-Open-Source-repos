@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:58:59+00:00'
+evidence_fingerprint: 1dda97ba1e8cc23fb93aa23076db13e62c213bb2f556057d7acf2432cbd37178
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/ucx-wheels
+  repository_id: 790907942
+  url: https://github.com/rapidsai/ucx-wheels
+  description: null
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T20:59:23Z'
+  stars: 2
+  readme_url: https://github.com/rapidsai/ucx-wheels/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0cc89f3c6deb004601387baf4c2c9db55d4a7a2f
+  manifest_paths:
+  - pyproject.toml
+  - python/libucx/pyproject.toml
+  - python/libucx/setup.py
+  source_files_inspected:
+  - ci/build_wheel.sh
+  - ci/test_wheel.sh
+  - ci/validate_wheel.sh
+  - python/libucx/libucx/__init__.py
+  repository_tree:
+    status: captured
+    sha: f69f88fdcf046ee70af00f88774563f4bd9a1ccd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository hosts code for building wheels of UCX.
+  why_used: This repository hosts code for building wheels of UCX.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci/build_wheel.sh,
+    ci/test_wheel.sh, ci/validate_wheel.sh, python/libucx/libucx/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/ucx-wheels/blob/main/README.md
+  path: README.md
+  blob_sha: 0cc89f3c6deb004601387baf4c2c9db55d4a7a2f
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: dc7e57cfbcaa2e2316138be2b6165a3f319226a4
+  retrieved: true
+- type: manifest
+  path: python/libucx/pyproject.toml
+  blob_sha: 00ef4dca455ab2cb499622a973cefe854151b000
+  retrieved: true
+- type: manifest
+  path: python/libucx/setup.py
+  blob_sha: 8facbd0e57e4ee3b396e1b0e877118c95659edcd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 9171
+    Shell: 7939
+- type: Git tree
+  status: captured
+  sha: f69f88fdcf046ee70af00f88774563f4bd9a1ccd
+  truncated: false
+- type: source_file
+  path: ci/build_wheel.sh
+  blob_sha: 18b4ee39825f4606f6c603366682cba898d6ba33
+  retrieved: true
+- type: source_file
+  path: ci/test_wheel.sh
+  blob_sha: c119914f281d3109ce5043b3953b613955856801
+  retrieved: true
+- type: source_file
+  path: ci/validate_wheel.sh
+  blob_sha: 5c5facf13f972afef78c857fe298cc727f8ebe62
+  retrieved: true
+- type: source_file
+  path: python/libucx/libucx/__init__.py
+  blob_sha: f5c58f07f54659788cfc201eb2f8babba8c1f709
+  retrieved: true

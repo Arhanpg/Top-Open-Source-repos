@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:02:43+00:00'
+evidence_fingerprint: 2aec9f3c9192ea183a8ef2e8dd5931286427feca303cc4250cfb3d7f397147b3
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/dynamoDB-data-replication-to-aurora
+  repository_id: 90290817
+  url: https://github.com/amazon-archives/dynamoDB-data-replication-to-aurora
+  description: 'This source code is to be used as a reference for a AWS Blog post which shows you how you could
+    implement data replication from dynamodb to Amazon Aurora using Serverless technologies such as AWS Lambda and
+    Kinesis Firehose. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-17T17:20:42Z'
+  stars: 17
+  readme_url: https://github.com/amazon-archives/dynamoDB-data-replication-to-aurora/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b0e92cd105e7818d095fafa3b77ef528d92cb76d
+  manifest_paths:
+  - TestHarness/node_modules/align-text/package.json
+  - TestHarness/node_modules/amdefine/package.json
+  - TestHarness/node_modules/async/package.json
+  - TestHarness/node_modules/camelcase/package.json
+  - TestHarness/node_modules/center-align/package.json
+  - TestHarness/node_modules/cliui/package.json
+  source_files_inspected:
+  - TestHarness/loadDataToDDb.js
+  repository_tree:
+    status: captured
+    sha: 1fab3cc711538edb11b294329e502534e89bdb08
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Source code which enables Data Replication from DynamoDB to Amazon Aurora.This source code is to be used
+    as a reference for an AWS Database Blog post which shows you how you could implement data replication from dynamodb
+    to Amazon Aurora. It is not production ready.
+  why_used: This source code is to be used as a reference for a AWS Blog post which shows you how you could implement
+    data replication from dynamodb to Amazon Aurora using Serverless technologies such as AWS Lambda and Kinesis
+    Firehose.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - align-text
+    - ava
+    - benchmark
+    - blanket
+    - bluebird
+    - center-align
+    - chai
+    - coveralls
+    - es6-promise
+    - jscs
+    - jshint
+    - karma
+    - karma-browserify
+    - karma-firefox-launcher
+    - karma-mocha
+    - karma-mocha-reporter
+    - kind-of
+    - lazy-cache
+    - lodash
+    - longest
+    - mkdirp
+    - mocha
+    - mocha-lcov-reporter
+    - mocoverage
+    - native-promise-only
+    - nodeunit
+    - nyc
+    - patched-blanket
+    - repeat-string
+    - right-align
+    - rsvp
+    - semver
+    - should
+    - standard
+    - uglify-js
+    - word-wrap
+    - wordwrap
+    - xyz
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: TestHarness/loadDataToDDb.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/dynamoDB-data-replication-to-aurora/blob/master/README.md
+  path: README.md
+  blob_sha: b0e92cd105e7818d095fafa3b77ef528d92cb76d
+  retrieved: true
+- type: manifest
+  path: TestHarness/node_modules/align-text/package.json
+  blob_sha: c05eeef3d5c762ae565e34ef34ed98e3e6dde5b8
+  retrieved: true
+- type: manifest
+  path: TestHarness/node_modules/amdefine/package.json
+  blob_sha: ca665d5b522dccd451d67d0836c59b2c1fb4bb7c
+  retrieved: true
+- type: manifest
+  path: TestHarness/node_modules/async/package.json
+  blob_sha: b528062591b515506b87913fc8ba8dd978b0af90
+  retrieved: true
+- type: manifest
+  path: TestHarness/node_modules/camelcase/package.json
+  blob_sha: f5de08d958cd0513a61ecb430f96a0c89c4d5b5a
+  retrieved: true
+- type: manifest
+  path: TestHarness/node_modules/center-align/package.json
+  blob_sha: 517fc25f6cc4ea3bbf20ab4fe7026a1395f07a9d
+  retrieved: true
+- type: manifest
+  path: TestHarness/node_modules/cliui/package.json
+  blob_sha: 7cab9df95b28908d41b2f5fe2fa58c8e02556bff
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1579
+- type: Git tree
+  status: captured
+  sha: 1fab3cc711538edb11b294329e502534e89bdb08
+  truncated: false
+- type: source_file
+  path: TestHarness/loadDataToDDb.js
+  blob_sha: 18303d46a0ac1c26657639b530ae77c996225a46
+  retrieved: true

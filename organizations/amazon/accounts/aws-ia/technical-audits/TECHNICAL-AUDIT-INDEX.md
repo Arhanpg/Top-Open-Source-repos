@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-11T11:37:04+00:00
+Updated: 2026-12-12T03:11:49+00:00
 
 ## Status counts
 
-- evidence_only: 165
+- evidence_only: 175
 - insufficient_evidence: 5
 
 ## Repository dossiers
@@ -181,3 +181,13 @@ Updated: 2026-12-11T11:37:04+00:00
 | terraform-aws-amazonconnect-549707093 | evidence_only | [terraform-aws-amazonconnect-549707093.md](terraform-aws-amazonconnect-549707093.md) | [terraform-aws-amazonconnect-549707093.yaml](terraform-aws-amazonconnect-549707093.yaml) |
 | terraform-aws-amplify-app-673450632 | evidence_only | [terraform-aws-amplify-app-673450632.md](terraform-aws-amplify-app-673450632.md) | [terraform-aws-amplify-app-673450632.yaml](terraform-aws-amplify-app-673450632.yaml) |
 | terraform-aws-bedrock-755298187 | evidence_only | [terraform-aws-bedrock-755298187.md](terraform-aws-bedrock-755298187.md) | [terraform-aws-bedrock-755298187.yaml](terraform-aws-bedrock-755298187.yaml) |
+| terraform-aws-cloudwan-493704853 | evidence_only | [terraform-aws-cloudwan-493704853.md](terraform-aws-cloudwan-493704853.md) | [terraform-aws-cloudwan-493704853.yaml](terraform-aws-cloudwan-493704853.yaml) |
+| terraform-aws-cloudwatch-log-group-465800531 | evidence_only | [terraform-aws-cloudwatch-log-group-465800531.md](terraform-aws-cloudwatch-log-group-465800531.md) | [terraform-aws-cloudwatch-log-group-465800531.yaml](terraform-aws-cloudwatch-log-group-465800531.yaml) |
+| terraform-aws-codebuild-378062883 | evidence_only | [terraform-aws-codebuild-378062883.md](terraform-aws-codebuild-378062883.md) | [terraform-aws-codebuild-378062883.yaml](terraform-aws-codebuild-378062883.yaml) |
+| terraform-aws-control-tower-account-factory-424408054 | evidence_only | [terraform-aws-control-tower-account-factory-424408054.md](terraform-aws-control-tower-account-factory-424408054.md) | [terraform-aws-control-tower-account-factory-424408054.yaml](terraform-aws-control-tower-account-factory-424408054.yaml) |
+| terraform-aws-datasync-765406869 | evidence_only | [terraform-aws-datasync-765406869.md](terraform-aws-datasync-765406869.md) | [terraform-aws-datasync-765406869.yaml](terraform-aws-datasync-765406869.yaml) |
+| terraform-aws-ec2-image-builder-632676322 | evidence_only | [terraform-aws-ec2-image-builder-632676322.md](terraform-aws-ec2-image-builder-632676322.md) | [terraform-aws-ec2-image-builder-632676322.yaml](terraform-aws-ec2-image-builder-632676322.yaml) |
+| terraform-aws-ecs-cluster-392768259 | evidence_only | [terraform-aws-ecs-cluster-392768259.md](terraform-aws-ecs-cluster-392768259.md) | [terraform-aws-ecs-cluster-392768259.yaml](terraform-aws-ecs-cluster-392768259.yaml) |
+| terraform-aws-ecs-fargate-376225786 | evidence_only | [terraform-aws-ecs-fargate-376225786.md](terraform-aws-ecs-fargate-376225786.md) | [terraform-aws-ecs-fargate-376225786.yaml](terraform-aws-ecs-fargate-376225786.yaml) |
+| terraform-aws-eks-ack-addons-537170929 | evidence_only | [terraform-aws-eks-ack-addons-537170929.md](terraform-aws-eks-ack-addons-537170929.md) | [terraform-aws-eks-ack-addons-537170929.yaml](terraform-aws-eks-ack-addons-537170929.yaml) |
+| terraform-aws-eks-blueprints-355360954 | evidence_only | [terraform-aws-eks-blueprints-355360954.md](terraform-aws-eks-blueprints-355360954.md) | [terraform-aws-eks-blueprints-355360954.yaml](terraform-aws-eks-blueprints-355360954.yaml) |

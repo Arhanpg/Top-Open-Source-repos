@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:59:56+00:00'
+evidence_fingerprint: e6850b1778c88353d9fec652e16fcfbaa3922d94d63d787d951a994297311d5c
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/deploy-manage-microservices-on-ecs-and-fargate
+  repository_id: 150614284
+  url: https://github.com/amazon-archives/deploy-manage-microservices-on-ecs-and-fargate
+  description: A detailed hands on guide for deploying a microservice based application on ECS and setting up a
+    CodePipeline for continuous delivery
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-30T20:25:42Z'
+  stars: 20
+  readme_url: https://github.com/amazon-archives/deploy-manage-microservices-on-ecs-and-fargate/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 34773d18a9a7278ad1f8f92b162317a895d53c55
+  manifest_paths:
+  - contacts-service/Dockerfile
+  - thumbnail-service/Dockerfile
+  - user-interface-service/Dockerfile
+  - user-profile-service/Dockerfile
+  - contacts-service/contacts-service-code/package.json
+  - thumbnail-service/thumbnail-service-code/pom.xml
+  source_files_inspected:
+  - contacts-service/contacts-service-code/app.js
+  - contacts-service/contacts-service-code/config/index.js
+  - contacts-service/contacts-service-code/routes/index.js
+  - user-interface-service/user-interface-service-code/app.js
+  repository_tree:
+    status: captured
+    sha: 88270d50928c50d85b4d5a2e7495091a8d633460
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this workshop we will deploy a microservices based Contacts Management application on Amazon Elastic
+    Container Service (ECS). We will also a build a CodePipeline for one of the microservices to establish CI/CD
+    Pipeline.
+  why_used: A detailed hands on guide for deploying a microservice based application on ECS and setting up a CodePipeline
+    for continuous delivery
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - Java
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-cognito-identity-js
+    - async
+    - aws-java-sdk-bom
+    - aws-java-sdk-core
+    - aws-java-sdk-kms
+    - aws-java-sdk-models
+    - aws-java-sdk-s3
+    - aws-java-sdk-sqs
+    - aws-sdk
+    - babel
+    - babel-core
+    - babel-preset-es2015
+    - body-parser
+    - compression
+    - connect-dynamodb
+    - cookie-parser
+    - cors
+    - csv-parse
+    - express
+    - express-session
+    - fast-csv
+    - hogan-express
+    - install
+    - json
+    - less
+    - lodash
+    - md5
+    - multer
+    - npm
+    - thumbnail-service
+    - uglify-js
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: contacts-service/contacts-service-code/app.js,
+    contacts-service/contacts-service-code/config/index.js, contacts-service/contacts-service-code/routes/index.js,
+    user-interface-service/user-interface-service-code/app.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/deploy-manage-microservices-on-ecs-and-fargate/blob/master/README.md
+  path: README.md
+  blob_sha: 34773d18a9a7278ad1f8f92b162317a895d53c55
+  retrieved: true
+- type: manifest
+  path: contacts-service/Dockerfile
+  blob_sha: b3dbf71aed7c04c81b8b25bc705821cd02a20f7e
+  retrieved: true
+- type: manifest
+  path: thumbnail-service/Dockerfile
+  blob_sha: e3e706d02bcc1135af525c1c0738875b2a2b0758
+  retrieved: true
+- type: manifest
+  path: user-interface-service/Dockerfile
+  blob_sha: a7e8229116ec87aa3232963604d3c1a7ac0dfe80
+  retrieved: true
+- type: manifest
+  path: user-profile-service/Dockerfile
+  blob_sha: 6c669acab228c24cf6a2a442133a29dc1ba9bfca
+  retrieved: true
+- type: manifest
+  path: contacts-service/contacts-service-code/package.json
+  blob_sha: 5c2a62b1a1daa744dbf63751585bf9ad4cbc6922
+  retrieved: true
+- type: manifest
+  path: thumbnail-service/thumbnail-service-code/pom.xml
+  blob_sha: 83de4c064e692fb0cf73da5c7eb6dca086b4ac1c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 35724
+    HTML: 9027
+    Java: 7156
+    CSS: 4148
+    Dockerfile: 3576
+- type: Git tree
+  status: captured
+  sha: 88270d50928c50d85b4d5a2e7495091a8d633460
+  truncated: false
+- type: source_file
+  path: contacts-service/contacts-service-code/app.js
+  blob_sha: 60760c48236953275344195ff179f86a688fd284
+  retrieved: true
+- type: source_file
+  path: contacts-service/contacts-service-code/config/index.js
+  blob_sha: abc25e24217c44f6c22e3a78306935d885ce4121
+  retrieved: true
+- type: source_file
+  path: contacts-service/contacts-service-code/routes/index.js
+  blob_sha: cd60997843e05db367d7ca492eb07c8a5302ba70
+  retrieved: true
+- type: source_file
+  path: user-interface-service/user-interface-service-code/app.js
+  blob_sha: cc9c416392987d860f4aa4432808a63abba0b693
+  retrieved: true

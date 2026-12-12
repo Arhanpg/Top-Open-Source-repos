@@ -6,8 +6,8 @@
 - Repository: [aws-samples/amazon-transcribe-live-meeting-assistant](https://github.com/aws-samples/amazon-transcribe-live-meeting-assistant)
 - Default branch: develop
 - README: [Open upstream README](https://github.com/aws-samples/amazon-transcribe-live-meeting-assistant/blob/develop/README.md)
-- README blob SHA: fc40eca8d15dbbd253205255bfc029529b106d0c
-- README bytes captured: 12344
+- README blob SHA: 8fdec0c2b7a435a62ccdbcdf91717e6559eb46d3
+- README bytes captured: 12434
 - README truncated at capture limit: False
 - Repository ID: 785338643
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T18:00:08+00:00
+- Captured: 2026-12-12T02:28:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,19 +64,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 11,595,608 |
-| TypeScript | 5,007,086 |
-| JavaScript | 3,967,286 |
-| C# | 401,651 |
-| Swift | 344,322 |
-| Shell | 145,508 |
-| Velocity Template Language | 97,308 |
-| Makefile | 94,291 |
-| CSS | 36,034 |
+| Python | 14,878,343 |
+| TypeScript | 5,727,529 |
+| JavaScript | 4,984,123 |
+| C# | 481,978 |
+| Swift | 426,049 |
+| Shell | 149,277 |
+| Velocity Template Language | 104,843 |
+| Makefile | 100,176 |
+| CSS | 68,209 |
 | PowerShell | 23,534 |
 | Dockerfile | 17,376 |
-| HTML | 6,057 |
-| MDX | 3,190 |
+| HTML | 6,599 |
+| MDX | 3,977 |
 
 ## Build and dependency manifest paths
 
@@ -98,10 +98,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 172
-- Forks at capture: 60
-- Last updated: 2026-11-12T17:33:17Z
-- Last pushed: 2026-11-20T18:32:47Z
+- Stars at capture: 175
+- Forks at capture: 63
+- Last updated: 2026-12-02T15:34:50Z
+- Last pushed: 2026-12-06T08:58:21Z
 - Topics: ai, amazon-bedrock, amazon-transcribe, aws, meeting-assistant, real-time, summarization, transcription
 
 ## Required manual review

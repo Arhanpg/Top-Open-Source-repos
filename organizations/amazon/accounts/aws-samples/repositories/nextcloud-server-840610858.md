@@ -6,8 +6,8 @@
 - Repository: [aws-samples/nextcloud-server](https://github.com/aws-samples/nextcloud-server)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/nextcloud-server/blob/main/README.md)
-- README blob SHA: 9d0a4477f66d486b5e0059b903433251dfdf8b90
-- README bytes captured: 31361
+- README blob SHA: 75d76c39abd7041eb28399a6a158baa034905bfd
+- README bytes captured: 31416
 - README truncated at capture limit: False
 - Repository ID: 840610858
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T23:27:44+00:00
+- Captured: 2026-12-12T02:43:08+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -41,7 +41,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - CloudFormation Outputs
 - Using Nextcloud
 - Login to Nextcloud
-- Obtaining certificate for HTTPS using Certbot
+- Obtaining certificate for HTTPS
 - Prerequisites
 - Option 1: Using Certbot Apache plugin
 - Option 2: Using Certbot certbot-dns-route53 plugin
@@ -112,7 +112,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 2
 - Last updated: 2026-09-05T12:10:05Z
-- Last pushed: 2026-09-05T12:10:02Z
+- Last pushed: 2026-12-06T02:11:51Z
 - Topics: awsbackup, ec2, nextcloud, s3, storage
 
 ## Required manual review

@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:10:00+00:00'
+evidence_fingerprint: 800c5e8d3cee40216a3fa27e07a585e23b41fda6039b360fc9aab4d85e327f13
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/ProViz-AI-Samples
+  repository_id: 408905087
+  url: https://github.com/NVIDIA/ProViz-AI-Samples
+  description: AI-related samples made available by the DevTech ProViz team
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-12T14:37:10Z'
+  stars: 33
+  readme_url: https://github.com/NVIDIA/ProViz-AI-Samples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bdb65a559df303d18f8de274f7cd6591cf8c8831
+  manifest_paths:
+  - onnxruntime_cpp_samples/CMakeLists.txt
+  - onnxruntime_cpp_samples/common/CMakeLists.txt
+  - onnxruntime_cpp_samples/cuda_provider/CMakeLists.txt
+  - onnxruntime_cpp_samples/dml_provider/CMakeLists.txt
+  - inference_partner_training/DeepStream/DSCustomCudaKernel/CMakeLists.txt
+  - inference_partner_training/TensorRT/TRTNetworkDefinitionSample/CMakeLists.txt
+  source_files_inspected:
+  - inference_partner_training/TensorRT/TRTNetworkDefinitionSample/main.cpp
+  - inference_partner_training/TensorRT/TRTOnnxParserSample/main.cpp
+  - inference_partner_training/TensorRT/TRTPluginSample/TRTPluginImportOnnx/main.cpp
+  - inference_partner_training/TensorRT/TRTPluginSample/TRTPluginInfer/main.cpp
+  repository_tree:
+    status: captured
+    sha: dc46aa0c2268e83a03823c6993df212e7fe48fe2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is a collection of AI-related samples, developed and provided by the DevTech ProViz team.
+    Each folder in the repository contains a self-contained sample or set of thematically related samples. Please
+    refer to the READMEs in the respective folders for sample-specific information.
+  why_used: AI-related samples made available by the DevTech ProViz team
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Cuda
+    - HLSL
+    - Python
+    - C
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: inference_partner_training/TensorRT/TRTNetworkDefinitionSample/main.cpp,
+    inference_partner_training/TensorRT/TRTOnnxParserSample/main.cpp, inference_partner_training/TensorRT/TRTPluginSample/TRTPluginImportOnnx/main.cpp,
+    inference_partner_training/TensorRT/TRTPluginSample/TRTPluginInfer/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/ProViz-AI-Samples/blob/master/README.md
+  path: README.md
+  blob_sha: bdb65a559df303d18f8de274f7cd6591cf8c8831
+  retrieved: true
+- type: manifest
+  path: onnxruntime_cpp_samples/CMakeLists.txt
+  blob_sha: c4461d16ad338b3b44af2384914cef6fceac8a68
+  retrieved: true
+- type: manifest
+  path: onnxruntime_cpp_samples/common/CMakeLists.txt
+  blob_sha: cbb6132e1cdf6516da899ef93d6264079b0c2cb5
+  retrieved: true
+- type: manifest
+  path: onnxruntime_cpp_samples/cuda_provider/CMakeLists.txt
+  blob_sha: 29306e75a654b190be62048dfd753eb7c52ebb31
+  retrieved: true
+- type: manifest
+  path: onnxruntime_cpp_samples/dml_provider/CMakeLists.txt
+  blob_sha: b76621aa903b6710e40a7cd411e7d77790b0ed63
+  retrieved: true
+- type: manifest
+  path: inference_partner_training/DeepStream/DSCustomCudaKernel/CMakeLists.txt
+  blob_sha: 68691a9fd96c96a520ee5b004c86b22ab96f1274
+  retrieved: true
+- type: manifest
+  path: inference_partner_training/TensorRT/TRTNetworkDefinitionSample/CMakeLists.txt
+  blob_sha: 983ac29aefb53f3efaf94d57ad0245890e9d8ca3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 214029
+    CMake: 21085
+    Cuda: 12411
+    HLSL: 4519
+    Python: 3519
+    C: 3487
+    Makefile: 2425
+- type: Git tree
+  status: captured
+  sha: dc46aa0c2268e83a03823c6993df212e7fe48fe2
+  truncated: false
+- type: source_file
+  path: inference_partner_training/TensorRT/TRTNetworkDefinitionSample/main.cpp
+  blob_sha: 7e943565fd65c781c7892337cbf534095aa81809
+  retrieved: true
+- type: source_file
+  path: inference_partner_training/TensorRT/TRTOnnxParserSample/main.cpp
+  blob_sha: ec4caa9c101c583daf76b0b060eabb30d5c0d776
+  retrieved: true
+- type: source_file
+  path: inference_partner_training/TensorRT/TRTPluginSample/TRTPluginImportOnnx/main.cpp
+  blob_sha: f7db2579e31994c1d540508992d7480479ee3554
+  retrieved: true
+- type: source_file
+  path: inference_partner_training/TensorRT/TRTPluginSample/TRTPluginInfer/main.cpp
+  blob_sha: 5238fd5b978cab8d7946ee2eba71726a896cc1e4
+  retrieved: true

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/amazon-cloudfront-waf-secretsmanager](https://github.com/aws-samples/amazon-cloudfront-waf-secretsmanager)
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws-samples/amazon-cloudfront-waf-secretsmanager/blob/master/README.md)
-- README blob SHA: 8c5843bd7eb30401568edc9d4abd49afba49e41c
-- README bytes captured: 3415
+- README blob SHA: 022b89b987e1bbd732762b11e5848cc13ae07355
+- README bytes captured: 4424
 - README truncated at capture limit: False
 - Repository ID: 287027083
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T05:45:03+00:00
+- Captured: 2026-12-12T02:22:44+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,6 +32,7 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - Enhance Amazon CloudFront Origin Security with AWS WAF and AWS Secrets Manager
+- Choosing between this solution and CloudFront VPC origins
 - Solution diagram
 - Security
 - License
@@ -50,16 +51,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 15,310 |
+| Python | 15,629 |
+| Shell | 1,105 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- No recognised manifests found or captured
+- lambda/requirements.txt (capture: captured) — dependency clues: requests
 
 - Manifest scan truncated by GitHub: False
-- Manifest capture state: none_found
+- Manifest capture state: captured
 
 ## Lifecycle metadata
 
@@ -70,7 +72,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 26
 - Forks at capture: 12
 - Last updated: 2026-11-19T18:05:49Z
-- Last pushed: 2023-05-29T21:01:51Z
+- Last pushed: 2026-11-25T13:10:29Z
 - Topics: amazon-cloudfront, aws-secretsmanager, aws-waf
 
 ## Required manual review

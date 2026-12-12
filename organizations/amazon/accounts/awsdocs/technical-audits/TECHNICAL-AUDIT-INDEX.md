@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-11T11:37:05+00:00
+Updated: 2026-12-12T03:11:52+00:00
 
 ## Status counts
 
-- evidence_only: 162
+- evidence_only: 171
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -171,6 +171,15 @@ Updated: 2026-12-11T11:37:05+00:00
 | aws-direct-connect-user-guide-119906447 | evidence_only | [aws-direct-connect-user-guide-119906447.md](aws-direct-connect-user-guide-119906447.md) | [aws-direct-connect-user-guide-119906447.yaml](aws-direct-connect-user-guide-119906447.yaml) |
 | aws-directory-service-admin-guide-110872803 | evidence_only | [aws-directory-service-admin-guide-110872803.md](aws-directory-service-admin-guide-110872803.md) | [aws-directory-service-admin-guide-110872803.yaml](aws-directory-service-admin-guide-110872803.yaml) |
 | aws-dms-step-by-step-114793488 | evidence_only | [aws-dms-step-by-step-114793488.md](aws-dms-step-by-step-114793488.md) | [aws-dms-step-by-step-114793488.yaml](aws-dms-step-by-step-114793488.yaml) |
+| aws-dms-user-guide-114793354 | evidence_only | [aws-dms-user-guide-114793354.md](aws-dms-user-guide-114793354.md) | [aws-dms-user-guide-114793354.yaml](aws-dms-user-guide-114793354.yaml) |
+| aws-doc-sdk-examples-66023605 | evidence_only | [aws-doc-sdk-examples-66023605.md](aws-doc-sdk-examples-66023605.md) | [aws-doc-sdk-examples-66023605.yaml](aws-doc-sdk-examples-66023605.yaml) |
+| aws-doc-sdk-examples-tools-748835971 | evidence_only | [aws-doc-sdk-examples-tools-748835971.md](aws-doc-sdk-examples-tools-748835971.md) | [aws-doc-sdk-examples-tools-748835971.yaml](aws-doc-sdk-examples-tools-748835971.yaml) |
+| aws-doc-shared-content-52386365 | evidence_only | [aws-doc-shared-content-52386365.md](aws-doc-shared-content-52386365.md) | [aws-doc-shared-content-52386365.yaml](aws-doc-shared-content-52386365.yaml) |
+| aws-dynamodb-encryption-docs-130246187 | evidence_only | [aws-dynamodb-encryption-docs-130246187.md](aws-dynamodb-encryption-docs-130246187.md) | [aws-dynamodb-encryption-docs-130246187.yaml](aws-dynamodb-encryption-docs-130246187.yaml) |
+| aws-elastic-beanstalk-developer-guide-116859258 | evidence_only | [aws-elastic-beanstalk-developer-guide-116859258.md](aws-elastic-beanstalk-developer-guide-116859258.md) | [aws-elastic-beanstalk-developer-guide-116859258.yaml](aws-elastic-beanstalk-developer-guide-116859258.yaml) |
+| aws-elemental-mediaconnect-user-guide-168238621 | evidence_only | [aws-elemental-mediaconnect-user-guide-168238621.md](aws-elemental-mediaconnect-user-guide-168238621.md) | [aws-elemental-mediaconnect-user-guide-168238621.yaml](aws-elemental-mediaconnect-user-guide-168238621.yaml) |
+| aws-elemental-mediaconvert-user-guide-118490092 | evidence_only | [aws-elemental-mediaconvert-user-guide-118490092.md](aws-elemental-mediaconvert-user-guide-118490092.md) | [aws-elemental-mediaconvert-user-guide-118490092.yaml](aws-elemental-mediaconvert-user-guide-118490092.yaml) |
+| aws-elemental-medialive-user-guide-120348783 | evidence_only | [aws-elemental-medialive-user-guide-120348783.md](aws-elemental-medialive-user-guide-120348783.md) | [aws-elemental-medialive-user-guide-120348783.yaml](aws-elemental-medialive-user-guide-120348783.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:10:32+00:00'
+evidence_fingerprint: 40b0c532e19111673c13c89a6b7ae71ec622eddc3ebabacdecc2e531a482b862
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/meta-openembedded
+  repository_id: 21092976
+  url: https://github.com/siemens/meta-openembedded
+  description: null
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2014-06-21T17:30:10Z'
+  stars: 0
+  readme_url: https://github.com/siemens/meta-openembedded/blob/master/README
+  readme_path: README
+  readme_sha: 204966ac8da9de83bd73451559d2b4b935f97ee2
+  manifest_paths:
+  - meta-efl/recipes-efl/webkit/webkit-efl/CMakeLists.txt
+  - meta-oe/recipes-devtools/python/python-pyyaml/setup.py
+  - meta-oe/recipes-support/pxaregs/pxaregs-1.14/Makefile
+  source_files_inspected:
+  - meta-oe/recipes-devtools/cloud9/cloud9/index.js
+  - contrib/oe-stylize.py
+  - contrib/pw-am.sh
+  - contrib/tesseract-langs.sh
+  repository_tree:
+    status: captured
+    sha: e8a343ac5a80070daa6d88a37d3038da5a809b95
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Collection of layers for the OE-core universe
+  why_used: Collection of layers for the OE-core universe
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: meta-oe/recipes-devtools/cloud9/cloud9/index.js,
+    contrib/oe-stylize.py, contrib/pw-am.sh, contrib/tesseract-langs.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/meta-openembedded/blob/master/README
+  path: README
+  blob_sha: 204966ac8da9de83bd73451559d2b4b935f97ee2
+  retrieved: true
+- type: manifest
+  path: meta-efl/recipes-efl/webkit/webkit-efl/CMakeLists.txt
+  blob_sha: 8071d61f97ac3b8ec75cb458fbd93b53f239462b
+  retrieved: true
+- type: manifest
+  path: meta-oe/recipes-devtools/python/python-pyyaml/setup.py
+  blob_sha: fb6498341948bab71fe247df2ce90d144be688a1
+  retrieved: true
+- type: manifest
+  path: meta-oe/recipes-support/pxaregs/pxaregs-1.14/Makefile
+  blob_sha: 00b7d526247c3fae3e714563258109261e6a241e
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: e8a343ac5a80070daa6d88a37d3038da5a809b95
+  truncated: false
+- type: source_file
+  path: meta-oe/recipes-devtools/cloud9/cloud9/index.js
+  blob_sha: e40dd6dc26f04d74610a039ef838f71b7b10d1fb
+  retrieved: true
+- type: source_file
+  path: contrib/oe-stylize.py
+  blob_sha: 712557d4f98a3593610947586788686d7527912e
+  retrieved: true
+- type: source_file
+  path: contrib/pw-am.sh
+  blob_sha: 8987eee8eb3ecb652fe9327eb34602cee20d90ae
+  retrieved: true
+- type: source_file
+  path: contrib/tesseract-langs.sh
+  blob_sha: 50873c139bbc93b22ff4813a65801184291bf20f
+  retrieved: true

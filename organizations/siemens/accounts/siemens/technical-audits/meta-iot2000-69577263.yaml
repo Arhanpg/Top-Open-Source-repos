@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:02:12+00:00'
+evidence_fingerprint: 652bcaaa649e6ce733adddb2194f9af7cd043dd6b48fa4691b7956a535dc1d45
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/meta-iot2000
+  repository_id: 69577263
+  url: https://github.com/siemens/meta-iot2000
+  description: SIMATIC IOT2000 Yocto Board Support Package
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-27T05:53:20Z'
+  stars: 131
+  readme_url: https://github.com/siemens/meta-iot2000/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 712ab0f2e9bce30d34dc5904856ad8d2007a3241
+  manifest_paths:
+  - meta-iot2000-example/recipes-kernel/galileo-spi1-spidev/files/Makefile
+  - meta-iot2000-example/recipes-kernel/galileo-uio-gpio/files/Makefile
+  - meta-iot2000-example/recipes-kernel/galileogen2-fake/files/Makefile
+  - meta-iot2000-example/recipes-galileo/galileo-target/files/galileo-target/Makefile
+  source_files_inspected:
+  - meta-iot2000-bsp/recipes-tools/switchmode/files/switchmode.c
+  - meta-iot2000-example/recipes-example/iot2000setup/files/expandfs.sh
+  - meta-iot2000-example/recipes-example/iot2000setup/files/iot2000setup.py
+  - meta-iot2000-example/recipes-galileo/galileo-target/files/galileo-target/canit.c
+  repository_tree:
+    status: captured
+    sha: 029472bf2d863b7bac7a55d4c5a33568e0da219d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: IOT2000 Board Support Package =============================
+  why_used: SIMATIC IOT2000 Yocto Board Support Package
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - BitBake
+    - Python
+    - Shell
+    - Lua
+    - Makefile
+    - ASL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: meta-iot2000-bsp/recipes-tools/switchmode/files/switchmode.c,
+    meta-iot2000-example/recipes-example/iot2000setup/files/expandfs.sh, meta-iot2000-example/recipes-example/iot2000setup/files/iot2000setup.py,
+    meta-iot2000-example/recipes-galileo/galileo-target/files/galileo-target/canit.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/meta-iot2000/blob/master/README.md
+  path: README.md
+  blob_sha: 712ab0f2e9bce30d34dc5904856ad8d2007a3241
+  retrieved: true
+- type: manifest
+  path: meta-iot2000-example/recipes-kernel/galileo-spi1-spidev/files/Makefile
+  blob_sha: 578c57f9d694a535eef88fc82df27c2fd7b6fc7f
+  retrieved: true
+- type: manifest
+  path: meta-iot2000-example/recipes-kernel/galileo-uio-gpio/files/Makefile
+  blob_sha: f805c173923d546f2b83c9967f76d6a1b7aa011b
+  retrieved: true
+- type: manifest
+  path: meta-iot2000-example/recipes-kernel/galileogen2-fake/files/Makefile
+  blob_sha: cc568e1c74b6798edc778458537532c1a2f811af
+  retrieved: true
+- type: manifest
+  path: meta-iot2000-example/recipes-galileo/galileo-target/files/galileo-target/Makefile
+  blob_sha: 90439daada56b354419aae974e2e71395f9e65db
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 179263
+    BitBake: 57378
+    Python: 30871
+    Shell: 9854
+    Lua: 3754
+    Makefile: 3076
+    ASL: 2351
+- type: Git tree
+  status: captured
+  sha: 029472bf2d863b7bac7a55d4c5a33568e0da219d
+  truncated: false
+- type: source_file
+  path: meta-iot2000-bsp/recipes-tools/switchmode/files/switchmode.c
+  blob_sha: a6e66efeba8dbe7c3c2f59bf54ae65b645776412
+  retrieved: true
+- type: source_file
+  path: meta-iot2000-example/recipes-example/iot2000setup/files/expandfs.sh
+  blob_sha: 9db8fa100a0ea72d9e2cae724178db9ad6bf09dd
+  retrieved: true
+- type: source_file
+  path: meta-iot2000-example/recipes-example/iot2000setup/files/iot2000setup.py
+  blob_sha: 1c759b67aa09ffa3aee83e3eded4cc24b58af29f
+  retrieved: true
+- type: source_file
+  path: meta-iot2000-example/recipes-galileo/galileo-target/files/galileo-target/canit.c
+  blob_sha: f947a252b1b4129b647411f1de837d69b436961a
+  retrieved: true

@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:06:39+00:00'
+evidence_fingerprint: 0b49e6ec3c119d37680124c3d6f0b1e067c2a7a79fd3d9bb373395d79fec959e
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-Functions
+  repository_id: 55558713
+  url: https://github.com/Azure/Azure-Functions
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T06:55:36Z'
+  stars: 1126
+  readme_url: https://github.com/Azure/Azure-Functions/blob/main/readme.md
+  readme_path: readme.md
+  readme_sha: fa3dc0b78717209252e4382c12ee4b26c7280599
+  manifest_paths:
+  - docs/Gemfile
+  source_files_inspected:
+  - .github/scripts/validate-blog.rb
+  repository_tree:
+    status: captured
+    sha: 9b61c06948c3a168d3da0c0d4b57e7eca3f0163f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure Functions is an event driven, compute-on-demand experience that extends the existing Azure application
+    platform with capabilities to implement code triggered by events occurring in virtually any Azure or 3rd party
+    service as well as on-premises systems. Azure Functions allows developers to take action by connecting to data
+    sources or messaging solutions, thus making it easy to process and react to events. Azure Functions scale based
+    on demand and you pay only for the resources you consume.
+  why_used: Azure Functions is an event driven, compute-on-demand experience that extends the existing Azure application
+    platform with capabilities to implement code triggered by events occurring in virtually any Azure or 3rd party
+    service as well as on-premises systems. Azure Functions allows developers to take action by connecting to data
+    sources or messaging solutions, thus making it easy to process and react to events. Azure Functions scale based
+    on demand and you pay only for the resources you consume.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/validate-blog.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-Functions/blob/main/readme.md
+  path: readme.md
+  blob_sha: fa3dc0b78717209252e4382c12ee4b26c7280599
+  retrieved: true
+- type: manifest
+  path: docs/Gemfile
+  blob_sha: e5695cfd316652f63368ec12019328b8c9c63500
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 737
+- type: Git tree
+  status: captured
+  sha: 9b61c06948c3a168d3da0c0d4b57e7eca3f0163f
+  truncated: false
+- type: source_file
+  path: .github/scripts/validate-blog.rb
+  blob_sha: 1f9687def0b087729ccac9f67d00ac8ed2c259a6
+  retrieved: true

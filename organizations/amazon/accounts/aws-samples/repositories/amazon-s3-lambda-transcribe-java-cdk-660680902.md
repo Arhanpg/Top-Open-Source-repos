@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T02:49:30+00:00
+- Captured: 2026-12-12T02:27:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 1
 - Last updated: 2026-01-27T17:21:37Z
-- Last pushed: 2026-07-28T04:24:47Z
+- Last pushed: 2026-12-03T00:48:13Z
 - Topics: amazon-s3, amazon-transcribe, aws, aws-lambda, cdk-examples, java
 
 ## Required manual review

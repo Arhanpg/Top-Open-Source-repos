@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T01:01:31+00:00
+- Generated: 2026-12-12T02:57:39+00:00
 
 ## Project purpose
 
@@ -29,7 +29,7 @@ This solution demonstrates how to integrate Chronos, a cutting-edge family of ti
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Jupyter Notebook
 - Frameworks/libraries: Unknown / not established
 - Dependency names: accelerate, gluonts, huggingface_hub, pyarrow, safetensors, tensorboard, tensorboardX, transformers, typer, typer_config
 - Build/package tools: pip requirements file
@@ -63,7 +63,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: src/model/requirements.txt
 - Sampled source files: src/model/chronos.py, src/model/chronostraining.py, src/model/endpoint_serving.py, src/processing/chronos.py
 - Git tree state: captured
-- Evidence fingerprint: aac8279113ac61d8ced3e2f4202de7a317ab34f5c65a3fec0ad351d8d7184822
+- Evidence fingerprint: 6977d85af725b7071623284bffd21138bfdc4682510ad50396249069b6e3c13d
 
 ## Unverified / unknown
 

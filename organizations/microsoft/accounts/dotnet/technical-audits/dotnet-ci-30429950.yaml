@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:55:39+00:00'
+evidence_fingerprint: 2dd895a059de394b65ffec6e5f464084acc85197c777c31fa43d7531c4457690
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/dotnet-ci
+  repository_id: 30429950
+  url: https://github.com/dotnet/dotnet-ci
+  description: Repository containing scripting for the dotnet-ci Jenkins instance.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-05-14T16:42:04Z'
+  stars: 84
+  readme_url: https://github.com/dotnet/dotnet-ci/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a837329850027ad8f6fee51c1ad0fe93a6991b13
+  manifest_paths: []
+  source_files_inspected:
+  - management/nodes/reboot/osx/osx_python.sh
+  - management/nodes/reboot/tripleboot-reboot-script.py
+  - management/nodes/reboot/ubuntu/mount_cmd.sh
+  - management/nodes/reboot/ubuntu/ubuntu_python.sh
+  repository_tree:
+    status: captured
+    sha: 4abbeb9c67b87b0c328bb4eede45f34653c3c539
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Contains documentation and some implementation functionality for the .NET CI system.
+  why_used: Repository containing scripting for the dotnet-ci Jenkins instance.
+  core_features: []
+  technology_stack:
+    languages:
+    - Groovy
+    - PowerShell
+    - Shell
+    - Python
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: management/nodes/reboot/osx/osx_python.sh,
+    management/nodes/reboot/tripleboot-reboot-script.py, management/nodes/reboot/ubuntu/mount_cmd.sh, management/nodes/reboot/ubuntu/ubuntu_python.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/dotnet-ci/blob/master/README.md
+  path: README.md
+  blob_sha: a837329850027ad8f6fee51c1ad0fe93a6991b13
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Groovy: 276124
+    PowerShell: 259622
+    Shell: 14478
+    Python: 2933
+    Batchfile: 1075
+- type: Git tree
+  status: captured
+  sha: 4abbeb9c67b87b0c328bb4eede45f34653c3c539
+  truncated: false
+- type: source_file
+  path: management/nodes/reboot/osx/osx_python.sh
+  blob_sha: 3276ddbb4452dceb75596aeeb0903b5a272a73c0
+  retrieved: true
+- type: source_file
+  path: management/nodes/reboot/tripleboot-reboot-script.py
+  blob_sha: e9e12d9e66621bf0f85a71f560f2179bc10993b4
+  retrieved: true
+- type: source_file
+  path: management/nodes/reboot/ubuntu/mount_cmd.sh
+  blob_sha: 6cfc21dc86e632b2db694ba9a5aba824118b1441
+  retrieved: true
+- type: source_file
+  path: management/nodes/reboot/ubuntu/ubuntu_python.sh
+  blob_sha: 4294fe6f68a78507bce97179fec9e27a2df65c8a
+  retrieved: true

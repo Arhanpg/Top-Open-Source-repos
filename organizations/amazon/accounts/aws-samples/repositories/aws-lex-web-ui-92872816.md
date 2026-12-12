@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:17:31+00:00
+- Captured: 2026-12-12T02:33:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -115,7 +115,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 816
 - Forks at capture: 505
 - Last updated: 2026-11-17T17:37:57Z
-- Last pushed: 2026-11-10T16:27:06Z
+- Last pushed: 2026-12-05T21:58:39Z
 - Topics: ai, aws, aws-lex, bot, chat, chatbot, cloudformation, iframe, interface, lex, polly, polly-voice, ui, vue, vuejs, vuetify, vuex, web, webrtc, widget
 
 ## Required manual review

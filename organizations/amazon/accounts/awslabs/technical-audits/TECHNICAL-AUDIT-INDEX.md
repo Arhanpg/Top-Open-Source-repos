@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-11T11:37:06+00:00
+Updated: 2026-12-12T03:11:45+00:00
 
 ## Status counts
 
-- evidence_only: 125
+- evidence_only: 134
 
 ## Repository dossiers
 
@@ -101,6 +101,15 @@ Updated: 2026-12-11T11:37:06+00:00
 | amazon-kinesis-video-streams-signaling-768955872 | evidence_only | [amazon-kinesis-video-streams-signaling-768955872.md](amazon-kinesis-video-streams-signaling-768955872.md) | [amazon-kinesis-video-streams-signaling-768955872.yaml](amazon-kinesis-video-streams-signaling-768955872.yaml) |
 | amazon-kinesis-video-streams-stun-756447629 | evidence_only | [amazon-kinesis-video-streams-stun-756447629.md](amazon-kinesis-video-streams-stun-756447629.md) | [amazon-kinesis-video-streams-stun-756447629.yaml](amazon-kinesis-video-streams-stun-756447629.yaml) |
 | amazon-kinesis-video-streams-webrtc-sdk-android-220545256 | evidence_only | [amazon-kinesis-video-streams-webrtc-sdk-android-220545256.md](amazon-kinesis-video-streams-webrtc-sdk-android-220545256.md) | [amazon-kinesis-video-streams-webrtc-sdk-android-220545256.yaml](amazon-kinesis-video-streams-webrtc-sdk-android-220545256.yaml) |
+| amazon-kinesis-video-streams-webrtc-sdk-c-204783139 | evidence_only | [amazon-kinesis-video-streams-webrtc-sdk-c-204783139.md](amazon-kinesis-video-streams-webrtc-sdk-c-204783139.md) | [amazon-kinesis-video-streams-webrtc-sdk-c-204783139.yaml](amazon-kinesis-video-streams-webrtc-sdk-c-204783139.yaml) |
+| amazon-kinesis-video-streams-webrtc-sdk-c-espressif-port-1094545868 | evidence_only | [amazon-kinesis-video-streams-webrtc-sdk-c-espressif-port-1094545868.md](amazon-kinesis-video-streams-webrtc-sdk-c-espressif-port-1094545868.md) | [amazon-kinesis-video-streams-webrtc-sdk-c-espressif-port-1094545868.yaml](amazon-kinesis-video-streams-webrtc-sdk-c-espressif-port-1094545868.yaml) |
+| amazon-kinesis-video-streams-webrtc-sdk-ios-220556971 | evidence_only | [amazon-kinesis-video-streams-webrtc-sdk-ios-220556971.md](amazon-kinesis-video-streams-webrtc-sdk-ios-220556971.md) | [amazon-kinesis-video-streams-webrtc-sdk-ios-220556971.yaml](amazon-kinesis-video-streams-webrtc-sdk-ios-220556971.yaml) |
+| amazon-kinesis-video-streams-webrtc-sdk-js-208369104 | evidence_only | [amazon-kinesis-video-streams-webrtc-sdk-js-208369104.md](amazon-kinesis-video-streams-webrtc-sdk-js-208369104.md) | [amazon-kinesis-video-streams-webrtc-sdk-js-208369104.yaml](amazon-kinesis-video-streams-webrtc-sdk-js-208369104.yaml) |
+| amazon-linux-instance-finder-731746332 | evidence_only | [amazon-linux-instance-finder-731746332.md](amazon-linux-instance-finder-731746332.md) | [amazon-linux-instance-finder-731746332.yaml](amazon-linux-instance-finder-731746332.yaml) |
+| amazon-log-agent-benchmark-tool-261376945 | evidence_only | [amazon-log-agent-benchmark-tool-261376945.md](amazon-log-agent-benchmark-tool-261376945.md) | [amazon-log-agent-benchmark-tool-261376945.yaml](amazon-log-agent-benchmark-tool-261376945.yaml) |
+| amazon-lookout-for-vision-python-sdk-342347125 | evidence_only | [amazon-lookout-for-vision-python-sdk-342347125.md](amazon-lookout-for-vision-python-sdk-342347125.md) | [amazon-lookout-for-vision-python-sdk-342347125.yaml](amazon-lookout-for-vision-python-sdk-342347125.yaml) |
+| amazon-managed-blockchain-client-templates-169644569 | evidence_only | [amazon-managed-blockchain-client-templates-169644569.md](amazon-managed-blockchain-client-templates-169644569.md) | [amazon-managed-blockchain-client-templates-169644569.yaml](amazon-managed-blockchain-client-templates-169644569.yaml) |
+| amazon-mission-solutions-auth-server-1046397504 | evidence_only | [amazon-mission-solutions-auth-server-1046397504.md](amazon-mission-solutions-auth-server-1046397504.md) | [amazon-mission-solutions-auth-server-1046397504.yaml](amazon-mission-solutions-auth-server-1046397504.yaml) |
 | autocorrode-957787612 | evidence_only | [autocorrode-957787612.md](autocorrode-957787612.md) | [autocorrode-957787612.yaml](autocorrode-957787612.yaml) |
 | autohelix-1292818025 | evidence_only | [autohelix-1292818025.md](autohelix-1292818025.md) | [autohelix-1292818025.yaml](autohelix-1292818025.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |

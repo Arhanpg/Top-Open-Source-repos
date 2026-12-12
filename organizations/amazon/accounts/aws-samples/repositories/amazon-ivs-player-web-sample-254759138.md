@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T03:20:26+00:00
+- Captured: 2026-12-12T02:25:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 90
 - Forks at capture: 37
 - Last updated: 2026-10-29T10:17:01Z
-- Last pushed: 2026-10-29T10:17:23Z
+- Last pushed: 2026-11-26T19:15:26Z
 - Topics: ivs-lowlatency
 
 ## Required manual review

@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-11T11:37:07+00:00
+Updated: 2026-12-12T03:11:37+00:00
 
 ## Status counts
 
-- evidence_only: 130
+- evidence_only: 138
 - manual_reviewed: 3
 
 ## Repository dossiers
@@ -65,7 +65,15 @@ Updated: 2026-12-11T11:37:07+00:00
 | agent-for-contract-processing-solution-accelerator-948596761 | evidence_only | [agent-for-contract-processing-solution-accelerator-948596761.md](agent-for-contract-processing-solution-accelerator-948596761.md) | [agent-for-contract-processing-solution-accelerator-948596761.yaml](agent-for-contract-processing-solution-accelerator-948596761.yaml) |
 | agent-framework-samples-1064562021 | evidence_only | [agent-framework-samples-1064562021.md](agent-framework-samples-1064562021.md) | [agent-framework-samples-1064562021.yaml](agent-framework-samples-1064562021.yaml) |
 | agent-policy-author-1402489311 | evidence_only | [agent-policy-author-1402489311.md](agent-policy-author-1402489311.md) | [agent-policy-author-1402489311.yaml](agent-policy-author-1402489311.yaml) |
+| agent365-devtools-1089991391 | evidence_only | [agent365-devtools-1089991391.md](agent365-devtools-1089991391.md) | [agent365-devtools-1089991391.yaml](agent365-devtools-1089991391.yaml) |
+| agent365-dotnet-1079026090 | evidence_only | [agent365-dotnet-1079026090.md](agent365-dotnet-1079026090.md) | [agent365-dotnet-1079026090.yaml](agent365-dotnet-1079026090.yaml) |
+| agent365-nodejs-1083990329 | evidence_only | [agent365-nodejs-1083990329.md](agent365-nodejs-1083990329.md) | [agent365-nodejs-1083990329.yaml](agent365-nodejs-1083990329.yaml) |
+| agent365-python-1079038183 | evidence_only | [agent365-python-1079038183.md](agent365-python-1079038183.md) | [agent365-python-1079038183.yaml](agent365-python-1079038183.yaml) |
 | agent365-samples-1085249801 | evidence_only | [agent365-samples-1085249801.md](agent365-samples-1085249801.md) | [agent365-samples-1085249801.yaml](agent365-samples-1085249801.yaml) |
+| agentasjudge-1000105387 | evidence_only | [agentasjudge-1000105387.md](agentasjudge-1000105387.md) | [agentasjudge-1000105387.yaml](agentasjudge-1000105387.yaml) |
+| agentevaluator-for-copilot-studio-1291443474 | evidence_only | [agentevaluator-for-copilot-studio-1291443474.md](agentevaluator-for-copilot-studio-1291443474.md) | [agentevaluator-for-copilot-studio-1291443474.yaml](agentevaluator-for-copilot-studio-1291443474.yaml) |
+| agenthosting-cli-1406409896 | evidence_only | [agenthosting-cli-1406409896.md](agenthosting-cli-1406409896.md) | [agenthosting-cli-1406409896.yaml](agenthosting-cli-1406409896.yaml) |
+| agentplatformadvisor-1204134887 | evidence_only | [agentplatformadvisor-1204134887.md](agentplatformadvisor-1204134887.md) | [agentplatformadvisor-1204134887.yaml](agentplatformadvisor-1204134887.yaml) |
 | agic-installer-assistant-527419290 | evidence_only | [agic-installer-assistant-527419290.md](agic-installer-assistant-527419290.md) | [agic-installer-assistant-527419290.yaml](agic-installer-assistant-527419290.yaml) |
 | ahs-appservicedotnet-169285878 | evidence_only | [ahs-appservicedotnet-169285878.md](ahs-appservicedotnet-169285878.md) | [ahs-appservicedotnet-169285878.yaml](ahs-appservicedotnet-169285878.yaml) |
 | ai-206429675 | evidence_only | [ai-206429675.md](ai-206429675.md) | [ai-206429675.yaml](ai-206429675.yaml) |

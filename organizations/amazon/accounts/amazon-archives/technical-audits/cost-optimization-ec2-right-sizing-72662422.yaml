@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:48:19+00:00'
+evidence_fingerprint: be7f3be709052a2691e1d4f41b3046875995e1583e4d147a3b7ac761f08a54b9
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/cost-optimization-ec2-right-sizing
+  repository_id: 72662422
+  url: https://github.com/amazon-archives/cost-optimization-ec2-right-sizing
+  description: 'The EC2 Right Sizing solution has reached the end of its useful life. Right-sizing functionality
+    is available as a native feature of AWS Compute Optimizer. Details here: https://aws.amazon.com/compute-optimizer/.
+    The solution will be removed the AWS Solutions library and archived on GitHub. Archived solutions will continue
+    to be available on GitHub; however, the AWS Solutions Team has no further plans to update or provide technical
+    support for the solution.'
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-04-05T23:33:31Z'
+  stars: 84
+  readme_url: https://github.com/amazon-archives/cost-optimization-ec2-right-sizing/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e8636e4e5c5803f8743755045dcff9337c76ffc9
+  manifest_paths:
+  - source/local-solution-helper/setup.py
+  source_files_inspected:
+  - deployment/build-s3-dist.sh
+  - deployment/run-unit-tests.sh
+  - source/local-solution-helper/__init__.py
+  - source/local-solution-helper/pycfn_custom_resource/__init__.py
+  repository_tree:
+    status: captured
+    sha: 0a9889fe4b977b841647bc968d05d88d69a9b2cf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Source code for the AWS solution "Cost Optimization: EC2 Right Sizing". Please see the main solution
+    for the Cost Optimization: EC2 Right Sizing.'
+  why_used: 'The EC2 Right Sizing solution has reached the end of its useful life. Right-sizing functionality is
+    available as a native feature of AWS Compute Optimizer. Details here: https://aws.amazon.com/compute-optimizer/.
+    The solution will be removed the AWS Solutions library and archived on GitHub. Archived solutions will continue
+    to be available on GitHub; however, the AWS Solutions Team has no further plans to update or provide technical
+    support for the solution.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deployment/build-s3-dist.sh,
+    deployment/run-unit-tests.sh, source/local-solution-helper/__init__.py, source/local-solution-helper/pycfn_custom_resource/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/cost-optimization-ec2-right-sizing/blob/master/README.md
+  path: README.md
+  blob_sha: e8636e4e5c5803f8743755045dcff9337c76ffc9
+  retrieved: true
+- type: manifest
+  path: source/local-solution-helper/setup.py
+  blob_sha: fc9f70e35046f47fd9b1cf451db36fd4f205aa8c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 62865
+    Shell: 4408
+- type: Git tree
+  status: captured
+  sha: 0a9889fe4b977b841647bc968d05d88d69a9b2cf
+  truncated: false
+- type: source_file
+  path: deployment/build-s3-dist.sh
+  blob_sha: eac056c7d15a690523d3de0f524f0f0d565b85f3
+  retrieved: true
+- type: source_file
+  path: deployment/run-unit-tests.sh
+  blob_sha: 27f9ad95079917b6105b3395fb112657d63c7cba
+  retrieved: true
+- type: source_file
+  path: source/local-solution-helper/__init__.py
+  blob_sha: eab88edbadda167af0e0c3d3c633461296a589ea
+  retrieved: true
+- type: source_file
+  path: source/local-solution-helper/pycfn_custom_resource/__init__.py
+  blob_sha: 687c0647cacaa676d23a4ecc9d0d8a2f64ec2c46
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:49:55+00:00
+- Generated: 2026-12-12T02:48:59+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ README.md
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Jupyter Notebook, Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Requirements, awscli, boto3, botocore, langchain, opensearch-py, retrying, transformers
 - Build/package tools: pip requirements file
@@ -61,7 +61,7 @@ No setup information established.
 - Manifests: Requirements.txt
 - Sampled source files: utility.py
 - Git tree state: captured
-- Evidence fingerprint: e8c3dfd79147c5a6186bc06014f2a22f76d23ef4ed3661fb0431d617ef998297
+- Evidence fingerprint: 6efc034b9e44a5692e4d5447f2756d8b7e9d5d8617e4d0ab8383f104cff68333
 
 ## Unverified / unknown
 

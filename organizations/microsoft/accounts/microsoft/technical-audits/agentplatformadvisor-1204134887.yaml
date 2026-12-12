@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:09:43+00:00'
+evidence_fingerprint: c7b0a0cf107b016d811243b9caaee2148b3c2d155a5ce07457d0ebe60fe67460
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AgentPlatformAdvisor
+  repository_id: 1204134887
+  url: https://github.com/microsoft/AgentPlatformAdvisor
+  description: Agent Platform Advisor
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-10T19:22:37Z'
+  stars: 12
+  readme_url: https://github.com/microsoft/AgentPlatformAdvisor/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2d953efa19c6a800d110ebb5d32057533e219732
+  manifest_paths:
+  - package.json
+  - requirements.txt
+  source_files_inspected:
+  - assets/apa.js
+  - playwright.config.js
+  - scripts/golden_paths.py
+  repository_tree:
+    status: captured
+    sha: 6407e4699b76328f572f5822e95e6422bc09f14c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Choose the right Microsoft agent experience for what you want to do: use built-in Copilot capabilities,
+    delegate work to a personal agent, or build a custom agent on the right platform.'
+  why_used: Agent Platform Advisor
+  core_features:
+  - name: '**Get work done** — an entry-point wizard routes end users to the right place to do the work — **Microsoft
+      365 Copilot**, **Copilot Cowork**, or **Microsoft Sco'
+    description: '**Get work done** — an entry-point wizard routes end users to the right place to do the work —
+      **Microsoft 365 Copilot**, **Copilot Cowork**, or **Microsoft Scout** — based on how the work should happen,
+      not which product they name. When it lands on Microsoft 365 Copilot it also says which surface to start with:
+      Copilot Chat, or a built-in agent such as Researcher, Analyst, Facilitator, or Interpreter.'
+    evidence:
+    - README.md#What it does
+  - name: '**Build agents** — answer a scored assessment that recommends **Agent Builder**, **Copilot Studio**,
+      or **Microsoft Foundry**.'
+    description: '**Build agents** — answer a scored assessment that recommends **Agent Builder**, **Copilot Studio**,
+      or **Microsoft Foundry**.'
+    evidence:
+    - README.md#What it does
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - HTML
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@playwright/test'
+    - PyYAML
+    - serve
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: assets/apa.js, playwright.config.js,
+    scripts/golden_paths.py'
+  setup_and_usage: []
+  limitations:
+  - 'Agent Platform Advisor: Choose the right Microsoft agent experience for what you want to do: use built-in Copilot
+    capabilities, delegate work to a personal agent, or build a custom agent on the right platform.'
+  - 'Agent Platform Advisor: The live tool is at https://microsoft.github.io/AgentPlatformAdvisor/index.html.'
+  - 'Current platform positioning: The advisor reflects the current split between Microsoft agent options:'
+  - 'Current platform positioning: - **Agent Builder** has expanded beyond SharePoint/OneDrive-only scenarios. It
+    now covers no-code agents grounded in Microsoft 365 content, scoped web, uploaded files, and admin-enabled Microsoft
+    365 Copilot connectors, including lightweight content and data-analysis helpers.'
+  - 'Current platform positioning: - **Copilot Studio** is the default governed low-code path for enterprise agents
+    that need actions, workflows, triggers, connectors, MCP tools, computer use, connected agents, evaluation, monitoring,
+    and multi-channel deployment. When it wins, the result now identifies the most relevant starting point: GitHub
+    Copilot harness, standard harness, Copi'
+  - 'Current platform positioning: - **Microsoft Foundry** is the developer-controlled production runtime for prompt
+    agents, hosted code agents, custom retrieval, managed endpoints, toolboxes, MCP, identity, private networking,
+    tracing, evaluation, monitoring, and custom app/service integration.'
+  - 'Current platform positioning: - **Microsoft 365 Copilot** is treated as the built-in productivity layer, and
+    as one product rather than several: Copilot Chat, Copilot Search, app-native Copilot, Pages, Notebooks, and
+    Microsoft-built agents are all surfaces within it.'
+  - 'Current platform positioning: - **Copilot Cowork** and **Microsoft Scout** are personal agents you delegate
+    work to, not platforms in the scored build assessment.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AgentPlatformAdvisor/blob/main/README.md
+  path: README.md
+  blob_sha: 2d953efa19c6a800d110ebb5d32057533e219732
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 923d1db1fe490d36099f7dfbd1810de6268ecf3b
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 06ae2a20a3e588fd85c69645a2694ac8ced265ea
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 144875
+    CSS: 41056
+    HTML: 27372
+    Python: 7737
+- type: Git tree
+  status: captured
+  sha: 6407e4699b76328f572f5822e95e6422bc09f14c
+  truncated: false
+- type: source_file
+  path: assets/apa.js
+  blob_sha: 64ebb10b3ee4b4c7eedab257ab829785902a8d78
+  retrieved: true
+- type: source_file
+  path: playwright.config.js
+  blob_sha: 1ae4038092d46ac434067f862405ed961a4ece9c
+  retrieved: true
+- type: source_file
+  path: scripts/golden_paths.py
+  blob_sha: 5551b290d8b234273490ea90d4bca3571cec43ae
+  retrieved: true

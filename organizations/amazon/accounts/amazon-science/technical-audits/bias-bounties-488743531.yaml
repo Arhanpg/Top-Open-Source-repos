@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:11:11+00:00'
+evidence_fingerprint: b426e3ce34115f1c5c5c83167dc6f6dfadb28f9edfd74df9447a35529a570708
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/bias-bounties
+  repository_id: 488743531
+  url: https://github.com/amazon-science/bias-bounties
+  description: Bias bounties codebase for "An Algorithmic Framework for Bias Bounties" paper by Globus-Harris, Kearns,
+    and Roth
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-28T18:52:42Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/bias-bounties/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d753da8d845c771be352fe04c056282a7deb0d85
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - acsData.py
+  - cscUpdater.py
+  - model.py
+  - run_demo_updates.py
+  repository_tree:
+    status: captured
+    sha: 3afbe60224558e567161741ce3c9a4c398d00cac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Project Description:'
+  why_used: Bias bounties codebase for "An Algorithmic Framework for Bias Bounties" paper by Globus-Harris, Kearns,
+    and Roth
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - folktables
+    - matplotlib
+    - numpy
+    - pandas
+    - scikit-learn
+    - sklearn
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: acsData.py, cscUpdater.py,
+    model.py, run_demo_updates.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/bias-bounties/blob/main/README.md
+  path: README.md
+  blob_sha: d753da8d845c771be352fe04c056282a7deb0d85
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6ff8f76da9d6ed0b3c935a9c2d85d8b1219b5d5c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 52039
+    Python: 42443
+- type: Git tree
+  status: captured
+  sha: 3afbe60224558e567161741ce3c9a4c398d00cac
+  truncated: false
+- type: source_file
+  path: acsData.py
+  blob_sha: 1c658d2ee2f7e45029828282684a39d5e1b95304
+  retrieved: true
+- type: source_file
+  path: cscUpdater.py
+  blob_sha: 09b7d5daaa8892068b94f8feffb3ecc7e6b11dfa
+  retrieved: true
+- type: source_file
+  path: model.py
+  blob_sha: 6213b5b62a632333764a88770789e9c597827d48
+  retrieved: true
+- type: source_file
+  path: run_demo_updates.py
+  blob_sha: e171fc9d60a1ac9b2f7bb31c5fa1b0908bf94079
+  retrieved: true

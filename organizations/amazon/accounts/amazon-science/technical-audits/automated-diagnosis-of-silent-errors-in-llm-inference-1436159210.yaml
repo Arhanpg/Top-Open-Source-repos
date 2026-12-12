@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:45:31+00:00'
+evidence_fingerprint: 82171a90c039087dc681db595314668e34cc4fdbc83a89f7c83debd651c8b0fc
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/automated-diagnosis-of-silent-errors-in-llm-inference
+  repository_id: 1436159210
+  url: https://github.com/amazon-science/automated-diagnosis-of-silent-errors-in-llm-inference
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-03T03:56:46Z'
+  stars: 1
+  readme_url: https://github.com/amazon-science/automated-diagnosis-of-silent-errors-in-llm-inference/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fbd8da3f6377fecde0d71f044caf5248510dacdc
+  manifest_paths:
+  - docker-scripts/Dockerfile
+  - agent-langgraph/my_agent/requirements.txt
+  source_files_inspected:
+  - agent-langgraph/my_agent/diagnosis/__main__.py
+  - agent-langgraph/my_agent/diagnosis/cli.py
+  - bug-cases/sglang/sglang-16132/src/original_example.py
+  - bug-cases/vllm/vllm-30777/src/run_whisper_hf.py
+  repository_tree:
+    status: captured
+    sha: c915641d536f08da3df628c0a30528d700b3d83b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**ICML 2026** · Paper (arXiv) · ICML poster'
+  why_used: '**ICML 2026** · Paper (arXiv) · ICML poster'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - langchain
+    - langchain-anthropic
+    - langchain-aws
+    - langchain-community
+    - langchain-core
+    - langgraph
+    - matplotlib
+    - numpy
+    - python-dotenv
+    - pyyaml
+    - torch
+    - transformers
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agent-langgraph/my_agent/diagnosis/__main__.py,
+    agent-langgraph/my_agent/diagnosis/cli.py, bug-cases/sglang/sglang-16132/src/original_example.py, bug-cases/vllm/vllm-30777/src/run_whisper_hf.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/automated-diagnosis-of-silent-errors-in-llm-inference/blob/main/README.md
+  path: README.md
+  blob_sha: fbd8da3f6377fecde0d71f044caf5248510dacdc
+  retrieved: true
+- type: manifest
+  path: docker-scripts/Dockerfile
+  blob_sha: 2e7118556e5f014fcdeb19324a74413fb98eb0c8
+  retrieved: true
+- type: manifest
+  path: agent-langgraph/my_agent/requirements.txt
+  blob_sha: 6adbc42b98d2e0689b081115de33be8700779706
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2037355
+    Shell: 15974
+    Dockerfile: 4703
+- type: Git tree
+  status: captured
+  sha: c915641d536f08da3df628c0a30528d700b3d83b
+  truncated: false
+- type: source_file
+  path: agent-langgraph/my_agent/diagnosis/__main__.py
+  blob_sha: cb7226fa7fb00ff1b006e08f59ef44dbcb521548
+  retrieved: true
+- type: source_file
+  path: agent-langgraph/my_agent/diagnosis/cli.py
+  blob_sha: de1969b29c7e472620a6c6671530dcb35fa35082
+  retrieved: true
+- type: source_file
+  path: bug-cases/sglang/sglang-16132/src/original_example.py
+  blob_sha: a4e16de6cf86a52c6d2fcf8e1b051664858a8f16
+  retrieved: true
+- type: source_file
+  path: bug-cases/vllm/vllm-30777/src/run_whisper_hf.py
+  blob_sha: 34c5eea425a101256549c744734aceb06b522d1b
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-11T11:37:02+00:00
+Updated: 2026-12-12T03:11:49+00:00
 
 ## Status counts
 
-- evidence_only: 115
+- evidence_only: 124
 
 ## Repository dossiers
 
@@ -93,6 +93,15 @@ Updated: 2026-12-11T11:37:02+00:00
 | docs-maui-374764410 | evidence_only | [docs-maui-374764410.md](docs-maui-374764410.md) | [docs-maui-374764410.yaml](docs-maui-374764410.yaml) |
 | docs-mobile-652702438 | evidence_only | [docs-mobile-652702438.md](docs-mobile-652702438.md) | [docs-mobile-652702438.yaml](docs-mobile-652702438.yaml) |
 | docs-tools-377331068 | evidence_only | [docs-tools-377331068.md](docs-tools-377331068.md) | [docs-tools-377331068.yaml](docs-tools-377331068.yaml) |
+| dotnet-550902717 | evidence_only | [dotnet-550902717.md](dotnet-550902717.md) | [dotnet-550902717.yaml](dotnet-550902717.yaml) |
+| dotnet-api-docs-111510915 | evidence_only | [dotnet-api-docs-111510915.md](dotnet-api-docs-111510915.md) | [dotnet-api-docs-111510915.yaml](dotnet-api-docs-111510915.yaml) |
+| dotnet-buildtools-prereqs-docker-118813635 | evidence_only | [dotnet-buildtools-prereqs-docker-118813635.md](dotnet-buildtools-prereqs-docker-118813635.md) | [dotnet-buildtools-prereqs-docker-118813635.yaml](dotnet-buildtools-prereqs-docker-118813635.yaml) |
+| dotnet-ci-30429950 | evidence_only | [dotnet-ci-30429950.md](dotnet-ci-30429950.md) | [dotnet-ci-30429950.yaml](dotnet-ci-30429950.yaml) |
+| dotnet-cli-archiver-95840821 | evidence_only | [dotnet-cli-archiver-95840821.md](dotnet-cli-archiver-95840821.md) | [dotnet-cli-archiver-95840821.yaml](dotnet-cli-archiver-95840821.yaml) |
+| dotnet-console-games-233732978 | evidence_only | [dotnet-console-games-233732978.md](dotnet-console-games-233732978.md) | [dotnet-console-games-233732978.yaml](dotnet-console-games-233732978.yaml) |
+| dotnet-docker-46298331 | evidence_only | [dotnet-docker-46298331.md](dotnet-docker-46298331.md) | [dotnet-docker-46298331.yaml](dotnet-docker-46298331.yaml) |
+| dotnet-docker-nightly-53157907 | evidence_only | [dotnet-docker-nightly-53157907.md](dotnet-docker-nightly-53157907.md) | [dotnet-docker-nightly-53157907.yaml](dotnet-docker-nightly-53157907.yaml) |
+| dotnet-docker-samples-69698802 | evidence_only | [dotnet-docker-samples-69698802.md](dotnet-docker-samples-69698802.md) | [dotnet-docker-samples-69698802.yaml](dotnet-docker-samples-69698802.yaml) |
 | dotnext-161804617 | evidence_only | [dotnext-161804617.md](dotnext-161804617.md) | [dotnext-161804617.yaml](dotnext-161804617.yaml) |
 | entityframework-apidocs-69378996 | evidence_only | [entityframework-apidocs-69378996.md](entityframework-apidocs-69378996.md) | [entityframework-apidocs-69378996.yaml](entityframework-apidocs-69378996.yaml) |
 | entityframework-docs-36473762 | evidence_only | [entityframework-docs-36473762.md](entityframework-docs-36473762.md) | [entityframework-docs-36473762.yaml](entityframework-docs-36473762.yaml) |

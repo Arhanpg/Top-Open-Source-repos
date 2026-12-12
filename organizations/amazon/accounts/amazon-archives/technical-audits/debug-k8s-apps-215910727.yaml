@@ -1,0 +1,79 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:57:07+00:00'
+evidence_fingerprint: d3c3aba1995dec3df2b582538d380ba334493c2d764d048a14bb9f438ef778fe
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/debug-k8s-apps
+  repository_id: 215910727
+  url: https://github.com/amazon-archives/debug-k8s-apps
+  description: Kubernetes Debugging Tips
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-11-21T05:40:26Z'
+  stars: 10
+  readme_url: https://github.com/amazon-archives/debug-k8s-apps/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 321a4ef52a37de472af65eaa0fdf70c995e9679f
+  manifest_paths:
+  - docs/reveal-js/plugin/multiplex/package.json
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: d6fdf6ade0cdc84f7a4f31c204ce9765887f172d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Your Kubernetes application is running well, and then all of a sudden the service stops responding. How
+    do you debug? You created a deployment but its not coming up. Is your pod status shown as pending? How do you
+    debug deployments and pods, get their logs, see the filesystem layout? Horizontal Pod Autoscaler is not scaling
+    pods. Is your cluster running out of capacity? Or are the metrics not available? Having DNS lookup failures
+    for services? Is your PVC status shown pending? Is kubectl not able to find nodes? This repo will share different
+    ways your applications on k8s crash and burn, and more importantly to recover from them.
+  why_used: Kubernetes Debugging Tips
+  core_features: []
+  technology_stack:
+    languages:
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - express
+    - grunt-cli
+    - mustache
+    - socket.io
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/debug-k8s-apps/blob/master/README.md
+  path: README.md
+  blob_sha: 321a4ef52a37de472af65eaa0fdf70c995e9679f
+  retrieved: true
+- type: manifest
+  path: docs/reveal-js/plugin/multiplex/package.json
+  blob_sha: bbed77a6763b4595f91f475ac8c044a92f1500af
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CSS: 7291
+    HTML: 258
+- type: Git tree
+  status: captured
+  sha: d6fdf6ade0cdc84f7a4f31c204ce9765887f172d
+  truncated: false

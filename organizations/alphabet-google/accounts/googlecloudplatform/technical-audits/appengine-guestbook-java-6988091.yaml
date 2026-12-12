@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:45:15+00:00'
+evidence_fingerprint: 2ed27794e8e6db7ee4183a517bcbd9a6fc3a5ba98a2b1961698cc291b288e6b7
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-guestbook-java
+  repository_id: 6988091
+  url: https://github.com/GoogleCloudPlatform/appengine-guestbook-java
+  description: The guestbook App Engine demo, written in Java, built using Maven.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-04T21:53:03Z'
+  stars: 76
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-guestbook-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5ea7f69701aeb9a5b23ba9b27e3031a7e0e0b810
+  manifest_paths:
+  - jakarta_apis/Dockerfile
+  - jakarta_apis/pom.xml
+  - javax_apis/pom.xml
+  source_files_inspected:
+  - jakarta_apis/src/main/java/com/google/appengine/demos/guestbook/GuestbookServlet.java
+  - jakarta_apis/src/main/java/com/google/appengine/demos/guestbook/ServletViewer.java
+  - jakarta_apis/src/main/java/com/google/appengine/demos/guestbook/SignGuestbookServlet.java
+  - javax_apis/src/main/java/com/google/appengine/demos/guestbook/GuestbookServlet.java
+  repository_tree:
+    status: captured
+    sha: 93cadebbc91f0f43a5616f419b51ac17b031f2db
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright (C) 2010-2026 Google Inc.
+  why_used: The guestbook App Engine demo, written in Java, built using Maven.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Dockerfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - appengine-api-1.0-sdk
+    - appengine-api-stubs
+    - appengine-maven-plugin
+    - appengine-testing
+    - exec-maven-plugin
+    - guestbook
+    - guestbook-jakarta
+    - jakarta.servlet-api
+    - jakarta.servlet.jsp.jstl
+    - javax.servlet-api
+    - jstl
+    - junit
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-surefire-plugin
+    - maven-war-plugin
+    - mockito-all
+    - runtime-deployment
+    - runtime-impl-jetty12
+    - runtime-impl-jetty121
+    - runtime-impl-jetty9
+    - runtime-main
+    - runtime-shared-jetty12
+    - runtime-shared-jetty12-ee10
+    - runtime-shared-jetty121-ee11
+    - runtime-shared-jetty121-ee8
+    - runtime-shared-jetty9
+    - versions-maven-plugin
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: jakarta_apis/src/main/java/com/google/appengine/demos/guestbook/GuestbookServlet.java,
+    jakarta_apis/src/main/java/com/google/appengine/demos/guestbook/ServletViewer.java, jakarta_apis/src/main/java/com/google/appengine/demos/guestbook/SignGuestbookServlet.java,
+    javax_apis/src/main/java/com/google/appengine/demos/guestbook/GuestbookServlet.java'
+  setup_and_usage: []
+  limitations:
+  - 'Create a Project in the Google Cloud Platform Console: If you haven''t already created a project, create one
+    now. Projects enable you to'
+  - 'Create a Project in the Google Cloud Platform Console: manage all Google Cloud Platform resources for your
+    app, including deployment,'
+  - 'Create a Project in the Google Cloud Platform Console: access control, billing, and services.'
+  - 'Create a Project in the Google Cloud Platform Console: 1. Open the [Cloud Platform Console][cloud-console].'
+  - 'Create a Project in the Google Cloud Platform Console: 1. In the drop-down menu at the top, select **Create
+    a project**.'
+  - 'Create a Project in the Google Cloud Platform Console: 1. Give your project a name.'
+  - 'Create a Project in the Google Cloud Platform Console: 1. Make a note of the project ID, which might be different
+    from the project'
+  - 'Create a Project in the Google Cloud Platform Console: name. The project ID is used in commands and in configurations.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-guestbook-java/blob/master/README.md
+  path: README.md
+  blob_sha: 5ea7f69701aeb9a5b23ba9b27e3031a7e0e0b810
+  retrieved: true
+- type: manifest
+  path: jakarta_apis/Dockerfile
+  blob_sha: c4dcda13ea0e0720bdc99148c427701ccabc8f27
+  retrieved: true
+- type: manifest
+  path: jakarta_apis/pom.xml
+  blob_sha: ea7e19a7cec7b39875147b8c0f8d60b1217d29d1
+  retrieved: true
+- type: manifest
+  path: javax_apis/pom.xml
+  blob_sha: ef1b5935fa1459fe4997ccd65f60bfb054bcfdce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 35648
+    Shell: 11978
+    Dockerfile: 913
+    CSS: 178
+- type: Git tree
+  status: captured
+  sha: 93cadebbc91f0f43a5616f419b51ac17b031f2db
+  truncated: false
+- type: source_file
+  path: jakarta_apis/src/main/java/com/google/appengine/demos/guestbook/GuestbookServlet.java
+  blob_sha: 99db124f76aff45349088536ec813bb81b1a3235
+  retrieved: true
+- type: source_file
+  path: jakarta_apis/src/main/java/com/google/appengine/demos/guestbook/ServletViewer.java
+  blob_sha: 5dfacd977a3c21c7ade9445a53f65b6952e9d556
+  retrieved: true
+- type: source_file
+  path: jakarta_apis/src/main/java/com/google/appengine/demos/guestbook/SignGuestbookServlet.java
+  blob_sha: 46076357a33dfaf7a5eb0263f73902ed7a17fbaf
+  retrieved: true
+- type: source_file
+  path: javax_apis/src/main/java/com/google/appengine/demos/guestbook/GuestbookServlet.java
+  blob_sha: d8ca579c1b361948f29ad4f6db8d76b8782c4ffa
+  retrieved: true

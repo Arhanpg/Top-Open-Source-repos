@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:47:38+00:00'
+evidence_fingerprint: b57817d75980be0fffcdb4e0ff26234ebd394c95bf3ef180ac400415722f8e7e
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/cross-stack-partner-reference-extension
+  repository_id: 1109807221
+  url: https://github.com/SAP-samples/cross-stack-partner-reference-extension
+  description: The Cross Stack Partner Reference Extension contains sample extension and guidance to implement a
+    cross-stack extension by integrating an on-stack extension on SAP S/4HANA Cloud (Public Edition) with a side-by-side
+    SAP BTP-based CAP multi-tenant application.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-25T07:42:10Z'
+  stars: 4
+  readme_url: https://github.com/SAP-samples/cross-stack-partner-reference-extension/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 19e437070030281a3a445950c6068279394eca66
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 364c7e2767eb9b52ebf6f18ca16790e51e4dd5e2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This showcases a cross-stack extension by demonstrating how an on-stack extension(PRA) on SAP S/4HANA
+    Cloud Public Edition can seamlessly integrate with a side-by-side SAP BTP-based CAP multi-tenant application:
+    **Poetry Slam Manager** (PRA).'
+  why_used: The Cross Stack Partner Reference Extension contains sample extension and guidance to implement a cross-stack
+    extension by integrating an on-stack extension on SAP S/4HANA Cloud (Public Edition) with a side-by-side SAP
+    BTP-based CAP multi-tenant application.
+  core_features:
+  - name: '**Sales Order Integration**: Seamless mapping that connects poetry slam events directly with sales orders
+      and sponsoring partners.'
+    description: '**Sales Order Integration**: Seamless mapping that connects poetry slam events directly with sales
+      orders and sponsoring partners.'
+    evidence:
+    - README.md#Features and Values
+  - name: '**Cross-Application Navigation**: Supports deep linking and effortless navigation from the application
+      UI (sales orders to poetry slams)'
+    description: '**Cross-Application Navigation**: Supports deep linking and effortless navigation from the application
+      UI (sales orders to poetry slams)'
+    evidence:
+    - README.md#Features and Values
+  - name: '**In-Place Poetry Slam Event Assignment to Sales Order**: Enables the direct assignment of poetry slam
+      events from the sales order screen. This includes a value'
+    description: '**In-Place Poetry Slam Event Assignment to Sales Order**: Enables the direct assignment of poetry
+      slam events from the sales order screen. This includes a value help feature that fetches and lists all available
+      poetry slam events from the **Poetry Slam Manager** app for easy selection.'
+    evidence:
+    - README.md#Features and Values
+  technology_stack:
+    languages:
+    - ABAP
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Known Issues: There aren''t any known issues.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/cross-stack-partner-reference-extension/blob/main/README.md
+  path: README.md
+  blob_sha: 19e437070030281a3a445950c6068279394eca66
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    ABAP: 96058
+- type: Git tree
+  status: captured
+  sha: 364c7e2767eb9b52ebf6f18ca16790e51e4dd5e2
+  truncated: false

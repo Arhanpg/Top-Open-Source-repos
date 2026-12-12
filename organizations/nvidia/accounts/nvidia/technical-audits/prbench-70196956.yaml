@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:58:51+00:00'
+evidence_fingerprint: 7b93bb3fa359fe5f8969049320a2a72f7cf34a130dd5491eb92af5733be9e9d2
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/PRBench
+  repository_id: 70196956
+  url: https://github.com/NVIDIA/PRBench
+  description: A CUDA implementation of the PageRank Pipeline Benchmark
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-01-31T00:39:57Z'
+  stars: 32
+  readme_url: https://github.com/NVIDIA/PRBench/blob/master/README
+  readme_path: README
+  readme_sha: 04f61c74e53435137ded62d5052fa660bffb9622
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - main.cpp
+  - nvlink/main.cpp
+  - adtp.c
+  - cuda_kernels.h
+  repository_tree:
+    status: captured
+    sha: e2826fd8a905a8f4f7bff80096ccc6ec98c771f9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This code requires the Nvidia CUB sources, which can be downloaded at this address:'
+  why_used: A CUDA implementation of the PageRank Pipeline Benchmark
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - C
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.cpp, nvlink/main.cpp,
+    adtp.c, cuda_kernels.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/PRBench/blob/master/README
+  path: README
+  blob_sha: 04f61c74e53435137ded62d5052fa660bffb9622
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 17c7c4ad5002cdb7f605fe75958a450c6c748bea
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 102266
+    Cuda: 67735
+    C: 49604
+    Makefile: 1910
+- type: Git tree
+  status: captured
+  sha: e2826fd8a905a8f4f7bff80096ccc6ec98c771f9
+  truncated: false
+- type: source_file
+  path: main.cpp
+  blob_sha: 175ced6c01afb31d156b042e488ba5d559dc4bd5
+  retrieved: true
+- type: source_file
+  path: nvlink/main.cpp
+  blob_sha: 3b1662e4570d63235fff932503b1c957f3029914
+  retrieved: true
+- type: source_file
+  path: adtp.c
+  blob_sha: da25c17068bbc12825a0c92a322c49bc3b5b6b33
+  retrieved: true
+- type: source_file
+  path: cuda_kernels.h
+  blob_sha: 1e26abf3da280f1e58db9a030fe039601ba33a6d
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:53:47+00:00
+- Generated: 2026-12-12T02:51:55+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript, JavaScript, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-sdk/client-sagemaker, @aws-sdk/types, @types/aws-lambda, @types/jest, @types/node, @types/prettier, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-cdk-lib, aws-lambda, constructs, eslint, eslint-config-prettier, jest, ts-jest, ts-node, typescript
 - Build/package tools: npm-compatible manifest
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json
 - Sampled source files: src/cognitoUserStack.ts, src/infrastructureStack.ts, src/lambda/preSignedUrlHandler.ts, src/lambda/preSignedUrlLogic.ts
 - Git tree state: captured
-- Evidence fingerprint: 84ad0741843e214ac35813e100f77dc3de5f236de4264d840a1ade067810501b
+- Evidence fingerprint: 97d048d65db58154cd4261ef5c8c8c4a622fd3af8cec0667f025a7ee32dcc0be
 
 ## Unverified / unknown
 

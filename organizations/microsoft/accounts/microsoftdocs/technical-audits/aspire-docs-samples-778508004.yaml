@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:52:59+00:00'
+evidence_fingerprint: a140ca2667a5cba593e8c90c04eb0ad90fab13166c2fc48b0e0b0c112cb44a59
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/aspire-docs-samples
+  repository_id: 778508004
+  url: https://github.com/MicrosoftDocs/aspire-docs-samples
+  description: Samples used in .NET Aspire documentation
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-11T01:19:37Z'
+  stars: 11
+  readme_url: https://github.com/MicrosoftDocs/aspire-docs-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 936714c315f08961edcb255534c107fdfbd01c35
+  manifest_paths: []
+  source_files_inspected:
+  - SupportTicketApi/SupportTicketApi.Api/Controllers/SupportTicketsController.cs
+  - SupportTicketApi/SupportTicketApi.Api/Program.cs
+  - SupportTicketApi/SupportTicketApi.AppHost/AppHost.cs
+  - SupportTicketApi/SupportTicketApi.Data/Contexts/TicketContext.cs
+  repository_tree:
+    status: captured
+    sha: a67d55ffc378d12644006dba9b0c038e7fc7ffe7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains sample projects referenced by the Aspire documentation.
+  why_used: Samples used in .NET Aspire documentation
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: SupportTicketApi/SupportTicketApi.Api/Controllers/SupportTicketsController.cs,
+    SupportTicketApi/SupportTicketApi.Api/Program.cs, SupportTicketApi/SupportTicketApi.AppHost/AppHost.cs, SupportTicketApi/SupportTicketApi.Data/Contexts/TicketContext.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/aspire-docs-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 936714c315f08961edcb255534c107fdfbd01c35
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 14316
+- type: Git tree
+  status: captured
+  sha: a67d55ffc378d12644006dba9b0c038e7fc7ffe7
+  truncated: false
+- type: source_file
+  path: SupportTicketApi/SupportTicketApi.Api/Controllers/SupportTicketsController.cs
+  blob_sha: 35e1297c92615125f3f876d1d25fc786add32ea4
+  retrieved: true
+- type: source_file
+  path: SupportTicketApi/SupportTicketApi.Api/Program.cs
+  blob_sha: d7fa926ac16f18a79a33b061ec38741e2b1745fc
+  retrieved: true
+- type: source_file
+  path: SupportTicketApi/SupportTicketApi.AppHost/AppHost.cs
+  blob_sha: dda62c2cf28d5f978ec6b10b21ad7969a95c947c
+  retrieved: true
+- type: source_file
+  path: SupportTicketApi/SupportTicketApi.Data/Contexts/TicketContext.cs
+  blob_sha: 0b1e1a6f6c380072e528322ecfaad9526d08946e
+  retrieved: true

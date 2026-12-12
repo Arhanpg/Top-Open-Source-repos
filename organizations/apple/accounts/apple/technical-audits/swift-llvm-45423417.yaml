@@ -1,0 +1,156 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:09:21+00:00'
+evidence_fingerprint: 2cb4c34b4889bd395792ce5376d1a7c850a4134016e6ae3ddedd14e50577e5a1
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-llvm
+  repository_id: 45423417
+  url: https://github.com/apple/swift-llvm
+  description: null
+  default_branch: stable
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-11-12T18:47:39Z'
+  stars: 808
+  readme_url: https://github.com/apple/swift-llvm/blob/stable/README.txt
+  readme_path: README.txt
+  readme_sha: 4847e280c15990dfde9ae53ec69aaf026b8f131a
+  manifest_paths:
+  - CMakeLists.txt
+  - benchmarks/CMakeLists.txt
+  - docs/CMakeLists.txt
+  - examples/CMakeLists.txt
+  - lib/CMakeLists.txt
+  - projects/CMakeLists.txt
+  source_files_inspected:
+  - lib/TableGen/Main.cpp
+  - tools/llvm-c-test/main.c
+  - utils/lit/lit/main.py
+  - utils/llvm-build/llvmbuild/main.py
+  repository_tree:
+    status: captured
+    sha: 47a01c35fd7c9b22833e673a3c6a809340c3291f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The swift-llvm repository is frozen and is preserved for historical purposes only. Active development
+    is now happening in the following repository: https://github.com/apple/llvm-project.'
+  why_used: 'The swift-llvm repository is frozen and is preserved for historical purposes only. Active development
+    is now happening in the following repository: https://github.com/apple/llvm-project.'
+  core_features: []
+  technology_stack:
+    languages:
+    - LLVM
+    - C++
+    - Assembly
+    - Python
+    - C
+    - CMake
+    - OCaml
+    - Go
+    - Shell
+    - HTML
+    - Perl
+    - Vim Script
+    - CSS
+    - Emacs Lisp
+    - Objective-C
+    - Batchfile
+    - Dockerfile
+    - Pawn
+    - Swift
+    - Roff
+    - Logos
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/TableGen/Main.cpp,
+    tools/llvm-c-test/main.c, utils/lit/lit/main.py, utils/llvm-build/llvmbuild/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-llvm/blob/stable/README.txt
+  path: README.txt
+  blob_sha: 4847e280c15990dfde9ae53ec69aaf026b8f131a
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 041c847fd1a2bc187074e97464fe6cc46471903b
+  retrieved: true
+- type: manifest
+  path: benchmarks/CMakeLists.txt
+  blob_sha: 43f88f72579240ccbc58d2298c30dca715031ab0
+  retrieved: true
+- type: manifest
+  path: docs/CMakeLists.txt
+  blob_sha: 0f2681e0cd86bc89ad9db30a53764257089d1fef
+  retrieved: true
+- type: manifest
+  path: examples/CMakeLists.txt
+  blob_sha: f8d4ee908bbed6b0820c3ad7fb6e1cd06c5f4e16
+  retrieved: true
+- type: manifest
+  path: lib/CMakeLists.txt
+  blob_sha: c458927e3cd0b63c2f468bf77b3674209957b36d
+  retrieved: true
+- type: manifest
+  path: projects/CMakeLists.txt
+  blob_sha: c98a8824773384a4b289e702131e2bcb0a8abe84
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    LLVM: 131753512
+    C++: 82565298
+    Assembly: 47836974
+    Python: 971620
+    C: 848808
+    CMake: 523558
+    OCaml: 305839
+    Go: 144690
+    Shell: 97233
+    HTML: 37873
+    Perl: 25354
+    Vim Script: 17467
+    CSS: 12605
+    Emacs Lisp: 10692
+    Objective-C: 10229
+    Batchfile: 9003
+    Dockerfile: 5884
+    Pawn: 1572
+    Swift: 271
+    Roff: 39
+    Logos: 28
+- type: Git tree
+  status: captured
+  sha: 47a01c35fd7c9b22833e673a3c6a809340c3291f
+  truncated: false
+- type: source_file
+  path: lib/TableGen/Main.cpp
+  blob_sha: bcd39584e450ec71f3e87e76c0853ac3b765fc88
+  retrieved: true
+- type: source_file
+  path: tools/llvm-c-test/main.c
+  blob_sha: 0be48930f0b6562f9b4c281f3761b13a6f4e67ef
+  retrieved: true
+- type: source_file
+  path: utils/lit/lit/main.py
+  blob_sha: bae6d91174d445318f3ca81cd77327aa12abcd7b
+  retrieved: true
+- type: source_file
+  path: utils/llvm-build/llvmbuild/main.py
+  blob_sha: 9a9726424d4048aef3eeea5b289396ee8d45ad12
+  retrieved: true

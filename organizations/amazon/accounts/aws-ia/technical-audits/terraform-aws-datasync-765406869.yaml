@@ -1,0 +1,166 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:57:31+00:00'
+evidence_fingerprint: fdcf2e7602479369d10aeed5994bbed7cb2179269af8d4a759d99acdbbbbd343
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-datasync
+  repository_id: 765406869
+  url: https://github.com/aws-ia/terraform-aws-datasync
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-20T20:47:15Z'
+  stars: 10
+  readme_url: https://github.com/aws-ia/terraform-aws-datasync/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3b19c66cf6257f8fe352c09ce417fc43947b1c3b
+  manifest_paths:
+  - test/go.mod
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  source_files_inspected:
+  - .config/functional_tests/post-entrypoint-helpers.sh
+  - .config/functional_tests/pre-entrypoint-helpers.sh
+  - .config/static_tests/post-entrypoint-helpers.sh
+  - .config/static_tests/pre-entrypoint-helpers.sh
+  repository_tree:
+    status: captured
+    sha: 15046ab7b53d76145dbdacc6e46f1d912f7ef98c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains Terraform code which creates resources required to run a DataSync task to sync
+    data within AWS and from on premises to AWS or vise-versa.
+  why_used: This repository contains Terraform code which creates resources required to run a DataSync task to sync
+    data within AWS and from on premises to AWS or vise-versa.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - Dockerfile
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go
+    - cloud.google.com/go/compute
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/storage
+    - github.com/agext/levenshtein
+    - github.com/apparentlymart/go-textseg/v13
+    - github.com/aws/aws-sdk-go
+    - github.com/bgentry/go-netrc
+    - github.com/davecgh/go-spew
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/google/go-cmp
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-cleanhttp
+    - github.com/hashicorp/go-getter
+    - github.com/hashicorp/go-multierror
+    - github.com/hashicorp/go-safetemp
+    - github.com/hashicorp/go-version
+    - github.com/hashicorp/hcl/v2
+    - github.com/hashicorp/terraform-json
+    - github.com/jinzhu/copier
+    - github.com/jmespath/go-jmespath
+    - github.com/klauspost/compress
+    - github.com/mattn/go-zglob
+    - github.com/mitchellh/go-homedir
+    - github.com/mitchellh/go-testing-interface
+    - github.com/mitchellh/go-wordwrap
+    - github.com/pmezard/go-difflib
+    - github.com/stretchr/testify
+    - github.com/tmccombs/hcl2json
+    - github.com/ulikunitz/xz
+    - github.com/zclconf/go-cty
+    - go.opencensus.io
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/xerrors
+    - google.golang.org/api
+    - google.golang.org/appengine
+    - google.golang.org/genproto
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .config/functional_tests/post-entrypoint-helpers.sh,
+    .config/functional_tests/pre-entrypoint-helpers.sh, .config/static_tests/post-entrypoint-helpers.sh, .config/static_tests/pre-entrypoint-helpers.sh'
+  setup_and_usage:
+  - 'Usage with DataSync Locations and Task Module: - Link to EFS to S3 same account sync example for in-cloud transfers
+    : efs-to-s3'
+  - 'Other usage examples with DataSync Locations and Task module: - Link to S3 to S3 same account sync example
+    for in-cloud transfers : s3-to-s3'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-datasync/blob/main/README.md
+  path: README.md
+  blob_sha: 3b19c66cf6257f8fe352c09ce417fc43947b1c3b
+  retrieved: true
+- type: manifest
+  path: test/go.mod
+  blob_sha: 6d3e66b20cee4a07640ad0229ccc3c7c56db17c6
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: 18c8d0420ac41c0719dc181b1edf7b5c820f3288
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 65b750142539770f9ed874376849368441677f7e
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: 6e6e0da69cbd3ca51eab00e699e80e71f3b688f2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 18388
+    Shell: 11528
+    Dockerfile: 1977
+    Go: 838
+- type: Git tree
+  status: captured
+  sha: 15046ab7b53d76145dbdacc6e46f1d912f7ef98c
+  truncated: false
+- type: source_file
+  path: .config/functional_tests/post-entrypoint-helpers.sh
+  blob_sha: 8faff153c3dc690612bd0f5cdfd186b70f4e92e8
+  retrieved: true
+- type: source_file
+  path: .config/functional_tests/pre-entrypoint-helpers.sh
+  blob_sha: 2b6de4e60481b7a680eeab2109f4b8ed428f45c3
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/post-entrypoint-helpers.sh
+  blob_sha: 25fbae1aa44f0e84ef79b958b3e5a8f9dd55800b
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/pre-entrypoint-helpers.sh
+  blob_sha: d24d7a6d08f7a444e1488c8e26a60f6356a7d3cc
+  retrieved: true

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-blockchain-node-runners](https://github.com/aws-samples/aws-blockchain-node-runners)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-blockchain-node-runners/blob/main/README.md)
-- README blob SHA: 571137d42925d497de8384ca37f81566c3d68cd7
-- README bytes captured: 11885
+- README blob SHA: dc86645d7593fe23c4c057aad96b2985fe8b26c8
+- README bytes captured: 12008
 - README truncated at capture limit: False
 - Repository ID: 681412847
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T13:11:05+00:00
+- Captured: 2026-12-12T02:30:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,10 +88,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 611,342 |
-| Shell | 252,981 |
+| TypeScript | 649,819 |
+| Shell | 268,538 |
 | JavaScript | 19,071 |
-| MDX | 13,861 |
+| MDX | 13,989 |
 | CSS | 13,602 |
 
 ## Build and dependency manifest paths
@@ -117,7 +117,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 107
 - Forks at capture: 68
 - Last updated: 2026-11-28T04:10:48Z
-- Last pushed: 2026-11-28T01:08:55Z
+- Last pushed: 2026-12-05T01:09:27Z
 - Topics: aws, base-blockchain, bitcoin, blockchain, bnb-smart-chain, ethereum, solana
 
 ## Required manual review

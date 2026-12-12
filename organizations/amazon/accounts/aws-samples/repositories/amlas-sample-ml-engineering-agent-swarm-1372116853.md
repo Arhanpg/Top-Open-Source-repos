@@ -6,8 +6,8 @@
 - Repository: [aws-samples/AMLAS--sample-ml-engineering-agent-swarm](https://github.com/aws-samples/AMLAS--sample-ml-engineering-agent-swarm)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/AMLAS--sample-ml-engineering-agent-swarm/blob/main/README.md)
-- README blob SHA: f0acc8587098ed32fc7dd2d74c5680cf78f491fc
-- README bytes captured: 69487
+- README blob SHA: 68897351c682f459fb5cfbdaab303a6bcd003126
+- README bytes captured: 109349
 - README truncated at capture limit: False
 - Repository ID: 1372116853
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T18:52:07+00:00
+- Captured: 2026-12-12T02:28:44+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 11,643,713 |
+| Python | 12,306,311 |
 | Rust | 254,504 |
 | Shell | 158,903 |
 | CSS | 8,262 |
@@ -118,7 +118,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 0
 - Last updated: 2026-11-22T11:44:19Z
-- Last pushed: 2026-11-22T15:56:26Z
+- Last pushed: 2026-12-03T23:00:59Z
 - Topics: agents, aws, data-science, genai, machine-learning, sagemaker
 
 ## Required manual review

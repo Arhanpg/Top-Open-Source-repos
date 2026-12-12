@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:05:03+00:00'
+evidence_fingerprint: 1582d192cf597c4c43f1c4b4b6649cd9fb53fc3816c9ed08e2d1446cd31df938
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/TCAndon-Router
+  repository_id: 1129569614
+  url: https://github.com/Tencent/TCAndon-Router
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-09T03:55:39Z'
+  stars: 17
+  readme_url: https://github.com/Tencent/TCAndon-Router/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 13abf70bf51cf54a2b85f2e69dcc91f16b5df940
+  manifest_paths: []
+  source_files_inspected:
+  - evaluate.py
+  - example.py
+  - generate_agent_desc.py
+  - llm_client.py
+  repository_tree:
+    status: captured
+    sha: 15e0710b294192d2b2fb7b2dec5f66446df80a26
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '&nbsp;&nbsp;🤗 Hugging Face &nbsp;&nbsp; | &nbsp;&nbsp; 📑 Paper &nbsp;&nbsp;'
+  why_used: '&nbsp;&nbsp;🤗 Hugging Face &nbsp;&nbsp; | &nbsp;&nbsp; 📑 Paper &nbsp;&nbsp;'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evaluate.py, example.py,
+    generate_agent_desc.py, llm_client.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/TCAndon-Router/blob/main/README.md
+  path: README.md
+  blob_sha: 13abf70bf51cf54a2b85f2e69dcc91f16b5df940
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 15570
+    Shell: 169
+- type: Git tree
+  status: captured
+  sha: 15e0710b294192d2b2fb7b2dec5f66446df80a26
+  truncated: false
+- type: source_file
+  path: evaluate.py
+  blob_sha: 98e5870fc6b77f5ecf9a8d53400dd250784fad4e
+  retrieved: true
+- type: source_file
+  path: example.py
+  blob_sha: b01c796feeef5a90eb94f3d7e4ef469bcf614916
+  retrieved: true
+- type: source_file
+  path: generate_agent_desc.py
+  blob_sha: 90cdd230386316ca792172efd32cc71254d661a4
+  retrieved: true
+- type: source_file
+  path: llm_client.py
+  blob_sha: a4561823abf5d4585d4303ad746f23183c2ec9ef
+  retrieved: true

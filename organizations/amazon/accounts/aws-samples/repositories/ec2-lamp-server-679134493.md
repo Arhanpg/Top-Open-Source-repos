@@ -6,8 +6,8 @@
 - Repository: [aws-samples/ec2-lamp-server](https://github.com/aws-samples/ec2-lamp-server)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/ec2-lamp-server/blob/main/README.md)
-- README blob SHA: 5be308c2ae915411c65949193dc71f42f43ef326
-- README bytes captured: 38099
+- README blob SHA: da35eae39a16c9d5b2fb4622dbedc220af3cc5a7
+- README bytes captured: 39770
 - README truncated at capture limit: False
 - Repository ID: 679134493
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T00:12:11+00:00
+- Captured: 2026-12-12T02:39:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -112,7 +112,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 28
 - Forks at capture: 14
 - Last updated: 2026-11-10T07:40:43Z
-- Last pushed: 2026-11-22T03:17:58Z
+- Last pushed: 2026-12-06T04:48:00Z
 - Topics: amazon-linux-2, amazon-linux-2023, apache2, aws-ec2, certbot, cloudformation, cloudwatch-agent, ec2, lamp-stack, lapp-stack, lemp-stack, lepp-stack, moodle, mountpoint-s3, nginx, nicedcv, php8, ubuntu2204, ubuntu2404, wordpress
 
 ## Required manual review

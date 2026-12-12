@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:54:36+00:00'
+evidence_fingerprint: c922cf1c6ac33c167e7ed4b056eb76ba34949401cc059be7724fb24c0e8cff9c
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-control_tower_account_factory
+  repository_id: 424408054
+  url: https://github.com/aws-ia/terraform-aws-control_tower_account_factory
+  description: AWS Control Tower Account Factory
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-11T19:28:05Z'
+  stars: 825
+  readme_url: https://github.com/aws-ia/terraform-aws-control_tower_account_factory/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c4ac6502646d70f59475e2bd7c1762057ab6e160
+  manifest_paths:
+  - sources/aft-lambda-layer/pyproject.toml
+  - sources/aft-lambda-layer/setup.py
+  - examples/multiple-regions-customization/multiple-regions/api_helpers/python/requirements.txt
+  - sources/aft-customizations-repos/aft-global-customizations/api_helpers/python/requirements.txt
+  - sources/aft-customizations-repos/aft-account-customizations/ACCOUNT_TEMPLATE/api_helpers/python/requirements.txt
+  source_files_inspected:
+  - src/__init__.py
+  - src/aft_lambda/__init__.py
+  - src/aft_lambda/aft_account_provisioning_framework/__init__.py
+  - src/aft_lambda/aft_account_provisioning_framework/aft_account_provisioning_framework_account_metadata_ssm.py
+  repository_tree:
+    status: captured
+    sha: d3a0553e905ae0b96463635660d41962be997060
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Control Tower Account Factory for Terraform (AFT) follows a GitOps model to automate the processes
+    of account provisioning and account updating in AWS Control Tower. You'll create an *account request* Terraform
+    file, which provides the necessary input that triggers the AFT workflow for account provisioning.
+  why_used: AWS Control Tower Account Factory
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    - Smarty
+    - Shell
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - botocore
+    - certifi
+    - jsonschema
+    - requests
+    - urllib3
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/aft_lambda/__init__.py,
+    src/aft_lambda/aft_account_provisioning_framework/__init__.py, src/aft_lambda/aft_account_provisioning_framework/aft_account_provisioning_framework_account_metadata_ssm.py'
+  setup_and_usage:
+  - 'Getting started: This guide is intended for administrators of AWS Control Tower environments who wish to set
+    up Account Factory for Terraform (AFT) in their environment. It describes how to set up an Account Factory for
+    Terraform (AFT) environment with a new, dedicated AFT management account. This guide follows the deployment
+    steps outlined in Deploy AWS Control To'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-control_tower_account_factory/blob/main/README.md
+  path: README.md
+  blob_sha: c4ac6502646d70f59475e2bd7c1762057ab6e160
+  retrieved: true
+- type: manifest
+  path: sources/aft-lambda-layer/pyproject.toml
+  blob_sha: 08d3a1c6d96711b0851550c2f32b1a67e3c0344f
+  retrieved: true
+- type: manifest
+  path: sources/aft-lambda-layer/setup.py
+  blob_sha: 05879af53114eb9945279929eef4fceb2cf8a07d
+  retrieved: true
+- type: manifest
+  path: examples/multiple-regions-customization/multiple-regions/api_helpers/python/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: sources/aft-customizations-repos/aft-global-customizations/api_helpers/python/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: sources/aft-customizations-repos/aft-account-customizations/ACCOUNT_TEMPLATE/api_helpers/python/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    HCL: 342679
+    Python: 333213
+    Smarty: 73852
+    Shell: 5122
+    Jinja: 4381
+- type: Git tree
+  status: captured
+  sha: d3a0553e905ae0b96463635660d41962be997060
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: 453a24753ac8163ec3be706fef3a58928b7f446b
+  retrieved: true
+- type: source_file
+  path: src/aft_lambda/__init__.py
+  blob_sha: 453a24753ac8163ec3be706fef3a58928b7f446b
+  retrieved: true
+- type: source_file
+  path: src/aft_lambda/aft_account_provisioning_framework/__init__.py
+  blob_sha: 453a24753ac8163ec3be706fef3a58928b7f446b
+  retrieved: true
+- type: source_file
+  path: src/aft_lambda/aft_account_provisioning_framework/aft_account_provisioning_framework_account_metadata_ssm.py
+  blob_sha: d96fdae623caef140917151f590e920df3082bb6
+  retrieved: true

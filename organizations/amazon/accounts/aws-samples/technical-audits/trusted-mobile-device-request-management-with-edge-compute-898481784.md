@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:10:39+00:00
+- Generated: 2026-12-12T03:03:15+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: function.js, request_checksum.js
 - Git tree state: captured
-- Evidence fingerprint: 0758a6d0652d2a3c2f5f37fbfc1198c42427a3674a2b5d25b3698da712014397
+- Evidence fingerprint: 7d88260273fa223c3a98bdb665f9c3b61e58c1d5685f9a03a1f4133678eb2b1e
 
 ## Unverified / unknown
 

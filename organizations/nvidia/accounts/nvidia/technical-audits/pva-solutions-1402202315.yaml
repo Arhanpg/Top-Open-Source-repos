@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T03:01:40+00:00'
+evidence_fingerprint: 0bbe4721c3d7a4cc653bf56ae0dbd093b4c89cc1ab3053bcc23302e517e17bba
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/PVA-Solutions
+  repository_id: 1402202315
+  url: https://github.com/NVIDIA/PVA-Solutions
+  description: Optimized computer-vision and signal-processing operators, samples and pipelines for the NVIDIA Programmable
+    Vision Accelerator (PVA)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-21T17:40:27Z'
+  stars: 6
+  readme_url: https://github.com/NVIDIA/PVA-Solutions/blob/main/README.rst
+  readme_path: README.rst
+  readme_sha: dfaacf357315e472dfbb0e18444719c573dc1003
+  manifest_paths:
+  - CMakeLists.txt
+  - pipelines/CMakeLists.txt
+  - samples/CMakeLists.txt
+  - src/CMakeLists.txt
+  - 3rdparty/lodepng/CMakeLists.txt
+  - 3rdparty/lodepng/Makefile
+  source_files_inspected:
+  - pipelines/radar/lib/4t4r/radar_pipeline_context.cpp
+  - pipelines/radar/lib/4t4r/radar_pipeline_context.hpp
+  - pipelines/radar/lib/4t4r/radar_pipeline_factory.cpp
+  - pipelines/radar/lib/4t4r/radar_pipeline_pva.cpp
+  repository_tree:
+    status: captured
+    sha: 5617cc86064c87fcc9dbaa2048659f97434e1b5a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '.. SPDX-FileCopyrightText: Copyright (c) 2024-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+    SPDX-License-Identifier: Apache-2.0 .. Licensed under the Apache License, Version 2.0 (the "License"); you may
+    not use this file except in compliance with the License. You may obtain a copy of the License at .. http://www.apache.org/licenses/LICENSE-2.0
+    .. Unless required by applicable law or agreed to in writing, software distributed under the License is distributed
+    on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License
+    for the specific language governing permissions and limitations under the License.'
+  why_used: Optimized computer-vision and signal-processing operators, samples and pipelines for the NVIDIA Programmable
+    Vision Accelerator (PVA)
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - CMake
+    - Cuda
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pipelines/radar/lib/4t4r/radar_pipeline_context.cpp,
+    pipelines/radar/lib/4t4r/radar_pipeline_context.hpp, pipelines/radar/lib/4t4r/radar_pipeline_factory.cpp, pipelines/radar/lib/4t4r/radar_pipeline_pva.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/PVA-Solutions/blob/main/README.rst
+  path: README.rst
+  blob_sha: dfaacf357315e472dfbb0e18444719c573dc1003
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 40cbb90778d77a512a93ad2bc88c8423bf24fa59
+  retrieved: true
+- type: manifest
+  path: pipelines/CMakeLists.txt
+  blob_sha: e5b0e843875a19dfb57a8a47689d7764b604cf2e
+  retrieved: true
+- type: manifest
+  path: samples/CMakeLists.txt
+  blob_sha: 061def5fa0ce6b514b28efccd8b4c9338ab8d223
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: f1d3bf999c48f986fd856b748b9290f9e8116c04
+  retrieved: true
+- type: manifest
+  path: 3rdparty/lodepng/CMakeLists.txt
+  blob_sha: 70b9ef59b24e3c260122952b2f8b4a54ca08992c
+  retrieved: true
+- type: manifest
+  path: 3rdparty/lodepng/Makefile
+  blob_sha: 893832dee32a1c94f3cc4d528ff7705aab973749
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 2981618
+    C++: 2530339
+    CMake: 267332
+    Cuda: 7722
+    Shell: 1535
+- type: Git tree
+  status: captured
+  sha: 5617cc86064c87fcc9dbaa2048659f97434e1b5a
+  truncated: false
+- type: source_file
+  path: pipelines/radar/lib/4t4r/radar_pipeline_context.cpp
+  blob_sha: bade7eba0eb2af5ca8ee49979c8055e138fc8d1b
+  retrieved: true
+- type: source_file
+  path: pipelines/radar/lib/4t4r/radar_pipeline_context.hpp
+  blob_sha: 0582c10c247b17da0c7a5d00774f25cd8d05920a
+  retrieved: true
+- type: source_file
+  path: pipelines/radar/lib/4t4r/radar_pipeline_factory.cpp
+  blob_sha: c0d3ad980cc3cfb8df4c35ae5eb2a4022edccac4
+  retrieved: true
+- type: source_file
+  path: pipelines/radar/lib/4t4r/radar_pipeline_pva.cpp
+  blob_sha: 74127d2b655455381e9a4ad2b1e1400804f01d28
+  retrieved: true

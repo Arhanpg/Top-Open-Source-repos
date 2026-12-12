@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T02:08:57+00:00
+- Generated: 2026-12-12T02:46:27+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/index.ts, src/cedar-helpers.ts, src/identity-source.ts, src/policy-store-alias.ts
 - Git tree state: captured
-- Evidence fingerprint: f1fba5de007c59e8ff772e8cdbe615224b24311e93a32004dbeb0e119bedb23b
+- Evidence fingerprint: 33ab0bb40fd36186451e86e7e910bb03e5193cbecd5c1e2d71f862ea3930d4bc
 
 ## Unverified / unknown
 

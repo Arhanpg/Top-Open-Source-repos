@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-12T02:49:50+00:00'
+evidence_fingerprint: c2dc0541580999c7c52587cc913b9d4eabcfbafda3d4615071db5856c573d2d0
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/dotnet-api-docs
+  repository_id: 111510915
+  url: https://github.com/dotnet/dotnet-api-docs
+  description: .NET API reference documentation (.NET 8+)
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T13:18:40Z'
+  stars: 962
+  readme_url: https://github.com/dotnet/dotnet-api-docs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ed4591d264ad1b001c06c9ce12fb6b2bb01a311d
+  manifest_paths:
+  - snippets/cpp/VS_Snippets_CLR/AppDomainInitializer/cpp/makefile
+  - snippets/cpp/VS_Snippets_CLR/ArgumentException/cpp/makefile
+  - snippets/cpp/VS_Snippets_CLR/AssemblyBuilder_DefineUnmanagedResource/CPP/makefile
+  - snippets/cpp/VS_Snippets_CLR/AssemblyBuilder_DefineUnmanagedResource2/CPP/makefile
+  - snippets/cpp/VS_Snippets_CLR/AssemblyDelaySignAttribute/cpp/makefile
+  - snippets/cpp/VS_Snippets_CLR/AssemblyName_KeyPair/CPP/makefile
+  source_files_inspected:
+  - snippets/csharp/System.Net.Sockets/TcpListener/Server/source.cs
+  - snippets/csharp/VS_Snippets_CFX/poxsample/cs/server/messagebasedcustomerservice.cs
+  - .github/workflows/dependencies/run-dotnet-whatsnew.sh
+  - snippets/cpp/System/String/.ctor/sbyte_ctor1.cpp
+  repository_tree:
+    status: captured
+    sha: 0f66fde892275388de4379fa1228796c4d68da76
+    truncated: true
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains documentation for the .NET API reference for .NET 8+ and package-provided APIs.
+    We track all work for this repository using GitHub issues. The documentation for APIs is built from the text
+    and code snippets in this repo, and from the samples in the dotnet/samples repository.
+  why_used: .NET API reference documentation (.NET 8+)
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Visual Basic .NET
+    - Rich Text Format
+    - C++
+    - F#
+    - ASP.NET
+    - Makefile
+    - JavaScript
+    - CSS
+    - PowerShell
+    - XSLT
+    - HTML
+    - C
+    - Batchfile
+    - HLSL
+    - GLSL
+    - 1C Enterprise
+    - Lex
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: snippets/csharp/System.Net.Sockets/TcpListener/Server/source.cs,
+    snippets/csharp/VS_Snippets_CFX/poxsample/cs/server/messagebasedcustomerservice.cs, .github/workflows/dependencies/run-dotnet-whatsnew.sh,
+    snippets/cpp/System/String/.ctor/sbyte_ctor1.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/dotnet-api-docs/blob/main/README.md
+  path: README.md
+  blob_sha: ed4591d264ad1b001c06c9ce12fb6b2bb01a311d
+  retrieved: true
+- type: manifest
+  path: snippets/cpp/VS_Snippets_CLR/AppDomainInitializer/cpp/makefile
+  blob_sha: a604262bdf00f71cd4704a09be1c54f256451467
+  retrieved: true
+- type: manifest
+  path: snippets/cpp/VS_Snippets_CLR/ArgumentException/cpp/makefile
+  blob_sha: e8b4d35638627e3fa0838c7a0fee67c4bdb5f11b
+  retrieved: true
+- type: manifest
+  path: snippets/cpp/VS_Snippets_CLR/AssemblyBuilder_DefineUnmanagedResource/CPP/makefile
+  blob_sha: e9c194621323ddb9063d62fbbf46273bf6b86f66
+  retrieved: true
+- type: manifest
+  path: snippets/cpp/VS_Snippets_CLR/AssemblyBuilder_DefineUnmanagedResource2/CPP/makefile
+  blob_sha: b0372e1d8babfe263a6f809cbbdcb27aa6e883dd
+  retrieved: true
+- type: manifest
+  path: snippets/cpp/VS_Snippets_CLR/AssemblyDelaySignAttribute/cpp/makefile
+  blob_sha: 107c8b108913bc42d8d37b8f57a6f8b74217a16e
+  retrieved: true
+- type: manifest
+  path: snippets/cpp/VS_Snippets_CLR/AssemblyName_KeyPair/CPP/makefile
+  blob_sha: b8b7e3cd18916268244b70cab03f1fb65caa93b0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 20628317
+    Visual Basic .NET: 18716898
+    Rich Text Format: 8796010
+    C++: 4545095
+    F#: 2729389
+    ASP.NET: 790487
+    Makefile: 37036
+    JavaScript: 19370
+    CSS: 13326
+    PowerShell: 8486
+    XSLT: 5801
+    HTML: 1523
+    C: 1358
+    Batchfile: 1250
+    HLSL: 690
+    GLSL: 472
+    1C Enterprise: 280
+    Lex: 38
+- type: Git tree
+  status: captured
+  sha: 0f66fde892275388de4379fa1228796c4d68da76
+  truncated: true
+- type: source_file
+  path: snippets/csharp/System.Net.Sockets/TcpListener/Server/source.cs
+  blob_sha: fa0a9bd521c7307b950e1183bdf9ee95b8732c90
+  retrieved: true
+- type: source_file
+  path: snippets/csharp/VS_Snippets_CFX/poxsample/cs/server/messagebasedcustomerservice.cs
+  blob_sha: ced4c7d2fc51cf88d557807f78a517a958bad674
+  retrieved: true
+- type: source_file
+  path: .github/workflows/dependencies/run-dotnet-whatsnew.sh
+  blob_sha: 496ae05fc413ccf02d03462b3781635018c57b40
+  retrieved: true
+- type: source_file
+  path: snippets/cpp/System/String/.ctor/sbyte_ctor1.cpp
+  blob_sha: f178c345ffc4d6d10e8dd8082deded59d39900a8
+  retrieved: true
