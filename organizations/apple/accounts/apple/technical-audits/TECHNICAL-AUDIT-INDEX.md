@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-12-12T17:30:52+00:00
+Updated: 2026-12-13T09:13:53+00:00
 
 ## Status counts
 
-- evidence_only: 149
+- evidence_only: 159
 - insufficient_evidence: 1
 - manual_reviewed: 7
 
@@ -166,6 +166,16 @@ Updated: 2026-12-12T17:30:52+00:00
 | swift-nio-extras-133407752 | evidence_only | [swift-nio-extras-133407752.md](swift-nio-extras-133407752.md) | [swift-nio-extras-133407752.yaml](swift-nio-extras-133407752.yaml) |
 | swift-nio-http2-123651404 | evidence_only | [swift-nio-http2-123651404.md](swift-nio-http2-123651404.md) | [swift-nio-http2-123651404.yaml](swift-nio-http2-123651404.yaml) |
 | swift-nio-http3-1266597683 | evidence_only | [swift-nio-http3-1266597683.md](swift-nio-http3-1266597683.md) | [swift-nio-http3-1266597683.yaml](swift-nio-http3-1266597683.yaml) |
+| swift-nio-imap-237542442 | evidence_only | [swift-nio-imap-237542442.md](swift-nio-imap-237542442.md) | [swift-nio-imap-237542442.yaml](swift-nio-imap-237542442.yaml) |
+| swift-nio-nghttp2-support-123651491 | evidence_only | [swift-nio-nghttp2-support-123651491.md](swift-nio-nghttp2-support-123651491.md) | [swift-nio-nghttp2-support-123651491.yaml](swift-nio-nghttp2-support-123651491.yaml) |
+| swift-nio-oblivious-http-707524236 | evidence_only | [swift-nio-oblivious-http-707524236.md](swift-nio-oblivious-http-707524236.md) | [swift-nio-oblivious-http-707524236.yaml](swift-nio-oblivious-http-707524236.yaml) |
+| swift-nio-quic-1266598092 | evidence_only | [swift-nio-quic-1266598092.md](swift-nio-quic-1266598092.md) | [swift-nio-quic-1266598092.yaml](swift-nio-quic-1266598092.yaml) |
+| swift-nio-quic-helpers-1266598318 | evidence_only | [swift-nio-quic-helpers-1266598318.md](swift-nio-quic-helpers-1266598318.md) | [swift-nio-quic-helpers-1266598318.yaml](swift-nio-quic-helpers-1266598318.yaml) |
+| swift-nio-ssh-198847404 | evidence_only | [swift-nio-ssh-198847404.md](swift-nio-ssh-198847404.md) | [swift-nio-ssh-198847404.yaml](swift-nio-ssh-198847404.yaml) |
+| swift-nio-ssl-122145065 | evidence_only | [swift-nio-ssl-122145065.md](swift-nio-ssl-122145065.md) | [swift-nio-ssl-122145065.yaml](swift-nio-ssl-122145065.yaml) |
+| swift-nio-ssl-support-122145151 | evidence_only | [swift-nio-ssl-support-122145151.md](swift-nio-ssl-support-122145151.md) | [swift-nio-ssl-support-122145151.yaml](swift-nio-ssl-support-122145151.yaml) |
+| swift-nio-transport-services-141458085 | evidence_only | [swift-nio-transport-services-141458085.md](swift-nio-transport-services-141458085.md) | [swift-nio-transport-services-141458085.yaml](swift-nio-transport-services-141458085.yaml) |
+| swift-nio-zlib-support-122145193 | evidence_only | [swift-nio-zlib-support-122145193.md](swift-nio-zlib-support-122145193.md) | [swift-nio-zlib-support-122145193.yaml](swift-nio-zlib-support-122145193.yaml) |
 | swiftusd-1027849444 | evidence_only | [swiftusd-1027849444.md](swiftusd-1027849444.md) | [swiftusd-1027849444.yaml](swiftusd-1027849444.yaml) |
 | swiftusd-ast-answerer-1027849920 | evidence_only | [swiftusd-ast-answerer-1027849920.md](swiftusd-ast-answerer-1027849920.md) | [swiftusd-ast-answerer-1027849920.yaml](swiftusd-ast-answerer-1027849920.yaml) |
 | swiftusd-tests-1027849686 | evidence_only | [swiftusd-tests-1027849686.md](swiftusd-tests-1027849686.md) | [swiftusd-tests-1027849686.yaml](swiftusd-tests-1027849686.yaml) |

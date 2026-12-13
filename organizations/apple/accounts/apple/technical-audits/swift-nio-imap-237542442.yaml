@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:48:38+00:00'
+evidence_fingerprint: 266539bc7a5fb6b3f4af94739b499f7cb86c40bfe6591feda805cab2f4489e95
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-nio-imap
+  repository_id: 237542442
+  url: https://github.com/apple/swift-nio-imap
+  description: A Swift project that provides an implementation of the IMAP4rev1 protocol, built upon SwiftNIO.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T01:57:15Z'
+  stars: 160
+  readme_url: https://github.com/apple/swift-nio-imap/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 991c2dc0520e4d7af82f9d14ed2daed6acaee5de
+  manifest_paths: []
+  source_files_inspected:
+  - dev/process_grammar.sh
+  - Package.swift
+  - Sources/IMAPCommands/AppendWriter.swift
+  - Sources/IMAPCommands/CommandStreamPartQueue.swift
+  repository_tree:
+    status: captured
+    sha: 50aa96be7496a068303a8c37c62342a03675c302
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Swift implementation of the IMAP4rev1 protocol (RFC 3501 and related RFCs), built on SwiftNIO.
+  why_used: A Swift project that provides an implementation of the IMAP4rev1 protocol, built upon SwiftNIO.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dev/process_grammar.sh,
+    Package.swift, Sources/IMAPCommands/AppendWriter.swift, Sources/IMAPCommands/CommandStreamPartQueue.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-nio-imap/blob/main/README.md
+  path: README.md
+  blob_sha: 991c2dc0520e4d7af82f9d14ed2daed6acaee5de
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 3709580
+    Shell: 2086
+- type: Git tree
+  status: captured
+  sha: 50aa96be7496a068303a8c37c62342a03675c302
+  truncated: false
+- type: source_file
+  path: dev/process_grammar.sh
+  blob_sha: b70a1fb3753ebe62111ada5ca6e346ebdeb391fe
+  retrieved: true
+- type: source_file
+  path: Package.swift
+  blob_sha: 89f8677932a0f927a0f33cda4edeeb97cc61b0fa
+  retrieved: true
+- type: source_file
+  path: Sources/IMAPCommands/AppendWriter.swift
+  blob_sha: a8f449b469515cd272eefd9587a83a3d22a29ffa
+  retrieved: true
+- type: source_file
+  path: Sources/IMAPCommands/CommandStreamPartQueue.swift
+  blob_sha: 09bf6eec138a34ba993f99d24247f92ba0dd4e31
+  retrieved: true

@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:53:06+00:00'
+evidence_fingerprint: b44dfc5947e564af5518371e2d5c9926d52ca5bfcfd4dd9c36ae8b4a05b35645
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-dotnet-messaging
+  repository_id: 536145261
+  url: https://github.com/aws/aws-dotnet-messaging
+  description: An AWS-native framework that simplifies the development of .NET message processing applications that
+    use AWS services, such as SQS, SNS, and EventBridge.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-11T01:16:23Z'
+  stars: 144
+  readme_url: https://github.com/aws/aws-dotnet-messaging/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 33113c642a9c6fc499573e251e4b096b3cb19e3b
+  manifest_paths:
+  - test/AWS.Messaging.IntegrationTests/aws-emulator/Dockerfile
+  source_files_inspected:
+  - src/AWS.Messaging.Lambda/DefaultLambdaMessaging.cs
+  - src/AWS.Messaging.Lambda/Exceptions.cs
+  - src/AWS.Messaging.Lambda/Extensions/MessageBusBuilderExtensions.cs
+  - src/AWS.Messaging.Lambda/ILambdaMessaging.cs
+  repository_tree:
+    status: captured
+    sha: 97638510024bb1974425b3093bd9ec2a790a9282
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The **AWS Message Processing Framework for .NET** is an AWS-native framework that simplifies the development
+    of .NET message processing applications that use AWS services, such as Amazon Simple Queue Service (SQS), Amazon
+    Simple Notification Service (SNS), and Amazon EventBridge. The framework reduces the amount of boiler-plate
+    code developers need to write, allowing you to focus on your business logic when publishing and consuming messages.
+  why_used: An AWS-native framework that simplifies the development of .NET message processing applications that
+    use AWS services, such as SQS, SNS, and EventBridge.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AWS.Messaging.Lambda/DefaultLambdaMessaging.cs,
+    src/AWS.Messaging.Lambda/Exceptions.cs, src/AWS.Messaging.Lambda/Extensions/MessageBusBuilderExtensions.cs,
+    src/AWS.Messaging.Lambda/ILambdaMessaging.cs'
+  setup_and_usage:
+  - 'Getting started: Add the AWS.Messaging NuGet package to your project:'
+  - 'Getting started: dotnet add package AWS.Messaging'
+  - 'Getting started: The framework integrates with .NET''s dependency injection (DI) service container. You can
+    configure the framework during your application''s startup by calling AddAWSMessageBus to add it to the DI container.'
+  - 'Getting started: var builder = WebApplication.CreateBuilder(args);'
+  - 'Getting started: // Register the AWS Message Processing Framework for .NET'
+  - 'Getting started: builder.Services.AddAWSMessageBus(builder =>'
+  - 'Getting started: // Register that you''ll publish messages of type ChatMessage to an existing queue'
+  - 'Getting started: builder.AddSQSPublisher ("https://sqs.us-west-2.amazonaws.com/012345678910/MyAppProd");'
+  limitations:
+  - 'Security: The AWS Message Processing Framework for .NET relies on the AWS SDK for .NET for communicating with
+    AWS. Refer to the security section in the AWS SDK for .NET Developer Guide for more information. You can also
+    find more information in AWS Message Processing Framework for .NET Developer Guide.'
+  - 'Security: The framework does not log data messages sent by the user for security purposes. If users want to
+    enable this functionality for debugging purposes, you need to call EnableMessageContentLogging() in the AWS
+    Message Bus as follows:'
+  - 'Security: builder.Services.AddAWSMessageBus(bus =>'
+  - 'Security: builder.EnableMessageContentLogging();'
+  - 'Security: If you discover a potential security issue, refer to the security policy for reporting information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-dotnet-messaging/blob/main/README.md
+  path: README.md
+  blob_sha: 33113c642a9c6fc499573e251e4b096b3cb19e3b
+  retrieved: true
+- type: manifest
+  path: test/AWS.Messaging.IntegrationTests/aws-emulator/Dockerfile
+  blob_sha: 37b3b918332d3cd26c621283c739ecd48f81de44
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 963318
+- type: Git tree
+  status: captured
+  sha: 97638510024bb1974425b3093bd9ec2a790a9282
+  truncated: false
+- type: source_file
+  path: src/AWS.Messaging.Lambda/DefaultLambdaMessaging.cs
+  blob_sha: da3e46ae306e43210a2dac1f3cb5df7ec27e831a
+  retrieved: true
+- type: source_file
+  path: src/AWS.Messaging.Lambda/Exceptions.cs
+  blob_sha: 52f1669b122211b5ae6b57c5f4796ace33bbec1a
+  retrieved: true
+- type: source_file
+  path: src/AWS.Messaging.Lambda/Extensions/MessageBusBuilderExtensions.cs
+  blob_sha: 42d411c4e4d6ece04e21d688ac8c479d309fe821
+  retrieved: true
+- type: source_file
+  path: src/AWS.Messaging.Lambda/ILambdaMessaging.cs
+  blob_sha: 2d25e25de87a61d1ce4314617e1352c001b6cb76
+  retrieved: true

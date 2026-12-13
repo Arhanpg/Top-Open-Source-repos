@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:47:18+00:00'
+evidence_fingerprint: 4db3ee592a8bc4284b039c4858084552439a96becb7c49ee2f196b55777652f3
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/ai_video_dubbing
+  repository_id: 633409478
+  url: https://github.com/google/ai_video_dubbing
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-30T12:39:40Z'
+  stars: 51
+  readme_url: https://github.com/google/ai_video_dubbing/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 38cafef90408caf18e517b33ea549dd0b4bf4119
+  manifest_paths:
+  - src/cfs/generate_tts_files/requirements.txt
+  - src/cfs/generate_video_file/requirements.txt
+  source_files_inspected:
+  - src/cfs/generate_tts_files/main.py
+  - src/cfs/generate_video_file/main.py
+  repository_tree:
+    status: captured
+    sha: 2560b8c4c49fa0303b9815ba22bd8fdf3d22b419
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AI Dubbing allows you to create localized videos using the same video base and adding translations using
+    Google AI Powered TextToSpeech API
+  why_used: AI Dubbing allows you to create localized videos using the same video base and adding translations using
+    Google AI Powered TextToSpeech API
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    frameworks_and_libraries: []
+    dependencies:
+    - functions-framework
+    - google-api-python-client
+    - google-auth-httplib2
+    - google-auth-oauthlib
+    - google-cloud-pubsub
+    - google-cloud-storage
+    - google-cloud-texttospeech
+    - mutagen
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cfs/generate_tts_files/main.py,
+    src/cfs/generate_video_file/main.py'
+  setup_and_usage:
+  - 'Installation Steps:: 2. Clone the git repository'
+  - 'Installation Steps:: 3. Open a text editor and configure the following installation variables in the file _“variables.tf”_'
+  - 'Installation Steps:: variable "gcp\_project" {'
+  - 'Installation Steps:: description = "Google Cloud Project ID where the artifacts will be deployed"'
+  - 'Installation Steps:: default = "my-project"'
+  - 'Installation Steps:: variable "gcp\_region" {'
+  - 'Installation Steps:: description = "Google Cloud Region"'
+  - 'Installation Steps:: default = "my-gcp-region"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/ai_video_dubbing/blob/main/README.md
+  path: README.md
+  blob_sha: 38cafef90408caf18e517b33ea549dd0b4bf4119
+  retrieved: true
+- type: manifest
+  path: src/cfs/generate_tts_files/requirements.txt
+  blob_sha: 5dc055cafc5a7967a3d8617bb96b0184ece4f31b
+  retrieved: true
+- type: manifest
+  path: src/cfs/generate_video_file/requirements.txt
+  blob_sha: 76d544a3165c8fbf42b9b82ff30c26ef94fe7161
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 21185
+    HCL: 12820
+- type: Git tree
+  status: captured
+  sha: 2560b8c4c49fa0303b9815ba22bd8fdf3d22b419
+  truncated: false
+- type: source_file
+  path: src/cfs/generate_tts_files/main.py
+  blob_sha: 0d2e44acb9a69fb3a3dbe60480bfc7667babcd2e
+  retrieved: true
+- type: source_file
+  path: src/cfs/generate_video_file/main.py
+  blob_sha: a421e021b8bf3893e307b882f14774af9f20af58
+  retrieved: true

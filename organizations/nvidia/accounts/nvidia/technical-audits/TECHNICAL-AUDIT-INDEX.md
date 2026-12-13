@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-12T17:30:58+00:00
+Updated: 2026-12-13T09:13:48+00:00
 
 ## Status counts
 
-- evidence_only: 134
+- evidence_only: 144
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -150,3 +150,13 @@ Updated: 2026-12-12T17:30:58+00:00
 | rivermax-571669996 | evidence_only | [rivermax-571669996.md](rivermax-571669996.md) | [rivermax-571669996.yaml](rivermax-571669996.yaml) |
 | rtx-ai-toolkit-808729288 | evidence_only | [rtx-ai-toolkit-808729288.md](rtx-ai-toolkit-808729288.md) | [rtx-ai-toolkit-808729288.yaml](rtx-ai-toolkit-808729288.yaml) |
 | ruler-784470957 | evidence_only | [ruler-784470957.md](ruler-784470957.md) | [ruler-784470957.yaml](ruler-784470957.yaml) |
+| ska-gpu-degrid-65234148 | evidence_only | [ska-gpu-degrid-65234148.md](ska-gpu-degrid-65234148.md) | [ska-gpu-degrid-65234148.yaml](ska-gpu-degrid-65234148.yaml) |
+| ska-gpu-direct-convolve-65234265 | evidence_only | [ska-gpu-direct-convolve-65234265.md](ska-gpu-direct-convolve-65234265.md) | [ska-gpu-direct-convolve-65234265.yaml](ska-gpu-direct-convolve-65234265.yaml) |
+| ska-gpu-grid-65234105 | evidence_only | [ska-gpu-grid-65234105.md](ska-gpu-grid-65234105.md) | [ska-gpu-grid-65234105.yaml](ska-gpu-grid-65234105.yaml) |
+| ska-gpu-multiscale-clean-65234298 | evidence_only | [ska-gpu-multiscale-clean-65234298.md](ska-gpu-multiscale-clean-65234298.md) | [ska-gpu-multiscale-clean-65234298.yaml](ska-gpu-multiscale-clean-65234298.yaml) |
+| ska-gpu-reproject-65234212 | evidence_only | [ska-gpu-reproject-65234212.md](ska-gpu-reproject-65234212.md) | [ska-gpu-reproject-65234212.yaml](ska-gpu-reproject-65234212.yaml) |
+| ska-gpu-stefcal-65234174 | evidence_only | [ska-gpu-stefcal-65234174.md](ska-gpu-stefcal-65234174.md) | [ska-gpu-stefcal-65234174.yaml](ska-gpu-stefcal-65234174.yaml) |
+| skillevaluator-1278676884 | evidence_only | [skillevaluator-1278676884.md](skillevaluator-1278676884.md) | [skillevaluator-1278676884.yaml](skillevaluator-1278676884.yaml) |
+| skillspector-1187630119 | evidence_only | [skillspector-1187630119.md](skillspector-1187630119.md) | [skillspector-1187630119.yaml](skillspector-1187630119.yaml) |
+| sol-execbench-1173029243 | evidence_only | [sol-execbench-1173029243.md](sol-execbench-1173029243.md) | [sol-execbench-1173029243.yaml](sol-execbench-1173029243.yaml) |
+| spatial-iq-1277059539 | evidence_only | [spatial-iq-1277059539.md](spatial-iq-1277059539.md) | [spatial-iq-1277059539.yaml](spatial-iq-1277059539.yaml) |

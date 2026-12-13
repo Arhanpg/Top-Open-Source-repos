@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-12T17:31:03+00:00
+Updated: 2026-12-13T09:13:48+00:00
 
 ## Status counts
 
-- evidence_only: 140
+- evidence_only: 150
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -143,10 +143,19 @@ Updated: 2026-12-12T17:31:03+00:00
 | t-block-operation-system-998735458 | evidence_only | [t-block-operation-system-998735458.md](t-block-operation-system-998735458.md) | [t-block-operation-system-998735458.yaml](t-block-operation-system-998735458.yaml) |
 | tad-sim-836582547 | evidence_only | [tad-sim-836582547.md](tad-sim-836582547.md) | [tad-sim-836582547.yaml](tad-sim-836582547.yaml) |
 | taihri-1195909712 | evidence_only | [taihri-1195909712.md](taihri-1195909712.md) | [taihri-1195909712.yaml](taihri-1195909712.yaml) |
+| taitank-357043015 | evidence_only | [taitank-357043015.md](taitank-357043015.md) | [taitank-357043015.yaml](taitank-357043015.yaml) |
 | tbase-220177733 | evidence_only | [tbase-220177733.md](tbase-220177733.md) | [tbase-220177733.yaml](tbase-220177733.yaml) |
 | tcandon-router-1129569614 | evidence_only | [tcandon-router-1129569614.md](tcandon-router-1129569614.md) | [tcandon-router-1129569614.yaml](tcandon-router-1129569614.yaml) |
 | tclainit-552887400 | evidence_only | [tclainit-552887400.md](tclainit-552887400.md) | [tclainit-552887400.yaml](tclainit-552887400.yaml) |
 | tdsframework-962423805 | evidence_only | [tdsframework-962423805.md](tdsframework-962423805.md) | [tdsframework-962423805.yaml](tdsframework-962423805.yaml) |
+| teaf-58355277 | evidence_only | [teaf-58355277.md](teaf-58355277.md) | [teaf-58355277.yaml](teaf-58355277.yaml) |
+| tencent-xr-3dgen-933935464 | evidence_only | [tencent-xr-3dgen-933935464.md](tencent-xr-3dgen-933935464.md) | [tencent-xr-3dgen-933935464.yaml](tencent-xr-3dgen-933935464.yaml) |
+| tencent-yuanbao-reranker-v1-5-1477324060 | evidence_only | [tencent-yuanbao-reranker-v1-5-1477324060.md](tencent-yuanbao-reranker-v1-5-1477324060.md) | [tencent-yuanbao-reranker-v1-5-1477324060.yaml](tencent-yuanbao-reranker-v1-5-1477324060.yaml) |
+| tencentkona-11-344089867 | evidence_only | [tencentkona-11-344089867.md](tencentkona-11-344089867.md) | [tencentkona-11-344089867.yaml](tencentkona-11-344089867.yaml) |
+| tencentkona-17-421384640 | evidence_only | [tencentkona-17-421384640.md](tencentkona-17-421384640.md) | [tencentkona-17-421384640.yaml](tencentkona-17-421384640.yaml) |
+| tendbcluster-tdbctl-286694425 | evidence_only | [tendbcluster-tdbctl-286694425.md](tendbcluster-tdbctl-286694425.md) | [tendbcluster-tdbctl-286694425.yaml](tendbcluster-tdbctl-286694425.yaml) |
+| tendbcluster-tendb-286694839 | evidence_only | [tendbcluster-tendb-286694839.md](tendbcluster-tendb-286694839.md) | [tendbcluster-tendb-286694839.yaml](tendbcluster-tendb-286694839.yaml) |
+| tendbcluster-tspider-286692604 | evidence_only | [tendbcluster-tspider-286692604.md](tendbcluster-tspider-286692604.md) | [tendbcluster-tspider-286692604.yaml](tendbcluster-tspider-286692604.yaml) |
 | tface-369133108 | evidence_only | [tface-369133108.md](tface-369133108.md) | [tface-369133108.yaml](tface-369133108.yaml) |
 | th-covid19-international-250423021 | evidence_only | [th-covid19-international-250423021.md](th-covid19-international-250423021.md) | [th-covid19-international-250423021.yaml](th-covid19-international-250423021.yaml) |
 | tnn-267792621 | evidence_only | [tnn-267792621.md](tnn-267792621.md) | [tnn-267792621.yaml](tnn-267792621.yaml) |
@@ -155,4 +164,5 @@ Updated: 2026-12-12T17:31:03+00:00
 | tsifdef-1365170707 | evidence_only | [tsifdef-1365170707.md](tsifdef-1365170707.md) | [tsifdef-1365170707.yaml](tsifdef-1365170707.yaml) |
 | tstarbot1-162408157 | evidence_only | [tstarbot1-162408157.md](tstarbot1-162408157.md) | [tstarbot1-162408157.yaml](tstarbot1-162408157.yaml) |
 | tstarbot2-162408193 | evidence_only | [tstarbot2-162408193.md](tstarbot2-162408193.md) | [tstarbot2-162408193.yaml](tstarbot2-162408193.yaml) |
+| tstarbots-162408132 | evidence_only | [tstarbots-162408132.md](tstarbots-162408132.md) | [tstarbots-162408132.yaml](tstarbots-162408132.yaml) |
 | tsw-132575923 | evidence_only | [tsw-132575923.md](tsw-132575923.md) | [tsw-132575923.yaml](tsw-132575923.yaml) |

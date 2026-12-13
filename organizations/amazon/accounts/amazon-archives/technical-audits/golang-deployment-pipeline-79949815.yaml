@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:06:01+00:00'
+evidence_fingerprint: 287cb63af70c5b9f1f97ca4eb20ef68c353a8897d6e2ad36329921b220240645
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/golang-deployment-pipeline
+  repository_id: 79949815
+  url: https://github.com/amazon-archives/golang-deployment-pipeline
+  description: An example of infrastructure and application CI/CD with AWS CodePipeline, AWS CodeBuild, AWS CloudFormation
+    and AWS CodeDeploy
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-11-21T20:42:03Z'
+  stars: 240
+  readme_url: https://github.com/amazon-archives/golang-deployment-pipeline/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1ac67a7df9050d510e9d8b0adaacd9dc4797e170
+  manifest_paths: []
+  source_files_inspected:
+  - main.go
+  - codedeploy/ApplicationStart.sh
+  - codedeploy/ApplicationStop.sh
+  repository_tree:
+    status: captured
+    sha: 59bc7a219fc2faa2c0fcb3a3544eef9d5b1c6012
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides an easy-to-deploy pipeline for the development, testing, building and deployment
+    of applications written in Go. Although this example is tailored to Go, it can be easily modified to deploy
+    applications written in other languages too.
+  why_used: An example of infrastructure and application CI/CD with AWS CodePipeline, AWS CodeBuild, AWS CloudFormation
+    and AWS CodeDeploy
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, codedeploy/AfterInstall.sh,
+    codedeploy/ApplicationStart.sh, codedeploy/ApplicationStop.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/golang-deployment-pipeline/blob/master/README.md
+  path: README.md
+  blob_sha: 1ac67a7df9050d510e9d8b0adaacd9dc4797e170
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 1374
+    Shell: 130
+- type: Git tree
+  status: captured
+  sha: 59bc7a219fc2faa2c0fcb3a3544eef9d5b1c6012
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: fc7f94cba49396cb6d549d7c198e2d4268c49868
+  retrieved: true
+- type: source_file
+  path: codedeploy/AfterInstall.sh
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: codedeploy/ApplicationStart.sh
+  blob_sha: 2966eeea7983cbe7be86a8f1680401041c4afedf
+  retrieved: true
+- type: source_file
+  path: codedeploy/ApplicationStop.sh
+  blob_sha: 967b8dfce56a6673b028014b3ea942990937f3bf
+  retrieved: true

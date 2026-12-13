@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:09:06+00:00'
+evidence_fingerprint: 655186745ce52082ccb6cb222680db8d33408fa449e0be30cdd28c97ca8d5f7f
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-permission-sets
+  repository_id: 802281020
+  url: https://github.com/aws-ia/terraform-aws-permission-sets
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-08T16:15:50Z'
+  stars: 13
+  readme_url: https://github.com/aws-ia/terraform-aws-permission-sets/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b8747e6e86058758a4300ec7a24f183d223bb1fc
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  source_files_inspected:
+  - .config/functional_tests/post-entrypoint-helpers.sh
+  - .config/functional_tests/pre-entrypoint-helpers.sh
+  - .config/static_tests/post-entrypoint-helpers.sh
+  - .config/static_tests/pre-entrypoint-helpers.sh
+  repository_tree:
+    status: captured
+    sha: 1e035f8a1aaf01dc0b434c14a375e212701e5a4c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Use this module to dynamic manage AWS IAM Identity Center Permission Sets using Terraform and JSON file
+    templates.
+  why_used: Use this module to dynamic manage AWS IAM Identity Center Permission Sets using Terraform and JSON file
+    templates.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .config/functional_tests/post-entrypoint-helpers.sh,
+    .config/functional_tests/pre-entrypoint-helpers.sh, .config/static_tests/post-entrypoint-helpers.sh, .config/static_tests/pre-entrypoint-helpers.sh'
+  setup_and_usage:
+  - 'Usage: Make sure you are logged in the AWS account where the IAM Identity Center is deployed or in the delegated
+    administrator account.'
+  - 'Usage: Create a directory to store your JSON file templates, which will include the Permission Set definitions
+    (name, policies, assignments, etc.). When using this module, you should specify the path to this folder in the
+    templates_path variable.'
+  - 'Usage: Templates directory structure sample (e.g. **templates**):'
+  - 'Usage: ├── my-permission-set.json'
+  - 'Usage: └── other-permission-set.json'
+  - 'Usage: Permission Set template sample (e.g. **my-permission-set.json**):'
+  - 'Usage: "Name": "MyPermissionSet",'
+  - 'Usage: "Comment": "This permission set will be created and assigned to the group MyGroup for all accounts within
+    the organization.",'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-permission-sets/blob/main/README.md
+  path: README.md
+  blob_sha: b8747e6e86058758a4300ec7a24f183d223bb1fc
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: f3d5a48fdb118812448266d88bb4ab9dfd78246c
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 65b750142539770f9ed874376849368441677f7e
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: 11e2da9f832797db275356d29ba03caf08c12eda
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 10771
+    Shell: 9652
+    Dockerfile: 1974
+- type: Git tree
+  status: captured
+  sha: 1e035f8a1aaf01dc0b434c14a375e212701e5a4c
+  truncated: false
+- type: source_file
+  path: .config/functional_tests/post-entrypoint-helpers.sh
+  blob_sha: 9ed42cda12113736d813154c03be510d418806cf
+  retrieved: true
+- type: source_file
+  path: .config/functional_tests/pre-entrypoint-helpers.sh
+  blob_sha: a1bc78c43e9e5cd6193bb42ca938e6ceba6eae40
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/post-entrypoint-helpers.sh
+  blob_sha: 25fbae1aa44f0e84ef79b958b3e5a8f9dd55800b
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/pre-entrypoint-helpers.sh
+  blob_sha: d24d7a6d08f7a444e1488c8e26a60f6356a7d3cc
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-12T17:30:55+00:00
+Updated: 2026-12-13T09:13:44+00:00
 
 ## Status counts
 
-- evidence_only: 103
+- evidence_only: 113
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -118,6 +118,16 @@ Updated: 2026-12-12T17:30:55+00:00
 | e-mobility-charging-stations-simulator-493726338 | evidence_only | [e-mobility-charging-stations-simulator-493726338.md](e-mobility-charging-stations-simulator-493726338.md) | [e-mobility-charging-stations-simulator-493726338.yaml](e-mobility-charging-stations-simulator-493726338.yaml) |
 | eslint-config-886628077 | evidence_only | [eslint-config-886628077.md](eslint-config-886628077.md) | [eslint-config-886628077.yaml](eslint-config-886628077.yaml) |
 | feature-toggle-node-248725196 | evidence_only | [feature-toggle-node-248725196.md](feature-toggle-node-248725196.md) | [feature-toggle-node-248725196.yaml](feature-toggle-node-248725196.yaml) |
+| flake8-tergeo-923567597 | evidence_only | [flake8-tergeo-923567597.md](flake8-tergeo-923567597.md) | [flake8-tergeo-923567597.yaml](flake8-tergeo-923567597.yaml) |
+| fork-metadata-standard-1104032743 | evidence_only | [fork-metadata-standard-1104032743.md](fork-metadata-standard-1104032743.md) | [fork-metadata-standard-1104032743.yaml](fork-metadata-standard-1104032743.yaml) |
+| fsm-sdk-249399781 | evidence_only | [fsm-sdk-249399781.md](fsm-sdk-249399781.md) | [fsm-sdk-249399781.yaml](fsm-sdk-249399781.yaml) |
+| fsm-shell-167380213 | evidence_only | [fsm-shell-167380213.md](fsm-shell-167380213.md) | [fsm-shell-167380213.yaml](fsm-shell-167380213.yaml) |
+| fundamental-108157725 | evidence_only | [fundamental-108157725.md](fundamental-108157725.md) | [fundamental-108157725.yaml](fundamental-108157725.yaml) |
+| fundamental-ngx-135006241 | evidence_only | [fundamental-ngx-135006241.md](fundamental-ngx-135006241.md) | [fundamental-ngx-135006241.yaml](fundamental-ngx-135006241.yaml) |
+| fundamental-react-147861935 | evidence_only | [fundamental-react-147861935.md](fundamental-react-147861935.md) | [fundamental-react-147861935.yaml](fundamental-react-147861935.yaml) |
+| fundamental-styles-187018040 | evidence_only | [fundamental-styles-187018040.md](fundamental-styles-187018040.md) | [fundamental-styles-187018040.yaml](fundamental-styles-187018040.yaml) |
+| generative-ai-toolkit-for-sap-hana-cloud-859137927 | evidence_only | [generative-ai-toolkit-for-sap-hana-cloud-859137927.md](generative-ai-toolkit-for-sap-hana-cloud-859137927.md) | [generative-ai-toolkit-for-sap-hana-cloud-859137927.yaml](generative-ai-toolkit-for-sap-hana-cloud-859137927.yaml) |
+| gigya-android-sdk-217290961 | evidence_only | [gigya-android-sdk-217290961.md](gigya-android-sdk-217290961.md) | [gigya-android-sdk-217290961.yaml](gigya-android-sdk-217290961.yaml) |
 | github-358244620 | evidence_only | [github-358244620.md](github-358244620.md) | [github-358244620.yaml](github-358244620.yaml) |
 | infrabox-126344645 | evidence_only | [infrabox-126344645.md](infrabox-126344645.md) | [infrabox-126344645.yaml](infrabox-126344645.yaml) |
 | infrabox-cli-129266255 | evidence_only | [infrabox-cli-129266255.md](infrabox-cli-129266255.md) | [infrabox-cli-129266255.yaml](infrabox-cli-129266255.yaml) |

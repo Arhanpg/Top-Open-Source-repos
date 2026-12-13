@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-12T17:30:52+00:00
+Updated: 2026-12-13T09:13:47+00:00
 
 ## Status counts
 
-- evidence_only: 147
+- evidence_only: 157
 
 ## Repository dossiers
 
@@ -153,7 +153,17 @@ Updated: 2026-12-12T17:30:52+00:00
 | azure-landing-zones-library-764046303 | evidence_only | [azure-landing-zones-library-764046303.md](azure-landing-zones-library-764046303.md) | [azure-landing-zones-library-764046303.yaml](azure-landing-zones-library-764046303.yaml) |
 | azure-lighthouse-samples-176806864 | evidence_only | [azure-lighthouse-samples-176806864.md](azure-lighthouse-samples-176806864.md) | [azure-lighthouse-samples-176806864.yaml](azure-lighthouse-samples-176806864.yaml) |
 | azure-machine-learning-adoption-framework-392968877 | evidence_only | [azure-machine-learning-adoption-framework-392968877.md](azure-machine-learning-adoption-framework-392968877.md) | [azure-machine-learning-adoption-framework-392968877.yaml](azure-machine-learning-adoption-framework-392968877.yaml) |
+| azure-machinelearning-clientlibrary-r-38313864 | evidence_only | [azure-machinelearning-clientlibrary-r-38313864.md](azure-machinelearning-clientlibrary-r-38313864.md) | [azure-machinelearning-clientlibrary-r-38313864.yaml](azure-machinelearning-clientlibrary-r-38313864.yaml) |
+| azure-maps-plugin-for-qgis-388799201 | evidence_only | [azure-maps-plugin-for-qgis-388799201.md](azure-maps-plugin-for-qgis-388799201.md) | [azure-maps-plugin-for-qgis-388799201.yaml](azure-maps-plugin-for-qgis-388799201.yaml) |
+| azure-maps-style-editor-516520044 | evidence_only | [azure-maps-style-editor-516520044.md](azure-maps-style-editor-516520044.md) | [azure-maps-style-editor-516520044.yaml](azure-maps-style-editor-516520044.yaml) |
+| azure-migration-guidance-177838332 | evidence_only | [azure-migration-guidance-177838332.md](azure-migration-guidance-177838332.md) | [azure-migration-guidance-177838332.yaml](azure-migration-guidance-177838332.yaml) |
 | azure-ml-interpretability-2020-263697929 | evidence_only | [azure-ml-interpretability-2020-263697929.md](azure-ml-interpretability-2020-263697929.md) | [azure-ml-interpretability-2020-263697929.yaml](azure-ml-interpretability-2020-263697929.yaml) |
+| azure-monitor-for-sap-solutions-preview-460419973 | evidence_only | [azure-monitor-for-sap-solutions-preview-460419973.md](azure-monitor-for-sap-solutions-preview-460419973.md) | [azure-monitor-for-sap-solutions-preview-460419973.yaml](azure-monitor-for-sap-solutions-preview-460419973.yaml) |
+| azure-network-security-215905001 | evidence_only | [azure-network-security-215905001.md](azure-network-security-215905001.md) | [azure-network-security-215905001.yaml](azure-network-security-215905001.yaml) |
+| azure-networking-590961182 | evidence_only | [azure-networking-590961182.md](azure-networking-590961182.md) | [azure-networking-590961182.yaml](azure-networking-590961182.yaml) |
+| azure-orbital-analytics-samples-464619871 | evidence_only | [azure-orbital-analytics-samples-464619871.md](azure-orbital-analytics-samples-464619871.md) | [azure-orbital-analytics-samples-464619871.yaml](azure-orbital-analytics-samples-464619871.yaml) |
+| azure-orbital-stac-535899290 | evidence_only | [azure-orbital-stac-535899290.md](azure-orbital-stac-535899290.md) | [azure-orbital-stac-535899290.yaml](azure-orbital-stac-535899290.yaml) |
+| azure-proactive-resiliency-library-v2-756998361 | evidence_only | [azure-proactive-resiliency-library-v2-756998361.md](azure-proactive-resiliency-library-v2-756998361.md) | [azure-proactive-resiliency-library-v2-756998361.yaml](azure-proactive-resiliency-library-v2-756998361.yaml) |
 | azverify-1198321564 | evidence_only | [azverify-1198321564.md](azverify-1198321564.md) | [azverify-1198321564.yaml](azverify-1198321564.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

@@ -1,0 +1,180 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:00:19+00:00'
+evidence_fingerprint: 7a15ee316718c92ca9753f1bdcebeb4508b66fa0f13e7740bb129b224b247797
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/TenDBCluster-Tdbctl
+  repository_id: 286694425
+  url: https://github.com/Tencent/TenDBCluster-Tdbctl
+  description: Tdbctl is the control node of TenDB Cluster.
+  default_branch: tdbctl
+  license_spdx: GPL-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-21T06:50:44Z'
+  stars: 36
+  readme_url: https://github.com/Tencent/TenDBCluster-Tdbctl/blob/tdbctl/README.md
+  readme_path: README.md
+  readme_sha: da0cb3c5f1dd33e261303f4e45df7895516c6eb5
+  manifest_paths:
+  - CMakeLists.txt
+  - client/CMakeLists.txt
+  - dbug/CMakeLists.txt
+  - doc/Makefile
+  - extra/CMakeLists.txt
+  - include/CMakeLists.txt
+  source_files_inspected:
+  - dbug/main.c
+  - regex/main.c
+  - extra/protobuf/protobuf-2.6.1/src/google/protobuf/compiler/code_generator.cc
+  - extra/protobuf/protobuf-2.6.1/src/google/protobuf/compiler/code_generator.h
+  repository_tree:
+    status: captured
+    sha: 3452576570c7eed0674658f2cb6221b2b243306a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'TenDB Cluster is a MySQL distributed relational database solution developed and maintained by Tencent
+    Game CROS DBA team. It consists of three core components: TSpider, TenDB and Tdbctl.'
+  why_used: Tdbctl is the control node of TenDB Cluster.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Objective-C
+    - Perl
+    - Roff
+    - CMake
+    - BitBake
+    - Yacc
+    - Shell
+    - Pascal
+    - Makefile
+    - Awk
+    - Python
+    - Batchfile
+    - SWIG
+    - DTrace
+    - Puppet
+    - Lex
+    - RPC
+    - M4
+    - JavaScript
+    - Emacs Lisp
+    - CSS
+    - Raku
+    - Java
+    - sed
+    - Vim Script
+    - PHP
+    - Dockerfile
+    - Pawn
+    - HTML
+    - Assembly
+    - PLSQL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dbug/main.c, regex/main.c,
+    extra/protobuf/protobuf-2.6.1/src/google/protobuf/compiler/code_generator.cc, extra/protobuf/protobuf-2.6.1/src/google/protobuf/compiler/code_generator.h'
+  setup_and_usage:
+  - 'Quick Start: More detail see chapter: Quick Deployment With Docker Compose'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/TenDBCluster-Tdbctl/blob/tdbctl/README.md
+  path: README.md
+  blob_sha: da0cb3c5f1dd33e261303f4e45df7895516c6eb5
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 770aa9e54bc17c8404340788bd3c4e587f591814
+  retrieved: true
+- type: manifest
+  path: client/CMakeLists.txt
+  blob_sha: 8e42a7bdd2d17277dd8b3f85ea49a423840a4ab6
+  retrieved: true
+- type: manifest
+  path: dbug/CMakeLists.txt
+  blob_sha: b0a6eba5d0812bd6fd62476aac144879f284df76
+  retrieved: true
+- type: manifest
+  path: doc/Makefile
+  blob_sha: a9b4ba1d2f86215474f26dc3d18eb6112ab03048
+  retrieved: true
+- type: manifest
+  path: extra/CMakeLists.txt
+  blob_sha: 3adf988a219dcc3528b016c5b2dd7ebdbbf1525a
+  retrieved: true
+- type: manifest
+  path: include/CMakeLists.txt
+  blob_sha: fa5f0338e47eff60d0ac83a4e74e4f258727ce62
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 43804200
+    C: 28065781
+    Objective-C: 966561
+    Perl: 851937
+    Roff: 844967
+    CMake: 594050
+    BitBake: 554306
+    Yacc: 518997
+    Shell: 477039
+    Pascal: 134665
+    Makefile: 131715
+    Awk: 61549
+    Python: 48013
+    Batchfile: 25030
+    SWIG: 24289
+    DTrace: 16421
+    Puppet: 15668
+    Lex: 14777
+    RPC: 9440
+    M4: 9288
+    JavaScript: 8238
+    Emacs Lisp: 7798
+    CSS: 6320
+    Raku: 4881
+    Java: 4579
+    sed: 3850
+    Vim Script: 3744
+    PHP: 2520
+    Dockerfile: 1722
+    Pawn: 1507
+    HTML: 1377
+    Assembly: 368
+    PLSQL: 280
+- type: Git tree
+  status: captured
+  sha: 3452576570c7eed0674658f2cb6221b2b243306a
+  truncated: false
+- type: source_file
+  path: dbug/main.c
+  blob_sha: 00e80c8ba317211cfe12d7d18acd9ab0f080060e
+  retrieved: true
+- type: source_file
+  path: regex/main.c
+  blob_sha: a179978044777b6452cb7fc1c02c13089190edde
+  retrieved: true
+- type: source_file
+  path: extra/protobuf/protobuf-2.6.1/src/google/protobuf/compiler/code_generator.cc
+  blob_sha: 0039b00a78e9184bf999e26d97893e7e83abb7b5
+  retrieved: true
+- type: source_file
+  path: extra/protobuf/protobuf-2.6.1/src/google/protobuf/compiler/code_generator.h
+  blob_sha: 321a8ccd25f1e7708a48b7f96b45b8c1fe8681e4
+  retrieved: true

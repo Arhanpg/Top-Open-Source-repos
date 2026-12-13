@@ -1,0 +1,74 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:05:53+00:00'
+evidence_fingerprint: c9ed20f8ca06a039d80bd96b38c59d4d2262b894c1ed6f9fb0aea31e0a5e0ae9
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-scipy-zombie-apocalypse-python
+  repository_id: 11032780
+  url: https://github.com/GoogleCloudPlatform/appengine-scipy-zombie-apocalypse-python
+  description: A simulator for zombie apocalypse with scipy
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-01-08T23:16:51Z'
+  stars: 24
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-scipy-zombie-apocalypse-python/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d277df38367ad503509a53480cdf4f2064328c22
+  manifest_paths: []
+  source_files_inspected:
+  - main.py
+  - zombie_apocalypse.py
+  repository_tree:
+    status: captured
+    sha: 893f5dbc62438493c6cf3ceaace193d51e6dbed6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright (C) 2010-2014 Google Inc.
+  why_used: A simulator for zombie apocalypse with scipy
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, zombie_apocalypse.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-scipy-zombie-apocalypse-python/blob/master/README.md
+  path: README.md
+  blob_sha: d277df38367ad503509a53480cdf4f2064328c22
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 8535
+    HTML: 1825
+- type: Git tree
+  status: captured
+  sha: 893f5dbc62438493c6cf3ceaace193d51e6dbed6
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 6b988677e983ac90719c317f4b2bf6d9da085cc8
+  retrieved: true
+- type: source_file
+  path: zombie_apocalypse.py
+  blob_sha: 1633909857149d8496e1a3d5cdf3124b1f251fce
+  retrieved: true

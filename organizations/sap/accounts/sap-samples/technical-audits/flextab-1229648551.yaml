@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:00:02+00:00'
+evidence_fingerprint: 6d02ff752e5f5143ad668c72d1e0d02dbf2b79c230d7ce8338d64a6ed64ad3ca
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/flextab
+  repository_id: 1229648551
+  url: https://github.com/SAP-samples/flextab
+  description: 'Implementation of the FlexTab deep learning models with inference pipeline as described in the paper
+    "FlexTab: A Flexible Encoder-Decoder Architecture for In-Context Learning Across Diverse Tabular Tasks".'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-14T07:51:17Z'
+  stars: 0
+  readme_url: https://github.com/SAP-samples/flextab/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 06f9b376dbcc9a53fe1cba4539744c451cc2b690
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - flextab/__init__.py
+  - flextab/constants.py
+  - flextab/data/collate.py
+  repository_tree:
+    status: captured
+    sha: 39a99f487c57c8c4c16c273f337697adaa4664f2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Implementation of the deep learning models with the inference pipeline described in the paper "FlexTab:
+    A Flexible Encoder-Decoder Architecture for In-Context Learning Across Diverse Tabular Tasks".'
+  why_used: 'Implementation of the FlexTab deep learning models with inference pipeline as described in the paper
+    "FlexTab: A Flexible Encoder-Decoder Architecture for In-Context Learning Across Diverse Tabular Tasks".'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - huggingface_hub
+    - pandas
+    - pathvalidate
+    - pre-commit
+    - protobuf
+    - pyarrow
+    - pytest-asyncio
+    - scikit-learn
+    - sentence-transformers
+    - setuptools
+    - torch
+    - torcheval
+    - transformers
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: flextab/__init__.py,
+    flextab/constants.py, flextab/data/__init__.py, flextab/data/collate.py'
+  setup_and_usage:
+  - 'Basic Usage: The model supports classification, regression, matching, anomaly detection, clustering, and entity
+    classification in relational databases tasks. It accepts input data in the form of a pandas DataFrame or a NumPy
+    array. No preprocessing is required, column names and cell values are automatically embedded using an LLM, and
+    any missing values are hand'
+  - 'Basic Usage: For best performance, use a GPU with at least 80 GB of memory and set the context size to 8192.
+    For large tables, it is recommended to use a bagging factor of 8.'
+  - 'Basic Usage: For a light-weight, faster model with lower requirements on the GPU, try lowering the context
+    size to e.g. 2048 and set the bagging factor to 1.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/flextab/blob/main/README.md
+  path: README.md
+  blob_sha: 06f9b376dbcc9a53fe1cba4539744c451cc2b690
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: e4c1d84bc037bd2f624a6bfff749a39a45e1c316
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 158716
+- type: Git tree
+  status: captured
+  sha: 39a99f487c57c8c4c16c273f337697adaa4664f2
+  truncated: false
+- type: source_file
+  path: flextab/__init__.py
+  blob_sha: 35cf0cffebde6065a626b02ffcc4da0b34a4098a
+  retrieved: true
+- type: source_file
+  path: flextab/constants.py
+  blob_sha: a413892a0951d629288d0e701e4cf0c83ae61b59
+  retrieved: true
+- type: source_file
+  path: flextab/data/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: flextab/data/collate.py
+  blob_sha: 26a537755fe72655b8b3a4a89972e4369f896dda
+  retrieved: true

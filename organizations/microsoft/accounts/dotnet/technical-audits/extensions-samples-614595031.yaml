@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:59:30+00:00'
+evidence_fingerprint: ebe79eb85191bdc0f788623d20dec1de13437904e4336b83f431ca04278ef214
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/extensions-samples
+  repository_id: 614595031
+  url: https://github.com/dotnet/extensions-samples
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T05:02:50Z'
+  stars: 13
+  readme_url: https://github.com/dotnet/extensions-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d62d31cae7bb49bd2d9903eb0a38dbd0a353de41
+  manifest_paths:
+  - src/Diagnostics/ResourceMonitoring/Dockerfile
+  source_files_inspected:
+  - src/Compliance/AuditReports/Program.cs
+  - src/Compliance/AuditReports/User.cs
+  - src/Diagnostics/ExceptionSummarization/MyService.cs
+  - src/Diagnostics/ExceptionSummarization/Program.cs
+  repository_tree:
+    status: captured
+    sha: a31847717fd42349fa6db881d5006d1814d2b07d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a suite of samples for the out-of-box .NET Platform Extensions.
+  why_used: This repository contains a suite of samples for the out-of-box .NET Platform Extensions.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - Shell
+    - C#
+    - CMake
+    - Batchfile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Compliance/AuditReports/Program.cs,
+    src/Compliance/AuditReports/User.cs, src/Diagnostics/ExceptionSummarization/MyService.cs, src/Diagnostics/ExceptionSummarization/Program.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Reporting security issues and security bugs: Security issues and bugs should be reported privately, via email,
+    to the Microsoft Security Response Center (MSRC) . You should receive a response within 24 hours. If for some
+    reason you do not, please follow up via email to ensure we received your original message. Further information,
+    including the MSRC PGP key, can be found in the Security TechC'
+  - 'Reporting security issues and security bugs: Also see info about related Microsoft .NET Core and ASP.NET Core
+    Bug Bounty Program.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/extensions-samples/blob/main/README.md
+  path: README.md
+  blob_sha: d62d31cae7bb49bd2d9903eb0a38dbd0a353de41
+  retrieved: true
+- type: manifest
+  path: src/Diagnostics/ResourceMonitoring/Dockerfile
+  blob_sha: 03a81db50c8879c373d2eed0f5a0ff4135ee2f73
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 172596
+    Shell: 127781
+    C#: 61318
+    CMake: 15373
+    Batchfile: 3291
+    Dockerfile: 657
+- type: Git tree
+  status: captured
+  sha: a31847717fd42349fa6db881d5006d1814d2b07d
+  truncated: false
+- type: source_file
+  path: src/Compliance/AuditReports/Program.cs
+  blob_sha: 742346f41c90471931ba2016f83a2e37fbdd2130
+  retrieved: true
+- type: source_file
+  path: src/Compliance/AuditReports/User.cs
+  blob_sha: 9e70c70361a1f15e7834620d307fd44d3d8e85cd
+  retrieved: true
+- type: source_file
+  path: src/Diagnostics/ExceptionSummarization/MyService.cs
+  blob_sha: ee6703767269e671036b61b58d659587e14d0372
+  retrieved: true
+- type: source_file
+  path: src/Diagnostics/ExceptionSummarization/Program.cs
+  blob_sha: c79e609311e1e93f58dfd59e1ece7a858d00a633
+  retrieved: true

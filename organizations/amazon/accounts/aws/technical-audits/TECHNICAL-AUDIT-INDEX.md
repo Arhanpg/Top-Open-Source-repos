@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-12T17:30:51+00:00
+Updated: 2026-12-13T09:13:43+00:00
 
 ## Status counts
 
-- evidence_only: 140
+- evidence_only: 150
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -154,6 +154,16 @@ Updated: 2026-12-12T17:30:51+00:00
 | aws-dax-go-v2-933992722 | evidence_only | [aws-dax-go-v2-933992722.md](aws-dax-go-v2-933992722.md) | [aws-dax-go-v2-933992722.yaml](aws-dax-go-v2-933992722.yaml) |
 | aws-dotnet-ai-1206324990 | evidence_only | [aws-dotnet-ai-1206324990.md](aws-dotnet-ai-1206324990.md) | [aws-dotnet-ai-1206324990.yaml](aws-dotnet-ai-1206324990.yaml) |
 | aws-dotnet-deploy-292420057 | evidence_only | [aws-dotnet-deploy-292420057.md](aws-dotnet-deploy-292420057.md) | [aws-dotnet-deploy-292420057.yaml](aws-dotnet-deploy-292420057.yaml) |
+| aws-dotnet-distributed-cache-provider-507124556 | evidence_only | [aws-dotnet-distributed-cache-provider-507124556.md](aws-dotnet-distributed-cache-provider-507124556.md) | [aws-dotnet-distributed-cache-provider-507124556.yaml](aws-dotnet-distributed-cache-provider-507124556.yaml) |
+| aws-dotnet-extensions-configuration-150155402 | evidence_only | [aws-dotnet-extensions-configuration-150155402.md](aws-dotnet-extensions-configuration-150155402.md) | [aws-dotnet-extensions-configuration-150155402.yaml](aws-dotnet-extensions-configuration-150155402.yaml) |
+| aws-dotnet-messaging-536145261 | evidence_only | [aws-dotnet-messaging-536145261.md](aws-dotnet-messaging-536145261.md) | [aws-dotnet-messaging-536145261.yaml](aws-dotnet-messaging-536145261.yaml) |
+| aws-dotnet-session-provider-35504586 | evidence_only | [aws-dotnet-session-provider-35504586.md](aws-dotnet-session-provider-35504586.md) | [aws-dotnet-session-provider-35504586.yaml](aws-dotnet-session-provider-35504586.yaml) |
+| aws-dotnet-trace-listener-37046106 | evidence_only | [aws-dotnet-trace-listener-37046106.md](aws-dotnet-trace-listener-37046106.md) | [aws-dotnet-trace-listener-37046106.yaml](aws-dotnet-trace-listener-37046106.yaml) |
+| aws-durable-execution-ci-1316519892 | evidence_only | [aws-durable-execution-ci-1316519892.md](aws-durable-execution-ci-1316519892.md) | [aws-durable-execution-ci-1316519892.yaml](aws-durable-execution-ci-1316519892.yaml) |
+| aws-durable-execution-conformance-tests-1303200455 | evidence_only | [aws-durable-execution-conformance-tests-1303200455.md](aws-durable-execution-conformance-tests-1303200455.md) | [aws-durable-execution-conformance-tests-1303200455.yaml](aws-durable-execution-conformance-tests-1303200455.yaml) |
+| aws-durable-execution-docs-1155835529 | evidence_only | [aws-durable-execution-docs-1155835529.md](aws-durable-execution-docs-1155835529.md) | [aws-durable-execution-docs-1155835529.yaml](aws-durable-execution-docs-1155835529.yaml) |
+| aws-durable-execution-sdk-go-1309068111 | evidence_only | [aws-durable-execution-sdk-go-1309068111.md](aws-durable-execution-sdk-go-1309068111.md) | [aws-durable-execution-sdk-go-1309068111.yaml](aws-durable-execution-sdk-go-1309068111.yaml) |
+| aws-durable-execution-sdk-java-1124528661 | evidence_only | [aws-durable-execution-sdk-java-1124528661.md](aws-durable-execution-sdk-java-1124528661.md) | [aws-durable-execution-sdk-java-1124528661.yaml](aws-durable-execution-sdk-java-1124528661.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

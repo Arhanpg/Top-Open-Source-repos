@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:08:50+00:00'
+evidence_fingerprint: f7b02ae885c96427a3d6f99ea0d0204556f6fc0e0f3b1e753d6455e58413c4b2
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/cceval
+  repository_id: 705470018
+  url: https://github.com/amazon-science/cceval
+  description: 'CrossCodeEval: A Diverse and Multilingual Benchmark for Cross-File Code Completion (NeurIPS 2023)'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-15T21:11:15Z'
+  stars: 183
+  readme_url: https://github.com/amazon-science/cceval/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9d97799743d8f8a957098f49c5d00f47c06f63fb
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - prompt_builder/augment_with_cfc.py
+  - prompt_builder/rerank_utils.py
+  - prompt_builder/run.sh
+  - prompt_builder/utils.py
+  repository_tree:
+    status: captured
+    sha: e2e88d89d431d1d0b011b2b489ebe54e3a08acff
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the data and inference code of the NeurIPS 2023 (Datasets and Benchmarks track)
+    paper "CrossCodeEval: A Diverse and Multilingual Benchmark for Cross-File Code Completion."'
+  why_used: 'CrossCodeEval: A Diverse and Multilingual Benchmark for Cross-File Code Completion (NeurIPS 2023)'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - bitsandbytes
+    - datasets
+    - deepspeed
+    - fuzzywuzzy
+    - nltk
+    - rank-bm25
+    - sacrebleu
+    - scikit-learn
+    - tiktoken
+    - timeout-decorator
+    - torch
+    - transformers
+    - tree-sitter
+    - vllm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: prompt_builder/augment_with_cfc.py,
+    prompt_builder/rerank_utils.py, prompt_builder/run.sh, prompt_builder/utils.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/cceval/blob/main/README.md
+  path: README.md
+  blob_sha: 9d97799743d8f8a957098f49c5d00f47c06f63fb
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 14c076083dc33abeb8314e958d42c6aea045ee3f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 117694
+    Shell: 2108
+- type: Git tree
+  status: captured
+  sha: e2e88d89d431d1d0b011b2b489ebe54e3a08acff
+  truncated: false
+- type: source_file
+  path: prompt_builder/augment_with_cfc.py
+  blob_sha: d0ca92ce1ef680bd4441595bff3f08893d49c4c4
+  retrieved: true
+- type: source_file
+  path: prompt_builder/rerank_utils.py
+  blob_sha: 3fb6a3387238466e80729374364a52e199c2fe43
+  retrieved: true
+- type: source_file
+  path: prompt_builder/run.sh
+  blob_sha: df6149509668a517068a4ef036b3b43220ede885
+  retrieved: true
+- type: source_file
+  path: prompt_builder/utils.py
+  blob_sha: e3d9cc88babf17162f816c0199f3534e476fcc45
+  retrieved: true

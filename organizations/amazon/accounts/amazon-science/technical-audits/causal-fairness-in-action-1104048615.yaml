@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:55:37+00:00'
+evidence_fingerprint: 230dda7628dcf43eb6e32a3aaa46c1801431f78a80ee8a99f9244fd484b4cf00
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/causal-fairness-in-action
+  repository_id: 1104048615
+  url: https://github.com/amazon-science/causal-fairness-in-action
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-07T06:57:08Z'
+  stars: 6
+  readme_url: https://github.com/amazon-science/causal-fairness-in-action/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 17c6bb141d06288c79fa9cb094330c8a0cc49b2b
+  manifest_paths: []
+  source_files_inspected:
+  - __init__.py
+  - causal_fairness.py
+  - causal_fairness_plots.py
+  repository_tree:
+    status: captured
+    sha: 8418a8b85a37acc5f8a04d47c6e0e322703d033f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: As machine learning (ML) systems are increasingly deployed in high-stakes domains, the need for robust
+    methods to assess fairness has become more critical. While statistical fairness metrics are widely used due
+    to their simplicity, they are limited in their ability to explain why disparities occur, as they rely on associative
+    relationships in the data. In contrast, causal fairness metrics aim to uncover the underlying data-generating
+    mechanisms that lead to observed disparities, enabling a deeper understanding of the influence of sensitive
+    attributes and their proxies. Despite their promise, causal fairness metrics have seen limited adoption due
+    to their technical and computational complexity. To address this gap, we present CausalFairnessInAction, the
+    first open-source Python package designed to compute a diverse set of causal fairness metrics at both the group
+    and individual levels.The
+  why_used: As machine learning (ML) systems are increasingly deployed in high-stakes domains, the need for robust
+    methods to assess fairness has become more critical. While statistical fairness metrics are widely used due
+    to their simplicity, they are limited in their ability to explain why disparities occur, as they rely on associative
+    relationships in the data. In contrast, causal fairness metrics aim to uncover the underlying data-generating
+    mechanisms that lead to observed disparities, enabling a deeper understanding of the influence of sensitive
+    attributes and their proxies. Despite their promise, causal fairness metrics have seen limited adoption due
+    to their technical and computational complexity. To address this gap, we present CausalFairnessInAction, the
+    first open-source Python package designed to compute a diverse set of causal fairness metrics at both the group
+    and individual levels.The
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, causal_fairness.py,
+    causal_fairness_plots.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/causal-fairness-in-action/blob/main/README.md
+  path: README.md
+  blob_sha: 17c6bb141d06288c79fa9cb094330c8a0cc49b2b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 328792
+    Python: 46217
+- type: Git tree
+  status: captured
+  sha: 8418a8b85a37acc5f8a04d47c6e0e322703d033f
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: 26e90b8b3a3bb44ce5e4b174a853c9e2869b11f4
+  retrieved: true
+- type: source_file
+  path: causal_fairness.py
+  blob_sha: 9a5311f2689118c11cf9c737ba62c8f2cb398dfa
+  retrieved: true
+- type: source_file
+  path: causal_fairness_plots.py
+  blob_sha: 7a08b5a2bbae0866da91482f44f808b3e1d58ceb
+  retrieved: true

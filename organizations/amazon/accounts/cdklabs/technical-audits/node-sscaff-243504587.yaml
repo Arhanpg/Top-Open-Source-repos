@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:59:06+00:00'
+evidence_fingerprint: f7be96b2dac86c73c2bba5fbcb3334fd98915572301df29405246bc214b7e437
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/node-sscaff
+  repository_id: 243504587
+  url: https://github.com/cdklabs/node-sscaff
+  description: 'Stupid scaffolding: copies an entire directory with variable substitution'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T22:11:45Z'
+  stars: 20
+  readme_url: https://github.com/cdklabs/node-sscaff/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 399a9459817f9f2310fd2d50c9bce12eff85a06d
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/index.ts
+  - lib/__tests__/fixture2/.hooks.sscaff.js
+  - lib/__tests__/fixture3/.hooks.sscaff.js
+  - lib/__tests__/fixture4/.hooks.sscaff.js
+  repository_tree:
+    status: captured
+    sha: c478b01d20ae1871801e2ed704f9691a047b42cb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Stupid scaffolding: copies an entire directory with variable substitution and pre/post node.js hooks.'
+  why_used: 'Stupid scaffolding: copies an entire directory with variable substitution'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@stylistic/eslint-plugin'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - projen
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/index.ts, lib/__tests__/fixture2/.hooks.sscaff.js,
+    lib/__tests__/fixture3/.hooks.sscaff.js, lib/__tests__/fixture4/.hooks.sscaff.js'
+  setup_and_usage:
+  - 'Usage: Create a template directory with files and subdirectories. For example:'
+  - 'Usage: Hello, my name is {{name}}!'
+  - 'Usage: Now, use sscaff to create a copy and substitute:'
+  - 'Usage: import { sscaff } from ''sscaff'';'
+  - 'Usage: await sscaff(''my-first-template'', ''outdir'', {'
+  - 'Usage: This will create the following:'
+  - 'Usage: Hello, my name is oliver!'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/node-sscaff/blob/main/README.md
+  path: README.md
+  blob_sha: 399a9459817f9f2310fd2d50c9bce12eff85a06d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 4695b256a47233b36fc02db66369c732553ae53c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 7629
+    JavaScript: 764
+- type: Git tree
+  status: captured
+  sha: c478b01d20ae1871801e2ed704f9691a047b42cb
+  truncated: false
+- type: source_file
+  path: lib/index.ts
+  blob_sha: 108ea67e4b0334f584ba93a6ea7fe893685dbf35
+  retrieved: true
+- type: source_file
+  path: lib/__tests__/fixture2/.hooks.sscaff.js
+  blob_sha: 31dc3421f3fecf768e07e7fb1bc89278dce0e01d
+  retrieved: true
+- type: source_file
+  path: lib/__tests__/fixture3/.hooks.sscaff.js
+  blob_sha: 0c65fa90f236d4db31a036017ed68a7117b71095
+  retrieved: true
+- type: source_file
+  path: lib/__tests__/fixture4/.hooks.sscaff.js
+  blob_sha: a922196b79fda171da7d4da8595239c0fe771271
+  retrieved: true

@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:59:54+00:00'
+evidence_fingerprint: 187e1682b46a06607de692c16d173bfdcaf5f7611680202d9fbf8f08044afa74
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/fundamental
+  repository_id: 108157725
+  url: https://github.com/SAP/fundamental
+  description: Fundamental Library - SAP Design System Component Library
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-23T11:19:42Z'
+  stars: 271
+  readme_url: https://github.com/SAP/fundamental/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eeeb20ff800d759a959e5f4858c3331b926edd04
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - ci-scripts/bump_package.js
+  - ci-scripts/generateBackstopConfig.js
+  - ci-scripts/publish-rc.sh
+  - ci-scripts/publish.sh
+  repository_tree:
+    status: captured
+    sha: 4cb53164e084a018692c0c7d7d4e0b779f56ee78
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**SAP Fundamentals is deprecated. Fundamental Styles is its successor. If you are using this library
+    consider migrating over to fundamental-styles. SAP Fundamentals'' Documentation Site is hosted here for time
+    being.**'
+  why_used: Fundamental Library - SAP Design System Component Library
+  core_features: []
+  technology_stack:
+    languages:
+    - SCSS
+    - HTML
+    - Shell
+    - JavaScript
+    - Less
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci-scripts/bump_package.js,
+    ci-scripts/generateBackstopConfig.js, ci-scripts/publish-rc.sh, ci-scripts/publish.sh'
+  setup_and_usage:
+  - 'Getting Started: The library is modular so you can use as little or as much as you need.'
+  - 'Download and Installation: 1. **Clone Repository** - Clone the repo using the git software of your choice or
+    using the git command git clone https://github.com/SAP/fundamental.git'
+  - 'Download and Installation: 1. **Install NPM Dependencies**: npm install'
+  - 'Download and Installation: 1. **Install Ruby Gems** - These gems are needed to be installed for the documentation
+    site. Navigate to the docs folder and gem install ruby bundler jekyll'
+  - 'Download and Installation: 1. **Serve the documentation website locally** - npm start'
+  - 'Download and Installation: 1. **Serve the development playground locally**: npm run start:playground'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/fundamental/blob/main/README.md
+  path: README.md
+  blob_sha: eeeb20ff800d759a959e5f4858c3331b926edd04
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 137555025785fc509d4579059db3463f80f0c0e2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    SCSS: 313131
+    HTML: 30125
+    Shell: 3872
+    JavaScript: 2498
+    Less: 1681
+- type: Git tree
+  status: captured
+  sha: 4cb53164e084a018692c0c7d7d4e0b779f56ee78
+  truncated: false
+- type: source_file
+  path: ci-scripts/bump_package.js
+  blob_sha: f0079108411988bb24944339e6be3e077d73579f
+  retrieved: true
+- type: source_file
+  path: ci-scripts/generateBackstopConfig.js
+  blob_sha: ea4c494ca920b69dfb780f0d71287b40918bd5d0
+  retrieved: true
+- type: source_file
+  path: ci-scripts/publish-rc.sh
+  blob_sha: cfee07fbfa576a7a5cb620b09e53a9e9e1f43a9b
+  retrieved: true
+- type: source_file
+  path: ci-scripts/publish.sh
+  blob_sha: a87d4845bd567fd201070cc8d918ee5afab612c7
+  retrieved: true

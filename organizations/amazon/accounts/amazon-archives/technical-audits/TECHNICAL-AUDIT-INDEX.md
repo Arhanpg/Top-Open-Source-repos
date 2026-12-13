@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-12T17:30:54+00:00
+Updated: 2026-12-13T09:13:56+00:00
 
 ## Status counts
 
-- evidence_only: 192
+- evidence_only: 202
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -198,7 +198,17 @@ Updated: 2026-12-12T17:30:54+00:00
 | ecs-cloudwatch-logs-35289478 | evidence_only | [ecs-cloudwatch-logs-35289478.md](ecs-cloudwatch-logs-35289478.md) | [ecs-cloudwatch-logs-35289478.yaml](ecs-cloudwatch-logs-35289478.yaml) |
 | ecs-mesos-scheduler-driver-28992425 | evidence_only | [ecs-mesos-scheduler-driver-28992425.md](ecs-mesos-scheduler-driver-28992425.md) | [ecs-mesos-scheduler-driver-28992425.yaml](ecs-mesos-scheduler-driver-28992425.yaml) |
 | ecs-mxnet-example-85223732 | evidence_only | [ecs-mxnet-example-85223732.md](ecs-mxnet-example-85223732.md) | [ecs-mxnet-example-85223732.yaml](ecs-mxnet-example-85223732.yaml) |
+| elasticache-geospatial-public-bikes-84352864 | evidence_only | [elasticache-geospatial-public-bikes-84352864.md](elasticache-geospatial-public-bikes-84352864.md) | [elasticache-geospatial-public-bikes-84352864.yaml](elasticache-geospatial-public-bikes-84352864.yaml) |
+| emr-pmml-demo-93658598 | evidence_only | [emr-pmml-demo-93658598.md](emr-pmml-demo-93658598.md) | [emr-pmml-demo-93658598.yaml](emr-pmml-demo-93658598.yaml) |
+| emr-sample-apps-13101864 | evidence_only | [emr-sample-apps-13101864.md](emr-sample-apps-13101864.md) | [emr-sample-apps-13101864.yaml](emr-sample-apps-13101864.yaml) |
+| emr-workload-profiler-110305373 | evidence_only | [emr-workload-profiler-110305373.md](emr-workload-profiler-110305373.md) | [emr-workload-profiler-110305373.yaml](emr-workload-profiler-110305373.yaml) |
+| flowgger-hold-196656144 | evidence_only | [flowgger-hold-196656144.md](flowgger-hold-196656144.md) | [flowgger-hold-196656144.yaml](flowgger-hold-196656144.yaml) |
+| fully-automated-neo4j-to-neptune-238775840 | evidence_only | [fully-automated-neo4j-to-neptune-238775840.md](fully-automated-neo4j-to-neptune-238775840.md) | [fully-automated-neo4j-to-neptune-238775840.yaml](fully-automated-neo4j-to-neptune-238775840.yaml) |
+| gaming-analytics-pipeline-111445552 | evidence_only | [gaming-analytics-pipeline-111445552.md](gaming-analytics-pipeline-111445552.md) | [gaming-analytics-pipeline-111445552.yaml](gaming-analytics-pipeline-111445552.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |
+| golang-deployment-pipeline-79949815 | evidence_only | [golang-deployment-pipeline-79949815.md](golang-deployment-pipeline-79949815.md) | [golang-deployment-pipeline-79949815.yaml](golang-deployment-pipeline-79949815.yaml) |
+| harmonize-search-analyze-82849541 | evidence_only | [harmonize-search-analyze-82849541.md](harmonize-search-analyze-82849541.md) | [harmonize-search-analyze-82849541.yaml](harmonize-search-analyze-82849541.yaml) |
+| k8s-cloudwatch-adapter-177212912 | evidence_only | [k8s-cloudwatch-adapter-177212912.md](k8s-cloudwatch-adapter-177212912.md) | [k8s-cloudwatch-adapter-177212912.yaml](k8s-cloudwatch-adapter-177212912.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |
 | template-apache-2-0-207914588 | evidence_only | [template-apache-2-0-207914588.md](template-apache-2-0-207914588.md) | [template-apache-2-0-207914588.yaml](template-apache-2-0-207914588.yaml) |
 | template-apache-2-0-lambda-mit-0-224014226 | evidence_only | [template-apache-2-0-lambda-mit-0-224014226.md](template-apache-2-0-lambda-mit-0-224014226.md) | [template-apache-2-0-lambda-mit-0-224014226.yaml](template-apache-2-0-lambda-mit-0-224014226.yaml) |

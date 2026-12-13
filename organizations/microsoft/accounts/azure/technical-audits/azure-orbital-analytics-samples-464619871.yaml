@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:07:14+00:00'
+evidence_fingerprint: 271ab8fdcd941961637ad40a2b02fbb6bd175a8c241c24199802a3ae8ade4c30
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-Orbital-Analytics-Samples
+  repository_id: 464619871
+  url: https://github.com/Azure/Azure-Orbital-Analytics-Samples
+  description: Sample solution that demonstrates how to deploy and analyze spaceborne data using Azure Synapse Analytics
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-12T22:10:06Z'
+  stars: 30
+  readme_url: https://github.com/Azure/Azure-Orbital-Analytics-Samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0486cd91245966b7779ad530581b5df88a446138
+  manifest_paths:
+  - src/aimodels/custom_vision_object_detection_offline/container/Dockerfile
+  - src/aimodels/custom_vision_object_detection_offline/container/src/requirements.txt
+  source_files_inspected:
+  - src/aimodels/custom_vision_object_detection_offline/container/src/app.py
+  - src/transforms/spark-jobs/copy_noop/src/main.py
+  - src/transforms/spark-jobs/customvision_transform/src/main.py
+  - src/transforms/spark-jobs/pool_geolocation/src/main.py
+  repository_tree:
+    status: captured
+    sha: 3c2a710b45d2f0d150ba720d8f04ac88c92ca9ff
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains sample solution that demonstrates how to deploy and execute Geospatial Analysis
+    using Azure Synapse Analytics workload on your Azure tenant. We recommend that you read the document on "Geospatial
+    Analysis using Azure Synapse Analytics" before deploying this solution.
+  why_used: Sample solution that demonstrates how to deploy and analyze spaceborne data using Azure Synapse Analytics
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Bicep
+    - Shell
+    - Dockerfile
+    - ASL
+    frameworks_and_libraries: []
+    dependencies:
+    - MarkupSafe
+    - flask
+    - mscviplib
+    - numpy
+    - pillow
+    - protobuf
+    - tensorflow
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/aimodels/custom_vision_object_detection_offline/container/src/app.py,
+    src/transforms/spark-jobs/copy_noop/src/main.py, src/transforms/spark-jobs/customvision_transform/src/main.py,
+    src/transforms/spark-jobs/pool_geolocation/src/main.py'
+  setup_and_usage:
+  - 'Getting Started: Start by following the README.md to setup the Azure resources required to execute the pipeline.'
+  - 'Getting Started: This solution uses the Custom Vision Model as a sample AI model to demonstrate end-to-end
+    Azure Synapse workflow for geospatial analysis. In this sample solution, the AI model detects swimming pools
+    for a given geospatial data.'
+  - 'Getting Started: You can use this solution to integrate other AI models. Each AI Model requires their input
+    geospatial data to be in a specific format. When adapting this solution for a different AI Model, make sure
+    the geospatial data transform steps are modified to adapt to the individual AI Model''s needs.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-Orbital-Analytics-Samples/blob/main/README.md
+  path: README.md
+  blob_sha: 0486cd91245966b7779ad530581b5df88a446138
+  retrieved: true
+- type: manifest
+  path: src/aimodels/custom_vision_object_detection_offline/container/Dockerfile
+  blob_sha: 87aa2025335d14e4f91057ab4f48548b6af8bf5c
+  retrieved: true
+- type: manifest
+  path: src/aimodels/custom_vision_object_detection_offline/container/src/requirements.txt
+  blob_sha: dca3b081e0d12aaadb0e870361a4e5b3107302c9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 111360
+    Bicep: 88555
+    Shell: 38219
+    Dockerfile: 347
+    ASL: 325
+- type: Git tree
+  status: captured
+  sha: 3c2a710b45d2f0d150ba720d8f04ac88c92ca9ff
+  truncated: false
+- type: source_file
+  path: src/aimodels/custom_vision_object_detection_offline/container/src/app.py
+  blob_sha: def1cf95596c5ec54047957a6b22ad0745d5c29f
+  retrieved: true
+- type: source_file
+  path: src/transforms/spark-jobs/copy_noop/src/main.py
+  blob_sha: 4929f6d53f80a4341d3f5a479e028b9a317f78f5
+  retrieved: true
+- type: source_file
+  path: src/transforms/spark-jobs/customvision_transform/src/main.py
+  blob_sha: 1716947327884cb37f662665551e224df663538f
+  retrieved: true
+- type: source_file
+  path: src/transforms/spark-jobs/pool_geolocation/src/main.py
+  blob_sha: 187aeb2d5bc72d7312487b7e2c73d091fb53bb5a
+  retrieved: true

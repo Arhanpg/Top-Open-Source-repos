@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:13:00+00:00'
+evidence_fingerprint: 15ce1d3acd9c5e35c33262757be95d9d335914ea5f62e1cd1788b41857ff1ebe
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/gigya-android-sdk
+  repository_id: 217290961
+  url: https://github.com/SAP/gigya-android-sdk
+  description: SAP CDC (Gigya) android sdk for mobile
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-06T17:22:59Z'
+  stars: 21
+  readme_url: https://github.com/SAP/gigya-android-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fb89f32cf095e29858f676b5eadb303cc3730298
+  manifest_paths:
+  - build.gradle
+  - example/build.gradle
+  - sdk-auth/build.gradle
+  - sdk-biometric/build.gradle
+  - sdk-core/build.gradle
+  - sdk-nss/build.gradle
+  source_files_inspected:
+  - example/src/androidTest/java/com/gigya/android/sample/ExampleInstrumentedTest.kt
+  - example/src/main/java/com/gigya/android/sample/ExampleApplication.kt
+  - example/src/main/java/com/gigya/android/sample/model/MyAccount.kt
+  - example/src/main/java/com/gigya/android/sample/model/MyAccountData.kt
+  repository_tree:
+    status: captured
+    sha: 49465ca0710544ac34ca5c9922b4827b46c3ea1c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Android SDK provides an interface for the Gigya API. The library makes it simple to integrate Gigya's
+    service in your Android application.
+  why_used: SAP CDC (Gigya) android sdk for mobile
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Kotlin
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/src/androidTest/java/com/gigya/android/sample/ExampleInstrumentedTest.kt,
+    example/src/main/java/com/gigya/android/sample/ExampleApplication.kt, example/src/main/java/com/gigya/android/sample/model/MyAccount.kt,
+    example/src/main/java/com/gigya/android/sample/model/MyAccountData.kt'
+  setup_and_usage:
+  - 'Download and Installation: Gigya Available SDK libraries:'
+  - 'Download and Installation: * Two factor authentication'
+  - 'Download and Installation: Follow instruction for each library in order to apply them to your application.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/gigya-android-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: fb89f32cf095e29858f676b5eadb303cc3730298
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 3bf25297eb96768c645dc22c3f4b065be7cb1b26
+  retrieved: true
+- type: manifest
+  path: example/build.gradle
+  blob_sha: 3e03805fc9f161d2f6fa9b1e8b527744520718bf
+  retrieved: true
+- type: manifest
+  path: sdk-auth/build.gradle
+  blob_sha: a61d7a686ba570c42db0c939ef0ed5045cf462a7
+  retrieved: true
+- type: manifest
+  path: sdk-biometric/build.gradle
+  blob_sha: de1bc02ec99d6119d9b8c3d88e01355169cace7f
+  retrieved: true
+- type: manifest
+  path: sdk-core/build.gradle
+  blob_sha: c51093878198903aace4209531c8681376420ba7
+  retrieved: true
+- type: manifest
+  path: sdk-nss/build.gradle
+  blob_sha: 13591bf466e8809b791aa7eddd626895ce4b2585
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 961901
+    Kotlin: 242567
+- type: Git tree
+  status: captured
+  sha: 49465ca0710544ac34ca5c9922b4827b46c3ea1c
+  truncated: false
+- type: source_file
+  path: example/src/androidTest/java/com/gigya/android/sample/ExampleInstrumentedTest.kt
+  blob_sha: cccea47caff25c207390769668cb2d19663d980c
+  retrieved: true
+- type: source_file
+  path: example/src/main/java/com/gigya/android/sample/ExampleApplication.kt
+  blob_sha: 27df16d01cac5475a5662d0b83cbea3262e6213e
+  retrieved: true
+- type: source_file
+  path: example/src/main/java/com/gigya/android/sample/model/MyAccount.kt
+  blob_sha: 025b16c70bfd7cdbfe401cda4b5d7a03bfc930fd
+  retrieved: true
+- type: source_file
+  path: example/src/main/java/com/gigya/android/sample/model/MyAccountData.kt
+  blob_sha: e870fddc8d2d167fcf8e48f36540055543728785
+  retrieved: true

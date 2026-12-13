@@ -1,0 +1,79 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:55:53+00:00'
+evidence_fingerprint: f4d70e92837ba3f5962541faec3198fb9cdce0d87f0073dc49a58aa09d26e950
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-mwaa
+  repository_id: 500884744
+  url: https://github.com/aws-ia/terraform-aws-mwaa
+  description: Terraform module for Amazon MWAA(Apache Airflow)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T17:18:48Z'
+  stars: 58
+  readme_url: https://github.com/aws-ia/terraform-aws-mwaa/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7a6e0c9bc0670158da888fd4b648732cbfd4f986
+  manifest_paths:
+  - examples/basic/mwaa/requirements.txt
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 0652b2c380b2ff46639d1769a5a3e9df27856a15
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This terraform module can be used to deploy Amazon Managed Workflows for Apache Airflow(MWAA) environment.
+  why_used: Terraform module for Amazon MWAA(Apache Airflow)
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Go
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: The example below builds Amazon MWAA environment with existing VPC and Private Subnets.'
+  - 'Usage: Amazon MWAA supporting resources S3 bucket, IAM role and Security groups created by this module by default.'
+  - 'Usage: This module allows you to bring your own S3 bucket, IAM role and Security group.'
+  - 'Usage: source = "aws-ia/mwaa/aws"'
+  - 'Usage: airflow_version = "2.2.2"'
+  - 'Usage: environment_class = "mw1.medium"'
+  - 'Usage: private_subnet_ids = [" "," "]'
+  - 'Usage: webserver_access_mode = "PUBLIC_ONLY" # Default PRIVATE_ONLY for production environments'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-mwaa/blob/main/README.md
+  path: README.md
+  blob_sha: 7a6e0c9bc0670158da888fd4b648732cbfd4f986
+  retrieved: true
+- type: manifest
+  path: examples/basic/mwaa/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    HCL: 25013
+    Go: 422
+- type: Git tree
+  status: captured
+  sha: 0652b2c380b2ff46639d1769a5a3e9df27856a15
+  truncated: false

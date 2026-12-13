@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:56:18+00:00'
+evidence_fingerprint: 5599b982d3121726de5a968bd95e353029222e57a3c608cc1419f8701811034a
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-qldb-ledger-load-java
+  repository_id: 476057908
+  url: https://github.com/awslabs/amazon-qldb-ledger-load-java
+  description: An extensible framework for asynchronous, parallelized data-loading into a QLDB ledger.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-03T22:04:45Z'
+  stars: 6
+  readme_url: https://github.com/awslabs/amazon-qldb-ledger-load-java/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ec1cf8c0b9dc8ef6ca8ce2a07a33ca945f060007
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/software/amazon/qldb/load/eventmap/LoadEventMapper.java
+  - src/main/java/software/amazon/qldb/load/eventmap/LoadEventMapperBuilder.java
+  - src/main/java/software/amazon/qldb/load/eventmap/LoadEventMapperFactory.java
+  - src/main/java/software/amazon/qldb/load/eventmap/MappingFileLoadEventMapper.java
+  repository_tree:
+    status: captured
+    sha: ad5b9a8d24bb54d5b77263d23989f2d0b5d3f672
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a framework for asynchronous loading of data into an Amazon QLDB ledger. The framework receives
+    events from a delivery channel and writes them to the target ledger, performing idempotency checks and ensuring
+    that document revisions are written in order. The supported delivery channels are listed below.
+  why_used: An extensible framework for asynchronous, parallelized data-loading into a QLDB ledger.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-kinesis-client
+    - amazon-qldb-driver-java
+    - amazon-qldb-ledger-load
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - aws-lambda-java-log4j2
+    - ion-java
+    - junit-jupiter
+    - log4j-api
+    - log4j-core
+    - log4j-slf4j-impl
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-jxr-plugin
+    - maven-shade-plugin
+    - maven-shade-plugin.log4j2-cachefile-transformer
+    - maven-site-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - maven-surefire-report-plugin
+    - nexus-staging-maven-plugin
+    - qldb
+    - sns
+    - sqs
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/software/amazon/qldb/load/eventmap/LoadEventMapper.java,
+    src/main/java/software/amazon/qldb/load/eventmap/LoadEventMapperBuilder.java, src/main/java/software/amazon/qldb/load/eventmap/LoadEventMapperFactory.java,
+    src/main/java/software/amazon/qldb/load/eventmap/MappingFileLoadEventMapper.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-qldb-ledger-load-java/blob/main/README.md
+  path: README.md
+  blob_sha: ec1cf8c0b9dc8ef6ca8ce2a07a33ca945f060007
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 6228567ad16bef4d19b76a25f287fb903e614ba5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 174508
+- type: Git tree
+  status: captured
+  sha: ad5b9a8d24bb54d5b77263d23989f2d0b5d3f672
+  truncated: false
+- type: source_file
+  path: src/main/java/software/amazon/qldb/load/eventmap/LoadEventMapper.java
+  blob_sha: f39bf14e9f0bc325b408dc6d951a7ff14fb5cacf
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/qldb/load/eventmap/LoadEventMapperBuilder.java
+  blob_sha: 94551c8ff888fbced90fe533abb7db9d04e69ffd
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/qldb/load/eventmap/LoadEventMapperFactory.java
+  blob_sha: 08d637499265819e3667fe285de618941d41bd24
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/qldb/load/eventmap/MappingFileLoadEventMapper.java
+  blob_sha: 1dd5ac0c35e37bf1f1cc5ab4ee395f43d45cae59
+  retrieved: true

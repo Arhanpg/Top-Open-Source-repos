@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-12T17:31:00+00:00
+Updated: 2026-12-13T09:13:53+00:00
 
 ## Status counts
 
-- evidence_only: 134
+- evidence_only: 144
 
 ## Repository dossiers
 
@@ -111,10 +111,20 @@ Updated: 2026-12-12T17:31:00+00:00
 | dotnext-161804617 | evidence_only | [dotnext-161804617.md](dotnext-161804617.md) | [dotnext-161804617.yaml](dotnext-161804617.yaml) |
 | ef6-39985381 | evidence_only | [ef6-39985381.md](ef6-39985381.md) | [ef6-39985381.yaml](ef6-39985381.yaml) |
 | ef6tools-317711432 | evidence_only | [ef6tools-317711432.md](ef6tools-317711432.md) | [ef6tools-317711432.yaml](ef6tools-317711432.yaml) |
+| efcore-16157746 | evidence_only | [efcore-16157746.md](efcore-16157746.md) | [efcore-16157746.yaml](efcore-16157746.yaml) |
+| emscripten-620010250 | evidence_only | [emscripten-620010250.md](emscripten-620010250.md) | [emscripten-620010250.yaml](emscripten-620010250.yaml) |
+| emsdk-347148137 | evidence_only | [emsdk-347148137.md](emsdk-347148137.md) | [emsdk-347148137.yaml](emsdk-347148137.yaml) |
 | entityframework-apidocs-69378996 | evidence_only | [entityframework-apidocs-69378996.md](entityframework-apidocs-69378996.md) | [entityframework-apidocs-69378996.yaml](entityframework-apidocs-69378996.yaml) |
 | entityframework-docs-36473762 | evidence_only | [entityframework-docs-36473762.md](entityframework-docs-36473762.md) | [entityframework-docs-36473762.yaml](entityframework-docs-36473762.yaml) |
 | eshop-706944893 | evidence_only | [eshop-706944893.md](eshop-706944893.md) | [eshop-706944893.yaml](eshop-706944893.yaml) |
 | eshopsupport-794031785 | evidence_only | [eshopsupport-794031785.md](eshopsupport-794031785.md) | [eshopsupport-794031785.yaml](eshopsupport-794031785.yaml) |
+| extensions-30932325 | evidence_only | [extensions-30932325.md](extensions-30932325.md) | [extensions-30932325.yaml](extensions-30932325.yaml) |
+| extensions-samples-614595031 | evidence_only | [extensions-samples-614595031.md](extensions-samples-614595031.md) | [extensions-samples-614595031.yaml](extensions-samples-614595031.yaml) |
+| fabricbot-config-468846284 | evidence_only | [fabricbot-config-468846284.md](fabricbot-config-468846284.md) | [fabricbot-config-468846284.yaml](fabricbot-config-468846284.yaml) |
+| features-63894323 | evidence_only | [features-63894323.md](features-63894323.md) | [features-63894323.yaml](features-63894323.yaml) |
+| format-170942990 | evidence_only | [format-170942990.md](format-170942990.md) | [format-170942990.yaml](format-170942990.yaml) |
+| fsharp-29048891 | evidence_only | [fsharp-29048891.md](fsharp-29048891.md) | [fsharp-29048891.yaml](fsharp-29048891.yaml) |
+| fxdac-60377090 | evidence_only | [fxdac-60377090.md](fxdac-60377090.md) | [fxdac-60377090.yaml](fxdac-60377090.yaml) |
 | github-596679563 | evidence_only | [github-596679563.md](github-596679563.md) | [github-596679563.yaml](github-596679563.yaml) |
 | httprepl-191466073 | evidence_only | [httprepl-191466073.md](httprepl-191466073.md) | [httprepl-191466073.yaml](httprepl-191466073.yaml) |
 | ilmerge-67747274 | evidence_only | [ilmerge-67747274.md](ilmerge-67747274.md) | [ilmerge-67747274.yaml](ilmerge-67747274.yaml) |

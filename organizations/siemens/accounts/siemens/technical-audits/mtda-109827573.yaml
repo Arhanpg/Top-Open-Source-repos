@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:49:42+00:00'
+evidence_fingerprint: 002be3e5b867156b7b56099ffb84e058253c2758721487b3b510b53780105b11
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/mtda
+  repository_id: 109827573
+  url: https://github.com/siemens/mtda
+  description: Multi-Tenant Device Access
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T11:55:12Z'
+  stars: 45
+  readme_url: https://github.com/siemens/mtda/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 45a594d966922176d09a2f16225b4a865ed81657
+  manifest_paths:
+  - pyproject.toml
+  - setup.py
+  - docs/Makefile
+  source_files_inspected:
+  - mtda/server.py
+  - mtda/__init__.py
+  - mtda/__version__.py
+  - mtda/access.py
+  repository_tree:
+    status: captured
+    sha: 33715068900689c4dc0fa6a50d00ce97b381944c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Multi-Tenant Device Access (or MTDA for short) is a relatively small Python application acting as an
+    interface to a test device. It provides mechanisms to remotely turn the device on or off (assuming an IP/USB
+    power switch is available), write images to storages shared between the host and the device and swap them between
+    both (also requiring special hardware) or simply access its console (in most cases serial).
+  why_used: Multi-Tenant Device Access
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - JavaScript
+    - Shell
+    - BitBake
+    - CSS
+    - Makefile
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mtda/server.py, mtda/__init__.py,
+    mtda/__version__.py, mtda/access.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/mtda/blob/main/README.md
+  path: README.md
+  blob_sha: 45a594d966922176d09a2f16225b4a865ed81657
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: f578e329739c6644b00a14d5f875a59b83041bb5
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 9a69cb8d5a05f846c3c3ec8f0a6eead6ad7e0e74
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: b15218aeb1990f08194a35da192765dfc75a3c00
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1676233
+    HTML: 112397
+    JavaScript: 65071
+    Shell: 32924
+    BitBake: 17503
+    CSS: 7563
+    Makefile: 473
+    Go Template: 168
+- type: Git tree
+  status: captured
+  sha: 33715068900689c4dc0fa6a50d00ce97b381944c
+  truncated: false
+- type: source_file
+  path: mtda/server.py
+  blob_sha: b384e45deae59e3e71b7739705f5cd18d8a465af
+  retrieved: true
+- type: source_file
+  path: mtda/__init__.py
+  blob_sha: c907b634c87deaa1b150260e2ead059f6742580a
+  retrieved: true
+- type: source_file
+  path: mtda/__version__.py
+  blob_sha: 3dec78624f1845be35b995250ecb1296cd111443
+  retrieved: true
+- type: source_file
+  path: mtda/access.py
+  blob_sha: 2723b412fcf10f4d574b8ab4c69b5369caf8ec62
+  retrieved: true

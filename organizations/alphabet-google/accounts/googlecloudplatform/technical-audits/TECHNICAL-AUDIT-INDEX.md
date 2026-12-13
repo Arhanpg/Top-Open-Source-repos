@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-12T17:30:57+00:00
+Updated: 2026-12-13T09:13:42+00:00
 
 ## Status counts
 
-- evidence_only: 143
+- evidence_only: 154
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -129,6 +129,17 @@ Updated: 2026-12-12T17:30:57+00:00
 | appengine-php-extension-45057585 | evidence_only | [appengine-php-extension-45057585.md](appengine-php-extension-45057585.md) | [appengine-php-extension-45057585.yaml](appengine-php-extension-45057585.yaml) |
 | appengine-php-guestbook-19628771 | evidence_only | [appengine-php-guestbook-19628771.md](appengine-php-guestbook-19628771.md) | [appengine-php-guestbook-19628771.yaml](appengine-php-guestbook-19628771.yaml) |
 | appengine-php-sdk-37571179 | evidence_only | [appengine-php-sdk-37571179.md](appengine-php-sdk-37571179.md) | [appengine-php-sdk-37571179.yaml](appengine-php-sdk-37571179.yaml) |
+| appengine-pipelines-24478149 | evidence_only | [appengine-pipelines-24478149.md](appengine-pipelines-24478149.md) | [appengine-pipelines-24478149.yaml](appengine-pipelines-24478149.yaml) |
+| appengine-plugins-54120965 | evidence_only | [appengine-plugins-54120965.md](appengine-plugins-54120965.md) | [appengine-plugins-54120965.yaml](appengine-plugins-54120965.yaml) |
+| appengine-pullqueue-counter-27509467 | evidence_only | [appengine-pullqueue-counter-27509467.md](appengine-pullqueue-counter-27509467.md) | [appengine-pullqueue-counter-27509467.yaml](appengine-pullqueue-counter-27509467.yaml) |
+| appengine-python-blobstore-cors-upload-34811131 | evidence_only | [appengine-python-blobstore-cors-upload-34811131.md](appengine-python-blobstore-cors-upload-34811131.md) | [appengine-python-blobstore-cors-upload-34811131.yaml](appengine-python-blobstore-cors-upload-34811131.yaml) |
+| appengine-python-standard-327415728 | evidence_only | [appengine-python-standard-327415728.md](appengine-python-standard-327415728.md) | [appengine-python-standard-327415728.yaml](appengine-python-standard-327415728.yaml) |
+| appengine-python2-3-migration-280701309 | evidence_only | [appengine-python2-3-migration-280701309.md](appengine-python2-3-migration-280701309.md) | [appengine-python2-3-migration-280701309.yaml](appengine-python2-3-migration-280701309.yaml) |
+| appengine-ruby-58020219 | evidence_only | [appengine-ruby-58020219.md](appengine-ruby-58020219.md) | [appengine-ruby-58020219.yaml](appengine-ruby-58020219.yaml) |
+| appengine-scipy-zombie-apocalypse-python-11032780 | evidence_only | [appengine-scipy-zombie-apocalypse-python-11032780.md](appengine-scipy-zombie-apocalypse-python-11032780.md) | [appengine-scipy-zombie-apocalypse-python-11032780.yaml](appengine-scipy-zombie-apocalypse-python-11032780.yaml) |
+| appengine-search-python-java-7742887 | evidence_only | [appengine-search-python-java-7742887.md](appengine-search-python-java-7742887.md) | [appengine-search-python-java-7742887.yaml](appengine-search-python-java-7742887.yaml) |
+| appengine-sharded-counters-java-7635972 | evidence_only | [appengine-sharded-counters-java-7635972.md](appengine-sharded-counters-java-7635972.md) | [appengine-sharded-counters-java-7635972.yaml](appengine-sharded-counters-java-7635972.yaml) |
+| appengine-sharded-counters-java-maven-9182916 | evidence_only | [appengine-sharded-counters-java-maven-9182916.md](appengine-sharded-counters-java-maven-9182916.md) | [appengine-sharded-counters-java-maven-9182916.yaml](appengine-sharded-counters-java-maven-9182916.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |
 | bq-otel-exporter-1438789232 | evidence_only | [bq-otel-exporter-1438789232.md](bq-otel-exporter-1438789232.md) | [bq-otel-exporter-1438789232.yaml](bq-otel-exporter-1438789232.yaml) |

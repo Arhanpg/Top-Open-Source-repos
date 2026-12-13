@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:50:14+00:00'
+evidence_fingerprint: 404a2ff927dab7b6e714a39ca42e4193321d6a106562966a7f11779a39c6166a
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/emr-pmml-demo
+  repository_id: 93658598
+  url: https://github.com/amazon-archives/emr-pmml-demo
+  description: A demo on exporting PMML models from Spark applications and then importing into a lambda function.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-30T20:20:17Z'
+  stars: 9
+  readme_url: https://github.com/amazon-archives/emr-pmml-demo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6ecf3ba5ffa63b48acacf76366ec9e998f1d399e
+  manifest_paths:
+  - jpmml-demo-lambda/pom.xml
+  source_files_inspected:
+  - jpmml-demo-lambda/src/main/java/com/aws/jpmml/demo/IrisDataRequest.java
+  - jpmml-demo-lambda/src/main/java/com/aws/jpmml/demo/IrisDataResponse.java
+  - jpmml-demo-lambda/src/main/java/com/aws/jpmml/demo/JpmmlPredictor.java
+  - SparkMLTest/src/main/scala/com/aws/sparkml/sample/Main.scala
+  repository_tree:
+    status: captured
+    sha: 8cc62ac071085a2b7ef9028b522632f60651625e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A demo on exporting PMML models from Spark applications and then importing into a lambda function.
+  why_used: A demo on exporting PMML models from Spark applications and then importing into a lambda function.
+  core_features: []
+  technology_stack:
+    languages:
+    - XSLT
+    - Java
+    - CSS
+    - Scala
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-java-sdk
+    - aws-lambda-java-core
+    - commons-io
+    - commons-logging
+    - joda-time
+    - jpmml-demo-lambda
+    - junit
+    - maven-shade-plugin
+    - pmml-evaluator
+    - pmml-model
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: jpmml-demo-lambda/src/main/java/com/aws/jpmml/demo/IrisDataRequest.java,
+    jpmml-demo-lambda/src/main/java/com/aws/jpmml/demo/IrisDataResponse.java, jpmml-demo-lambda/src/main/java/com/aws/jpmml/demo/JpmmlPredictor.java,
+    SparkMLTest/src/main/scala/com/aws/sparkml/sample/Main.scala'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/emr-pmml-demo/blob/master/README.md
+  path: README.md
+  blob_sha: 6ecf3ba5ffa63b48acacf76366ec9e998f1d399e
+  retrieved: true
+- type: manifest
+  path: jpmml-demo-lambda/pom.xml
+  blob_sha: 7923f372806b0aae20922880a6dd3f0b8351e43b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    XSLT: 20993
+    Java: 11044
+    CSS: 4371
+    Scala: 1504
+- type: Git tree
+  status: captured
+  sha: 8cc62ac071085a2b7ef9028b522632f60651625e
+  truncated: false
+- type: source_file
+  path: jpmml-demo-lambda/src/main/java/com/aws/jpmml/demo/IrisDataRequest.java
+  blob_sha: f71b543c721d8580c21092b8de402b78a6b13a99
+  retrieved: true
+- type: source_file
+  path: jpmml-demo-lambda/src/main/java/com/aws/jpmml/demo/IrisDataResponse.java
+  blob_sha: c47a2d7cc459b0bad527d528d69d690ee8d1ed22
+  retrieved: true
+- type: source_file
+  path: jpmml-demo-lambda/src/main/java/com/aws/jpmml/demo/JpmmlPredictor.java
+  blob_sha: 67e9dae3d4921655750485d04769447608e9eba9
+  retrieved: true
+- type: source_file
+  path: SparkMLTest/src/main/scala/com/aws/sparkml/sample/Main.scala
+  blob_sha: e48972c39229ff24371a3710ea322cf7d896fb85
+  retrieved: true

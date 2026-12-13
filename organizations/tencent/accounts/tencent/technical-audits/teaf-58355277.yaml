@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:55:06+00:00'
+evidence_fingerprint: adaaa3d25fe26516a3a93a2de3b478a907b1860925e370a79face3a1e502d070
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Teaf
+  repository_id: 58355277
+  url: https://github.com/Tencent/Teaf
+  description: Tencent Easy ACE Framework，基于ACE的高性能服务框架，有完善的监控统计，数据库访问等功能
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2019-02-14T02:23:48Z'
+  stars: 367
+  readme_url: https://github.com/Tencent/Teaf/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9948fbd6f5c4ccffd5ca22c44caa91a83ea9e51d
+  manifest_paths:
+  - trunk/teaf(isgw)/client/makefile
+  - trunk/teaf(isgw)/easyace/makefile
+  - trunk/teaf(isgw)/svr/makefile
+  source_files_inspected:
+  - trunk/teaf(isgw)/bin/keeper.sh
+  - trunk/teaf(isgw)/bin/start.sh
+  - trunk/teaf(isgw)/client/client.cpp
+  - trunk/teaf(isgw)/client/conn.php
+  repository_tree:
+    status: captured
+    sha: bb7d71c2404f1e959fe6d98c39740dff2ded81ea
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Tencent Easy ACE Framework, ACE-based high-performance lightweight service framework, single-process
+    multi-threading model, support multiple network IO models such as select/epoll, support tcp and udp protocols,
+    support binary (pb, etc.) and text format ( Json et al., easy to understand), is easier to maintain and lighter
+    than the framework of a multi-process model. The business side only needs to develop its own logical processing
+    to achieve a high-performance business back-end server. It has been matured in most platform products of Tencent
+    Entertainment (IEG), such as idip, game life, heart, help, new terminal game center aj, cross, etc. The company's
+    other BG also has many products in use.
+  why_used: Tencent Easy ACE Framework，基于ACE的高性能服务框架，有完善的监控统计，数据库访问等功能
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Shell
+    - Makefile
+    - PHP
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: trunk/teaf(isgw)/bin/keeper.sh,
+    trunk/teaf(isgw)/bin/start.sh, trunk/teaf(isgw)/client/client.cpp, trunk/teaf(isgw)/client/conn.php'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Teaf/blob/master/README.md
+  path: README.md
+  blob_sha: 9948fbd6f5c4ccffd5ca22c44caa91a83ea9e51d
+  retrieved: true
+- type: manifest
+  path: trunk/teaf(isgw)/client/makefile
+  blob_sha: c3df860ca07606bda90f68ca76ae0cfd7f3c7261
+  retrieved: true
+- type: manifest
+  path: trunk/teaf(isgw)/easyace/makefile
+  blob_sha: 50996df34645e7bd1c38379b6490f4e0f23c0eec
+  retrieved: true
+- type: manifest
+  path: trunk/teaf(isgw)/svr/makefile
+  blob_sha: 06ddaf4677b6496fe9e8b2495ab5f49d7ce6528e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 511129
+    C: 14745
+    Shell: 3491
+    Makefile: 3338
+    PHP: 654
+- type: Git tree
+  status: captured
+  sha: bb7d71c2404f1e959fe6d98c39740dff2ded81ea
+  truncated: false
+- type: source_file
+  path: trunk/teaf(isgw)/bin/keeper.sh
+  blob_sha: 538b4a6e95b543769d392f6ce896452fc4bfa340
+  retrieved: true
+- type: source_file
+  path: trunk/teaf(isgw)/bin/start.sh
+  blob_sha: 0dfcd3c6b8771a87c56fd4c3bb24b7cf98962f9a
+  retrieved: true
+- type: source_file
+  path: trunk/teaf(isgw)/client/client.cpp
+  blob_sha: 018dd3602a00588388ae3d60d2cfd3044dc9a5ed
+  retrieved: true
+- type: source_file
+  path: trunk/teaf(isgw)/client/conn.php
+  blob_sha: e39fd7e6286be90e1e7a11493e160985054e9fa6
+  retrieved: true

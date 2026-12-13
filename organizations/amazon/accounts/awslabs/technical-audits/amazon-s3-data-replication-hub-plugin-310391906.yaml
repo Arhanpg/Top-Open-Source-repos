@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:12:03+00:00'
+evidence_fingerprint: 1c5b9bf7a633c602ffa0dbf3363236a39178fe0bffec2614cc77132f337e27c0
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-s3-data-replication-hub-plugin
+  repository_id: 310391906
+  url: https://github.com/awslabs/amazon-s3-data-replication-hub-plugin
+  description: The Amazon S3 Transfer Plugin for Data Transfer Hub(https://github.com/awslabs/data-transfer-hub).
+    Transfer objects from S3(in other partition), Alibaba Cloud OSS, Tencent COS, Qiniu Kodo into Amazon S3.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-29T19:37:14Z'
+  stars: 46
+  readme_url: https://github.com/awslabs/amazon-s3-data-replication-hub-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6522b4d17f9528599d2e0aae7aa2f373b656c1ea
+  manifest_paths:
+  - source/package.json
+  - deployment/cdk-solution-helper/package.json
+  source_files_inspected:
+  - deployment/cdk-solution-helper/index.js
+  - source/lib/common-resources.ts
+  - source/lib/dashboard-stack.ts
+  - source/lib/ec2-finder-stack.ts
+  repository_tree:
+    status: captured
+    sha: be65db57e44c2d6adb6792c9eaf21286a2247e38
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 中文
+  why_used: The Amazon S3 Transfer Plugin for Data Transfer Hub(https://github.com/awslabs/data-transfer-hub). Transfer
+    objects from S3(in other partition), Alibaba Cloud OSS, Tencent COS, Qiniu Kodo into Amazon S3.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - cdk-nag
+    - constructs
+    - fs
+    - hosted-git-info
+    - jest
+    - path-parse
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deployment/cdk-solution-helper/index.js,
+    source/lib/common-resources.ts, source/lib/dashboard-stack.ts, source/lib/ec2-finder-stack.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Known Issues: In this new V2 release (v2.x.x), we are expecting below known issues:'
+  - 'Known Issues: - Google GCS is no longer supported (you may contact us)'
+  - 'Known Issues: If you found any other issues, please raise one in Github Issue, we will work on the fix accordingly.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-s3-data-replication-hub-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: 6522b4d17f9528599d2e0aae7aa2f373b656c1ea
+  retrieved: true
+- type: manifest
+  path: source/package.json
+  blob_sha: 0bac182c41b3a9a0e98b5c547dbe42687a433364
+  retrieved: true
+- type: manifest
+  path: deployment/cdk-solution-helper/package.json
+  blob_sha: 89fac67ae16c456717c0bd454c8e87f043f7248d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 62699
+    Shell: 13372
+    Python: 11554
+    JavaScript: 5714
+- type: Git tree
+  status: captured
+  sha: be65db57e44c2d6adb6792c9eaf21286a2247e38
+  truncated: false
+- type: source_file
+  path: deployment/cdk-solution-helper/index.js
+  blob_sha: c7aaff61b411311c2ef35c789b29336c3512d937
+  retrieved: true
+- type: source_file
+  path: source/lib/common-resources.ts
+  blob_sha: a9df52d766c3c70ee8c48db19e21034151be0092
+  retrieved: true
+- type: source_file
+  path: source/lib/dashboard-stack.ts
+  blob_sha: 73617d737de354b3de3603e63e3abd15d32d42a8
+  retrieved: true
+- type: source_file
+  path: source/lib/ec2-finder-stack.ts
+  blob_sha: 3890f63df7ff26c6bb91de087882636262008cdc
+  retrieved: true

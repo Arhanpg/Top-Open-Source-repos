@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:06:50+00:00'
+evidence_fingerprint: 55076c9ffe204a9e586a8fc421c341a17f917768b085fe6eb5abda434ecf2be5
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-redshift-monitoring
+  repository_id: 55432639
+  url: https://github.com/awslabs/amazon-redshift-monitoring
+  description: Amazon Redshift Advanced Monitoring
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-28T03:09:07Z'
+  stars: 262
+  readme_url: https://github.com/awslabs/amazon-redshift-monitoring/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 95032457db1ba870c256786419a1b38040513e63
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - build.sh
+  - deploy.sh
+  - lambda_function.py
+  - redshift-monitoring-cli.py
+  repository_tree:
+    status: captured
+    sha: aab36087cd5f409b23b1ebe90dff9019ec961d3d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Redshift is a fast, fully managed, petabyte-scale data warehouse solution that uses columnar storage
+    to minimise IO, provides high data compression rates, and offers fast performance. This GitHub project provides
+    an advance monitoring system for Amazon Redshift that is completely serverless, based on AWS Lambda and Amazon
+    CloudWatch. A serverless Lambda function runs on a schedule, connects to the configured Redshift cluster, and
+    generates CloudWatch custom alarms for common possible issues.
+  why_used: Amazon Redshift Advanced Monitoring
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - pg8000
+    - pgpasslib
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build.sh, deploy.sh,
+    lambda_function.py, redshift-monitoring-cli.py'
+  setup_and_usage:
+  - 'Installation: This function can be automatically deployed using a Serverless Application Model (SAM) in CloudFormation.
+    Use the links below based on the specified region to walk through the CloudFormation deployment model.'
+  - 'Installation: You must supply parameters for your cluster name, endpoint address and port, master username
+    and the encrypted password, and the aggregation interval to be used by the monitoring scripts (default 1 hour).'
+  - 'Installation: The SAM stack will create:'
+  - 'Installation: * An IAM Role called LambdaRedshiftMonitoringRole'
+  - 'Installation: * This IAM Role will have a single linked IAM Policy called LambdaRedshiftMonitoringPolicy that
+    can:'
+  - 'Installation: * Decrypt the KMS Key used to encrypt the cluster password (kms::Decrypt)'
+  - 'Installation: * Emit CloudWatch metrics (cloudwatch::PutMetricData)'
+  - 'Installation: |Region | VPC Template | Non-VPC Template |'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-redshift-monitoring/blob/master/README.md
+  path: README.md
+  blob_sha: 95032457db1ba870c256786419a1b38040513e63
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 13c4c493ad253f059cdf8dbe7f34cd2c91388d44
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 16314
+    Shell: 1636
+- type: Git tree
+  status: captured
+  sha: aab36087cd5f409b23b1ebe90dff9019ec961d3d
+  truncated: false
+- type: source_file
+  path: build.sh
+  blob_sha: 05466ca033aba650e48680554cb5499fc4588a46
+  retrieved: true
+- type: source_file
+  path: deploy.sh
+  blob_sha: b1bd521d785ff8750d7b528e2e31f0a13068762c
+  retrieved: true
+- type: source_file
+  path: lambda_function.py
+  blob_sha: b3e632286f545482b8d1e97921ac7ba868bc7308
+  retrieved: true
+- type: source_file
+  path: redshift-monitoring-cli.py
+  blob_sha: 4d53bcb858ff57e4e831b287761c7c85a90a7253
+  retrieved: true

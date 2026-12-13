@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:58:10+00:00'
+evidence_fingerprint: 92de1d2ee9ac522e742cad4aaf6fdfebe90c2ad6c80ef403fb4b84930bb66ee9
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/flowgger-hold
+  repository_id: 196656144
+  url: https://github.com/amazon-archives/flowgger-hold
+  description: A fast data collector in Rust
+  default_branch: master
+  license_spdx: BSD-2-Clause
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2019-09-11T14:05:18Z'
+  stars: 5
+  readme_url: https://github.com/amazon-archives/flowgger-hold/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d3576638514cec8af67548ddb0b9834f67fa69fc
+  manifest_paths:
+  - Cargo.toml
+  - docker/Dockerfile
+  source_files_inspected:
+  - src/flowgger/decoder/mod.rs
+  - src/flowgger/encoder/mod.rs
+  - src/flowgger/input/file/mod.rs
+  - src/flowgger/input/mod.rs
+  repository_tree:
+    status: captured
+    sha: 41d8133c69c3ee8cd72141f5f4e57a25cb1ecb66
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Flowgger is a fast, simple and lightweight data collector written in Rust.
+  why_used: A fast data collector in Rust
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Shell
+    - Dockerfile
+    - PowerShell
+    - Cap'n Proto
+    frameworks_and_libraries: []
+    dependencies:
+    - capnp
+    - capnpc
+    - chrono
+    - clap
+    - coio
+    - flate2
+    - glob
+    - kafka
+    - log
+    - notify
+    - openssl
+    - rand
+    - redis
+    - serde
+    - serde_json
+    - tempdir
+    - toml
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/flowgger/decoder/mod.rs,
+    src/flowgger/encoder/mod.rs, src/flowgger/input/file/mod.rs, src/flowgger/input/mod.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/flowgger-hold/blob/master/README.md
+  path: README.md
+  blob_sha: d3576638514cec8af67548ddb0b9834f67fa69fc
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: a74ed34b0b10af8e87d3ea5da141b391ce7b4324
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 8bd82e8540a65e4ee5cc7c6a40886531ec0da466
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 227803
+    Shell: 2071
+    Dockerfile: 1759
+    PowerShell: 579
+    Cap'n Proto: 562
+- type: Git tree
+  status: captured
+  sha: 41d8133c69c3ee8cd72141f5f4e57a25cb1ecb66
+  truncated: false
+- type: source_file
+  path: src/flowgger/decoder/mod.rs
+  blob_sha: 1963cdbfcb0630ca3009457742be553064e5fac8
+  retrieved: true
+- type: source_file
+  path: src/flowgger/encoder/mod.rs
+  blob_sha: 628ef6b9d36617160a7c53cb4379cb624b7aee8d
+  retrieved: true
+- type: source_file
+  path: src/flowgger/input/file/mod.rs
+  blob_sha: 8df5fc2486bb4360b3a152fc24f1a074de0439c4
+  retrieved: true
+- type: source_file
+  path: src/flowgger/input/mod.rs
+  blob_sha: 250a9e9244dc00c30cc7a45add6a26edcff281ea
+  retrieved: true

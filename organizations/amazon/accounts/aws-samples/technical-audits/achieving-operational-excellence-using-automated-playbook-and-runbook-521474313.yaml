@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:11:47+00:00'
+evidence_fingerprint: fe087310133fdb0e96ca67f326d1c1934b514f00025b8d9d85d1c879b5987144
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/achieving-operational-excellence-using-automated-playbook-and-runbook
+  repository_id: 521474313
+  url: https://github.com/aws-samples/achieving-operational-excellence-using-automated-playbook-and-runbook
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-11T04:07:49Z'
+  stars: 11
+  readme_url: https://github.com/aws-samples/achieving-operational-excellence-using-automated-playbook-and-runbook/blob/main/README.md
+  readme_path: README.md
+  readme_sha: edb65aec5a34d751cf010cddbb31e650ac40939b
+  manifest_paths:
+  - Code/src/Dockerfile
+  - Code/src/package.json
+  source_files_inspected:
+  - Code/src/app.js
+  - Code/scripts/build_application.sh
+  - Code/scripts/simulate_request.sh
+  - Code/scripts/teardown_resources.sh
+  repository_tree:
+    status: captured
+    sha: 669b4579b5730bcdbdbe2b3ed642a9ab0a96e1c0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ℹ️ You will run this lab in your own AWS account. Please follow directions at the end of the lab to remove
+    resources to avoid future costs.
+  why_used: ℹ️ You will run this lab in your own AWS account. Please follow directions at the end of the lab to
+    remove resources to avoid future costs.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk
+    - aws-xray-sdk
+    - body-parser
+    - express
+    - mysql
+    - zlib
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Code/src/app.js, Code/scripts/build_application.sh,
+    Code/scripts/simulate_request.sh, Code/scripts/teardown_resources.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/achieving-operational-excellence-using-automated-playbook-and-runbook/blob/main/README.md
+  path: README.md
+  blob_sha: edb65aec5a34d751cf010cddbb31e650ac40939b
+  retrieved: true
+- type: manifest
+  path: Code/src/Dockerfile
+  blob_sha: b9304d61fefea335b22daaefbf76955734c8a6bb
+  retrieved: true
+- type: manifest
+  path: Code/src/package.json
+  blob_sha: 8e5e5c523b14d4287c781a2b3b4fd03794a38fe7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 8733
+    Shell: 6503
+    Dockerfile: 450
+- type: Git tree
+  status: captured
+  sha: 669b4579b5730bcdbdbe2b3ed642a9ab0a96e1c0
+  truncated: false
+- type: source_file
+  path: Code/src/app.js
+  blob_sha: e982645dfce6a9066822b89f581aacdfffc9b5bf
+  retrieved: true
+- type: source_file
+  path: Code/scripts/build_application.sh
+  blob_sha: f3fa04f72cf6ace4a922365464c34eff7f38763c
+  retrieved: true
+- type: source_file
+  path: Code/scripts/simulate_request.sh
+  blob_sha: f050ecf767c7be692ed361434067b68237640a64
+  retrieved: true
+- type: source_file
+  path: Code/scripts/teardown_resources.sh
+  blob_sha: 0f0205df1cbd3958a5b8595c5ea2c0199715a0e6
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-12T17:30:59+00:00
+Updated: 2026-12-13T09:13:51+00:00
 
 ## Status counts
 
-- evidence_only: 185
+- evidence_only: 195
 - insufficient_evidence: 5
 
 ## Repository dossiers
@@ -201,3 +201,13 @@ Updated: 2026-12-12T17:30:59+00:00
 | terraform-aws-iam-identity-center-659412747 | evidence_only | [terraform-aws-iam-identity-center-659412747.md](terraform-aws-iam-identity-center-659412747.md) | [terraform-aws-iam-identity-center-659412747.yaml](terraform-aws-iam-identity-center-659412747.yaml) |
 | terraform-aws-ipam-433173172 | evidence_only | [terraform-aws-ipam-433173172.md](terraform-aws-ipam-433173172.md) | [terraform-aws-ipam-433173172.yaml](terraform-aws-ipam-433173172.yaml) |
 | terraform-aws-label-376222271 | evidence_only | [terraform-aws-label-376222271.md](terraform-aws-label-376222271.md) | [terraform-aws-label-376222271.yaml](terraform-aws-label-376222271.yaml) |
+| terraform-aws-lambda-layer-builder-932939334 | evidence_only | [terraform-aws-lambda-layer-builder-932939334.md](terraform-aws-lambda-layer-builder-932939334.md) | [terraform-aws-lambda-layer-builder-932939334.yaml](terraform-aws-lambda-layer-builder-932939334.yaml) |
+| terraform-aws-lambda-power-tuning-811934573 | evidence_only | [terraform-aws-lambda-power-tuning-811934573.md](terraform-aws-lambda-power-tuning-811934573.md) | [terraform-aws-lambda-power-tuning-811934573.yaml](terraform-aws-lambda-power-tuning-811934573.yaml) |
+| terraform-aws-mendix-private-cloud-568960592 | evidence_only | [terraform-aws-mendix-private-cloud-568960592.md](terraform-aws-mendix-private-cloud-568960592.md) | [terraform-aws-mendix-private-cloud-568960592.yaml](terraform-aws-mendix-private-cloud-568960592.yaml) |
+| terraform-aws-mwaa-500884744 | evidence_only | [terraform-aws-mwaa-500884744.md](terraform-aws-mwaa-500884744.md) | [terraform-aws-mwaa-500884744.yaml](terraform-aws-mwaa-500884744.yaml) |
+| terraform-aws-network-hubandspoke-456516355 | evidence_only | [terraform-aws-network-hubandspoke-456516355.md](terraform-aws-network-hubandspoke-456516355.md) | [terraform-aws-network-hubandspoke-456516355.yaml](terraform-aws-network-hubandspoke-456516355.yaml) |
+| terraform-aws-networkfirewall-509513290 | evidence_only | [terraform-aws-networkfirewall-509513290.md](terraform-aws-networkfirewall-509513290.md) | [terraform-aws-networkfirewall-509513290.yaml](terraform-aws-networkfirewall-509513290.yaml) |
+| terraform-aws-opensearch-serverless-932940642 | evidence_only | [terraform-aws-opensearch-serverless-932940642.md](terraform-aws-opensearch-serverless-932940642.md) | [terraform-aws-opensearch-serverless-932940642.yaml](terraform-aws-opensearch-serverless-932940642.yaml) |
+| terraform-aws-paloalto-vmseries-494465608 | evidence_only | [terraform-aws-paloalto-vmseries-494465608.md](terraform-aws-paloalto-vmseries-494465608.md) | [terraform-aws-paloalto-vmseries-494465608.yaml](terraform-aws-paloalto-vmseries-494465608.yaml) |
+| terraform-aws-permission-sets-802281020 | evidence_only | [terraform-aws-permission-sets-802281020.md](terraform-aws-permission-sets-802281020.md) | [terraform-aws-permission-sets-802281020.yaml](terraform-aws-permission-sets-802281020.yaml) |
+| terraform-aws-polygon-technology-edge-478186123 | evidence_only | [terraform-aws-polygon-technology-edge-478186123.md](terraform-aws-polygon-technology-edge-478186123.md) | [terraform-aws-polygon-technology-edge-478186123.yaml](terraform-aws-polygon-technology-edge-478186123.yaml) |

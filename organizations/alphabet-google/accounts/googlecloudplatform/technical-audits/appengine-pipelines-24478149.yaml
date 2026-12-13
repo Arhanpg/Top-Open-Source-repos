@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:47:26+00:00'
+evidence_fingerprint: 0ef106dc052661965b2ff8fb816e02ba853e955707034b14865e5d9e51e02730
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-pipelines
+  repository_id: 24478149
+  url: https://github.com/GoogleCloudPlatform/appengine-pipelines
+  description: makeViewerUrl
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-20T15:14:44Z'
+  stars: 92
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-pipelines/blob/master/README
+  readme_path: README
+  readme_sha: c7bd9b7f1e578459e871a90bcdc1e0c7c125cb10
+  manifest_paths:
+  - java/pom.xml
+  - python/src/requirements.txt
+  - python/src/setup.py
+  source_files_inspected:
+  - python/demo/main.py
+  - java/example/src/com/google/appengine/tools/pipeline/demo/GCDExample.java
+  - java/example/src/com/google/appengine/tools/pipeline/demo/LetterCountExample.java
+  - java/example/src/com/google/appengine/tools/pipeline/demo/UserGuideExamples.java
+  repository_tree:
+    status: captured
+    sha: c693a74984ab0b5607de574707a017102b2eb744
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Google App Engine Pipeline API ===========================
+  why_used: makeViewerUrl
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    - JavaScript
+    - CSS
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - GoogleAppEngineCloudStorageClient
+    - appengine-api-1.0-sdk
+    - appengine-api-stubs
+    - appengine-gcs-client
+    - appengine-pipeline
+    - appengine-testing
+    - build-helper-maven-plugin
+    - guava
+    - json
+    - junit
+    - maven-compiler-plugin
+    - maven-jar-plugin
+    - maven-surefire-plugin
+    - mockito-all
+    - servlet-api
+    build_and_package_tools:
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: python/demo/main.py,
+    java/example/src/com/google/appengine/tools/pipeline/demo/GCDExample.java, java/example/src/com/google/appengine/tools/pipeline/demo/LetterCountExample.java,
+    java/example/src/com/google/appengine/tools/pipeline/demo/UserGuideExamples.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-pipelines/blob/master/README
+  path: README
+  blob_sha: c7bd9b7f1e578459e871a90bcdc1e0c7c125cb10
+  retrieved: true
+- type: manifest
+  path: java/pom.xml
+  blob_sha: ff62aad5768745184d518f7a333db28d4f61f5c2
+  retrieved: true
+- type: manifest
+  path: python/src/requirements.txt
+  blob_sha: 0e614cf5325ceb11c14122324a0feee3945ad6a7
+  retrieved: true
+- type: manifest
+  path: python/src/setup.py
+  blob_sha: 0b71fb2439c6776e775fbf67867415827781b76e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 486630
+    Python: 385753
+    JavaScript: 94522
+    CSS: 17858
+    HTML: 11788
+    Shell: 2398
+- type: Git tree
+  status: captured
+  sha: c693a74984ab0b5607de574707a017102b2eb744
+  truncated: false
+- type: source_file
+  path: python/demo/main.py
+  blob_sha: 198372d3f979773fc7b7104817cc3f3475fdcd83
+  retrieved: true
+- type: source_file
+  path: java/example/src/com/google/appengine/tools/pipeline/demo/GCDExample.java
+  blob_sha: 5a30ece4152a4fcb0e9bd1c7c6b39e7d2b1df801
+  retrieved: true
+- type: source_file
+  path: java/example/src/com/google/appengine/tools/pipeline/demo/LetterCountExample.java
+  blob_sha: 477da1bf6343f8487f466b5ea3937554ddc9cbe8
+  retrieved: true
+- type: source_file
+  path: java/example/src/com/google/appengine/tools/pipeline/demo/UserGuideExamples.java
+  blob_sha: 9ad9120738e8f01dd580019160cdc05aa02d557b
+  retrieved: true

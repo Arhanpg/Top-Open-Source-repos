@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:04:50+00:00'
+evidence_fingerprint: dabd4e8beff21d827fd6a85439855fece31a778f98725891a8ed824b6df66b81
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AirSim
+  repository_id: 81887991
+  url: https://github.com/microsoft/AirSim
+  description: Open source simulator for autonomous vehicles built on Unreal Engine / Unity, from Microsoft AI &
+    Research
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-15T16:17:06Z'
+  stars: 18661
+  readme_url: https://github.com/microsoft/AirSim/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 76924e833bb724fb06bb4a5cdf7a537fff120efc
+  manifest_paths:
+  - cmake/CMakeLists.txt
+  - GazeboDrone/CMakeLists.txt
+  - PythonClient/requirements.txt
+  - PythonClient/setup.py
+  - azure/app/requirements.txt
+  - azure/docker/Dockerfile
+  source_files_inspected:
+  - DroneShell/src/main.cpp
+  - GazeboDrone/src/main.cpp
+  - AirLibUnitTests/main.cpp
+  - DroneServer/main.cpp
+  repository_tree:
+    status: captured
+    sha: 9a60c08a65131a4f24085624ccd0ffa518363c77
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AirSim is a simulator for drones, cars and more, built on Unreal Engine (we now also have an experimental
+    Unity release). It is open-source, cross platform, and supports software-in-the-loop simulation with popular
+    flight controllers such as PX4 & ArduPilot and hardware-in-loop with PX4 for physically and visually realistic
+    simulations. It is developed as an Unreal plugin that can simply be dropped into any Unreal environment. Similarly,
+    we have an experimental release for a Unity plugin.
+  why_used: Open source simulator for autonomous vehicles built on Unreal Engine / Unity, from Microsoft AI & Research
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C#
+    - Python
+    - C
+    - CMake
+    - Shell
+    - Batchfile
+    - ShaderLab
+    - PowerShell
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - airsim
+    - msgpack-rpc-python
+    - numpy
+    - opencv-contrib-python
+    - pyaudio
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: DroneShell/src/main.cpp,
+    GazeboDrone/src/main.cpp, AirLibUnitTests/main.cpp, DroneServer/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AirSim/blob/main/README.md
+  path: README.md
+  blob_sha: 76924e833bb724fb06bb4a5cdf7a537fff120efc
+  retrieved: true
+- type: manifest
+  path: cmake/CMakeLists.txt
+  blob_sha: d5dbc29235db1ffffcb3e47ad4a5610b1e23c42a
+  retrieved: true
+- type: manifest
+  path: GazeboDrone/CMakeLists.txt
+  blob_sha: 815fa21ff2935bc30ceadc4a490b779e5b41ca8d
+  retrieved: true
+- type: manifest
+  path: PythonClient/requirements.txt
+  blob_sha: 1713d945ac793c0c17bda9095a2f636c4f9faf5b
+  retrieved: true
+- type: manifest
+  path: PythonClient/setup.py
+  blob_sha: c9d6aacdc86b76b22247cfefce11904cc51b5e7e
+  retrieved: true
+- type: manifest
+  path: azure/app/requirements.txt
+  blob_sha: ca180bf3ec38c4a363343cd177c98c9230d9996d
+  retrieved: true
+- type: manifest
+  path: azure/docker/Dockerfile
+  blob_sha: 27766f87f7c73abf48ab21c7c8f57ad73db490a6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 5112682
+    C#: 1082619
+    Python: 355153
+    C: 289471
+    CMake: 42013
+    Shell: 25229
+    Batchfile: 23418
+    ShaderLab: 9658
+    PowerShell: 2291
+    Dockerfile: 1706
+    Makefile: 580
+- type: Git tree
+  status: captured
+  sha: 9a60c08a65131a4f24085624ccd0ffa518363c77
+  truncated: false
+- type: source_file
+  path: DroneShell/src/main.cpp
+  blob_sha: f5b9614f44b07f2c1ab0a6b940053588a3382cc1
+  retrieved: true
+- type: source_file
+  path: GazeboDrone/src/main.cpp
+  blob_sha: 62a0465672caa051939c67b2907d1669747f45b8
+  retrieved: true
+- type: source_file
+  path: AirLibUnitTests/main.cpp
+  blob_sha: 578105030893c5b01c1b479b93149d440d22ecd7
+  retrieved: true
+- type: source_file
+  path: DroneServer/main.cpp
+  blob_sha: bf8dfb7742e2a809c2dd1c9208295b8e06b1956c
+  retrieved: true

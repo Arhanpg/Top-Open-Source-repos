@@ -1,0 +1,158 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:57:31+00:00'
+evidence_fingerprint: a6ff1f08bbe18e7127a284a3865b26ab2dfb68483675dfb243c705bc588d7205
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/fiori-tools-samples
+  repository_id: 295476346
+  url: https://github.com/SAP-samples/fiori-tools-samples
+  description: This project contains sample SAP Fiori elements applications built using SAP Fiori tools.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T20:52:28Z'
+  stars: 129
+  readme_url: https://github.com/SAP-samples/fiori-tools-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d6b2dc40d0a08dffca65e394fe9b6058a2a5a94f
+  manifest_paths:
+  - package.json
+  - docs-linter/package.json
+  - sample-fiori-gen-ext/package.json
+  - cap/cap-fiori-hybrid/package.json
+  - cap/cap-fiori-mta-standalone/package.json
+  - cap/cap-fiori-mta/package.json
+  source_files_inspected:
+  - sample-fiori-gen-ext/src/index.ts
+  - app-with-tutorials/cap/fiori-elements-incident-management/app/incidents/webapp/Component.js
+  - app-with-tutorials/cap/fiori-elements-incident-management/app/incidents/webapp/ext/controller/ProcessFlow.controller.js
+  - app-with-tutorials/cap/fiori-elements-incident-management/app/incidents/webapp/ext/fragment/CustomSectionGantt.js
+  repository_tree:
+    status: captured
+    sha: b38f327b0bc61d8b31609210c8bc5781cf497a70
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A collection of sample projects demonstrating SAP Fiori elements and SAP Fiori tools capabilities. These
+    samples are referenced in tutorials, blogs, and documentation to help developers learn and implement SAP Fiori
+    applications.
+  why_used: This project contains sample SAP Fiori elements applications built using SAP Fiori tools.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CAP CDS
+    - TypeScript
+    - Shell
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/sqlite'
+    - '@sap-devx/yeoman-ui-types'
+    - '@sap-ux/ui5-application-inquirer'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - '@sap/generator-fiori'
+    - '@sap/ux-specification'
+    - '@sap/xsenv'
+    - '@sap/xssec'
+    - '@types/yeoman-generator'
+    - chalk
+    - commander
+    - esbuild
+    - express
+    - glob
+    - hdb
+    - js-yaml
+    - mbt
+    - node-gyp
+    - passport
+    - remark
+    - remark-parse
+    - remark-stringify
+    - rimraf
+    - shelljs
+    - sqlite3
+    - typescript
+    - unified
+    - unist-util-visit
+    - yeoman-generator
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sample-fiori-gen-ext/src/index.ts,
+    app-with-tutorials/cap/fiori-elements-incident-management/app/incidents/webapp/Component.js, app-with-tutorials/cap/fiori-elements-incident-management/app/incidents/webapp/ext/controller/ProcessFlow.controller.js,
+    app-with-tutorials/cap/fiori-elements-incident-management/app/incidents/webapp/ext/fragment/CustomSectionGantt.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security Issues: See SECURITY.md for reporting security vulnerabilities.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/fiori-tools-samples/blob/main/README.md
+  path: README.md
+  blob_sha: d6b2dc40d0a08dffca65e394fe9b6058a2a5a94f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 5e9d1a986a349bb65986e3ed5e0144b7533bb9a1
+  retrieved: true
+- type: manifest
+  path: docs-linter/package.json
+  blob_sha: 552031bf217e6907011740ecc55dba33adc95079
+  retrieved: true
+- type: manifest
+  path: sample-fiori-gen-ext/package.json
+  blob_sha: db88eab8c3d5ec019a238047f203ec421dead04b
+  retrieved: true
+- type: manifest
+  path: cap/cap-fiori-hybrid/package.json
+  blob_sha: 5da6ae0603d7db6f8b3851abb17d12a2b6e22897
+  retrieved: true
+- type: manifest
+  path: cap/cap-fiori-mta-standalone/package.json
+  blob_sha: 65c780332d1974362724e2c567a6ddff30c58b7e
+  retrieved: true
+- type: manifest
+  path: cap/cap-fiori-mta/package.json
+  blob_sha: 73191de1d707ed5d2260290b36d3b9965db2096d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 364204
+    HTML: 59553
+    CAP CDS: 18243
+    TypeScript: 6094
+    Shell: 4605
+    CSS: 140
+- type: Git tree
+  status: captured
+  sha: b38f327b0bc61d8b31609210c8bc5781cf497a70
+  truncated: false
+- type: source_file
+  path: sample-fiori-gen-ext/src/index.ts
+  blob_sha: 40814292b00257e436f5e71e90bc0aac95e60d1f
+  retrieved: true
+- type: source_file
+  path: app-with-tutorials/cap/fiori-elements-incident-management/app/incidents/webapp/Component.js
+  blob_sha: ed8e44709d67f047153f808151b2df812d38b538
+  retrieved: true
+- type: source_file
+  path: app-with-tutorials/cap/fiori-elements-incident-management/app/incidents/webapp/ext/controller/ProcessFlow.controller.js
+  blob_sha: ccaf71e6c74320c754635f9f6c2c55c65b6bfb02
+  retrieved: true
+- type: source_file
+  path: app-with-tutorials/cap/fiori-elements-incident-management/app/incidents/webapp/ext/fragment/CustomSectionGantt.js
+  blob_sha: 1942c9af3ebc068ef358b0bb483fac83d26482fe
+  retrieved: true

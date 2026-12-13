@@ -1,0 +1,181 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:50:06+00:00'
+evidence_fingerprint: 00dc7f30ae62246f43d893bb96ee0f84796a73758fcd9c70a0ecfcd84687eedf
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-plugins
+  repository_id: 54120965
+  url: https://github.com/GoogleCloudPlatform/appengine-plugins
+  description: A client Java library to manage App Engine Java applications for any project that performs App Engine
+    Java application management. For example, the Maven, Gradle and Eclipse App Engine plugins, custom user tools,
+    etc.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T00:15:36Z'
+  stars: 48
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-plugins/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 56d48a3608e34aecc013b9418cbb1a7aa026490a
+  manifest_paths:
+  - pom.xml
+  - app-gradle-plugin/build.gradle.kts
+  - app-maven-plugin/pom.xml
+  - appengine-plugins-core/pom.xml
+  - app-gradle-plugin/src/integTest/resources/projects/appyaml-project/build.gradle
+  - app-gradle-plugin/src/integTest/resources/projects/sourcecontext-project/build.gradle
+  source_files_inspected:
+  - app-gradle-plugin/src/integTest/java/com/google/cloud/tools/gradle/appengine/AppEngineAppYamlPluginIntegrationTest.java
+  - app-gradle-plugin/src/integTest/java/com/google/cloud/tools/gradle/appengine/AppEngineStandardPluginIntegrationTest.java
+  - app-gradle-plugin/src/integTest/java/com/google/cloud/tools/gradle/appengine/AssertConnection.java
+  - app-gradle-plugin/src/integTest/java/com/google/cloud/tools/gradle/appengine/sourcecontext/SourceContextPluginIntegrationTest.java
+  repository_tree:
+    status: captured
+    sha: 1265599683130308cacb7ad0fa254d11c02fb045
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository hosts the Google App Engine Maven and Gradle plugins:'
+  why_used: A client Java library to manage App Engine Java applications for any project that performs App Engine
+    Java application management. For example, the Maven, Gradle and Eclipse App Engine plugins, custom user tools,
+    etc.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '*'
+    - JUnitParams
+    - appengine-maven-plugin
+    - appengine-plugins
+    - appengine-plugins-core
+    - artifactregistry-maven-wagon
+    - checkstyle
+    - commons-compress
+    - commons-io
+    - commons-lang3
+    - doxia-core
+    - doxia-sink-api
+    - doxia-site-renderer
+    - error_prone_annotations
+    - error_prone_core
+    - exec-maven-plugin
+    - fmt-maven-plugin
+    - google-java-format
+    - gson
+    - guava
+    - hamcrest-core
+    - hamcrest-library
+    - jacoco-maven-plugin
+    - javax.json
+    - jsr305
+    - junit
+    - lifecycle-mapping
+    - linkage-checker-enforcer-rules
+    - maven-bundle-plugin
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-core
+    - maven-deploy-plugin
+    - maven-enforcer-plugin
+    - maven-failsafe-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-plugin-annotations
+    - maven-plugin-api
+    - maven-plugin-plugin
+    - maven-pmd-plugin
+    - maven-reporting-impl
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - maven-verifier
+    - mockito-core
+    - nexus-staging-maven-plugin
+    - nullaway
+    - org.apache.felix.bundlerepository
+    - org.apache.felix.utils
+    - org.osgi.core
+    - plexus-container-default
+    - plexus-i18n
+    - snakeyaml
+    - spotbugs-maven-plugin
+    build_and_package_tools:
+    - Gradle build file
+    - Gradle Kotlin build file
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app-gradle-plugin/src/integTest/java/com/google/cloud/tools/gradle/appengine/AppEngineAppYamlPluginIntegrationTest.java,
+    app-gradle-plugin/src/integTest/java/com/google/cloud/tools/gradle/appengine/AppEngineStandardPluginIntegrationTest.java,
+    app-gradle-plugin/src/integTest/java/com/google/cloud/tools/gradle/appengine/AssertConnection.java, app-gradle-plugin/src/integTest/java/com/google/cloud/tools/gradle/appengine/sourcecontext/SourceContextPluginIntegrationTest.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-plugins/blob/main/README.md
+  path: README.md
+  blob_sha: 56d48a3608e34aecc013b9418cbb1a7aa026490a
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: dc272751d7185f04b968adafe762fa581db2b8c2
+  retrieved: true
+- type: manifest
+  path: app-gradle-plugin/build.gradle.kts
+  blob_sha: 7931e6687fd19249a6dc8e174d6202947eac9d4f
+  retrieved: true
+- type: manifest
+  path: app-maven-plugin/pom.xml
+  blob_sha: 9baa063db453f81f9e9dfc5465f332fb0f1379af
+  retrieved: true
+- type: manifest
+  path: appengine-plugins-core/pom.xml
+  blob_sha: d292423ef1e9d39ef96ffdd4610379f7326fdd61
+  retrieved: true
+- type: manifest
+  path: app-gradle-plugin/src/integTest/resources/projects/appyaml-project/build.gradle
+  blob_sha: af06eb0c0d6317eb7c8f73ed37f45c46eeb61f08
+  retrieved: true
+- type: manifest
+  path: app-gradle-plugin/src/integTest/resources/projects/sourcecontext-project/build.gradle
+  blob_sha: 2914799aa5b63168aa0b0ba60afb50dc725b34c5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1166403
+    Shell: 7144
+    Batchfile: 328
+- type: Git tree
+  status: captured
+  sha: 1265599683130308cacb7ad0fa254d11c02fb045
+  truncated: false
+- type: source_file
+  path: app-gradle-plugin/src/integTest/java/com/google/cloud/tools/gradle/appengine/AppEngineAppYamlPluginIntegrationTest.java
+  blob_sha: c0b719f34d2c397b73645a8f954e9c3a0612527f
+  retrieved: true
+- type: source_file
+  path: app-gradle-plugin/src/integTest/java/com/google/cloud/tools/gradle/appengine/AppEngineStandardPluginIntegrationTest.java
+  blob_sha: 532e330056839165ad627f6a7d794d6a603b04ed
+  retrieved: true
+- type: source_file
+  path: app-gradle-plugin/src/integTest/java/com/google/cloud/tools/gradle/appengine/AssertConnection.java
+  blob_sha: 4d39e93cd96fdd8bb5eb81dee0fa40a29d27f4f2
+  retrieved: true
+- type: source_file
+  path: app-gradle-plugin/src/integTest/java/com/google/cloud/tools/gradle/appengine/sourcecontext/SourceContextPluginIntegrationTest.java
+  blob_sha: 942166db14b26d06ec4166f421b1dd97198afe4a
+  retrieved: true

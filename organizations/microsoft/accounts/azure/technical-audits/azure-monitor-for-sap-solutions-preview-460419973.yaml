@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:59:22+00:00'
+evidence_fingerprint: b90a6569105870117aaa620fc1a7462190344bfc7a9e06366d3e7a27df73986f
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-Monitor-for-SAP-solutions-preview
+  repository_id: 460419973
+  url: https://github.com/Azure/Azure-Monitor-for-SAP-solutions-preview
+  description: Documentation for Azure Monitor for SAP solutions – preview.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-19T12:02:28Z'
+  stars: 7
+  readme_url: https://github.com/Azure/Azure-Monitor-for-SAP-solutions-preview/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5cd7cecfc87a7a3d4fe78421b6e04ba7d501b1b0
+  manifest_paths: []
+  source_files_inspected:
+  - Provider_Pre_Requisites/Prometheus_HA_Cluster_Pre_Requisites/install_ha_cluster_exporter.sh
+  - Provider_Pre_Requisites/Prometheus_OS_Pre_Requisites/install_node_exporter.sh
+  - Provider_Pre_Requisites/SAP_NetWeaver_Pre_Requisites/GenerateHostfileMappings/GenerateHostfileMappings.sh
+  - Provider_Pre_Requisites/SAP_NetWeaver_Pre_Requisites/Linux/UnprotectWebMethodsLinux.sh
+  repository_tree:
+    status: captured
+    sha: 1f7fb12ae1973ac3dc076ac07a6f95d51b1c3786
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> This repo has been populated by an initial template to help get you started. Please > make sure to
+    update the content to build a great experience for community-building.'
+  why_used: Documentation for Azure Monitor for SAP solutions – preview.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Provider_Pre_Requisites/Prometheus_HA_Cluster_Pre_Requisites/install_ha_cluster_exporter.sh,
+    Provider_Pre_Requisites/Prometheus_OS_Pre_Requisites/install_node_exporter.sh, Provider_Pre_Requisites/SAP_NetWeaver_Pre_Requisites/GenerateHostfileMappings/GenerateHostfileMappings.sh,
+    Provider_Pre_Requisites/SAP_NetWeaver_Pre_Requisites/Linux/UnprotectWebMethodsLinux.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-Monitor-for-SAP-solutions-preview/blob/main/README.md
+  path: README.md
+  blob_sha: 5cd7cecfc87a7a3d4fe78421b6e04ba7d501b1b0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 40681
+    Shell: 3754
+- type: Git tree
+  status: captured
+  sha: 1f7fb12ae1973ac3dc076ac07a6f95d51b1c3786
+  truncated: false
+- type: source_file
+  path: Provider_Pre_Requisites/Prometheus_HA_Cluster_Pre_Requisites/install_ha_cluster_exporter.sh
+  blob_sha: 2e6fd92a5f88ae57bb474f640aa5b88dd572d4c9
+  retrieved: true
+- type: source_file
+  path: Provider_Pre_Requisites/Prometheus_OS_Pre_Requisites/install_node_exporter.sh
+  blob_sha: edf243db30a1e21a3905c129cebf3333ecb75fa3
+  retrieved: true
+- type: source_file
+  path: Provider_Pre_Requisites/SAP_NetWeaver_Pre_Requisites/GenerateHostfileMappings/GenerateHostfileMappings.sh
+  blob_sha: d136d7fce47299a56844d85100c03dba2e689c9f
+  retrieved: true
+- type: source_file
+  path: Provider_Pre_Requisites/SAP_NetWeaver_Pre_Requisites/Linux/UnprotectWebMethodsLinux.sh
+  blob_sha: 123df4b6e871ef14ed23c08fa8b2c21fa91baf79
+  retrieved: true

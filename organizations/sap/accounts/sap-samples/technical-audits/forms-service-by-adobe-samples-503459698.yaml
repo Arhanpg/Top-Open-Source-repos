@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:02:42+00:00'
+evidence_fingerprint: 38ed494c40c5cafc3861b723bd5d11c5ff4c90c2d6a5e8adc111004691b59597
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/forms-service-by-adobe-samples
+  repository_id: 503459698
+  url: https://github.com/SAP-samples/forms-service-by-adobe-samples
+  description: Example projects to illustrate how the SAP Forms Service could be integrated into various projects
+    and platforms.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-28T15:26:45Z'
+  stars: 27
+  readme_url: https://github.com/SAP-samples/forms-service-by-adobe-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b274b39b6c728ca213954f738e935150d905c1bf
+  manifest_paths:
+  - package.json
+  - ui/cinema/package.json
+  source_files_inspected:
+  - ui/cinema/webapp/Component.ts
+  - ui/cinema/webapp/ext/control/SeatBooker.js
+  - ui/cinema/webapp/ext/fragment/BookingDialog.controller.ts
+  - ui/cinema/webapp/ext/main/Main.controller.ts
+  repository_tree:
+    status: captured
+    sha: a1af802f87168f47eada455e18de0bbc9f538b8c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Example projects to illustrate how the SAP Forms Service by Adobe could be integrated into various projects
+    and platforms. Overview:'
+  why_used: Example projects to illustrate how the SAP Forms Service could be integrated into various projects and
+    platforms.
+  core_features: []
+  technology_stack:
+    languages:
+    - ABAP
+    - TypeScript
+    - HTML
+    - JavaScript
+    - ABAP CDS
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/eslint-parser'
+    - '@mdit/plugin-footnote'
+    - '@sap-ux/eslint-plugin-fiori-tools'
+    - '@sap-ux/ui5-middleware-fe-mockserver'
+    - '@sap/ux-ui5-tooling'
+    - '@sapui5/types'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@ui5/cli'
+    - eslint
+    - eslint-plugin-fiori-custom
+    - rimraf
+    - typescript
+    - ui5-tooling-transpile
+    - vitepress
+    - vitepress-plugin-lightbox
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ui/cinema/webapp/Component.ts,
+    ui/cinema/webapp/ext/control/SeatBooker.js, ui/cinema/webapp/ext/fragment/BookingDialog.controller.ts, ui/cinema/webapp/ext/main/Main.controller.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/forms-service-by-adobe-samples/blob/main/README.md
+  path: README.md
+  blob_sha: b274b39b6c728ca213954f738e935150d905c1bf
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 4255a21561575e0788ef2df7a4ce36cefba76baa
+  retrieved: true
+- type: manifest
+  path: ui/cinema/package.json
+  blob_sha: 8052d904227b624f99ab55d805d65b6ac0ce3d8a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    ABAP: 226553
+    TypeScript: 15812
+    HTML: 10100
+    JavaScript: 4863
+    ABAP CDS: 3071
+    CSS: 45
+- type: Git tree
+  status: captured
+  sha: a1af802f87168f47eada455e18de0bbc9f538b8c
+  truncated: false
+- type: source_file
+  path: ui/cinema/webapp/Component.ts
+  blob_sha: c9547d0e1a678741a1e6aa38a773debcbdeb834f
+  retrieved: true
+- type: source_file
+  path: ui/cinema/webapp/ext/control/SeatBooker.js
+  blob_sha: 428d00c498391ddf24a6a6bff5a460bd19814dfb
+  retrieved: true
+- type: source_file
+  path: ui/cinema/webapp/ext/fragment/BookingDialog.controller.ts
+  blob_sha: e19b368cad334aa9da367d6eb3d0eedb70c06b92
+  retrieved: true
+- type: source_file
+  path: ui/cinema/webapp/ext/main/Main.controller.ts
+  blob_sha: 0892928c2449eed9d4c2906096f30df972ed6806
+  retrieved: true

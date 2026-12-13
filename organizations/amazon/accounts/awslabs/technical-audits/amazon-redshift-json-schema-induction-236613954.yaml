@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:04:10+00:00'
+evidence_fingerprint: f61bf6a33d7257544e590f53d6703b4c7cb8af44b71f842074ee9c02bb8b63e9
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-redshift-json-schema-induction
+  repository_id: 236613954
+  url: https://github.com/awslabs/amazon-redshift-json-schema-induction
+  description: A tool to learn JSON schema from collection of documents and generate Create table statement for
+    Redshift
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-12T02:14:48Z'
+  stars: 22
+  readme_url: https://github.com/awslabs/amazon-redshift-json-schema-induction/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d619d05874e163bec1fdf401364dab0cedbf9ca4
+  manifest_paths:
+  - pom.xml
+  - schema-induction/pom.xml
+  source_files_inspected:
+  - schema-induction/src/main/java/aws/json/schema/induction/Cli.java
+  - schema-induction/src/main/java/aws/json/schema/induction/JsonPathsReader.java
+  - schema-induction/src/main/java/aws/json/schema/induction/JsonSchemaGenerator.java
+  - schema-induction/src/main/java/aws/json/schema/induction/JsonStructureBuilder.java
+  repository_tree:
+    status: captured
+    sha: 653a38d244ca1b23cad6d43a2c1e39c7ba4d693a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This library provide an API and Cli utility to perform schema induction on JSON data. In addition , it
+    can generate DDL for Redshift external tables to allow user to perform PartiQL queries over the data in the
+    table. Last , the library can generate a json tree to represent the learned schema of the data and annotate
+    it with types from the formal schema of the data (if one exists)
+  why_used: A tool to learn JSON schema from collection of documents and generate Create table statement for Redshift
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-java-sdk
+    - aws.json-schema-induction
+    - commons-io
+    - commons-lang3
+    - gson
+    - jackson-databind
+    - json-schema-validator
+    - junit-jupiter
+    - maven-compiler-plugin
+    - maven-deploy-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - picocli
+    - picocli-codegen
+    - play-json_2.13
+    - schema-induction
+    - slf4j-api
+    - slf4j-log4j12
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: schema-induction/src/main/java/aws/json/schema/induction/Cli.java,
+    schema-induction/src/main/java/aws/json/schema/induction/JsonPathsReader.java, schema-induction/src/main/java/aws/json/schema/induction/JsonSchemaGenerator.java,
+    schema-induction/src/main/java/aws/json/schema/induction/JsonStructureBuilder.java'
+  setup_and_usage:
+  - 'CLI Usage: java -jar aws-json-schema-induction.jar'
+  - 'CLI Usage: [-ah] [-c= ] [-d= ] -i='
+  - 'CLI Usage: [-l= ] [-r= ] [-root= ]'
+  - 'CLI Usage: -a, --array is the document a json array'
+  - 'CLI Usage: -c, --cred= which type of s3 credentials to use (ec2|profile)'
+  - 'CLI Usage: -d, --ddl= An output ddl file for Redshift'
+  - 'CLI Usage: -h, --help display a help message'
+  - 'CLI Usage: -i, --input= An input json file path.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-redshift-json-schema-induction/blob/master/README.md
+  path: README.md
+  blob_sha: d619d05874e163bec1fdf401364dab0cedbf9ca4
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 0c94022d237e2c9d3729cf067fbaefa95633cb7b
+  retrieved: true
+- type: manifest
+  path: schema-induction/pom.xml
+  blob_sha: a236a31ea55be82f2e2d8f79bca9465b51697179
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 80742
+    Java: 29272
+    Shell: 307
+- type: Git tree
+  status: captured
+  sha: 653a38d244ca1b23cad6d43a2c1e39c7ba4d693a
+  truncated: false
+- type: source_file
+  path: schema-induction/src/main/java/aws/json/schema/induction/Cli.java
+  blob_sha: b6c44b6e1391dc8cb09109676228d26c488d418e
+  retrieved: true
+- type: source_file
+  path: schema-induction/src/main/java/aws/json/schema/induction/JsonPathsReader.java
+  blob_sha: eb070e6dfdac3b6c9036eef995e22c375e31d4ee
+  retrieved: true
+- type: source_file
+  path: schema-induction/src/main/java/aws/json/schema/induction/JsonSchemaGenerator.java
+  blob_sha: 4819e361e106e5f4c255d9ebddb22db1d1d9c9a1
+  retrieved: true
+- type: source_file
+  path: schema-induction/src/main/java/aws/json/schema/induction/JsonStructureBuilder.java
+  blob_sha: af0bc274d29e21c281b1a15cd36b6a0cc64f19d8
+  retrieved: true

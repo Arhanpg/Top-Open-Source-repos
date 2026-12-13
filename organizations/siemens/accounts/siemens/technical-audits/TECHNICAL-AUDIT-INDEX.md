@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-12T17:31:03+00:00
+Updated: 2026-12-13T09:13:45+00:00
 
 ## Status counts
 
-- evidence_only: 132
+- evidence_only: 142
 - insufficient_evidence: 2
 - manual_reviewed: 2
 
@@ -139,9 +139,19 @@ Updated: 2026-12-12T17:31:03+00:00
 | mongoose-5764706 | evidence_only | [mongoose-5764706.md](mongoose-5764706.md) | [mongoose-5764706.yaml](mongoose-5764706.yaml) |
 | mraa-92581196 | evidence_only | [mraa-92581196.md](mraa-92581196.md) | [mraa-92581196.yaml](mraa-92581196.yaml) |
 | ms-rest-js-229085681 | evidence_only | [ms-rest-js-229085681.md](ms-rest-js-229085681.md) | [ms-rest-js-229085681.yaml](ms-rest-js-229085681.yaml) |
+| mtda-109827573 | evidence_only | [mtda-109827573.md](mtda-109827573.md) | [mtda-109827573.yaml](mtda-109827573.yaml) |
 | netarchtest-236915772 | evidence_only | [netarchtest-236915772.md](netarchtest-236915772.md) | [netarchtest-236915772.yaml](netarchtest-236915772.yaml) |
+| ngx-datatable-379906952 | evidence_only | [ngx-datatable-379906952.md](ngx-datatable-379906952.md) | [ngx-datatable-379906952.yaml](ngx-datatable-379906952.yaml) |
+| ngx-datatable-snapshots-900730435 | evidence_only | [ngx-datatable-snapshots-900730435.md](ngx-datatable-snapshots-900730435.md) | [ngx-datatable-snapshots-900730435.yaml](ngx-datatable-snapshots-900730435.yaml) |
+| oauth2-proxy-313250569 | evidence_only | [oauth2-proxy-313250569.md](oauth2-proxy-313250569.md) | [oauth2-proxy-313250569.yaml](oauth2-proxy-313250569.yaml) |
+| oclint-75730882 | evidence_only | [oclint-75730882.md](oclint-75730882.md) | [oclint-75730882.yaml](oclint-75730882.yaml) |
+| omniproperties-16412336 | evidence_only | [omniproperties-16412336.md](omniproperties-16412336.md) | [omniproperties-16412336.yaml](omniproperties-16412336.yaml) |
+| onpremise-317633235 | evidence_only | [onpremise-317633235.md](onpremise-317633235.md) | [onpremise-317633235.yaml](onpremise-317633235.yaml) |
 | ooasp-515188934 | evidence_only | [ooasp-515188934.md](ooasp-515188934.md) | [ooasp-515188934.yaml](ooasp-515188934.yaml) |
 | oocsp-59981547 | evidence_only | [oocsp-59981547.md](oocsp-59981547.md) | [oocsp-59981547.yaml](oocsp-59981547.yaml) |
+| opc-ua-pubsub-dotnet-317521742 | evidence_only | [opc-ua-pubsub-dotnet-317521742.md](opc-ua-pubsub-dotnet-317521742.md) | [opc-ua-pubsub-dotnet-317521742.yaml](opc-ua-pubsub-dotnet-317521742.yaml) |
+| openembedded-core-21092969 | evidence_only | [openembedded-core-21092969.md](openembedded-core-21092969.md) | [openembedded-core-21092969.yaml](openembedded-core-21092969.yaml) |
+| openssl-84912159 | evidence_only | [openssl-84912159.md](openssl-84912159.md) | [openssl-84912159.yaml](openssl-84912159.yaml) |
 | powershell-221002805 | evidence_only | [powershell-221002805.md](powershell-221002805.md) | [powershell-221002805.yaml](powershell-221002805.yaml) |
 | productconfigurationwithshacl-139157680 | evidence_only | [productconfigurationwithshacl-139157680.md](productconfigurationwithshacl-139157680.md) | [productconfigurationwithshacl-139157680.yaml](productconfigurationwithshacl-139157680.yaml) |
 | rhel9-cis-707639805 | evidence_only | [rhel9-cis-707639805.md](rhel9-cis-707639805.md) | [rhel9-cis-707639805.yaml](rhel9-cis-707639805.yaml) |

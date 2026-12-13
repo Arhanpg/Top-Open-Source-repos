@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:12:27+00:00'
+evidence_fingerprint: b89cc6ce900923fe779bbfeca194a51d481bb8a208620354a9969d996213e4db
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/fxdac
+  repository_id: 60377090
+  url: https://github.com/dotnet/fxdac
+  description: fxdac is a tool for expanding our contracts while preserving compatibility with existing contracts
+    and with specific existing platfroms
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-11-25T02:25:09Z'
+  stars: 3
+  readme_url: https://github.com/dotnet/fxdac/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 62b29bddaa1e6e79c9f73e5a555e40d46f3c1f41
+  manifest_paths: []
+  source_files_inspected:
+  - fxdac/fxdac/Data/Contracts/src/Microsoft.CSharp.cs
+  - fxdac/fxdac/Data/Contracts/src/Microsoft.VisualBasic.cs
+  - fxdac/fxdac/Data/Contracts/src/Microsoft.Win32.Registry.cs
+  - fxdac/fxdac/Data/Contracts/src/Microsoft.Win32.SafeHandles.cs
+  repository_tree:
+    status: captured
+    sha: af77ccf65f9e7a365a35914a9566878192b28c37
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: fxdac is a tool for expanding our contracts while preserving compatibility with existing contracts and
+    with specific existing platforms.
+  why_used: fxdac is a tool for expanding our contracts while preserving compatibility with existing contracts and
+    with specific existing platfroms
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: fxdac/fxdac/Data/Contracts/src/Microsoft.CSharp.cs,
+    fxdac/fxdac/Data/Contracts/src/Microsoft.VisualBasic.cs, fxdac/fxdac/Data/Contracts/src/Microsoft.Win32.Registry.cs,
+    fxdac/fxdac/Data/Contracts/src/Microsoft.Win32.SafeHandles.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/fxdac/blob/master/README.md
+  path: README.md
+  blob_sha: 62b29bddaa1e6e79c9f73e5a555e40d46f3c1f41
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 12327894
+- type: Git tree
+  status: captured
+  sha: af77ccf65f9e7a365a35914a9566878192b28c37
+  truncated: false
+- type: source_file
+  path: fxdac/fxdac/Data/Contracts/src/Microsoft.CSharp.cs
+  blob_sha: e33624076b3e2851e463db3e1ea85d046de38789
+  retrieved: true
+- type: source_file
+  path: fxdac/fxdac/Data/Contracts/src/Microsoft.VisualBasic.cs
+  blob_sha: 76bc63b0be198ef3dd734b4e2c40e707b649c7a6
+  retrieved: true
+- type: source_file
+  path: fxdac/fxdac/Data/Contracts/src/Microsoft.Win32.Registry.cs
+  blob_sha: 74058f51ae16e70eb02095143e68229e39341d29
+  retrieved: true
+- type: source_file
+  path: fxdac/fxdac/Data/Contracts/src/Microsoft.Win32.SafeHandles.cs
+  blob_sha: 5b96b8674685afb87c2e164f88ad4298b48208fb
+  retrieved: true

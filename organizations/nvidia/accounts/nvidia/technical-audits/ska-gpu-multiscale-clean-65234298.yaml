@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:57:14+00:00'
+evidence_fingerprint: 0ab288278ba27c256ab68cc1d11c010b50fc42b1d0715fa22a7a1eab5cc47899
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/SKA-gpu-multiscale-clean
+  repository_id: 65234298
+  url: https://github.com/NVIDIA/SKA-gpu-multiscale-clean
+  description: Multiscale CLEAN for the square kilometer array using GPUs
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-06-26T23:18:21Z'
+  stars: 4
+  readme_url: https://github.com/NVIDIA/SKA-gpu-multiscale-clean/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 252117c8892bca48eb884809a47ea2027505e1ae
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - HogbomCuda.h
+  - HogbomGolden.cc
+  - HogbomGolden.h
+  - MultiScaleCuda.h
+  repository_tree:
+    status: captured
+    sha: 531d9a9603eff84729035812b88702d9b07f1b26
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Multi-scale clean for the GPU and/or CPU
+  why_used: Multiscale CLEAN for the square kilometer array using GPUs
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - Makefile
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: HogbomCuda.h, HogbomGolden.cc,
+    HogbomGolden.h, MultiScaleCuda.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/SKA-gpu-multiscale-clean/blob/master/README.md
+  path: README.md
+  blob_sha: 252117c8892bca48eb884809a47ea2027505e1ae
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d5be7500bcd5947fb5dc0e6820a3404e6edbc3dd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 42610
+    Cuda: 22402
+    Makefile: 1890
+    C: 47
+- type: Git tree
+  status: captured
+  sha: 531d9a9603eff84729035812b88702d9b07f1b26
+  truncated: false
+- type: source_file
+  path: HogbomCuda.h
+  blob_sha: 276a074d46b6f37110a3a7acde43c4f3601beaba
+  retrieved: true
+- type: source_file
+  path: HogbomGolden.cc
+  blob_sha: 9458c7ee5f7d6ab77fc38e81b48d64afffb78ec0
+  retrieved: true
+- type: source_file
+  path: HogbomGolden.h
+  blob_sha: f86f10dbcb7eb1b5a91a83ae5a1f52d57d562493
+  retrieved: true
+- type: source_file
+  path: MultiScaleCuda.h
+  blob_sha: d0bdf50aba04ac9e7136638570b239d9d577f762
+  retrieved: true

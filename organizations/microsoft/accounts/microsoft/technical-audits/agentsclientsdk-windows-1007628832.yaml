@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:54:17+00:00'
+evidence_fingerprint: 553c727d7eb41d19429721840ee3a0c7491b880c5c8b64d37a52d8a5aa4dc901
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AgentsClientSDK.Windows
+  repository_id: 1007628832
+  url: https://github.com/microsoft/AgentsClientSDK.Windows
+  description: Agents ClientSDK Windows repository for Sample apps and releases
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-09-10T06:46:51Z'
+  stars: 7
+  readme_url: https://github.com/microsoft/AgentsClientSDK.Windows/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cc0c7e2557792c4cf1dab1f60adddc82b6b94630
+  manifest_paths: []
+  source_files_inspected:
+  - SampleApp/App.xaml.cs
+  - SampleApp/configurations/ConfigManager.cs
+  - SampleApp/Controls/AdaptiveCardRendererControl.xaml.cs
+  - SampleApp/Controls/AgentActivityViewModel.cs
+  repository_tree:
+    status: captured
+    sha: ec1c7248968eef33d887bc23d43bbdfff90968e0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: "\uFEFF# \U0001F4E6 Using AgentsClientSDK NuGet Package in a WinUI 3 App"
+  why_used: Agents ClientSDK Windows repository for Sample apps and releases
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: SampleApp/App.xaml.cs,
+    SampleApp/configurations/ConfigManager.cs, SampleApp/Controls/AdaptiveCardRendererControl.xaml.cs, SampleApp/Controls/AgentActivityViewModel.cs'
+  setup_and_usage:
+  - '🔧 Advanced Usage: // Speech service integration'
+  - '🔧 Advanced Usage: var speechService = ClientSDKServiceFactory.GetSpeechService();'
+  - '🔧 Advanced Usage: await speechService.StartListeningAsync();'
+  - '🔧 Advanced Usage: // Agent event handling'
+  - '🔧 Advanced Usage: var eventNotifier = ClientSDKServiceFactory.GetAgentEventNotifierService();'
+  - '🔧 Advanced Usage: eventNotifier.OnAgentActivity += (sender, activity) => {'
+  - '🔧 Advanced Usage: Console.WriteLine($"Agent: {activity.Text}");'
+  - '🔧 Advanced Usage: // Logging integration'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AgentsClientSDK.Windows/blob/main/README.md
+  path: README.md
+  blob_sha: cc0c7e2557792c4cf1dab1f60adddc82b6b94630
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 31937
+- type: Git tree
+  status: captured
+  sha: ec1c7248968eef33d887bc23d43bbdfff90968e0
+  truncated: false
+- type: source_file
+  path: SampleApp/App.xaml.cs
+  blob_sha: cac1cb5229531050684c133fb6ee510c4820ea0c
+  retrieved: true
+- type: source_file
+  path: SampleApp/configurations/ConfigManager.cs
+  blob_sha: 890a2ba9435bf2827db7bded57f86188aef0aa55
+  retrieved: true
+- type: source_file
+  path: SampleApp/Controls/AdaptiveCardRendererControl.xaml.cs
+  blob_sha: 5c628065c20dd917400f3352dab6d951bdd28aea
+  retrieved: true
+- type: source_file
+  path: SampleApp/Controls/AgentActivityViewModel.cs
+  blob_sha: dc8775e22aa5244340a63075a99a7e332a766ce4
+  retrieved: true

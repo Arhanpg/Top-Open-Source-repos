@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:49:34+00:00'
+evidence_fingerprint: c145d46df00e1bc36f3be304ab9e1676e5b1aa12bf846ad613ac51218e099a17
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/fiori-elements-feature-showcase
+  repository_id: 413491065
+  url: https://github.com/SAP-samples/fiori-elements-feature-showcase
+  description: Sample application that demonstrates and documents a broad variety of features of SAP Fiori elements
+    for OData V4. Developers can play around with the new features and learn how to implement them.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-21T14:01:03Z'
+  stars: 338
+  readme_url: https://github.com/SAP-samples/fiori-elements-feature-showcase/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 76d9fbb4cf7d58beec0cf73017b08fc921b15113
+  manifest_paths:
+  - package.json
+  - app/deliveries/package.json
+  - app/listreport-objectpage/package.json
+  - app/worklist/package.json
+  source_files_inspected:
+  - app/deliveries/webapp/Component.ts
+  - app/listreport-objectpage/webapp/Component.ts
+  - app/listreport-objectpage/webapp/ext/controller/ControllerExtension.d.ts
+  - app/listreport-objectpage/webapp/ext/controller/CustomController.js
+  repository_tree:
+    status: captured
+    sha: 531c81ab2f54c77b51d74e7198054309f265ac2c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The main focus of this project is to present features from the List Report & Object Page floorplan. Please
+    note, some feature combinations might not be intended by the SAP Fiori UX Guidelines but are shown here for
+    the sake of demonstration. Start the app and search for features you might want to use or search through the
+    content overview. When you find something you can look for the corresponding topic for more information regarding
+    the implementation. Some topics have a hint, that the implementation is possible using SAP Fiori tools, which
+    we recommend to use. If you use CAP for the first time, please follow the instructions from the CAP Getting
+    started To run the featue showcase locally install the dependencies in the root folder with npm install. Then
+    start the app with cds watch. Open http://localhost:4008/$launchpad in the Browser to get to the SAP Fiori launchpad
+    sandbox from wher
+  why_used: Sample application that demonstrates and documents a broad variety of features of SAP Fiori elements
+    for OData V4. Developers can play around with the new features and learn how to implement them.
+  core_features: []
+  technology_stack:
+    languages:
+    - CAP CDS
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/cds-typer'
+    - '@cap-js/cds-types'
+    - '@cap-js/hana'
+    - '@cap-js/sqlite'
+    - '@eslint/js'
+    - '@eslint/json'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - '@sap/cds-lsp'
+    - '@sap/eslint-plugin-cds'
+    - '@sap/ux-ui5-tooling'
+    - '@sap/xssec'
+    - '@sapui5/types'
+    - '@types/node'
+    - '@ui5/cli'
+    - cds-launchpad-plugin
+    - cds-plugin-ui5
+    - chai
+    - content-disposition
+    - eslint
+    - express
+    - globals
+    - jiti
+    - prettier
+    - tsx
+    - typescript
+    - typescript-eslint
+    - ui5-task-zipper
+    - ui5-tooling-transpile
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/deliveries/webapp/Component.ts,
+    app/listreport-objectpage/webapp/Component.ts, app/listreport-objectpage/webapp/ext/controller/ControllerExtension.d.ts,
+    app/listreport-objectpage/webapp/ext/controller/CustomController.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/fiori-elements-feature-showcase/blob/main/README.md
+  path: README.md
+  blob_sha: 76d9fbb4cf7d58beec0cf73017b08fc921b15113
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 03640f65ce584455e48334c2835fcd2d35b3cb23
+  retrieved: true
+- type: manifest
+  path: app/deliveries/package.json
+  blob_sha: 6909031c965022362e70af849655b81bd0b7141e
+  retrieved: true
+- type: manifest
+  path: app/listreport-objectpage/package.json
+  blob_sha: fbb4a5552b5fab15d7ee4df3d06266c5818c5dcc
+  retrieved: true
+- type: manifest
+  path: app/worklist/package.json
+  blob_sha: a8f5b3337bf49fbecc40061e5c58e27a324109d6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CAP CDS: 79334
+    TypeScript: 24673
+    JavaScript: 2631
+- type: Git tree
+  status: captured
+  sha: 531c81ab2f54c77b51d74e7198054309f265ac2c
+  truncated: false
+- type: source_file
+  path: app/deliveries/webapp/Component.ts
+  blob_sha: 8feafce0146f5d657c4986216813362021676a3c
+  retrieved: true
+- type: source_file
+  path: app/listreport-objectpage/webapp/Component.ts
+  blob_sha: cdeb10dff70adad2a146d6dd20d10e435090e16b
+  retrieved: true
+- type: source_file
+  path: app/listreport-objectpage/webapp/ext/controller/ControllerExtension.d.ts
+  blob_sha: af4d0a49617c2e5f2ab0db8dbc5db007ff36a254
+  retrieved: true
+- type: source_file
+  path: app/listreport-objectpage/webapp/ext/controller/CustomController.js
+  blob_sha: 8ee00f19734f862e4b0c249a7ff1f21ca0ade7e9
+  retrieved: true

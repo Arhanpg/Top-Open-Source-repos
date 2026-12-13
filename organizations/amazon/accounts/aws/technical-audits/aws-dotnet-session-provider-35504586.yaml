@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:55:45+00:00'
+evidence_fingerprint: 0cf57ae1de7ccbec3b9d68e87ba0e02b871ca85855cad6b4014d9c340addb990
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-dotnet-session-provider
+  repository_id: 35504586
+  url: https://github.com/aws/aws-dotnet-session-provider
+  description: A session state provider for ASP.NET applications that stores the sessions in Amazon DynamoDB
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-10T16:53:51Z'
+  stars: 43
+  readme_url: https://github.com/aws/aws-dotnet-session-provider/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e580a33627974912ec0b1b022a894dfe3eb625fa
+  manifest_paths: []
+  source_files_inspected:
+  - src/DynamoDBSessionStateStore.cs
+  - src/Properties/AssemblyInfo.cs
+  - SampleWebApp/Default.aspx.cs
+  - SampleWebApp/Default.aspx.designer.cs
+  repository_tree:
+    status: captured
+    sha: e093658761bebf40a7622b653558cd0cd4da171c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!Warning] > We are announcing the **deprecation** of the AWS DynamoDB Session State Provider for
+    .NET. Support for this library will continue for the next six months and will officially end on **November 14,
+    2025**. After that date, we will no longer publish updates to the library, including security or critical bug
+    fixes. > You can learn more on the deprecation announcement via the Announcing the end of support for AWS DynamoDB
+    Session State Provider blog post.'
+  why_used: A session state provider for ASP.NET applications that stores the sessions in Amazon DynamoDB
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - ASP.NET
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/DynamoDBSessionStateStore.cs,
+    src/Properties/AssemblyInfo.cs, SampleWebApp/Default.aspx.cs, SampleWebApp/Default.aspx.designer.cs'
+  setup_and_usage:
+  - 'Usage Information: This project builds a ASP.NET Session State provider that stores session in a DynamoDB table.
+    The session state provider can retrieved from [NuGet][nuget-package].'
+  - 'Usage Information: For more information on using the session manager, see the session manager section in the
+    [AWS SDK for .NET Developer Guide][developer-guide].'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-dotnet-session-provider/blob/master/README.md
+  path: README.md
+  blob_sha: e580a33627974912ec0b1b022a894dfe3eb625fa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 57008
+    ASP.NET: 1147
+- type: Git tree
+  status: captured
+  sha: e093658761bebf40a7622b653558cd0cd4da171c
+  truncated: false
+- type: source_file
+  path: src/DynamoDBSessionStateStore.cs
+  blob_sha: 061ae1a166a23edea33583e66e3911d36c56bb79
+  retrieved: true
+- type: source_file
+  path: src/Properties/AssemblyInfo.cs
+  blob_sha: dbf42022be3f3608ec39d76d3312b8d6f04a45bb
+  retrieved: true
+- type: source_file
+  path: SampleWebApp/Default.aspx.cs
+  blob_sha: 4ff82dd959b908c599e27807db53fb2737be1ad6
+  retrieved: true
+- type: source_file
+  path: SampleWebApp/Default.aspx.designer.cs
+  blob_sha: fe45da25d91ed9e096223ed990d7f616bc88202a
+  retrieved: true

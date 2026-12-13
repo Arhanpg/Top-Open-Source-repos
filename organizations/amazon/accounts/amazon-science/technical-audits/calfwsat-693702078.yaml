@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:47:42+00:00'
+evidence_fingerprint: 3f38c76c96cecea70d2eb7e87a0b63bd29668773034b3e4f2af7c0dda1a1cd06
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/calfwsat
+  repository_id: 693702078
+  url: https://github.com/amazon-science/calfwsat
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-22T17:04:15Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/calfwsat/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f64ae8e731818640a282ff346ffff5753ed66a78
+  manifest_paths: []
+  source_files_inspected:
+  - solver/main.c
+  - build.sh
+  - clean.sh
+  - run.sh
+  repository_tree:
+    status: captured
+    sha: 9dbca3ff4204bd5174e4220b1670010473eb00fc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: _This software is only intended for development or test workloads, and you should not use it for production
+    workloads._
+  why_used: _This software is only intended for development or test workloads, and you should not use it for production
+    workloads._
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Python
+    - C++
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: solver/main.c, build.sh,
+    clean.sh, run.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/calfwsat/blob/main/README.md
+  path: README.md
+  blob_sha: f64ae8e731818640a282ff346ffff5753ed66a78
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 375835
+    Python: 47726
+    C++: 37251
+    Shell: 4235
+- type: Git tree
+  status: captured
+  sha: 9dbca3ff4204bd5174e4220b1670010473eb00fc
+  truncated: false
+- type: source_file
+  path: solver/main.c
+  blob_sha: 6467e4ce3d20038faef506551dba39b5cc079eef
+  retrieved: true
+- type: source_file
+  path: build.sh
+  blob_sha: 61f024422579d5e5e817d94456e296880f54333a
+  retrieved: true
+- type: source_file
+  path: clean.sh
+  blob_sha: 2da19883b72dba65a741f4fc231d897e02feacdf
+  retrieved: true
+- type: source_file
+  path: run.sh
+  blob_sha: 87103f68b55740db462345fa0577e422943ec672
+  retrieved: true

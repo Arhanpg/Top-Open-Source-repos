@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-12T17:30:56+00:00
+Updated: 2026-12-13T09:13:54+00:00
 
 ## Status counts
 
-- evidence_only: 165
+- evidence_only: 175
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -40,11 +40,21 @@ Updated: 2026-12-12T17:30:56+00:00
 | azure-docs-sdk-node-78446840 | evidence_only | [azure-docs-sdk-node-78446840.md](azure-docs-sdk-node-78446840.md) | [azure-docs-sdk-node-78446840.yaml](azure-docs-sdk-node-78446840.yaml) |
 | azure-docs-sdk-node-archive-961820928 | evidence_only | [azure-docs-sdk-node-archive-961820928.md](azure-docs-sdk-node-archive-961820928.md) | [azure-docs-sdk-node-archive-961820928.yaml](azure-docs-sdk-node-archive-961820928.yaml) |
 | azure-docs-sdk-python-92255956 | evidence_only | [azure-docs-sdk-python-92255956.md](azure-docs-sdk-python-92255956.md) | [azure-docs-sdk-python-92255956.yaml](azure-docs-sdk-python-92255956.yaml) |
+| azure-docs-sdk-python-archive-952148252 | evidence_only | [azure-docs-sdk-python-archive-952148252.md](azure-docs-sdk-python-archive-952148252.md) | [azure-docs-sdk-python-archive-952148252.yaml](azure-docs-sdk-python-archive-952148252.yaml) |
+| azure-fluid-preview-pr-346473742 | evidence_only | [azure-fluid-preview-pr-346473742.md](azure-fluid-preview-pr-346473742.md) | [azure-fluid-preview-pr-346473742.yaml](azure-fluid-preview-pr-346473742.yaml) |
+| azure-gaming-docs-179124166 | evidence_only | [azure-gaming-docs-179124166.md](azure-gaming-docs-179124166.md) | [azure-gaming-docs-179124166.yaml](azure-gaming-docs-179124166.yaml) |
+| azure-iot-docs-sdk-typescript-103511517 | evidence_only | [azure-iot-docs-sdk-typescript-103511517.md](azure-iot-docs-sdk-typescript-103511517.md) | [azure-iot-docs-sdk-typescript-103511517.yaml](azure-iot-docs-sdk-typescript-103511517.yaml) |
+| azure-iot-sdk-csharp-90768080 | evidence_only | [azure-iot-sdk-csharp-90768080.md](azure-iot-sdk-csharp-90768080.md) | [azure-iot-sdk-csharp-90768080.yaml](azure-iot-sdk-csharp-90768080.yaml) |
+| azure-java-reference-218870691 | evidence_only | [azure-java-reference-218870691.md](azure-java-reference-218870691.md) | [azure-java-reference-218870691.yaml](azure-java-reference-218870691.yaml) |
 | azure-machinelearning-datascience-84980193 | evidence_only | [azure-machinelearning-datascience-84980193.md](azure-machinelearning-datascience-84980193.md) | [azure-machinelearning-datascience-84980193.yaml](azure-machinelearning-datascience-84980193.yaml) |
 | azure-maya-mystery-challenge-1-257689547 | evidence_only | [azure-maya-mystery-challenge-1-257689547.md](azure-maya-mystery-challenge-1-257689547.md) | [azure-maya-mystery-challenge-1-257689547.yaml](azure-maya-mystery-challenge-1-257689547.yaml) |
 | azure-maya-mystery-challenge-2-281763715 | evidence_only | [azure-maya-mystery-challenge-2-281763715.md](azure-maya-mystery-challenge-2-281763715.md) | [azure-maya-mystery-challenge-2-281763715.yaml](azure-maya-mystery-challenge-2-281763715.yaml) |
 | azure-maya-mystery-challenge-3-288285970 | evidence_only | [azure-maya-mystery-challenge-3-288285970.md](azure-maya-mystery-challenge-3-288285970.md) | [azure-maya-mystery-challenge-3-288285970.yaml](azure-maya-mystery-challenge-3-288285970.yaml) |
+| azure-monitor-docs-845199462 | evidence_only | [azure-monitor-docs-845199462.md](azure-monitor-docs-845199462.md) | [azure-monitor-docs-845199462.yaml](azure-monitor-docs-845199462.yaml) |
+| azure-rest-api-specs-85368325 | evidence_only | [azure-rest-api-specs-85368325.md](azure-rest-api-specs-85368325.md) | [azure-rest-api-specs-85368325.yaml](azure-rest-api-specs-85368325.yaml) |
+| azure-sdk-docs-js-mockup-336330022 | evidence_only | [azure-sdk-docs-js-mockup-336330022.md](azure-sdk-docs-js-mockup-336330022.md) | [azure-sdk-docs-js-mockup-336330022.yaml](azure-sdk-docs-js-mockup-336330022.yaml) |
 | azure-sphere-developer-learning-path-260070854 | evidence_only | [azure-sphere-developer-learning-path-260070854.md](azure-sphere-developer-learning-path-260070854.md) | [azure-sphere-developer-learning-path-260070854.yaml](azure-sphere-developer-learning-path-260070854.yaml) |
+| azure-sphere-issues-140345892 | evidence_only | [azure-sphere-issues-140345892.md](azure-sphere-issues-140345892.md) | [azure-sphere-issues-140345892.yaml](azure-sphere-issues-140345892.yaml) |
 | azure-trusted-launch-vms-linux-851440285 | evidence_only | [azure-trusted-launch-vms-linux-851440285.md](azure-trusted-launch-vms-linux-851440285.md) | [azure-trusted-launch-vms-linux-851440285.yaml](azure-trusted-launch-vms-linux-851440285.yaml) |
 | backup-confidential-vms-with-cmk-638185403 | evidence_only | [backup-confidential-vms-with-cmk-638185403.md](backup-confidential-vms-with-cmk-638185403.md) | [backup-confidential-vms-with-cmk-638185403.yaml](backup-confidential-vms-with-cmk-638185403.yaml) |
 | cloudappsecuritydocs-70624749 | evidence_only | [cloudappsecuritydocs-70624749.md](cloudappsecuritydocs-70624749.md) | [cloudappsecuritydocs-70624749.yaml](cloudappsecuritydocs-70624749.yaml) |

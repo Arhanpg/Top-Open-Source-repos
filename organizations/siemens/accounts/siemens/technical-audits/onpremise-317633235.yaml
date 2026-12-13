@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:05:30+00:00'
+evidence_fingerprint: 3a62e40e0044e67a425d5c8e7e0cb1c046f434b3a435f8d5dcdca155b00eebb7
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/onpremise
+  repository_id: 317633235
+  url: https://github.com/siemens/onpremise
+  description: Sentry On-Premise setup
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2024-05-03T09:27:35Z'
+  stars: 0
+  readme_url: https://github.com/siemens/onpremise/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 13f4f2b893457d10afcae5a451a22af107aa2748
+  manifest_paths:
+  - clickhouse/Dockerfile
+  - cron/Dockerfile
+  - jq/Dockerfile
+  - sentry/Dockerfile
+  - workstation/postinstall/Dockerfile
+  - workstation/preinstall/Dockerfile
+  source_files_inspected:
+  - _integration-test/conftest.py
+  - _integration-test/custom-ca-roots/custom-ca-roots-test.py
+  - _integration-test/test_backup.py
+  - _integration-test/test_run.py
+  repository_tree:
+    status: captured
+    sha: 503d4a1443a419b83de45b2ecf19edc713b0ff7c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Official bootstrap for running your own Sentry with Docker.
+  why_used: Sentry On-Premise setup
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: _integration-test/conftest.py,
+    _integration-test/custom-ca-roots/custom-ca-roots-test.py, _integration-test/test_backup.py, _integration-test/test_run.py'
+  setup_and_usage:
+  - 'Installation: To get started with all the defaults, simply clone the repo and run ./install.sh in your local
+    check-out. Please also read the section below about monitoring. Sentry uses Python 3 by default since December
+    4th, 2020 and Sentry 21.1.0 is the last version to support Python 2.'
+  - 'Installation: During the install, a prompt will ask if you want to create a user account. If you require that
+    the install goes on without creating a user, run ./install.sh --skip-user-creation.'
+  - 'Installation: Thinking of not managing this yourself? Check out the SaaS migration docs or contact us for help.'
+  - 'Installation: Please visit our documentation for everything else.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/onpremise/blob/master/README.md
+  path: README.md
+  blob_sha: 13f4f2b893457d10afcae5a451a22af107aa2748
+  retrieved: true
+- type: manifest
+  path: clickhouse/Dockerfile
+  blob_sha: 4e841c04bbf42a5d1edae1965d2ea399eee6bf83
+  retrieved: true
+- type: manifest
+  path: cron/Dockerfile
+  blob_sha: c14304eb89addd0dbd28f4dc0ded55bfdea025e8
+  retrieved: true
+- type: manifest
+  path: jq/Dockerfile
+  blob_sha: cbaa150061d0f3263b9ab798e37ffeaff1a43eb3
+  retrieved: true
+- type: manifest
+  path: sentry/Dockerfile
+  blob_sha: 5afe9c2dd86002370958f7b33f101aa61d4743af
+  retrieved: true
+- type: manifest
+  path: workstation/postinstall/Dockerfile
+  blob_sha: 2176fb101b9311f569e44240841602b126a83012
+  retrieved: true
+- type: manifest
+  path: workstation/preinstall/Dockerfile
+  blob_sha: dff60220f0df4deeda8d5be6bcf145b3dcb953b4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 49837
+    Python: 31043
+    Dockerfile: 4431
+- type: Git tree
+  status: captured
+  sha: 503d4a1443a419b83de45b2ecf19edc713b0ff7c
+  truncated: false
+- type: source_file
+  path: _integration-test/conftest.py
+  blob_sha: b36097d605605aab8ed57501e7389d84de43ab15
+  retrieved: true
+- type: source_file
+  path: _integration-test/custom-ca-roots/custom-ca-roots-test.py
+  blob_sha: bd4fdadbd856ee3ebb4d1396f8575189baeebcb6
+  retrieved: true
+- type: source_file
+  path: _integration-test/test_backup.py
+  blob_sha: 41c099741a20269090cfafa924de9cb5eeb2a5c2
+  retrieved: true
+- type: source_file
+  path: _integration-test/test_run.py
+  blob_sha: 2b5774832b9abb4f631d92d96f8a493ade157e10
+  retrieved: true

@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:53:38+00:00'
+evidence_fingerprint: bf552f7b4b1dbcb0a5fb84090de876afdf525e045cd5167fd177d5eadb691af7
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-qldb-export-processor-java
+  repository_id: 476059301
+  url: https://github.com/awslabs/amazon-qldb-export-processor-java
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-03T22:04:56Z'
+  stars: 3
+  readme_url: https://github.com/awslabs/amazon-qldb-export-processor-java/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eeef3590d3d6cdbaf260d01144e939fde06905b4
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/bash/export-pretty-print.sh
+  - src/main/bash/load-ledger-sequential.sh
+  - src/main/bash/load-ledger-sns.sh
+  - src/main/bash/load-ledger-sqs.sh
+  repository_tree:
+    status: captured
+    sha: 3a9e3fa047159742a865ea2ad2756658cda6dfc2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This library makes it easy to process and use data in QLDB exports. It handles the logic of downloading
+    and parsing the export's files from S3 and iterating over the ledger blocks in the sequential order in which
+    they were committed to the ledger. As the export processor encounters ledger blocks and document revisions in
+    the export, it passes those objects into BlockVisitor and RevisionVisitor objects to do whatever work is required.
+  why_used: This library makes it easy to process and use data in QLDB exports. It handles the logic of downloading
+    and parsing the export's files from S3 and iterating over the ledger blocks in the sequential order in which
+    they were committed to the ledger. As the export processor encounters ledger blocks and document revisions in
+    the export, it passes those objects into BlockVisitor and RevisionVisitor objects to do whatever work is required.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-kinesis-client
+    - amazon-qldb-driver-java
+    - amazon-qldb-export-processor
+    - amazon-qldb-ledger-load
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - aws-lambda-java-log4j2
+    - commons-cli
+    - ion-java
+    - junit-jupiter
+    - log4j-api
+    - log4j-core
+    - log4j-slf4j-impl
+    - maven-assembly-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-jxr-plugin
+    - maven-shade-plugin
+    - maven-shade-plugin.log4j2-cachefile-transformer
+    - maven-site-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - maven-surefire-report-plugin
+    - nexus-staging-maven-plugin
+    - qldb
+    - s3
+    - sns
+    - sqs
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/bash/export-pretty-print.sh,
+    src/main/bash/load-ledger-sequential.sh, src/main/bash/load-ledger-sns.sh, src/main/bash/load-ledger-sqs.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-qldb-export-processor-java/blob/main/README.md
+  path: README.md
+  blob_sha: eeef3590d3d6cdbaf260d01144e939fde06905b4
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 27e229df6a2cfbc7f0fc97c4dc7b62bd9e88a19a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 87818
+    Shell: 4636
+- type: Git tree
+  status: captured
+  sha: 3a9e3fa047159742a865ea2ad2756658cda6dfc2
+  truncated: false
+- type: source_file
+  path: src/main/bash/export-pretty-print.sh
+  blob_sha: b92815c03d841e85da64c2f5ec43812e974215d8
+  retrieved: true
+- type: source_file
+  path: src/main/bash/load-ledger-sequential.sh
+  blob_sha: 1a14ab457e2ac70f6b0ae5dbb548a05da5f62cc7
+  retrieved: true
+- type: source_file
+  path: src/main/bash/load-ledger-sns.sh
+  blob_sha: bd777cb6cce9e72630c83556b67b25db3ac005f3
+  retrieved: true
+- type: source_file
+  path: src/main/bash/load-ledger-sqs.sh
+  blob_sha: c6ac20ecfe350542903961b55a5994bbdf4ade6f
+  retrieved: true

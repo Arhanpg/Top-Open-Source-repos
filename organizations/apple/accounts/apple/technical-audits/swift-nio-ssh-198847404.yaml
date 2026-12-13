@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:01:45+00:00'
+evidence_fingerprint: 9b9e1a48907947d94729de63943036693ed199701f0be203ae24802b4bf765d1
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-nio-ssh
+  repository_id: 198847404
+  url: https://github.com/apple/swift-nio-ssh
+  description: SwiftNIO SSH is a programmatic implementation of SSH using SwiftNIO
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T11:24:10Z'
+  stars: 531
+  readme_url: https://github.com/apple/swift-nio-ssh/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c2bee350f74be637865aff1f2b4e287651f4e746
+  manifest_paths: []
+  source_files_inspected:
+  - Benchmarks/Benchmarks/NIOSSHBenchmarks/Benchmarks.swift
+  - Benchmarks/Benchmarks/NIOSSHBenchmarks/ManySmallCommandsPerConnection.swift
+  - Benchmarks/Benchmarks/NIOSSHBenchmarks/OneCommandPerConnection.swift
+  - Benchmarks/Benchmarks/NIOSSHBenchmarks/Shared.swift
+  repository_tree:
+    status: captured
+    sha: 0a769916d074b832546768a9759ae362b097f26b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project contains SSH support using SwiftNIO.
+  why_used: SwiftNIO SSH is a programmatic implementation of SSH using SwiftNIO
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Benchmarks/Benchmarks/NIOSSHBenchmarks/Benchmarks.swift,
+    Benchmarks/Benchmarks/NIOSSHBenchmarks/ManySmallCommandsPerConnection.swift, Benchmarks/Benchmarks/NIOSSHBenchmarks/OneCommandPerConnection.swift,
+    Benchmarks/Benchmarks/NIOSSHBenchmarks/Shared.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-nio-ssh/blob/main/README.md
+  path: README.md
+  blob_sha: c2bee350f74be637865aff1f2b4e287651f4e746
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 1220793
+    Shell: 4061
+- type: Git tree
+  status: captured
+  sha: 0a769916d074b832546768a9759ae362b097f26b
+  truncated: false
+- type: source_file
+  path: Benchmarks/Benchmarks/NIOSSHBenchmarks/Benchmarks.swift
+  blob_sha: b7f4c4203d56e2b5d4e906a111ddc80b178d9406
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Benchmarks/NIOSSHBenchmarks/ManySmallCommandsPerConnection.swift
+  blob_sha: 99775da79e9b786502a248344fd8d23088146bbe
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Benchmarks/NIOSSHBenchmarks/OneCommandPerConnection.swift
+  blob_sha: 534145cc5a19bc004a4fc2f0aa08de6febc2bdaa
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Benchmarks/NIOSSHBenchmarks/Shared.swift
+  blob_sha: a60e28ec5233269171d26d63603b214eb243ec2a
+  retrieved: true

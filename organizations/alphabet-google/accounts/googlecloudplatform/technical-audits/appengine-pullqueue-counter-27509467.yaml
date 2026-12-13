@@ -1,0 +1,69 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:52:41+00:00'
+evidence_fingerprint: f19f1c31d6556d9a789f842a32eca1d0241cbd7e97de133c4dcd0867e4f4dfde
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-pullqueue-counter
+  repository_id: 27509467
+  url: https://github.com/GoogleCloudPlatform/appengine-pullqueue-counter
+  description: An example for App Engine pull queue
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-01-09T00:24:18Z'
+  stars: 6
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-pullqueue-counter/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ce489ed2c6a8917c8768fd0993c802a52ecf9a7e
+  manifest_paths: []
+  source_files_inspected:
+  - main.py
+  repository_tree:
+    status: captured
+    sha: e09a470f727476040523cb65de2d628719a8facc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: appengine-pullqueue-counter ===========================
+  why_used: An example for App Engine pull queue
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-pullqueue-counter/blob/master/README.md
+  path: README.md
+  blob_sha: ce489ed2c6a8917c8768fd0993c802a52ecf9a7e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2012
+    HTML: 297
+- type: Git tree
+  status: captured
+  sha: e09a470f727476040523cb65de2d628719a8facc
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: c9f2999831430a5c08f768dce8f5fd6b66d67b44
+  retrieved: true

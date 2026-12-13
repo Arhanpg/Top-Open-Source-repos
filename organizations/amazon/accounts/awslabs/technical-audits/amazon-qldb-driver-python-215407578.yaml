@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:48:22+00:00'
+evidence_fingerprint: 53f2305d47ab018265abe9464da881ea925d152ca07724987875f60a3347adab
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-qldb-driver-python
+  repository_id: 215407578
+  url: https://github.com/awslabs/amazon-qldb-driver-python
+  description: A Python implementation of a driver for Amazon QLDB.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-23T19:07:42Z'
+  stars: 42
+  readme_url: https://github.com/awslabs/amazon-qldb-driver-python/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9f5b98f4451a6d385f58b2cead28a087d1c04b8d
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  source_files_inspected:
+  - __init__.py
+  - pyqldb/__init__.py
+  - pyqldb/communication/__init__.py
+  - pyqldb/communication/session_client.py
+  repository_tree:
+    status: captured
+    sha: abf461d7a55c2cdb988a651c85987b8818a1440c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the Python driver for Amazon Quantum Ledger Database (QLDB), which allows Python developers to
+    write software that makes use of Amazon QLDB.
+  why_used: A Python implementation of a driver for Amazon QLDB.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon.ion
+    - boto3
+    - botocore
+    - ionhash
+    - pytest
+    - pytest-cov
+    - pytest-subtests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, pyqldb/__init__.py,
+    pyqldb/communication/__init__.py, pyqldb/communication/session_client.py'
+  setup_and_usage:
+  - 'Getting Started: Please see the Quickstart guide for the Amazon QLDB Driver for Python.'
+  - 'Getting Started: First, install the driver using pip:'
+  - 'Getting Started: Then from a Python interpreter, call the driver and specify the ledger name:'
+  - 'Getting Started: from pyqldb.driver.qldb_driver import QldbDriver'
+  - 'Getting Started: qldb_driver = QldbDriver(ledger_name=''test-ledger'')'
+  - 'Getting Started: for table in qldb_driver.list_tables():'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-qldb-driver-python/blob/master/README.md
+  path: README.md
+  blob_sha: 9f5b98f4451a6d385f58b2cead28a087d1c04b8d
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: ed082c84ed3a0caace71183294b369953c5dad01
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 70ec7f11bca2c14ab54c5155d39eaa3173be9583
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: b6fe0b3178b6d5961f692c519d0ba5589b537cfc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 242448
+- type: Git tree
+  status: captured
+  sha: abf461d7a55c2cdb988a651c85987b8818a1440c
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: cf81c339a106aa9b333dedf959c04bffe4b40e8a
+  retrieved: true
+- type: source_file
+  path: pyqldb/__init__.py
+  blob_sha: 4d9333366b352f40a8c4f2c04de5c6b3bb198036
+  retrieved: true
+- type: source_file
+  path: pyqldb/communication/__init__.py
+  blob_sha: 62bca7576a1e12a936c8e911b55d50cc75803b6c
+  retrieved: true
+- type: source_file
+  path: pyqldb/communication/session_client.py
+  blob_sha: 077a2052d854726119a30acfe095d41805a1b713
+  retrieved: true

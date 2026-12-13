@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:01:30+00:00'
+evidence_fingerprint: b3d9eeeae0e04e5218778742dd1deab6957781ea66a29cd27d9158e75f23ab8f
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-quicksight-embedding-sdk
+  repository_id: 156292388
+  url: https://github.com/awslabs/amazon-quicksight-embedding-sdk
+  description: A SDK to help users embed QuickSight dashboards on other pages.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-28T17:50:08Z'
+  stars: 210
+  readme_url: https://github.com/awslabs/amazon-quicksight-embedding-sdk/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4ea9fcacede4d6af7edb7e2e9e5cbac45dde58aa
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/common/embedding-context/index.ts
+  - src/common/event-manager/index.ts
+  - src/common/events/index.ts
+  - src/common/events/messages/change/index.ts
+  repository_tree:
+    status: captured
+    sha: 759f0828776b20cd81a15064b4ebee42e9ad89bd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '&nbsp; Thank you for using the Amazon QuickSight JavaScript SDK. You can use this SDK to embed Amazon
+    QuickSight in your HTML.'
+  why_used: A SDK to help users embed QuickSight dashboards on other pages.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-quicksight'
+    - '@babel/cli'
+    - '@babel/core'
+    - '@babel/plugin-transform-runtime'
+    - '@babel/preset-env'
+    - '@babel/preset-typescript'
+    - '@babel/runtime'
+    - '@microsoft/api-extractor'
+    - '@rollup/plugin-alias'
+    - '@rollup/plugin-babel'
+    - '@rollup/plugin-eslint'
+    - '@rollup/plugin-node-resolve'
+    - '@rollup/plugin-terser'
+    - '@rollup/plugin-typescript'
+    - '@testing-library/jest-dom'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/punycode'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - acorn
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-environment-jsdom
+    - jsdom
+    - prettier
+    - punycode
+    - rollup
+    - rollup-plugin-analyzer
+    - rollup-plugin-delete
+    - rollup-plugin-serve
+    - rollup-plugin-sourcemaps
+    - ts-jest
+    - tsc-alias
+    - tslib
+    - typescript
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/common/embedding-context/index.ts,
+    src/common/event-manager/index.ts, src/common/events/index.ts, src/common/events/messages/change/index.ts'
+  setup_and_usage:
+  - 'Installation: **Option 1:** Use the Amazon QuickSight Embedding SDK in the browser:'
+  - 'Installation: const onLoad = async () => {'
+  - 'Installation: const embeddingContext = await QuickSightEmbedding.createEmbeddingContext();'
+  - 'Installation: **Option 2:** Install the Amazon QuickSight Embedding SDK in NodeJs:'
+  - 'Installation: npm install amazon-quicksight-embedding-sdk'
+  - 'Installation: and then use it in your code using require syntax'
+  - 'Installation: const QuickSightEmbedding = require("amazon-quicksight-embedding-sdk");'
+  - 'Installation: const embeddingContext = await QuickSightEmbedding.createEmbeddingContext();'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-quicksight-embedding-sdk/blob/master/README.md
+  path: README.md
+  blob_sha: 4ea9fcacede4d6af7edb7e2e9e5cbac45dde58aa
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b5c44285a871fb1f290f595f204f720c293e064b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 346429
+    JavaScript: 3916
+- type: Git tree
+  status: captured
+  sha: 759f0828776b20cd81a15064b4ebee42e9ad89bd
+  truncated: false
+- type: source_file
+  path: src/common/embedding-context/index.ts
+  blob_sha: e3c3f0dbfcc6fdc356389e9ec8a3c8ee86795734
+  retrieved: true
+- type: source_file
+  path: src/common/event-manager/index.ts
+  blob_sha: fb92bc55f6f0afd5d5a19af7508aecdc49462c16
+  retrieved: true
+- type: source_file
+  path: src/common/events/index.ts
+  blob_sha: 7630c2660e261191164b14e8138426c9cf5e3fb2
+  retrieved: true
+- type: source_file
+  path: src/common/events/messages/change/index.ts
+  blob_sha: 6974dac2f381208d9bb44640a9ad95373c690f62
+  retrieved: true

@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:02:02+00:00'
+evidence_fingerprint: 3b1ee234126b1b58337d893444ac11a83626f3575c827c8faefab0372085a0cb
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/fabricbot-config
+  repository_id: 468846284
+  url: https://github.com/dotnet/fabricbot-config
+  description: Scripts for managing fabricbot configurations in the dotnet repos
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-09T01:58:41Z'
+  stars: 4
+  readme_url: https://github.com/dotnet/fabricbot-config/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a90b36e97479d4e8dc98e9da595d9040939c814e
+  manifest_paths: []
+  source_files_inspected:
+  - src/issueAndPullRequestTasks/index.js
+  - src/projectBoardTasks/index.js
+  - src/areaPods.js
+  - src/generate.js
+  repository_tree:
+    status: captured
+    sha: d969228997b392b92e28597e8f0fd3897fc1f39e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Several of the dotnet organization repositories use a utility called FabricBot to automate our GitHub
+    issue/PR practices. FabricBot is configured through .github/fabricbot.json files within the repositories. This
+    dotnet/fabricbot-config repository contains scripts used to generate/maintain those configurations.
+  why_used: Scripts for managing fabricbot configurations in the dotnet repos
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/issueAndPullRequestTasks/index.js,
+    src/projectBoardTasks/index.js, src/areaPods.js, src/generate.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/fabricbot-config/blob/main/README.md
+  path: README.md
+  blob_sha: a90b36e97479d4e8dc98e9da595d9040939c814e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 71188
+    PowerShell: 370
+    Shell: 370
+- type: Git tree
+  status: captured
+  sha: d969228997b392b92e28597e8f0fd3897fc1f39e
+  truncated: false
+- type: source_file
+  path: src/issueAndPullRequestTasks/index.js
+  blob_sha: 9c7c10289baf899ff42c506344b5ab48e1c8c3e3
+  retrieved: true
+- type: source_file
+  path: src/projectBoardTasks/index.js
+  blob_sha: d9b1c74adee3e278f4193ca0370830639f007f0d
+  retrieved: true
+- type: source_file
+  path: src/areaPods.js
+  blob_sha: 330cff9fd5f76ef1389eff13f14f2fc8ef37c5cf
+  retrieved: true
+- type: source_file
+  path: src/generate.js
+  blob_sha: 98b2d990f82116eee28e673631af252b7e7adc06
+  retrieved: true

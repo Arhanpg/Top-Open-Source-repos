@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:57:22+00:00'
+evidence_fingerprint: a54f25e332be05408be226d34b3d5ed43c5b18a0fb6ba5c6766ab29f45e12002
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/fsm-shell
+  repository_id: 167380213
+  url: https://github.com/SAP/fsm-shell
+  description: Client library for applications rendered in FSM shell host
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-07T07:10:36Z'
+  stars: 7
+  readme_url: https://github.com/SAP/fsm-shell/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c2df52dda45e620047bf1d31156d7e2fc62fff43
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/models/index.ts
+  - src/models/org-data/index.ts
+  - cypress/plugins/index.js
+  repository_tree:
+    status: captured
+    sha: baa547a8f7ede485bab660115f3bc46c578922ef
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Full documentation can be found online: https://sap.github.io/fsm-shell/.'
+  why_used: Client library for applications rendered in FSM shell host
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jasmine'
+    - '@types/jasminewd2'
+    - '@types/node'
+    - '@types/sinon'
+    - ajv
+    - ajv-draft-04
+    - copyfiles
+    - coveralls
+    - cypress
+    - docsify-cli
+    - dot-prop
+    - git-rev
+    - husky
+    - jasmine-core
+    - jasmine-spec-reporter
+    - karma
+    - karma-bamboo-reporter
+    - karma-chrome-launcher
+    - karma-cli
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - karma-mocha-reporter
+    - karma-typescript
+    - lint-staged
+    - lodash
+    - minimist
+    - mocha
+    - nyc
+    - prettier
+    - pretty-quick
+    - rollup
+    - rollup-plugin-filesize
+    - rollup-plugin-typescript2
+    - sinon
+    - start-server-and-test
+    - tslib
+    - tslint
+    - tslint-config-prettier
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/models/index.ts,
+    src/models/org-data/index.ts, cypress/plugins/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/fsm-shell/blob/master/README.md
+  path: README.md
+  blob_sha: c2df52dda45e620047bf1d31156d7e2fc62fff43
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 4ea434a54bbb331be42936daa87d9ea460919309
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 147916
+    JavaScript: 7928
+    Shell: 75
+- type: Git tree
+  status: captured
+  sha: baa547a8f7ede485bab660115f3bc46c578922ef
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: b14d4593035f788fe94005277cca6b289a7c4bc7
+  retrieved: true
+- type: source_file
+  path: src/models/index.ts
+  blob_sha: b4b4242764d0ecba45dd7e12ca7f0cb28c9f3b01
+  retrieved: true
+- type: source_file
+  path: src/models/org-data/index.ts
+  blob_sha: d41360e6fe8d3bf441514795ce57f207159a7919
+  retrieved: true
+- type: source_file
+  path: cypress/plugins/index.js
+  blob_sha: 8dd144a6c1a9a7abaacb97bfd88c4adad6f0be0e
+  retrieved: true

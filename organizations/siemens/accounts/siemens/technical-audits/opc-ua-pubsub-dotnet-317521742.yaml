@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:08:10+00:00'
+evidence_fingerprint: 6296f4f66a76d908aa0fa828c5bfa212a7faa1c253fefd6f2e0e0db0bacc772a
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/opc-ua-pubsub-dotnet
+  repository_id: 317521742
+  url: https://github.com/siemens/opc-ua-pubsub-dotnet
+  description: opc-ua-pubsub-dotnet is a library which implements OPC UA PubSub encoding and decoding in a simplified
+    way.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-06T09:41:25Z'
+  stars: 30
+  readme_url: https://github.com/siemens/opc-ua-pubsub-dotnet/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bc9b7149ab4b17ccb8e91fa34df2add6ecc5bd19
+  manifest_paths:
+  - build/Docker/Dockerfile
+  source_files_inspected:
+  - src/Binary/BaseType.cs
+  - src/Binary/Common.cs
+  - src/Binary/ConfigurationVersion.cs
+  - src/Binary/DataPoints/ComplexMeasuredValue.cs
+  repository_tree:
+    status: captured
+    sha: 27dddbb72444cc4e0b4118a41f9630ef0c8349d4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: opc-ua-pubsub-dotnet is a library which implements OPC UA PubSub encoding and decoding in a simplified
+    way.
+  why_used: opc-ua-pubsub-dotnet is a library which implements OPC UA PubSub encoding and decoding in a simplified
+    way.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Dockerfile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Binary/BaseType.cs,
+    src/Binary/Common.cs, src/Binary/ConfigurationVersion.cs, src/Binary/DataPoints/ComplexMeasuredValue.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/opc-ua-pubsub-dotnet/blob/main/README.md
+  path: README.md
+  blob_sha: bc9b7149ab4b17ccb8e91fa34df2add6ecc5bd19
+  retrieved: true
+- type: manifest
+  path: build/Docker/Dockerfile
+  blob_sha: 1e657bd52dc81dd1ff2467591feaf6b425a63244
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 661457
+    Dockerfile: 1143
+    Batchfile: 271
+- type: Git tree
+  status: captured
+  sha: 27dddbb72444cc4e0b4118a41f9630ef0c8349d4
+  truncated: false
+- type: source_file
+  path: src/Binary/BaseType.cs
+  blob_sha: 25ce2cb40da72a3fb35cd912b0426b9ed0a664c0
+  retrieved: true
+- type: source_file
+  path: src/Binary/Common.cs
+  blob_sha: f3868e9eafd6b1255e706e548f0b64d3cca4fbbc
+  retrieved: true
+- type: source_file
+  path: src/Binary/ConfigurationVersion.cs
+  blob_sha: f43f20c4cfe23f8a1c359f136c30f40fd3399b9a
+  retrieved: true
+- type: source_file
+  path: src/Binary/DataPoints/ComplexMeasuredValue.cs
+  blob_sha: c3ac50f543d36ee568ee623b8255a10d6952b0f9
+  retrieved: true

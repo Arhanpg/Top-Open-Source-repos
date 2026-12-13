@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:04:42+00:00'
+evidence_fingerprint: 84185ea8e384d62c992f8670f9f93d694d5174f29cfb5a2f8e61336ecac2df54
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/features
+  repository_id: 63894323
+  url: https://github.com/dotnet/features
+  description: This repository contains the source of the .NET Feature catalog
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-09-25T21:00:21Z'
+  stars: 15
+  readme_url: https://github.com/dotnet/features/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 24f6bf30880096417c6c1971f423aec577f30531
+  manifest_paths:
+  - web/NETCatalog.API/Dockerfile
+  source_files_inspected:
+  - client/NETCatalog.App.Droid/MainActivity.cs
+  - client/NETCatalog.App.Droid/Properties/AssemblyInfo.cs
+  - client/NETCatalog.App.Droid/Resources/Resource.Designer.cs
+  - client/NETCatalog.App.iOS/AppDelegate.cs
+  repository_tree:
+    status: captured
+    sha: 1be58248b549e79b9fd787d49ddfe77d0410e66d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the source of the .NET Feature catalog. It is compromised of multiple apps:'
+  why_used: This repository contains the source of the .NET Feature catalog
+  core_features:
+  - name: ASP.NET Core 1.0 Web API backend
+    description: ASP.NET Core 1.0 Web API backend
+    evidence:
+    - README.md#.NET Feature Catalog
+  - name: .NET Core 1.0 command line teleprompter
+    description: .NET Core 1.0 command line teleprompter
+    evidence:
+    - README.md#.NET Feature Catalog
+  - name: Xamarin Forms iOS, Android, and UWP app
+    description: Xamarin Forms iOS, Android, and UWP app
+    evidence:
+    - README.md#.NET Feature Catalog
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: client/NETCatalog.App.Droid/MainActivity.cs,
+    client/NETCatalog.App.Droid/Properties/AssemblyInfo.cs, client/NETCatalog.App.Droid/Resources/Resource.Designer.cs,
+    client/NETCatalog.App.iOS/AppDelegate.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/features/blob/master/README.md
+  path: README.md
+  blob_sha: 24f6bf30880096417c6c1971f423aec577f30531
+  retrieved: true
+- type: manifest
+  path: web/NETCatalog.API/Dockerfile
+  blob_sha: e938221ccb3592bfed23db247674c3a6c5c432f4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 55457
+- type: Git tree
+  status: captured
+  sha: 1be58248b549e79b9fd787d49ddfe77d0410e66d
+  truncated: false
+- type: source_file
+  path: client/NETCatalog.App.Droid/MainActivity.cs
+  blob_sha: 6f6f0161abdfe40cf8ac4eac203469db0eb08e49
+  retrieved: true
+- type: source_file
+  path: client/NETCatalog.App.Droid/Properties/AssemblyInfo.cs
+  blob_sha: 19be70a888c0399fcc28e3c769e221c06dcbbc46
+  retrieved: true
+- type: source_file
+  path: client/NETCatalog.App.Droid/Resources/Resource.Designer.cs
+  blob_sha: f8f0912924d8e299a1ca344401b40b565bf89082
+  retrieved: true
+- type: source_file
+  path: client/NETCatalog.App.iOS/AppDelegate.cs
+  blob_sha: 40e0e7c9c8448d5c91f667e0489553d51dba3264
+  retrieved: true

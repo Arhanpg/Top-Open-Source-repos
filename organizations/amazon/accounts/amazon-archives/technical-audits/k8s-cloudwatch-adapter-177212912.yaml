@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:11:16+00:00'
+evidence_fingerprint: 73911bd9cfe61e7fb36fa3d5c9df609aa90654ec04afbf29095a2c2ee190d7d0
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/k8s-cloudwatch-adapter
+  repository_id: 177212912
+  url: https://github.com/amazon-archives/k8s-cloudwatch-adapter
+  description: An implementation of Kubernetes Custom Metrics API for Amazon CloudWatch
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-09-24T16:17:36Z'
+  stars: 158
+  readme_url: https://github.com/amazon-archives/k8s-cloudwatch-adapter/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8b339d93f5a4c4a7d0c2dd19019df090533ea358
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - deploy/Dockerfile
+  - samples/sqs/Makefile
+  - samples/sqs/consumer/Dockerfile
+  source_files_inspected:
+  - samples/sqs/consumer/main.go
+  - samples/sqs/producer/main.go
+  - cmd/adapter/adapter.go
+  - pkg/apis/metrics/register.go
+  repository_tree:
+    status: captured
+    sha: c0f4301f870e8a0c422ef0cc1ab7a8ba98241a9c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: release](https://img.shields.io/github/release/awslabs/k8s-cloudwatch-adapter/all.svg)](https://github.com/awslabs/k8s-cloudwatch-adapter/releases)
+    size](https://shields.beevelop.com/docker/image/image-size/chankh/k8s-cloudwatch-adapter/latest.svg)](https://hub.docker.com/r/chankh/k8s-cloudwatch-adapter)
+    layers](https://shields.beevelop.com/docker/image/layers/chankh/k8s-cloudwatch-adapter/latest.svg)](https://hub.docker.com/r/chankh/k8s-cloudwatch-adapter)
+    pulls](https://shields.beevelop.com/docker/pulls/chankh/k8s-cloudwatch-adapter.svg)](https://hub.docker.com/r/chankh/k8s-cloudwatch-adapter)
+  why_used: An implementation of Kubernetes Custom Metrics API for Amazon CloudWatch
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Mustache
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-sdk-go
+    - github.com/kubernetes-incubator/custom-metrics-apiserver
+    - github.com/pkg/errors
+    - gopkg.in/yaml.v2
+    - k8s.io/apimachinery
+    - k8s.io/apiserver
+    - k8s.io/client-go
+    - k8s.io/code-generator
+    - k8s.io/component-base
+    - k8s.io/klog
+    - k8s.io/metrics
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/sqs/consumer/main.go,
+    samples/sqs/producer/main.go, cmd/adapter/adapter.go, pkg/apis/metrics/register.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/k8s-cloudwatch-adapter/blob/master/README.md
+  path: README.md
+  blob_sha: 8b339d93f5a4c4a7d0c2dd19019df090533ea358
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 0e6998e3597614f95fb11a588fa5211e7a351772
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: c836f7da9487bddc26aba9531d21f43df339b8a6
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 87ab53f05cf5199d0b9c423ad6b90beb98ffec12
+  retrieved: true
+- type: manifest
+  path: deploy/Dockerfile
+  blob_sha: 818265a30f0e88fff1e52f64c985bd6a4394fb0c
+  retrieved: true
+- type: manifest
+  path: samples/sqs/Makefile
+  blob_sha: 9e3e04612487811af3c69a7fb77c064bbcb3540f
+  retrieved: true
+- type: manifest
+  path: samples/sqs/consumer/Dockerfile
+  blob_sha: 9be88b7d07653383a7c8565b54534104c70094f0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 47789
+    Shell: 4432
+    Mustache: 3837
+    Makefile: 1796
+    Dockerfile: 661
+- type: Git tree
+  status: captured
+  sha: c0f4301f870e8a0c422ef0cc1ab7a8ba98241a9c
+  truncated: false
+- type: source_file
+  path: samples/sqs/consumer/main.go
+  blob_sha: 86ca1f85ecf2b75f69db16423e826d8f0eab5d20
+  retrieved: true
+- type: source_file
+  path: samples/sqs/producer/main.go
+  blob_sha: 342028a58eca2461ba4779b54bc0fa04f0579080
+  retrieved: true
+- type: source_file
+  path: cmd/adapter/adapter.go
+  blob_sha: b1e2d5b2e933b8d8fd291d2fb30ed05b396c6200
+  retrieved: true
+- type: source_file
+  path: pkg/apis/metrics/register.go
+  blob_sha: 3b76cb0076fd453dee948f846e01642a0db2daff
+  retrieved: true

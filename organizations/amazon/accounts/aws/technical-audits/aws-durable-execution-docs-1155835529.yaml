@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:06:18+00:00'
+evidence_fingerprint: 3a31e3e415ae57ce03ca146f621bbedd742b056fb91035b12bda668e4ac0e726
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-durable-execution-docs
+  repository_id: 1155835529
+  url: https://github.com/aws/aws-durable-execution-docs
+  description: AWS Lambda durable functions technical documentation
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T03:15:48Z'
+  stars: 17
+  readme_url: https://github.com/aws/aws-durable-execution-docs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4717044c317c0981067d7997abb3d63555e967cb
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - scripts/check_example_refs.py
+  - scripts/vendor_glightbox.py
+  - scripts/vendor_mermaid.py
+  repository_tree:
+    status: captured
+    sha: b6c7b89207af620055653a63440e68000f8ae065
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the source for the AWS Lambda Durable Execution SDK documentation website at
+    https://docs.aws.amazon.com/durable-execution, providing comprehensive guides and references for building resilient,
+    long-running applications with AWS Lambda durable functions across multiple programming languages.
+  why_used: AWS Lambda durable functions technical documentation
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/check_example_refs.py,
+    scripts/vendor_glightbox.py, scripts/vendor_mermaid.py'
+  setup_and_usage:
+  - 'Getting started with the docs: Zensical builds this site from Markdown to HTML.'
+  - 'Getting started with the docs: python -m venv ~/.venvs/zensical'
+  - 'Getting started with the docs: source ~/.venvs/zensical/bin/activate'
+  limitations:
+  - 'Security: See CONTRIBUTING for more'
+  - 'Security: information on reporting security issues.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-durable-execution-docs/blob/main/README.md
+  path: README.md
+  blob_sha: 4717044c317c0981067d7997abb3d63555e967cb
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: bd2a0d5084683e826e4cd9b9cdb9e69c4d14a681
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 15937
+    HTML: 415
+- type: Git tree
+  status: captured
+  sha: b6c7b89207af620055653a63440e68000f8ae065
+  truncated: false
+- type: source_file
+  path: scripts/check_example_refs.py
+  blob_sha: eb04358ec9124e8db6567177846193e3ace1e17e
+  retrieved: true
+- type: source_file
+  path: scripts/vendor_glightbox.py
+  blob_sha: fa70a01ea3d21529c4022512fe3a697a9e3cdd32
+  retrieved: true
+- type: source_file
+  path: scripts/vendor_mermaid.py
+  blob_sha: 76679179b64a7b90ee74e35633b2051eb42c528f
+  retrieved: true

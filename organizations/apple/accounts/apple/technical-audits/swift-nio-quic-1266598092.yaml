@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:56:34+00:00'
+evidence_fingerprint: 9b46bb49d72891101a29723476436be80d5625575f8f8a09f3066c0423945614
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-nio-quic
+  repository_id: 1266598092
+  url: https://github.com/apple/swift-nio-quic
+  description: QUIC support for SwiftNIO
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T17:40:06Z'
+  stars: 59
+  readme_url: https://github.com/apple/swift-nio-quic/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5dc1213c5246433b12890164dcb9b2c53fa6db65
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - Sources/NIOQUIC/BufferPool.swift
+  - Sources/NIOQUIC/Collections/PagedBuffer.swift
+  - Sources/NIOQUIC/ConnectionAdmissionController.swift
+  repository_tree:
+    status: captured
+    sha: 66e607bdd95038c4e8dd2ee989e0d238a105bfe4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SwiftNIO QUIC provides bindings between [SwiftNIO][swift-nio] and a Swift implementation of the QUIC
+    network protocol from [Swift Network Evolution][swift-network]. It makes use of [Swift TLS][swift-tls] and [SwiftNIO
+    QUIC Helpers][swift-nio-quic-helpers] and integrates with [SwiftNIO HTTP/3][swift-nio-http3].
+  why_used: QUIC support for SwiftNIO
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/NIOQUIC/BufferPool.swift,
+    Sources/NIOQUIC/Collections/PagedBuffer.swift, Sources/NIOQUIC/ConnectionAdmissionController.swift'
+  setup_and_usage:
+  - 'Quick Start: The following snippet contains a Swift Package manifest to use SwiftNIO QUIC:'
+  - 'Quick Start: // swift-tools-version: 6.4'
+  - 'Quick Start: import PackageDescription'
+  - 'Quick Start: let package = Package('
+  - 'Quick Start: .package(url: "https://github.com/apple/swift-nio.git", from: "2.100.0"),'
+  - 'Quick Start: .package(url: "https://github.com/apple/swift-nio-quic", .upToNextMinor(from: "0.6.0")),'
+  - 'Quick Start: .product(name: "NIOQUIC", package: "swift-nio-quic"),'
+  - 'Quick Start: .product(name: "NIOCore", package: "swift-nio"),'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-nio-quic/blob/main/README.md
+  path: README.md
+  blob_sha: 5dc1213c5246433b12890164dcb9b2c53fa6db65
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 1751803
+- type: Git tree
+  status: captured
+  sha: 66e607bdd95038c4e8dd2ee989e0d238a105bfe4
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: ddb501c5ea018540b89aa0f194eaec1d23b358ab
+  retrieved: true
+- type: source_file
+  path: Sources/NIOQUIC/BufferPool.swift
+  blob_sha: 5c9de4a10f6060e45f33470cd3891c364713ee10
+  retrieved: true
+- type: source_file
+  path: Sources/NIOQUIC/Collections/PagedBuffer.swift
+  blob_sha: 6d5c5996de821ad5baafa6f5a4ce500c5997c414
+  retrieved: true
+- type: source_file
+  path: Sources/NIOQUIC/ConnectionAdmissionController.swift
+  blob_sha: 238094efaa949c8d955677c2f794dbce63d394da
+  retrieved: true

@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:03:53+00:00'
+evidence_fingerprint: 4bcd0d15a508346ff4b2b1f54139216e3b85de1d5ae457dde20c63daae7bd7dd
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/acclerate-research-with-real-world-data-using-aws-data-exchange-for-amazon-redshift
+  repository_id: 728273092
+  url: https://github.com/aws-samples/acclerate-research-with-real-world-data-using-aws-data-exchange-for-amazon-redshift
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-12T19:11:16Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/acclerate-research-with-real-world-data-using-aws-data-exchange-for-amazon-redshift/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3cd2751ba57f57365fe436216a806046d1176212
+  manifest_paths: []
+  source_files_inspected:
+  - 04-lambda/src/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: a29bd257a74a799f4dc146bbf047a94fbefe5c74
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Ensure that the AWS CLI is configured and ready to work with AWS. For additional information, refer to
+    the documentation. AWS allows you to configure credentials via environment variables, the IAM Identity Center,
+    or a configuration file. For more information, please visit this page.
+  why_used: Ensure that the AWS CLI is configured and ready to work with AWS. For additional information, refer
+    to the documentation. AWS allows you to configure credentials via environment variables, the IAM Identity Center,
+    or a configuration file. For more information, please visit this page.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 04-lambda/src/lambda_function.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/acclerate-research-with-real-world-data-using-aws-data-exchange-for-amazon-redshift/blob/main/README.md
+  path: README.md
+  blob_sha: 3cd2751ba57f57365fe436216a806046d1176212
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 912
+- type: Git tree
+  status: captured
+  sha: a29bd257a74a799f4dc146bbf047a94fbefe5c74
+  truncated: false
+- type: source_file
+  path: 04-lambda/src/lambda_function.py
+  blob_sha: f6f2da75ca201d7c470ea28e05890045aab04262
+  retrieved: true

@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:51:02+00:00'
+evidence_fingerprint: 1415b4e59231a961dcc645e096a8cd1e14082df889d6a3fab91f5047de0ee4af
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-qldb-driver-rust
+  repository_id: 301300413
+  url: https://github.com/awslabs/amazon-qldb-driver-rust
+  description: 'A Rust implementation of a driver for Amazon QLDB. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-14T03:33:26Z'
+  stars: 16
+  readme_url: https://github.com/awslabs/amazon-qldb-driver-rust/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 51d951b2874d3e69d73c2ae289fe5c010599aed2
+  manifest_paths:
+  - Cargo.toml
+  - amazon-qldb-driver-core/Cargo.toml
+  - amazon-qldb-driver/Cargo.toml
+  source_files_inspected:
+  - amazon-qldb-driver-core/src/lib.rs
+  - amazon-qldb-driver/src/lib.rs
+  - amazon-qldb-driver-core/src/api.rs
+  - amazon-qldb-driver-core/src/driver.rs
+  repository_tree:
+    status: captured
+    sha: 2c9af511486182271c4dd288c19374cbf93e2b23
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the Rust driver for Amazon Quantum Ledger Database (QLDB), which allows Rust developers to write
+    software that makes use of Amazon QLDB.
+  why_used: A Rust implementation of a driver for Amazon QLDB.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-qldb-driver-core
+    - ansi_term
+    - anyhow
+    - async-trait
+    - aws-config
+    - aws-sdk-qldbsession
+    - aws-smithy-client
+    - aws-smithy-http
+    - aws-types
+    - bb8
+    - bytes
+    - futures
+    - hex-literal
+    - http
+    - ion-c-sys
+    - ion-rs
+    - rand
+    - sha2
+    - thiserror
+    - tokio
+    - tracing
+    - tracing-subscriber
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: amazon-qldb-driver-core/src/lib.rs,
+    amazon-qldb-driver/src/lib.rs, amazon-qldb-driver-core/src/api.rs, amazon-qldb-driver-core/src/driver.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-qldb-driver-rust/blob/main/README.md
+  path: README.md
+  blob_sha: 51d951b2874d3e69d73c2ae289fe5c010599aed2
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 22f3204d80f63731b68b14e891cf30c9d05ad8e2
+  retrieved: true
+- type: manifest
+  path: amazon-qldb-driver-core/Cargo.toml
+  blob_sha: 0f3c8045e983368c270b8f7c17916862e5faaf54
+  retrieved: true
+- type: manifest
+  path: amazon-qldb-driver/Cargo.toml
+  blob_sha: 0089770856f4d03df3b00ae787798132fbabe1db
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 69958
+- type: Git tree
+  status: captured
+  sha: 2c9af511486182271c4dd288c19374cbf93e2b23
+  truncated: false
+- type: source_file
+  path: amazon-qldb-driver-core/src/lib.rs
+  blob_sha: 4dbb875785a15aa54bc5407e7750cc6b75cb7c7a
+  retrieved: true
+- type: source_file
+  path: amazon-qldb-driver/src/lib.rs
+  blob_sha: b09b687e2b3b56d08dfacddf67fede92a4cdb220
+  retrieved: true
+- type: source_file
+  path: amazon-qldb-driver-core/src/api.rs
+  blob_sha: a8f6980c3c821f7f26030891bd73013ee20c3c90
+  retrieved: true
+- type: source_file
+  path: amazon-qldb-driver-core/src/driver.rs
+  blob_sha: dae44bb0417365eb110d6906f70517c5c3d046c8
+  retrieved: true

@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:47:49+00:00'
+evidence_fingerprint: f2ffcb580879124c3173f3b28a972cb1496899a0fd44c861b51312bc14ffbeb6
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-dotnet-distributed-cache-provider
+  repository_id: 507124556
+  url: https://github.com/aws/aws-dotnet-distributed-cache-provider
+  description: An IDistributedCache implementation backed by Amazon DynamoDB.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-27T17:21:27Z'
+  stars: 47
+  readme_url: https://github.com/aws/aws-dotnet-distributed-cache-provider/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cb57c4fdb7b0a042ed9a340f01dcd9347f3b18bf
+  manifest_paths: []
+  source_files_inspected:
+  - src/AWS.DistributedCacheProvider/DynamoDBDistributedCache.cs
+  - src/AWS.DistributedCacheProvider/DynamoDBDistributedCacheException.cs
+  - src/AWS.DistributedCacheProvider/DynamoDBDistributedCacheOptions.cs
+  - src/AWS.DistributedCacheProvider/ExtensionMethods.cs
+  repository_tree:
+    status: captured
+    sha: 6ef45c97ed1510432818c70015c2adf06e34a59d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS .NET Distributed Cache Provider provides an implementation of the ASP.NET Core interface IDistributedCache
+    backed by Amazon DynamoDB. A common use of an IDistributedCache implementation is to store ephemeral, non-critical
+    session state data in ASP.NET Core applications.
+  why_used: An IDistributedCache implementation backed by Amazon DynamoDB.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AWS.DistributedCacheProvider/DynamoDBDistributedCache.cs,
+    src/AWS.DistributedCacheProvider/DynamoDBDistributedCacheException.cs, src/AWS.DistributedCacheProvider/DynamoDBDistributedCacheOptions.cs,
+    src/AWS.DistributedCacheProvider/ExtensionMethods.cs'
+  setup_and_usage:
+  - 'Getting Started: Install the AWS.AspNetCore.DistributedCacheProvider package from NuGet.'
+  - 'Getting Started: .NET uses dependency injection to provide services to different objects that rely on them.
+    This library provides extensions to assist the user in injecting this implementation of IDistributedCache as
+    a service for other objects to consume.'
+  limitations:
+  - 'Security: The AWS .NET Distributed Cache Provider relies on the AWS SDK for .NET for communicating with AWS.
+    Refer to the security section in the AWS SDK for .NET Developer Guide for more information.'
+  - 'Security: If you discover a potential security issue, refer to the security policy for reporting information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-dotnet-distributed-cache-provider/blob/main/README.md
+  path: README.md
+  blob_sha: cb57c4fdb7b0a042ed9a340f01dcd9347f3b18bf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 132691
+- type: Git tree
+  status: captured
+  sha: 6ef45c97ed1510432818c70015c2adf06e34a59d
+  truncated: false
+- type: source_file
+  path: src/AWS.DistributedCacheProvider/DynamoDBDistributedCache.cs
+  blob_sha: cfd5b84f75969711c7f4f31f4998f190ed021ac1
+  retrieved: true
+- type: source_file
+  path: src/AWS.DistributedCacheProvider/DynamoDBDistributedCacheException.cs
+  blob_sha: 0ecae767ce79c2a5194a5c625624b4a0e61273f6
+  retrieved: true
+- type: source_file
+  path: src/AWS.DistributedCacheProvider/DynamoDBDistributedCacheOptions.cs
+  blob_sha: 4931acc40cbc8b7ee03f22e9bf52c4f0f2aecd79
+  retrieved: true
+- type: source_file
+  path: src/AWS.DistributedCacheProvider/ExtensionMethods.cs
+  blob_sha: 17f8d7ab82c6df32eab43c88a715506f05010773
+  retrieved: true

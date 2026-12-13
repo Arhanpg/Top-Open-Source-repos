@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:12:35+00:00'
+evidence_fingerprint: cbf029789e2bad0bbdb806e7c5ca3fe491c5a6b80494933161ec1c10713c1ead
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AirSim-Drone-Racing-VAE-Imitation
+  repository_id: 218870595
+  url: https://github.com/microsoft/AirSim-Drone-Racing-VAE-Imitation
+  description: 'Code associated with our paper "Learning Visuomotor Policies for Aerial Navigation Using Cross-Modal
+    Representations": https://arxiv.org/abs/1909.06993'
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-27T12:58:02Z'
+  stars: 231
+  readme_url: https://github.com/microsoft/AirSim-Drone-Racing-VAE-Imitation/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f4cb9be07507470d45a8c31170bd425c626159e6
+  manifest_paths: []
+  source_files_inspected:
+  - datagen/img_generator/main.py
+  - cmvae/eval_cmvae.py
+  - cmvae/train_cmvae.py
+  repository_tree:
+    status: captured
+    sha: 6fb0e05487b0549565d53cf03aebea96e94615a4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides a code base to evaluate and train models from the paper "*Learning Visuomotor
+    Policies for Aerial Navigation Using Cross-Modal Representations*".
+  why_used: 'Code associated with our paper "Learning Visuomotor Policies for Aerial Navigation Using Cross-Modal
+    Representations": https://arxiv.org/abs/1909.06993'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: datagen/img_generator/main.py,
+    cmvae/eval_cmvae.py, cmvae/train_cmvae.py, datagen/action_generator/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AirSim-Drone-Racing-VAE-Imitation/blob/master/README.md
+  path: README.md
+  blob_sha: f4cb9be07507470d45a8c31170bd425c626159e6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 112665
+- type: Git tree
+  status: captured
+  sha: 6fb0e05487b0549565d53cf03aebea96e94615a4
+  truncated: false
+- type: source_file
+  path: datagen/img_generator/main.py
+  blob_sha: 72e165220b36e49cad2b235c7f6d5af63525a0d5
+  retrieved: true
+- type: source_file
+  path: cmvae/eval_cmvae.py
+  blob_sha: 0f7ef9bdd51a2057e4966b67c1ab53d8391787c4
+  retrieved: true
+- type: source_file
+  path: cmvae/train_cmvae.py
+  blob_sha: 9cb71f7bcafa7f49c3f9d65a959f500252a67396
+  retrieved: true
+- type: source_file
+  path: datagen/action_generator/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

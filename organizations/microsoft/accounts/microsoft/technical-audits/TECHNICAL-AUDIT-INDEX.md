@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-12T17:30:50+00:00
+Updated: 2026-12-13T09:13:50+00:00
 
 ## Status counts
 
-- evidence_only: 148
+- evidence_only: 158
 - manual_reviewed: 3
 
 ## Repository dossiers
@@ -81,9 +81,13 @@ Updated: 2026-12-12T17:30:50+00:00
 | agents-for-enhanced-customer-care-solution-accelerator-924884794 | evidence_only | [agents-for-enhanced-customer-care-solution-accelerator-924884794.md](agents-for-enhanced-customer-care-solution-accelerator-924884794.md) | [agents-for-enhanced-customer-care-solution-accelerator-924884794.yaml](agents-for-enhanced-customer-care-solution-accelerator-924884794.yaml) |
 | agents-for-js-884413911 | evidence_only | [agents-for-js-884413911.md](agents-for-js-884413911.md) | [agents-for-js-884413911.yaml](agents-for-js-884413911.yaml) |
 | agents-for-net-884411799 | evidence_only | [agents-for-net-884411799.md](agents-for-net-884411799.md) | [agents-for-net-884411799.yaml](agents-for-net-884411799.yaml) |
+| agents-for-python-898179892 | evidence_only | [agents-for-python-898179892.md](agents-for-python-898179892.md) | [agents-for-python-898179892.yaml](agents-for-python-898179892.yaml) |
 | agents-league-aisf-regulations-1239214607 | evidence_only | [agents-league-aisf-regulations-1239214607.md](agents-league-aisf-regulations-1239214607.md) | [agents-league-aisf-regulations-1239214607.yaml](agents-league-aisf-regulations-1239214607.yaml) |
 | agents-m365copilot-951112046 | evidence_only | [agents-m365copilot-951112046.md](agents-m365copilot-951112046.md) | [agents-m365copilot-951112046.yaml](agents-m365copilot-951112046.yaml) |
 | agentschema-1087506697 | evidence_only | [agentschema-1087506697.md](agentschema-1087506697.md) | [agentschema-1087506697.yaml](agentschema-1087506697.yaml) |
+| agentsclientsdk-android-996592743 | evidence_only | [agentsclientsdk-android-996592743.md](agentsclientsdk-android-996592743.md) | [agentsclientsdk-android-996592743.yaml](agentsclientsdk-android-996592743.yaml) |
+| agentsclientsdk-ios-1000674124 | evidence_only | [agentsclientsdk-ios-1000674124.md](agentsclientsdk-ios-1000674124.md) | [agentsclientsdk-ios-1000674124.yaml](agentsclientsdk-ios-1000674124.yaml) |
+| agentsclientsdk-windows-1007628832 | evidence_only | [agentsclientsdk-windows-1007628832.md](agentsclientsdk-windows-1007628832.md) | [agentsclientsdk-windows-1007628832.yaml](agentsclientsdk-windows-1007628832.yaml) |
 | agic-installer-assistant-527419290 | evidence_only | [agic-installer-assistant-527419290.md](agic-installer-assistant-527419290.md) | [agic-installer-assistant-527419290.yaml](agic-installer-assistant-527419290.yaml) |
 | ahs-appservicedotnet-169285878 | evidence_only | [ahs-appservicedotnet-169285878.md](ahs-appservicedotnet-169285878.md) | [ahs-appservicedotnet-169285878.yaml](ahs-appservicedotnet-169285878.yaml) |
 | ai-206429675 | evidence_only | [ai-206429675.md](ai-206429675.md) | [ai-206429675.yaml](ai-206429675.yaml) |
@@ -102,6 +106,7 @@ Updated: 2026-12-12T17:30:50+00:00
 | ai-solution-review-1361828208 | evidence_only | [ai-solution-review-1361828208.md](ai-solution-review-1361828208.md) | [ai-solution-review-1361828208.yaml](ai-solution-review-1361828208.yaml) |
 | ai-solutions-intelligence-dashboard-1212819251 | evidence_only | [ai-solutions-intelligence-dashboard-1212819251.md](ai-solutions-intelligence-dashboard-1212819251.md) | [ai-solutions-intelligence-dashboard-1212819251.yaml](ai-solutions-intelligence-dashboard-1212819251.yaml) |
 | ai-system-292170212 | evidence_only | [ai-system-292170212.md](ai-system-292170212.md) | [ai-system-292170212.yaml](ai-system-292170212.yaml) |
+| ai-with-pgsql-1056614252 | evidence_only | [ai-with-pgsql-1056614252.md](ai-with-pgsql-1056614252.md) | [ai-with-pgsql-1056614252.yaml](ai-with-pgsql-1056614252.yaml) |
 | ai2bmd-564322471 | evidence_only | [ai2bmd-564322471.md](ai2bmd-564322471.md) | [ai2bmd-564322471.yaml](ai2bmd-564322471.yaml) |
 | ai4fluidsimulations-520658379 | evidence_only | [ai4fluidsimulations-520658379.md](ai4fluidsimulations-520658379.md) | [ai4fluidsimulations-520658379.yaml](ai4fluidsimulations-520658379.yaml) |
 | aiagentsforitops-1218446685 | evidence_only | [aiagentsforitops-1218446685.md](aiagentsforitops-1218446685.md) | [aiagentsforitops-1218446685.yaml](aiagentsforitops-1218446685.yaml) |
@@ -116,8 +121,13 @@ Updated: 2026-12-12T17:30:50+00:00
 | aiinstitute-157650344 | evidence_only | [aiinstitute-157650344.md](aiinstitute-157650344.md) | [aiinstitute-157650344.yaml](aiinstitute-157650344.yaml) |
 | aimagery-789044775 | evidence_only | [aimagery-789044775.md](aimagery-789044775.md) | [aimagery-789044775.yaml](aimagery-789044775.yaml) |
 | aimfgignited-970313893 | evidence_only | [aimfgignited-970313893.md](aimfgignited-970313893.md) | [aimfgignited-970313893.yaml](aimfgignited-970313893.yaml) |
+| aion-instruct-preview-sample-1255435041 | evidence_only | [aion-instruct-preview-sample-1255435041.md](aion-instruct-preview-sample-1255435041.md) | [aion-instruct-preview-sample-1255435041.yaml](aion-instruct-preview-sample-1255435041.yaml) |
 | aiopslab-870943356 | evidence_only | [aiopslab-870943356.md](aiopslab-870943356.md) | [aiopslab-870943356.yaml](aiopslab-870943356.yaml) |
 | aireferencearchitectures-178553369 | evidence_only | [aireferencearchitectures-178553369.md](aireferencearchitectures-178553369.md) | [aireferencearchitectures-178553369.yaml](aireferencearchitectures-178553369.yaml) |
+| airsim-81887991 | evidence_only | [airsim-81887991.md](airsim-81887991.md) | [airsim-81887991.yaml](airsim-81887991.yaml) |
+| airsim-drone-racing-lab-263128287 | evidence_only | [airsim-drone-racing-lab-263128287.md](airsim-drone-racing-lab-263128287.md) | [airsim-drone-racing-lab-263128287.yaml](airsim-drone-racing-lab-263128287.yaml) |
+| airsim-drone-racing-lab-source-610977615 | evidence_only | [airsim-drone-racing-lab-source-610977615.md](airsim-drone-racing-lab-source-610977615.md) | [airsim-drone-racing-lab-source-610977615.yaml](airsim-drone-racing-lab-source-610977615.yaml) |
+| airsim-drone-racing-vae-imitation-218870595 | evidence_only | [airsim-drone-racing-vae-imitation-218870595.md](airsim-drone-racing-vae-imitation-218870595.md) | [airsim-drone-racing-vae-imitation-218870595.yaml](airsim-drone-racing-vae-imitation-218870595.yaml) |
 | aischooltutorials-150475350 | evidence_only | [aischooltutorials-150475350.md](aischooltutorials-150475350.md) | [aischooltutorials-150475350.yaml](aischooltutorials-150475350.yaml) |
 | aiskillsforwindows-165723723 | evidence_only | [aiskillsforwindows-165723723.md](aiskillsforwindows-165723723.md) | [aiskillsforwindows-165723723.yaml](aiskillsforwindows-165723723.yaml) |
 | aivisualprovision-160246277 | evidence_only | [aivisualprovision-160246277.md](aivisualprovision-160246277.md) | [aivisualprovision-160246277.yaml](aivisualprovision-160246277.yaml) |

@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:56:02+00:00'
+evidence_fingerprint: 2cb7ea1cef903017c65611a621ac673504aca549c66cfe722483c921f9a66571
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/access-aws-services-programmatically-using-tip
+  repository_id: 802104454
+  url: https://github.com/aws-samples/access-aws-services-programmatically-using-tip
+  description: A Python CLI application that demonstrates how you can access AWS services, such as Amazon S3 and
+    Amazon Athena, using trusted identity propagation.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-11T15:04:29Z'
+  stars: 13
+  readme_url: https://github.com/aws-samples/access-aws-services-programmatically-using-tip/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 459f6b4250f79bcb0147455fa89e2070606a4799
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - src/main.py
+  - src/auth/base_auth.py
+  repository_tree:
+    status: captured
+    sha: c5fe7db83a6ca1a73b7c10b85af3c648503deb33
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This sample Python application demonstrates how you can access AWS services, such as Amazon S3, Amazon
+    Athena and Amazon Redshift DataAPI, using trusted identity propagation, an AWS IAM Identity Center feature that
+    allows authorized access to AWS resources based on the user's identity context and securely shares the user's
+    identity context with other AWS services.
+  why_used: A Python CLI application that demonstrates how you can access AWS services, such as Amazon S3 and Amazon
+    Athena, using trusted identity propagation.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Smarty
+    frameworks_and_libraries: []
+    dependencies:
+    - PyJWT
+    - boto3
+    - botocore
+    - chardet
+    - click
+    - requests
+    - setuptools
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py, src/__init__.py,
+    src/auth/__init__.py, src/auth/base_auth.py'
+  setup_and_usage:
+  - 'Installation: Create a new Python Virtualenv and install the application:'
+  - 'Installation: source .venv/bin/activate'
+  - 'Usage with AWS services: You can now access any AWS service that supports the trusted identity propagation
+    feature from the AWS CLI. You will need to configure each service individually, and configure your AWS IAM Identity
+    Center Custom Application accordingly.'
+  - 'Usage with AWS services: For example, you can query Amazon Athena tables as follows:'
+  - 'Usage with AWS services: QUERY_EXECUTION_ID=$(aws athena start-query-execution \'
+  - 'Usage with AWS services: --query-string "SELECT * FROM db_tip.table_example LIMIT 3" \'
+  - 'Usage with AWS services: --work-group "tip-workgroup" \'
+  - 'Usage with AWS services: --profile my-tti-profile \'
+  limitations:
+  - 'Security considerations: This application retrieves and stores locally the tokens issued by the identity provider,
+    as well as temporary IAM credentials issued from the backend application and optionally by Amazon S3 Access
+    Grants. By default, the information is stored in the local path ~/.aws_tip_cli (can be configured with the environment
+    variable AWS_TIP_CLI).'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/access-aws-services-programmatically-using-tip/blob/main/README.md
+  path: README.md
+  blob_sha: 459f6b4250f79bcb0147455fa89e2070606a4799
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 8c9ed54f936811ba66701652eda844d18c637828
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 874d36a5d7c3f923a0edd8f670fe25dbdfeb1f81
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 82720
+    Smarty: 2824
+- type: Git tree
+  status: captured
+  sha: c5fe7db83a6ca1a73b7c10b85af3c648503deb33
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: e751020473441fed7c2e95818f1a0a6b429628f9
+  retrieved: true
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/auth/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/auth/base_auth.py
+  blob_sha: cd87d3074d87200cc9558ead79a7a3a88342abfa
+  retrieved: true

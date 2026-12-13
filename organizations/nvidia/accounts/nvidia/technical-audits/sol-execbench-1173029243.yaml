@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:05:06+00:00'
+evidence_fingerprint: e5129986b4f548426d4b034a943bed33a1c861ac29f3a6c35c1fc47059988ce1
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/SOL-ExecBench
+  repository_id: 1173029243
+  url: https://github.com/NVIDIA/SOL-ExecBench
+  description: 'A benchmark of real-world DL kernel problems '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-15T17:31:33Z'
+  stars: 352
+  readme_url: https://github.com/NVIDIA/SOL-ExecBench/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4d38e290a9f0a8ed7e1198e5b8233e6566c9a366
+  manifest_paths:
+  - pyproject.toml
+  - docker/Dockerfile
+  source_files_inspected:
+  - src/sol_execbench/cli/main.py
+  - src/sol_execbench/__init__.py
+  - src/sol_execbench/cli/__init__.py
+  - src/sol_execbench/core/__init__.py
+  repository_tree:
+    status: captured
+    sha: bef82f8151d3ceeebba144d74cca778c04274438
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: HuggingFace Dataset | Leaderboard
+  why_used: A benchmark of real-world DL kernel problems
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - apache-tvm-ffi
+    - click
+    - cuda-bindings
+    - cuda-python
+    - cuda-tile
+    - cupti-python
+    - cupy-cuda13x
+    - datasets
+    - einops
+    - ninja
+    - numcodecs
+    - numpy
+    - nvidia-cudnn-frontend
+    - nvidia-cupynumeric
+    - nvidia-cutlass-dsl
+    - nvidia-libcal-cu12
+    - pydantic
+    - rich
+    - safetensors
+    - torch
+    - torch-c-dlpack-ext
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/sol_execbench/cli/main.py,
+    src/sol_execbench/__init__.py, src/sol_execbench/cli/__init__.py, src/sol_execbench/core/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/SOL-ExecBench/blob/main/README.md
+  path: README.md
+  blob_sha: 4d38e290a9f0a8ed7e1198e5b8233e6566c9a366
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: b82867fac06b7884ca88b7705a40acbb184692b8
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 1c325f72a67617fbf1584d8c8eb0ff5b1b4ccf19
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 452076
+    Shell: 4988
+    Dockerfile: 3924
+- type: Git tree
+  status: captured
+  sha: bef82f8151d3ceeebba144d74cca778c04274438
+  truncated: false
+- type: source_file
+  path: src/sol_execbench/cli/main.py
+  blob_sha: bb4d3bfac66fbefe7329aaa4106973d04189900a
+  retrieved: true
+- type: source_file
+  path: src/sol_execbench/__init__.py
+  blob_sha: 3e3f52ab2d7dc018a67251d7aaf8a79db8065e7f
+  retrieved: true
+- type: source_file
+  path: src/sol_execbench/cli/__init__.py
+  blob_sha: 5e3b7b2399ca9a1024d3e85ac95b6b5776c93f8f
+  retrieved: true
+- type: source_file
+  path: src/sol_execbench/core/__init__.py
+  blob_sha: fa102c2ec2848c74227c9793fba77865f0d5c65f
+  retrieved: true

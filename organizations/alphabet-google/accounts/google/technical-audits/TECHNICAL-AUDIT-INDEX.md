@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-12T17:30:53+00:00
+Updated: 2026-12-13T09:13:52+00:00
 
 ## Status counts
 
-- evidence_only: 157
+- evidence_only: 168
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -85,7 +85,18 @@ Updated: 2026-12-12T17:30:53+00:00
 | ai-abap-assistant-eclipse-plugin-sample-1231235757 | evidence_only | [ai-abap-assistant-eclipse-plugin-sample-1231235757.md](ai-abap-assistant-eclipse-plugin-sample-1231235757.md) | [ai-abap-assistant-eclipse-plugin-sample-1231235757.yaml](ai-abap-assistant-eclipse-plugin-sample-1231235757.yaml) |
 | ai-abap-assistant-sample-931092939 | evidence_only | [ai-abap-assistant-sample-931092939.md](ai-abap-assistant-sample-931092939.md) | [ai-abap-assistant-sample-931092939.yaml](ai-abap-assistant-sample-931092939.yaml) |
 | ai-assisted-display-creative-650497492 | evidence_only | [ai-assisted-display-creative-650497492.md](ai-assisted-display-creative-650497492.md) | [ai-assisted-display-creative-650497492.yaml](ai-assisted-display-creative-650497492.yaml) |
+| ai-video-dubbing-633409478 | evidence_only | [ai-video-dubbing-633409478.md](ai-video-dubbing-633409478.md) | [ai-video-dubbing-633409478.yaml](ai-video-dubbing-633409478.yaml) |
 | ai-weather-climate-375155731 | evidence_only | [ai-weather-climate-375155731.md](ai-weather-climate-375155731.md) | [ai-weather-climate-375155731.yaml](ai-weather-climate-375155731.yaml) |
+| aichoreographer-331467248 | evidence_only | [aichoreographer-331467248.md](aichoreographer-331467248.md) | [aichoreographer-331467248.yaml](aichoreographer-331467248.yaml) |
+| aidl-language-326961987 | evidence_only | [aidl-language-326961987.md](aidl-language-326961987.md) | [aidl-language-326961987.yaml](aidl-language-326961987.yaml) |
+| airdialogue-218641872 | evidence_only | [airdialogue-218641872.md](airdialogue-218641872.md) | [airdialogue-218641872.yaml](airdialogue-218641872.yaml) |
+| airdialogue-model-218641875 | evidence_only | [airdialogue-model-218641875.md](airdialogue-model-218641875.md) | [airdialogue-model-218641875.yaml](airdialogue-model-218641875.yaml) |
+| airio-666168102 | evidence_only | [airio-666168102.md](airio-666168102.md) | [airio-666168102.yaml](airio-666168102.yaml) |
+| aistplusplus-api-329199444 | evidence_only | [aistplusplus-api-329199444.md](aistplusplus-api-329199444.md) | [aistplusplus-api-329199444.yaml](aistplusplus-api-329199444.yaml) |
+| aistplusplus-dataset-328018062 | evidence_only | [aistplusplus-dataset-328018062.md](aistplusplus-dataset-328018062.md) | [aistplusplus-dataset-328018062.yaml](aistplusplus-dataset-328018062.yaml) |
+| aistreamer-160790751 | evidence_only | [aistreamer-160790751.md](aistreamer-160790751.md) | [aistreamer-160790751.yaml](aistreamer-160790751.yaml) |
+| aistreams-297728024 | evidence_only | [aistreams-297728024.md](aistreams-297728024.md) | [aistreams-297728024.yaml](aistreams-297728024.yaml) |
+| aiyprojects-deeplearn-tensorflow-117383869 | evidence_only | [aiyprojects-deeplearn-tensorflow-117383869.md](aiyprojects-deeplearn-tensorflow-117383869.md) | [aiyprojects-deeplearn-tensorflow-117383869.yaml](aiyprojects-deeplearn-tensorflow-117383869.yaml) |
 | allstar-460600860 | evidence_only | [allstar-460600860.md](allstar-460600860.md) | [allstar-460600860.yaml](allstar-460600860.yaml) |
 | androidforegroundcompat-214567896 | manual_reviewed | [androidforegroundcompat-214567896.md](androidforegroundcompat-214567896.md) | [androidforegroundcompat-214567896.yaml](androidforegroundcompat-214567896.yaml) |
 | appspeedindex-27512198 | evidence_only | [appspeedindex-27512198.md](appspeedindex-27512198.md) | [appspeedindex-27512198.yaml](appspeedindex-27512198.yaml) |

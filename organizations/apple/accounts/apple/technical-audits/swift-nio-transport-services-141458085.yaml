@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:09:38+00:00'
+evidence_fingerprint: 3fe202f1f52b601f685ce2563d6598cab386d4791b3e42d3e1bfa5f5cd2a6c0c
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-nio-transport-services
+  repository_id: 141458085
+  url: https://github.com/apple/swift-nio-transport-services
+  description: Extensions for SwiftNIO to support Apple platforms as first-class citizens.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-03T16:14:15Z'
+  stars: 344
+  readme_url: https://github.com/apple/swift-nio-transport-services/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7f231ab6aa7a4da24a774a1d9141c76cac046707
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - Sources/NIOTransportServices/AcceptHandler.swift
+  - Sources/NIOTransportServices/Datagram/NIOTSDatagramConnectionBootstrap.swift
+  - Sources/NIOTransportServices/Datagram/NIOTSDatagramConnectionChannel.swift
+  repository_tree:
+    status: captured
+    sha: acb5dc7601c497f85660cd80754d0d54a4860061
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Extensions for SwiftNIO to support Apple platforms as first-class citizens.
+  why_used: Extensions for SwiftNIO to support Apple platforms as first-class citizens.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/NIOTransportServices/AcceptHandler.swift,
+    Sources/NIOTransportServices/Datagram/NIOTSDatagramConnectionBootstrap.swift, Sources/NIOTransportServices/Datagram/NIOTSDatagramConnectionChannel.swift'
+  setup_and_usage: []
+  limitations:
+  - 'Supported Platforms: NIOTransportServices is supported where Network.framework is supported: macOS'
+  - 'Supported Platforms: 10.14+, iOS 12+, tvOS 12+, and watchOS 6+.'
+  - 'Supported Platforms: In order to allow dependencies to use NIOTransportServices when it''s available'
+  - 'Supported Platforms: and fallback to NIO when it isn''t, all code is behind import guards checking'
+  - 'Supported Platforms: the availability of Network.framework. As such NIOTransportServices may be'
+  - 'Supported Platforms: built on platforms where Network.framework is *not* available.'
+  - 'Supported Platforms: NIOTransportServices can be built on macOS 10.12+, iOS 10+, tvOS 10+, watchOS'
+  - 'Supported Platforms: 6+ and Linux but is only functionally useful on macOS 10.14+, iOS 12+, tvOS 12+'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-nio-transport-services/blob/main/README.md
+  path: README.md
+  blob_sha: 7f231ab6aa7a4da24a774a1d9141c76cac046707
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 465369
+- type: Git tree
+  status: captured
+  sha: acb5dc7601c497f85660cd80754d0d54a4860061
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 84ccbc2b250cf68756631526b2109c596ae2daf6
+  retrieved: true
+- type: source_file
+  path: Sources/NIOTransportServices/AcceptHandler.swift
+  blob_sha: 71f07caa84a7018618e81658ae1e02338b2f0a44
+  retrieved: true
+- type: source_file
+  path: Sources/NIOTransportServices/Datagram/NIOTSDatagramConnectionBootstrap.swift
+  blob_sha: 21814177b30e048a912da2c7fd87b53c66cd3047
+  retrieved: true
+- type: source_file
+  path: Sources/NIOTransportServices/Datagram/NIOTSDatagramConnectionChannel.swift
+  blob_sha: 937dc88fddf53f43e32a5ba896b267b2273495e1
+  retrieved: true

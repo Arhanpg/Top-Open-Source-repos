@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:02:50+00:00'
+evidence_fingerprint: b165b6e750886bf6f51eb05d21c317dce09e970662c95b0186a8a2054bdb3576
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/omniproperties
+  repository_id: 16412336
+  url: https://github.com/siemens/omniproperties
+  description: Think of  java properties deluxe
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2016-12-09T21:04:26Z'
+  stars: 7
+  readme_url: https://github.com/siemens/omniproperties/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7a0af6f655f88efd6c6b432154ab83a0dbb8301a
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/siemens/oss/omniproperties/AOmniPropertyObserver.java
+  - src/main/java/com/siemens/oss/omniproperties/builders/ArrayToList.java
+  - src/main/java/com/siemens/oss/omniproperties/builders/BaseMapBuilder.java
+  - src/main/java/com/siemens/oss/omniproperties/builders/DateFormatBuilder.java
+  repository_tree:
+    status: captured
+    sha: 6e490b0ec107613ae4e753ec91494defa6598ae3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright Siemens AG, 2014
+  why_used: Think of  java properties deluxe
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - GAP
+    frameworks_and_libraries: []
+    dependencies:
+    - antlr
+    - antlr3-maven-plugin
+    - build-helper-maven-plugin
+    - buildnumber-maven-plugin
+    - commons-lang
+    - cthul-matchers
+    - jcommander
+    - junit
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-release-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - omniproperties
+    - oss-parent
+    - oval
+    - slf4j-api
+    - slf4j-log4j12
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/siemens/oss/omniproperties/AOmniPropertyObserver.java,
+    src/main/java/com/siemens/oss/omniproperties/builders/ArrayToList.java, src/main/java/com/siemens/oss/omniproperties/builders/BaseMapBuilder.java,
+    src/main/java/com/siemens/oss/omniproperties/builders/DateFormatBuilder.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/omniproperties/blob/master/README.md
+  path: README.md
+  blob_sha: 7a0af6f655f88efd6c6b432154ab83a0dbb8301a
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: ff8cc68e9d452e4f972a53e654c30015ce1670f6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 145876
+    GAP: 14981
+- type: Git tree
+  status: captured
+  sha: 6e490b0ec107613ae4e753ec91494defa6598ae3
+  truncated: false
+- type: source_file
+  path: src/main/java/com/siemens/oss/omniproperties/AOmniPropertyObserver.java
+  blob_sha: 2d9a839f554f71fbbda902c8ba7585c4134db2b3
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/siemens/oss/omniproperties/builders/ArrayToList.java
+  blob_sha: 1bd3931006109d532605fae7e3b04c8d6abb13b3
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/siemens/oss/omniproperties/builders/BaseMapBuilder.java
+  blob_sha: a740b43245b4969ceaa89c8339289e1cf039b0ee
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/siemens/oss/omniproperties/builders/DateFormatBuilder.java
+  blob_sha: 844f2f479660a56a2819b53e57cbb711aa92459e
+  retrieved: true

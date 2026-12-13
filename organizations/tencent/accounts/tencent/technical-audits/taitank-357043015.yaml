@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:52:26+00:00'
+evidence_fingerprint: fd3919b14d88304dcf1aac2f11e00fb15badd675c1eb4c8784c3d1f4113c9aba
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Taitank
+  repository_id: 357043015
+  url: https://github.com/Tencent/Taitank
+  description: Taitank is a cross platform lightweight flex layout engine implemented in C++.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-22T07:42:27Z'
+  stars: 545
+  readme_url: https://github.com/Tencent/Taitank/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0373fdfcad532155dc87ac61be881265dae52736
+  manifest_paths:
+  - CMakeLists.txt
+  - package.json
+  - benchmark/CMakeLists.txt
+  - javascript/CMakeLists.txt
+  - tests/CMakeLists.txt
+  - cmake/compiler/public/CMakeLists.txt
+  source_files_inspected:
+  - src/taitank.cc
+  - src/taitank.h
+  - src/taitank_cache.cc
+  - src/taitank_cache.h
+  repository_tree:
+    status: captured
+    sha: ebbd2def1d5680163140b701f0d006068afe78d9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文 | Homepage
+  why_used: Taitank is a cross platform lightweight flex layout engine implemented in C++.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Python
+    - Shell
+    - Ruby
+    - Batchfile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@commitlint/lint'
+    - glob
+    - husky
+    - less
+    - less-loader
+    - lint-staged
+    - markdown-it-disable-url-encode
+    - markdownlint-cli
+    - vue
+    - vue-server-renderer
+    - vue-tabs-component
+    - vuepress
+    - vuepress-plugin-mermaidjs
+    - vuepress-plugin-smooth-scroll
+    - yamljs
+    build_and_package_tools:
+    - CMake configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/taitank.cc, src/taitank.h,
+    src/taitank_cache.cc, src/taitank_cache.h'
+  setup_and_usage: []
+  limitations:
+  - 'Taitank Cross Platform Layout: [](https://github.com/Tencent/Taitank/blob/main/LICENSE) [](https://github.com/Tencent/Taitank/pulls)
+    [](https://github.com/Tencent/Taitank/actions) [](https://codecov.io/gh/Tencent/Taitank)'
+  - 'Taitank Cross Platform Layout: English | 简体中文 | Homepage'
+  - 'Support Platforms: | name | description |'
+  - 'Support Platforms: |----------------|-------------------------------------------------|'
+  - 'Support Platforms: | macos | Build library for macos. |'
+  - 'Support Platforms: | linux | Build library for linux. |'
+  - 'Support Platforms: | android | Build library for android. |'
+  - 'Support Platforms: | ios | Build library for ios. |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Taitank/blob/main/README.md
+  path: README.md
+  blob_sha: 0373fdfcad532155dc87ac61be881265dae52736
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 0b762f6190b7e04baa76be51fc613b6433e9f4c6
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 32d7e2ab45be3fcf60dbb29ec8f313791b4d13da
+  retrieved: true
+- type: manifest
+  path: benchmark/CMakeLists.txt
+  blob_sha: fdcb00d38e5ff6306e64fc46cb069f0d3e500feb
+  retrieved: true
+- type: manifest
+  path: javascript/CMakeLists.txt
+  blob_sha: a22a475c1b4e9be25ec8015f3edd64235daf88dd
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: 5bf503d0849b30eb6e62667a3aa8d80b055ecab3
+  retrieved: true
+- type: manifest
+  path: cmake/compiler/public/CMakeLists.txt
+  blob_sha: daa1578beda4af4cb7e0ec15689848c1ca1790d2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1877372
+    CMake: 106521
+    Python: 8697
+    Shell: 2395
+    Ruby: 1438
+    Batchfile: 609
+    JavaScript: 78
+- type: Git tree
+  status: captured
+  sha: ebbd2def1d5680163140b701f0d006068afe78d9
+  truncated: false
+- type: source_file
+  path: src/taitank.cc
+  blob_sha: b1a193abf8864d77a00db94b3d43492222039547
+  retrieved: true
+- type: source_file
+  path: src/taitank.h
+  blob_sha: a1e563c6165534612fca5978c81631aa1d8dd761
+  retrieved: true
+- type: source_file
+  path: src/taitank_cache.cc
+  blob_sha: eab0456136eb0b3651bee21e9508f35a8c596177
+  retrieved: true
+- type: source_file
+  path: src/taitank_cache.h
+  blob_sha: 44dd86005f3acb737a9f95b07d983529baef6e49
+  retrieved: true

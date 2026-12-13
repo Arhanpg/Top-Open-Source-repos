@@ -1,10 +1,10 @@
 # Technical audits — cdklabs
 
-Updated: 2026-12-12T17:31:02+00:00
+Updated: 2026-12-13T09:13:49+00:00
 
 ## Status counts
 
-- evidence_only: 100
+- evidence_only: 108
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -112,3 +112,11 @@ Updated: 2026-12-12T17:31:02+00:00
 | github-merit-badger-764304689 | evidence_only | [github-merit-badger-764304689.md](github-merit-badger-764304689.md) | [github-merit-badger-764304689.yaml](github-merit-badger-764304689.yaml) |
 | issue-reprioritization-manager-764310430 | evidence_only | [issue-reprioritization-manager-764310430.md](issue-reprioritization-manager-764310430.md) | [issue-reprioritization-manager-764310430.yaml](issue-reprioritization-manager-764310430.yaml) |
 | jsii-docgen-257217645 | evidence_only | [jsii-docgen-257217645.md](jsii-docgen-257217645.md) | [jsii-docgen-257217645.yaml](jsii-docgen-257217645.yaml) |
+| jsii-srcmak-266835192 | evidence_only | [jsii-srcmak-266835192.md](jsii-srcmak-266835192.md) | [jsii-srcmak-266835192.yaml](jsii-srcmak-266835192.yaml) |
+| json2jsii-272495770 | evidence_only | [json2jsii-272495770.md](json2jsii-272495770.md) | [json2jsii-272495770.yaml](json2jsii-272495770.yaml) |
+| markmac-301953641 | evidence_only | [markmac-301953641.md](markmac-301953641.md) | [markmac-301953641.yaml](markmac-301953641.yaml) |
+| node-backpack-479962550 | evidence_only | [node-backpack-479962550.md](node-backpack-479962550.md) | [node-backpack-479962550.yaml](node-backpack-479962550.yaml) |
+| node-sscaff-243504587 | evidence_only | [node-sscaff-243504587.md](node-sscaff-243504587.md) | [node-sscaff-243504587.yaml](node-sscaff-243504587.yaml) |
+| pr-linter-exemption-labeler-764309405 | evidence_only | [pr-linter-exemption-labeler-764309405.md](pr-linter-exemption-labeler-764309405.md) | [pr-linter-exemption-labeler-764309405.yaml](pr-linter-exemption-labeler-764309405.yaml) |
+| pr-triage-manager-764310148 | evidence_only | [pr-triage-manager-764310148.md](pr-triage-manager-764310148.md) | [pr-triage-manager-764310148.yaml](pr-triage-manager-764310148.yaml) |
+| publib-240862686 | evidence_only | [publib-240862686.md](publib-240862686.md) | [publib-240862686.yaml](publib-240862686.yaml) |

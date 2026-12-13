@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:07:05+00:00'
+evidence_fingerprint: acb3f5d8d5843d5fc44fc05b314f4386793ecd3d8df6462bda3e4cebb0688fb8
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-nio-ssl-support
+  repository_id: 122145151
+  url: https://github.com/apple/swift-nio-ssl-support
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-12-08T07:55:39Z'
+  stars: 30
+  readme_url: https://github.com/apple/swift-nio-ssl-support/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8d85f7eb9612cd34b54c3f7b801fb91c44950a4d
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  repository_tree:
+    status: captured
+    sha: f6dd5452638f22a3103ff9fddec638da48093f0e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is a package just to be able to use openssl with SwiftPM. To use this package, add this to your
+    Package.swift in dependencies:'
+  why_used: 'This is a package just to be able to use openssl with SwiftPM. To use this package, add this to your
+    Package.swift in dependencies:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-nio-ssl-support/blob/main/README.md
+  path: README.md
+  blob_sha: 8d85f7eb9612cd34b54c3f7b801fb91c44950a4d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 823
+    Ruby: 28
+- type: Git tree
+  status: captured
+  sha: f6dd5452638f22a3103ff9fddec638da48093f0e
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: b82b423f7528b6f95bd6b30fe98bd0fdb3e9e4e4
+  retrieved: true

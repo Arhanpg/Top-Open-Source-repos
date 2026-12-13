@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:03:22+00:00'
+evidence_fingerprint: 30994cbf9d0006b8f6a34174f48a5376a6f8e748e4044656989e5b3f5ecb3612
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/gaming-analytics-pipeline
+  repository_id: 111445552
+  url: https://github.com/amazon-archives/gaming-analytics-pipeline
+  description: A methodology to allow customers to ingest, store, and analyze gameplay telemetry in near real-time.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-02-28T01:27:07Z'
+  stars: 13
+  readme_url: https://github.com/amazon-archives/gaming-analytics-pipeline/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 269bbc2ef639832332a4c44ece394c38135da3ac
+  manifest_paths:
+  - source/custom-resource/setup.py
+  - source/data-generator/requirements.txt
+  - source/heatmap-generator/requirements.txt
+  - source/java/pom.xml
+  source_files_inspected:
+  - source/java/src/main/java/com/amazonaws/gaming/analytics/common/AppConfiguration.java
+  - source/java/src/main/java/com/amazonaws/gaming/analytics/common/AwsUtil.java
+  - source/java/src/main/java/com/amazonaws/gaming/analytics/common/DecoderUtil.java
+  - source/java/src/main/java/com/amazonaws/gaming/analytics/common/exception/ApplicationInitializationException.java
+  repository_tree:
+    status: captured
+    sha: 64fc3a2a612bf536fae37e507047d8f7faa7995f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A solution to create an analytics pipeline for games https://aws.amazon.com/answers/big-data/gaming-analytics-pipeline/
+  why_used: A methodology to allow customers to ingest, store, and analyze gameplay telemetry in near real-time.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    - Shell
+    - PowerShell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-kinesis-client
+    - analytics-pipeline
+    - aws-java-sdk-cloudwatch
+    - aws-java-sdk-core
+    - aws-java-sdk-kinesis
+    - aws-java-sdk-redshift
+    - aws-java-sdk-s3
+    - aws-java-sdk-sts
+    - boto3
+    - commons-configuration
+    - commons-logging
+    - httpclient
+    - jackson-databind
+    - javatuples
+    - javax.servlet-api
+    - joda-time
+    - junit
+    - log4j-over-slf4j
+    - logback-classic
+    - matplotlib
+    - pandas
+    - pg8000
+    - redshift-jdbc42
+    - slf4j-api
+    - slf4j-log4j12
+    - spring-boot-starter-tomcat
+    - spring-boot-starter-web
+    - spring-webmvc
+    - tomcat-embed-core
+    build_and_package_tools:
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/java/src/main/java/com/amazonaws/gaming/analytics/common/AppConfiguration.java,
+    source/java/src/main/java/com/amazonaws/gaming/analytics/common/AwsUtil.java, source/java/src/main/java/com/amazonaws/gaming/analytics/common/DecoderUtil.java,
+    source/java/src/main/java/com/amazonaws/gaming/analytics/common/exception/ApplicationInitializationException.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/gaming-analytics-pipeline/blob/master/README.md
+  path: README.md
+  blob_sha: 269bbc2ef639832332a4c44ece394c38135da3ac
+  retrieved: true
+- type: manifest
+  path: source/custom-resource/setup.py
+  blob_sha: 4d11305102dee4b42c335ef76b8649ca99bcfbc6
+  retrieved: true
+- type: manifest
+  path: source/data-generator/requirements.txt
+  blob_sha: 30ddf823b87c17f4bc8ab389649385f682173e38
+  retrieved: true
+- type: manifest
+  path: source/heatmap-generator/requirements.txt
+  blob_sha: 9d8273a195b5b0b1eadb42e565cce694552e5458
+  retrieved: true
+- type: manifest
+  path: source/java/pom.xml
+  blob_sha: 63a5962acad9f1c38d0e6544b8f3b7d2facc4f9c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 271544
+    Python: 28063
+    Shell: 3057
+    PowerShell: 504
+    HTML: 141
+- type: Git tree
+  status: captured
+  sha: 64fc3a2a612bf536fae37e507047d8f7faa7995f
+  truncated: false
+- type: source_file
+  path: source/java/src/main/java/com/amazonaws/gaming/analytics/common/AppConfiguration.java
+  blob_sha: 8cfa6290de58eca2d48924bfe5a15a40b596c49d
+  retrieved: true
+- type: source_file
+  path: source/java/src/main/java/com/amazonaws/gaming/analytics/common/AwsUtil.java
+  blob_sha: f494e3288224e7213fd493ab7a9179ca735574bd
+  retrieved: true
+- type: source_file
+  path: source/java/src/main/java/com/amazonaws/gaming/analytics/common/DecoderUtil.java
+  blob_sha: 5afc5ac93472c5d82d6d9642671c4d51a90319ed
+  retrieved: true
+- type: source_file
+  path: source/java/src/main/java/com/amazonaws/gaming/analytics/common/exception/ApplicationInitializationException.java
+  blob_sha: 2b99840177b234630135ce952adafcc9d85ecb39
+  retrieved: true

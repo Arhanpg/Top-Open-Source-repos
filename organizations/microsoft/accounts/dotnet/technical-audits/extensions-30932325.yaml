@@ -1,0 +1,213 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:56:50+00:00'
+evidence_fingerprint: a4fce9724f302038728f1f614deee54b7418a272c5bed3fc9e076a746e88eca2
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/extensions
+  repository_id: 30932325
+  url: https://github.com/dotnet/extensions
+  description: This repository contains a suite of libraries that provide facilities commonly needed when creating
+    production-ready applications.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-06T03:18:06Z'
+  stars: 3287
+  readme_url: https://github.com/dotnet/extensions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f545f890fb116a1a961449ab3f60d1f0de565b54
+  manifest_paths:
+  - src/ProjectTemplates/Microsoft.Extensions.AI.Templates/package.json
+  - src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/package.json
+  - src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/azure-devops-report/tasks/PublishAIEvaluationReport/package.json
+  source_files_inspected:
+  - src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/azure-devops-report/src/azure-devops-extension-api/Common/index.ts
+  - src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/azure-devops-report/src/azure-devops-extension-api/Core/index.ts
+  - src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/azure-devops-report/src/azure-devops-extension-api/index.ts
+  - src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/azure-devops-report/tasks/PublishAIEvaluationReport/index.js
+  repository_tree:
+    status: captured
+    sha: 8e1db20ec17a70c4e4c25c1076254c3c902d13e7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a suite of libraries that provide facilities commonly needed when creating production-ready
+    applications. Initially developed to support high-scale and high-availability services within Microsoft, such
+    as Microsoft Teams, these libraries deliver functionality that can help make applications more efficient, more
+    robust, and more manageable.
+  why_used: This repository contains a suite of libraries that provide facilities commonly needed when creating
+    production-ready applications.
+  core_features:
+  - name: 'AI: Abstractions and middlewares for working with generative AI models and services.'
+    description: 'AI: Abstractions and middlewares for working with generative AI models and services.'
+    evidence:
+    - README.md#Enriched Capabilities
+  - name: 'Compliance: Mechanisms to help manage application data according to privacy regulations and policies,
+      which includes a data annotation framework, audit report g'
+    description: 'Compliance: Mechanisms to help manage application data according to privacy regulations and policies,
+      which includes a data annotation framework, audit report generation, and telemetry redaction.'
+    evidence:
+    - README.md#Enriched Capabilities
+  - name: 'Diagnostics: Provides a set of APIs that can be used to gather and report diagnostic information about
+      the health of a service.'
+    description: 'Diagnostics: Provides a set of APIs that can be used to gather and report diagnostic information
+      about the health of a service.'
+    evidence:
+    - README.md#Enriched Capabilities
+  - name: 'Contextual Options: Extends the .NET Options model to enable experimentations in production.'
+    description: 'Contextual Options: Extends the .NET Options model to enable experimentations in production.'
+    evidence:
+    - README.md#Enriched Capabilities
+  - name: 'Resilience: Builds on top of the popular Polly library to provide sophisticated resilience pipelines
+      to make applications robust to transient errors.'
+    description: 'Resilience: Builds on top of the popular Polly library to provide sophisticated resilience pipelines
+      to make applications robust to transient errors.'
+    evidence:
+    - README.md#Enriched Capabilities
+  - name: 'Telemetry: Sophisticated telemetry facilities provide enhanced logging, metering, tracing, and latency
+      measuring functionality.'
+    description: 'Telemetry: Sophisticated telemetry facilities provide enhanced logging, metering, tracing, and
+      latency measuring functionality.'
+    evidence:
+    - README.md#Enriched Capabilities
+  - name: 'AspNetCore extensions: Provides different middlewares and extensions that can be used to build high-performance
+      and high-availability ASP.NET Core services.'
+    description: 'AspNetCore extensions: Provides different middlewares and extensions that can be used to build
+      high-performance and high-availability ASP.NET Core services.'
+    evidence:
+    - README.md#Enriched Capabilities
+  - name: 'Static Analysis: Curated static analysis settings to help improve your code.'
+    description: 'Static Analysis: Curated static analysis settings to help improve your code.'
+    evidence:
+    - README.md#Enriched Capabilities
+  - name: 'Testing: Dramatically simplifies testing around common .NET abstractions such as ILogger and the TimeProvider.'
+    description: 'Testing: Dramatically simplifies testing around common .NET abstractions such as ILogger and the
+      TimeProvider.'
+    evidence:
+    - README.md#Enriched Capabilities
+  technology_stack:
+    languages:
+    - C#
+    - TypeScript
+    - PowerShell
+    - Shell
+    - HTML
+    - JavaScript
+    - CSS
+    - Python
+    - CMake
+    - Batchfile
+    - F#
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@fluentui/react-components'
+    - '@fluentui/react-icons'
+    - '@leeoniya/ufuzzy'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - azure-devops-extension-sdk
+    - azure-pipelines-task-lib
+    - babel-plugin-transform-amd-to-commonjs
+    - commander
+    - dompurify
+    - eslint
+    - eslint-plugin-react-hooks
+    - eslint-plugin-react-refresh
+    - glob
+    - globals
+    - jsdom
+    - marked
+    - pdfjs-dist
+    - react
+    - react-dom
+    - react-markdown
+    - remark-gfm
+    - tailwindcss
+    - tfx-cli
+    - typescript
+    - typescript-eslint
+    - vite
+    - vite-plugin-singlefile
+    - vitest
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/azure-devops-report/src/azure-devops-extension-api/Common/index.ts,
+    src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/azure-devops-report/src/azure-devops-extension-api/Core/index.ts,
+    src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/azure-devops-report/src/azure-devops-extension-api/index.ts,
+    src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/azure-devops-report/tasks/PublishAIEvaluationReport/index.js'
+  setup_and_usage: []
+  limitations:
+  - 'Reporting security issues and security bugs: Security issues and bugs should be reported privately, via email,
+    to the Microsoft Security Response Center (MSRC) . You should receive a response within 24 hours. If for some
+    reason you do not, please follow up via email to ensure we received your original message. Further information,
+    including the MSRC PGP key, can be found in the Security TechC'
+  - 'Reporting security issues and security bugs: Also see info about related Microsoft .NET Core and ASP.NET Core
+    Bug Bounty Program.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/extensions/blob/main/README.md
+  path: README.md
+  blob_sha: f545f890fb116a1a961449ab3f60d1f0de565b54
+  retrieved: true
+- type: manifest
+  path: src/ProjectTemplates/Microsoft.Extensions.AI.Templates/package.json
+  blob_sha: 74a5786c4613f12dc5e84e0288531c3100a3d2ca
+  retrieved: true
+- type: manifest
+  path: src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/package.json
+  blob_sha: 76e1347c4d72d7df539959a4fecf857542132593
+  retrieved: true
+- type: manifest
+  path: src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/azure-devops-report/tasks/PublishAIEvaluationReport/package.json
+  blob_sha: df59e780e5d6b5de55c4dc2e838f1a0d5bbf0743
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 13101069
+    TypeScript: 521952
+    PowerShell: 260037
+    Shell: 154884
+    HTML: 138215
+    JavaScript: 84123
+    CSS: 67102
+    Python: 17004
+    CMake: 15442
+    Batchfile: 5830
+    F#: 4886
+- type: Git tree
+  status: captured
+  sha: 8e1db20ec17a70c4e4c25c1076254c3c902d13e7
+  truncated: false
+- type: source_file
+  path: src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/azure-devops-report/src/azure-devops-extension-api/Common/index.ts
+  blob_sha: 50da37ec3a39dca5d776a1087824c7908dfdb01c
+  retrieved: true
+- type: source_file
+  path: src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/azure-devops-report/src/azure-devops-extension-api/Core/index.ts
+  blob_sha: cba4ff7efafba7bedacd7aad765cd479d7692db1
+  retrieved: true
+- type: source_file
+  path: src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/azure-devops-report/src/azure-devops-extension-api/index.ts
+  blob_sha: dff0f6a15a57127d8612a45ccb01f570cfd8ca92
+  retrieved: true
+- type: source_file
+  path: src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/azure-devops-report/tasks/PublishAIEvaluationReport/index.js
+  blob_sha: dd26143554bf1bb97b8b81ce3941275941b826c2
+  retrieved: true

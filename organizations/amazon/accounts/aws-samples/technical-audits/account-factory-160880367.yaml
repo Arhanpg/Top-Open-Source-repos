@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:06:33+00:00'
+evidence_fingerprint: 3d1143c30e5e07f2cd07a9b91ce360cc14f06049b8755da76759ec4c12483639
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/account-factory
+  repository_id: 160880367
+  url: https://github.com/aws-samples/account-factory
+  description: 'This code enables end-users to create AWS accounts and setup a custom base configuration quickly
+    in an automated way. '
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-24T22:35:14Z'
+  stars: 48
+  readme_url: https://github.com/aws-samples/account-factory/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 87f2008540f5ac021b726ce143fc710dc3195604
+  manifest_paths: []
+  source_files_inspected:
+  - AccountCreationLambda.py
+  repository_tree:
+    status: captured
+    sha: f521bdb958b20f5f0614d8f9e225acf6068ae4b2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This code enables end-users to create AWS accounts and setup a custom base configuration quickly in an
+    automated way.
+  why_used: This code enables end-users to create AWS accounts and setup a custom base configuration quickly in
+    an automated way.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AccountCreationLambda.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/account-factory/blob/master/README.md
+  path: README.md
+  blob_sha: 87f2008540f5ac021b726ce143fc710dc3195604
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 31849
+- type: Git tree
+  status: captured
+  sha: f521bdb958b20f5f0614d8f9e225acf6068ae4b2
+  truncated: false
+- type: source_file
+  path: AccountCreationLambda.py
+  blob_sha: 61710eed57d0576005fe61e6ff4a1ebaedab2018
+  retrieved: true

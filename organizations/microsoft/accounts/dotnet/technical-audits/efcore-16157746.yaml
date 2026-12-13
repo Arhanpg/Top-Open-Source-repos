@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:48:54+00:00'
+evidence_fingerprint: 347b36630fa97c9eb2351b8abf3e29a81212328ea9d78b30eedc9d6b99e2e1d8
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/efcore
+  repository_id: 16157746
+  url: https://github.com/dotnet/efcore
+  description: EF Core is a modern object-database mapper for .NET. It supports LINQ queries, change tracking, updates,
+    and schema migrations.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T04:51:21Z'
+  stars: 14826
+  readme_url: https://github.com/dotnet/efcore/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5e7cf6859c6077c10f15bdf24c275a36cacf62e8
+  manifest_paths:
+  - eng/harness-evaluation/package.json
+  source_files_inspected:
+  - src/dotnet-ef/Commands/ProjectCommandBase.cs
+  - src/dotnet-ef/DotNetEfConfigLoader.cs
+  - src/dotnet-ef/Exe.cs
+  - src/dotnet-ef/Program.cs
+  repository_tree:
+    status: captured
+    sha: 4d2bb451517a3151e32225778153383616a770a4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is home to the following .NET Foundation projects. These projects are maintained by Microsoft
+    and licensed under the MIT License.
+  why_used: EF Core is a modern object-database mapper for .NET. It supports LINQ queries, change tracking, updates,
+    and schema migrations.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Shell
+    - JavaScript
+    - TSQL
+    - Python
+    - CMake
+    - Visual Basic .NET
+    - Batchfile
+    - F#
+    frameworks_and_libraries: []
+    dependencies:
+    - '@microsoft/vally'
+    - '@microsoft/vally-cli'
+    - yaml
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/dotnet-ef/Commands/ProjectCommandBase.cs,
+    src/dotnet-ef/DotNetEfConfigLoader.cs, src/dotnet-ef/Exe.cs, src/dotnet-ef/Program.cs'
+  setup_and_usage:
+  - 'Installation: EF Core is available on NuGet. Install the provider package corresponding to your target database.
+    See the list of providers in the docs for additional databases.'
+  - 'Installation: dotnet add package Microsoft.EntityFrameworkCore.SqlServer'
+  - 'Installation: dotnet add package Microsoft.EntityFrameworkCore.Sqlite'
+  - 'Installation: dotnet add package Microsoft.EntityFrameworkCore.Cosmos'
+  - 'Installation: Use the --version option to specify a preview version to install.'
+  - 'Basic usage: The following code demonstrates basic usage of EF Core. For a full tutorial configuring the DbContext,
+    defining the model, and creating the database, see getting started in the docs.'
+  - 'Basic usage: using var db = new BloggingContext();'
+  - 'Basic usage: // Inserting data into the database'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/efcore/blob/main/README.md
+  path: README.md
+  blob_sha: 5e7cf6859c6077c10f15bdf24c275a36cacf62e8
+  retrieved: true
+- type: manifest
+  path: eng/harness-evaluation/package.json
+  blob_sha: aaa0236f1b67b42c8dfc81f362c02307f87e8462
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 70811453
+    PowerShell: 227227
+    Shell: 160594
+    JavaScript: 142449
+    TSQL: 130808
+    Python: 17130
+    CMake: 14295
+    Visual Basic .NET: 5844
+    Batchfile: 4210
+    F#: 2154
+- type: Git tree
+  status: captured
+  sha: 4d2bb451517a3151e32225778153383616a770a4
+  truncated: false
+- type: source_file
+  path: src/dotnet-ef/Commands/ProjectCommandBase.cs
+  blob_sha: 5aeb80372d41139c0933e142a6d5fffefea36597
+  retrieved: true
+- type: source_file
+  path: src/dotnet-ef/DotNetEfConfigLoader.cs
+  blob_sha: 7bc59b0ed4d1a1db6a737ea39313ac121004efd0
+  retrieved: true
+- type: source_file
+  path: src/dotnet-ef/Exe.cs
+  blob_sha: 3981191d8a3cd71d16b6491f3400ceac6e72eb80
+  retrieved: true
+- type: source_file
+  path: src/dotnet-ef/Program.cs
+  blob_sha: 83e678a5021be679eb34942b1ef7907281b902eb
+  retrieved: true

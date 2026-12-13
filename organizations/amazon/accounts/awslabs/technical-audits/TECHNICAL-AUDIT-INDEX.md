@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-12T17:30:55+00:00
+Updated: 2026-12-13T09:13:45+00:00
 
 ## Status counts
 
-- evidence_only: 144
+- evidence_only: 154
 
 ## Repository dossiers
 
@@ -120,6 +120,16 @@ Updated: 2026-12-12T17:30:55+00:00
 | amazon-qldb-driver-java-215422483 | evidence_only | [amazon-qldb-driver-java-215422483.md](amazon-qldb-driver-java-215422483.md) | [amazon-qldb-driver-java-215422483.yaml](amazon-qldb-driver-java-215422483.yaml) |
 | amazon-qldb-driver-js-381142348 | evidence_only | [amazon-qldb-driver-js-381142348.md](amazon-qldb-driver-js-381142348.md) | [amazon-qldb-driver-js-381142348.yaml](amazon-qldb-driver-js-381142348.yaml) |
 | amazon-qldb-driver-nodejs-215408788 | evidence_only | [amazon-qldb-driver-nodejs-215408788.md](amazon-qldb-driver-nodejs-215408788.md) | [amazon-qldb-driver-nodejs-215408788.yaml](amazon-qldb-driver-nodejs-215408788.yaml) |
+| amazon-qldb-driver-python-215407578 | evidence_only | [amazon-qldb-driver-python-215407578.md](amazon-qldb-driver-python-215407578.md) | [amazon-qldb-driver-python-215407578.yaml](amazon-qldb-driver-python-215407578.yaml) |
+| amazon-qldb-driver-rust-301300413 | evidence_only | [amazon-qldb-driver-rust-301300413.md](amazon-qldb-driver-rust-301300413.md) | [amazon-qldb-driver-rust-301300413.yaml](amazon-qldb-driver-rust-301300413.yaml) |
+| amazon-qldb-export-processor-java-476059301 | evidence_only | [amazon-qldb-export-processor-java-476059301.md](amazon-qldb-export-processor-java-476059301.md) | [amazon-qldb-export-processor-java-476059301.yaml](amazon-qldb-export-processor-java-476059301.yaml) |
+| amazon-qldb-ledger-load-java-476057908 | evidence_only | [amazon-qldb-ledger-load-java-476057908.md](amazon-qldb-ledger-load-java-476057908.md) | [amazon-qldb-ledger-load-java-476057908.yaml](amazon-qldb-ledger-load-java-476057908.yaml) |
+| amazon-qldb-shell-238635080 | evidence_only | [amazon-qldb-shell-238635080.md](amazon-qldb-shell-238635080.md) | [amazon-qldb-shell-238635080.yaml](amazon-qldb-shell-238635080.yaml) |
+| amazon-quicksight-embedding-sdk-156292388 | evidence_only | [amazon-quicksight-embedding-sdk-156292388.md](amazon-quicksight-embedding-sdk-156292388.md) | [amazon-quicksight-embedding-sdk-156292388.yaml](amazon-quicksight-embedding-sdk-156292388.yaml) |
+| amazon-redshift-json-schema-induction-236613954 | evidence_only | [amazon-redshift-json-schema-induction-236613954.md](amazon-redshift-json-schema-induction-236613954.md) | [amazon-redshift-json-schema-induction-236613954.yaml](amazon-redshift-json-schema-induction-236613954.yaml) |
+| amazon-redshift-monitoring-55432639 | evidence_only | [amazon-redshift-monitoring-55432639.md](amazon-redshift-monitoring-55432639.md) | [amazon-redshift-monitoring-55432639.yaml](amazon-redshift-monitoring-55432639.yaml) |
+| amazon-redshift-utils-27759161 | evidence_only | [amazon-redshift-utils-27759161.md](amazon-redshift-utils-27759161.md) | [amazon-redshift-utils-27759161.yaml](amazon-redshift-utils-27759161.yaml) |
+| amazon-s3-data-replication-hub-plugin-310391906 | evidence_only | [amazon-s3-data-replication-hub-plugin-310391906.md](amazon-s3-data-replication-hub-plugin-310391906.md) | [amazon-s3-data-replication-hub-plugin-310391906.yaml](amazon-s3-data-replication-hub-plugin-310391906.yaml) |
 | autocorrode-957787612 | evidence_only | [autocorrode-957787612.md](autocorrode-957787612.md) | [autocorrode-957787612.yaml](autocorrode-957787612.yaml) |
 | autohelix-1292818025 | evidence_only | [autohelix-1292818025.md](autohelix-1292818025.md) | [autohelix-1292818025.yaml](autohelix-1292818025.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |

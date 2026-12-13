@@ -1,0 +1,213 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:07:54+00:00'
+evidence_fingerprint: 02a251e09af96b662d44c1c53dd6882fbeab697fc0b00a11ccbaa4049a13edb0
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/fundamental-styles
+  repository_id: 187018040
+  url: https://github.com/SAP/fundamental-styles
+  description: SAP Design System component library for building SAP user interfaces with any web technology.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T17:08:38Z'
+  stars: 285
+  readme_url: https://github.com/SAP/fundamental-styles/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b7024fa9573263c29180f68857f5998b87f42a43
+  manifest_paths:
+  - package.json
+  - packages/common-css/package.json
+  - packages/cx/package.json
+  - packages/mcp/package.json
+  - packages/styles/package.json
+  - packages/theming-preview/package.json
+  source_files_inspected:
+  - packages/configuration/src/index.ts
+  - packages/doc-ui/src/index.ts
+  - packages/mcp/src/index.ts
+  - packages/storybook/src/index.ts
+  repository_tree:
+    status: captured
+    sha: e3cb4417e686a6473f7d24ead3df98a5753e1dde
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A lightweight CSS library for building SAP applications. Framework-agnostic—works with Angular, React,
+    Vue, or vanilla HTML. Provides ready-to-use components and styles that help you create consistent, professional
+    SAP applications quickly.
+  why_used: SAP Design System component library for building SAP user interfaces with any web technology.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - SCSS
+    - JavaScript
+    - TypeScript
+    - CSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@babel/core'
+    - '@chromatic-com/storybook'
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@eslint/eslintrc'
+    - '@eslint/js'
+    - '@fundamental-styles/common-css'
+    - '@modelcontextprotocol/sdk'
+    - '@nx/devkit'
+    - '@nx/eslint'
+    - '@nx/eslint-plugin'
+    - '@nx/js'
+    - '@nx/plugin'
+    - '@nx/react'
+    - '@nx/web'
+    - '@sap-theming/theming-base-content'
+    - '@storybook/addon-a11y'
+    - '@storybook/addon-docs'
+    - '@storybook/addon-links'
+    - '@storybook/html-vite'
+    - '@storybook/icons'
+    - '@swc/core'
+    - '@types/fs-extra'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vitejs/plugin-react'
+    - ajv
+    - ajv-formats
+    - autoprefixer
+    - bundlesize
+    - clean-css
+    - conventional-changelog
+    - conventional-changelog-angular
+    - conventional-recommended-bump
+    - cross-env
+    - cssnano
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-import
+    - eslint-plugin-jsx-a11y
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - eslint-plugin-storybook
+    - fast-glob
+    - fs-extra
+    - fundamental-styles
+    - git-semver-tags
+    - glob
+    - globals
+    - husky
+    - jsdom
+    - jsonc-eslint-parser
+    - lerna
+    - lint-staged
+    - lodash
+    - markdown-to-jsx
+    - nx
+    - nx-stylelint
+    - postcss
+    - postcss-banner
+    - postcss-import
+    - postcss-normalize-charset
+    - postcss-scss
+    - prettier
+    - react
+    - react-dom
+    - remark-gfm
+    - sass
+    - semver
+    - storybook
+    - stylelint
+    - stylelint-config-standard-scss
+    - stylelint-scss
+    - through2
+    - tocbot
+    - tslib
+    - typescript
+    - typescript-eslint
+    - vite
+    - vite-tsconfig-paths
+    - vitest
+    - vitest-axe
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/configuration/src/index.ts,
+    packages/doc-ui/src/index.ts, packages/mcp/src/index.ts, packages/storybook/src/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/fundamental-styles/blob/main/README.md
+  path: README.md
+  blob_sha: b7024fa9573263c29180f68857f5998b87f42a43
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 656e777c8be06afe03534b39c59f607679d98161
+  retrieved: true
+- type: manifest
+  path: packages/common-css/package.json
+  blob_sha: 8b584e94ce85b85fa7632e6e572ecf18f387659b
+  retrieved: true
+- type: manifest
+  path: packages/cx/package.json
+  blob_sha: 5bae5b990b1501c2f2d6cb21e5e74b66e7e81d34
+  retrieved: true
+- type: manifest
+  path: packages/mcp/package.json
+  blob_sha: 2b86a45252791045056687ab76122c4bf965af4d
+  retrieved: true
+- type: manifest
+  path: packages/styles/package.json
+  blob_sha: e3ac38ead2bd4c4af3ae322bb74c42e1e06ce7e2
+  retrieved: true
+- type: manifest
+  path: packages/theming-preview/package.json
+  blob_sha: d1cbfe35dc1addbb933a19f3acce7549361e44f6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 4680462
+    SCSS: 1225740
+    JavaScript: 1043913
+    TypeScript: 346127
+    CSS: 16940
+    Shell: 2867
+- type: Git tree
+  status: captured
+  sha: e3cb4417e686a6473f7d24ead3df98a5753e1dde
+  truncated: false
+- type: source_file
+  path: packages/configuration/src/index.ts
+  blob_sha: 0e708dcd3674c51ac7467138d57f4ac27b447717
+  retrieved: true
+- type: source_file
+  path: packages/doc-ui/src/index.ts
+  blob_sha: 9e980fe28b780623d72bc24289c20d350e26cd5e
+  retrieved: true
+- type: source_file
+  path: packages/mcp/src/index.ts
+  blob_sha: c33f1e2020a4021aa37240466f018cdf16a491ad
+  retrieved: true
+- type: source_file
+  path: packages/storybook/src/index.ts
+  blob_sha: 1e8f394fd7758ab47e9cec2fe9fb6b397fa877f3
+  retrieved: true

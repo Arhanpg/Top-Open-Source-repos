@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-12T17:30:51+00:00
+Updated: 2026-12-13T09:13:56+00:00
 
 ## Status counts
 
-- evidence_only: 181
+- evidence_only: 191
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -190,6 +190,16 @@ Updated: 2026-12-12T17:30:51+00:00
 | aws-glue-developer-guide-114794229 | evidence_only | [aws-glue-developer-guide-114794229.md](aws-glue-developer-guide-114794229.md) | [aws-glue-developer-guide-114794229.yaml](aws-glue-developer-guide-114794229.yaml) |
 | aws-glue-user-guide-298687759 | evidence_only | [aws-glue-user-guide-298687759.md](aws-glue-user-guide-298687759.md) | [aws-glue-user-guide-298687759.yaml](aws-glue-user-guide-298687759.yaml) |
 | aws-go-developer-guide-66958678 | evidence_only | [aws-go-developer-guide-66958678.md](aws-go-developer-guide-66958678.md) | [aws-go-developer-guide-66958678.yaml](aws-go-developer-guide-66958678.yaml) |
+| aws-greengrass-developer-guide-116192872 | evidence_only | [aws-greengrass-developer-guide-116192872.md](aws-greengrass-developer-guide-116192872.md) | [aws-greengrass-developer-guide-116192872.yaml](aws-greengrass-developer-guide-116192872.yaml) |
+| aws-ios-developer-guide-55186473 | evidence_only | [aws-ios-developer-guide-55186473.md](aws-ios-developer-guide-55186473.md) | [aws-ios-developer-guide-55186473.yaml](aws-ios-developer-guide-55186473.yaml) |
+| aws-iot-analytics-user-guide-197842758 | evidence_only | [aws-iot-analytics-user-guide-197842758.md](aws-iot-analytics-user-guide-197842758.md) | [aws-iot-analytics-user-guide-197842758.yaml](aws-iot-analytics-user-guide-197842758.yaml) |
+| aws-iot-docs-162502076 | evidence_only | [aws-iot-docs-162502076.md](aws-iot-docs-162502076.md) | [aws-iot-docs-162502076.yaml](aws-iot-docs-162502076.yaml) |
+| aws-iot-events-developer-guide-197662246 | evidence_only | [aws-iot-events-developer-guide-197662246.md](aws-iot-events-developer-guide-197662246.md) | [aws-iot-events-developer-guide-197662246.yaml](aws-iot-events-developer-guide-197662246.yaml) |
+| aws-iot-greengrass-v2-developer-guide-322399788 | evidence_only | [aws-iot-greengrass-v2-developer-guide-322399788.md](aws-iot-greengrass-v2-developer-guide-322399788.md) | [aws-iot-greengrass-v2-developer-guide-322399788.yaml](aws-iot-greengrass-v2-developer-guide-322399788.yaml) |
+| aws-iot-sitewise-monitor-application-guide-279359299 | evidence_only | [aws-iot-sitewise-monitor-application-guide-279359299.md](aws-iot-sitewise-monitor-application-guide-279359299.md) | [aws-iot-sitewise-monitor-application-guide-279359299.yaml](aws-iot-sitewise-monitor-application-guide-279359299.yaml) |
+| aws-iot-sitewise-user-guide-173388650 | evidence_only | [aws-iot-sitewise-user-guide-173388650.md](aws-iot-sitewise-user-guide-173388650.md) | [aws-iot-sitewise-user-guide-173388650.yaml](aws-iot-sitewise-user-guide-173388650.yaml) |
+| aws-iot-twinmaker-docs-496399554 | evidence_only | [aws-iot-twinmaker-docs-496399554.md](aws-iot-twinmaker-docs-496399554.md) | [aws-iot-twinmaker-docs-496399554.yaml](aws-iot-twinmaker-docs-496399554.yaml) |
+| aws-iotanalytics-developer-guide-230985117 | evidence_only | [aws-iotanalytics-developer-guide-230985117.md](aws-iotanalytics-developer-guide-230985117.md) | [aws-iotanalytics-developer-guide-230985117.yaml](aws-iotanalytics-developer-guide-230985117.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

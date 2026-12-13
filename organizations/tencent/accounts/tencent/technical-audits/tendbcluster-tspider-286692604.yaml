@@ -1,0 +1,172 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:57:48+00:00'
+evidence_fingerprint: 9ac74b731153c81d34b71e36feafe1ca1a5485e1d9b256c929e3dd226ce117aa
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/TenDBCluster-TSpider
+  repository_id: 286692604
+  url: https://github.com/Tencent/TenDBCluster-TSpider
+  description: TSpider is the proxy node of TenDB Cluster.
+  default_branch: tspider3.7
+  license_spdx: GPL-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-10T06:07:30Z'
+  stars: 136
+  readme_url: https://github.com/Tencent/TenDBCluster-TSpider/blob/tspider3.7/README.md
+  readme_path: README.md
+  readme_sha: da0cb3c5f1dd33e261303f4e45df7895516c6eb5
+  manifest_paths:
+  - CMakeLists.txt
+  - client/CMakeLists.txt
+  - dbug/CMakeLists.txt
+  - extra/CMakeLists.txt
+  - include/CMakeLists.txt
+  - libmariadb/CMakeLists.txt
+  source_files_inspected:
+  - dbug/main.c
+  - extra/yassl/src/buffer.cpp
+  - extra/yassl/src/cert_wrapper.cpp
+  - extra/yassl/src/crypto_wrapper.cpp
+  repository_tree:
+    status: captured
+    sha: 395b1bbdb11402d3f158673317155f36abaaedff
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'TenDB Cluster is a MySQL distributed relational database solution developed and maintained by Tencent
+    Game CROS DBA team. It consists of three core components: TSpider, TenDB and Tdbctl.'
+  why_used: TSpider is the proxy node of TenDB Cluster.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Perl
+    - Yacc
+    - HTML
+    - Shell
+    - Roff
+    - CMake
+    - BitBake
+    - Objective-C
+    - Pascal
+    - M4
+    - Java
+    - Makefile
+    - Batchfile
+    - Puppet
+    - SWIG
+    - DTrace
+    - XS
+    - Lex
+    - Ruby
+    - JavaScript
+    - Scilab
+    - POV-Ray SDL
+    - PHP
+    - Raku
+    - NASL
+    - ReScript
+    - Assembly
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dbug/main.c, extra/yassl/src/buffer.cpp,
+    extra/yassl/src/cert_wrapper.cpp, extra/yassl/src/crypto_wrapper.cpp'
+  setup_and_usage:
+  - 'Quick Start: More detail see chapter: Quick Deployment With Docker Compose'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/TenDBCluster-TSpider/blob/tspider3.7/README.md
+  path: README.md
+  blob_sha: da0cb3c5f1dd33e261303f4e45df7895516c6eb5
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: ad6e7cbf8b70d8bc86b880fdf4cedb8a0021935c
+  retrieved: true
+- type: manifest
+  path: client/CMakeLists.txt
+  blob_sha: e0d34b9f5edc75d8064ec285f380d1121651228c
+  retrieved: true
+- type: manifest
+  path: dbug/CMakeLists.txt
+  blob_sha: 84d6f1ba723dca5c8b96ad8f7b8cc9198488f771
+  retrieved: true
+- type: manifest
+  path: extra/CMakeLists.txt
+  blob_sha: cd099dedf63cb2597ba56eef8de1d88aa53be009
+  retrieved: true
+- type: manifest
+  path: include/CMakeLists.txt
+  blob_sha: 8af7a1281b146b8a18e42599cdd334a23578fdb3
+  retrieved: true
+- type: manifest
+  path: libmariadb/CMakeLists.txt
+  blob_sha: b0cf187a3c962065577528a543c9cd6705f58160
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 37701965
+    C: 33888817
+    Perl: 1815702
+    Yacc: 1146229
+    HTML: 695986
+    Shell: 677189
+    Roff: 668279
+    CMake: 649505
+    BitBake: 550851
+    Objective-C: 440904
+    Pascal: 264827
+    M4: 69256
+    Java: 55722
+    Makefile: 27460
+    Batchfile: 25619
+    Puppet: 25210
+    SWIG: 22733
+    DTrace: 17036
+    XS: 15909
+    Lex: 14740
+    Ruby: 13954
+    JavaScript: 8079
+    Scilab: 7739
+    POV-Ray SDL: 2883
+    PHP: 2256
+    Raku: 2142
+    NASL: 1154
+    ReScript: 495
+    Assembly: 366
+- type: Git tree
+  status: captured
+  sha: 395b1bbdb11402d3f158673317155f36abaaedff
+  truncated: false
+- type: source_file
+  path: dbug/main.c
+  blob_sha: 00e80c8ba317211cfe12d7d18acd9ab0f080060e
+  retrieved: true
+- type: source_file
+  path: extra/yassl/src/buffer.cpp
+  blob_sha: 532da3875a7c967c95dd618c0b9b22e5eb3d7aa0
+  retrieved: true
+- type: source_file
+  path: extra/yassl/src/cert_wrapper.cpp
+  blob_sha: 3cfa87b0d804b836760b7022f4ea69011e172473
+  retrieved: true
+- type: source_file
+  path: extra/yassl/src/crypto_wrapper.cpp
+  blob_sha: 031f75608017493dc3b6842c48a73ac72eb1df78
+  retrieved: true

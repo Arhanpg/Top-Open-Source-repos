@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:11:07+00:00'
+evidence_fingerprint: 237bbfa338085efb6a578e8cefd67a8c9c667d7c4bd9fbad5b04640ac3e6c3f3
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-sharded-counters-java
+  repository_id: 7635972
+  url: https://github.com/GoogleCloudPlatform/appengine-sharded-counters-java
+  description: A simple application that demonstrates two approaches to sharding counters in Java.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-11-05T02:25:42Z'
+  stars: 16
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-sharded-counters-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d2fcdef305410ff2bf186fef86d795c6f76b25f7
+  manifest_paths: []
+  source_files_inspected:
+  - src/com/google/appengine/demos/shardedcounter/java/v1/ShardedCounter.java
+  - src/com/google/appengine/demos/shardedcounter/java/v1/V1Servlet.java
+  - src/com/google/appengine/demos/shardedcounter/java/v2/ShardedCounter.java
+  - src/com/google/appengine/demos/shardedcounter/java/v2/V2Servlet.java
+  repository_tree:
+    status: captured
+    sha: 548332f4a37c591015b9de99575c82558698bc98
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A simple application that demonstrates two approaches to sharding counters.
+  why_used: A simple application that demonstrates two approaches to sharding counters in Java.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/com/google/appengine/demos/shardedcounter/java/v1/ShardedCounter.java,
+    src/com/google/appengine/demos/shardedcounter/java/v1/V1Servlet.java, src/com/google/appengine/demos/shardedcounter/java/v2/ShardedCounter.java,
+    src/com/google/appengine/demos/shardedcounter/java/v2/V2Servlet.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-sharded-counters-java/blob/master/README.md
+  path: README.md
+  blob_sha: d2fcdef305410ff2bf186fef86d795c6f76b25f7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 15679
+    HTML: 771
+- type: Git tree
+  status: captured
+  sha: 548332f4a37c591015b9de99575c82558698bc98
+  truncated: false
+- type: source_file
+  path: src/com/google/appengine/demos/shardedcounter/java/v1/ShardedCounter.java
+  blob_sha: 21365f0ce697ccbeaafd03bceb65d154393e55da
+  retrieved: true
+- type: source_file
+  path: src/com/google/appengine/demos/shardedcounter/java/v1/V1Servlet.java
+  blob_sha: 968d728530b7a206b7c5b4869214fc2461dc21e2
+  retrieved: true
+- type: source_file
+  path: src/com/google/appengine/demos/shardedcounter/java/v2/ShardedCounter.java
+  blob_sha: 986679eb0b9a7c40863fd286f8bb595a9e54086a
+  retrieved: true
+- type: source_file
+  path: src/com/google/appengine/demos/shardedcounter/java/v2/V2Servlet.java
+  blob_sha: 7a05faf64984beaae12d9377190c631fb4384ffe
+  retrieved: true

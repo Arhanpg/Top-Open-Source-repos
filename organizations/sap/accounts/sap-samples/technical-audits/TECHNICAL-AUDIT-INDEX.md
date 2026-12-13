@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-12T17:30:57+00:00
+Updated: 2026-12-13T09:13:55+00:00
 
 ## Status counts
 
-- evidence_only: 146
+- evidence_only: 156
 
 ## Repository dossiers
 
@@ -154,5 +154,15 @@ Updated: 2026-12-12T17:30:57+00:00
 | explaining-sparse-autoencoder-latents-with-domain-adapted-llms-1443499052 | evidence_only | [explaining-sparse-autoencoder-latents-with-domain-adapted-llms-1443499052.md](explaining-sparse-autoencoder-latents-with-domain-adapted-llms-1443499052.md) | [explaining-sparse-autoencoder-latents-with-domain-adapted-llms-1443499052.yaml](explaining-sparse-autoencoder-latents-with-domain-adapted-llms-1443499052.yaml) |
 | fiori-abap-fullstack-ai-tutorial-1392360651 | evidence_only | [fiori-abap-fullstack-ai-tutorial-1392360651.md](fiori-abap-fullstack-ai-tutorial-1392360651.md) | [fiori-abap-fullstack-ai-tutorial-1392360651.yaml](fiori-abap-fullstack-ai-tutorial-1392360651.yaml) |
 | fiori-cap-fullstack-ai-tutorial-1452529503 | evidence_only | [fiori-cap-fullstack-ai-tutorial-1452529503.md](fiori-cap-fullstack-ai-tutorial-1452529503.md) | [fiori-cap-fullstack-ai-tutorial-1452529503.yaml](fiori-cap-fullstack-ai-tutorial-1452529503.yaml) |
+| fiori-elements-feature-showcase-413491065 | evidence_only | [fiori-elements-feature-showcase-413491065.md](fiori-elements-feature-showcase-413491065.md) | [fiori-elements-feature-showcase-413491065.yaml](fiori-elements-feature-showcase-413491065.yaml) |
+| fiori-elements-fpm-exercises-codejam-786854303 | evidence_only | [fiori-elements-fpm-exercises-codejam-786854303.md](fiori-elements-fpm-exercises-codejam-786854303.md) | [fiori-elements-fpm-exercises-codejam-786854303.yaml](fiori-elements-fpm-exercises-codejam-786854303.yaml) |
+| fiori-mcp-server-hands-on-1172332481 | evidence_only | [fiori-mcp-server-hands-on-1172332481.md](fiori-mcp-server-hands-on-1172332481.md) | [fiori-mcp-server-hands-on-1172332481.yaml](fiori-mcp-server-hands-on-1172332481.yaml) |
+| fiori-tools-samples-295476346 | evidence_only | [fiori-tools-samples-295476346.md](fiori-tools-samples-295476346.md) | [fiori-tools-samples-295476346.yaml](fiori-tools-samples-295476346.yaml) |
+| flextab-1229648551 | evidence_only | [flextab-1229648551.md](flextab-1229648551.md) | [flextab-1229648551.yaml](flextab-1229648551.yaml) |
+| forms-service-by-adobe-samples-503459698 | evidence_only | [forms-service-by-adobe-samples-503459698.md](forms-service-by-adobe-samples-503459698.md) | [forms-service-by-adobe-samples-503459698.yaml](forms-service-by-adobe-samples-503459698.yaml) |
+| frun-csa-policies-best-practices-172837415 | evidence_only | [frun-csa-policies-best-practices-172837415.md](frun-csa-policies-best-practices-172837415.md) | [frun-csa-policies-best-practices-172837415.yaml](frun-csa-policies-best-practices-172837415.yaml) |
+| fsm-extension-sample-250579910 | evidence_only | [fsm-extension-sample-250579910.md](fsm-extension-sample-250579910.md) | [fsm-extension-sample-250579910.yaml](fsm-extension-sample-250579910.yaml) |
+| fundamental-ngx-sample-apps-210413709 | evidence_only | [fundamental-ngx-sample-apps-210413709.md](fundamental-ngx-sample-apps-210413709.md) | [fundamental-ngx-sample-apps-210413709.yaml](fundamental-ngx-sample-apps-210413709.yaml) |
+| gateway-odata-v4-368914950 | evidence_only | [gateway-odata-v4-368914950.md](gateway-odata-v4-368914950.md) | [gateway-odata-v4-368914950.yaml](gateway-odata-v4-368914950.yaml) |
 | github-464904570 | evidence_only | [github-464904570.md](github-464904570.md) | [github-464904570.yaml](github-464904570.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

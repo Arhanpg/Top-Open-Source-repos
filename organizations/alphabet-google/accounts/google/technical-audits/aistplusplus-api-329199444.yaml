@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:03:06+00:00'
+evidence_fingerprint: 30ab9e23c9e9c3af2d4d0a8d1af9f6fdfe4dcfa79ada3074022ab445f65fe8cd
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/aistplusplus_api
+  repository_id: 329199444
+  url: https://github.com/google/aistplusplus_api
+  description: 'API to support AIST++ Dataset: https://google.github.io/aistplusplus_dataset'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-10T00:02:26Z'
+  stars: 391
+  readme_url: https://github.com/google/aistplusplus_api/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 614ff835c07551c1982356cb4fa47f79135bb396
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - processing/requirements.txt
+  source_files_inspected:
+  - aist_plusplus/features/kinetic.py
+  - aist_plusplus/features/manual.py
+  repository_tree:
+    status: captured
+    sha: 1548195dbf1ced91d8062f0ddfdc284c70e01b26
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains starter code for using the AIST++ dataset. To download the dataset or explore details
+    of this dataset, please go to our dataset website.
+  why_used: 'API to support AIST++ Dataset: https://google.github.io/aistplusplus_dataset'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - absl-py
+    - ffmpeg-python
+    - gdown
+    - imageio
+    - imageio-ffmpeg
+    - numpy
+    - opencv-python
+    - scipy
+    - torch
+    - torchvision
+    - vedo
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aist_plusplus/__init__.py,
+    aist_plusplus/features/__init__.py, aist_plusplus/features/kinetic.py, aist_plusplus/features/manual.py'
+  setup_and_usage:
+  - 'Installation: The code has been tested on python>=3.7. You can install the dependencies and this repo by:'
+  - 'Installation: pip install -r requirements.txt'
+  - 'Installation: python setup.py install'
+  - 'Installation: You also need to make sure ffmpeg is installed on your machine, if you would like to visualize
+    the annotations using this api.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/aistplusplus_api/blob/main/README.md
+  path: README.md
+  blob_sha: 614ff835c07551c1982356cb4fa47f79135bb396
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 61cfd492d4dfe75cf89cf974fb831847e620bd2d
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: cf2b05167ced14b76682b37e58229397556d380a
+  retrieved: true
+- type: manifest
+  path: processing/requirements.txt
+  blob_sha: 2fa551a4acbeb83f60a6591c2f1c0e3360bb861f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 67795
+- type: Git tree
+  status: captured
+  sha: 1548195dbf1ced91d8062f0ddfdc284c70e01b26
+  truncated: false
+- type: source_file
+  path: aist_plusplus/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: aist_plusplus/features/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: aist_plusplus/features/kinetic.py
+  blob_sha: 7fdabc80d562685452b187eb7a917406761f0a84
+  retrieved: true
+- type: source_file
+  path: aist_plusplus/features/manual.py
+  blob_sha: b63af7886bc617ecd5bd5a8f384378352768ca68
+  retrieved: true

@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:53:53+00:00'
+evidence_fingerprint: 4206c5fb80cf95110c6a2607ec4c4bd39814f1da8559ee8f873a0970569eebc9
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-nio-oblivious-http
+  repository_id: 707524236
+  url: https://github.com/apple/swift-nio-oblivious-http
+  description: Package providing Oblivious HTTP.  Also allows Oblivious encryption of alternative encodings.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-26T11:59:11Z'
+  stars: 88
+  readme_url: https://github.com/apple/swift-nio-oblivious-http/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bbedd732f9951d0c622065fd904c9feda391bdf9
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - Sources/ObliviousDoH/Errors.swift
+  - Sources/ObliviousDoH/ODoHRoutine.swift
+  - Sources/ObliviousHTTP/BHTTPParser.swift
+  repository_tree:
+    status: captured
+    sha: f3afd41d789877d8ef46a056ddf8a6e845b8ea2e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A library for working using Oblivious HTTP with Swift NIO.
+  why_used: Package providing Oblivious HTTP.  Also allows Oblivious encryption of alternative encodings.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/ObliviousDoH/Errors.swift,
+    Sources/ObliviousDoH/ODoHRoutine.swift, Sources/ObliviousHTTP/BHTTPParser.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-nio-oblivious-http/blob/main/README.md
+  path: README.md
+  blob_sha: bbedd732f9951d0c622065fd904c9feda391bdf9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 207934
+- type: Git tree
+  status: captured
+  sha: f3afd41d789877d8ef46a056ddf8a6e845b8ea2e
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: d3628788447844ae3809b54408027ed00afa0f0e
+  retrieved: true
+- type: source_file
+  path: Sources/ObliviousDoH/Errors.swift
+  blob_sha: 58bf648ab22e4f119aa252a43a8895c794ae447a
+  retrieved: true
+- type: source_file
+  path: Sources/ObliviousDoH/ODoHRoutine.swift
+  blob_sha: 2aa71f402b2f29cde48145f8318b21f525b742f8
+  retrieved: true
+- type: source_file
+  path: Sources/ObliviousHTTP/BHTTPParser.swift
+  blob_sha: c81e28ca3ad614cccee69973f96135f882bc1d63
+  retrieved: true

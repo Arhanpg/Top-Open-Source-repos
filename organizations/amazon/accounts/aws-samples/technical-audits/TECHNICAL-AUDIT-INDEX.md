@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-12T17:31:01+00:00
+Updated: 2026-12-13T09:13:49+00:00
 
 ## Status counts
 
-- evidence_only: 105
+- evidence_only: 115
 
 ## Repository dossiers
 
@@ -29,6 +29,16 @@ Updated: 2026-12-12T17:31:01+00:00
 | accelerate-ipv6-adoption-on-aws-with-amazon-vpc-lattice-682720328 | evidence_only | [accelerate-ipv6-adoption-on-aws-with-amazon-vpc-lattice-682720328.md](accelerate-ipv6-adoption-on-aws-with-amazon-vpc-lattice-682720328.md) | [accelerate-ipv6-adoption-on-aws-with-amazon-vpc-lattice-682720328.yaml](accelerate-ipv6-adoption-on-aws-with-amazon-vpc-lattice-682720328.yaml) |
 | accelerate-migration-portfolio-assessment-using-amazon-bedrock-866171946 | evidence_only | [accelerate-migration-portfolio-assessment-using-amazon-bedrock-866171946.md](accelerate-migration-portfolio-assessment-using-amazon-bedrock-866171946.md) | [accelerate-migration-portfolio-assessment-using-amazon-bedrock-866171946.yaml](accelerate-migration-portfolio-assessment-using-amazon-bedrock-866171946.yaml) |
 | accelerate-protect-website-using-cloudfront-and-aws-waf-667261184 | evidence_only | [accelerate-protect-website-using-cloudfront-and-aws-waf-667261184.md](accelerate-protect-website-using-cloudfront-and-aws-waf-667261184.md) | [accelerate-protect-website-using-cloudfront-and-aws-waf-667261184.yaml](accelerate-protect-website-using-cloudfront-and-aws-waf-667261184.yaml) |
+| accelerated-data-lake-164137732 | evidence_only | [accelerated-data-lake-164137732.md](accelerated-data-lake-164137732.md) | [accelerated-data-lake-164137732.yaml](accelerated-data-lake-164137732.yaml) |
+| access-amazon-fsx-through-clientvpn-491942288 | evidence_only | [access-amazon-fsx-through-clientvpn-491942288.md](access-amazon-fsx-through-clientvpn-491942288.md) | [access-amazon-fsx-through-clientvpn-491942288.yaml](access-amazon-fsx-through-clientvpn-491942288.yaml) |
+| access-analyzer-automated-policy-analysis-blog-715298381 | evidence_only | [access-analyzer-automated-policy-analysis-blog-715298381.md](access-analyzer-automated-policy-analysis-blog-715298381.md) | [access-analyzer-automated-policy-analysis-blog-715298381.yaml](access-analyzer-automated-policy-analysis-blog-715298381.yaml) |
+| access-aws-services-programmatically-using-tip-802104454 | evidence_only | [access-aws-services-programmatically-using-tip-802104454.md](access-aws-services-programmatically-using-tip-802104454.md) | [access-aws-services-programmatically-using-tip-802104454.yaml](access-aws-services-programmatically-using-tip-802104454.yaml) |
+| access-internal-alb-through-aws-global-accelerator-311883308 | evidence_only | [access-internal-alb-through-aws-global-accelerator-311883308.md](access-internal-alb-through-aws-global-accelerator-311883308.md) | [access-internal-alb-through-aws-global-accelerator-311883308.yaml](access-internal-alb-through-aws-global-accelerator-311883308.yaml) |
+| accessibility-document-media-searcher-569327917 | evidence_only | [accessibility-document-media-searcher-569327917.md](accessibility-document-media-searcher-569327917.md) | [accessibility-document-media-searcher-569327917.yaml](accessibility-document-media-searcher-569327917.yaml) |
+| acclerate-research-with-real-world-data-using-aws-data-exchange-for-amazon-redshift-728273092 | evidence_only | [acclerate-research-with-real-world-data-using-aws-data-exchange-for-amazon-redshift-728273092.md](acclerate-research-with-real-world-data-using-aws-data-exchange-for-amazon-redshift-728273092.md) | [acclerate-research-with-real-world-data-using-aws-data-exchange-for-amazon-redshift-728273092.yaml](acclerate-research-with-real-world-data-using-aws-data-exchange-for-amazon-redshift-728273092.yaml) |
+| account-factory-160880367 | evidence_only | [account-factory-160880367.md](account-factory-160880367.md) | [account-factory-160880367.yaml](account-factory-160880367.yaml) |
+| achievement-microservices-521468739 | evidence_only | [achievement-microservices-521468739.md](achievement-microservices-521468739.md) | [achievement-microservices-521468739.yaml](achievement-microservices-521468739.yaml) |
+| achieving-operational-excellence-using-automated-playbook-and-runbook-521474313 | evidence_only | [achieving-operational-excellence-using-automated-playbook-and-runbook-521474313.md](achieving-operational-excellence-using-automated-playbook-and-runbook-521474313.md) | [achieving-operational-excellence-using-automated-playbook-and-runbook-521474313.yaml](achieving-operational-excellence-using-automated-playbook-and-runbook-521474313.yaml) |
 | acm-flag-ca-issuer-863571445 | evidence_only | [acm-flag-ca-issuer-863571445.md](acm-flag-ca-issuer-863571445.md) | [acm-flag-ca-issuer-863571445.yaml](acm-flag-ca-issuer-863571445.yaml) |
 | ai-agents-for-education-852983045 | evidence_only | [ai-agents-for-education-852983045.md](ai-agents-for-education-852983045.md) | [ai-agents-for-education-852983045.yaml](ai-agents-for-education-852983045.yaml) |
 | ai-search-with-amazon-opensearch-service-539582988 | evidence_only | [ai-search-with-amazon-opensearch-service-539582988.md](ai-search-with-amazon-opensearch-service-539582988.md) | [ai-search-with-amazon-opensearch-service-539582988.yaml](ai-search-with-amazon-opensearch-service-539582988.yaml) |

@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:06:10+00:00'
+evidence_fingerprint: 512d3ab94c9a88b25b0cba77fee116c0247b9778ceadeb7532b0c01918a51ae8
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/causal-validation
+  repository_id: 846190955
+  url: https://github.com/amazon-science/causal-validation
+  description: Validate your causal models!
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-14T13:56:09Z'
+  stars: 6
+  readme_url: https://github.com/amazon-science/causal-validation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0e2687644eeb7dc0cd8657c2ebc6223bed481c85
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/causal_validation/__about__.py
+  - src/causal_validation/__init__.py
+  - src/causal_validation/base.py
+  - src/causal_validation/config.py
+  repository_tree:
+    status: captured
+    sha: 0630c645c260fec94b60bc9dede4a10f2ed0730d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package provides functionality to define your own causal data generation process and then simulate
+    data from the process. Within the package, there is functionality to include complex components to your process,
+    such as periodic and temporal trends, and all of these operations are fully composable with one another.
+  why_used: Validate your causal models!
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - azcausal
+    - beartype
+    - jaxtyping
+    - matplotlib
+    - numpy
+    - pandas
+    - pandera
+    - rich
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/causal_validation/__about__.py,
+    src/causal_validation/__init__.py, src/causal_validation/base.py, src/causal_validation/config.py'
+  setup_and_usage:
+  - 'Installation: In this section we guide the user through the installation of this package. We'
+  - 'Installation: distinguish here between _users_ of the package who seek to define their own data'
+  - 'Installation: generating processes, and _developers_ who wish to extend the existing functionality of'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/causal-validation/blob/main/README.md
+  path: README.md
+  blob_sha: 0e2687644eeb7dc0cd8657c2ebc6223bed481c85
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 2cf98eaec64f1d38ee123a877c4c8ce551389ce6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 106956
+- type: Git tree
+  status: captured
+  sha: 0630c645c260fec94b60bc9dede4a10f2ed0730d
+  truncated: false
+- type: source_file
+  path: src/causal_validation/__about__.py
+  blob_sha: ab5bc3390d5667d825d6f35cfdd496fd913144c4
+  retrieved: true
+- type: source_file
+  path: src/causal_validation/__init__.py
+  blob_sha: 9ae3c8cc0bc7716db75ec6f214896b825d3c071f
+  retrieved: true
+- type: source_file
+  path: src/causal_validation/base.py
+  blob_sha: 68031dd0f769279e9ccf90eb9a9ebd16b51867da
+  retrieved: true
+- type: source_file
+  path: src/causal_validation/config.py
+  blob_sha: 11e92d202e9af98bd14b7359961c386d15a4548e
+  retrieved: true

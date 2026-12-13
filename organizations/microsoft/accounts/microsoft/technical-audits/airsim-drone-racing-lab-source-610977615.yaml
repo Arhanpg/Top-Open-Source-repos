@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:10:04+00:00'
+evidence_fingerprint: 77dd0472c0a0e3ebe8fd29ff3336c034c2c09dcc048741e70c71cec3abb6f5df
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AirSim-Drone-Racing-Lab-Source
+  repository_id: 610977615
+  url: https://github.com/microsoft/AirSim-Drone-Racing-Lab-Source
+  description: 'AirSim source + Envs behind https://github.com/microsoft/AirSim-Drone-Racing-Lab '
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-07T23:41:06Z'
+  stars: 30
+  readme_url: https://github.com/microsoft/AirSim-Drone-Racing-Lab-Source/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3fd1aaf5c709c02a5280d0dbc8b3ba1b6b739e92
+  manifest_paths:
+  - cmake/CMakeLists.txt
+  - GazeboDrone/CMakeLists.txt
+  - PythonClient/requirements.txt
+  - PythonClient/setup.py
+  - azure/app/requirements.txt
+  - azure/docker/Dockerfile
+  source_files_inspected:
+  - DroneShell/src/main.cpp
+  - GazeboDrone/src/main.cpp
+  - AirLibUnitTests/main.cpp
+  - DroneServer/main.cpp
+  repository_tree:
+    status: captured
+    sha: dbf7bceb4fc3c27713f1dd627c11b61a3d4de5f1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: git clone --recurse-submodules -j8 bizair@vs-ssh.visualstudio.com:v3/bizair/Research/airsim_drone_racing_lab
+    cd external/gflags_airsim; git checkout linux-autobuild; cd ../; cd external/glog_airsim; git checkout linux-autobuild;
+    cd external/nlopt_airsim; git checkout linux-autobuild;
+  why_used: AirSim source + Envs behind https://github.com/microsoft/AirSim-Drone-Racing-Lab
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C#
+    - Python
+    - C
+    - CMake
+    - Shell
+    - Batchfile
+    - ShaderLab
+    - PowerShell
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - airsim
+    - msgpack-rpc-python
+    - numpy
+    - opencv-contrib-python
+    - pyaudio
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: DroneShell/src/main.cpp,
+    GazeboDrone/src/main.cpp, AirLibUnitTests/main.cpp, DroneServer/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AirSim-Drone-Racing-Lab-Source/blob/main/README.md
+  path: README.md
+  blob_sha: 3fd1aaf5c709c02a5280d0dbc8b3ba1b6b739e92
+  retrieved: true
+- type: manifest
+  path: cmake/CMakeLists.txt
+  blob_sha: ac0ec6075f8304ad4beef1fa588a508a52223f89
+  retrieved: true
+- type: manifest
+  path: GazeboDrone/CMakeLists.txt
+  blob_sha: 4142f789b43459a280731c549b8eb0d71e6b290d
+  retrieved: true
+- type: manifest
+  path: PythonClient/requirements.txt
+  blob_sha: 1713d945ac793c0c17bda9095a2f636c4f9faf5b
+  retrieved: true
+- type: manifest
+  path: PythonClient/setup.py
+  blob_sha: e4bb01988a7b3a1eb2f498f666b44e211839773f
+  retrieved: true
+- type: manifest
+  path: azure/app/requirements.txt
+  blob_sha: ca180bf3ec38c4a363343cd177c98c9230d9996d
+  retrieved: true
+- type: manifest
+  path: azure/docker/Dockerfile
+  blob_sha: 27766f87f7c73abf48ab21c7c8f57ad73db490a6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 12384573
+    C#: 1084134
+    Python: 370184
+    C: 355903
+    CMake: 40600
+    Shell: 24835
+    Batchfile: 24571
+    ShaderLab: 9658
+    PowerShell: 2291
+    Dockerfile: 1706
+    Makefile: 580
+- type: Git tree
+  status: captured
+  sha: dbf7bceb4fc3c27713f1dd627c11b61a3d4de5f1
+  truncated: false
+- type: source_file
+  path: DroneShell/src/main.cpp
+  blob_sha: d9eb8192ced539748050e1caf14c41fe8c84b92e
+  retrieved: true
+- type: source_file
+  path: GazeboDrone/src/main.cpp
+  blob_sha: 7ca565b046beb9a3bb725664c5323d22c67138fe
+  retrieved: true
+- type: source_file
+  path: AirLibUnitTests/main.cpp
+  blob_sha: 578105030893c5b01c1b479b93149d440d22ecd7
+  retrieved: true
+- type: source_file
+  path: DroneServer/main.cpp
+  blob_sha: cdfffd105e5a4ce163ff13fb555589442f0f8f10
+  retrieved: true

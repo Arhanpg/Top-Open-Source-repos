@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:00:11+00:00'
+evidence_fingerprint: 90f6ac00de7776a04aaea5d10172a57631781f4b1e5b5719a84b9f8a9e3c5880
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/oclint
+  repository_id: 75730882
+  url: https://github.com/siemens/oclint
+  description: A static source code analysis tool to improve quality and reduce defects for C, C++ and Objective-C
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2017-01-11T20:20:56Z'
+  stars: 3
+  readme_url: https://github.com/siemens/oclint/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d2d552f4a522e85c7ad2349e60ed2f9ec8d77b3a
+  manifest_paths:
+  - oclint-core/CMakeLists.txt
+  - oclint-driver/CMakeLists.txt
+  - oclint-metrics/CMakeLists.txt
+  - oclint-reporters/CMakeLists.txt
+  - oclint-rules/CMakeLists.txt
+  - oclint-core/lib/CMakeLists.txt
+  source_files_inspected:
+  - oclint-driver/main.cpp
+  - oclint-core/lib/AbstractResults.cpp
+  - oclint-core/lib/RawResults.cpp
+  - oclint-core/lib/ResultCollector.cpp
+  repository_tree:
+    status: captured
+    sha: b38c5a2e4969da61912218a5f45b538efa0e7f6b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: OCLint is a static code analysis tool for improving quality and reducing defects by inspecting C, C++
+    and Objective-C code.
+  why_used: A static source code analysis tool to improve quality and reduce defects for C, C++ and Objective-C
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - CMake
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: oclint-driver/main.cpp,
+    oclint-core/lib/AbstractResults.cpp, oclint-core/lib/RawResults.cpp, oclint-core/lib/ResultCollector.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/oclint/blob/master/README.md
+  path: README.md
+  blob_sha: d2d552f4a522e85c7ad2349e60ed2f9ec8d77b3a
+  retrieved: true
+- type: manifest
+  path: oclint-core/CMakeLists.txt
+  blob_sha: 8b61c50c79484f091f1fc941bc9d512677ef8dc8
+  retrieved: true
+- type: manifest
+  path: oclint-driver/CMakeLists.txt
+  blob_sha: d1826f15576b6673c2c014ded66eb90d502e00e6
+  retrieved: true
+- type: manifest
+  path: oclint-metrics/CMakeLists.txt
+  blob_sha: e05add6df5235f3ae46fd8a3467659ad0d4c4d97
+  retrieved: true
+- type: manifest
+  path: oclint-reporters/CMakeLists.txt
+  blob_sha: 638c7c4360665620594a316a3de7fad2e6e8683b
+  retrieved: true
+- type: manifest
+  path: oclint-rules/CMakeLists.txt
+  blob_sha: db6e662535f8a7b57f4775eb713684d88375f0ba
+  retrieved: true
+- type: manifest
+  path: oclint-core/lib/CMakeLists.txt
+  blob_sha: 69ba7bd1badc26892598f39d0e25f88461114dc9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 769065
+    Python: 49141
+    CMake: 23458
+    Shell: 1155
+    C: 224
+- type: Git tree
+  status: captured
+  sha: b38c5a2e4969da61912218a5f45b538efa0e7f6b
+  truncated: false
+- type: source_file
+  path: oclint-driver/main.cpp
+  blob_sha: 99cc929d68a217970ca26202ba389c6b8bb3a62d
+  retrieved: true
+- type: source_file
+  path: oclint-core/lib/AbstractResults.cpp
+  blob_sha: f2b63ee816879b92899318aa2767d0752cc73338
+  retrieved: true
+- type: source_file
+  path: oclint-core/lib/RawResults.cpp
+  blob_sha: 2d127da000dbab41088e13ee04e21149df5728bd
+  retrieved: true
+- type: source_file
+  path: oclint-core/lib/ResultCollector.cpp
+  blob_sha: 705a0e0dd73c53e5ef46068bbd3cceeb6ab2c2c2
+  retrieved: true

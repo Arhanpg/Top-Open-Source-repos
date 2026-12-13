@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:10:34+00:00'
+evidence_fingerprint: d76845fa966aaab335e2abc29ac1537541a4a64ffad5f3e9676d2f79aa84fb1e
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/fundamental-ngx-sample-apps
+  repository_id: 210413709
+  url: https://github.com/SAP-samples/fundamental-ngx-sample-apps
+  description: Intended as a showcase of Fundamental Library for Angular components and their capabilities. The
+    project also uses Firebase for some mock data loading.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T21:07:32Z'
+  stars: 15
+  readme_url: https://github.com/SAP-samples/fundamental-ngx-sample-apps/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9ec55da3dbcb061f71781c2957ba7e24837f486e
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/app/app.ts
+  - src/app/app.config.ts
+  - src/app/app.routes.ts
+  - src/app/app.spec.ts
+  repository_tree:
+    status: captured
+    sha: 038187580cc4b4ef163c65a58621f0b12771f8a2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'A comprehensive Angular 21 demo application showcasing **Fundamental NGX** components in a realistic
+    business scenario: an Employee Performance Review Management System.'
+  why_used: Intended as a showcase of Fundamental Library for Angular components and their capabilities. The project
+    also uses Firebase for some mock data loading.
+  core_features:
+  - name: '**Standalone components** - No NgModules'
+    description: '**Standalone components** - No NgModules'
+    evidence:
+    - README.md#Modern Angular 21 Features
+  - name: '**Signals** for reactive state (signal, computed)'
+    description: '**Signals** for reactive state (signal, computed)'
+    evidence:
+    - README.md#Modern Angular 21 Features
+  - name: '**Control flow syntax** - @if, @for instead of *ngIf, *ngFor'
+    description: '**Control flow syntax** - @if, @for instead of *ngIf, *ngFor'
+    evidence:
+    - README.md#Modern Angular 21 Features
+  - name: '**Reactive Forms** with typed FormBuilder'
+    description: '**Reactive Forms** with typed FormBuilder'
+    evidence:
+    - README.md#Modern Angular 21 Features
+  - name: '**inject()** function for dependency injection'
+    description: '**inject()** function for dependency injection'
+    evidence:
+    - README.md#Modern Angular 21 Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - SCSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular/animations'
+    - '@angular/build'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/platform-browser'
+    - '@angular/router'
+    - '@fundamental-ngx/btp'
+    - '@fundamental-ngx/cdk'
+    - '@fundamental-ngx/core'
+    - '@fundamental-ngx/i18n'
+    - '@fundamental-ngx/platform'
+    - '@fundamental-ngx/ui5-webcomponents'
+    - '@fundamental-ngx/ui5-webcomponents-fiori'
+    - '@sap-theming/theming-base-content'
+    - fundamental-styles
+    - jsdom
+    - prettier
+    - rxjs
+    - tslib
+    - typescript
+    - vitest
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/app/app.ts, src/app/app.config.ts,
+    src/app/app.routes.ts, src/app/app.spec.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/fundamental-ngx-sample-apps/blob/main/README.md
+  path: README.md
+  blob_sha: 9ec55da3dbcb061f71781c2957ba7e24837f486e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 45e13c978425ecbde479ad5f45b9338a80a42463
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 24462
+    HTML: 20493
+    SCSS: 867
+- type: Git tree
+  status: captured
+  sha: 038187580cc4b4ef163c65a58621f0b12771f8a2
+  truncated: false
+- type: source_file
+  path: src/app/app.ts
+  blob_sha: d03faac6901e82a28aacbf24ee28847d25787903
+  retrieved: true
+- type: source_file
+  path: src/app/app.config.ts
+  blob_sha: 9e73cfe60a038b8bd930f180efb23e3d3b2811c4
+  retrieved: true
+- type: source_file
+  path: src/app/app.routes.ts
+  blob_sha: 7c86d50464dc404e46347c0ef6225922558778ce
+  retrieved: true
+- type: source_file
+  path: src/app/app.spec.ts
+  blob_sha: 9b1c5939e77ccf3a130035ac4b6e70a17b6c8c22
+  retrieved: true

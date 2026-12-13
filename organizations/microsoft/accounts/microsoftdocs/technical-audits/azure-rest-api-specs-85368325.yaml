@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:07:38+00:00'
+evidence_fingerprint: 2d52076f519b6f435e8b36cea6a434ad7bcf2df38390877264e5afc8d63c4215
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/azure-rest-api-specs
+  repository_id: 85368325
+  url: https://github.com/MicrosoftDocs/azure-rest-api-specs
+  description: The source for REST API specifications for Microsoft Azure.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2018-10-13T10:01:19Z'
+  stars: 7
+  readme_url: https://github.com/MicrosoftDocs/azure-rest-api-specs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 70a1bae672e399c3564ceac83f6ff0b4a79723aa
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - documentation/x-ms-pageable/example1.cs
+  - documentation/x-ms-pageable/example2.cs
+  - documentation/x-ms-pageable/example3.cs
+  - scripts/getStatus.js
+  repository_tree:
+    status: captured
+    sha: 754b6ab5b677cb446a1941412068644fa8d44cda
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is the canonical source for REST API specifications for Microsoft Azure.
+  why_used: The source for REST API specifications for Microsoft Azure.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - async
+    - glob
+    - js-yaml
+    - json-schema-ref-parser
+    - lodash
+    - mocha
+    - oav
+    - request
+    - underscore
+    - z-schema
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: documentation/x-ms-pageable/example1.cs,
+    documentation/x-ms-pageable/example2.cs, documentation/x-ms-pageable/example3.cs, scripts/getStatus.js'
+  setup_and_usage:
+  - 'Getting started: - Our Contribution guidelines walks you through the process of contributing to this repository.'
+  - 'Getting started: - The /documentation folder contains reference documentation for all aspects of Swagger and
+    our recommended patterns. Start with the Creating Swagger page.'
+  - 'Getting started: - If you are using **Swashbuckle** to generate a swagger spec from your .NET WEB API then
+    please take a look at this repo.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/azure-rest-api-specs/blob/master/README.md
+  path: README.md
+  blob_sha: 70a1bae672e399c3564ceac83f6ff0b4a79723aa
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c4256ee1c4fbd982bf1808ce53008053a2f561cf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 21514
+- type: Git tree
+  status: captured
+  sha: 754b6ab5b677cb446a1941412068644fa8d44cda
+  truncated: false
+- type: source_file
+  path: documentation/x-ms-pageable/example1.cs
+  blob_sha: 7510da3def4cd54be42f3c61c59f4450c1adee79
+  retrieved: true
+- type: source_file
+  path: documentation/x-ms-pageable/example2.cs
+  blob_sha: b655f2cef7f659d2f313f8b6c75828baf4cf926d
+  retrieved: true
+- type: source_file
+  path: documentation/x-ms-pageable/example3.cs
+  blob_sha: 9b9ae4fde03a1dce93e45b0d00d5bcb0e31c0c8f
+  retrieved: true
+- type: source_file
+  path: scripts/getStatus.js
+  blob_sha: e09c9c69785c0b7b431811066a3b744cea5bb9fc
+  retrieved: true

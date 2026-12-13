@@ -1,0 +1,64 @@
+# MicrosoftDocs/azure-monitor-docs
+
+- Company: Microsoft
+- Account: MicrosoftDocs
+- Repository: https://github.com/MicrosoftDocs/azure-monitor-docs
+- Default branch: main
+- Audit status: evidence_only
+- Confidence: medium
+- Generated: 2026-12-13T09:04:58+00:00
+
+## Project purpose
+
+This project has adopted the Microsoft Open Source Code of Conduct. For more information see the Code of Conduct FAQ or contact opencode@microsoft.com with any additional questions or comments.
+
+## Why this project is used
+
+Open source documentation repository for Azure monitor-related services. All content in this repository is published to learn.microsoft.com.
+
+## Core features
+
+No separately supported feature list extracted.
+
+## Technology stack
+
+- Languages: Unknown / not established
+- Frameworks/libraries: Unknown / not established
+- Dependency names: Unknown / not established
+- Build/package tools: Unknown / not established
+- Runtimes: Unknown / not established
+- Databases/storage: Unknown / not established
+- Infrastructure: Unknown / not established
+- Platforms: Unknown / not established
+
+## Architecture
+
+Architecture is not interpreted in evidence-only mode. Sampled source files: none
+
+## Setup and usage
+
+No setup information established.
+
+## Limitations and caveats
+
+No explicit limitations extracted; this does not mean none exist.
+
+## Evidence and provenance
+
+- README: https://github.com/MicrosoftDocs/azure-monitor-docs/blob/main/README.md
+- README SHA: 824a7c6d569a5b6bdddf8e1ee9d0f166fa81cf89
+- Manifests: none
+- Sampled source files: none
+- Git tree state: captured
+- Evidence fingerprint: 5d79d4c7a8b98651f6700008f0323f50ac42c10bb93ecbbfc84e709ede884562
+
+## Unverified / unknown
+
+- Semantic feature and architecture interpretation is pending.
+- Framework, database, runtime and infrastructure require direct evidence.
+
+> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
+
+---
+
+Generated from upstream repository evidence; verify source links before relying on interpretations.

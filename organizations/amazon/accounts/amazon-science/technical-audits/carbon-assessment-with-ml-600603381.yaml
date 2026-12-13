@@ -1,0 +1,219 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:52:58+00:00'
+evidence_fingerprint: 450f9c78a2a9785c92139e2744d3881c707784306dca0cecd1dbf03e08005b3f
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/carbon-assessment-with-ml
+  repository_id: 600603381
+  url: https://github.com/amazon-science/carbon-assessment-with-ml
+  description: 'CaML: Carbon Footprinting of Household Products with Zero-Shot Semantic Text Similarity'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T06:05:02Z'
+  stars: 59
+  readme_url: https://github.com/amazon-science/carbon-assessment-with-ml/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cfbf1dd2909901610c0e117797b93a6aa22f5188
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - parakeet/requirements.txt
+  source_files_inspected:
+  - parakeet/src/__init__.py
+  - parakeet/src/assistant.py
+  - parakeet/src/generate_ranked_preds.py
+  - parakeet/src/prompts.py
+  repository_tree:
+    status: captured
+    sha: 5c03589d62d92eb09a406e4eb8785221f8b8436a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This code repository presents a machine learning based method for selection of an Environmental Impact
+    Factor (EIF) for a given product, material, or activity, which is a fundamental step of carbon footprinting.
+    The code documents the methods in the following research papers.
+  why_used: 'CaML: Carbon Footprinting of Household Products with Zero-Shot Semantic Text Similarity'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - GitPython
+    - Jinja2
+    - MarkupSafe
+    - PyYAML
+    - Pygments
+    - SQLAlchemy
+    - aiohttp
+    - aiosignal
+    - annotated-types
+    - anyio
+    - asttokens
+    - attrs
+    - awscli
+    - blis
+    - boto3
+    - botocore
+    - catalogue
+    - certifi
+    - charset-normalizer
+    - click
+    - cloudpathlib
+    - cohere-aws
+    - colorama
+    - confection
+    - cymem
+    - dataclasses-json
+    - decorator
+    - et-xmlfile
+    - executing
+    - fastapi
+    - filelock
+    - frozenlist
+    - fsspec
+    - gitdb
+    - h11
+    - httpcore
+    - httpx
+    - huggingface-hub
+    - idna
+    - ipdb
+    - ipython
+    - ipywidgets
+    - jedi
+    - jmespath
+    - joblib
+    - jsonpatch
+    - jsonpointer
+    - jsonschema
+    - jsonschema-specifications
+    - jupyter
+    - langchain
+    - langchain-aws
+    - langchain-cli
+    - langchain-community
+    - langchain-core
+    - langchain-text-splitters
+    - langcodes
+    - langserve
+    - langsmith
+    - language_data
+    - libcst
+    - marisa-trie
+    - markdown-it-py
+    - marshmallow
+    - matplotlib-inline
+    - mdurl
+    - mpmath
+    - multidict
+    - murmurhash
+    - mypy-extensions
+    - networkx
+    - nltk
+    - numpy
+    - openpyxl
+    - orjson
+    - packaging
+    - pandas
+    - parso
+    - pexpect
+    - pillow
+    - preshed
+    - prompt_toolkit
+    - ptyprocess
+    - pure-eval
+    - pydantic
+    - pydantic_core
+    - pyproject-toml
+    - python-dateutil
+    - pytz
+    - rank-bm25
+    - referencing
+    - regex
+    - requests
+    - rich
+    - rpds-py
+    - s3fs
+    - s3transfer
+    - safetensors
+    - scikit-learn
+    - scipy
+    - sentence-transformers
+    - shellingham
+    - six
+    - smart-open
+    - tqdm
+    - xlrd
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: parakeet/src/__init__.py,
+    parakeet/src/assistant.py, parakeet/src/generate_ranked_preds.py, parakeet/src/prompts.py'
+  setup_and_usage:
+  - 'Installation: Required packages are given in requirements.txt'
+  - 'Installation: Run the following commands to install the package:'
+  - 'Installation: git clone https://github.com/amazon-science/carbon-assessment-with-ml.git'
+  - 'Installation: cd carbon-assessment-with-ml'
+  - 'Installation: pip install -r requirements.txt'
+  - 'Getting Started: For EIO-LCA use: caml/demo.ipynb\'
+  - 'Getting Started: for process LCA use: flamingo/process/generate_ranked_preds.ipynb'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/carbon-assessment-with-ml/blob/main/README.md
+  path: README.md
+  blob_sha: cfbf1dd2909901610c0e117797b93a6aa22f5188
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: b8f37bf8c36b120ee066d3ab06fc1d0f939d7cc3
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 4f071cf0204657ccd3c4ae9d26b80883dad5a565
+  retrieved: true
+- type: manifest
+  path: parakeet/requirements.txt
+  blob_sha: 7642ddcd17566d884aadf67c96db9960ef7e39f7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 84499
+    Python: 74367
+    Shell: 959
+- type: Git tree
+  status: captured
+  sha: 5c03589d62d92eb09a406e4eb8785221f8b8436a
+  truncated: false
+- type: source_file
+  path: parakeet/src/__init__.py
+  blob_sha: 97fa08f7610c2c4a8b9f392e95b3e3e98c306967
+  retrieved: true
+- type: source_file
+  path: parakeet/src/assistant.py
+  blob_sha: 6a9871bf8bc2a850769ddc9cdc2ece78b252a04f
+  retrieved: true
+- type: source_file
+  path: parakeet/src/generate_ranked_preds.py
+  blob_sha: 65a6bf53668c687f952be46de309fba044dcbf6d
+  retrieved: true
+- type: source_file
+  path: parakeet/src/prompts.py
+  blob_sha: ad600783cb59412c17fe55b3cd97747e09d945c6
+  retrieved: true

@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:03:30+00:00'
+evidence_fingerprint: 67f7605e26ed45593a401e46abee1412c4682c6b84ecd6063b9cdd3ced6c7ad2
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/causal-self-compatibility
+  repository_id: 764799383
+  url: https://github.com/amazon-science/causal-self-compatibility
+  description: 'Code to reproduce the experiments from the paper "Self-Compatibility: Evaluating Causal Discovery
+    without Ground Truth"'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-09T03:55:16Z'
+  stars: 12
+  readme_url: https://github.com/amazon-science/causal-self-compatibility/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7604d3ffd30c89630f5b87017b37cd0fc5d6db73
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/algo_wrappers.py
+  - src/cache_source_files.py
+  - src/causal_discovery.py
+  - src/causal_graphs/admg.py
+  repository_tree:
+    status: captured
+    sha: e333e2c861b618964e25419ee07510ecba6b8c78
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Install requirements via
+  why_used: 'Code to reproduce the experiments from the paper "Self-Compatibility: Evaluating Causal Discovery without
+    Ground Truth"'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - R
+    frameworks_and_libraries: []
+    dependencies:
+    - causal-learn
+    - cdt
+    - matplotlib
+    - networkx
+    - numpy
+    - pandas
+    - pingouin
+    - pygam
+    - scikit-learn
+    - scipy
+    - statsmodels
+    - torch
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/algo_wrappers.py,
+    src/cache_source_files.py, src/causal_discovery.py, src/causal_graphs/admg.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/causal-self-compatibility/blob/main/README.md
+  path: README.md
+  blob_sha: 7604d3ffd30c89630f5b87017b37cd0fc5d6db73
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 8e34dbbb58ae37bf696d1f63e36a41db485d5d3c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 130418
+    R: 1345
+- type: Git tree
+  status: captured
+  sha: e333e2c861b618964e25419ee07510ecba6b8c78
+  truncated: false
+- type: source_file
+  path: src/algo_wrappers.py
+  blob_sha: 0c476435ab63f110271f0a18fcc276e19a7d8253
+  retrieved: true
+- type: source_file
+  path: src/cache_source_files.py
+  blob_sha: 480997ccfe8c9b463d94725d6b23841174676d3f
+  retrieved: true
+- type: source_file
+  path: src/causal_discovery.py
+  blob_sha: 1a0dd1bc51ba0efc240ce2208ad4fc237223b8d2
+  retrieved: true
+- type: source_file
+  path: src/causal_graphs/admg.py
+  blob_sha: f1509b66f51483d9f1af48d852a6fd0f9c612fbc
+  retrieved: true

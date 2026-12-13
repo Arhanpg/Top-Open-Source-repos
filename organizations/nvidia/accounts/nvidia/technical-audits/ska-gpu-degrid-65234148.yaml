@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:49:18+00:00'
+evidence_fingerprint: 519a35cd64535fad490e2b3752d8219f32ef1db86ca85f62ba0537f06650e79f
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/SKA-gpu-degrid
+  repository_id: 65234148
+  url: https://github.com/NVIDIA/SKA-gpu-degrid
+  description: Degridding for the square kilometer array using GPUs
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-09-19T22:32:18Z'
+  stars: 5
+  readme_url: https://github.com/NVIDIA/SKA-gpu-degrid/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6a69550783c3029f2940d3e65fd9dcbc1b189b7a
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - Defines.h
+  - GPUDegrid.cpp
+  - setup_psg.sh
+  - setup_wilkes.sh
+  repository_tree:
+    status: captured
+    sha: 2f2c96791682cc4602cfacf348c8065a40c96bcf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Radio astronomy degridding on the GPU. Not optimized.
+  why_used: Degridding for the square kilometer array using GPUs
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - Shell
+    - C++
+    - Makefile
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Defines.h, GPUDegrid.cpp,
+    setup_psg.sh, setup_wilkes.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/SKA-gpu-degrid/blob/master/README.md
+  path: README.md
+  blob_sha: 6a69550783c3029f2940d3e65fd9dcbc1b189b7a
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d60ec9fb8f1f206d7781d423c016130e0ffc289a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 36355
+    Shell: 5459
+    C++: 4929
+    Makefile: 1495
+    C: 193
+- type: Git tree
+  status: captured
+  sha: 2f2c96791682cc4602cfacf348c8065a40c96bcf
+  truncated: false
+- type: source_file
+  path: Defines.h
+  blob_sha: f5b40633ac024795eb31da9c520d698a96fe21a0
+  retrieved: true
+- type: source_file
+  path: GPUDegrid.cpp
+  blob_sha: 9c97f4a8c4ee51254bd63c70c211ce093f810cb3
+  retrieved: true
+- type: source_file
+  path: setup_psg.sh
+  blob_sha: 629864eae5769281721a7cf2f7f69076d341926f
+  retrieved: true
+- type: source_file
+  path: setup_wilkes.sh
+  blob_sha: e0ea16d7b6649e6918472e70cc9f4b10d359275a
+  retrieved: true

@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:03:38+00:00'
+evidence_fingerprint: 00a78c9951e46642d7bb3623c397714511e26e6743790a253cd9b5c45a5d4b49
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-durable-execution-conformance-tests
+  repository_id: 1303200455
+  url: https://github.com/aws/aws-durable-execution-conformance-tests
+  description: Conformance test suite for the AWS Durable Execution SDK
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T23:36:52Z'
+  stars: 6
+  readme_url: https://github.com/aws/aws-durable-execution-conformance-tests/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 90c8abdbbbab02778229734075fcd9568ef250b0
+  manifest_paths:
+  - pyproject.toml
+  - e2e-fixtures/package.json
+  - packages/aws-durable-execution-conformance-tests-otel/pyproject.toml
+  - packages/aws-durable-execution-conformance-tests-telemetry/pyproject.toml
+  - packages/aws-durable-execution-conformance-tests/pyproject.toml
+  source_files_inspected:
+  - packages/aws-durable-execution-conformance-tests/src/aws_durable_execution_conformance_tests/app.py
+  - packages/aws-durable-execution-conformance-tests/src/aws_durable_execution_conformance_tests/lmi/app.py
+  - packages/aws-durable-execution-conformance-tests-otel/src/aws_durable_execution_conformance_tests_otel/__about__.py
+  - packages/aws-durable-execution-conformance-tests-otel/src/aws_durable_execution_conformance_tests_otel/__init__.py
+  repository_tree:
+    status: captured
+    sha: a8888ecade709414d6dd66a6b3307964a0f9c389
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Language-neutral conformance requirements and a Python runner for AWS Durable Execution SDKs.
+  why_used: Conformance test suite for the AWS Durable Execution SDK
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - TypeScript
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws/durable-execution-sdk-js'
+    - '@types/node'
+    - aws-durable-execution-conformance-tests
+    - boto3
+    - esbuild
+    - opentelemetry-proto
+    - packaging
+    - protobuf
+    - pyyaml
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/aws-durable-execution-conformance-tests/src/aws_durable_execution_conformance_tests/app.py,
+    packages/aws-durable-execution-conformance-tests/src/aws_durable_execution_conformance_tests/lmi/app.py, packages/aws-durable-execution-conformance-tests-otel/src/aws_durable_execution_conformance_tests_otel/__about__.py,
+    packages/aws-durable-execution-conformance-tests-otel/src/aws_durable_execution_conformance_tests_otel/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-durable-execution-conformance-tests/blob/main/README.md
+  path: README.md
+  blob_sha: 90c8abdbbbab02778229734075fcd9568ef250b0
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: ff7788da04a6c5d601e793064f77fabddf1ef49a
+  retrieved: true
+- type: manifest
+  path: e2e-fixtures/package.json
+  blob_sha: fd2d5ca0c0ac128f5b9405a2c8dcd8bee1790134
+  retrieved: true
+- type: manifest
+  path: packages/aws-durable-execution-conformance-tests-otel/pyproject.toml
+  blob_sha: f540d8012bdf8088c732f511809903fb14af4840
+  retrieved: true
+- type: manifest
+  path: packages/aws-durable-execution-conformance-tests-telemetry/pyproject.toml
+  blob_sha: 8d165af4acfeb9889707f8579442a3dde59d04e7
+  retrieved: true
+- type: manifest
+  path: packages/aws-durable-execution-conformance-tests/pyproject.toml
+  blob_sha: a1daec87f1e466cb0f01e053b28db6886a274662
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3029769
+    Shell: 1133
+    TypeScript: 760
+    Go: 526
+- type: Git tree
+  status: captured
+  sha: a8888ecade709414d6dd66a6b3307964a0f9c389
+  truncated: false
+- type: source_file
+  path: packages/aws-durable-execution-conformance-tests/src/aws_durable_execution_conformance_tests/app.py
+  blob_sha: 150a2dca9b3482b0b12d18f5e8949ac725c6a838
+  retrieved: true
+- type: source_file
+  path: packages/aws-durable-execution-conformance-tests/src/aws_durable_execution_conformance_tests/lmi/app.py
+  blob_sha: d650ccaf01826f472955bf3240bc35ec0a38f179
+  retrieved: true
+- type: source_file
+  path: packages/aws-durable-execution-conformance-tests-otel/src/aws_durable_execution_conformance_tests_otel/__about__.py
+  blob_sha: 4acd38c8f82911b1d92ea88a637129a85f30f90e
+  retrieved: true
+- type: source_file
+  path: packages/aws-durable-execution-conformance-tests-otel/src/aws_durable_execution_conformance_tests_otel/__init__.py
+  blob_sha: b727cb3453c1ed280627f251ce7d6356ec981935
+  retrieved: true

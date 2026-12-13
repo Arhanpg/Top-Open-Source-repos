@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:09:30+00:00'
+evidence_fingerprint: abac6b4165f2becdcad1a366f21ab6a224b4a305772ae7c3215522220ed4af32
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-redshift-utils
+  repository_id: 27759161
+  url: https://github.com/awslabs/amazon-redshift-utils
+  description: Amazon Redshift Utils contains utilities, scripts and view which are useful in a Redshift environment
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-16T23:10:17Z'
+  stars: 2798
+  readme_url: https://github.com/awslabs/amazon-redshift-utils/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d55bf0ace8de8e0d7b543647cd4ecd93d7bfce73
+  manifest_paths:
+  - Dockerfile
+  - src/requirements.txt
+  - src/ColumnEncodingUtility/requirements.txt
+  - src/ManifestGenerator/requirements.txt
+  - src/RedshiftAutomation/requirements.txt
+  - src/SimpleReplay/requirements.txt
+  source_files_inspected:
+  - src/SimpleReplay/api/app.py
+  - src/SimpleReplay/gui/src/App.js
+  - src/SimpleReplay/gui/src/index.js
+  - src/AnalyzeVacuumUtility/analyze-vacuum-schema.py
+  repository_tree:
+    status: captured
+    sha: adcd73b9ad687093fc0440b829ed9bb71bb6c349
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Redshift is a fast, fully managed, petabyte-scale data warehouse solution that uses columnar storage
+    to minimise IO, provide high data compression rates, and offer fast performance. This GitHub provides a collection
+    of scripts and utilities that will assist you in getting the best performance possible from Amazon Redshift.
+  why_used: Amazon Redshift Utils contains utilities, scripts and view which are useful in a Redshift environment
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - JavaScript
+    - PLpgSQL
+    - Jupyter Notebook
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - PyYAML
+    - boto3
+    - botocore
+    - coverage
+    - jmespath
+    - matplotlib
+    - maya
+    - moto
+    - numpy
+    - pandas
+    - pg8000
+    - pgpasslib
+    - python-dateutil
+    - redshift-connector
+    - redshift_connector
+    - reportlab
+    - requests
+    - s3transfer
+    - shortuuid
+    - six
+    - sqlparse
+    - tabulate
+    - tqdm
+    - urllib3
+    - wheel
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/SimpleReplay/api/app.py,
+    src/SimpleReplay/gui/src/App.js, src/SimpleReplay/gui/src/index.js, src/AnalyzeVacuumUtility/analyze-vacuum-schema.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-redshift-utils/blob/master/README.md
+  path: README.md
+  blob_sha: d55bf0ace8de8e0d7b543647cd4ecd93d7bfce73
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 75d9e139135ecc51c9428153aac67c4a624eed81
+  retrieved: true
+- type: manifest
+  path: src/requirements.txt
+  blob_sha: 50aeb9aebbf049d1c31b3d5edd8fc00377d0609d
+  retrieved: true
+- type: manifest
+  path: src/ColumnEncodingUtility/requirements.txt
+  blob_sha: db01782b1dffa49a735768bf891d440d1e0d457a
+  retrieved: true
+- type: manifest
+  path: src/ManifestGenerator/requirements.txt
+  blob_sha: fd684c293cf7c584258b79b5d27d71f8ef9082ea
+  retrieved: true
+- type: manifest
+  path: src/RedshiftAutomation/requirements.txt
+  blob_sha: 7f4a09d44dd38b21fe285faf6980284d7117e72f
+  retrieved: true
+- type: manifest
+  path: src/SimpleReplay/requirements.txt
+  blob_sha: a7b226baf8d6ea20314326c16b604cf03f02dfc3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 742054
+    Shell: 99898
+    JavaScript: 93661
+    PLpgSQL: 70423
+    Jupyter Notebook: 33088
+    HTML: 9385
+    Dockerfile: 584
+- type: Git tree
+  status: captured
+  sha: adcd73b9ad687093fc0440b829ed9bb71bb6c349
+  truncated: false
+- type: source_file
+  path: src/SimpleReplay/api/app.py
+  blob_sha: 6745e166732b451be88dff1e0bac8b808321c96f
+  retrieved: true
+- type: source_file
+  path: src/SimpleReplay/gui/src/App.js
+  blob_sha: 0a6438ad6786fff31aa59a3e47b4b24492a2959a
+  retrieved: true
+- type: source_file
+  path: src/SimpleReplay/gui/src/index.js
+  blob_sha: 5d4fdcfa86dd4f06b435f65883816cdc05623fba
+  retrieved: true
+- type: source_file
+  path: src/AnalyzeVacuumUtility/analyze-vacuum-schema.py
+  blob_sha: 5c2762d2d86d621e89becf223f985917c50be218
+  retrieved: true

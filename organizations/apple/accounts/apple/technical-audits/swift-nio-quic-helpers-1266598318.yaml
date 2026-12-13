@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:59:13+00:00'
+evidence_fingerprint: 5509f1c1f0097323281941ccb5a35555cc89744e24e600d843d31530158384ff
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-nio-quic-helpers
+  repository_id: 1266598318
+  url: https://github.com/apple/swift-nio-quic-helpers
+  description: QUIC supporting types for SwiftNIO
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-19T15:12:25Z'
+  stars: 15
+  readme_url: https://github.com/apple/swift-nio-quic-helpers/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 189d7d0e2183ae4b1c5d14d88ffb40f6a389a5a2
+  manifest_paths: []
+  source_files_inspected:
+  - Benchmarks/Benchmarks/QUICStreamIDDictionaryBenchmarks/QUICStreamIDDictionaryBenchmarks.swift
+  - Benchmarks/Package.swift
+  - Package.swift
+  - Sources/NIOQUICHelpers/ChannelOption.swift
+  repository_tree:
+    status: captured
+    sha: 5c719e039829116ac5fa934dd1a80e73aafbb671
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SwiftNIO QUIC Helpers provides types which support the integration of [SwiftNIO QUIC][swift-nio-quic]
+    and [SwiftNIO HTTP/3][swift-nio-http3].
+  why_used: QUIC supporting types for SwiftNIO
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Benchmarks/Benchmarks/QUICStreamIDDictionaryBenchmarks/QUICStreamIDDictionaryBenchmarks.swift,
+    Benchmarks/Package.swift, Package.swift, Sources/NIOQUICHelpers/ChannelOption.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-nio-quic-helpers/blob/main/README.md
+  path: README.md
+  blob_sha: 189d7d0e2183ae4b1c5d14d88ffb40f6a389a5a2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 76813
+- type: Git tree
+  status: captured
+  sha: 5c719e039829116ac5fa934dd1a80e73aafbb671
+  truncated: false
+- type: source_file
+  path: Benchmarks/Benchmarks/QUICStreamIDDictionaryBenchmarks/QUICStreamIDDictionaryBenchmarks.swift
+  blob_sha: 0f9c5e0a8f0f3d67d6a0fd65bd0bb9ea6989cf82
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Package.swift
+  blob_sha: c602f3167c44c3ef43c862d1cd615edbd9fdb21f
+  retrieved: true
+- type: source_file
+  path: Package.swift
+  blob_sha: d99feb9436f2c81f98c25f376245a1ee3161cbbd
+  retrieved: true
+- type: source_file
+  path: Sources/NIOQUICHelpers/ChannelOption.swift
+  blob_sha: 9a4c3d84b6d2b0e6429795871cace1d103ec1c9d
+  retrieved: true

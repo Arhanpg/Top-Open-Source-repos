@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:54:34+00:00'
+evidence_fingerprint: a1d368bdd00d2f4b64650e0bf89039e9e82cee3620314f7a964a769aa9cf86e6
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/SKA-gpu-grid
+  repository_id: 65234105
+  url: https://github.com/NVIDIA/SKA-gpu-grid
+  description: Gridding for the square kilometer array using GPUs
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-05-09T14:06:46Z'
+  stars: 5
+  readme_url: https://github.com/NVIDIA/SKA-gpu-grid/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 52139b13752b4b9d3b5bd4befb3ef3be6c0d410b
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - Defines.h
+  - GPUGrid.cpp
+  - hdf52struct.cpp
+  - setup_psg.sh
+  repository_tree:
+    status: captured
+    sha: a2880e3848b5243dc8bafa046d0773cae744437b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Gridding for the GPU
+  why_used: Gridding for the square kilometer array using GPUs
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - C++
+    - Shell
+    - Makefile
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Defines.h, GPUGrid.cpp,
+    hdf52struct.cpp, setup_psg.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/SKA-gpu-grid/blob/master/README.md
+  path: README.md
+  blob_sha: 52139b13752b4b9d3b5bd4befb3ef3be6c0d410b
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 16904d00b9048cb9884962252aea6fad6907385e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 53913
+    C++: 10874
+    Shell: 5451
+    Makefile: 3701
+    C: 3535
+- type: Git tree
+  status: captured
+  sha: a2880e3848b5243dc8bafa046d0773cae744437b
+  truncated: false
+- type: source_file
+  path: Defines.h
+  blob_sha: e56807508139cffd8ea3cbb77c247e953ef1819a
+  retrieved: true
+- type: source_file
+  path: GPUGrid.cpp
+  blob_sha: da3fb2aa172f7bc024a57d03bfc26d9c1198cb04
+  retrieved: true
+- type: source_file
+  path: hdf52struct.cpp
+  blob_sha: b567a4bc1c13c2adc6105aa22c3d8c3b648797b8
+  retrieved: true
+- type: source_file
+  path: setup_psg.sh
+  blob_sha: 629864eae5769281721a7cf2f7f69076d341926f
+  retrieved: true

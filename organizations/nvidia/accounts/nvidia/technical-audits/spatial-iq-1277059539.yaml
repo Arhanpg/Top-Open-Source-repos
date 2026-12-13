@@ -1,0 +1,181 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:12:52+00:00'
+evidence_fingerprint: 9d79ec6dd910904503668f5ad473d3bd1fb6b5843b7e2a485c07ba439f9c1bdd
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Spatial-IQ
+  repository_id: 1277059539
+  url: https://github.com/NVIDIA/Spatial-IQ
+  description: 'A diagnostic framework that decomposes 3D object counting into nine hierarchical spatial perception
+    and cognition sub-tasks. Analysis code for the paper Spatial-IQ: Deconstructing Spatial Intelligence via Hierarchical
+    Capability Tests.'
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-19T22:36:21Z'
+  stars: 15
+  readme_url: https://github.com/NVIDIA/Spatial-IQ/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3ae8228aadc5f60fe552ac9e1fec9a6c60dd7ada
+  manifest_paths:
+  - pyproject.toml
+  - analyses/requirements.txt
+  - evaluation/requirements.txt
+  - training_evaluation/requirements.txt
+  - evaluation/main_ocr/requirements.txt
+  - inference/gemini/requirements.txt
+  source_files_inspected:
+  - analyses/hierarchy_dependency.py
+  - data_generation/summarize_gt_stats.py
+  - evaluation/evaluation_human_frq.py
+  - evaluation/evaluation_human_image.py
+  repository_tree:
+    status: captured
+    sha: b7efa20d655ab842d10e6bbfc02ba10be9da65ba
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier:
+    BSD-3-Clause -->'
+  why_used: 'A diagnostic framework that decomposes 3D object counting into nine hierarchical spatial perception
+    and cognition sub-tasks. Analysis code for the paper Spatial-IQ: Deconstructing Spatial Intelligence via Hierarchical
+    Capability Tests.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - accelerate
+    - anls
+    - apted
+    - bert_score
+    - datasets
+    - decord
+    - distance
+    - dotenv
+    - editdistance
+    - einops
+    - huggingface_hub
+    - imageio
+    - jieba
+    - json_repair
+    - levenshtein
+    - lxml
+    - matplotlib
+    - myst-parser
+    - nest_asyncio
+    - nltk
+    - num2words
+    - numpy
+    - nvidia-sphinx-theme
+    - openai
+    - opencv-python
+    - openpyxl
+    - paddleocr
+    - paddlepaddle
+    - pandas
+    - pillow
+    - portalocker
+    - protobuf
+    - pylatexenc
+    - pytesseract
+    - python-dotenv
+    - qwen-vl-utils
+    - requests
+    - rich
+    - rouge
+    - scikit-image
+    - scikit-learn
+    - scipy
+    - sentencepiece
+    - sphinx
+    - sty
+    - sympy
+    - tabulate
+    - termcolor
+    - tiktoken
+    - timm
+    - torch
+    - torchvision
+    - tqdm
+    - transformers
+    - typing_extensions
+    - validators
+    - xlsxwriter
+    - zss
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: analyses/hierarchy_dependency.py,
+    data_generation/summarize_gt_stats.py, evaluation/evaluation_human_frq.py, evaluation/evaluation_human_image.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Spatial-IQ/blob/main/README.md
+  path: README.md
+  blob_sha: 3ae8228aadc5f60fe552ac9e1fec9a6c60dd7ada
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 01d176e3cdbc05a30614ae4005ee99f149623756
+  retrieved: true
+- type: manifest
+  path: analyses/requirements.txt
+  blob_sha: 6c3da5788646ba86c1747b15f3afc9f81f9c845c
+  retrieved: true
+- type: manifest
+  path: evaluation/requirements.txt
+  blob_sha: c79b8b9a5939da35162dc0b05310b17cc0167d11
+  retrieved: true
+- type: manifest
+  path: training_evaluation/requirements.txt
+  blob_sha: 9dbd73bd4c8f94ceb2b243ea12bbbccc4bb4abc6
+  retrieved: true
+- type: manifest
+  path: evaluation/main_ocr/requirements.txt
+  blob_sha: 05da34c61a661a766d30336a65caa4c80087b116
+  retrieved: true
+- type: manifest
+  path: inference/gemini/requirements.txt
+  blob_sha: a8608b2c6a57e72113cd5743a8022109d1db0a96
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1239726
+    Shell: 9808
+- type: Git tree
+  status: captured
+  sha: b7efa20d655ab842d10e6bbfc02ba10be9da65ba
+  truncated: false
+- type: source_file
+  path: analyses/hierarchy_dependency.py
+  blob_sha: 3f1cda7654334f32402048ad871abc6e5872ee4d
+  retrieved: true
+- type: source_file
+  path: data_generation/summarize_gt_stats.py
+  blob_sha: 0d635724bc5f665ee811fde703dc19bc15ec5314
+  retrieved: true
+- type: source_file
+  path: evaluation/evaluation_human_frq.py
+  blob_sha: 7d823d60208a8cb688bc177c83143fc4b13262ee
+  retrieved: true
+- type: source_file
+  path: evaluation/evaluation_human_image.py
+  blob_sha: 430e3710585a251dee1ec6011f94c873166eafd7
+  retrieved: true

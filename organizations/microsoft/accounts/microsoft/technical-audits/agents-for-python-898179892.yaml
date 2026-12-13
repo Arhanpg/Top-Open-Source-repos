@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:49:02+00:00'
+evidence_fingerprint: 1a9ddbb841c738d612f1aeac2dcc6a96b7ae6a3ae34c6b70ce142933136afde6
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Agents-for-python
+  repository_id: 898179892
+  url: https://github.com/microsoft/Agents-for-python
+  description: This repository is for active development of the Microsoft 365 Agent SDK components for Python
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T17:19:46Z'
+  stars: 219
+  readme_url: https://github.com/microsoft/Agents-for-python/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 771badcc364922b28c8c427d7964b93b3b5987b9
+  manifest_paths:
+  - versioning/pyproject.toml
+  - dev/integration/pyproject.toml
+  - dev/microsoft-agents-hosting-testing/pyproject.toml
+  - libraries/microsoft-agents-activity/pyproject.toml
+  - libraries/microsoft-agents-activity/setup.py
+  - libraries/microsoft-agents-authentication-entra-auth-sidecar/pyproject.toml
+  source_files_inspected:
+  - dev/microsoft-agents-hosting-testing/microsoft_agents/hosting/testing/presets/basic/my_agent/src/main.py
+  - test_samples/agentic-test/src/main.py
+  - test_samples/compat/dialogs/complex_dialog/src/main.py
+  - test_samples/compat/dialogs/custom_dialogs/src/main.py
+  repository_tree:
+    status: captured
+    sha: 1dfdada7c730dcd44eafc8db6311906f95d6d694
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Microsoft 365 Agent SDK simplifies building full stack, multichannel, trusted agents for platforms
+    including M365, Teams, Copilot Studio, and Webchat. We also offer integrations with 3rd parties such as Facebook
+    Messenger, Slack, or Twilio. The SDK provides developers with the building blocks to create agents that handle
+    user interactions, orchestrate requests, reason responses, and collaborate with other agents.
+  why_used: This repository is for active development of the Microsoft 365 Agent SDK components for Python
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - aiohttp
+    - click
+    - microsoft-agents-activity
+    - microsoft-agents-authentication-msal
+    - microsoft-agents-hosting-aiohttp
+    - microsoft-agents-hosting-core
+    - microsoft-agents-hosting-dialogs
+    - microsoft-agents-hosting-fastapi
+    - microsoft-agents-hosting-testing
+    - microsoft-agents-testing
+    - psutil
+    - pydantic
+    - pytest
+    - pytest-aiohttp
+    - pytest-asyncio
+    - pytest-mock
+    - python-dotenv
+    - requests
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dev/microsoft-agents-hosting-testing/microsoft_agents/hosting/testing/presets/basic/my_agent/src/main.py,
+    test_samples/agentic-test/src/main.py, test_samples/compat/dialogs/complex_dialog/src/main.py, test_samples/compat/dialogs/custom_dialogs/src/main.py'
+  setup_and_usage:
+  - 'Getting Started: The best way to get started with these packages is to look at the samples available in https://github.com/microsoft/Agents'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Agents-for-python/blob/main/README.md
+  path: README.md
+  blob_sha: 771badcc364922b28c8c427d7964b93b3b5987b9
+  retrieved: true
+- type: manifest
+  path: versioning/pyproject.toml
+  blob_sha: c701f173746164afa6e369b5404c90dda8e39246
+  retrieved: true
+- type: manifest
+  path: dev/integration/pyproject.toml
+  blob_sha: c29a721248f65768edfc345d2ca6bfb60f5ceea3
+  retrieved: true
+- type: manifest
+  path: dev/microsoft-agents-hosting-testing/pyproject.toml
+  blob_sha: 42d4a8da17c6afde84362723c7e9341f85a184f8
+  retrieved: true
+- type: manifest
+  path: libraries/microsoft-agents-activity/pyproject.toml
+  blob_sha: 2f114d44e17425c886ce1a67e1dd87e391552eed
+  retrieved: true
+- type: manifest
+  path: libraries/microsoft-agents-activity/setup.py
+  blob_sha: c46ba05de6e6ccc6b50e078e9882da912d1abe6f
+  retrieved: true
+- type: manifest
+  path: libraries/microsoft-agents-authentication-entra-auth-sidecar/pyproject.toml
+  blob_sha: 3927e4040d914b4e720c811e9375db38e932b030
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5251102
+    HTML: 12583
+    PowerShell: 1733
+    Shell: 1205
+- type: Git tree
+  status: captured
+  sha: 1dfdada7c730dcd44eafc8db6311906f95d6d694
+  truncated: false
+- type: source_file
+  path: dev/microsoft-agents-hosting-testing/microsoft_agents/hosting/testing/presets/basic/my_agent/src/main.py
+  blob_sha: 982c9283caa10d8a664d3bee08c3c90f32fddc3a
+  retrieved: true
+- type: source_file
+  path: test_samples/agentic-test/src/main.py
+  blob_sha: 72d932a28318e84082fd5e73b5d0ed646eca4692
+  retrieved: true
+- type: source_file
+  path: test_samples/compat/dialogs/complex_dialog/src/main.py
+  blob_sha: b2079ab5fa1361565cff830c67a7f38c22fdd9b1
+  retrieved: true
+- type: source_file
+  path: test_samples/compat/dialogs/custom_dialogs/src/main.py
+  blob_sha: 5ca183975f0635710fbd4b5da99f1ace9ed64685
+  retrieved: true

@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:00:58+00:00'
+evidence_fingerprint: 55024e02ff8330901afa61722475ca85f75c7d389442b7d9f9f3b5a20300bc1b
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-durable-execution-ci
+  repository_id: 1316519892
+  url: https://github.com/aws/aws-durable-execution-ci
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T08:14:59Z'
+  stars: 1
+  readme_url: https://github.com/aws/aws-durable-execution-ci/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2683790c6b5a5aae26aa94fa93d6b57212907692
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - scripts/ai_review_telemetry.py
+  - scripts/close_stale_issues.py
+  - scripts/export_ai_review_telemetry.py
+  - scripts/install_codex_cli.sh
+  repository_tree:
+    status: captured
+    sha: 0b42724c7df1bb97a92427b6e2f9a7e57013b3ff
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Shared GitHub Actions workflows for AWS Durable Execution repositories.
+  why_used: Shared GitHub Actions workflows for AWS Durable Execution repositories.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@openai/codex'
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/ai_review_telemetry.py,
+    scripts/close_stale_issues.py, scripts/export_ai_review_telemetry.py, scripts/install_codex_cli.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-durable-execution-ci/blob/main/README.md
+  path: README.md
+  blob_sha: 2683790c6b5a5aae26aa94fa93d6b57212907692
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 7468a254a7ab4f818933a3fd53941ee1b556f661
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 752833
+    Shell: 62433
+- type: Git tree
+  status: captured
+  sha: 0b42724c7df1bb97a92427b6e2f9a7e57013b3ff
+  truncated: false
+- type: source_file
+  path: scripts/ai_review_telemetry.py
+  blob_sha: 336747ea176598becdc8967169052d4baaa48fe5
+  retrieved: true
+- type: source_file
+  path: scripts/close_stale_issues.py
+  blob_sha: cf9640347854e4e2b14789dcecccd0c28fd7d71d
+  retrieved: true
+- type: source_file
+  path: scripts/export_ai_review_telemetry.py
+  blob_sha: c2a598bce0bd9dffc6929f1c26811d57fac78406
+  retrieved: true
+- type: source_file
+  path: scripts/install_codex_cli.sh
+  blob_sha: 8c390e2f783950abd046dee320ec87c84df1d569
+  retrieved: true

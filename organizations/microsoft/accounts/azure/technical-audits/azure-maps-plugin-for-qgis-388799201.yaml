@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:54:02+00:00'
+evidence_fingerprint: 1142be196374b4af8188987ae4a6ebb281e631ab85e3de34166f84c10da80fe0
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-Maps-plugin-for-QGIS
+  repository_id: 388799201
+  url: https://github.com/Azure/Azure-Maps-plugin-for-QGIS
+  description: 'Provides read/write access to Azure Maps Creator data. '
+  default_branch: main
+  license_spdx: GPL-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-07T19:57:40Z'
+  stars: 0
+  readme_url: https://github.com/Azure/Azure-Maps-plugin-for-QGIS/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9feebabe3580e4f50a7a26a2e84d0c51df86c9c3
+  manifest_paths:
+  - Makefile
+  - src/help/Makefile
+  source_files_inspected:
+  - src/__init__.py
+  - src/azure_maps_plugin.py
+  - src/azure_maps_plugin_dialog.py
+  - src/azure_maps_plugin_floor_picker.py
+  repository_tree:
+    status: captured
+    sha: 07654cd2770f33c522dd15ee1ae0b6f4d13f3a01
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This plugin is now deprecated with the deprecation of Azure Maps Creator Services. See Azure Creator
+    Services EOL Annoucement
+  why_used: Provides read/write access to Azure Maps Creator data.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/azure_maps_plugin.py,
+    src/azure_maps_plugin_dialog.py, src/azure_maps_plugin_floor_picker.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-Maps-plugin-for-QGIS/blob/main/README.md
+  path: README.md
+  blob_sha: 9feebabe3580e4f50a7a26a2e84d0c51df86c9c3
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 949436bf34716d30ec6ebadeb87fad8f82df448e
+  retrieved: true
+- type: manifest
+  path: src/help/Makefile
+  blob_sha: 9def777de4651956b989237d385e6ffd1fe1aee7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 212141
+    Makefile: 15320
+    Batchfile: 4322
+- type: Git tree
+  status: captured
+  sha: 07654cd2770f33c522dd15ee1ae0b6f4d13f3a01
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: a688444cb7b2d308e8ff2852a586b208e4632423
+  retrieved: true
+- type: source_file
+  path: src/azure_maps_plugin.py
+  blob_sha: 1f574ba041bbd7af5bb69707e169dfe4ae56af4a
+  retrieved: true
+- type: source_file
+  path: src/azure_maps_plugin_dialog.py
+  blob_sha: 50942556e6d58318a05d1c873831cedbb51e714b
+  retrieved: true
+- type: source_file
+  path: src/azure_maps_plugin_floor_picker.py
+  blob_sha: e31f139588a8b4fc04947ba446d95a168fb854e4
+  retrieved: true

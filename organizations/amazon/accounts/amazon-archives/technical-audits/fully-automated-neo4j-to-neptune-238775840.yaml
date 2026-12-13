@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:00:42+00:00'
+evidence_fingerprint: 6eaffeefd89714184ee733e22a55d355fff04b598b4c6415e85551000d621808
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/fully-automated-neo4j-to-neptune
+  repository_id: 238775840
+  url: https://github.com/amazon-archives/fully-automated-neo4j-to-neptune
+  description: This AWS CDK app helps you migrate the simple Neo4j movies graph database to Amazon Neptune in a
+    hands-free, fully automated way.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-05-03T01:43:37Z'
+  stars: 14
+  readme_url: https://github.com/amazon-archives/fully-automated-neo4j-to-neptune/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0fe145058221f42df5039293ca6cca443e20c6df
+  manifest_paths:
+  - bootstrapper/package.json
+  - bootstrapper/docker-files/gremlin-345/Dockerfile
+  - bootstrapper/docker-files/neo4j-400/Dockerfile
+  source_files_inspected:
+  - bootstrapper/lib/bucket-stack.js
+  - bootstrapper/lib/neo4j-stack.js
+  - bootstrapper/lib/neptune-stack.js
+  - bootstrapper/lib/network-stack.js
+  repository_tree:
+    status: captured
+    sha: ce7297087d866943f23c303d5a715e668ff5ba47
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This AWS CDK app helps you migrate the simple Neo4j movies graph database to Amazon Neptune in a hands-free,
+    fully automated way. The AWS database blog Migrating a Neo4j graph database to Amazon Neptune with a fully automated
+    utility has more details
+  why_used: This AWS CDK app helps you migrate the simple Neo4j movies graph database to Amazon Neptune in a hands-free,
+    fully automated way.
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    - Shell
+    - JavaScript
+    - Groovy
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-ec2'
+    - '@aws-cdk/aws-iam'
+    - '@aws-cdk/aws-neptune'
+    - '@aws-cdk/aws-s3'
+    - '@aws-cdk/core'
+    - aws-cdk
+    - jest
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bootstrapper/lib/bucket-stack.js,
+    bootstrapper/lib/neo4j-stack.js, bootstrapper/lib/neptune-stack.js, bootstrapper/lib/network-stack.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/fully-automated-neo4j-to-neptune/blob/master/README.md
+  path: README.md
+  blob_sha: 0fe145058221f42df5039293ca6cca443e20c6df
+  retrieved: true
+- type: manifest
+  path: bootstrapper/package.json
+  blob_sha: dbd7abccf59eca99b9c2b37ed3e0cffe929cb0cc
+  retrieved: true
+- type: manifest
+  path: bootstrapper/docker-files/gremlin-345/Dockerfile
+  blob_sha: 488338a0016add889cab13b11f27113d06f40362
+  retrieved: true
+- type: manifest
+  path: bootstrapper/docker-files/neo4j-400/Dockerfile
+  blob_sha: 135b8201366a9d6f998e7d75c8861b9cb641db83
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 1464
+    Shell: 832
+    JavaScript: 417
+    Groovy: 57
+- type: Git tree
+  status: captured
+  sha: ce7297087d866943f23c303d5a715e668ff5ba47
+  truncated: false
+- type: source_file
+  path: bootstrapper/lib/bucket-stack.js
+  blob_sha: 84538fff5cf8c949731e65b7f194790f677f83c2
+  retrieved: true
+- type: source_file
+  path: bootstrapper/lib/neo4j-stack.js
+  blob_sha: d74b50fd882111e596edb697e617ab52c6a3a660
+  retrieved: true
+- type: source_file
+  path: bootstrapper/lib/neptune-stack.js
+  blob_sha: a161a3133e4eda9376dcfbe5a31a6b572d161f15
+  retrieved: true
+- type: source_file
+  path: bootstrapper/lib/network-stack.js
+  blob_sha: bf762b9c435cac99a0fdfa74d10f18c6d444a0db
+  retrieved: true

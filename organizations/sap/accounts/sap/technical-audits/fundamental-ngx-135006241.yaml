@@ -1,0 +1,244 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:02:35+00:00'
+evidence_fingerprint: 3ef1e44868c41b43ce3aeb3fd2f50ef8ff17c8d23c35537638f2a595a7101b09
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/fundamental-ngx
+  repository_id: 135006241
+  url: https://github.com/SAP/fundamental-ngx
+  description: Fundamental Library for Angular is SAP Design System Angular component library
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T21:52:22Z'
+  stars: 301
+  readme_url: https://github.com/SAP/fundamental-ngx/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3bf5d435ce906d9270e48ba9c0070777b7a0362e
+  manifest_paths:
+  - package.json
+  - libs/btp/package.json
+  - libs/cdk/package.json
+  - libs/core/package.json
+  - libs/cx/package.json
+  - libs/datetime-adapter/package.json
+  source_files_inspected:
+  - libs/btp/navigation-menu/src/index.ts
+  - libs/btp/search-field/src/index.ts
+  - libs/btp/shared/src/index.ts
+  - libs/btp/tool-header/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 7dc65af6fc54861425a0fe732b5b884167485cc2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**The official SAP-maintained Angular library for UI5 Web Components and the SAP design system.** Ships
+    1000+ components across 14 packages, targeting Angular 22+.'
+  why_used: Fundamental Library for Angular is SAP Design System Angular component library
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - SCSS
+    - JavaScript
+    - Handlebars
+    - Smarty
+    - Shell
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@angular-devkit/build-angular'
+    - '@angular-devkit/core'
+    - '@angular-devkit/schematics'
+    - '@angular/cdk'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/language-service'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/router'
+    - '@axe-core/playwright'
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@fundamental-ngx/cdk'
+    - '@fundamental-ngx/core'
+    - '@fundamental-ngx/i18n'
+    - '@fundamental-styles/common-css'
+    - '@fundamental-styles/cx'
+    - '@modelcontextprotocol/sdk'
+    - '@nx/angular'
+    - '@nx/devkit'
+    - '@nx/eslint'
+    - '@nx/eslint-plugin'
+    - '@nx/jest'
+    - '@nx/js'
+    - '@nx/playwright'
+    - '@nx/plugin'
+    - '@nx/workspace'
+    - '@playwright/test'
+    - '@sap-theming/theming-base-content'
+    - '@schematics/angular'
+    - '@stackblitz/sdk'
+    - '@swc-node/register'
+    - '@swc/cli'
+    - '@swc/core'
+    - '@swc/helpers'
+    - '@types/google.visualization'
+    - '@types/jasmine'
+    - '@types/jest'
+    - '@types/marked'
+    - '@types/node'
+    - '@types/semver'
+    - '@typescript-eslint/utils'
+    - '@ui5/tooling-webc'
+    - '@ui5/webcomponents'
+    - '@ui5/webcomponents-ai'
+    - '@ui5/webcomponents-base'
+    - '@ui5/webcomponents-fiori'
+    - '@ui5/webcomponents-icons'
+    - '@ui5/webcomponents-icons-business-suite'
+    - '@ui5/webcomponents-icons-tnt'
+    - '@ui5/webcomponents-theming'
+    - angular-eslint
+    - autoprefixer
+    - compare-versions
+    - conventional-changelog
+    - conventional-changelog-angular
+    - conventional-changelog-cli
+    - conventional-recommended-bump
+    - dayjs
+    - enquirer
+    - eslint
+    - fast-equals
+    - fast-glob
+    - focus-trap
+    - focus-visible
+    - fs-extra
+    - fundamental-styles
+    - fuse.js
+    - highlight.js
+    - husky
+    - intl-messageformat
+    - jasmine-core
+    - jasmine-spec-reporter
+    - jest
+    - jest-environment-jsdom
+    - jest-environment-node
+    - jest-extended
+    - jest-preset-angular
+    - jest-util
+    - jsdom
+    - jsonc-eslint-parser
+    - lint-staged
+    - lodash-es
+    - marked
+    - moment
+    - ng-packagr
+    - ngx-cva-test-suite
+    - ngx-markdown
+    - nx
+    - playwright-core
+    - postcss
+    - postcss-preset-env
+    - postcss-url
+    - prettier
+    - prettier-plugin-organize-imports
+    - rxjs
+    - semver
+    - standard-version
+    - tslib
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: libs/btp/navigation-menu/src/index.ts,
+    libs/btp/search-field/src/index.ts, libs/btp/shared/src/index.ts, libs/btp/tool-header/src/index.ts'
+  setup_and_usage:
+  - 'Installation: Install the Angular CLI if you don''t have it:'
+  - 'Installation: npm install -g @angular/cli'
+  - 'Installation: Create an Angular app if you don''t have one:'
+  - 'Installation: Then add the library:'
+  - 'Installation: ng add @fundamental-ngx/core'
+  - 'Installation: ng add handles everything automatically: peer dependencies, the core stylesheet, theming assets,
+    and theming providers. It will prompt you to choose a theme — the default is sap_horizon.'
+  - 'Installation: **Manual install** — if you are not using the Angular CLI, after installing all peer dependencies
+    you must:'
+  - 'Installation: 1. Add to angular.json styles:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/fundamental-ngx/blob/main/README.md
+  path: README.md
+  blob_sha: 3bf5d435ce906d9270e48ba9c0070777b7a0362e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: f75ff8c6b2d9a9d9766c42421cc98426d745ff08
+  retrieved: true
+- type: manifest
+  path: libs/btp/package.json
+  blob_sha: a990406f6a770196482ab8441d5f00f6d2417f13
+  retrieved: true
+- type: manifest
+  path: libs/cdk/package.json
+  blob_sha: 64bbe65c39fa0cc428d14e87ad8e15504d6edf7d
+  retrieved: true
+- type: manifest
+  path: libs/core/package.json
+  blob_sha: 2039f6fe6b1d35d2e8f8af325abb5ac8c0c5fa60
+  retrieved: true
+- type: manifest
+  path: libs/cx/package.json
+  blob_sha: 71ef3a21e643714cfa0741f4bbfb91babeba057a
+  retrieved: true
+- type: manifest
+  path: libs/datetime-adapter/package.json
+  blob_sha: c4bd57c83bd81f2aac793559ecef7e9e3ac84d7e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 16467500
+    HTML: 4817695
+    SCSS: 396792
+    JavaScript: 64935
+    Handlebars: 10398
+    Smarty: 1149
+    Shell: 895
+    CSS: 44
+- type: Git tree
+  status: captured
+  sha: 7dc65af6fc54861425a0fe732b5b884167485cc2
+  truncated: false
+- type: source_file
+  path: libs/btp/navigation-menu/src/index.ts
+  blob_sha: f87a7fee9ffed4ede8aa226e13737f350507096a
+  retrieved: true
+- type: source_file
+  path: libs/btp/search-field/src/index.ts
+  blob_sha: 0f39b298a88d239f7e2a0c86edd2929a0b9dc8f4
+  retrieved: true
+- type: source_file
+  path: libs/btp/shared/src/index.ts
+  blob_sha: b2faefd0b9bc449d3d48dac0522edc0d4f13ea32
+  retrieved: true
+- type: source_file
+  path: libs/btp/tool-header/src/index.ts
+  blob_sha: a8a658a6e7aa36bf78ff48a46ed0e82b690a7fc2
+  retrieved: true

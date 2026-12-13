@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:03:14+00:00'
+evidence_fingerprint: 7d1b06ba68e1e1f40adcc266525d9d33e90fa05971257ac7efcf85cb51710118
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-ruby
+  repository_id: 58020219
+  url: https://github.com/GoogleCloudPlatform/appengine-ruby
+  description: Optional integration library for the Ruby runtime for Google App Engine
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-26T23:27:22Z'
+  stars: 52
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-ruby/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 48446e87cbdcd37ca4acd508d17f9402b8bf12b2
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - lib/appengine.rb
+  - lib/appengine/env.rb
+  - lib/appengine/exec.rb
+  - lib/appengine/railtie.rb
+  repository_tree:
+    status: captured
+    sha: f8847b494269fc8f47a275289c4d7cec685ba573
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Google App Engine Integration Tools ===================================
+  why_used: Optional integration library for the Ruby runtime for Google App Engine
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/appengine.rb,
+    lib/appengine/env.rb, lib/appengine/exec.rb, lib/appengine/railtie.rb'
+  setup_and_usage:
+  - 'Installation: To install, include the "appengine" gem in your Gemfile. e.g.'
+  - 'Rails Quick Start: If you are running Ruby On Rails 4.0 or later, this'
+  - 'Rails Quick Start: gem will automatically install a Railtie that provides its capabilities. You'
+  - 'Rails Quick Start: may need to include the line:'
+  - 'Rails Quick Start: in your config/application.rb file if you aren''t already requiring all'
+  - 'Rack Quick Start: If you are running a different Rack-based web framework, include the following'
+  - 'Rack Quick Start: line in your main Ruby file or config.ru:'
+  - 'Rack Quick Start: Then, to activate Stackdriver instrumentation, add the following middleware:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-ruby/blob/main/README.md
+  path: README.md
+  blob_sha: 48446e87cbdcd37ca4acd508d17f9402b8bf12b2
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 17fc3525800a5778a209a159fe0ae53c2759fb79
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 36926
+    Shell: 18500
+- type: Git tree
+  status: captured
+  sha: f8847b494269fc8f47a275289c4d7cec685ba573
+  truncated: false
+- type: source_file
+  path: lib/appengine.rb
+  blob_sha: 5f24e85fa4058aeae62d8834e8e9eb0c6f1dace9
+  retrieved: true
+- type: source_file
+  path: lib/appengine/env.rb
+  blob_sha: e72a8386dc948231ebd4266c8b926883121b0b40
+  retrieved: true
+- type: source_file
+  path: lib/appengine/exec.rb
+  blob_sha: 3b8e7af37b5a7ad2f59f5f296dc48c0727c73d64
+  retrieved: true
+- type: source_file
+  path: lib/appengine/railtie.rb
+  blob_sha: 06a47b876e648113ee4e3267ce3dccbbd3e854f0
+  retrieved: true

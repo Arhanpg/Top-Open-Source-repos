@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:00:34+00:00'
+evidence_fingerprint: f6a22ec7d206a466764da40932a029c3d586d400b142b966fc0e76ab579e3bf6
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-python2-3-migration
+  repository_id: 280701309
+  url: https://github.com/GoogleCloudPlatform/appengine-python2-3-migration
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-03-19T20:21:56Z'
+  stars: 7
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-python2-3-migration/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c6951fd4c97bd3a25fd0397f9c959c0585f273d4
+  manifest_paths:
+  - datastore/appengine-ndb/requirements.txt
+  - datastore/cloud-datastore/requirements.txt
+  - datastore/cloud-ndb/requirements.txt
+  source_files_inspected:
+  - datastore/appengine-ndb/main.py
+  - datastore/cloud-datastore/main.py
+  - datastore/cloud-ndb/main.py
+  - datastore/appengine-ndb/appengine_config.py
+  repository_tree:
+    status: captured
+    sha: 2761096f8f121a68f7a46937a5b666151633c9aa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is repository is a guide for developers needing to move the App Engine Standard for Python 2.7 apps
+    to App Engine Standard for Python 3.8. Many of the steps here would also be helpful if the target environment
+    were another Python 3.x system.
+  why_used: This is repository is a guide for developers needing to move the App Engine Standard for Python 2.7
+    apps to App Engine Standard for Python 3.8. Many of the steps here would also be helpful if the target environment
+    were another Python 3.x system.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - flask
+    - google-cloud-datastore
+    - google-cloud-ndb
+    - googleapis_common_protos
+    - rsa
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: datastore/appengine-ndb/main.py,
+    datastore/cloud-datastore/main.py, datastore/cloud-ndb/main.py, datastore/appengine-ndb/appengine_config.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-python2-3-migration/blob/main/README.md
+  path: README.md
+  blob_sha: c6951fd4c97bd3a25fd0397f9c959c0585f273d4
+  retrieved: true
+- type: manifest
+  path: datastore/appengine-ndb/requirements.txt
+  blob_sha: 36a7126654a8ee7f864b2374d7c66345998a557a
+  retrieved: true
+- type: manifest
+  path: datastore/cloud-datastore/requirements.txt
+  blob_sha: e7f3b85986ee6722f8635bb7e308b7a9f458c9ad
+  retrieved: true
+- type: manifest
+  path: datastore/cloud-ndb/requirements.txt
+  blob_sha: 36a7126654a8ee7f864b2374d7c66345998a557a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 9702
+    HTML: 2064
+- type: Git tree
+  status: captured
+  sha: 2761096f8f121a68f7a46937a5b666151633c9aa
+  truncated: false
+- type: source_file
+  path: datastore/appengine-ndb/main.py
+  blob_sha: 93e9b93a5f0bd865aa52fce0c87ea68881b64a8d
+  retrieved: true
+- type: source_file
+  path: datastore/cloud-datastore/main.py
+  blob_sha: 27881b32100f7e4c6dac160e5507d703362ce0cf
+  retrieved: true
+- type: source_file
+  path: datastore/cloud-ndb/main.py
+  blob_sha: ac0aff68e6c293c983295d62e2e40f694f8026c9
+  retrieved: true
+- type: source_file
+  path: datastore/appengine-ndb/appengine_config.py
+  blob_sha: 8ea4391fc576db03d0ff4dd457972dc8b14e7658
+  retrieved: true

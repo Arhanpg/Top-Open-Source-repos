@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:02:10+00:00'
+evidence_fingerprint: 56aff39703e89c470af4aa8feb1c27c14acb45223ed963c8d075a611d7b7041d
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Aion-Instruct-Preview-Sample
+  repository_id: 1255435041
+  url: https://github.com/microsoft/Aion-Instruct-Preview-Sample
+  description: Sample app showing on-device language model inference with the Aion Instruct Preview Framework on
+    Windows Copilot+ PCs.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-02T17:52:33Z'
+  stars: 48
+  readme_url: https://github.com/microsoft/Aion-Instruct-Preview-Sample/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e9328d4d997193add03912b9fe1d4da9e8eeb708
+  manifest_paths: []
+  source_files_inspected:
+  - AionImageDescriptionClient.cs
+  - AionInstructClient.cs
+  - AionTextIntelligenceClient.cs
+  - App.xaml.cs
+  repository_tree:
+    status: captured
+    sha: 6a67d16958ded326a7f1cd9bb46b27920659d7ad
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A WinUI 3 desktop chat app that runs against the **AionInstructPreview** on-device language model on
+    ARM64 Snapdragon, x64 Intel Lunar Lake, and x64 AMD Ryzen AI Copilot+ PCs. Text chunks stream into the bubble
+    as they're generated; app-observed first-update latency and updates/sec are shown under each reply. A progress
+    update is not an exact tokenizer token.
+  why_used: Sample app showing on-device language model inference with the Aion Instruct Preview Framework on Windows
+    Copilot+ PCs.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AionImageDescriptionClient.cs,
+    AionInstructClient.cs, AionTextIntelligenceClient.cs, App.xaml.cs'
+  setup_and_usage:
+  - 'Quickstart: This sample requires SDK NuGet **1.1.1** and framework **1.1.0.0** or newer'
+  - 'Quickstart: (**1.1.0.2** or newer on AMD). Use Bootstrap.ps1'
+  - 'Quickstart: with a release containing those versions. If that release is not available yet, supply matching'
+  - 'Quickstart: framework MSIX and NuGet build artifacts; Bootstrap rejects older incompatible releases.'
+  - 'Quickstart: For development-signed artifacts, trust the supplied public development'
+  - 'Quickstart: certificate as directed by your build provider, install the MSIX with Add-AppxPackage, and put'
+  - 'Quickstart: the matching candidate NuGet in nuget-local before building. SDK build scripts are not included'
+  - 'Quickstart: in this sample repository.'
+  limitations:
+  - 'Developer validation limitations: > This package is exclusively for developer validation of the new Aion Instruct
+    model stack. It'
+  - 'Developer validation limitations: > is not for end-user or customer use. Do not ship any part of this package
+    to end consumers.'
+  - 'Developer validation limitations: The package contains the final Aion Instruct model planned for release with
+    Windows, but the'
+  - 'Developer validation limitations: validation package is not the final Windows delivery.'
+  - 'Developer validation limitations: - **Preliminary performance.** Performance measured with this preview is
+    not representative of'
+  - 'Developer validation limitations: the final Windows release. Runtime and integration optimizations are still
+    underway.'
+  - 'Developer validation limitations: - **Hardware support.** ARM64 Snapdragon, x64 Intel Lunar Lake, and x64 AMD
+    Ryzen AI are'
+  - 'Developer validation limitations: supported for this validation package. AMD requires framework **1.1.0.2**
+    or newer.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Aion-Instruct-Preview-Sample/blob/main/README.md
+  path: README.md
+  blob_sha: e9328d4d997193add03912b9fe1d4da9e8eeb708
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 134936
+    C#: 131776
+- type: Git tree
+  status: captured
+  sha: 6a67d16958ded326a7f1cd9bb46b27920659d7ad
+  truncated: false
+- type: source_file
+  path: AionImageDescriptionClient.cs
+  blob_sha: cb8bda739159b6b1200ea170313f1c84ace7ce5a
+  retrieved: true
+- type: source_file
+  path: AionInstructClient.cs
+  blob_sha: d1899cfb19bf9b093a61a65070b41db66cdcab22
+  retrieved: true
+- type: source_file
+  path: AionTextIntelligenceClient.cs
+  blob_sha: 7387cb1261edf72bba6066d0139e151872af2d81
+  retrieved: true
+- type: source_file
+  path: App.xaml.cs
+  blob_sha: fb7681c35c1afabf363c04be0136a3b42603fca5
+  retrieved: true

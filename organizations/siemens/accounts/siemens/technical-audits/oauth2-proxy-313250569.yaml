@@ -1,0 +1,169 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:57:38+00:00'
+evidence_fingerprint: 173f5583197426160c89b8420d85dbb2d07ea9c5e0706429aab266b3fca10eb5
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/oauth2-proxy
+  repository_id: 313250569
+  url: https://github.com/siemens/oauth2-proxy
+  description: A reverse proxy that provides authentication with Google, Github or other providers.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2021-03-16T19:25:59Z'
+  stars: 0
+  readme_url: https://github.com/siemens/oauth2-proxy/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a60727b78d95aabeae1010d4b65a6b0eb7789a63
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - docs/package.json
+  - contrib/local-environment/Makefile
+  - contrib/local-environment/kubernetes/Makefile
+  source_files_inspected:
+  - main.go
+  - pkg/apis/ip/interfaces.go
+  - pkg/apis/middleware/scope.go
+  - pkg/apis/middleware/session.go
+  repository_tree:
+    status: captured
+    sha: 40f65db4f14708e5d58f38d355290330811b05bd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A reverse proxy and static file server that provides authentication using Providers (Google, GitHub,
+    and others) to validate accounts by email, domain or group.
+  why_used: A reverse proxy that provides authentication with Google, Github or other providers.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@docusaurus/core'
+    - '@docusaurus/preset-classic'
+    - '@mdx-js/react'
+    - clsx
+    - github.com/Bose/minisentinel
+    - github.com/alicebob/miniredis/v2
+    - github.com/bitly/go-simplejson
+    - github.com/bmizerany/assert
+    - github.com/coreos/go-oidc
+    - github.com/dgrijalva/jwt-go
+    - github.com/frankban/quicktest
+    - github.com/fsnotify/fsnotify
+    - github.com/go-redis/redis/v8
+    - github.com/justinas/alice
+    - github.com/mbland/hmacauth
+    - github.com/mitchellh/mapstructure
+    - github.com/onsi/ginkgo
+    - github.com/onsi/gomega
+    - github.com/pierrec/lz4
+    - github.com/pquerna/cachecontrol
+    - github.com/spf13/pflag
+    - github.com/spf13/viper
+    - github.com/stretchr/testify
+    - github.com/vmihailenco/msgpack/v4
+    - github.com/yhat/wsutil
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - google.golang.org/api
+    - gopkg.in/natefinch/lumberjack.v2
+    - gopkg.in/square/go-jose.v2
+    - react
+    - react-dom
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, pkg/apis/ip/interfaces.go,
+    pkg/apis/middleware/scope.go, pkg/apis/middleware/session.go'
+  setup_and_usage:
+  - 'Installation: 1. Choose how to deploy:'
+  - 'Installation: a. Download Prebuilt Binary (current release is v6.1.1)'
+  - 'Installation: b. Build with $ go get github.com/oauth2-proxy/oauth2-proxy which will put the binary in $GOROOT/bin'
+  - 'Installation: c. Using the prebuilt docker image quay.io/oauth2-proxy/oauth2-proxy (AMD64, ARMv6 and ARM64
+    tags available)'
+  - 'Installation: Prebuilt binaries can be validated by extracting the file and verifying it against the sha256sum.txt
+    checksum file provided for each release starting with version v3.0.0.'
+  - 'Installation: sha256sum -c sha256sum.txt 2>&1 | grep OK'
+  - 'Installation: oauth2-proxy-x.y.z.linux-amd64: OK'
+  - 'Installation: 2. Select a Provider and Register an OAuth Application with a Provider'
+  limitations:
+  - 'Security: If you are running a version older than v6.0.0 we **strongly recommend you please update** to a current
+    version.'
+  - 'Security: See open redirect vulnverability for details.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/oauth2-proxy/blob/master/README.md
+  path: README.md
+  blob_sha: a60727b78d95aabeae1010d4b65a6b0eb7789a63
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: a47a9ce0e603b11f2668af474dbfdc5ff723928b
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: fcacdcc1e518ea16499e3f2ed54afcf604f8d057
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 05c85b86d138dbb3e153c88c850524bf49a71832
+  retrieved: true
+- type: manifest
+  path: docs/package.json
+  blob_sha: 4893801c9217fa08018ed14f59fb5782856a880d
+  retrieved: true
+- type: manifest
+  path: contrib/local-environment/Makefile
+  blob_sha: 512e6fab740405c1a6a4cb53df61a5460ab7bbd5
+  retrieved: true
+- type: manifest
+  path: contrib/local-environment/kubernetes/Makefile
+  blob_sha: c2ed5d295cd731d87b5615daca0b602bb7b29dda
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 752160
+    Makefile: 6386
+    Shell: 4051
+    Dockerfile: 1106
+- type: Git tree
+  status: captured
+  sha: 40f65db4f14708e5d58f38d355290330811b05bd
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 151c83315b39299ec8beadb4209116ea701cd8cd
+  retrieved: true
+- type: source_file
+  path: pkg/apis/ip/interfaces.go
+  blob_sha: 02f3937fdc5edee6593470e35e5fa93c762ecd2b
+  retrieved: true
+- type: source_file
+  path: pkg/apis/middleware/scope.go
+  blob_sha: 37f6f336d6bd9384665f714f9c51d46d03f745d4
+  retrieved: true
+- type: source_file
+  path: pkg/apis/middleware/session.go
+  blob_sha: 95a76fba55fd22f5970c2021d3a5f5a3c741347e
+  retrieved: true

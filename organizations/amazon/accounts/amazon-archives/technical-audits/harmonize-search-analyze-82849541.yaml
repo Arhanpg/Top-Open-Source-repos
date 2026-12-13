@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T09:08:42+00:00'
+evidence_fingerprint: ed073b7f2cded8a71f1340ed6b9bcc9e424ea29963d04a83ea935c4340457c5a
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/harmonize-search-analyze
+  repository_id: 82849541
+  url: https://github.com/amazon-archives/harmonize-search-analyze
+  description: Code samples related to "Harmonize, Search, and Analyze Loosely Coupled Datasets on AWS" (https://aws.amazon.com/blogs/big-data/harmonize-search-and-analyze-loosely-coupled-datasets-on-aws/)
+    published on the Big Data Blog
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-06-04T17:24:08Z'
+  stars: 22
+  readme_url: https://github.com/amazon-archives/harmonize-search-analyze/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9fbc14e348fc1ba478968e5a75fa572a53ccec24
+  manifest_paths:
+  - Makefile
+  - build/Makefile
+  - infrastructure/Makefile
+  - services/Makefile
+  - services/aws-es-kibana/Dockerfile
+  - services/aws-es-kibana/Makefile
+  source_files_inspected:
+  - services/webapp/src/index.js
+  - services/webapp/server.js
+  - notebooks/lib/esindex.py
+  repository_tree:
+    status: captured
+    sha: 64c91e774fbf3ed9c6a2ca2dd99a8f774db5b020
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the source code of the Harmonize, Search, and Analyze Loosely Coupled Datasets
+    on AWS blog post. It is a set of CloudFormation templates and tools for deploying a data harmonization and search
+    application which uses sample data from the [Public Safety Open Data Portal](https://publicsafetydataportal.org/all-data/).
+  why_used: Code samples related to "Harmonize, Search, and Analyze Loosely Coupled Datasets on AWS" (https://aws.amazon.com/blogs/big-data/harmonize-search-and-analyze-loosely-coupled-datasets-on-aws/)
+    published on the Big Data Blog
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Jupyter Notebook
+    - JavaScript
+    - Python
+    - Makefile
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: services/webapp/src/index.js,
+    services/webapp/server.js, notebooks/lib/__init__.py, notebooks/lib/esindex.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/harmonize-search-analyze/blob/master/README.md
+  path: README.md
+  blob_sha: 9fbc14e348fc1ba478968e5a75fa572a53ccec24
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 3b521eea961692de7f2e5b58f74b5fc348c4ec60
+  retrieved: true
+- type: manifest
+  path: build/Makefile
+  blob_sha: 84c15fcff0b6f4c19d8149134ae7c13c3f66d2b0
+  retrieved: true
+- type: manifest
+  path: infrastructure/Makefile
+  blob_sha: 4dcc37a9c649689ce30e86d7d2784b0a9b2ee58a
+  retrieved: true
+- type: manifest
+  path: services/Makefile
+  blob_sha: cbdcc1ff4f626042c638676b6d5d97c70508f59e
+  retrieved: true
+- type: manifest
+  path: services/aws-es-kibana/Dockerfile
+  blob_sha: 95ef6293d5de86e0dda01e30cea003240e71b975
+  retrieved: true
+- type: manifest
+  path: services/aws-es-kibana/Makefile
+  blob_sha: c7c01c66a9f9bd2d87eb8a0b7d6b778e59b6d05f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 1203117
+    Jupyter Notebook: 335034
+    JavaScript: 32278
+    Python: 26695
+    Makefile: 22155
+    Shell: 5795
+    Dockerfile: 570
+- type: Git tree
+  status: captured
+  sha: 64c91e774fbf3ed9c6a2ca2dd99a8f774db5b020
+  truncated: false
+- type: source_file
+  path: services/webapp/src/index.js
+  blob_sha: b57a42ca53b1f118400891f72bb70263335853f3
+  retrieved: true
+- type: source_file
+  path: services/webapp/server.js
+  blob_sha: d1492b55baeb6d05df51c1e479af25423c63304b
+  retrieved: true
+- type: source_file
+  path: notebooks/lib/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: notebooks/lib/esindex.py
+  blob_sha: a495abc916dbf127adce93a78b7ef33270015f7d
+  retrieved: true

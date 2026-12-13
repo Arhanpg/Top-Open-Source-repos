@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T08:54:42+00:00'
+evidence_fingerprint: 8c57f1f491b88be003808b55d5d87e193f274e2e1f00ce6247c2a0b476017c65
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/fsm-sdk
+  repository_id: 249399781
+  url: https://github.com/SAP/fsm-sdk
+  description: 'A client library that provides APIs to call Services/APIs from SAP Field Service Management (aka
+    CoreSystems). '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-18T09:11:43Z'
+  stars: 7
+  readme_url: https://github.com/SAP/fsm-sdk/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6e7e5846a4c483ba6bdff5dd38761f27791b4b3f
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/core-api.client.ts
+  - src/core/account/account-api.service.ts
+  - src/core/attachments/attachment-api.service.ts
+  repository_tree:
+    status: captured
+    sha: 73a24e44698429f1485f334363cdf52845014c60
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: A client library that provides APIs to call Services/APIs from SAP Field Service Management (aka CoreSystems).
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/uuid'
+    - coveralls
+    - dotenv
+    - isomorphic-fetch
+    - jwt-decode
+    - mocha
+    - nyc
+    - puppeteer
+    - ts-node
+    - tslib
+    - typescript
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/core-api.client.ts,
+    src/core/account/account-api.service.ts, src/core/attachments/attachment-api.service.ts'
+  setup_and_usage:
+  - 'Getting started: using the sdk in NodeJS with credentials:'
+  - 'Getting started: const fsm = require(''fsm-sdk'');'
+  - 'Getting started: const client = new fsm.CoreAPIClient({'
+  - 'Getting started: // [mandatory] your client configuration'
+  - 'Getting started: clientIdentifier: '' '','
+  - 'Getting started: // [optional] oauth grant type, default=password'
+  - 'Getting started: authGrantType: ''password'' | ''client_credentials'' | undefined'
+  - 'Getting started: // [optional] | [mandatory] if oauth grant type password'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/fsm-sdk/blob/master/README.md
+  path: README.md
+  blob_sha: 6e7e5846a4c483ba6bdff5dd38761f27791b4b3f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 4fe4780602a2e9dafa56bcbd016b81884a6ace93
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 203656
+    JavaScript: 4802
+- type: Git tree
+  status: captured
+  sha: 73a24e44698429f1485f334363cdf52845014c60
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: bcf404af02b436e4e86a57aa38fad160d56ce6ff
+  retrieved: true
+- type: source_file
+  path: src/core-api.client.ts
+  blob_sha: c1aca3334b8242cce04bc639a4b3cb7f850c690a
+  retrieved: true
+- type: source_file
+  path: src/core/account/account-api.service.ts
+  blob_sha: a964852150f1ca20a4262f030cf699240be9582e
+  retrieved: true
+- type: source_file
+  path: src/core/attachments/attachment-api.service.ts
+  blob_sha: cfffbdc8aa6ce374543f1ac68a2a3f6e8f9bc3b0
+  retrieved: true
