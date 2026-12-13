@@ -6,11 +6,11 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T22:41:25+00:00
+- Generated: 2026-12-13T15:19:07+00:00
 
 ## Project purpose
 
-README_cn.md
+Apollob包管理开发调试样例工程，使用方法参考包管理安装方式
 
 ## Why this project is used
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, Shell, Starlark
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/ApolloAuto/application-core/blob/main/README.md
-- README SHA: 4015683cfa5969297febc12e7ca1264afabbc0b5
+- README SHA: 2153c2142a55bdd8e86d940652b9d08a1fb47882
 - Manifests: none
 - Sampled source files: kill_all.sh, park_scripts/model.serialize.sh, park_scripts/nparse.py, park_scripts/perf/nperf.sh
 - Git tree state: captured
-- Evidence fingerprint: f05d55439b19174bf2a117179e9c422eeb87d99cdebdc2ef2268f1c0ade1bf93
+- Evidence fingerprint: a01e439a92fd227197b68605816279a81743be328dba35d886e9f6a6c32130c8
 
 ## Unverified / unknown
 

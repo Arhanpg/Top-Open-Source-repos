@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:06:26+00:00
+- Generated: 2026-12-13T15:24:35+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Ada, Rust, C, Python, Makefile, C++, Batchfile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: sha3, vstd
 - Build/package tools: Cargo manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: HQC/spark_ada/Makefile, lemire/rust/Cargo.toml, SLH/rust_verus/Cargo.toml, SLH/rust_verus/Makefile, MLKEM/rust/ref/Makefile, SLH/spark_ada/tests/Makefile
 - Sampled source files: lemire/rust/src/lib.rs, MLKEM/rust/verus/mlkem/src/lib.rs, SLH/rust_verus/src/lib.rs, lemire/rust/src/lemire.rs
 - Git tree state: captured
-- Evidence fingerprint: 8e7f76327b3c108795da3952e3efeb2fbf9b984314dcf926ccd351292996216e
+- Evidence fingerprint: 4bc4438b8d8d0dcfa54e4058a630e0ae68ff87df943aa3295463d85c0486a663
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T14:38:32+00:00
+- Generated: 2026-12-13T15:01:56+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: JavaScript
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @actions/core, @actions/exec, @aws-sdk/client-ecr, @aws-sdk/client-ecr-public, @aws-sdk/client-signin, @aws-sdk/credential-providers, @aws-sdk/node-http-handler, @eslint/js, @vercel/ncc, aws-sdk-client-mock, eslint, globals, https-proxy-agent, jest
 - Build/package tools: npm-compatible manifest
@@ -46,11 +46,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/aws-actions/amazon-ecr-login/blob/main/README.md
-- README SHA: 8b5737e3bc742da6c0dae046941b8c748ab1d96a
+- README SHA: 0831b26b7d2557c31f753812c0d4d61f34c1ce40
 - Manifests: package.json, dist/package.json, dist/cleanup/package.json
 - Sampled source files: index.js, cleanup.js, cleanup.test.js, eslint.config.js
 - Git tree state: captured
-- Evidence fingerprint: 01ab7d1c839f28a98117ac4aff3e6faf09ef39c9ce0bfca5250daee7d023c7e6
+- Evidence fingerprint: 8daaf55f7f4ffee79dc05019206c5197d0b763a7ef762f1b0ecd5f199da191e8
 
 ## Unverified / unknown
 

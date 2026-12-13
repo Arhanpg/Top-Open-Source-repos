@@ -6,11 +6,11 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T03:51:38+00:00
+- Generated: 2026-12-13T15:07:24+00:00
 
 ## Project purpose
 
-As of today, ABAP Cloud Developer Trial is no longer available. In January 2026, we will be setting this repo to Private.
+As of today, ABAP Cloud Developer Trial is no longer available. In January 2027, we will be setting this repo to Private.
 
 ## Why this project is used
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/SAP-docs/abap-platform-trial-image/blob/main/README.md
-- README SHA: a4110bf988214eb7f2f410a4f8e725e9bbb4fb3d
+- README SHA: 5c2adf47c5ec70b7d6059d3256e30532e4983930
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: bbe2de043cf7fd21ec21e0a2d9c90ed5041a47e8ea146e6859384a9d2be4b22c
+- Evidence fingerprint: 1f0c9cb4c8165f109b764dc264a284fe3040d832202dc46206f1f0d19b077bcb
 
 ## Unverified / unknown
 

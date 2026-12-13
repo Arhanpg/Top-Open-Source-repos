@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-13T09:13:51+00:00
+Updated: 2026-12-13T15:27:49+00:00
 
 ## Status counts
 
-- evidence_only: 195
+- evidence_only: 198
 - insufficient_evidence: 5
 
 ## Repository dossiers
@@ -211,3 +211,6 @@ Updated: 2026-12-13T09:13:51+00:00
 | terraform-aws-paloalto-vmseries-494465608 | evidence_only | [terraform-aws-paloalto-vmseries-494465608.md](terraform-aws-paloalto-vmseries-494465608.md) | [terraform-aws-paloalto-vmseries-494465608.yaml](terraform-aws-paloalto-vmseries-494465608.yaml) |
 | terraform-aws-permission-sets-802281020 | evidence_only | [terraform-aws-permission-sets-802281020.md](terraform-aws-permission-sets-802281020.md) | [terraform-aws-permission-sets-802281020.yaml](terraform-aws-permission-sets-802281020.yaml) |
 | terraform-aws-polygon-technology-edge-478186123 | evidence_only | [terraform-aws-polygon-technology-edge-478186123.md](terraform-aws-polygon-technology-edge-478186123.md) | [terraform-aws-polygon-technology-edge-478186123.yaml](terraform-aws-polygon-technology-edge-478186123.yaml) |
+| terraform-aws-rds-aurora-376223494 | evidence_only | [terraform-aws-rds-aurora-376223494.md](terraform-aws-rds-aurora-376223494.md) | [terraform-aws-rds-aurora-376223494.yaml](terraform-aws-rds-aurora-376223494.yaml) |
+| terraform-aws-rds-custom-for-oracle-644006409 | evidence_only | [terraform-aws-rds-custom-for-oracle-644006409.md](terraform-aws-rds-custom-for-oracle-644006409.md) | [terraform-aws-rds-custom-for-oracle-644006409.yaml](terraform-aws-rds-custom-for-oracle-644006409.yaml) |
+| terraform-aws-redshift-copy-udf-863210783 | evidence_only | [terraform-aws-redshift-copy-udf-863210783.md](terraform-aws-redshift-copy-udf-863210783.md) | [terraform-aws-redshift-copy-udf-863210783.yaml](terraform-aws-redshift-copy-udf-863210783.yaml) |

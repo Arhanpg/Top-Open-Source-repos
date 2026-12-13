@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T14:50:37+00:00
+- Generated: 2026-12-13T15:14:03+00:00
 
 ## Project purpose
 
@@ -35,7 +35,7 @@ An event queue that enables secure multi-tenant enabled transactional processing
 
 ## Technology stack
 
-- Languages: JavaScript, CAP CDS
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @cap-js-community/common, @cap-js-community/event-queue, @cap-js/audit-logging, @cap-js/cds-test, @cap-js/db-service, @cap-js/hana, @cap-js/postgres, @cap-js/sqlite, @eslint/js, @opentelemetry/api, @sap/cds, @sap/cds-dk, @sap/cds-mtxs, @sap/xssec, cron-parser, eslint, eslint-config-prettier, eslint-plugin-jest, globals, jest, prettier, redis, verror, yaml
 - Build/package tools: Bundler manifest, npm-compatible manifest
@@ -63,7 +63,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, docs/Gemfile, example-cap-server/package.json, test-integration/_env/package.json
 - Sampled source files: src/index.js, src/shared/redis/index.js, test-integration/_env/srv/server.js, src/config.js
 - Git tree state: captured
-- Evidence fingerprint: b42166bb3ff40666993fbfc5f3805ab1b16f316bc7515cfbaf8dc26cbd796130
+- Evidence fingerprint: 0707114ef7230b26cf0a93c88867407f3f700f4991bc9a20f044ad07fe8c59a1
 
 ## Unverified / unknown
 

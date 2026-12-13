@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-13T09:13:56+00:00
+Updated: 2026-12-13T15:27:51+00:00
 
 ## Status counts
 
-- evidence_only: 191
+- evidence_only: 194
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -200,6 +200,9 @@ Updated: 2026-12-13T09:13:56+00:00
 | aws-iot-sitewise-user-guide-173388650 | evidence_only | [aws-iot-sitewise-user-guide-173388650.md](aws-iot-sitewise-user-guide-173388650.md) | [aws-iot-sitewise-user-guide-173388650.yaml](aws-iot-sitewise-user-guide-173388650.yaml) |
 | aws-iot-twinmaker-docs-496399554 | evidence_only | [aws-iot-twinmaker-docs-496399554.md](aws-iot-twinmaker-docs-496399554.md) | [aws-iot-twinmaker-docs-496399554.yaml](aws-iot-twinmaker-docs-496399554.yaml) |
 | aws-iotanalytics-developer-guide-230985117 | evidence_only | [aws-iotanalytics-developer-guide-230985117.md](aws-iotanalytics-developer-guide-230985117.md) | [aws-iotanalytics-developer-guide-230985117.yaml](aws-iotanalytics-developer-guide-230985117.yaml) |
+| aws-java-developer-guide-52386995 | evidence_only | [aws-java-developer-guide-52386995.md](aws-java-developer-guide-52386995.md) | [aws-java-developer-guide-52386995.yaml](aws-java-developer-guide-52386995.yaml) |
+| aws-java-developer-guide-v2-95247180 | evidence_only | [aws-java-developer-guide-v2-95247180.md](aws-java-developer-guide-v2-95247180.md) | [aws-java-developer-guide-v2-95247180.yaml](aws-java-developer-guide-v2-95247180.yaml) |
+| aws-javascript-developer-guide-v2-121558715 | evidence_only | [aws-javascript-developer-guide-v2-121558715.md](aws-javascript-developer-guide-v2-121558715.md) | [aws-javascript-developer-guide-v2-121558715.yaml](aws-javascript-developer-guide-v2-121558715.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

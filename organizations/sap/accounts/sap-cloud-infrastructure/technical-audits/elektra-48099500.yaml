@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T14:51:10+00:00'
-evidence_fingerprint: 3688035d916ad63a3b75b3ef97b47fb51433a0698acd54409af1c73a0ea25773
+generated_at: '2026-12-13T15:14:36+00:00'
+evidence_fingerprint: 49efada7e15aa08be4e1d58a2771b369c50f327c7ec1392aa1d9d03f2a108f20
 repository_metadata:
   company: SAP
   account: SAP-cloud-infrastructure
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T23:11:48Z'
+  pushed_at: '2026-12-11T11:31:42Z'
   stars: 86
   readme_url: https://github.com/SAP-cloud-infrastructure/elektra/blob/master/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - lib/generators/templates/juno/app/javascript/widgets/app/reducers/index.js
   repository_tree:
     status: captured
-    sha: ccc0bb36c4bc2cb2ac4e07f58fe4fecbc60faccf
+    sha: 9ccd77946aebee04298644586e9d59bc8a984bf7
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -42,19 +42,7 @@ analysis:
   why_used: An opinionated openstack Web UI for consumer self service and operations.
   core_features: []
   technology_stack:
-    languages:
-    - JavaScript
-    - Ruby
-    - TypeScript
-    - Haml
-    - SCSS
-    - CSS
-    - Shell
-    - HTML
-    - Dockerfile
-    - Makefile
-    - Nix
-    - Procfile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@babel/preset-env'
@@ -191,7 +179,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 3a147a2ec6f65240d0e9809565689ada0bbb41ba
+  blob_sha: 3eda6ed1c2b627ad3a8321164f8492d144d104e9
   retrieved: true
 - type: manifest
   path: docker/Dockerfile
@@ -206,22 +194,10 @@ evidence_sources:
   blob_sha: 221447db1600a550d7e362b6b8dbd1ff2ca891d3
   retrieved: true
 - type: GitHub Languages API
-  values:
-    JavaScript: 2427775
-    Ruby: 1826388
-    TypeScript: 1691178
-    Haml: 393802
-    SCSS: 192021
-    CSS: 33952
-    Shell: 26101
-    HTML: 14953
-    Dockerfile: 7517
-    Makefile: 1666
-    Nix: 161
-    Procfile: 137
+  values: {}
 - type: Git tree
   status: captured
-  sha: ccc0bb36c4bc2cb2ac4e07f58fe4fecbc60faccf
+  sha: 9ccd77946aebee04298644586e9d59bc8a984bf7
   truncated: false
 - type: source_file
   path: app/javascript/lib/dialogs/index.js

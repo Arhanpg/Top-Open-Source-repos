@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-13T09:13:49+00:00
+Updated: 2026-12-13T15:27:50+00:00
 
 ## Status counts
 
-- evidence_only: 115
+- evidence_only: 116
 
 ## Repository dossiers
 
@@ -39,6 +39,7 @@ Updated: 2026-12-13T09:13:49+00:00
 | account-factory-160880367 | evidence_only | [account-factory-160880367.md](account-factory-160880367.md) | [account-factory-160880367.yaml](account-factory-160880367.yaml) |
 | achievement-microservices-521468739 | evidence_only | [achievement-microservices-521468739.md](achievement-microservices-521468739.md) | [achievement-microservices-521468739.yaml](achievement-microservices-521468739.yaml) |
 | achieving-operational-excellence-using-automated-playbook-and-runbook-521474313 | evidence_only | [achieving-operational-excellence-using-automated-playbook-and-runbook-521474313.md](achieving-operational-excellence-using-automated-playbook-and-runbook-521474313.md) | [achieving-operational-excellence-using-automated-playbook-and-runbook-521474313.yaml](achieving-operational-excellence-using-automated-playbook-and-runbook-521474313.yaml) |
+| ack-rds-gitops-workshop-549052953 | evidence_only | [ack-rds-gitops-workshop-549052953.md](ack-rds-gitops-workshop-549052953.md) | [ack-rds-gitops-workshop-549052953.yaml](ack-rds-gitops-workshop-549052953.yaml) |
 | acm-flag-ca-issuer-863571445 | evidence_only | [acm-flag-ca-issuer-863571445.md](acm-flag-ca-issuer-863571445.md) | [acm-flag-ca-issuer-863571445.yaml](acm-flag-ca-issuer-863571445.yaml) |
 | ai-agents-for-education-852983045 | evidence_only | [ai-agents-for-education-852983045.md](ai-agents-for-education-852983045.md) | [ai-agents-for-education-852983045.yaml](ai-agents-for-education-852983045.yaml) |
 | ai-search-with-amazon-opensearch-service-539582988 | evidence_only | [ai-search-with-amazon-opensearch-service-539582988.md](ai-search-with-amazon-opensearch-service-539582988.md) | [ai-search-with-amazon-opensearch-service-539582988.yaml](ai-search-with-amazon-opensearch-service-539582988.yaml) |

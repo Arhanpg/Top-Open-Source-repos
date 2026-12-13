@@ -1,10 +1,10 @@
 # Technical audits — apolloauto
 
-Updated: 2026-11-27T07:24:05+00:00
+Updated: 2026-12-13T15:27:33+00:00
 
 ## Status counts
 
-- evidence_only: 16
+- evidence_only: 17
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -16,6 +16,7 @@ Updated: 2026-11-27T07:24:05+00:00
 | apollo-claw-1258126634 | evidence_only | [apollo-claw-1258126634.md](apollo-claw-1258126634.md) | [apollo-claw-1258126634.yaml](apollo-claw-1258126634.yaml) |
 | apollo-contest-1059967694 | evidence_only | [apollo-contest-1059967694.md](apollo-contest-1059967694.md) | [apollo-contest-1059967694.yaml](apollo-contest-1059967694.yaml) |
 | apollo-contrib-137266423 | evidence_only | [apollo-contrib-137266423.md](apollo-contrib-137266423.md) | [apollo-contrib-137266423.yaml](apollo-contrib-137266423.yaml) |
+| apollo-e2e-1491286071 | evidence_only | [apollo-e2e-1491286071.md](apollo-e2e-1491286071.md) | [apollo-e2e-1491286071.yaml](apollo-e2e-1491286071.yaml) |
 | apollo-kernel-95910564 | evidence_only | [apollo-kernel-95910564.md](apollo-kernel-95910564.md) | [apollo-kernel-95910564.yaml](apollo-kernel-95910564.yaml) |
 | apollo-model-centerpoint-715954472 | evidence_only | [apollo-model-centerpoint-715954472.md](apollo-model-centerpoint-715954472.md) | [apollo-model-centerpoint-715954472.yaml](apollo-model-centerpoint-715954472.yaml) |
 | apollo-model-radar4d-715954639 | evidence_only | [apollo-model-radar4d-715954639.md](apollo-model-radar4d-715954639.md) | [apollo-model-radar4d-715954639.yaml](apollo-model-radar4d-715954639.yaml) |

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T14:53:57+00:00
+- Generated: 2026-12-13T15:24:04+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C#, JavaScript, Python, Shell, Rust, Dockerfile, PowerShell, HCL, HTML, Batchfile, CSS, ASP.NET
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: docker, grpcio, mock-collector, opentelemetry-proto, opentelemetry-sdk, requests, tempfile, testcontainers, uuid
 - Build/package tools: Cargo manifest, Docker build configuration, Python project manifest
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: sample-applications/integration-test-app/Dockerfile, sample-applications/udp-exporter-test-app/Dockerfile, tools/cp-utility/Cargo.toml, test/contract-tests/tests/pyproject.toml, test/images/MockCollector/Dockerfile, test/contract-tests/images/mock-collector/Dockerfile
 - Sampled source files: tools/cp-utility/src/main.rs, sample-applications/lambda-test-apps/SimpleLambdaFunction/src/SimpleLambdaFunction/Function.cs, src/AWS.Distro.OpenTelemetry.AutoInstrumentation/AdaptiveSampler.cs, src/AWS.Distro.OpenTelemetry.AutoInstrumentation/AdaptiveSamplingConfig.cs
 - Git tree state: captured
-- Evidence fingerprint: 85d4c6670be9184dc16ecb8ad92fac8a9ea0139ed59bf8c426818c0f8d937467
+- Evidence fingerprint: 82f475ab22a14f30dcb4315582c456eabc552f5da54b15eac04b78b8c81cf7db
 
 ## Unverified / unknown
 

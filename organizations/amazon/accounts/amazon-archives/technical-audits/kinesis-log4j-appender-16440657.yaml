@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T15:01:16+00:00'
+evidence_fingerprint: cebbb83ab71eb3d80b86f5c27b2f52432674ef517940c5afbedfcfd39787666b
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/kinesis-log4j-appender
+  repository_id: 16440657
+  url: https://github.com/amazon-archives/kinesis-log4j-appender
+  description: 'ARCHIVED: Log4J Appender for writing data into a Kinesis Stream'
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-08-06T00:39:14Z'
+  stars: 63
+  readme_url: https://github.com/amazon-archives/kinesis-log4j-appender/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 42fb287bcd004d9790ecaabddbb295a77416dfe9
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/services/kinesis/log4j/AppenderConstants.java
+  - src/main/java/com/amazonaws/services/kinesis/log4j/FilePublisher.java
+  - src/main/java/com/amazonaws/services/kinesis/log4j/helpers/AsyncPutCallStatsReporter.java
+  - src/main/java/com/amazonaws/services/kinesis/log4j/helpers/BlockFastProducerPolicy.java
+  repository_tree:
+    status: captured
+    sha: 647477be5faeb908375bb286d898ebdf56e66c21
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is no longer supported.
+  why_used: 'ARCHIVED: Log4J Appender for writing data into a Kinesis Stream'
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-java-sdk
+    - kinesis-log4j-appender
+    - log4j
+    - maven-compiler-plugin
+    - maven-shade-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/services/kinesis/log4j/AppenderConstants.java,
+    src/main/java/com/amazonaws/services/kinesis/log4j/FilePublisher.java, src/main/java/com/amazonaws/services/kinesis/log4j/helpers/AsyncPutCallStatsReporter.java,
+    src/main/java/com/amazonaws/services/kinesis/log4j/helpers/BlockFastProducerPolicy.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/kinesis-log4j-appender/blob/master/README.md
+  path: README.md
+  blob_sha: 42fb287bcd004d9790ecaabddbb295a77416dfe9
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 55be2e52f815534e87a1f748c3356a1ed7b7100d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 30223
+- type: Git tree
+  status: captured
+  sha: 647477be5faeb908375bb286d898ebdf56e66c21
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesis/log4j/AppenderConstants.java
+  blob_sha: 2496a86406fe4eed22cdae193bc31ec0e4fd8968
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesis/log4j/FilePublisher.java
+  blob_sha: 1946b8db0bce849eca94c41fd9a114a570cae13b
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesis/log4j/helpers/AsyncPutCallStatsReporter.java
+  blob_sha: 96ba58cdb59f1e7e083ad85adeef09199d2d637e
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesis/log4j/helpers/BlockFastProducerPolicy.java
+  blob_sha: e1eb3402b468359becd0ba110357b3cb6ef8eece
+  retrieved: true

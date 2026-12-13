@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-26T07:13:57+00:00'
-evidence_fingerprint: 4437ee37a9524c92e561d5a0207770933a592832249d9fd8b23c9c5d536a0f47
+generated_at: '2026-12-13T15:03:08+00:00'
+evidence_fingerprint: 2128624a9ae823318993baf43621ace170bffd67819842a7ec27dc82c6057f1d
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-10-29T23:10:17Z'
+  pushed_at: '2026-12-10T21:25:26Z'
   stars: 20
   readme_url: https://github.com/awslabs/CLI-for-AWS-Incident-Detection-and-Response/blob/main/README.md
   readme_path: README.md
@@ -26,7 +26,7 @@ repository_metadata:
   - src/aws_idr_customer_cli/clients/ec2.py
   repository_tree:
     status: captured
-    sha: 0a5ded2c755b2ca039d51b4fc110962a5eaad9e9
+    sha: 45013bc6682509a3ed07da831d9e85bb87e7b2e6
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -36,9 +36,7 @@ analysis:
   why_used: Command line tools to help you onboard to AWS Incident Detection and Response
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - JavaScript
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - arnparse
@@ -79,15 +77,13 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: 578e4781b965fa1915c0d701f616b10900996aba
+  blob_sha: f684bd80ec966eb6424479ed9b0b9d47b49efeec
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 970093
-    JavaScript: 4803
+  values: {}
 - type: Git tree
   status: captured
-  sha: 0a5ded2c755b2ca039d51b4fc110962a5eaad9e9
+  sha: 45013bc6682509a3ed07da831d9e85bb87e7b2e6
   truncated: false
 - type: source_file
   path: src/aws_idr_customer_cli/main.py

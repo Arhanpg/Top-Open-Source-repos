@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T15:23:55+00:00'
+evidence_fingerprint: 2cf6ba60624a7f98686df39da80b221318bc2c696eef98e2f915d54ede863447
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-redshift-copy-udf
+  repository_id: 863210783
+  url: https://github.com/aws-ia/terraform-aws-redshift-copy-udf
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-08T16:16:30Z'
+  stars: 2
+  readme_url: https://github.com/aws-ia/terraform-aws-redshift-copy-udf/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fb86873fa3e2089e5cf41f246aa0e3a6355111bc
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  source_files_inspected:
+  - .config/functional_tests/post-entrypoint-helpers.sh
+  - .config/functional_tests/pre-entrypoint-helpers.sh
+  - .config/static_tests/post-entrypoint-helpers.sh
+  - .config/static_tests/pre-entrypoint-helpers.sh
+  repository_tree:
+    status: captured
+    sha: b7802fbee5f37f9eef04ed22b654204cd14eaa68
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This terraform module provides complimentary capabilities to COPY command by enabling data copy from
+    S3 API compliant storage solutions such as Cloudian, MinIO, and Weka into Amazon Redshift with AWS Lambda UDF
+    (User Defined Function).
+  why_used: This terraform module provides complimentary capabilities to COPY command by enabling data copy from
+    S3 API compliant storage solutions such as Cloudian, MinIO, and Weka into Amazon Redshift with AWS Lambda UDF
+    (User Defined Function).
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - HCL
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .config/functional_tests/post-entrypoint-helpers.sh,
+    .config/functional_tests/pre-entrypoint-helpers.sh, .config/static_tests/post-entrypoint-helpers.sh, .config/static_tests/pre-entrypoint-helpers.sh'
+  setup_and_usage:
+  - 'Usage: source = "aws-ia/redshift-copy-udf/aws"'
+  - 'Usage: name = "redshift-copy-udf"'
+  - 'Usage: vpc_subnet_ids = null # replace with comma separated values'
+  - 'Usage: security_group_ids = null # replace with comma separated values'
+  - 'Usage: storage_url = null # replace with storage url'
+  - 'Usage: storage_user = null # replace with storage user'
+  - 'Usage: storage_pass = null # replace with storage pass'
+  - 'Usage: storage_token = null # replace with storage token (optional)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-redshift-copy-udf/blob/main/README.md
+  path: README.md
+  blob_sha: fb86873fa3e2089e5cf41f246aa0e3a6355111bc
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: f3d5a48fdb118812448266d88bb4ab9dfd78246c
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 65b750142539770f9ed874376849368441677f7e
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: 11e2da9f832797db275356d29ba03caf08c12eda
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 9757
+    HCL: 7667
+    Python: 3118
+    Dockerfile: 1974
+- type: Git tree
+  status: captured
+  sha: b7802fbee5f37f9eef04ed22b654204cd14eaa68
+  truncated: false
+- type: source_file
+  path: .config/functional_tests/post-entrypoint-helpers.sh
+  blob_sha: 9ed42cda12113736d813154c03be510d418806cf
+  retrieved: true
+- type: source_file
+  path: .config/functional_tests/pre-entrypoint-helpers.sh
+  blob_sha: 3daeec817cbfd4c436e8421624c0c2450202943c
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/post-entrypoint-helpers.sh
+  blob_sha: 25fbae1aa44f0e84ef79b958b3e5a8f9dd55800b
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/pre-entrypoint-helpers.sh
+  blob_sha: d24d7a6d08f7a444e1488c8e26a60f6356a7d3cc
+  retrieved: true

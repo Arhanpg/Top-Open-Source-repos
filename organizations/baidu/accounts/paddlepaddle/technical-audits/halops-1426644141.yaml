@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T14:49:09+00:00'
-evidence_fingerprint: 7599e2128fc4c9a6bf299e8d2ea317a14d9140bdcdcad4aca7de28717409f8a5
+generated_at: '2026-12-13T15:05:01+00:00'
+evidence_fingerprint: 85f6c63879638fffd80a1512442fe2404b81e836f3711f0204d8cb3ad8fb5ddb
 repository_metadata:
   company: Baidu
   account: PaddlePaddle
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-03T07:30:03Z'
+  pushed_at: '2026-12-12T16:03:21Z'
   stars: 28
   readme_url: https://github.com/PaddlePaddle/HALOps/blob/main/README.md
   readme_path: README.md
-  readme_sha: e10a7d3647ddbac7d719b0c0ca235cb993f28273
+  readme_sha: aab88acefec5116bdff4b0543e64b9468255dd76
   manifest_paths:
   - pyproject.toml
   - requirements.txt
@@ -32,7 +32,7 @@ repository_metadata:
   - benchmark/core/log_util.py
   repository_tree:
     status: captured
-    sha: 9e448d11632282183bdb0e3128d8bb511f4b82f2
+    sha: 0957d5ea7196974b1addee1d6c06301fdb26ca00
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -67,11 +67,7 @@ analysis:
     evidence:
     - README.md#Highlights
   technology_stack:
-    languages:
-    - Cuda
-    - Python
-    - C++
-    - Shell
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - apache-tvm-ffi
@@ -117,11 +113,11 @@ evidence_sources:
 - type: README
   url: https://github.com/PaddlePaddle/HALOps/blob/main/README.md
   path: README.md
-  blob_sha: e10a7d3647ddbac7d719b0c0ca235cb993f28273
+  blob_sha: aab88acefec5116bdff4b0543e64b9468255dd76
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: 27ba766ef1bcf0945ea4810d3587a8aaeaeb44d3
+  blob_sha: de5807fc9507fc7dee2a32a0ad66adfce14c0d4f
   retrieved: true
 - type: manifest
   path: requirements.txt
@@ -129,7 +125,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: setup.py
-  blob_sha: d89bf0c1d0f496c53c2039b590e4cfe9e34c6973
+  blob_sha: c55985d3ce5273a1c574c585ea4c4c54a3401a55
   retrieved: true
 - type: manifest
   path: benchmark/requirements.txt
@@ -140,14 +136,10 @@ evidence_sources:
   blob_sha: 8b8bb37ed378f70076c2361ffe4ccc6a4ecf7579
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Cuda: 1854944
-    Python: 1218880
-    C++: 33623
-    Shell: 1310
+  values: {}
 - type: Git tree
   status: captured
-  sha: 9e448d11632282183bdb0e3128d8bb511f4b82f2
+  sha: 0957d5ea7196974b1addee1d6c06301fdb26ca00
   truncated: false
 - type: source_file
   path: benchmark/core/__init__.py

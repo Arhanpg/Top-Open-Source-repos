@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T02:02:54+00:00'
-evidence_fingerprint: 5f540ac25f5953635a8be61cc59891c45b93f67b1c43da3e05276cf892660642
+generated_at: '2026-12-13T15:27:32+00:00'
+evidence_fingerprint: 7b11fa8a8e01d111575916f4ea1f0a393947d0ff583361a300bfa0daedea0c1a
 repository_metadata:
   company: SAP
   account: kyma-project
@@ -15,7 +15,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T13:58:30Z'
+  pushed_at: '2026-12-12T10:59:23Z'
   stars: 31
   readme_url: https://github.com/kyma-project/busola/blob/main/README.md
   readme_path: README.md
@@ -34,7 +34,7 @@ repository_metadata:
   - src/shared/helpers/index.ts
   repository_tree:
     status: captured
-    sha: 3eb8b9e5b515ba4f9eb070793db15949acfe04bc
+    sha: 6dfd36dbb95287f549d20f2792374b28d168a4d7
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -44,15 +44,7 @@ analysis:
     privileges in your cluster.
   core_features: []
   technology_stack:
-    languages:
-    - TypeScript
-    - JavaScript
-    - SCSS
-    - CSS
-    - Shell
-    - Dockerfile
-    - Makefile
-    - HTML
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@cypress/code-coverage'
@@ -104,7 +96,6 @@ analysis:
     - compression
     - concurrently
     - copy-to-clipboard
-    - core-js
     - cors
     - cronstrue
     - cypress
@@ -140,7 +131,6 @@ analysis:
     - lodash.escape
     - lodash.isempty
     - lodash.merge
-    - marked
     - marked-react
     - memfs
     - monaco-editor
@@ -167,6 +157,8 @@ analysis:
     - url-sanitizer
     - uuid
     - vite
+    - vite-plugin-istanbul
+    - vite-plugin-static-copy
     - vitest
     - webpack
     - webpack-cli
@@ -208,7 +200,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 4996970c56abce90ea8ed17fa3434ae13ddb2e5d
+  blob_sha: a7269274b9de80964f7e7bbb4e5d982304076de2
   retrieved: true
 - type: manifest
   path: backend/Dockerfile
@@ -220,21 +212,13 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: backend/package.json
-  blob_sha: 348e8947f84bf7593e7e945396f3e98dfc1b09ed
+  blob_sha: 3c335460615577dfe3bffa959c6a16a77449c23a
   retrieved: true
 - type: GitHub Languages API
-  values:
-    TypeScript: 2632228
-    JavaScript: 1003995
-    SCSS: 79949
-    CSS: 11892
-    Shell: 3039
-    Dockerfile: 2388
-    Makefile: 2284
-    HTML: 1991
+  values: {}
 - type: Git tree
   status: captured
-  sha: 3eb8b9e5b515ba4f9eb070793db15949acfe04bc
+  sha: 6dfd36dbb95287f549d20f2792374b28d168a4d7
   truncated: false
 - type: source_file
   path: src/command-pallette/CommandPalletteUI/handlers/index.ts

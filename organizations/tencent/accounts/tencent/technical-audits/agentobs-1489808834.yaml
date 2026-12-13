@@ -1,0 +1,178 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T15:15:31+00:00'
+evidence_fingerprint: 800ffdd047227408503febf9ac689a6570f4ec22549ed12aed482c3ff6bf1359
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/AgentObs
+  repository_id: 1489808834
+  url: https://github.com/Tencent/AgentObs
+  description: 腾讯云 Agent 可观测：统一采集 Agent 会话、推理轮次、模型与工具调用，提供调用链、会话回放、指标与成本分析。面向 AI 与开发者的可运行手册 + JSON Schema + 示例。
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T03:43:03Z'
+  stars: 1
+  readme_url: https://github.com/Tencent/AgentObs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e21714c8fe80a6ec513f226f2b8525ddc112c6e3
+  manifest_paths:
+  - examples/go/eino/go.mod
+  - examples/java/spring-ai/pom.xml
+  - examples/python/agent-application/requirements.txt
+  - examples/python/agentscope/requirements.txt
+  - examples/python/langchain/requirements.txt
+  - examples/python/langfuse/requirements.txt
+  source_files_inspected:
+  - scripts/build-llms-en.sh
+  - scripts/build-llms.sh
+  - scripts/check-links.py
+  - scripts/validate-samples.py
+  repository_tree:
+    status: captured
+    sha: f4ce250920fdc05c5fe6207d227371588bf306c4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> 腾讯云 Agent 可观测产品。统一采集每一次会话、每一轮推理、每一次模型与工具调用，回答「这次 AI 做没做对、慢在哪一步、Token 花在哪」。'
+  why_used: 腾讯云 Agent 可观测：统一采集 Agent 会话、推理轮次、模型与工具调用，提供调用链、会话回放、指标与成本分析。面向 AI 与开发者的可运行手册 + JSON Schema + 示例。
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - agentscope
+    - github.com/TencentCloud/tencentcloud-agentobs-sdk-eino-go
+    - github.com/bahlo/generic-list-go
+    - github.com/buger/jsonparser
+    - github.com/bytedance/gopkg
+    - github.com/bytedance/sonic
+    - github.com/bytedance/sonic/loader
+    - github.com/cenkalti/backoff/v5
+    - github.com/cloudwego/base64x
+    - github.com/cloudwego/eino
+    - github.com/dustin/go-humanize
+    - github.com/eino-contrib/jsonschema
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/google/uuid
+    - github.com/goph/emperror
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/json-iterator/go
+    - github.com/klauspost/cpuid/v2
+    - github.com/mailru/easyjson
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/nikolalohinski/gonja
+    - github.com/pelletier/go-toml/v2
+    - github.com/pkg/errors
+    - github.com/sirupsen/logrus
+    - github.com/slongfield/pyfmt
+    - github.com/twitchyliquid64/golang-asm
+    - github.com/wk8/go-ordered-map/v2
+    - github.com/yargevad/filepathx
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/trace
+    - go.opentelemetry.io/proto/otlp
+    - golang.org/x/arch
+    - golang.org/x/exp
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/yaml.v3
+    - langchain
+    - langchain-openai
+    - langfuse
+    - langgraph
+    - opentelemetry-exporter-otlp-proto-http
+    - opentelemetry-sdk
+    - spring-ai-bom
+    - spring-ai-example
+    - spring-ai-starter-model-openai
+    - spring-boot-maven-plugin
+    - spring-boot-starter-parent
+    - spring-boot-starter-web
+    - tencentcloud-agentobs-sdk-agentscope
+    - tencentcloud-agentobs-sdk-langchain
+    - tencentcloud-agentobs-sdk-springai-java
+    - tencentcloud-sdk-python
+    build_and_package_tools:
+    - Go module manifest
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/build-llms-en.sh,
+    scripts/build-llms.sh, scripts/check-links.py, scripts/validate-samples.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/AgentObs/blob/main/README.md
+  path: README.md
+  blob_sha: e21714c8fe80a6ec513f226f2b8525ddc112c6e3
+  retrieved: true
+- type: manifest
+  path: examples/go/eino/go.mod
+  blob_sha: 8a96910536e765e740f849289e4b6caf715053b7
+  retrieved: true
+- type: manifest
+  path: examples/java/spring-ai/pom.xml
+  blob_sha: a087c96d135655a1c124d1736d4cc1d9c57cf5df
+  retrieved: true
+- type: manifest
+  path: examples/python/agent-application/requirements.txt
+  blob_sha: 85cb0e2f43273ddc9baddecb6d28d2478d7aab74
+  retrieved: true
+- type: manifest
+  path: examples/python/agentscope/requirements.txt
+  blob_sha: 843c1062d79d6bcb215fe29cf75f6e0c7099d754
+  retrieved: true
+- type: manifest
+  path: examples/python/langchain/requirements.txt
+  blob_sha: 1c45b68db69d9c49df7c61dbfa5bf5bc154181e6
+  retrieved: true
+- type: manifest
+  path: examples/python/langfuse/requirements.txt
+  blob_sha: 28fcd8ee7d2d3daa2894c0ff749d2489c55947da
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: f4ce250920fdc05c5fe6207d227371588bf306c4
+  truncated: false
+- type: source_file
+  path: scripts/build-llms-en.sh
+  blob_sha: d0a7df417b8968701c358955a53b8e19ff20200b
+  retrieved: true
+- type: source_file
+  path: scripts/build-llms.sh
+  blob_sha: e99fae8a8670da80c7bb19611ffa9c485e697d6f
+  retrieved: true
+- type: source_file
+  path: scripts/check-links.py
+  blob_sha: 423e1d5e69ab04b5d1f1f198c800e3a806b7d3bf
+  retrieved: true
+- type: source_file
+  path: scripts/validate-samples.py
+  blob_sha: d4ef59770fa48a0463689bdec412b776375c4de9
+  retrieved: true

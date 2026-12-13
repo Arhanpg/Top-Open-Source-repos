@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T15:16:03+00:00'
+evidence_fingerprint: 633858cb07cf8602f6fdb3bf9aaf02c689be445845dc550a0b7029094037acbf
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/lambda-runcommand-configuration-management
+  repository_id: 54229782
+  url: https://github.com/amazon-archives/lambda-runcommand-configuration-management
+  description: Serverless, SSHless, Continuous Configuration Management
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-30T20:11:13Z'
+  stars: 78
+  readme_url: https://github.com/amazon-archives/lambda-runcommand-configuration-management/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0e19f0ae4e9faf7fc6daba0766dad2e5fda688e0
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - lambda/main.py
+  - generate_inventory_file.sh
+  - lambda/bootstrap.py
+  - lambda/runcommand_helper.py
+  repository_tree:
+    status: captured
+    sha: e03bb7249992728206e98d86a3285937f8312b92
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project, affectionately referred to as GARLC, is a demonstration of combining multiple AWS services.
+  why_used: Serverless, SSHless, Continuous Configuration Management
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - ansible
+    - aws_lambda_sample_events
+    - boto3
+    - botocore
+    - freezegun
+    - mock
+    - pytest
+    - pytest-cov
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/main.py, generate_inventory_file.sh,
+    lambda/bootstrap.py, lambda/runcommand_helper.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/lambda-runcommand-configuration-management/blob/master/README.md
+  path: README.md
+  blob_sha: 0e19f0ae4e9faf7fc6daba0766dad2e5fda688e0
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 444aebd73349ab1aa5eb5540ae767b9ff73cacaa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 32789
+    HCL: 17598
+    Shell: 1090
+    HTML: 79
+- type: Git tree
+  status: captured
+  sha: e03bb7249992728206e98d86a3285937f8312b92
+  truncated: false
+- type: source_file
+  path: lambda/main.py
+  blob_sha: e1a9998286760413701f8bdf023d6caeb4a3e99c
+  retrieved: true
+- type: source_file
+  path: generate_inventory_file.sh
+  blob_sha: a39b5ff1aae03bdaa98f22425280f0571c0cfec3
+  retrieved: true
+- type: source_file
+  path: lambda/bootstrap.py
+  blob_sha: da1dc8aecaa87673b6bd15553cdb35c8b4b79e2d
+  retrieved: true
+- type: source_file
+  path: lambda/runcommand_helper.py
+  blob_sha: ce653e1ec961f2e8bc1065c975e13a922121ba77
+  retrieved: true

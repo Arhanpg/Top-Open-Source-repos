@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T14:42:58+00:00'
-evidence_fingerprint: 01881f26173f5fcd7d359eb23a8b7ea1b9351c80b289f27bb34bae3d35998738
+generated_at: '2026-12-13T15:13:40+00:00'
+evidence_fingerprint: 10f3419718b73f52abdd4c664228081f348996eab2d685ece93ca76c11f28aff
 repository_metadata:
   company: NVIDIA
   account: triton-inference-server
@@ -17,11 +17,11 @@ repository_metadata:
   archived: false
   fork: true
   disabled: false
-  pushed_at: '2026-12-06T04:05:34Z'
+  pushed_at: '2026-12-13T14:05:31Z'
   stars: 8
   readme_url: https://github.com/triton-inference-server/TensorRT-LLM/blob/main/README.md
   readme_path: README.md
-  readme_sha: b0329c683705f670beb03a005e51c4e3b0674f9a
+  readme_sha: 1d3f956812c07ad28516353730cb975a45a3b250
   manifest_paths:
   - pyproject.toml
   - requirements.txt
@@ -36,7 +36,7 @@ repository_metadata:
   - agent-flow/agent_flow/workflows/perf_analyze/cli.py
   repository_tree:
     status: captured
-    sha: a8afa5400874dc2da77738dac78d6edee034bcfa
+    sha: 03ca4c165fdd984bec37c18a50ad4ac2c93db4a3
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -46,18 +46,7 @@ analysis:
     components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - C++
-    - Cuda
-    - C
-    - Groovy
-    - CMake
-    - Shell
-    - Jinja
-    - Makefile
-    - JavaScript
-    - Standard ML
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - PyNvVideoCodec
@@ -67,6 +56,7 @@ analysis:
     - anyio
     - apache-tvm-ffi
     - backoff
+    - backports.zstd
     - blake3
     - blobfile
     - build
@@ -95,11 +85,9 @@ analysis:
     - h5py
     - jinja2
     - jsonschema
-    - lark
     - lazy_loader
     - librosa
     - llguidance
-    - llist
     - matplotlib
     - mcp
     - meson
@@ -121,11 +109,9 @@ analysis:
     - nvidia-ml-py
     - nvidia-nccl-cu13
     - nvtx
-    - omegaconf
     - openai
     - openai-codex
     - openai-harmony
-    - optimum
     - ordered-set
     - packaging
     - pandas
@@ -140,7 +126,6 @@ analysis:
     - protobuf
     - psutil
     - pydantic
-    - pydantic-settings
     - python-multipart
     - pyyaml
     - pyzmq
@@ -185,19 +170,19 @@ evidence_sources:
 - type: README
   url: https://github.com/triton-inference-server/TensorRT-LLM/blob/main/README.md
   path: README.md
-  blob_sha: b0329c683705f670beb03a005e51c4e3b0674f9a
+  blob_sha: 1d3f956812c07ad28516353730cb975a45a3b250
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: c02c620ae16de951079247c9fa7f28c8e073eeb9
+  blob_sha: 0483a1013f3d2b92758f055460c5fdaa307f80de
   retrieved: true
 - type: manifest
   path: requirements.txt
-  blob_sha: add33f77973a0ef7a75d2f66f4b964e4b05efe5c
+  blob_sha: 043dfd1f8644902a1f226c051ce21e88e968edb7
   retrieved: true
 - type: manifest
   path: setup.py
-  blob_sha: fe4d860bec331c3e3ef6326b27433b4db5a09fad
+  blob_sha: 5394729c60978c3bd8044b775c83b961ede2b2ef
   retrieved: true
 - type: manifest
   path: 3rdparty/CMakeLists.txt
@@ -209,24 +194,13 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: cpp/CMakeLists.txt
-  blob_sha: 8f8997da97eff9f50c0444a1b7cb20a8fc285a84
+  blob_sha: a17e7bec16dd946ab85703de6bdacde01c93611c
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 186245610
-    C++: 28095027
-    Cuda: 14283586
-    C: 6017188
-    Groovy: 871531
-    CMake: 430334
-    Shell: 391218
-    Jinja: 73453
-    Makefile: 36030
-    JavaScript: 12173
-    Standard ML: 11101
+  values: {}
 - type: Git tree
   status: captured
-  sha: a8afa5400874dc2da77738dac78d6edee034bcfa
+  sha: 03ca4c165fdd984bec37c18a50ad4ac2c93db4a3
   truncated: false
 - type: source_file
   path: scripts/attribution/sbom/src/trtllm_sbom/cli.py

@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T15:17:07+00:00'
+evidence_fingerprint: 45bf26e3c33e6ff7bb4e7d9b7b165232a175bd8d93624111606f8b0de59c61eb
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-rds-custom-for-oracle
+  repository_id: 644006409
+  url: https://github.com/aws-ia/terraform-aws-rds-custom-for-oracle
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-08T16:17:19Z'
+  stars: 7
+  readme_url: https://github.com/aws-ia/terraform-aws-rds-custom-for-oracle/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 205ed33f6968af530e9f2fee60ad4df47b98814b
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  source_files_inspected:
+  - .project_automation/deprecation/entrypoint.sh
+  - .project_automation/deprovision/entrypoint.sh
+  - .project_automation/functional_tests/checkov_test.sh
+  - .project_automation/functional_tests/entrypoint.sh
+  repository_tree:
+    status: captured
+    sha: 7c40a44365ebb68e43eb8300b9e6b7186d1adc6a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This module provides prescriptive deployment for RDS Custom for Oracle. This module provides the ability
+    to create primary instances and associated replicas.
+  why_used: This module provides prescriptive deployment for RDS Custom for Oracle. This module provides the ability
+    to create primary instances and associated replicas.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - Go
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .project_automation/deprecation/entrypoint.sh,
+    .project_automation/deprovision/entrypoint.sh, .project_automation/functional_tests/checkov_test.sh, .project_automation/functional_tests/entrypoint.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-rds-custom-for-oracle/blob/main/README.md
+  path: README.md
+  blob_sha: 205ed33f6968af530e9f2fee60ad4df47b98814b
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: 1273798d03020d64257004cead58c6ecd45c0ac4
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 65b750142539770f9ed874376849368441677f7e
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: dee8968a59804384257039807cd1219b19b31cf6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 37562
+    Shell: 5878
+    Go: 2589
+    Dockerfile: 2440
+- type: Git tree
+  status: captured
+  sha: 7c40a44365ebb68e43eb8300b9e6b7186d1adc6a
+  truncated: false
+- type: source_file
+  path: .project_automation/deprecation/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/deprovision/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/functional_tests/checkov_test.sh
+  blob_sha: e8e2eb2b75d873e9a5e45fab9b605fd5e107d2e3
+  retrieved: true
+- type: source_file
+  path: .project_automation/functional_tests/entrypoint.sh
+  blob_sha: dccccb8a9e667fe2713311a67f81d84bdbdbcf78
+  retrieved: true

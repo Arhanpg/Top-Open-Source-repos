@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-25T08:12:45+00:00'
-evidence_fingerprint: 24bba527e8c74991d83c81d8aa06f5d0ad3a9e40cb8e5d20e90a7ac2654cb019
+generated_at: '2026-12-13T15:10:03+00:00'
+evidence_fingerprint: 05e0a6a971274da28d8c30bc8f5dcb6f73f6597bb58f1d6cf1433fc01305d8b1
 repository_metadata:
   company: Amazon
   account: aws-controllers-k8s
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-10T21:39:31Z'
+  pushed_at: '2026-12-11T00:06:48Z'
   stars: 45
   readme_url: https://github.com/aws-controllers-k8s/acm-controller/blob/main/README.md
   readme_path: README.md
@@ -30,7 +30,7 @@ repository_metadata:
   - pkg/resource/acme_domain_validation/hooks.go
   repository_tree:
     status: captured
-    sha: 8b2717c67a25f592ae30818715ee12a01f2e4d4b
+    sha: 555e4abee93afcb75b9bb10a7db0db8dd3a35c4c
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -39,12 +39,7 @@ analysis:
   why_used: ACK Service controller for AWS Certificate Manager (ACM)
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - Go
-    - Go Template
-    - Smarty
-    - Makefile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - acktest
@@ -156,7 +151,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 9c1613cbca33f9024a05415e17c2f09cd883221a
+  blob_sha: b079d352ad1c171a077ddc01d5282e88e9a7fdf4
   retrieved: true
 - type: manifest
   path: Makefile
@@ -167,15 +162,10 @@ evidence_sources:
   blob_sha: f2350130b123a0a7f8472962d81f754f570e1cae
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 64567
-    Go: 56954
-    Go Template: 9648
-    Smarty: 7091
-    Makefile: 565
+  values: {}
 - type: Git tree
   status: captured
-  sha: 8b2717c67a25f592ae30818715ee12a01f2e4d4b
+  sha: 555e4abee93afcb75b9bb10a7db0db8dd3a35c4c
   truncated: false
 - type: source_file
   path: cmd/controller/main.go

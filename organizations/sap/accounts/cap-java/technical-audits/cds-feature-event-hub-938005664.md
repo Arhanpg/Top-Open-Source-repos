@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T08:25:46+00:00
+- Generated: 2026-12-13T15:26:59+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Java
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: cds-adapter-api, cds-feature-event-hub, cds-feature-event-hub-root, cds-feature-ord, cds-integration-cloud-sdk, cds-services-api, cds-services-bom, cds-services-impl, cds-services-messaging, cds-services-utils, central-publishing-maven-plugin, flatten-maven-plugin, jackson-databind, jacoco-maven-plugin, jakarta.servlet-api, json-path, junit-jupiter, maven-compiler-plugin, maven-deploy-plugin, maven-enforcer-plugin, maven-gpg-plugin, maven-javadoc-plugin, maven-source-plugin, maven-surefire-plugin, slf4j-api, slf4j-reload4j, wiremock-jetty12
 - Build/package tools: Maven project manifest
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: pom.xml, cds-feature-event-hub/pom.xml
 - Sampled source files: cds-feature-event-hub/src/main/java/com/sap/cds/feature/messaging/eventhub/adapter/EventHubWebhookAdapter.java, cds-feature-event-hub/src/main/java/com/sap/cds/feature/messaging/eventhub/adapter/EventHubWebhookAdapterFactory.java, cds-feature-event-hub/src/main/java/com/sap/cds/feature/messaging/eventhub/client/EventHubClient.java, cds-feature-event-hub/src/main/java/com/sap/cds/feature/messaging/eventhub/client/RestClient.java
 - Git tree state: captured
-- Evidence fingerprint: 8622fc77d911a176413dd8afd3feb62ff3df84d13e73f60c5130666614d7f123
+- Evidence fingerprint: df322e71d492a2618b2e94db9185a6409f7c2c5ce06e400d28e20b625acddc1e
 
 ## Unverified / unknown
 

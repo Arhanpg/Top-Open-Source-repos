@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T14:55:42+00:00'
-evidence_fingerprint: 97109b68370a65479fcc58f43f115cff812a916bb2eb2f4546c6d098cfdc8e67
+generated_at: '2026-12-13T15:11:55+00:00'
+evidence_fingerprint: aefa92e0504b4fa3c7fbbd647678e9dd942824c2edfa68d0350d7a442afb9f01
 repository_metadata:
   company: Apple
   account: apple
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-05T13:53:22Z'
-  stars: 52240
+  pushed_at: '2026-12-12T01:51:44Z'
+  stars: 52325
   readme_url: https://github.com/apple/container/blob/main/README.md
   readme_path: README.md
   readme_sha: 7077937f1c3d362ab32a6488cc9e2f9164b001c8
@@ -32,7 +32,7 @@ repository_metadata:
   - Sources/Services/ContainerAPIService/Server/Containers/RuntimeCleanupHook.swift
   repository_tree:
     status: captured
-    sha: bf4c5828707f27a5449bca610011157399ca65e1
+    sha: a7ad88bb7843f6d187ae85f739188095fae1ff25
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -41,12 +41,7 @@ analysis:
     written in Swift, and optimized for Apple silicon.
   core_features: []
   technology_stack:
-    languages:
-    - Swift
-    - Makefile
-    - Shell
-    - C
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -72,7 +67,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: eded7c95de55d45fbd1a9f4dac627b54bcce608b
+  blob_sha: cc48a53e7d5bdd7ea156c1124a228664d6b26fac
   retrieved: true
 - type: manifest
   path: cluster-shim/Dockerfile
@@ -80,22 +75,17 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: cluster-shim/Makefile
-  blob_sha: 37f8fc91321571e186670d0bbc246faa01760e77
+  blob_sha: 32bdcfc5eb01f53c632d015dfa99421796ebaec9
   retrieved: true
 - type: manifest
   path: docs/assets/demo/Dockerfile
   blob_sha: 339f66ba6f2ee45cf19fd773dc35a57dbc17e78d
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Swift: 4296882
-    Makefile: 36603
-    Shell: 30440
-    C: 4088
-    Dockerfile: 1276
+  values: {}
 - type: Git tree
   status: captured
-  sha: bf4c5828707f27a5449bca610011157399ca65e1
+  sha: a7ad88bb7843f6d187ae85f739188095fae1ff25
   truncated: false
 - type: source_file
   path: Sources/Services/ContainerAPIService/Server/Containers/AttachmentNameValidator.swift

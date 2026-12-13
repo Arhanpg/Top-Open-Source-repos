@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T22:38:37+00:00
+- Generated: 2026-12-13T15:09:31+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, HCL, Makefile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: boto3, botocore
 - Build/package tools: pip requirements file
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: migration/glue/cli.py, .github/workflows/glue-migration-tests/e2e/conftest.py, .github/workflows/glue-migration-tests/e2e/provision_mysql.py, .github/workflows/glue-migration-tests/e2e/test_connection_migration_e2e.py
+Architecture is not interpreted in evidence-only mode. Sampled source files: migration/glue/cli.py, .github/workflows/glue-migration-tests/e2e/conftest.py, .github/workflows/glue-migration-tests/e2e/project_fixture.py, .github/workflows/glue-migration-tests/e2e/provision_mysql.py
 
 ## Setup and usage
 
@@ -48,9 +48,9 @@ No setup information established.
 - README: https://github.com/aws/Unified-Studio-for-Amazon-Sagemaker/blob/main/README.md
 - README SHA: aebd7dff889f37f264fd971a16eec937193d48c6
 - Manifests: experimental/cross-domain-data-product-sync/Makefile, experimental/cross-domain-data-product-sync/requirements.txt, migration/athena-notebook-migration/requirements.txt, migration/glue/requirements.txt
-- Sampled source files: migration/glue/cli.py, .github/workflows/glue-migration-tests/e2e/conftest.py, .github/workflows/glue-migration-tests/e2e/provision_mysql.py, .github/workflows/glue-migration-tests/e2e/test_connection_migration_e2e.py
+- Sampled source files: migration/glue/cli.py, .github/workflows/glue-migration-tests/e2e/conftest.py, .github/workflows/glue-migration-tests/e2e/project_fixture.py, .github/workflows/glue-migration-tests/e2e/provision_mysql.py
 - Git tree state: captured
-- Evidence fingerprint: 504d8a48d3ac4f638772e0a55995affd2c1be6acd9f9e0f584e1d235bc939f26
+- Evidence fingerprint: 60779b5dcfdfbaa2a528e9b8427dd53f577c5af027e7e20cf272191544abd7cb
 
 ## Unverified / unknown
 

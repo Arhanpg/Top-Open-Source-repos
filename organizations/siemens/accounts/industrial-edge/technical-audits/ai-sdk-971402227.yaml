@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-26T22:44:21+00:00'
-evidence_fingerprint: 9ecd7f605f1a2c4e20fb9c9cd9e7970922eb69f6ff6d88a212a49ae3249aa31b
+generated_at: '2026-12-13T15:07:59+00:00'
+evidence_fingerprint: be8a8e3c135dbedec48fda1beabc79f43dfc897cbcbac4ac0d7f7e504a0136ee
 repository_metadata:
   company: Siemens
   account: industrial-edge
@@ -15,11 +15,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-08-05T15:15:12Z'
+  pushed_at: '2026-12-10T13:44:49Z'
   stars: 5
   readme_url: https://github.com/industrial-edge/ai-sdk/blob/main/README.md
   readme_path: README.md
-  readme_sha: a7589c3af4ed2681f4c72732d7ac8b1b3605c920
+  readme_sha: 79fd446b790fe472e42d3f4dbfd861936c25bcaf
   manifest_paths:
   - docker/Dockerfile
   source_files_inspected:
@@ -29,42 +29,46 @@ repository_metadata:
   - documentation/assets/javascripts/lunr/min/lunr.du.min.js
   repository_tree:
     status: captured
-    sha: a43bd20c82834d37d2e5958201155c03a2917245
+    sha: 63decdcb3054834276d0483a7b3f6bb809ac150f
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: "The Siemens AI SDK is a Python library for creating, packaging and testing AI inference pipelines for the Siemens AI Inference Server."
-  why_used: "Structures model development-to-deployment workflows for inference pipelines targeting the Siemens AI Inference Server."
+  purpose: 'SPDX-FileCopyrightText: Copyright (C) 2023 Siemens AG'
+  why_used: AI Software Development Kit is a Python library that allows you to create, package, and test AI inference
+    pipelines for the AI Inference Server.
   core_features:
-  - name: "Inference-pipeline authoring"
-    description: "Python library functionality creates AI inference pipelines for the AI Inference Server."
+  - name: '**Complete ML Pipeline Support**: Create and package AI inference pipelines with ease'
+    description: '**Complete ML Pipeline Support**: Create and package AI inference pipelines with ease'
     evidence:
-    - "Upstream README: https://github.com/industrial-edge/ai-sdk/blob/main/README.md"
-  - name: "Model packaging"
-    description: "SDK workflows package inference pipelines for deployment."
+    - README.md#Key Features
+  - name: '**Notebook-Based Tutorials**: Ready-to-use End to End Tutorials for model training and deployment'
+    description: '**Notebook-Based Tutorials**: Ready-to-use End to End Tutorials for model training and deployment'
     evidence:
-    - "Upstream README: https://github.com/industrial-edge/ai-sdk/blob/main/README.md"
-  - name: "Package testing"
-    description: "Supports testing packaged inference artifacts."
+    - README.md#Key Features
+  - name: '**Industrial Edge Integration**: Seamless connectivity with SIMATIC and Industrial Edge infrastructure'
+    description: '**Industrial Edge Integration**: Seamless connectivity with SIMATIC and Industrial Edge infrastructure'
     evidence:
-    - "Upstream README: https://github.com/industrial-edge/ai-sdk/blob/main/README.md"
-  - name: "Notebook project templates"
-    description: "Templates provide notebook workflows for model training, packaging and testing."
+    - README.md#Key Features
+  - name: '**Cloud Compatibility**: Native integration with leading cloud-based ML environments (such as Microsoft
+      Azure)'
+    description: '**Cloud Compatibility**: Native integration with leading cloud-based ML environments (such as
+      Microsoft Azure)'
     evidence:
-    - "Upstream README: https://github.com/industrial-edge/ai-sdk/blob/main/README.md"
-  - name: "Python environment prerequisite"
-    description: "Some functions require pip 21.3.1 or newer."
+    - README.md#Key Features
+  - name: '**GPU Acceleration**: Optimized for NVIDIA GPU-powered Industrial PCs'
+    description: '**GPU Acceleration**: Optimized for NVIDIA GPU-powered Industrial PCs'
     evidence:
-    - "Upstream README: https://github.com/industrial-edge/ai-sdk/blob/main/README.md"
+    - README.md#Key Features
+  - name: '**Production-Ready**: Built for industrial-grade reliability and performance'
+    description: '**Production-Ready**: Built for industrial-grade reliability and performance'
+    evidence:
+    - README.md#Key Features
   technology_stack:
-    languages:
-    - HTML
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
-    - "pip"
-    - "Docker"
+    - Docker build configuration
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -72,29 +76,30 @@ analysis:
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: documentation/assets/javascripts/lunr/min/lunr.ar.min.js,
     documentation/assets/javascripts/lunr/min/lunr.da.min.js, documentation/assets/javascripts/lunr/min/lunr.de.min.js,
     documentation/assets/javascripts/lunr/min/lunr.du.min.js'
-  setup_and_usage: []
+  setup_and_usage:
+  - 'Quick Start: The code examples only represent the main steps to create an AI Inference Pipeline using Package
+    simaticai, to enjoy the full experience, please study the public tutorials or discover the code repository on
+    Github.'
   limitations: []
   unknowns:
-  - Feature summaries were added from the upstream README; selected source files were not exhaustively reviewed and execution was not tested.
+  - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
 evidence_sources:
 - type: README
   url: https://github.com/industrial-edge/ai-sdk/blob/main/README.md
   path: README.md
-  blob_sha: a7589c3af4ed2681f4c72732d7ac8b1b3605c920
+  blob_sha: 79fd446b790fe472e42d3f4dbfd861936c25bcaf
   retrieved: true
 - type: manifest
   path: docker/Dockerfile
-  blob_sha: d969cd02f035f12f6b648f775a0e57569189dd48
+  blob_sha: 387f5da50a7b306332cd55edbdf733ed99cfe810
   retrieved: true
 - type: GitHub Languages API
-  values:
-    HTML: 15383130
-    Dockerfile: 7904
+  values: {}
 - type: Git tree
   status: captured
-  sha: a43bd20c82834d37d2e5958201155c03a2917245
+  sha: 63decdcb3054834276d0483a7b3f6bb809ac150f
   truncated: false
 - type: source_file
   path: documentation/assets/javascripts/lunr/min/lunr.ar.min.js

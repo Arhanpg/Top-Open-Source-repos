@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T14:56:21+00:00
+- Generated: 2026-12-13T15:25:55+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: JavaScript, Bicep, Shell, PowerShell, CSS, HTML, Smarty, Dockerfile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @fluentui/azure-themes, @fluentui/react, @microsoft/applicationinsights-web, @playwright/test, playwright-expect, react, react-dom, react-scripts, web-vitals
 - Build/package tools: Docker build configuration, npm-compatible manifest
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: .devcontainer/Dockerfile, helper/package.json
 - Sampled source files: helper/src/App.js, helper/src/index.js, helper/src/components/addonsTab.js, helper/src/components/appsTab.js
 - Git tree state: captured
-- Evidence fingerprint: 01d46566c83b892211d56a512a095ba3e690f3a2dca6edc5c971175059b43fb5
+- Evidence fingerprint: 3e86ae952a17c6c976fbec910ffd7f61c2c0cad507dc04bf5be8d763e5e2ffc6
 
 ## Unverified / unknown
 

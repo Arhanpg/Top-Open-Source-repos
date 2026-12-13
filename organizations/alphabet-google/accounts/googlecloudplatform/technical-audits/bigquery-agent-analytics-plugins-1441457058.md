@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T14:45:23+00:00
+- Generated: 2026-12-13T15:08:47+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: TypeScript, Python, Shell, JavaScript
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: typescript
 - Build/package tools: npm-compatible manifest
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-Plugins/blob/main/README.md
-- README SHA: 3749a527ed9d8056029efb2b5db0e9a7c7888915
+- README SHA: f5bc57bdd5ffc712f81ededf59d3daf89b127eec
 - Manifests: plugins/claude_code_mod/tests/package.json
 - Sampled source files: plugins/claude_code_dist/bigquery-agent-analytics-mod/hooks/lib/allowlist.ts, plugins/claude_code_dist/bigquery-agent-analytics-mod/hooks/lib/bigquery.ts, plugins/claude_code_dist/bigquery-agent-analytics-mod/hooks/lib/config.ts, plugins/claude_code_dist/bigquery-agent-analytics-mod/hooks/lib/deadletter.ts
 - Git tree state: captured
-- Evidence fingerprint: 522c1442c38c70a21e24fcc61f3720678722d65f48bf6bf3720a9adac09a7eba
+- Evidence fingerprint: 5a99cd11f968a57bb44f1f85f0494cf5a91109e8664392e3fe29d4031140b7b2
 
 ## Unverified / unknown
 

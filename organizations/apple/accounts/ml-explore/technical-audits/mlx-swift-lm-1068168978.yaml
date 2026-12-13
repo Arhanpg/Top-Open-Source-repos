@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T15:02:24+00:00'
-evidence_fingerprint: 8086cdcc7d97b04886aa74547eb49b10278a6548256c266c502adeb780d0366b
+generated_at: '2026-12-13T15:25:31+00:00'
+evidence_fingerprint: 13b0f717699360616431ed062960b0981702abf3f3cb862e09ea66e0317478ce
 repository_metadata:
   company: Apple
   account: ml-explore
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T23:09:24Z'
-  stars: 888
+  pushed_at: '2026-12-11T23:00:27Z'
+  stars: 901
   readme_url: https://github.com/ml-explore/mlx-swift-lm/blob/main/README.md
   readme_path: README.md
-  readme_sha: a1025196fdd21dbf3fc756a6a907e99c5607c530
+  readme_sha: c31f9a38b662d9dc5d4e9da07c1d91427803c304
   manifest_paths: []
   source_files_inspected:
   - .github/scripts/ci-state.js
@@ -27,7 +27,7 @@ repository_metadata:
   - IntegrationTesting/IntegrationTestingTests/AttachmentLabelTemplateIntegrationTests.swift
   repository_tree:
     status: captured
-    sha: 83bdb50b671930f9bc7d02293a49289ed6cc0d14
+    sha: e2f588e4d51908156d251459a0c69a51017749ba
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -36,12 +36,7 @@ analysis:
   why_used: LLMs and VLMs with MLX Swift
   core_features: []
   technology_stack:
-    languages:
-    - Swift
-    - C++
-    - Python
-    - C
-    - Shell
+    languages: []
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -59,10 +54,10 @@ analysis:
   - 'Usage: > If the documentation link shows a 404, view the'
   - 'Installation: Add the core package to your Package.swift:'
   - 'Installation: .package(url: "https://github.com/ml-explore/mlx-swift-lm", .upToNextMinor(from: "3.32.3")),'
-  - 'Installation: Then chose an integration package for downloaders and tokenizers.'
-  - 'Installation: > If the documentation link shows a 404, view the'
-  - 'Quick Start: See also MLXLMCommon. The simplest way to get started is using the MLXHuggingFace macros, which
-    provide a default Hugging Face downloader and tokenizer integration.'
+  - 'Installation: JACCL, the MLX distributed backend for RDMA over Thunderbolt 5, is disabled by default. To enable
+    it, select the JACCL trait and retain the default traits:'
+  - 'Installation: url: "https://github.com/ml-explore/mlx-swift-lm",'
+  - 'Installation: .upToNextMinor(from: "3.32.3"),'
   limitations: []
   unknowns:
   - Semantic feature and architecture interpretation is pending.
@@ -72,18 +67,13 @@ evidence_sources:
 - type: README
   url: https://github.com/ml-explore/mlx-swift-lm/blob/main/README.md
   path: README.md
-  blob_sha: a1025196fdd21dbf3fc756a6a907e99c5607c530
+  blob_sha: c31f9a38b662d9dc5d4e9da07c1d91427803c304
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Swift: 10134683
-    C++: 884219
-    Python: 74373
-    C: 17723
-    Shell: 5117
+  values: {}
 - type: Git tree
   status: captured
-  sha: 83bdb50b671930f9bc7d02293a49289ed6cc0d14
+  sha: e2f588e4d51908156d251459a0c69a51017749ba
   truncated: false
 - type: source_file
   path: .github/scripts/ci-state.js

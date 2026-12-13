@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T02:06:38+00:00'
-evidence_fingerprint: 7a6f26fa3498dc9c9d3410da81e3dc07e8a35a16f4949280d8f68bcf78979bf6
+generated_at: '2026-12-13T15:25:23+00:00'
+evidence_fingerprint: 2d2f76e205e668bc578ca9036fc2b957074230dcd7b10d5aa2b380261f4aea81
 repository_metadata:
   company: Apple
   account: apple
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-05T13:17:02Z'
-  stars: 2414
+  pushed_at: '2026-12-11T20:48:03Z'
+  stars: 2429
   readme_url: https://github.com/apple/coreai-models/blob/main/README.md
   readme_path: README.md
   readme_sha: d6404225ffb23ba13bc7e6188da5f51e6fde4af6
@@ -29,7 +29,7 @@ repository_metadata:
   - python/src/coreai_models/converter.py
   repository_tree:
     status: captured
-    sha: cfb1b867a184d134e55bc4bc6c58e39a607efbf7
+    sha: eb50be42d8e07fc1753117b18e341c65ae57a389
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -38,11 +38,7 @@ analysis:
   why_used: Model export recipes, Python primitives, and Swift runtime utilities for on-device AI
   core_features: []
   technology_stack:
-    languages:
-    - Swift
-    - Python
-    - C++
-    - C
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - accelerate
@@ -88,17 +84,13 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: python/pyproject.toml
-  blob_sha: 24ed382c814a7ad8b5d480863d17fb923302496a
+  blob_sha: ec144f3efdc394b023488d617e23f1314453e0da
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Swift: 4839514
-    Python: 3190553
-    C++: 13966
-    C: 3645
+  values: {}
 - type: Git tree
   status: captured
-  sha: cfb1b867a184d134e55bc4bc6c58e39a607efbf7
+  sha: eb50be42d8e07fc1753117b18e341c65ae57a389
   truncated: false
 - type: source_file
   path: python/src/coreai_models/__init__.py

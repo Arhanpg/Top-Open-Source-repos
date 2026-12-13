@@ -1,10 +1,10 @@
 # Technical audits — industrial-edge
 
-Updated: 2026-12-06T15:04:16+00:00
+Updated: 2026-12-13T15:27:53+00:00
 
 ## Status counts
 
-- evidence_only: 82
+- evidence_only: 83
 
 ## Repository dossiers
 
@@ -48,6 +48,7 @@ Updated: 2026-12-06T15:04:16+00:00
 | interconnectivity-solution-with-iih-819790042 | evidence_only | [interconnectivity-solution-with-iih-819790042.md](interconnectivity-solution-with-iih-819790042.md) | [interconnectivity-solution-with-iih-819790042.yaml](interconnectivity-solution-with-iih-819790042.yaml) |
 | inventory-getting-started-344043855 | evidence_only | [inventory-getting-started-344043855.md](inventory-getting-started-344043855.md) | [inventory-getting-started-344043855.yaml](inventory-getting-started-344043855.yaml) |
 | iot-gateway-320362750 | evidence_only | [iot-gateway-320362750.md](iot-gateway-320362750.md) | [iot-gateway-320362750.yaml](iot-gateway-320362750.yaml) |
+| it-network-diagnostic-tool-1462957831 | evidence_only | [it-network-diagnostic-tool-1462957831.md](it-network-diagnostic-tool-1462957831.md) | [it-network-diagnostic-tool-1462957831.yaml](it-network-diagnostic-tool-1462957831.yaml) |
 | it-ot-integration-using-opc-router-1278993146 | evidence_only | [it-ot-integration-using-opc-router-1278993146.md](it-ot-integration-using-opc-router-1278993146.md) | [it-ot-integration-using-opc-router-1278993146.yaml](it-ot-integration-using-opc-router-1278993146.yaml) |
 | jenkins-cicd-342522419 | evidence_only | [jenkins-cicd-342522419.md](jenkins-cicd-342522419.md) | [jenkins-cicd-342522419.yaml](jenkins-cicd-342522419.yaml) |
 | jupyter-notebook-with-gpu-722994810 | evidence_only | [jupyter-notebook-with-gpu-722994810.md](jupyter-notebook-with-gpu-722994810.md) | [jupyter-notebook-with-gpu-722994810.yaml](jupyter-notebook-with-gpu-722994810.yaml) |

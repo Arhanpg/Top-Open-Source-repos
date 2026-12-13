@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T14:40:33+00:00'
-evidence_fingerprint: 3e800bc1be3e253e3fa9b4a89df97312be211c617521d7bdbd35a0432bc06fc7
+generated_at: '2026-12-13T15:03:49+00:00'
+evidence_fingerprint: b8ee9c129e1a8319d9cc646cd8df544cfaf58fd074b532880cb31af8d871f4da
 repository_metadata:
   company: Amazon
   account: firecracker-microvm
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T18:37:26Z'
-  stars: 38369
+  pushed_at: '2026-12-10T18:57:19Z'
+  stars: 38474
   readme_url: https://github.com/firecracker-microvm/firecracker/blob/main/README.md
   readme_path: README.md
-  readme_sha: 8e6f481eb653f3490d86a7a60c72c588c3f14f19
+  readme_sha: 1bee97f2252f15c6a2207b6fc59e212473196bfa
   manifest_paths:
   - Cargo.toml
   - tests/pyproject.toml
@@ -33,7 +33,7 @@ repository_metadata:
   - src/cpu-template-helper/src/main.rs
   repository_tree:
     status: captured
-    sha: 9a6bad420847ad94ebe0252dc2e4e9e6794420dd
+    sha: 5eeae234377d14591d59bb735bd8f4dbba7e44c7
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -101,13 +101,7 @@ analysis:
     evidence:
     - README.md#Features & Capabilities
   technology_stack:
-    languages:
-    - Rust
-    - Python
-    - Shell
-    - C
-    - Dockerfile
-    - Go
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - cargo_toml
@@ -171,7 +165,7 @@ evidence_sources:
 - type: README
   url: https://github.com/firecracker-microvm/firecracker/blob/main/README.md
   path: README.md
-  blob_sha: 8e6f481eb653f3490d86a7a60c72c588c3f14f19
+  blob_sha: 1bee97f2252f15c6a2207b6fc59e212473196bfa
   retrieved: true
 - type: manifest
   path: Cargo.toml
@@ -198,16 +192,10 @@ evidence_sources:
   blob_sha: 07d7418240e9456ef9b99d2b901c842707df09ea
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Rust: 5389589
-    Python: 1356247
-    Shell: 108528
-    C: 43039
-    Dockerfile: 14679
-    Go: 3759
+  values: {}
 - type: Git tree
   status: captured
-  sha: 9a6bad420847ad94ebe0252dc2e4e9e6794420dd
+  sha: 5eeae234377d14591d59bb735bd8f4dbba7e44c7
   truncated: false
 - type: source_file
   path: src/acpi-tables/src/lib.rs

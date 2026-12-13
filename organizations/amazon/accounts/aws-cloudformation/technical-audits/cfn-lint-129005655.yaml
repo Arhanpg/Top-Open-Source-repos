@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T02:05:17+00:00'
-evidence_fingerprint: 1aa5f3563c769f4fc1e20aafa544357260aef09ac14e2f9588729663ade0047a
+generated_at: '2026-12-13T15:02:13+00:00'
+evidence_fingerprint: daaf1287a59a628b8293180077af3e02576d2af5939a61c4232d0b3b082b925a
 repository_metadata:
   company: Amazon
   account: aws-cloudformation
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-05T08:40:11Z'
-  stars: 2646
+  pushed_at: '2026-12-12T08:46:59Z'
+  stars: 2645
   readme_url: https://github.com/aws-cloudformation/cfn-lint/blob/main/README.md
   readme_path: README.md
-  readme_sha: b1a07da9a267a61a3765c2e8dcd98b27c5deca8c
+  readme_sha: e53b4c35aba091e771166102abd3fd55868aaba1
   manifest_paths:
   - Dockerfile
   - pyproject.toml
@@ -29,7 +29,7 @@ repository_metadata:
   - src/cfnlint/api.py
   repository_tree:
     status: captured
-    sha: 53d045908e354c320138b4906fafdc2b70d8454f
+    sha: 840af47bb71cd6d4566c3d52732d2ce06c9ebb07
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -38,10 +38,7 @@ analysis:
   why_used: CloudFormation Linter
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - Shell
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -71,28 +68,25 @@ evidence_sources:
 - type: README
   url: https://github.com/aws-cloudformation/cfn-lint/blob/main/README.md
   path: README.md
-  blob_sha: b1a07da9a267a61a3765c2e8dcd98b27c5deca8c
+  blob_sha: e53b4c35aba091e771166102abd3fd55868aaba1
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: f89eb480b23ae5aa0d78b4f50cbeb4dc8cff2a60
+  blob_sha: bd6dc5da71963488e527129e5439598f2429e6ee
   retrieved: true
 - type: manifest
   path: pyproject.toml
   blob_sha: 73bf53fa11a9c6952ac2c69409526528323a0dfc
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 3648448
-    Shell: 7662
-    Dockerfile: 160
+  values: {}
 - type: Git tree
   status: captured
-  sha: 53d045908e354c320138b4906fafdc2b70d8454f
+  sha: 840af47bb71cd6d4566c3d52732d2ce06c9ebb07
   truncated: false
 - type: source_file
   path: src/cfnlint/runner/cli.py
-  blob_sha: 5eaf0418a429b588821f0030aa93be7a58898c33
+  blob_sha: 420a63c0344c33130380864662365ac2c0e132b0
   retrieved: true
 - type: source_file
   path: src/cfnlint/__init__.py

@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T15:08:55+00:00'
+evidence_fingerprint: 3811523a5dbdc0e59f5386ad83e015ab65cb7f2595b6f163f083f6848a449640
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/kinesis-storm-spout
+  repository_id: 16086260
+  url: https://github.com/amazon-archives/kinesis-storm-spout
+  description: Kinesis spout for Storm
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-03-28T21:42:08Z'
+  stars: 108
+  readme_url: https://github.com/amazon-archives/kinesis-storm-spout/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3549375e4667195ab93db50e7a9ac7f23eefaf77
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/services/kinesis/stormspout/BufferedGetter.java
+  - src/main/java/com/amazonaws/services/kinesis/stormspout/DefaultKinesisRecordScheme.java
+  - src/main/java/com/amazonaws/services/kinesis/stormspout/exceptions/InvalidSeekPositionException.java
+  - src/main/java/com/amazonaws/services/kinesis/stormspout/exceptions/KinesisSpoutException.java
+  repository_tree:
+    status: captured
+    sha: 4006ce5438be5a03dab62a95008b3e21f96fa29c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The **Amazon Kinesis Storm spout** helps Java developers integrate [Amazon Kinesis][aws-kinesis] with
+    Storm.
+  why_used: Kinesis spout for Storm
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-java-sdk
+    - commons-lang3
+    - curator-framework
+    - guava
+    - junit
+    - kinesis-storm-spout
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - mockito-core
+    - storm-core
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/services/kinesis/stormspout/BufferedGetter.java,
+    src/main/java/com/amazonaws/services/kinesis/stormspout/DefaultKinesisRecordScheme.java, src/main/java/com/amazonaws/services/kinesis/stormspout/exceptions/InvalidSeekPositionException.java,
+    src/main/java/com/amazonaws/services/kinesis/stormspout/exceptions/KinesisSpoutException.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/kinesis-storm-spout/blob/master/README.md
+  path: README.md
+  blob_sha: 3549375e4667195ab93db50e7a9ac7f23eefaf77
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 239266fcb9cdc908791936c7b28eea87945d6493
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 183393
+- type: Git tree
+  status: captured
+  sha: 4006ce5438be5a03dab62a95008b3e21f96fa29c
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesis/stormspout/BufferedGetter.java
+  blob_sha: 86c17088a3afe31874556bd4792b1055be85dca4
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesis/stormspout/DefaultKinesisRecordScheme.java
+  blob_sha: 79d8309bb1541d80cfa27cb38d8136f31fd50abd
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesis/stormspout/exceptions/InvalidSeekPositionException.java
+  blob_sha: 4d68a3539a1585a1e61a8c92a504f87b599b61a5
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesis/stormspout/exceptions/KinesisSpoutException.java
+  blob_sha: 60e7a1cc53d0ec83610a49307fe5cd991f45fffa
+  retrieved: true

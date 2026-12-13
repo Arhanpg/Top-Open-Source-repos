@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-27T07:06:41+00:00'
-evidence_fingerprint: a2a6623ae01149b8402736558b954c1076d05847e6ffd919a975ce475d575eb9
+generated_at: '2026-12-13T15:10:35+00:00'
+evidence_fingerprint: 888a41779e12afe8b44ce4bf2cf0eaf9b3151d65bc522dfdb71313c045482a4e
 repository_metadata:
   company: Amazon
   account: aws-solutions
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-10-28T15:24:19Z'
-  stars: 928
+  pushed_at: '2026-12-10T18:15:58Z'
+  stars: 930
   readme_url: https://github.com/aws-solutions/aws-waf-security-automations/blob/main/README.md
   readme_path: README.md
   readme_sha: 13db3167ac7980f189b702e8cc59bb5542d01f7c
@@ -34,7 +34,7 @@ repository_metadata:
   - source/infrastructure/lib/components/badBot/bad-bot.ts
   repository_tree:
     status: captured
-    sha: dac49ea064e19c4d847739d65155461ee259d817
+    sha: 91ddf28ccefc9f01b62523088ad6e2ba57d4f50a
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -48,11 +48,7 @@ analysis:
     rules designed to filter common web-based attacks.
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - TypeScript
-    - Shell
-    - JavaScript
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@eslint/js'
@@ -110,7 +106,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: source/infrastructure/package.json
-  blob_sha: 69b714442652e8a51f4fb3cbeb91851cfbff7c03
+  blob_sha: 1865211ed1e1449788d9059a4b8db65dd44ed4d6
   retrieved: true
 - type: manifest
   path: source/ip_retention_handler/pyproject.toml
@@ -125,14 +121,10 @@ evidence_sources:
   blob_sha: 2d0adb5893d5e57482c849460e26baafc9279078
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 410653
-    TypeScript: 401576
-    Shell: 16607
-    JavaScript: 583
+  values: {}
 - type: Git tree
   status: captured
-  sha: dac49ea064e19c4d847739d65155461ee259d817
+  sha: 91ddf28ccefc9f01b62523088ad6e2ba57d4f50a
   truncated: false
 - type: source_file
   path: source/infrastructure/lib/aws-waf-security-automations-stack.ts

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T14:52:37+00:00
+- Generated: 2026-12-13T15:15:55+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ An open-source Python SDK for analyzing, evaluating, and curating agent traces s
   - Evidence: README.md#Key Features
 - Per-event-type BigQuery views: Per-event-type BigQuery views
   - Evidence: README.md#Key Features
-- Observability dashboards (Looker Studio, Streamlit, SQL, and BigFrames), including BQCA Prompt & Response Logging dashboards for Conversational Analytics data a: Observability dashboards (Looker Studio, Streamlit, SQL, and BigFrames), including BQCA Prompt & Response Logging dashboards for Conversational Analytics data agents
+- Observability dashboards (Looker Studio, Power BI, Grafana, Streamlit, SQL, and BigFrames), including BQCA Prompt & Response Logging dashboards for Conversation: Observability dashboards (Looker Studio, Power BI, Grafana, Streamlit, SQL, and BigFrames), including BQCA Prompt & Response Logging dashboards for Conversational Analytics data agents
   - Evidence: README.md#Key Features
 - System metrics (latency, turn count, tool call error rate, token efficiency, time to first token, cost): System metrics (latency, turn count, tool call error rate, token efficiency, time to first token, cost)
   - Evidence: README.md#Key Features
@@ -51,7 +51,7 @@ An open-source Python SDK for analyzing, evaluating, and curating agent traces s
 
 ## Technology stack
 
-- Languages: Python, JavaScript, TypeScript, Shell, HTML, CSS, Go Template, Dockerfile, Jupyter Notebook, Standard ML
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @google-cloud/bigquery, @modelcontextprotocol/ext-apps, @modelcontextprotocol/sdk, @tailwindcss/vite, @tanstack/react-query, @types/cors, @types/express, @types/node, @vitejs/plugin-react, @xyflow/react, autoprefixer, clsx, cors, date-fns, db-dtypes, esbuild, express, google-adk, google-auth-library, google-cloud-bigquery, lucide-react, motion, pandas, plotly, pydantic, pyyaml, react, react-dom, react-router, recharts, streamlit, tailwind-merge, tailwindcss, tsx, typer, typescript, vite, vite-plugin-singlefile, zod
 - Build/package tools: Docker build configuration, npm-compatible manifest, Python project manifest, pip requirements file
@@ -82,11 +82,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/blob/main/README.md
-- README SHA: 66aa5d9bc846865a12211bd5b44d84220eb962c9
+- README SHA: d3b7a742c707158fa6d841e7cac891929b3483e6
 - Manifests: pyproject.toml, producers/pyproject.toml, dashboards/legacy_demo/requirements.txt, dashboards/mcp_app/Dockerfile, dashboards/mcp_app/package.json, dashboards/web/package.json
 - Sampled source files: producers/src/bigquery_agent_analytics_tracing/otlp/app.py, producers/src/bigquery_agent_analytics_tracing/otlp/cli.py, src/bigquery_agent_analytics/export/cli.py, src/bigquery_ontology/cli.py
 - Git tree state: captured
-- Evidence fingerprint: e5b9dede32fdda1383520aaa6be343875c68ca448953a2111e348b72d377bdc8
+- Evidence fingerprint: 5b2b5e5f80cd3177c587917c82fbb6fb04576eab365b12f9bd64a1e33aa6c826
 
 ## Unverified / unknown
 

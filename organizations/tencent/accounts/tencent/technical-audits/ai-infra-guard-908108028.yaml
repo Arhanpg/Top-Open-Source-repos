@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T14:45:01+00:00'
-evidence_fingerprint: 914c4e3101eb20357a1952f2a64fd0a5d3f020fade2e1678d34e7ed95877e7e8
+generated_at: '2026-12-13T15:08:24+00:00'
+evidence_fingerprint: b498eef3db0417de5e94706b7da45ca1835a4522caa486477b0451149fe42cdd
 repository_metadata:
   company: Tencent
   account: Tencent
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-03T04:04:39Z'
-  stars: 7893
+  pushed_at: '2026-12-11T06:32:03Z'
+  stars: 7943
   readme_url: https://github.com/Tencent/AI-Infra-Guard/blob/main/README.md
   readme_path: README.md
   readme_sha: b1bc9a0132318a78b6cfe61cf2bbe94999d477a2
@@ -34,7 +34,7 @@ repository_metadata:
   - frontend/src/i18n/index.ts
   repository_tree:
     status: captured
-    sha: 8d6e8fd7e809d01545a4e3ca1b1e632d122f7f7d
+    sha: 3244141601a04f033b318204f48ae0693cb6ac45
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -43,16 +43,7 @@ analysis:
     Infra scan and LLM jailbreak evaluation.
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - TypeScript
-    - Go
-    - Jupyter Notebook
-    - HTML
-    - Shell
-    - JavaScript
-    - Dockerfile
-    - CSS
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - PyYAML
@@ -233,19 +224,10 @@ evidence_sources:
   blob_sha: c99f4a7106399e34775dc476ec8a909cb1d4df20
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 5339412
-    TypeScript: 1140300
-    Go: 912889
-    Jupyter Notebook: 95729
-    HTML: 77100
-    Shell: 15736
-    JavaScript: 11432
-    Dockerfile: 6520
-    CSS: 6394
+  values: {}
 - type: Git tree
   status: captured
-  sha: 8d6e8fd7e809d01545a4e3ca1b1e632d122f7f7d
+  sha: 3244141601a04f033b318204f48ae0693cb6ac45
   truncated: false
 - type: source_file
   path: cmd/agent/main.go
@@ -257,7 +239,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: cmd/yamlcheck/main.go
-  blob_sha: 0666e68705b70852a6bb788200c87bca8c9932e5
+  blob_sha: 3629f7ba273dfcf0e9aa0487aafa6e3d06b9f85b
   retrieved: true
 - type: source_file
   path: frontend/src/i18n/index.ts

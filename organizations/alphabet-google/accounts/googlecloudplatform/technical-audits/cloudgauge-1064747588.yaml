@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T01:58:29+00:00'
-evidence_fingerprint: f60c5262e653e873970fd3b6dbda3406001477b113209c70ba7ab41fe99af95f
+generated_at: '2026-12-13T15:22:43+00:00'
+evidence_fingerprint: 8bbca21ff9f69ee6bf22422996e7f8d64d08761941f748e852dabe929120a956
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -17,11 +17,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-30T14:31:10Z'
+  pushed_at: '2026-12-10T04:55:12Z'
   stars: 8
   readme_url: https://github.com/GoogleCloudPlatform/CloudGauge/blob/main/README.md
   readme_path: README.md
-  readme_sha: 7b13087f033378d46ea522a415d549b25a89efd2
+  readme_sha: d91bfb8679596aca6d747f6d83f2cc837be2839d
   manifest_paths:
   - Dockerfile
   - requirements.txt
@@ -32,7 +32,7 @@ repository_metadata:
   - app/checks/alerting.py
   repository_tree:
     status: captured
-    sha: 6cf43fade22a578c2a81035a752e44cdecc29621
+    sha: ebcc9334497c02ecf8d4ec38ed85147f61df0ef4
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -44,14 +44,7 @@ analysis:
     leaves it.'
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - HTML
-    - CSS
-    - JavaScript
-    - HCL
-    - Shell
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - Flask
@@ -86,7 +79,7 @@ evidence_sources:
 - type: README
   url: https://github.com/GoogleCloudPlatform/CloudGauge/blob/main/README.md
   path: README.md
-  blob_sha: 7b13087f033378d46ea522a415d549b25a89efd2
+  blob_sha: d91bfb8679596aca6d747f6d83f2cc837be2839d
   retrieved: true
 - type: manifest
   path: Dockerfile
@@ -94,20 +87,13 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: requirements.txt
-  blob_sha: 772dc3f2045523e91ec67827483f581f52fb2f6d
+  blob_sha: a80d14226c54bbffdae154d7527c41cbbc581cd4
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 3128456
-    HTML: 86465
-    CSS: 36205
-    JavaScript: 33495
-    HCL: 28251
-    Shell: 26613
-    Dockerfile: 2127
+  values: {}
 - type: Git tree
   status: captured
-  sha: 6cf43fade22a578c2a81035a752e44cdecc29621
+  sha: ebcc9334497c02ecf8d4ec38ed85147f61df0ef4
   truncated: false
 - type: source_file
   path: app/__init__.py
@@ -123,5 +109,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: app/checks/alerting.py
-  blob_sha: f36caad95423287b721cfbefec7aa3c694c1b39b
+  blob_sha: a6b49baa74f2793ef424b50e80a1f5a40997b844
   retrieved: true

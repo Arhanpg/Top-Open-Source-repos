@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T14:59:32+00:00'
-evidence_fingerprint: a721b8087c4316726d3bfe8d8053f5b019e46fc82899ebd478bee63155b521c1
+generated_at: '2026-12-13T15:23:47+00:00'
+evidence_fingerprint: 4c4c7f30d60e4b649e8540643f19f9efe18800bbda71fdc2814e3c26d5425aea
 repository_metadata:
   company: Amazon
   account: aws-controllers-k8s
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-25T19:11:27Z'
+  pushed_at: '2026-12-11T00:06:47Z'
   stars: 2
   readme_url: https://github.com/aws-controllers-k8s/apigateway-controller/blob/main/README.md
   readme_path: README.md
@@ -30,7 +30,7 @@ repository_metadata:
   - pkg/resource/api_integration_response/hooks.go
   repository_tree:
     status: captured
-    sha: f239ba1482d8f5d347ae2f6921c042a7b342c6f0
+    sha: c418f5f041afa63ff5601f9f3da0588e4b219bd1
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -40,12 +40,7 @@ analysis:
     for .
   core_features: []
   technology_stack:
-    languages:
-    - Go
-    - Python
-    - Go Template
-    - Smarty
-    - Makefile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - acktest
@@ -155,7 +150,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 6d72bdc39a1fc3d57dfe9a5a9b14d2275455b99a
+  blob_sha: 5db5e148e5221a5864b335dd4603afc980a4796e
   retrieved: true
 - type: manifest
   path: Makefile
@@ -166,15 +161,10 @@ evidence_sources:
   blob_sha: 94e8125ce104efaaa66f6b42cc5fc1138bc5d507
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Go: 62577
-    Python: 62420
-    Go Template: 5765
-    Smarty: 981
-    Makefile: 565
+  values: {}
 - type: Git tree
   status: captured
-  sha: f239ba1482d8f5d347ae2f6921c042a7b342c6f0
+  sha: c418f5f041afa63ff5601f9f3da0588e4b219bd1
   truncated: false
 - type: source_file
   path: cmd/controller/main.go

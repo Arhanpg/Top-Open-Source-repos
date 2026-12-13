@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T14:47:49+00:00'
-evidence_fingerprint: 9605912230f1c61208cbdcc9fbfde5a7c3ae6e5b0a9a1ee0d856d12c446628cf
+generated_at: '2026-12-13T15:18:03+00:00'
+evidence_fingerprint: 5db1ea7760e6b4794ba686fd29a3c6aed1c6bbee0ce6102cc56fc8198a59c9e1
 repository_metadata:
   company: Amazon
   account: bottlerocket-os
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-03T03:23:22Z'
+  pushed_at: '2026-12-13T02:23:20Z'
   stars: 36
   readme_url: https://github.com/bottlerocket-os/bottlerocket-core-kit/blob/develop/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - sources/api/apiserver/src/server/mod.rs
   repository_tree:
     status: captured
-    sha: 895d2460394a0977739b343afb1dc08810a14f09
+    sha: 6765a1967f77c2aa4c91c0721afdf24c38eb496b
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -42,12 +42,7 @@ analysis:
   why_used: A kit with core software packaged for Bottlerocket
   core_features: []
   technology_stack:
-    languages:
-    - Rust
-    - Go
-    - Shell
-    - Makefile
-    - JavaScript
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - amazon-ecs-cni-plugins
@@ -78,7 +73,6 @@ analysis:
     - e2fsprogs
     - early-boot-config
     - ecr-credential-helper
-    - ecr-credential-provider-1_31
     - ecr-credential-provider-1_32
     - ecr-credential-provider-1_33
     - ecr-credential-provider-1_34
@@ -101,7 +95,6 @@ analysis:
     - kexec-tools
     - keyutils
     - kmod
-    - kubernetes-1_31
     - kubernetes-1_32
     - kubernetes-1_33
     - kubernetes-1_34
@@ -150,6 +143,8 @@ analysis:
     - libz
     - libzstd
     - login
+    - makedumpfile
+    - mdadm
     build_and_package_tools:
     - Cargo manifest
     runtimes: []
@@ -172,11 +167,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Cargo.toml
-  blob_sha: 3b51702903c87ab4e9e71b78955252a610e00203
+  blob_sha: 2eb8958645148e22b0b0c9535061e65a7cca21cc
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: a5a371389cabcc565b88610ff8093e0f38e0125c
+  blob_sha: 477ade591664e2f236fabcbb60e2a1ae5f2e19b8
   retrieved: true
 - type: manifest
   path: sources/Cargo.toml
@@ -184,7 +179,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: kits/bottlerocket-core-kit/Cargo.toml
-  blob_sha: ef540bcf0566820ee8cd2a0f5be060c2657e984e
+  blob_sha: c284f147a799e92208ea2703c328d17cbc6b0e1d
   retrieved: true
 - type: manifest
   path: packages/amazon-ecs-cni-plugins/Cargo.toml
@@ -195,15 +190,10 @@ evidence_sources:
   blob_sha: a9424d28a56ce2193f4b215983ac451f74c6f66d
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Rust: 2388182
-    Go: 72492
-    Shell: 17581
-    Makefile: 1924
-    JavaScript: 1893
+  values: {}
 - type: Git tree
   status: captured
-  sha: 895d2460394a0977739b343afb1dc08810a14f09
+  sha: 6765a1967f77c2aa4c91c0721afdf24c38eb496b
   truncated: false
 - type: source_file
   path: sources/api/apiclient/src/lib.rs

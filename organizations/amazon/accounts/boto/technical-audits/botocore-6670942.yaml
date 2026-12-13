@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T14:47:41+00:00'
-evidence_fingerprint: bee4c278513c6ef684101b2004316c980babb9cca016fa33bb0bdd00f084a7c5
+generated_at: '2026-12-13T15:10:59+00:00'
+evidence_fingerprint: d5cd9cdb4e2693787a230b36e59038e5e3a80ccdd44c498d5e87aa3e551d7259
 repository_metadata:
   company: Amazon
   account: boto
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T20:17:00Z'
+  pushed_at: '2026-12-11T17:46:58Z'
   stars: 1651
   readme_url: https://github.com/boto/botocore/blob/develop/README.rst
   readme_path: README.rst
@@ -31,7 +31,7 @@ repository_metadata:
   - botocore/awsrequest.py
   repository_tree:
     status: captured
-    sha: e3f0b859d1b7bafa3980b417db908592691be68f
+    sha: a13ef5c649853335aa44b0f14c128d2c5abba479
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -39,9 +39,7 @@ analysis:
   why_used: The low-level, core functionality of boto3 and the AWS CLI.
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - Gherkin
+    languages: []
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -82,16 +80,14 @@ evidence_sources:
   blob_sha: 4e31a4c39b8e318dbe01716e10b9b5db5d99d2a7
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 4060891
-    Gherkin: 22556
+  values: {}
 - type: Git tree
   status: captured
-  sha: e3f0b859d1b7bafa3980b417db908592691be68f
+  sha: a13ef5c649853335aa44b0f14c128d2c5abba479
   truncated: false
 - type: source_file
   path: botocore/__init__.py
-  blob_sha: d24abf6fa7883ad254f2b7565647bd593b7f7b82
+  blob_sha: f7c6d8a464987cc591a58deb0d4c1ea15c4ba615
   retrieved: true
 - type: source_file
   path: botocore/args.py
@@ -99,7 +95,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: botocore/auth.py
-  blob_sha: d54d81838530e69268e37de46897959280f1c5f0
+  blob_sha: 030b8e5e8ad1a1f3cf67d700838ff3de41f49976
   retrieved: true
 - type: source_file
   path: botocore/awsrequest.py

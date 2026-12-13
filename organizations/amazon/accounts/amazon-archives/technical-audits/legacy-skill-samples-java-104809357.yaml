@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-13T15:22:51+00:00'
+evidence_fingerprint: 51ab448e3ece12620ebb770f3056dd2868ec9057caca3dc9579995d86aefe891
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/legacy-skill-samples-java
+  repository_id: 104809357
+  url: https://github.com/amazon-archives/legacy-skill-samples-java
+  description: These samples utilize a version of the Alexa Skills Kit SDK that is no longer supported. Please visit
+    https://github.com/alexa/alexa-skills-kit-sdk-for-java
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-30T20:28:41Z'
+  stars: 95
+  readme_url: https://github.com/amazon-archives/legacy-skill-samples-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 489aa5bfc4b51fdc09456a71bf27ed65c422ad40
+  manifest_paths:
+  - address/build.gradle
+  - address/pom.xml
+  - displaytutorial/build.gradle
+  - displaytutorial/pom.xml
+  - helloworld/build.gradle
+  - helloworld/pom.xml
+  source_files_inspected:
+  - address/src/com/amazon/asksdk/address/Address.java
+  - address/src/com/amazon/asksdk/address/AlexaDeviceAddressClient.java
+  - address/src/com/amazon/asksdk/address/DeviceAddressSpeechlet.java
+  - address/src/com/amazon/asksdk/address/DeviceAddressSpeechletRequestStreamHandler.java
+  repository_tree:
+    status: captured
+    sha: 1a85a7cf2e04ce242eafc8fe6529502289cf418e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The documentation for the Alexa Skills Kit is available on the Amazon Apps and Services Developer Portal.
+  why_used: These samples utilize a version of the Alexa Skills Kit SDK that is no longer supported. Please visit
+    https://github.com/alexa/alexa-skills-kit-sdk-for-java
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - address
+    - alexa-skills-kit
+    - aws-java-sdk-dynamodb
+    - aws-lambda-java-core
+    - aws-lambda-java-log4j
+    - commons-lang3
+    - displaytutorial
+    - exec-maven-plugin
+    - helloworld
+    - jetty-server
+    - jetty-servlet
+    - log4j
+    - maven-compiler-plugin
+    - org.apache.commons.io
+    - slf4j-api
+    - slf4j-log4j12
+    build_and_package_tools:
+    - Gradle build file
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: address/src/com/amazon/asksdk/address/Address.java,
+    address/src/com/amazon/asksdk/address/AlexaDeviceAddressClient.java, address/src/com/amazon/asksdk/address/DeviceAddressSpeechlet.java,
+    address/src/com/amazon/asksdk/address/DeviceAddressSpeechletRequestStreamHandler.java'
+  setup_and_usage:
+  - 'Usage: Navigate to the README.md in each sub directory in the samples folder and follow the instructions for
+    getting the sample up and running.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/legacy-skill-samples-java/blob/master/README.md
+  path: README.md
+  blob_sha: 489aa5bfc4b51fdc09456a71bf27ed65c422ad40
+  retrieved: true
+- type: manifest
+  path: address/build.gradle
+  blob_sha: 0ec608d925461cfc6170e630c09f417e62e31013
+  retrieved: true
+- type: manifest
+  path: address/pom.xml
+  blob_sha: 1d74908d3791ea020792988813633001ce84a9ed
+  retrieved: true
+- type: manifest
+  path: displaytutorial/build.gradle
+  blob_sha: 0ec608d925461cfc6170e630c09f417e62e31013
+  retrieved: true
+- type: manifest
+  path: displaytutorial/pom.xml
+  blob_sha: 5334e90a2d929e0cfa1c924d9d24ec9abaf206e1
+  retrieved: true
+- type: manifest
+  path: helloworld/build.gradle
+  blob_sha: 0ec608d925461cfc6170e630c09f417e62e31013
+  retrieved: true
+- type: manifest
+  path: helloworld/pom.xml
+  blob_sha: ed7830c79ae367b55ae3604ae4d15714b597460a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 446719
+- type: Git tree
+  status: captured
+  sha: 1a85a7cf2e04ce242eafc8fe6529502289cf418e
+  truncated: false
+- type: source_file
+  path: address/src/com/amazon/asksdk/address/Address.java
+  blob_sha: c079920eab7070f9e20d8a1984016a6e5543ed9b
+  retrieved: true
+- type: source_file
+  path: address/src/com/amazon/asksdk/address/AlexaDeviceAddressClient.java
+  blob_sha: 4002a039e15d3d9906724420edae7331746eb8e9
+  retrieved: true
+- type: source_file
+  path: address/src/com/amazon/asksdk/address/DeviceAddressSpeechlet.java
+  blob_sha: 55afe00075e0971c9919bde2ed0e6deca33fe8a4
+  retrieved: true
+- type: source_file
+  path: address/src/com/amazon/asksdk/address/DeviceAddressSpeechletRequestStreamHandler.java
+  blob_sha: 76959f5077084fd352b9ccb72dd625d45baa7c6b
+  retrieved: true

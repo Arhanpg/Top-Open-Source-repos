@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-25T08:07:18+00:00'
-evidence_fingerprint: ae82a4260735eec7e95947bab3d507d4f4c73fc1bde7e0fcde1dd279224164f0
+generated_at: '2026-12-13T15:04:47+00:00'
+evidence_fingerprint: 8dfb42040c57a92e9c58ba3da1e1bef871dd1f04c915ae7b1c5ae1934807a42a
 repository_metadata:
   company: Baidu
   account: ApolloAuto
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-04-16T12:24:54Z'
-  stars: 26914
+  pushed_at: '2026-12-11T06:33:00Z'
+  stars: 26945
   readme_url: https://github.com/ApolloAuto/apollo/blob/master/README.md
   readme_path: README.md
-  readme_sha: 7bbca0f4b25ff6da9f814ddf468cc8311c278201
+  readme_sha: cee810e01f7401ed8d308f72f357ac6cfa0ff049
   manifest_paths:
   - cyber/doxy-docs/Makefile
   - third_party/tf2/CMakeLists.txt
@@ -33,58 +33,15 @@ repository_metadata:
   - modules/dreamview/frontend/src/components/DataCollectionMonitor/index.js
   repository_tree:
     status: captured
-    sha: 17645a4bd81a91cc9fd0031bf00abe86af427249
+    sha: 52229de8650cc2be6e6791145b577202495d371d
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: "Apollo is an open autonomous-driving platform intended to accelerate autonomous-vehicle development, testing and deployment."
-  why_used: "Provides an integrated autonomous-driving software platform and development workflow for configuring, building and testing supported vehicle capabilities."
-  core_features:
-  - name: "Perception and environment awareness"
-    description: "Release documentation describes LiDAR/camera perception, 360-degree visibility and obstacle detection."
-    evidence:
-    - "Upstream README: https://github.com/ApolloAuto/apollo/blob/master/README.md"
-  - name: "Localization and mapping"
-    description: "Version notes identify positioning and mapping capabilities."
-    evidence:
-    - "Upstream README: https://github.com/ApolloAuto/apollo/blob/master/README.md"
-  - name: "Prediction and planning"
-    description: "Documents prediction models and scenario-based planning for road scenarios."
-    evidence:
-    - "Upstream README: https://github.com/ApolloAuto/apollo/blob/master/README.md"
-  - name: "Vehicle control and driving behaviours"
-    description: "Release examples include waypoint following, lane cruising, collision avoidance, lane changes and traffic-light handling."
-    evidence:
-    - "Upstream README: https://github.com/ApolloAuto/apollo/blob/master/README.md"
-  - name: "Developer workflow and data tooling"
-    description: "Later release notes identify Apollo Studio, Data Pipeline and simulation evaluation."
-    evidence:
-    - "Upstream README: https://github.com/ApolloAuto/apollo/blob/master/README.md"
+  purpose: We choose to go to the moon in this decade and do the other things,
+  why_used: An open autonomous driving platform
+  core_features: []
   technology_stack:
-    languages:
-    - C++
-    - TypeScript
-    - Python
-    - Starlark
-    - Shell
-    - JavaScript
-    - C
-    - Cuda
-    - Smarty
-    - MDX
-    - SCSS
-    - Less
-    - Dockerfile
-    - HTML
-    - Go Template
-    - GLSL
-    - Makefile
-    - CMake
-    - Assembly
-    - CSS
-    - Handlebars
-    - Batchfile
-    - Vim Script
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@ant-design/icons'
@@ -188,9 +145,8 @@ analysis:
     - worker-loader
     - yaml-loader
     build_and_package_tools:
-    - "Bazel"
-    - "CMake"
-    - "npm"
+    - CMake configuration
+    - npm-compatible manifest
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -210,14 +166,14 @@ analysis:
   - 'Quick Starts:: - Apollo 5.5 QuickStart Guide'
   limitations: []
   unknowns:
-  - Feature summaries were added from the upstream README; selected source files were not exhaustively reviewed and execution was not tested.
+  - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
 evidence_sources:
 - type: README
   url: https://github.com/ApolloAuto/apollo/blob/master/README.md
   path: README.md
-  blob_sha: 7bbca0f4b25ff6da9f814ddf468cc8311c278201
+  blob_sha: cee810e01f7401ed8d308f72f357ac6cfa0ff049
   retrieved: true
 - type: manifest
   path: cyber/doxy-docs/Makefile
@@ -244,33 +200,10 @@ evidence_sources:
   blob_sha: 656aa0289048e174dffb992640dfb158c00b220f
   retrieved: true
 - type: GitHub Languages API
-  values:
-    C++: 23742730
-    TypeScript: 1868081
-    Python: 1753035
-    Starlark: 1036560
-    Shell: 843687
-    JavaScript: 682472
-    C: 477855
-    Cuda: 428028
-    Smarty: 65708
-    MDX: 62888
-    SCSS: 60260
-    Less: 25119
-    Dockerfile: 16519
-    HTML: 11752
-    Go Template: 11691
-    GLSL: 7000
-    Makefile: 6626
-    CMake: 3327
-    Assembly: 1922
-    CSS: 1748
-    Handlebars: 991
-    Batchfile: 791
-    Vim Script: 161
+  values: {}
 - type: Git tree
   status: captured
-  sha: 17645a4bd81a91cc9fd0031bf00abe86af427249
+  sha: 52229de8650cc2be6e6791145b577202495d371d
   truncated: false
 - type: source_file
   path: modules/dreamview/frontend/src/app.js

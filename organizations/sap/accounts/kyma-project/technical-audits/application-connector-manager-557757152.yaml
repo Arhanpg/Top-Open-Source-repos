@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T14:50:53+00:00'
-evidence_fingerprint: 928ae88224099bbc7a57007554f63e10ffc160c718b37212120663d19b863aae
+generated_at: '2026-12-13T15:14:19+00:00'
+evidence_fingerprint: b9829a8623573f781e2d956fc0d3248716826cb5bc802f96d5429a5435a87cc4
 repository_metadata:
   company: SAP
   account: kyma-project
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T16:18:14Z'
+  pushed_at: '2026-12-12T00:37:19Z'
   stars: 0
   readme_url: https://github.com/kyma-project/application-connector-manager/blob/main/README.md
   readme_path: README.md
-  readme_sha: add96a12283452cb47b519f05e1052de8b430805
+  readme_sha: f21a4e301396cc78ae95943ecc5ce107f26c6136
   manifest_paths:
   - Dockerfile
   - go.mod
@@ -33,22 +33,15 @@ repository_metadata:
   - components/central-application-connectivity-validator/cmd/centralapplicationconnectivityvalidator/options.go
   repository_tree:
     status: captured
-    sha: 45cd18c33b10e1558fe3d9bb16d3ca3ba8956ba8
+    sha: f5652ddad9f77c614d5a6c116166e1187af4b0dd
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: 'This repository contains the following projects:'
-  why_used: 'This repository contains the following projects:'
+  purpose: -->
+  why_used: -->
   core_features: []
   technology_stack:
-    languages:
-    - Go
-    - Makefile
-    - Shell
-    - Dockerfile
-    - JavaScript
-    - Go Template
-    - Mustache
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - github.com/99designs/gqlgen
@@ -180,7 +173,7 @@ evidence_sources:
 - type: README
   url: https://github.com/kyma-project/application-connector-manager/blob/main/README.md
   path: README.md
-  blob_sha: add96a12283452cb47b519f05e1052de8b430805
+  blob_sha: f21a4e301396cc78ae95943ecc5ce107f26c6136
   retrieved: true
 - type: manifest
   path: Dockerfile
@@ -188,7 +181,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: a3059102a7e45d9946cc3d2c48d7a79e6c192308
+  blob_sha: 058f5550d4934decb0dbdc1408742c5fef6ac3fd
   retrieved: true
 - type: manifest
   path: Makefile
@@ -207,17 +200,10 @@ evidence_sources:
   blob_sha: e7e226269a306a428158726dbd655c92d6712314
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Go: 1003410
-    Makefile: 32871
-    Shell: 11886
-    Dockerfile: 4819
-    JavaScript: 2900
-    Go Template: 1410
-    Mustache: 591
+  values: {}
 - type: Git tree
   status: captured
-  sha: 45cd18c33b10e1558fe3d9bb16d3ca3ba8956ba8
+  sha: f5652ddad9f77c614d5a6c116166e1187af4b0dd
   truncated: false
 - type: source_file
   path: components/compass-runtime-agent/cmd/main.go

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:17:56+00:00
+- Generated: 2026-12-13T15:00:53+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: JavaScript, TypeScript, Python, HTML, PowerShell, CSS, HCL, Batchfile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @ai-sdk/anthropic, @ai-sdk/google, @ai-sdk/openai, @ai-sdk/react, @anthropic-ai/sdk, @clack/prompts, @google/generative-ai, @modelcontextprotocol/sdk, @playwright/test, @tailwindcss/postcss, @types/node, @types/react, @types/react-dom, ai, better-auth, clsx, concurrently, eslint, eslint-config-next, eslint-config-prettier, eslint-plugin-prettier, google-auth-library, lucide-react, next, prettier, prettier-plugin-tailwindcss, react, react-dom, react-markdown, remark-breaks, remark-gfm, server-only, swr, tailwind-merge, tailwindcss, tsx, typescript, vitest, zod
 - Build/package tools: npm-compatible manifest
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: mcp-examples/pocket-cep/package.json
 - Sampled source files: mcp-examples/pocket-cep/src/__tests__/e2e/chat-flow.spec.ts, mcp-examples/pocket-cep/src/__tests__/e2e/dashboard.spec.ts, mcp-examples/pocket-cep/src/__tests__/e2e/landing.spec.ts, mcp-examples/pocket-cep/src/__tests__/e2e/scroll.spec.ts
 - Git tree state: captured
-- Evidence fingerprint: fe65acf1e7a6e3f5bd2d3f25d03bd0c33172fd63e86750bee5df62af3ebe0f70
+- Evidence fingerprint: 02f1f6d34772739cc8576504169c23b1abcbf07986493817b55207cf9d382a44
 
 ## Unverified / unknown
 

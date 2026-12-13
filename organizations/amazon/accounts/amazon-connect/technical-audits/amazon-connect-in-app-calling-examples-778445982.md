@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T22:38:21+00:00
+- Generated: 2026-12-13T15:22:59+00:00
 
 ## Project purpose
 
@@ -22,9 +22,9 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Swift, JavaScript, Kotlin, TypeScript, Shell, CSS, HTML, Ruby
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @aws-sdk/client-connect, @aws-sdk/client-connectparticipant, @aws-sdk/client-dynamodb, @aws-sdk/lib-dynamodb, @types/aws-lambda, @types/node, amazon-chime-sdk-js, amazon-connect-streams, aws-cdk, aws-cdk-lib, concurrently, constructs, cors, dotenv, esbuild, esbuild-plugins-node-modules-polyfill, express, nodemon, source-map-support, ts-node, typescript, uuid
+- Dependency names: @aws-sdk/client-connect, @aws-sdk/client-connectparticipant, @aws-sdk/client-dynamodb, @aws-sdk/lib-dynamodb, @playwright/test, @types/node, amazon-chime-sdk-js, amazon-connect-streams, aws-cdk, aws-cdk-lib, concurrently, constructs, cors, dotenv, esbuild, esbuild-plugins-node-modules-polyfill, express, nodemon, source-map-support, ts-node, typescript, uuid
 - Build/package tools: Gradle build file, npm-compatible manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -47,10 +47,10 @@ No explicit limitations extracted; this does not mean none exist.
 
 - README: https://github.com/amazon-connect/amazon-connect-in-app-calling-examples/blob/main/README.md
 - README SHA: 9770d2abfaa3185bc86892a6796824a94791af2a
-- Manifests: Android/AmazonConnectInAppCallingAndroidSample/build.gradle, Backend/AmazonConnectNetraApiSample/package.json, Web/amazon-connect-ccp-web-calling-example/package.json, Web/amazon-connect-multi-user-web-calling-sample/package.json, Android/AmazonConnectInAppCallingAndroidSample/app/build.gradle, Backend/AmazonConnectNetraApiSample/lambda/package.json
+- Manifests: integration/package.json, Android/AmazonConnectInAppCallingAndroidSample/build.gradle, Backend/AmazonConnectNetraApiSample/package.json, Web/amazon-connect-ccp-web-calling-example/package.json, Web/amazon-connect-multi-user-web-calling-sample/package.json, Android/AmazonConnectInAppCallingAndroidSample/app/build.gradle
 - Sampled source files: Web/amazon-connect-multi-user-web-calling-sample/server/index.js, Web/amazon-connect-multi-user-web-calling-sample/client/index.js, Android/AmazonConnectInAppCallingAndroidSample/app/src/main/java/com/amazonaws/services/connect/inappcalling/sample/CallConfiguration.kt, Android/AmazonConnectInAppCallingAndroidSample/app/src/main/java/com/amazonaws/services/connect/inappcalling/sample/common/Extensions.kt
 - Git tree state: captured
-- Evidence fingerprint: aa589390c9f431004b434c839f72e19b09f7e00643f4c1556f370e50f55be645
+- Evidence fingerprint: 3a8988c8350bc29f5e5fa7598b96b2de4f4a45e55556e0a3ac72a945fcb07cb7
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T03:58:28+00:00
+- Generated: 2026-12-13T15:13:15+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ Offline optimization of your disaggregated Dynamo graph
 
 ## Technology stack
 
-- Languages: Python, Rust, Shell, Jinja, Jupyter Notebook, HTML, Dockerfile, JavaScript
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aiconfigurator-core, bincode, bokeh, jinja2, log, matplotlib, munch, numpy, nvidia-ml-py, packaging, pandas, parquet, pep440_rs, plotext, plotly, prettytable, pyarrow, pydantic, pyo3, pyyaml, quick_cache, scipy, serde, serde_json, serde_yaml, sha2, tempfile, thiserror, tqdm
 - Build/package tools: Cargo manifest, Docker build configuration, Python project manifest
@@ -86,7 +86,7 @@ No setup information established.
 - Manifests: Cargo.toml, pyproject.toml, aic-core/pyproject.toml, docker/Dockerfile, aic-core/rust/aiconfigurator-core/Cargo.toml, aic-core/rust/tests/public-api/Cargo.toml
 - Sampled source files: aic-core/rust/aiconfigurator-core/src/common/mod.rs, aic-core/rust/aiconfigurator-core/src/engine/mod.rs, aic-core/rust/aiconfigurator-core/src/fpm/mod.rs, aic-core/rust/aiconfigurator-core/src/lib.rs
 - Git tree state: captured
-- Evidence fingerprint: e6c99bc713410a6eea5959d8b9ddd282fb8cce15e60dd57d4536cf3a4e0ed525
+- Evidence fingerprint: 08f4bfd6482e0196dd551528326515598c38008f45ce8165db1c32e5f5203a0e
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T08:24:36+00:00
+- Generated: 2026-12-13T15:26:06+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C#, ASP.NET, HTML, Visual Basic .NET, JavaScript, Batchfile, CSS, TSQL, PowerShell, Dockerfile, Smalltalk
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Docker build configuration
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: aspnet/mvc/overview/deployment/docker-aspnetmvc/samples/MVCRandomAnswerGenerator/Dockerfile, aspnet/mvc/overview/deployment/docker-aspnetmvc/samples/MVCRandomAnswerGenerator/aspnet/Dockerfile
 - Sampled source files: aspnet/web-api/overview/advanced/calling-a-web-api-from-a-net-client/sample/server/ProductsApp/App_Start/WebApiConfig.cs, aspnet/web-api/overview/advanced/calling-a-web-api-from-a-net-client/sample/server/ProductsApp/Controllers/ProductsController.cs, aspnet/web-api/overview/advanced/calling-a-web-api-from-a-net-client/sample/server/ProductsApp/Global.asax.cs, aspnet/web-api/overview/advanced/calling-a-web-api-from-a-net-client/sample/server/ProductsApp/Models/IProductRepository.cs
 - Git tree state: captured
-- Evidence fingerprint: acef4f55709cc08cc16516953e2e3a0edeb0ade8c9c8c074004535855f2c2609
+- Evidence fingerprint: e541a6764846bded12219dfeec1228875655aafd4f471055b8fbac59567e0d56
 
 ## Unverified / unknown
 

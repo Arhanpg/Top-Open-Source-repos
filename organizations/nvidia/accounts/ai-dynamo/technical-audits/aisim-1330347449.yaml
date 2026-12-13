@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T14:49:49+00:00'
-evidence_fingerprint: bacc78feb0930cd58978fe7550ff82bfea9df91f9b2e438413ce9d8910945c94
+generated_at: '2026-12-13T15:26:27+00:00'
+evidence_fingerprint: 75743197d30d743384127f542d3c6a497fd6994893b81eaa93f6577e09ad7c14
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
@@ -15,11 +15,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-06T00:25:28Z'
-  stars: 155
+  pushed_at: '2026-12-13T08:08:00Z'
+  stars: 169
   readme_url: https://github.com/ai-dynamo/aisim/blob/main/README.md
   readme_path: README.md
-  readme_sha: c2b398d853543b7c75a9c81f2e5746a322c2a158
+  readme_sha: b038283af24e436af1b72eef8d6f313a229ca7d5
   manifest_paths:
   - Cargo.toml
   - scripts/pyproject.toml
@@ -29,12 +29,12 @@ repository_metadata:
   - scripts/ci/requirements.txt
   source_files_inspected:
   - .agents/skills/aisim-dev-replay-parity/scripts/replay-parity-runner/src/main.rs
+  - crates/core/src/colocation/mod.rs
   - crates/core/src/engine/cache/mod.rs
   - crates/core/src/engine/common/mod.rs
-  - crates/core/src/engine/generalized/mod.rs
   repository_tree:
     status: captured
-    sha: c0860718150c4236cb882dd4868b77a868454608
+    sha: 1d6a309317dda01d2e2039937db829aa87819d4b
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -44,17 +44,7 @@ analysis:
     bringing up a GPU serving cluster
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - Rust
-    - JavaScript
-    - HTML
-    - Shell
-    - Jinja
-    - CSS
-    - Jupyter Notebook
-    - Standard ML
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - anyhow
@@ -141,17 +131,21 @@ analysis:
     infrastructure: []
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .agents/skills/aisim-dev-replay-parity/scripts/replay-parity-runner/src/main.rs,
-    crates/core/src/engine/cache/mod.rs, crates/core/src/engine/common/mod.rs, crates/core/src/engine/generalized/mod.rs'
+    crates/core/src/colocation/mod.rs, crates/core/src/engine/cache/mod.rs, crates/core/src/engine/common/mod.rs'
   setup_and_usage: []
   limitations:
-  - 'AIConfigurator compatibility CLI: The aisim wheel preserves the established aiconfigurator command for'
-  - 'AIConfigurator compatibility CLI: workflows that have not yet moved to the unified CLI. AISim 0.13.0 keeps'
-  - 'AIConfigurator compatibility CLI: this compatibility surface, while new prediction and search integrations'
-  - 'AIConfigurator compatibility CLI: should start with aisim predict and aisim recommend.'
-  - 'AIConfigurator compatibility CLI: Support queries default to the backend''s current version slot. The example'
-  - 'AIConfigurator compatibility CLI: below currently reports NO for both modes because that slot lacks certification'
-  - 'AIConfigurator compatibility CLI: for this model; generating a starting configuration does not certify support.'
-  - 'AIConfigurator compatibility CLI: The displayed result and the expected output in scripts/readme/readme_commands.json'
+  - 'Release artifacts and compatibility: Starting with 0.12.0, this repository owns the complete AIConfigurator
+    product'
+  - 'Release artifacts and compatibility: surface—not only its native core. The application, CLI, generator, SDK,'
+  - 'Release artifacts and compatibility: Collector, tests, documentation, and development tooling live under'
+  - 'Release artifacts and compatibility: This repository produces exactly two release artifacts:'
+  - 'Release artifacts and compatibility: 1. aisim Python wheel — the application, console commands,'
+  - 'Release artifacts and compatibility: estimator SDK, model/performance data, Replay, Sweeper, and unified native'
+  - 'Release artifacts and compatibility: 2. aisim-core Rust crate — the native estimator and simulation core for'
+  - 'Release artifacts and compatibility: It does **not** publish an aiconfigurator or aiconfigurator-core wheel,
+    a Python core distribution, or an aiconfigurator-core crate. The aisim wheel owns the canonical aisim application
+    and aisim_core estimator packages, including aisim._runtime. The wheel installs no aiconfigurator executable;
+    see Python source migration for removed imports.'
   unknowns:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
@@ -160,11 +154,11 @@ evidence_sources:
 - type: README
   url: https://github.com/ai-dynamo/aisim/blob/main/README.md
   path: README.md
-  blob_sha: c2b398d853543b7c75a9c81f2e5746a322c2a158
+  blob_sha: b038283af24e436af1b72eef8d6f313a229ca7d5
   retrieved: true
 - type: manifest
   path: Cargo.toml
-  blob_sha: 08176a27ec9257c0eba3ca30ff137ec774e6a49d
+  blob_sha: 1bfb1b2a2c2bea849933b65261123be612b406f1
   retrieved: true
 - type: manifest
   path: scripts/pyproject.toml
@@ -180,31 +174,25 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: python/aisim/pyproject.toml
-  blob_sha: f4db2cac8539ef521af0ed88d6640e9b016aa0a7
+  blob_sha: 842defabe6bf98f2102f12c18a11fadca3e1c02d
   retrieved: true
 - type: manifest
   path: scripts/ci/requirements.txt
   blob_sha: d802b9e29e9d0caad0fdc288469def3ec07b0459
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 35097306
-    Rust: 14692524
-    JavaScript: 394940
-    HTML: 366215
-    Shell: 274475
-    Jinja: 190910
-    CSS: 71510
-    Jupyter Notebook: 60066
-    Standard ML: 12122
-    Dockerfile: 7075
+  values: {}
 - type: Git tree
   status: captured
-  sha: c0860718150c4236cb882dd4868b77a868454608
+  sha: 1d6a309317dda01d2e2039937db829aa87819d4b
   truncated: false
 - type: source_file
   path: .agents/skills/aisim-dev-replay-parity/scripts/replay-parity-runner/src/main.rs
   blob_sha: 8e59efd6e8c896908b34743b2f062e5ef7e89c29
+  retrieved: true
+- type: source_file
+  path: crates/core/src/colocation/mod.rs
+  blob_sha: ac43a580da90687d597daad6da7caf6729d75eaf
   retrieved: true
 - type: source_file
   path: crates/core/src/engine/cache/mod.rs
@@ -213,8 +201,4 @@ evidence_sources:
 - type: source_file
   path: crates/core/src/engine/common/mod.rs
   blob_sha: 19e097b56727d6a296be2ea8ffe86461109b1966
-  retrieved: true
-- type: source_file
-  path: crates/core/src/engine/generalized/mod.rs
-  blob_sha: 6cfacccf4ea40d8072bbce3b39eb616fa5959246
   retrieved: true

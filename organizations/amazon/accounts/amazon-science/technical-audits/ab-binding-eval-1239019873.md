@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:53:07+00:00
+- Generated: 2026-12-13T15:16:19+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, Jupyter Notebook
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: PyYAML, biopython, boto3, ipykernel, joblib, jupyter, matplotlib, numpy, pandas, pytorch-lightning, scipy, statsmodels, torch, tqdm, transformers, trueskill
 - Build/package tools: pip requirements file
@@ -52,7 +52,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt
 - Sampled source files: data/sample_alphabind_pairs.py, evaluation_src/graphinity_ft/dataset_alphabind_sample.py, evaluation_src/graphinity_ft/egnn.py, evaluation_src/graphinity_ft/egnn_model_alphabind.py
 - Git tree state: captured
-- Evidence fingerprint: 059f70bf49bc9f30096fb68d29f9b5c9df16e5eee567508cbb7e3831677502cc
+- Evidence fingerprint: 5f7503d217e1b32f7491f24db06d5c11bb429d5b36ba44053a0f3177437e5bc8
 
 ## Unverified / unknown
 

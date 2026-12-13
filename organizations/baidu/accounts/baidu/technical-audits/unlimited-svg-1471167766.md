@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T14:49:00+00:00
+- Generated: 2026-12-13T15:04:52+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/baidu/Unlimited-SVG/blob/main/README.md
-- README SHA: 774b31de7a602da8b8e908ce0509302de4828daa
+- README SHA: 5090eeba7eb09c90e9d1e8cc55c36b6b2a1a0360
 - Manifests: none
 - Sampled source files: infer_hf.py, infer_vllm.py
 - Git tree state: captured
-- Evidence fingerprint: 09ba8f8340c808473f3c040a0eeeeff8c4bdf3cfe4cc12d8f94d54d06517a314
+- Evidence fingerprint: 8d3fed738d56ebd75b978423deab4e80a9daf9fe91146a499f954e6807fd4e2f
 
 ## Unverified / unknown
 

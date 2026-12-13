@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T02:02:06+00:00'
-evidence_fingerprint: 576ca6098909573ac3450441bd5fff2dcfa44260f95527a9d438719f2f0af351
+generated_at: '2026-12-13T15:05:49+00:00'
+evidence_fingerprint: 6c58a682b684595dec3944a6e6d4dd9039c963ae974abb404bc089617f6de9b8
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -16,11 +16,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-02T06:43:50Z'
+  pushed_at: '2026-12-10T09:21:23Z'
   stars: 71
   readme_url: https://github.com/NVIDIA/ACCV-Lab/blob/main/README.md
   readme_path: README.md
-  readme_sha: 99cda184b2509d2408766e6dd55510a6c5efce09
+  readme_sha: a07269bc185e226a61886a51a8bf5de6f5f204de
   manifest_paths:
   - pyproject.toml
   - build_config/pyproject.toml
@@ -35,7 +35,7 @@ repository_metadata:
   - demos/streampetr/projects/mmdet3d_plugin/core/apis/mmdet_train.py
   repository_tree:
     status: captured
-    sha: fb3c306468655c493ec662b49cc8bbc09b79b2c4
+    sha: 49105691b0cf7fd07c2aab5270ab2bc0ea5b97f4
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -47,14 +47,7 @@ analysis:
     for a specific aspect/task in this domain.
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - C++
-    - C
-    - Cuda
-    - Shell
-    - CMake
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - PyYAML
@@ -94,7 +87,7 @@ evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/ACCV-Lab/blob/main/README.md
   path: README.md
-  blob_sha: 99cda184b2509d2408766e6dd55510a6c5efce09
+  blob_sha: a07269bc185e226a61886a51a8bf5de6f5f204de
   retrieved: true
 - type: manifest
   path: pyproject.toml
@@ -121,17 +114,10 @@ evidence_sources:
   blob_sha: 4189a91617c376e05a968fac96bf5e6936e1f9b5
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 2549031
-    C++: 924025
-    C: 400512
-    Cuda: 188628
-    Shell: 47124
-    CMake: 40114
-    Dockerfile: 4336
+  values: {}
 - type: Git tree
   status: captured
-  sha: fb3c306468655c493ec662b49cc8bbc09b79b2c4
+  sha: 49105691b0cf7fd07c2aab5270ab2bc0ea5b97f4
   truncated: false
 - type: source_file
   path: demos/streampetr/projects/mmdet3d_plugin/core/adjusted_impl/iter_based_runner_with_time.py
