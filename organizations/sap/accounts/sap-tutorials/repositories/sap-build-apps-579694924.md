@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:31:59+00:00
+- Captured: 2026-12-14T07:00:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 32
+- Stars at capture: 33
 - Forks at capture: 21
-- Last updated: 2026-11-01T15:35:34Z
-- Last pushed: 2026-12-01T20:29:33Z
+- Last updated: 2026-12-09T15:03:05Z
+- Last pushed: 2026-12-09T18:08:28Z
 - Topics: apps, build, sap
 
 ## Required manual review

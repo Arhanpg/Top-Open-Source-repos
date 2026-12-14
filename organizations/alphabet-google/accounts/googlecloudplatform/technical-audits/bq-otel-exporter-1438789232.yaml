@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:01:09+00:00'
-evidence_fingerprint: 0e1df016e26d60688083b599cd9900b85b597f0c8a52c9203a09c1f31de3377e
+generated_at: '2026-12-14T09:10:52+00:00'
+evidence_fingerprint: ad89dadbc3c03c02cb04bb977aaee4f31e6b13b28db51fd9a0b8b92072f5c474
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -19,7 +19,7 @@ repository_metadata:
   stars: 2
   readme_url: https://github.com/GoogleCloudPlatform/BQ-OTEL-Exporter/blob/main/README.md
   readme_path: README.md
-  readme_sha: 4c5559c8af22d07d0c76c91b31f4d4c498ee9b12
+  readme_sha: e3acdcce579d28ad6dc0bae36afb0d04a7767273
   manifest_paths:
   - go.mod
   - Makefile
@@ -31,7 +31,7 @@ repository_metadata:
   - cmd/bq-quarantine-replay/main.go
   repository_tree:
     status: captured
-    sha: d7eab31efb6eb7bf34d882598659ae6cbbbdbce8
+    sha: 1b707cddcad8e1c8636974832799ec4b74f8ea19
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -40,7 +40,14 @@ analysis:
     and metrics at scale via the Storage Write API.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Go
+    - HCL
+    - Shell
+    - Python
+    - Go Template
+    - Makefile
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - cloud.google.com/go
@@ -187,7 +194,7 @@ evidence_sources:
 - type: README
   url: https://github.com/GoogleCloudPlatform/BQ-OTEL-Exporter/blob/main/README.md
   path: README.md
-  blob_sha: 4c5559c8af22d07d0c76c91b31f4d4c498ee9b12
+  blob_sha: e3acdcce579d28ad6dc0bae36afb0d04a7767273
   retrieved: true
 - type: manifest
   path: go.mod
@@ -202,18 +209,25 @@ evidence_sources:
   blob_sha: bfe0e1edd425962650041e7514916bc71811cc88
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 17146882
+    HCL: 229799
+    Shell: 173918
+    Python: 14917
+    Go Template: 10009
+    Makefile: 8188
+    Dockerfile: 1884
 - type: Git tree
   status: captured
-  sha: d7eab31efb6eb7bf34d882598659ae6cbbbdbce8
+  sha: 1b707cddcad8e1c8636974832799ec4b74f8ea19
   truncated: false
 - type: source_file
   path: cmd/bq-otel-backfill/main.go
-  blob_sha: 7f21168be1076b11237882b05eaaddd1010d945a
+  blob_sha: 258219713c2a549f7853f71b1ad25dcbdc1fcf10
   retrieved: true
 - type: source_file
   path: cmd/bq-otel-testbench/main.go
-  blob_sha: dcb6f19c75342bd0ff7ec9bd917ca8dd39a8bb59
+  blob_sha: 1ef12c70278319a7c8d8bcb4a00464e0439555d0
   retrieved: true
 - type: source_file
   path: cmd/bq-otel-validate/main.go
@@ -221,5 +235,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: cmd/bq-quarantine-replay/main.go
-  blob_sha: a20817fa59a35c614a52d7946638f70acf4ae563
+  blob_sha: fd7fd39daf42e047a93cc3bf91b2b0cedeb20794
   retrieved: true

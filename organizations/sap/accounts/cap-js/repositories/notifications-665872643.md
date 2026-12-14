@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-js/notifications/blob/main/README.md)
 - README blob SHA: 5e901732b518537455702ad0f51f5013b1c88c37
+- README bytes captured: 28726
+- README truncated at capture limit: False
 - Repository ID: 665872643
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:41:20+00:00
+- Captured: 2026-12-14T07:26:16+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The `@cap-js/notifications` package is a CDS plugin that provides support for publishing business notifications in SAP Build Work Zone. - Setup - Getting Started - Running the Sample - Define Notification Types - Send Notifications - Entity Notifications - API Reference - Test-drive Locally - Run in Production - Advanced Usage - Custom Notification Types Path - Custom Notification Type Prefix - Custom Destination Name - Authentication Identifier - Default Channels - Outbox Behavior - Disabling the Plugin - Low-level Notifications API - Contributing - Code of Conduct - Licensing **Requirements:** Node.js >= 20, `@sap/cds` >= 8. To enable notifications,
+> After installing the plugin,
 
 ### README headings
 
@@ -60,6 +62,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Simple Notification
 - Named Notification Type
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Getting Started
+
+> After installing the plugin,
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -89,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 21
 - Forks at capture: 8
 - Last updated: 2026-10-29T12:43:06Z
-- Last pushed: 2026-10-29T12:46:05Z
+- Last pushed: 2026-12-11T10:21:25Z
 - Topics: alert-notifications, cap, cds, nodejs, notifications, plugin, sap-btp, sap-cap
 
 ## Required manual review

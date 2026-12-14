@@ -6,8 +6,8 @@
 - Repository: [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Tencent/BrowserSkill/blob/main/README.md)
-- README blob SHA: 0f1f30c9c185b99b1a2f1aa753ad3f1d1424acf9
-- README bytes captured: 38134
+- README blob SHA: 7b03cc2a332ab088afcc3ab8cfe8b45140c7817d
+- README bytes captured: 38239
 - README truncated at capture limit: False
 - Repository ID: 1276665883
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:15:44+00:00
+- Captured: 2026-12-14T05:49:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,12 +70,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 8,538,570 |
-| Rust | 4,777,650 |
-| JavaScript | 512,820 |
-| HTML | 291,555 |
-| Python | 223,551 |
-| PowerShell | 42,990 |
+| TypeScript | 9,398,904 |
+| Rust | 5,295,560 |
+| JavaScript | 652,846 |
+| HTML | 292,691 |
+| Python | 258,066 |
+| PowerShell | 46,620 |
 | CSS | 12,207 |
 | Shell | 6,059 |
 
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - Cargo.toml (capture: captured)
 - package.json (capture: captured) — dependency clues: @biomejs/biome, ajv, esbuild, json-schema-to-typescript, stylelint, stylelint-config-standard
-- apps/extension/package.json (capture: captured) — dependency clues: @browser-skill/i18n, @browser-skill/ui, @browser-skill/vom, @dnd-kit/core, @dnd-kit/sortable, @remixicon/react, @tailwindcss/vite, @testing-library/dom, @testing-library/react, @testing-library/user-event, @types/chrome, @types/node, @types/react, @types/react-dom, @types/ws, @vitejs/plugin-react, @wxt-dev/module-react, esbuild, fake-indexeddb, happy-dom
+- apps/extension/package.json (capture: captured) — dependency clues: @browser-skill/i18n, @browser-skill/ui, @browser-skill/vom, @dnd-kit/core, @dnd-kit/sortable, @remixicon/react, @tailwindcss/vite, @testing-library/dom, @testing-library/react, @testing-library/user-event, @types/chrome, @types/node, @types/react, @types/react-dom, @types/ws, @vitejs/plugin-react, @wxt-dev/module-react, dom-accessibility-api, esbuild, fake-indexeddb
 - crates/bsk-cli/Cargo.toml (capture: captured) — dependency clues: anyhow, base64, bsk-protocol, bytes, clap, console, csv, dialoguer, dirs, flate2, fs2, futures-util, http-body-util, hyper, hyper-util, rand, regex, reqwest, schemars, semver
 - crates/bsk-protocol/Cargo.toml (capture: captured) — dependency clues: base64, hmac, indexmap, schemars, semver, serde, serde_json, sha2, thiserror
 - packages/dsh-plugin-browserskill/package.json (capture: captured) — dependency clues: @deepseek-ai/cordis, @deepseek-ai/dsh-llm, @deepseek-ai/dsh-scope, @deepseek-ai/dsh-skill, @deepseek-ai/schemastery, @types/node, typescript, vitest
@@ -99,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 10943
-- Forks at capture: 816
-- Last updated: 2026-12-06T07:01:12Z
-- Last pushed: 2026-12-05T08:50:11Z
+- Stars at capture: 11070
+- Forks at capture: 826
+- Last updated: 2026-12-13T14:29:31Z
+- Last pushed: 2026-12-13T13:18:19Z
 - Topics: agent, browser-use, dsh-plugin
 
 ## Required manual review

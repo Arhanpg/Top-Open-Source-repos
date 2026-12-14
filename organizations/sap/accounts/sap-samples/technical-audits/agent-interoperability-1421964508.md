@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:07:33+00:00
+- Generated: 2026-12-14T09:17:16+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, C#, Shell, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: PyJWT, a2a-sdk, aiohttp, boto3, gcsfs, google-adk, google-api-python-client, google-cloud-agentplatform, google-cloud-aiplatform, google-cloud-logging, mcp, opentelemetry-resourcedetector-gcp, protobuf, uvicorn
 - Build/package tools: Docker build configuration, Python project manifest, pip requirements file
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: 01-aws-integration/code/requirements.txt, 02-gcp-integration/code/gcp-agent-bridge/Dockerfile, 02-gcp-integration/code/gcp-agent-bridge/pyproject.toml
 - Sampled source files: 02-gcp-integration/code/gcp-agent-bridge/app/__init__.py, 02-gcp-integration/code/gcp-agent-bridge/app/agent.py, 02-gcp-integration/code/gcp-agent-bridge/app/app_utils/a2a.py, 02-gcp-integration/code/gcp-agent-bridge/app/app_utils/reasoning_engine_adapter.py
 - Git tree state: captured
-- Evidence fingerprint: a8cdd040df0105c7547ce5dc9fed77fa9871f692c31fc781918c41023204bf88
+- Evidence fingerprint: c97b77429d2302687f11c3f092899e5eccfe2da8ae8fb009c1b522d9ef2bdc5d
 
 ## Unverified / unknown
 

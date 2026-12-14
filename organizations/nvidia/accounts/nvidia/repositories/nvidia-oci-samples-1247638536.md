@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/nvidia-oci-samples](https://github.com/NVIDIA/nvidia-oci-samples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/nvidia-oci-samples/blob/main/README.md)
-- README blob SHA: eb373f799a83f27f2786fe44415a6c4ab761b438
-- README bytes captured: 4612
+- README blob SHA: c54fba4ee8ffb2ea9d6ac7c7ff8d6851d01fefdb
+- README bytes captured: 4767
 - README truncated at capture limit: False
 - Repository ID: 1247638536
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T05:25:12+00:00
+- Captured: 2026-12-14T07:21:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,9 +74,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 505,612 |
+| Python | 520,554 |
 | TypeScript | 109,397 |
-| Shell | 83,640 |
+| Shell | 93,154 |
 | HCL | 79,055 |
 | Jupyter Notebook | 64,057 |
 | JavaScript | 37,761 |
@@ -107,7 +107,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 9
 - Last updated: 2026-10-19T23:41:43Z
-- Last pushed: 2026-10-19T23:41:38Z
+- Last pushed: 2026-12-09T19:13:13Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:56:13+00:00
+- Captured: 2026-12-14T08:55:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 8
 - Last updated: 2026-11-09T17:16:41Z
-- Last pushed: 2026-11-27T13:11:49Z
+- Last pushed: 2026-12-09T07:03:21Z
 - Topics: cds, csn, model, sap-abap, sap-cap
 
 ## Required manual review

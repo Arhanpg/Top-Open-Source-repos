@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-observability/application-signals-demo/blob/main/README.md)
 - README blob SHA: e6f7089671ecd1cc1f2599c1068eef3485710e0a
+- README bytes captured: 10464
+- README truncated at capture limit: False
 - Repository ID: 724845127
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:38:10+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T05:12:22+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This is a modified version of the spring-petclinic-microservices Spring Boot sample application. Our modifications focus on showcasing the capabilities of Application Signals within a Spring Boot environment. If your interest lies in exploring the broader aspects of the Spring Boot stack, we recommend visiting the original repository at spring-petclinic-microservices. In the following, we will focus on how customers can set up the current sample application to explore the features of Application Signals. This code for sample application is intended for demonstration purposes only. It should not be used in a production environment or in any setting where reliability/security is a
+> This is a modified kubectl is installed -
 
 ### README headings
 
@@ -45,6 +48,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - ECS Demo
 - Bedrock AgentCore Runtime Demo
 - Setup Instructions
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> This is a modified
+
+### Technology and requirements: Additional Prerequisites for Deployment
+
+> kubectl is installed -
 
 ## GitHub language statistics
 
@@ -84,9 +99,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 50
-- Forks at capture: 71
-- Last updated: 2026-09-30T21:32:04Z
-- Last pushed: 2026-09-30T21:31:57Z
+- Forks at capture: 72
+- Last updated: 2026-12-13T08:30:10Z
+- Last pushed: 2026-12-11T20:19:03Z
 - Topics: Not supplied
 
 ## Required manual review

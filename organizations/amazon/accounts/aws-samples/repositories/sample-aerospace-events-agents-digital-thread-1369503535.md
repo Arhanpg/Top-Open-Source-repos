@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:32:14+00:00
+- Captured: 2026-12-14T06:15:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-09-14T13:25:51Z
-- Last pushed: 2026-12-04T15:11:45Z
+- Last pushed: 2026-12-11T18:09:29Z
 - Topics: a2a, aerospace, agentic-ai, ai-agents, amazon-bedrock, aws, aws-cdk, bedrock-agentcore, digital-thread, event-driven-architecture, generative-ai, human-in-the-loop, iot, kafka, knowledge-graph, llm, manufacturing, mcp, multi-agent, strands-agents
 
 ## Required manual review

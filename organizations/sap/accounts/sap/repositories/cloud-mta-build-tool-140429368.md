@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T07:28:51+00:00
+- Captured: 2026-12-14T07:52:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,9 +61,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 602,061 |
-| JavaScript | 5,701 |
+| Shell | 5,772 |
 | Makefile | 4,039 |
-| Shell | 3,424 |
+| JavaScript | 1,031 |
 | Go Template | 85 |
 
 ## Build and dependency manifest paths
@@ -72,10 +72,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - go.mod (capture: captured) — dependency clues: github.com/CycloneDX/cyclonedx-go, github.com/SAP/cloud-mta, github.com/deckarep/golang-set, github.com/fsnotify/fsnotify, github.com/ghodss/yaml, github.com/hashicorp/hcl, github.com/inconshreveable/mousetrap, github.com/json-iterator/go, github.com/kballard/go-shellquote, github.com/magiconair/properties, github.com/mattn/go-colorable, github.com/mattn/go-isatty, github.com/mgutz/ansi, github.com/mitchellh/mapstructure, github.com/modern-go/concurrent, github.com/modern-go/reflect2, github.com/nxadm/tail, github.com/onsi/ginkgo, github.com/onsi/gomega, github.com/pelletier/go-toml
 - Makefile (capture: captured)
-- package.json (capture: captured) — dependency clues: axios, tar, unzip-stream
-- cmd/testdata/mta/package.json (capture: captured) — dependency clues: mongodb
-- integration/testdata/maven/pom.xml (capture: captured) — dependency clues: my-app
-- integration/testdata/node/package.json (capture: captured) — dependency clues: @sap/grunt-sapui5-bestpractice-build
+- package.json (capture: captured) — dependency clues: @mbt-binaries/darwin-arm64, @mbt-binaries/darwin-x64, @mbt-binaries/linux-arm64, @mbt-binaries/linux-x64, @mbt-binaries/win32-x64
+- npm-packages/mbt-darwin-arm64/package.json (capture: captured)
+- npm-packages/mbt-darwin-x64/package.json (capture: captured)
+- npm-packages/mbt-linux-arm64/package.json (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -87,9 +87,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 157
-- Forks at capture: 78
+- Forks at capture: 75
 - Last updated: 2026-11-12T15:23:45Z
-- Last pushed: 2026-11-15T17:15:18Z
+- Last pushed: 2026-12-13T14:04:17Z
 - Topics: cloud, cloudfoundry, cloudplatform, gnu-make, golang, makefile, mbt, mta, multi-target-application, open-source
 
 ## Required manual review

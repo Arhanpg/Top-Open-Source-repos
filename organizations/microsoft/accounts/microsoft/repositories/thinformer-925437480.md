@@ -6,7 +6,7 @@
 - Repository: [microsoft/thinformer](https://github.com/microsoft/thinformer)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/thinformer/blob/main/README.md)
-- README blob SHA: 8c5dabc1de42029cc48fa8810c51063a1abba109
+- README blob SHA: 239c0fba9871df386b351b01a0ae82a5baa2373b
 - README bytes captured: 4045
 - README truncated at capture limit: False
 - Repository ID: 925437480
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T23:05:25+00:00
+- Captured: 2026-12-14T09:01:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 11
 - Forks at capture: 5
 - Last updated: 2026-12-01T10:47:24Z
-- Last pushed: 2026-11-13T17:02:07Z
+- Last pushed: 2026-12-11T03:36:22Z
 - Topics: Not supplied
 
 ## Required manual review

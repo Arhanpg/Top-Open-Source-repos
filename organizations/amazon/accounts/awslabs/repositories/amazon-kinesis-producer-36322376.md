@@ -6,8 +6,8 @@
 - Repository: [awslabs/amazon-kinesis-producer](https://github.com/awslabs/amazon-kinesis-producer)
 - Default branch: master
 - README: [Open upstream README](https://github.com/awslabs/amazon-kinesis-producer/blob/master/README.md)
-- README blob SHA: 69f9033767d6099108dcb291e2be62218c2a4eab
-- README bytes captured: 30517
+- README blob SHA: 95170e701e9a707df403e78f0913f73427db6fa2
+- README bytes captured: 30954
 - README truncated at capture limit: False
 - Repository ID: 36322376
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:52:03+00:00
+- Captured: 2026-12-14T07:11:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -41,6 +41,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Required KPL Update – Changes in v0.14.0
 - Required Upgrade
 - Release Notes
+- 1.1.2
 - 1.1.1
 - 1.1.0
 - 1.0.9
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - 0.15.8
 - 0.15.7
 - 0.15.6
-- 0.15.5
 
 ## README section evidence excerpts
 
@@ -106,7 +106,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 415
 - Forks at capture: 343
 - Last updated: 2026-10-30T17:36:58Z
-- Last pushed: 2026-12-03T21:24:56Z
+- Last pushed: 2026-12-10T18:39:34Z
 - Topics: Not supplied
 
 ## Required manual review

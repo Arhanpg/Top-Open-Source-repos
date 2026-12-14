@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:08:28+00:00
+- Captured: 2026-12-14T08:38:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 26
 - Forks at capture: 7
 - Last updated: 2026-12-01T03:09:06Z
-- Last pushed: 2026-12-04T07:12:34Z
+- Last pushed: 2026-12-11T07:12:31Z
 - Topics: availability-zone, aws, chaos-engineering, chaostoolkit, chaostoolkit-extension
 
 ## Required manual review

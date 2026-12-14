@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:15:46+00:00'
-evidence_fingerprint: a89a903a0fadbda1261ff69d9008eee8d59f35def2ece7d6ce60bb561c648384
+generated_at: '2026-12-14T09:25:30+00:00'
+evidence_fingerprint: f8e577d1cc31c1c59934d0d7368d769b0d1d62b19aa3bddeeed19209f29f4ed0
 repository_metadata:
   company: Alphabet (Google)
   account: google-gemini
@@ -32,7 +32,8 @@ analysis:
   why_used: Skills, prompts, and scripts used to build and reproduce Gemini model demos
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - '@google/genai'
@@ -64,7 +65,8 @@ evidence_sources:
   blob_sha: 297c284924626fec324959d35d1f7928f9c6cd97
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 42498
 - type: Git tree
   status: captured
   sha: 727e7173bcaaaddbe5c19fe0a49a701f2afd9ac1

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:57:31+00:00
+- Captured: 2026-12-14T05:21:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,7 +52,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 1,290,791 |
+| C++ | 1,332,526 |
 | Java | 99,012 |
 | Yacc | 76,800 |
 | CMake | 58,790 |
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 363
-- Forks at capture: 84
-- Last updated: 2026-12-06T03:59:32Z
-- Last pushed: 2026-12-05T00:24:03Z
+- Stars at capture: 366
+- Forks at capture: 86
+- Last updated: 2026-12-08T06:48:23Z
+- Last pushed: 2026-12-11T17:59:14Z
 - Topics: hdr, hdr-images, ultrahdr
 
 ## Required manual review

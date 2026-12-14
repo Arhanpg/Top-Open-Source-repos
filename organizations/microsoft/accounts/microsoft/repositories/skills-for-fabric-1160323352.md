@@ -6,8 +6,8 @@
 - Repository: [microsoft/skills-for-fabric](https://github.com/microsoft/skills-for-fabric)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/skills-for-fabric/blob/main/README.md)
-- README blob SHA: 5cb07ddb7ca2a25e40e43174320035087c3660ef
-- README bytes captured: 9727
+- README blob SHA: 0c56a6923c882a8285e8cbe445005e4e667b1d9a
+- README bytes captured: 11889
 - README truncated at capture limit: False
 - Repository ID: 1160323352
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T06:36:12+00:00
+- Captured: 2026-12-14T05:54:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -34,6 +34,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Microsoft Fabric Skills
 - Install with GitHub Copilot CLI
 - Power BI authoring: semantic models, Power BI report skills, and PBIP workflows
+- Optional preview plugin
 - Update installed plugins
 - Automatic update checking
 - Install a single skill (APM)
@@ -70,7 +71,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 524,426 |
+| Python | 1,393,030 |
 | C# | 68,604 |
 | PowerShell | 32,201 |
 | Shell | 25,379 |
@@ -92,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1413
-- Forks at capture: 421
-- Last updated: 2026-12-05T00:31:53Z
-- Last pushed: 2026-12-03T16:25:17Z
+- Stars at capture: 1430
+- Forks at capture: 425
+- Last updated: 2026-12-11T15:49:29Z
+- Last pushed: 2026-12-10T15:05:45Z
 - Topics: Not supplied
 
 ## Required manual review

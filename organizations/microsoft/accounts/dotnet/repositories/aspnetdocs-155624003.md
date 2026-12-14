@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/dotnet/AspNetDocs/blob/main/README.md)
 - README blob SHA: 0dd79c46835a59dc63ca4534065164bcf99a08b4
+- README bytes captured: 222
+- README truncated at capture limit: False
 - Repository ID: 155624003
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,15 +23,23 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:47:23+00:00
+- Captured: 2026-12-14T06:47:31+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
 > This repository contains the conceptual ASP.NET 4.x documentation. API documentation is hosted in the ApiDocs repository.
 
 ### README headings
 
 - ASP.NET Docs
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: ASP.NET Docs
+
+> This repository contains the conceptual ASP.NET 4.x documentation. API documentation is hosted in the ApiDocs repository.
 
 ## GitHub language statistics
 
@@ -69,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 359
-- Forks at capture: 1205
-- Last updated: 2026-11-14T20:51:19Z
-- Last pushed: 2026-10-28T12:04:46Z
+- Stars at capture: 361
+- Forks at capture: 1202
+- Last updated: 2026-11-29T09:54:14Z
+- Last pushed: 2026-12-09T13:03:26Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [siemens/simatic-s7-webserver-api](https://github.com/siemens/simatic-s7-webserver-api)
 - Default branch: main
 - README: [Open upstream README](https://github.com/siemens/simatic-s7-webserver-api/blob/main/README.md)
-- README blob SHA: 7d928d44dcbe82245af21d52c545dce611ad8245
-- README bytes captured: 20864
+- README blob SHA: d638631eaa8e62ef9469602c966ecec0ae61846f
+- README bytes captured: 28974
 - README truncated at capture limit: False
 - Repository ID: 422531801
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:45:07+00:00
+- Captured: 2026-12-14T07:44:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,6 +37,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Introduction
 - Overview
 - Functionality
+- Feature guides
 - Dependencies
 - Engineering
 - Hardware setup
@@ -86,7 +87,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 2,180,770 |
+| C# | 2,459,134 |
 | PowerShell | 182 |
 | Shell | 54 |
 
@@ -107,10 +108,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 195
+- Stars at capture: 197
 - Forks at capture: 33
-- Last updated: 2026-12-04T10:20:12Z
-- Last pushed: 2026-12-04T14:19:48Z
+- Last updated: 2026-12-09T09:39:34Z
+- Last pushed: 2026-12-11T10:45:48Z
 - Topics: api, client-library, controller, dotnet, embedded, embedded-systems, factory-automation, json-api, jsonrpc2, plc, plcsim, s7-plc, siemens, siemens-s7, siemens-s7-1200, siemens-s7-plcs, simatic, sps
 
 ## Required manual review

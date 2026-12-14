@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:41:07+00:00
+- Captured: 2026-12-14T07:40:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 90
 - Forks at capture: 41
 - Last updated: 2026-11-11T11:23:21Z
-- Last pushed: 2026-12-05T02:55:46Z
+- Last pushed: 2026-12-12T12:58:09Z
 - Topics: crash-reporting, gitlab, hacktoberfest, integration, oidc, openid-connect, plugin, provider, sentry, sentry-auth-google
 
 ## Required manual review

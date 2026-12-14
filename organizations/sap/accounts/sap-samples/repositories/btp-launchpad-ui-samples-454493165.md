@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T08:28:40+00:00
+- Captured: 2026-12-14T05:57:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 39
 - Forks at capture: 15
 - Last updated: 2026-11-02T09:44:42Z
-- Last pushed: 2026-11-03T12:04:15Z
+- Last pushed: 2026-12-08T14:53:21Z
 - Topics: sample, sample-code, sap-btp, sap-launchpad-service, sapui5
 
 ## Required manual review

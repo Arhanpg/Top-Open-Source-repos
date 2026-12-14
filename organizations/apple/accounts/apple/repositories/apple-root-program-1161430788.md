@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/apple-root-program/blob/main/README.md)
 - README blob SHA: 0066d9c08d524c75f59edeaf7909ba3338a58af3
+- README bytes captured: 943
+- README truncated at capture limit: False
 - Repository ID: 1161430788
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:00:24+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T05:35:14+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains the official policy documentation and resources for the Apple Root Program. The Apple Root Program establishes requirements for Certification Authorities (CAs) whose root certificates are included in Apple operating systems and devices. This includes requirements for certificate issuance, security practices, and operational standards. - Apple Root Certificate Program Policy - The complete policy governing participation in the Apple Root Program The policy was previously available at apple.com/certificateauthority/ca_program.html. For questions about the Apple Root Program, please contact certificate-authority-program@apple.com. Copyright © 2026 Apple Inc. All rights reserved.
+> The Apple Root Program
 
 ### README headings
 
@@ -34,6 +37,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Previous Version
 - Contact
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About
+
+> The Apple Root Program
 
 ## GitHub language statistics
 
@@ -58,10 +69,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Unknown
-- Stars at capture: 43
-- Forks at capture: 15
-- Last updated: 2026-11-10T09:50:54Z
-- Last pushed: 2026-11-06T02:57:16Z
+- Stars at capture: 49
+- Forks at capture: 17
+- Last updated: 2026-12-11T21:46:26Z
+- Last pushed: 2026-12-09T20:54:48Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:55:58+00:00
+- Captured: 2026-12-14T08:07:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 2
 - Last updated: 2026-12-04T12:50:28Z
-- Last pushed: 2026-11-30T23:50:22Z
+- Last pushed: 2026-12-09T20:08:55Z
 - Topics: enterprise, enterprise-ai, evaluation, evaluation-framework, evaluation-metrics, evaluations, iso, models, nist, nist-ai-rmf, open-source, red-team, risk, risk-management
 
 ## Required manual review

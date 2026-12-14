@@ -6,8 +6,8 @@
 - Repository: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google-gemini/gemini-skills/blob/main/README.md)
-- README blob SHA: 963095d410731a479ccb1b42fc57ce3b0132d5bc
-- README bytes captured: 4705
+- README blob SHA: 3612fd23546967def5d4d35f353980095fe34eff
+- README bytes captured: 5269
 - README truncated at capture limit: False
 - Repository ID: 1151113612
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:24:09+00:00
+- Captured: 2026-12-14T06:06:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 5106
-- Forks at capture: 560
-- Last updated: 2026-12-06T08:23:25Z
-- Last pushed: 2026-12-03T06:42:04Z
+- Stars at capture: 5303
+- Forks at capture: 594
+- Last updated: 2026-12-13T14:34:34Z
+- Last pushed: 2026-12-10T18:03:36Z
 - Topics: gemini, gemini-api, skills
 
 ## Required manual review

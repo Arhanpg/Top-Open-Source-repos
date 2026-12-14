@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:29:20+00:00
+- Captured: 2026-12-14T07:40:43+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 7,581,450 |
+| TypeScript | 7,582,701 |
 | JavaScript | 443,289 |
 | Less | 46,522 |
 | CSS | 17,146 |
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 982
-- Forks at capture: 387
-- Last updated: 2026-12-03T06:37:15Z
-- Last pushed: 2026-12-03T12:55:50Z
+- Stars at capture: 985
+- Forks at capture: 390
+- Last updated: 2026-12-11T17:43:13Z
+- Last pushed: 2026-12-13T14:12:09Z
 - Topics: less, pc, react, tdesign, typescript
 
 ## Required manual review

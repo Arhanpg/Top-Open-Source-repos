@@ -6,7 +6,9 @@
 - Repository: [amazon-science/ab-binding-eval](https://github.com/amazon-science/ab-binding-eval)
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazon-science/ab-binding-eval/blob/main/README.md)
-- README blob SHA: 34b8122f30bbd43e6b8a2e135b9880af771f995b
+- README blob SHA: 002f583e6b379a59135dff3a62332e64c3717aa4
+- README bytes captured: 5626
+- README truncated at capture limit: False
 - Repository ID: 1239019873
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:33:58+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T05:10:46+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains the training code for **MochiBind** and the evaluation framework used to benchmark baseline models for **antigen–antibody binding affinity prediction**, including **Graphinity**, **GeoDock**, and **Boltz2**. For details, refer to publication: A Systematic Evaluation Framework for Universal Antibody–Antigen Binding Affinity Prediction and Candidate Recommendation. The code supports model training on curated antibody–antigen datasets and standardized evaluation using pairwise and ranking-based metrics across multiple antigen systems. This code is being released solely for academic and scientific reproducibility purposes, in support of the methods and findings described in the associated publication. Pull requests are not being accepted in order to maintain
+> Create a clean Python
 
 ### README headings
 
@@ -43,6 +46,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Graphinity baseline environment
 - Reproducibility notes
 - Pull requests
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installation and First Run
+
+> Create a clean Python
 
 ## GitHub language statistics
 
@@ -71,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 0
 - Last updated: 2026-08-26T07:37:57Z
-- Last pushed: 2026-07-24T23:23:36Z
+- Last pushed: 2026-12-08T19:59:56Z
 - Topics: Not supplied
 
 ## Required manual review

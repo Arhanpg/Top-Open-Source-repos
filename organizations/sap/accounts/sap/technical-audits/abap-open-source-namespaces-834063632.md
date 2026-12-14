@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T14:50:59+00:00
+- Generated: 2026-12-14T09:16:51+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/SAP/abap-open-source-namespaces/blob/main/README.md
-- README SHA: 05eb1222acfd42335ce793f363f1b08a148de15b
+- README SHA: 63e902fb21c417c1162acf7403b5d268068f93f4
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 5fe41823c635bad2e40e658afefdc63ddacd3d2e7cb769e1ad123dcf3f1dc4c4
+- Evidence fingerprint: f1ef6e86fb09c770dd0ff65be7c0bde9d3ce90ce392003c5935bad0e65f08c0c
 
 ## Unverified / unknown
 

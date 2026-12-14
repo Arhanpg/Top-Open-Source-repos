@@ -6,8 +6,8 @@
 - Repository: [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)
 - Default branch: main
 - README: [Open upstream README](https://github.com/baidu/Unlimited-SVG/blob/main/README.md)
-- README blob SHA: 774b31de7a602da8b8e908ce0509302de4828daa
-- README bytes captured: 10903
+- README blob SHA: 5090eeba7eb09c90e9d1e8cc55c36b6b2a1a0360
+- README bytes captured: 11393
 - README truncated at capture limit: False
 - Repository ID: 1471167766
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:19:44+00:00
+- Captured: 2026-12-14T05:45:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,10 +70,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3109
-- Forks at capture: 240
-- Last updated: 2026-12-06T09:02:18Z
-- Last pushed: 2026-12-01T10:10:38Z
+- Stars at capture: 5055
+- Forks at capture: 399
+- Last updated: 2026-12-13T14:11:44Z
+- Last pushed: 2026-12-12T17:07:58Z
 - Topics: Not supplied
 
 ## Required manual review

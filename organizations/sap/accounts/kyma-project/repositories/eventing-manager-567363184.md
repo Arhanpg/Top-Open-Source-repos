@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/kyma-project/eventing-manager/blob/main/README.md)
 - README blob SHA: 382b76d7a3fd7cb9b046aaab14647f67ad4d261d
+- README bytes captured: 5113
+- README truncated at capture limit: False
 - Repository ID: 567363184
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:41:48+00:00
+- Captured: 2026-12-14T06:43:28+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Eventing Manager is a standard Kubernetes operator that observes the state of Eventing resources and reconciles their state according to the desired state. It uses Controllers, which provide a reconcile function responsible for synchronizing resources until the desired state is reached in the cluster. This project is scaffolded using Kubebuilder. You need a Kubernetes cluster to run against. You can use k3d to get a local cluster for testing, or run against a remote cluster. 1. To install the latest version of the Eventing Manager in your cluster, run: kubectl apply -f https://github.com/kyma-project/eventing-manager/releases/latest/download/eventing-manager.yaml 2. To install the latest version of
+> Eventing Manager is a 1. To install the Go Docker kubectl kubebuilder
 
 ### README headings
 
@@ -50,6 +52,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Code of Conduct
 - Licensing
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> Eventing Manager is a
+
+### Getting started and usage: Install
+
+> 1. To install the
+
+### Technology and requirements: Prerequisites
+
+> Go Docker kubectl kubebuilder
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -57,7 +75,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 1,406,239 |
-| Shell | 41,052 |
+| Shell | 41,230 |
 | Makefile | 23,206 |
 | Dockerfile | 2,811 |
 | JavaScript | 1,707 |
@@ -85,7 +103,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 21
 - Last updated: 2026-11-06T09:20:34Z
-- Last pushed: 2026-11-16T07:08:52Z
+- Last pushed: 2026-12-12T19:28:59Z
 - Topics: Not supplied
 
 ## Required manual review

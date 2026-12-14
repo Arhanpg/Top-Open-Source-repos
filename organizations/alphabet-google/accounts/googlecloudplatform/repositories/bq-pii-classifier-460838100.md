@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T04:22:55+00:00
+- Captured: 2026-12-14T08:16:31+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,21 +56,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Java | 211,822 |
-| HCL | 128,036 |
-| Smarty | 22,831 |
-| Shell | 20,569 |
-| Python | 9,225 |
+| HCL | 131,006 |
+| Shell | 101,683 |
+| Smarty | 28,497 |
+| Python | 25,210 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- services/pom.xml (capture: captured) — dependency clues: bq-pii-classifier, libraries-bom, spring-boot-dependencies, spring-boot-starter-parent, spring-cloud-dependencies
+- services/pom.xml (capture: captured) — dependency clues: bq-pii-classifier, jackson-bom, libraries-bom, spring-boot-dependencies, spring-boot-starter-parent, spring-cloud-dependencies
 - helpers/bq-list-locations/requirements.txt (capture: captured) — dependency clues: google-cloud-bigquery
 - services/dispatcher-inspection-app/pom.xml (capture: captured) — dependency clues: bq-pii-classifier, bq-pii-classifier-dispatcher-app, bq-pii-classifier-library, gson, jib-maven-plugin, spring-boot-maven-plugin, spring-boot-starter-actuator, spring-boot-starter-test, spring-boot-starter-web
 - services/dispatcher-tagging-app/pom.xml (capture: captured) — dependency clues: bq-pii-classifier, bq-pii-classifier-library, bq-pii-classifier-tagging-dispatcher-app, gson, jib-maven-plugin, spring-boot-maven-plugin, spring-boot-starter-actuator, spring-boot-starter-test, spring-boot-starter-web
 - services/inspector-app/pom.xml (capture: captured) — dependency clues: bq-pii-classifier, bq-pii-classifier-inspector-app, bq-pii-classifier-library, jib-maven-plugin, spring-boot-maven-plugin, spring-boot-starter-actuator, spring-boot-starter-test, spring-boot-starter-web
-- services/library/pom.xml (capture: captured) — dependency clues: bq-pii-classifier, bq-pii-classifier-library, commons-lang3, functions-framework-api, google-cloud-bigquery, google-cloud-dlp, google-cloud-pubsub, google-cloud-storage, junit, logback-classic, logstash-logback-encoder, mockito-core, protobuf-java, slf4j-api, spring-boot-starter, spring-boot-starter-test, spring-boot-starter-web
+- services/library/pom.xml (capture: captured) — dependency clues: bq-pii-classifier, bq-pii-classifier-library, commons-lang3, google-cloud-bigquery, google-cloud-dlp, google-cloud-pubsub, google-cloud-storage, junit, junit-vintage-engine, logback-classic, logstash-logback-encoder, mockito-core, protobuf-java, slf4j-api, spring-boot-starter, spring-boot-starter-test, spring-boot-starter-web
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -82,9 +82,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 65
-- Forks at capture: 20
+- Forks at capture: 19
 - Last updated: 2026-10-02T11:54:27Z
-- Last pushed: 2026-06-30T03:22:14Z
+- Last pushed: 2026-12-10T09:14:13Z
 - Topics: Not supplied
 
 ## Required manual review

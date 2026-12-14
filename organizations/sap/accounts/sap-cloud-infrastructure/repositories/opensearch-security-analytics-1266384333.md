@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-cloud-infrastructure/opensearch-security-analytics/blob/main/README.md)
 - README blob SHA: 7e6b3dd8c4cf68ce03d24d899a92ae62ad460e1c
+- README bytes captured: 2659
+- README truncated at capture limit: False
 - Repository ID: 1266384333
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:49:25+00:00
+- Captured: 2026-12-14T06:43:52+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> - OpenSearch Security Analytics - Highlights - Documentation - Contributing - Code of Conduct - Security - License - Copyright The OpenSearch Security Analytics aims to enable you to run security operations by automating threat detection and threat analysis on your data. Security analytics plugin will include a threat detection engine that will be pre-loaded with a set of detection rules, that you can customize and extend to alert on standard or custom attack patterns. * This open-source framework for analyzing the security events will address the cost and complexity associated with running the security operations on your business and
+> OpenSearch Security Analytics Highlights This open-source framework for The OpenSearch Security Analytics
 
 ### README headings
 
@@ -37,6 +39,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security
 - License
 - Copyright
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> OpenSearch Security Analytics Highlights
+
+### Features and capabilities: Highlights
+
+> This open-source framework for
+
+### Limitations and security: OpenSearch Security Analytics
+
+> The OpenSearch Security Analytics
 
 ## GitHub language statistics
 
@@ -66,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-09-01T09:32:29Z
-- Last pushed: 2026-11-18T15:24:24Z
+- Last pushed: 2026-12-11T14:49:45Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T22:46:36+00:00
+- Captured: 2026-12-14T08:43:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,9 +53,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 4,632,225 |
-| Go Template | 287,536 |
-| PowerShell | 134,386 |
+| Go | 4,628,652 |
+| Go Template | 287,476 |
+| PowerShell | 135,675 |
 | Shell | 2,776 |
 | HCL | 325 |
 | Python | 217 |
@@ -79,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 131
 - Forks at capture: 37
 - Last updated: 2026-12-03T10:09:31Z
-- Last pushed: 2026-12-06T08:38:24Z
+- Last pushed: 2026-12-11T01:12:40Z
 - Topics: fabric, microsoft-fabric, terraform, terraform-provider
 
 ## Required manual review

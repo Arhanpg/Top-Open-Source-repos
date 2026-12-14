@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:26:51+00:00'
-evidence_fingerprint: 4a5c2f391890b4413b8b4f575a2ffb706a6eeed6d3da07132eac17acb6415c83
+generated_at: '2026-12-14T09:36:40+00:00'
+evidence_fingerprint: 09a3138cb6ef6247c06d902fbdc457cf943ed9036ace69e5667537075f53967c
 repository_metadata:
   company: NVIDIA
   account: triton-inference-server
@@ -41,7 +41,9 @@ analysis:
   why_used: Common source, scripts and utilities shared across all Triton repositories.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - C++
+    - CMake
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -90,7 +92,9 @@ evidence_sources:
   blob_sha: f723ad329280e79e0047c32c965fa3fd392006b4
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C++: 151879
+    CMake: 26326
 - type: Git tree
   status: captured
   sha: 888202a1617c0242ac9b603718e3c4c03a591f66

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:03:41+00:00
+- Generated: 2026-12-14T09:13:24+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Java, C++, CMake, Shell, Python, C
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Gradle build file, Gradle Kotlin build file, CMake configuration
@@ -64,7 +64,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: ben
 - Manifests: build.gradle, CMakeLists.txt, benchmarks/lib/build.gradle.kts, CMake/trycompile/CMakeLists.txt, examples/gradle-kt-dsl/lib/build.gradle.kts
 - Sampled source files: benchmarks/lib/src/jmh/java/com/amazon/corretto/crypto/provider/benchmarks/AesBase.java, benchmarks/lib/src/jmh/java/com/amazon/corretto/crypto/provider/benchmarks/AesCbcOneShot.java, benchmarks/lib/src/jmh/java/com/amazon/corretto/crypto/provider/benchmarks/AesCbcUpdate.java, benchmarks/lib/src/jmh/java/com/amazon/corretto/crypto/provider/benchmarks/AesCfbBase.java
 - Git tree state: captured
-- Evidence fingerprint: 6893421a8612e10e5b4d08da7d82db92a21c9382fbae00bb11b822a3670091d2
+- Evidence fingerprint: 124a9551b6a5cadf7cebbe7629dec3496aebe78ede9c4fcaeb9c578a1f272740
 
 ## Unverified / unknown
 

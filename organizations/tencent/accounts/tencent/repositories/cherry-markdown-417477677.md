@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:23:46+00:00
+- Captured: 2026-12-14T06:05:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,8 +66,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 2,230,582 |
-| JavaScript | 1,846,896 |
+| TypeScript | 2,258,579 |
+| JavaScript | 1,852,438 |
 | SCSS | 250,900 |
 | CSS | 103,362 |
 | Rust | 8,919 |
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 4948
-- Forks at capture: 583
-- Last updated: 2026-12-04T14:48:52Z
-- Last pushed: 2026-12-03T13:50:06Z
+- Stars at capture: 4954
+- Forks at capture: 586
+- Last updated: 2026-12-13T09:49:51Z
+- Last pushed: 2026-12-12T21:29:37Z
 - Topics: editor, javascript, markdown
 
 ## Required manual review

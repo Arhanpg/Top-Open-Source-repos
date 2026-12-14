@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/BQ-OTEL-Exporter](https://github.com/GoogleCloudPlatform/BQ-OTEL-Exporter)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/BQ-OTEL-Exporter/blob/main/README.md)
-- README blob SHA: 7c545d44491b4568c11ce7dc4ad800bb0d73c554
-- README bytes captured: 107101
+- README blob SHA: e3acdcce579d28ad6dc0bae36afb0d04a7767273
+- README bytes captured: 108788
 - README truncated at capture limit: False
 - Repository ID: 1438789232
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:21:44+00:00
+- Captured: 2026-12-14T08:12:43+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,10 +76,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 13,366,627 |
-| HCL | 209,561 |
-| Shell | 131,961 |
+| Go | 17,146,882 |
+| HCL | 229,799 |
+| Shell | 173,918 |
 | Python | 14,917 |
+| Go Template | 10,009 |
 | Makefile | 8,188 |
 | Dockerfile | 1,884 |
 
@@ -87,7 +88,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/bigquery, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, github.com/apache/arrow-go/v18, github.com/beorn7/perks, github.com/cenkalti/backoff/v5, github.com/cenkalti/backoff/v7, github.com/cespare/xxhash/v2, github.com/dlclark/regexp2, github.com/ebitengine/purego, github.com/felixge/httpsnoop, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/go-ole/go-ole, github.com/go-viper/mapstructure/v2, github.com/gobwas/glob, github.com/goccy/go-json
+- go.mod (capture: captured) — dependency clues: cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/bigquery, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, github.com/apache/arrow-go/v18, github.com/beorn7/perks, github.com/cenkalti/backoff/v7, github.com/cespare/xxhash/v2, github.com/dlclark/regexp2, github.com/ebitengine/purego, github.com/felixge/httpsnoop, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/go-ole/go-ole, github.com/go-viper/mapstructure/v2, github.com/gobwas/glob, github.com/goccy/go-json, github.com/google/flatbuffers
 - Makefile (capture: captured)
 - example/Dockerfile (capture: captured)
 - deploy/helm/bigquery-otel-collector/Chart.yaml (capture: captured)
@@ -104,7 +105,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 3
 - Last updated: 2026-11-21T08:42:21Z
-- Last pushed: 2026-12-06T09:19:17Z
+- Last pushed: 2026-12-13T14:57:43Z
 - Topics: bigquery, genai, golang, google-cloud, logs, mcp, metrics, observability, opentelemetry, opentelemetry-collector, otlp, traces
 
 ## Required manual review

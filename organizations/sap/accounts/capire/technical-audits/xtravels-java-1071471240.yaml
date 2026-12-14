@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:27:23+00:00'
-evidence_fingerprint: 2439e98a612309891a4eb8e3aa737a1403f7d7285bc516544bbd29d8c83bcdb2
+generated_at: '2026-12-14T09:37:12+00:00'
+evidence_fingerprint: 68b13a1e26f140dd254e4c820f998721ad425c3133227504f222c0063907a177
 repository_metadata:
   company: SAP
   account: capire
@@ -41,7 +41,12 @@ analysis:
   why_used: Travel booking app using master data from xflights built with CAP Java
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Java
+    - CAP CDS
+    - HTML
+    - Clean
+    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - '@capire/common'
@@ -129,7 +134,12 @@ evidence_sources:
   blob_sha: a1a7f25c1c2ef584c56ac909a2af2e52cc245ee3
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Java: 40227
+    CAP CDS: 28818
+    HTML: 1214
+    Clean: 863
+    JavaScript: 255
 - type: Git tree
   status: captured
   sha: 3738684deb2c95ca73f8ee0921192eaa580dd0c2

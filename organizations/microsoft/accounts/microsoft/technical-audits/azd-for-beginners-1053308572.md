@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-11T11:24:41+00:00
+- Generated: 2026-12-14T09:29:33+00:00
 
 ## Project purpose
 
@@ -39,7 +39,7 @@ Welcome to the comprehensive guide for Azure Developer CLI (azd)! This repositor
 
 ## Technology stack
 
-- Languages: CSS, PowerShell, Shell, HTML
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Flask, Werkzeug, azure-identity, gunicorn, microsoft-opentelemetry, openai, pyodbc
 - Build/package tools: Docker build configuration, pip requirements file
@@ -72,7 +72,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: examples/azure-openai-chat/src/requirements.txt, examples/container-app/simple-flask-api/src/Dockerfile, examples/container-app/simple-flask-api/src/requirements.txt, examples/database-app/src/web/Dockerfile, examples/database-app/src/web/requirements.txt, examples/container-app/microservices/src/api-gateway/Dockerfile
 - Sampled source files: .github/scripts/check_links.py, .github/scripts/test_check_links.py, validate-setup.sh
 - Git tree state: captured
-- Evidence fingerprint: 0781d4053e7d7d61cbdb9e4016365d320982939f586e1442a3a8a32c4ce91a75
+- Evidence fingerprint: 4f507653db9c8624e7b4a3104f2d9e3c5a31ba0f455645069cff871bacd9285b
 
 ## Unverified / unknown
 

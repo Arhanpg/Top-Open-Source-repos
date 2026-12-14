@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:49:32+00:00
+- Captured: 2026-12-14T05:33:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 758
+- Stars at capture: 760
 - Forks at capture: 275
-- Last updated: 2026-12-04T18:39:32Z
-- Last pushed: 2026-12-04T18:32:35Z
+- Last updated: 2026-12-13T03:00:36Z
+- Last pushed: 2026-12-08T12:22:06Z
 - Topics: observability, opensource, opentelemetry, opentelemetry-collector
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-controllers-k8s/apigatewayv2-controller/blob/main/README.md)
 - README blob SHA: 794414a640ec43dfdf59402a4694f602a60bde9b
+- README bytes captured: 1004
+- README truncated at capture limit: False
 - Repository ID: 333629851
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,17 +22,26 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:34:31+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T06:15:03+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for Amazon API Gateway v2. Please [log issues][ack-issues] and feedback on the main AWS Controllers for Kubernetes Github project. NOTE: Currently only HTTP APIs are supported. WebSocket API support will be added soon. For HTTP APIs, DomainName and APIMapping resource support will be added soon. We welcome community contributions and pull requests. See our contribution guide for more information on how to report issues, set up a development environment, and submit code. We adhere to the [Amazon Open Source Code of Conduct][coc]. You can also learn
+> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for Amazon API Gateway v2. Please [log issues][ack-issues] and feedback on
 
 ### README headings
 
 - ACK service controller for Amazon API Gateway v2
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: ACK service controller for Amazon API Gateway v2
+
+> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for Amazon API Gateway v2. Please [log issues][ack-issues] and feedback on
 
 ## GitHub language statistics
 
@@ -66,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 19
 - Forks at capture: 23
 - Last updated: 2026-11-10T22:40:25Z
-- Last pushed: 2026-11-10T21:40:32Z
+- Last pushed: 2026-12-11T00:10:12Z
 - Topics: Not supplied
 
 ## Required manual review

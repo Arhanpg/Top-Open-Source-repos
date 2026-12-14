@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:10:53+00:00
+- Captured: 2026-12-14T09:02:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 552,197 |
-| HCL | 212,332 |
+| HCL | 213,327 |
 | Shell | 91,359 |
 | Python | 23,202 |
 | Open Policy Agent | 20,813 |
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1140
+- Stars at capture: 1141
 - Forks at capture: 497
-- Last updated: 2026-12-03T05:56:12Z
-- Last pushed: 2026-12-03T18:37:47Z
+- Last updated: 2026-12-08T20:54:21Z
+- Last pushed: 2026-12-11T16:36:28Z
 - Topics: Not supplied
 
 ## Required manual review

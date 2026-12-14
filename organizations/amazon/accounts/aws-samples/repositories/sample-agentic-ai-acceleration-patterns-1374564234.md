@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-agentic-ai-acceleration-patterns](https://github.com/aws-samples/sample-agentic-ai-acceleration-patterns)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agentic-ai-acceleration-patterns/blob/main/README.md)
-- README blob SHA: 2cfe14c0e46745a1b5277cd663553d6b3591288a
-- README bytes captured: 21419
+- README blob SHA: d3d58f1f5f669d52846d5810346ee942d7fc5168
+- README bytes captured: 23320
 - README truncated at capture limit: False
 - Repository ID: 1374564234
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:37:35+00:00
+- Captured: 2026-12-14T07:53:43+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -42,6 +42,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Tenant usage metering for agentic applications
 - Tenant front door for agentic applications
 - Untrusted code sandboxes for agentic applications
+- Agentic layered token exchange
 - Contributing a sample
 - Further Reading
 - AWS Blogs
@@ -68,7 +69,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 399,617 |
+| TypeScript | 400,253 |
 | Shell | 113,839 |
 | JavaScript | 46,891 |
 
@@ -77,11 +78,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - stress/package.json (capture: captured) — dependency clues: @stylistic/eslint-plugin, @types/jest, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-cdk, aws-cdk-lib, cdk-nag, constructs, eslint, eslint-import-resolver-typescript, eslint-plugin-import, jest, jest-junit, projen, ts-jest, ts-node, typescript
+- samples/agentic-layered-token-exchange/package.json (capture: captured) — dependency clues: @aws-sdk/client-secrets-manager, @aws-sdk/core, @smithy/core, @smithy/fetch-http-handler, @smithy/node-http-handler, @smithy/server-apigateway, @smithy/server-common, @smithy/types, @stylistic/eslint-plugin, @types/aws-lambda, @types/jest, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-cdk, aws-cdk-lib, aws-sdk-client-mock, aws-sdk-client-mock-jest, cdk-nag, constructs
 - samples/agentic-runtime-isolation/package.json (capture: captured) — dependency clues: @aws-sdk/client-bedrock-agentcore, @aws-sdk/client-bedrock-agentcore-control, @aws-sdk/client-bedrock-runtime, @aws-sdk/client-cloudwatch-logs, @aws-sdk/client-dynamodb, @aws-sdk/client-kms, @aws-sdk/client-ssm, @aws-sdk/client-sts, @aws-sdk/core, @aws-sdk/lib-dynamodb, @smithy/core, @smithy/node-http-handler, @smithy/server-apigateway, @smithy/server-common, @smithy/types, @stylistic/eslint-plugin, @types/aws-lambda, @types/jest, @types/node, @typescript-eslint/eslint-plugin
 - samples/agentic-untrusted-code-sandboxes/package.json (capture: captured) — dependency clues: @aws-sdk/client-bedrock-agentcore, @aws-sdk/client-bedrock-agentcore-control, @aws-sdk/client-cloudformation, @aws-sdk/client-cloudwatch-logs, @aws-sdk/client-cognito-identity-provider, @aws-sdk/client-dynamodb, @aws-sdk/client-ec2, @aws-sdk/client-ecs, @aws-sdk/client-iam, @aws-sdk/client-lambda, @aws-sdk/client-lambda-microvms, @aws-sdk/client-s3, @aws-sdk/client-ssm, @aws-sdk/client-sts, @aws-sdk/lib-dynamodb, @stylistic/eslint-plugin, @types/aws-lambda, @types/jest, @types/node, @typescript-eslint/eslint-plugin
 - samples/control-plane/package.json (capture: captured) — dependency clues: @aws-cdk/integ-runner, @aws-cdk/integ-tests-alpha, @aws-sdk/client-dynamodb, @aws-sdk/client-sfn, @aws-sdk/client-sts, @aws-sdk/core, @aws-sdk/lib-dynamodb, @aws-sdk/util-dynamodb, @smithy/core, @smithy/fetch-http-handler, @smithy/node-http-handler, @smithy/server-apigateway, @smithy/server-common, @smithy/types, @stylistic/eslint-plugin, @types/aws-lambda, @types/jest, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser
 - samples/tenant-encrypted-ingestion/package.json (capture: captured) — dependency clues: @aws-crypto/sha256-js, @aws-sdk/client-api-gateway, @aws-sdk/client-cloudformation, @aws-sdk/client-cloudtrail, @aws-sdk/client-cloudwatch, @aws-sdk/client-cloudwatch-logs, @aws-sdk/client-dynamodb, @aws-sdk/client-eventbridge, @aws-sdk/client-iam, @aws-sdk/client-kms, @aws-sdk/client-lambda, @aws-sdk/client-s3, @aws-sdk/client-sqs, @aws-sdk/client-ssm, @aws-sdk/client-sts, @aws-sdk/core, @aws-sdk/credential-providers, @aws-sdk/lib-dynamodb, @aws-sdk/s3-request-presigner, @smithy/core
-- samples/tenant-front-door/package.json (capture: captured) — dependency clues: @aws-crypto/sha256-js, @aws-sdk/client-acm, @aws-sdk/client-cloudfront, @aws-sdk/client-cloudfront-keyvaluestore, @aws-sdk/client-cloudwatch, @aws-sdk/client-cloudwatch-logs, @aws-sdk/client-dynamodb, @aws-sdk/client-lambda, @aws-sdk/client-scheduler, @aws-sdk/client-secrets-manager, @aws-sdk/client-ssm, @aws-sdk/client-sts, @aws-sdk/core, @aws-sdk/credential-providers, @aws-sdk/lib-dynamodb, @aws-sdk/signature-v4a, @smithy/core, @smithy/fetch-http-handler, @smithy/node-http-handler, @smithy/server-apigateway
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -95,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 1
 - Last updated: 2026-12-03T19:00:23Z
-- Last pushed: 2026-12-01T21:51:20Z
+- Last pushed: 2026-12-10T12:52:54Z
 - Topics: Not supplied
 
 ## Required manual review

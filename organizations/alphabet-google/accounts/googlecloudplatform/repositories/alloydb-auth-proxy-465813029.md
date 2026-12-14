@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/alloydb-auth-proxy](https://github.com/GoogleCloudPlatform/alloydb-auth-proxy)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/alloydb-auth-proxy/blob/main/README.md)
-- README blob SHA: f61b3fbbd3023b2b68287f1fe8623f2230788409
-- README bytes captured: 22391
+- README blob SHA: 1e100f0bc492e476974a50a5cdc4d0cba87bac9b
+- README bytes captured: 24850
 - README truncated at capture limit: False
 - Repository ID: 465813029
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:24:21+00:00
+- Captured: 2026-12-14T06:27:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 234,984 |
+| Go | 247,012 |
 | Makefile | 2,852 |
 | Dockerfile | 1,075 |
 | Batchfile | 641 |
@@ -90,7 +90,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Dockerfile (capture: captured)
-- go.mod (capture: captured) — dependency clues: cloud.google.com/go, cloud.google.com/go/alloydb, cloud.google.com/go/alloydbconn, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, cloud.google.com/go/longrunning, cloud.google.com/go/monitoring, cloud.google.com/go/trace, contrib.go.opencensus.io/exporter/prometheus, contrib.go.opencensus.io/exporter/stackdriver, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric, github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping, github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/ini
+- go.mod (capture: captured) — dependency clues: cloud.google.com/go, cloud.google.com/go/alloydb, cloud.google.com/go/alloydbconn, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, cloud.google.com/go/longrunning, cloud.google.com/go/monitoring, cloud.google.com/go/trace, contrib.go.opencensus.io/exporter/prometheus, contrib.go.opencensus.io/exporter/stackdriver, github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/ini, github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding, github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
 - Makefile (capture: captured)
 - examples/go/Dockerfile (capture: captured)
 - examples/go/go.mod (capture: captured) — dependency clues: github.com/jackc/pgpassfile, github.com/jackc/pgservicefile, github.com/jackc/pgx/v5, github.com/jackc/puddle/v2, golang.org/x/sync, golang.org/x/text
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 84
-- Forks at capture: 21
-- Last updated: 2026-11-24T07:45:49Z
-- Last pushed: 2026-12-01T21:07:06Z
+- Stars at capture: 85
+- Forks at capture: 22
+- Last updated: 2026-12-06T16:37:12Z
+- Last pushed: 2026-12-12T23:23:31Z
 - Topics: alloydb, libraries
 
 ## Required manual review

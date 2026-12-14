@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:13:31+00:00
+- Captured: 2026-12-14T06:11:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 15
-- Forks at capture: 8
+- Forks at capture: 9
 - Last updated: 2026-11-02T08:51:55Z
-- Last pushed: 2026-12-06T07:30:34Z
+- Last pushed: 2026-12-11T16:13:06Z
 - Topics: audit-logging, cap, cds, nodejs, plugin, sap-btp, sap-cap
 
 ## Required manual review

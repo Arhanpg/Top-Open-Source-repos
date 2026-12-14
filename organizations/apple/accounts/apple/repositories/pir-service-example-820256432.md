@@ -6,7 +6,7 @@
 - Repository: [apple/pir-service-example](https://github.com/apple/pir-service-example)
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/pir-service-example/blob/main/README.md)
-- README blob SHA: cd6ab16aa7793ced4857184aa80192d0f47f0e5d
+- README blob SHA: 1a52f99e18945a2c20777ce4d671cbf25b9c70b3
 - README bytes captured: 6141
 - README truncated at capture limit: False
 - Repository ID: 820256432
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:23:58+00:00
+- Captured: 2026-12-14T06:41:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,7 +65,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 252,064 |
+| Swift | 251,920 |
 | Shell | 1,981 |
 
 ## Build and dependency manifest paths
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 223
+- Stars at capture: 224
 - Forks at capture: 36
-- Last updated: 2026-12-04T06:55:31Z
-- Last pushed: 2026-11-30T15:34:39Z
+- Last updated: 2026-12-10T01:20:19Z
+- Last pushed: 2026-12-11T16:33:29Z
 - Topics: Not supplied
 
 ## Required manual review

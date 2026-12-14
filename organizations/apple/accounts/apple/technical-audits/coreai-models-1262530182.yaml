@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:25:23+00:00'
-evidence_fingerprint: 2d2f76e205e668bc578ca9036fc2b957074230dcd7b10d5aa2b380261f4aea81
+generated_at: '2026-12-14T09:35:11+00:00'
+evidence_fingerprint: c9bc41d1993da41eb65ac18525ba946485996963610eb791249cfac90b7add0a
 repository_metadata:
   company: Apple
   account: apple
@@ -38,7 +38,11 @@ analysis:
   why_used: Model export recipes, Python primitives, and Swift runtime utilities for on-device AI
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Swift
+    - Python
+    - C++
+    - C
     frameworks_and_libraries: []
     dependencies:
     - accelerate
@@ -87,7 +91,11 @@ evidence_sources:
   blob_sha: ec144f3efdc394b023488d617e23f1314453e0da
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Swift: 4870065
+    Python: 3335086
+    C++: 13966
+    C: 3645
 - type: Git tree
   status: captured
   sha: eb50be42d8e07fc1753117b18e341c65ae57a389

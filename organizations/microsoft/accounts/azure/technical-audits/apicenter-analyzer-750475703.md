@@ -6,7 +6,7 @@
 - Default branch: preview
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T08:55:34+00:00
+- Generated: 2026-12-14T09:35:43+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Bicep, TypeScript, PowerShell, Shell, JavaScript
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @azure/functions, @azure/identity, @azure/ms-rest-js, @stoplight/spectral-core, @stoplight/spectral-parsers, @stoplight/spectral-ruleset-bundler, @stoplight/spectral-runtime, @types/jest, @types/node, jest, rimraf, ts-jest, ts-node, ts-node-dev, typescript
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/analyzeAndUpload.ts, src/client/ApiCenterClient.ts, src/client/IApiCenterClient.ts, src/constants.ts
 - Git tree state: captured
-- Evidence fingerprint: 731d290071c38d64a48e60cf16b0beee13e3a76d57f0171daac4a0c7c247592c
+- Evidence fingerprint: 62c7c98724f162a557ab853a4a4ae6a6420755a67dd2f02f4a73135a66f7724b
 
 ## Unverified / unknown
 

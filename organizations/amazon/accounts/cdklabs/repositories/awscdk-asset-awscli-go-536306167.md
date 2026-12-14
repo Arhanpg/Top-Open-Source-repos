@@ -7,6 +7,8 @@
 - Default branch: awscli.1
 - README: [Open upstream README](https://github.com/cdklabs/awscdk-asset-awscli-go/blob/awscli.1/README.md)
 - README blob SHA: 643873c3a5afd312c4d7bcb2b1288d7f7ff6cc1e
+- README bytes captured: 337
+- README truncated at capture limit: False
 - Repository ID: 536306167
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,17 +22,26 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:39:09+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T06:16:03+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository included Go bindings for awscdk-asset-awscli. See Security Issue Notifications for more information. This project is licensed under the Apache-2.0 License.
+> See Security Issue Notifications
 
 ### README headings
 
 - Go Bindings for awscdk-asset-awscli
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Security
+
+> See Security Issue Notifications
 
 ## GitHub language statistics
 
@@ -58,7 +69,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-10-26T15:23:26Z
-- Last pushed: 2026-11-16T18:49:35Z
+- Last pushed: 2026-12-07T21:06:59Z
 - Topics: Not supplied
 
 ## Required manual review

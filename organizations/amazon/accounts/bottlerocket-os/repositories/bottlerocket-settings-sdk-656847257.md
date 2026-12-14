@@ -7,6 +7,8 @@
 - Default branch: develop
 - README: [Open upstream README](https://github.com/bottlerocket-os/bottlerocket-settings-sdk/blob/develop/README.md)
 - README blob SHA: a4f074fd6cd81a1efc7009c2be991789a3315d46
+- README bytes captured: 766
+- README truncated at capture limit: False
 - Repository ID: 656847257
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:06:06+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T05:24:27+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A Rust library for creating extensions to Bottlerocket's Settings API. For more information, see the design document for modular Settings Extensions. This project is currently being used in preliminary testing in the Bottlerocket repository, and is not ready for contributions. We welcome ideas and requirements in the form of issues and comments! See CONTRIBUTING for more information. See the COPYRIGHT file for our project's licensing. We will ask you to confirm the licensing of your contribution.
+> See CONTRIBUTING for more
 
 ### README headings
 
@@ -33,13 +36,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security
 - Licensing
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Rust | 519,022 |
+| Rust | 546,047 |
 | JavaScript | 1,796 |
 | Makefile | 317 |
 
@@ -66,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 40
 - Last updated: 2026-11-04T01:00:40Z
-- Last pushed: 2026-11-04T01:08:43Z
+- Last pushed: 2026-12-12T01:19:21Z
 - Topics: Not supplied
 
 ## Required manual review

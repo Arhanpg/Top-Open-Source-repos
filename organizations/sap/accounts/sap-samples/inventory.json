@@ -2523,23 +2523,89 @@
         "quick"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/agent-interoperability/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "9d1357fadc05ad6856c6cea0f8f1a20ba3da467f",
+      "readme_excerpt": "**SAP Business AI Platform**, See the detailed cookbook",
+      "readme_headings": [
+        "SAP Agent Interoperability",
+        "Cookbooks",
+        "Requirements",
+        "Known Issues",
+        "How to obtain support",
+        "Contributing",
+        "Code of Conduct",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "**SAP Business AI Platform**,"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Known Issues",
+          "excerpt": "See the detailed cookbook"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 5462,
+      "languages_bytes": {
+        "Python": 86360,
+        "C#": 13834,
+        "Shell": 10348,
+        "Dockerfile": 937
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "01-aws-integration/code/requirements.txt",
+          "sha": "0e846f951cad744d596929c6d1b18bc775c036ea",
+          "size": 145,
+          "content_status": "captured",
+          "dependency_hints": [
+            "PyJWT",
+            "boto3",
+            "mcp",
+            "uvicorn"
+          ]
+        },
+        {
+          "path": "02-gcp-integration/code/gcp-agent-bridge/Dockerfile",
+          "sha": "b3c0031067fceed1a77b8ec5cec60d2eb2a3e812",
+          "size": 937,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "02-gcp-integration/code/gcp-agent-bridge/pyproject.toml",
+          "sha": "9225d9e37eef354a2412180c1c287f4d2b3f3a50",
+          "size": 2398,
+          "content_status": "captured",
+          "dependency_hints": [
+            "a2a-sdk",
+            "aiohttp",
+            "codespell",
+            "gcsfs",
+            "google-adk",
+            "google-api-python-client",
+            "google-cloud-agentplatform",
+            "google-cloud-aiplatform",
+            "google-cloud-logging",
+            "opentelemetry-resourcedetector-gcp",
+            "protobuf",
+            "ruff",
+            "ty"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T10:56:07+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T05:19:46+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -3027,23 +3093,206 @@
         "sci"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/ams-samples-java/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "143dc64b84044261db53c4084c22ba06e97e7432",
+      "readme_excerpt": "This repository brings together",
+      "readme_headings": [
+        "Overview: Authorization Management Service (AMS) Java Samples",
+        "⚠️ Important Version Notice",
+        "Repository Structure and Sample Overview",
+        "Sample Details",
+        "1. Javalin Shopping Sample (`ams-javalin-shopping`)",
+        "2. Spring Boot Shopping Sample (`ams-spring-boot-shopping`)",
+        "3. CAP Spring Boot Bookshop Sample (`ams-cap-bookshop`)",
+        "Legacy Samples (v3)",
+        "What Can You Learn From These Samples?",
+        "Further References",
+        "Licenses"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Overview: Authorization Management Service (AMS) Java Samples",
+          "excerpt": "This repository brings together"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 4261,
+      "languages_bytes": {
+        "Java": 236769,
+        "CAP CDS": 12095,
+        "JavaScript": 11350,
+        "HTML": 7125,
+        "Dockerfile": 975,
+        "CSS": 166
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "ams-cap-bookshop/package.json",
+          "sha": "3f0563ff1ee25cbe530d9bb9d69dd2cdf27e3659",
+          "size": 339,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/ams",
+            "@sap/cds",
+            "@sap/cds-dk"
+          ]
+        },
+        {
+          "path": "ams-cap-bookshop/pom.xml",
+          "sha": "44176fc1a6027a213f366f031546be937dfcb552",
+          "size": 6265,
+          "content_status": "captured",
+          "dependency_hints": [
+            "ams-bom",
+            "ams-cap-bookshop-parent",
+            "cds-maven-plugin",
+            "cds-services-bom",
+            "flatten-maven-plugin",
+            "java-bom",
+            "maven-compiler-plugin",
+            "maven-enforcer-plugin",
+            "maven-surefire-plugin",
+            "spring-boot-dependencies",
+            "spring-boot-maven-plugin"
+          ]
+        },
+        {
+          "path": "ams-javalin-shopping/pom.xml",
+          "sha": "160472d98eb12445f0be33df81b0883d61c3d1f7",
+          "size": 9867,
+          "content_status": "captured",
+          "dependency_hints": [
+            "ams-bom",
+            "ams-core",
+            "ams-javalin-shopping",
+            "ams-test",
+            "dcl-compiler-plugin",
+            "exec-maven-plugin",
+            "httpclient",
+            "jackson-databind",
+            "java-modules-bom",
+            "java-sap-service-operator",
+            "java-sap-vcap-services",
+            "javalin",
+            "javalin-testtools",
+            "junit-bom",
+            "junit-jupiter",
+            "logback-classic",
+            "logback-core",
+            "maven-compiler-plugin",
+            "maven-shade-plugin",
+            "maven-surefire-plugin",
+            "opencsv"
+          ]
+        },
+        {
+          "path": "ams-spring-boot-shopping/pom.xml",
+          "sha": "675794a30075ea75a51daa512fbc9048ab22b5e6",
+          "size": 8453,
+          "content_status": "captured",
+          "dependency_hints": [
+            "ams-bom",
+            "ams-spring-boot-shopping",
+            "android-json",
+            "connectivity-ztis",
+            "dcl-compiler-plugin",
+            "java-bom",
+            "java-modules-bom",
+            "java-sap-service-operator",
+            "java-sap-vcap-services",
+            "maven-compiler-plugin",
+            "maven-surefire-plugin",
+            "opencsv",
+            "resourceserver-security-spring-boot-starter",
+            "sdk-bom",
+            "spring-boot-3-starter-ams-health",
+            "spring-boot-dependencies",
+            "spring-boot-maven-plugin",
+            "spring-boot-starter-actuator",
+            "spring-boot-starter-ams",
+            "spring-boot-starter-ams-test",
+            "spring-boot-starter-parent",
+            "spring-boot-starter-security",
+            "spring-boot-starter-test",
+            "spring-boot-starter-web",
+            "spring-boot-test-autoconfigure",
+            "spring-security-test"
+          ]
+        },
+        {
+          "path": "ams-cap-bookshop/srv/pom.xml",
+          "sha": "5367397162506f56450199f3c9ff21b817412e4d",
+          "size": 9140,
+          "content_status": "captured",
+          "dependency_hints": [
+            "ams-cap-bookshop",
+            "ams-cap-bookshop-parent",
+            "android-json",
+            "cds-adapter-odata-v4",
+            "cds-maven-plugin",
+            "cds-starter-cloudfoundry",
+            "cds-starter-spring-boot",
+            "dcl-compiler-plugin",
+            "h2",
+            "maven-surefire-plugin",
+            "spring-boot-devtools",
+            "spring-boot-maven-plugin",
+            "spring-boot-starter-actuator",
+            "spring-boot-starter-cap-ams",
+            "spring-boot-starter-cap-ams-test",
+            "spring-boot-starter-security",
+            "spring-boot-starter-test",
+            "spring-boot-starter-webflux",
+            "spring-security-test"
+          ]
+        },
+        {
+          "path": "legacy-v3-samples/ams-ztis-sample/pom.xml",
+          "sha": "ef1cc847141d54906fe286a3e1f6561b369d512d",
+          "size": 10311,
+          "content_status": "captured",
+          "dependency_hints": [
+            "app-ztis-identity",
+            "assertj-core",
+            "audit-java-client-api",
+            "audit-java-client-impl",
+            "commons-logging",
+            "dcl-compiler-plugin",
+            "dcl-surefire-plugin",
+            "formatter-maven-plugin",
+            "grpc-netty-linux",
+            "grpc-netty-macos",
+            "grpc-netty-macos-aarch64",
+            "hamcrest-core",
+            "httpclient",
+            "impsort-maven-plugin",
+            "jacoco-maven-plugin",
+            "jakarta-ams",
+            "jakarta.servlet-api",
+            "java-ams-test",
+            "java-security",
+            "java-spiffe-provider",
+            "junit-jupiter",
+            "junit-jupiter-params",
+            "maven-surefire-plugin",
+            "maven-war-plugin",
+            "micrometer-core",
+            "mockito-core",
+            "parent",
+            "slf4j-simple",
+            "xs-env"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-24T05:48:18+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T05:30:03+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -4212,23 +4461,39 @@
         "terraform"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/btp-admin-guide-samples/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "bd5ca50a9cf181fb79709bc567bccd95038fc50d",
+      "readme_excerpt": "This repository provides samples",
+      "readme_headings": [
+        "SAP BTP - Administrator's Guide Samples",
+        "Description",
+        "Content Structure",
+        "Getting Support",
+        "Contributing",
+        "Code of Conduct",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "This repository provides samples"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
+      "readme_bytes": 3044,
+      "languages_bytes": {
+        "HCL": 33858
+      },
+      "languages_status": "captured",
+      "manifest_status": "none_found",
       "manifest_paths": [],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T11:22:57+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T05:39:39+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -5593,23 +5858,72 @@
         "sap-hana"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/btp-developer-guide-cap/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "df168d4f7e656dc9e53f4a23febab6ac026b8c62",
+      "readme_excerpt": "The goal of the The tutorials are organized No known issues.",
+      "readme_headings": [
+        "SAP BTP Developer's Guide",
+        "Overview",
+        "Business Scenario",
+        "Solution Diagram",
+        "Tutorials",
+        "TUTORIALS : BTP-Developer-guide-cap",
+        "Getting Started",
+        "Development & Enhancement",
+        "Production Preparation",
+        "Deployment - Cloud Foundry Runtime",
+        "Deployment - Kyma Runtime",
+        "Remote Services - Mock Server Integration",
+        "Remote Services - S/4HANA Cloud Integration",
+        "External Resources",
+        "Known Issues",
+        "How to Obtain Support",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Overview",
+          "excerpt": "The goal of the"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Tutorials",
+          "excerpt": "The tutorials are organized"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Known Issues",
+          "excerpt": "No known issues."
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 7754,
       "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "documentation/mock-server-application/package.json",
+          "sha": "1ba5c5c1564e41e211ab222917852851edf29e1d",
+          "size": 1764,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@cap-js-community/odata-v2-adapter",
+            "@cap-js/sqlite",
+            "@sap/cds",
+            "@sap/xb-msg-amqp-v100",
+            "cds-swagger-ui-express",
+            "express"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-29T11:35:18+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T05:48:51+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -6661,23 +6975,108 @@
         "sapui5"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/btp-launchpad-ui-samples/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "2e14b3a32509572eec5728a3c930a43c9bcc5898",
+      "readme_excerpt": "To deploy the consumed An SAP BTP account",
+      "readme_headings": [
+        "SAP BTP Launchpad Service Samples",
+        "Requirements",
+        "Download and Installation",
+        "How to obtain support",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Download and Installation",
+          "excerpt": "To deploy the consumed"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "An SAP BTP account"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 2407,
+      "languages_bytes": {
+        "JavaScript": 563747,
+        "HTML": 34390
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "26691fe17c29e1a309d0b876c40f6fd80a152433",
+          "size": 3994,
+          "content_status": "captured",
+          "dependency_hints": [
+            "npm-run-all"
+          ]
+        },
+        {
+          "path": "btp-samples-cdm-multiple-apps/package.json",
+          "sha": "d5be47c882f4c8d6932cadfd3a880e20cf32be38",
+          "size": 530,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/ux-ui5-tooling",
+            "mbt",
+            "rimraf"
+          ]
+        },
+        {
+          "path": "btp-samples-cdm-simple-app/package.json",
+          "sha": "d4914af58518a09bf272b0ddd46cb72d5375f5a8",
+          "size": 452,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/ux-ui5-tooling",
+            "mbt",
+            "rimraf"
+          ]
+        },
+        {
+          "path": "btp-samples-consumed-service/package.json",
+          "sha": "ad028fff53e0cef265f26bdb0a19503f108a87e1",
+          "size": 540,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/ux-ui5-tooling",
+            "mbt",
+            "rimraf"
+          ]
+        },
+        {
+          "path": "btp-samples-multiple-apps/package.json",
+          "sha": "4666061d0ca3d8c2a552cfe55a3f3ddca277bb93",
+          "size": 526,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/ux-ui5-tooling",
+            "mbt",
+            "rimraf"
+          ]
+        },
+        {
+          "path": "btp-samples-simple-app/package.json",
+          "sha": "1d4a78fb0d249fd848c56bf1a18b357e86b872a2",
+          "size": 444,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/ux-ui5-tooling",
+            "mbt",
+            "rimraf"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-24T08:28:40+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T05:57:16+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -7469,23 +7868,60 @@
         "terraform"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/btp-terraform-mooc-terra1/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "b9c063318ad1404ea87149571c71ad8c902552a1",
+      "readme_excerpt": "This repository contains the Lesson 3 - Preparing There are some requirements The course uses username/password",
+      "readme_headings": [
+        "Getting Started with Terraform on SAP BTP",
+        "Description",
+        "Prerequisites",
+        "Authentication limitations",
+        "Content Structure",
+        "Unit 1 - Getting Started with Infrastructure as Code",
+        "Unit 2 - Setting Up a First Terraform Configuration",
+        "Unit 3 - Enhancing the Terraform Configuration",
+        "Unit 4 - Applying Advanced Terraform Concepts",
+        "Support, Feedback, Contributing",
+        "Contributing",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "This repository contains the"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Unit 1 - Getting Started with Infrastructure as Code",
+          "excerpt": "Lesson 3 - Preparing"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "There are some requirements"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Authentication limitations",
+          "excerpt": "The course uses username/password"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
+      "readme_bytes": 7227,
+      "languages_bytes": {
+        "HCL": 44663,
+        "Shell": 1520
+      },
+      "languages_status": "captured",
+      "manifest_status": "none_found",
       "manifest_paths": [],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T12:04:35+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T06:04:51+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -7517,23 +7953,54 @@
         "terraform"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/btp-terraform-samples/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "978aabbe310a5b76895a7a85cf7755c5efa31d3d",
+      "readme_excerpt": "This repository provides you",
+      "readme_headings": [
+        "Samples for the 'Terraform provider for SAP BTP'",
+        "Description",
+        "Get started",
+        "The Terraform Provider for SAP BTP",
+        "Support, Feedback, Contributing",
+        "Code of Conduct",
+        "How to obtain support",
+        "Contributing",
+        "Licensing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "This repository provides you"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 3562,
+      "languages_bytes": {
+        "HCL": 946403,
+        "Python": 17314,
+        "HTML": 840,
+        "Shell": 223
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "released/usecases/trial_cf_deployment/assets/helloterraformapp/package.json",
+          "sha": "89efa3fd6ce2a031ec3a8314adb2573ee004d5a9",
+          "size": 292,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/approuter"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T12:10:23+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T06:12:27+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -8313,23 +8780,53 @@
         "owner-qmacro"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/cap-local-development-workshop/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "e7113da9877c63dd73fa28d01809c5231429fb28",
+      "readme_excerpt": "The content of this To participate in this",
+      "readme_headings": [
+        "CAP local development workshop",
+        "Description",
+        "Prerequisites",
+        "Exercises",
+        "Other topics",
+        "How to obtain support",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "The content of this"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "To participate in this"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 4984,
+      "languages_bytes": {
+        "Shell": 6468,
+        "Dockerfile": 720
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": ".devcontainer/Dockerfile",
+          "sha": "7614a1a18fb0510df3ec54f4b7564c14b051630b",
+          "size": 720,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-24T09:51:03+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T06:19:27+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -9280,23 +9777,117 @@
         "sap-btp"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/cf-routing-samples/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "cd229f932520920ec4dbcca47aef2fc8601e940c",
+      "readme_excerpt": "The SAP Business Technology These samples are provided The samples provided in HTTP/2 support is being",
+      "readme_headings": [
+        "Cloud Foundry Routing Samples",
+        "Description",
+        "Requirements",
+        "Download and Installation",
+        "Known Issues",
+        "How to obtain support",
+        "Contributing",
+        "Code of conduct",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "The SAP Business Technology"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Download and Installation",
+          "excerpt": "These samples are provided"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "The samples provided in"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Known Issues",
+          "excerpt": "HTTP/2 support is being"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 2939,
+      "languages_bytes": {
+        "Go": 10052,
+        "Python": 4611,
+        "Java": 2896,
+        "Ruby": 1599,
+        "JavaScript": 1013,
+        "Procfile": 148
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "http2/build.gradle",
+          "sha": "4da6dbfd4d3449df4e50b0f7a99ba9422e1d67cf",
+          "size": 195,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "ip-allow-listing-route-service/go.mod",
+          "sha": "46f52c893e81d5ab3dc7decc496ecb58b61830c6",
+          "size": 91,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "http2/go-grpc/go.mod",
+          "sha": "cfbfd778d6e3329c8fa108505ef2441a0f8ecfc6",
+          "size": 368,
+          "content_status": "captured",
+          "dependency_hints": [
+            "golang.org/x/net",
+            "golang.org/x/sys",
+            "golang.org/x/text",
+            "google.golang.org/genproto/googleapis/rpc",
+            "google.golang.org/grpc",
+            "google.golang.org/protobuf"
+          ]
+        },
+        {
+          "path": "http2/go-http2/go.mod",
+          "sha": "4904dc6b886e975f594f1e45c02954d9f24aa2c2",
+          "size": 150,
+          "content_status": "captured",
+          "dependency_hints": [
+            "golang.org/x/net",
+            "golang.org/x/text"
+          ]
+        },
+        {
+          "path": "http2/node-grpc/package.json",
+          "sha": "7d1ab44c1594ef14da0fa4b0014a09fd7527d33f",
+          "size": 259,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@grpc/grpc-js",
+            "@grpc/proto-loader"
+          ]
+        },
+        {
+          "path": "http2/node-http2/package.json",
+          "sha": "e131d15e14261d692c6a3e46a683b8126f551d8a",
+          "size": 168,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T12:21:23+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T06:26:16+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -9925,23 +10516,189 @@
         "sap-cloud-platform"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/cloud-cap-samples-java/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "3ff8f8b94d15dcb078c5e03c9314365ecd92fbc7",
+      "readme_excerpt": "This sample application shows Framework and Infrastructure related The following sections describe Make sure you have",
+      "readme_headings": [
+        "Welcome to CAP Samples for Java",
+        "Outline",
+        "Overview",
+        "Demonstrated Features",
+        "Getting Started",
+        "Prerequisites",
+        "Clone Build & Run",
+        "Testing in hybrid mode",
+        "Using VS Code",
+        "Using Eclipse",
+        "Building and Running",
+        "Using IntelliJ Idea (Community and Ultimate)",
+        "Database Setup and Spring Profiles",
+        "API_BUSINESS_PARTNER Remote Service and Spring Profiles",
+        "Deploy to SAP Business Technology Platform, Cloud Foundry",
+        "Deploy to SAP Business Technology Platform, Kyma Runtime",
+        "Preconditions",
+        "Add Deployment Files",
+        "Use API_BUSSINESS_PARTNER Remote Service (optional, single tenant only)",
+        "Prepare Kubernetes Namespace",
+        "Create container registry secret",
+        "Create a HDI container / Service Manager Instance and a Secret",
+        "Single Tenant",
+        "Multi Tenant",
+        "Build",
+        "Push container images",
+        "Single Tenant",
+        "Multi Tenant",
+        "Configuration",
+        "Deployment"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Overview",
+          "excerpt": "This sample application shows"
+        },
+        {
+          "category": "Features and capabilities",
+          "heading": "Demonstrated Features",
+          "excerpt": "Framework and Infrastructure related"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Getting Started",
+          "excerpt": "The following sections describe"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "Make sure you have"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 30856,
+      "languages_bytes": {
+        "Java": 102182,
+        "CAP CDS": 48544,
+        "HTML": 16830,
+        "JavaScript": 9565,
+        "Shell": 4718
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "61157f989b8c68efbbd032b1bf784ea9d1755587",
+          "size": 236,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/cds-dk",
+            "@sap/cds-mtxs"
+          ]
+        },
+        {
+          "path": "pom.xml",
+          "sha": "a36ea6caaababcc408398729cf3edefa13553222",
+          "size": 5920,
+          "content_status": "captured",
+          "dependency_hints": [
+            "bookshop-parent",
+            "cds-maven-plugin",
+            "cds-services-bom",
+            "flatten-maven-plugin",
+            "java-bom",
+            "maven-compiler-plugin",
+            "maven-enforcer-plugin",
+            "maven-failsafe-plugin",
+            "maven-surefire-plugin",
+            "sdk-modules-bom",
+            "spotless-maven-plugin",
+            "spring-boot-maven-plugin",
+            "spring-boot-starter-parent"
+          ]
+        },
+        {
+          "path": "app/package.json",
+          "sha": "52353a933261281948f014aab625f43f22cae20d",
+          "size": 155,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/approuter"
+          ]
+        },
+        {
+          "path": "db/package.json",
+          "sha": "f35c820b8a853bf82ed0e695db51e3485d64a9a6",
+          "size": 287,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/hdi-deploy",
+            "hdb"
+          ]
+        },
+        {
+          "path": "integration-tests/pom.xml",
+          "sha": "3c0ead33c096b896353ba159e1ef3974184e31f8",
+          "size": 4160,
+          "content_status": "captured",
+          "dependency_hints": [
+            "bookshop",
+            "bookshop-integration-tests",
+            "bookshop-parent",
+            "cds-maven-plugin",
+            "exec-maven-plugin",
+            "logback-classic",
+            "maven-failsafe-plugin",
+            "maven-surefire-plugin",
+            "native-maven-plugin",
+            "spring-boot-starter-security-test",
+            "spring-boot-starter-test",
+            "spring-boot-starter-webmvc-test"
+          ]
+        },
+        {
+          "path": "srv/pom.xml",
+          "sha": "b71be01b03d26ff46873247a974152e7f8cd712c",
+          "size": 7533,
+          "content_status": "captured",
+          "dependency_hints": [
+            "bookshop",
+            "bookshop-parent",
+            "cds-adapter-odata-v4",
+            "cds-feature-attachments",
+            "cds-feature-change-tracking",
+            "cds-feature-enterprise-messaging",
+            "cds-feature-remote-odata",
+            "cds-maven-plugin",
+            "cds-starter-cloudfoundry",
+            "cds-starter-k8s",
+            "cds-starter-spring-boot",
+            "cf-java-logging-support-logback",
+            "cf-java-logging-support-servlet",
+            "connectivity-apache-httpclient4",
+            "h2",
+            "native-maven-plugin",
+            "resilience",
+            "sdk-core",
+            "spring-boot-devtools",
+            "spring-boot-maven-plugin",
+            "spring-boot-starter-actuator",
+            "spring-boot-starter-security",
+            "spring-boot-starter-security-oauth2-resource-server",
+            "spring-boot-starter-security-test",
+            "spring-boot-starter-test",
+            "spring-boot-starter-webclient",
+            "spring-boot-starter-webmvc-test",
+            "spring-boot-webtestclient",
+            "sqlite-jdbc"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T12:26:47+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T06:32:16+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -10519,23 +11276,96 @@
         "sap-integration-suite"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/cloud-integration-pipeline-datastore-extension-ui/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "9acf8fadb26cbc893e123ae17b8acd28db6f959b",
+      "readme_excerpt": "This is a CAP/SAP **Multi-Tenant Support**: Switch between 1. **Clone the repository** Node.js >= 20 (LTS) Filter operators starts with,",
+      "readme_headings": [
+        "Cloud Integration Pipeline - Datastore Extension UI",
+        "Description",
+        "Features",
+        "Requirements",
+        "Installation",
+        "Quick Start (local)",
+        "Cloud Foundry Deployment",
+        "Known Issues",
+        "How to obtain support",
+        "Contributing",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "This is a CAP/SAP"
+        },
+        {
+          "category": "Features and capabilities",
+          "heading": "Features",
+          "excerpt": "**Multi-Tenant Support**: Switch between"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Quick Start (local)",
+          "excerpt": "1. **Clone the repository**"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "Node.js >= 20 (LTS)"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Known Issues",
+          "excerpt": "Filter operators starts with,"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 5368,
+      "languages_bytes": {
+        "JavaScript": 90319,
+        "CAP CDS": 10489,
+        "HTML": 1087,
+        "CSS": 159
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "56053bc5b21458a9d0cb4b5cf0d089489b82b234",
+          "size": 1140,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@cap-js/cds-types",
+            "@cap-js/sqlite",
+            "@sap-cloud-sdk/http-client",
+            "@sap/cds",
+            "@sap/cds-dk",
+            "@sap/xssec",
+            "dotenv",
+            "express",
+            "mbt",
+            "rimraf"
+          ]
+        },
+        {
+          "path": "app/datastores-ui/package.json",
+          "sha": "b34b51a7c7cbb4378c546512de5c8dca34d0ba74",
+          "size": 574,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/ux-ui5-tooling",
+            "@ui5/cli",
+            "ui5-task-zipper"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-24T20:55:57+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T06:38:16+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -11059,23 +11889,148 @@
         "python"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/codejam-code-based-agents/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "f2a4edc32a2db60b29e958b124d39779934690be",
+      "readme_excerpt": "This repository contains the For this CodeJam, the",
+      "readme_headings": [
+        "CodeJam - Build code-based AI Agents on SAP Business Technology Platform",
+        "Description",
+        "Overview",
+        "Python Solution Diagram",
+        "Session prerequisites",
+        "Exercises",
+        "Python (CrewAI + LiteLLM)",
+        "Python (LangGraph + LiteLLM)",
+        "JavaScript (LangGraph + SAP Cloud SDK for AI)",
+        "Frequently asked Questions",
+        "Further Learning on AI",
+        "YouTube Videos",
+        "Learning",
+        "Feedback",
+        "Other CodeJams",
+        "CodeJam Community",
+        "Known Issues",
+        "How to obtain support",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "This repository contains the"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Session prerequisites",
+          "excerpt": "For this CodeJam, the"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 7515,
+      "languages_bytes": {
+        "Python": 54231,
+        "TypeScript": 27734
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "project/JavaScript/solution/package.json",
+          "sha": "76feb0d470f164705b996e433d59e9cf8d744dd5",
+          "size": 1169,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@a2a-js/sdk",
+            "@langchain/core",
+            "@langchain/langgraph",
+            "@sap-ai-sdk/ai-api",
+            "@sap-ai-sdk/foundation-models",
+            "@sap-ai-sdk/orchestration",
+            "@sap-ai-sdk/rpt",
+            "@types/cors",
+            "@types/express",
+            "@types/node",
+            "axios",
+            "cors",
+            "dotenv",
+            "express",
+            "tsx",
+            "typescript",
+            "zod"
+          ]
+        },
+        {
+          "path": "project/JavaScript/starter-project/package.json",
+          "sha": "fd813ed31e8b4c7efcaff890714e34f67af30df8",
+          "size": 946,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@langchain/core",
+            "@langchain/langgraph",
+            "@sap-ai-sdk/ai-api",
+            "@sap-ai-sdk/foundation-models",
+            "@sap-ai-sdk/orchestration",
+            "@sap-ai-sdk/rpt",
+            "@types/node",
+            "axios",
+            "dotenv",
+            "tsx",
+            "typescript",
+            "zod"
+          ]
+        },
+        {
+          "path": "project/Python-LangGraph/solution/requirements.txt",
+          "sha": "1ec41cebcdc0dd6d65e9c924e2791fde82e1350c",
+          "size": 861,
+          "content_status": "captured",
+          "dependency_hints": [
+            "a2a-sdk",
+            "cfenv",
+            "httpx",
+            "langchain-core",
+            "langchain-litellm",
+            "langgraph",
+            "langgraph-supervisor",
+            "litellm",
+            "pydantic",
+            "python-dotenv",
+            "requests",
+            "sap-ai-sdk-base",
+            "sap-ai-sdk-core",
+            "sap-ai-sdk-gen",
+            "sap-xssec",
+            "uvicorn"
+          ]
+        },
+        {
+          "path": "project/Python/solution/requirements.txt",
+          "sha": "833a1e6ef99df06255d90df4e7d24cf5d362aef4",
+          "size": 678,
+          "content_status": "captured",
+          "dependency_hints": [
+            "PyYAML",
+            "a2a-sdk",
+            "cfenv",
+            "crewai",
+            "httpx",
+            "litellm",
+            "pydantic",
+            "python-dotenv",
+            "requests",
+            "sap-ai-sdk-base",
+            "sap-ai-sdk-core",
+            "sap-ai-sdk-gen",
+            "sap-xssec"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T12:31:47+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T06:44:04+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -11111,23 +12066,65 @@
         "sap-commerce-cloud"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/commerce-cloud-erp-extensibility-samples/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "0653e82f7dd4244d86a91c66a5f7ec8be550c9ea",
+      "readme_excerpt": "This repository provides sample Clone this repository and SAP Commerce Cloud, cloud",
+      "readme_headings": [
+        "SAP Commerce Cloud ERP Extensibility Samples",
+        "Description",
+        "Requirements",
+        "How to Find the Right Sample",
+        "Content Structure",
+        "Download and Installation",
+        "How to obtain support",
+        "Contributing",
+        "Code of Conduct",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "This repository provides sample"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Download and Installation",
+          "excerpt": "Clone this repository and"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "SAP Commerce Cloud, cloud"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 3779,
+      "languages_bytes": {
+        "HTML": 16361,
+        "TypeScript": 14916,
+        "JavaScript": 10028,
+        "CSS": 1147
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "extensibility-quick-start/product-quantity-restriction-function/package.json",
+          "sha": "fb5e20131c61fccd5f5a17faa182aaa3262f19ca",
+          "size": 398,
+          "content_status": "captured",
+          "dependency_hints": [
+            "jest"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-24T21:29:11+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T06:49:40+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -12752,23 +13749,204 @@
         "sap-e-mobility"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/e-mobility-driver-app/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "17413d6dbdf00381610ea2baf545e2a7f061e27b",
+      "readme_excerpt": "This is a full-stack npm run install:all The driver-app/ ├── 📱 app/driver-vue/ **Node.js** >= 20 **npm** **Production**: SAP IAS (Identity",
+      "readme_headings": [
+        "🚗 E-Mobility Driver App",
+        "📋 Description",
+        "📦 Requirements",
+        "SAP Software",
+        "Development Tools (Required)",
+        "Development Tools (Optional)",
+        "🏗️ Architecture",
+        "🚀 Quick Start",
+        "Prerequisites",
+        "1. One-Command Installation",
+        "Clone the repository",
+        "Install all dependencies across all modules",
+        "2. Development Workflow",
+        "Option A: One-Command Start (Recommended)",
+        "Option B: Step-by-Step Setup",
+        "1. Configure development environment",
+        "2. Start development servers",
+        "Option C: Backend Only (for debugging)",
+        "📚 Module Documentation",
+        "🛠️ Development",
+        "Available Scripts",
+        "Installation scripts",
+        "Root project scripts",
+        "CLI-based development (recommended)",
+        "🐛 Debugging",
+        "Backend Debugging",
+        "🔧 Configuration Profiles",
+        "🚀 Build & Deploy",
+        "Using CLI Commands (Recommended)",
+        "Build MTA archive"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "📋 Description",
+          "excerpt": "This is a full-stack"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Install all dependencies across all modules",
+          "excerpt": "npm run install:all The"
+        },
+        {
+          "category": "Architecture and design",
+          "heading": "🏗️ Architecture",
+          "excerpt": "driver-app/ ├── 📱 app/driver-vue/"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "**Node.js** >= 20 **npm**"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "🔐 Security & Authentication",
+          "excerpt": "**Production**: SAP IAS (Identity"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 13640,
+      "languages_bytes": {
+        "TypeScript": 1137551,
+        "Vue": 153864,
+        "JavaScript": 5145,
+        "HTML": 4728,
+        "CAP CDS": 3007,
+        "Clean": 767,
+        "CSS": 526
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "a1be1885c1e7674de69acf6efe3f93d58406af28",
+          "size": 1895,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@cap-js/cds-test",
+            "@cap-js/cds-typer",
+            "@cap-js/cds-types",
+            "@cap-js/sqlite",
+            "@sap-cloud-sdk/connectivity",
+            "@sap-cloud-sdk/http-client",
+            "@sap-cloud-sdk/resilience",
+            "@sap/ams",
+            "@sap/ams-dev",
+            "@sap/cds",
+            "@sap/cds-compiler",
+            "@sap/cds-dk",
+            "@sap/xssec",
+            "@types/jest",
+            "@types/lru-cache",
+            "@types/node",
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "eslint",
+            "eslint-config-prettier",
+            "eslint-plugin-import-x",
+            "eslint-plugin-prettier",
+            "eslint-plugin-vue",
+            "express",
+            "globals",
+            "jest",
+            "jest-junit",
+            "lru-cache",
+            "prettier",
+            "ts-jest",
+            "tsx",
+            "typescript"
+          ]
+        },
+        {
+          "path": "approuter/package.json",
+          "sha": "cbb6d484e63c0bf03a6094fe22bf256b3f56d0b7",
+          "size": 398,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/approuter"
+          ]
+        },
+        {
+          "path": "cli/package.json",
+          "sha": "45b301cb4a87f33ae6bfbf09a1db96313f01a77c",
+          "size": 1069,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/cds",
+            "@types/fs-extra",
+            "@types/inquirer",
+            "@types/jsdom",
+            "@types/node",
+            "@types/pdfkit",
+            "canvas",
+            "chalk",
+            "commander",
+            "fs-extra",
+            "inquirer",
+            "jsdom",
+            "pdfkit",
+            "qr-code-styling",
+            "tsx",
+            "typescript"
+          ]
+        },
+        {
+          "path": "app/driver-vue/package.json",
+          "sha": "87a2acf9f408ee89590c12724755ec9f707fbc31",
+          "size": 1878,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@faker-js/faker",
+            "@pinia/testing",
+            "@testing-library/vue",
+            "@types/leaflet",
+            "@types/leaflet.markercluster",
+            "@ui5/webcomponents",
+            "@ui5/webcomponents-base",
+            "@ui5/webcomponents-fiori",
+            "@ui5/webcomponents-icons",
+            "@ui5/webcomponents-icons-business-suite",
+            "@ui5/webcomponents-icons-tnt",
+            "@ui5/webcomponents-localization",
+            "@ui5/webcomponents-theming",
+            "@vite-pwa/assets-generator",
+            "@vitejs/plugin-vue",
+            "@vitest/coverage-v8",
+            "@vue/tsconfig",
+            "@vueuse/core",
+            "cross-fetch",
+            "happy-dom",
+            "leaflet",
+            "leaflet.markercluster",
+            "odata-query",
+            "pinia",
+            "typescript",
+            "vite",
+            "vite-plugin-pwa",
+            "vitest",
+            "vue",
+            "vue-cookies",
+            "vue-eslint-parser",
+            "vue-i18n",
+            "vue-router",
+            "vue-tsc"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-24T22:51:14+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T06:55:04+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -12803,23 +13981,81 @@
         "sap-commerce-cloud"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/easy-extension-samples/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "e5e482345f395cbc71666cc240831adb6f313026",
+      "readme_excerpt": "This repository provides sample",
+      "readme_headings": [
+        "Easy Extension Samples",
+        "Description",
+        "Disclaimer",
+        "How to Obtain Support",
+        "Contributing",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "This repository provides sample"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 1797,
+      "languages_bytes": {
+        "Groovy": 314086
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "build.gradle",
+          "sha": "09bd7ddfb54bb7cb6878c17529b9968bcd7e1471",
+          "size": 79,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "alternatecurrencyprice/build.gradle",
+          "sha": "e1988e0d5be0c6ca5e3dea3a0ad1e6e7b31c2900",
+          "size": 348,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "delivery-slot-management-btp/build.gradle",
+          "sha": "a58e3d2566b1b8d9034761e7b58dabe8b99bd725",
+          "size": 80,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "delivery-slot-management/build.gradle",
+          "sha": "c1b0b76cff6e7e54603150c9bccc878618e6eb15",
+          "size": 79,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "easy-tutorial-step1/build.gradle",
+          "sha": "a58e3d2566b1b8d9034761e7b58dabe8b99bd725",
+          "size": 80,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "easy-tutorial-step2/build.gradle",
+          "sha": "a58e3d2566b1b8d9034761e7b58dabe8b99bd725",
+          "size": 80,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-24T22:55:26+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:00:17+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -14398,23 +15634,56 @@
         "sap-solution-manager"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/frun-csa-policies-best-practices/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "f12964133699e67ab84c482ab871625e58ab0d13",
+      "readme_excerpt": "This project provides policies Installation steps will be To use those policies The number of check",
+      "readme_headings": [
+        "Description",
+        "Requirements",
+        "Download and Installation",
+        "Configuration",
+        "Limitations",
+        "Known Issues",
+        "How to obtain support",
+        "To-Do (upcoming changes)",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "This project provides policies"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Download and Installation",
+          "excerpt": "Installation steps will be"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "To use those policies"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Limitations",
+          "excerpt": "The number of check"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
+      "readme_bytes": 6715,
+      "languages_bytes": {
+        "PowerShell": 3559
+      },
+      "languages_status": "captured",
+      "manifest_status": "none_found",
       "manifest_paths": [],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-29T12:21:53+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:04:52+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -15140,23 +16409,45 @@
       "open_issues": 4,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/hana-cli-claude-plugin/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "eb06def2a563e8449f4d3a4ba33f6e0bb4fd6fc8",
+      "readme_excerpt": "In Claude Code, run: **Node.js** 22.0.0 or later",
+      "readme_headings": [
+        "hana-cli — Claude Code Plugin",
+        "Install",
+        "What You Get",
+        "Prerequisites",
+        "Database Connection",
+        "Example Usage",
+        "Documentation",
+        "License",
+        "Repository Governance",
+        "Contributing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Install",
+          "excerpt": "In Claude Code, run:"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "**Node.js** 22.0.0 or later"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 4593,
       "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
       "manifest_paths": [],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-25T00:16:41+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:09:15+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -15183,23 +16474,64 @@
       "open_issues": 3,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/hana-cli-vscode-mcp/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "038b4de9cc0b8c06c09d191fd7ee685f4c5e92ac",
+      "readme_excerpt": "Search for **\"SAP HANA This extension registers an **VS Code** 1.101.0 or",
+      "readme_headings": [
+        "SAP HANA CLI — VS Code MCP Server Extension",
+        "Install",
+        "What You Get",
+        "Prerequisites",
+        "Database Connection",
+        "How It Works",
+        "Example Prompts",
+        "Related Projects",
+        "License",
+        "Contributing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Install",
+          "excerpt": "Search for **\"SAP HANA"
+        },
+        {
+          "category": "Architecture and design",
+          "heading": "How It Works",
+          "excerpt": "This extension registers an"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "**VS Code** 1.101.0 or"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 4148,
+      "languages_bytes": {
+        "TypeScript": 450
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "89dc76dc9d655a3b5a33b41a6649d0d24b1868b0",
+          "size": 1136,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@types/node",
+            "@vscode/dts",
+            "typescript"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-25T00:20:29+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:13:39+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -15606,23 +16938,210 @@
         "vscode"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/hana-developer-cli-tool-example/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "8da2201fee3824fdb4f0c018df7918ca74674365",
+      "readme_excerpt": "This sample is intended If you would rather If you would rather This application primarily uses",
+      "readme_headings": [
+        "SAP HANA Developer Command Line Interface",
+        "⚠️ Important Notice - Major Updates (Feb/March 2026)",
+        "📚 Documentation",
+        "Run Documentation Locally",
+        "Open http://localhost:5173",
+        "Build For Production",
+        "Description",
+        "Supported Environments",
+        "Requirements / Download and Installation",
+        "Installation Methods",
+        "BTP CLI Installation",
+        "About the BTP CLI",
+        "Installing the BTP CLI with install-btp.sh",
+        "Verifying the Installation",
+        "Security",
+        "Connection Configuration Resolution Order",
+        "Examples",
+        "Project Structure and Documentation",
+        "Utils Documentation",
+        "HTTP Routes Documentation",
+        "Swagger/OpenAPI Documentation",
+        "Start the UI server",
+        "Open browser to Swagger UI",
+        "Get raw OpenAPI JSON specification",
+        "Web Applications (Fiori Launchpad UI)",
+        "MCP (Model Context Protocol) Integration",
+        "Standard Parameters and Conventions",
+        "Command Categories Overview",
+        "Global Standard Parameters",
+        "Common Command Parameters"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "This sample is intended"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Requirements / Download and Installation",
+          "excerpt": "If you would rather"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements / Download and Installation",
+          "excerpt": "If you would rather"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "This application primarily uses"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 42664,
+      "languages_bytes": {
+        "JavaScript": 2485468,
+        "TypeScript": 495118,
+        "Vue": 381927,
+        "Dockerfile": 1213,
+        "HTML": 619,
+        "Shell": 365
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "d0d02bb9fa76ba887240d711f533e2ce2de6776d",
+          "size": 9116,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@cap-js-community/odata-v2-adapter",
+            "@cap-js/graphql",
+            "@cap-js/hana",
+            "@cap-js/postgres",
+            "@cap-js/sqlite",
+            "@cap-js/telemetry",
+            "@inquirer/prompts",
+            "@json2csv/node",
+            "@modelcontextprotocol/sdk",
+            "@sap-cloud-sdk/resilience",
+            "@sap/cds",
+            "@sap/cds-common-content",
+            "@sap/cds-dk",
+            "@sap/cds-fiori",
+            "@sap/eslint-plugin-cds",
+            "@sap/textbundle",
+            "@sap/xsenv",
+            "@types/mocha",
+            "@types/node",
+            "@types/yargs",
+            "@wdio/cli",
+            "@wdio/globals",
+            "@wdio/local-runner",
+            "@wdio/mocha-framework",
+            "@wdio/spec-reporter",
+            "body-parser",
+            "c8",
+            "cds-swagger-ui-express",
+            "chai",
+            "chai-as-promised",
+            "chalk",
+            "check-node-version",
+            "chromedriver",
+            "cli-cursor",
+            "cli-highlight",
+            "cross-env",
+            "csv-parse",
+            "debug",
+            "didyoumean2",
+            "dotenv",
+            "eslint",
+            "esmock",
+            "exceljs",
+            "express",
+            "figures",
+            "glob",
+            "hdb",
+            "inquirer",
+            "js-convert-case",
+            "js-yaml",
+            "jszip",
+            "latest-version",
+            "marked",
+            "marked-terminal",
+            "mocha",
+            "mochawesome",
+            "mock-fs",
+            "multer",
+            "odata2openapi",
+            "open"
+          ]
+        },
+        {
+          "path": ".devcontainer/Dockerfile",
+          "sha": "0009278c8c89080e4e420dba1892c708b35c6805",
+          "size": 1213,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "agent-instructions/package.json",
+          "sha": "a09fe0c69f1faad2e6e1bfe3bcafe2d2da06e66e",
+          "size": 1292,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "docs/package.json",
+          "sha": "1441129b1322d5813cbced1119926b0b3453d75e",
+          "size": 763,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@agentmarkup/vite",
+            "mermaid",
+            "vitepress",
+            "vitepress-plugin-mermaid",
+            "vue"
+          ]
+        },
+        {
+          "path": "mcp-server/package.json",
+          "sha": "ae773fa2215125f39120cb5df7898083e08defd3",
+          "size": 562,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@modelcontextprotocol/sdk",
+            "@types/node",
+            "typescript"
+          ]
+        },
+        {
+          "path": "vscode-extension/package.json",
+          "sha": "e3e92affa3546aa3832bce472c8fc59fb4016587",
+          "size": 6289,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/cds",
+            "@sap/cds-dk",
+            "@types/express",
+            "@types/mocha",
+            "@types/node",
+            "@types/vscode",
+            "@vscode/test-electron",
+            "@vscode/vsce",
+            "esbuild",
+            "express",
+            "glob",
+            "mocha",
+            "typescript"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-25T00:35:42+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:18:04+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -15773,23 +17292,121 @@
         "sap-hana"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/hana-hdbext-promisfied-example/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "0acff939357c453dd47756e716ad3def4a57a961",
+      "readme_excerpt": "This repository contains high-level None",
+      "readme_headings": [
+        "SAP HANA Client Helpers — Node.js, Go & Python",
+        "Description",
+        "Motivation",
+        "Installation",
+        "hdbext variant",
+        "hdb variant (no @sap/hana-client dependency)",
+        "Usage",
+        "Creating a connection",
+        "Querying",
+        "Stored procedures",
+        "API Reference",
+        "Instance methods",
+        "Static helpers",
+        "Environment Configuration",
+        "CI / CD",
+        "Continuous Integration",
+        "Releasing the Go module",
+        "Releasing the Python package",
+        "Releasing the Node.js packages",
+        "Known Issues",
+        "How to obtain support",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "This repository contains high-level"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Known Issues",
+          "excerpt": "None"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 10298,
+      "languages_bytes": {
+        "JavaScript": 68930,
+        "Python": 23378,
+        "Go": 21945,
+        "Shell": 13455,
+        "TypeScript": 6845
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "hdb/package.json",
+          "sha": "2fcda256e0e601228b1e1ed9a334b6f51de2bf63",
+          "size": 1758,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/xsenv",
+            "@types/debug",
+            "@types/mocha",
+            "@types/node",
+            "@types/sap__xsenv",
+            "debug",
+            "dotenv",
+            "hdb",
+            "mocha",
+            "typescript"
+          ]
+        },
+        {
+          "path": "hdbext/package.json",
+          "sha": "16dde0d1617408371e8e278da0d3184c161d1e3c",
+          "size": 1707,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/hdbext",
+            "@sap/xsenv",
+            "@types/debug",
+            "@types/mocha",
+            "@types/node",
+            "@types/sap__xsenv",
+            "debug",
+            "dotenv",
+            "mocha",
+            "typescript"
+          ]
+        },
+        {
+          "path": "hdbhelper-py/pyproject.toml",
+          "sha": "088e3ce4393f371674fdcafcbff4de5088ca5345",
+          "size": 1320,
+          "content_status": "captured",
+          "dependency_hints": [
+            "hdbcli",
+            "pytest",
+            "pytest-asyncio"
+          ]
+        },
+        {
+          "path": "hdbhelper/go.mod",
+          "sha": "969ad09c0bbbb60074d31c42c29aebf7dbb44567",
+          "size": 168,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/SAP/go-hdb",
+            "golang.org/x/text"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-25T00:43:06+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:22:28+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -16173,23 +17790,120 @@
         "shine"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/hana-shine-xsa/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "cabf1de6b763a8dcdf19c2d7b1290deb7b33eaff",
+      "readme_excerpt": "SHINE for SAP HANA",
+      "readme_headings": [
+        "What is it",
+        "Overview",
+        "Releases",
+        "SAP HANA Extended Application Services, Advanced Model",
+        "Support",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "SHINE for SAP HANA"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 2936,
+      "languages_bytes": {
+        "JavaScript": 757829,
+        "HTML": 21995,
+        "CSS": 8347
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "core-db/package.json",
+          "sha": "deee73bf849d67d3d4541402bf95050ffb4bf684",
+          "size": 329,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/hana-client",
+            "@sap/hdi-deploy"
+          ]
+        },
+        {
+          "path": "core-node/package.json",
+          "sha": "7d0868e6d7bedc5795c067586f505c73083be720",
+          "size": 833,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@eslint/js",
+            "@sap/audit-logging",
+            "@sap/hdbext",
+            "@sap/jobs-client",
+            "@sap/logging",
+            "@sap/textbundle",
+            "@sap/xsenv",
+            "@sap/xssec",
+            "accept-language-parser",
+            "async",
+            "elementtree",
+            "eslint",
+            "express",
+            "globals",
+            "node-xlsx",
+            "node-zip",
+            "passport",
+            "promise",
+            "ws",
+            "xmldoc"
+          ]
+        },
+        {
+          "path": "core-xsjs/package.json",
+          "sha": "facfc488e9f719982532899af69bae7e24e8b427",
+          "size": 423,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/async-xsjs",
+            "@sap/xsenv",
+            "node-xlsx",
+            "node-zip",
+            "xmldoc"
+          ]
+        },
+        {
+          "path": "site-content/package.json",
+          "sha": "a713220eec74ec7e0697a659e836442a064369a6",
+          "size": 272,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/site-content-deployer"
+          ]
+        },
+        {
+          "path": "site-web/package.json",
+          "sha": "92de22a0eb6555f16929380133074e3a3c80360a",
+          "size": 246,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/site-entry"
+          ]
+        },
+        {
+          "path": "user-db/package.json",
+          "sha": "b71caf2ed9624d94db56c64f12da8624549e86e1",
+          "size": 348,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/hana-client",
+            "@sap/hdi-deploy"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-25T00:53:54+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:26:52+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -16872,23 +18586,72 @@
       "open_issues": 3,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/incidents-app/blob/main/readme.md",
+      "readme_path": "readme.md",
+      "readme_sha": "dbac29eb1594d1dd9e9cd90a11879f1495caa4b6",
+      "readme_excerpt": "Welcome to your new",
+      "readme_headings": [
+        "Getting Started",
+        "Next Steps",
+        "Learn More"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Getting Started",
+          "excerpt": "Welcome to your new"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 674,
+      "languages_bytes": {
+        "JavaScript": 9351,
+        "CAP CDS": 7164,
+        "HTML": 7122,
+        "Dockerfile": 548
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "75aca8440b5334aaff252354d37ec9a139b8d2c8",
+          "size": 1217,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@cap-js/cds-test",
+            "@cap-js/cds-types",
+            "@cap-js/hana",
+            "@cap-js/sqlite",
+            "@sap/cds",
+            "@sap/xssec",
+            "express"
+          ]
+        },
+        {
+          "path": ".devcontainer/Dockerfile",
+          "sha": "3f0d2c7c4ad17f7ea429dca04e4fe77f8d52e7bd",
+          "size": 548,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "app/incidents/package.json",
+          "sha": "599dea9aaae13711ed5ff1159cc600e9b1fe3ff3",
+          "size": 637,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/ux-ui5-tooling",
+            "@ui5/cli",
+            "ui5-task-zipper"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-25T01:19:05+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:31:16+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -16995,23 +18758,53 @@
         "visual-basic-for-applications"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/integrated-business-planning-excel-addin-vba-samples/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "587b5da7e9620304c9d628733cef8cac7005374e",
+      "readme_excerpt": "You can enhance planning To test the VBA To test these samples, ActiveX controls are used",
+      "readme_headings": [
+        "VBA Samples for SAP Integrated Business Planning (IBP), Add-in for Microsoft Excel",
+        "Description",
+        "Requirements",
+        "Download and Installation",
+        "Known Issues",
+        "How to obtain support",
+        "Contributing",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "You can enhance planning"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Download and Installation",
+          "excerpt": "To test the VBA"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "To test these samples,"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Known Issues",
+          "excerpt": "ActiveX controls are used"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 3695,
       "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
       "manifest_paths": [],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-25T01:26:17+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:35:42+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -19094,23 +20887,117 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/mee-samples/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "574038d0a764235ebad15a18c030c2b7380bdba9",
+      "readme_excerpt": "Repository to provide sample Specified in the individual Specified in the individual No issues are known",
+      "readme_headings": [
+        "BTP and BDC samples",
+        "Description",
+        "Requirements",
+        "Download and Installation",
+        "Known Issues",
+        "How to obtain support",
+        "Contributing",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "Repository to provide sample"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Download and Installation",
+          "excerpt": "Specified in the individual"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "Specified in the individual"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Known Issues",
+          "excerpt": "No issues are known"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 1578,
+      "languages_bytes": {
+        "Jupyter Notebook": 25420854,
+        "TypeScript": 68954,
+        "Python": 54777,
+        "CSS": 39325,
+        "JavaScript": 15071,
+        "HTML": 2702
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "SpeakAI Frontend Code/package.json",
+          "sha": "4d3a5b377f49538cea00737c7af5ba3b31983ceb",
+          "size": 2048,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@openui5/types",
+            "@sapui5/types",
+            "@ui5/cli",
+            "@ui5/linter",
+            "@wdio/cli",
+            "@wdio/local-runner",
+            "@wdio/mocha-framework",
+            "@wdio/spec-reporter",
+            "babel-plugin-istanbul",
+            "dompurify",
+            "eslint",
+            "globals",
+            "markdown-it",
+            "rimraf",
+            "ts-node",
+            "typescript",
+            "typescript-eslint",
+            "ui5-middleware-livereload",
+            "ui5-test-runner",
+            "ui5-tooling-transpile",
+            "wdio-ui5-service",
+            "ws"
+          ]
+        },
+        {
+          "path": "Hands-on Tutorial Building an AI Agent with human-in-the-loop control/2 Full Example/requirements.txt",
+          "sha": "efa30b3d28b4910ee1f0f4b0c0e0b5b01422fcac",
+          "size": 56,
+          "content_status": "captured",
+          "dependency_hints": [
+            "generative-ai-hub-sdk",
+            "langchain",
+            "langgraph",
+            "streamlit"
+          ]
+        },
+        {
+          "path": "Hands-on Tutorial Building an AI Agent with human-in-the-loop control/4 Workshop/requirements.txt",
+          "sha": "45ec951706fcfedff5a182d81c5dd4caf30e1b6a",
+          "size": 117,
+          "content_status": "captured",
+          "dependency_hints": [
+            "langchain-google-community",
+            "langchain-google-vertexai",
+            "langchain-mcp-adapters",
+            "langgraph",
+            "sap-ai-sdk-gen",
+            "streamlit-extras"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-25T02:49:09+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:40:06+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -19547,23 +21434,85 @@
         "samples-react-storefront"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/open-payment-framework-integration/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "8a76fc9ceee3dd788d43c3204741330e14ee23b0",
+      "readme_excerpt": "This repository provides **working 1. Replace the payment A licensed **SAP Commerce No known issues at",
+      "readme_headings": [
+        "SAP Commerce Cloud, Open Payment Framework",
+        "Overview",
+        "Before Importing",
+        "Environment Variables Explained",
+        "Requirements",
+        "Download and Installation",
+        "Known Issues",
+        "Troubleshooting",
+        "Contributing",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Overview",
+          "excerpt": "This repository provides **working"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Download and Installation",
+          "excerpt": "1. Replace the payment"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "A licensed **SAP Commerce"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Known Issues",
+          "excerpt": "No known issues at"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 4147,
       "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "samples/react-storefront/package.json",
+          "sha": "2fd307c7f18c8f4b6bbb78a57969ddee7e0f36ba",
+          "size": 940,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@eslint/eslintrc",
+            "@next/env",
+            "@types/node",
+            "@types/react",
+            "@types/react-dom",
+            "@types/react-redux",
+            "@types/react-router-dom",
+            "axios",
+            "eslint",
+            "eslint-config-next",
+            "next",
+            "opf-sdk",
+            "postcss",
+            "react",
+            "react-dom",
+            "react-redux",
+            "react-router-dom",
+            "react-toastify",
+            "sass",
+            "tailwindcss",
+            "typescript"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-29T12:29:53+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:44:18+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -19904,23 +21853,114 @@
         "sap-fiori"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/partner-reference-application-extension/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "ecaaf0ea15a5eaa32361c4f862e529a3d7da93e2",
+      "readme_excerpt": "In the dynamic landscape 0. Getting started and The application is based There aren't any known",
+      "readme_headings": [
+        "Partner Reference Application Extension 'Catering Management'",
+        "Description",
+        "About the Sample Extension Catering Management",
+        "Requirements",
+        "Overview",
+        "Tutorials",
+        "More Information",
+        "Known Issues",
+        "Get Support",
+        "License",
+        "Disclaimer"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "In the dynamic landscape"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Tutorials",
+          "excerpt": "0. Getting started and"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "The application is based"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Known Issues",
+          "excerpt": "There aren't any known"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 9288,
+      "languages_bytes": {
+        "JavaScript": 22330,
+        "HTML": 5168,
+        "CAP CDS": 5060,
+        "TypeScript": 416
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "partner-reference-extension-catering/package.json",
+          "sha": "ad643f3ecf095306108e5c90d1f63afc429fd6c1",
+          "size": 1161,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@cap-js/cds-types",
+            "@cap-js/sqlite",
+            "@sap/cds",
+            "@sap/cds-oyster",
+            "@sap/oyster-runtime",
+            "axios",
+            "chai",
+            "chai-as-promised",
+            "chai-subset",
+            "dotenv",
+            "express",
+            "jest",
+            "sinon"
+          ]
+        },
+        {
+          "path": "partner-reference-extension-catering-ui/caterer/package.json",
+          "sha": "35c0e25524ec4354bc91a8d54e07307a4beee282",
+          "size": 1786,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/ui5-builder-webide-extension",
+            "@ui5/cli",
+            "mbt",
+            "ui5-task-zipper",
+            "ui5-tooling-transpile"
+          ]
+        },
+        {
+          "path": "partner-reference-extension-catering-ui/caterer/pom.xml",
+          "sha": "20916bab0908efc17bcce5dfb538ee61e9ce8805",
+          "size": 924,
+          "content_status": "captured",
+          "dependency_hints": [
+            "caterer",
+            "fnf-parent-pom",
+            "translation-plugin"
+          ]
+        },
+        {
+          "path": "partner-reference-extension-catering/.base/package.json",
+          "sha": "bddf49ce180a6f389747e176a6023e7e000108ff",
+          "size": 1237,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-25T03:20:57+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:48:19+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -20277,23 +22317,76 @@
         "ux"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/project-aware-mcp-server/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "59d8b53b85878535d01154705366151814ab9b3d",
+      "readme_excerpt": "This repository contains the This project was created This project requires: Node.js If you find any",
+      "readme_headings": [
+        "Project Aware Demonstration MCP Server",
+        "About this project",
+        "Requirements and Setup",
+        "Fork the repository",
+        "Run",
+        "Maintain the catalog",
+        "Inspect the server",
+        "Further Documentation",
+        "Agentic engineering tools usage",
+        "Support, Feedback, Contributing",
+        "Security / Disclosure",
+        "Code of Conduct",
+        "Licensing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "About this project",
+          "excerpt": "This repository contains the"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Agentic engineering tools usage",
+          "excerpt": "This project was created"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements and Setup",
+          "excerpt": "This project requires: Node.js"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security / Disclosure",
+          "excerpt": "If you find any"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 8126,
+      "languages_bytes": {
+        "TypeScript": 11459
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "4f006121cb5f62180c5b52cd7316b7a3b86fa8e0",
+          "size": 681,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@modelcontextprotocol/node",
+            "@modelcontextprotocol/server",
+            "@types/node",
+            "tsx",
+            "typescript",
+            "yaml",
+            "zod"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-25T03:34:33+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:52:18+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -20860,23 +22953,53 @@
         "templates"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/s4hana-hana-audit-policies/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "d1cfc6934aa8742274119eb5dbede37100703e9d",
+      "readme_excerpt": "This project provides HANA Information how to list To use those policies If technical users (e.g.",
+      "readme_headings": [
+        "SAP HANA Audit Policy Templates for SAP S/4HANA",
+        "Description",
+        "Requirements",
+        "Download and Installation",
+        "Known Issues",
+        "How to obtain support",
+        "Contributing",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "This project provides HANA"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Download and Installation",
+          "excerpt": "Information how to list"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "To use those policies"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Known Issues",
+          "excerpt": "If technical users (e.g."
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 4017,
       "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
       "manifest_paths": [],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-25T04:22:18+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:56:18+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -21224,23 +23347,219 @@
       "open_issues": 12,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/sap-btp-ai-best-practices/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "9548122759d68cc677eda76bb48e999250875620",
+      "readme_excerpt": "This repository provides a 1. Clone the repository: SAP Business Technology Platform No known issues.",
+      "readme_headings": [
+        "SAP BTP AI Best Practices",
+        "Description",
+        "Plugin Marketplace",
+        "Requirements",
+        "Download and Installation",
+        "Repository Structure",
+        "Known Issues",
+        "How to obtain support",
+        "Contributing",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "This repository provides a"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Download and Installation",
+          "excerpt": "1. Clone the repository:"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "SAP Business Technology Platform"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Known Issues",
+          "excerpt": "No known issues."
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 3495,
+      "languages_bytes": {
+        "Jupyter Notebook": 47217019,
+        "Python": 22567786,
+        "JavaScript": 3853623,
+        "CSS": 1337138,
+        "HTML": 521849,
+        "TypeScript": 472049,
+        "Linear Programming": 396453,
+        "Shell": 112176,
+        "CAP CDS": 88070,
+        "Java": 31843,
+        "Mermaid": 544,
+        "Procfile": 407,
+        "Dockerfile": 108
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "use-cases/ai-log-analyzer/package.json",
+          "sha": "e14d8d43b0374d34f1a267e3658d780bfdbe3919",
+          "size": 2101,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@cap-js/cds-typer",
+            "@cap-js/cds-types",
+            "@cap-js/hana",
+            "@cap-js/sqlite",
+            "@sap-cloud-sdk/http-client",
+            "@sap-cloud-sdk/resilience",
+            "@sap/cds",
+            "@sap/cds-dk",
+            "@sap/xssec",
+            "@types/node",
+            "ajv",
+            "express",
+            "mbt",
+            "rimraf",
+            "typescript"
+          ]
+        },
+        {
+          "path": "use-cases/intelligent-procurement-assistant-with-contracts/requirements.txt",
+          "sha": "465cc6bc226a849cca5422f6f5edd1256aad1bbf",
+          "size": 220,
+          "content_status": "captured",
+          "dependency_hints": [
+            "PyPDF2",
+            "aioboto3",
+            "altair",
+            "bs4",
+            "google-api-core",
+            "google-auth",
+            "google-cloud-aiplatform",
+            "grpcio",
+            "hdbcli",
+            "langchain",
+            "langchain_community",
+            "langchain_openai",
+            "pandas",
+            "pydantic",
+            "python-dotenv",
+            "sap-ai-sdk-gen",
+            "streamlit",
+            "wheel"
+          ]
+        },
+        {
+          "path": "use-cases/intelligent-procurement-assistant/requirements.txt",
+          "sha": "465cc6bc226a849cca5422f6f5edd1256aad1bbf",
+          "size": 220,
+          "content_status": "captured",
+          "dependency_hints": [
+            "PyPDF2",
+            "aioboto3",
+            "altair",
+            "bs4",
+            "google-api-core",
+            "google-auth",
+            "google-cloud-aiplatform",
+            "grpcio",
+            "hdbcli",
+            "langchain",
+            "langchain_community",
+            "langchain_openai",
+            "pandas",
+            "pydantic",
+            "python-dotenv",
+            "sap-ai-sdk-gen",
+            "streamlit",
+            "wheel"
+          ]
+        },
+        {
+          "path": "use-cases/purchase-order-extractor/package.json",
+          "sha": "1c2442cecb95cfc84f64360c793f3667c7bfb4a2",
+          "size": 2369,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@cap-js/cds-typer",
+            "@cap-js/cds-types",
+            "@cap-js/hana",
+            "@cap-js/sqlite",
+            "@sap-cloud-sdk/http-client",
+            "@sap-cloud-sdk/resilience",
+            "@sap-cloud-sdk/util",
+            "@sap/cds",
+            "@sap/cds-dk",
+            "@sap/xssec",
+            "@types/node",
+            "cds-plugin-ui5",
+            "express",
+            "hdb",
+            "mbt",
+            "rimraf",
+            "tsx",
+            "typescript"
+          ]
+        },
+        {
+          "path": "use-cases/rfqx-doc-analysis-utilities/requirements.txt",
+          "sha": "790ad9dc856e1b1cb76f10666b6b2dbe3d398d02",
+          "size": 175,
+          "content_status": "captured",
+          "dependency_hints": [
+            "Pillow",
+            "PyMuPDF",
+            "generative-ai-hub-sdk",
+            "matplotlib",
+            "networkx",
+            "openpyxl",
+            "pandas",
+            "pathlib2",
+            "pdfplumber",
+            "plotly",
+            "python-dotenv",
+            "reportlab",
+            "st-link-analysis",
+            "streamlit",
+            "tabulate",
+            "tiktoken",
+            "xlrd"
+          ]
+        },
+        {
+          "path": "use-cases/vendor-selection-optimization/requirements.txt",
+          "sha": "700f1959a5f88b763da673c27ce4568de8484096",
+          "size": 160,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aiofiles",
+            "fastapi",
+            "generative-ai-hub-sdk",
+            "httpx",
+            "matplotlib",
+            "pandas",
+            "plotly",
+            "psutil",
+            "pulp",
+            "pydantic",
+            "python-dotenv",
+            "python-multipart",
+            "scipy",
+            "streamlit",
+            "uvicorn"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T13:08:08+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T08:00:19+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -21552,23 +23871,194 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/sap-devs-cli/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "03c97a6034504ee70da5c7d42c655d66b20b107d",
+      "readme_excerpt": "AI coding assistants have sap-devs version",
+      "readme_headings": [
+        "sap-devs cli",
+        "Documentation",
+        "Quick Start",
+        "Install (Windows, Scoop):",
+        "scoop bucket add sap-devs https://github.com/SAP-samples/sap-devs-cli.git",
+        "scoop install sap-devs",
+        "Install (macOS, Homebrew):",
+        "brew tap SAP-samples/sap-devs-cli https://github.com/SAP-samples/sap-devs-cli.git",
+        "brew install --cask sap-devs",
+        "Install (Linux or manual): download from GitHub Releases, extract, add to PATH",
+        "First-time setup",
+        "Keep content current",
+        "Inject SAP context into your AI tools",
+        "Executive Summary",
+        "Contributing",
+        "How to obtain support",
+        "Legal",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Executive Summary",
+          "excerpt": "AI coding assistants have"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Install (Linux or manual): download from GitHub Releases, extract, add to PATH",
+          "excerpt": "sap-devs version"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 5485,
+      "languages_bytes": {
+        "Go": 1280222,
+        "CSS": 205658,
+        "JavaScript": 31820,
+        "HTML": 18033,
+        "Vue": 7977,
+        "TypeScript": 6427,
+        "Ruby": 1310,
+        "PowerShell": 1307
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "go.mod",
+          "sha": "5b1b58bfc3216c6593d2eb1ebaf0af8542e756a8",
+          "size": 3632,
+          "content_status": "captured",
+          "dependency_hints": [
+            "charm.land/bubbles/v2",
+            "charm.land/bubbletea/v2",
+            "charm.land/huh/v2",
+            "charm.land/lipgloss/v2",
+            "github.com/JohannesKaufmann/dom",
+            "github.com/JohannesKaufmann/html-to-markdown/v2",
+            "github.com/alecthomas/chroma/v2",
+            "github.com/andybalholm/cascadia",
+            "github.com/atotto/clipboard",
+            "github.com/aymanbagabas/go-osc52/v2",
+            "github.com/aymerick/douceur",
+            "github.com/catppuccin/go",
+            "github.com/charmbracelet/bubbletea",
+            "github.com/charmbracelet/colorprofile",
+            "github.com/charmbracelet/glamour",
+            "github.com/charmbracelet/lipgloss",
+            "github.com/charmbracelet/ultraviolet",
+            "github.com/charmbracelet/x/ansi",
+            "github.com/charmbracelet/x/cellbuf",
+            "github.com/charmbracelet/x/exp/ordered",
+            "github.com/charmbracelet/x/exp/slice",
+            "github.com/charmbracelet/x/exp/strings",
+            "github.com/charmbracelet/x/term",
+            "github.com/charmbracelet/x/termios",
+            "github.com/charmbracelet/x/windows",
+            "github.com/clipperhouse/displaywidth",
+            "github.com/clipperhouse/uax29/v2",
+            "github.com/danieljoos/wincred",
+            "github.com/davecgh/go-spew",
+            "github.com/dlclark/regexp2",
+            "github.com/dustin/go-humanize",
+            "github.com/erikgeiser/coninput",
+            "github.com/godbus/dbus/v5",
+            "github.com/google/jsonschema-go",
+            "github.com/google/uuid",
+            "github.com/gorilla/css",
+            "github.com/inconshreveable/mousetrap",
+            "github.com/lucasb-eyer/go-colorful",
+            "github.com/mark3labs/mcp-go",
+            "github.com/mattn/go-isatty",
+            "github.com/mattn/go-localereader",
+            "github.com/mattn/go-runewidth",
+            "github.com/microcosm-cc/bluemonday",
+            "github.com/mitchellh/hashstructure/v2",
+            "github.com/muesli/ansi",
+            "github.com/muesli/cancelreader",
+            "github.com/muesli/reflow",
+            "github.com/muesli/termenv",
+            "github.com/pkg/browser",
+            "github.com/pmezard/go-difflib",
+            "github.com/rivo/uniseg",
+            "github.com/santhosh-tekuri/jsonschema/v6",
+            "github.com/spf13/cast",
+            "github.com/spf13/cobra",
+            "github.com/spf13/pflag",
+            "github.com/stretchr/testify",
+            "github.com/xo/terminfo",
+            "github.com/yosida95/uritemplate/v3",
+            "github.com/yuin/goldmark",
+            "github.com/yuin/goldmark-emoji"
+          ]
+        },
+        {
+          "path": "docs-site/package.json",
+          "sha": "6f36209550b1ea23dc17e106cc6b8df39c3020de",
+          "size": 487,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap-theming/theming-base-content",
+            "fundamental-styles",
+            "mermaid",
+            "vitepress",
+            "vitepress-plugin-mermaid",
+            "vue"
+          ]
+        },
+        {
+          "path": "cmd/sap-devs-tray/go.mod",
+          "sha": "7ca3878b27d8be79b44e103f9e1bf2ce092515dc",
+          "size": 2118,
+          "content_status": "captured",
+          "dependency_hints": [
+            "dario.cat/mergo",
+            "github.com/Microsoft/go-winio",
+            "github.com/ProtonMail/go-crypto",
+            "github.com/adrg/xdg",
+            "github.com/bep/debounce",
+            "github.com/cloudflare/circl",
+            "github.com/coder/websocket",
+            "github.com/cyphar/filepath-securejoin",
+            "github.com/ebitengine/purego",
+            "github.com/emirpasic/gods",
+            "github.com/go-git/gcfg",
+            "github.com/go-git/go-billy/v5",
+            "github.com/go-git/go-git/v5",
+            "github.com/go-ole/go-ole",
+            "github.com/godbus/dbus/v5",
+            "github.com/golang/groupcache",
+            "github.com/google/uuid",
+            "github.com/jbenet/go-context",
+            "github.com/jchv/go-winloader",
+            "github.com/kevinburke/ssh_config",
+            "github.com/klauspost/cpuid/v2",
+            "github.com/leaanthony/go-ansi-parser",
+            "github.com/leaanthony/u",
+            "github.com/lmittmann/tint",
+            "github.com/mattn/go-colorable",
+            "github.com/mattn/go-isatty",
+            "github.com/pjbgf/sha1cd",
+            "github.com/pkg/browser",
+            "github.com/rivo/uniseg",
+            "github.com/samber/lo",
+            "github.com/sergi/go-diff",
+            "github.com/skeema/knownhosts",
+            "github.com/wailsapp/go-webview2",
+            "github.com/wailsapp/wails/v3",
+            "github.com/xanzy/ssh-agent",
+            "golang.org/x/crypto",
+            "golang.org/x/net",
+            "golang.org/x/sys",
+            "golang.org/x/text",
+            "gopkg.in/warnings.v0",
+            "gopkg.in/yaml.v3"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T13:12:31+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T08:04:19+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -25263,23 +27753,45 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/teched2026-AD164/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "f81b6ad5c739b9a249c0f9edd0de7616b5b7a477",
+      "readme_excerpt": "This repository contains the The requirements to follow",
+      "readme_headings": [
+        "Session AD164 - Generate agentic workflows using SAP-managed n8n in Joule Studio",
+        "Description",
+        "Overview",
+        "Requirements",
+        "Solution Progression",
+        "Exercises",
+        "Contributing",
+        "Code of Conduct",
+        "How to obtain support",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "This repository contains the"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "The requirements to follow"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 4580,
       "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
       "manifest_paths": [],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-25T06:48:21+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T08:08:18+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -28017,23 +30529,45 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/teched2026-JW163/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "ac7a40affb7991f1f1d987dc8165b457e3254d89",
+      "readme_excerpt": "This repository contains the The requirements to follow",
+      "readme_headings": [
+        "JW163 | From SAP Fiori elements to agent to Joule Work: The full stack, hands-on",
+        "Description",
+        "Overview",
+        "The three parts",
+        "Requirements",
+        "Exercises",
+        "How to obtain support",
+        "Contributing",
+        "Code of Conduct",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "This repository contains the"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "The requirements to follow"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 4495,
       "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
       "manifest_paths": [],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T13:20:55+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T08:12:06+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -28690,23 +31224,71 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/teched2026-RA162/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "5ee824518f5941714b609a10a030f4796585bcbe",
+      "readme_excerpt": "This repository contains the For the Hands-on session,",
+      "readme_headings": [
+        "Containing Files",
+        "RA162 - SAP-RPT and TabPFN: Get started with tabular foundation models",
+        "Description",
+        "Overview",
+        "Requirements",
+        "Exercises",
+        "Setup",
+        "Contributing",
+        "Code of Conduct",
+        "How to obtain support",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "This repository contains the"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "For the Hands-on session,"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 3879,
+      "languages_bytes": {
+        "Jupyter Notebook": 493226,
+        "Python": 41427
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "exercises/requirements.txt",
+          "sha": "51d9a78c0e29faf77478309236ee85bd76708a2a",
+          "size": 195,
+          "content_status": "captured",
+          "dependency_hints": [
+            "jupyterlab",
+            "matplotlib",
+            "nbformat",
+            "numpy",
+            "pandas",
+            "pyarrow",
+            "python-dotenv",
+            "requests",
+            "scikit-learn",
+            "seaborn",
+            "shap",
+            "tqdm",
+            "xgboost"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-25T19:25:32+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T08:15:54+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -30101,23 +32683,46 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/teched2026-XP265/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "7d51a5d2d500ca11a26c56d07d6cc9cba9ef4ba6",
+      "readme_excerpt": "This repository contains the A GitHub account to",
+      "readme_headings": [
+        "XP265 - Define, generate, deploy: AI-driven spec-first Terraform",
+        "Description",
+        "Overview",
+        "Requirements",
+        "Exercises",
+        "Troubleshooting",
+        "Where to find more information about the spec-kit?",
+        "Contributing",
+        "Code of Conduct",
+        "How to obtain support",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "This repository contains the"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "A GitHub account to"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 5930,
       "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
       "manifest_paths": [],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T13:24:55+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T08:19:44+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -30144,23 +32749,41 @@
       "open_issues": 34,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/teched2026-XP266/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "a8e2f4f17668f9f12bdede8c63a11928e4112d7a",
+      "readme_excerpt": "This repository contains the",
+      "readme_headings": [
+        "XP266 - Ship your own sandboxed AI operations agent to Kyma in two hours",
+        "Description",
+        "Overview",
+        "Requirements",
+        "Exercises",
+        "Appendix",
+        "See it live — SAP TechEd 2026 (XP266)",
+        "Contributing",
+        "Code of Conduct",
+        "How to obtain support",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "This repository contains the"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 13526,
       "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
       "manifest_paths": [],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T13:28:55+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T08:23:20+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -30438,23 +33061,46 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/teched2026-XP270/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "b7b5c33a3c138307ed69521f70af029cf18c75d2",
+      "readme_excerpt": "This repository contains the Basic knowledge of AI",
+      "readme_headings": [
+        "XP270 - Get Hands-On: Build, Orchestrate & Monitor your AI Agents",
+        "Description",
+        "Overview",
+        "Requirements",
+        "Business Scenario",
+        "Exercises",
+        "Related Sessions",
+        "Contributing",
+        "Code of Conduct",
+        "How to obtain support",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "This repository contains the"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "Basic knowledge of AI"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 5056,
       "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
       "manifest_paths": [],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T13:32:55+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T08:27:01+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -30616,23 +33262,117 @@
         "wip"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/ui5-cap-event-app/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "10f37fc3e03dc522b8bbd6cd6cac8a7cc01e6133",
+      "readme_excerpt": "This app uses simple 1. Clone the project. Node.js (latest LTS version The local database uses",
+      "readme_headings": [
+        "ui5-cap-event-app",
+        "Description",
+        "Requirements",
+        "Download and Installation",
+        "Running the Project",
+        "Building the Project",
+        "Debugging the Project",
+        "Debugging with VSCode",
+        "Limitations",
+        "How to obtain support",
+        "References",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "This app uses simple"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Download and Installation",
+          "excerpt": "1. Clone the project."
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "Node.js (latest LTS version"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Limitations",
+          "excerpt": "The local database uses"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 4849,
+      "languages_bytes": {
+        "JavaScript": 14318,
+        "HTML": 6732,
+        "CAP CDS": 3379
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "725c183696ea41f925c8ebd5fcb319be10becd43",
+          "size": 1575,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cpy-cli",
+            "lockfile-lint",
+            "mkdirp",
+            "rimraf"
+          ]
+        },
+        {
+          "path": "packages/server/package.json",
+          "sha": "647549dc5d9e91d68cd6edef69119e8f9afb9659",
+          "size": 742,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@cap-js/sqlite",
+            "@sap/cds",
+            "@sap/cds-dk",
+            "cds-plugin-ui5",
+            "express",
+            "passport",
+            "rimraf",
+            "ui5-cap-event-app-ui-admin",
+            "ui5-cap-event-app-ui-form"
+          ]
+        },
+        {
+          "path": "packages/ui-admin/package.json",
+          "sha": "194e9f8d322a2c06b525e9c7db82f8475a75cd86",
+          "size": 461,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@ui5/cli",
+            "rimraf",
+            "ui5-cap-event-app-server",
+            "ui5-middleware-cap",
+            "ui5-middleware-livereload"
+          ]
+        },
+        {
+          "path": "packages/ui-form/package.json",
+          "sha": "82e77baa95c102efc1e55be86d2d9e2c2732afc2",
+          "size": 456,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@ui5/cli",
+            "rimraf",
+            "ui5-cap-event-app-server",
+            "ui5-middleware-cap",
+            "ui5-middleware-livereload"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T13:48:56+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T08:30:26+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -30886,23 +33626,88 @@
         "ui5"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/ui5-joule-frontend-actions/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "c579328b8da41c3d24703408edfc2f1813cc0d84",
+      "readme_excerpt": "This sample UI5 application git clone https://github.com/SAP-samples/ui5-joule-frontend-actions.git cd 1. A current Node.js No known code issues.",
+      "readme_headings": [
+        "UI5 Sample for Demonstrating Joule Frontend Actions",
+        "Description",
+        "Requirements",
+        "Preparation",
+        "1. Clone the project and install the dependencies",
+        "2. Log in to Joule",
+        "3. Deploy the digital assistant",
+        "4. Adapt the HTML files which load Joule",
+        "Standalone Application",
+        "SAP Fiori Launchpad Integration",
+        "Run the App",
+        "Application Architecture",
+        "Generic Frontend Actions (provided by the framework)",
+        "JouleConnector — Registration of custom Frontend Actions",
+        "App-Specific Custom Frontend Actions",
+        "Explanation of Joule-specific code sections",
+        "1. The Joule Capability",
+        "General Structure",
+        "Scenarios",
+        "Functions",
+        "I18n",
+        "2. The Frontend Actions Implementation",
+        "Why app-specific actions?",
+        "Frontend Actions in Other UI Technologies",
+        "Known Issues",
+        "Joule Loading Requirements",
+        "How to obtain support",
+        "Contributing",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "This sample UI5 application"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "1. Clone the project and install the dependencies",
+          "excerpt": "git clone https://github.com/SAP-samples/ui5-joule-frontend-actions.git cd"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "1. A current Node.js"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Known Issues",
+          "excerpt": "No known code issues."
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 20252,
+      "languages_bytes": {
+        "HTML": 6835,
+        "JavaScript": 3792
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "223ca35892f8779e797361678312b4adb20bd757",
+          "size": 473,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@ui5/cli",
+            "lockfile-lint"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T13:52:56+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T08:33:49+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -31119,23 +33924,151 @@
         "ui5"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/ui5-p13n-tutorial/blob/main/readme.md",
+      "readme_path": "readme.md",
+      "readme_sha": "5131c6b6d955b0d12aa63d1f852002e13e4958fa",
+      "readme_excerpt": "In this tutorial you sap.m.p13n.Engine sap.ui.fl.variants.VariantManagement A current version of No known issues.",
+      "readme_headings": [
+        "P13nify Everything - Personalization for Any Control",
+        "Description",
+        "UI5 Components in Focus",
+        "Exercises",
+        "Final Application",
+        "Requirements",
+        "Technical Requirements",
+        "Required Knowledge",
+        "Known Issues",
+        "How to obtain support",
+        "Contributing",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Description",
+          "excerpt": "In this tutorial you"
+        },
+        {
+          "category": "Architecture and design",
+          "heading": "UI5 Components in Focus",
+          "excerpt": "sap.m.p13n.Engine sap.ui.fl.variants.VariantManagement"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Technical Requirements",
+          "excerpt": "A current version of"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Known Issues",
+          "excerpt": "No known issues."
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 4082,
+      "languages_bytes": {
+        "TypeScript": 57809,
+        "HTML": 11630
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "exercises/ex01/sample.p13n/package.json",
+          "sha": "fb24c1c857de533ec998f63cf58ae9c5f950272e",
+          "size": 553,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@openui5/types",
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "@ui5/cli",
+            "typescript",
+            "ui5-middleware-livereload",
+            "ui5-tooling-transpile"
+          ]
+        },
+        {
+          "path": "exercises/ex02/sample.p13n/package.json",
+          "sha": "fb24c1c857de533ec998f63cf58ae9c5f950272e",
+          "size": 553,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@openui5/types",
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "@ui5/cli",
+            "typescript",
+            "ui5-middleware-livereload",
+            "ui5-tooling-transpile"
+          ]
+        },
+        {
+          "path": "exercises/ex03/sample.p13n/package.json",
+          "sha": "fb24c1c857de533ec998f63cf58ae9c5f950272e",
+          "size": 553,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@openui5/types",
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "@ui5/cli",
+            "typescript",
+            "ui5-middleware-livereload",
+            "ui5-tooling-transpile"
+          ]
+        },
+        {
+          "path": "exercises/ex04/sample.p13n/package.json",
+          "sha": "fb24c1c857de533ec998f63cf58ae9c5f950272e",
+          "size": 553,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@openui5/types",
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "@ui5/cli",
+            "typescript",
+            "ui5-middleware-livereload",
+            "ui5-tooling-transpile"
+          ]
+        },
+        {
+          "path": "exercises/ex05/sample.p13n/package.json",
+          "sha": "fb24c1c857de533ec998f63cf58ae9c5f950272e",
+          "size": 553,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@openui5/types",
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "@ui5/cli",
+            "typescript",
+            "ui5-middleware-livereload",
+            "ui5-tooling-transpile"
+          ]
+        },
+        {
+          "path": "exercises/ex06/sample.p13n/package.json",
+          "sha": "fb24c1c857de533ec998f63cf58ae9c5f950272e",
+          "size": 553,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@openui5/types",
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "@ui5/cli",
+            "typescript",
+            "ui5-middleware-livereload",
+            "ui5-tooling-transpile"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-25T20:40:59+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T08:37:14+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -31409,23 +34342,198 @@
         "ui5"
       ],
       "last_seen_scan_id": "2026-12-13T14:57:47+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/SAP-samples/ui5-typescript-tutorial/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "5f81e44f28de2ec1f5c591d079e1f9489f3ec19a",
+      "readme_excerpt": "This brief (~2 hours) Updated 2023 tutorial for A current version of",
+      "readme_headings": [
+        "ui5-typescript-tutorial - Learn App Development in UI5 with TypeScript",
+        "Overview",
+        "Requirements",
+        "Technical Requirements",
+        "Required Knowledge",
+        "Exercises - Get Started!",
+        "References",
+        "Used APIs",
+        "Weather interpretation codes",
+        "Other References",
+        "How to obtain support",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Overview",
+          "excerpt": "This brief (~2 hours)"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "ui5-typescript-tutorial - Learn App Development in UI5 with TypeScript",
+          "excerpt": "Updated 2023 tutorial for"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Technical Requirements",
+          "excerpt": "A current version of"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 7038,
+      "languages_bytes": {
+        "TypeScript": 71702,
+        "HTML": 17017,
+        "JavaScript": 16054
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "generator/package.json",
+          "sha": "dcb2f7c0806dae119a32b1a972234d5e22e925f1",
+          "size": 1576,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@prettier/plugin-xml",
+            "chalk",
+            "eslint",
+            "eslint-plugin-jsdoc",
+            "glob",
+            "husky",
+            "lint-staged",
+            "npm-run-all",
+            "package-json",
+            "prettier",
+            "prettier-plugin-properties",
+            "pretty-quick",
+            "semver",
+            "upath",
+            "yeoman-assert",
+            "yeoman-generator",
+            "yeoman-test",
+            "yosay"
+          ]
+        },
+        {
+          "path": "exercises/ex1/com.myorg.myapp/package.json",
+          "sha": "1543dbd47d6a06dc5594d91122c968397dd7b6c8",
+          "size": 1203,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@eslint/js",
+            "@openui5/types",
+            "@ui5/cli",
+            "eslint",
+            "karma",
+            "karma-chrome-launcher",
+            "karma-coverage",
+            "karma-ui5",
+            "karma-ui5-transpile",
+            "rimraf",
+            "typescript",
+            "typescript-eslint",
+            "ui5-middleware-livereload",
+            "ui5-tooling-transpile"
+          ]
+        },
+        {
+          "path": "exercises/ex2/com.myorg.myapp/package.json",
+          "sha": "1543dbd47d6a06dc5594d91122c968397dd7b6c8",
+          "size": 1203,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@eslint/js",
+            "@openui5/types",
+            "@ui5/cli",
+            "eslint",
+            "karma",
+            "karma-chrome-launcher",
+            "karma-coverage",
+            "karma-ui5",
+            "karma-ui5-transpile",
+            "rimraf",
+            "typescript",
+            "typescript-eslint",
+            "ui5-middleware-livereload",
+            "ui5-tooling-transpile"
+          ]
+        },
+        {
+          "path": "exercises/ex3/com.myorg.myapp/package.json",
+          "sha": "1543dbd47d6a06dc5594d91122c968397dd7b6c8",
+          "size": 1203,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@eslint/js",
+            "@openui5/types",
+            "@ui5/cli",
+            "eslint",
+            "karma",
+            "karma-chrome-launcher",
+            "karma-coverage",
+            "karma-ui5",
+            "karma-ui5-transpile",
+            "rimraf",
+            "typescript",
+            "typescript-eslint",
+            "ui5-middleware-livereload",
+            "ui5-tooling-transpile"
+          ]
+        },
+        {
+          "path": "exercises/ex4/com.myorg.myapp/package.json",
+          "sha": "709312edaddd8ab14f566a7e2b9bd744c7aece8f",
+          "size": 1291,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@eslint/js",
+            "@openui5/types",
+            "@ui5/cli",
+            "eslint",
+            "karma",
+            "karma-chrome-launcher",
+            "karma-coverage",
+            "karma-ui5",
+            "karma-ui5-transpile",
+            "nominatim-client",
+            "rimraf",
+            "typescript",
+            "typescript-eslint",
+            "ui5-middleware-livereload",
+            "ui5-tooling-modules",
+            "ui5-tooling-transpile"
+          ]
+        },
+        {
+          "path": "exercises/ex5/com.myorg.myapp/package.json",
+          "sha": "555fc6df0af96ab4f628a54e6d7c7dfb965a5ec1",
+          "size": 1334,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@eslint/js",
+            "@openui5/types",
+            "@ui5/cli",
+            "@ui5/ts-interface-generator",
+            "eslint",
+            "karma",
+            "karma-chrome-launcher",
+            "karma-coverage",
+            "karma-ui5",
+            "karma-ui5-transpile",
+            "nominatim-client",
+            "rimraf",
+            "typescript",
+            "typescript-eslint",
+            "ui5-middleware-livereload",
+            "ui5-tooling-modules",
+            "ui5-tooling-transpile"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-25T20:47:35+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T08:40:38+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -33632,6 +36740,6 @@
   "refresh_in_progress": false,
   "repository_count": 372,
   "retrieved_at": "2026-12-13T14:58:04+00:00",
-  "enrichment_cursor": "sap-samples/xsc-to-native-hana-cloud",
-  "last_enrichment_run_at": "2026-12-06T14:04:16+00:00"
+  "enrichment_cursor": "sap-samples/ui5-typescript-tutorial",
+  "last_enrichment_run_at": "2026-12-14T08:40:38+00:00"
 }

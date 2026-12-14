@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:02:53+00:00
+- Generated: 2026-12-14T09:12:37+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript, Python, Shell, JavaScript, CSS, HTML
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @asr/data-models, @aws-cdk/aws-bedrock-agentcore-alpha, @aws-lambda-powertools/batch, @aws-lambda-powertools/commons, @aws-lambda-powertools/logger, @aws-lambda-powertools/tracer, @aws-sdk/client-dynamodb, @aws-sdk/client-organizations, @aws-sdk/client-s3, @aws-sdk/client-sfn, @aws-sdk/client-ssm, @aws-sdk/lib-dynamodb, @aws-solutions-constructs/aws-cloudfront-s3, @aws-solutions-constructs/aws-eventbridge-sqs, @cdklabs/cdk-ssm-documents, @eslint/js, @types/aws-lambda, @types/jest, @types/js-yaml, @types/node, aws-cdk, aws-cdk-lib, aws-lambda-powertools, aws-sdk-client-mock, boto3, compare-versions, constructs, eslint, eslint-config-prettier, eslint-plugin-headers, eslint-plugin-prettier, fast-check, globals, jest, js-yaml, minimist, nock, pako, prettier, source-map-support, ts-jest, tsx, typescript, typescript-eslint, urllib3, zod
 - Build/package tools: npm-compatible manifest, Python project manifest
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: pyproject.toml, deployment/pyproject.toml, source/package.json, deployment/manifest-generator/package.json, deployment/utils/package.json, source/blueprints/pyproject.toml
 - Sampled source files: source/webui/src/__tests__/server.ts, deployment/manifest-generator/app.js, source/blueprints/jira/cdk/bin/app.ts, source/blueprints/servicenow/cdk/bin/app.ts
 - Git tree state: captured
-- Evidence fingerprint: 9e6a82410401639c46704bbc470c48e17a0553f0fdb4b673fb66f2a0c10a285c
+- Evidence fingerprint: 42dd2590c429598f754083e5327801dfe944b2257b39de82b7bd6fc395f913ac
 
 ## Unverified / unknown
 

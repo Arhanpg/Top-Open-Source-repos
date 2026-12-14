@@ -6,8 +6,8 @@
 - Repository: [swiftlang/swift-networking-types](https://github.com/swiftlang/swift-networking-types)
 - Default branch: main
 - README: [Open upstream README](https://github.com/swiftlang/swift-networking-types/blob/main/README.md)
-- README blob SHA: 96ec79e193ec114939dd68de1689c3afdca13b94
-- README bytes captured: 25
+- README blob SHA: 6b50ea2d90019d9dc16b11687a95b2496af74611
+- README bytes captured: 1850
 - README truncated at capture limit: False
 - Repository ID: 1370269878
 - Evidence state: evidence captured; manual review pending
@@ -23,21 +23,34 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:42:55+00:00
+- Captured: 2026-12-14T08:10:18+00:00
 
 ### Short excerpt (up to 300 words)
 
-> No README excerpt captured. Use the upstream README link.
+> import NetworkingTypes let address swift-networking-types requires Swift 6.4
 
 ### README headings
 
-- swift-networking-types
+- Swift Networking Types
+- Getting Started
+- Prerequisites
+- Adding the Package
+- Usage
+- Building and Testing
+- Versioning
+- Contributing
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-No selected README section excerpts were captured.
+### Getting started and usage: Usage
+
+> import NetworkingTypes let address
+
+### Technology and requirements: Prerequisites
+
+> swift-networking-types requires Swift 6.4
 
 ## GitHub language statistics
 
@@ -45,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 55,674 |
+| Swift | 57,542 |
 
 ## Build and dependency manifest paths
 
@@ -64,8 +77,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 19
 - Forks at capture: 7
-- Last updated: 2026-11-09T16:40:19Z
-- Last pushed: 2026-12-05T01:13:52Z
+- Last updated: 2026-12-07T18:40:45Z
+- Last pushed: 2026-12-09T12:29:03Z
 - Topics: Not supplied
 
 ## Required manual review

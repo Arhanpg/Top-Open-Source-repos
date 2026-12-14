@@ -6,8 +6,8 @@
 - Repository: [microsoft/Structured-Entity-Extraction](https://github.com/microsoft/Structured-Entity-Extraction)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/Structured-Entity-Extraction/blob/main/README.md)
-- README blob SHA: 4c6da6e81d9310dd1345a6d7daa353aad90e6098
-- README bytes captured: 4406
+- README blob SHA: 40af8850a3678974befbbe6e8973d52935e4adad
+- README bytes captured: 4137
 - README truncated at capture limit: False
 - Repository ID: 865543745
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T21:07:00+00:00
+- Captured: 2026-12-14T07:51:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,7 +36,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Install Dependencies
 - Directory structure
 - Run the code
-- Citation and Contact
+- Citation
 
 ## README section evidence excerpts
 
@@ -69,14 +69,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 53
 - Forks at capture: 10
-- Last updated: 2026-11-09T15:46:57Z
-- Last pushed: 2026-11-09T15:46:51Z
+- Last updated: 2026-12-11T15:59:21Z
+- Last pushed: 2026-12-11T15:54:42Z
 - Topics: Not supplied
 
 ## Required manual review

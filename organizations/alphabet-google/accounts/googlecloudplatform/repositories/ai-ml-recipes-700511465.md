@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/ai-ml-recipes](https://github.com/GoogleCloudPlatform/ai-ml-recipes)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/ai-ml-recipes/blob/main/README.md)
-- README blob SHA: 09bf8d5531b6000fc19512440dd81997ca60ab00
-- README bytes captured: 12172
+- README blob SHA: 66b2374983c97c6b755f02ed8ac3c79155a52a7b
+- README bytes captured: 14756
 - README truncated at capture limit: False
 - Repository ID: 700511465
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:03:36+00:00
+- Captured: 2026-12-14T05:58:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,12 +31,13 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- AI/ML Recipes for Vertex AI, Serverless Spark and BigQuery
+- AI/ML Recipes for Gemini Enterprise, Managed Service for Apache Spark, and BigQuery
 - Notebooks
+- Spark Hub Code Samples
 - Public Datasets
 - Antigravity <img src="docs/images/google_data_cloud/antigravity-color.svg" height="24" style="vertical-align: middle;"/> Data Cloud extension
 - Cloud Code VSCode extension
-- Usage in Vertex AI Workbench notebooks
+- Usage in Gemini Enterprise Workbench notebooks
 - Usage in your local environment
 - BigQuery Jupyter Plugin
 - Contributing
@@ -48,7 +49,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Getting started and usage: Usage in Vertex AI Workbench notebooks
+### Getting started and usage: Usage in Gemini Enterprise Workbench notebooks
 
 > These notebooks are available
 
@@ -58,14 +59,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 5,686,746 |
-| Python | 28,142 |
+| Jupyter Notebook | 4,560,753 |
+| Python | 66,908 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- requirements.txt (capture: captured) — dependency clues: bigquery-jupyter-plugin, google-auth, google-cloud, google-cloud-storage, google-genai, imblearn, jupyterlab, notebook, numpy, pandas, pyspark, scikit-learn, seaborn, streamlit
+- requirements.txt (capture: captured) — dependency clues: bigframes, bigquery-jupyter-plugin, google-auth, google-cloud-bigquery, google-cloud-dataproc, google-cloud-spark-connect, google-cloud-storage, google-genai, jupyterlab, matplotlib, nbformat, notebook, numpy, pandas, pyspark, scikit-learn, seaborn, streamlit
 - notebooks/spark-hub-code-samples/51-dbt-pipelines/requirements.txt (capture: captured) — dependency clues: dataproc-spark-connect, dbt-core, dbt-spark, google-cloud-dataproc, pyspark
 
 - Manifest scan truncated by GitHub: False
@@ -77,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 84
+- Stars at capture: 85
 - Forks at capture: 33
-- Last updated: 2026-11-12T02:48:37Z
-- Last pushed: 2026-11-12T18:39:39Z
+- Last updated: 2026-11-24T19:06:53Z
+- Last pushed: 2026-12-08T17:14:55Z
 - Topics: bigframes, bigquery, bigquery-ml, dataproc, gemini, google, google-cloud, spark, vertex-ai
 
 ## Required manual review

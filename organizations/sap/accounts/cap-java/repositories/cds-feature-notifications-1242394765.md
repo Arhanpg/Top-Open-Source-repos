@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-java/cds-feature-notifications/blob/main/README.md)
 - README blob SHA: 3b1e7e21c01d8291d92a19a7a18fc6a4ddbc82bd
+- README bytes captured: 47688
+- README truncated at capture limit: False
 - Repository ID: 1242394765
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:36:04+00:00
+- Captured: 2026-12-14T05:55:52+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A CAP Java plugin that integrates SAP Alert Notification service (ANS) with the SAP Cloud Application Programming Model (CAP) for sending business notifications. The `cds-feature-notifications` plugin enables out-of-the-box notification handling for CAP Java applications. Annotate CDS events with `@notification`, emit them from a handler or annotate entities with `@notifications` for automatic delivery triggered by CRUD events, actions, or functions. The plugin takes care of the rest and delivers notifications via SAP Alert Notification service (ANS). In **local mode**, notifications are logged to the console with no ANS binding required. In **production mode**, notifications are delivered through Web (SAP Build Work
+> A CAP Java plugin This section walks you If you find any
 
 ### README headings
 
@@ -60,6 +62,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Storing Notifications to DB
 - Cooldown Mechanism
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About this project
+
+> A CAP Java plugin
+
+### Getting started and usage: Getting Started
+
+> This section walks you
+
+### Limitations and security: Security / Disclosure
+
+> If you find any
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -92,9 +110,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 0
-- Forks at capture: 0
+- Forks at capture: 1
 - Last updated: 2026-10-02T15:30:31Z
-- Last pushed: 2026-11-23T15:36:59Z
+- Last pushed: 2026-12-09T13:39:55Z
 - Topics: btp, cap, java, notifications, plugin
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:49:51+00:00
+- Captured: 2026-12-14T07:26:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,10 +64,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - go.mod (capture: captured)
-- logging/go.mod (capture: captured) — dependency clues: github.com/davecgh/go-spew, github.com/fsnotify/fsnotify, github.com/go-logr/logr, github.com/go-logr/zapr, github.com/kr/pretty, github.com/pkg/errors, github.com/pmezard/go-difflib, github.com/rogpeppe/go-internal, github.com/stretchr/testify, github.com/vrischmann/envconfig, go.uber.org/multierr, go.uber.org/zap, golang.org/x/sys, gopkg.in/check.v1, gopkg.in/yaml.v3, k8s.io/klog/v2
-- installation/base/go.mod (capture: captured) — dependency clues: github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch/v5, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/google/gnostic-models, github.com/google/uuid, github.com/josharian/intern, github.com/json-iterator/go, github.com/mailru/easyjson, github.com/modern-go/concurrent, github.com/modern-go/reflect2, github.com/munnerz/goautoneg, github.com/onsi/ginkgo/v2, github.com/onsi/gomega, github.com/pmezard/go-difflib, github.com/spf13/pflag
-- installation/chart/go.mod (capture: captured) — dependency clues: dario.cat/mergo, github.com/Azure/go-ansiterm, github.com/BurntSushi/toml, github.com/MakeNowJust/heredoc, github.com/Masterminds/goutils, github.com/Masterminds/semver/v3, github.com/Masterminds/sprig/v3, github.com/Masterminds/squirrel, github.com/asaskevich/govalidator, github.com/blang/semver/v4, github.com/chai2010/gettext-go, github.com/containerd/containerd, github.com/containerd/errdefs, github.com/containerd/log, github.com/containerd/platforms, github.com/cyphar/filepath-securejoin, github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch, github.com/evanphx/json-patch/v5
-- .github/actions/test-rbac-propagation/go.mod (capture: captured) — dependency clues: github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/google/gnostic-models, github.com/google/uuid, github.com/josharian/intern, github.com/json-iterator/go, github.com/mailru/easyjson, github.com/modern-go/concurrent, github.com/modern-go/reflect2, github.com/munnerz/goautoneg, github.com/spf13/pflag, github.com/x448/float16, go.yaml.in/yaml/v2, go.yaml.in/yaml/v3, golang.org/x/net
+- logging/go.mod (capture: captured) — dependency clues: github.com/fsnotify/fsnotify, github.com/go-logr/logr, github.com/go-logr/zapr, github.com/kr/pretty, github.com/pkg/errors, github.com/rogpeppe/go-internal, github.com/stretchr/testify, github.com/vrischmann/envconfig, go.uber.org/multierr, go.uber.org/zap, go.yaml.in/yaml/v3, golang.org/x/sys, gopkg.in/check.v1, gopkg.in/yaml.v3, k8s.io/klog/v2
+- installation/base/go.mod (capture: captured) — dependency clues: github.com/beorn7/perks, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch/v5, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/go-openapi/swag/cmdutils, github.com/go-openapi/swag/conv, github.com/go-openapi/swag/fileutils, github.com/go-openapi/swag/jsonutils, github.com/go-openapi/swag/loading, github.com/go-openapi/swag/mangling, github.com/go-openapi/swag/netutils, github.com/go-openapi/swag/pools, github.com/go-openapi/swag/stringutils, github.com/go-openapi/swag/typeutils
+- installation/chart/go.mod (capture: captured) — dependency clues: dario.cat/mergo, github.com/Azure/go-ansiterm, github.com/BurntSushi/toml, github.com/MakeNowJust/heredoc, github.com/Masterminds/goutils, github.com/Masterminds/semver/v3, github.com/Masterminds/sprig/v3, github.com/Masterminds/squirrel, github.com/ProtonMail/go-crypto, github.com/asaskevich/govalidator, github.com/beorn7/perks, github.com/blang/semver/v4, github.com/cespare/xxhash/v2, github.com/chai2010/gettext-go, github.com/cloudflare/circl, github.com/cyphar/filepath-securejoin, github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch, github.com/evanphx/json-patch/v5
+- .github/actions/test-rbac-propagation/go.mod (capture: captured) — dependency clues: github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/go-openapi/swag/cmdutils, github.com/go-openapi/swag/conv, github.com/go-openapi/swag/fileutils, github.com/go-openapi/swag/jsonutils, github.com/go-openapi/swag/loading, github.com/go-openapi/swag/mangling, github.com/go-openapi/swag/netutils, github.com/go-openapi/swag/pools, github.com/go-openapi/swag/stringutils, github.com/go-openapi/swag/typeutils, github.com/go-openapi/swag/yamlutils, github.com/google/gnostic-models, github.com/google/uuid
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 5
 - Last updated: 2026-10-06T09:14:55Z
-- Last pushed: 2026-12-04T09:56:15Z
+- Last pushed: 2026-12-11T08:01:04Z
 - Topics: Not supplied
 
 ## Required manual review

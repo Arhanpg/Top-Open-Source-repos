@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:19:07+00:00'
-evidence_fingerprint: a01e439a92fd227197b68605816279a81743be328dba35d886e9f6a6c32130c8
+generated_at: '2026-12-14T09:28:52+00:00'
+evidence_fingerprint: 8eb7b6dae51774b19e17195b42b2cc4e56ee2f23dcdc558118eca2637f856b25
 repository_metadata:
   company: Baidu
   account: ApolloAuto
@@ -35,7 +35,10 @@ analysis:
   why_used: A project with all Apollo open source package
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
+    - Starlark
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -58,7 +61,10 @@ evidence_sources:
   blob_sha: 2153c2142a55bdd8e86d940652b9d08a1fb47882
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 23874
+    Shell: 7184
+    Starlark: 165
 - type: Git tree
   status: captured
   sha: d28f0abe23aadc7b87037bf6db59897793056ba9

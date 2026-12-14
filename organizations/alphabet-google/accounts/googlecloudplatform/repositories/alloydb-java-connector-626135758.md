@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/alloydb-java-connector](https://github.com/GoogleCloudPlatform/alloydb-java-connector)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/alloydb-java-connector/blob/main/README.md)
-- README blob SHA: a3355ee48dfc3bbe7cb49769aab917a7d851e1cc
-- README bytes captured: 4796
+- README blob SHA: 64515a0c356c5fad7a94c812edf1dbf02cd8e3c4
+- README bytes captured: 5011
 - README truncated at capture limit: False
 - Repository ID: 626135758
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:39:10+00:00
+- Captured: 2026-12-14T06:39:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 387,995 |
+| Java | 468,671 |
 | Shell | 6,211 |
 | Python | 1,009 |
 | Batchfile | 644 |
@@ -67,8 +67,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pom.xml (capture: captured) — dependency clues: HikariCP, alloydb-connector-parent, bcpkix-jdk18on, bcprov-jdk18on, clirr-maven-plugin, common, error_prone_annotations, error_prone_core, exporter-metrics, failureaccess, flatten-maven-plugin, gax-grpc, google-cloud-alloydb-bom, google-cloud-alloydb-connectors-bom, google-cloud-monitoring, google-cloud-shared-config, google-cloud-shared-dependencies, grpc-bom, jacoco-maven-plugin, jmock
-- alloydb-jdbc-connector/pom.xml (capture: captured) — dependency clues: HikariCP, alloydb-connector-parent, alloydb-jdbc-connector, api-common, bcpkix-jdk18on, bcprov-jdk18on, error_prone_annotations, exporter-metrics, flatten-maven-plugin, gax, gax-grpc, google-auth-library-credentials, google-auth-library-oauth2-http, google-cloud-alloydb, google-cloud-monitoring, grpc-api, grpc-google-cloud-alloydb-v1alpha, grpc-inprocess, grpc-protobuf, grpc-stub
+- pom.xml (capture: captured) — dependency clues: HikariCP, alloydb-connector-parent, bcpkix-jdk18on, bcprov-jdk18on, clirr-maven-plugin, common, conscrypt-openjdk-uber, error_prone_annotations, error_prone_core, exporter-metrics, failureaccess, flatten-maven-plugin, gax-grpc, google-cloud-alloydb-bom, google-cloud-alloydb-connectors-bom, google-cloud-monitoring, google-cloud-shared-config, google-cloud-shared-dependencies, google-http-client-bom, grpc-bom
+- alloydb-jdbc-connector/pom.xml (capture: captured) — dependency clues: HikariCP, alloydb-connector-parent, alloydb-jdbc-connector, api-common, bcpkix-jdk18on, bcprov-jdk18on, conscrypt-openjdk-uber, error_prone_annotations, exporter-metrics, flatten-maven-plugin, gax, gax-grpc, google-auth-library-credentials, google-auth-library-oauth2-http, google-cloud-alloydb, google-cloud-monitoring, grpc-api, grpc-google-cloud-alloydb-v1alpha, grpc-inprocess, grpc-protobuf
 - samples/pom.xml (capture: captured) — dependency clues: google-cloud--samples, maven-deploy-plugin, nexus-staging-maven-plugin, shared-configuration
 - samples/install-without-bom/pom.xml (capture: captured) — dependency clues: -install-without-bom, alloydb-jdbc-connector, build-helper-maven-plugin, junit, shared-configuration, truth
 - samples/snapshot/pom.xml (capture: captured) — dependency clues: -snapshot, alloydb-jdbc-connector, build-helper-maven-plugin, junit, shared-configuration, truth
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 21
 - Forks at capture: 12
 - Last updated: 2026-11-11T01:04:15Z
-- Last pushed: 2026-12-05T06:58:21Z
+- Last pushed: 2026-12-10T22:32:03Z
 - Topics: alloydb, java, socket-factory
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:36:45+00:00
+- Captured: 2026-12-14T06:37:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,9 +75,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 207,109 |
-| Shell | 16,421 |
-| JavaScript | 10,336 |
+| Java | 211,922 |
+| JavaScript | 21,926 |
+| Shell | 18,280 |
 | Kotlin | 842 |
 | CAP CDS | 227 |
 
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 1
 - Last updated: 2026-10-30T16:11:35Z
-- Last pushed: 2026-12-03T15:18:30Z
+- Last pushed: 2026-12-11T15:51:50Z
 - Topics: cap, cds, intellij-plugin
 
 ## Required manual review

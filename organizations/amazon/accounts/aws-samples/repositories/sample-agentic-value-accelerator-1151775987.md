@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-agentic-value-accelerator](https://github.com/aws-samples/sample-agentic-value-accelerator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agentic-value-accelerator/blob/main/README.md)
-- README blob SHA: 0f6a1e7e917f6909d1e5d80ad3137b1c7394c5b3
-- README bytes captured: 108344
+- README blob SHA: 8fb36c8fa401eae8335d6e81ad6294bdc5192c7e
+- README bytes captured: 117886
 - README truncated at capture limit: False
 - Repository ID: 1151775987
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:36:35+00:00
+- Captured: 2026-12-14T09:05:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,16 +84,18 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 19,316,068 |
-| Python | 10,631,616 |
-| HCL | 1,636,547 |
-| Shell | 1,306,181 |
-| CSS | 457,990 |
-| JavaScript | 274,381 |
-| HTML | 155,954 |
+| TypeScript | 32,057,306 |
+| Python | 27,296,713 |
+| Shell | 1,742,105 |
+| HCL | 1,724,512 |
+| JavaScript | 687,218 |
+| CSS | 464,072 |
+| HTML | 169,084 |
+| PowerShell | 118,664 |
 | Mermaid | 59,274 |
-| Dockerfile | 28,598 |
+| Dockerfile | 41,662 |
 | Jinja | 10,545 |
+| Cedar | 7,537 |
 | Jupyter Notebook | 7,013 |
 | Makefile | 3,255 |
 | Go Template | 2,726 |
@@ -121,7 +123,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 83
 - Forks at capture: 26
 - Last updated: 2026-12-03T15:41:03Z
-- Last pushed: 2026-11-07T17:50:47Z
+- Last pushed: 2026-12-11T22:05:41Z
 - Topics: Not supplied
 
 ## Required manual review

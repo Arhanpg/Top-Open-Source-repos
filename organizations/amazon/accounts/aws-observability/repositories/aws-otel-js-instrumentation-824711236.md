@@ -6,8 +6,8 @@
 - Repository: [aws-observability/aws-otel-js-instrumentation](https://github.com/aws-observability/aws-otel-js-instrumentation)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-observability/aws-otel-js-instrumentation/blob/main/README.md)
-- README blob SHA: 2123a43b5ffd6210652273b66e8e1cf9d3e9845f
-- README bytes captured: 10441
+- README blob SHA: 7f4ced0b39963bbac2d80b58548f2efe1b8c4b18
+- README bytes captured: 10445
 - README truncated at capture limit: False
 - Repository ID: 824711236
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:17:56+00:00
+- Captured: 2026-12-14T06:00:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,8 +68,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 2,753,607 |
-| Python | 241,689 |
+| TypeScript | 2,783,293 |
+| Python | 232,803 |
 | JavaScript | 115,445 |
 | Rust | 14,031 |
 | Shell | 13,104 |
@@ -99,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 14
 - Forks at capture: 28
 - Last updated: 2026-11-05T23:43:15Z
-- Last pushed: 2026-12-04T20:01:11Z
+- Last pushed: 2026-12-12T08:23:09Z
 - Topics: Not supplied
 
 ## Required manual review

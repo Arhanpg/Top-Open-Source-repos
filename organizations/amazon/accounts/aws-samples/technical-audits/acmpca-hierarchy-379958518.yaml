@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-14T09:12:27+00:00'
+evidence_fingerprint: e0fca30c717398c51999e455c382c53867a9db6484c6ffaaed65f89d3cfd2075
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/acmpca-hierarchy
+  repository_id: 379958518
+  url: https://github.com/aws-samples/acmpca-hierarchy
+  description: An AWS CloudFormation template for the rapid deployment of a multi-level CA hierarchy and consistent
+    provisioning experience. Optionally use AWS Resource Access Manager (AWS RAM) to securely share the CA within
+    your AWS Organizations, centralizing the CA while using the AWS RAM to manage the permissions.  Optionally use
+    Amazon S3 to store the CRL and access logs.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-07T16:54:13Z'
+  stars: 6
+  readme_url: https://github.com/aws-samples/acmpca-hierarchy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 28bb25e6b63c7be65d3d6347f1aea64fb8ed0522
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: d90ee7288d8f1f3f4b6e2ffd6bd9eead5f85291b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Large organizations often build a public key infrastructure (PKI) inside the AWS cloud, intended for
+    private use within an organization. With AWS Private Certificate Authority (AWS Private CA), you create your
+    own CA hierarchy and issue certificates with it for authenticating internal users, computers, applications,
+    services, servers, and other devices, and for signing computer code. Certificates issued by a private CA are
+    trusted only within your organization, not on the public internet.
+  why_used: An AWS CloudFormation template for the rapid deployment of a multi-level CA hierarchy and consistent
+    provisioning experience. Optionally use AWS Resource Access Manager (AWS RAM) to securely share the CA within
+    your AWS Organizations, centralizing the CA while using the AWS RAM to manage the permissions.  Optionally use
+    Amazon S3 to store the CRL and access logs.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: - Use the AWS CloudFormation template via either the AWS console or AWS Command Line Interface (CLI).'
+  - 'Usage: - The template parameter descriptions walk you through the console usage.'
+  - 'Usage: - See the Test Cases below for CLI usage.'
+  limitations:
+  - 'Limitations: - AWS recommends using Amazon CloudFront to serve CRLs to clients, see Enable S3 Block Public
+    Access (BPA) with CloudFront. This AWS CloudFormation template does not have CloudFront creation capabilities
+    at this time. One may add this capability to the template themselves or enable it manually after stack creation.'
+  - 'Limitations: - This AWS CloudFormation template does not have OCSP enablement capabilities at this time. One
+    may add this capability to the template themselves or enable it manually after stack creation.'
+  - 'Limitations: - This AWS CloudFormation template does not enable permissions for ACM at this time, see AWS::ACMPCA::Permission.
+    This is only needed for the ACM principal to renew private PKI certificates requested through ACM and residing
+    in the same AWS account as the CA.One may add this capability to the template themselves or enable it manually
+    after stack cr'
+  - 'Limitations: - Private CA Connectors for AD and SCEP require prerequisites that are out of scope for this solution.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/acmpca-hierarchy/blob/main/README.md
+  path: README.md
+  blob_sha: 28bb25e6b63c7be65d3d6347f1aea64fb8ed0522
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: d90ee7288d8f1f3f4b6e2ffd6bd9eead5f85291b
+  truncated: false

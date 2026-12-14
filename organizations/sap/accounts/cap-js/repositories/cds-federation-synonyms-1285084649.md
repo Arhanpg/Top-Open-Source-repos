@@ -6,8 +6,8 @@
 - Repository: [cap-js/cds-federation-synonyms](https://github.com/cap-js/cds-federation-synonyms)
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-js/cds-federation-synonyms/blob/main/README.md)
-- README blob SHA: 260cee9e02895c76ac6734585b85cb7767ee0340
-- README bytes captured: 11487
+- README blob SHA: 6cbefe4be7e17bc226ab011059baf236c6507739
+- README bytes captured: 11369
 - README truncated at capture limit: False
 - Repository ID: 1285084649
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:29:22+00:00
+- Captured: 2026-12-14T06:31:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -103,7 +103,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 0
 - Last updated: 2026-11-26T20:53:50Z
-- Last pushed: 2026-12-03T15:10:34Z
+- Last pushed: 2026-12-11T08:50:12Z
 - Topics: cap, cds, plugin, sap-cap, sap-hana
 
 ## Required manual review

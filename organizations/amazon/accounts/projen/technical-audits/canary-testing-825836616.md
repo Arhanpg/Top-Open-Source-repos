@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:04:13+00:00
+- Generated: 2026-12-14T09:13:56+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @types/jest, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, commit-and-tag-version, constructs, eslint, eslint-config-prettier, eslint-import-resolver-typescript, eslint-plugin-import, eslint-plugin-prettier, jest, jest-junit, jsii, jsii-diff, jsii-docgen, jsii-pacmak, jsii-rosetta, prettier, projen, ts-jest, ts-node, typescript
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/index.ts, src/project.ts, .projenrc.ts, projenrc/auto-merge.ts
 - Git tree state: captured
-- Evidence fingerprint: e8a205d993d1d6d81de486734ed47eb633b23a13251a19a3ee463c13607fbb86
+- Evidence fingerprint: 44554d35d8b3b88cdc356b034a9775aafb57a83d32edd5159bd86e9ada5596a8
 
 ## Unverified / unknown
 

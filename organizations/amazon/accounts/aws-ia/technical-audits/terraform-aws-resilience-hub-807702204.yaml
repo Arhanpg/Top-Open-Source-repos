@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-14T09:19:55+00:00'
+evidence_fingerprint: 4c9cd632f4fbecebf98cf3b554b912711fa61b5a349b995c549f16558a87326d
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-resilience-hub
+  repository_id: 807702204
+  url: https://github.com/aws-ia/terraform-aws-resilience-hub
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-08T16:15:34Z'
+  stars: 3
+  readme_url: https://github.com/aws-ia/terraform-aws-resilience-hub/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 72ff9d726e3206366b8e21ce0166f2f7eeac36d8
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  source_files_inspected:
+  - .config/functional_tests/post-entrypoint-helpers.sh
+  - .config/functional_tests/pre-entrypoint-helpers.sh
+  - .config/static_tests/post-entrypoint-helpers.sh
+  - .config/static_tests/pre-entrypoint-helpers.sh
+  repository_tree:
+    status: captured
+    sha: 0ad52ad605e1336177e3cde5bccdba53df7ad050
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Resilience Hub is a new AWS service designed to help you define, track, and manage the resilience
+    of your applications. \ AWS Resilience Hub lets you define your RTO and RPO objectives for each of your applications.
+    Then it assesses your application’s configuration to ensure it meets your requirements. It provides actionable
+    recommendations and a resilience score to help you track your application’s resiliency progress over time. This
+    Terraform module contains AWS Resilience Hub resources.
+  why_used: AWS Resilience Hub is a new AWS service designed to help you define, track, and manage the resilience
+    of your applications. \ AWS Resilience Hub lets you define your RTO and RPO objectives for each of your applications.
+    Then it assesses your application’s configuration to ensure it meets your requirements. It provides actionable
+    recommendations and a resilience score to help you track your application’s resiliency progress over time. This
+    Terraform module contains AWS Resilience Hub resources.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .config/functional_tests/post-entrypoint-helpers.sh,
+    .config/functional_tests/pre-entrypoint-helpers.sh, .config/static_tests/post-entrypoint-helpers.sh, .config/static_tests/pre-entrypoint-helpers.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-resilience-hub/blob/main/README.md
+  path: README.md
+  blob_sha: 72ff9d726e3206366b8e21ce0166f2f7eeac36d8
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: f3d5a48fdb118812448266d88bb4ab9dfd78246c
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 65b750142539770f9ed874376849368441677f7e
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: 11e2da9f832797db275356d29ba03caf08c12eda
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 9957
+    Shell: 9914
+    Dockerfile: 1974
+- type: Git tree
+  status: captured
+  sha: 0ad52ad605e1336177e3cde5bccdba53df7ad050
+  truncated: false
+- type: source_file
+  path: .config/functional_tests/post-entrypoint-helpers.sh
+  blob_sha: 9ed42cda12113736d813154c03be510d418806cf
+  retrieved: true
+- type: source_file
+  path: .config/functional_tests/pre-entrypoint-helpers.sh
+  blob_sha: 718e600bcf709207a2f8099d78f54e2f78d0bbaa
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/post-entrypoint-helpers.sh
+  blob_sha: 25fbae1aa44f0e84ef79b958b3e5a8f9dd55800b
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/pre-entrypoint-helpers.sh
+  blob_sha: d24d7a6d08f7a444e1488c8e26a60f6356a7d3cc
+  retrieved: true

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:13:47+00:00'
-evidence_fingerprint: 379fc7277ba048c6be72ceabae2dd582d3acfb6d0dbd5806943438b5dacc45b2
+generated_at: '2026-12-14T09:23:31+00:00'
+evidence_fingerprint: f8779686a36348a56f538752fe38e46def87cb72dfff0d4016fd556f409c4e91
 repository_metadata:
   company: SAP
   account: cap-java
@@ -18,7 +18,7 @@ repository_metadata:
   stars: 1
   readme_url: https://github.com/cap-java/cds-feature-advanced-event-mesh/blob/main/README.md
   readme_path: README.md
-  readme_sha: 4ff15f5cb52bbdf4390aa8715bdd544f5875c091
+  readme_sha: e5d7799879a312ab236fc9293001690d32143761
   manifest_paths:
   - pom.xml
   - cds-feature-advanced-event-mesh/pom.xml
@@ -29,7 +29,7 @@ repository_metadata:
   - cds-feature-advanced-event-mesh/src/main/java/com/sap/cds/feature/messaging/aem/client/binding/AemClientIdentity.java
   repository_tree:
     status: captured
-    sha: f86e924181faa2ef3fdc786b4645a61b5c153007
+    sha: adbcde4e79279729c2fc7bf98bc53b2843ab3c7a
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -37,7 +37,8 @@ analysis:
   why_used: CDS plugin providing integration with SAP Integration Suite, advanced event mesh.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Java
     frameworks_and_libraries: []
     dependencies:
     - assertj-core
@@ -106,7 +107,7 @@ evidence_sources:
 - type: README
   url: https://github.com/cap-java/cds-feature-advanced-event-mesh/blob/main/README.md
   path: README.md
-  blob_sha: 4ff15f5cb52bbdf4390aa8715bdd544f5875c091
+  blob_sha: e5d7799879a312ab236fc9293001690d32143761
   retrieved: true
 - type: manifest
   path: pom.xml
@@ -117,14 +118,15 @@ evidence_sources:
   blob_sha: 8310b483264a85fe2533306f25ac400a41bb4ca7
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Java: 106238
 - type: Git tree
   status: captured
-  sha: f86e924181faa2ef3fdc786b4645a61b5c153007
+  sha: adbcde4e79279729c2fc7bf98bc53b2843ab3c7a
   truncated: false
 - type: source_file
   path: cds-feature-advanced-event-mesh/src/main/java/com/sap/cds/feature/messaging/aem/client/AemManagementClient.java
-  blob_sha: 079d20c2ad611dcc179088d1eae7e4157ee6d665
+  blob_sha: 4b67fb18920f3e56580f54375a36e16fb41ed0da
   retrieved: true
 - type: source_file
   path: cds-feature-advanced-event-mesh/src/main/java/com/sap/cds/feature/messaging/aem/client/AemValidationClient.java

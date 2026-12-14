@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/ces-messenger](https://github.com/GoogleCloudPlatform/ces-messenger)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/ces-messenger/blob/main/README.md)
-- README blob SHA: 25fc47a2a208edf41d77f29a5dcc1f166fc15e0d
-- README bytes captured: 21819
+- README blob SHA: 8b73f673bf219c1a425e041d204248c36f77949f
+- README bytes captured: 22267
 - README truncated at capture limit: False
 - Repository ID: 1072116316
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T05:24:43+00:00
+- Captured: 2026-12-14T08:34:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,9 +78,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | JavaScript | 99,621 |
 | HTML | 95,777 |
-| Vue | 79,979 |
-| Python | 52,498 |
-| Shell | 24,825 |
+| Vue | 79,974 |
+| Python | 52,588 |
+| Shell | 24,826 |
 | Handlebars | 797 |
 | Dockerfile | 129 |
 
@@ -107,7 +107,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 20
 - Forks at capture: 11
 - Last updated: 2026-11-16T18:51:22Z
-- Last pushed: 2026-11-20T20:09:17Z
+- Last pushed: 2026-12-08T08:21:43Z
 - Topics: Not supplied
 
 ## Required manual review

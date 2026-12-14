@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:27:33+00:00
+- Captured: 2026-12-14T06:09:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,567,583 |
+| Python | 2,650,028 |
 | JavaScript | 6,140 |
 | Cython | 3,099 |
 | Shell | 1,137 |
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 131
 - Forks at capture: 49
 - Last updated: 2026-11-24T04:05:18Z
-- Last pushed: 2026-12-04T11:17:41Z
+- Last pushed: 2026-12-09T10:30:24Z
 - Topics: ai-for-materials, ai-for-science, ai4science, aiforscience, deep-learning, machine-learning-interatomic-potential, material-discovery, nmr-spectroscopy, property-prediction, structure-generator
 
 ## Required manual review

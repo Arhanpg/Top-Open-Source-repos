@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:31:34+00:00
+- Captured: 2026-12-14T06:13:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 11,036,183 |
+| Python | 11,048,924 |
 
 ## Build and dependency manifest paths
 
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 553
+- Stars at capture: 555
 - Forks at capture: 156
-- Last updated: 2026-12-06T08:05:44Z
-- Last pushed: 2026-12-04T05:16:23Z
+- Last updated: 2026-12-11T18:52:18Z
+- Last pushed: 2026-12-11T05:51:55Z
 - Topics: agentic-soc, ai-agents, blueteam, chronicle-siem, chronicle-soar, cybersecurity, google-cloud, google-secops, google-threat-intelligence, incident-response, mcp, mcp-server, model-context-protocol, secops, security-command-center, security-operations, siem, soar, threat-hunting, threat-intelligence
 
 ## Required manual review

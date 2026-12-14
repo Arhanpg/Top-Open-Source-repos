@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:01:08+00:00
+- Captured: 2026-12-14T05:14:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 3
 - Last updated: 2026-08-26T21:04:22Z
-- Last pushed: 2026-12-03T21:30:19Z
+- Last pushed: 2026-12-08T17:41:59Z
 - Topics: freertos, freertos-docs, freertos-kernel
 
 ## Required manual review

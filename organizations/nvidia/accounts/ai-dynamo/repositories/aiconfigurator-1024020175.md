@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/ai-dynamo/aiconfigurator/blob/main/README.md)
 - README blob SHA: 77e625823b2524b7767298db438fee1d712c4ae9
+- README bytes captured: 32748
+- README truncated at capture limit: False
 - Repository ID: 1024020175
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:16:44+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T05:27:40+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> SPDX-FileCopyrightText: Copyright (c) 2025 NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier: Apache-2.0 --> Explore the AIC Developer Universe, an interactive map of AIConfigurator and its Dynamo integration. In disaggregated serving, configuring an effective deployment is challenging: you need to decide how many prefill and decode workers to run, and the parallelism for each worker. Combined with SLA targets for TTFT (Time to First Token) and TPOT (Time per Output Token), optimizing throughput at a given latency becomes even more complex. `aiconfigurator` helps you find a strong starting configuration for disaggregated serving. Given your model, GPU count, and GPU type,
+> SPDX-FileCopyrightText: Copyright (c) 2025 There are many features, New development and new New development and new
 
 ### README headings
 
@@ -58,6 +61,26 @@ This is repository-owner metadata, not an independently verified technical summa
 - Supported Features
 - Data Collection
 - System Data Support Matrix
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> SPDX-FileCopyrightText: Copyright (c) 2025
+
+### Features and capabilities: Tuning with Advanced Features
+
+> There are many features,
+
+### Getting started and usage: Compatibility install from PyPI
+
+> New development and new
+
+### Limitations and security: Compatibility install from PyPI
+
+> New development and new
 
 ## GitHub language statistics
 
@@ -94,10 +117,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 470
-- Forks at capture: 175
-- Last updated: 2026-11-23T09:23:36Z
-- Last pushed: 2026-10-29T04:17:46Z
+- Stars at capture: 478
+- Forks at capture: 176
+- Last updated: 2026-12-04T07:03:10Z
+- Last pushed: 2026-12-07T15:22:34Z
 - Topics: Not supplied
 
 ## Required manual review

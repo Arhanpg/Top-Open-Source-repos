@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:23:39+00:00
+- Generated: 2026-12-14T09:33:24+00:00
 
 ## Project purpose
 
@@ -29,7 +29,7 @@ AWS CloudFormation Language Server
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript, Go, JavaScript, Go Template, Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-sdk/client-cloudcontrol, @aws-sdk/client-cloudformation, @aws-sdk/client-controlcatalog, @aws-sdk/client-iam, @aws-sdk/client-s3, @aws-sdk/client-sts, @aws-sdk/credential-provider-node, @aws-sdk/types, @aws/cloudformation-guard, @aws/cloudformation-validate, @base2/pretty-print-object, @eslint/js, @opentelemetry/api, @opentelemetry/exporter-metrics-otlp-http, @opentelemetry/instrumentation-runtime-node, @opentelemetry/resources, @opentelemetry/sdk-metrics, @smithy/util-waiter, @tree-sitter-grammars/tree-sitter-yaml, @types/archiver, @types/js-yaml, @types/luxon, @types/node, @types/proper-lockfile, @types/semver, @types/yargs, @types/yauzl, @vitest/coverage-v8, @vitest/eslint-plugin, archiver, async-mutex, aws-sdk-client-mock, axios, copy-webpack-plugin, cross-env, deep-object-diff, eslint, eslint-config-prettier, eslint-import-resolver-typescript, eslint-plugin-import, eslint-plugin-prettier, eslint-plugin-promise, eslint-plugin-security, eslint-plugin-unicorn, fast-deep-equal, fuse.js, github.com/davecgh/go-spew, github.com/inconshreveable/mousetrap, github.com/pmezard/go-difflib, github.com/spf13/cobra, github.com/spf13/pflag, github.com/stretchr/testify, gopkg.in/yaml.v3, husky, ini, jose, js-yaml, jscpd, lmdb, lru-cache, luxon, minimatch, node-loader, partial-json, pino, pino-pretty, prettier, process, proper-lockfile, pyodide, semver, tree-sitter, tree-sitter-json, ts-essentials, ts-loader, ts-node, ts-sinon, tsx, typescript, typescript-eslint, vitest, vscode-languageserver, vscode-languageserver-textdocument, vscode-uri, webpack, webpack-bundle-analyzer, webpack-cli, webpack-node-externals, worker-loader, yaml, yargs, yauzl, zod
 - Build/package tools: Go module manifest, npm-compatible manifest
@@ -58,7 +58,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, cfn-init/go.mod
 - Sampled source files: cfn-init/cmd/main.go, tst/resources/templates/artifact/code/app.py, cfn-init/cmd/create.go, cfn-init/cmd/create_test.go
 - Git tree state: captured
-- Evidence fingerprint: 24335442a03ddad76cf071ef31a6f17f3a9d4171e1259153a80063aee07942a1
+- Evidence fingerprint: 59f2e440caabff6370b888f95c2d1ca0767bf305d9c8f7c6ff140d874c4e1881
 
 ## Unverified / unknown
 

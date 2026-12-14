@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:15:15+00:00
+- Generated: 2026-12-14T09:25:00+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Jupyter Notebook, Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Parsley, Pillow, PyYAML, absl-py, ai-edge-litert, astunparse, attrs, backports.strenum, certifi, charset-normalizer, cloudpickle, contourpy, cycler, filelock, flatbuffers, fonttools, fsspec, gast, google-pasta, grpcio, h5py, idna, jinja2, joblib, jsonschema, jsonschema-specifications, keras, kiwisolver, libclang, llvmlite, markdown-it-py, markuppy, markupsafe, matplotlib, mdurl, ml-dtypes, mpmath, namex, networkx, numba, numpy, onnx, onnxruntime, opencv-python, opencv-python-headless, opt-einsum, optree, packaging, pandas, patsy, platformdirs, protobuf, psutil, py-cpuinfo, pygments, pyparsing, python-dateutil, pytz, pywavelets, referencing, requests, rich, rpds-py, scikit-learn, scipy, seaborn, setuptools, simaticai, six, statsmodels, stumpy, sympy, tensorflow, termcolor, threadpoolctl, tomli, torch, torchvision, tqdm, tsfresh, typing-extensions, tzdata, ultralytics, ultralytics-thop, urllib3, wheel, wrapt
 - Build/package tools: pip requirements file
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/industrial-edge/ai-sdk-tutorials/blob/main/README.md
-- README SHA: a5ed78909c90f0153e966514406b99958579a644
+- README SHA: 72974fe94fb6be6bde247f6142452b30bdc723fb
 - Manifests: e2e-tutorials/batch_state_identifier/requirements.txt, e2e-tutorials/image_classification/requirements.txt, e2e-tutorials/object_detection/requirements.txt, e2e-tutorials/segmentation/requirements.txt, e2e-tutorials/soft_sensor/requirements.txt, e2e-tutorials/state_identifier/requirements.txt
 - Sampled source files: e2e-tutorials/batch_state_identifier/src/si/__init__.py, e2e-tutorials/batch_state_identifier/src/si/pipeline.py, e2e-tutorials/batch_state_identifier/src/si/preprocessing.py, e2e-tutorials/image_classification/src/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: e4733f0ea26780985202d8202d7cd9e6c3d445ccab075f368509244ea1dafcd8
+- Evidence fingerprint: 850c55de227c20e731c51cb8bcbedfb891b0ea7d30e51b3589bbc06feb5d554b
 
 ## Unverified / unknown
 

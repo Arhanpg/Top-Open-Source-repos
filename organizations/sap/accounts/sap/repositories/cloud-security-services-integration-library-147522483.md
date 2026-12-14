@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:56:35+00:00
+- Captured: 2026-12-14T08:15:43+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,597,872 |
+| Java | 1,620,767 |
 | PowerShell | 4,705 |
 | Shell | 2,968 |
 
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pom.xml (capture: captured) — dependency clues: assertj-core, caffeine, central-publishing-maven-plugin, commons-io, hamcrest-all, impsort-maven-plugin, jackson-core-asl, jackson-mapper-asl, jacoco-maven-plugin, jakarta.annotation-api, jakarta.servlet-api, java-bom, jetty-bom, json, junit, junit-bom, log4j-api, log4j-to-slf4j, maven-gpg-plugin, maven-javadoc-plugin
+- pom.xml (capture: captured) — dependency clues: assertj-core, caffeine, central-publishing-maven-plugin, commons-io, hamcrest-all, impsort-maven-plugin, jackson-core-asl, jackson-mapper-asl, jacoco-maven-plugin, jakarta.annotation-api, jakarta.servlet-api, java-bom, jetty-bom, json, junit, junit-bom, log4j-api, log4j-to-slf4j, logback-classic, logback-core
 - bom/pom.xml (capture: captured) — dependency clues: central-publishing-maven-plugin, env, java-api, java-bom, java-security, java-security-core, java-security-test, maven-gpg-plugin, maven-javadoc-plugin, maven-source-plugin, resourceserver-security-spring-boot-3-starter, resourceserver-security-spring-boot-starter, spring-security, spring-security-3, token-client, token-client-spring, token-client-spring-3
 - env/pom.xml (capture: captured) — dependency clues: assertj-core, commons-io, env, jacoco-maven-plugin, jakarta.annotation-api, java-access-api, java-api, java-consumption-api, java-sap-service-operator, java-sap-vcap-services, json, junit-jupiter-engine, junit-jupiter-params, logcaptor, maven-javadoc-plugin, maven-pmd-plugin, maven-source-plugin, maven-surefire-plugin, mockito-core, parent
 - java-api/pom.xml (capture: captured) — dependency clues: assertj-core, commons-io, jacoco-maven-plugin, jakarta.annotation-api, jakarta.servlet-api, java-api, junit-jupiter-engine, junit-jupiter-params, maven-javadoc-plugin, maven-pmd-plugin, maven-source-plugin, maven-surefire-plugin, mockito-core, parent, slf4j-api, slf4j-simple, spotbugs-annotations, spotbugs-maven-plugin
@@ -111,7 +111,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 176
 - Forks at capture: 138
 - Last updated: 2026-11-06T12:49:49Z
-- Last pushed: 2026-12-05T00:09:25Z
+- Last pushed: 2026-12-12T00:09:57Z
 - Topics: open-source
 
 ## Required manual review

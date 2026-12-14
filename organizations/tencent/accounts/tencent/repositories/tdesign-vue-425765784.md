@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:33:19+00:00
+- Captured: 2026-12-14T07:44:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1035
+- Stars at capture: 1036
 - Forks at capture: 386
-- Last updated: 2026-11-25T04:01:38Z
-- Last pushed: 2026-12-03T10:37:35Z
+- Last updated: 2026-12-12T22:15:25Z
+- Last pushed: 2026-12-08T23:47:17Z
 - Topics: less, pc, tdesign, tyepscript, vue2
 
 ## Required manual review

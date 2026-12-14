@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:17:20+00:00
+- Captured: 2026-12-14T07:36:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,10 +55,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Vue | 1,731,657 |
-| TypeScript | 1,573,994 |
-| JavaScript | 1,321,108 |
-| Less | 896,149 |
+| Vue | 1,736,452 |
+| TypeScript | 1,576,667 |
+| JavaScript | 1,339,454 |
+| Less | 895,773 |
 | CSS | 33,579 |
 | HTML | 6,236 |
 | SCSS | 2,311 |
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1813
+- Stars at capture: 1815
 - Forks at capture: 348
-- Last updated: 2026-12-05T01:38:43Z
-- Last pushed: 2026-12-04T02:54:43Z
+- Last updated: 2026-12-11T17:40:49Z
+- Last pushed: 2026-12-10T11:59:09Z
 - Topics: miniprogram, tdesign, uniapp, wechat
 
 ## Required manual review

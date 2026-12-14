@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:04:20+00:00
+- Captured: 2026-12-14T07:27:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,10 +73,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 195
-- Forks at capture: 401
-- Last updated: 2026-11-18T18:03:03Z
-- Last pushed: 2026-12-04T03:10:33Z
+- Stars at capture: 197
+- Forks at capture: 402
+- Last updated: 2026-12-11T17:35:06Z
+- Last pushed: 2026-12-11T15:58:39Z
 - Topics: less, tdesign, utils
 
 ## Required manual review

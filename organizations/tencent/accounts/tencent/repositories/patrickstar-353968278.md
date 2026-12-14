@@ -6,8 +6,8 @@
 - Repository: [Tencent/PatrickStar](https://github.com/Tencent/PatrickStar)
 - Default branch: master
 - README: [Open upstream README](https://github.com/Tencent/PatrickStar/blob/master/README.md)
-- README blob SHA: b789fc288e7888fe238e79a0bd9e1646445af09b
-- README bytes captured: 6576
+- README blob SHA: 48eb4fa9ff02dcd66af108cc7203e10ca0acc927
+- README bytes captured: 7345
 - README truncated at capture limit: False
 - Repository ID: 353968278
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T00:05:41+00:00
+- Captured: 2026-12-14T07:09:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
-- Stars at capture: 773
+- Stars at capture: 775
 - Forks at capture: 59
-- Last updated: 2026-11-18T06:48:36Z
-- Last pushed: 2025-11-18T06:52:32Z
+- Last updated: 2026-12-11T19:51:10Z
+- Last pushed: 2026-12-09T00:04:04Z
 - Topics: bert, gpt, nlp, pretrained-models, pytorch
 
 ## Required manual review

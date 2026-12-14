@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:03:49+00:00
+- Generated: 2026-12-14T09:13:32+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ Secure and fast microVMs for serverless computing.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Rust, Python, Shell, C, Dockerfile, Go
 - Frameworks/libraries: Unknown / not established
 - Dependency names: cargo_toml, clap, displaydoc, event-manager, itertools, libc, log-instrument, micro_http, proc-macro2, quote, seccompiler, semver, serde, serde_derive, serde_json, syn, thiserror, userfaultfd, utils, uuid, vm-memory, vmm, vmm-sys-util, walkdir, zerocopy
 - Build/package tools: Cargo manifest, Python project manifest
@@ -93,7 +93,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: Cargo.toml, tests/pyproject.toml, src/acpi-tables/Cargo.toml, src/clippy-tracing/Cargo.toml, src/cpu-template-helper/Cargo.toml, src/firecracker/Cargo.toml
 - Sampled source files: src/acpi-tables/src/lib.rs, src/clippy-tracing/src/main.rs, src/cpu-template-helper/src/fingerprint/mod.rs, src/cpu-template-helper/src/main.rs
 - Git tree state: captured
-- Evidence fingerprint: b8ee9c129e1a8319d9cc646cd8df544cfaf58fd074b532880cb31af8d871f4da
+- Evidence fingerprint: 82076aada172d405661139263238ffcef4372080ad8ebe83475a8d71ac982092
 
 ## Unverified / unknown
 

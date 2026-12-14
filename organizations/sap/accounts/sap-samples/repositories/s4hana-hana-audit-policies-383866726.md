@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/s4hana-hana-audit-policies](https://github.com/SAP-samples/s4hana-hana-audit-policies)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/s4hana-hana-audit-policies/blob/main/README.md)
-- README blob SHA: 5de5e85b4fed3786c32436bbbf0ab00811a9063d
-- README bytes captured: 3907
+- README blob SHA: d1cfc6934aa8742274119eb5dbede37100703e9d
+- README bytes captured: 4017
 - README truncated at capture limit: False
 - Repository ID: 383866726
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T04:22:18+00:00
+- Captured: 2026-12-14T07:56:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 21
 - Forks at capture: 5
 - Last updated: 2026-11-14T20:18:35Z
-- Last pushed: 2026-07-09T06:50:22Z
+- Last pushed: 2026-12-09T10:26:17Z
 - Topics: audit, s4hana, sample, sap-hana, sap-s4hana, security, templates
 
 ## Required manual review

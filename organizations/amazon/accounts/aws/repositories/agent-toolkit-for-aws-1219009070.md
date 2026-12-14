@@ -6,8 +6,8 @@
 - Repository: [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/agent-toolkit-for-aws/blob/main/README.md)
-- README blob SHA: ccd48d4cf8f9a397039a464b728b4045f45f453c
-- README bytes captured: 16338
+- README blob SHA: 6d1aaeeea1de21429eeb43b26114159968fecadc
+- README bytes captured: 16332
 - README truncated at capture limit: False
 - Repository ID: 1219009070
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:37:20+00:00
+- Captured: 2026-12-14T05:22:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,12 +67,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 17,234,139 |
-| HTML | 475,963 |
+| Python | 18,489,449 |
+| HTML | 478,967 |
 | JavaScript | 364,797 |
 | TypeScript | 301,779 |
 | Shell | 261,245 |
-| HCL | 238,951 |
+| HCL | 241,267 |
 | Go Template | 24,072 |
 | Java | 15,287 |
 | PowerShell | 14,231 |
@@ -98,10 +98,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3774
-- Forks at capture: 515
-- Last updated: 2026-12-06T08:23:13Z
-- Last pushed: 2026-12-05T21:22:34Z
+- Stars at capture: 3813
+- Forks at capture: 523
+- Last updated: 2026-12-13T11:32:19Z
+- Last pushed: 2026-12-12T22:32:00Z
 - Topics: Not supplied
 
 ## Required manual review

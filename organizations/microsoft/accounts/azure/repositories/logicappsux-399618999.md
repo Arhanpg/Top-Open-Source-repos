@@ -6,8 +6,8 @@
 - Repository: [Azure/LogicAppsUX](https://github.com/Azure/LogicAppsUX)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/LogicAppsUX/blob/main/README.md)
-- README blob SHA: 4f133c93a28038db1412633eaf59784ef502e65d
-- README bytes captured: 6372
+- README blob SHA: 7107e4c8a8d84f223e6530bc7316bbb9837c3565
+- README bytes captured: 6829
 - README truncated at capture limit: False
 - Repository ID: 399618999
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:49:47+00:00
+- Captured: 2026-12-14T06:09:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,18 +72,18 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 31,681,377 |
-| JavaScript | 690,447 |
-| C# | 581,425 |
-| Less | 219,389 |
-| CSS | 100,051 |
+| TypeScript | 32,775,887 |
+| JavaScript | 724,495 |
+| C# | 597,093 |
+| Less | 219,548 |
+| CSS | 103,320 |
 | MDX | 78,374 |
 | HTML | 43,363 |
+| XSLT | 20,789 |
 | Python | 17,698 |
 | Shell | 9,945 |
 | Bicep | 2,871 |
 | PowerShell | 2,358 |
-| XSLT | 2,242 |
 
 ## Build and dependency manifest paths
 
@@ -106,9 +106,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 117
-- Forks at capture: 120
-- Last updated: 2026-12-04T16:47:14Z
-- Last pushed: 2026-12-04T22:07:10Z
+- Forks at capture: 122
+- Last updated: 2026-12-11T03:23:47Z
+- Last pushed: 2026-12-12T20:10:12Z
 - Topics: azure, logicapps, nodejs, react
 
 ## Required manual review

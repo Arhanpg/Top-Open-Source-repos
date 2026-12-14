@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:25:11+00:00
+- Captured: 2026-12-14T08:51:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -119,7 +119,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 2
 - Last updated: 2026-11-30T08:05:27Z
-- Last pushed: 2026-11-24T19:19:36Z
+- Last pushed: 2026-12-11T02:37:10Z
 - Topics: amazon-bedrock, aws-cdk, aws-samples, bedrock-agentcore, generative-ai, multi-agent, phishing-detection, python, security, strands-agents
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:09:31+00:00
+- Generated: 2026-12-14T09:11:32+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, HCL, Makefile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: boto3, botocore
 - Build/package tools: pip requirements file
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: experimental/cross-domain-data-product-sync/Makefile, experimental/cross-domain-data-product-sync/requirements.txt, migration/athena-notebook-migration/requirements.txt, migration/glue/requirements.txt
 - Sampled source files: migration/glue/cli.py, .github/workflows/glue-migration-tests/e2e/conftest.py, .github/workflows/glue-migration-tests/e2e/project_fixture.py, .github/workflows/glue-migration-tests/e2e/provision_mysql.py
 - Git tree state: captured
-- Evidence fingerprint: 60779b5dcfdfbaa2a528e9b8427dd53f577c5af027e7e20cf272191544abd7cb
+- Evidence fingerprint: 58024ff6151ba012f2e6d5569ac5fc898e6a33d89a85f97c7931055b2fa83f2e
 
 ## Unverified / unknown
 

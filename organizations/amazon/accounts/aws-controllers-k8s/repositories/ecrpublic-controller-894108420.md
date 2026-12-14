@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-controllers-k8s/ecrpublic-controller/blob/main/README.md)
 - README blob SHA: d9c982f3ac736e45f09978123fa9c1825d36e66c
+- README bytes captured: 814
+- README truncated at capture limit: False
 - Repository ID: 894108420
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,17 +23,25 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:44:50+00:00
+- Captured: 2026-12-14T08:13:07+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for AWS ECR Public Please [log issues][ack-issues] and feedback on the main AWS Controllers for Kubernetes Github project. We welcome community contributions and pull requests. See our contribution guide for more information on how to report issues, set up a development environment, and submit code. We adhere to the [Amazon Open Source Code of Conduct][coc]. You can also learn more about our Governance structure. This project is licensed under the Apache-2.0 License.
+> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for AWS ECR Public Please [log issues][ack-issues] and feedback on the
 
 ### README headings
 
 - ACK service controller for AWS ECR Public
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: ACK service controller for AWS ECR Public
+
+> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for AWS ECR Public Please [log issues][ack-issues] and feedback on the
 
 ## GitHub language statistics
 
@@ -66,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 4
 - Last updated: 2026-11-10T22:44:26Z
-- Last pushed: 2026-11-10T21:44:51Z
+- Last pushed: 2026-12-11T00:11:58Z
 - Topics: Not supplied
 
 ## Required manual review

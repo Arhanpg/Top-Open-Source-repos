@@ -6,8 +6,8 @@
 - Repository: [aws-actions/amazon-ecr-login](https://github.com/aws-actions/amazon-ecr-login)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-actions/amazon-ecr-login/blob/main/README.md)
-- README blob SHA: 8b5737e3bc742da6c0dae046941b8c748ab1d96a
-- README bytes captured: 16859
+- README blob SHA: 0831b26b7d2557c31f753812c0d4d61f34c1ce40
+- README bytes captured: 16963
 - README truncated at capture limit: False
 - Repository ID: 220389860
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:48:31+00:00
+- Captured: 2026-12-14T05:11:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 72,113 |
+| JavaScript | 85,087 |
 
 ## Build and dependency manifest paths
 
@@ -99,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1064
-- Forks at capture: 212
-- Last updated: 2026-12-01T10:38:57Z
-- Last pushed: 2026-12-03T20:12:38Z
+- Stars at capture: 1065
+- Forks at capture: 214
+- Last updated: 2026-12-11T07:49:49Z
+- Last pushed: 2026-12-11T20:04:20Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T07:14:35+00:00
+- Captured: 2026-12-14T06:53:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 17
 - Forks at capture: 9
 - Last updated: 2026-11-12T06:03:15Z
-- Last pushed: 2026-12-02T20:09:50Z
+- Last pushed: 2026-12-07T20:59:24Z
 - Topics: ai-for-good, bioacoustics, biodiversity, camera-traps, computer-vision, conservation, conservation-ai, deep-learning, ecology, machine-learning, microsoft-research, model-zoo, multi-task-learning, pytorch, pytorch-wildlife, wildlife-detection, wildlife-monitoring
 
 ## Required manual review

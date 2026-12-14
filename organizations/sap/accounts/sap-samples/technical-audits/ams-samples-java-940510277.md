@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:14:51+00:00
+- Generated: 2026-12-14T09:24:36+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Java, CAP CDS, JavaScript, HTML, Dockerfile, CSS
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @sap/ams, @sap/cds, @sap/cds-dk, ams-bom, ams-cap-bookshop, ams-cap-bookshop-parent, ams-core, ams-javalin-shopping, ams-spring-boot-shopping, ams-test, android-json, app-ztis-identity, assertj-core, audit-java-client-api, audit-java-client-impl, cds-adapter-odata-v4, cds-maven-plugin, cds-services-bom, cds-starter-cloudfoundry, cds-starter-spring-boot, commons-logging, connectivity-ztis, dcl-compiler-plugin, dcl-surefire-plugin, exec-maven-plugin, flatten-maven-plugin, formatter-maven-plugin, grpc-netty-linux, grpc-netty-macos, grpc-netty-macos-aarch64, h2, hamcrest-core, httpclient, impsort-maven-plugin, jackson-databind, jacoco-maven-plugin, jakarta-ams, jakarta.servlet-api, java-ams-test, java-bom, java-modules-bom, java-sap-service-operator, java-sap-vcap-services, java-security, java-spiffe-provider, javalin, javalin-testtools, junit-bom, junit-jupiter, junit-jupiter-params, logback-classic, logback-core, maven-compiler-plugin, maven-enforcer-plugin, maven-shade-plugin, maven-surefire-plugin, maven-war-plugin, micrometer-core, mockito-core, opencsv, parent, resourceserver-security-spring-boot-starter, sdk-bom, slf4j-simple, spring-boot-3-starter-ams-health, spring-boot-dependencies, spring-boot-devtools, spring-boot-maven-plugin, spring-boot-starter-actuator, spring-boot-starter-ams, spring-boot-starter-ams-test, spring-boot-starter-cap-ams, spring-boot-starter-cap-ams-test, spring-boot-starter-parent, spring-boot-starter-security, spring-boot-starter-test, spring-boot-starter-web, spring-boot-starter-webflux, spring-boot-test-autoconfigure, spring-security-test, xs-env
 - Build/package tools: npm-compatible manifest, Maven project manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: ams-cap-bookshop/package.json, ams-cap-bookshop/pom.xml, ams-javalin-shopping/pom.xml, ams-spring-boot-shopping/pom.xml, ams-cap-bookshop/srv/pom.xml, legacy-v3-samples/ams-ztis-sample/pom.xml
 - Sampled source files: ams-cap-bookshop/srv/src/main/java/customer/ams_cap_bookshop/Application.java, ams-spring-boot-shopping/src/main/java/com/sap/cloud/security/ams/samples/Application.java, legacy-v3-samples/spring-security-ams/src/main/java/com/sap/cloud/security/samples/Application.java, ams-cap-bookshop/app/admin-books/webapp/Component.js
 - Git tree state: captured
-- Evidence fingerprint: c04d5c1f00914226a4dcda9cbfc024c900bc79d0e4106343aa98f619ffd8600d
+- Evidence fingerprint: 73661c7248b6274f3bdba9db65eaf87268c2e2425ba59c65624fe06714c27003
 
 ## Unverified / unknown
 

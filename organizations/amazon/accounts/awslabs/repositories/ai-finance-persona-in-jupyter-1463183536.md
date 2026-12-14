@@ -6,8 +6,8 @@
 - Repository: [awslabs/ai-finance-persona-in-jupyter](https://github.com/awslabs/ai-finance-persona-in-jupyter)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/ai-finance-persona-in-jupyter/blob/main/README.md)
-- README blob SHA: 867bcea9544c85f340fe57a751cbf6003c4a64f5
-- README bytes captured: 33028
+- README blob SHA: 893627ece6fdc746f57ebe869505feaa4967bf8b
+- README bytes captured: 35408
 - README truncated at capture limit: False
 - Repository ID: 1463183536
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:48:09+00:00
+- Captured: 2026-12-14T06:22:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -46,7 +46,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Install FinTyche
 - Start JupyterLab
 - Configuring the model picker
-- Usage
+- Developer installation
+- Usage from the command line
 - Command reference
 - `run` and missing arguments
 - Command line
@@ -87,8 +88,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 251,264 |
-| Jupyter Notebook | 217,054 |
+| Python | 359,942 |
+| Jupyter Notebook | 239,301 |
+| Shell | 6,586 |
 
 ## Build and dependency manifest paths
 
@@ -108,7 +110,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-19T01:31:47Z
-- Last pushed: 2026-12-04T00:29:26Z
+- Last pushed: 2026-12-10T01:45:02Z
 - Topics: Not supplied
 
 ## Required manual review

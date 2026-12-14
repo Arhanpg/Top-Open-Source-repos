@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-java/cds-feature-advanced-event-mesh/blob/main/README.md)
 - README blob SHA: 4ff15f5cb52bbdf4390aa8715bdd544f5875c091
+- README bytes captured: 7091
+- README truncated at capture limit: False
 - Repository ID: 931424563
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:35:49+00:00
+- Captured: 2026-12-14T05:28:27+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> CDS plugin providing integration with SAP Integration Suite, advanced event mesh. - About this project - Requirements - Setup - Setting Up the Broker - Broker Validation - Support, Feedback, Contributing - Security / Disclosure - Code of Conduct - Licensing See Getting Started on how to jumpstart your development and grow as you go with SAP Cloud Application Programming Model (CAP). To learn about messaging in CAP, please consult the guide on Events & Messaging. Install the plugin by adding it to the dependencies of your CAP Java project: The latest version can be found in the changelog or
+> CDS plugin providing integration See Getting Started on If you find any
 
 ### README headings
 
@@ -42,6 +44,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security / Disclosure
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About this project
+
+> CDS plugin providing integration
+
+### Technology and requirements: Requirements
+
+> See Getting Started on
+
+### Limitations and security: Security / Disclosure
+
+> If you find any
 
 ## GitHub language statistics
 
@@ -68,9 +86,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1
-- Forks at capture: 2
+- Forks at capture: 1
 - Last updated: 2026-07-30T07:01:41Z
-- Last pushed: 2026-10-19T15:06:06Z
+- Last pushed: 2026-12-11T15:33:38Z
 - Topics: cap, cds, java, plugin
 
 ## Required manual review

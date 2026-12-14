@@ -6,8 +6,8 @@
 - Repository: [ai-dynamo/frontend-crates](https://github.com/ai-dynamo/frontend-crates)
 - Default branch: main
 - README: [Open upstream README](https://github.com/ai-dynamo/frontend-crates/blob/main/README.md)
-- README blob SHA: 2abdbff2d4a6344ccd0988dd17ed1fb939e3b803
-- README bytes captured: 4333
+- README blob SHA: 32fbbc77d7a89349dfd52562775eb5d4451f3f84
+- README bytes captured: 4429
 - README truncated at capture limit: False
 - Repository ID: 1237159425
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:43:10+00:00
+- Captured: 2026-12-14T06:24:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,11 +50,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | HTML | 14,442,465 |
-| Rust | 10,154,893 |
-| Python | 3,132,805 |
-| JavaScript | 767,847 |
+| Rust | 11,756,585 |
+| Python | 3,264,784 |
+| JavaScript | 792,709 |
 | CSS | 100,916 |
-| Shell | 15,667 |
+| Shell | 21,512 |
 | RenderScript | 1 |
 
 ## Build and dependency manifest paths
@@ -64,7 +64,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Cargo.toml (capture: captured)
 - conformance/Cargo.toml (capture: captured) — dependency clues: anyhow, dynamo-parsers, dynamo-parsers-v2, dynamo-protocols, dynamo-renderer, futures, serde, serde_json, serde_yaml, tokio
 - decisions/Cargo.toml (capture: captured) — dependency clues: dynamo-protocols, serde, serde_json, thiserror
-- multimodal/Cargo.toml (capture: captured) — dependency clues: base64, blake3, gif, image, ipnet, libwebp-sys, matroska-demuxer, png, rayon, realfft, reqwest, rubato, serde, serde_json, sha2, symphonia, tokio, turbojpeg, url, xxhash-rust
+- multimodal/Cargo.toml (capture: captured) — dependency clues: base64, blake3, gif, image, ipnet, libwebp-sys, matroska-demuxer, png, rayon, rcgen, realfft, reqwest, rubato, rustls, serde, serde_json, sha2, symphonia, tokio, tokio-rustls
 - protocols/Cargo.toml (capture: captured) — dependency clues: async-openai, derive_builder, futures, indexmap, jsonschema, serde, serde_json, thiserror, tokio, tokio-test, tracing, url, utoipa, uuid
 - renderer/Cargo.toml (capture: captured) — dependency clues: aho-corasick, anyhow, chrono, dynamo-parsers-v2, dynamo-protocols, dynamo-tokenizers, either, memchr, minijinja, minijinja-contrib, serde, serde_json, tempfile, tracing, unicode-properties
 
@@ -78,9 +78,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 35
-- Forks at capture: 101
+- Forks at capture: 110
 - Last updated: 2026-11-28T23:01:45Z
-- Last pushed: 2026-12-06T04:20:57Z
+- Last pushed: 2026-12-13T14:44:28Z
 - Topics: Not supplied
 
 ## Required manual review

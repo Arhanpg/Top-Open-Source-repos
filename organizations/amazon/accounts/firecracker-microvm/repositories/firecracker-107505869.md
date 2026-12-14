@@ -6,8 +6,8 @@
 - Repository: [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker)
 - Default branch: main
 - README: [Open upstream README](https://github.com/firecracker-microvm/firecracker/blob/main/README.md)
-- README blob SHA: 8e6f481eb653f3490d86a7a60c72c588c3f14f19
-- README bytes captured: 9684
+- README blob SHA: 1bee97f2252f15c6a2207b6fc59e212473196bfa
+- README bytes captured: 9861
 - README truncated at capture limit: False
 - Repository ID: 107505869
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:40:19+00:00
+- Captured: 2026-12-14T05:25:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,8 +74,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 5,389,589 |
-| Python | 1,356,247 |
+| Rust | 5,435,643 |
+| Python | 1,363,454 |
 | Shell | 108,528 |
 | C | 43,039 |
 | Dockerfile | 14,679 |
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 38369
-- Forks at capture: 2806
-- Last updated: 2026-12-06T07:03:54Z
-- Last pushed: 2026-12-04T18:37:26Z
+- Stars at capture: 38474
+- Forks at capture: 2818
+- Last updated: 2026-12-13T14:47:25Z
+- Last pushed: 2026-12-10T18:57:19Z
 - Topics: containers, minimalist, open-source, oversubscription, rust, sandbox, serverless, virtual-machine, virtualization
 
 ## Required manual review

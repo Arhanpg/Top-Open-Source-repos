@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/hana-cli-claude-plugin](https://github.com/SAP-samples/hana-cli-claude-plugin)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/hana-cli-claude-plugin/blob/main/README.md)
-- README blob SHA: a345cfc18979b92e079dff5510d6f50515370364
-- README bytes captured: 4565
+- README blob SHA: eb06def2a563e8449f4d3a4ba33f6e0bb4fd6fc8
+- README bytes captured: 4593
 - README truncated at capture limit: False
 - Repository ID: 1219448593
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T00:16:41+00:00
+- Captured: 2026-12-14T07:09:15+00:00
 
 ### Short excerpt (up to 300 words)
 
-> In Claude Code, run: **Node.js** 20.19.0 or later
+> In Claude Code, run: **Node.js** 22.0.0 or later
 
 ### README headings
 
@@ -52,7 +52,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Technology and requirements: Prerequisites
 
-> **Node.js** 20.19.0 or later
+> **Node.js** 22.0.0 or later
 
 ## GitHub language statistics
 
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 0
 - Last updated: 2026-11-02T22:34:23Z
-- Last pushed: 2026-10-16T10:31:18Z
+- Last pushed: 2026-12-09T16:00:51Z
 - Topics: Not supplied
 
 ## Required manual review

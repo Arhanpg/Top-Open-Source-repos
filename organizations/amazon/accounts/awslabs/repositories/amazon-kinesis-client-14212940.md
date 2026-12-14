@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:43:11+00:00
+- Captured: 2026-12-14T07:06:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 4,770,923 |
+| Java | 4,829,225 |
 | Python | 32,086 |
 
 ## Build and dependency manifest paths
@@ -92,8 +92,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 669
 - Forks at capture: 490
-- Last updated: 2026-11-19T19:05:30Z
-- Last pushed: 2026-12-04T22:25:50Z
+- Last updated: 2026-12-13T02:47:46Z
+- Last pushed: 2026-12-10T22:35:20Z
 - Topics: amazon-kinesis, java
 
 ## Required manual review

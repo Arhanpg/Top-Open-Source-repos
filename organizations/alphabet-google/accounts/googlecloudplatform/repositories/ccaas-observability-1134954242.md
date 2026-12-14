@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/ccaas-observability](https://github.com/GoogleCloudPlatform/ccaas-observability)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/ccaas-observability/blob/main/README.md)
-- README blob SHA: a7361b8a2bbf88f3856cfa9f4ae17b330d235529
-- README bytes captured: 18963
+- README blob SHA: 1dcdd4cb584f9bdd7643dee4703fdcbb6f397a32
+- README bytes captured: 20285
 - README truncated at capture limit: False
 - Repository ID: 1134954242
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T05:06:43+00:00
+- Captured: 2026-12-14T08:31:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,8 +61,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 299,964 |
-| HCL | 243,011 |
+| Python | 420,631 |
+| HCL | 252,319 |
 | Shell | 5,002 |
 | Dockerfile | 2,963 |
 
@@ -71,7 +71,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - ces_tracing/src/Dockerfile (capture: captured)
-- ces_tracing/src/requirements.txt (capture: captured) — dependency clues: Flask, google-auth, google-cloud-trace, gunicorn, protobuf, requests
+- ces_tracing/src/requirements.txt (capture: captured) — dependency clues: Flask, google-auth, gunicorn, opentelemetry-proto, protobuf, requests
 - metadata_logging/src/Dockerfile (capture: captured)
 - metadata_logging/src/requirements.txt (capture: captured) — dependency clues: Flask, google-cloud-logging, google-cloud-storage, gunicorn
 
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 3
 - Last updated: 2026-11-13T17:31:50Z
-- Last pushed: 2026-11-19T15:27:42Z
+- Last pushed: 2026-12-11T16:07:36Z
 - Topics: Not supplied
 
 ## Required manual review

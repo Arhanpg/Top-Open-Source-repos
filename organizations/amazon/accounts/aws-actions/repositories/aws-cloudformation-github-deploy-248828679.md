@@ -6,8 +6,8 @@
 - Repository: [aws-actions/aws-cloudformation-github-deploy](https://github.com/aws-actions/aws-cloudformation-github-deploy)
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws-actions/aws-cloudformation-github-deploy/blob/master/README.md)
-- README blob SHA: 87ea800e0ff29eec5f65ec95b80e899eb2e13d04
-- README bytes captured: 14586
+- README blob SHA: c7412359f5dd41fcfb76ee7d194e696b03ac9f5f
+- README bytes captured: 18425
 - README truncated at capture limit: False
 - Repository ID: 248828679
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:25:09+00:00
+- Captured: 2026-12-14T05:51:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -38,10 +38,15 @@ This is repository-owner metadata, not an independently verified technical summa
 - 2. Create Change Set Only (Review Mode)
 - Review the outputs
 - 3. Execute Existing Change Set
+- 4. Delete a Stack
 - Drift-Aware Change Sets
+- Express Deployments
 - PR Review Workflow
 - Inputs
+- stack-policy (OPTIONAL)
+- use-previous-template (OPTIONAL)
 - parameter-overrides (OPTIONAL)
+- capabilities (OPTIONAL)
 - Credentials and Region
 - Permissions
 - API Calls Made by This Action
@@ -64,7 +69,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 271,424 |
+| TypeScript | 302,547 |
 | JavaScript | 1,678 |
 
 ## Build and dependency manifest paths
@@ -83,9 +88,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 283
-- Forks at capture: 131
+- Forks at capture: 132
 - Last updated: 2026-11-10T21:54:39Z
-- Last pushed: 2026-12-04T21:34:53Z
+- Last pushed: 2026-12-11T19:41:25Z
 - Topics: aws, cloudformation, nodejs
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T15:57:57+00:00
+- Generated: 2026-12-14T09:36:24+00:00
 
 ## Project purpose
 
@@ -27,9 +27,9 @@ Shared capture infrastructure for teleoperation and egocentric data.
 
 ## Technology stack
 
-- Languages: Python, C++, CMake, Shell, JavaScript, GLSL, Jinja
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
-- Dependency names: isaacteleop, numpy, nvidia-sphinx-theme, pyyaml, sphinx, sphinx-copybutton, sphinx-design, sphinx-multiversion
+- Dependency names: jsonschema, numpy, nvidia-sphinx-theme, pyyaml, sphinx, sphinx-copybutton, sphinx-design, sphinx-multiversion, zarr
 - Build/package tools: CMake configuration, Python project manifest, pip requirements file
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -38,7 +38,7 @@ Shared capture infrastructure for teleoperation and egocentric data.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: src/plugins/camera_argus/app/main.cpp, src/plugins/camera_oak/app/main.cpp, src/plugins/camera_sipl/app/main.cpp, src/plugins/camera_synthetic/app/main.cpp
+Architecture is not interpreted in evidence-only mode. Sampled source files: deps/cloudxr/webxr_client/gooeyxr/src/icon/index.ts, deps/cloudxr/webxr_client/gooeyxr/src/index.ts, deps/cloudxr/webxr_client/gooeyxr/src/layout/index.ts, deps/cloudxr/webxr_client/gooeyxr/src/render/index.ts
 
 ## Setup and usage
 
@@ -52,10 +52,10 @@ No explicit limitations extracted; this does not mean none exist.
 
 - README: https://github.com/NVIDIA/IsaacCapture/blob/main/README.md
 - README SHA: af7f3dd8f46c1e7f02ed63e3e3e382ab41e4c5ae
-- Manifests: CMakeLists.txt, pyproject.toml, deps/CMakeLists.txt, docs/Makefile, docs/requirements.txt, examples/CMakeLists.txt
-- Sampled source files: src/plugins/camera_argus/app/main.cpp, src/plugins/camera_oak/app/main.cpp, src/plugins/camera_sipl/app/main.cpp, src/plugins/camera_synthetic/app/main.cpp
+- Manifests: CMakeLists.txt, pyproject.toml, data_quality_toolkit/pyproject.toml, deps/CMakeLists.txt, docs/Makefile, docs/requirements.txt
+- Sampled source files: deps/cloudxr/webxr_client/gooeyxr/src/icon/index.ts, deps/cloudxr/webxr_client/gooeyxr/src/index.ts, deps/cloudxr/webxr_client/gooeyxr/src/layout/index.ts, deps/cloudxr/webxr_client/gooeyxr/src/render/index.ts
 - Git tree state: captured
-- Evidence fingerprint: e1401d61da729480a98bb29cbb1bf41e6f4a8833192be16431874aea672c1410
+- Evidence fingerprint: 68373d75c154c90fb71c9f4363f0550beaed8cf23f956d575a85dfc35ea1ee55
 
 ## Unverified / unknown
 

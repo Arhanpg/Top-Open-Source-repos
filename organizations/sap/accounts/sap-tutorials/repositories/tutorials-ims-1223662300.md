@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:08:21+00:00
+- Captured: 2026-12-14T07:35:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,13 +75,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 14,514,527 |
-| TypeScript | 5,144,401 |
-| Vue | 1,290,288 |
-| CAP CDS | 668,523 |
-| HTML | 616,125 |
-| CSS | 446,694 |
-| Shell | 29,855 |
+| JavaScript | 15,288,097 |
+| TypeScript | 5,278,080 |
+| Vue | 1,332,173 |
+| CAP CDS | 732,418 |
+| HTML | 638,142 |
+| CSS | 464,857 |
+| Shell | 40,849 |
 | PowerShell | 15,137 |
 | HCL | 14,498 |
 | EJS | 8,933 |
@@ -94,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - approuter-activity-badges/package.json (capture: captured) — dependency clues: @sap/approuter
 - approuter/package.json (capture: captured) — dependency clues: @sap/approuter, @sap/xssec, ioredis, jose, sharp, tar, undici
 - db-qa/package.json (capture: captured) — dependency clues: @sap/hdi-deploy, hdb
-- hugo-apps/package.json (capture: captured) — dependency clues: @imgly/background-removal, @mediapipe/tasks-vision, @vitejs/plugin-vue, canvas-confetti, cropperjs, graphology, graphology-layout-forceatlas2, jsqr, konva, onnxruntime-web, sigma, socket.io-client, three, typescript, vite, vite-plugin-css-injected-by-js, vue, vue-virtual-scroller
+- hugo-apps/package.json (capture: captured) — dependency clues: @imgly/background-removal, @mediapipe/tasks-vision, @vitejs/plugin-vue, canvas-confetti, cropperjs, graphology, graphology-layout-forceatlas2, jsqr, konva, onnxruntime-web, sigma, socket.io-client, three, typescript, vite, vite-plugin-css-injected-by-js, vue, vue-virtual-scroller, zod
 - srv-mcp/package.json (capture: captured) — dependency clues: @cap-js/hana, @cap-js/mcp, @sap-ai-sdk/foundation-models, @sap-cloud-sdk/connectivity, @sap/cds, @sap/xsenv, @sap/xssec, @tutorials/core, @tutorials/mcp, cheerio, express
 
 - Manifest scan truncated by GitHub: False
@@ -109,7 +109,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 5
 - Last updated: 2026-11-11T23:09:11Z
-- Last pushed: 2026-12-06T09:09:13Z
+- Last pushed: 2026-12-13T14:39:28Z
 - Topics: abap, ai, cap, fiori, integration, sap, sap-developers, sapui5, tutorials
 
 ## Required manual review

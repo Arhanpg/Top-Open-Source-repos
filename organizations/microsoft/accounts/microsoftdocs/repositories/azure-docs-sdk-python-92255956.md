@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:23:46+00:00
+- Captured: 2026-12-14T07:30:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,7 +68,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 174
 - Forks at capture: 259
 - Last updated: 2026-12-04T16:34:41Z
-- Last pushed: 2026-12-06T06:12:02Z
+- Last pushed: 2026-12-13T14:13:31Z
 - Topics: ms-x-reference
 
 ## Required manual review

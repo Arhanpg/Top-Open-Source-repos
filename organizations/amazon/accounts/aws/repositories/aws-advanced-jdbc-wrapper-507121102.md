@@ -6,8 +6,8 @@
 - Repository: [aws/aws-advanced-jdbc-wrapper](https://github.com/aws/aws-advanced-jdbc-wrapper)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-advanced-jdbc-wrapper/blob/main/README.md)
-- README blob SHA: ad94e650e42b0d97e559f5e9b6ee67eeba746769
-- README bytes captured: 103220
+- README blob SHA: 64fde1813f05e3a2a5ae26b60f170da8f3140ebd
+- README bytes captured: 106943
 - README truncated at capture limit: False
 - Repository ID: 507121102
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:29:56+00:00
+- Captured: 2026-12-14T08:12:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -46,6 +46,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Using the AWS Advanced JDBC Wrapper with Amazon Aurora Global Databases
 - Plain Amazon RDS databases
 - RDS Proxy
+- Aurora DB Cluster Groups and Aurora Data Groups (preview)
 - Getting Started
 - Maven Central
 - Configuring the Driver with AI Tools
@@ -56,11 +57,10 @@ This is repository-owner metadata, not an independently verified technical summa
 - Known Limitations
 - MariaDB
 - Amazon RDS Blue/Green Deployments
+- Aurora Data Groups and DB Cluster Groups
 - Examples
 - Other AWS Advanced Wrapper Drivers
 - Getting Help and Opening Issues
-- How to Contribute
-- Code Style
 
 ## README section evidence excerpts
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 7,280,849 |
+| Java | 7,439,422 |
 | HTML | 37,371 |
 | PLpgSQL | 5,608 |
 | Kotlin | 3,446 |
@@ -110,7 +110,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 365
 - Forks at capture: 101
 - Last updated: 2026-11-26T16:48:28Z
-- Last pushed: 2026-12-05T03:52:07Z
+- Last pushed: 2026-12-11T19:12:14Z
 - Topics: Not supplied
 
 ## Required manual review

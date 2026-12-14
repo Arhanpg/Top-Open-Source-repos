@@ -6,8 +6,8 @@
 - Repository: [Tencent/WePocketModel](https://github.com/Tencent/WePocketModel)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Tencent/WePocketModel/blob/main/README.md)
-- README blob SHA: cd2844dacbba2eb3d974d72da62eaf605958eb1c
-- README bytes captured: 16585
+- README blob SHA: fbde10c7afe478e60ad5bb1d68a47f92947cf69a
+- README bytes captured: 16823
 - README truncated at capture limit: False
 - Repository ID: 1459950897
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:35:07+00:00
+- Captured: 2026-12-14T08:40:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,7 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - finetune/requirements.txt (capture: captured) — dependency clues: Jinja2, Pillow, accelerate, huggingface-hub, numpy, peft, pillow-heif, safetensors, tensordict, torch, torchvision, transformers, verl
 - inference/requirements.txt (capture: captured) — dependency clues: Jinja2, Pillow, accelerate, huggingface-hub, numpy, pillow-heif, safetensors, torch, torchvision, transformers
-- inference/native/CMakeLists.txt (capture: captured)
+- demos/photo-finder/requirements.txt (capture: captured) — dependency clues: faiss-cpu, fastapi, huggingface_hub, numpy, pillow, uvicorn
+- demos/pneumonia-assistant/requirements.txt (capture: captured) — dependency clues: Jinja2, Pillow, huggingface_hub, mlx, mlx-lm, mlx-vlm, numpy, pillow-heif, safetensors, tokenizers, transformers
+- demos/remote-sensing-localization/requirements.txt (capture: captured) — dependency clues: Jinja2, Pillow, huggingface_hub, mlx, mlx-lm, mlx-vlm, numpy, pillow-heif, safetensors, tokenizers, transformers
+- demos/screenshot-to-calendar/requirements.txt (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -94,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 953
-- Forks at capture: 20
-- Last updated: 2026-12-06T08:46:48Z
-- Last pushed: 2026-12-04T02:32:23Z
+- Stars at capture: 1286
+- Forks at capture: 28
+- Last updated: 2026-12-13T13:54:57Z
+- Last pushed: 2026-12-11T13:09:16Z
 - Topics: embedding, generation, jev, multimodal, unified-model, vision-language-model
 
 ## Required manual review

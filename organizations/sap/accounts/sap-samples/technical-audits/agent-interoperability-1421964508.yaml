@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:07:33+00:00'
-evidence_fingerprint: a8cdd040df0105c7547ce5dc9fed77fa9871f692c31fc781918c41023204bf88
+generated_at: '2026-12-14T09:17:16+00:00'
+evidence_fingerprint: c97b77429d2302687f11c3f092899e5eccfe2da8ae8fb009c1b522d9ef2bdc5d
 repository_metadata:
   company: SAP
   account: SAP-samples
@@ -42,7 +42,11 @@ analysis:
     protocol and SAP Agent Gateway.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - C#
+    - Shell
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - PyJWT
@@ -96,7 +100,11 @@ evidence_sources:
   blob_sha: 9225d9e37eef354a2412180c1c287f4d2b3f3a50
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 86360
+    C#: 13834
+    Shell: 10348
+    Dockerfile: 937
 - type: Git tree
   status: captured
   sha: ebd2678b7c588e4de9ef5ff7f97f43bc58f2fe74

@@ -6,8 +6,8 @@
 - Repository: [aws/aws-advanced-wrapper-docs](https://github.com/aws/aws-advanced-wrapper-docs)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-advanced-wrapper-docs/blob/main/README.md)
-- README blob SHA: 1c9226bd09745518161698a743ef54d950e2e7bf
-- README bytes captured: 6099
+- README blob SHA: 85fb419d6265a752e29523b4c94e70c7c91d8946
+- README bytes captured: 6323
 - README truncated at capture limit: False
 - Repository ID: 1366642691
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:49:56+00:00
+- Captured: 2026-12-14T08:34:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,10 +54,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jinja | 94,351 |
-| JavaScript | 53,965 |
-| Python | 37,739 |
-| CSS | 8,099 |
+| Jinja | 152,693 |
+| JavaScript | 56,349 |
+| Python | 38,405 |
+| CSS | 8,305 |
 
 ## Build and dependency manifest paths
 
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-11-26T16:52:23Z
-- Last pushed: 2026-12-06T03:24:56Z
+- Last pushed: 2026-12-12T02:09:31Z
 - Topics: Not supplied
 
 ## Required manual review

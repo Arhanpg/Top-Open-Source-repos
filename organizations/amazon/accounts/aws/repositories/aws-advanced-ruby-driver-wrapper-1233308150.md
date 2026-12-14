@@ -6,8 +6,8 @@
 - Repository: [aws/aws-advanced-ruby-driver-wrapper](https://github.com/aws/aws-advanced-ruby-driver-wrapper)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-advanced-ruby-driver-wrapper/blob/main/README.md)
-- README blob SHA: 1c7da609a96ed2e0f52a7cdc82a26682f390a00c
-- README bytes captured: 22587
+- README blob SHA: e863a02c71f141c8d4e0caf201e2fe5682495330
+- README bytes captured: 28443
 - README truncated at capture limit: False
 - Repository ID: 1233308150
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:45:55+00:00
+- Captured: 2026-12-14T08:27:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -38,6 +38,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Seamless AWS Authentication Service Integration
 - Modular Plugin Architecture
 - Preserve Existing Workflows
+- Aurora DB Cluster Groups and Aurora Data Groups (preview)
 - Installation
 - or
 - Getting Started
@@ -54,10 +55,12 @@ This is repository-owner metadata, not an independently verified technical summa
 - Known Limitations
 - Trilogy MySQL Driver
 - Amazon RDS Blue/Green Deployments
+- Aurora Data Groups and DB Cluster Groups
+- Set a literal `sql_mode` for MySQL
+- config/database.yml
+- Use the PostgreSQL wrapper without ActiveRecord
+- main.rb
 - Getting Help and Opening Issues
-- How to Contribute
-- Other AWS Advanced Wrapper Drivers
-- License
 
 ## README section evidence excerpts
 
@@ -81,8 +84,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Ruby | 3,153,875 |
-| Java | 297,599 |
+| Ruby | 3,270,540 |
+| Java | 297,654 |
 | PLpgSQL | 2,167 |
 
 ## Build and dependency manifest paths
@@ -104,7 +107,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 28
 - Forks at capture: 1
 - Last updated: 2026-11-30T17:44:46Z
-- Last pushed: 2026-12-04T20:17:37Z
+- Last pushed: 2026-12-12T00:19:21Z
 - Topics: Not supplied
 
 ## Required manual review

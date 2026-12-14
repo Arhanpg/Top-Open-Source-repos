@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-14T09:18:39+00:00'
+evidence_fingerprint: bd0ddcdd5221702b09dc2b8be32e32ff7b044c28286d5c94c275e5805ce9307b
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/logstash-input-dynamodb
+  repository_id: 40736357
+  url: https://github.com/amazon-archives/logstash-input-dynamodb
+  description: This input plugin for Logstash scans a specified DynamoDB table and then reads changes to a DynamoDB
+    table from the associated DynamoDB Stream.This gem is a Logstash plugin required to be installed on top of the
+    Logstash core pipeline. This gem is not a stand-alone program.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-12-06T14:28:41Z'
+  stars: 104
+  readme_url: https://github.com/amazon-archives/logstash-input-dynamodb/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f4c72d7e7068a25384ee037afc55062ba1188508
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - lib/logstash-input-dynamodb_jars.rb
+  - lib/logstash/inputs/dynamodb.rb
+  - lib/logstash/inputs/DynamoDBLogParser.rb
+  - lib/logstash/inputs/LogStashRecordProcessor.rb
+  repository_tree:
+    status: captured
+    sha: e49e3342a683d28f05d8722dc5abafeab009828e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Logstash plugin for Amazon DynamoDB gives you a nearly real-time view of the data in your DynamoDB
+    table. The Logstash plugin for DynamoDB uses DynamoDB Streams to parse and output data as it is added to a DynamoDB
+    table. After you install and activate the Logstash plugin for DynamoDB, it scans the data in the specified table,
+    and then it starts consuming your updates using Streams and then outputs them to Elasticsearch, or a Logstash
+    output of your choice.
+  why_used: This input plugin for Logstash scans a specified DynamoDB table and then reads changes to a DynamoDB
+    table from the associated DynamoDB Stream.This gem is a Logstash plugin required to be installed on top of the
+    Logstash core pipeline. This gem is not a stand-alone program.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/logstash-input-dynamodb_jars.rb,
+    lib/logstash/inputs/dynamodb.rb, lib/logstash/inputs/DynamoDBLogParser.rb, lib/logstash/inputs/LogStashRecordProcessor.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/logstash-input-dynamodb/blob/master/README.md
+  path: README.md
+  blob_sha: f4c72d7e7068a25384ee037afc55062ba1188508
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 851fabc21ddb79ce596b796c7ded25b2aa36edc6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 53627
+- type: Git tree
+  status: captured
+  sha: e49e3342a683d28f05d8722dc5abafeab009828e
+  truncated: false
+- type: source_file
+  path: lib/logstash-input-dynamodb_jars.rb
+  blob_sha: 88e19c3e98bb388fbe10e73aa0873addfd263d9c
+  retrieved: true
+- type: source_file
+  path: lib/logstash/inputs/dynamodb.rb
+  blob_sha: 97efa151d3d6079f86c381d22aabe93b128ed84d
+  retrieved: true
+- type: source_file
+  path: lib/logstash/inputs/DynamoDBLogParser.rb
+  blob_sha: 48da24a2f76963795fa38cab83bb14b008b0c4c5
+  retrieved: true
+- type: source_file
+  path: lib/logstash/inputs/LogStashRecordProcessor.rb
+  blob_sha: 3c0f7f0e95cf5f5c4164c0abd62c5e7b6a2ca870
+  retrieved: true

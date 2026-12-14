@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/phosphor-certificate-manager](https://github.com/NVIDIA/phosphor-certificate-manager)
 - Default branch: develop
 - README: [Open upstream README](https://github.com/NVIDIA/phosphor-certificate-manager/blob/develop/README.md)
-- README blob SHA: e3061734eadca5b6182154c18aa1f161e74f6f69
-- README bytes captured: 2607
+- README blob SHA: 01d11cc8e6676fca9a7ee4d60a3f61132fd71194
+- README bytes captured: 3124
 - README truncated at capture limit: False
 - Repository ID: 796799700
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:22:42+00:00
+- Captured: 2026-12-14T08:36:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,6 +37,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Https certificate management
 - CA certificate management
 - LDAP client certificate management
+- TPM endorsement certificate management
 - D-Bus Interface
 - Usage in openbmc/bmcweb
 
@@ -54,7 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 273,117 |
+| C++ | 286,720 |
 | Meson | 5,214 |
 | C | 1,115 |
 
@@ -74,9 +75,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 2
-- Forks at capture: 3
+- Forks at capture: 4
 - Last updated: 2026-10-28T07:41:11Z
-- Last pushed: 2026-12-04T09:52:10Z
+- Last pushed: 2026-12-12T02:29:35Z
 - Topics: Not supplied
 
 ## Required manual review

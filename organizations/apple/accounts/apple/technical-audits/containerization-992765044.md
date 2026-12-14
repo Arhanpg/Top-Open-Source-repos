@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:18:43+00:00
+- Generated: 2026-12-14T09:28:29+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Swift, C, Shell, Makefile, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Docker build configuration
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, kernel/Makefile, vminitd/Makefile, images/linux-dev/Dockerfile, kernel/image/Dockerfile, vminitd/.devcontainer/Dockerfile
 - Sampled source files: kernel/build.sh, Package.swift, scripts/build-dist-x86_64.sh, scripts/build-glibc-x86_64-deps.sh
 - Git tree state: captured
-- Evidence fingerprint: 3e35617fdaa0df963e5fb56914bebdc985d9edf6c1fa48734e76d3cd01bd26e5
+- Evidence fingerprint: c6ae3dbcaa703552a49082a46926d6fe7e1155835493e6a08e802bfa12fd87f0
 
 ## Unverified / unknown
 

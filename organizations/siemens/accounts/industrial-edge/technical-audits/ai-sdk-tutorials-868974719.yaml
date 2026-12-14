@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:15:15+00:00'
-evidence_fingerprint: e4733f0ea26780985202d8202d7cd9e6c3d445ccab075f368509244ea1dafcd8
+generated_at: '2026-12-14T09:25:00+00:00'
+evidence_fingerprint: 850c55de227c20e731c51cb8bcbedfb891b0ea7d30e51b3589bbc06feb5d554b
 repository_metadata:
   company: Siemens
   account: industrial-edge
@@ -19,7 +19,7 @@ repository_metadata:
   stars: 19
   readme_url: https://github.com/industrial-edge/ai-sdk-tutorials/blob/main/README.md
   readme_path: README.md
-  readme_sha: a5ed78909c90f0153e966514406b99958579a644
+  readme_sha: 72974fe94fb6be6bde247f6142452b30bdc723fb
   manifest_paths:
   - e2e-tutorials/batch_state_identifier/requirements.txt
   - e2e-tutorials/image_classification/requirements.txt
@@ -34,7 +34,7 @@ repository_metadata:
   - e2e-tutorials/image_classification/src/__init__.py
   repository_tree:
     status: captured
-    sha: 353cecc96d6fde38aeb9ac6d0d55b5d0504082ec
+    sha: d0ae3c6321191dcc41631e4bdc8fbdd0e82e6924
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -43,7 +43,9 @@ analysis:
     end-to-end tutorials, how-to jupyter notebooks, and how-to guides.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Jupyter Notebook
+    - Python
     frameworks_and_libraries: []
     dependencies:
     - Parsley
@@ -152,37 +154,39 @@ evidence_sources:
 - type: README
   url: https://github.com/industrial-edge/ai-sdk-tutorials/blob/main/README.md
   path: README.md
-  blob_sha: a5ed78909c90f0153e966514406b99958579a644
+  blob_sha: 72974fe94fb6be6bde247f6142452b30bdc723fb
   retrieved: true
 - type: manifest
   path: e2e-tutorials/batch_state_identifier/requirements.txt
-  blob_sha: 4749a033baa92406027bde3ec75c69b5bfdb02e1
+  blob_sha: 1f4070b3ea64954305ed405d5231896c6b2e314b
   retrieved: true
 - type: manifest
   path: e2e-tutorials/image_classification/requirements.txt
-  blob_sha: ab4915b46c49f98fc8e7b006bf1be910f11d07a2
+  blob_sha: fc6aa7019847d8d1ab24ddb3efaea4bcfcf7a51e
   retrieved: true
 - type: manifest
   path: e2e-tutorials/object_detection/requirements.txt
-  blob_sha: 1e9a9dacedd6b584130eb4b314ccd9eea646bb34
+  blob_sha: ae7d28d6b03908a2d409be37690f0f5947b41096
   retrieved: true
 - type: manifest
   path: e2e-tutorials/segmentation/requirements.txt
-  blob_sha: 270cbb2b80527134f2ad18983804d0dabc7d442e
+  blob_sha: af87aec876cc6cd8b960002880c79aa0f77600f0
   retrieved: true
 - type: manifest
   path: e2e-tutorials/soft_sensor/requirements.txt
-  blob_sha: e7e02200d1312d637f433ae37275c9bc3c4a4c9b
+  blob_sha: c3e2b6ed2293e46dcb3c7a86b566434685a6040d
   retrieved: true
 - type: manifest
   path: e2e-tutorials/state_identifier/requirements.txt
-  blob_sha: 650fac27993b98f3c95db857c388fc679aa789c9
+  blob_sha: 2765d53a42cc1d9636024e2a27f93d8edead37b4
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Jupyter Notebook: 299408
+    Python: 57533
 - type: Git tree
   status: captured
-  sha: 353cecc96d6fde38aeb9ac6d0d55b5d0504082ec
+  sha: d0ae3c6321191dcc41631e4bdc8fbdd0e82e6924
   truncated: false
 - type: source_file
   path: e2e-tutorials/batch_state_identifier/src/si/__init__.py

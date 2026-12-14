@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T21:13:25+00:00
+- Captured: 2026-12-14T07:55:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,12 +50,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,449,891 |
-| C++ | 389,288 |
+| Python | 1,473,981 |
+| C++ | 390,314 |
+| Dockerfile | 129,843 |
 | Cuda | 128,485 |
-| Dockerfile | 115,095 |
 | HLSL | 40,784 |
-| CMake | 23,493 |
+| CMake | 29,059 |
 | JavaScript | 6,798 |
 | HTML | 4,120 |
 | CSS | 1,356 |
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 402
 - Forks at capture: 92
 - Last updated: 2026-12-03T07:03:52Z
-- Last pushed: 2026-12-05T22:26:47Z
+- Last pushed: 2026-12-12T05:03:19Z
 - Topics: ai-system, azure, benchmark, hacktoberfest, superbench
 
 ## Required manual review

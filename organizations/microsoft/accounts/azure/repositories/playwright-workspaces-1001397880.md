@@ -6,8 +6,8 @@
 - Repository: [Azure/playwright-workspaces](https://github.com/Azure/playwright-workspaces)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/playwright-workspaces/blob/main/README.md)
-- README blob SHA: de3d2abf0f04167e836b60b14e483f16d40afd89
-- README bytes captured: 5195
+- README blob SHA: b302e88018f9fed5fe810ac0a768db6ac2777500
+- README bytes captured: 4929
 - README truncated at capture limit: False
 - Repository ID: 1001397880
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T15:53:48+00:00
+- Captured: 2026-12-14T08:39:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,7 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Playwright Workspaces
 - Documentation
-- Playwright Cloud Browsers remote MCP (preview)
+- Playwright Cloud Browsers remote MCP
 - Prerequisites and authentication
 - Connect from VS Code or the GitHub Copilot app
 - Registry metadata
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 19
+- Stars at capture: 20
 - Forks at capture: 20
-- Last updated: 2026-11-28T09:38:09Z
-- Last pushed: 2026-10-27T11:42:44Z
+- Last updated: 2026-12-09T15:40:38Z
+- Last pushed: 2026-12-09T06:23:04Z
 - Topics: Not supplied
 
 ## Required manual review

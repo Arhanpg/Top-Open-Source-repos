@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:14:05+00:00
+- Captured: 2026-12-14T09:08:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Kotlin | 354,192 |
+| Kotlin | 362,250 |
 | CMake | 8,227 |
 | Dockerfile | 3,100 |
 | Shell | 1,421 |
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 7
 - Last updated: 2026-11-07T00:06:42Z
-- Last pushed: 2026-12-03T00:55:43Z
+- Last pushed: 2026-12-12T00:00:38Z
 - Topics: Not supplied
 
 ## Required manual review

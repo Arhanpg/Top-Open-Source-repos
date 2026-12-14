@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:05:57+00:00
+- Generated: 2026-12-14T09:15:40+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Shell, Dockerfile, Just
 - Frameworks/libraries: Unknown / not established
 - Dependency names: albumentations, attrs, av, better-profanity, boto3, click, cosmos-oss, diffusers, einops, fastparquet, ftfy, fvcore, gradio, h11, huggingface-hub, hydra-core, imageio, iopath, ipdb, loguru, mediapy, megatron-core, ml-dtypes, modelscope, multi-storage-client, nltk, numpy, numpydantic, nvidia-ml-py, omegaconf, opencv-python, pandas, peft, pillow, protobuf, pyarrow, pycocotools, pydantic, pydantic-settings, pyinstrument, pyparsing, pytest, pyyaml, qwen-vl-utils, retinaface-py, safetensors, scikit-image, scipy, sentencepiece, setuptools, termcolor, timm, torch, tqdm, transformers, typing-extensions, tyro, wandb, webdataset
 - Build/package tools: Docker build configuration, Python project manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, pyproject.toml, packages/cosmos-cuda/pyproject.toml, packages/cosmos-gradio/pyproject.toml, packages/cosmos-oss/Dockerfile, packages/cosmos-oss/pyproject.toml
 - Sampled source files: bin/entrypoint.sh, bin/release.sh, bin/uv_lock.sh, bin/uv_lock_script.sh
 - Git tree state: captured
-- Evidence fingerprint: 2707bd74ea8ac5a15ef23236a19e8aec4028d6eb1aade01095b8b884947a2287
+- Evidence fingerprint: 669c74cadff115f576fc3e91f22de5331c1f421b58a1ba10c89b17beaeb1bd54
 
 ## Unverified / unknown
 

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T02:04:22+00:00'
-evidence_fingerprint: 6546c9cef322b120dc71ec6714d8dc7521e0e68e7de0f42d11e37cfea22684bd
+generated_at: '2026-12-14T09:32:29+00:00'
+evidence_fingerprint: 770b8e3ec2c27c256238b9fc9372b098a137dcfc0bf2316d6e4b36e129ddad08
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-06T04:06:38Z'
-  stars: 1318
+  pushed_at: '2026-12-11T21:19:43Z'
+  stars: 1320
   readme_url: https://github.com/GoogleCloudPlatform/DataflowTemplates/blob/main/README.md
   readme_path: README.md
-  readme_sha: 56e2893eab7cc917112ae5376915f8dc3ec53eb4
+  readme_sha: 2be3265fe9b2fd98e6ebfaaea21ae03f234732c7
   manifest_paths:
   - pom.xml
   - cicd/go.mod
@@ -33,7 +33,7 @@ repository_metadata:
   - cicd/cmd/run-it-smoke-tests/main.go
   repository_tree:
     status: captured
-    sha: 7e9cc6957cf3706e2f1924779334bdebf23fc4e0
+    sha: 7366c7a1e77aab7c5e7627048f80b9f689a7c26f
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -44,20 +44,7 @@ analysis:
   why_used: Cloud Dataflow Google-provided templates for solving in-Cloud data tasks
   core_features: []
   technology_stack:
-    languages:
-    - Java
-    - HCL
-    - Python
-    - PLSQL
-    - Go
-    - JavaScript
-    - Shell
-    - Smarty
-    - CQL
-    - Go Template
-    - PLpgSQL
-    - FreeMarker
-    - PureBasic
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '*'
@@ -151,6 +138,14 @@ analysis:
     - netty-bom
     - okio
     - opentelemetry-bom
+    - parquet-avro
+    - parquet-column
+    - parquet-common
+    - parquet-encoding
+    - parquet-format-structures
+    - parquet-hadoop
+    - parquet-jackson
+    - parquet-variant
     - plaintext-logging
     - plexus-archiver
     - slf4j-api
@@ -182,11 +177,11 @@ evidence_sources:
 - type: README
   url: https://github.com/GoogleCloudPlatform/DataflowTemplates/blob/main/README.md
   path: README.md
-  blob_sha: 56e2893eab7cc917112ae5376915f8dc3ec53eb4
+  blob_sha: 2be3265fe9b2fd98e6ebfaaea21ae03f234732c7
   retrieved: true
 - type: manifest
   path: pom.xml
-  blob_sha: 1a2546aa1fc907868511831db859fa95f296554f
+  blob_sha: 6dcc3b0831b59a8a59b17b994be866eb2dd32af0
   retrieved: true
 - type: manifest
   path: cicd/go.mod
@@ -209,23 +204,10 @@ evidence_sources:
   blob_sha: 554630161c26570e566e45321f6a0992ebec2007
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Java: 23803782
-    HCL: 1494352
-    Python: 531216
-    PLSQL: 240388
-    Go: 100706
-    JavaScript: 34339
-    Shell: 20841
-    Smarty: 18486
-    CQL: 17355
-    Go Template: 6266
-    PLpgSQL: 3838
-    FreeMarker: 1008
-    PureBasic: 35
+  values: {}
 - type: Git tree
   status: captured
-  sha: 7e9cc6957cf3706e2f1924779334bdebf23fc4e0
+  sha: 7366c7a1e77aab7c5e7627048f80b9f689a7c26f
   truncated: false
 - type: source_file
   path: cicd/cmd/run-build/main.go

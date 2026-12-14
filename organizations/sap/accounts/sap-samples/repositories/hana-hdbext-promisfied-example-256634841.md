@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T00:43:06+00:00
+- Captured: 2026-12-14T07:22:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 68,098 |
+| JavaScript | 68,930 |
 | Python | 23,378 |
 | Go | 21,945 |
 | Shell | 13,455 |
@@ -99,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 5
 - Last updated: 2026-07-13T13:09:07Z
-- Last pushed: 2026-10-15T18:38:10Z
+- Last pushed: 2026-12-09T08:27:12Z
 - Topics: hana-xs, hdbext, owner-jung-thomas, promise-wrapper, sample, sample-code, sap-hana
 
 ## Required manual review

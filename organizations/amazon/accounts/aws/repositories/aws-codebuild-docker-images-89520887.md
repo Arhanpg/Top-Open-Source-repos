@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T19:50:06+00:00
+- Captured: 2026-12-14T09:02:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1163
+- Stars at capture: 1164
 - Forks at capture: 972
-- Last updated: 2026-11-19T20:26:35Z
-- Last pushed: 2026-10-30T14:28:47Z
+- Last updated: 2026-12-06T02:40:49Z
+- Last pushed: 2026-12-09T10:25:29Z
 - Topics: aws, aws-codebuild, codebuild, dockerfile
 
 ## Required manual review

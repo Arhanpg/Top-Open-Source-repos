@@ -6,8 +6,8 @@
 - Repository: [cap-js/event-broker](https://github.com/cap-js/event-broker)
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-js/event-broker/blob/main/README.md)
-- README blob SHA: 6b201436b3cb63a4f0c522d0cf0a39d8a089b78e
-- README bytes captured: 4071
+- README blob SHA: 16de1a9534c82ce20ebc7b87be20e38cdc89da1c
+- README bytes captured: 4058
 - README truncated at capture limit: False
 - Repository ID: 840520874
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:20:35+00:00
+- Captured: 2026-12-14T07:08:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 6
 - Last updated: 2026-10-13T09:13:40Z
-- Last pushed: 2026-12-03T14:53:37Z
+- Last pushed: 2026-12-10T16:38:54Z
 - Topics: cap, cds, nodejs, plugin
 
 ## Required manual review

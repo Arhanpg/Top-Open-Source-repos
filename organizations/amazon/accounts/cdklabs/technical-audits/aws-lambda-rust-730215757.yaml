@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:18:11+00:00'
-evidence_fingerprint: 2f89fece2b59cd728df9b41a57e61bf4c1a39b5440be705c743cb4f8a275c204
+generated_at: '2026-12-14T09:27:56+00:00'
+evidence_fingerprint: 2bd8bf24e0ed9b46375f33fad7b96b1c77984b73d6a808caafc4ef4ec5cbd491
 repository_metadata:
   company: Amazon
   account: cdklabs
@@ -33,7 +33,7 @@ repository_metadata:
   - src/package-manager.ts
   repository_tree:
     status: captured
-    sha: ec07a5619fda6679b28d320ae96c89bd3a34f88b
+    sha: b3f3c3a33e3ffdd62dc15f46afcfc0838727511e
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -41,7 +41,10 @@ analysis:
   why_used: '---'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - Rust
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - '@aws-cdk/integ-runner'
@@ -105,7 +108,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: e923b755758104de12a02c4ddd7a0e4908f3c901
+  blob_sha: 093c0e8952a708850f6bd78f2f97149213029b4f
   retrieved: true
 - type: manifest
   path: test/function.test.binary1/Cargo.toml
@@ -124,10 +127,13 @@ evidence_sources:
   blob_sha: 13a21c2ea75327fe0819cf53fc6d6fa828dfc9f3
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 59393
+    Rust: 2949
+    Dockerfile: 1739
 - type: Git tree
   status: captured
-  sha: ec07a5619fda6679b28d320ae96c89bd3a34f88b
+  sha: b3f3c3a33e3ffdd62dc15f46afcfc0838727511e
   truncated: false
 - type: source_file
   path: src/index.ts

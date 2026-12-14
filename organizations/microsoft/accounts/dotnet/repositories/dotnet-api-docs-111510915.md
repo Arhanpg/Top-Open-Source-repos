@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:59:27+00:00
+- Captured: 2026-12-14T08:36:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,8 +49,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 20,628,317 |
-| Visual Basic .NET | 18,716,898 |
+| C# | 20,342,481 |
+| Visual Basic .NET | 18,666,943 |
 | Rich Text Format | 8,796,010 |
 | C++ | 4,545,095 |
 | F# | 2,729,389 |
@@ -88,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 962
-- Forks at capture: 1704
-- Last updated: 2026-12-01T19:04:12Z
-- Last pushed: 2026-12-04T13:18:40Z
+- Stars at capture: 963
+- Forks at capture: 1709
+- Last updated: 2026-12-11T14:15:43Z
+- Last pushed: 2026-12-11T17:03:21Z
 - Topics: hacktoberfest
 
 ## Required manual review

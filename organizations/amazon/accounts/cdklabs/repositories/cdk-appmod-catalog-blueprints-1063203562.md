@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:38:36+00:00
+- Captured: 2026-12-14T07:15:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -105,9 +105,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 15
-- Forks at capture: 1
+- Forks at capture: 2
 - Last updated: 2026-11-11T15:23:47Z
-- Last pushed: 2026-12-06T01:03:29Z
+- Last pushed: 2026-12-13T05:25:31Z
 - Topics: agentcore, ai-agents, amazon-bedrock, aws, aws-cdk, chatbot, document-processing, fraud-detection, generative-ai, infrastructure-as-code, knowledge-base, rag, serverless, web-app
 
 ## Required manual review

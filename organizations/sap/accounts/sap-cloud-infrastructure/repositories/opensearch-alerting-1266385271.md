@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-cloud-infrastructure/opensearch-alerting/blob/main/README.md)
 - README blob SHA: a485a5a4657c10903c9d532e4efbdbfee3161f7d
+- README bytes captured: 2986
+- README truncated at capture limit: False
 - Repository ID: 1266385271
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:38:10+00:00
+- Captured: 2026-12-14T06:26:04+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> - OpenSearch Alerting - Highlights - Documentation - Contributing - Code of Conduct - Security - License - Copyright The OpenSearch Alerting enables you to monitor your data and send alert notifications automatically to your stakeholders. With an intuitive OpenSearch Dashboards interface and a powerful API, it is easy to set up, manage, and monitor your alerts. Craft highly specific alert conditions using Elasticsearch's full query language and scripting capabilities. Scheduled searches use cron expressions or intervals (e.g. every five minutes) and the Elasticsearch query DSL. To define trigger conditions, use the Painless scripting language or simple thresholds (e.g. count
+> OpenSearch Alerting Highlights Documentation Scheduled searches use cron If you discover a
 
 ### README headings
 
@@ -37,6 +39,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security
 - License
 - Copyright
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> OpenSearch Alerting Highlights Documentation
+
+### Features and capabilities: Highlights
+
+> Scheduled searches use cron
+
+### Limitations and security: Security
+
+> If you discover a
 
 ## GitHub language statistics
 
@@ -71,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-08-26T12:51:52Z
-- Last pushed: 2026-11-18T15:25:51Z
+- Last pushed: 2026-12-11T14:48:29Z
 - Topics: Not supplied
 
 ## Required manual review

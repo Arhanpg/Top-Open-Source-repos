@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-13T15:27:47+00:00
+Updated: 2026-12-14T09:37:40+00:00
 
 ## Status counts
 
-- evidence_only: 206
+- evidence_only: 210
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -213,6 +213,10 @@ Updated: 2026-12-13T15:27:47+00:00
 | kinesis-storm-spout-16086260 | evidence_only | [kinesis-storm-spout-16086260.md](kinesis-storm-spout-16086260.md) | [kinesis-storm-spout-16086260.yaml](kinesis-storm-spout-16086260.yaml) |
 | lambda-runcommand-configuration-management-54229782 | evidence_only | [lambda-runcommand-configuration-management-54229782.md](lambda-runcommand-configuration-management-54229782.md) | [lambda-runcommand-configuration-management-54229782.yaml](lambda-runcommand-configuration-management-54229782.yaml) |
 | legacy-skill-samples-java-104809357 | evidence_only | [legacy-skill-samples-java-104809357.md](legacy-skill-samples-java-104809357.md) | [legacy-skill-samples-java-104809357.yaml](legacy-skill-samples-java-104809357.yaml) |
+| lightsail-auto-snapshots-78150970 | evidence_only | [lightsail-auto-snapshots-78150970.md](lightsail-auto-snapshots-78150970.md) | [lightsail-auto-snapshots-78150970.yaml](lightsail-auto-snapshots-78150970.yaml) |
+| logstash-input-dynamodb-40736357 | evidence_only | [logstash-input-dynamodb-40736357.md](logstash-input-dynamodb-40736357.md) | [logstash-input-dynamodb-40736357.yaml](logstash-input-dynamodb-40736357.yaml) |
+| logstash-output-cloudwatchlogs-38274359 | evidence_only | [logstash-output-cloudwatchlogs-38274359.md](logstash-output-cloudwatchlogs-38274359.md) | [logstash-output-cloudwatchlogs-38274359.yaml](logstash-output-cloudwatchlogs-38274359.yaml) |
+| medical-mobile-iot-with-aws-196250755 | evidence_only | [medical-mobile-iot-with-aws-196250755.md](medical-mobile-iot-with-aws-196250755.md) | [medical-mobile-iot-with-aws-196250755.yaml](medical-mobile-iot-with-aws-196250755.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |
 | template-apache-2-0-207914588 | evidence_only | [template-apache-2-0-207914588.md](template-apache-2-0-207914588.md) | [template-apache-2-0-207914588.yaml](template-apache-2-0-207914588.yaml) |
 | template-apache-2-0-lambda-mit-0-224014226 | evidence_only | [template-apache-2-0-lambda-mit-0-224014226.md](template-apache-2-0-lambda-mit-0-224014226.md) | [template-apache-2-0-lambda-mit-0-224014226.yaml](template-apache-2-0-lambda-mit-0-224014226.yaml) |

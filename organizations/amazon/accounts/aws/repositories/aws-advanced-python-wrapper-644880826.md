@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:41:55+00:00
+- Captured: 2026-12-14T08:24:08+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,8 +71,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 6,008,212 |
-| Java | 211,772 |
+| Python | 6,011,920 |
+| Java | 235,096 |
 | HTML | 29,550 |
 | Shell | 7,363 |
 | PLpgSQL | 3,126 |
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 101
+- Stars at capture: 100
 - Forks at capture: 26
-- Last updated: 2026-11-27T08:24:16Z
-- Last pushed: 2026-12-05T23:03:23Z
+- Last updated: 2026-12-13T03:01:58Z
+- Last pushed: 2026-12-12T10:04:19Z
 - Topics: Not supplied
 
 ## Required manual review

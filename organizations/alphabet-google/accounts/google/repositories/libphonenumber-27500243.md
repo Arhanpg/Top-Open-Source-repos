@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:36:08+00:00
+- Captured: 2026-12-14T05:09:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,7 +71,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | C++ | 3,981,196 |
 | Java | 2,256,221 |
-| JavaScript | 1,183,477 |
+| JavaScript | 1,184,086 |
 | CMake | 28,581 |
 | C | 17,110 |
 | Closure Templates | 9,848 |
@@ -99,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 18391
+- Stars at capture: 18400
 - Forks at capture: 2199
-- Last updated: 2026-12-06T01:45:49Z
-- Last pushed: 2026-12-04T12:02:13Z
+- Last updated: 2026-12-12T21:54:30Z
+- Last pushed: 2026-12-11T09:06:48Z
 - Topics: Not supplied
 
 ## Required manual review

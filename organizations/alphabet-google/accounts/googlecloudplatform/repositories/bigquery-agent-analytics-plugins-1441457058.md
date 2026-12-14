@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/BigQuery-Agent-Analytics-Plugins](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-Plugins)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-Plugins/blob/main/README.md)
-- README blob SHA: 3749a527ed9d8056029efb2b5db0e9a7c7888915
-- README bytes captured: 14483
+- README blob SHA: f5bc57bdd5ffc712f81ededf59d3daf89b127eec
+- README bytes captured: 14675
 - README truncated at capture limit: False
 - Repository ID: 1441457058
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:00:15+00:00
+- Captured: 2026-12-14T07:41:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,8 +59,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 4,036,493 |
-| Python | 2,731,893 |
+| Python | 6,811,255 |
+| TypeScript | 4,216,753 |
 | Shell | 172,764 |
 | JavaScript | 102,483 |
 
@@ -80,9 +80,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1
-- Forks at capture: 2
-- Last updated: 2026-11-21T08:43:00Z
-- Last pushed: 2026-12-06T08:59:58Z
+- Forks at capture: 4
+- Last updated: 2026-12-07T10:43:11Z
+- Last pushed: 2026-12-12T19:55:46Z
 - Topics: adk, agent, bigquery, bigquery-agent-analytics, claude-code, claude-code-marketplace, claude-code-mod, claude-code-plugin, claude-plugin, evaluation, google-cloud, mod, observability, telemetry, tracing, typescript
 
 ## Required manual review

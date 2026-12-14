@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/hana-cli-vscode-mcp](https://github.com/SAP-samples/hana-cli-vscode-mcp)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/hana-cli-vscode-mcp/blob/main/README.md)
-- README blob SHA: 8cae97c9d5e1a9637b5b91abb2a7069c0ea81879
-- README bytes captured: 4121
+- README blob SHA: 038b4de9cc0b8c06c09d191fd7ee685f4c5e92ac
+- README bytes captured: 4148
 - README truncated at capture limit: False
 - Repository ID: 1220043167
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T00:20:29+00:00
+- Captured: 2026-12-14T07:13:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 0
 - Last updated: 2026-10-18T20:50:19Z
-- Last pushed: 2026-09-03T12:29:10Z
+- Last pushed: 2026-12-09T17:23:02Z
 - Topics: Not supplied
 
 ## Required manual review

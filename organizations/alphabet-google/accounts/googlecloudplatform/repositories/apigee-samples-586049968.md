@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/apigee-samples](https://github.com/GoogleCloudPlatform/apigee-samples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/apigee-samples/blob/main/README.md)
-- README blob SHA: d4c7db1a1ac65f0cfe2f970e95b993f6c4760072
-- README bytes captured: 43558
+- README blob SHA: 009f163aaf1ea506af29140e3e4bf8e98432b260
+- README bytes captured: 8915
 - README truncated at capture limit: False
 - Repository ID: 586049968
 - Evidence state: evidence captured; manual review pending
@@ -23,41 +23,31 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:22:35+00:00
+- Captured: 2026-12-14T07:10:16+00:00
 
 ### Short excerpt (up to 300 words)
 
-> You will need a
+> No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
-- Apigee Samples
-- <a name="intro"></a>Intro
-- <a name="who"></a>Audience
-- <a name="before"></a>Before you begin
-- <a name="using"></a>Using the sample proxies
-- <a name="samples"></a>Samples
-- <a name="llm-samples"></a>Samples for LLM Serving with Apigee
-- <a name="adk-samples"></a>ADK Samples with Apigee
-- Prerequisites
-- Samples
-- <a name="apigee-mcp-samples"></a>Apigee and Model Context Protocol (MCP)
-- <a name="apigee-apihub-plugin-samples"></a>Apigee API hub plugins
-- <a name="modifying"></a>Modifying a sample proxy
-- <a name="ask"></a>Ask questions on the Community Forum
-- <a name="docs"></a>Apigee documentation
-- <a name="contributing"></a>Contributing
+- <img src="docs/img/Apigee-512-color.png" alt="Apigee Logo" width="40" style="vertical-align: middle; margin-right: 8px;" /> Apigee Samples
+- Core Concept: Working Samples + Agent Skills
+- Quickstart (5 Minutes)
+- 1. Launch in Cloud Shell (Zero Local Setup)
+- 2. Author Declaratively and Deploy with `gcloud`
+- template.yaml
+- 1. Run any sample end to end (configure env.sh, deploy, test, and clean up)
+- 2. Or import and deploy your own AFT YAML proxy directly with gcloud
+- 3. Build Custom Proxies with Your AI Coding Assistant
+- Documentation Navigation
 - License
-- Not Google Product Clause
-- Support
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Technology and requirements: Prerequisites
-
-> You will need a
+No selected README section excerpts were captured.
 
 ## GitHub language statistics
 
@@ -65,28 +55,25 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 493,259 |
-| Jupyter Notebook | 247,647 |
-| JavaScript | 118,736 |
-| TypeScript | 62,053 |
-| Gherkin | 30,657 |
-| Java | 18,332 |
-| Python | 17,680 |
+| Shell | 778,800 |
+| Jupyter Notebook | 238,591 |
+| Python | 150,413 |
+| JavaScript | 72,613 |
+| Java | 51,066 |
 | Go | 9,336 |
-| Dockerfile | 7,460 |
 | Bicep | 5,900 |
-| XSLT | 1,061 |
+| Dockerfile | 5,190 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- apigee-mcp/Dockerfile (capture: captured)
-- apigee-mcp/package.json (capture: captured) — dependency clues: @modelcontextprotocol/sdk, @types/express, @types/js-yaml, @types/node, axios, express, js-yaml, openapi-types, typescript, zod
-- apiproduct-operations/package.json (capture: captured) — dependency clues: @cucumber/cucumber, apickli, apigeelint
-- authorize-idp-access-tokens/package.json (capture: captured) — dependency clues: @cucumber/cucumber, apickli, apigeelint
-- basic-caching/package.json (capture: captured) — dependency clues: @cucumber/cucumber, apickli, apigeelint
-- basic-quota/package.json (capture: captured) — dependency clues: @cucumber/cucumber, apickli, apigeelint
+- deploy-apigee-config/pom.xml (capture: captured) — dependency clues: apigee-config-maven-plugin, maven-resources-plugin, replacer, sample-config-cicd
+- deploy-apigee-proxy/pom.xml (capture: captured) — dependency clues: apigee-edge-maven-plugin, maven-resources-plugin, sample-hello-cicd
+- deploy-apigee-sharedflow/pom.xml (capture: captured) — dependency clues: apigee-edge-maven-plugin, maven-resources-plugin, sample-hello-cicd-sf
+- grpc/Dockerfile (capture: captured)
+- cel-evaluator/callout/pom.xml (capture: captured) — dependency clues: cel, cel-evaluator, checker-qual, error_prone_annotations, expressions, j2objc-annotations, jsr305, junit, maven-antrun-plugin, maven-compiler-plugin, maven-dependency-plugin, maven-jar-plugin, message-flow, mockito-core
+- cloud-functions/app/package.json (capture: captured) — dependency clues: @google-cloud/functions-framework
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -99,8 +86,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 143
 - Forks at capture: 96
-- Last updated: 2026-12-05T00:32:59Z
-- Last pushed: 2026-12-06T05:29:33Z
+- Last updated: 2026-12-09T00:11:06Z
+- Last pushed: 2026-12-11T00:37:24Z
 - Topics: Not supplied
 
 ## Required manual review

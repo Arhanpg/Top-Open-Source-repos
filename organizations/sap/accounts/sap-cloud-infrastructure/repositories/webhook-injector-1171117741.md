@@ -6,7 +6,9 @@
 - Repository: [SAP-cloud-infrastructure/webhook-injector](https://github.com/SAP-cloud-infrastructure/webhook-injector)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-cloud-infrastructure/webhook-injector/blob/main/README.md)
-- README blob SHA: d84d08ea5f41ab5de7428a796b4b6e3492917797
+- README blob SHA: 4b35dd1c09b4c329e59c82c4214dfeb716492765
+- README bytes captured: 30670
+- README truncated at capture limit: False
 - Repository ID: 1171117741
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:49:35+00:00
+- Captured: 2026-12-14T05:19:22+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> SPDX-FileCopyrightText: 2026 SAP SE or an SAP affiliate company SPDX-License-Identifier: Apache-2.0 --> A Kubernetes controller that runs as a sidecar to webhook servers, managing webhook configurations and TLS certificates for remote or local clusters. - **Automatic Certificate Management**: Generates and rotates self-signed certificates with dynamic SANs. - **Smart Rotation**: Time-based (20% remaining validity threshold), config-based (SAN changes), or manual (annotation). - **Remote Cluster Support**: Manage webhooks in clusters where the webhook server doesn't run. - **Language Agnostic**: Works with any webhook server that can watch certificate files for changes. - **High Availability**: Leader election with multi-replica support, zero-downtime rotation. -
+> SPDX-FileCopyrightText: 2026 SAP SE **Automatic Certificate Management**: Generates webhook-injector runs as a Go 1.26+ Kubernetes 1.29+
 
 ### README headings
 
@@ -45,6 +47,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Certificate expiry (alertable signal: time-to-expiry of the live cert)
 - Propagation chain (alertable signal: caBundle is not reaching the consumer)
 - Configuration safety
+- Operational concerns during maintenance windows
 - Testing
 - Unit tests
 - E2E integration tests (creates kind clusters, tests multi-cluster setup)
@@ -54,16 +57,36 @@ This is repository-owner metadata, not an independently verified technical summa
 - Deployment
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> SPDX-FileCopyrightText: 2026 SAP SE
+
+### Features and capabilities: Features
+
+> **Automatic Certificate Management**: Generates
+
+### Architecture and design: Architecture
+
+> webhook-injector runs as a
+
+### Technology and requirements: Prerequisites
+
+> Go 1.26+ Kubernetes 1.29+
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Go | 438,039 |
+| Go | 463,160 |
 | Makefile | 15,813 |
-| Shell | 5,482 |
-| Dockerfile | 3,003 |
+| Shell | 5,514 |
+| Dockerfile | 3,297 |
 | Nix | 375 |
 
 ## Build and dependency manifest paths
@@ -86,7 +109,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-05T12:34:08Z
-- Last pushed: 2026-11-07T22:50:39Z
+- Last pushed: 2026-12-12T22:53:01Z
 - Topics: Not supplied
 
 ## Required manual review

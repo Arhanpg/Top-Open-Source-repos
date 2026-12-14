@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-java/cds-feature-event-hub/blob/main/README.md)
 - README blob SHA: 23d67af43a44ef086ba4d24de6d24ad2e46fb1e4
+- README bytes captured: 4151
+- README truncated at capture limit: False
 - Repository ID: 938005664
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:35:59+00:00
+- Captured: 2026-12-14T05:47:15+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The `com.sap.cds:cds-feature-event-hub` dependency is a CAP Java plugin that provides out-of-the box integration with SAP Cloud Application Event Hub. See Getting Started on how to jumpstart your development and grow as you go with SAP Cloud Application Programming Model. For details on how to use SAP Cloud Application Event Hub, please see the SAP Cloud Application Event Hub Service Guide. The usage of CAP Java plugins is described in the CAP Java Documentation. Following this documentation this plugin needs to be referenced in the `srv/pom.xml` of a CAP Java project: The latest version can be found in the changelog or
+> The com.sap.cds:cds-feature-event-hub dependency is See Getting Started on If you find any
 
 ### README headings
 
@@ -39,6 +41,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security / Disclosure
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About this project
+
+> The com.sap.cds:cds-feature-event-hub dependency is
+
+### Technology and requirements: Requirements and Setup
+
+> See Getting Started on
+
+### Limitations and security: Security / Disclosure
+
+> If you find any
 
 ## GitHub language statistics
 
@@ -67,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 3
 - Last updated: 2026-10-14T08:49:36Z
-- Last pushed: 2026-10-23T11:52:44Z
+- Last pushed: 2026-12-10T09:38:43Z
 - Topics: cap, cds, java, plugin
 
 ## Required manual review

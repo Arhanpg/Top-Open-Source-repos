@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:16:41+00:00
+- Captured: 2026-12-14T05:33:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -108,10 +108,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 0
+- Stars at capture: 9
 - Forks at capture: 0
-- Last updated: 2026-11-26T00:35:49Z
-- Last pushed: 2026-11-26T00:32:07Z
+- Last updated: 2026-12-10T13:54:48Z
+- Last pushed: 2026-12-11T04:22:37Z
 - Topics: agentic-ai, ai-agents, amazon-bedrock, aws, aws-cdk, bedrock-agentcore, cost-optimization, finops, generative-ai, llm, model-routing, multi-agent, prompt-caching, reference-architecture, strands-agents, token-optimization
 
 ## Required manual review

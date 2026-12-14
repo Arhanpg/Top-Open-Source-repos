@@ -6,8 +6,8 @@
 - Repository: [awslabs/automated-security-helper](https://github.com/awslabs/automated-security-helper)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/automated-security-helper/blob/main/README.md)
-- README blob SHA: 934ed24a8f21a6971594568b1cdce570aea76394
-- README bytes captured: 16502
+- README blob SHA: 6b5b6306d32781b83eceb31d83c4087e122de236
+- README bytes captured: 17507
 - README truncated at capture limit: False
 - Repository ID: 497513024
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:02:05+00:00
+- Captured: 2026-12-14T08:31:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,21 +62,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 75,685,025 |
+| Python | 77,978,095 |
 | TypeScript | 882,157 |
 | HTML | 727,576 |
 | Shell | 269,963 |
-| HCL | 222,204 |
+| HCL | 222,292 |
 | PowerShell | 151,875 |
-| Dockerfile | 61,085 |
+| Dockerfile | 63,175 |
 | Ruby | 46,472 |
 | Jupyter Notebook | 27,242 |
 | Nix | 24,693 |
 | CSS | 14,545 |
 | JavaScript | 11,741 |
 | Jinja | 4,317 |
+| Go | 997 |
 | Groovy | 490 |
-| Go | 285 |
 | Rust | 220 |
 
 ## Build and dependency manifest paths
@@ -99,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 722
-- Forks at capture: 101
-- Last updated: 2026-12-05T01:57:58Z
-- Last pushed: 2026-12-05T15:47:01Z
+- Stars at capture: 724
+- Forks at capture: 104
+- Last updated: 2026-12-09T03:00:39Z
+- Last pushed: 2026-12-12T18:23:29Z
 - Topics: aws, awslabs, iac, sast, sca, scanner, security
 
 ## Required manual review

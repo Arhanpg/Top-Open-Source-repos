@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:03:32+00:00
+- Generated: 2026-12-14T09:13:16+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @stylistic/eslint-plugin, @types/jest, @types/node, @types/semver, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-cdk, aws-cdk-lib, cdk-pipelines-github, constructs, esbuild, eslint, eslint-import-resolver-typescript, eslint-plugin-import, jest, jest-junit, projen, semver, ts-jest, ts-node, typescript
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/action-role.ts, src/construct-info.ts, src/main.ts, src/notice.ts
 - Git tree state: captured
-- Evidence fingerprint: f917d0883d7f2d8e357e165b9c72229f15892051f7e14f30ebe0313275081494
+- Evidence fingerprint: 2222492db1e05bb27d905902cbd65af674392c2efc9f580d63d400235b2dbcdb
 
 ## Unverified / unknown
 

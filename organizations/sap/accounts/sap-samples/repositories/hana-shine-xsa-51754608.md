@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T00:53:54+00:00
+- Captured: 2026-12-14T07:26:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 123
-- Forks at capture: 109
+- Forks at capture: 108
 - Last updated: 2026-10-11T21:33:00Z
-- Last pushed: 2026-09-25T06:43:15Z
+- Last pushed: 2026-12-10T04:45:50Z
 - Topics: sample, sample-code, sap-hana, sap-hana-xs, shine
 
 ## Required manual review

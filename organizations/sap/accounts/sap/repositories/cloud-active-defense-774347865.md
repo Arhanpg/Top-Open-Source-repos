@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:28:32+00:00
+- Captured: 2026-12-14T07:39:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,9 +93,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | JavaScript | 349,760 |
-| Go | 150,019 |
+| Go | 148,868 |
 | TypeScript | 142,027 |
-| Shell | 75,439 |
+| Shell | 75,705 |
 | HTML | 71,043 |
 | SCSS | 55,459 |
 | Batchfile | 5,895 |
@@ -126,7 +126,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 112
 - Forks at capture: 14
 - Last updated: 2026-11-18T02:40:34Z
-- Last pushed: 2026-12-06T08:08:49Z
+- Last pushed: 2026-12-11T01:44:45Z
 - Topics: cybersecurity, deception, decoy, honeytoken, infosec, security
 
 ## Required manual review

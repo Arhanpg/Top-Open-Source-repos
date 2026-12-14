@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:15:08+00:00
+- Captured: 2026-12-14T07:50:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,17 +52,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 23,053,064 |
-| C# | 10,199,136 |
-| C | 4,035,281 |
-| CMake | 461,037 |
+| C++ | 22,668,904 |
+| C# | 10,613,416 |
+| C | 4,105,444 |
+| CMake | 460,351 |
 | Shell | 249,830 |
 | PowerShell | 230,789 |
-| Assembly | 193,161 |
+| Assembly | 200,806 |
 | Python | 80,673 |
 | Batchfile | 53,855 |
-| Pawn | 17,414 |
 | PHP | 3,380 |
+| Pawn | 2,645 |
 | Dockerfile | 658 |
 
 ## Build and dependency manifest paths
@@ -87,8 +87,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 1335
 - Forks at capture: 408
-- Last updated: 2026-12-01T22:31:14Z
-- Last pushed: 2026-12-06T08:04:17Z
+- Last updated: 2026-12-13T08:38:11Z
+- Last pushed: 2026-12-13T08:05:08Z
 - Topics: Not supplied
 
 ## Required manual review

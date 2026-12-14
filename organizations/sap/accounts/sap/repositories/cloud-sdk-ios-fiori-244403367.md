@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:40:31+00:00
+- Captured: 2026-12-14T08:00:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 134
-- Forks at capture: 64
-- Last updated: 2026-11-12T07:28:51Z
-- Last pushed: 2026-12-02T08:06:13Z
+- Stars at capture: 133
+- Forks at capture: 63
+- Last updated: 2026-12-08T11:57:56Z
+- Last pushed: 2026-12-12T12:56:34Z
 - Topics: fiori, open-source, sap, swift, swiftui
 
 ## Required manual review

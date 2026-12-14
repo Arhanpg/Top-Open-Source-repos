@@ -6,7 +6,9 @@
 - Repository: [triton-inference-server/model_navigator](https://github.com/triton-inference-server/model_navigator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/triton-inference-server/model_navigator/blob/main/README.md)
-- README blob SHA: 0ead0a81272ed0bed2d685d61df35f042616ca90
+- README blob SHA: 97593bb937eccde4876e72434ccabb569c0746ee
+- README bytes captured: 11598
+- README truncated at capture limit: False
 - Repository ID: 353778387
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:33:24+00:00
+- Captured: 2026-12-14T06:25:16+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Copyright (c) 2021-2025, NVIDIA CORPORATION. All rights reserved. Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. --> Welcome to Triton Model Navigator, an inference toolkit designed for optimizing and deploying
+> Copyright (c) 2021-2025, NVIDIA The distinct capabilities of The Triton Model Navigator Before proceeding with the
 
 ### README headings
 
@@ -52,6 +54,26 @@ This is repository-owner metadata, not an independently verified technical summa
 - Examples
 - Useful Links
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> Copyright (c) 2021-2025, NVIDIA
+
+### Features and capabilities: Features at Glance
+
+> The distinct capabilities of
+
+### Getting started and usage: Install
+
+> The Triton Model Navigator
+
+### Technology and requirements: Prerequisites
+
+> Before proceeding with the
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -74,14 +96,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 226
+- Stars at capture: 227
 - Forks at capture: 33
-- Last updated: 2026-09-17T09:44:42Z
-- Last pushed: 2026-05-27T21:41:45Z
+- Last updated: 2026-12-10T22:13:57Z
+- Last pushed: 2026-12-10T22:07:05Z
 - Topics: deep-learning, gpu, inference
 
 ## Required manual review

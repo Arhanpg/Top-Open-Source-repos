@@ -6,8 +6,8 @@
 - Repository: [Azure/msi-acrpull](https://github.com/Azure/msi-acrpull)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/msi-acrpull/blob/main/README.md)
-- README blob SHA: 43b778dd01a973d38f6d1e856aad80fa3e22052c
-- README bytes captured: 12457
+- README blob SHA: 6832d4bbc88eafeaa910bfdeaa3c7076427694cd
+- README bytes captured: 13765
 - README truncated at capture limit: False
 - Repository ID: 285400604
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:57:46+00:00
+- Captured: 2026-12-14T07:11:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,6 +36,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - How to use
 - Filtering bindings with label selectors
 - Restricting ACR server domains
+- Timeouts and concurrency
 - A note on pull secrets
 - Federated Workload Identities
 - Managed Service Identities
@@ -58,10 +59,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 412,621 |
-| Makefile | 19,822 |
-| Bicep | 11,170 |
-| Dockerfile | 1,558 |
+| Go | 347,254 |
+| Makefile | 8,547 |
+| Dockerfile | 1,505 |
 | Shell | 487 |
 
 ## Build and dependency manifest paths
@@ -72,7 +72,6 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - go.mod (capture: captured) — dependency clues: github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/Azure/azure-sdk-for-go/sdk/containers/azcontainerregistry, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/Azure/azure-workload-identity, github.com/Azure/go-autorest, github.com/Azure/go-autorest/autorest, github.com/Azure/go-autorest/autorest/adal, github.com/Azure/go-autorest/autorest/date, github.com/Azure/go-autorest/logger, github.com/Azure/go-autorest/tracing, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/beorn7/perks, github.com/blang/semver/v4, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch/v5, github.com/fsnotify/fsnotify, github.com/fxamacker/cbor/v2
 - Makefile (capture: captured)
 - .bingo/go.mod (capture: captured)
-- test/Makefile (capture: captured)
 - config/helm/Chart.yaml (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -85,9 +84,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 27
-- Forks at capture: 32
+- Forks at capture: 33
 - Last updated: 2026-11-10T22:18:18Z
-- Last pushed: 2026-12-03T14:33:30Z
+- Last pushed: 2026-12-11T14:32:19Z
 - Topics: Not supplied
 
 ## Required manual review

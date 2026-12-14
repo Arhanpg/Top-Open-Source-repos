@@ -6,8 +6,8 @@
 - Repository: [SAP/aas-mcp-server](https://github.com/SAP/aas-mcp-server)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/aas-mcp-server/blob/main/README.md)
-- README blob SHA: 8756bf541df0d1c2e1f0738f1f45384984871c15
-- README bytes captured: 37981
+- README blob SHA: ebcb1f9b7a66a77a9ec61fd6bc8b1b143458d68a
+- README bytes captured: 38007
 - README truncated at capture limit: False
 - Repository ID: 1237483517
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:45:07+00:00
+- Captured: 2026-12-14T05:19:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 607,510 |
+| Python | 705,287 |
 | Shell | 23,001 |
 | Dockerfile | 1,704 |
 
@@ -114,8 +114,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 10
 - Forks at capture: 7
-- Last updated: 2026-12-05T10:54:47Z
-- Last pushed: 2026-12-03T19:50:47Z
+- Last updated: 2026-12-07T10:10:45Z
+- Last pushed: 2026-12-12T00:29:52Z
 - Topics: aas, ai-agent, asset-administration-shell, digital-twin, idta, industry-4-0, llm, mcp, model-context-protocol, openapi, python, sap-bnac
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:01:47+00:00
+- Captured: 2026-12-14T06:23:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,12 +52,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 994,891 |
-| Rust | 819,253 |
-| Svelte | 598,130 |
-| Python | 365,973 |
-| JavaScript | 164,026 |
-| WGSL | 73,038 |
+| TypeScript | 1,043,827 |
+| Rust | 830,592 |
+| Svelte | 603,537 |
+| Python | 368,102 |
+| JavaScript | 167,636 |
+| WGSL | 99,312 |
 | HTML | 35,411 |
 | Jupyter Notebook | 5,698 |
 | CSS | 4,339 |
@@ -73,7 +73,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - pyproject.toml (capture: captured)
 - packages/backend/package.json (capture: captured) — dependency clues: @embedding-atlas/viewer, anywidget, streamlit-component-lib, svelte-check, vite
 - packages/backend/pyproject.toml (capture: captured) — dependency clues: accelerate, click, cryptography, duckdb, fastapi, inquirer, litellm, llvmlite, narwhals, pandas, platformdirs, pyarrow, sentence-transformers, tqdm, umap-learn, uvicorn, uvloop, websockets
-- packages/component/package.json (capture: captured) — dependency clues: @embedding-atlas/utils, @microsoft/api-extractor, @sveltejs/vite-plugin-svelte, @tsconfig/svelte, @types/d3-color, @uwdata/mosaic-core, @uwdata/mosaic-sql, @uwdata/vgplot, @webgpu/types, d3-color, fast-kde, publint, quickselect, simplify-js, stemmer, svelte, svelte-check, typescript, vite, vite-plugin-dts
+- packages/component/package.json (capture: captured) — dependency clues: @embedding-atlas/utils, @microsoft/api-extractor, @sveltejs/vite-plugin-svelte, @tsconfig/svelte, @types/d3-color, @uwdata/mosaic-core, @uwdata/mosaic-sql, @uwdata/vgplot, @webgpu/types, d3-color, publint, simplify-js, stemmer, svelte, svelte-check, typescript, vite, vite-plugin-dts, vite-plugin-wasm, vitefu
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 5066
-- Forks at capture: 370
-- Last updated: 2026-12-05T23:35:12Z
-- Last pushed: 2026-12-05T18:28:42Z
+- Stars at capture: 5075
+- Forks at capture: 355
+- Last updated: 2026-12-13T05:05:28Z
+- Last pushed: 2026-12-13T01:26:10Z
 - Topics: embedding, visualization
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:32:20+00:00
+- Captured: 2026-12-14T08:03:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,10 +67,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 754,428 |
-| JavaScript | 53,550 |
-| Makefile | 34,972 |
+| JavaScript | 53,535 |
+| Makefile | 35,065 |
 | Python | 22,458 |
-| Shell | 13,817 |
+| Shell | 14,438 |
 | Dockerfile | 9,192 |
 | Go Template | 1,909 |
 
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 26
 - Last updated: 2026-10-27T10:15:55Z
-- Last pushed: 2026-12-04T15:29:00Z
+- Last pushed: 2026-12-11T08:01:27Z
 - Topics: hacktoberfest
 
 ## Required manual review

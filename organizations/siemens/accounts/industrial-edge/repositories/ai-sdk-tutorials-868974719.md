@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/industrial-edge/ai-sdk-tutorials/blob/main/README.md)
 - README blob SHA: a5ed78909c90f0153e966514406b99958579a644
+- README bytes captured: 2592
+- README truncated at capture limit: False
 - Repository ID: 868974719
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,17 +23,29 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:39:32+00:00
+- Captured: 2026-12-14T05:49:27+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> SPDX-FileCopyrightText: 2025 Siemens AG SPDX-License-Identifier: MIT --> The AI Software Development Kit, or AI SDK for short, is a set of Python libraries. These libraries provide building blocks for automating the creation, packaging, and testing of inference pipelines for the AI Inference Server. You can consider AI SDK to be the entry point into Siemens' Industrial AI portfolio. AI SDK helps you in a number of steps in a machine learning workflow, like packaging the models and its dependencies, verifying and testing the package locally, and creating the inference pipeline package to run your model on AI Inference Server. -
+> SPDX-FileCopyrightText: 2025 Siemens AG This collection of guidelines,
 
 ### README headings
 
 - AI SDK, Tutorials and guides
 - Introduction to AI SDK
 - Tutorials and guides
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> SPDX-FileCopyrightText: 2025 Siemens AG
+
+### Getting started and usage: Tutorials and guides
+
+> This collection of guidelines,
 
 ## GitHub language statistics
 
@@ -63,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 19
-- Forks at capture: 3
+- Forks at capture: 2
 - Last updated: 2026-10-25T05:01:04Z
-- Last pushed: 2026-08-06T15:28:54Z
+- Last pushed: 2026-12-11T16:54:26Z
 - Topics: ai, factory-automation, industrial-ai, industrial-automation, industrial-edge, mlops
 
 ## Required manual review

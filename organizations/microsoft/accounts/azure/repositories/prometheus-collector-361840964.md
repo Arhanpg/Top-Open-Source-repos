@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:16:59+00:00
+- Captured: 2026-12-14T08:42:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,12 +51,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 2,195,181 |
+| Go | 2,225,473 |
 | Jsonnet | 560,003 |
-| Shell | 130,456 |
+| Shell | 136,217 |
 | Bicep | 92,639 |
-| PowerShell | 63,798 |
-| Dockerfile | 43,625 |
+| PowerShell | 65,646 |
+| Dockerfile | 43,685 |
 | HCL | 42,089 |
 | TypeScript | 22,923 |
 | CMake | 13,275 |
@@ -88,9 +88,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 88
-- Forks at capture: 60
-- Last updated: 2026-11-24T23:05:45Z
-- Last pushed: 2026-12-06T09:11:56Z
+- Forks at capture: 61
+- Last updated: 2026-12-08T20:22:12Z
+- Last pushed: 2026-12-13T10:46:44Z
 - Topics: Not supplied
 
 ## Required manual review

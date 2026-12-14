@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/swiftlang/swift-android-examples/blob/main/README.md)
 - README blob SHA: 28b81329aa42bbdcf36b274a8cbd6cc221259d6d
+- README bytes captured: 3466
+- README truncated at capture limit: False
 - Repository ID: 1073159990
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:48:00+00:00
+- Captured: 2026-12-14T06:09:27+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains example applications that demonstrate how to use the integration patterns for Swift on Android. The **hello-swift-java** example is the recommended approach for integrating Swift into Android applications. This example demonstrates how to build a Swift library that can be seamlessly called from Kotlin/Java code using swift-java, which automatically generates the necessary Java wrappers and JNI bindings for you. The example consists of two components: - **hashing-lib**: A Swift package that uses `swift-crypto` to provide SHA256 hashing functionality - **hashing-app**: A Kotlin Android app using Jetpack Compose UI that calls the Swift library When you press the "Hash"
+> This repository contains example
 
 ### README headings
 
@@ -35,6 +37,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - C++ Integration Example
 - Other Examples
 - Documentation
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Swift Android Examples
+
+> This repository contains example
 
 ## GitHub language statistics
 
@@ -69,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 572
-- Forks at capture: 41
-- Last updated: 2026-11-21T09:39:39Z
-- Last pushed: 2026-11-13T18:32:52Z
+- Stars at capture: 575
+- Forks at capture: 42
+- Last updated: 2026-12-07T22:22:25Z
+- Last pushed: 2026-12-08T16:56:12Z
 - Topics: Not supplied
 
 ## Required manual review

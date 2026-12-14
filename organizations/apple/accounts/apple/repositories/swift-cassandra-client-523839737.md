@@ -6,8 +6,8 @@
 - Repository: [apple/swift-cassandra-client](https://github.com/apple/swift-cassandra-client)
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/swift-cassandra-client/blob/main/README.md)
-- README blob SHA: 01e34ef07ae09737b3566313845db9d17c023930
-- README bytes captured: 9009
+- README blob SHA: 7887ef10c22560653f754d332b13ecd8a15bae72
+- README bytes captured: 7833
 - README truncated at capture limit: False
 - Repository ID: 523839737
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:22:43+00:00
+- Captured: 2026-12-14T07:46:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,18 +33,12 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Swift Cassandra Client
 - Usage
-- Swift concurrency based API
-- Creating a client instance
-- Creating a session for a different keyspace
+- Creating a client
+- Querying another keyspace
 - Running result-less commands (e.g. insert, update, delete or DDL)
 - Running queries returning small datasets that fit in memory
 - Running queries returning large datasets that do not fit in memory
-- SwiftNIO future based API
-- Creating a client instance
-- Creating a session for a different keyspace
-- Running result-less commands (e.g. insert, update, delete or DDL)
-- Running queries returning small datasets that fit in memory
-- Running queries returning large datasets that do not fit in memory
+- Logging
 - TLS
 - If you are upgrading
 - What is verified
@@ -67,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 874,756 |
+| Swift | 858,399 |
 | C++ | 22,334 |
 | C | 6,395 |
 
@@ -89,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 130
 - Forks at capture: 41
 - Last updated: 2026-12-05T23:12:34Z
-- Last pushed: 2026-12-04T23:59:01Z
+- Last pushed: 2026-12-10T00:31:53Z
 - Topics: Not supplied
 
 ## Required manual review

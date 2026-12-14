@@ -544,26 +544,161 @@
         "world-models"
       ],
       "last_seen_scan_id": "2026-12-13T14:53:15+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "1686690d7aef76d6c42d164d02002c739b35582b",
+      "readme_excerpt": "NVIDIA Cosmos™ is a",
+      "readme_headings": [
+        "News!",
+        "Cosmos-Predict2.5",
+        "Image2World",
+        "Video2World",
+        "Cosmos-Predict2.5 Model Family",
+        "User Guide",
+        "Contributing",
+        "License and Contact"
+      ],
+      "languages_bytes": {
+        "Python": 8188340,
+        "Shell": 34490,
+        "Dockerfile": 11400,
+        "Just": 5726
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "Dockerfile",
+          "sha": "c80af79df74be43dccf5571d526181819e3e51db",
+          "size": 2925,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "pyproject.toml",
+          "sha": "68ae3e8d406d485cecfeb1dfa7c863e8e9009714",
+          "size": 2818,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cosmos-oss"
+          ]
+        },
+        {
+          "path": "packages/cosmos-cuda/pyproject.toml",
+          "sha": "6b23528bf18b5386ef8be9fdced0cccaae31c7fe",
+          "size": 1070,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "packages/cosmos-gradio/pyproject.toml",
+          "sha": "bff637d4f5a2104eda5892d4d20eca2b10d4fcf7",
+          "size": 1973,
+          "content_status": "captured",
+          "dependency_hints": [
+            "gradio",
+            "loguru",
+            "mypy",
+            "pydantic-settings",
+            "pyparsing",
+            "pytest",
+            "torch"
+          ]
+        },
+        {
+          "path": "packages/cosmos-oss/Dockerfile",
+          "sha": "c80af79df74be43dccf5571d526181819e3e51db",
+          "size": 2925,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "packages/cosmos-oss/pyproject.toml",
+          "sha": "352dc349100a1f7081b7830bd918280f5e4bd638",
+          "size": 7358,
+          "content_status": "captured",
+          "dependency_hints": [
+            "albumentations",
+            "attrs",
+            "av",
+            "better-profanity",
+            "boto3",
+            "click",
+            "cosmos-cuda",
+            "cosmos-gradio",
+            "decord",
+            "diffusers",
+            "einops",
+            "fastparquet",
+            "flash-attn",
+            "ftfy",
+            "fvcore",
+            "h11",
+            "hatch",
+            "huggingface-hub",
+            "hydra-core",
+            "imageio",
+            "iopath",
+            "ipdb",
+            "loguru",
+            "mediapy",
+            "megatron-core",
+            "ml-dtypes",
+            "modelscope",
+            "multi-storage-client",
+            "natten",
+            "nltk",
+            "numpy",
+            "numpydantic",
+            "nvidia-cublas",
+            "nvidia-cublas-cu12",
+            "nvidia-cuda-cupti",
+            "nvidia-cuda-cupti-cu12",
+            "nvidia-cuda-nvrtc",
+            "nvidia-cuda-nvrtc-cu12",
+            "nvidia-cuda-runtime",
+            "nvidia-cuda-runtime-cu12",
+            "nvidia-cudnn-cu12",
+            "nvidia-cudnn-cu13",
+            "nvidia-cufft",
+            "nvidia-cufft-cu12",
+            "nvidia-cufile",
+            "nvidia-cufile-cu12",
+            "nvidia-curand",
+            "nvidia-curand-cu12",
+            "nvidia-cusolver",
+            "nvidia-cusolver-cu12",
+            "nvidia-cusparse",
+            "nvidia-cusparse-cu12",
+            "nvidia-cusparselt-cu12",
+            "nvidia-cusparselt-cu13",
+            "nvidia-ml-py",
+            "nvidia-nccl-cu12",
+            "nvidia-nccl-cu13",
+            "nvidia-nvjitlink",
+            "nvidia-nvjitlink-cu12",
+            "nvidia-nvshmem-cu13"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:16:17+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T05:17:22+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "NVIDIA Cosmos™ is a"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 13536,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null
     },
     "nvidia-cosmos/cosmos-reason1": {
       "id": 941558026,
@@ -1445,6 +1580,6 @@
   "refresh_in_progress": false,
   "repository_count": 12,
   "retrieved_at": "2026-12-13T14:53:19+00:00",
-  "enrichment_cursor": "nvidia-cosmos/cosmos-rl",
-  "last_enrichment_run_at": "2026-12-06T10:43:19+00:00"
+  "enrichment_cursor": "nvidia-cosmos/cosmos-predict2.5",
+  "last_enrichment_run_at": "2026-12-14T05:17:22+00:00"
 }

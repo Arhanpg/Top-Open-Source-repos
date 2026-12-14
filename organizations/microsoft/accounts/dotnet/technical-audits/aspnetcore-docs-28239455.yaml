@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:05:17+00:00'
-evidence_fingerprint: f908d2d5bf8f1b940f64eb94e320e35e8f42fca7e91386d83059a9114b569050
+generated_at: '2026-12-14T09:15:01+00:00'
+evidence_fingerprint: ebb74644d13955ad78754e779c30e925d59dc0682a3312b528af7ed3f9410556
 repository_metadata:
   company: Microsoft
   account: dotnet
@@ -33,7 +33,7 @@ repository_metadata:
   - aspnetcore/data/ef-rp/intro/samples/cu50/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
   repository_tree:
     status: captured
-    sha: 557aecf8f1862dfef19c59d3a5a59616b7619bce
+    sha: 5ebc3fca941c77a5bbc357e75b11f73c7621994b
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -42,7 +42,16 @@ analysis:
   why_used: Documentation for ASP.NET Core
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - C#
+    - HTML
+    - JavaScript
+    - CSS
+    - TypeScript
+    - PowerShell
+    - TSQL
+    - Java
+    - ASP.NET
     frameworks_and_libraries: []
     dependencies:
     - '@aspnet/signalr'
@@ -106,10 +115,19 @@ evidence_sources:
   blob_sha: 53bf4b9db23bec3f6d909cd31e1417d43d63e7f8
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C#: 2675268
+    HTML: 1077145
+    JavaScript: 357919
+    CSS: 101330
+    TypeScript: 11242
+    PowerShell: 8250
+    TSQL: 1188
+    Java: 1080
+    ASP.NET: 210
 - type: Git tree
   status: captured
-  sha: 557aecf8f1862dfef19c59d3a5a59616b7619bce
+  sha: 5ebc3fca941c77a5bbc357e75b11f73c7621994b
   truncated: false
 - type: source_file
   path: aspnetcore/tutorials/signalr-typescript-webpack/samples/10.x/src/index.ts

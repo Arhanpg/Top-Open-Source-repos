@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:21:55+00:00'
-evidence_fingerprint: fb2d99344940f48c04337877d193f555d644c91afadcdb98f063ca34e9037942
+generated_at: '2026-12-14T09:31:40+00:00'
+evidence_fingerprint: 4efa96b69e27e5d88d5e363e482a85cc55b12936f3e00e727c99f84b056a0a0d
 repository_metadata:
   company: SAP
   account: UI5
@@ -38,7 +38,13 @@ analysis:
   why_used: With the UI5 Inspector, you can easily debug and support your OpenUI5/SAPUI5 based apps.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - CSS
+    - Less
+    - HTML
+    - TypeScript
+    - Shell
     frameworks_and_libraries: []
     dependencies:
     - '@actions/core'
@@ -114,7 +120,13 @@ evidence_sources:
   blob_sha: a8f1d2ff9db60c849373f4814bb731114488417f
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 1017079
+    CSS: 94406
+    Less: 60019
+    HTML: 11421
+    TypeScript: 5374
+    Shell: 360
 - type: Git tree
   status: captured
   sha: b5bf49f7667c4f18033f86302dd902e5cf88c1a5

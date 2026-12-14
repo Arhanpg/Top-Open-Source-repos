@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T20:40:37+00:00
+- Captured: 2026-12-14T07:25:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 50
 - Forks at capture: 6
 - Last updated: 2026-12-01T12:37:58Z
-- Last pushed: 2026-12-05T21:30:24Z
+- Last pushed: 2026-12-12T15:58:13Z
 - Topics: azure-sql, azure-sql-database, benchmarking, database-performance, github-copilot, load-testing, microsoft-fabric, mssql-python, odbc, performance-testing, python, query-store, sql, sql-server, stress-testing, tsql, workload
 
 ## Required manual review

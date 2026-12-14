@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:17:42+00:00
+- Captured: 2026-12-14T08:45:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 554
-- Forks at capture: 93
-- Last updated: 2026-11-13T12:54:31Z
-- Last pushed: 2026-12-06T00:40:48Z
+- Stars at capture: 553
+- Forks at capture: 94
+- Last updated: 2026-12-13T02:59:15Z
+- Last pushed: 2026-12-07T00:24:50Z
 - Topics: aws, cdk, cdk-construct, cdk-constructs, monitoring, ops
 
 ## Required manual review

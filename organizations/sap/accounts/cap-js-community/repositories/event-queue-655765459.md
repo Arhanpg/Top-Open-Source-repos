@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:54:55+00:00
+- Captured: 2026-12-14T05:28:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 19
 - Forks at capture: 8
 - Last updated: 2026-10-27T16:42:47Z
-- Last pushed: 2026-12-02T06:18:34Z
+- Last pushed: 2026-12-07T09:42:01Z
 - Topics: cap, cds, eventing, multi-tenancy, plugin, redis
 
 ## Required manual review

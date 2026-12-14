@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/agent-quality-inspect/blob/main/README.md)
 - README blob SHA: 4578879a77eef73898ef763c15ebca5038e07ec0
+- README bytes captured: 16929
+- README truncated at capture limit: False
 - Repository ID: 1147797107
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:41:53+00:00
+- Captured: 2026-12-14T05:56:39+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Paper Link: https://openreview.net/pdf?id=fHsVNklKOc Documentation Link: https://sap.github.io/agent-quality-inspect/ - Talk, Evaluate, Diagnose: User-aware Agent Evaluation with Automated Error Analysis - Table of Contents - Overview - Features - Installation - Prerequisites - Setup - Quick Start - Option 1. Using it as a Metrics Package - Option 2. Using it via the provided runners - Viewing Results - Agents Leaderboard UI - Bring Your Own Agent - Creating your own evaluation dataset - Known Issues - How to obtain support - Contributing - Citation - License that similar low-level errors are clustered into the same high-level category.](error_analysis_framework.png) This repository contains the implementation
+> that similar low-level errors **User personas**: User proxy There are two primary Python 3.10 or higher No known issues.
 
 ### README headings
 
@@ -60,13 +62,37 @@ This is repository-owner metadata, not an independently verified technical summa
 - How to obtain support
 - Contributing
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> that similar low-level errors
+
+### Features and capabilities: Features
+
+> **User personas**: User proxy
+
+### Getting started and usage: Quick Start
+
+> There are two primary
+
+### Technology and requirements: Prerequisites
+
+> Python 3.10 or higher
+
+### Limitations and security: Known Issues
+
+> No known issues.
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,489,936 |
+| Python | 1,497,764 |
 | Shell | 2,648 |
 | Makefile | 839 |
 
@@ -92,7 +118,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 79
 - Forks at capture: 1
 - Last updated: 2026-11-19T18:25:00Z
-- Last pushed: 2026-06-26T05:40:53Z
+- Last pushed: 2026-12-07T06:26:19Z
 - Topics: agentic-ai, error-analysis, evaluation, llm, llm-as-a-judge, metrics, user-proxy
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/ai-eval-studio/blob/main/README.md)
 - README blob SHA: ef719ed5207d2c1c254e597876fe098bc32bc2b0
+- README bytes captured: 11142
+- README truncated at capture limit: False
 - Repository ID: 1435220921
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:02:49+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T06:15:52+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> An end-to-end LLM evaluation platform. Upload a dataset, describe your goal in chat, and the system runs evaluations across models, optimizes the prompt iteratively against real failures, and hands you back a standalone Python eval harness you can run in CI. Every model call — the agent driving the conversation, the models under test, and the LLM judge — runs on Amazon Bedrock. You talk to a coordinator agent, which walks the project through seven phases: The generated harness is the durable artifact: a self-contained Python project that runs without the platform. See The platform runs in two modes from
+> You talk to a The platform runs in **Treat one deployment as
 
 ### README headings
 
@@ -40,6 +43,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - License
 - Claude Code
 - Reporting a security issue
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: What it does
+
+> You talk to a
+
+### Architecture and design: Architecture
+
+> The platform runs in
+
+### Limitations and security: Security scope
+
+> **Treat one deployment as
 
 ## GitHub language statistics
 
@@ -74,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 561
+- Stars at capture: 550
 - Forks at capture: 5
-- Last updated: 2026-11-23T17:25:56Z
-- Last pushed: 2026-11-05T04:53:17Z
+- Last updated: 2026-12-06T12:41:18Z
+- Last pushed: 2026-12-11T05:11:54Z
 - Topics: Not supplied
 
 ## Required manual review

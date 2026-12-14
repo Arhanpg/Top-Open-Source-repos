@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:26:56+00:00
+- Captured: 2026-12-14T07:54:31+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | C | 169,199 |
 | Python | 99,833 |
 | Objective-C++ | 35,911 |
-| CMake | 33,631 |
+| CMake | 33,436 |
 | HTML | 4,785 |
 | Shell | 4,406 |
 | Ruby | 4,207 |
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1287
+- Stars at capture: 1289
 - Forks at capture: 244
-- Last updated: 2026-11-26T03:56:35Z
-- Last pushed: 2026-12-06T05:24:45Z
+- Last updated: 2026-12-07T20:06:10Z
+- Last pushed: 2026-12-13T11:52:01Z
 - Topics: build-system, build-tool, llbuild, llvm, swift
 
 ## Required manual review

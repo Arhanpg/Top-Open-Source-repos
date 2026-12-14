@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:24:44+00:00'
-evidence_fingerprint: 91e2e4b305636a9d8ec1985206d0813f38be5fc27670d416fef6149019c5c7cc
+generated_at: '2026-12-14T09:34:29+00:00'
+evidence_fingerprint: a0e34f11daaa3890de5215454c98058fcc85b5dd0352fff87f3f4482509c34ff
 repository_metadata:
   company: Amazon
   account: bottlerocket-os
@@ -42,7 +42,11 @@ analysis:
   why_used: A kit with kernels, bootloaders, and firmware packaged for Bottlerocket
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Shell
+    - Rust
+    - Makefile
+    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - grub
@@ -115,7 +119,11 @@ evidence_sources:
   blob_sha: 19fa45c52821971268c9e0de3226af445bb18d5b
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Shell: 39336
+    Rust: 35864
+    Makefile: 1920
+    JavaScript: 1895
 - type: Git tree
   status: captured
   sha: ed41c193b075910bab022571fb159cb5c675bf3e

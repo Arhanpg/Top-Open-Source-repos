@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T05:39:29+00:00
+- Captured: 2026-12-14T07:07:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,11 +55,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Dockerfile | 1,796,049 |
+| Dockerfile | 1,909,536 |
 | Shell | 93,979 |
 | C | 47,677 |
 | Roff | 18,962 |
-| Python | 14,992 |
+| Python | 17,500 |
 | Batchfile | 1,686 |
 | CMake | 892 |
 
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1434
-- Forks at capture: 232
-- Last updated: 2026-11-19T19:48:19Z
-- Last pushed: 2026-11-20T18:42:12Z
+- Stars at capture: 1435
+- Forks at capture: 237
+- Last updated: 2026-12-12T04:48:05Z
+- Last pushed: 2026-12-09T21:15:24Z
 - Topics: Not supplied
 
 ## Required manual review

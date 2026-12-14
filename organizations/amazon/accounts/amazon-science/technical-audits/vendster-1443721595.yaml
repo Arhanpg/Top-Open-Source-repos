@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:09:12+00:00'
-evidence_fingerprint: 1349d4e3af2d03a093c4404667dac067c9f910a72e7f3142050f308f20f76500
+generated_at: '2026-12-14T09:18:55+00:00'
+evidence_fingerprint: 66abef9da6d510cb3ab5d4f1502a93589a9ae4cf687cdb584d833730d102cb2e
 repository_metadata:
   company: Amazon
   account: amazon-science
@@ -45,7 +45,10 @@ analysis:
     Negotiation
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - TeX
+    - Shell
     frameworks_and_libraries: []
     dependencies:
     - boto3
@@ -86,7 +89,10 @@ evidence_sources:
   blob_sha: 7d698bec3a3d470e3dc51850ee02343d916a30ba
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 370927
+    TeX: 127254
+    Shell: 17977
 - type: Git tree
   status: captured
   sha: 7502aed9914c699ad35ff0c6bca6a247d4530a12

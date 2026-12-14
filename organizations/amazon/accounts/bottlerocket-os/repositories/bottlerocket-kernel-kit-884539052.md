@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:00:32+00:00
+- Captured: 2026-12-14T06:08:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,7 +62,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Cargo.toml (capture: captured)
 - Makefile (capture: captured)
 - sources/Cargo.toml (capture: captured)
-- kits/bottlerocket-kernel-kit/Cargo.toml (capture: captured) — dependency clues: grub, kernel-6_1, kernel-6_12, kernel-6_18, kernel-6_18-microvm, kernel-6_18-shared-configs, kernel-next, kmod-6_1-efa, kmod-6_1-nvidia-r580, kmod-6_1-nvidia-r595, kmod-6_12-efa, kmod-6_12-nvidia-r580, kmod-6_12-nvidia-r595, kmod-6_18-efa, kmod-6_18-nvidia-r580, kmod-6_18-nvidia-r595, kmod-next-efa, kmod-next-nvidia-r620, libkcapi, linux-firmware
+- kits/bottlerocket-kernel-kit/Cargo.toml (capture: captured) — dependency clues: grub, kernel-6_1, kernel-6_12, kernel-6_18, kernel-6_18-microvm, kernel-6_18-shared-configs, kernel-next, kmod-6_1-efa, kmod-6_1-nvidia-r580, kmod-6_1-nvidia-r595, kmod-6_12-efa, kmod-6_12-nvidia-r580, kmod-6_12-nvidia-r595, kmod-6_18-efa, kmod-6_18-nvidia-r580, kmod-6_18-nvidia-r595, kmod-6_18-nvidia-r620, kmod-next-efa, kmod-next-nvidia-r620, libkcapi
 - packages/grub/Cargo.toml (capture: captured)
 - packages/kernel-6.1/Cargo.toml (capture: captured) — dependency clues: microcode
 
@@ -76,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 14
-- Forks at capture: 42
+- Forks at capture: 44
 - Last updated: 2026-11-11T20:21:12Z
-- Last pushed: 2026-12-05T05:32:53Z
+- Last pushed: 2026-12-12T01:30:34Z
 - Topics: Not supplied
 
 ## Required manual review

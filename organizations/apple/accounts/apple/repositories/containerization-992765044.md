@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:41:46+00:00
+- Captured: 2026-12-14T05:53:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 4,298,725 |
+| Swift | 4,307,318 |
 | C | 123,215 |
 | Shell | 39,032 |
 | Makefile | 34,538 |
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 9049
+- Stars at capture: 9055
 - Forks at capture: 426
-- Last updated: 2026-12-04T20:53:10Z
-- Last pushed: 2026-12-04T17:26:33Z
+- Last updated: 2026-12-13T03:04:15Z
+- Last pushed: 2026-12-10T19:40:35Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:03:02+00:00
+- Generated: 2026-12-14T09:12:45+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Java, Python, C#, JavaScript, C++, ABAP, Go, Kotlin, Rust, Swift, PHP, Ruby, TypeScript, Shell, CMake, HTML, CSS, Dockerfile, Jinja, Dart, Jupyter Notebook, C, Makefile, Batchfile, Objective-C, Objective-C++, PostScript, RenderScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @biomejs/biome, eslint, husky, junit-report-merger, lint-staged, typescript, vitest
 - Build/package tools: Docker build configuration, npm-compatible manifest
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: cpp/Dockerfile, dotnetv3/Dockerfile, dotnetv4/Dockerfile, gov2/Dockerfile, javascriptv3/Dockerfile, javascriptv3/package.json
 - Sampled source files: gov2/aurora/cmd/main.go, gov2/dynamodb/cmd/main.go, gov2/iam/cmd/main.go, gov2/lambda/cmd/main.go
 - Git tree state: captured
-- Evidence fingerprint: 08aa8f262706f9149101e1284c01397dd72f828b514b0746916a4d3d778ee85f
+- Evidence fingerprint: 8e462f9948beddb975e521f8eea3479e6e4b160e25bfc4c2cc8cee9fbba23401
 
 ## Unverified / unknown
 

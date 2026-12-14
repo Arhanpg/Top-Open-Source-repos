@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T00:35:42+00:00
+- Captured: 2026-12-14T07:18:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,7 +88,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 2,482,515 |
+| JavaScript | 2,485,468 |
 | TypeScript | 495,118 |
 | Vue | 381,927 |
 | Dockerfile | 1,213 |
@@ -115,10 +115,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 116
-- Forks at capture: 29
-- Last updated: 2026-11-19T10:12:54Z
-- Last pushed: 2026-10-11T16:59:29Z
+- Stars at capture: 117
+- Forks at capture: 27
+- Last updated: 2026-12-02T01:07:58Z
+- Last pushed: 2026-12-09T17:37:05Z
 - Topics: command-line-tool, owner-jung-thomas, sample, sample-code, sap-hana, sap-hana-cloud, sap-hana-cloud-hana-database, vscode
 
 ## Required manual review

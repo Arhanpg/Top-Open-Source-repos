@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/corretto/corretto-docker/blob/main/README.md)
 - README blob SHA: add77e1cc23ed5ea4e69404e22306b8feab87b5c
+- README bytes captured: 9494
+- README truncated at capture limit: False
 - Repository ID: 264020510
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:06:01+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T06:16:15+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Master repository where Dockerfiles for Amazon Corretto are hosted. These docker files are used to build images for Amazon Corretto Offical Images and ECR images. Amazon Linux 2 (AL2) is now end of life. The default `amazoncorretto` images (for example `amazoncorretto:8`, `amazoncorretto:11`, `amazoncorretto:17`, `amazoncorretto:21` and `latest`) are now based on Amazon Linux 2023 (AL2023). Corretto 22+ images were already AL2023 based. If you cannot upgrade to AL2023 yet, the AL2 based images remain available as a fallback via the `-al2` tags, for example `amazoncorretto:17-al2`. Note that AL2 no longer receives standard support; migrating to AL2023 is strongly recommended. For most
+> The docker images are If you would like
 
 ### README headings
 
@@ -41,15 +44,27 @@ This is repository-owner metadata, not an independently verified technical summa
 - Corretto 11+
 - Version Tags
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage
+
+> The docker images are
+
+### Limitations and security: Security
+
+> If you would like
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Dockerfile | 118,844 |
+| Dockerfile | 110,614 |
 | Shell | 12,355 |
-| Python | 10,291 |
+| Python | 10,275 |
 
 ## Build and dependency manifest paths
 
@@ -71,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 201
-- Forks at capture: 70
-- Last updated: 2026-11-18T20:37:05Z
-- Last pushed: 2026-11-18T01:40:59Z
+- Stars at capture: 202
+- Forks at capture: 72
+- Last updated: 2026-12-03T04:38:25Z
+- Last pushed: 2026-12-08T00:25:25Z
 - Topics: corretto, docker, docker-java, docker-jdk8, jdk11, jdk8
 
 ## Required manual review

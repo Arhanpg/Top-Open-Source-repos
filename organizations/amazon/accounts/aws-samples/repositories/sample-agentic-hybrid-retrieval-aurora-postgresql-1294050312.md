@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-agentic-hybrid-retrieval-aurora-postgresql](https://github.com/aws-samples/sample-agentic-hybrid-retrieval-aurora-postgresql)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agentic-hybrid-retrieval-aurora-postgresql/blob/main/README.md)
-- README blob SHA: 7a77929d050821e1c76210028f3b64bfe1ce997f
-- README bytes captured: 20735
+- README blob SHA: ce9160d8b151f984d7f9671fe4d9ab0509e171cd
+- README bytes captured: 22146
 - README truncated at capture limit: False
 - Repository ID: 1294050312
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:17:59+00:00
+- Captured: 2026-12-14T08:38:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,9 +60,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,005,981 |
-| TypeScript | 1,727,365 |
-| CSS | 546,597 |
+| Python | 5,068,177 |
+| TypeScript | 2,050,540 |
+| CSS | 577,977 |
 | Shell | 69,506 |
 | Makefile | 32,040 |
 | PLpgSQL | 31,501 |
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 1
+- Stars at capture: 2
 - Forks at capture: 1
-- Last updated: 2026-11-20T05:22:08Z
-- Last pushed: 2026-11-28T23:13:13Z
+- Last updated: 2026-12-09T18:29:17Z
+- Last pushed: 2026-12-13T14:03:57Z
 - Topics: amazon-bedrock, aurora-postgresql, bedrock-agentcore, hybrid-search, pgvector, postgresql, rag, reciprocal-rank-fusion, strands-agents
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:56:12+00:00
+- Captured: 2026-12-14T06:24:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,18 +56,18 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 62,543,888 |
+| C# | 62,468,620 |
 | HTML | 2,176,685 |
 | TypeScript | 1,549,983 |
 | C++ | 1,256,586 |
-| Java | 577,324 |
+| Java | 585,505 |
 | PowerShell | 402,635 |
-| JavaScript | 333,527 |
+| JavaScript | 333,165 |
 | Shell | 205,470 |
 | CSS | 165,402 |
 | C | 124,711 |
 | Batchfile | 26,615 |
-| Python | 20,582 |
+| Python | 25,280 |
 | CMake | 14,295 |
 | F# | 7,278 |
 | Lua | 4,904 |
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @rollup/plugin-commonjs, @rollup/plugin-node-resolve, @rollup/plugin-replace, @rollup/plugin-terser, @rollup/plugin-typescript, karma-sauce-launcher, rimraf, rollup, rollup-plugin-filesize, ts-node, typescript
+- package.json (capture: captured) — dependency clues: @rollup/plugin-commonjs, @rollup/plugin-node-resolve, @rollup/plugin-replace, @rollup/plugin-terser, @rollup/plugin-typescript, karma-sauce-launcher, rimraf, rollup, ts-node, typescript
 - .devcontainer/Dockerfile (capture: captured)
 - src/Assets/Microsoft.AspNetCore.App.Internal.Assets.csproj (capture: captured)
 - src/BuildAfterTargetingPack/BuildAfterTargetingPack.csproj (capture: captured)
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 38567
-- Forks at capture: 11434
-- Last updated: 2026-12-06T07:54:38Z
-- Last pushed: 2026-12-06T00:00:45Z
+- Stars at capture: 38566
+- Forks at capture: 11299
+- Last updated: 2026-12-13T12:40:29Z
+- Last pushed: 2026-12-13T13:10:51Z
 - Topics: aspnetcore, dotnet, hacktoberfest, help-wanted
 
 ## Required manual review

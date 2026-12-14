@@ -6,8 +6,8 @@
 - Repository: [Tencent/WeMM-Embedding](https://github.com/Tencent/WeMM-Embedding)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Tencent/WeMM-Embedding/blob/main/README.md)
-- README blob SHA: 2e35f40814c446d5bff5a1ceeee1f6af84eb0f7b
-- README bytes captured: 10130
+- README blob SHA: c6b0bdfd61e70a65e948b4cfcd47f4ce3f04aaa4
+- README bytes captured: 11995
 - README truncated at capture limit: False
 - Repository ID: 1345606017
 - Evidence state: evidence captured; manual review pending
@@ -23,38 +23,40 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T19:04:08+00:00
+- Captured: 2026-12-14T08:37:26+00:00
 
 ### Short excerpt (up to 300 words)
 
-> WeMM-Embedding is a family pip install -r requirements.txt
+> **WeMM-Embedding-Omni** is an omnimodal The following examples use
 
 ### README headings
 
+- News
+- Overview
 - Model Zoo
-- Installation
-- Quick Start
+- Quick start
 - Transformers
 - Sentence Transformers
 - Serving
-- Matryoshka Embeddings
-- Evaluation
-- MMEB-v2
-- MMEB-v3
-- Citation
+- Choose a runtime
+- Transformers HTTP
+- Native serving with Docker
+- Send a request
+- MMEB-v3 evaluation
+- Technical reports
 - License
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: Introduction
+### Project overview: Overview
 
-> WeMM-Embedding is a family
+> **WeMM-Embedding-Omni** is an omnimodal
 
-### Getting started and usage: Installation
+### Getting started and usage: Quick start
 
-> pip install -r requirements.txt
+> The following examples use
 
 ## GitHub language statistics
 
@@ -62,15 +64,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 732,995 |
-| Shell | 13,138 |
+| Python | 1,319,571 |
+| C++ | 77,541 |
+| Shell | 21,873 |
+| CMake | 2,742 |
+| Dockerfile | 1,536 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- Dockerfile (capture: captured)
 - requirements.txt (capture: captured) — dependency clues: accelerate, qwen-vl-utils, sentence-transformers, torch, transformers
 - mmeb_v3_eval/requirements.txt (capture: captured) — dependency clues: accelerate, datasets, huggingface-hub, numpy, pillow, pyyaml, qwen-vl-utils, torch, torchvision, tqdm, transformers
+- runtime/gguf/CMakeLists.txt (capture: captured)
+- runtime/gguf/requirements.txt (capture: captured) — dependency clues: Pillow, accelerate, av, gguf, numpy, qwen-vl-utils, requests, safetensors, soundfile, torchcodec, transformers
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -81,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1826
-- Forks at capture: 125
-- Last updated: 2026-11-23T15:44:02Z
-- Last pushed: 2026-10-29T12:09:07Z
+- Stars at capture: 1952
+- Forks at capture: 127
+- Last updated: 2026-12-13T12:58:45Z
+- Last pushed: 2026-12-12T07:49:12Z
 - Topics: embedding-models, multimodal, multimodal-llm
 
 ## Required manual review

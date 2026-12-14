@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:58:15+00:00
+- Captured: 2026-12-14T07:44:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 1
 - Last updated: 2026-10-28T17:13:02Z
-- Last pushed: 2026-11-10T12:48:01Z
+- Last pushed: 2026-12-12T14:01:27Z
 - Topics: btp, cloud-foundry, cloud-integration, go, golang, rest-api, sap-cloud-integration, websocket, xsuaa
 
 ## Required manual review

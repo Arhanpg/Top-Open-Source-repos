@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:22:54+00:00
+- Captured: 2026-12-14T08:43:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,9 +94,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 2
-- Forks at capture: 3
+- Forks at capture: 4
 - Last updated: 2026-10-26T08:19:20Z
-- Last pushed: 2026-12-06T07:01:24Z
+- Last pushed: 2026-12-13T07:01:14Z
 - Topics: cloud-native, control-plane, crossplane, documentation, getting-started, infrastructure-as-code, infrastructure-as-data, open-source
 
 ## Required manual review

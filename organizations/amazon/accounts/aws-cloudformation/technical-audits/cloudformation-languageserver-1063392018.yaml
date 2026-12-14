@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:23:39+00:00'
-evidence_fingerprint: 24335442a03ddad76cf071ef31a6f17f3a9d4171e1259153a80063aee07942a1
+generated_at: '2026-12-14T09:33:24+00:00'
+evidence_fingerprint: 59f2e440caabff6370b888f95c2d1ca0767bf305d9c8f7c6ff140d874c4e1881
 repository_metadata:
   company: Amazon
   account: aws-cloudformation
@@ -55,7 +55,12 @@ analysis:
     evidence:
     - README.md#Advanced Capabilities
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - Go
+    - JavaScript
+    - Go Template
+    - Python
     frameworks_and_libraries: []
     dependencies:
     - '@aws-sdk/client-cloudcontrol'
@@ -186,7 +191,12 @@ evidence_sources:
   blob_sha: be2235065b6bb6125cee25bf9d6c59c5be60b97e
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 6437013
+    Go: 41320
+    JavaScript: 32183
+    Go Template: 112
+    Python: 90
 - type: Git tree
   status: captured
   sha: 56b72d3f786123d882e8c4fa5069f7bb65b98c1f

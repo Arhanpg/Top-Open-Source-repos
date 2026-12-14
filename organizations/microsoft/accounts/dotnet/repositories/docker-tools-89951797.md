@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:31:20+00:00
+- Captured: 2026-12-14T08:02:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,24 +51,24 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 2,091,922 |
-| PowerShell | 222,397 |
-| Shell | 155,768 |
-| Python | 17,130 |
+| C# | 2,134,582 |
+| PowerShell | 223,727 |
+| Shell | 158,065 |
+| Python | 21,828 |
 | CMake | 14,295 |
 | Batchfile | 869 |
-| Dockerfile | 119 |
+| Dockerfile | 574 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- src/Common/Microsoft.DotNet.DockerTools.Common.csproj (capture: captured)
 - src/GitAutomation.AzureDevOps/Microsoft.DotNet.GitAutomation.AzureDevOps.csproj (capture: captured)
 - src/GitAutomation.Tests/Microsoft.DotNet.GitAutomation.Tests.csproj (capture: captured)
 - src/GitAutomation/Microsoft.DotNet.GitAutomation.csproj (capture: captured)
 - src/ImageBuilder.Models/Microsoft.DotNet.ImageBuilder.Models.csproj (capture: captured)
 - src/ImageBuilder.Tests/Microsoft.DotNet.ImageBuilder.Tests.csproj (capture: captured)
-- src/ImageBuilder.Updater/ImageBuilder.Updater.csproj (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -80,9 +80,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 181
-- Forks at capture: 72
+- Forks at capture: 73
 - Last updated: 2026-11-11T19:50:47Z
-- Last pushed: 2026-12-04T15:25:04Z
+- Last pushed: 2026-12-11T23:08:21Z
 - Topics: Not supplied
 
 ## Required manual review

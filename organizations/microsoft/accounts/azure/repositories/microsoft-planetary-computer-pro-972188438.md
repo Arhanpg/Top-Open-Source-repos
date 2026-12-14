@@ -6,8 +6,8 @@
 - Repository: [Azure/microsoft-planetary-computer-pro](https://github.com/Azure/microsoft-planetary-computer-pro)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/microsoft-planetary-computer-pro/blob/main/README.md)
-- README blob SHA: ec45b5762f462b5df6fc07af7d978efdac18a2da
-- README bytes captured: 2310
+- README blob SHA: f01544fa3c40dfe1786ef2e768217314c4a02094
+- README bytes captured: 2763
 - README truncated at capture limit: False
 - Repository ID: 972188438
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T13:15:17+00:00
+- Captured: 2026-12-14T06:52:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,15 +51,18 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Jupyter Notebook | 732,385 |
-| Python | 116,888 |
-| JavaScript | 41,791 |
-| HTML | 14,658 |
+| Python | 161,757 |
+| JavaScript | 65,004 |
+| HTML | 24,083 |
+| CSS | 7,308 |
 | Shell | 3,186 |
+| Batchfile | 215 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- applications/solar_plant_monitoring/requirements.txt (capture: captured) — dependency clues: azure-identity, azure-storage-blob, fastapi, geopandas, numpy, pandas, planetary-computer, pyarrow, pystac-client, rasterio, rasterstats, requests, scipy, shapely, uvicorn
 - applications/storm_impact_assessment/requirements.txt (capture: captured) — dependency clues: adlfs, aiofiles, aiohttp, azure-identity, azure-planetarycomputer, azure-storage-blob, cartopy, cdsapi, cfgrib, eccodes, fastapi, folium, fsspec, ipykernel, ipyleaflet, ipywidgets, matplotlib, microsoft-aurora, netcdf4, numpy
 - tools/javascript-sample/package.json (capture: captured) — dependency clues: @azure/msal-browser, maplibre-gl, vite
 - tools/partner-app-integration/client-app/requirements.txt (capture: captured) — dependency clues: azure-identity, ipykernel, msal, pystac-client, python-dotenv, requests
@@ -76,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 4
-- Forks at capture: 7
+- Forks at capture: 8
 - Last updated: 2026-10-23T12:12:02Z
-- Last pushed: 2026-11-13T22:35:43Z
+- Last pushed: 2026-12-12T01:37:45Z
 - Topics: Not supplied
 
 ## Required manual review

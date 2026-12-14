@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T10:54:16+00:00
+- Captured: 2026-12-14T06:00:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,12 +82,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 3,749,601 |
-| JavaScript | 3,055,617 |
+| TypeScript | 3,772,677 |
+| JavaScript | 3,057,286 |
 | Shell | 99,500 |
 | Python | 12,145 |
 | Makefile | 11,485 |
-| Dockerfile | 7,828 |
+| Dockerfile | 8,470 |
 | CSS | 1,431 |
 | HTML | 552 |
 
@@ -111,10 +111,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 424
+- Stars at capture: 425
 - Forks at capture: 155
-- Last updated: 2026-11-19T21:35:46Z
-- Last pushed: 2026-11-23T22:13:22Z
+- Last updated: 2026-12-10T12:37:17Z
+- Last pushed: 2026-12-07T19:15:33Z
 - Topics: api, aws, jmeter, k6, load-testing, locust, mcp, scale
 
 ## Required manual review

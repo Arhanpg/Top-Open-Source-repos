@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:36:43+00:00
+- Captured: 2026-12-14T05:10:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Smithy | 178,020 |
+| Smithy | 178,065 |
 | JavaScript | 67,346 |
 | TypeScript | 4,147 |
 
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 12
-- Forks at capture: 0
-- Last updated: 2026-11-18T10:42:35Z
-- Last pushed: 2026-12-04T16:26:57Z
+- Stars at capture: 13
+- Forks at capture: 1
+- Last updated: 2026-12-09T21:03:06Z
+- Last pushed: 2026-12-11T23:03:28Z
 - Topics: Not supplied
 
 ## Required manual review

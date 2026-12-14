@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:01:56+00:00
+- Generated: 2026-12-14T09:11:40+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @actions/core, @actions/exec, @aws-sdk/client-ecr, @aws-sdk/client-ecr-public, @aws-sdk/client-signin, @aws-sdk/credential-providers, @aws-sdk/node-http-handler, @eslint/js, @vercel/ncc, aws-sdk-client-mock, eslint, globals, https-proxy-agent, jest
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json, dist/package.json, dist/cleanup/package.json
 - Sampled source files: index.js, cleanup.js, cleanup.test.js, eslint.config.js
 - Git tree state: captured
-- Evidence fingerprint: 8daaf55f7f4ffee79dc05019206c5197d0b763a7ef762f1b0ecd5f199da191e8
+- Evidence fingerprint: 8b3686c320bb1440f191e31146e9645ec8104f097b02d30babebe32c9b6a24f0
 
 ## Unverified / unknown
 

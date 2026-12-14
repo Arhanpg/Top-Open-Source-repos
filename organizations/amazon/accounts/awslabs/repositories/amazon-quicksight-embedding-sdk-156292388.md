@@ -6,8 +6,8 @@
 - Repository: [awslabs/amazon-quicksight-embedding-sdk](https://github.com/awslabs/amazon-quicksight-embedding-sdk)
 - Default branch: master
 - README: [Open upstream README](https://github.com/awslabs/amazon-quicksight-embedding-sdk/blob/master/README.md)
-- README blob SHA: 649627868d7ec31eabc7a07544e673398264b0a7
-- README bytes captured: 102673
+- README blob SHA: 4ea9fcacede4d6af7edb7e2e9e5cbac45dde58aa
+- README bytes captured: 103884
 - README truncated at capture limit: False
 - Repository ID: 156292388
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T09:29:39+00:00
+- Captured: 2026-12-14T07:57:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,14 +80,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 346,429 |
-| JavaScript | 3,916 |
+| TypeScript | 354,956 |
+| JavaScript | 5,747 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @aws-sdk/client-quicksight, @babel/cli, @babel/core, @babel/plugin-transform-runtime, @babel/preset-env, @babel/preset-typescript, @babel/runtime, @microsoft/api-extractor, @rollup/plugin-alias, @rollup/plugin-babel, @rollup/plugin-eslint, @rollup/plugin-node-resolve, @rollup/plugin-terser, @rollup/plugin-typescript, @testing-library/jest-dom, @types/jest, @types/node, @types/punycode, @types/uuid, @typescript-eslint/eslint-plugin
+- package.json (capture: captured) — dependency clues: @aws-sdk/client-quicksight, @babel/cli, @babel/core, @babel/plugin-transform-runtime, @babel/preset-env, @babel/preset-typescript, @babel/runtime, @microsoft/api-extractor, @rollup/plugin-alias, @rollup/plugin-babel, @rollup/plugin-eslint, @rollup/plugin-node-resolve, @rollup/plugin-terser, @rollup/plugin-typescript, @testing-library/jest-dom, @types/jest, @types/node, @types/punycode, @typescript-eslint/eslint-plugin, @typescript-eslint/parser
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -98,10 +98,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 209
+- Stars at capture: 211
 - Forks at capture: 45
-- Last updated: 2026-11-20T07:20:35Z
-- Last pushed: 2026-09-28T17:50:08Z
+- Last updated: 2026-12-10T00:37:44Z
+- Last pushed: 2026-12-10T16:19:31Z
 - Topics: Not supplied
 
 ## Required manual review

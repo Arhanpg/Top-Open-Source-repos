@@ -7,6 +7,8 @@
 - Default branch: develop
 - README: [Open upstream README](https://github.com/bottlerocket-os/bottlerocket-control-container/blob/develop/README.md)
 - README blob SHA: b31c3286332188abeaaeef4229a456180e4a9bdb
+- README bytes captured: 2964
+- README truncated at capture limit: False
 - Repository ID: 240619456
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:35:58+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T05:52:51+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This is the control container for the Bottlerocket operating system. This container runs the AWS SSM Agent that lets you run commands, or start interactive sessions, on Bottlerocket instances in EC2 and hybrid environments. For more information about the control container, including how to use it and how to replace it or remove it from Bottlerocket, please see the Bottlerocket documentation. You'll need Docker 20.10 or later for multi-stage build, BuildKit, and chmod on COPY/ADD support. Then run `make`! Starting from v0.5.0, users have the option to pass in their own activation information for SSM. This is for users that
+> This is the control container for the Bottlerocket operating system. This container runs the AWS SSM Agent that lets you run commands, or start interactive
 
 ### README headings
 
@@ -35,6 +38,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Inspector SBOM Upload (corgid)
 - Disabling corgid
 - echo '{"inspector": {"upload-sbom": false}}' | base64
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Bottlerocket Control Container
+
+> This is the control container for the Bottlerocket operating system. This container runs the AWS SSM Agent that lets you run commands, or start interactive
 
 ## GitHub language statistics
 
@@ -68,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 44
 - Forks at capture: 32
 - Last updated: 2026-10-21T22:28:46Z
-- Last pushed: 2026-11-13T18:55:26Z
+- Last pushed: 2026-12-07T18:54:58Z
 - Topics: Not supplied
 
 ## Required manual review

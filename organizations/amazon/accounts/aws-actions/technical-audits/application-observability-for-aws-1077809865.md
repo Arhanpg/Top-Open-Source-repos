@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:23:23+00:00
+- Generated: 2026-12-14T09:33:08+00:00
 
 ## Project purpose
 
@@ -27,7 +27,7 @@ This action provides an end-to-end application observability investigation workf
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @actions/core, @actions/github, @octokit/rest, jest
 - Build/package tools: npm-compatible manifest
@@ -61,7 +61,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json
 - Sampled source files: src/config/mcp-config.js, src/init.js, src/post-result.js, src/prepare-claude-config.js
 - Git tree state: captured
-- Evidence fingerprint: cfd4859dd1f1bc3648a06b870e699699108fbbe8926461a7fa610cb7fd3c4857
+- Evidence fingerprint: dee97a8e79dcf12ec88babf16c2abbf175b1acb6b45af36a818e9ff92d084a61
 
 ## Unverified / unknown
 

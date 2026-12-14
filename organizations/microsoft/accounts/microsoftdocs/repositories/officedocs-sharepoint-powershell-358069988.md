@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T06:50:59+00:00
+- Captured: 2026-12-14T09:01:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 75
 - Forks at capture: 218
 - Last updated: 2026-11-19T05:31:21Z
-- Last pushed: 2026-11-17T06:02:11Z
+- Last pushed: 2026-12-08T06:30:15Z
 - Topics: build, core, lmcdocs, officedocs, powershell, publiconly
 
 ## Required manual review

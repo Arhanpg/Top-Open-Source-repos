@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T23:25:27+00:00'
-evidence_fingerprint: f82318992b7486ae47fd7156b57223f0cc6ec4d50c0de7be4be6a997125f251f
+generated_at: '2026-12-14T09:18:16+00:00'
+evidence_fingerprint: 22bcfcb8c5793fd3556eb918313c72883b602101b0310f899853ed235e3b5f1c
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-27T07:22:17Z'
-  stars: 3496
+  pushed_at: '2026-12-11T16:27:40Z'
+  stars: 3507
   readme_url: https://github.com/google/OpenSK/blob/develop/README.md
   readme_path: README.md
   readme_sha: 1ea1ad56cfd904c647880941789bda29e754877e
@@ -34,7 +34,7 @@ repository_metadata:
   - libraries/opensk/src/api/mod.rs
   repository_tree:
     status: captured
-    sha: 0e89ca995a538e942c64b62d405c258f223edb8f
+    sha: 6006619a667e42eaf9009e79a2b036ecb4f7f48b
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -66,6 +66,7 @@ analysis:
     - libfuzzer-sys
     - opensk
     - p256
+    - p384
     - portable-atomic-util
     - rand
     - rand_core
@@ -108,7 +109,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Cargo.toml
-  blob_sha: 7a3d0d8f5fae6979f87050cf1bacf85ae498e2fa
+  blob_sha: 61698f2af86cd884e54e9aa2ae1b718ea70d26bf
   retrieved: true
 - type: manifest
   path: pyproject.toml
@@ -120,7 +121,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: libraries/opensk/Cargo.toml
-  blob_sha: ae86f2178cc47422ab4eea013f6d0504193f4b0c
+  blob_sha: d1d3816cdf7f229d9bc53a519e7433df8a5c14a5
   retrieved: true
 - type: manifest
   path: libraries/cbor/fuzz/Cargo.toml
@@ -132,12 +133,12 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Rust: 1060470
-    Shell: 20639
+    Rust: 1093052
+    Shell: 20876
     Python: 11612
 - type: Git tree
   status: captured
-  sha: 0e89ca995a538e942c64b62d405c258f223edb8f
+  sha: 6006619a667e42eaf9009e79a2b036ecb4f7f48b
   truncated: false
 - type: source_file
   path: libraries/cbor/src/lib.rs
@@ -149,7 +150,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: libraries/opensk/src/api/crypto/mod.rs
-  blob_sha: d81fd9487a0cf709389c17b9b16cbd5baa1e0ca8
+  blob_sha: e0cb0bb7cd60d5ba0313db61c19c9b8b92dc5b84
   retrieved: true
 - type: source_file
   path: libraries/opensk/src/api/mod.rs

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:57:23+00:00
+- Captured: 2026-12-14T06:11:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | C | 45,018 |
 | Shell | 38,318 |
 | CMake | 19,387 |
-| Dockerfile | 7,954 |
+| Dockerfile | 8,094 |
 | Cuda | 2,459 |
 
 ## Build and dependency manifest paths
@@ -103,10 +103,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 94
+- Stars at capture: 93
 - Forks at capture: 44
-- Last updated: 2026-11-03T05:25:11Z
-- Last pushed: 2026-12-04T04:21:00Z
+- Last updated: 2026-12-07T03:33:12Z
+- Last pushed: 2026-12-09T20:44:35Z
 - Topics: Not supplied
 
 ## Required manual review

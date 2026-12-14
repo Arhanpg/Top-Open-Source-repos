@@ -6,8 +6,8 @@
 - Repository: [siemens/gencmpclient](https://github.com/siemens/gencmpclient)
 - Default branch: master
 - README: [Open upstream README](https://github.com/siemens/gencmpclient/blob/master/README.md)
-- README blob SHA: 6dc3e40e4ba2d79b7495c10fce5998d395f9403c
-- README bytes captured: 27513
+- README blob SHA: e1768685defca308d0170f48b6ae8c85f7eac3c0
+- README bytes captured: 29301
 - README truncated at capture limit: False
 - Repository ID: 407515512
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:32:11+00:00
+- Captured: 2026-12-14T06:38:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,34 +33,34 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - generic CMP client
 - Purpose
-- Support model
 - Status
 - Documentation
 - Prerequisites
 - Dependencies
-- CMP features and OpenSSL versions
+- Getting the software
+- Building
+- Choosing between shared and static library
+- Platform Setup & Build Detours
 - Linux installation
 - macOS installation
-- Sanity checks on OpenSSL
-- Getting the software
-- Configuring
-- Finding OpenSSL
-- Linux
-- macOS
-- Using of `libcmp` and `libsecutils`
-- Using CMake or `Makefile_v1`
-- Choosing between shared and static library
-- Building
 - Building on Windows
 - Installing and uninstalling
 - Cleaning up
+- Advanced Configuration & Special Cases
+- Finding OpenSSL
+- Linux
+- macOS
+- Sanity checks on OpenSSL
+- CMP features and OpenSSL versions
+- Options when using `libsecutils`
+- Using legacy `Makefile_v1`
 - Building Debian packages (for use also with Ubuntu etc.)
 - Using the CLI-based demo client
+- Alternative Demo CA Configurations
 - Demo use with a local EJBCA
 - Demo use with the Cloud CA
 - Demo use with the Insta CA
 - Using the library in own applications
-- Disclaimer
 
 ## README section evidence excerpts
 
@@ -89,7 +89,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | C | 295,261 |
-| Makefile | 64,757 |
+| Makefile | 65,908 |
 | Perl | 57,236 |
 | CMake | 32,593 |
 | Shell | 19,619 |
@@ -112,7 +112,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 14
 - Last updated: 2026-11-19T12:52:44Z
-- Last pushed: 2026-12-03T20:08:27Z
+- Last pushed: 2026-12-11T12:53:42Z
 - Topics: client, cmp, openssl
 
 ## Required manual review

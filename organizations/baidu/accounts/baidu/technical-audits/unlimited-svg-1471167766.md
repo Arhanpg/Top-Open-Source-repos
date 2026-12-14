@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:04:52+00:00
+- Generated: 2026-12-14T09:14:35+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: infer_hf.py, infer_vllm.py
 - Git tree state: captured
-- Evidence fingerprint: 8d3fed738d56ebd75b978423deab4e80a9daf9fe91146a499f954e6807fd4e2f
+- Evidence fingerprint: c686f7108b96b717b03e3431bcbf1dee0ac330d857d908e23ac18eed7877a7a3
 
 ## Unverified / unknown
 

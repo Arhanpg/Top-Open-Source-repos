@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T18:43:48+00:00
+- Generated: 2026-12-14T09:27:32+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: inf
 - Manifests: Makefile, pyproject.toml, infra/requirements.txt, src/app-plane/Dockerfile, src/app-plane/requirements.txt, src/control-plane/requirements.txt
 - Sampled source files: infra/app.py, src/app-plane/agents/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 0e06089f2d7263215ea2692e71326f519e599c73e21cbbf0145a213b000b0870
+- Evidence fingerprint: 27de31f13b8ab3b0a853dc2c782e0ee71ae2080cbe31b620d99cd14ff3ac0b70
 
 ## Unverified / unknown
 

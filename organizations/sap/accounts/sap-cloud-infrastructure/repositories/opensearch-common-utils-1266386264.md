@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-cloud-infrastructure/opensearch-common-utils/blob/main/README.md)
 - README blob SHA: 98ee4ce2a3878421dc53e9637701397f81b1458b
+- README bytes captured: 2510
+- README truncated at capture limit: False
 - Repository ID: 1266386264
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:49:20+00:00
+- Captured: 2026-12-14T06:32:04+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> - OpenSearch Common Utils - Contributing - Getting Help - Code of Conduct - Security - License - Copyright OpenSearch Common Utils is focused on providing reusable Java components for OpenSearch plugins. This library is composed of following parts: 1. `SecureRestClientBuilder` - provides methods to create secure low-level and high-level REST client. This is useful to make secure REST calls to OpenSearch or other plugin APIs. 2. `InjectSecurity` - provides methods to inject user or roles. This is useful for running background jobs securely. 3. `IntegTestsWithSecurity` - provides methods to create users, roles for running integration tests with security plugin.
+> OpenSearch Common Utils Contributing If you discover a
 
 ### README headings
 
@@ -36,6 +38,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security
 - License
 - Copyright
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> OpenSearch Common Utils Contributing
+
+### Limitations and security: Security
+
+> If you discover a
 
 ## GitHub language statistics
 
@@ -66,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-08-25T11:58:03Z
-- Last pushed: 2026-11-17T13:24:41Z
+- Last pushed: 2026-12-11T14:19:13Z
 - Topics: Not supplied
 
 ## Required manual review

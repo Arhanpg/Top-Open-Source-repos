@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-solutions/quota-monitor-for-aws/blob/main/README.md)
 - README blob SHA: 08f8adeaab60d1f0d3f3b8bd116fdadb3cc81e48
+- README bytes captured: 12490
+- README truncated at capture limit: False
 - Repository ID: 58246818
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:37:45+00:00
+- Captured: 2026-12-14T05:12:46+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> **Important: This solution will retire in December 2026. Deployments (via CloudFormation or GitHub) will remain operational, but customers will assume responsibility for maintenance and API-related updates post-retirement.** **Customers can explore using AWS Service Quotas for proactive usage monitoring and automated management of your service quotas. Service Quotas Automatic Management provides a fully AWS-managed alternative that covers the most common quota monitoring and alerting needs without requiring customer-managed infrastructure.** **Planning your migration: When transitioning to Automatic Management, note these key differences to ensure full coverage: it uses standardized AWS-defined thresholds (80% and 95%), focuses on resource quotas (not API rate limits),
+> Quota Monitor for AWS quota-monitor-hub.template quota-monitor-hub-no-ou.template quota-monitor-ta-spoke.template quota-monitor-sq-spoke.template The architecture can be
 
 ### README headings
 
@@ -47,6 +49,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - File Structure
 - License
 - Collection of operational metrics
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Solution overview
+
+> Quota Monitor for AWS
+
+### Getting started and usage: Installing pre-packaged solution template
+
+> quota-monitor-hub.template quota-monitor-hub-no-ou.template quota-monitor-ta-spoke.template quota-monitor-sq-spoke.template
+
+### Architecture and design: Architecture
+
+> The architecture can be
 
 ## GitHub language statistics
 
@@ -78,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 494
+- Stars at capture: 495
 - Forks at capture: 123
-- Last updated: 2026-11-15T13:07:35Z
-- Last pushed: 2026-10-20T19:28:21Z
+- Last updated: 2026-12-10T12:37:10Z
+- Last pushed: 2026-12-09T17:55:13Z
 - Topics: Not supplied
 
 ## Required manual review

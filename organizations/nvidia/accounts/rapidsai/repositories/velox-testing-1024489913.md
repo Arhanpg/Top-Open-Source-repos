@@ -6,8 +6,8 @@
 - Repository: [rapidsai/velox-testing](https://github.com/rapidsai/velox-testing)
 - Default branch: main
 - README: [Open upstream README](https://github.com/rapidsai/velox-testing/blob/main/README.md)
-- README blob SHA: fa08b9987ae0739bba1ca71502976cc7c40fb6f7
-- README bytes captured: 22567
+- README blob SHA: ba64b4ad42b04219334c8f162314eef0abad8b7c
+- README bytes captured: 22566
 - README truncated at capture limit: False
 - Repository ID: 1024489913
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:03:53+00:00
+- Captured: 2026-12-14T08:19:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 440,050 |
-| Python | 361,593 |
-| Dockerfile | 32,001 |
-| Jinja | 7,967 |
+| Shell | 444,886 |
+| Python | 401,482 |
+| Dockerfile | 31,999 |
+| Jinja | 8,008 |
 
 ## Build and dependency manifest paths
 
@@ -109,10 +109,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 13
-- Forks at capture: 33
-- Last updated: 2026-12-02T21:46:39Z
-- Last pushed: 2026-12-04T08:05:24Z
+- Stars at capture: 14
+- Forks at capture: 34
+- Last updated: 2026-12-09T07:04:26Z
+- Last pushed: 2026-12-12T04:53:41Z
 - Topics: Not supplied
 
 ## Required manual review

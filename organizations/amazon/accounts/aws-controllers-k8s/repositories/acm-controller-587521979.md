@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-controllers-k8s/acm-controller/blob/main/README.md)
 - README blob SHA: 7604aedc190a3b5472a1d4742a9ab87e988068ca
+- README bytes captured: 7680
+- README truncated at capture limit: False
 - Repository ID: 587521979
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:34:21+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T05:51:51+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for ACM. Please [log issues][ack-issues] and feedback on the main AWS Controllers for Kubernetes Github project. Learn more about installing ACK service controller for AWS Certificate Manager. The ACK service controller for AWS Certificate Manager is free of charge. If you issue an exportable public certificate with AWS Certificate Manager, there is a charge at certificate issuance and again when the certificate renews. Learn more about AWS Certificate Manager Pricing. The ACK service controller for AWS Certificate Manager uses Kubernetes TLS Secrets to store the certificate
+> Learn more about installing
 
 ### README headings
 
@@ -42,6 +45,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - AcmeEndpoint
 - AcmeDomainValidation
 - AcmeExternalAccountBinding
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installation Instructions
+
+> Learn more about installing
 
 ## GitHub language statistics
 
@@ -76,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 45
 - Forks at capture: 24
 - Last updated: 2026-11-10T22:39:26Z
-- Last pushed: 2026-11-10T21:39:31Z
+- Last pushed: 2026-12-11T00:06:48Z
 - Topics: Not supplied
 
 ## Required manual review

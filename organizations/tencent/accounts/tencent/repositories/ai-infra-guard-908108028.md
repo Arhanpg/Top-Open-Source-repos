@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:46:56+00:00
+- Captured: 2026-12-14T05:31:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,9 +84,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,339,412 |
+| Python | 5,362,974 |
 | TypeScript | 1,140,300 |
-| Go | 912,889 |
+| Go | 964,111 |
 | Jupyter Notebook | 95,729 |
 | HTML | 77,100 |
 | Shell | 15,736 |
@@ -114,10 +114,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 7893
-- Forks at capture: 839
-- Last updated: 2026-12-06T08:01:00Z
-- Last pushed: 2026-12-03T04:04:39Z
+- Stars at capture: 7943
+- Forks at capture: 866
+- Last updated: 2026-12-13T14:15:05Z
+- Last pushed: 2026-12-11T06:32:03Z
 - Topics: agent, agent-security, agentic-ai, ai-infra, ai-red-teaming, ai-safety, ai-security, llm, llm-evaluation, llm-jailbreak, llm-security, mcp-scan, openclaw-security, prompt-injection, prompt-security, scanner, security, security-tools, skill-scanner, vulnerability
 
 ## Required manual review

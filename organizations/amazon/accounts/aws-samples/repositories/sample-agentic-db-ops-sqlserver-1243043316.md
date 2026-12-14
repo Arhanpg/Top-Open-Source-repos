@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-agentic-db-ops-sqlserver](https://github.com/aws-samples/sample-agentic-db-ops-sqlserver)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agentic-db-ops-sqlserver/blob/main/README.md)
-- README blob SHA: a7b5897cc844194a8054089daa733706159a2e6f
-- README bytes captured: 17577
+- README blob SHA: 41ffbc211d57369b7f12ff7284de7ea9a8779565
+- README bytes captured: 17571
 - README truncated at capture limit: False
 - Repository ID: 1243043316
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:07:46+00:00
+- Captured: 2026-12-14T08:28:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,7 +35,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Demo: FareSearch API
 - How the agents investigate
 - Choose a deployment option
-- AWS DevOps Agent for Amazon RDS for SQL Server
+- AWS Ops Agent for Amazon RDS for SQL Server
 - How it works
 - Resources created
 - Get started
@@ -67,15 +67,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 731,088 |
-| TSQL | 281,997 |
-| TypeScript | 132,192 |
-| Shell | 66,659 |
-| Jupyter Notebook | 62,776 |
-| PLpgSQL | 44,396 |
-| HTML | 21,345 |
-| PowerShell | 4,109 |
-| CSS | 834 |
+| Python | 880,260 |
+| TypeScript | 191,006 |
+| TSQL | 161,151 |
+| Shell | 74,833 |
+| Jupyter Notebook | 70,045 |
+| PLpgSQL | 39,269 |
+| Cypher | 13,216 |
+| PowerShell | 4,054 |
+| CSS | 1,174 |
 | JavaScript | 559 |
 
 ## Build and dependency manifest paths
@@ -83,7 +83,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - db-engines/sql-server/requirements.txt (capture: captured) — dependency clues: bedrock-agentcore, boto3, chardet, pymssql, strands-agents, urllib3
+- labs/action_agent/pyproject.toml (capture: captured) — dependency clues: a2a-sdk, aws-opentelemetry-distro, boto3, fastapi, pymssql, strands-agents, uvicorn
 - labs/agentcore_agents/requirements.txt (capture: captured) — dependency clues: aws-opentelemetry-distro, bedrock-agentcore, boto3, chardet, pymssql, strands-agents, urllib3
+- labs/hybrid_rag/agentcore/pyproject.toml (capture: captured) — dependency clues: aws-opentelemetry-distro, bedrock-agentcore, boto3, pymssql, strands-agents
 - labs/reefshark/backend/requirements.txt (capture: captured) — dependency clues: boto3, fastapi, pydantic, pymssql, uvicorn
 - labs/reefshark/frontend/package.json (capture: captured) — dependency clues: @tailwindcss/postcss, @types/node, @types/react, @types/react-dom, eslint, eslint-config-next, lucide-react, next, react, react-dom, tailwindcss, typescript
 
@@ -99,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 2
 - Last updated: 2026-10-21T18:25:18Z
-- Last pushed: 2026-12-02T15:54:56Z
+- Last pushed: 2026-12-13T08:50:06Z
 - Topics: Not supplied
 
 ## Required manual review

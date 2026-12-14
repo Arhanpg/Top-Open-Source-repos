@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-controllers-k8s/appconfig-controller/blob/main/README.md)
 - README blob SHA: f0dc37c9bb39223f8911b8d8c9e48e1c1b513fc0
+- README bytes captured: 819
+- README truncated at capture limit: False
 - Repository ID: 1406409560
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,17 +22,26 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:34:33+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T06:21:51+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for Amazon AppConfig. Please [log issues][ack-issues] and feedback on the main AWS Controllers for Kubernetes Github project. We welcome community contributions and pull requests. See our contribution guide for more information on how to report issues, set up a development environment, and submit code. We adhere to the [Amazon Open Source Code of Conduct][coc]. You can also learn more about our Governance structure. This project is licensed under the Apache-2.0 License.
+> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for Amazon AppConfig. Please [log issues][ack-issues] and feedback on the main
 
 ### README headings
 
 - ACK service controller for Amazon AppConfig
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: ACK service controller for Amazon AppConfig
+
+> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for Amazon AppConfig. Please [log issues][ack-issues] and feedback on the main
 
 ## GitHub language statistics
 
@@ -64,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 1
 - Last updated: 2026-10-23T22:21:02Z
-- Last pushed: 2026-11-12T21:21:14Z
+- Last pushed: 2026-12-11T18:30:13Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/coreai-torch/blob/main/README.md)
 - README blob SHA: c3181488f67eb31a14207199b2baff1c0f62f01c
+- README bytes captured: 4766
+- README truncated at capture limit: False
 - Repository ID: 1250651738
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:23:51+00:00
+- Captured: 2026-12-14T06:16:27+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Core AI PyTorch Extensions (`coreai-torch`) is a Python package that bridges PyTorch and Core AI. Use it to bring up an existing PyTorch model into Core AI IR, or to author Core AI models directly from PyTorch by composing the built-in composite op library (`coreai_torch.composite_ops`), authoring new ops via `register_torch_lowering`, and authoring inline Metal GPU kernels via `TorchMetalKernel`. The resulting IR can be compiled and executed efficiently by the Core AI inference stack. 🔗 Jump to: Getting started · Documentation · Contributing · Support · License `coreai-torch` traverses a `torch.export.ExportedProgram` and produces Core AI IR — the same IR consumed
+> coreai-torch traverses a torch.export.ExportedProgram pip install coreai-torch Or Security vulnerability reporting and
 
 ### README headings
 
@@ -50,13 +52,29 @@ This is repository-owner metadata, not an independently verified technical summa
 - License
 - Related projects
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> coreai-torch traverses a torch.export.ExportedProgram
+
+### Getting started and usage: Installation
+
+> pip install coreai-torch Or
+
+### Limitations and security: Security and code of conduct
+
+> Security vulnerability reporting and
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,150,560 |
+| Python | 3,155,512 |
 | Shell | 14,940 |
 
 ## Build and dependency manifest paths
@@ -74,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
-- Stars at capture: 186
-- Forks at capture: 60
-- Last updated: 2026-11-20T04:54:06Z
-- Last pushed: 2026-11-18T20:57:30Z
+- Stars at capture: 190
+- Forks at capture: 63
+- Last updated: 2026-12-13T09:21:32Z
+- Last pushed: 2026-12-11T16:30:57Z
 - Topics: Not supplied
 
 ## Required manual review

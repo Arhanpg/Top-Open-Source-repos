@@ -6,8 +6,8 @@
 - Repository: [UI5/cli-extensions](https://github.com/UI5/cli-extensions)
 - Default branch: main
 - README: [Open upstream README](https://github.com/UI5/cli-extensions/blob/main/README.md)
-- README blob SHA: d5c61e2e4ef246bc3ce1db6267f9ffc14f75ef60
-- README bytes captured: 2480
+- README blob SHA: a2adc24fd7f103dc08720b7371285bc09a68005c
+- README bytes captured: 2347
 - README truncated at capture limit: False
 - Repository ID: 577726687
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:56:31+00:00
+- Captured: 2026-12-14T05:30:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 2
 - Last updated: 2026-11-11T14:37:30Z
-- Last pushed: 2026-12-04T08:23:41Z
+- Last pushed: 2026-12-11T08:28:11Z
 - Topics: ui5, ui5-cli, ui5-middleware, ui5-task, ui5-tooling, ui5-tooling-extensions, ui5cli
 
 ## Required manual review

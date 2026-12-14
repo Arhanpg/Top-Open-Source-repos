@@ -6,8 +6,8 @@
 - Repository: [awslabs/agent-plugins](https://github.com/awslabs/agent-plugins)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/agent-plugins/blob/main/README.md)
-- README blob SHA: 4bfea44ffdd3cbce5ebbc68ba89b48dd426c4aa6
-- README bytes captured: 21268
+- README blob SHA: 339077437aab9a31cd0814bada5f25e5d9f227f7
+- README bytes captured: 24172
 - README truncated at capture limit: False
 - Repository ID: 1150865300
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:00:07+00:00
+- Captured: 2026-12-14T05:24:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -42,14 +42,17 @@ This is repository-owner metadata, not an independently verified technical summa
 - Install a plugin
 - Codex
 - Cursor
-- Kiro (experimental)
+- GitHub Copilot
+- Kiro
+- Converting to the Kiro format (experimental)
 - Project scope
 - Global scope
+- Other Agent Plugins clients
 - amazon-location-service
 - Agent Skill Triggers
 - MCP Servers
 - aws-amplify
-- Workflow
+- What it covers
 - Agent Skill Triggers
 - MCP Servers
 - aws-serverless
@@ -57,9 +60,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - MCP Servers
 - Hooks
 - codebase-documentor-for-aws
-- Agent Skill Triggers
-- MCP Servers
-- databases-on-aws
 - Agent Skill Triggers
 
 ## README section evidence excerpts
@@ -80,10 +80,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 869,519 |
+| Python | 902,257 |
 | Shell | 432,876 |
 | HTML | 26,339 |
-| JavaScript | 15,757 |
+| JavaScript | 18,487 |
 
 ## Build and dependency manifest paths
 
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 959
-- Forks at capture: 182
-- Last updated: 2026-12-06T08:44:51Z
-- Last pushed: 2026-12-03T14:34:05Z
+- Stars at capture: 965
+- Forks at capture: 186
+- Last updated: 2026-12-13T00:24:20Z
+- Last pushed: 2026-12-13T00:06:58Z
 - Topics: agent-plugins, agent-skills, agents, aws, coding-agent-skills, coding-agents
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [SAP/devops-docker-cf-cli](https://github.com/SAP/devops-docker-cf-cli)
 - Default branch: master
 - README: [Open upstream README](https://github.com/SAP/devops-docker-cf-cli/blob/master/README.md)
-- README blob SHA: 124fec194cdd3fefbf0e892c5fc3f883e7e156a6
-- README bytes captured: 2254
+- README blob SHA: f3a0c4d00c19e5d915bb535e4756d5ff1e1b2fed
+- README bytes captured: 2531
 - README truncated at capture limit: False
 - Repository ID: 192331817
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T20:12:28+00:00
+- Captured: 2026-12-14T09:01:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Dockerfile | 2,002 |
+| Dockerfile | 3,306 |
 
 ## Build and dependency manifest paths
 
@@ -74,9 +74,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 8
-- Forks at capture: 20
+- Forks at capture: 18
 - Last updated: 2026-06-18T08:33:26Z
-- Last pushed: 2026-06-18T08:33:22Z
+- Last pushed: 2026-12-08T13:29:44Z
 - Topics: open-source
 
 ## Required manual review

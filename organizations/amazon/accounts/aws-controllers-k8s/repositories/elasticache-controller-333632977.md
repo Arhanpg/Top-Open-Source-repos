@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-controllers-k8s/elasticache-controller/blob/main/README.md)
 - README blob SHA: 430800b254f98415ca782b225df9ebf46b7aa8e1
+- README bytes captured: 1179
+- README truncated at capture limit: False
 - Repository ID: 333632977
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:44:58+00:00
+- Captured: 2026-12-14T08:28:01+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for Amazon ElastiCache. Please [log issues][ack-issues] and feedback on the main AWS Controllers for Kubernetes Github project. The ACK service controller for Amazon ElastiCache supports the following Amazon ElastiCache API resources in `DEVELOPER PREVIEW`: - [x] Replication Group - [x] Cache Subnet Group - [x] User Group - [x] User - [x] Snapshot Group - [x] Cache Parameter Group - [x] Serverless Cache - [x] Serverless Cache Snapshot - [x] Cache Cluster We welcome community contributions and pull requests. See our contribution guide for more information
+> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for Amazon ElastiCache. Please [log issues][ack-issues] and feedback on the main
 
 ### README headings
 
@@ -34,15 +36,23 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: ACK service controller for Amazon ElastiCache
+
+> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for Amazon ElastiCache. Please [log issues][ack-issues] and feedback on the main
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Go | 164,780 |
-| Python | 117,349 |
-| Smarty | 9,038 |
+| Go | 183,518 |
+| Python | 118,927 |
+| Smarty | 9,096 |
 | Go Template | 6,319 |
 | Makefile | 857 |
 
@@ -67,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 24
 - Forks at capture: 53
 - Last updated: 2026-11-10T22:44:26Z
-- Last pushed: 2026-11-10T21:44:36Z
+- Last pushed: 2026-12-11T00:13:05Z
 - Topics: Not supplied
 
 ## Required manual review

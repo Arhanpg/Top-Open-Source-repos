@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:35:18+00:00
+- Captured: 2026-12-14T05:48:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,9 +89,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 105
-- Forks at capture: 40
+- Forks at capture: 41
 - Last updated: 2026-11-27T05:42:05Z
-- Last pushed: 2026-11-27T06:59:54Z
+- Last pushed: 2026-12-09T07:08:18Z
 - Topics: cloud-foundry, kyma, sample, sample-code, sap-btp, sap-cap, sap-hana
 
 ## Required manual review

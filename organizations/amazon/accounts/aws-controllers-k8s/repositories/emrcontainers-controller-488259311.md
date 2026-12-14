@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-controllers-k8s/emrcontainers-controller/blob/main/README.md)
 - README blob SHA: 912fefc4b8776ff968312ea675d7bcb37288f6de
+- README bytes captured: 1376
+- README truncated at capture limit: False
 - Repository ID: 488259311
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:45:06+00:00
+- Captured: 2026-12-14T08:38:13+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for EMR on EKS Service. Please log issues and feedback on the main AWS Controllers for Kubernetes (ACK) Github project. The ACK service controller for EMR on EKS provides declarative way to run spark jobs on EKS clusters. EMR on EKS manages the lifecycle of these jobs and it uses highly optimized EMR runtime 3.5 times faster than open-source Spark when you run these jobs. For more information about EMR on EKS, please read our documentation We welcome community contributions and pull requests. See our contribution
+> The ACK service controller
 
 ### README headings
 
@@ -33,6 +35,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Overview
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> The ACK service controller
 
 ## GitHub language statistics
 
@@ -67,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 14
 - Last updated: 2026-11-10T22:45:25Z
-- Last pushed: 2026-11-10T21:45:44Z
+- Last pushed: 2026-12-11T00:12:59Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-solutions/aws-waf-security-automations/blob/main/README.md)
 - README blob SHA: 13db3167ac7980f189b702e8cc59bb5542d01f7c
+- README bytes captured: 12737
+- README truncated at capture limit: False
 - Repository ID: 68951589
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:04:03+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T05:33:39+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> **Important: Security Automations for AWS WAF will retire in December 2026. Deployments (via CloudFormation or GitHub) will remain operational, but customers will assume responsibility for maintenance and API-related updates post-retirement. Customers can explore using native AWS WAF capabilities including AWS Managed Rules, native rate-based rules, and the AWS WAF Console for intuitive configuration and management. These native capabilities provide superior functionality, better performance, real-time updates, and enhanced security features compared to the solution.** **Customers running solution versions prior to v3.0.0 (which deployed AWS WAF Classic) should first migrate to AWS WAF v2 using the AWS WAF migration documentation. Customers on
+> **Important: Security Automations for *Security Automations for AWS AWS Command Line Interface
 
 ### README headings
 
@@ -46,6 +49,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - File structure
 - Data Collection
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> **Important: Security Automations for
+
+### Architecture and design: Architecture diagram
+
+> *Security Automations for AWS
+
+### Technology and requirements: Prerequisites for customization
+
+> AWS Command Line Interface
 
 ## GitHub language statistics
 
@@ -78,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 928
-- Forks at capture: 376
-- Last updated: 2026-11-19T20:09:21Z
-- Last pushed: 2026-10-28T15:24:19Z
+- Stars at capture: 930
+- Forks at capture: 377
+- Last updated: 2026-12-10T12:37:02Z
+- Last pushed: 2026-12-10T18:15:58Z
 - Topics: Not supplied
 
 ## Required manual review

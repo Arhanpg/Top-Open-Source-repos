@@ -4,10 +4,10 @@
 - GitHub account: [https://github.com/aws](https://github.com/aws)
 - Mapping status: verified
 - Repository: [aws/amazon-vpc-resource-controller-k8s](https://github.com/aws/amazon-vpc-resource-controller-k8s)
-- Default branch: master
-- README: [Open upstream README](https://github.com/aws/amazon-vpc-resource-controller-k8s/blob/master/README.md)
-- README blob SHA: 58cf36d2395ea72df310061e2690e6c0f03254f3
-- README bytes captured: 5415
+- Default branch: main
+- README: [Open upstream README](https://github.com/aws/amazon-vpc-resource-controller-k8s/blob/main/README.md)
+- README blob SHA: a2d10c616cb8c6f9b27e88a73c71f629dd0b1696
+- README bytes captured: 5364
 - README truncated at capture limit: False
 - Repository ID: 300085572
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:00:28+00:00
+- Captured: 2026-12-14T07:49:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,9 +81,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 106
-- Forks at capture: 72
+- Forks at capture: 74
 - Last updated: 2026-11-06T18:46:27Z
-- Last pushed: 2026-12-02T20:01:59Z
+- Last pushed: 2026-12-09T18:36:04Z
 - Topics: Not supplied
 
 ## Required manual review
@@ -93,7 +93,7 @@ Interpret the README's purpose and capabilities; confirm framework/library claim
 ## Upstream links
 
 - [Repository](https://github.com/aws/amazon-vpc-resource-controller-k8s)
-- [README](https://github.com/aws/amazon-vpc-resource-controller-k8s/blob/master/README.md)
+- [README](https://github.com/aws/amazon-vpc-resource-controller-k8s/blob/main/README.md)
 - [Issues](https://github.com/aws/amazon-vpc-resource-controller-k8s/issues)
 - [Releases](https://github.com/aws/amazon-vpc-resource-controller-k8s/releases)
 

@@ -6,8 +6,8 @@
 - Repository: [Tencent/tdesign-vue-next](https://github.com/Tencent/tdesign-vue-next)
 - Default branch: develop
 - README: [Open upstream README](https://github.com/Tencent/tdesign-vue-next/blob/develop/README.md)
-- README blob SHA: f8924c0ce882f245b453f5c19a9712fa101093f4
-- README bytes captured: 6019
+- README blob SHA: 6fe00021057836c187e027a43f481f98050f35e8
+- README bytes captured: 10421
 - README truncated at capture limit: False
 - Repository ID: 438886855
 - Evidence state: evidence captured; manual review pending
@@ -23,23 +23,30 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:37:20+00:00
+- Captured: 2026-12-14T07:48:43+00:00
 
 ### Short excerpt (up to 300 words)
 
-> English | 简体中文 TDesign Desktop application interaction High npm i tdesign-vue-next TDesign also provides component
+> English | 简体中文 This The workspace separates component
 
 ### README headings
 
-- 🎉 Features
-- 📦 Installation
-- 🔨 Usage
-- Quick Start
-- Browser Support
-- TDesign component libraries
+- Packages
+- Built for Vue 3
+- Quick start
+- Desktop
+- Mobile and Chat
+- Mobile UI
+- AI chat UI, with its desktop component peer dependency
+- Nuxt and automatic imports
+- Repository architecture
+- Local development
+- Initialize the shared styles, logic, and documentation submodule
+- Start the desktop documentation site
+- TDesign ecosystem
 - Contributing
 - Contributors
-- Feedback
+- Feedback and community
 - License
 
 ## README section evidence excerpts
@@ -48,19 +55,11 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Project overview: Introduction
 
-> English | 简体中文 TDesign
+> English | 简体中文 This
 
-### Features and capabilities: 🎉 Features
+### Architecture and design: Repository architecture
 
-> Desktop application interaction High
-
-### Getting started and usage: 📦 Installation
-
-> npm i tdesign-vue-next
-
-### Architecture and design: TDesign component libraries
-
-> TDesign also provides component
+> The workspace separates component
 
 ## GitHub language statistics
 
@@ -68,11 +67,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 5,374,470 |
-| Vue | 1,519,061 |
-| JavaScript | 96,073 |
+| TypeScript | 6,745,061 |
+| Vue | 2,066,824 |
+| JavaScript | 691,264 |
 | CSS | 38,944 |
-| HTML | 2,016 |
+| Less | 11,389 |
+| HTML | 3,850 |
 | Go Template | 557 |
 | Shell | 287 |
 | Smarty | 95 |
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 2210
-- Forks at capture: 657
-- Last updated: 2026-11-27T04:26:39Z
-- Last pushed: 2026-12-03T14:45:55Z
+- Stars at capture: 2215
+- Forks at capture: 658
+- Last updated: 2026-12-11T17:40:00Z
+- Last pushed: 2026-12-11T06:10:31Z
 - Topics: less, pc, tdesign, typescript, vue, vue3
 
 ## Required manual review

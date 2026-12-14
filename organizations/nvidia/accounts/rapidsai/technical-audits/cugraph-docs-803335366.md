@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:26:43+00:00
+- Generated: 2026-12-14T09:36:32+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Python project manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, docs/cugraph-docs/Makefile
 - Sampled source files: build.sh, ci/build_docs.sh, ci/check_style.sh, ci/release/update-version.sh
 - Git tree state: captured
-- Evidence fingerprint: 3990adf4ba0eb05d6f3908861c22b41e763d80aed4b3c8af121b03f228ba2c45
+- Evidence fingerprint: 7ab0924b0ef12b2fb23096037ced6a734c2c4ae290e7fabe26b6d6162ca0d65f
 
 ## Unverified / unknown
 

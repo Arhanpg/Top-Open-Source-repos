@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:03:32+00:00'
-evidence_fingerprint: f917d0883d7f2d8e357e165b9c72229f15892051f7e14f30ebe0313275081494
+generated_at: '2026-12-14T09:13:16+00:00'
+evidence_fingerprint: 2222492db1e05bb27d905902cbd65af674392c2efc9f580d63d400235b2dbcdb
 repository_metadata:
   company: Amazon
   account: cdklabs
@@ -28,7 +28,7 @@ repository_metadata:
   - src/notice.ts
   repository_tree:
     status: captured
-    sha: c9df303b861eb020eff15bf846ccbb549736c2dc
+    sha: 1a231c16da2265ae1cdc6bd70f0457ce758c84db
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -38,7 +38,8 @@ analysis:
   why_used: Static website for the distribution of notices to AWS CDK users.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
     frameworks_and_libraries: []
     dependencies:
     - '@stylistic/eslint-plugin'
@@ -84,13 +85,14 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 527cdc93b3d1f64a938801bbbfc81e6c0fef261f
+  blob_sha: b6609e760cb64877556273f07b913ed3a8772eb7
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 34275
 - type: Git tree
   status: captured
-  sha: c9df303b861eb020eff15bf846ccbb549736c2dc
+  sha: 1a231c16da2265ae1cdc6bd70f0457ce758c84db
   truncated: false
 - type: source_file
   path: src/action-role.ts

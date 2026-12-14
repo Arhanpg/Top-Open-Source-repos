@@ -6,7 +6,7 @@
 - Repository: [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/aidlc-workflows/blob/main/README.md)
-- README blob SHA: e307901090f08e7bbfa6413979e3caa0b71245ae
+- README blob SHA: e065f02061306f7ae01d309614182d04efa3e0a4
 - README bytes captured: 11253
 - README truncated at capture limit: False
 - Repository ID: 1096054771
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:12:47+00:00
+- Captured: 2026-12-14T06:40:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,7 +59,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 49,069,623 |
+| TypeScript | 49,964,213 |
 | PowerShell | 41,686 |
 | Shell | 22,128 |
 | Python | 7,797 |
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 6427
-- Forks at capture: 1156
-- Last updated: 2026-12-06T05:39:30Z
-- Last pushed: 2026-12-06T08:49:05Z
+- Stars at capture: 6532
+- Forks at capture: 1192
+- Last updated: 2026-12-13T12:42:43Z
+- Last pushed: 2026-12-13T13:10:23Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:13:40+00:00'
-evidence_fingerprint: 10f3419718b73f52abdd4c664228081f348996eab2d685ece93ca76c11f28aff
+generated_at: '2026-12-14T09:23:25+00:00'
+evidence_fingerprint: b031084594f87eaed36261109ad320aae53c46bd5ded75535350c84f14398bb4
 repository_metadata:
   company: NVIDIA
   account: triton-inference-server
@@ -21,7 +21,7 @@ repository_metadata:
   stars: 8
   readme_url: https://github.com/triton-inference-server/TensorRT-LLM/blob/main/README.md
   readme_path: README.md
-  readme_sha: 1d3f956812c07ad28516353730cb975a45a3b250
+  readme_sha: fac94ba1fb1b2f390f89a4d114d88cff80a8d324
   manifest_paths:
   - pyproject.toml
   - requirements.txt
@@ -36,7 +36,7 @@ repository_metadata:
   - agent-flow/agent_flow/workflows/perf_analyze/cli.py
   repository_tree:
     status: captured
-    sha: 03ca4c165fdd984bec37c18a50ad4ac2c93db4a3
+    sha: 08ce8241c5b90112ca757db7bc8c26dd502ee578
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -46,7 +46,19 @@ analysis:
     components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - C++
+    - Cuda
+    - C
+    - Groovy
+    - CMake
+    - Shell
+    - Jinja
+    - Makefile
+    - JavaScript
+    - Standard ML
+    - Linker Script
     frameworks_and_libraries: []
     dependencies:
     - PyNvVideoCodec
@@ -170,7 +182,7 @@ evidence_sources:
 - type: README
   url: https://github.com/triton-inference-server/TensorRT-LLM/blob/main/README.md
   path: README.md
-  blob_sha: 1d3f956812c07ad28516353730cb975a45a3b250
+  blob_sha: fac94ba1fb1b2f390f89a4d114d88cff80a8d324
   retrieved: true
 - type: manifest
   path: pyproject.toml
@@ -194,13 +206,25 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: cpp/CMakeLists.txt
-  blob_sha: a17e7bec16dd946ab85703de6bdacde01c93611c
+  blob_sha: e4eaf62071b2580cb08ecc2b95e126e2cf8786c4
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 203354981
+    C++: 28574411
+    Cuda: 14555243
+    C: 5916786
+    Groovy: 902821
+    CMake: 443530
+    Shell: 394500
+    Jinja: 63215
+    Makefile: 36079
+    JavaScript: 12173
+    Standard ML: 11101
+    Linker Script: 907
 - type: Git tree
   status: captured
-  sha: 03ca4c165fdd984bec37c18a50ad4ac2c93db4a3
+  sha: 08ce8241c5b90112ca757db7bc8c26dd502ee578
   truncated: false
 - type: source_file
   path: scripts/attribution/sbom/src/trtllm_sbom/cli.py

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-controllers-k8s/dsql-controller/blob/main/README.md)
 - README blob SHA: f0fd37deb97a137fcba5c7c0bc104e598568d3d1
+- README bytes captured: 823
+- README truncated at capture limit: False
 - Repository ID: 1162820572
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,17 +23,25 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:29:46+00:00
+- Captured: 2026-12-14T07:57:31+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for Amazon Aurora DSQL. Please [log issues][ack-issues] and feedback on the main AWS Controllers for Kubernetes Github project. We welcome community contributions and pull requests. See our contribution guide for more information on how to report issues, set up a development environment, and submit code. We adhere to the [Amazon Open Source Code of Conduct][coc]. You can also learn more about our Governance structure. This project is licensed under the Apache-2.0 License.
+> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for Amazon Aurora DSQL. Please [log issues][ack-issues] and feedback on the
 
 ### README headings
 
 - ACK service controller for Amazon Aurora DSQL
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: ACK service controller for Amazon Aurora DSQL
+
+> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for Amazon Aurora DSQL. Please [log issues][ack-issues] and feedback on the
 
 ## GitHub language statistics
 
@@ -66,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 5
 - Last updated: 2026-11-10T22:43:27Z
-- Last pushed: 2026-11-10T21:43:34Z
+- Last pushed: 2026-12-11T00:11:11Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [SAP/abap-open-source-namespaces](https://github.com/SAP/abap-open-source-namespaces)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/abap-open-source-namespaces/blob/main/README.md)
-- README blob SHA: 05eb1222acfd42335ce793f363f1b08a148de15b
-- README bytes captured: 7211
+- README blob SHA: 63e902fb21c417c1162acf7403b5d268068f93f4
+- README bytes captured: 7357
 - README truncated at capture limit: False
 - Repository ID: 834063632
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:22:20+00:00
+- Captured: 2026-12-14T05:39:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 31
 - Forks at capture: 6
 - Last updated: 2026-11-04T10:42:20Z
-- Last pushed: 2026-12-04T16:54:09Z
+- Last pushed: 2026-12-07T08:12:01Z
 - Topics: abap, namespace
 
 ## Required manual review

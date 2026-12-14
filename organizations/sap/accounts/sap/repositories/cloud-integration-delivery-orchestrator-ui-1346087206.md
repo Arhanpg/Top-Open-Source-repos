@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T07:04:27+00:00
+- Captured: 2026-12-14T07:48:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 2
 - Last updated: 2026-10-29T15:06:38Z
-- Last pushed: 2026-11-10T12:17:24Z
+- Last pushed: 2026-12-12T14:01:30Z
 - Topics: btp, cloud-integration, frontend, naive-ui, sap-cloud-integration, typescript, vite, vue, vue3
 
 ## Required manual review

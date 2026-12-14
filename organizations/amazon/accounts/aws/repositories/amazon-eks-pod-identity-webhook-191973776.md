@@ -7,6 +7,8 @@
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws/amazon-eks-pod-identity-webhook/blob/master/README.md)
 - README blob SHA: bc3306dc2b221e31c8b635f591723f418ab6f560
+- README bytes captured: 14050
+- README truncated at capture limit: False
 - Repository ID: 191973776
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:25:44+00:00
+- Captured: 2026-12-14T07:06:04+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This webhook is for mutating pods that will require AWS IAM access. After version v0.3.0, `--in-cluster=true` no longer works and is deprecated. Please use `--in-cluster=false` and manage the cluster certificate with cert-manager or some other external certificate provisioning system. This is because certificates using the `legacy-unknown` signer are no longer signed when using the v1 certificates API. 1. [Create an OIDC provider][1] in IAM for your cluster. You can find the OIDC discovery endpoint by describing your EKS cluster. aws eks describe-cluster --name $CLUSTER_NAME --query cluster.identity.oidc And enter "sts.amazonaws.com" as the client-id 2. Create an IAM role for your pods
+> To ensure workloads are
 
 ### README headings
 
@@ -47,6 +49,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Notes
 - Code of Conduct
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage with Windows container workloads
+
+> To ensure workloads are
 
 ## GitHub language statistics
 
@@ -76,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 692
-- Forks at capture: 206
-- Last updated: 2026-11-23T07:28:37Z
-- Last pushed: 2026-11-11T05:11:43Z
+- Stars at capture: 693
+- Forks at capture: 207
+- Last updated: 2026-12-12T07:58:49Z
+- Last pushed: 2026-12-10T17:39:08Z
 - Topics: Not supplied
 
 ## Required manual review

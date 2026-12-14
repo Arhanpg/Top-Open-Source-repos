@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:18:27+00:00
+- Generated: 2026-12-14T09:28:12+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: HTML, Gnuplot, Ruby, SCSS
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Bundler manifest
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: Gemfile
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 69346ef4b67e58ab484bd63a4cd97664ac6e1cdc01b193af94772eb303b453fd
+- Evidence fingerprint: e5efc11aed80d76b7d303550cb53bad437dd1b8ec92924af3c4af3e94e762f47
 
 ## Unverified / unknown
 

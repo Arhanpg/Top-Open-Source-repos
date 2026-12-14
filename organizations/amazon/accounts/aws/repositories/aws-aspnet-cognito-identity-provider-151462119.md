@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T09:13:52+00:00
+- Captured: 2026-12-14T08:41:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 243,158 |
+| C# | 243,191 |
 
 ## Build and dependency manifest paths
 
@@ -79,8 +79,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 227
 - Forks at capture: 85
-- Last updated: 2026-10-21T17:05:54Z
-- Last pushed: 2026-10-21T17:06:39Z
+- Last updated: 2026-12-12T17:13:33Z
+- Last pushed: 2026-12-11T23:08:45Z
 - Topics: asp-net-core, asp-net-identity, cognito, cognito-identity, cognito-user-pool
 
 ## Required manual review

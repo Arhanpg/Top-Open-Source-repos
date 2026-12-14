@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:00:10+00:00
+- Captured: 2026-12-14T07:20:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,9 +88,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 3,174,354 |
-| HTML | 1,403,280 |
-| CSS | 158,304 |
+| JavaScript | 3,211,494 |
+| HTML | 1,447,685 |
+| CSS | 160,483 |
 | PowerShell | 2,261 |
 
 ## Build and dependency manifest paths
@@ -108,10 +108,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 20
+- Stars at capture: 21
 - Forks at capture: 12
-- Last updated: 2026-12-03T09:05:57Z
-- Last pushed: 2026-12-04T20:46:19Z
+- Last updated: 2026-12-09T12:29:58Z
+- Last pushed: 2026-12-12T03:55:51Z
 - Topics: azurelocal, sovereign-ai
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-adlytics-ai](https://github.com/aws-samples/sample-adlytics-ai)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-adlytics-ai/blob/main/README.md)
-- README blob SHA: 820e39cf2a9bc28e4d2c7108bf7ab955a56d0b71
-- README bytes captured: 63800
+- README blob SHA: 80b1dd5b18bf75c0988202d3e420f18b5419729e
+- README bytes captured: 65152
 - README truncated at capture limit: False
 - Repository ID: 1419742158
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:25:50+00:00
+- Captured: 2026-12-14T06:08:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,10 +86,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 25,060,631 |
-| TypeScript | 4,684,295 |
-| JavaScript | 152,259 |
-| CSS | 142,697 |
+| Python | 25,550,755 |
+| TypeScript | 4,762,292 |
+| JavaScript | 155,083 |
+| CSS | 144,534 |
 | Shell | 109,063 |
 | Makefile | 64,242 |
 | Dockerfile | 1,979 |
@@ -117,7 +117,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 1
 - Last updated: 2026-11-24T11:12:15Z
-- Last pushed: 2026-12-03T23:37:36Z
+- Last pushed: 2026-12-10T16:16:28Z
 - Topics: Not supplied
 
 ## Required manual review

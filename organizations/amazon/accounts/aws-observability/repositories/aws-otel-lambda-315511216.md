@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:25:57+00:00
+- Captured: 2026-12-14T06:07:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,12 +56,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 72,517 |
+| HCL | 72,491 |
 | Java | 16,399 |
-| Shell | 10,263 |
+| Shell | 10,375 |
 | Python | 8,014 |
 | Go | 4,180 |
-| TypeScript | 2,559 |
+| TypeScript | 2,489 |
 | C# | 1,793 |
 | JavaScript | 1,223 |
 | Makefile | 667 |
@@ -72,8 +72,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - java/build.gradle.kts (capture: captured)
-- nodejs/wrapper-adot/package.json (capture: captured) — dependency clues: @opentelemetry/api, @opentelemetry/core, @opentelemetry/id-generator-aws-xray, @opentelemetry/propagator-aws-xray, @opentelemetry/propagator-b3, @opentelemetry/sdk-trace-base, @opentelemetry/sdk-trace-node, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, eslint, eslint-plugin-header, eslint-plugin-import, gts, rimraf, typescript
-- adot/collector/lambdacomponents/go.mod (capture: captured) — dependency clues: cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp, github.com/Microsoft/go-winio, github.com/alecthomas/units, github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/v4a, github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs, github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+- nodejs/wrapper-adot/package.json (capture: captured) — dependency clues: @opentelemetry/api, @opentelemetry/core, @opentelemetry/propagator-aws-xray, @opentelemetry/propagator-b3, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, eslint, eslint-plugin-header, eslint-plugin-import, gts, rimraf, typescript
+- adot/collector/lambdacomponents/go.mod (capture: captured) — dependency clues: cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/Microsoft/go-winio, github.com/alecthomas/units, github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/v4a, github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs, github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding, github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
 - adot/collector/lambdacomponents/Makefile (capture: captured)
 - adot/utils/soak/Dockerfile (capture: captured)
 - python/sample-apps/function/requirements.txt (capture: captured) — dependency clues: boto3, requests
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 178
+- Stars at capture: 177
 - Forks at capture: 70
-- Last updated: 2026-09-25T22:21:17Z
-- Last pushed: 2026-12-01T18:37:29Z
+- Last updated: 2026-12-13T03:00:14Z
+- Last pushed: 2026-12-10T23:17:35Z
 - Topics: awslambda, observability, opensource, opentelemetry, opentelemetry-api
 
 ## Required manual review

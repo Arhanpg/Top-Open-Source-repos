@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-14T09:25:47+00:00'
+evidence_fingerprint: 605f1ebb872d2f45c8ceaa16aeaea4aa7fcf1df34e465b6e64d4c4ba186fcdc1
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/logstash-output-cloudwatchlogs
+  repository_id: 38274359
+  url: https://github.com/amazon-archives/logstash-output-cloudwatchlogs
+  description: 'A logstash plugin that allows to send logs to AWS CloudWatch Logs service. '
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-03-28T21:38:16Z'
+  stars: 35
+  readme_url: https://github.com/amazon-archives/logstash-output-cloudwatchlogs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e178c4e9cb0e94cd736e2537e88924d97cbd9853
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - lib/logstash/outputs/cloudwatchlogs.rb
+  - spec/outputs/cloudwatchlogs_spec.rb
+  repository_tree:
+    status: captured
+    sha: bc0e5aac709b5aea837e0e35d3a8b9c6194dc878
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A logstash plugin that allows to send logs to AWS CloudWatch Logs service.
+  why_used: A logstash plugin that allows to send logs to AWS CloudWatch Logs service.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/logstash/outputs/cloudwatchlogs.rb,
+    spec/outputs/cloudwatchlogs_spec.rb'
+  setup_and_usage:
+  - 'Usage: Below sample configuration reads 2 log4j logs and sends them to 2 log streams respectively.'
+  - 'Usage: path => "/path/to/app1.log"'
+  - 'Usage: start_position => beginning'
+  - 'Usage: path => "/path/to/app2.log"'
+  - 'Usage: start_position => beginning'
+  - 'Usage: pattern => "^%{MONTHDAY} %{MONTH} %{YEAR} %{TIME}"'
+  - 'Usage: match => { "message" => "(? %{MONTHDAY} %{MONTH} %{YEAR} %{TIME})" }'
+  - 'Usage: match => [ "timestamp", "dd MMM yyyy HH:mm:ss,SSS" ]'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/logstash-output-cloudwatchlogs/blob/master/README.md
+  path: README.md
+  blob_sha: e178c4e9cb0e94cd736e2537e88924d97cbd9853
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 851fabc21ddb79ce596b796c7ded25b2aa36edc6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 39104
+- type: Git tree
+  status: captured
+  sha: bc0e5aac709b5aea837e0e35d3a8b9c6194dc878
+  truncated: false
+- type: source_file
+  path: lib/logstash/outputs/cloudwatchlogs.rb
+  blob_sha: cb51d138f3ee02698c5163787aaade3680b50178
+  retrieved: true
+- type: source_file
+  path: spec/outputs/cloudwatchlogs_spec.rb
+  blob_sha: f650f658f4b3cfcbd27059a3f4c30c1040baa178
+  retrieved: true

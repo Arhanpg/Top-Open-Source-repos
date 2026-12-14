@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T15:51:13+00:00
+- Generated: 2026-12-14T09:34:21+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: pyproject.toml, sandboxd/go.mod, docs/site/package.json, examples/biomni_research_agent/Dockerfile, examples/biomni_research_agent/pyproject.toml, examples/openhands_swe_agent/Dockerfile
 - Sampled source files: src/agentcore_rl_toolkit/app.py, src/agentcore_rl_toolkit/rollout_gateway/server.py, src/agentcore_rl_toolkit/runtime/app.py, sandboxd/main.go
 - Git tree state: captured
-- Evidence fingerprint: 8cbff445309162736ec839fc312896c05d09036ffa13dabed783e7c8e4262d80
+- Evidence fingerprint: 6101065c5996b950845b788cba71286e727dc2a89302096d800a9a171823ab55
 
 ## Unverified / unknown
 

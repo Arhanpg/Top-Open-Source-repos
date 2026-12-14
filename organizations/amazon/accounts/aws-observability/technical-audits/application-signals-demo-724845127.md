@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:02:37+00:00
+- Generated: 2026-12-14T09:12:21+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript, Java, Python, Shell, JavaScript, HTML, HCL, C#, Less, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: assertj-core, axios, axios-retry, chaos-monkey-spring-boot, docker-maven-plugin, dotenv, express, git-commit-id-plugin, ip, mongoose, pino, pino-http, spring-boot-maven-plugin, spring-boot-starter-parent, spring-cloud-dependencies, spring-petclinic-microservices
 - Build/package tools: Docker build configuration, npm-compatible manifest, Maven project manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml, docker/Dockerfile, otel-collector/Dockerfile, pet-nutrition-service/Dockerfile, pet-nutrition-service/package.json, pet_clinic_billing_service/Dockerfile
 - Sampled source files: cdk/ecs/lib/app.ts, lambda-petclinic/cdk/src/lambda-version-handler/index.js, spring-petclinic-api-gateway/src/main/resources/static/scripts/app.js, ai-validator/libs/main.py
 - Git tree state: captured
-- Evidence fingerprint: ef9a3c1a4f137e84efad6bda74a7f58d9bb7c36a7083e8a2fee5324d31711430
+- Evidence fingerprint: 8b26b74f31878311ec550f8a3985bb5402b67b7a884c9f739499420b5e6080a7
 
 ## Unverified / unknown
 

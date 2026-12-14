@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:37:44+00:00
+- Captured: 2026-12-14T05:11:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,8 +60,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 5,362,992 |
-| Kotlin | 4,869,007 |
+| Java | 5,363,682 |
+| Kotlin | 4,892,999 |
 | Shell | 35,739 |
 | Python | 32,729 |
 | Ruby | 2,341 |
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 287
 - Forks at capture: 134
 - Last updated: 2026-11-09T08:13:21Z
-- Last pushed: 2026-12-04T18:23:07Z
+- Last pushed: 2026-12-11T15:06:04Z
 - Topics: amplify, android, aws, aws-amplify
 
 ## Required manual review

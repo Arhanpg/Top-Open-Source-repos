@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-13T15:27:51+00:00
+Updated: 2026-12-14T09:37:31+00:00
 
 ## Status counts
 
-- evidence_only: 194
+- evidence_only: 197
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -204,5 +204,8 @@ Updated: 2026-12-13T15:27:51+00:00
 | aws-java-developer-guide-v2-95247180 | evidence_only | [aws-java-developer-guide-v2-95247180.md](aws-java-developer-guide-v2-95247180.md) | [aws-java-developer-guide-v2-95247180.yaml](aws-java-developer-guide-v2-95247180.yaml) |
 | aws-javascript-developer-guide-v2-121558715 | evidence_only | [aws-javascript-developer-guide-v2-121558715.md](aws-javascript-developer-guide-v2-121558715.md) | [aws-javascript-developer-guide-v2-121558715.yaml](aws-javascript-developer-guide-v2-121558715.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
+| aws-kinesis-video-webrtc-documentation-232675046 | evidence_only | [aws-kinesis-video-webrtc-documentation-232675046.md](aws-kinesis-video-webrtc-documentation-232675046.md) | [aws-kinesis-video-webrtc-documentation-232675046.yaml](aws-kinesis-video-webrtc-documentation-232675046.yaml) |
+| aws-kms-developer-guide-110870155 | evidence_only | [aws-kms-developer-guide-110870155.md](aws-kms-developer-guide-110870155.md) | [aws-kms-developer-guide-110870155.yaml](aws-kms-developer-guide-110870155.yaml) |
+| aws-lambda-developer-guide-113922675 | evidence_only | [aws-lambda-developer-guide-113922675.md](aws-lambda-developer-guide-113922675.md) | [aws-lambda-developer-guide-113922675.yaml](aws-lambda-developer-guide-113922675.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

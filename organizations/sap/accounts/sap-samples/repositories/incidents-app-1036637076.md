@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T01:19:05+00:00
+- Captured: 2026-12-14T07:31:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @cap-js/cds-test, @cap-js/cds-types, @cap-js/hana, @cap-js/sqlite, @sap/cds, @sap/cds-dk, @sap/xssec, express
+- package.json (capture: captured) — dependency clues: @cap-js/cds-test, @cap-js/cds-types, @cap-js/hana, @cap-js/sqlite, @sap/cds, @sap/xssec, express
 - .devcontainer/Dockerfile (capture: captured)
 - app/incidents/package.json (capture: captured) — dependency clues: @sap/ux-ui5-tooling, @ui5/cli, ui5-task-zipper
 
@@ -72,9 +72,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Unknown
 - Stars at capture: 5
-- Forks at capture: 5
+- Forks at capture: 4
 - Last updated: 2026-10-12T04:36:10Z
-- Last pushed: 2026-06-18T10:33:23Z
+- Last pushed: 2026-12-07T10:41:18Z
 - Topics: Not supplied
 
 ## Required manual review

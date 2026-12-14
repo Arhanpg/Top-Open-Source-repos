@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:19:40+00:00
+- Generated: 2026-12-14T09:29:25+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: C#, HTML, Rich Text Format, CSS, JavaScript, TypeScript, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @angular-devkit/build-angular, @angular/animations, @angular/cli, @angular/common, @angular/compiler, @angular/compiler-cli, @angular/core, @angular/forms, @angular/platform-browser, @angular/platform-browser-dynamic, @angular/router, @types/jasmine, jasmine-core, jest-editor-support, karma, karma-chrome-launcher, karma-coverage, karma-jasmine, karma-jasmine-html-reporter, run-script-os, rxjs, tslib, typescript, zone.js
 - Build/package tools: Docker build configuration, npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: samples/ngIdentity/ngidentity.client/package.json, tutorials/scalable-razor-apps/end/Dockerfile, tutorials/scalable-razor-apps/start/Dockerfile, tutorials/signalr-typescript-webpack/samples_snapshot/6.x/package.json, tutorials/signalr-typescript-webpack/samples_snapshot/7.x/package.json, tutorials/signalr-typescript-webpack/samples_snapshot/8.x/package.json
 - Sampled source files: tutorials/signalr-typescript-webpack/samples/6.x/SignalRWebpack/src/index.ts, tutorials/signalr-typescript-webpack/samples/7.x/SignalRWebpack/src/index.ts, tutorials/signalr-typescript-webpack/samples/8.x/SignalRWebpack/src/index.ts, fundamentals/configuration/3.x/ConfigSample/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
 - Git tree state: captured
-- Evidence fingerprint: 1d28c1f44d48f8599feecef3d894b780fadfb14b3f6a9e5a76552791c42ce136
+- Evidence fingerprint: 6e1e86f4b9a1969bd9f1bd80a27dd3cf6ab12688783ed4e3bd84bcd702b0847e
 
 ## Unverified / unknown
 

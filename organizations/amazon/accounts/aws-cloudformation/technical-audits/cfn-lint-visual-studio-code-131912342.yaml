@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:09:55+00:00'
-evidence_fingerprint: ffad891eea34f6266aa95ac02d0fa34cd921f444231709aa48542b0205db5a12
+generated_at: '2026-12-14T09:19:39+00:00'
+evidence_fingerprint: 47e54f517900f206c726c1fcafc9dd6f75e8482c38da1879ba62d143e4be166d
 repository_metadata:
   company: Amazon
   account: aws-cloudformation
@@ -46,7 +46,9 @@ analysis:
     evidence:
     - README.md#Features
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - TypeScript
     frameworks_and_libraries: []
     dependencies:
     - '@types/lodash'
@@ -106,7 +108,9 @@ evidence_sources:
   blob_sha: c3e9ed52f8627ad90236f67db3d6db321ca08464
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 51814
+    TypeScript: 34787
 - type: Git tree
   status: captured
   sha: 2542975efd40ac6379ba8675e0d5fd38ee834f02

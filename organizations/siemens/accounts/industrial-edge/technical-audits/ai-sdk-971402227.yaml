@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:07:59+00:00'
-evidence_fingerprint: be8a8e3c135dbedec48fda1beabc79f43dfc897cbcbac4ac0d7f7e504a0136ee
+generated_at: '2026-12-14T09:17:43+00:00'
+evidence_fingerprint: 8a6dd0cea0d991fe3ef840c57c40960fce20f9ae6b7516fd2cd2330926f80194
 repository_metadata:
   company: Siemens
   account: industrial-edge
@@ -64,7 +64,9 @@ analysis:
     evidence:
     - README.md#Key Features
   technology_stack:
-    languages: []
+    languages:
+    - HTML
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -96,7 +98,9 @@ evidence_sources:
   blob_sha: 387f5da50a7b306332cd55edbdf733ed99cfe810
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    HTML: 28482378
+    Dockerfile: 7748
 - type: Git tree
   status: captured
   sha: 63decdcb3054834276d0483a7b3f6bb809ac150f

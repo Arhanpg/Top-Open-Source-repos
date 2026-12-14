@@ -6,8 +6,8 @@
 - Repository: [aws-actions/aws-secretsmanager-get-secrets](https://github.com/aws-actions/aws-secretsmanager-get-secrets)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-actions/aws-secretsmanager-get-secrets/blob/main/README.md)
-- README blob SHA: fc3144ec3872345e4d87fc3f0b35d2b76cc6973e
-- README bytes captured: 12349
+- README blob SHA: 7d6fb4ec9662f9147ed12ce95560cd3d973fbce5
+- README bytes captured: 12384
 - README truncated at capture limit: False
 - Repository ID: 541792993
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:53:45+00:00
+- Captured: 2026-12-14T06:28:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,8 +62,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 90,714 |
-| JavaScript | 1,188 |
+| TypeScript | 92,664 |
+| JavaScript | 4,486 |
 
 ## Build and dependency manifest paths
 
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 196
+- Stars at capture: 195
 - Forks at capture: 65
-- Last updated: 2026-11-24T02:49:54Z
-- Last pushed: 2026-11-30T04:29:37Z
+- Last updated: 2026-12-13T02:53:20Z
+- Last pushed: 2026-12-10T20:36:09Z
 - Topics: aws, aws-secrets-manager, github-actions, secret, secret-management
 
 ## Required manual review

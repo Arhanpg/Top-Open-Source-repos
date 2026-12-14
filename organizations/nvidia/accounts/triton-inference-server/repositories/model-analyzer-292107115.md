@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:14:59+00:00
+- Captured: 2026-12-14T06:18:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,8 +87,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 531
 - Forks at capture: 92
-- Last updated: 2026-11-19T21:57:59Z
-- Last pushed: 2026-12-04T23:30:22Z
+- Last updated: 2026-12-11T17:56:55Z
+- Last pushed: 2026-12-11T18:27:52Z
 - Topics: deep-learning, gpu, inference, performance-analysis
 
 ## Required manual review

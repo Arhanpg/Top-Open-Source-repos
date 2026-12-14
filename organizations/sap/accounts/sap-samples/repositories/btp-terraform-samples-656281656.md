@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:10:23+00:00
+- Captured: 2026-12-14T06:12:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,8 +55,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 943,673 |
-| Python | 15,648 |
+| HCL | 946,403 |
+| Python | 17,314 |
 | HTML | 840 |
 | Shell | 223 |
 
@@ -76,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 70
-- Forks at capture: 36
+- Forks at capture: 35
 - Last updated: 2026-11-18T05:42:30Z
-- Last pushed: 2026-12-04T11:21:43Z
+- Last pushed: 2026-12-08T14:53:21Z
 - Topics: sample, sample-code, sap-btp, terraform
 
 ## Required manual review

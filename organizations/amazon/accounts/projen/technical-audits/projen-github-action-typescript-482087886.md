@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:18:35+00:00
+- Generated: 2026-12-14T09:28:20+00:00
 
 ## Project purpose
 
@@ -29,7 +29,7 @@ Welcome to the home of projen-github-action-typescript!
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @types/fs-extra, @types/jest, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, constructs, eslint, eslint-import-resolver-typescript, eslint-plugin-import, fs-extra, glob, jest, jest-junit, jsii, jsii-diff, jsii-docgen, jsii-pacmak, jsii-rosetta, projen, standard-version, ts-jest, ts-node, typescript
 - Build/package tools: npm-compatible manifest
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/index.ts, src/github-action-metadata.ts, src/model/actions-metadata-model.ts, src/project.ts
 - Git tree state: captured
-- Evidence fingerprint: 9d24cfec9e84bd51027628ec3311d8e803426c2e6836b40acc499d3c03f3aaa5
+- Evidence fingerprint: 133c34a3c2fc28978f1b2663412e9f5aa4e6a544c88fc1d7043bcc8569d5691c
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:23:17+00:00
+- Generated: 2026-12-14T09:31:01+00:00
 
 ## Project purpose
 
@@ -63,7 +63,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, docs/Makefile, agent_runners/tau2-bench/Makefile, agent_runners/tau2-bench/pyproject.toml, agent_runners/tau2-bench/requirements.txt
 - Sampled source files: agent_runners/tau2-bench/src/tau2/cli.py, agent_runners/tau2-bench/src/tau2/environment/server.py, agent_runners/tau2-bench/fastapi_server/main.py, agent_runners/tau2-bench/src/tau2/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 27d5561af02848a334edb15cb46621d349ccf5868d465dc0f93afb45f6fac4bd
+- Evidence fingerprint: 9aeb11225e76a079baf374f93dab819de6eba0b4bee6181033bfafbf1d7ecc81
 
 ## Unverified / unknown
 

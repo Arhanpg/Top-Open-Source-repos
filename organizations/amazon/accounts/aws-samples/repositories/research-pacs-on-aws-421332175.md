@@ -6,8 +6,8 @@
 - Repository: [aws-samples/research-pacs-on-aws](https://github.com/aws-samples/research-pacs-on-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/research-pacs-on-aws/blob/main/README.md)
-- README blob SHA: da16f04f84e02fa5f52eb6937740262af0fc72f8
-- README bytes captured: 8500
+- README blob SHA: ef6aea8df483fe4da16f28b5e541e01ee3cf8f78
+- README bytes captured: 15792
 - README truncated at capture limit: False
 - Repository ID: 421332175
 - Evidence state: evidence captured; manual review pending
@@ -23,15 +23,17 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:26:09+00:00
+- Captured: 2026-12-14T05:23:39+00:00
 
 ### Short excerpt (up to 300 words)
 
-> End-to-end solution that can 1. Your clinical PACS
+> End-to-end solution that can 1. Your clinical PACS **Who is affected:** deployments
 
 ### README headings
 
 - Research PACS on AWS
+- Security notice for existing deployments
+- How to update an existing deployment
 - Challenge to solve
 - Solution presentation
 - Key features
@@ -40,6 +42,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Deploy the solution
 - Deploy all components on AWS
 - Other deployment patterns
+- Run the website unit tests
 - Further reading
 - Releases
 - License
@@ -56,21 +59,25 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > 1. Your clinical PACS
 
+### Limitations and security: Security notice for existing deployments
+
+> **Who is affected:** deployments
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 187,646 |
+| Python | 217,042 |
 | HTML | 24,232 |
-| Dockerfile | 3,107 |
+| Dockerfile | 2,527 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- requirements.txt (capture: captured) — dependency clues: Flask, Jinja2, MarkupSafe, PyYAML, Werkzeug, blinker, boto3, botocore, certifi, charset-normalizer, click, idna, importlib_metadata, itsdangerous, jmespath, numpy, psycopg2-binary, pydicom, python-dateutil, requests
+- requirements.txt (capture: captured) — dependency clues: Flask, Jinja2, MarkupSafe, PyJWT, PyYAML, Werkzeug, blinker, boto3, botocore, certifi, charset-normalizer, click, cryptography, idna, importlib_metadata, itsdangerous, jmespath, numpy, psycopg2-binary, pydicom
 - python/change-pooler/setup.py (capture: captured)
 - python/de-identifier/setup.py (capture: captured)
 - python/shared/setup.py (capture: captured)
@@ -89,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 34
 - Forks at capture: 7
 - Last updated: 2026-03-23T09:42:24Z
-- Last pushed: 2026-05-20T02:29:02Z
+- Last pushed: 2026-12-10T08:42:54Z
 - Topics: aws, cognito, ecs, fargate, medical-imaging, pacs, research
 
 ## Required manual review

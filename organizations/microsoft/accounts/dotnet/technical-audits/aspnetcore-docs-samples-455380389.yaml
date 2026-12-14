@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:19:40+00:00'
-evidence_fingerprint: 1d28c1f44d48f8599feecef3d894b780fadfb14b3f6a9e5a76552791c42ce136
+generated_at: '2026-12-14T09:29:25+00:00'
+evidence_fingerprint: 6e1e86f4b9a1969bd9f1bd80a27dd3cf6ab12688783ed4e3bd84bcd702b0847e
 repository_metadata:
   company: Microsoft
   account: dotnet
@@ -41,7 +41,14 @@ analysis:
   why_used: Stub
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - C#
+    - HTML
+    - Rich Text Format
+    - CSS
+    - JavaScript
+    - TypeScript
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - '@angular-devkit/build-angular'
@@ -115,7 +122,14 @@ evidence_sources:
   blob_sha: c79edc6427a3feeaed4c95b3aea26230460f50af
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C#: 1489297
+    HTML: 652414
+    Rich Text Format: 128142
+    CSS: 96263
+    JavaScript: 25404
+    TypeScript: 3129
+    Dockerfile: 1329
 - type: Git tree
   status: captured
   sha: 06540aed3ad3224cff0015916a7dec212323b383

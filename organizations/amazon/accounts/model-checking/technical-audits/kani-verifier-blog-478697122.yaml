@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:18:27+00:00'
-evidence_fingerprint: 69346ef4b67e58ab484bd63a4cd97664ac6e1cdc01b193af94772eb303b453fd
+generated_at: '2026-12-14T09:28:12+00:00'
+evidence_fingerprint: e5efc11aed80d76b7d303550cb53bad437dd1b8ec92924af3c4af3e94e762f47
 repository_metadata:
   company: Amazon
   account: model-checking
@@ -24,7 +24,7 @@ repository_metadata:
   source_files_inspected: []
   repository_tree:
     status: captured
-    sha: a665376be9c1aa61f54737c56501dcc4c393a7d9
+    sha: ac42a431cb2c4ebe7dac38544b4c3de5cc869084
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -32,7 +32,11 @@ analysis:
   why_used: Blog posts for the Kani Rust Verifier
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - HTML
+    - Gnuplot
+    - Ruby
+    - SCSS
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -60,8 +64,12 @@ evidence_sources:
   blob_sha: 72ce4d63f031cb29609937b58d3174c7a39edbba
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    HTML: 4488
+    Gnuplot: 1676
+    Ruby: 1329
+    SCSS: 1181
 - type: Git tree
   status: captured
-  sha: a665376be9c1aa61f54737c56501dcc4c393a7d9
+  sha: ac42a431cb2c4ebe7dac38544b4c3de5cc869084
   truncated: false

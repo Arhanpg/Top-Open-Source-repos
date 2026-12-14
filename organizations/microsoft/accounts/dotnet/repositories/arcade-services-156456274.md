@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:42:34+00:00
+- Captured: 2026-12-14T06:10:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,7 +52,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 5,277,886 |
+| C# | 5,054,866 |
 | PowerShell | 239,119 |
 | HTML | 158,200 |
 | Shell | 157,996 |
@@ -60,7 +60,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Python | 17,004 |
 | CMake | 15,510 |
 | CSS | 6,696 |
-| Dockerfile | 5,486 |
+| Dockerfile | 4,964 |
 | Batchfile | 892 |
 
 ## Build and dependency manifest paths
@@ -71,8 +71,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - tools/ProductConstructionService.Cli/ProductConstructionService.Cli.csproj (capture: captured)
 - tools/ProductConstructionService.ReproTool/ProductConstructionService.ReproTool.csproj (capture: captured)
 - tools/Tools.Cli.Common/Tools.Cli.Common.csproj (capture: captured)
-- tools/Tools.Cli.Core/Tools.Cli.Core.csproj (capture: captured)
 - tools/Tools.Common/Tools.Common.csproj (capture: captured)
+- tools/VersionPropsFormatter/VersionDetailsPropsFormatter.csproj (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 87
 - Forks at capture: 87
 - Last updated: 2026-11-28T21:18:06Z
-- Last pushed: 2026-12-04T12:57:07Z
+- Last pushed: 2026-12-12T02:15:59Z
 - Topics: depedency-tracking, dependencies, dotnet, engineering-platforms, infrastructure
 
 ## Required manual review

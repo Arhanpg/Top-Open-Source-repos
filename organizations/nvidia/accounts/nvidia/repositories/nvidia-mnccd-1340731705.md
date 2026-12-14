@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/nvidia-mnccd](https://github.com/NVIDIA/nvidia-mnccd)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/nvidia-mnccd/blob/main/README.md)
-- README blob SHA: 329707bd05585e057400f6776d3ba02fe14b6dfb
-- README bytes captured: 15402
+- README blob SHA: 3e2122f6f92b415e2a2cd51592341aab73308e28
+- README bytes captured: 18359
 - README truncated at capture limit: False
 - Repository ID: 1340731705
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T05:17:11+00:00
+- Captured: 2026-12-14T07:08:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -34,7 +34,12 @@ This is repository-owner metadata, not an independently verified technical summa
 - nvidia-mnccd
 - Building nvidia-mnccd
 - Example: CUDA 13.5 installed at /usr/local/cuda-13.5
+- Without TLS-PSK (does not link OpenSSL)
+- Without TLS-PSK (does not link OpenSSL)
 - Running nvidia-mnccd
+- server_name = "mnccd.example.com"  # optional; default is mnccd
+- allowed_client_organizations = ["NVIDIA"]
+- reload_interval_secs = 0  # optional; 0 = SIGHUP only, no periodic file check
 - Usage summary
 - From the repo (Cargo sets CARGO_MANIFEST_DIR; uses ./mnccd_config.toml)
 - Default: TLS-PSK when [tls].mode is omitted; psk_identity and psk_key are still required
@@ -69,14 +74,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 210,130 |
+| Rust | 331,900 |
 | Shell | 9,308 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- Cargo.toml (capture: captured) — dependency clues: bindgen, clap, daemonize, futures, getrandom, hkdf, libc, libloading, local-ip-address, once_cell, openssl, prost, protox, serde, sha2, thiserror, tokio, tokio-retry, toml, tonic
+- Cargo.toml (capture: captured) — dependency clues: bindgen, clap, daemonize, futures, getrandom, hkdf, libc, libloading, local-ip-address, once_cell, openssl, prost, protox, rcgen, serde, sha2, thiserror, tokio, tokio-retry, tokio-rustls
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -89,8 +94,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 7
 - Forks at capture: 2
-- Last updated: 2026-10-16T06:03:07Z
-- Last pushed: 2026-10-13T04:03:18Z
+- Last updated: 2026-12-02T02:34:14Z
+- Last pushed: 2026-12-07T04:47:40Z
 - Topics: Not supplied
 
 ## Required manual review

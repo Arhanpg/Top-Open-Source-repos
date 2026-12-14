@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/kyma-project/community-modules/blob/main/README.md)
 - README blob SHA: 5d392398393821ec92b8b2f51798afdba3a81429
+- README bytes captured: 1760
+- README truncated at capture limit: False
 - Repository ID: 715972371
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:48:51+00:00
+- Captured: 2026-12-14T06:11:51+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Modules are independent, composable building blocks that extend Kyma functionality. Each module typically provides: - A Kubernetes operator (manager) - A default configuration custom resource (CR) - Optional metadata, documentation, and versioning This repository contains ModuleTemplate CRs for modules contributed by the Kyma community. You can install community modules in Kyma clusters using Kyma dashboard, Kyma CLI, or kubectl. Community modules offer flexibility and innovation beyond the fully-managed modules offered SAP BTP, Kyma runtime. For more information, see Community Modules in `/docs/user`. For more information on managed SAP BTP, Kyma runtime, see Kyma Environment. - Community modules aren't subject to
+> Community modules aren't subject
 
 ### README headings
 
@@ -34,6 +36,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Known Limitations
+
+> Community modules aren't subject
 
 ## GitHub language statistics
 
@@ -62,7 +72,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 11
 - Last updated: 2026-10-30T13:55:44Z
-- Last pushed: 2026-11-17T15:46:41Z
+- Last pushed: 2026-12-08T08:32:57Z
 - Topics: Not supplied
 
 ## Required manual review

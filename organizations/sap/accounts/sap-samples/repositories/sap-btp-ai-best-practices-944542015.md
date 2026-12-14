@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:08:08+00:00
+- Captured: 2026-12-14T08:00:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,10 +75,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | HTML | 521,849 |
 | TypeScript | 472,049 |
 | Linear Programming | 396,453 |
-| Shell | 112,925 |
+| Shell | 112,176 |
 | CAP CDS | 88,070 |
 | Java | 31,843 |
-| Batchfile | 947 |
 | Mermaid | 544 |
 | Procfile | 407 |
 | Dockerfile | 108 |
@@ -103,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 77
-- Forks at capture: 60
-- Last updated: 2026-12-04T21:18:15Z
-- Last pushed: 2026-12-04T14:02:16Z
+- Stars at capture: 78
+- Forks at capture: 62
+- Last updated: 2026-12-10T10:03:52Z
+- Last pushed: 2026-12-08T15:11:49Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:20:03+00:00
+- Captured: 2026-12-14T07:47:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,9 +66,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
 - Stars at capture: 3
-- Forks at capture: 8
+- Forks at capture: 10
 - Last updated: 2026-11-11T20:24:38Z
-- Last pushed: 2026-11-15T05:02:06Z
+- Last pushed: 2026-12-13T09:46:07Z
 - Topics: android, community, community-toolkit, dotnet, dotnet-maui, ios, maccatalyst, macos, maui, net, toolkit, windows
 
 ## Required manual review

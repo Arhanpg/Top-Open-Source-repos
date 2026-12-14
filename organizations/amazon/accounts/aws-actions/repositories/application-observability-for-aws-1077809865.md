@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-actions/application-observability-for-aws/blob/main/README.md)
 - README blob SHA: da2d0424a5050e4a9139ab60be2c7b1324b3f555
+- README bytes captured: 14294
+- README truncated at capture limit: False
 - Repository ID: 1077809865
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:33:22+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T05:42:03+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This action provides an end-to-end application observability investigation workflow that connects your source code and live production telemetry data to AI agent. It leverages CloudWatch MCPs and generates custom prompts to provide the context that AI agents need for troubleshooting and applying code fixes. The action sets up and configures CloudWatch Application Signals MCP Server and CloudWatch MCP Server, enabling them to access live telemetry data as troubleshooting context. You can use your preferred AI model - whether through your own API key, a third-party model, or Amazon Bedrock - for application performance investigations. To get started, mention `@awsapm` in
+> With a one-time setup This action configures AI Before you begin, ensure This action prioritizes security
 
 ### README headings
 
@@ -55,6 +58,26 @@ This is repository-owner metadata, not an independently verified technical summa
 - 📄 License
 - 📞 Support
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: ✨ Features
+
+> With a one-time setup
+
+### Getting started and usage: 🚀 Getting Started
+
+> This action configures AI
+
+### Technology and requirements: Prerequisites
+
+> Before you begin, ensure
+
+### Limitations and security: 🔒 Security
+
+> This action prioritizes security
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -78,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 3
+- Stars at capture: 2
 - Forks at capture: 5
-- Last updated: 2026-09-30T07:48:39Z
-- Last pushed: 2026-08-27T21:07:50Z
+- Last updated: 2026-12-13T02:57:06Z
+- Last pushed: 2026-12-10T18:05:32Z
 - Topics: Not supplied
 
 ## Required manual review

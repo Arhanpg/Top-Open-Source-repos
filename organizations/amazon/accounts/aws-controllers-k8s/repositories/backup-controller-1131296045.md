@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-controllers-k8s/backup-controller/blob/main/README.md)
 - README blob SHA: 2c7f890f6635b7be51c792b16e6d78c079da1c92
+- README bytes captured: 807
+- README truncated at capture limit: False
 - Repository ID: 1131296045
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,17 +22,26 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:05:06+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T06:51:28+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for AWS Backup. Please [log issues][ack-issues] and feedback on the main AWS Controllers for Kubernetes Github project. We welcome community contributions and pull requests. See our contribution guide for more information on how to report issues, set up a development environment, and submit code. We adhere to the [Amazon Open Source Code of Conduct][coc]. You can also learn more about our Governance structure. This project is licensed under the Apache-2.0 License.
+> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for AWS Backup. Please [log issues][ack-issues] and feedback on the main
 
 ### README headings
 
 - ACK service controller for AWS Backup
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: ACK service controller for AWS Backup
+
+> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for AWS Backup. Please [log issues][ack-issues] and feedback on the main
 
 ## GitHub language statistics
 
@@ -63,7 +74,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 5
 - Last updated: 2026-11-10T22:40:26Z
-- Last pushed: 2026-11-10T21:40:41Z
+- Last pushed: 2026-12-11T00:08:50Z
 - Topics: Not supplied
 
 ## Required manual review

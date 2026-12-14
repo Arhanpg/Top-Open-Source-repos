@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/alloydb-python-connector](https://github.com/GoogleCloudPlatform/alloydb-python-connector)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/alloydb-python-connector/blob/main/README.md)
-- README blob SHA: c3400a75f4f7158de83ddf46d2dfdfb4f81c3c84
-- README bytes captured: 10709
+- README blob SHA: a958dc439c2eb6331729e8cfa769a6658bd2dc77
+- README bytes captured: 12682
 - README truncated at capture limit: False
 - Repository ID: 626629263
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:59:47+00:00
+- Captured: 2026-12-14T06:50:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,7 +49,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - Or per connection
 - IAM Database Authentication
 - Lazy Refresh (Cloud Run, Cloud Functions)
+- Built-in Telemetry
 - Debug Logging
+- Post-Quantum Cryptography
 - Import Paths
 - Support Policy
 - Major Version Lifecycle
@@ -71,14 +73,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 449,063 |
+| Python | 457,214 |
 | Shell | 5,672 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: aiofiles, asyncpg, cryptography, google-api-core, google-auth, google-cloud-alloydb, google-cloud-monitoring, opentelemetry-api, opentelemetry-exporter-gcp-monitoring, opentelemetry-sdk, pg8000, protobuf, psycopg, requests
+- pyproject.toml (capture: captured) — dependency clues: aiofiles, asyncpg, cryptography, google-api-core, google-auth, google-cloud-alloydb, google-cloud-monitoring, opentelemetry-api, opentelemetry-sdk, pg8000, protobuf, psycopg, requests
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -92,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 40
 - Forks at capture: 11
 - Last updated: 2026-11-11T21:55:39Z
-- Last pushed: 2026-12-05T03:33:19Z
+- Last pushed: 2026-12-10T21:38:23Z
 - Topics: Not supplied
 
 ## Required manual review

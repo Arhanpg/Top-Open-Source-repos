@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/README.md)
 - README blob SHA: 1686690d7aef76d6c42d164d02002c739b35582b
+- README bytes captured: 13536
+- README truncated at capture limit: False
 - Repository ID: 1064218929
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:16:17+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T05:17:22+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> NVIDIA Cosmos™ is a platform purpose-built for physical AI, featuring state-of-the-art generative world foundation models (WFMs), robust guardrails, and an accelerated data processing and curation pipeline. Designed specifically for real-world systems, Cosmos enables developers to rapidly advance physical AI applications such as autonomous vehicles (AVs), robots, and video analytics AI agents. Cosmos World Foundation Models come in three model types which can all be customized in post-training: cosmos-predict, cosmos-transfer, and cosmos-reason. * [February 23, 2026] Released Predict2.5 /Robot/Action-Cond Distillation guide, and Predict2.5 /Robot/Policy models (RoboCasa, Libero), inference and post-training recipe in cosmos-cookbook. * [December 19, 2025] Released Cosmos-Predict2.5-2B Diffusers support
+> NVIDIA Cosmos™ is a
 
 ### README headings
 
@@ -37,13 +40,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - License and Contact
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> NVIDIA Cosmos™ is a
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 8,188,327 |
+| Python | 8,188,340 |
 | Shell | 34,490 |
 | Dockerfile | 11,400 |
 | Just | 5,726 |
@@ -68,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1406
-- Forks at capture: 200
-- Last updated: 2026-11-23T18:02:54Z
-- Last pushed: 2026-06-08T02:14:37Z
+- Stars at capture: 1410
+- Forks at capture: 202
+- Last updated: 2026-12-13T07:39:54Z
+- Last pushed: 2026-12-10T15:43:00Z
 - Topics: foundational-models, video-generation, world-models
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:21:01+00:00
+- Captured: 2026-12-14T09:00:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,14 +48,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 5,173,936 |
+| C++ | 5,229,565 |
 | Assembly | 5,081,430 |
-| C | 3,953,612 |
-| Swift | 1,092,095 |
-| NASL | 239,502 |
+| C | 3,931,518 |
+| Swift | 1,213,307 |
+| NASL | 273,002 |
+| Shell | 30,469 |
 | Python | 28,783 |
-| Shell | 27,656 |
-| CMake | 10,840 |
+| CMake | 10,880 |
 | Ruby | 4,965 |
 | Dockerfile | 1,005 |
 
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 449
-- Forks at capture: 200
-- Last updated: 2026-12-06T06:49:01Z
-- Last pushed: 2026-12-04T16:06:35Z
+- Stars at capture: 448
+- Forks at capture: 201
+- Last updated: 2026-12-07T21:39:07Z
+- Last pushed: 2026-12-11T17:34:02Z
 - Topics: swift5, swiftnio, tls, tls-support
 
 ## Required manual review

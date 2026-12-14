@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/amazon-cloudwatch-agent-selinux/blob/main/README.md)
 - README blob SHA: f4dd64df8725b5aa5c802d05744d5860a620f53c
+- README bytes captured: 3253
+- README truncated at capture limit: False
 - Repository ID: 942236796
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:02:01+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T06:33:51+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This is the SELinux policy for AWS CWA agent. Install this policy to confine your CloudWatch Agent processes. Make sure Amazon CWA agent service is installed and running before compiling and installing the SELinux policy: sudo yum install amazon-cloudwatch-agent sudo systemctl start amazon-cloudwatch-agent Run the following commands: sudo yum update sudo yum install policycoreutils-devel rpm-build git To build and install the SELinux policy, make sure that SELinux config file is in `permissive` or `enforcing` mode in `/etc/selinux/config` file: SELINUX=enforcing SELINUXTYPE=targeted Clone the repository, build and install using the commands below: git clone https://github.com/aws/amazon-cloudwatch-agent-selinux.git cd amazon-cloudwatch-agent-selinux chmod +x amazon_cloudwatch_agent.sh sudo ./amazon_cloudwatch_agent.sh
+> SELINUXTYPE=targeted Clone the repository,
 
 ### README headings
 
@@ -44,6 +47,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - mls - Multi Level Security protection.
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: mls - Multi Level Security protection.
+
+> SELINUXTYPE=targeted Clone the repository,
 
 ## GitHub language statistics
 
@@ -68,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: GPL-2.0
-- Stars at capture: 5
+- Stars at capture: 6
 - Forks at capture: 2
-- Last updated: 2026-06-08T20:33:14Z
-- Last pushed: 2026-06-08T20:33:08Z
+- Last updated: 2026-12-08T13:40:29Z
+- Last pushed: 2026-12-08T13:53:02Z
 - Topics: Not supplied
 
 ## Required manual review

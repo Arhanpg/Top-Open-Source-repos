@@ -6,8 +6,8 @@
 - Repository: [awslabs/assisted-log-enabler-for-aws](https://github.com/awslabs/assisted-log-enabler-for-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/assisted-log-enabler-for-aws/blob/main/README.md)
-- README blob SHA: eff68982f65c113433552738c31440a35da63b68
-- README bytes captured: 32036
+- README blob SHA: 43a920fd21c7c0d420d1315a8b61a28798e885e8
+- README bytes captured: 35398
 - README truncated at capture limit: False
 - Repository ID: 364083847
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:42:19+00:00
+- Captured: 2026-12-14T08:17:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -45,11 +45,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - NEW! For adding Elastic Load Balancing Access Logs:
 - For enabling GuardDuty and export findings:
 - For adding WAFv2 logging:
+- For adding Amazon Bedrock Model Invocation Logging:
+- For cleanup of Amazon Bedrock Model Invocation Logging created by Assisted Log Enabler for AWS:
 - For cleanup of Amazon Route 53 Resolver Query Logs created by Assisted Log Enabler for AWS:
 - Workflow Details
 - Running the Code
+- Amazon Bedrock model invocation logging (included in `--all`)
 - Step-by-Step Instructions (for running in AWS CloudShell, single account mode)
-- For all services:
+- For all services (includes Bedrock model invocation logging, see the note above):
 - For Amazon EKS:
 - For Amazon VPC Flow Logs:
 - For Amazon Route 53 Resolver Query Logs:
@@ -58,9 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - NEW! For Elastic Load Balancing Access Logs:
 - NEW! For GuardDuty:
 - NEW! For WAFv2 Logs:
-- Step-by-Step Instructions (for running in AWS CloudShell, multi account mode)
-- For all services:
-- For Amazon EKS:
 
 ## README section evidence excerpts
 
@@ -76,16 +76,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 201,959 |
+| Python | 258,857 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- No recognised manifests found or captured
+- pyproject.toml (capture: captured)
 
 - Manifest scan truncated by GitHub: False
-- Manifest capture state: none_found
+- Manifest capture state: captured
 
 ## Lifecycle metadata
 
@@ -95,8 +95,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 279
 - Forks at capture: 33
-- Last updated: 2026-12-05T02:26:49Z
-- Last pushed: 2026-12-05T23:09:10Z
+- Last updated: 2026-12-09T16:22:22Z
+- Last pushed: 2026-12-12T23:10:37Z
 - Topics: aws, blue-team, flow-logs, incident-response, logging, security-tools
 
 ## Required manual review

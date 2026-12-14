@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-14T09:32:36+00:00'
+evidence_fingerprint: b834c4e393400beef14e0be6d67e426cb5a074981bde82f8ed2c63f78ce6f87c
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/medical-mobile-iot-with-aws
+  repository_id: 196250755
+  url: https://github.com/amazon-archives/medical-mobile-iot-with-aws
+  description: A demo designed to demonstrate how to bring together disparate AWS services to rapidly develop highly
+    scalable applications.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-07-27T14:54:58Z'
+  stars: 14
+  readme_url: https://github.com/amazon-archives/medical-mobile-iot-with-aws/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 467a22b8526afcb513c9b45ea1e6c3b64572902f
+  manifest_paths:
+  - react-app/package.json
+  source_files_inspected:
+  - react-app/App.js
+  - lex/deploy.sh
+  - react-app/Helper.js
+  - react-app/screens/HomeScreen.js
+  repository_tree:
+    status: captured
+    sha: 4aa0f802cbc893f1948e8275f61149877070fb7c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A demo designed to demonstrate how to bring together disparate AWS services to rapidly develop highly
+    scalable applications.
+  why_used: A demo designed to demonstrate how to bring together disparate AWS services to rapidly develop highly
+    scalable applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@expo/samples'
+    - '@expo/vector-icons'
+    - '@react-native-community/slider'
+    - aws-amplify
+    - aws-amplify-react-native
+    - babel-preset-expo
+    - expo
+    - expo-asset
+    - expo-constants
+    - expo-font
+    - expo-web-browser
+    - jest-expo
+    - react
+    - react-dom
+    - react-native
+    - react-native-web
+    - react-navigation
+    - regenerator-runtime
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: react-app/App.js,
+    lex/deploy.sh, react-app/Helper.js, react-app/screens/HomeScreen.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/medical-mobile-iot-with-aws/blob/master/README.md
+  path: README.md
+  blob_sha: 467a22b8526afcb513c9b45ea1e6c3b64572902f
+  retrieved: true
+- type: manifest
+  path: react-app/package.json
+  blob_sha: a4a2879ba215ac567b94660a8a94959b02055503
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 384
+- type: Git tree
+  status: captured
+  sha: 4aa0f802cbc893f1948e8275f61149877070fb7c
+  truncated: false
+- type: source_file
+  path: react-app/App.js
+  blob_sha: b24197d14e3fe18e013ad0e356918f6dc288d3a0
+  retrieved: true
+- type: source_file
+  path: lex/deploy.sh
+  blob_sha: 30e03530f117993566f326e1b823be2fc3a77da2
+  retrieved: true
+- type: source_file
+  path: react-app/Helper.js
+  blob_sha: 222b9ffd74cbeeb51f6c559ff589aa8affd6e74c
+  retrieved: true
+- type: source_file
+  path: react-app/screens/HomeScreen.js
+  blob_sha: 2edc36d4d3a17f7276c22615b1403f88779612bd
+  retrieved: true

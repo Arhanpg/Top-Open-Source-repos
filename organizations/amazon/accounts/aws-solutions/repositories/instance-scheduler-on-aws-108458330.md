@@ -6,8 +6,8 @@
 - Repository: [aws-solutions/instance-scheduler-on-aws](https://github.com/aws-solutions/instance-scheduler-on-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-solutions/instance-scheduler-on-aws/blob/main/README.md)
-- README blob SHA: 740eaa6271671d8f6906acd487d4d3469b585c2f
-- README bytes captured: 8642
+- README blob SHA: a5dbe090a9c0617612b556b2c951e1b1ee6feb98
+- README bytes captured: 8800
 - README truncated at capture limit: False
 - Repository ID: 108458330
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:59:55+00:00
+- Captured: 2026-12-14T06:15:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 1,141,422 |
-| TypeScript | 244,706 |
+| TypeScript | 245,295 |
 | Shell | 3,987 |
 | JavaScript | 759 |
 
@@ -103,10 +103,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 624
+- Stars at capture: 623
 - Forks at capture: 298
-- Last updated: 2026-12-05T02:13:18Z
-- Last pushed: 2026-12-04T17:46:02Z
+- Last updated: 2026-12-13T03:01:56Z
+- Last pushed: 2026-12-08T16:30:35Z
 - Topics: Not supplied
 
 ## Required manual review

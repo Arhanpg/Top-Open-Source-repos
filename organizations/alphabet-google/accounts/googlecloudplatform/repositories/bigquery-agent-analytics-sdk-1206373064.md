@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/blob/main/README.md)
-- README blob SHA: 66aa5d9bc846865a12211bd5b44d84220eb962c9
-- README bytes captured: 17536
+- README blob SHA: d3b7a742c707158fa6d841e7cac891929b3483e6
+- README bytes captured: 18111
 - README truncated at capture limit: False
 - Repository ID: 1206373064
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:04:44+00:00
+- Captured: 2026-12-14T07:45:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,6 +53,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Run tests
 - Format code
 - Contributing
+- Disclaimer
 - License
 
 ## README section evidence excerpts
@@ -85,12 +86,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 11,094,055 |
-| JavaScript | 554,728 |
+| Python | 11,232,238 |
 | TypeScript | 373,607 |
+| JavaScript | 237,390 |
 | Shell | 115,588 |
-| HTML | 82,182 |
-| CSS | 79,390 |
+| HTML | 51,479 |
+| CSS | 40,396 |
 | Go Template | 21,243 |
 | Dockerfile | 5,267 |
 | Jupyter Notebook | 4,083 |
@@ -116,10 +117,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 72
-- Forks at capture: 34
-- Last updated: 2026-12-01T16:25:54Z
-- Last pushed: 2026-12-06T05:05:26Z
+- Stars at capture: 74
+- Forks at capture: 35
+- Last updated: 2026-12-08T03:22:36Z
+- Last pushed: 2026-12-13T13:43:50Z
 - Topics: adk-python, agent, context-graph, evaluation, observability
 
 ## Required manual review

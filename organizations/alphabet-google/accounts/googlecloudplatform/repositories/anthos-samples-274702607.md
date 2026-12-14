@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:05:48+00:00
+- Captured: 2026-12-14T06:56:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,7 +51,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 292,251 |
+| HCL | 291,175 |
 | Shell | 174,319 |
 | Go | 155,795 |
 | Jinja | 23,742 |
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 106
 - Forks at capture: 136
 - Last updated: 2026-11-20T01:25:31Z
-- Last pushed: 2026-12-05T05:33:40Z
+- Last pushed: 2026-12-10T18:42:16Z
 - Topics: anthos, samples
 
 ## Required manual review

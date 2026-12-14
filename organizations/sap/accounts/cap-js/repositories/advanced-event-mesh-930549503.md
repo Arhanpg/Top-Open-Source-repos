@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-js/advanced-event-mesh/blob/main/README.md)
 - README blob SHA: f8d5a8f8c1f829160f42f233d3b5f16f91daffd1
+- README bytes captured: 7543
+- README truncated at capture limit: False
 - Repository ID: 930549503
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:35:25+00:00
+- Captured: 2026-12-14T05:38:15+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> CDS plugin providing integration with SAP Integration Suite, advanced event mesh. - About this project - Requirements - Setup - Setting Up the Broker - Broker Validation - Additional Configuration Options - Support, Feedback, Contributing - Code of Conduct - Licensing See Getting Started on how to jumpstart your development and grow as you go with SAP Cloud Application Programming Model (CAP). To learn about messaging in CAP, please consult the guide on Events & Messaging. Install the plugin via: npm add @cap-js/advanced-event-mesh Then, set the `kind` of your messaging service to `advanced-event-mesh`: { "cds": { "requires": { "messaging": {
+> CDS plugin providing integration See Getting Started on If you find any
 
 ### README headings
 
@@ -41,6 +43,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security / Disclosure
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About this project
+
+> CDS plugin providing integration
+
+### Technology and requirements: Requirements
+
+> See Getting Started on
+
+### Limitations and security: Security / Disclosure
+
+> If you find any
 
 ## GitHub language statistics
 
@@ -70,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 8
 - Forks at capture: 9
 - Last updated: 2026-10-28T14:14:17Z
-- Last pushed: 2026-11-17T04:43:47Z
+- Last pushed: 2026-12-08T04:42:55Z
 - Topics: cap, cds, nodejs, plugin
 
 ## Required manual review

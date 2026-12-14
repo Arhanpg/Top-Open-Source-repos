@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:17:21+00:00
+- Generated: 2026-12-14T09:20:34+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/awslabs/agent-plugins/blob/main/README.md
-- README SHA: 4bfea44ffdd3cbce5ebbc68ba89b48dd426c4aa6
+- README SHA: 339077437aab9a31cd0814bada5f25e5d9f227f7
 - Manifests: plugins/deploy-on-aws/scripts/requirements.txt
 - Sampled source files: plugins/deploy-on-aws/scripts/lib/drawio_url.py, plugins/deploy-on-aws/scripts/lib/fix_icon_colors.py, plugins/deploy-on-aws/scripts/lib/fix_nesting.py, plugins/deploy-on-aws/scripts/lib/fix_step_badges.py
 - Git tree state: captured
-- Evidence fingerprint: 9aa819a73a32fcef03d0ecff24ed91deaf7d0a576fe0f2a0c7eb999994e59f62
+- Evidence fingerprint: 6c1d7cdc6993e8e97a544c911314beed4dacfcb9c707295436a0b3a76b8aedd2
 
 ## Unverified / unknown
 

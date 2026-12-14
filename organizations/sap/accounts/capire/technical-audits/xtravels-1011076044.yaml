@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:20:59+00:00'
-evidence_fingerprint: 2e2da4e15f43d9852607483f85b608116abc7f8ff6aac597ecbe0c36b2e308ed
+generated_at: '2026-12-14T09:30:45+00:00'
+evidence_fingerprint: 35b8991a671ef691b4453ff72fa2b8f7777cbd44f3a6694a4ed59ac57adfa458
 repository_metadata:
   company: SAP
   account: capire
@@ -39,7 +39,10 @@ analysis:
   why_used: Travel booking app using master data from xflights
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - CAP CDS
+    - HTML
     frameworks_and_libraries: []
     dependencies:
     - '@cap-js/agents'
@@ -89,7 +92,10 @@ evidence_sources:
   blob_sha: 4980d0388e0f4803c7bc21cf963a6dd1afaffacd
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 54919
+    CAP CDS: 40439
+    HTML: 1206
 - type: Git tree
   status: captured
   sha: bbebfccf3e1c4a20faba56f16146c01d960c86d0

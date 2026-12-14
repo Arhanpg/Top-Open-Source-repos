@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:17:31+00:00
+- Captured: 2026-12-14T08:48:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,9 +66,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | C | 2,336,404 |
-| Makefile | 179,585 |
+| Makefile | 179,725 |
 | C++ | 168,211 |
-| CMake | 103,089 |
+| CMake | 103,067 |
 | Python | 80,344 |
 | Kotlin | 310 |
 | Shell | 59 |
@@ -94,9 +94,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 306
-- Forks at capture: 188
+- Forks at capture: 187
 - Last updated: 2026-11-30T05:08:38Z
-- Last pushed: 2026-12-04T22:12:01Z
+- Last pushed: 2026-12-11T22:26:46Z
 - Topics: aws-sdk, hacktoberfest
 
 ## Required manual review

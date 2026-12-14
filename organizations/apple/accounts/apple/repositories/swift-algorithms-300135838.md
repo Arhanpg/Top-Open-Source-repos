@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T09:15:15+00:00
+- Captured: 2026-12-14T07:33:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,7 +51,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 445,976 |
+| Swift | 446,074 |
 | Shell | 744 |
 
 ## Build and dependency manifest paths
@@ -69,10 +69,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 6342
-- Forks at capture: 490
-- Last updated: 2026-11-23T08:40:06Z
-- Last pushed: 2026-11-17T00:25:43Z
+- Stars at capture: 6345
+- Forks at capture: 491
+- Last updated: 2026-12-11T08:44:08Z
+- Last pushed: 2026-12-11T18:37:24Z
 - Topics: algorithm, iterator, itertools
 
 ## Required manual review

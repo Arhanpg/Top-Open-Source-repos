@@ -6,8 +6,8 @@
 - Repository: [swiftlang/swift-serialization](https://github.com/swiftlang/swift-serialization)
 - Default branch: main
 - README: [Open upstream README](https://github.com/swiftlang/swift-serialization/blob/main/README.md)
-- README blob SHA: 0781f55ec5fc9455f12d7bc1b6e8e68de417d522
-- README bytes captured: 8258
+- README blob SHA: 9469c5451dd53f2b067354b3c3ec9fd38c6031f4
+- README bytes captured: 8890
 - README truncated at capture limit: False
 - Repository ID: 1465099900
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:02:40+00:00
+- Captured: 2026-12-14T08:25:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,10 +36,10 @@ This is repository-owner metadata, not an independently verified technical summa
 - Swift Versions
 - Compared to Codable
 - Feature Overview
-- Encode and Decode with Macros
+- Serialize and Deserialize with Macros
 - Customize Keys and Defaults
 - Custom Conformances
-- Coding Strategies
+- Serialization Strategies
 - Format-Specific Conformances
 - Cross-Platform Support
 - Benchmarks
@@ -63,7 +63,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 1,781,071 |
+| Swift | 1,861,426 |
 | JavaScript | 41 |
 
 ## Build and dependency manifest paths
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 55
-- Forks at capture: 1
-- Last updated: 2026-12-06T09:14:15Z
-- Last pushed: 2026-12-05T03:25:40Z
+- Stars at capture: 158
+- Forks at capture: 4
+- Last updated: 2026-12-13T08:58:57Z
+- Last pushed: 2026-12-11T23:47:26Z
 - Topics: Not supplied
 
 ## Required manual review

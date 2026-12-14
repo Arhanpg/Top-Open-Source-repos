@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:18:20+00:00
+- Captured: 2026-12-14T07:37:31+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -122,10 +122,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1210
+- Stars at capture: 1209
 - Forks at capture: 415
-- Last updated: 2026-12-04T05:56:27Z
-- Last pushed: 2026-12-05T00:16:06Z
+- Last updated: 2026-12-11T06:20:47Z
+- Last pushed: 2026-12-11T19:51:59Z
 - Topics: kinesis-video-streams, webrtc, webrtc-sdk
 
 ## Required manual review

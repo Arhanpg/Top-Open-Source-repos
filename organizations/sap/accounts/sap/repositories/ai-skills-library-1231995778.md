@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:15:35+00:00
+- Captured: 2026-12-14T06:37:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 432,670 |
+| Python | 543,378 |
 | Java | 35,022 |
 | TypeScript | 27,578 |
 | Shell | 1,475 |
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 162
-- Forks at capture: 34
-- Last updated: 2026-11-29T07:14:55Z
-- Last pushed: 2026-12-05T10:11:11Z
+- Stars at capture: 164
+- Forks at capture: 35
+- Last updated: 2026-12-12T00:19:11Z
+- Last pushed: 2026-12-11T14:37:11Z
 - Topics: ai, joule, skills
 
 ## Required manual review

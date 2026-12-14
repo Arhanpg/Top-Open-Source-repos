@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:49:55+00:00
+- Captured: 2026-12-14T05:43:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,7 +65,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 379,915 |
+| Python | 384,190 |
 | TypeScript | 107,953 |
 | Shell | 10,206 |
 | Dockerfile | 626 |
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 110
+- Stars at capture: 109
 - Forks at capture: 52
-- Last updated: 2026-10-26T14:14:58Z
-- Last pushed: 2026-12-02T17:03:50Z
+- Last updated: 2026-12-08T21:42:52Z
+- Last pushed: 2026-12-10T19:57:05Z
 - Topics: aws, aws-solutions, cost-optimization, device-managment, virtual-desktop-optimization-tool
 
 ## Required manual review

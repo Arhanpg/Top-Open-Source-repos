@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:25:48+00:00'
-evidence_fingerprint: 70e90bf6080b0f75cb118f3de5fdd677e2a0876381c92eb6cc0efbbcff8a7e51
+generated_at: '2026-12-14T09:35:36+00:00'
+evidence_fingerprint: 1a5e7a831aab02b600a9f4447a015812f838fca4c4f4db443435a5171e5dac05
 repository_metadata:
   company: Baidu
   account: PaddlePaddle
@@ -46,7 +46,11 @@ analysis:
     and flow-control strategy discovery in the field of fluid mechanics.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - CMake
+    - Cuda
+    - C++
     frameworks_and_libraries: []
     dependencies:
     - airfrans
@@ -141,7 +145,11 @@ evidence_sources:
   blob_sha: 6c2b2b50df9b77a3d9d20e7b57530e1858132795
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 2192673
+    CMake: 13513
+    Cuda: 12634
+    C++: 11387
 - type: Git tree
   status: captured
   sha: 564e2be121475d7dbe8057ed91a07bb97a2b175d

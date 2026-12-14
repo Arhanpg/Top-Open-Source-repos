@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-amplify/amplify-ios-maplibre/blob/main/README.md)
 - README blob SHA: cefcf9a6ed8fad94e4a97a78f1f1c07a34971486
+- README bytes captured: 3589
+- README truncated at capture limit: False
 - Repository ID: 416419013
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:09:23+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T06:07:15+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The AmplifyMapLibreAdapter is a library that combines the Amplify Geo category and the MapLibre SDK. - Registers a custom URL protocol with MapLibre that intercepts and signs calls to AWS Location endpoints. This registration occurs automatically the first time AmplifyMapLibreAdapter is used to create a map. - Brokers communication between Amplify and MapLibre by providing functions and extensions that simplify using Amplify Geo with MapLibre. - Provide SwiftUI support for MapLibre that adds `AMLMapView` (Amplify MapLibre MapView) and `AMLMapCompositeView` Views around MapLibre's MLNMapView. This introduces SwiftUI support to the MapLibre SDK for iOS. It provides a subset of MLNMapView functionality
+> We welcome you to See CONTRIBUTING for more
 
 ### README headings
 
@@ -37,6 +40,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Open Source Contributions
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: Reporting Bugs/Feature Requests
+
+> We welcome you to
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -65,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 2
 - Last updated: 2026-06-12T22:45:10Z
-- Last pushed: 2026-06-12T22:52:56Z
+- Last pushed: 2026-12-08T00:18:16Z
 - Topics: aws, aws-amplify, geolocation, ios, swift
 
 ## Required manual review

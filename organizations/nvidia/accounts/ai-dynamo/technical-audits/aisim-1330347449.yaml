@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:26:27+00:00'
-evidence_fingerprint: 75743197d30d743384127f542d3c6a497fd6994893b81eaa93f6577e09ad7c14
+generated_at: '2026-12-14T09:29:49+00:00'
+evidence_fingerprint: 68cc1d4c4ed785683007c84d4d415e0ca3e9299ada35f68e002a548e3fe4f06a
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
@@ -34,7 +34,7 @@ repository_metadata:
   - crates/core/src/engine/common/mod.rs
   repository_tree:
     status: captured
-    sha: 1d6a309317dda01d2e2039937db829aa87819d4b
+    sha: 2e3ca8d763749a5ba3f6d1db51864a52e606fbce
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -44,7 +44,17 @@ analysis:
     bringing up a GPU serving cluster
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Rust
+    - JavaScript
+    - HTML
+    - Shell
+    - Jinja
+    - CSS
+    - Jupyter Notebook
+    - Standard ML
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - anyhow
@@ -181,10 +191,20 @@ evidence_sources:
   blob_sha: d802b9e29e9d0caad0fdc288469def3ec07b0459
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 34990471
+    Rust: 15121736
+    JavaScript: 404603
+    HTML: 289243
+    Shell: 273606
+    Jinja: 191743
+    CSS: 71510
+    Jupyter Notebook: 60086
+    Standard ML: 12122
+    Dockerfile: 6897
 - type: Git tree
   status: captured
-  sha: 1d6a309317dda01d2e2039937db829aa87819d4b
+  sha: 2e3ca8d763749a5ba3f6d1db51864a52e606fbce
   truncated: false
 - type: source_file
   path: .agents/skills/aisim-dev-replay-parity/scripts/replay-parity-runner/src/main.rs

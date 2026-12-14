@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:13:47+00:00
+- Generated: 2026-12-14T09:23:31+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Java
 - Frameworks/libraries: Unknown / not established
 - Dependency names: assertj-core, byte-buddy-agent, cds-feature-advanced-event-mesh, cds-feature-advanced-event-mesh-root, cds-services-api, cds-services-bom, cds-services-impl, cds-services-messaging, cds-services-utils, central-publishing-maven-plugin, commons-codec, commons-io, connectivity-apache-httpclient4, flatten-maven-plugin, guava, jackson-databind, jacoco-maven-plugin, jakarta.servlet-api, json-path, jsr305, junit-jupiter, maven-clean-plugin, maven-compiler-plugin, maven-dependency-plugin, maven-deploy-plugin, maven-enforcer-plugin, maven-failsafe-plugin, maven-gpg-plugin, maven-javadoc-plugin, maven-pmd-plugin, maven-source-plugin, maven-surefire-plugin, mockito-bom, mockito-core, mockserver-netty, netty-bom, pitest-junit5-plugin, pitest-maven, qpid-jms-client, sdk-bom, slf4j-api, slf4j-reload4j, spotbugs-maven-plugin
 - Build/package tools: Maven project manifest
@@ -46,11 +46,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/cap-java/cds-feature-advanced-event-mesh/blob/main/README.md
-- README SHA: 4ff15f5cb52bbdf4390aa8715bdd544f5875c091
+- README SHA: e5d7799879a312ab236fc9293001690d32143761
 - Manifests: pom.xml, cds-feature-advanced-event-mesh/pom.xml
 - Sampled source files: cds-feature-advanced-event-mesh/src/main/java/com/sap/cds/feature/messaging/aem/client/AemManagementClient.java, cds-feature-advanced-event-mesh/src/main/java/com/sap/cds/feature/messaging/aem/client/AemValidationClient.java, cds-feature-advanced-event-mesh/src/main/java/com/sap/cds/feature/messaging/aem/client/binding/AemAuthenticationServiceView.java, cds-feature-advanced-event-mesh/src/main/java/com/sap/cds/feature/messaging/aem/client/binding/AemClientIdentity.java
 - Git tree state: captured
-- Evidence fingerprint: 379fc7277ba048c6be72ceabae2dd582d3acfb6d0dbd5806943438b5dacc45b2
+- Evidence fingerprint: f8779686a36348a56f538752fe38e46def87cb72dfff0d4016fd556f409c4e91
 
 ## Unverified / unknown
 

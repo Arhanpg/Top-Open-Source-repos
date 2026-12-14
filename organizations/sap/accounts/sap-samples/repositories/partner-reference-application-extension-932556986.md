@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/partner-reference-application-extension](https://github.com/SAP-samples/partner-reference-application-extension)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/partner-reference-application-extension/blob/main/README.md)
-- README blob SHA: bda8ef236a2bded35b14475ac97f1a697bd93590
-- README bytes captured: 9849
+- README blob SHA: ecaaf0ea15a5eaa32361c4f862e529a3d7da93e2
+- README bytes captured: 9288
 - README truncated at capture limit: False
 - Repository ID: 932556986
 - Evidence state: evidence captured; manual review pending
@@ -23,22 +23,19 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T03:20:57+00:00
+- Captured: 2026-12-14T07:48:19+00:00
 
 ### Short excerpt (up to 300 words)
 
-> In the dynamic landscape Caterer Assignment: Assign caterers Add additional features and The application is based There aren't any known
+> In the dynamic landscape 0. Getting started and The application is based There aren't any known
 
 ### README headings
 
 - Partner Reference Application Extension 'Catering Management'
 - Description
-- Overview of Partner Reference Application
-- About the Sample Extension _Catering Management_
-- Features
-- Scope
-- Functionality
+- About the Sample Extension Catering Management
 - Requirements
+- Overview
 - Tutorials
 - More Information
 - Known Issues
@@ -54,13 +51,9 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > In the dynamic landscape
 
-### Features and capabilities: Functionality
-
-> Caterer Assignment: Assign caterers
-
 ### Getting started and usage: Tutorials
 
-> Add additional features and
+> 0. Getting started and
 
 ### Technology and requirements: Requirements
 
@@ -102,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 5
 - Last updated: 2026-08-12T05:31:16Z
-- Last pushed: 2026-08-12T05:30:57Z
+- Last pushed: 2026-12-08T07:52:02Z
 - Topics: cloud-foundry, extensibility, integration, s4hana-cloud, sample, sap-btp, sap-cap, sap-fiori
 
 ## Required manual review

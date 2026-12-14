@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:25:41+00:00'
-evidence_fingerprint: 50b3823738ee979257b52fe6b57d73798f2add2e1bdc9977b596169bb4f259ce
+generated_at: '2026-12-14T09:35:30+00:00'
+evidence_fingerprint: 797ecb09e32af15752b8fbfaf98be8f5adb235a7585d58fc566b9e8140bac940
 repository_metadata:
   company: Apple
   account: swiftlang
@@ -34,7 +34,7 @@ repository_metadata:
   - clang-tools-extra/clang-doc/assets/index.js
   repository_tree:
     status: captured
-    sha: cb55f99de52c725a7115b3724884c7811a1511d2
+    sha: 84b76b3d0db8e9382ab6767379f09489903c442a
     truncated: true
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -43,7 +43,63 @@ analysis:
     fork is used to manage Swift’s stable releases of Clang as well as support the Swift project.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - LLVM
+    - C++
+    - C
+    - Assembly
+    - LLVM TableGen
+    - MLIR
+    - Python
+    - Fortran
+    - FIRRTL
+    - CMake
+    - Objective-C
+    - HLSL
+    - HTML
+    - Starlark
+    - HIP
+    - Cuda
+    - Objective-C++
+    - SWIG
+    - Swift
+    - OCaml
+    - JavaScript
+    - Makefile
+    - Shell
+    - Perl
+    - Awk
+    - TypeScript
+    - Pawn
+    - Jupyter Notebook
+    - Emacs Lisp
+    - CSS
+    - Roff
+    - Batchfile
+    - Mustache
+    - Groovy
+    - NASL
+    - Vim Script
+    - Dockerfile
+    - Lua
+    - M
+    - GDB
+    - Nix
+    - MATLAB
+    - Rust
+    - Cool
+    - Linker Script
+    - TeX
+    - AMPL
+    - Wolfram Language
+    - Go Template
+    - AppleScript
+    - POV-Ray SDL
+    - DTrace
+    - Limbo
+    - PHP
+    - RPC
+    - Mercury
     frameworks_and_libraries: []
     dependencies:
     - PyGithub
@@ -95,10 +151,66 @@ evidence_sources:
   blob_sha: dd3b74bab9fd954a99884f00f23fae536f17b84d
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    LLVM: 844628092
+    C++: 591949333
+    C: 244290177
+    Assembly: 222778680
+    LLVM TableGen: 46783200
+    MLIR: 35610435
+    Python: 18966329
+    Fortran: 15999793
+    FIRRTL: 6680668
+    CMake: 5667083
+    Objective-C: 4839300
+    HLSL: 4413940
+    HTML: 2343160
+    Starlark: 2245826
+    HIP: 1807815
+    Cuda: 1781191
+    Objective-C++: 1399365
+    SWIG: 423613
+    Swift: 401383
+    OCaml: 340429
+    JavaScript: 294866
+    Makefile: 277633
+    Shell: 266354
+    Perl: 183797
+    Awk: 127345
+    TypeScript: 125265
+    Pawn: 85606
+    Jupyter Notebook: 72939
+    Emacs Lisp: 68535
+    CSS: 66117
+    Roff: 61242
+    Batchfile: 55924
+    Mustache: 38258
+    Groovy: 36972
+    NASL: 35217
+    Vim Script: 29360
+    Dockerfile: 21896
+    Lua: 13065
+    M: 9523
+    GDB: 8450
+    Nix: 7135
+    MATLAB: 6378
+    Rust: 5792
+    Cool: 5401
+    Linker Script: 4387
+    TeX: 2141
+    AMPL: 2065
+    Wolfram Language: 1995
+    Go Template: 1848
+    AppleScript: 1429
+    POV-Ray SDL: 861
+    DTrace: 334
+    Limbo: 306
+    PHP: 64
+    RPC: 28
+    Mercury: 14
 - type: Git tree
   status: captured
-  sha: cb55f99de52c725a7115b3724884c7811a1511d2
+  sha: 84b76b3d0db8e9382ab6767379f09489903c442a
   truncated: true
 - type: source_file
   path: flang-rt/lib/runtime/main.cpp

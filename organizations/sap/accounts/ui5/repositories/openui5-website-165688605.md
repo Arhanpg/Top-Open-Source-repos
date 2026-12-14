@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:30:57+00:00
+- Captured: 2026-12-14T06:12:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,9 +65,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 31
-- Forks at capture: 29
+- Forks at capture: 26
 - Last updated: 2026-10-30T15:55:48Z
-- Last pushed: 2026-12-04T22:23:14Z
+- Last pushed: 2026-12-11T10:15:59Z
 - Topics: openui5, ui5
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:47:55+00:00
+- Captured: 2026-12-14T05:50:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,011,580 |
+| Python | 2,014,607 |
 
 ## Build and dependency manifest paths
 
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 6420
-- Forks at capture: 783
-- Last updated: 2026-12-06T05:04:48Z
-- Last pushed: 2026-12-05T07:19:14Z
+- Stars at capture: 6531
+- Forks at capture: 802
+- Last updated: 2026-12-13T13:42:45Z
+- Last pushed: 2026-12-10T12:26:33Z
 - Topics: artificial-intelligence, forecasting, foundation-models, huggingface, huggingface-transformers, large-language-models, llm, machine-learning, pretrained-models, time-series, time-series-forecasting, timeseries, transformers
 
 ## Required manual review

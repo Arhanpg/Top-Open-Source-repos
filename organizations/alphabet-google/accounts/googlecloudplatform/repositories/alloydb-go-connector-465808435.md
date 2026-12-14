@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/alloydb-go-connector](https://github.com/GoogleCloudPlatform/alloydb-go-connector)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/alloydb-go-connector/blob/main/README.md)
-- README blob SHA: 568e3628958cd6f42e274ec3331853a14aad1472
-- README bytes captured: 14505
+- README blob SHA: 92851cac787e5dc4436d0c23a2b6afca9fff563d
+- README bytes captured: 16213
 - README truncated at capture limit: False
 - Repository ID: 465808435
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:31:57+00:00
+- Captured: 2026-12-14T06:33:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,6 +50,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Configuring the Dialer
 - Explicit credentials (uncommon)
 - Set default dial options
+- Post-Quantum Cryptography
 - Observability
 - Metrics
 - Traces
@@ -76,14 +77,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 315,201 |
+| Go | 371,287 |
 | Shell | 3,264 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: cloud.google.com/go, cloud.google.com/go/alloydb, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, cloud.google.com/go/longrunning, cloud.google.com/go/monitoring, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric, github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping, github.com/cespare/xxhash/v2, github.com/felixge/httpsnoop, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/golang/groupcache, github.com/google/go-cmp, github.com/google/s2a-go, github.com/google/uuid, github.com/googleapis/enterprise-certificate-proxy, github.com/googleapis/gax-go/v2, github.com/jackc/pgpassfile
+- go.mod (capture: captured) — dependency clues: cloud.google.com/go, cloud.google.com/go/alloydb, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, cloud.google.com/go/longrunning, cloud.google.com/go/monitoring, github.com/cespare/xxhash/v2, github.com/felixge/httpsnoop, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/golang/groupcache, github.com/google/go-cmp, github.com/google/s2a-go, github.com/google/uuid, github.com/googleapis/enterprise-certificate-proxy, github.com/googleapis/gax-go/v2, github.com/jackc/pgpassfile, github.com/jackc/pgservicefile, github.com/jackc/pgx/v5
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -97,7 +98,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 71
 - Forks at capture: 19
 - Last updated: 2026-11-12T04:42:00Z
-- Last pushed: 2026-12-03T00:37:38Z
+- Last pushed: 2026-12-10T21:53:02Z
 - Topics: alloydb, go, golang, libraries
 
 ## Required manual review

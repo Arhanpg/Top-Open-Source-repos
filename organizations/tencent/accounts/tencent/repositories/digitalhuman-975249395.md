@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:15:40+00:00
+- Captured: 2026-12-14T06:33:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -45,11 +45,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,920,683 |
+| Python | 6,004,017 |
 | Scala | 1,457,570 |
 | C | 568,481 |
 | Jupyter Notebook | 317,063 |
-| Shell | 214,496 |
+| Shell | 215,377 |
 | PDDL | 58,567 |
 | Yacc | 38,288 |
 | HTML | 30,213 |
@@ -66,8 +66,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - POET/pyproject.toml (capture: captured) — dependency clues: loguru, openai, openpyxl, pandas, pyarrow, pydantic, python-dotenv, requests, tqdm
 - POET/requirements.txt (capture: captured) — dependency clues: loguru, openai, openpyxl, pandas, pyarrow, pydantic, python-dotenv, requests, tqdm, typing-extensions
 - RolePlay_Villain/requirements.txt (capture: captured) — dependency clues: jsonlines, langchain, langchain_community, openai, regex, requests, six, sniffio, tiktoken
+- SAGE/requirements.txt (capture: captured) — dependency clues: requests
 - ScriptAgent/requirements.txt (capture: captured) — dependency clues: Bottleneck, Cython, Distance, Flask, HyperPyYAML, Jinja2, Markdown, MarkupSafe, OpenCC, PyOpenGL, PySocks, PyYAML, Pygments, TextGrid, ToJyutping, Werkzeug, absl-py, accelerate, addict, aiofiles
-- RLVER/code/pyproject.toml (capture: captured) — dependency clues: accelerate, codetiming, datasets, dill, flash-attn, hydra-core, liger-kernel, numpy, pandas, peft, py-spy, pyarrow, pybind11, pyext, pylatexenc, pytest, ray, tensordict, torchdata, transformers
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -79,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 366
-- Forks at capture: 51
-- Last updated: 2026-11-14T07:35:14Z
-- Last pushed: 2026-08-27T09:21:16Z
+- Forks at capture: 53
+- Last updated: 2026-12-11T14:42:29Z
+- Last pushed: 2026-12-07T03:26:26Z
 - Topics: Not supplied
 
 ## Required manual review

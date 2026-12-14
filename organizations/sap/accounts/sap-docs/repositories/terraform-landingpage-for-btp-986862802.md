@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:56:46+00:00
+- Captured: 2026-12-14T05:57:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,8 +52,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 36,341 |
-| JavaScript | 19,103 |
+| TypeScript | 36,726 |
+| JavaScript | 25,109 |
 | CSS | 18,025 |
 | MDX | 3,874 |
 
@@ -62,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - package.json (capture: captured) — dependency clues: @octokit/rest
-- content/package.json (capture: captured) — dependency clues: @docusaurus/core, @docusaurus/module-type-aliases, @docusaurus/preset-classic, @docusaurus/tsconfig, @docusaurus/types, @easyops-cn/docusaurus-search-local, @mdx-js/react, @ui5/webcomponents, @ui5/webcomponents-fiori, @ui5/webcomponents-icons, @ui5/webcomponents-react, @ui5/webcomponents-react-charts, clsx, prism-react-renderer, react, react-dom, tsx, typescript
+- content/package.json (capture: captured) — dependency clues: @docusaurus/core, @docusaurus/module-type-aliases, @docusaurus/preset-classic, @docusaurus/tsconfig, @docusaurus/types, @easyops-cn/docusaurus-search-local, @mdx-js/react, @ui5/webcomponents, @ui5/webcomponents-fiori, @ui5/webcomponents-icons, @ui5/webcomponents-react, @ui5/webcomponents-react-charts, clsx, parse5, prism-react-renderer, react, react-dom, tsx, typescript
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 0
 - Last updated: 2026-11-26T15:58:14Z
-- Last pushed: 2026-12-06T02:51:54Z
+- Last pushed: 2026-12-13T02:53:28Z
 - Topics: documentation, opentofu, sap, sap-btp, terraform
 
 ## Required manual review

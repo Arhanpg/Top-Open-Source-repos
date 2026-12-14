@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazon-connect/AmazonConnectSDK/blob/main/README.md)
 - README blob SHA: 2c7b4f67b455bda4810ff5e37ab23f0c9a6d752e
+- README bytes captured: 568
+- README truncated at capture limit: False
 - Repository ID: 692108977
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,17 +22,30 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:14:40+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T05:50:39+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Amazon Connect SDK is a set of modules that can be used to achieve deep integrations within the Amazon Connect ecosystem. Notably, the Amazon Connect SDK can be used by Agent Workspace applications within the Agent Workspace. To learn more about developing within the Agent Workspace, please check out the Agent Workspace developer guide To install the app module, perform the following command within your node package:
+> The Amazon Connect SDK To install the app
 
 ### README headings
 
 - About
 - Learn More
 - Usage
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About
+
+> The Amazon Connect SDK
+
+### Getting started and usage: Usage
+
+> To install the app
 
 ## GitHub language statistics
 
@@ -61,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 23
+- Stars at capture: 24
 - Forks at capture: 4
-- Last updated: 2026-11-04T21:09:24Z
-- Last pushed: 2026-11-04T21:09:19Z
+- Last updated: 2026-12-10T17:31:58Z
+- Last pushed: 2026-12-11T22:01:22Z
 - Topics: Not supplied
 
 ## Required manual review

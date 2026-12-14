@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:12:29+00:00
+- Captured: 2026-12-14T08:49:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 377
-- Forks at capture: 91
-- Last updated: 2026-12-04T19:55:23Z
-- Last pushed: 2026-12-06T06:05:13Z
+- Stars at capture: 376
+- Forks at capture: 90
+- Last updated: 2026-12-12T11:36:40Z
+- Last pushed: 2026-12-12T05:58:20Z
 - Topics: crds, dotnet, kubernetes, kubernetes-operator-sdk, operator, sdk
 
 ## Required manual review

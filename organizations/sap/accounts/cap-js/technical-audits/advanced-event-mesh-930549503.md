@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:13:54+00:00
+- Generated: 2026-12-14T09:23:39+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript, CAP CDS
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @cap-js/advanced-event-mesh, @cap-js/cds-test, @cap-js/sqlite, @sap-cloud-sdk/resilience, @sap/cds, @sap/xb-msg-amqp-v100, solclientjs
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json, tests/simple/package.json
 - Sampled source files: cds-plugin.js
 - Git tree state: captured
-- Evidence fingerprint: c0e433f2842d407180b8b8ad5e5aad1031f9914305c433744e6c06c38e643e1f
+- Evidence fingerprint: 2711b353143b52b5630dea452dde37416991201c59fb3f7a6eeac3c9be79488b
 
 ## Unverified / unknown
 

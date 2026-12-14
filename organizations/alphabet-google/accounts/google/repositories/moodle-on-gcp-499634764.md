@@ -6,8 +6,8 @@
 - Repository: [google/moodle-on-gcp](https://github.com/google/moodle-on-gcp)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/moodle-on-gcp/blob/main/README.md)
-- README blob SHA: 1abde08f76f77ed2960111f4505cc6a884220cb9
-- README bytes captured: 2614
+- README blob SHA: b7657e989becadafb71b42a932cc9d2406d19f11
+- README bytes captured: 3454
 - README truncated at capture limit: False
 - Repository ID: 499634764
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:58:37+00:00
+- Captured: 2026-12-14T07:32:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,6 +35,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Documentation
 - Basic installation
 - Post-installation
+- Usage attribution
 
 ## README section evidence excerpts
 
@@ -50,18 +51,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 109,317 |
-| Python | 25,982 |
-| PHP | 746 |
+| Shell | 206,893 |
+| HCL | 100,228 |
+| Python | 30,864 |
+| PHP | 19,629 |
+| JavaScript | 17,400 |
+| Dockerfile | 955 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- No recognised manifests found or captured
+- tests/load/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
-- Manifest capture state: none_found
+- Manifest capture state: captured
 
 ## Lifecycle metadata
 
@@ -69,10 +73,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 74
-- Forks at capture: 27
-- Last updated: 2026-11-18T21:52:27Z
-- Last pushed: 2026-11-18T21:10:53Z
+- Stars at capture: 75
+- Forks at capture: 28
+- Last updated: 2026-12-13T12:30:32Z
+- Last pushed: 2026-12-13T08:15:03Z
 - Topics: Not supplied
 
 ## Required manual review

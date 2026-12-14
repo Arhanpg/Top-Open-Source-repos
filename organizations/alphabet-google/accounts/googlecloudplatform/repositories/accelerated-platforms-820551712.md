@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:36:32+00:00
+- Captured: 2026-12-14T05:31:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,11 +58,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 1,428,671 |
-| Shell | 946,204 |
-| Python | 890,748 |
+| HCL | 1,433,819 |
+| Python | 981,648 |
+| Shell | 951,205 |
 | Go | 56,146 |
-| Dockerfile | 55,068 |
+| Dockerfile | 55,946 |
 | JavaScript | 33,457 |
 | Go Template | 30,649 |
 | HTML | 20,586 |
@@ -73,7 +73,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- requirements.txt (capture: captured) — dependency clues: fsspec, gcsfs, google-cloud-storage, jsonpickle, pandas, preshed, pyyaml, ray, spacy, thejsonlogger
+- requirements.txt (capture: captured) — dependency clues: fsspec, gcsfs, google-cloud-storage, jsonpickle, pandas, preshed, pyarrow, pyyaml, ray, spacy, thejsonlogger
 - .devcontainer/Dockerfile (capture: captured)
 - .devcontainer/dependencies/package.json (capture: captured) — dependency clues: prettier
 - .devcontainer/dependencies/requirements.txt (capture: captured) — dependency clues: black, isort
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 110
+- Stars at capture: 111
 - Forks at capture: 39
-- Last updated: 2026-11-12T04:33:35Z
-- Last pushed: 2026-12-04T22:21:26Z
+- Last updated: 2026-12-10T11:51:35Z
+- Last pushed: 2026-12-13T14:53:27Z
 - Topics: Not supplied
 
 ## Required manual review

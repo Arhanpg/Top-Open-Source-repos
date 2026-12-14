@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:03:25+00:00
+- Generated: 2026-12-14T09:13:09+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Rust, Shell, JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: envy, generate-readme, log, semver, serde, snafu
 - Build/package tools: Cargo manifest
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: Cargo.toml, sources/Cargo.toml, packages/settings-defaults/Cargo.toml, packages/settings-migrations/Cargo.toml, packages/settings-plugins/Cargo.toml, sources/bottlerocket-release/Cargo.toml
 - Sampled source files: sources/api/datastore/src/deserialization/mod.rs, sources/api/datastore/src/lib.rs, sources/api/datastore/src/serialization/mod.rs, sources/api/migration/migration-helpers/src/lib.rs
 - Git tree state: captured
-- Evidence fingerprint: 08a3441e92be1772c817efdee38e952472c235299f005a5a592591f69967a3f4
+- Evidence fingerprint: 9e76a405dfdca51006a806ef735a0cdf91470da10a4621bb3ec4d05712682477
 
 ## Unverified / unknown
 

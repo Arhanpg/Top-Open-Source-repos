@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:27:11+00:00
+- Captured: 2026-12-14T05:45:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,40 +50,40 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| LLVM | 840,015,055 |
-| C++ | 589,925,913 |
-| C | 244,637,446 |
-| Assembly | 222,154,470 |
-| LLVM TableGen | 46,592,214 |
-| MLIR | 35,162,514 |
-| Python | 18,904,638 |
-| Fortran | 15,858,754 |
-| FIRRTL | 6,587,474 |
-| CMake | 5,610,043 |
-| Objective-C | 4,839,528 |
-| HLSL | 4,432,115 |
-| HTML | 2,342,600 |
-| Starlark | 2,234,041 |
-| HIP | 1,786,146 |
-| Cuda | 1,774,373 |
-| Objective-C++ | 1,399,739 |
-| SWIG | 418,288 |
-| Swift | 394,071 |
+| LLVM | 844,628,092 |
+| C++ | 591,949,333 |
+| C | 244,290,177 |
+| Assembly | 222,778,680 |
+| LLVM TableGen | 46,783,200 |
+| MLIR | 35,610,435 |
+| Python | 18,966,329 |
+| Fortran | 15,999,793 |
+| FIRRTL | 6,680,668 |
+| CMake | 5,667,083 |
+| Objective-C | 4,839,300 |
+| HLSL | 4,413,940 |
+| HTML | 2,343,160 |
+| Starlark | 2,245,826 |
+| HIP | 1,807,815 |
+| Cuda | 1,781,191 |
+| Objective-C++ | 1,399,365 |
+| SWIG | 423,613 |
+| Swift | 401,383 |
 | OCaml | 340,429 |
 | JavaScript | 294,866 |
-| Makefile | 273,136 |
-| Shell | 265,148 |
+| Makefile | 277,633 |
+| Shell | 266,354 |
 | Perl | 183,797 |
 | Awk | 127,345 |
-| TypeScript | 124,052 |
+| TypeScript | 125,265 |
 | Pawn | 85,606 |
 | Jupyter Notebook | 72,939 |
 | Emacs Lisp | 68,535 |
 | CSS | 66,117 |
-| Roff | 61,032 |
+| Roff | 61,242 |
 | Batchfile | 55,924 |
 | Mustache | 38,258 |
-| Groovy | 36,771 |
+| Groovy | 36,972 |
 | NASL | 35,217 |
 | Vim Script | 29,360 |
 | Dockerfile | 21,896 |
@@ -97,7 +97,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Linker Script | 4,387 |
 | TeX | 2,141 |
 | AMPL | 2,065 |
-| Wolfram Language | 1,985 |
+| Wolfram Language | 1,995 |
 | Go Template | 1,848 |
 | AppleScript | 1,429 |
 | POV-Ray SDL | 861 |
@@ -128,9 +128,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 1251
-- Forks at capture: 391
-- Last updated: 2026-12-05T23:12:29Z
-- Last pushed: 2026-12-06T09:18:49Z
+- Forks at capture: 392
+- Last updated: 2026-12-11T17:55:38Z
+- Last pushed: 2026-12-13T14:50:36Z
 - Topics: Not supplied
 
 ## Required manual review

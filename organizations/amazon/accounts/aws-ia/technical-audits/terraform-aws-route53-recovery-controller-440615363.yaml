@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-14T09:33:39+00:00'
+evidence_fingerprint: 71dc77d1d9b8dc995b2cc0e7632c6db50d2ea9e045a7fbb86da16958bd8a9ebb
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-route53-recovery-controller
+  repository_id: 440615363
+  url: https://github.com/aws-ia/terraform-aws-route53-recovery-controller
+  description: Terraform Module to deploy Route53 Application Recovery Controller components
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-28T03:25:54Z'
+  stars: 23
+  readme_url: https://github.com/aws-ia/terraform-aws-route53-recovery-controller/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ff6192fc39d712a833a804ac7c8834a47f1d52fe
+  manifest_paths:
+  - test/hcl_fixtures/sample_app/src/package.json
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 57779b8361f4ef90c11d57f41c1a8367e8d4d01d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Route53 Application Recovery Controller (Route 53 ARC) is a set of Route 53 features that help
+    you build applications with high availability. Route 53 ARC can continuously monitor your application's ability
+    to recover from failure and control recovery across multiple AWS Availability Zones, AWS Regions, and on-premises
+    environments. This Terraform module contains both Route 53 ARC readiness and recovery-cluster resources. You
+    can deploy only the readiness resources, or both. For more information about creating a resilience strategy
+    with Route 53 ARC, see Running recovery-oriented applications with Amazon Route 53 Application Recovery Controller,
+    AWS CI/CD tools, and Terraform.
+  why_used: Terraform Module to deploy Route53 Application Recovery Controller components
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - EJS
+    - JavaScript
+    - Go
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk
+    - body-parser
+    - ejs
+    - express
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: The primary configuration variable is cells_definition. With this variable, you specify the AWS resources
+    per Region that you want Route 53 ARC to monitor. See examples for working examples.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-route53-recovery-controller/blob/main/README.md
+  path: README.md
+  blob_sha: ff6192fc39d712a833a804ac7c8834a47f1d52fe
+  retrieved: true
+- type: manifest
+  path: test/hcl_fixtures/sample_app/src/package.json
+  blob_sha: b8bc8dc9455bfe91a187aaae8c2d848db663a21a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 48127
+    EJS: 4839
+    JavaScript: 2310
+    Go: 1251
+    Shell: 726
+- type: Git tree
+  status: captured
+  sha: 57779b8361f4ef90c11d57f41c1a8367e8d4d01d
+  truncated: false

@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/codejam-code-based-agents](https://github.com/SAP-samples/codejam-code-based-agents)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/codejam-code-based-agents/blob/main/README.md)
-- README blob SHA: 8e31811e60e4684c08c873573db72cb5d0e2ac4c
-- README bytes captured: 7386
+- README blob SHA: f2a4edc32a2db60b29e958b124d39779934690be
+- README bytes captured: 7515
 - README truncated at capture limit: False
 - Repository ID: 1134276266
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:31:47+00:00
+- Captured: 2026-12-14T06:44:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,7 +69,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 53,667 |
+| Python | 54,231 |
 | TypeScript | 27,734 |
 
 ## Build and dependency manifest paths
@@ -91,9 +91,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 71
-- Forks at capture: 42
+- Forks at capture: 44
 - Last updated: 2026-11-30T21:01:01Z
-- Last pushed: 2026-12-04T14:59:22Z
+- Last pushed: 2026-12-10T11:52:47Z
 - Topics: agents, ai, crewai, javascript, joule, langraph, python
 
 ## Required manual review

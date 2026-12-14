@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-solutions/automated-security-response-on-aws/blob/main/README.md)
 - README blob SHA: 4c4884477234db9caf7d26a990a4ffa17b3d37c7
+- README bytes captured: 49076
+- README truncated at capture limit: False
 - Repository ID: 285372365
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:33:09+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T05:23:52+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Feature request](https://github.com/aws-solutions/automated-security-response-on-aws/issues/new?assignees=&labels=feature-request%2C+enhancement&template=feature_request.md&title=) \| [🐛 Bug Report](https://github.com/aws-solutions/automated-security-response-on-aws/issues/new?assignees=&labels=bug%2C+triage&template=bug_report.md&title=) Automated Security Response (ASR) on AWS is a solution that enables AWS Security Hub customers to remediate findings with a single click using sets of predefined response and remediation actions called Playbooks. The remediations are implemented as AWS Systems Manager automation documents. The solution includes remediations for issues such as unused access keys, open security groups, weak account password policies, VPC flow logging configurations, and public S3 buckets. Remediations can also be configured to trigger automatically when findings appear in AWS Security Hub. The solution includes the playbook remediations for some of the security
+> a Linux client with Feature request](https://github.com/aws-solutions/automated-security-response-on-aws/issues/new?assignees=&labels=feature-request%2C+enhancement&template=feature_request.md&title=) \| [🐛
 
 ### README headings
 
@@ -59,6 +62,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Configuring API rate limits
 - Unit Tests
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Technology and requirements: Prerequisites for Customization
+
+> a Linux client with
+
+### Limitations and security: Automated Security Response on AWS
+
+> Feature request](https://github.com/aws-solutions/automated-security-response-on-aws/issues/new?assignees=&labels=feature-request%2C+enhancement&template=feature_request.md&title=) \| [🐛
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -81,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - source/package.json (capture: captured) — dependency clues: @asr/data-models, @aws-cdk/aws-bedrock-agentcore-alpha, @aws-lambda-powertools/batch, @aws-lambda-powertools/commons, @aws-lambda-powertools/logger, @aws-lambda-powertools/tracer, @aws-sdk/client-dynamodb, @aws-sdk/client-organizations, @aws-sdk/client-s3, @aws-sdk/client-sfn, @aws-sdk/client-ssm, @aws-sdk/lib-dynamodb, @aws-solutions-constructs/aws-cloudfront-s3, @aws-solutions-constructs/aws-eventbridge-sqs, @cdklabs/cdk-ssm-documents, @eslint/js, @types/aws-lambda, @types/jest, @types/js-yaml, @types/node
 - deployment/manifest-generator/package.json (capture: captured) — dependency clues: minimist
 - deployment/utils/package.json (capture: captured) — dependency clues: fast-check, jest
-- source/blueprints/pyproject.toml (capture: captured) — dependency clues: aws-lambda-powertools, urllib3
+- source/blueprints/pyproject.toml (capture: captured) — dependency clues: aws-lambda-powertools, boto3, urllib3
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -92,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 489
-- Forks at capture: 137
-- Last updated: 2026-11-19T21:56:07Z
-- Last pushed: 2026-11-18T15:54:57Z
+- Stars at capture: 490
+- Forks at capture: 136
+- Last updated: 2026-12-12T23:39:56Z
+- Last pushed: 2026-12-10T21:04:48Z
 - Topics: aws, aws-security-automation, aws-security-hub
 
 ## Required manual review

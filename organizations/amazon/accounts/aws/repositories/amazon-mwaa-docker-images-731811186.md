@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:33:00+00:00
+- Captured: 2026-12-14T07:10:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,11 +84,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,458,433 |
-| Shell | 320,169 |
-| PowerShell | 134,893 |
-| Jinja | 56,828 |
-| Dockerfile | 2,402 |
+| Python | 6,313,284 |
+| Shell | 358,716 |
+| PowerShell | 151,774 |
+| Jinja | 64,073 |
+| Dockerfile | 2,703 |
 
 ## Build and dependency manifest paths
 
@@ -110,10 +110,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 111
-- Forks at capture: 74
-- Last updated: 2026-11-06T18:54:47Z
-- Last pushed: 2026-12-03T17:52:52Z
+- Stars at capture: 112
+- Forks at capture: 75
+- Last updated: 2026-12-07T05:06:46Z
+- Last pushed: 2026-12-11T17:58:46Z
 - Topics: Not supplied
 
 ## Required manual review

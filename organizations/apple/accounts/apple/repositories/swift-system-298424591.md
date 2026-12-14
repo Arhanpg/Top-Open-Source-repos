@@ -6,8 +6,8 @@
 - Repository: [apple/swift-system](https://github.com/apple/swift-system)
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/swift-system/blob/main/README.md)
-- README blob SHA: 49441e28bc4bcb1ea6f86392cbb46aae8430d568
-- README bytes captured: 6966
+- README blob SHA: cb10e93ad05056d70779cf1d54501a02802fa943
+- README bytes captured: 6953
 - README truncated at capture limit: False
 - Repository ID: 298424591
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:36:31+00:00
+- Captured: 2026-12-14T09:09:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,9 +60,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 734,688 |
-| C | 17,130 |
-| CMake | 11,237 |
+| Swift | 767,868 |
+| C | 42,927 |
+| CMake | 11,351 |
+| Python | 2,181 |
 
 ## Build and dependency manifest paths
 
@@ -84,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1440
-- Forks at capture: 165
-- Last updated: 2026-12-05T23:12:43Z
-- Last pushed: 2026-12-05T19:18:11Z
+- Stars at capture: 1439
+- Forks at capture: 167
+- Last updated: 2026-12-13T11:33:54Z
+- Last pushed: 2026-12-13T05:11:18Z
 - Topics: file-descriptor, file-path, posix
 
 ## Required manual review

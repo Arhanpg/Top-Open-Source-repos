@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/rapidsai/build-planning/blob/main/README.md)
 - README blob SHA: 5fe91f88ebe8ae483092ff81b152a225aa9a0cc3
+- README bytes captured: 28
+- README truncated at capture limit: False
 - Repository ID: 730796060
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,15 +22,22 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:16:35+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-14T05:28:02+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
 > No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
 - Build Planning for RAPIDS
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+No selected README section excerpts were captured.
 
 ## GitHub language statistics
 
@@ -55,8 +64,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Unknown
 - Stars at capture: 1
 - Forks at capture: 6
-- Last updated: 2026-11-18T12:40:09Z
-- Last pushed: 2026-05-27T22:15:11Z
+- Last updated: 2026-12-02T21:19:16Z
+- Last pushed: 2026-12-11T15:51:49Z
 - Topics: Not supplied
 
 ## Required manual review

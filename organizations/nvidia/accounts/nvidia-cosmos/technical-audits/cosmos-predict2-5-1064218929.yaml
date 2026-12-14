@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:05:57+00:00'
-evidence_fingerprint: 2707bd74ea8ac5a15ef23236a19e8aec4028d6eb1aade01095b8b884947a2287
+generated_at: '2026-12-14T09:15:40+00:00'
+evidence_fingerprint: 669c74cadff115f576fc3e91f22de5331c1f421b58a1ba10c89b17beaeb1bd54
 repository_metadata:
   company: NVIDIA
   account: nvidia-cosmos
@@ -51,7 +51,11 @@ analysis:
     for simulating and predicting the future state of the world in the form of video.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    - Just
     frameworks_and_libraries: []
     dependencies:
     - albumentations
@@ -159,7 +163,11 @@ evidence_sources:
   blob_sha: 352dc349100a1f7081b7830bd918280f5e4bd638
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 8188340
+    Shell: 34490
+    Dockerfile: 11400
+    Just: 5726
 - type: Git tree
   status: captured
   sha: fbcbed7b4d6e877f662b6a001de2159457157992

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:05:18+00:00
+- Captured: 2026-12-14T08:58:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 117
 - Forks at capture: 149
 - Last updated: 2026-09-26T03:32:28Z
-- Last pushed: 2026-12-02T12:53:21Z
+- Last pushed: 2026-12-09T12:52:32Z
 - Topics: azure, javascript, microsoft-learn, nodejs, npm, tutorial, tutorial-exercises
 
 ## Required manual review

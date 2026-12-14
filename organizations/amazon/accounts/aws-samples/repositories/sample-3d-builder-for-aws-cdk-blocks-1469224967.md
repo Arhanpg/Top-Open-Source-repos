@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:06:22+00:00
+- Captured: 2026-12-14T05:52:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-27T21:18:18Z
-- Last pushed: 2026-11-30T14:31:56Z
+- Last pushed: 2026-12-11T00:56:25Z
 - Topics: amazon-bedrock, aws, aws-cdk, cdk-blocks, react, react-three-fiber, sample, threejs, typescript
 
 ## Required manual review

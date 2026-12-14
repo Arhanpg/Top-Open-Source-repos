@@ -6,8 +6,8 @@
 - Repository: [sap-tutorials/meta-tutorials](https://github.com/sap-tutorials/meta-tutorials)
 - Default branch: main
 - README: [Open upstream README](https://github.com/sap-tutorials/meta-tutorials/blob/main/README.MD)
-- README blob SHA: 851b95e10f203db2d2a20bd2b0d25b2ef9381cd0
-- README bytes captured: 1272
+- README blob SHA: b542a2092aaaf60dcb474ce7b08ed7bcf53e4c3b
+- README bytes captured: 2445
 - README truncated at capture limit: False
 - Repository ID: 491909372
 - Evidence state: evidence captured; manual review pending
@@ -23,25 +23,26 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:16:11+00:00
+- Captured: 2026-12-14T06:44:15+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This repository is one
+> This repository contains the
 
 ### README headings
 
-- Tutorials for https://developers.sap.com
-- How to contribute
+- SAP Developers — Tutorial Authoring Tutorials (`meta-tutorials`)
+- Authoring Workflow (Single-Repo)
+- Canonical Documentation & Support
 - License
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Getting started and usage: Tutorials for https://developers.sap.com
+### Getting started and usage: SAP Developers — Tutorial Authoring Tutorials (`meta-tutorials`)
 
-> This repository is one
+> This repository contains the
 
 ## GitHub language statistics
 
@@ -69,7 +70,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-10T15:19:25Z
-- Last pushed: 2026-12-03T20:05:10Z
+- Last pushed: 2026-12-13T13:18:35Z
 - Topics: Not supplied
 
 ## Required manual review

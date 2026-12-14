@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:08:16+00:00'
-evidence_fingerprint: 2117a1702de1f6eb86a1f58a3fc352f67f7bb11798a742ef9a6c52657ea3fbc5
+generated_at: '2026-12-14T09:17:59+00:00'
+evidence_fingerprint: bde63c03cca266b1fd4b193b599e0b95475e65bde2be39af32c348ca2adaeef9
 repository_metadata:
   company: Siemens
   account: Siemens
@@ -39,7 +39,11 @@ analysis:
     with support for post-quantum hybrid X.509 certificates
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - RobotFramework
+    - Makefile
+    - Shell
     frameworks_and_libraries: []
     dependencies:
     - Flask
@@ -99,7 +103,11 @@ evidence_sources:
   blob_sha: 7380424ad3d1b74f33d10db735e55b7242b50641
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 4316275
+    RobotFramework: 1215620
+    Makefile: 8056
+    Shell: 1314
 - type: Git tree
   status: captured
   sha: 4d56068df1a7ed288e9fd8a34d87ddbaef5ed739

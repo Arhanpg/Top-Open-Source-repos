@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:10:03+00:00'
-evidence_fingerprint: 05e0a6a971274da28d8c30bc8f5dcb6f73f6597bb58f1d6cf1433fc01305d8b1
+generated_at: '2026-12-14T09:19:47+00:00'
+evidence_fingerprint: 1705b9c25aa4788149cc98df78d95fa1fb014e5f84365c62ed90c81aa25e8fec
 repository_metadata:
   company: Amazon
   account: aws-controllers-k8s
@@ -39,7 +39,12 @@ analysis:
   why_used: ACK Service controller for AWS Certificate Manager (ACM)
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Go
+    - Go Template
+    - Smarty
+    - Makefile
     frameworks_and_libraries: []
     dependencies:
     - acktest
@@ -162,7 +167,12 @@ evidence_sources:
   blob_sha: f2350130b123a0a7f8472962d81f754f570e1cae
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 64567
+    Go: 56954
+    Go Template: 9648
+    Smarty: 7091
+    Makefile: 565
 - type: Git tree
   status: captured
   sha: 555e4abee93afcb75b9bb10a7db0db8dd3a35c4c

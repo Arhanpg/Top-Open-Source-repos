@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:57:50+00:00
+- Captured: 2026-12-14T08:50:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1467
-- Forks at capture: 615
-- Last updated: 2026-12-03T13:31:12Z
-- Last pushed: 2026-12-01T19:32:15Z
+- Stars at capture: 1468
+- Forks at capture: 616
+- Last updated: 2026-12-09T15:08:00Z
+- Last pushed: 2026-12-09T16:16:04Z
 - Topics: build, docker, google-cloud-build, google-cloud-platform, google-containers
 
 ## Required manual review

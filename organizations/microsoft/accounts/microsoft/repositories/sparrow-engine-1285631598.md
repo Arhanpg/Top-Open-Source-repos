@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T07:13:24+00:00
+- Captured: 2026-12-14T06:42:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,8 +88,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 3,606,037 |
-| Python | 413,053 |
+| Rust | 3,708,286 |
+| Python | 423,067 |
 | Shell | 382,972 |
 | C | 100,489 |
 | Cuda | 53,455 |
@@ -106,7 +106,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - sparrow-engine/sparrow-engine-client/pyproject.toml (capture: captured) — dependency clues: httpx, pytest, pytest-httpserver
 - sparrow-engine/sparrow-engine-core/Cargo.toml (capture: captured) — dependency clues: ab_glyph, hound, image, ndarray, realfft, rubato, serde, serde_json, sha2, sparrow-engine-types, tempfile, toml, tracing
 - sparrow-engine/sparrow-engine-cpu/Cargo.toml (capture: captured) — dependency clues: cbindgen, csbindgen, half, image, log, ndarray, ort, serde, serde_json, serial_test, sparrow-engine-core, sparrow-engine-types, tempfile, tracing
-- sparrow-engine/sparrow-engine-gpu/Cargo.toml (capture: captured) — dependency clues: cbindgen, csbindgen, cudarc, fast_image_resize, half, image, ndarray, nvjpeg-sys, ort, realfft, serde, serde_json, serial_test, sha2, sparrow-engine-core, sparrow-engine-types, sparrow_engine_cpu, tracing, tracing-subscriber
+- sparrow-engine/sparrow-engine-gpu/Cargo.toml (capture: captured) — dependency clues: cbindgen, csbindgen, cudarc, fast_image_resize, half, image, ndarray, nvjpeg-sys, ort, realfft, serde, serde_json, serial_test, sha2, sparrow-engine-core, sparrow-engine-types, sparrow_engine_cpu, tempfile, tracing, tracing-subscriber
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -117,10 +117,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 17
-- Forks at capture: 3
-- Last updated: 2026-11-28T23:13:28Z
-- Last pushed: 2026-12-05T04:57:55Z
+- Stars at capture: 18
+- Forks at capture: 4
+- Last updated: 2026-12-07T10:47:33Z
+- Last pushed: 2026-12-10T19:42:46Z
 - Topics: Not supplied
 
 ## Required manual review

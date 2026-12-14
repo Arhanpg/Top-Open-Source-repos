@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:11:20+00:00
+- Captured: 2026-12-14T07:25:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,7 +52,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,814,720 |
+| Python | 5,868,271 |
 | Shell | 154,044 |
 | C++ | 58,169 |
 | Dockerfile | 4,130 |
@@ -79,8 +79,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: NOASSERTION
 - Stars at capture: 362
 - Forks at capture: 73
-- Last updated: 2026-12-04T20:24:15Z
-- Last pushed: 2026-12-05T01:06:50Z
+- Last updated: 2026-12-10T08:56:36Z
+- Last pushed: 2026-12-12T07:30:31Z
 - Topics: Not supplied
 
 ## Required manual review

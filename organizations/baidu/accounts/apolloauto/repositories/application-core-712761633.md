@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/ApolloAuto/application-core/blob/main/README.md)
 - README blob SHA: 2153c2142a55bdd8e86d940652b9d08a1fb47882
+- README bytes captured: 2809
+- README truncated at capture limit: False
 - Repository ID: 712761633
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:43:47+00:00
+- Captured: 2026-12-14T05:35:51+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Apollob包管理开发调试样例工程，使用方法参考包管理安装方式 . ├── core # 依赖包配置，包括apollo核心包，以及一些工具包 ├── profiles # 整车应用配置，以单lidar、双camera车型为例 ├── .env* # 环境配置文件，包括容器名、镜像源等 ├── .workspace.json* # 软件包源配置文件，包括依赖的软件版本号 ├── .buildtool* # 编译配置文件 ├── setup.sh # 用于切换x86_64和aarch64架构配置 ├── kill_all.sh # 停止所有apollo相关进程 └── WORKSPACE # bazel 的配置 如果您没有安装过Apollo环境管理工具，请参考 安装 Apollo 环境管理工具 进行安装。 如果您之前安装过AEM版本，11.0版本需要升级aem到最新版本，请现在宿主机环境执行: sudo apt update sudo apt install apollo-neo-env-manager-dev --reinstall 如果第一次安装，请在`git clone`后执行以下命令： bash setup.sh aem start aem enter buildtool build buildtool map get sunnyvale aem profile use sample aem bootstrap restart --plus 如果是从旧版升级（9.0.0-rc-r1或更老的版本），请在退出容器后`git pull`更新代码，然后执行以下命令： bash setup.sh aem enter buildtool upgrade buildtool build buildtool map get sunnyvale aem profile use sample aem bootstrap restart --plus
+> Apollob包管理开发调试样例工程，使用方法参考包管理安装方式
 
 ### README headings
 
@@ -50,6 +52,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - 切换车辆配置 (您可以参考profiles目录下的sample编写自己的profile配置)
 - 启动Dreamview+
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Apollo Core Workspace
+
+> Apollob包管理开发调试样例工程，使用方法参考包管理安装方式
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -57,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 23,874 |
-| Shell | 6,833 |
+| Shell | 7,184 |
 | Starlark | 165 |
 
 ## Build and dependency manifest paths
@@ -78,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 17
 - Forks at capture: 19
 - Last updated: 2026-02-01T13:27:26Z
-- Last pushed: 2026-01-26T06:40:02Z
+- Last pushed: 2026-12-10T08:54:57Z
 - Topics: Not supplied
 
 ## Required manual review

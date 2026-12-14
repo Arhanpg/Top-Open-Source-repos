@@ -6,8 +6,8 @@
 - Repository: [aws/amazon-ssm-agent](https://github.com/aws/amazon-ssm-agent)
 - Default branch: mainline
 - README: [Open upstream README](https://github.com/aws/amazon-ssm-agent/blob/mainline/README.md)
-- README blob SHA: e8cbf9b6cecfbdf4542dab9689ce5e602b8ffc45
-- README bytes captured: 17045
+- README blob SHA: f64b46964cce799a166e38fe58a2b5695101dc28
+- README bytes captured: 17614
 - README truncated at capture limit: False
 - Repository ID: 50468899
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:10:41+00:00
+- Captured: 2026-12-14T07:41:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,9 +71,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 11,002,462 |
+| Go | 11,040,543 |
 | Java | 1,064,687 |
-| Shell | 86,968 |
+| Shell | 86,970 |
 | Makefile | 38,859 |
 | PowerShell | 9,442 |
 | Smithy | 6,710 |
@@ -101,9 +101,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1158
-- Forks at capture: 363
-- Last updated: 2026-11-19T23:51:45Z
-- Last pushed: 2026-11-09T23:51:56Z
+- Forks at capture: 365
+- Last updated: 2026-11-29T05:49:24Z
+- Last pushed: 2026-12-09T20:22:08Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-agentcore-enterprise-platform](https://github.com/aws-samples/sample-agentcore-enterprise-platform)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agentcore-enterprise-platform/blob/main/README.md)
-- README blob SHA: f14cffbc9a551482a2e3b30f5646a4e2b02c6c97
-- README bytes captured: 26458
+- README blob SHA: 38f903db32e563f7c8c34153890310c465382161
+- README bytes captured: 26535
 - README truncated at capture limit: False
 - Repository ID: 1330929050
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:05:34+00:00
+- Captured: 2026-12-14T07:06:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,7 +53,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Build a smaller scope instead
 - Build a design in CI/CD
 - Use the guided run for explanations and checks after each module
-- The script needs bash 4 or newer. macOS includes bash 3.2.
+- The script needs bash 4.4 or newer. macOS includes bash 3.2.
 - Install a newer version with `brew install bash`, then run `bash scripts/deploy.sh ...`.
 - Verify
 - AWS_REGION is optional: the tools read the region you deployed with
@@ -88,14 +88,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,500,851 |
-| Shell | 198,960 |
+| Python | 1,560,017 |
+| Shell | 199,942 |
 | HTML | 57,436 |
 | JavaScript | 43,769 |
 | CSS | 36,876 |
 | HCL | 16,333 |
 | Dockerfile | 15,081 |
 | Makefile | 2,317 |
+| Cedar | 1,182 |
 
 ## Build and dependency manifest paths
 
@@ -118,9 +119,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 29
-- Forks at capture: 11
+- Forks at capture: 12
 - Last updated: 2026-12-03T13:13:03Z
-- Last pushed: 2026-12-04T14:06:24Z
+- Last pushed: 2026-12-11T12:45:18Z
 - Topics: a2a-protocol, agentcore, agentcore-agent, agentcore-gateway, agentcore-identity, agentcore-runtime, agentic-ai, agentic-ai-architecture, agentic-ai-platform, ai, amazon-bedrock-agentcore, claude, enterprise-ai, generative-ai, langgraph, mcp, multi-agent-systems, observability, security, strands-agents
 
 ## Required manual review

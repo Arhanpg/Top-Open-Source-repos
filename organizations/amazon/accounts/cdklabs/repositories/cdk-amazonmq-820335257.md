@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:18:23+00:00
+- Captured: 2026-12-14T06:57:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -103,7 +103,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 3
 - Last updated: 2026-04-14T15:32:52Z
-- Last pushed: 2026-12-02T07:47:25Z
+- Last pushed: 2026-12-07T22:09:14Z
 - Topics: activemq, cdk, rabbitmq
 
 ## Required manual review

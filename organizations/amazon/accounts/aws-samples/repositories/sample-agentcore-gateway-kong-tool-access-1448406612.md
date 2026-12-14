@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:09:34+00:00
+- Captured: 2026-12-14T07:19:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-06T18:14:59Z
-- Last pushed: 2026-11-06T15:49:09Z
+- Last pushed: 2026-12-11T06:29:27Z
 - Topics: agents, bedrock-agentcore, security
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [Azure/pytest-azurepipelines](https://github.com/Azure/pytest-azurepipelines)
 - Default branch: master
 - README: [Open upstream README](https://github.com/Azure/pytest-azurepipelines/blob/master/README.rst)
-- README blob SHA: bfcf24f75496e98138639dd8d639512ae09c6511
-- README bytes captured: 5689
+- README blob SHA: ffb6014715179eea84f4808e27e5beac196cceab
+- README bytes captured: 7156
 - README truncated at capture limit: False
 - Repository ID: 166488829
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T05:10:42+00:00
+- Captured: 2026-12-14T08:52:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,14 +64,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 124
+- Stars at capture: 125
 - Forks at capture: 45
-- Last updated: 2026-10-28T03:57:05Z
-- Last pushed: 2026-10-28T03:57:57Z
+- Last updated: 2026-12-08T20:22:15Z
+- Last pushed: 2026-12-08T20:14:46Z
 - Topics: Not supplied
 
 ## Required manual review

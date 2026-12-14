@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:51:39+00:00
+- Captured: 2026-12-14T07:36:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 645,447 |
-| Java | 401,965 |
+| Java | 407,412 |
 | C++ | 62,639 |
 | Ruby | 41,308 |
 | PHP | 37,901 |
@@ -98,7 +98,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 5
 - Last updated: 2026-11-10T01:23:05Z
-- Last pushed: 2026-12-04T20:30:36Z
+- Last pushed: 2026-12-11T01:25:54Z
 - Topics: aws, aws-s3, boto3, client-side-encryption, cryptography, s3
 
 ## Required manual review

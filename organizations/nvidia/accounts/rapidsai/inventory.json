@@ -446,26 +446,29 @@
       "open_issues": 103,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/build-planning/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "5fe91f88ebe8ae483092ff81b152a225aa9a0cc3",
       "readme_excerpt": "",
-      "readme_headings": [],
+      "readme_headings": [
+        "Build Planning for RAPIDS"
+      ],
       "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
       "manifest_paths": [],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:16:35+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T05:28:02+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "readme_sections": [],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 28,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null
     },
     "rapidsai/ccache-feedstock": {
       "id": 282245494,
@@ -1111,23 +1114,107 @@
         "segmentation"
       ],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/cucim/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "62c72f8374e8fb6b5f2e7df637263a87591b8680",
+      "readme_excerpt": "See build instructions. The plugin decodes with",
+      "readme_headings": [
+        "NVIDIA cuCIM",
+        "Install cuCIM",
+        "Conda",
+        "[Conda (stable)](https://anaconda.org/rapidsai/cucim)",
+        "[Conda (nightlies)](https://anaconda.org/rapidsai-nightly/cucim)",
+        "[PyPI](https://pypi.org/project/cucim/)",
+        "Notebooks",
+        "Downloading sample images",
+        "cuslide2 Plugin",
+        "Enabling cuslide2",
+        "Requirements",
+        "Test Scripts",
+        "Download a sample SVS file and run the test",
+        "Or test with your own SVS file",
+        "Test with a Philips TIFF file",
+        "List available test options",
+        "Build/Install from Source",
+        "Contributing Guide",
+        "Acknowledgments",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Build/Install from Source",
+          "excerpt": "See build instructions."
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "The plugin decodes with"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 7280,
+      "languages_bytes": {
+        "Jupyter Notebook": 13668040,
+        "Python": 3893190,
+        "C++": 1098645,
+        "C": 170182,
+        "CMake": 164182,
+        "Cuda": 57891,
+        "Shell": 55336,
+        "Dockerfile": 62
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "CMakeLists.txt",
+          "sha": "c56db5cdd05780806557ac1e5b3387aa2dcddddd",
+          "size": 9664,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "benchmarks/CMakeLists.txt",
+          "sha": "628e720627208b7ab5140d74d366bd911cdd7187",
+          "size": 2316,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cpp/CMakeLists.txt",
+          "sha": "5d85e7aeb95affbee366a99b5eac1df672eaf82a",
+          "size": 10964,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "docs/Makefile",
+          "sha": "ab142fa0020ba2bca1145a6ee76adb80f4a9b937",
+          "size": 738,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "gds/CMakeLists.txt",
+          "sha": "d81656cfa2a9ac5465e97992d9bf25bc771a033c",
+          "size": 3328,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "python/CMakeLists.txt",
+          "sha": "333221c570af15d0d25559fe477a5776d3024bf1",
+          "size": 8704,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T11:03:56+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T05:37:39+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -1318,23 +1405,88 @@
         "rapids"
       ],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/cugraph/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "c4980a642136eda2e7b39a58ef9abf20a3421a51",
       "readme_excerpt": "",
-      "readme_headings": [],
+      "readme_headings": [
+        "Table of contents",
+        "read data into a cuDF DataFrame using read_csv",
+        "We now have data as edge pairs",
+        "create a Graph using the source (src) and destination (dst) vertex pairs",
+        "Let's now get the PageRank score of each vertex by calling cugraph.pagerank",
+        "Let's look at the top 10 PageRank Score",
+        "Projects that use cuGraph",
+        "<div align=\"center\"><img src=\"img/rapids_logo.png\" width=\"265px\"/></div> Open GPU Data Science <a name=\"rapids\"></a>",
+        "Apache Arrow on GPU  <a name=\"arrow\"></a>"
+      ],
       "readme_sections": [],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 6486,
+      "languages_bytes": {
+        "Cuda": 6615612,
+        "C++": 3256186,
+        "Python": 1768214,
+        "C": 1345232,
+        "Jupyter Notebook": 1127998,
+        "Cython": 726768,
+        "CMake": 120717,
+        "Shell": 87147,
+        "Standard ML": 6517,
+        "Dockerfile": 3585,
+        "HTML": 2352
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "89a09d3da60008bf1bbdde81d76648baed6bad75",
+          "size": 956,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": ".devcontainer/Dockerfile",
+          "sha": "21a54d49173db717ff7cd7c84092e47f7f261db4",
+          "size": 1636,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cpp/CMakeLists.txt",
+          "sha": "bf700bb73768ddfb56cf5208aff7ab5e4e7565fb",
+          "size": 32670,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cpp/libcugraph_etl/CMakeLists.txt",
+          "sha": "d37a7dd8f7d29c9d9aed8da37eca9873c1cdbf61",
+          "size": 7081,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cpp/tests/CMakeLists.txt",
+          "sha": "87e43842a5f7c945ce51719b3a2020ac866c2769",
+          "size": 57404,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "python/cugraph/CMakeLists.txt",
+          "sha": "3aa9280dd8a95913dff28103cafd67c7d52ed545",
+          "size": 1133,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T11:12:56+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T05:46:52+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -1367,23 +1519,40 @@
         "rapids"
       ],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/cugraph-docs/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "da26defb44e7817650cb3cad789d16f72d6fc7cc",
       "readme_excerpt": "",
       "readme_headings": [],
       "readme_sections": [],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 1138,
+      "languages_bytes": {
+        "Shell": 11334
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "f13c87ef75dadfe46e648def6b6a90c72b48b121",
+          "size": 1322,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "docs/cugraph-docs/Makefile",
+          "sha": "ac16367ef52c68e6a858da5344082cf089af6bf6",
+          "size": 793,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T11:21:21+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T05:55:27+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -1410,23 +1579,96 @@
       "open_issues": 23,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/cugraph-gnn/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "083f0396a7383e2ce05641e72551416858047486",
+      "readme_excerpt": "cuGraph-GNN supports the creation",
+      "readme_headings": [
+        "News",
+        "Table of contents",
+        "<div align=\"center\"><img src=\"img/rapids_logo.png\" width=\"265px\"/></div> Open GPU Data Science <a name=\"rapids\"></a>",
+        "Apache Arrow on GPU  <a name=\"arrow\"></a>"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "cuGraph-GNN supports the creation"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 4580,
+      "languages_bytes": {
+        "Cuda": 831774,
+        "Python": 720406,
+        "C++": 647369,
+        "Cython": 95917,
+        "Shell": 71515,
+        "C": 59753,
+        "CMake": 26580,
+        "HTML": 2352,
+        "Dockerfile": 1636
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "5662e9f0662e4ff03ee13396b00461f1f2cf3a6e",
+          "size": 882,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": ".devcontainer/Dockerfile",
+          "sha": "1283563fe665a2d0efba7c01335f25b161fae333",
+          "size": 1636,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cpp/CMakeLists.txt",
+          "sha": "bf007aa6004f95ac7280301ebb11f407c7c3b82b",
+          "size": 10474,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cpp/bench/CMakeLists.txt",
+          "sha": "32d7aec540c610c06597670249e3ec89a9dc9107",
+          "size": 2038,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cpp/tests/CMakeLists.txt",
+          "sha": "bef779695bd7345002ad4400cef2ee6045b2b5da",
+          "size": 5694,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "python/cugraph-pyg/pyproject.toml",
+          "sha": "e4b3a8a4a300a0542488e553bb9911be217bcfce",
+          "size": 2637,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cupy-cuda13x",
+            "numpy",
+            "pandas",
+            "pylibcugraph",
+            "pylibwholegraph",
+            "pytest",
+            "pytest-cov",
+            "raft-dask"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T11:28:58+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T06:03:27+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -2465,23 +2707,69 @@
       "open_issues": 91,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/dask-cuda/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "49748f82078677d288ac5e35b812de0cc2dd6c55",
+      "readme_excerpt": "Dask CUDA ========= Various",
       "readme_headings": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "Dask CUDA ========= Various"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 644,
+      "languages_bytes": {
+        "Python": 346626,
+        "Shell": 15926
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "c53638ce30b6bd898632224a14d7199724d165ee",
+          "size": 5107,
+          "content_status": "captured",
+          "dependency_hints": [
+            "click",
+            "cuda-core",
+            "cudf-cu12",
+            "cudf-cu13",
+            "dask-cudf-cu12",
+            "dask-cudf-cu13",
+            "distributed-ucxx-cu12",
+            "distributed-ucxx-cu13",
+            "numpy",
+            "numpydoc",
+            "nvidia-ml-py",
+            "nvidia-sphinx-theme",
+            "pandas",
+            "pytest",
+            "pytest-cov",
+            "pytest-rerunfailures",
+            "pytest-timeout",
+            "rapids-dask-dependency",
+            "sphinx",
+            "sphinx-click",
+            "zict"
+          ]
+        },
+        {
+          "path": "docs/Makefile",
+          "sha": "b375ac0f2e7f7c752a1e7b12006372f4e4991d10",
+          "size": 716,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T11:36:21+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T06:11:03+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -2872,23 +3160,38 @@
       "open_issues": 6,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/dask-upstream-testing/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "24f49eaf494449988166dc47b5f0f988838d2c32",
+      "readme_excerpt": "This repository contains the scripts to run Dask's gpu-marked tests on a schedule and dask-dependent tests from some downstream libraries.",
+      "readme_headings": [
+        "Dask Upstream Testing",
+        "Version Policy",
+        "Workflow Dispatch",
+        "Version Upgrades",
+        "RAPIDS version update"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Dask Upstream Testing",
+          "excerpt": "This repository contains the scripts to run Dask's gpu-marked tests on a schedule and dask-dependent tests from some downstream libraries."
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
+      "readme_bytes": 2052,
+      "languages_bytes": {
+        "Shell": 10547,
+        "Python": 932
+      },
+      "languages_status": "captured",
+      "manifest_status": "none_found",
       "manifest_paths": [],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T11:43:33+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T06:18:15+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -3053,23 +3356,113 @@
       "open_issues": 18,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/dependency-file-generator/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "8132faf7e33c6c435b46968b587aebac44dcd185",
+      "readme_excerpt": "rapids-dependency-file-generator is available on The dependencies.yaml file has",
+      "readme_headings": [
+        "rapids-dependency-file-generator",
+        "Installation",
+        "Usage",
+        "`dependencies.yaml` Format",
+        "`files` Key",
+        "`extras`",
+        "Rattler recipes (`conda-recipe-v1`)",
+        "`channels` Key",
+        "`dependencies` Key",
+        "`common` Key",
+        "`specific` Key",
+        "`matrices` Key",
+        "How Dependency Lists Are Merged",
+        "or",
+        "or",
+        "Additional CLI Notes",
+        "install cudf packages built in CI and test them in newly created environment..."
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "rapids-dependency-file-generator is available on"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "`dependencies.yaml` Format",
+          "excerpt": "The dependencies.yaml file has"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 17775,
+      "languages_bytes": {
+        "Python": 98107,
+        "Shell": 3116
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "ba2765831c3a659674b599ce1234c7f7a8f5b218",
+          "size": 749,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@semantic-release/exec",
+            "@semantic-release/git",
+            "semantic-release"
+          ]
+        },
+        {
+          "path": "pyproject.toml",
+          "sha": "80d85ab1115636393802b43af234e619d66adbf5",
+          "size": 1933,
+          "content_status": "captured",
+          "dependency_hints": [
+            "PyYAML",
+            "jsonschema",
+            "tomlkit"
+          ]
+        },
+        {
+          "path": "docs/Makefile",
+          "sha": "1ef3d588e83d23ab960651dda5154027609587db",
+          "size": 660,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "tests/examples/nested-pyproject/pyproject.toml",
+          "sha": "22ff89f7805e029142cadb20fd56d47ffccfd630",
+          "size": 51,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "tests/examples/overlapping-deps/output/expected/pyproject.toml",
+          "sha": "5a5b5adc428bbbab76e69eceeb92ac4091bccd08",
+          "size": 648,
+          "content_status": "captured",
+          "dependency_hints": [
+            "scipy"
+          ]
+        },
+        {
+          "path": "tests/examples/pyproject_matrix/output/expected/pyproject.toml",
+          "sha": "a850744b3093f8eba977230c534ed396772bf3e4",
+          "size": 901,
+          "content_status": "captured",
+          "dependency_hints": [
+            "numpy",
+            "scikit-image",
+            "scikit-learn",
+            "scipy"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T11:50:34+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T06:25:04+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -3096,23 +3489,111 @@
       "open_issues": 40,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/deployment/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "f3d386efcecca14d325bb69fafe0a9e6762d77d7",
+      "readme_excerpt": "This repository contains the source for the It explains how to install, configure, and operate NVIDIA CUDA-X libraries for data science across local systems, GPU",
+      "readme_headings": [
+        "NVIDIA CUDA-X Deployment Documentation for Data Science",
+        "Repository Layout",
+        "Build Locally",
+        "Published Documentation"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "NVIDIA CUDA-X Deployment Documentation for Data Science",
+          "excerpt": "This repository contains the source for the It explains how to install, configure, and operate NVIDIA CUDA-X libraries for data science across local systems, GPU"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 3292,
+      "languages_bytes": {
+        "Jupyter Notebook": 5304791,
+        "Python": 242951,
+        "JavaScript": 17456,
+        "CSS": 9792,
+        "Dockerfile": 8051,
+        "Shell": 4410,
+        "HTML": 1599,
+        "Jinja": 1480,
+        "Batchfile": 769,
+        "Makefile": 638
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "Makefile",
+          "sha": "d0c3cbf1020d5c292abdedf27627c6abe25e2293",
+          "size": 638,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "pyproject.toml",
+          "sha": "b24270b79c955e8d48941f6d317ae39e65ff7020",
+          "size": 1898,
+          "content_status": "captured",
+          "dependency_hints": [
+            "myst-nb",
+            "myst-parser",
+            "nbsphinx",
+            "numpydoc",
+            "nvidia-sphinx-theme",
+            "pre-commit",
+            "python-frontmatter",
+            "sphinx",
+            "sphinx-autobuild",
+            "sphinx-copybutton",
+            "sphinx-design",
+            "sphinx-llm",
+            "sphinx-reredirects",
+            "sphinxcontrib-mermaid"
+          ]
+        },
+        {
+          "path": "source/examples/rapids-custom-docker/requirements.txt",
+          "sha": "867f25909ed89347b26c2b79aedf2552ca9b69e7",
+          "size": 68,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cudf-cu13"
+          ]
+        },
+        {
+          "path": "source/examples/rapids-sagemaker-higgs/Dockerfile",
+          "sha": "d76a8ad764cba4673125859a2cd9b0dfe1a15945",
+          "size": 671,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "source/examples/cuml-ray-hpo/setup/pyproject.toml",
+          "sha": "275c80f788d287ee27e01d4585468978bad9a900",
+          "size": 288,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cuml-cu12",
+            "ipykernel",
+            "ipywidgets",
+            "jupyterlab-nvdashboard",
+            "ray"
+          ]
+        },
+        {
+          "path": "source/examples/fraud-detection-mlops-pipeline/triton/Dockerfile",
+          "sha": "7b17825a4ae5a969a08d202fc117d89e09495c3e",
+          "size": 2543,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T11:57:12+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T06:31:04+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -3200,23 +3681,48 @@
       "open_issues": 22,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/devcontainers/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "ef43c89488d7438da939a69b710287c893501046",
+      "readme_excerpt": "This repository contains features and workflows for building development containers to support local dev and CI for NVIDIA RAPIDS, CCCL, and Legate. We've chosen to",
+      "readme_headings": [
+        "RAPIDS [devcontainers](https://containers.dev/)",
+        "For details on using the RAPIDS devcontainers, see [`USAGE.md`](USAGE.md).",
+        "For details on contributing to this repository, see [`DEVELOP.md`](DEVELOP.md).",
+        "See the list of `rapidsai/devcontainers` tags [on DockerHub](https://hub.docker.com/r/rapidsai/devcontainers/tags)."
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "RAPIDS [devcontainers](https://containers.dev/)",
+          "excerpt": "This repository contains features and workflows for building development containers to support local dev and CI for NVIDIA RAPIDS, CCCL, and Legate. We've chosen to"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 810,
+      "languages_bytes": {
+        "Shell": 691172,
+        "PowerShell": 21939,
+        "Dockerfile": 2889,
+        "Python": 1774,
+        "GDB": 123
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "image/.devcontainer/Dockerfile",
+          "sha": "a5fca818dd80dad12fa742d3bfe68b602a512e90",
+          "size": 163,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T12:03:23+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T06:37:04+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -3588,23 +4094,72 @@
       "open_issues": 21,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/docker/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "743fdb3294382144166366ee560c7e16eb85b12e",
+      "readme_excerpt": "This repository contains the end-user docker images for RAPIDS.",
+      "readme_headings": [
+        "`rapidsai/docker`",
+        "Image types",
+        "Base image",
+        "Notebooks image",
+        "Image tags",
+        "Environment Variables",
+        "Bind Mounts",
+        "Contributing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "`rapidsai/docker`",
+          "excerpt": "This repository contains the end-user docker images for RAPIDS."
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 2478,
+      "languages_bytes": {
+        "Shell": 21701,
+        "Dockerfile": 14226,
+        "Python": 6911,
+        "jq": 1833
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "Dockerfile",
+          "sha": "e90239f3707edf430c189208e58c6cb8fef8d652",
+          "size": 8827,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "pyproject.toml",
+          "sha": "60305275e9801b560b33c0da060fe0bf05f281d1",
+          "size": 625,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cuvs-bench/cpu/Dockerfile",
+          "sha": "21bc774b649d534a7c09ad0ba999f8a11017814b",
+          "size": 2025,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cuvs-bench/gpu/Dockerfile",
+          "sha": "5fb53baa00e27dd16ace05d1b0fb6638f93acbf6",
+          "size": 3374,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T12:09:11+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T06:42:52+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -3631,23 +4186,72 @@
       "open_issues": 20,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/docs/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "1297450ce4953a06e3f5576a2f8295432a956a69",
+      "readme_excerpt": "docs.rapids.ai continues to host",
+      "readme_headings": [
+        "NVIDIA CUDA-X libraries for Data Science Documentation",
+        "Build the site",
+        "Validation",
+        "Publishing",
+        "Compatibility site",
+        "Repository layout"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Compatibility site",
+          "excerpt": "docs.rapids.ai continues to host"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 1907,
+      "languages_bytes": {
+        "HTML": 330197,
+        "Python": 81559,
+        "CSS": 16210,
+        "Shell": 8025,
+        "JavaScript": 4136,
+        "Makefile": 719
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "Makefile",
+          "sha": "dc2c053f77d5de302e080ab1d2d5349b57400568",
+          "size": 719,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "pyproject.toml",
+          "sha": "7ad85ffe4d26ccfb275241969d1dd5fb82f1d6b6",
+          "size": 964,
+          "content_status": "captured",
+          "dependency_hints": [
+            "beautifulsoup4",
+            "boto3",
+            "html5lib",
+            "jinja2",
+            "myst-parser",
+            "nvidia-sphinx-theme",
+            "python-dateutil",
+            "python-frontmatter",
+            "pyyaml",
+            "sphinx",
+            "sphinx-copybutton",
+            "sphinx-design",
+            "sphinx-notfound-page"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T12:14:47+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T06:48:28+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -3930,23 +4534,47 @@
       "open_issues": 6,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/gha-tools/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "13067b87353361ad6027859c913e052b39242335",
+      "readme_excerpt": "This tools repo can",
+      "readme_headings": [
+        "gha-tools",
+        "Install gha-tools",
+        "Environment variables and variable naming conventions",
+        "Managing CI artifacts",
+        "Testing Scripts Locally",
+        "Using uv"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Install gha-tools",
+          "excerpt": "This tools repo can"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 3286,
+      "languages_bytes": {
+        "Shell": 89446,
+        "Python": 37209
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "3adf87f850ab32357668a2c6627f6874817512b9",
+          "size": 347,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T12:20:11+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T06:53:51+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -4264,23 +4892,49 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/gputreeshap/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "e7f1aff7dbaf4af863d389d2305f821d6b15d199",
+      "readme_excerpt": "GPUTreeShap uses very little",
+      "readme_headings": [
+        "GPUTreeShap",
+        "Using GPUTreeShap",
+        "Performance",
+        "Memory usage",
+        "References"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Memory usage",
+          "excerpt": "GPUTreeShap uses very little"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 4377,
+      "languages_bytes": {
+        "C++": 69584,
+        "Cuda": 49590,
+        "CMake": 10262,
+        "Python": 9343,
+        "Shell": 4861
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "CMakeLists.txt",
+          "sha": "dd1b48a3e234e548af5a4ab90c4226bd5df2c6e8",
+          "size": 3935,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-24T06:14:27+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T06:59:15+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -4307,23 +4961,105 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/gqe/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "d9766e45ab30e037aabc6ffd4c8359d2367ae9bc",
+      "readme_excerpt": "Optional components, each guarded",
+      "readme_headings": [
+        "GPU Query Engine (GQE)",
+        "Build GQE",
+        "Run GQE",
+        "... run load_tpch.py, gqe-cli, etc. ...",
+        "Creating tables and loading data",
+        "Single-character columns",
+        "Creating `EXTERNAL` tables from Parquet files without loading into memory",
+        "Running queries",
+        "TPC-H workflow",
+        "Run a single query",
+        "Run several",
+        "Run all 22 queries",
+        "Run all 22 queries and validate each against reference Parquet results",
+        "Configuration",
+        "Environment variables",
+        "In-memory table serialization",
+        "Failed writes",
+        "Morsel executor",
+        "CUDA device and NUMA affinity",
+        "Partition pruning",
+        "Experimental features",
+        "Tuning",
+        "Contributors"
+      ],
+      "readme_sections": [
+        {
+          "category": "Features and capabilities",
+          "heading": "Experimental features",
+          "excerpt": "Optional components, each guarded"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 21277,
+      "languages_bytes": {
+        "C++": 7889531,
+        "Cuda": 637862,
+        "CMake": 151235,
+        "Rust": 150129,
+        "Python": 51571,
+        "LLVM TableGen": 17949,
+        "Shell": 15627,
+        "Dockerfile": 5913
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "CMakeLists.txt",
+          "sha": "c8433771ad59eb253fcc48f7f2710915efcd0a86",
+          "size": 16476,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Dockerfile",
+          "sha": "3adea8e5cb69ed4686d4bbd4366ae0f710d741ee",
+          "size": 4534,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": ".devcontainer/Dockerfile",
+          "sha": "c740e2b9eb49bb0e9d74c82823886c4247176c11",
+          "size": 1379,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "benchmark/CMakeLists.txt",
+          "sha": "7fff7c43e7b3c0819f3f0f2db029f39e7e6fa44b",
+          "size": 2180,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "include/CMakeLists.txt",
+          "sha": "e13cdccfbbd332c9ce546a6a21199dbaba8307b8",
+          "size": 747,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "proto/CMakeLists.txt",
+          "sha": "199dedd477c216dbec59128176b456282cf4d8d0",
+          "size": 1624,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T12:25:36+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:04:04+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -4354,23 +5090,126 @@
         "gqe"
       ],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/gqe-bench/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "a079d6117369aa3a25efe0d66aa1850edf926e6c",
+      "readme_excerpt": "The commands below assume Python3 interpreter DuckDB Python",
+      "readme_headings": [
+        "GPU Query Executor (GQE) benchmarking suite",
+        "Installation",
+        "Benchmarking",
+        "JSON5 Configuration",
+        "Query Sources",
+        "Pretuned Mode",
+        "Output",
+        "Analysis scripts",
+        "Usage",
+        "Options",
+        "Examples",
+        "Kernel: effective (end-to-end) kernel time",
+        "Kernel: total kernel time excluding a kernel pattern",
+        "IO: total HtoD copy time from pinned host memory within the NVTX range",
+        "IO: effective in-memory read task time (GQE NVTX ranges merged)",
+        "IO: total decompression engine decompress time",
+        "Pre-commit Hooks",
+        "Setup",
+        "Usage",
+        "Data generation and validation generation scripts",
+        "Dependencies",
+        "Timing and profiling plugin",
+        "What it records",
+        "Nsight Systems",
+        "Multi-GPU aggregation",
+        "Generated constants and files",
+        "Constants shared by the plugin and the runner",
+        "Generated files",
+        "Physical-plan protos",
+        "NVTX range names come from GQE"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "The commands below assume"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Dependencies",
+          "excerpt": "Python3 interpreter DuckDB Python"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 18947,
+      "languages_bytes": {
+        "Python": 771318,
+        "C++": 192675,
+        "CMake": 30261,
+        "Cuda": 2075
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "CMakeLists.txt",
+          "sha": "74bb02652f58037ec4c892916062bc1081a27943",
+          "size": 6245,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "pyproject.toml",
+          "sha": "e0df545883f77b7bc87c58454a2f8fda0881f3ba",
+          "size": 2651,
+          "content_status": "captured",
+          "dependency_hints": [
+            "database-benchmarking-tools",
+            "duckdb",
+            "json5",
+            "numpy",
+            "pandas",
+            "pyhwloc",
+            "pytest",
+            "sqlglot",
+            "tpchgen-cli"
+          ]
+        },
+        {
+          "path": "database_benchmarking_tools/pyproject.toml",
+          "sha": "c2239885c1562502643268234c27cbc8a4fcf272",
+          "size": 1037,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cuda-python",
+            "nvidia-ml-py"
+          ]
+        },
+        {
+          "path": "docs/Makefile",
+          "sha": "d4bb2cbb9eddb1bb1b4f366623044af8e4830919",
+          "size": 634,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "scripts/tpch_datagen/native/CMakeLists.txt",
+          "sha": "5d0a7b9cb00cc9f0e8b74e47dc0ad38070aa25ef",
+          "size": 1454,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "src/gqe_bench/nvtx_plugin/CMakeLists.txt",
+          "sha": "c70047f816259644753ef9e5a0afad40e595d3ed",
+          "size": 2358,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T12:30:35+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:08:28+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -4469,23 +5308,35 @@
       "open_issues": 7,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/integration/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "bd41fc2fcb02f8470d3b087f9edffb3358042b69",
+      "readme_excerpt": "RAPIDS - combined conda package for all of RAPIDS libraries",
+      "readme_headings": [
+        "<div align=\"left\"><img src=\"https://rapids.ai/assets/images/rapids_logo.png\" width=\"90px\"/>&nbsp; Integration",
+        "RAPIDS Meta-packages"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "<div align=\"left\"><img src=\"https://rapids.ai/assets/images/rapids_logo.png\" width=\"90px\"/>&nbsp; Integration",
+          "excerpt": "RAPIDS - combined conda package for all of RAPIDS libraries"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
+      "readme_bytes": 474,
+      "languages_bytes": {
+        "Shell": 18839,
+        "Python": 4237
+      },
+      "languages_status": "captured",
+      "manifest_status": "none_found",
       "manifest_paths": [],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T12:35:22+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:12:51+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -4589,23 +5440,139 @@
       "open_issues": 36,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/jupyterlab-nvdashboard/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "9bf08a2d9cd5d311c7272c6980faadfa74cb4aef",
+      "readme_excerpt": "JupyterLab-nvdashboard provides tools for The dashboard follows JupyterLab's",
+      "readme_headings": [
+        "JupyterLab NVdashboard",
+        "Demo",
+        "Table of Contents",
+        "Features",
+        "Brush for Time Series Charts",
+        "Synced Tooltips",
+        "Theme Compatibility",
+        "Light Theme",
+        "Dark Theme",
+        "GPU Accelerators",
+        "Version Compatibility",
+        "Installation",
+        "Conda",
+        "nightly version",
+        "stable version",
+        "stable version (conda-forge only)",
+        "PyPI",
+        "nightly version",
+        "stable version",
+        "Troubleshoot",
+        "Contributing Developers Guide"
+      ],
+      "readme_sections": [
+        {
+          "category": "Features and capabilities",
+          "heading": "Features",
+          "excerpt": "JupyterLab-nvdashboard provides tools for"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Theme Compatibility",
+          "excerpt": "The dashboard follows JupyterLab's"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 5529,
+      "languages_bytes": {
+        "TypeScript": 141544,
+        "Python": 28867,
+        "Shell": 10011,
+        "CSS": 5033,
+        "JavaScript": 2374
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "64d8f1d409231374f38e93da384224c418223ed2",
+          "size": 7284,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@jupyter/builder",
+            "@jupyterlab/application",
+            "@jupyterlab/apputils",
+            "@jupyterlab/coreutils",
+            "@jupyterlab/launcher",
+            "@jupyterlab/notebook",
+            "@jupyterlab/services",
+            "@jupyterlab/settingregistry",
+            "@jupyterlab/translation",
+            "@jupyterlab/ui-components",
+            "@lumino/application",
+            "@lumino/coreutils",
+            "@lumino/disposable",
+            "@lumino/messaging",
+            "@lumino/signaling",
+            "@lumino/widgets",
+            "@testing-library/dom",
+            "@testing-library/jest-dom",
+            "@testing-library/react",
+            "@testing-library/user-event",
+            "@types/d3-format",
+            "@types/d3-scale",
+            "@types/jest",
+            "@types/json-schema",
+            "@types/react",
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "css-loader",
+            "d3-format",
+            "d3-scale",
+            "eslint",
+            "eslint-config-prettier",
+            "eslint-plugin-prettier",
+            "jest",
+            "jest-environment-jsdom",
+            "jest-fetch-mock",
+            "npm-run-all",
+            "prettier",
+            "react",
+            "react-dom",
+            "react-virtualized-auto-sizer",
+            "recharts",
+            "rimraf",
+            "source-map-loader",
+            "style-loader",
+            "stylelint",
+            "stylelint-config-recommended",
+            "stylelint-config-standard",
+            "stylelint-csstree-validator",
+            "stylelint-prettier",
+            "ts-jest",
+            "typescript",
+            "webpack"
+          ]
+        },
+        {
+          "path": "pyproject.toml",
+          "sha": "262cb7ea91d83f3a9a290fe1482e3e3306ef8683",
+          "size": 4865,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cuda-bindings",
+            "cuda-core",
+            "jupyterlab",
+            "psutil",
+            "pytest",
+            "pytest-jupyter",
+            "tornado"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T12:40:11+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:17:16+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -4632,23 +5599,110 @@
       "open_issues": 88,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/kvikio/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "86df9730d2bc158690fe6f250627c9ca7fff8d94",
+      "readme_excerpt": "KvikIO (pronounced \"kuh-VICK-eye-oh\", see Object oriented API of",
+      "readme_headings": [
+        "KvikIO: High Performance File IO",
+        "Summary",
+        "Features",
+        "Documentation",
+        "Examples",
+        "Python",
+        "C++"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Summary",
+          "excerpt": "KvikIO (pronounced \"kuh-VICK-eye-oh\", see"
+        },
+        {
+          "category": "Features and capabilities",
+          "heading": "Features",
+          "excerpt": "Object oriented API of"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 2994,
+      "languages_bytes": {
+        "C++": 1002261,
+        "Python": 254144,
+        "Cython": 65618,
+        "CMake": 36240,
+        "Shell": 35335,
+        "Jupyter Notebook": 24422,
+        "Java": 9916,
+        "HTML": 2066,
+        "Dockerfile": 1418
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "c80387d7714b73a0ee5d13124f19eb817c48e307",
+          "size": 1065,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": ".devcontainer/Dockerfile",
+          "sha": "b7cca7d4f361e4bb9354b53dbae57d71b13c7c4f",
+          "size": 1418,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cpp/CMakeLists.txt",
+          "sha": "1db085acbd2988711253932e818b51bc9c6d4ec4",
+          "size": 12801,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "docs/Makefile",
+          "sha": "79f529b67da161db6d2b1726e24b426498cd3d73",
+          "size": 753,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "java/pom.xml",
+          "sha": "019e4a09666431877c08c0122af161eab48a3be1",
+          "size": 6540,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cmake-maven-plugin",
+            "cufile",
+            "jcuda",
+            "jcuda-natives",
+            "junit-jupiter-api",
+            "junit-jupiter-engine",
+            "junit-jupiter-params",
+            "junit-platform-surefire-provider",
+            "maven-clean-plugin",
+            "maven-compiler-plugin",
+            "maven-deploy-plugin",
+            "maven-install-plugin",
+            "maven-jar-plugin",
+            "maven-surefire-plugin"
+          ]
+        },
+        {
+          "path": "cpp/benchmarks/CMakeLists.txt",
+          "sha": "d2bed1a52e1a91b168e1f65af060976baadecd33",
+          "size": 1797,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T12:44:59+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:21:40+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -5184,23 +6238,87 @@
         "jit"
       ],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/librtcx/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "3de5a3e20990eeabd9b310e35a1a90f6f27f7477",
+      "readme_excerpt": "The cache examples use CMake >= 4.3 libzstd",
+      "readme_headings": [
+        "librtcx",
+        "Platforms Supported",
+        "Build-time Requirements",
+        "Dependencies",
+        "Building",
+        "Examples",
+        "1. CUDA C++ JIT Compilation and Caching",
+        "2. CUDA JIT Linking and Caching",
+        "3. Source-code Embedding",
+        "4. CUDA Binary Embedding"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Examples",
+          "excerpt": "The cache examples use"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Build-time Requirements",
+          "excerpt": "CMake >= 4.3 libzstd"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 9313,
+      "languages_bytes": {
+        "C++": 150205,
+        "CMake": 47298,
+        "Python": 8498,
+        "Shell": 8139,
+        "Cuda": 473
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "CMakeLists.txt",
+          "sha": "361bf98a8c1e76d5dfdae2693ae0632cf0320218",
+          "size": 11281,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "pyproject.toml",
+          "sha": "2f2186c65452508864ea743787956e89826883c1",
+          "size": 533,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "tests/CMakeLists.txt",
+          "sha": "ab64a903adda4b940918374d7738bb9227c96ed8",
+          "size": 1499,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "tests/cmake/CMakeLists.txt",
+          "sha": "2ee4e8f7c0b8467240c37f4d5e126c98b915144b",
+          "size": 2974,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "tests/cmake/consumer/CMakeLists.txt",
+          "sha": "a014cc24e3d49a8c1bab5f2b30dc346a1465966b",
+          "size": 1251,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T12:49:27+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:26:04+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -5846,23 +6964,102 @@
       "open_issues": 11,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/nvforest/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "c2a12bc7bbbe97918e2375773e98bd567a88105a",
+      "readme_excerpt": "You can install nvForest Please see the Installation",
+      "readme_headings": [
+        "nvForest - Highly Optimized Decision Tree Inference",
+        "Load XGBoost model for GPU inference",
+        "Run inference (X can be a NumPy array or CuPy array)",
+        "Train with scikit-learn (or load a saved model)",
+        "Load into nvForest for fast GPU inference",
+        "Supported Models",
+        "Inference Modes",
+        "Installation",
+        "Using Pip: need a suffix corresponding to your CUDA version, e.g. for CUDA 13:",
+        "Using Conda: need to specify the rapidsai channel",
+        "System Requirements",
+        "Build/Install from Source",
+        "Contributing",
+        "Contact",
+        "NVIDIA CUDA-X Libraries for Data Science"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "You can install nvForest"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "System Requirements",
+          "excerpt": "Please see the Installation"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 4408,
+      "languages_bytes": {
+        "C++": 296666,
+        "Python": 180222,
+        "Cuda": 67437,
+        "Shell": 41452,
+        "CMake": 33028,
+        "Cython": 16857,
+        "HTML": 2066,
+        "Dockerfile": 1636
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "19a6274861c9f18c04ef573164cafb99bd9364b5",
+          "size": 1186,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": ".devcontainer/Dockerfile",
+          "sha": "21a54d49173db717ff7cd7c84092e47f7f261db4",
+          "size": 1636,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cpp/CMakeLists.txt",
+          "sha": "c8ade062fb16272690547decbbeb98cf1ea0fe74",
+          "size": 15148,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "docs/Makefile",
+          "sha": "ecbceb826ba244ab3f3f968e4bcce67288490b24",
+          "size": 764,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cpp/tests/CMakeLists.txt",
+          "sha": "9492c9ffc2ccf21eeb4f252f19ef391e8f0eeaa5",
+          "size": 4158,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "python/libnvforest/CMakeLists.txt",
+          "sha": "7c66b92e2a2547a9386755de079309b5902231be",
+          "size": 1420,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T12:53:52+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:30:28+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -6013,23 +7210,97 @@
         "rapids"
       ],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/nx-cugraph/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "b4b431e355a486c2dd3748f5c7a85ab397989f03",
+      "readme_excerpt": "nx-cugraph can be installed **GPU:** NVIDIA Volta architecture",
+      "readme_headings": [
+        "<div align=\"left\"><img src=\"img/rapids_logo.png\" width=\"90px\"/>&nbsp;nx-cugraph - GPU Backend for NetworkX</div>",
+        "Description",
+        "🔍 Try it in Google Colab!",
+        "System Requirements",
+        "Installation",
+        "conda",
+        "CUDA 13",
+        "CUDA 12",
+        "CUDA 13",
+        "CUDA 12",
+        "pip",
+        "For CUDA 13.x:",
+        "For CUDA 12.x:",
+        "Enabling nx-cugraph",
+        "`NX_CUGRAPH_AUTOCONFIG` environment variable.",
+        "`backend=` keyword argument",
+        "Type-based dispatching",
+        "Supported Algorithms",
+        "[Algorithms](https://networkx.org/documentation/latest/reference/algorithms/index.html)",
+        "[Generators](https://networkx.org/documentation/latest/reference/generators.html)",
+        "Other",
+        "Contributing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "nx-cugraph can be installed"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "System Requirements",
+          "excerpt": "**GPU:** NVIDIA Volta architecture"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 41374,
+      "languages_bytes": {
+        "Jupyter Notebook": 3302194,
+        "Python": 549096,
+        "Shell": 26836,
+        "Dockerfile": 1588,
+        "Makefile": 394
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "Makefile",
+          "sha": "289556035c0facc4759d00fa5b7f3de27ae6fe30",
+          "size": 394,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "pyproject.toml",
+          "sha": "6bc7c8fddf57434e98d284660c9032d5e6f97bf4",
+          "size": 10740,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cudf",
+            "cupy-cuda13x",
+            "networkx",
+            "numpy",
+            "pandas",
+            "pylibcugraph",
+            "pytest",
+            "pytest-benchmark",
+            "pytest-cov",
+            "pytest-xdist",
+            "scipy"
+          ]
+        },
+        {
+          "path": ".devcontainer/Dockerfile",
+          "sha": "98aee0ec0eedee1620d06429bcf7b052e5b2fde6",
+          "size": 1588,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T12:58:16+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:34:54+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -6146,23 +7417,71 @@
       "open_issues": 10,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/pre-commit-hooks/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "02497b18567726e0b98dce8bd476bc55df633d5d",
+      "readme_excerpt": "This repository contains pre-commit hooks used by RAPIDS projects.",
+      "readme_headings": [
+        "pre-commit-hooks",
+        "Using hooks",
+        "Suppressing false positives",
+        "Included hooks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "pre-commit-hooks",
+          "excerpt": "This repository contains pre-commit hooks used by RAPIDS projects."
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 1354,
+      "languages_bytes": {
+        "Python": 694707,
+        "Shell": 507
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "093a39b0b3d8dda840b2c60f2a745562811e0efc",
+          "size": 1925,
+          "content_status": "captured",
+          "dependency_hints": [
+            "PyYAML",
+            "freezegun",
+            "gitpython",
+            "levenshtein",
+            "packaging",
+            "pre-commit",
+            "pytest",
+            "rapids-metadata",
+            "rapids-pre-commit-hooks",
+            "rich",
+            "tomlkit"
+          ]
+        },
+        {
+          "path": "tests/examples/verify-pyproject-license/fail/main/pyproject.toml",
+          "sha": "b52293ab0031ef10894524bc1d4903d9e56c00c3",
+          "size": 44,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "tests/examples/verify-pyproject-license/pass/main/pyproject.toml",
+          "sha": "2dd1a5431246a477935fb5dcadcdaaea5696ef9e",
+          "size": 33,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T13:02:40+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:39:18+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -6399,23 +7718,174 @@
         "telemetry"
       ],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/quent/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "8c4faa3fb80a5dc29c19eec19f26409f0bd8d4fd",
+      "readme_excerpt": "Quent &bull; &bull; Quent",
+      "readme_headings": [
+        "Try it",
+        "Explore the modeling approach",
+        "Status",
+        "Semantic modules",
+        "Quick example",
+        "Schema definition",
+        "Generating an instrumentation library",
+        "Instrumenting an application",
+        "Applying semantic modules",
+        "Cross-language integration",
+        "More information"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "Quent &bull; &bull; Quent"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 12146,
+      "languages_bytes": {
+        "Rust": 2863036,
+        "TypeScript": 2642438,
+        "Svelte": 131340,
+        "Python": 32977,
+        "C++": 32458,
+        "JavaScript": 31131,
+        "CSS": 27907,
+        "Shell": 3402,
+        "HTML": 3017,
+        "Dockerfile": 1599,
+        "C": 1250,
+        "Nix": 1114
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "Cargo.toml",
+          "sha": "07d36948210ae9e1f6dc642122a1c668fc587255",
+          "size": 5939,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Dockerfile",
+          "sha": "18c93faa3e180acb2dfd160f9a30ef1aa205d483",
+          "size": 647,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "proto/Cargo.toml",
+          "sha": "c9547505332c759ebe745049812eb180ccb0b417",
+          "size": 223,
+          "content_status": "captured",
+          "dependency_hints": [
+            "prost",
+            "tonic",
+            "tonic-prost",
+            "tonic-prost-build"
+          ]
+        },
+        {
+          "path": "ui/package.json",
+          "sha": "34c8dde41eb4168d849773d025da99ffdcdde154",
+          "size": 6232,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@playwright/test",
+            "@quent/client",
+            "@quent/components",
+            "@quent/hooks",
+            "@quent/schema",
+            "@quent/utils",
+            "@radix-ui/react-accordion",
+            "@radix-ui/react-collapsible",
+            "@radix-ui/react-dropdown-menu",
+            "@radix-ui/react-hover-card",
+            "@radix-ui/react-navigation-menu",
+            "@radix-ui/react-popover",
+            "@radix-ui/react-scroll-area",
+            "@radix-ui/react-select",
+            "@radix-ui/react-slot",
+            "@radix-ui/react-tabs",
+            "@tailwindcss/vite",
+            "@tanstack/react-query",
+            "@tanstack/react-query-devtools",
+            "@tanstack/react-router",
+            "@tanstack/react-router-devtools",
+            "@tanstack/react-table",
+            "@tanstack/react-virtual",
+            "@tanstack/router-cli",
+            "@tanstack/router-vite-plugin",
+            "@testing-library/jest-dom",
+            "@testing-library/react",
+            "@testing-library/user-event",
+            "@types/node",
+            "@types/react",
+            "@types/react-dom",
+            "@vitejs/plugin-react",
+            "@vitest/coverage-v8",
+            "@xyflow/react",
+            "class-variance-authority",
+            "clsx",
+            "echarts",
+            "echarts-for-react",
+            "elkjs",
+            "fflate",
+            "jotai",
+            "jotai-family",
+            "jsdom",
+            "lucide-react",
+            "msw",
+            "react",
+            "react-dom",
+            "react-resizable-panels",
+            "rollup-plugin-visualizer",
+            "tailwind-merge",
+            "tailwindcss",
+            "tailwindcss-animate",
+            "vite",
+            "vite-plus",
+            "vitest",
+            "zod"
+          ]
+        },
+        {
+          "path": "benchmarks/bench/Cargo.toml",
+          "sha": "d5810703c5ff272a6906dc80960b5dca958e0f88",
+          "size": 500,
+          "content_status": "captured",
+          "dependency_hints": [
+            "chrono",
+            "clap",
+            "comfy-table",
+            "quent-bench-types",
+            "serde",
+            "serde_json",
+            "statrs",
+            "sysinfo",
+            "tempfile"
+          ]
+        },
+        {
+          "path": "benchmarks/types/Cargo.toml",
+          "sha": "f75b58d25490985e2b700ab194955b921b9e13cf",
+          "size": 321,
+          "content_status": "captured",
+          "dependency_hints": [
+            "clap",
+            "serde",
+            "serde_json",
+            "strum"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T13:07:08+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:43:43+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -6657,23 +8127,104 @@
       "open_issues": 20,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/rapids-cmake/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "a0fea17c8cb3704b02c70bf53ae86d2d349d32ea",
+      "readme_excerpt": "This is a collection The rapids-cmake module is Complete online documentation for",
+      "readme_headings": [
+        "<div align=\"left\"><img src=\"https://rapids.ai/assets/images/rapids_logo.png\" width=\"90px\"/>&nbsp;rapids-cmake</div>",
+        "Overview",
+        "Installation",
+        "Usage",
+        "Components",
+        "cmake",
+        "cpm",
+        "cuda",
+        "cython",
+        "export",
+        "find",
+        "test",
+        "Overriding RAPIDS.cmake",
+        "Contributing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Overview",
+          "excerpt": "This is a collection"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "The rapids-cmake module is"
+        },
+        {
+          "category": "Architecture and design",
+          "heading": "Components",
+          "excerpt": "Complete online documentation for"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 6956,
+      "languages_bytes": {
+        "CMake": 985009,
+        "C++": 16630,
+        "Shell": 9434,
+        "Cuda": 5802,
+        "C": 2108,
+        "Cython": 770
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "CMakeLists.txt",
+          "sha": "19bf9df018927a57f4c319ebc6587f714181eaac",
+          "size": 1649,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "pyproject.toml",
+          "sha": "994fe26e6ccc04c9e1041e15379f4d0178e6f607",
+          "size": 1590,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "docs/Makefile",
+          "sha": "9d479271e69d48753f4b5035485041878fc0da27",
+          "size": 744,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "testing/CMakeLists.txt",
+          "sha": "e41866a25e64e05e523b8f002ac18b617a36fac9",
+          "size": 1285,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "examples/conda-support/CMakeLists.txt",
+          "sha": "076407fdbbc0d7a0d5d7b306087e0823e6aae01d",
+          "size": 2919,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "examples/cuda-features/CMakeLists.txt",
+          "sha": "4e0efa69352dd029e5efd7372b56ccf41cce023f",
+          "size": 2079,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T13:11:32+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:47:43+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -6700,23 +8251,56 @@
       "open_issues": 5,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/rapids-dask-dependency/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "759ae74905d37278f82a42d72fb920c86229903c",
+      "readme_excerpt": "This repository provides metapackages for pip and conda that centralize the Dask version dependency across RAPIDS. Dask's API instability means that each RAPIDS release must",
+      "readme_headings": [
+        "Dask Metapackage",
+        "Versioning the Metapackage Itself",
+        "Patching"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Dask Metapackage",
+          "excerpt": "This repository provides metapackages for pip and conda that centralize the Dask version dependency across RAPIDS. Dask's API instability means that each RAPIDS release must"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 1974,
+      "languages_bytes": {
+        "Python": 11969,
+        "Shell": 5247
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "f2b0e7b8d9480f4d5437a0a84518e35fb8232a3a",
+          "size": 1506,
+          "content_status": "captured",
+          "dependency_hints": [
+            "bokeh",
+            "dask",
+            "distributed",
+            "pytest"
+          ]
+        },
+        {
+          "path": "setup.py",
+          "sha": "87119dce6d7d5bac87da7f20df3f4242745080de",
+          "size": 541,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T13:15:55+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:51:42+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -7396,23 +8980,84 @@
       "open_issues": 103,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/rapidsmpf/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "ba4e240f9e520507a7e92e7139c511af1672a9ae",
+      "readme_excerpt": "Collection of multi-GPU, distributed memory algorithms. RapidsMPF provides a unified framework for asynchronous, multi-GPU pipelines using simple streaming primitives built using NVIDIA CUDA-X components.",
+      "readme_headings": [
+        "RapidsMPF",
+        "Documentation",
+        "Build from Source"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "RapidsMPF",
+          "excerpt": "Collection of multi-GPU, distributed memory algorithms. RapidsMPF provides a unified framework for asynchronous, multi-GPU pipelines using simple streaming primitives built using NVIDIA CUDA-X components."
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 1067,
+      "languages_bytes": {
+        "C++": 2405613,
+        "Cython": 437587,
+        "Python": 342764,
+        "CMake": 115763,
+        "Shell": 51440,
+        "Cuda": 26010,
+        "Dockerfile": 1611
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "30c45f8e3a48cf1749beb0f81accd5c7af98a771",
+          "size": 4923,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": ".devcontainer/Dockerfile",
+          "sha": "7a9ff10f9b2df32bef0b60e746858e90e6f2143d",
+          "size": 1611,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cpp/CMakeLists.txt",
+          "sha": "f899472519cf6e2bc8d8685ce19caf2716bffa6f",
+          "size": 17997,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "docs/Makefile",
+          "sha": "41044d0e754f1ec47c1c78f29497e295f930c71a",
+          "size": 786,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cpp/benchmarks/CMakeLists.txt",
+          "sha": "25c4084a4debea79ccd8cad26ce2ccbb332a676a",
+          "size": 2225,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cpp/examples/CMakeLists.txt",
+          "sha": "f8474e660bf09ef699424ab95c3cedab92f0538f",
+          "size": 1228,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T13:32:08+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:55:43+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -7587,23 +9232,118 @@
         "memory-management"
       ],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/rmm/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "94b098cf54e01a347500833cf884601e93ef64c2",
+      "readme_excerpt": "Achieving optimal performance in Please see the Installation",
+      "readme_headings": [
+        "NVIDIA RMM",
+        "Resources",
+        "Overview",
+        "Installation",
+        "System Requirements",
+        "pip",
+        "CUDA 13",
+        "CUDA 12",
+        "CUDA 13",
+        "CUDA 12",
+        "conda",
+        "Stable",
+        "Nightly",
+        "Building from Source",
+        "Get RMM Dependencies",
+        "Script to build RMM from source",
+        "create the conda environment (assuming in base `rmm` directory)",
+        "activate the environment",
+        "In the root rmm directory",
+        "Caching third-party dependencies",
+        "ABI versioning",
+        "Using RMM in a downstream CMake project",
+        "...",
+        "Using CPM to manage RMM",
+        "...",
+        "Using RMM in C++",
+        "Memory Resources",
+        "Stream-ordered Memory Allocation",
+        "Available Device Resources",
+        "`cuda_memory_resource`"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Overview",
+          "excerpt": "Achieving optimal performance in"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "System Requirements",
+          "excerpt": "Please see the Installation"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 36376,
+      "languages_bytes": {
+        "C++": 894872,
+        "Python": 127820,
+        "Cython": 109582,
+        "Cuda": 60765,
+        "CMake": 52178,
+        "Shell": 48392,
+        "HTML": 2065,
+        "C": 1666,
+        "Dockerfile": 1418
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "7d6296b8db909d59efbd31f271651178c6791144",
+          "size": 3520,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": ".devcontainer/Dockerfile",
+          "sha": "b7cca7d4f361e4bb9354b53dbae57d71b13c7c4f",
+          "size": 1418,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cpp/CMakeLists.txt",
+          "sha": "9239cf0d8fcbaf63ab7ae9b702e5d5f547d24916",
+          "size": 10455,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "docs/Makefile",
+          "sha": "4c6a7f0e43a0d0a4f0ca2712f3055ba36d93e07d",
+          "size": 765,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cpp/benchmarks/CMakeLists.txt",
+          "sha": "85948ac182442731ace93a8f309971d789853856",
+          "size": 3335,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cpp/tests/CMakeLists.txt",
+          "sha": "88744fe15044f19f4010023aac13872b6ad883a0",
+          "size": 11287,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T13:36:08+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T07:59:43+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -8249,23 +9989,55 @@
       "open_issues": 5,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/shared-actions/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "3ab3f2d5f756be7b82e65c9018bb4780fe24c35f",
+      "readme_excerpt": "Contains all of the shared composite actions used by RAPIDS. Several of these actions use a pattern that we refer to as \"dispatch actions.\" The",
+      "readme_headings": [
+        "shared-actions",
+        "Example dispatch action",
+        "Implementation action",
+        "Example calling workflow",
+        "Calling in child shared workflows"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "shared-actions",
+          "excerpt": "Contains all of the shared composite actions used by RAPIDS. Several of these actions use a pattern that we refer to as \"dispatch actions.\" The"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 4571,
+      "languages_bytes": {
+        "Shell": 69329,
+        "Python": 13758,
+        "XSLT": 4357,
+        "Dockerfile": 172
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "23c81e9fa9525b75bd713a22fcd8b5f529ce2845",
+          "size": 650,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "trigger-workflow-and-wait/Dockerfile",
+          "sha": "f50c05b48a7739851571fba06f5a3f3b85e0cf3c",
+          "size": 172,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T13:44:07+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T08:03:42+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -8292,23 +10064,43 @@
       "open_issues": 15,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/shared-workflows/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "f71109f74243f49e4b198ba03d5608209a0354de",
+      "readme_excerpt": "This repository contains reusable",
+      "readme_headings": [
+        "shared-workflows",
+        "Introduction",
+        "Folder Structure",
+        "Usage",
+        "matrix_filter",
+        "amd64",
+        "arm64",
+        "Package artifacts",
+        "Secrets",
+        "Docs preview status",
+        "Release catalog"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "This repository contains reusable"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
+      "readme_bytes": 5709,
+      "languages_bytes": {
+        "Shell": 59028
+      },
+      "languages_status": "captured",
+      "manifest_status": "none_found",
       "manifest_paths": [],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T13:48:07+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T08:07:42+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -9180,23 +10972,58 @@
       "open_issues": 8,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/ucx-wheels/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "0cc89f3c6deb004601387baf4c2c9db55d4a7a2f",
+      "readme_excerpt": "RAPIDS publishes multiple libraries",
+      "readme_headings": [
+        "UCX wheel building",
+        "Purpose",
+        "How UCX Wheels Are Built"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Purpose",
+          "excerpt": "RAPIDS publishes multiple libraries"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 2194,
+      "languages_bytes": {
+        "Python": 9171,
+        "Shell": 7939
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "dc7e57cfbcaa2e2316138be2b6165a3f319226a4",
+          "size": 264,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "python/libucx/pyproject.toml",
+          "sha": "00ef4dca455ab2cb499622a973cefe854151b000",
+          "size": 1427,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "python/libucx/setup.py",
+          "sha": "8facbd0e57e4ee3b396e1b0e877118c95659edcd",
+          "size": 4694,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T13:52:08+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T08:11:30+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -9223,23 +11050,111 @@
       "open_issues": 71,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/ucxx/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "c4848702c65cebb7ce358dadb898a3e6f5a9b781",
+      "readme_excerpt": "UCXX's conda packages and",
+      "readme_headings": [
+        "UCXX",
+        "Building",
+        "Environment setup",
+        "Faster conda dependency resolution",
+        "Convenience Script",
+        "C++",
+        "Python",
+        "Building and testing against a custom UCX installation",
+        "Running benchmarks",
+        "C++",
+        "Basic Usage",
+        "CUDA Memory Support",
+        "Server with CUDA device memory",
+        "Client with CUDA device memory",
+        "Server with CUDA managed memory (unified memory)",
+        "Client with CUDA managed memory",
+        "Server with CUDA async memory (with streams)",
+        "Client with CUDA async memory",
+        "CCCL Memory Support",
+        "Server with CCCL device memory pool",
+        "Client with CCCL device memory pool",
+        "Server with CCCL shared memory resource",
+        "Client with CCCL shared memory resource",
+        "Python",
+        "Synchronous",
+        "Thread progress without delayed notification NumPy transfer, 100 iterations",
+        "of single buffer with 100 bytes",
+        "Blocking progress without delayed notification RMM transfer between GPUs 0",
+        "and 3, 100 iterations of 2 buffers (using multi-buffer interface) each with",
+        "1 MiB"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Building and testing against a custom UCX installation",
+          "excerpt": "UCXX's conda packages and"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 9346,
+      "languages_bytes": {
+        "C++": 972304,
+        "Python": 498012,
+        "Cython": 100515,
+        "Shell": 81870,
+        "CMake": 37553,
+        "Dockerfile": 1463,
+        "C": 1241
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "872b95aa004e900afc8aa1e367812d93bc18acf7",
+          "size": 830,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": ".devcontainer/Dockerfile",
+          "sha": "9dabba0155e811cbcfa554bfd8ef64d1220351dc",
+          "size": 1463,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cpp/CMakeLists.txt",
+          "sha": "1135e4782122c97d4408a6ac76257a4e412f9169",
+          "size": 11532,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cpp/benchmarks/CMakeLists.txt",
+          "sha": "663ff58c53dabbe590c46cbf1f2c6c505f92f9a5",
+          "size": 3439,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cpp/examples/CMakeLists.txt",
+          "sha": "06d7dc3d787fe2b83d78b5b1ed87476371d74c48",
+          "size": 2136,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cpp/python/CMakeLists.txt",
+          "sha": "bcc4bcd26d401a11a906e2ce50e2345cf00f2edf",
+          "size": 4905,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T13:56:11+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T08:15:19+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -9424,23 +11339,155 @@
       "open_issues": 65,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/velox-testing/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "ba64b4ad42b04219334c8f162314eef0abad8b7c",
+      "readme_excerpt": "sccache has been integrated When --sccache is passed, The benchmarking infrastructure requires",
+      "readme_headings": [
+        "velox-testing",
+        "CI/CD Workflows",
+        "Velox Testing",
+        "`sccache` Usage",
+        "Setup",
+        "Velox Builds with sccache",
+        "Default: Remote S3 cache + local compilation (recommended)",
+        "Optional: Enable distributed compilation (may cause build differences such as additional warnings)",
+        "Pin a specific sccache version",
+        "Presto Builds with sccache",
+        "GPU native build with sccache",
+        "CPU native build with sccache",
+        "Pin a specific sccache version",
+        "Enable distributed compilation (use with caution)",
+        "How it Works",
+        "Velox Benchmarking",
+        "Prerequisites",
+        "Building for Benchmarks",
+        "Running Benchmarks",
+        "Basic Examples:",
+        "Run all TPC-H queries on both CPU and GPU (using defaults)",
+        "Run TPC-H Q6 on CPU only",
+        "Run TPC-H Q1 and Q6 on both CPU and GPU",
+        "Run TPC-H Q6 on GPU with profiling enabled",
+        "Custom output directory for results",
+        "Run TPC-H Q6 with 5 repetitions",
+        "Use custom data directory",
+        "Results",
+        "Presto Testing",
+        "Running Integration Tests"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "`sccache` Usage",
+          "excerpt": "sccache has been integrated"
+        },
+        {
+          "category": "Architecture and design",
+          "heading": "How it Works",
+          "excerpt": "When --sccache is passed,"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "The benchmarking infrastructure requires"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 22566,
+      "languages_bytes": {
+        "Shell": 444886,
+        "Python": 401482,
+        "Dockerfile": 31999,
+        "Jinja": 8008
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "c75c42c7b96172db4f8cc27373842073f2d5aa2d",
+          "size": 1040,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": ".devcontainer/Dockerfile",
+          "sha": "a1926ee1bf799a34aab73432f46f86a2cc06e02a",
+          "size": 3942,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "benchmark_data_tools/requirements.txt",
+          "sha": "c4e8f889396d4eb2750691cf9475bb22ce3d6f10",
+          "size": 294,
+          "content_status": "captured",
+          "dependency_hints": [
+            "certifi",
+            "charset-normalizer",
+            "click",
+            "duckdb",
+            "httpx",
+            "idna",
+            "presto-python-client",
+            "psutil",
+            "pyarrow",
+            "pytest",
+            "requests",
+            "six",
+            "urllib3"
+          ]
+        },
+        {
+          "path": "benchmark_reporting_tools/requirements.txt",
+          "sha": "d4ed1efa4381207b07c39898de1d258b3ac3c967",
+          "size": 14,
+          "content_status": "captured",
+          "dependency_hints": [
+            "httpx"
+          ]
+        },
+        {
+          "path": "template_rendering/requirements.txt",
+          "sha": "ab427eee52587bf69b07fcb7fe491cd1e75bb162",
+          "size": 12,
+          "content_status": "captured",
+          "dependency_hints": [
+            "Jinja2"
+          ]
+        },
+        {
+          "path": "presto/testing/requirements.txt",
+          "sha": "8803ecb21e72baf8fb83d09768e723cde57a8d39",
+          "size": 319,
+          "content_status": "captured",
+          "dependency_hints": [
+            "Pygments",
+            "certifi",
+            "charset-normalizer",
+            "click",
+            "duckdb",
+            "idna",
+            "iniconfig",
+            "packaging",
+            "pandas",
+            "pluggy",
+            "presto-python-client",
+            "pyarrow",
+            "pytest",
+            "requests",
+            "simple-term-menu",
+            "six",
+            "sqlglot",
+            "urllib3"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T14:03:53+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T08:19:09+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -9577,23 +11624,33 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-12-13T14:53:23+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/rapidsai/workflows/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "3fdd8adfe0f8e3cce2bb5cedab028014ab04b7e6",
+      "readme_excerpt": "This repository contains RAPIDS nightly build/test workflows.",
+      "readme_headings": [
+        "workflows"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "workflows",
+          "excerpt": "This repository contains RAPIDS nightly build/test workflows."
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
+      "readme_bytes": 75,
+      "languages_bytes": {
+        "Shell": 1549
+      },
+      "languages_status": "captured",
+      "manifest_status": "none_found",
       "manifest_paths": [],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T10:43:43+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-14T05:17:45+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -9889,5 +11946,5 @@
   "repository_count": 133,
   "retrieved_at": "2026-12-13T14:53:31+00:00",
   "enrichment_cursor": "rapidsai/velox-testing",
-  "last_enrichment_run_at": "2026-12-06T14:03:53+00:00"
+  "last_enrichment_run_at": "2026-12-14T08:19:09+00:00"
 }

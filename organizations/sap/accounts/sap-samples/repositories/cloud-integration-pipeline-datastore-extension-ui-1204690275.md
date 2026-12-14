@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T20:55:57+00:00
+- Captured: 2026-12-14T06:38:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,7 +73,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 87,153 |
+| JavaScript | 90,319 |
 | CAP CDS | 10,489 |
 | HTML | 1,087 |
 | CSS | 159 |
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 3
 - Last updated: 2026-10-29T04:43:09Z
-- Last pushed: 2026-11-18T09:08:41Z
+- Last pushed: 2026-12-09T14:35:10Z
 - Topics: cap, capire, integration, sample, sap, sap-btp, sap-cap, sap-cds, sap-fiori, sap-integration-suite
 
 ## Required manual review

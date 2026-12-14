@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:34:46+00:00
+- Captured: 2026-12-14T05:53:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 4,492,539 |
+| Swift | 4,506,040 |
 | C | 49,599 |
 | Python | 30,370 |
 | CMake | 28,564 |
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3942
-- Forks at capture: 417
-- Last updated: 2026-12-06T02:39:01Z
-- Last pushed: 2026-12-05T09:56:23Z
+- Stars at capture: 3943
+- Forks at capture: 420
+- Last updated: 2026-12-12T13:30:53Z
+- Last pushed: 2026-12-13T12:09:36Z
 - Topics: Not supplied
 
 ## Required manual review

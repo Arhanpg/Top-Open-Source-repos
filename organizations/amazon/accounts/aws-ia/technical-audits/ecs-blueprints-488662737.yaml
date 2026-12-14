@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:02:29+00:00'
-evidence_fingerprint: 0145e41550d7b8f02d86d51e8e564bd12d6f314b3b8db3c212cfd18f1230631b
+generated_at: '2026-12-14T09:12:12+00:00'
+evidence_fingerprint: ef1212ced21c896e027188cb253e25d62ba1e4a1234b7a3fd59bb3db8757568d
 repository_metadata:
   company: Amazon
   account: aws-ia
@@ -41,7 +41,18 @@ analysis:
   why_used: Configure and deploy complete ECS solutions with Terraform or CDK
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - HCL
+    - Python
+    - JavaScript
+    - EJS
+    - TypeScript
+    - Shell
+    - CSS
+    - Dockerfile
+    - HTML
+    - Batchfile
+    - Makefile
     frameworks_and_libraries: []
     dependencies:
     - aws-cdk-lib
@@ -105,7 +116,18 @@ evidence_sources:
   blob_sha: 423c6a2d2cd5c53f4d0d027daa23a7124fafe159
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    HCL: 370758
+    Python: 284597
+    JavaScript: 37499
+    EJS: 17516
+    TypeScript: 16630
+    Shell: 15140
+    CSS: 4760
+    Dockerfile: 3846
+    HTML: 872
+    Batchfile: 437
+    Makefile: 59
 - type: Git tree
   status: captured
   sha: 801338452c703ace0c2295de285f3a121ac1cc3a
