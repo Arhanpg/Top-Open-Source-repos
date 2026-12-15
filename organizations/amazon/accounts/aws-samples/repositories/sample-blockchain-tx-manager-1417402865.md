@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T21:01:37+00:00
+- Captured: 2026-12-15T08:00:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -121,7 +121,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-10T22:10:50Z
-- Last pushed: 2026-11-10T21:35:19Z
+- Last pushed: 2026-12-11T19:25:46Z
 - Topics: amazon-dynamodb, aws-cdk, aws-lambda, aws-nitro-enclaves, aws-samples, blockchain, ethereum, evm, nonce-management, rust
 
 ## Required manual review

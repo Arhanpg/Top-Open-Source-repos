@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T21:02:00+00:00
+- Captured: 2026-12-15T08:02:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-24T18:12:13Z
-- Last pushed: 2026-11-24T16:46:10Z
+- Last pushed: 2026-12-11T07:32:57Z
 - Topics: agentic-ai, connect
 
 ## Required manual review

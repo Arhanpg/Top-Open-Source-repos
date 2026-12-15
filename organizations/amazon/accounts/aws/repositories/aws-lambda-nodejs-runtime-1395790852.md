@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:08:59+00:00
+- Captured: 2026-12-15T07:08:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 11
+- Stars at capture: 13
 - Forks at capture: 0
-- Last updated: 2026-12-05T05:46:04Z
-- Last pushed: 2026-12-06T06:51:51Z
+- Last updated: 2026-12-13T02:53:11Z
+- Last pushed: 2026-12-07T11:20:56Z
 - Topics: aws, aws-lambda, container-image, lambda-runtime, nodejs
 
 ## Required manual review

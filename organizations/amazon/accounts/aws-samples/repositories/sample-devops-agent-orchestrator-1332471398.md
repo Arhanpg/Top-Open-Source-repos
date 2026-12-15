@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T23:17:37+00:00
+- Captured: 2026-12-15T09:13:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -105,7 +105,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 1
 - Last updated: 2026-10-31T19:00:04Z
-- Last pushed: 2026-12-04T13:46:22Z
+- Last pushed: 2026-12-10T17:19:00Z
 - Topics: devops-agent, devops-agent-mcp, devops-agents
 
 ## Required manual review

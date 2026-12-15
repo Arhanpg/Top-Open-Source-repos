@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/anchor-bench/blob/main/README.md)
 - README blob SHA: 89626457d918befbfa0640435a8d62e3ffcc4292
+- README bytes captured: 4165
+- README truncated at capture limit: False
 - Repository ID: 1231368919
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:10:54+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-15T07:41:35+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Anchor Bench is an early-stage, configuration-driven toolkit for robot actuator workflows. It validates a YAML task, runs the corresponding implementation, and writes reproducible artifacts to a dedicated output directory. The current task types are: Anchor Bench also provides a Parquet dataset loader with revision-pinned Hugging Face sources, a Newton USD adapter, and optional run tracking through the bundled MLflow backend. Anchor Bench requires Python 3.10 or newer and uses uv sync Run the included trajectory example: uv run anchor-bench \ --config examples/trajectory/so101_motion_pack.yaml \ --output outputs/so101_motion_pack The command validates the configuration and writes `config.yaml`, `trajectories.parquet`, and a `.completed` marker under the
+> Anchor Bench requires Python
 
 ### README headings
 
@@ -33,6 +36,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Documentation
 - Python API
 - Development
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Quick start
+
+> Anchor Bench requires Python
 
 ## GitHub language statistics
 
@@ -60,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 13
 - Forks at capture: 4
 - Last updated: 2026-11-17T03:45:40Z
-- Last pushed: 2026-11-20T01:46:12Z
+- Last pushed: 2026-12-08T10:50:51Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T15:51:48+00:00
+- Generated: 2026-12-15T09:47:09+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/SWBAndroidPlatform/CMakeLists.txt, Sources/SWBApplePlatform/CMakeLists.txt, Sources/SWBBuildService/CMakeLists.txt
 - Sampled source files: .devcontainer/init.sh, .github/scripts/clone-swiftpm-deps.sh, .github/scripts/format-check.sh, .github/scripts/prebuild.sh
 - Git tree state: captured
-- Evidence fingerprint: 68895d0d949399bef40ed3366266a10275dab352c4d4df40954ced4ec447544e
+- Evidence fingerprint: 25b4d9ed8bd9730bb67f849ebff12b776a4abc1bc03611ada911a3b7046d652b
 
 ## Unverified / unknown
 

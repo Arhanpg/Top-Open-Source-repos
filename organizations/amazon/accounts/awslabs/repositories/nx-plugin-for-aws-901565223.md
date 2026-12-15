@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:36:58+00:00
+- Captured: 2026-12-15T08:22:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,8 +61,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 6,549,263 |
-| Python | 48,587 |
+| TypeScript | 6,796,412 |
+| Python | 57,081 |
 | Shell | 11,126 |
 | JavaScript | 3,091 |
 | Cedar | 960 |
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 157
-- Forks at capture: 39
-- Last updated: 2026-12-05T22:50:55Z
-- Last pushed: 2026-12-05T08:09:12Z
+- Stars at capture: 159
+- Forks at capture: 40
+- Last updated: 2026-12-09T15:55:43Z
+- Last pushed: 2026-12-11T22:11:15Z
 - Topics: aws, aws-cdk, cloudfront, cloudscape, fastapi, lambda, mcp, nx, productivity, python, react, tanstack, trpc, typescript
 
 ## Required manual review

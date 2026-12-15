@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T13:11:47+00:00
+- Generated: 2026-12-15T09:33:23+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, content/package.json
 - Sampled source files: content/src/plugins/content-security-policy/index.js, content/src/plugins/init-ui5-theme/index.js, content/src/plugins/load-stats-data/index.js, content/src/components/HomepageFeatures/index.tsx
 - Git tree state: captured
-- Evidence fingerprint: 7006a947d50fc6ddca73e5e1b0069ed909993ab8ed0c824375a6c43b27d98162
+- Evidence fingerprint: 97976f0884ff45a21b8b54e9148c9ab9af972a697a1ef0a5077b3b4c38f83906
 
 ## Unverified / unknown
 

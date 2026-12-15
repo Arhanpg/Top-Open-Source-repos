@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:14:01+00:00
+- Generated: 2026-12-15T09:41:56+00:00
 
 ## Project purpose
 
@@ -64,7 +64,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: bin
 - Manifests: 11/headful/al2023/Dockerfile, 11/headful/al2027/Dockerfile, 11/headless/al2/Dockerfile, 11/headless/al2023/Dockerfile, 11/headless/al2027/Dockerfile, 11/jdk/al2-generic/Dockerfile
 - Sampled source files: bin/apply-template.py, bin/create-images.sh, bin/tag-generator.py, bin/test-image.sh
 - Git tree state: captured
-- Evidence fingerprint: e74aabf316fe94a26617f83b3738b577d891c6ca32b656141a69b78cfeb77367
+- Evidence fingerprint: 38c8440331f1d856f04a496f0d16029037bc2a3ae36075cb2971cca40aa0c303
 
 ## Unverified / unknown
 

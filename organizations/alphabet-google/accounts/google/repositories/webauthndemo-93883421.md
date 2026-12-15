@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T20:49:18+00:00
+- Captured: 2026-12-15T09:00:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,11 +50,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 64,704 |
-| Shell | 8,957 |
-| HTML | 8,380 |
-| JavaScript | 4,382 |
-| SCSS | 2,615 |
+| TypeScript | 76,879 |
+| HTML | 15,480 |
+| JavaScript | 15,124 |
+| Shell | 9,619 |
+| SCSS | 8,569 |
 
 ## Build and dependency manifest paths
 
@@ -72,9 +72,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 634
-- Forks at capture: 132
+- Forks at capture: 133
 - Last updated: 2026-11-19T20:30:06Z
-- Last pushed: 2026-11-12T05:22:42Z
+- Last pushed: 2026-12-13T03:39:33Z
 - Topics: authentication, authentication-backend, example, google-appengine, relying-party, security, webauthn, webauthn-library
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T02:28:58+00:00
+- Captured: 2026-12-15T07:06:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,216,429 |
+| Java | 1,234,224 |
 | Shell | 37,933 |
 | C++ | 8,146 |
 | Makefile | 2,057 |
@@ -83,9 +83,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 548
-- Forks at capture: 240
+- Forks at capture: 243
 - Last updated: 2026-11-19T19:35:06Z
-- Last pushed: 2026-11-12T14:32:42Z
+- Last pushed: 2026-12-11T14:12:25Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [microsoft/TypeScript-wiki](https://github.com/microsoft/TypeScript-wiki)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/TypeScript-wiki/blob/main/README.md)
-- README blob SHA: 19d8b43a08cd7486eda1b4bb9c029b608bc080ae
-- README bytes captured: 3655
+- README blob SHA: 10f3a2ef04c8a944cebd24aa6019e11602e3123c
+- README bytes captured: 3801
 - README truncated at capture limit: False
 - Repository ID: 29706710
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T00:19:24+00:00
+- Captured: 2026-12-15T06:21:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,14 +64,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 760
+- Stars at capture: 759
 - Forks at capture: 315
-- Last updated: 2026-12-02T23:10:58Z
-- Last pushed: 2026-11-17T18:52:13Z
+- Last updated: 2026-12-12T04:59:38Z
+- Last pushed: 2026-12-10T20:51:27Z
 - Topics: Not supplied
 
 ## Required manual review

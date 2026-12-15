@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:26:01+00:00
+- Generated: 2026-12-15T09:27:40+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Gemfile, awscli-image/Dockerfile, awscli-image/requirements.txt, build/swagger-converter/package.json
 - Sampled source files: src/assets/js/app.js, src/_plugins/jekyll-breadcrumbs/breadcrumbs.rb, src/_plugins/jekyll-breadcrumbs/drops/breadcrumb_item.rb, src/_plugins/sitemap_generator.rb
 - Git tree state: captured
-- Evidence fingerprint: c92e8b6908deb5ff798495b9af7c0e940f5648dea9b0de2a2dfe6a341f7b065f
+- Evidence fingerprint: d282067de26af5012fb42a49e121b20d630847ad3611e940f416141d0bfd988c
 
 ## Unverified / unknown
 

@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/cluster-health-scanner](https://github.com/GoogleCloudPlatform/cluster-health-scanner)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/cluster-health-scanner/blob/main/README.md)
-- README blob SHA: 78a9868e64f545a8b423b818f001faa140a351d2
-- README bytes captured: 9787
+- README blob SHA: 4f055741f30aa281c7579616b39d997abe181a24
+- README bytes captured: 9780
 - README truncated at capture limit: False
 - Repository ID: 842124424
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:32:31+00:00
+- Captured: 2026-12-15T06:12:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,10 +68,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,835,273 |
+| Python | 2,833,786 |
 | HTML | 51,320 |
 | Smarty | 6,746 |
-| Dockerfile | 2,878 |
+| Dockerfile | 2,732 |
 | Shell | 529 |
 
 ## Build and dependency manifest paths
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 40
 - Forks at capture: 12
 - Last updated: 2026-11-17T08:10:27Z
-- Last pushed: 2026-12-04T10:24:27Z
+- Last pushed: 2026-12-11T12:57:17Z
 - Topics: gpu, gpu-benchmark, tpu, tpu-benchmarks, tpus
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/physicsnemo-serve](https://github.com/NVIDIA/physicsnemo-serve)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/physicsnemo-serve/blob/main/README.md)
-- README blob SHA: d4c8f9e6173e09ee203fc8ee73078591e23d8451
-- README bytes captured: 13338
+- README blob SHA: 2563a402eb0ba095a859684e7fc8a45f7302b2c5
+- README bytes captured: 13730
 - README truncated at capture limit: False
 - Repository ID: 1270478680
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:15:07+00:00
+- Captured: 2026-12-15T05:38:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,17 +67,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 4,670,608 |
-| Rust | 3,718,929 |
-| C++ | 456,019 |
-| Shell | 123,290 |
+| Python | 7,742,535 |
+| Rust | 3,755,485 |
+| C++ | 459,404 |
+| Shell | 125,833 |
 | Cuda | 100,091 |
-| CMake | 58,812 |
+| CMake | 59,850 |
 | Go | 56,636 |
 | Makefile | 10,681 |
 | Ruby | 10,643 |
+| Dockerfile | 9,113 |
 | HCL | 7,442 |
-| Dockerfile | 5,185 |
 
 ## Build and dependency manifest paths
 
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - Cargo.toml (capture: captured)
 - Makefile (capture: captured)
-- pyproject.toml (capture: captured) — dependency clues: aiofiles, dask, hiredis, httpx, huggingface_hub, jsonschema, numpy, pydantic, pytest, pytest-asyncio, pytest-html, pytest-xdist, python-dotenv, pyyaml, redis, requests, ruff, xarray, zarr
+- pyproject.toml (capture: captured) — dependency clues: aiofiles, dask, hiredis, httpx, huggingface_hub, jsonschema, netCDF4, numpy, pip, pydantic, pytest, pytest-asyncio, pytest-html, pytest-xdist, python-dotenv, pyyaml, redis, requests, ruff, xarray
+- application-cli/pyproject.toml (capture: captured) — dependency clues: jsonschema, pyyaml, redis
 - native-inference/CMakeLists.txt (capture: captured)
 - crates/e2s_zarr_io/Cargo.toml (capture: captured) — dependency clues: criterion, crossbeam-channel, crossbeam-queue, indexmap, libc, pyo3, rayon, thiserror
-- crates/e2s_zarr_io/pyproject.toml (capture: captured) — dependency clues: numpy, torch, zarr
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -102,7 +102,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 8
 - Forks at capture: 4
 - Last updated: 2026-11-04T15:52:14Z
-- Last pushed: 2026-12-04T15:47:51Z
+- Last pushed: 2026-12-10T02:36:21Z
 - Topics: Not supplied
 
 ## Required manual review

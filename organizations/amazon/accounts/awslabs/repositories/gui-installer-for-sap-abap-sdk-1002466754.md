@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T22:13:03+00:00
+- Captured: 2026-12-15T07:37:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| ABAP | 220,000 |
+| ABAP | 220,001 |
 
 ## Build and dependency manifest paths
 
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 1
 - Last updated: 2025-12-22T21:53:29Z
-- Last pushed: 2025-11-16T20:13:25Z
+- Last pushed: 2026-12-07T13:52:50Z
 - Topics: Not supplied
 
 ## Required manual review

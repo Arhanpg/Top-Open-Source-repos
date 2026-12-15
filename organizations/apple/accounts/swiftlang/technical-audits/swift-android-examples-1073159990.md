@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T22:55:01+00:00
+- Generated: 2026-12-15T09:37:00+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle.kts, hello-swift-raw-jni-callback/build.gradle.kts, hello-swift-raw-jni-library/build.gradle.kts, hello-swift-raw-jni/build.gradle.kts, native-activity/build.gradle.kts, hello-cpp-swift/app/build.gradle.kts
 - Sampled source files: hello-cpp-swift/app/src/main/java/com/example/hellocppswift/MainActivity.kt, hello-cpp-swift/cpp-lib/src/calculator.cpp, hello-swift-java/hashing-app/src/androidTest/java/com/example/hashingapp/ExampleInstrumentedTest.kt, hello-swift-java/hashing-app/src/main/java/com/example/hashingapp/MainActivity.kt
 - Git tree state: captured
-- Evidence fingerprint: 41fd7e3cfa8ab6d59476db76f53a0a8edd16ab56a08b72f4c674a385555d77b8
+- Evidence fingerprint: 977ebb5eae5310d1700075ef260c7e1bca36874442be31fa9b09f82c8bfdd87a
 
 ## Unverified / unknown
 

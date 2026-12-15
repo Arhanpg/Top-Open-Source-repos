@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:26:54+00:00
+- Captured: 2026-12-15T05:37:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 56
 - Forks at capture: 101
 - Last updated: 2026-11-11T00:03:29Z
-- Last pushed: 2026-12-04T21:02:30Z
+- Last pushed: 2026-12-10T19:07:35Z
 - Topics: azure, documentation, quantum
 
 ## Required manual review

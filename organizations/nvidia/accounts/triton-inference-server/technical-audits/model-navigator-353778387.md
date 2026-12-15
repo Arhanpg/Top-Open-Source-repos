@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:02:33+00:00
+- Generated: 2026-12-15T09:43:23+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/triton-inference-server/model_navigator/blob/main/README.md
-- README SHA: 0ead0a81272ed0bed2d685d61df35f042616ca90
+- README SHA: 97593bb937eccde4876e72434ccabb569c0746ee
 - Manifests: Makefile, pyproject.toml
 - Sampled source files: model_navigator/core/__init__.py, model_navigator/core/constants.py, model_navigator/core/context.py, model_navigator/core/dataloader.py
 - Git tree state: captured
-- Evidence fingerprint: 23a4f38730492cf4051ef252cbc9fd4b92ce16df88a0594ce9396f2999cb6595
+- Evidence fingerprint: 8eff1dbd223b71c34054171a0b811be46cee5e03d3524e2ef81554dcb93fbef7
 
 ## Unverified / unknown
 

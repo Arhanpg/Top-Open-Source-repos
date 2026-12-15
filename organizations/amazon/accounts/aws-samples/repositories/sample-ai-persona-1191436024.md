@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-ai-persona](https://github.com/aws-samples/sample-ai-persona)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-ai-persona/blob/main/README.md)
-- README blob SHA: 2304c25ac09c705d8c66a3db55898fcc1e80eb54
-- README bytes captured: 6424
+- README blob SHA: df6cb66640632b97b0ac9d9c82b580cf923bfece
+- README bytes captured: 6799
 - README truncated at capture limit: False
 - Repository ID: 1191436024
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T03:58:28+00:00
+- Captured: 2026-12-15T05:44:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,13 +64,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 6,882,668 |
-| HTML | 837,050 |
+| Python | 6,886,975 |
+| HTML | 837,130 |
 | TypeScript | 490,951 |
 | JavaScript | 117,006 |
-| Shell | 73,276 |
+| Shell | 74,639 |
 | CSS | 18,387 |
-| Dockerfile | 2,062 |
+| Dockerfile | 2,060 |
 
 ## Build and dependency manifest paths
 
@@ -79,6 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Dockerfile (capture: captured)
 - pyproject.toml (capture: captured) — dependency clues: Pillow, authlib, axe-playwright-python, bedrock-agentcore, boto3, botocore, cachetools, datasets, duckdb, fastapi, httpx, httpx2, hypothesis, itsdangerous, jinja2, markdown-it-py, markitdown, moto, mypy, nh3
 - cdk/package.json (capture: captured) — dependency clues: @aws-cdk/aws-bedrock-agentcore-alpha, @types/jest, @types/node, aws-cdk, aws-cdk-lib, cdk-nag, constructs, jest, source-map-support, ts-jest, ts-node, typescript
+- vendor/package.json (capture: captured) — dependency clues: @dicebear/core, @dicebear/notionists, alpinejs, dompurify, htmx.org, marked
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -92,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 27
 - Forks at capture: 8
 - Last updated: 2026-12-02T07:19:55Z
-- Last pushed: 2026-12-04T10:04:58Z
+- Last pushed: 2026-12-09T04:42:24Z
 - Topics: amazon-bedrock, aws
 
 ## Required manual review

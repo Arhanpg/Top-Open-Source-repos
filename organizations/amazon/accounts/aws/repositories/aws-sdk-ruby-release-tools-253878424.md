@@ -6,8 +6,8 @@
 - Repository: [aws/aws-sdk-ruby-release-tools](https://github.com/aws/aws-sdk-ruby-release-tools)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-sdk-ruby-release-tools/blob/main/README.md)
-- README blob SHA: 77c46e2d1b185beb8fc8c0fc2b374f759dcb0ed0
-- README bytes captured: 233
+- README blob SHA: 848521cd8ef96c6e1f3f0c3a7f03170c6cc39466
+- README bytes captured: 943
 - README truncated at capture limit: False
 - Repository ID: 253878424
 - Evidence state: evidence captured; manual review pending
@@ -23,15 +23,16 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T07:10:33+00:00
+- Captured: 2026-12-15T08:03:59+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Common release tasks intended to be included as a submodule. See the internal runbook for usage instructions.
+> Common release tasks intended to be included as a submodule. See the internal runbook for full instructions.
 
 ### README headings
 
 - Shared release tools for AWS SDK for Ruby 1P gems
+- Releasing
 - License
 
 ## README section evidence excerpts
@@ -40,7 +41,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Introduction: Shared release tools for AWS SDK for Ruby 1P gems
 
-> Common release tasks intended to be included as a submodule. See the internal runbook for usage instructions.
+> Common release tasks intended to be included as a submodule. See the internal runbook for full instructions.
 
 ## GitHub language statistics
 
@@ -48,7 +49,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Ruby | 10,358 |
+| Ruby | 17,045 |
 
 ## Build and dependency manifest paths
 
@@ -68,7 +69,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 8
 - Forks at capture: 3
 - Last updated: 2026-10-08T21:27:54Z
-- Last pushed: 2026-10-08T21:27:50Z
+- Last pushed: 2026-12-07T22:04:19Z
 - Topics: Not supplied
 
 ## Required manual review

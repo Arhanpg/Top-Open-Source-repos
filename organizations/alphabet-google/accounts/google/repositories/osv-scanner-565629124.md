@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:32:19+00:00
+- Captured: 2026-12-15T05:25:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,7 +73,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 939,417 |
+| Go | 941,516 |
 | Python | 33,349 |
 | Go Template | 22,557 |
 | JavaScript | 17,841 |
@@ -90,7 +90,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: bitbucket.org/creachadair/stringset, charm.land/glamour/v2, charm.land/lipgloss/v2, cloud.google.com/go/compute/metadata, dario.cat/mergo, deps.dev/api/v3, deps.dev/api/v3alpha, deps.dev/util/maven, deps.dev/util/pypi, deps.dev/util/resolve, deps.dev/util/semver, github.com/BurntSushi/toml, github.com/CycloneDX/cyclonedx-go, github.com/GehirnInc/crypt, github.com/Microsoft/go-winio, github.com/ProtonMail/go-crypto, github.com/Velocidex/json, github.com/Velocidex/ordereddict, github.com/Velocidex/yaml/v2, github.com/aead/serpent
+- go.mod (capture: captured) — dependency clues: bitbucket.org/creachadair/stringset, charm.land/glamour/v2, charm.land/lipgloss/v2, cloud.google.com/go/compute/metadata, dario.cat/mergo, deps.dev/api/v3, deps.dev/api/v3alpha, deps.dev/util/maven, deps.dev/util/pypi, deps.dev/util/resolve, deps.dev/util/semver, filippo.io/edwards25519, github.com/BurntSushi/toml, github.com/CycloneDX/cyclonedx-go, github.com/GehirnInc/crypt, github.com/Microsoft/go-winio, github.com/ProtonMail/go-crypto, github.com/Velocidex/json, github.com/Velocidex/ordereddict, github.com/Velocidex/yaml/v2
 - Makefile (capture: captured)
 - docs/Gemfile (capture: captured)
 - cmd/osv-scanner/update/testdata/pom.xml (capture: captured) — dependency clues: jackson-core, junit, log4j-api, my-app, slf4j-migrator
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 11716
-- Forks at capture: 889
-- Last updated: 2026-12-05T21:15:36Z
-- Last pushed: 2026-12-05T20:57:38Z
+- Stars at capture: 11767
+- Forks at capture: 900
+- Last updated: 2026-12-13T12:15:42Z
+- Last pushed: 2026-12-12T20:55:13Z
 - Topics: osv, osv-scanner, osv-schema, scanner, security-audit, security-tools, vulnerability-scanner
 
 ## Required manual review

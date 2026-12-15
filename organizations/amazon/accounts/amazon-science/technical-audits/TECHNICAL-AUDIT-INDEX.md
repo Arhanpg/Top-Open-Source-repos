@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-14T09:37:22+00:00
+Updated: 2026-12-15T09:49:25+00:00
 
 ## Status counts
 
-- evidence_only: 200
+- evidence_only: 204
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -82,6 +82,7 @@ Updated: 2026-12-14T09:37:22+00:00
 | calfwsat-693702078 | evidence_only | [calfwsat-693702078.md](calfwsat-693702078.md) | [calfwsat-693702078.yaml](calfwsat-693702078.yaml) |
 | camml-810621831 | evidence_only | [camml-810621831.md](camml-810621831.md) | [camml-810621831.yaml](camml-810621831.yaml) |
 | carbon-assessment-with-ml-600603381 | evidence_only | [carbon-assessment-with-ml-600603381.md](carbon-assessment-with-ml-600603381.md) | [carbon-assessment-with-ml-600603381.yaml](carbon-assessment-with-ml-600603381.yaml) |
+| cas-cartridges-at-scale-1484414578 | evidence_only | [cas-cartridges-at-scale-1484414578.md](cas-cartridges-at-scale-1484414578.md) | [cas-cartridges-at-scale-1484414578.yaml](cas-cartridges-at-scale-1484414578.yaml) |
 | causal-fairness-in-action-1104048615 | evidence_only | [causal-fairness-in-action-1104048615.md](causal-fairness-in-action-1104048615.md) | [causal-fairness-in-action-1104048615.yaml](causal-fairness-in-action-1104048615.yaml) |
 | causal-forecasting-504436773 | evidence_only | [causal-forecasting-504436773.md](causal-forecasting-504436773.md) | [causal-forecasting-504436773.yaml](causal-forecasting-504436773.yaml) |
 | causal-score-matching-942681047 | evidence_only | [causal-score-matching-942681047.md](causal-score-matching-942681047.md) | [causal-score-matching-942681047.yaml](causal-score-matching-942681047.yaml) |
@@ -89,9 +90,12 @@ Updated: 2026-12-14T09:37:22+00:00
 | causal-validation-846190955 | evidence_only | [causal-validation-846190955.md](causal-validation-846190955.md) | [causal-validation-846190955.yaml](causal-validation-846190955.yaml) |
 | cceval-705470018 | evidence_only | [cceval-705470018.md](cceval-705470018.md) | [cceval-705470018.yaml](cceval-705470018.yaml) |
 | ccsum-784589067 | evidence_only | [ccsum-784589067.md](ccsum-784589067.md) | [ccsum-784589067.yaml](ccsum-784589067.yaml) |
+| cdc-batch-rl-432854788 | evidence_only | [cdc-batch-rl-432854788.md](cdc-batch-rl-432854788.md) | [cdc-batch-rl-432854788.yaml](cdc-batch-rl-432854788.yaml) |
 | cdsl-naacl2025-929160276 | evidence_only | [cdsl-naacl2025-929160276.md](cdsl-naacl2025-929160276.md) | [cdsl-naacl2025-929160276.yaml](cdsl-naacl2025-929160276.yaml) |
 | ceret-llm-refine-779371193 | evidence_only | [ceret-llm-refine-779371193.md](ceret-llm-refine-779371193.md) | [ceret-llm-refine-779371193.yaml](ceret-llm-refine-779371193.yaml) |
+| chain-of-instructions-905991166 | evidence_only | [chain-of-instructions-905991166.md](chain-of-instructions-905991166.md) | [chain-of-instructions-905991166.yaml](chain-of-instructions-905991166.yaml) |
 | chaitea-chat-interaction-autocomplete-895491284 | evidence_only | [chaitea-chat-interaction-autocomplete-895491284.md](chaitea-chat-interaction-autocomplete-895491284.md) | [chaitea-chat-interaction-autocomplete-895491284.yaml](chaitea-chat-interaction-autocomplete-895491284.yaml) |
+| characterizing-measuring-linguistic-drift-644566371 | evidence_only | [characterizing-measuring-linguistic-drift-644566371.md](characterizing-measuring-linguistic-drift-644566371.md) | [characterizing-measuring-linguistic-drift-644566371.yaml](characterizing-measuring-linguistic-drift-644566371.yaml) |
 | citeeval-1019161351 | evidence_only | [citeeval-1019161351.md](citeeval-1019161351.md) | [citeeval-1019161351.yaml](citeeval-1019161351.yaml) |
 | codeassistbench-1080772157 | evidence_only | [codeassistbench-1080772157.md](codeassistbench-1080772157.md) | [codeassistbench-1080772157.yaml](codeassistbench-1080772157.yaml) |
 | codesage-753889040 | evidence_only | [codesage-753889040.md](codesage-753889040.md) | [codesage-753889040.yaml](codesage-753889040.yaml) |

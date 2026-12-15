@@ -6,8 +6,8 @@
 - Repository: [awslabs/iam-policy-autopilot](https://github.com/awslabs/iam-policy-autopilot)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/iam-policy-autopilot/blob/main/README.md)
-- README blob SHA: 61dac17879b693cbe3685b592837079ee9b8841b
-- README bytes captured: 20584
+- README blob SHA: c1a18cd81edfe95a7b2440929516651bdf285303
+- README bytes captured: 21926
 - README truncated at capture limit: False
 - Repository ID: 1077206735
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:53:33+00:00
+- Captured: 2026-12-15T07:39:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,8 +84,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 2,671,079 |
-| Python | 31,734 |
+| Rust | 2,969,937 |
+| Python | 35,302 |
 | Shell | 31,304 |
 | Go | 29,979 |
 | TypeScript | 14,895 |
@@ -113,10 +113,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 509
-- Forks at capture: 62
-- Last updated: 2026-12-05T00:21:33Z
-- Last pushed: 2026-12-06T07:49:11Z
+- Stars at capture: 508
+- Forks at capture: 64
+- Last updated: 2026-12-13T02:55:43Z
+- Last pushed: 2026-12-13T01:58:32Z
 - Topics: aws, aws-iam, aws-iam-policies, aws-security, cli, cloud-security, code-analysis, iam, iam-policy, mcp, mcp-server, policy-generation, policy-generator, static-code-analysis
 
 ## Required manual review

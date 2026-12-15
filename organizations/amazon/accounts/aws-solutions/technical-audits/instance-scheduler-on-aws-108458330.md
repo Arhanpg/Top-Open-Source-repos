@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T14:54:21+00:00
+- Generated: 2026-12-15T09:36:03+00:00
 
 ## Project purpose
 
@@ -49,11 +49,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws-solutions/instance-scheduler-on-aws/blob/main/README.md
-- README SHA: 740eaa6271671d8f6906acd487d4d3469b585c2f
+- README SHA: a5dbe090a9c0617612b556b2c951e1b1ee6feb98
 - Manifests: package.json, deployment/cdk-solution-helper/package.json, source/app/pyproject.toml, source/cli/pyproject.toml
 - Sampled source files: source/app/instance_scheduler/main.py, deployment/cdk-solution-helper/asset-packager/index.ts, source/cli/instance_scheduler_cli/__main__.py, source/app/instance_scheduler/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 3c167c5483acfbb6e7ec2c133a3e840a6081ec71846a42433861790ebd329582
+- Evidence fingerprint: 794bb6cba690c7015bbf9b4c746f13826c93b375b6e7a4cb9aeee09e7f9e0625
 
 ## Unverified / unknown
 

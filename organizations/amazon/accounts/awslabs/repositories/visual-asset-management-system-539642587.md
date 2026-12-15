@@ -6,8 +6,8 @@
 - Repository: [awslabs/visual-asset-management-system](https://github.com/awslabs/visual-asset-management-system)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/visual-asset-management-system/blob/main/README.md)
-- README blob SHA: 9034c30dceac9b8fdaf8ce49c880523a4d48bdc6
-- README bytes captured: 15907
+- README blob SHA: 9a777a780c72c36b015a005c9ae28f35d7bde9d8
+- README bytes captured: 16031
 - README truncated at capture limit: False
 - Repository ID: 539642587
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:37:24+00:00
+- Captured: 2026-12-15T09:15:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -125,9 +125,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 160
-- Forks at capture: 74
-- Last updated: 2026-12-03T23:46:06Z
-- Last pushed: 2026-12-06T06:25:49Z
+- Forks at capture: 73
+- Last updated: 2026-12-12T00:04:25Z
+- Last pushed: 2026-12-13T03:01:21Z
 - Topics: 2d, 3d, datalake, digital-asset-management, extended-reality, metadata, physical-ai, pipelines, spatial-computing, spatial-data
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T15:07:48+00:00'
-evidence_fingerprint: d8a5124bd4e744e02dfb6745ac128202c4067f9fc53f25c33a15658728586c5c
+generated_at: '2026-12-15T09:24:59+00:00'
+evidence_fingerprint: 491b2084dc8ee04bc14777a6c1d2ff442553ca095da9e3a6d9783c9257cba06a
 repository_metadata:
   company: Amazon
   account: bottlerocket-os
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-24T19:38:32Z'
-  stars: 58
+  pushed_at: '2026-12-11T23:55:47Z'
+  stars: 57
   readme_url: https://github.com/bottlerocket-os/bottlerocket-sdk/blob/develop/README.md
   readme_path: README.md
   readme_sha: 2a8eaa1262a9c3227826b7d6d119473474465d4d
@@ -33,7 +33,7 @@ repository_metadata:
   - sbomtool/cmd/sbomtool/generate_test.go
   repository_tree:
     status: captured
-    sha: 0bf1eaed58cc77943ee031126ab94f76fd32c165
+    sha: 7afcd34f028d6493ad1a45738ade00ed45b89d83
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -148,11 +148,11 @@ analysis:
     - github.com/containerd/ttrpc
     - github.com/containerd/typeurl/v2
     - github.com/cyphar/filepath-securejoin
-    - github.com/davecgh/go-spew
     - github.com/deitch/magic
     - github.com/diskfs/go-diskfs
     - github.com/distribution/reference
     - github.com/docker/cli
+    - github.com/docker/docker-credential-helpers
     - ignore
     - maplit
     - semver
@@ -186,7 +186,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: 398d976429b64a507e2a8044b01386405b4c965e
+  blob_sha: 0aaa4f7a18d37349f8300459d8e0b2329e966f1e
   retrieved: true
 - type: manifest
   path: Makefile
@@ -202,22 +202,22 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: sbomtool/go.mod
-  blob_sha: e9fd001589364fd1aafac0bad37b9e4a1c9dd4e6
+  blob_sha: 2220178537e5fdb84fc31b48b70b14702d4bd74d
   retrieved: true
 - type: manifest
   path: sbomtool/Makefile
-  blob_sha: bdec69efa59bf94d1c8a725dbf1dbe667ee284c4
+  blob_sha: aa509c1faaed8e05cf71047b72f0f9ec33ae5e68
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 212075
-    Dockerfile: 38209
+    Go: 211840
+    Dockerfile: 38316
     Shell: 29827
     Rust: 29250
-    Makefile: 2393
+    Makefile: 3089
 - type: Git tree
   status: captured
-  sha: 0bf1eaed58cc77943ee031126ab94f76fd32c165
+  sha: 7afcd34f028d6493ad1a45738ade00ed45b89d83
   truncated: false
 - type: source_file
   path: license-scan/src/main.rs
@@ -225,7 +225,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: sbomtool/cmd/sbomtool/main.go
-  blob_sha: 82c02c96bee09ee15836f7c7f5f7feef16a08aef
+  blob_sha: 82b031b161b02795073bbcc5f53f96a976f1a0c7
   retrieved: true
 - type: source_file
   path: license-scan/src/license_store.rs

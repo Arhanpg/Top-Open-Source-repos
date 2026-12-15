@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:22:33+00:00
+- Captured: 2026-12-15T09:08:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,329,910 |
+| Java | 1,303,589 |
+| Python | 35,278 |
 | Shell | 6,408 |
 
 ## Build and dependency manifest paths
@@ -105,7 +106,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 619
 - Forks at capture: 87
 - Last updated: 2026-11-28T20:10:37Z
-- Last pushed: 2026-12-06T00:28:07Z
+- Last pushed: 2026-12-09T23:12:42Z
 - Topics: event-driven, events, filtering, java, json, matching, rule, rules
 
 ## Required manual review

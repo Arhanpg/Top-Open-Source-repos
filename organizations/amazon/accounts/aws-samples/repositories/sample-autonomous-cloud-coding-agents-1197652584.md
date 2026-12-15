@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T06:16:00+00:00
+- Captured: 2026-12-15T06:58:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 220
-- Forks at capture: 56
-- Last updated: 2026-12-05T18:02:21Z
-- Last pushed: 2026-12-06T03:02:08Z
+- Stars at capture: 222
+- Forks at capture: 63
+- Last updated: 2026-12-13T07:08:51Z
+- Last pushed: 2026-12-12T06:26:52Z
 - Topics: agent-sandbox, agentcore, autonomous-agents, aws, background-agents, code-sandbox, coding-agents, dark-factory, sandbox, software-factory
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-ptn-aca-lza-hosting-environment](https://github.com/Azure/terraform-azurerm-avm-ptn-aca-lza-hosting-environment)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-ptn-aca-lza-hosting-environment/blob/main/README.md)
-- README blob SHA: 155dd83df524295087f199d578faf36fbac45095
-- README bytes captured: 22688
+- README blob SHA: c331ab66ac82b7fcca6e4bb0de3e5164aadeacde
+- README bytes captured: 28509
 - README truncated at capture limit: False
 - Repository ID: 1027781684
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:12:45+00:00
+- Captured: 2026-12-15T07:50:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,6 +32,8 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - terraform-azurerm-avm-ptn-aca-lza-hosting-environment
+- Container image signing
+- Container registry options
 - Requirements
 - Resources
 - Required Inputs
@@ -44,23 +46,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Optional Inputs
 - <a name="input_bastion_access_enabled"></a> [bastion\_access\_enabled](#input\_bastion\_access\_enabled)
 - <a name="input_bastion_subnet_address_prefix"></a> [bastion\_subnet\_address\_prefix](#input\_bastion\_subnet\_address\_prefix)
+- <a name="input_container_registry_enabled"></a> [container\_registry\_enabled](#input\_container\_registry\_enabled)
+- <a name="input_container_registry_private_dns_zone_resource_id"></a> [container\_registry\_private\_dns\_zone\_resource\_id](#input\_container\_registry\_private\_dns\_zone\_resource\_id)
 - <a name="input_created_resource_group_name"></a> [created\_resource\_group\_name](#input\_created\_resource\_group\_name)
 - <a name="input_ddos_protection_enabled"></a> [ddos\_protection\_enabled](#input\_ddos\_protection\_enabled)
 - <a name="input_egress_lockdown_enabled"></a> [egress\_lockdown\_enabled](#input\_egress\_lockdown\_enabled)
 - <a name="input_enable_telemetry"></a> [enable\_telemetry](#input\_enable\_telemetry)
 - <a name="input_environment"></a> [environment](#input\_environment)
+- <a name="input_existing_container_registry_private_endpoint_enabled"></a> [existing\_container\_registry\_private\_endpoint\_enabled](#input\_existing\_container\_registry\_private\_endpoint\_enabled)
+- <a name="input_existing_container_registry_resource_id"></a> [existing\_container\_registry\_resource\_id](#input\_existing\_container\_registry\_resource\_id)
+- <a name="input_existing_container_registry_role_assignment_enabled"></a> [existing\_container\_registry\_role\_assignment\_enabled](#input\_existing\_container\_registry\_role\_assignment\_enabled)
 - <a name="input_existing_resource_group_id"></a> [existing\_resource\_group\_id](#input\_existing\_resource\_group\_id)
 - <a name="input_existing_resource_group_used"></a> [existing\_resource\_group\_used](#input\_existing\_resource\_group\_used)
 - <a name="input_expose_container_apps_with"></a> [expose\_container\_apps\_with](#input\_expose\_container\_apps\_with)
 - <a name="input_front_door_waf_enabled"></a> [front\_door\_waf\_enabled](#input\_front\_door\_waf\_enabled)
 - <a name="input_front_door_waf_policy_name"></a> [front\_door\_waf\_policy\_name](#input\_front\_door\_waf\_policy\_name)
-- <a name="input_hub_peering_enabled"></a> [hub\_peering\_enabled](#input\_hub\_peering\_enabled)
-- <a name="input_hub_virtual_network_resource_id"></a> [hub\_virtual\_network\_resource\_id](#input\_hub\_virtual\_network\_resource\_id)
-- <a name="input_log_analytics_workspace_replication_enabled"></a> [log\_analytics\_workspace\_replication\_enabled](#input\_log\_analytics\_workspace\_replication\_enabled)
-- <a name="input_network_appliance_ip_address"></a> [network\_appliance\_ip\_address](#input\_network\_appliance\_ip\_address)
-- <a name="input_route_spoke_traffic_internally"></a> [route\_spoke\_traffic\_internally](#input\_route\_spoke\_traffic\_internally)
-- <a name="input_sample_application_enabled"></a> [sample\_application\_enabled](#input\_sample\_application\_enabled)
-- <a name="input_spoke_application_gateway_subnet_address_prefix"></a> [spoke\_application\_gateway\_subnet\_address\_prefix](#input\_spoke\_application\_gateway\_subnet\_address\_prefix)
 
 ## README section evidence excerpts
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 167,413 |
+| HCL | 188,776 |
 
 ## Build and dependency manifest paths
 
@@ -96,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 6
 - Last updated: 2026-11-09T12:49:15Z
-- Last pushed: 2026-12-01T17:27:49Z
+- Last pushed: 2026-12-11T17:11:29Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T06:31:16+00:00
+- Captured: 2026-12-15T08:10:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-11-12T12:13:37Z
-- Last pushed: 2026-11-12T13:06:25Z
+- Last pushed: 2026-12-10T03:51:24Z
 - Topics: ai, extension, sapbusinessone, uiapi, webclient
 
 ## Required manual review

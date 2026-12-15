@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/cloud-profiler-python](https://github.com/GoogleCloudPlatform/cloud-profiler-python)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/cloud-profiler-python/blob/main/README.md)
-- README blob SHA: 4f830718afe90c89640ce74fba5f10266123cff0
-- README bytes captured: 3417
+- README blob SHA: 27267f21dc6fcf6ff27e24c732512847171d5cd5
+- README bytes captured: 3405
 - README truncated at capture limit: False
 - Repository ID: 174040691
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:26:30+00:00
+- Captured: 2026-12-15T05:28:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,10 +62,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 94,415 |
-| C++ | 57,901 |
-| Go | 13,427 |
-| Shell | 2,797 |
+| Python | 94,074 |
+| C++ | 56,442 |
+| Go | 11,162 |
+| Shell | 2,984 |
 | C | 2,078 |
 
 ## Build and dependency manifest paths
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 32
 - Forks at capture: 38
 - Last updated: 2026-07-07T07:11:22Z
-- Last pushed: 2026-12-04T23:43:14Z
+- Last pushed: 2026-12-11T05:36:00Z
 - Topics: Not supplied
 
 ## Required manual review

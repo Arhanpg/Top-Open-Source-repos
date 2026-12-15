@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:23:24+00:00
+- Generated: 2026-12-15T09:42:11+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: .github/scripts/install_swiftly.sh, .github/scripts/test_swift_java.sh, Package.swift, Plugins/_StaticBuildConfigPlugin/_StaticBuildConfigPlugin.swift
 - Git tree state: captured
-- Evidence fingerprint: 645ba56d555e85340503cbe4af2794b63fee9617419727d26ad6d4a122b644f4
+- Evidence fingerprint: 334e90c9718a38bcd5223ba1567a63e7c8cfc1a913a0225053fcf6591c1ff9d5
 
 ## Unverified / unknown
 

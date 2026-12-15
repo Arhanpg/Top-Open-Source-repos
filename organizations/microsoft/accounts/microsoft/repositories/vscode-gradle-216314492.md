@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T17:30:16+00:00
+- Captured: 2026-12-15T08:35:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,8 +77,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 949,381 |
-| TypeScript | 711,328 |
+| Java | 1,007,329 |
+| TypeScript | 716,630 |
 | Shell | 6,301 |
 | JavaScript | 6,182 |
 
@@ -105,7 +105,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 183
 - Forks at capture: 89
 - Last updated: 2026-11-30T06:55:22Z
-- Last pushed: 2026-12-04T03:40:32Z
+- Last pushed: 2026-12-11T08:46:33Z
 - Topics: extension, gradle, gradle-tasks, vscode, vscode-gradle
 
 ## Required manual review

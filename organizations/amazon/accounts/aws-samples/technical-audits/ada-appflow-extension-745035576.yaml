@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-15T09:41:16+00:00'
+evidence_fingerprint: c47303159ef5e3e7710a028124b429ad710875c0d94fb2bc83488ceec90a5f2c
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/ada-appflow-extension
+  repository_id: 745035576
+  url: https://github.com/aws-samples/ada-appflow-extension
+  description: Amazon AppFlow extension for Automated Data Analytics (ADA) on AWS
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-21T07:23:16Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/ada-appflow-extension/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d044cfcd66762125d463ab01676515481cf12176
+  manifest_paths:
+  - requirements.txt
+  - lambdas/create_ada_dataproduct/requirements.txt
+  - lambdas/existing_flow_handler_cr/requirements.txt
+  - lambdas/notify_user/requirements.txt
+  - lambdas/trigger_ada_data_update/requirements.txt
+  - lambdas/update_flow_metadata/requirements.txt
+  source_files_inspected:
+  - app.py
+  - ada_appflow_extension/ada_appflow_extension_stack.py
+  repository_tree:
+    status: captured
+    sha: be6e78ac6600ef0d27bc505bfe2d80524841bd41
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Automated Data Analytics(ADA) on AWS enables customers to derive meaningful insights from data in a matter
+    of minutes through a simple and intuitive user interface. ADA currently supports multiple source types such
+    as CSV files, Amazon Simple Storage Service (Amazon S3) bucket, Amazon DynamoDB, Amazon Kinesis Data Streams
+    and various others. Amazon AppFlow is an integration service that enables you to securely transfer data between
+    SaaS applications and AWS services without code. The ADA Extension streamlines the integration process, making
+    it easy to connect ADA with a multitude of external SaaS data sources through Amazon AppFlow. This connection
+    allows for the automatic retrieval and integration of data, eliminating the need for users to manually configure
+    data flows within ADA.
+  why_used: Amazon AppFlow extension for Automated Data Analytics (ADA) on AWS
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk-lib
+    - boto3
+    - cdk-nag
+    - constructs
+    - moto
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, ada_appflow_extension/__init__.py,
+    ada_appflow_extension/ada_appflow_extension_stack.py, lambdas/create_ada_dataproduct/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/ada-appflow-extension/blob/main/README.md
+  path: README.md
+  blob_sha: d044cfcd66762125d463ab01676515481cf12176
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 09271cd4b8baa0d0713b3abe2f55ceab2a72d365
+  retrieved: true
+- type: manifest
+  path: lambdas/create_ada_dataproduct/requirements.txt
+  blob_sha: 20e4c8cff8598fb80c20774596d0557055784651
+  retrieved: true
+- type: manifest
+  path: lambdas/existing_flow_handler_cr/requirements.txt
+  blob_sha: b115b0d791ac79af6ffd13a861f67fe5b7c31585
+  retrieved: true
+- type: manifest
+  path: lambdas/notify_user/requirements.txt
+  blob_sha: 6464e31dbba385ed05757710a4cc4fb66338adeb
+  retrieved: true
+- type: manifest
+  path: lambdas/trigger_ada_data_update/requirements.txt
+  blob_sha: 20e4c8cff8598fb80c20774596d0557055784651
+  retrieved: true
+- type: manifest
+  path: lambdas/update_flow_metadata/requirements.txt
+  blob_sha: 88a2ab05f47065de360a7b630cc9b3d2cb908ec8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 53132
+    Batchfile: 437
+- type: Git tree
+  status: captured
+  sha: be6e78ac6600ef0d27bc505bfe2d80524841bd41
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: c3c5b51a9ec1ef078677f452e00bd457091d7b68
+  retrieved: true
+- type: source_file
+  path: ada_appflow_extension/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: ada_appflow_extension/ada_appflow_extension_stack.py
+  blob_sha: 9f3073823ccd4b24ea69f887d9490b021e6df8f0
+  retrieved: true
+- type: source_file
+  path: lambdas/create_ada_dataproduct/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

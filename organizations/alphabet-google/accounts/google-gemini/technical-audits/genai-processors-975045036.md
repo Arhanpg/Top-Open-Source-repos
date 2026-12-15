@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:09:51+00:00
+- Generated: 2026-12-15T09:39:47+00:00
 
 ## Project purpose
 
@@ -72,7 +72,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml
 - Sampled source files: genai_processors/core/__init__.py, genai_processors/core/adk.py, genai_processors/core/audio.py, genai_processors/core/audio_io.py
 - Git tree state: captured
-- Evidence fingerprint: ea552294971a9f7055cef5f6c5ecd7ca00a7c21e7c8840c371c438b37b5c7dbf
+- Evidence fingerprint: 84da44d9e9c4744cd424d91b043ddded8ea7f316167f87b150792657f14f5037
 
 ## Unverified / unknown
 

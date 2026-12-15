@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T15:49:37+00:00
+- Generated: 2026-12-15T09:45:07+00:00
 
 ## Project purpose
 
@@ -56,11 +56,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Pac
 ## Evidence and provenance
 
 - README: https://github.com/amazon-connect/touchpoint-ios/blob/main/README.md
-- README SHA: f2b7f9ab66308ca483048cdacc5014eee449a883
+- README SHA: c5bea3592b008014d5c2455f62ecdd90f6a703da
 - Manifests: Makefile
 - Sampled source files: Package.swift, Scripts/check-api-breaks.sh, Scripts/check-build-graph.sh, Scripts/check-competing-pins.sh
 - Git tree state: captured
-- Evidence fingerprint: f54ce16602803e313b4d169b2891d8377444dcc39dfe15fa49967be9bcba92b7
+- Evidence fingerprint: 14617e1b013a57da552148881a143c0813c56ce917179fd375135fb6c2eed499
 
 ## Unverified / unknown
 

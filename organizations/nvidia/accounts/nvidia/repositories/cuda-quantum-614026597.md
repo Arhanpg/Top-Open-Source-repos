@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/cuda-quantum](https://github.com/NVIDIA/cuda-quantum)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/cuda-quantum/blob/main/README.md)
-- README blob SHA: 3395a8a8996468783617f375f5c996d5e4a981dd
-- README bytes captured: 3878
+- README blob SHA: ce78ed1884a6d57ef727e9bf442c8877cdf51716
+- README bytes captured: 5577
 - README truncated at capture limit: False
 - Repository ID: 614026597
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:44:46+00:00
+- Captured: 2026-12-15T08:24:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,6 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Welcome to the CUDA-Q repository
 - Getting Started
+- Agent Skills
 - Research Preview: Pulse-Level Programming
 - Contributing
 - License
@@ -52,12 +53,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 17,563,225 |
-| Python | 7,707,230 |
+| C++ | 17,750,871 |
+| Python | 7,770,025 |
 | MLIR | 1,099,740 |
 | C | 808,710 |
-| CMake | 741,615 |
-| Shell | 545,430 |
+| CMake | 745,314 |
+| LLVM TableGen | 585,498 |
+| Shell | 545,474 |
 | Dockerfile | 138,670 |
 | Cuda | 104,115 |
 | Roff | 66,687 |
@@ -84,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1214
-- Forks at capture: 508
-- Last updated: 2026-12-04T13:49:21Z
-- Last pushed: 2026-12-05T01:23:53Z
+- Stars at capture: 1223
+- Forks at capture: 518
+- Last updated: 2026-12-13T02:07:50Z
+- Last pushed: 2026-12-12T02:32:25Z
 - Topics: cpp, hacktoberfest, python, quantum, quantum-algorithms, quantum-computing, quantum-machine-learning, quantum-programming-language, unitaryhack
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/coconut-svsm](https://github.com/GoogleCloudPlatform/coconut-svsm)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/coconut-svsm/blob/main/README.md)
-- README blob SHA: 2a1e65e2ebde8cd3a1af1e3243865c50d41e616c
-- README bytes captured: 333
+- README blob SHA: e912e97890552a5a0b629cb747ea42c186429785
+- README bytes captured: 431
 - README truncated at capture limit: False
 - Repository ID: 1478633791
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:36:59+00:00
+- Captured: 2026-12-15T06:17:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,7 +47,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 33,658,008 |
+| C | 33,658,206 |
 | Perl | 8,588,654 |
 | Rust | 2,346,324 |
 | C++ | 654,922 |
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | CMake | 83,201 |
 | M4 | 52,063 |
 | Python | 42,535 |
-| Makefile | 29,885 |
+| Makefile | 29,902 |
 | Batchfile | 16,384 |
 | eC | 7,476 |
 | Dockerfile | 6,836 |
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 0
-- Forks at capture: 1
-- Last updated: 2026-12-04T17:09:46Z
-- Last pushed: 2026-12-04T17:11:49Z
+- Stars at capture: 2
+- Forks at capture: 2
+- Last updated: 2026-12-13T06:45:05Z
+- Last pushed: 2026-12-10T18:59:58Z
 - Topics: Not supplied
 
 ## Required manual review

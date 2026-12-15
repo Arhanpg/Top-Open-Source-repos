@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T02:23:41+00:00'
-evidence_fingerprint: aeea4f0f868a8d9e5740fa506b0ff07640537f6d71cea0915a0207b2afb05c0e
+generated_at: '2026-12-15T09:47:17+00:00'
+evidence_fingerprint: c1f59cae321cbcdbd49270078c5d5eb1d3eb7a9f57150199b1435455e1be695d
 repository_metadata:
   company: Baidu
   account: PaddlePaddle
@@ -9,16 +9,16 @@ repository_metadata:
   repository_id: 246509073
   url: https://github.com/PaddlePaddle/PaddleX
   description: All-in-One Development Tool based on PaddlePaddle
-  default_branch: release/3.7
+  default_branch: release/3.8
   license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-02T11:27:22Z'
-  stars: 6310
-  readme_url: https://github.com/PaddlePaddle/PaddleX/blob/release/3.7/README.md
+  pushed_at: '2026-12-10T03:27:38Z'
+  stars: 6315
+  readme_url: https://github.com/PaddlePaddle/PaddleX/blob/release/3.8/README.md
   readme_path: README.md
-  readme_sha: 190040d3f5ac5db77b953b8e6cde0a5c63197dfb
+  readme_sha: 4e709f78130f1ee80678c93a8af634a4a9e1353d
   manifest_paths:
   - pyproject.toml
   - setup.py
@@ -33,7 +33,7 @@ repository_metadata:
   - deploy/hps/sdk/paddlex-hps-client/src/paddlex_hps_client/__init__.py
   repository_tree:
     status: captured
-    sha: d378d6f564752e2a2fc7a50bee7dbc0416f591da
+    sha: 16f7f3bc1d811b821717ac3c109624a30d402a3e
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -73,9 +73,9 @@ analysis:
   confidence: medium
 evidence_sources:
 - type: README
-  url: https://github.com/PaddlePaddle/PaddleX/blob/release/3.7/README.md
+  url: https://github.com/PaddlePaddle/PaddleX/blob/release/3.8/README.md
   path: README.md
-  blob_sha: 190040d3f5ac5db77b953b8e6cde0a5c63197dfb
+  blob_sha: 4e709f78130f1ee80678c93a8af634a4a9e1353d
   retrieved: true
 - type: manifest
   path: pyproject.toml
@@ -83,11 +83,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: setup.py
-  blob_sha: 66f23a2eb53ca6a2a0677186d95570278d3d03de
+  blob_sha: 68ea84ce23a0372ea53696c05c11b8760089397b
   retrieved: true
 - type: manifest
   path: deploy/genai_vllm_server_docker/Dockerfile
-  blob_sha: f761cc33689d836f8d4e564f75937901acdbb3f2
+  blob_sha: 279da188589ac4963fb233b80c24e580674857d7
   retrieved: true
 - type: manifest
   path: deploy/ultra-infer/CMakeLists.txt
@@ -99,7 +99,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: deploy/hps/server_env/Dockerfile
-  blob_sha: 251ce9e91a3d237c1a630ada66def7ac8476cc76
+  blob_sha: 1cc5ce0844f0b17df898190a14ff2eef9f55836a
   retrieved: true
 - type: GitHub Languages API
   values:
@@ -116,7 +116,7 @@ evidence_sources:
     Jinja: 4420
 - type: Git tree
   status: captured
-  sha: d378d6f564752e2a2fc7a50bee7dbc0416f591da
+  sha: 16f7f3bc1d811b821717ac3c109624a30d402a3e
   truncated: false
 - type: source_file
   path: main.py
@@ -128,7 +128,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: paddlex/inference/genai/server.py
-  blob_sha: da4cba59576a389cccc9cda58dc581112e24b773
+  blob_sha: 67a869da3668c598266bf1674ce71ba1fe71ee8b
   retrieved: true
 - type: source_file
   path: deploy/hps/sdk/paddlex-hps-client/src/paddlex_hps_client/__init__.py

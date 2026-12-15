@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-15T09:40:03+00:00'
+evidence_fingerprint: 89c2b27fe111bd469becf4ae38e578da8265611d8733f9721ee0b6773a13f43e
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/mqtt-loadtest
+  repository_id: 12493596
+  url: https://github.com/amazon-archives/mqtt-loadtest
+  description: 'ARCHIVED: For running configurable load tests against MQTT brokers'
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-07-17T17:37:30Z'
+  stars: 24
+  readme_url: https://github.com/amazon-archives/mqtt-loadtest/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 34b1c245c877945c33fa7e499526f7e2429f6120
+  manifest_paths: []
+  source_files_inspected:
+  - src/main/scala/io/m2m/kafka/KafkaConsumer.scala
+  - src/main/scala/io/m2m/mqtt/Config.scala
+  - src/main/scala/io/m2m/mqtt/LoadTest.scala
+  - src/main/scala/io/m2m/mqtt/QueueSubscriber.scala
+  repository_tree:
+    status: captured
+    sha: d8f4b87844a7b85c167f60674ef9a0d404fa1d3b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project has been archived and is no longer supported by 2lemetry/Amazon Web Services.
+  why_used: 'ARCHIVED: For running configurable load tests against MQTT brokers'
+  core_features: []
+  technology_stack:
+    languages:
+    - Scala
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/scala/io/m2m/kafka/KafkaConsumer.scala,
+    src/main/scala/io/m2m/mqtt/Config.scala, src/main/scala/io/m2m/mqtt/LoadTest.scala, src/main/scala/io/m2m/mqtt/QueueSubscriber.scala'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/mqtt-loadtest/blob/master/README.md
+  path: README.md
+  blob_sha: 34b1c245c877945c33fa7e499526f7e2429f6120
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Scala: 42201
+    Shell: 292
+- type: Git tree
+  status: captured
+  sha: d8f4b87844a7b85c167f60674ef9a0d404fa1d3b
+  truncated: false
+- type: source_file
+  path: src/main/scala/io/m2m/kafka/KafkaConsumer.scala
+  blob_sha: d6af17f3e247f6209e898031dfab3566fcb9563e
+  retrieved: true
+- type: source_file
+  path: src/main/scala/io/m2m/mqtt/Config.scala
+  blob_sha: 8cbcce5a9ee650246f2dbaa0cbfbb955f2aeabde
+  retrieved: true
+- type: source_file
+  path: src/main/scala/io/m2m/mqtt/LoadTest.scala
+  blob_sha: 8749ad414bc783af61131297c09a1228af4418fc
+  retrieved: true
+- type: source_file
+  path: src/main/scala/io/m2m/mqtt/QueueSubscriber.scala
+  blob_sha: 965c9923d4de40e2e2f7b9834ac7a0f9da1b5a0f
+  retrieved: true

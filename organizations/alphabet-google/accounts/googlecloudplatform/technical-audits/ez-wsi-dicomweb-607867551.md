@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:09:59+00:00
+- Generated: 2026-12-15T09:34:27+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: setup.py, ez_wsi_dicomweb/requirements.txt, test_docker/Dockerfile
 - Sampled source files: ez_wsi_dicomweb/base_patch.py, ez_wsi_dicomweb/credential_factory.py, ez_wsi_dicomweb/credential_factory_test.py
 - Git tree state: captured
-- Evidence fingerprint: f4f74e600f678a8a6550a0a5032f5bf2089b4f04b62a0f3743bafc6c426496eb
+- Evidence fingerprint: 2595b5241b5fda479745f71453cd7e2f2173a0abdc9b6ce4608cc5dd141dd406
 
 ## Unverified / unknown
 

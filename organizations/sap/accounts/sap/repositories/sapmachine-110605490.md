@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:14:24+00:00
+- Captured: 2026-12-15T07:41:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,18 +48,18 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 393,455,614 |
-| C++ | 77,073,374 |
-| C | 40,961,349 |
-| Assembly | 14,021,533 |
-| Objective-C | 1,969,532 |
+| Java | 393,726,585 |
+| C++ | 77,157,044 |
+| C | 41,058,552 |
+| Assembly | 14,021,921 |
+| Objective-C | 1,969,774 |
 | HTML | 1,317,016 |
 | XSLT | 1,150,170 |
-| M4 | 825,349 |
+| M4 | 825,319 |
 | Shell | 688,230 |
-| Python | 334,564 |
+| Python | 337,570 |
 | CMake | 214,772 |
-| JavaScript | 87,531 |
+| JavaScript | 87,571 |
 | Cuda | 51,926 |
 | TypeScript | 43,752 |
 | Noir | 39,007 |
@@ -70,6 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Awk | 29,010 |
 | CSS | 16,470 |
 | Perl | 12,746 |
+| METAFONT | 8,914 |
 | GDB | 6,820 |
 | AppleScript | 6,565 |
 | PowerShell | 5,232 |
@@ -104,7 +105,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 636
 - Forks at capture: 115
 - Last updated: 2026-12-04T17:50:32Z
-- Last pushed: 2026-12-06T01:06:27Z
+- Last pushed: 2026-12-12T01:07:28Z
 - Topics: java, javase, jdk, jse, jvm, open-source, openjdk
 
 ## Required manual review

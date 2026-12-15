@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T17:24:39+00:00
+- Captured: 2026-12-15T08:21:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Python | 3,744,272 |
 | Jupyter Notebook | 1,634,045 |
-| Starlark | 116,007 |
+| Starlark | 122,325 |
 | Dockerfile | 5,723 |
 | Shell | 2,338 |
 
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 5583
-- Forks at capture: 704
-- Last updated: 2026-11-28T06:50:33Z
-- Last pushed: 2026-08-06T22:18:59Z
+- Stars at capture: 5599
+- Forks at capture: 706
+- Last updated: 2026-12-12T20:17:42Z
+- Last pushed: 2026-12-11T11:04:08Z
 - Topics: finance, gpu, gpu-computing, high-performance, high-performance-computing, numerical-integration, numerical-methods, numerical-optimization, python, quantitative-finance, quantlib, tensorflow
 
 ## Required manual review

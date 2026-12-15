@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:11:22+00:00
+- Captured: 2026-12-15T08:54:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 63
 - Forks at capture: 98
 - Last updated: 2026-11-25T00:06:15Z
-- Last pushed: 2026-12-02T18:56:08Z
+- Last pushed: 2026-12-08T22:36:50Z
 - Topics: aws, ci-cd, eks, kubernetes-deployment
 
 ## Required manual review

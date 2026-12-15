@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:04:37+00:00
+- Generated: 2026-12-15T09:23:15+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/agent-app/agent-app.js, src/agent-app/app-registry.js, src/client.js, src/event.js
 - Git tree state: captured
-- Evidence fingerprint: 8edd885416469d01c4c6902f5929cde761ee4885f7a509ca9721ad1544479e86
+- Evidence fingerprint: 3638ba2ce0416f0f14b258be4a102da6e5b518ffe000320cec66c05e9afe659d
 
 ## Unverified / unknown
 

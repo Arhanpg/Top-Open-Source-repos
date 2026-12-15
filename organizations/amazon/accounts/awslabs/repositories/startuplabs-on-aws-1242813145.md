@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:21:23+00:00
+- Captured: 2026-12-15T08:52:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,9 +58,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 274,195 |
+| Shell | 14,748 |
 | Dockerfile | 1,924 |
 | Makefile | 1,575 |
-| Shell | 717 |
 
 ## Build and dependency manifest paths
 
@@ -69,9 +69,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Makefile (capture: captured)
 - demos/agentic-rag-strands-agentcore/pyproject.toml (capture: captured)
 - demos/agentic-rag-strands-agentcore/requirements.txt (capture: captured) — dependency clues: boto3, opentelemetry-api, opentelemetry-exporter-otlp, opentelemetry-sdk, python-dotenv, strands-agents, strands-agents-evals, strands-agents-tools, streamlit
+- demos/modular-monolith-aws-emulator/pyproject.toml (capture: captured) — dependency clues: boto3, email-validator, fastapi, httpx, mangum, pydantic, pydantic-settings, pyjwt, pyyaml, uvicorn
 - blueprints/sup-namer-agentic-cop/agentic-observability-agentcore-vs-langsmith-vs-langfuse/Makefile (capture: captured)
 - blueprints/sup-namer-agentic-cop/agentic-observability-agentcore-vs-langsmith-vs-langfuse/requirements.txt (capture: captured) — dependency clues: aws-cdk-lib, aws-cdk.lambda-layer-kubectl-v30, constructs, deploy-time-build
-- blueprints/sup-namer-agentic-cop/agentic-observability-agentcore-vs-langsmith-vs-langfuse/docker/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 9
+- Stars at capture: 10
 - Forks at capture: 7
-- Last updated: 2026-10-20T16:05:25Z
-- Last pushed: 2026-11-30T07:03:32Z
+- Last updated: 2026-12-10T23:03:21Z
+- Last pushed: 2026-12-10T22:51:27Z
 - Topics: Not supplied
 
 ## Required manual review

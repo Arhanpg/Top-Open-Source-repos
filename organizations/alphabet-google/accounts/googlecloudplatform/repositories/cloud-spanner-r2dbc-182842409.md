@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/cloud-spanner-r2dbc](https://github.com/GoogleCloudPlatform/cloud-spanner-r2dbc)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/cloud-spanner-r2dbc/blob/main/README.md)
-- README blob SHA: d10a8e7291dd6cfd1c46cb21fe688cd018fec354
-- README bytes captured: 18780
+- README blob SHA: fea7ef1480d94ab0c3a145d7a52e42f855e35964
+- README bytes captured: 19879
 - README truncated at capture limit: False
 - Repository ID: 182842409
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:06:05+00:00
+- Captured: 2026-12-15T05:46:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,7 +71,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 380,476 |
+| Java | 390,065 |
 | Shell | 7,068 |
 
 ## Build and dependency manifest paths
@@ -93,9 +93,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 60
-- Forks at capture: 33
-- Last updated: 2026-08-01T14:05:33Z
-- Last pushed: 2026-12-03T12:22:56Z
+- Forks at capture: 34
+- Last updated: 2026-12-11T14:29:39Z
+- Last pushed: 2026-12-10T07:38:23Z
 - Topics: Not supplied
 
 ## Required manual review

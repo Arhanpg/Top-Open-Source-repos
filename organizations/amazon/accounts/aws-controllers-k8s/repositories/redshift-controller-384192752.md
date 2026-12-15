@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:23:27+00:00
+- Captured: 2026-12-15T06:10:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,17 +49,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 32,033 |
-| Go | 27,817 |
-| Go Template | 4,564 |
+| Go | 93,654 |
+| Python | 41,319 |
+| Go Template | 6,005 |
+| Smarty | 1,019 |
 | Makefile | 565 |
-| Smarty | 253 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: github.com/aws-controllers-k8s/ec2-controller, github.com/aws-controllers-k8s/runtime, github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/ini, github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding, github.com/aws/aws-sdk-go-v2/service/internal/presigned-url, github.com/aws/aws-sdk-go-v2/service/redshift, github.com/aws/aws-sdk-go-v2/service/sso, github.com/aws/aws-sdk-go-v2/service/ssooidc, github.com/aws/aws-sdk-go-v2/service/sts, github.com/aws/smithy-go, github.com/beorn7/perks, github.com/cenkalti/backoff/v4, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew
+- go.mod (capture: captured) — dependency clues: github.com/aws-controllers-k8s/ec2-controller, github.com/aws-controllers-k8s/iam-controller, github.com/aws-controllers-k8s/kms-controller, github.com/aws-controllers-k8s/runtime, github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/ini, github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding, github.com/aws/aws-sdk-go-v2/service/internal/presigned-url, github.com/aws/aws-sdk-go-v2/service/redshift, github.com/aws/aws-sdk-go-v2/service/sso, github.com/aws/aws-sdk-go-v2/service/ssooidc, github.com/aws/aws-sdk-go-v2/service/sts, github.com/aws/smithy-go, github.com/beorn7/perks, github.com/cenkalti/backoff/v4
 - Makefile (capture: captured)
 - helm/Chart.yaml (capture: captured)
 - test/e2e/requirements.txt (capture: captured) — dependency clues: acktest
@@ -75,8 +75,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 0
 - Forks at capture: 3
-- Last updated: 2026-11-10T22:51:27Z
-- Last pushed: 2026-11-13T19:32:11Z
+- Last updated: 2026-12-10T08:00:37Z
+- Last pushed: 2026-12-11T00:18:36Z
 - Topics: Not supplied
 
 ## Required manual review

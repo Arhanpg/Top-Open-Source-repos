@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/guest-diskexpand](https://github.com/GoogleCloudPlatform/guest-diskexpand)
 - Default branch: master
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/guest-diskexpand/blob/master/README.md)
-- README blob SHA: ee775547bfc8870910fabf947a6faa1e8a8a4b47
-- README bytes captured: 514
+- README blob SHA: a61438660c7ccaf589924e3e8c964a999e19211a
+- README bytes captured: 812
 - README truncated at capture limit: False
 - Repository ID: 178494282
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T18:28:54+00:00
+- Captured: 2026-12-15T08:34:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,6 +32,7 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - gce-disk-expand package for CentOS/RHEL and Debian
+- Contributing
 
 ## README section evidence excerpts
 
@@ -68,7 +69,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 8
 - Forks at capture: 16
 - Last updated: 2025-10-07T17:17:20Z
-- Last pushed: 2025-10-07T17:23:23Z
+- Last pushed: 2026-12-09T22:37:53Z
 - Topics: Not supplied
 
 ## Required manual review

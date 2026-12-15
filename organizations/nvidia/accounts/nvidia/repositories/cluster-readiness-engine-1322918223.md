@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/cluster-readiness-engine](https://github.com/NVIDIA/cluster-readiness-engine)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/cluster-readiness-engine/blob/main/README.md)
-- README blob SHA: 9ffd757866ff9c46928d62417d0b19a2140cfcdf
-- README bytes captured: 15470
+- README blob SHA: 5c2c63b3f7a36912f2f9328e8cc6fb13433c3e43
+- README bytes captured: 15488
 - README truncated at capture limit: False
 - Repository ID: 1322918223
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:26:46+00:00
+- Captured: 2026-12-15T08:05:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,7 +69,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 4,417,242 |
+| Go | 4,478,820 |
 | Shell | 112,853 |
 | Makefile | 29,927 |
 | Dockerfile | 16,366 |
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 99
-- Forks at capture: 45
-- Last updated: 2026-12-03T08:45:32Z
-- Last pushed: 2026-11-30T20:45:04Z
+- Stars at capture: 101
+- Forks at capture: 49
+- Last updated: 2026-12-11T03:37:00Z
+- Last pushed: 2026-12-11T11:25:14Z
 - Topics: accelerators, gpu, kubernetes, performance
 
 ## Required manual review

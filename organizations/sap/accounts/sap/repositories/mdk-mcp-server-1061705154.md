@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:12:22+00:00
+- Captured: 2026-12-15T06:41:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,7 +93,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | JavaScript | 595,442 |
-| TypeScript | 205,127 |
+| TypeScript | 204,721 |
 
 ## Build and dependency manifest paths
 
@@ -113,7 +113,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 38
 - Forks at capture: 9
 - Last updated: 2026-11-10T07:51:20Z
-- Last pushed: 2026-12-04T18:06:01Z
+- Last pushed: 2026-12-12T02:58:16Z
 - Topics: ai, mcp, nodejs, sap-btp, sap-mdk
 
 ## Required manual review

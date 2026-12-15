@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T05:38:22+00:00
+- Captured: 2026-12-15T06:42:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -107,7 +107,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 106
 - Forks at capture: 24
 - Last updated: 2026-12-02T23:56:10Z
-- Last pushed: 2026-12-03T06:37:45Z
+- Last pushed: 2026-12-07T09:10:42Z
 - Topics: agent-skills, agentic-ai, ai-agents, amazon-ecs, amazon-eks, aws, aws-ecs, aws-eks, claude-code, claude-skills, ecs, eks, kiro, kubernetes, mcp, platform-engineering, skills, terraform
 
 ## Required manual review

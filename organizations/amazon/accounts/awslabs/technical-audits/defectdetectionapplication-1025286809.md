@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:10:52+00:00
+- Generated: 2026-12-15T09:30:44+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, TypeScript, Shell, C++, Jupyter Notebook, Dockerfile, CMake, SWIG, CSS, JavaScript, HTML, PowerShell, C, Mako, Batchfile, SCSS, Makefile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @playwright/test, PyYAML, boto3, botocore, fast-check, jsdom, numpy, onnx, onnxruntime, onnxslim, typescript, ultralytics, vite, vitest
 - Build/package tools: npm-compatible manifest, Python project manifest, pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, setup.py, hmi/package.json, com.dda.InferenceUploader/artifacts/requirements.txt, datasets/detection_training/requirements.txt, edge-cv-portal/backend/requirements.txt
 - Sampled source files: edge-cv-portal/frontend/src/pages/node-designer/index.ts, edge-cv-portal/frontend/src/pages/workflows/index.ts, edge-cv-portal/frontend/src/types/index.ts, src/backend/app.py
 - Git tree state: captured
-- Evidence fingerprint: f3d0e926886db7117df8978e0b902b03180ead0a8483a3c3add8f977d02e8660
+- Evidence fingerprint: e80a345d3ba8f50b82b1281755d620848ec55218ab7eab96aeaa024c2bb6f2da
 
 ## Unverified / unknown
 

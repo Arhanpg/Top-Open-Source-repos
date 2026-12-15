@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:29:22+00:00
+- Captured: 2026-12-15T09:04:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -114,10 +114,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 802
+- Stars at capture: 803
 - Forks at capture: 129
-- Last updated: 2026-12-01T16:06:25Z
-- Last pushed: 2026-11-30T01:45:55Z
+- Last updated: 2026-12-07T03:40:00Z
+- Last pushed: 2026-12-06T21:49:06Z
 - Topics: threat-modeling, threat-modeling-tool, threat-modelling-tool, threatmodeling, threatmodelling, vscode-extension
 
 ## Required manual review

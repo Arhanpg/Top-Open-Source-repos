@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T07:01:51+00:00
+- Captured: 2026-12-15T05:39:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,7 +49,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 193,605 |
+| Go | 195,103 |
 
 ## Build and dependency manifest paths
 
@@ -68,8 +68,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 0
 - Forks at capture: 0
-- Last updated: 2026-11-11T13:56:34Z
-- Last pushed: 2026-11-18T21:56:12Z
+- Last updated: 2026-12-10T00:16:52Z
+- Last pushed: 2026-12-10T15:35:10Z
 - Topics: Not supplied
 
 ## Required manual review

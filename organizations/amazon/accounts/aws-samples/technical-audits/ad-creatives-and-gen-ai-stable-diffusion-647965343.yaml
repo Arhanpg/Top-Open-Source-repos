@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-15T09:24:27+00:00'
+evidence_fingerprint: 67d517f3dd31d22b1d17cbce3ca6f278ab8a0b869730c1c02d2d3ce43060ab49
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/ad-creatives-and-gen-ai-stable-diffusion
+  repository_id: 647965343
+  url: https://github.com/aws-samples/ad-creatives-and-gen-ai-stable-diffusion
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-31T05:02:00Z'
+  stars: 6
+  readme_url: https://github.com/aws-samples/ad-creatives-and-gen-ai-stable-diffusion/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4351b43d475eda8b503b57790ddda16fc9b7688c
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - app_complete.py
+  - mme/scripts/canny/.ipynb_checkpoints/model-checkpoint.py
+  - mme/scripts/canny/model.py
+  - mme/scripts/depth/model.py
+  repository_tree:
+    status: captured
+    sha: d2c0cd4d9f506481984d9d80895a19b20164014f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project walks you through how you can deploy a ControleNet model with Stable Diffusion on SageMaker
+    endpoint using Multi-Model approach and Single-model approach.
+  why_used: This project walks you through how you can deploy a ControleNet model with Stable Diffusion on SageMaker
+    endpoint using Multi-Model approach and Single-model approach.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - pandas
+    - streamlit
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app_complete.py, mme/scripts/canny/.ipynb_checkpoints/model-checkpoint.py,
+    mme/scripts/canny/model.py, mme/scripts/depth/model.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/ad-creatives-and-gen-ai-stable-diffusion/blob/main/README.md
+  path: README.md
+  blob_sha: 4351b43d475eda8b503b57790ddda16fc9b7688c
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: ef3693ff4ee9e0b0ac507e5aca828c961527036b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 2603343
+    Python: 35096
+- type: Git tree
+  status: captured
+  sha: d2c0cd4d9f506481984d9d80895a19b20164014f
+  truncated: false
+- type: source_file
+  path: app_complete.py
+  blob_sha: 81c27f7d9dba71c524ad79eda6fce52dd519387f
+  retrieved: true
+- type: source_file
+  path: mme/scripts/canny/.ipynb_checkpoints/model-checkpoint.py
+  blob_sha: 9b3e6518c570956732de8959cf26bc0b30f94adc
+  retrieved: true
+- type: source_file
+  path: mme/scripts/canny/model.py
+  blob_sha: 9b3e6518c570956732de8959cf26bc0b30f94adc
+  retrieved: true
+- type: source_file
+  path: mme/scripts/depth/model.py
+  blob_sha: a8a19623ed7d6cbd767356036ccab66d9436fa13
+  retrieved: true

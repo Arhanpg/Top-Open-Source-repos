@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:50:47+00:00
+- Captured: 2026-12-15T06:29:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 160
 - Forks at capture: 50
 - Last updated: 2026-11-21T05:32:21Z
-- Last pushed: 2026-12-06T08:57:05Z
+- Last pushed: 2026-12-13T02:26:01Z
 - Topics: aws, backstage, backstage-plugin
 
 ## Required manual review

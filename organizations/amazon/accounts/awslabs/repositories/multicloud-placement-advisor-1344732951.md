@@ -6,8 +6,8 @@
 - Repository: [awslabs/multicloud-placement-advisor](https://github.com/awslabs/multicloud-placement-advisor)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/multicloud-placement-advisor/blob/main/README.md)
-- README blob SHA: 440c45b25eb3b00f52129b70446445e19477de12
-- README bytes captured: 41452
+- README blob SHA: 39b48d09194104a752547f97f2c2c49647ece76d
+- README bytes captured: 41564
 - README truncated at capture limit: False
 - Repository ID: 1344732951
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:31:34+00:00
+- Captured: 2026-12-15T08:17:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,8 +80,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,064,725 |
-| TypeScript | 1,010,267 |
+| Python | 2,086,728 |
+| TypeScript | 1,010,599 |
 | CSS | 42,912 |
 | Jinja | 15,291 |
 | HTML | 315 |
@@ -91,7 +91,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - pyproject.toml (capture: captured)
-- app/backend/requirements.txt (capture: captured) — dependency clues: boto3, fastapi, jinja2, mangum, numpy, pydantic, pydantic-settings, starlette, typing-extensions, weasyprint
+- app/backend/requirements.txt (capture: captured) — dependency clues: annotated-doc, annotated-types, anyio, boto3, botocore, brotli, cffi, cssselect2, fastapi, fonttools, idna, jinja2, jmespath, mangum, markupsafe, numpy, opentelemetry-api, pillow, pycparser, pydantic
 - app/frontend/package.json (capture: captured) — dependency clues: @cloudscape-design/components, @cloudscape-design/design-tokens, @cloudscape-design/global-styles, @types/node, @types/react, @types/react-dom, @vitejs/plugin-react, axios, jsdom, oidc-client-ts, react, react-dom, react-markdown, react-oidc-context, react-router-dom, typescript, vite, vitest
 
 - Manifest scan truncated by GitHub: False
@@ -103,10 +103,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 21
+- Stars at capture: 23
 - Forks at capture: 1
-- Last updated: 2026-12-05T12:56:51Z
-- Last pushed: 2026-12-03T16:19:16Z
+- Last updated: 2026-12-11T15:42:58Z
+- Last pushed: 2026-12-11T17:21:19Z
 - Topics: Not supplied
 
 ## Required manual review

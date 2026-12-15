@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:10:46+00:00
+- Captured: 2026-12-15T07:51:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 55
+- Stars at capture: 54
 - Forks at capture: 31
-- Last updated: 2026-11-26T14:20:21Z
-- Last pushed: 2026-12-03T05:29:08Z
+- Last updated: 2026-12-09T23:27:03Z
+- Last pushed: 2026-12-09T08:24:21Z
 - Topics: android, google, mobly, python, uiautomator
 
 ## Required manual review

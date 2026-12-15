@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/structured-data-models](https://github.com/NVIDIA/structured-data-models)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/structured-data-models/blob/main/README.md)
-- README blob SHA: 4b0e81ac4331167a9e745b6c7573938073f80c78
-- README bytes captured: 10022
+- README blob SHA: f37acc5e6ae05c852937d8be8d4228405ba0b886
+- README bytes captured: 10280
 - README truncated at capture limit: False
 - Repository ID: 1270387447
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:56:10+00:00
+- Captured: 2026-12-15T06:41:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,14 +59,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,463,140 |
+| Python | 2,558,051 |
 | Standard ML | 4,833 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: huggingface_hub, numpy, pyarrow, safetensors, scikit-learn, torch, typing_extensions
+- pyproject.toml (capture: captured) — dependency clues: huggingface_hub, jinja2, numpy, pyarrow, safetensors, torch, typing_extensions
 - docs/Makefile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 562
-- Forks at capture: 62
-- Last updated: 2026-12-05T23:19:00Z
-- Last pushed: 2026-12-06T08:35:20Z
+- Stars at capture: 566
+- Forks at capture: 67
+- Last updated: 2026-12-10T08:30:33Z
+- Last pushed: 2026-12-13T14:01:25Z
 - Topics: Not supplied
 
 ## Required manual review

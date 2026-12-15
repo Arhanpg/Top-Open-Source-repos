@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T21:53:13+00:00
+- Captured: 2026-12-15T08:25:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -116,7 +116,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 8
 - Last updated: 2026-12-04T13:22:20Z
-- Last pushed: 2026-11-19T05:50:47Z
+- Last pushed: 2026-12-11T06:57:08Z
 - Topics: agentcore, cloudops
 
 ## Required manual review

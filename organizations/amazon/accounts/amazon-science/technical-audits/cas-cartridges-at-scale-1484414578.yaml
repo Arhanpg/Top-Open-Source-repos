@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-15T09:29:15+00:00'
+evidence_fingerprint: 44cb58d2fb34f7f871e7ad6ef0bf3fed171c30aa2ff2b217cdc82f3be7cee4cf
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/cas-cartridges-at-scale
+  repository_id: 1484414578
+  url: https://github.com/amazon-science/cas-cartridges-at-scale
+  description: 'Cartridges at Scale: Training Modular KV Caches over Large Document Collections'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T12:31:31Z'
+  stars: 1
+  readme_url: https://github.com/amazon-science/cas-cartridges-at-scale/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b79d4847ead78a2d47863a659cc23de0728887db
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  source_files_inspected:
+  - cartridges/__init__.py
+  - cartridges/budget_manager.py
+  - cartridges/cache.py
+  repository_tree:
+    status: captured
+    sha: 97a4b7ecbe8fa6a5ae6235da546d3604e10687d9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Code for **Cartridges at Scale (CAS)**: training cartridges at scale. A cartridge distills a document
+    into a reusable key-value (KV) cache, so the model answers from the cache instead of prefilling the document.
+    A single cartridge for a whole collection does not scale, and cartridges trained in isolation do not compose.
+    CAS trains one cartridge per document, jointly, with dynamic distractor mixing and a memory-efficient budget
+    manager that rotates hundreds of per-document cartridges between GPU memory and disk. Each cartridge is trained
+    by *self-study*: the model writes questions and answers about its document, and the cache is distilled to reproduce
+    the model''s answers with the document in context, at a chosen compression ratio.'
+  why_used: 'Cartridges at Scale: Training Modular KV Caches over Large Document Collections'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - datasets
+    - einops
+    - natsort
+    - numpy
+    - openai
+    - pandas
+    - pyarrow
+    - pydantic
+    - pydrantic
+    - requests
+    - torch
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cartridges/__init__.py,
+    cartridges/budget_manager.py, cartridges/cache.py, cartridges/clients/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Known limitations: - **Interrupted training restarts Adam for swapped-out cartridges.** With cartridge_budget
+    below'
+  - 'Known limitations: the number of cartridges, the optimizer state of cartridges held outside GPU memory is kept
+    in'
+  - 'Known limitations: --offload_dir and is not part of a checkpoint, so a resumed run restarts those cartridges'''
+  - 'Known limitations: Adam moments from zero. Training is otherwise unaffected (parameters and the schedule resume'
+  - 'Known limitations: normally). Avoid it by setting cartridge_budget to the number of cartridges when they fit.'
+  - 'Known limitations: - **A preempted request loses its cartridge.** If vLLM runs out of KV-cache space it can
+    preempt a'
+  - 'Known limitations: running request and recompute it later; the connector injects a cartridge only when a request
+    is'
+  - 'Known limitations: first scheduled, so a resumed request would answer without it. Keep the server away from
+    that'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/cas-cartridges-at-scale/blob/main/README.md
+  path: README.md
+  blob_sha: b79d4847ead78a2d47863a659cc23de0728887db
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 6a29f94efbd1d3890fb5726aac29f287699730dc
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: feb9b13a02f347207c015b3850f64326557898d3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 691756
+    Dockerfile: 2190
+- type: Git tree
+  status: captured
+  sha: 97a4b7ecbe8fa6a5ae6235da546d3604e10687d9
+  truncated: false
+- type: source_file
+  path: cartridges/__init__.py
+  blob_sha: 8b137891791fe96927ad78e64b0aad7bded08bdc
+  retrieved: true
+- type: source_file
+  path: cartridges/budget_manager.py
+  blob_sha: 9cc1f57482e41dead1a180f041a647407a8cf276
+  retrieved: true
+- type: source_file
+  path: cartridges/cache.py
+  blob_sha: 92096c5c86dee14bf3f0323d6db4cce12af05a6c
+  retrieved: true
+- type: source_file
+  path: cartridges/clients/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T02:10:32+00:00
+- Generated: 2026-12-15T09:49:00+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: .devcontainer/Dockerfile
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 5b26192429f1fe688ae5f13e80d63b61a5ee25c0deaf63795e4a43c3b4b68937
+- Evidence fingerprint: fe61e7d4321ff29ccf659110ad34bab2c27d376ffae298b5aba5a2d14df7c335
 
 ## Unverified / unknown
 

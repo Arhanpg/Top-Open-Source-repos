@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-aidlc-discovery](https://github.com/aws-samples/sample-aidlc-discovery)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-aidlc-discovery/blob/main/README.md)
-- README blob SHA: 55890ff9d9141a2889cdbf17b4393ab27bbbae16
-- README bytes captured: 26714
+- README blob SHA: dad591a38a459f04be5475bc06a92f361851066e
+- README bytes captured: 33687
 - README truncated at capture limit: False
 - Repository ID: 1239263522
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Agent skills for Amazon Quick that run an AI-DLC product discovery workshop: from customer feedback to a scored decision, a clickable prototype, and a Discovery brief for the build.
+Agent skills that run an AI-DLC product discovery workshop in AWS Quick, Claude Cowork, Kiro Crew, or any tool that loads Agent Skills: from customer feedback to a scored decision, a clickable prototype, and a Discovery brief for the build.
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T04:19:28+00:00
+- Captured: 2026-12-15T05:58:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -40,6 +40,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Install steps for agents
 - Install in AWS Quick
 - Run it in Claude Cowork
+- Run it in Kiro Crew
+- Run it in another tool
 - What Discovery covers
 - Run your first Discovery
 - Use your own data
@@ -70,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 259,906 |
+| Python | 311,310 |
 | HTML | 17,740 |
 
 ## Build and dependency manifest paths
@@ -88,11 +90,11 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 27
-- Forks at capture: 2
-- Last updated: 2026-12-06T02:40:14Z
-- Last pushed: 2026-12-04T15:29:26Z
-- Topics: Not supplied
+- Stars at capture: 29
+- Forks at capture: 3
+- Last updated: 2026-12-11T18:36:25Z
+- Last pushed: 2026-12-11T16:43:39Z
+- Topics: agent-skills, ai-dlc, aws-quick, claude, kiro, product-discovery, prototyping, working-backwards
 
 ## Required manual review
 

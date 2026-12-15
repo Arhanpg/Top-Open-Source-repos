@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:45:23+00:00
+- Captured: 2026-12-15T06:14:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 6,298,832 |
+| Go | 6,299,000 |
 | Groovy | 1,708,934 |
 | Go Template | 15,124 |
 | Shell | 1,903 |
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 820
-- Forks at capture: 635
-- Last updated: 2026-12-05T00:23:42Z
-- Last pushed: 2026-12-02T18:40:42Z
+- Stars at capture: 821
+- Forks at capture: 633
+- Last updated: 2026-12-11T21:09:55Z
+- Last pushed: 2026-12-13T01:31:44Z
 - Topics: ci-cd, cli, golang, jenkins, open-source
 
 ## Required manual review

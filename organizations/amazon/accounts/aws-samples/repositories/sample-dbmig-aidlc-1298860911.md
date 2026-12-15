@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T23:01:13+00:00
+- Captured: 2026-12-15T09:02:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,7 +63,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,080,722 |
+| Python | 1,112,908 |
 | PLpgSQL | 80,784 |
 | TSQL | 27,054 |
 | Go Template | 9,419 |
@@ -90,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 4
 - Last updated: 2026-12-04T03:47:08Z
-- Last pushed: 2026-12-03T23:46:35Z
+- Last pushed: 2026-12-10T01:02:29Z
 - Topics: ai-dlc, aurora, aws, database-migrations, genai, kiro, mysql, oracle, postgresql, schema-conversion, sqlserver
 
 ## Required manual review

@@ -1,10 +1,10 @@
 # Technical audits — industrial-edge
 
-Updated: 2026-12-14T09:37:42+00:00
+Updated: 2026-12-15T09:49:25+00:00
 
 ## Status counts
 
-- evidence_only: 83
+- evidence_only: 84
 
 ## Repository dossiers
 
@@ -65,6 +65,7 @@ Updated: 2026-12-14T09:37:42+00:00
 | mounting-an-nfs-share-to-ied-408794102 | evidence_only | [mounting-an-nfs-share-to-ied-408794102.md](mounting-an-nfs-share-to-ied-408794102.md) | [mounting-an-nfs-share-to-ied-408794102.yaml](mounting-an-nfs-share-to-ied-408794102.yaml) |
 | notifier-api-434155001 | evidence_only | [notifier-api-434155001.md](notifier-api-434155001.md) | [notifier-api-434155001.yaml](notifier-api-434155001.yaml) |
 | notifier-getting-started-320368572 | evidence_only | [notifier-getting-started-320368572.md](notifier-getting-started-320368572.md) | [notifier-getting-started-320368572.yaml](notifier-getting-started-320368572.yaml) |
+| ot-network-diagnostic-tool-1448084988 | evidence_only | [ot-network-diagnostic-tool-1448084988.md](ot-network-diagnostic-tool-1448084988.md) | [ot-network-diagnostic-tool-1448084988.yaml](ot-network-diagnostic-tool-1448084988.yaml) |
 | performance-analytics-408793816 | evidence_only | [performance-analytics-408793816.md](performance-analytics-408793816.md) | [performance-analytics-408793816.yaml](performance-analytics-408793816.yaml) |
 | performance-insight-clean-in-place-demo-1134830646 | evidence_only | [performance-insight-clean-in-place-demo-1134830646.md](performance-insight-clean-in-place-demo-1134830646.md) | [performance-insight-clean-in-place-demo-1134830646.yaml](performance-insight-clean-in-place-demo-1134830646.yaml) |
 | performance-insight-custom-widgets-1028853767 | evidence_only | [performance-insight-custom-widgets-1028853767.md](performance-insight-custom-widgets-1028853767.md) | [performance-insight-custom-widgets-1028853767.yaml](performance-insight-custom-widgets-1028853767.yaml) |

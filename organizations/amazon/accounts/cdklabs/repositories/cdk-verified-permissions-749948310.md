@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:11:41+00:00
+- Captured: 2026-12-15T05:29:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,6 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | TypeScript | 167,743 |
+| Cedar | 1,219 |
 
 ## Build and dependency manifest paths
 
@@ -76,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 30
 - Forks at capture: 2
 - Last updated: 2026-11-26T00:23:37Z
-- Last pushed: 2026-11-30T22:13:35Z
+- Last pushed: 2026-12-12T22:03:47Z
 - Topics: amazon-verified-permissions, aws, cdk, cdk-constructs, typescript
 
 ## Required manual review

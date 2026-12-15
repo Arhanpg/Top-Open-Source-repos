@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/gemini-cloud-assist-mcp](https://github.com/GoogleCloudPlatform/gemini-cloud-assist-mcp)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/gemini-cloud-assist-mcp/blob/main/README.md)
-- README blob SHA: c338b40c0e92f14cf70bc91b0bb3b7dc783552c8
-- README bytes captured: 3447
+- README blob SHA: 81adb06ca665b1104d90dd1d1b02c9f65ed68209
+- README bytes captured: 3638
 - README truncated at capture limit: False
 - Repository ID: 1050601871
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:02:18+00:00
+- Captured: 2026-12-15T07:45:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,9 +57,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 263,030 |
-| TypeScript | 19,817 |
-| Shell | 3,212 |
-| Batchfile | 2,684 |
+| TypeScript | 40,815 |
+| Shell | 26,876 |
+| Batchfile | 21,666 |
 
 ## Build and dependency manifest paths
 
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 72
+- Stars at capture: 74
 - Forks at capture: 23
-- Last updated: 2026-11-12T10:59:24Z
-- Last pushed: 2026-11-16T15:45:35Z
+- Last updated: 2026-12-12T00:30:14Z
+- Last pushed: 2026-12-09T08:08:18Z
 - Topics: gemini-cloud-assist, google-cloud, mcp-server
 
 ## Required manual review

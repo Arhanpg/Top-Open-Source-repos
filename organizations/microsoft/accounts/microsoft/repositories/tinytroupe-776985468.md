@@ -6,8 +6,8 @@
 - Repository: [microsoft/TinyTroupe](https://github.com/microsoft/TinyTroupe)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/TinyTroupe/blob/main/README.md)
-- README blob SHA: b5b02517a598f758193b80afcdb20acc4ec9ffe4
-- README bytes captured: 57487
+- README blob SHA: be802cdcc29ae0b6253b2f19171782423ca8a0b6
+- README bytes captured: 85203
 - README truncated at capture limit: False
 - Repository ID: 776985468
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T23:15:01+00:00
+- Captured: 2026-12-15T05:24:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,8 +59,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - TinyWorld
 - Interactive Agent Exploration
 - Population Profiling
+- Presentation pipelines
 - Cost Tracking
-- API client-level stats
 
 ## README section evidence excerpts
 
@@ -85,8 +85,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Jupyter Notebook | 281,484,285 |
-| Python | 1,773,391 |
-| Mustache | 97,262 |
+| Python | 2,303,750 |
+| Mustache | 196,551 |
 | HTML | 42,373 |
 | Batchfile | 1,102 |
 
@@ -94,7 +94,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: chevron, httpx, jupyter, llama-index, llama-index-embeddings-azure-openai, llama-index-embeddings-huggingface, llama-index-readers-web, markdown, matplotlib, msal, openai, pandas, pydantic, pypandoc, pytest, pytest-cov, pytest-html, pytest-timeout, python-docx, requests
+- pyproject.toml (capture: captured) — dependency clues: chevron, httpx, jupyter, llama-index, llama-index-embeddings-azure-openai, llama-index-embeddings-huggingface, llama-index-readers-web, markdown, matplotlib, msal, openai, openpyxl, pandas, pydantic, pypandoc, pytest, pytest-cov, pytest-html, pytest-rerunfailures, pytest-timeout
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 7743
-- Forks at capture: 696
-- Last updated: 2026-12-06T00:56:04Z
-- Last pushed: 2026-11-06T21:51:04Z
+- Stars at capture: 7768
+- Forks at capture: 700
+- Last updated: 2026-12-13T13:30:53Z
+- Last pushed: 2026-12-12T23:59:40Z
 - Topics: Not supplied
 
 ## Required manual review

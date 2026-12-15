@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:33:07+00:00
+- Captured: 2026-12-15T06:11:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 749
+- Stars at capture: 750
 - Forks at capture: 55
-- Last updated: 2026-12-05T02:13:21Z
-- Last pushed: 2026-12-05T23:47:41Z
+- Last updated: 2026-12-10T02:08:31Z
+- Last pushed: 2026-12-13T00:28:32Z
 - Topics: amazon-cognito, amplify, jwt, nodejs, typescript
 
 ## Required manual review

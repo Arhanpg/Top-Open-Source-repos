@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:30:34+00:00
+- Captured: 2026-12-15T08:01:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,12 +58,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 503,941 |
+| Go | 516,500 |
 | HCL | 10,092 |
 | Shell | 1,744 |
-| Ruby | 1,484 |
+| Ruby | 1,480 |
 | Tcl | 1,083 |
-| Makefile | 790 |
+| Makefile | 849 |
 | PowerShell | 564 |
 
 ## Build and dependency manifest paths
@@ -72,7 +72,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - go.mod (capture: captured) — dependency clues: github.com/AlecAivazis/survey/v2, github.com/agext/levenshtein, github.com/apparentlymart/go-textseg/v15, github.com/apparentlymart/go-textseg/v17, github.com/clipperhouse/uax29/v2, github.com/cloudfoundry/go-cfclient/v3, github.com/codegangsta/inject, github.com/danieljoos/wincred, github.com/davecgh/go-spew, github.com/fatih/color, github.com/fsnotify/fsnotify, github.com/go-martini/martini, github.com/go-viper/mapstructure/v2, github.com/godbus/dbus/v5, github.com/google/go-cmp, github.com/google/uuid, github.com/hashicorp/go-uuid, github.com/hashicorp/hcl/v2, github.com/inconshreveable/mousetrap, github.com/jedib0t/go-pretty/v6
 - Makefile (capture: captured)
-- .github/scripts/package.json (capture: captured) — dependency clues: lodash
+- .github/scripts/package.json (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 33
+- Stars at capture: 34
 - Forks at capture: 7
-- Last updated: 2026-11-18T10:35:22Z
-- Last pushed: 2026-12-04T20:12:27Z
+- Last updated: 2026-12-08T10:34:03Z
+- Last pushed: 2026-12-11T08:52:22Z
 - Topics: sap-btp, terraform
 
 ## Required manual review

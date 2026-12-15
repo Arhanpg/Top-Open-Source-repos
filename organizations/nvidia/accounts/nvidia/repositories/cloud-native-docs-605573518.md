@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:23:10+00:00
+- Captured: 2026-12-15T08:01:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 44
-- Forks at capture: 60
-- Last updated: 2026-11-09T12:31:40Z
-- Last pushed: 2026-12-06T00:53:02Z
+- Stars at capture: 43
+- Forks at capture: 62
+- Last updated: 2026-12-10T08:56:32Z
+- Last pushed: 2026-12-13T01:02:00Z
 - Topics: containers, kubernetes, kubernetes-operator
 
 ## Required manual review

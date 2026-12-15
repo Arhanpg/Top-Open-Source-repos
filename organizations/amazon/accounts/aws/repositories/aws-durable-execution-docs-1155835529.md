@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:03:53+00:00
+- Captured: 2026-12-15T05:53:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 17
-- Forks at capture: 16
+- Forks at capture: 17
 - Last updated: 2026-11-10T22:42:52Z
-- Last pushed: 2026-12-01T03:15:48Z
+- Last pushed: 2026-12-13T02:25:36Z
 - Topics: aws, awslambda, durable-execution, durable-functions, lambda-functions, serverless
 
 ## Required manual review

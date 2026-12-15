@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:15:29+00:00
+- Generated: 2026-12-15T09:39:56+00:00
 
 ## Project purpose
 
@@ -14,7 +14,7 @@ This repository contains a collection of demo applications that demonstrate the 
 
 ## Why this project is used
 
-This repository contains a collection of demo applications that demonstrate the use of Google Cloud Platform (GCP) services for Pharma and Life Sciences.
+Agentic AI and Google Cloud applications for Pharma and Life Sciences, including Open Agentic Science Engine (OASE) for drug discovery, protein structure prediction, Gemini agents, and medical regulatory compliance.
 
 ## Core features
 
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: applications/sentinel/Dockerfile, applications/sentinel/pyproject.toml, applications/open-agentic-science-engine/surface-bridge/pyproject.toml, applications/open-agentic-science-engine/tools/pyproject.toml, applications/open-agentic-science-engine/tools/requirements.txt, applications/pharma-on-gemini-enterprise/alphagenome-fastq-to-atlas-agent/Dockerfile
 - Sampled source files: applications/protein-structure-prediction/src/foldrun-analysis-job/foldrun_analysis/main.py, applications/protein-structure-prediction/src/foldrun-viewer/app.py, applications/sentinel/frontend/src/types/index.ts, applications/open-agentic-science-engine/eval/__main__.py
 - Git tree state: captured
-- Evidence fingerprint: 9dcd84771bcfec2330c281b20c015a1d34c37d7fd5848c2f293acb95d7b9c299
+- Evidence fingerprint: cb28c00e2a6cf7b94987152cb83fb9163ac9bbde8fc10d84326dd5e8a1e5157c
 
 ## Unverified / unknown
 

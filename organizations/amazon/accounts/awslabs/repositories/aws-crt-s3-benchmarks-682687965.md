@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T05:01:42+00:00
+- Captured: 2026-12-15T05:56:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -91,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 12
 - Last updated: 2026-08-14T20:06:43Z
-- Last pushed: 2026-10-14T21:14:14Z
+- Last pushed: 2026-12-11T18:22:17Z
 - Topics: aws, s3
 
 ## Required manual review

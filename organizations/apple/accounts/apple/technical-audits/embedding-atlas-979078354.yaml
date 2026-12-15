@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T02:17:46+00:00'
-evidence_fingerprint: 7366144df86a1d944bff26135e681a13dec27678c24c88a9bbb55b3f4c7cbf1f
+generated_at: '2026-12-15T09:36:52+00:00'
+evidence_fingerprint: e7c12490c5d160ec3981bd3de4e3cbebe2d739f85b41df2ef10b513bcffe60cb
 repository_metadata:
   company: Apple
   account: apple
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-05T18:28:42Z'
-  stars: 5066
+  pushed_at: '2026-12-13T01:26:10Z'
+  stars: 5075
   readme_url: https://github.com/apple/embedding-atlas/blob/main/README.md
   readme_path: README.md
   readme_sha: dff74cad5e7f66e6238f8e852ed3d32551ff18de
@@ -34,7 +34,7 @@ repository_metadata:
   - packages/density-clustering/density_clustering/src/lib.rs
   repository_tree:
     status: captured
-    sha: ea5d6ccdd2c70da8d23a98981034d755be0177e4
+    sha: 5da0a39e14248c20c5f648c9365a439e4b57869c
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -74,7 +74,6 @@ analysis:
     - cryptography
     - d3-color
     - duckdb
-    - fast-kde
     - fastapi
     - inquirer
     - litellm
@@ -86,7 +85,6 @@ analysis:
     - prettier-plugin-svelte
     - publint
     - pyarrow
-    - quickselect
     - sentence-transformers
     - simplify-js
     - stemmer
@@ -148,16 +146,16 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: packages/component/package.json
-  blob_sha: 978e28b03717296ad8c39eb623165a3ee158ec4d
+  blob_sha: c47a488d61e4162982a6e9a1ec770bcc43e51705
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 994891
-    Rust: 819253
-    Svelte: 598130
-    Python: 365973
-    JavaScript: 164026
-    WGSL: 73038
+    TypeScript: 1043827
+    Rust: 830592
+    Svelte: 603537
+    Python: 368102
+    JavaScript: 167636
+    WGSL: 99312
     HTML: 35411
     Jupyter Notebook: 5698
     CSS: 4339
@@ -165,7 +163,7 @@ evidence_sources:
     Vue: 1560
 - type: Git tree
   status: captured
-  sha: ea5d6ccdd2c70da8d23a98981034d755be0177e4
+  sha: 5da0a39e14248c20c5f648c9365a439e4b57869c
   truncated: false
 - type: source_file
   path: packages/backend/src/anywidget/index.ts
@@ -173,7 +171,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: packages/component/src/lib/embedding_view/worker/index.ts
-  blob_sha: aef12a4728a77da003925c602b177f9b356a7e0f
+  blob_sha: cac1a0a213ce8398b19b990d24a74d98d13d57a5
   retrieved: true
 - type: source_file
   path: packages/component/src/lib/index.ts

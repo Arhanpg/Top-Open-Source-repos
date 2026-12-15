@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:21:15+00:00'
-evidence_fingerprint: e3fee0f45beb868bc232cf40bf2d91fee88aa7cd1da92b9195d2a4de88b9b28e
+generated_at: '2026-12-15T09:38:43+00:00'
+evidence_fingerprint: 7fd85250ed3a7d3cc4429b054cd69abf94d809eb292850bcba569147e04bff0a
 repository_metadata:
   company: SAP
   account: SAP
@@ -37,7 +37,8 @@ analysis:
   why_used: Tools, scripts and infrastructure required to built, test and maintain the SapMachine project
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -84,7 +85,8 @@ evidence_sources:
   blob_sha: d4f9c89c3be929e0d253359bd6c97bba79fd4663
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Dockerfile: 102792
 - type: Git tree
   status: captured
   sha: 4b9c0dab070ed2e84d5ef05a43a49d9288975ab4

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-code-for-workspaces-agent-access](https://github.com/aws-samples/sample-code-for-workspaces-agent-access)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-code-for-workspaces-agent-access/blob/main/README.md)
-- README blob SHA: 114a3d6fb88c88ade9335f26ef842f1a753bcecd
-- README bytes captured: 42463
+- README blob SHA: 8fdb1e1ae32f2cf2392e42f722852f729ba01695
+- README bytes captured: 48865
 - README truncated at capture limit: False
 - Repository ID: 1224660488
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T22:12:00+00:00
+- Captured: 2026-12-15T08:34:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -46,7 +46,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - Domain Join (AD-joined fleets)
 - Without a SAML assertion (federated identity)
 - Create Your Own Agent
+- Remote MCP with OAuth sign-in
 - Supported MCP Protocol Versions
+- Application catalog
 - Computer-use interfaces
 - Tool sequencing
 - Limits
@@ -59,8 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Appendix: Deploy to Bedrock AgentCore Runtime
 - Local CLI logs
 - CloudWatch logs (runtime)
-- Appendix: Integrate Into Your Own Agent
-- References
 
 ## README section evidence excerpts
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 384,535 |
+| Python | 389,789 |
 | Shell | 114,473 |
 | PowerShell | 18,272 |
 
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 26
 - Forks at capture: 7
 - Last updated: 2026-11-30T18:21:08Z
-- Last pushed: 2026-11-25T14:55:47Z
+- Last pushed: 2026-12-10T19:50:34Z
 - Topics: Not supplied
 
 ## Required manual review

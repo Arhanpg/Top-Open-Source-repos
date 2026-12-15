@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/google-cloud-spanner-hibernate](https://github.com/GoogleCloudPlatform/google-cloud-spanner-hibernate)
 - Default branch: master
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/google-cloud-spanner-hibernate/blob/master/README.adoc)
-- README blob SHA: 853942c3a93ef4bef137961cca5ff877fec619db
-- README bytes captured: 30757
+- README blob SHA: 89f78487a683972fcc70bf058f18b2f506a61f44
+- README bytes captured: 30767
 - README truncated at capture limit: False
 - Repository ID: 167111658
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:47:10+00:00
+- Captured: 2026-12-15T08:16:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,18 +47,18 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 884,943 |
-| Shell | 11,180 |
+| Java | 922,165 |
+| Shell | 11,218 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pom.xml (capture: captured) — dependency clues: assertj-core, checkstyle, exec-maven-plugin, fmt-maven-plugin, google-cloud-spanner-hibernate, google-cloud-spanner-jdbc, google-java-format, hibernate-ant, hibernate-core, hibernate-jcache, hibernate-testing, jaranalyzer, junit, log4j-1.2-api, log4j-core, maven-checkstyle-plugin, maven-deploy-plugin, maven-failsafe-plugin, maven-gpg-plugin, maven-jar-plugin
-- google-cloud-spanner-hibernate-dialect/pom.xml (capture: captured) — dependency clues: commons-lang3, gax-grpc, google-cloud-spanner, google-cloud-spanner-hibernate, google-cloud-spanner-hibernate-dialect, google-cloud-spanner-hibernate-tools, google-cloud-spanner-jdbc, hibernate-ant, hibernate-core, jackson-databind, jboss-logging
+- pom.xml (capture: captured) — dependency clues: assertj-core, checkstyle, exec-maven-plugin, fmt-maven-plugin, google-cloud-spanner-hibernate, google-cloud-spanner-jdbc, google-java-format, hibernate-ant, hibernate-core, hibernate-jcache, hibernate-testing, jaranalyzer, jspecify, junit, log4j-1.2-api, log4j-core, maven-checkstyle-plugin, maven-deploy-plugin, maven-failsafe-plugin, maven-gpg-plugin
+- google-cloud-spanner-hibernate-dialect/pom.xml (capture: captured) — dependency clues: commons-lang3, gax-grpc, google-cloud-spanner, google-cloud-spanner-hibernate, google-cloud-spanner-hibernate-dialect, google-cloud-spanner-hibernate-tools, google-cloud-spanner-jdbc, hibernate-ant, hibernate-core, jackson-databind, jboss-logging, jspecify
 - google-cloud-spanner-hibernate-samples/pom.xml (capture: captured) — dependency clues: google-cloud-spanner-hibernate, google-cloud-spanner-hibernate-samples, maven-deploy-plugin, maven-war-plugin
 - google-cloud-spanner-hibernate-testing/pom.xml (capture: captured) — dependency clues: assertj-core, ehcache, google-cloud-spanner-hibernate, google-cloud-spanner-hibernate-dialect, google-cloud-spanner-hibernate-testing, google-cloud-spanner-jdbc, hibernate-core, hibernate-jcache, hibernate-testing, jaxb-runtime, maven-deploy-plugin, maven-failsafe-plugin, maven-surefire-plugin
-- google-cloud-spanner-hibernate-tools/pom.xml (capture: captured) — dependency clues: google-cloud-spanner-hibernate, google-cloud-spanner-hibernate-tools, guava, hibernate-core
+- google-cloud-spanner-hibernate-tools/pom.xml (capture: captured) — dependency clues: google-cloud-spanner-hibernate, google-cloud-spanner-hibernate-tools, guava, hibernate-core, jspecify
 - google-cloud-spanner-hibernate-samples/basic-hibernate-sample/pom.xml (capture: captured) — dependency clues: basic-hibernate-sample, google-cloud-spanner-hibernate-dialect, google-cloud-spanner-hibernate-samples, google-cloud-spanner-jdbc, hibernate-core
 
 - Manifest scan truncated by GitHub: False
@@ -73,7 +73,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 66
 - Forks at capture: 43
 - Last updated: 2026-10-29T19:25:37Z
-- Last pushed: 2026-12-03T12:21:55Z
+- Last pushed: 2026-12-09T06:32:18Z
 - Topics: Not supplied
 
 ## Required manual review

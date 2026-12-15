@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:10:59+00:00
+- Captured: 2026-12-15T07:10:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,7 +79,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 1,134,091 |
+| Rust | 1,133,984 |
 | Makefile | 10,685 |
 | Shell | 4,012 |
 | Python | 2,914 |
@@ -104,10 +104,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3624
-- Forks at capture: 404
-- Last updated: 2026-12-05T11:48:13Z
-- Last pushed: 2026-12-01T04:37:32Z
+- Stars at capture: 3625
+- Forks at capture: 405
+- Last updated: 2026-12-13T03:03:39Z
+- Last pushed: 2026-12-10T19:07:00Z
 - Topics: Not supplied
 
 ## Required manual review

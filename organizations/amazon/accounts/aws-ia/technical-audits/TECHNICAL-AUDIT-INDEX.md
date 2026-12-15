@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-14T09:37:38+00:00
+Updated: 2026-12-15T09:49:18+00:00
 
 ## Status counts
 
-- evidence_only: 201
+- evidence_only: 206
 - insufficient_evidence: 5
 
 ## Repository dossiers
@@ -217,3 +217,8 @@ Updated: 2026-12-14T09:37:38+00:00
 | terraform-aws-resilience-hub-807702204 | evidence_only | [terraform-aws-resilience-hub-807702204.md](terraform-aws-resilience-hub-807702204.md) | [terraform-aws-resilience-hub-807702204.yaml](terraform-aws-resilience-hub-807702204.yaml) |
 | terraform-aws-resiliencehub-app-501301872 | evidence_only | [terraform-aws-resiliencehub-app-501301872.md](terraform-aws-resiliencehub-app-501301872.md) | [terraform-aws-resiliencehub-app-501301872.yaml](terraform-aws-resiliencehub-app-501301872.yaml) |
 | terraform-aws-route53-recovery-controller-440615363 | evidence_only | [terraform-aws-route53-recovery-controller-440615363.md](terraform-aws-route53-recovery-controller-440615363.md) | [terraform-aws-route53-recovery-controller-440615363.yaml](terraform-aws-route53-recovery-controller-440615363.yaml) |
+| terraform-aws-runtask-iam-access-analyzer-629239200 | evidence_only | [terraform-aws-runtask-iam-access-analyzer-629239200.md](terraform-aws-runtask-iam-access-analyzer-629239200.md) | [terraform-aws-runtask-iam-access-analyzer-629239200.yaml](terraform-aws-runtask-iam-access-analyzer-629239200.yaml) |
+| terraform-aws-runtask-tf-plan-analyzer-837246674 | evidence_only | [terraform-aws-runtask-tf-plan-analyzer-837246674.md](terraform-aws-runtask-tf-plan-analyzer-837246674.md) | [terraform-aws-runtask-tf-plan-analyzer-837246674.yaml](terraform-aws-runtask-tf-plan-analyzer-837246674.yaml) |
+| terraform-aws-sagemaker-endpoint-889153953 | evidence_only | [terraform-aws-sagemaker-endpoint-889153953.md](terraform-aws-sagemaker-endpoint-889153953.md) | [terraform-aws-sagemaker-endpoint-889153953.yaml](terraform-aws-sagemaker-endpoint-889153953.yaml) |
+| terraform-aws-sagemaker-unified-studio-1072552682 | evidence_only | [terraform-aws-sagemaker-unified-studio-1072552682.md](terraform-aws-sagemaker-unified-studio-1072552682.md) | [terraform-aws-sagemaker-unified-studio-1072552682.yaml](terraform-aws-sagemaker-unified-studio-1072552682.yaml) |
+| terraform-aws-sce-core-784359286 | evidence_only | [terraform-aws-sce-core-784359286.md](terraform-aws-sce-core-784359286.md) | [terraform-aws-sce-core-784359286.yaml](terraform-aws-sce-core-784359286.yaml) |

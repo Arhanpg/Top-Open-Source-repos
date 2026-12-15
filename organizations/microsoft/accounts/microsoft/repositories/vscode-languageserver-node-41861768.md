@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-languageserver-node](https://github.com/microsoft/vscode-languageserver-node)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-languageserver-node/blob/main/README.md)
-- README blob SHA: f12fc8661f451f4b28a950810111e84de2c74c72
-- README bytes captured: 42825
+- README blob SHA: 6b3131550ca24a8be92b7590c6dc7ff3fa9c8bb6
+- README bytes captured: 42950
 - README truncated at capture limit: False
 - Repository ID: 41861768
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T17:45:04+00:00
+- Captured: 2026-12-15T09:09:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,941,220 |
+| TypeScript | 1,950,934 |
 | JavaScript | 45,420 |
 | Batchfile | 6,019 |
 | HTML | 4,957 |
@@ -110,10 +110,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1803
-- Forks at capture: 435
-- Last updated: 2026-12-05T07:57:12Z
-- Last pushed: 2026-12-05T15:57:55Z
+- Stars at capture: 1805
+- Forks at capture: 437
+- Last updated: 2026-12-12T18:30:28Z
+- Last pushed: 2026-12-13T14:33:16Z
 - Topics: Not supplied
 
 ## Required manual review

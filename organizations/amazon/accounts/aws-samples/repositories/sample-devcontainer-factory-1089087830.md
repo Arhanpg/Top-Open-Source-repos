@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-devcontainer-factory](https://github.com/aws-samples/sample-devcontainer-factory)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-devcontainer-factory/blob/main/README.md)
-- README blob SHA: 4e1a28cf3557e43209980b241da751f8a99fe059
-- README bytes captured: 2851
+- README blob SHA: e961851472111c6c8822e2303731ece593677853
+- README bytes captured: 4772
 - README truncated at capture limit: False
 - Repository ID: 1089087830
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T23:10:48+00:00
+- Captured: 2026-12-15T09:07:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -39,6 +39,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Deployment
 - Deploy warehouse and image pipeline
 - Deploy warehouse and feature pipeline
+- Access logs
 - Operation
 - Security
 - License
@@ -65,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 60,070 |
+| TypeScript | 64,505 |
 | JavaScript | 844 |
 
 ## Build and dependency manifest paths
@@ -86,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 2
 - Last updated: 2026-11-24T12:18:57Z
-- Last pushed: 2026-12-05T12:02:29Z
+- Last pushed: 2026-12-12T12:02:57Z
 - Topics: Not supplied
 
 ## Required manual review

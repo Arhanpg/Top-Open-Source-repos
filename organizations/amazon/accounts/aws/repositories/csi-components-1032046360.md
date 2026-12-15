@@ -6,8 +6,8 @@
 - Repository: [aws/csi-components](https://github.com/aws/csi-components)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/csi-components/blob/main/README.md)
-- README blob SHA: 3736443d59eb126ff6a694ddb3c826cd2a9473f7
-- README bytes captured: 5633
+- README blob SHA: 34f44f8815b0e210614b6f71e4a4eb7e96d70fe7
+- README bytes captured: 5635
 - README truncated at capture limit: False
 - Repository ID: 1032046360
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:59:57+00:00
+- Captured: 2026-12-15T08:42:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,8 +68,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 13,379 |
-| Makefile | 4,403 |
+| Shell | 13,701 |
+| Makefile | 4,378 |
 | Dockerfile | 3,492 |
 
 ## Build and dependency manifest paths
@@ -91,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 6
 - Last updated: 2026-11-19T15:01:11Z
-- Last pushed: 2026-12-04T20:04:58Z
+- Last pushed: 2026-12-13T05:03:59Z
 - Topics: Not supplied
 
 ## Required manual review

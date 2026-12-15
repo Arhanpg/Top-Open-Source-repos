@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-ai-gateway-blueprints](https://github.com/aws-samples/sample-ai-gateway-blueprints)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-ai-gateway-blueprints/blob/main/README.md)
-- README blob SHA: bca81587f0f3870600cd70f8897cb0a16f7e6532
-- README bytes captured: 5856
+- README blob SHA: 525d508f2d2942961ae89cd94390847bc9aa0b07
+- README bytes captured: 5859
 - README truncated at capture limit: False
 - Repository ID: 1459256897
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T03:48:16+00:00
+- Captured: 2026-12-15T05:34:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 85,349 |
+| Python | 84,593 |
 | HCL | 67,631 |
 | Shell | 6,176 |
 | Dockerfile | 1,017 |
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 1
 - Last updated: 2026-11-17T23:18:50Z
-- Last pushed: 2026-11-29T16:38:51Z
+- Last pushed: 2026-12-13T13:13:00Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:51:23+00:00
+- Captured: 2026-12-15T06:02:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | C# | 1,229,968 |
 | Rust | 460,651 |
-| PowerShell | 120,525 |
+| PowerShell | 121,541 |
 | Java | 81,385 |
 | Go | 48,815 |
 | TypeScript | 6,753 |
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1597
+- Stars at capture: 1600
 - Forks at capture: 187
-- Last updated: 2026-11-25T08:14:30Z
-- Last pushed: 2026-12-04T14:44:03Z
+- Last updated: 2026-12-11T20:35:46Z
+- Last pushed: 2026-12-13T13:54:20Z
 - Topics: Not supplied
 
 ## Required manual review

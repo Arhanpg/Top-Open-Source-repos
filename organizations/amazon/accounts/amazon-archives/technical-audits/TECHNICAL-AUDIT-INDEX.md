@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-14T09:37:40+00:00
+Updated: 2026-12-15T09:49:32+00:00
 
 ## Status counts
 
-- evidence_only: 210
+- evidence_only: 215
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -217,6 +217,11 @@ Updated: 2026-12-14T09:37:40+00:00
 | logstash-input-dynamodb-40736357 | evidence_only | [logstash-input-dynamodb-40736357.md](logstash-input-dynamodb-40736357.md) | [logstash-input-dynamodb-40736357.yaml](logstash-input-dynamodb-40736357.yaml) |
 | logstash-output-cloudwatchlogs-38274359 | evidence_only | [logstash-output-cloudwatchlogs-38274359.md](logstash-output-cloudwatchlogs-38274359.md) | [logstash-output-cloudwatchlogs-38274359.yaml](logstash-output-cloudwatchlogs-38274359.yaml) |
 | medical-mobile-iot-with-aws-196250755 | evidence_only | [medical-mobile-iot-with-aws-196250755.md](medical-mobile-iot-with-aws-196250755.md) | [medical-mobile-iot-with-aws-196250755.yaml](medical-mobile-iot-with-aws-196250755.yaml) |
+| microservices-greeting-128450147 | evidence_only | [microservices-greeting-128450147.md](microservices-greeting-128450147.md) | [microservices-greeting-128450147.yaml](microservices-greeting-128450147.yaml) |
+| microservices-name-128464759 | evidence_only | [microservices-name-128464759.md](microservices-name-128464759.md) | [microservices-name-128464759.yaml](microservices-name-128464759.yaml) |
+| microservices-webapp-128466427 | evidence_only | [microservices-webapp-128466427.md](microservices-webapp-128466427.md) | [microservices-webapp-128466427.yaml](microservices-webapp-128466427.yaml) |
+| mqtt-loadtest-12493596 | evidence_only | [mqtt-loadtest-12493596.md](mqtt-loadtest-12493596.md) | [mqtt-loadtest-12493596.yaml](mqtt-loadtest-12493596.yaml) |
+| naip-on-aws-75421061 | evidence_only | [naip-on-aws-75421061.md](naip-on-aws-75421061.md) | [naip-on-aws-75421061.yaml](naip-on-aws-75421061.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |
 | template-apache-2-0-207914588 | evidence_only | [template-apache-2-0-207914588.md](template-apache-2-0-207914588.md) | [template-apache-2-0-207914588.yaml](template-apache-2-0-207914588.yaml) |
 | template-apache-2-0-lambda-mit-0-224014226 | evidence_only | [template-apache-2-0-lambda-mit-0-224014226.md](template-apache-2-0-lambda-mit-0-224014226.md) | [template-apache-2-0-lambda-mit-0-224014226.yaml](template-apache-2-0-lambda-mit-0-224014226.yaml) |

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T16:13:23+00:00
+- Generated: 2026-12-15T09:44:03+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: released/usecases/trial_cf_deployment/assets/helloterraformapp/package.json
 - Sampled source files: .devcontainer/scripts/install-xdg.sh
 - Git tree state: captured
-- Evidence fingerprint: 146416cf4119643c9ce267a6082bf47608eb0997efc46d3a0eddeabb61e97411
+- Evidence fingerprint: 4916c7d30420c540291fabe3517da34f75f105c6d17bb07d16bb9907b2c63ff3
 
 ## Unverified / unknown
 

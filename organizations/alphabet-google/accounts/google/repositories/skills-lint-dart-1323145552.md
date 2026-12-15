@@ -6,8 +6,8 @@
 - Repository: [google/skills_lint.dart](https://github.com/google/skills_lint.dart)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/skills_lint.dart/blob/main/README.md)
-- README blob SHA: 1f3d20e22ddbb02ca309e8e197e549d6eaa64ab0
-- README bytes captured: 17878
+- README blob SHA: 87a1f2af639711cf3f96260d745bac5880eff379
+- README bytes captured: 19812
 - README truncated at capture limit: False
 - Repository ID: 1323145552
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:06:45+00:00
+- Captured: 2026-12-15T07:49:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,9 +80,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Dart | 1,634,049 |
+| Dart | 2,123,242 |
 | Shell | 8,655 |
-| Ruby | 2,064 |
+| Ruby | 2,062 |
 | Go Template | 1,090 |
 
 ## Build and dependency manifest paths
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 8
-- Forks at capture: 7
-- Last updated: 2026-11-11T13:48:24Z
-- Last pushed: 2026-12-04T18:40:30Z
+- Stars at capture: 7
+- Forks at capture: 8
+- Last updated: 2026-12-09T16:33:02Z
+- Last pushed: 2026-12-09T22:08:52Z
 - Topics: Not supplied
 
 ## Required manual review

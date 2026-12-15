@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T19:12:30+00:00
+- Captured: 2026-12-15T08:52:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1602
-- Forks at capture: 226
-- Last updated: 2026-11-27T02:38:59Z
-- Last pushed: 2026-11-12T05:00:19Z
+- Stars at capture: 1607
+- Forks at capture: 227
+- Last updated: 2026-12-09T00:37:10Z
+- Last pushed: 2026-12-10T06:42:21Z
 - Topics: bayesian-methods, data-science, deep-learning, machine-learning, neural-networks, probabilistic-programming, statistics, tensorflow
 
 ## Required manual review

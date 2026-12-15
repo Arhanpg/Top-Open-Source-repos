@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T07:03:55+00:00
+- Captured: 2026-12-15T06:54:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,16 +47,22 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
+| Rust | 79,625 |
 | Starlark | 5,233 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- No recognised manifests found or captured
+- Cargo.toml (capture: captured)
+- cargo-to-bazel/Cargo.toml (capture: captured) — dependency clues: anyhow, cargo_metadata, clap, tracing, tracing-subscriber
+- cargo-to-bazel/testdata/example_workspace/Cargo.toml (capture: captured)
+- cargo-to-bazel/testdata/external_dep/Cargo.toml (capture: captured)
+- cargo-to-bazel/testdata/example_workspace/crates/app/Cargo.toml (capture: captured) — dependency clues: core_lib, overlay_lib, test_only
+- cargo-to-bazel/testdata/example_workspace/crates/core_lib/Cargo.toml (capture: captured) — dependency clues: external-helper, macros, renamed_util, util_lib
 
 - Manifest scan truncated by GitHub: False
-- Manifest capture state: none_found
+- Manifest capture state: captured
 
 ## Lifecycle metadata
 
@@ -65,9 +71,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 0
-- Forks at capture: 1
-- Last updated: 2026-09-17T16:12:05Z
-- Last pushed: 2026-09-02T22:36:54Z
+- Forks at capture: 2
+- Last updated: 2026-12-08T16:00:35Z
+- Last pushed: 2026-12-08T17:12:11Z
 - Topics: Not supplied
 
 ## Required manual review

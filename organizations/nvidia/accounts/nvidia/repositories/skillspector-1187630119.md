@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/SkillSpector/blob/main/README.md)
-- README blob SHA: 8ec2e9ced08ca1305c908126002e6c1be60394b7
-- README bytes captured: 78377
+- README blob SHA: 9c79c24faca38525b5ea4faef4cd961968d5ea88
+- README bytes captured: 79595
 - README truncated at capture limit: False
 - Repository ID: 1187630119
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:40:46+00:00
+- Captured: 2026-12-15T06:21:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,13 +92,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 12,339,302 |
-| TypeScript | 62,788 |
-| JavaScript | 22,248 |
+| Python | 12,597,707 |
+| TypeScript | 70,505 |
+| JavaScript | 37,375 |
 | YARA | 19,550 |
 | Makefile | 5,977 |
-| Shell | 2,248 |
-| Dockerfile | 596 |
+| Shell | 2,174 |
+| Dockerfile | 683 |
 
 ## Build and dependency manifest paths
 
@@ -107,7 +107,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Dockerfile (capture: captured)
 - Makefile (capture: captured)
 - package.json (capture: captured) — dependency clues: @earendil-works/pi-ai, @earendil-works/pi-coding-agent, typebox
-- pyproject.toml (capture: captured) — dependency clues: boto3, build, google-auth, hatchling, httpx, langchain-anthropic, langchain-aws, langchain-core, langchain-openai, langgraph, langgraph-cli, langsmith, mcp, mypy, openai, packaging, poetry, pydantic, pytest, pytest-asyncio
+- pyproject.toml (capture: captured) — dependency clues: boto3, build, google-auth, hatchling, httpx, langchain-anthropic, langchain-aws, langchain-core, langchain-openai, langgraph, langgraph-api, langgraph-cli, langsmith, mcp, msgpack, mypy, openai, packaging, poetry, pydantic
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -118,10 +118,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 28909
-- Forks at capture: 2618
-- Last updated: 2026-12-06T08:26:09Z
-- Last pushed: 2026-12-04T10:21:36Z
+- Stars at capture: 29609
+- Forks at capture: 2701
+- Last updated: 2026-12-13T14:38:25Z
+- Last pushed: 2026-12-11T17:47:16Z
 - Topics: agent-security, agent-skills, agentic-ai, ai-security, claude-code, mcp, prompt-injection, security-scanner, security-tools, security-workflow, supply-chain-security
 
 ## Required manual review

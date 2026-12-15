@@ -6,8 +6,8 @@
 - Repository: [awslabs/elasticache-integration-client](https://github.com/awslabs/elasticache-integration-client)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/elasticache-integration-client/blob/main/README.md)
-- README blob SHA: 65fe45292fb562658a69ebaf84560170cc97b6e9
-- README bytes captured: 4192
+- README blob SHA: 4af9bb717d9121029d142c681d773e076f1c6203
+- README bytes captured: 4186
 - README truncated at capture limit: False
 - Repository ID: 1338935420
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:35:23+00:00
+- Captured: 2026-12-15T07:21:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,11 +57,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,075,473 |
-| TypeScript | 487,807 |
-| Python | 479,576 |
-| C# | 183,077 |
-| JavaScript | 25,226 |
+| Java | 1,088,543 |
+| TypeScript | 510,821 |
+| Python | 493,789 |
+| C# | 324,120 |
+| JavaScript | 16,700 |
 | Shell | 3,274 |
 
 ## Build and dependency manifest paths
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 13
-- Forks at capture: 1
-- Last updated: 2026-11-30T19:05:54Z
-- Last pushed: 2026-12-04T23:06:50Z
+- Stars at capture: 14
+- Forks at capture: 3
+- Last updated: 2026-12-10T02:25:08Z
+- Last pushed: 2026-12-13T11:09:05Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T23:19:13+00:00
+- Captured: 2026-12-15T09:15:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -102,7 +102,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-09-28T06:01:11Z
-- Last pushed: 2026-10-17T13:52:31Z
+- Last pushed: 2026-12-10T22:59:22Z
 - Topics: aws-devops-agent, cloudwatch-synthetics, cloudwatch-synthetics-canaries, observability
 
 ## Required manual review

@@ -1,21 +1,22 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T02:15:29+00:00'
-evidence_fingerprint: 9dcd84771bcfec2330c281b20c015a1d34c37d7fd5848c2f293acb95d7b9c299
+generated_at: '2026-12-15T09:39:56+00:00'
+evidence_fingerprint: cb28c00e2a6cf7b94987152cb83fb9163ac9bbde8fc10d84326dd5e8a1e5157c
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
   full_name: GoogleCloudPlatform/LifeSciences
   repository_id: 1146209919
   url: https://github.com/GoogleCloudPlatform/LifeSciences
-  description: null
+  description: Agentic AI and Google Cloud applications for Pharma and Life Sciences, including Open Agentic Science
+    Engine (OASE) for drug discovery, protein structure prediction, Gemini agents, and medical regulatory compliance.
   default_branch: main
   license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T20:23:29Z'
-  stars: 58
+  pushed_at: '2026-12-11T17:52:48Z'
+  stars: 61
   readme_url: https://github.com/GoogleCloudPlatform/LifeSciences/blob/main/README.md
   readme_path: README.md
   readme_sha: 3cd28d4725772afaf67c24e4f676ab2fe937b6d7
@@ -33,14 +34,14 @@ repository_metadata:
   - applications/open-agentic-science-engine/eval/__main__.py
   repository_tree:
     status: captured
-    sha: c8f5eefc5fdc7e8840c1bf74df76e0ba23c4fbd4
+    sha: 2ba7e7894ed083bc3e3039767841af7af16c90ef
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
   purpose: This repository contains a collection of demo applications that demonstrate the use of Google Cloud Platform
     (GCP) services for Pharma and Life Sciences.
-  why_used: This repository contains a collection of demo applications that demonstrate the use of Google Cloud
-    Platform (GCP) services for Pharma and Life Sciences.
+  why_used: Agentic AI and Google Cloud applications for Pharma and Life Sciences, including Open Agentic Science
+    Engine (OASE) for drug discovery, protein structure prediction, Gemini agents, and medical regulatory compliance.
   core_features: []
   technology_stack:
     languages:
@@ -141,7 +142,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: applications/sentinel/pyproject.toml
-  blob_sha: e7e2c767e75e58f7b6a70b7fbc700232b3b85b37
+  blob_sha: f10a62793dd3c8b44ed01ace03a2408d8a6aac5d
   retrieved: true
 - type: manifest
   path: applications/open-agentic-science-engine/surface-bridge/pyproject.toml
@@ -149,7 +150,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: applications/open-agentic-science-engine/tools/pyproject.toml
-  blob_sha: 8cb433760f28dadf498e3b2d1e4682a8ff109c04
+  blob_sha: 5fbf268c65c1fbefa8290fa9f5e1544213b35f78
   retrieved: true
 - type: manifest
   path: applications/open-agentic-science-engine/tools/requirements.txt
@@ -161,17 +162,17 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 11885813
+    Python: 13293661
     HTML: 368881
-    Shell: 156598
-    HCL: 106964
+    Shell: 160651
+    HCL: 112731
     TypeScript: 94577
-    Dockerfile: 31615
+    Dockerfile: 37142
     JavaScript: 21130
     Go Template: 4375
 - type: Git tree
   status: captured
-  sha: c8f5eefc5fdc7e8840c1bf74df76e0ba23c4fbd4
+  sha: 2ba7e7894ed083bc3e3039767841af7af16c90ef
   truncated: false
 - type: source_file
   path: applications/protein-structure-prediction/src/foldrun-analysis-job/foldrun_analysis/main.py

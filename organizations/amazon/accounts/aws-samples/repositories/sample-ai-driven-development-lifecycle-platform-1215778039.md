@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-ai-driven-development-lifecycle-platform](https://github.com/aws-samples/sample-ai-driven-development-lifecycle-platform)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-ai-driven-development-lifecycle-platform/blob/main/README.md)
-- README blob SHA: a16a72f4581eb7ca775c300244d1fe7fdca8802b
-- README bytes captured: 7875
+- README blob SHA: 60dedf02f7e3fd769f9bfa271bc149bda0c54f29
+- README bytes captured: 8102
 - README truncated at capture limit: False
 - Repository ID: 1215778039
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T03:43:28+00:00
+- Captured: 2026-12-15T05:28:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,10 +67,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 505,526 |
-| TypeScript | 316,052 |
-| JavaScript | 8,323 |
-| Shell | 6,517 |
+| Python | 506,451 |
+| TypeScript | 318,532 |
+| Shell | 7,714 |
+| JavaScript | 7,548 |
 | CSS | 5,653 |
 | Dockerfile | 575 |
 | HTML | 302 |
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 33
+- Stars at capture: 34
 - Forks at capture: 10
-- Last updated: 2026-12-03T08:40:31Z
-- Last pushed: 2026-07-10T05:02:49Z
+- Last updated: 2026-12-09T08:18:35Z
+- Last pushed: 2026-12-10T09:11:59Z
 - Topics: Not supplied
 
 ## Required manual review

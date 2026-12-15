@@ -6,8 +6,8 @@
 - Repository: [awslabs/ferret-scan-mobile](https://github.com/awslabs/ferret-scan-mobile)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/ferret-scan-mobile/blob/main/README.md)
-- README blob SHA: e6d766eb21ddfdefb035f4106474651c6787d419
-- README bytes captured: 28997
+- README blob SHA: cfc2ecef4eb4b8c9807a175e4c865edd25323f8b
+- README bytes captured: 32132
 - README truncated at capture limit: False
 - Repository ID: 1327854667
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:39:33+00:00
+- Captured: 2026-12-15T07:26:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,11 +80,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 1,525,611 |
-| Kotlin | 1,167,399 |
-| Go | 122,624 |
-| Shell | 13,934 |
-| Python | 3,846 |
+| Swift | 1,831,563 |
+| Kotlin | 1,277,558 |
+| Go | 159,844 |
+| Shell | 73,130 |
+| Python | 7,670 |
 | Makefile | 502 |
 
 ## Build and dependency manifest paths
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2
+- Stars at capture: 4
 - Forks at capture: 0
-- Last updated: 2026-12-05T21:39:59Z
-- Last pushed: 2026-12-06T03:53:18Z
+- Last updated: 2026-12-12T11:22:13Z
+- Last pushed: 2026-12-12T04:41:02Z
 - Topics: android, data-loss-prevention, ferret-scan, gomobile, ios, jetpack-compose, macos, on-device, pii, pii-detection, privacy, secrets-detection, security-tools, sensitive-data, swiftui
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Repository: [aws/aws-iot-device-sdk-js-v2](https://github.com/aws/aws-iot-device-sdk-js-v2)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-iot-device-sdk-js-v2/blob/main/README.md)
-- README blob SHA: f9447375bf471013ca35d24d079754529704bde0
+- README blob SHA: e34750da24a781ee09e327bba67e45dc1327a24e
 - README bytes captured: 6954
 - README truncated at capture limit: False
 - Repository ID: 157452019
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:52:35+00:00
+- Captured: 2026-12-15T06:48:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 239
+- Stars at capture: 240
 - Forks at capture: 104
-- Last updated: 2026-10-16T20:42:07Z
-- Last pushed: 2026-12-02T23:09:40Z
+- Last updated: 2026-12-13T10:13:26Z
+- Last pushed: 2026-12-11T20:04:01Z
 - Topics: hacktoberfest
 
 ## Required manual review

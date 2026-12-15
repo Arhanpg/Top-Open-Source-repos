@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T17:16:39+00:00
+- Captured: 2026-12-15T08:16:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,9 +48,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | PowerShell | 107,626 |
-| HCL | 59,518 |
-| Shell | 10,281 |
-| Python | 5,557 |
+| HCL | 31,434 |
 
 ## Build and dependency manifest paths
 
@@ -68,9 +66,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 4
-- Forks at capture: 3
+- Forks at capture: 4
 - Last updated: 2026-07-28T16:54:44Z
-- Last pushed: 2026-11-13T18:34:02Z
+- Last pushed: 2026-12-09T18:59:03Z
 - Topics: Not supplied
 
 ## Required manual review

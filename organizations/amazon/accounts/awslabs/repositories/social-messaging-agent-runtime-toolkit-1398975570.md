@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:18:10+00:00
+- Captured: 2026-12-15T08:49:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,120,604 |
+| Python | 3,143,671 |
 | HCL | 424,090 |
 | TypeScript | 374,860 |
 | Makefile | 10,475 |
@@ -111,9 +111,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 11
-- Forks at capture: 26
+- Forks at capture: 28
 - Last updated: 2026-12-04T18:44:05Z
-- Last pushed: 2026-12-04T23:49:44Z
+- Last pushed: 2026-12-12T00:09:19Z
 - Topics: ai-agents, amazon-bedrock, aws, bedrock-agentcore, chatbot, generative-ai, terraform, whatsapp
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [awslabs/migrations-acceleration-toolkit](https://github.com/awslabs/migrations-acceleration-toolkit)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/migrations-acceleration-toolkit/blob/main/README.md)
-- README blob SHA: 4707e9c34cec3614b2f676be94b8387bf44ed65c
-- README bytes captured: 6501
+- README blob SHA: a461b7508bef03e2feddadb5eff0f14f49233785
+- README bytes captured: 6812
 - README truncated at capture limit: False
 - Repository ID: 1450953863
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:22:34+00:00
+- Captured: 2026-12-15T08:06:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,9 +62,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 8,230,901 |
-| Shell | 61,322 |
-| JavaScript | 61,303 |
+| TypeScript | 8,489,096 |
+| JavaScript | 62,184 |
+| Shell | 61,300 |
 | PLSQL | 53,600 |
 | CSS | 12,314 |
 | TSQL | 10,477 |
@@ -91,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 4
-- Forks at capture: 2
-- Last updated: 2026-12-06T07:11:47Z
-- Last pushed: 2026-12-05T02:14:03Z
+- Stars at capture: 5
+- Forks at capture: 5
+- Last updated: 2026-12-07T22:55:18Z
+- Last pushed: 2026-12-09T00:02:20Z
 - Topics: Not supplied
 
 ## Required manual review

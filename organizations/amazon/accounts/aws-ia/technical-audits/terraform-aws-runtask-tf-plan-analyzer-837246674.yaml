@@ -1,0 +1,192 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-15T09:30:03+00:00'
+evidence_fingerprint: a96940849389f108653c0381d7d356d15e84675fbd33bd60fae8e4ab829c3053
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-runtask-tf-plan-analyzer
+  repository_id: 837246674
+  url: https://github.com/aws-ia/terraform-aws-runtask-tf-plan-analyzer
+  description: Terraform plan analyzer using Amazon Bedrock
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-16T19:21:11Z'
+  stars: 57
+  readme_url: https://github.com/aws-ia/terraform-aws-runtask-tf-plan-analyzer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5507d26b880705d20928dd2c302aeebadedbd76e
+  manifest_paths:
+  - Makefile
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  - lambda/runtask_callback/Makefile
+  - lambda/runtask_callback/requirements.txt
+  source_files_inspected:
+  - .config/functional_tests/post-entrypoint-helpers.sh
+  - .config/functional_tests/pre-entrypoint-helpers.sh
+  - .config/static_tests/post-entrypoint-helpers.sh
+  - .config/static_tests/pre-entrypoint-helpers.sh
+  repository_tree:
+    status: captured
+    sha: ad9d7fbfe1a3248293a097e9fa26615b2423f84a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Enhance your HashiCorp Cloud Platform Terraform (Terraform Cloud) workflows with AI-powered analysis
+    using Amazon Bedrock. This module integrates seamlessly as a Run Task to provide:'
+  why_used: Terraform plan analyzer using Amazon Bedrock
+  core_features:
+  - name: '**AI-Powered Plan Summaries**'
+    description: '**AI-Powered Plan Summaries**'
+    evidence:
+    - README.md#Key Features
+  - name: Generate clear, natural language summaries of Terraform plan outputs
+    description: Generate clear, natural language summaries of Terraform plan outputs
+    evidence:
+    - README.md#Key Features
+  - name: Quickly understand the impact of infrastructure changes
+    description: Quickly understand the impact of infrastructure changes
+    evidence:
+    - README.md#Key Features
+  - name: '**Extensible Analysis with Function Calling**'
+    description: '**Extensible Analysis with Function Calling**'
+    evidence:
+    - README.md#Key Features
+  - name: Leverage AI to perform additional analyses, such as AMI evaluation
+    description: Leverage AI to perform additional analyses, such as AMI evaluation
+    evidence:
+    - README.md#Key Features
+  - name: Easily extend to other API-based tools and services
+    description: Easily extend to other API-based tools and services
+    evidence:
+    - README.md#Key Features
+  - name: '**Responsible AI Integration**'
+    description: '**Responsible AI Integration**'
+    evidence:
+    - README.md#Key Features
+  - name: Implement Amazon Bedrock guardrails tailored to your organization's policies
+    description: Implement Amazon Bedrock guardrails tailored to your organization's policies
+    evidence:
+    - README.md#Key Features
+  - name: Ensure ethical and compliant AI usage in your infrastructure workflows
+    description: Ensure ethical and compliant AI usage in your infrastructure workflows
+    evidence:
+    - README.md#Key Features
+  - name: '**Secure Architecture**'
+    description: '**Secure Architecture**'
+    evidence:
+    - README.md#Key Features
+  - name: Designed for deployment in a dedicated AWS account
+    description: Designed for deployment in a dedicated AWS account
+    evidence:
+    - README.md#Key Features
+  - name: Optional AWS WAF integration for enhanced endpoint protection
+    description: Optional AWS WAF integration for enhanced endpoint protection
+    evidence:
+    - README.md#Key Features
+  - name: Adherence to AWS security best practices
+    description: Adherence to AWS security best practices
+    evidence:
+    - README.md#Key Features
+  - name: '**Seamless Terraform Cloud Integration**'
+    description: '**Seamless Terraform Cloud Integration**'
+    evidence:
+    - README.md#Key Features
+  - name: Operates as a native Run Task within your Terraform Cloud workflow
+    description: Operates as a native Run Task within your Terraform Cloud workflow
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    - Shell
+    - Smarty
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .config/functional_tests/post-entrypoint-helpers.sh,
+    .config/functional_tests/pre-entrypoint-helpers.sh, .config/static_tests/post-entrypoint-helpers.sh, .config/static_tests/pre-entrypoint-helpers.sh'
+  setup_and_usage:
+  - 'Getting Started: For detailed setup instructions and best practices, please refer to the sections below:'
+  - 'Getting Started: Enhance your Terraform workflows with AI-powered insights while maintaining security and responsible
+    AI practices.'
+  - 'Usage: * Build and package the Lambda files'
+  - 'Usage: * Enable Bedrock model access for Claude 3 Sonnet. Refer to this guide for more info.'
+  - 'Usage: * Reference the examples/basic folder on how to use this module'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-runtask-tf-plan-analyzer/blob/main/README.md
+  path: README.md
+  blob_sha: 5507d26b880705d20928dd2c302aeebadedbd76e
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: bbd191084212f0461cab9ea448b7cc449f497b41
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: f3d5a48fdb118812448266d88bb4ab9dfd78246c
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: e24e1b5b67976bd4f9700e3f864fc118c2f53f85
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: 11e2da9f832797db275356d29ba03caf08c12eda
+  retrieved: true
+- type: manifest
+  path: lambda/runtask_callback/Makefile
+  blob_sha: e5530147c1c3c301f94459f39ff119722fab0ce9
+  retrieved: true
+- type: manifest
+  path: lambda/runtask_callback/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    Python: 47241
+    HCL: 46062
+    Shell: 10587
+    Smarty: 4806
+    Makefile: 2157
+    Dockerfile: 1973
+- type: Git tree
+  status: captured
+  sha: ad9d7fbfe1a3248293a097e9fa26615b2423f84a
+  truncated: false
+- type: source_file
+  path: .config/functional_tests/post-entrypoint-helpers.sh
+  blob_sha: 2adbe5f42fa86348589ac150a2f486c06e300b61
+  retrieved: true
+- type: source_file
+  path: .config/functional_tests/pre-entrypoint-helpers.sh
+  blob_sha: 63a3adda59b1260d98bf98285c579ca0fe0e4082
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/post-entrypoint-helpers.sh
+  blob_sha: d63be05c45dd92df380181b84fb3adbada9c4841
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/pre-entrypoint-helpers.sh
+  blob_sha: 87ab74d75db8f349833b77c8b91aa026b692dd05
+  retrieved: true

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:10:52+00:00'
-evidence_fingerprint: f3d0e926886db7117df8978e0b902b03180ead0a8483a3c3add8f977d02e8660
+generated_at: '2026-12-15T09:30:44+00:00'
+evidence_fingerprint: e80a345d3ba8f50b82b1281755d620848ec55218ab7eab96aeaa024c2bb6f2da
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -33,7 +33,7 @@ repository_metadata:
   - src/backend/app.py
   repository_tree:
     status: captured
-    sha: 6f496b4355b0aed441ef6db796ac7781417a05ef
+    sha: 73ea20d65725aadbcc90d523107a26433a33de0c
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -43,7 +43,24 @@ analysis:
   why_used: Defect Detection Application - A Edge Based Industrial Inspection System - AWS Solution Guidance
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - TypeScript
+    - Shell
+    - C++
+    - Jupyter Notebook
+    - Dockerfile
+    - CMake
+    - SWIG
+    - CSS
+    - JavaScript
+    - HTML
+    - PowerShell
+    - C
+    - Mako
+    - Batchfile
+    - SCSS
+    - Makefile
     frameworks_and_libraries: []
     dependencies:
     - '@playwright/test'
@@ -110,10 +127,27 @@ evidence_sources:
   blob_sha: 360be124f704b31bdb7b1f1defa753d6169dd479
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 43197133
+    TypeScript: 11036873
+    Shell: 1254407
+    C++: 1131558
+    Jupyter Notebook: 96367
+    Dockerfile: 54075
+    CMake: 38342
+    SWIG: 22439
+    CSS: 9547
+    JavaScript: 8083
+    HTML: 7138
+    PowerShell: 4069
+    C: 2175
+    Mako: 1270
+    Batchfile: 769
+    SCSS: 766
+    Makefile: 638
 - type: Git tree
   status: captured
-  sha: 6f496b4355b0aed441ef6db796ac7781417a05ef
+  sha: 73ea20d65725aadbcc90d523107a26433a33de0c
   truncated: false
 - type: source_file
   path: edge-cv-portal/frontend/src/pages/node-designer/index.ts
@@ -129,5 +163,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: src/backend/app.py
-  blob_sha: 98f18556cfeaf9e01db4ae9950822eeac482be4a
+  blob_sha: ae64284ee95b8625a9aafd601b9649df976100a8
   retrieved: true

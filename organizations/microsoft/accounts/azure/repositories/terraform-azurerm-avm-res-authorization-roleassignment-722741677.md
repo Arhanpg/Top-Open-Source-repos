@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-res-authorization-roleassignment](https://github.com/Azure/terraform-azurerm-avm-res-authorization-roleassignment)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-authorization-roleassignment/blob/main/README.md)
-- README blob SHA: 72d62bf939f48fad350c2cf19254188908f1ef9a
-- README bytes captured: 66631
+- README blob SHA: 51097be2c7a43aef8b70bf47c8e3264495877f61
+- README bytes captured: 67731
 - README truncated at capture limit: False
 - Repository ID: 722741677
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:42:45+00:00
+- Captured: 2026-12-15T09:12:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,6 +32,7 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - Azure Authorization Role Assignment Module
+- Telemetry upgrade
 - Features
 - Usage
 - Basic Usage
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - <a name="input_entra_id_role_definitions"></a> [entra\_id\_role\_definitions](#input\_entra\_id\_role\_definitions)
 - <a name="input_groups_by_display_name"></a> [groups\_by\_display\_name](#input\_groups\_by\_display\_name)
 - <a name="input_groups_by_mail_nickname"></a> [groups\_by\_mail\_nickname](#input\_groups\_by\_mail\_nickname)
-- <a name="input_groups_by_object_id"></a> [groups\_by\_object\_id](#input\_groups\_by\_object\_id)
 
 ## README section evidence excerpts
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 122,371 |
+| HCL | 128,262 |
 
 ## Build and dependency manifest paths
 
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 19
+- Stars at capture: 20
 - Forks at capture: 17
-- Last updated: 2026-11-04T01:48:20Z
-- Last pushed: 2026-12-05T00:29:12Z
+- Last updated: 2026-12-10T09:32:21Z
+- Last pushed: 2026-12-08T22:03:53Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

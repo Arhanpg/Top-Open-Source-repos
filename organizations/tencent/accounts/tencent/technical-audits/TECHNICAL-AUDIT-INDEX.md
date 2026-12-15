@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-14T09:37:23+00:00
+Updated: 2026-12-15T09:49:31+00:00
 
 ## Status counts
 
-- evidence_only: 151
+- evidence_only: 152
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -32,6 +32,7 @@ Updated: 2026-12-14T09:37:23+00:00
 | buildingblock-1148720768 | evidence_only | [buildingblock-1148720768.md](buildingblock-1148720768.md) | [buildingblock-1148720768.yaml](buildingblock-1148720768.yaml) |
 | censeoqoe-428977916 | evidence_only | [censeoqoe-428977916.md](censeoqoe-428977916.md) | [censeoqoe-428977916.yaml](censeoqoe-428977916.yaml) |
 | cloud-volume-workload-traces-902671904 | evidence_only | [cloud-volume-workload-traces-902671904.md](cloud-volume-workload-traces-902671904.md) | [cloud-volume-workload-traces-902671904.yaml](cloud-volume-workload-traces-902671904.yaml) |
+| cls-1492354788 | evidence_only | [cls-1492354788.md](cls-1492354788.md) | [cls-1492354788.yaml](cls-1492354788.yaml) |
 | cmongo-137185014 | evidence_only | [cmongo-137185014.md](cmongo-137185014.md) | [cmongo-137185014.yaml](cmongo-137185014.yaml) |
 | codeanalysis-442433063 | evidence_only | [codeanalysis-442433063.md](codeanalysis-442433063.md) | [codeanalysis-442433063.yaml](codeanalysis-442433063.yaml) |
 | cogkernel-904512613 | evidence_only | [cogkernel-904512613.md](cogkernel-904512613.md) | [cogkernel-904512613.yaml](cogkernel-904512613.yaml) |

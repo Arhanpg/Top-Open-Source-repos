@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/dgx-spark-playbooks](https://github.com/NVIDIA/dgx-spark-playbooks)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/dgx-spark-playbooks/blob/main/README.md)
-- README blob SHA: 8317a74f79bb8939c15a0a6b4e02ec0d8358fc71
-- README bytes captured: 6120
+- README blob SHA: 0890421589ac6c20b1a01e09e9d1f18a91ea237f
+- README bytes captured: 6311
 - README truncated at capture limit: False
 - Repository ID: 1069323514
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T00:35:18+00:00
+- Captured: 2026-12-15T09:12:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,17 +52,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 63,164,393 |
-| TypeScript | 4,630,126 |
-| Python | 2,721,540 |
-| Shell | 739,696 |
-| CSS | 116,028 |
+| Jupyter Notebook | 63,166,230 |
+| TypeScript | 4,615,715 |
+| Python | 4,064,157 |
+| Shell | 757,972 |
+| PowerShell | 139,002 |
+| CSS | 116,005 |
 | C# | 108,933 |
-| JavaScript | 64,880 |
-| Dockerfile | 34,162 |
-| Makefile | 14,922 |
-| PowerShell | 12,986 |
+| JavaScript | 64,858 |
+| Dockerfile | 33,879 |
+| Makefile | 15,323 |
+| C | 8,661 |
 | HTML | 8,062 |
+| Batchfile | 2,920 |
 
 ## Build and dependency manifest paths
 
@@ -84,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1501
-- Forks at capture: 325
-- Last updated: 2026-11-23T10:20:29Z
-- Last pushed: 2026-10-23T19:21:22Z
+- Stars at capture: 1547
+- Forks at capture: 329
+- Last updated: 2026-12-13T14:15:36Z
+- Last pushed: 2026-12-10T19:02:42Z
 - Topics: Not supplied
 
 ## Required manual review

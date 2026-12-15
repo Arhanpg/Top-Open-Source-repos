@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/gemini-enterprise-for-cx](https://github.com/GoogleCloudPlatform/gemini-enterprise-for-cx)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/gemini-enterprise-for-cx/blob/main/README.md)
-- README blob SHA: dbe62ef04d3ebd2fd7ea7c75982929293ecd6ff4
-- README bytes captured: 9391
+- README blob SHA: f7254b39ff14cf572b9e144aacc64f42962596b9
+- README bytes captured: 9788
 - README truncated at capture limit: False
 - Repository ID: 1353438164
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:18:22+00:00
+- Captured: 2026-12-15T07:47:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -40,6 +40,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Putting the browser on the agent's cart
 - Caching and JavaScript optimization exclusions
 - Placing the Price history link
+- Support
 - License
 
 ## README section evidence excerpts
@@ -64,17 +65,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PHP | 1,251,332 |
-| JavaScript | 218,824 |
+| PHP | 1,295,974 |
+| JavaScript | 212,623 |
 | CSS | 20,084 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- composer.json (capture: captured) — dependency clues: phpcompatibility/phpcompatibility-wp, phpunit/phpunit, roots/wordpress, woocommerce/qit-cli, wp-coding-standards/wpcs, wp-phpunit/wp-phpunit, yoast/wp-test-utils
-- package.json (capture: captured) — dependency clues: @playwright/test, @wordpress/block-editor, @wordpress/blocks, @wordpress/build, @wordpress/components, @wordpress/e2e-test-utils-playwright, @wordpress/element, @wordpress/env, @wordpress/eslint-plugin, @wordpress/i18n, eslint, eslint-plugin-oxlint, oxlint
-- packages/admin/package.json (capture: captured)
+- composer.json (capture: captured) — dependency clues: php-stubs/woocommerce-stubs, php-stubs/wordpress-tests-stubs, phpcompatibility/phpcompatibility-wp, phpstan/extension-installer, phpstan/phpstan-deprecation-rules, phpstan/phpstan-phpunit, phpstan/phpstan-strict-rules, phpunit/phpunit, roots/wordpress, swissspidy/phpstan-no-private, szepeviktor/phpstan-wordpress, woocommerce/qit-cli, wp-coding-standards/wpcs, wp-phpunit/wp-phpunit, yoast/wp-test-utils
+- package.json (capture: captured) — dependency clues: @playwright/test, @wordpress/api-fetch, @wordpress/block-editor, @wordpress/blocks, @wordpress/build, @wordpress/components, @wordpress/e2e-test-utils-playwright, @wordpress/element, @wordpress/env, @wordpress/eslint-plugin, @wordpress/i18n, eslint, eslint-plugin-oxlint, oxlint
+- packages/admin/package.json (capture: captured) — dependency clues: @wordpress/api-fetch, @wordpress/i18n
 - packages/editor-blocks/package.json (capture: captured) — dependency clues: @wordpress/block-editor, @wordpress/blocks, @wordpress/components, @wordpress/element, @wordpress/i18n
 - packages/storefront/package.json (capture: captured)
 
@@ -90,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 4
 - Last updated: 2026-11-11T17:40:49Z
-- Last pushed: 2026-12-01T18:19:01Z
+- Last pushed: 2026-12-11T23:23:40Z
 - Topics: Not supplied
 
 ## Required manual review

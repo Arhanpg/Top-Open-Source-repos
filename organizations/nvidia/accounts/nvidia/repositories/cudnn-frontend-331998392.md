@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/cudnn-frontend](https://github.com/NVIDIA/cudnn-frontend)
 - Default branch: develop
 - README: [Open upstream README](https://github.com/NVIDIA/cudnn-frontend/blob/develop/README.md)
-- README blob SHA: a63f34d7a3c807e086fbc248c68e2fdc59bce013
-- README bytes captured: 17893
+- README blob SHA: 886f7ce3a742a6719daf49872f4437fe85f54f9b
+- README bytes captured: 17875
 - README truncated at capture limit: False
 - Repository ID: 331998392
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:05:58+00:00
+- Captured: 2026-12-15T08:42:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,12 +80,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 94,388,664 |
-| Cuda | 91,523,277 |
-| C++ | 3,423,836 |
-| Lean | 349,911 |
+| Python | 100,294,623 |
+| Cuda | 91,523,448 |
+| C++ | 3,485,593 |
+| Lean | 1,262,695 |
 | C | 87,074 |
-| CMake | 22,389 |
+| CMake | 22,417 |
 | Standard ML | 10,082 |
 | Dockerfile | 3,960 |
 | Shell | 2,434 |
@@ -110,10 +110,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1026
-- Forks at capture: 358
-- Last updated: 2026-12-06T04:55:09Z
-- Last pushed: 2026-12-06T02:55:19Z
+- Stars at capture: 1027
+- Forks at capture: 359
+- Last updated: 2026-12-12T03:54:50Z
+- Last pushed: 2026-12-13T14:26:50Z
 - Topics: attention, blackwell, cuda, cuda-kernels, cuda-toolkit, deep-learning, flash-attention, fp8, gemm, gpu, grouped-gemm, hopper, mixture-of-experts, moe, mxfp8, normalization, nvfp4, nvidia, sdpa, transformer
 
 ## Required manual review

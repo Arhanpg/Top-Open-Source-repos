@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T16:08:42+00:00
+- Generated: 2026-12-15T09:38:59+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: .de
 - Manifests: none
 - Sampled source files: .devcontainer/scripts/install-tflint.sh
 - Git tree state: captured
-- Evidence fingerprint: def5b82eb387a1412338eea0100b70b820bfab3460ecb8ede4247823e3006eff
+- Evidence fingerprint: 8fa540f944a31ebf1a866618409021529311386741cbe361d17f5a562e28de84
 
 ## Unverified / unknown
 

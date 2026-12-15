@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T22:57:06+00:00
+- Generated: 2026-12-15T09:26:51+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: int
 ## Evidence and provenance
 
 - README: https://github.com/cap-java/cds-feature-notifications/blob/main/README.md
-- README SHA: 3b1e7e21c01d8291d92a19a7a18fc6a4ddbc82bd
+- README SHA: 17261ed7e9ddcba408637d662a3f1772d5c63272
 - Manifests: package.json, pom.xml, cds-feature-notifications/pom.xml, coverage-report/pom.xml, integration-tests/package.json, integration-tests/pom.xml
 - Sampled source files: integration-tests/srv/src/main/java/customer/sample_app/Application.java, sample-app/srv/src/main/java/customer/sample_app/Application.java, cds-feature-notifications/src/main/java/com/sap/cds/notifications/AlertNotificationOAuth2PropertySupplier.java, cds-feature-notifications/src/main/java/com/sap/cds/notifications/assemblers/NotificationAssembler.java
 - Git tree state: captured
-- Evidence fingerprint: a1595c18942b99ec1817fdd41d5a914f820964f8f0f2974a882215fe1d745685
+- Evidence fingerprint: e3c6a21c02e7ddc14ac5beeb2e43a0f022882a194425d20682289cc260ebc694
 
 ## Unverified / unknown
 

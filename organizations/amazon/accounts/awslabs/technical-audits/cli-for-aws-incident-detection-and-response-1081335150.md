@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:03:08+00:00
+- Generated: 2026-12-15T09:24:51+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: arnparse, aws-lambda-powertools, boto3, boto3-stubs, click, colorama, cryptography, dataclasses-json, injector, pyyaml, questionary, retry, rich
 - Build/package tools: Python project manifest
@@ -50,7 +50,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: pyproject.toml
 - Sampled source files: src/aws_idr_customer_cli/main.py, src/aws_idr_customer_cli/clients/ec2.py
 - Git tree state: captured
-- Evidence fingerprint: 2128624a9ae823318993baf43621ace170bffd67819842a7ec27dc82c6057f1d
+- Evidence fingerprint: c9e306f2a2d9d7b11c029abfce2dcf32b851247ca8070e6742b9ffd3841350ca
 
 ## Unverified / unknown
 

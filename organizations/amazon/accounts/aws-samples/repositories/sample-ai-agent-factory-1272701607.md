@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-ai-agent-factory](https://github.com/aws-samples/sample-ai-agent-factory)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-ai-agent-factory/blob/main/README.md)
-- README blob SHA: 6d9aecb90d19412237a7bb67cd5f5e51ca1e5656
-- README bytes captured: 8566
+- README blob SHA: 86231e234d64467c21b28ed9a5fe3e5214824643
+- README bytes captured: 9514
 - README truncated at capture limit: False
 - Repository ID: 1272701607
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:43:47+00:00
+- Captured: 2026-12-15T05:26:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,14 +81,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 16,162,032 |
-| TypeScript | 4,748,755 |
-| Jupyter Notebook | 592,552 |
-| Shell | 382,446 |
-| CSS | 152,872 |
-| HTML | 85,007 |
-| JavaScript | 84,447 |
-| Dockerfile | 5,057 |
+| Python | 23,510,786 |
+| TypeScript | 9,913,900 |
+| Jupyter Notebook | 626,634 |
+| Shell | 425,818 |
+| CSS | 214,678 |
+| JavaScript | 100,801 |
+| HTML | 85,172 |
+| Cedar | 12,954 |
+| Dockerfile | 5,465 |
 | Makefile | 1,782 |
 
 ## Build and dependency manifest paths
@@ -96,8 +97,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Agentic-ai-self-service/Makefile (capture: captured)
-- docs-site/package.json (capture: captured) — dependency clues: @axe-core/playwright, @mdx-js/rollup, @playwright/test, @testing-library/jest-dom, @testing-library/react, @types/mdast, @types/node, @types/react, @types/react-dom, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vitejs/plugin-react, axe-core, eslint, eslint-plugin-react-hooks, eslint-plugin-react-refresh, estree-util-value-to-estree, github-slugger, image-size, jsdom
-- enterprise-agentic-ai-platform-blueprint/package.json (capture: captured) — dependency clues: @types/jest, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-cdk, aws-cdk-lib, cdk-nag, constructs, eslint, eslint-config-prettier, jest, prettier, source-map-support, ts-jest, ts-node, tsconfig-paths, typescript
+- docs-site/package.json (capture: captured) — dependency clues: @axe-core/playwright, @eslint/js, @mdx-js/rollup, @playwright/test, @testing-library/jest-dom, @testing-library/react, @types/mdast, @types/node, @types/react, @types/react-dom, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vitejs/plugin-react, axe-core, eslint, eslint-plugin-react-hooks, eslint-plugin-react-refresh, estree-util-value-to-estree, github-slugger, globals
+- enterprise-agentic-ai-platform-blueprint/package.json (capture: captured) — dependency clues: @aws-sdk/client-agent-registry-control, @types/jest, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-cdk, aws-cdk-lib, cdk-nag, constructs, esbuild, eslint, eslint-config-prettier, jest, prettier, source-map-support, ts-jest, ts-node, tsconfig-paths, typescript
 - Agentic-ai-self-service/backend/pyproject.toml (capture: captured) — dependency clues: bedrock-agentcore, bedrock-agentcore-starter-toolkit, boto3, cfn-lint, fastapi, httpx, hypothesis, mangum, mcp, moto, opentelemetry-api, opentelemetry-exporter-otlp-proto-http, opentelemetry-sdk, opentelemetry-semantic-conventions, packaging, pycognito, pydantic, pytest, pytest-asyncio, pytest-cov
 - Agentic-ai-self-service/frontend/package.json (capture: captured) — dependency clues: @aws-amplify/ui-react, @eslint/js, @tailwindcss/vite, @testing-library/jest-dom, @testing-library/react, @types/node, @types/react, @types/react-dom, @vitejs/plugin-react, @xyflow/react, aws-amplify, eslint, eslint-plugin-react-hooks, eslint-plugin-react-refresh, fast-check, globals, jsdom, motion, react, react-dom
 - Agentic-ai-self-service/infra/package.json (capture: captured) — dependency clues: aws-cdk
@@ -111,10 +112,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 78
+- Stars at capture: 81
 - Forks at capture: 20
-- Last updated: 2026-12-05T11:51:52Z
-- Last pushed: 2026-11-25T10:04:46Z
+- Last updated: 2026-12-11T08:33:19Z
+- Last pushed: 2026-12-13T13:18:33Z
 - Topics: Not supplied
 
 ## Required manual review

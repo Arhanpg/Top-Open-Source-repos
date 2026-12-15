@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T16:51:52+00:00
+- Captured: 2026-12-15T07:34:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -106,7 +106,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 83
 - Forks at capture: 55
 - Last updated: 2026-12-04T23:56:50Z
-- Last pushed: 2026-12-04T22:51:06Z
+- Last pushed: 2026-12-13T14:12:44Z
 - Topics: azure, vscode
 
 ## Required manual review

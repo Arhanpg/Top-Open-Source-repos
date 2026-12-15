@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T07:26:43+00:00
+- Captured: 2026-12-15T06:11:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,16 +48,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Unknown | Not captured |
+| Python | 25,661 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- No recognised manifests found or captured
+- plugins/service-health-impact-mapper/skills/service-health-impact-mapper/scripts/requirements.txt (capture: captured) — dependency clues: azure-identity
 
 - Manifest scan truncated by GitHub: False
-- Manifest capture state: none_found
+- Manifest capture state: captured
 
 ## Lifecycle metadata
 
@@ -65,10 +65,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 8
-- Forks at capture: 11
-- Last updated: 2026-11-10T04:42:22Z
-- Last pushed: 2026-08-21T18:53:13Z
+- Stars at capture: 9
+- Forks at capture: 14
+- Last updated: 2026-12-10T19:11:25Z
+- Last pushed: 2026-12-10T19:11:18Z
 - Topics: Not supplied
 
 ## Required manual review

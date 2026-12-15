@@ -6,8 +6,8 @@
 - Repository: [awslabs/multi-coding-harness-compare](https://github.com/awslabs/multi-coding-harness-compare)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/multi-coding-harness-compare/blob/main/README.md)
-- README blob SHA: b9f5a212af31053c54cd3bdc90427a5db883bfec
-- README bytes captured: 151918
+- README blob SHA: f602be8800859588d8b8efd0996fa93e37c7aba0
+- README bytes captured: 175853
 - README truncated at capture limit: False
 - Repository ID: 1454517211
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:52:03+00:00
+- Captured: 2026-12-15T08:15:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,6 +48,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Authentication and native configuration
 - Permission prompts (`AUTO_APPROVE`)
 - Harness configuration defaults
+- Plugins
 - Upgrading harness images (standalone)
 - Version sources
 - plan / deploy / status / policy
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Deployment
 - Switching on
 - deploy.properties (or: ./bootstrap.sh --set RUNTIME=agentcore ...)
-- How a turn executes
 
 ## README section evidence excerpts
 
@@ -84,10 +84,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,605,387 |
-| JavaScript | 269,982 |
-| Shell | 29,347 |
-| HTML | 11,503 |
+| Python | 3,152,062 |
+| JavaScript | 293,156 |
+| Shell | 29,742 |
+| HTML | 12,182 |
 
 ## Build and dependency manifest paths
 
@@ -107,7 +107,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 20
 - Forks at capture: 5
 - Last updated: 2026-11-18T11:27:46Z
-- Last pushed: 2026-11-24T13:37:45Z
+- Last pushed: 2026-12-07T19:31:26Z
 - Topics: Not supplied
 
 ## Required manual review

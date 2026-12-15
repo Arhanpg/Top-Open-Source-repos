@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:07:09+00:00'
-evidence_fingerprint: 89c33d085a4c810ae82cd341041aa5e8257a3775df4ef03c1426401256533c25
+generated_at: '2026-12-15T09:27:23+00:00'
+evidence_fingerprint: 054ac42026cfe13cb3634ed9fe23f48e0fdd104b56dd4ef2d3acf00d4554450f
 repository_metadata:
   company: SAP
   account: SAP
@@ -33,7 +33,7 @@ repository_metadata:
   - src/dashboard-client/config/index.js
   repository_tree:
     status: captured
-    sha: 042e203140c95ac3df8abde64b171af120270c93
+    sha: 5c769325744846376278d7e73c97f96fd52a2d3e
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -42,7 +42,20 @@ analysis:
   why_used: InfraBox is a cloud native continuous integration system
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Go
+    - Vue
+    - JavaScript
+    - Open Policy Agent
+    - Shell
+    - Dockerfile
+    - Go Template
+    - PLpgSQL
+    - CSS
+    - HTML
+    - Mustache
+    - Makefile
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -90,10 +103,23 @@ evidence_sources:
   blob_sha: 586d3e65de93854ed196807876b33f4522c0a1b2
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 936636
+    Go: 318738
+    Vue: 276270
+    JavaScript: 80078
+    Open Policy Agent: 63829
+    Shell: 22123
+    Dockerfile: 20588
+    Go Template: 17327
+    PLpgSQL: 13810
+    CSS: 7004
+    HTML: 4672
+    Mustache: 4369
+    Makefile: 514
 - type: Git tree
   status: captured
-  sha: 042e203140c95ac3df8abde64b171af120270c93
+  sha: 5c769325744846376278d7e73c97f96fd52a2d3e
   truncated: false
 - type: source_file
   path: src/api/server.py

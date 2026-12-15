@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T21:58:09+00:00
+- Captured: 2026-12-15T05:35:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,12 +56,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 854,077 |
+| C | 868,919 |
 | Yacc | 47,650 |
+| Vim Script | 13,168 |
 | Python | 12,284 |
-| Vim Script | 9,917 |
+| Emacs Lisp | 9,492 |
 | Lex | 8,452 |
-| Emacs Lisp | 5,903 |
 | Shell | 3,655 |
 | CMake | 2,659 |
 
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 978
 - Forks at capture: 246
 - Last updated: 2026-12-04T17:41:30Z
-- Last pushed: 2026-12-03T20:35:09Z
+- Last pushed: 2026-12-07T16:38:27Z
 - Topics: Not supplied
 
 ## Required manual review

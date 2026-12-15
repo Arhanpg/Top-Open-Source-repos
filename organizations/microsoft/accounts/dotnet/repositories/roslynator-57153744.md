@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T02:40:58+00:00
+- Captured: 2026-12-15T06:21:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,9 +55,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 9,597,649 |
+| C# | 9,040,106 |
 | TypeScript | 68,773 |
-| PowerShell | 26,724 |
+| PowerShell | 26,841 |
 | Batchfile | 725 |
 
 ## Build and dependency manifest paths
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 3502
-- Forks at capture: 303
-- Last updated: 2026-11-21T22:07:15Z
-- Last pushed: 2026-11-01T09:50:14Z
+- Stars at capture: 3503
+- Forks at capture: 300
+- Last updated: 2026-12-11T16:01:33Z
+- Last pushed: 2026-12-09T18:37:55Z
 - Topics: csharp, dotnet, roslyn, visual-studio
 
 ## Required manual review

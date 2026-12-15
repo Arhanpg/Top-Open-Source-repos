@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T06:38:09+00:00
+- Captured: 2026-12-15T07:55:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,8 +79,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 104
 - Forks at capture: 50
-- Last updated: 2026-10-21T17:05:50Z
-- Last pushed: 2026-10-21T17:06:41Z
+- Last updated: 2026-12-12T17:13:32Z
+- Last pushed: 2026-12-11T19:51:15Z
 - Topics: amazon, amazon-cognito, aws, aws-cognito, cognito-identity-pool, cognito-user-pool, srp
 
 ## Required manual review

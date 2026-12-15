@@ -6,8 +6,8 @@
 - Repository: [aws/deep-learning-containers](https://github.com/aws/deep-learning-containers)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/deep-learning-containers/blob/main/README.md)
-- README blob SHA: 11750194155cfab4c30be170fc75173cba98c6f6
-- README bytes captured: 14228
+- README blob SHA: 8574f74f59c48bd0e857d0a56eaaa2ee6683671d
+- README bytes captured: 19805
 - README truncated at capture limit: False
 - Repository ID: 234634164
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:01:46+00:00
+- Captured: 2026-12-15T08:44:25+00:00
 
 ### Short excerpt (up to 300 words)
 
-> ______________________________________________________________________ **[2026/11/21]** TensorFlow 2.21 training
+> ______________________________________________________________________ **[2026/12/14]** Ray Serve v2.0
 
 ### README headings
 
@@ -49,7 +49,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Features and capabilities: 🚀 Release Highlights
 
-> **[2026/11/21]** TensorFlow 2.21 training
+> **[2026/12/14]** Ray Serve v2.0
 
 ## GitHub language statistics
 
@@ -57,9 +57,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,616,100 |
-| Shell | 439,235 |
-| Dockerfile | 165,860 |
+| Python | 1,618,646 |
+| Shell | 447,131 |
+| Dockerfile | 166,315 |
 | JavaScript | 8,358 |
 | Jinja | 625 |
 | C | 620 |
@@ -71,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - pyproject.toml (capture: captured)
 - requirements.txt (capture: captured) — dependency clues: pre-commit
 - docs/requirements.txt (capture: captured) — dependency clues: jinja2, mkdocs-autorefs, mkdocs-awesome-nav, mkdocs-macros-plugin, mkdocs-material, omegaconf
-- test/requirements.txt (capture: captured) — dependency clues: boto3, botocore, fabric, packaging, pytest
+- test/requirements.txt (capture: captured) — dependency clues: boto3, botocore, fabric, packaging, pytest, six
 - docker/autogluon/Dockerfile (capture: captured)
 - docker/lambda/Dockerfile (capture: captured)
 
@@ -85,9 +85,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 1213
-- Forks at capture: 592
-- Last updated: 2026-12-04T13:06:35Z
-- Last pushed: 2026-12-05T20:57:57Z
+- Forks at capture: 585
+- Last updated: 2026-12-11T12:18:44Z
+- Last pushed: 2026-12-12T06:47:01Z
 - Topics: ai, aws, ml
 
 ## Required manual review

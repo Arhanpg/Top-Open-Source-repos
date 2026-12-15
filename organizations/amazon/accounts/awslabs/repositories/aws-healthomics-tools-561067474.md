@@ -6,8 +6,8 @@
 - Repository: [awslabs/aws-healthomics-tools](https://github.com/awslabs/aws-healthomics-tools)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/aws-healthomics-tools/blob/main/README.md)
-- README blob SHA: aa52a1f21cf5addef7cf35952c502222c451c6fe
-- README bytes captured: 31156
+- README blob SHA: 192f16db0e3c7101cc0746dcc0ccabb538dacaf4
+- README bytes captured: 31452
 - README truncated at capture limit: False
 - Repository ID: 561067474
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:28:18+00:00
+- Captured: 2026-12-15T06:06:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 328,307 |
+| Python | 333,423 |
 | Makefile | 1,148 |
 
 ## Build and dependency manifest paths
@@ -100,9 +100,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 44
-- Forks at capture: 14
+- Forks at capture: 15
 - Last updated: 2026-11-23T21:58:04Z
-- Last pushed: 2026-11-30T09:05:18Z
+- Last pushed: 2026-12-11T21:38:40Z
 - Topics: Not supplied
 
 ## Required manual review

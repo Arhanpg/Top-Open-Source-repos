@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T02:03:10+00:00'
-evidence_fingerprint: 272ae74627129a7031357c31b95ca46de0b1d14a8c6ea93fc0403d8e92ef2c1d
+generated_at: '2026-12-15T09:27:31+00:00'
+evidence_fingerprint: 19d6d166f3d99bce59a6137bff98dc5477b8fc72d00330d8e0a954b606017458
 repository_metadata:
   company: SAP
   account: SAP-cloud-infrastructure
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T22:12:50Z'
+  pushed_at: '2026-12-11T15:48:30Z'
   stars: 17
   readme_url: https://github.com/SAP-cloud-infrastructure/maia/blob/master/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - web/ui/module/codemirror-promql/src/complete/index.ts
   repository_tree:
     status: captured
-    sha: 6b93046df87727459e6b37a9d7d0753c6a316a0b
+    sha: 9117cd76087fdbd8216fd087cbc186301dd55d6a
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -195,6 +195,7 @@ analysis:
     - go.uber.org/atomic
     - go.uber.org/mock
     - go.yaml.in/yaml/v3
+    - golang.org/x/sync
     - golang.org/x/sys
     - golang.org/x/text
     - google.golang.org/protobuf
@@ -247,11 +248,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: f8e5c6e683b72c17829ac77f52950e2a0f4842dc
+  blob_sha: 05925c0322d2fa585e7ed50fc472b7464ac8bc4f
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 1320175dcf3629abcc8543dcc6814e04d9d737f7
+  blob_sha: d4129cde158561b66d9ea24897e6538dde801dcf
   retrieved: true
 - type: manifest
   path: Makefile
@@ -259,7 +260,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: web/ui/package.json
-  blob_sha: 6ff50c294afc7bc7c8cd4d6e3212486abdbea6a5
+  blob_sha: b9d692e1ed811cc902dd0f881a5e52b562b502b4
   retrieved: true
 - type: manifest
   path: web/ui/mantine-ui/package.json
@@ -272,7 +273,7 @@ evidence_sources:
 - type: GitHub Languages API
   values:
     TypeScript: 1030378
-    Go: 285530
+    Go: 298560
     Makefile: 15741
     CSS: 13993
     Shell: 11065
@@ -283,7 +284,7 @@ evidence_sources:
     Nix: 407
 - type: Git tree
   status: captured
-  sha: 6b93046df87727459e6b37a9d7d0753c6a316a0b
+  sha: 9117cd76087fdbd8216fd087cbc186301dd55d6a
   truncated: false
 - type: source_file
   path: web/ui/mantine-ui/src/promql/tools/gen_functions_docs/main.go

@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/gcp-hardening-toolkit](https://github.com/GoogleCloudPlatform/gcp-hardening-toolkit)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/gcp-hardening-toolkit/blob/main/README.md)
-- README blob SHA: cf04e8994058b1254c35997bd2d6f041606c26de
-- README bytes captured: 5758
+- README blob SHA: 93d390ea01e5ded485bd8f58c782836a11ada9ea
+- README bytes captured: 7108
 - README truncated at capture limit: False
 - Repository ID: 1110617328
 - Evidence state: evidence captured; manual review pending
@@ -23,18 +23,18 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:06:57+00:00
+- Captured: 2026-12-15T07:33:12+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Install the Hardening Agent We use a **Rolling
+> If you are not We use a **Rolling
 
 ### README headings
 
 - GCP Hardening Toolkit (GHT)
 - The Hardening Agent
 - 1. Prerequisite: Agent Setup Blueprint
-- 2. Installation
+- 2. Running the Agent (Google Antigravity)
 - The Toolkit Payload (Blueprints & Modules)
 - Core Capabilities
 - GHT vs. Cloud Foundation Toolkit (CFT)
@@ -46,9 +46,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Getting started and usage: 2. Installation
+### Getting started and usage: Usage Workflow
 
-> Install the Hardening Agent
+> If you are not
 
 ### Limitations and security: Release Cycle & Supply Chain Security
 
@@ -60,14 +60,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 246,111 |
+| HCL | 259,852 |
+| Python | 74,824 |
 | Shell | 34,408 |
-| Python | 1,642 |
+| CSS | 12,876 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- blueprints/gcp-triage-cspr/pyproject.toml (capture: captured) — dependency clues: google-auth, google-genai
 - modules/gcp-project-hipaa-preconfig/source/requirements.txt (capture: captured) — dependency clues: google-cloud-service-usage
 
 - Manifest scan truncated by GitHub: False
@@ -79,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 44
+- Stars at capture: 45
 - Forks at capture: 12
-- Last updated: 2026-11-08T22:50:03Z
-- Last pushed: 2026-11-30T20:51:49Z
+- Last updated: 2026-12-12T02:32:57Z
+- Last pushed: 2026-12-09T19:28:50Z
 - Topics: compliance-as-code, gcp, gemini-cli-extension, google-cloud-platform, policy-as-code, security-hardening, terraform
 
 ## Required manual review

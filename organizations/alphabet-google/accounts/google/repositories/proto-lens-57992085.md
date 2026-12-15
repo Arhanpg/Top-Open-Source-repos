@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:34:34+00:00
+- Captured: 2026-12-15T06:14:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,7 +59,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Haskell | 1,565,781 |
+| Haskell | 1,575,248 |
 | Shell | 2,951 |
 
 ## Build and dependency manifest paths
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 507
 - Forks at capture: 130
 - Last updated: 2026-12-05T07:21:26Z
-- Last pushed: 2026-11-30T14:00:50Z
+- Last pushed: 2026-12-13T00:04:31Z
 - Topics: Not supplied
 
 ## Required manual review

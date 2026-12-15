@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T14:54:20+00:00
+- Generated: 2026-12-15T09:31:15+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cor
 - Manifests: pyproject.toml
 - Sampled source files: coreai_torch/__init__.py, coreai_torch/__version__.py, coreai_torch/_composite_declaration.py, coreai_torch/_compression/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 055aa5dbe69ec66b50aa6b9e9412b5e545fdd58cba8a8fc12ccdffb6bdaa8539
+- Evidence fingerprint: fc8016260b0fd832876bb4130e486835a6000abd3916b931e3cae29d8bfef163
 
 ## Unverified / unknown
 

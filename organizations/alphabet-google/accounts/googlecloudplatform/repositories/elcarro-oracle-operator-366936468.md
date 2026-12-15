@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T20:41:27+00:00
+- Captured: 2026-12-15T07:08:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,9 +62,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 1,613,545 |
-| Starlark | 222,428 |
-| Shell | 102,624 |
+| Go | 1,689,917 |
+| Starlark | 223,881 |
+| Shell | 102,775 |
 | Makefile | 11,836 |
 | Dockerfile | 3,582 |
 | Jsonnet | 2,370 |
@@ -89,9 +89,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 213
-- Forks at capture: 61
+- Forks at capture: 62
 - Last updated: 2026-08-25T07:20:37Z
-- Last pushed: 2026-07-10T11:28:50Z
+- Last pushed: 2026-12-07T09:28:37Z
 - Topics: backup, cloud, database, hybrid-cloud, kubernetes, multi-cloud, multicloud, oracle, restore
 
 ## Required manual review

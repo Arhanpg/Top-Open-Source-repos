@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:17:17+00:00
+- Captured: 2026-12-15T08:43:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 418
+- Stars at capture: 416
 - Forks at capture: 29
-- Last updated: 2026-11-19T22:08:48Z
-- Last pushed: 2026-11-27T02:55:39Z
+- Last updated: 2026-12-13T03:05:09Z
+- Last pushed: 2026-12-11T02:54:34Z
 - Topics: cfn-lint, cloudformation, serverless, serverless-rules, terraform, tflint
 
 ## Required manual review

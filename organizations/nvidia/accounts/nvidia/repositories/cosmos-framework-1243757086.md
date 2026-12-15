@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/cosmos-framework](https://github.com/NVIDIA/cosmos-framework)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/cosmos-framework/blob/main/README.md)
-- README blob SHA: a161e5bf49db7848fe005691a5d84003db6f0e26
-- README bytes captured: 14474
+- README blob SHA: 9a2e33de4cab542e66f770363dab75e5439afeca
+- README bytes captured: 15042
 - README truncated at capture limit: False
 - Repository ID: 1243757086
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:33:58+00:00
+- Captured: 2026-12-15T08:10:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -41,6 +41,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Training
 - Transfer-Auto and Sim-Auto
 - Inference
+- Inference optimization with NVIDIA NIM
 - Policy Server
 - Post-training and RL
 - Agent Skills
@@ -60,29 +61,27 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 37,654,475 |
+| Python | 51,989,042 |
 | C++ | 705,221 |
-| Jupyter Notebook | 293,430 |
-| Shell | 199,758 |
+| Shell | 217,430 |
 | Cuda | 164,676 |
-| JavaScript | 44,525 |
-| C | 19,501 |
-| CSS | 11,075 |
-| Dockerfile | 8,050 |
+| Dockerfile | 80,729 |
+| C | 20,033 |
+| Jinja | 13,557 |
+| Makefile | 7,105 |
 | Just | 6,803 |
-| HTML | 6,593 |
-| Makefile | 1,268 |
+| CSS | 1,640 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Dockerfile (capture: captured)
-- pyproject.toml (capture: captured) — dependency clues: accelerate, aioboto3, aiofiles, aiohttp, arrgh, attrs, av, better-profanity, blobfile, boto3, botocore, cattrs, datasets, diffusers, dists-pytorch, einops, einx, evaluate, fastapi, fastparquet
-- packages/diffusers-cpu-offloading/pyproject.toml (capture: captured) — dependency clues: accelerate, av, cosmos-guardrail, diffusers, imageio, imageio-ffmpeg, nltk, nvidia-modelopt, opencv-python, scipy, sentencepiece, torch, transformers
-- packages/ludus-renderer/pyproject.toml (capture: captured) — dependency clues: PyNvVideoCodec, ninja, numpy, nvidia-cuda-cccl, nvidia-cuda-crt, nvidia-cuda-nvcc, nvidia-cuda-runtime, nvidia-nvcomp-cu11, nvidia-nvcomp-cu12, nvidia-nvcomp-cu13, nvidia-nvjpeg, nvidia-nvjpeg-cu11, nvidia-nvjpeg-cu12, nvidia-nvvm, pandas, pillow, pyarrow, scipy, setuptools, torch
-- packages/transformers-cosmos3/pyproject.toml (capture: captured) — dependency clues: transformers
-- packages/vllm-cosmos3/pyproject.toml (capture: captured) — dependency clues: transformers-cosmos3, vllm
+- pyproject.toml (capture: captured) — dependency clues: accelerate, aioboto3, aiofiles, aiohttp, arrgh, attrs, av, better-profanity, blobfile, boto3, botocore, cattrs, datasets, diffusers, dists-pytorch, einops, evaluate, fastapi, fastparquet, flask
+- nim/Dockerfile (capture: captured)
+- nim/Makefile (capture: captured)
+- nim/pyproject.toml (capture: captured) — dependency clues: av, better-profanity, einops, fastapi, imageio-ffmpeg, iopath, ngcsdk, nltk, numpy, nvidia-pytriton, pillow, pydantic, pydantic-settings, pyyaml, requests, scipy, tritonclient, uvicorn
+- nim/engine-base/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -93,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 685
-- Forks at capture: 231
-- Last updated: 2026-12-06T03:19:02Z
-- Last pushed: 2026-12-06T07:56:38Z
+- Stars at capture: 694
+- Forks at capture: 235
+- Last updated: 2026-12-12T16:18:28Z
+- Last pushed: 2026-12-13T04:05:21Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:26:10+00:00
+- Captured: 2026-12-15T08:09:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,9 +59,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 3,877,699 |
-| Python | 96,629 |
-| Shell | 53,072 |
+| Rust | 3,913,009 |
+| Python | 98,671 |
+| Shell | 52,863 |
 | JavaScript | 6,055 |
 | Makefile | 5,799 |
 | Dockerfile | 4,372 |
@@ -91,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 5808
+- Stars at capture: 5815
 - Forks at capture: 257
-- Last updated: 2026-12-06T08:32:24Z
-- Last pushed: 2026-12-05T07:52:17Z
+- Last updated: 2026-12-12T13:27:40Z
+- Last pushed: 2026-12-11T02:17:07Z
 - Topics: aws, filesystem, fuse, object-storage, s3
 
 ## Required manual review

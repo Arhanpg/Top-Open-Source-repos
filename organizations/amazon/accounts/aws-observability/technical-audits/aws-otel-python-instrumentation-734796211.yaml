@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T02:11:20+00:00'
-evidence_fingerprint: 6521fa36d9f650483df962df2daf229259d9e1e0abde23106c2029cdccbee83b
+generated_at: '2026-12-15T09:41:08+00:00'
+evidence_fingerprint: bed12d97c5ff0a0976f38eaaee9755bd03f47c4235a207f4d4ccca101a56d961
 repository_metadata:
   company: Amazon
   account: aws-observability
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-05T03:26:00Z'
+  pushed_at: '2026-12-12T07:39:29Z'
   stars: 14
   readme_url: https://github.com/aws-observability/aws-otel-python-instrumentation/blob/main/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - aws-opentelemetry-distro/src/amazon/opentelemetry/distro/_aws_metric_attribute_generator.py
   repository_tree:
     status: captured
-    sha: ddf0ea1bfeded8b1e4df0967f1c0fc55a44cc72e
+    sha: 86e2fc6c0ac0fec0a99e41e76be70c9e61784ba8
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -50,8 +50,8 @@ analysis:
     languages:
     - Python
     - Java
-    - Dockerfile
     - Shell
+    - Dockerfile
     - Rust
     - HCL
     - JavaScript
@@ -156,11 +156,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: d1204c3343e4c65805f4066d0ab370234a573ef9
+  blob_sha: 99a6434aa0961f8d8e0cbf6417000e48b154f36f
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: e642977d15454bfb5add42d1e333fadc2c5947a5
+  blob_sha: 63e9def2e42879e91cc92a74ab03e87337c91a0c
   retrieved: true
 - type: manifest
   path: aws-opentelemetry-distro/pyproject.toml
@@ -180,16 +180,16 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 4738294
+    Python: 4938184
     Java: 70810
-    Dockerfile: 18430
-    Shell: 14219
+    Shell: 19844
+    Dockerfile: 18830
     Rust: 14031
     HCL: 5979
     JavaScript: 3001
 - type: Git tree
   status: captured
-  sha: ddf0ea1bfeded8b1e4df0967f1c0fc55a44cc72e
+  sha: 86e2fc6c0ac0fec0a99e41e76be70c9e61784ba8
   truncated: false
 - type: source_file
   path: tools/cp-utility/src/main.rs

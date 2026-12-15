@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:45:28+00:00
+- Generated: 2026-12-15T09:27:47+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: documentation/mock-server-application/package.json
 - Sampled source files: documentation/mock-server-application/server.js, documentation/mock-server-application/create-destination.sh, documentation/mock-server-application/customIndex.js, documentation/mock-server-application/srv/external/API_BUSINESS_PARTNER.js
 - Git tree state: captured
-- Evidence fingerprint: 95d7b4b53d5371ca6761b3d99a813a394cc7a8f227f759847685f266518460c8
+- Evidence fingerprint: 4beb703d6238844d8e2a6fd191b9a0e0e56949fc737959d4ec3f0d0c0511a484
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:11:20+00:00
+- Generated: 2026-12-15T09:41:08+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, Java, Dockerfile, Shell, Rust, HCL, JavaScript
+- Languages: Python, Java, Shell, Dockerfile, Rust, HCL, JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: bytecode, cachetools, certifi, docker, grpcio, jsonschema, opentelemetry-api, opentelemetry-distro, opentelemetry-exporter-otlp-proto-common, opentelemetry-exporter-otlp-proto-grpc, opentelemetry-exporter-otlp-proto-http, opentelemetry-instrumentation, opentelemetry-instrumentation-aio-pika, opentelemetry-instrumentation-aiohttp-client, opentelemetry-instrumentation-aiokafka, opentelemetry-instrumentation-aiopg, opentelemetry-instrumentation-asgi, opentelemetry-instrumentation-asyncpg, opentelemetry-instrumentation-aws-lambda, opentelemetry-instrumentation-boto3sqs, opentelemetry-instrumentation-botocore, opentelemetry-instrumentation-cassandra, opentelemetry-instrumentation-celery, opentelemetry-instrumentation-confluent-kafka, opentelemetry-instrumentation-dbapi, opentelemetry-instrumentation-django, opentelemetry-instrumentation-falcon, opentelemetry-instrumentation-fastapi, opentelemetry-instrumentation-flask, opentelemetry-instrumentation-grpc, opentelemetry-instrumentation-httpx, opentelemetry-instrumentation-jinja2, opentelemetry-instrumentation-kafka-python, opentelemetry-instrumentation-logging, opentelemetry-instrumentation-mysql, opentelemetry-instrumentation-mysqlclient, opentelemetry-instrumentation-pika, opentelemetry-instrumentation-psycopg2, opentelemetry-instrumentation-pymemcache, opentelemetry-instrumentation-pymongo, opentelemetry-instrumentation-pymysql, opentelemetry-instrumentation-pyramid, opentelemetry-instrumentation-redis, opentelemetry-instrumentation-remoulade, opentelemetry-instrumentation-requests, opentelemetry-instrumentation-sqlalchemy, opentelemetry-instrumentation-sqlite3, opentelemetry-instrumentation-starlette, opentelemetry-instrumentation-system-metrics, opentelemetry-instrumentation-threading, opentelemetry-instrumentation-tornado, opentelemetry-instrumentation-tortoiseorm, opentelemetry-instrumentation-urllib, opentelemetry-instrumentation-urllib3, opentelemetry-instrumentation-wsgi, opentelemetry-processor-baggage, opentelemetry-propagator-aws-xray, opentelemetry-propagator-b3, opentelemetry-propagator-jaeger, opentelemetry-propagator-ot-trace, opentelemetry-proto, opentelemetry-sdk, opentelemetry-sdk-extension-aws, opentelemetry-semantic-conventions, protobuf, python-dateutil, pyyaml, requests, testcontainers, typing-extensions, urllib3
 - Build/package tools: Gradle Kotlin build file, Docker build configuration, Python project manifest
@@ -50,7 +50,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: too
 - Manifests: Dockerfile, pyproject.toml, aws-opentelemetry-distro/pyproject.toml, cloudwatch-plugin-otel/pyproject.toml, performance-tests/build.gradle.kts, contract-tests/tests/pyproject.toml
 - Sampled source files: tools/cp-utility/src/main.rs, contract-tests/images/applications/cloudwatch-plugin-otel/server.py, aws-opentelemetry-distro/src/amazon/opentelemetry/distro/_aws_attribute_keys.py, aws-opentelemetry-distro/src/amazon/opentelemetry/distro/_aws_metric_attribute_generator.py
 - Git tree state: captured
-- Evidence fingerprint: 6521fa36d9f650483df962df2daf229259d9e1e0abde23106c2029cdccbee83b
+- Evidence fingerprint: bed12d97c5ff0a0976f38eaaee9755bd03f47c4235a207f4d4ccca101a56d961
 
 ## Unverified / unknown
 

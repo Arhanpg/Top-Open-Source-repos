@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T23:22:13+00:00
+- Captured: 2026-12-15T05:29:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 894
+- Stars at capture: 895
 - Forks at capture: 89
-- Last updated: 2026-11-24T13:20:25Z
-- Last pushed: 2026-08-31T19:36:41Z
+- Last updated: 2026-12-06T22:27:05Z
+- Last pushed: 2026-12-09T23:40:12Z
 - Topics: ast, error-tolerant, fast, fully-representative, memory-efficient, parser, php
 
 ## Required manual review

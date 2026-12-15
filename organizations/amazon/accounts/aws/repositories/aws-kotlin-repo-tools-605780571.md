@@ -6,8 +6,8 @@
 - Repository: [aws/aws-kotlin-repo-tools](https://github.com/aws/aws-kotlin-repo-tools)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-kotlin-repo-tools/blob/main/README.md)
-- README blob SHA: fbcfdf4828ba651057526bfcf29cb7d310fbf3ce
-- README bytes captured: 2982
+- README blob SHA: a3abea229d706a8bdb2c0177503d3d153189ad1f
+- README bytes captured: 3254
 - README truncated at capture limit: False
 - Repository ID: 605780571
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:02:59+00:00
+- Captured: 2026-12-15T06:58:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,7 +53,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Kotlin | 184,449 |
+| Kotlin | 197,183 |
 | JavaScript | 22,364 |
 | Python | 5,576 |
 | Shell | 1,358 |
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 5
 - Last updated: 2026-11-09T18:13:21Z
-- Last pushed: 2026-12-04T23:21:57Z
+- Last pushed: 2026-12-11T23:57:23Z
 - Topics: Not supplied
 
 ## Required manual review

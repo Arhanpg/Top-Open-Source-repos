@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T02:08:48+00:00'
-evidence_fingerprint: 2a7957042357a5431582a75a63185ee8279711c054c7bfb1f140294c5dcbd957
+generated_at: '2026-12-15T09:33:16+00:00'
+evidence_fingerprint: 0bc964cd8e0537e33357a32df8911ebb1ecfa053f8261ec03811b505a0d60460
 repository_metadata:
   company: SAP
   account: SAP-cloud-infrastructure
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T18:48:48Z'
+  pushed_at: '2026-12-13T03:09:57Z'
   stars: 1
   readme_url: https://github.com/SAP-cloud-infrastructure/metal-onboarding-operator/blob/main/README.md
   readme_path: README.md
-  readme_sha: 9b05ea30fe1af40eaaa132374010b5e8dbb6a1e6
+  readme_sha: f586be7cbc24f94175542394a9a118595126e939
   manifest_paths:
   - Dockerfile
   - go.mod
@@ -31,7 +31,7 @@ repository_metadata:
   - api/v1alpha1/groupversion_info.go
   repository_tree:
     status: captured
-    sha: 3e0f2517ed7f576ae156d40416f51c608c891300
+    sha: e85d4a7ce446ae391ab39bb536753d4d3f7629db
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -168,15 +168,15 @@ evidence_sources:
 - type: README
   url: https://github.com/SAP-cloud-infrastructure/metal-onboarding-operator/blob/main/README.md
   path: README.md
-  blob_sha: 9b05ea30fe1af40eaaa132374010b5e8dbb6a1e6
+  blob_sha: f586be7cbc24f94175542394a9a118595126e939
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: f292d66515a92136e6eabca11d1c183602ed8886
+  blob_sha: 3b44337e22b9fae138e69e933f4195c1abc2f595
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: bcd54a17d6a38cd9bf3a250e1966327df809a48a
+  blob_sha: 009a9e0d272331f12699c3b3ef6b74402b684058
   retrieved: true
 - type: manifest
   path: Makefile
@@ -184,11 +184,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: dev/fake-redfish/Dockerfile
-  blob_sha: c411b51fca52aa1a917089701e881dccfe39ab8e
+  blob_sha: 4b5358f93c368288da1f74a951265425e1bb71bf
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 92339
+    Go: 112290
     Makefile: 12667
     Shell: 3432
     Starlark: 3032
@@ -196,11 +196,11 @@ evidence_sources:
     Go Template: 1478
 - type: Git tree
   status: captured
-  sha: 3e0f2517ed7f576ae156d40416f51c608c891300
+  sha: e85d4a7ce446ae391ab39bb536753d4d3f7629db
   truncated: false
 - type: source_file
   path: cmd/main.go
-  blob_sha: d73f218146a955683f1fa5eb92a9a6e06bba8a6c
+  blob_sha: 6d3c14ee9d12b7fec9054697d68e76aa262faa5f
   retrieved: true
 - type: source_file
   path: dev/fake-redfish/main.go

@@ -6,8 +6,8 @@
 - Repository: [microsoft/VFSForGit](https://github.com/microsoft/VFSForGit)
 - Default branch: master
 - README: [Open upstream README](https://github.com/microsoft/VFSForGit/blob/master/Readme.md)
-- README blob SHA: c72ae98d51e52141bf53579ed859f87d65609b0c
-- README bytes captured: 4383
+- README blob SHA: c0ce69bebc35ff5709f3d3b1a1d734b84d2781b4
+- README bytes captured: 8913
 - README truncated at capture limit: False
 - Repository ID: 80058269
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T15:50:16+00:00
+- Captured: 2026-12-15T06:45:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,6 +37,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Building VFS for Git
 - Trying out VFS for Git
 - Note on naming
+- Optional log retention
 - Licenses
 
 ## README section evidence excerpts
@@ -57,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 6,326,651 |
+| C# | 6,638,912 |
 | C++ | 213,563 |
 | PowerShell | 168,290 |
 | Inno Setup | 32,994 |
@@ -85,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 6150
+- Stars at capture: 6151
 - Forks at capture: 475
-- Last updated: 2026-12-06T08:04:05Z
-- Last pushed: 2026-12-04T19:16:22Z
+- Last updated: 2026-12-12T13:27:35Z
+- Last pushed: 2026-12-11T22:29:57Z
 - Topics: Not supplied
 
 ## Required manual review

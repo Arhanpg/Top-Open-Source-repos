@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:54:56+00:00
+- Captured: 2026-12-15T07:24:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,7 +63,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 126,012 |
+| Go | 128,760 |
 
 ## Build and dependency manifest paths
 
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 527
 - Forks at capture: 62
 - Last updated: 2026-11-19T21:34:09Z
-- Last pushed: 2026-12-01T19:50:53Z
+- Last pushed: 2026-12-09T22:01:19Z
 - Topics: cloud-functions, functions-as-a-service, golang, google-cloud
 
 ## Required manual review

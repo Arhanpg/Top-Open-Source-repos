@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/cloudml-hypertune](https://github.com/GoogleCloudPlatform/cloudml-hypertune)
 - Default branch: master
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/cloudml-hypertune/blob/master/README.rst)
-- README blob SHA: 0637cd1ca08314631f3adc11d921fb909a4b88c6
-- README bytes captured: 1447
+- README blob SHA: c01b7a4a63ef5d459eb63a91cdca028e0901beaf
+- README bytes captured: 1556
 - README truncated at capture limit: False
 - Repository ID: 135615959
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T21:32:58+00:00
+- Captured: 2026-12-15T06:07:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,7 +47,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 11,545 |
+| Python | 17,094 |
 
 ## Build and dependency manifest paths
 
@@ -67,7 +67,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 40
 - Forks at capture: 18
 - Last updated: 2026-09-03T16:28:24Z
-- Last pushed: 2026-11-18T21:11:01Z
+- Last pushed: 2026-12-10T20:18:14Z
 - Topics: Not supplied
 
 ## Required manual review

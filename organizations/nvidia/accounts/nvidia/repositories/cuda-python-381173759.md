@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:41:10+00:00
+- Captured: 2026-12-15T08:21:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,16 +52,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Cython | 22,298,095 |
-| Python | 4,859,233 |
-| C++ | 333,096 |
-| Shell | 89,687 |
+| Cython | 22,393,674 |
+| Python | 4,932,391 |
+| C++ | 336,485 |
+| Shell | 91,710 |
 | PowerShell | 18,860 |
 | Standard ML | 7,141 |
 | C | 4,818 |
 | Mermaid | 4,604 |
 | JavaScript | 4,335 |
-| Makefile | 4,106 |
+| Makefile | 4,138 |
 | CMake | 3,009 |
 | HTML | 2,583 |
 | Batchfile | 1,822 |
@@ -71,7 +71,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- ci/pyproject.toml (capture: captured) — dependency clues: PyYAML, packaging, pathspec, pytest, setuptools-scm, wheel
+- ci/pyproject.toml (capture: captured) — dependency clues: PyYAML, packaging, pathspec, pytest, setuptools-scm, sphinx, wheel
 - cuda_bindings_12/pyproject.toml (capture: captured) — dependency clues: cuda-pathfinder, nvidia-cuda-nvcc-cu12, nvidia-cuda-nvrtc-cu12, nvidia-cufile-cu12, nvidia-nvfatbin-cu12, nvidia-nvjitlink-cu12
 - cuda_bindings_12/setup.py (capture: captured)
 - cuda_bindings_13/pyproject.toml (capture: captured) — dependency clues: cuda-pathfinder, cuda-toolkit, nvidia-cudla
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3428
-- Forks at capture: 355
-- Last updated: 2026-12-05T23:17:55Z
-- Last pushed: 2026-12-06T07:59:52Z
+- Stars at capture: 3437
+- Forks at capture: 358
+- Last updated: 2026-12-13T06:15:39Z
+- Last pushed: 2026-12-13T04:11:43Z
 - Topics: Not supplied
 
 ## Required manual review

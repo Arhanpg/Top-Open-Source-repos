@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T15:58:11+00:00
+- Generated: 2026-12-15T09:38:11+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, pyproject.toml
 - Sampled source files: model_analyzer/triton/server/server.py, experiments/main.py, model_analyzer/cli/cli.py, model_analyzer/triton/server/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: efebe7f620b1044b2b7c7069791b11b9abb46fd83269c8994f36ae45fabc2a74
+- Evidence fingerprint: 2a323e78631b462de6d2fce20cf1a08b6c7224a84e3e4ce73b9bc7c9b45e9f57
 
 ## Unverified / unknown
 

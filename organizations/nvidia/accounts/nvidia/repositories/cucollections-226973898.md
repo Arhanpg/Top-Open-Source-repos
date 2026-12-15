@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:39:22+00:00
+- Captured: 2026-12-15T08:19:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,8 +80,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Cuda | 1,529,725 |
-| C++ | 443,598 |
+| Cuda | 1,536,616 |
+| C++ | 441,100 |
 | Shell | 29,726 |
 | CMake | 27,230 |
 | Python | 6,606 |
@@ -104,10 +104,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 679
+- Stars at capture: 680
 - Forks at capture: 127
-- Last updated: 2026-11-19T23:29:13Z
-- Last pushed: 2026-12-02T22:50:07Z
+- Last updated: 2026-12-11T23:22:39Z
+- Last pushed: 2026-12-11T23:12:40Z
 - Topics: cpp, cpp17, cuda, datastructures, gpu, hashmap, hashset, hashtable
 
 ## Required manual review

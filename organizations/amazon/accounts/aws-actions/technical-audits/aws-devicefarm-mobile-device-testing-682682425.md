@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:10:39+00:00
+- Generated: 2026-12-15T09:40:35+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json
 - Sampled source files: index.js, cleanup.js, cleanup.test.js, constants.js
 - Git tree state: captured
-- Evidence fingerprint: 45f872cfce7aaa64afb888fc341eae79e43cc4e6bb16ce36e448987a0f92cac2
+- Evidence fingerprint: fc430efe439b67116645fc5b0dfc09d5789440171e4c607201cc5932067cbd47
 
 ## Unverified / unknown
 

@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/composer-local-dev](https://github.com/GoogleCloudPlatform/composer-local-dev)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/composer-local-dev/blob/main/README.md)
-- README blob SHA: 611772b116f93eac61a422af51603f752bb20e05
-- README bytes captured: 29790
+- README blob SHA: 79f2157e2766c195156e462be25e7c3ff5572af2
+- README bytes captured: 45517
 - README truncated at capture limit: False
 - Repository ID: 553784241
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T22:24:59+00:00
+- Captured: 2026-12-15T06:24:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,6 +37,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - Prerequisites
 - Configure credentials
 - Install from the source code
+- Using uv (recommended)
+- Using pip
+- Development setup
 - Create a local Airflow environment with a specific Cloud Composer version
 - Create a local Airflow environment from a Cloud Composer environment
 - Enable the container user to access mounted files and directories from the host
@@ -53,14 +56,11 @@ This is repository-owner metadata, not an independently verified technical summa
 - Install plugins and change data
 - Configure environment variables
 - Install or remove PyPI packages
-- Switch to a different Cloud Composer image
-- Delete a local Airflow environment
-- Delete Docker images
-- Running with Podman
-- Running with Podman on Linux
-- Prerequisites & System Configuration
-- Enable the Podman User Service Socket
-- Enable and start Podman's user-level systemd socket
+- Install PyPI packages from a private repository
+- Pin versions of PyPI package dependencies
+- Use PyPI package versions from a Cloud Composer environment
+- Install custom CA certificates
+- Configure a corporate inspection proxy
 
 ## README section evidence excerpts
 
@@ -84,18 +84,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 296,771 |
-| Shell | 10,279 |
+| Python | 449,734 |
+| Shell | 15,957 |
 | Batchfile | 2,845 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured)
+- pyproject.toml (capture: captured) — dependency clues: click, composer-dev, coverage, docker, google-auth, google-cloud-artifact-registry, google-cloud-orchestration-airflow, nox, pre-commit, pytest, rich-click, sphinx, sphinx-copybutton, sphinx-tabs
 - setup.py (capture: captured)
 - docs/Makefile (capture: captured)
 - .kokoro/tests/requirements.txt (capture: captured) — dependency clues: argcomplete, attrs, colorlog, dependency-groups, distlib, filelock, humanize, importlib-metadata, nox, packaging, platformdirs, python-discovery, typing-extensions, virtualenv, zipp
+- tests/e2e/legacy_env/requirements.txt (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -106,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 112
+- Stars at capture: 113
 - Forks at capture: 67
-- Last updated: 2026-10-27T10:34:07Z
-- Last pushed: 2026-10-29T09:49:07Z
+- Last updated: 2026-12-07T22:34:00Z
+- Last pushed: 2026-12-07T20:50:05Z
 - Topics: Not supplied
 
 ## Required manual review

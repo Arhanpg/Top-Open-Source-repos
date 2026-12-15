@@ -6,8 +6,8 @@
 - Repository: [google/scientific_dart](https://github.com/google/scientific_dart)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/scientific_dart/blob/main/README.md)
-- README blob SHA: e10f3ef04eb9c0a017cec2b80aeb1eb8b24fe794
-- README bytes captured: 5210
+- README blob SHA: 7650cd79b6cde566c9a2ef5db58e83c6426cc76d
+- README bytes captured: 5495
 - README truncated at capture limit: False
 - Repository ID: 1392156636
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:34:34+00:00
+- Captured: 2026-12-15T07:25:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,12 +60,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Jupyter Notebook | 81,642,223 |
-| Dart | 12,728,077 |
-| C | 6,866,555 |
-| C++ | 2,515,732 |
+| Dart | 12,818,366 |
+| C | 6,868,406 |
+| C++ | 2,519,633 |
 | Python | 95,467 |
 | HTML | 76,985 |
-| JavaScript | 32,535 |
+| JavaScript | 44,543 |
 | Pawn | 6,175 |
 | Shell | 1,250 |
 
@@ -86,9 +86,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 4
-- Forks at capture: 3
+- Forks at capture: 4
 - Last updated: 2026-11-24T13:21:16Z
-- Last pushed: 2026-12-04T14:16:36Z
+- Last pushed: 2026-12-09T12:28:23Z
 - Topics: dart, fft, flutter, linear-algebra, machine-learning, ndarray, numpy, scientific-computing, simd, webassembly
 
 ## Required manual review

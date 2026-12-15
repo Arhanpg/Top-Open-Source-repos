@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-camera-edge-data-intelligence-transformation-with-bedrock](https://github.com/aws-samples/sample-camera-edge-data-intelligence-transformation-with-bedrock)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-camera-edge-data-intelligence-transformation-with-bedrock/blob/main/README.md)
-- README blob SHA: 7355ebdf5fff886b7999fc4724bd9da6bfb70ed3
-- README bytes captured: 23627
+- README blob SHA: 2dc27cb1eeaf0d157e89111e9da2bddf20eab6c9
+- README bytes captured: 24023
 - README truncated at capture limit: False
 - Repository ID: 1153372361
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T21:19:37+00:00
+- Captured: 2026-12-15T08:07:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,9 +89,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 776,350 |
-| JavaScript | 660,232 |
+| JavaScript | 649,773 |
+| TypeScript | 142,893 |
 | Shell | 139,549 |
-| TypeScript | 132,434 |
 | Go | 22,373 |
 | Dockerfile | 16,436 |
 | CSS | 2,560 |
@@ -121,7 +121,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 0
 - Last updated: 2026-08-10T05:13:41Z
-- Last pushed: 2026-05-08T05:24:19Z
+- Last pushed: 2026-12-10T03:27:50Z
 - Topics: Not supplied
 
 ## Required manual review

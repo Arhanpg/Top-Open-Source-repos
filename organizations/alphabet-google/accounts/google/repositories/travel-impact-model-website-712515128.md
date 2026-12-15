@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:50:33+00:00
+- Captured: 2026-12-15T08:30:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,9 +50,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 242,836 |
-| SCSS | 29,487 |
-| JavaScript | 6,431 |
+| TypeScript | 295,887 |
+| SCSS | 30,452 |
+| JavaScript | 4,652 |
 | HTML | 2,760 |
 | Shell | 1,280 |
 
@@ -60,8 +60,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @axe-core/playwright, @babel/plugin-proposal-private-property-in-object, @babel/preset-env, @babel/preset-react, @babel/preset-typescript, @emotion/react, @emotion/styled, @fontsource/roboto, @jest/globals, @mui/icons-material, @mui/material, @mui/x-date-pickers, @playwright/test, @testing-library/dom, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/jest, @types/node, @types/react
-- functions/package.json (capture: captured) — dependency clues: @eslint/compat, @eslint/eslintrc, @eslint/js, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, axios, eslint, eslint-config-google, eslint-plugin-import, firebase-admin, firebase-functions, firebase-functions-test, globals, typescript
+- package.json (capture: captured) — dependency clues: @axe-core/playwright, @emotion/react, @emotion/styled, @eslint-react/eslint-plugin, @eslint/js, @fontsource/roboto, @jest/globals, @mui/icons-material, @mui/material, @mui/x-date-pickers, @playwright/test, @testing-library/dom, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/jest, @types/node, @types/react, @types/react-dom, @types/react-test-renderer
+- functions/package.json (capture: captured) — dependency clues: @eslint/js, axios, eslint, eslint-plugin-import-x, firebase-admin, firebase-functions, globals, typescript, typescript-eslint
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -73,9 +73,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 7
-- Forks at capture: 5
+- Forks at capture: 6
 - Last updated: 2026-10-08T03:28:14Z
-- Last pushed: 2026-12-02T12:55:20Z
+- Last pushed: 2026-12-09T15:16:02Z
 - Topics: Not supplied
 
 ## Required manual review

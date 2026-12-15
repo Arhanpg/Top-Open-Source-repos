@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-15T09:40:59+00:00'
+evidence_fingerprint: 6d25e789250902c81cd1b0d95cee4172818254314c631943200211f45774e8ab
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-sagemaker-unified-studio
+  repository_id: 1072552682
+  url: https://github.com/aws-ia/terraform-aws-sagemaker-unified-studio
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-26T19:14:27Z'
+  stars: 11
+  readme_url: https://github.com/aws-ia/terraform-aws-sagemaker-unified-studio/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 49069cf953f419b3384d40f9a4171c32f6b67566
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  source_files_inspected:
+  - .config/functional_tests/post-entrypoint-helpers.sh
+  - .config/functional_tests/pre-entrypoint-helpers.sh
+  - .config/static_tests/post-entrypoint-helpers.sh
+  - .config/static_tests/pre-entrypoint-helpers.sh
+  repository_tree:
+    status: captured
+    sha: a3624b4344096e155bdcdf4f2f9243adeb755511
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the root module for deploying an Amazon SageMaker Unified Studio domain using Terraform. It handles
+    the core infrastructure that every deployment needs.
+  why_used: This is the root module for deploying an Amazon SageMaker Unified Studio domain using Terraform. It
+    handles the core infrastructure that every deployment needs.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - Go
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .config/functional_tests/post-entrypoint-helpers.sh,
+    .config/functional_tests/pre-entrypoint-helpers.sh, .config/static_tests/post-entrypoint-helpers.sh, .config/static_tests/pre-entrypoint-helpers.sh'
+  setup_and_usage:
+  - 'Quick Start: source = "path/to/this/module"'
+  - 'Quick Start: domain_name = "my-unified-studio-domain"'
+  - 'Quick Start: vpc_id = "vpc-0abc123def456"'
+  - 'Quick Start: subnet_ids = ["subnet-0aaa111", "subnet-0bbb222"]'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-sagemaker-unified-studio/blob/main/README.md
+  path: README.md
+  blob_sha: 49069cf953f419b3384d40f9a4171c32f6b67566
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: 04e14064821e0cbef1480516871be52f7b9e33a2
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 65b750142539770f9ed874376849368441677f7e
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: ad471dda7e9493db096bd42dcbdd31fc3a9161de
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 132452
+    Shell: 10442
+    Go: 6942
+    Dockerfile: 1976
+- type: Git tree
+  status: captured
+  sha: a3624b4344096e155bdcdf4f2f9243adeb755511
+  truncated: false
+- type: source_file
+  path: .config/functional_tests/post-entrypoint-helpers.sh
+  blob_sha: 9ed42cda12113736d813154c03be510d418806cf
+  retrieved: true
+- type: source_file
+  path: .config/functional_tests/pre-entrypoint-helpers.sh
+  blob_sha: a1bc78c43e9e5cd6193bb42ca938e6ceba6eae40
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/post-entrypoint-helpers.sh
+  blob_sha: 25fbae1aa44f0e84ef79b958b3e5a8f9dd55800b
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/pre-entrypoint-helpers.sh
+  blob_sha: d24d7a6d08f7a444e1488c8e26a60f6356a7d3cc
+  retrieved: true

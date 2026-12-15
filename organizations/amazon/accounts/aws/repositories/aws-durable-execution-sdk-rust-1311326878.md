@@ -6,8 +6,8 @@
 - Repository: [aws/aws-durable-execution-sdk-rust](https://github.com/aws/aws-durable-execution-sdk-rust)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-durable-execution-sdk-rust/blob/main/README.md)
-- README blob SHA: 747d04df855632af4a5a2dc61009f214a387c2a2
-- README bytes captured: 107048
+- README blob SHA: 69f656f4bcba20bfdf85f7c6e174e8caf370ec49
+- README bytes captured: 107650
 - README truncated at capture limit: False
 - Repository ID: 1311326878
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:15:55+00:00
+- Captured: 2026-12-15T06:05:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,9 +76,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 7,265,256 |
-| Shell | 41,960 |
-| Makefile | 6,147 |
+| Rust | 7,525,475 |
+| Shell | 43,766 |
+| Makefile | 6,313 |
 | Python | 2,327 |
 
 ## Build and dependency manifest paths
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Makefile (capture: captured)
 - conformance/Cargo.toml (capture: captured) — dependency clues: aws-config, aws-durable-execution-sdk, aws-sdk-dynamodb, serde_json
 - examples/Cargo.toml (capture: captured)
-- telemetry-exporter/Cargo.toml (capture: captured) — dependency clues: aws-config, aws-durable-execution-sdk, aws-sdk-cloudwatchlogs, aws-sdk-dynamodb, aws-sdk-firehose, aws-sdk-s3, aws-sdk-sqs, aws-smithy-mocks, aws-smithy-types, serde, serde_json, sha2, test-tracing, tokio, tracing
+- telemetry-exporter/Cargo.toml (capture: captured) — dependency clues: aws-config, aws-credential-types, aws-durable-execution-sdk, aws-sdk-cloudwatchlogs, aws-sdk-dynamodb, aws-sdk-eventbridge, aws-sdk-firehose, aws-sdk-rdsdata, aws-sdk-redshiftdata, aws-sdk-s3, aws-sdk-sqs, aws-sigv4, aws-smithy-http-client, aws-smithy-mocks, aws-smithy-runtime-api, aws-smithy-types, serde, serde_json, sha2, test-tracing
 - conformance/conformance_ext/pyproject.toml (capture: captured) — dependency clues: aws-durable-execution-conformance-tests
 
 - Manifest scan truncated by GitHub: False
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 19
-- Forks at capture: 3
-- Last updated: 2026-12-02T17:46:20Z
-- Last pushed: 2026-12-04T23:22:11Z
+- Stars at capture: 18
+- Forks at capture: 5
+- Last updated: 2026-12-12T00:00:17Z
+- Last pushed: 2026-12-13T14:24:04Z
 - Topics: aws-lambda, durable-execution, durable-functions, rust, rust-library
 
 ## Required manual review

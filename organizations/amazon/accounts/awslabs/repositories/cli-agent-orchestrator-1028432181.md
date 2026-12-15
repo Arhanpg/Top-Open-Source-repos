@@ -6,8 +6,8 @@
 - Repository: [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/cli-agent-orchestrator/blob/main/README.md)
-- README blob SHA: a46ad789e54eb02a595d25f23050f175e8deee6f
-- README bytes captured: 9360
+- README blob SHA: abe922db5914ec3c007ce3680eaa8c7c12cf61df
+- README bytes captured: 9197
 - README truncated at capture limit: False
 - Repository ID: 1028432181
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:03:23+00:00
+- Captured: 2026-12-15T06:40:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -38,6 +38,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - First supervisor launch
 - Where to go next
 - Operate CAO
+- Examples
 - Configure and integrate
 - Contribute
 - Contributing
@@ -65,26 +66,26 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 25,699,836 |
-| TypeScript | 1,718,699 |
-| Rust | 1,337,833 |
-| JavaScript | 112,366 |
-| HTML | 102,975 |
-| CSS | 58,813 |
+| Python | 27,262,137 |
+| TypeScript | 2,216,470 |
+| Rust | 1,339,992 |
+| JavaScript | 114,973 |
+| HTML | 103,155 |
+| CSS | 59,309 |
 | Shell | 53,964 |
 | Jinja | 24,109 |
-| Makefile | 5,151 |
+| Makefile | 5,163 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Makefile (capture: captured)
-- pyproject.toml (capture: captured) — dependency clues: ag-ui-protocol, anyio, apscheduler, click, cryptography, dnspython, fastapi, fastmcp, jinja2, jsonschema, libtmux, markdown-it-py, mcp, opentelemetry-api, opentelemetry-exporter-otlp-proto-grpc, opentelemetry-sdk, psutil, pydantic, pyjwt, pyte
+- pyproject.toml (capture: captured) — dependency clues: ag-ui-protocol, anyio, apscheduler, click, cryptography, dnspython, fastapi, fastmcp, jinja2, jsonschema, libtmux, markdown-it-py, mcp, opentelemetry-api, opentelemetry-exporter-otlp-proto-grpc, opentelemetry-exporter-otlp-proto-http, opentelemetry-sdk, psutil, pydantic, pyjwt
 - cao_mcp_apps/package.json (capture: captured) — dependency clues: @dieub/braces-depth-guard, @playwright/test, @testing-library/dom, @testing-library/react, @types/node, @types/react, @types/react-dom, @vitejs/plugin-react, @vitest/coverage-v8, braces, cao-picomatch-guard, fast-check, graphology, graphology-layout, happy-dom, husky, lint-staged, patch-package, picomatch, prettier
 - docusaurus/package.json (capture: captured) — dependency clues: @dieub/braces-depth-guard, @docusaurus/core, @docusaurus/faster, @docusaurus/module-type-aliases, @docusaurus/preset-classic, @docusaurus/tsconfig, @docusaurus/types, @mdx-js/react, @types/react, braces, cao-picomatch-guard, clsx, patch-package, picomatch, prism-react-renderer, react, react-dom, typescript
 - tui/Cargo.toml (capture: captured) — dependency clues: anyhow, crossterm, filedescriptor, minreq, nix, portable-pty, ratatui, serde, serde_json, thiserror, vte
-- web/package.json (capture: captured) — dependency clues: @dieub/braces-depth-guard, @tailwindcss/postcss, @testing-library/jest-dom, @testing-library/react, @types/react, @types/react-dom, @vitejs/plugin-react, @xterm/addon-fit, @xterm/xterm, braces, cao-picomatch-guard, graphology, graphology-layout, jsdom, lucide-react, patch-package, picomatch, postcss, react, react-dom
+- web/package.json (capture: captured) — dependency clues: @dieub/braces-depth-guard, @playwright/test, @tailwindcss/postcss, @testing-library/jest-dom, @testing-library/react, @types/react, @types/react-dom, @vitejs/plugin-react, @xterm/addon-fit, @xterm/xterm, braces, cao-picomatch-guard, graphology, graphology-layout, jsdom, lucide-react, patch-package, picomatch, postcss, react
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -95,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1894
-- Forks at capture: 373
-- Last updated: 2026-12-06T07:42:50Z
-- Last pushed: 2026-12-06T02:49:43Z
+- Stars at capture: 1956
+- Forks at capture: 381
+- Last updated: 2026-12-13T08:50:58Z
+- Last pushed: 2026-12-13T12:04:14Z
 - Topics: agent-orchestration, ai-agents, ai-coding-assistant, antigravity, claude-code, codex, copilot-cli, cursor-cli, developer-tools, hermes, kimi-cli, kiro, mcp, model-context-protocol, multi-agent-systems, opencode, orchestration, python, tmux
 
 ## Required manual review

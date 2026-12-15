@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T22:40:48+00:00
+- Captured: 2026-12-15T08:46:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -99,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 0
 - Last updated: 2026-07-21T20:36:46Z
-- Last pushed: 2026-12-04T06:00:45Z
+- Last pushed: 2026-12-09T14:27:18Z
 - Topics: aws, blockchain, capital-markets, chainlink, cre, defi, digital-assets, finance, fintech, price-feeds, proof-of-reserve, smart-contracts, stablecoin, tokenization, web3
 
 ## Required manual review

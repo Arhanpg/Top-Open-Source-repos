@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T22:25:27+00:00
+- Captured: 2026-12-15T07:26:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,9 +66,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 141,365 |
-| JavaScript | 5,268 |
+| TypeScript | 158,583 |
 | Shell | 4,773 |
+| JavaScript | 2,526 |
 
 ## Build and dependency manifest paths
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1387
-- Forks at capture: 183
-- Last updated: 2026-11-23T15:23:32Z
-- Last pushed: 2026-09-28T21:05:47Z
+- Stars at capture: 1385
+- Forks at capture: 185
+- Last updated: 2026-12-11T19:16:05Z
+- Last pushed: 2026-12-10T21:58:15Z
 - Topics: cloud-functions, functions-as-a-service, google-cloud, nodejs
 
 ## Required manual review

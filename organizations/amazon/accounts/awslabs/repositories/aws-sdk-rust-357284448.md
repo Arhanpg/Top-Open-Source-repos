@@ -6,7 +6,7 @@
 - Repository: [awslabs/aws-sdk-rust](https://github.com/awslabs/aws-sdk-rust)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/aws-sdk-rust/blob/main/README.md)
-- README blob SHA: 3b5b6cb96a29c1c939cb6a06f05d1537df2a7003
+- README blob SHA: 537eac17b95dfeec8b93ccf0b137176703f63755
 - README bytes captured: 5541
 - README truncated at capture limit: False
 - Repository ID: 357284448
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:39:49+00:00
+- Captured: 2026-12-15T06:18:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,9 +70,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 2,170,996,498 |
+| Rust | 2,418,013,343 |
+| Shell | 18,401 |
 | Python | 16,612 |
-| Shell | 10,667 |
 | TypeScript | 4,959 |
 | JavaScript | 274 |
 
@@ -81,11 +81,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Cargo.toml (capture: captured)
-- sdk/abusesignal/Cargo.toml (capture: captured) — dependency clues: arc-swap, aws-config, aws-credential-types, aws-runtime, aws-smithy-async, aws-smithy-http, aws-smithy-json, aws-smithy-observability, aws-smithy-runtime, aws-smithy-runtime-api, aws-smithy-schema, aws-smithy-types, aws-types, bytes, fastrand, http-1x, proptest, regex-lite, tokio, tracing
+- sdk/abusesignal/Cargo.toml (capture: captured) — dependency clues: arc-swap, aws-config, aws-credential-types, aws-runtime, aws-smithy-async, aws-smithy-http, aws-smithy-json, aws-smithy-observability, aws-smithy-runtime, aws-smithy-runtime-api, aws-smithy-schema, aws-smithy-types, aws-types, fastrand, http-1x, proptest, regex-lite, tokio, tracing
 - sdk/accessanalyzer/Cargo.toml (capture: captured) — dependency clues: arc-swap, aws-config, aws-credential-types, aws-runtime, aws-smithy-async, aws-smithy-http, aws-smithy-json, aws-smithy-observability, aws-smithy-runtime, aws-smithy-runtime-api, aws-smithy-schema, aws-smithy-types, aws-types, fastrand, http-1x, proptest, regex-lite, tokio, tracing
 - sdk/account/Cargo.toml (capture: captured) — dependency clues: arc-swap, aws-config, aws-credential-types, aws-runtime, aws-smithy-async, aws-smithy-http, aws-smithy-json, aws-smithy-observability, aws-smithy-runtime, aws-smithy-runtime-api, aws-smithy-schema, aws-smithy-types, aws-types, fastrand, http-1x, proptest, regex-lite, tokio, tracing
-- sdk/accountaccess/Cargo.toml (capture: captured) — dependency clues: arc-swap, aws-config, aws-credential-types, aws-runtime, aws-smithy-async, aws-smithy-http, aws-smithy-json, aws-smithy-observability, aws-smithy-runtime, aws-smithy-runtime-api, aws-smithy-schema, aws-smithy-types, aws-types, bytes, fastrand, http-1x, proptest, regex-lite, tokio, tracing
-- sdk/accountaccessruntime/Cargo.toml (capture: captured) — dependency clues: arc-swap, aws-config, aws-credential-types, aws-runtime, aws-smithy-async, aws-smithy-http, aws-smithy-json, aws-smithy-observability, aws-smithy-runtime, aws-smithy-runtime-api, aws-smithy-schema, aws-smithy-types, aws-types, bytes, fastrand, http-1x, proptest, regex-lite, tokio, tracing
+- sdk/accountaccess/Cargo.toml (capture: captured) — dependency clues: arc-swap, aws-config, aws-credential-types, aws-runtime, aws-smithy-async, aws-smithy-http, aws-smithy-json, aws-smithy-observability, aws-smithy-runtime, aws-smithy-runtime-api, aws-smithy-schema, aws-smithy-types, aws-types, fastrand, http-1x, proptest, regex-lite, tokio, tracing
+- sdk/accountaccessruntime/Cargo.toml (capture: captured) — dependency clues: arc-swap, aws-config, aws-credential-types, aws-runtime, aws-smithy-async, aws-smithy-http, aws-smithy-json, aws-smithy-observability, aws-smithy-runtime, aws-smithy-runtime-api, aws-smithy-schema, aws-smithy-types, aws-types, fastrand, http-1x, proptest, regex-lite, tokio, tracing
 
 - Manifest scan truncated by GitHub: True
 - Manifest capture state: captured
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3356
-- Forks at capture: 301
-- Last updated: 2026-12-01T08:00:34Z
-- Last pushed: 2026-12-04T19:56:00Z
+- Stars at capture: 3358
+- Forks at capture: 299
+- Last updated: 2026-12-08T19:39:32Z
+- Last pushed: 2026-12-11T20:29:39Z
 - Topics: aws, rust
 
 ## Required manual review

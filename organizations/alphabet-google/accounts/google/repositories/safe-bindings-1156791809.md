@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:12:35+00:00
+- Captured: 2026-12-15T07:02:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,10 +49,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 902,367 |
-| C++ | 748,443 |
-| CMake | 24,803 |
-| C | 21,214 |
+| Rust | 1,023,993 |
+| C++ | 1,001,363 |
+| CMake | 27,050 |
+| C | 21,941 |
 | Shell | 20,682 |
 
 ## Build and dependency manifest paths
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 32
-- Forks at capture: 9
-- Last updated: 2026-11-28T20:30:57Z
-- Last pushed: 2026-12-05T02:09:31Z
+- Stars at capture: 34
+- Forks at capture: 10
+- Last updated: 2026-12-13T12:30:28Z
+- Last pushed: 2026-12-13T13:57:08Z
 - Topics: Not supplied
 
 ## Required manual review

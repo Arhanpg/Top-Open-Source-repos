@@ -6,8 +6,8 @@
 - Repository: [aws/aws-sdk-ruby](https://github.com/aws/aws-sdk-ruby)
 - Default branch: version-3
 - README: [Open upstream README](https://github.com/aws/aws-sdk-ruby/blob/version-3/README.md)
-- README blob SHA: 2e43018f9fa1c6f8e2e710506314ec9fd0e0dca7
-- README bytes captured: 87553
+- README blob SHA: 355ad5f81a5ca08561082e3af10fedbc476261b5
+- README bytes captured: 87392
 - README truncated at capture limit: False
 - Repository ID: 2050163
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:11:10+00:00
+- Captured: 2026-12-15T08:02:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,8 +79,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Ruby | 286,063,051 |
-| Gherkin | 267,980 |
+| Ruby | 286,371,640 |
+| Gherkin | 268,663 |
 | Mustache | 60,651 |
 | JavaScript | 17,197 |
 | HTML | 3,012 |
@@ -105,9 +105,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 3651
-- Forks at capture: 1234
-- Last updated: 2026-12-02T15:29:42Z
-- Last pushed: 2026-12-04T20:18:34Z
+- Forks at capture: 1231
+- Last updated: 2026-12-12T17:13:18Z
+- Last pushed: 2026-12-10T22:41:33Z
 - Topics: aws, aws-sdk, cloud, ruby
 
 ## Required manual review

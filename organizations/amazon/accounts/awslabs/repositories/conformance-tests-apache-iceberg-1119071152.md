@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:09:22+00:00
+- Captured: 2026-12-15T06:50:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 4
+- Stars at capture: 5
 - Forks at capture: 0
-- Last updated: 2026-12-01T19:51:27Z
-- Last pushed: 2026-12-01T15:24:53Z
+- Last updated: 2026-12-06T19:55:16Z
+- Last pushed: 2026-12-08T14:56:30Z
 - Topics: apache-iceberg, compaction, open-table-format, testing
 
 ## Required manual review

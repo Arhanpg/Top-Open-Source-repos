@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T03:46:29+00:00
+- Captured: 2026-12-15T05:31:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,10 +72,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - samples/agent-team-on-kiro-crew/app/ui/package.json (capture: captured) — dependency clues: @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/react, @types/react-dom, @vitejs/plugin-react, jsdom, react, react-dom, typescript, vite, vitest
 - samples/embedded-development/in-vehicle-dev-server/reference-project/CMakeLists.txt (capture: captured)
+- samples/embedded-development/robot-twin-and-flash-gate/reference-project/CMakeLists.txt (capture: captured)
 - samples/agent-team-on-kiro-crew/app/demo/target-template/package.json (capture: captured)
 - samples/agent-team-on-kiro-crew/app/starters/mall/package.json (capture: captured)
 - samples/agent-team-on-kiro-crew/app/starters/web/package.json (capture: captured)
-- samples/embedded-development/in-vehicle-dev-server/app/ui/package.json (capture: captured) — dependency clues: @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/react, @types/react-dom, @vitejs/plugin-react, jsdom, react, react-dom, typescript, vite, vitest
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 3
 - Last updated: 2026-11-12T12:28:45Z
-- Last pushed: 2026-12-05T02:00:10Z
+- Last pushed: 2026-12-11T02:48:47Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:42:57+00:00
+- Captured: 2026-12-15T08:23:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,8 +55,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 10,287,424 |
-| Python | 556,035 |
+| Jupyter Notebook | 20,356,321 |
+| Python | 779,176 |
 | HTML | 49,781 |
 
 ## Build and dependency manifest paths
@@ -74,10 +74,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 427
-- Forks at capture: 126
-- Last updated: 2026-12-03T05:45:45Z
-- Last pushed: 2026-12-01T23:30:23Z
+- Stars at capture: 430
+- Forks at capture: 127
+- Last updated: 2026-12-13T07:51:31Z
+- Last pushed: 2026-12-12T17:31:23Z
 - Topics: ai, ai-for-quantum, cuda-q, hpc, hybrid-quantum-classical, nvidia, parallel-programming, quantum-chemistry, quantum-computing, quantum-education, quantum-error-correction
 
 ## Required manual review

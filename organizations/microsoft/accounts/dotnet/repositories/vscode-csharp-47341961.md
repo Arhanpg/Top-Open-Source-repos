@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:53:57+00:00
+- Captured: 2026-12-15T07:03:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,7 +59,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,443,874 |
+| TypeScript | 1,452,766 |
 | PowerShell | 13,449 |
 | C# | 10,629 |
 | HTML | 8,128 |
@@ -88,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3082
-- Forks at capture: 743
-- Last updated: 2026-12-04T21:19:23Z
-- Last pushed: 2026-12-04T19:50:48Z
+- Stars at capture: 3084
+- Forks at capture: 745
+- Last updated: 2026-12-13T01:54:19Z
+- Last pushed: 2026-12-11T18:05:34Z
 - Topics: c-sharp, csharp, dotnet, omnisharp, vscode
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T07:12:29+00:00
+- Generated: 2026-12-15T09:35:15+00:00
 
 ## Project purpose
 
@@ -62,7 +62,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Hos
 - Manifests: none
 - Sampled source files: HostApp/HostApp/CompositeParentView.swift, HostApp/HostApp/HostAppApp.swift, HostApp/HostApp/Views/AMLMapCompositeView_View.swift, HostApp/HostApp/Views/AMLMapView_View.swift
 - Git tree state: captured
-- Evidence fingerprint: a3e5e18bda3e4dd7abad7e656f5783cbfa9f4bdf709452421c5cf167946b6463
+- Evidence fingerprint: 88e51dad35934c1bc7068f45d607a7ff7148e72234cf7613ec8c36da5fd1412f
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Repository: [aws/aws-sdk-pandas](https://github.com/aws/aws-sdk-pandas)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-sdk-pandas/blob/main/README.md)
-- README blob SHA: d41361c01b698f95ec5728ed94531ad10567f465
+- README blob SHA: 0061e15cfb0a36625dfbbce0a736df34366b000e
 - README bytes captured: 14725
 - README truncated at capture limit: False
 - Repository ID: 172615836
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:03:10+00:00
+- Captured: 2026-12-15T07:56:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,7 +59,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,623,203 |
+| Python | 2,694,690 |
 | Jupyter Notebook | 695,585 |
 | Shell | 11,087 |
 | Dockerfile | 2,172 |
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 4125
-- Forks at capture: 763
-- Last updated: 2026-12-05T02:55:40Z
-- Last pushed: 2026-12-05T18:11:56Z
+- Stars at capture: 4124
+- Forks at capture: 769
+- Last updated: 2026-12-13T09:40:03Z
+- Last pushed: 2026-12-13T14:24:38Z
 - Topics: amazon-athena, amazon-sagemaker-notebook, apache-arrow, apache-parquet, athena, aws, aws-glue, aws-lambda, data-engineering, data-science, emr, etl, glue-catalog, lambda, modin, mysql, pandas, python, ray, redshift
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:58:10+00:00
+- Captured: 2026-12-15T08:41:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,9 +50,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 2,580,799 |
+| Rust | 2,836,318 |
 | Shell | 43,614 |
 | Swift | 12,084 |
+| HTML | 10,857 |
 | Handlebars | 250 |
 
 ## Build and dependency manifest paths
@@ -61,7 +62,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - Cargo.toml (capture: captured)
 - crates/credsd-client/Cargo.toml (capture: captured) — dependency clues: chrono, credsd-core, proptest, serde, serde_json, tempfile, thiserror, tokio, zeroize
-- crates/credsd-core/Cargo.toml (capture: captured) — dependency clues: async-trait, aws-lc-rs, aws-sdk-sso, aws-sdk-ssooidc, aws-sdk-sts, base64, chrono, mockito, open, proptest, reqwest, rolesanywhere-core, rpassword, serde, serde_json, tempfile, thiserror, tokio, toml, toml_edit
+- crates/credsd-core/Cargo.toml (capture: captured) — dependency clues: async-trait, aws-lc-rs, aws-sdk-sso, aws-sdk-ssooidc, aws-sdk-sts, aws-smithy-types, base64, chrono, mockito, open, proptest, reqwest, rolesanywhere-core, rpassword, serde, serde_json, tempfile, thiserror, tokio, toml
 - crates/credsd-daemon/Cargo.toml (capture: captured) — dependency clues: async-trait, base64, chrono, clap, credsd-core, mockito, proptest, serde, serde_json, tempfile, tokio, tracing, tracing-subscriber, zeroize
 - crates/credsd/Cargo.toml (capture: captured) — dependency clues: base64, chrono, clap, credsd-client, credsd-core, open, proptest, reqwest, rolesanywhere-core, serde, serde_json, tempfile, tokio
 - vendor/rolesanywhere/crates/core/Cargo.toml (capture: captured) — dependency clues: aws-lc-rs, base64, chrono, der, hex, num-bigint, pem, percent-encoding, pkcs8, proptest, reqwest, serde, serde_json, x509-cert, zeroize
@@ -75,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 141
-- Forks at capture: 3
-- Last updated: 2026-12-06T08:55:01Z
-- Last pushed: 2026-12-01T11:39:13Z
+- Stars at capture: 178
+- Forks at capture: 4
+- Last updated: 2026-12-13T00:31:43Z
+- Last pushed: 2026-12-08T11:10:26Z
 - Topics: aws, credentials, rust
 
 ## Required manual review

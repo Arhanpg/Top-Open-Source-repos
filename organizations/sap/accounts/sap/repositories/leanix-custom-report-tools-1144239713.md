@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:08:23+00:00
+- Captured: 2026-12-15T06:34:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 143,948 |
+| TypeScript | 143,387 |
 | JavaScript | 5,214 |
 | HTML | 296 |
 | CSS | 279 |
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2
+- Stars at capture: 3
 - Forks at capture: 1
-- Last updated: 2026-11-10T10:10:28Z
-- Last pushed: 2026-12-03T11:03:20Z
+- Last updated: 2026-12-12T12:54:43Z
+- Last pushed: 2026-12-12T11:45:55Z
 - Topics: leanix
 
 ## Required manual review

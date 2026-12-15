@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:23:17+00:00
+- Generated: 2026-12-15T09:42:04+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/apple/foundationdb/blob/main/README.md
-- README SHA: 76d31712c522e37f466b83198dab4bb3cbf6f180
+- README SHA: ce0c95bb85cc014abeb08013c1bdd474bbcb9426
 - Manifests: CMakeLists.txt, bindings/CMakeLists.txt, contrib/CMakeLists.txt, documentation/CMakeLists.txt, fdbbackup/CMakeLists.txt, fdbcli/CMakeLists.txt
 - Sampled source files: bindings/go/src/internal/gen_errors/main.go, packaging/docker/samples/golang/app/main.go, packaging/docker/samples/python/app/server.py, contrib/replay/main.go
 - Git tree state: captured
-- Evidence fingerprint: 74f86fbd0b57bfa41fb872ce009f0295509bf21fc7da8c765f84abbe5529ca15
+- Evidence fingerprint: 328656b53cc5b0395a06f8ebef38537fba7e5adce0eb01977f6e04f384e922cd
 
 ## Unverified / unknown
 

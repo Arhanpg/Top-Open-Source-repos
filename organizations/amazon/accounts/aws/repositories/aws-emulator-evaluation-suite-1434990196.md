@@ -6,8 +6,8 @@
 - Repository: [aws/aws-emulator-evaluation-suite](https://github.com/aws/aws-emulator-evaluation-suite)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-emulator-evaluation-suite/blob/main/README.md)
-- README blob SHA: a9b5946799c5741c93a101fa5e3822c3d4c79f95
-- README bytes captured: 6662
+- README blob SHA: b5f32eb3be95c1575b231d554ae80f8e1e8cff71
+- README bytes captured: 6747
 - README truncated at capture limit: False
 - Repository ID: 1434990196
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:30:20+00:00
+- Captured: 2026-12-15T06:15:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,7 +54,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 309,015,323 |
+| Python | 325,995,755 |
 | JavaScript | 27,336 |
 | Shell | 4,827 |
 | Dockerfile | 1,381 |
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC0-1.0
-- Stars at capture: 72
+- Stars at capture: 74
 - Forks at capture: 11
-- Last updated: 2026-12-04T20:27:01Z
-- Last pushed: 2026-11-30T08:52:18Z
+- Last updated: 2026-12-11T15:12:05Z
+- Last pushed: 2026-12-09T10:52:48Z
 - Topics: Not supplied
 
 ## Required manual review

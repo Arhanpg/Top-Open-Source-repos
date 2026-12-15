@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/cymbal-air-toolbox-demo](https://github.com/GoogleCloudPlatform/cymbal-air-toolbox-demo)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/cymbal-air-toolbox-demo/blob/main/README.md)
-- README blob SHA: 1b937eb3ba39017fdfca7934cfc29936bd41b9a7
-- README bytes captured: 8195
+- README blob SHA: 1b49fcff2ec73b57320beab89ace788a84e70dc4
+- README bytes captured: 8574
 - README truncated at capture limit: False
 - Repository ID: 683109534
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:10:20+00:00
+- Captured: 2026-12-15T06:46:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 62,431 |
+| Python | 65,614 |
 | JavaScript | 13,964 |
 | CSS | 8,971 |
 | HTML | 5,112 |
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - Dockerfile (capture: captured)
 - pyproject.toml (capture: captured)
-- requirements.txt (capture: captured) — dependency clues: fastapi, google-auth, google-cloud-aiplatform, itsdangerous, jinja2, langchain, langchain-core, langchain-google-vertexai, langgraph, markdown, pandas, pandas-stubs, pydantic, python-multipart, pytz, toolbox-langchain, types-Markdown, types-pytz, uvicorn
+- requirements.txt (capture: captured) — dependency clues: fastapi, google-auth, google-cloud-aiplatform, google-genai, itsdangerous, jinja2, langchain, langchain-core, langchain-google-vertexai, langgraph, markdown, pandas, pandas-stubs, pydantic, python-multipart, pytz, toolbox-langchain, types-Markdown, types-pytz, uvicorn
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -90,9 +90,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 351
-- Forks at capture: 125
+- Forks at capture: 124
 - Last updated: 2026-11-28T06:22:52Z
-- Last pushed: 2026-11-27T11:58:58Z
+- Last pushed: 2026-12-12T00:16:19Z
 - Topics: agent, agents, ai, alloydb, bigquery, databases, genai, google-cloud-ai, langgraph, llm, mcp, mcp-tools, postgresql, pythonai, rag, spanner, toolbox, vertex-ai
 
 ## Required manual review

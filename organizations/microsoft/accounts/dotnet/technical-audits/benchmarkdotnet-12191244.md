@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T14:49:25+00:00
+- Generated: 2026-12-15T09:25:55+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: tests/BenchmarkDotNet.IntegrationTests.WasmBenchmarks/package.json, tests/BenchmarkDotNet.IntegrationTests.WasmBenchmarks/node_modules/ws/package.json
 - Sampled source files: src/BenchmarkDotNet.Analyzers/AnalyzerHelper.cs, src/BenchmarkDotNet.Analyzers/AsyncTypeShapes.cs, src/BenchmarkDotNet.Analyzers/Attributes/ArgumentsAttributeAnalyzer.cs, src/BenchmarkDotNet.Analyzers/Attributes/BenchmarkCancellationAttributeAnalyzer.cs
 - Git tree state: captured
-- Evidence fingerprint: fd8ea79cf15c33ed40567486ed4046b2c1a0b7f99a021a70ffa03a8b7a84b6d6
+- Evidence fingerprint: e4d49e2e1a0988e97a7a011c6f922a0f137cc919512ff8344a919f79a2936743
 
 ## Unverified / unknown
 

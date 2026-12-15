@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-aws-genai-ops-demos](https://github.com/aws-samples/sample-aws-genai-ops-demos)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-aws-genai-ops-demos/blob/main/README.md)
-- README blob SHA: ffbc86bf66fdcaccbf797196f6688cc21c4e9be9
-- README bytes captured: 13250
+- README blob SHA: fd61e405cbe685749d103feece5af52e4f62f5dc
+- README bytes captured: 13607
 - README truncated at capture limit: False
 - Repository ID: 1113892355
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T06:40:48+00:00
+- Captured: 2026-12-15T07:20:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,16 +69,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,336,880 |
-| TypeScript | 2,163,358 |
-| PowerShell | 478,742 |
-| Shell | 474,702 |
+| Python | 3,355,029 |
+| TypeScript | 2,173,960 |
+| PowerShell | 484,348 |
+| Shell | 480,145 |
 | HTML | 154,598 |
 | Java | 85,818 |
 | HCL | 80,087 |
 | CSS | 70,717 |
 | JavaScript | 16,354 |
-| Dockerfile | 12,108 |
+| Dockerfile | 12,444 |
 | C# | 6,457 |
 
 ## Build and dependency manifest paths
@@ -102,9 +102,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 68
-- Forks at capture: 33
+- Forks at capture: 34
 - Last updated: 2026-11-11T14:58:33Z
-- Last pushed: 2026-11-30T15:08:32Z
+- Last pushed: 2026-12-09T16:16:56Z
 - Topics: agentcore, amazon-bedrock, aws, cloudops-automation, cloudops-engineer, devops-agent, durable-functions, genai-usecase
 
 ## Required manual review

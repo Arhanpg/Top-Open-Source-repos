@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T08:52:58+00:00
+- Generated: 2026-12-15T09:23:23+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: par
 - Manifests: requirements.txt, setup.py, parakeet/requirements.txt
 - Sampled source files: parakeet/src/__init__.py, parakeet/src/assistant.py, parakeet/src/generate_ranked_preds.py, parakeet/src/prompts.py
 - Git tree state: captured
-- Evidence fingerprint: 450f9c78a2a9785c92139e2744d3881c707784306dca0cecd1dbf03e08005b3f
+- Evidence fingerprint: a0fd8adfa20938446b015977eddb58495996744fb6d97a3b6dfd06f4040852ae
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:08:48+00:00
+- Generated: 2026-12-15T09:33:16+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/SAP-cloud-infrastructure/metal-onboarding-operator/blob/main/README.md
-- README SHA: 9b05ea30fe1af40eaaa132374010b5e8dbb6a1e6
+- README SHA: f586be7cbc24f94175542394a9a118595126e939
 - Manifests: Dockerfile, go.mod, Makefile, dev/fake-redfish/Dockerfile
 - Sampled source files: cmd/main.go, dev/fake-redfish/main.go, .devcontainer/post-install.sh, api/v1alpha1/groupversion_info.go
 - Git tree state: captured
-- Evidence fingerprint: 2a7957042357a5431582a75a63185ee8279711c054c7bfb1f140294c5dcbd957
+- Evidence fingerprint: 0bc964cd8e0537e33357a32df8911ebb1ecfa053f8261ec03811b505a0d60460
 
 ## Unverified / unknown
 

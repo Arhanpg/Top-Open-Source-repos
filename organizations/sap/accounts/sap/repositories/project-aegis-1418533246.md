@@ -6,8 +6,8 @@
 - Repository: [SAP/project-aegis](https://github.com/SAP/project-aegis)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/project-aegis/blob/main/README.md)
-- README blob SHA: 2ecc66f8955c237ed7f6706b2c94c2ca5cc077b8
-- README bytes captured: 10157
+- README blob SHA: 4f82a629b06b619e43c3512afd57393e55aab6f2
+- README bytes captured: 10563
 - README truncated at capture limit: False
 - Repository ID: 1418533246
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:34:22+00:00
+- Captured: 2026-12-15T07:03:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,14 +68,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 610,473 |
+| Python | 1,021,442 |
 | Shell | 953 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: a2a-sdk, defusedxml, jsonschema, mike, mkdocs-material, mkdocstrings, nh3, opentelemetry-api, opentelemetry-sdk, pre-commit, pyright, pytest, pytest-asyncio, pytest-cov, ruff
+- pyproject.toml (capture: captured) — dependency clues: a2a-sdk, defusedxml, httpx, jsonschema, mike, mkdocs-material, mkdocstrings, nh3, opentelemetry-api, opentelemetry-sdk, pre-commit, pyright, pytest, pytest-asyncio, pytest-cov, referencing, ruff, sap-ai-sdk-gen
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 11
 - Forks at capture: 2
 - Last updated: 2026-12-04T14:32:35Z
-- Last pushed: 2026-12-03T10:00:08Z
+- Last pushed: 2026-12-12T16:23:49Z
 - Topics: a2a, agents, ai, ai-safety, ai-security, guardrails, input-sanitization, llm, pii, prompt-injection, python
 
 ## Required manual review

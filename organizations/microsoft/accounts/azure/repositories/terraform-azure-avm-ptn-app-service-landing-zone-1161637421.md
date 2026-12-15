@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azure-avm-ptn-app-service-landing-zone](https://github.com/Azure/terraform-azure-avm-ptn-app-service-landing-zone)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azure-avm-ptn-app-service-landing-zone/blob/main/README.md)
-- README blob SHA: b5f2c080a54ef8faa36b1f4036d1ad5af26251c0
-- README bytes captured: 219294
+- README blob SHA: b6ea0f2769fda1be85cc0d1313984b7bfa9016f8
+- README bytes captured: 219295
 - README truncated at capture limit: False
 - Repository ID: 1161637421
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:53:33+00:00
+- Captured: 2026-12-15T06:49:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,7 +88,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 309,745 |
+| HCL | 310,098 |
 | PowerShell | 8,525 |
 
 ## Build and dependency manifest paths
@@ -109,7 +109,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 5
 - Last updated: 2026-11-09T13:15:48Z
-- Last pushed: 2026-12-05T00:22:10Z
+- Last pushed: 2026-12-10T15:07:29Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

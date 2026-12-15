@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T17:05:04+00:00
+- Captured: 2026-12-15T07:59:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,9 +60,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,995,272 |
+| TypeScript | 1,995,289 |
 | C++ | 102,454 |
-| JavaScript | 57,965 |
+| JavaScript | 83,550 |
 | HTML | 37,024 |
 | C | 336 |
 | Batchfile | 64 |
@@ -74,7 +74,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Extension/package.json (capture: skipped_size_limit)
 - ExtensionPack/package.json (capture: captured) — dependency clues: @vscode/vsce
 - Themes/package.json (capture: captured) — dependency clues: @vscode/vsce
-- .github/actions/package.json (capture: captured) — dependency clues: @actions/core, @actions/github, @azure/storage-blob, @eslint/js, @octokit/rest, @slack/web-api, @types/chai, @types/mocha, @types/uuid, @types/yargs, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, axios, chai, eslint, husky, mongodb, nock, prettier, ts-node
+- .github/actions/package.json (capture: captured) — dependency clues: @actions/core, @actions/github, @azure/storage-blob, @eslint/js, @octokit/rest, @slack/web-api, @types/chai, @types/mocha, @types/uuid, @types/yargs, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, axios, chai, eslint, husky, nock, prettier, ts-node, typescript
 - Extension/.yarn-bootstrap/package.json (capture: captured) — dependency clues: yarn
 
 - Manifest scan truncated by GitHub: False
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 6192
-- Forks at capture: 1744
-- Last updated: 2026-12-04T22:10:20Z
-- Last pushed: 2026-12-05T07:13:59Z
+- Stars at capture: 6194
+- Forks at capture: 1749
+- Last updated: 2026-12-11T17:50:02Z
+- Last pushed: 2026-12-12T03:23:35Z
 - Topics: microsoft, typescript, vscode-extension
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T17:26:39+00:00
+- Captured: 2026-12-15T08:30:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 54
+- Stars at capture: 53
 - Forks at capture: 35
-- Last updated: 2026-11-24T17:55:37Z
-- Last pushed: 2026-12-03T23:27:41Z
+- Last updated: 2026-12-13T12:26:49Z
+- Last pushed: 2026-12-07T18:17:04Z
 - Topics: flake8, python, visual-studio-code
 
 ## Required manual review

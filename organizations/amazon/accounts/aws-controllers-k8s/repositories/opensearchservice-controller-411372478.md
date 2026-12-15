@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T05:12:28+00:00
+- Captured: 2026-12-15T05:51:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,9 +50,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 60,827 |
-| Go | 57,742 |
+| Go | 59,379 |
 | Go Template | 3,851 |
-| Smarty | 2,207 |
+| Smarty | 2,242 |
 | Makefile | 564 |
 
 ## Build and dependency manifest paths
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 17
 - Last updated: 2026-11-10T22:49:27Z
-- Last pushed: 2026-11-10T21:49:33Z
+- Last pushed: 2026-12-12T05:47:11Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:07:03+00:00
+- Generated: 2026-12-15T09:37:08+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, requirements.txt, setup.py
 - Sampled source files: ppmatSim/main.py, .github/scripts/traffic_metrics.py, benchmark/cinn/benchmark_registered.py, benchmark/cinn/compare_backends.py
 - Git tree state: captured
-- Evidence fingerprint: a52a907ecdd34fad2e73b2f5955b4be9f0f7c790cc629960a32ca7ca1a06138e
+- Evidence fingerprint: 2b2bef6ffd2154f2ac97366c5a058c320fcf83d20555f26c978c0c4136cde585
 
 ## Unverified / unknown
 

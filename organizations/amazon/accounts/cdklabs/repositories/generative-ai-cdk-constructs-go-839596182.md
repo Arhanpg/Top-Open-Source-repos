@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T07:56:27+00:00
+- Captured: 2026-12-15T05:54:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,13 +51,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 4,315,161 |
+| Go | 4,389,385 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- generativeaicdkconstructs/go.mod (capture: captured) — dependency clues: github.com/aws/aws-cdk-go/awscdk/v2, github.com/aws/constructs-go/constructs/v10, github.com/aws/jsii-runtime-go, github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2, github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv6/v2, github.com/cdklabs/cdk-nag-go/cdknag/v2, github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v54
+- generativeaicdkconstructs/go.mod (capture: captured) — dependency clues: github.com/aws/aws-cdk-go/awscdk/v2, github.com/aws/constructs-go/constructs/v10, github.com/aws/jsii-runtime-go, github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2, github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv6/v2, github.com/cdklabs/cdk-nag-go/cdknag/v2, github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v55
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -71,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-09-01T23:58:04Z
-- Last pushed: 2026-09-01T23:57:59Z
+- Last pushed: 2026-12-08T19:59:07Z
 - Topics: aws, cdk, generative-ai, golang
 
 ## Required manual review

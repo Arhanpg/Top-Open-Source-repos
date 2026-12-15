@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-ptn-network-private-link-private-dns-zones](https://github.com/Azure/terraform-azurerm-avm-ptn-network-private-link-private-dns-zones)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-ptn-network-private-link-private-dns-zones/blob/main/README.md)
-- README blob SHA: e9c7a7df4d94aa21745d709841718e3bb8e1f2e9
-- README bytes captured: 41044
+- README blob SHA: 700cf3e7ff74275c0794a4d8b6d1910b42646b4b
+- README bytes captured: 41230
 - README truncated at capture limit: False
 - Repository ID: 793931981
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:33:46+00:00
+- Captured: 2026-12-15T08:48:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 50,870 |
+| HCL | 52,595 |
 
 ## Build and dependency manifest paths
 
@@ -96,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 22
 - Forks at capture: 26
 - Last updated: 2026-11-11T09:57:59Z
-- Last pushed: 2026-12-01T18:12:38Z
+- Last pushed: 2026-12-09T22:52:31Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

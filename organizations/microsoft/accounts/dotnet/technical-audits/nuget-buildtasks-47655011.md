@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:18:41+00:00
+- Generated: 2026-12-15T09:47:32+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: src/Microsoft.NuGet.Build.Tasks.Tests/AnalyzerResolutionTests.cs, src/Microsoft.NuGet.Build.Tasks.Tests/AssertHelpers.cs, src/Microsoft.NuGet.Build.Tasks.Tests/Helpers/DisposableDirectory.cs, src/Microsoft.NuGet.Build.Tasks.Tests/Helpers/DisposableFile.cs
 - Git tree state: captured
-- Evidence fingerprint: f1e277151b9330f5d90caa6e00cfd595578e432e89f26077194e855d964f8bc1
+- Evidence fingerprint: 44997e0c5cd48760b88892832f5f1de576f543ce60da1b6694e48e028f61abc9
 
 ## Unverified / unknown
 

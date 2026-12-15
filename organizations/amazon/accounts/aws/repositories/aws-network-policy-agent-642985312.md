@@ -6,8 +6,8 @@
 - Repository: [aws/aws-network-policy-agent](https://github.com/aws/aws-network-policy-agent)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-network-policy-agent/blob/main/README.md)
-- README blob SHA: 54974a4fddf2931e33a389e2c4a6cd1690acdd60
-- README bytes captured: 14156
+- README blob SHA: 8d193f2494f6497df6bb3c1aeee7c2c2372f215c
+- README bytes captured: 14677
 - README truncated at capture limit: False
 - Repository ID: 642985312
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:20:59+00:00
+- Captured: 2026-12-15T07:20:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,8 +86,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 1,678,862 |
-| C | 100,890 |
+| Go | 1,714,784 |
+| C | 104,821 |
 | Shell | 53,728 |
 | Python | 32,142 |
 | Makefile | 18,917 |
@@ -113,9 +113,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 81
-- Forks at capture: 81
+- Forks at capture: 82
 - Last updated: 2026-12-01T22:58:58Z
-- Last pushed: 2026-12-04T22:44:24Z
+- Last pushed: 2026-12-11T19:27:47Z
 - Topics: network-policy
 
 ## Required manual review

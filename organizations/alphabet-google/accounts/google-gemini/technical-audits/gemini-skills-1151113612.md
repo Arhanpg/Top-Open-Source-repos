@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:04:13+00:00
+- Generated: 2026-12-15T09:34:19+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/google-gemini/gemini-skills/blob/main/README.md
-- README SHA: 963095d410731a479ccb1b42fc57ce3b0132d5bc
+- README SHA: 3612fd23546967def5d4d35f353980095fe34eff
 - Manifests: none
 - Sampled source files: skills/gemini-omni-flash-api/scripts/upload_file.py, skills/gemini-omni-flash-api/scripts/video/generate_video.py, skills/gemini-omni-flash-api/scripts/video/inspect_video.py, skills/gemini-omni-flash-api/scripts/video/prep_video.py
 - Git tree state: captured
-- Evidence fingerprint: 4eabfe11bf6484f2c0cf2a4994a3e0506b5ee413a5a704a2ec586ad10aeace44
+- Evidence fingerprint: a6f0d0fedf8b5cab5156861b9c2219b02252970ced16f55c020e85676d553912
 
 ## Unverified / unknown
 

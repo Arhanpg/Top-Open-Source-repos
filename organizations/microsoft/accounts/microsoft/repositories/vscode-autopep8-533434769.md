@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T16:43:51+00:00
+- Captured: 2026-12-15T07:23:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 39
 - Forks at capture: 25
 - Last updated: 2026-11-11T21:01:49Z
-- Last pushed: 2026-12-03T23:57:40Z
+- Last pushed: 2026-12-08T18:46:58Z
 - Topics: autopep8, linting, python
 
 ## Required manual review

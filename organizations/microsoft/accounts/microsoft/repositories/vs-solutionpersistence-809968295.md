@@ -4,7 +4,7 @@
 - GitHub account: [https://github.com/microsoft](https://github.com/microsoft)
 - Mapping status: verified
 - Repository: [microsoft/vs-solutionpersistence](https://github.com/microsoft/vs-solutionpersistence)
-- Default branch: auto/libtemplateUpdate
+- Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vs-solutionpersistence/blob/main/README.md)
 - README blob SHA: 6f2a6cfb6ac7b3c1de6c6ae6ad8c24978ef5e29d
 - README bytes captured: 2806
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T16:35:27+00:00
+- Captured: 2026-12-15T07:07:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,7 +66,6 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - src/Microsoft.VisualStudio.SolutionPersistence/Microsoft.VisualStudio.SolutionPersistence.csproj (capture: captured)
-- test/AotCompatibilityTest/AotCompatibilityTest.csproj (capture: captured)
 - test/Microsoft.VisualStudio.SolutionPersistence.Tests/Microsoft.VisualStudio.SolutionPersistence.Tests.csproj (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -78,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 215
-- Forks at capture: 15
-- Last updated: 2026-11-20T23:11:41Z
+- Stars at capture: 216
+- Forks at capture: 16
+- Last updated: 2026-12-12T08:57:13Z
 - Last pushed: 2026-12-01T17:10:59Z
 - Topics: Not supplied
 

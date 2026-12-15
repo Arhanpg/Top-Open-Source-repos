@@ -6,8 +6,8 @@
 - Repository: [aws/context-ontology-accelerator](https://github.com/aws/context-ontology-accelerator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/context-ontology-accelerator/blob/main/README.md)
-- README blob SHA: 779926e2d96b0420b5c1e90f2e54147033f043ff
-- README bytes captured: 7487
+- README blob SHA: 1a0e112ce4a0a0798a178d5fd96f6409752962d1
+- README bytes captured: 7740
 - README truncated at capture limit: False
 - Repository ID: 1315496140
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T20:30:47+00:00
+- Captured: 2026-12-15T08:39:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,15 +61,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 16,596,585 |
-| TypeScript | 4,747,006 |
-| Java | 768,494 |
-| Smithy | 359,159 |
-| Shell | 233,081 |
-| JavaScript | 42,231 |
-| Dockerfile | 33,393 |
-| Makefile | 13,321 |
-| CSS | 8,497 |
+| Python | 30,614,956 |
+| TypeScript | 8,521,400 |
+| Java | 768,514 |
+| Smithy | 663,677 |
+| Shell | 304,546 |
+| JavaScript | 46,441 |
+| Dockerfile | 34,336 |
+| CSS | 15,391 |
+| Makefile | 14,024 |
+| Cedar | 9,055 |
 | HTML | 1,250 |
 | Lua | 1,133 |
 | TeX | 848 |
@@ -94,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1218
-- Forks at capture: 160
-- Last updated: 2026-11-23T18:36:08Z
-- Last pushed: 2026-11-19T21:51:47Z
+- Stars at capture: 1480
+- Forks at capture: 178
+- Last updated: 2026-12-13T13:50:25Z
+- Last pushed: 2026-12-13T12:04:09Z
 - Topics: Not supplied
 
 ## Required manual review

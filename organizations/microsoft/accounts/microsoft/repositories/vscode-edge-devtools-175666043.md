@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T17:17:03+00:00
+- Captured: 2026-12-15T08:19:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,9 +73,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 830
-- Forks at capture: 369
-- Last updated: 2026-11-29T10:05:50Z
-- Last pushed: 2026-12-06T07:19:29Z
+- Forks at capture: 370
+- Last updated: 2026-12-12T07:32:30Z
+- Last pushed: 2026-12-12T04:41:02Z
 - Topics: developertools, microsoft-edge-browser, visual-studio
 
 ## Required manual review

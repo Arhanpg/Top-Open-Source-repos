@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T04:50:06+00:00
+- Captured: 2026-12-15T06:08:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 0
 - Last updated: 2026-11-17T06:19:56Z
-- Last pushed: 2026-12-04T10:11:48Z
+- Last pushed: 2026-12-11T10:06:29Z
 - Topics: agentcore-memory, agentic-cx-designer, amazon-connect, aws-cdk, bedrock-agentcore, python, sample
 
 ## Required manual review

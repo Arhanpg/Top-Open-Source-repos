@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:22:43+00:00'
-evidence_fingerprint: 8bbca21ff9f69ee6bf22422996e7f8d64d08761941f748e852dabe929120a956
+generated_at: '2026-12-15T09:22:59+00:00'
+evidence_fingerprint: da2ab1b2b83903616f7dd862fd3a0998e0c78ba7ce3c10e3e24db3097a85194d
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -44,7 +44,14 @@ analysis:
     leaves it.'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - HTML
+    - CSS
+    - JavaScript
+    - HCL
+    - Shell
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - Flask
@@ -90,7 +97,14 @@ evidence_sources:
   blob_sha: a80d14226c54bbffdae154d7527c41cbbc581cd4
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 3182167
+    HTML: 86465
+    CSS: 36205
+    JavaScript: 33495
+    HCL: 28251
+    Shell: 26613
+    Dockerfile: 2127
 - type: Git tree
   status: captured
   sha: ebcc9334497c02ecf8d4ec38ed85147f61df0ef4

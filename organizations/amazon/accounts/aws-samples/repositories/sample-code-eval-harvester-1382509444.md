@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T21:59:12+00:00
+- Captured: 2026-12-15T08:27:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -111,7 +111,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 5
 - Last updated: 2026-11-25T19:03:43Z
-- Last pushed: 2026-11-26T03:31:32Z
+- Last pushed: 2026-12-08T00:16:42Z
 - Topics: aws, coding-agent, coding-agents, coding-evaluation, evals
 
 ## Required manual review

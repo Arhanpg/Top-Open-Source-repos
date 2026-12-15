@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:16:09+00:00
+- Generated: 2026-12-15T09:45:31+00:00
 
 ## Project purpose
 
@@ -81,7 +81,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json
 - Sampled source files: src/__tests__/conflict_detection.test.ts, src/__tests__/option_settings_validation.test.ts, src/__tests__/s3_operations.test.ts, src/__tests__/setup.ts
 - Git tree state: captured
-- Evidence fingerprint: 51a290dcbef644bc3c8e26839327ec4b823d7788f9385402199e5b777932f6cb
+- Evidence fingerprint: cb2453b24e8c4f9ebde28eb720e1eb97fcf4811d31d461503e5b97e7a10bc3f6
 
 ## Unverified / unknown
 

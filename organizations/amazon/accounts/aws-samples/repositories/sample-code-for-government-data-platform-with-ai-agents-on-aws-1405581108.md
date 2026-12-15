@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T22:06:01+00:00
+- Captured: 2026-12-15T08:33:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -101,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 11
 - Forks at capture: 1
 - Last updated: 2026-12-06T07:40:06Z
-- Last pushed: 2026-12-06T05:00:35Z
+- Last pushed: 2026-12-11T04:30:08Z
 - Topics: ai-agents, amazon-bedrock, amazon-redshift, apache-iceberg, aws-glue, bedrock-agentcore, govuk, lakehouse, public-sector, s3-tables, strands-agents, terraform, uk-government
 
 ## Required manual review

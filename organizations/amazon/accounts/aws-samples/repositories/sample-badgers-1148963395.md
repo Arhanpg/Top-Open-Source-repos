@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T07:23:12+00:00
+- Captured: 2026-12-15T07:44:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -113,8 +113,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 18
 - Forks at capture: 1
-- Last updated: 2026-11-05T16:16:41Z
-- Last pushed: 2026-12-03T16:10:52Z
+- Last updated: 2026-12-09T14:44:51Z
+- Last pushed: 2026-12-11T14:50:50Z
 - Topics: agentcore, agentcore-sdk, agentic-ai, agentic-workflow, amazon-nova, badgers, cdk, claude, composable-prompts, document-extraction, document-intelligence, document-vision, full-text-extraction, gestalt, prompt-engineering, strands-agent-sdk, strands-agents, vision-models
 
 ## Required manual review

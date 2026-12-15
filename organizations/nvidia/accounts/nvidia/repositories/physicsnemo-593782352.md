@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:12:43+00:00
+- Captured: 2026-12-15T05:32:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 20,885,523 |
+| Python | 22,252,975 |
 | Standard ML | 10,386 |
 | Dockerfile | 10,006 |
 | Shell | 7,979 |
@@ -81,8 +81,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Makefile (capture: captured)
 - pyproject.toml (capture: captured) — dependency clues: GitPython, PyYAML, cftime, cuml-cu12, cuml-cu13, cupy-cuda12x, cupy-cuda13x, dask, einops, fsspec, gpytorch, h5py, hydra-core, importlib-metadata, jaxtyping, line_profiler, matplotlib, mlflow, natten, netCDF4
 - docs/Makefile (capture: captured)
-- physicsnemo-testing/pyproject.toml (capture: captured) — dependency clues: numpy, packaging, pytest, torch
 - examples/kinetic_monte_carlo/requirements.txt (capture: captured) — dependency clues: matplotlib
+- examples/multi_storage_client/requirements.txt (capture: captured) — dependency clues: multi-storage-client, zarr
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3514
-- Forks at capture: 864
-- Last updated: 2026-12-06T04:56:33Z
-- Last pushed: 2026-12-05T21:01:30Z
+- Stars at capture: 3569
+- Forks at capture: 876
+- Last updated: 2026-12-13T07:02:23Z
+- Last pushed: 2026-12-12T20:00:53Z
 - Topics: cfd, deep-learning, machine-learning, nvidia-gpu, nvidia-warp, pde, physics, physics-ai, pytorch, scientific-machine-learning, sciml, structural-engineering, weather
 
 ## Required manual review

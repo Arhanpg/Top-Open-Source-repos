@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T04:36:19+00:00
+- Captured: 2026-12-15T07:28:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,7 +54,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 373,986 |
+| C | 374,105 |
 | CMake | 15,700 |
 | Shell | 13,714 |
 | PowerShell | 8,286 |
@@ -81,9 +81,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 119
-- Forks at capture: 90
+- Forks at capture: 91
 - Last updated: 2026-11-01T00:31:43Z
-- Last pushed: 2026-10-30T16:00:49Z
+- Last pushed: 2026-12-11T16:48:54Z
 - Topics: enclave, nitro, nitro-enclaves
 
 ## Required manual review

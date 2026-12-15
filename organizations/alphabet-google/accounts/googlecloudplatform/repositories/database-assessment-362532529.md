@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/database-assessment](https://github.com/GoogleCloudPlatform/database-assessment)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/database-assessment/blob/main/README.md)
-- README blob SHA: 41bfba24de122cdb8e23c03a71681ae3e7660690
-- README bytes captured: 1417
+- README blob SHA: 20e6b760bf0466d820a70aea02c9c4d18aacfe65
+- README bytes captured: 3807
 - README truncated at capture limit: False
 - Repository ID: 362532529
 - Evidence state: evidence captured; manual review pending
@@ -23,29 +23,27 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:10:46+00:00
+- Captured: 2026-12-15T06:50:23+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Get the recommended Google Download the collection scripts
+> This repository distributes the DMA collectors, which gather database metadata for a migration assessment.
 
 ### README headings
 
 - Database Migration Assessment
-- Features
-- Getting Started
+- Download
+- Verify a download
+- Run a collector
+- Documentation
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Features and capabilities: Features
+### Introduction: Database Migration Assessment
 
-> Get the recommended Google
-
-### Getting started and usage: Getting Started
-
-> Download the collection scripts
+> This repository distributes the DMA collectors, which gather database metadata for a migration assessment.
 
 ## GitHub language statistics
 
@@ -53,23 +51,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TSQL | 276,934 |
-| Python | 226,471 |
-| PLSQL | 193,217 |
-| PowerShell | 176,149 |
-| Shell | 144,625 |
-| Batchfile | 17,094 |
-| Makefile | 8,454 |
-| PLpgSQL | 1,991 |
-| Dockerfile | 506 |
+| Python | 51,524 |
+| Makefile | 5,790 |
+| Shell | 541 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Makefile (capture: captured)
-- pyproject.toml (capture: captured) — dependency clues: click, packaging
-- tests/integration/postgres/Dockerfile (capture: captured)
+- pyproject.toml (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -82,8 +73,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 85
 - Forks at capture: 37
-- Last updated: 2026-11-17T09:53:39Z
-- Last pushed: 2026-12-03T12:22:42Z
+- Last updated: 2026-12-11T18:55:17Z
+- Last pushed: 2026-12-11T20:54:32Z
 - Topics: database, google-cloud-platform, google-cloud-sql, mssql, oracle, postgresql, sql
 
 ## Required manual review

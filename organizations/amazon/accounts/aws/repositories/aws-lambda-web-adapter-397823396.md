@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:12:59+00:00
+- Captured: 2026-12-15T07:12:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- Cargo.toml (capture: captured) — dependency clues: aws-credential-types, aws-sigv4, base64, bytes, criterion, flate2, http, http-body, http-body-util, httpmock, hyper, hyper-rustls, hyper-util, lambda_http, percent-encoding, serde_json, tokio, tokio-retry, tower, tower-http
+- Cargo.toml (capture: captured) — dependency clues: aws-credential-types, aws-sigv4, base64, bytes, criterion, flate2, http, http-body, http-body-util, httpmock, hyper, hyper-rustls, hyper-util, lambda_http, serde_json, tokio, tokio-retry, tower, tower-http, tracing
 - Makefile (capture: captured)
 - examples/aspnet-mvc-zip/AspNetLambdaZipWebAdapter.sln (capture: captured)
 - examples/aspnet-mvc/AspNetLambdaWebAdapter.sln (capture: captured)
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2761
-- Forks at capture: 166
-- Last updated: 2026-12-03T16:14:43Z
-- Last pushed: 2026-12-04T08:53:03Z
+- Stars at capture: 2762
+- Forks at capture: 169
+- Last updated: 2026-12-13T03:05:27Z
+- Last pushed: 2026-12-12T01:58:54Z
 - Topics: aws-lambda, lambda
 
 ## Required manual review

@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-15T09:34:04+00:00'
+evidence_fingerprint: 70ee59dd5e4456be7734e10eec9b0c86294571f5d7080380c69c4f2c34c08753
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/CLS
+  repository_id: 1492354788
+  url: https://github.com/Tencent/CLS
+  description: 腾讯云 CLS（日志服务）：一体化可观测 PaaS。面向 AI 与开发者的可运行手册 + 17 个多语言示例 + 231 个 API 索引 + JSON Schema + llms.txt。
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T08:42:52Z'
+  stars: 1
+  readme_url: https://github.com/Tencent/CLS/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cc8d8b5634593509bc6db16bc3b44e68eeb85ccc
+  manifest_paths:
+  - examples/docker/compose-loglistener/Makefile
+  - examples/docker/compose-nginx-fluentbit/Makefile
+  - examples/go/kafka_producer/go.mod
+  - examples/go/kafka_producer/Makefile
+  - examples/go/sdk_put_logs/go.mod
+  - examples/go/sdk_put_logs/Makefile
+  source_files_inspected:
+  - scripts/build_llms.py
+  - scripts/check_links.py
+  - scripts/run_examples.py
+  - scripts/sync_api.py
+  repository_tree:
+    status: captured
+    sha: efacfa3571c3b3759cbe072e551ce901c7b5fd04
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**一份给 AI 和开发者读的 CLS 使用手册 + 可运行代码库。**'
+  why_used: 腾讯云 CLS（日志服务）：一体化可观测 PaaS。面向 AI 与开发者的可运行手册 + 17 个多语言示例 + 231 个 API 索引 + JSON Schema + llms.txt。
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/build_llms.py,
+    scripts/check_links.py, scripts/run_examples.py, scripts/sync_api.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/CLS/blob/main/README.md
+  path: README.md
+  blob_sha: cc8d8b5634593509bc6db16bc3b44e68eeb85ccc
+  retrieved: true
+- type: manifest
+  path: examples/docker/compose-loglistener/Makefile
+  blob_sha: 9594624fdbe151074428dda8493e5efafcbf328e
+  retrieved: true
+- type: manifest
+  path: examples/docker/compose-nginx-fluentbit/Makefile
+  blob_sha: 9594624fdbe151074428dda8493e5efafcbf328e
+  retrieved: true
+- type: manifest
+  path: examples/go/kafka_producer/go.mod
+  blob_sha: 1a7e569b646e9ce9bb6fa3bd2c3cfaf6d683b295
+  retrieved: true
+- type: manifest
+  path: examples/go/kafka_producer/Makefile
+  blob_sha: 17feb890fc0abc0ff125e45338c038a7ebd97812
+  retrieved: true
+- type: manifest
+  path: examples/go/sdk_put_logs/go.mod
+  blob_sha: 7a9de6ffaa03f9b348f513ea47f917acd7994644
+  retrieved: true
+- type: manifest
+  path: examples/go/sdk_put_logs/Makefile
+  blob_sha: 5dd9c633ab24e8140320084f288e81239cb3274d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 21088
+- type: Git tree
+  status: captured
+  sha: efacfa3571c3b3759cbe072e551ce901c7b5fd04
+  truncated: false
+- type: source_file
+  path: scripts/build_llms.py
+  blob_sha: af206f28021c0bcf3aba17c7f6c53b88ae0b3658
+  retrieved: true
+- type: source_file
+  path: scripts/check_links.py
+  blob_sha: 4b1d12ceeda23dfc7b35a9e964dc3878bb0729ef
+  retrieved: true
+- type: source_file
+  path: scripts/run_examples.py
+  blob_sha: bb1f018d8dd9289aa088036646738e4320d20a0c
+  retrieved: true
+- type: source_file
+  path: scripts/sync_api.py
+  blob_sha: 2048cbb2234f89722e45de69a4a3a370cb58dc0e
+  retrieved: true

@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/SkillEvaluator/blob/main/README.md)
-- README blob SHA: 00e494593c3196c1bf9391b137e84019ac2d68c6
-- README bytes captured: 16478
+- README blob SHA: 1bdc473923cb610990da4213dc4abd2936c82694
+- README bytes captured: 16488
 - README truncated at capture limit: False
 - Repository ID: 1278676884
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:36:22+00:00
+- Captured: 2026-12-15T06:16:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,6 +32,7 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - ![SkillEvaluator](https://raw.githubusercontent.com/NVIDIA/SkillEvaluator/ad2815fe78c045db91d230681d32863698da08cf/docs/assets/skillevaluator-wordmark.svg)
+- Skill Validator Demo
 - Get started
 - ⚡ [Harness check](https://docs.nvidia.com/skills/skillevaluator/harness-check): will your agent load your skill?
 - Quickstart
@@ -73,9 +74,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 27,301,749 |
-| Jinja | 426,536 |
-| Shell | 13,015 |
+| Python | 29,032,540 |
+| Jinja | 428,646 |
+| Shell | 15,795 |
 | Standard ML | 7,245 |
 | JavaScript | 5,341 |
 | Dockerfile | 965 |
@@ -99,11 +100,11 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 4836
-- Forks at capture: 502
-- Last updated: 2026-12-06T08:50:51Z
-- Last pushed: 2026-12-05T01:32:02Z
-- Topics: agent-evaluation, agent-plugins, agent-security, agent-skills, agentic-ai, ai-agents, benchmark, ci-templates, claude-code, codex, evaluate, evaluation, harness, plugin, plugin-evaluation, security-scanner, skill-eval, skill-evaluation, skill-evaluator, skills
+- Stars at capture: 4959
+- Forks at capture: 473
+- Last updated: 2026-12-13T14:34:38Z
+- Last pushed: 2026-12-11T19:53:59Z
+- Topics: agent-evaluation, agent-plugins, agent-security, agent-skills, agentic-ai, ai-agents, benchmark, ci-templates, claude-code, codex, evaluate, evaluation, github-actions, harness, plugin, plugin-evaluation, security-scanner, skill-evaluation, skill-evaluator, skills
 
 ## Required manual review
 

@@ -6,7 +6,7 @@
 - Repository: [Azure/terraform-azurerm-avm-ptn-azureimagebuilder](https://github.com/Azure/terraform-azurerm-avm-ptn-azureimagebuilder)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-ptn-azureimagebuilder/blob/main/README.md)
-- README blob SHA: ce222a31d889cdaab7bf41520e6d5ff75ca326ca
+- README blob SHA: 726dbbfb8b8e5d1cadabaa70f657088562de6df5
 - README bytes captured: 25140
 - README truncated at capture limit: False
 - Repository ID: 1226617751
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:24:09+00:00
+- Captured: 2026-12-15T08:20:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 5
 - Last updated: 2026-11-09T13:07:28Z
-- Last pushed: 2026-12-04T17:02:55Z
+- Last pushed: 2026-12-09T21:07:48Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

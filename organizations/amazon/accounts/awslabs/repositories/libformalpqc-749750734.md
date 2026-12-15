@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:32:57+00:00
+- Captured: 2026-12-15T07:50:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,7 +49,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Ada | 605,057 |
+| Ada | 604,855 |
 | Rust | 155,728 |
 | C | 89,272 |
 | Python | 53,249 |
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 25
+- Stars at capture: 26
 - Forks at capture: 4
-- Last updated: 2026-10-22T11:54:29Z
-- Last pushed: 2026-11-27T13:53:49Z
+- Last updated: 2026-12-09T20:32:45Z
+- Last pushed: 2026-12-08T11:17:43Z
 - Topics: Not supplied
 
 ## Required manual review

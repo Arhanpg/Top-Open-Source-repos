@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-ptn-example-repo](https://github.com/Azure/terraform-azurerm-avm-ptn-example-repo)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-ptn-example-repo/blob/main/README.md)
-- README blob SHA: 72639458e95dbd3bc9729a012fdcefb2c84a06cd
-- README bytes captured: 12563
+- README blob SHA: 260233df7667500e2bd9b7cedda6b2c9f0e8a1f8
+- README bytes captured: 12914
 - README truncated at capture limit: False
 - Repository ID: 1015344414
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:28:58+00:00
+- Captured: 2026-12-15T08:35:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,7 +31,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- Azure Verified Module Example Repository
+- Example Repository for Testing
 - Resource locks
 - Requirements
 - Resources
@@ -73,7 +73,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 33,129 |
+| HCL | 33,158 |
 
 ## Build and dependency manifest paths
 
@@ -93,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 6
 - Last updated: 2026-11-09T13:17:45Z
-- Last pushed: 2026-12-04T17:10:26Z
+- Last pushed: 2026-12-11T14:01:06Z
 - Topics: avm, avm-tier-1, azure-verified-modules, canary
 
 ## Required manual review

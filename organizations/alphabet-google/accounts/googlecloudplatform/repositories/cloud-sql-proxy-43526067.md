@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:18:06+00:00
+- Captured: 2026-12-15T05:55:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 297,094 |
+| Go | 302,084 |
 | Shell | 10,952 |
 | Dockerfile | 1,370 |
 | Batchfile | 592 |
@@ -99,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1446
+- Stars at capture: 1447
 - Forks at capture: 359
-- Last updated: 2026-12-05T02:21:38Z
-- Last pushed: 2026-12-05T21:00:56Z
+- Last updated: 2026-12-10T15:56:40Z
+- Last pushed: 2026-12-12T02:58:21Z
 - Topics: cloud-sql, cloud-sql-proxy, gcp, google-cloud, google-cloud-platform, libraries
 
 ## Required manual review

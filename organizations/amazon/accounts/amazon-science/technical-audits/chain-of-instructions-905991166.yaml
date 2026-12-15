@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-15T09:40:19+00:00'
+evidence_fingerprint: e50d9f64a04c74733d8e839853ed35c00579c9c93cf2a85890f698abfbeb4448
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/chain-of-instructions
+  repository_id: 905991166
+  url: https://github.com/amazon-science/chain-of-instructions
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-07T19:32:44Z'
+  stars: 1
+  readme_url: https://github.com/amazon-science/chain-of-instructions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 16a58bc8c23c7be5893af6e736cd9d27fa3d0f8d
+  manifest_paths: []
+  source_files_inspected:
+  - code/model_training/model_trainer.sh
+  repository_tree:
+    status: captured
+    sha: ef655471d21247277656fc504219a3f3ad3585d2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'TODO: Fill this README out!'
+  why_used: 'TODO: Fill this README out!'
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: code/model_training/model_trainer.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/chain-of-instructions/blob/main/README.md
+  path: README.md
+  blob_sha: 16a58bc8c23c7be5893af6e736cd9d27fa3d0f8d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 645
+- type: Git tree
+  status: captured
+  sha: ef655471d21247277656fc504219a3f3ad3585d2
+  truncated: false
+- type: source_file
+  path: code/model_training/model_trainer.sh
+  blob_sha: e7a5ed2e1fac63bd58109a1cee961d307f020f22
+  retrieved: true

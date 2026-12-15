@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T01:59:50+00:00
+- Generated: 2026-12-15T09:30:12+00:00
 
 ## Project purpose
 
@@ -47,11 +47,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: aws
 ## Evidence and provenance
 
 - README: https://github.com/aws-observability/aws-otel-js-instrumentation/blob/main/README.md
-- README SHA: 2123a43b5ffd6210652273b66e8e1cf9d3e9845f
+- README SHA: 7f4ced0b39963bbac2d80b58548f2efe1b8c4b18
 - Manifests: Dockerfile, package.json, aws-distro-opentelemetry-node-autoinstrumentation/package.json, cloudwatch-plugin-otel/package.json, docker-utils/package.json, lambda-layer/package.json
 - Sampled source files: aws-distro-opentelemetry-node-autoinstrumentation/src/dynamic-instrumentation/index.ts, aws-distro-opentelemetry-node-autoinstrumentation/src/serviceevents/collectors/index.ts, aws-distro-opentelemetry-node-autoinstrumentation/src/serviceevents/exporter/index.ts, aws-distro-opentelemetry-node-autoinstrumentation/src/serviceevents/index.ts
 - Git tree state: captured
-- Evidence fingerprint: d8878c674fb96af234caf6f230cfe5a964e7277a02278ec4bb30cf73b3712577
+- Evidence fingerprint: 3e61c9647ce156bb2b95b3190baf132d28840469642ee0f01d816fec2112f91a
 
 ## Unverified / unknown
 

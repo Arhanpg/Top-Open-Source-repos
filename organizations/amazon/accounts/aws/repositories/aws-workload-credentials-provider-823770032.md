@@ -6,8 +6,8 @@
 - Repository: [aws/aws-workload-credentials-provider](https://github.com/aws/aws-workload-credentials-provider)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-workload-credentials-provider/blob/main/README.md)
-- README blob SHA: 4be34cc59ba01ff265032f9ba0c9aff96846d1d7
-- README bytes captured: 128250
+- README blob SHA: 81b7e0a6d7c5491ce179e9f77eb5a24ccaaa239c
+- README bytes captured: 128403
 - README truncated at capture limit: False
 - Repository ID: 823770032
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:23:58+00:00
+- Captured: 2026-12-15T08:16:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,7 +88,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 2,654,252 |
+| Rust | 2,665,895 |
 | PowerShell | 81,962 |
 | Shell | 27,306 |
 | Dockerfile | 391 |
@@ -115,8 +115,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 709
 - Forks at capture: 48
-- Last updated: 2026-12-05T00:04:54Z
-- Last pushed: 2026-12-03T02:06:54Z
+- Last updated: 2026-12-13T03:01:29Z
+- Last pushed: 2026-12-10T16:51:19Z
 - Topics: acm, agent, aws, aws-certificate-manager, aws-secrets-manager, caching, certificates, rust, secretsmanager
 
 ## Required manual review

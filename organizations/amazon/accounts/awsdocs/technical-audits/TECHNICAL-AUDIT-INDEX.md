@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-14T09:37:31+00:00
+Updated: 2026-12-15T09:49:45+00:00
 
 ## Status counts
 
-- evidence_only: 197
+- evidence_only: 202
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -207,5 +207,10 @@ Updated: 2026-12-14T09:37:31+00:00
 | aws-kinesis-video-webrtc-documentation-232675046 | evidence_only | [aws-kinesis-video-webrtc-documentation-232675046.md](aws-kinesis-video-webrtc-documentation-232675046.md) | [aws-kinesis-video-webrtc-documentation-232675046.yaml](aws-kinesis-video-webrtc-documentation-232675046.yaml) |
 | aws-kms-developer-guide-110870155 | evidence_only | [aws-kms-developer-guide-110870155.md](aws-kms-developer-guide-110870155.md) | [aws-kms-developer-guide-110870155.yaml](aws-kms-developer-guide-110870155.yaml) |
 | aws-lambda-developer-guide-113922675 | evidence_only | [aws-lambda-developer-guide-113922675.md](aws-lambda-developer-guide-113922675.md) | [aws-lambda-developer-guide-113922675.yaml](aws-lambda-developer-guide-113922675.yaml) |
+| aws-launch-wizard-user-guide-222025367 | evidence_only | [aws-launch-wizard-user-guide-222025367.md](aws-launch-wizard-user-guide-222025367.md) | [aws-launch-wizard-user-guide-222025367.yaml](aws-launch-wizard-user-guide-222025367.yaml) |
+| aws-license-manager-user-guide-438790033 | evidence_only | [aws-license-manager-user-guide-438790033.md](aws-license-manager-user-guide-438790033.md) | [aws-license-manager-user-guide-438790033.yaml](aws-license-manager-user-guide-438790033.yaml) |
+| aws-m2-user-guide-446961570 | evidence_only | [aws-m2-user-guide-446961570.md](aws-m2-user-guide-446961570.md) | [aws-m2-user-guide-446961570.yaml](aws-m2-user-guide-446961570.yaml) |
+| aws-management-portal-for-vcenter-user-guide-125088672 | evidence_only | [aws-management-portal-for-vcenter-user-guide-125088672.md](aws-management-portal-for-vcenter-user-guide-125088672.md) | [aws-management-portal-for-vcenter-user-guide-125088672.yaml](aws-management-portal-for-vcenter-user-guide-125088672.yaml) |
+| aws-marketplace-user-guide-for-buyers-165750050 | evidence_only | [aws-marketplace-user-guide-for-buyers-165750050.md](aws-marketplace-user-guide-for-buyers-165750050.md) | [aws-marketplace-user-guide-for-buyers-165750050.yaml](aws-marketplace-user-guide-for-buyers-165750050.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

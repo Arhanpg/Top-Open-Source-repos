@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:15:22+00:00
+- Captured: 2026-12-15T08:00:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,10 +96,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 3,178,706 |
-| JavaScript | 1,436,398 |
-| Python | 378,612 |
-| Shell | 240,741 |
+| TypeScript | 3,255,349 |
+| JavaScript | 1,415,328 |
+| Python | 407,655 |
+| Shell | 275,718 |
 | PowerShell | 99,346 |
 | CSS | 2,269 |
 | HTML | 802 |
@@ -128,7 +128,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 3
 - Last updated: 2026-11-22T05:07:47Z
-- Last pushed: 2026-12-04T14:57:30Z
+- Last pushed: 2026-12-09T16:39:40Z
 - Topics: amazon-dcv, aws, aws-cdk, fsx-ontap, fsx-windows, media-and-entertainment, post-production, remote-editing, typescript, vfx, virtual-workstations
 
 ## Required manual review

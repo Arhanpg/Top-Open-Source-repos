@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T16:37:04+00:00
+- Captured: 2026-12-15T07:13:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 146
 - Forks at capture: 32
 - Last updated: 2026-11-29T10:11:32Z
-- Last pushed: 2026-12-06T02:03:25Z
+- Last pushed: 2026-12-12T15:05:00Z
 - Topics: dotnet, netstandard, nuget, validation
 
 ## Required manual review

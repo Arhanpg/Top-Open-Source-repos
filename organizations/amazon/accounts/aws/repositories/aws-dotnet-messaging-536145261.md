@@ -6,8 +6,8 @@
 - Repository: [aws/aws-dotnet-messaging](https://github.com/aws/aws-dotnet-messaging)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-dotnet-messaging/blob/main/README.md)
-- README blob SHA: e81cd1faeb67856cb1239d5aae875d65044ce46f
-- README bytes captured: 36893
+- README blob SHA: 33113c642a9c6fc499573e251e4b096b3cb19e3b
+- README bytes captured: 36894
 - README truncated at capture limit: False
 - Repository ID: 536145261
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T21:21:24+00:00
+- Captured: 2026-12-15T05:46:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,7 +77,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 963,318 |
+| C# | 989,474 |
+| Dockerfile | 1,380 |
 
 ## Build and dependency manifest paths
 
@@ -102,7 +103,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 144
 - Forks at capture: 27
 - Last updated: 2026-10-21T17:05:18Z
-- Last pushed: 2026-11-11T01:16:23Z
+- Last pushed: 2026-12-11T19:08:18Z
 - Topics: Not supplied
 
 ## Required manual review

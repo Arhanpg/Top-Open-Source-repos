@@ -6,7 +6,7 @@
 - Repository: [GoogleCloudPlatform/data-agent-kit-plugin](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/main/README.md)
-- README blob SHA: 114f0893b90b8b8dd9b4a812fcbeff0703c8fc30
+- README blob SHA: 1e1cc45421c397a27105f102162a979c673974f5
 - README bytes captured: 6498
 - README truncated at capture limit: False
 - Repository ID: 1199601476
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:06:46+00:00
+- Captured: 2026-12-15T06:48:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,15 +69,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 603,518 |
-| JavaScript | 44,647 |
+| Python | 1,133,589 |
+| JavaScript | 73,003 |
 | TypeScript | 36,544 |
+| Shell | 7,622 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: cross-spawn
 - mcp/package.json (capture: captured) — dependency clues: @modelcontextprotocol/sdk, @types/node, esbuild, ps-list, tsx, typescript, zod
 - skills/dak-setup/scripts/package.json (capture: captured)
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 258
-- Forks at capture: 84
-- Last updated: 2026-12-02T16:00:06Z
-- Last pushed: 2026-12-06T06:29:01Z
+- Stars at capture: 263
+- Forks at capture: 85
+- Last updated: 2026-12-13T04:19:49Z
+- Last pushed: 2026-12-12T05:59:35Z
 - Topics: Not supplied
 
 ## Required manual review

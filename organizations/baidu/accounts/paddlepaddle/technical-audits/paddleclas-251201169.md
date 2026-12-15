@@ -6,7 +6,7 @@
 - Default branch: release/2.6
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T15:57:05+00:00
+- Generated: 2026-12-15T09:25:40+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, requirements.txt, setup.py, docs/Makefile, docs/requirements.txt, deploy/cpp/CMakeLists.txt
 - Sampled source files: deploy/cpp/src/main.cpp, deploy/cpp_shitu/src/main.cpp, deploy/shitu_index_manager/server.py, deploy/cpp/src/cls.cpp
 - Git tree state: captured
-- Evidence fingerprint: 9cc40d9be822d15a68cb4b52e0c9dcd3f8f7b0767ae9046e2685705a27776c11
+- Evidence fingerprint: 4beb864ef79f9f4502c8c50510bd35ed3a4cadd019e1574291dee9e57921d1ef
 
 ## Unverified / unknown
 

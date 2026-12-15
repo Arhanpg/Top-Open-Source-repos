@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T06:21:12+00:00
+- Captured: 2026-12-15T07:04:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,8 +64,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HTML | 4,855,327 |
-| JavaScript | 690,222 |
+| HTML | 4,858,535 |
+| JavaScript | 690,418 |
 | CSS | 120,145 |
 | Python | 29,959 |
 
@@ -85,9 +85,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 4
-- Forks at capture: 2
+- Forks at capture: 3
 - Last updated: 2026-11-12T09:16:13Z
-- Last pushed: 2026-12-03T13:55:02Z
+- Last pushed: 2026-12-10T13:54:20Z
 - Topics: agentic-ai, ai-cost-optimization, amazon-bedrock, aws-samples, bedrock-cost, finops, generative-ai, llm-cost, tokenomics
 
 ## Required manual review

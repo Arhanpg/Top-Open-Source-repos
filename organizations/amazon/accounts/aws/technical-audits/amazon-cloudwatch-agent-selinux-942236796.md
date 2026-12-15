@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T07:08:15+00:00
+- Generated: 2026-12-15T09:29:23+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: amazon_cloudwatch_agent.sh
 - Git tree state: captured
-- Evidence fingerprint: df07de5180fcb2282ec5a41879672c02c58a6751cb0c603c962fc72eb2e776aa
+- Evidence fingerprint: 1e2f8eff755a24109cd3bdcfd6de6683936e83f832f1fa3d326ada016ad59db2
 
 ## Unverified / unknown
 

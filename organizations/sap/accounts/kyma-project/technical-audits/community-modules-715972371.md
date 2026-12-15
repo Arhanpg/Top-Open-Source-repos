@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T22:43:25+00:00
+- Generated: 2026-12-15T09:38:35+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ No setup information established.
 - Manifests: package.json
 - Sampled source files: k8s.js, scripts/aggregate-modules.js
 - Git tree state: captured
-- Evidence fingerprint: 6461c8e8a7b8b7a4462871a08c2e21ef1efa6e432a61f932835fa01ef469ac1f
+- Evidence fingerprint: 75d2caa2c69790fa1a4741c0c21b81cb6210e65ca9fde61ee152c7b5ec2c943d
 
 ## Unverified / unknown
 

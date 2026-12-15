@@ -6,7 +6,7 @@
 - Repository: [Azure/terraform-azurerm-avm-res-batch-batchaccount](https://github.com/Azure/terraform-azurerm-avm-res-batch-batchaccount)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-batch-batchaccount/blob/main/README.md)
-- README blob SHA: 20e79e31ac22362c81f0388a72c8e20f3b450937
+- README blob SHA: 80a34d45240bba78fcc17042febac608e40b4ffd
 - README bytes captured: 26220
 - README truncated at capture limit: False
 - Repository ID: 785775052
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:46:22+00:00
+- Captured: 2026-12-15T09:21:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 7
 - Last updated: 2026-11-09T13:38:49Z
-- Last pushed: 2026-12-05T00:33:11Z
+- Last pushed: 2026-12-09T21:50:27Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-15T09:34:35+00:00'
+evidence_fingerprint: 854bd40531d77923e289306b4ad09ad7b9e128a92bb4e70e4d219e80dce15004
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/microservices-webapp
+  repository_id: 128466427
+  url: https://github.com/amazon-archives/microservices-webapp
+  description: Microservices Deploy Options on AWS - 3/3 microservice
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-03-04T21:44:46Z'
+  stars: 9
+  readme_url: https://github.com/amazon-archives/microservices-webapp/blob/master/readme.adoc
+  readme_path: readme.adoc
+  readme_sha: adddba64be2c96cd343d4467ebbb384dc379c79d
+  manifest_paths:
+  - Dockerfile
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/org/aws/samples/compute/webapp/MyApplication.java
+  - src/main/java/org/aws/samples/compute/webapp/StartupBean.java
+  - src/main/java/org/aws/samples/compute/webapp/WebappController.java
+  - src/main/java/org/aws/samples/compute/webapp/WebappHandler.java
+  repository_tree:
+    status: captured
+    sha: 99a3dd5d68d79beafb21ab0d43302e3a1b06120b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: = Webapp Microservice
+  why_used: Microservices Deploy Options on AWS - 3/3 microservice
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - ${project.artifactId}
+    - aws-lambda-java-core
+    - aws-serverless-java-container-jersey
+    - aws-xray-recorder-sdk-core
+    - bom-all
+    - docker-maven-plugin
+    - jackson-annotations
+    - jackson-core
+    - jackson-databind
+    - javax.inject
+    - jaxrs
+    - jersey-hk2
+    - jersey-media-json-jackson
+    - maven-assembly-plugin
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-war-plugin
+    - slf4j-api
+    - slf4j-jdk14
+    - unirest-java
+    - webapp
+    - wildfly-swarm-plugin
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/org/aws/samples/compute/webapp/MyApplication.java,
+    src/main/java/org/aws/samples/compute/webapp/StartupBean.java, src/main/java/org/aws/samples/compute/webapp/WebappController.java,
+    src/main/java/org/aws/samples/compute/webapp/WebappHandler.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/microservices-webapp/blob/master/readme.adoc
+  path: readme.adoc
+  blob_sha: adddba64be2c96cd343d4467ebbb384dc379c79d
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: f9429096c2f1068b46af594a297363c93a405d1c
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 13984afbc65881cbfcc579cad537462dbf55c3fc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 9405
+    Dockerfile: 147
+- type: Git tree
+  status: captured
+  sha: 99a3dd5d68d79beafb21ab0d43302e3a1b06120b
+  truncated: false
+- type: source_file
+  path: src/main/java/org/aws/samples/compute/webapp/MyApplication.java
+  blob_sha: 283cfdf33609e5d529c9ab30b5f72057d1aabacd
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/aws/samples/compute/webapp/StartupBean.java
+  blob_sha: 8d3c22105dc87c1c318c0a27d0777d5a7a0780ce
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/aws/samples/compute/webapp/WebappController.java
+  blob_sha: 776e2e150dac014ecd35b88450b8b76dcc5aebdb
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/aws/samples/compute/webapp/WebappHandler.java
+  blob_sha: c49cd4e967147bfcba6692d567c56de5a900f995
+  retrieved: true

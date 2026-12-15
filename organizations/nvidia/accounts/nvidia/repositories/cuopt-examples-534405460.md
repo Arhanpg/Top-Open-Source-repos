@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:58:29+00:00
+- Captured: 2026-12-15T08:50:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,8 +64,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 6,165,190 |
-| Python | 260,900 |
+| Jupyter Notebook | 6,165,192 |
+| HTML | 645,023 |
+| Python | 269,225 |
 | Shell | 99,735 |
 | C | 26,759 |
 | Julia | 19,173 |
@@ -91,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 473
+- Stars at capture: 474
 - Forks at capture: 91
-- Last updated: 2026-11-28T23:44:17Z
-- Last pushed: 2026-11-25T17:26:18Z
+- Last updated: 2026-12-10T15:18:49Z
+- Last pushed: 2026-12-07T20:40:47Z
 - Topics: combinatorial-optimization, gpu, linear-programming, mixed-integer-programming, operations-research, optimization, optimization-algorithms, route-optimization, traveling-salesman-problem, vehicle-routing-problem
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T16:50:39+00:00
+- Captured: 2026-12-15T07:32:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 322
+- Stars at capture: 323
 - Forks at capture: 163
-- Last updated: 2026-11-19T20:38:43Z
-- Last pushed: 2026-12-06T00:23:56Z
+- Last updated: 2026-12-08T22:03:34Z
+- Last pushed: 2026-12-09T06:50:04Z
 - Topics: azure, functions, serverless, vscode
 
 ## Required manual review

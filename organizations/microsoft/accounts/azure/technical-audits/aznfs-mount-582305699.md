@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T15:52:11+00:00
+- Generated: 2026-12-15T09:47:24+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C++, Shell, C, CMake
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: tur
 - Manifests: turbonfs/CMakeLists.txt
 - Sampled source files: turbonfs/src/main.cpp, lib/common.sh, src/mount.aznfs.c, src/mountscript.sh
 - Git tree state: captured
-- Evidence fingerprint: abaae132fee1ed97794e8556e71c04d05e6036abf9f7e18f1c66479922e4f690
+- Evidence fingerprint: 34c99aeb2adba912298aefbe386d59ea0399e7c224936803a9a876cb76c4becc
 
 ## Unverified / unknown
 

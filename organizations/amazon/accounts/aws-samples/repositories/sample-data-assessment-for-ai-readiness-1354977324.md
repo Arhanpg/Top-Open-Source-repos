@@ -6,7 +6,7 @@
 - Repository: [aws-samples/sample-data-assessment-for-ai-readiness](https://github.com/aws-samples/sample-data-assessment-for-ai-readiness)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-data-assessment-for-ai-readiness/blob/main/README.md)
-- README blob SHA: 283c9be8c6c5052403de8347eea323efac3494fe
+- README blob SHA: 7365f51148e00cd614ec2874e24ecff2e754cf89
 - README bytes captured: 25496
 - README truncated at capture limit: False
 - Repository ID: 1354977324
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T22:54:00+00:00
+- Captured: 2026-12-15T08:57:24+00:00
 
 ### Short excerpt (up to 300 words)
 
-> python3 -m pip install Python 3.9+ boto3 (pinned **Least-privilege grants**: Only specific
+> python3 -m pip install Python 3.10+ boto3 (pinned **Least-privilege grants**: Only specific
 
 ### README headings
 
@@ -72,7 +72,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Technology and requirements: Requirements
 
-> Python 3.9+ boto3 (pinned
+> Python 3.10+ boto3 (pinned
 
 ### Limitations and security: Security Model
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 703,373 |
+| Python | 790,719 |
 
 ## Build and dependency manifest paths
 
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 19
 - Forks at capture: 5
 - Last updated: 2026-12-01T20:29:22Z
-- Last pushed: 2026-11-23T17:37:36Z
+- Last pushed: 2026-12-12T01:09:07Z
 - Topics: Not supplied
 
 ## Required manual review

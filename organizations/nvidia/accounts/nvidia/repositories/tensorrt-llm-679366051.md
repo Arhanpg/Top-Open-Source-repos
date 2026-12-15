@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/TensorRT-LLM/blob/main/README.md)
-- README blob SHA: b0329c683705f670beb03a005e51c4e3b0674f9a
-- README bytes captured: 32655
+- README blob SHA: fac94ba1fb1b2f390f89a4d114d88cff80a8d324
+- README bytes captured: 33019
 - README truncated at capture limit: False
 - Repository ID: 679366051
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:14:11+00:00
+- Captured: 2026-12-15T06:59:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,24 +63,25 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 186,245,610 |
-| C++ | 28,095,027 |
-| Cuda | 14,283,586 |
-| C | 6,017,188 |
-| Groovy | 871,531 |
-| CMake | 430,334 |
-| Shell | 391,218 |
-| Jinja | 73,453 |
-| Makefile | 36,030 |
+| Python | 205,539,998 |
+| C++ | 28,677,180 |
+| Cuda | 14,631,566 |
+| C | 5,916,786 |
+| Groovy | 906,022 |
+| CMake | 448,553 |
+| Shell | 394,500 |
+| Jinja | 63,215 |
+| Makefile | 36,079 |
 | JavaScript | 12,173 |
 | Standard ML | 11,101 |
+| Linker Script | 907 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - pyproject.toml (capture: captured)
-- requirements.txt (capture: captured) — dependency clues: PyNvVideoCodec, StrEnum, accelerate, aenum, apache-tvm-ffi, backoff, blake3, blobfile, build, cache-dit, click, click_option_group, colored, cuda-core, cuda-python, cuda-tile, datasets, diffusers, einops, etcd-sdk-python
+- requirements.txt (capture: captured) — dependency clues: PyNvVideoCodec, StrEnum, accelerate, aenum, apache-tvm-ffi, backoff, backports.zstd, blake3, blobfile, build, cache-dit, click, click_option_group, colored, cuda-core, cuda-python, cuda-tile, datasets, diffusers, einops
 - setup.py (capture: captured)
 - 3rdparty/CMakeLists.txt (capture: captured)
 - agent-flow/pyproject.toml (capture: captured) — dependency clues: anyio, claude-agent-sdk, jinja2, openai-codex, pytest, pytest-asyncio, pyyaml, rich
@@ -95,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 15209
-- Forks at capture: 3003
-- Last updated: 2026-12-06T08:01:09Z
-- Last pushed: 2026-12-06T04:03:37Z
+- Stars at capture: 15257
+- Forks at capture: 3027
+- Last updated: 2026-12-13T08:01:18Z
+- Last pushed: 2026-12-13T13:43:38Z
 - Topics: blackwell, cuda, llm-serving, moe, pytorch
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:18:46+00:00
+- Captured: 2026-12-15T08:56:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,11 +56,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 6,379,164 |
-| C++ | 871,832 |
-| CMake | 12,984 |
+| Python | 6,646,718 |
+| C++ | 908,383 |
+| CMake | 13,340 |
 | CSS | 5,761 |
-| C | 2,202 |
+| C | 2,424 |
 | Shell | 1,917 |
 | Makefile | 1,250 |
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 2180
-- Forks at capture: 165
-- Last updated: 2026-12-03T08:57:15Z
-- Last pushed: 2026-12-05T11:38:29Z
+- Stars at capture: 2184
+- Forks at capture: 169
+- Last updated: 2026-12-11T19:28:23Z
+- Last pushed: 2026-12-12T11:14:35Z
 - Topics: cutile, gpu, kernel, parallel-kernels, python, tile, tile-based-programming
 
 ## Required manual review

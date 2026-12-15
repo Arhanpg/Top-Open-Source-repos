@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-ptn-alz-connectivity-hub-and-spoke-vnet](https://github.com/Azure/terraform-azurerm-avm-ptn-alz-connectivity-hub-and-spoke-vnet)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-ptn-alz-connectivity-hub-and-spoke-vnet/blob/main/README.md)
-- README blob SHA: e4069a95c68fc0d217fdbc31b8fb417118bc3653
-- README bytes captured: 130676
+- README blob SHA: 5eb250cc34454f2fe76d4dea4d6ea1d8ae2af8b7
+- README bytes captured: 130526
 - README truncated at capture limit: False
 - Repository ID: 941974777
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:18:09+00:00
+- Captured: 2026-12-15T08:02:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 454,966 |
+| HCL | 458,601 |
 
 ## Build and dependency manifest paths
 
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 35
 - Last updated: 2026-11-02T17:09:59Z
-- Last pushed: 2026-12-04T14:46:46Z
+- Last pushed: 2026-12-09T15:20:17Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

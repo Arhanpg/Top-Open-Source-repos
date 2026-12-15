@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-05T15:15:26+00:00'
-evidence_fingerprint: 5096d838ff8d68e972be84a080b68725eac1cc948542b248811e770ea1d07fbb
+generated_at: '2026-12-15T09:34:11+00:00'
+evidence_fingerprint: 567a6e31010da06c2dfe7efbab5784d01778656e1d7a30af7d68af3c2686c772
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-21T00:25:44Z'
+  pushed_at: '2026-12-10T12:59:47Z'
   stars: 2
   readme_url: https://github.com/google/aaos-sdv-demos/blob/main/README.md
   readme_path: README.md
@@ -29,7 +29,7 @@ repository_metadata:
   - build-utils/aaos-utils/deploy_aaos_26q2_entry_point.sh
   repository_tree:
     status: captured
-    sha: 4651330f6bacc8647d2d0061c40459868a8c1c92
+    sha: a2dee2b0af67f1cc9842a80c21ef23126532fdb6
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -37,13 +37,7 @@ analysis:
   why_used: Copyright 2026 Google LLC
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - Shell
-    - Rust
-    - Dockerfile
-    - HCL
-    - HTML
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - carla
@@ -76,23 +70,17 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: docker/Dockerfile
-  blob_sha: 2bdf656df9ee4fe4f15c80f4e9a4634c69d9870a
+  blob_sha: e631b511a6a75a86194b66b4a981d8e91a2453d0
   retrieved: true
 - type: manifest
   path: someip-bridge/requirements.txt
   blob_sha: 7933e85a663627181009e2d540ac80a67ae28833
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 218282
-    Shell: 72203
-    Rust: 24943
-    Dockerfile: 9605
-    HCL: 2793
-    HTML: 1436
+  values: {}
 - type: Git tree
   status: captured
-  sha: 4651330f6bacc8647d2d0061c40459868a8c1c92
+  sha: a2dee2b0af67f1cc9842a80c21ef23126532fdb6
   truncated: false
 - type: source_file
   path: car-controller/services/CarController/src/main.rs

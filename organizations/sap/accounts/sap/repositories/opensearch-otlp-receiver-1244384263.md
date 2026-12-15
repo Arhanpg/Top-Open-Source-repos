@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:26:22+00:00
+- Captured: 2026-12-15T06:55:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,9 +77,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 406,526 |
+| Java | 406,422 |
 | Shell | 15,177 |
-| Python | 14,414 |
+| Python | 14,809 |
 
 ## Build and dependency manifest paths
 
@@ -99,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 1
 - Last updated: 2026-11-10T12:02:08Z
-- Last pushed: 2026-12-04T15:24:41Z
+- Last pushed: 2026-12-10T15:11:02Z
 - Topics: apm, grpc, java, logs, metrics, observability, opensearch, opensearch-plugin, opentelemetry, otlp, ss4o, traces
 
 ## Required manual review

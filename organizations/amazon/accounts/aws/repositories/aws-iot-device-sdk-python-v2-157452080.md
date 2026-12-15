@@ -6,7 +6,7 @@
 - Repository: [aws/aws-iot-device-sdk-python-v2](https://github.com/aws/aws-iot-device-sdk-python-v2)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-iot-device-sdk-python-v2/blob/main/README.md)
-- README blob SHA: c5f00f321394be10266c615d41ca2ae7b42622f3
+- README blob SHA: 1036cecfe0491269e1aa4ff94c8bb07442fdc888
 - README bytes captured: 6662
 - README truncated at capture limit: False
 - Repository ID: 157452080
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:54:46+00:00
+- Captured: 2026-12-15T06:52:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 447
-- Forks at capture: 227
-- Last updated: 2026-12-05T01:53:33Z
-- Last pushed: 2026-12-02T23:09:57Z
+- Stars at capture: 448
+- Forks at capture: 226
+- Last updated: 2026-12-07T08:05:08Z
+- Last pushed: 2026-12-11T20:03:46Z
 - Topics: hacktoberfest
 
 ## Required manual review

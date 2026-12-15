@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T02:10:39+00:00
+- Generated: 2026-12-15T09:33:32+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, btp-samples-cdm-multiple-apps/package.json, btp-samples-cdm-simple-app/package.json, btp-samples-consumed-service/package.json, btp-samples-multiple-apps/package.json, btp-samples-simple-app/package.json
 - Sampled source files: btp-samples-consumed-service/service/index.js, btp-samples-cdm-multiple-apps/lib/src/comp/reuse/Component.js, btp-samples-cdm-multiple-apps/lib/src/comp/reuse/controller/Main.controller.js, btp-samples-cdm-multiple-apps/lib/src/controls/Reuse.js
 - Git tree state: captured
-- Evidence fingerprint: 179554e274c1fbaf66ca5f44463dbdc8b8b0747c2f77481b12701fc336250ab1
+- Evidence fingerprint: c2cdb6311041d8aa6d6c9a821c72c5b12d3addcf5f9f61942897794b5e8b401a
 
 ## Unverified / unknown
 

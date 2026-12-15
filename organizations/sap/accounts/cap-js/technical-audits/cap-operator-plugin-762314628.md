@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T15:04:09+00:00
+- Generated: 2026-12-15T09:32:51+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, hack/go.mod
 - Sampled source files: lib/add.js, lib/build.js, lib/mta-transformer.js, lib/util.js
 - Git tree state: captured
-- Evidence fingerprint: d0ce161c9b7f1c3b9852c77a0e7c902c8b7b3ac0a807e2fc5f4b79c9e5b12dac
+- Evidence fingerprint: a67f08af8217468d75d7da87a114c2f10cdb06461d4d3bc5d55272324d80d00a
 
 ## Unverified / unknown
 

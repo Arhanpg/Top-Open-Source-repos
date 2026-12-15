@@ -6,8 +6,8 @@
 - Repository: [Azure/substrate-aks](https://github.com/Azure/substrate-aks)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/substrate-aks/blob/main/README.md)
-- README blob SHA: 74fc995921e976d3a83ddf1ec4c1abefea40592e
-- README bytes captured: 17058
+- README blob SHA: 47fcb5fb0c20b8b6ca1f28619b7d2e4b733ad9ba
+- README bytes captured: 17116
 - README truncated at capture limit: False
 - Repository ID: 1430296067
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:40:10+00:00
+- Captured: 2026-12-15T06:13:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,9 +69,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 781,217 |
+| Go | 910,469 |
 | Bicep | 12,984 |
-| Makefile | 842 |
+| Makefile | 1,042 |
 | Go Template | 214 |
 
 ## Build and dependency manifest paths
@@ -93,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 2
 - Last updated: 2026-11-09T23:18:12Z
-- Last pushed: 2026-12-05T07:15:08Z
+- Last pushed: 2026-12-11T18:25:54Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-14T09:37:32+00:00
+Updated: 2026-12-15T09:49:27+00:00
 
 ## Status counts
 
-- evidence_only: 120
+- evidence_only: 125
 
 ## Repository dossiers
 
@@ -45,6 +45,11 @@ Updated: 2026-12-14T09:37:32+00:00
 | acmpca-hierarchy-build-348153758 | evidence_only | [acmpca-hierarchy-build-348153758.md](acmpca-hierarchy-build-348153758.md) | [acmpca-hierarchy-build-348153758.yaml](acmpca-hierarchy-build-348153758.yaml) |
 | active-active-cache-751993046 | evidence_only | [active-active-cache-751993046.md](active-active-cache-751993046.md) | [active-active-cache-751993046.yaml](active-active-cache-751993046.yaml) |
 | actuarial-reserve-modelling-635406937 | evidence_only | [actuarial-reserve-modelling-635406937.md](actuarial-reserve-modelling-635406937.md) | [actuarial-reserve-modelling-635406937.yaml](actuarial-reserve-modelling-635406937.yaml) |
+| ad-creatives-and-gen-ai-stable-diffusion-647965343 | evidence_only | [ad-creatives-and-gen-ai-stable-diffusion-647965343.md](ad-creatives-and-gen-ai-stable-diffusion-647965343.md) | [ad-creatives-and-gen-ai-stable-diffusion-647965343.yaml](ad-creatives-and-gen-ai-stable-diffusion-647965343.yaml) |
+| ad-overlay-opportunity-detection-327035047 | evidence_only | [ad-overlay-opportunity-detection-327035047.md](ad-overlay-opportunity-detection-327035047.md) | [ad-overlay-opportunity-detection-327035047.yaml](ad-overlay-opportunity-detection-327035047.yaml) |
+| ad-workspace-automation-751968996 | evidence_only | [ad-workspace-automation-751968996.md](ad-workspace-automation-751968996.md) | [ad-workspace-automation-751968996.yaml](ad-workspace-automation-751968996.yaml) |
+| ada-appflow-extension-745035576 | evidence_only | [ada-appflow-extension-745035576.md](ada-appflow-extension-745035576.md) | [ada-appflow-extension-745035576.yaml](ada-appflow-extension-745035576.yaml) |
+| add-policy-to-ec2-role-664807457 | evidence_only | [add-policy-to-ec2-role-664807457.md](add-policy-to-ec2-role-664807457.md) | [add-policy-to-ec2-role-664807457.yaml](add-policy-to-ec2-role-664807457.yaml) |
 | ai-agents-for-education-852983045 | evidence_only | [ai-agents-for-education-852983045.md](ai-agents-for-education-852983045.md) | [ai-agents-for-education-852983045.yaml](ai-agents-for-education-852983045.yaml) |
 | ai-search-with-amazon-opensearch-service-539582988 | evidence_only | [ai-search-with-amazon-opensearch-service-539582988.md](ai-search-with-amazon-opensearch-service-539582988.md) | [ai-search-with-amazon-opensearch-service-539582988.yaml](ai-search-with-amazon-opensearch-service-539582988.yaml) |
 | ai21-on-aws-847918426 | evidence_only | [ai21-on-aws-847918426.md](ai21-on-aws-847918426.md) | [ai21-on-aws-847918426.yaml](ai21-on-aws-847918426.yaml) |

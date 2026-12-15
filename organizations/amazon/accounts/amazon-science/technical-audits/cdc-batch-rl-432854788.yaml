@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-15T09:34:51+00:00'
+evidence_fingerprint: 2890c1de6427205ff47ebad25dedbf0d258036a2dbcb7f94fc71f16edcb435d1
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/cdc-batch-rl
+  repository_id: 432854788
+  url: https://github.com/amazon-science/cdc-batch-rl
+  description: Code for Continuous Doubly Constrained Batch Reinforcement Learning, NeurIPS 2021.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-02-10T09:21:20Z'
+  stars: 8
+  readme_url: https://github.com/amazon-science/cdc-batch-rl/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8a5de9bf6c145d7db9355807915a77b7fa2aa2f3
+  manifest_paths: []
+  source_files_inspected:
+  - main.py
+  - algs/CDC/__init__.py
+  - algs/CDC/cdc.py
+  - misc/buffer.py
+  repository_tree:
+    status: captured
+    sha: 8e491f072564a5cfe9df6877f144b1a557fc4248
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Continuous Doubly Constrained Batch Reinforcement Learning =============================================
+    Reliant on too many experiments to learn good actions, current Reinforcement Learning (RL) algorithms have limited
+    applicability in real-world settings, which can be too expensive to allow exploration. We propose an algorithm
+    for batch RL, where effective policies are learned using only a fixed offline dataset instead of online interactions
+    with the environment. The limited data in batch RL produces inherent uncertainty in value estimates of states/actions
+    that were insufficiently represented in the training data. This leads to particularly severe extrapolation when
+    our candidate policies diverge from one that generated the data. We propose to mitigate this issue via two straightforward
+    penalties: a policy-constraint to reduce this divergence and a value-constraint that discourages ov'
+  why_used: Code for Continuous Doubly Constrained Batch Reinforcement Learning, NeurIPS 2021.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, algs/CDC/__init__.py,
+    algs/CDC/cdc.py, misc/buffer.py'
+  setup_and_usage:
+  - 'Getting Started: python main.py --env_name halfcheetah-random-v0'
+  - 'Getting Started: ''env_name'' can be antmaze-umaze-v0, antmaze-umaze-diverse-v0, antmaze-medium-play-v0, antmaze-medium-diverse-v0,antmaze-large-play-v0,antmaze-large-diverse-v0,
+    pen-human-v0,hammer-human-v0, door-human-v0,relocate-human-v0, pen-cloned-v0,hammer-cloned-v0, halfcheetah-random-v0,hopper-random-v0,walker2d-random-v0,
+    door-cloned-v0, relocate-cloned-v0, '
+  - 'Getting Started: The code works on both GPU and CPU machines. Most of the hyperparameters are included in the
+    main.py and ./misc/params_info.py. Also you can refer to the paper appendix for a complete list of hyperparameters.'
+  - 'Getting Started: In order to run this code, you will need to install pytorch, gym, D4RL ,and MuJoCo. Please
+    refer to Table S4 for more information.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/cdc-batch-rl/blob/main/README.md
+  path: README.md
+  blob_sha: 8a5de9bf6c145d7db9355807915a77b7fa2aa2f3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 54857
+- type: Git tree
+  status: captured
+  sha: 8e491f072564a5cfe9df6877f144b1a557fc4248
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 95a616d188cf36c1f3a4d62f07712a20ca724bdf
+  retrieved: true
+- type: source_file
+  path: algs/CDC/__init__.py
+  blob_sha: af366277fb0804cc68b9d010af85411b01711b32
+  retrieved: true
+- type: source_file
+  path: algs/CDC/cdc.py
+  blob_sha: d540f930db76a8861b449c141275ae72752a9b2c
+  retrieved: true
+- type: source_file
+  path: misc/buffer.py
+  blob_sha: fb19c15da28329c36f3c095aad66a6d47042e3d1
+  retrieved: true

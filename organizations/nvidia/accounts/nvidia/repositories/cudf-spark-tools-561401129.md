@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:04:22+00:00
+- Captured: 2026-12-15T08:40:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,8 +48,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Scala | 3,447,464 |
-| Python | 1,464,053 |
+| Scala | 3,488,218 |
+| Python | 1,544,417 |
 | Shell | 36,784 |
 | Gherkin | 14,092 |
 | jq | 6,797 |
@@ -59,7 +59,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- core/pom.xml (capture: captured) — dependency clues: ${delta.core.artifactory}, ${iceberg.spark.artifact}, apache-rat-plugin, flatten-maven-plugin, hadoop-client, jsoup, maven-antrun-plugin, maven-artifact, maven-compiler-plugin, maven-jar-plugin, maven-resources-plugin, maven-shade-plugin, maven-source-plugin, rapids-4-spark-tools_2.12, resolve, scala-collection-compat_${scala.binary.version}, scala-compiler, scala-csv_${scala.binary.version}, scala-library, scala-maven-plugin
+- core/pom.xml (capture: captured) — dependency clues: ${delta.core.artifactory}, ${iceberg.spark.artifact}, apache-rat-plugin, flatten-maven-plugin, hadoop-client, jsoup, maven-antrun-plugin, maven-artifact, maven-compiler-plugin, maven-enforcer-plugin, maven-jar-plugin, maven-resources-plugin, maven-shade-plugin, maven-source-plugin, rapids-4-spark-tools_2.12, resolve, scala-collection-compat_${scala.binary.version}, scala-compiler, scala-csv_${scala.binary.version}, scala-library
 - user_tools/pyproject.toml (capture: captured) — dependency clues: adlfs, azure-storage-blob, behave, certifi, chevron, cli_test_helpers, fastcore, fastprogress, fire, flake8, flake8-pydantic, holoviews, importlib-resources, jproperties, matplotlib, numpy, optuna, optuna-integration, packaging, pandas
 
 - Manifest scan truncated by GitHub: False
@@ -72,9 +72,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 73
-- Forks at capture: 65
+- Forks at capture: 66
 - Last updated: 2026-11-10T09:46:06Z
-- Last pushed: 2026-12-05T01:09:17Z
+- Last pushed: 2026-12-11T20:38:57Z
 - Topics: Not supplied
 
 ## Required manual review

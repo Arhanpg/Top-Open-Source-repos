@@ -4,8 +4,8 @@
 - GitHub account: [https://github.com/awslabs](https://github.com/awslabs)
 - Mapping status: official-directory-listed
 - Repository: [awslabs/landing-zone-accelerator-on-aws](https://github.com/awslabs/landing-zone-accelerator-on-aws)
-- Default branch: release/v1.17.1
-- README: [Open upstream README](https://github.com/awslabs/landing-zone-accelerator-on-aws/blob/release/v1.17.1/README.md)
+- Default branch: release/v1.17.2
+- README: [Open upstream README](https://github.com/awslabs/landing-zone-accelerator-on-aws/blob/release/v1.17.2/README.md)
 - README blob SHA: 4b3ff5c9e582f7530697cbfdfc984882bf1a8824
 - README bytes captured: 6550
 - README truncated at capture limit: False
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:05:34+00:00
+- Captured: 2026-12-15T07:48:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,8 +88,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 842
 - Forks at capture: 689
-- Last updated: 2026-12-06T09:06:21Z
-- Last pushed: 2026-12-06T00:07:50Z
+- Last updated: 2026-12-13T03:03:36Z
+- Last pushed: 2026-12-09T14:53:40Z
 - Topics: Not supplied
 
 ## Required manual review
@@ -99,7 +99,7 @@ Interpret the README's purpose and capabilities; confirm framework/library claim
 ## Upstream links
 
 - [Repository](https://github.com/awslabs/landing-zone-accelerator-on-aws)
-- [README](https://github.com/awslabs/landing-zone-accelerator-on-aws/blob/release/v1.17.1/README.md)
+- [README](https://github.com/awslabs/landing-zone-accelerator-on-aws/blob/release/v1.17.2/README.md)
 - [Issues](https://github.com/awslabs/landing-zone-accelerator-on-aws/issues)
 - [Releases](https://github.com/awslabs/landing-zone-accelerator-on-aws/releases)
 

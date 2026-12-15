@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/gdc-solutions](https://github.com/GoogleCloudPlatform/gdc-solutions)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/gdc-solutions/blob/main/README.md)
-- README blob SHA: 7d159fb013680a1ed6e080cfc98a8b689d4c08f1
-- README bytes captured: 2153
+- README blob SHA: b5b5466dab9d20a73692e2986d0efffcec432239
+- README bytes captured: 2562
 - README truncated at capture limit: False
 - Repository ID: 329675650
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:16:35+00:00
+- Captured: 2026-12-15T07:44:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,6 +35,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Jupyter Notebooks
 - SFT Model Serving
 - Hybrid Cloud AI Agents
+- Federated Learning for Edge AI
 - ARCHIVED Solutions
 - Development Setup
 - Contributing
@@ -52,9 +53,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 417,060 |
+| Python | 992,972 |
+| Shell | 665,160 |
 | HCL | 330,867 |
-| Python | 142,701 |
 | JavaScript | 27,306 |
 | Dockerfile | 9,633 |
 
@@ -67,7 +68,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - .devcontainer/dependencies/requirements.txt (capture: captured) — dependency clues: black, isort
 - test/cicd/container_images/cicd_runner/Dockerfile (capture: captured)
 - test/cicd/container_images/docker_builder/Dockerfile (capture: captured)
-- software-only/bare-metal/hybridcloud-agents/agents/adk-ops-orchestrator/Dockerfile (capture: captured)
+- software-only/bare-metal/fed-lora/apps/fed-lora/pyproject.toml (capture: captured) — dependency clues: bitsandbytes, datasets, flwr, google-cloud-storage, numpy, peft, requests, safetensors, torch, transformers
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -80,8 +81,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 18
 - Forks at capture: 9
-- Last updated: 2026-11-29T16:32:56Z
-- Last pushed: 2026-12-06T06:40:15Z
+- Last updated: 2026-12-09T17:21:32Z
+- Last pushed: 2026-12-09T16:21:27Z
 - Topics: Not supplied
 
 ## Required manual review

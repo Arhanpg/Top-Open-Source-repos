@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:13:36+00:00
+- Generated: 2026-12-15T09:38:03+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: scripts/check-version.py, scripts/install.sh, scripts/run.sh, scripts/setup.sh
 - Git tree state: captured
-- Evidence fingerprint: bd79e55f207423125183d064b9f1a6537b587ddd33f9bcc681a7185a025d8008
+- Evidence fingerprint: 43bf13d101bae2078754eceb465eebc684126bcaabab0a6ca5d53fff8f6267bf
 
 ## Unverified / unknown
 

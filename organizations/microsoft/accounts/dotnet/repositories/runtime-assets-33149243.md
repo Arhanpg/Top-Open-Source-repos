@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:15:47+00:00
+- Captured: 2026-12-15T06:25:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,9 +52,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 1,213,101 |
-| Shell | 174,749 |
-| PowerShell | 150,192 |
+| Shell | 183,578 |
+| PowerShell | 155,243 |
 | HTML | 24,603 |
 | Python | 21,828 |
 | CMake | 14,295 |
@@ -68,12 +67,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- src/Microsoft.DotNet.CilStrip.Sources/Microsoft.DotNet.CilStrip.Sources.csproj (capture: captured)
 - src/Microsoft.DotNet.Installer.Windows.Security.TestData/Microsoft.DotNet.Installer.Windows.Security.TestData.csproj (capture: captured)
 - src/Microsoft.DotnetFuzzing.TestData/Microsoft.DotnetFuzzing.TestData.csproj (capture: captured)
 - src/Microsoft.NET.HostModel.TestData/Microsoft.NET.HostModel.TestData.csproj (capture: captured)
 - src/System.ComponentModel.TypeConverter.TestData/System.ComponentModel.TypeConverter.TestData.csproj (capture: captured)
 - src/System.Data.Common.TestData/System.Data.Common.TestData.csproj (capture: captured)
+- src/System.Drawing.Common.TestData/System.Drawing.Common.TestData.csproj (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -86,8 +85,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 35
 - Forks at capture: 67
-- Last updated: 2026-11-06T08:51:18Z
-- Last pushed: 2026-12-03T09:59:45Z
+- Last updated: 2026-12-10T15:05:46Z
+- Last pushed: 2026-12-10T14:05:37Z
 - Topics: Not supplied
 
 ## Required manual review

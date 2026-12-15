@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:41:46+00:00
+- Captured: 2026-12-15T08:11:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,20 +67,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Perl | 2,634,023 |
-| C | 539,279 |
-| C++ | 82,189 |
-| XS | 71,602 |
-| Shell | 32,630 |
+| Perl | 2,745,916 |
+| C | 543,958 |
+| C++ | 110,733 |
+| XS | 98,117 |
+| Shell | 33,786 |
 | Starlark | 25,777 |
 | PowerShell | 5,761 |
-| Dockerfile | 1,436 |
+| Dockerfile | 1,687 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Google-Auth/Dockerfile (capture: captured)
+- PDL/PDL-ML/Dockerfile (capture: captured)
 - Protobuf/vendor/utf8_range/CMakeLists.txt (capture: captured)
 - Protobuf/vendor/utf8_range/utf8_to_utf16/Makefile (capture: captured)
 
@@ -92,11 +93,11 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Archived: False
 - Fork: False
 - Disabled: False
-- Licence SPDX: Apache-2.0
+- Licence SPDX: NOASSERTION
 - Stars at capture: 1
 - Forks at capture: 4
 - Last updated: 2026-11-24T21:22:52Z
-- Last pushed: 2026-12-06T05:03:30Z
+- Last pushed: 2026-12-11T01:28:17Z
 - Topics: Not supplied
 
 ## Required manual review

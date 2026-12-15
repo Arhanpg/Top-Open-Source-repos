@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T06:58:47+00:00
+- Captured: 2026-12-15T07:28:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 0
+- Stars at capture: 1
 - Forks at capture: 2
-- Last updated: 2026-10-07T23:02:24Z
-- Last pushed: 2026-12-05T22:52:25Z
+- Last updated: 2026-12-13T07:48:37Z
+- Last pushed: 2026-12-12T22:52:23Z
 - Topics: application-signals, aws, cloudwatch, logs, maturity-assessment, metrics, monitoring, observability, traces
 
 ## Required manual review

@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-No GitHub description supplied.
+Agentic AI and Google Cloud applications for Pharma and Life Sciences, including Open Agentic Science Engine (OASE) for drug discovery, protein structure prediction, Gemini agents, and medical regulatory compliance.
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:32:00+00:00
+- Captured: 2026-12-15T09:09:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,12 +53,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 11,885,813 |
+| Python | 13,293,661 |
 | HTML | 368,881 |
-| Shell | 156,598 |
-| HCL | 106,964 |
+| Shell | 160,651 |
+| HCL | 112,731 |
 | TypeScript | 94,577 |
-| Dockerfile | 31,615 |
+| Dockerfile | 37,142 |
 | JavaScript | 21,130 |
 | Go Template | 4,375 |
 
@@ -69,7 +69,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - applications/sentinel/Dockerfile (capture: captured)
 - applications/sentinel/pyproject.toml (capture: captured) — dependency clues: a2a-sdk, aiohttp, fastapi, gcsfs, google-adk, google-cloud-agentplatform, google-cloud-aiplatform, google-cloud-logging, google-cloud-storage, google-genai, httpx, opentelemetry-resourcedetector-gcp, pillow, protobuf, pydantic, pydantic-settings, python-dotenv, python-multipart, ruff, starlette
 - applications/open-agentic-science-engine/surface-bridge/pyproject.toml (capture: captured) — dependency clues: pytest
-- applications/open-agentic-science-engine/tools/pyproject.toml (capture: captured) — dependency clues: PyYAML, biopython, chembl-webresource-client, click, gemmi, google-cloud-aiplatform, jinja2, jsonpath-ng, matplotlib, meeko, mistune, networkx, numpy, pandas, prody, pubchempy, rdkit, requests, scikit-learn, scipy
+- applications/open-agentic-science-engine/tools/pyproject.toml (capture: captured) — dependency clues: PyYAML, biopython, chembl-webresource-client, click, gemmi, google-cloud-aiplatform, google-genai, jinja2, jsonpath-ng, matplotlib, meeko, mistune, networkx, numpy, pandas, prody, pubchempy, rdkit, requests, scikit-learn
 - applications/open-agentic-science-engine/tools/requirements.txt (capture: captured) — dependency clues: annotated-types, anyio, certifi, cffi, charset-normalizer, click, cryptography, distro, docstring-parser, google-api-core, google-auth, google-cloud-aiplatform, google-cloud-bigquery, google-cloud-core, google-cloud-resource-manager, google-cloud-storage, google-crc32c, google-genai, google-resumable-media, googleapis-common-protos
 - applications/pharma-on-gemini-enterprise/alphagenome-fastq-to-atlas-agent/Dockerfile (capture: captured)
 
@@ -82,11 +82,11 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 58
+- Stars at capture: 61
 - Forks at capture: 37
-- Last updated: 2026-11-11T18:44:26Z
-- Last pushed: 2026-12-04T20:23:29Z
-- Topics: Not supplied
+- Last updated: 2026-12-12T16:49:48Z
+- Last pushed: 2026-12-11T17:52:48Z
+- Topics: agentic-ai, ai-agents, alphafold, bioinformatics, computational-biology, drug-discovery, gemini, gemini-enterprise, genomics, google-adk, google-cloud, healthcare, life-sciences, model-context-protocol, multi-agent-systems, pharma, protein-structure-prediction, python, regulatory-compliance, scientific-research
 
 ## Required manual review
 

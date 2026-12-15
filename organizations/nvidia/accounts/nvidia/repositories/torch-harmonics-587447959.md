@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/torch-harmonics](https://github.com/NVIDIA/torch-harmonics)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/torch-harmonics/blob/main/README.md)
-- README blob SHA: a6a6965b666df946b9e6aacb7f479584a7689a06
-- README bytes captured: 30343
+- README blob SHA: 130e00d8495f135224c9977f41741e8450a82c1f
+- README bytes captured: 33562
 - README truncated at capture limit: False
 - Repository ID: 587447959
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:22:11+00:00
+- Captured: 2026-12-15T07:07:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -45,6 +45,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - a learnable DISCO convolution on the same grid
 - Grids
 - Distributed
+- Training
 - Tutorials
 - Background
 - Spherical harmonics
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Remarks on automatic mixed precision (AMP) support
 - Contributors
 - Cite us
-- References
 
 ## README section evidence excerpts
 
@@ -80,13 +80,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 44,494,571 |
-| Python | 3,057,778 |
+| Jupyter Notebook | 45,176,740 |
+| Python | 3,206,381 |
 | Cuda | 976,629 |
 | C++ | 241,278 |
 | C | 7,377 |
+| Shell | 2,652 |
 | Dockerfile | 2,609 |
-| Shell | 2,528 |
 
 ## Build and dependency manifest paths
 
@@ -107,9 +107,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
 - Stars at capture: 734
-- Forks at capture: 78
+- Forks at capture: 79
 - Last updated: 2026-12-04T10:17:18Z
-- Last pushed: 2026-12-04T16:15:10Z
+- Last pushed: 2026-12-11T10:47:41Z
 - Topics: machine-learning, pytorch, signal-processing, sphere
 
 ## Required manual review

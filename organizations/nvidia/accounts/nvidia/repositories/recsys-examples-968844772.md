@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:31:55+00:00
+- Captured: 2026-12-15T05:57:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,12 +65,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 4,806,668 |
-| C++ | 1,182,061 |
-| Cuda | 1,181,784 |
-| Shell | 65,635 |
+| Python | 4,878,002 |
+| C++ | 1,265,979 |
+| Cuda | 1,182,025 |
+| Shell | 65,715 |
 | Dockerfile | 29,174 |
-| CMake | 27,127 |
+| CMake | 27,179 |
 | Makefile | 8,831 |
 
 ## Build and dependency manifest paths
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 372
-- Forks at capture: 99
-- Last updated: 2026-12-05T20:56:52Z
-- Last pushed: 2026-12-04T06:07:17Z
+- Stars at capture: 373
+- Forks at capture: 101
+- Last updated: 2026-12-09T16:49:32Z
+- Last pushed: 2026-12-11T07:03:31Z
 - Topics: generative-recommenders, pytorch, recommender-system, recommenders
 
 ## Required manual review

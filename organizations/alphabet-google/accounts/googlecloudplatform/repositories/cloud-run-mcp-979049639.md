@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:35:31+00:00
+- Captured: 2026-12-15T05:36:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 643
 - Forks at capture: 126
 - Last updated: 2026-12-03T14:16:21Z
-- Last pushed: 2026-12-04T17:17:23Z
+- Last pushed: 2026-12-11T07:00:32Z
 - Topics: google-cloud, google-cloud-run, mcp, mcp-server
 
 ## Required manual review

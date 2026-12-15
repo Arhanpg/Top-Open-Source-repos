@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T14:53:40+00:00
+- Generated: 2026-12-15T09:45:47+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, test/e2e/requirements.txt
 - Sampled source files: cmd/controller/main.go, pkg/resource/auto_scaling_group/delta.go, pkg/resource/auto_scaling_group/descriptor.go, pkg/resource/auto_scaling_group/hooks.go
 - Git tree state: captured
-- Evidence fingerprint: c7a493363083d35833cb45ec7352c241cd0ce0ee440f0d4a4e84546d41528d37
+- Evidence fingerprint: 689bc9f37f45db9d4670ce2bbca2babbefb6a156b2f10313f3668f12e2efe34d
 
 ## Unverified / unknown
 

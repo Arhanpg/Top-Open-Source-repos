@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:20:11+00:00'
-evidence_fingerprint: 7c3ab624f14a93f72e9bfaa3d6f5b6af5551785f63e026ea867b20c3100bef2b
+generated_at: '2026-12-15T09:37:56+00:00'
+evidence_fingerprint: 378af4a4f3f661f5c6c9650d7d4b4693e08eb75f02a91fccf6e39767528a553c
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -41,7 +41,11 @@ analysis:
   why_used: An Optimizer for Nvidia Compilers.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Standard ML
+    - Makefile
+    - Shell
     frameworks_and_libraries: []
     dependencies:
     - aiohttp
@@ -115,7 +119,11 @@ evidence_sources:
   blob_sha: 475fbd5a77a8859bae6dc34624869932be364a69
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 856390
+    Standard ML: 38495
+    Makefile: 27243
+    Shell: 25158
 - type: Git tree
   status: captured
   sha: 2b7ae2470dbdf213bc85606787421ac727ac0602

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:19:37+00:00
+- Generated: 2026-12-15T09:43:39+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile
 - Sampled source files: main.go, pkg/gqlschema/labels.go, pkg/gqlschema/models_gen.go, pkg/gqlschema/schema_gen.go
 - Git tree state: captured
-- Evidence fingerprint: 04cd47c719193cb5dc4cd4779626426d1bf68543e4f6bc25d7703617f878f1bd
+- Evidence fingerprint: e52b1627efd9c06243b135f7cc9545494e3c7cd05aae91b5ef596e6b60c64e41
 
 ## Unverified / unknown
 

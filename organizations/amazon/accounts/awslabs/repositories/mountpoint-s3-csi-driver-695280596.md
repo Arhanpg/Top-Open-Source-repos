@@ -6,8 +6,8 @@
 - Repository: [awslabs/mountpoint-s3-csi-driver](https://github.com/awslabs/mountpoint-s3-csi-driver)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/mountpoint-s3-csi-driver/blob/main/README.md)
-- README blob SHA: d6c5d0c5b4841a83fbc7d6a499bc6b149c60511c
-- README bytes captured: 11943
+- README blob SHA: 9eabe81dbefe2b026343413d3465e06ebb990636
+- README bytes captured: 12062
 - README truncated at capture limit: False
 - Repository ID: 695280596
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:27:58+00:00
+- Captured: 2026-12-15T08:11:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,9 +73,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 910,884 |
-| Shell | 56,161 |
-| Makefile | 9,751 |
+| Go | 911,550 |
+| Shell | 56,351 |
+| Makefile | 9,752 |
 | Dockerfile | 7,959 |
 | Python | 5,646 |
 | HCL | 4,090 |
@@ -102,9 +102,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 449
-- Forks at capture: 94
-- Last updated: 2026-12-02T16:12:49Z
-- Last pushed: 2026-12-04T20:20:46Z
+- Forks at capture: 95
+- Last updated: 2026-12-09T15:44:34Z
+- Last pushed: 2026-12-11T16:02:00Z
 - Topics: aws, csi-driver, filesystem, fuse, kubernetes, s3
 
 ## Required manual review

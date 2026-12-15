@@ -6,8 +6,8 @@
 - Repository: [google/tuple.dart](https://github.com/google/tuple.dart)
 - Default branch: master
 - README: [Open upstream README](https://github.com/google/tuple.dart/blob/master/README.md)
-- README blob SHA: fece9f2fa360ce4632c09f0ceead338a85828646
-- README bytes captured: 1434
+- README blob SHA: 7de90fc570e9f8c1112e5320ce940cc46e6a2e8f
+- README bytes captured: 1261
 - README truncated at capture limit: False
 - Repository ID: 93534830
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T18:28:39+00:00
+- Captured: 2026-12-15T08:45:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,7 +31,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- Status - complete
+- Using Dart Records instead
 - Usage example
 
 ## README section evidence excerpts
@@ -70,9 +70,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: BSD-2-Clause
 - Stars at capture: 194
-- Forks at capture: 24
+- Forks at capture: 27
 - Last updated: 2026-09-25T16:18:47Z
-- Last pushed: 2026-09-01T01:43:24Z
+- Last pushed: 2026-12-09T17:34:39Z
 - Topics: Not supplied
 
 ## Required manual review

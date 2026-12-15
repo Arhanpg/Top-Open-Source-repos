@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-bisect](https://github.com/microsoft/vscode-bisect)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-bisect/blob/main/README.md)
-- README blob SHA: 93f1ef610a82e157c61de4836e59d901dc7bd46d
-- README bytes captured: 779
+- README blob SHA: 49d3f86ae9f1ccc4b5ce6e17b119a4ff3ccb02f6
+- README bytes captured: 780
 - README truncated at capture limit: False
 - Repository ID: 656569329
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T16:55:04+00:00
+- Captured: 2026-12-15T07:41:23+00:00
 
 ### Short excerpt (up to 300 words)
 
-> npx @vscode/vscode-bisect [ARGS] Node.js at least 22.x.x
+> npx @vscode/vscode-bisect [ARGS] Node.js at least 24.14.1
 
 ### README headings
 
@@ -46,7 +46,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Technology and requirements: Requirements
 
-> Node.js at least 22.x.x
+> Node.js at least 24.14.1
 
 ## GitHub language statistics
 
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 31
 - Forks at capture: 11
 - Last updated: 2026-11-02T22:05:43Z
-- Last pushed: 2026-12-06T04:44:12Z
+- Last pushed: 2026-12-11T00:36:53Z
 - Topics: Not supplied
 
 ## Required manual review

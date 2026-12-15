@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:20:46+00:00
+- Captured: 2026-12-15T08:04:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,444,257 |
+| Python | 1,448,351 |
 | TypeScript | 425,264 |
 | Shell | 39,956 |
 | Dockerfile | 7,733 |
@@ -105,7 +105,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 0
 - Last updated: 2026-11-25T21:52:21Z
-- Last pushed: 2026-12-01T16:57:58Z
+- Last pushed: 2026-12-12T01:00:27Z
 - Topics: aws, aws-analytics, iceberg, s3tables
 
 ## Required manual review

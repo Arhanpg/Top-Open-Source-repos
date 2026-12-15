@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-15T09:24:11+00:00'
+evidence_fingerprint: 689f9a1f8bcdc890ca7c3ceab953c8b05896902ee0ce6756ac76b206c11b25e6
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-runtask-iam-access-analyzer
+  repository_id: 629239200
+  url: https://github.com/aws-ia/terraform-aws-runtask-iam-access-analyzer
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-08T16:16:46Z'
+  stars: 21
+  readme_url: https://github.com/aws-ia/terraform-aws-runtask-iam-access-analyzer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6099d30696145c42fb83328f2bd79f0e9a815ff5
+  manifest_paths:
+  - Makefile
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  - lambda/runtask_callback/Makefile
+  - lambda/runtask_callback/requirements.txt
+  source_files_inspected:
+  - .config/functional_tests/post-entrypoint-helpers.sh
+  - .config/functional_tests/pre-entrypoint-helpers.sh
+  - .config/static_tests/post-entrypoint-helpers.sh
+  - .config/static_tests/pre-entrypoint-helpers.sh
+  repository_tree:
+    status: captured
+    sha: 595ad0847d57e325c5a869d803f0026a7edca52d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Use this module to integrate HCP Terraform Run Tasks with AWS IAM Access Analyzer for policy validation.
+  why_used: Use this module to integrate HCP Terraform Run Tasks with AWS IAM Access Analyzer for policy validation.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    - Shell
+    - Smarty
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .config/functional_tests/post-entrypoint-helpers.sh,
+    .config/functional_tests/pre-entrypoint-helpers.sh, .config/static_tests/post-entrypoint-helpers.sh, .config/static_tests/pre-entrypoint-helpers.sh'
+  setup_and_usage:
+  - 'Usage: * Build and package the Lambda files'
+  - 'Usage: * Refer to the module\_workspace for steps to deploy this module in HCP Terraform.'
+  - 'Usage: * After you deployed the module\_workspace, navigate to your HCP Terraform organization, go to Organization
+    Settings > Integrations > Run tasks to find the newly created Run Task.'
+  - 'Usage: * You can use this run task in any workspace where you have standard IAM resource policy document. Refer
+    to the demo\_workspace for more details.'
+  limitations:
+  - 'Limitations: 1. Does not provide verbose error / warning messages in Run Task console. In the future, we will
+    explore possibility to provide verbose logging.'
+  - 'Limitations: 2. Does not support Terraform computed resources.'
+  - 'Limitations: For example, the tool will report no IAM policy found for the following Terraform template. The
+    policy json string is a computed resource. The plan output doesn''t contain information of IAM policy document.'
+  - 'Limitations: resource "aws_s3_bucket" "b" {'
+  - 'Limitations: bucket = "my-tf-test-bucket"'
+  - 'Limitations: resource "aws_iam_policy" "policy" {'
+  - 'Limitations: description = "A test policy"'
+  - 'Limitations: policy = jsonencode({'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-runtask-iam-access-analyzer/blob/main/README.md
+  path: README.md
+  blob_sha: 6099d30696145c42fb83328f2bd79f0e9a815ff5
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: cd8b2039eea7ef79343443edbca1ba628b4b508e
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: f3d5a48fdb118812448266d88bb4ab9dfd78246c
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 65b750142539770f9ed874376849368441677f7e
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: cfe9bc14a2b283990b6d9a9811c1fff6e74fa689
+  retrieved: true
+- type: manifest
+  path: lambda/runtask_callback/Makefile
+  blob_sha: 188e1a6b8cfecdb73e4900833520b490ded1c5c5
+  retrieved: true
+- type: manifest
+  path: lambda/runtask_callback/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    HCL: 38928
+    Python: 33531
+    Shell: 11466
+    Smarty: 4780
+    Makefile: 2123
+    Dockerfile: 1975
+- type: Git tree
+  status: captured
+  sha: 595ad0847d57e325c5a869d803f0026a7edca52d
+  truncated: false
+- type: source_file
+  path: .config/functional_tests/post-entrypoint-helpers.sh
+  blob_sha: c1c47ee75ac485bed22a8e88fbdf638d7ac63e0e
+  retrieved: true
+- type: source_file
+  path: .config/functional_tests/pre-entrypoint-helpers.sh
+  blob_sha: 5d38fcfaff268883bb742cb12ef6cc727c405c65
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/post-entrypoint-helpers.sh
+  blob_sha: 25fbae1aa44f0e84ef79b958b3e5a8f9dd55800b
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/pre-entrypoint-helpers.sh
+  blob_sha: e4ff78e3a72273747fc714dd33d1763b6f4c02ba
+  retrieved: true

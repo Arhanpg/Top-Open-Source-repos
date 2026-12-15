@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T14:59:58+00:00
+- Generated: 2026-12-15T09:35:00+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: go.mod, Makefile, localtest/Dockerfile, mockserver/Dockerfile, mockserver/go.mod, mockserver/Makefile
 - Sampled source files: mockserver/main.go, validator/main.go, cmd/emf-generator/emf-generator.go, cmd/log-generator/log-generator.go
 - Git tree state: captured
-- Evidence fingerprint: 0c9de64ba6c32c9b7d55c9f82991f01042a2111f0ec89ffb8fe7d216898437d6
+- Evidence fingerprint: b8481766b98e2aee303a7fcc645ff6a707298d6e56fe95fdf142becc2931756b
 
 ## Unverified / unknown
 

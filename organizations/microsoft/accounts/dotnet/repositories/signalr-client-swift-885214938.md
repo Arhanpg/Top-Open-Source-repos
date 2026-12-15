@@ -6,7 +6,7 @@
 - Repository: [dotnet/signalr-client-swift](https://github.com/dotnet/signalr-client-swift)
 - Default branch: dev
 - README: [Open upstream README](https://github.com/dotnet/signalr-client-swift/blob/dev/README.md)
-- README blob SHA: 257fa1a9d2bd1f92063d2b445f6228f3a5f7a42a
+- README blob SHA: c13589559fd4d2e9f1d642819d04b5d85ff9ed53
 - README bytes captured: 9324
 - README truncated at capture limit: False
 - Repository ID: 885214938
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T03:16:34+00:00
+- Captured: 2026-12-15T06:38:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,7 +64,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 503,502 |
+| Swift | 512,790 |
 | C# | 2,298 |
 
 ## Build and dependency manifest paths
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 42
-- Forks at capture: 32
-- Last updated: 2026-11-23T08:03:01Z
-- Last pushed: 2026-10-19T05:33:24Z
+- Stars at capture: 43
+- Forks at capture: 33
+- Last updated: 2026-12-07T04:23:42Z
+- Last pushed: 2026-12-10T00:14:02Z
 - Topics: Not supplied
 
 ## Required manual review

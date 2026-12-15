@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/knowledge-catalog-business-user-interface](https://github.com/GoogleCloudPlatform/knowledge-catalog-business-user-interface)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/knowledge-catalog-business-user-interface/blob/main/README.md)
-- README blob SHA: 8d7f6057c4e2c91cfa7ec55125340eb619edb551
-- README bytes captured: 24768
+- README blob SHA: 8302dc137991a1a76b5ae3db880f7347646ae47c
+- README bytes captured: 22729
 - README truncated at capture limit: False
 - Repository ID: 1086286206
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T20:48:07+00:00
+- Captured: 2026-12-15T09:03:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,7 +31,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- Knowledge Catalog Business Interface - 1.5.0
+- Knowledge Catalog Business Interface - 1.5.1
 - Key objectives of the application include:
 - The target user personas are:
 - Key Features
@@ -43,6 +43,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Search with Filters:
 - Catalogs Retrieval:
 - Dataset Details:
+- Data Domains:
 - Libraries & Tools
 - Getting Started: Running Locally
 - Prerequisites
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Step 2: Set the project in which you are going to deploy this application
 - Step 3: Enable Cloud run and artifact API's for deployment
 - Step 4: Clone the repo into you Cloud shell or in case of Google cloud SDK clone it into the installed computer
-- This is manadotory if you want to use **Browse by aspects** functionality in the UI, if you don't want to use **Browse by aspects** functionality you can skip this and move on to Step 5 of deployment steps .
 
 ## README section evidence excerpts
 
@@ -84,12 +84,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 6,005,428 |
-| JavaScript | 153,802 |
+| TypeScript | 6,278,254 |
+| JavaScript | 472,612 |
 | CSS | 72,952 |
-| Shell | 2,674 |
+| Shell | 2,918 |
+| Dockerfile | 1,446 |
 | HTML | 1,093 |
-| Dockerfile | 1,037 |
 
 ## Build and dependency manifest paths
 
@@ -108,10 +108,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 58
+- Stars at capture: 60
 - Forks at capture: 13
-- Last updated: 2026-11-04T19:43:11Z
-- Last pushed: 2026-11-23T08:55:31Z
+- Last updated: 2026-11-25T15:06:35Z
+- Last pushed: 2026-12-11T12:42:58Z
 - Topics: Not supplied
 
 ## Required manual review

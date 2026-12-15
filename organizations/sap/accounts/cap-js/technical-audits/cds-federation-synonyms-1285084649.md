@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:02:30+00:00
+- Generated: 2026-12-15T09:43:32+00:00
 
 ## Project purpose
 
@@ -48,11 +48,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: lib
 ## Evidence and provenance
 
 - README: https://github.com/cap-js/cds-federation-synonyms/blob/main/README.md
-- README SHA: 260cee9e02895c76ac6734585b85cb7767ee0340
+- README SHA: 6cbefe4be7e17bc226ab011059baf236c6507739
 - Manifests: package.json, test/ext-guard-it/package.json, test/scenarios/package.json, test/e2e/xflights/package.json, test/e2e/xtravels-j/package.json, test/e2e/xtravels-j/pom.xml
 - Sampled source files: lib/server.js, lib/audit-log.js, lib/build-plugin.js, lib/config-helper.js
 - Git tree state: captured
-- Evidence fingerprint: 8da5e51ab885e024e674fd1d07067e38554a121d4e09844a19cc42f282ce0a7d
+- Evidence fingerprint: 66680e314fd836b33701bf37665dcde76109055a0fe5651245efeec4180d6c82
 
 ## Unverified / unknown
 

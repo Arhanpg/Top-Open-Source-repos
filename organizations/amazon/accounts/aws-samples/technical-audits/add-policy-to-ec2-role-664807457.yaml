@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-15T09:46:11+00:00'
+evidence_fingerprint: 27c12eca5e26ef48c274e280263c221be978ab4b217817bb7dcb081ac71e4ae9
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/add-policy-to-ec2-role
+  repository_id: 664807457
+  url: https://github.com/aws-samples/add-policy-to-ec2-role
+  description: This project creates Lambda function that automatically add required AWS Identity and Access Management
+    (IAM) policies to current Amazon Elastic Compute Cloud (Amazon EC2) instance profiles or associate a profile
+    to EC2 instances without a profile associated.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-17T12:41:37Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/add-policy-to-ec2-role/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f97b14ba1ea7e23ddc2fffa6380d0e5d5d71a6e8
+  manifest_paths: []
+  source_files_inspected:
+  - lambda/add_policy_to_ec2_instance.py
+  repository_tree:
+    status: captured
+    sha: 24353e59cbfb575a93efbdc275728c77d6838fa5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project creates Lambda function that automatically add required AWS Identity and Access Management
+    (IAM) policies to current Amazon Elastic Compute Cloud (Amazon EC2) instance profiles or associate a profile
+    to EC2 instances without a profile associated. You can use it as a Lambda function scheduled at a recurrent
+    time using EventBridge Rule or manually running the python code when required.
+  why_used: This project creates Lambda function that automatically add required AWS Identity and Access Management
+    (IAM) policies to current Amazon Elastic Compute Cloud (Amazon EC2) instance profiles or associate a profile
+    to EC2 instances without a profile associated.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/add_policy_to_ec2_instance.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/add-policy-to-ec2-role/blob/main/README.md
+  path: README.md
+  blob_sha: f97b14ba1ea7e23ddc2fffa6380d0e5d5d71a6e8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 10165
+    HCL: 6233
+- type: Git tree
+  status: captured
+  sha: 24353e59cbfb575a93efbdc275728c77d6838fa5
+  truncated: false
+- type: source_file
+  path: lambda/add_policy_to_ec2_instance.py
+  blob_sha: b86255e73a9a84cb77b268d9fbdef0694e3c3251
+  retrieved: true

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:47:33+00:00
+- Captured: 2026-12-15T07:30:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,11 +76,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 2,272,229 |
-| Python | 178,637 |
+| TypeScript | 2,333,255 |
+| Python | 185,138 |
+| Shell | 11,144 |
 | Dockerfile | 3,549 |
 | JavaScript | 647 |
-| Shell | 88 |
 
 ## Build and dependency manifest paths
 
@@ -103,9 +103,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 543
-- Forks at capture: 77
-- Last updated: 2026-11-19T23:04:03Z
-- Last pushed: 2026-12-06T09:13:56Z
+- Forks at capture: 78
+- Last updated: 2026-12-13T03:04:18Z
+- Last pushed: 2026-12-13T00:58:58Z
 - Topics: agent, amazon-bedrock, appsync, aws, aws-cdk, content-generation, generative-ai, huggingface, knowledge-base, langchain, llm, opensearch, question-answering-system, retrieval-augmented-generation, sagemaker, step-functions, summarization
 
 ## Required manual review

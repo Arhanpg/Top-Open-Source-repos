@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T14:50:20+00:00
+- Generated: 2026-12-15T09:32:43+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: pom.xml, cds-feature-ord/pom.xml
 - Sampled source files: cds-feature-ord/src/main/java/com/sap/cds/feature/ord/adapter/DocumentsAdapterFactory.java, cds-feature-ord/src/main/java/com/sap/cds/feature/ord/adapter/WellKnownAdapterFactory.java, cds-feature-ord/src/main/java/com/sap/cds/feature/ord/clients/impl/MtxSidecarClientImpl.java, cds-feature-ord/src/main/java/com/sap/cds/feature/ord/clients/MtxSidecarClient.java
 - Git tree state: captured
-- Evidence fingerprint: d1591b46e4432a4b478486e372e72e54f2bfbdfec9ab0d79b6a6eb787d52f281
+- Evidence fingerprint: 52bb3add86f8e8d668ad998be00c39032d77051a8daed7c6001fdf2ab58112b3
 
 ## Unverified / unknown
 

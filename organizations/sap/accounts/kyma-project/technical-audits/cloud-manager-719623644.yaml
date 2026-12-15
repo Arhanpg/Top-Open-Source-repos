@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T02:14:09+00:00'
-evidence_fingerprint: 928cbeb39bf82f6c597d5dececccdd45f0fed2ad5827837056e4cc74fffb8f84
+generated_at: '2026-12-15T09:33:00+00:00'
+evidence_fingerprint: a0a99d2e6be7ba7f2c33dab3c1ea6673c1c5436a750b66f6ee4f766f1f7d9133
 repository_metadata:
   company: SAP
   account: kyma-project
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-03T17:45:50Z'
+  pushed_at: '2026-12-10T13:54:29Z'
   stars: 5
   readme_url: https://github.com/kyma-project/cloud-manager/blob/main/README.md
   readme_path: README.md
@@ -30,7 +30,7 @@ repository_metadata:
   - e2e/cmd/cloudTf.go
   repository_tree:
     status: captured
-    sha: 6397dc948145fca7bd7850481346defc394dea81
+    sha: 4a97acb609893c7e3fdcc694766c257f1fc3fdeb
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -72,7 +72,7 @@ analysis:
     - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/recoveryservices/armrecoveryservices
     - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/recoveryservices/armrecoveryservicesbackup/v4
     - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/redis/armredis
-    - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/redisenterprise/armredisenterprise/v3
+    - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/redisenterprise/armredisenterprise/v4
     - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/resources/armresources
     - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/security/armsecurity
     - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/storage/armstorage
@@ -92,6 +92,7 @@ analysis:
     - github.com/aliyun/credentials-go
     - github.com/antlr4-go/antlr/v4
     - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream
     - github.com/aws/aws-sdk-go-v2/config
     - github.com/aws/aws-sdk-go-v2/credentials
     - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
@@ -100,6 +101,7 @@ analysis:
     - github.com/aws/aws-sdk-go-v2/internal/v4a
     - github.com/aws/aws-sdk-go-v2/service/acm
     - github.com/aws/aws-sdk-go-v2/service/backup
+    - github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs
     - github.com/aws/aws-sdk-go-v2/service/ec2
     - github.com/aws/aws-sdk-go-v2/service/efs
     - github.com/aws/aws-sdk-go-v2/service/elasticache
@@ -146,8 +148,6 @@ analysis:
     - github.com/go-openapi/jsonpointer
     - github.com/go-openapi/jsonreference
     - github.com/go-openapi/swag
-    - github.com/go-openapi/swag/cmdutils
-    - github.com/go-openapi/swag/conv
     build_and_package_tools:
     - Docker build configuration
     - Go module manifest
@@ -172,11 +172,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: 560b9bf32b373e1710ae64cbd7746ae38b7db342
+  blob_sha: 19259ed49a4ed2e2604388733e87c8a28885b045
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 54eba0a84d5b726b12ca8b775e83332080c61612
+  blob_sha: 1b4b4ff9a5b6a32c60ebf85546be14b954dcbbc3
   retrieved: true
 - type: manifest
   path: Makefile
@@ -184,20 +184,20 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 7350882
+    Go: 7404874
     Shell: 79924
-    Gherkin: 60862
+    Gherkin: 61078
     Makefile: 15965
     HCL: 13998
     JavaScript: 2831
-    Dockerfile: 1626
+    Dockerfile: 1652
 - type: Git tree
   status: captured
-  sha: 6397dc948145fca7bd7850481346defc394dea81
+  sha: 4a97acb609893c7e3fdcc694766c257f1fc3fdeb
   truncated: false
 - type: source_file
   path: cmd/main.go
-  blob_sha: 766cfcf313c12e8f6295ee38989e1ed12008e136
+  blob_sha: 0f7077048d4cd1e0d4e73816373ba8b2fb167c2f
   retrieved: true
 - type: source_file
   path: e2e/cmd/main.go

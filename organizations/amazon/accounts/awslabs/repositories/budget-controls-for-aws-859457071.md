@@ -6,8 +6,8 @@
 - Repository: [awslabs/budget-controls-for-aws](https://github.com/awslabs/budget-controls-for-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/budget-controls-for-aws/blob/main/README.md)
-- README blob SHA: d32ade40888192e87a35a22e0e65346564dcab14
-- README bytes captured: 13787
+- README blob SHA: 7818f35385451829435fba6cf2caaa360e382cbe
+- README bytes captured: 14383
 - README truncated at capture limit: False
 - Repository ID: 859457071
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:57:22+00:00
+- Captured: 2026-12-15T06:33:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -38,13 +38,12 @@ This is repository-owner metadata, not an independently verified technical summa
 - Steps
 - Usage
 - Default Behavior
-- Reconfiguring values
 - SageMaker training sessions and RFT jobs
-- Deploying the training session function
-- Recommendations
-- Limits
-- Auditing
+- Additional recommendations for training sessions and RFT jobs
+- Reconfiguring values
 - Limitations
+- Other limitations specific to the SageMaker training sessions or RFT jobs
+- Auditing
 - Clean Up
 - Security
 - License
@@ -75,7 +74,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 19,783 |
+| Python | 21,177 |
 
 ## Build and dependency manifest paths
 
@@ -95,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 13
 - Forks at capture: 7
 - Last updated: 2026-12-04T19:24:11Z
-- Last pushed: 2026-12-04T19:24:05Z
+- Last pushed: 2026-12-11T20:10:01Z
 - Topics: Not supplied
 
 ## Required manual review

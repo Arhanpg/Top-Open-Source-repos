@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/google-cloud-storage-plugin](https://github.com/GoogleCloudPlatform/google-cloud-storage-plugin)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/google-cloud-storage-plugin/blob/main/README.md)
-- README blob SHA: 9fb4658b415ea773143bd04a442309383e0674ac
-- README bytes captured: 21865
+- README blob SHA: 8766901d67d8e33e12d0e20348a0c819a315e261
+- README bytes captured: 22425
 - README truncated at capture limit: False
 - Repository ID: 1216087888
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:13:04+00:00
+- Captured: 2026-12-15T08:18:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 36
+- Stars at capture: 37
 - Forks at capture: 3
-- Last updated: 2026-11-19T22:54:15Z
-- Last pushed: 2026-11-23T21:59:50Z
+- Last updated: 2026-12-13T11:20:16Z
+- Last pushed: 2026-12-10T05:32:52Z
 - Topics: antigravity, claude-code, codex, error-diagnosis, gcs, gcs-bucket-creation, gcs-fus, gcs-fuse, gemini-cli, gemini-cli-extension, google, google-cloud, google-cloud-storage, google-skills, secure-storage, skills
 
 ## Required manual review

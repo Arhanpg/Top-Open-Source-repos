@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T17:12:40+00:00
+- Captured: 2026-12-15T08:10:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,13 +56,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Markdown | 15,201,590 |
-| JavaScript | 881,018 |
-| Shell | 23,707 |
+| Markdown | 15,294,428 |
+| JavaScript | 924,949 |
 | HTML | 14,721 |
 | CSS | 9,900 |
+| Shell | 5,107 |
 | Python | 4,161 |
-| Batchfile | 361 |
+| Batchfile | 406 |
 | Dockerfile | 267 |
 
 ## Build and dependency manifest paths
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 6713
-- Forks at capture: 5828
-- Last updated: 2026-12-06T01:49:40Z
-- Last pushed: 2026-12-04T17:50:07Z
+- Stars at capture: 6724
+- Forks at capture: 5842
+- Last updated: 2026-12-12T13:54:53Z
+- Last pushed: 2026-12-12T23:26:32Z
 - Topics: vscode
 
 ## Required manual review

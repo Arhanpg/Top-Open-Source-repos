@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:02:14+00:00
+- Generated: 2026-12-15T09:26:35+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, .devcontainer/Dockerfile, cpp/CMakeLists.txt, cpp/bench/CMakeLists.txt, cpp/tests/CMakeLists.txt, python/cugraph-pyg/pyproject.toml
 - Sampled source files: cpp/src/cuda_macros.cpp, cpp/src/cuda_macros.hpp, cpp/src/error.hpp, cpp/src/graph_ops/append_unique.cpp
 - Git tree state: captured
-- Evidence fingerprint: cba7bfdc9aeae973fd77506457653ad1523d72a530192297f5baad570718d1e8
+- Evidence fingerprint: 9f8099005c5c9dd4dff2a6b4f515397534cc61d8d850f1252271aa5f0cf48f56
 
 ## Unverified / unknown
 

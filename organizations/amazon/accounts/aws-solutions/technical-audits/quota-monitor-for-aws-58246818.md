@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T18:47:48+00:00
+- Generated: 2026-12-15T09:46:20+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, deployment/cdk-solution-helper/package.json, source/resources/package.json, source/lambda/utilsLayer/package.json, source/lambda/services/cwPoller/package.json, source/lambda/services/deploymentManager/package.json
 - Sampled source files: source/lambda/utilsLayer/lib/index.ts, deployment/cdk-solution-helper/index.js, source/lambda/services/cwPoller/index.ts, source/lambda/services/deploymentManager/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 360ce364a0862c3ff455a6847a1ca49257c0048f81338e07aa446551614e2964
+- Evidence fingerprint: 149b11d73e93a1a725901367bd8a423304417663f5a30d2f7ad7fd0819da20e1
 
 ## Unverified / unknown
 

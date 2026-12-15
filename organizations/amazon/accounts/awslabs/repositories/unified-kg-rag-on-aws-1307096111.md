@@ -6,8 +6,8 @@
 - Repository: [awslabs/unified-kg-rag-on-aws](https://github.com/awslabs/unified-kg-rag-on-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/unified-kg-rag-on-aws/blob/main/README.md)
-- README blob SHA: d807ea148f21fa8d43a94983cffd588b28de116a
-- README bytes captured: 17739
+- README blob SHA: e5a3b920f38876ccfe2396987b99f50cda48a6fd
+- README bytes captured: 17881
 - README truncated at capture limit: False
 - Repository ID: 1307096111
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:34:12+00:00
+- Captured: 2026-12-15T09:12:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,11 +66,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 18,352,526 |
-| TypeScript | 490,446 |
-| CSS | 59,692 |
+| Python | 18,949,761 |
+| TypeScript | 501,447 |
+| CSS | 60,050 |
 | JavaScript | 21,657 |
-| Dockerfile | 8,598 |
+| Dockerfile | 8,736 |
 | Shell | 1,650 |
 | HTML | 578 |
 
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 43
-- Forks at capture: 16
-- Last updated: 2026-12-02T23:13:09Z
-- Last pushed: 2026-12-05T22:41:15Z
+- Stars at capture: 44
+- Forks at capture: 18
+- Last updated: 2026-12-08T14:46:19Z
+- Last pushed: 2026-12-12T18:34:25Z
 - Topics: amazon-bedrock, amazon-neptune, amazon-opensearch, aws, generative-ai, graphrag, hexagonal-architecture, hipporag, incremental-indexing, knowledge-graph, lightrag, llm, multilingual, ontology, python, rag, raptor, retrieval-augmented-generation
 
 ## Required manual review

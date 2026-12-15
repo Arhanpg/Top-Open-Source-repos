@@ -6,8 +6,8 @@
 - Repository: [aws/aws-durable-execution-sdk-go](https://github.com/aws/aws-durable-execution-sdk-go)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-durable-execution-sdk-go/blob/main/README.md)
-- README blob SHA: ef9de3a9e826511e6edcdc3338c4fe6a116c3eea
-- README bytes captured: 65005
+- README blob SHA: fc17a2654db5eebcd4acb3166b8a67eda50c70ce
+- README bytes captured: 65370
 - README truncated at capture limit: False
 - Repository ID: 1309068111
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:06:18+00:00
+- Captured: 2026-12-15T05:56:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 3,820,868 |
+| Go | 3,892,620 |
 | Shell | 8,549 |
 | Makefile | 440 |
 
@@ -104,10 +104,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 11
-- Forks at capture: 8
-- Last updated: 2026-11-10T23:06:25Z
-- Last pushed: 2026-12-05T21:12:11Z
+- Stars at capture: 12
+- Forks at capture: 9
+- Last updated: 2026-12-07T08:35:11Z
+- Last pushed: 2026-12-13T07:28:00Z
 - Topics: aws-lambda, durable-execution, durable-functions, durable-workflows, go, golang, lambda-functions
 
 ## Required manual review

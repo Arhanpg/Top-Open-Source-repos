@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:22:23+00:00
+- Captured: 2026-12-15T08:55:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,14 +50,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 39,913,889 |
-| Shell | 2,043,370 |
-| HCL | 1,384,966 |
-| Python | 462,288 |
-| Go Template | 412,137 |
-| Makefile | 47,250 |
-| Starlark | 44,182 |
-| Dockerfile | 25,874 |
+| Go | 42,421,816 |
+| Shell | 2,839,750 |
+| HCL | 1,385,421 |
+| Python | 562,250 |
+| Go Template | 412,294 |
+| Starlark | 57,078 |
+| Makefile | 47,741 |
+| Dockerfile | 25,922 |
 | JavaScript | 23,510 |
 | CSS | 20,167 |
 | HTML | 14,266 |
@@ -69,7 +69,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - go.mod (capture: captured) — dependency clues: bitbucket.org/creachadair/stringset, cel.dev/expr, cloud.google.com/go, cloud.google.com/go/accesscontextmanager, cloud.google.com/go/advisorynotifications, cloud.google.com/go/agentidentity, cloud.google.com/go/agentregistry, cloud.google.com/go/aiplatform, cloud.google.com/go/alloydb, cloud.google.com/go/analytics, cloud.google.com/go/apigateway, cloud.google.com/go/apigeeregistry, cloud.google.com/go/apihub, cloud.google.com/go/apikeys, cloud.google.com/go/appengine, cloud.google.com/go/apphub, cloud.google.com/go/artifactregistry, cloud.google.com/go/asset, cloud.google.com/go/assuredworkloads, cloud.google.com/go/auth
 - Makefile (capture: captured)
 - .devcontainer/Dockerfile (capture: captured)
-- mockgcp/go.mod (capture: captured) — dependency clues: bitbucket.org/creachadair/stringset, cel.dev/expr, cloud.google.com/go, cloud.google.com/go/accesscontextmanager, cloud.google.com/go/agentidentity, cloud.google.com/go/aiplatform, cloud.google.com/go/alloydb, cloud.google.com/go/analytics, cloud.google.com/go/apigateway, cloud.google.com/go/apihub, cloud.google.com/go/apikeys, cloud.google.com/go/appengine, cloud.google.com/go/apphub, cloud.google.com/go/artifactregistry, cloud.google.com/go/asset, cloud.google.com/go/assuredworkloads, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/backupdr, cloud.google.com/go/batch
+- mockgcp/go.mod (capture: captured) — dependency clues: bitbucket.org/creachadair/stringset, cel.dev/expr, cloud.google.com/go, cloud.google.com/go/accesscontextmanager, cloud.google.com/go/advisorynotifications, cloud.google.com/go/agentidentity, cloud.google.com/go/aiplatform, cloud.google.com/go/alloydb, cloud.google.com/go/analytics, cloud.google.com/go/apigateway, cloud.google.com/go/apihub, cloud.google.com/go/apikeys, cloud.google.com/go/appengine, cloud.google.com/go/apphub, cloud.google.com/go/artifactregistry, cloud.google.com/go/asset, cloud.google.com/go/assuredworkloads, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/backupdr
 - mockgcp/Makefile (capture: captured)
 - operator/Dockerfile (capture: captured)
 
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1097
-- Forks at capture: 421
-- Last updated: 2026-12-05T00:48:42Z
-- Last pushed: 2026-12-06T09:17:18Z
+- Stars at capture: 1099
+- Forks at capture: 418
+- Last updated: 2026-12-13T07:20:35Z
+- Last pushed: 2026-12-13T14:42:05Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [google/webcrypto.dart](https://github.com/google/webcrypto.dart)
 - Default branch: master
 - README: [Open upstream README](https://github.com/google/webcrypto.dart/blob/master/README.md)
-- README blob SHA: 893d47d23390ad0eb979d81e1d1836091db0d039
-- README bytes captured: 5664
+- README blob SHA: 3c1b0aba8edc57631510001b6a69e011f22520da
+- README bytes captured: 5706
 - README truncated at capture limit: False
 - Repository ID: 286499311
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:22:10+00:00
+- Captured: 2026-12-15T09:01:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Dart | 964,080 |
+| Dart | 1,038,932 |
 | C++ | 25,194 |
 | CMake | 19,752 |
 | Shell | 7,499 |
@@ -90,8 +90,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 114
 - Forks at capture: 119
-- Last updated: 2026-11-28T11:40:43Z
-- Last pushed: 2026-12-01T14:14:33Z
+- Last updated: 2026-12-07T17:22:59Z
+- Last pushed: 2026-12-13T13:08:29Z
 - Topics: crypto, cryptography, dart, flutter, webcrypto
 
 ## Required manual review

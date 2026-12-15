@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T14:53:00+00:00
+- Generated: 2026-12-15T09:24:35+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: Makefile, package.json, source/package.json, source/api-services/package.json, source/cli/package.json, source/common/package.json
 - Sampled source files: source/api-services/lib/agent-spaces/index.js, source/api-services/lib/integrations/aidevops/index.js, source/api-services/lib/investigations/index.js, source/api-services/lib/validation/index.ts
 - Git tree state: captured
-- Evidence fingerprint: a7bf5fa66bfc2ea2d0b6f1d5a3dcf92e667f17a7c2584399bdf0f9ee4f33afc3
+- Evidence fingerprint: 65f7557baf00ee4414e8951839cedb8ccf8dbe5df150fd031f72febfc43052b2
 
 ## Unverified / unknown
 

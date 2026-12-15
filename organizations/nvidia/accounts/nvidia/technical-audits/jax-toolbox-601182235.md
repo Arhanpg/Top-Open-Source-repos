@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T16:12:29+00:00
+- Generated: 2026-12-15T09:48:05+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, Jupyter Notebook, Shell, Dockerfile, Makefile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: cloudpickle, cuda-python, cupy-cuda13x, fern-api, flax, grpcio, ipython, jax, jaxtyping, numpy, packaging, pandas, prettytable, protobuf, psutil, pyarrow, requests, uncertainties, vllm
 - Build/package tools: npm-compatible manifest, Python project manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, package.json, jax-inference-offloading/pyproject.toml, jax-inference-offloading/setup.py, .github/triage/pyproject.toml, .github/container/nsys_jax/pyproject.toml
 - Sampled source files: .github/triage/jax_toolbox_triage/main.py, .github/actions/eks-jobset/read-pod-exit-code.sh, .github/actions/with-post-step/main.js, .github/container/alphafold_files/af3_inference_benchmark.py
 - Git tree state: captured
-- Evidence fingerprint: e182ffc4bdb222606ba40aca8c96f5f28c612052826560520a7e6fb5f17978b6
+- Evidence fingerprint: 61729bbc1443bc2928adc4242b9c39b92f78a6b0035eff5f0d1b95748c45ca92
 
 ## Unverified / unknown
 

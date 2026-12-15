@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-15T09:45:56+00:00'
+evidence_fingerprint: 2480aff07964029f44d8f6edfb59b40c2fc486960780fc95844f025e0a5ca436
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-sce-core
+  repository_id: 784359286
+  url: https://github.com/aws-ia/terraform-aws-sce-core
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-08T16:16:17Z'
+  stars: 3
+  readme_url: https://github.com/aws-ia/terraform-aws-sce-core/blob/main/README.md
+  readme_path: README.md
+  readme_sha: de76ac15babcc9cdf0845f846593fa2c51134efa
+  manifest_paths:
+  - Makefile
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  source_files_inspected:
+  - .config/functional_tests/post-entrypoint-helpers.sh
+  - .config/functional_tests/pre-entrypoint-helpers.sh
+  - .config/static_tests/post-entrypoint-helpers.sh
+  - .config/static_tests/pre-entrypoint-helpers.sh
+  repository_tree:
+    status: captured
+    sha: 55ab96c38f8f449eaae3c8591fe41da6bcbfd9e1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This modules deploys the core engine components needed to support EXTERNAL AWS Service Catalog products.
+  why_used: This modules deploys the core engine components needed to support EXTERNAL AWS Service Catalog products.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - HCL
+    - Shell
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .config/functional_tests/post-entrypoint-helpers.sh,
+    .config/functional_tests/pre-entrypoint-helpers.sh, .config/static_tests/post-entrypoint-helpers.sh, .config/static_tests/pre-entrypoint-helpers.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-sce-core/blob/main/README.md
+  path: README.md
+  blob_sha: de76ac15babcc9cdf0845f846593fa2c51134efa
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: b47a1cd28ae4273747503cb95c0426d49b0cd926
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: f3d5a48fdb118812448266d88bb4ab9dfd78246c
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 65b750142539770f9ed874376849368441677f7e
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: 11e2da9f832797db275356d29ba03caf08c12eda
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 40913
+    HCL: 33902
+    Shell: 9941
+    Dockerfile: 1974
+    Makefile: 470
+- type: Git tree
+  status: captured
+  sha: 55ab96c38f8f449eaae3c8591fe41da6bcbfd9e1
+  truncated: false
+- type: source_file
+  path: .config/functional_tests/post-entrypoint-helpers.sh
+  blob_sha: c1c47ee75ac485bed22a8e88fbdf638d7ac63e0e
+  retrieved: true
+- type: source_file
+  path: .config/functional_tests/pre-entrypoint-helpers.sh
+  blob_sha: 60a0ab2da6d25266c8ffad5de9cedf020061acde
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/post-entrypoint-helpers.sh
+  blob_sha: 25fbae1aa44f0e84ef79b958b3e5a8f9dd55800b
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/pre-entrypoint-helpers.sh
+  blob_sha: d24d7a6d08f7a444e1488c8e26a60f6356a7d3cc
+  retrieved: true

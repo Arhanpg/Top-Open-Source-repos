@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T17:03:27+00:00
+- Captured: 2026-12-15T07:55:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 300
+- Stars at capture: 299
 - Forks at capture: 78
-- Last updated: 2026-11-19T19:50:33Z
-- Last pushed: 2026-12-05T17:47:42Z
+- Last updated: 2026-12-11T17:49:30Z
+- Last pushed: 2026-12-12T09:22:05Z
 - Topics: cordova, debugger, extension, intellisense, ionic, vscode
 
 ## Required manual review

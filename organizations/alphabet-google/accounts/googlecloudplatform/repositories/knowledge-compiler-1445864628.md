@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/main/README.md)
-- README blob SHA: 81904bdc427125e0e094a5e148435293c7bddedb
-- README bytes captured: 25538
+- README blob SHA: 7e4315d9c118e822785d7cf2366ba5c268ee8b28
+- README bytes captured: 37716
 - README truncated at capture limit: False
 - Repository ID: 1445864628
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:28:45+00:00
+- Captured: 2026-12-15T09:05:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,16 +50,17 @@ This is repository-owner metadata, not an independently verified technical summa
 - 4-Layer OKF v0.3 Vault Architecture
 - 10 Portable Agent Skills and CLI
 - Using with AI Coding Agents and CI
+- Reproducible Graph Benchmarks
+- Optional Opt-In MCP Server
 - Local-First Privacy and Offline Proof
 - Stability, Troubleshooting, Contributing and Security
 - Release History
-- **v1.3.2** (`Latest`)
+- **v1.4.3** (`Latest`)
+- **v1.4.2**
+- **v1.4.1**
+- **v1.4.0**
+- **v1.3.2**
 - **v1.3.1**
-- **v1.3.0**
-- **v1.2.0**
-- **v1.1.3**
-- **v1.0.0**
-- Disclaimer
 
 ## README section evidence excerpts
 
@@ -87,9 +88,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,869,834 |
+| Python | 2,224,723 |
 | JavaScript | 24,583 |
-| Makefile | 1,680 |
+| HCL | 19,836 |
+| Makefile | 1,883 |
+| Dockerfile | 1,552 |
 
 ## Build and dependency manifest paths
 
@@ -97,6 +100,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - Makefile (capture: captured)
 - pyproject.toml (capture: captured) — dependency clues: openpyxl, pypdf, pytest, python-docx, python-pptx, pyyaml
+- deploy/cloudrun-mcp/Dockerfile (capture: captured)
+- deploy/cloudrun-mcp/requirements.txt (capture: captured) — dependency clues: PyJWT, PyYAML, google-cloud-storage
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -107,10 +112,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 174
-- Forks at capture: 13
-- Last updated: 2026-12-06T09:18:08Z
-- Last pushed: 2026-12-03T16:17:09Z
+- Stars at capture: 297
+- Forks at capture: 21
+- Last updated: 2026-12-13T11:33:03Z
+- Last pushed: 2026-12-11T21:02:02Z
 - Topics: agent-memory, agent-skills, ai-agents, antigravity, gemini-cli, knowledge-base, knowledge-graph, llm-wiki, markdown, obsidian, okf, open-knowledge-format, python, webgl, wikiskill
 
 ## Required manual review

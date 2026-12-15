@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:47:22+00:00
+- Captured: 2026-12-15T08:25:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 886,504 |
+| TypeScript | 891,868 |
 | Python | 123,965 |
 | Shell | 42,635 |
 | JavaScript | 2,166 |
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - package.json (capture: captured) — dependency clues: @eslint/js, @types/node, eslint, eslint-config-prettier, prettier, typescript, typescript-eslint
 - source/constructs/package.json (capture: captured) — dependency clues: @tsconfig/node-lts, aws-cdk, aws-cdk-lib, constructs, vitest
-- source/lambda/package.json (capture: captured) — dependency clues: @aws-sdk/client-athena, @aws-sdk/client-bedrock-runtime, @aws-sdk/client-cloudformation, @aws-sdk/client-dynamodb, @aws-sdk/client-iam, @aws-sdk/client-lambda, @aws-sdk/client-organizations, @aws-sdk/client-s3, @aws-sdk/client-sfn, @aws-sdk/client-sts, @aws-sdk/lib-dynamodb, @types/aws-lambda, @types/js-yaml, aws-sdk-client-mock, js-yaml, vitest
+- source/lambda/package.json (capture: captured) — dependency clues: @aws-sdk/client-athena, @aws-sdk/client-bedrock-runtime, @aws-sdk/client-cloudformation, @aws-sdk/client-dynamodb, @aws-sdk/client-iam, @aws-sdk/client-lambda, @aws-sdk/client-organizations, @aws-sdk/client-s3, @aws-sdk/client-sfn, @aws-sdk/client-sts, @aws-sdk/lib-dynamodb, @smithy/core, @types/aws-lambda, @types/js-yaml, aws-sdk-client-mock, js-yaml, vitest
 - source/shared/package.json (capture: captured)
 - source/website/package.json (capture: captured) — dependency clues: @cloudscape-design/collection-hooks, @cloudscape-design/components, @cloudscape-design/global-styles, @react-router/dev, @react-router/node, @testing-library/dom, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/react, @types/react-dom, isbot, jsdom, react, react-dom, react-router, vite, vite-tsconfig-paths, vitest
 
@@ -118,9 +118,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 17
-- Forks at capture: 3
+- Forks at capture: 4
 - Last updated: 2026-11-04T15:10:54Z
-- Last pushed: 2026-12-03T00:30:16Z
+- Last pushed: 2026-12-07T17:21:09Z
 - Topics: aws
 
 ## Required manual review

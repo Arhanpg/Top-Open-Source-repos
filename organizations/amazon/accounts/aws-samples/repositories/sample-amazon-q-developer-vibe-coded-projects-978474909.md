@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-amazon-q-developer-vibe-coded-projects](https://github.com/aws-samples/sample-amazon-q-developer-vibe-coded-projects)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-amazon-q-developer-vibe-coded-projects/blob/main/README.md)
-- README blob SHA: 3b4277088613a74d7b08aca5f9b5405a9b797d7f
-- README bytes captured: 4089
+- README blob SHA: 1cc5ca4b2f682939605faf1f412c909a87017272
+- README bytes captured: 3445
 - README truncated at capture limit: False
 - Repository ID: 978474909
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T05:19:34+00:00
+- Captured: 2026-12-15T06:22:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,13 +56,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 669,991 |
-| JavaScript | 64,198 |
+| TypeScript | 679,142 |
 | CSS | 53,198 |
-| Python | 30,669 |
+| JavaScript | 11,572 |
 | Shell | 6,497 |
 | Dockerfile | 1,494 |
-| HTML | 1,263 |
+| HTML | 732 |
 
 ## Build and dependency manifest paths
 
@@ -86,8 +85,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT-0
 - Stars at capture: 4
 - Forks at capture: 5
-- Last updated: 2026-10-26T22:00:38Z
-- Last pushed: 2026-03-07T02:41:21Z
+- Last updated: 2026-12-08T04:26:57Z
+- Last pushed: 2026-12-08T22:48:04Z
 - Topics: Not supplied
 
 ## Required manual review

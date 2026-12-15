@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-codicons](https://github.com/microsoft/vscode-codicons)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-codicons/blob/main/README.md)
-- README blob SHA: 700b8e964f25a26e446511ba05725fba33499b22
-- README bytes captured: 6722
+- README blob SHA: d72264a718460b7079118fc4f35a5b70f70fd688
+- README bytes captured: 6838
 - README truncated at capture limit: False
 - Repository ID: 215193343
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T16:59:51+00:00
+- Captured: 2026-12-15T07:48:36+00:00
 
 ### Short excerpt (up to 300 words)
 
-> You can use the After cloning this repo,
+> You can use the Use Node.js 24.14.1 or
 
 ### README headings
 
@@ -53,7 +53,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Technology and requirements: Install dependencies
 
-> After cloning this repo,
+> Use Node.js 24.14.1 or
 
 ## GitHub language statistics
 
@@ -63,7 +63,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | JavaScript | 72,304 |
 | Handlebars | 25,810 |
-| Dockerfile | 896 |
+| Dockerfile | 864 |
 
 ## Build and dependency manifest paths
 
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 1181
-- Forks at capture: 216
-- Last updated: 2026-12-02T12:07:37Z
-- Last pushed: 2026-12-04T14:30:07Z
+- Stars at capture: 1183
+- Forks at capture: 217
+- Last updated: 2026-12-10T01:27:17Z
+- Last pushed: 2026-12-10T01:19:53Z
 - Topics: Not supplied
 
 ## Required manual review

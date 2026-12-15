@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:08:14+00:00
+- Generated: 2026-12-15T09:48:28+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Java, Shell, JavaScript, Kotlin, CAP CDS
+- Languages: Java, JavaScript, Shell, Kotlin, CAP CDS
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @sap/cds-lsp
 - Build/package tools: Gradle build file, npm-compatible manifest
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: src/js/codestyle/patchJavaSrc.js, src/js/usersettings/patchUserSettingsJavaSrc.js, src/js/util/string.js, src/main/java/com/sap/cap/cds/intellij/CdsFileType.java
+Architecture is not interpreted in evidence-only mode. Sampled source files: src/js/codestyle/patchJavaSrc.js, src/js/usersettings/patchUserSettingsJavaSrc.js, src/js/util/java.js, src/js/util/string.js
 
 ## Setup and usage
 
@@ -58,9 +58,9 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - README: https://github.com/cap-js/cds-intellij/blob/main/README.md
 - README SHA: 8b48cb2b5bddc4cd7406d9e0f27c2151ef19b06f
 - Manifests: build.gradle, lsp/package.json
-- Sampled source files: src/js/codestyle/patchJavaSrc.js, src/js/usersettings/patchUserSettingsJavaSrc.js, src/js/util/string.js, src/main/java/com/sap/cap/cds/intellij/CdsFileType.java
+- Sampled source files: src/js/codestyle/patchJavaSrc.js, src/js/usersettings/patchUserSettingsJavaSrc.js, src/js/util/java.js, src/js/util/string.js
 - Git tree state: captured
-- Evidence fingerprint: 88e00d3311508b9e7bb615b8ba130536066e45aa645ce505a55e76481bfb2b55
+- Evidence fingerprint: 154481951b6ab44bcc2ec4de4dc47d38004e18c496400547507ba1d0426a2de0
 
 ## Unverified / unknown
 

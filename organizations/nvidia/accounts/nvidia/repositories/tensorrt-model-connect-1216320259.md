@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:16:11+00:00
+- Captured: 2026-12-15T07:01:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,14 +63,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 43,355,267 |
-| C++ | 32,119,208 |
-| C | 1,115,039 |
-| CMake | 855,391 |
-| Cuda | 463,346 |
-| JavaScript | 90,348 |
+| Python | 60,302,104 |
+| C++ | 44,471,458 |
+| C | 1,566,712 |
+| CMake | 1,369,930 |
+| Cuda | 468,843 |
+| JavaScript | 96,967 |
 | CSS | 5,429 |
-| Dockerfile | 3,887 |
+| Dockerfile | 3,926 |
 | Shell | 1,567 |
 
 ## Build and dependency manifest paths
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Dockerfile (capture: captured)
 - pyproject.toml (capture: captured) — dependency clues: Pillow, PyYAML, apache-tvm-ffi, cuda-python, fastapi, httpx, huggingface_hub, jsonschema, ml_dtypes, numpy, nvidia-cutlass-dsl, onnx, pydantic, pytest, python-multipart, safetensors, sentencepiece, starlette, tensorrt, tensorrt-edgellm
 - website/package.json (capture: captured) — dependency clues: @docusaurus/core, @docusaurus/preset-classic, @docusaurus/theme-mermaid, @mdx-js/react, @mermaid-js/layout-elk, @viz-js/viz, clsx, prism-react-renderer
-- apps/aiperf_qual/requirements.txt (capture: captured) — dependency clues: aiperf, datasets, h5py, huggingface_hub, numpy, pillow, pycocotools, pyyaml, sacrebleu, scipy, soundfile, transformers
+- apps/aiperf_qual/requirements.txt (capture: captured) — dependency clues: aiperf, datasets, h5py, huggingface_hub, numpy, pillow, pycocotools, pyyaml, rouge-score, sacrebleu, scipy, soundfile, transformers
 - apps/perf_serving/requirements.txt (capture: captured) — dependency clues: accelerate, diffusers, fastapi, numpy, pillow, python-multipart, soundfile, timm, uvicorn
 
 - Manifest scan truncated by GitHub: False
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 307
-- Forks at capture: 90
-- Last updated: 2026-12-02T19:29:57Z
-- Last pushed: 2026-12-05T07:03:34Z
+- Stars at capture: 312
+- Forks at capture: 89
+- Last updated: 2026-12-11T21:28:38Z
+- Last pushed: 2026-12-11T21:52:47Z
 - Topics: ai-agents, ai-native, cpp, huggingface, inference, pytorch
 
 ## Required manual review

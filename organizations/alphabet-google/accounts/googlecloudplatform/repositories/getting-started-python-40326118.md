@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:23:18+00:00
+- Captured: 2026-12-15T07:56:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,11 +49,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 78,894 |
+| Python | 119,102 |
 | Shell | 43,545 |
-| HTML | 19,883 |
-| Dockerfile | 3,166 |
-| Makefile | 1,334 |
+| HTML | 13,330 |
+| Dockerfile | 1,704 |
 
 ## Build and dependency manifest paths
 
@@ -61,10 +60,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - requirements.txt (capture: captured) — dependency clues: flake8, nox, pytest, requests
 - authenticating-users/requirements.txt (capture: captured) — dependency clues: Flask, cryptography, python-jose, requests
-- bookshelf/Dockerfile (capture: captured)
-- bookshelf/requirements.txt (capture: captured) — dependency clues: Flask, google-cloud-error-reporting, google-cloud-firestore, google-cloud-logging, google-cloud-storage, gunicorn, six
+- bookshelf/requirements.txt (capture: captured) — dependency clues: Flask, google-api-core, google-cloud-firestore, google-cloud-storage, gunicorn
 - gce/requirements.txt (capture: captured) — dependency clues: flask, gunicorn, honcho
-- optional-kubernetes-engine/Dockerfile (capture: captured)
+- sessions/requirements.txt (capture: captured) — dependency clues: flask, google-cloud-firestore
+- .kokoro/docker/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -76,9 +75,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 818
-- Forks at capture: 570
-- Last updated: 2026-11-19T19:40:18Z
-- Last pushed: 2026-06-17T15:44:50Z
+- Forks at capture: 572
+- Last updated: 2026-12-11T02:08:36Z
+- Last pushed: 2026-12-11T04:52:27Z
 - Topics: samples
 
 ## Required manual review

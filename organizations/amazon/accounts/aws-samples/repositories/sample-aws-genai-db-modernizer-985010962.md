@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T06:40:24+00:00
+- Captured: 2026-12-15T07:18:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 15
+- Stars at capture: 16
 - Forks at capture: 21
-- Last updated: 2026-11-13T11:27:10Z
-- Last pushed: 2026-12-04T22:18:11Z
+- Last updated: 2026-12-12T16:05:27Z
+- Last pushed: 2026-12-12T19:31:46Z
 - Topics: ai-agents, amazon-bedrock, anthropic, aurora, aws, claude, claude-code, database-assessment, database-migration, database-modernization, documentdb, dynamodb, elasticache, generative-ai, llm, mysql, opensearch, polyglot-persistence, postgresql, schema-design
 
 ## Required manual review

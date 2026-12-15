@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T16:09:08+00:00'
-evidence_fingerprint: 359ac3ae21e7f3110ab6f9d71e82dc69873a0bc25a1b5fcefeec92de1e844e4d
+generated_at: '2026-12-15T09:39:24+00:00'
+evidence_fingerprint: 8f59d9a1217491f2a09ef00f7d94687ec494f5d921bd9b595d67254f5b32b7ed
 repository_metadata:
   company: Siemens
   account: Siemens
@@ -15,18 +15,18 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T19:43:37Z'
-  stars: 86
+  pushed_at: '2026-12-12T12:06:28Z'
+  stars: 89
   readme_url: https://github.com/siemens/element/blob/main/README.md
   readme_path: README.md
   readme_sha: 742eb878c8b161f46632e65342f6831616e0b9d7
   manifest_paths:
   - package.json
   - pyproject.toml
-  - projects/angular-api-docs-extractor/package.json
-  - projects/angular-api-docs-zensical/pyproject.toml
   - projects/charts-ng/package.json
   - projects/dashboards-demo/package.json
+  - projects/dashboards-ng/package.json
+  - projects/element-docs-extractor/package.json
   source_files_inspected:
   - projects/dashboards-demo/src/app/widgets/charts/index.ts
   - projects/dashboards-demo/src/app/widgets/contact-widget/index.ts
@@ -34,7 +34,7 @@ repository_metadata:
   - projects/dashboards-demo/src/app/widgets/weather/index.ts
   repository_tree:
     status: captured
-    sha: 9d5277446798e8549965da7745ce7ed0e14991f9
+    sha: 2045a299f5509182f149b106a083911324dcb9c3
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -97,9 +97,11 @@ analysis:
     - '@semantic-release/exec'
     - '@semantic-release/git'
     - '@siemens-ux/design-tokens'
-    - '@siemens/angular-api-docs-extractor'
     - '@siemens/commitlint-config'
+    - '@siemens/element-docs-extractor'
     - '@siemens/element-icons'
+    - '@siemens/element-ng'
+    - '@siemens/element-theme'
     - '@siemens/eslint-config-angular'
     - '@siemens/eslint-plugin-defaultvalue'
     - '@siemens/ngx-datatable'
@@ -116,7 +118,6 @@ analysis:
     - '@vitest/browser-playwright'
     - '@vitest/coverage-v8'
     - '@vitest/eslint-plugin'
-    - Jinja2
     - ag-grid-angular
     - ag-grid-community
     - angular-eslint
@@ -160,7 +161,7 @@ analysis:
     - remark-parse
     - rimraf
     - rxjs
-    - siemens-angular-api-docs-zensical
+    - siemens-element-docs-zensical
     - typescript
     - unified
     - zensical
@@ -188,41 +189,41 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 423dc1fad4266ea96b911423a34c6231e73a687e
+  blob_sha: 92b18ebc324fc7e7c3d7092bf2b7be717dcf5e19
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: abd6ce2815d0b690644b7f6ef77ad8edc3000d07
-  retrieved: true
-- type: manifest
-  path: projects/angular-api-docs-extractor/package.json
-  blob_sha: b28db326def5619e5da19d4654bebcdeec58f79c
-  retrieved: true
-- type: manifest
-  path: projects/angular-api-docs-zensical/pyproject.toml
-  blob_sha: 911d8ee9eb62c08e738e4983221b1e00838fc092
+  blob_sha: 2a8e2190dc0235423ea9cbcc4a36f6a6f5cfddb8
   retrieved: true
 - type: manifest
   path: projects/charts-ng/package.json
-  blob_sha: a9379f93ab97174ccf0316c99e2a1d7e5ed182bc
+  blob_sha: 4a819ff17ac081b50c64ca14e3aca4ef9a875cae
   retrieved: true
 - type: manifest
   path: projects/dashboards-demo/package.json
-  blob_sha: 6518b9c3174660f4ba351f4458f6b19ef4cb8c1b
+  blob_sha: 9839c5d331bbf0c1134d62753b66606c064fe111
+  retrieved: true
+- type: manifest
+  path: projects/dashboards-ng/package.json
+  blob_sha: 12fc05c00c31edc1b9d2f6641a37e332e3891502
+  retrieved: true
+- type: manifest
+  path: projects/element-docs-extractor/package.json
+  blob_sha: 44a18f46ea27d7f34787f9c997879b1084b035f5
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 6410395
-    HTML: 1189015
-    SCSS: 678273
-    Python: 66398
-    JavaScript: 40565
-    Jinja: 22703
-    CSS: 12580
+    TypeScript: 6441379
+    HTML: 1192184
+    SCSS: 681202
+    Python: 57834
+    JavaScript: 51328
+    Jinja: 17761
+    CSS: 11448
     Shell: 7630
 - type: Git tree
   status: captured
-  sha: 9d5277446798e8549965da7745ce7ed0e14991f9
+  sha: 2045a299f5509182f149b106a083911324dcb9c3
   truncated: false
 - type: source_file
   path: projects/dashboards-demo/src/app/widgets/charts/index.ts

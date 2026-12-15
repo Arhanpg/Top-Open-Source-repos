@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T17:37:52+00:00
+- Captured: 2026-12-15T08:51:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,7 +69,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 2,484,257 |
+| TypeScript | 2,485,950 |
 | JavaScript | 552,769 |
 | HTML | 209,803 |
 | CSS | 3,066 |
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1998
-- Forks at capture: 393
-- Last updated: 2026-12-03T09:18:21Z
-- Last pushed: 2026-12-05T21:15:07Z
+- Stars at capture: 1999
+- Forks at capture: 394
+- Last updated: 2026-12-12T18:48:23Z
+- Last pushed: 2026-12-11T23:28:27Z
 - Topics: dap, debug, hacktoberfest, vscode, vscode-extension
 
 ## Required manual review

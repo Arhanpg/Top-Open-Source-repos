@@ -6,8 +6,8 @@
 - Repository: [SAP/ui5-language-assistant](https://github.com/SAP/ui5-language-assistant)
 - Default branch: master
 - README: [Open upstream README](https://github.com/SAP/ui5-language-assistant/blob/master/README.md)
-- README blob SHA: dd5b8ae47087153072c537b3db6d3b86c01bc367
-- README bytes captured: 4394
+- README blob SHA: 50b9a9fc11a01a1e8ae51e570ab5a652f3855654
+- README bytes captured: 4262
 - README truncated at capture limit: False
 - Repository ID: 246264320
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:32:29+00:00
+- Captured: 2026-12-15T08:19:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,7 +48,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,690,728 |
+| TypeScript | 1,690,575 |
 | JavaScript | 50,133 |
 | CAP CDS | 42,048 |
 | HTML | 7,932 |
@@ -75,9 +75,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 58
-- Forks at capture: 27
+- Forks at capture: 26
 - Last updated: 2026-11-12T21:41:49Z
-- Last pushed: 2026-11-24T06:58:09Z
+- Last pushed: 2026-12-11T16:48:23Z
 - Topics: language-server, openui5, sapui5, ui5, vscode-extension
 
 ## Required manual review

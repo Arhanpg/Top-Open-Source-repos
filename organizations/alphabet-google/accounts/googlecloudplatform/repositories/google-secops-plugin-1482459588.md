@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/google-secops-plugin](https://github.com/GoogleCloudPlatform/google-secops-plugin)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/google-secops-plugin/blob/main/README.md)
-- README blob SHA: 3623ef02769348c20fa4d155d0abafcb22f3d506
-- README bytes captured: 16699
+- README blob SHA: 817e2c7a0a371c7bae4da70c7ed984a384199c65
+- README bytes captured: 19691
 - README truncated at capture limit: False
 - Repository ID: 1482459588
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:52:33+00:00
+- Captured: 2026-12-15T08:25:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,6 +37,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Bundled Skills (`skills/`)
 - Always-On Operational Guardrails (`rules/AGENTS.md`)
 - Prerequisites & Google Cloud Setup
+- Required: write Workforce Identity credentials to ADC for the SecOps MCP server
+- Optional: authenticate gcloud CLI sessions separately
 - Privacy, Data Governance & Telemetry
 - Use Google Cloud Gemini Instead of Consumer Gemini
 - Verify & Toggle Antigravity Telemetry
@@ -68,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 20,919 |
+| Python | 52,810 |
 
 ## Build and dependency manifest paths
 
@@ -85,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 0
+- Stars at capture: 1
 - Forks at capture: 1
-- Last updated: 2026-12-03T17:43:13Z
-- Last pushed: 2026-12-03T17:43:08Z
+- Last updated: 2026-12-06T17:10:56Z
+- Last pushed: 2026-12-10T15:42:39Z
 - Topics: Not supplied
 
 ## Required manual review

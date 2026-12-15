@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:23:47+00:00
+- Captured: 2026-12-15T07:53:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,22 +52,22 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 51,367,595 |
-| Python | 6,790,964 |
-| HTML | 1,936,276 |
-| JavaScript | 1,455,330 |
-| TypeScript | 1,225,838 |
-| Go | 688,332 |
-| SCSS | 560,144 |
-| Shell | 272,632 |
+| Jupyter Notebook | 51,100,387 |
+| Python | 6,405,947 |
+| HTML | 1,767,179 |
+| JavaScript | 1,444,653 |
+| Go | 880,102 |
+| TypeScript | 736,107 |
+| Shell | 272,628 |
 | CSS | 248,777 |
-| Dockerfile | 41,601 |
 | PLpgSQL | 32,919 |
 | Dart | 32,517 |
+| Dockerfile | 28,412 |
 | C++ | 25,163 |
 | HCL | 24,492 |
 | Makefile | 23,825 |
 | CMake | 19,547 |
+| SCSS | 4,485 |
 | Ruby | 2,803 |
 | Swift | 2,305 |
 | C | 1,425 |
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 18040
-- Forks at capture: 4545
-- Last updated: 2026-12-06T06:30:27Z
-- Last pushed: 2026-12-04T16:30:27Z
+- Stars at capture: 18098
+- Forks at capture: 4550
+- Last updated: 2026-12-13T14:39:59Z
+- Last pushed: 2026-12-12T08:43:22Z
 - Topics: agents, gcp, gemini, gemini-api, gemini-platform, gen-ai, generative-ai, google, google-cloud, google-gemini, langchain, large-language-models, llm, vertex-ai, vertex-ai-gemini-api, vertexai
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T22:03:13+00:00
+- Captured: 2026-12-15T08:31:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -113,10 +113,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 4
+- Stars at capture: 5
 - Forks at capture: 0
-- Last updated: 2026-11-30T23:44:12Z
-- Last pushed: 2026-12-05T22:55:32Z
+- Last updated: 2026-12-10T04:48:08Z
+- Last pushed: 2026-12-10T22:57:23Z
 - Topics: agentic-ai, ai-agents, amazon-bedrock, aws, bedrock-agentcore, generative-ai, multi-agent, step-functions, terraform, yaml
 
 ## Required manual review

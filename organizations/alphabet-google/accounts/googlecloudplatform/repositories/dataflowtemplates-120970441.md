@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/DataflowTemplates](https://github.com/GoogleCloudPlatform/DataflowTemplates)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/DataflowTemplates/blob/main/README.md)
-- README blob SHA: 56e2893eab7cc917112ae5376915f8dc3ec53eb4
-- README bytes captured: 24160
+- README blob SHA: 2be3265fe9b2fd98e6ebfaaea21ae03f234732c7
+- README bytes captured: 24177
 - README truncated at capture limit: False
 - Repository ID: 120970441
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:14:47+00:00
+- Captured: 2026-12-15T06:54:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,11 +59,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 23,803,782 |
+| Java | 24,054,593 |
 | HCL | 1,494,352 |
-| Python | 531,216 |
-| PLSQL | 240,388 |
-| Go | 100,706 |
+| Python | 541,397 |
+| PLSQL | 242,183 |
+| Go | 102,230 |
 | JavaScript | 34,339 |
 | Shell | 20,841 |
 | Smarty | 18,486 |
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1318
-- Forks at capture: 1118
-- Last updated: 2026-12-03T09:35:56Z
-- Last pushed: 2026-12-06T04:06:38Z
+- Stars at capture: 1320
+- Forks at capture: 1120
+- Last updated: 2026-12-10T06:34:15Z
+- Last pushed: 2026-12-11T21:19:43Z
 - Topics: apache-beam, bigquery, bigtable, dataflow-templates, google-cloud-dataflow, google-cloud-spanner, google-cloud-storage
 
 ## Required manual review

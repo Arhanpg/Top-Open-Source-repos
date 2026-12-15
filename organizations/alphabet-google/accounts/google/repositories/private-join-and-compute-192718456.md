@@ -6,8 +6,8 @@
 - Repository: [google/private-join-and-compute](https://github.com/google/private-join-and-compute)
 - Default branch: master
 - README: [Open upstream README](https://github.com/google/private-join-and-compute/blob/master/README.md)
-- README blob SHA: c94ad5d41c88b2ec3735a9d51e6427f74a88ea6a
-- README bytes captured: 7183
+- README blob SHA: 86a9448178863a86c9f2f9aa9c91e7ea4f89e7c8
+- README bytes captured: 7753
 - README truncated at capture limit: False
 - Repository ID: 192718456
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T15:18:59+00:00
+- Captured: 2026-12-15T06:09:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,6 +36,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Caveats
 - Security Model
 - Maliciously Chosen Inputs
+- Duplicate Identifiers
 - Leakage from Intersection-Sum with Cardinality.
 - Disclaimers
 - Acknowledgements
@@ -54,10 +55,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 726,823 |
-| Python | 85,312 |
-| Starlark | 34,785 |
-| Java | 27,208 |
+| C++ | 762,868 |
+| Python | 79,775 |
+| Starlark | 37,733 |
+| Java | 25,717 |
+| C | 6,490 |
 | NASL | 1,309 |
 
 ## Build and dependency manifest paths
@@ -75,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 860
-- Forks at capture: 162
-- Last updated: 2026-11-24T04:23:33Z
-- Last pushed: 2026-03-09T19:05:34Z
+- Stars at capture: 863
+- Forks at capture: 164
+- Last updated: 2026-12-09T21:58:38Z
+- Last pushed: 2026-12-12T08:55:41Z
 - Topics: Not supplied
 
 ## Required manual review

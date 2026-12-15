@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:25:10+00:00
+- Captured: 2026-12-15T07:54:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 153
 - Forks at capture: 60
 - Last updated: 2026-12-02T01:07:57Z
-- Last pushed: 2026-12-05T00:45:02Z
+- Last pushed: 2026-12-13T01:44:57Z
 - Topics: hana, orm, python, sap-hana, sqlalchemy
 
 ## Required manual review

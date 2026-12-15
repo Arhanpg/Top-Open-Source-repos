@@ -6,11 +6,11 @@
 - Repository: [MicrosoftDocs/power-pages-docs](https://github.com/MicrosoftDocs/power-pages-docs)
 - Default branch: main
 - README: [Open upstream README](https://github.com/MicrosoftDocs/power-pages-docs/blob/main/README.md)
-- README blob SHA: 824a7c6d569a5b6bdddf8e1ee9d0f166fa81cf89
-- README bytes captured: 373
+- README blob SHA: Not captured
+- README bytes captured: 0
 - README truncated at capture limit: False
 - Repository ID: 496354263
-- Evidence state: evidence captured; manual review pending
+- Evidence state: evidence capture incomplete
 - Manual review: manual technical interpretation pending
 
 ## Upstream description
@@ -21,25 +21,23 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ## README capture
 
-- Status: captured
-- Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:14:54+00:00
+- Status: unavailable
+- Unavailable reason: GitHub returned 404 for a README
+- Captured: 2026-12-15T05:24:35+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This project has adopted the Microsoft Open Source Code of Conduct. For more information see the Code of Conduct FAQ or contact opencode@microsoft.com with any
+> No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
-- Microsoft Open Source Code of Conduct
+- No headings captured
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Introduction: Microsoft Open Source Code of Conduct
-
-> This project has adopted the Microsoft Open Source Code of Conduct. For more information see the Code of Conduct FAQ or contact opencode@microsoft.com with any
+No selected README section excerpts were captured.
 
 ## GitHub language statistics
 
@@ -56,7 +54,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - No recognised manifests found or captured
 
 - Manifest scan truncated by GitHub: False
-- Manifest capture state: none_found
+- Manifest capture state: unavailable
 
 ## Lifecycle metadata
 
@@ -67,7 +65,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 39
 - Forks at capture: 72
 - Last updated: 2026-11-09T22:11:36Z
-- Last pushed: 2026-12-04T13:03:40Z
+- Last pushed: 2026-12-11T19:08:34Z
 - Topics: Not supplied
 
 ## Required manual review
@@ -81,6 +79,6 @@ Interpret the README's purpose and capabilities; confirm framework/library claim
 - [Issues](https://github.com/MicrosoftDocs/power-pages-docs/issues)
 - [Releases](https://github.com/MicrosoftDocs/power-pages-docs/releases)
 
-Capture errors: None
+Capture errors: languages: GitHub API HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#list-repository-languages","status":"404"}
 
 *Generated evidence capture only. This page is not labelled README reviewed until a human has interpreted and checked the upstream material.*

@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-15T09:44:59+00:00'
+evidence_fingerprint: 98ff93e847f0d2266da5144de533be1043c09bd273bdf60e9ed774bfd5bf08dd
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/naip-on-aws
+  repository_id: 75421061
+  url: https://github.com/amazon-archives/naip-on-aws
+  description: NAIP on AWS is a web application that uses Amazon S3, Amazon API Gateway, and AWS Lambda to create
+    an infinitely scalable interface to share NAIP imagery publicly and control egress costs.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-31T20:38:52Z'
+  stars: 15
+  readme_url: https://github.com/amazon-archives/naip-on-aws/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b0f5e6601b1a780533f87fd0153164910816ba10
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - restApi/lib/index.js
+  - restApi/lib/helpers.js
+  - restApi/lib/throttle.js
+  - restApi/lib/updater.js
+  repository_tree:
+    status: captured
+    sha: 00dc4f0fe2f101dcec1ebbf3758541abfc40a2f1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: "\uFEFF# NAIP on AWS viewer"
+  why_used: NAIP on AWS is a web application that uses Amazon S3, Amazon API Gateway, and AWS Lambda to create an
+    infinitely scalable interface to share NAIP imagery publicly and control egress costs.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - async
+    - aws-sdk
+    - brfs
+    - csv-parse
+    - handlebars
+    - lodash
+    - serverless-client-s3
+    - serverless-optimizer-plugin
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: restApi/lib/index.js,
+    restApi/lib/helpers.js, restApi/lib/throttle.js, restApi/lib/updater.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/naip-on-aws/blob/master/README.md
+  path: README.md
+  blob_sha: b0f5e6601b1a780533f87fd0153164910816ba10
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 1791e36e1888db6454039cbdfda62e44011376be
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 25468
+    HTML: 10053
+- type: Git tree
+  status: captured
+  sha: 00dc4f0fe2f101dcec1ebbf3758541abfc40a2f1
+  truncated: false
+- type: source_file
+  path: restApi/lib/index.js
+  blob_sha: 235288e3ed587a67f82bb543c361eaa8e7dd6bb0
+  retrieved: true
+- type: source_file
+  path: restApi/lib/helpers.js
+  blob_sha: 12578ee805da6dd4d553b57438c0bda89355723f
+  retrieved: true
+- type: source_file
+  path: restApi/lib/throttle.js
+  blob_sha: e2658714cc4396fa22f25e80633ae610c878b91f
+  retrieved: true
+- type: source_file
+  path: restApi/lib/updater.js
+  blob_sha: f58348880895cabbd8e08e08a5bc2477ae2a27d9
+  retrieved: true

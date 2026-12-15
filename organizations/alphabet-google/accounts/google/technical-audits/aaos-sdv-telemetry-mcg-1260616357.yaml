@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T02:20:49+00:00'
-evidence_fingerprint: 8933583c19449c27e9e45f71ae7bcb5dfea8b1e4405ad38307f7ff757c0a7801
+generated_at: '2026-12-15T09:39:39+00:00'
+evidence_fingerprint: 6be981ae7944605fa65c4daaedd53ec5d5a8b73d4a98c0d593d5c737217e8f23
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-01T13:23:20Z'
+  pushed_at: '2026-12-10T15:06:23Z'
   stars: 3
   readme_url: https://github.com/google/aaos-sdv-telemetry-mcg/blob/develop/README.md
   readme_path: README.md
@@ -30,7 +30,7 @@ repository_metadata:
   - get-coverage.sh
   repository_tree:
     status: captured
-    sha: a24322474aff148d7bb6b6fcbb6ea9d50ab52f44
+    sha: d5094be2991d6de9ea966a95008c281550596f59
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -38,12 +38,7 @@ analysis:
   why_used: Copyright 2024 Google LLC
   core_features: []
   technology_stack:
-    languages:
-    - Go
-    - Starlark
-    - HCL
-    - Shell
-    - JavaScript
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - github.com/Azure/go-ansiterm
@@ -130,22 +125,17 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: mcg/testdata/redis-standalone/Dockerfile
-  blob_sha: f1299ea7196cf7ca7d04176266f66c248b56b216
+  blob_sha: bff712b2a223bcbf38295147c24546bf82d26221
   retrieved: true
 - type: manifest
   path: mcg/testdata/redis/Dockerfile
-  blob_sha: 16a12546a7abf325f6f9629879d77d8c46984f5c
+  blob_sha: 5ed8552367cf9ed5b4dd019332e1d7c57e11c2ab
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Go: 858678
-    Starlark: 40949
-    HCL: 14628
-    Shell: 10883
-    JavaScript: 981
+  values: {}
 - type: Git tree
   status: captured
-  sha: a24322474aff148d7bb6b6fcbb6ea9d50ab52f44
+  sha: d5094be2991d6de9ea966a95008c281550596f59
   truncated: false
 - type: source_file
   path: main.go

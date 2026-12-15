@@ -6,7 +6,7 @@
 - Repository: [aws/aws-iot-device-sdk-cpp-v2](https://github.com/aws/aws-iot-device-sdk-cpp-v2)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-iot-device-sdk-cpp-v2/blob/main/README.md)
-- README blob SHA: 90f27b06aa375fb8a87bc30c34deeaa21d265261
+- README blob SHA: 8fba66c438c42d84496e4ae8720de0663dd928e0
 - README bytes captured: 8941
 - README truncated at capture limit: False
 - Repository ID: 157451948
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:25:38+00:00
+- Captured: 2026-12-15T06:39:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -112,10 +112,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 209
+- Stars at capture: 211
 - Forks at capture: 114
-- Last updated: 2026-11-21T04:48:20Z
-- Last pushed: 2026-11-24T23:19:24Z
+- Last updated: 2026-12-03T19:03:27Z
+- Last pushed: 2026-12-10T01:33:10Z
 - Topics: hacktoberfest
 
 ## Required manual review

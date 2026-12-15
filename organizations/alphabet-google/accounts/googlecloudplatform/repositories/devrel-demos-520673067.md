@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:22:47+00:00
+- Captured: 2026-12-15T07:02:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,19 +54,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Jupyter Notebook | 49,531,132 |
-| Python | 9,991,275 |
+| Python | 11,663,468 |
 | TypeScript | 1,954,158 |
-| JavaScript | 1,758,246 |
+| JavaScript | 1,788,551 |
 | Go | 1,475,414 |
-| Shell | 926,342 |
-| HTML | 919,692 |
+| Shell | 978,562 |
+| HTML | 925,659 |
 | Java | 494,960 |
 | Dart | 428,415 |
-| CSS | 279,754 |
-| HCL | 204,480 |
+| CSS | 290,471 |
+| HCL | 207,810 |
 | Kotlin | 137,640 |
-| Dockerfile | 105,649 |
-| Go Template | 70,435 |
+| Dockerfile | 111,531 |
+| Go Template | 76,933 |
 | Makefile | 50,041 |
 | PLpgSQL | 35,904 |
 | Vue | 29,736 |
@@ -78,7 +78,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Swift | 3,735 |
 | Visual Basic 6.0 | 3,099 |
 | Objective-C | 1,973 |
-| Procfile | 1,583 |
+| Procfile | 1,633 |
 | C | 1,488 |
 | Mermaid | 377 |
 | PowerShell | 293 |
@@ -103,10 +103,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 422
-- Forks at capture: 202
-- Last updated: 2026-12-04T20:27:35Z
-- Last pushed: 2026-12-05T23:04:14Z
+- Stars at capture: 425
+- Forks at capture: 203
+- Last updated: 2026-12-13T13:40:16Z
+- Last pushed: 2026-12-13T02:12:08Z
 - Topics: Not supplied
 
 ## Required manual review

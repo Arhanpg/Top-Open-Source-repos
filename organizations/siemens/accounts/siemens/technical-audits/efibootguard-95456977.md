@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T16:04:19+00:00
+- Generated: 2026-12-15T09:33:55+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: completion/bg_printenv/cli.py, completion/bg_setenv/cli.py, kernel-stub/main.c, main.c
 - Git tree state: captured
-- Evidence fingerprint: 2a2e994253660d4a001cbd3e66c34a9bb938abfb7be2b0178c8d17becfe64781
+- Evidence fingerprint: 19fcb160a0fdedc4b5bc33ece8b0f5e2f3f98c8063bbe6ddb6c28abcf2ef2a56
 
 ## Unverified / unknown
 

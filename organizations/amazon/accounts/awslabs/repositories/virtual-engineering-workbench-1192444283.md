@@ -6,8 +6,8 @@
 - Repository: [awslabs/virtual-engineering-workbench](https://github.com/awslabs/virtual-engineering-workbench)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/virtual-engineering-workbench/blob/main/README.md)
-- README blob SHA: c65a456d07128bb370fe3309ca8abda2cd526967
-- README bytes captured: 29117
+- README blob SHA: 4fa87e796e0060ab7c123eb6176dc00c794e6492
+- README bytes captured: 29641
 - README truncated at capture limit: False
 - Repository ID: 1192444283
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:35:48+00:00
+- Captured: 2026-12-15T09:13:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,11 +92,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 8,279,235 |
-| TypeScript | 3,525,625 |
+| Python | 8,312,361 |
+| TypeScript | 3,529,312 |
 | Rust | 261,011 |
 | JavaScript | 233,146 |
-| Shell | 110,404 |
+| Shell | 110,420 |
 | MDX | 73,336 |
 | CSS | 19,498 |
 | Astro | 14,522 |
@@ -126,10 +126,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 43
-- Forks at capture: 15
-- Last updated: 2026-12-02T13:48:54Z
-- Last pushed: 2026-12-06T03:56:31Z
+- Stars at capture: 46
+- Forks at capture: 17
+- Last updated: 2026-12-12T11:22:14Z
+- Last pushed: 2026-12-11T23:18:18Z
 - Topics: Not supplied
 
 ## Required manual review

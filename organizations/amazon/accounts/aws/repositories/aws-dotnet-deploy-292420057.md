@@ -6,8 +6,8 @@
 - Repository: [aws/aws-dotnet-deploy](https://github.com/aws/aws-dotnet-deploy)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-dotnet-deploy/blob/main/README.md)
-- README blob SHA: 1083bce2f39f2d25ac05c83efa4b013d69c13839
-- README bytes captured: 13374
+- README blob SHA: 9652a51ef429fd31b6dab32b61b150806b75407d
+- README bytes captured: 13363
 - README truncated at capture limit: False
 - Repository ID: 292420057
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:35:43+00:00
+- Captured: 2026-12-15T05:38:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,10 +75,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 2,459,594 |
+| C# | 2,305,760 |
 | HTML | 73,830 |
 | CSS | 31,777 |
-| Dockerfile | 12,486 |
+| Dockerfile | 13,309 |
 | PowerShell | 4,363 |
 | JavaScript | 2,512 |
 | Shell | 112 |
@@ -107,7 +107,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 158
 - Forks at capture: 32
 - Last updated: 2026-10-30T16:55:37Z
-- Last pushed: 2026-12-03T01:16:40Z
+- Last pushed: 2026-12-09T23:23:03Z
 - Topics: Not supplied
 
 ## Required manual review

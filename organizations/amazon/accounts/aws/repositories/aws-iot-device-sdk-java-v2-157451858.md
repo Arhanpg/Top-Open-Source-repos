@@ -6,7 +6,7 @@
 - Repository: [aws/aws-iot-device-sdk-java-v2](https://github.com/aws/aws-iot-device-sdk-java-v2)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-iot-device-sdk-java-v2/blob/main/README.md)
-- README blob SHA: 030f4727acf6ae4706abab43460aab5d74d692fd
+- README blob SHA: 5f8d1903a620a06af56be33152ae0b655083313f
 - README bytes captured: 7621
 - README truncated at capture limit: False
 - Repository ID: 157451858
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:50:23+00:00
+- Captured: 2026-12-15T06:44:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 136
 - Forks at capture: 80
 - Last updated: 2026-11-09T08:13:07Z
-- Last pushed: 2026-12-02T23:09:24Z
+- Last pushed: 2026-12-11T20:04:52Z
 - Topics: hacktoberfest
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/scada-client](https://github.com/NVIDIA/scada-client)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/scada-client/blob/main/README.md)
-- README blob SHA: 233e6a204b0b6c89005e586398f948541302c2fe
-- README bytes captured: 4934
+- README blob SHA: 3379d30d9f8676f640fa6298051e8c9626f49a17
+- README bytes captured: 4957
 - README truncated at capture limit: False
 - Repository ID: 1444830559
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T21:32:15+00:00
+- Captured: 2026-12-15T06:04:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,11 +62,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 213,921 |
-| Cuda | 203,072 |
-| CMake | 121,432 |
-| Python | 90,416 |
-| Shell | 7,627 |
+| C++ | 218,937 |
+| Cuda | 211,206 |
+| CMake | 122,678 |
+| Python | 90,513 |
+| Shell | 7,551 |
 
 ## Build and dependency manifest paths
 
@@ -88,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 4
+- Stars at capture: 6
 - Forks at capture: 1
-- Last updated: 2026-11-23T04:02:17Z
-- Last pushed: 2026-11-10T22:27:36Z
+- Last updated: 2026-12-11T17:53:19Z
+- Last pushed: 2026-12-10T00:06:41Z
 - Topics: Not supplied
 
 ## Required manual review

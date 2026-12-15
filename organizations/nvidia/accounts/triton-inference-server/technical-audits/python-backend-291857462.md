@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:42:40+00:00
+- Generated: 2026-12-15T09:48:21+00:00
 
 ## Project purpose
 
@@ -53,11 +53,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/triton-inference-server/python_backend/blob/main/README.md
-- README SHA: c7c20e9b2c64b6177b6f9d73b94aae25e1ae3846
+- README SHA: a35c857cc2efddef803abbcca5a2afd79d16b2cf
 - Manifests: CMakeLists.txt, pyproject.toml, .devcontainer/Dockerfile, src/shm_monitor/CMakeLists.txt
 - Sampled source files: src/correlation_id.cc, src/correlation_id.h, src/gpu_buffers.cc, src/gpu_buffers.h
 - Git tree state: captured
-- Evidence fingerprint: 4fb4bbe8d0fb92dec546071fd44083bbd6631a902287460f1ec72d7fdb4e68ee
+- Evidence fingerprint: e8615c5fd1ae23435a503efcbecaeb650dbde8934aca81787190f6ef549fd7ac
 
 ## Unverified / unknown
 

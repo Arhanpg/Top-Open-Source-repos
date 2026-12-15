@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-15T09:30:19+00:00'
+evidence_fingerprint: 24a180fb8ec80c526f35bd50a98e1066282d24c174a2713a30e560793bb6325d
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/ad-overlay-opportunity-detection
+  repository_id: 327035047
+  url: https://github.com/aws-samples/ad-overlay-opportunity-detection
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-02-16T18:15:51Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/ad-overlay-opportunity-detection/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ac26fb7409179075954de66578fa5843d45b43cb
+  manifest_paths:
+  - src/process_results/requirements.txt
+  - src/rekognition_call/requirements.txt
+  source_files_inspected:
+  - src/process_results/main.py
+  - src/rekognition_call/main.py
+  - src/__init__.py
+  repository_tree:
+    status: captured
+    sha: 1df94d5c97d746551d1b47582b78c5610aa1eb7c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains demonstration code for the "Identifying Opportunities for Placing Overlay Advertisements
+    in Video Content" blog post published on the AWS Media & Entertainment blog, which discusses how to use Rekognition
+    to find opportunities for overlay advertisements in video.
+  why_used: This repo contains demonstration code for the "Identifying Opportunities for Placing Overlay Advertisements
+    in Video Content" blog post published on the AWS Media & Entertainment blog, which discusses how to use Rekognition
+    to find opportunities for overlay advertisements in video.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/process_results/main.py,
+    src/rekognition_call/main.py, src/__init__.py, src/process_results/__init__.py'
+  setup_and_usage:
+  - 'Installation: To deploy this code, use SAM, an extension of CloudFormation that makes it easy to deploy serverless
+    code (such as Lambda functions.) SAM uses the template file cloudformation.yml, which describes all of the required
+    infrastructure needed, including code for the Lambda functions.'
+  - 'Installation: Note that before you deploy the code, you must create an S3 bucket to be used to store deployment
+    artifacts:'
+  limitations:
+  - 'Content Security Legal Disclaimer: The sample code; software libraries; command line tools; proofs of concept;
+    templates; or other related technology (including any of the foregoing that are provided by our personnel) is
+    provided to you as AWS Content under the AWS Customer Agreement, or the relevant written agreement between you
+    and AWS (whichever applies). You should not use this '
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/ad-overlay-opportunity-detection/blob/main/README.md
+  path: README.md
+  blob_sha: ac26fb7409179075954de66578fa5843d45b43cb
+  retrieved: true
+- type: manifest
+  path: src/process_results/requirements.txt
+  blob_sha: 1db657b6b33513004179265762389a4e67e19f9f
+  retrieved: true
+- type: manifest
+  path: src/rekognition_call/requirements.txt
+  blob_sha: 1db657b6b33513004179265762389a4e67e19f9f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 11794
+    Shell: 642
+- type: Git tree
+  status: captured
+  sha: 1df94d5c97d746551d1b47582b78c5610aa1eb7c
+  truncated: false
+- type: source_file
+  path: src/process_results/main.py
+  blob_sha: 98364bfd0ad66e5dd91e1d0338ae09bc0bdfe35c
+  retrieved: true
+- type: source_file
+  path: src/rekognition_call/main.py
+  blob_sha: 1cfe2f3824215335f640b62083bf0c43d0ae3789
+  retrieved: true
+- type: source_file
+  path: src/__init__.py
+  blob_sha: 40a96afc6ff09d58a702b76e3f7dd412fe975e26
+  retrieved: true
+- type: source_file
+  path: src/process_results/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:25:30+00:00
+- Captured: 2026-12-15T06:10:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,7 +47,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,643,475 |
+| Python | 3,646,135 |
 | PowerShell | 42,191 |
 | Shell | 7,746 |
 
@@ -70,7 +70,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 183
 - Forks at capture: 92
 - Last updated: 2026-12-02T16:14:11Z
-- Last pushed: 2026-11-30T16:07:18Z
+- Last pushed: 2026-12-08T16:46:20Z
 - Topics: aws, awsebcli, beanstalk, elasticbeanstalk
 
 ## Required manual review

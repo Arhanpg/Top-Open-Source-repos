@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/cloud-provider-gdc](https://github.com/GoogleCloudPlatform/cloud-provider-gdc)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/cloud-provider-gdc/blob/main/README.md)
-- README blob SHA: 5394e661918ab035cafb4116b4f5c8511f10f9fd
-- README bytes captured: 3869
+- README blob SHA: c209cc43d32ea394094422093ff4fd60d4a333d7
+- README bytes captured: 3963
 - README truncated at capture limit: False
 - Repository ID: 1345454813
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:29:31+00:00
+- Captured: 2026-12-15T05:30:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,8 +64,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 387,022 |
-| Shell | 32,393 |
-| Makefile | 4,024 |
+| Shell | 84,108 |
+| Makefile | 4,199 |
 | Dockerfile | 1,123 |
 
 ## Build and dependency manifest paths
@@ -88,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 1
 - Last updated: 2026-11-11T13:03:35Z
-- Last pushed: 2026-12-04T23:08:24Z
+- Last pushed: 2026-12-12T19:12:54Z
 - Topics: Not supplied
 
 ## Required manual review

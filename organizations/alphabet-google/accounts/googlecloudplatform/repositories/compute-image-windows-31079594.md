@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/compute-image-windows](https://github.com/GoogleCloudPlatform/compute-image-windows)
 - Default branch: master
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/compute-image-windows/blob/master/README.md)
-- README blob SHA: 61b3c2257f0fe2961bf7b10e3c61ef405f92946d
-- README bytes captured: 4732
+- README blob SHA: a3e922efd4a58ddbd5cd5f5dbb0bedf5115b0822
+- README bytes captured: 4915
 - README truncated at capture limit: False
 - Repository ID: 31079594
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:50:10+00:00
+- Captured: 2026-12-15T06:32:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,7 +54,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PowerShell | 78,454 |
+| PowerShell | 81,249 |
 | Go | 2,629 |
 | Batchfile | 1,869 |
 | Shell | 1,729 |
@@ -77,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 113
 - Forks at capture: 71
 - Last updated: 2026-09-30T21:06:46Z
-- Last pushed: 2026-12-04T16:10:10Z
+- Last pushed: 2026-12-11T21:24:28Z
 - Topics: Not supplied
 
 ## Required manual review

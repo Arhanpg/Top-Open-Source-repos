@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T07:02:13+00:00
+- Generated: 2026-12-15T09:48:53+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No setup information established.
 - Manifests: build.gradle, alerting/build.gradle, core/build.gradle, sample-remote-monitor-plugin/build.gradle, spi/build.gradle
 - Sampled source files: alerting/src/main/java/org/opensearch/percolator/PercolateQueryBuilderExt.java, alerting/src/main/java/org/opensearch/percolator/PercolatorFieldMapperExt.java, alerting/src/main/java/org/opensearch/percolator/PercolatorPluginExt.java, alerting/src/main/kotlin/org/opensearch/alerting/action/ExecuteMonitorAction.kt
 - Git tree state: captured
-- Evidence fingerprint: c6fcc5e96cade7aad51d90b83e32856a871186288ec9e688e234d81426e0ee23
+- Evidence fingerprint: d1b676e97a82c406038a26fda90c98a99d6969a4974dea4ce25b5873a91be24f
 
 ## Unverified / unknown
 

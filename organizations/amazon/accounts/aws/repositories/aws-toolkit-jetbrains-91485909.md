@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T18:45:44+00:00
+- Captured: 2026-12-15T08:09:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Kotlin | 5,878,147 |
-| C# | 97,251 |
+| C# | 70,761 |
 | Vue | 56,125 |
 | Java | 19,591 |
 | TypeScript | 13,844 |
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 870
-- Forks at capture: 302
-- Last updated: 2026-11-20T04:27:04Z
-- Last pushed: 2026-11-20T17:05:58Z
+- Stars at capture: 871
+- Forks at capture: 300
+- Last updated: 2026-12-12T17:13:31Z
+- Last pushed: 2026-12-11T13:23:00Z
 - Topics: aws, aws-lambda, jetbrains, jetbrains-ides, sam
 
 ## Required manual review

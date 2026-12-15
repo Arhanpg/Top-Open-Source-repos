@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:38:11+00:00
+- Captured: 2026-12-15T05:50:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,12 +54,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 17,160,770 |
+| C# | 15,301,927 |
 | Objective-C | 77,368 |
-| HTML | 49,720 |
+| HTML | 56,809 |
 | PowerShell | 36,669 |
-| CSS | 24,283 |
-| Swift | 15,210 |
+| CSS | 36,114 |
+| Swift | 12,658 |
+| Python | 11,395 |
 | JavaScript | 9,422 |
 
 ## Build and dependency manifest paths
@@ -82,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3666
+- Stars at capture: 3668
 - Forks at capture: 1481
-- Last updated: 2026-12-03T13:52:17Z
-- Last pushed: 2026-12-03T16:44:22Z
+- Last updated: 2026-12-11T15:34:51Z
+- Last pushed: 2026-12-11T21:23:00Z
 - Topics: android, dotnet, dotnet-maui, dotnetmaui, hacktoberfest, ios, mac-catalyst, macos, windows, winui3
 
 ## Required manual review
