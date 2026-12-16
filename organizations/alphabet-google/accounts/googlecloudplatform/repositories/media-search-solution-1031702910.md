@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/media-search-solution](https://github.com/GoogleCloudPlatform/media-search-solution)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/media-search-solution/blob/main/README.md)
-- README blob SHA: e164b1d171ea2ac7d03a07a9419899838b24a152
-- README bytes captured: 20978
+- README blob SHA: 27ed6777ba49787f477e9c009ce8c7042bab2093
+- README bytes captured: 22982
 - README truncated at capture limit: False
 - Repository ID: 1031702910
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:43:00+00:00
+- Captured: 2026-12-16T03:50:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,6 +48,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - 2.1. Uploading a Video
 - 2.2. Monitoring the Workflow
 - 2.3. Understanding the Workflow
+- Transcript-aware segmentation
 - 2.4. Troubleshooting the Workflow / Job
 - 3. Searching for Media Content
 - 4. Customizing Media Analysis
@@ -84,11 +85,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 189,452 |
-| Starlark | 35,825 |
-| HCL | 34,250 |
+| Go | 269,781 |
+| Starlark | 36,426 |
+| HCL | 35,457 |
 | TypeScript | 30,842 |
-| Shell | 18,378 |
+| Shell | 18,819 |
 | Dockerfile | 7,201 |
 | CSS | 3,288 |
 | JavaScript | 1,422 |
@@ -116,7 +117,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 13
 - Forks at capture: 6
 - Last updated: 2026-09-04T05:56:57Z
-- Last pushed: 2026-12-03T17:57:14Z
+- Last pushed: 2026-12-08T20:17:48Z
 - Topics: Not supplied
 
 ## Required manual review

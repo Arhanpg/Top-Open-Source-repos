@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:08:46+00:00
+- Generated: 2026-12-16T08:14:02+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: src/AmazonCryptoException.cs, src/AmazonS3CryptoConfigurationBase.cs, src/AmazonS3CryptoConfigurationV2.cs, src/AmazonS3CryptoConfigurationV4.cs
 - Git tree state: captured
-- Evidence fingerprint: f0597610d0a8a2333c773f566469c36c96968e7499e8e95ecc6e4de4651cf3ad
+- Evidence fingerprint: 6eb593de3043a522e6265e8aa2348b99b9d91e27ec4265b695e467de7b17f4a3
 
 ## Unverified / unknown
 

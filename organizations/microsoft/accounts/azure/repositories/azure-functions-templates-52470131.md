@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:59:45+00:00
+- Captured: 2026-12-16T07:24:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 364
+- Stars at capture: 365
 - Forks at capture: 206
-- Last updated: 2026-12-04T22:24:09Z
-- Last pushed: 2026-12-03T21:23:32Z
+- Last updated: 2026-12-12T12:45:53Z
+- Last pushed: 2026-12-12T00:49:56Z
 - Topics: azure-functions
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Repository: [Azure/terraform-azurerm-avm-res-web-hostingenvironment](https://github.com/Azure/terraform-azurerm-avm-res-web-hostingenvironment)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-web-hostingenvironment/blob/main/README.md)
-- README blob SHA: 6767319d577c5d8b3ab5f117c796115460fb13ad
+- README blob SHA: f77c5997eeae1e74dd66a3aaf42501c776390bbe
 - README bytes captured: 20149
 - README truncated at capture limit: False
 - Repository ID: 742166105
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T04:50:17+00:00
+- Captured: 2026-12-16T06:02:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 11
 - Last updated: 2026-11-09T15:24:52Z
-- Last pushed: 2026-12-04T19:14:23Z
+- Last pushed: 2026-12-09T23:42:26Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

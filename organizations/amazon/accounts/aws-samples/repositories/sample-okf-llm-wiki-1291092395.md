@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T09:36:15+00:00
+- Captured: 2026-12-16T05:40:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -111,7 +111,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 37
 - Forks at capture: 2
 - Last updated: 2026-11-25T09:00:26Z
-- Last pushed: 2026-12-06T03:40:00Z
+- Last pushed: 2026-12-10T12:38:22Z
 - Topics: agentic-ai, ai-agents, aws-glue, context, context-engineering, data-wiki, llm-wiki, mcp, model-context-protocol, okf, open-knowledge-format, text-sql, wiki
 
 ## Required manual review

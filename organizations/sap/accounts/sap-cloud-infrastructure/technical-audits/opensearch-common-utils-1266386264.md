@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T07:10:05+00:00
+- Generated: 2026-12-16T07:51:55+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: build.gradle
 - Sampled source files: src/main/java/org/opensearch/commons/authuser/AuthUserRequestBuilder.java, src/main/java/org/opensearch/commons/authuser/User.java, src/main/java/org/opensearch/commons/authuser/util/Base64Helper.java, src/main/java/org/opensearch/commons/authuser/util/SafeSerializationUtils.java
 - Git tree state: captured
-- Evidence fingerprint: 3cefc6350781008b0ce41109a00c4515cbdea4d5531ab53e4a9eed80a70cfdbc
+- Evidence fingerprint: 10a5d73491422e71f44d79d1b723903a2f2646c2f9c6d7ef1e605a861a2cb708
 
 ## Unverified / unknown
 

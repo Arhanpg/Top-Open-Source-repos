@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T16:01:24+00:00
+- Generated: 2026-12-16T07:49:55+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No setup information established.
 - Manifests: backend/requirements.txt, frontend/requirements.txt, backend/src/pyproject.toml, frontend/src/adam_ui/package.json, backend/src/adam/agent_provider/agent_runtime/Dockerfile, backend/src/adam/agent_provider/agent_runtime/requirements.txt
 - Sampled source files: backend/app.py, frontend/app.py
 - Git tree state: captured
-- Evidence fingerprint: af507215cd1db9cdcc4da308e33a1992f5d63af7c240d39c21800b9dafbf2738
+- Evidence fingerprint: 3e8552aa3d269fce586723928a897496cdc1339a45b4e88d857f75be4cbd9826
 
 ## Unverified / unknown
 

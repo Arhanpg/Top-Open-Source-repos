@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T17:13:16+00:00
+- Captured: 2026-12-16T05:01:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -114,7 +114,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 0
 - Last updated: 2026-11-23T01:15:51Z
-- Last pushed: 2026-12-06T06:51:50Z
+- Last pushed: 2026-12-07T02:46:36Z
 - Topics: amazon-bedrock, amazon-emr, amazon-redshift, apache-airflow, apache-flink, apache-iceberg, aws, aws-cdk, aws-glue, big-data, data-governance, data-lake, data-lineage, data-platform, data-residency, finops, multi-region, nextjs, openmetadata, s3-tables
 
 ## Required manual review

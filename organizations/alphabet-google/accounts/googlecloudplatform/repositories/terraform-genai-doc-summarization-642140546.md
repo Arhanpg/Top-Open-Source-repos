@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:07:55+00:00
+- Captured: 2026-12-16T04:58:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,11 +71,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 18,211 |
-| Python | 11,623 |
+| HCL | 18,414 |
+| Python | 12,191 |
 | Makefile | 3,201 |
+| Shell | 2,509 |
 | Go | 2,454 |
-| Shell | 1,926 |
 
 ## Build and dependency manifest paths
 
@@ -96,9 +96,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 165
-- Forks at capture: 80
+- Forks at capture: 81
 - Last updated: 2026-11-03T08:59:38Z
-- Last pushed: 2026-09-08T17:32:03Z
+- Last pushed: 2026-12-13T04:20:52Z
 - Topics: cft-terraform
 
 ## Required manual review

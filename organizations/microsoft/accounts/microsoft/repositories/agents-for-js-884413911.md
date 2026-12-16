@@ -6,8 +6,8 @@
 - Repository: [microsoft/Agents-for-js](https://github.com/microsoft/Agents-for-js)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/Agents-for-js/blob/main/README.md)
-- README blob SHA: a3eb313592d830262b35ef86f4217ec612dcb0df
-- README bytes captured: 13079
+- README blob SHA: 67e749e40d767344e912c4b5ffe91caa87f23df5
+- README bytes captured: 18005
 - README truncated at capture limit: False
 - Repository ID: 884413911
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:36:37+00:00
+- Captured: 2026-12-16T06:16:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,8 +75,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 4,000,917 |
-| JavaScript | 375,302 |
+| TypeScript | 4,018,258 |
+| JavaScript | 470,485 |
 | PowerShell | 9,229 |
 | HTML | 714 |
 | Dockerfile | 652 |
@@ -86,7 +86,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @microsoft/api-extractor, @microsoft/m365agentsplayground, @microsoft/microsoft-graph-client, @microsoft/microsoft-graph-types, @microsoft/teams.api, @rushstack/terminal, @types/debug, @types/express, @types/node, @types/sinon, @typescript/native, diff, esbuild, eslint, knip, neostandard, nerdbank-gitversioning, npm-run-all, sinon, ts-semver-checks-core
+- package.json (capture: captured) — dependency clues: @microsoft/api-extractor, @microsoft/m365agentsplayground, @microsoft/microsoft-graph-client, @microsoft/microsoft-graph-types, @microsoft/teams.api, @rushstack/terminal, @types/debug, @types/express, @types/node, @types/sinon, @typescript/native, diff, esbuild, eslint, github-slugger, knip, mdast-util-from-markdown, mdast-util-gfm, micromark-extension-gfm, neostandard
 - samples/package.json (capture: captured) — dependency clues: tsx
 - packages/agents-activity/package.json (capture: captured) — dependency clues: zod
 - packages/agents-copilotstudio-client/package.json (capture: captured) — dependency clues: @microsoft/agents-activity, @microsoft/agents-telemetry, eventsource-client, rxjs
@@ -105,7 +105,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 91
 - Forks at capture: 42
 - Last updated: 2026-11-30T15:10:35Z
-- Last pushed: 2026-12-04T22:14:45Z
+- Last pushed: 2026-12-11T19:08:41Z
 - Topics: Not supplied
 
 ## Required manual review

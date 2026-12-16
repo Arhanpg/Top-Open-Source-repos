@@ -6,8 +6,8 @@
 - Repository: [microsoft/xbox-multiplayer-analysis-tool](https://github.com/microsoft/xbox-multiplayer-analysis-tool)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/xbox-multiplayer-analysis-tool/blob/main/README.md)
-- README blob SHA: 5f7ec6a64ce474ed16656d5490765873679d7c5f
-- README bytes captured: 9808
+- README blob SHA: 95a0e5fe63a6daac7efd5d7be904c33d3b62c04b
+- README bytes captured: 9932
 - README truncated at capture limit: False
 - Repository ID: 702697713
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:03:24+00:00
+- Captured: 2026-12-16T05:46:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,10 +55,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 12,967,172 |
-| JavaScript | 18,419 |
+| C# | 14,457,229 |
+| JavaScript | 20,759 |
 | PowerShell | 15,133 |
-| CSS | 8,984 |
+| CSS | 10,806 |
 | HTML | 790 |
 
 ## Build and dependency manifest paths
@@ -68,9 +68,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - XboxMultiplayerAnalysisTool.sln (capture: captured)
 - XMAT.AgentBridge/XMAT.AgentBridge.csproj (capture: captured)
 - XMAT.Cli/XMAT.Cli.csproj (capture: captured)
+- XMAT.DesignSystem/XMAT.DesignSystem.csproj (capture: captured)
 - XMAT.Tests.Echo/XMAT.Tests.Echo.csproj (capture: captured)
 - XMAT.Tests/XMAT.Tests.csproj (capture: captured)
-- XMAT/XboxMultiplayerAnalysisTool.csproj (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 110
 - Forks at capture: 11
 - Last updated: 2026-11-30T04:57:46Z
-- Last pushed: 2026-12-04T23:05:18Z
+- Last pushed: 2026-12-10T23:31:33Z
 - Topics: Not supplied
 
 ## Required manual review

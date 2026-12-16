@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-08T08:00:47+00:00'
-evidence_fingerprint: b047d7f09a407579873cb357a3115e6b7d45ce3bcaa8fdf7529730b403666065
+generated_at: '2026-12-16T07:56:59+00:00'
+evidence_fingerprint: 6b3d9b859d583d9651e0f84e4dd45f642a832c8b9814e77a603342e97890eb4b
 repository_metadata:
   company: Tencent
   account: Tencent
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2025-11-18T06:52:32Z'
-  stars: 773
+  pushed_at: '2026-12-09T00:04:04Z'
+  stars: 775
   readme_url: https://github.com/Tencent/PatrickStar/blob/master/README.md
   readme_path: README.md
-  readme_sha: b789fc288e7888fe238e79a0bd9e1646445af09b
+  readme_sha: 48eb4fa9ff02dcd66af108cc7203e10ca0acc927
   manifest_paths:
   - requirements.txt
   - setup.py
@@ -29,11 +29,16 @@ repository_metadata:
   - patrickstar/core/chunk_tensor_index.py
   repository_tree:
     status: captured
-    sha: 1166d877e8efe783496a2c058dac2728d07febee
+    sha: 7a8c2e9e0b067ecea2064ad283e1c9450c877e58
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: See CHANGE_LOG.md.
+  purpose: '> [!IMPORTANT] > **2026.12 Minimal PyTorch 2.x Re-implementation by AI Agent — feifeibear/patrickstar-mini**
+    > > In **December 2026**, the core methods of PatrickStar (Chunk-based Memory Management, Runtime Memory Tracer,
+    Belady''s OPT Eviction, Device-Aware Hybrid CPU-GPU AdamW, and ZeRO-DP) were cleanly re-implemented from scratch
+    on modern **PyTorch 2.x** using an **AI Agent** (~900 LOC, zero C++ extensions). > On a single 72 GiB GPU where
+    standard PyTorch OOMs at 13B, patrickstar-mini trains **LLaMA-7B inside 12.8 GiB**, **LLaMA-13B (55.0 GiB peak,
+    -85.7% steady-state H2D)**, and **LLaMA-30B (30.39B params, 55.9 GiB peak — 6.8× physical VRAM)**.'
   why_used: PatrickStar enables Larger, Faster, Greener Pretrained Models for NLP and democratizes AI for everyone.
   core_features: []
   technology_stack:
@@ -77,7 +82,7 @@ evidence_sources:
 - type: README
   url: https://github.com/Tencent/PatrickStar/blob/master/README.md
   path: README.md
-  blob_sha: b789fc288e7888fe238e79a0bd9e1646445af09b
+  blob_sha: 48eb4fa9ff02dcd66af108cc7203e10ca0acc927
   retrieved: true
 - type: manifest
   path: requirements.txt
@@ -93,7 +98,7 @@ evidence_sources:
     C++: 47679
 - type: Git tree
   status: captured
-  sha: 1166d877e8efe783496a2c058dac2728d07febee
+  sha: 7a8c2e9e0b067ecea2064ad283e1c9450c877e58
   truncated: false
 - type: source_file
   path: patrickstar/core/__init__.py

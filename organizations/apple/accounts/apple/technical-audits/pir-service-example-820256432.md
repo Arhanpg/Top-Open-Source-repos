@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T15:56:43+00:00
+- Generated: 2026-12-16T07:50:10+00:00
 
 ## Project purpose
 
@@ -51,11 +51,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/apple/pir-service-example/blob/main/README.md
-- README SHA: cd6ab16aa7793ced4857184aa80192d0f47f0e5d
+- README SHA: 1a52f99e18945a2c20777ce4d671cbf25b9c70b3
 - Manifests: none
 - Sampled source files: ci/install-lockwood-swiftformat.sh, ci/install-swiftlint.sh, Package.swift, Sources/ConstructDatabase/ConstructDatabase.swift
 - Git tree state: captured
-- Evidence fingerprint: 65c344796482d6a08b2af1a76c499de3a631df8b910e4e6242545b7fc8aa7dc1
+- Evidence fingerprint: b7ec391e870f473a0fd9db2004e0a6f0e23f63244994d7992c0e3ca8b349c97b
 
 ## Unverified / unknown
 

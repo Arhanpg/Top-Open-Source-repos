@@ -6,7 +6,7 @@
 - Repository: [microsoft/amplifier-smart-tool-creator](https://github.com/microsoft/amplifier-smart-tool-creator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-smart-tool-creator/blob/main/README.md)
-- README blob SHA: 72d60ddb7fc4d9219dc92c33bae1c2b28dd74348
+- README blob SHA: 30ec0be66815032505ed61dedd059829069a1460
 - README bytes captured: 8964
 - README truncated at capture limit: False
 - Repository ID: 1398701726
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:58:30+00:00
+- Captured: 2026-12-16T07:07:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,8 +75,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 693,945 |
-| Liquid | 357,141 |
+| Python | 694,180 |
+| Liquid | 357,339 |
 | CSS | 46,425 |
 | JavaScript | 7,572 |
 | TypeScript | 3,050 |
@@ -101,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 1
 - Last updated: 2026-11-26T05:42:29Z
-- Last pushed: 2026-12-04T17:00:39Z
+- Last pushed: 2026-12-09T13:54:09Z
 - Topics: Not supplied
 
 ## Required manual review

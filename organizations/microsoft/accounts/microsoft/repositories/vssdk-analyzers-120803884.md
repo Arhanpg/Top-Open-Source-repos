@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:52:39+00:00
+- Captured: 2026-12-16T04:55:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 56
 - Forks at capture: 34
 - Last updated: 2026-11-20T20:38:17Z
-- Last pushed: 2026-12-06T04:05:59Z
+- Last pushed: 2026-12-12T14:55:45Z
 - Topics: roslyn-analyzer, visual-studio, vssdk
 
 ## Required manual review

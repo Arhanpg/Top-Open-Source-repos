@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T07:23:23+00:00
+- Captured: 2026-12-16T06:30:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,11 +84,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,432,379 |
-| TypeScript | 1,445,288 |
+| Python | 5,550,613 |
+| TypeScript | 1,469,213 |
 | CSS | 409,108 |
-| JavaScript | 136,762 |
-| PLpgSQL | 93,272 |
+| JavaScript | 136,710 |
+| PLpgSQL | 98,577 |
 | Shell | 2,373 |
 | Dockerfile | 1,709 |
 | HTML | 966 |
@@ -99,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - meridian/Dockerfile (capture: captured)
 - meridian/requirements.txt (capture: captured) — dependency clues: annotated-doc, annotated-types, anyio, attrs, awslabs-postgres-mcp-server, boto3, botocore, cedarpy, certifi, cffi, click, cryptography, docstring-parser, fastapi, h11, httpcore, httpcore2, httptools, httpx, httpx-sse
-- meridian/frontend/package.json (capture: captured) — dependency clues: @axe-core/playwright, @playwright/test, @radix-ui/react-dialog, @radix-ui/react-tooltip, @testing-library/jest-dom, @testing-library/react, @types/node, @types/react, @types/react-dom, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vitejs/plugin-react, eslint, eslint-plugin-react-hooks, eslint-plugin-react-refresh, fast-check, jsdom, lucide-react, motion, postcss
+- meridian/frontend/package.json (capture: captured) — dependency clues: @axe-core/playwright, @eslint/js, @playwright/test, @radix-ui/react-dialog, @radix-ui/react-tooltip, @testing-library/jest-dom, @testing-library/react, @types/node, @types/react, @types/react-dom, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vitejs/plugin-react, eslint, eslint-plugin-react-hooks, eslint-plugin-react-refresh, fast-check, globals, jsdom, lucide-react
 - meridian/infra/package.json (capture: captured) — dependency clues: @types/node, aws-cdk, aws-cdk-lib, constructs, typescript
 - meridian/examples/langgraph/requirements.txt (capture: captured) — dependency clues: annotated-types, anyio, certifi, charset-normalizer, distro, h11, httpcore, httpcore2, httpx, httpx2, idna, jsonpatch, jsonpointer, langchain-core, langchain-protocol, langgraph, langgraph-checkpoint, langgraph-checkpoint-postgres, langgraph-prebuilt, langgraph-sdk
-- meridian/meridian_agentcore/agentcore/cdk/package.json (capture: captured) — dependency clues: @aws/agentcore-cdk, @types/jest, @types/node, aws-cdk, aws-cdk-lib, constructs, jest, prettier, ts-jest, typescript
+- meridian/tools/agentcore-cli/package.json (capture: captured) — dependency clues: @aws/agentcore
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -116,7 +116,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 14
 - Forks at capture: 2
 - Last updated: 2026-12-03T03:05:37Z
-- Last pushed: 2026-11-23T17:15:29Z
+- Last pushed: 2026-12-12T16:09:20Z
 - Topics: agentcore, agentic-ai, amazon-aurora, amazon-bedrock, generative-ai, langgraph, model-context-protocol, pgvector, postgresql, strands-agents
 
 ## Required manual review

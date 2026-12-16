@@ -6,8 +6,8 @@
 - Repository: [microsoft/apps-agents-workshop](https://github.com/microsoft/apps-agents-workshop)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/apps-agents-workshop/blob/main/README.md)
-- README blob SHA: a14f6d4d43a6f1ab5d3d3fe6758035747afb0015
-- README bytes captured: 3419
+- README blob SHA: fb77a4946cc4bbcd3bf94e41addd26407861f76d
+- README bytes captured: 3672
 - README truncated at capture limit: False
 - Repository ID: 1059665440
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T03:44:55+00:00
+- Captured: 2026-12-16T07:21:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,6 +36,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Why this workshop
 - Who this is for
 - What’s included (modules & assets)
+- App templates
 - Contributing
 - Security
 - Trademarks
@@ -55,7 +56,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HTML | 111,780 |
+| HTML | 203,358 |
+| PowerShell | 54,696 |
 
 ## Build and dependency manifest paths
 
@@ -72,10 +74,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 54
-- Forks at capture: 17
-- Last updated: 2026-11-05T23:36:06Z
-- Last pushed: 2026-10-22T22:31:11Z
+- Stars at capture: 56
+- Forks at capture: 19
+- Last updated: 2026-12-12T11:25:56Z
+- Last pushed: 2026-12-07T21:59:41Z
 - Topics: Not supplied
 
 ## Required manual review

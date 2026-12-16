@@ -6,11 +6,11 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T08:00:47+00:00
+- Generated: 2026-12-16T07:56:59+00:00
 
 ## Project purpose
 
-See CHANGE_LOG.md.
+> [!IMPORTANT] > **2026.12 Minimal PyTorch 2.x Re-implementation by AI Agent — feifeibear/patrickstar-mini** > > In **December 2026**, the core methods of PatrickStar (Chunk-based Memory Management, Runtime Memory Tracer, Belady's OPT Eviction, Device-Aware Hybrid CPU-GPU AdamW, and ZeRO-DP) were cleanly re-implemented from scratch on modern **PyTorch 2.x** using an **AI Agent** (~900 LOC, zero C++ extensions). > On a single 72 GiB GPU where standard PyTorch OOMs at 13B, patrickstar-mini trains **LLaMA-7B inside 12.8 GiB**, **LLaMA-13B (55.0 GiB peak, -85.7% steady-state H2D)**, and **LLaMA-30B (30.39B params, 55.9 GiB peak — 6.8× physical VRAM)**.
 
 ## Why this project is used
 
@@ -53,11 +53,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/Tencent/PatrickStar/blob/master/README.md
-- README SHA: b789fc288e7888fe238e79a0bd9e1646445af09b
+- README SHA: 48eb4fa9ff02dcd66af108cc7203e10ca0acc927
 - Manifests: requirements.txt, setup.py
 - Sampled source files: patrickstar/core/__init__.py, patrickstar/core/chunk_data.py, patrickstar/core/chunk_list.py, patrickstar/core/chunk_tensor_index.py
 - Git tree state: captured
-- Evidence fingerprint: b047d7f09a407579873cb357a3115e6b7d45ce3bcaa8fdf7529730b403666065
+- Evidence fingerprint: 6b3d9b859d583d9651e0f84e4dd45f642a832c8b9814e77a603342e97890eb4b
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T16:04:03+00:00
+- Generated: 2026-12-16T07:52:10+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: tutorials/snake-and-ladder-cap/verify.js
 - Git tree state: captured
-- Evidence fingerprint: 9e6de2d290b28733c8fa9426bdf090dd9bf921e064d29f8547cf44a7d3cd2f19
+- Evidence fingerprint: c5bfa1f6198e3b9233c42293fcab648f14d549cd1e9246d5c4d4f18b531d1b63
 
 ## Unverified / unknown
 

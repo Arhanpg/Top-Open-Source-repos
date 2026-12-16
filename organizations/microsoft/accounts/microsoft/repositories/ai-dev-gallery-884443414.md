@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:39:25+00:00
+- Captured: 2026-12-16T06:21:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1528
-- Forks at capture: 234
-- Last updated: 2026-12-05T18:42:34Z
-- Last pushed: 2026-12-05T18:42:12Z
+- Stars at capture: 1530
+- Forks at capture: 233
+- Last updated: 2026-12-13T00:26:32Z
+- Last pushed: 2026-12-12T18:42:08Z
 - Topics: ai, csharp, developer-tools, directml, dotnet, genai, mistral, npu, onnx, onnxruntime, onnxruntime-genai, phi3, qnn, stable-diffusion, visual-studio, whisper, winappsdk, windows, winui3, wpf
 
 ## Required manual review

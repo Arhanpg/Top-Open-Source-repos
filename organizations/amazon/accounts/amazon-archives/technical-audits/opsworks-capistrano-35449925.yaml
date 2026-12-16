@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T07:48:34+00:00'
+evidence_fingerprint: 129648aac3cd0d97cc9f9f6e31921e34b236fa9e768cc65f246c89a88bc9c47f
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/opsworks-capistrano
+  repository_id: 35449925
+  url: https://github.com/amazon-archives/opsworks-capistrano
+  description: This repository has examples of using Capistrano with instances managed by AWS OpsWorks.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-02-29T08:40:11Z'
+  stars: 8
+  readme_url: https://github.com/amazon-archives/opsworks-capistrano/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 03b65998e5ccc9115e34762fda083af058c000e2
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - config/deploy.rb
+  - config/deploy/meta.rb
+  repository_tree:
+    status: captured
+    sha: 9262a6c5169dddca140ffb75861eae8490befde3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository has examples of using Capistrano with instances managed by AWS OpsWorks.
+  why_used: This repository has examples of using Capistrano with instances managed by AWS OpsWorks.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: config/deploy.rb,
+    config/deploy/meta.rb'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: - requires ssh_key_name in your OpsWorks instances to point at a key that is available by default,
+    that is, without having to specify the -i option when you would manually ssh into the instance'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/opsworks-capistrano/blob/master/README.md
+  path: README.md
+  blob_sha: 03b65998e5ccc9115e34762fda083af058c000e2
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 3197c32be60ba4a39516ab2291f279d3d856fe42
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 4146
+- type: Git tree
+  status: captured
+  sha: 9262a6c5169dddca140ffb75861eae8490befde3
+  truncated: false
+- type: source_file
+  path: config/deploy.rb
+  blob_sha: 39dce966189f9a4a6efd95c65fa4c6ad956c540e
+  retrieved: true
+- type: source_file
+  path: config/deploy/meta.rb
+  blob_sha: 70d7620495059f5b837099d3d06768bcc5484d42
+  retrieved: true

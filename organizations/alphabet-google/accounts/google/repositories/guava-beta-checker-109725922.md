@@ -6,8 +6,8 @@
 - Repository: [google/guava-beta-checker](https://github.com/google/guava-beta-checker)
 - Default branch: master
 - README: [Open upstream README](https://github.com/google/guava-beta-checker/blob/master/README.md)
-- README blob SHA: 3bdcb7f1e2234be1793568db1db63bc092b89e13
-- README bytes captured: 6592
+- README blob SHA: b238d25b51fb55af50b73c6510773fc21e050334
+- README bytes captured: 6437
 - README truncated at capture limit: False
 - Repository ID: 109725922
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:20:34+00:00
+- Captured: 2026-12-16T06:34:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 97
 - Forks at capture: 21
 - Last updated: 2026-11-10T21:35:40Z
-- Last pushed: 2026-12-03T17:38:34Z
+- Last pushed: 2026-12-08T21:50:52Z
 - Topics: Not supplied
 
 ## Required manual review

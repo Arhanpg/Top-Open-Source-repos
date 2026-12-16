@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-No GitHub description supplied.
+Create and manage IAM Connectors Service resources
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:48:55+00:00
+- Captured: 2026-12-16T05:21:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -91,9 +91,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 2
 - Forks at capture: 7
-- Last updated: 2026-10-19T11:18:48Z
-- Last pushed: 2026-10-19T11:18:57Z
-- Topics: Not supplied
+- Last updated: 2026-12-10T14:07:34Z
+- Last pushed: 2026-12-10T14:23:59Z
+- Topics: cft-terraform, security-identity
 
 ## Required manual review
 

@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-module-hook-shell](https://github.com/microsoft/amplifier-module-hook-shell)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-module-hook-shell/blob/main/README.md)
-- README blob SHA: ccba6e5171ccbc3dc8a10a3d176c93514ed69419
-- README bytes captured: 8897
+- README blob SHA: 8dac2056dcd19956dc7e3dd288a27088edd800cc
+- README bytes captured: 9524
 - README truncated at capture limit: False
 - Repository ID: 1133740626
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T05:46:47+00:00
+- Captured: 2026-12-16T06:55:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,7 +79,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 113,290 |
+| Python | 117,211 |
 | Shell | 5,409 |
 
 ## Build and dependency manifest paths
@@ -98,9 +98,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 1
-- Forks at capture: 2
+- Forks at capture: 3
 - Last updated: 2026-08-27T10:58:43Z
-- Last pushed: 2026-03-02T00:56:33Z
+- Last pushed: 2026-12-12T00:14:16Z
 - Topics: Not supplied
 
 ## Required manual review

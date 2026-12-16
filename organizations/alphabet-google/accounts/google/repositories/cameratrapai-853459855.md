@@ -6,8 +6,8 @@
 - Repository: [google/cameratrapai](https://github.com/google/cameratrapai)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/cameratrapai/blob/main/README.md)
-- README blob SHA: 0ea5cfbfb064314012dfa0e34b54049b43e2b5fe
-- README bytes captured: 30386
+- README blob SHA: 1461a469c64a73bc0946b545cb34f1899290a8d1
+- README bytes captured: 30511
 - README truncated at capture limit: False
 - Repository ID: 853459855
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:37:33+00:00
+- Captured: 2026-12-16T04:59:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 430,375 |
+| Python | 437,213 |
 | Jupyter Notebook | 14,830 |
 
 ## Build and dependency manifest paths
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 595
-- Forks at capture: 73
-- Last updated: 2026-12-01T04:35:26Z
-- Last pushed: 2026-12-02T23:47:01Z
+- Stars at capture: 598
+- Forks at capture: 74
+- Last updated: 2026-12-12T22:53:23Z
+- Last pushed: 2026-12-09T20:00:53Z
 - Topics: Not supplied
 
 ## Required manual review

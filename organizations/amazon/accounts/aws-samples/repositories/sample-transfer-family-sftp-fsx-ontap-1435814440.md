@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T08:06:59+00:00
+- Captured: 2026-12-16T06:39:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-10-29T07:28:42Z
-- Last pushed: 2026-10-29T07:27:18Z
+- Last pushed: 2026-12-11T04:12:19Z
 - Topics: aws, filetransfer, ontap, sftp, sftp-server
 
 ## Required manual review

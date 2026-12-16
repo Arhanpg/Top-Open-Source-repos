@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:06:42+00:00
+- Captured: 2026-12-16T04:35:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,11 +58,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,769,751 |
+| Python | 1,889,356 |
 | TypeScript | 275,463 |
-| Shell | 69,834 |
+| Shell | 77,411 |
 | HTML | 29,787 |
-| Makefile | 2,944 |
+| Makefile | 4,227 |
 
 ## Build and dependency manifest paths
 
@@ -72,8 +72,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - mcp/ecs-instance-log-mcp/package.json (capture: captured) — dependency clues: @types/node, aws-cdk, aws-cdk-lib, constructs, typescript
 - .github/scripts/docs/requirements.txt (capture: captured) — dependency clues: babel, backrefs, certifi, charset-normalizer, click, colorama, ghp-import, idna, jinja2, markdown, markupsafe, mergedeep, mkdocs, mkdocs-get-deps, mkdocs-material, mkdocs-material-extensions, nh3, packaging, paginate, pathspec
 - .github/scripts/skill-rules/requirements.txt (capture: captured) — dependency clues: pyyaml
-- mcp/aws-redshift-mcp-server/sam-app/src/Makefile (capture: captured)
-- mcp/aws-redshift-mcp-server/sam-app/src/requirements.txt (capture: captured) — dependency clues: mcp, mcp-proxy, uv
+- mcp/aws-network-architecture-review-mcp/layers/dependencies/Makefile (capture: captured)
+- mcp/aws-network-architecture-review-mcp/layers/dependencies/requirements.txt (capture: captured) — dependency clues: boto3, fastmcp
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 160
-- Forks at capture: 161
-- Last updated: 2026-12-05T17:44:38Z
-- Last pushed: 2026-12-05T00:55:01Z
+- Stars at capture: 162
+- Forks at capture: 166
+- Last updated: 2026-12-12T12:31:01Z
+- Last pushed: 2026-12-13T09:13:07Z
 - Topics: agent-skills, agentic-ai, agents, ai-agents, aiops, aws, aws-devops-agent, aws-ops-agent, cloud-operations, custom-agents, devops, devops-agent-skills, frontier-agent, incident-response, operational-excellence, root-cause-analysis, skills, sre, support
 
 ## Required manual review

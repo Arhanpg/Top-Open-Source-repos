@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-rds-ri-bulk-purchase-script](https://github.com/aws-samples/sample-rds-ri-bulk-purchase-script)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-rds-ri-bulk-purchase-script/blob/main/README.md)
-- README blob SHA: 332fe1b47197cbb0cee069a74f36788fae5d096b
-- README bytes captured: 11680
+- README blob SHA: 3f4ab6d9a080ef07f803e61b02902a7eeedeaa6d
+- README bytes captured: 20380
 - README truncated at capture limit: False
 - Repository ID: 1179488690
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:04:23+00:00
+- Captured: 2026-12-16T06:01:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,16 +51,16 @@ This is repository-owner metadata, not an independently verified technical summa
 - 一部の購入が失敗した場合
 - RI ID について
 - 同じ月に追加で購入する場合
+- 購入の途中で中断した場合
 - スロットリング・APIエラーが多発する場合
 - ロックファイルエラー
 - AWS CLI エラー
 - 認証情報確認
 - RDS API 疎通確認
 - 稼働インスタンス数の確認について
+- 必要な IAM 権限
+- 試験
 - サンプル
-- 検証のみ
-- 購入実行
-- 注意事項
 
 ## README section evidence excerpts
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 23,755 |
+| Shell | 37,917 |
 
 ## Build and dependency manifest paths
 
@@ -96,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-03-22T11:42:47Z
-- Last pushed: 2026-12-03T03:25:40Z
+- Last pushed: 2026-12-11T09:18:24Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-machine-learning-university-dte](https://github.com/aws-samples/aws-machine-learning-university-dte)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-machine-learning-university-dte/blob/main/README.md)
-- README blob SHA: 09a5d6caaec76895cbe19bfbd44bf604f9e22304
-- README bytes captured: 6366
+- README blob SHA: 4cf8d90bbc350a3f7a2d5449849c7733e5175ea8
+- README bytes captured: 3024
 - README truncated at capture limit: False
 - Repository ID: 322486740
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:28:42+00:00
+- Captured: 2026-12-16T07:36:44+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,7 +32,6 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - Machine Learning University: Decision Trees and Ensemble Methods Class
-- YouTube
 - Course Overview
 - Interactives/Visuals
 - Contribute
@@ -65,14 +64,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 262
 - Forks at capture: 87
-- Last updated: 2026-11-01T12:39:48Z
-- Last pushed: 2024-09-17T16:29:50Z
+- Last updated: 2026-12-07T18:16:05Z
+- Last pushed: 2026-12-07T18:10:54Z
 - Topics: boosting, catboost, decision-trees, lightgbm, machine-learning, random-forest, tabular-data, xgboost
 
 ## Required manual review

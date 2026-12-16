@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:45:36+00:00
+- Captured: 2026-12-16T03:57:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 124
+- Stars at capture: 122
 - Forks at capture: 30
-- Last updated: 2026-11-10T23:01:42Z
-- Last pushed: 2026-12-01T22:50:06Z
+- Last updated: 2026-12-09T16:32:29Z
+- Last pushed: 2026-12-09T11:13:07Z
 - Topics: aarch64
 
 ## Required manual review

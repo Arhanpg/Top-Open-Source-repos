@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:47:43+00:00
+- Generated: 2026-12-16T08:03:02+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/kotlin/org/pkl/intellij/action/PklCreateFileAction.kt, src/main/kotlin/org/pkl/intellij/action/PklCreateProjectAction.kt, src/main/kotlin/org/pkl/intellij/action/PklDownloadDependencySourcesAction.kt, src/main/kotlin/org/pkl/intellij/action/PklDownloadPackageAction.kt
+Architecture is not interpreted in evidence-only mode. Sampled source files: src/externalReaderFixture/kotlin/org/pkl/intellij/externalreader/fixture/ExternalReaderFixture.kt, src/main/kotlin/org/pkl/intellij/action/PklClearExternalReaderCachesAction.kt, src/main/kotlin/org/pkl/intellij/action/PklCreateFileAction.kt, src/main/kotlin/org/pkl/intellij/action/PklCreateProjectAction.kt
 
 ## Setup and usage
 
@@ -48,9 +48,9 @@ No explicit limitations extracted; this does not mean none exist.
 - README: https://github.com/apple/pkl-intellij/blob/main/README.adoc
 - README SHA: d0df7cf32fc338e56d5bb23a6a12edcb6179f390
 - Manifests: build.gradle.kts
-- Sampled source files: src/main/kotlin/org/pkl/intellij/action/PklCreateFileAction.kt, src/main/kotlin/org/pkl/intellij/action/PklCreateProjectAction.kt, src/main/kotlin/org/pkl/intellij/action/PklDownloadDependencySourcesAction.kt, src/main/kotlin/org/pkl/intellij/action/PklDownloadPackageAction.kt
+- Sampled source files: src/externalReaderFixture/kotlin/org/pkl/intellij/externalreader/fixture/ExternalReaderFixture.kt, src/main/kotlin/org/pkl/intellij/action/PklClearExternalReaderCachesAction.kt, src/main/kotlin/org/pkl/intellij/action/PklCreateFileAction.kt, src/main/kotlin/org/pkl/intellij/action/PklCreateProjectAction.kt
 - Git tree state: captured
-- Evidence fingerprint: 87993aa0c60288c5143a484e6300210433849fcad9d7c35ef56e4539ffa69f9d
+- Evidence fingerprint: bb8aa818e14d250f01c2f6a55082f0cb3b2f91866126b4b18c9616be34c45a39
 
 ## Unverified / unknown
 

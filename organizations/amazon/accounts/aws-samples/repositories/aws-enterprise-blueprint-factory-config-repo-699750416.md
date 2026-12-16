@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-enterprise-blueprint-factory-config-repo](https://github.com/aws-samples/aws-enterprise-blueprint-factory-config-repo)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-enterprise-blueprint-factory-config-repo/blob/main/README.md)
-- README blob SHA: 3d63d2619c17280f185b8a8ce1b1c248012420a3
-- README bytes captured: 7512
+- README blob SHA: 7b132c5850600d2c8e9ed1ef16d01b127123f761
+- README bytes captured: 7765
 - README truncated at capture limit: False
 - Repository ID: 699750416
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T15:00:01+00:00
+- Captured: 2026-12-16T07:31:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -42,6 +42,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Cleanup
 - Authors
 - Version History
+- Disclaimer
 - Security
 - License
 - Acknowledgments
@@ -96,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 2
 - Last updated: 2025-07-14T08:17:26Z
-- Last pushed: 2024-01-23T06:43:40Z
+- Last pushed: 2026-12-08T23:14:14Z
 - Topics: Not supplied
 
 ## Required manual review

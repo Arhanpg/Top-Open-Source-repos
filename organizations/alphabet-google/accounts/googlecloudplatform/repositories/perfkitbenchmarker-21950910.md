@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/PerfKitBenchmarker](https://github.com/GoogleCloudPlatform/PerfKitBenchmarker)
 - Default branch: master
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/PerfKitBenchmarker/blob/master/README.md)
-- README blob SHA: 1dee4f1cc48ca94634b03673481878a95d11c6b9
-- README bytes captured: 33252
+- README blob SHA: 82838c3d2cc83c28547fa13704b6f9c0e5d416cf
+- README bytes captured: 33011
 - README truncated at capture limit: False
 - Repository ID: 21950910
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T11:58:06+00:00
+- Captured: 2026-12-16T04:20:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,10 +76,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 11,373,972 |
-| Jinja | 258,113 |
+| Python | 11,536,452 |
+| Jinja | 259,829 |
 | HTML | 113,073 |
-| Shell | 90,809 |
+| Shell | 90,924 |
 | Lua | 82,596 |
 | PowerShell | 31,288 |
 | Dockerfile | 23,256 |
@@ -109,10 +109,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2019
+- Stars at capture: 2020
 - Forks at capture: 568
-- Last updated: 2026-11-28T13:32:11Z
-- Last pushed: 2026-12-06T07:07:01Z
+- Last updated: 2026-12-09T00:40:07Z
+- Last pushed: 2026-12-12T04:35:51Z
 - Topics: Not supplied
 
 ## Required manual review

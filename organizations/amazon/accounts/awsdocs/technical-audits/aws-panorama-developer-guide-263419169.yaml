@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T08:14:35+00:00'
+evidence_fingerprint: be763dc3521fa538155e036573875b4f5683b2e51aea3a4fa65e6f8f38bee2c9
+repository_metadata:
+  company: Amazon
+  account: awsdocs
+  full_name: awsdocs/aws-panorama-developer-guide
+  repository_id: 263419169
+  url: https://github.com/awsdocs/aws-panorama-developer-guide
+  description: AWS Panorama Developer Guide - markdown build, sample applications, and other resources.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-16T21:47:20Z'
+  stars: 19
+  readme_url: https://github.com/awsdocs/aws-panorama-developer-guide/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 53b100dab9ba62eb1c0b1ab3297132ab4d435499
+  manifest_paths:
+  - sample-apps/custom-model/Dockerfile
+  - sample-apps/custom-model/code/requirements.txt
+  - sample-apps/aws-panorama-sample/packages/123456789012-SAMPLE_CODE-1.0/Dockerfile
+  - sample-apps/aws-panorama-sample/packages/123456789012-SAMPLE_CODE-1.0/package.json
+  - sample-apps/aws-panorama-sample/packages/123456789012-SAMPLE_CODE-1.0/requirements.txt
+  - sample-apps/aws-panorama-sample/packages/123456789012-SQUEEZENET_PYTORCH-1.0/package.json
+  source_files_inspected:
+  - cloudformation-templates/create-stack.sh
+  - cloudformation-templates/delete-stack.sh
+  - sample-apps/aws-panorama-sample/0-test-compile.sh
+  - sample-apps/aws-panorama-sample/1-create-role.sh
+  repository_tree:
+    status: captured
+    sha: a02b506f35f9dec789a59f4063fc92559cbb6f5e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains additional resources for the AWS Panorama developer guide.
+  why_used: AWS Panorama Developer Guide - markdown build, sample applications, and other resources.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - botocore
+    - opencv-python
+    - protobuf
+    - sagemaker
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cloudformation-templates/create-stack.sh,
+    cloudformation-templates/delete-stack.sh, sample-apps/aws-panorama-sample/0-test-compile.sh, sample-apps/aws-panorama-sample/1-create-role.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awsdocs/aws-panorama-developer-guide/blob/main/README.md
+  path: README.md
+  blob_sha: 53b100dab9ba62eb1c0b1ab3297132ab4d435499
+  retrieved: true
+- type: manifest
+  path: sample-apps/custom-model/Dockerfile
+  blob_sha: 399726102acfeab88769d538e644d2a8c6ccb695
+  retrieved: true
+- type: manifest
+  path: sample-apps/custom-model/code/requirements.txt
+  blob_sha: 9a0ae16ef6c05c3b160b80e6ddb507036f75e2e4
+  retrieved: true
+- type: manifest
+  path: sample-apps/aws-panorama-sample/packages/123456789012-SAMPLE_CODE-1.0/Dockerfile
+  blob_sha: 11ee078906323f485408b07cb3e8a27b8d319e77
+  retrieved: true
+- type: manifest
+  path: sample-apps/aws-panorama-sample/packages/123456789012-SAMPLE_CODE-1.0/package.json
+  blob_sha: 62ffa6abfe889f550cb01cac1789e0d6b887c03d
+  retrieved: true
+- type: manifest
+  path: sample-apps/aws-panorama-sample/packages/123456789012-SAMPLE_CODE-1.0/requirements.txt
+  blob_sha: e5f0268703e60fe12d308fb3195ce13c4f712188
+  retrieved: true
+- type: manifest
+  path: sample-apps/aws-panorama-sample/packages/123456789012-SQUEEZENET_PYTORCH-1.0/package.json
+  blob_sha: 163ac2479328987ab2acffb6f30f9a4fff9511df
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 32162
+    Python: 10139
+    Dockerfile: 263
+- type: Git tree
+  status: captured
+  sha: a02b506f35f9dec789a59f4063fc92559cbb6f5e
+  truncated: false
+- type: source_file
+  path: cloudformation-templates/create-stack.sh
+  blob_sha: 0df7c7e86d0e349de70b466fabf12563462c5a7a
+  retrieved: true
+- type: source_file
+  path: cloudformation-templates/delete-stack.sh
+  blob_sha: e1abcc7571711e09763583dc10d2270c3616a953
+  retrieved: true
+- type: source_file
+  path: sample-apps/aws-panorama-sample/0-test-compile.sh
+  blob_sha: 4f3f18fd287bffbc0ea9632e44f7d6089f6a2a69
+  retrieved: true
+- type: source_file
+  path: sample-apps/aws-panorama-sample/1-create-role.sh
+  blob_sha: a167e2163f06a65f82e2cfe17215140a4e0b9c8a
+  retrieved: true

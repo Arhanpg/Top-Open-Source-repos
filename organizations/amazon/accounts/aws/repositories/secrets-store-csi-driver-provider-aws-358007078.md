@@ -6,8 +6,8 @@
 - Repository: [aws/secrets-store-csi-driver-provider-aws](https://github.com/aws/secrets-store-csi-driver-provider-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/secrets-store-csi-driver-provider-aws/blob/main/README.md)
-- README blob SHA: b30bc1b5163d4e4bc559b7c64250a1fa29071282
-- README bytes captured: 32536
+- README blob SHA: 5ef60251c10402f993d323e69370a156489e2871
+- README bytes captured: 33710
 - README truncated at capture limit: False
 - Repository ID: 358007078
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T11:55:29+00:00
+- Captured: 2026-12-16T04:27:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,11 +52,12 @@ This is repository-owner metadata, not an independently verified technical summa
 - 2. The base role
 - 3. The SecretProviderClass
 - Private Builds
-- Configure the Underlying Secrets Manager Client to Use FIPS Endpoint
+- Use FIPS endpoints
 - Client-Side Rate-Limitting to Kubernetes API server
 - HTTP timeout for Pod Identity
 - Driver Writes Secrets
 - Security Considerations
+- Verifying the Image Signature
 - Security
 - License
 
@@ -82,7 +83,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 278,892 |
+| Go | 283,010 |
 | Shell | 25,825 |
 | Python | 14,843 |
 | Makefile | 1,949 |
@@ -108,9 +109,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 598
-- Forks at capture: 179
+- Forks at capture: 177
 - Last updated: 2026-12-05T01:51:15Z
-- Last pushed: 2026-12-05T05:57:33Z
+- Last pushed: 2026-12-11T22:26:02Z
 - Topics: aws, aws-secrets-manager, csi-driver, golang, kubernetes, secret
 
 ## Required manual review

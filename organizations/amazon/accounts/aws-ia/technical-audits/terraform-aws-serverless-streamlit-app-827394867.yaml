@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T07:58:11+00:00'
+evidence_fingerprint: e6d0be40efbf207bb74a16e7d562a581ebe6b3c35817ae5cbe92f4434b9fb767
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-serverless-streamlit-app
+  repository_id: 827394867
+  url: https://github.com/aws-ia/terraform-aws-serverless-streamlit-app
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-18T18:23:36Z'
+  stars: 27
+  readme_url: https://github.com/aws-ia/terraform-aws-serverless-streamlit-app/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4ae35c3056071ba6411c6cd318fc8b666566819b
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  - examples/basic/app/Dockerfile
+  - examples/basic/app/requirements.txt
+  - examples/existing-resources/app/Dockerfile
+  source_files_inspected:
+  - .config/functional_tests/post-entrypoint-helpers.sh
+  - .config/functional_tests/pre-entrypoint-helpers.sh
+  - .config/static_tests/post-entrypoint-helpers.sh
+  - .config/static_tests/pre-entrypoint-helpers.sh
+  repository_tree:
+    status: captured
+    sha: f5f51365ef0dd5a7f3cc839442c111749f2b2f3a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In v2, the custom_header_name and custom_header_value variables no longer have static default values.
+    To improve security posture, the previous defaults are no longer accepted.
+  why_used: In v2, the custom_header_name and custom_header_value variables no longer have static default values.
+    To improve security posture, the previous defaults are no longer accepted.
+  core_features:
+  - name: Serverless deployment using ECS, Application Load Balancer, and CloudFront
+    description: Serverless deployment using ECS, Application Load Balancer, and CloudFront
+    evidence:
+    - README.md#Features
+  - name: Ability to reference existing VPCs, Subnets, Security Groups, and IAM Roles/Policies
+    description: Ability to reference existing VPCs, Subnets, Security Groups, and IAM Roles/Policies
+    evidence:
+    - README.md#Features
+  - name: Automated build of Docker Images
+    description: Automated build of Docker Images
+    evidence:
+    - README.md#Features
+  - name: Automated push of Docker Images to Amazon Elastic Container Registry (ECR)
+    description: Automated push of Docker Images to Amazon Elastic Container Registry (ECR)
+    evidence:
+    - README.md#Features
+  - name: Configurable automated CloudFront Invalidations
+    description: Configurable automated CloudFront Invalidations
+    evidence:
+    - README.md#Features
+  - name: Dynamic rollback to previous app versions via image tag
+    description: Dynamic rollback to previous app versions via image tag
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - langchain
+    - streamlit
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .config/functional_tests/post-entrypoint-helpers.sh,
+    .config/functional_tests/pre-entrypoint-helpers.sh, .config/static_tests/post-entrypoint-helpers.sh, .config/static_tests/pre-entrypoint-helpers.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-serverless-streamlit-app/blob/main/README.md
+  path: README.md
+  blob_sha: 4ae35c3056071ba6411c6cd318fc8b666566819b
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: f3d5a48fdb118812448266d88bb4ab9dfd78246c
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 65b750142539770f9ed874376849368441677f7e
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: 11e2da9f832797db275356d29ba03caf08c12eda
+  retrieved: true
+- type: manifest
+  path: examples/basic/app/Dockerfile
+  blob_sha: 8dcec46ed32cac4cd552c43533eeecb6859a7518
+  retrieved: true
+- type: manifest
+  path: examples/basic/app/requirements.txt
+  blob_sha: 97423fa07dfac81469c780d347cddc2b67bedf62
+  retrieved: true
+- type: manifest
+  path: examples/existing-resources/app/Dockerfile
+  blob_sha: 4c61de1ab8fdcbacb587bd6384a1587584be813c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 61194
+    Shell: 9976
+    Dockerfile: 1974
+- type: Git tree
+  status: captured
+  sha: f5f51365ef0dd5a7f3cc839442c111749f2b2f3a
+  truncated: false
+- type: source_file
+  path: .config/functional_tests/post-entrypoint-helpers.sh
+  blob_sha: 9ed42cda12113736d813154c03be510d418806cf
+  retrieved: true
+- type: source_file
+  path: .config/functional_tests/pre-entrypoint-helpers.sh
+  blob_sha: fe43261196a81c7a15b570e5ea8da4da5b446b3b
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/post-entrypoint-helpers.sh
+  blob_sha: 25fbae1aa44f0e84ef79b958b3e5a8f9dd55800b
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/pre-entrypoint-helpers.sh
+  blob_sha: d24d7a6d08f7a444e1488c8e26a60f6356a7d3cc
+  retrieved: true

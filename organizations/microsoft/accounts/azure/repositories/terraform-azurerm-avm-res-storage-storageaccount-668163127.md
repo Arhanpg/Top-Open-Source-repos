@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-res-storage-storageaccount](https://github.com/Azure/terraform-azurerm-avm-res-storage-storageaccount)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-storage-storageaccount/blob/main/README.md)
-- README blob SHA: eba5b6c9ec716a2187627ff55420c435fa15823a
-- README bytes captured: 103264
+- README blob SHA: 9cb81c860b4981bdf0b415adefeeb606f588b175
+- README bytes captured: 103972
 - README truncated at capture limit: False
 - Repository ID: 668163127
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T04:47:53+00:00
+- Captured: 2026-12-16T05:59:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,6 +35,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Features
 - Limitations
 - Upgrading
+- Customer-managed key updates
 - AzAPI provider version
 - State migration from v0.6.x
 - Unsupported API version during state migration in sovereign clouds
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - <a name="input_customer_managed_key"></a> [customer\_managed\_key](#input\_customer\_managed\_key)
 - <a name="input_default_to_oauth_authentication"></a> [default\_to\_oauth\_authentication](#input\_default\_to\_oauth\_authentication)
 - <a name="input_diagnostic_settings_blob"></a> [diagnostic\_settings\_blob](#input\_diagnostic\_settings\_blob)
-- <a name="input_diagnostic_settings_file"></a> [diagnostic\_settings\_file](#input\_diagnostic\_settings\_file)
 
 ## README section evidence excerpts
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 338,095 |
+| HCL | 351,079 |
 
 ## Build and dependency manifest paths
 
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 39
 - Forks at capture: 80
 - Last updated: 2026-11-09T15:31:03Z
-- Last pushed: 2026-12-01T20:00:13Z
+- Last pushed: 2026-12-11T21:08:35Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-No GitHub description supplied.
+Create and manage Network Security authorization resources
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:59:56+00:00
+- Captured: 2026-12-16T05:23:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: NOASSERTION
 - Stars at capture: 3
 - Forks at capture: 7
-- Last updated: 2026-10-19T11:19:59Z
-- Last pushed: 2026-10-19T11:20:16Z
-- Topics: Not supplied
+- Last updated: 2026-12-10T14:07:51Z
+- Last pushed: 2026-12-10T14:23:33Z
+- Topics: cft-terraform, networking, security-identity
 
 ## Required manual review
 

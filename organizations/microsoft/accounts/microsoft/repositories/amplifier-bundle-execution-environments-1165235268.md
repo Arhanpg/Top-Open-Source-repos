@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-bundle-execution-environments](https://github.com/microsoft/amplifier-bundle-execution-environments)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-bundle-execution-environments/blob/main/README.md)
-- README blob SHA: 1b33dc972a01250f64b420746f98fcf2326a5824
-- README bytes captured: 4667
+- README blob SHA: 54fa05c23412c77f079657953650cf0844e6149f
+- README bytes captured: 6822
 - README truncated at capture limit: False
 - Repository ID: 1165235268
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T03:36:47+00:00
+- Captured: 2026-12-16T06:42:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -39,6 +39,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - No setup needed — local instance is always available
 - Create an isolated Docker environment
 - Connect to a remote host
+- SSH host identity and migration
+- Within the existing tools-env-all module's config:
 - Architecture
 - Testing
 - Unit tests
@@ -64,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 419,226 |
+| Python | 433,570 |
 
 ## Build and dependency manifest paths
 
@@ -84,9 +86,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 3
-- Forks at capture: 2
+- Forks at capture: 3
 - Last updated: 2026-08-27T10:58:06Z
-- Last pushed: 2026-04-06T20:34:31Z
+- Last pushed: 2026-12-12T00:14:33Z
 - Topics: Not supplied
 
 ## Required manual review

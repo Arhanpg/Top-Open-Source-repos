@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-No GitHub description supplied.
+Create and manage IAP policies
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:49:56+00:00
+- Captured: 2026-12-16T05:22:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -99,9 +99,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 3
 - Forks at capture: 4
-- Last updated: 2026-10-19T11:15:00Z
-- Last pushed: 2026-10-19T11:15:18Z
-- Topics: Not supplied
+- Last updated: 2026-12-10T14:07:44Z
+- Last pushed: 2026-12-10T14:23:40Z
+- Topics: cft-terraform, security-identity
 
 ## Required manual review
 

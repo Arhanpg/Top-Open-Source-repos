@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T16:05:08+00:00
+- Generated: 2026-12-16T07:57:39+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: requirements.txt, images/airflow/2.10.1/requirements.txt, images/airflow/2.10.3/requirements.txt, images/airflow/2.11.0/requirements.txt, images/airflow/2.11.2/requirements.txt, images/airflow/2.9.2/requirements.txt
 - Sampled source files: create_venvs.py, images/airflow/2.10.1/airflow_local_settings.py, images/airflow/2.10.1/bootstrap-dev/001-devonly-install-dev-tools.sh, images/airflow/2.10.1/bootstrap/01-root-firstpass/001-init.sh
 - Git tree state: captured
-- Evidence fingerprint: 6bae4338d00ecc871bfdb035e90450e5f42b871f311eee3062fff713501e8b98
+- Evidence fingerprint: a4bb01bdbe24dd0cdc02ba5f4e1955800960e5fe06a53cc7e091cbc28ee62f66
 
 ## Unverified / unknown
 

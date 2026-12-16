@@ -6,8 +6,8 @@
 - Repository: [Azure/azure-kusto-python](https://github.com/Azure/azure-kusto-python)
 - Default branch: master
 - README: [Open upstream README](https://github.com/Azure/azure-kusto-python/blob/master/README.md)
-- README blob SHA: db4f67fd973227d2f95c1923608133b1c9f7c555
-- README bytes captured: 5437
+- README blob SHA: 19d526837a01aea12c1ac93627c5ebe49f820972
+- README bytes captured: 10705
 - README truncated at capture limit: False
 - Repository ID: 108257720
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:35:22+00:00
+- Captured: 2026-12-16T07:34:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,7 +31,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- Microsoft Azure Kusto  (Azure Data Explorer) SDK  for Python
+- Microsoft Azure Kusto SDK for Python: Azure Data Explorer and Microsoft Fabric Eventhouse (Real-Time Intelligence)
 - Install
 - Option 1: Via PyPi
 - Option 2: Source Via Git
@@ -40,6 +40,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - Minimum Requirements
 - Authentication methods:
 - Samples:
+- Handling errors
+- Request ID for support
+- Submit failed versus queued ingestion failed later
 - Best Practices
 - Need Support?
 - Looking for SDKs for other languages/platforms?
@@ -59,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 659,754 |
+| Python | 676,633 |
 
 ## Build and dependency manifest paths
 
@@ -80,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 204
+- Stars at capture: 205
 - Forks at capture: 122
-- Last updated: 2026-11-11T06:20:03Z
-- Last pushed: 2026-12-01T08:48:25Z
+- Last updated: 2026-12-12T22:32:49Z
+- Last pushed: 2026-12-13T11:42:05Z
 - Topics: azure-data-explorer, kusto, python, sdk
 
 ## Required manual review

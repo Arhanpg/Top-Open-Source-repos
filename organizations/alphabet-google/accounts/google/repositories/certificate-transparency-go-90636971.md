@@ -6,8 +6,8 @@
 - Repository: [google/certificate-transparency-go](https://github.com/google/certificate-transparency-go)
 - Default branch: master
 - README: [Open upstream README](https://github.com/google/certificate-transparency-go/blob/master/README.md)
-- README blob SHA: 74934e1a16e12356211728aeb628daab37eccf9e
-- README bytes captured: 6730
+- README blob SHA: c203663e0ef7fbafc45dc532c78be54be6c9768f
+- README bytes captured: 7372
 - README truncated at capture limit: False
 - Repository ID: 90636971
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:44:46+00:00
+- Captured: 2026-12-16T05:08:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 2,196,272 |
+| Go | 2,217,152 |
 | Shell | 30,481 |
 | HTML | 8,052 |
 | Dockerfile | 1,957 |
@@ -66,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: bitbucket.org/creachadair/shell, cel.dev/expr, cloud.google.com/go/compute/metadata, filippo.io/edwards25519, github.com/DATA-DOG/go-sqlmock, github.com/Masterminds/goutils, github.com/Masterminds/semver, github.com/Masterminds/sprig, github.com/VividCortex/ewma, github.com/beorn7/perks, github.com/bgentry/speakeasy, github.com/cenkalti/backoff/v5, github.com/cespare/xxhash/v2, github.com/cheggaaa/pb/v3, github.com/clipperhouse/displaywidth, github.com/clipperhouse/uax29/v2, github.com/cncf/xds/go, github.com/coreos/go-semver, github.com/coreos/go-systemd/v22, github.com/dustin/go-humanize
+- go.mod (capture: captured) — dependency clues: cel.dev/expr, cloud.google.com/go/compute/metadata, filippo.io/edwards25519, github.com/DATA-DOG/go-sqlmock, github.com/Masterminds/goutils, github.com/Masterminds/semver, github.com/Masterminds/sprig, github.com/VividCortex/ewma, github.com/beorn7/perks, github.com/bgentry/speakeasy, github.com/cenkalti/backoff/v5, github.com/cespare/xxhash/v2, github.com/cheggaaa/pb/v3, github.com/clipperhouse/displaywidth, github.com/clipperhouse/uax29/v2, github.com/cncf/xds/go, github.com/coreos/go-semver, github.com/coreos/go-systemd/v22, github.com/dustin/go-humanize, github.com/envoyproxy/go-control-plane/envoy
 - integration/Dockerfile (capture: captured)
 - trillian/testdata/Makefile (capture: captured)
 - trillian/examples/deployment/docker/ctfe/Dockerfile (capture: captured)
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1216
-- Forks at capture: 334
-- Last updated: 2026-12-05T22:07:24Z
-- Last pushed: 2026-12-04T15:14:43Z
+- Stars at capture: 1224
+- Forks at capture: 336
+- Last updated: 2026-12-13T09:05:48Z
+- Last pushed: 2026-12-08T16:25:17Z
 - Topics: Not supplied
 
 ## Required manual review

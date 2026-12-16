@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/prometheus-engine](https://github.com/GoogleCloudPlatform/prometheus-engine)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/prometheus-engine/blob/main/README.md)
-- README blob SHA: 4010f9408d0ef8113f369c912187ce3c5c9cd88b
-- README bytes captured: 14369
+- README blob SHA: 922c0b8edf6915850a13ff28c32df6cb34f592fa
+- README bytes captured: 14348
 - README truncated at capture limit: False
 - Repository ID: 381500711
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:06:32+00:00
+- Captured: 2026-12-16T04:28:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,7 +36,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Docker Images
 - Deploying Self-Managed Manifests & Custom Resources
 - 1. Create namespaces (gmp-system, gmp-public), CRDs, and cluster RBAC:
-- 2. Deploy gmp-operator, admission webhooks, and default OperatorConfig:
+- 2. Deploy gmp-operator and default OperatorConfig:
 - 3. (Optional) Deploy standalone rule-evaluator:
 - Custom Resource Definitions (CRDs)
 - Development
@@ -67,11 +67,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 1,390,419 |
-| Shell | 55,024 |
+| Go | 1,392,157 |
+| Shell | 74,214 |
 | JavaScript | 54,418 |
-| Dockerfile | 27,439 |
-| Makefile | 11,260 |
+| Dockerfile | 27,240 |
+| Makefile | 11,477 |
 | Go Template | 10,231 |
 
 ## Build and dependency manifest paths
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 232
+- Stars at capture: 234
 - Forks at capture: 113
-- Last updated: 2026-11-26T18:00:22Z
-- Last pushed: 2026-12-05T11:38:47Z
+- Last updated: 2026-12-13T11:49:18Z
+- Last pushed: 2026-12-11T21:56:35Z
 - Topics: gcp, golang, kubernetes, prometheus
 
 ## Required manual review

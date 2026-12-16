@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/terraform-google-cloud-functions](https://github.com/GoogleCloudPlatform/terraform-google-cloud-functions)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/terraform-google-cloud-functions/blob/main/README.md)
-- README blob SHA: c7804c20ac4c7fbfbe2c1c8bd9a349eada12bea6
-- README bytes captured: 8010
+- README blob SHA: dcb49c1c53bce932b57a57ddc09b7458c6587ba9
+- README bytes captured: 7997
 - README truncated at capture limit: False
 - Repository ID: 585637580
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:27:56+00:00
+- Captured: 2026-12-16T05:09:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,8 +65,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 78,065 |
-| Go | 48,399 |
+| HCL | 79,061 |
+| Go | 52,110 |
 | Makefile | 3,138 |
 | Shell | 1,895 |
 
@@ -75,7 +75,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Makefile (capture: captured)
-- test/integration/go.mod (capture: captured) — dependency clues: github.com/GoogleCloudPlatform/cloud-foundation-toolkit/infra/blueprint-test, github.com/agext/levenshtein, github.com/alexflint/go-filemutex, github.com/apparentlymart/go-textseg/v15, github.com/bgentry/go-netrc, github.com/davecgh/go-spew, github.com/go-errors/errors, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/google/gnostic-models, github.com/google/go-cmp, github.com/gruntwork-io/terratest, github.com/hashicorp/errwrap, github.com/hashicorp/go-cleanhttp, github.com/hashicorp/go-getter/v2, github.com/hashicorp/go-multierror, github.com/hashicorp/go-safetemp, github.com/hashicorp/go-version, github.com/hashicorp/hcl
+- test/integration/go.mod (capture: captured) — dependency clues: github.com/GoogleCloudPlatform/cloud-foundation-toolkit/infra/blueprint-test, github.com/agext/levenshtein, github.com/alexflint/go-filemutex, github.com/apparentlymart/go-textseg/v15, github.com/bgentry/go-netrc, github.com/go-errors/errors, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/go-openapi/swag/cmdutils, github.com/go-openapi/swag/conv, github.com/go-openapi/swag/fileutils, github.com/go-openapi/swag/jsonutils, github.com/go-openapi/swag/loading, github.com/go-openapi/swag/mangling, github.com/go-openapi/swag/netutils, github.com/go-openapi/swag/pools, github.com/go-openapi/swag/stringutils, github.com/go-openapi/swag/typeutils, github.com/go-openapi/swag/yamlutils
 - examples/secure_cloud_function_internal_server/function/go.mod (capture: captured) — dependency clues: github.com/GoogleCloudPlatform/functions-framework-go
 - examples/secure_cloud_function_bigquery_trigger/functions/bq-to-cf/go.mod (capture: captured) — dependency clues: cloud.google.com/go/storage, github.com/GoogleCloudPlatform/functions-framework-go, github.com/cloudevents/sdk-go/v2, golang.org/x/oauth2, google.golang.org/api
 - examples/secure_cloud_function_with_sql/functions/cf-to-sql/go.mod (capture: captured) — dependency clues: cloud.google.com/go/cloudsqlconn, cloud.google.com/go/compute, cloud.google.com/go/compute/metadata, github.com/GoogleCloudPlatform/functions-framework-go, github.com/cloudevents/sdk-go/v2, github.com/go-sql-driver/mysql, github.com/golang/groupcache, github.com/golang/protobuf, github.com/google/s2a-go, github.com/google/uuid, github.com/googleapis/enterprise-certificate-proxy, github.com/googleapis/gax-go/v2, github.com/json-iterator/go, github.com/modern-go/concurrent, github.com/modern-go/reflect2, go.opencensus.io, go.uber.org/atomic, go.uber.org/multierr, go.uber.org/zap, golang.org/x/crypto
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 57
-- Forks at capture: 43
-- Last updated: 2026-10-15T05:45:45Z
-- Last pushed: 2026-10-15T05:46:05Z
+- Stars at capture: 59
+- Forks at capture: 44
+- Last updated: 2026-12-10T11:52:25Z
+- Last pushed: 2026-12-12T21:18:35Z
 - Topics: cft-terraform, cloudfunctions, functions, google-cloud-platform, serverless-computing, terraform-modules
 
 ## Required manual review

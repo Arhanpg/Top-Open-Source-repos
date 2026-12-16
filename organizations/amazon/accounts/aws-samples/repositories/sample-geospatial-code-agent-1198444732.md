@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-geospatial-code-agent](https://github.com/aws-samples/sample-geospatial-code-agent)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-geospatial-code-agent/blob/main/README.md)
-- README blob SHA: a115f0e4beeebb26a097cf9be64ff5319811ea55
-- README bytes captured: 33068
+- README blob SHA: bde3bc4c315d480c608d30d10199fb4fa962b0ea
+- README bytes captured: 38946
 - README truncated at capture limit: False
 - Repository ID: 1198444732
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T16:01:39+00:00
+- Captured: 2026-12-16T04:33:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,11 +37,17 @@ This is repository-owner metadata, not an independently verified technical summa
 - Capabilities
 - Satellite Data Sources
 - Spectral Index Analysis
+- Change Detection
+- Area of Interest (AOI) and Geocoding
+- Scene Quality and Cloud Filtering
+- Area Statistics, Environmental Impact and Export
+- Object Detection and High-Resolution Imagery
 - Additional Analysis
 - The Coding Agent
 - Coding Agent vs. Tool Agent
 - AgentCore
 - The Python Environment
+- Restricted Python Interpreter
 - Code Documentation
 - Supported LLM Models
 - Geospatial Library
@@ -55,12 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Web Application Stack
 - Deployment
 - Post-Deployment: Create a User
-- Optional: Object Detection Endpoint (Falcon-Perception)
-- Cost
-- Deploy
-- Auto Scaling Behavior
-- Teardown
-- Local Development
 
 ## README section evidence excerpts
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 183,831 |
+| Python | 231,126 |
 | TypeScript | 122,424 |
 | Shell | 4,524 |
 | Dockerfile | 2,382 |
@@ -93,7 +93,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - agent/Dockerfile (capture: captured)
-- agent/requirements.txt (capture: captured) — dependency clues: aws-opentelemetry-distro, bedrock-agentcore, boto3, geopandas, httpx, jinja2, matplotlib, numpy, pandas, pillow, plotly, pycocotools, pyproj, pystac, pystac_client, rasterio, rio_tiler, rioxarray, scipy, seaborn
+- agent/requirements.txt (capture: captured) — dependency clues: aws-opentelemetry-distro, bedrock-agentcore, boto3, geopandas, httpx, jinja2, matplotlib, numpy, osmnx, pandas, pillow, plotly, pycocotools, pyproj, pystac, pystac_client, rasterio, rio_tiler, rioxarray, scipy
 - infrastructure/requirements.txt (capture: captured) — dependency clues: aws-cdk-lib, cdk-nag, constructs
 - user-interface/package.json (capture: captured) — dependency clues: @aws-sdk/client-bedrock-agentcore, @aws-sdk/client-cognito-identity-provider, @cloudscape-design/components, @cloudscape-design/global-styles, @geomatico/maplibre-cog-protocol, @mapbox/mapbox-gl-draw, @playwright/test, @types/mapbox__mapbox-gl-draw, @types/node, @types/react, @types/react-dom, @types/react-syntax-highlighter, @types/uuid, @vitejs/plugin-react, aws-amplify, maplibre-gl, plotly.js, react, react-dom, react-markdown
 - infrastructure/sagemaker/falcon-perception/Dockerfile (capture: captured)
@@ -107,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 12
-- Forks at capture: 3
-- Last updated: 2026-11-12T14:42:41Z
-- Last pushed: 2026-12-04T16:54:35Z
+- Stars at capture: 16
+- Forks at capture: 4
+- Last updated: 2026-12-11T09:09:04Z
+- Last pushed: 2026-12-10T10:56:42Z
 - Topics: Not supplied
 
 ## Required manual review

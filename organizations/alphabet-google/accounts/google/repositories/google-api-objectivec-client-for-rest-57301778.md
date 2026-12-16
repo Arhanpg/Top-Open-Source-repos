@@ -6,8 +6,8 @@
 - Repository: [google/google-api-objectivec-client-for-rest](https://github.com/google/google-api-objectivec-client-for-rest)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/google-api-objectivec-client-for-rest/blob/main/README.md)
-- README blob SHA: d7c1d5dee4f9d818fe87affc4d889c79966ee29c
-- README bytes captured: 3064
+- README blob SHA: 947150fa3c3a11da567383daedc3e9f719b76dfc
+- README bytes captured: 2833
 - README truncated at capture limit: False
 - Repository ID: 57301778
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:06:10+00:00
+- Captured: 2026-12-16T06:20:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,11 +47,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Objective-C | 115,662,974 |
+| Objective-C | 115,662,717 |
 | Swift | 132,424 |
-| Ruby | 88,910 |
-| Python | 10,784 |
-| Shell | 4,782 |
+| Python | 5,936 |
+| Shell | 4,614 |
 | C | 766 |
 
 ## Build and dependency manifest paths
@@ -72,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 858
 - Forks at capture: 361
 - Last updated: 2026-11-26T20:35:54Z
-- Last pushed: 2026-11-30T19:48:41Z
+- Last pushed: 2026-12-07T16:58:52Z
 - Topics: Not supplied
 
 ## Required manual review

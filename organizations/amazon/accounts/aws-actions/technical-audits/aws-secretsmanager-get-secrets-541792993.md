@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:21:37+00:00
+- Generated: 2026-12-16T07:48:58+00:00
 
 ## Project purpose
 
@@ -53,11 +53,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 ## Evidence and provenance
 
 - README: https://github.com/aws-actions/aws-secretsmanager-get-secrets/blob/main/README.md
-- README SHA: fc3144ec3872345e4d87fc3f0b35d2b76cc6973e
+- README SHA: 7d6fb4ec9662f9147ed12ce95560cd3d973fbce5
 - Manifests: package.json
 - Sampled source files: src/index.ts, src/cleanup.ts, src/constants.ts, src/proxy.ts
 - Git tree state: captured
-- Evidence fingerprint: 6d4a975d235109b2aa3366c2bc03b5ff5081ec37935b2f1e6cf090a267e4256e
+- Evidence fingerprint: f25f66474de2ecd9761055f257cd497b5b22a115fe031d43c709e4786432c0e7
 
 ## Unverified / unknown
 

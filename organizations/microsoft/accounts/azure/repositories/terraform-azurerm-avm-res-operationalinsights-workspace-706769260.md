@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-res-operationalinsights-workspace](https://github.com/Azure/terraform-azurerm-avm-res-operationalinsights-workspace)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-operationalinsights-workspace/blob/main/README.md)
-- README blob SHA: f12aefe8a6ef9451c44b69d5e29df7b601cbdf3c
-- README bytes captured: 55304
+- README blob SHA: 0bd0c9a957a793f329550407fb988f30ee89a0b8
+- README bytes captured: 55937
 - README truncated at capture limit: False
 - Repository ID: 706769260
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T04:38:17+00:00
+- Captured: 2026-12-16T05:48:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,9 +58,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - <a name="input_log_analytics_workspace_local_authentication_enabled"></a> [log\_analytics\_workspace\_local\_authentication\_enabled](#input\_log\_analytics\_workspace\_local\_authentication\_enabled)
 - <a name="input_log_analytics_workspace_reservation_capacity_in_gb_per_day"></a> [log\_analytics\_workspace\_reservation\_capacity\_in\_gb\_per\_day](#input\_log\_analytics\_workspace\_reservation\_capacity\_in\_gb\_per\_day)
 - <a name="input_log_analytics_workspace_retention_in_days"></a> [log\_analytics\_workspace\_retention\_in\_days](#input\_log\_analytics\_workspace\_retention\_in\_days)
+- <a name="input_log_analytics_workspace_shared_keys_retrieval_enabled"></a> [log\_analytics\_workspace\_shared\_keys\_retrieval\_enabled](#input\_log\_analytics\_workspace\_shared\_keys\_retrieval\_enabled)
 - <a name="input_log_analytics_workspace_sku"></a> [log\_analytics\_workspace\_sku](#input\_log\_analytics\_workspace\_sku)
 - <a name="input_log_analytics_workspace_tables"></a> [log\_analytics\_workspace\_tables](#input\_log\_analytics\_workspace\_tables)
-- <a name="input_log_analytics_workspace_tables_update"></a> [log\_analytics\_workspace\_tables\_update](#input\_log\_analytics\_workspace\_tables\_update)
 
 ## README section evidence excerpts
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 201,263 |
+| HCL | 202,793 |
 
 ## Build and dependency manifest paths
 
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 17
 - Forks at capture: 22
 - Last updated: 2026-11-09T15:08:18Z
-- Last pushed: 2026-12-04T18:56:43Z
+- Last pushed: 2026-12-12T08:06:37Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

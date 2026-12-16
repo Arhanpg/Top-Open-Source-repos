@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:26:26+00:00
+- Captured: 2026-12-16T05:47:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,7 +54,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Jupyter Notebook | 2,125,074 |
-| JavaScript | 70,278 |
+| JavaScript | 76,349 |
 | Python | 39,889 |
 | Shell | 1,935 |
 
@@ -77,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 836
 - Forks at capture: 918
 - Last updated: 2026-11-29T06:18:43Z
-- Last pushed: 2026-12-03T20:45:59Z
+- Last pushed: 2026-12-10T22:59:21Z
 - Topics: Not supplied
 
 ## Required manual review

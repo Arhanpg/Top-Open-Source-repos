@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:55:22+00:00
+- Generated: 2026-12-16T08:01:59+00:00
 
 ## Project purpose
 
@@ -53,11 +53,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/aws/amazon-neptune-for-graphql/blob/main/README.md
-- README SHA: 137742e6a6e30e78272ddf150e084ffd89f1bf9a
+- README SHA: dc3d941b73e0de019c410997987fa4d5075044fa
 - Manifests: package.json, test/package.json, templates/ApolloServer/package.json, templates/Lambda4AppSyncGraphSDK/package.json, templates/Lambda4AppSyncHTTP/package.json, templates/Lambda4AppSyncSDK/package.json
 - Sampled source files: src/CDKPipelineApp.js, src/changes.js, src/graphdb.js, src/help.js
 - Git tree state: captured
-- Evidence fingerprint: 5e03b54f27504c9e82206c03eb08538d6f430a202786b7ca491b406300a17fbc
+- Evidence fingerprint: 690d60a2d682f4e51381abd51034fd220dda12fae60cae30dae26d7c8eab266f
 
 ## Unverified / unknown
 

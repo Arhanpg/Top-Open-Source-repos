@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:46:00+00:00
+- Captured: 2026-12-16T03:59:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -107,7 +107,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 12
 - Last updated: 2026-08-25T11:20:29Z
-- Last pushed: 2026-12-02T12:08:41Z
+- Last pushed: 2026-12-08T14:22:00Z
 - Topics: amazon-neptune, aws-neptune, gremlin, tinkerpop
 
 ## Required manual review

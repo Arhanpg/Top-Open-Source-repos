@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:58:04+00:00
+- Captured: 2026-12-16T06:57:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,11 +50,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 9,701,233 |
-| TypeScript | 1,597,988 |
+| Python | 9,731,724 |
+| TypeScript | 1,608,000 |
 | HCL | 887,954 |
 | Java | 863,496 |
-| JavaScript | 574,297 |
+| JavaScript | 583,831 |
 | C# | 555,627 |
 | Shell | 384,221 |
 | HTML | 182,570 |
@@ -64,7 +64,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Dockerfile | 33,837 |
 | PowerShell | 30,416 |
 | CSS | 17,481 |
-| Makefile | 11,559 |
+| Makefile | 15,085 |
 | Go Template | 7,529 |
 | Kotlin | 2,992 |
 | Velocity Template Language | 2,834 |
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1839
-- Forks at capture: 1060
-- Last updated: 2026-12-05T06:27:36Z
-- Last pushed: 2026-11-23T21:21:58Z
+- Stars at capture: 1840
+- Forks at capture: 1061
+- Last updated: 2026-12-13T07:25:43Z
+- Last pushed: 2026-12-12T19:32:47Z
 - Topics: aws, awssam, serverless
 
 ## Required manual review

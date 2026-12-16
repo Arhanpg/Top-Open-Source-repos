@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-enterprise-blueprint-factory-code-repo](https://github.com/aws-samples/aws-enterprise-blueprint-factory-code-repo)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-enterprise-blueprint-factory-code-repo/blob/main/README.md)
-- README blob SHA: c35a2001803728952f2244fbd6f39e6a65d9ea9f
-- README bytes captured: 7300
+- README blob SHA: 20210b16288fd4cfc7fcb9fa77f47629dd80b99a
+- README bytes captured: 11008
 - README truncated at capture limit: False
 - Repository ID: 700070082
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T14:59:13+00:00
+- Captured: 2026-12-16T07:30:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -39,9 +39,12 @@ This is repository-owner metadata, not an independently verified technical summa
 - Blueprint release pipeline overview
 - Dependencies
 - Installing
+- IAM roles
+- Upgrading an existing deployment
 - Cleanup
 - Authors
 - Version History
+- Disclaimer
 - Security
 - License
 - Acknowledgments
@@ -76,7 +79,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 55,522 |
+| Python | 54,967 |
 
 ## Build and dependency manifest paths
 
@@ -99,7 +102,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 3
 - Last updated: 2026-10-20T04:53:24Z
-- Last pushed: 2026-10-20T04:53:19Z
+- Last pushed: 2026-12-08T23:13:28Z
 - Topics: Not supplied
 
 ## Required manual review

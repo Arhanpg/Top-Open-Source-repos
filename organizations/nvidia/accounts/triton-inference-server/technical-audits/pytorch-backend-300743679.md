@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:47:03+00:00
+- Generated: 2026-12-16T07:51:23+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, pyproject.toml
 - Sampled source files: src/libtorch.cc, src/libtorch_utils.cc, src/libtorch_utils.h, src/model.py
 - Git tree state: captured
-- Evidence fingerprint: adcab6d663fef1bca9510e7a07177ae0f7126bae71f47a6eb04719b9c899af4f
+- Evidence fingerprint: 3e445dbb8744ec303ee5fb7a6aa64eceb98c15b209c973be180a0e76c7ee0f96
 
 ## Unverified / unknown
 

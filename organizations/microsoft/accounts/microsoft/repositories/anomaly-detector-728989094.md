@@ -6,8 +6,8 @@
 - Repository: [microsoft/anomaly-detector](https://github.com/microsoft/anomaly-detector)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/anomaly-detector/blob/main/README.md)
-- README blob SHA: a0643ff93eaefd95ee2856d74965ba256b5d753d
-- README bytes captured: 2735
+- README blob SHA: 7c54092a809996be30166b23004ca8060f4fe05c
+- README bytes captured: 2952
 - README truncated at capture limit: False
 - Repository ID: 728989094
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T19:57:27+00:00
+- Captured: 2026-12-16T07:13:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,14 +74,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 36
-- Forks at capture: 13
-- Last updated: 2026-11-19T13:31:45Z
-- Last pushed: 2026-11-02T04:45:04Z
+- Forks at capture: 15
+- Last updated: 2026-12-09T20:00:05Z
+- Last pushed: 2026-12-09T19:59:41Z
 - Topics: Not supplied
 
 ## Required manual review

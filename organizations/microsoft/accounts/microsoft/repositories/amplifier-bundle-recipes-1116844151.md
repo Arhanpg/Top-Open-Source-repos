@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-bundle-recipes](https://github.com/microsoft/amplifier-bundle-recipes)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-bundle-recipes/blob/main/README.md)
-- README blob SHA: b1b2cdd754abe5482b957fcab67680204249f1dc
-- README bytes captured: 10683
+- README blob SHA: a82808c4eb27b5d547a8524473999c3290750f14
+- README bytes captured: 10938
 - README truncated at capture limit: False
 - Repository ID: 1116844151
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T04:14:47+00:00
+- Captured: 2026-12-16T06:45:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,310,511 |
+| Python | 3,313,614 |
 | Shell | 16,889 |
 
 ## Build and dependency manifest paths
@@ -100,9 +100,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 8
-- Forks at capture: 13
+- Forks at capture: 14
 - Last updated: 2026-10-29T18:20:27Z
-- Last pushed: 2026-11-19T08:18:13Z
+- Last pushed: 2026-12-12T00:12:12Z
 - Topics: Not supplied
 
 ## Required manual review

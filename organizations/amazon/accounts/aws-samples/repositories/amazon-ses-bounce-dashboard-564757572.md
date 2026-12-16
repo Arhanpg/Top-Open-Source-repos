@@ -6,8 +6,8 @@
 - Repository: [aws-samples/amazon-ses-bounce-dashboard](https://github.com/aws-samples/amazon-ses-bounce-dashboard)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/amazon-ses-bounce-dashboard/blob/main/README.md)
-- README blob SHA: f8a2858232239174731614a01d0be4aa47915f0b
-- README bytes captured: 8834
+- README blob SHA: d1758028ae09af91455be043853280737f30e441
+- README bytes captured: 12091
 - README truncated at capture limit: False
 - Repository ID: 564757572
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T17:08:07+00:00
+- Captured: 2026-12-16T07:16:57+00:00
 
 ### Short excerpt (up to 300 words)
 
-> ✅ Real-time bounce and cd src/ses_queue_handler npm install **Components:** **SNS Topic**: Receives An AWS account (Create API Gateway has no
+> Stores every bounced and npm run install:all npm **Components:** **SNS topic** (yours): An AWS account (Create **No authentication**: this is
 
 ### README headings
 
@@ -38,29 +38,29 @@ This is repository-owner metadata, not an independently verified technical summa
 - Prerequisites
 - Installation
 - 1. Clone the Repository
-- 2. Install Lambda Dependencies
-- Install dependencies for queue handler
-- Install dependencies for API function
+- 2. Install Dependencies and Run the Tests
 - 3. Deploy Backend Infrastructure
 - 4. Note the Outputs
-- 5. Configure Frontend
-- 6. Install Dashboard Dependencies
-- 7. Start the Dashboard
+- 5. Configure the Dashboard
+- 6. Start the Dashboard
 - Usage
-- Dashboard Features
-- API Endpoints
+- Dashboard
+- API
+- Tests
 - Monitoring
 - CloudWatch Alarms
 - CloudWatch Logs
 - X-Ray Tracing
 - Troubleshooting
-- Messages Not Appearing in Dashboard
+- Messages Not Appearing in the Dashboard
 - API Returns Empty Results
 - CSV Export Issues
 - Cleanup
 - Architecture
-- Cost Optimization
-- Security Best Practices
+- Cost
+- Security
+- Contributing
+- License
 
 ## README section evidence excerpts
 
@@ -68,23 +68,23 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Features and capabilities: Features
 
-> ✅ Real-time bounce and
+> Stores every bounced and
 
-### Getting started and usage: Install dependencies for queue handler
+### Getting started and usage: 2. Install Dependencies and Run the Tests
 
-> cd src/ses_queue_handler npm install
+> npm run install:all npm
 
 ### Architecture and design: Architecture
 
-> **Components:** **SNS Topic**: Receives
+> **Components:** **SNS topic** (yours):
 
 ### Technology and requirements: Requirements
 
 > An AWS account (Create
 
-### Limitations and security: Security Best Practices
+### Limitations and security: Security
 
-> API Gateway has no
+> **No authentication**: this is
 
 ## GitHub language statistics
 
@@ -92,16 +92,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 7,195 |
-| CSS | 2,255 |
-| HTML | 1,190 |
+| JavaScript | 21,477 |
+| CSS | 2,292 |
+| HTML | 1,280 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- package.json (capture: captured)
 - dashboard/package.json (capture: captured) — dependency clues: http-server
-- src/get_events/package.json (capture: captured) — dependency clues: @aws-sdk/client-dynamodb, @aws-sdk/util-dynamodb
+- src/get_events/package.json (capture: captured) — dependency clues: @aws-sdk/client-dynamodb, @aws-sdk/lib-dynamodb
 - src/ses_queue_handler/package.json (capture: captured) — dependency clues: @aws-sdk/client-dynamodb, @aws-sdk/lib-dynamodb
 
 - Manifest scan truncated by GitHub: False
@@ -116,7 +117,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 1
 - Last updated: 2026-08-09T13:25:54Z
-- Last pushed: 2025-10-05T20:21:46Z
+- Last pushed: 2026-12-08T19:48:20Z
 - Topics: Not supplied
 
 ## Required manual review

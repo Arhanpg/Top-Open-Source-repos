@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T15:15:39+00:00
+- Captured: 2026-12-16T04:13:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-10-16T06:42:00Z
-- Last pushed: 2026-10-20T21:50:14Z
+- Last pushed: 2026-12-12T18:00:47Z
 - Topics: cpu-pinning, density, firecracker-sandbox, microvm, nitro, numa-aware, reinforcement-learning
 
 ## Required manual review

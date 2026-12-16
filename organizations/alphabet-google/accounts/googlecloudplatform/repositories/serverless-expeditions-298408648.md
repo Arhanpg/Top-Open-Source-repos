@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T06:41:31+00:00
+- Captured: 2026-12-16T04:46:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,12 +49,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 260,806 |
+| Python | 110,363 |
 | JavaScript | 65,893 |
 | HTML | 36,953 |
-| Dockerfile | 16,537 |
 | Shell | 14,363 |
 | HCL | 11,748 |
+| Dockerfile | 10,152 |
 | EJS | 9,456 |
 | CSS | 5,131 |
 | Batchfile | 3,618 |
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 225
 - Forks at capture: 144
 - Last updated: 2026-11-17T10:41:46Z
-- Last pushed: 2026-07-16T00:08:03Z
+- Last pushed: 2026-12-09T17:22:15Z
 - Topics: Not supplied
 
 ## Required manual review

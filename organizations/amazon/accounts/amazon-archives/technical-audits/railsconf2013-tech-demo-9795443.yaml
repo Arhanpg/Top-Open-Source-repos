@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T08:13:46+00:00'
+evidence_fingerprint: 7610c1fc55130a34f3ae354140ef31de2a276fddf8063356dfcbea22c28d3b3e
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/railsconf2013-tech-demo
+  repository_id: 9795443
+  url: https://github.com/amazon-archives/railsconf2013-tech-demo
+  description: Seahorse is a way to describe your API
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-02-29T16:08:46Z'
+  stars: 165
+  readme_url: https://github.com/amazon-archives/railsconf2013-tech-demo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c48a5d6535de5e650aa624456c90282547115857
+  manifest_paths:
+  - Gemfile
+  - examples/newsfeed/Gemfile
+  source_files_inspected:
+  - lib/seahorse.rb
+  - lib/seahorse/api_translator/inflector.rb
+  - lib/seahorse/api_translator/operation.rb
+  - lib/seahorse/api_translator/shape.rb
+  repository_tree:
+    status: captured
+    sha: e08d9eb3b75e93ea81cf870ca4bcffa6b212738b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Seahorse is a way to describe your service APIs as first-class citizens with a declarative DSL. The library
+    also provides Ruby on Rails integration so that take advantage of your API model in controller actions.
+  why_used: Seahorse is a way to describe your API
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - JavaScript
+    - CoffeeScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/seahorse.rb, lib/seahorse/api_translator/inflector.rb,
+    lib/seahorse/api_translator/operation.rb, lib/seahorse/api_translator/shape.rb'
+  setup_and_usage:
+  - 'Usage: Using Seahorse in a Rails app is pretty easy!'
+  - 'Usage: First, define your API model and operations by creating a class like'
+  - 'Usage: Api::Post in app/models/api/post.rb and including Seahorse::Model:'
+  - 'Usage: include Seahorse::Model'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/railsconf2013-tech-demo/blob/master/README.md
+  path: README.md
+  blob_sha: c48a5d6535de5e650aa624456c90282547115857
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: f073a0770f9807993482794d58b2b65245e8e1ba
+  retrieved: true
+- type: manifest
+  path: examples/newsfeed/Gemfile
+  blob_sha: 47d106ef3510c7823fd3ac2f9ee710ac3bfed294
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 55129
+    JavaScript: 660
+    CoffeeScript: 633
+    Shell: 135
+- type: Git tree
+  status: captured
+  sha: e08d9eb3b75e93ea81cf870ca4bcffa6b212738b
+  truncated: false
+- type: source_file
+  path: lib/seahorse.rb
+  blob_sha: e61cbbb1ffc8fca53ad1a1e4f392e121f75bf5e4
+  retrieved: true
+- type: source_file
+  path: lib/seahorse/api_translator/inflector.rb
+  blob_sha: 522ca7ea050f526b7b124ebf6f2e5e0fa2a62d59
+  retrieved: true
+- type: source_file
+  path: lib/seahorse/api_translator/operation.rb
+  blob_sha: 28e70f9a02e465b1b5eec12bfc93e0600ef7b152
+  retrieved: true
+- type: source_file
+  path: lib/seahorse/api_translator/shape.rb
+  blob_sha: 6a9ddcf25ba177e597020d926d48bf208bb582a9
+  retrieved: true

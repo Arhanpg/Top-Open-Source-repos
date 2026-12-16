@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-gen-ai-evaluations-workshop](https://github.com/aws-samples/sample-gen-ai-evaluations-workshop)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-gen-ai-evaluations-workshop/blob/main/README.md)
-- README blob SHA: bad008d280296a336fb40c8b6612967e5afdcf00
-- README bytes captured: 6826
+- README blob SHA: 3c05c5aa30c670bfa375752fcd9abd122b39a0db
+- README bytes captured: 7207
 - README truncated at capture limit: False
 - Repository ID: 1045739221
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T15:44:52+00:00
+- Captured: 2026-12-16T04:23:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,9 +64,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 2,963,874 |
-| Python | 1,293,994 |
-| TypeScript | 75,362 |
+| Jupyter Notebook | 3,035,385 |
+| Python | 1,588,117 |
+| TypeScript | 95,924 |
 | Shell | 40,220 |
 | CSS | 36,836 |
 | Dockerfile | 21,985 |
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 85
 - Forks at capture: 36
 - Last updated: 2026-12-02T19:45:04Z
-- Last pushed: 2026-11-25T21:32:12Z
+- Last pushed: 2026-12-12T03:13:14Z
 - Topics: evaluations, generative-ai
 
 ## Required manual review

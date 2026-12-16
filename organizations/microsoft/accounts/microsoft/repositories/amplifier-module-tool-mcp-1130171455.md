@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-module-tool-mcp](https://github.com/microsoft/amplifier-module-tool-mcp)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-module-tool-mcp/blob/main/README.md)
-- README blob SHA: 67484b59c8276056b37b8790d705174e5fa0ca50
-- README bytes captured: 24546
+- README blob SHA: 51cbc7193538988f091ecce7e9f6652a65f7cb8e
+- README bytes captured: 39012
 - README truncated at capture limit: False
 - Repository ID: 1130171455
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:57:56+00:00
+- Captured: 2026-12-16T07:04:44+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This module enables Amplifier **Python 3.11+** **UV** -
+> This module connects Amplifier **Python 3.11+** **UV** -
 
 ### README headings
 
@@ -37,6 +37,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - Host-controlled client settings
 - Temporary connections supplied by a host
 - Protocol and SDK support
+- Modern interactive and extension APIs
+- Explicitly submit a decision for exactly this pending round:
+- Native host integration
 - Installation
 - Recommended: Always-Available MCP Support
 - Quick Demo with Example Servers
@@ -58,9 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Complete Example
 - Configuration
 - Module Configuration Options
-- In your bundle.md
-- Enable verbose output without changing bundle config
-- Configuration Priority
 
 ## README section evidence excerpts
 
@@ -68,7 +68,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Project overview: Overview
 
-> This module enables Amplifier
+> This module connects Amplifier
 
 ### Technology and requirements: Prerequisites
 
@@ -80,13 +80,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 334,648 |
+| Python | 475,085 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: mcp, pydantic
+- pyproject.toml (capture: captured) — dependency clues: jsonschema, mcp, pydantic
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 6
 - Last updated: 2026-11-10T14:05:59Z
-- Last pushed: 2026-12-04T09:47:37Z
+- Last pushed: 2026-12-12T17:14:13Z
 - Topics: Not supplied
 
 ## Required manual review

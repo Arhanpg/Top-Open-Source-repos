@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:45:28+00:00
+- Generated: 2026-12-16T08:10:51+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cdk
 - Manifests: requirements.txt, website/package.json, cdk/cross-region-observability/requirements.txt, website/static/scripts/helm-injector-build/Dockerfile, website/static/scripts/helm-injector-build/lambda_function/requirements.txt
 - Sampled source files: cdk/cross-region-observability/app.py, website/src/components/CardCarousel/index.tsx, website/src/components/HomepageFeatures/index.tsx, website/src/components/StatsCounter/index.tsx
 - Git tree state: captured
-- Evidence fingerprint: ffc16b9970bacbff1a0e03026780ccf77d678d9e1920d3c8c6af42642aaf4741
+- Evidence fingerprint: 197c38575e5c6cdd1054cd85e5635ef20e5e636abe00d23acbb8ecf02d9952a0
 
 ## Unverified / unknown
 

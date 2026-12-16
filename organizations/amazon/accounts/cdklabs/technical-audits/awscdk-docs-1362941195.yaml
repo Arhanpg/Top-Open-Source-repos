@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T02:22:57+00:00'
-evidence_fingerprint: 03b6fb2310c6761e51081e7194eb4b27d5569ec944483921e78d01226aaa2e12
+generated_at: '2026-12-16T07:50:03+00:00'
+evidence_fingerprint: bd03fe0a266a0716ebaff6ac237786a69b4ebd46eb1f205b4ab0bbcfa70f29f4
 repository_metadata:
   company: Amazon
   account: cdklabs
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-05T23:09:23Z'
+  pushed_at: '2026-12-13T06:07:13Z'
   stars: 0
   readme_url: https://github.com/cdklabs/awscdk-docs/blob/main/README.md
   readme_path: README.md
@@ -24,12 +24,12 @@ repository_metadata:
   - projenrc/stubs/sentry-node/package.json
   source_files_inspected:
   - src/docgen/index.ts
+  - src/authored-twins.ts
   - src/docgen/agent-markdown.ts
   - src/docgen/alpha-module-source.ts
-  - src/docgen/anchors.ts
   repository_tree:
     status: captured
-    sha: c56cd6595b95a86068b278cf08e2a44ca311a121
+    sha: cda640b3faf50e87ad8423f55fb1518c41c9f6e3
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -126,7 +126,7 @@ analysis:
     infrastructure: []
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/docgen/index.ts,
-    src/docgen/agent-markdown.ts, src/docgen/alpha-module-source.ts, src/docgen/anchors.ts'
+    src/authored-twins.ts, src/docgen/agent-markdown.ts, src/docgen/alpha-module-source.ts'
   setup_and_usage: []
   limitations: []
   unknowns:
@@ -141,7 +141,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 94f6f8378cc515a64db9c73681f53c20bcd984fa
+  blob_sha: acae7ee639228936ba4b043a82eccd5d8db089a7
   retrieved: true
 - type: manifest
   path: projenrc/stubs/sentry-node/package.json
@@ -149,26 +149,26 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 3292281
-    JavaScript: 58448
+    TypeScript: 3636453
+    JavaScript: 59273
     Shell: 12232
 - type: Git tree
   status: captured
-  sha: c56cd6595b95a86068b278cf08e2a44ca311a121
+  sha: cda640b3faf50e87ad8423f55fb1518c41c9f6e3
   truncated: false
 - type: source_file
   path: src/docgen/index.ts
-  blob_sha: df1ef20cff100b5d014eca7dffaee79b0883dea5
+  blob_sha: 3b8c5e373c3c722f9d5174fe053233053b244b9b
+  retrieved: true
+- type: source_file
+  path: src/authored-twins.ts
+  blob_sha: 82fb924b4628bf33d59a9e953b173360faa27dfc
   retrieved: true
 - type: source_file
   path: src/docgen/agent-markdown.ts
-  blob_sha: db71234352397f86eee72a683d56e885fce8e191
+  blob_sha: 724362b8e468949933f61781a387e80f23d2fd53
   retrieved: true
 - type: source_file
   path: src/docgen/alpha-module-source.ts
   blob_sha: f4d84570012dd17672a5ed9aa92328b3c838b3a9
-  retrieved: true
-- type: source_file
-  path: src/docgen/anchors.ts
-  blob_sha: 64e357084ac45c7fd827aaf69a21ad33d8268e26
   retrieved: true

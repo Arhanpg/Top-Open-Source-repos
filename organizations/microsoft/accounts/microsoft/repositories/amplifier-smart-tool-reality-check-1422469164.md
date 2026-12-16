@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-smart-tool-reality-check](https://github.com/microsoft/amplifier-smart-tool-reality-check)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-smart-tool-reality-check/blob/main/README.md)
-- README blob SHA: b9c4b51658888e0562343408b335b1712880d9e2
-- README bytes captured: 9201
+- README blob SHA: e07b2ca4421fe8684b0c9e75884b3718f13084f9
+- README bytes captured: 9220
 - README truncated at capture limit: False
 - Repository ID: 1422469164
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:59:25+00:00
+- Captured: 2026-12-16T07:08:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,12 +73,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HTML | 2,572,781 |
-| Python | 1,006,761 |
+| HTML | 2,579,989 |
+| Python | 1,102,284 |
 | TypeScript | 284,755 |
 | CSS | 53,271 |
 | JavaScript | 25,769 |
-| Dockerfile | 12,667 |
+| Dockerfile | 13,839 |
 | Shell | 3,046 |
 
 ## Build and dependency manifest paths
@@ -89,8 +89,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - app/package.json (capture: captured) — dependency clues: @babel/core, @base-ui/react, @eslint/js, @modelcontextprotocol/client, @modelcontextprotocol/core, @modelcontextprotocol/ext-apps, @rolldown/plugin-babel, @tailwindcss/vite, @types/node, @types/react, @types/react-dom, @vitejs/plugin-react, babel-plugin-react-compiler, class-variance-authority, clsx, eslint, eslint-config-prettier, eslint-plugin-better-tailwindcss, eslint-plugin-react-hooks, eslint-plugin-react-refresh
 - site/requirements.txt (capture: captured) — dependency clues: PyYAML, markdown-it-py
 - evaluations/environment/Dockerfile (capture: captured)
+- evaluations/data/dtu-dashboard/Dockerfile (capture: captured)
 - evaluations/data/github-desktop/Dockerfile (capture: captured)
-- evaluations/environment/twin/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 1
 - Last updated: 2026-11-28T19:18:01Z
-- Last pushed: 2026-12-03T21:38:10Z
+- Last pushed: 2026-12-11T21:35:19Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T08:06:01+00:00'
+evidence_fingerprint: a6cb75c7b9d9b977b9fdae189993b61d027472beb0755a4d8dca09aee15a24ae
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/code-agent-eval
+  repository_id: 923152161
+  url: https://github.com/amazon-science/code-agent-eval
+  description: Implemental for the paper "Large Language Model Critics for Execution-Free Evaluation of Code Changes"
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-29T02:22:54Z'
+  stars: 11
+  readme_url: https://github.com/amazon-science/code-agent-eval/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4c4ba5556fe3be39e930ec7b98fbbe3b20e36210
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - llm_agent_evaluation/configure.py
+  - llm_agent_evaluation/data/__init__.py
+  - llm_agent_evaluation/data/_base.py
+  repository_tree:
+    status: captured
+    sha: f45c4678e10b45599e5c1f5ab6c34296abf75c99
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Large Language Models (LLMs) are increasingly being used to automate software engineering tasks, including
+    bug fixes and feature additions, via multi-step agentic workflows. However, evaluating these workflows remains
+    a challenge, as existing metrics—such as build status and log analysis—are sparse and often fail to capture
+    the quality of the generated changes.
+  why_used: Implemental for the paper "Large Language Model Critics for Execution-Free Evaluation of Code Changes"
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: llm_agent_evaluation/__init__.py,
+    llm_agent_evaluation/configure.py, llm_agent_evaluation/data/__init__.py, llm_agent_evaluation/data/_base.py'
+  setup_and_usage:
+  - 'Getting Started: This section describes the prerequisites, and contains instructions to get the project up
+    and running.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/code-agent-eval/blob/main/README.md
+  path: README.md
+  blob_sha: 4c4ba5556fe3be39e930ec7b98fbbe3b20e36210
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: bb9c8955f943069780d14394842fcd259ab515fb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 230439
+    Shell: 5729
+- type: Git tree
+  status: captured
+  sha: f45c4678e10b45599e5c1f5ab6c34296abf75c99
+  truncated: false
+- type: source_file
+  path: llm_agent_evaluation/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: llm_agent_evaluation/configure.py
+  blob_sha: abc7edeb26f6beb17fd2373657fbf9784d129bf2
+  retrieved: true
+- type: source_file
+  path: llm_agent_evaluation/data/__init__.py
+  blob_sha: 7bfa28a1e2a7360149cdb68725de878df4e56827
+  retrieved: true
+- type: source_file
+  path: llm_agent_evaluation/data/_base.py
+  blob_sha: 021c04ed214936574224ad9cac24a134a9b83408
+  retrieved: true

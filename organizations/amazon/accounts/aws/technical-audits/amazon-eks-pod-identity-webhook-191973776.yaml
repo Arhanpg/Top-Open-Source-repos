@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T19:03:50+00:00'
-evidence_fingerprint: d2894f181fd28d847d3893d6a9195dc38d0f29eedda31fd2e33344f933f706b2
+generated_at: '2026-12-16T07:53:15+00:00'
+evidence_fingerprint: 9b365d5c2f0f991af4ce15c9697a1957c2f5b53e88eb10b30a72cc830726bc08
 repository_metadata:
   company: Amazon
   account: aws
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-11T05:11:43Z'
-  stars: 692
+  pushed_at: '2026-12-10T17:39:08Z'
+  stars: 693
   readme_url: https://github.com/aws/amazon-eks-pod-identity-webhook/blob/master/README.md
   readme_path: README.md
   readme_sha: bc3306dc2b221e31c8b635f591723f418ab6f560
@@ -30,7 +30,7 @@ repository_metadata:
   - pkg/cache/cache.go
   repository_tree:
     status: captured
-    sha: 8196cd0938d223b75aa64b7151d28e7e80d1dc6b
+    sha: 8c6d233a07bfb8389d850ce7d2314e9ea73d2f84
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -81,7 +81,6 @@ analysis:
     - github.com/x448/float16
     - go.yaml.in/yaml/v2
     - go.yaml.in/yaml/v3
-    - golang.org/x/crypto
     - golang.org/x/net
     - golang.org/x/oauth2
     - golang.org/x/sys
@@ -137,11 +136,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: b3a9038280f6d1bd105c90ef991fd895690860da
+  blob_sha: b6a4de39d583b059a540b1e3b7ab969e61ee4ac0
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: ef3de78f5b099a0396fa707bf59c0e0f85e59aed
+  blob_sha: 55be4f8e9dcdee7db65bcee22a7cc31a9e3e1075
   retrieved: true
 - type: manifest
   path: Makefile
@@ -155,7 +154,7 @@ evidence_sources:
     Dockerfile: 561
 - type: Git tree
   status: captured
-  sha: 8196cd0938d223b75aa64b7151d28e7e80d1dc6b
+  sha: 8c6d233a07bfb8389d850ce7d2314e9ea73d2f84
   truncated: false
 - type: source_file
   path: hack/self-hosted/main.go

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-14T09:10:36+00:00'
-evidence_fingerprint: ea4cf2a8ae67b0e56f6d10080bd65d97040338a0185d0b9d753b4a15ad6dacec
+generated_at: '2026-12-16T08:05:37+00:00'
+evidence_fingerprint: 80c1d8aec5ba9e8397216637c341b2b8a1e45ee60fa69a047ba34eb8147e8362
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -28,7 +28,7 @@ repository_metadata:
   - GoogleSignIn/Sources/GIDAppCheck/Implementations/GIDAppCheck.m
   repository_tree:
     status: captured
-    sha: 57f36b4dcdbd8af4a6f750c11f042319b69ac90c
+    sha: 1cc8ce38a1e1382a71e8059422c82fba15795b49
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -38,7 +38,10 @@ analysis:
   why_used: Enables iOS and macOS apps to sign in with Google.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Objective-C
+    - Swift
+    - Ruby
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -75,10 +78,13 @@ evidence_sources:
   blob_sha: 1aebea35a7f6a0dc21223ac9b5eb672266ccc212
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Objective-C: 690964
+    Swift: 31648
+    Ruby: 3318
 - type: Git tree
   status: captured
-  sha: 57f36b4dcdbd8af4a6f750c11f042319b69ac90c
+  sha: 1cc8ce38a1e1382a71e8059422c82fba15795b49
   truncated: false
 - type: source_file
   path: GoogleSignIn/Sources/GIDAppCheck/Implementations/Fake/GIDAppCheckProviderFake.h

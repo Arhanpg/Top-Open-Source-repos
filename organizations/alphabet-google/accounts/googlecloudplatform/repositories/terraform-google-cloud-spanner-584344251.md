@@ -6,7 +6,7 @@
 - Repository: [GoogleCloudPlatform/terraform-google-cloud-spanner](https://github.com/GoogleCloudPlatform/terraform-google-cloud-spanner)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/terraform-google-cloud-spanner/blob/main/README.md)
-- README blob SHA: bd6ead786d05e6f8e6d852fe548fd5e85a8cbe05
+- README blob SHA: 201e90b608b6ada3783cd4130783d20611ba86c0
 - README bytes captured: 7422
 - README truncated at capture limit: False
 - Repository ID: 584344251
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:31:55+00:00
+- Captured: 2026-12-16T05:13:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 17
 - Forks at capture: 17
 - Last updated: 2026-09-08T17:35:42Z
-- Last pushed: 2026-09-08T17:34:38Z
+- Last pushed: 2026-12-07T11:41:15Z
 - Topics: cft-terraform, databases
 
 ## Required manual review

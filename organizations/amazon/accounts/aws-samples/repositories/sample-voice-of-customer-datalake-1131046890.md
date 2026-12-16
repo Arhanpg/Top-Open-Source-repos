@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T08:31:46+00:00
+- Captured: 2026-12-16T06:49:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -107,9 +107,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 38
-- Forks at capture: 17
+- Forks at capture: 19
 - Last updated: 2026-11-28T06:13:11Z
-- Last pushed: 2026-12-06T08:30:30Z
+- Last pushed: 2026-12-13T05:35:44Z
 - Topics: amazon-bedrock, aws, cdk, data-lake, dynamodb, feedback-analytics, lambda, sentiment-analysis, serverless, voice-of-customer
 
 ## Required manual review

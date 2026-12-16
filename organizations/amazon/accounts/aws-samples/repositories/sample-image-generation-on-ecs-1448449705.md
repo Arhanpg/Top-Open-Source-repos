@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T16:46:27+00:00
+- Captured: 2026-12-16T04:52:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -118,8 +118,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT-0
 - Stars at capture: 2
 - Forks at capture: 0
-- Last updated: 2026-11-18T16:23:20Z
-- Last pushed: 2026-11-24T09:24:37Z
+- Last updated: 2026-12-13T08:14:22Z
+- Last pushed: 2026-12-12T15:15:23Z
 - Topics: aws, aws-batch, aws-cdk, aws-neuron, cdk, diffusion-model, ecs, generative-ai, inferentia-2, neuron, step-functions, text-to-image
 
 ## Required manual review

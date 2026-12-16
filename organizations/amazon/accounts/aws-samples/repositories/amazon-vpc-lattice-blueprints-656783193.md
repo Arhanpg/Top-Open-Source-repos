@@ -6,8 +6,8 @@
 - Repository: [aws-samples/amazon-vpc-lattice-blueprints](https://github.com/aws-samples/amazon-vpc-lattice-blueprints)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/amazon-vpc-lattice-blueprints/blob/main/README.md)
-- README blob SHA: 092c1829b1b3efa2a8b14a4c28e58ec5d02d3ad9
-- README bytes captured: 25203
+- README blob SHA: 67a2210388dd2071c13992353e1f03370ccc3a5d
+- README bytes captured: 28096
 - README truncated at capture limit: False
 - Repository ID: 656783193
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T18:33:08+00:00
+- Captured: 2026-12-16T07:18:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,6 +55,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - DNS does not resolve to a VPC Lattice address
 - Targets show Unhealthy
 - A signed request returns 403 (auth policies)
+- A connection to a VPC resource fails or times out
 - Use access logs to see what happened
 - FAQ
 - Security
@@ -82,11 +83,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 341,824 |
-| Python | 69,082 |
-| Makefile | 50,767 |
-| Shell | 18,464 |
+| HCL | 393,738 |
+| Python | 81,878 |
+| Makefile | 63,150 |
+| Shell | 62,310 |
+| Smarty | 13,049 |
 | Dockerfile | 2,690 |
+| Lua | 2,034 |
 
 ## Build and dependency manifest paths
 
@@ -111,7 +114,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 19
 - Forks at capture: 7
 - Last updated: 2026-11-07T10:30:13Z
-- Last pushed: 2026-11-07T10:31:16Z
+- Last pushed: 2026-12-11T22:51:51Z
 - Topics: Not supplied
 
 ## Required manual review

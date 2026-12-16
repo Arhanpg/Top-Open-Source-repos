@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:05:25+00:00
+- Generated: 2026-12-16T07:50:43+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ better agentic engineering
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript, CSS, JavaScript, HTML, Shell, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @eslint/js, @playwright/test, @types/mocha, @types/node, @types/vscode, @vitest/coverage-v8, @vscode/vsce, chart.js, chartjs-chart-treemap, compromise, cspell, esbuild, eslint, eslint-plugin-import-x, eslint-plugin-no-unsanitized, eslint-plugin-unicorn, htm, husky, jsdom, knip, leo-profanity, lint-staged, lockfile-lint, mocha, preact, preact-render-to-string, serve, typescript, typescript-eslint, vitest, vscode-extension-tester, zod
 - Build/package tools: Docker build configuration, npm-compatible manifest
@@ -61,7 +61,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, .devcontainer/Dockerfile
 - Sampled source files: src/core/dsl/index.ts, src/webview/app.ts, src/canvas/bridge-shim.test.ts, src/canvas/canvas-entry.test.ts
 - Git tree state: captured
-- Evidence fingerprint: 125bdf5f92cba5e867c7e69a302b484bb705c6ca98e91407a836be93a8bffe4e
+- Evidence fingerprint: f177c76617d162ec5bc255540c8df9870d875a4ef698f827f704b707f8e1e68f
 
 ## Unverified / unknown
 

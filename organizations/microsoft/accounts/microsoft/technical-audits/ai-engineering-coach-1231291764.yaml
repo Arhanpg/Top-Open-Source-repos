@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:05:25+00:00'
-evidence_fingerprint: 125bdf5f92cba5e867c7e69a302b484bb705c6ca98e91407a836be93a8bffe4e
+generated_at: '2026-12-16T07:50:43+00:00'
+evidence_fingerprint: f177c76617d162ec5bc255540c8df9870d875a4ef698f827f704b707f8e1e68f
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -66,7 +66,13 @@ analysis:
     evidence:
     - README.md#What it does
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - CSS
+    - JavaScript
+    - HTML
+    - Shell
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - '@eslint/js'
@@ -133,7 +139,13 @@ evidence_sources:
   blob_sha: ade6bf1729148a69bf152f2305dc45bdc4aa22f4
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 5728989
+    CSS: 262162
+    JavaScript: 92287
+    HTML: 75777
+    Shell: 2175
+    Dockerfile: 435
 - type: Git tree
   status: captured
   sha: 013de27f9c8cb4724da6c7035a7a389dc4a685ca

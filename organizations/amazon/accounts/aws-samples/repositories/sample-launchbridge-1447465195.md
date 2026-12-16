@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-launchbridge](https://github.com/aws-samples/sample-launchbridge)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-launchbridge/blob/main/README.md)
-- README blob SHA: e1f6480419b81e4f13a9523f3c08366dfa14cbe4
-- README bytes captured: 31384
+- README blob SHA: 074aad010ef006846f41efeb73999d24e1f0f38f
+- README bytes captured: 7472
 - README truncated at capture limit: False
 - Repository ID: 1447465195
 - Evidence state: evidence captured; manual review pending
@@ -23,56 +23,37 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T17:45:39+00:00
+- Captured: 2026-12-16T05:07:12+00:00
 
 ### Short excerpt (up to 300 words)
 
-> The skill installer CLI Everything runs on the Python version 3.12 or LaunchBridge is sample code
+> LaunchBridge is a suite **Prerequisites:** Node.js 22.13+, npm, LaunchBridge runs on your
 
 ### README headings
 
-- LaunchBridge
-- Getting Started
-- Installing Skills
-- Prerequisites
-- AWS Credentials
-- Option A: install the command with npm (recommended)
-- Option B: clone and link (development and signed releases)
-- What the installer does
-- Global or local
-- Updating LaunchBridge
-- Verifying a release
-- AI Skills (optional add-on)
-- Architecture
-- Folder Structure
-- .lb_workspace Folder Structure
+- Quick Install
+- Updating
 - Documentation
-- Development Notes
-- Linting
-- Data Use by AWS AI Services
-- Security
-- Reporting a Vulnerability
+- Data Use and Security
+- Contributing
 - License
+- Disclaimer
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Getting started and usage: Installing Skills
+### Project overview: Introduction
 
-> The skill installer CLI
+> LaunchBridge is a suite
 
-### Architecture and design: Architecture
+### Getting started and usage: Quick Install
 
-> Everything runs on the
+> **Prerequisites:** Node.js 22.13+, npm,
 
-### Technology and requirements: Prerequisites
+### Limitations and security: Data Use and Security
 
-> Python version 3.12 or
-
-### Limitations and security: Security
-
-> LaunchBridge is sample code
+> LaunchBridge runs on your
 
 ## GitHub language statistics
 
@@ -80,8 +61,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 1,080,858 |
-| Python | 748,909 |
+| JavaScript | 1,097,656 |
+| Python | 769,501 |
 | Shell | 21,485 |
 | TypeScript | 5,407 |
 
@@ -89,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @types/node, chalk, fast-check, inquirer, prettier, vitest
+- package.json (capture: captured) — dependency clues: @clack/prompts, @types/node, chalk, fast-check, prettier, vitest
 - project_dependencies/pyproject.toml (capture: captured) — dependency clues: PyYAML, awslabs-aws-documentation-mcp-server, boto3, iris, launchbridge, munkres, numpy, opencv-python, pillow, pydantic, pytest, pytest-cov, pytest-mock, requests, soundfile, uv
 
 - Manifest scan truncated by GitHub: False
@@ -101,11 +82,11 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 2
+- Stars at capture: 3
 - Forks at capture: 1
-- Last updated: 2026-11-17T19:13:49Z
-- Last pushed: 2026-12-03T23:20:40Z
-- Topics: Not supplied
+- Last updated: 2026-12-08T23:42:00Z
+- Last pushed: 2026-12-11T21:51:01Z
+- Topics: agent-skills, bedrock, fde, fde-enablement
 
 ## Required manual review
 

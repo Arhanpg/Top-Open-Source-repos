@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T16:07:40+00:00'
-evidence_fingerprint: 9e94ae7c9d19a39834092fda60ca9108daac82b7f9c00444ed2a8bcbd2767bd8
+generated_at: '2026-12-16T08:03:51+00:00'
+evidence_fingerprint: b2fdabea7a37a85a4db40a72310d8ee9d62049136db32dcbdb5c3d085392c34d
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-02T11:40:16Z'
-  stars: 15
+  pushed_at: '2026-12-10T12:28:40Z'
+  stars: 16
   readme_url: https://github.com/ai-dynamo/radixshmem/blob/main/README.md
   readme_path: README.md
   readme_sha: 82975ae20b5add683c00c0618d3b96c2c4972606
@@ -31,7 +31,7 @@ repository_metadata:
   - src/indexer/component/aux_list.cpp
   repository_tree:
     status: captured
-    sha: c38480156c682874760f25d12bb4354b01b0f1e8
+    sha: a31cb189e31460229a905cb65701b74921c32d6f
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -99,7 +99,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: CMakeLists.txt
-  blob_sha: b6e81757f153ec56bb46639a75af4e85898f9ad8
+  blob_sha: 4d003c9a975c4bd6f64c555419ae894237a4bf2e
   retrieved: true
 - type: manifest
   path: pyproject.toml
@@ -107,23 +107,23 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: packaging/manylinux/Dockerfile
-  blob_sha: ecaadc7504b0c3364d1c1d8cf3c3f6341d857ffe
+  blob_sha: d6e846244e08ec2fb2a33f010dead52431698117
   retrieved: true
 - type: manifest
   path: src/registry/etcd_go/go.mod
-  blob_sha: 12dbb502a2e224b49013d8764a20ceb1f57273c1
+  blob_sha: 9252f43e84e90c881374bccf9a4254845e3c8dd3
   retrieved: true
 - type: GitHub Languages API
   values:
-    C++: 1724926
-    Python: 643548
-    CMake: 46680
+    C++: 1743544
+    Python: 643733
+    CMake: 47443
     Go: 14744
     Shell: 7416
     Dockerfile: 3152
 - type: Git tree
   status: captured
-  sha: c38480156c682874760f25d12bb4354b01b0f1e8
+  sha: a31cb189e31460229a905cb65701b74921c32d6f
   truncated: false
 - type: source_file
   path: python/radixshmem/cli.py

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T04:55:06+00:00
+- Captured: 2026-12-16T06:09:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,7 +51,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 1,531,267 |
+| Go | 1,541,878 |
 | HCL | 20,040 |
 | Shell | 15,290 |
 | Makefile | 5,672 |
@@ -79,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 247
 - Forks at capture: 106
 - Last updated: 2026-12-01T14:29:13Z
-- Last pushed: 2026-12-04T05:46:30Z
+- Last pushed: 2026-12-09T00:54:11Z
 - Topics: azure, azure-resource-manager, terraform, terraform-provider
 
 ## Required manual review

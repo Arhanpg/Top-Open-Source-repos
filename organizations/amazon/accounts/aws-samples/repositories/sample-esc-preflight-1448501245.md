@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-esc-preflight](https://github.com/aws-samples/sample-esc-preflight)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-esc-preflight/blob/main/README.md)
-- README blob SHA: 956bffb80013cef2a6149dd4d328ee4389c5d8f5
-- README bytes captured: 11036
+- README blob SHA: f39aa9eb08830b1160e57a6f4d3738e502a4d449
+- README bytes captured: 4765
 - README truncated at capture limit: False
 - Repository ID: 1448501245
 - Evidence state: evidence captured; manual review pending
@@ -23,26 +23,19 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T00:29:12+00:00
+- Captured: 2026-12-16T04:05:12+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Find out whether the Requires Rust 1.99 or See CONTRIBUTING for more
+> Find out whether the See CONTRIBUTING for more
 
 ### README headings
 
 - 🛫 esc-preflight
-- What is this good for?
-- Install
-- How it works
-- Scan
-- Plan
-- Compare
-- Agent skill
-- Options
-- Network access
-- Related AWS resources
-- Development
+- What Is It Good For?
+- Get Started
+- Agent Skill
+- Documentation
 - Notice
 - Security
 - License
@@ -51,13 +44,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: What is this good for?
+### Project overview: What Is It Good For?
 
 > Find out whether the
-
-### Getting started and usage: Install
-
-> Requires Rust 1.99 or
 
 ### Limitations and security: Security
 
@@ -69,8 +58,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 902,110 |
-| Python | 10,002 |
+| Rust | 1,097,591 |
+| Python | 24,706 |
+| Shell | 917 |
 
 ## Build and dependency manifest paths
 
@@ -87,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 3
-- Forks at capture: 0
-- Last updated: 2026-12-01T21:27:19Z
-- Last pushed: 2026-12-01T18:24:45Z
+- Stars at capture: 4
+- Forks at capture: 1
+- Last updated: 2026-12-08T21:06:18Z
+- Last pushed: 2026-12-10T13:33:45Z
 - Topics: agent-skills, aws, cli, european-sovereign-cloud, infrastructure-as-code
 
 ## Required manual review

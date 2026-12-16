@@ -1,21 +1,21 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T16:13:01+00:00'
-evidence_fingerprint: 53fe0012ea2e1b6f536c3b3bf85fd2171f16d83504a93fe830a17add747d1bb3
+generated_at: '2026-12-16T08:08:34+00:00'
+evidence_fingerprint: c6de5550c7d673c8507211ac4e27becb1d5ecfbd208f9980d3a42879cb0216e1
 repository_metadata:
   company: SAP
   account: kyma-project
   full_name: kyma-project/istio
   repository_id: 489274556
   url: https://github.com/kyma-project/istio
-  description: Istio is a Kyma module with allows for easy installation, configuration and maintenance of Istio
+  description: Istio is a Kyma module which allows for easy installation, configuration and maintenance of Istio
     service mesh with a Kubernetes operator
   default_branch: main
   license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-03T10:56:29Z'
+  pushed_at: '2026-12-13T06:52:42Z'
   stars: 5
   readme_url: https://github.com/kyma-project/istio/blob/main/README.md
   readme_path: README.md
@@ -34,14 +34,14 @@ repository_metadata:
   - pkg/labels/labels.go
   repository_tree:
     status: captured
-    sha: 40360d654dbf6ff7ce49bc3cf707023665095340
+    sha: 4ddb5fbb5562ca998d5f08cc065fa3b73a57b3ab
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
   purpose: Istio is an open-source service mesh that provides a uniform way to manage, connect, and secure microservices.
     It helps to manage traffic, enhance security capabilities, and provide telemetry data for understanding service
     behavior. See the open-source Istio documentation.
-  why_used: Istio is a Kyma module with allows for easy installation, configuration and maintenance of Istio service
+  why_used: Istio is a Kyma module which allows for easy installation, configuration and maintenance of Istio service
     mesh with a Kubernetes operator
   core_features: []
   technology_stack:
@@ -178,11 +178,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: f332d50aa292fda4837a7c586645492aeccc6063
+  blob_sha: fe54ccd8337f38a52b118a744db96a89a5177678
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 80efaa434db59c434f7844d6ab8fe35071ebc79f
+  blob_sha: 191d9d602c23b4523a002d7ab973cffb3ec306c0
   retrieved: true
 - type: manifest
   path: Makefile
@@ -202,8 +202,8 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 1481363
-    Shell: 86775
+    Go: 1480750
+    Shell: 88933
     Makefile: 32839
     Go Template: 7158
     Gherkin: 5299
@@ -211,7 +211,7 @@ evidence_sources:
     JavaScript: 3469
 - type: Git tree
   status: captured
-  sha: 40360d654dbf6ff7ce49bc3cf707023665095340
+  sha: 4ddb5fbb5562ca998d5f08cc065fa3b73a57b3ab
   truncated: false
 - type: source_file
   path: cmd/istio-install/main.go

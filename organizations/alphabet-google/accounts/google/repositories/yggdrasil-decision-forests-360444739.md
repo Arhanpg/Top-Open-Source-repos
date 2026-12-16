@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:41:25+00:00
+- Captured: 2026-12-16T03:48:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,14 +70,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 7,314,627 |
-| Python | 1,852,785 |
-| Starlark | 434,264 |
+| C++ | 7,439,909 |
+| Python | 1,859,955 |
+| Starlark | 444,432 |
 | Go | 246,931 |
 | JavaScript | 70,134 |
-| Shell | 51,457 |
+| Shell | 38,493 |
+| Java | 33,643 |
 | TypeScript | 31,700 |
-| Java | 26,584 |
 | HTML | 10,841 |
 | PureBasic | 5,633 |
 | Batchfile | 3,782 |
@@ -91,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - documentation/public/requirements.txt (capture: captured) — dependency clues: black, griffe_inherited_docstrings, mkdocs, mkdocs-autorefs, mkdocs-gen-files, mkdocs-glightbox, mkdocs-jupyter, mkdocs-macros-plugin, mkdocs-material, mkdocstrings, mkdocstrings-python, pandas, pymdown-extensions, ydf
 - yggdrasil_decision_forests/port/go/go.mod (capture: captured) — dependency clues: github.com/google/go-cmp, google.golang.org/protobuf
 - yggdrasil_decision_forests/port/python/requirements.txt (capture: captured) — dependency clues: absl-py, numpy, protobuf
-- yggdrasil_decision_forests/port/tensorflow/pip_pkg/setup.py (capture: captured)
+- yggdrasil_decision_forests/port/tensorflow/pyproject.toml (capture: captured) — dependency clues: tensorflow, ydf
 - yggdrasil_decision_forests/port/javascript/inference/npm/package.json (capture: captured) — dependency clues: jest, jszip
 - yggdrasil_decision_forests/port/javascript/training/npm/package.json (capture: captured) — dependency clues: jest, jszip
 
@@ -105,9 +105,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 682
-- Forks at capture: 86
+- Forks at capture: 87
 - Last updated: 2026-12-04T18:09:20Z
-- Last pushed: 2026-12-04T16:55:19Z
+- Last pushed: 2026-12-11T17:37:21Z
 - Topics: cart, cli, cpp, decision-forest, decision-trees, distributed-computing, go, gradient-boosting, interpretability, javascript, machine-learning, ml, pypi, python, random-forest, tensorflow
 
 ## Required manual review

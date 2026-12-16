@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:05:34+00:00
+- Captured: 2026-12-16T07:43:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 12
 - Forks at capture: 22
 - Last updated: 2026-11-03T16:54:47Z
-- Last pushed: 2026-12-05T21:12:39Z
+- Last pushed: 2026-12-12T09:30:38Z
 - Topics: azure, https, hybrid-connections, hyco-websocket, relay, websocket
 
 ## Required manual review

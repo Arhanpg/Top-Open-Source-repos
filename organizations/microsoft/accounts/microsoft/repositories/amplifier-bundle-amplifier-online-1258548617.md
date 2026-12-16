@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-bundle-amplifier-online](https://github.com/microsoft/amplifier-bundle-amplifier-online)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-bundle-amplifier-online/blob/main/README.md)
-- README blob SHA: bcd77cc97fb61e6a486e91f095d625e088359cb7
-- README bytes captured: 2200
+- README blob SHA: d33476d2d5034a067862c4045b20ad9c5b403eaa
+- README bytes captured: 1464
 - README truncated at capture limit: False
 - Repository ID: 1258548617
 - Evidence state: evidence captured; manual review pending
@@ -23,27 +23,25 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T03:02:45+00:00
+- Captured: 2026-12-16T06:37:08+00:00
 
 ### Short excerpt (up to 300 words)
 
-> amplifier bundle add "git+https://github.com/microsoft/amplifier-bundle-amplifier-online@main#subdirectory=behaviors/amplifier-online.yaml"
+> Remove it. The skill
 
 ### README headings
 
 - Amplifier Online Bundle (deprecated)
-- Installation
-- Usage
-- Without Amplifier
-- v1
+- Use Amplifier Online
+- If you installed this bundle
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Getting started and usage: Installation
+### Getting started and usage: If you installed this bundle
 
-> amplifier bundle add "git+https://github.com/microsoft/amplifier-bundle-amplifier-online@main#subdirectory=behaviors/amplifier-online.yaml"
+> Remove it. The skill
 
 ## GitHub language statistics
 
@@ -69,9 +67,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 1
-- Forks at capture: 1
+- Forks at capture: 2
 - Last updated: 2026-10-27T18:25:36Z
-- Last pushed: 2026-10-27T18:25:34Z
+- Last pushed: 2026-12-10T17:02:43Z
 - Topics: Not supplied
 
 ## Required manual review

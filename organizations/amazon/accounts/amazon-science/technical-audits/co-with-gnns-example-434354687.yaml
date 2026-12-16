@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T07:57:30+00:00'
+evidence_fingerprint: 4b1ad23f3852dcc3862f2a28f74d4c14e2d06e390649ea5ee96178fb364cba3a
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/co-with-gnns-example
+  repository_id: 434354687
+  url: https://github.com/amazon-science/co-with-gnns-example
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-13T23:12:26Z'
+  stars: 161
+  readme_url: https://github.com/amazon-science/co-with-gnns-example/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 86658fbc9170c0b8e9401534c06c09b802e31a7f
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - utils.py
+  repository_tree:
+    status: captured
+    sha: 36ce97165c3e2869de0d2637e0e0b9ded32a05fd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Combinatorial optimization problems are pervasive across science and industry alike. Modern deep learning
+    tools are poised to solve these problems at unprecedented scales, but a unifying framework that incorporates
+    insights from statistical physics is still outstanding. Here we demonstrate how graph neural networks can be
+    used to solve combinatorial optimization problems. Our approach is broadly applicable to canonical NP-hard problems
+    in the form of quadratic unconstrained binary optimization problems, such as maximum cut, minimum vertex cover,
+    maximum independent set, as well as Ising spin glasses and higher-order generalizations thereof in the form
+    of polynomial unconstrained binary optimization problems. We apply a relaxation strategy to the problem Hamiltonian
+    to generate a differentiable loss function with which we train the graph neural network and apply a simple projection
+    to int
+  why_used: Combinatorial optimization problems are pervasive across science and industry alike. Modern deep learning
+    tools are poised to solve these problems at unprecedented scales, but a unifying framework that incorporates
+    insights from statistical physics is still outstanding. Here we demonstrate how graph neural networks can be
+    used to solve combinatorial optimization problems. Our approach is broadly applicable to canonical NP-hard problems
+    in the form of quadratic unconstrained binary optimization problems, such as maximum cut, minimum vertex cover,
+    maximum independent set, as well as Ising spin glasses and higher-order generalizations thereof in the form
+    of polynomial unconstrained binary optimization problems. We apply a relaxation strategy to the problem Hamiltonian
+    to generate a differentiable loss function with which we train the graph neural network and apply a simple projection
+    to int
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - dgl
+    - jupyter
+    - matplotlib
+    - networkx
+    - numpy
+    - pytorch
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: utils.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/co-with-gnns-example/blob/main/README.md
+  path: README.md
+  blob_sha: 86658fbc9170c0b8e9401534c06c09b802e31a7f
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: b535a42836bd2b52bd33c05d64e04480580ac522
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 731164
+    Jupyter Notebook: 137215
+    Python: 8324
+- type: Git tree
+  status: captured
+  sha: 36ce97165c3e2869de0d2637e0e0b9ded32a05fd
+  truncated: false
+- type: source_file
+  path: utils.py
+  blob_sha: 87e2af588e0d7b173bc94553e52ba3147a241008
+  retrieved: true

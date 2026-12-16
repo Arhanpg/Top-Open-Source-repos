@@ -6,8 +6,8 @@
 - Repository: [microsoft/agent-host-protocol](https://github.com/microsoft/agent-host-protocol)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/agent-host-protocol/blob/main/README.md)
-- README blob SHA: b475a886059c2e1454488f656ab448425d283b29
-- README bytes captured: 6479
+- README blob SHA: f0004fcaed8aa81f7fc5aa022d3192a209d6c6aa
+- README bytes captured: 6815
 - README truncated at capture limit: False
 - Repository ID: 1180331571
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:28:37+00:00
+- Captured: 2026-12-16T06:02:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,12 +66,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 2,038,489 |
-| Swift | 1,729,706 |
-| Rust | 1,142,898 |
+| TypeScript | 2,076,452 |
+| Swift | 1,729,719 |
+| Rust | 1,143,037 |
 | C# | 889,830 |
-| Go | 879,650 |
-| Kotlin | 785,498 |
+| Go | 879,665 |
+| Kotlin | 785,502 |
 | JavaScript | 904 |
 
 ## Build and dependency manifest paths
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 498
-- Forks at capture: 179
-- Last updated: 2026-12-06T01:10:01Z
-- Last pushed: 2026-12-05T23:58:22Z
+- Stars at capture: 513
+- Forks at capture: 182
+- Last updated: 2026-12-11T20:55:57Z
+- Last pushed: 2026-12-11T19:34:49Z
 - Topics: Not supplied
 
 ## Required manual review

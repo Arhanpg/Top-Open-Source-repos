@@ -6,8 +6,8 @@
 - Repository: [google/compile-testing](https://github.com/google/compile-testing)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/compile-testing/blob/main/README.md)
-- README blob SHA: 96b1eee2f8a2b1245c83ed93be4ef552ec81ae6b
-- README bytes captured: 1394
+- README blob SHA: 06551f93e7bb756588ae81d3f7c90b2a3012f902
+- README bytes captured: 1193
 - README truncated at capture limit: False
 - Repository ID: 12390121
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:57:57+00:00
+- Captured: 2026-12-16T05:22:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,7 +54,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pom.xml (capture: captured) — dependency clues: auto-common, auto-value, auto-value-annotations, central-publishing-maven-plugin, compile-testing, error_prone_annotations, guava, jspecify, junit, maven-compiler-plugin, maven-gpg-plugin, maven-jar-plugin, maven-javadoc-plugin, maven-site-plugin, maven-source-plugin, maven-surefire-plugin, tools, truth
+- pom.xml (capture: captured) — dependency clues: artifactregistry-maven-wagon, auto-common, auto-value, auto-value-annotations, central-publishing-maven-plugin, compile-testing, error_prone_annotations, guava, jspecify, junit, maven-compiler-plugin, maven-deploy-plugin, maven-gpg-plugin, maven-jar-plugin, maven-javadoc-plugin, maven-site-plugin, maven-source-plugin, maven-surefire-plugin, tools, truth
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -68,7 +68,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 721
 - Forks at capture: 131
 - Last updated: 2026-12-05T11:23:16Z
-- Last pushed: 2026-12-04T22:53:47Z
+- Last pushed: 2026-12-08T17:56:45Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T07:48:43+00:00'
+evidence_fingerprint: 35cbf26f17ba0ade51472fdb9bc8dccdced79c111e01438afdf41d64d1fe6860
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/chronos-forecasting
+  repository_id: 762224673
+  url: https://github.com/amazon-science/chronos-forecasting
+  description: 'Chronos: Pretrained Models for Time Series Forecasting'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T12:26:33Z'
+  stars: 6531
+  readme_url: https://github.com/amazon-science/chronos-forecasting/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a09f3b4f093015736de2a1f53224a785634bc53f
+  manifest_paths:
+  - pyproject.toml
+  - docs/requirements.txt
+  source_files_inspected:
+  - src/chronos/__init__.py
+  - src/chronos/base.py
+  - src/chronos/boto_utils.py
+  - src/chronos/chronos.py
+  repository_tree:
+    status: captured
+    sha: add7590947bcf866d905760ea68e4315d28fe012
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package provides an interface to the Chronos family of **pretrained time series forecasting models**.
+  why_used: 'Chronos: Pretrained Models for Time Series Forecasting'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - einops
+    - mike
+    - mkdocs-jupyter
+    - mkdocs-material
+    - mkdocstrings
+    - numpy
+    - packaging
+    - pandas
+    - ruff
+    - torch
+    - transformers
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/chronos/__init__.py,
+    src/chronos/base.py, src/chronos/boto_utils.py, src/chronos/chronos.py'
+  setup_and_usage:
+  - '📈 Usage: To perform inference with Chronos, the easiest way is to install this package through pip:'
+  - '📈 Usage: pip install "chronos-forecasting>=3.0"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/chronos-forecasting/blob/main/README.md
+  path: README.md
+  blob_sha: a09f3b4f093015736de2a1f53224a785634bc53f
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 28475f2001b1978943581c8b3131f7e2e5f0d570
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: e3c2193f66b893098d8eb07365e413b3c3b32945
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2014607
+- type: Git tree
+  status: captured
+  sha: add7590947bcf866d905760ea68e4315d28fe012
+  truncated: false
+- type: source_file
+  path: src/chronos/__init__.py
+  blob_sha: f255984a3ef848e87f35b57950f6bb12b23893f4
+  retrieved: true
+- type: source_file
+  path: src/chronos/base.py
+  blob_sha: 4e1a95966a144343519b1ffc594d79f9132046e0
+  retrieved: true
+- type: source_file
+  path: src/chronos/boto_utils.py
+  blob_sha: 48393d609d590cb74ae322ff9e39466371e8f551
+  retrieved: true
+- type: source_file
+  path: src/chronos/chronos.py
+  blob_sha: 5540df301849aba9d44b084ee67f16fd27c6954e
+  retrieved: true

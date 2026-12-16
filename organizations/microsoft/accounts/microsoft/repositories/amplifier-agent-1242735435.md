@@ -6,7 +6,7 @@
 - Repository: [microsoft/amplifier-agent](https://github.com/microsoft/amplifier-agent)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-agent/blob/main/README.md)
-- README blob SHA: 83a1235b1ef8d321fcf0b804f4a2fc118a45f725
+- README blob SHA: c21a87e2894805a38be58a275f374b96b801884c
 - README bytes captured: 10132
 - README truncated at capture limit: False
 - Repository ID: 1242735435
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:46:17+00:00
+- Captured: 2026-12-16T06:32:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | HTML | 3,790,152 |
-| Python | 3,210,889 |
+| Python | 3,219,206 |
 | TypeScript | 147,579 |
 | CSS | 95,521 |
 | JavaScript | 63,906 |
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 9
+- Stars at capture: 12
 - Forks at capture: 11
-- Last updated: 2026-11-18T22:38:09Z
-- Last pushed: 2026-12-03T17:56:42Z
+- Last updated: 2026-12-11T14:34:48Z
+- Last pushed: 2026-12-08T22:50:31Z
 - Topics: Not supplied
 
 ## Required manual review

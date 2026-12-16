@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-15T09:49:27+00:00
+Updated: 2026-12-16T08:15:12+00:00
 
 ## Status counts
 
-- evidence_only: 125
+- evidence_only: 130
 
 ## Repository dossiers
 
@@ -50,6 +50,11 @@ Updated: 2026-12-15T09:49:27+00:00
 | ad-workspace-automation-751968996 | evidence_only | [ad-workspace-automation-751968996.md](ad-workspace-automation-751968996.md) | [ad-workspace-automation-751968996.yaml](ad-workspace-automation-751968996.yaml) |
 | ada-appflow-extension-745035576 | evidence_only | [ada-appflow-extension-745035576.md](ada-appflow-extension-745035576.md) | [ada-appflow-extension-745035576.yaml](ada-appflow-extension-745035576.yaml) |
 | add-policy-to-ec2-role-664807457 | evidence_only | [add-policy-to-ec2-role-664807457.md](add-policy-to-ec2-role-664807457.md) | [add-policy-to-ec2-role-664807457.yaml](add-policy-to-ec2-role-664807457.yaml) |
+| addons-transformer-for-amazon-eks-747726251 | evidence_only | [addons-transformer-for-amazon-eks-747726251.md](addons-transformer-for-amazon-eks-747726251.md) | [addons-transformer-for-amazon-eks-747726251.yaml](addons-transformer-for-amazon-eks-747726251.yaml) |
+| address-enrichment-and-caching-using-stepfunctions-490452710 | evidence_only | [address-enrichment-and-caching-using-stepfunctions-490452710.md](address-enrichment-and-caching-using-stepfunctions-490452710.md) | [address-enrichment-and-caching-using-stepfunctions-490452710.yaml](address-enrichment-and-caching-using-stepfunctions-490452710.yaml) |
+| advanced-logging-controls-lambda-707384409 | evidence_only | [advanced-logging-controls-lambda-707384409.md](advanced-logging-controls-lambda-707384409.md) | [advanced-logging-controls-lambda-707384409.yaml](advanced-logging-controls-lambda-707384409.yaml) |
+| advanced-rag-patterns-on-mixtral-772137105 | evidence_only | [advanced-rag-patterns-on-mixtral-772137105.md](advanced-rag-patterns-on-mixtral-772137105.md) | [advanced-rag-patterns-on-mixtral-772137105.yaml](advanced-rag-patterns-on-mixtral-772137105.yaml) |
+| advanced-rag-router-with-amazon-bedrock-811019646 | evidence_only | [advanced-rag-router-with-amazon-bedrock-811019646.md](advanced-rag-router-with-amazon-bedrock-811019646.md) | [advanced-rag-router-with-amazon-bedrock-811019646.yaml](advanced-rag-router-with-amazon-bedrock-811019646.yaml) |
 | ai-agents-for-education-852983045 | evidence_only | [ai-agents-for-education-852983045.md](ai-agents-for-education-852983045.md) | [ai-agents-for-education-852983045.yaml](ai-agents-for-education-852983045.yaml) |
 | ai-search-with-amazon-opensearch-service-539582988 | evidence_only | [ai-search-with-amazon-opensearch-service-539582988.md](ai-search-with-amazon-opensearch-service-539582988.md) | [ai-search-with-amazon-opensearch-service-539582988.yaml](ai-search-with-amazon-opensearch-service-539582988.yaml) |
 | ai21-on-aws-847918426 | evidence_only | [ai21-on-aws-847918426.md](ai21-on-aws-847918426.md) | [ai21-on-aws-847918426.yaml](ai21-on-aws-847918426.yaml) |

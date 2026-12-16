@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:21:48+00:00
+- Captured: 2026-12-16T07:39:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 206
 - Forks at capture: 95
 - Last updated: 2026-12-04T20:41:01Z
-- Last pushed: 2026-12-01T22:52:05Z
+- Last pushed: 2026-12-08T22:37:27Z
 - Topics: azure-devops, azure-devops-extension, azure-pipelines, azure-pipelines-task, continuous-delivery
 
 ## Required manual review

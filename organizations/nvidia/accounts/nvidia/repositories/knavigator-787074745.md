@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/knavigator](https://github.com/NVIDIA/knavigator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/knavigator/blob/main/README.md)
-- README blob SHA: 5f1e2d2f8f7379722455ee9e1e236f9722cd4572
-- README bytes captured: 5065
+- README blob SHA: 75872403cf703517541b5dd26753f6b63bb8c4d8
+- README bytes captured: 5541
 - README truncated at capture limit: False
 - Repository ID: 787074745
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:26:14+00:00
+- Captured: 2026-12-16T04:35:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,8 +62,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 755,986 |
-| Shell | 79,829 |
+| Go | 821,781 |
+| Shell | 88,613 |
 | Go Template | 3,774 |
 | Makefile | 2,991 |
 | Dockerfile | 1,156 |
@@ -73,7 +73,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Dockerfile (capture: captured)
-- go.mod (capture: captured) — dependency clues: github.com/beorn7/perks, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/go-openapi/swag/cmdutils, github.com/go-openapi/swag/conv, github.com/go-openapi/swag/fileutils, github.com/go-openapi/swag/jsonutils, github.com/go-openapi/swag/loading, github.com/go-openapi/swag/mangling, github.com/go-openapi/swag/netutils, github.com/go-openapi/swag/pools, github.com/go-openapi/swag/stringutils, github.com/go-openapi/swag/typeutils, github.com/go-openapi/swag/yamlutils
+- go.mod (capture: captured) — dependency clues: github.com/beorn7/perks, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/dsx-ai-factory/topograph, github.com/emicklei/go-restful/v3, github.com/fxamacker/cbor/v2, github.com/gabriel-vasile/mimetype, github.com/go-logr/logr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/go-openapi/swag/cmdutils, github.com/go-openapi/swag/conv, github.com/go-openapi/swag/fileutils, github.com/go-openapi/swag/jsonutils, github.com/go-openapi/swag/loading, github.com/go-openapi/swag/mangling, github.com/go-openapi/swag/netutils, github.com/go-openapi/swag/pools, github.com/go-openapi/swag/stringutils
 - Makefile (capture: captured)
 - charts/node-resource-exporter/Chart.yaml (capture: captured)
 - charts/virtual-nodes/Chart.yaml (capture: captured)
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 91
+- Stars at capture: 92
 - Forks at capture: 27
-- Last updated: 2026-12-05T17:35:01Z
-- Last pushed: 2026-12-06T04:15:01Z
+- Last updated: 2026-12-09T14:50:01Z
+- Last pushed: 2026-12-13T13:49:58Z
 - Topics: Not supplied
 
 ## Required manual review

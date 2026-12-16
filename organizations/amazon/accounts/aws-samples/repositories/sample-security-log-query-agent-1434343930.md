@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:10:00+00:00
+- Captured: 2026-12-16T06:17:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -110,7 +110,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 1
 - Last updated: 2026-11-09T21:15:28Z
-- Last pushed: 2026-11-09T21:15:22Z
+- Last pushed: 2026-12-11T19:56:18Z
 - Topics: amazon-athena, amazon-bedrock, aws-samples, cdk, gen-ai, security
 
 ## Required manual review

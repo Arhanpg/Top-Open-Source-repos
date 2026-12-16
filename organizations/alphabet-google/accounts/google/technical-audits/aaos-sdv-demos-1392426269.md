@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:34:11+00:00
+- Generated: 2026-12-16T08:09:38+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Shell, Rust, Dockerfile, HCL, HTML
 - Frameworks/libraries: Unknown / not established
 - Dependency names: carla, numpy, pip, pygame, setuptools, someipy, typing-extensions
 - Build/package tools: Docker build configuration, pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: docker/Dockerfile, someip-bridge/requirements.txt
 - Sampled source files: car-controller/services/CarController/src/main.rs, build-utils/aaos-utils/build_soong_target.sh, build-utils/aaos-utils/checkout_aaos.sh, build-utils/aaos-utils/deploy_aaos_26q2_entry_point.sh
 - Git tree state: captured
-- Evidence fingerprint: 567a6e31010da06c2dfe7efbab5784d01778656e1d7a30af7d68af3c2686c772
+- Evidence fingerprint: ae77d62fa3233a87cb0d7dc6d96cffba4ae654b6b30aff89dfd4318c82b39f0a
 
 ## Unverified / unknown
 

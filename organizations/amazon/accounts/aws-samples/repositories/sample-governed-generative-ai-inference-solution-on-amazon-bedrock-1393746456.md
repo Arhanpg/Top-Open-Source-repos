@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-governed-generative-ai-inference-solution-on-amazon-bedrock](https://github.com/aws-samples/sample-governed-generative-ai-inference-solution-on-amazon-bedrock)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-governed-generative-ai-inference-solution-on-amazon-bedrock/blob/main/README.md)
-- README blob SHA: ff7f6b7e0f3b115939f6884678ce24ff60a2e24b
-- README bytes captured: 42210
+- README blob SHA: ec2b26fc1fc2cad26efba0d575b6d436dc533c8e
+- README bytes captured: 43364
 - README truncated at capture limit: False
 - Repository ID: 1393746456
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T16:07:39+00:00
+- Captured: 2026-12-16T04:39:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,9 +92,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 4,502,582 |
-| Go | 606,752 |
-| Shell | 98,024 |
+| Python | 4,865,684 |
+| Go | 610,896 |
+| Shell | 98,100 |
 | HTML | 41,236 |
 | PowerShell | 36,372 |
 | Makefile | 2,402 |
@@ -121,7 +121,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 0
 - Last updated: 2026-12-01T00:37:02Z
-- Last pushed: 2026-11-30T22:48:43Z
+- Last pushed: 2026-12-11T17:20:20Z
 - Topics: Not supplied
 
 ## Required manual review

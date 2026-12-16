@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T15:58:03+00:00'
-evidence_fingerprint: c0dcfc18d8ce241b97163edfffdc3e2031921646ffbf2baa131a6d394547bf64
+generated_at: '2026-12-16T07:55:39+00:00'
+evidence_fingerprint: 3da9cee64d3083484415fa550f15b8ee6a0adba875d534e9287d3d18d3e2db53
 repository_metadata:
   company: NVIDIA
   account: rapidsai
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T06:11:05Z'
+  pushed_at: '2026-12-10T21:01:16Z'
   stars: 88
   readme_url: https://github.com/rapidsai/docker/blob/main/README.md
   readme_path: README.md
-  readme_sha: 743fdb3294382144166366ee560c7e16eb85b12e
+  readme_sha: 60b571bf2b08dc036fae91559c80b82ae12a1246
   manifest_paths:
   - Dockerfile
   - pyproject.toml
@@ -31,11 +31,11 @@ repository_metadata:
   - ci/create-cuvs-multiarch-manifest.sh
   repository_tree:
     status: captured
-    sha: fca5e9f9cf06adeaf67aba9b478d131706b2fecc
+    sha: 2b6da7bc34ba76d9fb7c3088b8a39f4ffa698c86
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: This repository contains the end-user docker images for RAPIDS.
+  purpose: This repository contains the end-user Docker images for NVIDIA CUDA-X libraries for data science.
   why_used: Dockerfile templates for creating RAPIDS Docker Images
   core_features: []
   technology_stack:
@@ -65,33 +65,33 @@ evidence_sources:
 - type: README
   url: https://github.com/rapidsai/docker/blob/main/README.md
   path: README.md
-  blob_sha: 743fdb3294382144166366ee560c7e16eb85b12e
+  blob_sha: 60b571bf2b08dc036fae91559c80b82ae12a1246
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: e90239f3707edf430c189208e58c6cb8fef8d652
+  blob_sha: dea7842990d567bf1edccb996aac43f88981cb25
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: 60305275e9801b560b33c0da060fe0bf05f281d1
+  blob_sha: a4f0191c77d49c2630d9c5ca710578c29ad1ed4a
   retrieved: true
 - type: manifest
   path: cuvs-bench/cpu/Dockerfile
-  blob_sha: 21bc774b649d534a7c09ad0ba999f8a11017814b
+  blob_sha: c435e1b2b53ab6437116416870f8de531b75c439
   retrieved: true
 - type: manifest
   path: cuvs-bench/gpu/Dockerfile
-  blob_sha: 5fb53baa00e27dd16ace05d1b0fb6638f93acbf6
+  blob_sha: ce3384dc4c6fb03a82dc11a34595b63bf9ed1319
   retrieved: true
 - type: GitHub Languages API
   values:
-    Shell: 22131
+    Shell: 21701
     Dockerfile: 14226
     Python: 6911
-    jq: 1767
+    jq: 1833
 - type: Git tree
   status: captured
-  sha: fca5e9f9cf06adeaf67aba9b478d131706b2fecc
+  sha: 2b6da7bc34ba76d9fb7c3088b8a39f4ffa698c86
   truncated: false
 - type: source_file
   path: ci/common.sh

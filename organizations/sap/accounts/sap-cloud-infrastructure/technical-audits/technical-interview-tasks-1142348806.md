@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:16:49+00:00
+- Generated: 2026-12-16T08:08:50+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: my-resource-operator/Dockerfile, my-resource-operator/go.mod, my-resource-operator/Makefile, simple_web_app/simple_web_app_go/Dockerfile, simple_web_app/simple_web_app_go/go.mod, simple_web_app/simple_web_app_go/Makefile
 - Sampled source files: my-resource-operator/cmd/main.go, simple_web_app/simple_web_app_go/main.go, simple_web_app/simple_web_app_python/simple_web_app/main.py, my-resource-operator/api/v1/groupversion_info.go
 - Git tree state: captured
-- Evidence fingerprint: 67969adb265827fa5d5be80721f8ec4c229ca179e77ac58246419a1de95395f1
+- Evidence fingerprint: bcd2bea1ee8dca46d4b4cc1bdaf00a690cf229737487f40a437b22c25e025b1f
 
 ## Unverified / unknown
 

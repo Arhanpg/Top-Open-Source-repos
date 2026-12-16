@@ -6,8 +6,8 @@
 - Repository: [microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/agent-governance-toolkit/blob/main/README.md)
-- README blob SHA: e9436d70618bc5ccef40ce73a4496e5d659f01ef
-- README bytes captured: 26818
+- README blob SHA: 9c51557dd91c6b4664f7d07a2562f5da8b4138cf
+- README bytes captured: 26669
 - README truncated at capture limit: False
 - Repository ID: 1171111467
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:28:13+00:00
+- Captured: 2026-12-16T06:02:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,9 +84,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 19,226,461 |
+| Python | 19,324,204 |
 | TypeScript | 2,533,151 |
-| Rust | 1,523,417 |
+| Rust | 1,524,431 |
 | C# | 1,409,648 |
 | JavaScript | 1,000,979 |
 | Go | 489,762 |
@@ -124,10 +124,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 6645
-- Forks at capture: 1138
-- Last updated: 2026-12-05T23:37:59Z
-- Last pushed: 2026-12-04T06:14:33Z
+- Stars at capture: 6655
+- Forks at capture: 1125
+- Last updated: 2026-12-12T06:14:39Z
+- Last pushed: 2026-12-12T03:00:46Z
 - Topics: agent-framework, ai-agents, ai-safety, compliance, governance, microsoft, owasp, policy-engine, python, security, trust, zero-trust
 
 ## Required manual review

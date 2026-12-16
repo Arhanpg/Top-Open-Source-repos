@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:35:35+00:00
+- Captured: 2026-12-16T07:20:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,10 +68,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 377,903 |
-| C# | 110,488 |
-| Python | 109,848 |
-| PowerShell | 37,272 |
+| Java | 323,239 |
+| Python | 143,592 |
+| PowerShell | 94,519 |
+| C# | 33,257 |
 | Shell | 5,886 |
 | Batchfile | 412 |
 
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - pom.xml (capture: captured) — dependency clues: ${project.artifactId}, applicationinsights-agent, azure-functions-java-core-library, azure-functions-java-library, azure-functions-java-sdktypes, azure-functions-java-spi, azure-functions-java-worker, commons-cli, commons-lang3, dependency-check-maven, grpc-netty-shaded, grpc-protobuf, grpc-stub, gson, javax.annotation-api, junit-jupiter, maven-compiler-plugin, maven-dependency-plugin, maven-enforcer-plugin, maven-jar-plugin
 - dockertests/pyproject.toml (capture: captured) — dependency clues: azure-storage-blob, cryptography, pyjwt, pytest, pytest-xdist, python-dotenv, requests
-- emulatedtests/pom.xml (capture: captured) — dependency clues: azure-functions-java-emulatedtests, azure-functions-java-library, azure-functions-java-library-sql, azure-functions-maven-plugin, azure-storage-blob, commons-lang3, durabletask-azure-functions, gson, guava, h2, httpclient, maven-clean-plugin, maven-compiler-plugin, spring-boot-starter-parent, spring-cloud-function-adapter-azure, spring-cloud-function-dependencies, spring-cloud-starter-function-web
-- endtoendtests/pom.xml (capture: captured) — dependency clues: azure-functions-java-endtoendtests, azure-functions-java-library, azure-functions-java-library-sql, azure-functions-maven-plugin, commons-lang3, durabletask-azure-functions, gson, guava, h2, httpclient, maven-clean-plugin, maven-compiler-plugin, spring-boot-starter-parent, spring-cloud-function-adapter-azure, spring-cloud-function-dependencies, spring-cloud-starter-function-web
+- emulatedtests/pom.xml (capture: captured) — dependency clues: azure-functions-java-emulatedtests, azure-functions-java-library, azure-functions-maven-plugin, azure-storage-blob, commons-lang3, durabletask-azure-functions, grpc-bom, gson, guava, h2, maven-clean-plugin, maven-compiler-plugin, protobuf-java, spring-boot-starter-parent, spring-cloud-function-adapter-azure, spring-cloud-function-dependencies, spring-cloud-starter-function-web
 - warmup-function/pom.xml (capture: captured) — dependency clues: azure-functions-java-core-library, maven-compiler-plugin, warmup-httptrigger
 - dockertests/azure-functions-test-kit/pyproject.toml (capture: captured) — dependency clues: azure-storage-blob, cryptography, pyjwt, pytest, pytest-rerunfailures, pytest-xdist, python-dotenv, requests
+- emulatedtests/Azure.Functions.Java.Tests.E2E/Azure.Functions.Java.Tests.E2E.sln (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -98,7 +98,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 104
 - Forks at capture: 75
 - Last updated: 2026-11-18T07:12:30Z
-- Last pushed: 2026-12-04T01:13:22Z
+- Last pushed: 2026-12-11T00:59:34Z
 - Topics: azure-functions, java, serverless
 
 ## Required manual review

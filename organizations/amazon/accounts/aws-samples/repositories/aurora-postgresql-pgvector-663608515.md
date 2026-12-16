@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aurora-postgresql-pgvector](https://github.com/aws-samples/aurora-postgresql-pgvector)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aurora-postgresql-pgvector/blob/main/README.md)
-- README blob SHA: 1d52d9e31660c7a6186f1076572a1fead1a8e1c8
-- README bytes captured: 9102
+- README blob SHA: 6819f50b948537dd84c80676128c0f8bd01b373a
+- README bytes captured: 15864
 - README truncated at capture limit: False
 - Repository ID: 663608515
 - Evidence state: evidence captured; manual review pending
@@ -23,24 +23,26 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:52:01+00:00
+- Captured: 2026-12-16T07:23:33+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This is educational sample
+> If you find a
 
 ### README headings
 
-- Generative AI Use Cases with pgvector, Aurora PostgreSQL, and Amazon Bedrock
-- What You Will Build
-- Workshop Labs
-- Choose a Path
-- Recommended Lab Order
-- Self-Paced Setup
-- Core Patterns
-- Platform Standards
-- Development Environment
-- Security and Cost Notes
+- Build Agentic AI Applications with pgvector on Amazon Aurora PostgreSQL
+- What you build
+- The six labs
+- Get started
+- At an AWS event
+- In your own AWS account
+- Set up once
+- Lab checks
+- Versions
+- Cost and cleanup
+- Security
+- Contributing
 - Resources
 - License
 
@@ -48,9 +50,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Limitations and security: Security and Cost Notes
+### Limitations and security: Security
 
-> This is educational sample
+> If you find a
 
 ## GitHub language statistics
 
@@ -58,23 +60,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 346,262 |
-| Jupyter Notebook | 188,981 |
-| Shell | 76,921 |
-| PLpgSQL | 4,492 |
-| Dockerfile | 336 |
-| Makefile | 37 |
+| Python | 1,351,376 |
+| Jupyter Notebook | 36,669 |
+| PLpgSQL | 12,089 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- 02-product-recommendations/requirements.txt (capture: captured) — dependency clues: boto3, numpy, pandarallel, pgvector, psycopg
-- 04-aurora-ml-movie-recommendations/requirements.txt (capture: captured) — dependency clues: boto3, numpy, pgvector, psycopg, python-dotenv, streamlit, urllib3
-- 05-blaize-bazaar/requirements.txt (capture: captured) — dependency clues: boto3, numpy, pandas, pgvector, plotly, psycopg, python-dotenv, streamlit
-- 07-aurora-ml-chatbot/requirements.txt (capture: captured) — dependency clues: boto3, langchain, langchain-community, langchain-text-splitters, psycopg, pypdf, python-dotenv, streamlit
-- 08-valkey-chatbot/requirements.txt (capture: captured) — dependency clues: boto3, psycopg, python-dotenv, redis, streamlit
-- 03-retrieval-augmented-generation/question-answering-bedrock/requirements.txt (capture: captured) — dependency clues: Pillow, altair, anthropic, boto3, langchain, langchain-aws, langchain-core, langchain-postgres, langchain-text-splitters, numpy, pgvector, psycopg, pypdf, python-dotenv, streamlit
+- pyproject.toml (capture: captured) — dependency clues: anyio, boto3, botocore, ipykernel, mcp, numpy, pandas, pgvector, psycopg, psycopg-binary, pyarrow, pypdf, python-dotenv, strands-agents, streamlit, tqdm, valkey
+- 04-mcp-data-agent/mcp-server/pyproject.toml (capture: captured) — dependency clues: awslabs.postgres-mcp-server
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -87,9 +82,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: NOASSERTION
 - Stars at capture: 73
 - Forks at capture: 26
-- Last updated: 2026-11-27T06:24:18Z
-- Last pushed: 2026-08-25T01:11:17Z
-- Topics: Not supplied
+- Last updated: 2026-12-13T04:26:15Z
+- Last pushed: 2026-12-13T04:40:21Z
+- Topics: amazon-bedrock, aurora-postgresql, aws-workshop, generative-ai, pgvector, postgresql, rag, semantic-search, strands-agents, vector-search
 
 ## Required manual review
 

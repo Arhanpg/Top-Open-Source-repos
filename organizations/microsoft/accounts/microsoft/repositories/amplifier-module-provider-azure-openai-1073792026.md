@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-module-provider-azure-openai](https://github.com/microsoft/amplifier-module-provider-azure-openai)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-module-provider-azure-openai/blob/main/README.md)
-- README blob SHA: c5b1d4c02ae3d3e4bc6d267c6a1c620c3c401806
-- README bytes captured: 23352
+- README blob SHA: cd27015ee8d191404232dad39957af1f9ea25dab
+- README bytes captured: 26312
 - README truncated at capture limit: False
 - Repository ID: 1073792026
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T06:14:47+00:00
+- Captured: 2026-12-16T06:58:44+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This module enables Amplifier This development candidate adds The Azure OpenAI provider **Python 3.11+** **UV** -
+> This module enables Amplifier This development candidate adds The Azure OpenAI provider **Python 3.11+** **UV** - Install the corresponding GPT-6.3
 
 ### README headings
 
@@ -35,6 +35,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Optional Microsoft Decision-1 capability
 - Overview
 - Deployment listing
+- GPT-6.3 Astra compatibility
 - GPT-6.2 Astra and Sol
 - Features
 - Tool Calling
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Advanced Configuration
 - Required: Your Azure OpenAI resource endpoint
 - Authentication (use one of these, in order of priority)
-- azure_ad_token = "your-azure-ad-token"         # Option 2: Azure AD Token
 
 ## README section evidence excerpts
 
@@ -82,13 +82,17 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > **Python 3.11+** **UV** -
 
+### Limitations and security: GPT-6.3 Astra compatibility
+
+> Install the corresponding GPT-6.3
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 157,337 |
+| Python | 173,164 |
 
 ## Build and dependency manifest paths
 
@@ -106,9 +110,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 6
-- Forks at capture: 6
+- Forks at capture: 7
 - Last updated: 2026-11-15T03:46:03Z
-- Last pushed: 2026-11-21T15:22:43Z
+- Last pushed: 2026-12-11T21:52:54Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T22:43:41+00:00
+- Generated: 2026-12-16T08:00:35+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ No setup information established.
 - Manifests: build.gradle
 - Sampled source files: src/main/java/org/opensearch/securityanalytics/action/AckAlertsAction.java, src/main/java/org/opensearch/securityanalytics/action/AckAlertsRequest.java, src/main/java/org/opensearch/securityanalytics/action/AckAlertsResponse.java, src/main/java/org/opensearch/securityanalytics/action/AckCorrelationAlertsAction.java
 - Git tree state: captured
-- Evidence fingerprint: 98ae36e12b6a5a7a6839b0a536c0850268ad7d0be5ba591d69cbf0886afe5af8
+- Evidence fingerprint: 02fa5ce18206b24295fb6b29ec97254d916d1616896c075af86a0098aef355e7
 
 ## Unverified / unknown
 

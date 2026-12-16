@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/NeMo-Relay-Plugins](https://github.com/NVIDIA/NeMo-Relay-Plugins)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/NeMo-Relay-Plugins/blob/main/README.md)
-- README blob SHA: 3d61e92efecf265f7477fa32e221e38ec46b34d8
-- README bytes captured: 6399
+- README blob SHA: 900f401418793c41e38fc99e4bd541550df9aa45
+- README bytes captured: 6718
 - README truncated at capture limit: False
 - Repository ID: 1353826079
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:06:58+00:00
+- Captured: 2026-12-16T05:17:24+00:00
 
 ### Short excerpt (up to 300 words)
 
-> SPDX-FileCopyrightText: Copyright (c) 2026, Extract a release archive
+> SPDX-FileCopyrightText: Copyright (c) 2026, Configure Relay with the
 
 ### README headings
 
@@ -48,7 +48,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Getting started and usage: Install and enable a plugin
 
-> Extract a release archive
+> Configure Relay with the
 
 ## GitHub language statistics
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Rust | 693,462 |
-| Python | 329,617 |
+| Python | 342,618 |
 | Shell | 2,368 |
 
 ## Build and dependency manifest paths
@@ -79,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 14
 - Forks at capture: 5
 - Last updated: 2026-11-24T16:24:01Z
-- Last pushed: 2026-12-03T16:30:24Z
+- Last pushed: 2026-12-09T23:56:56Z
 - Topics: Not supplied
 
 ## Required manual review

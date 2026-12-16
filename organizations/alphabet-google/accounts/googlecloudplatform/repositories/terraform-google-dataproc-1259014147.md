@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-No GitHub description supplied.
+Create and manage Google Cloud Dataproc resources
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:39:55+00:00
+- Captured: 2026-12-16T05:16:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Makefile (capture: captured)
-- test/integration/go.mod (capture: captured) — dependency clues: cloud.google.com/go, cloud.google.com/go/compute, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/storage, github.com/GoogleCloudPlatform/cloud-foundation-toolkit/infra/blueprint-test, github.com/agext/levenshtein, github.com/apparentlymart/go-textseg/v15, github.com/aws/aws-sdk-go, github.com/bgentry/go-netrc, github.com/davecgh/go-spew, github.com/go-errors/errors, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/golang/groupcache, github.com/golang/protobuf, github.com/google/gnostic-models, github.com/google/go-cmp, github.com/google/gofuzz
+- test/integration/go.mod (capture: captured) — dependency clues: cel.dev/expr, cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/monitoring, cloud.google.com/go/storage, github.com/GoogleCloudPlatform/cloud-foundation-toolkit/infra/blueprint-test, github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric, github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping, github.com/agext/levenshtein, github.com/apparentlymart/go-textseg/v15, github.com/aws/aws-sdk-go, github.com/bgentry/go-netrc, github.com/cespare/xxhash/v2, github.com/cncf/xds/go, github.com/davecgh/go-spew, github.com/envoyproxy/go-control-plane/envoy
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 0
-- Forks at capture: 0
-- Last updated: 2026-06-14T04:58:49Z
-- Last pushed: 2026-09-02T03:11:40Z
-- Topics: Not supplied
+- Forks at capture: 2
+- Last updated: 2026-12-10T14:08:02Z
+- Last pushed: 2026-12-12T20:30:36Z
+- Topics: cft-terraform, data-analytics
 
 ## Required manual review
 

@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-react-native](https://github.com/microsoft/vscode-react-native)
 - Default branch: master
 - README: [Open upstream README](https://github.com/microsoft/vscode-react-native/blob/master/README.md)
-- README blob SHA: b2194d5186b70084e1db368721274508489e2f02
-- README bytes captured: 92775
+- README blob SHA: 013a0d8b58e1fb890f0a643046affe96f954926e
+- README bytes captured: 92859
 - README truncated at capture limit: False
 - Repository ID: 50060429
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:12:16+00:00
+- Captured: 2026-12-16T04:19:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,894,285 |
+| TypeScript | 1,912,575 |
 | JavaScript | 57,063 |
 | Ruby | 596 |
 | Shell | 56 |
@@ -121,7 +121,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2738
 - Forks at capture: 305
 - Last updated: 2026-11-28T18:06:50Z
-- Last pushed: 2026-12-04T07:57:29Z
+- Last pushed: 2026-12-11T08:41:35Z
 - Topics: debugger, expo, extension, react-native, vscode
 
 ## Required manual review

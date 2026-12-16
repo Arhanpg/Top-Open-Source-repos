@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T18:50:52+00:00
+- Generated: 2026-12-16T08:05:46+00:00
 
 ## Project purpose
 
@@ -62,7 +62,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: pyproject.toml, requirements.txt, src/example_recipe/word_puzzle/agent_solver/minisweagent/Dockerfile
 - Sampled source files: src/backends/_proto_utils.py, src/backends/backend_config.py, src/backends/factory.py, src/backends/gemini_api_endpoint.py
 - Git tree state: captured
-- Evidence fingerprint: 1d6fd56374cd38563d15a2ab01478b52564518bc7a7111264d900cf774e0aeee
+- Evidence fingerprint: 4c8cdfa3827acf31199c0260e67f2ee3ef89c339c25f9350b44eb058a352c245
 
 ## Unverified / unknown
 

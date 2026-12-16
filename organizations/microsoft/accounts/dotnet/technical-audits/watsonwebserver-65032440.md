@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T16:07:15+00:00
+- Generated: 2026-12-16T08:03:26+00:00
 
 ## Project purpose
 
@@ -58,11 +58,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 ## Evidence and provenance
 
 - README: https://github.com/dotnet/WatsonWebserver/blob/main/README.md
-- README SHA: ae059cbc25aec97582dbdeb80e2bb721392e2049
+- README SHA: 0a69d99cc3aa4e39bee93c345d4c9ee7f1dc63cc
 - Manifests: src/Test.Docker/Dockerfile
 - Sampled source files: src/Test.Aot/AotCreateUserRequest.cs, src/Test.Aot/AotJsonContext.cs, src/Test.Aot/AotTlsChainCheck.cs, src/Test.Aot/AotUnregistered.cs
 - Git tree state: captured
-- Evidence fingerprint: a9053d8b0c80da88f59122285ac714c523fe7199b252d554993874efcf7d8aa4
+- Evidence fingerprint: c276601a2af5575b905e97bcbf801f397ec094cd4604cef28ceeebd5ec5481d7
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T10:59:48+00:00
+- Captured: 2026-12-16T05:44:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 248
+- Stars at capture: 251
 - Forks at capture: 23
-- Last updated: 2026-12-06T06:01:56Z
-- Last pushed: 2026-12-04T01:43:39Z
+- Last updated: 2026-12-10T10:37:52Z
+- Last pushed: 2026-12-08T20:57:54Z
 - Topics: game-development, gamedev, gameinput, gdextension, gdk, gdscript, godot, godot-4, godot-addon, godot-cpp, godot-csharp, godot-engine, godot-plugin, godot4, microsoft-gdk, multiplayer, playfab, xbox, xbox-godot, xbox-live
 
 ## Required manual review

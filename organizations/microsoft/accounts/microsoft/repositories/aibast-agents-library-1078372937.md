@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:42:18+00:00
+- Captured: 2026-12-16T06:25:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,19 +71,18 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HTML | 58,813,626 |
-| Python | 7,520,523 |
-| JavaScript | 1,197,177 |
-| CSS | 437,542 |
-| Shell | 222,951 |
-| PowerShell | 138,329 |
-| Batchfile | 12,757 |
+| HTML | 58,671,342 |
+| Python | 7,155,500 |
+| CSS | 437,694 |
+| JavaScript | 419,755 |
+| Shell | 196,403 |
+| PowerShell | 135,816 |
+| Batchfile | 794 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- beta/package.json (capture: captured) — dependency clues: @electron/notarize, @ffprobe-installer/ffprobe, @github/copilot-sdk, electron, electron-builder, fflate, ffmpeg-static
 - browser-audit/package.json (capture: captured) — dependency clues: playwright
 - rapp_ai/requirements.txt (capture: captured) — dependency clues: azure-core, azure-functions, azure-identity, azure-storage-blob, azure-storage-file-share, certifi, httpx, openai, pydantic, python-dateutil, requests, rfc8785, urllib3
 - rapp_brainstem/requirements.txt (capture: captured) — dependency clues: flask, flask-cors, python-dotenv, pyzipper, requests
@@ -101,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 11
 - Last updated: 2026-11-21T22:40:28Z
-- Last pushed: 2026-12-06T05:26:23Z
+- Last pushed: 2026-12-13T05:30:16Z
 - Topics: Not supplied
 
 ## Required manual review

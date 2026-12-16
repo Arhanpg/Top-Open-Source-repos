@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T13:11:55+00:00
+- Generated: 2026-12-16T08:08:58+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: extensibility-quick-start/product-quantity-restriction-function/package.json
 - Sampled source files: extensibility-quick-start/product-quantity-restriction-storefront-customization/custom/quantity-validation/components/custom-add-to-cart/custom-add-to-cart.component.ts, extensibility-quick-start/product-quantity-restriction-storefront-customization/custom/quantity-validation/components/custom-added-to-cart-dialog/custom-added-to-cart-dialog.component.ts, extensibility-quick-start/product-quantity-restriction-storefront-customization/custom/quantity-validation/components/custom-cart-details/custom-cart-details.component.ts, extensibility-quick-start/product-quantity-restriction-storefront-customization/custom/quantity-validation/components/custom-cart-item-list-row/custom-cart-item-list-row.component.ts
 - Git tree state: captured
-- Evidence fingerprint: 0c9db41a5b86a9b4fe3aae71fd75fd852653b5e8604a4d05eb2ee6b32363d912
+- Evidence fingerprint: e09134c06f5d2aa4e2889b7cadb06bc52337e067df57aa629ac2118e8215b420
 
 ## Unverified / unknown
 

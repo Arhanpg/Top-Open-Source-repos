@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:41:48+00:00
+- Captured: 2026-12-16T06:24:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 4
+- Stars at capture: 5
 - Forks at capture: 3
-- Last updated: 2026-11-18T18:31:58Z
-- Last pushed: 2026-12-02T20:43:31Z
+- Last updated: 2026-12-09T16:17:39Z
+- Last pushed: 2026-12-11T20:32:40Z
 - Topics: agent-evaluation, ai-agents, copilot-studio, dataverse, declarative-agents, microsoft-copilot, power-platform
 
 ## Required manual review

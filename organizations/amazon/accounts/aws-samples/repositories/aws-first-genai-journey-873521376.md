@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T15:20:02+00:00
+- Captured: 2026-12-16T07:31:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 378
-- Forks at capture: 55
-- Last updated: 2026-11-19T04:20:04Z
-- Last pushed: 2026-11-12T07:38:15Z
+- Stars at capture: 377
+- Forks at capture: 54
+- Last updated: 2026-12-03T08:19:10Z
+- Last pushed: 2026-12-10T11:37:48Z
 - Topics: amazon-bedrock, amazon-bedrock-knowledge-bases, aws, genai, genai-journey, genai-usecase
 
 ## Required manual review

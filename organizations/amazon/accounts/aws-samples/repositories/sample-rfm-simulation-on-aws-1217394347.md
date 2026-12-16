@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:22:49+00:00
+- Captured: 2026-12-16T06:05:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -101,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 8
 - Forks at capture: 5
 - Last updated: 2026-11-12T10:28:37Z
-- Last pushed: 2026-12-03T09:40:06Z
+- Last pushed: 2026-12-10T09:23:25Z
 - Topics: amazon-ec2, aws-cdk, embodied-ai, gr00t, isaac-lab, lerobot, libero, mujoco, physical-ai, robocasa, robot-foundation-model, robotics, simulation, vision-language-action, vla, world-model
 
 ## Required manual review

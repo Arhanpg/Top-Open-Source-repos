@@ -6,7 +6,7 @@
 - Repository: [microsoft/vscode-test](https://github.com/microsoft/vscode-test)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-test/blob/main/README.md)
-- README blob SHA: 22c9b295e97208cf09b7202e2d826b42c3b813ac
+- README blob SHA: ccff298584a6b0d2aa24d3da9732a559d5b5b527
 - README bytes captured: 4383
 - README truncated at capture limit: False
 - Repository ID: 175678244
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:29:51+00:00
+- Captured: 2026-12-16T04:32:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,7 +51,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 72,452 |
+| TypeScript | 74,059 |
 | Shell | 252 |
 | JavaScript | 169 |
 
@@ -73,9 +73,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 320
-- Forks at capture: 77
+- Forks at capture: 76
 - Last updated: 2026-11-19T21:19:00Z
-- Last pushed: 2026-12-05T20:21:25Z
+- Last pushed: 2026-12-07T01:59:16Z
 - Topics: Not supplied
 
 ## Required manual review

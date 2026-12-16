@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-08T07:48:07+00:00'
-evidence_fingerprint: 8e461010e935000180344c802f3e967e1dea576ee11320b860c4921afbfff203
+generated_at: '2026-12-16T07:56:51+00:00'
+evidence_fingerprint: f5a4c58e108830e331f950dfa4c2ceb59640070fb2b8715e414ad62da7e5a6cd
 repository_metadata:
   company: Siemens
   account: Siemens
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-03T20:08:27Z'
+  pushed_at: '2026-12-11T12:53:42Z'
   stars: 16
   readme_url: https://github.com/siemens/gencmpclient/blob/master/README.md
   readme_path: README.md
-  readme_sha: 6dc3e40e4ba2d79b7495c10fce5998d395f9403c
+  readme_sha: e1768685defca308d0170f48b6ae8c85f7eac3c0
   manifest_paths:
   - CMakeLists.txt
   source_files_inspected:
@@ -28,7 +28,7 @@ repository_metadata:
   - include/credential_loading.h
   repository_tree:
     status: captured
-    sha: 5821f449658347d4565be341b0499f9351aabf00
+    sha: 30ac9ca0071fceb1378d9748d88ab727f7003558
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -36,8 +36,8 @@ analysis:
     client library with
   why_used: generic CMP [RFC 9810, RFC 9483] client library and CLI, based on OpenSSL
   core_features:
-  - name: OpenSSL 3.0 sufficiently covers the CMPv2 features defined in
-    description: OpenSSL 3.0 sufficiently covers the CMPv2 features defined in
+  - name: OpenSSL 3.0 sufficiently covered the CMPv2 features defined in
+    description: OpenSSL 3.0 sufficiently covered the CMPv2 features defined in
     evidence:
     - README.md#CMP features and OpenSSL versions
   - name: In OpenSSL 3.2, "Get CA Certificates" and "Get Root CA Certificate Update"
@@ -91,22 +91,22 @@ evidence_sources:
 - type: README
   url: https://github.com/siemens/gencmpclient/blob/master/README.md
   path: README.md
-  blob_sha: 6dc3e40e4ba2d79b7495c10fce5998d395f9403c
+  blob_sha: e1768685defca308d0170f48b6ae8c85f7eac3c0
   retrieved: true
 - type: manifest
   path: CMakeLists.txt
-  blob_sha: 600c93ea01be6b83b4f1d5106bb04bf029403f26
+  blob_sha: 37ebd01a4a6a9f145297d9fdb98ee8b58c37468a
   retrieved: true
 - type: GitHub Languages API
   values:
     C: 295261
-    Makefile: 64757
+    Makefile: 65908
     Perl: 57236
     CMake: 32593
     Shell: 19619
 - type: Git tree
   status: captured
-  sha: 5821f449658347d4565be341b0499f9351aabf00
+  sha: 30ac9ca0071fceb1378d9748d88ab727f7003558
   truncated: false
 - type: source_file
   path: src/credential_loading.c

@@ -6,8 +6,8 @@
 - Repository: [google/google-tlog-witness](https://github.com/google/google-tlog-witness)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/google-tlog-witness/blob/main/README.md)
-- README blob SHA: 2a200694146324e27d20cbc2da0f14f291c011fc
-- README bytes captured: 13079
+- README blob SHA: 757c3b5300dbaad77d9a85923b3dc898abf6f2b2
+- README bytes captured: 14025
 - README truncated at capture limit: False
 - Repository ID: 1301602091
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T10:38:02+00:00
+- Captured: 2026-12-16T06:22:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,6 +36,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - For witness operators
 - Witness file format
 - Comments start with '#'; blank lines are ignored.
+- mTLS client authentication
 - For tlog-policy consumers
 - Witness list
 - Policy rollout
@@ -56,9 +57,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 115,805 |
-| Starlark | 30,333 |
-| HTML | 5,593 |
+| Go | 118,325 |
+| Starlark | 31,120 |
+| HTML | 6,780 |
 | CSS | 2,324 |
 
 ## Build and dependency manifest paths
@@ -77,9 +78,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1
-- Forks at capture: 6
+- Forks at capture: 8
 - Last updated: 2026-11-11T18:12:23Z
-- Last pushed: 2026-11-25T13:37:29Z
+- Last pushed: 2026-12-10T17:21:12Z
 - Topics: Not supplied
 
 ## Required manual review

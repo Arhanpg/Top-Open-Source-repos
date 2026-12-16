@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/scientific-computing-examples](https://github.com/GoogleCloudPlatform/scientific-computing-examples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/scientific-computing-examples/blob/main/README.md)
-- README blob SHA: fcd31b86d3215f5f371efe706ccef413957c343a
-- README bytes captured: 7813
+- README blob SHA: f8f09d6cadde7182a8c483ccfe03fe351c6c7880
+- README bytes captured: 7953
 - README truncated at capture limit: False
 - Repository ID: 516052200
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:24:14+00:00
+- Captured: 2026-12-16T04:43:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,9 +54,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Jupyter Notebook | 2,121,893 |
 | Python | 606,743 |
-| HCL | 235,603 |
+| HCL | 269,645 |
 | JavaScript | 203,896 |
-| Shell | 169,382 |
+| Shell | 195,891 |
 | HTML | 35,055 |
 | CSS | 29,443 |
 | Makefile | 4,127 |
@@ -86,9 +86,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 29
-- Forks at capture: 18
+- Forks at capture: 17
 - Last updated: 2026-11-01T11:39:00Z
-- Last pushed: 2026-12-01T21:13:02Z
+- Last pushed: 2026-12-07T15:17:33Z
 - Topics: Not supplied
 
 ## Required manual review

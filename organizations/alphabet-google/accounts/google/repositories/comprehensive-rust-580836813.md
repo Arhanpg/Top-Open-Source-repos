@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:59:10+00:00
+- Captured: 2026-12-16T05:23:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 33640
-- Forks at capture: 2115
-- Last updated: 2026-12-06T08:02:02Z
-- Last pushed: 2026-12-03T11:01:52Z
+- Stars at capture: 33718
+- Forks at capture: 2125
+- Last updated: 2026-12-13T14:24:44Z
+- Last pushed: 2026-12-08T16:02:38Z
 - Topics: android, classroom, course, google, guide, rust, training, training-materials
 
 ## Required manual review

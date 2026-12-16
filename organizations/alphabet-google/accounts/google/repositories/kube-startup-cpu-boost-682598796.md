@@ -6,7 +6,7 @@
 - Repository: [google/kube-startup-cpu-boost](https://github.com/google/kube-startup-cpu-boost)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/kube-startup-cpu-boost/blob/main/README.md)
-- README blob SHA: dcc72f183a55a895e18633b1cc8d8194645a205a
+- README blob SHA: 0118dd709b4650ec8c931459f69dcd0ab2022d9e
 - README bytes captured: 17867
 - README truncated at capture limit: False
 - Repository ID: 682598796
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:44:34+00:00
+- Captured: 2026-12-16T06:58:57+00:00
 
 ### Short excerpt (up to 300 words)
 
-> The primary use cases kubectl apply -f https://github.com/google/kube-startup-cpu-boost/releases/download/v0.21.7/manifests.yaml **Requires Kubernetes 1.33 or
+> The primary use cases kubectl apply -f https://github.com/google/kube-startup-cpu-boost/releases/download/v0.21.8/manifests.yaml **Requires Kubernetes 1.33 or
 
 ### README headings
 
@@ -71,7 +71,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Getting started and usage: Install with manifests file
 
-> kubectl apply -f https://github.com/google/kube-startup-cpu-boost/releases/download/v0.21.7/manifests.yaml
+> kubectl apply -f https://github.com/google/kube-startup-cpu-boost/releases/download/v0.21.8/manifests.yaml
 
 ### Technology and requirements: Prerequisites
 
@@ -114,7 +114,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 675
 - Forks at capture: 46
 - Last updated: 2026-12-05T00:54:31Z
-- Last pushed: 2026-12-04T13:24:38Z
+- Last pushed: 2026-12-11T15:31:34Z
 - Topics: cpu-boost, kubernetes, kubernetes-operator
 
 ## Required manual review

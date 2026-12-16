@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:06:13+00:00
+- Captured: 2026-12-16T07:17:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,8 +55,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 1,200,456 |
-| PowerShell | 45,907 |
+| C# | 1,204,549 |
+| PowerShell | 58,585 |
 | Batchfile | 817 |
 
 ## Build and dependency manifest paths
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 615
+- Stars at capture: 614
 - Forks at capture: 302
-- Last updated: 2026-11-21T19:34:24Z
-- Last pushed: 2026-12-05T00:59:32Z
+- Last updated: 2026-12-12T06:19:27Z
+- Last pushed: 2026-12-09T01:04:26Z
 - Topics: application-insights, azure, distributed-tracing, logging, monitoring, observability, sdk, telemetry
 
 ## Required manual review

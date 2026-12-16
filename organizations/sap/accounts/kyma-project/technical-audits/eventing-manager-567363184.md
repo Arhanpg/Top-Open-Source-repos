@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T06:53:53+00:00
+- Generated: 2026-12-16T08:00:19+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile, hack/ci/Makefile, hack/e2e/sink/Dockerfile, hack/e2e/sink/go.mod
 - Sampled source files: cmd/main.go, hack/e2e/sink/cmd/main.go, cmd/main_test.go, pkg/backend/cleaner/eventmesh.go
 - Git tree state: captured
-- Evidence fingerprint: 529bc88dd710b3f230d71810f24feeb3954ffbdf84cd1ef478c565a5c783e82d
+- Evidence fingerprint: def277707cb4fe4a1f89afead61ef49c45b5ff0045c37b627f33da86e51f456c
 
 ## Unverified / unknown
 

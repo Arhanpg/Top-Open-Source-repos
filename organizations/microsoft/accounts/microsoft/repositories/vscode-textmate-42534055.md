@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:31:51+00:00
+- Captured: 2026-12-16T04:37:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -107,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 699
-- Forks at capture: 138
-- Last updated: 2026-12-06T01:32:34Z
-- Last pushed: 2026-12-05T22:31:57Z
+- Stars at capture: 704
+- Forks at capture: 140
+- Last updated: 2026-12-11T12:12:35Z
+- Last pushed: 2026-12-12T23:21:48Z
 - Topics: grammar, grammar-files, textmate, vscode
 
 ## Required manual review

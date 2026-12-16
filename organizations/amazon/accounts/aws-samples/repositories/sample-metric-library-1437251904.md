@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-metric-library](https://github.com/aws-samples/sample-metric-library)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-metric-library/blob/main/README.md)
-- README blob SHA: 83a2fd12fa5d9a369d02f727c4d5fec978c48f9d
-- README bytes captured: 167064
+- README blob SHA: 5965b7422032afe1585e04f9533563c0ff053e6f
+- README bytes captured: 167705
 - README truncated at capture limit: False
 - Repository ID: 1437251904
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:31:15+00:00
+- Captured: 2026-12-16T05:19:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-11T17:23:43Z
-- Last pushed: 2026-12-04T20:34:14Z
+- Last pushed: 2026-12-10T17:33:52Z
 - Topics: Not supplied
 
 ## Required manual review

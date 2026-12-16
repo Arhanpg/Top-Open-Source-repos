@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-12T02:27:21+00:00
+- Captured: 2026-12-16T07:13:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,9 +89,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 370
-- Forks at capture: 138
+- Forks at capture: 139
 - Last updated: 2026-11-12T05:00:16Z
-- Last pushed: 2026-12-06T02:48:32Z
+- Last pushed: 2026-12-09T22:28:15Z
 - Topics: amazon-neptune, aws-neptune, graph-model, gremlin, rdf-graph
 
 ## Required manual review

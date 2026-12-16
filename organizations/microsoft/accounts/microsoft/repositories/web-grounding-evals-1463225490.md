@@ -6,8 +6,8 @@
 - Repository: [microsoft/web-grounding-evals](https://github.com/microsoft/web-grounding-evals)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/web-grounding-evals/blob/main/README.md)
-- README blob SHA: 1887095ca0b1181f981e7f63ca23eb78ef44dafb
-- README bytes captured: 25708
+- README blob SHA: 3c7d587775a69eb471ac85ec341e5016fece70bb
+- README bytes captured: 26269
 - README truncated at capture limit: False
 - Repository ID: 1463225490
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T09:15:37+00:00
+- Captured: 2026-12-16T05:05:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,29 +35,30 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contents
 - 1. Overview
 - 2. Dataset composition
-- 3. Quick start
-- 4. Step-by-step setup and evaluation
-- 4.1. Install and check your tools
-- 4.2. Get the repository
-- 4.3. Install dependencies and run the offline tests
-- 4.4. Run, replay and view the offline examples
-- 4.5. Confirm authorization and data handling
-- 4.6. Configure your search providers
-- 4.7. Configure the EF judge
+- 3. Weekly Benchmark Results
+- 4. Quick start
+- 5. Step-by-step setup and evaluation
+- 5.1. Install and check your tools
+- 5.2. Get the repository
+- 5.3. Install dependencies and run the offline tests
+- 5.4. Run, replay and view the offline examples
+- 5.5. Confirm authorization and data handling
+- 5.6. Configure your search providers
+- 5.7. Configure the EF judge
 - Reference judge
 - Other judges
 - Enter your judge key
-- 4.8. Run a small authorized live pilot
-- 4.9. Run the full authorized evaluation
+- 5.8. Run a small authorized live pilot
+- 5.9. Run the full authorized evaluation
 - Budgets
 - Pacing, timing and market windows
 - Failures and partial runs
-- 4.10. Check completion and view results
-- 5. Understand the scores
+- 5.10. Check completion and view results
+- 6. Understand the scores
 - Evidence Freshness
 - Fresh Content Discovery
-- 6. Repository guide
-- 7. Contributing and license
+- 7. Repository guide
+- 8. Contributing and license
 - Telemetry and data collection
 - Trademarks
 
@@ -69,11 +70,11 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > Grounding is supposed to
 
-### Getting started and usage: 3. Quick start
+### Getting started and usage: 4. Quick start
 
 > Install Node.js **22, 24
 
-### Technology and requirements: 4.3. Install dependencies and run the offline tests
+### Technology and requirements: 5.3. Install dependencies and run the offline tests
 
 > Skip this step if
 
@@ -83,13 +84,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 2,080,058 |
+| JavaScript | 3,881,031 |
+| Shell | 429 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured)
+- package.json (capture: captured) — dependency clues: acorn, acorn-walk, esbuild, zod
 - benchmark/package.json (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -102,9 +104,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 5
-- Forks at capture: 1
+- Forks at capture: 2
 - Last updated: 2026-11-23T08:40:15Z
-- Last pushed: 2026-11-18T22:13:52Z
+- Last pushed: 2026-12-11T02:18:16Z
 - Topics: benchmark, freshness, information-retrieval, searching
 
 ## Required manual review

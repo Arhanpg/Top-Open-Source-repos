@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-12T02:35:45+00:00
+- Captured: 2026-12-16T07:42:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,343,341 |
+| Python | 1,356,720 |
 | HCL | 332,190 |
 | Shell | 24,895 |
 
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1172
-- Forks at capture: 305
-- Last updated: 2026-12-03T20:36:55Z
-- Last pushed: 2026-12-04T20:19:52Z
+- Stars at capture: 1175
+- Forks at capture: 304
+- Last updated: 2026-12-12T01:37:17Z
+- Last pushed: 2026-12-10T21:08:18Z
 - Topics: aws, aws-cloudformation, aws-control-tower, aws-security, aws-security-automation
 
 ## Required manual review

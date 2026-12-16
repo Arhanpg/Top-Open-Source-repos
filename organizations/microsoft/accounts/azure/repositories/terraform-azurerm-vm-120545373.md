@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-vm](https://github.com/Azure/terraform-azurerm-vm)
 - Default branch: master
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-vm/blob/master/README.md)
-- README blob SHA: ac5acb156844e918875a7d4b95c36ab222637c67
-- README bytes captured: 7851
+- README blob SHA: f5f87f0905b5986221c19a5d56c0fd56de72c537
+- README bytes captured: 160
 - README truncated at capture limit: False
 - Repository ID: 120545373
 - Evidence state: evidence captured; manual review pending
@@ -23,30 +23,23 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T17:46:39+00:00
+- Captured: 2026-12-16T06:07:26+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Ruby **(~> 2.3)** Bundler
+> This module has been archived, please head over to Azure Verified Modules for our supported modules.
 
 ### README headings
 
-- terraform-azurerm-vm #
-- Configurations
-- Native (Mac/Linux)
-- Prerequisites
-- Quick Run
-- Docker
-- Prerequisites
-- Custom Image
+- [Archived] terraform-azurerm-vm #
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Technology and requirements: Prerequisites
+### Introduction: [Archived] terraform-azurerm-vm
 
-> Ruby **(~> 2.3)** Bundler
+> This module has been archived, please head over to Azure Verified Modules for our supported modules.
 
 ## GitHub language statistics
 
@@ -70,14 +63,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 66
 - Forks at capture: 135
-- Last updated: 2026-11-20T08:56:45Z
-- Last pushed: 2022-11-28T19:35:37Z
+- Last updated: 2026-12-08T17:41:12Z
+- Last pushed: 2026-12-08T17:37:42Z
 - Topics: Not supplied
 
 ## Required manual review

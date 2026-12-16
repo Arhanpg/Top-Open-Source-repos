@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:18:34+00:00
+- Captured: 2026-12-16T05:39:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 472
 - Forks at capture: 180
 - Last updated: 2026-12-02T12:31:08Z
-- Last pushed: 2026-12-04T17:44:17Z
+- Last pushed: 2026-12-08T21:24:21Z
 - Topics: brick-schema, buildingsmart, digitalbuildings, ontology, rdf
 
 ## Required manual review

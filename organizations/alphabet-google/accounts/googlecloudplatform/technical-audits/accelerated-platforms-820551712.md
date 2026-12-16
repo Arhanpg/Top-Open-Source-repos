@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T15:54:44+00:00
+- Generated: 2026-12-16T07:57:16+00:00
 
 ## Project purpose
 
@@ -22,9 +22,9 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: HCL, Shell, Python, Go, Dockerfile, JavaScript, Go Template, HTML, CSS, Smarty
+- Languages: HCL, Python, Shell, Go, Dockerfile, JavaScript, Go Template, HTML, CSS, Smarty
 - Frameworks/libraries: Unknown / not established
-- Dependency names: black, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, fsspec, gcsfs, github.com/KyleBanks/depth, github.com/bytedance/sonic, github.com/bytedance/sonic/loader, github.com/cloudwego/base64x, github.com/davecgh/go-spew, github.com/felixge/httpsnoop, github.com/gabriel-vasile/mimetype, github.com/gin-contrib/sse, github.com/gin-gonic/gin, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/spec, github.com/go-openapi/swag, github.com/go-playground/locales, github.com/go-playground/universal-translator, github.com/go-playground/validator/v10, github.com/goccy/go-json, github.com/google/s2a-go, github.com/google/uuid, github.com/googleapis/enterprise-certificate-proxy, github.com/googleapis/gax-go/v2, github.com/gorilla/websocket, github.com/joho/godotenv, github.com/josharian/intern, github.com/json-iterator/go, github.com/klauspost/cpuid/v2, github.com/leodido/go-urn, github.com/mailru/easyjson, github.com/mattn/go-isatty, github.com/modern-go/concurrent, github.com/modern-go/reflect2, github.com/pelletier/go-toml/v2, github.com/pmezard/go-difflib, github.com/stretchr/testify, github.com/swaggo/files, github.com/swaggo/gin-swagger, github.com/swaggo/swag, github.com/twitchyliquid64/golang-asm, github.com/ugorji/go/codec, go.opentelemetry.io/auto/sdk, go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp, go.opentelemetry.io/otel, go.opentelemetry.io/otel/metric, go.opentelemetry.io/otel/trace, golang.org/x/arch, golang.org/x/crypto, golang.org/x/net, golang.org/x/oauth2, golang.org/x/sys, golang.org/x/text, golang.org/x/tools, google-cloud-storage, google.golang.org/api, google.golang.org/genproto/googleapis/rpc, google.golang.org/grpc, google.golang.org/protobuf, gopkg.in/yaml.v3, isort, jsonpickle, pandas, preshed, prettier, pyyaml, ray, spacy, thejsonlogger
+- Dependency names: black, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, fsspec, gcsfs, github.com/KyleBanks/depth, github.com/bytedance/sonic, github.com/bytedance/sonic/loader, github.com/cloudwego/base64x, github.com/davecgh/go-spew, github.com/felixge/httpsnoop, github.com/gabriel-vasile/mimetype, github.com/gin-contrib/sse, github.com/gin-gonic/gin, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/spec, github.com/go-openapi/swag, github.com/go-playground/locales, github.com/go-playground/universal-translator, github.com/go-playground/validator/v10, github.com/goccy/go-json, github.com/google/s2a-go, github.com/google/uuid, github.com/googleapis/enterprise-certificate-proxy, github.com/googleapis/gax-go/v2, github.com/gorilla/websocket, github.com/joho/godotenv, github.com/josharian/intern, github.com/json-iterator/go, github.com/klauspost/cpuid/v2, github.com/leodido/go-urn, github.com/mailru/easyjson, github.com/mattn/go-isatty, github.com/modern-go/concurrent, github.com/modern-go/reflect2, github.com/pelletier/go-toml/v2, github.com/pmezard/go-difflib, github.com/stretchr/testify, github.com/swaggo/files, github.com/swaggo/gin-swagger, github.com/swaggo/swag, github.com/twitchyliquid64/golang-asm, github.com/ugorji/go/codec, go.opentelemetry.io/auto/sdk, go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp, go.opentelemetry.io/otel, go.opentelemetry.io/otel/metric, go.opentelemetry.io/otel/trace, golang.org/x/arch, golang.org/x/crypto, golang.org/x/net, golang.org/x/oauth2, golang.org/x/sys, golang.org/x/text, golang.org/x/tools, google-cloud-storage, google.golang.org/api, google.golang.org/genproto/googleapis/rpc, google.golang.org/grpc, google.golang.org/protobuf, gopkg.in/yaml.v3, isort, jsonpickle, pandas, preshed, prettier, pyarrow, pyyaml, ray, spacy, thejsonlogger
 - Build/package tools: Docker build configuration, Go module manifest, npm-compatible manifest, pip requirements file
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: requirements.txt, .devcontainer/Dockerfile, .devcontainer/dependencies/package.json, .devcontainer/dependencies/requirements.txt, projects/workflow-api/Dockerfile, projects/workflow-api/go.mod
 - Sampled source files: container-images/cpu/async-load-generator/src/app.py, container-images/cpu/async-pubsub-subscriber/src/app.py, container-images/cpu/offline-batch-dataset-downloader/src/app.py, container-images/cpu/offline-batch-worker/src/app.py
 - Git tree state: captured
-- Evidence fingerprint: 430e318baeaf106f15a162d54e084fdffefb959bb78b7e7315fd5134b06e41f3
+- Evidence fingerprint: 78fd8c3058017d683dd348928f55b5c6b2c320dcf9ebab6c14f641f24607aeb8
 
 ## Unverified / unknown
 

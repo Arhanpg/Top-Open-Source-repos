@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:05:47+00:00
+- Captured: 2026-12-16T05:48:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,7 +52,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | C | 1,473,437 |
 | C++ | 404,866 |
-| PowerShell | 218,916 |
+| PowerShell | 220,196 |
 | Roff | 45,363 |
 
 ## Build and dependency manifest paths
@@ -72,8 +72,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 499
 - Forks at capture: 67
-- Last updated: 2026-12-04T13:18:09Z
-- Last pushed: 2026-12-05T04:22:00Z
+- Last updated: 2026-12-08T18:51:16Z
+- Last pushed: 2026-12-12T12:57:46Z
 - Topics: networking, windows, xdp
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:27:01+00:00
+- Captured: 2026-12-16T05:59:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,8 +75,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 28,037,174 |
-| C# | 19,106,865 |
+| Python | 29,450,174 |
+| C# | 19,278,131 |
 | TypeScript | 833,226 |
 | PowerShell | 60,935 |
 | HTML | 60,419 |
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | CSS | 29,621 |
 | JavaScript | 23,559 |
 | Bicep | 15,029 |
-| Dockerfile | 13,101 |
+| Dockerfile | 11,768 |
 
 ## Build and dependency manifest paths
 
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - python/pyproject.toml (capture: captured) — dependency clues: agent-framework-core
 - dotnet/eng/verify-samples/verify-samples.csproj (capture: captured)
+- dotnet/samples/_FileBasedSamples/FileBasedSamples.csproj (capture: captured)
 - dotnet/src/Aspire.Hosting.AgentFramework.DevUI/Aspire.Hosting.AgentFramework.DevUI.csproj (capture: captured)
 - dotnet/src/Microsoft.Agents.AI.A2A/Microsoft.Agents.AI.A2A.csproj (capture: captured)
 - dotnet/src/Microsoft.Agents.AI.Abstractions/Microsoft.Agents.AI.Abstractions.csproj (capture: captured)
-- dotnet/src/Microsoft.Agents.AI.AgentHooks/Microsoft.Agents.AI.AgentHooks.csproj (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 178
-- Forks at capture: 884
-- Last updated: 2026-12-06T08:18:17Z
-- Last pushed: 2026-12-06T08:49:33Z
+- Stars at capture: 322
+- Forks at capture: 2688
+- Last updated: 2026-12-13T13:32:32Z
+- Last pushed: 2026-12-13T08:35:33Z
 - Topics: agent-framework, agentic-ai, agents, ai, dotnet, multi-agent, orchestration, python, sdk, workflows
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T16:08:11+00:00
+- Generated: 2026-12-16T08:12:19+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/cap-js/event-broker/blob/main/README.md
-- README SHA: 6b201436b3cb63a4f0c522d0cf0a39d8a089b78e
+- README SHA: 16de1a9534c82ce20ebc7b87be20e38cdc89da1c
 - Manifests: package.json, test/event-broker-ias-multitenant/package.json, test/event-broker-ias-single-tenant/package.json, test/event-broker-x509-multitenant/package.json
 - Sampled source files: cds-plugin.js, jest.config.js
 - Git tree state: captured
-- Evidence fingerprint: c04b20e249a8c798f2951b116853e1857290bcc56d926ec71d66c79e7985903e
+- Evidence fingerprint: 52a37a4f6012a096927e4a901e8a777d551b5b65e8f438090af37a279da1a666
 
 ## Unverified / unknown
 

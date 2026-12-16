@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T22:05:56+00:00
+- Captured: 2026-12-16T03:53:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,14 +60,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 112,797 |
+| Go | 113,403 |
 | Python | 108,851 |
 | HTML | 39,126 |
 | C# | 31,629 |
 | Shell | 25,614 |
-| Dockerfile | 17,918 |
+| Dockerfile | 18,019 |
 | CSS | 17,857 |
-| JavaScript | 15,921 |
+| JavaScript | 15,886 |
 | Java | 11,755 |
 | HCL | 8,470 |
 
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - src/adservice/Dockerfile (capture: captured)
 - src/cartservice/cartservice.sln (capture: captured)
 - src/checkoutservice/Dockerfile (capture: captured)
-- src/checkoutservice/go.mod (capture: captured) — dependency clues: cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, cloud.google.com/go/profiler, github.com/cenkalti/backoff/v5, github.com/cespare/xxhash/v2, github.com/felixge/httpsnoop, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/google/pprof, github.com/google/s2a-go, github.com/google/uuid, github.com/googleapis/enterprise-certificate-proxy, github.com/googleapis/gax-go/v2, github.com/grpc-ecosystem/grpc-gateway/v2, github.com/pkg/errors, github.com/sirupsen/logrus, go.opentelemetry.io/auto/sdk, go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+- src/checkoutservice/go.mod (capture: captured) — dependency clues: cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, cloud.google.com/go/profiler, github.com/cenkalti/backoff/v7, github.com/cespare/xxhash/v2, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/google/pprof, github.com/google/s2a-go, github.com/google/uuid, github.com/googleapis/enterprise-certificate-proxy, github.com/googleapis/gax-go/v2, github.com/grpc-ecosystem/grpc-gateway/v2, github.com/pkg/errors, github.com/sirupsen/logrus, go.opentelemetry.io/auto/sdk, go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc, go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -91,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 21207
-- Forks at capture: 10713
-- Last updated: 2026-11-23T16:51:44Z
-- Last pushed: 2026-11-17T20:26:42Z
+- Stars at capture: 21263
+- Forks at capture: 10811
+- Last updated: 2026-12-13T14:08:34Z
+- Last pushed: 2026-12-12T00:38:33Z
 - Topics: gcp, gke, google-cloud, grpc, istio, kubernetes, kustomize, sample-application, samples, skaffold, terraform
 
 ## Required manual review

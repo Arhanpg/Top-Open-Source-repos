@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-machine-learning-university-accelerated-nlp](https://github.com/aws-samples/aws-machine-learning-university-accelerated-nlp)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-machine-learning-university-accelerated-nlp/blob/main/README.md)
-- README blob SHA: b591ada467a7ef3e8222630ad7a822bfa374abbd
-- README bytes captured: 5903
+- README blob SHA: 34998784e99fcae6c23e83b5bc1ff2d0ee113fcf
+- README bytes captured: 2555
 - README truncated at capture limit: False
 - Repository ID: 285701098
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:27:06+00:00
+- Captured: 2026-12-16T07:35:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,7 +32,6 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - Machine Learning University: Accelerated Natural Language Processing Class
-- YouTube
 - Course Overview
 - Interactives/Visuals
 - Contribute
@@ -66,14 +65,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 2435
+- Stars at capture: 2434
 - Forks at capture: 630
-- Last updated: 2026-11-29T04:30:37Z
-- Last pushed: 2024-10-13T00:49:31Z
+- Last updated: 2026-12-07T18:16:37Z
+- Last pushed: 2026-12-07T18:10:50Z
 - Topics: deep-learning, gluon, machine-learning, mxnet, natural-language-processing, python, sklearn
 
 ## Required manual review

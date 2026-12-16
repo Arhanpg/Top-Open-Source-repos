@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-machine-learning-university-accelerated-tab](https://github.com/aws-samples/aws-machine-learning-university-accelerated-tab)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-machine-learning-university-accelerated-tab/blob/main/README.md)
-- README blob SHA: ecfbd9b4ad3b573f883cf961a307bf663772d6cf
-- README bytes captured: 5034
+- README blob SHA: fc97b0349f6996aef63ec9ae93edd8c260b6c258
+- README bytes captured: 2527
 - README truncated at capture limit: False
 - Repository ID: 283869083
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:27:54+00:00
+- Captured: 2026-12-16T07:36:08+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,7 +32,6 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - Machine Learning University: Accelerated Tabular Data Class
-- YouTube
 - Course Overview
 - Interactives/Visuals
 - Contribute
@@ -52,7 +51,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 1,117,052 |
+| Jupyter Notebook | 1,115,392 |
 | Python | 10,891 |
 
 ## Build and dependency manifest paths
@@ -66,14 +65,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1032
+- Stars at capture: 1034
 - Forks at capture: 299
-- Last updated: 2026-11-28T18:17:09Z
-- Last pushed: 2024-10-12T23:50:30Z
+- Last updated: 2026-12-12T08:33:14Z
+- Last pushed: 2026-12-07T18:10:52Z
 - Topics: deep-learning, gluon, machine-learning, mxnet, python, sklearn, tabular-data
 
 ## Required manual review

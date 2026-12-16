@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T19:58:58+00:00
+- Captured: 2026-12-16T04:42:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | C | 823,837 |
 | Makefile | 31,861 |
 | Shell | 27,259 |
-| Go | 27,185 |
+| Go | 27,199 |
 | RPC | 6,189 |
 | Dockerfile | 788 |
 
@@ -79,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Makefile (capture: captured)
 - deployments/devel/Dockerfile (capture: captured)
 - deployments/devel/go.mod (capture: captured) — dependency clues: github.com/davecgh/go-spew, github.com/go-logr/logr, github.com/golang/groupcache, github.com/google/go-licenses/v2, github.com/google/licenseclassifier/v2, github.com/inconshreveable/mousetrap, github.com/otiai10/copy, github.com/sergi/go-diff, github.com/spf13/cobra, github.com/spf13/pflag, go.opencensus.io, golang.org/x/mod, golang.org/x/net, golang.org/x/sync, golang.org/x/sys, golang.org/x/text, golang.org/x/tools, k8s.io/klog/v2
-- src/nvcgo/go.mod (capture: captured) — dependency clues: github.com/cilium/ebpf, github.com/google/uuid, github.com/opencontainers/runtime-spec, github.com/sirupsen/logrus, golang.org/x/sys, golang.org/x/xerrors
+- src/nvcgo/go.mod (capture: captured) — dependency clues: github.com/cilium/ebpf, github.com/google/uuid, github.com/opencontainers/runtime-spec, github.com/sirupsen/logrus, golang.org/x/sys
 - src/nvcgo/Makefile (capture: captured)
 - src/nvcgo/vendor/github.com/cilium/ebpf/Makefile (capture: captured)
 
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1140
+- Stars at capture: 1139
 - Forks at capture: 280
-- Last updated: 2026-11-23T10:06:43Z
-- Last pushed: 2026-11-18T23:49:47Z
+- Last updated: 2026-12-10T13:56:32Z
+- Last pushed: 2026-12-12T07:02:39Z
 - Topics: Not supplied
 
 ## Required manual review

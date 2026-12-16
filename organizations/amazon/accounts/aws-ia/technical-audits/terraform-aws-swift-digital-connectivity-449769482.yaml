@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T08:10:26+00:00'
+evidence_fingerprint: 18dd4d5d58d823fa863343cbf788979b3c11a26a5c7af97a69af8623627adc11
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-swift-digital-connectivity
+  repository_id: 449769482
+  url: https://github.com/aws-ia/terraform-aws-swift-digital-connectivity
+  description: The Terraform version of the SWIFT Client Connectivity solution
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-20T16:05:50Z'
+  stars: 2
+  readme_url: https://github.com/aws-ia/terraform-aws-swift-digital-connectivity/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c00ffe684311991ddf5cf1b589d06d76b0968fc4
+  manifest_paths:
+  - test/go.mod
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: edecca107c397f9e59234b28caf54611ab88c8e4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This solution uses a Terraform module to deploy SWIFT Client Connectivity in the Amazon Web Services
+    (AWS) Cloud. It creates a standardized environment for organizations with backend payment applications that
+    need to interface with the SWIFT financial-messaging network.
+  why_used: The Terraform version of the SWIFT Client Connectivity solution
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Go
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-swift-digital-connectivity/blob/main/README.md
+  path: README.md
+  blob_sha: c00ffe684311991ddf5cf1b589d06d76b0968fc4
+  retrieved: true
+- type: manifest
+  path: test/go.mod
+  blob_sha: e9f0abbd8b71e0a71bb626aa919bfdd12a0eb64a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 17991
+    Go: 414
+- type: Git tree
+  status: captured
+  sha: edecca107c397f9e59234b28caf54611ab88c8e4
+  truncated: false

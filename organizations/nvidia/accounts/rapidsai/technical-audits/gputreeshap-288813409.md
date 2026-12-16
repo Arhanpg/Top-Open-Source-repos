@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:29:07+00:00
+- Generated: 2026-12-16T08:08:10+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt
 - Sampled source files: benchmark/benchmark.py, benchmark/format_results.py, build.sh, ci/build_and_test.sh
 - Git tree state: captured
-- Evidence fingerprint: 4153c5fcfa03e9c4f1dfc7bc4a9937d09d1e44f638283d9dc3548f370b79e350
+- Evidence fingerprint: 4c7fbed31cd5e80d16f7a8f9c6f6092ed48d4feb016df9e6ca0cf70403d95bdf
 
 ## Unverified / unknown
 

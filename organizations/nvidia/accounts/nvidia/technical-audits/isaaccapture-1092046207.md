@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:36:24+00:00
+- Generated: 2026-12-16T08:03:59+00:00
 
 ## Project purpose
 
@@ -27,9 +27,9 @@ Shared capture infrastructure for teleoperation and egocentric data.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, C++, CMake, Shell, JavaScript, GLSL, Jinja
 - Frameworks/libraries: Unknown / not established
-- Dependency names: jsonschema, numpy, nvidia-sphinx-theme, pyyaml, sphinx, sphinx-copybutton, sphinx-design, sphinx-multiversion, zarr
+- Dependency names: jsonschema, myst-parser, numpy, nvidia-sphinx-theme, pyyaml, sphinx, sphinx-copybutton, sphinx-design, sphinx-multiversion, zarr
 - Build/package tools: CMake configuration, Python project manifest, pip requirements file
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -55,7 +55,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, pyproject.toml, data_quality_toolkit/pyproject.toml, deps/CMakeLists.txt, docs/Makefile, docs/requirements.txt
 - Sampled source files: deps/cloudxr/webxr_client/gooeyxr/src/icon/index.ts, deps/cloudxr/webxr_client/gooeyxr/src/index.ts, deps/cloudxr/webxr_client/gooeyxr/src/layout/index.ts, deps/cloudxr/webxr_client/gooeyxr/src/render/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 68373d75c154c90fb71c9f4363f0550beaed8cf23f956d575a85dfc35ea1ee55
+- Evidence fingerprint: 1f1dcda14aa835b469df6f1165d598f434fe15f6e2be3b0f5ad84d072829a50b
 
 ## Unverified / unknown
 

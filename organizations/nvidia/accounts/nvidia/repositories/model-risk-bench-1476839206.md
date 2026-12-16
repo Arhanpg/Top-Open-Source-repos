@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/model-risk-bench](https://github.com/NVIDIA/model-risk-bench)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/model-risk-bench/blob/main/README.md)
-- README blob SHA: 4189cb0f2eb6db866e9d6c02c1669c9b1169d868
-- README bytes captured: 3642
+- README blob SHA: de336193bfc4d12f8414f8f3e3be0985f6302838
+- README bytes captured: 3747
 - README truncated at capture limit: False
 - Repository ID: 1476839206
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:52:57+00:00
+- Captured: 2026-12-16T05:03:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,7 +36,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributors
 - Contributing
 - Maintainership
-- Citing Our Work
+- Citing this work
 - Security
 - References
 - License
@@ -72,10 +72,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 22
-- Forks at capture: 2
-- Last updated: 2026-12-05T07:31:55Z
-- Last pushed: 2026-12-02T02:08:49Z
+- Stars at capture: 27
+- Forks at capture: 3
+- Last updated: 2026-12-11T01:14:26Z
+- Last pushed: 2026-12-11T18:52:13Z
 - Topics: Not supplied
 
 ## Required manual review

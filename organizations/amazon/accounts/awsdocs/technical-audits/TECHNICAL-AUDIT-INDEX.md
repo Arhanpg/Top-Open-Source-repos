@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-15T09:49:45+00:00
+Updated: 2026-12-16T08:15:10+00:00
 
 ## Status counts
 
-- evidence_only: 202
+- evidence_only: 209
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -212,5 +212,12 @@ Updated: 2026-12-15T09:49:45+00:00
 | aws-m2-user-guide-446961570 | evidence_only | [aws-m2-user-guide-446961570.md](aws-m2-user-guide-446961570.md) | [aws-m2-user-guide-446961570.yaml](aws-m2-user-guide-446961570.yaml) |
 | aws-management-portal-for-vcenter-user-guide-125088672 | evidence_only | [aws-management-portal-for-vcenter-user-guide-125088672.md](aws-management-portal-for-vcenter-user-guide-125088672.md) | [aws-management-portal-for-vcenter-user-guide-125088672.yaml](aws-management-portal-for-vcenter-user-guide-125088672.yaml) |
 | aws-marketplace-user-guide-for-buyers-165750050 | evidence_only | [aws-marketplace-user-guide-for-buyers-165750050.md](aws-marketplace-user-guide-for-buyers-165750050.md) | [aws-marketplace-user-guide-for-buyers-165750050.yaml](aws-marketplace-user-guide-for-buyers-165750050.yaml) |
+| aws-marketplace-user-guide-for-sellers-123641554 | evidence_only | [aws-marketplace-user-guide-for-sellers-123641554.md](aws-marketplace-user-guide-for-sellers-123641554.md) | [aws-marketplace-user-guide-for-sellers-123641554.yaml](aws-marketplace-user-guide-for-sellers-123641554.yaml) |
+| aws-microservice-extractor-user-guide-438370046 | evidence_only | [aws-microservice-extractor-user-guide-438370046.md](aws-microservice-extractor-user-guide-438370046.md) | [aws-microservice-extractor-user-guide-438370046.yaml](aws-microservice-extractor-user-guide-438370046.yaml) |
+| aws-mobile-developer-guide-105327549 | evidence_only | [aws-mobile-developer-guide-105327549.md](aws-mobile-developer-guide-105327549.md) | [aws-mobile-developer-guide-105327549.yaml](aws-mobile-developer-guide-105327549.yaml) |
+| aws-net-developer-guide-64702171 | evidence_only | [aws-net-developer-guide-64702171.md](aws-net-developer-guide-64702171.md) | [aws-net-developer-guide-64702171.yaml](aws-net-developer-guide-64702171.yaml) |
+| aws-opsworks-user-guide-119575417 | evidence_only | [aws-opsworks-user-guide-119575417.md](aws-opsworks-user-guide-119575417.md) | [aws-opsworks-user-guide-119575417.yaml](aws-opsworks-user-guide-119575417.yaml) |
+| aws-organizations-docs-110872158 | evidence_only | [aws-organizations-docs-110872158.md](aws-organizations-docs-110872158.md) | [aws-organizations-docs-110872158.yaml](aws-organizations-docs-110872158.yaml) |
+| aws-panorama-developer-guide-263419169 | evidence_only | [aws-panorama-developer-guide-263419169.md](aws-panorama-developer-guide-263419169.md) | [aws-panorama-developer-guide-263419169.yaml](aws-panorama-developer-guide-263419169.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

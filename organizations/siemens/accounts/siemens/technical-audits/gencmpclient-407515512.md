@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:48:07+00:00
+- Generated: 2026-12-16T07:56:51+00:00
 
 ## Project purpose
 
@@ -18,7 +18,7 @@ generic CMP [RFC 9810, RFC 9483] client library and CLI, based on OpenSSL
 
 ## Core features
 
-- OpenSSL 3.0 sufficiently covers the CMPv2 features defined in: OpenSSL 3.0 sufficiently covers the CMPv2 features defined in
+- OpenSSL 3.0 sufficiently covered the CMPv2 features defined in: OpenSSL 3.0 sufficiently covered the CMPv2 features defined in
   - Evidence: README.md#CMP features and OpenSSL versions
 - In OpenSSL 3.2, "Get CA Certificates" and "Get Root CA Certificate Update": In OpenSSL 3.2, "Get CA Certificates" and "Get Root CA Certificate Update"
   - Evidence: README.md#CMP features and OpenSSL versions
@@ -62,11 +62,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/siemens/gencmpclient/blob/master/README.md
-- README SHA: 6dc3e40e4ba2d79b7495c10fce5998d395f9403c
+- README SHA: e1768685defca308d0170f48b6ae8c85f7eac3c0
 - Manifests: CMakeLists.txt
 - Sampled source files: src/credential_loading.c, src/genericCMPClient.c, src/genericCMPClient_util.c, include/credential_loading.h
 - Git tree state: captured
-- Evidence fingerprint: 8e461010e935000180344c802f3e967e1dea576ee11320b860c4921afbfff203
+- Evidence fingerprint: f5a4c58e108830e331f950dfa4c2ceb59640070fb2b8715e414ad62da7e5a6cd
 
 ## Unverified / unknown
 

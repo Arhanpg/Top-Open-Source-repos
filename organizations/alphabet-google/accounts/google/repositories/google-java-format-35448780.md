@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:06:58+00:00
+- Captured: 2026-12-16T06:21:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,034,318 |
+| Java | 1,028,640 |
 | Python | 6,061 |
 | Emacs Lisp | 4,234 |
 | Kotlin | 2,479 |
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 6238
+- Stars at capture: 6240
 - Forks at capture: 948
-- Last updated: 2026-12-05T21:57:52Z
-- Last pushed: 2026-12-05T08:37:05Z
+- Last updated: 2026-12-12T18:48:52Z
+- Last pushed: 2026-12-11T15:26:08Z
 - Topics: formatter, java
 
 ## Required manual review

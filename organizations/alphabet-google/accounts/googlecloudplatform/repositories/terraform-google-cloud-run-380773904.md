@@ -6,7 +6,7 @@
 - Repository: [GoogleCloudPlatform/terraform-google-cloud-run](https://github.com/GoogleCloudPlatform/terraform-google-cloud-run)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/terraform-google-cloud-run/blob/main/README.md)
-- README blob SHA: 9f9a45c02d37a41109c09b8251382d5db1062348
+- README blob SHA: a88196912b9a755c1c9762f61cb3e1fb72e0f442
 - README bytes captured: 10344
 - README truncated at capture limit: False
 - Repository ID: 380773904
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:43:45+00:00
+- Captured: 2026-12-16T05:10:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 191,844 |
+| HCL | 192,484 |
 | Go | 52,177 |
 | Makefile | 3,364 |
 | Ruby | 1,202 |
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 211
+- Stars at capture: 212
 - Forks at capture: 167
-- Last updated: 2026-10-27T13:17:02Z
-- Last pushed: 2026-12-04T18:02:26Z
+- Last updated: 2026-12-13T00:13:58Z
+- Last pushed: 2026-12-08T06:19:30Z
 - Topics: cft-terraform, cloudrun, google-cloud-platform, serverless-computing, terraform-modules
 
 ## Required manual review

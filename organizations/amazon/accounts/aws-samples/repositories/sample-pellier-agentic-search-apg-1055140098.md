@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T10:06:15+00:00
+- Captured: 2026-12-16T05:47:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,13 +74,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 6,749,855 |
-| TypeScript | 1,643,310 |
-| Shell | 344,807 |
-| PLpgSQL | 266,987 |
-| CSS | 165,088 |
+| Python | 6,880,567 |
+| TypeScript | 1,858,864 |
+| Shell | 351,637 |
+| PLpgSQL | 267,689 |
+| CSS | 207,036 |
 | JavaScript | 16,503 |
 | HTML | 10,642 |
+| Cedar | 4,149 |
 | jq | 1,480 |
 
 ## Build and dependency manifest paths
@@ -105,7 +106,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 6
 - Last updated: 2026-12-02T17:34:01Z
-- Last pushed: 2026-12-01T08:03:46Z
+- Last pushed: 2026-12-13T13:21:39Z
 - Topics: agentcore, amazon-bedrock, aurora-postgresql, aws-reinvent, cedar, hybrid-search, pgvector, strands-agents
 
 ## Required manual review

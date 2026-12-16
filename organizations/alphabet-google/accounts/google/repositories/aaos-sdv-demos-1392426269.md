@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/aaos-sdv-demos/blob/main/README.md)
 - README blob SHA: 317987f3826add3bed400e7c33e1a5e3265197eb
+- README bytes captured: 1675
+- README truncated at capture limit: False
 - Repository ID: 1392426269
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:25:42+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-16T03:54:40+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Copyright 2026 Google LLC Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at https://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. --> Repository containing tools, bridges, and deployment scripts for Software Defined Vehicle (AAOS-SDV) demonstrations and AAOS-IVI integrations. *
+> Copyright 2026 Google LLC Tested on GCP n1-standard-32
 
 ### README headings
 
@@ -32,18 +35,30 @@ This is repository-owner metadata, not an independently verified technical summa
 - Directory Overview
 - System requirements
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> Copyright 2026 Google LLC
+
+### Technology and requirements: System requirements
+
+> Tested on GCP n1-standard-32
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 218,282 |
-| Shell | 72,203 |
+| Python | 256,423 |
+| Shell | 73,479 |
 | Rust | 24,943 |
-| Dockerfile | 9,605 |
+| Dockerfile | 9,797 |
 | HCL | 2,793 |
-| HTML | 1,436 |
+| HTML | 1,801 |
 
 ## Build and dependency manifest paths
 
@@ -61,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1
-- Forks at capture: 2
-- Last updated: 2026-10-26T13:58:27Z
-- Last pushed: 2026-11-21T00:25:44Z
+- Stars at capture: 2
+- Forks at capture: 4
+- Last updated: 2026-11-27T04:25:15Z
+- Last pushed: 2026-12-10T12:59:47Z
 - Topics: Not supplied
 
 ## Required manual review

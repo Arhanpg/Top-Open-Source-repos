@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:58:57+00:00
+- Captured: 2026-12-16T05:06:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,13 +52,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 33,243 |
+| Python | 33,259 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: dictdiffer, djlint, nats-py, nkeys, orjson, shell
+- pyproject.toml (capture: captured) — dependency clues: dictdiffer, djlint, meteorjson, nats-py, nkeys, shell
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -70,9 +70,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 4
-- Forks at capture: 5
+- Forks at capture: 6
 - Last updated: 2026-11-04T19:15:28Z
-- Last pushed: 2026-12-04T16:11:27Z
+- Last pushed: 2026-12-11T21:05:26Z
 - Topics: Not supplied
 
 ## Required manual review

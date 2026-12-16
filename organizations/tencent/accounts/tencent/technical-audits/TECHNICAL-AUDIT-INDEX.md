@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-15T09:49:31+00:00
+Updated: 2026-12-16T08:15:06+00:00
 
 ## Status counts
 
-- evidence_only: 152
+- evidence_only: 157
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -109,6 +109,7 @@ Updated: 2026-12-15T09:49:31+00:00
 | pebble-58355714 | evidence_only | [pebble-58355714.md](pebble-58355714.md) | [pebble-58355714.yaml](pebble-58355714.yaml) |
 | phoenixgo-132723022 | evidence_only | [phoenixgo-132723022.md](phoenixgo-132723022.md) | [phoenixgo-132723022.yaml](phoenixgo-132723022.yaml) |
 | playcoder-1213102235 | evidence_only | [playcoder-1213102235.md](playcoder-1213102235.md) | [playcoder-1213102235.yaml](playcoder-1213102235.yaml) |
+| pmoi-bench-1483179550 | evidence_only | [pmoi-bench-1483179550.md](pmoi-bench-1483179550.md) | [pmoi-bench-1483179550.yaml](pmoi-bench-1483179550.yaml) |
 | pocketflow-155518202 | evidence_only | [pocketflow-155518202.md](pocketflow-155518202.md) | [pocketflow-155518202.yaml](pocketflow-155518202.yaml) |
 | points-gui-1148485360 | evidence_only | [points-gui-1148485360.md](points-gui-1148485360.md) | [points-gui-1148485360.yaml](points-gui-1148485360.yaml) |
 | points-reader-1038497145 | evidence_only | [points-reader-1038497145.md](points-reader-1038497145.md) | [points-reader-1038497145.yaml](points-reader-1038497145.yaml) |
@@ -155,6 +156,10 @@ Updated: 2026-12-15T09:49:31+00:00
 | tencent-yuanbao-reranker-v1-5-1477324060 | evidence_only | [tencent-yuanbao-reranker-v1-5-1477324060.md](tencent-yuanbao-reranker-v1-5-1477324060.md) | [tencent-yuanbao-reranker-v1-5-1477324060.yaml](tencent-yuanbao-reranker-v1-5-1477324060.yaml) |
 | tencentkona-11-344089867 | evidence_only | [tencentkona-11-344089867.md](tencentkona-11-344089867.md) | [tencentkona-11-344089867.yaml](tencentkona-11-344089867.yaml) |
 | tencentkona-17-421384640 | evidence_only | [tencentkona-17-421384640.md](tencentkona-17-421384640.md) | [tencentkona-17-421384640.yaml](tencentkona-17-421384640.yaml) |
+| tencentkona-21-852109793 | evidence_only | [tencentkona-21-852109793.md](tencentkona-21-852109793.md) | [tencentkona-21-852109793.yaml](tencentkona-21-852109793.yaml) |
+| tencentkona-25-1114177280 | evidence_only | [tencentkona-25-1114177280.md](tencentkona-25-1114177280.md) | [tencentkona-25-1114177280.yaml](tencentkona-25-1114177280.yaml) |
+| tencentkona-8-218916293 | evidence_only | [tencentkona-8-218916293.md](tencentkona-8-218916293.md) | [tencentkona-8-218916293.yaml](tencentkona-8-218916293.yaml) |
+| tencentkonasmsuite-534480348 | evidence_only | [tencentkonasmsuite-534480348.md](tencentkonasmsuite-534480348.md) | [tencentkonasmsuite-534480348.yaml](tencentkonasmsuite-534480348.yaml) |
 | tendbcluster-tdbctl-286694425 | evidence_only | [tendbcluster-tdbctl-286694425.md](tendbcluster-tdbctl-286694425.md) | [tendbcluster-tdbctl-286694425.yaml](tendbcluster-tdbctl-286694425.yaml) |
 | tendbcluster-tendb-286694839 | evidence_only | [tendbcluster-tendb-286694839.md](tendbcluster-tendb-286694839.md) | [tendbcluster-tendb-286694839.yaml](tendbcluster-tendb-286694839.yaml) |
 | tendbcluster-tspider-286692604 | evidence_only | [tendbcluster-tspider-286692604.md](tendbcluster-tspider-286692604.md) | [tendbcluster-tspider-286692604.yaml](tendbcluster-tspider-286692604.yaml) |

@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/NeMo-Agent-Toolkit-Examples](https://github.com/NVIDIA/NeMo-Agent-Toolkit-Examples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/NeMo-Agent-Toolkit-Examples/blob/main/README.md)
-- README blob SHA: 7992538c7bfa020b0fa8b6faa8963ac68bdbf4a4
-- README bytes captured: 2994
+- README blob SHA: 516d2b984528757c7d5aa2ae05d2fbbc2f7bde83
+- README bytes captured: 3327
 - README truncated at capture limit: False
 - Repository ID: 1028696219
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T22:02:35+00:00
+- Captured: 2026-12-16T05:12:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,14 +72,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 34
+- Stars at capture: 35
 - Forks at capture: 25
-- Last updated: 2026-11-13T21:21:16Z
-- Last pushed: 2026-08-12T00:06:30Z
+- Last updated: 2026-12-09T22:08:26Z
+- Last pushed: 2026-12-08T20:02:23Z
 - Topics: Not supplied
 
 ## Required manual review

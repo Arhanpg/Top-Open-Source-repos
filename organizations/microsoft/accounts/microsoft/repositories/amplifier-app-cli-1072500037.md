@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-app-cli](https://github.com/microsoft/amplifier-app-cli)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-app-cli/blob/main/README.md)
-- README blob SHA: 785c7b5662ea6a8cef1dae5339471c795707bc0d
-- README bytes captured: 25310
+- README blob SHA: c63e7314460ade2ccb45e06217dde5206d19d1b4
+- README bytes captured: 27767
 - README truncated at capture limit: False
 - Repository ID: 1072500037
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:47:04+00:00
+- Captured: 2026-12-16T06:33:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,6 +49,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Use specific bundle
 - Add a Capability Behavior
 - Commands
+- Native MCP sessions
 - Passive CLI diagnosis
 - Configuration Commands
 - Bundle management (primary configuration method)
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Session Commands
 - New sessions
 - Runtime overrides (highest priority, override all config levels)
-- Resume workflows
 
 ## README section evidence excerpts
 
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,077,241 |
+| Python | 5,195,012 |
 | Shell | 80,546 |
 
 ## Build and dependency manifest paths
@@ -113,7 +113,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 20
 - Forks at capture: 29
 - Last updated: 2026-11-23T01:40:20Z
-- Last pushed: 2026-12-04T16:20:52Z
+- Last pushed: 2026-12-12T00:24:26Z
 - Topics: Not supplied
 
 ## Required manual review

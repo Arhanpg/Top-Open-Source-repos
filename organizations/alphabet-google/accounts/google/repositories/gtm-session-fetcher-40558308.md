@@ -6,8 +6,8 @@
 - Repository: [google/gtm-session-fetcher](https://github.com/google/gtm-session-fetcher)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/gtm-session-fetcher/blob/main/README.md)
-- README blob SHA: 0f3ca47879edde09d605922ae6fcdc4330e7789f
-- README bytes captured: 1646
+- README blob SHA: f8c3b669fe7856870a026c6a5936b73fb00ff878
+- README bytes captured: 1451
 - README truncated at capture limit: False
 - Repository ID: 40558308
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T05:41:18+00:00
+- Captured: 2026-12-16T06:32:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,8 +50,6 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Objective-C | 1,069,741 |
 | Starlark | 4,127 |
 | Swift | 3,836 |
-| Ruby | 2,946 |
-| Python | 1,895 |
 
 ## Build and dependency manifest paths
 
@@ -68,10 +66,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 292
-- Forks at capture: 200
-- Last updated: 2026-11-09T14:46:12Z
-- Last pushed: 2026-11-23T14:58:45Z
+- Stars at capture: 293
+- Forks at capture: 201
+- Last updated: 2026-12-10T06:01:54Z
+- Last pushed: 2026-12-07T17:01:05Z
 - Topics: Not supplied
 
 ## Required manual review

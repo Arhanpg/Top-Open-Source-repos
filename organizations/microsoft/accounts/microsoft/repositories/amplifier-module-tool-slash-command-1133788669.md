@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-module-tool-slash-command](https://github.com/microsoft/amplifier-module-tool-slash-command)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-module-tool-slash-command/blob/main/README.md)
-- README blob SHA: aefecc93220484da0b7248b2697e63287269349d
-- README bytes captured: 13273
+- README blob SHA: 2879e1a0229369c26e7b88220a89f967fa6a4388
+- README bytes captured: 17012
 - README truncated at capture limit: False
 - Repository ID: 1133788669
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T06:48:59+00:00
+- Captured: 2026-12-16T07:05:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 101,350 |
+| Python | 132,862 |
 
 ## Build and dependency manifest paths
 
@@ -98,9 +98,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 3
-- Forks at capture: 4
+- Forks at capture: 5
 - Last updated: 2026-08-27T10:59:03Z
-- Last pushed: 2026-07-13T18:27:53Z
+- Last pushed: 2026-12-12T00:09:21Z
 - Topics: Not supplied
 
 ## Required manual review

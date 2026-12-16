@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/acr-builder/blob/main/README.md)
 - README blob SHA: 69d3575b4cfd08eab40444d19ed9ab0abf405976
+- README bytes captured: 5356
+- README truncated at capture limit: False
 - Repository ID: 98698223
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:40:44+00:00
+- Captured: 2026-12-16T06:24:07+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> ACR Builder is the backbone behind Azure Container Registry Tasks. It can be used to automate container image patching and execute arbitrary containers for complex workflows. You can find examples of how to create multi-step tasks here. For a list of all available YAML properties, please review the Task schema. To understand templating and how to provide custom values to your runs, review templates. - Docker With Docker, execute the following commands from the root of the repository. Linux: $ docker build -f Dockerfile -t acb . Windows: $ docker build -f Windows.Dockerfile -t acb . $ acb --help NAME:
+> $ acb --help NAME: Docker
 
 ### README headings
 
@@ -42,6 +44,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Create a source volume for your workspace (i.e. your context, Dockerfiles, Task yaml files)
 - Create a home volume for Docker to find your registry credentials.
 - Create `launch.json` file in your `.vscode` folder:
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage
+
+> $ acb --help NAME:
+
+### Technology and requirements: Requirements
+
+> Docker
 
 ## GitHub language statistics
 
@@ -75,9 +89,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 41
-- Forks at capture: 46
+- Forks at capture: 47
 - Last updated: 2026-11-12T05:58:26Z
-- Last pushed: 2026-11-22T06:19:43Z
+- Last pushed: 2026-12-10T02:41:46Z
 - Topics: Not supplied
 
 ## Required manual review

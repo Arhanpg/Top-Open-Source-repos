@@ -6,8 +6,8 @@
 - Repository: [microsoft/azure-pipelines-extensions](https://github.com/microsoft/azure-pipelines-extensions)
 - Default branch: master
 - README: [Open upstream README](https://github.com/microsoft/azure-pipelines-extensions/blob/master/README.md)
-- README blob SHA: d51370726eaf2d11d4ff1840be9b680a1a744c86
-- README bytes captured: 7425
+- README blob SHA: ffb294fa26a969cb2b4f52730061becfaa4519f1
+- README bytes captured: 8064
 - README truncated at capture limit: False
 - Repository ID: 55225846
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:25:25+00:00
+- Captured: 2026-12-16T07:44:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | TypeScript | 960,501 |
 | PowerShell | 857,108 |
-| JavaScript | 141,654 |
+| JavaScript | 150,532 |
 | C# | 102,414 |
 | Handlebars | 3,197 |
 
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 313
-- Forks at capture: 421
-- Last updated: 2026-11-19T19:56:44Z
-- Last pushed: 2026-12-04T22:03:50Z
+- Stars at capture: 311
+- Forks at capture: 418
+- Last updated: 2026-12-08T15:58:53Z
+- Last pushed: 2026-12-11T11:19:13Z
 - Topics: Not supplied
 
 ## Required manual review

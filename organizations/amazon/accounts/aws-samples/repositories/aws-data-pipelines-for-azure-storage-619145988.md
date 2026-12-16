@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-data-pipelines-for-azure-storage](https://github.com/aws-samples/aws-data-pipelines-for-azure-storage)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-data-pipelines-for-azure-storage/blob/main/README.md)
-- README blob SHA: a1648cc72181767741932c74a568e3b9dbf22ada
-- README bytes captured: 4422
+- README blob SHA: d0f06d288981e4a891299309f281654e9ddaf1e2
+- README bytes captured: 6527
 - README truncated at capture limit: False
 - Repository ID: 619145988
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T06:45:43+00:00
+- Captured: 2026-12-16T07:27:44+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,6 +50,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - })
 - NOTE: Uncomment these lines if deploying Azure Example
 - Cloud intelligence Dashboard for Azure (Standard and FOCUS exports)
+- Sign in to Microsoft Entra ID without a client secret (optional)
 - Contributing
 - License
 
@@ -67,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 112,942 |
+| HCL | 114,698 |
 | Python | 59,365 |
 
 ## Build and dependency manifest paths
@@ -87,8 +88,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT-0
 - Stars at capture: 17
 - Forks at capture: 10
-- Last updated: 2026-11-14T00:08:11Z
-- Last pushed: 2026-11-20T06:42:06Z
+- Last updated: 2026-12-09T05:23:33Z
+- Last pushed: 2026-12-10T08:23:04Z
 - Topics: aws, aws-lambda, aws-s3, azure, azure-storage, azureblobstorage, etl-pipeline, finops, quicksight-dashboard
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-robot-policy-workbench](https://github.com/aws-samples/sample-robot-policy-workbench)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-robot-policy-workbench/blob/main/README.md)
-- README blob SHA: fd5511d0487c10bb9366bce3758f3cd850f3e535
-- README bytes captured: 62532
+- README blob SHA: f415b3b5c402a35f997d0bd3201cec5a82d461cb
+- README bytes captured: 62737
 - README truncated at capture limit: False
 - Repository ID: 1478109414
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:25:15+00:00
+- Captured: 2026-12-16T06:06:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,638,101 |
-| TypeScript | 314,958 |
-| Shell | 78,089 |
-| Dockerfile | 27,548 |
+| Python | 2,684,062 |
+| TypeScript | 289,628 |
+| Shell | 78,934 |
+| Dockerfile | 27,538 |
 | HTML | 352 |
 
 ## Build and dependency manifest paths
@@ -113,7 +113,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-12-01T11:49:09Z
-- Last pushed: 2026-12-02T15:33:56Z
+- Last pushed: 2026-12-11T11:17:47Z
 - Topics: Not supplied
 
 ## Required manual review

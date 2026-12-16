@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/terraform-google-cloud-workflows](https://github.com/GoogleCloudPlatform/terraform-google-cloud-workflows)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/terraform-google-cloud-workflows/blob/main/README.md)
-- README blob SHA: 135ff895a2c01d388d866e184142d7d574fd167d
-- README bytes captured: 6257
+- README blob SHA: 935897098e31449b72c946985b65b47403b6ca5f
+- README bytes captured: 6374
 - README truncated at capture limit: False
 - Repository ID: 534338536
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:33:55+00:00
+- Captured: 2026-12-16T05:14:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,8 +64,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 20,515 |
-| Go | 16,908 |
+| HCL | 21,695 |
+| Go | 17,827 |
 | Makefile | 3,146 |
 
 ## Build and dependency manifest paths
@@ -85,9 +85,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 25
-- Forks at capture: 21
+- Forks at capture: 22
 - Last updated: 2026-10-15T05:47:48Z
-- Last pushed: 2026-10-15T05:48:03Z
+- Last pushed: 2026-12-10T14:20:41Z
 - Topics: cft-terraform, developer-tools, serverless-computing
 
 ## Required manual review

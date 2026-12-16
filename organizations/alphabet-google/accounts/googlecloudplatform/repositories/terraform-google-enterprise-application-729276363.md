@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/terraform-google-enterprise-application](https://github.com/GoogleCloudPlatform/terraform-google-enterprise-application)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/terraform-google-enterprise-application/blob/main/README.md)
-- README blob SHA: b485180d91e623e6a2fce1849dcddca38cc28325
-- README bytes captured: 11606
+- README blob SHA: 879bbdaf894138f1f293530b2d8e6a67e598ec12
+- README bytes captured: 13349
 - README truncated at capture limit: False
 - Repository ID: 729276363
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:49:46+00:00
+- Captured: 2026-12-16T05:17:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -42,7 +42,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - [Cymbal Bank Example](./examples/cymbal-bank/)
 - [Cymbal Shop Example](./examples/cymbal-shop/)
 - [Multitenant Applications Example](./examples/multitenant-applications)
-- HPC Use Cases
+- [Mortgage Agent Example](./examples/mortgage/)
+- HPC Use Cases (Deprecated)
 - Use Cases
 - 1. Monte Carlo Financial Analysis
 - 2. AI Training on GKE Using GPU and TensorFlow
@@ -109,7 +110,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 81
 - Forks at capture: 38
 - Last updated: 2026-11-11T19:22:01Z
-- Last pushed: 2026-12-04T22:04:25Z
+- Last pushed: 2026-12-11T13:53:36Z
 - Topics: cft-terraform, end-to-end, operations
 
 ## Required manual review

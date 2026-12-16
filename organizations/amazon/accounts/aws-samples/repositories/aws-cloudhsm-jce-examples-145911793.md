@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-cloudhsm-jce-examples](https://github.com/aws-samples/aws-cloudhsm-jce-examples)
 - Default branch: sdk5
 - README: [Open upstream README](https://github.com/aws-samples/aws-cloudhsm-jce-examples/blob/sdk5/README.md)
-- README blob SHA: aa7a59eb0ddc0f0296948fa7376f90d1569b7c63
-- README bytes captured: 4650
+- README blob SHA: f8e6bebf649bfe70eab93714cfad17a92ed87ab7
+- README bytes captured: 4866
 - README truncated at capture limit: False
 - Repository ID: 145911793
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T15:44:47+00:00
+- Captured: 2026-12-16T07:26:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 205,148 |
+| Java | 214,853 |
 
 ## Build and dependency manifest paths
 
@@ -81,8 +81,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT-0
 - Stars at capture: 47
 - Forks at capture: 71
-- Last updated: 2026-11-19T19:53:29Z
-- Last pushed: 2026-09-22T00:31:52Z
+- Last updated: 2026-12-09T21:01:36Z
+- Last pushed: 2026-12-10T22:38:24Z
 - Topics: Not supplied
 
 ## Required manual review

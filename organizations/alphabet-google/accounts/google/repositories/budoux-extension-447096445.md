@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:30:14+00:00
+- Captured: 2026-12-16T04:53:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 22
 - Forks at capture: 13
 - Last updated: 2026-12-05T12:57:36Z
-- Last pushed: 2026-12-05T11:26:26Z
+- Last pushed: 2026-12-12T05:08:34Z
 - Topics: chrome-extensions, cjk, layout
 
 ## Required manual review

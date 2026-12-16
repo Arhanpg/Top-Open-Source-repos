@@ -6,7 +6,7 @@
 - Repository: [GoogleCloudPlatform/terraform-google-cloud-scheduler](https://github.com/GoogleCloudPlatform/terraform-google-cloud-scheduler)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/terraform-google-cloud-scheduler/blob/main/README.md)
-- README blob SHA: 28d0a89c57ab62c0b4469cc15d11d639b6b347fe
+- README blob SHA: bff5fa2a20a467388b048d8578b4f2d4d2c79ca9
 - README bytes captured: 4889
 - README truncated at capture limit: False
 - Repository ID: 1147691262
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:30:55+00:00
+- Captured: 2026-12-16T05:11:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,8 +69,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 13,661 |
-| Go | 6,880 |
+| HCL | 13,816 |
+| Go | 7,715 |
 | Makefile | 3,496 |
 
 ## Build and dependency manifest paths
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2
-- Forks at capture: 5
-- Last updated: 2026-09-08T17:31:02Z
-- Last pushed: 2026-09-08T17:28:56Z
+- Stars at capture: 3
+- Forks at capture: 6
+- Last updated: 2026-12-10T11:52:53Z
+- Last pushed: 2026-12-07T12:34:12Z
 - Topics: cft-terraform
 
 ## Required manual review

@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T08:06:25+00:00'
+evidence_fingerprint: 41ab09fc437e05c24cfda5ec5bb9e9abf3f9925e69c236058ee376b95f97ca2f
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-storagegateway
+  repository_id: 470208038
+  url: https://github.com/aws-ia/terraform-aws-storagegateway
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-25T14:07:06Z'
+  stars: 15
+  readme_url: https://github.com/aws-ia/terraform-aws-storagegateway/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c0d14aa87be1dab77925e0fc3f4613b6956748ae
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: eddb3351d234bf9e5eeb8111175a3cb58515ecd8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains Terraform code which creates resources required to run Storage Gateway in AWS
+    and on premises.
+  why_used: This repository contains Terraform code which creates resources required to run Storage Gateway in AWS
+    and on premises.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage with VMware S3 File Gateway module: Link to the S3 SMB Storage Gateway example for VMware: s3-smb-filegateway-vmware'
+  - 'Usage with Amazon EC2 File Gateway module: Link to the S3 NFS Storage Gateway example for Amazon EC2: s3-nfs-filegateway-ec2'
+  limitations:
+  - 'Storage Gateway Security Group Configuration for EC2 Gateway: You can optionally create the security group
+    and the required rules required for your gateway by setting create\_security\_group = true. You can also limit
+    access to range of ingress CIDR blocks in your network from where you require access to the storage gateway
+    by modifying ingress\_cidr\_blocks attributes as shown in the example below.'
+  - 'Storage Gateway Security Group Configuration for EC2 Gateway: The module also includes the ingress\_cidr\_block\_activation
+    variable specifically to limit access to the CIDR block of the client machine that activates the storage gateway
+    on port 80. This Security Group rule can be optionally removed once the gateway is activated. The source code
+    of the security group configuration can be found in modules/ec2-s'
+  - 'Storage Gateway Security Group Configuration for EC2 Gateway: source = "aws-ia/storagegateway/aws//modules/ec2-sgw"'
+  - 'Storage Gateway Security Group Configuration for EC2 Gateway: subnet_id = var.subnet_id'
+  - 'Storage Gateway Security Group Configuration for EC2 Gateway: ingress_cidr_block_activation = "10.0.0.1/32"'
+  - 'Storage Gateway Security Group Configuration for EC2 Gateway: ingress_cidr_blocks = ["172.16.0.0/24", "172.16.10.0/24"]'
+  - 'Storage Gateway Security Group Configuration for EC2 Gateway: create_security_group = true'
+  - 'Storage Gateway Security Group Configuration for EC2 Gateway: To use your own security groups, set create\_security\_group
+    = false and provide a list of security group IDs:'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-storagegateway/blob/main/README.md
+  path: README.md
+  blob_sha: c0d14aa87be1dab77925e0fc3f4613b6956748ae
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 59690
+- type: Git tree
+  status: captured
+  sha: eddb3351d234bf9e5eeb8111175a3cb58515ecd8
+  truncated: false

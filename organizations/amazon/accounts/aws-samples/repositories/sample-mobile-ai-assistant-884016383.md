@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:41:40+00:00
+- Captured: 2026-12-16T05:22:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -117,10 +117,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 870
-- Forks at capture: 141
-- Last updated: 2026-12-06T01:15:22Z
-- Last pushed: 2026-12-02T06:40:01Z
+- Stars at capture: 869
+- Forks at capture: 142
+- Last updated: 2026-12-08T06:30:16Z
+- Last pushed: 2026-12-08T12:09:56Z
 - Topics: amazon-bedrock, amazon-nova, android, aws, chat, deepseek, ios, mac, mobile-app, ollama, react-native, speech-to-speech, virtual-try-on
 
 ## Required manual review

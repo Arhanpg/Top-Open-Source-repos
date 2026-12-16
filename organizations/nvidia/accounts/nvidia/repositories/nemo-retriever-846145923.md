@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/NeMo-Retriever](https://github.com/NVIDIA/NeMo-Retriever)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/NeMo-Retriever/blob/main/README.md)
-- README blob SHA: 5e507495c39c5358f5a58d2450e156c06af873dd
-- README bytes captured: 14705
+- README blob SHA: 8d686a578f77fa199af130f71054068093803548
+- README bytes captured: 14711
 - README truncated at capture limit: False
 - Repository ID: 846145923
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:07:58+00:00
+- Captured: 2026-12-16T05:18:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 7,526,049 |
+| Python | 7,601,149 |
 | JavaScript | 54,461 |
 | Go Template | 34,500 |
 | Jinja | 33,598 |
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3016
-- Forks at capture: 365
-- Last updated: 2026-12-05T23:17:54Z
-- Last pushed: 2026-12-06T06:45:43Z
+- Stars at capture: 3021
+- Forks at capture: 367
+- Last updated: 2026-12-10T22:58:28Z
+- Last pushed: 2026-12-11T14:33:01Z
 - Topics: Not supplied
 
 ## Required manual review

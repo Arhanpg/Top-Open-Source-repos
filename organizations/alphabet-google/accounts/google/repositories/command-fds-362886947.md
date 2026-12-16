@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T05:13:23+00:00
+- Captured: 2026-12-16T05:21:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 25,240 |
+| Rust | 27,993 |
 
 ## Build and dependency manifest paths
 
@@ -67,10 +67,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 55
-- Forks at capture: 14
-- Last updated: 2026-11-20T00:49:51Z
-- Last pushed: 2026-11-23T12:35:31Z
+- Stars at capture: 56
+- Forks at capture: 17
+- Last updated: 2026-12-07T18:27:34Z
+- Last pushed: 2026-12-08T10:35:53Z
 - Topics: command, fd, process, subprocess, unix
 
 ## Required manual review

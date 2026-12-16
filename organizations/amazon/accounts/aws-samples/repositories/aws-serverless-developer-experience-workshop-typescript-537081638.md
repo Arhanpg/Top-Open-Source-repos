@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-12T02:36:32+00:00
+- Captured: 2026-12-16T07:44:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 30
 - Forks at capture: 23
 - Last updated: 2026-11-06T15:25:22Z
-- Last pushed: 2026-12-06T04:28:21Z
+- Last pushed: 2026-12-12T10:41:30Z
 - Topics: aws, aws-sam, aws-sam-cli, event-driven, serverless, typescript
 
 ## Required manual review

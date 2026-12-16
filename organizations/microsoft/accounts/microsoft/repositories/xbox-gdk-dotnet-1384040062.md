@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T10:58:36+00:00
+- Captured: 2026-12-16T05:43:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 2,654,865 |
+| C# | 2,668,757 |
 | PowerShell | 126,061 |
 | Python | 87,307 |
 | C++ | 7,804 |
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 2
 - Last updated: 2026-12-03T14:13:10Z
-- Last pushed: 2026-11-17T16:40:07Z
+- Last pushed: 2026-12-10T19:51:45Z
 - Topics: bindings, csharp, dotnet, game-development, gamedev, gaming, gdk, interop, microsoft, microsoft-gdk, multiplayer, native-aot, netstandard, nuget, pinvoke, playfab, sdk, windows, xbox, xbox-live
 
 ## Required manual review

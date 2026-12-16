@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-res-network-bastionhost](https://github.com/Azure/terraform-azurerm-avm-res-network-bastionhost)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-network-bastionhost/blob/main/README.md)
-- README blob SHA: 7c48a62c1f219d834fa1447b41dfa82c4fdaab8b
-- README bytes captured: 16576
+- README blob SHA: 385abd5aa73b72317c5c0fc643def0f4aa58ec99
+- README bytes captured: 38215
 - README truncated at capture limit: False
 - Repository ID: 714938092
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T04:22:40+00:00
+- Captured: 2026-12-16T05:24:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,6 +35,11 @@ This is repository-owner metadata, not an independently verified technical summa
 - Features
 - Testing
 - Example Usage
+- Upgrading from an AzureRM release
+- Breaking change: `sku = "Developer"` upgraded from v0.6.0 or earlier
+- `hashicorp/azurerm` is no longer required at all
+- Role assignments
+- Local regression tests
 - AVM Versioning Notice
 - Requirements
 - Resources
@@ -47,20 +52,15 @@ This is repository-owner metadata, not an independently verified technical summa
 - <a name="input_diagnostic_settings"></a> [diagnostic\_settings](#input\_diagnostic\_settings)
 - <a name="input_enable_telemetry"></a> [enable\_telemetry](#input\_enable\_telemetry)
 - <a name="input_file_copy_enabled"></a> [file\_copy\_enabled](#input\_file\_copy\_enabled)
+- <a name="input_ignore_body_changes"></a> [ignore\_body\_changes](#input\_ignore\_body\_changes)
 - <a name="input_ip_configuration"></a> [ip\_configuration](#input\_ip\_configuration)
 - <a name="input_ip_connect_enabled"></a> [ip\_connect\_enabled](#input\_ip\_connect\_enabled)
 - <a name="input_kerberos_enabled"></a> [kerberos\_enabled](#input\_kerberos\_enabled)
 - <a name="input_lock"></a> [lock](#input\_lock)
 - <a name="input_private_only_enabled"></a> [private\_only\_enabled](#input\_private\_only\_enabled)
+- <a name="input_resource_types"></a> [resource\_types](#input\_resource\_types)
+- <a name="input_retry"></a> [retry](#input\_retry)
 - <a name="input_role_assignments"></a> [role\_assignments](#input\_role\_assignments)
-- <a name="input_scale_units"></a> [scale\_units](#input\_scale\_units)
-- <a name="input_session_recording_enabled"></a> [session\_recording\_enabled](#input\_session\_recording\_enabled)
-- <a name="input_shareable_link_enabled"></a> [shareable\_link\_enabled](#input\_shareable\_link\_enabled)
-- <a name="input_sku"></a> [sku](#input\_sku)
-- <a name="input_tags"></a> [tags](#input\_tags)
-- <a name="input_tunneling_enabled"></a> [tunneling\_enabled](#input\_tunneling\_enabled)
-- <a name="input_virtual_network_id"></a> [virtual\_network\_id](#input\_virtual\_network\_id)
-- <a name="input_zones"></a> [zones](#input\_zones)
 
 ## README section evidence excerpts
 
@@ -84,7 +84,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 34,209 |
+| HCL | 107,267 |
+| PowerShell | 4,642 |
 
 ## Build and dependency manifest paths
 
@@ -101,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 9
+- Stars at capture: 10
 - Forks at capture: 19
-- Last updated: 2026-10-29T14:46:44Z
-- Last pushed: 2026-12-01T19:19:35Z
+- Last updated: 2026-12-08T22:49:48Z
+- Last pushed: 2026-12-11T10:05:17Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

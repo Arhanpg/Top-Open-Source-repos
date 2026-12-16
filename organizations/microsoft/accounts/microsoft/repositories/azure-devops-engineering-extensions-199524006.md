@@ -6,8 +6,8 @@
 - Repository: [microsoft/azure-devops-engineering-extensions](https://github.com/microsoft/azure-devops-engineering-extensions)
 - Default branch: master
 - README: [Open upstream README](https://github.com/microsoft/azure-devops-engineering-extensions/blob/master/README.md)
-- README blob SHA: 522ede83091f4ba1aab680f74d8f63f86df1b22f
-- README bytes captured: 3072
+- README blob SHA: 3061668e4641cd0892f0e08d5cdc280296983094
+- README bytes captured: 2893
 - README truncated at capture limit: False
 - Repository ID: 199524006
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:20:12+00:00
+- Captured: 2026-12-16T07:38:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 25
 - Forks at capture: 28
 - Last updated: 2026-10-03T21:19:00Z
-- Last pushed: 2026-12-01T19:44:06Z
+- Last pushed: 2026-12-07T00:32:23Z
 - Topics: azuredevops-extension
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:48:48+00:00
+- Captured: 2026-12-16T04:02:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,8 +61,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 842,072 |
-| Shell | 131,417 |
+| Rust | 967,441 |
+| Shell | 131,632 |
 | Python | 36,524 |
 | HTML | 2,557 |
 | Makefile | 1,732 |
@@ -74,9 +74,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Cargo.toml (capture: captured)
-- nfm-bpf/Cargo.toml (capture: captured) — dependency clues: aya-ebpf, aya-log-common, nfm-common
+- nfm-bpf/Cargo.toml (capture: captured) — dependency clues: aya-ebpf, nfm-common
 - nfm-common/Cargo.toml (capture: captured) — dependency clues: aya, aya-ebpf, bitflags, libc, serde
-- nfm-controller/Cargo.toml (capture: captured) — dependency clues: anyhow, assert_approx_eq, aws-config, aws-credential-types, aws-sign-v4, aya, aya-obj, caps, cargo_metadata, chrono, clap, criterion, dhat, env_logger, flate2, futures, getifaddrs, hashbrown, hex, hyper
+- nfm-controller/Cargo.toml (capture: captured) — dependency clues: anyhow, aws-config, aws-credential-types, aws-sign-v4, aya, aya-obj, caps, cargo_metadata, chrono, clap, dhat, flate2, futures, getifaddrs, hashbrown, hex, hyper, hyper-util, k8s-openapi, kube
 - charts/amazon-network-flow-monitor-agent/Chart.yaml (capture: captured)
 - charts/amazon-network-flow-monitor-agent/Makefile (capture: captured)
 
@@ -92,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 32
 - Forks at capture: 17
 - Last updated: 2026-11-13T12:40:40Z
-- Last pushed: 2026-12-04T17:01:00Z
+- Last pushed: 2026-12-13T13:13:51Z
 - Topics: agent, aws, flow, monitor, network
 
 ## Required manual review

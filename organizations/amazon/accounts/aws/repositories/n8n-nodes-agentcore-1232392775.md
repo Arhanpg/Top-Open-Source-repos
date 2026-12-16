@@ -6,8 +6,8 @@
 - Repository: [aws/n8n-nodes-agentcore](https://github.com/aws/n8n-nodes-agentcore)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/n8n-nodes-agentcore/blob/main/README.md)
-- README blob SHA: 1128e5215f2b3a61c79a7061cf4ef12e181137b7
-- README bytes captured: 33224
+- README blob SHA: 5cc4663698a0482e59190f9775af3f8dddd36873
+- README bytes captured: 48252
 - README truncated at capture limit: False
 - Repository ID: 1232392775
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:44:35+00:00
+- Captured: 2026-12-16T03:58:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,11 +48,12 @@ This is repository-owner metadata, not an independently verified technical summa
 - Leave Harness ARN blank — Run Agent
 - Fill in Harness ARN — Invoke Existing
 - Client identification
-- v0.2 capabilities
+- Capabilities
 - Models
 - Memory & sessions
 - Tools & skills
 - Inline-function round-trip
+- Limiting tools, context, and cost
 - VPC, containers, filesystems
 - OAuth Bearer invoke
 - Bearer token security (bring-your-own JWT)
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Examples
 - End-to-end templates
 - Local development
-- Step 1 — Clone and install
 
 ## README section evidence excerpts
 
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 209,919 |
+| TypeScript | 332,233 |
 | JavaScript | 17,522 |
 
 ## Build and dependency manifest paths
@@ -113,7 +113,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 17
 - Forks at capture: 5
 - Last updated: 2026-11-30T03:10:34Z
-- Last pushed: 2026-11-30T06:24:06Z
+- Last pushed: 2026-12-11T17:49:50Z
 - Topics: Not supplied
 
 ## Required manual review

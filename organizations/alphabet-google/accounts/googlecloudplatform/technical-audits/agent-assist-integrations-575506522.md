@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T16:04:44+00:00
+- Generated: 2026-12-16T08:01:35+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: twilioflex/package.json, aa-integration-backend/cloud-pubsub-interceptor/Dockerfile, aa-integration-backend/cloud-pubsub-interceptor/requirements.txt, aa-integration-backend/ui-connector/Dockerfile, aa-integration-backend/ui-connector/requirements.txt, genesyscloud/frontend/Dockerfile
 - Sampled source files: liveperson/proxy-server/src/app.ts, liveperson/proxy-server/src/helpers/index.ts, liveperson/proxy-server/src/routers/auth/index.ts, liveperson/proxy-server/src/routers/v2beta1/index.ts
 - Git tree state: captured
-- Evidence fingerprint: e5bf7c4e8eeebc4e39ea7fd3f0d890d9fa684e6f0bd42860e8df08f7f3b34b55
+- Evidence fingerprint: 8cd6c703b1ead3d8a5cc297034312ed5ebb4607a1078d8cedcfa70a4bc560ab9
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T05:20:44+00:00
+- Captured: 2026-12-16T04:11:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,10 +77,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Jupyter Notebook | 9,928,377 |
-| Python | 3,600,780 |
+| Python | 3,596,573 |
 | TypeScript | 316,924 |
-| Shell | 84,286 |
-| JavaScript | 37,614 |
+| JavaScript | 136,615 |
+| Shell | 88,277 |
 | Dockerfile | 34,918 |
 | CSS | 30,954 |
 | C | 30,702 |
@@ -109,10 +109,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 4235
-- Forks at capture: 1106
-- Last updated: 2026-11-22T03:52:01Z
-- Last pushed: 2026-11-06T00:48:41Z
+- Stars at capture: 4256
+- Forks at capture: 1112
+- Last updated: 2026-12-13T14:17:24Z
+- Last pushed: 2026-12-07T16:39:19Z
 - Topics: gpu-acceleration, large-language-models, llm, llm-inference, microservice, nemo, rag, retrieval-augmented-generation, tensorrt, triton-inference-server
 
 ## Required manual review

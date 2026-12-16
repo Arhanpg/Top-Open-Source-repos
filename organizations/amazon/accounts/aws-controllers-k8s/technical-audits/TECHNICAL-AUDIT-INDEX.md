@@ -1,10 +1,10 @@
 # Technical audits — aws-controllers-k8s
 
-Updated: 2026-12-15T09:49:28+00:00
+Updated: 2026-12-16T08:15:04+00:00
 
 ## Status counts
 
-- evidence_only: 108
+- evidence_only: 109
 
 ## Repository dossiers
 
@@ -22,6 +22,7 @@ Updated: 2026-12-15T09:49:28+00:00
 | applicationautoscaling-controller-350433951 | evidence_only | [applicationautoscaling-controller-350433951.md](applicationautoscaling-controller-350433951.md) | [applicationautoscaling-controller-350433951.yaml](applicationautoscaling-controller-350433951.yaml) |
 | athena-controller-838611767 | evidence_only | [athena-controller-838611767.md](athena-controller-838611767.md) | [athena-controller-838611767.yaml](athena-controller-838611767.yaml) |
 | autoscaling-controller-384192258 | evidence_only | [autoscaling-controller-384192258.md](autoscaling-controller-384192258.md) | [autoscaling-controller-384192258.yaml](autoscaling-controller-384192258.yaml) |
+| autoscalingplans-controller-1488859917 | evidence_only | [autoscalingplans-controller-1488859917.md](autoscalingplans-controller-1488859917.md) | [autoscalingplans-controller-1488859917.yaml](autoscalingplans-controller-1488859917.yaml) |
 | backup-controller-1131296045 | evidence_only | [backup-controller-1131296045.md](backup-controller-1131296045.md) | [backup-controller-1131296045.yaml](backup-controller-1131296045.yaml) |
 | batch-controller-785231713 | evidence_only | [batch-controller-785231713.md](batch-controller-785231713.md) | [batch-controller-785231713.yaml](batch-controller-785231713.yaml) |
 | bedrock-controller-980273127 | evidence_only | [bedrock-controller-980273127.md](bedrock-controller-980273127.md) | [bedrock-controller-980273127.yaml](bedrock-controller-980273127.yaml) |

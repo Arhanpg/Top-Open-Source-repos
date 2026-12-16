@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T08:02:31+00:00'
+evidence_fingerprint: 6b9e692cbff6b6887380fda7d82d6563636a337d1668218cb84e1f97386a912f
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/address-enrichment-and-caching-using-stepfunctions
+  repository_id: 490452710
+  url: https://github.com/aws-samples/address-enrichment-and-caching-using-stepfunctions
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-24T20:06:19Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/address-enrichment-and-caching-using-stepfunctions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9768b46b174a70e8125ac710807f523f048ac869
+  manifest_paths:
+  - tests/requirements.txt
+  - functions/gather/requirements.txt
+  - functions/process/requirements.txt
+  - functions/scatter/requirements.txt
+  source_files_inspected:
+  - functions/gather/app.py
+  - functions/process/app.py
+  - functions/scatter/app.py
+  repository_tree:
+    status: captured
+    sha: 0b18bc7cc8e7e1ec40535ead9380639360d7b8a9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Traditional methods of performing address enrichment on geospatial datasets can be expensive and time
+    consuming.
+  why_used: Traditional methods of performing address enrichment on geospatial datasets can be expensive and time
+    consuming.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - pandas
+    - pytest
+    - pytest-mock
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: functions/gather/app.py,
+    functions/process/app.py, functions/scatter/app.py, __init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/address-enrichment-and-caching-using-stepfunctions/blob/main/README.md
+  path: README.md
+  blob_sha: 9768b46b174a70e8125ac710807f523f048ac869
+  retrieved: true
+- type: manifest
+  path: tests/requirements.txt
+  blob_sha: a9dc15caa9cd2da66414fe20a03fe7d51abf615e
+  retrieved: true
+- type: manifest
+  path: functions/gather/requirements.txt
+  blob_sha: a720311456e52ea9f40cfbe48f6a4f8a01068aa6
+  retrieved: true
+- type: manifest
+  path: functions/process/requirements.txt
+  blob_sha: a720311456e52ea9f40cfbe48f6a4f8a01068aa6
+  retrieved: true
+- type: manifest
+  path: functions/scatter/requirements.txt
+  blob_sha: a720311456e52ea9f40cfbe48f6a4f8a01068aa6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 36338
+- type: Git tree
+  status: captured
+  sha: 0b18bc7cc8e7e1ec40535ead9380639360d7b8a9
+  truncated: false
+- type: source_file
+  path: functions/gather/app.py
+  blob_sha: 808d84022882b52ce70cb4d3f089741611d499b3
+  retrieved: true
+- type: source_file
+  path: functions/process/app.py
+  blob_sha: bc09a4dc6ee71b257af1d7fa63b02f682c92e542
+  retrieved: true
+- type: source_file
+  path: functions/scatter/app.py
+  blob_sha: f0104a1b1936bd6fc14ac1c06692b10375d48518
+  retrieved: true
+- type: source_file
+  path: __init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

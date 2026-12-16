@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T16:01:31+00:00
+- Generated: 2026-12-16T08:02:54+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json
 - Sampled source files: src/index.ts, src/cli.ts, .projenrc.ts
 - Git tree state: captured
-- Evidence fingerprint: edd696ba94c16c96e7854bdfbf5cad0376b412caafe7e61984cdf9e9c18a601f
+- Evidence fingerprint: 0f29edab580015340db5e43fe836cb92116ed7ab019006bc18b81503d2a0513d
 
 ## Unverified / unknown
 

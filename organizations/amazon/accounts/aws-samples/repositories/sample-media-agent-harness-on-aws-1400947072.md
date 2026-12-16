@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:21:16+00:00
+- Captured: 2026-12-16T05:15:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,13 +70,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 11,955,735 |
-| TypeScript | 8,990,983 |
+| Python | 12,046,871 |
+| TypeScript | 8,994,886 |
 | HTML | 68,601 |
 | CSS | 48,446 |
 | JavaScript | 32,700 |
 | Shell | 20,297 |
-| Dockerfile | 14,113 |
+| Dockerfile | 14,816 |
 
 ## Build and dependency manifest paths
 
@@ -86,8 +86,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - agent/requirements.txt (capture: captured) — dependency clues: PyJWT, PyYAML, bedrock-agentcore, boto3, cryptography, httpx, markdownify, mcp, pillow, pypdf, python-multipart, requests, starlette, strands-agents, urllib3
 - infra/package.json (capture: captured) — dependency clues: @aws-cdk/aws-bedrock-agentcore-alpha, @aws-crypto/sha256-js, @aws-sdk/client-s3, @aws-sdk/client-sqs, @aws-sdk/credential-provider-node, @aws-sdk/util-dynamodb, @cedar-policy/cedar-wasm, @smithy/protocol-http, @smithy/signature-v4, @types/aws-lambda, @types/node, aws-cdk-lib, cdk, constructs, esbuild, fast-check, ts-node, typescript
 - ui/package.json (capture: captured) — dependency clues: @aws-crypto/sha256-js, @aws-sdk/client-bedrock, @aws-sdk/client-bedrock-agentcore, @aws-sdk/client-cognito-identity-provider, @aws-sdk/client-dynamodb, @aws-sdk/client-s3, @aws-sdk/client-sfn, @aws-sdk/client-sqs, @aws-sdk/credential-provider-node, @aws-sdk/lib-dynamodb, @aws-sdk/s3-request-presigner, @playwright/test, @smithy/protocol-http, @smithy/signature-v4, @testing-library/jest-dom, @testing-library/react, @types/busboy, @types/express, @types/jsonwebtoken, @types/node
-- agent/src/requirements.txt (capture: captured) — dependency clues: PyJWT, bedrock-agentcore, boto3, cryptography, httpx, markdownify, mcp, pillow, python-dotenv, python-multipart, requests, starlette, strands-agents, urllib3
-- agent/mcp-servers/aws-mcp/requirements.txt (capture: captured) — dependency clues: mcp, mcp-proxy-for-aws
+- agent/src/requirements.txt (capture: captured) — dependency clues: PyJWT, aws-opentelemetry-distro, bedrock-agentcore, boto3, cryptography, httpx, markdownify, mcp, pillow, python-dotenv, python-multipart, requests, starlette, strands-agents, urllib3
+- agent/mcp-servers/aws-mcp/requirements.txt (capture: captured) — dependency clues: aws-opentelemetry-distro, mcp, mcp-proxy-for-aws
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -101,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 14
 - Forks at capture: 5
 - Last updated: 2026-12-03T17:45:13Z
-- Last pushed: 2026-11-16T04:44:50Z
+- Last pushed: 2026-12-10T19:20:51Z
 - Topics: Not supplied
 
 ## Required manual review

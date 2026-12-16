@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-08T07:42:56+00:00'
-evidence_fingerprint: 5551acd31669333a55a9a5dbed07a2942b979c50bac9bb645ffdafaf6c503599
+generated_at: '2026-12-16T08:12:27+00:00'
+evidence_fingerprint: 320b0a6fe529661d14a8dd0d04836444c2e776fe732908651d207a7c7ea27356
 repository_metadata:
   company: SAP
   account: kyma-project
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T14:30:26Z'
+  pushed_at: '2026-12-11T08:18:04Z'
   stars: 6
   readme_url: https://github.com/kyma-project/keda-manager/blob/main/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - pkg/addon/istio.go
   repository_tree:
     status: captured
-    sha: 1ffa67363241711bb7faeffe51f951bd7f105bdd
+    sha: 9254bf4d5f89b21efc5ff56a28a1afdd42332ad2
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -82,7 +82,6 @@ analysis:
     - github.com/google/go-cmp
     - github.com/google/pprof
     - github.com/google/uuid
-    - github.com/grafana/regexp
     - github.com/json-iterator/go
     - github.com/kedacore/keda/v2
     - github.com/kyma-project/manager-toolkit/installation/base
@@ -92,6 +91,7 @@ analysis:
     - github.com/munnerz/goautoneg
     - github.com/onsi/ginkgo/v2
     - github.com/onsi/gomega
+    - github.com/pandatix/go-abnf
     - github.com/pkg/errors
     - github.com/pmezard/go-difflib
     - github.com/prometheus/client_golang
@@ -120,7 +120,6 @@ analysis:
     - google.golang.org/protobuf
     - gopkg.in/evanphx/json-patch.v4
     - gopkg.in/inf.v0
-    - gopkg.in/yaml.v2
     - gopkg.in/yaml.v3
     - k8s.io/api
     - k8s.io/apiextensions-apiserver
@@ -157,15 +156,15 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: ed63ad2e5b919080c6426953ffd0490b88e5621c
+  blob_sha: 6e1b109512f687a66d8c5b3806ff88a1190e372b
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 66e9faf1f70cd3ce77cc740c780073990352ac4f
+  blob_sha: e831a1ef70a11b6d77f881bb35d61c19910ffa1c
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: 602a9b7dcafcd6eaeee39805a97e0476d85e44d4
+  blob_sha: 959be9b58db40c03753adfcb9d298fb7d1a8f1a4
   retrieved: true
 - type: manifest
   path: examples/nats-jetstream-scaler/Makefile
@@ -181,26 +180,26 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 228676
-    Makefile: 17583
-    Shell: 7282
+    Go: 264447
+    Makefile: 17391
+    Shell: 7591
     Dockerfile: 1353
     JavaScript: 1272
 - type: Git tree
   status: captured
-  sha: 1ffa67363241711bb7faeffe51f951bd7f105bdd
+  sha: 9254bf4d5f89b21efc5ff56a28a1afdd42332ad2
   truncated: false
 - type: source_file
   path: main.go
-  blob_sha: 85a929d40a66f3ba4b4c96ca32e95ccde6c57762
+  blob_sha: 1cd2c96c3b0a2af4469d014e7db70599d19cbeab
   retrieved: true
 - type: source_file
   path: pkg/addon/addon.go
-  blob_sha: 0b7fe872933096cff2e85395355d40f5c249aaa6
+  blob_sha: be66985c80fcbad80816af236a01def6d2e55c64
   retrieved: true
 - type: source_file
   path: pkg/addon/addon_test.go
-  blob_sha: 532c8c98d4b50c183ca63580a68375a381608926
+  blob_sha: d0d0995ee7cd2098de0d60dde90818295276ecb8
   retrieved: true
 - type: source_file
   path: pkg/addon/istio.go

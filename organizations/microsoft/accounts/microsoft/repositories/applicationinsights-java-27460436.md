@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:06:37+00:00
+- Captured: 2026-12-16T07:18:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,7 +49,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 2,928,415 |
+| Java | 2,945,244 |
 | C++ | 20,176 |
 | C | 1,260 |
 | Kotlin | 390 |
@@ -76,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 326
-- Forks at capture: 225
-- Last updated: 2026-11-28T15:02:09Z
-- Last pushed: 2026-12-02T00:37:24Z
+- Forks at capture: 224
+- Last updated: 2026-12-07T03:23:13Z
+- Last pushed: 2026-12-09T16:56:27Z
 - Topics: application-insights, application-insights-sdk, azure, distributed-tracing, java, java-agent, java-sdk, monitoring, observability, sdk, sql
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [google/doubleml-pipeline](https://github.com/google/doubleml-pipeline)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/doubleml-pipeline/blob/main/README.md)
-- README blob SHA: a29baba18348bc157b2f692d0a56f1753f24e38b
-- README bytes captured: 26456
+- README blob SHA: 0021ea7294644ba4857be8317d8608839e9ce660
+- README bytes captured: 26943
 - README truncated at capture limit: False
 - Repository ID: 1253371464
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:20:01+00:00
+- Captured: 2026-12-16T05:42:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,7 +83,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,671,494 |
+| Python | 1,998,786 |
 
 ## Build and dependency manifest paths
 
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 132
-- Forks at capture: 13
-- Last updated: 2026-12-04T22:42:35Z
-- Last pushed: 2026-12-01T08:34:37Z
+- Stars at capture: 140
+- Forks at capture: 14
+- Last updated: 2026-12-13T02:50:34Z
+- Last pushed: 2026-12-12T07:12:21Z
 - Topics: automl, causal-inference, causal-ml, debiased-machine-learning, double-machine-learning, doubleml, econometrics, flaml, heterogeneous-treatment-effects, machine-learning, marketing-analytics, marketing-mix-modeling, meridian, pricing, promotion-analysis, python, retail-analytics, roi, sensitivity-analysis, treatment-effects
 
 ## Required manual review

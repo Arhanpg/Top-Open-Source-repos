@@ -1,0 +1,189 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T08:01:50+00:00'
+evidence_fingerprint: 3db9ecab9be8a3e25ad543fcc66395d406191e6490443f6515fc68ee0c6eaa2f
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/cocomic
+  repository_id: 644505831
+  url: https://github.com/amazon-science/cocomic
+  description: 'CoCoMIC: Code Completion By Jointly Modeling In-file and Cross-file Context'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-20T21:09:35Z'
+  stars: 19
+  readme_url: https://github.com/amazon-science/cocomic/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bccce1413aeeb32721eaf34b1200a209070f0e66
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - build_ts_lib.py
+  - ccfinder/build_crossfile_context.py
+  - ccfinder/cc_builder/build_context_graph.py
+  - ccfinder/cc_builder/retrieve_graph_nodes.py
+  repository_tree:
+    status: captured
+    sha: d2523a9f751d658ca5192715feeb374a582b7673
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository conatins the code for the paper CoCoMIC: Code Completion By Jointly Modeling In-file
+    and Cross-file Context at LREC-COLING 2024.'
+  why_used: 'CoCoMIC: Code Completion By Jointly Modeling In-file and Cross-file Context'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - GPUtil
+    - GitPython
+    - Levenshtein
+    - Markdown
+    - MarkupSafe
+    - Pillow
+    - PyYAML
+    - Werkzeug
+    - absl-py
+    - accelerate
+    - aiohttp
+    - aiosignal
+    - async-timeout
+    - attrs
+    - cachetools
+    - charset-normalizer
+    - click
+    - colorama
+    - cycler
+    - datasets
+    - deepspeed
+    - dill
+    - docker-pycreds
+    - filelock
+    - fonttools
+    - frozenlist
+    - fsspec
+    - fuzzywuzzy
+    - gitdb
+    - google-auth
+    - google-auth-oauthlib
+    - grpcio
+    - hjson
+    - huggingface-hub
+    - idna
+    - import-deps
+    - importlib-metadata
+    - joblib
+    - kiwisolver
+    - lightning-transformers
+    - lxml
+    - matplotlib
+    - multidict
+    - multiprocess
+    - networkx
+    - ninja
+    - nltk
+    - numpy
+    - oauthlib
+    - packaging
+    - pandas
+    - pathtools
+    - portalocker
+    - promise
+    - protobuf
+    - psutil
+    - py-cpuinfo
+    - pyDeprecate
+    - pyarrow
+    - pyasn1
+    - pyasn1-modules
+    - pybind11
+    - pydantic
+    - pylcs
+    - pyparsing
+    - python-dateutil
+    - pytorch-lightning
+    - pytz
+    - rapidfuzz
+    - regex
+    - requests
+    - requests-oauthlib
+    - responses
+    - rsa
+    - sacrebleu
+    - scipy
+    - sentencepiece
+    - sentry-sdk
+    - setproctitle
+    - shortuuid
+    - six
+    - smmap
+    - tabulate
+    - tensorboard
+    - tensorboard-data-server
+    - tensorboard-plugin-wit
+    - timeout-decorator
+    - tokenizers
+    - torchmetrics
+    - tqdm
+    - transformers
+    - tree-sitter
+    - typing_extensions
+    - ujson
+    - urllib3
+    - wandb
+    - xxhash
+    - yarl
+    - zipp
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build_ts_lib.py, ccfinder/build_crossfile_context.py,
+    ccfinder/cc_builder/build_context_graph.py, ccfinder/cc_builder/retrieve_graph_nodes.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/cocomic/blob/main/README.md
+  path: README.md
+  blob_sha: bccce1413aeeb32721eaf34b1200a209070f0e66
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: d4bd85524fd216740dcaf26914c68f3dc8fb4bd7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 90893
+- type: Git tree
+  status: captured
+  sha: d2523a9f751d658ca5192715feeb374a582b7673
+  truncated: false
+- type: source_file
+  path: build_ts_lib.py
+  blob_sha: 45e18c2857b549744f452d6b41e695051fb4f368
+  retrieved: true
+- type: source_file
+  path: ccfinder/build_crossfile_context.py
+  blob_sha: 8bbba5d3bbfb0b39e4d3000cc8b6c30719174721
+  retrieved: true
+- type: source_file
+  path: ccfinder/cc_builder/build_context_graph.py
+  blob_sha: c6dd87ec6a7f3cd5f8883be027d806e6eb965046
+  retrieved: true
+- type: source_file
+  path: ccfinder/cc_builder/retrieve_graph_nodes.py
+  blob_sha: 708f123c0140c523d38280806c379968915a4dbb
+  retrieved: true

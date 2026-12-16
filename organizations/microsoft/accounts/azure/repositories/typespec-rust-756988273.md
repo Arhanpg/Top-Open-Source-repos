@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:52:56+00:00
+- Captured: 2026-12-16T06:12:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,21 +48,22 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 1,829,401 |
-| TypeScript | 601,964 |
-| TypeSpec | 407,700 |
-| JavaScript | 20,925 |
+| Rust | 1,869,202 |
+| TypeScript | 697,744 |
+| TypeSpec | 418,031 |
+| JavaScript | 21,009 |
+| PowerShell | 1,869 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - packages/typespec-rust/package.json (capture: captured) — dependency clues: @azure-tools/azure-http-specs, @azure-tools/typespec-autorest, @azure-tools/typespec-azure-core, @azure-tools/typespec-azure-resource-manager, @azure-tools/typespec-azure-rulesets, @azure-tools/typespec-client-generator-core, @eslint/js, @types/node, @types/turndown, @typespec/compiler, @typespec/events, @typespec/http, @typespec/http-specs, @typespec/openapi, @typespec/rest, @typespec/spector, @typespec/sse, @typespec/streams, @typespec/versioning, @typespec/xml
+- eng/common/spelling/package.json (capture: captured) — dependency clues: cspell
 - packages/typespec-rust/test/Cargo.toml (capture: captured)
 - packages/typespec-rust/test/other/alternate_types/Cargo.toml (capture: captured) — dependency clues: azure_core, serde, time
 - packages/typespec-rust/test/other/client_option/Cargo.toml (capture: captured) — dependency clues: azure_core, serde, serde_json
 - packages/typespec-rust/test/other/colliding_locals/Cargo.toml (capture: captured) — dependency clues: async-trait, azure_core, serde
-- packages/typespec-rust/test/other/doc_tests/Cargo.toml (capture: captured) — dependency clues: azure_core, serde
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -76,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 11
 - Last updated: 2026-11-12T00:10:03Z
-- Last pushed: 2026-12-01T22:29:21Z
+- Last pushed: 2026-12-12T01:58:48Z
 - Topics: Not supplied
 
 ## Required manual review

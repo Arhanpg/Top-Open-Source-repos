@@ -6,7 +6,7 @@
 - Repository: [GoogleCloudPlatform/terraform-google-firebase](https://github.com/GoogleCloudPlatform/terraform-google-firebase)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/terraform-google-firebase/blob/main/README.md)
-- README blob SHA: 2a5fe7b733535f1111aa682d9c801e0e234b3024
+- README blob SHA: 2b28e89a8f29cff4db47f53e08e90c4f7f359695
 - README bytes captured: 6650
 - README truncated at capture limit: False
 - Repository ID: 1185392195
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:46:55+00:00
+- Captured: 2026-12-16T05:20:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,7 +65,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 63,177 |
+| HCL | 63,277 |
 | Go | 38,551 |
 | Makefile | 4,603 |
 | Shell | 2,830 |
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 7
-- Forks at capture: 6
-- Last updated: 2026-10-15T05:48:39Z
-- Last pushed: 2026-10-15T05:48:57Z
+- Stars at capture: 8
+- Forks at capture: 7
+- Last updated: 2026-12-08T20:01:03Z
+- Last pushed: 2026-12-08T18:36:08Z
 - Topics: cft-terraform, end-to-end
 
 ## Required manual review

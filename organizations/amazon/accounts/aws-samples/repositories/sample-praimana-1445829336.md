@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T10:22:14+00:00
+- Captured: 2026-12-16T05:52:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -98,7 +98,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-11-16T14:37:50Z
-- Last pushed: 2026-11-21T10:41:59Z
+- Last pushed: 2026-12-10T09:03:31Z
 - Topics: ai-assisted-development, ai-coding-assistant, aws, claude-code, codex, developer-experience, developer-productivity, developer-tool, hackathon, kiro-cli, teams, workshop
 
 ## Required manual review

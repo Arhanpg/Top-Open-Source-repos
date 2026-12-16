@@ -6,8 +6,8 @@
 - Repository: [aws/sagemaker-training-sessions-cookbook](https://github.com/aws/sagemaker-training-sessions-cookbook)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/sagemaker-training-sessions-cookbook/blob/main/README.md)
-- README blob SHA: f62fd6f2b5e08e903717ecd4fe27b71cf71b0037
-- README bytes captured: 9356
+- README blob SHA: de8eb48bab5fc5d91bb88f284b236ed3c8ae90c7
+- README bytes captured: 11861
 - README truncated at capture limit: False
 - Repository ID: 1334622193
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T05:59:35+00:00
+- Captured: 2026-12-16T04:26:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -42,6 +42,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Checkpoint (resumable)
 - Recipes
 - What a run produces
+- Estimate the cost before you train (RL recipes)
 - Deploy to SageMaker Inference
 - MLflow publishing (optional)
 - Writing your own recipe
@@ -71,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 874,844 |
+| Python | 886,924 |
 | Jupyter Notebook | 25,563 |
 | Shell | 7,472 |
 
@@ -91,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 9
-- Forks at capture: 0
-- Last updated: 2026-11-05T09:14:13Z
-- Last pushed: 2026-10-14T02:32:27Z
+- Stars at capture: 12
+- Forks at capture: 2
+- Last updated: 2026-12-11T19:10:21Z
+- Last pushed: 2026-12-11T20:04:34Z
 - Topics: Not supplied
 
 ## Required manual review

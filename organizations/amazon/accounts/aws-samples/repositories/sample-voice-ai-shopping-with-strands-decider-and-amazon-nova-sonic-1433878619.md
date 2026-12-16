@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-voice-ai-shopping-with-strands-decider-and-amazon-nova-sonic](https://github.com/aws-samples/sample-voice-ai-shopping-with-strands-decider-and-amazon-nova-sonic)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-voice-ai-shopping-with-strands-decider-and-amazon-nova-sonic/blob/main/README.md)
-- README blob SHA: bf749d34c7fcd7b1472601502be3f51f2462cf01
-- README bytes captured: 51859
+- README blob SHA: 035f363bf0140e8f752baafa1606f818795cf6ef
+- README bytes captured: 53608
 - README truncated at capture limit: False
 - Repository ID: 1433878619
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T08:29:46+00:00
+- Captured: 2026-12-16T06:47:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,9 +85,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 432,052 |
-| TypeScript | 180,830 |
+| TypeScript | 181,915 |
 | JavaScript | 40,699 |
-| Shell | 27,542 |
+| Shell | 28,544 |
 | CSS | 25,107 |
 | HTML | 17,720 |
 | Dockerfile | 5,611 |
@@ -115,7 +115,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-10-27T14:50:50Z
-- Last pushed: 2026-12-04T16:19:30Z
+- Last pushed: 2026-12-11T13:06:46Z
 - Topics: Not supplied
 
 ## Required manual review

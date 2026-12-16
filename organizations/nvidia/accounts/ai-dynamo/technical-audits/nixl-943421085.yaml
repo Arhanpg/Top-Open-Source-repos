@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T15:57:48+00:00'
-evidence_fingerprint: e39619a12e93b7089192af30f85b36d924295bbc04bb5e4aee658718fea3ad33
+generated_at: '2026-12-16T07:59:39+00:00'
+evidence_fingerprint: 824ac924bfaca834107d7a5f284cf2e982ce07a237c41bde6fa6a617667b33a6
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-06T08:38:36Z'
-  stars: 1400
+  pushed_at: '2026-12-13T13:55:34Z'
+  stars: 1415
   readme_url: https://github.com/ai-dynamo/nixl/blob/main/README.md
   readme_path: README.md
   readme_sha: b652b63f5caa876b8f445641f1c80372ffa97f3e
@@ -28,12 +28,12 @@ repository_metadata:
   - examples/rust/Cargo.toml
   source_files_inspected:
   - benchmark/nixlbench/src/main.cpp
-  - src/bindings/rust/src/lib.rs
-  - .ci/scripts/wheel_inspect/__main__.py
-  - .ci/scripts/wheel_inspect/cli.py
+  - runtime/store/bench/src/main.rs
+  - runtime/store/crates/allocator/src/lib.rs
+  - runtime/store/crates/ipc/src/completion/mod.rs
   repository_tree:
     status: captured
-    sha: 1174d5140dbfda70e425eb6081a618f2b10f3011
+    sha: bd9e8b1f17c9a373e0d89efc9214ea23fb526310
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -44,13 +44,14 @@ analysis:
   technology_stack:
     languages:
     - C++
+    - Rust
     - Python
     - Cuda
-    - Meson
     - Shell
-    - Rust
+    - Meson
     - Dockerfile
     - C
+    - D2
     - CSS
     - Groovy
     - Standard ML
@@ -90,7 +91,7 @@ analysis:
     infrastructure: []
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: benchmark/nixlbench/src/main.cpp,
-    src/bindings/rust/src/lib.rs, .ci/scripts/wheel_inspect/__main__.py, .ci/scripts/wheel_inspect/cli.py'
+    runtime/store/bench/src/main.rs, runtime/store/crates/allocator/src/lib.rs, runtime/store/crates/ipc/src/completion/mod.rs'
   setup_and_usage:
   - 'Installation from source: - uv: https://docs.astral.sh/uv/getting-started/installation/'
   - 'Installation from source: - tomlkit: https://pypi.org/project/tomlkit/'
@@ -120,7 +121,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: 8240aff1365f9fc4b7f74f4eab0601826bcb4f6a
+  blob_sha: a770f356fdee4102842a3f6d1fa02ea69c8b5041
   retrieved: true
 - type: manifest
   path: requirements.txt
@@ -128,7 +129,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: contrib/Dockerfile
-  blob_sha: 503ef70fb849f1020a2549e4bb2db29300d96fd7
+  blob_sha: 18c7f5bb94a1eb3c10870e5e4f089f8b4a61eccd
   retrieved: true
 - type: manifest
   path: benchmark/kvbench/pyproject.toml
@@ -140,35 +141,36 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    C++: 5651768
-    Python: 801159
-    Cuda: 378934
-    Meson: 284461
-    Shell: 264007
-    Rust: 243390
-    Dockerfile: 46677
-    C: 39152
-    CSS: 22477
-    Groovy: 15696
+    C++: 5983593
+    Rust: 3571692
+    Python: 1041822
+    Cuda: 417960
+    Shell: 290056
+    Meson: 288346
+    Dockerfile: 50862
+    C: 40030
+    D2: 26191
+    CSS: 22479
+    Groovy: 15708
     Standard ML: 12154
     MDX: 4901
 - type: Git tree
   status: captured
-  sha: 1174d5140dbfda70e425eb6081a618f2b10f3011
+  sha: bd9e8b1f17c9a373e0d89efc9214ea23fb526310
   truncated: false
 - type: source_file
   path: benchmark/nixlbench/src/main.cpp
   blob_sha: 4705866e5530c3438478b5806151875b6e8f7506
   retrieved: true
 - type: source_file
-  path: src/bindings/rust/src/lib.rs
-  blob_sha: 86bc0c5f74e13b5795468b29c41ff0f48f39fd40
+  path: runtime/store/bench/src/main.rs
+  blob_sha: 198cb5b007618741ea979487967578e38dc9f842
   retrieved: true
 - type: source_file
-  path: .ci/scripts/wheel_inspect/__main__.py
-  blob_sha: 472c74ee3921211fa3e6a9b4ce2b752aa030d939
+  path: runtime/store/crates/allocator/src/lib.rs
+  blob_sha: fb592e7af859ace932a219f99c4e0e404f48b350
   retrieved: true
 - type: source_file
-  path: .ci/scripts/wheel_inspect/cli.py
-  blob_sha: 55a9f9076c837445948cf06850ca9635971c75fc
+  path: runtime/store/crates/ipc/src/completion/mod.rs
+  blob_sha: 4ee4aad68f556c618211ce580dddaa6bd0f40a6e
   retrieved: true

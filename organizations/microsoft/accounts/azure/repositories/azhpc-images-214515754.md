@@ -6,8 +6,8 @@
 - Repository: [Azure/azhpc-images](https://github.com/Azure/azhpc-images)
 - Default branch: master
 - README: [Open upstream README](https://github.com/Azure/azhpc-images/blob/master/README.md)
-- README blob SHA: 068cd3f83e834eacbe175743f0128c11788c0f1f
-- README bytes captured: 12119
+- README blob SHA: 120ba16f5c5ba094c063b05eefe3a203d8e3c213
+- README bytes captured: 13432
 - README truncated at capture limit: False
 - Repository ID: 214515754
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:44:34+00:00
+- Captured: 2026-12-16T07:06:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,6 +36,10 @@ This is repository-owner metadata, not an independently verified technical summa
 - Sign in Azure CLI
 - Initialize Packer with Azure plugin
 - Kernel Update/Patching
+- Selecting a kernel source
+- 64K kernels for NVLink rackscale
+- Expected: 65536
+- Kernel updates after deployment
 - Collecting Diagnostics
 - Contributing
 
@@ -57,8 +61,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 459,554 |
-| HCL | 68,198 |
+| Shell | 460,981 |
+| HCL | 68,368 |
 | Python | 43,502 |
 | Cuda | 6,709 |
 
@@ -78,9 +82,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 133
-- Forks at capture: 114
+- Forks at capture: 115
 - Last updated: 2026-12-03T14:23:15Z
-- Last pushed: 2026-12-04T20:48:17Z
+- Last pushed: 2026-12-12T00:56:29Z
 - Topics: ai-image, alma-hpc, azhpc, centos-hpc, hpc-image, ubuntu-hpc
 
 ## Required manual review

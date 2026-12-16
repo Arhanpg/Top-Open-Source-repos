@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-digital-asset-samples](https://github.com/aws-samples/aws-digital-asset-samples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-digital-asset-samples/blob/main/README.md)
-- README blob SHA: 2a8a10f50b70c355c68b3ae063053ee9e89a0173
-- README bytes captured: 3345
+- README blob SHA: 650f9033fa67ab82e4465b6c8fb89eb7724d9943
+- README bytes captured: 3371
 - README truncated at capture limit: False
 - Repository ID: 1306789057
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T07:31:19+00:00
+- Captured: 2026-12-16T07:28:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,7 +51,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HTML | 29,610 |
+| CSS | 24,442 |
+| HTML | 14,430 |
 
 ## Build and dependency manifest paths
 
@@ -70,8 +71,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT-0
 - Stars at capture: 1
 - Forks at capture: 1
-- Last updated: 2026-08-14T21:14:10Z
-- Last pushed: 2026-08-14T21:14:05Z
+- Last updated: 2026-12-11T23:24:28Z
+- Last pushed: 2026-12-11T22:25:05Z
 - Topics: aws, aws-samples, blockchain, capital-markets, chainlink, cryptocurrency, defi, digital-assets, fintech, payments, price-feeds, proof-of-reserves, reference-architectures, settlement, smart-contracts, stablecoin, tokenization, web3
 
 ## Required manual review

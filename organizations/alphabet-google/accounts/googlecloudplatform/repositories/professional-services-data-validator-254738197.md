@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/professional-services-data-validator](https://github.com/GoogleCloudPlatform/professional-services-data-validator)
 - Default branch: develop
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/professional-services-data-validator/blob/develop/README.md)
-- README blob SHA: fb8d2f396fb4ab822b58ebc10e4cb516489298f6
-- README bytes captured: 53790
+- README blob SHA: d787a439192dfddbff696662bb69d5f46fdf183d
+- README bytes captured: 55292
 - README truncated at capture limit: False
 - Repository ID: 254738197
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:03:42+00:00
+- Captured: 2026-12-16T04:25:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -44,6 +44,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Custom Query Column Validations
 - Custom Query Row Validations
 - Dry Run Validation
+- Continue on Error
 - Random Row Validation
 - Running DVT at on-prem
 - Running DVT with YAML Configuration Files
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Grouped Columns
 - Hash, Concat, and Comparison Fields
 - Calculated Fields
-- Custom Calculated Fields
 
 ## README section evidence excerpts
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,647,242 |
+| Python | 1,658,454 |
 | TSQL | 61,739 |
 | PLSQL | 42,929 |
 | Shell | 7,717 |
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 537
-- Forks at capture: 184
-- Last updated: 2026-11-23T20:07:47Z
-- Last pushed: 2026-12-03T16:39:43Z
+- Stars at capture: 539
+- Forks at capture: 188
+- Last updated: 2026-12-08T02:25:56Z
+- Last pushed: 2026-12-10T18:48:15Z
 - Topics: Not supplied
 
 ## Required manual review

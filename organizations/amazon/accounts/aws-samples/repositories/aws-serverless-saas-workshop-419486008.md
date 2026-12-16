@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-serverless-saas-workshop](https://github.com/aws-samples/aws-serverless-saas-workshop)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-serverless-saas-workshop/blob/main/README.md)
-- README blob SHA: 6b3537cb14c99e6c8d62ab214087cc64c6d45967
-- README bytes captured: 1308
+- README blob SHA: 3785d3484eb3817bc154307d6d056a8eaaef9f69
+- README bytes captured: 6386
 - README truncated at capture limit: False
 - Repository ID: 419486008
 - Evidence state: evidence captured; manual review pending
@@ -23,15 +23,16 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T13:10:39+00:00
+- Captured: 2026-12-16T07:45:10+00:00
 
 ### Short excerpt (up to 300 words)
 
-> The goal of this workshop is to build a multi-tenant Software-as-a-Service (SaaS) solution using AWS Serverless Services, such as Amazon API Gateway, Amazon Cognito, AWS
+> **This affects you only
 
 ### README headings
 
 - AWS Serverless SaaS Workshop
+- Security notice for existing deployments (2026-12-08)
 - Starting the workshop
 - License
 
@@ -39,9 +40,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Introduction: AWS Serverless SaaS Workshop
+### Limitations and security: Security notice for existing deployments (2026-12-08)
 
-> The goal of this workshop is to build a multi-tenant Software-as-a-Service (SaaS) solution using AWS Serverless Services, such as Amazon API Gateway, Amazon Cognito, AWS
+> **This affects you only
 
 ## GitHub language statistics
 
@@ -80,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 163
 - Forks at capture: 83
 - Last updated: 2026-11-24T06:16:12Z
-- Last pushed: 2026-11-20T14:27:19Z
+- Last pushed: 2026-12-09T19:20:21Z
 - Topics: Not supplied
 
 ## Required manual review

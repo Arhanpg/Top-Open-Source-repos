@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:56:58+00:00
+- Captured: 2026-12-16T05:26:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 153,631 |
+| HCL | 153,606 |
 | Go | 52,284 |
 | Shell | 8,754 |
 | Makefile | 3,444 |
@@ -101,9 +101,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 140
-- Forks at capture: 64
+- Forks at capture: 65
 - Last updated: 2026-11-10T21:42:18Z
-- Last pushed: 2026-12-02T19:41:48Z
+- Last pushed: 2026-12-13T00:48:37Z
 - Topics: cft-terraform, developer-tools, end-to-end, security-identity
 
 ## Required manual review

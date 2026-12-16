@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-geospatial-kiro-power-pack](https://github.com/aws-samples/sample-geospatial-kiro-power-pack)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-geospatial-kiro-power-pack/blob/main/README.md)
-- README blob SHA: 5191e8ca88d10cc5b29edad312e1037b50975a03
-- README bytes captured: 36676
+- README blob SHA: 3e22b5acca4c5cb93118253442592c349e2316d1
+- README bytes captured: 38876
 - README truncated at capture limit: False
 - Repository ID: 1277219354
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T16:02:51+00:00
+- Captured: 2026-12-16T04:34:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,9 +83,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,307,348 |
+| Python | 2,847,476 |
+| HTML | 4,652 |
 | Makefile | 4,128 |
-| HTML | 4,042 |
 | Shell | 1,875 |
 
 ## Build and dependency manifest paths
@@ -111,7 +111,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 25
 - Forks at capture: 4
 - Last updated: 2026-11-10T02:22:42Z
-- Last pushed: 2026-11-19T16:23:01Z
+- Last pushed: 2026-12-10T21:11:57Z
 - Topics: Not supplied
 
 ## Required manual review

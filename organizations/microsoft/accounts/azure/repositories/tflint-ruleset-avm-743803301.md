@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T18:11:27+00:00
+- Captured: 2026-12-16T06:10:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 15
 - Last updated: 2026-10-28T17:03:22Z
-- Last pushed: 2026-11-24T20:33:36Z
+- Last pushed: 2026-12-08T20:32:37Z
 - Topics: azure, azureverifiedmodules, terraform, tflint, tflint-ruleset
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:07:03+00:00
+- Captured: 2026-12-16T04:09:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,8 +57,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 3,994,009 |
-| CSS | 80,129 |
+| TypeScript | 4,088,861 |
+| CSS | 81,860 |
 | JavaScript | 72,805 |
 | Shell | 956 |
 
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 2649
-- Forks at capture: 827
-- Last updated: 2026-12-01T15:52:35Z
-- Last pushed: 2026-12-04T21:43:11Z
+- Stars at capture: 2650
+- Forks at capture: 826
+- Last updated: 2026-12-10T04:42:02Z
+- Last pushed: 2026-12-11T16:40:39Z
 - Topics: code-review, github, pull-requests, vscode
 
 ## Required manual review

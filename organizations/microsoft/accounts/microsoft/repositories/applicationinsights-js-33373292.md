@@ -6,7 +6,7 @@
 - Repository: [microsoft/ApplicationInsights-JS](https://github.com/microsoft/ApplicationInsights-JS)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/ApplicationInsights-JS/blob/main/README.md)
-- README blob SHA: 6d8c5386539233a21f14cf79b55228fa64d74a86
+- README blob SHA: c9e59c7679c68d85f306f8aac0d026b6cf03a4cf
 - README bytes captured: 104592
 - README truncated at capture limit: False
 - Repository ID: 33373292
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:07:01+00:00
+- Captured: 2026-12-16T07:19:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,8 +80,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 7,089,009 |
-| JavaScript | 4,074,973 |
+| TypeScript | 7,106,115 |
+| JavaScript | 4,080,287 |
 | PowerShell | 173,029 |
 | HTML | 129,553 |
 | CSS | 7,441 |
@@ -108,10 +108,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 688
-- Forks at capture: 267
-- Last updated: 2026-12-03T06:56:09Z
-- Last pushed: 2026-12-04T22:31:38Z
+- Stars at capture: 689
+- Forks at capture: 268
+- Last updated: 2026-12-07T20:21:57Z
+- Last pushed: 2026-12-10T23:53:24Z
 - Topics: analytics, application-insights, azure, javascript, monitoring, observability, pageviews, sdk, typescript, usage
 
 ## Required manual review

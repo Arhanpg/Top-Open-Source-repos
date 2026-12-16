@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T06:41:54+00:00
+- Captured: 2026-12-16T07:42:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,8 +79,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 42
 - Forks at capture: 43
-- Last updated: 2026-11-05T20:45:26Z
-- Last pushed: 2026-11-18T06:23:12Z
+- Last updated: 2026-12-12T04:41:20Z
+- Last pushed: 2026-12-10T15:34:09Z
 - Topics: azure, https, hybrid-connections, relay, websocket
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-12T02:26:33+00:00
+- Captured: 2026-12-16T07:12:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,17 +50,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | C++ | 394,856 |
+| Groovy | 217,036 |
 | Java | 208,966 |
-| Groovy | 196,603 |
 | C | 176,472 |
 | JavaScript | 111,524 |
 | Python | 109,662 |
-| Shell | 70,440 |
+| Shell | 77,254 |
 | Swift | 54,524 |
 | Rust | 45,749 |
 | TypeScript | 44,136 |
 | Go | 29,221 |
-| CMake | 23,143 |
+| CMake | 23,513 |
 | Dockerfile | 4,204 |
 | HTML | 3,391 |
 | CSS | 1,674 |
@@ -91,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 82
 - Forks at capture: 47
 - Last updated: 2026-11-12T03:14:33Z
-- Last pushed: 2026-12-05T20:32:36Z
+- Last pushed: 2026-12-11T23:49:19Z
 - Topics: Not supplied
 
 ## Required manual review

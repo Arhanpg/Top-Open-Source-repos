@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-15T09:49:32+00:00
+Updated: 2026-12-16T08:15:08+00:00
 
 ## Status counts
 
-- evidence_only: 215
+- evidence_only: 222
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -222,6 +222,13 @@ Updated: 2026-12-15T09:49:32+00:00
 | microservices-webapp-128466427 | evidence_only | [microservices-webapp-128466427.md](microservices-webapp-128466427.md) | [microservices-webapp-128466427.yaml](microservices-webapp-128466427.yaml) |
 | mqtt-loadtest-12493596 | evidence_only | [mqtt-loadtest-12493596.md](mqtt-loadtest-12493596.md) | [mqtt-loadtest-12493596.yaml](mqtt-loadtest-12493596.yaml) |
 | naip-on-aws-75421061 | evidence_only | [naip-on-aws-75421061.md](naip-on-aws-75421061.md) | [naip-on-aws-75421061.yaml](naip-on-aws-75421061.yaml) |
+| opsworks-capistrano-35449925 | evidence_only | [opsworks-capistrano-35449925.md](opsworks-capistrano-35449925.md) | [opsworks-capistrano-35449925.yaml](opsworks-capistrano-35449925.yaml) |
+| opsworks-first-cookbook-16785578 | evidence_only | [opsworks-first-cookbook-16785578.md](opsworks-first-cookbook-16785578.md) | [opsworks-first-cookbook-16785578.yaml](opsworks-first-cookbook-16785578.yaml) |
+| oss-datastore-187717642 | evidence_only | [oss-datastore-187717642.md](oss-datastore-187717642.md) | [oss-datastore-187717642.yaml](oss-datastore-187717642.yaml) |
+| pipeformer-170766502 | evidence_only | [pipeformer-170766502.md](pipeformer-170766502.md) | [pipeformer-170766502.yaml](pipeformer-170766502.yaml) |
+| pocket-etl-125470537 | evidence_only | [pocket-etl-125470537.md](pocket-etl-125470537.md) | [pocket-etl-125470537.yaml](pocket-etl-125470537.yaml) |
+| private-emi-testrepo-staging-631022057 | evidence_only | [private-emi-testrepo-staging-631022057.md](private-emi-testrepo-staging-631022057.md) | [private-emi-testrepo-staging-631022057.yaml](private-emi-testrepo-staging-631022057.yaml) |
+| railsconf2013-tech-demo-9795443 | evidence_only | [railsconf2013-tech-demo-9795443.md](railsconf2013-tech-demo-9795443.md) | [railsconf2013-tech-demo-9795443.yaml](railsconf2013-tech-demo-9795443.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |
 | template-apache-2-0-207914588 | evidence_only | [template-apache-2-0-207914588.md](template-apache-2-0-207914588.md) | [template-apache-2-0-207914588.yaml](template-apache-2-0-207914588.yaml) |
 | template-apache-2-0-lambda-mit-0-224014226 | evidence_only | [template-apache-2-0-lambda-mit-0-224014226.md](template-apache-2-0-lambda-mit-0-224014226.md) | [template-apache-2-0-lambda-mit-0-224014226.yaml](template-apache-2-0-lambda-mit-0-224014226.yaml) |

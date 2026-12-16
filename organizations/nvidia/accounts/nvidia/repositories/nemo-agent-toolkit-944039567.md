@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/NeMo-Agent-Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit)
 - Default branch: develop
 - README: [Open upstream README](https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/develop/README.md)
-- README blob SHA: ef05f7b82096ea5a0e671bedb114f3280153834c
-- README bytes captured: 18518
+- README blob SHA: 8b2e2ec0ee813756b2dd90f10c87b875cd7c115d
+- README bytes captured: 17349
 - README truncated at capture limit: False
 - Repository ID: 944039567
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:03:46+00:00
+- Captured: 2026-12-16T05:11:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,7 +37,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - 🚀 Installation
 - 🌟 Hello World Example
 - 📚 Additional Resources
-- 🛣️ Roadmap
 - 📊 Telemetry
 - How consent works
 - What is collected
@@ -67,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 13,188,083 |
+| Python | 13,190,698 |
 | Shell | 48,165 |
 | Dockerfile | 4,819 |
 | Jinja | 3,351 |
@@ -88,14 +87,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2722
+- Stars at capture: 2725
 - Forks at capture: 848
-- Last updated: 2026-12-05T23:17:49Z
-- Last pushed: 2026-12-05T18:22:52Z
+- Last updated: 2026-12-10T08:56:37Z
+- Last pushed: 2026-12-08T00:55:14Z
 - Topics: Not supplied
 
 ## Required manual review

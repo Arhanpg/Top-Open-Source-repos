@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T21:56:56+00:00
+- Captured: 2026-12-16T03:51:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,20 +58,20 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,787,293 |
+| Python | 3,794,425 |
 | TypeScript | 1,643,837 |
-| Starlark | 144,043 |
+| Starlark | 150,762 |
 | HTML | 111,075 |
 | SCSS | 85,136 |
 | HCL | 63,825 |
-| Dockerfile | 51,972 |
+| Dockerfile | 52,922 |
 | Shell | 4,212 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- ilm/deployment/requirements.txt (capture: captured) — dependency clues: absl-py, aiofiles, aiohappyeyeballs, aiohttp, aiosignal, annotated-types, anyio, apache-beam, asn1crypto, attrs, beartype, betterproto, cachetools, certifi, cffi, charset-normalizer, cloud-sql-python-connector, cryptography, dataclasses-json, distro
+- ilm/deployment/requirements.txt (capture: captured) — dependency clues: absl-py, aiohappyeyeballs, aiohttp, aiosignal, annotated-types, anyio, apache-beam, asn1crypto, attrs, beartype, cachetools, certifi, cffi, charset-normalizer, cloud-sql-python-connector, cryptography, dataclasses-json, distro, dnspython, docstring-parser
 - pathology/dicom_proxy/Dockerfile (capture: captured)
 - pathology/dicom_proxy/requirements.txt (capture: captured) — dependency clues: absl-py, blinker, brotli, cachetools, certifi, cffi, charset-normalizer, click, cryptography, dataclasses-json, ez-wsi-dicomweb, flask, flask-compress, google-api-core, google-api-python-client, google-auth, google-auth-httplib2, google-cloud-appengine-logging, google-cloud-audit-log, google-cloud-core
 - pathology/transformation_pipeline/Dockerfile (capture: captured)
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 29
+- Stars at capture: 30
 - Forks at capture: 15
-- Last updated: 2026-10-31T15:33:43Z
-- Last pushed: 2026-11-23T15:46:59Z
+- Last updated: 2026-12-03T23:20:35Z
+- Last pushed: 2026-12-08T16:28:12Z
 - Topics: dicom, healthcare, medical-imaging, pathology
 
 ## Required manual review

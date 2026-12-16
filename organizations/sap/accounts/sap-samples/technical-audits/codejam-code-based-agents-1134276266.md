@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T13:08:43+00:00
+- Generated: 2026-12-16T08:04:55+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: project/JavaScript/solution/package.json, project/JavaScript/starter-project/package.json, project/Python-LangGraph/solution/requirements.txt, project/Python/solution/requirements.txt
 - Sampled source files: project/JavaScript/solution/src/server.ts, project/Python-LangGraph/solution/main.py, project/Python-LangGraph/solution/server.py, project/Python/solution/main.py
 - Git tree state: captured
-- Evidence fingerprint: 3b341d662ea64dc6dc5a62e173d26c10fb648bb4de536ff48737e1589729844b
+- Evidence fingerprint: fb9e0056f661fdadfb8298f7317e2495af88b60ffc91f01ac2f96e8224ff406d
 
 ## Unverified / unknown
 

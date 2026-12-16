@@ -6,8 +6,8 @@
 - Repository: [microsoft/webui-benchmarks](https://github.com/microsoft/webui-benchmarks)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/webui-benchmarks/blob/main/README.md)
-- README blob SHA: 13f56e344faf5afd7a605b38edf2c067152ce93e
-- README bytes captured: 21347
+- README blob SHA: 34de504c684b4211bec3886ee8d9818112051e84
+- README bytes captured: 21442
 - README truncated at capture limit: False
 - Repository ID: 1346590607
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T09:23:14+00:00
+- Captured: 2026-12-16T05:11:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,22 +56,22 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 1,225,737 |
-| Rust | 194,595 |
-| TypeScript | 52,200 |
-| Vue | 47,624 |
-| HTML | 47,409 |
-| CSS | 44,099 |
-| Svelte | 29,166 |
-| Astro | 4,305 |
-| Dockerfile | 2,042 |
+| JavaScript | 1,388,022 |
+| Rust | 194,790 |
+| TypeScript | 60,142 |
+| HTML | 47,889 |
+| Vue | 47,601 |
+| CSS | 45,603 |
+| Svelte | 29,392 |
+| Astro | 4,428 |
+| Dockerfile | 2,043 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Cargo.toml (capture: captured)
-- package.json (capture: captured) — dependency clues: @astrojs/node, @astrojs/preact, @lit-labs/router, @lit-labs/ssr, @lit-labs/ssr-client, @microsoft/fast-element, @microsoft/webui, @microsoft/webui-delivery, @microsoft/webui-framework, @playwright/test, @solidjs/router, @sveltejs/adapter-node, @sveltejs/kit, @sveltejs/vite-plugin-svelte, @tanstack/react-router, @vue/compiler-sfc, @vue/server-renderer, astro, autocannon, bun
+- package.json (capture: captured) — dependency clues: @astrojs/node, @astrojs/preact, @lit-labs/router, @lit-labs/ssr, @lit-labs/ssr-client, @microsoft/fast-element, @microsoft/webui, @microsoft/webui-delivery, @microsoft/webui-framework, @playwright/test, @solidjs/compiler, @solidjs/router, @solidjs/web, @sveltejs/adapter-node, @sveltejs/kit, @sveltejs/vite-plugin-svelte, @tanstack/react-router, @vue/compiler-sfc, @vue/server-renderer, astro
 - todo/demo/Dockerfile (capture: captured)
 - todo/apps/astro/package.json (capture: captured)
 - todo/apps/next/package.json (capture: captured)
@@ -87,9 +87,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 1
-- Forks at capture: 1
-- Last updated: 2026-11-27T15:58:50Z
-- Last pushed: 2026-12-02T04:59:35Z
+- Forks at capture: 2
+- Last updated: 2026-12-12T04:20:54Z
+- Last pushed: 2026-12-12T06:18:56Z
 - Topics: Not supplied
 
 ## Required manual review

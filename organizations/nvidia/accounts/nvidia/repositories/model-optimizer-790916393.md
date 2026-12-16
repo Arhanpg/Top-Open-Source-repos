@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:51:46+00:00
+- Captured: 2026-12-16T05:01:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,12 +65,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 18,620,904 |
-| Shell | 182,897 |
-| Cuda | 163,465 |
+| Python | 19,632,067 |
+| Shell | 185,647 |
+| Cuda | 181,595 |
 | Jinja | 40,517 |
-| C++ | 30,599 |
-| Standard ML | 11,090 |
+| C++ | 32,729 |
+| Standard ML | 15,703 |
 | Jupyter Notebook | 5,071 |
 | C | 2,748 |
 
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 5735
-- Forks at capture: 859
-- Last updated: 2026-12-06T03:22:18Z
-- Last pushed: 2026-12-06T00:38:12Z
+- Stars at capture: 5784
+- Forks at capture: 878
+- Last updated: 2026-12-13T12:48:55Z
+- Last pushed: 2026-12-13T13:22:45Z
 - Topics: Not supplied
 
 ## Required manual review

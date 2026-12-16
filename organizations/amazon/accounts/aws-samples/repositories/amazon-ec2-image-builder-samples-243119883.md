@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-12T02:23:21+00:00
+- Captured: 2026-12-16T07:10:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 134
 - Forks at capture: 75
 - Last updated: 2026-12-03T20:24:14Z
-- Last pushed: 2026-12-05T18:17:12Z
+- Last pushed: 2026-12-09T03:06:15Z
 - Topics: amazon, ec2, image-builder
 
 ## Required manual review

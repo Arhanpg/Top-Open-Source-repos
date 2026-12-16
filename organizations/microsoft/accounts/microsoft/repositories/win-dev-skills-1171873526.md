@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T09:30:49+00:00
+- Captured: 2026-12-16T05:13:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 523
-- Forks at capture: 45
-- Last updated: 2026-12-06T00:24:22Z
-- Last pushed: 2026-12-01T01:10:09Z
+- Stars at capture: 530
+- Forks at capture: 46
+- Last updated: 2026-12-13T08:17:56Z
+- Last pushed: 2026-12-07T22:06:43Z
 - Topics: agent, agent-skills, copilot, copilot-cli, ghcp, skills, winappsdk, winui3, winui3-app, xaml
 
 ## Required manual review

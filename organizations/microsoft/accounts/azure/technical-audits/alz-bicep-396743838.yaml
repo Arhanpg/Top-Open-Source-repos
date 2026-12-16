@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-14T09:22:26+00:00'
-evidence_fingerprint: 70bd9f90dd174209940f00db521adabd951fead9aeb4b1908fa59a71dceb0183
+generated_at: '2026-12-16T08:11:22+00:00'
+evidence_fingerprint: 56c33f0f9d7090f5661fe8220f7e1b0613973c79817d0dc278dc22429366e4f1
 repository_metadata:
   company: Microsoft
   account: Azure
@@ -24,7 +24,7 @@ repository_metadata:
   source_files_inspected: []
   repository_tree:
     status: captured
-    sha: 4f4e74d3b049fe46559d4d51863e9377bb1d5695
+    sha: 7c934ce87aa1f01ae8f6fe88a771ab9f2c8bb778
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -41,7 +41,9 @@ analysis:
     deploy the Azure Landing Zone conceptual architecture in a modular approach. https://aka.ms/alz/docs
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Bicep
+    - PowerShell
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -71,8 +73,10 @@ evidence_sources:
   blob_sha: 52f3672b66d6b94cad9328c7b2e7a223217c2f04
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Bicep: 961670
+    PowerShell: 22516
 - type: Git tree
   status: captured
-  sha: 4f4e74d3b049fe46559d4d51863e9377bb1d5695
+  sha: 7c934ce87aa1f01ae8f6fe88a771ab9f2c8bb778
   truncated: false

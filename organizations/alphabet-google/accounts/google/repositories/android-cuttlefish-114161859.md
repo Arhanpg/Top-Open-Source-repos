@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T11:59:18+00:00
+- Captured: 2026-12-16T04:22:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,20 +52,20 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 8,131,728 |
-| C | 1,110,987 |
-| Go | 740,053 |
-| Starlark | 688,917 |
-| Rust | 345,691 |
-| Shell | 268,815 |
-| JavaScript | 107,412 |
+| C++ | 8,335,628 |
+| C | 1,089,217 |
+| Starlark | 747,677 |
+| Go | 745,008 |
+| Rust | 393,212 |
+| Shell | 270,498 |
+| JavaScript | 123,370 |
 | TypeScript | 35,490 |
-| HTML | 24,271 |
+| HTML | 28,301 |
 | Python | 17,768 |
-| CSS | 12,939 |
+| CSS | 17,296 |
 | Makefile | 9,932 |
 | SCSS | 5,176 |
-| Dockerfile | 4,935 |
+| Dockerfile | 5,123 |
 | GLSL | 1,258 |
 | Go Template | 135 |
 
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 763
-- Forks at capture: 274
-- Last updated: 2026-12-03T03:50:33Z
-- Last pushed: 2026-12-05T03:42:50Z
+- Stars at capture: 767
+- Forks at capture: 277
+- Last updated: 2026-12-13T12:56:15Z
+- Last pushed: 2026-12-11T21:52:15Z
 - Topics: android
 
 ## Required manual review

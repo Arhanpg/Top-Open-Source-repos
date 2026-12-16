@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-15T09:49:18+00:00
+Updated: 2026-12-16T08:15:12+00:00
 
 ## Status counts
 
-- evidence_only: 206
+- evidence_only: 213
 - insufficient_evidence: 5
 
 ## Repository dossiers
@@ -222,3 +222,10 @@ Updated: 2026-12-15T09:49:18+00:00
 | terraform-aws-sagemaker-endpoint-889153953 | evidence_only | [terraform-aws-sagemaker-endpoint-889153953.md](terraform-aws-sagemaker-endpoint-889153953.md) | [terraform-aws-sagemaker-endpoint-889153953.yaml](terraform-aws-sagemaker-endpoint-889153953.yaml) |
 | terraform-aws-sagemaker-unified-studio-1072552682 | evidence_only | [terraform-aws-sagemaker-unified-studio-1072552682.md](terraform-aws-sagemaker-unified-studio-1072552682.md) | [terraform-aws-sagemaker-unified-studio-1072552682.yaml](terraform-aws-sagemaker-unified-studio-1072552682.yaml) |
 | terraform-aws-sce-core-784359286 | evidence_only | [terraform-aws-sce-core-784359286.md](terraform-aws-sce-core-784359286.md) | [terraform-aws-sce-core-784359286.yaml](terraform-aws-sce-core-784359286.yaml) |
+| terraform-aws-sce-tf-community-784359534 | evidence_only | [terraform-aws-sce-tf-community-784359534.md](terraform-aws-sce-tf-community-784359534.md) | [terraform-aws-sce-tf-community-784359534.yaml](terraform-aws-sce-tf-community-784359534.yaml) |
+| terraform-aws-security-hub-633606744 | evidence_only | [terraform-aws-security-hub-633606744.md](terraform-aws-security-hub-633606744.md) | [terraform-aws-security-hub-633606744.yaml](terraform-aws-security-hub-633606744.yaml) |
+| terraform-aws-serverless-streamlit-app-827394867 | evidence_only | [terraform-aws-serverless-streamlit-app-827394867.md](terraform-aws-serverless-streamlit-app-827394867.md) | [terraform-aws-serverless-streamlit-app-827394867.yaml](terraform-aws-serverless-streamlit-app-827394867.yaml) |
+| terraform-aws-shield-advanced-678897157 | evidence_only | [terraform-aws-shield-advanced-678897157.md](terraform-aws-shield-advanced-678897157.md) | [terraform-aws-shield-advanced-678897157.yaml](terraform-aws-shield-advanced-678897157.yaml) |
+| terraform-aws-storagegateway-470208038 | evidence_only | [terraform-aws-storagegateway-470208038.md](terraform-aws-storagegateway-470208038.md) | [terraform-aws-storagegateway-470208038.yaml](terraform-aws-storagegateway-470208038.yaml) |
+| terraform-aws-swift-digital-connectivity-449769482 | evidence_only | [terraform-aws-swift-digital-connectivity-449769482.md](terraform-aws-swift-digital-connectivity-449769482.md) | [terraform-aws-swift-digital-connectivity-449769482.yaml](terraform-aws-swift-digital-connectivity-449769482.yaml) |
+| terraform-aws-tf-cloud-agents-764898023 | evidence_only | [terraform-aws-tf-cloud-agents-764898023.md](terraform-aws-tf-cloud-agents-764898023.md) | [terraform-aws-tf-cloud-agents-764898023.yaml](terraform-aws-tf-cloud-agents-764898023.yaml) |

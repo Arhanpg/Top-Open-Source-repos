@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:51:04+00:00
+- Captured: 2026-12-16T06:47:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,9 +66,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 663,894 |
+| Python | 876,031 |
 | Go Template | 28,183 |
-| Shell | 12,241 |
+| Shell | 13,071 |
 
 ## Build and dependency manifest paths
 
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 12
+- Stars at capture: 13
 - Forks at capture: 13
-- Last updated: 2026-10-02T18:23:47Z
-- Last pushed: 2026-12-04T00:49:09Z
+- Last updated: 2026-12-08T17:52:42Z
+- Last pushed: 2026-12-12T00:12:26Z
 - Topics: Not supplied
 
 ## Required manual review

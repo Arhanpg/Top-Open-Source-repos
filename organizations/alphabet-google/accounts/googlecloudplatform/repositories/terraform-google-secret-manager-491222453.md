@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:55:45+00:00
+- Captured: 2026-12-16T05:25:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 54
 - Forks at capture: 45
 - Last updated: 2026-10-08T06:48:04Z
-- Last pushed: 2026-12-04T15:03:43Z
+- Last pushed: 2026-12-10T14:21:18Z
 - Topics: cft-terraform, gcp, kms, pubsub, security-identity, terraform-module
 
 ## Required manual review

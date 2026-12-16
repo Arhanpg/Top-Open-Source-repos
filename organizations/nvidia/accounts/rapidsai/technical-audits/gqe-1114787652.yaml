@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T16:12:37+00:00'
-evidence_fingerprint: c27085a53f58c512b4bc758db6864950208d38d6c6998b9b8d258dd2c3f9aca3
+generated_at: '2026-12-16T08:12:12+00:00'
+evidence_fingerprint: 3ddb3d1aee7962cdb94f08e893810f2db74b48d6ffc727ff54d209cc9def0473
 repository_metadata:
   company: NVIDIA
   account: rapidsai
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-02T00:29:27Z'
-  stars: 67
+  pushed_at: '2026-12-09T21:54:22Z'
+  stars: 68
   readme_url: https://github.com/rapidsai/gqe/blob/main/README.md
   readme_path: README.md
-  readme_sha: a48e69448dda76736ee0a35433b2d1daa54eb169
+  readme_sha: d9766e45ab30e037aabc6ffd4c8359d2367ae9bc
   manifest_paths:
   - CMakeLists.txt
   - Dockerfile
@@ -33,7 +33,7 @@ repository_metadata:
   - rust/gqe-cli/src/substrait_ext/mod.rs
   repository_tree:
     status: captured
-    sha: db7f3e644050cad9765bb674a512a01a80787946
+    sha: 1d1c27633a07b64419b9d98706969e35c677e768
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -46,12 +46,6 @@ analysis:
       flow. See docs/substrait_producer/README.md.'
     description: '**Offline Substrait plan producer** — generates Substrait binary plans from SQL outside the client-server
       flow. See docs/substrait_producer/README.md.'
-    evidence:
-    - README.md#Experimental features
-  - name: '**Customized Parquet reader** — a prototype reader that is more performant but limited in functionality.
-      See docs/customized_parquet_reader/README.md.'
-    description: '**Customized Parquet reader** — a prototype reader that is more performant but limited in functionality.
-      See docs/customized_parquet_reader/README.md.'
     evidence:
     - README.md#Experimental features
   - name: '**Query compiler** — MLIR-based JIT that compiles relational operators into used NVVM IR kernels. See
@@ -67,6 +61,7 @@ analysis:
     - CMake
     - Rust
     - Python
+    - LLVM TableGen
     - Shell
     - Dockerfile
     frameworks_and_libraries: []
@@ -90,15 +85,15 @@ evidence_sources:
 - type: README
   url: https://github.com/rapidsai/gqe/blob/main/README.md
   path: README.md
-  blob_sha: a48e69448dda76736ee0a35433b2d1daa54eb169
+  blob_sha: d9766e45ab30e037aabc6ffd4c8359d2367ae9bc
   retrieved: true
 - type: manifest
   path: CMakeLists.txt
-  blob_sha: 920cd6b3f9259838da5aa6330f569b190e3e05f2
+  blob_sha: c8433771ad59eb253fcc48f7f2710915efcd0a86
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: 0c6e195bedcc67567d486b8f5773bad7c81d3faa
+  blob_sha: 3adea8e5cb69ed4686d4bbd4366ae0f710d741ee
   retrieved: true
 - type: manifest
   path: .devcontainer/Dockerfile
@@ -114,20 +109,21 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: proto/CMakeLists.txt
-  blob_sha: 68f9abd56e5ce77103c2a9399326f7856ded0f73
+  blob_sha: 199dedd477c216dbec59128176b456282cf4d8d0
   retrieved: true
 - type: GitHub Languages API
   values:
-    C++: 7372747
-    Cuda: 676478
-    CMake: 144441
-    Rust: 121283
-    Python: 53686
-    Shell: 34167
-    Dockerfile: 5347
+    C++: 7889531
+    Cuda: 637862
+    CMake: 151235
+    Rust: 150129
+    Python: 51571
+    LLVM TableGen: 17949
+    Shell: 15627
+    Dockerfile: 5913
 - type: Git tree
   status: captured
-  sha: db7f3e644050cad9765bb674a512a01a80787946
+  sha: 1d1c27633a07b64419b9d98706969e35c677e768
   truncated: false
 - type: source_file
   path: rust/gqe-cli/src/flight_ext/mod.rs
@@ -135,7 +131,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: rust/gqe-cli/src/lib.rs
-  blob_sha: 3d0e389cea4fa32c78e0624ed797c2a76cc2b6ee
+  blob_sha: 8f877d03fa7678ec9f38cd65ccc1a311acb35bd8
   retrieved: true
 - type: source_file
   path: rust/gqe-cli/src/main.rs

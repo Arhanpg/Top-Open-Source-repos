@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-client-web](https://github.com/microsoft/amplifier-client-web)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-client-web/blob/main/README.md)
-- README blob SHA: 5d68332fb77c2d84adf3f717170608d643993f90
-- README bytes captured: 19988
+- README blob SHA: ee1d28db3781a5c2657e11ebb40e38d1844f4b75
+- README bytes captured: 25032
 - README truncated at capture limit: False
 - Repository ID: 1451883461
 - Evidence state: evidence captured; manual review pending
@@ -23,17 +23,18 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:52:16+00:00
+- Captured: 2026-12-16T06:51:33+00:00
 
 ### Short excerpt (up to 300 words)
 
-> The browser interface for Amplifier Unified: conversations, workspaces, tool activity, and interactive work surfaces. The client connects to a Unified host over HTTP, server-sent events,
+> The browser interface for Amplifier: conversations, workspaces, tool activity, and interactive work surfaces. The client connects to a Unified host over HTTP, server-sent events, and
 
 ### README headings
 
 - Amplifier Web Client
 - Get started
 - Computers and screen sharing
+- Connected tools, Apps and private input
 - Switching between chats
 - Cancel a response
 - Finding settings
@@ -52,7 +53,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Introduction: Amplifier Web Client
 
-> The browser interface for Amplifier Unified: conversations, workspaces, tool activity, and interactive work surfaces. The client connects to a Unified host over HTTP, server-sent events,
+> The browser interface for Amplifier: conversations, workspaces, tool activity, and interactive work surfaces. The client connects to a Unified host over HTTP, server-sent events, and
 
 ## GitHub language statistics
 
@@ -60,16 +61,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 10,570,943 |
-| CSS | 365,854 |
+| JavaScript | 11,155,290 |
+| CSS | 391,563 |
 | Python | 45,699 |
-| HTML | 6,618 |
+| HTML | 7,474 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @modelcontextprotocol/client, @modelcontextprotocol/ext-apps, @playwright/test, @viz-js/viz, babylonjs, dompurify, highlight.js, lucide-react, mermaid, pdfjs-dist, prosemirror-commands, prosemirror-history, prosemirror-inputrules, prosemirror-keymap, prosemirror-markdown, prosemirror-model, prosemirror-schema-list, prosemirror-state, prosemirror-view, react
+- package.json (capture: captured) — dependency clues: @modelcontextprotocol/client, @modelcontextprotocol/core, @modelcontextprotocol/ext-apps, @playwright/test, @viz-js/viz, babylonjs, dompurify, highlight.js, lucide-react, mermaid, pdfjs-dist, prosemirror-commands, prosemirror-history, prosemirror-inputrules, prosemirror-keymap, prosemirror-markdown, prosemirror-model, prosemirror-schema-list, prosemirror-state, prosemirror-view
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -83,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 1
 - Last updated: 2026-12-01T08:04:32Z
-- Last pushed: 2026-12-06T05:06:40Z
+- Last pushed: 2026-12-13T14:06:23Z
 - Topics: Not supplied
 
 ## Required manual review

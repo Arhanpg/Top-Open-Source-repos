@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:34:37+00:00
+- Captured: 2026-12-16T06:13:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1
+- Stars at capture: 4
 - Forks at capture: 2
-- Last updated: 2026-10-08T06:54:37Z
-- Last pushed: 2026-12-05T23:43:39Z
+- Last updated: 2026-12-10T06:09:46Z
+- Last pushed: 2026-12-08T12:43:10Z
 - Topics: agent-memory, agentic-ai, ai-in-education, azure-ai-foundry, guardrails, multi-agent-systems, personalized-learning, teaching-assistants
 
 ## Required manual review

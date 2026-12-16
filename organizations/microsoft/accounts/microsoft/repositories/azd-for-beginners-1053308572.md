@@ -6,8 +6,8 @@
 - Repository: [microsoft/AZD-for-beginners](https://github.com/microsoft/AZD-for-beginners)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/AZD-for-beginners/blob/main/README.md)
-- README blob SHA: d81dd9d27098b81150f978885009492a13c2885e
-- README bytes captured: 55784
+- README blob SHA: b5e526f2daa9b27b1610596041d4372e6b4d3564
+- README bytes captured: 58626
 - README truncated at capture limit: False
 - Repository ID: 1053308572
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:16:13+00:00
+- Captured: 2026-12-16T07:32:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -34,6 +34,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - AZD For Beginners: A Structured Learning Journey
 - Automated Translations (Always Up-to-Date)
 - 🆕 What's New in azd Today
+- What the December sample checks mean for your learning
 - 🚀 What is Azure Developer CLI (azd)?
 - The Magic of `azd up`
 - This single command does everything:
@@ -59,8 +60,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Optional if you plan to use Azure CLI commands directly in this course
 - Required for AZD workflows
 - Step 3: Deploy Your First App
-- Initialize from a template
-- Deploy to Azure (creates everything!)
+- From a checkout of this repository; Docker must be running
 
 ## README section evidence excerpts
 
@@ -93,11 +93,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- examples/azure-openai-chat/src/requirements.txt (capture: captured) — dependency clues: openai, python-dotenv
+- examples/azure-openai-chat/src/requirements.txt (capture: captured) — dependency clues: azure-identity, openai
 - examples/container-app/simple-flask-api/src/Dockerfile (capture: captured)
 - examples/container-app/simple-flask-api/src/requirements.txt (capture: captured) — dependency clues: Flask, Werkzeug, gunicorn
 - examples/database-app/src/web/Dockerfile (capture: captured)
-- examples/database-app/src/web/requirements.txt (capture: captured) — dependency clues: Flask, gunicorn, opencensus-ext-azure, pyodbc
+- examples/database-app/src/web/requirements.txt (capture: captured) — dependency clues: Flask, azure-identity, gunicorn, microsoft-opentelemetry, pyodbc
 - examples/container-app/microservices/src/api-gateway/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -111,8 +111,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 204
 - Forks at capture: 86
-- Last updated: 2026-12-05T23:18:14Z
-- Last pushed: 2026-12-04T20:01:22Z
+- Last updated: 2026-12-09T23:03:08Z
+- Last pushed: 2026-12-12T21:53:54Z
 - Topics: Not supplied
 
 ## Required manual review

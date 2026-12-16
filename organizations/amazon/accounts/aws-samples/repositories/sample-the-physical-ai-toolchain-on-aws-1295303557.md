@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-the-physical-ai-toolchain-on-aws](https://github.com/aws-samples/sample-the-physical-ai-toolchain-on-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-the-physical-ai-toolchain-on-aws/blob/main/README.md)
-- README blob SHA: a5c153a1e89b90d59b4421e7ff215013bb443477
-- README bytes captured: 11175
+- README blob SHA: be464f4da42d3c36490fc41256c75309eefc4e6d
+- README bytes captured: 11565
 - README truncated at capture limit: False
 - Repository ID: 1295303557
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T07:58:35+00:00
+- Captured: 2026-12-16T06:38:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,12 +63,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,002,149 |
-| Shell | 353,289 |
-| HCL | 352,913 |
-| TypeScript | 103,266 |
+| Python | 3,081,455 |
+| HCL | 379,225 |
+| Shell | 363,249 |
+| TypeScript | 104,046 |
 | Jupyter Notebook | 67,427 |
-| Dockerfile | 40,670 |
+| Dockerfile | 56,683 |
 | Go Template | 783 |
 
 ## Build and dependency manifest paths
@@ -91,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 73
+- Stars at capture: 74
 - Forks at capture: 29
-- Last updated: 2026-12-02T22:29:18Z
-- Last pushed: 2026-11-24T15:11:45Z
+- Last updated: 2026-12-09T15:16:34Z
+- Last pushed: 2026-12-12T01:34:15Z
 - Topics: Not supplied
 
 ## Required manual review

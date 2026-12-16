@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-12T02:29:21+00:00
+- Captured: 2026-12-16T07:21:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,16 +78,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,007,585 |
-| Shell | 492,678 |
-| TypeScript | 86,237 |
+| Python | 2,239,885 |
+| Shell | 517,571 |
+| TypeScript | 85,146 |
 | CUE | 67,076 |
-| Rust | 41,943 |
+| Rust | 42,949 |
 | HTML | 26,336 |
+| Go Template | 23,533 |
 | HCL | 22,772 |
-| Go Template | 22,598 |
-| Dockerfile | 17,388 |
-| JavaScript | 9,645 |
+| Dockerfile | 18,105 |
+| JavaScript | 9,644 |
 | Go | 1,221 |
 | CSS | 522 |
 | Java | 126 |
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - applications/golang/go.mod (capture: captured) — dependency clues: github.com/bytedance/sonic, github.com/chenzhuoyu/base64x, github.com/chenzhuoyu/iasm, github.com/gabriel-vasile/mimetype, github.com/gin-contrib/sse, github.com/gin-gonic/gin, github.com/go-playground/locales, github.com/go-playground/universal-translator, github.com/go-playground/validator/v10, github.com/goccy/go-json, github.com/json-iterator/go, github.com/klauspost/cpuid/v2, github.com/leodido/go-urn, github.com/mattn/go-isatty, github.com/modern-go/concurrent, github.com/modern-go/reflect2, github.com/pelletier/go-toml/v2, github.com/twitchyliquid64/golang-asm, github.com/ugorji/go/codec, golang.org/x/arch
 - applications/next-js/Dockerfile (capture: captured)
 - applications/next-js/package.json (capture: captured) — dependency clues: @aws-amplify/backend, @aws-amplify/backend-cli, @aws-amplify/ui-react, @headlessui/react, @heroicons/react, @tailwindcss/container-queries, @tailwindcss/typography, @types/node, @types/react, @types/react-dom, @types/uuid, @vercel/git-hooks, autoprefixer, aws-amplify, clsx, eslint, eslint-config-next, eslint-config-prettier, eslint-plugin-unicorn, geist
-- applications/rust/Cargo.toml (capture: captured) — dependency clues: aws-config, aws-sdk-dynamodb, csv, futures, image, rand, rocket, rocket_prometheus, serde, serde_dynamo, tokio, tracing, uuid
+- applications/rust/Cargo.toml (capture: captured) — dependency clues: aws-config, aws-sdk-dynamodb, aws-smithy-http-client, csv, futures, image, rand, rocket, rocket_prometheus, serde, serde_dynamo, tokio, tracing, uuid
 - applications/rust/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -112,10 +112,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 138
+- Stars at capture: 141
 - Forks at capture: 75
-- Last updated: 2026-12-03T23:52:15Z
-- Last pushed: 2026-12-06T05:21:39Z
+- Last updated: 2026-12-10T15:13:38Z
+- Last pushed: 2026-12-13T14:41:44Z
 - Topics: Not supplied
 
 ## Required manual review

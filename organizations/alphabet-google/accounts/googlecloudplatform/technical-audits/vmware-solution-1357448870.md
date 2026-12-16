@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T21:16:01+00:00
+- Generated: 2026-12-16T07:52:50+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: python/requirements.txt
 - Sampled source files: python/vcf_deployer/main.py, python/clients/__init__.py, python/clients/esxi_client.py, python/clients/gcp_client.py
 - Git tree state: captured
-- Evidence fingerprint: 7f646a19b1e058d14a190793d0a85dca986552a08a9ada8c2cbef5638476330d
+- Evidence fingerprint: 514e66786df6c1756af5e46975ee72db2eb8eead866780c1f02b02b98b06baac
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T10:30:26+00:00
+- Captured: 2026-12-16T05:37:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,7 +64,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 1,164,166 |
+| C# | 1,165,130 |
 | PowerShell | 5,629 |
 
 ## Build and dependency manifest paths
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3759
-- Forks at capture: 772
-- Last updated: 2026-12-05T21:16:13Z
-- Last pushed: 2026-12-04T07:58:48Z
+- Stars at capture: 3773
+- Forks at capture: 774
+- Last updated: 2026-12-13T11:25:27Z
+- Last pushed: 2026-12-10T15:08:02Z
 - Topics: fluent, fluent-design, uwp, windows, windowsappsdk, winrt, winui, winui-controls, winui3, xaml, xaml-layout, xaml-style, xaml-theme, xaml-winrt
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:23:25+00:00
+- Captured: 2026-12-16T07:43:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,7 +54,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 2,466,088 |
+| Go | 2,492,821 |
 | Python | 143,079 |
 | Makefile | 22,024 |
 | Shell | 17,168 |
@@ -64,7 +64,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: github.com/Azure/go-ntlmssp, github.com/alecthomas/kong, github.com/anchore/go-rpmdb, github.com/anchore/go-struct-converter, github.com/asaskevich/govalidator, github.com/bahlo/generic-list-go, github.com/beorn7/perks, github.com/buger/jsonparser, github.com/cavaliergopher/cpio, github.com/cenkalti/backoff/v5, github.com/cespare/xxhash/v2, github.com/dustin/go-humanize, github.com/fxamacker/cbor/v2, github.com/glebarez/go-sqlite, github.com/go-asn1-ber/asn1-ber, github.com/go-ldap/ldap/v3, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/golang-jwt/jwt/v4, github.com/google/uuid
+- go.mod (capture: captured) — dependency clues: github.com/Azure/go-ntlmssp, github.com/alecthomas/kong, github.com/anchore/go-rpmdb, github.com/anchore/go-struct-converter, github.com/asaskevich/govalidator, github.com/bahlo/generic-list-go, github.com/beorn7/perks, github.com/buger/jsonparser, github.com/cavaliergopher/cpio, github.com/cenkalti/backoff/v7, github.com/cespare/xxhash/v2, github.com/dustin/go-humanize, github.com/fxamacker/cbor/v2, github.com/glebarez/go-sqlite, github.com/go-asn1-ber/asn1-ber, github.com/go-ldap/ldap/v3, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/golang-jwt/jwt/v4, github.com/google/uuid
 - docs/Gemfile (capture: captured)
 - docs/Makefile (capture: captured)
 - toolkit/Makefile (capture: captured)
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 37
 - Forks at capture: 13
 - Last updated: 2026-11-26T05:53:57Z
-- Last pushed: 2026-12-05T02:22:18Z
+- Last pushed: 2026-12-11T05:33:26Z
 - Topics: Not supplied
 
 ## Required manual review

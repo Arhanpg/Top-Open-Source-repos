@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-12T02:30:45+00:00
+- Captured: 2026-12-16T07:24:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,16 +90,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | TypeScript | 649,819 |
 | Shell | 268,538 |
-| JavaScript | 19,071 |
+| CSS | 43,580 |
+| JavaScript | 28,559 |
 | MDX | 13,989 |
-| CSS | 13,602 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - package.json (capture: captured) — dependency clues: @types/jest, @types/node, aws-bnr-blueprint-base, aws-bnr-blueprint-bitcoin, aws-bnr-blueprint-bnb, aws-bnr-blueprint-dummy, aws-bnr-blueprint-ethereum, aws-bnr-blueprint-solana, aws-cdk, aws-cdk-lib, cdk-nag, constructs, dotenv, jest, source-map-support, ts-jest, ts-node, typescript
-- website/package.json (capture: captured) — dependency clues: @docusaurus/core, @docusaurus/module-type-aliases, @docusaurus/plugin-google-gtag, @docusaurus/plugin-google-tag-manager, @docusaurus/preset-classic, @docusaurus/tsconfig, @docusaurus/types, @mdx-js/react, clsx, prism-react-renderer, react, react-cookie-consent, react-dom, typescript
+- website/package.json (capture: captured) — dependency clues: @docusaurus/core, @docusaurus/module-type-aliases, @docusaurus/plugin-google-gtag, @docusaurus/plugin-google-tag-manager, @docusaurus/preset-classic, @docusaurus/theme-mermaid, @docusaurus/tsconfig, @docusaurus/types, @mdx-js/react, clsx, mermaid, prism-react-renderer, react, react-cookie-consent, react-dom, typescript
 - blueprints/base/package.json (capture: captured)
 - blueprints/bitcoin/package.json (capture: captured)
 - blueprints/bnb/package.json (capture: captured)
@@ -117,7 +117,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 107
 - Forks at capture: 68
 - Last updated: 2026-11-28T04:10:48Z
-- Last pushed: 2026-12-05T01:09:27Z
+- Last pushed: 2026-12-12T01:23:26Z
 - Topics: aws, base-blockchain, bitcoin, blockchain, bnb-smart-chain, ethereum, solana
 
 ## Required manual review

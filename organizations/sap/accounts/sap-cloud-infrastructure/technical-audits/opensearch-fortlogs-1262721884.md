@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T15:53:38+00:00
+- Generated: 2026-12-16T07:56:18+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No setup information established.
 - Manifests: Dockerfile
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 4ffafb8d266977e0792101d73390f166637001c771b69ae2d8ab0a0bbab038d3
+- Evidence fingerprint: 97d0d7794bc8d0845d04054b6a49653ad26fed8ce6d077af3f6148878d30e0b3
 
 ## Unverified / unknown
 

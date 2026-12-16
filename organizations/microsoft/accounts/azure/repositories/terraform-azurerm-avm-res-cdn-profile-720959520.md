@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-res-cdn-profile](https://github.com/Azure/terraform-azurerm-avm-res-cdn-profile)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-cdn-profile/blob/main/README.md)
-- README blob SHA: 002d6c41792950ea20a3177639230ef49e7d14d4
-- README bytes captured: 118883
+- README blob SHA: a9c478c704b45980a9205ca2fa3726dc327c3686
+- README bytes captured: 119194
 - README truncated at capture limit: False
 - Repository ID: 720959520
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:48:09+00:00
+- Captured: 2026-12-16T03:54:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -40,6 +40,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - <a name="input_resource_group_name"></a> [resource\_group\_name](#input\_resource\_group\_name)
 - Optional Inputs
 - <a name="input_cdn_endpoint_custom_domains"></a> [cdn\_endpoint\_custom\_domains](#input\_cdn\_endpoint\_custom\_domains)
+- <a name="input_cdn_endpoint_location"></a> [cdn\_endpoint\_location](#input\_cdn\_endpoint\_location)
 - <a name="input_cdn_endpoints"></a> [cdn\_endpoints](#input\_cdn\_endpoints)
 - <a name="input_diagnostic_settings"></a> [diagnostic\_settings](#input\_diagnostic\_settings)
 - <a name="input_enable_telemetry"></a> [enable\_telemetry](#input\_enable\_telemetry)
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - <a name="input_role_assignments"></a> [role\_assignments](#input\_role\_assignments)
 - <a name="input_sku"></a> [sku](#input\_sku)
 - <a name="input_tags"></a> [tags](#input\_tags)
-- Outputs
 
 ## README section evidence excerpts
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 232,409 |
+| HCL | 234,534 |
 
 ## Build and dependency manifest paths
 
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 21
 - Last updated: 2026-11-11T14:22:40Z
-- Last pushed: 2026-12-04T17:40:49Z
+- Last pushed: 2026-12-10T01:53:35Z
 - Topics: avm, azure-verified-modules, canary
 
 ## Required manual review

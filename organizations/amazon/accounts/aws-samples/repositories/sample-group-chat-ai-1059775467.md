@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T16:17:16+00:00
+- Captured: 2026-12-16T04:42:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -123,10 +123,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 7
+- Stars at capture: 8
 - Forks at capture: 0
-- Last updated: 2026-11-26T06:14:27Z
-- Last pushed: 2026-12-03T15:52:59Z
+- Last updated: 2026-12-09T15:59:39Z
+- Last pushed: 2026-12-11T13:57:16Z
 - Topics: genai, persona, simulation
 
 ## Required manual review

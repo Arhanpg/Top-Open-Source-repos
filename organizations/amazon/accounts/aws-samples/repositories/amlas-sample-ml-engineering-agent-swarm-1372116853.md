@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-12T02:28:44+00:00
+- Captured: 2026-12-16T07:18:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -118,7 +118,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 0
 - Last updated: 2026-11-22T11:44:19Z
-- Last pushed: 2026-12-03T23:00:59Z
+- Last pushed: 2026-12-06T18:41:22Z
 - Topics: agents, aws, data-science, genai, machine-learning, sagemaker
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Repository: [GoogleCloudPlatform/terraform-google-certificate-authority-service](https://github.com/GoogleCloudPlatform/terraform-google-certificate-authority-service)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/terraform-google-certificate-authority-service/blob/main/README.md)
-- README blob SHA: bc4e8fd8337cd9cfb5ac6f84763017a0f16e015f
+- README blob SHA: 1ee0ff73b2671631bc48f12011d5056aade6903f
 - README bytes captured: 6854
 - README truncated at capture limit: False
 - Repository ID: 1177495889
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-No GitHub description supplied.
+Create and manage Google Cloud Certificate Authority Service resources
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:22:55+00:00
+- Captured: 2026-12-16T05:05:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 3
-- Forks at capture: 5
-- Last updated: 2026-06-04T13:12:31Z
-- Last pushed: 2026-07-02T09:29:08Z
-- Topics: Not supplied
+- Forks at capture: 6
+- Last updated: 2026-12-10T14:07:42Z
+- Last pushed: 2026-12-10T14:23:56Z
+- Topics: cft-terraform, security-identity
 
 ## Required manual review
 

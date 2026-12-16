@@ -6,8 +6,8 @@
 - Repository: [aws/neptune-memory](https://github.com/aws/neptune-memory)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/neptune-memory/blob/main/README.md)
-- README blob SHA: d59979f8aa6f11e9af6077377ca49d73c5c9b071
-- README bytes captured: 51491
+- README blob SHA: 9a9ef6e326553ed9dac047303ea6852d5c6a3f93
+- README bytes captured: 52631
 - README truncated at capture limit: False
 - Repository ID: 1437692252
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:47:24+00:00
+- Captured: 2026-12-16T04:00:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,8 +84,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 15,594,506 |
-| Shell | 629,970 |
+| Python | 15,949,078 |
+| Shell | 629,991 |
 | HTML | 195,451 |
 | Makefile | 4,382 |
 | Vim Snippet | 3,322 |
@@ -107,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 8
+- Stars at capture: 22
 - Forks at capture: 1
-- Last updated: 2026-12-05T19:29:40Z
-- Last pushed: 2026-12-05T01:00:02Z
+- Last updated: 2026-12-13T06:32:02Z
+- Last pushed: 2026-12-10T23:20:05Z
 - Topics: Not supplied
 
 ## Required manual review

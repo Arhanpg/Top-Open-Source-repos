@@ -6,15 +6,15 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:47:50+00:00
+- Generated: 2026-12-16T08:09:05+00:00
 
 ## Project purpose
 
-This repository is one of several that contain tutorials about SAP technologies. The tutorials are part of the SAP developer pages and can be found here: .
+This repository contains the official "how to author tutorials" source Markdown and validation files (rules.vr) published to developers.sap.com as part of the Tutorial Authoring Mission.
 
 ## Why this project is used
 
-This repository is one of several that contain tutorials about SAP technologies. The tutorials are part of the SAP developer pages and can be found here: .
+This repository contains the official "how to author tutorials" source Markdown and validation files (rules.vr) published to developers.sap.com as part of the Tutorial Authoring Mission.
 
 ## Core features
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/sap-tutorials/meta-tutorials/blob/main/README.MD
-- README SHA: 851b95e10f203db2d2a20bd2b0d25b2ef9381cd0
+- README SHA: b542a2092aaaf60dcb474ce7b08ed7bcf53e4c3b
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: c68ca9b38df643a9d08e2b9b7785e86962814d3ea4fa84cacdc4e10bc5e6518e
+- Evidence fingerprint: 23244ec80167ca2d6a5d9f42eb77589637cdebe3cfbbab2cce0f7264d12b5770
 
 ## Unverified / unknown
 

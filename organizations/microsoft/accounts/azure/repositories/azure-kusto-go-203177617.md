@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:29:58+00:00
+- Captured: 2026-12-16T07:32:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -103,7 +103,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 65
 - Forks at capture: 59
 - Last updated: 2026-11-12T10:03:12Z
-- Last pushed: 2026-12-02T05:31:25Z
+- Last pushed: 2026-12-10T14:52:46Z
 - Topics: azure, azure-data-explorer, golang, kusto
 
 ## Required manual review

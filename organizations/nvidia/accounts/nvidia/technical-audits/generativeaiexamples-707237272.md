@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:23:08+00:00
+- Generated: 2026-12-16T07:55:32+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Jupyter Notebook, Python, TypeScript, JavaScript, Shell, Dockerfile, CSS, C, HTML, TSQL, Go Template, CMake
 - Frameworks/libraries: Unknown / not established
 - Dependency names: PyYAML, chroma, colorama, colorlog, english-words, faiss-cpu, gitlab, gpudb, gradio, gradio-log, ipython, jupyter, jupyterlab, langchain, langchain-chroma, langchain-nvidia-ai-endpoints, langchain-ollama, langchain_core, langchain_nvidia_ai_endpoints, langgraph, matplotlib, nbconvert, numpy, openai, pandas, paramiko, pexpect, pymysql, pyroute2, pyserial, pyshark, pytest, python-dotenv, ruff, seaborn, streamlit, tqdm, typeguard, unstructured, watchdog
 - Build/package tools: Python project manifest, pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: llama_3.3_nemotron_super_49B/pyproject.toml, community/5_mins_rag_no_gpu/requirements.txt, community/5g-network-operator-agent/requirements.txt, community/autonomous_5g_slicing_lab/requirements.txt, community/chat-and-rag-glean/pyproject.toml, community/data-analysis-agent/requirements.txt
 - Sampled source files: community/ai-vws-sizing-advisor/src/ingestor_server/main.py, community/ai-vws-sizing-advisor/src/ingestor_server/server.py, community/ai-vws-sizing-advisor/src/server.py, community/chat-and-rag-glean/glean_example/src/app/app.py
 - Git tree state: captured
-- Evidence fingerprint: ee9482398cbcf2b59ec5ad1853a889592c330ffe477d874f3d399f336f0f16c0
+- Evidence fingerprint: 624589446fdab3a7813c0b358e34f445a2bf8e8d8555ac9e434b2933678df9cc
 
 ## Unverified / unknown
 

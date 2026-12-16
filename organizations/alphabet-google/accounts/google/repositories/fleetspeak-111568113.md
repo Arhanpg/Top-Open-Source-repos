@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:42:26+00:00
+- Captured: 2026-12-16T06:03:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,9 +57,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 1,304,872 |
-| Python | 58,430 |
-| Shell | 31,834 |
+| Go | 1,308,359 |
+| Python | 57,293 |
+| Shell | 31,809 |
 | HCL | 8,464 |
 | Dockerfile | 6,470 |
 | PowerShell | 3,210 |
@@ -72,9 +72,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Dockerfile (capture: captured)
 - go.mod (capture: captured) — dependency clues: cel.dev/expr, cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/monitoring, cloud.google.com/go/pubsub, cloud.google.com/go/spanner, github.com/GoogleCloudPlatform/grpc-gcp-go/grpcgcp, github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp, github.com/Microsoft/go-winio, github.com/beorn7/perks, github.com/cespare/xxhash/v2, github.com/cncf/xds/go, github.com/envoyproxy/go-control-plane/envoy, github.com/envoyproxy/protoc-gen-validate, github.com/felixge/httpsnoop, github.com/go-logr/logr, github.com/go-logr/stdr
 - fleetspeak_python/pyproject.toml (capture: captured) — dependency clues: absl-py, grpcio, grpcio-testing, protobuf, pytest
-- frr_python/setup.py (capture: captured)
-- fleetspeak/client-wheel/setup.py (capture: captured)
-- fleetspeak/server-wheel/setup.py (capture: captured)
+- frr_python/pyproject.toml (capture: captured) — dependency clues: absl-py, fleetspeak
+- fleetspeak/client-wheel/pyproject.toml (capture: captured)
+- fleetspeak/server-wheel/pyproject.toml (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 158
+- Stars at capture: 156
 - Forks at capture: 35
-- Last updated: 2026-11-12T11:59:57Z
-- Last pushed: 2026-12-04T17:28:44Z
+- Last updated: 2026-12-09T16:32:10Z
+- Last pushed: 2026-12-10T10:50:27Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:21:30+00:00
+- Captured: 2026-12-16T06:58:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,6 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- Azure.Developer.ArtifactSigning.NotationPlugin.sln (capture: captured)
 - Makefile (capture: captured)
 - Azure.Developer.ArtifactSigning.NotationPlugin.UnitTests/Azure.Developer.ArtifactSigning.NotationPlugin.UnitTests.csproj (capture: captured)
 - Azure.Developer.ArtifactSigning.NotationPlugin/Azure.Developer.ArtifactSigning.NotationPlugin.csproj (capture: captured)
@@ -78,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 5
 - Last updated: 2026-11-04T02:02:23Z
-- Last pushed: 2026-12-04T18:29:24Z
+- Last pushed: 2026-12-13T14:45:10Z
 - Topics: Not supplied
 
 ## Required manual review

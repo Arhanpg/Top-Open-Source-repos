@@ -6,8 +6,8 @@
 - Repository: [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/elephant-goldfish-model/blob/main/README.md)
-- README blob SHA: 34c7c604be998b53987a8f798e9714a3230606db
-- README bytes captured: 11051
+- README blob SHA: 98654fa9856dd485a47448eae97acb18478d4b61
+- README bytes captured: 13192
 - README truncated at capture limit: False
 - Repository ID: 1368596582
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:32:02+00:00
+- Captured: 2026-12-16T05:52:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,6 +31,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
+- What a review caught
 - Install
 - ChatGPT and Codex desktop
 - Antigravity CLI
@@ -66,12 +67,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 247,872 |
-| JavaScript | 57,469 |
-| Astro | 52,070 |
-| CSS | 17,423 |
+| Python | 470,146 |
+| JavaScript | 65,980 |
+| Astro | 53,414 |
+| CSS | 17,285 |
 | HTML | 4,378 |
-| TypeScript | 2,015 |
+| TypeScript | 2,131 |
 
 ## Build and dependency manifest paths
 
@@ -90,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 25373
-- Forks at capture: 1881
-- Last updated: 2026-12-06T09:02:10Z
-- Last pushed: 2026-12-05T17:54:16Z
+- Stars at capture: 27004
+- Forks at capture: 2015
+- Last updated: 2026-12-13T14:33:25Z
+- Last pushed: 2026-12-13T13:32:28Z
 - Topics: agent-skills, ai-agents, antigravity, claude-code, claude-code-plugin, claude-skills, codex, codex-plugin, coding-agents, context-engineering, developer-tools, gemini, llm, multi-agent, prompt-engineering, spec-driven-development
 
 ## Required manual review

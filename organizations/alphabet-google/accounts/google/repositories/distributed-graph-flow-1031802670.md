@@ -6,8 +6,8 @@
 - Repository: [google/distributed_graph_flow](https://github.com/google/distributed_graph_flow)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/distributed_graph_flow/blob/main/README.md)
-- README blob SHA: d804ae5529b407ed2c50830f4e14c1272dad301b
-- README bytes captured: 4763
+- README blob SHA: cb4369c6a3271af8135ec8a5cbc4b3e734703818
+- README bytes captured: 5383
 - README truncated at capture limit: False
 - Repository ID: 1031802670
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:19:22+00:00
+- Captured: 2026-12-16T05:40:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -34,6 +34,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Distributed Graph Flow
 - 📦 Installation
 - 🔥 Why Graph Flow?
+- 🎯 Supported tasks
 - 😎 Minimal usage example
 - Download an example graph
 - Train a GNN model to predict the "labels" feature on the "nodes" nodeset
@@ -65,11 +66,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 4,722,715 |
-| C++ | 299,900 |
-| Starlark | 151,238 |
+| Python | 5,041,100 |
+| C++ | 338,334 |
+| Starlark | 153,954 |
 | HTML | 63,627 |
-| Shell | 17,407 |
+| Shell | 17,995 |
 | Dockerfile | 322 |
 
 ## Build and dependency manifest paths
@@ -91,9 +92,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 33
-- Forks at capture: 9
+- Forks at capture: 10
 - Last updated: 2026-11-29T00:09:42Z
-- Last pushed: 2026-12-03T15:44:08Z
+- Last pushed: 2026-12-11T15:55:16Z
 - Topics: gnn, google, graph-neural-networks, jax
 
 ## Required manual review

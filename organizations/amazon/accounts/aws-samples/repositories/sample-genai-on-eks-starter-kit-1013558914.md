@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T15:52:52+00:00
+- Captured: 2026-12-16T04:26:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -117,8 +117,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT-0
 - Stars at capture: 106
 - Forks at capture: 65
-- Last updated: 2026-12-03T11:43:28Z
-- Last pushed: 2026-12-04T12:44:34Z
+- Last updated: 2026-12-12T05:08:32Z
+- Last pushed: 2026-12-11T21:47:54Z
 - Topics: agentic-ai, ai-agents, ai-engineering, ai-gateway, ai-platform, amazon-eks, aws, generative-ai, gpu-inference, kubernetes, langfuse, llm-inference, llm-serving, llmops, mcp-server, nvidia-dynamo, terraform, vector-database, vllm
 
 ## Required manual review

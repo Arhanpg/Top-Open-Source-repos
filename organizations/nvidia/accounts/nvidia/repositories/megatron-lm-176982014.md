@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/Megatron-LM/blob/main/README.md)
-- README blob SHA: d21d0971cb5163bf692a3f5e87f9b30d747c1ecc
-- README bytes captured: 8905
+- README blob SHA: 20678c8d9619e4d8294d94feb307d64a2047553e
+- README bytes captured: 9237
 - README truncated at capture limit: False
 - Repository ID: 176982014
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Ongoing research training transformer models at scale
+Framework for distributed pre-training and post-training of generative AI models.
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:45:46+00:00
+- Captured: 2026-12-16T04:55:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,8 +60,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 40,665,706 |
-| Shell | 143,423 |
+| Python | 42,810,435 |
+| Shell | 154,772 |
 | Standard ML | 41,341 |
 | C++ | 35,692 |
 | Cuda | 4,420 |
@@ -73,7 +73,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: Pillow, accelerate, av, causal-conv1d, cupy-cuda13x, datasets, einops, emerging_optimizers, fast-hadamard-transform, fastapi, flash-attn-4, flash-linear-attention, flashinfer-jit-cache, flashinfer-jit-cache-sm100a, flashinfer-jit-cache-sm103a, flashinfer-jit-cache-sm110a, flashinfer-jit-cache-sm120f, flashinfer-jit-cache-sm121a, flashinfer-jit-cache-sm80, flashinfer-jit-cache-sm89
+- pyproject.toml (capture: captured) — dependency clues: Pillow, accelerate, ai-dynamo, av, causal-conv1d, cupy-cuda13x, datasets, einops, emerging_optimizers, fast-hadamard-transform, fastapi, flash-attn-4, flash-linear-attention, flashinfer-jit-cache, flashinfer-jit-cache-sm100a, flashinfer-jit-cache-sm103a, flashinfer-jit-cache-sm110a, flashinfer-jit-cache-sm120f, flashinfer-jit-cache-sm121a, flashinfer-jit-cache-sm80
 - setup.py (capture: captured)
 - docker/lts/requirements.txt (capture: captured) — dependency clues: av, datasets, einops, emerging_optimizers, fastapi, flashinfer-python, megatron-energon, multi-storage-client, nvidia-resiliency-ext, onnxscript, opentelemetry-api, tensorstore, tqdm, wget, zstandard
 - examples/mamba/Dockerfile (capture: captured)
@@ -89,11 +89,11 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 18629
-- Forks at capture: 4830
-- Last updated: 2026-12-06T06:54:32Z
-- Last pushed: 2026-12-06T07:14:30Z
-- Topics: large-language-models, model-para, transformers
+- Stars at capture: 18736
+- Forks at capture: 5072
+- Last updated: 2026-12-13T14:26:23Z
+- Last pushed: 2026-12-13T13:53:42Z
+- Topics: distributed-training, generative-ai, large-language-models, mixture-of-experts, model-parallelism, multimodal, reinforcement-learning, transformers, vision-language-model
 
 ## Required manual review
 

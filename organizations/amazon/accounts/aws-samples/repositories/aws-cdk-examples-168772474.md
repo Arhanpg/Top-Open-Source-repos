@@ -6,7 +6,7 @@
 - Repository: [aws-samples/aws-cdk-examples](https://github.com/aws-samples/aws-cdk-examples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-cdk-examples/blob/main/README.md)
-- README blob SHA: 405dab06058d9b8f8ac21e2eaaf03383fa803cec
+- README blob SHA: 9ff7cf6569bb6c95305fc1986af9ed80df97da25
 - README bytes captured: 3869
 - README truncated at capture limit: False
 - Repository ID: 168772474
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T13:54:21+00:00
+- Captured: 2026-12-16T07:25:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 5663
-- Forks at capture: 2468
-- Last updated: 2026-11-28T23:36:38Z
-- Last pushed: 2026-11-15T03:20:53Z
+- Stars at capture: 5668
+- Forks at capture: 2467
+- Last updated: 2026-12-13T09:21:33Z
+- Last pushed: 2026-12-10T23:43:00Z
 - Topics: cdk, cdk-examples
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-bundle-routing-matrix](https://github.com/microsoft/amplifier-bundle-routing-matrix)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-bundle-routing-matrix/blob/main/README.md)
-- README blob SHA: 0dfa3fd13b7929eb3fa6d69311ff1cbb99dd7513
-- README bytes captured: 33941
+- README blob SHA: ef9e08c2932a95e7795e665329d134edab5c99c9
+- README bytes captured: 34197
 - README truncated at capture limit: False
 - Repository ID: 1169577758
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T04:18:47+00:00
+- Captured: 2026-12-16T06:46:44+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -38,6 +38,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Haiku version compatibility
 - Bounded catalog library
 - October 2026 catalog refresh
+- December 2026 Copilot pin update
 - Catalog freshness checks
 - Routing evaluation program
 - Including the Bundle
@@ -92,9 +93,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 3
-- Forks at capture: 11
+- Forks at capture: 12
 - Last updated: 2026-11-09T09:51:37Z
-- Last pushed: 2026-11-09T09:51:32Z
+- Last pushed: 2026-12-08T01:19:19Z
 - Topics: Not supplied
 
 ## Required manual review

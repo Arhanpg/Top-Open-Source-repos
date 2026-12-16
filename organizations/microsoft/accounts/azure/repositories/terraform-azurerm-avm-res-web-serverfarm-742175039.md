@@ -6,7 +6,7 @@
 - Repository: [Azure/terraform-azurerm-avm-res-web-serverfarm](https://github.com/Azure/terraform-azurerm-avm-res-web-serverfarm)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-web-serverfarm/blob/main/README.md)
-- README blob SHA: cb4b027eeee9e08f03ce98be2a1d2d67666759eb
+- README blob SHA: 7085e5afbfd68cbc220d0083ce93afc770f4b578
 - README bytes captured: 20795
 - README truncated at capture limit: False
 - Repository ID: 742175039
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T04:50:53+00:00
+- Captured: 2026-12-16T06:03:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 21
 - Last updated: 2026-11-09T22:07:46Z
-- Last pushed: 2026-12-04T15:36:06Z
+- Last pushed: 2026-12-09T23:45:02Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T08:06:33+00:00'
+evidence_fingerprint: b8dc9140af766955dfaf115ac3e40ea41cc40afaf801e24b9a2425307232f964
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/advanced-logging-controls-lambda
+  repository_id: 707384409
+  url: https://github.com/aws-samples/advanced-logging-controls-lambda
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-10T21:41:41Z'
+  stars: 7
+  readme_url: https://github.com/aws-samples/advanced-logging-controls-lambda/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c4b32e8a7bd204e23ab3645cf98ca31f57d3581f
+  manifest_paths:
+  - detect-labels/package.json
+  - extract-text/package.json
+  source_files_inspected:
+  - detect-labels/app.ts
+  - extract-text/app.ts
+  - detect-labels/.eslintrc.js
+  - detect-labels/.prettierrc.js
+  repository_tree:
+    status: captured
+    sha: ee619098f5de15331b5f6993c3e51ef9ba208dfa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The purpose of this project is to demonstrate how to use the advanced logging controls for Lambda, using
+    AWS SAM to build and deploy the resources in your AWS account.
+  why_used: The purpose of this project is to demonstrate how to use the advanced logging controls for Lambda, using
+    AWS SAM to build and deploy the resources in your AWS account.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-rekognition'
+    - '@aws-sdk/client-textract'
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-lambda
+    - esbuild
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-prettier
+    - jest
+    - prettier
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: detect-labels/app.ts,
+    extract-text/app.ts, detect-labels/.eslintrc.js, detect-labels/.prettierrc.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/advanced-logging-controls-lambda/blob/main/README.md
+  path: README.md
+  blob_sha: c4b32e8a7bd204e23ab3645cf98ca31f57d3581f
+  retrieved: true
+- type: manifest
+  path: detect-labels/package.json
+  blob_sha: 908983accda194557d0df9bb8e773bf3f2d0d2b5
+  retrieved: true
+- type: manifest
+  path: extract-text/package.json
+  blob_sha: 5795e063f2eec50b6d23d153679be301a2744585
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 6981
+    JavaScript: 1754
+- type: Git tree
+  status: captured
+  sha: ee619098f5de15331b5f6993c3e51ef9ba208dfa
+  truncated: false
+- type: source_file
+  path: detect-labels/app.ts
+  blob_sha: 8ee86aca247da3fe12659947933c0d3b4f0cfb70
+  retrieved: true
+- type: source_file
+  path: extract-text/app.ts
+  blob_sha: 079f0fa3b19a9f9d44778952640ab07ba1e3439d
+  retrieved: true
+- type: source_file
+  path: detect-labels/.eslintrc.js
+  blob_sha: 5da871fc4f0233ed035a777f05b4aaac79fe237f
+  retrieved: true
+- type: source_file
+  path: detect-labels/.prettierrc.js
+  blob_sha: 4c2c6c78b65b436272077b54adaa68ac0e191bbf
+  retrieved: true

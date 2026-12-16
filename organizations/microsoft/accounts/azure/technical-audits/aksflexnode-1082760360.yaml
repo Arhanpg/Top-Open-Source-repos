@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-14T09:14:52+00:00'
-evidence_fingerprint: a9a7b77a59c95f1f04f72587170452c484a19ccfc76df89f2c7e43ef24c3e1b8
+generated_at: '2026-12-16T08:07:22+00:00'
+evidence_fingerprint: 625eb6aad8b40bc9ba29788b6e448a57ce31d507617a4ef33ab50764bef5981a
 repository_metadata:
   company: Microsoft
   account: Azure
@@ -70,7 +70,13 @@ analysis:
     evidence:
     - README.md#Key features and scenarios
   technology_stack:
-    languages: []
+    languages:
+    - Go
+    - Shell
+    - Python
+    - Bicep
+    - Makefile
+    - Go Template
     frameworks_and_libraries: []
     dependencies:
     - github.com/AdaLogics/go-fuzz-headers
@@ -217,7 +223,13 @@ evidence_sources:
   blob_sha: eba026579c312680dbd136e73d5cf0a94a1df6c7
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 1489494
+    Shell: 508216
+    Python: 245583
+    Bicep: 13713
+    Makefile: 7546
+    Go Template: 1456
 - type: Git tree
   status: captured
   sha: f8f3fa21094b53f7c0ccb69c6ec56b83bc0d5402

@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-res-insights-metricalert](https://github.com/Azure/terraform-azurerm-avm-res-insights-metricalert)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-insights-metricalert/blob/main/README.md)
-- README blob SHA: 49fc55725c9d9a9450e7228dc971015f9e76814b
-- README bytes captured: 30066
+- README blob SHA: 66f6c47c6cd86d5ae83fe04bade47d0b0bf72360
+- README bytes captured: 30071
 - README truncated at capture limit: False
 - Repository ID: 965983230
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T04:11:52+00:00
+- Captured: 2026-12-16T05:03:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 88,821 |
+| HCL | 88,826 |
 
 ## Build and dependency manifest paths
 
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 5
 - Last updated: 2026-11-09T14:31:52Z
-- Last pushed: 2026-12-04T18:19:53Z
+- Last pushed: 2026-12-09T22:37:06Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

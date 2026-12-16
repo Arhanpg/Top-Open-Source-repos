@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T08:13:23+00:00'
+evidence_fingerprint: da41d9963516813cf10f76aece8015f6b2f751e30161d58557f0cbb2f03f855d
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/TencentKonaSMSuite
+  repository_id: 534480348
+  url: https://github.com/Tencent/TencentKonaSMSuite
+  description: Tencent Kona SM Suite contains a set of Java security providers, which support algorithms SM2, SM3
+    and SM4, and protocols TLCP/GMSSL, TLS 1.3 (with RFC 8998) and TLS 1.2.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-05T11:08:11Z'
+  stars: 462
+  readme_url: https://github.com/Tencent/TencentKonaSMSuite/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f4320843a4ddb767e1486cca30bebf2830ed674f
+  manifest_paths:
+  - build.gradle.kts
+  - buildSrc/build.gradle.kts
+  - kona-crypto/build.gradle.kts
+  - kona-demo/build.gradle.kts
+  - kona-pkix/build.gradle.kts
+  - kona-provider/build.gradle.kts
+  source_files_inspected:
+  - buildSrc/src/main/kotlin/CommonTest.kt
+  - kona-crypto/src/jmh/java/com/tencent/kona/crypto/perf/ECKeyPairGenPerfTest.java
+  - kona-crypto/src/jmh/java/com/tencent/kona/crypto/perf/KonaECDHKeyAgreementPerfTest.java
+  - kona-crypto/src/jmh/java/com/tencent/kona/crypto/perf/KonaECDSASignaturePerfTest.java
+  repository_tree:
+    status: captured
+    sha: b33e70243bd0176004d11c83998f67c47dcf1ed7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | **[中文]**
+  why_used: Tencent Kona SM Suite contains a set of Java security providers, which support algorithms SM2, SM3 and
+    SM4, and protocols TLCP/GMSSL, TLS 1.3 (with RFC 8998) and TLS 1.2.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - C
+    - Shell
+    - C++
+    - Kotlin
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: buildSrc/src/main/kotlin/CommonTest.kt,
+    kona-crypto/src/jmh/java/com/tencent/kona/crypto/perf/ECKeyPairGenPerfTest.java, kona-crypto/src/jmh/java/com/tencent/kona/crypto/perf/KonaECDHKeyAgreementPerfTest.java,
+    kona-crypto/src/jmh/java/com/tencent/kona/crypto/perf/KonaECDSASignaturePerfTest.java'
+  setup_and_usage:
+  - 'Installation: All the artifacts (jar files) in Tencent Kona SM Suite are already uploaded to the [Maven Central]
+    repository. Generally, it just needs to declare the artifacts as dependencies in the project build scripts.
+    For example, a [Gradle] script can declare the dependencies as the below,'
+  - 'Installation: implementation("com.tencent.kona:kona-crypto: ")'
+  - 'Installation: implementation("com.tencent.kona:kona-pkix: ")'
+  - 'Installation: implementation("com.tencent.kona:kona-ssl: ")'
+  - 'Installation: implementation("com.tencent.kona:kona-provider: ")'
+  - 'Installation: Note that, it is unnecessary to put all the providers into the classpath. Please declare the
+    dependencies as you need. For example, if only need the ShangMi crypto algorithms and want to use provider Kona,
+    the dependency declaration may look like the followings,'
+  - 'Installation: implementation("com.tencent.kona:kona-crypto: ")'
+  - 'Installation: implementation("com.tencent.kona:kona-provider: ")'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/TencentKonaSMSuite/blob/master/README.md
+  path: README.md
+  blob_sha: f4320843a4ddb767e1486cca30bebf2830ed674f
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: d530148cdb00c052eb78f51a94634a731a7ac3b3
+  retrieved: true
+- type: manifest
+  path: buildSrc/build.gradle.kts
+  blob_sha: f0f8e5dd7c27b1a2c4a625bfd4dba2f1bc743301
+  retrieved: true
+- type: manifest
+  path: kona-crypto/build.gradle.kts
+  blob_sha: f2fdf74375474686c22cf95d8d18da2ba2f0e7e4
+  retrieved: true
+- type: manifest
+  path: kona-demo/build.gradle.kts
+  blob_sha: cefb2872b2b9a5617349e25baaaaeea957616af1
+  retrieved: true
+- type: manifest
+  path: kona-pkix/build.gradle.kts
+  blob_sha: fd0c7ae3f36cd19090d3be380dd9ef0c883cf52e
+  retrieved: true
+- type: manifest
+  path: kona-provider/build.gradle.kts
+  blob_sha: 1894cd1c5133cab77f12a4dc4db09a44a27359e2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 8898699
+    C: 1094228
+    Shell: 96412
+    C++: 74698
+    Kotlin: 4123
+    CMake: 2919
+- type: Git tree
+  status: captured
+  sha: b33e70243bd0176004d11c83998f67c47dcf1ed7
+  truncated: false
+- type: source_file
+  path: buildSrc/src/main/kotlin/CommonTest.kt
+  blob_sha: 5831b3a4e4829eac8c35ac5c6925458142a24b2f
+  retrieved: true
+- type: source_file
+  path: kona-crypto/src/jmh/java/com/tencent/kona/crypto/perf/ECKeyPairGenPerfTest.java
+  blob_sha: 4a730082d424de55a688b48bec008c7bb4f7165e
+  retrieved: true
+- type: source_file
+  path: kona-crypto/src/jmh/java/com/tencent/kona/crypto/perf/KonaECDHKeyAgreementPerfTest.java
+  blob_sha: 30b530489d7d17aead5300317892410777f4557e
+  retrieved: true
+- type: source_file
+  path: kona-crypto/src/jmh/java/com/tencent/kona/crypto/perf/KonaECDSASignaturePerfTest.java
+  blob_sha: 7280015b51eb62b6a36f126ad69631fed6bc49ce
+  retrieved: true

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-14T09:36:24+00:00'
-evidence_fingerprint: 68373d75c154c90fb71c9f4363f0550beaed8cf23f956d575a85dfc35ea1ee55
+generated_at: '2026-12-16T08:03:59+00:00'
+evidence_fingerprint: 1f1dcda14aa835b469df6f1165d598f434fe15f6e2be3b0f5ad84d072829a50b
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -33,7 +33,7 @@ repository_metadata:
   - deps/cloudxr/webxr_client/gooeyxr/src/render/index.ts
   repository_tree:
     status: captured
-    sha: 360e2bd958dd652eb18d5a3e505656d393e6b8b8
+    sha: 04776eae889d937b06b9380cfa1b7024538a05a3
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -54,10 +54,18 @@ analysis:
     evidence:
     - README.md#Key Features
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - C++
+    - CMake
+    - Shell
+    - JavaScript
+    - GLSL
+    - Jinja
     frameworks_and_libraries: []
     dependencies:
     - jsonschema
+    - myst-parser
     - numpy
     - nvidia-sphinx-theme
     - pyyaml
@@ -98,7 +106,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: data_quality_toolkit/pyproject.toml
-  blob_sha: 0ad43385a23e5de501059b75b6cee2d16f115d06
+  blob_sha: 7cd9d7f1c290bdce58009098c469cf244b209662
   retrieved: true
 - type: manifest
   path: deps/CMakeLists.txt
@@ -110,13 +118,20 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: docs/requirements.txt
-  blob_sha: d64436dbac722cd1d9cdf74363fc903c735a6588
+  blob_sha: 4902a5bc1ab2d66c61994188e195ed89afebc5c7
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 8473320
+    C++: 5503786
+    CMake: 350947
+    Shell: 113227
+    JavaScript: 17972
+    GLSL: 2869
+    Jinja: 198
 - type: Git tree
   status: captured
-  sha: 360e2bd958dd652eb18d5a3e505656d393e6b8b8
+  sha: 04776eae889d937b06b9380cfa1b7024538a05a3
   truncated: false
 - type: source_file
   path: deps/cloudxr/webxr_client/gooeyxr/src/icon/index.ts

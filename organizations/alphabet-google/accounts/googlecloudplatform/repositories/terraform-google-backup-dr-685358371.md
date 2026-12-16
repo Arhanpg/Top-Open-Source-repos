@@ -6,7 +6,7 @@
 - Repository: [GoogleCloudPlatform/terraform-google-backup-dr](https://github.com/GoogleCloudPlatform/terraform-google-backup-dr)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/terraform-google-backup-dr/blob/main/README.md)
-- README blob SHA: e1e086b95b193c71e9a404804ed1abcb79f187c8
+- README blob SHA: 96ffc6e9a8ff5358bce37d9e61eb5b9936a0e6e0
 - README bytes captured: 6776
 - README truncated at capture limit: False
 - Repository ID: 685358371
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:19:55+00:00
+- Captured: 2026-12-16T05:04:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -91,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 14
 - Forks at capture: 14
 - Last updated: 2026-10-07T09:34:35Z
-- Last pushed: 2026-11-17T12:02:12Z
+- Last pushed: 2026-12-09T07:10:47Z
 - Topics: cft-terraform, compute, operations
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-intelligent-tender-response-generator](https://github.com/aws-samples/sample-intelligent-tender-response-generator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-intelligent-tender-response-generator/blob/main/README.md)
-- README blob SHA: cb444262c1301db67fc92c614b96a66cb2d25958
-- README bytes captured: 17368
+- README blob SHA: 1bff257363c26d653ea3419c0891a716cdb75c1f
+- README bytes captured: 17415
 - README truncated at capture limit: False
 - Repository ID: 1274474550
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T17:02:51+00:00
+- Captured: 2026-12-16T05:00:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,19 +81,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 311,872 |
-| JavaScript | 103,075 |
+| Python | 312,136 |
+| JavaScript | 104,264 |
 | TypeScript | 5,328 |
 | Dockerfile | 2,030 |
-| HTML | 1,773 |
 | CSS | 924 |
+| HTML | 921 |
 | Batchfile | 437 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- front-end/package.json (capture: captured) — dependency clues: @cloudscape-design/components, @testing-library/dom, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, ajv, axios, lucide-react, oidc-client-ts, react, react-dom, react-markdown, react-oidc-context, react-router-dom, react-scripts, rehype-sanitize, remark-gfm, tailwindcss, typescript, web-vitals
+- front-end/package.json (capture: captured) — dependency clues: @cloudscape-design/collection-hooks, @cloudscape-design/components, @vitejs/plugin-react, axios, lucide-react, oidc-client-ts, react, react-dom, react-markdown, react-oidc-context, react-router-dom, rehype-sanitize, remark-gfm, vite, web-vitals, zustand
 - infra/requirements.txt (capture: captured) — dependency clues: aws-cdk-lib, aws-cdk.aws-amplify-alpha, aws-cdk.aws-lambda-python-alpha, aws-durable-execution-sdk-python, aws-opentelemetry-distro, bedrock-agentcore, bedrock-agentcore-starter-toolkit, boto3, cdk-nag, constructs, fsspec, git-remote-codecommit, pydantic, pymupdf, pypdf, pypdfium2, sagemaker, strands-agents, strands-agents-tools
 - infra/assets/agent_code/document_classifier/Dockerfile (capture: captured)
 - infra/assets/agent_code/document_classifier/requirements.txt (capture: captured) — dependency clues: aws-opentelemetry-distro, bedrock-agentcore, bedrock-agentcore-starter-toolkit, boto3, json-repair, pydantic, pymupdf, pypdf, strands-agents, strands-agents-tools
@@ -112,7 +112,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 0
 - Last updated: 2026-09-22T14:13:18Z
-- Last pushed: 2026-12-05T05:47:10Z
+- Last pushed: 2026-12-10T14:31:12Z
 - Topics: Not supplied
 
 ## Required manual review

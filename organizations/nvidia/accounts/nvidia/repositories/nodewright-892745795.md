@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:14:43+00:00
+- Captured: 2026-12-16T05:27:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,10 +88,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 3,310,476 |
+| Go | 3,397,555 |
 | Shell | 161,907 |
 | JavaScript | 104,631 |
-| Makefile | 69,207 |
+| Makefile | 69,853 |
 | Python | 37,193 |
 | Go Template | 19,005 |
 | Dockerfile | 6,302 |
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - agent/go.mod (capture: captured) — dependency clues: github.com/Masterminds/semver/v3, github.com/go-logr/logr, github.com/go-task/slim-sprig/v3, github.com/google/go-cmp, github.com/google/pprof, github.com/onsi/ginkgo/v2, github.com/onsi/gomega, github.com/santhosh-tekuri/jsonschema/v6, github.com/stretchr/objx, github.com/stretchr/testify, go.yaml.in/yaml/v3, golang.org/x/mod, golang.org/x/net, golang.org/x/sync, golang.org/x/sys, golang.org/x/text, golang.org/x/tools
 - agent/Makefile (capture: captured)
 - chart/Chart.yaml (capture: captured)
-- operator/go.mod (capture: captured) — dependency clues: cel.dev/expr, github.com/Azure/go-ansiterm, github.com/Masterminds/semver/v3, github.com/antlr4-go/antlr/v4, github.com/beorn7/perks, github.com/blang/semver/v4, github.com/cenkalti/backoff/v5, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch, github.com/evanphx/json-patch/v5, github.com/felixge/httpsnoop, github.com/fsnotify/fsnotify, github.com/fxamacker/cbor/v2, github.com/go-errors/errors, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/go-logr/zapr, github.com/go-openapi/jsonpointer
+- operator/go.mod (capture: captured) — dependency clues: cel.dev/expr, github.com/Azure/go-ansiterm, github.com/Masterminds/semver/v3, github.com/antlr4-go/antlr/v4, github.com/beorn7/perks, github.com/blang/semver/v4, github.com/cenkalti/backoff/v7, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch, github.com/evanphx/json-patch/v5, github.com/felixge/httpsnoop, github.com/fsnotify/fsnotify, github.com/fxamacker/cbor/v2, github.com/go-errors/errors, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/go-logr/zapr, github.com/go-openapi/jsonpointer
 - operator/Makefile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -116,10 +116,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 79
-- Forks at capture: 47
-- Last updated: 2026-11-30T22:20:26Z
-- Last pushed: 2026-12-06T02:52:58Z
+- Stars at capture: 78
+- Forks at capture: 50
+- Last updated: 2026-12-13T09:21:56Z
+- Last pushed: 2026-12-11T05:06:21Z
 - Topics: kubernetes, linux, os, package-manager
 
 ## Required manual review

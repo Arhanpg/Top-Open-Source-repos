@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-14T09:29:57+00:00'
-evidence_fingerprint: cb51fa082443acca05557017dccdb2cf89d5bfba9e4e885cd890d9da3bcfbea1
+generated_at: '2026-12-16T07:59:47+00:00'
+evidence_fingerprint: 5dc51356344a2ee157dca4cdc1084c965009c303a5443e7428ac79d514b112a6
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -41,7 +41,11 @@ analysis:
   why_used: NVIDIA Isaac GR00T N1.7 -  A Foundation Model for Generalist Robots.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - albumentations
@@ -137,7 +141,11 @@ evidence_sources:
   blob_sha: 65a86f70476ef2ffe1ef89aa0bf528bfd834bab5
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 2029017
+    Jupyter Notebook: 903264
+    Shell: 59161
+    Dockerfile: 9970
 - type: Git tree
   status: captured
   sha: 0174fcc35f4608952e6327be3610078e8de3c2d2

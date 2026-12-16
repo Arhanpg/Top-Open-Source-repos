@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:35:46+00:00
+- Captured: 2026-12-16T07:04:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,16 +55,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 552,635 |
-| JavaScript | 142,607 |
-| CSS | 82,253 |
+| TypeScript | 584,326 |
+| JavaScript | 145,497 |
+| CSS | 83,282 |
 | PowerShell | 7,309 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- website/package.json (capture: captured) — dependency clues: @babel/core, @babel/preset-env, @babel/preset-react, @babel/preset-typescript, @docusaurus/core, @docusaurus/module-type-aliases, @docusaurus/plugin-client-redirects, @docusaurus/preset-classic, @docusaurus/theme-common, @fluentui/react-components, @fluentui/react-icons, @mdx-js/react, @playwright/test, @types/history, @types/node, @types/react, @types/react-dom, babel-jest, clsx, jest
+- website/package.json (capture: captured) — dependency clues: @babel/core, @babel/preset-env, @babel/preset-react, @babel/preset-typescript, @docusaurus/core, @docusaurus/module-type-aliases, @docusaurus/plugin-client-redirects, @docusaurus/preset-classic, @docusaurus/theme-common, @fluentui/react-components, @fluentui/react-icons, @playwright/test, @types/history, @types/node, @types/react, @types/react-dom, babel-jest, clsx, jest, jest-environment-jsdom
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 280
+- Stars at capture: 281
 - Forks at capture: 177
-- Last updated: 2026-12-01T23:22:45Z
-- Last pushed: 2026-12-03T21:59:17Z
+- Last updated: 2026-12-11T10:07:44Z
+- Last pushed: 2026-12-11T18:55:51Z
 - Topics: awesome-list, azure, bicep-templates, cli, developer-tools, hacktoberfest, templates, terraform-templates
 
 ## Required manual review

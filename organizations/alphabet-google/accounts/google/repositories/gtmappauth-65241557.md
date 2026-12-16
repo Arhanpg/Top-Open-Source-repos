@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T05:43:18+00:00
+- Captured: 2026-12-16T06:33:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,8 +75,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 139,750 |
-| Objective-C | 27,789 |
+| Swift | 148,143 |
+| Objective-C | 27,882 |
 | Ruby | 2,305 |
 
 ## Build and dependency manifest paths
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 450
-- Forks at capture: 249
-- Last updated: 2026-11-20T11:00:45Z
-- Last pushed: 2026-11-13T18:17:22Z
+- Stars at capture: 453
+- Forks at capture: 250
+- Last updated: 2026-12-13T12:56:40Z
+- Last pushed: 2026-12-12T00:44:36Z
 - Topics: authorization-flow, oauth-client
 
 ## Required manual review

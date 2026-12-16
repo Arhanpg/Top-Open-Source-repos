@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:56:36+00:00
+- Captured: 2026-12-16T03:58:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,13 +68,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 17,545,498 |
-| DenizenScript | 995,217 |
+| C | 17,553,800 |
+| DenizenScript | 998,568 |
 | ASL | 740,559 |
-| BitBake | 474,448 |
+| BitBake | 504,353 |
 | Python | 275,455 |
 | Assembly | 195,891 |
-| NASL | 101,538 |
+| NASL | 71,633 |
 | Shell | 55,249 |
 | Makefile | 2,090 |
 | Batchfile | 1,034 |
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 13
+- Stars at capture: 14
 - Forks at capture: 6
-- Last updated: 2026-12-01T08:31:57Z
-- Last pushed: 2026-12-02T15:55:54Z
+- Last updated: 2026-12-08T01:18:24Z
+- Last pushed: 2026-12-10T21:36:02Z
 - Topics: Not supplied
 
 ## Required manual review

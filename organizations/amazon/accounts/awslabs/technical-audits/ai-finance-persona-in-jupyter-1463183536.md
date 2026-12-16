@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T16:11:00+00:00
+- Generated: 2026-12-16T08:02:46+00:00
 
 ## Project purpose
 
@@ -39,7 +39,7 @@
 
 ## Technology stack
 
-- Languages: Python, Jupyter Notebook
+- Languages: Python, Jupyter Notebook, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: PyPortfolioOpt, QuantLib, jupyter_ai_persona_manager, jupyterlab-chat, litellm, nbformat, numpy, pandas, yfinance
 - Build/package tools: Python project manifest
@@ -81,7 +81,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: jup
 - Manifests: pyproject.toml
 - Sampled source files: jupyter_ai_fintyche/cli.py, install.sh, jupyter_ai_fintyche/__init__.py, jupyter_ai_fintyche/backends.py
 - Git tree state: captured
-- Evidence fingerprint: 9615d1fb0930c7e8babe4910724f95af6a55fb601e11b155c940ed2d91d1badc
+- Evidence fingerprint: 0ac20bcc9ea346490892ea0d72797688d8ff581a57093adc03b016fdbd08493c
 
 ## Unverified / unknown
 

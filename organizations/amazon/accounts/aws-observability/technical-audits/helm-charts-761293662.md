@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T15:50:40+00:00
+- Generated: 2026-12-16T07:49:31+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: .gi
 - Manifests: go.mod, Makefile
 - Sampled source files: .github/scripts/gpu_test_gate.sh, .github/scripts/gpu_test_gate_test.sh, integration-tests/amazon-cloudwatch-observability/util/k8sclient.go, integration-tests/amazon-cloudwatch-observability/validations/eks/dcgm_exporter_test.go
 - Git tree state: captured
-- Evidence fingerprint: 3704fa18f68f510467859206d8ec544eaddc6db16bc101724d03900dcf181f45
+- Evidence fingerprint: df717ef1464369c3588c1e1afa02668275f5100e8fd977e07f2392eef41ff3ef
 
 ## Unverified / unknown
 

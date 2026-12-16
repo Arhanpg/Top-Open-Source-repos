@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T16:11:56+00:00'
-evidence_fingerprint: 8ccc246b1c51aad8986e51c22477e56b62df6915858ce5d262f74aeece599dbe
+generated_at: '2026-12-16T08:07:30+00:00'
+evidence_fingerprint: 9c03ca710103fd8c3270703909013474170debefc1c2f1762f0e3125f01da6c1
 repository_metadata:
   company: Microsoft
   account: dotnet
@@ -15,18 +15,18 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-05T10:30:21Z'
-  stars: 2150
+  pushed_at: '2026-12-13T03:00:32Z'
+  stars: 2151
   readme_url: https://github.com/dotnet/android/blob/main/README.md
   readme_path: README.md
   readme_sha: c95da1d4f8537676fd8f98555ef9b87f34635ff2
   manifest_paths:
-  - Makefile
   - build-tools/api-xml-adjuster/Makefile
   - build-tools/enumification-helpers/Makefile
   - src/bundletool/build.gradle
   - src/java-source-utils/build.gradle
   - src/manifestmerger/build.gradle
+  - src/native/CMakeLists.txt
   source_files_inspected:
   - src/manifestmerger/src/com/xamarin/manifestmerger/Main.java
   - src/class-parse/Program.cs
@@ -34,7 +34,7 @@ repository_metadata:
   - src/generator/ApiVersionsSupport.cs
   repository_tree:
     status: captured
-    sha: fc64bec949bb6251eecaec41c299017a0c98e446
+    sha: 9fa7b6e45856af785f45bb81c15d59df6805e728
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -50,9 +50,9 @@ analysis:
     - Shell
     - Java
     - CMake
+    - Kotlin
     - C
     - Python
-    - Kotlin
     - Makefile
     - Groovy
     - Batchfile
@@ -63,6 +63,7 @@ analysis:
     dependencies: []
     build_and_package_tools:
     - Gradle build file
+    - CMake configuration
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -80,10 +81,6 @@ evidence_sources:
   url: https://github.com/dotnet/android/blob/main/README.md
   path: README.md
   blob_sha: c95da1d4f8537676fd8f98555ef9b87f34635ff2
-  retrieved: true
-- type: manifest
-  path: Makefile
-  blob_sha: 8a574788caa42e1ef9e6b1520c269cae68e76d32
   retrieved: true
 - type: manifest
   path: build-tools/api-xml-adjuster/Makefile
@@ -105,26 +102,30 @@ evidence_sources:
   path: src/manifestmerger/build.gradle
   blob_sha: 722ac0791452fd9f8bd033c21f573f7e7c2cad3a
   retrieved: true
+- type: manifest
+  path: src/native/CMakeLists.txt
+  blob_sha: d773ea3213f5157ba9a2f008a1d1bc48edd91bdf
+  retrieved: true
 - type: GitHub Languages API
   values:
-    C#: 11746406
-    C++: 204903
+    C#: 12251843
+    C++: 212163
     PowerShell: 167116
-    Shell: 162713
-    Java: 141678
-    CMake: 33745
+    Shell: 162399
+    Java: 150146
+    CMake: 34994
+    Kotlin: 34551
     C: 33229
-    Python: 21828
-    Kotlin: 21433
-    Makefile: 18118
+    Python: 32774
+    Makefile: 9400
     Groovy: 2932
-    Batchfile: 2915
+    Batchfile: 1678
     F#: 1522
     XSLT: 1395
-    AIDL: 95
+    AIDL: 247
 - type: Git tree
   status: captured
-  sha: fc64bec949bb6251eecaec41c299017a0c98e446
+  sha: 9fa7b6e45856af785f45bb81c15d59df6805e728
   truncated: false
 - type: source_file
   path: src/manifestmerger/src/com/xamarin/manifestmerger/Main.java
@@ -132,7 +133,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: src/class-parse/Program.cs
-  blob_sha: 89335bf35c8dbfeda8d88499c0d00261cf0f838f
+  blob_sha: 42569be7479c83001b269e661cdc63a5df759ff2
   retrieved: true
 - type: source_file
   path: src/generator/ApiVersionsProvider.cs
@@ -140,5 +141,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: src/generator/ApiVersionsSupport.cs
-  blob_sha: d512a40270a1f8f3d953b1cb94b6243907b8a439
+  blob_sha: b8e32daf45ed21d1a88e98f80bb6681b7572c545
   retrieved: true

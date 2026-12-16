@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/professional-services](https://github.com/GoogleCloudPlatform/professional-services)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/professional-services/blob/main/README.md)
-- README blob SHA: b5295a205cf5dee60112bfb50c07c74c5102fbc2
-- README bytes captured: 54128
+- README blob SHA: 5db785b2300188c3997da04ab297957aeec98aed
+- README bytes captured: 54605
 - README truncated at capture limit: False
 - Repository ID: 91730359
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:02:18+00:00
+- Captured: 2026-12-16T04:24:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,13 +53,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 6,060,726 |
+| Python | 6,338,741 |
 | HTML | 1,243,362 |
 | Jupyter Notebook | 586,228 |
 | Go | 413,246 |
-| HCL | 364,727 |
+| HCL | 399,301 |
 | Java | 348,297 |
-| Shell | 235,156 |
+| Shell | 236,318 |
 | TypeScript | 166,924 |
 | C# | 116,545 |
 | Scala | 102,770 |
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | PLSQL | 64,616 |
 | Jinja | 60,083 |
 | Rust | 59,816 |
-| Dockerfile | 33,827 |
+| Dockerfile | 35,011 |
 | Makefile | 23,107 |
 | Go Template | 22,959 |
 | CSS | 18,236 |
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3096
+- Stars at capture: 3100
 - Forks at capture: 1476
-- Last updated: 2026-12-03T13:30:56Z
-- Last pushed: 2026-12-04T22:35:47Z
+- Last updated: 2026-12-13T10:19:40Z
+- Last pushed: 2026-12-13T00:05:42Z
 - Topics: bigquery, examples, gke, google-cloud-compute, google-cloud-dataflow, google-cloud-ml, google-cloud-platform, solutions, tools
 
 ## Required manual review

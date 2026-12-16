@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T17:54:28+00:00
+- Captured: 2026-12-16T05:12:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -123,10 +123,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 25
+- Stars at capture: 26
 - Forks at capture: 5
-- Last updated: 2026-12-05T00:47:49Z
-- Last pushed: 2026-12-06T04:26:23Z
+- Last updated: 2026-12-11T01:47:28Z
+- Last pushed: 2026-12-13T10:53:10Z
 - Topics: aeo, ai-search, ai-visibility, amazon-bedrock, answer-engine-optimization, aws-cdk, bedrock-agentcore, brand-monitoring, citation-analysis, competitive-intelligence, gemini, generative-ai, generative-engine-optimization, geo, llm-seo, openai, perplexity, seo, serverless, step-functions
 
 ## Required manual review

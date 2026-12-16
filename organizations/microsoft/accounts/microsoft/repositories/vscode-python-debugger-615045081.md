@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:09:03+00:00
+- Captured: 2026-12-16T04:14:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | TypeScript | 800,037 |
 | JavaScript | 42,626 |
-| Python | 21,926 |
+| Python | 24,857 |
 | Shell | 468 |
 | PowerShell | 337 |
 | Batchfile | 151 |
@@ -76,6 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - package.json (capture: captured) — dependency clues: @types/chai, @types/chai-as-promised, @types/fs-extra, @types/glob, @types/lodash, @types/mocha, @types/node, @types/semver, @types/sinon, @types/vscode, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vscode/debugprotocol, @vscode/extension-telemetry, @vscode/python-extension, @vscode/test-electron, @vscode/vsce, @vscode/windows-process-tree, chai, chai-as-promised
+- bundled/requirements.txt (capture: captured) — dependency clues: debugpy
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -86,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 197
-- Forks at capture: 143
-- Last updated: 2026-11-29T11:20:45Z
-- Last pushed: 2026-12-03T16:13:17Z
+- Stars at capture: 198
+- Forks at capture: 144
+- Last updated: 2026-12-09T12:13:26Z
+- Last pushed: 2026-12-11T18:50:01Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T17:52:16+00:00
+- Captured: 2026-12-16T03:52:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @types/fs-extra, @types/glob, @types/lodash, @types/md5, @types/mocha, @types/node, @types/proxyquire, @types/semver, @types/vscode, @types/which, @types/xml2js, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, batspawn, domhandler, eslint, expand-home-dir, fast-glob, fs-extra, get-port
+- package.json (capture: captured) — dependency clues: @types/fs-extra, @types/lodash, @types/md5, @types/mocha, @types/node, @types/proxyquire, @types/semver, @types/vscode, @types/which, @types/xml2js, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, batspawn, domhandler, eslint, expand-home-dir, fast-glob, fs-extra, get-port, htmlparser2
 - jdtls.ext/pom.xml (capture: captured) — dependency clues: com.microsoft.java.maven.tp, maven-dependency-plugin, maven-failsafe-plugin, parent, target-platform-configuration, tycho-maven-plugin
 - jdtls.ext/com.microsoft.java.maven.plugin/pom.xml (capture: captured) — dependency clues: aopalliance, checkstyle, com.microsoft.java.maven.plugin, commons-text, indexer-core, lifecycle-mapping, lucene-analyzers-common, lucene-core, lucene-queryparser, maven-checkstyle-plugin, maven-checkstyle-plugin
 										, maven-dependency-plugin, maven-resolver-api, maven-resolver-util, okhttp, okio, parent, plexus-utils, tycho-maven-plugin
@@ -92,9 +92,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 214
-- Forks at capture: 116
+- Forks at capture: 117
 - Last updated: 2026-11-17T01:47:06Z
-- Last pushed: 2026-12-05T18:14:53Z
+- Last pushed: 2026-12-09T14:48:17Z
 - Topics: java-support, maven, microsoft, vscode-extension
 
 ## Required manual review

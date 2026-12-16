@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T21:59:46+00:00
+- Captured: 2026-12-16T06:52:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,9 +84,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 703
-- Forks at capture: 451
+- Forks at capture: 450
 - Last updated: 2026-12-01T16:31:30Z
-- Last pushed: 2026-12-02T21:29:22Z
+- Last pushed: 2026-12-10T20:31:16Z
 - Topics: agic, aks, application-gateway, azure, go, ingress, ingress-controller, kubernetes
 
 ## Required manual review

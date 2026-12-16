@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-open-webui-on-aws-with-bedrock](https://github.com/aws-samples/sample-open-webui-on-aws-with-bedrock)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-open-webui-on-aws-with-bedrock/blob/main/README.md)
-- README blob SHA: 8da42851aa746619688a31bf97a5965a1b798eb7
-- README bytes captured: 17235
+- README blob SHA: 365dca252f97c017386d99f3242f86d5b027155b
+- README bytes captured: 17351
 - README truncated at capture limit: False
 - Repository ID: 1353747343
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T09:41:26+00:00
+- Captured: 2026-12-16T05:41:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,10 +64,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,100,930 |
-| TypeScript | 531,283 |
-| JavaScript | 54,984 |
-| Shell | 42,581 |
+| Python | 1,210,273 |
+| TypeScript | 826,970 |
+| JavaScript | 70,608 |
+| Shell | 56,121 |
 | HTML | 1,075 |
 
 ## Build and dependency manifest paths
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - console/package.json (capture: captured) — dependency clues: @cloudscape-design/components, @cloudscape-design/global-styles, @types/react, @types/react-dom, @vitejs/plugin-react, oidc-client-ts, react, react-dom, react-oidc-context, react-router-dom, typescript, vite
 - infra/package.json (capture: captured) — dependency clues: @types/jest, @types/node, aws-cdk, aws-cdk-lib, constructs, jest, ts-jest, ts-node, typescript
-- gateway/provisioner/requirements.txt (capture: captured) — dependency clues: boto3, botocore, jmespath, python-dateutil, s3transfer, six, urllib3
 - gateway/refresher/requirements.txt (capture: captured) — dependency clues: boto3, botocore, certifi, charset-normalizer, idna, jmespath, python-dateutil, requests, s3transfer, six, urllib3
 - integrations/agentcore-external-search/package.json (capture: captured) — dependency clues: @types/node, aws-cdk, aws-cdk-lib, constructs, ts-node, typescript
 - integrations/agentcore-external-search/requirements.txt (capture: captured) — dependency clues: anyio, attrs, boto3, botocore, certifi, h11, httpcore, httpx, idna, jmespath, jsonschema, jsonschema-specifications, python-dateutil, referencing, rpds-py, s3transfer, six, typing-extensions, urllib3
+- metering/tests/requirements.txt (capture: captured) — dependency clues: annotated-types, boto3, botocore, certifi, cffi, charset-normalizer, cryptography, idna, iniconfig, jmespath, packaging, pluggy, pycparser, pydantic, pydantic-core, pygments, pytest, python-dateutil, requests, s3transfer
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 5
+- Stars at capture: 6
 - Forks at capture: 1
-- Last updated: 2026-11-30T23:19:29Z
-- Last pushed: 2026-12-01T09:01:45Z
+- Last updated: 2026-12-08T01:17:18Z
+- Last pushed: 2026-12-11T02:23:32Z
 - Topics: Not supplied
 
 ## Required manual review

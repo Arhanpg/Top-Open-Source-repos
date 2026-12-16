@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:34:03+00:00
+- Captured: 2026-12-16T04:51:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,9 +84,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 155
-- Forks at capture: 87
-- Last updated: 2026-11-12T09:36:42Z
-- Last pushed: 2026-12-05T18:28:11Z
+- Forks at capture: 88
+- Last updated: 2026-12-09T09:20:48Z
+- Last pushed: 2026-12-11T13:44:33Z
 - Topics: database, gcp, spanner
 
 ## Required manual review

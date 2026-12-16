@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:00:54+00:00
+- Captured: 2026-12-16T04:23:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PHP | 4,900,955 |
+| PHP | 4,901,330 |
 | Twig | 21,593 |
 | Shell | 17,732 |
 | Dockerfile | 7,887 |
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1044
+- Stars at capture: 1043
 - Forks at capture: 1035
-- Last updated: 2026-12-03T21:58:14Z
-- Last pushed: 2026-12-04T06:32:21Z
+- Last updated: 2026-12-08T12:00:03Z
+- Last pushed: 2026-12-11T09:18:53Z
 - Topics: samples
 
 ## Required manual review

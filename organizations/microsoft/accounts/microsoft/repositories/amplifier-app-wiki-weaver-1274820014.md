@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-app-wiki-weaver](https://github.com/microsoft/amplifier-app-wiki-weaver)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-app-wiki-weaver/blob/main/README.md)
-- README blob SHA: 1dbc9fd4d6919dd09222895b941c589a6d217a6b
-- README bytes captured: 20349
+- README blob SHA: 81aea2c8cba8c3dc72e8953cfc97bf27696fcdf2
+- README bytes captured: 21142
 - README truncated at capture limit: False
 - Repository ID: 1274820014
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:48:16+00:00
+- Captured: 2026-12-16T06:36:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,6 +53,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Corpus structure
 - Migrating an existing corpus
 - Dashboard
+- Page HTML policy
 - Theming
 - Three ways to use it
 - ... drop sources into mywiki/_inbox/ ...
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Architecture
 - Configuration
 - Requirements
-- Contributing
 
 ## README section evidence excerpts
 
@@ -88,13 +88,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,542,719 |
+| Python | 1,578,819 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: amplifier-dot-runner, amplifier-foundation, amplifier-unified-llm-client, markdown, tinycss2
+- pyproject.toml (capture: captured) — dependency clues: amplifier-dot-runner, amplifier-foundation, amplifier-unified-llm-client, markdown, nh3, tinycss2
 - modules/hook-run-events/pyproject.toml (capture: captured)
 - modules/tool-wiki-weaver/pyproject.toml (capture: captured)
 
@@ -110,7 +110,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 3
 - Last updated: 2026-10-29T21:42:34Z
-- Last pushed: 2026-11-30T07:01:48Z
+- Last pushed: 2026-12-12T00:25:05Z
 - Topics: Not supplied
 
 ## Required manual review

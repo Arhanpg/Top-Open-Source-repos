@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T22:02:15+00:00
+- Captured: 2026-12-16T06:54:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,6 +60,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - Gemfile (capture: captured)
 - package.json (capture: captured) — dependency clues: npm-run-all, onchange, uglify-js
+- node_modules/ansi-styles/package.json (capture: captured) — dependency clues: ava, babel-polyfill, color-convert, svg-term-cli, xo
+- node_modules/anymatch/package.json (capture: captured) — dependency clues: mocha, normalize-path, nyc, picomatch
+- node_modules/arg/package.json (capture: captured) — dependency clues: chai, jest, xo
+- node_modules/balanced-match/package.json (capture: captured) — dependency clues: matcha, tape
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -73,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 115
 - Forks at capture: 63
 - Last updated: 2026-11-11T21:37:31Z
-- Last pushed: 2026-12-04T13:57:47Z
+- Last pushed: 2026-12-13T00:03:18Z
 - Topics: app-service, azure, azure-app-service, azure-functions
 
 ## Required manual review

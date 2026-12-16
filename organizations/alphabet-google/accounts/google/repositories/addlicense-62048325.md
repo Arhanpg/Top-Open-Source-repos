@@ -7,6 +7,8 @@
 - Default branch: master
 - README: [Open upstream README](https://github.com/google/addlicense/blob/master/README.md)
 - README blob SHA: c74ccbf02ae3546ebed15014068c7f864a98fb2e
+- README bytes captured: 2329
+- README truncated at capture limit: False
 - Repository ID: 62048325
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:24:49+00:00
+- Captured: 2026-12-16T04:01:48+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The program ensures source code files have copyright license headers by scanning directory patterns recursively. It modifies all source files in place and avoids adding a license header to any file that already has one. addlicense requires go 1.16 or later. go install github.com/google/addlicense@latest addlicense [flags] pattern [pattern ...] -c copyright holder (default "Google LLC") -check check only mode: verify presence of license headers and exit with non-zero code if missing -f license file -ignore file patterns to ignore, for example: -ignore **/*.go -ignore vendor/** -l license type: apache, bsd, mit, mpl (default "apache") -s Include SPDX identifier in license
+> go install github.com/google/addlicense@latest
 
 ### README headings
 
@@ -36,13 +38,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Running with pre-commit
 - license
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: install
+
+> go install github.com/google/addlicense@latest
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Go | 36,699 |
+| Go | 37,053 |
 | Dockerfile | 345 |
 
 ## Build and dependency manifest paths
@@ -64,9 +74,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 890
-- Forks at capture: 197
-- Last updated: 2026-11-19T20:02:53Z
-- Last pushed: 2025-10-28T18:50:02Z
+- Forks at capture: 199
+- Last updated: 2026-12-11T17:50:25Z
+- Last pushed: 2026-12-07T22:17:11Z
 - Topics: license, utility
 
 ## Required manual review

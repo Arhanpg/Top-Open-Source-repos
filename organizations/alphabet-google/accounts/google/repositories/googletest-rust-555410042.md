@@ -6,8 +6,8 @@
 - Repository: [google/googletest-rust](https://github.com/google/googletest-rust)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/googletest-rust/blob/main/README.md)
-- README blob SHA: a23d2de203dcbee3c49caa2f11109343602536ff
-- README bytes captured: 23109
+- README blob SHA: a840ec3fc15732c7d011b6d32014fea369348fbb
+- README bytes captured: 24323
 - README truncated at capture limit: False
 - Repository ID: 555410042
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:11:46+00:00
+- Captured: 2026-12-16T06:26:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,6 +37,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Available matchers
 - Pattern-matching
 - Writing matchers
+- Matching both values and references
 - Non-fatal assertions
 - Interoperability
 - Common assertion macros
@@ -65,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 1,026,875 |
+| Rust | 1,091,417 |
 | Shell | 5,514 |
 
 ## Build and dependency manifest paths
@@ -86,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 444
-- Forks at capture: 39
-- Last updated: 2026-12-04T03:21:21Z
-- Last pushed: 2026-12-02T10:53:38Z
+- Stars at capture: 446
+- Forks at capture: 40
+- Last updated: 2026-12-11T06:59:42Z
+- Last pushed: 2026-12-09T12:26:50Z
 - Topics: Not supplied
 
 ## Required manual review

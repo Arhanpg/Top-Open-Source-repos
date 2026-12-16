@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-No GitHub description supplied.
+Create and manage Agent Registry resources
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:12:55+00:00
+- Captured: 2026-12-16T05:02:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -102,9 +102,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 3
 - Forks at capture: 7
-- Last updated: 2026-09-11T09:30:06Z
-- Last pushed: 2026-05-19T04:53:22Z
-- Topics: Not supplied
+- Last updated: 2026-12-10T14:07:57Z
+- Last pushed: 2026-12-10T14:23:29Z
+- Topics: cft-terraform, developer-tools
 
 ## Required manual review
 

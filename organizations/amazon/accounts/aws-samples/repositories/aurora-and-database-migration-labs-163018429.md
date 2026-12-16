@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aurora-and-database-migration-labs](https://github.com/aws-samples/aurora-and-database-migration-labs)
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws-samples/aurora-and-database-migration-labs/blob/master/README.md)
-- README blob SHA: 1ae1ce1a0777317e5d08cf568bee001c7bfae699
-- README bytes captured: 3791
+- README blob SHA: 69e14389d47877200941994b6381cfeccc588c5b
+- README bytes captured: 3088
 - README truncated at capture limit: False
 - Repository ID: 163018429
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:37:53+00:00
+- Captured: 2026-12-16T07:21:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Jupyter Notebook | 402,886 |
-| Python | 205,863 |
+| Python | 183,328 |
 | Java | 6,961 |
 
 ## Build and dependency manifest paths
@@ -71,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 35
 - Forks at capture: 13
 - Last updated: 2026-05-07T15:09:31Z
-- Last pushed: 2023-03-07T01:27:07Z
+- Last pushed: 2026-12-10T02:03:20Z
 - Topics: Not supplied
 
 ## Required manual review

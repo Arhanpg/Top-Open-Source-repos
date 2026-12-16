@@ -6,8 +6,8 @@
 - Repository: [microsoft/azure-pipelines-tool-lib](https://github.com/microsoft/azure-pipelines-tool-lib)
 - Default branch: master
 - README: [Open upstream README](https://github.com/microsoft/azure-pipelines-tool-lib/blob/master/README.md)
-- README blob SHA: 2d1c5377c358618b33a94c7df67195baf64d43b0
-- README bytes captured: 2774
+- README blob SHA: 106cf7fd5df09b83bc09feb73f884808732859a7
+- README bytes captured: 3194
 - README truncated at capture limit: False
 - Repository ID: 84358262
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:27:00+00:00
+- Captured: 2026-12-16T07:47:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 91
-- Forks at capture: 64
-- Last updated: 2026-10-23T21:54:28Z
-- Last pushed: 2026-12-05T01:53:45Z
+- Stars at capture: 92
+- Forks at capture: 63
+- Last updated: 2026-12-13T08:52:09Z
+- Last pushed: 2026-12-11T13:18:11Z
 - Topics: Not supplied
 
 ## Required manual review

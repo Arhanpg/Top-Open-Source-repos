@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T15:10:27+00:00
+- Generated: 2026-12-16T07:49:39+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Rust, Shell, CSS, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: anyio, click, cryptography, defusedxml, gitpython, httpx, idna, lightgbm, mako, mcp, numpy, optuna, pandas, pillow, pyasn1, pydantic, pydantic-settings, pyjwt, python-dotenv, python-frontmatter, python-multipart, pyyaml, rich, scikit-learn, scipy, setuptools, shap, skops, starlette, strands-agents, textual, urllib3, xgboost
 - Build/package tools: Cargo manifest, Docker build configuration, Python project manifest
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, pyproject.toml, processing_bootstrap/Cargo.toml
 - Sampled source files: processing_bootstrap/src/lib.rs, processing_bootstrap/src/main.rs, src/amlas/cli/__main__.py, src/amlas/cli/main.py
 - Git tree state: captured
-- Evidence fingerprint: e54ca1789a583f92bcdc6b69792d6459edfe12fc03a94a6541045f0ce8d26255
+- Evidence fingerprint: ba0488fcc41d887f2d3e35e25ed7d261806aa2bb1e477f996a80c71d05efda0b
 
 ## Unverified / unknown
 

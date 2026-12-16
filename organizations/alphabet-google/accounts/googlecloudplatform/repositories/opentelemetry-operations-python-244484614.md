@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:13:13+00:00
+- Captured: 2026-12-16T04:13:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 83
 - Forks at capture: 46
 - Last updated: 2026-11-18T20:50:17Z
-- Last pushed: 2026-11-24T04:45:54Z
+- Last pushed: 2026-12-13T00:26:48Z
 - Topics: opentelemetry, opentelemetry-python, python
 
 ## Required manual review

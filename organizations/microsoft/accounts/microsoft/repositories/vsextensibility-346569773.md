@@ -6,8 +6,8 @@
 - Repository: [microsoft/VSExtensibility](https://github.com/microsoft/VSExtensibility)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/VSExtensibility/blob/main/README.md)
-- README blob SHA: bac9aba734fcd7cdc86052b6b82ba34c45d19d5b
-- README bytes captured: 18448
+- README blob SHA: 3289b6de300bbe391f68e78b84a0849515f2e948
+- README bytes captured: 20806
 - README truncated at capture limit: False
 - Repository ID: 346569773
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:47:04+00:00
+- Captured: 2026-12-16T04:53:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,19 +68,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 392,366 |
+| C# | 389,735 |
 | PowerShell | 5,141 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- LSP/Samples/Language Configuration Setup Example/ExampleVSIXProject.csproj (capture: captured)
 - New_Extensibility_Model/Samples/AsyncPackageAndMEF/AsyncPackageAndMEF.csproj (capture: captured)
 - New_Extensibility_Model/Samples/ClassificationSample/ClassificationSample.csproj (capture: captured)
 - New_Extensibility_Model/Samples/CodeLensSample/CodeLensSample.csproj (capture: captured)
 - New_Extensibility_Model/Samples/CommandParentingSample/CommandParentingSample.csproj (capture: captured)
 - New_Extensibility_Model/Samples/CommentRemover/CommentRemover.csproj (capture: captured)
+- New_Extensibility_Model/Samples/DialogSample/DialogSample.csproj (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -91,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 443
+- Stars at capture: 444
 - Forks at capture: 63
-- Last updated: 2026-11-29T22:35:47Z
-- Last pushed: 2026-11-17T07:24:21Z
+- Last updated: 2026-12-10T08:14:39Z
+- Last pushed: 2026-12-09T20:01:39Z
 - Topics: Not supplied
 
 ## Required manual review

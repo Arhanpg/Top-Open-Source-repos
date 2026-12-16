@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T03:09:54+00:00
+- Captured: 2026-12-16T07:29:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,9 +81,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 10,546,048 |
+| C | 10,545,160 |
 | C++ | 1,197,593 |
-| CMake | 331,566 |
+| CMake | 330,897 |
 | Shell | 84,658 |
 | C# | 63,235 |
 | Python | 51,522 |
@@ -115,10 +115,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 619
+- Stars at capture: 618
 - Forks at capture: 750
-- Last updated: 2026-11-23T12:28:17Z
-- Last pushed: 2026-11-19T22:58:28Z
+- Last updated: 2026-12-12T22:46:21Z
+- Last pushed: 2026-12-11T22:27:29Z
 - Topics: azure, azure-iot, azure-iot-sdks, azure-iothub, c, c99, device-sdk, embedded, iot, iothub, mbed, microsoft, sdk, serialization-library, serializer, service-sdk
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:50:11+00:00
+- Captured: 2026-12-16T04:03:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 270,907 |
+| Shell | 271,479 |
 | Nix | 61,672 |
 
 ## Build and dependency manifest paths
@@ -71,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 22
 - Forks at capture: 9
 - Last updated: 2026-11-04T23:36:02Z
-- Last pushed: 2026-11-30T11:17:33Z
+- Last pushed: 2026-12-08T14:56:42Z
 - Topics: attestation, nitrotpm, nix, nixos
 
 ## Required manual review

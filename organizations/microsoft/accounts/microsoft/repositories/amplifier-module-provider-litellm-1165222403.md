@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-module-provider-litellm](https://github.com/microsoft/amplifier-module-provider-litellm)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-module-provider-litellm/blob/main/README.md)
-- README blob SHA: 6e9d88f1664b9b31688f0b38602ed1d269688d61
-- README bytes captured: 12633
+- README blob SHA: 262db76be6fc0a8d56bdc197d0be82f658f4ed2e
+- README bytes captured: 14964
 - README truncated at capture limit: False
 - Repository ID: 1165222403
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:56:16+00:00
+- Captured: 2026-12-16T07:01:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -41,6 +41,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Set Environment Variables
 - Model Names
 - Truthful configured listing
+- GPT-6.3 Astra
 - All config keys
 - How It Works
 - Image inputs
@@ -69,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 216,419 |
+| Python | 221,013 |
 
 ## Build and dependency manifest paths
 
@@ -89,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 3
 - Last updated: 2026-11-07T04:50:50Z
-- Last pushed: 2026-11-24T02:24:39Z
+- Last pushed: 2026-12-11T21:50:25Z
 - Topics: Not supplied
 
 ## Required manual review

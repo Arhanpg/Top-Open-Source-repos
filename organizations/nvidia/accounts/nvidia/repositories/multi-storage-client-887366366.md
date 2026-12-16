@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:55:22+00:00
+- Captured: 2026-12-16T05:05:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,13 +62,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,386,949 |
-| Rust | 1,181,928 |
+| Python | 3,434,243 |
+| Rust | 1,228,137 |
 | JavaScript | 106,764 |
-| Just | 32,382 |
+| Just | 32,574 |
 | Shell | 13,485 |
-| Nix | 9,165 |
-| Jupyter Notebook | 8,096 |
+| Nix | 9,121 |
 | C++ | 4,316 |
 | C | 2,155 |
 | HTML | 360 |
@@ -82,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - multi-storage-client-docs/pyproject.toml (capture: captured) — dependency clues: furo, multi-storage-client, sphinx, sphinx-copybutton
 - multi-storage-client-rust/Cargo.toml (capture: captured) — dependency clues: async-stream, async-trait, aws-config, aws-credential-types, aws-smithy-http-client, aws-types, base64, bytes, chrono, clap, futures, getrandom, globset, http, http-body-util, jmespath, log, md-5, mime_guess, object_store
 - multi-storage-client-scripts/pyproject.toml (capture: captured) — dependency clues: dulwich, githubkit, httpx-retries, multi-storage-client, packaging
-- multi-storage-client/pyproject.toml (capture: captured) — dependency clues: aiofiles, aistore, awscrt, azure-core, azure-identity, azure-storage-blob, boto3, cryptography, fastapi, fastmcp, filelock, fsspec, google-cloud-storage, hf_transfer, huggingface_hub, hvac, hydra-core, jmespath, jsonschema, lark
+- multi-storage-client/pyproject.toml (capture: captured) — dependency clues: aiofiles, aistore, awscrt, azure-core, azure-identity, azure-storage-blob, boto3, cryptography, fastapi, fastmcp, filelock, fsspec, google-cloud-storage, huggingface_hub, hvac, hydra-core, jmespath, jsonschema, lark, msal
 - multi-storage-explorer/package.json (capture: captured) — dependency clues: @ant-design/icons, @eslint/js, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/react, @types/react-dom, @vitejs/plugin-react, @vitest/coverage-v8, antd, axios, eslint, eslint-plugin-react, eslint-plugin-react-hooks, eslint-plugin-react-refresh, globals, jsdom, msw, react, react-dom
 
 - Manifest scan truncated by GitHub: False
@@ -94,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 96
-- Forks at capture: 31
-- Last updated: 2026-11-24T19:05:53Z
-- Last pushed: 2026-12-04T17:57:55Z
+- Stars at capture: 97
+- Forks at capture: 32
+- Last updated: 2026-12-09T19:12:39Z
+- Last pushed: 2026-12-10T21:54:29Z
 - Topics: Not supplied
 
 ## Required manual review

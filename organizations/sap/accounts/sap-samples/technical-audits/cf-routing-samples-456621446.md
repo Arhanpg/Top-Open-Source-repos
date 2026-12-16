@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T08:04:32+00:00
+- Generated: 2026-12-16T07:52:03+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: htt
 - Manifests: http2/build.gradle, ip-allow-listing-route-service/go.mod, http2/go-grpc/go.mod, http2/go-http2/go.mod, http2/node-grpc/package.json, http2/node-http2/package.json
 - Sampled source files: http2/go-grpc/main.go, http2/go-http2/main.go, http2/node-grpc/index.js, http2/node-http2/index.js
 - Git tree state: captured
-- Evidence fingerprint: 88fc5bc8967e40acff977d9b4c5eeb66c4f063e8e840f044c1402c7b4b7a1c76
+- Evidence fingerprint: aa50500ec328039b9122e3e4cf4d6ad713cdd067d6b04d7e7c2983458d24ed59
 
 ## Unverified / unknown
 

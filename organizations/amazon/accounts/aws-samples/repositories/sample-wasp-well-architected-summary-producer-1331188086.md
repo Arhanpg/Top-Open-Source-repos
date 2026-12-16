@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-WASP_Well-Architected_Summary_Producer](https://github.com/aws-samples/sample-WASP_Well-Architected_Summary_Producer)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-WASP_Well-Architected_Summary_Producer/blob/main/README.md)
-- README blob SHA: 91192e61fa9dedec037b14dbc5851b525449d85b
-- README bytes captured: 4421
+- README blob SHA: dd1cfae237b624d388782994a84aa8e6cb6393be
+- README bytes captured: 4419
 - README truncated at capture limit: False
 - Repository ID: 1331188086
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T08:38:01+00:00
+- Captured: 2026-12-16T06:51:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,7 +31,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- WASP — Well-Architected Summary Producer 🐝
+- WASP: Well-Architected Summary Producer 🐝
 - Demo 1: Core Workflow
 - Introduction
 - Architecture Components
@@ -49,7 +49,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: WASP — Well-Architected Summary Producer 🐝
+### Project overview: WASP: Well-Architected Summary Producer 🐝
 
 > WASP (Well-Architected Summary Producer)
 
@@ -71,10 +71,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 162,483 |
-| Python | 74,515 |
+| JavaScript | 165,364 |
+| Python | 81,030 |
 | CSS | 39,457 |
-| TypeScript | 23,479 |
+| TypeScript | 25,125 |
 | HTML | 331 |
 
 ## Build and dependency manifest paths
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 1
 - Last updated: 2026-10-13T12:53:09Z
-- Last pushed: 2026-11-15T14:52:39Z
+- Last pushed: 2026-12-10T12:15:53Z
 - Topics: Not supplied
 
 ## Required manual review

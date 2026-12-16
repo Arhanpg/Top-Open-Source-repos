@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T08:05:53+00:00'
+evidence_fingerprint: 9b698aaee90f64e782bdc67fb522c161ebb17bb4b37662b87c40f3e334f6b6f5
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/pocket-etl
+  repository_id: 125470537
+  url: https://github.com/amazon-archives/pocket-etl
+  description: Extensible java library that orchestrates batched ETL (extract, transform and load) of data between
+    services using native fluent java to express your pipeline
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-07-01T17:44:36Z'
+  stars: 49
+  readme_url: https://github.com/amazon-archives/pocket-etl/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 77b2fb431e5fcdd0014547570b33f92ea372ad8f
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazon/pocketEtl/common/ThrowingFunction.java
+  - src/main/java/com/amazon/pocketEtl/core/consumer/EtlConsumer.java
+  - src/main/java/com/amazon/pocketEtl/core/consumer/EtlConsumerFactory.java
+  - src/main/java/com/amazon/pocketEtl/core/consumer/ExecutorEtlConsumer.java
+  repository_tree:
+    status: captured
+    sha: 43b8de969692eb76947e014056a7f8c914edfc45
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: PocketETL ========= Extensible Java library that orchestrates batched ETL (extract, transform and load)
+    of data between services using native fluent Java to express your pipeline.
+  why_used: Extensible java library that orchestrates batched ETL (extract, transform and load) of data between
+    services using native fluent java to express your pipeline
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - DynamoDBLocal
+    - aws-java-sdk-dynamodb
+    - aws-java-sdk-s3
+    - aws-java-sdk-sqs
+    - c3p0
+    - guava
+    - hamcrest-all
+    - hsqldb
+    - jackson-databind
+    - jackson-dataformat-csv
+    - jackson-datatype-jdk8
+    - jackson-datatype-joda
+    - jackson-datatype-jsr310
+    - jdbi
+    - joda-time
+    - junit
+    - libsqlite4java-linux-amd64
+    - libsqlite4java-linux-i386
+    - libsqlite4java-osx
+    - log4j-api
+    - log4j-core
+    - lombok
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - pocket-etl
+    - sqlite4java
+    - sqlite4java-win32-x64
+    - sqlite4java-win32-x86
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazon/pocketEtl/common/ThrowingFunction.java,
+    src/main/java/com/amazon/pocketEtl/core/consumer/EtlConsumer.java, src/main/java/com/amazon/pocketEtl/core/consumer/EtlConsumerFactory.java,
+    src/main/java/com/amazon/pocketEtl/core/consumer/ExecutorEtlConsumer.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/pocket-etl/blob/master/README.md
+  path: README.md
+  blob_sha: 77b2fb431e5fcdd0014547570b33f92ea372ad8f
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 23e303e5dc43c60e0e78dfe71496d82ea3438983
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 602324
+- type: Git tree
+  status: captured
+  sha: 43b8de969692eb76947e014056a7f8c914edfc45
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazon/pocketEtl/common/ThrowingFunction.java
+  blob_sha: 3ed36a3a98d7254cbd94a7034fef3ec382e7c5c0
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/pocketEtl/core/consumer/EtlConsumer.java
+  blob_sha: 54ceeaf03db2e6ccb215a54ee094f5ed078c2adb
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/pocketEtl/core/consumer/EtlConsumerFactory.java
+  blob_sha: 10b0ea6c94d818b3fee6c6db38efd48cf09a8eea
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/pocketEtl/core/consumer/ExecutorEtlConsumer.java
+  blob_sha: c853b1df8e00bdd3382945e906e50d9dfd84dab4
+  retrieved: true

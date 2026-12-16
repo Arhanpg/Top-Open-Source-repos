@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-machine-learning-university-responsible-ai](https://github.com/aws-samples/aws-machine-learning-university-responsible-ai)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-machine-learning-university-responsible-ai/blob/main/README.md)
-- README blob SHA: 957941bbc2dae347862f81d092cd93ec541676a8
-- README bytes captured: 5720
+- README blob SHA: c24b23793e734ae71ffe12bb42d8eacf1f421b20
+- README bytes captured: 2565
 - README truncated at capture limit: False
 - Repository ID: 539791885
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:29:30+00:00
+- Captured: 2026-12-16T07:37:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,7 +32,6 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - Machine Learning University: Responsible AI
-- YouTube
 - Course Overview
 - Interactives/Visuals
 - Contribute
@@ -65,14 +64,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 79
 - Forks at capture: 26
-- Last updated: 2026-08-15T12:58:12Z
-- Last pushed: 2026-05-14T00:16:46Z
+- Last updated: 2026-12-07T18:14:45Z
+- Last pushed: 2026-12-07T18:10:56Z
 - Topics: Not supplied
 
 ## Required manual review

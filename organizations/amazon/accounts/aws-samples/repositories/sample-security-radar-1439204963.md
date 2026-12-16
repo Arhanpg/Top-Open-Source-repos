@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:10:49+00:00
+- Captured: 2026-12-16T06:18:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -98,10 +98,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 9
+- Stars at capture: 12
 - Forks at capture: 1
-- Last updated: 2026-11-26T11:55:26Z
-- Last pushed: 2026-12-04T03:31:52Z
+- Last updated: 2026-12-12T02:39:56Z
+- Last pushed: 2026-12-11T15:43:53Z
 - Topics: amazon-inspector, aws, aws-cdk, aws-continuum, aws-security-agent, aws-security-hub, aws-waf, route53-resolver-dns-firewall, sample-code, security, serverless, threat-intelligence, web3-security
 
 ## Required manual review

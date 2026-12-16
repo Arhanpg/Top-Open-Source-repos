@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/nccl-extensions](https://github.com/NVIDIA/nccl-extensions)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/nccl-extensions/blob/main/README.md)
-- README blob SHA: 2c149a0923b0640c6998ef69d5db14b3fa55677b
-- README bytes captured: 4354
+- README blob SHA: bc4b594ab0967b7c465f76728a11b455562aa1f1
+- README bytes captured: 5247
 - README truncated at capture limit: False
 - Repository ID: 1292550079
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:01:22+00:00
+- Captured: 2026-12-16T05:09:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,6 +36,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - [`nccl_ep/`](nccl_ep/) — Expert Parallelism
 - [`nccl_m2n/`](nccl_m2n/) — Mesh-to-Mesh Rollout
 - [`nccl_nd/`](nccl_nd/) — N-Dimensional Collectives
+- [`nccl_ft/`](nccl_ft/) — Fault-Tolerant Collectives
+- [`nccl_ft/`](nccl_ft/) — Fault-Tolerant Collectives
 - [`python/`](python/) — Python bindings
 - Blogs and Papers
 - Installation
@@ -59,14 +61,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Cuda | 3,823,974 |
-| C++ | 1,455,218 |
-| Cython | 270,914 |
-| Python | 269,501 |
-| C | 169,236 |
-| Makefile | 61,568 |
-| Shell | 47,367 |
-| CMake | 42,521 |
+| Cuda | 4,864,653 |
+| C++ | 1,556,562 |
+| Python | 608,641 |
+| Cython | 310,497 |
+| C | 223,151 |
+| Makefile | 70,739 |
+| Shell | 52,360 |
+| CMake | 42,754 |
 
 ## Build and dependency manifest paths
 
@@ -75,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Makefile (capture: captured)
 - nccl_ep/CMakeLists.txt (capture: captured)
 - nccl_ep/Makefile (capture: captured)
+- nccl_ft/Makefile (capture: captured)
 - nccl_m2n/CMakeLists.txt (capture: captured)
 - nccl_m2n/Makefile (capture: captured)
-- nccl_nd/CMakeLists.txt (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -88,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 85
-- Forks at capture: 33
-- Last updated: 2026-12-04T03:38:29Z
-- Last pushed: 2026-12-04T22:04:30Z
+- Stars at capture: 86
+- Forks at capture: 37
+- Last updated: 2026-12-11T03:55:15Z
+- Last pushed: 2026-12-13T11:04:33Z
 - Topics: Not supplied
 
 ## Required manual review

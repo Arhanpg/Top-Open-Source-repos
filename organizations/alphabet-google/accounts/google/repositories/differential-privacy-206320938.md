@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:17:54+00:00
+- Captured: 2026-12-16T05:38:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,8 +70,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | C++ | 1,414,042 |
 | Python | 1,244,341 |
 | Java | 1,000,632 |
-| Kotlin | 962,170 |
-| Starlark | 178,158 |
+| Kotlin | 971,092 |
+| Starlark | 178,790 |
 | Jupyter Notebook | 28,146 |
 | CMake | 4,841 |
 | Dockerfile | 2,630 |
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - go/go.mod (capture: captured) — dependency clues: github.com/golang/glog, github.com/google/go-cmp, gonum.org/v1/gonum
 - learning/requirements.txt (capture: captured) — dependency clues: absl-py, numpy, scikit-learn, scipy
 - learning/setup.py (capture: captured)
-- privacy-on-beam/go.mod (capture: captured) — dependency clues: cel.dev/expr, cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/monitoring, cloud.google.com/go/profiler, cloud.google.com/go/storage, codeberg.org/go-fonts/liberation, codeberg.org/go-latex/latex, codeberg.org/go-pdf/fpdf, github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric, github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping, github.com/Microsoft/go-winio, github.com/ajstarks/svgo, github.com/apache/beam/sdks/v2, github.com/avast/retry-go/v4, github.com/cespare/xxhash/v2
+- privacy-on-beam/go.mod (capture: captured) — dependency clues: cel.dev/expr, cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/monitoring, cloud.google.com/go/profiler, cloud.google.com/go/storage, codeberg.org/go-fonts/liberation, codeberg.org/go-latex/latex, codeberg.org/go-pdf/fpdf, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric, github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping, github.com/Microsoft/go-winio, github.com/ajstarks/svgo, github.com/apache/beam/sdks/v2, github.com/avast/retry-go/v4, github.com/cespare/xxhash/v2, github.com/cncf/xds/go
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3385
-- Forks at capture: 442
-- Last updated: 2026-12-05T03:02:22Z
-- Last pushed: 2026-12-04T21:54:58Z
+- Stars at capture: 3386
+- Forks at capture: 444
+- Last updated: 2026-12-13T12:25:41Z
+- Last pushed: 2026-12-11T18:08:27Z
 - Topics: anonymization, differential-privacy, privacy
 
 ## Required manual review

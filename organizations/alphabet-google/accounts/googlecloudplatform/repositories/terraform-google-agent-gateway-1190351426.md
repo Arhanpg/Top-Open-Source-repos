@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-No GitHub description supplied.
+Create and manage Agent Gateway resources
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:11:55+00:00
+- Captured: 2026-12-16T05:01:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,9 +73,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1
 - Forks at capture: 6
-- Last updated: 2026-06-08T10:13:46Z
-- Last pushed: 2026-07-10T16:54:50Z
-- Topics: Not supplied
+- Last updated: 2026-12-10T14:07:35Z
+- Last pushed: 2026-12-10T14:23:53Z
+- Topics: cft-terraform, developer-tools
 
 ## Required manual review
 

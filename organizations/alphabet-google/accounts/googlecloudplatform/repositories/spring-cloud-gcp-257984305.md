@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/spring-cloud-gcp](https://github.com/GoogleCloudPlatform/spring-cloud-gcp)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/spring-cloud-gcp/blob/main/README.adoc)
-- README blob SHA: 5458d70309763d2753c95bcc106bdfc8d4e5a9fd
-- README bytes captured: 11048
+- README blob SHA: 018a4325b21dc3b2a07f021a44e8c0bed6e5099b
+- README bytes captured: 11508
 - README truncated at capture limit: False
 - Repository ID: 257984305
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:36:35+00:00
+- Captured: 2026-12-16T04:53:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,7 +47,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 13,386,110 |
+| Java | 13,400,462 |
 | HTML | 49,031 |
 | Shell | 45,662 |
 | Kotlin | 11,422 |
@@ -62,7 +62,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - pom.xml (capture: captured) — dependency clues: awaitility, brave, brave-encoder-stackdriver, brave-propagation-stackdriver, checkstyle, commons-lang3, error_prone_core, flatten-maven-plugin, fmt-maven-plugin, google-java-format, jackson-annotations, jackson-core, jackson-databind, jackson-dataformat-yaml, jacoco-maven-plugin, jakarta.annotation-api, java-cfenv, java-cfenv-test-support, junit-jupiter-api, junit-jupiter-engine
 - docs/pom.xml (capture: captured) — dependency clues: asciidoctor-maven-plugin, exec-maven-plugin, git-commit-id-plugin, maven-antrun-plugin, maven-dependency-plugin, maven-resources-plugin, spring-cloud-build, spring-cloud-gcp-docs
-- spring-cloud-gcp-autoconfigure/pom.xml (capture: captured) — dependency clues: HikariCP, alloydb-jdbc-connector, aspectjweaver, brave-encoder-stackdriver, brave-instrumentation-messaging, brave-propagation-stackdriver, brave-tests, cloud-sql-connector-r2dbc-postgres, commons-io, commons-lang3, google-cloud-firestore, google-cloud-monitoring, google-cloud-parametermanager, google-cloud-vision, grpc-core, grpc-google-cloud-firestore-v1, grpc-protobuf, jakarta.servlet-api, janino, maven-failsafe-plugin
+- spring-cloud-gcp-autoconfigure/pom.xml (capture: captured) — dependency clues: HikariCP, alloydb-jdbc-connector, aspectjweaver, brave-encoder-stackdriver, brave-instrumentation-messaging, brave-propagation-stackdriver, brave-tests, cloud-sql-connector-r2dbc-postgres, commons-io, commons-lang3, google-cloud-firestore, google-cloud-monitoring, google-cloud-parametermanager, google-cloud-vision, grpc-core, grpc-google-cloud-firestore-v1, grpc-protobuf, jakarta.servlet-api, maven-failsafe-plugin, micrometer-registry-stackdriver
 - spring-cloud-gcp-bigquery/pom.xml (capture: captured) — dependency clues: google-cloud-bigquery, spring-cloud-gcp, spring-cloud-gcp-bigquery, spring-cloud-gcp-core, spring-integration-core
 - spring-cloud-gcp-cloudfoundry/pom.xml (capture: captured) — dependency clues: assertj-core, java-cfenv, java-cfenv-test-support, jmockit, maven-surefire-plugin, spring-boot, spring-cloud-gcp, spring-cloud-gcp-cloudfoundry, spring-cloud-gcp-core
 - spring-cloud-gcp-core/pom.xml (capture: captured) — dependency clues: google-cloud-core, spring-cloud-gcp, spring-cloud-gcp-core, spring-context, spring-core
@@ -77,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 557
-- Forks at capture: 356
+- Forks at capture: 357
 - Last updated: 2026-11-19T21:47:33Z
-- Last pushed: 2026-12-04T21:36:08Z
+- Last pushed: 2026-12-11T15:27:22Z
 - Topics: Not supplied
 
 ## Required manual review

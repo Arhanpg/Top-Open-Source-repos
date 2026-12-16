@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T11:58:18+00:00
+- Captured: 2026-12-16T04:30:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1564
-- Forks at capture: 578
-- Last updated: 2026-11-19T20:14:58Z
-- Last pushed: 2026-12-04T20:40:58Z
+- Stars at capture: 1565
+- Forks at capture: 579
+- Last updated: 2026-12-08T11:31:40Z
+- Last pushed: 2026-12-11T19:39:44Z
 - Topics: api, api-gateway, api-server, aws, aws-lambda, jersey, rest-api, serverless, sparkjava, sparkjava-framework, spring
 
 ## Required manual review

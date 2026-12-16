@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:48:36+00:00
+- Captured: 2026-12-16T03:57:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,7 +53,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Java | 49,302 |
 | Shell | 41,881 |
-| HCL | 26,550 |
+| HCL | 26,551 |
 | Dockerfile | 3,703 |
 | JavaScript | 324 |
 
@@ -79,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 43
 - Forks at capture: 9
 - Last updated: 2026-12-02T09:05:48Z
-- Last pushed: 2026-12-04T23:02:50Z
+- Last pushed: 2026-12-11T22:52:16Z
 - Topics: Not supplied
 
 ## Required manual review

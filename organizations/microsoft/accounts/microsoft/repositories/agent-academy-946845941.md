@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:26:13+00:00
+- Captured: 2026-12-16T05:58:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,7 +49,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 26,833 |
+| JavaScript | 35,979 |
 | PowerShell | 2,337 |
 
 ## Build and dependency manifest paths
@@ -71,10 +71,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3798
-- Forks at capture: 223
-- Last updated: 2026-12-05T22:10:11Z
-- Last pushed: 2026-12-06T04:00:19Z
+- Stars at capture: 3834
+- Forks at capture: 224
+- Last updated: 2026-12-13T09:24:08Z
+- Last pushed: 2026-12-12T14:35:26Z
 - Topics: agents, copilot
 
 ## Required manual review

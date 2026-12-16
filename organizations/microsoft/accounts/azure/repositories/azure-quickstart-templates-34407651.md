@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:00:35+00:00
+- Captured: 2026-12-16T07:41:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Bicep | 3,481,275 |
+| Bicep | 4,978,372 |
 | PowerShell | 1,200,773 |
 | Shell | 1,168,916 |
 | JavaScript | 1,070,988 |
@@ -89,9 +89,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 14930
-- Forks at capture: 16160
-- Last updated: 2026-12-05T18:51:55Z
-- Last pushed: 2026-12-03T03:41:11Z
+- Forks at capture: 16159
+- Last updated: 2026-12-12T18:32:39Z
+- Last pushed: 2026-12-11T16:52:11Z
 - Topics: arm, arm-templates, azure, bicep, bicep-templates, templates
 
 ## Required manual review

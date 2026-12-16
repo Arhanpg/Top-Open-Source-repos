@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-mimir-saga-ai-media-pipelines](https://github.com/aws-samples/sample-mimir-saga-ai-media-pipelines)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-mimir-saga-ai-media-pipelines/blob/main/README.md)
-- README blob SHA: 21cc08b1e5a8f346db178da8916772cd3a694ce4
-- README bytes captured: 35052
+- README blob SHA: 3c3aa829e1dfe8f80a21434035052862fad3fb81
+- README bytes captured: 96487
 - README truncated at capture limit: False
 - Repository ID: 1280370074
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:37:40+00:00
+- Captured: 2026-12-16T05:20:25+00:00
 
 ### Short excerpt (up to 300 words)
 
-> After deploying, run the Five CDK stacks deployed Node.js 22+ AWS CLI See CONTRIBUTING for more
+> **Attributed per workflow**: Lambda, After deploying, run the Five CDK stacks deployed Node.js 22+ AWS CLI See CONTRIBUTING for more
 
 ### README headings
 
@@ -37,6 +37,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - State Machines
 - Summarizer Pipeline
 - Chapterize Pipeline
+- Live recordings: Summarize and Chapterize from MP4 windows
+- Transcript-only Summarize and Chapterize
 - Smart Reframe Pipeline
 - Rough Cut Agent Pipeline
 - Camera-Stability Analysis
@@ -46,25 +48,27 @@ This is repository-owner metadata, not an independently verified technical summa
 - Project Structure
 - Prerequisites
 - One-Click Deployment (CloudFormation + CodeBuild)
+- Pipeline stack parameters
+- Using existing secrets
 - Local Deployment (for developers)
 - Setup
 - Deploy
+- Terraform Deployment
 - Configuration
 - Agent Model
 - Mimir Integrations (Auto-Registered)
+- Mimir API key permissions
 - Mimir custom action authentication
-- Embeddings Filter (Optional)
-- Webhook Authentication
-- Saga Custom Actions (Manual One-Time Setup)
-- MCP Gateway
-- Graphics Templates (Bodymovin Export)
-- Installing the Bodymovin plugin
-- Export settings
-- Choosing the template
+- Customer-owned S3 media
+- Reframe: reading the original in place
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: What is and is not attributed
+
+> **Attributed per workflow**: Lambda,
 
 ### Getting started and usage: Quick Start: Connect MCP Server to Quick Suite
 
@@ -88,11 +92,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 685,609 |
-| Python | 622,148 |
-| TypeScript | 297,546 |
-| Shell | 30,401 |
-| Dockerfile | 4,585 |
+| JavaScript | 1,538,181 |
+| Python | 673,559 |
+| HCL | 408,685 |
+| TypeScript | 246,641 |
+| Shell | 67,466 |
+| Dockerfile | 5,160 |
 
 ## Build and dependency manifest paths
 
@@ -117,7 +122,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 1
 - Last updated: 2026-11-24T20:37:49Z
-- Last pushed: 2026-11-30T22:39:05Z
+- Last pushed: 2026-12-11T22:50:04Z
 - Topics: Not supplied
 
 ## Required manual review

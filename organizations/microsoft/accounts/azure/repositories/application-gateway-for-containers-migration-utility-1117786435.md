@@ -6,8 +6,8 @@
 - Repository: [Azure/Application-Gateway-for-Containers-Migration-Utility](https://github.com/Azure/Application-Gateway-for-Containers-Migration-Utility)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/Application-Gateway-for-Containers-Migration-Utility/blob/main/README.md)
-- README blob SHA: ee2fc1bf48ede73419249bcfee52664de28a3161
-- README bytes captured: 23442
+- README blob SHA: 544897e45be655d4674d89e37ae73347f18d1b47
+- README bytes captured: 25598
 - README truncated at capture limit: False
 - Repository ID: 1117786435
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:36:55+00:00
+- Captured: 2026-12-16T06:52:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,6 +53,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - CLI Options
 - Migration Notes
 - Named backend ports
+- Redirects
 - Private frontends
 - Running Tests
 - Run all tests
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - AGIC provider tests
 - NGINX provider tests
 - Run E2E tests
-- Run tests with coverage
 
 ## README section evidence excerpts
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 930,140 |
+| Go | 958,561 |
 | Shell | 2,666 |
 
 ## Build and dependency manifest paths
@@ -101,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 5
 - Last updated: 2026-03-31T23:59:12Z
-- Last pushed: 2026-12-04T23:06:53Z
+- Last pushed: 2026-12-11T23:28:51Z
 - Topics: Not supplied
 
 ## Required manual review

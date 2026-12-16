@@ -6,8 +6,8 @@
 - Repository: [google/allocation-instrumenter](https://github.com/google/allocation-instrumenter)
 - Default branch: master
 - README: [Open upstream README](https://github.com/google/allocation-instrumenter/blob/master/README.md)
-- README blob SHA: aa861c793d460d33b7a2e077076faa5fbf47c995
-- README bytes captured: 2131
+- README blob SHA: c0865e5a00162a75d4a82595cc4f0f61e33d394e
+- README bytes captured: 2146
 - README truncated at capture limit: False
 - Repository ID: 30677439
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T07:23:51+00:00
+- Captured: 2026-12-16T04:20:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,8 +52,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 92,269 |
-| Starlark | 16,284 |
+| Java | 89,804 |
+| Starlark | 17,393 |
 | Shell | 2,993 |
 
 ## Build and dependency manifest paths
@@ -72,9 +72,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 491
-- Forks at capture: 89
+- Forks at capture: 90
 - Last updated: 2026-11-19T19:28:47Z
-- Last pushed: 2026-08-05T18:13:35Z
+- Last pushed: 2026-12-09T17:55:27Z
 - Topics: Not supplied
 
 ## Required manual review

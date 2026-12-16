@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-vnetpeering](https://github.com/Azure/terraform-azurerm-vnetpeering)
 - Default branch: master
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-vnetpeering/blob/master/README.md)
-- README blob SHA: 17b197c91bd3fd70ee851ca9fcf7f2d8018c9e1e
-- README bytes captured: 5684
+- README blob SHA: 65e835f42a15bc02492c315e7878368aaf197c9d
+- README bytes captured: 167
 - README truncated at capture limit: False
 - Repository ID: 148227810
 - Evidence state: evidence captured; manual review pending
@@ -23,43 +23,23 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T17:51:27+00:00
+- Captured: 2026-12-16T06:08:14+00:00
 
 ### Short excerpt (up to 300 words)
 
-> resource "random_id" "rg_name1" { Ruby **(~> 2.3)** Bundler
+> This module has been archived, please head over to Azure Verified Modules for our supported modules.
 
 ### README headings
 
-- terraform-azurerm-vnetpeering
-- Create Virtual Network Peerings between two Virtual Networks
-- Usage
-- First VNET
-- Second VNET
-- Creates VNET peerings from First VNET to Second VNET and also from Second VNET to First VNET
-- Test
-- Configurations
-- Native (Mac/Linux)
-- Prerequisites
-- Environment setup
-- Run test
-- Docker
-- Prerequisites
-- Custom Image
-- Authors
-- Contributing
+- [Archived] terraform-azurerm-vnetpeering
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Getting started and usage: Usage
+### Introduction: [Archived] terraform-azurerm-vnetpeering
 
-> resource "random_id" "rg_name1" {
-
-### Technology and requirements: Prerequisites
-
-> Ruby **(~> 2.3)** Bundler
+> This module has been archived, please head over to Azure Verified Modules for our supported modules.
 
 ## GitHub language statistics
 
@@ -84,14 +64,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 9
 - Forks at capture: 36
-- Last updated: 2024-05-17T22:08:01Z
-- Last pushed: 2022-08-29T02:34:44Z
+- Last updated: 2026-12-08T17:41:46Z
+- Last pushed: 2026-12-08T17:38:30Z
 - Topics: Not supplied
 
 ## Required manual review

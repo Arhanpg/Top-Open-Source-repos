@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T02:23:20+00:00
+- Generated: 2026-12-16T08:10:11+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cra
 - Manifests: Cargo.toml, scripts/pyproject.toml, scripts/requirements.txt, crates/agent/Cargo.toml, crates/amzn-codewhisperer-client/Cargo.toml, crates/amzn-codewhisperer-streaming-client/Cargo.toml
 - Sampled source files: crates/agent/src/agent/agent_config/mod.rs, crates/agent/src/agent/agent_loop/mod.rs, crates/agent/src/agent/mcp/mod.rs, crates/agent/src/agent/mod.rs
 - Git tree state: captured
-- Evidence fingerprint: 12a2e96dd0e896f1ca66b8544689fdcc91ece9ef6390c5a81760149a7862e063
+- Evidence fingerprint: 15920a6a911ef67d90e515a6ecd832046f7e76489c200d1c1f5bdff43a92f38c
 
 ## Unverified / unknown
 

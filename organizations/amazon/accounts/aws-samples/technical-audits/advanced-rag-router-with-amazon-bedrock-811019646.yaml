@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T08:14:26+00:00'
+evidence_fingerprint: 814809f5310dda7d2e16a372beb5f68467b3b2c84c0c51c88a521ae132e21d60
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/advanced-rag-router-with-amazon-bedrock
+  repository_id: 811019646
+  url: https://github.com/aws-samples/advanced-rag-router-with-amazon-bedrock
+  description: 'How to build an advanced RAG router based assistant with Amazon Bedrock using LLMs, Embeddings model,
+    and Knowledge Bases for Amazon Bedrock. '
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-03T14:54:20Z'
+  stars: 23
+  readme_url: https://github.com/aws-samples/advanced-rag-router-with-amazon-bedrock/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 60a2a4543d923ac0ceabaab714e520c901d81dcb
+  manifest_paths: []
+  source_files_inspected:
+  - assets/dependencies/lambda_layer_file_create.sh
+  - notebooks/scripts/helper_functions.py
+  repository_tree:
+    status: captured
+    sha: 23cb4471e7b7796ab60339295b5e568a94152901
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the code samples that will let participants learn how to use the Retrieval Augmented
+    Generation (RAG) router based architecture with Amazon Bedrock and Amazon OpenSearch Serverless (AOSS) to quickly
+    build a secure assistant that uses the most up-to-date information to converse with users. Participants will
+    also learn how this assistant will use dialog-guided information retrieval to respond to users.
+  why_used: How to build an advanced RAG router based assistant with Amazon Bedrock using LLMs, Embeddings model,
+    and Knowledge Bases for Amazon Bedrock.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Batchfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: assets/dependencies/lambda_layer_file_create.sh,
+    notebooks/scripts/helper_functions.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/advanced-rag-router-with-amazon-bedrock/blob/main/README.md
+  path: README.md
+  blob_sha: 60a2a4543d923ac0ceabaab714e520c901d81dcb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 94433
+    Python: 25051
+    Batchfile: 447
+    Shell: 346
+- type: Git tree
+  status: captured
+  sha: 23cb4471e7b7796ab60339295b5e568a94152901
+  truncated: false
+- type: source_file
+  path: assets/dependencies/lambda_layer_file_create.sh
+  blob_sha: b705a240b6f511935e51e582a2765093b921f83d
+  retrieved: true
+- type: source_file
+  path: notebooks/scripts/helper_functions.py
+  blob_sha: a39132489e4c63bae084e4b20b720872aaff46ae
+  retrieved: true

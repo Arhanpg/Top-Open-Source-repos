@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:15:39+00:00'
-evidence_fingerprint: b14269344859e735ef3a5fe2e23e9da6063b38d10174568e6a6a9fb357dc0e82
+generated_at: '2026-12-16T07:57:06+00:00'
+evidence_fingerprint: 3baf6873e449327315e794024bf3ebe7432d555e0dc12c58b83e23be59c7834f
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -28,7 +28,7 @@ repository_metadata:
   - gnm/shape/data/__init__.py
   repository_tree:
     status: captured
-    sha: 3a80946da1fbfbd04c44444d65ca91785cf545e3
+    sha: 14aeb7716474686210f8de31301f869ee2d53a39
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -37,7 +37,9 @@ analysis:
   why_used: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Jupyter Notebook
     frameworks_and_libraries: []
     dependencies:
     - absl-py
@@ -80,13 +82,15 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: 3fb68269b7851d01a8d162ec1c70bda476c4f8be
+  blob_sha: 5804d90d717361c20fc403f3d6f0f69fbbb9832e
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 771251
+    Jupyter Notebook: 29513
 - type: Git tree
   status: captured
-  sha: 3a80946da1fbfbd04c44444d65ca91785cf545e3
+  sha: 14aeb7716474686210f8de31301f869ee2d53a39
   truncated: false
 - type: source_file
   path: conftest.py

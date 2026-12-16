@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:29:15+00:00
+- Captured: 2026-12-16T04:47:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 62
 - Forks at capture: 42
 - Last updated: 2026-11-01T11:40:40Z
-- Last pushed: 2026-12-04T16:21:30Z
+- Last pushed: 2026-12-11T14:52:40Z
 - Topics: code-samples, ext-proc, google-cloud, google-cloud-platform, sdk
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [google/flatbuffers](https://github.com/google/flatbuffers)
 - Default branch: master
 - README: [Open upstream README](https://github.com/google/flatbuffers/blob/master/README.md)
-- README blob SHA: 41a5c44b9c23f8b9502a49ca24ed0064d4840850
-- README bytes captured: 4861
+- README blob SHA: 050ff9d0a67f197045f50b361fda8260cc465d9d
+- README bytes captured: 4653
 - README truncated at capture limit: False
 - Repository ID: 19953044
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:40:02+00:00
+- Captured: 2026-12-16T06:00:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,24 +63,24 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 4,157,476 |
+| C++ | 4,164,826 |
 | Rust | 1,483,444 |
-| Swift | 857,698 |
-| Python | 761,550 |
-| C# | 619,745 |
-| Java | 613,433 |
+| Swift | 867,190 |
+| Python | 752,540 |
+| Java | 614,066 |
 | JavaScript | 580,231 |
 | Kotlin | 449,990 |
 | Dart | 409,903 |
 | TypeScript | 404,057 |
+| C# | 304,782 |
 | PHP | 189,050 |
 | Go | 152,917 |
 | Lua | 98,702 |
 | Nim | 98,085 |
-| CMake | 67,537 |
+| CMake | 67,650 |
 | Lobster | 67,009 |
-| Starlark | 46,267 |
-| Shell | 26,809 |
+| Starlark | 46,663 |
+| Shell | 26,574 |
 | Batchfile | 2,105 |
 | C | 1,552 |
 | Ruby | 1,002 |
@@ -107,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 26681
-- Forks at capture: 3766
-- Last updated: 2026-12-06T05:45:31Z
-- Last pushed: 2026-12-03T17:32:45Z
+- Stars at capture: 26692
+- Forks at capture: 3778
+- Last updated: 2026-12-13T01:56:10Z
+- Last pushed: 2026-12-12T16:17:34Z
 - Topics: c, c-plus-plus, c-sharp, cross-platform, flatbuffers, go, grpc, java, javascript, json-parser, marshalling, mmap, protobuf, python, rpc, rust, serialization, serialization-library, typescript, zero-copy
 
 ## Required manual review

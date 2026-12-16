@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T04:30:17+00:00
+- Captured: 2026-12-16T06:22:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,13 +47,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Objective-C | 816,505 |
+| Objective-C | 829,868 |
 | Starlark | 22,886 |
 | C | 12,976 |
 | Objective-C++ | 11,348 |
-| Ruby | 8,735 |
 | Swift | 2,214 |
-| Python | 1,818 |
+| Python | 1,444 |
 
 ## Build and dependency manifest paths
 
@@ -70,10 +69,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1226
-- Forks at capture: 280
-- Last updated: 2026-11-05T00:24:10Z
-- Last pushed: 2026-11-23T14:58:09Z
+- Stars at capture: 1229
+- Forks at capture: 281
+- Last updated: 2026-12-09T12:50:52Z
+- Last pushed: 2026-12-09T22:20:02Z
 - Topics: Not supplied
 
 ## Required manual review

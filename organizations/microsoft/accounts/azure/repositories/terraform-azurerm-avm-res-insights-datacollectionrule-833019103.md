@@ -6,7 +6,7 @@
 - Repository: [Azure/terraform-azurerm-avm-res-insights-datacollectionrule](https://github.com/Azure/terraform-azurerm-avm-res-insights-datacollectionrule)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-insights-datacollectionrule/blob/main/README.md)
-- README blob SHA: d4af06f57bf62a8397a608720e1b9f1423ef3bbf
+- README blob SHA: 1ccb50b7e0a5e815bacad718ef1a2cd8e549c88c
 - README bytes captured: 26406
 - README truncated at capture limit: False
 - Repository ID: 833019103
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T04:10:39+00:00
+- Captured: 2026-12-16T05:01:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 10
 - Last updated: 2026-11-09T14:28:29Z
-- Last pushed: 2026-12-04T18:17:00Z
+- Last pushed: 2026-12-09T22:34:23Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

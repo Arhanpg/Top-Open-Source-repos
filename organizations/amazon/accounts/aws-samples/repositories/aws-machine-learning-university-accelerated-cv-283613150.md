@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-machine-learning-university-accelerated-cv](https://github.com/aws-samples/aws-machine-learning-university-accelerated-cv)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-machine-learning-university-accelerated-cv/blob/main/README.md)
-- README blob SHA: 3627da4acfcaf3a82c38df1cdff804830b646df5
-- README bytes captured: 4288
+- README blob SHA: e162c6f08ef1d177149404535015b827bfbae20c
+- README bytes captured: 2466
 - README truncated at capture limit: False
 - Repository ID: 283613150
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:26:19+00:00
+- Captured: 2026-12-16T07:34:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,7 +32,6 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - Machine Learning University: Accelerated Computer Vision Class
-- YouTube
 - Course Overview
 - Interactives/Visuals
 - Contribute
@@ -65,14 +64,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1613
+- Stars at capture: 1612
 - Forks at capture: 359
-- Last updated: 2026-11-29T04:30:36Z
-- Last pushed: 2024-10-12T23:50:58Z
+- Last updated: 2026-12-07T18:12:56Z
+- Last pushed: 2026-12-07T18:10:47Z
 - Topics: computer-vision, deep-learning, gluon, gluoncv, machine-learning, mxnet, python
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-client-macos](https://github.com/microsoft/amplifier-client-macos)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-client-macos/blob/main/README.md)
-- README blob SHA: 0e71ef0fb1258aef1695a834585f4ca9287ac9b9
-- README bytes captured: 8733
+- README blob SHA: d851e8438643e4581fb8daed444bc89b0bb347dd
+- README bytes captured: 9801
 - README truncated at capture limit: False
 - Repository ID: 1427360020
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:51:52+00:00
+- Captured: 2026-12-16T06:50:44+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,6 +37,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Updates and repair
 - Direction
 - Build and contribute
+- Reuse the exact web-client dist already built for the paired app.
 - License and artwork
 - Where this fits
 - Contributing
@@ -56,10 +57,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 1,441,193 |
-| Python | 654,059 |
-| C | 35,266 |
-| Shell | 20,788 |
+| Swift | 1,843,897 |
+| Python | 773,435 |
+| C | 37,264 |
+| Shell | 25,819 |
 
 ## Build and dependency manifest paths
 
@@ -79,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 1
 - Last updated: 2026-11-22T04:36:30Z
-- Last pushed: 2026-12-05T16:49:39Z
+- Last pushed: 2026-12-13T13:59:45Z
 - Topics: amplifier, macos, native-client, swift
 
 ## Required manual review

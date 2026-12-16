@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-res-containerservice-managedcluster](https://github.com/Azure/terraform-azurerm-avm-res-containerservice-managedcluster)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-containerservice-managedcluster/blob/main/README.md)
-- README blob SHA: b9951d7a66e4c3c31df18499ca8f47f885d26471
-- README bytes captured: 122330
+- README blob SHA: c2511a175f750dce137b916643bc2e1ac6498403
+- README bytes captured: 125113
 - README truncated at capture limit: False
 - Repository ID: 874236990
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T03:50:15+00:00
+- Captured: 2026-12-16T04:18:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 384,030 |
+| HCL | 409,469 |
 
 ## Build and dependency manifest paths
 
@@ -98,9 +98,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 43
-- Forks at capture: 56
+- Forks at capture: 57
 - Last updated: 2026-11-23T15:36:36Z
-- Last pushed: 2026-12-04T17:56:12Z
+- Last pushed: 2026-12-11T21:03:40Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

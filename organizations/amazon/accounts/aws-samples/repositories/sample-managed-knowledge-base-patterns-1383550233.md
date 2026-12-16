@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-managed-knowledge-base-patterns](https://github.com/aws-samples/sample-managed-knowledge-base-patterns)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-managed-knowledge-base-patterns/blob/main/README.md)
-- README blob SHA: 8a8fb66bfb7956fb94b137203e679fdf8594d404
-- README bytes captured: 5754
+- README blob SHA: 1879976cbb456e7fe12f80f8423fcb15916c8535
+- README bytes captured: 6187
 - README truncated at capture limit: False
 - Repository ID: 1383550233
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:06:28+00:00
+- Captured: 2026-12-16T05:14:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,12 +56,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,478,636 |
+| TypeScript | 1,478,892 |
 | Python | 584,500 |
+| HCL | 47,655 |
 | CSS | 22,248 |
 | JavaScript | 22,059 |
 | Shell | 16,634 |
-| Makefile | 12,121 |
+| Makefile | 12,534 |
 | HTML | 3,303 |
 | Mermaid | 2,470 |
 
@@ -88,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 3
 - Last updated: 2026-11-28T15:22:59Z
-- Last pushed: 2026-12-02T04:04:27Z
+- Last pushed: 2026-12-09T16:35:22Z
 - Topics: Not supplied
 
 ## Required manual review

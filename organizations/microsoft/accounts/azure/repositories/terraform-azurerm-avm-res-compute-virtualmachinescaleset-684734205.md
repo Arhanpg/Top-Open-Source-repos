@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T03:47:16+00:00
+- Captured: 2026-12-16T04:11:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 12
 - Forks at capture: 26
 - Last updated: 2026-11-10T22:30:16Z
-- Last pushed: 2026-12-04T17:51:46Z
+- Last pushed: 2026-12-09T22:05:24Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

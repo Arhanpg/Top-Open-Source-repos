@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-15T09:49:25+00:00
+Updated: 2026-12-16T08:15:07+00:00
 
 ## Status counts
 
-- evidence_only: 204
+- evidence_only: 211
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -96,10 +96,17 @@ Updated: 2026-12-15T09:49:25+00:00
 | chain-of-instructions-905991166 | evidence_only | [chain-of-instructions-905991166.md](chain-of-instructions-905991166.md) | [chain-of-instructions-905991166.yaml](chain-of-instructions-905991166.yaml) |
 | chaitea-chat-interaction-autocomplete-895491284 | evidence_only | [chaitea-chat-interaction-autocomplete-895491284.md](chaitea-chat-interaction-autocomplete-895491284.md) | [chaitea-chat-interaction-autocomplete-895491284.yaml](chaitea-chat-interaction-autocomplete-895491284.yaml) |
 | characterizing-measuring-linguistic-drift-644566371 | evidence_only | [characterizing-measuring-linguistic-drift-644566371.md](characterizing-measuring-linguistic-drift-644566371.md) | [characterizing-measuring-linguistic-drift-644566371.yaml](characterizing-measuring-linguistic-drift-644566371.yaml) |
+| chronos-forecasting-762224673 | evidence_only | [chronos-forecasting-762224673.md](chronos-forecasting-762224673.md) | [chronos-forecasting-762224673.yaml](chronos-forecasting-762224673.yaml) |
 | citeeval-1019161351 | evidence_only | [citeeval-1019161351.md](citeeval-1019161351.md) | [citeeval-1019161351.yaml](citeeval-1019161351.yaml) |
+| cmaxent-474134932 | evidence_only | [cmaxent-474134932.md](cmaxent-474134932.md) | [cmaxent-474134932.yaml](cmaxent-474134932.yaml) |
+| co-with-gnns-example-434354687 | evidence_only | [co-with-gnns-example-434354687.md](co-with-gnns-example-434354687.md) | [co-with-gnns-example-434354687.yaml](co-with-gnns-example-434354687.yaml) |
+| cocomic-644505831 | evidence_only | [cocomic-644505831.md](cocomic-644505831.md) | [cocomic-644505831.yaml](cocomic-644505831.yaml) |
+| code-agent-eval-923152161 | evidence_only | [code-agent-eval-923152161.md](code-agent-eval-923152161.md) | [code-agent-eval-923152161.yaml](code-agent-eval-923152161.yaml) |
 | codeassistbench-1080772157 | evidence_only | [codeassistbench-1080772157.md](codeassistbench-1080772157.md) | [codeassistbench-1080772157.yaml](codeassistbench-1080772157.yaml) |
 | codesage-753889040 | evidence_only | [codesage-753889040.md](codesage-753889040.md) | [codesage-753889040.yaml](codesage-753889040.yaml) |
 | codestruct-1211900261 | evidence_only | [codestruct-1211900261.md](codestruct-1211900261.md) | [codestruct-1211900261.yaml](codestruct-1211900261.yaml) |
+| collage-826552377 | evidence_only | [collage-826552377.md](collage-826552377.md) | [collage-826552377.yaml](collage-826552377.yaml) |
+| comm-prompt-792450676 | evidence_only | [comm-prompt-792450676.md](comm-prompt-792450676.md) | [comm-prompt-792450676.yaml](comm-prompt-792450676.yaml) |
 | contextualunderstanding-contrastivedecoding-795587539 | evidence_only | [contextualunderstanding-contrastivedecoding-795587539.md](contextualunderstanding-contrastivedecoding-795587539.md) | [contextualunderstanding-contrastivedecoding-795587539.yaml](contextualunderstanding-contrastivedecoding-795587539.yaml) |
 | contraclm-663759286 | evidence_only | [contraclm-663759286.md](contraclm-663759286.md) | [contraclm-663759286.yaml](contraclm-663759286.yaml) |
 | crispo-915896697 | evidence_only | [crispo-915896697.md](crispo-915896697.md) | [crispo-915896697.yaml](crispo-915896697.yaml) |

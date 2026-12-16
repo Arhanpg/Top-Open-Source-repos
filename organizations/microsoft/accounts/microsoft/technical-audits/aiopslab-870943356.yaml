@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T15:19:47+00:00'
-evidence_fingerprint: 026f720d517dded6a77d34c3cd7751c7dc9520256d71ab44d41f40cc3c2fb860
+generated_at: '2026-12-16T07:59:23+00:00'
+evidence_fingerprint: f0184e2b7b6b1f98f9684b4a7ca1fea8d7d322cc118b37ffcf6f5a460a728170
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -41,7 +41,16 @@ analysis:
   why_used: A holistic framework to enable the design, development, and evaluation of autonomous AIOps agents.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Mustache
+    - Shell
+    - HCL
+    - Go Template
+    - Makefile
+    - C
+    - Jinja
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - azure-identity
@@ -112,7 +121,16 @@ evidence_sources:
   blob_sha: 6e4a17406f1c0f64440632ec597be5f9bc5a58f6
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 604838
+    Mustache: 29684
+    Shell: 19275
+    HCL: 9305
+    Go Template: 7209
+    Makefile: 3437
+    C: 2221
+    Jinja: 198
+    Dockerfile: 114
 - type: Git tree
   status: captured
   sha: 60f5ff59021741d15ce77911fcacdfeda1f924e4

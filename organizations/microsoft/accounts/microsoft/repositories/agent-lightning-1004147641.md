@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:29:01+00:00
+- Captured: 2026-12-16T06:04:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -91,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 19033
-- Forks at capture: 1738
-- Last updated: 2026-12-06T08:57:34Z
-- Last pushed: 2026-11-26T06:47:45Z
+- Stars at capture: 19098
+- Forks at capture: 1745
+- Last updated: 2026-12-13T07:41:41Z
+- Last pushed: 2026-12-09T03:24:02Z
 - Topics: agent, agentic-ai, llm, mlops, reinforcement-learning
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T11:56:53+00:00
+- Captured: 2026-12-16T04:28:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,7 +54,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,697,804 |
+| Python | 2,752,619 |
 | Makefile | 4,017 |
 | Shell | 3,200 |
 
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 9592
-- Forks at capture: 2469
-- Last updated: 2026-12-05T11:40:37Z
-- Last pushed: 2026-12-01T16:10:04Z
+- Stars at capture: 9587
+- Forks at capture: 2468
+- Last updated: 2026-12-12T02:22:21Z
+- Last pushed: 2026-12-10T23:08:23Z
 - Topics: aws, aws-sam, lambda, sam, sam-specification, serverless, serverless-application-model, serverless-applications
 
 ## Required manual review

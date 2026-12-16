@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T16:12:20+00:00'
-evidence_fingerprint: c493529faec91cfeb4a0968b60b671423a8067c150585bbe1ee4da64ef45ffb1
+generated_at: '2026-12-16T08:07:54+00:00'
+evidence_fingerprint: 95625b6cdab97cb8a309b1495e7b8fb81a543bb425abd64ec5d4ee51fcc7d075
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
@@ -16,11 +16,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-06T09:18:01Z'
-  stars: 191
+  pushed_at: '2026-12-13T14:51:44Z'
+  stars: 199
   readme_url: https://github.com/ai-dynamo/snapshot/blob/main/README.md
   readme_path: README.md
-  readme_sha: f8af32e60e3e8bb54b1ebacfd03c466000df602e
+  readme_sha: ca7da964484d8ce00c85b67880b6f8c03c0ad1ce
   manifest_paths:
   - Makefile
   - agent/Dockerfile
@@ -35,7 +35,7 @@ repository_metadata:
   - agent/cmd/cuinterpose/rust/coordinator/src/main.rs
   repository_tree:
     status: captured
-    sha: b1c8ccb2e9868eeb60c82a322d715e8c664b921f
+    sha: 832864256b7e1ba057ad1b3ba5c1ff1e4ef1aaac
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -66,6 +66,8 @@ analysis:
     - github.com/Microsoft/go-winio
     - github.com/Microsoft/hcsshim
     - github.com/ai-dynamo/snapshot/api
+    - github.com/ai-dynamo/snapshot/coordinator
+    - github.com/antithesishq/antithesis-sdk-go
     - github.com/aperturerobotics/protobuf-go-lite
     - github.com/beorn7/perks
     - github.com/cespare/xxhash/v2
@@ -109,10 +111,12 @@ analysis:
     - github.com/go-openapi/swag/typeutils
     - github.com/go-openapi/swag/yamlutils
     - github.com/google/gnostic-models
+    - github.com/google/go-tpm
     - github.com/google/uuid
     - github.com/json-iterator/go
     - github.com/klauspost/compress
     - github.com/knqyf263/go-plugin
+    - github.com/minio/highwayhash
     - github.com/moby/locker
     - github.com/moby/sys/mountinfo
     - github.com/moby/sys/signal
@@ -121,6 +125,11 @@ analysis:
     - github.com/modern-go/concurrent
     - github.com/modern-go/reflect2
     - github.com/munnerz/goautoneg
+    - github.com/nats-io/jwt/v2
+    - github.com/nats-io/nats-server/v2
+    - github.com/nats-io/nats.go
+    - github.com/nats-io/nkeys
+    - github.com/nats-io/nuid
     - github.com/opencontainers/go-digest
     - github.com/opencontainers/image-spec
     - github.com/opencontainers/runtime-spec
@@ -132,8 +141,11 @@ analysis:
     - github.com/prometheus/common
     - github.com/prometheus/procfs
     - github.com/sirupsen/logrus
+    - github.com/spf13/pflag
     - github.com/stretchr/testify
     - github.com/tetratelabs/wazero
+    - github.com/vmihailenco/msgpack/v5
+    - github.com/vmihailenco/tagparser/v2
     - github.com/x448/float16
     - go.opentelemetry.io/auto/sdk
     - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
@@ -147,20 +159,12 @@ analysis:
     - go.uber.org/zap
     - go.yaml.in/yaml/v2
     - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
     - golang.org/x/mod
     - golang.org/x/net
     - golang.org/x/oauth2
-    - golang.org/x/sync
-    - golang.org/x/sys
-    - golang.org/x/term
     - golang.org/x/text
-    - golang.org/x/time
-    - google.golang.org/genproto/googleapis/rpc
-    - google.golang.org/grpc
-    - google.golang.org/protobuf
-    - gopkg.in/evanphx/json-patch.v4
     - gopkg.in/inf.v0
-    - gopkg.in/yaml.v3
     - k8s.io/api
     - k8s.io/apimachinery
     - k8s.io/klog/v2
@@ -202,27 +206,27 @@ evidence_sources:
 - type: README
   url: https://github.com/ai-dynamo/snapshot/blob/main/README.md
   path: README.md
-  blob_sha: f8af32e60e3e8bb54b1ebacfd03c466000df602e
+  blob_sha: ca7da964484d8ce00c85b67880b6f8c03c0ad1ce
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: 2fe9289d9b42780e2703d0fab6bd73d7b1317616
+  blob_sha: 4c6aa5b96a5ef526201cbc834c60132064f383d7
   retrieved: true
 - type: manifest
   path: agent/Dockerfile
-  blob_sha: 3f1810496a0ab493e74cd8c8629144f7cf6aa9f7
+  blob_sha: 382049e398d31f96b22388148802ada451ac1a87
   retrieved: true
 - type: manifest
   path: agent/go.mod
-  blob_sha: 6a4e2d98063cceddf694e0368086c8a5ba803c95
+  blob_sha: b713bb5f893f066c2e0b75af4ed950f51934417b
   retrieved: true
 - type: manifest
   path: agent/Makefile
-  blob_sha: dc11f44262ea8e9abc1879ae2a1b37ab69a275b1
+  blob_sha: 118a3807fcb4bbc663ba872b8acfbf3b01e3f9a5
   retrieved: true
 - type: manifest
   path: api/go.mod
-  blob_sha: 745f86d5dcac12d8c21691c4a3c868e65edd321e
+  blob_sha: 88c15b6e7300c54c53634a2311d7ab47475ed93f
   retrieved: true
 - type: manifest
   path: api/Makefile
@@ -230,26 +234,26 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 2594790
-    Python: 1096270
-    C++: 849368
-    Rust: 524205
+    Go: 5662041
+    Python: 1192597
+    C++: 985751
+    Rust: 816729
     TypeScript: 103080
-    Shell: 66290
+    Shell: 67406
     C: 51771
-    Dockerfile: 40347
-    Makefile: 31964
-    Go Template: 17527
+    Dockerfile: 42203
+    Makefile: 35210
+    Go Template: 28558
     CSS: 10208
     HTML: 5011
     JavaScript: 896
 - type: Git tree
   status: captured
-  sha: b1c8ccb2e9868eeb60c82a322d715e8c664b921f
+  sha: 832864256b7e1ba057ad1b3ba5c1ff1e4ef1aaac
   truncated: false
 - type: source_file
   path: agent/cmd/agent/main.go
-  blob_sha: 859e63179adb30c9d5ff99cf99abf8ce67483e68
+  blob_sha: 5c93166f50e65f1aba19bc404b68179840758caf
   retrieved: true
 - type: source_file
   path: agent/cmd/cuda-checkpoint-helper/main.c
@@ -261,5 +265,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: agent/cmd/cuinterpose/rust/coordinator/src/main.rs
-  blob_sha: 0f2e5c0b090cfc448fc40a6b1ca0e74b959e2d19
+  blob_sha: 47b679c2e4512140db109892881fc9f315f8c0e7
   retrieved: true
