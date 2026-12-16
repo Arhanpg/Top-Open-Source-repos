@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-15T09:42:43+00:00'
-evidence_fingerprint: 462d38fc7da05bb513ce591be6ee27e7c2248f81ae5e0e5504935d6be47fada8
+generated_at: '2026-12-16T22:02:39+00:00'
+evidence_fingerprint: 78a582fc5c0664e63b239e4b3e16f9da8b10e7003b1fc230d12f2528e5b14c95
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -72,7 +72,12 @@ analysis:
     evidence:
     - README.md#Features
   technology_stack:
-    languages: []
+    languages:
+    - C#
+    - PowerShell
+    - Python
+    - HTML
+    - Shell
     frameworks_and_libraries: []
     dependencies:
     - PyGithub
@@ -119,7 +124,12 @@ evidence_sources:
   blob_sha: d0f4a47a3dd5bfc91f2b6c89b2125343e76e170a
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C#: 4906213
+    PowerShell: 1287425
+    Python: 465205
+    HTML: 35915
+    Shell: 4811
 - type: Git tree
   status: captured
   sha: 4dbf4bd2f870c48021029aa6949daa21522f7339

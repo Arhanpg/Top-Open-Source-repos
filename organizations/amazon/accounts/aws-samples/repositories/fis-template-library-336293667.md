@@ -6,8 +6,8 @@
 - Repository: [aws-samples/fis-template-library](https://github.com/aws-samples/fis-template-library)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/fis-template-library/blob/main/README.md)
-- README blob SHA: 1b3f5f098e8ab434d56026a332cfb4433dbffc3b
-- README bytes captured: 3591
+- README blob SHA: 0b55320b2ee7eb33c36cc416eb4b173e73d426cb
+- README bytes captured: 3615
 - README truncated at capture limit: False
 - Repository ID: 336293667
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T02:02:40+00:00
+- Captured: 2026-12-16T19:12:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,10 +68,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 53
+- Stars at capture: 54
 - Forks at capture: 24
-- Last updated: 2026-11-12T05:00:51Z
-- Last pushed: 2026-11-28T04:41:28Z
+- Last updated: 2026-12-10T12:38:01Z
+- Last pushed: 2026-12-12T20:19:13Z
 - Topics: Not supplied
 
 ## Required manual review

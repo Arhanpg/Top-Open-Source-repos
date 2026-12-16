@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:54:31+00:00
+- Generated: 2026-12-16T21:44:47+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/SymbolKit/CMakeLists.txt
 - Sampled source files: Package.swift, Sources/SymbolKit/Mixin/Mixin+Equals.swift, Sources/SymbolKit/Mixin/Mixin+Hash.swift, Sources/SymbolKit/Mixin/Mixin.swift
 - Git tree state: captured
-- Evidence fingerprint: aa06a8919093908504ec682b88347664350705c9e8ec8df14fa88c11e343ba5b
+- Evidence fingerprint: ac6454cb24ad80d1679310933a1b864a2dedb712516d91c70f97f6cb80cc96c7
 
 ## Unverified / unknown
 

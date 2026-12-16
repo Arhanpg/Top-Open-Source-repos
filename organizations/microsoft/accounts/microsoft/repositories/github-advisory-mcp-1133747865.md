@@ -6,8 +6,8 @@
 - Repository: [microsoft/github-advisory-mcp](https://github.com/microsoft/github-advisory-mcp)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/github-advisory-mcp/blob/main/README.md)
-- README blob SHA: 2937b8acfa44e17577782606bd84617da2ae6296
-- README bytes captured: 14181
+- README blob SHA: 2ca4dd8b50079b094bc476b3d1792cf2feebaed1
+- README bytes captured: 5825
 - README truncated at capture limit: False
 - Repository ID: 1133747865
 - Evidence state: evidence captured; manual review pending
@@ -23,44 +23,29 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T08:20:39+00:00
+- Captured: 2026-12-16T20:24:22+00:00
 
 ### Short excerpt (up to 300 words)
 
-> **For users who just **Two-Tier Design:** ┌─────────────────────────────────────┐ │ npm install npm run **Timeout**: 30-minute automatic session
+> 1. **Clone and build:** *Editable source: docs/diagrams/architecture.drawio (SVG).*
 
 ### README headings
 
 - Microsoft GitHub Advisory MCP Server
 - Architecture
 - Quick Start (VS Code + GitHub Copilot)
-- Setup (Advanced)
-- 1. Install Dependencies
-- 2. Database Setup (Optional - Auto-clones on first use)
-- Linux/Mac (manual pre-clone)
-- Windows (manual pre-clone)
-- Usage
-- Start Server (HTTP Streaming Mode)
-- or with custom ports:
-- Start Server (stdio Mode)
-- Guides
-- Testing
-- Quick Test (Copilot Chat)
-- Automated Tests
-- Health Checks
-- MCP Server Health
-- Local API Health
-- Test the REST API and MCP protocol directly
+- Running the Server
+- or manually:
 - Environment Variables
 - MCP Tools
-- list_advisories
-- get_advisory
-- Security & Validation
-- Input Validation
-- Rate Limiting
-- Session Security
-- Known Security Measures
-- Integration with Orchestrator
+- `list_advisories`
+- `get_advisory`
+- `semantic_search` *(optional prototype)*
+- Testing
+- Documentation
+- Troubleshooting
+- Contributing
+- Trademarks
 
 ## README section evidence excerpts
 
@@ -68,19 +53,11 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Getting started and usage: Quick Start (VS Code + GitHub Copilot)
 
-> **For users who just
+> 1. **Clone and build:**
 
 ### Architecture and design: Architecture
 
-> **Two-Tier Design:** ┌─────────────────────────────────────┐ │
-
-### Technology and requirements: 1. Install Dependencies
-
-> npm install npm run
-
-### Limitations and security: Session Security
-
-> **Timeout**: 30-minute automatic session
+> *Editable source: docs/diagrams/architecture.drawio (SVG).*
 
 ## GitHub language statistics
 
@@ -110,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 5
 - Last updated: 2026-12-01T03:56:54Z
-- Last pushed: 2026-12-03T01:48:17Z
+- Last pushed: 2026-12-09T17:13:42Z
 - Topics: advisories, cve, github-advisory-database, mcp, model-context-protocol, security, typescript
 
 ## Required manual review

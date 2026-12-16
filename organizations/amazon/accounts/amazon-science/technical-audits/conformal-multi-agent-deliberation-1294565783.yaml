@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T22:01:03+00:00'
+evidence_fingerprint: 6c7ea6adabdf79ec8621b5e0c223d12869eb1012b8b5b7b4baf7654aa5318f97
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/conformal-multi-agent-deliberation
+  repository_id: 1294565783
+  url: https://github.com/amazon-science/conformal-multi-agent-deliberation
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-19T02:18:09Z'
+  stars: 1
+  readme_url: https://github.com/amazon-science/conformal-multi-agent-deliberation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cf82bcbc6557a02f2c0e9c871c38d7656a06b3cd
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  - config.py
+  - run_evaluation.py
+  - single_agent_eval.sh
+  repository_tree:
+    status: captured
+    sha: b4da3483cc087df41efa25f5ec16ace040d8d513
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the research implementation for conformal calibration of multi-agent language
+    model deliberation. The framework aggregates verbalized confidence distributions across agents and debate rounds,
+    then uses split conformal prediction to construct prediction sets for selective automation or human escalation.
+  why_used: This repository contains the research implementation for conformal calibration of multi-agent language
+    model deliberation. The framework aggregates verbalized confidence distributions across agents and debate rounds,
+    then uses split conformal prediction to construct prediction sets for selective automation or human escalation.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - datasets
+    - numpy
+    - pandas
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, config.py,
+    run_evaluation.py, single_agent_eval.sh'
+  setup_and_usage:
+  - 'Installation: Create a virtual environment and install the dependencies:'
+  - 'Installation: source .venv/bin/activate'
+  - 'Installation: python -m pip install --upgrade pip'
+  - 'Installation: python -m pip install -r requirements.txt'
+  - 'Installation: Model inference uses the Amazon Bedrock Converse API. Configure AWS credentials'
+  - 'Installation: through a standard AWS SDK credential provider and enable the selected models'
+  - 'Installation: in the configured region. Model aliases and Bedrock model IDs are defined in'
+  limitations:
+  - 'Security: See CONTRIBUTING for information'
+  - 'Security: about reporting security issues.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/conformal-multi-agent-deliberation/blob/main/README.md
+  path: README.md
+  blob_sha: cf82bcbc6557a02f2c0e9c871c38d7656a06b3cd
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a4525a8da93b3ff010a0ecfd76886173687b5f2b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 134838
+    Shell: 5091
+- type: Git tree
+  status: captured
+  sha: b4da3483cc087df41efa25f5ec16ace040d8d513
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 1796881675486be7ef897ecdf92f9f81dffe7c07
+  retrieved: true
+- type: source_file
+  path: config.py
+  blob_sha: 1eb673ccf6b686d60cfc5b76df79014dcab0f2c9
+  retrieved: true
+- type: source_file
+  path: run_evaluation.py
+  blob_sha: e442d870c85f3dfb94a8c74b41da7f321a5b1320
+  retrieved: true
+- type: source_file
+  path: single_agent_eval.sh
+  blob_sha: 058bdf31e70475e2432ea8390fe378aca5dd0ba7
+  retrieved: true

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T10:11:35+00:00
+- Captured: 2026-12-16T21:17:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,7 +69,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- samples/power-pages-sdk/311-mobile-app/app/package.json (capture: captured) — dependency clues: @babel/core, @babel/preset-env, @babel/runtime, @react-native/babel-preset, @react-native/eslint-config, @react-native/metro-config, @react-native/typescript-config, @types/react, eslint, prettier, react, react-native, react-native-app-auth, react-native-image-picker, react-native-keychain, react-native-safe-area-context, react-native-svg, react-native-url-polyfill, typescript
+- samples/power-pages-sdk/311-mobile-app/app/package.json (capture: captured) — dependency clues: @babel/core, @babel/preset-env, @babel/runtime, @react-native-community/cli, @react-native-community/cli-platform-android, @react-native-community/cli-platform-ios, @react-native/babel-preset, @react-native/eslint-config, @react-native/metro-config, @react-native/typescript-config, @types/react, eslint, prettier, react, react-native, react-native-app-auth, react-native-image-picker, react-native-keychain, react-native-safe-area-context, react-native-svg
 - samples/power-pages-sdk/311-mobile-app/sdk-test/package.json (capture: captured)
 - samples/power-pages-sdk/311-mobile-app/site/package.json (capture: captured) — dependency clues: @types/leaflet, @types/leaflet.markercluster, @types/react, @types/react-dom, @vitejs/plugin-react, leaflet, leaflet.markercluster, lucide-react, react, react-dom, react-router-dom, typescript, vite, zod
 - samples/spa/snippets/authentication/package.json (capture: captured) — dependency clues: @types/react, @types/react-dom, @vitejs/plugin-react, playwright, react, react-dom, react-router-dom, typescript, vite
@@ -88,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 53
 - Forks at capture: 32
 - Last updated: 2026-12-01T16:57:31Z
-- Last pushed: 2026-12-05T23:05:42Z
+- Last pushed: 2026-12-12T23:06:29Z
 - Topics: power-pages, samples, websites
 
 ## Required manual review

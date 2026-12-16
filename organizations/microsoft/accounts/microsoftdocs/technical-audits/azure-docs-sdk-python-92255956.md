@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:30:45+00:00
+- Generated: 2026-12-16T21:59:21+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: ci_scripts/conf.py, ci_scripts/generate_doc.py, ci_scripts/generate_xrefmap.py, ci_scripts/postprocess_toc_yml.py
 - Git tree state: captured
-- Evidence fingerprint: 29e33ab88ae41f0bccde8ae543d3486d8d5036dd00b1092bc5f619296ce2233e
+- Evidence fingerprint: be52ca9c21de4869f8474232533d6c0c738d7ef29a9691dacd7399310dd34d52
 
 ## Unverified / unknown
 

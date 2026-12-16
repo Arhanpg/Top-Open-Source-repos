@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:24:46+00:00
+- Captured: 2026-12-16T19:03:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,8 +72,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 20,273,810 |
-| PowerShell | 1,360,842 |
+| Rust | 20,427,156 |
+| PowerShell | 1,429,389 |
 | TypeScript | 270,584 |
 | C | 142,349 |
 | C++ | 129,210 |
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 890
-- Forks at capture: 386
-- Last updated: 2026-11-20T19:27:29Z
-- Last pushed: 2026-12-05T22:54:57Z
+- Stars at capture: 892
+- Forks at capture: 387
+- Last updated: 2026-12-09T18:56:14Z
+- Last pushed: 2026-12-12T01:43:53Z
 - Topics: azure, azure-sdk, microsoft, rust, rust-lang, rustlang
 
 ## Required manual review

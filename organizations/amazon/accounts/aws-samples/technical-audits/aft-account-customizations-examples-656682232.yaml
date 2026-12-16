@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T21:44:07+00:00'
+evidence_fingerprint: 53007972d00612d23b92fe23c04515d0432482c927ea24f250ea9c9ff6315932
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/aft-account-customizations-examples
+  repository_id: 656682232
+  url: https://github.com/aws-samples/aft-account-customizations-examples
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-11T18:53:38Z'
+  stars: 10
+  readme_url: https://github.com/aws-samples/aft-account-customizations-examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0eb7c24eddcca5d62b109cd0e47c27a751d1e18f
+  manifest_paths:
+  - DEV/api_helpers/python/requirements.txt
+  - HML/api_helpers/python/requirements.txt
+  - PIPELINE/api_helpers/python/requirements.txt
+  - PRODUCTION/api_helpers/python/requirements.txt
+  source_files_inspected:
+  - DEV/api_helpers/get_cidr.py
+  - DEV/api_helpers/post-api-helpers.sh
+  - DEV/api_helpers/pre-api-helpers.sh
+  - DEV/api_helpers/update_cidr.py
+  repository_tree:
+    status: captured
+    sha: b177bd90805ae90acdfcded18c275253179c9c1e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project contains a practical use case of the AFT account customizations logic. More details about
+    the AFT see AFT Doc
+  why_used: This project contains a practical use case of the AFT account customizations logic. More details about
+    the AFT see AFT Doc
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - Jinja
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - boto3
+    - jinja2-cli
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: DEV/api_helpers/get_cidr.py,
+    DEV/api_helpers/post-api-helpers.sh, DEV/api_helpers/pre-api-helpers.sh, DEV/api_helpers/update_cidr.py'
+  setup_and_usage:
+  - 'Usage: - When creating an account with this scenario (dev, hml and prd), just inform the account type correctly
+    in the **aft-account-request** file in the **account_customizations_name** field (the account type must be exactly
+    the same as the folder name in **aft-account-customizations**)'
+  - 'Usage: - Inform the following parameters in the **aft-account-request** file **custom_fields** field'
+  - 'Usage: - project = "project name" (will be concatenated to the resources name)'
+  - 'Usage: - region = "region name"'
+  - 'Usage: - ipamapigtw = "Execution URL of CIDR MGMT API Gateway" (Ex. "https://id-gateway.execute-api.us-west-2.amazonaws.com/v0/")'
+  - 'Usage: - ipamlambda = "Name of the lambda created in the CIDR MGMT deployment"'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/aft-account-customizations-examples/blob/main/README.md
+  path: README.md
+  blob_sha: 0eb7c24eddcca5d62b109cd0e47c27a751d1e18f
+  retrieved: true
+- type: manifest
+  path: DEV/api_helpers/python/requirements.txt
+  blob_sha: a832174753cc6565428178a0f2493390005509cc
+  retrieved: true
+- type: manifest
+  path: HML/api_helpers/python/requirements.txt
+  blob_sha: ea5f1ac0b8f5ed9673a0cbab9efb02c12d4f2b39
+  retrieved: true
+- type: manifest
+  path: PIPELINE/api_helpers/python/requirements.txt
+  blob_sha: 173b43bfc13ba62c6b256c7a34693f589d6df6d0
+  retrieved: true
+- type: manifest
+  path: PRODUCTION/api_helpers/python/requirements.txt
+  blob_sha: ea5f1ac0b8f5ed9673a0cbab9efb02c12d4f2b39
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 44103
+    Shell: 39515
+    Jinja: 5465
+    Python: 5233
+- type: Git tree
+  status: captured
+  sha: b177bd90805ae90acdfcded18c275253179c9c1e
+  truncated: false
+- type: source_file
+  path: DEV/api_helpers/get_cidr.py
+  blob_sha: 6a227679aec4a4df04ffb572978b1f42f3bfc0d8
+  retrieved: true
+- type: source_file
+  path: DEV/api_helpers/post-api-helpers.sh
+  blob_sha: a988e635c435650604a55bf50b8075ed617abf44
+  retrieved: true
+- type: source_file
+  path: DEV/api_helpers/pre-api-helpers.sh
+  blob_sha: 0239072d6dcb930e73b87b60201e2e9f9fb4802b
+  retrieved: true
+- type: source_file
+  path: DEV/api_helpers/update_cidr.py
+  blob_sha: 68ba9d9e1dbc320a427b7cbc019511464efb698d
+  retrieved: true

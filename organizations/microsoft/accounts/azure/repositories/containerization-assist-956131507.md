@@ -6,8 +6,8 @@
 - Repository: [Azure/containerization-assist](https://github.com/Azure/containerization-assist)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/containerization-assist/blob/main/README.md)
-- README blob SHA: 3f28d5169fa69b38dc445dca684d29d193f7738e
-- README bytes captured: 22964
+- README blob SHA: ea444daac0db43d2734b7abb1d16194e59134944
+- README bytes captured: 23023
 - README truncated at capture limit: False
 - Repository ID: 956131507
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:42:58+00:00
+- Captured: 2026-12-16T19:36:02+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Add the following to Node.js 20+ Docker or
+> Add the following to Node.js 22+ (repository development:
 
 ### README headings
 
@@ -72,7 +72,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Technology and requirements: System Requirements
 
-> Node.js 20+ Docker or
+> Node.js 22+ (repository development:
 
 ## GitHub language statistics
 
@@ -80,13 +80,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 3,741,646 |
+| TypeScript | 3,744,405 |
 | Open Policy Agent | 120,275 |
-| JavaScript | 53,361 |
+| JavaScript | 55,800 |
 | C# | 6,101 |
-| Shell | 5,121 |
+| Shell | 5,138 |
+| Python | 4,796 |
 | Dockerfile | 4,035 |
-| Python | 1,723 |
 | HTML | 891 |
 | Java | 646 |
 
@@ -113,7 +113,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 45
 - Forks at capture: 20
 - Last updated: 2026-11-10T02:02:28Z
-- Last pushed: 2026-12-04T19:02:03Z
+- Last pushed: 2026-12-10T22:09:27Z
 - Topics: Not supplied
 
 ## Required manual review

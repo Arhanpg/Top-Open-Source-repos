@@ -1,0 +1,212 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T21:47:03+00:00'
+evidence_fingerprint: 0f1a82aca0202b0fedb14d2c97b73c8652c01daf0471630a217dfaf524eef33d
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/realworld-serverless-application
+  repository_id: 211971342
+  url: https://github.com/amazon-archives/realworld-serverless-application
+  description: This project is inspired by the design and development of the AWS Serverless Application Repository
+    - a production-grade AWS service. Learn how AWS built a production service using serverless technologies.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-06-22T18:37:36Z'
+  stars: 516
+  readme_url: https://github.com/amazon-archives/realworld-serverless-application/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6c72fd8b90782ad26d391e0134c6b5adf716d0d0
+  manifest_paths:
+  - pom.xml
+  - analytics/pom.xml
+  - backend/pom.xml
+  - static-website/package.json
+  source_files_inspected:
+  - static-website/src/store/index.js
+  - backend/src/main/java/software/amazon/serverless/apprepo/api/exception/ApiException.java
+  - backend/src/main/java/software/amazon/serverless/apprepo/api/exception/ApiExceptionMapper.java
+  - backend/src/main/java/software/amazon/serverless/apprepo/api/exception/BadRequestApiException.java
+  repository_tree:
+    status: captured
+    sha: 41dc803adc1575448d5bc3fe742a283388e77374
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is an adaptation of the AWS Serverless Application Repository. Its primary objective is
+    to serve as a case study of how to build a real world application using a combination of serverless technologies
+    and approaches. The project captures key architectural components, code structure, deployment techniques, testing
+    approaches, and operational practices of the AWS Serverless Application Repository - a production-grade AWS
+    service, written in Java and built using serverless technologies. It is comprised of 4 components.
+  why_used: This project is inspired by the design and development of the AWS Serverless Application Repository
+    - a production-grade AWS service. Learn how AWS built a production service using serverless technologies.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - JavaScript
+    - Vue
+    - Shell
+    - Gherkin
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/auth'
+    - '@babel/polyfill'
+    - '@vue/cli-plugin-babel'
+    - '@vue/cli-plugin-eslint'
+    - '@vue/cli-plugin-unit-mocha'
+    - '@vue/cli-service'
+    - '@vue/eslint-config-airbnb'
+    - '@vue/test-utils'
+    - assertj-core
+    - athena
+    - aws-amplify
+    - aws-amplify-vue
+    - aws-java-sdk-opensdk
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - aws-lambda-java-log4j
+    - aws-sdk
+    - aws-serverless-java-container-jersey
+    - aws-ssm-java-caching-client
+    - aws-xray-recorder-sdk-aws-sdk-v2-instrumentor
+    - aws-xray-recorder-sdk-core
+    - axios
+    - babel-eslint
+    - bootstrap
+    - bootstrap-vue
+    - chai
+    - chromedriver
+    - cognitoidentityprovider
+    - commons-io
+    - commons-lang3
+    - core-js
+    - coveralls-maven-plugin
+    - cucumber-guice
+    - cucumber-java
+    - cucumber-junit
+    - dynamodb
+    - eslint
+    - eslint-plugin-vue
+    - exec-maven-plugin
+    - geckodriver
+    - guava
+    - guice
+    - hk2-api
+    - is-svg
+    - jacoco-maven-plugin
+    - javax.ws.rs-api
+    - jersey-hk2
+    - jersey-media-json-jackson
+    - jersey-server
+    - junit
+    - kms
+    - log4j-api
+    - log4j-core
+    - log4j-slf4j-impl
+    - lombok
+    - maven-antrun-plugin
+    - maven-checkstyle-plugin
+    - maven-deploy-plugin
+    - maven-failsafe-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - modelmapper
+    - mutationobserver-shim
+    - netmask
+    - nightwatch
+    - node-sass
+    - popper.js
+    - portal-vue
+    - realworld-serverless-application
+    - realworld-serverless-application-analytics
+    - realworld-serverless-application-backend
+    - s3
+    - sass-loader
+    - sinon
+    - sinon-chai
+    - slf4j-api
+    - slf4j-log4j12
+    - ssri
+    - swagger-annotations
+    - swagger-codegen-maven-plugin
+    - url-connection-client
+    - uuid
+    - validation-api
+    - vue
+    - vue-axios
+    - vue-cli-plugin-bootstrap-vue
+    - vue-router
+    - vue-template-compiler
+    - vuex
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: static-website/src/store/index.js,
+    backend/src/main/java/software/amazon/serverless/apprepo/api/exception/ApiException.java, backend/src/main/java/software/amazon/serverless/apprepo/api/exception/ApiExceptionMapper.java,
+    backend/src/main/java/software/amazon/serverless/apprepo/api/exception/BadRequestApiException.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/realworld-serverless-application/blob/master/README.md
+  path: README.md
+  blob_sha: 6c72fd8b90782ad26d391e0134c6b5adf716d0d0
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: f0467eaa242ed55c8659926c5038dc27a9668ede
+  retrieved: true
+- type: manifest
+  path: analytics/pom.xml
+  blob_sha: 14a9e876c2faac06af38057e7060e774ab6816c7
+  retrieved: true
+- type: manifest
+  path: backend/pom.xml
+  blob_sha: b79717c96ec7346b09fea55d282652ab5976df0c
+  retrieved: true
+- type: manifest
+  path: static-website/package.json
+  blob_sha: 6b242533c541a7d08d21d0eb040e85cab4ae478f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 442102
+    JavaScript: 38738
+    Vue: 15982
+    Shell: 6564
+    Gherkin: 4989
+    HTML: 596
+- type: Git tree
+  status: captured
+  sha: 41dc803adc1575448d5bc3fe742a283388e77374
+  truncated: false
+- type: source_file
+  path: static-website/src/store/index.js
+  blob_sha: b37d60e3e5d5228087f2571334bb379f67f71cbd
+  retrieved: true
+- type: source_file
+  path: backend/src/main/java/software/amazon/serverless/apprepo/api/exception/ApiException.java
+  blob_sha: 07f033d36251d05ec6459595eb4460574e68afd3
+  retrieved: true
+- type: source_file
+  path: backend/src/main/java/software/amazon/serverless/apprepo/api/exception/ApiExceptionMapper.java
+  blob_sha: 7817a568c91708a88a30e37083d5c71b1c054911
+  retrieved: true
+- type: source_file
+  path: backend/src/main/java/software/amazon/serverless/apprepo/api/exception/BadRequestApiException.java
+  blob_sha: 82b85c3df3163c057795c0e3ce7f4756b0300377
+  retrieved: true

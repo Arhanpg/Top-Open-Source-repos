@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:22:50+00:00
+- Generated: 2026-12-16T21:46:07+00:00
 
 ## Project purpose
 
@@ -59,11 +59,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/SAP-cloud-infrastructure/webhook-injector/blob/main/README.md
-- README SHA: d84d08ea5f41ab5de7428a796b4b6e3492917797
+- README SHA: 4b35dd1c09b4c329e59c82c4214dfeb716492765
 - Manifests: Dockerfile, go.mod, Makefile
 - Sampled source files: cmd/webhook-injector/main.go, pkg/certificates/bundle.go, pkg/certificates/bundle_test.go, pkg/certificates/generator.go
 - Git tree state: captured
-- Evidence fingerprint: bb6f0588ac3bf56d385fc255889c742bd0c21f012abd3b7b21916d9f53519eea
+- Evidence fingerprint: c22c9774effb7949450e1b66d5df278e958ab02a06453827224688434350c9ad
 
 ## Unverified / unknown
 

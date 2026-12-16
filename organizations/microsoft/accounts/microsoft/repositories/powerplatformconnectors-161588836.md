@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T10:22:23+00:00
+- Captured: 2026-12-16T21:21:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1306
-- Forks at capture: 1502
-- Last updated: 2026-11-28T21:17:01Z
-- Last pushed: 2026-12-04T17:11:21Z
+- Stars at capture: 1309
+- Forks at capture: 1503
+- Last updated: 2026-12-12T16:57:54Z
+- Last pushed: 2026-12-11T07:55:48Z
 - Topics: connector, hacktoberfest, logicapps, microsoft, power-platform, powerapps, powerautomate
 
 ## Required manual review

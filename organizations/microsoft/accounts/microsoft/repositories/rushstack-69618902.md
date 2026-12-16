@@ -6,8 +6,8 @@
 - Repository: [microsoft/rushstack](https://github.com/microsoft/rushstack)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/rushstack/blob/main/README.md)
-- README blob SHA: 981421ea761952a711dd34bd22f40bf76be27bad
-- README bytes captured: 56816
+- README blob SHA: 0dc840f3570caa5871a383da88d160d83966b35c
+- README bytes captured: 56807
 - README truncated at capture limit: False
 - Repository ID: 69618902
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T04:19:53+00:00
+- Captured: 2026-12-16T21:33:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,7 +51,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 17,339,099 |
+| TypeScript | 17,431,035 |
 | JavaScript | 270,854 |
 | CSS | 25,220 |
 | HTML | 12,070 |
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 6515
-- Forks at capture: 736
-- Last updated: 2026-12-04T06:15:06Z
-- Last pushed: 2026-12-05T01:24:20Z
+- Stars at capture: 6516
+- Forks at capture: 740
+- Last updated: 2026-12-11T06:02:58Z
+- Last pushed: 2026-12-12T03:57:30Z
 - Topics: api, api-extractor, build, bulk-suppressions, eslint, hacktoberfest, heft, lockfile-explorer, monorepo, nodejs, orchestrator, rush, rushstack, toolchain, tsdoc, typescript
 
 ## Required manual review

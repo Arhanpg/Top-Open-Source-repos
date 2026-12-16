@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-27T22:22:50+00:00'
-evidence_fingerprint: bb6f0588ac3bf56d385fc255889c742bd0c21f012abd3b7b21916d9f53519eea
+generated_at: '2026-12-16T21:46:07+00:00'
+evidence_fingerprint: c22c9774effb7949450e1b66d5df278e958ab02a06453827224688434350c9ad
 repository_metadata:
   company: SAP
   account: SAP-cloud-infrastructure
@@ -15,11 +15,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-07T22:50:39Z'
+  pushed_at: '2026-12-12T22:53:01Z'
   stars: 0
   readme_url: https://github.com/SAP-cloud-infrastructure/webhook-injector/blob/main/README.md
   readme_path: README.md
-  readme_sha: d84d08ea5f41ab5de7428a796b4b6e3492917797
+  readme_sha: 4b35dd1c09b4c329e59c82c4214dfeb716492765
   manifest_paths:
   - Dockerfile
   - go.mod
@@ -31,7 +31,7 @@ repository_metadata:
   - pkg/certificates/generator.go
   repository_tree:
     status: captured
-    sha: 3cc230ce8c40c640f923ddb40320cf6e178a5361
+    sha: 5e7501d3f9013f03f9580d79ad557122a657bc39
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -162,34 +162,34 @@ evidence_sources:
 - type: README
   url: https://github.com/SAP-cloud-infrastructure/webhook-injector/blob/main/README.md
   path: README.md
-  blob_sha: d84d08ea5f41ab5de7428a796b4b6e3492917797
+  blob_sha: 4b35dd1c09b4c329e59c82c4214dfeb716492765
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: d4d6498187f85f8a86ff7a9a988d8a1be14cfbd1
+  blob_sha: 51c24107cfed22fbecaa6611702f2cd876f736e0
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 9345dbb52d5edf7cc267491cbb36210f9e247b3f
+  blob_sha: 1b17d703ab1f5c7189ef21bb7618589ac3149386
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: 00a75ed01234fd8341e3f548886a3ec9f5d0ea3f
+  blob_sha: f213c63cb78e3b4c9c58b500ba36f74fb328a161
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 438039
+    Go: 463160
     Makefile: 15813
-    Shell: 5482
-    Dockerfile: 3003
+    Shell: 5514
+    Dockerfile: 3297
     Nix: 375
 - type: Git tree
   status: captured
-  sha: 3cc230ce8c40c640f923ddb40320cf6e178a5361
+  sha: 5e7501d3f9013f03f9580d79ad557122a657bc39
   truncated: false
 - type: source_file
   path: cmd/webhook-injector/main.go
-  blob_sha: 31e5f58ca962cceab28a7867c75be49939470e59
+  blob_sha: fbb8803885337598ae7e3d21796d7ccbe51ba5b5
   retrieved: true
 - type: source_file
   path: pkg/certificates/bundle.go

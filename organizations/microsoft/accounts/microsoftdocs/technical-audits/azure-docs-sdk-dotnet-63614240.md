@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:17:23+00:00
+- Generated: 2026-12-16T21:48:57+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: update-toc.py
 - Git tree state: captured
-- Evidence fingerprint: 4ff32a9aa4ce10eb23eef181b123d6236ab195bccf3ae20fc76b0b00130ed99e
+- Evidence fingerprint: 3d44b62e3580c4372a36f0bf9aebc1e3b35841cf8f5148233c22958f919ba779
 
 ## Unverified / unknown
 

@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T21:58:07+00:00'
+evidence_fingerprint: aecfbe6b56b2ba7788a7197ba015e15b5e64d6b94bd7010f99abcd11b7a0d71b
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/aft-sample-account-customizations
+  repository_id: 844640960
+  url: https://github.com/aws-samples/aft-sample-account-customizations
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-22T15:03:42Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/aft-sample-account-customizations/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 70a362fcfd86e68e5a15882957743f81414c503f
+  manifest_paths:
+  - PRODUCTION/api_helpers/python/requirements.txt
+  - SANDBOX/api_helpers/python/requirements.txt
+  source_files_inspected:
+  - PRODUCTION/api_helpers/post-api-helpers.sh
+  - PRODUCTION/api_helpers/pre-api-helpers.sh
+  - SANDBOX/api_helpers/post-api-helpers.sh
+  - SANDBOX/api_helpers/pre-api-helpers.sh
+  repository_tree:
+    status: captured
+    sha: c9d1407d7f771299a3a78225de47bdf080a0a18d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Sample repository and customization for AWS Control Tower Account Factory for Terraform (AFT).
+  why_used: Sample repository and customization for AWS Control Tower Account Factory for Terraform (AFT).
+  core_features: []
+  technology_stack:
+    languages:
+    - Jinja
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: PRODUCTION/api_helpers/post-api-helpers.sh,
+    PRODUCTION/api_helpers/pre-api-helpers.sh, SANDBOX/api_helpers/post-api-helpers.sh, SANDBOX/api_helpers/pre-api-helpers.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/aft-sample-account-customizations/blob/main/README.md
+  path: README.md
+  blob_sha: 70a362fcfd86e68e5a15882957743f81414c503f
+  retrieved: true
+- type: manifest
+  path: PRODUCTION/api_helpers/python/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: SANDBOX/api_helpers/python/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    Jinja: 1818
+    HCL: 458
+    Shell: 186
+- type: Git tree
+  status: captured
+  sha: c9d1407d7f771299a3a78225de47bdf080a0a18d
+  truncated: false
+- type: source_file
+  path: PRODUCTION/api_helpers/post-api-helpers.sh
+  blob_sha: 603f3289978c753807bb08b876ac58d03e888a26
+  retrieved: true
+- type: source_file
+  path: PRODUCTION/api_helpers/pre-api-helpers.sh
+  blob_sha: b34f82e62b176a27144c2f771822ba6dfcd35126
+  retrieved: true
+- type: source_file
+  path: SANDBOX/api_helpers/post-api-helpers.sh
+  blob_sha: 603f3289978c753807bb08b876ac58d03e888a26
+  retrieved: true
+- type: source_file
+  path: SANDBOX/api_helpers/pre-api-helpers.sh
+  blob_sha: b34f82e62b176a27144c2f771822ba6dfcd35126
+  retrieved: true

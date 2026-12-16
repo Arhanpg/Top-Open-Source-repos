@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T01:02:25+00:00
+- Captured: 2026-12-16T20:46:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 21
-- Forks at capture: 3
-- Last updated: 2026-11-08T09:20:00Z
-- Last pushed: 2026-11-13T21:39:38Z
+- Stars at capture: 23
+- Forks at capture: 4
+- Last updated: 2026-12-13T07:20:54Z
+- Last pushed: 2026-12-07T14:53:10Z
 - Topics: aerial-imagery, ai-for-good, biodiversity, conservation, conservation-ai, deep-learning, drone-imagery, machine-learning, megadetector, megadetector-overhead, overhead-imagery, point-detection, pytorch, wildlife-detection, wildlife-monitoring
 
 ## Required manual review

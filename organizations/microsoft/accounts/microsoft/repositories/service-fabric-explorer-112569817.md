@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T05:56:36+00:00
+- Captured: 2026-12-16T21:39:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 116
 - Forks at capture: 86
 - Last updated: 2026-11-03T11:36:54Z
-- Last pushed: 2026-12-04T21:50:10Z
+- Last pushed: 2026-12-11T20:04:27Z
 - Topics: angular8, service-fabric, sfx, typescript
 
 ## Required manual review

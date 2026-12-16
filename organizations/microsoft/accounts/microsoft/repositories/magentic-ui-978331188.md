@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:06:53+00:00
+- Captured: 2026-12-16T20:43:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 10133
+- Stars at capture: 10137
 - Forks at capture: 1019
-- Last updated: 2026-12-06T03:35:15Z
-- Last pushed: 2026-12-03T03:51:58Z
+- Last updated: 2026-12-12T22:05:47Z
+- Last pushed: 2026-12-09T23:42:40Z
 - Topics: agents, ai, ai-ux, autogen, browser-use, computer-use-agent, cua, fara, magenticbrain, magenticlite, ui
 
 ## Required manual review

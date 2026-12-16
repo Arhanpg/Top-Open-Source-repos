@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T22:06:58+00:00'
+evidence_fingerprint: a89fd583208894e40d6ed5c881fc689edfcbddb9c888ae63b48e9a468d36fd6a
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/hana-cli-vscode-mcp
+  repository_id: 1220043167
+  url: https://github.com/SAP-samples/hana-cli-vscode-mcp
+  description: VSCode Extension Information for the hana-cli (https://github.com/SAP-samples/hana-developer-cli-tool-example)
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T17:23:02Z'
+  stars: 3
+  readme_url: https://github.com/SAP-samples/hana-cli-vscode-mcp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 038b4de9cc0b8c06c09d191fd7ee685f4c5e92ac
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/extension.ts
+  repository_tree:
+    status: captured
+    sha: b9379c2813bf426db257f5654b1feddc2576ecd7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**150+ SAP HANA database tools for GitHub Copilot and AI assistants in VS Code.**'
+  why_used: VSCode Extension Information for the hana-cli (https://github.com/SAP-samples/hana-developer-cli-tool-example)
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - '@vscode/dts'
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/extension.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/hana-cli-vscode-mcp/blob/main/README.md
+  path: README.md
+  blob_sha: 038b4de9cc0b8c06c09d191fd7ee685f4c5e92ac
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 89dc76dc9d655a3b5a33b41a6649d0d24b1868b0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 450
+- type: Git tree
+  status: captured
+  sha: b9379c2813bf426db257f5654b1feddc2576ecd7
+  truncated: false
+- type: source_file
+  path: src/extension.ts
+  blob_sha: 8592d58777cda9b66f93e0a183a5fc15435913ca
+  retrieved: true

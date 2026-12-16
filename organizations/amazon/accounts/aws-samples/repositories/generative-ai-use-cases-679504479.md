@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-12T02:40:57+00:00
+- Captured: 2026-12-16T19:14:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,8 +66,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 3,461,074 |
-| Python | 108,414 |
+| TypeScript | 3,601,846 |
+| Python | 109,536 |
 | JavaScript | 31,967 |
 | Shell | 23,101 |
 | CSS | 11,515 |
@@ -79,7 +79,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: amazon-cognito-identity-js, husky, lint-staged, npm-run-all, prettier, prettier-plugin-tailwindcss, rehype-katex, remark-math
+- package.json (capture: captured) — dependency clues: amazon-cognito-identity-js, husky, lint-staged, npm-run-all, prettier, prettier-plugin-tailwindcss, rehype-katex, remark-math-extended
 - requirements.txt (capture: captured) — dependency clues: mkdocs, mkdocs-github-admonitions-plugin, mkdocs-include-markdown-plugin, mkdocs-material, mkdocs-minify-plugin, mkdocs-redirects, mkdocs-rss-plugin, mkdocs-static-i18n, pymdown-extensions
 - browser-extension/package.json (capture: captured) — dependency clues: @aws-amplify/ui-react, @aws-sdk/client-cognito-identity, @aws-sdk/client-lambda, @aws-sdk/credential-provider-cognito-identity, @crxjs/vite-plugin, @eduardoac-skimlinks/webext-redux, @floating-ui/react, @reduxjs/toolkit, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @twind/core, @twind/preset-autoprefix, @twind/preset-tailwind, @types/fs-extra, @types/jest, @types/lodash-es, @types/react, @types/react-dom, @types/redux-persist-webextension-storage
 - packages/cdk/package.json (capture: captured) — dependency clues: @aws-cdk/aws-bedrock-agentcore-alpha, @aws-cdk/aws-lambda-python-alpha, @aws-sdk/client-bedrock-agent, @aws-sdk/client-bedrock-agent-runtime, @aws-sdk/client-bedrock-agentcore, @aws-sdk/client-bedrock-runtime, @aws-sdk/client-cognito-identity-provider, @aws-sdk/client-dynamodb, @aws-sdk/client-kendra, @aws-sdk/client-lambda, @aws-sdk/client-s3, @aws-sdk/client-sagemaker-runtime, @aws-sdk/client-sts, @aws-sdk/client-transcribe, @aws-sdk/client-transcribe-streaming, @aws-sdk/credential-providers, @aws-sdk/lib-dynamodb, @aws-sdk/s3-request-presigner, @aws-solutions-constructs/aws-cloudfront-s3, @cdklabs/deploy-time-build
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 1406
-- Forks at capture: 440
-- Last updated: 2026-12-03T17:52:54Z
-- Last pushed: 2026-12-06T09:02:26Z
+- Stars at capture: 1411
+- Forks at capture: 441
+- Last updated: 2026-12-13T06:05:46Z
+- Last pushed: 2026-12-13T13:57:47Z
 - Topics: aws, bedrock, chatbot, claude, generative-ai, image-generation, lambda, llm, rag, react, sagemaker, typescript
 
 ## Required manual review

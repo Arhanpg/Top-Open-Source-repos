@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-15T09:44:44+00:00'
-evidence_fingerprint: 8d6eeb4e4a43fbaa3f757fd2e00819bfa67f10085f25851b6fe76980001511d9
+generated_at: '2026-12-16T21:43:11+00:00'
+evidence_fingerprint: 64319170b6013bc0febe4fdfb52456fa635b4a396ec308d99528fd441d27c188
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -40,7 +40,11 @@ analysis:
   why_used: A utility for decoding aarch64 ESR register values.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Rust
+    - HTML
+    - JavaScript
+    - CSS
     frameworks_and_libraries: []
     dependencies:
     - '@wasm-tool/wasm-pack-plugin'
@@ -111,7 +115,11 @@ evidence_sources:
   blob_sha: d6d4e2497688cd576fd9f5f86bd7f7e2c91cb507
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Rust: 177302
+    HTML: 3644
+    JavaScript: 2639
+    CSS: 726
 - type: Git tree
   status: captured
   sha: e9a66cf40842905ae7f853d2e8f0f2d1ccdb1325

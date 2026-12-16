@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:53:49+00:00
+- Captured: 2026-12-16T19:33:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 482
-- Forks at capture: 287
-- Last updated: 2026-12-04T17:25:39Z
-- Last pushed: 2026-12-02T05:50:54Z
+- Stars at capture: 481
+- Forks at capture: 288
+- Last updated: 2026-12-10T01:30:12Z
+- Last pushed: 2026-12-10T13:13:32Z
 - Topics: ai-azd-templates, azd-templates
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-10T13:21:32+00:00'
-evidence_fingerprint: 75a6f8e6c47cadde8b7e2c67dd6a8f08e2e71e0188a23bd2c7ef88c91e558ce2
+generated_at: '2026-12-16T22:07:32+00:00'
+evidence_fingerprint: 684ddef66a950a4c1ab8712a20f7e9bb742d1d03605addd8611bdd328de81d1d
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-06T04:04:05Z'
-  stars: 1515
+  pushed_at: '2026-12-12T10:34:58Z'
+  stars: 1529
   readme_url: https://github.com/google/adk-js/blob/main/README.md
   readme_path: README.md
   readme_sha: 77383b56189a7f79a1083606404a9b9b8706a61a
@@ -30,11 +30,11 @@ repository_metadata:
   source_files_inspected:
   - core/src/a2a/index.ts
   - core/src/apps/app.ts
+  - core/src/classifiers/index.ts
   - core/src/index.ts
-  - core/src/tools/google_api_tool/index.ts
   repository_tree:
     status: captured
-    sha: 2adb469b63debcb73dcd501d94b937cae9f9eb64
+    sha: 311e2cac9d472e5bb481ea584956d1350f76b3fe
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -127,6 +127,7 @@ analysis:
     - commander
     - concurrently
     - cors
+    - diff
     - dockerode
     - dotenv
     - esbuild
@@ -141,7 +142,6 @@ analysis:
     - http-server
     - husky
     - js-yaml
-    - jsonpath-plus
     - lint-staged
     - lodash-es
     - openapi-types
@@ -167,7 +167,7 @@ analysis:
     infrastructure: []
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: core/src/a2a/index.ts,
-    core/src/apps/app.ts, core/src/index.ts, core/src/tools/google_api_tool/index.ts'
+    core/src/apps/app.ts, core/src/classifiers/index.ts, core/src/index.ts'
   setup_and_usage:
   - '🚀 Installation: > **Prerequisite:** ADK for TypeScript requires Node.js 20.19 or newer.'
   - '🚀 Installation: npm install @google/adk'
@@ -190,19 +190,19 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 02d1eb2a577398d7aa64f1f0aa8c7de8f2213631
+  blob_sha: b7e200711bc0480fdfb1e07a9f207db70a307ba8
   retrieved: true
 - type: manifest
   path: core/package.json
-  blob_sha: 95c0cd0ee1a4a9086893710f4b49d936fe595122
+  blob_sha: 16ba1ee1ba8ac60158553cb5d2fe661951a2fe54
   retrieved: true
 - type: manifest
   path: dev/package.json
-  blob_sha: dfd3965eb76793eb60bac82b66a22b63de649ba9
+  blob_sha: cb80b1b646a07f9ef41b58c1b7c93e1940574820
   retrieved: true
 - type: manifest
   path: integrations/package.json
-  blob_sha: 8d77b61db1d413f371e0caae0250245ff60d4ca1
+  blob_sha: 09169f5d076008aca7a759802f630934915961ed
   retrieved: true
 - type: manifest
   path: tests/integration/agent_loader/__dirname/package.json
@@ -214,29 +214,29 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 14407711
-    JavaScript: 54300
+    TypeScript: 18056182
+    JavaScript: 54898
     HTML: 22041
     Go: 13411
     Shell: 995
     Dockerfile: 690
 - type: Git tree
   status: captured
-  sha: 2adb469b63debcb73dcd501d94b937cae9f9eb64
+  sha: 311e2cac9d472e5bb481ea584956d1350f76b3fe
   truncated: false
 - type: source_file
   path: core/src/a2a/index.ts
-  blob_sha: 7f74dabce73f3b5acac4696a6fff8521dbfbaee0
+  blob_sha: a50c4c9259a9b67d36c8dffb632850e3f80544c2
   retrieved: true
 - type: source_file
   path: core/src/apps/app.ts
   blob_sha: dbcb255062b3a941a69aed083d3e93f6a3efb7c0
   retrieved: true
 - type: source_file
-  path: core/src/index.ts
-  blob_sha: d632fa8204a9e5de8963bc3297b6c85eb56e15b3
+  path: core/src/classifiers/index.ts
+  blob_sha: 632c2b514b2d434f5d3c242716ec07d347913256
   retrieved: true
 - type: source_file
-  path: core/src/tools/google_api_tool/index.ts
-  blob_sha: 6e69accf53e70edf47519d31d4ee86ad29445d6e
+  path: core/src/index.ts
+  blob_sha: e52aa08164ea47e81cfc7ed8376c5c79e0d780fc
   retrieved: true

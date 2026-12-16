@@ -6,8 +6,8 @@
 - Repository: [microsoft/powerplatform-actions](https://github.com/microsoft/powerplatform-actions)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/powerplatform-actions/blob/main/README.md)
-- README blob SHA: da81bc3a826e3040b6204207b1420361246c9fb2
-- README bytes captured: 6639
+- README blob SHA: f89c89794a030e3f0530fc5140d42b2de25484d7
+- README bytes captured: 7980
 - README truncated at capture limit: False
 - Repository ID: 285654377
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T01:22:53+00:00
+- Captured: 2026-12-16T21:19:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,6 +35,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Setting Up Dev Environment
 - Getting Started
+- PR integration test configuration
 - Refreshing actions in dist folder
 - Details
 - References
@@ -57,8 +58,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 181,604 |
-| JavaScript | 17,478 |
+| TypeScript | 186,625 |
+| JavaScript | 21,795 |
 | Shell | 25 |
 | Batchfile | 15 |
 
@@ -78,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 310
-- Forks at capture: 90
+- Forks at capture: 91
 - Last updated: 2026-11-13T11:19:40Z
-- Last pushed: 2026-11-16T04:00:57Z
+- Last pushed: 2026-12-10T05:07:07Z
 - Topics: github-actions, powerplatform
 
 ## Required manual review

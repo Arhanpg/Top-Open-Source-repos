@@ -6,8 +6,8 @@
 - Repository: [microsoft/fabric-racing-sim](https://github.com/microsoft/fabric-racing-sim)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/fabric-racing-sim/blob/main/README.md)
-- README blob SHA: f4ece0033fbd6655ace13f3cb50149ae237934c0
-- README bytes captured: 11065
+- README blob SHA: 43f58b21911a32ef7fbc672b2d74d3d799de8b10
+- README bytes captured: 11066
 - README truncated at capture limit: False
 - Repository ID: 1020839045
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T22:40:34+00:00
+- Captured: 2026-12-16T20:11:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,9 +94,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 9
-- Forks at capture: 2
+- Forks at capture: 4
 - Last updated: 2026-11-12T05:27:49Z
-- Last pushed: 2025-09-30T10:12:07Z
+- Last pushed: 2026-12-10T00:30:54Z
 - Topics: Not supplied
 
 ## Required manual review

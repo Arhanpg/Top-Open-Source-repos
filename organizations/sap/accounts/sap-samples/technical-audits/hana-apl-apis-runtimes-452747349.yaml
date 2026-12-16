@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T21:56:39+00:00'
+evidence_fingerprint: 2064666ab2ed7f0c2efe42124c060cc04b447c29bb46238d31f6d65bf5e5c130
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/hana-apl-apis-runtimes
+  repository_id: 452747349
+  url: https://github.com/SAP-samples/hana-apl-apis-runtimes
+  description: Code examples for SAP HANA Automated Predictive Library (APL). It provides simple APL SQL examples
+    covering all APL APIs, as well as reference implementations of the runtimes needed when predictive models are
+    exported in C++, Java, or JavaScript for massive or real-time scoring.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-16T14:52:44Z'
+  stars: 7
+  readme_url: https://github.com/SAP-samples/hana-apl-apis-runtimes/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b2dce38c26562fba28e2ed314fee8e444da2f8a7
+  manifest_paths: []
+  source_files_inspected:
+  - runtimes/cpp/Sample/main.cpp
+  - runtimes/java/src/DateUtils.java
+  - runtimes/java/src/IKxJModel.java
+  - runtimes/java/src/IKxJModelInput.java
+  repository_tree:
+    status: captured
+    sha: 07c890a20487c06b2cba9d5bf4fd78173e506282
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project provides code examples for the SAP HANA Automated Predictive Library (APL). It provides
+    simple APL SQL examples covering all APL APIs, as well as reference implementations of the runtimes needed when
+    predictive models are exported in C++, Java, or JavaScript for real-time scoring.
+  why_used: Code examples for SAP HANA Automated Predictive Library (APL). It provides simple APL SQL examples covering
+    all APL APIs, as well as reference implementations of the runtimes needed when predictive models are exported
+    in C++, Java, or JavaScript for massive or real-time scoring.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - PowerShell
+    - Java
+    - JavaScript
+    - C++
+    - C
+    - Makefile
+    - Visual Basic 6.0
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: runtimes/cpp/Sample/main.cpp,
+    runtimes/java/src/DateUtils.java, runtimes/java/src/IKxJModel.java, runtimes/java/src/IKxJModelInput.java'
+  setup_and_usage:
+  - 'Download and Installation: The sample and runtime files can be downloaded and used within the respective user/developer
+    environment, for example, SQL files may be opened and used within the SQL console of SAP HANA studio or SAP
+    HANA database explorer. The sample files don''t require an install step for themselves; they can simply be downloaded
+    and then opened in the respectiv'
+  - 'Download and Installation: If you have ve Git installed, clone this repo as shown below, otherwise download
+    the samples as a ZIP file.'
+  - 'Download and Installation: git clone https://github.com/SAP-samples/hana-apl-apis-runtimes apl_samples'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/hana-apl-apis-runtimes/blob/main/README.md
+  path: README.md
+  blob_sha: b2dce38c26562fba28e2ed314fee8e444da2f8a7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 92614
+    PowerShell: 89923
+    Java: 84896
+    JavaScript: 67985
+    C++: 44298
+    C: 6217
+    Makefile: 4973
+    Visual Basic 6.0: 2123
+    Batchfile: 122
+- type: Git tree
+  status: captured
+  sha: 07c890a20487c06b2cba9d5bf4fd78173e506282
+  truncated: false
+- type: source_file
+  path: runtimes/cpp/Sample/main.cpp
+  blob_sha: e05caebb4c4f4f0a4ced45ed5af0bfdabf7a8ded
+  retrieved: true
+- type: source_file
+  path: runtimes/java/src/DateUtils.java
+  blob_sha: ee0a02608189391232b7cfe4f54e81ff67a50d21
+  retrieved: true
+- type: source_file
+  path: runtimes/java/src/IKxJModel.java
+  blob_sha: d2bd619fd2515113b5916aa216de3204995a183b
+  retrieved: true
+- type: source_file
+  path: runtimes/java/src/IKxJModelInput.java
+  blob_sha: 2bd60437dc8cdb3c595f22a771494f1172924b3a
+  retrieved: true

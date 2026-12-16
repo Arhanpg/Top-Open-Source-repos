@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:18:23+00:00
+- Captured: 2026-12-16T19:01:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,19 +70,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 752,931,208 |
-| Scala | 2,583,669 |
-| PowerShell | 1,812,241 |
-| Python | 351,756 |
+| Java | 756,509,229 |
+| Scala | 2,611,787 |
+| PowerShell | 1,849,657 |
+| Python | 375,830 |
 | TypeScript | 276,287 |
 | Jupyter Notebook | 138,182 |
 | Bicep | 118,810 |
 | JavaScript | 37,436 |
 | HTML | 32,112 |
-| Shell | 26,322 |
+| Shell | 28,965 |
 | Batchfile | 8,353 |
 | CSS | 7,676 |
-| Dockerfile | 7,402 |
+| Dockerfile | 7,480 |
 | Groovy | 1,588 |
 | XSLT | 755 |
 
@@ -107,9 +107,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 2564
-- Forks at capture: 2218
+- Forks at capture: 2222
 - Last updated: 2026-12-05T18:42:47Z
-- Last pushed: 2026-12-06T04:58:25Z
+- Last pushed: 2026-12-13T10:04:23Z
 - Topics: azure, azure-resources, azure-sdk, azure-services, hacktoberfest, java, media
 
 ## Required manual review

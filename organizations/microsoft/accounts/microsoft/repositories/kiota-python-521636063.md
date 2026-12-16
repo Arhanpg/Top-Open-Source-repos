@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T08:53:50+00:00
+- Captured: 2026-12-16T20:38:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 31
-- Forks at capture: 50
+- Forks at capture: 52
 - Last updated: 2026-11-13T18:48:41Z
-- Last pushed: 2026-12-03T14:52:26Z
+- Last pushed: 2026-12-08T15:52:39Z
 - Topics: kiota, openapi, python
 
 ## Required manual review

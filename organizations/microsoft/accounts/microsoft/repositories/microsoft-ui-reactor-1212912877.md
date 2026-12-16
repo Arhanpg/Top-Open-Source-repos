@@ -6,8 +6,8 @@
 - Repository: [microsoft/microsoft-ui-reactor](https://github.com/microsoft/microsoft-ui-reactor)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/microsoft-ui-reactor/blob/main/README.md)
-- README blob SHA: dd4c024db51e06ec963f5f30ed561a0f5907f3cd
-- README bytes captured: 17636
+- README blob SHA: 9ce6d814d97235bc9ac9d68a38ab5a012daf7c24
+- README bytes captured: 17602
 - README truncated at capture limit: False
 - Repository ID: 1212912877
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:18:06+00:00
+- Captured: 2026-12-16T20:48:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,12 +75,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 33,051,959 |
-| PowerShell | 1,043,214 |
-| TypeScript | 80,084 |
+| C# | 33,835,258 |
+| PowerShell | 1,047,860 |
+| TypeScript | 78,879 |
 | C++ | 21,552 |
 | HTML | 15,149 |
-| JavaScript | 13,636 |
+| JavaScript | 14,354 |
 | Shell | 10,467 |
 | C | 6,432 |
 | Python | 5,201 |
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 966
-- Forks at capture: 82
-- Last updated: 2026-12-05T16:04:58Z
-- Last pushed: 2026-12-05T17:10:41Z
+- Stars at capture: 978
+- Forks at capture: 78
+- Last updated: 2026-12-12T22:39:32Z
+- Last pushed: 2026-12-12T17:04:34Z
 - Topics: Not supplied
 
 ## Required manual review

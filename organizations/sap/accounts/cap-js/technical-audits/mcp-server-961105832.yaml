@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-27T22:28:50+00:00'
-evidence_fingerprint: e8b00fc275c11a9ba81c17682e06267b516f77404c864920c52800c8b5edb0ed
+generated_at: '2026-12-16T21:52:47+00:00'
+evidence_fingerprint: 0b8b713e9846884f42d9b5f19221e73da41dca5033b74bbdce41b83d17789f0a
 repository_metadata:
   company: SAP
   account: cap-js
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-19T16:23:56Z'
-  stars: 119
+  pushed_at: '2026-12-11T07:43:57Z'
+  stars: 121
   readme_url: https://github.com/cap-js/mcp-server/blob/main/README.md
   readme_path: README.md
   readme_sha: a04f31acc314221ccd2e1bb69effc08dd2fcb4ff
@@ -23,13 +23,13 @@ repository_metadata:
   - package.json
   - tests/sample/package.json
   source_files_inspected:
+  - evals/lib/index.js
   - index.js
-  - lib/api.js
-  - lib/bm25/fallback.js
-  - lib/bm25/fts5.js
+  - evals/lib/compare/compare.js
+  - evals/lib/compare/html.js
   repository_tree:
     status: captured
-    sha: 51ac88899e2f89d28a2a09429effa59e8495bf82
+    sha: 5608c180fd94dadab8d3ea9175bb936fcca5a9db
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -60,8 +60,8 @@ analysis:
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, lib/api.js,
-    lib/bm25/fallback.js, lib/bm25/fts5.js'
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evals/lib/index.js,
+    index.js, evals/lib/compare/compare.js, evals/lib/compare/html.js'
   setup_and_usage:
   - 'Usage in Claude Code: Register the server with Claude Code.'
   - 'Usage in Claude Code: **For all projects (user scope):**'
@@ -87,7 +87,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 1244200790cecda57d23a6b19b44aa59f462e939
+  blob_sha: a3528426aa398a42b2745b6e4665fda779c5dde9
   retrieved: true
 - type: manifest
   path: tests/sample/package.json
@@ -95,26 +95,26 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    JavaScript: 739496
+    JavaScript: 739829
     CAP CDS: 11567
     HTML: 1129
 - type: Git tree
   status: captured
-  sha: 51ac88899e2f89d28a2a09429effa59e8495bf82
+  sha: 5608c180fd94dadab8d3ea9175bb936fcca5a9db
   truncated: false
+- type: source_file
+  path: evals/lib/index.js
+  blob_sha: 2e124a4af8d3f4cc0298b61060c51451378e1e63
+  retrieved: true
 - type: source_file
   path: index.js
   blob_sha: a86159a12b17a80848b849d748eae3688b82e823
   retrieved: true
 - type: source_file
-  path: lib/api.js
-  blob_sha: 4046d4adcbe9fb2d5d2524f2a61c8986be3e09bf
+  path: evals/lib/compare/compare.js
+  blob_sha: 01c75a76a449ac8722aa32b84db70661c871c8cd
   retrieved: true
 - type: source_file
-  path: lib/bm25/fallback.js
-  blob_sha: 82dbb05f875c803b67261a4ee352378810d0afb4
-  retrieved: true
-- type: source_file
-  path: lib/bm25/fts5.js
-  blob_sha: 50c01a3c71deb13fdd49c12507d61e913db0a4e1
+  path: evals/lib/compare/html.js
+  blob_sha: 4337c649f009d27aefe32bb6c3433487131176ed
   retrieved: true

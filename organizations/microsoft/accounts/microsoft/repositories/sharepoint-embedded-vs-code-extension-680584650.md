@@ -6,8 +6,8 @@
 - Repository: [microsoft/SharePoint-Embedded-VS-Code-Extension](https://github.com/microsoft/SharePoint-Embedded-VS-Code-Extension)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/SharePoint-Embedded-VS-Code-Extension/blob/main/README.md)
-- README blob SHA: 0afa7bb215beb05d1d3ac941d9e2da7ed40d000e
-- README bytes captured: 10386
+- README blob SHA: 6b4a0f106bf0158d5b1b284bd20cb04f8a2244a7
+- README bytes captured: 13015
 - README truncated at capture limit: False
 - Repository ID: 680584650
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T06:08:11+00:00
+- Captured: 2026-12-16T21:41:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,6 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - SharePoint Embedded for Visual Studio Code
 - Install SharePoint Embedded for Visual Studio Code
+- Install or update SharePoint Embedded MCP
 - Sign in
 - Open a container from another application
 - Create a standard billed container type
@@ -59,8 +60,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 2,161,572 |
-| JavaScript | 162,414 |
+| TypeScript | 2,233,499 |
+| JavaScript | 162,752 |
 | CSS | 3,575 |
 | HTML | 295 |
 
@@ -68,7 +69,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @azure/msal-node, @github/copilot-sdk, @microsoft/microsoft-graph-client, @microsoft/microsoft-graph-types, @microsoft/spe-mcp, @playwright/test, @types/chai, @types/glob, @types/jsrsasign, @types/mocha, @types/node, @types/node-forge, @types/sinon, @types/temp, @types/tmp, @types/uuid, @types/vscode, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vscode/extension-telemetry
+- package.json (capture: captured) — dependency clues: @azure/msal-node, @github/copilot-sdk, @microsoft/microsoft-graph-client, @microsoft/microsoft-graph-types, @microsoft/spe-mcp, @playwright/test, @types/chai, @types/glob, @types/jsrsasign, @types/mocha, @types/node, @types/node-forge, @types/semver, @types/sinon, @types/temp, @types/tmp, @types/uuid, @types/vscode, @typescript-eslint/eslint-plugin, @typescript-eslint/parser
 - webview-ui/package.json (capture: captured) — dependency clues: @microsoft/microsoft-graph-client, @microsoft/microsoft-graph-types, @tanstack/react-virtual, @types/react, @types/react-dom, @vitejs/plugin-react, @vscode/codicons, react, react-dom, typescript, vite, zod
 
 - Manifest scan truncated by GitHub: False
@@ -83,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 21
 - Forks at capture: 13
 - Last updated: 2026-11-24T17:51:05Z
-- Last pushed: 2026-12-04T00:11:31Z
+- Last pushed: 2026-12-11T21:21:25Z
 - Topics: Not supplied
 
 ## Required manual review

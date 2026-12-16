@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T08:05:12+00:00
+- Generated: 2026-12-16T22:07:39+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, anthos-bm-edge-deployment/requirements.txt, anthos-bm-edge-deployment/docker-build/Dockerfile, anthos-bm-edge-deployment/docker-build/requirements.txt, anthos-bm-gcp-terraform/test/go.mod, test/integration/go.mod
 - Sampled source files: anthos-attached-clusters/modules/attached-install-mesh/scripts/check_components.sh, anthos-bm-apigee/resources/install_apigee.sh, anthos-bm-apigee/resources/run_prerequisite.sh, anthos-bm-edge-deployment/docker-build/docker-cron-startup-script.sh
 - Git tree state: captured
-- Evidence fingerprint: 170c0c697192e9e3f52584ededf35f1ffdc59bf98aac02b14d349dc4751a6213
+- Evidence fingerprint: ecfb5f5720a2ca502bba8b0bc638f277a5452b3624421cf05cead950ee07aa11
 
 ## Unverified / unknown
 

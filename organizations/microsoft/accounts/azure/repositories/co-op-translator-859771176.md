@@ -6,8 +6,8 @@
 - Repository: [Azure/co-op-translator](https://github.com/Azure/co-op-translator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/co-op-translator/blob/main/README.md)
-- README blob SHA: 888b1497e2823c2034514eaeae7b4c73acb0ff9f
-- README bytes captured: 20086
+- README blob SHA: 022940936a578b2342bcd865d7de9dade3598f77
+- README bytes captured: 21198
 - README truncated at capture limit: False
 - Repository ID: 859771176
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:30:51+00:00
+- Captured: 2026-12-16T19:30:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,18 +70,18 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,422,259 |
+| Python | 1,475,023 |
 | JavaScript | 6,726 |
-| Dockerfile | 2,080 |
-| Shell | 137 |
+| Dockerfile | 2,122 |
+| Shell | 116 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Dockerfile (capture: captured)
-- pyproject.toml (capture: captured) — dependency clues: agent-framework-anthropic, agent-framework-core, agent-framework-ollama, agent-framework-openai, ai-healthcheck, anthropic, az-ai-healthcheck, azure-ai-vision-imageanalysis, azure-core, black, click, coverage, dnspython, freezegun, khatt, markdown-it-py, mcp, mypy, numpy, openai
-- requirements.txt (capture: captured) — dependency clues: agent-framework-anthropic, agent-framework-core, agent-framework-openai, ai-healthcheck, aiohappyeyeballs, aiohttp, aioice, aiortc, aiosignal, annotated-types, anthropic, anyio, attrs, av, az-ai-healthcheck, azure-ai-agents, azure-ai-projects, azure-ai-vision-imageanalysis, azure-core, azure-identity
+- pyproject.toml (capture: captured) — dependency clues: agent-framework-anthropic, agent-framework-core, agent-framework-ollama, agent-framework-openai, ai-healthcheck, aiohttp, anthropic, az-ai-healthcheck, azure-ai-documentintelligence, azure-ai-vision-imageanalysis, azure-core, black, certifi, click, coverage, dnspython, freezegun, khatt, markdown-it-py, mcp
+- requirements.txt (capture: captured) — dependency clues: agent-framework-anthropic, agent-framework-core, agent-framework-openai, ai-healthcheck, aiohappyeyeballs, aiohttp, aioice, aiortc, aiosignal, annotated-types, anthropic, anyio, attrs, av, az-ai-healthcheck, azure-ai-agents, azure-ai-documentintelligence, azure-ai-projects, azure-ai-vision-imageanalysis, azure-core
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 678
-- Forks at capture: 112
-- Last updated: 2026-12-05T12:09:54Z
-- Last pushed: 2026-12-05T21:46:41Z
+- Stars at capture: 680
+- Forks at capture: 114
+- Last updated: 2026-12-11T03:24:19Z
+- Last pushed: 2026-12-12T11:48:54Z
 - Topics: azure, azure-ai-vision, azure-openai, co-op-translator, image-translation, localization, markdown-translation, multilingual-translation, open-source, python-package
 
 ## Required manual review

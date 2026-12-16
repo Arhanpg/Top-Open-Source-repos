@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T08:07:11+00:00
+- Captured: 2026-12-16T20:16:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 219,246 |
+| TypeScript | 221,644 |
 | HTML | 1,564 |
 | CSS | 922 |
 | JavaScript | 788 |
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 84
 - Forks at capture: 32
 - Last updated: 2026-12-03T02:14:43Z
-- Last pushed: 2026-12-03T16:44:23Z
+- Last pushed: 2026-12-09T04:44:37Z
 - Topics: detailslist, editable-grid, editable-list, fluentui, reactjs, typescript
 
 ## Required manual review

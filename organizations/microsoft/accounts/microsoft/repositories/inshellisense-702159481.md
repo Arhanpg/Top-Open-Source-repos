@@ -6,8 +6,8 @@
 - Repository: [microsoft/inshellisense](https://github.com/microsoft/inshellisense)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/inshellisense/blob/main/README.md)
-- README blob SHA: ad7eb2e964a99ebe1055b7775c9058faaeb90a47
-- README bytes captured: 8847
+- README blob SHA: ce7f09d138680faea07b22be97eefc5a7959985b
+- README bytes captured: 9130
 - README truncated at capture limit: False
 - Repository ID: 702159481
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T08:42:37+00:00
+- Captured: 2026-12-16T20:34:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Suggestion and description size
 - Active Suggestion Background Color
 - Box Border Style
-- Unsupported Specs
+- Local Specs
+- Optional Specs
 - Contributing
 - Trademarks
 
@@ -78,7 +79,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 338,295 |
+| TypeScript | 355,872 |
 | Shell | 20,147 |
 | JavaScript | 2,677 |
 | Nushell | 1,397 |
@@ -101,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 10806
-- Forks at capture: 271
-- Last updated: 2026-12-06T08:39:02Z
-- Last pushed: 2026-12-05T01:26:09Z
+- Stars at capture: 10821
+- Forks at capture: 272
+- Last updated: 2026-12-13T03:07:05Z
+- Last pushed: 2026-12-12T04:45:36Z
 - Topics: autocomplete, bash, cli, fish, linux, macos, nushell, powershell, pwsh, terminal, windows, xonsh, zsh
 
 ## Required manual review

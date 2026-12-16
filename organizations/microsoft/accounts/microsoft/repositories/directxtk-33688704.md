@@ -6,8 +6,8 @@
 - Repository: [microsoft/DirectXTK](https://github.com/microsoft/DirectXTK)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/DirectXTK/blob/main/README.md)
-- README blob SHA: f0332b6bd8e30e0b6b48e6e7170bd0807f8dea1e
-- README bytes captured: 11669
+- README blob SHA: 259b4f8a449b5a94a953ff9a12a1b72ffbfd6738
+- README bytes captured: 11675
 - README truncated at capture limit: False
 - Repository ID: 33688704
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T07:33:34+00:00
+- Captured: 2026-12-16T19:56:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,7 +32,7 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - DirectX Tool Kit for DirectX 11
-- May 7, 2026
+- December 14, 2026
 - Directory Layout
 - Documentation
 - CoPilot Usage
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 2883
+- Stars at capture: 2881
 - Forks at capture: 540
-- Last updated: 2026-12-04T16:58:39Z
-- Last pushed: 2026-12-01T21:34:41Z
+- Last updated: 2026-12-11T17:48:39Z
+- Last pushed: 2026-12-10T03:43:57Z
 - Topics: cpp-library, desktop, directx, directx-11, directxtk, graphics, microsoft, uwp, xbox
 
 ## Required manual review

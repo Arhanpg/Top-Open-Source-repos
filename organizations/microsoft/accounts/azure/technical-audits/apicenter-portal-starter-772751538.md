@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:25:47+00:00
+- Generated: 2026-12-16T21:51:59+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript, SCSS, Bicep, PowerShell, Shell, JavaScript, HTML
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @azure/msal-browser, @eslint/compat, @eslint/eslintrc, @eslint/js, @fluentui/react-components, @stylistic/eslint-plugin, @tanstack/react-query, @testing-library/react, @types/lodash, @types/memoizee, @types/react, @types/react-dom, @typescript-eslint/eslint-plugin, @vitejs/plugin-basic-ssl, api-docs-ui, classnames, client-oauth2, eslint, eslint-config-prettier, eslint-plugin-import, eslint-plugin-jsx-a11y, eslint-plugin-prettier, eslint-plugin-react, eslint-plugin-react-hooks, eslint-plugin-storybook, eventsource, graphql, jsdom, lodash, memoizee, openapi-types, prettier, qs, react, react-dom, react-markdown, react-router-dom, react-timeago, recoil, recoil-nexus, rehype-raw, rehype-sanitize, rehype-truncate, remark-gfm, sass-embedded, stylelint, stylelint-config-property-sort-order-smacss, stylelint-config-standard-scss, stylelint-order, typescript, util, uuid, vite, vite-tsconfig-paths, vitest, xml-formatter, yaml
 - Build/package tools: npm-compatible manifest
@@ -53,7 +53,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json
 - Sampled source files: src/components/ApiAuthForm/index.ts, src/components/ApiCard/index.ts, src/components/CodeSnippet/index.ts, src/components/ConnectBar/index.ts
 - Git tree state: captured
-- Evidence fingerprint: fc33f5d931432d81840c44b8e9e68aaf599699bbfe4b65e63c7664ce117ce102
+- Evidence fingerprint: a449de4b9e52e26f560a1b163573d12da2150a60fb8b0f4158106e4a3245c8b5
 
 ## Unverified / unknown
 

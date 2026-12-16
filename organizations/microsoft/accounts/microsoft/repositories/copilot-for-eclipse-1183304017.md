@@ -6,8 +6,8 @@
 - Repository: [microsoft/copilot-for-eclipse](https://github.com/microsoft/copilot-for-eclipse)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/copilot-for-eclipse/blob/main/README.md)
-- README blob SHA: af297c28afb1a928496402e65d3c6dd8beb03746
-- README bytes captured: 8506
+- README blob SHA: f3907077d807aa08d3c964705b7af237c7375c05
+- README bytes captured: 8806
 - README truncated at capture limit: False
 - Repository ID: 1183304017
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T07:12:43+00:00
+- Captured: 2026-12-16T19:34:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 3,392,745 |
+| Java | 3,357,140 |
 | CSS | 15,783 |
 | JavaScript | 2,505 |
 | PowerShell | 2,131 |
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 130
+- Stars at capture: 132
 - Forks at capture: 72
-- Last updated: 2026-11-25T09:30:08Z
-- Last pushed: 2026-12-04T02:59:26Z
+- Last updated: 2026-12-10T00:31:26Z
+- Last pushed: 2026-12-09T01:00:31Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:48:32+00:00
+- Generated: 2026-12-16T21:57:20+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: Java, Shell, Python, Batchfile
 - Frameworks/libraries: Unknown / not established
-- Dependency names: -install-without-bom, -snapshot, -snippets, HikariCP, alloydb-connector-parent, alloydb-jdbc-connector, api-common, bcpkix-jdk18on, bcprov-jdk18on, build-helper-maven-plugin, clirr-maven-plugin, common, error_prone_annotations, error_prone_core, exporter-metrics, failureaccess, flatten-maven-plugin, gax, gax-grpc, google-auth-library-credentials, google-auth-library-oauth2-http, google-cloud--samples, google-cloud-alloydb, google-cloud-alloydb-bom, google-cloud-alloydb-connectors-bom, google-cloud-monitoring, google-cloud-shared-config, google-cloud-shared-dependencies, grpc-api, grpc-bom, grpc-google-cloud-alloydb-v1alpha, grpc-inprocess, grpc-protobuf, grpc-stub, grpc-testing, guava, jacoco-maven-plugin, jmock, junit, logback-classic, maven-compiler-plugin, maven-dependency-plugin, maven-deploy-plugin, nexus-staging-maven-plugin, opentelemetry-api, opentelemetry-sdk-common, opentelemetry-sdk-metrics, opentelemetry-semconv, postgresql, proto-google-cloud-alloydb-connectors-v1, proto-google-cloud-alloydb-v1alpha, proto-google-common-protos, protobuf-java, shared-configuration, shared-resourcemapping, slf4j-api, truth
+- Dependency names: -install-without-bom, -snapshot, -snippets, HikariCP, alloydb-connector-parent, alloydb-jdbc-connector, api-common, bcpkix-jdk18on, bcprov-jdk18on, build-helper-maven-plugin, clirr-maven-plugin, common, conscrypt-openjdk-uber, error_prone_annotations, error_prone_core, exporter-metrics, failureaccess, flatten-maven-plugin, gax, gax-grpc, google-auth-library-credentials, google-auth-library-oauth2-http, google-cloud--samples, google-cloud-alloydb, google-cloud-alloydb-bom, google-cloud-alloydb-connectors-bom, google-cloud-monitoring, google-cloud-shared-config, google-cloud-shared-dependencies, grpc-api, grpc-bom, grpc-google-cloud-alloydb-v1alpha, grpc-inprocess, grpc-protobuf, grpc-stub, grpc-testing, guava, jacoco-maven-plugin, jmock, junit, logback-classic, maven-compiler-plugin, maven-dependency-plugin, maven-deploy-plugin, nexus-staging-maven-plugin, opentelemetry-api, opentelemetry-sdk-common, opentelemetry-sdk-metrics, opentelemetry-semconv, postgresql, proto-google-cloud-alloydb-connectors-v1, proto-google-cloud-alloydb-v1alpha, proto-google-common-protos, protobuf-java, shared-configuration, shared-resourcemapping, slf4j-api, truth
 - Build/package tools: Maven project manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -43,8 +43,8 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: all
 - Usage: 1. Add the Connector and Postgres driver as dependencies
 - Usage: 1. Configure a connection pool that configures the driver to use the Connector
 - Usage: For information on configuring a connection, see the [documentation][jdbc-doc].
-- Usage: If you're using Spring Boot, consider using the [Spring Boot AlloyDB starter][spring-boot].
-- Usage: [socket-factory]: https://docs.oracle.com/javase/8/docs/api/javax/net/SocketFactory.html
+- Usage: Post-quantum key exchange is automatic on JDK 27 and later. From Java 8 through
+- Usage: JDK 26 it can be enabled with a single connection property; see the
 
 ## Limitations and caveats
 
@@ -53,11 +53,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/GoogleCloudPlatform/alloydb-java-connector/blob/main/README.md
-- README SHA: a3355ee48dfc3bbe7cb49769aab917a7d851e1cc
+- README SHA: 64515a0c356c5fad7a94c812edf1dbf02cd8e3c4
 - Manifests: pom.xml, alloydb-jdbc-connector/pom.xml, samples/pom.xml, samples/install-without-bom/pom.xml, samples/snapshot/pom.xml, samples/snippets/pom.xml
 - Sampled source files: alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AccessTokenSupplier.java, alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AlloyDBAdminClientFactory.java, alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AsyncRateLimiter.java, alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AuthType.java
 - Git tree state: captured
-- Evidence fingerprint: 1ba3c60a2c67eec49b34ea924b1fd154cbcf2f353edfa169955992558e029dbd
+- Evidence fingerprint: b1e9ae3809e04f39f090229bcc8da0d7210a49b3fe3531eef7290b223756331d
 
 ## Unverified / unknown
 

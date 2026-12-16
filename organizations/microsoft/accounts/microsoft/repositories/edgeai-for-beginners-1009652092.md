@@ -6,8 +6,8 @@
 - Repository: [microsoft/edgeai-for-beginners](https://github.com/microsoft/edgeai-for-beginners)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/edgeai-for-beginners/blob/main/README.md)
-- README blob SHA: 1e9be3129f6473c68eaa6bf5070b522c0edcb6e8
-- README bytes captured: 23620
+- README blob SHA: e2c76f5b5a265afdffdbfd0cc75ff3c85ceffcff
+- README bytes captured: 23521
 - README truncated at capture limit: False
 - Repository ID: 1009652092
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T20:07:32+00:00
+- Captured: 2026-12-16T20:05:54+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Welcome to **EdgeAI for ✅ **Progressive Learning**: Theory **Recommended Learning Path** (20-30
+> Welcome to **EdgeAI for ✅ **Progressive Learning**: Theory **Recommended Learning Path** (time
 
 ### README headings
 
@@ -75,7 +75,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Getting started and usage: Quick Start
 
-> **Recommended Learning Path** (20-30
+> **Recommended Learning Path** (time
 
 ## GitHub language statistics
 
@@ -83,12 +83,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 34,572,254 |
-| Python | 200,668 |
-| JavaScript | 25,065 |
-| HTML | 3,973 |
-| Shell | 856 |
-| Batchfile | 147 |
+| Jupyter Notebook | 34,353,091 |
+| Python | 239,781 |
+| JavaScript | 43,190 |
+| HTML | 5,519 |
+| CSS | 1,520 |
+| Shell | 1,269 |
+| Batchfile | 110 |
 
 ## Build and dependency manifest paths
 
@@ -97,9 +98,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Module08/requirements.txt (capture: captured) — dependency clues: chainlit, foundry-local-sdk, openai, requests
 - Workshop/requirements.txt (capture: captured) — dependency clues: datasets, foundry-local-sdk, numpy, openai, pandas, ragas, rich, scikit-learn, sentence-transformers
 - Module08/samples/07/requirements.txt (capture: captured) — dependency clues: aiohttp, asyncio-throttle, foundry-local-sdk, pydantic, requests, rich, tenacity
-- Module08/samples/08/package.json (capture: captured) — dependency clues: @playwright/test, date-fns, dompurify, electron, electron-builder, electron-debug, electron-store, electron-updater, electron-window-state, eslint, foundry-local-sdk, jest, lodash, marked, openai, prettier, rimraf, uuid
-- Module08/samples/09/requirements.txt (capture: captured) — dependency clues: aiohttp, asyncio, foundry-local-sdk, jsonschema, openai, pydantic, python-dateutil, pyyaml, rich, tenacity, typer
-- Module08/samples/10/requirements.txt (capture: captured) — dependency clues: aiohttp, asyncio, cachetools, fastapi, flask, foundry-local-sdk, gradio, ipywidgets, jupyter, langchain, langchain-community, langchain-openai, openai, prometheus-client, pydantic, rich, semantic-kernel, streamlit, tenacity, typer
+- Module08/samples/08/package.json (capture: captured) — dependency clues: electron, electron-builder, electron-store, electron-window-state, foundry-local-sdk, openai
+- Module08/samples/09/requirements.txt (capture: captured) — dependency clues: aiohttp, foundry-local-sdk, jsonschema, openai, pydantic, python-dateutil, pyyaml, rich, tenacity, typer
+- Module08/samples/10/requirements.txt (capture: captured) — dependency clues: aiohttp, cachetools, fastapi, flask, foundry-local-sdk, gradio, ipywidgets, jupyter, langchain, langchain-openai, openai, prometheus-client, pydantic, rich, semantic-kernel, streamlit, tenacity, typer, uvicorn
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -110,10 +111,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1921
-- Forks at capture: 480
-- Last updated: 2026-11-28T15:33:40Z
-- Last pushed: 2026-11-22T10:33:49Z
+- Stars at capture: 1958
+- Forks at capture: 500
+- Last updated: 2026-12-13T11:58:03Z
+- Last pushed: 2026-12-13T14:22:42Z
 - Topics: Not supplied
 
 ## Required manual review

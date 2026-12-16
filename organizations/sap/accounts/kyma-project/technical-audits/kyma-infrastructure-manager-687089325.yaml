@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-08T08:04:07+00:00'
-evidence_fingerprint: 765dadee6216c35abdf8fdc210a2d678cc0d569c6ea251fbc3638441dfb5c064
+generated_at: '2026-12-16T21:56:23+00:00'
+evidence_fingerprint: 5d5a75562307fba34e4f1e4de48e70a394adeb1f877a5fcdf790102f988344e6
 repository_metadata:
   company: SAP
   account: kyma-project
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T16:21:20Z'
-  stars: 2
+  pushed_at: '2026-12-11T21:26:53Z'
+  stars: 3
   readme_url: https://github.com/kyma-project/kyma-infrastructure-manager/blob/main/README.md
   readme_path: README.md
   readme_sha: b13536d6c9c0329cea0967adf2a322976edd2b9b
@@ -30,7 +30,7 @@ repository_metadata:
   - pkg/auditlog/dedicated_client.go
   repository_tree:
     status: captured
-    sha: ffe84222dcdbbdead1b7cd2b9f46e574337138f8
+    sha: 0376f0eac0bea6a0ae50a5329e8fdac6448c20f3
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -68,6 +68,8 @@ analysis:
     - github.com/gardener/oidc-webhook-authenticator
     - github.com/go-logr/logr
     - github.com/go-logr/zapr
+    - github.com/go-openapi/core/json
+    - github.com/go-openapi/go-yaml
     - github.com/go-openapi/jsonpointer
     - github.com/go-openapi/jsonreference
     - github.com/go-openapi/swag
@@ -144,8 +146,6 @@ analysis:
     - sigs.k8s.io/controller-runtime
     - sigs.k8s.io/json
     - sigs.k8s.io/randfill
-    - sigs.k8s.io/structured-merge-diff/v6
-    - sigs.k8s.io/yaml
     build_and_package_tools:
     - Docker build configuration
     - Go module manifest
@@ -177,24 +177,24 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: c2cf70c10ee74133b9725629e77a4aa62f2bc0d4
+  blob_sha: 484e4bd0d3044bac35f33bd3c4b0ccdbeb1939a5
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: cc630ca1a23f2c809ed0a9f128e1500ae915b1f1
+  blob_sha: dd6fc46ca389094609703efe6556ce549d899d25
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: 210d7dbb7223644e856681aee581a9cbda4eca32
+  blob_sha: 6fb058320abc92bb560acdecdb6d7543ef38a352
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 1343938
+    Go: 1347332
     Makefile: 8091
     Dockerfile: 1523
 - type: Git tree
   status: captured
-  sha: ffe84222dcdbbdead1b7cd2b9f46e574337138f8
+  sha: 0376f0eac0bea6a0ae50a5329e8fdac6448c20f3
   truncated: false
 - type: source_file
   path: cmd/main.go

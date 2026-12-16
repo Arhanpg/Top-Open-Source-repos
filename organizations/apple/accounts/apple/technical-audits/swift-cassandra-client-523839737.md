@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T12:57:14+00:00
+- Generated: 2026-12-16T22:08:59+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: .github/cassandra/Dockerfile
 - Sampled source files: Sources/CDataStaxDriver/custom/src/ssl/ssl_openssl_impl.cpp, Package.swift, Sources/CassandraClient/Batch.swift, Sources/CassandraClient/CassandraClient.swift
 - Git tree state: captured
-- Evidence fingerprint: 05cc1b7f12ea8415483d9f1a5b792400dcc55e3cbcf942fbe4b34b2d14a346a7
+- Evidence fingerprint: 568fdca046e63579e70620362bd7e339a56181c409ee7ce1d2bb92c51f4b3309
 
 ## Unverified / unknown
 

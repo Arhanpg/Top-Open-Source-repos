@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:47:25+00:00
+- Captured: 2026-12-16T19:24:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,7 +69,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| SystemVerilog | 1,785,746 |
+| SystemVerilog | 1,785,745 |
 | C | 145,340 |
 | Python | 124,504 |
 | C++ | 103,404 |
@@ -109,9 +109,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 140
-- Forks at capture: 30
+- Forks at capture: 34
 - Last updated: 2026-11-23T01:17:32Z
-- Last pushed: 2026-11-25T00:08:13Z
+- Last pushed: 2026-12-10T19:32:31Z
 - Topics: Not supplied
 
 ## Required manual review

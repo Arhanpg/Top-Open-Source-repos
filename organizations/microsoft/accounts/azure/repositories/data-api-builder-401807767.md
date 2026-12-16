@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:52:34+00:00
+- Captured: 2026-12-16T19:41:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -108,10 +108,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1555
-- Forks at capture: 389
-- Last updated: 2026-12-04T03:04:54Z
-- Last pushed: 2026-12-05T01:09:30Z
+- Stars at capture: 1557
+- Forks at capture: 392
+- Last updated: 2026-12-11T15:18:45Z
+- Last pushed: 2026-12-11T23:24:25Z
 - Topics: api, azure, database, graphql, hacktoberfest, mcp, mcp-server, microsoft, rest
 
 ## Required manual review

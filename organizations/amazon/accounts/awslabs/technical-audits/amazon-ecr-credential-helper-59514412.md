@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:58:16+00:00
+- Generated: 2026-12-16T21:47:59+00:00
 
 ## Project purpose
 
@@ -61,7 +61,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: ecr
 - Manifests: Dockerfile, Makefile, ecr-login/go.mod, ecr-login/vendor/github.com/aws/smithy-go/Makefile
 - Sampled source files: ecr-login/cli/docker-credential-ecr-login/main.go, ecr-login/api/client.go, ecr-login/api/client_test.go, ecr-login/api/factory.go
 - Git tree state: captured
-- Evidence fingerprint: bf2e074065d9452ff5c4536162fc6640c3da9fa40e47bdc2d2c0128af6c2e0aa
+- Evidence fingerprint: 4d7e0b458189d79d45c7614de14a7be1ffe832fb17257b4949feb0918a7bc967
 
 ## Unverified / unknown
 

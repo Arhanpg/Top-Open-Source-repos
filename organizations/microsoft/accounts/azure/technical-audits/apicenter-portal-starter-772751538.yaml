@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-15T09:25:47+00:00'
-evidence_fingerprint: fc33f5d931432d81840c44b8e9e68aaf599699bbfe4b65e63c7664ce117ce102
+generated_at: '2026-12-16T21:51:59+00:00'
+evidence_fingerprint: a449de4b9e52e26f560a1b163573d12da2150a60fb8b0f4158106e4a3245c8b5
 repository_metadata:
   company: Microsoft
   account: Azure
@@ -39,7 +39,14 @@ analysis:
   why_used: Reference implementation of API Center portal for a web-based API discovery and consumption experience
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - SCSS
+    - Bicep
+    - PowerShell
+    - Shell
+    - JavaScript
+    - HTML
     frameworks_and_libraries: []
     dependencies:
     - '@azure/msal-browser'
@@ -133,7 +140,14 @@ evidence_sources:
   blob_sha: 1d90cea534f6d6cf4354d2337e5a0271a54a8226
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 615345
+    SCSS: 74328
+    Bicep: 55553
+    PowerShell: 53005
+    Shell: 11802
+    JavaScript: 4316
+    HTML: 3469
 - type: Git tree
   status: captured
   sha: 0e84ba27b23e297729d1ebdd413ad49529d201d3

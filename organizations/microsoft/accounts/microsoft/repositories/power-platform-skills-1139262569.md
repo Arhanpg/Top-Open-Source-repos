@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T10:12:23+00:00
+- Captured: 2026-12-16T21:18:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,9 +76,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 70,261,477 |
-| TypeScript | 887,563 |
-| HTML | 552,801 |
+| JavaScript | 70,510,148 |
+| TypeScript | 888,740 |
+| HTML | 586,909 |
 | Go Template | 278,490 |
 | CSS | 62,187 |
 | Astro | 24,588 |
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1213
-- Forks at capture: 245
-- Last updated: 2026-12-06T08:30:37Z
-- Last pushed: 2026-12-06T07:39:25Z
+- Stars at capture: 1229
+- Forks at capture: 252
+- Last updated: 2026-12-13T11:34:39Z
+- Last pushed: 2026-12-13T05:31:04Z
 - Topics: claude-code-plugin, claude-code-skills, code-apps, github-copilot-plugin, power-apps, power-pages, power-platform
 
 ## Required manual review

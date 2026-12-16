@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T05:11:46+00:00
+- Captured: 2026-12-16T21:37:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,9 +75,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 527,461 |
+| Python | 529,619 |
 | C++ | 219,791 |
-| Shell | 107,610 |
+| Shell | 107,646 |
 | JavaScript | 63,257 |
 | C# | 22,061 |
 | Dockerfile | 8,479 |
@@ -104,10 +104,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 50
+- Stars at capture: 49
 - Forks at capture: 35
-- Last updated: 2026-11-11T23:22:22Z
-- Last pushed: 2026-12-04T22:22:08Z
+- Last updated: 2026-12-12T22:52:05Z
+- Last pushed: 2026-12-12T00:05:36Z
 - Topics: ccf, cryptography, scitt, security, supply-chain
 
 ## Required manual review

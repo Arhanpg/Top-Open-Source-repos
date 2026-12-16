@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T21:51:03+00:00'
+evidence_fingerprint: fec97f7195084ea5a2b9c55305855ce94d95993037010a676e66c5670b85b948
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-vpc_endpoints
+  repository_id: 409294000
+  url: https://github.com/aws-ia/terraform-aws-vpc_endpoints
+  description: Terraform AWS VPC endpoints module
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-04T18:17:11Z'
+  stars: 6
+  readme_url: https://github.com/aws-ia/terraform-aws-vpc_endpoints/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bb15c854305f4903c1866874ea0d08ec8c173140
+  manifest_paths:
+  - Makefile
+  - tf_generator/requirements.txt
+  source_files_inspected:
+  - tf_generator/generator.py
+  repository_tree:
+    status: captured
+    sha: dd0ece4e399ac575087cf3d8a26a5b6359259382
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Enables adding AWS VPC endpoints to an existing VPC.
+  why_used: Terraform AWS VPC endpoints module
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    - Go
+    - HCL
+    - Open Policy Agent
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tf_generator/generator.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-vpc_endpoints/blob/main/README.md
+  path: README.md
+  blob_sha: bb15c854305f4903c1866874ea0d08ec8c173140
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 4dad9a9c086e7f9393004b5c75897ef76e093044
+  retrieved: true
+- type: manifest
+  path: tf_generator/requirements.txt
+  blob_sha: 6882fee332ef8ff0a09da410afac3c484e5f9cf5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 7207
+    Makefile: 6626
+    Go: 5360
+    HCL: 4518
+    Open Policy Agent: 136
+- type: Git tree
+  status: captured
+  sha: dd0ece4e399ac575087cf3d8a26a5b6359259382
+  truncated: false
+- type: source_file
+  path: tf_generator/generator.py
+  blob_sha: 0cc3bce9dea4d03dfc1d0dd63f3da1c2cc4cd28e
+  retrieved: true

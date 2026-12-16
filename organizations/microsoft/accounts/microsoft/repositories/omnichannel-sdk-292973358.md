@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:51:23+00:00
+- Captured: 2026-12-16T21:06:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,14 +74,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 322,255 |
-| JavaScript | 5,875 |
+| TypeScript | 325,069 |
+| JavaScript | 6,560 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @babel/cli, @babel/core, @babel/plugin-proposal-class-properties, @babel/plugin-transform-runtime, @babel/preset-env, @babel/preset-typescript, @babel/runtime, @dhigroup/karma-vsts-reporter, @jsdevtools/coverage-istanbul-loader, @types/crypto-js, @types/jasmine, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, axios, axios-mock-adapter, axios-retry, cross-env, crypto-js, danger
+- package.json (capture: captured) — dependency clues: @babel/cli, @babel/core, @babel/plugin-proposal-class-properties, @babel/plugin-transform-runtime, @babel/preset-env, @babel/preset-typescript, @babel/runtime, @dhigroup/karma-vsts-reporter, @eslint/js, @jsdevtools/coverage-istanbul-loader, @types/crypto-js, @types/jasmine, @types/node, axios, axios-mock-adapter, axios-retry, cross-env, crypto-js, danger, eslint
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 24
 - Forks at capture: 40
 - Last updated: 2026-11-11T17:47:24Z
-- Last pushed: 2026-12-05T22:15:58Z
+- Last pushed: 2026-12-11T20:44:16Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:32:25+00:00
+- Captured: 2026-12-16T19:57:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,7 +60,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @docusaurus/core, @docusaurus/module-type-aliases, @docusaurus/preset-classic, @docusaurus/tsconfig, @docusaurus/types, @mdx-js/react, clsx, gh-pages, prism-react-renderer, react, react-dom, typescript
+- package.json (capture: captured) — dependency clues: @docusaurus/core, @docusaurus/module-type-aliases, @docusaurus/preset-classic, @docusaurus/tsconfig, @docusaurus/types, @mdx-js/react, clsx, prism-react-renderer, react, react-dom, typescript
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -74,7 +74,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 7
 - Last updated: 2026-11-02T19:49:35Z
-- Last pushed: 2026-11-29T09:30:32Z
+- Last pushed: 2026-12-07T10:49:48Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T21:57:27+00:00'
+evidence_fingerprint: 8d3b86136fa2de03277ba7dc0c0b996fe1a037aafd06d5b457ae0a5d50bca5fb
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/reinvent2017-dev207-code
+  repository_id: 110028358
+  url: https://github.com/amazon-archives/reinvent2017-dev207-code
+  description: Sample code for "Deploying and Managing Ruby Applications on AWS" from AWS re:Invent 2017
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-03-04T08:19:28Z'
+  stars: 7
+  readme_url: https://github.com/amazon-archives/reinvent2017-dev207-code/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fdc3e2e17ffe5a240f72ea9ff87df53b270aa1d6
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - app/controllers/application_controller.rb
+  - app/controllers/items_controller.rb
+  - app/jobs/application_job.rb
+  - app/mailers/application_mailer.rb
+  repository_tree:
+    status: captured
+    sha: bce8ce657f536b0cb17f32646acc7642d3f03318
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS re:Invent DEV207 Sample Code
+  why_used: Sample code for "Deploying and Managing Ruby Applications on AWS" from AWS re:Invent 2017
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/controllers/application_controller.rb,
+    app/controllers/items_controller.rb, app/jobs/application_job.rb, app/mailers/application_mailer.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/reinvent2017-dev207-code/blob/master/README.md
+  path: README.md
+  blob_sha: fdc3e2e17ffe5a240f72ea9ff87df53b270aa1d6
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: a021606d2349708fdc57f308d743317ab4621f34
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 53431
+    Shell: 628
+    HTML: 242
+- type: Git tree
+  status: captured
+  sha: bce8ce657f536b0cb17f32646acc7642d3f03318
+  truncated: false
+- type: source_file
+  path: app/controllers/application_controller.rb
+  blob_sha: 4ac8823b09556f3c1a67c148911f6a33c1fc9a5c
+  retrieved: true
+- type: source_file
+  path: app/controllers/items_controller.rb
+  blob_sha: b7bcbf48e9b25b779d3d3f80402bb291dad5c17b
+  retrieved: true
+- type: source_file
+  path: app/jobs/application_job.rb
+  blob_sha: a009ace51ccf46bab4ac06100a225a1fa1801e65
+  retrieved: true
+- type: source_file
+  path: app/mailers/application_mailer.rb
+  blob_sha: 286b2239d139960190594225e0134fe1a5c05370
+  retrieved: true

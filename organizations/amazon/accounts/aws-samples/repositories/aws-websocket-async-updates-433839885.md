@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-websocket-async-updates](https://github.com/aws-samples/aws-websocket-async-updates)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-websocket-async-updates/blob/main/README.md)
-- README blob SHA: 0935cf01e4253decc8d44cb7cac6e5bd7db86e06
-- README bytes captured: 3386
+- README blob SHA: 675710f9a3f6bbd2c2bd1f8da3907ffd8d219368
+- README bytes captured: 6472
 - README truncated at capture limit: False
 - Repository ID: 433839885
 - Evidence state: evidence captured; manual review pending
@@ -23,42 +23,48 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-04T09:03:21+00:00
+- Captured: 2026-12-16T19:01:06+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Updated to latest secure 1. Fork this repo An AWS account. (Create Updated to latest secure
+> npm run install:all npm 1. The browser asks An AWS account (Create **No authentication**: this is
 
 ### README headings
 
 - API Gateway WebSocket Example: Returning Asynchronous Results to Web Clients
+- Project Structure
+- How It Works
 - Requirements
-- Backend Installation Instructions
-- Frontend Installation Instructions
+- Installation
+- 1. Clone the Repository
+- 2. Install Dependencies and Run the Tests
+- 3. Deploy the Backend
+- 4. Configure and Start the Frontend
+- Limits
 - Cleanup
 - Technology Stack
-- Security Features
+- Security
 - Next Steps
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Features and capabilities: Security Features
+### Getting started and usage: 2. Install Dependencies and Run the Tests
 
-> Updated to latest secure
+> npm run install:all npm
 
-### Getting started and usage: Backend Installation Instructions
+### Architecture and design: How It Works
 
-> 1. Fork this repo
+> 1. The browser asks
 
 ### Technology and requirements: Requirements
 
-> An AWS account. (Create
+> An AWS account (Create
 
-### Limitations and security: Security Features
+### Limitations and security: Security
 
-> Updated to latest secure
+> **No authentication**: this is
 
 ## GitHub language statistics
 
@@ -66,20 +72,20 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 11,116 |
-| Vue | 7,796 |
-| HTML | 1,254 |
+| JavaScript | 26,442 |
+| Vue | 9,903 |
+| HTML | 336 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- frontend/package.json (capture: captured) — dependency clues: @babel/eslint-parser, @eslint/js, @mdi/font, @vitejs/plugin-vue, axios, eslint, eslint-plugin-vue, sass, vite, vite-plugin-vuetify, vue, vue-router, vuetify
-- backend/src/s3Upload/package.json (capture: captured) — dependency clues: @aws-sdk/client-s3, @aws-sdk/s3-request-presigner
+- package.json (capture: captured)
+- frontend/package.json (capture: captured) — dependency clues: @eslint/js, @mdi/font, @vitejs/plugin-vue, eslint, eslint-plugin-vue, globals, vite, vite-plugin-vuetify, vue, vuetify
+- backend/src/s3Upload/package.json (capture: captured) — dependency clues: @aws-sdk/client-s3, @aws-sdk/s3-presigned-post
 - backend/src/textract/analyze/package.json (capture: captured) — dependency clues: @aws-sdk/client-textract
 - backend/src/textract/process/package.json (capture: captured) — dependency clues: @aws-sdk/client-apigatewaymanagementapi, @aws-sdk/client-dynamodb, @aws-sdk/client-textract, @aws-sdk/lib-dynamodb
 - backend/src/websocket/monitor/package.json (capture: captured) — dependency clues: @aws-sdk/client-dynamodb, @aws-sdk/lib-dynamodb
-- backend/src/websocket/onconnect/package.json (capture: captured) — dependency clues: @aws-sdk/client-dynamodb, @aws-sdk/lib-dynamodb
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -93,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 1
 - Last updated: 2025-09-16T10:09:37Z
-- Last pushed: 2025-09-16T10:09:33Z
+- Last pushed: 2026-12-08T19:57:08Z
 - Topics: Not supplied
 
 ## Required manual review

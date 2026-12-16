@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:36:29+00:00
+- Captured: 2026-12-16T20:58:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 32
 - Forks at capture: 39
 - Last updated: 2026-11-04T18:05:55Z
-- Last pushed: 2026-12-01T14:31:01Z
+- Last pushed: 2026-12-10T21:58:13Z
 - Topics: firmware, ipmi, mu-feature, projectmu, uefi, uefi-development
 
 ## Required manual review

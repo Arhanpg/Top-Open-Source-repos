@@ -6,8 +6,8 @@
 - Repository: [microsoft/dnf5-plugin-repo-snapshot](https://github.com/microsoft/dnf5-plugin-repo-snapshot)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/dnf5-plugin-repo-snapshot/blob/main/README.md)
-- README blob SHA: acc9ca4698dac3d91a1570917add21d502dcff7d
-- README bytes captured: 6249
+- README blob SHA: 23556d90fc35cf8255a9c3af8f52de6fef70247f
+- README bytes captured: 6855
 - README truncated at capture limit: False
 - Repository ID: 1440486739
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T16:30:03+00:00
+- Captured: 2026-12-16T19:58:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,8 +57,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 16,621 |
-| CMake | 1,820 |
+| C++ | 16,501 |
+| Shell | 3,202 |
+| CMake | 2,113 |
 
 ## Build and dependency manifest paths
 
@@ -76,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 1
-- Forks at capture: 0
+- Forks at capture: 1
 - Last updated: 2026-11-19T19:20:58Z
-- Last pushed: 2026-11-23T23:51:33Z
+- Last pushed: 2026-12-11T00:44:18Z
 - Topics: Not supplied
 
 ## Required manual review

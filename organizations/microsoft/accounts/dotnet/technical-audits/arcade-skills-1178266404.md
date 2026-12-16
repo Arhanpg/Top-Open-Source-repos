@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T08:03:19+00:00
+- Generated: 2026-12-16T21:55:35+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: plugins/dotnet-codeflow/skills/flow-analysis/scripts/flow-health.cs, workflows/pr-docs-check/scripts/config.py, workflows/pr-docs-check/scripts/find_existing_draft.py, workflows/pr-docs-check/scripts/prepare_context.py
+Architecture is not interpreted in evidence-only mode. Sampled source files: workflows/pr-docs-check/scripts/Lib/AuthorBody.cs, workflows/pr-docs-check/scripts/Lib/CliArgs.cs, workflows/pr-docs-check/scripts/Lib/Config.cs, workflows/pr-docs-check/scripts/Lib/FindExistingDraft.cs
 
 ## Setup and usage
 
@@ -48,9 +48,9 @@ No explicit limitations extracted; this does not mean none exist.
 - README: https://github.com/dotnet/arcade-skills/blob/main/README.md
 - README SHA: b5050b0f899603f3756f6a653a66082b81c2dcec
 - Manifests: none
-- Sampled source files: plugins/dotnet-codeflow/skills/flow-analysis/scripts/flow-health.cs, workflows/pr-docs-check/scripts/config.py, workflows/pr-docs-check/scripts/find_existing_draft.py, workflows/pr-docs-check/scripts/prepare_context.py
+- Sampled source files: workflows/pr-docs-check/scripts/Lib/AuthorBody.cs, workflows/pr-docs-check/scripts/Lib/CliArgs.cs, workflows/pr-docs-check/scripts/Lib/Config.cs, workflows/pr-docs-check/scripts/Lib/FindExistingDraft.cs
 - Git tree state: captured
-- Evidence fingerprint: bde4a54b25e539f3c814bf72f8614d32817855c1edb7901c559868a1e4c33aa8
+- Evidence fingerprint: a1ab91dc08dd99a9041613871a587624f8dd90f1ed034a198464f900ffb4d103
 
 ## Unverified / unknown
 

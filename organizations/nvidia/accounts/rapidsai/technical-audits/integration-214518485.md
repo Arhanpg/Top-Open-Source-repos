@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:46:55+00:00
+- Generated: 2026-12-16T21:49:11+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: ci/build_python.sh, ci/check_conda_nightly_env.py, ci/conda-pack.sh, ci/pytorch/test_pytorch_pip.sh
 - Git tree state: captured
-- Evidence fingerprint: 48e8828bbaa5b25c215f1b6be46164906ca74a4dcdaa5662d3e684675b1fd2b0
+- Evidence fingerprint: ad92c67541fcf218cd027c1fe89df7bcecb0042c61f434f8fbc252136d52dd31
 
 ## Unverified / unknown
 

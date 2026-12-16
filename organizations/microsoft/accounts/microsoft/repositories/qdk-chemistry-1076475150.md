@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:18:22+00:00
+- Captured: 2026-12-16T21:27:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,9 +65,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 6,051,282 |
-| Python | 5,411,533 |
-| Q# | 293,835 |
+| C++ | 6,055,367 |
+| Python | 5,454,385 |
+| Q# | 358,495 |
 | PowerShell | 102,383 |
 | CMake | 93,263 |
 | Shell | 75,910 |
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 81
-- Forks at capture: 43
-- Last updated: 2026-11-29T02:39:40Z
-- Last pushed: 2026-12-04T18:05:54Z
+- Stars at capture: 83
+- Forks at capture: 42
+- Last updated: 2026-12-10T19:11:39Z
+- Last pushed: 2026-12-12T00:26:25Z
 - Topics: quantum-chemistry, quantum-computing
 
 ## Required manual review

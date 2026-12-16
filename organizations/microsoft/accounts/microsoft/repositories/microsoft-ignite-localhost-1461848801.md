@@ -6,8 +6,8 @@
 - Repository: [microsoft/microsoft-ignite-localhost](https://github.com/microsoft/microsoft-ignite-localhost)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/microsoft-ignite-localhost/blob/main/README.md)
-- README blob SHA: 6eea3b56dc31fc106b3c747d3b52b272f9fb9354
-- README bytes captured: 8544
+- README blob SHA: 30c3a8a3597210d3d35319a79c2154be300f8cdc
+- README bytes captured: 8535
 - README truncated at capture limit: False
 - Repository ID: 1461848801
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:16:53+00:00
+- Captured: 2026-12-16T20:48:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,10 +74,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 4
+- Stars at capture: 5
 - Forks at capture: 1
-- Last updated: 2026-12-05T12:16:51Z
-- Last pushed: 2026-12-02T16:04:03Z
+- Last updated: 2026-12-08T20:15:25Z
+- Last pushed: 2026-12-11T17:16:21Z
 - Topics: Not supplied
 
 ## Required manual review

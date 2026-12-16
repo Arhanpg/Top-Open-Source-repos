@@ -6,8 +6,8 @@
 - Repository: [microsoft/powerplatform-build-tools](https://github.com/microsoft/powerplatform-build-tools)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/powerplatform-build-tools/blob/main/README.md)
-- README blob SHA: 4a52da4ae8a97ac3e234a355c1a5c32a05d180b9
-- README bytes captured: 2694
+- README blob SHA: a71278768ce10df50b703c07629ab1f34752fa9e
+- README bytes captured: 3064
 - README truncated at capture limit: False
 - Repository ID: 309839504
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T10:20:23+00:00
+- Captured: 2026-12-16T21:20:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,6 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Power Platform Build Tools
 - High level architecture
+- Build an OS-specific extension
 - Feedback & Questions
 - Engage with the Community
 - Contributing
@@ -54,8 +55,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 228,065 |
-| JavaScript | 63,806 |
+| TypeScript | 230,081 |
+| JavaScript | 64,596 |
 | C# | 4,860 |
 | Shell | 25 |
 | Batchfile | 15 |
@@ -80,8 +81,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 314
 - Forks at capture: 72
-- Last updated: 2026-11-24T14:50:38Z
-- Last pushed: 2026-11-30T06:06:59Z
+- Last updated: 2026-12-08T23:20:20Z
+- Last pushed: 2026-12-11T00:31:53Z
 - Topics: azure-devops, azure-devops-extension, ci-cd, dataverse, powerplattform
 
 ## Required manual review

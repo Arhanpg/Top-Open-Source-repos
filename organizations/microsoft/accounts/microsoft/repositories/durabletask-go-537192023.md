@@ -6,8 +6,8 @@
 - Repository: [microsoft/durabletask-go](https://github.com/microsoft/durabletask-go)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/durabletask-go/blob/main/README.md)
-- README blob SHA: a63bb3b7c89ef453904e1184bd613266b195e266
-- README bytes captured: 48711
+- README blob SHA: 7ee2f7c2a8ec2cdced10286763e1fc17640c42c0
+- README bytes captured: 51676
 - README truncated at capture limit: False
 - Repository ID: 537192023
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T07:39:34+00:00
+- Captured: 2026-12-16T20:02:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,12 +55,12 @@ This is repository-owner metadata, not an independently verified technical summa
 - Distributed tracing
 - History export (preview)
 - Testing orchestrations
+- Production backend parity
 - Development
 - Clone the repository
 - Build the project
 - Generate the protobuf code
 - NOTE: The .proto file must define: option go_package = "/internal/protos"
-- Run the tests
 
 ## README section evidence excerpts
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 2,802,573 |
+| Go | 2,901,605 |
 | Shell | 2,386 |
 
 ## Build and dependency manifest paths
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 313
-- Forks at capture: 73
-- Last updated: 2026-11-07T00:13:42Z
-- Last pushed: 2026-12-04T22:38:33Z
+- Stars at capture: 314
+- Forks at capture: 77
+- Last updated: 2026-12-11T21:57:35Z
+- Last pushed: 2026-12-11T18:17:22Z
 - Topics: azure, durable, durable-agents, durable-entities, durable-execution, durable-task-scheduler, durable-workflows, durabletask
 
 ## Required manual review

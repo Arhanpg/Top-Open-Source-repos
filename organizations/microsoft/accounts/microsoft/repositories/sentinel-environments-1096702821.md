@@ -6,8 +6,8 @@
 - Repository: [microsoft/sentinel_environments](https://github.com/microsoft/sentinel_environments)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/sentinel_environments/blob/main/README.md)
-- README blob SHA: 4bd6bd71220634ff9266ff89962618b576abc45d
-- README bytes captured: 12360
+- README blob SHA: cc0ce86f8b7d80df4ea3a03db6de5df1bcb8c901
+- README bytes captured: 14342
 - README truncated at capture limit: False
 - Repository ID: 1096702821
 - Evidence state: evidence captured; manual review pending
@@ -23,21 +23,21 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T05:50:37+00:00
+- Captured: 2026-12-16T21:39:17+00:00
 
 ### Short excerpt (up to 300 words)
 
-> *A benchmark for evaluating Set up local dependencies, **OS**: Linux (Ubuntu 20.04+),
+> SentinelBench is 100 tasks ./start.sh That one script
 
 ### README headings
 
-- Environments
-- Quick Start
+- Quick start
 - 1. API server
 - Build the SQLite databases from the JSONL catalogs (required on first setup,
 - and whenever data/catalogs/ changes). The .db files are gitignored.
 - 2. Frontend
-- 3. Eval harness
+- Environments
+- Run the benchmark
 - Wall-clock vs sim-clock exchange rate. 1.0 = real-time (default),
 - >1 is faster, <1 is slower. See "Runtime tuning" below.
 - Command to launch your agent. Placeholders are substituted per task:
@@ -45,19 +45,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - __TASK_PROMPT__ - the task's natural-language prompt
 - Use a list for direct execution, or a string for shell execution.
 - Execute scenarios (resumable: tasks with an existing result are skipped)
-- Optional: override the API URL from the config file
 - Summarize a completed run as a per-task table + aggregate stats
-- Dev mode
 - Preload every environment
 - Preload a single environment
-- Runtime tuning
 - How a scenario works
-- System requirements
-- Repository structure
-- Regenerating synthetic media
-- License
+- A small world, entirely made up
 - Citation
 - Authors
+- License
 
 ## README section evidence excerpts
 
@@ -65,15 +60,11 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Project overview: Introduction
 
-> *A benchmark for evaluating
+> SentinelBench is 100 tasks
 
-### Getting started and usage: Quick Start
+### Getting started and usage: Quick start
 
-> Set up local dependencies,
-
-### Technology and requirements: System requirements
-
-> **OS**: Linux (Ubuntu 20.04+),
+> ./start.sh That one script
 
 ## GitHub language statistics
 
@@ -81,8 +72,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 2,110,010 |
-| Python | 538,821 |
+| TypeScript | 2,110,561 |
+| Python | 539,158 |
 | Shell | 17,539 |
 | CSS | 3,348 |
 | HTML | 1,266 |
@@ -108,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 14
 - Forks at capture: 6
 - Last updated: 2026-10-27T01:33:02Z
-- Last pushed: 2026-11-16T19:53:34Z
+- Last pushed: 2026-12-08T19:36:37Z
 - Topics: Not supplied
 
 ## Required manual review

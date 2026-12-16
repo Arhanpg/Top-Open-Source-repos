@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:39:35+00:00
+- Captured: 2026-12-16T21:30:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,11 +64,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 5,800,966 |
-| JavaScript | 3,729,684 |
-| TypeScript | 1,747,257 |
-| C# | 835,946 |
-| PowerShell | 133,574 |
+| C++ | 5,816,685 |
+| JavaScript | 3,745,179 |
+| TypeScript | 1,747,265 |
+| C# | 836,692 |
+| PowerShell | 128,647 |
 | C | 44,778 |
 | Batchfile | 22,063 |
 | HTML | 1,473 |
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 17389
-- Forks at capture: 1214
-- Last updated: 2026-12-05T18:25:51Z
-- Last pushed: 2026-12-06T04:16:13Z
+- Stars at capture: 17395
+- Forks at capture: 1218
+- Last updated: 2026-12-13T05:20:04Z
+- Last pushed: 2026-12-12T08:45:27Z
 - Topics: dotnet, react, react-native, uwp, xbox
 
 ## Required manual review

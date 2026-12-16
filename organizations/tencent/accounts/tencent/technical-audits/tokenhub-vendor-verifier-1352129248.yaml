@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T22:00:31+00:00'
+evidence_fingerprint: c92ecf52beda740f7f83802af1280e915a0e9c6dafbe3314f8cef0bd289dfa44
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/TokenHub-Vendor-Verifier
+  repository_id: 1352129248
+  url: https://github.com/Tencent/TokenHub-Vendor-Verifier
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T07:36:24Z'
+  stars: 36
+  readme_url: https://github.com/Tencent/TokenHub-Vendor-Verifier/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 618f1e2be31e5e1fe242e844f7fdba89f8f21f7b
+  manifest_paths:
+  - thvv/eval/requirements.txt
+  - thvv/perf/requirements.txt
+  source_files_inspected:
+  - thvv/cli.py
+  - thvv/__init__.py
+  - thvv/eval/run.sh
+  - thvv/eval/scripts/cache_stats.py
+  repository_tree:
+    status: captured
+    sha: ba937a7488a1dd62d14fb788c54bc2a20ac4cb70
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 对大模型供应商做**性能压测**与**效果评测**的一体化验证工具集。性能压测支持 OpenAI / Anthropic 双协议端点，效果评测支持任意 OpenAI 兼容端点，跑完自动产出报告与结构化产物。
+  why_used: 对大模型供应商做**性能压测**与**效果评测**的一体化验证工具集。性能压测支持 OpenAI / Anthropic 双协议端点，效果评测支持任意 OpenAI 兼容端点，跑完自动产出报告与结构化产物。
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - aiohttp
+    - evalscope
+    - jsonlines
+    - jsonschema
+    - litellm
+    - loguru
+    - modelscope
+    - modelscope-hub
+    - nltk
+    - openai
+    - openpyxl
+    - pyarrow
+    - pycocoevalcap
+    - pycocotools
+    - pydantic-settings
+    - python-dotenv
+    - requests
+    - rich
+    - sseclient
+    - tabulate
+    - tenacity
+    - termcolor
+    - tiktoken
+    - tqdm
+    - transformers
+    - typer
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: thvv/cli.py, thvv/__init__.py,
+    thvv/eval/run.sh, thvv/eval/scripts/cache_stats.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/TokenHub-Vendor-Verifier/blob/main/README.md
+  path: README.md
+  blob_sha: 618f1e2be31e5e1fe242e844f7fdba89f8f21f7b
+  retrieved: true
+- type: manifest
+  path: thvv/eval/requirements.txt
+  blob_sha: 2e22833c59612e7eacbb1cd61875da90cc7dc630
+  retrieved: true
+- type: manifest
+  path: thvv/perf/requirements.txt
+  blob_sha: 15a9dda960fe654f67351b6e3cac63b10da84e8e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 441795
+    Shell: 53481
+- type: Git tree
+  status: captured
+  sha: ba937a7488a1dd62d14fb788c54bc2a20ac4cb70
+  truncated: false
+- type: source_file
+  path: thvv/cli.py
+  blob_sha: f57d7e41462eb623dead776fc5212665b7f3cbb7
+  retrieved: true
+- type: source_file
+  path: thvv/__init__.py
+  blob_sha: 47e18941f0a808e2eacc5113b5e3c61e7b5e3242
+  retrieved: true
+- type: source_file
+  path: thvv/eval/run.sh
+  blob_sha: 07d1f085ed8d9015ffe7cbf0f4884559d28bf144
+  retrieved: true
+- type: source_file
+  path: thvv/eval/scripts/cache_stats.py
+  blob_sha: 7939c5eb9f03b37669938ebf37ad1840cd1a986b
+  retrieved: true

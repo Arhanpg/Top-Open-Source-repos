@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-08T08:01:28+00:00'
-evidence_fingerprint: 7c9a9dfe425371fb0f3631d6510d1f9fe31c08bb96c754b7b568bafba997084f
+generated_at: '2026-12-16T22:01:12+00:00'
+evidence_fingerprint: 2f305de04c591aa9b211b685698c908b107bf02100d99807ad1153eb5b472e16
 repository_metadata:
   company: Amazon
   account: aws
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-01T03:58:52Z'
-  stars: 253
+  pushed_at: '2026-12-10T16:24:27Z'
+  stars: 258
   readme_url: https://github.com/aws/aperf/blob/main/README.md
   readme_path: README.md
-  readme_sha: 510f9033908a82cdb14415e15abd0d8e3e7d5108
+  readme_sha: 09fdc022a8d6b489a0b005a7e4e9ef81f18eb158
   manifest_paths:
   - Cargo.toml
   - Dockerfile
@@ -31,7 +31,7 @@ repository_metadata:
   - src/lib.rs
   repository_tree:
     status: captured
-    sha: cbce7ff84f127ebc03959d0fc1e09bfe899dbcd1
+    sha: 0264c89e942a7f5d44cab730553c84eb902b8248
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -45,7 +45,6 @@ analysis:
     - C
     - Shell
     - Dockerfile
-    - C++
     - JavaScript
     - HTML
     frameworks_and_libraries: []
@@ -144,11 +143,11 @@ evidence_sources:
 - type: README
   url: https://github.com/aws/aperf/blob/main/README.md
   path: README.md
-  blob_sha: 510f9033908a82cdb14415e15abd0d8e3e7d5108
+  blob_sha: 09fdc022a8d6b489a0b005a7e4e9ef81f18eb158
   retrieved: true
 - type: manifest
   path: Cargo.toml
-  blob_sha: 82bd9abf7dbcfcaf3338f53a0bd7aee3d060aec2
+  blob_sha: bbe54b01bde6940a4fef9fed939fa5194cfaed77
   retrieved: true
 - type: manifest
   path: Dockerfile
@@ -164,21 +163,20 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Rust: 1575990
-    TypeScript: 498113
-    C: 184147
+    Rust: 1614713
+    TypeScript: 500105
+    C: 193468
     Shell: 18896
     Dockerfile: 4214
-    C++: 4073
     JavaScript: 1928
     HTML: 1885
 - type: Git tree
   status: captured
-  sha: cbce7ff84f127ebc03959d0fc1e09bfe899dbcd1
+  sha: 0264c89e942a7f5d44cab730553c84eb902b8248
   truncated: false
 - type: source_file
   path: src/analytics/mod.rs
-  blob_sha: a048abcee298bb5a8d17107a819aa3847c77ba8b
+  blob_sha: 1f18130b01ae6c559c6b26631de628f3d294384a
   retrieved: true
 - type: source_file
   path: src/computations/mod.rs
@@ -190,5 +188,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: src/lib.rs
-  blob_sha: 3c9f1e83bb2ac086b06f1e7855973286f2becc61
+  blob_sha: a0d591c98f8fd1f50d251b67943752b65b8dbc84
   retrieved: true

@@ -6,8 +6,8 @@
 - Repository: [microsoft/omnichannel-amsclient](https://github.com/microsoft/omnichannel-amsclient)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/omnichannel-amsclient/blob/main/README.md)
-- README blob SHA: 6ac5c9352ddbf9421bb568bb1a21807e32ad3b18
-- README bytes captured: 10714
+- README blob SHA: 549c8388b95b261a9eb5d04992f60abdf8be70a8
+- README bytes captured: 11042
 - README truncated at capture limit: False
 - Repository ID: 386428102
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:50:11+00:00
+- Captured: 2026-12-16T21:06:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,15 +80,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 133,645 |
-| JavaScript | 1,448 |
+| TypeScript | 178,087 |
+| JavaScript | 1,644 |
 | HTML | 108 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @types/jest, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, cross-env, esbuild, eslint, jest, ts-jest, typescript
+- package.json (capture: captured) — dependency clues: @types/jest, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, cross-env, esbuild, eslint, jest, jest-environment-jsdom, ts-jest, typescript
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -102,7 +102,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 8
 - Forks at capture: 12
 - Last updated: 2026-10-03T21:43:43Z
-- Last pushed: 2026-12-05T23:08:27Z
+- Last pushed: 2026-12-12T00:05:37Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-12T02:37:21+00:00
+- Captured: 2026-12-16T19:02:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -121,9 +121,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 1326
-- Forks at capture: 543
+- Forks at capture: 542
 - Last updated: 2026-12-04T18:37:35Z
-- Last pushed: 2026-12-06T07:21:56Z
+- Last pushed: 2026-12-08T07:40:13Z
 - Topics: aws, bedrock, chatbot, claude, docker, fastapi, generative-ai, lambda, llm, python, react, streaming-response, websockets
 
 ## Required manual review

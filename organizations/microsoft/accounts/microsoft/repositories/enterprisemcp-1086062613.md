@@ -6,8 +6,8 @@
 - Repository: [microsoft/EnterpriseMCP](https://github.com/microsoft/EnterpriseMCP)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/EnterpriseMCP/blob/main/README.md)
-- README blob SHA: 9a17f597c4ceb471f0c16bea72cce92769abfeed
-- README bytes captured: 27144
+- README blob SHA: 042d415cb331f7406706820d778914e668e89ab2
+- README bytes captured: 32042
 - README truncated at capture limit: False
 - Repository ID: 1086062613
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:00:18+00:00
+- Captured: 2026-12-16T20:07:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,12 +36,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - What's new
 - Migrate from Microsoft MCP Server for Enterprise
 - Register and configure an MCP client
+- Clients that support CIMD
 - Required permissions
 - Info Table
 - Supported clients
 - Tools
 - Current scope and capabilities
 - Authorization and permissions
+- Request missing permissions
 - Troubleshooting
 - Advantages
 - Availability, Roadmap and feedback
@@ -89,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 65
-- Forks at capture: 15
-- Last updated: 2026-11-24T13:19:22Z
-- Last pushed: 2026-11-16T22:38:12Z
+- Stars at capture: 68
+- Forks at capture: 16
+- Last updated: 2026-12-12T17:33:49Z
+- Last pushed: 2026-12-10T19:23:47Z
 - Topics: Not supplied
 
 ## Required manual review

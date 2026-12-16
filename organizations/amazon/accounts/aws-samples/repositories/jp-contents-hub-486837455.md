@@ -6,8 +6,8 @@
 - Repository: [aws-samples/jp-contents-hub](https://github.com/aws-samples/jp-contents-hub)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/jp-contents-hub/blob/main/README.md)
-- README blob SHA: b8df99594bf121db27fb54a5b7377db64002c667
-- README bytes captured: 26785
+- README blob SHA: a89b1db53894be85ae6f1544e6356bb31dcb2108
+- README bytes captured: 27011
 - README truncated at capture limit: False
 - Repository ID: 486837455
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T13:30:22+00:00
+- Captured: 2026-12-16T19:18:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,6 +35,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security
 - License
 - 更新履歴
+- 2026-12-11
 - 2026-07-10
 - 2026-05-11
 - 2026-05-09
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - 2024-08-13
 - 2024-07-22
 - 2024-07-08
-- 2024-07-05
 
 ## README section evidence excerpts
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HTML | 189,015 |
+| HTML | 189,897 |
 | JavaScript | 22,878 |
 | Python | 2,223 |
 | CSS | 810 |
@@ -97,9 +97,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 235
-- Forks at capture: 8
-- Last updated: 2026-11-17T12:55:57Z
-- Last pushed: 2026-07-09T16:01:18Z
+- Forks at capture: 9
+- Last updated: 2026-12-05T16:00:52Z
+- Last pushed: 2026-12-11T07:13:31Z
 - Topics: aws, hands-on, japan, japanese
 
 ## Required manual review

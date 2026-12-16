@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T21:50:31+00:00'
+evidence_fingerprint: dd9ae9280490a34474e00b494dcf7de6976d832addca34492955a415c2ea2dfb
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/reinvent-2019-dop336
+  repository_id: 224287249
+  url: https://github.com/amazon-archives/reinvent-2019-dop336
+  description: Image recognition service for re:Invent 2019 DOP336 session
+  default_branch: mainline
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-11-26T22:54:08Z'
+  stars: 3
+  readme_url: https://github.com/amazon-archives/reinvent-2019-dop336/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: 6c6a79a02f6335b4862518f78aeada52908120c3
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - image_recognition_processing/extract-image-metadata/package.json
+  - image_recognition_processing/rekognition/package.json
+  - image_recognition_processing/thumbnail/package.json
+  - image_recognition_processing/transform-metadata/package.json
+  source_files_inspected:
+  - app.py
+  - image_recognition_processing/extract-image-metadata/index.js
+  - image_recognition_processing/rekognition/index.js
+  - image_recognition_processing/start-execution/index.js
+  repository_tree:
+    status: captured
+    sha: 561b544dc12c4e670151485566f1e65a7fbde507
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: If you haven't done so already, you need to install CDK. This requires that NodeJS be installed. Version
+    10 or later of NodeJS is supported. Run npm install -g aws-cdk to install it.
+  why_used: Image recognition service for re:Invent 2019 DOP336 session
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - JavaScript
+    - HTML
+    - Perl
+    - Shell
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - bluebird
+    - gm
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, image_recognition_processing/extract-image-metadata/index.js,
+    image_recognition_processing/rekognition/index.js, image_recognition_processing/start-execution/index.js'
+  setup_and_usage:
+  - 'CDK installation: If you haven''t done so already, you need to install CDK. This requires that NodeJS be installed.'
+  - 'CDK installation: Version 10 or later of NodeJS is supported. Run npm install -g aws-cdk to install it.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/reinvent-2019-dop336/blob/mainline/README.md
+  path: README.md
+  blob_sha: 6c6a79a02f6335b4862518f78aeada52908120c3
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: d6e1198b1ab1f5a7f19c6f1fc2ba7338438cf718
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 13fdabb4e8b955185f8870ffe7b4d7959c4db64f
+  retrieved: true
+- type: manifest
+  path: image_recognition_processing/extract-image-metadata/package.json
+  blob_sha: cd8a06a4cff5a5dc06107a8698634d7f229f9072
+  retrieved: true
+- type: manifest
+  path: image_recognition_processing/rekognition/package.json
+  blob_sha: edeccdae56a99a939f5bea28c1bb3440508df99d
+  retrieved: true
+- type: manifest
+  path: image_recognition_processing/thumbnail/package.json
+  blob_sha: 09289e4c8b1224a05651e012c2e26f7521cf6bb1
+  retrieved: true
+- type: manifest
+  path: image_recognition_processing/transform-metadata/package.json
+  blob_sha: a95f4eff0d70816963b955d9ec9ea3dc48c27492
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 25646
+    TypeScript: 15813
+    JavaScript: 14823
+    HTML: 7529
+    Perl: 762
+    Shell: 746
+    CSS: 603
+    Dockerfile: 308
+- type: Git tree
+  status: captured
+  sha: 561b544dc12c4e670151485566f1e65a7fbde507
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: 6d2b648c61aa1e17e7fdcceb8474b3f2b85ca3ae
+  retrieved: true
+- type: source_file
+  path: image_recognition_processing/extract-image-metadata/index.js
+  blob_sha: 1f1cae09cfbf8bd2151b5d826837c2bb0365905f
+  retrieved: true
+- type: source_file
+  path: image_recognition_processing/rekognition/index.js
+  blob_sha: 11c5a65db7e2d4d62f33b19afe5ecdae4d7ec3cf
+  retrieved: true
+- type: source_file
+  path: image_recognition_processing/start-execution/index.js
+  blob_sha: 6d121f0350c126797715debd1a6340df0e9ec470
+  retrieved: true

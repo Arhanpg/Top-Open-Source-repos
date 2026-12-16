@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-16T08:15:04+00:00
+Updated: 2026-12-16T22:09:48+00:00
 
 ## Status counts
 
-- evidence_only: 175
+- evidence_only: 177
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -55,6 +55,8 @@ Updated: 2026-12-16T08:15:04+00:00
 | azure-sdk-docs-js-mockup-336330022 | evidence_only | [azure-sdk-docs-js-mockup-336330022.md](azure-sdk-docs-js-mockup-336330022.md) | [azure-sdk-docs-js-mockup-336330022.yaml](azure-sdk-docs-js-mockup-336330022.yaml) |
 | azure-sphere-developer-learning-path-260070854 | evidence_only | [azure-sphere-developer-learning-path-260070854.md](azure-sphere-developer-learning-path-260070854.md) | [azure-sphere-developer-learning-path-260070854.yaml](azure-sphere-developer-learning-path-260070854.yaml) |
 | azure-sphere-issues-140345892 | evidence_only | [azure-sphere-issues-140345892.md](azure-sphere-issues-140345892.md) | [azure-sphere-issues-140345892.yaml](azure-sphere-issues-140345892.yaml) |
+| azure-stack-docs-176630775 | evidence_only | [azure-stack-docs-176630775.md](azure-stack-docs-176630775.md) | [azure-stack-docs-176630775.yaml](azure-stack-docs-176630775.yaml) |
+| azure-storage-typescript-docs-283590776 | evidence_only | [azure-storage-typescript-docs-283590776.md](azure-storage-typescript-docs-283590776.md) | [azure-storage-typescript-docs-283590776.yaml](azure-storage-typescript-docs-283590776.yaml) |
 | azure-trusted-launch-vms-linux-851440285 | evidence_only | [azure-trusted-launch-vms-linux-851440285.md](azure-trusted-launch-vms-linux-851440285.md) | [azure-trusted-launch-vms-linux-851440285.yaml](azure-trusted-launch-vms-linux-851440285.yaml) |
 | backup-confidential-vms-with-cmk-638185403 | evidence_only | [backup-confidential-vms-with-cmk-638185403.md](backup-confidential-vms-with-cmk-638185403.md) | [backup-confidential-vms-with-cmk-638185403.yaml](backup-confidential-vms-with-cmk-638185403.yaml) |
 | cloudappsecuritydocs-70624749 | evidence_only | [cloudappsecuritydocs-70624749.md](cloudappsecuritydocs-70624749.md) | [cloudappsecuritydocs-70624749.yaml](cloudappsecuritydocs-70624749.yaml) |

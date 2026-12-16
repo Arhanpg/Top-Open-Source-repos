@@ -6,8 +6,8 @@
 - Repository: [microsoft/Building-AI-Agents-From-Zero-To-Production](https://github.com/microsoft/Building-AI-Agents-From-Zero-To-Production)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/Building-AI-Agents-From-Zero-To-Production/blob/main/README.md)
-- README blob SHA: 593dc6c2221b2e28e91df0006ca75b4b08fbe5ea
-- README bytes captured: 18350
+- README blob SHA: 560c4a2bb70b5c958bc51ebfa044ccde5bce2d32
+- README bytes captured: 26100
 - README truncated at capture limit: False
 - Repository ID: 1103795208
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:39:49+00:00
+- Captured: 2026-12-16T19:20:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -40,6 +40,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - What You Need
 - Develop in a Container
 - 🗃️ Lessons
+- Validate the samples
 - 🎒 Other Courses
 - LangChain
 - Azure / Edge / MCP / Agents
@@ -64,23 +65,24 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 128,209 |
-| TypeScript | 3,376 |
+| Python | 364,117 |
+| TypeScript | 3,443 |
 | CSS | 2,791 |
-| Bicep | 2,085 |
-| HTML | 1,063 |
-| Dockerfile | 1,046 |
+| Bicep | 2,001 |
+| jq | 1,061 |
+| HTML | 1,001 |
+| Dockerfile | 885 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- requirements.txt (capture: captured) — dependency clues: a2a-sdk, agent-framework, agent-framework-a2a, agent-framework-devui, agent-framework-foundry, azure-ai-agents, azure-ai-projects, azure-identity, python-dotenv, uvicorn
+- requirements.txt (capture: captured) — dependency clues: PyYAML, a2a-sdk, agent-framework-a2a, agent-framework-core, agent-framework-devui, agent-framework-foundry, agent-framework-foundry-hosting, agent-framework-openai, agent-framework-orchestrations, azure-ai-projects, azure-identity, openai, python-dotenv, uvicorn
 - .devcontainer/Dockerfile (capture: captured)
-- lesson-4-agentdeployment/chatkit-server/requirements.txt (capture: captured) — dependency clues: azure-ai-projects, azure-identity, fastapi, openai-chatkit, uvicorn
+- lesson-11-voice-agents/requirements.txt (capture: captured) — dependency clues: websockets
+- lesson-12-production-monitoring/requirements.txt (capture: captured) — dependency clues: azure-core-tracing-opentelemetry, azure-monitor-opentelemetry, azure-monitor-query
+- lesson-4-agentdeployment/chatkit-server/requirements.txt (capture: captured) — dependency clues: aiohttp, azure-ai-projects, azure-identity, fastapi, openai-chatkit, python-dotenv, uvicorn
 - lesson-4-agentdeployment/hosted-agent/Dockerfile (capture: captured)
-- lesson-4-agentdeployment/hosted-agent/requirements.txt (capture: captured) — dependency clues: agent-framework, agent-framework-foundry, azure-ai-agentserver-agentframework, azure-ai-projects, azure-identity, azure-monitor-opentelemetry, opentelemetry-api, opentelemetry-sdk
-- lesson-4-agentdeployment/chatkit-server/frontend/package.json (capture: captured) — dependency clues: @openai/chatkit-react, @types/react, @types/react-dom, @vitejs/plugin-react-swc, react, react-dom, typescript, vite
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -91,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 204
-- Forks at capture: 74
-- Last updated: 2026-12-01T20:51:24Z
-- Last pushed: 2026-12-05T12:26:59Z
+- Stars at capture: 209
+- Forks at capture: 77
+- Last updated: 2026-12-13T12:42:43Z
+- Last pushed: 2026-12-12T20:03:01Z
 - Topics: Not supplied
 
 ## Required manual review

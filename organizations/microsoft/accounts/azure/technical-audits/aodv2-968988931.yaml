@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-14T09:29:16+00:00'
-evidence_fingerprint: 19f8acba9f13f157d94d3ba67055eaf870729b32559db282db55a50897b130c4
+generated_at: '2026-12-16T21:44:55+00:00'
+evidence_fingerprint: 40fa8e9f5256f1c9f1c785f3e8f049ae402c9133149e523cde37d243c657fb9d
 repository_metadata:
   company: Microsoft
   account: Azure
@@ -60,7 +60,10 @@ analysis:
     evidence:
     - README.md#🎯 Key Features
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
+    - Makefile
     frameworks_and_libraries: []
     dependencies:
     - PyYAML
@@ -102,7 +105,10 @@ evidence_sources:
   blob_sha: c1f77c933bf41b0e7ee8b3289dfc7ade4749efb0
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 94158
+    Shell: 1388
+    Makefile: 1110
 - type: Git tree
   status: captured
   sha: 06abeef0977626145de9f35dc75b748f3d77306d

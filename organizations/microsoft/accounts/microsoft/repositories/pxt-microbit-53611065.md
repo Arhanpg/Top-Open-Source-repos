@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:39:24+00:00
+- Captured: 2026-12-16T21:25:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,8 +96,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: NOASSERTION
 - Stars at capture: 812
 - Forks at capture: 731
-- Last updated: 2026-12-02T23:07:50Z
-- Last pushed: 2026-11-22T22:38:17Z
+- Last updated: 2026-12-11T17:49:45Z
+- Last pushed: 2026-12-11T18:11:38Z
 - Topics: blockly, code, editor, education, makecode, microbit, pxt, typescript
 
 ## Required manual review

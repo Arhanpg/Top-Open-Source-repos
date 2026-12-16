@@ -6,8 +6,8 @@
 - Repository: [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/ML-For-Beginners/blob/main/README.md)
-- README blob SHA: ad584d7fd8eb7dc9c1b07a2d6bee86b7d1b253b3
-- README bytes captured: 31934
+- README blob SHA: 2acb78d764669452adfb60def9abc0c804770012
+- README bytes captured: 33190
 - README truncated at capture limit: False
 - Repository ID: 343965132
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:22:06+00:00
+- Captured: 2026-12-16T20:50:36+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Follow these steps: 1.
+> Start by forking and
 
 ### README headings
 
@@ -57,7 +57,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Getting started and usage: Getting Started
 
-> Follow these steps: 1.
+> Start by forking and
 
 ## GitHub language statistics
 
@@ -65,19 +65,20 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 310,649,190 |
-| HTML | 69,313,645 |
-| Python | 66,101 |
-| JavaScript | 4,049 |
+| Jupyter Notebook | 309,800,485 |
+| HTML | 69,313,644 |
+| Python | 66,266 |
+| JavaScript | 24,856 |
 | Vue | 3,774 |
-| Dockerfile | 1,371 |
 | CSS | 394 |
+| Dockerfile | 386 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: docsify-to-pdf
+- package.json (capture: captured) — dependency clues: marked, parse5, playwright-core
+- requirements.txt (capture: captured) — dependency clues: flask, gymnasium, imbalanced-learn, ipykernel, jupyterlab, matplotlib, nltk, numpy, opencv-python-headless, pandas, scikit-learn, seaborn, skl2onnx, statsmodels, textblob
 - .devcontainer/Dockerfile (capture: captured)
 - quiz-app/package.json (capture: captured) — dependency clues: @eslint/js, @vitejs/plugin-vue, @vue/compiler-sfc, eslint, eslint-plugin-vue, vite, vue, vue-eslint-parser, vue-i18n, vue-router
 - 3-Web-App/1-Web-App/solution/web-app/requirements.txt (capture: captured) — dependency clues: flask, numpy, pandas, scikit-learn
@@ -91,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 92644
-- Forks at capture: 23025
-- Last updated: 2026-12-06T07:34:02Z
-- Last pushed: 2026-12-02T08:03:58Z
+- Stars at capture: 92780
+- Forks at capture: 23075
+- Last updated: 2026-12-13T14:19:21Z
+- Last pushed: 2026-12-12T20:58:32Z
 - Topics: data-science, education, machine-learning, machine-learning-algorithms, machinelearning, machinelearning-python, microsoft-for-beginners, ml, python, r, scikit-learn, scikit-learn-python
 
 ## Required manual review

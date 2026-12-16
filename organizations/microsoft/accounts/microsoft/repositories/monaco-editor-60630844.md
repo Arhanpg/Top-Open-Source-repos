@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:25:42+00:00
+- Captured: 2026-12-16T20:52:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 47042
-- Forks at capture: 4184
-- Last updated: 2026-12-06T06:57:25Z
-- Last pushed: 2026-12-06T07:59:14Z
+- Stars at capture: 47059
+- Forks at capture: 4187
+- Last updated: 2026-12-13T10:58:49Z
+- Last pushed: 2026-12-11T08:01:12Z
 - Topics: browser, editor, monaco-editor, typescript, vscode
 
 ## Required manual review

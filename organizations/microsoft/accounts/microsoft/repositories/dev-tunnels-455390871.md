@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T07:28:23+00:00
+- Captured: 2026-12-16T19:52:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 806,424 |
+| C# | 826,224 |
 | TypeScript | 488,388 |
 | Go | 233,888 |
 | Java | 232,625 |
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 4
-- Forks at capture: 3
-- Last updated: 2026-11-29T14:47:24Z
-- Last pushed: 2026-12-06T02:07:46Z
+- Stars at capture: 6
+- Forks at capture: 4
+- Last updated: 2026-12-13T02:59:08Z
+- Last pushed: 2026-12-12T21:48:33Z
 - Topics: dev-tunnels, microsoft
 
 ## Required manual review

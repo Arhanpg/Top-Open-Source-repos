@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-08T07:50:07+00:00'
-evidence_fingerprint: 1d0a9593aea664f1efcd6cc521c412d016de5bd459781cc362c891146f0f1fba
+generated_at: '2026-12-16T21:44:39+00:00'
+evidence_fingerprint: e9ab98b609f4703e6c0d6ad0e93ca5eab8ac06575cddf04b8aa6258c66707818
 repository_metadata:
   company: Apple
   account: apple
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-02T23:31:00Z'
+  pushed_at: '2026-12-11T17:03:41Z'
   stars: 156
   readme_url: https://github.com/apple/pkl-vscode/blob/main/README.md
   readme_path: README.md
@@ -28,7 +28,7 @@ repository_metadata:
   - src/ts/consts.ts
   repository_tree:
     status: captured
-    sha: 52d82de5648ed19f5eabcce79551781a3755e871
+    sha: d5e6955b4fb0cce19a2747c92d5303126360c609
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -38,25 +38,19 @@ analysis:
   technology_stack:
     languages:
     - TypeScript
-    - Tree-sitter Query
-    - Pkl
     - Shell
     frameworks_and_libraries: []
     dependencies:
-    - '@apple/tree-sitter-pkl'
     - '@types/node'
     - '@types/vscode'
     - '@vscode/test-electron'
     - '@vscode/vsce'
     - prettier
     - shx
-    - tree-sitter
-    - tree-sitter-cli
     - tslint
     - tsx
     - typescript
     - vscode-languageclient
-    - web-tree-sitter
     build_and_package_tools:
     - npm-compatible manifest
     runtimes: []
@@ -79,17 +73,15 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 9147b46717fe722b4f19343c208be697b76e0132
+  blob_sha: 39b291e17b45d457d08f85ac90aae6c8c34ff065
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 83926
-    Tree-sitter Query: 4106
-    Pkl: 1808
+    TypeScript: 66127
     Shell: 761
 - type: Git tree
   status: captured
-  sha: 52d82de5648ed19f5eabcce79551781a3755e871
+  sha: d5e6955b4fb0cce19a2747c92d5303126360c609
   truncated: false
 - type: source_file
   path: src/ts/clients/logger.ts
@@ -105,5 +97,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: src/ts/consts.ts
-  blob_sha: 5dec1d856473fba083b9b7b349b22d78be46cd7d
+  blob_sha: e2a22fd773cf84a491a4240a8741d12aaa08c561
   retrieved: true

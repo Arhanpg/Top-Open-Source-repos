@@ -6,8 +6,8 @@
 - Repository: [microsoft/playwright-dotnet](https://github.com/microsoft/playwright-dotnet)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/playwright-dotnet/blob/main/README.md)
-- README blob SHA: 3c3392d36cef73d242a3b3c3dd83d23e2977c348
-- README bytes captured: 1894
+- README blob SHA: deb51a8c8074d72f4c39a3fbd70667e84fbee2b8
+- README bytes captured: 1895
 - README truncated at capture limit: False
 - Repository ID: 235572844
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T10:07:11+00:00
+- Captured: 2026-12-16T21:15:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 7,064,240 |
+| C# | 7,070,834 |
 | TypeScript | 164,522 |
 | JavaScript | 82,106 |
 | Shell | 14,566 |
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3037
+- Stars at capture: 3038
 - Forks at capture: 313
-- Last updated: 2026-12-05T23:19:02Z
-- Last pushed: 2026-12-05T18:44:55Z
+- Last updated: 2026-12-13T12:41:59Z
+- Last pushed: 2026-12-11T22:22:31Z
 - Topics: chrome, chromium, csharp, firefox, playwright, webkit
 
 ## Required manual review

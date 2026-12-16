@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:11:11+00:00
+- Generated: 2026-12-16T21:58:39+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Package.swift, Scripts/format.sh, Sources/Algorithms/AdjacentPairs.swift, Sources/Algorithms/Chain.swift
 - Git tree state: captured
-- Evidence fingerprint: 6bb31deb21eabf3a9a870af73cd7534eb7f2447b0e60c723cb82e5db7a520393
+- Evidence fingerprint: ee539a94a83b91a296439f3855390d384f59d1ef47ab661616bdb12793f7a5d0
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T10:04:46+00:00
+- Captured: 2026-12-16T21:13:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3913
-- Forks at capture: 537
-- Last updated: 2026-12-02T14:52:15Z
-- Last pushed: 2026-12-06T04:13:53Z
+- Stars at capture: 3914
+- Forks at capture: 540
+- Last updated: 2026-12-09T00:47:28Z
+- Last pushed: 2026-12-12T15:03:56Z
 - Topics: cookbook, language-model, phi-4, phi-4-mini, phi-4-multimodal, phi3, phi3-testing, phi3-vision, phi4, phi4-mini, phi4-multimodal, slm, small-language-model
 
 ## Required manual review

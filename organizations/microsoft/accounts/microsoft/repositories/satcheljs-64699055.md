@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T04:58:05+00:00
+- Captured: 2026-12-16T21:36:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 399
 - Forks at capture: 31
 - Last updated: 2026-10-26T17:27:54Z
-- Last pushed: 2026-10-26T17:36:26Z
+- Last pushed: 2026-12-12T06:41:46Z
 - Topics: flux, flux-architecture, hacktoberfest, mobx, react
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [Azure/DatatypeChannels.ASB](https://github.com/Azure/DatatypeChannels.ASB)
 - Default branch: master
 - README: [Open upstream README](https://github.com/Azure/DatatypeChannels.ASB/blob/master/README.md)
-- README blob SHA: 6cbdacdf0bbf6792998862fdb67322153c75eab4
-- README bytes captured: 6327
+- README blob SHA: 10af22099565ae3de833ad596e983868025f481f
+- README bytes captured: 6261
 - README truncated at capture limit: False
 - Repository ID: 349558852
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:53:46+00:00
+- Captured: 2026-12-16T19:41:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| F# | 196,984 |
+| F# | 198,478 |
 
 ## Build and dependency manifest paths
 
@@ -72,7 +72,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 11
 - Last updated: 2026-10-28T22:00:42Z
-- Last pushed: 2026-12-05T00:06:13Z
+- Last pushed: 2026-12-07T13:57:52Z
 - Topics: azure-service-bus, fsharp
 
 ## Required manual review

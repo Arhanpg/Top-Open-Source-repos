@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:41:58+00:00
+- Captured: 2026-12-16T21:30:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 99
 - Forks at capture: 12
 - Last updated: 2026-11-05T03:50:48Z
-- Last pushed: 2026-12-05T23:38:06Z
+- Last pushed: 2026-12-10T18:32:22Z
 - Topics: javascript, react-native, react-native-windows, windows, winrt
 
 ## Required manual review

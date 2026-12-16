@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:06:42+00:00
+- Generated: 2026-12-16T21:46:15+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle, alternatecurrencyprice/build.gradle, delivery-slot-management-btp/build.gradle, delivery-slot-management/build.gradle, easy-tutorial-step1/build.gradle, easy-tutorial-step2/build.gradle
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 4e37f59db33aa1aa86cf50f72de8577cba3e163307dfbce7184c3d3410b4b567
+- Evidence fingerprint: fd4ace0c0e307c8287b46479020274328f0f2514812a12eb69a7f7f7175c01be
 
 ## Unverified / unknown
 

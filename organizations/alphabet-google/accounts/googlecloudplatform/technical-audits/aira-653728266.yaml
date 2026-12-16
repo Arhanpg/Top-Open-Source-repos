@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-03T14:38:08+00:00'
-evidence_fingerprint: 69703c49737aebb0f9c74cd32f813800c96de2ff43e8098d76d669e731f33bee
+generated_at: '2026-12-16T21:43:19+00:00'
+evidence_fingerprint: 469aa2cd736e26e4e5f1913e005e12a20038c85aa877334b27a7cea026fc7a13
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -17,7 +17,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-23T01:03:31Z'
+  pushed_at: '2026-12-13T00:55:43Z'
   stars: 24
   readme_url: https://github.com/GoogleCloudPlatform/aira/blob/main/README.md
   readme_path: README.md
@@ -36,7 +36,7 @@ repository_metadata:
   - src/Frontend/src/utils/index.ts
   repository_tree:
     status: captured
-    sha: 3fa015e23097aeda6f0fac39194e44ba28db30b3
+    sha: 184b7418371bb61447f5f89b3e51b39b6d2e4642
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -48,15 +48,15 @@ analysis:
   core_features: []
   technology_stack:
     languages:
-    - TypeScript
     - Python
+    - TypeScript
+    - JavaScript
     - HCL
     - Dockerfile
     - CSS
     - Makefile
     - Mako
     - Shell
-    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - '@formatjs/intl-localematcher'
@@ -112,6 +112,7 @@ analysis:
     - cloud-sql-python-connector
     - clsx
     - cmdk
+    - cryptography
     - date-fns
     - ddtrace
     - embla-carousel-react
@@ -129,6 +130,7 @@ analysis:
     - google-auth
     - google-cloud-aiplatform
     - google-cloud-bigquery
+    - google-cloud-discoveryengine
     - google-cloud-pubsub
     - google-cloud-secret-manager
     - google-cloud-speech
@@ -177,8 +179,6 @@ analysis:
     - sharp
     - slate
     - slate-history
-    - slate-hyperscript
-    - slate-react
     build_and_package_tools:
     - Docker build configuration
     - npm-compatible manifest
@@ -203,11 +203,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: src/Agent/pyproject.toml
-  blob_sha: 792030b21949c80337c3d84a5edfa9291e2d2d0d
+  blob_sha: 76dc2eb97689485fd84ccb425115808cd582821d
   retrieved: true
 - type: manifest
   path: src/Backend/Dockerfile
-  blob_sha: c98f59463af042ac19bc4f3ed2dad6a1cf56fb99
+  blob_sha: 63bb86a7b034a6547b3d61ed1dca9bf0a596ca03
   retrieved: true
 - type: manifest
   path: src/Backend/Makefile
@@ -215,30 +215,30 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: src/Backend/pyproject.toml
-  blob_sha: e4a59127c2b2188eefe1430113fd154770f87d9d
+  blob_sha: 8b0d714c902e4c3ae99d4d7507cf58363a7d3cf4
   retrieved: true
 - type: manifest
   path: src/Frontend/Dockerfile
-  blob_sha: 52b3f0b3a7963d8a00762d8529794b0088bbcd3f
+  blob_sha: 3815480befa3eb96cdcd977524e485b5a9a51418
   retrieved: true
 - type: manifest
   path: src/Frontend/package.json
-  blob_sha: cecef198ea794f14ed83b22c36d4f1eec9e52623
+  blob_sha: 2a13bd5e01047e324d170034abed381e58a682f2
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 1133471
-    Python: 1126582
-    HCL: 35032
-    Dockerfile: 3831
-    CSS: 1914
+    Python: 2054455
+    TypeScript: 1479068
+    JavaScript: 60286
+    HCL: 35996
+    Dockerfile: 3686
+    CSS: 2194
     Makefile: 1137
     Mako: 1068
     Shell: 1042
-    JavaScript: 740
 - type: Git tree
   status: captured
-  sha: 3fa015e23097aeda6f0fac39194e44ba28db30b3
+  sha: 184b7418371bb61447f5f89b3e51b39b6d2e4642
   truncated: false
 - type: source_file
   path: src/Backend/main.py
@@ -246,7 +246,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: src/Frontend/src/components/index.ts
-  blob_sha: 46d167f730f0ea046ca0f2b354d145561bd7a785
+  blob_sha: 2a62d9d5671cf06216f5181781c3c3342cc30bc1
   retrieved: true
 - type: source_file
   path: src/Frontend/src/constants/index.ts

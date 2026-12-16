@@ -6,8 +6,8 @@
 - Repository: [Azure/contentflow](https://github.com/Azure/contentflow)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/contentflow/blob/main/README.md)
-- README blob SHA: 37cc95647436c235a56d48db5010049e4ed19cdc
-- README bytes captured: 14949
+- README blob SHA: a72b1ec3307e6e580ac9051f04d65346dab287b1
+- README bytes captured: 6332
 - README truncated at capture limit: False
 - Repository ID: 1106971963
 - Evidence state: evidence captured; manual review pending
@@ -23,44 +23,23 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T22:11:19+00:00
+- Captured: 2026-12-16T19:36:51+00:00
 
 ### Short excerpt (up to 300 words)
 
-> ContentFlow ContentFlow brings together the Azure subscription with necessary ✅ **Zero-Trust Architecture** -
+> ContentFlow **37 catalogued executors** — Prerequisites: an Azure subscription
 
 ### README headings
 
-- 📋 What is ContentFlow?
-- ✨ Key Features
-- 🎯 Powerful Content Processing
-- 🔗 Advanced Workflow Capabilities
-- 🧠 AI Integration
-- 🔐 Enterprise Ready
-- 🎬 Quick Start
-- Prerequisites
-- Deploy to Azure
-- One-command deployment
-- This will:
-- 1. Provision Azure infrastructure (Container Apps, Storage, Cosmos DB, etc.)
-- 2. Build and push container images
-- 3. Deploy services
-- 4. Configure post-deployment settings
-- 5. Output service URLs
-- Local Development
-- API service
-- Worker service
-- Web UI
-- 📚 Real-World Use Cases
-- 📄 Document Intelligence & Archival
-- 🧠 RAG (Retrieval-Augmented Generation) Pipeline
-- 📊 Financial Document Analysis
-- 🛒 E-Commerce Content Catalog
-- 🏥 Healthcare Records Processing
-- 📰 News & Content Aggregation
-- 🧭 Architecture Overview
-- 🏗️ Solution Components
-- Component Details
+- What is ContentFlow?
+- Key features
+- Quick start
+- Private networking (private endpoints, internal Container Apps, created or existing hub):
+- azd env set DEPLOYMENT_MODE private
+- Documentation
+- Repository structure
+- Contributing
+- License
 
 ## README section evidence excerpts
 
@@ -70,17 +49,13 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > ContentFlow
 
-### Architecture and design: 🧭 Architecture Overview
+### Features and capabilities: Key features
 
-> ContentFlow brings together the
+> **37 catalogued executors** —
 
-### Technology and requirements: Prerequisites
+### Getting started and usage: Quick start
 
-> Azure subscription with necessary
-
-### Limitations and security: 🔐 Security & Compliance
-
-> ✅ **Zero-Trust Architecture** -
+> Prerequisites: an Azure subscription
 
 ## GitHub language statistics
 
@@ -88,25 +63,26 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,776,784 |
-| TypeScript | 710,522 |
-| Bicep | 61,481 |
-| Shell | 32,024 |
-| CSS | 4,169 |
-| Dockerfile | 3,567 |
-| HTML | 1,147 |
-| JavaScript | 869 |
+| Python | 2,212,775 |
+| TypeScript | 775,756 |
+| Bicep | 109,521 |
+| HCL | 105,523 |
+| CSS | 8,053 |
+| Shell | 5,132 |
+| Dockerfile | 4,995 |
+| JavaScript | 1,574 |
+| HTML | 887 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - contentflow-api/Dockerfile (capture: captured)
-- contentflow-api/requirements.txt (capture: captured) — dependency clues: aiohttp, azure-appconfiguration-provider, azure-cosmos, azure-identity, azure-storage-blob, azure-storage-queue, fastapi, httpx, pydantic, pydantic-settings, python-dotenv, python-multipart, pyyaml, uvicorn
-- contentflow-lib/pyproject.toml (capture: captured) — dependency clues: agent-framework, aiohttp, azure-ai-documentintelligence, azure-appconfiguration-provider, azure-core, azure-identity, azure-monitor-opentelemetry, azure-storage-blob, black, colorama, colorlog, mypy, openpyxl, playwright, pydantic, pymupdf, pytest, pytest-asyncio, python-docx, python-dotenv
-- contentflow-lib/requirements.txt (capture: captured) — dependency clues: agent-framework, aiohttp, azure-ai-documentintelligence, azure-appconfiguration-provider, azure-core, azure-identity, azure-monitor-opentelemetry, azure-storage-blob, colorama, colorlog, openpyxl, playwright, pydantic, pymupdf, python-docx, python-dotenv, python-pptx, pyyaml
+- contentflow-api/requirements.txt (capture: captured) — dependency clues: PyJWT, aiohttp, azure-appconfiguration-provider, azure-cosmos, azure-identity, azure-storage-blob, azure-storage-queue, fastapi, httpx, pydantic, pydantic-settings, python-dotenv, python-multipart, pyyaml, uvicorn
+- contentflow-lib/pyproject.toml (capture: captured) — dependency clues: agent-framework, aiohttp, azure-ai-documentintelligence, azure-appconfiguration-provider, azure-core, azure-identity, azure-keyvault-secrets, azure-monitor-opentelemetry, azure-storage-blob, black, colorama, colorlog, mypy, openpyxl, playwright, pydantic, pymupdf, pytest, pytest-asyncio, python-docx
+- contentflow-lib/requirements.txt (capture: captured) — dependency clues: agent-framework, aiohttp, azure-ai-documentintelligence, azure-appconfiguration-provider, azure-core, azure-identity, azure-keyvault-secrets, azure-monitor-opentelemetry, azure-storage-blob, colorama, colorlog, openpyxl, playwright, pydantic, pymupdf, python-docx, python-dotenv, python-pptx, pyyaml
 - contentflow-web/Dockerfile (capture: captured)
-- contentflow-web/package.json (capture: captured) — dependency clues: @eslint/js, @hookform/resolvers, @monaco-editor/react, @radix-ui/react-accordion, @radix-ui/react-alert-dialog, @radix-ui/react-aspect-ratio, @radix-ui/react-avatar, @radix-ui/react-checkbox, @radix-ui/react-collapsible, @radix-ui/react-context-menu, @radix-ui/react-dialog, @radix-ui/react-dropdown-menu, @radix-ui/react-hover-card, @radix-ui/react-label, @radix-ui/react-menubar, @radix-ui/react-navigation-menu, @radix-ui/react-popover, @radix-ui/react-progress, @radix-ui/react-radio-group, @radix-ui/react-scroll-area
+- contentflow-web/package.json (capture: captured) — dependency clues: @azure/msal-browser, @azure/msal-react, @eslint/js, @fontsource-variable/inter, @fontsource-variable/space-grotesk, @hookform/resolvers, @monaco-editor/react, @radix-ui/react-accordion, @radix-ui/react-alert-dialog, @radix-ui/react-aspect-ratio, @radix-ui/react-avatar, @radix-ui/react-checkbox, @radix-ui/react-collapsible, @radix-ui/react-context-menu, @radix-ui/react-dialog, @radix-ui/react-dropdown-menu, @radix-ui/react-hover-card, @radix-ui/react-label, @radix-ui/react-menubar, @radix-ui/react-navigation-menu
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -118,9 +94,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 23
-- Forks at capture: 16
+- Forks at capture: 17
 - Last updated: 2026-11-17T14:48:27Z
-- Last pushed: 2026-11-24T13:41:28Z
+- Last pushed: 2026-12-12T11:10:24Z
 - Topics: Not supplied
 
 ## Required manual review

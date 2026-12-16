@@ -6,8 +6,8 @@
 - Repository: [microsoft/BotFramework-WebChat](https://github.com/microsoft/BotFramework-WebChat)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/BotFramework-WebChat/blob/main/README.md)
-- README blob SHA: f3e6dd18757060edb92b2357d5387a4e251981dc
-- README bytes captured: 21159
+- README blob SHA: 528a3ee7dbc18a86f595db11edfd546bfe64b22a
+- README bytes captured: 19636
 - README truncated at capture limit: False
 - Repository ID: 62843932
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:37:26+00:00
+- Captured: 2026-12-16T19:16:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,35 +32,32 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - ![Bot Framework Web Chat](https://raw.githubusercontent.com/microsoft/BotFramework-WebChat/main/media/BotFrameworkWebChat_header.png)
-- [Click here to find out what is new in Web Chat](https://github.com/microsoft/BotFramework-WebChat/blob/main/CHANGELOG.md)
 - Bot Framework Web Chat
-- Version notes
-- 4.19.0 notable changes
-- 4.18.0 notable changes
-- 4.17.0 notable changes
-- Support livestreaming response
-- Debut of ES Modules
-- Improvement to file upload experience
-- Theme pack support
-- Experimental Fluent UI theme pack
-- Support HTML-in-Markdown
-- 4.16.1 notable changes
-- 4.16.0 notable changes
-- 4.12.1 patch: New style property `adaptiveCardsParserMaxVersion`
-- Visual focus changes to transcript in Web Chat 4.12.0
-- API refactor into new package in Web Chat 4.11.0
-- Direct Line Speech support in Web Chat 4.7.0
-- Upgrading to 4.6.0
-- Speech changes in Web Chat 4.5.0
-- Migrating from Web Chat v3 to v4
+- Why Web Chat
 - How to use
 - Connect a client app to bot
 - Integrate with JavaScript
 - Integrate with React
 - Experimental support for Redux DevTools
 - Customizing the Web Chat UI
+- Style options
+- Fluent UI theme
+- Middleware and hooks
 - Supported Activity Types on the Web Chat Client
 - Samples list
+- Further reading
+- Documentation
+- Version notes
+- Browser compatibility
+- Speech
+- Integrate with Direct Line Speech
+- Integrate with Cognitive Services Speech Services
+- Browser-provided engine or other engines
+- Technical Support Guide
+- How to test with Web Chat's latest bits
+- Contributing
+- Reporting Security Issues
+- License
 
 ## README section evidence excerpts
 
@@ -76,7 +73,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HTML | 4,013,743 |
+| HTML | 4,013,906 |
 | TypeScript | 2,987,029 |
 | JavaScript | 864,670 |
 | CSS | 231,320 |
@@ -105,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1785
-- Forks at capture: 1599
-- Last updated: 2026-11-28T23:35:02Z
-- Last pushed: 2026-12-04T23:06:20Z
+- Stars at capture: 1786
+- Forks at capture: 1601
+- Last updated: 2026-12-11T22:01:00Z
+- Last pushed: 2026-12-12T09:08:12Z
 - Topics: adaptive-cards, azure-bot-services, bot, bot-framework, chat, chatbot, conversational-ai, conversational-ui
 
 ## Required manual review

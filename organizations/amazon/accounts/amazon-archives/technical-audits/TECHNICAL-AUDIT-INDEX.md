@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-16T08:15:08+00:00
+Updated: 2026-12-16T22:09:48+00:00
 
 ## Status counts
 
-- evidence_only: 222
+- evidence_only: 230
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -229,6 +229,14 @@ Updated: 2026-12-16T08:15:08+00:00
 | pocket-etl-125470537 | evidence_only | [pocket-etl-125470537.md](pocket-etl-125470537.md) | [pocket-etl-125470537.yaml](pocket-etl-125470537.yaml) |
 | private-emi-testrepo-staging-631022057 | evidence_only | [private-emi-testrepo-staging-631022057.md](private-emi-testrepo-staging-631022057.md) | [private-emi-testrepo-staging-631022057.yaml](private-emi-testrepo-staging-631022057.yaml) |
 | railsconf2013-tech-demo-9795443 | evidence_only | [railsconf2013-tech-demo-9795443.md](railsconf2013-tech-demo-9795443.md) | [railsconf2013-tech-demo-9795443.yaml](railsconf2013-tech-demo-9795443.yaml) |
+| rawphoto-ios-17701346 | evidence_only | [rawphoto-ios-17701346.md](rawphoto-ios-17701346.md) | [rawphoto-ios-17701346.yaml](rawphoto-ios-17701346.yaml) |
+| realworld-serverless-application-211971342 | evidence_only | [realworld-serverless-application-211971342.md](realworld-serverless-application-211971342.md) | [realworld-serverless-application-211971342.yaml](realworld-serverless-application-211971342.yaml) |
+| reinvent-2019-dop336-224287249 | evidence_only | [reinvent-2019-dop336-224287249.md](reinvent-2019-dop336-224287249.md) | [reinvent-2019-dop336-224287249.yaml](reinvent-2019-dop336-224287249.yaml) |
+| reinvent2015-practicaldynamodb-45854377 | evidence_only | [reinvent2015-practicaldynamodb-45854377.md](reinvent2015-practicaldynamodb-45854377.md) | [reinvent2015-practicaldynamodb-45854377.yaml](reinvent2015-practicaldynamodb-45854377.yaml) |
+| reinvent2017-dev207-code-110028358 | evidence_only | [reinvent2017-dev207-code-110028358.md](reinvent2017-dev207-code-110028358.md) | [reinvent2017-dev207-code-110028358.yaml](reinvent2017-dev207-code-110028358.yaml) |
+| reinvent2019-arc321-builders-workshop-218152593 | evidence_only | [reinvent2019-arc321-builders-workshop-218152593.md](reinvent2019-arc321-builders-workshop-218152593.md) | [reinvent2019-arc321-builders-workshop-218152593.yaml](reinvent2019-arc321-builders-workshop-218152593.yaml) |
+| rigor-9038204 | evidence_only | [rigor-9038204.md](rigor-9038204.md) | [rigor-9038204.yaml](rigor-9038204.yaml) |
+| rigor-webapp-17762832 | evidence_only | [rigor-webapp-17762832.md](rigor-webapp-17762832.md) | [rigor-webapp-17762832.yaml](rigor-webapp-17762832.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |
 | template-apache-2-0-207914588 | evidence_only | [template-apache-2-0-207914588.md](template-apache-2-0-207914588.md) | [template-apache-2-0-207914588.yaml](template-apache-2-0-207914588.yaml) |
 | template-apache-2-0-lambda-mit-0-224014226 | evidence_only | [template-apache-2-0-lambda-mit-0-224014226.md](template-apache-2-0-lambda-mit-0-224014226.md) | [template-apache-2-0-lambda-mit-0-224014226.yaml](template-apache-2-0-lambda-mit-0-224014226.yaml) |

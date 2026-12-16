@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:35:35+00:00
+- Captured: 2026-12-16T21:29:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,18 +73,18 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 5,967,812 |
+| C++ | 5,969,390 |
 | Kotlin | 3,598,377 |
-| JavaScript | 3,468,229 |
-| Objective-C++ | 2,379,368 |
-| Objective-C | 1,511,682 |
+| JavaScript | 3,468,024 |
+| Objective-C++ | 2,396,960 |
+| Objective-C | 1,519,590 |
 | Java | 860,533 |
-| Ruby | 496,822 |
-| TypeScript | 168,875 |
+| Ruby | 499,536 |
+| TypeScript | 170,599 |
 | CMake | 156,679 |
 | Shell | 60,296 |
-| C | 54,519 |
-| Swift | 47,598 |
+| C | 57,464 |
+| Swift | 48,004 |
 | Assembly | 14,920 |
 | CSS | 5,294 |
 | HTML | 1,473 |
@@ -110,10 +110,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: True
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 4404
-- Forks at capture: 179
-- Last updated: 2026-11-28T14:39:48Z
-- Last pushed: 2026-12-05T19:07:33Z
+- Stars at capture: 4403
+- Forks at capture: 180
+- Last updated: 2026-12-10T11:55:32Z
+- Last pushed: 2026-12-12T05:52:08Z
 - Topics: Not supplied
 
 ## Required manual review

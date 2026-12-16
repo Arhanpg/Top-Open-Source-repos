@@ -6,8 +6,8 @@
 - Repository: [Azure/FederalAVD](https://github.com/Azure/FederalAVD)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/FederalAVD/blob/main/README.md)
-- README blob SHA: c990aa1e761a78583f3556602635769749597bbc
-- README bytes captured: 21606
+- README blob SHA: d42b7b17be4ae5e83f7b2914eba1e43eb7cb11b2
+- README bytes captured: 22924
 - README truncated at capture limit: False
 - Repository ID: 935422769
 - Evidence state: evidence captured; manual review pending
@@ -23,26 +23,27 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:07:33+00:00
+- Captured: 2026-12-16T19:45:37+00:00
 
 ### Short excerpt (up to 300 words)
 
-> ﻿# 🖥️ Federal Azure Ready to deploy? The This solution provides controls
+> ﻿# Federal Azure Virtual Ready to deploy? The This solution provides controls
 
 ### README headings
 
-- 📋 Overview
+- Overview
+- Deployment sequence
 - What You Can Deploy
 - Cloud and Deployment-Method Boundaries
-- 🚀 Quick Start
-- 🏗️ Capability Summary
+- Quick Start
+- Capability Summary
 - Host Pools and Session Hosts
 - Images and Application Delivery
 - Identity, Profiles, and Data Protection
 - Monitoring, Governance, and Operations
-- 🔧 Add-Ons
+- Add-Ons
 - Operational Scripts
-- 🔒 Zero Trust Security
+- Zero Trust Security
 - Security Controls
 - 🌍 Identity Solutions
 - 📚 Documentation
@@ -60,13 +61,13 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Project overview: Introduction
 
-> ﻿# 🖥️ Federal Azure
+> ﻿# Federal Azure Virtual
 
-### Getting started and usage: 🚀 Quick Start
+### Getting started and usage: Quick Start
 
 > Ready to deploy? The
 
-### Limitations and security: 🔒 Zero Trust Security
+### Limitations and security: Zero Trust Security
 
 > This solution provides controls
 
@@ -76,8 +77,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PowerShell | 4,747,389 |
-| Bicep | 1,487,107 |
+| PowerShell | 5,117,046 |
+| Bicep | 1,492,534 |
 | HCL | 34,530 |
 
 ## Build and dependency manifest paths
@@ -98,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 21
 - Forks at capture: 19
 - Last updated: 2026-11-27T11:47:46Z
-- Last pushed: 2026-12-04T13:11:25Z
+- Last pushed: 2026-12-11T13:59:53Z
 - Topics: Not supplied
 
 ## Required manual review

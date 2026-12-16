@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T08:15:11+00:00
+- Captured: 2026-12-16T20:21:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 8
+- Stars at capture: 10
 - Forks at capture: 8
-- Last updated: 2026-12-02T18:05:10Z
-- Last pushed: 2026-12-05T14:43:15Z
+- Last updated: 2026-12-10T12:06:57Z
+- Last pushed: 2026-12-10T08:39:24Z
 - Topics: agent-memory, agentic-ai, ai-tour, ai-tour-2027, apache-age, azure-horizondb, azure-openai, full-text-search, graph-database, hands-on-lab, mem0, microsoft, microsoft-agent-framework, postgresql, python, vector-search
 
 ## Required manual review

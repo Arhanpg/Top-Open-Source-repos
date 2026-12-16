@@ -1,24 +1,24 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-08T07:55:28+00:00'
-evidence_fingerprint: 15b44fab1bc5db4c3ef8a61cb8cc2f55a92e9f2883f4921b78c9267fa4ae8014
+generated_at: '2026-12-16T21:49:04+00:00'
+evidence_fingerprint: b6df4f459567b42b1b77f4cdd3c53172b6ccb8d3770409951160eb684134d96d
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
   full_name: NVIDIA/Megatron-LM
   repository_id: 176982014
   url: https://github.com/NVIDIA/Megatron-LM
-  description: Ongoing research training transformer models at scale
+  description: Framework for distributed pre-training and post-training of generative AI models.
   default_branch: main
   license_spdx: NOASSERTION
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-06T07:14:30Z'
-  stars: 18629
+  pushed_at: '2026-12-13T13:53:42Z'
+  stars: 18736
   readme_url: https://github.com/NVIDIA/Megatron-LM/blob/main/README.md
   readme_path: README.md
-  readme_sha: d21d0971cb5163bf692a3f5e87f9b30d747c1ecc
+  readme_sha: 20678c8d9619e4d8294d94feb307d64a2047553e
   manifest_paths:
   - pyproject.toml
   - setup.py
@@ -33,12 +33,12 @@ repository_metadata:
   - megatron/core/__init__.py
   repository_tree:
     status: captured
-    sha: 81685563ee23c87bf1d50b8addc2091b05a5501d
+    sha: 540426b925e63e41c5e19f3560705971e7c87389
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
   purpose: Megatron-LM and Megatron Core =============================
-  why_used: Ongoing research training transformer models at scale
+  why_used: Framework for distributed pre-training and post-training of generative AI models.
   core_features: []
   technology_stack:
     languages:
@@ -101,11 +101,11 @@ evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/Megatron-LM/blob/main/README.md
   path: README.md
-  blob_sha: d21d0971cb5163bf692a3f5e87f9b30d747c1ecc
+  blob_sha: 20678c8d9619e4d8294d94feb307d64a2047553e
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: 623810124aafeda711ca9943bbcb9b0b5c4903db
+  blob_sha: 9447bc69e6ebaa93114ca17f871ef35570a8c5be
   retrieved: true
 - type: manifest
   path: setup.py
@@ -129,8 +129,8 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 40665706
-    Shell: 143423
+    Python: 42810435
+    Shell: 154772
     Standard ML: 41341
     C++: 35692
     Cuda: 4420
@@ -139,7 +139,7 @@ evidence_sources:
     Makefile: 313
 - type: Git tree
   status: captured
-  sha: 81685563ee23c87bf1d50b8addc2091b05a5501d
+  sha: 540426b925e63e41c5e19f3560705971e7c87389
   truncated: false
 - type: source_file
   path: megatron/core/tuning/__main__.py

@@ -6,8 +6,8 @@
 - Repository: [microsoft/mssql-python](https://github.com/microsoft/mssql-python)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/mssql-python/blob/main/README.md)
-- README blob SHA: d93cd236159aea52c5d10bb9059b2b1408227b03
-- README bytes captured: 67307
+- README blob SHA: b58fed0d6e0f0fca949b6183b70537cc9b325853
+- README bytes captured: 81929
 - README truncated at capture limit: False
 - Repository ID: 921684538
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:31:42+00:00
+- Captured: 2026-12-16T20:56:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -43,12 +43,15 @@ This is repository-owner metadata, not an independently verified technical summa
 - Windows x64, macOS, and Linux
 - Windows ARM64
 - Key Features
+- Registered application identity
 - Supported Platforms
 - Support for Microsoft Entra ID Authentication
 - Asynchronous Entra ID authentication (preview)
 - Connection Pooling
 - DBAPI v2.0 Compliance
+- Temporary tables and multi-statement batches
 - Error classification with SQLSTATE and native error numbers
+- Azure SQL transient retries
 - Enhanced Pythonic Features
 - Text encoding
 - Cursor size and native buffer limits
@@ -56,11 +59,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - JSON procedure output parameters
 - dbo.UpdateDocument: @result JSON OUTPUT, @document JSON OUTPUT
 - Existing internal async cursor, compatible core, and JSON-capable server:
-- Native vector values
-- dbo.EchoEmbedding: @input VECTOR(3), @output VECTOR(3) OUTPUT,
-- @inout VECTOR(3) OUTPUT
-- dbo.Embeddings already exists: (id INT, embedding VECTOR(3, FLOAT16)).
-- Use a separate source connection and an existing destination table.
+- Async JSON objects and public TVPs (source-runtime preview)
+- An application-owned dbo.Documents table type with (id INT, doc JSON).
 
 ## README section evidence excerpts
 
@@ -84,10 +84,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,239,937 |
-| C++ | 881,592 |
+| Python | 5,598,559 |
+| C++ | 940,535 |
 | Shell | 39,460 |
-| CMake | 20,460 |
+| CMake | 21,215 |
 | Batchfile | 14,697 |
 | PowerShell | 5,717 |
 | Dockerfile | 1,727 |
@@ -111,10 +111,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 485
-- Forks at capture: 67
-- Last updated: 2026-12-05T23:51:42Z
-- Last pushed: 2026-12-04T08:09:22Z
+- Stars at capture: 486
+- Forks at capture: 68
+- Last updated: 2026-12-12T05:34:54Z
+- Last pushed: 2026-12-13T06:51:44Z
 - Topics: microsoft, microsoft-sql-server, python, sql-server
 
 ## Required manual review

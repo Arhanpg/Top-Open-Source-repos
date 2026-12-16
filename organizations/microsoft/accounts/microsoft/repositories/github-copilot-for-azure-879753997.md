@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T08:22:16+00:00
+- Captured: 2026-12-16T20:24:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,9 +59,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,835,170 |
-| JavaScript | 1,442,267 |
-| Python | 613,831 |
+| TypeScript | 1,855,934 |
+| JavaScript | 1,444,069 |
+| Python | 615,283 |
 | PowerShell | 427,127 |
 | Shell | 259,421 |
 | C# | 108,697 |
@@ -82,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - package.json (capture: captured) — dependency clues: @types/fancy-log, @types/gulp, @types/node, @types/vinyl, fancy-log, gulp, nerdbank-gitversioning, ts-node, typescript
 - dashboard/package.json (capture: captured) — dependency clues: @types/react, @types/react-dom, @vitejs/plugin-react, react, react-dom, react-markdown, recharts, remark-gfm, typescript, vite, vitest
 - scripts/package.json (capture: captured) — dependency clues: @eslint/js, @types/micromatch, @types/node, @vitest/coverage-v8, eslint, fast-xml-parser, gray-matter, micromatch, tsx, typescript, typescript-eslint, vitest
-- tests/package.json (capture: captured) — dependency clues: @azure/data-tables, @azure/identity, @azure/storage-blob, @eslint/js, @github/copilot-sdk, @microsoft/vally-cli, @types/node, @vitest/coverage-v8, @vitest/eslint-plugin, cross-env, eslint, eslint-import-resolver-typescript, eslint-plugin-import-x, gray-matter, html-entities, simple-git, ts-node, tsx, typescript, typescript-eslint
+- tests/package.json (capture: captured) — dependency clues: @azure/data-tables, @azure/identity, @azure/storage-blob, @eslint/js, @github/copilot-sdk, @microsoft/vally-cli, @microsoft/vally-exporter-harbor, @types/node, @vitest/coverage-v8, @vitest/eslint-plugin, cross-env, eslint, eslint-import-resolver-typescript, eslint-plugin-import-x, gray-matter, html-entities, simple-git, ts-node, tsx, typescript
 - dashboard/api/package.json (capture: captured) — dependency clues: @azure/data-tables, @azure/functions, @azure/identity, @azure/storage-blob, @types/node, typescript
 - dashboard/sync/package.json (capture: captured) — dependency clues: @azure/data-tables, @azure/functions, @azure/identity, @azure/storage-blob, @types/node, typescript
 
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 270
-- Forks at capture: 240
-- Last updated: 2026-12-04T00:08:46Z
-- Last pushed: 2026-12-05T05:48:33Z
+- Stars at capture: 280
+- Forks at capture: 247
+- Last updated: 2026-12-13T13:04:10Z
+- Last pushed: 2026-12-10T05:48:38Z
 - Topics: agent-skills
 
 ## Required manual review

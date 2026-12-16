@@ -1,0 +1,162 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T21:44:00+00:00'
+evidence_fingerprint: 60b599dc7dadc5f2bf339c709359b64c1d549410e30fe08305069137fbcdd3fb
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-transfer-family
+  repository_id: 909247130
+  url: https://github.com/aws-ia/terraform-aws-transfer-family
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T00:11:03Z'
+  stars: 32
+  readme_url: https://github.com/aws-ia/terraform-aws-transfer-family/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1224941f61bf57b0470f234ad1cebbe34424ddfd
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  - examples/sftp-automated-workflows-agentcore/agent-source-code/classification_agent/requirements.txt
+  - examples/sftp-automated-workflows-agentcore/agent-source-code/damage_assessment_agent/requirements.txt
+  - examples/sftp-automated-workflows-agentcore/agent-source-code/document_extraction_agent/requirements.txt
+  source_files_inspected:
+  - .config/functional_tests/post-entrypoint-helpers.sh
+  - .config/functional_tests/pre-entrypoint-helpers.sh
+  - .config/static_tests/post-entrypoint-helpers.sh
+  - .config/static_tests/pre-entrypoint-helpers.sh
+  repository_tree:
+    status: captured
+    sha: 9c3b6e3a99445559e4cc703a2eb99464d4d92600
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains Terraform code which creates resources required to run a Transfer Family Server
+    within AWS.
+  why_used: This repository contains Terraform code which creates resources required to run a Transfer Family Server
+    within AWS.
+  core_features:
+  - name: Optional CloudWatch logging
+    description: Optional CloudWatch logging
+    evidence:
+    - README.md#Logging Features
+  - name: 'Configurable log retention period (default: 30 days)'
+    description: 'Configurable log retention period (default: 30 days)'
+    evidence:
+    - README.md#Logging Features
+  - name: Automated IAM role and policy configuration for logging
+    description: Automated IAM role and policy configuration for logging
+    evidence:
+    - README.md#Logging Features
+  - name: AWS managed logging policy attachment
+    description: AWS managed logging policy attachment
+    evidence:
+    - README.md#Logging Features
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-opentelemetry-distro
+    - bedrock-agentcore
+    - boto3
+    - httpx
+    - mcp
+    - pypdf
+    - strands-agents
+    - strands-agents-tools
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .config/functional_tests/post-entrypoint-helpers.sh,
+    .config/functional_tests/pre-entrypoint-helpers.sh, .config/static_tests/post-entrypoint-helpers.sh, .config/static_tests/pre-entrypoint-helpers.sh'
+  setup_and_usage:
+  - 'Quick Start: module "transfer_sftp" {'
+  - 'Quick Start: source = "aws-ia/transfer-family/aws//modules/transfer-server"'
+  - 'Quick Start: identity_provider = "SERVICE_MANAGED"'
+  - 'Quick Start: Project = "File Transfer"'
+  - 'Installation: To use these modules in your Terraform configuration:'
+  - 'Installation: - Reference the modules in your Terraform code:'
+  - 'Installation: module "transfer_server" {'
+  - 'Installation: source = "aws-ia/transfer-family/aws//modules/transfer-server"'
+  limitations:
+  - 'Security Policy Support: Supports multiple AWS Transfer security policies including:'
+  - 'Security Policy Support: - Standard policies (2018-11 through 2024-01)'
+  - 'Security Policy Support: - FIPS-compliant policies'
+  - 'Security Policy Support: - PQ-SSH Experimental policies'
+  - 'Security Policy Support: - Restricted security policies'
+  - 'Security - SSH host keys for validation: trusted_host_keys = ['
+  - 'Security - SSH host keys for validation: "ssh-rsa AAAAB3NzaC1yc2EAAAA..."'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-transfer-family/blob/main/README.md
+  path: README.md
+  blob_sha: 1224941f61bf57b0470f234ad1cebbe34424ddfd
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: 64982065d4c9e3f5aa0674972b6db803541e9e00
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 65b750142539770f9ed874376849368441677f7e
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: 90a3aaf2e0406ecbf59a686e71f955d7385fd3f0
+  retrieved: true
+- type: manifest
+  path: examples/sftp-automated-workflows-agentcore/agent-source-code/classification_agent/requirements.txt
+  blob_sha: 4f5bc6c951613904c5b6b24be6f1eafa068537d9
+  retrieved: true
+- type: manifest
+  path: examples/sftp-automated-workflows-agentcore/agent-source-code/damage_assessment_agent/requirements.txt
+  blob_sha: 4f5bc6c951613904c5b6b24be6f1eafa068537d9
+  retrieved: true
+- type: manifest
+  path: examples/sftp-automated-workflows-agentcore/agent-source-code/document_extraction_agent/requirements.txt
+  blob_sha: bd018c68c465147def6be4f4d95e5cce9918951d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 141058
+    Shell: 10022
+    Python: 4043
+    Dockerfile: 1976
+- type: Git tree
+  status: captured
+  sha: 9c3b6e3a99445559e4cc703a2eb99464d4d92600
+  truncated: false
+- type: source_file
+  path: .config/functional_tests/post-entrypoint-helpers.sh
+  blob_sha: 9ed42cda12113736d813154c03be510d418806cf
+  retrieved: true
+- type: source_file
+  path: .config/functional_tests/pre-entrypoint-helpers.sh
+  blob_sha: a1bc78c43e9e5cd6193bb42ca938e6ceba6eae40
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/post-entrypoint-helpers.sh
+  blob_sha: 25fbae1aa44f0e84ef79b958b3e5a8f9dd55800b
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/pre-entrypoint-helpers.sh
+  blob_sha: d24d7a6d08f7a444e1488c8e26a60f6356a7d3cc
+  retrieved: true

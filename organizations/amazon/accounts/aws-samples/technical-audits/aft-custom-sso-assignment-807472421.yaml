@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T21:54:39+00:00'
+evidence_fingerprint: 7fe4d89ffaccf151ec57bd810e990abc9655979dd5947a8789f7efbbb2e46c7e
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/aft-custom-sso-assignment
+  repository_id: 807472421
+  url: https://github.com/aws-samples/aft-custom-sso-assignment
+  description: This solution will introduce a solution that seamlessly integrates AWS Control Tower Account Factory
+    Terraform (AFT) with 3rd Party Single Sign-On (SSO) products, enhancing large-scale account onboarding process
+    with choice of SSO while creating AWS Accounts
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-14T09:39:34Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/aft-custom-sso-assignment/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a8efeb39add5a3f61d734430830248235f89d14f
+  manifest_paths:
+  - aft-account-provisioning-customizations/terraform/lambda/aft_add_alternate_sso/requirements.txt
+  source_files_inspected:
+  - aft-account-provisioning-customizations/templates/scripts/tf_ssp_validation.sh
+  - aft-account-provisioning-customizations/terraform/lambda/aft_add_alternate_sso/aft-add-alternate-sso.py
+  repository_tree:
+    status: captured
+    sha: 174efd4ea3dfefaa97e93ccfe45057892ace0c81
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This solution will introduce a solution that seamlessly integrates AWS Control Tower Account Factory
+    Terraform (AFT) with Single Sign-On (SSO), enhancing large-scale account onboarding process. This innovative
+    approach utilizes custom Lambda code to automate SSO permission set assignments, streamlining the process without
+    requiring manual intervention from the Platform Engineering team. Spee in operation, security, and consistency
+    are just a few advantages of this solution.
+  why_used: This solution will introduce a solution that seamlessly integrates AWS Control Tower Account Factory
+    Terraform (AFT) with 3rd Party Single Sign-On (SSO) products, enhancing large-scale account onboarding process
+    with choice of SSO while creating AWS Accounts
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    - Shell
+    - Jinja
+    - Smarty
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aft-account-provisioning-customizations/templates/scripts/tf_ssp_validation.sh,
+    aft-account-provisioning-customizations/terraform/lambda/aft_add_alternate_sso/__init__.py, aft-account-provisioning-customizations/terraform/lambda/aft_add_alternate_sso/aft-add-alternate-sso.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/aft-custom-sso-assignment/blob/main/README.md
+  path: README.md
+  blob_sha: a8efeb39add5a3f61d734430830248235f89d14f
+  retrieved: true
+- type: manifest
+  path: aft-account-provisioning-customizations/terraform/lambda/aft_add_alternate_sso/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    HCL: 11603
+    Python: 3453
+    Shell: 2285
+    Jinja: 906
+    Smarty: 333
+- type: Git tree
+  status: captured
+  sha: 174efd4ea3dfefaa97e93ccfe45057892ace0c81
+  truncated: false
+- type: source_file
+  path: aft-account-provisioning-customizations/templates/scripts/tf_ssp_validation.sh
+  blob_sha: 8fc39bdb6db7a428d0003c44eb36b69b28c9d77a
+  retrieved: true
+- type: source_file
+  path: aft-account-provisioning-customizations/terraform/lambda/aft_add_alternate_sso/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: aft-account-provisioning-customizations/terraform/lambda/aft_add_alternate_sso/aft-add-alternate-sso.py
+  blob_sha: 0f766fa2a98c291e0b7b314d69d8926251036f62
+  retrieved: true

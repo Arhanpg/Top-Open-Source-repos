@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:59:11+00:00
+- Generated: 2026-12-16T21:52:07+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: src/Maestro/Maestro.Common/BuildUrlUtils.cs, src/Maestro/Maestro.Common/CompactConsoleLoggerFormatter.cs, src/Maestro/Maestro.Common/ConfigurationExtension.cs, src/Maestro/Maestro.Common/GitRepoUrlUtils.cs
+Architecture is not interpreted in evidence-only mode. Sampled source files: src/Maestro/Maestro.Data/ApplicationUser.cs, src/Maestro/Maestro.Data/ApplicationUserPersonalAccessToken.cs, src/Maestro/Maestro.Data/BuildAssetRegistryContext.cs, src/Maestro/Maestro.Data/BuildAssetRegistryInstallationLookup.cs
 
 ## Setup and usage
 
@@ -48,9 +48,9 @@ No explicit limitations extracted; this does not mean none exist.
 - README: https://github.com/dotnet/arcade-services/blob/main/README.md
 - README SHA: 75a86bf1625f961d6746be433aa206e4a5ff9b78
 - Manifests: src/ProductConstructionService/ProductConstructionService.Api/Dockerfile
-- Sampled source files: src/Maestro/Maestro.Common/BuildUrlUtils.cs, src/Maestro/Maestro.Common/CompactConsoleLoggerFormatter.cs, src/Maestro/Maestro.Common/ConfigurationExtension.cs, src/Maestro/Maestro.Common/GitRepoUrlUtils.cs
+- Sampled source files: src/Maestro/Maestro.Data/ApplicationUser.cs, src/Maestro/Maestro.Data/ApplicationUserPersonalAccessToken.cs, src/Maestro/Maestro.Data/BuildAssetRegistryContext.cs, src/Maestro/Maestro.Data/BuildAssetRegistryInstallationLookup.cs
 - Git tree state: captured
-- Evidence fingerprint: bcb5bb3520f4fd7cbef3fd93e077726e8b33a77e56adece57159b2b444d4a632
+- Evidence fingerprint: 6d39be41f7db6158580265049200d6d5c67fb78fdb085196e9c308b2ec7770d6
 
 ## Unverified / unknown
 

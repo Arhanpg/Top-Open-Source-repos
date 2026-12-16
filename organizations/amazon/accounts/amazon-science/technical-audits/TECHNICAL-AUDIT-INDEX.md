@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-16T08:15:07+00:00
+Updated: 2026-12-16T22:09:45+00:00
 
 ## Status counts
 
-- evidence_only: 211
+- evidence_only: 219
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -107,6 +107,14 @@ Updated: 2026-12-16T08:15:07+00:00
 | codestruct-1211900261 | evidence_only | [codestruct-1211900261.md](codestruct-1211900261.md) | [codestruct-1211900261.yaml](codestruct-1211900261.yaml) |
 | collage-826552377 | evidence_only | [collage-826552377.md](collage-826552377.md) | [collage-826552377.yaml](collage-826552377.yaml) |
 | comm-prompt-792450676 | evidence_only | [comm-prompt-792450676.md](comm-prompt-792450676.md) | [comm-prompt-792450676.yaml](comm-prompt-792450676.yaml) |
+| common-fate-fishbowl-395650579 | evidence_only | [common-fate-fishbowl-395650579.md](common-fate-fishbowl-395650579.md) | [common-fate-fishbowl-395650579.yaml](common-fate-fishbowl-395650579.yaml) |
+| community-kv-1427572608 | evidence_only | [community-kv-1427572608.md](community-kv-1427572608.md) | [community-kv-1427572608.yaml](community-kv-1427572608.yaml) |
+| compagent-1230350657 | evidence_only | [compagent-1230350657.md](compagent-1230350657.md) | [compagent-1230350657.yaml](compagent-1230350657.yaml) |
+| concurry-958381787 | evidence_only | [concurry-958381787.md](concurry-958381787.md) | [concurry-958381787.yaml](concurry-958381787.yaml) |
+| confetti-992364224 | evidence_only | [confetti-992364224.md](confetti-992364224.md) | [confetti-992364224.yaml](confetti-992364224.yaml) |
+| conformal-multi-agent-deliberation-1294565783 | evidence_only | [conformal-multi-agent-deliberation-1294565783.md](conformal-multi-agent-deliberation-1294565783.md) | [conformal-multi-agent-deliberation-1294565783.yaml](conformal-multi-agent-deliberation-1294565783.yaml) |
+| confusion-to-clarity-1478660881 | evidence_only | [confusion-to-clarity-1478660881.md](confusion-to-clarity-1478660881.md) | [confusion-to-clarity-1478660881.yaml](confusion-to-clarity-1478660881.yaml) |
+| context-aware-llm-clustering-791979900 | evidence_only | [context-aware-llm-clustering-791979900.md](context-aware-llm-clustering-791979900.md) | [context-aware-llm-clustering-791979900.yaml](context-aware-llm-clustering-791979900.yaml) |
 | contextualunderstanding-contrastivedecoding-795587539 | evidence_only | [contextualunderstanding-contrastivedecoding-795587539.md](contextualunderstanding-contrastivedecoding-795587539.md) | [contextualunderstanding-contrastivedecoding-795587539.yaml](contextualunderstanding-contrastivedecoding-795587539.yaml) |
 | contraclm-663759286 | evidence_only | [contraclm-663759286.md](contraclm-663759286.md) | [contraclm-663759286.yaml](contraclm-663759286.yaml) |
 | crispo-915896697 | evidence_only | [crispo-915896697.md](crispo-915896697.md) | [crispo-915896697.yaml](crispo-915896697.yaml) |

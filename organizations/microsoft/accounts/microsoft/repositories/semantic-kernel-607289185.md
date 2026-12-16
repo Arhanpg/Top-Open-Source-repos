@@ -6,7 +6,7 @@
 - Repository: [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/semantic-kernel/blob/main/README.md)
-- README blob SHA: 03d3bd61c758c5d3fbdc83dd36bc317bb7c63d9f
+- README blob SHA: c21cc820507cf5a674d89bcc5481b40d4184ff85
 - README bytes captured: 14472
 - README truncated at capture limit: False
 - Repository ID: 607289185
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T05:43:00+00:00
+- Captured: 2026-12-16T21:38:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,17 +88,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 13,547,258 |
-| Python | 7,997,876 |
+| C# | 13,141,236 |
+| Python | 7,999,660 |
 | Jupyter Notebook | 342,845 |
 | TypeScript | 75,580 |
 | Bicep | 13,093 |
 | CSS | 12,698 |
 | PowerShell | 7,156 |
-| HTML | 6,461 |
+| HTML | 6,563 |
 | Makefile | 3,411 |
 | Handlebars | 3,360 |
-| F# | 2,611 |
+| F# | 2,604 |
 | JavaScript | 1,602 |
 | Shell | 332 |
 | Batchfile | 162 |
@@ -123,10 +123,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 28841
-- Forks at capture: 4911
-- Last updated: 2026-12-06T05:56:47Z
-- Last pushed: 2026-12-04T20:16:11Z
+- Stars at capture: 28874
+- Forks at capture: 4922
+- Last updated: 2026-12-13T03:48:46Z
+- Last pushed: 2026-12-11T22:48:49Z
 - Topics: ai, artificial-intelligence, llm, openai, sdk
 
 ## Required manual review

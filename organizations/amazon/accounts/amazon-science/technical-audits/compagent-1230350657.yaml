@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T21:50:39+00:00'
+evidence_fingerprint: c20c099990bb19a01643b99ef85ee2be05c7355918b66cee4258d9822ea81ef0
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/compagent
+  repository_id: 1230350657
+  url: https://github.com/amazon-science/compagent
+  description: 'CompAgent: An Agentic Framework for Visual Compliance Verification'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-18T18:30:05Z'
+  stars: 6
+  readme_url: https://github.com/amazon-science/compagent/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fbf7f4061cdb2a24c4239345d56c5e21a9d941a8
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - src/agent/compliance_tools_standalone_langgraph.py
+  - src/agent/run_notebook.sh
+  - src/agent/streamlit_app.py
+  - src/baseline_run/run_mistral_baseline.py
+  repository_tree:
+    status: captured
+    sha: b525cabc1793010d551042d0357e4b73f3a6e22f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **⚠️ Notice:** This code is being released solely for academic and scientific reproducibility purposes,
+    in support of the methods and findings described in the associated publication. Pull requests are not being
+    accepted in order to maintain the code exactly as it was used in the paper.'
+  why_used: 'CompAgent: An Agentic Framework for Visual Compliance Verification'
+  core_features:
+  - name: '**Model Selection** — Choose from Claude 3.5 Sonnet, Claude 3.7 Sonnet, Claude Sonnet 4, Llama 3.3, and
+      more'
+    description: '**Model Selection** — Choose from Claude 3.5 Sonnet, Claude 3.7 Sonnet, Claude Sonnet 4, Llama
+      3.3, and more'
+    evidence:
+    - README.md#Features
+  - name: '**Real-time Traces** — Watch the agent''s reasoning and tool calls as they execute'
+    description: '**Real-time Traces** — Watch the agent''s reasoning and tool calls as they execute'
+    evidence:
+    - README.md#Features
+  - name: '**Customizable Policies** — Edit safety policies directly in the UI'
+    description: '**Customizable Policies** — Edit safety policies directly in the UI'
+    evidence:
+    - README.md#Features
+  - name: '**Final Assessment Display** — View structured compliance results (rating, category, rationale)'
+    description: '**Final Assessment Display** — View structured compliance results (rating, category, rationale)'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - langchain-aws
+    - langchain-core
+    - langgraph
+    - matplotlib
+    - numpy
+    - open_clip_torch
+    - pandas
+    - pillow
+    - scikit-learn
+    - seaborn
+    - spacy
+    - streamlit
+    - torch
+    - torchvision
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/agent/compliance_tools_standalone_langgraph.py,
+    src/agent/run_notebook.sh, src/agent/streamlit_app.py, src/baseline_run/run_mistral_baseline.py'
+  setup_and_usage:
+  - 'Installation (Option A: pip): 1. **Clone the repository:**'
+  - 'Installation (Option A: pip): git clone https://gitlab.aws.dev/genaiic-reusable-assets/other/grip-compagent'
+  - 'Installation (Option A: pip): 2. **Create and activate a virtual environment:**'
+  - 'Installation (Option A: pip): source venv/bin/activate'
+  - 'Installation (Option A: pip): 3. **Install dependencies:**'
+  - 'Installation (Option A: pip): pip install -r requirements.txt'
+  - 'Installation (Option A: pip): 4. **Install ICM-Assistant (LLaVA):**'
+  - 'Installation (Option A: pip): ICM-Assistant depends on the LLaVA package. Create the icm-assistant folder inside
+    src/tool_run/, clone LLaVA into it, and install:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/compagent/blob/main/README.md
+  path: README.md
+  blob_sha: fbf7f4061cdb2a24c4239345d56c5e21a9d941a8
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: fcca274ddb8b700c4e3fda117ca84cd5e8e2206d
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: ec54635e611c68ed14aa69006c95eb0816d44273
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 177184
+    Python: 135616
+    Shell: 1463
+- type: Git tree
+  status: captured
+  sha: b525cabc1793010d551042d0357e4b73f3a6e22f
+  truncated: false
+- type: source_file
+  path: src/agent/compliance_tools_standalone_langgraph.py
+  blob_sha: 99f739e54e9793308cb8f0f17feec3ff75dd5fbf
+  retrieved: true
+- type: source_file
+  path: src/agent/run_notebook.sh
+  blob_sha: 69b9237b9579342860ff8ae98f1aa3404e7571e2
+  retrieved: true
+- type: source_file
+  path: src/agent/streamlit_app.py
+  blob_sha: e7967dd0abf4454e0290cd2860a361e4dd3dba9b
+  retrieved: true
+- type: source_file
+  path: src/baseline_run/run_mistral_baseline.py
+  blob_sha: f8f99ea1db7040c7f6d059991d16a0c6db08a52c
+  retrieved: true

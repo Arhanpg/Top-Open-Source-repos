@@ -6,8 +6,8 @@
 - Repository: [microsoft/durabletask-js](https://github.com/microsoft/durabletask-js)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/durabletask-js/blob/main/README.md)
-- README blob SHA: 9e05c96afe9eacfcf4f50f1eca3f97f855bdb76d
-- README bytes captured: 33217
+- README blob SHA: 1530f7be8e507b4ec63bd0bbff4915dcd96f64b2
+- README bytes captured: 33556
 - README truncated at capture limit: False
 - Repository ID: 713423796
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T07:40:23+00:00
+- Captured: 2026-12-16T20:02:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,19 +73,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | TypeScript | 3,368,811 |
-| JavaScript | 1,059,785 |
-| Shell | 10,666 |
+| JavaScript | 1,061,621 |
+| Shell | 7,496 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @eslint/js, @opentelemetry/api, @swc/core, @swc/helpers, @types/jest, @types/node, dotenv, eslint, globals, grpc-tools, grpc_tools_node_protoc_ts, husky, jest, lint-staged, nodemon, prettier, pretty-quick, ts-jest, ts-node, typescript
+- package.json (capture: captured) — dependency clues: @eslint/js, @opentelemetry/api, @swc/core, @swc/helpers, @types/jest, @types/node, dotenv, eslint, globals, husky, jest, lint-staged, nodemon, prettier, pretty-quick, ts-jest, ts-node, typescript, typescript-eslint
+- tools/package.json (capture: captured) — dependency clues: grpc-tools, grpc_tools_node_protoc_ts
 - examples/entity-counter/package.json (capture: captured) — dependency clues: @microsoft/durabletask-js, @microsoft/durabletask-js-azuremanaged
 - examples/entity-orchestration/package.json (capture: captured) — dependency clues: @microsoft/durabletask-js, @microsoft/durabletask-js-azuremanaged
 - examples/work-item-filters/package.json (capture: captured) — dependency clues: @microsoft/durabletask-js, @microsoft/durabletask-js-azuremanaged
 - packages/azure-functions-durable/package.json (capture: captured) — dependency clues: @azure/functions, @azure/identity, @grpc/grpc-js, @microsoft/durabletask-js, @types/jest, @types/node, jest, ts-jest, typescript
-- packages/durabletask-js-azureblob/package.json (capture: captured) — dependency clues: @azure/core-auth, @azure/storage-blob, @microsoft/durabletask-js
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -99,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 14
 - Forks at capture: 16
 - Last updated: 2026-11-11T18:46:22Z
-- Last pushed: 2026-12-04T22:44:47Z
+- Last pushed: 2026-12-10T16:21:18Z
 - Topics: azure, durable, durable-task, durable-task-scheduler, durable-task-sdk
 
 ## Required manual review

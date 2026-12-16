@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-08T07:57:19+00:00'
-evidence_fingerprint: d3037bb9179f7533032de8c2de080073bd0cf6373ad3b90e47da7c0f30178132
+generated_at: '2026-12-16T21:57:43+00:00'
+evidence_fingerprint: 446d19638bbfeb1c0cba5e3a18a2ac268ad91e578565df4ffff97547135c371c
 repository_metadata:
   company: Amazon
   account: aws
@@ -10,16 +10,16 @@ repository_metadata:
   url: https://github.com/aws/amazon-vpc-resource-controller-k8s
   description: Controller for managing Trunk & Branch Network Interfaces on EKS Cluster using Security Group For
     Pod feature and IPv4 Addresses for Windows Node.
-  default_branch: master
+  default_branch: main
   license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-02T20:01:59Z'
+  pushed_at: '2026-12-09T18:36:04Z'
   stars: 106
-  readme_url: https://github.com/aws/amazon-vpc-resource-controller-k8s/blob/master/README.md
+  readme_url: https://github.com/aws/amazon-vpc-resource-controller-k8s/blob/main/README.md
   readme_path: README.md
-  readme_sha: 58cf36d2395ea72df310061e2690e6c0f03254f3
+  readme_sha: a2d10c616cb8c6f9b27e88a73c71f629dd0b1696
   manifest_paths:
   - Dockerfile
   - go.mod
@@ -31,7 +31,7 @@ repository_metadata:
   - controllers/core/node_controller.go
   repository_tree:
     status: captured
-    sha: ff7c023be57cd23d429ecb35baaef6e3e1c78811
+    sha: d69d56449431d7cbbaf392d469b9d2a059095242
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -162,12 +162,12 @@ analysis:
     AWS SDK. Hence, attempting to run the controller on your worker node for enabling Security Group for Pod for
     managing Trunk and Branch Network Interface will result in failure of the API calls.'
   - 'Security Group for Pods: Please follow the guide for enabling Security Group for Pods on your EKS Cluster.'
-  - 'Security Group for Pods: Note: The SecurityGroupPolicy CRD no longer imposes a limit on the number of security
-    groups per custom resource. The effective limit comes from the security groups per network interface service
-    quota, which defaults to 5 and can be increased up to a hard limit of 16. Please be aware when using more than
-    the default:'
-  - 'Security Group for Pods: 1, you need to request an increase to the security groups per network interface quota
-    since the default is 5.'
+  - 'Security Group for Pods: Note: The SecurityGroupPolicy CRD only supports up to 5 security groups per custom
+    resource. If you need more than 5 security groups for a pod, please consider to use more than one custom resources.
+    For example, you can have two custom resources to associate up to 10 security groups to a pod. Please be aware
+    when you are doing so:'
+  - 'Security Group for Pods: 1, you need to request increasing the limit since the default limit is 5 security
+    groups per interface and there is a hard limit of 16 currently.'
   - 'Security Group for Pods: 2, currently Fargate only allows up to 5 security groups. If you are using Fargate,
     you can only use up to 5 security groups per pod.'
   unknowns:
@@ -176,21 +176,21 @@ analysis:
   confidence: medium
 evidence_sources:
 - type: README
-  url: https://github.com/aws/amazon-vpc-resource-controller-k8s/blob/master/README.md
+  url: https://github.com/aws/amazon-vpc-resource-controller-k8s/blob/main/README.md
   path: README.md
-  blob_sha: 58cf36d2395ea72df310061e2690e6c0f03254f3
+  blob_sha: a2d10c616cb8c6f9b27e88a73c71f629dd0b1696
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: f7432f9c742cdd3566fdcd1f9b0704222de803f3
+  blob_sha: 31f5802327ec9f5b45aa12a2120a65c8eac68651
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: c5a24e10903ab66dfd9b92a8955751df75b5f3bb
+  blob_sha: f848d4f2565aa70a5b9d275364426602c6dc2fd6
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: ed8c91b180dad39dbade769b86194e24bb81f17e
+  blob_sha: e2b245ba6eca6fd9c1f38680bc73135eec371712
   retrieved: true
 - type: GitHub Languages API
   values:
@@ -200,11 +200,11 @@ evidence_sources:
     Dockerfile: 1362
 - type: Git tree
   status: captured
-  sha: ff7c023be57cd23d429ecb35baaef6e3e1c78811
+  sha: d69d56449431d7cbbaf392d469b9d2a059095242
   truncated: false
 - type: source_file
   path: main.go
-  blob_sha: 27e1e7b7f0cde3217514a3e3ff008afdd06953ef
+  blob_sha: 61d38ba41cb9c5ee52391c30ea183c427a01ce8e
   retrieved: true
 - type: source_file
   path: controllers/core/configmap_controller.go

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T07:23:34+00:00
+- Captured: 2026-12-16T19:48:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 270
+- Stars at capture: 271
 - Forks at capture: 69
-- Last updated: 2026-12-04T06:05:00Z
-- Last pushed: 2026-12-05T00:32:48Z
+- Last updated: 2026-12-13T11:23:26Z
+- Last pushed: 2026-12-12T01:07:54Z
 - Topics: agent-skills, dataverse, dynamics-365, dynamics-crm, finance-operations, gemini-cli-extension, mcp, mcp-server, plugin, power-apps, power-platform, xpp
 
 ## Required manual review

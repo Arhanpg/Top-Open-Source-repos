@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-16T08:15:12+00:00
+Updated: 2026-12-16T22:09:51+00:00
 
 ## Status counts
 
-- evidence_only: 213
+- evidence_only: 221
 - insufficient_evidence: 5
 
 ## Repository dossiers
@@ -229,3 +229,11 @@ Updated: 2026-12-16T08:15:12+00:00
 | terraform-aws-storagegateway-470208038 | evidence_only | [terraform-aws-storagegateway-470208038.md](terraform-aws-storagegateway-470208038.md) | [terraform-aws-storagegateway-470208038.yaml](terraform-aws-storagegateway-470208038.yaml) |
 | terraform-aws-swift-digital-connectivity-449769482 | evidence_only | [terraform-aws-swift-digital-connectivity-449769482.md](terraform-aws-swift-digital-connectivity-449769482.md) | [terraform-aws-swift-digital-connectivity-449769482.yaml](terraform-aws-swift-digital-connectivity-449769482.yaml) |
 | terraform-aws-tf-cloud-agents-764898023 | evidence_only | [terraform-aws-tf-cloud-agents-764898023.md](terraform-aws-tf-cloud-agents-764898023.md) | [terraform-aws-tf-cloud-agents-764898023.yaml](terraform-aws-tf-cloud-agents-764898023.yaml) |
+| terraform-aws-transfer-family-909247130 | evidence_only | [terraform-aws-transfer-family-909247130.md](terraform-aws-transfer-family-909247130.md) | [terraform-aws-transfer-family-909247130.yaml](terraform-aws-transfer-family-909247130.yaml) |
+| terraform-aws-vpc-376222146 | evidence_only | [terraform-aws-vpc-376222146.md](terraform-aws-vpc-376222146.md) | [terraform-aws-vpc-376222146.yaml](terraform-aws-vpc-376222146.yaml) |
+| terraform-aws-vpc-endpoints-409294000 | evidence_only | [terraform-aws-vpc-endpoints-409294000.md](terraform-aws-vpc-endpoints-409294000.md) | [terraform-aws-vpc-endpoints-409294000.yaml](terraform-aws-vpc-endpoints-409294000.yaml) |
+| terraform-awscc-dropshare-459516829 | evidence_only | [terraform-awscc-dropshare-459516829.md](terraform-awscc-dropshare-459516829.md) | [terraform-awscc-dropshare-459516829.yaml](terraform-awscc-dropshare-459516829.yaml) |
+| terraform-awscc-refactorspaces-563610598 | evidence_only | [terraform-awscc-refactorspaces-563610598.md](terraform-awscc-refactorspaces-563610598.md) | [terraform-awscc-refactorspaces-563610598.yaml](terraform-awscc-refactorspaces-563610598.yaml) |
+| terraform-boomi-kubernetes-molecule-709898025 | evidence_only | [terraform-boomi-kubernetes-molecule-709898025.md](terraform-boomi-kubernetes-molecule-709898025.md) | [terraform-boomi-kubernetes-molecule-709898025.yaml](terraform-boomi-kubernetes-molecule-709898025.yaml) |
+| terraform-cisco-secure-firewall-760848936 | evidence_only | [terraform-cisco-secure-firewall-760848936.md](terraform-cisco-secure-firewall-760848936.md) | [terraform-cisco-secure-firewall-760848936.yaml](terraform-cisco-secure-firewall-760848936.yaml) |
+| terraform-cloudera-cdp-590661360 | evidence_only | [terraform-cloudera-cdp-590661360.md](terraform-cloudera-cdp-590661360.md) | [terraform-cloudera-cdp-590661360.yaml](terraform-cloudera-cdp-590661360.yaml) |

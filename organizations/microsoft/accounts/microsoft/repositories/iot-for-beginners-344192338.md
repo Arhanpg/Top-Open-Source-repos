@@ -6,8 +6,8 @@
 - Repository: [microsoft/IoT-For-Beginners](https://github.com/microsoft/IoT-For-Beginners)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/IoT-For-Beginners/blob/main/README.md)
-- README blob SHA: 0484d02f8d568af52be10671afbc681190b1a466
-- README bytes captured: 28967
+- README blob SHA: a472e05196d22491bf872ffeaf79be8a13521128
+- README bytes captured: 29434
 - README truncated at capture limit: False
 - Repository ID: 344192338
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-04T11:41:43+00:00
+- Captured: 2026-12-16T20:34:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,7 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Join the Azure AI Foundry Community
 - 🌐 Multi-Language Support
-- Supported via GitHub Action (Automated & Always Up-to-Date)
+- Translations maintained with [Co-op Translator](https://github.com/Azure/co-op-translator)
 - IoT for Beginners - A Curriculum
 - Pedagogy
 - Hardware
@@ -65,20 +65,20 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Jupyter Notebook | 302,355 |
 | C++ | 152,480 |
-| Python | 81,775 |
+| Python | 83,803 |
 | C | 24,754 |
-| Vue | 4,216 |
-| HTML | 3,849 |
-| JavaScript | 1,846 |
+| JavaScript | 10,168 |
+| Vue | 4,582 |
+| HTML | 3,757 |
 | Dockerfile | 271 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: docsify-to-pdf
+- package.json (capture: captured) — dependency clues: markdown-it, playwright
 - .devcontainer/Dockerfile (capture: captured)
-- quiz-app/package.json (capture: captured) — dependency clues: @vue/cli-plugin-babel, @vue/cli-plugin-eslint, @vue/cli-service, babel-eslint, core-js, eslint, eslint-plugin-vue, vue, vue-i18n, vue-router, vue-template-compiler
+- quiz-app/package.json (capture: captured) — dependency clues: @eslint/js, @vitejs/plugin-vue, eslint, eslint-plugin-vue, vite, vue, vue-i18n, vue-router
 - 2-farm/lessons/5-migrate-application-to-the-cloud/code/functions/soil-moisture-trigger/requirements.txt (capture: captured) — dependency clues: azure-functions, azure-iot-hub
 - 3-transport/lessons/2-store-location-data/code/functions/gps-trigger/requirements.txt (capture: captured) — dependency clues: azure-functions, azure-storage-blob
 - 3-transport/lessons/4-geofences/code/functions/gps-trigger/requirements.txt (capture: captured) — dependency clues: azure-functions, azure-storage-blob
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 17223
-- Forks at capture: 2956
-- Last updated: 2026-11-29T04:30:53Z
-- Last pushed: 2026-05-26T21:50:02Z
+- Stars at capture: 17244
+- Forks at capture: 2969
+- Last updated: 2026-12-13T12:30:06Z
+- Last pushed: 2026-12-11T05:40:30Z
 - Topics: cpp, hacktoberfest, iot, iot-device, iot-edge, microcontroller, microsoft-for-beginners, python, raspberry-pi, rpi
 
 ## Required manual review

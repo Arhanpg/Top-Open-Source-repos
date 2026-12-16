@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:10:31+00:00
+- Captured: 2026-12-16T20:45:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,7 +73,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Jupyter Notebook | 1,062,129 |
 | TypeScript | 443,875 |
 | Java | 239,821 |
-| C# | 167,145 |
+| C# | 168,746 |
 | Rust | 114,391 |
 | JavaScript | 42,551 |
 | HTML | 13,759 |
@@ -103,10 +103,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 17806
-- Forks at capture: 5724
-- Last updated: 2026-12-06T08:10:00Z
-- Last pushed: 2026-12-05T14:07:28Z
+- Stars at capture: 17858
+- Forks at capture: 5728
+- Last updated: 2026-12-13T14:19:32Z
+- Last pushed: 2026-12-12T20:04:49Z
 - Topics: csharp, java, javascript, javascript-applications, mcp, mcp-client, mcp-security, mcp-server, model, model-context-protocol, modelcontextprotocol, python, rust, typescript
 
 ## Required manual review

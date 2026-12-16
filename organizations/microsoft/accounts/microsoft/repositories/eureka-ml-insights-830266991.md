@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T07:52:23+00:00
+- Captured: 2026-12-16T20:08:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -102,7 +102,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 187
 - Forks at capture: 42
 - Last updated: 2026-10-21T21:22:41Z
-- Last pushed: 2026-12-06T06:08:30Z
+- Last pushed: 2026-12-12T02:36:12Z
 - Topics: ai, artificial-intelligence, evaluation-framework, llm, machine-learning, mllm
 
 ## Required manual review

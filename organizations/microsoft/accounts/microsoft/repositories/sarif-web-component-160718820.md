@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T04:56:13+00:00
+- Captured: 2026-12-16T21:36:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 111
 - Forks at capture: 37
 - Last updated: 2026-11-10T15:20:10Z
-- Last pushed: 2026-10-16T04:14:04Z
+- Last pushed: 2026-12-11T15:03:07Z
 - Topics: react, react-components, sarif
 
 ## Required manual review

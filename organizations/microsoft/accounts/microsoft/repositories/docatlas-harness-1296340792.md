@@ -6,8 +6,8 @@
 - Repository: [microsoft/DocAtlas-Harness](https://github.com/microsoft/DocAtlas-Harness)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/DocAtlas-Harness/blob/main/README.md)
-- README blob SHA: 8b07d857a57152c77582d5fc5a884e7d8b3413be
-- README bytes captured: 23262
+- README blob SHA: f9349893222b69717133b5066366c8fe2d44de79
+- README bytes captured: 23642
 - README truncated at capture limit: False
 - Repository ID: 1296340792
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T16:33:17+00:00
+- Captured: 2026-12-16T19:58:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,7 +73,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | TypeScript | 10,423,051 |
-| Python | 2,480,761 |
+| Python | 2,489,739 |
 | CSS | 112,475 |
 | JavaScript | 46,706 |
 | Shell | 25,282 |
@@ -99,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 38
-- Forks at capture: 6
-- Last updated: 2026-11-28T02:23:05Z
-- Last pushed: 2026-11-16T23:16:50Z
+- Stars at capture: 41
+- Forks at capture: 7
+- Last updated: 2026-12-10T07:18:41Z
+- Last pushed: 2026-12-11T11:13:53Z
 - Topics: Not supplied
 
 ## Required manual review

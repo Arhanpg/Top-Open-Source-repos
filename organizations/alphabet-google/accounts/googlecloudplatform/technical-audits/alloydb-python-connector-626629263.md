@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T08:01:03+00:00
+- Generated: 2026-12-16T22:04:11+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: Python, Shell
 - Frameworks/libraries: Unknown / not established
-- Dependency names: aiofiles, cryptography, google-api-core, google-auth, google-cloud-alloydb, google-cloud-monitoring, opentelemetry-api, opentelemetry-exporter-gcp-monitoring, opentelemetry-sdk, protobuf, requests
+- Dependency names: aiofiles, cryptography, google-api-core, google-auth, google-cloud-alloydb, google-cloud-monitoring, opentelemetry-api, opentelemetry-sdk, protobuf, requests
 - Build/package tools: Python project manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/GoogleCloudPlatform/alloydb-python-connector/blob/main/README.md
-- README SHA: c3400a75f4f7158de83ddf46d2dfdfb4f81c3c84
+- README SHA: a958dc439c2eb6331729e8cfa769a6658bd2dc77
 - Manifests: pyproject.toml
 - Sampled source files: google/api/field_behavior_pb2.py, google/cloud/alloydb/connector/__init__.py, google/cloud/alloydb_connectors_v1/proto/__init__.py, google/cloud/alloydb_connectors_v1/proto/resources_pb2.py
 - Git tree state: captured
-- Evidence fingerprint: 943ea75f5c099dce5373032a6b24e5b4ed83d79b2b8bcc06a3ed1cca7b89aaa9
+- Evidence fingerprint: b67afc671a8ec8c4c7a7c2387d8a89b8fdc094c4c2b37799f958d54c884415b9
 
 ## Unverified / unknown
 

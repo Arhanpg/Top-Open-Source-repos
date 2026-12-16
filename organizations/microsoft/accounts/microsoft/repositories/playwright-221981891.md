@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T10:06:25+00:00
+- Captured: 2026-12-16T21:14:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,20 +72,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 13,120,519 |
+| TypeScript | 13,188,566 |
 | HTML | 506,518 |
 | CSS | 313,924 |
-| C++ | 98,574 |
 | JavaScript | 76,139 |
-| Objective-C | 66,998 |
 | Shell | 50,474 |
+| C++ | 32,057 |
 | Java | 20,119 |
-| C | 10,845 |
 | PowerShell | 6,117 |
 | Python | 5,489 |
-| CMake | 2,571 |
+| C | 2,955 |
 | C# | 1,110 |
-| Makefile | 377 |
 | Batchfile | 169 |
 
 ## Build and dependency manifest paths
@@ -108,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 101921
-- Forks at capture: 7090
-- Last updated: 2026-12-06T08:41:24Z
-- Last pushed: 2026-12-05T09:01:46Z
+- Stars at capture: 102427
+- Forks at capture: 7168
+- Last updated: 2026-12-13T14:34:59Z
+- Last pushed: 2026-12-12T03:39:01Z
 - Topics: automation, chrome, chromium, e2e-testing, electron, end-to-end-testing, firefox, javascript, playwright, test, test-automation, testing, testing-tools, web, webkit
 
 ## Required manual review

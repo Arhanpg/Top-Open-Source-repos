@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:51:11+00:00
+- Generated: 2026-12-16T21:45:27+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, docs/Makefile
 - Sampled source files: src/megatron/energon/cli/main.py, src/megatron/energon/__init__.py, src/megatron/energon/av/__init__.py, src/megatron/energon/av/av_data.py
 - Git tree state: captured
-- Evidence fingerprint: 0d703b4f70ce2ee27eda24a9533ed53a109a285fe813c68407e637d461a2ff8f
+- Evidence fingerprint: 1be9d86a646bca58e461d2d8d9dca3b1bb53fd7d0463147eab3886add19ba46f
 
 ## Unverified / unknown
 

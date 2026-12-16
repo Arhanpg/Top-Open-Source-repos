@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:55:34+00:00
+- Captured: 2026-12-16T21:28:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -113,7 +113,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 321
 - Forks at capture: 114
 - Last updated: 2026-12-04T17:13:47Z
-- Last pushed: 2026-11-30T00:33:11Z
+- Last pushed: 2026-12-07T00:32:55Z
 - Topics: acs, azure, chunking, dense, embedding, evaluation, experiment, genai, indexing, information-retrieval, llm, openai, rag, sparse, vectors
 
 ## Required manual review

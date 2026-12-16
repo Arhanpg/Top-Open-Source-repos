@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T09:14:22+00:00
+- Generated: 2026-12-16T21:49:35+00:00
 
 ## Project purpose
 
@@ -60,7 +60,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: Makefile, pom.xml
 - Sampled source files: src/converter/one/convert/Main.java, src/main/main.cpp, src/allocTracer.cpp, src/allocTracer.h
 - Git tree state: captured
-- Evidence fingerprint: d5de8dba9e68e29e7510d06945bfffe79e845e033f279420269bf17350e12087
+- Evidence fingerprint: d48dc41594c17fd8ccbded1aac59056e96d76b884a6ee978f02da3cd0233e363
 
 ## Unverified / unknown
 

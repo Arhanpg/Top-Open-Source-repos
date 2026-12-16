@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T06:02:11+00:00
+- Captured: 2026-12-16T21:40:31+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 402
 - Forks at capture: 95
 - Last updated: 2026-12-05T23:05:32Z
-- Last pushed: 2026-11-13T19:50:26Z
+- Last pushed: 2026-12-09T03:33:17Z
 - Topics: actions, devops, dotnet-framework, msbuild, msbuild-action, visual-studio
 
 ## Required manual review

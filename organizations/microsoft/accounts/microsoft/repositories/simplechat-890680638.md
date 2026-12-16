@@ -6,8 +6,8 @@
 - Repository: [microsoft/simplechat](https://github.com/microsoft/simplechat)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/simplechat/blob/main/README.md)
-- README blob SHA: 59ffe8e1cf21baab89b357e2a69521ed62df7bbe
-- README bytes captured: 10952
+- README blob SHA: 694135d35a314b1fb7f9f77769913d3483ff3a5a
+- README bytes captured: 13364
 - README truncated at capture limit: False
 - Repository ID: 890680638
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Secure AI conversations with documents, video, audio, and more. Personal workspaces for focused context, group spaces for shared insight. Classify docs, reuse prompts, and extend with modular features.
+Sovereign AI conversations with documents, video, audio, and more. Personal workspaces for focused context, group spaces for shared insight. Classify docs, reuse prompts, and extend with modular features. Your work, orchestrated.
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,17 +23,19 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T06:20:13+00:00
+- Captured: 2026-12-16T21:42:08+00:00
 
 ### Short excerpt (up to 300 words)
 
-> No README excerpt captured. Use the upstream README link.
+> Read the architecture for
 
 ### README headings
 
 - SimpleChat
+- See it
 - What you can do
 - Deploy and operate
+- Architecture
 - Help and contributions
 - Community
 
@@ -41,7 +43,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-No selected README section excerpts were captured.
+### Architecture and design: Architecture
+
+> Read the architecture for
 
 ## GitHub language statistics
 
@@ -49,16 +53,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 70,966,290 |
-| TypeScript | 13,226,148 |
-| JavaScript | 9,436,406 |
-| HTML | 3,558,953 |
+| Python | 73,125,083 |
+| TypeScript | 13,321,891 |
+| JavaScript | 9,492,457 |
+| HTML | 3,587,157 |
 | CSS | 632,815 |
-| PowerShell | 509,336 |
-| Bicep | 187,819 |
+| PowerShell | 522,450 |
+| Bicep | 198,129 |
 | Rust | 109,132 |
 | HCL | 79,496 |
-| Dockerfile | 18,819 |
+| Dockerfile | 20,944 |
 | Shell | 3,053 |
 
 ## Build and dependency manifest paths
@@ -82,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 161
-- Forks at capture: 122
-- Last updated: 2026-12-06T05:46:17Z
-- Last pushed: 2026-12-06T02:26:20Z
-- Topics: ai-chatbot, azure, azure-openai, collaboration, document-chat, document-classification, modular, rag, rbac, secure, semantic-search
+- Forks at capture: 124
+- Last updated: 2026-12-12T10:54:58Z
+- Last pushed: 2026-12-13T13:45:21Z
+- Topics: ai-chatbot, azure, azure-openai, collaboration, document-chat, document-classification, modular, orchestrated, orchestration, rag, rbac, secure, sovereign, sovereign-ai
 
 ## Required manual review
 

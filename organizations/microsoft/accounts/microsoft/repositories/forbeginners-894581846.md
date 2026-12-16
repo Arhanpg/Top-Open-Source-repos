@@ -6,8 +6,8 @@
 - Repository: [microsoft/ForBeginners](https://github.com/microsoft/ForBeginners)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/ForBeginners/blob/main/README.md)
-- README blob SHA: 51cff853a1601ee07f1b1844d503653ebc4de962
-- README bytes captured: 3834
+- README blob SHA: 38046d4c78e7c0db335d9ff226861830515f15ef
+- README bytes captured: 5606
 - README truncated at capture limit: False
 - Repository ID: 894581846
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T11:40:02+00:00
+- Captured: 2026-12-16T20:17:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,6 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - For Beginners: Template
 - AZD For Beginners: Workshop
+- Template baseline and validation
 - Related Resources
 - Contributing
 - Trademarks
@@ -51,11 +52,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Bicep | 98,237 |
-| Python | 78,583 |
+| Python | 106,290 |
+| Bicep | 98,315 |
 | TypeScript | 66,396 |
-| Shell | 33,865 |
-| PowerShell | 16,070 |
+| Shell | 34,299 |
+| PowerShell | 28,348 |
 | CSS | 15,807 |
 | Dockerfile | 699 |
 | HTML | 543 |
@@ -66,8 +67,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - .azd-setup/pyproject.toml (capture: captured)
 - .azd-setup/src/Dockerfile (capture: captured)
-- .azd-setup/src/pyproject.toml (capture: captured) — dependency clues: aiohttp, azure-ai-projects, azure-core-tracing-opentelemetry, azure-identity, azure-monitor-opentelemetry, azure-search-documents, fastapi, gunicorn, opentelemetry-sdk, uvicorn
-- .azd-setup/src/requirements.txt (capture: captured) — dependency clues: aiohttp, azure-core, azure-core-tracing-opentelemetry, azure-identity, azure-monitor-opentelemetry, azure-search-documents, azure_ai_agents, azure_ai_projects, fastapi, gunicorn, jinja2, opentelemetry-sdk, setuptools, starlette, uvicorn
+- .azd-setup/src/pyproject.toml (capture: captured) — dependency clues: aiohttp, azure-ai-projects, azure-core, azure-core-tracing-opentelemetry, azure-identity, azure-monitor-opentelemetry, azure-search-documents, fastapi, gunicorn, jinja2, openai, opentelemetry-api, opentelemetry-sdk, python-dotenv, setuptools, starlette, uvicorn
+- .azd-setup/src/requirements.txt (capture: captured) — dependency clues: aiohttp, azure-ai-projects, azure-core, azure-core-tracing-opentelemetry, azure-identity, azure-monitor-opentelemetry, azure-search-documents, fastapi, gunicorn, jinja2, openai, opentelemetry-api, opentelemetry-sdk, python-dotenv, setuptools, starlette, uvicorn
 - .azd-setup/src/frontend/package.json (capture: captured) — dependency clues: @fluentui-copilot/react-copilot, @fluentui-copilot/react-copilot-chat, @fluentui-copilot/react-feedback-buttons, @fluentui-copilot/react-provider, @fluentui-copilot/react-reference, @fluentui-copilot/react-sensitivity-label, @fluentui/react-components, @fluentui/react-icons, @fluentui/react-theme, @types/node, @types/react, @types/react-dom, @types/react-syntax-highlighter, @vitejs/plugin-react, clsx, copy-to-clipboard, prismjs, react, react-dom, react-markdown
 
 - Manifest scan truncated by GitHub: False
@@ -79,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 26
-- Forks at capture: 9
-- Last updated: 2026-11-22T21:42:38Z
-- Last pushed: 2026-06-30T00:10:49Z
+- Stars at capture: 28
+- Forks at capture: 11
+- Last updated: 2026-12-13T03:22:12Z
+- Last pushed: 2026-12-13T03:06:27Z
 - Topics: beginner-friendly, curriculum, generative-ai, microsoft, microsoft-for-beginners, open-source, workshop-materials
 
 ## Required manual review

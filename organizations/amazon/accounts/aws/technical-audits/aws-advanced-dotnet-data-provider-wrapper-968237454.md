@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:06:40+00:00
+- Generated: 2026-12-16T22:08:03+00:00
 
 ## Project purpose
 
@@ -49,11 +49,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Aws
 ## Evidence and provenance
 
 - README: https://github.com/aws/aws-advanced-dotnet-data-provider-wrapper/blob/main/README.md
-- README SHA: 157fc9b90c2e8cb04e04aa83c3790488ab7e76bd
+- README SHA: 7dad865829ac90e8e04389b5eef6ea68c480d6c9
 - Manifests: test/integration/host/build.gradle.kts
 - Sampled source files: AwsWrapperDataProvider.Benchmarks/src/ConnectionPluginManagerBenchmarks.cs, AwsWrapperDataProvider.Benchmarks/src/Mocks/BenchmarkPlugin.cs, AwsWrapperDataProvider.Benchmarks/src/Mocks/BenchmarkPluginFactory.cs, AwsWrapperDataProvider.Benchmarks/src/Mocks/MockConnection.cs
 - Git tree state: captured
-- Evidence fingerprint: a562a94a0a83a0e15fc6e529c571f6b3024151a4f19799e9e2f6919bc4b6f07e
+- Evidence fingerprint: c5381145496fd40820cc426e9db30168bff0ac58f410a98cb7a132a4432db991
 
 ## Unverified / unknown
 

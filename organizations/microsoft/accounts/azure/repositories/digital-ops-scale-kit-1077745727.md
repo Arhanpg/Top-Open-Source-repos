@@ -6,8 +6,8 @@
 - Repository: [Azure/digital-ops-scale-kit](https://github.com/Azure/digital-ops-scale-kit)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/digital-ops-scale-kit/blob/main/README.md)
-- README blob SHA: cfc862900c7445fa2d540477d867b0953fcf8ec2
-- README bytes captured: 9257
+- README blob SHA: bcf7ae083b6406494c4e5a3f5bec68547760868d
+- README bytes captured: 10085
 - README truncated at capture limit: False
 - Repository ID: 1077745727
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:54:58+00:00
+- Captured: 2026-12-16T19:42:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,7 +35,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Why Scale Kit?
 - Scale Kit and Site Ops
 - Quick start
-- 1. Install Site Ops and approve the official source
+- 1. Install Site Ops and enroll the official source
 - 2. Deploy AIO
 - 3. Scale out on the same model
 - Use Site Ops from GitHub Copilot
@@ -57,10 +57,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 6,897,802 |
-| PowerShell | 433,453 |
+| Python | 7,567,555 |
+| PowerShell | 440,298 |
 | Bicep | 301,006 |
-| Shell | 51,946 |
+| Shell | 55,043 |
 | Go Template | 3,790 |
 
 ## Build and dependency manifest paths
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 10
 - Last updated: 2026-12-03T17:56:11Z
-- Last pushed: 2026-12-04T20:01:20Z
+- Last pushed: 2026-12-12T00:59:33Z
 - Topics: arm-templates, azure, bicep, digital-operations, fleet-deployment, iot-operations, orchestration, site-mgmt
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [microsoft/fabric-architecture-review](https://github.com/microsoft/fabric-architecture-review)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/fabric-architecture-review/blob/main/README.md)
-- README blob SHA: eb78e0f2338160801e799f1af9cead126cb73546
-- README bytes captured: 4252
+- README blob SHA: 75d290adc2c6b53a4d3f5c5e7f17f0b64d53004a
+- README bytes captured: 5147
 - README truncated at capture limit: False
 - Repository ID: 1288319677
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T22:27:31+00:00
+- Captured: 2026-12-16T20:10:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,9 +52,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,851,455 |
-| TypeScript | 385,930 |
-| Jupyter Notebook | 104,773 |
+| Python | 1,965,096 |
+| TypeScript | 386,276 |
+| Jupyter Notebook | 105,815 |
 | JavaScript | 17,003 |
 | CSS | 10,913 |
 | PowerShell | 8,163 |
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 29
-- Forks at capture: 12
-- Last updated: 2026-11-13T09:55:07Z
-- Last pushed: 2026-11-13T16:47:22Z
+- Stars at capture: 35
+- Forks at capture: 13
+- Last updated: 2026-12-11T05:00:16Z
+- Last pushed: 2026-12-08T08:03:33Z
 - Topics: accelerator, architecture-review, best-practices, capacity-planning, cost-management, data-agent, data-governance, fabric, governance, knowledge-graph, microsoft-fabric, performance, power-bi, python, security
 
 ## Required manual review

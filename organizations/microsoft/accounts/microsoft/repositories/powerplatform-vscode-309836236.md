@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T10:21:58+00:00
+- Captured: 2026-12-16T21:21:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 3,345,859 |
+| TypeScript | 3,350,201 |
 | JavaScript | 97,332 |
 | CSS | 37,774 |
 | Shell | 25 |
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 281
+- Stars at capture: 282
 - Forks at capture: 63
-- Last updated: 2026-12-04T17:00:20Z
-- Last pushed: 2026-12-02T14:24:23Z
+- Last updated: 2026-12-09T21:25:16Z
+- Last pushed: 2026-12-11T06:41:48Z
 - Topics: pac, powerplatform, vscode-extension
 
 ## Required manual review

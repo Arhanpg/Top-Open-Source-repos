@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T13:06:59+00:00
+- Generated: 2026-12-16T22:01:51+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: CMakeLists.txt, java/amazon-kinesis-producer-sample/pom.xml, java/amazon-kinesis-producer/pom.xml
 - Sampled source files: aws/kinesis/core/aggregator.h, aws/kinesis/core/attempt.h, aws/kinesis/core/collector.h, aws/kinesis/core/configuration.h
 - Git tree state: captured
-- Evidence fingerprint: 9c3216f0c5864d4780b3d15649114d084d9e76de8aaac4b66a112eb12d6d422b
+- Evidence fingerprint: e8c62e4acb096fba18cf74537827cd112179643e518ea087031c104367e08005
 
 ## Unverified / unknown
 

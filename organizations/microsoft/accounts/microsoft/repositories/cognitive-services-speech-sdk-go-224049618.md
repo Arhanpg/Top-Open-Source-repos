@@ -6,8 +6,8 @@
 - Repository: [microsoft/cognitive-services-speech-sdk-go](https://github.com/microsoft/cognitive-services-speech-sdk-go)
 - Default branch: master
 - README: [Open upstream README](https://github.com/microsoft/cognitive-services-speech-sdk-go/blob/master/README.md)
-- README blob SHA: ba06d1da7d62d20cc87890882a7a28462b55be75
-- README bytes captured: 5767
+- README blob SHA: c4ce1a2844cf4791d9ac24e080e9e79c55134589
+- README bytes captured: 6926
 - README truncated at capture limit: False
 - Repository ID: 224049618
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T13:13:05+00:00
+- Captured: 2026-12-16T19:28:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -39,6 +39,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Speech-to-text
 - Speech translation
 - Text-to-speech
+- Running the tests
 - Reference
 - Contributing
 
@@ -60,8 +61,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 417,607 |
-| Shell | 2,146 |
+| Go | 424,844 |
+| Shell | 2,732 |
 
 ## Build and dependency manifest paths
 
@@ -79,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 110
-- Forks at capture: 44
-- Last updated: 2026-11-16T21:39:40Z
-- Last pushed: 2026-11-15T00:28:27Z
+- Stars at capture: 111
+- Forks at capture: 45
+- Last updated: 2026-12-02T02:58:50Z
+- Last pushed: 2026-12-10T18:45:36Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:26:03+00:00
+- Captured: 2026-12-16T19:53:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,7 +63,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 6,641,774 |
+| C# | 4,740,247 |
 | Rust | 3,913,819 |
 | Go | 492,905 |
 | Shell | 93,407 |
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 19
 - Forks at capture: 28
 - Last updated: 2026-11-11T21:49:31Z
-- Last pushed: 2026-12-05T00:28:07Z
+- Last pushed: 2026-12-11T22:33:10Z
 - Topics: azure, edge, iot, sdk
 
 ## Required manual review

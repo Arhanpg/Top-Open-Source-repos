@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:42:20+00:00
+- Generated: 2026-12-16T22:02:15+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Sources/CMakeLists.txt, Sources/_RegexParser/CMakeLists.txt, Sources/_StringProcessing/CMakeLists.txt, Tests/Prototypes/CMakeLists.txt
 - Sampled source files: Package.swift, Sources/_CUnicode/Common/ScriptData.h, Sources/_CUnicode/include/UnicodeData.h, Sources/_CUnicode/UnicodeData.c
 - Git tree state: captured
-- Evidence fingerprint: 402db62f68618236e309fd134e3d38bfa492169c84134d1eb2c5e674187b320f
+- Evidence fingerprint: 34cda98f3471ff71c27734bf900dfd73f2e7fc9c4b837150975b33b29bcc0d86
 
 ## Unverified / unknown
 

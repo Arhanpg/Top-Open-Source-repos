@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-09T00:43:40+00:00'
-evidence_fingerprint: 02cfe8d51105d4cfb6ae92b1efbe3cf3de39df00acd493e074325c027c91bf2d
+generated_at: '2026-12-16T22:03:16+00:00'
+evidence_fingerprint: e736fe8c6fe5a9c1843b15318788f85fa035158b089ce6c65a8fe41b4fc6e16a
 repository_metadata:
   company: SAP
   account: kyma-project
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T09:56:15Z'
+  pushed_at: '2026-12-11T08:01:04Z'
   stars: 0
   readme_url: https://github.com/kyma-project/manager-toolkit/blob/main/README.md
   readme_path: README.md
@@ -32,7 +32,7 @@ repository_metadata:
   - installation/base/resource/delete.go
   repository_tree:
     status: captured
-    sha: dc332c2760633e55ec129b1e7d5641ce6a0ad218
+    sha: 81085bfd90e23004e2c4b05955af94cd67a8a22e
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -54,13 +54,13 @@ analysis:
     - github.com/Masterminds/semver/v3
     - github.com/Masterminds/sprig/v3
     - github.com/Masterminds/squirrel
+    - github.com/ProtonMail/go-crypto
     - github.com/asaskevich/govalidator
+    - github.com/beorn7/perks
     - github.com/blang/semver/v4
+    - github.com/cespare/xxhash/v2
     - github.com/chai2010/gettext-go
-    - github.com/containerd/containerd
-    - github.com/containerd/errdefs
-    - github.com/containerd/log
-    - github.com/containerd/platforms
+    - github.com/cloudflare/circl
     - github.com/cyphar/filepath-securejoin
     - github.com/davecgh/go-spew
     - github.com/emicklei/go-restful/v3
@@ -77,55 +77,59 @@ analysis:
     - github.com/go-openapi/jsonpointer
     - github.com/go-openapi/jsonreference
     - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
     - github.com/gobwas/glob
     - github.com/google/btree
     - github.com/google/gnostic-models
-    - github.com/google/go-cmp
     - github.com/google/uuid
-    - github.com/gorilla/websocket
     - github.com/gosuri/uitable
-    - github.com/gregjones/httpcache
     - github.com/hashicorp/errwrap
     - github.com/hashicorp/go-multierror
     - github.com/huandu/xstrings
     - github.com/inconshreveable/mousetrap
     - github.com/jmoiron/sqlx
-    - github.com/josharian/intern
     - github.com/json-iterator/go
-    - github.com/klauspost/compress
     - github.com/kr/pretty
     - github.com/kyma-project/manager-toolkit/installation/base
     - github.com/lann/builder
     - github.com/lann/ps
     - github.com/lib/pq
     - github.com/liggitt/tabwriter
-    - github.com/mailru/easyjson
     - github.com/mattn/go-colorable
     - github.com/mattn/go-isatty
     - github.com/mattn/go-runewidth
     - github.com/mitchellh/copystructure
     - github.com/mitchellh/go-wordwrap
     - github.com/mitchellh/reflectwalk
-    - github.com/moby/spdystream
     - github.com/moby/term
     - github.com/modern-go/concurrent
     - github.com/modern-go/reflect2
     - github.com/monochromegane/go-gitignore
     - github.com/munnerz/goautoneg
-    - github.com/mxk/go-flowrate
-    - github.com/onsi/ginkgo/v2
-    - github.com/onsi/gomega
     - github.com/opencontainers/go-digest
     - github.com/opencontainers/image-spec
     - github.com/peterbourgon/diskv
     - github.com/pkg/errors
     - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
     - github.com/rogpeppe/go-internal
     - github.com/rubenv/sql-migrate
     - github.com/russross/blackfriday/v2
     - github.com/santhosh-tekuri/jsonschema/v6
     - github.com/shopspring/decimal
-    - github.com/sirupsen/logrus
     - github.com/spf13/cast
     - github.com/spf13/cobra
     - github.com/spf13/pflag
@@ -145,17 +149,12 @@ analysis:
     - golang.org/x/term
     - golang.org/x/text
     - golang.org/x/time
-    - google.golang.org/genproto/googleapis/api
-    - google.golang.org/genproto/googleapis/rpc
-    - google.golang.org/grpc
     - google.golang.org/protobuf
     - gopkg.in/check.v1
     - gopkg.in/evanphx/json-patch.v4
     - gopkg.in/inf.v0
     - gopkg.in/yaml.v3
-    - helm.sh/helm/v3
     - k8s.io/api
-    - k8s.io/apiextensions-apiserver
     - k8s.io/apimachinery
     - k8s.io/client-go
     - k8s.io/klog/v2
@@ -198,23 +197,23 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: e90d4cdd7d9fd467aa699ef8ee039fd4c30f5e0a
+  blob_sha: d6946b506afc792ca584a08f27aa86c80cf6f428
   retrieved: true
 - type: manifest
   path: logging/go.mod
-  blob_sha: 7f38d63c0f88ca17d23418342b64af1a4223af5c
+  blob_sha: b0c4adb7f5737359ad3fafc35db0b96d1935435e
   retrieved: true
 - type: manifest
   path: installation/base/go.mod
-  blob_sha: 1641888324ae97b7fd9e84a4aafdc669d358fdff
+  blob_sha: a2a6db0e304a542ead56eea3f852270c42358433
   retrieved: true
 - type: manifest
   path: installation/chart/go.mod
-  blob_sha: 2a940e62930137d022a3690081714aeaaf17a9ee
+  blob_sha: c11ab44bc5676e2c771ad5c5fb3f3dd348e9c60e
   retrieved: true
 - type: manifest
   path: .github/actions/test-rbac-propagation/go.mod
-  blob_sha: af1c97ae3513a993021f379481b3d7faa9d721a6
+  blob_sha: 12acd0599a8dae9383ecf37cb3d1400450c2ae69
   retrieved: true
 - type: GitHub Languages API
   values:
@@ -222,7 +221,7 @@ evidence_sources:
     Shell: 12406
 - type: Git tree
   status: captured
-  sha: dc332c2760633e55ec129b1e7d5641ce6a0ad218
+  sha: 81085bfd90e23004e2c4b05955af94cd67a8a22e
   truncated: false
 - type: source_file
   path: .github/actions/test-rbac-propagation/main.go

@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:29:52+00:00
+- Generated: 2026-12-16T21:53:43+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, testdata/expected/Gemfile, testdata/initial/Gemfile
 - Sampled source files: main.go, main_test.go, testdata/expected/file.c, testdata/expected/file.cc
 - Git tree state: captured
-- Evidence fingerprint: 8f2f0c11f2e41b48f4380876232ee791b47b6219801d6ec40a6873408c926751
+- Evidence fingerprint: 7d21f6f6d742ce19264b0dce7e54d0a6e953edffc52546364a74b2525e53e24e
 
 ## Unverified / unknown
 

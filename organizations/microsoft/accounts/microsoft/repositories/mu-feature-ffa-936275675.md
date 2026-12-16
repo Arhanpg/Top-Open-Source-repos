@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:36:06+00:00
+- Captured: 2026-12-16T20:58:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,19 +47,18 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 259,088 |
+| C | 69,519 |
 | Python | 8,759 |
 | Rust | 8,018 |
 | Linker Script | 2,198 |
-| Assembly | 1,151 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Cargo.toml (capture: captured)
-- FfaFeaturePkg/Library/TestServiceLibRust/Cargo.toml (capture: captured) — dependency clues: ec-service-lib, log, odp-ffa, uuid
 - FfaFeaturePkg/SecurePartitions/MsSecurePartitionRust/Cargo.toml (capture: captured) — dependency clues: chrono, log, odp-ffa
+- FfaFeaturePkg/SecurePartitions/TestServiceLibRust/Cargo.toml (capture: captured) — dependency clues: ec-service-lib, log, odp-ffa, uuid
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -71,9 +70,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 3
-- Forks at capture: 11
+- Forks at capture: 10
 - Last updated: 2026-11-04T18:37:43Z
-- Last pushed: 2026-12-01T14:33:11Z
+- Last pushed: 2026-12-11T22:58:17Z
 - Topics: Not supplied
 
 ## Required manual review

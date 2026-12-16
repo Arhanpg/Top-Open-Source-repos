@@ -6,8 +6,8 @@
 - Repository: [microsoft/DirectXMesh](https://github.com/microsoft/DirectXMesh)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/DirectXMesh/blob/main/README.md)
-- README blob SHA: a5eb9b572851b0e8ebcf5edd49ab24518a444317
-- README bytes captured: 8284
+- README blob SHA: 30c6293d30c8c5432e3336a58b76b8db5b2f0955
+- README bytes captured: 8290
 - README truncated at capture limit: False
 - Repository ID: 33688597
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T07:32:22+00:00
+- Captured: 2026-12-16T19:55:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,7 +32,7 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - DirectXMesh geometry processing library
-- May 7, 2026
+- December 14, 2026
 - Directory Layout
 - Documentation
 - CoPilot Usage
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 586,248 |
+| C++ | 586,613 |
 | PowerShell | 46,262 |
 | CMake | 25,349 |
 | Batchfile | 3,948 |
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 864
-- Forks at capture: 174
-- Last updated: 2026-12-06T08:07:13Z
-- Last pushed: 2026-12-01T21:17:40Z
+- Stars at capture: 867
+- Forks at capture: 173
+- Last updated: 2026-12-11T19:30:36Z
+- Last pushed: 2026-12-09T18:42:01Z
 - Topics: cpp-library, desktop, directx, directx-11, directx-12, directxmesh, geometry-processing, microsoft, uwp, xbox
 
 ## Required manual review

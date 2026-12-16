@@ -6,7 +6,7 @@
 - Repository: [microsoft/eval-recipes](https://github.com/microsoft/eval-recipes)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/eval-recipes/blob/main/README.md)
-- README blob SHA: cc2f193ec115e22d875b90d1ec0910a97909cc90
+- README blob SHA: 16c9dd2ae31d40d656e762e8e6241796fdc39190
 - README bytes captured: 12060
 - README truncated at capture limit: False
 - Repository ID: 1042712329
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:38:42+00:00
+- Captured: 2026-12-16T20:08:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | HTML | 3,789,088 |
-| Python | 858,095 |
+| Python | 870,390 |
 
 ## Build and dependency manifest paths
 
@@ -93,9 +93,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 29
-- Forks at capture: 10
+- Forks at capture: 11
 - Last updated: 2026-09-17T20:37:30Z
-- Last pushed: 2026-11-14T07:52:33Z
+- Last pushed: 2026-12-11T17:39:51Z
 - Topics: Not supplied
 
 ## Required manual review

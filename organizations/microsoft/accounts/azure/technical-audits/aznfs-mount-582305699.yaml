@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-15T09:47:24+00:00'
-evidence_fingerprint: 34c99aeb2adba912298aefbe386d59ea0399e7c224936803a9a876cb76c4becc
+generated_at: '2026-12-16T22:05:47+00:00'
+evidence_fingerprint: 68878066efafbade39f8f1db4ee8c77bc9e7c40c6c6073312383c38a928411cf
 repository_metadata:
   company: Microsoft
   account: Azure
@@ -40,7 +40,11 @@ analysis:
     Blob NFSv3 mounts and provision of a secure communication channel for Azure File NFSv4 mounts:'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - C++
+    - Shell
+    - C
+    - CMake
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -82,7 +86,11 @@ evidence_sources:
   blob_sha: d5b8f119c9835ce790c41246c8795b5319c55af7
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C++: 1170572
+    Shell: 272814
+    C: 32486
+    CMake: 20548
 - type: Git tree
   status: captured
   sha: 70544f987c6136ef9124115587f1b5b1fa8515d6

@@ -6,8 +6,8 @@
 - Repository: [microsoft/fabric-event-streams](https://github.com/microsoft/fabric-event-streams)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/fabric-event-streams/blob/main/README.md)
-- README blob SHA: 58d4c03c5dd6b15f8a5bd33a23fcecca07e78f65
-- README bytes captured: 1292
+- README blob SHA: 0028b68d3d4a70a50182a4f6b8976c555822cdc0
+- README bytes captured: 1710
 - README truncated at capture limit: False
 - Repository ID: 884169352
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T22:32:46+00:00
+- Captured: 2026-12-16T20:10:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,6 +35,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - What's Inside
 - API Templates
 - Use Case
+- Custom Stream Connector
 - References
 
 ## README section evidence excerpts
@@ -51,16 +52,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
+| Java | 243,789 |
+| PowerShell | 47,412 |
+| Shell | 22,116 |
 | JavaScript | 14,972 |
+| Dockerfile | 612 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- No recognised manifests found or captured
+- Custom Stream Connector/starter-kit/pom.xml (capture: captured) — dependency clues: connect-api, connect-json, connect-runtime, exec-maven-plugin, junit-jupiter, maven-antrun-plugin, maven-assembly-plugin, maven-compiler-plugin, maven-failsafe-plugin, maven-jar-plugin, maven-surefire-plugin, slf4j-api, slf4j-simple, starter-source-connector
+- Custom Stream Connector/examples/usgs-earthquakes/pom.xml (capture: captured) — dependency clues: connect-api, connect-json, connect-runtime, exec-maven-plugin, json, junit-jupiter, maven-antrun-plugin, maven-assembly-plugin, maven-compiler-plugin, maven-failsafe-plugin, maven-jar-plugin, maven-surefire-plugin, slf4j-api, slf4j-simple, usgs-earthquake-source-connector
 
 - Manifest scan truncated by GitHub: False
-- Manifest capture state: none_found
+- Manifest capture state: captured
 
 ## Lifecycle metadata
 
@@ -69,9 +75,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 6
-- Forks at capture: 7
-- Last updated: 2026-08-20T20:47:14Z
-- Last pushed: 2026-04-21T07:27:14Z
+- Forks at capture: 9
+- Last updated: 2026-12-08T15:27:46Z
+- Last pushed: 2026-12-10T12:54:18Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T04:24:04+00:00
+- Captured: 2026-12-16T21:34:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,9 +48,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 1,044,334 |
-| PowerShell | 2,468 |
-| Pawn | 1,517 |
+| Rust | 1,102,036 |
+| PowerShell | 2,837 |
+| Pawn | 1,518 |
 | Shell | 169 |
 | C | 83 |
 
@@ -60,7 +60,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - Cargo.toml (capture: captured)
 - rust-symcrypt/Cargo.toml (capture: captured) — dependency clues: hex, libc, symcrypt-sys
-- symcrypt-bindgen/Cargo.toml (capture: captured) — dependency clues: anyhow, bindgen, cmd_lib, regex, serde_json
+- symcrypt-bindgen/Cargo.toml (capture: captured) — dependency clues: bindgen, cmd_lib, regex, serde_json
 - symcrypt-sys/Cargo.toml (capture: captured) — dependency clues: libc
 
 - Manifest scan truncated by GitHub: False
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 73
 - Forks at capture: 18
 - Last updated: 2026-10-13T23:30:23Z
-- Last pushed: 2026-12-02T21:23:46Z
+- Last pushed: 2026-12-10T19:20:37Z
 - Topics: Not supplied
 
 ## Required manual review

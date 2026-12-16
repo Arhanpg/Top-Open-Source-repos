@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T05:44:36+00:00
+- Captured: 2026-12-16T21:39:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 602
-- Forks at capture: 209
-- Last updated: 2026-12-03T18:15:26Z
-- Last pushed: 2026-12-03T22:49:00Z
+- Stars at capture: 603
+- Forks at capture: 211
+- Last updated: 2026-12-07T20:33:33Z
+- Last pushed: 2026-12-06T12:52:19Z
 - Topics: analysis-services, analysis-services-tabular, dax, jupyter-notebook, microsoftfabric, powerbi, python
 
 ## Required manual review

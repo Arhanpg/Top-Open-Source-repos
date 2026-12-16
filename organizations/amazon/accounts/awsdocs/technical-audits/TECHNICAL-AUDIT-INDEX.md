@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-16T08:15:10+00:00
+Updated: 2026-12-16T22:09:39+00:00
 
 ## Status counts
 
-- evidence_only: 209
+- evidence_only: 217
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -219,5 +219,13 @@ Updated: 2026-12-16T08:15:10+00:00
 | aws-opsworks-user-guide-119575417 | evidence_only | [aws-opsworks-user-guide-119575417.md](aws-opsworks-user-guide-119575417.md) | [aws-opsworks-user-guide-119575417.yaml](aws-opsworks-user-guide-119575417.yaml) |
 | aws-organizations-docs-110872158 | evidence_only | [aws-organizations-docs-110872158.md](aws-organizations-docs-110872158.md) | [aws-organizations-docs-110872158.yaml](aws-organizations-docs-110872158.yaml) |
 | aws-panorama-developer-guide-263419169 | evidence_only | [aws-panorama-developer-guide-263419169.md](aws-panorama-developer-guide-263419169.md) | [aws-panorama-developer-guide-263419169.yaml](aws-panorama-developer-guide-263419169.yaml) |
+| aws-parallelcluster-user-guide-191422104 | evidence_only | [aws-parallelcluster-user-guide-191422104.md](aws-parallelcluster-user-guide-191422104.md) | [aws-parallelcluster-user-guide-191422104.yaml](aws-parallelcluster-user-guide-191422104.yaml) |
+| aws-personal-health-dashboard-123958565 | evidence_only | [aws-personal-health-dashboard-123958565.md](aws-personal-health-dashboard-123958565.md) | [aws-personal-health-dashboard-123958565.yaml](aws-personal-health-dashboard-123958565.yaml) |
+| aws-php-developers-guide-123612892 | evidence_only | [aws-php-developers-guide-123612892.md](aws-php-developers-guide-123612892.md) | [aws-php-developers-guide-123612892.yaml](aws-php-developers-guide-123612892.yaml) |
+| aws-powershell-user-guide-65758135 | evidence_only | [aws-powershell-user-guide-65758135.md](aws-powershell-user-guide-65758135.md) | [aws-powershell-user-guide-65758135.yaml](aws-powershell-user-guide-65758135.yaml) |
+| aws-pricing-calculator-user-guide-167048502 | evidence_only | [aws-pricing-calculator-user-guide-167048502.md](aws-pricing-calculator-user-guide-167048502.md) | [aws-pricing-calculator-user-guide-167048502.yaml](aws-pricing-calculator-user-guide-167048502.yaml) |
+| aws-private-ca-user-guide-146626113 | evidence_only | [aws-private-ca-user-guide-146626113.md](aws-private-ca-user-guide-146626113.md) | [aws-private-ca-user-guide-146626113.yaml](aws-private-ca-user-guide-146626113.yaml) |
+| aws-proton-administrator-guide-321435372 | evidence_only | [aws-proton-administrator-guide-321435372.md](aws-proton-administrator-guide-321435372.md) | [aws-proton-administrator-guide-321435372.yaml](aws-proton-administrator-guide-321435372.yaml) |
+| aws-proton-user-guide-321439608 | evidence_only | [aws-proton-user-guide-321439608.md](aws-proton-user-guide-321439608.md) | [aws-proton-user-guide-321439608.yaml](aws-proton-user-guide-321439608.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

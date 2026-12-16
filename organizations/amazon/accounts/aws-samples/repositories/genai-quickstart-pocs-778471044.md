@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-12T02:40:21+00:00
+- Captured: 2026-12-16T19:14:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,9 +68,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | HTML | 11,434,803 |
 | Python | 3,110,395 |
 | Jupyter Notebook | 1,221,996 |
-| JavaScript | 243,566 |
+| JavaScript | 280,662 |
 | TypeScript | 195,116 |
-| Shell | 111,251 |
+| Shell | 114,054 |
 | PowerShell | 37,131 |
 | C# | 18,516 |
 | CSS | 12,614 |
@@ -101,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 408
 - Forks at capture: 164
 - Last updated: 2026-11-30T13:19:25Z
-- Last pushed: 2026-12-03T15:52:26Z
+- Last pushed: 2026-12-06T23:50:57Z
 - Topics: Not supplied
 
 ## Required manual review

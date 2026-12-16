@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:49:25+00:00
+- Captured: 2026-12-16T19:29:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 3,896,790 |
+| C# | 3,704,206 |
 | Java | 14,602 |
 | PowerShell | 8,092 |
 | Python | 3,814 |
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 565
-- Forks at capture: 145
-- Last updated: 2026-12-06T07:51:13Z
-- Last pushed: 2026-12-02T22:00:16Z
+- Stars at capture: 566
+- Forks at capture: 146
+- Last updated: 2026-12-09T05:09:26Z
+- Last pushed: 2026-12-10T04:53:57Z
 - Topics: dependencies, package-management, sbom, software-bill-of-materials, software-composition-analysis, static-analysis
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [microsoft/SimpleL7Proxy](https://github.com/microsoft/SimpleL7Proxy)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/SimpleL7Proxy/blob/main/README.md)
-- README blob SHA: 3531d04f33e2364ff5d255488ff2e1e1d6ca224d
-- README bytes captured: 2671
+- README blob SHA: 4a7e3c1c1842cfb4791427040aeeef7ceb223eae
+- README bytes captured: 2935
 - README truncated at capture limit: False
 - Repository ID: 852333704
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T06:21:24+00:00
+- Captured: 2026-12-16T21:42:20+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Depending on whether you are serving live users, high-priority business workflows, or low-priority background jobs, you will likely want control over when, where, and how
+> AI backends are unlike other internet services: 429's are normal, unstable regions are expected, costs can quickly overrun budgets, models eventually reach end of life
 
 ### README headings
 
@@ -46,7 +46,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Introduction: SimpleL7Proxy
 
-> Depending on whether you are serving live users, high-priority business workflows, or low-priority background jobs, you will likely want control over when, where, and how
+> AI backends are unlike other internet services: 429's are normal, unstable regions are expected, costs can quickly overrun budgets, models eventually reach end of life
 
 ## GitHub language statistics
 
@@ -86,9 +86,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 22
-- Forks at capture: 12
+- Forks at capture: 11
 - Last updated: 2026-10-30T15:35:18Z
-- Last pushed: 2026-11-30T14:21:11Z
+- Last pushed: 2026-12-11T21:41:49Z
 - Topics: Not supplied
 
 ## Required manual review

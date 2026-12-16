@@ -6,8 +6,8 @@
 - Repository: [microsoft/fabric-analytics-roadshow-lab](https://github.com/microsoft/fabric-analytics-roadshow-lab)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/fabric-analytics-roadshow-lab/blob/main/README.md)
-- README blob SHA: 2a5ebc30d6399dbf23a27b5b27498554dd1478b4
-- README bytes captured: 3528
+- README blob SHA: e345236d750b95b1cef4555f3347bd8729181043
+- README bytes captured: 6346
 - README truncated at capture limit: False
 - Repository ID: 1118652943
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T22:25:54+00:00
+- Captured: 2026-12-16T20:09:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,6 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Agenda (approx.)
 - Install the Lab in Fabric (Notebook, 2 cells)
+- Spark runtime and libraries
 - What You Will Build
 - Scenario
 - Lab Flow
@@ -56,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 75,264 |
+| Python | 102,828 |
 | TSQL | 69,927 |
 
 ## Build and dependency manifest paths
@@ -75,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 10
-- Forks at capture: 9
+- Forks at capture: 10
 - Last updated: 2026-11-09T14:12:05Z
-- Last pushed: 2026-05-05T14:27:22Z
+- Last pushed: 2026-12-09T16:51:58Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:21:27+00:00
+- Generated: 2026-12-16T22:05:31+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Package.swift, Package@swift-5.7.swift, Package@swift-5.8.swift, Sources/_CAsyncSequenceValidationSupport/_CAsyncSequenceValidationSupport.h
 - Git tree state: captured
-- Evidence fingerprint: e70b1b52a2f8e7539745f234a75f12c6941c8cf838645b62bbfb4b47cef17282
+- Evidence fingerprint: 6134d946bce80b0e85e6f853d308ac30d262013db7efecc63395a3a2ebcade6f
 
 ## Unverified / unknown
 

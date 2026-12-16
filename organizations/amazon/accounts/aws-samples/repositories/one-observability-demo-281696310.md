@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T23:43:48+00:00
+- Captured: 2026-12-16T19:24:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,10 +65,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 676,623 |
+| TypeScript | 707,728 |
 | Rust | 471,860 |
-| Python | 290,192 |
-| Shell | 210,694 |
+| Python | 300,291 |
+| Shell | 211,679 |
 | Go | 100,965 |
 | JavaScript | 91,403 |
 | HTML | 88,147 |
@@ -98,10 +98,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 277
-- Forks at capture: 187
-- Last updated: 2026-11-06T16:19:01Z
-- Last pushed: 2026-11-24T14:43:00Z
+- Stars at capture: 278
+- Forks at capture: 189
+- Last updated: 2026-12-11T16:42:31Z
+- Last pushed: 2026-12-08T20:56:59Z
 - Topics: amazon-api-gateway, amazon-ecs, amazon-eks, amazon-sns, amazon-sqs, aws, aws-lambda, aws-xray, awsfargate, awstepfunctions, cloudwatch, csharp, golang, java, nodejs, observability, observability-demo, opentelemetry, python, servicelens
 
 ## Required manual review

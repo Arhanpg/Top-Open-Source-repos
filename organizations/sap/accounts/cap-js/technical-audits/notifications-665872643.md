@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:41:37+00:00
+- Generated: 2026-12-16T21:56:15+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, tests/bookshop/package.json
 - Sampled source files: lib/build.js, lib/compile.js, lib/notificationTypes.js, lib/utils.js
 - Git tree state: captured
-- Evidence fingerprint: 61e470e58ecde8ccaed7fd79b4260abb02a7625352372e36970daf7caf06595a
+- Evidence fingerprint: 4bcaaff66b9b20a9164bda6e4236193cf99a118e47396d7e63e0bf1f0cef39b7
 
 ## Unverified / unknown
 

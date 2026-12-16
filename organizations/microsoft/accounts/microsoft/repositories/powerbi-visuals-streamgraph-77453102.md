@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T01:08:53+00:00
+- Captured: 2026-12-16T21:19:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,7 +48,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 180,373 |
+| TypeScript | 200,820 |
 | JavaScript | 2,094 |
 | Less | 1,975 |
 
@@ -70,7 +70,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 21
 - Forks at capture: 32
 - Last updated: 2026-10-03T21:06:28Z
-- Last pushed: 2026-11-03T13:30:59Z
+- Last pushed: 2026-12-13T08:11:39Z
 - Topics: powerbi, powerbi-visuals, powerbi-visuals-streamgraph
 
 ## Required manual review

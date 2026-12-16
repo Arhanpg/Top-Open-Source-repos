@@ -6,8 +6,8 @@
 - Repository: [Azure/azure-sdk-tools](https://github.com/Azure/azure-sdk-tools)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/azure-sdk-tools/blob/main/README.md)
-- README blob SHA: 836218b76f0180327ee6bc88909455709cfb19c8
-- README bytes captured: 4843
+- README blob SHA: f738e021571f7ccf2671e19cf0586d2277f9c53a
+- README bytes captured: 4374
 - README truncated at capture limit: False
 - Repository ID: 170592186
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:27:58+00:00
+- Captured: 2026-12-16T19:05:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,24 +49,24 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 10,238,409 |
-| Python | 4,072,025 |
-| TypeScript | 2,050,127 |
-| PowerShell | 1,743,479 |
+| C# | 10,299,989 |
+| Python | 3,020,059 |
+| TypeScript | 2,077,114 |
+| PowerShell | 1,767,856 |
 | Java | 384,950 |
 | C++ | 260,191 |
-| TypeSpec | 211,091 |
-| HTML | 132,945 |
+| TypeSpec | 202,969 |
+| HTML | 131,727 |
 | Go | 97,938 |
-| Bicep | 90,635 |
-| JavaScript | 59,826 |
+| Bicep | 89,875 |
+| JavaScript | 59,632 |
 | CMake | 26,615 |
 | Go Template | 16,028 |
-| Shell | 14,429 |
-| Dockerfile | 9,012 |
+| Shell | 14,392 |
+| Dockerfile | 10,245 |
 | CSS | 6,089 |
 | Rust | 3,827 |
-| Batchfile | 3,179 |
+| Batchfile | 3,153 |
 | Handlebars | 2,353 |
 
 ## Build and dependency manifest paths
@@ -92,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 134
 - Forks at capture: 261
 - Last updated: 2026-11-20T19:14:03Z
-- Last pushed: 2026-12-06T07:34:56Z
+- Last pushed: 2026-12-13T03:31:52Z
 - Topics: Not supplied
 
 ## Required manual review

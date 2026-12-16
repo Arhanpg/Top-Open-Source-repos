@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T22:04:51+00:00'
+evidence_fingerprint: 1c31ff727da123288a308ccf2950ccb8745e04668487df5fefed5b49827aaefc
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-cisco-secure-firewall
+  repository_id: 760848936
+  url: https://github.com/aws-ia/terraform-cisco-secure-firewall
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-08T16:17:01Z'
+  stars: 0
+  readme_url: https://github.com/aws-ia/terraform-cisco-secure-firewall/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 52320e31c098034f138c05baa3a48a2d2f7fa69a
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  source_files_inspected:
+  - .config/functional_tests/post-entrypoint-helpers.sh
+  - .config/functional_tests/pre-entrypoint-helpers.sh
+  - .config/static_tests/post-entrypoint-helpers.sh
+  - .config/static_tests/pre-entrypoint-helpers.sh
+  repository_tree:
+    status: captured
+    sha: 516de61cbb71da7d0ca7643cb5b110003516f4f7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This solution can be used to learn how to deploy Cisco Secure Firewall in an AWS environment as target
+    devices to AWS Gateway Loadbalancer in order to inspect traffic to and from the applications running in AWS
+    based on the usecases. The solution makes use of Cisco Secure Firewall AWS Terraform module, AWS Terraform provider,
+    Cisco FMC Terraform provider and CDO Terraform to deploy the required resources, register the deployed FTDv
+    instances to FMC (FMCv in AWS or cdFMC) and configure the required features on FMC.
+  why_used: This solution can be used to learn how to deploy Cisco Secure Firewall in an AWS environment as target
+    devices to AWS Gateway Loadbalancer in order to inspect traffic to and from the applications running in AWS
+    based on the usecases. The solution makes use of Cisco Secure Firewall AWS Terraform module, AWS Terraform provider,
+    Cisco FMC Terraform provider and CDO Terraform to deploy the required resources, register the deployed FTDv
+    instances to FMC (FMCv in AWS or cdFMC) and configure the required features on FMC.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Go
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .config/functional_tests/post-entrypoint-helpers.sh,
+    .config/functional_tests/pre-entrypoint-helpers.sh, .config/static_tests/post-entrypoint-helpers.sh, .config/static_tests/pre-entrypoint-helpers.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-cisco-secure-firewall/blob/main/README.md
+  path: README.md
+  blob_sha: 52320e31c098034f138c05baa3a48a2d2f7fa69a
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: 66e532dabffd8d1235d91717c4460f257cacb956
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 65b750142539770f9ed874376849368441677f7e
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: 11e2da9f832797db275356d29ba03caf08c12eda
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 85885
+    Go: 17985
+    Shell: 12931
+    Dockerfile: 2180
+- type: Git tree
+  status: captured
+  sha: 516de61cbb71da7d0ca7643cb5b110003516f4f7
+  truncated: false
+- type: source_file
+  path: .config/functional_tests/post-entrypoint-helpers.sh
+  blob_sha: 9ed42cda12113736d813154c03be510d418806cf
+  retrieved: true
+- type: source_file
+  path: .config/functional_tests/pre-entrypoint-helpers.sh
+  blob_sha: f31b0f0aaad5d12e075498cafc37b70e76e97658
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/post-entrypoint-helpers.sh
+  blob_sha: 25fbae1aa44f0e84ef79b958b3e5a8f9dd55800b
+  retrieved: true
+- type: source_file
+  path: .config/static_tests/pre-entrypoint-helpers.sh
+  blob_sha: d24d7a6d08f7a444e1488c8e26a60f6356a7d3cc
+  retrieved: true

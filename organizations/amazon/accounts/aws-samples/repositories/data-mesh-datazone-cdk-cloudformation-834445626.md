@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-04T22:33:39+00:00
+- Captured: 2026-12-16T19:07:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,10 +79,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
+| TypeScript | 90,683 |
 | Python | 83,885 |
-| TypeScript | 83,376 |
 | Shell | 8,042 |
-| JavaScript | 7,307 |
 
 ## Build and dependency manifest paths
 
@@ -103,8 +102,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT-0
 - Stars at capture: 10
 - Forks at capture: 5
-- Last updated: 2026-06-25T12:13:49Z
-- Last pushed: 2026-07-23T23:55:02Z
+- Last updated: 2026-12-12T10:46:53Z
+- Last pushed: 2026-12-12T09:46:57Z
 - Topics: cdk, cloudformation, data-management, data-mesh, datazone
 
 ## Required manual review

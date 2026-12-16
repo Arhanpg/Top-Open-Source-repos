@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-08T07:42:32+00:00'
-evidence_fingerprint: 4fee1f25b163204469b2afcd854f97dfd8ed018856302e1ba216218a6c092125
+generated_at: '2026-12-16T21:45:35+00:00'
+evidence_fingerprint: 9e00315c6f36e0fe6cae8cc00f0802fa7a7d5b1c32145c30f7280e4ef0b3abd9
 repository_metadata:
   company: NVIDIA
   account: rapidsai
@@ -14,18 +14,18 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-02T00:29:23Z'
+  pushed_at: '2026-12-09T21:54:07Z'
   stars: 3
   readme_url: https://github.com/rapidsai/gqe-bench/blob/main/README.md
   readme_path: README.md
-  readme_sha: 984d6a82f8e49e1c260d98a1cbd3b242f93fe746
+  readme_sha: a079d6117369aa3a25efe0d66aa1850edf926e6c
   manifest_paths:
   - CMakeLists.txt
   - pyproject.toml
   - database_benchmarking_tools/pyproject.toml
   - docs/Makefile
+  - scripts/tpch_datagen/native/CMakeLists.txt
   - src/gqe_bench/nvtx_plugin/CMakeLists.txt
-  - src/gqe_bench/nvtx_plugin/cupti_wrappers/CMakeLists.txt
   source_files_inspected:
   - src/gqe_bench/cli.py
   - src/gqe_bench/server.py
@@ -33,7 +33,7 @@ repository_metadata:
   - src/gqe_bench/arguments.py
   repository_tree:
     status: captured
-    sha: 703a8e04c5697b8fa207257a545e9cfb2674b180
+    sha: 66ffb17d15bd3b54f87d0ecfb4ebf09ae1ddf470
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -56,7 +56,9 @@ analysis:
     - numpy
     - nvidia-ml-py
     - pandas
+    - pyhwloc
     - sqlglot
+    - tpchgen-cli
     build_and_package_tools:
     - CMake configuration
     - Python project manifest
@@ -85,15 +87,15 @@ evidence_sources:
 - type: README
   url: https://github.com/rapidsai/gqe-bench/blob/main/README.md
   path: README.md
-  blob_sha: 984d6a82f8e49e1c260d98a1cbd3b242f93fe746
+  blob_sha: a079d6117369aa3a25efe0d66aa1850edf926e6c
   retrieved: true
 - type: manifest
   path: CMakeLists.txt
-  blob_sha: 283e1ed679e548871eb983edaa3a1451f1e2b7b1
+  blob_sha: 74bb02652f58037ec4c892916062bc1081a27943
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: da7acf0474aacac25df785c796446569f37fbb11
+  blob_sha: e0df545883f77b7bc87c58454a2f8fda0881f3ba
   retrieved: true
 - type: manifest
   path: database_benchmarking_tools/pyproject.toml
@@ -104,26 +106,26 @@ evidence_sources:
   blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
   retrieved: true
 - type: manifest
+  path: scripts/tpch_datagen/native/CMakeLists.txt
+  blob_sha: 5d0a7b9cb00cc9f0e8b74e47dc0ad38070aa25ef
+  retrieved: true
+- type: manifest
   path: src/gqe_bench/nvtx_plugin/CMakeLists.txt
   blob_sha: c70047f816259644753ef9e5a0afad40e595d3ed
   retrieved: true
-- type: manifest
-  path: src/gqe_bench/nvtx_plugin/cupti_wrappers/CMakeLists.txt
-  blob_sha: 87a748c7207459601314dc569e06e69fb41299c7
-  retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 658543
-    C++: 185371
-    CMake: 27859
+    Python: 771318
+    C++: 192675
+    CMake: 30261
     Cuda: 2075
 - type: Git tree
   status: captured
-  sha: 703a8e04c5697b8fa207257a545e9cfb2674b180
+  sha: 66ffb17d15bd3b54f87d0ecfb4ebf09ae1ddf470
   truncated: false
 - type: source_file
   path: src/gqe_bench/cli.py
-  blob_sha: d6f3624083b6aae6cc31d081115883794f02d287
+  blob_sha: 2d6f3162a927f54fd5d2ac09737e740624efbbfa
   retrieved: true
 - type: source_file
   path: src/gqe_bench/server.py
@@ -135,5 +137,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: src/gqe_bench/arguments.py
-  blob_sha: 51c7a1956d66211c13554f801eb69a17763875ae
+  blob_sha: e68d09283d8bc4f5625f272c21c1435d123c0546
   retrieved: true

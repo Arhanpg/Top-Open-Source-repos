@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-16T08:15:13+00:00
+Updated: 2026-12-16T22:09:41+00:00
 
 ## Status counts
 
-- evidence_only: 156
+- evidence_only: 161
 
 ## Repository dossiers
 
@@ -164,5 +164,10 @@ Updated: 2026-12-16T08:15:13+00:00
 | fsm-extension-sample-250579910 | evidence_only | [fsm-extension-sample-250579910.md](fsm-extension-sample-250579910.md) | [fsm-extension-sample-250579910.yaml](fsm-extension-sample-250579910.yaml) |
 | fundamental-ngx-sample-apps-210413709 | evidence_only | [fundamental-ngx-sample-apps-210413709.md](fundamental-ngx-sample-apps-210413709.md) | [fundamental-ngx-sample-apps-210413709.yaml](fundamental-ngx-sample-apps-210413709.yaml) |
 | gateway-odata-v4-368914950 | evidence_only | [gateway-odata-v4-368914950.md](gateway-odata-v4-368914950.md) | [gateway-odata-v4-368914950.yaml](gateway-odata-v4-368914950.yaml) |
+| generative-ai-codejam-791321959 | evidence_only | [generative-ai-codejam-791321959.md](generative-ai-codejam-791321959.md) | [generative-ai-codejam-791321959.yaml](generative-ai-codejam-791321959.yaml) |
 | github-464904570 | evidence_only | [github-464904570.md](github-464904570.md) | [github-464904570.yaml](github-464904570.yaml) |
+| hana-apl-apis-runtimes-452747349 | evidence_only | [hana-apl-apis-runtimes-452747349.md](hana-apl-apis-runtimes-452747349.md) | [hana-apl-apis-runtimes-452747349.yaml](hana-apl-apis-runtimes-452747349.yaml) |
+| hana-cf-get-started-trial-212189542 | evidence_only | [hana-cf-get-started-trial-212189542.md](hana-cf-get-started-trial-212189542.md) | [hana-cf-get-started-trial-212189542.yaml](hana-cf-get-started-trial-212189542.yaml) |
+| hana-cli-claude-plugin-1219448593 | evidence_only | [hana-cli-claude-plugin-1219448593.md](hana-cli-claude-plugin-1219448593.md) | [hana-cli-claude-plugin-1219448593.yaml](hana-cli-claude-plugin-1219448593.yaml) |
+| hana-cli-vscode-mcp-1220043167 | evidence_only | [hana-cli-vscode-mcp-1220043167.md](hana-cli-vscode-mcp-1220043167.md) | [hana-cli-vscode-mcp-1220043167.yaml](hana-cli-vscode-mcp-1220043167.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

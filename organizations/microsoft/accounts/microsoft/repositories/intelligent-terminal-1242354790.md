@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T08:43:26+00:00
+- Captured: 2026-12-16T20:34:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,9 +80,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 18,703,281 |
-| Rust | 8,325,595 |
-| PowerShell | 3,968,838 |
+| C++ | 18,759,839 |
+| Rust | 8,583,577 |
+| PowerShell | 3,987,488 |
 | C# | 531,690 |
 | C | 249,060 |
 | JavaScript | 141,152 |
@@ -114,10 +114,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 2314
-- Forks at capture: 189
-- Last updated: 2026-12-05T13:54:49Z
-- Last pushed: 2026-12-04T02:38:07Z
+- Stars at capture: 2366
+- Forks at capture: 195
+- Last updated: 2026-12-13T13:38:54Z
+- Last pushed: 2026-12-11T13:22:39Z
 - Topics: acp, agent, agent-client-protocol, agentic-ai, ai, cli, command-line, console, copilot, terminal, windows, windows-terminal
 
 ## Required manual review

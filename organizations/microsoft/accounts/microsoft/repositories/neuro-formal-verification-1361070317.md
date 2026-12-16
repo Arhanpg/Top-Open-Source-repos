@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:43:18+00:00
+- Captured: 2026-12-16T21:01:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 17
-- Forks at capture: 7
-- Last updated: 2026-12-05T00:33:02Z
-- Last pushed: 2026-12-05T02:49:04Z
+- Stars at capture: 20
+- Forks at capture: 8
+- Last updated: 2026-12-13T13:06:09Z
+- Last pushed: 2026-12-11T20:13:18Z
 - Topics: ai-agents, automated-reasoning, code-review, dafny, formal-code-reasoning, formal-methods, formal-verification, github-agentic-workflows, intent-formalization, language-agnostic-verification, large-language-models, lean, neuro-formal-verification, program-verification, research-artifact
 
 ## Required manual review

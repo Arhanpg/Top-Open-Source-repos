@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:07:20+00:00
+- Generated: 2026-12-16T21:54:55+00:00
 
 ## Project purpose
 
@@ -60,7 +60,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml
 - Sampled source files: src/com/amazon/kinesis/streaming/agent/Agent.java, src/com/amazon/kinesis/streaming/agent/AgentAWSCredentialsProvider.java, src/com/amazon/kinesis/streaming/agent/AgentAWSCredentialsProviderChain.java, src/com/amazon/kinesis/streaming/agent/AgentContext.java
 - Git tree state: captured
-- Evidence fingerprint: 50559486435a9080b7f598321880b5f99950300c487a6849919831a9c6e902f0
+- Evidence fingerprint: 0361c16f537478c167b4a8c7f5c195fea80027cadbbceff64d46eee1cea2f265
 
 ## Unverified / unknown
 

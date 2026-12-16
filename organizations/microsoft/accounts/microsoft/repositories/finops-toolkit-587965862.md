@@ -6,8 +6,8 @@
 - Repository: [microsoft/finops-toolkit](https://github.com/microsoft/finops-toolkit)
 - Default branch: dev
 - README: [Open upstream README](https://github.com/microsoft/finops-toolkit/blob/dev/README.md)
-- README blob SHA: c89c705715e1193daa1cbf45fcb867c503c4e754
-- README bytes captured: 52134
+- README blob SHA: cbb1a0c13b80e9a1792efe5ac6fd95a1ddb0dc00
+- README bytes captured: 52508
 - README truncated at capture limit: False
 - Repository ID: 587965862
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T08:02:23+00:00
+- Captured: 2026-12-16T20:14:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,8 +53,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PowerShell | 25,179,843 |
-| Bicep | 742,732 |
+| PowerShell | 25,344,733 |
+| Bicep | 745,150 |
 | Power Query | 51,122 |
 | JavaScript | 38,551 |
 | TSQL | 16,897 |
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 633
-- Forks at capture: 274
-- Last updated: 2026-12-04T09:28:08Z
-- Last pushed: 2026-12-05T13:20:46Z
+- Stars at capture: 637
+- Forks at capture: 276
+- Last updated: 2026-12-09T18:26:11Z
+- Last pushed: 2026-12-13T07:55:11Z
 - Topics: azure, azure-cost-management, cost-management, finops, microsoft-cloud
 
 ## Required manual review

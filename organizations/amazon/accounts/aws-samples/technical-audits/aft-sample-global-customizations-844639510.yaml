@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T22:08:27+00:00'
+evidence_fingerprint: 8336f92a1741910a1f4518a41f08761a5e340a3d73303a1f89e4d73715e2bcd7
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/aft-sample-global-customizations
+  repository_id: 844639510
+  url: https://github.com/aws-samples/aft-sample-global-customizations
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-22T15:02:44Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/aft-sample-global-customizations/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e83f340e934ef34af6cc07807a486f4690d0b56b
+  manifest_paths:
+  - api_helpers/python/requirements.txt
+  source_files_inspected:
+  - api_helpers/post-api-helpers.sh
+  - api_helpers/pre-api-helpers.sh
+  repository_tree:
+    status: captured
+    sha: 21776781c050a7ae2dd0da963ceaf529f5522041
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Sample repository and customization for AWS Control Tower Account Factory for Terraform (AFT).
+  why_used: Sample repository and customization for AWS Control Tower Account Factory for Terraform (AFT).
+  core_features: []
+  technology_stack:
+    languages:
+    - Jinja
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api_helpers/post-api-helpers.sh,
+    api_helpers/pre-api-helpers.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/aft-sample-global-customizations/blob/main/README.md
+  path: README.md
+  blob_sha: e83f340e934ef34af6cc07807a486f4690d0b56b
+  retrieved: true
+- type: manifest
+  path: api_helpers/python/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    Jinja: 909
+    HCL: 189
+    Shell: 93
+- type: Git tree
+  status: captured
+  sha: 21776781c050a7ae2dd0da963ceaf529f5522041
+  truncated: false
+- type: source_file
+  path: api_helpers/post-api-helpers.sh
+  blob_sha: 603f3289978c753807bb08b876ac58d03e888a26
+  retrieved: true
+- type: source_file
+  path: api_helpers/pre-api-helpers.sh
+  blob_sha: b34f82e62b176a27144c2f771822ba6dfcd35126
+  retrieved: true

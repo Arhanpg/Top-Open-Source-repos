@@ -5,12 +5,12 @@
 - Repository: https://github.com/MicrosoftDocs/azure-monitor-docs
 - Default branch: main
 - Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-12-13T09:04:58+00:00
+- Confidence: low
+- Generated: 2026-12-16T22:02:42+00:00
 
 ## Project purpose
 
-This project has adopted the Microsoft Open Source Code of Conduct. For more information see the Code of Conduct FAQ or contact opencode@microsoft.com with any additional questions or comments.
+Open source documentation repository for Azure monitor-related services. All content in this repository is published to learn.microsoft.com.
 
 ## Why this project is used
 
@@ -49,8 +49,8 @@ No explicit limitations extracted; this does not mean none exist.
 - README SHA: 824a7c6d569a5b6bdddf8e1ee9d0f166fa81cf89
 - Manifests: none
 - Sampled source files: none
-- Git tree state: captured
-- Evidence fingerprint: 5d79d4c7a8b98651f6700008f0323f50ac42c10bb93ecbbfc84e709ede884562
+- Git tree state: unavailable_or_empty
+- Evidence fingerprint: 33d6e3c72ab4a745158441a6482966f745f9534ca8c950c3ab8d79762b67358a
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: mainline
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T02:11:31+00:00
+- Generated: 2026-12-16T21:50:49+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws/amazon-ssm-agent/blob/mainline/README.md
-- README SHA: e8cbf9b6cecfbdf4542dab9689ce5e602b8ffc45
+- README SHA: f64b46964cce799a166e38fe58a2b5695101dc28
 - Manifests: Dockerfile, go.mod, makefile, extra/aws-sdk-go-v2/go.mod, extra/aws-sdk-go-v2/Makefile, extra/lockfile/go.mod
 - Sampled source files: extra/aws-sdk-go-v2/internal/codegen/cmd/defaultsconfig/main.go, extra/aws-sdk-go-v2/internal/codegen/cmd/defaultsmode/main.go, extra/aws-sdk-go-v2/internal/repotools/cmd/docextractor/main.go, extra/aws-sdk-go-v2/internal/repotools/cmd/eachmodule/main.go
 - Git tree state: captured
-- Evidence fingerprint: 3df19b8f8f225a07e0138e6798e896e6feed82b1baaed66dfbeef722213d0c74
+- Evidence fingerprint: ebc825f3a2728d519437d172b0a39b209237d9bf7d6e9d7411929b88be8ee09f
 
 ## Unverified / unknown
 

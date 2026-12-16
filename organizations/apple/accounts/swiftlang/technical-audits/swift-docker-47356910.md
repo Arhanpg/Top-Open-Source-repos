@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T08:55:10+00:00
+- Generated: 2026-12-16T21:48:24+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: 3.1/Dockerfile, 4.0/Dockerfile, 4.1/Dockerfile, devContainer/Dockerfile, swift-ci/dependencies/requirements.txt, swift-ci/swift-docc-render/Dockerfile
 - Sampled source files: ci_test.py, swift-ci/sdks/android/scripts/build.sh, swift-ci/sdks/android/scripts/fetch-source.sh, swift-ci/sdks/android/scripts/install-ndk.sh
 - Git tree state: captured
-- Evidence fingerprint: 0ea515562f7aa81f856d0d9e844cea82101184442f315a8e535c82f61e9fccf5
+- Evidence fingerprint: 805628d124aba77b7eeaeca65f02a9511040ecb94ae9d78fcbe0525f38e74549
 
 ## Unverified / unknown
 

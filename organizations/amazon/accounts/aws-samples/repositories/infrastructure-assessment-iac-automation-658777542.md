@@ -6,8 +6,8 @@
 - Repository: [aws-samples/infrastructure-assessment-iac-automation](https://github.com/aws-samples/infrastructure-assessment-iac-automation)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/infrastructure-assessment-iac-automation/blob/main/README.md)
-- README blob SHA: 059084fa58b96b98d66d956f1331657872c4d5ed
-- README bytes captured: 9129
+- README blob SHA: 167f5227edac1cb5725a05b28e7f4f26d69b3aeb
+- README bytes captured: 9102
 - README truncated at capture limit: False
 - Repository ID: 658777542
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T12:59:10+00:00
+- Captured: 2026-12-16T19:17:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,13 +65,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 21,821 |
+| Python | 25,770 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- requirements.txt (capture: captured) — dependency clues: aws-cdk-lib, constructs
+- requirements.txt (capture: captured) — dependency clues: aws-cdk-lib, cdk-nag, constructs
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 12
 - Forks at capture: 4
 - Last updated: 2025-08-15T01:04:36Z
-- Last pushed: 2026-11-11T12:11:17Z
+- Last pushed: 2026-12-08T06:12:44Z
 - Topics: Not supplied
 
 ## Required manual review

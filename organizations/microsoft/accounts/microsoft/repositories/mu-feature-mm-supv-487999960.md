@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:36:54+00:00
+- Captured: 2026-12-16T20:58:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,7 +49,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | C | 3,024,830 |
 | Rust | 265,354 |
-| Python | 125,354 |
+| Python | 127,521 |
 | Assembly | 118,902 |
 | HTML | 38,237 |
 | Linker Script | 1,156 |
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 66
 - Forks at capture: 38
 - Last updated: 2026-11-04T18:35:18Z
-- Last pushed: 2026-12-05T05:55:23Z
+- Last pushed: 2026-12-11T23:00:01Z
 - Topics: firmware, mu-feature, projectmu, smm, system-management-mode, uefi, uefi-development
 
 ## Required manual review

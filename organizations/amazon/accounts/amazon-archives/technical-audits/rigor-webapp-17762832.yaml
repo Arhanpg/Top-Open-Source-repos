@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T22:07:47+00:00'
+evidence_fingerprint: 5284459487db56ad7cc3142025371c8dc537aaba3039e106da162b84321f40ae
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/rigor-webapp
+  repository_id: 17762832
+  url: https://github.com/amazon-archives/rigor-webapp
+  description: 'ARCHIVED: Web application for viewing and editing content in a Rigor database.'
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-07-25T22:59:03Z'
+  stars: 4
+  readme_url: https://github.com/amazon-archives/rigor-webapp/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ae5632beda08b52827482498c33cfb8bd0d97e37
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - js/package.json
+  source_files_inspected:
+  - plugins/api/static/js/index.js
+  - plugins/catapult/static/js/index.js
+  - plugins/percept_annotations/static/js/index.js
+  - plugins/percept_search_page/static/js/index.js
+  repository_tree:
+    status: captured
+    sha: 99018b71b4d37e74a08f53440c49d0a0359fbbeb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Archived** ============'
+  why_used: 'ARCHIVED: Web application for viewing and editing content in a Rigor database.'
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - Jinja2
+    - Werkzeug
+    - browserify
+    - eslint
+    - jscs
+    - lodash
+    - tape
+    - wsgiref
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: plugins/api/static/js/index.js,
+    plugins/catapult/static/js/index.js, plugins/percept_annotations/static/js/index.js, plugins/percept_search_page/static/js/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/rigor-webapp/blob/master/README.md
+  path: README.md
+  blob_sha: ae5632beda08b52827482498c33cfb8bd0d97e37
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 0382aa22c1ff4da97aae072c67c0f5c742be53f2
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 812c317d6274e44df2abdce497e69a7ea11b20d9
+  retrieved: true
+- type: manifest
+  path: js/package.json
+  blob_sha: 51701b0e4ddac2ca1f6f9ffd6287581fe1fb08a1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 91293
+    Python: 73982
+    CSS: 14485
+    HTML: 4995
+- type: Git tree
+  status: captured
+  sha: 99018b71b4d37e74a08f53440c49d0a0359fbbeb
+  truncated: false
+- type: source_file
+  path: plugins/api/static/js/index.js
+  blob_sha: f9d10843dc31f36cd6574972e980394301c9d900
+  retrieved: true
+- type: source_file
+  path: plugins/catapult/static/js/index.js
+  blob_sha: 701cbeeb3ddd34dc7c4955f5f9b0ff1389b66072
+  retrieved: true
+- type: source_file
+  path: plugins/percept_annotations/static/js/index.js
+  blob_sha: 321e32ab85064cf117c8a278795f83cc30026c9a
+  retrieved: true
+- type: source_file
+  path: plugins/percept_search_page/static/js/index.js
+  blob_sha: 2bd54c9531654a5c12ecfbce5c0932f838898722
+  retrieved: true

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:34:28+00:00
+- Captured: 2026-12-16T19:32:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 204
 - Forks at capture: 85
 - Last updated: 2026-12-02T23:45:58Z
-- Last pushed: 2026-12-04T21:45:46Z
+- Last pushed: 2026-12-10T09:05:18Z
 - Topics: azure, azure-communication-services, communication-application, fluent-ui, microsoft, react, storybook
 
 ## Required manual review

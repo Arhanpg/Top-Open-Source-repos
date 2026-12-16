@@ -6,8 +6,8 @@
 - Repository: [microsoft/CQD-BM-to-eCDN-subnet-mapping](https://github.com/microsoft/CQD-BM-to-eCDN-subnet-mapping)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/CQD-BM-to-eCDN-subnet-mapping/blob/main/README.md)
-- README blob SHA: 3a15fc3508dfd254a7d5f1a703bb70ab9028a0b4
-- README bytes captured: 2045
+- README blob SHA: e4f2bcc1d736c0dca926bf89c98dc59d5c6e73b7
+- README bytes captured: 5735
 - README truncated at capture limit: False
 - Repository ID: 688472997
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T05:32:30+00:00
+- Captured: 2026-12-16T19:40:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -34,6 +34,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - Project
 - Project files
 - Usage
+- Input format
+- Output and cleanup
+- Optional behavior
 - Contributing
 - Trademarks
 
@@ -51,7 +54,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PowerShell | 11,858 |
+| PowerShell | 19,253 |
 
 ## Build and dependency manifest paths
 
@@ -64,14 +67,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: True
+- Archived: False
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 1
-- Forks at capture: 1
-- Last updated: 2026-06-15T08:38:16Z
-- Last pushed: 2024-02-06T18:03:17Z
+- Forks at capture: 2
+- Last updated: 2026-12-09T19:42:58Z
+- Last pushed: 2026-12-09T19:52:01Z
 - Topics: Not supplied
 
 ## Required manual review

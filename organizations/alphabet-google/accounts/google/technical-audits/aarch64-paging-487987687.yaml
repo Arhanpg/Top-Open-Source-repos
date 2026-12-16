@@ -1,47 +1,59 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T02:00:09+00:00'
-evidence_fingerprint: 0b465b71e724a62701cff2dc025ac02f65c4f0a94881d86e395f38b43ac89f52
+generated_at: '2026-12-16T21:46:47+00:00'
+evidence_fingerprint: 5366a546340e0b9aaa4b189e16d114b073ba61cdabcf49e95ba2be429262741b
 repository_metadata:
   company: Alphabet (Google)
   account: google
   full_name: google/aarch64-paging
   repository_id: 487987687
   url: https://github.com/google/aarch64-paging
-  description: A Rust library to manipulate AArch64 VMSA EL1 page tables.
+  description: A Rust library to manipulate AArch64 VMSA page tables.
   default_branch: main
   license_spdx: NOASSERTION
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-16T17:45:00Z'
+  pushed_at: '2026-12-11T21:33:32Z'
   stars: 46
   readme_url: https://github.com/google/aarch64-paging/blob/main/README.md
   readme_path: README.md
   readme_sha: a1cce758da0d019a605a62450edfe63003b86867
   manifest_paths:
   - Cargo.toml
+  - vmtests/Cargo.toml
   source_files_inspected:
   - src/lib.rs
+  - vmtests/src/main.rs
   - src/descriptor.rs
-  - src/idmap.rs
-  - src/linearmap.rs
+  - src/fuzz.rs
   repository_tree:
     status: captured
-    sha: 7120f2090b3968f128857cf53a17f6a51d52cbda
+    sha: 920108706f83e08f2a218067e34bbd73683da498
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
   purpose: This crate provides a library to manipulate page tables conforming to the AArch64 Virtual Memory System
     Architecture.
-  why_used: A Rust library to manipulate AArch64 VMSA EL1 page tables.
+  why_used: A Rust library to manipulate AArch64 VMSA page tables.
   core_features: []
   technology_stack:
     languages:
     - Rust
+    - Shell
+    - Linker Script
     frameworks_and_libraries: []
     dependencies:
+    - aarch64-paging
+    - aarch64-rt
+    - arm-pl011-uart
+    - arm-sysregs
     - bitflags
+    - bolero
+    - buddy_system_allocator
+    - dtoolkit
+    - smccc
+    - spin
     - thiserror
     build_and_package_tools:
     - Cargo manifest
@@ -49,8 +61,8 @@ analysis:
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/lib.rs, src/descriptor.rs,
-    src/idmap.rs, src/linearmap.rs'
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/lib.rs, vmtests/src/main.rs,
+    src/descriptor.rs, src/fuzz.rs'
   setup_and_usage: []
   limitations: []
   unknowns:
@@ -65,28 +77,34 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Cargo.toml
-  blob_sha: 30d351e2ffd15cfb210dff33c78f190cb3bcb18c
+  blob_sha: 2fe093a56f826fac47c5e2c3ef04856be855f918
+  retrieved: true
+- type: manifest
+  path: vmtests/Cargo.toml
+  blob_sha: da68d1051107577cc1a96ee05570b28cb92a4b26
   retrieved: true
 - type: GitHub Languages API
   values:
-    Rust: 223134
+    Rust: 400242
+    Shell: 1270
+    Linker Script: 367
 - type: Git tree
   status: captured
-  sha: 7120f2090b3968f128857cf53a17f6a51d52cbda
+  sha: 920108706f83e08f2a218067e34bbd73683da498
   truncated: false
 - type: source_file
   path: src/lib.rs
-  blob_sha: 1c31b2ab22036e6e61bc289a79e8f1d4eaba5a26
+  blob_sha: 44c66699fee8294157db0dce7b8089fb89128441
+  retrieved: true
+- type: source_file
+  path: vmtests/src/main.rs
+  blob_sha: f48be6a066cf02cc16907a659e62172aa04942bf
   retrieved: true
 - type: source_file
   path: src/descriptor.rs
-  blob_sha: 922871342f0d7d08cde144ca6cc806ed76eac016
+  blob_sha: 6588a11d5b90e0f7e4e25d0ebe64b022afb141eb
   retrieved: true
 - type: source_file
-  path: src/idmap.rs
-  blob_sha: 8c77c2b4158b39bd6d511b29b091fc61328b7873
-  retrieved: true
-- type: source_file
-  path: src/linearmap.rs
-  blob_sha: 12b14bcd3af92022d1b73b3ba5bd78264fe8b3f5
+  path: src/fuzz.rs
+  blob_sha: b873c16b1305657d00a6ee30c9cbf59708e19fda
   retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:38:45+00:00
+- Generated: 2026-12-16T21:59:04+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: C#, HTML, TypeScript, C++, Java, PowerShell, JavaScript, Shell, CSS, C, Batchfile, Python, CMake, F#, Lua, Dockerfile, ASP.NET, Less, SCSS
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @babel/core, @babel/preset-env, @babel/preset-typescript, @github/copilot, @microsoft/dotnet-runtime, @microsoft/signalr, @microsoft/signalr-protocol-msgpack, @microsoft/vally-cli, @rollup/plugin-commonjs, @rollup/plugin-node-resolve, @rollup/plugin-replace, @rollup/plugin-terser, @rollup/plugin-typescript, @types/jsdom, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, babel-jest, eslint, eslint-plugin-header, jest, jest-environment-jsdom, jest-junit, jquery-validation, karma-sauce-launcher, rimraf, rollup, rollup-plugin-filesize, ts-node, typescript
+- Dependency names: @babel/core, @babel/preset-env, @babel/preset-typescript, @github/copilot, @microsoft/dotnet-runtime, @microsoft/signalr, @microsoft/signalr-protocol-msgpack, @microsoft/vally-cli, @rollup/plugin-commonjs, @rollup/plugin-node-resolve, @rollup/plugin-replace, @rollup/plugin-terser, @rollup/plugin-typescript, @types/jsdom, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, babel-jest, eslint, eslint-plugin-header, jest, jest-environment-jsdom, jest-junit, jquery-validation, karma-sauce-launcher, rimraf, rollup, ts-node, typescript
 - Build/package tools: Docker build configuration, npm-compatible manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -51,7 +51,7 @@ No setup information established.
 - Manifests: package.json, .devcontainer/Dockerfile, eng/skill-evals/evaluation-tools/package.json, src/Components/dotnet-runtime-js/package.json, src/Components/Web.JS/package.json, src/Mvc/build/package.json
 - Sampled source files: src/Components/benchmarkapps/Wasm.Performance/TestApp/wwwroot/benchmarks/index.js, src/Components/Web.JS/src/JSInterop/index.ts, src/Components/Web.JS/src/Validation/index.ts, src/Identity/samples/IdentitySample.PasskeyUI/wwwroot/app.js
 - Git tree state: captured
-- Evidence fingerprint: 9c17c589ecef5675e76b83d8c632fdefb0c4c94e40c4b26965c53a28975c976b
+- Evidence fingerprint: 17eff76800ad624258e4b211687496b01f9be103553f708abf03d1a13408c105
 
 ## Unverified / unknown
 

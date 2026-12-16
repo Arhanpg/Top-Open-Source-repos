@@ -6,8 +6,8 @@
 - Repository: [Azure/content-understanding-toolkit](https://github.com/Azure/content-understanding-toolkit)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/content-understanding-toolkit/blob/main/README.md)
-- README blob SHA: ed5663f210a528ec0b7cec7ea8808cf75e55fea8
-- README bytes captured: 8013
+- README blob SHA: 9a7f7f535c444cbc63a456b6b8a65e57ae3aa7f2
+- README bytes captured: 8762
 - README truncated at capture limit: False
 - Repository ID: 1310298018
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T06:05:55+00:00
+- Captured: 2026-12-16T19:36:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,7 +60,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,291,361 |
+| Python | 1,345,429 |
 | Jupyter Notebook | 153,204 |
 | TypeScript | 78,619 |
 | CSS | 14,136 |
@@ -91,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 4
 - Last updated: 2026-11-16T21:44:35Z
-- Last pushed: 2026-11-04T19:52:05Z
+- Last pushed: 2026-12-11T23:11:03Z
 - Topics: Not supplied
 
 ## Required manual review

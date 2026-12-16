@@ -6,8 +6,8 @@
 - Repository: [microsoft/cognitive-services-speech-sdk-js](https://github.com/microsoft/cognitive-services-speech-sdk-js)
 - Default branch: master
 - README: [Open upstream README](https://github.com/microsoft/cognitive-services-speech-sdk-js/blob/master/README.md)
-- README blob SHA: b4ce988e95dcda9c6bdca176780ca9af69c39f34
-- README bytes captured: 7006
+- README blob SHA: d82ee34267c493893131d414287a7850d693599e
+- README bytes captured: 8330
 - README truncated at capture limit: False
 - Repository ID: 159191232
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:48:36+00:00
+- Captured: 2026-12-16T19:29:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,6 +35,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Installing
 - Documentation
 - Samples
+- Optional external timer worker for browser CSP
 - Building
 - Testing
 - Run all tests
@@ -56,8 +57,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 2,078,219 |
-| JavaScript | 20,708 |
+| TypeScript | 2,178,865 |
+| JavaScript | 22,729 |
 | Shell | 12,020 |
 | HTML | 5,087 |
 | Perl | 3,251 |
@@ -83,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 327
 - Forks at capture: 121
 - Last updated: 2026-11-20T00:50:02Z
-- Last pushed: 2026-12-06T07:07:16Z
+- Last pushed: 2026-12-12T08:29:56Z
 - Topics: Not supplied
 
 ## Required manual review

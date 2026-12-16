@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:46:28+00:00
+- Generated: 2026-12-16T22:05:40+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/_SwiftFormatInstructionCounter/CMakeLists.txt, Sources/swift-format/CMakeLists.txt, Sources/SwiftFormat/CMakeLists.txt
 - Sampled source files: Sources/_SwiftFormatInstructionCounter/src/InstructionsExecuted.c, Sources/SwiftFormat/Core/Attributes+Convenience.swift, Sources/SwiftFormat/Core/Context.swift, Sources/SwiftFormat/Core/DocumentationComment.swift
 - Git tree state: captured
-- Evidence fingerprint: 48ff4151730a24804835f889fbae2286632be03b0623c14868239cb24f98fd32
+- Evidence fingerprint: c824bb61b9bb10f1752821650ae17aaf4e796c2a2d8248c0ff6b94d6161dd526
 
 ## Unverified / unknown
 

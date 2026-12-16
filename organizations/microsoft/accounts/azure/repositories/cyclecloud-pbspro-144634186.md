@@ -6,7 +6,7 @@
 - Repository: [Azure/cyclecloud-pbspro](https://github.com/Azure/cyclecloud-pbspro)
 - Default branch: master
 - README: [Open upstream README](https://github.com/Azure/cyclecloud-pbspro/blob/master/README.md)
-- README blob SHA: 0869681c39ee63c39c61aecc0b6dc7f09819dbcc
+- README blob SHA: 6ee8c2159a1795a366ebd00202250e93c5292853
 - README bytes captured: 16665
 - README truncated at capture limit: False
 - Repository ID: 144634186
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T17:37:19+00:00
+- Captured: 2026-12-16T19:40:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,7 +77,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 148,123 |
-| Shell | 32,394 |
+| Shell | 34,607 |
 | Dockerfile | 122 |
 
 ## Build and dependency manifest paths
@@ -99,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 30
 - Last updated: 2026-10-15T21:22:09Z
-- Last pushed: 2026-11-17T11:44:39Z
+- Last pushed: 2026-12-10T18:51:52Z
 - Topics: Not supplied
 
 ## Required manual review

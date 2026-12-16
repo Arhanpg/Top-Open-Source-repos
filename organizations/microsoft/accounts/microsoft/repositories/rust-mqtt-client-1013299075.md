@@ -6,8 +6,8 @@
 - Repository: [microsoft/rust-mqtt-client](https://github.com/microsoft/rust-mqtt-client)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/rust-mqtt-client/blob/main/README.md)
-- README blob SHA: 539192d11f6514335ccb67f30dd452bc90b15baa
-- README bytes captured: 8483
+- README blob SHA: f31f1895be9b93206220449e0c28ff9df4a172b7
+- README bytes captured: 8507
 - README truncated at capture limit: False
 - Repository ID: 1013299075
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T04:23:28+00:00
+- Captured: 2026-12-16T21:34:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,11 +67,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 889,091 |
-| Shell | 15,782 |
-| Python | 3,821 |
+| Rust | 889,339 |
+| Python | 121,891 |
+| Shell | 22,098 |
+| Makefile | 4,148 |
 | Java | 3,238 |
-| Makefile | 3,162 |
 | C | 2,706 |
 
 ## Build and dependency manifest paths
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Cargo.toml (capture: captured) — dependency clues: async-tungstenite, bstr, bytes, derive-where, either, enum-iterator, env_logger, futures-util, indexmap, log, matches, openssl, pastey, test-case, thiserror, tokio, tokio-openssl, unicode-properties
 - Makefile (capture: captured)
 - fuzz/Cargo.toml (capture: captured) — dependency clues: bytes, libfuzzer-sys, ms-mqtt-client
-- tests/network/fixtures/brokers/hivemq-ce/extensions/custom-counter/pom.xml (capture: captured) — dependency clues: custom-counter-extension, hivemq-extension-sdk, maven-compiler-plugin
+- tests/interop/fixtures/brokers/hivemq-ce/extensions/custom-counter/pom.xml (capture: captured) — dependency clues: custom-counter-extension, hivemq-extension-sdk, maven-compiler-plugin
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 7
 - Last updated: 2026-11-26T06:41:21Z
-- Last pushed: 2026-12-04T21:16:53Z
+- Last pushed: 2026-12-11T14:57:52Z
 - Topics: Not supplied
 
 ## Required manual review

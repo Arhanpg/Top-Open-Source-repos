@@ -6,8 +6,8 @@
 - Repository: [microsoft/experiment-catalog](https://github.com/microsoft/experiment-catalog)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/experiment-catalog/blob/main/README.md)
-- README blob SHA: 41c46a73721c8aa90eddf5a1d8acfd1dd1f88072
-- README bytes captured: 15479
+- README blob SHA: fff94f0a0e90322ee6818dc44ec78d0c2bde2058
+- README bytes captured: 15707
 - README truncated at capture limit: False
 - Repository ID: 1209567944
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T07:53:35+00:00
+- Captured: 2026-12-16T20:09:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,11 +88,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 534,012 |
-| TypeScript | 335,936 |
-| Svelte | 204,742 |
-| Python | 53,253 |
-| Shell | 28,717 |
+| C# | 614,574 |
+| TypeScript | 341,548 |
+| Svelte | 205,200 |
+| Python | 67,041 |
+| Shell | 32,373 |
+| TLA | 26,723 |
 | CSS | 3,664 |
 | Dockerfile | 1,790 |
 | HTML | 370 |
@@ -119,10 +120,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 9
-- Forks at capture: 5
-- Last updated: 2026-11-22T09:59:09Z
-- Last pushed: 2026-12-01T15:57:42Z
+- Stars at capture: 10
+- Forks at capture: 6
+- Last updated: 2026-12-09T09:13:17Z
+- Last pushed: 2026-12-11T20:54:51Z
 - Topics: Not supplied
 
 ## Required manual review

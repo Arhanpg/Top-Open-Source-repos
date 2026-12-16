@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:20:27+00:00
+- Captured: 2026-12-16T19:51:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,10 +61,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 207,606 |
-| Makefile | 11,162 |
+| Makefile | 11,163 |
 | Go Template | 6,532 |
 | Shell | 2,894 |
-| Dockerfile | 1,807 |
+| Dockerfile | 1,786 |
 
 ## Build and dependency manifest paths
 
@@ -74,8 +74,6 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - go.mod (capture: captured) — dependency clues: github.com/Azure/azure-sdk-for-go, github.com/Azure/azure-sdk-for-go-extensions, github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/containerservice/armcontainerservice/v4, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/resources/armresources, github.com/Azure/go-armbalancer, github.com/Azure/go-autorest, github.com/Azure/go-autorest/autorest, github.com/Azure/go-autorest/autorest/adal, github.com/Azure/go-autorest/autorest/date, github.com/Azure/go-autorest/autorest/to, github.com/Azure/go-autorest/autorest/validation, github.com/Azure/go-autorest/logger, github.com/Azure/go-autorest/tracing, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/Masterminds/semver/v3, github.com/Pallinder/go-randomdata, github.com/avast/retry-go
 - Makefile (capture: captured)
 - charts/gpu-provisioner/Chart.yaml (capture: captured)
-- vendor/go.uber.org/automaxprocs/Makefile (capture: captured)
-- vendor/go.uber.org/multierr/Makefile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -86,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 24
+- Stars at capture: 23
 - Forks at capture: 19
-- Last updated: 2026-10-23T06:28:15Z
-- Last pushed: 2026-12-05T17:22:02Z
+- Last updated: 2026-12-10T09:08:21Z
+- Last pushed: 2026-12-12T17:21:54Z
 - Topics: azure, gpu, kaito, karpenter, kubernetes
 
 ## Required manual review

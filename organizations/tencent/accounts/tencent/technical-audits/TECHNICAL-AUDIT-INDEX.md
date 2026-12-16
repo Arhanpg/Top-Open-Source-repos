@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-16T08:15:06+00:00
+Updated: 2026-12-16T22:09:49+00:00
 
 ## Status counts
 
-- evidence_only: 157
+- evidence_only: 164
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -160,13 +160,20 @@ Updated: 2026-12-16T08:15:06+00:00
 | tencentkona-25-1114177280 | evidence_only | [tencentkona-25-1114177280.md](tencentkona-25-1114177280.md) | [tencentkona-25-1114177280.yaml](tencentkona-25-1114177280.yaml) |
 | tencentkona-8-218916293 | evidence_only | [tencentkona-8-218916293.md](tencentkona-8-218916293.md) | [tencentkona-8-218916293.yaml](tencentkona-8-218916293.yaml) |
 | tencentkonasmsuite-534480348 | evidence_only | [tencentkonasmsuite-534480348.md](tencentkonasmsuite-534480348.md) | [tencentkonasmsuite-534480348.yaml](tencentkonasmsuite-534480348.yaml) |
+| tencentos-kernel-232006764 | evidence_only | [tencentos-kernel-232006764.md](tencentos-kernel-232006764.md) | [tencentos-kernel-232006764.yaml](tencentos-kernel-232006764.yaml) |
+| tencentpretrain-541386254 | evidence_only | [tencentpretrain-541386254.md](tencentpretrain-541386254.md) | [tencentpretrain-541386254.yaml](tencentpretrain-541386254.yaml) |
 | tendbcluster-tdbctl-286694425 | evidence_only | [tendbcluster-tdbctl-286694425.md](tendbcluster-tdbctl-286694425.md) | [tendbcluster-tdbctl-286694425.yaml](tendbcluster-tdbctl-286694425.yaml) |
 | tendbcluster-tendb-286694839 | evidence_only | [tendbcluster-tendb-286694839.md](tendbcluster-tendb-286694839.md) | [tendbcluster-tendb-286694839.yaml](tendbcluster-tendb-286694839.yaml) |
 | tendbcluster-tspider-286692604 | evidence_only | [tendbcluster-tspider-286692604.md](tendbcluster-tspider-286692604.md) | [tendbcluster-tspider-286692604.yaml](tendbcluster-tspider-286692604.yaml) |
+| tendis-321853986 | evidence_only | [tendis-321853986.md](tendis-321853986.md) | [tendis-321853986.yaml](tendis-321853986.yaml) |
 | tface-369133108 | evidence_only | [tface-369133108.md](tface-369133108.md) | [tface-369133108.yaml](tface-369133108.yaml) |
 | th-covid19-international-250423021 | evidence_only | [th-covid19-international-250423021.md](th-covid19-international-250423021.md) | [th-covid19-international-250423021.yaml](th-covid19-international-250423021.yaml) |
+| timihokgametranslator-1459768393 | evidence_only | [timihokgametranslator-1459768393.md](timihokgametranslator-1459768393.md) | [timihokgametranslator-1459768393.yaml](timihokgametranslator-1459768393.yaml) |
 | tnn-267792621 | evidence_only | [tnn-267792621.md](tnn-267792621.md) | [tnn-267792621.yaml](tnn-267792621.yaml) |
+| tokenhub-vendor-verifier-1352129248 | evidence_only | [tokenhub-vendor-verifier-1352129248.md](tokenhub-vendor-verifier-1352129248.md) | [tokenhub-vendor-verifier-1352129248.yaml](tokenhub-vendor-verifier-1352129248.yaml) |
 | tpat-464319944 | evidence_only | [tpat-464319944.md](tpat-464319944.md) | [tpat-464319944.yaml](tpat-464319944.yaml) |
+| tracemetis-1479369131 | evidence_only | [tracemetis-1479369131.md](tracemetis-1479369131.md) | [tracemetis-1479369131.yaml](tracemetis-1479369131.yaml) |
+| triplet-tuning-915977841 | evidence_only | [triplet-tuning-915977841.md](triplet-tuning-915977841.md) | [triplet-tuning-915977841.yaml](triplet-tuning-915977841.yaml) |
 | tseer-125463234 | evidence_only | [tseer-125463234.md](tseer-125463234.md) | [tseer-125463234.yaml](tseer-125463234.yaml) |
 | tsifdef-1365170707 | evidence_only | [tsifdef-1365170707.md](tsifdef-1365170707.md) | [tsifdef-1365170707.yaml](tsifdef-1365170707.yaml) |
 | tstarbot1-162408157 | evidence_only | [tstarbot1-162408157.md](tstarbot1-162408157.md) | [tstarbot1-162408157.yaml](tstarbot1-162408157.yaml) |

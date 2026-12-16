@@ -6,8 +6,8 @@
 - Repository: [microsoft/frontiertour27-BRK280-from-legacy-to-ai-ready-with-agentic-modernization-on-azure](https://github.com/microsoft/frontiertour27-BRK280-from-legacy-to-ai-ready-with-agentic-modernization-on-azure)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/frontiertour27-BRK280-from-legacy-to-ai-ready-with-agentic-modernization-on-azure/blob/main/README.md)
-- README blob SHA: b7d87969d578f8edb3e1119559a5dda9283c7ae5
-- README bytes captured: 6512
+- README blob SHA: beadd3854e0e963120c1bd8a1b7eb71ec50b6b61
+- README bytes captured: 7607
 - README truncated at capture limit: False
 - Repository ID: 1330226448
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T12:04:50+00:00
+- Captured: 2026-12-16T20:20:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,6 +37,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - 🚀 Getting started
 - In a guided session
 - On your own
+- Repeat Demo 1 and Demo 2
 - 🎯 Learning outcomes
 - 💻 Technologies used
 - 📚 Continue your learning
@@ -82,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1
-- Forks at capture: 1
-- Last updated: 2026-10-30T16:33:20Z
-- Last pushed: 2026-10-30T16:33:15Z
+- Stars at capture: 4
+- Forks at capture: 5
+- Last updated: 2026-12-10T22:02:05Z
+- Last pushed: 2026-12-09T21:33:52Z
 - Topics: ai-agents, ai-tour, ai-tour-2027, application-modernization, azure, code-migration, dotnet, github-copilot, github-copilot-modernization, java, legacy-modernization, microsoft, spring-boot
 
 ## Required manual review

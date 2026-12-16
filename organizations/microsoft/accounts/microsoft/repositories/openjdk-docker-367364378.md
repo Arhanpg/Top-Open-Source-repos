@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:53:23+00:00
+- Captured: 2026-12-16T21:09:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 20
 - Last updated: 2026-11-09T11:29:44Z
-- Last pushed: 2026-12-02T01:50:16Z
+- Last pushed: 2026-12-10T21:47:37Z
 - Topics: container, docker, java, microsoft, openjdk
 
 ## Required manual review

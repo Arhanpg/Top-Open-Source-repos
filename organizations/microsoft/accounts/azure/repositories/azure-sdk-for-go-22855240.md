@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:16:47+00:00
+- Captured: 2026-12-16T19:00:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,8 +64,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 13,806,454 |
-| PowerShell | 1,040,598 |
+| Go | 13,795,918 |
+| PowerShell | 1,053,269 |
 | TypeScript | 270,584 |
 | Bicep | 48,401 |
 | JavaScript | 45,493 |
@@ -81,9 +81,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - profile/p20200901/go.mod (capture: captured) — dependency clues: github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/internal, golang.org/x/net, golang.org/x/text
-- sdk/azcore/go.mod (capture: captured) — dependency clues: github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/stretchr/testify, go.yaml.in/yaml/v3, golang.org/x/net, golang.org/x/text
+- sdk/azcore/go.mod (capture: captured) — dependency clues: github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/stretchr/testify, go.yaml.in/yaml/v3
 - sdk/azidentity/go.mod (capture: captured) — dependency clues: github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity/cache, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/AzureAD/microsoft-authentication-extensions-for-go/cache, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/golang-jwt/jwt/v5, github.com/google/uuid, github.com/keybase/go-keychain, github.com/kylelemons/godebug, github.com/pkg/browser, github.com/stretchr/testify, go.yaml.in/yaml/v3, golang.org/x/crypto, golang.org/x/net, golang.org/x/sync, golang.org/x/sys, golang.org/x/text
-- sdk/internal/go.mod (capture: captured) — dependency clues: github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/golang-jwt/jwt/v5, github.com/google/uuid, github.com/kylelemons/godebug, github.com/pkg/browser, github.com/stretchr/testify, go.yaml.in/yaml/v3, golang.org/x/crypto, golang.org/x/net, golang.org/x/sync, golang.org/x/sys, golang.org/x/text
+- sdk/internal/go.mod (capture: captured) — dependency clues: github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/golang-jwt/jwt/v5, github.com/google/uuid, github.com/kylelemons/godebug, github.com/pkg/browser, github.com/stretchr/testify, go.yaml.in/yaml/v3, golang.org/x/crypto, golang.org/x/sync, golang.org/x/sys, golang.org/x/text
 - eng/common/spelling/package.json (capture: captured) — dependency clues: cspell
 - eng/common/tsp-client/package.json (capture: captured) — dependency clues: @azure-tools/typespec-client-generator-cli
 
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1858
-- Forks at capture: 1025
-- Last updated: 2026-12-01T11:54:03Z
-- Last pushed: 2026-12-05T15:06:47Z
+- Stars at capture: 1859
+- Forks at capture: 1028
+- Last updated: 2026-12-13T01:29:24Z
+- Last pushed: 2026-12-13T10:03:27Z
 - Topics: azure, azure-sdk, go, golang, hacktoberfest, microsoft, rest, sdk
 
 ## Required manual review

@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T22:04:27+00:00'
+evidence_fingerprint: 020174781bc81433b1551ad1ef8ac74f8dd65fccd5bdae7326ce7a95ae4ae370
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/confusion-to-clarity
+  repository_id: 1478660881
+  url: https://github.com/amazon-science/confusion-to-clarity
+  description: 'From Confusion to Clarity: Confusion-Aware Retrieval and Knowledge Injection for Text Classification'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-06T19:28:10Z'
+  stars: 1
+  readme_url: https://github.com/amazon-science/confusion-to-clarity/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4af9a9b1427df1ce6178b8563c703f9f22f0fdec
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/classifier.py
+  - src/data_loader.py
+  - src/embeddings.py
+  repository_tree:
+    status: captured
+    sha: 327f5663565b4aae40e0344fcf893c68ff881010
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon
+  why_used: 'From Confusion to Clarity: Confusion-Aware Retrieval and Knowledge Injection for Text Classification'
+  core_features:
+  - name: '**No training.** The classifier LLM stays frozen. Only an offline knowledge base, built from the'
+    description: '**No training.** The classifier LLM stays frozen. Only an offline knowledge base, built from the'
+    evidence:
+    - README.md#Highlights
+  - name: '**Confusion partners** guarantee that both labels of a frequently confused pair reach the LLM'
+    description: '**Confusion partners** guarantee that both labels of a frequently confused pair reach the LLM'
+    evidence:
+    - README.md#Highlights
+  - name: '**Pairwise rules** give the LLM the domain-specific signal it needs to separate those labels.'
+    description: '**Pairwise rules** give the LLM the domain-specific signal it needs to separate those labels.'
+    evidence:
+    - README.md#Highlights
+  - name: '**One command** reproduces the pipeline per dataset (scripts/reproduce.sh). Amazon Bedrock and'
+    description: '**One command** reproduces the pipeline per dataset (scripts/reproduce.sh). Amazon Bedrock and'
+    evidence:
+    - README.md#Highlights
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - datasets
+    - hydra-core
+    - numpy
+    - omegaconf
+    - openpyxl
+    - requests
+    - sentence-transformers
+    - tqdm
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/classifier.py,
+    src/data_loader.py, src/embeddings.py'
+  setup_and_usage:
+  - 'Quick start: Reproduce the full pipeline and the ablation ladder for one dataset. Steps whose output already'
+  - 'Quick start: exists are skipped, so the script can be re-run after an interruption.'
+  - 'Quick start: bash scripts/reproduce.sh flipkart # or: wos | ledgar'
+  - 'Quick start: Step-by-step commands'
+  - 'Quick start: python scripts/convert_dataset.py --config-name flipkart # 1. raw -> splits + labels.json'
+  - 'Quick start: python scripts/generate_descriptions.py --config-name flipkart # 2. LLM label descriptions'
+  - 'Quick start: python scripts/compute_embeddings.py dataset=flipkart # 3. label embeddings'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/confusion-to-clarity/blob/main/README.md
+  path: README.md
+  blob_sha: 4af9a9b1427df1ce6178b8563c703f9f22f0fdec
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 44a178c91da9f1a490c3db8f07cbd0b44728032c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 262296
+    Shell: 3069
+- type: Git tree
+  status: captured
+  sha: 327f5663565b4aae40e0344fcf893c68ff881010
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/classifier.py
+  blob_sha: d6c262109b3963966db836554cbfe52ccf14d44e
+  retrieved: true
+- type: source_file
+  path: src/data_loader.py
+  blob_sha: 26857caa35838d2938436dbf5b78442647c9300f
+  retrieved: true
+- type: source_file
+  path: src/embeddings.py
+  blob_sha: 57948a440bf9138a1efd7dd527171b8f30e975b8
+  retrieved: true

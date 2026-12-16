@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T21:53:59+00:00'
+evidence_fingerprint: 40ae996f2bc07277d5e72ef623f71281fd6874ec77e21038164d51149b5a30e3
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/reinvent2015-practicaldynamodb
+  repository_id: 45854377
+  url: https://github.com/amazon-archives/reinvent2015-practicaldynamodb
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-01-25T19:02:30Z'
+  stars: 8
+  readme_url: https://github.com/amazon-archives/reinvent2015-practicaldynamodb/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3c8e2d7bf908d905deb352857afe32ecf035f5cb
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/reinvent2015/practicaldynamodb/converter/DataTransformer.java
+  - src/main/java/com/amazonaws/reinvent2015/practicaldynamodb/datasetinit/Constants.java
+  - src/main/java/com/amazonaws/reinvent2015/practicaldynamodb/datasetinit/CreateFunctionTrackerTable.java
+  - src/main/java/com/amazonaws/reinvent2015/practicaldynamodb/datasetinit/CreateHighScoresByDateTable.java
+  repository_tree:
+    status: captured
+    sha: ca87b0440925f1f55611422f00ad05c1853cbe63
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is used for demonstrating how Amazon DynamoDB could be used together with AWS Lambda to
+    perform real-time and batch analysis of domain specific data. Real-time analysis is done using DynamDB streams
+    as an event source of a Lambda function. Batch processing utilizes the parallel scan Action of DynamoDB to distribute
+    work to Lambda. Although this is a Maven project, AWS Lambda functions cannot be deployed by Maven. It is expected
+    to use Eclipse to deploy the AWS Lambda functions and run the sample code.
+  why_used: This project is used for demonstrating how Amazon DynamoDB could be used together with AWS Lambda to
+    perform real-time and batch analysis of domain specific data. Real-time analysis is done using DynamDB streams
+    as an event source of a Lambda function. Batch processing utilizes the parallel scan Action of DynamoDB to distribute
+    work to Lambda. Although this is a Maven project, AWS Lambda functions cannot be deployed by Maven. It is expected
+    to use Eclipse to deploy the AWS Lambda functions and run the sample code.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-java-sdk
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - guava
+    - maven-compiler-plugin
+    - reinvent2015.practicaldynamodb
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/reinvent2015/practicaldynamodb/converter/DataTransformer.java,
+    src/main/java/com/amazonaws/reinvent2015/practicaldynamodb/datasetinit/Constants.java, src/main/java/com/amazonaws/reinvent2015/practicaldynamodb/datasetinit/CreateFunctionTrackerTable.java,
+    src/main/java/com/amazonaws/reinvent2015/practicaldynamodb/datasetinit/CreateHighScoresByDateTable.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/reinvent2015-practicaldynamodb/blob/master/README.md
+  path: README.md
+  blob_sha: 3c8e2d7bf908d905deb352857afe32ecf035f5cb
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: e5a25dda8b7f8ab01a71483bae46f6a86571315e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 37188
+- type: Git tree
+  status: captured
+  sha: ca87b0440925f1f55611422f00ad05c1853cbe63
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/reinvent2015/practicaldynamodb/converter/DataTransformer.java
+  blob_sha: 1fd98ea53026f3fb029218f1b326504debdccfd8
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/reinvent2015/practicaldynamodb/datasetinit/Constants.java
+  blob_sha: f57a370c3e95261efa88052e6471e7dbd1882674
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/reinvent2015/practicaldynamodb/datasetinit/CreateFunctionTrackerTable.java
+  blob_sha: d467161c60b3b88fcc598e17eee5a423d3c92f0e
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/reinvent2015/practicaldynamodb/datasetinit/CreateHighScoresByDateTable.java
+  blob_sha: b644da26be2e475d9e462b2e64859c1f70284ec8
+  retrieved: true

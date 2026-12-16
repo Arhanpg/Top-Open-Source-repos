@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T21:43:35+00:00'
+evidence_fingerprint: 8e2ef6e074494d9bb58eb3709325acbbbd4ee79416abe33eb1c41abc2d2026d2
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/common-fate-fishbowl
+  repository_id: 395650579
+  url: https://github.com/amazon-science/common-fate-fishbowl
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-25T10:46:22Z'
+  stars: 3
+  readme_url: https://github.com/amazon-science/common-fate-fishbowl/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ab46ca1c4116babef2ffab1fca69d378d4a15830
+  manifest_paths:
+  - Dockerfile
+  - package.json
+  - requirements.txt
+  source_files_inspected:
+  - server.js
+  - client.js
+  - generate_random_aquarium_configurations.py
+  - generate_single_object_configurations.py
+  repository_tree:
+    status: captured
+    sha: 62bbe9a2e69d8456f12fbbb27f7dd9ced411310e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Synthetic video segmentation dataset used for object-centric representation learning.
+  why_used: Synthetic video segmentation dataset used for object-centric representation learning.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - chroma-js
+    - click
+    - executor
+    - express
+    - imageio
+    - lib-r-math.js
+    - multer
+    - numpy
+    - puppeteer
+    - pycocotools
+    - shuffle-array
+    - torch
+    - tqdm
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: server.js, client.js,
+    generate_random_aquarium_configurations.py, generate_single_object_configurations.py'
+  setup_and_usage:
+  - 'Installation: Download the following folders from the WebGLSamples repository https://github.com/WebGLSamples/WebGLSamples.github.io.'
+  - 'Installation: jquery-ui-1.8.2.custom'
+  - 'Installation: Put them in the basedir of this repository. Now apply the patch to the files in the aquarium
+    folder.'
+  - 'Installation: git apply aquarium/patch'
+  - 'Installation: Now install the dependencies.'
+  - 'Usage: To run the aquarium, use a static webserver to serve from the repositories root'
+  - 'Usage: directory and point your web browser to the respective url:'
+  - 'Usage: To record a dataset, you have to'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/common-fate-fishbowl/blob/main/README.md
+  path: README.md
+  blob_sha: ab46ca1c4116babef2ffab1fca69d378d4a15830
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 131257f055eab921045a9b88b24c1e71d55aeb2a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 2543fc55d286c745c095da6a0554f2a0032bc3c4
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 08738eb3c8a9c91f85de8bbf9f90eec5f1cdb564
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 18549
+    JavaScript: 9039
+    Dockerfile: 2738
+- type: Git tree
+  status: captured
+  sha: 62bbe9a2e69d8456f12fbbb27f7dd9ced411310e
+  truncated: false
+- type: source_file
+  path: server.js
+  blob_sha: c5fb25b833b5878a3216504b7333a99f579f29fd
+  retrieved: true
+- type: source_file
+  path: client.js
+  blob_sha: 4e14dc5a7c153419c37742f2457e2ae547bf0359
+  retrieved: true
+- type: source_file
+  path: generate_random_aquarium_configurations.py
+  blob_sha: c5d0b1a8b1eeb60bd12670d58ba2bc79a13c9fa2
+  retrieved: true
+- type: source_file
+  path: generate_single_object_configurations.py
+  blob_sha: 70c015be366c9a59a4a113d4d9c2705ec3879eed
+  retrieved: true

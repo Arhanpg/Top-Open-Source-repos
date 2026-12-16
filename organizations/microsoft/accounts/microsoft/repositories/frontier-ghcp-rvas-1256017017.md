@@ -6,8 +6,8 @@
 - Repository: [microsoft/frontier-ghcp-rvas](https://github.com/microsoft/frontier-ghcp-rvas)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/frontier-ghcp-rvas/blob/main/README.md)
-- README blob SHA: dc01209abbd2b2636b22bd1ba4804089c1c3c878
-- README bytes captured: 40974
+- README blob SHA: e52ab208d55b21efbd012fd35516c7b3575b9711
+- README bytes captured: 41003
 - README truncated at capture limit: False
 - Repository ID: 1256017017
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T08:12:00+00:00
+- Captured: 2026-12-16T20:19:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -131,10 +131,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 5
+- Stars at capture: 6
 - Forks at capture: 5
-- Last updated: 2026-11-12T10:51:40Z
-- Last pushed: 2026-12-04T13:12:09Z
+- Last updated: 2026-12-08T02:13:15Z
+- Last pushed: 2026-12-11T13:20:53Z
 - Topics: ghcp, github, github-copilot
 
 ## Required manual review

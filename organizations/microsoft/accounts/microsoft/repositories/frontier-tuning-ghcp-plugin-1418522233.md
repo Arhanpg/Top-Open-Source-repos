@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T08:12:47+00:00
+- Captured: 2026-12-16T20:19:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,13 +60,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 2,372,666 |
+| JavaScript | 4,168,615 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - mcp/node_modules/@azure/msal-node-runtime/package.json (capture: captured) — dependency clues: @rollup/plugin-typescript, @types/jest, @types/node, cmake-js, jest, node-addon-api, rollup, ts-jest, tslib, typescript
+- com.github.copilot/extensions/frontier-tuning/node_modules/@azure/msal-node-runtime/package.json (capture: captured) — dependency clues: @rollup/plugin-typescript, @types/jest, @types/node, cmake-js, jest, node-addon-api, rollup, ts-jest, tslib, typescript
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -79,8 +80,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 0
 - Forks at capture: 1
-- Last updated: 2026-12-04T12:05:35Z
-- Last pushed: 2026-12-04T12:58:30Z
+- Last updated: 2026-12-11T07:00:39Z
+- Last pushed: 2026-12-11T07:00:34Z
 - Topics: Not supplied
 
 ## Required manual review

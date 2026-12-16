@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T03:12:06+00:00
+- Captured: 2026-12-16T19:02:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Dockerfile (capture: captured)
-- azure-quantum/requirements.txt (capture: captured) — dependency clues: azure-core, azure-identity, azure-storage-blob, cryptography, deprecated, msrest, numpy
+- azure-quantum/requirements.txt (capture: captured) — dependency clues: azure-core, azure-identity, azure-storage-blob, deprecated, msrest, numpy
 - azure-quantum/setup.py (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 165
-- Forks at capture: 112
-- Last updated: 2026-11-01T18:45:00Z
-- Last pushed: 2026-10-13T20:36:46Z
+- Stars at capture: 166
+- Forks at capture: 114
+- Last updated: 2026-12-10T01:22:33Z
+- Last pushed: 2026-12-08T22:16:38Z
 - Topics: azure, azure-sdk-for-python, microsoft, python, quantum
 
 ## Required manual review

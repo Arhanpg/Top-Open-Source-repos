@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-14T09:29:33+00:00'
-evidence_fingerprint: 4f507653db9c8624e7b4a3104f2d9e3c5a31ba0f455645069cff871bacd9285b
+generated_at: '2026-12-16T21:45:12+00:00'
+evidence_fingerprint: d0cf48d80bce7398779f84bb5b5b7d6a671a72942f5ffbb2414c2706437373e5
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -82,7 +82,11 @@ analysis:
     evidence:
     - 'README.md#📖 Deep Dive: AZD Capabilities'
   technology_stack:
-    languages: []
+    languages:
+    - CSS
+    - PowerShell
+    - Shell
+    - HTML
     frameworks_and_libraries: []
     dependencies:
     - Flask
@@ -146,7 +150,11 @@ evidence_sources:
   blob_sha: 682c4477eadaa59011776244180ec1cc11d62ec3
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    CSS: 5885
+    PowerShell: 3005
+    Shell: 2259
+    HTML: 1015
 - type: Git tree
   status: captured
   sha: eafe9eb6e7052d63e1eccca37b54ebfd54e62d74

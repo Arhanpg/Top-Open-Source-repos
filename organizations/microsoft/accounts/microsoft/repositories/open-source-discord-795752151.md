@@ -6,8 +6,8 @@
 - Repository: [microsoft/open-source-discord](https://github.com/microsoft/open-source-discord)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/open-source-discord/blob/main/README.md)
-- README blob SHA: 100a6fa599368d9820ef07b37f9526022180c4b4
-- README bytes captured: 9579
+- README blob SHA: 5361f4dee9ffc13b319638c936199add1b44da94
+- README bytes captured: 9809
 - README truncated at capture limit: False
 - Repository ID: 795752151
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T22:16:59+00:00
+- Captured: 2026-12-16T21:08:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,9 +80,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 19
-- Forks at capture: 4
+- Forks at capture: 5
 - Last updated: 2026-11-03T18:36:42Z
-- Last pushed: 2026-11-03T18:36:38Z
+- Last pushed: 2026-12-11T20:00:29Z
 - Topics: Not supplied
 
 ## Required manual review

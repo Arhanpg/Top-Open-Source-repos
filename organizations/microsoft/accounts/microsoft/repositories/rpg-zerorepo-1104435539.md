@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T04:08:28+00:00
+- Captured: 2026-12-16T21:33:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -108,10 +108,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 556
+- Stars at capture: 559
 - Forks at capture: 47
-- Last updated: 2026-12-04T08:16:49Z
-- Last pushed: 2026-11-19T22:52:31Z
+- Last updated: 2026-12-08T12:58:30Z
+- Last pushed: 2026-12-07T06:25:42Z
 - Topics: agent, application, iclr, llm, memory, software-engineering, sota, swe, vibe-coding, workflow
 
 ## Required manual review

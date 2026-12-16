@@ -6,8 +6,8 @@
 - Repository: [microsoft/DirectXTex](https://github.com/microsoft/DirectXTex)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/DirectXTex/blob/main/README.md)
-- README blob SHA: 88f63b02e6c99959c08ba144c2f00e905ab9fff7
-- README bytes captured: 13053
+- README blob SHA: b99463d39b4e6c570205a670ae92408609f0f67f
+- README bytes captured: 13558
 - README truncated at capture limit: False
 - Repository ID: 33688642
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T07:33:10+00:00
+- Captured: 2026-12-16T19:56:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,7 +32,7 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - DirectXTex texture processing library
-- May 7, 2026
+- December 14, 2026
 - Directory Layout
 - Documentation
 - CoPilot Usage
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 2,530,410 |
+| C++ | 2,533,481 |
 | C | 371,139 |
 | HLSL | 192,426 |
 | PowerShell | 51,012 |
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 2195
+- Stars at capture: 2198
 - Forks at capture: 513
-- Last updated: 2026-12-06T08:07:14Z
-- Last pushed: 2026-12-01T21:31:06Z
+- Last updated: 2026-12-11T17:48:39Z
+- Last pushed: 2026-12-10T20:26:51Z
 - Topics: cpp, cpp-library, dds, direct3d, direct3d-texture-resources, directx, directx-11, directx-12, directxtex, microsoft, textures, wic-codec, xbox
 
 ## Required manual review

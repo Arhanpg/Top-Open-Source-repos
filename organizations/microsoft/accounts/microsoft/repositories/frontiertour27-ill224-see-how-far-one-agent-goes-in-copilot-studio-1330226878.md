@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T08:13:59+00:00
+- Captured: 2026-12-16T20:20:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 12
-- Forks at capture: 8
-- Last updated: 2026-11-26T13:40:08Z
-- Last pushed: 2026-12-01T17:34:01Z
+- Stars at capture: 14
+- Forks at capture: 11
+- Last updated: 2026-12-13T10:11:36Z
+- Last pushed: 2026-12-09T18:28:19Z
 - Topics: agent-grounding, agent-skills, ai-agents, ai-evaluation, ai-tour, ai-tour-2027, copilot-studio, hands-on-lab, microsoft, model-context-protocol, python, sharepoint, workflow-automation
 
 ## Required manual review

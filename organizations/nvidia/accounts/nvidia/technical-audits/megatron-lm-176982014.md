@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:55:28+00:00
+- Generated: 2026-12-16T21:49:04+00:00
 
 ## Project purpose
 
@@ -14,7 +14,7 @@ Megatron-LM and Megatron Core =============================
 
 ## Why this project is used
 
-Ongoing research training transformer models at scale
+Framework for distributed pre-training and post-training of generative AI models.
 
 ## Core features
 
@@ -53,11 +53,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA/Megatron-LM/blob/main/README.md
-- README SHA: d21d0971cb5163bf692a3f5e87f9b30d747c1ecc
+- README SHA: 20678c8d9619e4d8294d94feb307d64a2047553e
 - Manifests: pyproject.toml, setup.py, docker/lts/requirements.txt, examples/mamba/Dockerfile, examples/multimodal/Dockerfile, megatron/core/requirements.txt
 - Sampled source files: megatron/core/tuning/__main__.py, megatron/inference/integrations/dynamo/__main__.py, megatron/inference/integrations/dynamo/main.py, megatron/core/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 15b44fab1bc5db4c3ef8a61cb8cc2f55a92e9f2883f4921b78c9267fa4ae8014
+- Evidence fingerprint: b6df4f459567b42b1b77f4cdd3c53172b6ccb8d3770409951160eb684134d96d
 
 ## Unverified / unknown
 

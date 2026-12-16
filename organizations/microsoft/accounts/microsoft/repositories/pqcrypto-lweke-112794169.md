@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T01:41:41+00:00
+- Captured: 2026-12-16T21:22:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,9 +55,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 323,546 |
-| Python | 93,158 |
-| Makefile | 15,969 |
+| C | 333,994 |
+| Python | 93,219 |
+| Makefile | 17,029 |
 | Shell | 235 |
 
 ## Build and dependency manifest paths
@@ -66,7 +66,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - eFrodoKEM/Makefile (capture: captured)
 - FrodoKEM/Makefile (capture: captured)
+- eFrodoKEM/python3/requirements.txt (capture: captured) — dependency clues: bitarray, bitstring, cffi, cryptography, pycparser
 - eFrodoKEM/VisualStudio/efrodoKEM.sln (capture: captured)
+- FrodoKEM/python3/requirements.txt (capture: captured) — dependency clues: bitarray, bitstring, cffi, cryptography, pycparser
 - FrodoKEM/VisualStudio/frodoKEM.sln (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -78,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 169
-- Forks at capture: 55
-- Last updated: 2026-11-23T14:28:52Z
-- Last pushed: 2026-09-15T16:08:23Z
+- Stars at capture: 179
+- Forks at capture: 56
+- Last updated: 2026-12-11T19:05:18Z
+- Last pushed: 2026-12-13T07:45:37Z
 - Topics: Not supplied
 
 ## Required manual review

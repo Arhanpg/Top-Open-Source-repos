@@ -1,0 +1,191 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T22:07:23+00:00'
+evidence_fingerprint: a1c3c0fbf4a28c518049e0d751bcf3e4ca08ab8389fc4ae958c83ad2d5001fc4
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Triplet_Tuning
+  repository_id: 915977841
+  url: https://github.com/Tencent/Triplet_Tuning
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-26T09:21:03Z'
+  stars: 15
+  readme_url: https://github.com/Tencent/Triplet_Tuning/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c936cb2e10a50230321853ab802ef69e0c8df0cf
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - gradio_triplet.py
+  - utils/control.py
+  - utils/convert.py
+  - utils/utils.py
+  repository_tree:
+    status: captured
+    sha: df8882216111c4aba1fde353bdbb014d856b8a73
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> #### Authors &emsp;&emsp; Zhenhong Sun, Yifu Wang, Yonhon Ng, Yunfei Duan, Daoyi Dong, Hongdong Li,
+    Pan Ji'
+  why_used: '> #### Authors &emsp;&emsp; Zhenhong Sun, Yifu Wang, Yonhon Ng, Yunfei Duan, Daoyi Dong, Hongdong Li,
+    Pan Ji'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - GitPython
+    - Jinja2
+    - Markdown
+    - MarkupSafe
+    - Pillow
+    - PySocks
+    - PyYAML
+    - Pygments
+    - Werkzeug
+    - absl-py
+    - accelerate
+    - aiofiles
+    - aiohttp
+    - aiosignal
+    - albucore
+    - albumentations
+    - altair
+    - annotated-types
+    - antlr4-python3-runtime
+    - anyio
+    - astroid
+    - async-timeout
+    - attrs
+    - beautifulsoup4
+    - bitsandbytes
+    - blis
+    - catalogue
+    - certifi
+    - charset-normalizer
+    - click
+    - cloudpathlib
+    - cloudpickle
+    - cmake
+    - confection
+    - contourpy
+    - curated-tokenizers
+    - curated-transformers
+    - cycler
+    - cymem
+    - datasets
+    - detectron2
+    - diffusers
+    - dill
+    - dnspython
+    - docker-pycreds
+    - einops
+    - email_validator
+    - en-core-web-sm
+    - en-core-web-trf
+    - eval_type_backport
+    - exceptiongroup
+    - fairscale
+    - fastapi
+    - fastapi-cli
+    - ffmpy
+    - filelock
+    - fonttools
+    - frozenlist
+    - fsspec
+    - future
+    - fvcore
+    - gitdb
+    - gradio
+    - grpcio
+    - h11
+    - httpcore
+    - httptools
+    - httpx
+    - huggingface-hub
+    - hydra-core
+    - idna
+    - imageio
+    - importlib_metadata
+    - importlib_resources
+    - iopath
+    - isort
+    - joblib
+    - jsonschema
+    - jsonschema-specifications
+    - kiwisolver
+    - langcodes
+    - language_data
+    - lazy_loader
+    - lightning-utilities
+    - lit
+    - marisa-trie
+    - markdown-it-py
+    - matplotlib
+    - mccabe
+    - mdurl
+    - mpmath
+    - multidict
+    - multiprocess
+    - murmurhash
+    - mypy-extensions
+    - networkx
+    - nltk
+    - numpy
+    - omegaconf
+    - opencv-python
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gradio_triplet.py,
+    utils/control.py, utils/convert.py, utils/utils.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Triplet_Tuning/blob/main/README.md
+  path: README.md
+  blob_sha: c936cb2e10a50230321853ab802ef69e0c8df0cf
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: b1cdb880c49b74cc43f9985a96fcff1dd1d473cb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 55102
+- type: Git tree
+  status: captured
+  sha: df8882216111c4aba1fde353bdbb014d856b8a73
+  truncated: false
+- type: source_file
+  path: gradio_triplet.py
+  blob_sha: 21b574d66071e124ee5d78010fa9fa29b3565bb8
+  retrieved: true
+- type: source_file
+  path: utils/control.py
+  blob_sha: 799920922e8513832da82c3f13e54d45885f5818
+  retrieved: true
+- type: source_file
+  path: utils/convert.py
+  blob_sha: 430d5dc0446b647cfe93e1795f813361f7a74131
+  retrieved: true
+- type: source_file
+  path: utils/utils.py
+  blob_sha: d7d54179ebad90705afe5352c6bc9f038e9a0b60
+  retrieved: true

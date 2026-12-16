@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T12:01:25+00:00
+- Captured: 2026-12-16T20:52:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,7 +64,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PHP | 91,186 |
+| PHP | 95,841 |
 | JavaScript | 1,938 |
 
 ## Build and dependency manifest paths
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 12
 - Forks at capture: 17
 - Last updated: 2026-11-05T15:01:27Z
-- Last pushed: 2026-11-05T17:24:04Z
+- Last pushed: 2026-12-10T12:52:15Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T21:47:11+00:00'
+evidence_fingerprint: a5a7b0d4ac3fd7d8dd9f5ce3a5afb3285cbd8ddb768b955c50b00d19c113a416
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/community-kv
+  repository_id: 1427572608
+  url: https://github.com/amazon-science/community-kv
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-28T23:37:34Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/community-kv/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a8913c5ca976253892a43cad16722f99082d6329
+  manifest_paths:
+  - pyproject.toml
+  - setup.py
+  source_files_inspected:
+  - evals/cli/main.py
+  - community_kv/__init__.py
+  - community_kv/attention/__init__.py
+  - community_kv/attention/adapter.py
+  repository_tree:
+    status: captured
+    sha: 1f5e688cd964057aef322d1e1378f06c82ee2a2c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Joe McKenna, Anastasios Alexandridis, Nathan Susanj, Jing Liu
+  why_used: Joe McKenna, Anastasios Alexandridis, Nathan Susanj, Jing Liu
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Cuda
+    - C++
+    frameworks_and_libraries: []
+    dependencies:
+    - torch
+    - transformers
+    - triton
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evals/cli/main.py,
+    community_kv/__init__.py, community_kv/attention/__init__.py, community_kv/attention/adapter.py'
+  setup_and_usage:
+  - 'Quick start: Register the CommunityKV attention implementation once per model, then call'
+  - 'Quick start: from transformers import AutoModelForCausalLM, AutoTokenizer'
+  - 'Quick start: from community_kv import ('
+  - 'Quick start: CommunityKVAttention,'
+  - 'Quick start: from evals.resolutions import load_model_resolutions'
+  - 'Quick start: model_id = "Qwen/Qwen3-8B"'
+  - 'Quick start: tokenizer = AutoTokenizer.from_pretrained(model_id)'
+  - 'Quick start: model = AutoModelForCausalLM.from_pretrained('
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/community-kv/blob/main/README.md
+  path: README.md
+  blob_sha: a8913c5ca976253892a43cad16722f99082d6329
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 8ef7402e70a5fd15d4de7e9138a46df4d246612f
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 93cadf654dadc25d26bdfc8ef7117360d2535cc5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 404586
+    Cuda: 101763
+    C++: 7545
+- type: Git tree
+  status: captured
+  sha: 1f5e688cd964057aef322d1e1378f06c82ee2a2c
+  truncated: false
+- type: source_file
+  path: evals/cli/main.py
+  blob_sha: 720d665dfd8d7437abc117bb449474e56ebbb6e7
+  retrieved: true
+- type: source_file
+  path: community_kv/__init__.py
+  blob_sha: 790766eee67b855d57ed0035b8b007373c27b217
+  retrieved: true
+- type: source_file
+  path: community_kv/attention/__init__.py
+  blob_sha: f31a4e4b48b5f845877774fb4da098ee6386be34
+  retrieved: true
+- type: source_file
+  path: community_kv/attention/adapter.py
+  blob_sha: 5c0cc68697798c645bce796830372c7337488669
+  retrieved: true

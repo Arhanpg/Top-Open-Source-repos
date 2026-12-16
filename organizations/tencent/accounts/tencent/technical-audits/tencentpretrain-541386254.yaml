@@ -1,0 +1,156 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T21:50:08+00:00'
+evidence_fingerprint: d06acefb3d6fbe4c43f5ed469cf9f5ce393f9d308730906144b9870ac3bb6d83
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/TencentPretrain
+  repository_id: 541386254
+  url: https://github.com/Tencent/TencentPretrain
+  description: 'Tencent Pre-training framework in PyTorch & Pre-trained Model Zoo '
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-04T11:53:43Z'
+  stars: 1096
+  readme_url: https://github.com/Tencent/TencentPretrain/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 775dff6a326e08c44fb710441a4edd0d3cd17408
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - finetune/run_c3.py
+  - finetune/run_chid.py
+  - finetune/run_classifier.py
+  - finetune/run_classifier_cv.py
+  repository_tree:
+    status: captured
+    sha: 96a44709c8f7cec5f320ec98689543d404904314
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**English** | **中文**'
+  why_used: Tencent Pre-training framework in PyTorch & Pre-trained Model Zoo
+  core_features:
+  - name: __Reproducibility__ TencentPretrain has been tested on many datasets and should match the performances
+      of the original pre-training model implementations such a
+    description: __Reproducibility__ TencentPretrain has been tested on many datasets and should match the performances
+      of the original pre-training model implementations such as BERT, GPT-2, ELMo, T5, CLIP.
+    evidence:
+    - README.md#Features
+  - name: '__Model modularity__ TencentPretrain is divided into the following parts: embedding, encoder, target
+      embedding (optional), decoder (optional), and target. Ample'
+    description: '__Model modularity__ TencentPretrain is divided into the following parts: embedding, encoder,
+      target embedding (optional), decoder (optional), and target. Ample modules are implemented in each part. Clear
+      and robust interface allows users to combine modules to construct pre-training models with as few restrictions
+      as possible.'
+    evidence:
+    - README.md#Features
+  - name: __Multimodal__ TencentPretrain supports different modalities such as text, vision, and audio.
+    description: __Multimodal__ TencentPretrain supports different modalities such as text, vision, and audio.
+    evidence:
+    - README.md#Features
+  - name: __Model training__ TencentPretrain supports CPU mode, single GPU mode, distributed training mode, and
+      gigantic model training with DeepSpeed.
+    description: __Model training__ TencentPretrain supports CPU mode, single GPU mode, distributed training mode,
+      and gigantic model training with DeepSpeed.
+    evidence:
+    - README.md#Features
+  - name: '__Model zoo__ With the help of TencentPretrain, we pre-train and release models of different properties.
+      Proper selection of pre-trained models is important to '
+    description: __Model zoo__ With the help of TencentPretrain, we pre-train and release models of different properties.
+      Proper selection of pre-trained models is important to the performances of downstream tasks.
+    evidence:
+    - README.md#Features
+  - name: '__SOTA results__ TencentPretrain supports comprehensive downstream tasks (e.g. classification and machine
+      reading comprehension) and provides winning solutions '
+    description: __SOTA results__ TencentPretrain supports comprehensive downstream tasks (e.g. classification and
+      machine reading comprehension) and provides winning solutions of many competitions.
+    evidence:
+    - README.md#Features
+  - name: __Abundant functions__ TencentPretrain provides abundant functions related with pre-training, such as
+      feature extractor and text generation.
+    description: __Abundant functions__ TencentPretrain provides abundant functions related with pre-training, such
+      as feature extractor and text generation.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - argparse
+    - numpy
+    - packaging
+    - regex
+    - sentencepiece
+    - six
+    - torch
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: finetune/run_c3.py,
+    finetune/run_chid.py, finetune/run_classifier.py, finetune/run_classifier_cv.py'
+  setup_and_usage:
+  - 'Quickstart: This section uses several commonly-used examples to demonstrate how to use TencentPretrain. More
+    details are discussed in Instructions section. We firstly use BERT (a text pre-training model) on book review
+    sentiment classification dataset. We pre-train model on book review corpus and then fine-tune it on book review
+    sentiment classification datase'
+  - 'Quickstart: The format of the corpus for BERT is as follows (one sentence per line and documents are delimited
+    by empty lines)：'
+  - 'Quickstart: The book review corpus is obtained from book review sentiment classification dataset. We remove
+    labels and split a review into two parts from the middle to construct a document with two sentences (see *book_review_bert.txt*
+    in *corpora* folder).'
+  - 'Quickstart: The format of the classification dataset is as follows:'
+  - 'Quickstart: Label and instance are separated by \t . The first row is a list of column names. The label ID
+    should be an integer between (and including) 0 and n-1 for n-way classification.'
+  - 'Quickstart: We use Google''s Chinese vocabulary file *models/google_zh_vocab.txt*, which contains 21128 Chinese
+    characters.'
+  - 'Quickstart: We firstly pre-process the book review corpus. In the pre-processing stage, the corpus needs to
+    be processed into the format required by the specified pre-training model (*--data_processor*):'
+  - 'Quickstart: python3 preprocess.py --corpus_path corpora/book_review_bert.txt --vocab_path models/google_zh_vocab.txt
+    \'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/TencentPretrain/blob/main/README.md
+  path: README.md
+  blob_sha: 775dff6a326e08c44fb710441a4edd0d3cd17408
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f326cadccf710561a42abd232b4a2240eb2b4383
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 910943
+- type: Git tree
+  status: captured
+  sha: 96a44709c8f7cec5f320ec98689543d404904314
+  truncated: false
+- type: source_file
+  path: finetune/run_c3.py
+  blob_sha: 4e97382e4f5530e7570cd17de42a10ef37909b1e
+  retrieved: true
+- type: source_file
+  path: finetune/run_chid.py
+  blob_sha: 37e73b313500f061f80b63f2b21b6343f4a42399
+  retrieved: true
+- type: source_file
+  path: finetune/run_classifier.py
+  blob_sha: 991c2d346fb051d59d8fcb65315628b3324f4ff9
+  retrieved: true
+- type: source_file
+  path: finetune/run_classifier_cv.py
+  blob_sha: 114f29eacbfb25f08d8be53985f3505f13d1b25c
+  retrieved: true

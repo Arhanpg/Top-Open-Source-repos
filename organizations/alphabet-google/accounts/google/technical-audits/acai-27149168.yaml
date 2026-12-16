@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-08T07:48:23+00:00'
-evidence_fingerprint: c33a18e2da3eb43bd0b4b04034aca30d11b9a8b53589f0074acc0bdf8c7ea038
+generated_at: '2026-12-16T21:50:15+00:00'
+evidence_fingerprint: ce09a32cef75ba26e7f41f3ef6180a3a4767f1d5884f8db75bd847cb803d451a
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-03T19:37:14Z'
+  pushed_at: '2026-12-09T08:25:46Z'
   stars: 82
   readme_url: https://github.com/google/acai/blob/master/README.md
   readme_path: README.md
@@ -28,7 +28,7 @@ repository_metadata:
   - src/main/java/com/google/acai/AfterTest.java
   repository_tree:
     status: captured
-    sha: d40e7cfeb2db031c2ca35014af3bce146fdb81c8
+    sha: 8ceb1696e32ce00cf6c986c5d7f100d5d37adac1
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -41,6 +41,7 @@ analysis:
     frameworks_and_libraries: []
     dependencies:
     - acai
+    - artifactregistry-maven-wagon
     - central-publishing-maven-plugin
     - error_prone_core
     - guava
@@ -52,6 +53,7 @@ analysis:
     - javax.inject
     - junit
     - maven-compiler-plugin
+    - maven-deploy-plugin
     - maven-enforcer-plugin
     - maven-gpg-plugin
     - maven-javadoc-plugin
@@ -88,14 +90,14 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: pom.xml
-  blob_sha: 5bc123c47efd25a2bbb900cf488e718f8b4a7d46
+  blob_sha: eb6abb6c16c8cbee6bacdae69f525395a138555e
   retrieved: true
 - type: GitHub Languages API
   values:
     Java: 85309
 - type: Git tree
   status: captured
-  sha: d40e7cfeb2db031c2ca35014af3bce146fdb81c8
+  sha: 8ceb1696e32ce00cf6c986c5d7f100d5d37adac1
   truncated: false
 - type: source_file
   path: src/main/java/com/google/acai/Acai.java

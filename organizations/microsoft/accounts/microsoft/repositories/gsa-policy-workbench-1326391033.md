@@ -6,8 +6,8 @@
 - Repository: [microsoft/GSA-Policy-Workbench](https://github.com/microsoft/GSA-Policy-Workbench)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/GSA-Policy-Workbench/blob/main/README.md)
-- README blob SHA: 05f965ff23409de0347478bc67380d4199fc9dc9
-- README bytes captured: 10051
+- README blob SHA: 47f15ef9b248b82927d7433d3b04f26774cf7882
+- README bytes captured: 10253
 - README truncated at capture limit: False
 - Repository ID: 1326391033
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T13:54:26+00:00
+- Captured: 2026-12-16T20:28:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 522,729 |
+| TypeScript | 533,922 |
 | PowerShell | 6,523 |
 | JavaScript | 1,322 |
 | HTML | 307 |
@@ -93,9 +93,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 2
-- Forks at capture: 2
+- Forks at capture: 4
 - Last updated: 2026-09-17T13:07:06Z
-- Last pushed: 2026-10-26T15:43:11Z
+- Last pushed: 2026-12-10T09:45:24Z
 - Topics: Not supplied
 
 ## Required manual review

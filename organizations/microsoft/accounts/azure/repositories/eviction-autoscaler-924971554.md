@@ -6,8 +6,8 @@
 - Repository: [Azure/eviction-autoscaler](https://github.com/Azure/eviction-autoscaler)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/eviction-autoscaler/blob/main/README.md)
-- README blob SHA: d66a553a6512eb13b346a78e1f3f07523de6c6b1
-- README bytes captured: 50499
+- README blob SHA: d8f8062bd4f34faebf875d6099c02061ea01cfe5
+- README bytes captured: 50920
 - README truncated at capture limit: False
 - Repository ID: 924971554
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:05:34+00:00
+- Captured: 2026-12-16T19:45:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 641,513 |
+| Go | 643,785 |
 | Makefile | 11,181 |
 | Shell | 9,930 |
 | Go Template | 1,576 |
@@ -103,7 +103,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Dockerfile (capture: captured)
-- go.mod (capture: captured) — dependency clues: github.com/Masterminds/semver/v3, github.com/beorn7/perks, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch/v5, github.com/expr-lang/expr, github.com/fsnotify/fsnotify, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/go-logr/zapr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/go-openapi/swag/cmdutils, github.com/go-openapi/swag/conv, github.com/go-openapi/swag/fileutils, github.com/go-openapi/swag/jsonname, github.com/go-openapi/swag/jsonutils, github.com/go-openapi/swag/loading
+- go.mod (capture: captured) — dependency clues: github.com/Masterminds/semver/v3, github.com/beorn7/perks, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch/v5, github.com/expr-lang/expr, github.com/fsnotify/fsnotify, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/go-logr/zapr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/go-openapi/swag/cmdutils, github.com/go-openapi/swag/conv, github.com/go-openapi/swag/fileutils, github.com/go-openapi/swag/jsonutils, github.com/go-openapi/swag/loading, github.com/go-openapi/swag/mangling
 - Makefile (capture: captured)
 - helm/eviction-autoscaler/Chart.yaml (capture: captured)
 
@@ -119,7 +119,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 14
 - Last updated: 2026-12-01T13:00:29Z
-- Last pushed: 2026-12-02T20:25:58Z
+- Last pushed: 2026-12-09T22:52:13Z
 - Topics: Not supplied
 
 ## Required manual review

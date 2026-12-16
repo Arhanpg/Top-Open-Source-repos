@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:28:26+00:00
+- Captured: 2026-12-16T19:29:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | PowerShell | 114,074 |
-| Dockerfile | 13,383 |
+| Dockerfile | 14,036 |
 | Shell | 2,137 |
 
 ## Build and dependency manifest paths
@@ -80,9 +80,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 273
-- Forks at capture: 116
+- Forks at capture: 118
 - Last updated: 2026-11-30T21:18:24Z
-- Last pushed: 2026-12-03T19:54:10Z
+- Last pushed: 2026-12-10T02:27:41Z
 - Topics: azure, cloudshell, container
 
 ## Required manual review

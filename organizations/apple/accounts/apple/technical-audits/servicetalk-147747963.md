@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:07:37+00:00
+- Generated: 2026-12-16T21:55:12+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle, buildSrc/build.gradle, servicetalk-annotations/build.gradle, servicetalk-benchmarks/build.gradle, servicetalk-bom/build.gradle, servicetalk-buffer-api/build.gradle
 - Sampled source files: servicetalk-grpc-protoc/src/main/java/io/servicetalk/grpc/protoc/Main.java, servicetalk-annotations/src/main/java/io/servicetalk/annotations/ElementsAreNonnullByDefault.java, servicetalk-annotations/src/main/java/io/servicetalk/annotations/package-info.java, servicetalk-benchmarks/src/jmh/java/io/servicetalk/benchmark/concurrent/AsyncContextFriendlyExecutor.java
 - Git tree state: captured
-- Evidence fingerprint: 0e9f11b41261ba7557984e1be018e6b08fb5f1b53a208ff775a67e71fac2ad26
+- Evidence fingerprint: 2c0d3c228ed628a64cbe6162dd3ff23495b47a917209433f12d44cb9f8349896
 
 ## Unverified / unknown
 

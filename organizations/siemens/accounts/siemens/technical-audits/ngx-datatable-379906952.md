@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T08:52:18+00:00
+- Generated: 2026-12-16T22:03:48+00:00
 
 ## Project purpose
 
@@ -80,7 +80,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, pyproject.toml, projects/ngx-datatable/package.json, projects/stackblitz/package.json, tools/example-routes-builder/package.json
 - Sampled source files: projects/ngx-datatable/src/lib/components/body/body-cell.component.spec.ts, projects/ngx-datatable/src/lib/components/body/body-cell.component.ts, projects/ngx-datatable/src/lib/components/body/body-group-header-template.directive.ts, projects/ngx-datatable/src/lib/components/body/body-group-header.directive.ts
 - Git tree state: captured
-- Evidence fingerprint: 8995b038d6bcd3f009cfa0d662b0babe3f122b7b1e6d34e2ad9e8ce77229dd6d
+- Evidence fingerprint: 190cdf589ab0569009503b60996b2b89b1b9cc55eea4f81de5f2297b41e759a2
 
 ## Unverified / unknown
 

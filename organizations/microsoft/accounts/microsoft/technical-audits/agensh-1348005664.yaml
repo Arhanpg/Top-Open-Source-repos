@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-15T09:31:55+00:00'
-evidence_fingerprint: b2f019ae32f1dec4c9eaf6fab6c8846b02610c3a7ed71954582b3ff12b9f3864
+generated_at: '2026-12-16T21:55:43+00:00'
+evidence_fingerprint: b01f8b420e31401e094d6b0ef680383de466c3ebcbe92b2811fac36ad9c7fb9c
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -18,30 +18,38 @@ repository_metadata:
   stars: 1020
   readme_url: https://github.com/microsoft/Agensh/blob/main/README.md
   readme_path: README.md
-  readme_sha: 4d699e65b8cebbfb6e9e8b5e003f2f77e2171bf6
+  readme_sha: 1dae861c5e339944760fe5cad791eb2abba9409d
   manifest_paths:
-  - Makefile
-  - agent/Dockerfile
-  - board-service/Dockerfile
-  - board-service/requirements.txt
-  - mini-router/Dockerfile
-  - mini-router/package.json
+  - core/agent/Dockerfile
+  - core/board-service/Dockerfile
+  - core/board-service/requirements.txt
+  - core/mini-router/Dockerfile
+  - core/mini-router/package.json
+  - core/secret-service/Dockerfile
   source_files_inspected:
-  - board-service/main.py
-  - secret-service/main.py
-  - mini-router/src/acp_socket_channel.ts
-  - mini-router/src/board_client.ts
+  - core/board-service/main.py
+  - core/secret-service/main.py
+  - core/secret-service/retired-accounts-plugin/main.go
+  - skills/__main__.py
   repository_tree:
     status: captured
-    sha: 0676b810840540aa6fb72fa881e1121f04f10499
+    sha: 26410bf17103b160a2ece4cc180c0c586e688764
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: ⚙️ **2026-10-29:** **Agensh** now supports Copilot, Codex, Claude Code, and Pi as single-agent backends.
+  purpose: 🎉 **2026-12-15:** We release **Agensh 1.5** with its blog post.
   why_used: Multiagent Intelligence at Scale
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
+    - TypeScript
+    - JavaScript
+    - Dockerfile
+    - Makefile
+    - Go Template
+    - Go
     frameworks_and_libraries: []
     dependencies:
     - '@agentclientprotocol/sdk'
@@ -64,8 +72,8 @@ analysis:
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: board-service/main.py,
-    secret-service/main.py, mini-router/src/acp_socket_channel.ts, mini-router/src/board_client.ts'
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: core/board-service/main.py,
+    core/secret-service/main.py, core/secret-service/retired-accounts-plugin/main.go, skills/__main__.py'
   setup_and_usage: []
   limitations: []
   unknowns:
@@ -76,51 +84,59 @@ evidence_sources:
 - type: README
   url: https://github.com/microsoft/Agensh/blob/main/README.md
   path: README.md
-  blob_sha: 4d699e65b8cebbfb6e9e8b5e003f2f77e2171bf6
+  blob_sha: 1dae861c5e339944760fe5cad791eb2abba9409d
   retrieved: true
 - type: manifest
-  path: Makefile
-  blob_sha: 48a92c910b0398c487aa02b44e55d9e7227c469b
+  path: core/agent/Dockerfile
+  blob_sha: 86d26e74df078a696c315a9d67ebecd962dc595e
   retrieved: true
 - type: manifest
-  path: agent/Dockerfile
-  blob_sha: 28302fd6eb659623fae535cfbbb26db6c1c22f6d
+  path: core/board-service/Dockerfile
+  blob_sha: bba5335d9c1096b3dca9b70fde406f1ae1d4fa77
   retrieved: true
 - type: manifest
-  path: board-service/Dockerfile
-  blob_sha: c126a20ab850967b31b8cab28cc7de5c4cd7a6d0
-  retrieved: true
-- type: manifest
-  path: board-service/requirements.txt
+  path: core/board-service/requirements.txt
   blob_sha: 8be29912b944ba8cae257639bdbe69dcee17e934
   retrieved: true
 - type: manifest
-  path: mini-router/Dockerfile
-  blob_sha: f8c34000ca1a94b78484cf75eebeec3a0b54bf01
+  path: core/mini-router/Dockerfile
+  blob_sha: 342c06ee98ca25fc645dd91d1bfeab8dd5e23938
   retrieved: true
 - type: manifest
-  path: mini-router/package.json
-  blob_sha: 3ba81b173da5718e44a03defa7ae158dbac4c947
+  path: core/mini-router/package.json
+  blob_sha: ac848611947ffa9759b4aa84630c5f10feab54e6
+  retrieved: true
+- type: manifest
+  path: core/secret-service/Dockerfile
+  blob_sha: 0192e21d6fdbe3989823404abf966866600f6581
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 1162984
+    Shell: 153188
+    TypeScript: 139712
+    JavaScript: 32280
+    Dockerfile: 12526
+    Makefile: 6499
+    Go Template: 2343
+    Go: 2138
 - type: Git tree
   status: captured
-  sha: 0676b810840540aa6fb72fa881e1121f04f10499
+  sha: 26410bf17103b160a2ece4cc180c0c586e688764
   truncated: false
 - type: source_file
-  path: board-service/main.py
-  blob_sha: 7b53e4c0dfca0cce42bf921450b7ab0dd9ee3f5c
+  path: core/board-service/main.py
+  blob_sha: 4d222a08005d7fc4a6c9a889c2a6a8d844823365
   retrieved: true
 - type: source_file
-  path: secret-service/main.py
-  blob_sha: 094661ee6865cb704d407d5e3a9cddca7519c66c
+  path: core/secret-service/main.py
+  blob_sha: b5afcacc16ee6548457ad31a95371385d4a1e48c
   retrieved: true
 - type: source_file
-  path: mini-router/src/acp_socket_channel.ts
-  blob_sha: 36dc97afeef0ae199a9069e344af5a906166b433
+  path: core/secret-service/retired-accounts-plugin/main.go
+  blob_sha: 225960a35fa1da1973fccaf372aa808f92610698
   retrieved: true
 - type: source_file
-  path: mini-router/src/board_client.ts
-  blob_sha: 5bd1bb7f7a14df86d755ebf67ff498b86d0f8cad
+  path: skills/__main__.py
+  blob_sha: 9d69621ffa03d36bf70e0d3fe243c98e003e7304
   retrieved: true

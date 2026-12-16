@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T13:19:39+00:00
+- Generated: 2026-12-16T22:05:16+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, src/CMakeLists.txt, tst/CMakeLists.txt, src/client/CMakeLists.txt, src/common/CMakeLists.txt, src/duration/CMakeLists.txt
 - Sampled source files: src/client/include/com/amazonaws/kinesis/video/client/Include.h, src/client/src/AckParser.c, src/client/src/AckParser.h, src/client/src/AuthIntegration.c
 - Git tree state: captured
-- Evidence fingerprint: f14396c4a349307de55f3ebd07516bfe1a6b8d54139229a86800118e7158cf3e
+- Evidence fingerprint: ad9ca34b1b298947e011b2fa995d4b71a536becf5423ff0e9684bdd385e7fb0d
 
 ## Unverified / unknown
 

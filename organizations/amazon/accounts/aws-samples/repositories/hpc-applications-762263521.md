@@ -6,8 +6,8 @@
 - Repository: [aws-samples/hpc-applications](https://github.com/aws-samples/hpc-applications)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/hpc-applications/blob/main/README.md)
-- README blob SHA: aa87a635b374ce889b9929f593d2229e43a32e3f
-- README bytes captured: 7295
+- README blob SHA: 98aa654f243b229d2e3a728cb0ea908b709253a0
+- README bytes captured: 7327
 - README truncated at capture limit: False
 - Repository ID: 762263521
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T12:28:01+00:00
+- Captured: 2026-12-16T19:16:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,8 +59,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 1,847,861 |
-| Python | 350,891 |
+| Shell | 2,021,241 |
+| Python | 805,332 |
 | Java | 36,312 |
 | C | 1,297 |
 
@@ -68,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- tests/requirements.txt (capture: captured) — dependency clues: hypothesis, pytest
+- tests/requirements.txt (capture: captured) — dependency clues: hypothesis, jmespath, pytest, pyyaml
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 24
-- Forks at capture: 3
-- Last updated: 2026-11-10T13:39:12Z
-- Last pushed: 2026-11-24T21:09:25Z
+- Stars at capture: 26
+- Forks at capture: 4
+- Last updated: 2026-12-12T01:29:51Z
+- Last pushed: 2026-12-13T12:39:02Z
 - Topics: aws, bestpractices, cae, cfd, fea, hpc, hpc-applications
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-08T07:48:32+00:00'
-evidence_fingerprint: 1ba3c60a2c67eec49b34ea924b1fd154cbcf2f353edfa169955992558e029dbd
+generated_at: '2026-12-16T21:57:20+00:00'
+evidence_fingerprint: b1e9ae3809e04f39f090229bcc8da0d7210a49b3fe3531eef7290b223756331d
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-05T06:58:21Z'
+  pushed_at: '2026-12-10T22:32:03Z'
   stars: 21
   readme_url: https://github.com/GoogleCloudPlatform/alloydb-java-connector/blob/main/README.md
   readme_path: README.md
-  readme_sha: a3355ee48dfc3bbe7cb49769aab917a7d851e1cc
+  readme_sha: 64515a0c356c5fad7a94c812edf1dbf02cd8e3c4
   manifest_paths:
   - pom.xml
   - alloydb-jdbc-connector/pom.xml
@@ -33,7 +33,7 @@ repository_metadata:
   - alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AuthType.java
   repository_tree:
     status: captured
-    sha: 018f29ff9b1008caa8a966703ea4db11daf95aea
+    sha: 5cb35e287dccab172d27cae4973d73e5ef106396
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -63,6 +63,7 @@ analysis:
     - build-helper-maven-plugin
     - clirr-maven-plugin
     - common
+    - conscrypt-openjdk-uber
     - error_prone_annotations
     - error_prone_core
     - exporter-metrics
@@ -124,8 +125,8 @@ analysis:
   - 'Usage: 1. Add the Connector and Postgres driver as dependencies'
   - 'Usage: 1. Configure a connection pool that configures the driver to use the Connector'
   - 'Usage: For information on configuring a connection, see the [documentation][jdbc-doc].'
-  - 'Usage: If you''re using Spring Boot, consider using the [Spring Boot AlloyDB starter][spring-boot].'
-  - 'Usage: [socket-factory]: https://docs.oracle.com/javase/8/docs/api/javax/net/SocketFactory.html'
+  - 'Usage: Post-quantum key exchange is automatic on JDK 27 and later. From Java 8 through'
+  - 'Usage: JDK 26 it can be enabled with a single connection property; see the'
   limitations: []
   unknowns:
   - Semantic feature and architecture interpretation is pending.
@@ -135,15 +136,15 @@ evidence_sources:
 - type: README
   url: https://github.com/GoogleCloudPlatform/alloydb-java-connector/blob/main/README.md
   path: README.md
-  blob_sha: a3355ee48dfc3bbe7cb49769aab917a7d851e1cc
+  blob_sha: 64515a0c356c5fad7a94c812edf1dbf02cd8e3c4
   retrieved: true
 - type: manifest
   path: pom.xml
-  blob_sha: e2853d92787f27382233c533dd582fc0951da418
+  blob_sha: f81842df510426890a51b5849d62d7e47bc3bc88
   retrieved: true
 - type: manifest
   path: alloydb-jdbc-connector/pom.xml
-  blob_sha: 5557d0e56ac6679e53dc6a80c5bd991b2155f66f
+  blob_sha: cc995ee54513699497c878f0c613f3323b710bdd
   retrieved: true
 - type: manifest
   path: samples/pom.xml
@@ -151,25 +152,25 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: samples/install-without-bom/pom.xml
-  blob_sha: 8c087e221efd867252bf8e9ed710ee26b854a23f
+  blob_sha: 8af63b0b5874f193f4acc1d9609c1d37a22e6db1
   retrieved: true
 - type: manifest
   path: samples/snapshot/pom.xml
-  blob_sha: 1048772098c92e7f5a4122cc332e86c41d068dce
+  blob_sha: f847ffa7b18064886b0ada81b6b9c33871a5180f
   retrieved: true
 - type: manifest
   path: samples/snippets/pom.xml
-  blob_sha: 14df669792cf3191f56d6aff2b6d9940d0787e77
+  blob_sha: 4f5ec77820da41ee540d34b6da2f19cbb36f8e56
   retrieved: true
 - type: GitHub Languages API
   values:
-    Java: 387995
+    Java: 468671
     Shell: 6211
     Python: 1009
     Batchfile: 644
 - type: Git tree
   status: captured
-  sha: 018f29ff9b1008caa8a966703ea4db11daf95aea
+  sha: 5cb35e287dccab172d27cae4973d73e5ef106396
   truncated: false
 - type: source_file
   path: alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AccessTokenSupplier.java

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/high-volume-voting-system](https://github.com/aws-samples/high-volume-voting-system)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/high-volume-voting-system/blob/main/README.md)
-- README blob SHA: ca937c9b8270f80f2585d031b5225fdac13ff77e
-- README bytes captured: 3869
+- README blob SHA: 6c04abd5dfa58c32888d3892fb0e3f0b3a0e6097
+- README bytes captured: 5749
 - README truncated at capture limit: False
 - Repository ID: 398201250
 - Evidence state: evidence captured; manual review pending
@@ -23,18 +23,20 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T12:21:37+00:00
+- Captured: 2026-12-16T19:15:49+00:00
 
 ### Short excerpt (up to 300 words)
 
-> 1) The User sending
+> 1) The User sending The POST /vote endpoint
 
 ### README headings
 
 - High Traffic Voting System
 - Architecture Diagram
 - Impact of batch size and batch window to Database load
+- Security
 - Deployment with CDK
+- Load test
 - FAQs
 - Q: How can I contribute?
 - License
@@ -47,20 +49,24 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > 1) The User sending
 
+### Limitations and security: Security
+
+> The POST /vote endpoint
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 5,557 |
-| JavaScript | 4,717 |
+| TypeScript | 8,209 |
+| JavaScript | 3,935 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @aws-cdk/assert, @aws-cdk/aws-apigateway, @aws-cdk/aws-dynamodb, @aws-cdk/aws-iam, @aws-cdk/aws-kinesis, @aws-cdk/aws-lambda-event-sources, @aws-cdk/core, @types/jest, @types/node, aws-cdk, jest, source-map-support, ts-jest, ts-node, typescript
+- package.json (capture: captured) — dependency clues: @types/jest, @types/node, aws-cdk, aws-cdk-lib, constructs, jest, source-map-support, ts-jest, ts-node, typescript
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -74,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 3
 - Last updated: 2026-06-11T16:20:48Z
-- Last pushed: 2023-10-18T06:22:13Z
+- Last pushed: 2026-12-10T12:56:04Z
 - Topics: Not supplied
 
 ## Required manual review

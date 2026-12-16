@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T08:56:38+00:00
+- Captured: 2026-12-16T20:39:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,7 +64,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,052,935 |
+| TypeScript | 1,055,118 |
 | JavaScript | 3,888 |
 | PowerShell | 1,088 |
 
@@ -89,9 +89,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 62
-- Forks at capture: 45
+- Forks at capture: 47
 - Last updated: 2026-11-13T17:55:01Z
-- Last pushed: 2026-12-04T15:12:15Z
+- Last pushed: 2026-12-10T14:33:14Z
 - Topics: javascript, kiota, openapi, rest-api, typescript
 
 ## Required manual review

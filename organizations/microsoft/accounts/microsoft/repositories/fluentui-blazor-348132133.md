@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T08:05:35+00:00
+- Captured: 2026-12-16T20:16:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,12 +74,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 3,577,828 |
-| HTML | 3,351,357 |
-| TypeScript | 1,299,442 |
-| CSS | 321,266 |
-| PowerShell | 65,405 |
-| JavaScript | 22,989 |
+| C# | 3,623,046 |
+| HTML | 3,405,682 |
+| TypeScript | 1,324,856 |
+| CSS | 323,204 |
+| PowerShell | 68,813 |
+| JavaScript | 34,485 |
 | Batchfile | 166 |
 
 ## Build and dependency manifest paths
@@ -102,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 4865
-- Forks at capture: 501
-- Last updated: 2026-12-05T18:15:19Z
-- Last pushed: 2026-12-05T20:00:30Z
+- Stars at capture: 4868
+- Forks at capture: 502
+- Last updated: 2026-12-13T01:47:59Z
+- Last pushed: 2026-12-12T19:15:24Z
 - Topics: adaptive-ui, blazor, component-architecture, component-library, components, csharp, csharp-library, design-systems, development-tools, fluent, fluentui, front-end-framework, web-components, web-standards, webassembly
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [microsoft/Data-Science-For-Beginners](https://github.com/microsoft/Data-Science-For-Beginners)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/Data-Science-For-Beginners/blob/main/README.md)
-- README blob SHA: d09f4307c8baff999b92df3d80763bb7e1e2c817
-- README bytes captured: 27446
+- README blob SHA: ab47e8ae80d663e711305e47dd38fbaea6bee1b0
+- README bytes captured: 29467
 - README truncated at capture limit: False
 - Repository ID: 344191198
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T07:16:33+00:00
+- Captured: 2026-12-16T19:46:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,7 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Data Science for Beginners - A Curriculum
 - 🌐 Multi-Language Support
-- Supported via GitHub Action (Automated & Always Up-to-Date)
+- Translations maintained with [Co-op Translator](https://github.com/Azure/co-op-translator)
 - Join Our Community
 - Are you a student?
 - Getting Started
@@ -48,6 +48,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - GitHub Codespaces
 - VSCode Remote - Containers
 - Offline access
+- Export the curriculum to PDF
 - Other Curricula
 - LangChain
 - Azure / Edge / MCP / Agents
@@ -70,19 +71,22 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 561,873,853 |
-| Vue | 11,821 |
-| HTML | 3,334 |
-| JavaScript | 3,009 |
+| Jupyter Notebook | 525,339,411 |
+| Python | 128,587 |
+| JavaScript | 73,658 |
+| Vue | 10,915 |
+| HTML | 3,400 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: docsify-to-pdf
-- quiz-app/package.json (capture: captured) — dependency clues: @vue/cli-plugin-babel, @vue/cli-plugin-eslint, @vue/cli-service, babel-eslint, core-js, eslint, eslint-plugin-vue, vue, vue-i18n, vue-router, vue-template-compiler
-- 3-Data-Visualization/13-meaningful-visualizations/solution/package.json (capture: captured) — dependency clues: @vue/cli-plugin-babel, @vue/cli-plugin-eslint, @vue/cli-service, babel-eslint, core-js, eslint, eslint-plugin-vue, vue, vue-d3-network, vue-template-compiler
-- 3-Data-Visualization/13-meaningful-visualizations/starter/package.json (capture: captured) — dependency clues: @vue/cli-plugin-babel, @vue/cli-plugin-eslint, @vue/cli-service, babel-eslint, core-js, eslint, eslint-plugin-vue, vue, vue-d3-network, vue-template-compiler
+- package.json (capture: captured) — dependency clues: cheerio, markdownlint, marked, md-to-pdf, puppeteer
+- requirements.txt (capture: captured) — dependency clues: Jinja2, MarkupSafe, PyYAML, Pygments, RapidFuzz, Send2Trash, anyio, argon2-cffi, argon2-cffi-bindings, arrow, asttokens, async-lru, attrs, babel, beautifulsoup4, bleach, certifi, cffi, charset-normalizer, cloudpickle
+- quiz-app/package.json (capture: captured) — dependency clues: @eslint/js, @vitejs/plugin-vue, eslint, eslint-plugin-vue, jsdom, vite, vitest, vue, vue-eslint-parser, vue-i18n, vue-router
+- 5-Data-Science-In-Cloud/19-Azure/requirements.txt (capture: captured) — dependency clues: PyYAML, azure-ai-ml, azure-identity
+- 3-Data-Visualization/13-meaningful-visualizations/solution/package.json (capture: captured) — dependency clues: @eslint/js, @vitejs/plugin-vue, @vue/compat, eslint, eslint-plugin-vue, globals, playwright, vite, vue, vue-d3-network
+- 3-Data-Visualization/13-meaningful-visualizations/starter/package.json (capture: captured) — dependency clues: @eslint/js, @vitejs/plugin-vue, @vue/compat, eslint, eslint-plugin-vue, globals, vite, vue, vue-d3-network
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -93,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 38187
-- Forks at capture: 7696
-- Last updated: 2026-11-29T07:04:54Z
-- Last pushed: 2026-10-21T03:27:14Z
+- Stars at capture: 38346
+- Forks at capture: 7720
+- Last updated: 2026-12-13T14:19:18Z
+- Last pushed: 2026-12-13T10:20:30Z
 - Topics: data-analysis, data-science, data-visualization, microsoft-for-beginners, pandas, python
 
 ## Required manual review

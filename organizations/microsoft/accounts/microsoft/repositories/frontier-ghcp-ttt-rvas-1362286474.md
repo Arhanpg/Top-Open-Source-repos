@@ -6,8 +6,8 @@
 - Repository: [microsoft/frontier-ghcp-ttt-rvas](https://github.com/microsoft/frontier-ghcp-ttt-rvas)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/frontier-ghcp-ttt-rvas/blob/main/README.md)
-- README blob SHA: c0fe21606d09f8a34704aea6e93cd5757812f3cb
-- README bytes captured: 13747
+- README blob SHA: 4601d552d9f11168089aa7df5c19d597053906f7
+- README bytes captured: 13765
 - README truncated at capture limit: False
 - Repository ID: 1362286474
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T12:02:27+00:00
+- Captured: 2026-12-16T20:19:31+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -39,7 +39,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Module 2: Copilot in Practice (Intermediate to Advanced)
 - Module 3: Agentic Workflows (Advanced)
 - Module 4: DevOps & Infrastructure with Copilot (Intermediate to Advanced)
-- Module 5: Specification-Driven Frameworks (Advanced)
+- Module 5: Structured Agent Frameworks (Advanced)
 - Module 6: Advanced Topics & Capstone (Advanced)
 - Module 7: Product and Delivery Teams (Beginner to Intermediate)
 - Getting started
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 753,286 |
+| JavaScript | 749,211 |
 | Python | 721,790 |
 | HTML | 68,835 |
 | CSS | 48,330 |
@@ -75,7 +75,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Shell | 20,080 |
 | Java | 17,210 |
 | Batchfile | 8,498 |
-| C# | 7,175 |
+| C# | 7,047 |
 | HCL | 6,359 |
 | Bicep | 1,249 |
 | Dockerfile | 1,063 |
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - requirements.txt (capture: captured) — dependency clues: markdown, mkdocs-material, mkdocs-same-dir, pymdown-extensions
 - .agents/skills/excalidraw-diagram/references/pyproject.toml (capture: captured) — dependency clues: playwright
-- sessions/session-m3-01-copilot-app-canvases/lab/solution/package.json (capture: captured)
 - sessions/session-m3-01-copilot-app-canvases/lab/starter/package.json (capture: captured)
 - sessions/session-m1-03-prompt-engineering/lab/solution/api-complete/package.json (capture: captured) — dependency clues: express
 - sessions/session-m1-03-prompt-engineering/lab/starter/api-starter/package.json (capture: captured) — dependency clues: express
+- sessions/session-m2-01-copilot-cli/lab/solution/agent-tasks/package.json (capture: captured) — dependency clues: express
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -101,9 +101,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 3
-- Forks at capture: 0
-- Last updated: 2026-11-12T11:24:17Z
-- Last pushed: 2026-11-23T08:50:00Z
+- Forks at capture: 1
+- Last updated: 2026-12-02T21:18:25Z
+- Last pushed: 2026-12-11T00:15:04Z
 - Topics: github-copilot, training
 
 ## Required manual review

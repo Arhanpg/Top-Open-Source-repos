@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-04T23:29:52+00:00
+- Captured: 2026-12-16T20:42:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,9 +93,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 29
-- Forks at capture: 9
+- Forks at capture: 10
 - Last updated: 2026-11-21T23:58:00Z
-- Last pushed: 2026-11-01T00:30:06Z
+- Last pushed: 2026-12-08T06:44:36Z
 - Topics: llm-security, prompt-injection
 
 ## Required manual review

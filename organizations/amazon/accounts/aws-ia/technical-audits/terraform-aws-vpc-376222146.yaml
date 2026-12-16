@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T21:47:34+00:00'
+evidence_fingerprint: 0ae6c4c575618bdafb57fbba0e4d8e52729153a1b3e6ac04ce8f0f42b1f026be
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-aws-vpc
+  repository_id: 376222146
+  url: https://github.com/aws-ia/terraform-aws-vpc
+  description: AWS VPC Module
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-14T15:12:26Z'
+  stars: 114
+  readme_url: https://github.com/aws-ia/terraform-aws-vpc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ac42b8b06567f3c50e7301f6d3653e87ef77c1e9
+  manifest_paths: []
+  source_files_inspected:
+  - moved_block_rendering/main.py
+  repository_tree:
+    status: captured
+    sha: f633f55a9991ed2948abb571556c548be051bd59
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This module can be used to deploy a pragmatic VPC with various subnets types in # AZs. Common deployment
+    examples can be found in examples/.'
+  why_used: AWS VPC Module
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: moved_block_rendering/main.py'
+  setup_and_usage:
+  - 'Usage: The example below builds a dual-stack VPC with public and private subnets in 3 AZs. Each subnet calculates
+    an IPv4 CIDR based on the netmask argument passed, and an IPv6 CIDR with a /64 prefix length. The public subnets
+    build NAT gateways in each AZ but optionally can be switched to single_az. An Egress-only Internet gateway is
+    created by using the'
+  - 'Usage: source = "aws-ia/vpc/aws"'
+  - 'Usage: name = "multi-az-vpc"'
+  - 'Usage: cidr_block = "10.0.0.0/16"'
+  - 'Usage: vpc_assign_generated_ipv6_cidr_block = true'
+  - 'Usage: vpc_egress_only_internet_gateway = true'
+  - 'Usage: name_prefix = "my_public" # omit to prefix with "public"'
+  - 'Usage: assign_ipv6_cidr = true'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-aws-vpc/blob/main/README.md
+  path: README.md
+  blob_sha: ac42b8b06567f3c50e7301f6d3653e87ef77c1e9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 98198
+    Python: 1031
+    Jinja: 688
+- type: Git tree
+  status: captured
+  sha: f633f55a9991ed2948abb571556c548be051bd59
+  truncated: false
+- type: source_file
+  path: moved_block_rendering/main.py
+  blob_sha: 1f655f7aa8dc347e8dd4deed82b049a7bc581e36
+  retrieved: true

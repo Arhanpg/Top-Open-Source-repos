@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T01:59:33+00:00
+- Generated: 2026-12-16T21:50:55+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile
 - Sampled source files: cmd/ack-generate/main.go, cmd/ack-generate/command/apis.go, cmd/ack-generate/command/chainsaw.go, cmd/ack-generate/command/common.go
 - Git tree state: captured
-- Evidence fingerprint: 485e74c1300a3753607ef298256c64013ec2f4c61110ee06557cef9b0b102268
+- Evidence fingerprint: fdef333dc5eee7f0cec9e62873171a09afdfaaa1723f94e5ecc70b20a3227a84
 
 ## Unverified / unknown
 

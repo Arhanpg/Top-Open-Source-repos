@@ -6,8 +6,8 @@
 - Repository: [microsoft/omnichannel-ic3core](https://github.com/microsoft/omnichannel-ic3core)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/omnichannel-ic3core/blob/main/README.md)
-- README blob SHA: 391b6f078a4df1645ff784b351d5ad8a4f9b5dfc
-- README bytes captured: 1316
+- README blob SHA: ca54a0df3d13bb7bb94f6821ce68568657fbcb46
+- README bytes captured: 1414
 - README truncated at capture limit: False
 - Repository ID: 292977869
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T22:05:47+00:00
+- Captured: 2026-12-16T21:06:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,7 +48,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 149,478 |
+| TypeScript | 156,610 |
 | JavaScript | 494 |
 
 ## Build and dependency manifest paths
@@ -66,10 +66,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 5
-- Forks at capture: 4
-- Last updated: 2026-10-03T21:24:38Z
-- Last pushed: 2026-10-29T00:03:43Z
+- Stars at capture: 6
+- Forks at capture: 6
+- Last updated: 2026-12-09T19:58:39Z
+- Last pushed: 2026-12-12T17:33:52Z
 - Topics: Not supplied
 
 ## Required manual review

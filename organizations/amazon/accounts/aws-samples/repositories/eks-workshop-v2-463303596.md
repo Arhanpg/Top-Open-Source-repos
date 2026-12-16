@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-12T02:39:57+00:00
+- Captured: 2026-12-16T19:11:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,8 +60,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 388,455 |
-| Shell | 271,794 |
+| HCL | 388,630 |
+| Shell | 277,965 |
 | JavaScript | 68,887 |
 | TypeScript | 41,857 |
 | Python | 36,548 |
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 630
-- Forks at capture: 617
-- Last updated: 2026-12-05T01:27:59Z
-- Last pushed: 2026-12-01T03:10:10Z
+- Stars at capture: 631
+- Forks at capture: 619
+- Last updated: 2026-12-10T10:12:53Z
+- Last pushed: 2026-12-12T06:57:11Z
 - Topics: aws, eks, eks-cluster, kubernetes
 
 ## Required manual review

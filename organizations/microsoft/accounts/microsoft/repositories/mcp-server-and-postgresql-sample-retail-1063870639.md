@@ -6,8 +6,8 @@
 - Repository: [microsoft/MCP-Server-and-PostgreSQL-Sample-Retail](https://github.com/microsoft/MCP-Server-and-PostgreSQL-Sample-Retail)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/MCP-Server-and-PostgreSQL-Sample-Retail/blob/main/README.md)
-- README blob SHA: 54e8da04c083e98585517f1478234473c2bd4f8f
-- README bytes captured: 25149
+- README blob SHA: e3632af6767dcf44e2d06c8c059d2b65be97ff9b
+- README bytes captured: 37865
 - README truncated at capture limit: False
 - Repository ID: 1063870639
 - Evidence state: evidence captured; manual review pending
@@ -23,20 +23,20 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T00:47:36+00:00
+- Captured: 2026-12-16T20:45:57+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This sample demonstrates how **Multi-table Schema Access**: Retrieve Follow these steps to **FastMCP Server**: Modern MCP **Recommended Background**: Basic Python The server implements Row
+> This sample demonstrates how **Multi-table Schema Access**: Retrieve Follow these steps to **FastMCP Server**: Modern MCP **Recommended Background**: Basic Python This educational sample illustrates
 
 ### README headings
 
 - MCP Server and PostgreSQL Sample - Retail Sales Analysis
 - Learn MCP with Database Integration through Hands-on Examples
 - 🌐 Multi-Language Support
-- Supported via GitHub Action (Automated & Always Up-to-Date)
+- Translations maintained with [Co-op Translator](https://github.com/Azure/co-op-translator)
 - Introduction
-- Join the Azure AI Foundry Discord Community
+- Join the Microsoft Foundry Discord Community
 - Sales Analysis MCP Server
 - 📚 Complete Implementation Guide
 - 🤖 What is MCP (Model Context Protocol)?
@@ -51,16 +51,16 @@ This is repository-owner metadata, not an independently verified technical summa
 - Follow along starting with 00-Introduction/README.md
 - Start with setup and build as you learn
 - Follow the setup guide and continue through implementation modules
-- Focus on production-ready aspects
+- Focus on illustrative aspects
 - Review modules: 02-Security, 10-Deployment, 11-Monitoring, 12-Best-Practices
 - 📋 Learning Prerequisites
 - 💡 Learning Tips
 - 🔗 Related Resources
 - Prerequisites
 - Getting Started
+- Embedding API and authentication
 - Deploy Azure Resources
 - Windows (PowerShell)
-- Run from the project root directory
 
 ## README section evidence excerpts
 
@@ -88,7 +88,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Limitations and security: Row Level Security (RLS)
 
-> The server implements Row
+> This educational sample illustrates
 
 ## GitHub language statistics
 
@@ -96,11 +96,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 61,521 |
-| Shell | 37,370 |
-| PowerShell | 18,074 |
-| Bicep | 17,181 |
-| Dockerfile | 761 |
+| Python | 73,410 |
+| Shell | 37,407 |
+| PowerShell | 18,111 |
+| Bicep | 17,136 |
+| Dockerfile | 2,496 |
 
 ## Build and dependency manifest paths
 
@@ -118,9 +118,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 22
-- Forks at capture: 32
+- Forks at capture: 33
 - Last updated: 2026-11-10T10:45:12Z
-- Last pushed: 2026-11-19T08:24:17Z
+- Last pushed: 2026-12-13T03:52:44Z
 - Topics: Not supplied
 
 ## Required manual review

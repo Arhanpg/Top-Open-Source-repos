@@ -6,7 +6,7 @@
 - Repository: [microsoft/Microsoft.Unity.Analyzers](https://github.com/microsoft/Microsoft.Unity.Analyzers)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/Microsoft.Unity.Analyzers/blob/main/README.md)
-- README blob SHA: f14d44ef710c42005f815af2b9e7f16e14fed27e
+- README blob SHA: 971f03ec39beda2985db20f70a40e93f8ec82a7c
 - README bytes captured: 4980
 - README truncated at capture limit: False
 - Repository ID: 225717164
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:19:18+00:00
+- Captured: 2026-12-16T20:49:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 708,708 |
+| C# | 708,953 |
 | Shell | 406 |
 
 ## Build and dependency manifest paths
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 822
+- Stars at capture: 823
 - Forks at capture: 90
-- Last updated: 2026-12-04T21:26:03Z
-- Last pushed: 2026-11-30T19:08:16Z
+- Last updated: 2026-12-08T03:11:01Z
+- Last pushed: 2026-12-11T15:56:21Z
 - Topics: analyzers, csharp, unity3d
 
 ## Required manual review

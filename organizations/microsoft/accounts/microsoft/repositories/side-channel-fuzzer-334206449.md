@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T06:14:12+00:00
+- Captured: 2026-12-16T21:41:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 200
 - Forks at capture: 59
 - Last updated: 2026-11-26T03:27:32Z
-- Last pushed: 2026-12-04T04:13:33Z
+- Last pushed: 2026-12-11T08:52:37Z
 - Topics: fuzzing, meltdown, security, side-channel, spectre-vulnerability
 
 ## Required manual review

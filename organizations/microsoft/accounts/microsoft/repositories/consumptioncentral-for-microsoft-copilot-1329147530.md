@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:51:24+00:00
+- Captured: 2026-12-16T19:31:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,10 +57,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 3,347,797 |
-| JavaScript | 3,095,178 |
-| Python | 362,355 |
-| Jupyter Notebook | 358,061 |
+| TypeScript | 3,347,894 |
+| JavaScript | 3,104,406 |
+| Python | 389,684 |
+| Jupyter Notebook | 377,269 |
 | PowerShell | 210,558 |
 | DAX | 155,930 |
 | CSS | 73,352 |
@@ -90,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 37
 - Forks at capture: 16
 - Last updated: 2026-12-04T19:43:27Z
-- Last pushed: 2026-12-06T04:32:15Z
+- Last pushed: 2026-12-13T04:32:06Z
 - Topics: azure-ai, chargeback, copilot, copilot-studio, cost-management, finops, github-copilot, microsoft-copilot, power-bi, viva-insights
 
 ## Required manual review

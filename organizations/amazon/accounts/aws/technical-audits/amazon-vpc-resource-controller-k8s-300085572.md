@@ -3,10 +3,10 @@
 - Company: Amazon
 - Account: aws
 - Repository: https://github.com/aws/amazon-vpc-resource-controller-k8s
-- Default branch: master
+- Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:57:19+00:00
+- Generated: 2026-12-16T21:57:43+00:00
 
 ## Project purpose
 
@@ -50,18 +50,18 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: mai
 - Security Group for Pods: The controller only manages the Trunk/Branch Network Interface for EKS Cluster using the Security Group for Pods feature. The Networking on the host is setup by amazon-vpc-cni-k8s plugin.
 - Security Group for Pods: ENI Trunking is a private feature even though the APIs are publicly accessible using AWS SDK. Hence, attempting to run the controller on your worker node for enabling Security Group for Pod for managing Trunk and Branch Network Interface will result in failure of the API calls.
 - Security Group for Pods: Please follow the guide for enabling Security Group for Pods on your EKS Cluster.
-- Security Group for Pods: Note: The SecurityGroupPolicy CRD no longer imposes a limit on the number of security groups per custom resource. The effective limit comes from the security groups per network interface service quota, which defaults to 5 and can be increased up to a hard limit of 16. Please be aware when using more than the default:
-- Security Group for Pods: 1, you need to request an increase to the security groups per network interface quota since the default is 5.
+- Security Group for Pods: Note: The SecurityGroupPolicy CRD only supports up to 5 security groups per custom resource. If you need more than 5 security groups for a pod, please consider to use more than one custom resources. For example, you can have two custom resources to associate up to 10 security groups to a pod. Please be aware when you are doing so:
+- Security Group for Pods: 1, you need to request increasing the limit since the default limit is 5 security groups per interface and there is a hard limit of 16 currently.
 - Security Group for Pods: 2, currently Fargate only allows up to 5 security groups. If you are using Fargate, you can only use up to 5 security groups per pod.
 
 ## Evidence and provenance
 
-- README: https://github.com/aws/amazon-vpc-resource-controller-k8s/blob/master/README.md
-- README SHA: 58cf36d2395ea72df310061e2690e6c0f03254f3
+- README: https://github.com/aws/amazon-vpc-resource-controller-k8s/blob/main/README.md
+- README SHA: a2d10c616cb8c6f9b27e88a73c71f629dd0b1696
 - Manifests: Dockerfile, go.mod, Makefile
 - Sampled source files: main.go, controllers/core/configmap_controller.go, controllers/core/configmap_controller_test.go, controllers/core/node_controller.go
 - Git tree state: captured
-- Evidence fingerprint: d3037bb9179f7533032de8c2de080073bd0cf6373ad3b90e47da7c0f30178132
+- Evidence fingerprint: 446d19638bbfeb1c0cba5e3a18a2ac268ad91e578565df4ffff97547135c371c
 
 ## Unverified / unknown
 

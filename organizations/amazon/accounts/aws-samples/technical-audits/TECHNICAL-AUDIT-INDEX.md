@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-16T08:15:12+00:00
+Updated: 2026-12-16T22:09:41+00:00
 
 ## Status counts
 
-- evidence_only: 130
+- evidence_only: 138
 
 ## Repository dossiers
 
@@ -55,6 +55,14 @@ Updated: 2026-12-16T08:15:12+00:00
 | advanced-logging-controls-lambda-707384409 | evidence_only | [advanced-logging-controls-lambda-707384409.md](advanced-logging-controls-lambda-707384409.md) | [advanced-logging-controls-lambda-707384409.yaml](advanced-logging-controls-lambda-707384409.yaml) |
 | advanced-rag-patterns-on-mixtral-772137105 | evidence_only | [advanced-rag-patterns-on-mixtral-772137105.md](advanced-rag-patterns-on-mixtral-772137105.md) | [advanced-rag-patterns-on-mixtral-772137105.yaml](advanced-rag-patterns-on-mixtral-772137105.yaml) |
 | advanced-rag-router-with-amazon-bedrock-811019646 | evidence_only | [advanced-rag-router-with-amazon-bedrock-811019646.md](advanced-rag-router-with-amazon-bedrock-811019646.md) | [advanced-rag-router-with-amazon-bedrock-811019646.yaml](advanced-rag-router-with-amazon-bedrock-811019646.yaml) |
+| aft-account-customizations-examples-656682232 | evidence_only | [aft-account-customizations-examples-656682232.md](aft-account-customizations-examples-656682232.md) | [aft-account-customizations-examples-656682232.yaml](aft-account-customizations-examples-656682232.yaml) |
+| aft-account-suspend-close-solution-807460704 | evidence_only | [aft-account-suspend-close-solution-807460704.md](aft-account-suspend-close-solution-807460704.md) | [aft-account-suspend-close-solution-807460704.yaml](aft-account-suspend-close-solution-807460704.yaml) |
+| aft-bootstrap-pipeline-731860312 | evidence_only | [aft-bootstrap-pipeline-731860312.md](aft-bootstrap-pipeline-731860312.md) | [aft-bootstrap-pipeline-731860312.yaml](aft-bootstrap-pipeline-731860312.yaml) |
+| aft-custom-sso-assignment-807472421 | evidence_only | [aft-custom-sso-assignment-807472421.md](aft-custom-sso-assignment-807472421.md) | [aft-custom-sso-assignment-807472421.yaml](aft-custom-sso-assignment-807472421.yaml) |
+| aft-sample-account-customizations-844640960 | evidence_only | [aft-sample-account-customizations-844640960.md](aft-sample-account-customizations-844640960.md) | [aft-sample-account-customizations-844640960.yaml](aft-sample-account-customizations-844640960.yaml) |
+| aft-sample-account-provisioning-customizations-844641979 | evidence_only | [aft-sample-account-provisioning-customizations-844641979.md](aft-sample-account-provisioning-customizations-844641979.md) | [aft-sample-account-provisioning-customizations-844641979.yaml](aft-sample-account-provisioning-customizations-844641979.yaml) |
+| aft-sample-account-request-844638159 | evidence_only | [aft-sample-account-request-844638159.md](aft-sample-account-request-844638159.md) | [aft-sample-account-request-844638159.yaml](aft-sample-account-request-844638159.yaml) |
+| aft-sample-global-customizations-844639510 | evidence_only | [aft-sample-global-customizations-844639510.md](aft-sample-global-customizations-844639510.md) | [aft-sample-global-customizations-844639510.yaml](aft-sample-global-customizations-844639510.yaml) |
 | ai-agents-for-education-852983045 | evidence_only | [ai-agents-for-education-852983045.md](ai-agents-for-education-852983045.md) | [ai-agents-for-education-852983045.yaml](ai-agents-for-education-852983045.yaml) |
 | ai-search-with-amazon-opensearch-service-539582988 | evidence_only | [ai-search-with-amazon-opensearch-service-539582988.md](ai-search-with-amazon-opensearch-service-539582988.md) | [ai-search-with-amazon-opensearch-service-539582988.yaml](ai-search-with-amazon-opensearch-service-539582988.yaml) |
 | ai21-on-aws-847918426 | evidence_only | [ai21-on-aws-847918426.md](ai21-on-aws-847918426.md) | [ai21-on-aws-847918426.yaml](ai21-on-aws-847918426.yaml) |

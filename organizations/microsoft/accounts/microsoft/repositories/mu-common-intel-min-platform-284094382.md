@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:33:41+00:00
+- Captured: 2026-12-16T20:57:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,7 +73,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 36
 - Forks at capture: 46
 - Last updated: 2026-11-04T18:35:41Z
-- Last pushed: 2026-12-01T14:30:53Z
+- Last pushed: 2026-12-10T23:27:19Z
 - Topics: projectmu
 
 ## Required manual review

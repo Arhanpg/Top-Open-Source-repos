@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:36:01+00:00
+- Generated: 2026-12-16T21:48:48+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: C#, C++, TypeScript, Java, Objective-C++, CSS, Objective-C, JavaScript, EJS, SWIG, Kotlin, C, PowerShell, SCSS, HTML, Batchfile, CMake, Swift, Ruby, ANTLR, Shell, Makefile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @types/jest, @types/node, @types/trusted-types, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, async, copy-webpack-plugin, css-loader, dotenv-webpack, dts-generator, eslint, eslint-config-prettier, html-webpack-plugin, husky, jest, js-yaml, json-loader, lerna, lint-staged, markdown-it, mini-css-extract-plugin, nx, prettier, rimraf, sass, style-loader, ts-jest, ts-loader, typescript, uuid, webpack, webpack-cli, webpack-concat-files-plugin, webpack-dev-server
 - Build/package tools: Gradle build file, CMake configuration, npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: source/android/build.gradle, source/nodejs/package.json, source/android/adaptivecards/build.gradle, source/android/adaptivecards/CMakeLists.txt, source/android/mobile/build.gradle, source/android/mobilechatapp/build.gradle
 - Sampled source files: source/nodejs/ac-typed-schema/src/markdown/index.ts, source/nodejs/adaptivecards-aaf-testapp/src/app.ts, source/nodejs/adaptivecards-designer-app/src/app.ts, source/nodejs/adaptivecards-designer/src/containers/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 968a7321a0b25e7ae03f0e422419ae99633d2bc6b03a5d17704191818f8063ae
+- Evidence fingerprint: b84cef2af90bed5c02a7c47efb16ba22721e17ac310abbc4216d4f08443d38af
 
 ## Unverified / unknown
 

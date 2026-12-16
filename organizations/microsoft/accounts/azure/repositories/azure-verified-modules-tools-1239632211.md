@@ -6,8 +6,8 @@
 - Repository: [Azure/azure-verified-modules-tools](https://github.com/Azure/azure-verified-modules-tools)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/azure-verified-modules-tools/blob/main/README.md)
-- README blob SHA: 95d451acfa4a7505ad14cfec62c4b929f77f6160
-- README bytes captured: 7786
+- README blob SHA: 79d5d3df7f10492c6a0464c371b44aa81b0b5eb9
+- README bytes captured: 8242
 - README truncated at capture limit: False
 - Repository ID: 1239632211
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:51:59+00:00
+- Captured: 2026-12-16T19:14:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,8 +57,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PowerShell | 9,805,260 |
-| HCL | 293,285 |
+| PowerShell | 10,655,552 |
+| HCL | 297,452 |
 | Bicep | 3,578 |
 
 ## Build and dependency manifest paths
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 4
+- Stars at capture: 5
 - Forks at capture: 7
-- Last updated: 2026-11-22T21:15:45Z
-- Last pushed: 2026-12-05T00:06:07Z
+- Last updated: 2026-12-09T17:42:31Z
+- Last pushed: 2026-12-12T12:08:44Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

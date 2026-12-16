@@ -6,8 +6,8 @@
 - Repository: [microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots](https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots/blob/main/README.md)
-- README blob SHA: e3a1ae2287ee4d609bfc82f5e62aa51bca2f0344
-- README bytes captured: 8281
+- README blob SHA: 1d17e5d0bc58d664efbad7a26b5bb4fcbd0945c8
+- README bytes captured: 8375
 - README truncated at capture limit: False
 - Repository ID: 1415537238
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T07:22:47+00:00
+- Captured: 2026-12-16T19:47:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,14 +56,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 4,468,780 |
-| JavaScript | 3,854,355 |
-| Python | 2,700,694 |
-| Jupyter Notebook | 1,251,633 |
-| DAX | 210,609 |
+| TypeScript | 4,483,081 |
+| JavaScript | 3,973,805 |
+| Python | 2,770,707 |
+| Jupyter Notebook | 1,258,836 |
+| DAX | 211,387 |
 | CSS | 53,003 |
-| TSQL | 47,436 |
-| Bicep | 41,983 |
+| TSQL | 49,831 |
+| Bicep | 41,985 |
 | PowerShell | 25,343 |
 | C# | 23,291 |
 | Dockerfile | 3,564 |
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 17
+- Stars at capture: 19
 - Forks at capture: 3
-- Last updated: 2026-12-03T21:06:29Z
-- Last pushed: 2026-12-04T15:34:54Z
+- Last updated: 2026-12-13T09:29:24Z
+- Last pushed: 2026-12-13T11:05:54Z
 - Topics: ai-adoption, ai-governance, analytics-dashboard, azure, copilot-analytics, copilot-studio, microsoft-365-copilot, microsoft-copilot, microsoft-fabric, power-bi, purview
 
 ## Required manual review

@@ -1,0 +1,165 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T21:57:04+00:00'
+evidence_fingerprint: 03ecf930ae54b44d98da92e7fd6047393aa14824f3e74be6569bd845f45ef486
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/TiMiHOKGameTranslator
+  repository_id: 1459768393
+  url: https://github.com/Tencent/TiMiHOKGameTranslator
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T10:57:12Z'
+  stars: 52
+  readme_url: https://github.com/Tencent/TiMiHOKGameTranslator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ad404f844ca2472e3fbaa388d3bc52ea2ac6518f
+  manifest_paths:
+  - TiMi_HOK_Game_Translator/requirements.txt
+  - Unity_LQARestore_Plugin/package.json
+  - Unity_LQATool_Plugin/package.json
+  - LQA_WMP/lqa_service/Dockerfile
+  - LQA_WMP/lqa_service/requirements.txt
+  - LQA_WMP/server/Dockerfile
+  source_files_inspected:
+  - LQA_WMP/web/src/components/index.js
+  - LQA_WMP/web/src/directives/index.ts
+  - LQA_WMP/web/src/directives/permission/index.ts
+  - LQA_WMP/web/src/fast-crud/index.ts
+  repository_tree:
+    status: captured
+    sha: d2233c93307c5a4ab779a868900ee1cc27e66ff7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**TiMiHOKGameTranslator** 由 *腾讯游戏 天美L1工作室 王者荣耀项目组* 开源，面向游戏出海多语言版本，解决游戏翻译领域特有的「**超框、漏译、游戏专有名词不一致**」等问题，极大提高人工翻译校注介入前的AI翻译入库/LQA效率，覆盖从「**AI
+    翻译**」到「**本地化质量检查（LQA）**」的完整链路：'
+  why_used: '**TiMiHOKGameTranslator** 由 *腾讯游戏 天美L1工作室 王者荣耀项目组* 开源，面向游戏出海多语言版本，解决游戏翻译领域特有的「**超框、漏译、游戏专有名词不一致**」等问题，极大提高人工翻译校注介入前的AI翻译入库/LQA效率，覆盖从「**AI
+    翻译**」到「**本地化质量检查（LQA）**」的完整链路：'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - C#
+    - JavaScript
+    - Vue
+    - TypeScript
+    - CSS
+    - SCSS
+    - Dockerfile
+    - C
+    - Go Template
+    - HTML
+    - Shell
+    - Smarty
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - apscheduler
+    - fastapi
+    - flask
+    - gevent
+    - gunicorn
+    - lxml
+    - numpy
+    - openai
+    - opencv-python-headless
+    - openpyxl
+    - pandas
+    - pytest
+    - pytest-cov
+    - python-dotenv
+    - requests
+    - ruamel.yaml
+    - ruff
+    - schedule
+    - tqdm
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: LQA_WMP/web/src/components/index.js,
+    LQA_WMP/web/src/directives/index.ts, LQA_WMP/web/src/directives/permission/index.ts, LQA_WMP/web/src/fast-crud/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/TiMiHOKGameTranslator/blob/main/README.md
+  path: README.md
+  blob_sha: ad404f844ca2472e3fbaa388d3bc52ea2ac6518f
+  retrieved: true
+- type: manifest
+  path: TiMi_HOK_Game_Translator/requirements.txt
+  blob_sha: 075aea21c53af0e06d8cccedadccb8946d202251
+  retrieved: true
+- type: manifest
+  path: Unity_LQARestore_Plugin/package.json
+  blob_sha: 206041f9db3e3682d405ab44f670effa4e49eac2
+  retrieved: true
+- type: manifest
+  path: Unity_LQATool_Plugin/package.json
+  blob_sha: ca983abeb8d190863b2b3ce271c71a66f5601ace
+  retrieved: true
+- type: manifest
+  path: LQA_WMP/lqa_service/Dockerfile
+  blob_sha: fa3bb99626b3073b3f3894c08340d9de7cb19698
+  retrieved: true
+- type: manifest
+  path: LQA_WMP/lqa_service/requirements.txt
+  blob_sha: 9a638bece205152616a88d0c1b7e4368a4bddba8
+  retrieved: true
+- type: manifest
+  path: LQA_WMP/server/Dockerfile
+  blob_sha: 6c7122b47fd053197321d5b985d8cdf78070f641
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1570837
+    C++: 941112
+    C#: 656784
+    JavaScript: 271126
+    Vue: 233056
+    TypeScript: 98774
+    CSS: 33480
+    SCSS: 16161
+    Dockerfile: 2846
+    C: 2249
+    Go Template: 2043
+    HTML: 1328
+    Shell: 869
+    Smarty: 61
+- type: Git tree
+  status: captured
+  sha: d2233c93307c5a4ab779a868900ee1cc27e66ff7
+  truncated: false
+- type: source_file
+  path: LQA_WMP/web/src/components/index.js
+  blob_sha: f1dff5f1d2181ae02b20196ca7450657f05933df
+  retrieved: true
+- type: source_file
+  path: LQA_WMP/web/src/directives/index.ts
+  blob_sha: 95526364ff210c983fbfe7d00e6f83b4209b6005
+  retrieved: true
+- type: source_file
+  path: LQA_WMP/web/src/directives/permission/index.ts
+  blob_sha: 70179f65519c99acbb0db79686c5a1fe5b5e5bd2
+  retrieved: true
+- type: source_file
+  path: LQA_WMP/web/src/fast-crud/index.ts
+  blob_sha: 75d1e198380ce83af33d97051eb9b29e795fec11
+  retrieved: true

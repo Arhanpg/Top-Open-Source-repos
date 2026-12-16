@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T21:53:36+00:00'
+evidence_fingerprint: d2484e5261ed2992e447d8b644e874fc177ad8f5da4eeb56e39d7846884d6654
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Tendis
+  repository_id: 321853986
+  url: https://github.com/Tencent/Tendis
+  description: 'Tendis is a high-performance distributed storage system fully compatible with the Redis protocol. '
+  default_branch: unstable
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T02:09:23Z'
+  stars: 3196
+  readme_url: https://github.com/Tencent/Tendis/blob/unstable/README.md
+  readme_path: README.md
+  readme_sha: 6ad0e896fb0870f7aa0f9aaa51a02db9e6c604f0
+  manifest_paths:
+  - CMakeLists.txt
+  - src/tendisplus/cluster/CMakeLists.txt
+  - src/tendisplus/commands/CMakeLists.txt
+  - src/tendisplus/integrate_test/go.mod
+  - src/tendisplus/lock/CMakeLists.txt
+  - src/tendisplus/network/CMakeLists.txt
+  source_files_inspected:
+  - src/tendisplus/server/main.cpp
+  - src/tendisplus/cluster/cluster_manager.h
+  - src/tendisplus/cluster/gc_manager.cpp
+  - src/tendisplus/cluster/gc_manager.h
+  repository_tree:
+    status: captured
+    sha: 2926683e8af5e784ba43ba8b182992d444cfb8c4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Tendis is a high-performance distributed storage system which is fully compatible with the Redis protocol.
+    中文文档
+  why_used: Tendis is a high-performance distributed storage system fully compatible with the Redis protocol.
+  core_features:
+  - name: Redis compatibility
+    description: Redis compatibility
+    evidence:
+    - README.md#Features
+  - name: Persistent storage
+    description: Persistent storage
+    evidence:
+    - README.md#Features
+  - name: Decentralized distributed cluster
+    description: Decentralized distributed cluster
+    evidence:
+    - README.md#Features
+  - name: Horizontal scalability
+    description: Horizontal scalability
+    evidence:
+    - README.md#Features
+  - name: Key component for Tendis Hybrid Storage Edition
+    description: Key component for Tendis Hybrid Storage Edition
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C++
+    - Tcl
+    - Go
+    - Shell
+    - CMake
+    - C
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/cespare/xxhash/v2
+    - github.com/dgryski/go-rendezvous
+    - github.com/mediocregopher/radix.v2
+    - github.com/ngaut/log
+    - github.com/redis/go-redis/v9
+    - go.uber.org/atomic
+    build_and_package_tools:
+    - CMake configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/tendisplus/server/main.cpp,
+    src/tendisplus/cluster/cluster_manager.h, src/tendisplus/cluster/gc_manager.cpp, src/tendisplus/cluster/gc_manager.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Tendis/blob/unstable/README.md
+  path: README.md
+  blob_sha: 6ad0e896fb0870f7aa0f9aaa51a02db9e6c604f0
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 48d9af331943a68334987b045ee205e0ab5da5b9
+  retrieved: true
+- type: manifest
+  path: src/tendisplus/cluster/CMakeLists.txt
+  blob_sha: 2b7c2408a1bf53e5fd9a53c256ec5e8adcac7242
+  retrieved: true
+- type: manifest
+  path: src/tendisplus/commands/CMakeLists.txt
+  blob_sha: 7c517ccecae5c18685a4a221beaa29570dce21a2
+  retrieved: true
+- type: manifest
+  path: src/tendisplus/integrate_test/go.mod
+  blob_sha: 569ccf10b7955c8d3929d40b2547d2e6d49a4661
+  retrieved: true
+- type: manifest
+  path: src/tendisplus/lock/CMakeLists.txt
+  blob_sha: 32d17388186f86f559b7c6caa67d124e1f67df65
+  retrieved: true
+- type: manifest
+  path: src/tendisplus/network/CMakeLists.txt
+  blob_sha: 3c2270b231e17d70977be05ccc3932e31f1d84fb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 3004250
+    Tcl: 1151547
+    Go: 186256
+    Shell: 58489
+    CMake: 23324
+    C: 20269
+    Python: 14743
+- type: Git tree
+  status: captured
+  sha: 2926683e8af5e784ba43ba8b182992d444cfb8c4
+  truncated: false
+- type: source_file
+  path: src/tendisplus/server/main.cpp
+  blob_sha: 4805c497c76e427ad644fbadae46d06ecfaf6e81
+  retrieved: true
+- type: source_file
+  path: src/tendisplus/cluster/cluster_manager.h
+  blob_sha: b5e7e17b6ab1093365924f36cb618e5eced079c2
+  retrieved: true
+- type: source_file
+  path: src/tendisplus/cluster/gc_manager.cpp
+  blob_sha: b787dc8bd416cdbdbe34780e8c0d8676b9b3be02
+  retrieved: true
+- type: source_file
+  path: src/tendisplus/cluster/gc_manager.h
+  blob_sha: 553af84a12937e740c27c2cd7ff5dfdce8d7eed3
+  retrieved: true

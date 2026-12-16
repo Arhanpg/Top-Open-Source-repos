@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-16T22:03:56+00:00'
+evidence_fingerprint: afc84129b696fd2a3c56218f26547aee1a53ba936859ce1ea539956541ea776d
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/TraceMetis
+  repository_id: 1479369131
+  url: https://github.com/Tencent/TraceMetis
+  description: TraceMetis is a framework for understanding what agents do from raw traces
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T08:46:29Z'
+  stars: 66
+  readme_url: https://github.com/Tencent/TraceMetis/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3c85baa00b4629a02dfbc03bea1565034de90fb6
+  manifest_paths:
+  - package.json
+  - packages/cli/package.json
+  - packages/contracts/package.json
+  - packages/core/package.json
+  - packages/plugin-sdk/package.json
+  - packages/runtime/package.json
+  source_files_inspected:
+  - packages/cli/src/index.ts
+  - packages/contracts/src/index.ts
+  - packages/core/src/index.ts
+  - packages/plugin-sdk/src/index.ts
+  repository_tree:
+    status: captured
+    sha: dac5f04289a34b1d2dc9a1eef1ebc2e3141d5761
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**TraceMetis structures raw agent traces into hierarchical goals and evidence cards for human review
+    and auditing. Claude Code · Codex · Cursor · WorkBuddy · Antigravity · Pi**'
+  why_used: TraceMetis is a framework for understanding what agents do from raw traces
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - CSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@tracemetis/contracts'
+    - '@tracemetis/core'
+    - '@tracemetis/local-store'
+    - '@tracemetis/model-anyagent'
+    - '@tracemetis/model-cli'
+    - '@tracemetis/plugin-sdk'
+    - '@tracemetis/presentation'
+    - '@tracemetis/runtime'
+    - '@tracemetis/trajectory'
+    - '@tracemetis/web'
+    - '@types/node'
+    - esbuild
+    - eslint
+    - prettier
+    - typescript
+    - typescript-eslint
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/cli/src/index.ts,
+    packages/contracts/src/index.ts, packages/core/src/index.ts, packages/plugin-sdk/src/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/TraceMetis/blob/main/README.md
+  path: README.md
+  blob_sha: 3c85baa00b4629a02dfbc03bea1565034de90fb6
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 96627ff413dd74d189abdf450cb5060bf432e168
+  retrieved: true
+- type: manifest
+  path: packages/cli/package.json
+  blob_sha: ec75429b1fbe365f092a075e254564e354d0122a
+  retrieved: true
+- type: manifest
+  path: packages/contracts/package.json
+  blob_sha: 1ebb2387bccc7c2fd07a6683a00827cfdba48392
+  retrieved: true
+- type: manifest
+  path: packages/core/package.json
+  blob_sha: bfc861ce5daddf1629464515d1b80a4969fb8587
+  retrieved: true
+- type: manifest
+  path: packages/plugin-sdk/package.json
+  blob_sha: cbf6be6ad1b359e2eb0c557d51c4a917928ea54f
+  retrieved: true
+- type: manifest
+  path: packages/runtime/package.json
+  blob_sha: 647a501d2d4cfbdef075c94c8bf5a4e6a5a1fa1e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 2788113
+    CSS: 135007
+    JavaScript: 22907
+- type: Git tree
+  status: captured
+  sha: dac5f04289a34b1d2dc9a1eef1ebc2e3141d5761
+  truncated: false
+- type: source_file
+  path: packages/cli/src/index.ts
+  blob_sha: b8c35f4be9648efb399c6e1c7a1c0991adea1286
+  retrieved: true
+- type: source_file
+  path: packages/contracts/src/index.ts
+  blob_sha: 1168339b92f4b6a401e4fba075d7be96a8e672c3
+  retrieved: true
+- type: source_file
+  path: packages/core/src/index.ts
+  blob_sha: 6c75bc9aeceb47cdf8ba20e485f416d89b77e714
+  retrieved: true
+- type: source_file
+  path: packages/plugin-sdk/src/index.ts
+  blob_sha: b337376e2d5aa8c0cc29073ce66b593ffa573f58
+  retrieved: true

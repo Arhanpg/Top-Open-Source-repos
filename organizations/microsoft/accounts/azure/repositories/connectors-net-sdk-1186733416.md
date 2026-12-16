@@ -6,8 +6,8 @@
 - Repository: [Azure/Connectors-NET-SDK](https://github.com/Azure/Connectors-NET-SDK)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/Connectors-NET-SDK/blob/main/README.md)
-- README blob SHA: d9eed1c9bdd3516324a09cad46cdf908ef3ed649
-- README bytes captured: 24846
+- README blob SHA: c74a85fcb5de62dc6c279292d7eba430743de2e3
+- README bytes captured: 25312
 - README truncated at capture limit: False
 - Repository ID: 1186733416
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T22:08:07+00:00
+- Captured: 2026-12-16T19:34:50+00:00
 
 ### Short excerpt (up to 300 words)
 
-> ┌─────────────────────────────────────┐ │ Your Azure
+> ┌─────────────────────────────────────┐ │ Your Azure **Model Context Protocol (MCP):**
 
 ### README headings
 
@@ -49,6 +49,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Triggers
 - Documentation
 - AI Agent Skills
+- Known limitations
 - Validated Connectors
 - Azure DevOps and Dataflows
 - DataFlows SMS and ServiceNow
@@ -65,13 +66,17 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > ┌─────────────────────────────────────┐ │ Your Azure
 
+### Limitations and security: Known limitations
+
+> **Model Context Protocol (MCP):**
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| C# | 11,890,474 |
+| C# | 97,938,460 |
 | PowerShell | 9,127 |
 
 ## Build and dependency manifest paths
@@ -94,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 5
 - Last updated: 2026-11-09T16:28:03Z
-- Last pushed: 2026-11-27T04:06:21Z
+- Last pushed: 2026-12-11T17:02:23Z
 - Topics: azure, connector-sdk, csharp, dotnet, logic-apps, nuget
 
 ## Required manual review

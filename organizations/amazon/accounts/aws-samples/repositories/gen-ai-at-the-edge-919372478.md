@@ -6,8 +6,8 @@
 - Repository: [aws-samples/gen-ai-at-the-edge](https://github.com/aws-samples/gen-ai-at-the-edge)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/gen-ai-at-the-edge/blob/main/README.md)
-- README blob SHA: e0265e5e6bbbdf89c3d650b50e2de911af955eea
-- README bytes captured: 11242
+- README blob SHA: d91847067c28c7db48ecbf2b1c7df6a6424692cd
+- README bytes captured: 3151
 - README truncated at capture limit: False
 - Repository ID: 919372478
 - Evidence state: evidence captured; manual review pending
@@ -23,56 +23,29 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T11:13:37+00:00
+- Captured: 2026-12-16T19:13:26+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This is the architecture 1. Connect to the This is the architecture 1. An AWS Account
+> See CONTRIBUTING for more
 
 ### README headings
 
 - Generative AI at the Edge
-- Building generative AI applications with on-premises and edge data
-- How does it work?
-- 1. Generative AI at the Edge on AWS Outposts - Chatbot
-- 2. Generative AI at the Edge on AWS Outposts - Two chatbots
-- 3. Generative AI at the Edge on AWS Outposts - Local Knowledgebase
-- 4. Generative AI at the Edge on AWS Outposts - Retrieval Augmented Generation (RAG)
-- Architecture Overview
-- How to create the environment and deploy the applications
-- Prerequisites
-- 1. Creating the infrastructure in AWS Local Zones
-- 2. Building, installing, and configuring Llama.cpp in the Mistral and SmolLM2 EC2 instances
-- 3. Deploying and configuring Vector embeddings application
-- Action: Copy the src/embeddings/requirements.txt file from the repo to the /opt/slm/embeddings folder
-- 4. Deploying and configuring the Applications
-- 5. Connecting to the Client instance and testing the applications
-- Testing the Generative AI at the Edge on AWS Outposts - Chatbot
-- Testing the Generative AI at the Edge on AWS Outposts - Two chatbots
-- Testing the Generative AI at the Edge on AWS Outposts - Local Knowledgebase
-- Testing the Generative AI at the Edge on AWS Outposts - Retrieval Augmented Generation (RAG)
-- Cleaning up
+- Projects
+- Which project to start with
+- Concepts
+- Costs
+- Security
 - License
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: Architecture Overview
+### Limitations and security: Security
 
-> This is the architecture
-
-### Getting started and usage: 2. Building, installing, and configuring Llama.cpp in the Mistral and SmolLM2 EC2 instances
-
-> 1. Connect to the
-
-### Architecture and design: Architecture Overview
-
-> This is the architecture
-
-### Technology and requirements: Prerequisites
-
-> 1. An AWS Account
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -80,20 +53,23 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 44,994 |
-| CSS | 23,171 |
-| JavaScript | 20,195 |
-| HTML | 8,840 |
-| Shell | 334 |
+| Jupyter Notebook | 1,414,354 |
+| Python | 837,512 |
+| JavaScript | 50,373 |
+| CSS | 35,466 |
+| HTML | 14,157 |
+| Shell | 1,771 |
 | Makefile | 177 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- Makefile (capture: captured)
-- requirements.txt (capture: captured) — dependency clues: Flask, Flask-WTF, Werkzeug, blinker, boto3, botocore, click, gevent, greenlet, importlib_metadata, itsdangerous, numpy, psycopg2, pypdf, requests, s3transfer, typing_extensions, zipp, zope.event, zope.interface
-- src/embeddings/requirements.txt (capture: captured) — dependency clues: Flask, Flask-WTF, gevent, requests, sentence-transformers
+- slm-chatbots-rag/Makefile (capture: captured)
+- slm-chatbots-rag/requirements.txt (capture: captured) — dependency clues: Flask, Flask-WTF, Werkzeug, blinker, boto3, botocore, click, gevent, greenlet, importlib_metadata, itsdangerous, numpy, psycopg2, pypdf, requests, s3transfer, typing_extensions, zipp, zope.event, zope.interface
+- idp-agents-workshop/evaluation/pyproject.toml (capture: captured)
+- idp-agents-workshop/package/pyproject.toml (capture: captured) — dependency clues: Pillow, bandit, black, boto3, fastapi, httpx, ipykernel, ipylab, ipywidgets, nbclient, nbformat, openai, pdfplumber, pydantic, pypdfium2, pytesseract, pytest, reportlab, setuptools, strands-agents
+- slm-chatbots-rag/src/embeddings/requirements.txt (capture: captured) — dependency clues: Flask, Flask-WTF, gevent, requests, sentence-transformers
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -106,8 +82,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT-0
 - Stars at capture: 6
 - Forks at capture: 6
-- Last updated: 2026-06-25T06:29:37Z
-- Last pushed: 2026-02-19T19:47:37Z
+- Last updated: 2026-12-09T10:55:07Z
+- Last pushed: 2026-12-13T04:16:33Z
 - Topics: Not supplied
 
 ## Required manual review

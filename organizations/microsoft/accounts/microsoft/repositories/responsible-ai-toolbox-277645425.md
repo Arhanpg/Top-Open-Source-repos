@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:38:47+00:00
+- Captured: 2026-12-16T21:32:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,10 +54,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 9,076,556 |
-| Python | 1,839,888 |
+| TypeScript | 9,076,693 |
+| Python | 1,846,557 |
 | Jupyter Notebook | 336,861 |
-| JavaScript | 40,130 |
+| JavaScript | 107,720 |
 | HTML | 740 |
 | Shell | 242 |
 
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1869
-- Forks at capture: 518
-- Last updated: 2026-12-05T22:25:50Z
-- Last pushed: 2026-12-05T06:35:26Z
+- Stars at capture: 1867
+- Forks at capture: 520
+- Last updated: 2026-12-09T22:12:04Z
+- Last pushed: 2026-12-10T19:22:48Z
 - Topics: data-analysis, data-science, data-visualization, error-analysis, explainability, explainable-ai, explainable-ml, fairness, fairness-ai, fairness-ml, interpretability, jupyter, machine-learning, machinelearning, ml, responsible-ai, ui, visualization, widget, widgets
 
 ## Required manual review
