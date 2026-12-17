@@ -1,176 +1,111 @@
 schema_version: '1.0'
-audit_status: evidence_only
+audit_status: manual_reviewed
 generated_at: '2026-12-16T07:59:39+00:00'
-evidence_fingerprint: 824ac924bfaca834107d7a5f284cf2e982ce07a237c41bde6fa6a617667b33a6
+manual_reviewed_at: '2026-12-18T00:11:00+05:30'
+evidence_fingerprint: 824ac924bfaca834107d7a5f284cf2e982ce07a237c41bde6fa6a617667b33f6
+evidence_fingerprint_note: Original automated-capture fingerprint retained; current manual interpretation is additional review metadata.
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
   full_name: ai-dynamo/nixl
   repository_id: 943421085
   url: https://github.com/ai-dynamo/nixl
-  description: NVIDIA Inference Xfer Library (NIXL)
   default_branch: main
   license_spdx: NOASSERTION
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T13:55:34Z'
-  stars: 1415
+  pushed_at: '2026-12-17T18:08:50Z'
+  stars: 1419
   readme_url: https://github.com/ai-dynamo/nixl/blob/main/README.md
   readme_path: README.md
-  readme_sha: b652b63f5caa876b8f445641f1c80372ffa97f3e
+  readme_sha: 260877ffc56aa7666e9b0d1f722c235dfcb5388a
   manifest_paths:
-  - Cargo.toml
-  - pyproject.toml
-  - requirements.txt
-  - contrib/Dockerfile
-  - benchmark/kvbench/pyproject.toml
-  - examples/rust/Cargo.toml
+    - Cargo.toml
   source_files_inspected:
-  - benchmark/nixlbench/src/main.cpp
-  - runtime/store/bench/src/main.rs
-  - runtime/store/crates/allocator/src/lib.rs
-  - runtime/store/crates/ipc/src/completion/mod.rs
+    - licenses/NVIDIA-proprietary-LICENSE.txt
+    - runtime/store/crates/allocator/src/lib.rs
+    - runtime/store/crates/ipc/src/memfd.rs
+    - runtime/store/docs/ipc-attach-handshake.md
+    - runtime/store/docs/ipc-shared-memory.md
   repository_tree:
     status: captured
-    sha: bd9e8b1f17c9a373e0d89efc9214ea23fb526310
+    sha: 3c7975c19d8259891f9a10b627e9efee94092537
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: Selected Rust IPC and allocator sources plus protocol and licensing documentation reviewed; not exhaustive.
 analysis:
-  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2025-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
-    SPDX-License-Identifier: Apache-2.0 -->'
-  why_used: NVIDIA Inference Xfer Library (NIXL)
-  core_features: []
+  purpose: High-performance point-to-point transfer library for inference systems across heterogeneous memory and storage.
+  why_used: Provides a modular transport and memory/storage backend abstraction for AI inference data movement.
+  core_features:
+    - CPU and GPU memory transfer abstractions
+    - Storage backends for file, block and object storage
+    - Modular backend/plugin architecture
+    - NIXL Store shared-memory and IPC transport path
+    - Versioned peer attachment and completion signalling
   technology_stack:
-    languages:
-    - C++
-    - Rust
-    - Python
-    - Cuda
-    - Shell
-    - Meson
-    - Dockerfile
-    - C
-    - D2
-    - CSS
-    - Groovy
-    - Standard ML
-    - MDX
-    frameworks_and_libraries: []
-    dependencies:
-    - black
-    - chrono
-    - clap
-    - click
-    - etcd3
-    - flake8
-    - isort
-    - mypy
-    - nixl
-    - nixl-sys
-    - numpy
-    - pre-commit
-    - pytest
-    - pyyaml
-    - tabulate
-    - tokio
-    - toml
-    - tomli
-    - torch
-    - tqdm
-    - tracing
-    - tracing-subscriber
-    - types-PyYAML
-    build_and_package_tools:
-    - Cargo manifest
-    - Docker build configuration
-    - Python project manifest
-    - pip requirements file
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: benchmark/nixlbench/src/main.cpp,
-    runtime/store/bench/src/main.rs, runtime/store/crates/allocator/src/lib.rs, runtime/store/crates/ipc/src/completion/mod.rs'
+    languages: [C++, Rust, Python, CUDA]
+    frameworks_and_libraries: [UCX and hardware/backend integrations]
+    dependencies: [UCX, PyTorch, Tokio, rustix]
+    build_and_package_tools: [Cargo, Python packaging, native build tooling]
+    runtimes: [Linux]
+    databases_and_storage: [File, block and object storage backends; shared-memory regions]
+    infrastructure: [GPU/NIC fabric, RDMA-capable and other supported transport backends]
+    platforms: [Linux, NVIDIA GPU systems; exact backend support varies]
+  architecture: Native transfer libraries with pluggable memory and storage backends; the inspected NIXL Store IPC uses Unix sockets, SCM_RIGHTS descriptor passing and memfd-backed shared regions.
   setup_and_usage:
-  - 'Installation from source: - uv: https://docs.astral.sh/uv/getting-started/installation/'
-  - 'Installation from source: - tomlkit: https://pypi.org/project/tomlkit/'
-  - 'Installation from source: - PyTorch: https://pytorch.org/get-started/locally/'
-  - 'Installation from source: uv is always required *even if* you have another kind of Python virtual environment
-    manager or if you are using a system-wide Python installation without using a virtual environment.'
-  - 'Installation from source: Example with uv Python virtual environment:'
-  - 'Installation from source: curl -LsSf https://astral.sh/uv/install.sh | sh'
-  - 'Installation from source: export PATH="$HOME/.local/bin:${PATH}"'
-  - 'Installation from source: uv venv .venv --python 3.12'
+    - Use a supported Linux host and select compatible transfer backends and hardware.
+    - For NIXL Store IPC, provision the NSClient and connector according to the documented handshake and shared-memory protocol.
   limitations:
-  - 'Supported Platforms: NIXL is supported on a Linux environment only. It is tested on Ubuntu (22.04/24.04) and
-    Fedora. macOS and Windows are not currently supported; use a Linux host or container/VM.'
+    - The inspected memfd and Unix-socket IPC implementation is Linux-specific.
+    - Root licence is not uniform across every source/binary component.
+    - Python wheels bundle NVIDIA modules under a proprietary licence reference.
+    - No build, wheel verification, GPU/RDMA test, stress test or security scan was run.
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
+    - Exact module and backend composition varies by wheel and build configuration.
+    - Full native and CUDA source tree was not exhaustively reviewed.
   confidence: medium
+manual_review:
+  scope: README, root and subcomponent licence files, Cargo workspace, selected allocator and memfd sources, IPC attachment and shared-memory protocol documents.
+  execution: No Cargo build, wheel build, tests, cross-process transfer, GPU/RDMA benchmark or vulnerability scan.
+  findings:
+    - Handshake specification requires SO_PEERCRED UID matching, bounded/versioned frames and safe descriptor reception.
+    - SealedMemfd validates expected lengths and grow/shrink seals for received descriptors.
+    - Inspected allocator crate forbids unsafe Rust and models stale/foreign slot references.
+    - DeepEP-derived subtrees are MIT; main code is Apache-2.0.
+    - Python wheel bundles NVIDIA proprietary modules.
 evidence_sources:
-- type: README
-  url: https://github.com/ai-dynamo/nixl/blob/main/README.md
-  path: README.md
-  blob_sha: b652b63f5caa876b8f445641f1c80372ffa97f3e
-  retrieved: true
-- type: manifest
-  path: Cargo.toml
-  blob_sha: e5cfaa47b59da7468926d4632a9742b617f3897f
-  retrieved: true
-- type: manifest
-  path: pyproject.toml
-  blob_sha: a770f356fdee4102842a3f6d1fa02ea69c8b5041
-  retrieved: true
-- type: manifest
-  path: requirements.txt
-  blob_sha: 2813cd00b643384f6d968696a121e3da9d097c30
-  retrieved: true
-- type: manifest
-  path: contrib/Dockerfile
-  blob_sha: 18c7f5bb94a1eb3c10870e5e4f089f8b4a61eccd
-  retrieved: true
-- type: manifest
-  path: benchmark/kvbench/pyproject.toml
-  blob_sha: 8091f0cba9f3e11d8a0b9df28cb670a1eac397c2
-  retrieved: true
-- type: manifest
-  path: examples/rust/Cargo.toml
-  blob_sha: 75f36b09d71a7c1230ba1c0e3df9aaed76d6d0f3
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    C++: 5983593
-    Rust: 3571692
-    Python: 1041822
-    Cuda: 417960
-    Shell: 290056
-    Meson: 288346
-    Dockerfile: 50862
-    C: 40030
-    D2: 26191
-    CSS: 22479
-    Groovy: 15708
-    Standard ML: 12154
-    MDX: 4901
-- type: Git tree
-  status: captured
-  sha: bd9e8b1f17c9a373e0d89efc9214ea23fb526310
-  truncated: false
-- type: source_file
-  path: benchmark/nixlbench/src/main.cpp
-  blob_sha: 4705866e5530c3438478b5806151875b6e8f7506
-  retrieved: true
-- type: source_file
-  path: runtime/store/bench/src/main.rs
-  blob_sha: 198cb5b007618741ea979487967578e38dc9f842
-  retrieved: true
-- type: source_file
-  path: runtime/store/crates/allocator/src/lib.rs
-  blob_sha: fb592e7af859ace932a219f99c4e0e404f48b350
-  retrieved: true
-- type: source_file
-  path: runtime/store/crates/ipc/src/completion/mod.rs
-  blob_sha: 4ee4aad68f556c618211ce580dddaa6bd0f40a6e
-  retrieved: true
+  - type: README
+    url: https://github.com/ai-dynamo/nixl/blob/main/README.md
+    path: README.md
+    blob_sha: 260877ffc56aa7666e9b0d1f722c235dfcb5388a
+    retrieved: true
+  - type: license
+    url: https://github.com/ai-dynamo/nixl/blob/main/LICENSE
+    path: LICENSE
+    blob_sha: 948fdac2cec4ee966f7e5eb36ccacbd5004833b5
+    retrieved: true
+  - type: license
+    url: https://github.com/ai-dynamo/nixl/blob/main/runtime/store/LICENSE
+    path: runtime/store/LICENSE
+    blob_sha: 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64
+    retrieved: true
+  - type: license
+    url: https://github.com/ai-dynamo/nixl/blob/main/licenses/NVIDIA-proprietary-LICENSE.txt
+    path: licenses/NVIDIA-proprietary-LICENSE.txt
+    blob_sha: 318a60dfe15ec04d90e3d6aa48bf43842e52334b
+    retrieved: true
+  - type: source_file
+    url: https://github.com/ai-dynamo/nixl/blob/main/runtime/store/crates/allocator/src/lib.rs
+    path: runtime/store/crates/allocator/src/lib.rs
+    blob_sha: fb592e7af859ace932a219f99c4e0e404f48b350
+    retrieved: true
+  - type: source_file
+    url: https://github.com/ai-dynamo/nixl/blob/main/runtime/store/crates/ipc/src/memfd.rs
+    path: runtime/store/crates/ipc/src/memfd.rs
+    blob_sha: afc0a62134fc855468e07af505ec35b3a8f46aa6
+    retrieved: true
+  - type: protocol_documentation
+    url: https://github.com/ai-dynamo/nixl/blob/main/runtime/store/docs/ipc-attach-handshake.md
+    path: runtime/store/docs/ipc-attach-handshake.md
+    blob_sha: 94b99fcbf3d1138227f5b07a5c7f17fb765eb376
+    retrieved: true

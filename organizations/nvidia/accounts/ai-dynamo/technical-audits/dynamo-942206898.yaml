@@ -1,171 +1,119 @@
 schema_version: '1.0'
-audit_status: evidence_only
+audit_status: manual_reviewed
 generated_at: '2026-12-15T09:26:20+00:00'
+manual_reviewed_at: '2026-12-18T00:11:00+05:30'
 evidence_fingerprint: 72b910f94ba039788a68ddc2ee0fc95f389078ae763cccd50e63b12cad35473d
+evidence_fingerprint_note: Original automated-capture fingerprint retained; current manual interpretation is additional review metadata.
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
   full_name: ai-dynamo/dynamo
   repository_id: 942206898
   url: https://github.com/ai-dynamo/dynamo
-  description: A Datacenter Scale Distributed Inference Serving Framework
   default_branch: main
   license_spdx: NOASSERTION
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T12:16:21Z'
-  stars: 8687
+  pushed_at: '2026-12-17T18:38:19Z'
+  stars: 8730
   readme_url: https://github.com/ai-dynamo/dynamo/blob/main/README.md
   readme_path: README.md
-  readme_sha: 6c59e5c1e36d315848660c434b6ae0a272e1a6ec
+  readme_sha: 501b3a68f8b5715d10a3c870affe34ba3c3c5e59
   manifest_paths:
-  - Cargo.toml
-  - pyproject.toml
-  - benchmarks/pyproject.toml
-  - .github/scripts/package.json
-  - benchmarks/cuda_custom_storage/Makefile
-  - deploy/global-discovery-mcs/Dockerfile
+    - Cargo.toml
   source_files_inspected:
-  - components/src/dynamo/frontend/__main__.py
-  - components/src/dynamo/frontend/main.py
-  - components/src/dynamo/global_planner/__main__.py
-  - components/src/dynamo/global_router/__main__.py
+    - SECURITY.md
+    - docs/fern/pages/developer-guide/security/secure-deployment-guidelines.md
+    - components/src/dynamo/planner/plugins/registry/auth/base.py
+    - components/src/dynamo/planner/plugins/registry/auth/static_secret.py
+    - deploy/global-discovery-mcs/internal/auth/auth.go
   repository_tree:
     status: captured
-    sha: 8261a556595846731cf0c16585b8ae299156b513
+    sha: 20a4fb91d00380e94c5211280f5ad284d8267fa0
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: Selected current source and deployment-security files reviewed; not exhaustive.
 analysis:
-  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2024-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
-    SPDX-License-Identifier: Apache-2.0'
-  why_used: A Datacenter Scale Distributed Inference Serving Framework
-  core_features: []
+  purpose: Distributed inference orchestration layer for multi-node LLM, multimodal and video generation serving.
+  why_used: Coordinates inference engines, routing, worker discovery, disaggregated serving and KV-aware scheduling.
+  core_features:
+    - OpenAI-compatible frontend and integrated request router
+    - Disaggregated prefill/decode serving and worker selection
+    - Multi-tier KV cache and request-derived routing events
+    - Kubernetes deployment and gateway-routing integrations
+    - Planner autoscaling and pluggable backend integrations
   technology_stack:
-    languages:
-    - Rust
-    - Python
-    - HTML
-    - Go
-    - Shell
-    - Dockerfile
-    - JavaScript
-    - C++
-    - Makefile
-    - Jinja
-    - Standard ML
-    - Go Template
-    - Starlark
-    - C
-    - CMake
-    frameworks_and_libraries: []
-    dependencies:
-    - ai-dynamo-runtime
-    - aiohttp
-    - aiperf
-    - aisim
-    - certifi
-    - kubernetes
-    - matplotlib
-    - micromatch
-    - msgspec
-    - networkx
-    - numpy
-    - pandas
-    - prometheus_client
-    - pydantic
-    - pyzmq
-    - redis
-    - tabulate
-    - tqdm
-    - transformers
-    - typing_extensions
-    - yaml
-    - zstandard
-    build_and_package_tools:
-    - Cargo manifest
-    - Docker build configuration
-    - npm-compatible manifest
-    - Python project manifest
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: components/src/dynamo/frontend/__main__.py,
-    components/src/dynamo/frontend/main.py, components/src/dynamo/global_planner/__main__.py, components/src/dynamo/global_router/__main__.py'
+    languages: [Rust, Python, Go]
+    frameworks_and_libraries: [SGLang integration, TensorRT-LLM integration, vLLM integration, Kubernetes]
+    dependencies: [etcd, NATS, ZMQ, NIXL]
+    build_and_package_tools: [Cargo workspace, Kubernetes Helm charts, Docker]
+    runtimes: [Linux, Kubernetes]
+    databases_and_storage: [etcd discovery where configured, KV-cache storage integrations]
+    infrastructure: [TCP request plane, ZMQ or NATS event plane, discovery plane, GPU/RDMA systems]
+    platforms: [NVIDIA GPU systems, Kubernetes clusters]
+  architecture: Rust workspace with Python-extensible components; frontend routes inference requests to registered workers and internal discovery/event/request planes coordinate distributed deployments.
   setup_and_usage:
-  - 'Quick Start: > This repo ships agent skills: if you work with an AI coding agent (Claude Code, Codex,'
-  - 'Quick Start: > Cursor), clone the repo and ask it to deploy, troubleshoot, benchmark, or optimize a Dynamo'
-  - 'Quick Start: > deployment. The skills activate automatically; no setup required.'
-  limitations: []
+    - Install a compatible backend and deploy using the supported Kubernetes path for production clusters.
+    - Place an authenticating TLS gateway in front of the frontend.
+    - Isolate discovery, event and request planes from untrusted networks.
+  limitations:
+    - Production deployment assumes a trusted internal network and authenticated client-facing gateway.
+    - ZMQ event transport adds no authentication or encryption and may carry request-derived KV-cache signals.
+    - The inspected global-discovery-mcs auth seam states that v1 ships with a no-op anonymous authenticator.
+    - AllowUnauthenticatedAuth is an explicit dev-only planner validator and must not be enabled in production.
+    - Root licence has a separate MIT notice for DeepSeek-V3.2 test data.
+    - No build, test, deployment, benchmark or security scan was run.
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
+    - Actual security posture depends on deployed gateway, TLS, NetworkPolicy, event-plane and discovery-service configuration.
+    - Full repository source and all deployment manifests were not exhaustively reviewed.
   confidence: medium
+manual_review:
+  scope: README, root licence, Cargo workspace, SECURITY.md, secure-deployment guidelines, planner auth validators and MCS registry auth seam.
+  execution: No build, tests, cluster deployment, gateway/TLS validation, benchmark, penetration test or vulnerability scan.
+  findings:
+    - External clients must reach Dynamo through an authenticating gateway with TLS and request controls.
+    - ZMQ event transport is not authenticated or encrypted; keep it internal and restrict peers.
+    - MCS registry authentication code describes a no-op anonymous v1 authenticator.
+    - Development-only AllowUnauthenticatedAuth accepts any token; production configuration must exclude it.
+    - StaticSecretAuth uses constant-time comparison and rejects invalid/empty input.
 evidence_sources:
-- type: README
-  url: https://github.com/ai-dynamo/dynamo/blob/main/README.md
-  path: README.md
-  blob_sha: 6c59e5c1e36d315848660c434b6ae0a272e1a6ec
-  retrieved: true
-- type: manifest
-  path: Cargo.toml
-  blob_sha: 130a4c82e1d2440b5356cd4ff45e1f477529fc63
-  retrieved: true
-- type: manifest
-  path: pyproject.toml
-  blob_sha: d136b1a4d8d296e20c1a58111cd872b04750a42e
-  retrieved: true
-- type: manifest
-  path: benchmarks/pyproject.toml
-  blob_sha: a2b63814c9c96d4fddccfeb190e4ece2cf691a97
-  retrieved: true
-- type: manifest
-  path: .github/scripts/package.json
-  blob_sha: 26d2cb176eb09d5e31a5be82c24967df077250cb
-  retrieved: true
-- type: manifest
-  path: benchmarks/cuda_custom_storage/Makefile
-  blob_sha: bdecb7d1cccae7c91026b46f73a30548837dff3d
-  retrieved: true
-- type: manifest
-  path: deploy/global-discovery-mcs/Dockerfile
-  blob_sha: 99f75a3a2d68afe8349815849272eea2c5e22f42
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Rust: 35129789
-    Python: 29083144
-    HTML: 22258202
-    Go: 9852639
-    Shell: 476748
-    Dockerfile: 284937
-    JavaScript: 194845
-    C++: 74568
-    Makefile: 70493
-    Jinja: 47708
-    Standard ML: 45232
-    Go Template: 41528
-    Starlark: 14317
-    C: 8703
-    CMake: 7759
-- type: Git tree
-  status: captured
-  sha: 8261a556595846731cf0c16585b8ae299156b513
-  truncated: false
-- type: source_file
-  path: components/src/dynamo/frontend/__main__.py
-  blob_sha: 15c0cf3ef64f7da8766f038904e25c09c5f4bfa8
-  retrieved: true
-- type: source_file
-  path: components/src/dynamo/frontend/main.py
-  blob_sha: 40637dfb2ec4a331e4ad503dbf259cdb8eefb275
-  retrieved: true
-- type: source_file
-  path: components/src/dynamo/global_planner/__main__.py
-  blob_sha: e77b7c83ba4c355250897dc377adfb8fe0deac5e
-  retrieved: true
-- type: source_file
-  path: components/src/dynamo/global_router/__main__.py
-  blob_sha: a98a49a8f9a50b71150217a0aac716186b23b568
-  retrieved: true
+  - type: README
+    url: https://github.com/ai-dynamo/dynamo/blob/main/README.md
+    path: README.md
+    blob_sha: 501b3a68f8b5715d10a3c870affe34ba3c3c5e59
+    retrieved: true
+  - type: license
+    url: https://github.com/ai-dynamo/dynamo/blob/main/LICENSE
+    path: LICENSE
+    blob_sha: 689b8d625fa0b6b24d7a5c28474f63d5bc9bcfaf
+    retrieved: true
+  - type: manifest
+    url: https://github.com/ai-dynamo/dynamo/blob/main/Cargo.toml
+    path: Cargo.toml
+    blob_sha: b9fe893dcbe6ed3dbad14416e0398b9e34e968e2
+    retrieved: true
+  - type: security
+    url: https://github.com/ai-dynamo/dynamo/blob/main/SECURITY.md
+    path: SECURITY.md
+    blob_sha: f56e6311ffb30cf9f8587ae0075cd16ea25b13f2
+    retrieved: true
+  - type: security_documentation
+    url: https://github.com/ai-dynamo/dynamo/blob/main/docs/fern/pages/developer-guide/security/secure-deployment-guidelines.md
+    path: docs/fern/pages/developer-guide/security/secure-deployment-guidelines.md
+    blob_sha: a9f3da1bc1f031349f1bee2d989f5f33f85fd1b6
+    retrieved: true
+  - type: source_file
+    url: https://github.com/ai-dynamo/dynamo/blob/main/components/src/dynamo/planner/plugins/registry/auth/base.py
+    path: components/src/dynamo/planner/plugins/registry/auth/base.py
+    blob_sha: 51c3d2733678fcca946d0b1db29114d515ed020b
+    retrieved: true
+  - type: source_file
+    url: https://github.com/ai-dynamo/dynamo/blob/main/components/src/dynamo/planner/plugins/registry/auth/static_secret.py
+    path: components/src/dynamo/planner/plugins/registry/auth/static_secret.py
+    blob_sha: 96897b1a4e0795440f17d1a476beeee8825235b0
+    retrieved: true
+  - type: source_file
+    url: https://github.com/ai-dynamo/dynamo/blob/main/deploy/global-discovery-mcs/internal/auth/auth.go
+    path: deploy/global-discovery-mcs/internal/auth/auth.go
+    blob_sha: e0d90253cc7f4d8736fd90659155854e171aa953
+    retrieved: true

@@ -1,190 +1,117 @@
 schema_version: '1.0'
-audit_status: evidence_only
+audit_status: manual_reviewed
 generated_at: '2026-12-14T09:15:40+00:00'
+manual_reviewed_at: '2026-12-18T00:11:00+05:30'
 evidence_fingerprint: 669c74cadff115f576fc3e91f22de5331c1f421b58a1ba10c89b17beaeb1bd54
+evidence_fingerprint_note: Original automated-capture fingerprint retained; current manual interpretation is additional review metadata.
 repository_metadata:
   company: NVIDIA
   account: nvidia-cosmos
   full_name: nvidia-cosmos/cosmos-predict2.5
   repository_id: 1064218929
   url: https://github.com/nvidia-cosmos/cosmos-predict2.5
-  description: Cosmos-Predict2.5, the latest version of the Cosmos World Foundation Models (WFMs) family, specialized
-    for simulating and predicting the future state of the world in the form of video.
   default_branch: main
   license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
   pushed_at: '2026-12-10T15:43:00Z'
-  stars: 1410
+  stars: 1411
   readme_url: https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/README.md
   readme_path: README.md
   readme_sha: 1686690d7aef76d6c42d164d02002c739b35582b
   manifest_paths:
-  - Dockerfile
-  - pyproject.toml
-  - packages/cosmos-cuda/pyproject.toml
-  - packages/cosmos-gradio/pyproject.toml
-  - packages/cosmos-oss/Dockerfile
-  - packages/cosmos-oss/pyproject.toml
+    - pyproject.toml
+    - Dockerfile
   source_files_inspected:
-  - bin/entrypoint.sh
-  - bin/release.sh
-  - bin/uv_lock.sh
-  - bin/uv_lock_script.sh
+    - bin/entrypoint.sh
+    - bin/release.sh
+    - cosmos_predict2/_src/imaginaire/utils/easy_io/backends/auto_auth.py
+    - cosmos_predict2/_src/imaginaire/lazy_config/file_io.py
   repository_tree:
     status: captured
     sha: fbcbed7b4d6e877f662b6a001de2159457157992
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: Selected current package, container and storage-authentication sources reviewed; not exhaustive.
 analysis:
-  purpose: '> [!IMPORTANT] > ## 🚀 Cosmos 3 Has Arrived > > Cosmos 3 is NVIDIA''s next-generation foundation model
-    platform for Physical AI. Compared with Cosmos-Predict2.5, Cosmos 3 delivers significantly stronger world prediction
-    capabilities, producing more accurate, coherent, and physically grounded future-state predictions across a wide
-    range of environments and embodiments. > > Beyond improving prediction quality, Cosmos 3 unifies capabilities
-    that previously required multiple specialized models. A single Cosmos 3 model can reason, predict future world
-    states, transfer across domains and modalities, and generate actions and policies for embodied agents within
-    one unified architecture. > > This repository is no longer under active development and will receive only limited
-    maintenance updates. Future model releases, features, documentation, and community support will be focused on
-    Cosmos 3. > > 👉 '
-  why_used: Cosmos-Predict2.5, the latest version of the Cosmos World Foundation Models (WFMs) family, specialized
-    for simulating and predicting the future state of the world in the form of video.
-  core_features: []
+  purpose: Video-based world foundation model for physical-AI prediction, including text/image/video-to-world and robotics tasks.
+  why_used: Provides model code, inference workflows and post-training recipes for simulating future world states.
+  core_features:
+    - Text2World, Image2World and Video2World workflows
+    - 2B and 14B model family and specialized multiview/robot variants documented upstream
+    - Inference and post-training recipes, including action-conditioned workflows
+    - CUDA-oriented uv workspace and Docker environment
   technology_stack:
-    languages:
-    - Python
-    - Shell
-    - Dockerfile
-    - Just
-    frameworks_and_libraries: []
-    dependencies:
-    - albumentations
-    - attrs
-    - av
-    - better-profanity
-    - boto3
-    - click
-    - cosmos-oss
-    - diffusers
-    - einops
-    - fastparquet
-    - ftfy
-    - fvcore
-    - gradio
-    - h11
-    - huggingface-hub
-    - hydra-core
-    - imageio
-    - iopath
-    - ipdb
-    - loguru
-    - mediapy
-    - megatron-core
-    - ml-dtypes
-    - modelscope
-    - multi-storage-client
-    - nltk
-    - numpy
-    - numpydantic
-    - nvidia-ml-py
-    - omegaconf
-    - opencv-python
-    - pandas
-    - peft
-    - pillow
-    - protobuf
-    - pyarrow
-    - pycocotools
-    - pydantic
-    - pydantic-settings
-    - pyinstrument
-    - pyparsing
-    - pytest
-    - pyyaml
-    - qwen-vl-utils
-    - retinaface-py
-    - safetensors
-    - scikit-image
-    - scipy
-    - sentencepiece
-    - setuptools
-    - termcolor
-    - timm
-    - torch
-    - tqdm
-    - transformers
-    - typing-extensions
-    - tyro
-    - wandb
-    - webdataset
-    build_and_package_tools:
-    - Docker build configuration
-    - Python project manifest
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bin/entrypoint.sh,
-    bin/release.sh, bin/uv_lock.sh, bin/uv_lock_script.sh'
-  setup_and_usage: []
-  limitations: []
+    languages: [Python, Shell]
+    frameworks_and_libraries: [PyTorch, Diffusers, Hydra, Gradio]
+    dependencies: [cosmos-oss, transformers, safetensors, Hugging Face Hub]
+    build_and_package_tools: [uv, Hatchling, Docker]
+    runtimes: [Python >=3.10]
+    databases_and_storage: [Object storage configuration, local and remote datasets]
+    infrastructure: [NVIDIA CUDA GPU environments, HTTP and OneDrive file handlers]
+    platforms: [Linux, NVIDIA CUDA]
+  architecture: Python model and workflow packages use a uv workspace, CUDA-specific dependency extras and file-handler abstractions for data/config loading.
+  setup_and_usage:
+    - Use supported Linux and NVIDIA CUDA hardware with a matching CUDA/PyTorch extra.
+    - Review the separate NVIDIA Open Model License before downloading or deploying weights.
+    - Prefer trusted storage endpoints and protect environment variables and local credential files.
+  limitations:
+    - README states the repository is no longer under active development and will receive limited maintenance updates; future releases and support focus on Cosmos 3.
+    - Source code is Apache-2.0 but model weights use NVIDIA Open Model License.
+    - Container entrypoint ignores uv sync errors via an unconditional || true.
+    - File I/O registers HTTP and OneDrive handlers; deployments should constrain data sources and egress.
+    - No build, inference, training run, checkpoint download or security scan was performed.
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
+    - Checkpoint-specific licence terms and third-party data/model artefact terms must be reviewed individually.
+    - Runtime behaviour of dependency installation and auth environment selection was not executed.
   confidence: medium
+manual_review:
+  scope: README, LICENSE, pyproject, Dockerfile, entrypoint/release scripts and selected authentication/file I/O helpers.
+  execution: No package installation, Docker build, checkpoint download, inference, training, tests, benchmark or vulnerability scan.
+  findings:
+    - Project lifecycle has moved to limited maintenance with Cosmos 3 as the forward path.
+    - Model weights have a different licence from the source code.
+    - Entrypoint suppresses uv sync failure and may hide dependency installation problems.
+    - Storage helper supports environment-based and file-based credential loading.
+    - HTTP and OneDrive file handlers are enabled; use trusted sources and egress policy.
 evidence_sources:
-- type: README
-  url: https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/README.md
-  path: README.md
-  blob_sha: 1686690d7aef76d6c42d164d02002c739b35582b
-  retrieved: true
-- type: manifest
-  path: Dockerfile
-  blob_sha: c80af79df74be43dccf5571d526181819e3e51db
-  retrieved: true
-- type: manifest
-  path: pyproject.toml
-  blob_sha: 68ae3e8d406d485cecfeb1dfa7c863e8e9009714
-  retrieved: true
-- type: manifest
-  path: packages/cosmos-cuda/pyproject.toml
-  blob_sha: 6b23528bf18b5386ef8be9fdced0cccaae31c7fe
-  retrieved: true
-- type: manifest
-  path: packages/cosmos-gradio/pyproject.toml
-  blob_sha: bff637d4f5a2104eda5892d4d20eca2b10d4fcf7
-  retrieved: true
-- type: manifest
-  path: packages/cosmos-oss/Dockerfile
-  blob_sha: c80af79df74be43dccf5571d526181819e3e51db
-  retrieved: true
-- type: manifest
-  path: packages/cosmos-oss/pyproject.toml
-  blob_sha: 352dc349100a1f7081b7830bd918280f5e4bd638
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Python: 8188340
-    Shell: 34490
-    Dockerfile: 11400
-    Just: 5726
-- type: Git tree
-  status: captured
-  sha: fbcbed7b4d6e877f662b6a001de2159457157992
-  truncated: false
-- type: source_file
-  path: bin/entrypoint.sh
-  blob_sha: 23f01a6162faf20c8686b3730a07bd578a97f7c3
-  retrieved: true
-- type: source_file
-  path: bin/release.sh
-  blob_sha: 417646d43e1a06a6b8eea2c0f3320a4180ea04e4
-  retrieved: true
-- type: source_file
-  path: bin/uv_lock.sh
-  blob_sha: 6d831ed229879a5ed42a649b5874efd79d5a6d04
-  retrieved: true
-- type: source_file
-  path: bin/uv_lock_script.sh
-  blob_sha: d967903bfa3d9a9d98ce957097a55970a35ee48c
-  retrieved: true
+  - type: README
+    url: https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/README.md
+    path: README.md
+    blob_sha: 1686690d7aef76d6c42d164d02002c739b35582b
+    retrieved: true
+  - type: license
+    url: https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/LICENSE
+    path: LICENSE
+    blob_sha: 4c9ad980682246bd6ab0d2bae82232be6dbdcbd4
+    retrieved: true
+  - type: manifest
+    url: https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/pyproject.toml
+    path: pyproject.toml
+    blob_sha: 68ae3e8d406d485cecfeb1dfa7c863e8e9009714
+    retrieved: true
+  - type: manifest
+    url: https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/Dockerfile
+    path: Dockerfile
+    blob_sha: c80af79df74be43dccf5571d526181819e3e51db
+    retrieved: true
+  - type: source_file
+    url: https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/bin/entrypoint.sh
+    path: bin/entrypoint.sh
+    blob_sha: 23f01a6162faf20c8686b3730a07bd578a97f7c3
+    retrieved: true
+  - type: source_file
+    url: https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/bin/release.sh
+    path: bin/release.sh
+    blob_sha: 417646d43e1a06a6b8eea2c0f3320a4180ea04e4
+    retrieved: true
+  - type: source_file
+    url: https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/cosmos_predict2/_src/imaginaire/utils/easy_io/backends/auto_auth.py
+    path: cosmos_predict2/_src/imaginaire/utils/easy_io/backends/auto_auth.py
+    blob_sha: 730a08eb5c70fee1ff9ad475e1cf9bb1fcf89d4d
+    retrieved: true
+  - type: source_file
+    url: https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/cosmos_predict2/_src/imaginaire/lazy_config/file_io.py
+    path: cosmos_predict2/_src/imaginaire/lazy_config/file_io.py
+    blob_sha: 0c6693f43e4d0d1f7ac84774f588c47059207b56
+    retrieved: true

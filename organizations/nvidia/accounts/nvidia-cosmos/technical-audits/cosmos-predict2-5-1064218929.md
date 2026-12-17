@@ -1,64 +1,43 @@
 # nvidia-cosmos/cosmos-predict2.5
 
-- Company: NVIDIA
-- Account: nvidia-cosmos
+- Company/account: NVIDIA / nvidia-cosmos (official-project-linked account)
 - Repository: https://github.com/nvidia-cosmos/cosmos-predict2.5
-- Default branch: main
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-12-14T09:15:40+00:00
+- Branch: main; repository ID: 1064218929
+- Current upstream head inspected: `102f0328d5269c12a177c557b72983e28ade8569` (2026-12-10)
+- Source-code licence: Apache-2.0; model weights: NVIDIA Open Model License
+- Audit status: manual_reviewed
+- Scope: README, source licence, package metadata, Dockerfile, entrypoint/release scripts, object-storage authentication helper and file-handler registration.
+- Confidence: medium; static selected-source review.
 
-## Project purpose
+## Purpose and lifecycle
 
-> [!IMPORTANT] > ## 🚀 Cosmos 3 Has Arrived > > Cosmos 3 is NVIDIA's next-generation foundation model platform for Physical AI. Compared with Cosmos-Predict2.5, Cosmos 3 delivers significantly stronger world prediction capabilities, producing more accurate, coherent, and physically grounded future-state predictions across a wide range of environments and embodiments. > > Beyond improving prediction quality, Cosmos 3 unifies capabilities that previously required multiple specialized models. A single Cosmos 3 model can reason, predict future world states, transfer across domains and modalities, and generate actions and policies for embodied agents within one unified architecture. > > This repository is no longer under active development and will receive only limited maintenance updates. Future model releases, features, documentation, and community support will be focused on Cosmos 3. > > 👉 
+Cosmos-Predict2.5 is a world foundation model codebase for predicting future states of the physical world in video form, including text/image/video-to-world and robot/multiview workflows. The repository README now prominently states that the project is no longer under active development and will receive only limited maintenance updates; future releases, documentation and support are directed to Cosmos 3. This is a material maintenance/lifecycle consideration for new deployments and long-lived integrations.
 
-## Why this project is used
+The package metadata declares Python `>=3.10`, POSIX/Linux, NVIDIA CUDA and a beta development classifier. The project uses a uv workspace and exposes CUDA-oriented optional extras; its Dockerfile defaults to an NVIDIA CUDA 12.8.1 cuDNN development image.
 
-Cosmos-Predict2.5, the latest version of the Cosmos World Foundation Models (WFMs) family, specialized for simulating and predicting the future state of the world in the form of video.
+## Findings
 
-## Core features
+**Do not conflate source and model licences.** The README says Cosmos source code is Apache-2.0, while Cosmos model weights are released under the separate NVIDIA Open Model License. Downloaded checkpoints and other model artefacts therefore require a separate licence review; the source repository's Apache badge does not automatically license the weights.
 
-No separately supported feature list extracted.
+**The container entrypoint suppresses dependency-sync failures.** `bin/entrypoint.sh` runs `uv sync --locked --extra=${CUDA_NAME} || true` before executing the container command. The `|| true` means a failed dependency sync does not stop startup or surface a failing exit code at that step. This can leave a container with missing or stale dependencies and obscure the actual setup error. Consider making sync failure fatal in deployment images, or gate the best-effort path behind an explicit opt-in with clear diagnostics. This is a reliability/operability concern, not a confirmed security vulnerability.
 
-## Technology stack
+**Storage credentials may come from environment variables or a local file.** The inspected `open_auth` helper selects an environment-backed object-storage config for recognized deployment environments when the corresponding environment mapping exists; otherwise it opens the supplied credential file. Its helper rejects missing required environment values, and the inspected code does not log credential contents. Protect both the environment injection path and file permissions; never include these credential documents in logs or support bundles.
 
-- Languages: Python, Shell, Dockerfile, Just
-- Frameworks/libraries: Unknown / not established
-- Dependency names: albumentations, attrs, av, better-profanity, boto3, click, cosmos-oss, diffusers, einops, fastparquet, ftfy, fvcore, gradio, h11, huggingface-hub, hydra-core, imageio, iopath, ipdb, loguru, mediapy, megatron-core, ml-dtypes, modelscope, multi-storage-client, nltk, numpy, numpydantic, nvidia-ml-py, omegaconf, opencv-python, pandas, peft, pillow, protobuf, pyarrow, pycocotools, pydantic, pydantic-settings, pyinstrument, pyparsing, pytest, pyyaml, qwen-vl-utils, retinaface-py, safetensors, scikit-image, scipy, sentencepiece, setuptools, termcolor, timm, torch, tqdm, transformers, typing-extensions, tyro, wandb, webdataset
-- Build/package tools: Docker build configuration, Python project manifest
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
+**Remote handlers expand the I/O trust boundary.** The inspected file-I/O module registers HTTP and OneDrive handlers. Treat model/config/data paths as trusted inputs, restrict outbound network access for training/inference containers and avoid pointing the loader at untrusted endpoints. This is a deployment recommendation based on enabled handlers, not evidence of an SSRF exploit.
 
-## Architecture
+## Verification boundary
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: bin/entrypoint.sh, bin/release.sh, bin/uv_lock.sh, bin/uv_lock_script.sh
+No dependency installation, Docker build, checkpoint download, model inference, training run, dataset transfer, test suite, benchmark or security scan was performed. Model quality and hardware compatibility claims were not reproduced.
 
-## Setup and usage
+## Evidence
 
-No setup information established.
+- [README: lifecycle status and model licences](https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/README.md)
+- [Source package metadata](https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/pyproject.toml)
+- [Source licence](https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/LICENSE)
+- [Dockerfile](https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/Dockerfile)
+- [Container entrypoint](https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/bin/entrypoint.sh)
+- [Release script](https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/bin/release.sh)
+- [Object-storage authentication helper](https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/cosmos_predict2/_src/imaginaire/utils/easy_io/backends/auto_auth.py)
+- [HTTP and OneDrive file-handler registration](https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/cosmos_predict2/_src/imaginaire/lazy_config/file_io.py)
 
-## Limitations and caveats
-
-No explicit limitations extracted; this does not mean none exist.
-
-## Evidence and provenance
-
-- README: https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/main/README.md
-- README SHA: 1686690d7aef76d6c42d164d02002c739b35582b
-- Manifests: Dockerfile, pyproject.toml, packages/cosmos-cuda/pyproject.toml, packages/cosmos-gradio/pyproject.toml, packages/cosmos-oss/Dockerfile, packages/cosmos-oss/pyproject.toml
-- Sampled source files: bin/entrypoint.sh, bin/release.sh, bin/uv_lock.sh, bin/uv_lock_script.sh
-- Git tree state: captured
-- Evidence fingerprint: 669c74cadff115f576fc3e91f22de5331c1f421b58a1ba10c89b17beaeb1bd54
-
-## Unverified / unknown
-
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+Static README, licence, package/build configuration and selected-source review only; no runtime verification.

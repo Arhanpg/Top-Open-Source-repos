@@ -1,230 +1,112 @@
 schema_version: '1.0'
-audit_status: evidence_only
+audit_status: manual_reviewed
 generated_at: '2026-12-14T09:23:00+00:00'
-evidence_fingerprint: 0da204fbbd1de9f844ebf192548632bb3b77fc578c36e6c0e461bc56a830f77d
+manual_reviewed_at: '2026-12-18T00:11:00+05:30'
+evidence_fingerprint: 0da204fbbd1de9f844ebf192548632bb3b77fc578c36e0c461bc56a830f77d
+evidence_fingerprint_note: Original automated-capture fingerprint retained; current manual interpretation is additional review metadata.
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
   full_name: ai-dynamo/aiperf
   repository_id: 967726092
   url: https://github.com/ai-dynamo/aiperf
-  description: AIPerf is a comprehensive benchmarking tool that measures the performance of generative AI models
-    served by your preferred inference solution.
   default_branch: main
   license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T09:34:42Z'
-  stars: 954
+  pushed_at: '2026-12-17T18:34:38Z'
+  stars: 973
   readme_url: https://github.com/ai-dynamo/aiperf/blob/main/README.md
   readme_path: README.md
-  readme_sha: 11491e478dc0d269a66cd8c8ad5540d677ce1e18
+  readme_sha: 896cec64b109128d07b6264efcbf5dc063257aee
   manifest_paths:
-  - Dockerfile
-  - Makefile
-  - package.json
-  - pyproject.toml
-  - tests/aiperf_mock_amdsmi/pyproject.toml
-  - tests/aiperf_mock_server/pyproject.toml
+    - pyproject.toml
   source_files_inspected:
-  - src/aiperf/__main__.py
-  - src/aiperf/api/static-v2/app.js
-  - src/aiperf/cli.py
-  - src/aiperf/dataset/agentic_code_gen/cli.py
+    - src/aiperf/auth/sigv4_signer.py
+    - src/aiperf/common/endpoint_auth.py
+    - src/aiperf/config/dataset/remote_ref.py
+    - src/aiperf/common/redact.py
+    - src/aiperf/config/dataset/resolver.py
   repository_tree:
     status: captured
-    sha: 4bf49f0930e4edc4b2995eb4ef80b90d96ec8183
+    sha: 9e346327b02d6d746053c019445b5d1722bb9e33
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: Selected current authentication, URL-handling and dataset-resolution files reviewed; not exhaustive.
 analysis:
-  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2025-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
-    SPDX-License-Identifier: Apache-2.0 -->'
-  why_used: AIPerf is a comprehensive benchmarking tool that measures the performance of generative AI models served
-    by your preferred inference solution.
+  purpose: Python benchmarking application for measuring the performance and serving behaviour of generative-AI inference endpoints.
+  why_used: Generates controlled concurrency/request-rate workloads and replays datasets/traces while collecting latency, throughput and server metrics.
   core_features:
-  - name: Scalable multiprocess architecture with 10 services communicating via ZMQ
-    description: Scalable multiprocess architecture with 10 services communicating via ZMQ
-    evidence:
-    - README.md#Features
-  - name: '3 UI modes: dashboard (real-time TUI), simple (progress bars), none (headless)'
-    description: '3 UI modes: dashboard (real-time TUI), simple (progress bars), none (headless)'
-    evidence:
-    - README.md#Features
-  - name: 'Multiple benchmarking modes: concurrency, request-rate, request-rate with max concurrency, trace replay'
-    description: 'Multiple benchmarking modes: concurrency, request-rate, request-rate with max concurrency, trace
-      replay'
-    evidence:
-    - README.md#Features
-  - name: Extensible plugin system for endpoints, datasets, transports, and metrics
-    description: Extensible plugin system for endpoints, datasets, transports, and metrics
-    evidence:
-    - README.md#Features
-  - name: Public dataset support including ShareGPT and custom formats
-    description: Public dataset support including ShareGPT and custom formats
-    evidence:
-    - README.md#Features
+    - Concurrency, request-rate and trace-replay modes
+    - Pluggable endpoint, dataset, transport and metric providers
+    - Dashboard, simple progress and headless user interfaces
+    - AWS Signature Version 4 request signing
+    - Remote datasets from Hugging Face, S3 and HTTP(S) sources
   technology_stack:
-    languages:
-    - Python
-    - JavaScript
-    - HTML
-    - CSS
-    - Makefile
-    - Jupyter Notebook
-    - Dockerfile
-    - TypeScript
-    - Shell
-    - Go Template
-    frameworks_and_libraries: []
-    dependencies:
-    - '@preact/signals'
-    - '@preact/signals-core'
-    - aiofiles
-    - aiohttp
-    - aiosqlite
-    - chart.js
-    - cyclopts
-    - dash
-    - dash-bootstrap-components
-    - datasets
-    - fastapi
-    - ffmpeg-python
-    - filelock
-    - htm
-    - huggingface-hub
-    - jinja2
-    - jmespath
-    - kaleido
-    - kopf
-    - kubernetes_asyncio
-    - matplotlib
-    - msgspec
-    - numpy
-    - nvidia-ml-py
-    - optuna
-    - orjson
-    - packaging
-    - pandas
-    - pillow
-    - plotly
-    - preact
-    - prismjs
-    - prometheus-client
-    - prometheus_client
-    - protobuf
-    - psutil
-    - pyarrow
-    - pydantic
-    - pydantic-settings
-    - python-multipart
-    - pyzmq
-    - rich
-    - ruamel.yaml
-    - scipy
-    - seaborn
-    - sentencepiece
-    - setproctitle
-    - soundfile
-    - starlette-compress
-    - textual
-    - tiktoken
-    - tqdm
-    - transformers
-    - uvicorn
-    - uvloop
-    - zstandard
-    build_and_package_tools:
-    - Docker build configuration
-    - npm-compatible manifest
-    - Python project manifest
-    runtimes: []
+    languages: [Python, JavaScript, TypeScript]
+    frameworks_and_libraries: [aiohttp, FastAPI, Pydantic, PyZMQ, botocore optional AWS extra]
+    dependencies: [Hatchling, Hugging Face Hub, Transformers, NumPy, pandas, PyArrow]
+    build_and_package_tools: [pyproject.toml, Hatchling, uv]
+    runtimes: [Python >=3.11 and <3.14]
     databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/aiperf/__main__.py,
-    src/aiperf/api/static-v2/app.js, src/aiperf/cli.py, src/aiperf/dataset/agentic_code_gen/cli.py'
+    infrastructure: [HTTP inference APIs, Hugging Face Hub, S3]
+    platforms: [Linux, Windows including Windows-on-ARM accommodations]
+  architecture: Async benchmark client with plugin-based endpoint/auth/transport layers; datasets are resolved from local files, Hugging Face, S3 or HTTP(S) before runs.
   setup_and_usage:
-  - 'Quick Start: This quick start guide leverages Ollama via'
-  - 'Basic Usage: Create a virtual environment and install AIPerf:'
-  - 'Basic Usage: source venv/bin/activate'
-  - 'Basic Usage: > The optional crick dependency has no prebuilt wheel for some platforms,'
-  - 'Basic Usage: > including Linux **aarch64** (arm64), and falls back to an sdist that needs'
-  - 'Basic Usage: > a C compiler at install time. crick backs the non-default tdigest'
-  - 'Basic Usage: > list-metric backend, so a plain pip install aiperf does not pull it and'
-  - 'Basic Usage: > needs no toolchain. If you want that backend'
+    - Install AIPerf in a supported Python environment.
+    - Configure endpoint and optional request signer in benchmark configuration.
+    - Use trusted datasets and HTTPS for sensitive data paths.
   limitations:
-  - 'Known Issues: - Output sequence length constraints (--output-tokens-mean) cannot be guaranteed unless you pass
-    ignore_eos and/or min_tokens via --extra-inputs to an inference server that supports them.'
-  - 'Known Issues: - Very high concurrency settings (typically >15,000) may lead to port exhaustion on some systems.
-    Adjust system limits or reduce concurrency if connection failures occur.'
-  - 'Known Issues: - Startup errors caused by invalid configuration settings can cause AIPerf to hang indefinitely.
-    Terminate the process and check configuration settings.'
-  - 'Known Issues: - Copying selected text may not work reliably in the dashboard UI. Use the c key to copy all
-    logs.'
+    - RemoteRef explicitly accepts both http and https schemes.
+    - Very high concurrency may exhaust local ports; upstream documentation cites settings typically above 15000.
+    - Output token-length targets depend on server support for ignore_eos or min_tokens.
+    - Upstream notes invalid configuration can cause startup to hang.
+    - No install, benchmark, live API call or security scan was performed.
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
+    - Endpoint-specific behaviour and server support were not exercised.
+    - Dataset host policies and cloud IAM configuration are deployment-specific.
   confidence: medium
+manual_review:
+  scope: README, pyproject, SigV4 signer, endpoint auth helper, remote reference parser, redaction utilities and dataset resolver.
+  execution: No package install, benchmark, AWS request, dataset download, integration test, penetration test or vulnerability scan.
+  findings:
+    - Signed requests disable redirects to reduce cross-origin leakage of custom bearer tokens.
+    - Remote dataset parser allows plain HTTP; use HTTPS for sensitive datasets.
+    - Credential-bearing URLs and header values are redacted for display/serialization paths.
+    - Validate high-concurrency host limits and server token-length capabilities.
 evidence_sources:
-- type: README
-  url: https://github.com/ai-dynamo/aiperf/blob/main/README.md
-  path: README.md
-  blob_sha: 11491e478dc0d269a66cd8c8ad5540d677ce1e18
-  retrieved: true
-- type: manifest
-  path: Dockerfile
-  blob_sha: c504904ff06a6daa5b4d59a907bfffbba0263cde
-  retrieved: true
-- type: manifest
-  path: Makefile
-  blob_sha: adc28b8fe286678d65496af4a8bf17b1e155849f
-  retrieved: true
-- type: manifest
-  path: package.json
-  blob_sha: 51e5436f8793eced97ac8d7e97fe32883988fb93
-  retrieved: true
-- type: manifest
-  path: pyproject.toml
-  blob_sha: 7ac49e969c849334b730f1c85a0d72b1bc108eeb
-  retrieved: true
-- type: manifest
-  path: tests/aiperf_mock_amdsmi/pyproject.toml
-  blob_sha: e0ad62c55cf00f6316f6e010f1e393a28f3fc9cb
-  retrieved: true
-- type: manifest
-  path: tests/aiperf_mock_server/pyproject.toml
-  blob_sha: 4d3f2001776867fda4dbece5386bf7b822b27773
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Python: 39017649
-    JavaScript: 882351
-    HTML: 219223
-    CSS: 186592
-    Makefile: 26371
-    Jupyter Notebook: 23307
-    Dockerfile: 18539
-    TypeScript: 14992
-    Shell: 14570
-    Go Template: 5174
-- type: Git tree
-  status: captured
-  sha: 4bf49f0930e4edc4b2995eb4ef80b90d96ec8183
-  truncated: false
-- type: source_file
-  path: src/aiperf/__main__.py
-  blob_sha: a02a6d7ddc2dcf857ba7f605d07f05acb4545017
-  retrieved: true
-- type: source_file
-  path: src/aiperf/api/static-v2/app.js
-  blob_sha: 40dafd1f21bb234d2dc151c58517cc055ed96a0f
-  retrieved: true
-- type: source_file
-  path: src/aiperf/cli.py
-  blob_sha: 3b0932853746ca3425e81b58fe93269b006bceff
-  retrieved: true
-- type: source_file
-  path: src/aiperf/dataset/agentic_code_gen/cli.py
-  blob_sha: 6c8064140dc5b3fbf3e82531abb55620a8005ea6
-  retrieved: true
+  - type: README
+    url: https://github.com/ai-dynamo/aiperf/blob/main/README.md
+    path: README.md
+    blob_sha: 896cec64b109128d07b6264efcbf5dc063257aee
+    retrieved: true
+  - type: manifest
+    url: https://github.com/ai-dynamo/aiperf/blob/main/pyproject.toml
+    path: pyproject.toml
+    blob_sha: 5cc1ce1e10e092a176e1f1278d65bb080501a19d
+    retrieved: true
+  - type: source_file
+    url: https://github.com/ai-dynamo/aiperf/blob/main/src/aiperf/auth/sigv4_signer.py
+    path: src/aiperf/auth/sigv4_signer.py
+    blob_sha: 107fd254f447a5b63464e225a42acc216e432e60
+    retrieved: true
+  - type: source_file
+    url: https://github.com/ai-dynamo/aiperf/blob/main/src/aiperf/common/endpoint_auth.py
+    path: src/aiperf/common/endpoint_auth.py
+    blob_sha: 7433ddbc82b3f22768e215257fc530e8745ebfcb
+    retrieved: true
+  - type: source_file
+    url: https://github.com/ai-dynamo/aiperf/blob/main/src/aiperf/config/dataset/remote_ref.py
+    path: src/aiperf/config/dataset/remote_ref.py
+    blob_sha: 8ea420f8a658aeb72dc59254ff1cf0f4802995cf
+    retrieved: true
+  - type: source_file
+    url: https://github.com/ai-dynamo/aiperf/blob/main/src/aiperf/common/redact.py
+    path: src/aiperf/common/redact.py
+    blob_sha: 5b640f9aef5d08bbf6b769c535c5f613ceb0e4a1
+    retrieved: true
+  - type: source_file
+    url: https://github.com/ai-dynamo/aiperf/blob/main/src/aiperf/config/dataset/resolver.py
+    path: src/aiperf/config/dataset/resolver.py
+    blob_sha: ed43867a4f572d9006fc32e05d383b1cf225fe13
+    retrieved: true

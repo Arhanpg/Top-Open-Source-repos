@@ -16,7 +16,7 @@
 | Readme Unavailable | 1 |
 | Pending Or Error | 0 |
 | Evidence Captured | 12 |
-| Manual Readme Reviewed | 0 |
+| Manual Readme Reviewed | 1 |
 
 README captured means downloaded, not manually interpreted. Evidence captured means README, language and manifest collection reached terminal states. Manual review is separate.
 See [INVENTORY.md](INVENTORY.md) for repository links.

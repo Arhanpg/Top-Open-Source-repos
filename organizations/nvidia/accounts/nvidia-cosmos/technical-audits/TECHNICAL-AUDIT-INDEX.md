@@ -1,10 +1,11 @@
 # Technical audits — nvidia-cosmos
 
-Updated: 2026-12-14T09:37:33+00:00
+Updated: 2026-12-18T00:11:00+05:30
 
 ## Status counts
 
-- evidence_only: 12
+- evidence_only: 11
+- manual_reviewed: 1
 
 ## Repository dossiers
 
@@ -14,7 +15,7 @@ Updated: 2026-12-14T09:37:33+00:00
 | cosmos-dependencies-1041087655 | evidence_only | [cosmos-dependencies-1041087655.md](cosmos-dependencies-1041087655.md) | [cosmos-dependencies-1041087655.yaml](cosmos-dependencies-1041087655.yaml) |
 | cosmos-predict1-941557796 | evidence_only | [cosmos-predict1-941557796.md](cosmos-predict1-941557796.md) | [cosmos-predict1-941557796.yaml](cosmos-predict1-941557796.yaml) |
 | cosmos-predict2-1000245335 | evidence_only | [cosmos-predict2-1000245335.md](cosmos-predict2-1000245335.md) | [cosmos-predict2-1000245335.yaml](cosmos-predict2-1000245335.yaml) |
-| cosmos-predict2-5-1064218929 | evidence_only | [cosmos-predict2-5-1064218929.md](cosmos-predict2-5-1064218929.md) | [cosmos-predict2-5-1064218929.yaml](cosmos-predict2-5-1064218929.yaml) |
+| cosmos-predict2-5-1064218929 | manual_reviewed | [cosmos-predict2-5-1064218929.md](cosmos-predict2-5-1064218929.md) | [cosmos-predict2-5-1064218929.yaml](cosmos-predict2-5-1064218929.yaml) |
 | cosmos-reason1-941558026 | evidence_only | [cosmos-reason1-941558026.md](cosmos-reason1-941558026.md) | [cosmos-reason1-941558026.yaml](cosmos-reason1-941558026.yaml) |
 | cosmos-reason2-1052924124 | evidence_only | [cosmos-reason2-1052924124.md](cosmos-reason2-1052924124.md) | [cosmos-reason2-1052924124.yaml](cosmos-reason2-1052924124.yaml) |
 | cosmos-rl-999256448 | evidence_only | [cosmos-rl-999256448.md](cosmos-rl-999256448.md) | [cosmos-rl-999256448.yaml](cosmos-rl-999256448.yaml) |
