@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T03:06:56+00:00
+- Generated: 2026-12-17T01:36:18+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: src/AgentHostCli.Conformance/ts-oracle/package.json, .github/plugins/msagent-assistant/scripts/package.json
 - Sampled source files: .github/plugins/msagent-assistant/extensions/copilot-studio-chat/app.js, .github/plugins/msagent-assistant/scripts/src/add-skill.js, .github/plugins/msagent-assistant/scripts/src/build-canvas-markdown.js, .github/plugins/msagent-assistant/scripts/src/convert-actions-to-tools.js
 - Git tree state: captured
-- Evidence fingerprint: ccb98524d24f5d27aa3dac96244f2074850f7c3f7740bbd0a0cfb2a02be89dd4
+- Evidence fingerprint: 05b1b7019290390c52f99089a1a61e4eff9773ea1b1953cb8996ae2905736b1e
 
 ## Unverified / unknown
 

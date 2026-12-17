@@ -1,0 +1,183 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:54:15+00:00'
+evidence_fingerprint: abd6ea827ac1f42103bcf9d850d830944a31ce45777d292be054ce700f9e3963
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-advanced-rust-driver-wrapper
+  repository_id: 1245083160
+  url: https://github.com/aws/aws-advanced-rust-driver-wrapper
+  description: The Amazon Web Services Rust Driver Wrapper is complementary to and extends the functionality of
+    an existing Rust driver to help an application take advantage of the features of clustered databases such as
+    Amazon Aurora.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T03:02:23Z'
+  stars: 4
+  readme_url: https://github.com/aws/aws-advanced-rust-driver-wrapper/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9259f6e8583c306e65b69f1e67ee4faa44cad282
+  manifest_paths:
+  - Cargo.toml
+  - aws-advanced-rust-wrapper-core/Cargo.toml
+  - aws-advanced-rust-wrapper-deadpool-internal-pooling/Cargo.toml
+  - aws-advanced-rust-wrapper-deadpool-sqlx-mysql/Cargo.toml
+  - aws-advanced-rust-wrapper-deadpool-sqlx-postgres/Cargo.toml
+  - aws-advanced-rust-wrapper-deadpool-tokio-postgres/Cargo.toml
+  source_files_inspected:
+  - aws-advanced-rust-wrapper-core/src/lib.rs
+  - aws-advanced-rust-wrapper-core/src/monitoring/blue_green/mod.rs
+  - aws-advanced-rust-wrapper-deadpool-internal-pooling/src/lib.rs
+  - aws-advanced-rust-wrapper-deadpool-sqlx-mysql/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: f8e6d230cb617947f399dd6bca907eace357c3d3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The AWS Advanced Rust Driver Wrapper sits on top of an existing Rust database driver and adds AWS-specific
+    functionality to its connections: fast failover for Aurora clusters and Aurora Global Databases, IAM, AWS Secrets
+    Manager, and SAML (ADFS and Okta) authentication, Blue/Green Deployment support, automatic read/write splitting,
+    KMS client-side column encryption, and connection pooling.'
+  why_used: The Amazon Web Services Rust Driver Wrapper is complementary to and extends the functionality of an
+    existing Rust driver to help an application take advantage of the features of clustered databases such as Amazon
+    Aurora.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aes-gcm
+    - async-trait
+    - aws-advanced-rust-wrapper-core
+    - aws-advanced-rust-wrapper-sqlx-mysql
+    - aws-advanced-rust-wrapper-sqlx-postgres
+    - aws-advanced-rust-wrapper-tokio-postgres
+    - aws-config
+    - aws-credential-types
+    - aws-sdk-kms
+    - aws-sdk-rds
+    - aws-sdk-secretsmanager
+    - aws-sdk-sts
+    - aws-sigv4
+    - aws-smithy-types
+    - dashmap
+    - deadpool
+    - dotenvy
+    - encoding_rs
+    - enumset
+    - env_logger
+    - hmac
+    - jiff
+    - log
+    - mockall
+    - parking_lot
+    - paste
+    - percent-encoding
+    - proc-macro2
+    - proptest
+    - rand
+    - regex
+    - reqwest
+    - rstest
+    - rustls
+    - rustls-pemfile
+    - serde
+    - serde_json
+    - sha2
+    - sqlparser
+    - sqlx
+    - syn
+    - thiserror
+    - tokio
+    - tokio-postgres
+    - tokio-postgres-rustls
+    - tokio-util
+    - url
+    - uuid
+    - webpki-roots
+    - zeroize
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws-advanced-rust-wrapper-core/src/lib.rs,
+    aws-advanced-rust-wrapper-core/src/monitoring/blue_green/mod.rs, aws-advanced-rust-wrapper-deadpool-internal-pooling/src/lib.rs,
+    aws-advanced-rust-wrapper-deadpool-sqlx-mysql/src/lib.rs'
+  setup_and_usage:
+  - 'Getting started: The crates are published on crates.io. Add the'
+  - 'Getting started: crate for your driver:'
+  - 'Getting started: aws-advanced-rust-wrapper-tokio-postgres = "1.0.0"'
+  - 'Getting started: tokio = { version = "1", features = ["macros", "rt-multi-thread"] }'
+  - 'Getting started: cargo add aws-advanced-rust-wrapper-tokio-postgres'
+  - 'Getting started: Create one App and open connections through it. Wrapper properties go in the connection'
+  - 'Getting started: string alongside the driver''s own:'
+  - 'Getting started: use aws_advanced_rust_wrapper_tokio_postgres::{App, AwsGenericClient, Error, connect};'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-advanced-rust-driver-wrapper/blob/main/README.md
+  path: README.md
+  blob_sha: 9259f6e8583c306e65b69f1e67ee4faa44cad282
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 682836d9113e0cb33b0a18dc3c0a5b1d916527c8
+  retrieved: true
+- type: manifest
+  path: aws-advanced-rust-wrapper-core/Cargo.toml
+  blob_sha: c9c126a6f21e8b622811bfc26afeb333cfe745ae
+  retrieved: true
+- type: manifest
+  path: aws-advanced-rust-wrapper-deadpool-internal-pooling/Cargo.toml
+  blob_sha: 44427915e651d989bc88d735316bc40314fd3d18
+  retrieved: true
+- type: manifest
+  path: aws-advanced-rust-wrapper-deadpool-sqlx-mysql/Cargo.toml
+  blob_sha: 3486d8b8c7c978e3b2619caf390635588a0a3ebb
+  retrieved: true
+- type: manifest
+  path: aws-advanced-rust-wrapper-deadpool-sqlx-postgres/Cargo.toml
+  blob_sha: f504ac94697dc3c5660f93ecaa2e75fe36e6f6c9
+  retrieved: true
+- type: manifest
+  path: aws-advanced-rust-wrapper-deadpool-tokio-postgres/Cargo.toml
+  blob_sha: 55542554d2570c182d637bec242360bdafacd398
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 4655921
+    Java: 236908
+- type: Git tree
+  status: captured
+  sha: f8e6d230cb617947f399dd6bca907eace357c3d3
+  truncated: false
+- type: source_file
+  path: aws-advanced-rust-wrapper-core/src/lib.rs
+  blob_sha: d9027870b606e05d933847d83405ce9a09ccdd4a
+  retrieved: true
+- type: source_file
+  path: aws-advanced-rust-wrapper-core/src/monitoring/blue_green/mod.rs
+  blob_sha: 67a5f399bbe06350a2b1545d764d31d99cc04e59
+  retrieved: true
+- type: source_file
+  path: aws-advanced-rust-wrapper-deadpool-internal-pooling/src/lib.rs
+  blob_sha: ad940f3f72a8b5cbce4a9477d64de867c4f83d2b
+  retrieved: true
+- type: source_file
+  path: aws-advanced-rust-wrapper-deadpool-sqlx-mysql/src/lib.rs
+  blob_sha: 2a53196d413ea1bf1e7d5586f89feccc5869c1ae
+  retrieved: true

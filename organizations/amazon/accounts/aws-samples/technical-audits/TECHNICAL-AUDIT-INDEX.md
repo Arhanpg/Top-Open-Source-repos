@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-16T22:09:41+00:00
+Updated: 2026-12-17T01:57:35+00:00
 
 ## Status counts
 
-- evidence_only: 138
+- evidence_only: 146
 
 ## Repository dossiers
 
@@ -63,6 +63,14 @@ Updated: 2026-12-16T22:09:41+00:00
 | aft-sample-account-provisioning-customizations-844641979 | evidence_only | [aft-sample-account-provisioning-customizations-844641979.md](aft-sample-account-provisioning-customizations-844641979.md) | [aft-sample-account-provisioning-customizations-844641979.yaml](aft-sample-account-provisioning-customizations-844641979.yaml) |
 | aft-sample-account-request-844638159 | evidence_only | [aft-sample-account-request-844638159.md](aft-sample-account-request-844638159.md) | [aft-sample-account-request-844638159.yaml](aft-sample-account-request-844638159.yaml) |
 | aft-sample-global-customizations-844639510 | evidence_only | [aft-sample-global-customizations-844639510.md](aft-sample-global-customizations-844639510.md) | [aft-sample-global-customizations-844639510.yaml](aft-sample-global-customizations-844639510.yaml) |
+| aft-workshop-sample-462541637 | evidence_only | [aft-workshop-sample-462541637.md](aft-workshop-sample-462541637.md) | [aft-workshop-sample-462541637.yaml](aft-workshop-sample-462541637.yaml) |
+| agent-preparation-toolkit-928138263 | evidence_only | [agent-preparation-toolkit-928138263.md](agent-preparation-toolkit-928138263.md) | [agent-preparation-toolkit-928138263.yaml](agent-preparation-toolkit-928138263.yaml) |
+| agentic-architecture-using-bedrock-878641105 | evidence_only | [agentic-architecture-using-bedrock-878641105.md](agentic-architecture-using-bedrock-878641105.md) | [agentic-architecture-using-bedrock-878641105.yaml](agentic-architecture-using-bedrock-878641105.yaml) |
+| agentic-chat-statemachine-930268787 | evidence_only | [agentic-chat-statemachine-930268787.md](agentic-chat-statemachine-930268787.md) | [agentic-chat-statemachine-930268787.yaml](agentic-chat-statemachine-930268787.yaml) |
+| agentic-orchestration-849146467 | evidence_only | [agentic-orchestration-849146467.md](agentic-orchestration-849146467.md) | [agentic-orchestration-849146467.yaml](agentic-orchestration-849146467.yaml) |
+| agentic-workflows-slm-on-inf-883869820 | evidence_only | [agentic-workflows-slm-on-inf-883869820.md](agentic-workflows-slm-on-inf-883869820.md) | [agentic-workflows-slm-on-inf-883869820.yaml](agentic-workflows-slm-on-inf-883869820.yaml) |
+| agents4energy-870320982 | evidence_only | [agents4energy-870320982.md](agents4energy-870320982.md) | [agents4energy-870320982.yaml](agents4energy-870320982.yaml) |
+| agentsforbedrock-retailagent-716266311 | evidence_only | [agentsforbedrock-retailagent-716266311.md](agentsforbedrock-retailagent-716266311.md) | [agentsforbedrock-retailagent-716266311.yaml](agentsforbedrock-retailagent-716266311.yaml) |
 | ai-agents-for-education-852983045 | evidence_only | [ai-agents-for-education-852983045.md](ai-agents-for-education-852983045.md) | [ai-agents-for-education-852983045.yaml](ai-agents-for-education-852983045.yaml) |
 | ai-search-with-amazon-opensearch-service-539582988 | evidence_only | [ai-search-with-amazon-opensearch-service-539582988.md](ai-search-with-amazon-opensearch-service-539582988.md) | [ai-search-with-amazon-opensearch-service-539582988.yaml](ai-search-with-amazon-opensearch-service-539582988.yaml) |
 | ai21-on-aws-847918426 | evidence_only | [ai21-on-aws-847918426.md](ai21-on-aws-847918426.md) | [ai21-on-aws-847918426.yaml](ai21-on-aws-847918426.yaml) |

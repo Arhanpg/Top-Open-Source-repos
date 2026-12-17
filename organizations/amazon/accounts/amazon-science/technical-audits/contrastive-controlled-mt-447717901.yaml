@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:44:30+00:00'
+evidence_fingerprint: 01d767247c0a423099f98779ccc442aa8781695d40bee055b1e331b4be834186
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/contrastive-controlled-mt
+  repository_id: 447717901
+  url: https://github.com/amazon-science/contrastive-controlled-mt
+  description: Code and data for the IWSLT 2022 shared task on Formality Control for SLT
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-24T15:31:48Z'
+  stars: 22
+  readme_url: https://github.com/amazon-science/contrastive-controlled-mt/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4d61256dafe7b5f182b4a64522565d9eb4e8caa4
+  manifest_paths: []
+  source_files_inspected:
+  - IWSLT2022/scorer.py
+  - IWSLT2022/submissions/formality-control_UMD/EN-JA/unconstrained/formality/blind-test/test.py
+  - IWSLT2023/formality_classifier.py
+  repository_tree:
+    status: captured
+    sha: 3f2a8678070306b0b5ba615c300a83de8a7ebe73
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The machine translation (MT) task is typically formulated as that of returning a single translation for
+    an input segment. However, in many cases, multiple different translations are valid and the appropriate translation
+    may depend on the intended target audience, characteristics of the speaker, or even the relationship between
+    speakers. Specific problems arise when dealing with honorifics, particularly translating from English into languages
+    with formality markers. For example, the sentence "Are you sure?" can be translated in German as "Sind Sie sich
+    sicher?" (formal register) or "Bist du dir sicher?" (informal). Using wrong or inconsistent tone may be perceived
+    as inappropriate or jarring for users of certain cultures and demographics. This work addresses the problem
+    of learning to control target language attributes, in this case formality, from a small amount of labeled contrastive
+    da
+  why_used: Code and data for the IWSLT 2022 shared task on Formality Control for SLT
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - JavaScript
+    - NewLisp
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: IWSLT2022/scorer.py,
+    IWSLT2022/submissions/formality-control_UMD/EN-JA/unconstrained/formality/blind-test/test.py, IWSLT2023/formality_classifier.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/contrastive-controlled-mt/blob/main/README.md
+  path: README.md
+  blob_sha: 4d61256dafe7b5f182b4a64522565d9eb4e8caa4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 6845972
+    JavaScript: 4319899
+    NewLisp: 489476
+    Python: 7855
+- type: Git tree
+  status: captured
+  sha: 3f2a8678070306b0b5ba615c300a83de8a7ebe73
+  truncated: false
+- type: source_file
+  path: IWSLT2022/scorer.py
+  blob_sha: 2080ead00a6684d83cb463d24c5767ae32344549
+  retrieved: true
+- type: source_file
+  path: IWSLT2022/submissions/formality-control_UMD/EN-JA/unconstrained/formality/blind-test/test.py
+  blob_sha: 79bfad23124a0efd331aa8a0c468d657206a3cea
+  retrieved: true
+- type: source_file
+  path: IWSLT2023/formality_classifier.py
+  blob_sha: 3eee90900c838959b4342cac68ac0da08e3e33e4
+  retrieved: true

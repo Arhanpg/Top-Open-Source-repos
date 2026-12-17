@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:48:14+00:00'
+evidence_fingerprint: 1326d54fa18ff6e1d43c9f921663e5e0991a708e346af5d0a9b5dce43aaaa35a
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/agentic_chat_statemachine
+  repository_id: 930268787
+  url: https://github.com/aws-samples/agentic_chat_statemachine
+  description: This python package allows you to retain precise control while working with a multi-agent system
+    by defining how the conversation flows and branches out. It is best suited (but not limited) for conversations
+    between AI and humans.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-10T12:56:35Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/agentic_chat_statemachine/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b663c8b72a1cd247a8b33f8f175b3e5678829740
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - agentic_chat_statemachine/__init__.py
+  - agentic_chat_statemachine/core.py
+  - car_rental_chat.py
+  repository_tree:
+    status: captured
+    sha: 18af345ea1e80bb4fcc138303ec6320e757c9432
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: agentic_chat_statemachine is a python package that allows multi-agent architectures but in a precisely
+    controlled manner. You define the entire conversation states and branches in a json file and agentic_chat_statemachine
+    will ensure that the right chain/agents are handling the chat at the right points in time. Unlike the more common
+    multi-agent orchestration systems, this approach allows you to benefit from the better performance of multi-agent
+    systems and at the same time retain precise control on how the conversation flows and branches out. This may
+    be particularly important for user facing apps where the bots need to follow runbooks precisely.
+  why_used: This python package allows you to retain precise control while working with a multi-agent system by
+    defining how the conversation flows and branches out. It is best suited (but not limited) for conversations
+    between AI and humans.
+  core_features:
+  - name: Specify the entire statemachine as a json file.
+    description: Specify the entire statemachine as a json file.
+    evidence:
+    - README.md#Features
+  - name: Serialize and Deserialize to support serverless architectures.
+    description: Serialize and Deserialize to support serverless architectures.
+    evidence:
+    - README.md#Features
+  - name: Branch against human as well as AI messages.
+    description: Branch against human as well as AI messages.
+    evidence:
+    - README.md#Features
+  - name: Both conditional and unconditional branching.
+    description: Both conditional and unconditional branching.
+    evidence:
+    - README.md#Features
+  - name: Support for automatic confirmation while branching.
+    description: Support for automatic confirmation while branching.
+    evidence:
+    - README.md#Features
+  - name: Each state can use any kind of LangChain chain object including linear ones, agents or even custom Runnables.
+    description: Each state can use any kind of LangChain chain object including linear ones, agents or even custom
+      Runnables.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - langchain
+    - langchain-community
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agentic_chat_statemachine/__init__.py,
+    agentic_chat_statemachine/core.py, car_rental_chat.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/agentic_chat_statemachine/blob/main/README.md
+  path: README.md
+  blob_sha: b663c8b72a1cd247a8b33f8f175b3e5678829740
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e5c1b64190cda48918521adc78b004983c3be920
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 18437
+- type: Git tree
+  status: captured
+  sha: 18af345ea1e80bb4fcc138303ec6320e757c9432
+  truncated: false
+- type: source_file
+  path: agentic_chat_statemachine/__init__.py
+  blob_sha: bb7d8273bd45d0bffb760b742564d4b75f229fbd
+  retrieved: true
+- type: source_file
+  path: agentic_chat_statemachine/core.py
+  blob_sha: 114988694892f5af2ef2442ac0104b09e99ee1ff
+  retrieved: true
+- type: source_file
+  path: car_rental_chat.py
+  blob_sha: ebea1b328ca477e25fe9a7cd8e1697d9977e8af0
+  retrieved: true

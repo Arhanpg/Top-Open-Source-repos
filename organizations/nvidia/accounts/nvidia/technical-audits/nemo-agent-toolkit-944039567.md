@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:59:08+00:00
+- Generated: 2026-12-17T01:33:07+00:00
 
 ## Project purpose
 
@@ -85,7 +85,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, docker/Dockerfile, docs/Makefile, examples/a365_example/pyproject.toml, examples/agents/pyproject.toml, examples/documentation_guides/pyproject.toml
 - Sampled source files: packages/nvidia_nat_core/src/nat/cli/main.py, packages/nvidia_nat_core/src/nat/front_ends/fastapi/main.py, packages/nvidia_nat_a2a/src/nat/plugins/a2a/__init__.py, packages/nvidia_nat_a2a/src/nat/plugins/a2a/auth/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 39715dbf2d84e2d8ad6294e2b9251eed263f2c7733bcda7edd2a5a88cbe7256d
+- Evidence fingerprint: c6d561ff0d5930c005c3e5c54266bee9c987dc08a4c139b09b2d80f584f7e73c
 
 ## Unverified / unknown
 

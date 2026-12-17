@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:32:08+00:00
+- Generated: 2026-12-17T01:49:34+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA/NeMo-Relay-Plugins/blob/main/README.md
-- README SHA: 3d61e92efecf265f7477fa32e221e38ec46b34d8
+- README SHA: 900f401418793c41e38fc99e4bd541550df9aa45
 - Manifests: pyproject.toml, plugins/response-cache-plugin/Cargo.toml
 - Sampled source files: plugins/response-cache-plugin/src/lib.rs, plugins/response-cache-plugin/src/record_replay/mod.rs, plugins/response-cache-plugin/src/anthropic.rs, plugins/response-cache-plugin/src/config.rs
 - Git tree state: captured
-- Evidence fingerprint: 736a2d7463c2f516f7b36dae672791d9a8520032e04ff22e18190ee99893f833
+- Evidence fingerprint: bf04d6655863f58a4e99024c32b8bb58b65e92c23dcfef572b49531a2d774a36
 
 ## Unverified / unknown
 

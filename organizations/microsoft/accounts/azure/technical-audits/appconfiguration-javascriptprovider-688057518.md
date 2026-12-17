@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:41:43+00:00
+- Generated: 2026-12-17T01:42:38+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, examples/console-app/package.json, examples/web-app/package.json
 - Sampled source files: src/index.ts, src/appConfiguration.ts, src/appConfigurationImpl.ts, src/appConfigurationOptions.ts
 - Git tree state: captured
-- Evidence fingerprint: 850ccea6b6144622a7bacc56e666b43d7ac0323bb22f904cdf66e9562f9c9a15
+- Evidence fingerprint: e77185d460306e2bbd77ac69a840440555ffa5bf7391099a41976a93c807e8e4
 
 ## Unverified / unknown
 

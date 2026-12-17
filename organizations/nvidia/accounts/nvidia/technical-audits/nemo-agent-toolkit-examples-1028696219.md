@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:08:34+00:00
+- Generated: 2026-12-17T01:36:35+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, examples/agent_identity_tool/pyproject.toml, examples/currency_agent_a2a/pyproject.toml, examples/k8s_infra_monitor/pyproject.toml, examples/kaggle_mcp/pyproject.toml, examples/mcp_rag_demo/pyproject.toml
 - Sampled source files: ci/scripts/bootstrap_local_ci.sh, ci/scripts/checks.sh, ci/scripts/common.sh, ci/scripts/copyright.py
 - Git tree state: captured
-- Evidence fingerprint: 1c22431b996b900b479c086ae37c949fe3436a662bb13a0ae674eab1c1e7fab3
+- Evidence fingerprint: b1dcfa1dea3949f375bda613aa4f8f92447d800bfad678895346aeb86d04cd0f
 
 ## Unverified / unknown
 

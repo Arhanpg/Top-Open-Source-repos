@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-16T22:09:48+00:00
+Updated: 2026-12-17T01:57:35+00:00
 
 ## Status counts
 
-- evidence_only: 230
+- evidence_only: 239
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -237,6 +237,15 @@ Updated: 2026-12-16T22:09:48+00:00
 | reinvent2019-arc321-builders-workshop-218152593 | evidence_only | [reinvent2019-arc321-builders-workshop-218152593.md](reinvent2019-arc321-builders-workshop-218152593.md) | [reinvent2019-arc321-builders-workshop-218152593.yaml](reinvent2019-arc321-builders-workshop-218152593.yaml) |
 | rigor-9038204 | evidence_only | [rigor-9038204.md](rigor-9038204.md) | [rigor-9038204.yaml](rigor-9038204.yaml) |
 | rigor-webapp-17762832 | evidence_only | [rigor-webapp-17762832.md](rigor-webapp-17762832.md) | [rigor-webapp-17762832.yaml](rigor-webapp-17762832.yaml) |
+| s3-inventory-usage-examples-100063430 | evidence_only | [s3-inventory-usage-examples-100063430.md](s3-inventory-usage-examples-100063430.md) | [s3-inventory-usage-examples-100063430.yaml](s3-inventory-usage-examples-100063430.yaml) |
+| s3bundler-94565426 | evidence_only | [s3bundler-94565426.md](s3bundler-94565426.md) | [s3bundler-94565426.yaml](s3bundler-94565426.yaml) |
+| sagemaker-serverless-anomaly-detection-171379255 | evidence_only | [sagemaker-serverless-anomaly-detection-171379255.md](sagemaker-serverless-anomaly-detection-171379255.md) | [sagemaker-serverless-anomaly-detection-171379255.yaml](sagemaker-serverless-anomaly-detection-171379255.yaml) |
+| samljs-serverless-sample-78153001 | evidence_only | [samljs-serverless-sample-78153001.md](samljs-serverless-sample-78153001.md) | [samljs-serverless-sample-78153001.yaml](samljs-serverless-sample-78153001.yaml) |
+| serverless-app-examples-215404698 | evidence_only | [serverless-app-examples-215404698.md](serverless-app-examples-215404698.md) | [serverless-app-examples-215404698.yaml](serverless-app-examples-215404698.yaml) |
+| serverless-cf-analysis-92637999 | evidence_only | [serverless-cf-analysis-92637999.md](serverless-cf-analysis-92637999.md) | [serverless-cf-analysis-92637999.yaml](serverless-cf-analysis-92637999.yaml) |
+| serverless-image-resizing-72564812 | evidence_only | [serverless-image-resizing-72564812.md](serverless-image-resizing-72564812.md) | [serverless-image-resizing-72564812.yaml](serverless-image-resizing-72564812.yaml) |
+| serverless-retail-workshop-157912475 | evidence_only | [serverless-retail-workshop-157912475.md](serverless-retail-workshop-157912475.md) | [serverless-retail-workshop-157912475.yaml](serverless-retail-workshop-157912475.yaml) |
+| service-discovery-ecs-consul-36374575 | evidence_only | [service-discovery-ecs-consul-36374575.md](service-discovery-ecs-consul-36374575.md) | [service-discovery-ecs-consul-36374575.yaml](service-discovery-ecs-consul-36374575.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |
 | template-apache-2-0-207914588 | evidence_only | [template-apache-2-0-207914588.md](template-apache-2-0-207914588.md) | [template-apache-2-0-207914588.yaml](template-apache-2-0-207914588.yaml) |
 | template-apache-2-0-lambda-mit-0-224014226 | evidence_only | [template-apache-2-0-lambda-mit-0-224014226.md](template-apache-2-0-lambda-mit-0-224014226.md) | [template-apache-2-0-lambda-mit-0-224014226.yaml](template-apache-2-0-lambda-mit-0-224014226.yaml) |

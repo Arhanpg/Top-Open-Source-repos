@@ -1,0 +1,63 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:35:05+00:00'
+evidence_fingerprint: 912edd94a3adedde47374e68e92b5ac080d863f8b34331ec5911815fbc73afb9
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-hashicorp-cloud_workspace
+  repository_id: 376224659
+  url: https://github.com/aws-ia/terraform-hashicorp-cloud_workspace
+  description: Terraform Cloud Workspace
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-20T15:36:12Z'
+  stars: 6
+  readme_url: https://github.com/aws-ia/terraform-hashicorp-cloud_workspace/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7b02f7c7d1d6b9012cf069f7fe39906867bc4bf8
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 7c8ae4a03d5c76368a919103ccee59a471911928
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This module has been deprecated. We have re-worked some of the core concepts and recommend using workspace-orchestrator
+    instead.
+  why_used: Terraform Cloud Workspace
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-hashicorp-cloud_workspace/blob/main/README.md
+  path: README.md
+  blob_sha: 7b02f7c7d1d6b9012cf069f7fe39906867bc4bf8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 6077
+- type: Git tree
+  status: captured
+  sha: 7c8ae4a03d5c76368a919103ccee59a471911928
+  truncated: false

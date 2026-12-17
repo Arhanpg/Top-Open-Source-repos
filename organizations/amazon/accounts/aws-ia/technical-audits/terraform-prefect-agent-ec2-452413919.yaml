@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:41:41+00:00'
+evidence_fingerprint: fa185b74cca8096fe431d9ec4e1b0ed1e2b55b3df99fffce801911bfef71c0eb
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-prefect-agent-ec2
+  repository_id: 452413919
+  url: https://github.com/aws-ia/terraform-prefect-agent-ec2
+  description: Terraform module for deploying the Prefect Agent on AWS EC2
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-20T15:58:07Z'
+  stars: 12
+  readme_url: https://github.com/aws-ia/terraform-prefect-agent-ec2/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e1f0e17c4204471b00dd4f2602cc553964f636c9
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: a1459b52df1cfd07b421e33dcfca95e099d196aa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Prefect Agent is a lightweight process that orchestrates flow runs. It is responsible for starting
+    and monitoring flow runs. During operation the agent process queries the Prefect API for any scheduled flow
+    runs, and allocates resources for them on their respective deployment platforms.
+  why_used: Terraform module for deploying the Prefect Agent on AWS EC2
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - Go
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-prefect-agent-ec2/blob/main/README.md
+  path: README.md
+  blob_sha: e1f0e17c4204471b00dd4f2602cc553964f636c9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 14383
+    Shell: 1773
+    Go: 1727
+- type: Git tree
+  status: captured
+  sha: a1459b52df1cfd07b421e33dcfca95e099d196aa
+  truncated: false

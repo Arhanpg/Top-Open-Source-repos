@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:50:14+00:00'
+evidence_fingerprint: e485c7422dfc4d4ab3c2d83a2f1b4b4bbc335d4b424135d718b7d00cf3b6a290
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/policy_search_bb-alpha
+  repository_id: 83678790
+  url: https://github.com/siemens/policy_search_bb-alpha
+  description: null
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2018-05-26T14:23:54Z'
+  stars: 69
+  readme_url: https://github.com/siemens/policy_search_bb-alpha/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 31a1e17421c30ee383fd385d67fbecdc317c8a4a
+  manifest_paths: []
+  source_files_inspected:
+  - controller/PolicySearch.py
+  repository_tree:
+    status: captured
+    sha: daadbbb75c0cc0d832346cbcd593d7ca646c152b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Python implementation of policy search and model training using $\alpha$-divergence minimization for
+    Bayesian neural networks with latent variables. See:'
+  why_used: 'Python implementation of policy search and model training using $\alpha$-divergence minimization for
+    Bayesian neural networks with latent variables. See:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, controller/__init__.py,
+    controller/PolicySearch.py, environment/__init__.py'
+  setup_and_usage:
+  - 'Usage: 1. Insert industrialbenchmark_python in environment/:'
+  - 'Usage: - Download python version of industrialbenchmark.'
+  - 'Usage: - Move to environment/industrialbenchmark'
+  - 'Usage: 2. Generate batch of state transitions:'
+  - 'Usage: will generate a training and test set stored in environment/out'
+  - 'Usage: X: Setpoint,A(t-14),..,A(t+1),R(t-15)..,R(t)'
+  - 'Usage: python train_model.py 0.5'
+  - 'Usage: Will train a BNN using bb-alpha with alpha=0.5'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/policy_search_bb-alpha/blob/master/README.md
+  path: README.md
+  blob_sha: 31a1e17421c30ee383fd385d67fbecdc317c8a4a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 49905
+- type: Git tree
+  status: captured
+  sha: daadbbb75c0cc0d832346cbcd593d7ca646c152b
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: controller/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: controller/PolicySearch.py
+  blob_sha: 16b2e06ffc98fc36b1cb10131028d5dfe9174fbb
+  retrieved: true
+- type: source_file
+  path: environment/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

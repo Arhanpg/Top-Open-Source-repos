@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:56:38+00:00'
+evidence_fingerprint: af2e82501ffdf826a6d23c5f051dd4edbbbdcc4cb87f94233451ee5f7f17c48b
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/powergym
+  repository_id: 408240083
+  url: https://github.com/siemens/powergym
+  description: A Gym-like environment for Volt-Var control in power distribution systems.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-04T03:32:09Z'
+  stars: 116
+  readme_url: https://github.com/siemens/powergym/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 089a95754eee19e158809f38083cd3ab0a424f2a
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - powergym/circuit.py
+  - powergym/env.py
+  - powergym/env_register.py
+  - powergym/loadprofile.py
+  repository_tree:
+    status: captured
+    sha: eccd4acc652e87a5a337d6142528073301062ceb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '------------'
+  why_used: A Gym-like environment for Volt-Var control in power distribution systems.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - dss_python
+    - gym
+    - imageio
+    - matplotlib
+    - networkx
+    - numpy
+    - pandas
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: powergym/circuit.py,
+    powergym/env.py, powergym/env_register.py, powergym/loadprofile.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/powergym/blob/master/README.md
+  path: README.md
+  blob_sha: 089a95754eee19e158809f38083cd3ab0a424f2a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 1757ec7c8606bf1b78f16331f1e4c5f42a01adcf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 99354
+- type: Git tree
+  status: captured
+  sha: eccd4acc652e87a5a337d6142528073301062ceb
+  truncated: false
+- type: source_file
+  path: powergym/circuit.py
+  blob_sha: 4770cb61d80f80562f590925e57457e812178473
+  retrieved: true
+- type: source_file
+  path: powergym/env.py
+  blob_sha: 570838bf5e6b074c56b19dbfab4856de324be0b9
+  retrieved: true
+- type: source_file
+  path: powergym/env_register.py
+  blob_sha: 9e800d929f05dd17eaafaa111ba05e2634dd891b
+  retrieved: true
+- type: source_file
+  path: powergym/loadprofile.py
+  blob_sha: c6b7c5f90861a54bdf8173d9c3c7319b99180a2d
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:58:43+00:00
+- Generated: 2026-12-17T01:32:42+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: src/System.CommandLine.ApiCompatibility.Tests/ApiCompatibilityApprovalTests.cs, src/System.CommandLine.ApiCompatibility.Tests/ApiContract.cs, src/System.CommandLine.Benchmarks/Categories.cs, src/System.CommandLine.Benchmarks/CommandLine/Perf_LazySubcommands.cs
 - Git tree state: captured
-- Evidence fingerprint: 71dd9b8ef96e0a8af0078033d43af912cba1cd06377985d528b01e7e43ee67b3
+- Evidence fingerprint: 18332ca116ede8cdcee44d5d8d11b08f8a2d13401b3f8f1561f54fa3521a7d6d
 
 ## Unverified / unknown
 

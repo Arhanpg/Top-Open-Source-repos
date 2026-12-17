@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-11T11:33:20+00:00
+- Generated: 2026-12-17T01:51:58+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: Benchmarks/PolyBenchmark/PolyBenchmark.swift, Benchmarks/PrivateInformationRetrievalBenchmark/PirBenchmark.swift, Benchmarks/PrivateNearestNeighborSearchBenchmark/PnnsBenchmark.swift, Benchmarks/RlweBenchmark/RlweBenchmark.swift
 - Git tree state: captured
-- Evidence fingerprint: 1604231d4b76f5770aa32f9cd103ed5faa3860b821f3f829070b6139307fdef9
+- Evidence fingerprint: a7762c1df6e93ab5f55069dae0f5e69b0b9b143261870ea3cbe694d5f1c993b0
 
 ## Unverified / unknown
 

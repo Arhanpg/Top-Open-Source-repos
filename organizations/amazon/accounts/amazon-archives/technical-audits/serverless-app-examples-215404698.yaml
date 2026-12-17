@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:44:22+00:00'
+evidence_fingerprint: 31505f649165bbe46337d4ebc26d33eb44664fe6fc64a2b75305497f2915465d
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/serverless-app-examples
+  repository_id: 215404698
+  url: https://github.com/amazon-archives/serverless-app-examples
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-08-14T19:41:18Z'
+  stars: 730
+  readme_url: https://github.com/amazon-archives/serverless-app-examples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b2ce6682df51afb99bae86704831dd01a012c9a1
+  manifest_paths:
+  - javascript/alexa-skills-kit-color-expert/package.json
+  - javascript/alexa-smart-home-skill-adapter/package.json
+  - javascript/algorithmia/package.json
+  - javascript/api-gateway-authorizer-nodejs/package.json
+  - javascript/api-gateway-multiple-origin-cors/package.json
+  - javascript/cfn-look-up-ami-ids/package.json
+  source_files_inspected:
+  - javascript/alexa-skills-kit-color-expert/index.js
+  - javascript/alexa-smart-home-skill-adapter/index.js
+  - javascript/algorithmia/index.js
+  - javascript/api-gateway-authorizer-nodejs/index.js
+  repository_tree:
+    status: captured
+    sha: 67857bd18b788c969c5804b1cb6faf79b331e384
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project provides source code of example applications for people to get started using AWS Serverless
+    Application Repository.
+  why_used: This project provides source code of example applications for people to get started using AWS Serverless
+    Application Repository.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - alexa-sdk
+    - algorithmia
+    - jest
+    - lodash
+    - merge
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: javascript/alexa-skills-kit-color-expert/index.js,
+    javascript/alexa-smart-home-skill-adapter/index.js, javascript/algorithmia/index.js, javascript/api-gateway-authorizer-nodejs/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/serverless-app-examples/blob/master/README.md
+  path: README.md
+  blob_sha: b2ce6682df51afb99bae86704831dd01a012c9a1
+  retrieved: true
+- type: manifest
+  path: javascript/alexa-skills-kit-color-expert/package.json
+  blob_sha: 6c42250a21b448c8d561e3f8ffdedcac54b694ff
+  retrieved: true
+- type: manifest
+  path: javascript/alexa-smart-home-skill-adapter/package.json
+  blob_sha: a8fb34e6538ce43bfd381fe3d3d747d580e66902
+  retrieved: true
+- type: manifest
+  path: javascript/algorithmia/package.json
+  blob_sha: 02d6a7da6c6b1f86ebdb77d5a717c76eccf6f16a
+  retrieved: true
+- type: manifest
+  path: javascript/api-gateway-authorizer-nodejs/package.json
+  blob_sha: 02d6a7da6c6b1f86ebdb77d5a717c76eccf6f16a
+  retrieved: true
+- type: manifest
+  path: javascript/api-gateway-multiple-origin-cors/package.json
+  blob_sha: eca6cda552b82b411ef015af93abdfb9e054f6ca
+  retrieved: true
+- type: manifest
+  path: javascript/cfn-look-up-ami-ids/package.json
+  blob_sha: 02d6a7da6c6b1f86ebdb77d5a717c76eccf6f16a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 211726
+    Python: 135446
+    Shell: 345
+- type: Git tree
+  status: captured
+  sha: 67857bd18b788c969c5804b1cb6faf79b331e384
+  truncated: false
+- type: source_file
+  path: javascript/alexa-skills-kit-color-expert/index.js
+  blob_sha: fc1847aefe1b35d9b4713af327547dfe01532e20
+  retrieved: true
+- type: source_file
+  path: javascript/alexa-smart-home-skill-adapter/index.js
+  blob_sha: 01d424064263a23eed8aad1198626839de0c55d0
+  retrieved: true
+- type: source_file
+  path: javascript/algorithmia/index.js
+  blob_sha: 9ce2af53a2e0cde195ed7f579661d866840b5b25
+  retrieved: true
+- type: source_file
+  path: javascript/api-gateway-authorizer-nodejs/index.js
+  blob_sha: a78b1faab37a435de23d750c4a27375c66f062c0
+  retrieved: true

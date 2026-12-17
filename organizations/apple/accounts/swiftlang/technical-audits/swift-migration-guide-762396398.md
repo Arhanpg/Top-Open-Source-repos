@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:43:51+00:00
+- Generated: 2026-12-17T01:55:18+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: bin/local.sh, bin/publish.sh, Package.swift, Sources/Library/Library.swift
 - Git tree state: captured
-- Evidence fingerprint: e2c76c98f25f89426a8f4ac13c43263907b103a5aaec85bf70cfc1ab0c69bb19
+- Evidence fingerprint: 33c092178692688024f08d12f54b23602f28eea75bd05e2634a777b2c3f17d5b
 
 ## Unverified / unknown
 

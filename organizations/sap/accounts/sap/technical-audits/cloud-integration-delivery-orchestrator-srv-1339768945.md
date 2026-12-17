@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T02:18:15+00:00
+- Generated: 2026-12-17T01:36:58+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: go.mod, Makefile
 - Sampled source files: main.go, pkg/auth/config.go, pkg/auth/config_test.go, pkg/auth/middleware.go
 - Git tree state: captured
-- Evidence fingerprint: f6a726138553d5861c0d31a56230014938a3819b05663b68d72dbcfe487fb49a
+- Evidence fingerprint: 8a3be6185acea60407a47e29b178826b1b377d207070a627e9cb1bf57db7fde0
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:21:47+00:00
+- Generated: 2026-12-17T01:49:09+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: meetings/2024/LDM-2024-10-14-Enumerable-extension.cs, meetings/2024/LDM-2024-10-14-Enumerable-extensions.cs, proposals/csharp-8.0/ranges.cs
 - Git tree state: captured
-- Evidence fingerprint: 5f002e488579e15167ca783bf74177c8d7f23e44d018d640e32fc557a9dc391a
+- Evidence fingerprint: 6d6ffcb2af292fff8f3c15da9fc830670f3b0b7315cadf74445909604f76d6c3
 
 ## Unverified / unknown
 

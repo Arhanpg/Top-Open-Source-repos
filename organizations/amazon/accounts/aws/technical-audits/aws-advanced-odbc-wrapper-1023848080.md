@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:23:49+00:00
+- Generated: 2026-12-17T01:44:39+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: dri
 - Manifests: CMakeLists.txt, driver/CMakeLists.txt, scripts/requirements.txt, test/compatibility/CMakeLists.txt, test/compatibility/requirements.txt, test/integration/CMakeLists.txt
 - Sampled source files: driver/dialect/dialect.h, driver/dialect/dialect_aurora_mysql.h, driver/dialect/dialect_aurora_postgres.h, driver/driver.cpp
 - Git tree state: captured
-- Evidence fingerprint: b88190453f021463ce79f6aa7171f86b20335cff30bd85ccb6991f1cd91d4ab2
+- Evidence fingerprint: ba4973cb2d6c91cf6a4cf36065373bb1fc23c306ed9aaf662df493ee45f8b5f2
 
 ## Unverified / unknown
 

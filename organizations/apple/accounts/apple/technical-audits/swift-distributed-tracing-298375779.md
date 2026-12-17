@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-11T11:24:08+00:00
+- Generated: 2026-12-17T01:48:46+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No setup information established.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/InMemoryTracing/CMakeLists.txt, Sources/Instrumentation/CMakeLists.txt, Sources/ServiceContextModule/CMakeLists.txt
 - Sampled source files: Benchmarks/Benchmarks/TracingBenchmarks/AtrributeDSLBenchmark.swift, Benchmarks/Package.swift, Package.swift, Samples/Dinner/Package.swift
 - Git tree state: captured
-- Evidence fingerprint: a1e647f35c5bf9ac2103489a2a6b8cfed63833e2cdf3bda8021be9b836e10e32
+- Evidence fingerprint: 775bc1c1ddb3b2b22be0a2f57084705f0f4bfdb3cd0cac0fac63afed8bf80450
 
 ## Unverified / unknown
 

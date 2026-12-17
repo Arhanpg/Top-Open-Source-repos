@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-11T11:17:48+00:00
+- Generated: 2026-12-17T01:35:31+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No setup information established.
 - Manifests: CMakeLists.txt, pom.xml, dockerscripts/Dockerfile, scripts/python/benchmarking/requirements.txt, scripts/python/getmediavalidation/requirements.txt, scripts/python/getmediavalidation/setup.py
 - Sampled source files: scripts/python/getmediavalidation/src/__init__.py, scripts/python/getmediavalidation/src/api/__init__.py, scripts/python/getmediavalidation/src/api/api_calls.py, scripts/python/getmediavalidation/src/api/retry_util.py
 - Git tree state: captured
-- Evidence fingerprint: 0ce7a08f3eb86d38ad746b01b2a5f45896e0dbe3c90c83df8d45af5b296c3fdd
+- Evidence fingerprint: d2b5f037d838eb3b85064dc14168a20a2f16e56902828b0d416b5f073986f99a
 
 ## Unverified / unknown
 

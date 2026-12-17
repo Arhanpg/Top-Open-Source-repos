@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-11T11:36:02+00:00
+- Generated: 2026-12-17T01:38:50+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle, app/build.gradle
 - Sampled source files: app/src/androidTest/java/com/amazonaws/kinesisvideo/demoapp/ExampleInstrumentedTest.java, app/src/main/java/com/amazonaws/kinesisvideo/demoapp/activity/SimpleNavActivity.java, app/src/main/java/com/amazonaws/kinesisvideo/demoapp/activity/StartUpActivity.java, app/src/main/java/com/amazonaws/kinesisvideo/demoapp/activity/WebRtcActivity.java
 - Git tree state: captured
-- Evidence fingerprint: a58f71d3a8e02ec571a1abd892fcb510bed53de6bb85b7f137ce1eb55ea1392e
+- Evidence fingerprint: 766ae503eaf3641973f8c78e9dce75c2ce31090944f2e5adf81cdf7e22b3c0a6
 
 ## Unverified / unknown
 

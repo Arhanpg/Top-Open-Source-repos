@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-11T11:11:55+00:00
+- Generated: 2026-12-17T01:42:22+00:00
 
 ## Project purpose
 
@@ -72,7 +72,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Ben
 - Manifests: Examples/reloading-example/Dockerfile
 - Sampled source files: Benchmarks/Package.swift, Benchmarks/Sources/Benchmarks.swift, Package.swift, Scripts/generate_boilerplate_files_with_gyb.sh
 - Git tree state: captured
-- Evidence fingerprint: b8cccb886ccbf838fe465136e620598684fd96dee7cb2578fccf42d58bec985f
+- Evidence fingerprint: 03f06d2759ea6a3f932c571afcdbcedde9b4c0c414df0008af51c1af2637f517
 
 ## Unverified / unknown
 

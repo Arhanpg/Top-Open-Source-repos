@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:34:10+00:00'
+evidence_fingerprint: 7e8aac97e19f9f39aea853e49aaf7f0c3c5397b3c596b00f85cda800148980ff
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/TscanCode
+  repository_id: 32849372
+  url: https://github.com/Tencent/TscanCode
+  description: A static code analyzer for C++, C#, Lua
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-25T08:33:11Z'
+  stars: 2115
+  readme_url: https://github.com/Tencent/TscanCode/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a71757169a5ba541eef270910e743ad0b468bcdd
+  manifest_paths:
+  - trunk/Makefile
+  source_files_inspected:
+  - trunk/cli/main.cpp
+  - trunk/lib/astutils.cpp
+  - trunk/lib/astutils.h
+  - trunk/lib/check.cpp
+  repository_tree:
+    status: captured
+    sha: 4bc95504681dab9a8cce040f29756acc8c1dcb8c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Tencent is pleased to support the open source community by making TscanCode available.
+  why_used: A static code analyzer for C++, C#, Lua
+  core_features:
+  - name: lua crash fix and more useful checkers
+    description: lua crash fix and more useful checkers
+    evidence:
+    - README.md#Highlights in v2.15.02 (2022-04-28)
+  - name: lua5.4 support
+    description: lua5.4 support
+    evidence:
+    - README.md#Highlights in v2.15.01 (2022-01-19)
+  - name: a lot of bugfixes and new features
+    description: a lot of bugfixes and new features
+    evidence:
+    - README.md#Highlights in v2.15.01 (2022-01-19)
+  - name: Rule Package was released on GUI, easier for rule customization;
+    description: Rule Package was released on GUI, easier for rule customization;
+    evidence:
+    - README.md#Highlights in v2.14.24 (2018-02-24)
+  - name: GUI supports marking false-positive errors now.
+    description: GUI supports marking false-positive errors now.
+    evidence:
+    - README.md#Highlights in v2.14.24 (2018-02-24)
+  technology_stack:
+    languages:
+    - C++
+    - Makefile
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: trunk/cli/main.cpp,
+    trunk/lib/astutils.cpp, trunk/lib/astutils.h, trunk/lib/check.cpp'
+  setup_and_usage:
+  - 'Usage at a glance: This simple example contains a potential null pointer defect. Checking if p is null indicates
+    that p might be null, so dereferencing p *p is not safe outside the if-scope.'
+  - 'Usage at a glance: printf("p is null!");'
+  - 'Usage at a glance: printf("p is %d", *p);'
+  - 'Usage at a glance: ./tscancode --xml func.cpp 2>result.xml'
+  - 'Usage at a glance: Error list, result.xml:'
+  - 'Usage at a glance: <error file="func.cpp" line="7" id="nullpointer" subid="dereferenceAfterCheck" severity="error"'
+  - 'Usage at a glance: msg="Comparing [p] to null at line 3 implies [p] might be null. Dereferencing null pointer
+    [p]." />'
+  - 'Usage at a glance: There are more examples:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/TscanCode/blob/master/README.md
+  path: README.md
+  blob_sha: a71757169a5ba541eef270910e743ad0b468bcdd
+  retrieved: true
+- type: manifest
+  path: trunk/Makefile
+  blob_sha: 3d0b3cd08cb72400800c53149904549e193d876d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 3340511
+    Makefile: 28060
+    C: 2002
+- type: Git tree
+  status: captured
+  sha: 4bc95504681dab9a8cce040f29756acc8c1dcb8c
+  truncated: false
+- type: source_file
+  path: trunk/cli/main.cpp
+  blob_sha: 4633b7821fe7068c82163f6ebaf1d0e083558335
+  retrieved: true
+- type: source_file
+  path: trunk/lib/astutils.cpp
+  blob_sha: 38aa4ba1dc17600be819976816e486d6fb75fc4b
+  retrieved: true
+- type: source_file
+  path: trunk/lib/astutils.h
+  blob_sha: fc0e784f92c4932c87b30be8a0cecfea985956cd
+  retrieved: true
+- type: source_file
+  path: trunk/lib/check.cpp
+  blob_sha: ea67523121276f93633aab00901b32a3e662efc1
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:22:35+00:00
+- Generated: 2026-12-17T01:49:19+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C#, Python, TypeScript, JavaScript, Batchfile, Makefile
+- Languages: Python, TypeScript, C#, JavaScript, Batchfile, Makefile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @azure/core-auth, @microsoft/agents-m365copilot-core, @microsoft/eslint-config-msgraph, @microsoft/kiota-authentication-azure, @microsoft/kiota-bundle, @tony.ganchev/eslint-plugin-header, @types/node, @types/sinon, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vitest/browser, @vitest/coverage-istanbul, @vitest/coverage-v8, @vitest/ui, azure-identity, esbuild, eslint, eslint-config-prettier, eslint-plugin-jsdoc, eslint-plugin-prefer-arrow, eslint-plugin-prettier, eslint-plugin-simple-import-sort, fs-extra, httpx, husky, lerna, microsoft-agents-m365copilot-core, microsoft-kiota-abstractions, microsoft-kiota-authentication-azure, microsoft-kiota-bundle, microsoft-kiota-http, prettier, rimraf, shx, sinon, tsc-alias, tslib, typescript, vitest, webdriverio
 - Build/package tools: npm-compatible manifest, Python project manifest
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: typescript/package.json, python/packages/microsoft_agents_m365copilot/pyproject.toml, python/packages/microsoft_agents_m365copilot_beta/pyproject.toml, python/packages/microsoft_agents_m365copilot_core/pyproject.toml, typescript/packages/agents-m365copilot-beta/package.json, typescript/packages/agents-m365copilot-core/package.json
 - Sampled source files: typescript/packages/agents-m365copilot-core/src/adapter/index.ts, typescript/packages/agents-m365copilot-core/src/authentication/index.ts, typescript/packages/agents-m365copilot-core/src/http/index.ts, typescript/packages/agents-m365copilot-core/src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: eb76f1277530589ec1841c415dc7cdb40694d7819b3cd2f31cb7b7ce9f550f25
+- Evidence fingerprint: 32e0e131c6ec6d556e8e9bc61fcf713800e5c68ade7b53db165b290e5e07b563
 
 ## Unverified / unknown
 

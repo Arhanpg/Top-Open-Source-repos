@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:47:25+00:00'
+evidence_fingerprint: e5dde9a11e530e5f87cf367cb3d63591c2f8450c86a8f4c8576c594e353c5029
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-sharded-counters-python
+  repository_id: 7598873
+  url: https://github.com/GoogleCloudPlatform/appengine-sharded-counters-python
+  description: Google App Engine Sharded Counters Sample Application in Python
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2015-08-10T23:20:35Z'
+  stars: 29
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-sharded-counters-python/blob/master/README.md
+  readme_path: README.md
+  readme_sha: cbad10eb3c56c0c3038a4362135d8500d903dfdd
+  manifest_paths: []
+  source_files_inspected:
+  - main.py
+  - general_counter.py
+  - simple_counter.py
+  repository_tree:
+    status: captured
+    sha: 7cb2fabed4cb80660c1a0b332de58dbbbad2aa2b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A simple application that demonstrates two approaches to sharding counters.
+  why_used: Google App Engine Sharded Counters Sample Application in Python
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, general_counter.py,
+    simple_counter.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-sharded-counters-python/blob/master/README.md
+  path: README.md
+  blob_sha: cbad10eb3c56c0c3038a4362135d8500d903dfdd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 7732
+- type: Git tree
+  status: captured
+  sha: 7cb2fabed4cb80660c1a0b332de58dbbbad2aa2b
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 6b7cfdcc35097442b07f132b3085d624190a398e
+  retrieved: true
+- type: source_file
+  path: general_counter.py
+  blob_sha: 80d9fcfc775567dcbf7d78bc15b020d31fe477c2
+  retrieved: true
+- type: source_file
+  path: simple_counter.py
+  blob_sha: 8127701c9e66f25608fc40a46e5253305188775e
+  retrieved: true

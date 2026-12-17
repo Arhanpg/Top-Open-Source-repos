@@ -1,6 +1,6 @@
 # Technical audits — apple
 
-Updated: 2026-12-16T22:09:40+00:00
+Updated: 2026-12-17T01:57:33+00:00
 
 ## Status counts
 

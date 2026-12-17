@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:57:10+00:00'
+evidence_fingerprint: eb1cc57a78751deb70ec104ba5bf258a962287ef9bef0f6558993748ab74f780
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/service-discovery-ecs-consul
+  repository_id: 36374575
+  url: https://github.com/amazon-archives/service-discovery-ecs-consul
+  description: This repository provides the assets referred to in the blog post "Service Discovery via Consul with
+    Amazon ECS"
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-06-25T17:22:09Z'
+  stars: 107
+  readme_url: https://github.com/amazon-archives/service-discovery-ecs-consul/blob/master/README.md
+  readme_path: README.md
+  readme_sha: df0f4e79893271bb864f0bf5f81816116cb04783
+  manifest_paths:
+  - portal/Dockerfile
+  - portal/Gemfile
+  - stock-price/Dockerfile
+  - stock-price/Gemfile
+  - weather/Dockerfile
+  - weather/Gemfile
+  source_files_inspected:
+  - portal/portal.rb
+  - stock-price/stocks.rb
+  - weather/weather.rb
+  repository_tree:
+    status: captured
+    sha: cda9d899b67aee2d68238fc38a949b6d677d2f8f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides the assets referred to in the blog post [Service Discovery via Consul with Amazon
+    ECS] (https://aws.amazon.com/blogs/compute/service-discovery-via-consul-with-amazon-ecs/). Service discovery
+    tools manage how processes and services in a cluster can find and talk to one another. The post demonstrates
+    how a tool called Consul can augment the capabilities of Amazon ECS by providing service discovery for an ECS
+    cluster.
+  why_used: This repository provides the assets referred to in the blog post "Service Discovery via Consul with
+    Amazon ECS"
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Ruby
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: portal/portal.rb,
+    stock-price/stocks.rb, weather/weather.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/service-discovery-ecs-consul/blob/master/README.md
+  path: README.md
+  blob_sha: df0f4e79893271bb864f0bf5f81816116cb04783
+  retrieved: true
+- type: manifest
+  path: portal/Dockerfile
+  blob_sha: 7c6fb1e67497a384facaef16c1560cc122baeb26
+  retrieved: true
+- type: manifest
+  path: portal/Gemfile
+  blob_sha: c6fbb05053463e1e20e923b9bfbb454bf4353e5a
+  retrieved: true
+- type: manifest
+  path: stock-price/Dockerfile
+  blob_sha: 65e98de29a411b22ea522e148dd4d546600b5d41
+  retrieved: true
+- type: manifest
+  path: stock-price/Gemfile
+  blob_sha: c6fbb05053463e1e20e923b9bfbb454bf4353e5a
+  retrieved: true
+- type: manifest
+  path: weather/Dockerfile
+  blob_sha: 323704a1b0f70122e5e002b101bfb832e115d6fa
+  retrieved: true
+- type: manifest
+  path: weather/Gemfile
+  blob_sha: c6fbb05053463e1e20e923b9bfbb454bf4353e5a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 5921
+    Ruby: 5718
+    Dockerfile: 248
+- type: Git tree
+  status: captured
+  sha: cda9d899b67aee2d68238fc38a949b6d677d2f8f
+  truncated: false
+- type: source_file
+  path: portal/portal.rb
+  blob_sha: 72b5eed708d4751c3f449c55cf0796047d100fd7
+  retrieved: true
+- type: source_file
+  path: stock-price/stocks.rb
+  blob_sha: 12a388d963e902e0a973e9d3c020778eadd00fc8
+  retrieved: true
+- type: source_file
+  path: weather/weather.rb
+  blob_sha: 292a3400b58b9be56937cb6d5afb114fa7e67771
+  retrieved: true

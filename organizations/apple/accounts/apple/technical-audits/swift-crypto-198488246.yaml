@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-11T11:18:04+00:00'
-evidence_fingerprint: d6864dfab2e5d807d65532696e34ef01ca8b7ff5cb6f0fcffb2cfcc736bc6d50
+generated_at: '2026-12-17T01:45:34+00:00'
+evidence_fingerprint: e6941ed91bb3e014c96b35552005e6720dda75c1feca304db15ee8d926b590f7
 repository_metadata:
   company: Apple
   account: apple
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-24T10:07:07Z'
-  stars: 1747
+  pushed_at: '2026-12-11T17:33:45Z'
+  stars: 1751
   readme_url: https://github.com/apple/swift-crypto/blob/main/README.md
   readme_path: README.md
   readme_sha: ea015a0c6b8756c4d478d031bdcd50891dad1662
@@ -34,7 +34,7 @@ repository_metadata:
   - scripts/build-asm.py
   repository_tree:
     status: captured
-    sha: 4c74369808ba2446907a7abc35816806ea168b9c
+    sha: ecc27362c096e64becf2a4325670332aadab0360
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -112,7 +112,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Sources/CCryptoBoringSSL/CMakeLists.txt
-  blob_sha: 7e58e0d8670b7783b5352221cff603078fdbd1cf
+  blob_sha: a17d6d90d00aa12dcc985e22c4660a09fbc411aa
   retrieved: true
 - type: manifest
   path: Sources/Crypto/CMakeLists.txt
@@ -124,17 +124,17 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Assembly: 5055595
-    C++: 3573938
-    C: 3511690
-    Swift: 2021865
-    NASL: 182259
-    Python: 45272
-    Shell: 26223
+    Assembly: 5389826
+    C++: 3881681
+    C: 3854894
+    Swift: 2014550
+    NASL: 313221
+    Python: 67340
+    Shell: 19923
     CMake: 19276
 - type: Git tree
   status: captured
-  sha: 4c74369808ba2446907a7abc35816806ea168b9c
+  sha: ecc27362c096e64becf2a4325670332aadab0360
   truncated: false
 - type: source_file
   path: Benchmarks/Benchmarks/Benchmarks.swift
@@ -146,7 +146,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: Package.swift
-  blob_sha: 47e0b95fd276fd53d54ef9312a0b9e24accce4f6
+  blob_sha: ac6aae41ea6b77d06a2eb6d9648733bd629b5f52
   retrieved: true
 - type: source_file
   path: scripts/build-asm.py

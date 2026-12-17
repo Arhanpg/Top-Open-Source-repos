@@ -1,0 +1,228 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:53:59+00:00'
+evidence_fingerprint: 5bd62485b60e91723af0804a0d9505143c7435da188d7531db1b657f90408379
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/serverless-retail-workshop
+  repository_id: 157912475
+  url: https://github.com/amazon-archives/serverless-retail-workshop
+  description: A sample shop frontend, backend and mini-site for showing how you can quickly deal with back pressure
+    against legacy backend services
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-03-31T22:11:25Z'
+  stars: 21
+  readme_url: https://github.com/amazon-archives/serverless-retail-workshop/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e1f46a850b47a63d9c78aac681cf186471f20f31
+  manifest_paths:
+  - backend/build.gradle
+  - docs/Makefile
+  - docs/requirements.txt
+  - frontend/requirements.txt
+  - frontend_minisite/package.json
+  - infrastructure/pom.xml
+  source_files_inspected:
+  - backend/src/main/java/fishing/lee/backend/Application.java
+  - frontend_minisite/assets/js/app.js
+  - lambda_at_edge/index.js
+  - backend/src/main/java/fishing/lee/backend/ArgonConfig.java
+  repository_tree:
+    status: captured
+    sha: 33490fd4ce632a14e6942246bb50bed27c91ba52
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A sample shop frontend, backend and mini-site for showing how you can quickly deal with back pressure
+    against legacy backend services
+  why_used: A sample shop frontend, backend and mini-site for showing how you can quickly deal with back pressure
+    against legacy backend services
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    - HTML
+    - Shell
+    - JavaScript
+    - Makefile
+    - Batchfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@fortawesome/fontawesome-svg-core'
+    - '@fortawesome/free-brands-svg-icons'
+    - '@fortawesome/free-regular-svg-icons'
+    - '@fortawesome/free-solid-svg-icons'
+    - '@fortawesome/vue-fontawesome'
+    - Babel
+    - Jinja2
+    - MarkupSafe
+    - Pygments
+    - Sphinx
+    - alabaster
+    - apigateway
+    - autoprefixer
+    - autoscaling
+    - axios
+    - babel-eslint
+    - babel-loader
+    - bootstrap
+    - bootstrap-vue
+    - cdk
+    - certifi
+    - chardet
+    - cloud9
+    - cloudformation
+    - cloudfront
+    - cloudwatch
+    - commons-text
+    - cross-env
+    - css-loader
+    - cssnano
+    - doc8
+    - docutils
+    - dotenv
+    - ec2
+    - ecr
+    - ecs
+    - elasticbeanstalk
+    - eslint
+    - eslint-config-prettier
+    - eslint-loader
+    - eslint-plugin-prettier
+    - eslint-plugin-vue
+    - file-loader
+    - friendly-errors-webpack-plugin
+    - guava
+    - handlebars
+    - handlebars-loader
+    - html-loader
+    - html-webpack-plugin
+    - idna
+    - imagesize
+    - infrastructure
+    - jquery
+    - lambda
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - mini-css-extract-plugin
+    - node-sass
+    - packaging
+    - pbr
+    - popper.js
+    - postcss-loader
+    - prettier
+    - pyparsing
+    - pytz
+    - rds
+    - requests
+    - restructuredtext-lint
+    - rimraf
+    - s3
+    - sass-loader
+    - six
+    - slick-carousel
+    - snowballstemmer
+    - sns
+    - sphinx-rtd-theme
+    - sphinx-tabs
+    - sphinxcontrib-websupport
+    - sqs
+    - stevedore
+    - style-loader
+    - sweetalert2
+    - url-loader
+    - urllib3
+    - vue
+    - vue-loader
+    - vue-template-compiler
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    - webpack-manifest-plugin
+    - webpack-notifier
+    build_and_package_tools:
+    - Gradle build file
+    - npm-compatible manifest
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backend/src/main/java/fishing/lee/backend/Application.java,
+    frontend_minisite/assets/js/app.js, lambda_at_edge/index.js, backend/src/main/java/fishing/lee/backend/ArgonConfig.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/serverless-retail-workshop/blob/master/README.md
+  path: README.md
+  blob_sha: e1f46a850b47a63d9c78aac681cf186471f20f31
+  retrieved: true
+- type: manifest
+  path: backend/build.gradle
+  blob_sha: b091798b37175859f5a62f31cec9c5684de68bea
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 298ea9e213e8c4c11f0431077510d4e325733c65
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 3b31ed32b52edaf704aee2b5c678113c8e4a11d8
+  retrieved: true
+- type: manifest
+  path: frontend/requirements.txt
+  blob_sha: a56be4b8931eb93bf0b1521c0f672c3394d6cf07
+  retrieved: true
+- type: manifest
+  path: frontend_minisite/package.json
+  blob_sha: d65138ae2e2143b8093d806201062d53abc6e5e1
+  retrieved: true
+- type: manifest
+  path: infrastructure/pom.xml
+  blob_sha: 52ab658c0b4899e4ddaa7f0f79582605db8fa5d1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 104042
+    Python: 75342
+    HTML: 30770
+    Shell: 20039
+    JavaScript: 7914
+    Makefile: 5584
+    Batchfile: 5106
+    CSS: 3002
+- type: Git tree
+  status: captured
+  sha: 33490fd4ce632a14e6942246bb50bed27c91ba52
+  truncated: false
+- type: source_file
+  path: backend/src/main/java/fishing/lee/backend/Application.java
+  blob_sha: 689db96262be38c7a3808c89b6aae646f4dff907
+  retrieved: true
+- type: source_file
+  path: frontend_minisite/assets/js/app.js
+  blob_sha: 6693788215970e09942aa4aa71680e181d2c1172
+  retrieved: true
+- type: source_file
+  path: lambda_at_edge/index.js
+  blob_sha: 3e1a52fff0075e1122461f497228d0b73cc8655a
+  retrieved: true
+- type: source_file
+  path: backend/src/main/java/fishing/lee/backend/ArgonConfig.java
+  blob_sha: 75dd201acb1bdb30bb2b640f87ad9635bb4e8f9b
+  retrieved: true

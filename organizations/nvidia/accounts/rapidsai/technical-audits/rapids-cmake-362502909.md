@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:51:36+00:00
+- Generated: 2026-12-17T01:39:58+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, pyproject.toml, docs/Makefile, testing/CMakeLists.txt, examples/conda-support/CMakeLists.txt, examples/cuda-features/CMakeLists.txt
 - Sampled source files: testing/cmake/write_git_revision-custom-prefix/main.cpp, testing/cmake/write_git_revision-dirty/main.cpp, testing/cmake/write_git_revision-embed/main.cpp, testing/cmake/write_git_revision-no-git/main.cpp
 - Git tree state: captured
-- Evidence fingerprint: 0c39d171d4ecb4d92860445785ae2dabff7413dd11fbb87e83fbe741b94e5fad
+- Evidence fingerprint: df223e67fe070d1b3be4fbff7ff028e84a6918a5d62961bbced6a9f7f4628cd0
 
 ## Unverified / unknown
 

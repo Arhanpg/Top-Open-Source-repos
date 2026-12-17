@@ -1,0 +1,157 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:53:18+00:00'
+evidence_fingerprint: 3fb7c8410de586e43079d7a1788ba58b2f4c35f853c7ed94f46214e78e16e400
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/hana-ml-samples
+  repository_id: 192615699
+  url: https://github.com/SAP-samples/hana-ml-samples
+  description: This project provides code examples for SAP HANA Predictive and Machine Learning scenarios and is
+    educational content. It covers simple Predictive Analysis Library SQL examples as well as complete SAP HANA
+    design-time  “ML scenario”-application content or HANA-ML Python Notebook examples.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-25T14:30:16Z'
+  stars: 116
+  readme_url: https://github.com/SAP-samples/hana-ml-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3684ff54192d348ce02f86604d4fdf4b292936c7
+  manifest_paths:
+  - Python-API/requirements.txt
+  - BTP-App/FuelPriceForecast/package.json
+  - BTP-App/CAP-App/db/package.json
+  - BTP-App/FuelPriceForecast/db/package.json
+  - Python-API/extension/artifact/setup.py
+  - Python-API/extension/deployment/setup.py
+  source_files_inspected:
+  - BTP-App/CAP-App/srv/server.js
+  - BTP-App/CAP-App/app/fiori/webapp/Component.js
+  - BTP-App/CAP-App/app/fiori/webapp/controller/App.controller.js
+  - BTP-App/CAP-App/app/fiori/webapp/controller/PoS_Detail.controller.js
+  repository_tree:
+    status: captured
+    sha: f710d3ea95307d8ee6b413ea63c7db4c0873913a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project provides code examples for SAP HANA Predictive and Machine Learning scenarios and is educational
+    content. It covers simple Predictive Analysis Library SQL examples as well as complete SAP HANA design-time
+    “ML scenario”-application content or HANA-ML Python Notebook examples.
+  why_used: This project provides code examples for SAP HANA Predictive and Machine Learning scenarios and is educational
+    content. It covers simple Predictive Analysis Library SQL examples as well as complete SAP HANA design-time  “ML
+    scenario”-application content or HANA-ML Python Notebook examples.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - HTML
+    - Python
+    - ABAP
+    - JavaScript
+    - R
+    - CAP CDS
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sap/cds'
+    - '@sap/hdi-deploy'
+    - beautifulsoup4
+    - cryptography
+    - express
+    - graphviz
+    - hdb
+    - ipython
+    - ipywidgets
+    - jinja2
+    - plotly
+    - pydotplus
+    - requests
+    - sap-hdb-promisfied
+    - sqlite3
+    - urllib3
+    - wordcloud
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: BTP-App/CAP-App/srv/server.js,
+    BTP-App/CAP-App/app/fiori/webapp/Component.js, BTP-App/CAP-App/app/fiori/webapp/controller/App.controller.js,
+    BTP-App/CAP-App/app/fiori/webapp/controller/PoS_Detail.controller.js'
+  setup_and_usage:
+  - 'Download and Installation: The sample files can be downloaded and used within the respective user / developer
+    environment, e.g. SQL files may be opened and used within the SQL console of SAP HANA Studio or SAP HANA Database
+    Explorer. The sample files don''t require a install step for themselves, they are simply downloaded and then
+    opened in the respective editor.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/hana-ml-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 3684ff54192d348ce02f86604d4fdf4b292936c7
+  retrieved: true
+- type: manifest
+  path: Python-API/requirements.txt
+  blob_sha: 1fcc63622b87b46959c53621838a9f41253af1ba
+  retrieved: true
+- type: manifest
+  path: BTP-App/FuelPriceForecast/package.json
+  blob_sha: 0a06e6108bcbb7c786f53d54a1f9ae12f0e17492
+  retrieved: true
+- type: manifest
+  path: BTP-App/CAP-App/db/package.json
+  blob_sha: 9e9a2c697a62844d7d831bcba82420cee64f99c1
+  retrieved: true
+- type: manifest
+  path: BTP-App/FuelPriceForecast/db/package.json
+  blob_sha: f37fa808eee2b3f3e40db0a48c857b5eae044724
+  retrieved: true
+- type: manifest
+  path: Python-API/extension/artifact/setup.py
+  blob_sha: b119635c0bc2867a009e908f12dd05fb2c0a3b98
+  retrieved: true
+- type: manifest
+  path: Python-API/extension/deployment/setup.py
+  blob_sha: 7b850cf01c077f23e94f65b8fabbf852e388c2a5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 636438458
+    HTML: 5922856
+    Python: 386249
+    ABAP: 23913
+    JavaScript: 23467
+    R: 9858
+    CAP CDS: 5947
+    CSS: 35
+- type: Git tree
+  status: captured
+  sha: f710d3ea95307d8ee6b413ea63c7db4c0873913a
+  truncated: false
+- type: source_file
+  path: BTP-App/CAP-App/srv/server.js
+  blob_sha: 7b122af0d6f38e79672ea3130ffe5de7cc4fd0c3
+  retrieved: true
+- type: source_file
+  path: BTP-App/CAP-App/app/fiori/webapp/Component.js
+  blob_sha: 681773e805ee0cdd588a5e064771d49409385937
+  retrieved: true
+- type: source_file
+  path: BTP-App/CAP-App/app/fiori/webapp/controller/App.controller.js
+  blob_sha: 86a62160aeb73eae3b58a28515ff4ea9cd12164c
+  retrieved: true
+- type: source_file
+  path: BTP-App/CAP-App/app/fiori/webapp/controller/PoS_Detail.controller.js
+  blob_sha: c4cdb5ef73807edf74589d15c62462db5e0058a1
+  retrieved: true

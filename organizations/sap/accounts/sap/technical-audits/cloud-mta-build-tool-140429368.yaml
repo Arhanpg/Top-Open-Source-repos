@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-05T15:04:10+00:00'
-evidence_fingerprint: 3feb5aad6cd898d137d752a56f3761444ef64435ed22e0fc47bb3305364c0c8f
+generated_at: '2026-12-17T01:43:34+00:00'
+evidence_fingerprint: 0b82c71a4a1a1d41917cd7df6a695fb6f31138216db6c93fcf422dcd61521517
 repository_metadata:
   company: SAP
   account: SAP
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-15T17:15:18Z'
+  pushed_at: '2026-12-13T14:04:17Z'
   stars: 157
   readme_url: https://github.com/SAP/cloud-mta-build-tool/blob/master/README.md
   readme_path: README.md
@@ -23,9 +23,9 @@ repository_metadata:
   - go.mod
   - Makefile
   - package.json
-  - cmd/testdata/mta/package.json
-  - integration/testdata/maven/pom.xml
-  - integration/testdata/node/package.json
+  - npm-packages/mbt-darwin-arm64/package.json
+  - npm-packages/mbt-darwin-x64/package.json
+  - npm-packages/mbt-linux-arm64/package.json
   source_files_inspected:
   - cmd/testdata/mta-sbom/golang/main.go
   - cmd/testdata/mta-sbom/nodejs/node-js/server.js
@@ -33,7 +33,7 @@ repository_metadata:
   - index.js
   repository_tree:
     status: captured
-    sha: 14be2343a38818dc89771097878237111eb20c5b
+    sha: d8a1dd9afaaa46ec6cff45d030c760951166ab0d
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -44,14 +44,17 @@ analysis:
   technology_stack:
     languages:
     - Go
-    - JavaScript
-    - Makefile
     - Shell
+    - Makefile
+    - JavaScript
     - Go Template
     frameworks_and_libraries: []
     dependencies:
-    - '@sap/grunt-sapui5-bestpractice-build'
-    - axios
+    - '@mbt-binaries/darwin-arm64'
+    - '@mbt-binaries/darwin-x64'
+    - '@mbt-binaries/linux-arm64'
+    - '@mbt-binaries/linux-x64'
+    - '@mbt-binaries/win32-x64'
     - github.com/CycloneDX/cyclonedx-go
     - github.com/SAP/cloud-mta
     - github.com/deckarep/golang-set
@@ -91,14 +94,9 @@ analysis:
     - gopkg.in/tomb.v1
     - gopkg.in/yaml.v2
     - gopkg.in/yaml.v3
-    - mongodb
-    - my-app
-    - tar
-    - unzip-stream
     build_and_package_tools:
     - Go module manifest
     - npm-compatible manifest
-    - Maven project manifest
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -127,30 +125,30 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 4db97c5af8512b7d1900afc3b13e9818d2011d4a
+  blob_sha: ea51d3c7b17addee9db3315a825815e702c42f3e
   retrieved: true
 - type: manifest
-  path: cmd/testdata/mta/package.json
-  blob_sha: 83ac52ad00a80cd257b7cf54acf2d90886dd8eac
+  path: npm-packages/mbt-darwin-arm64/package.json
+  blob_sha: 8379cf63b439ac53ec3ae9277422fea465aa9e26
   retrieved: true
 - type: manifest
-  path: integration/testdata/maven/pom.xml
-  blob_sha: b0309e9488d3722b5de3de25554c18312ce2b5da
+  path: npm-packages/mbt-darwin-x64/package.json
+  blob_sha: f8779c908e2dcd239c4e53eaed88f0541ecc83be
   retrieved: true
 - type: manifest
-  path: integration/testdata/node/package.json
-  blob_sha: 5ab3754d73761a69d6f62dee9b8404ba080fd9c2
+  path: npm-packages/mbt-linux-arm64/package.json
+  blob_sha: 26226f5b5ab038d32fae0e3ac300ec136b4f1319
   retrieved: true
 - type: GitHub Languages API
   values:
     Go: 602061
-    JavaScript: 5701
+    Shell: 5772
     Makefile: 4039
-    Shell: 3424
+    JavaScript: 1031
     Go Template: 85
 - type: Git tree
   status: captured
-  sha: 14be2343a38818dc89771097878237111eb20c5b
+  sha: d8a1dd9afaaa46ec6cff45d030c760951166ab0d
   truncated: false
 - type: source_file
   path: cmd/testdata/mta-sbom/golang/main.go

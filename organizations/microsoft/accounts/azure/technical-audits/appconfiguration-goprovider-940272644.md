@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:21:18+00:00
+- Generated: 2026-12-17T01:39:22+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: azureappconfiguration/go.mod
 - Sampled source files: example/console_app/console_example/main.go, example/console_app/console_example_refresh/main.go, example/gin_web_app/gin-example-refresh/main.go, example/gin_web_app/gin-example/main.go
 - Git tree state: captured
-- Evidence fingerprint: 136357bf150dfdcac3554997c6664337c494917ed60a3e473cbeaa10d6bc6e16
+- Evidence fingerprint: 60f40537d1f20ac33f96b6de129b37154fda5de0468c9a17dc2d248210c093c4
 
 ## Unverified / unknown
 

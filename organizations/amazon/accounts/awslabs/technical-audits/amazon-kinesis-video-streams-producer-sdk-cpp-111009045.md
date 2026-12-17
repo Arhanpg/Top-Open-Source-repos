@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-11T11:14:43+00:00
+- Generated: 2026-12-17T01:32:02+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: tst
 - Manifests: CMakeLists.txt, src/CMakeLists.txt, tst/CMakeLists.txt
 - Sampled source files: tst/main.cpp, src/Auth.cpp, src/Auth.h, src/CachingEndpointOnlyCallbackProvider.cpp
 - Git tree state: captured
-- Evidence fingerprint: ff28cd514e227aebb90495f78853f72324d90cb0100f06e176a3f09869964bc7
+- Evidence fingerprint: abb7e8d3efef186b5a31300d716f2024adb8009807b795c02888dcb975ed4978
 
 ## Unverified / unknown
 

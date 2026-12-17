@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:41:18+00:00'
+evidence_fingerprint: c2184105cf850df3c3cf7da43fa272e40db7d9f216b7e1db9a1653e4d715c609
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/continual_orchestration_bench
+  repository_id: 1489084914
+  url: https://github.com/amazon-science/continual_orchestration_bench
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T00:18:34Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/continual_orchestration_bench/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 88938250a7e601b144778f7f1acaf551f885339b
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/continual_orchestration_bench/__main__.py
+  - src/continual_orchestration_bench/cli.py
+  - src/continual_orchestration_bench/__init__.py
+  - src/continual_orchestration_bench/annual_review.py
+  repository_tree:
+    status: captured
+    sha: 033b5456344874016a07780b7b2293e32fa17847
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Code, frozen benchmark data, and reproduction scripts for the paper **Benchmarking Continual Learning
+    in Orchestration Agents**.
+  why_used: Code, frozen benchmark data, and reproduction scripts for the paper **Benchmarking Continual Learning
+    in Orchestration Agents**.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - automation-bench
+    - boto3
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/continual_orchestration_bench/__main__.py,
+    src/continual_orchestration_bench/cli.py, src/continual_orchestration_bench/__init__.py, src/continual_orchestration_bench/annual_review.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/continual_orchestration_bench/blob/main/README.md
+  path: README.md
+  blob_sha: 88938250a7e601b144778f7f1acaf551f885339b
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: b258d72c5c13d53adee103f7314eb96c99ecd798
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1423271
+    Shell: 11825
+- type: Git tree
+  status: captured
+  sha: 033b5456344874016a07780b7b2293e32fa17847
+  truncated: false
+- type: source_file
+  path: src/continual_orchestration_bench/__main__.py
+  blob_sha: 63050da93f02441b6995856dfaa928986eb78f76
+  retrieved: true
+- type: source_file
+  path: src/continual_orchestration_bench/cli.py
+  blob_sha: 642f27d7f1d8eb0c7e26d45347dba98bbf4e9876
+  retrieved: true
+- type: source_file
+  path: src/continual_orchestration_bench/__init__.py
+  blob_sha: ace342dc4bd01aaf28431dbffdaaa2153ea356d5
+  retrieved: true
+- type: source_file
+  path: src/continual_orchestration_bench/annual_review.py
+  blob_sha: c7496ebdfad61e38e9ce59eba7545e3972ae1cb4
+  retrieved: true

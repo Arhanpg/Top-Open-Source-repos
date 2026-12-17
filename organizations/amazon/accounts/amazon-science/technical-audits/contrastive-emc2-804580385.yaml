@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:47:42+00:00'
+evidence_fingerprint: a6163a6ce394ca11d435b714e446f1620d5f907960d75adb6da343e97ad23f2c
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/contrastive_emc2
+  repository_id: 804580385
+  url: https://github.com/amazon-science/contrastive_emc2
+  description: 'Code the ICML 2024 paper: "EMC^2: Efficient MCMC Negative Sampling for Contrastive Learning with
+    Global Convergence"'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-22T21:47:19Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/contrastive_emc2/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 691372c3de4903b160ce8ab9c8c49e1aa6342b23
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - arguments.py
+  - cache.py
+  - communication.py
+  - data.py
+  repository_tree:
+    status: captured
+    sha: fa2854f8210ea2703b796f5098f241dcbd5ed6ab
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Authors: Chung-Yiu Yau, Hoi-To Wai, Parameswaran Raman, Soumajyoti Sarkar, Mingyi Hong**'
+  why_used: 'Code the ICML 2024 paper: "EMC^2: Efficient MCMC Negative Sampling for Contrastive Learning with Global
+    Convergence"'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: arguments.py, cache.py,
+    communication.py, data.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/contrastive_emc2/blob/main/README.md
+  path: README.md
+  blob_sha: 691372c3de4903b160ce8ab9c8c49e1aa6342b23
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 3d78ae726a3a1670267d9a3b9f055ff709b9be81
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 214030
+    Shell: 613
+- type: Git tree
+  status: captured
+  sha: fa2854f8210ea2703b796f5098f241dcbd5ed6ab
+  truncated: false
+- type: source_file
+  path: arguments.py
+  blob_sha: ff8f69891d9acc8d2d2957e5a7a0167b26a3fd45
+  retrieved: true
+- type: source_file
+  path: cache.py
+  blob_sha: 7ea8ed1655c25b281dbfec927f2d77ecc6e9866e
+  retrieved: true
+- type: source_file
+  path: communication.py
+  blob_sha: 4b7d3c898962205e590ad18b89e833c522abe880
+  retrieved: true
+- type: source_file
+  path: data.py
+  blob_sha: 11c7b425a65abb4fd5f4c6133818e3989b26162c
+  retrieved: true

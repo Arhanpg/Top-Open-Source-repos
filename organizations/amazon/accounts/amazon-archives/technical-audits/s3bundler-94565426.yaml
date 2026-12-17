@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:34:34+00:00'
+evidence_fingerprint: be02d31003d914a4160d42b1369a3cd382cb8ad3d0a70ce2726d367b21c56076
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/s3bundler
+  repository_id: 94565426
+  url: https://github.com/amazon-archives/s3bundler
+  description: 'ARCHIVED - see https://aws.amazon.com/about-aws/whats-new/2019/04/Amazon-S3-Introduces-S3-Batch-Operations-for-Object-Management/   Amazon
+    S3 Bundler downloads billions of small S3 objects, bundles them into archives, and uploads them back into S3. '
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-04-05T22:27:34Z'
+  stars: 26
+  readme_url: https://github.com/amazon-archives/s3bundler/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 85ae7ba0762729847c8ebf4e354f9775baf8091d
+  manifest_paths: []
+  source_files_inspected:
+  - cloudformation/s3bundler-spotfleet.cfn.py
+  - cloudformation/s3bundler.cfn.py
+  - s3bundler/s3bundler.py
+  - s3grouper/s3grouper.py
+  repository_tree:
+    status: captured
+    sha: fe72012ad4211d6d988666a67650fec7aa4a9102
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon S3 Bundler downloads billions of small S3 objects, bundles them into archives, and uploads them
+    back into S3.
+  why_used: ARCHIVED - see https://aws.amazon.com/about-aws/whats-new/2019/04/Amazon-S3-Introduces-S3-Batch-Operations-for-Object-Management/   Amazon
+    S3 Bundler downloads billions of small S3 objects, bundles them into archives, and uploads them back into S3.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cloudformation/s3bundler-spotfleet.cfn.py,
+    cloudformation/s3bundler.cfn.py, s3bundler/s3bundler.py, s3grouper/s3grouper.py'
+  setup_and_usage:
+  - 'Getting Started: * awscli (running commands)'
+  - 'Getting Started: * boto3 (driver submitting jobs)'
+  - 'Getting Started: * docker (building docker images)'
+  - 'Getting Started: 1) Set up two ECR repositories:'
+  - 'Getting Started: aws ecr create-repository --repository-name myproj/s3grouper'
+  - 'Getting Started: aws ecr create-repository --repository-name myproj/s3bundler'
+  - 'Getting Started: 2) Build both docker images using the dockerfile, tag, and push to ECR'
+  - 'Getting Started: docker build -f s3bundler.dockerfile -t ''s3bundler:latest'' .'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/s3bundler/blob/master/README.md
+  path: README.md
+  blob_sha: 85ae7ba0762729847c8ebf4e354f9775baf8091d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 55903
+- type: Git tree
+  status: captured
+  sha: fe72012ad4211d6d988666a67650fec7aa4a9102
+  truncated: false
+- type: source_file
+  path: cloudformation/s3bundler-spotfleet.cfn.py
+  blob_sha: 8b89b0a7606eeace683591d1179e72f94d7f98f7
+  retrieved: true
+- type: source_file
+  path: cloudformation/s3bundler.cfn.py
+  blob_sha: f45d64d78c441e9f71dd2178e2b5351b6e68a488
+  retrieved: true
+- type: source_file
+  path: s3bundler/s3bundler.py
+  blob_sha: 36deb3e5c8bc4f6e82a89dbb974ee3ab8ca40113
+  retrieved: true
+- type: source_file
+  path: s3grouper/s3grouper.py
+  blob_sha: 8ed4ed82a7c6af96f4be600f8b9644e3da3c10eb
+  retrieved: true

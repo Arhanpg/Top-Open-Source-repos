@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:50:07+00:00'
+evidence_fingerprint: 754315ce698d93cdb9016f9d12c668175203a9f38388744a4d09fe668f1b0630
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/hana-hdbext-promisfied-example
+  repository_id: 256634841
+  url: https://github.com/SAP-samples/hana-hdbext-promisfied-example
+  description: Example of how to use @sap/hdbext (standard node.js SAP HANA interface) via a promisfied wrapper.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T08:27:12Z'
+  stars: 15
+  readme_url: https://github.com/SAP-samples/hana-hdbext-promisfied-example/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0acff939357c453dd47756e716ad3def4a57a961
+  manifest_paths:
+  - hdb/package.json
+  - hdbext/package.json
+  - hdbhelper-py/pyproject.toml
+  - hdbhelper/go.mod
+  source_files_inspected:
+  - hdb/index.js
+  - hdbext/index.js
+  - .claude/hooks/block-env-edits.js
+  - .claude/hooks/esm-cjs-drift-check.js
+  repository_tree:
+    status: captured
+    sha: e8c356ac6a4b7780a61ba556f72e072ac6e4dbd9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains high-level wrappers for SAP HANA client libraries, simplifying connection management,
+    query execution, and stored procedure invocation in Node.js, Go, and Python:'
+  why_used: Example of how to use @sap/hdbext (standard node.js SAP HANA interface) via a promisfied wrapper.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - Go
+    - Shell
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sap/hdbext'
+    - '@sap/xsenv'
+    - '@types/debug'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/sap__xsenv'
+    - debug
+    - dotenv
+    - hdb
+    - hdbcli
+    - mocha
+    - typescript
+    build_and_package_tools:
+    - Go module manifest
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hdb/index.js, hdbext/index.js,
+    .claude/hooks/block-env-edits.js, .claude/hooks/esm-cjs-drift-check.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/hana-hdbext-promisfied-example/blob/main/README.md
+  path: README.md
+  blob_sha: 0acff939357c453dd47756e716ad3def4a57a961
+  retrieved: true
+- type: manifest
+  path: hdb/package.json
+  blob_sha: 2fcda256e0e601228b1e1ed9a334b6f51de2bf63
+  retrieved: true
+- type: manifest
+  path: hdbext/package.json
+  blob_sha: 16dde0d1617408371e8e278da0d3184c161d1e3c
+  retrieved: true
+- type: manifest
+  path: hdbhelper-py/pyproject.toml
+  blob_sha: 088e3ce4393f371674fdcafcbff4de5088ca5345
+  retrieved: true
+- type: manifest
+  path: hdbhelper/go.mod
+  blob_sha: 969ad09c0bbbb60074d31c42c29aebf7dbb44567
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 68930
+    Python: 23378
+    Go: 21945
+    Shell: 13455
+    TypeScript: 6845
+- type: Git tree
+  status: captured
+  sha: e8c356ac6a4b7780a61ba556f72e072ac6e4dbd9
+  truncated: false
+- type: source_file
+  path: hdb/index.js
+  blob_sha: 9c32899a78c6d71c1edd10d5581de8deb2a0e7d5
+  retrieved: true
+- type: source_file
+  path: hdbext/index.js
+  blob_sha: 9e4289de8fabd26738bffcc69e66422b7b446972
+  retrieved: true
+- type: source_file
+  path: .claude/hooks/block-env-edits.js
+  blob_sha: 33b9dc757c3f95e8d8ddc23e4c363229ec8fb9ed
+  retrieved: true
+- type: source_file
+  path: .claude/hooks/esm-cjs-drift-check.js
+  blob_sha: 1e7b506dd8105a95001da337ff35f736412c7e6a
+  retrieved: true

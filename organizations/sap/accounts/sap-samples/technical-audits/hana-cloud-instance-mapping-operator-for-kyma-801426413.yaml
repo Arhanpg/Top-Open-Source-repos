@@ -1,0 +1,179 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:33:46+00:00'
+evidence_fingerprint: 0f9f9ba91bdcbcba74a35add7c74bf062a0eaba6063b71c069c1c02e6159c562
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/hana-cloud-instance-mapping-operator-for-kyma
+  repository_id: 801426413
+  url: https://github.com/SAP-samples/hana-cloud-instance-mapping-operator-for-kyma
+  description: HANA Cloud Instance Mapping Operator automates the database mapping to a Kyma namespace in a Kubernetes-native
+    way.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-03T08:50:16Z'
+  stars: 2
+  readme_url: https://github.com/SAP-samples/hana-cloud-instance-mapping-operator-for-kyma/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6f8b19f0d2a721b8e460e11176a95b82e6910377
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/main.go
+  - api/v1/groupversion_info.go
+  - api/v1/hanamapping_types.go
+  - api/v1/zz_generated.deepcopy.go
+  repository_tree:
+    status: captured
+    sha: c3b049d22ccd8a9247075166e73786b4ee400ab5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: HANA Cloud Instance Mapping Operator automates the HANA Cloud database mapping to a Kyma namespace.
+  why_used: HANA Cloud Instance Mapping Operator automates the database mapping to a Kyma namespace in a Kubernetes-native
+    way.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/beorn7/perks
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch/v5
+    - github.com/fsnotify/fsnotify
+    - github.com/go-logr/logr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-task/slim-sprig
+    - github.com/gogo/protobuf
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/gofuzz
+    - github.com/google/pprof
+    - github.com/google/uuid
+    - github.com/imdario/mergo
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/mailru/easyjson
+    - github.com/matttproud/golang_protobuf_extensions/v2
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/pkg/errors
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/spf13/pflag
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - golang.org/x/exp
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - gomodules.xyz/jsonpatch/v2
+    - google.golang.org/appengine
+    - google.golang.org/protobuf
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - k8s.io/api
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/component-base
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/json
+    - sigs.k8s.io/structured-merge-diff/v4
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/main.go, api/v1/groupversion_info.go,
+    api/v1/hanamapping_types.go, api/v1/zz_generated.deepcopy.go'
+  setup_and_usage:
+  - 'Usage: First, make sure you have a database (HANA Cloud service instance) in your landscape. One way to provision
+    it is by deploying a ServiceInstance CR like:'
+  - 'Usage: apiVersion: services.cloud.sap.com/v1'
+  - 'Usage: kind: ServiceInstance'
+  - 'Usage: namespace: my-namespace'
+  - 'Usage: name: my-hana-instance'
+  - 'Usage: serviceOfferingName: hana-cloud'
+  - 'Usage: servicePlanName: hana'
+  - 'Usage: generateSystemPassword: true'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/hana-cloud-instance-mapping-operator-for-kyma/blob/main/README.md
+  path: README.md
+  blob_sha: 6f8b19f0d2a721b8e460e11176a95b82e6910377
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: fa0ed5ddc338d32b50b93a54894dc2597db1178c
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: e00226d6ba2028b686be35a643ccd6bcf7f847be
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 5d0ec4a74ec98037457ec0c4c09ad580b9319f0a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 39974
+    Makefile: 6053
+    Dockerfile: 1256
+- type: Git tree
+  status: captured
+  sha: c3b049d22ccd8a9247075166e73786b4ee400ab5
+  truncated: false
+- type: source_file
+  path: cmd/main.go
+  blob_sha: 92942d84ae88d109ab7244ec99740644cc6cc00a
+  retrieved: true
+- type: source_file
+  path: api/v1/groupversion_info.go
+  blob_sha: 0e00737adfbac0481ae50db760e1560460d97894
+  retrieved: true
+- type: source_file
+  path: api/v1/hanamapping_types.go
+  blob_sha: c46614f303f4a043436295ce781ff8ea5c5a6e7a
+  retrieved: true
+- type: source_file
+  path: api/v1/zz_generated.deepcopy.go
+  blob_sha: ae62cce5a8c241a48be272747d543cec5d46406c
+  retrieved: true

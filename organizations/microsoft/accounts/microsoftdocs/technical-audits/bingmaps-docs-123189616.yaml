@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:36:26+00:00'
+evidence_fingerprint: 2cbee1b512f990654ef3e6047a5a74baf389fccf96d5c1223d56d37f8133a0a2
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/bingmaps-docs
+  repository_id: 123189616
+  url: https://github.com/MicrosoftDocs/bingmaps-docs
+  description: Documentation for the Bing Maps developer APIs
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-03T17:10:59Z'
+  stars: 12
+  readme_url: https://github.com/MicrosoftDocs/bingmaps-docs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7b1f65e59d4fdcd50e49af8ed2440836db235029
+  manifest_paths: []
+  source_files_inspected:
+  - BingMaps/msdn_migration/create_links_for_docs.py
+  - BingMaps/msdn_migration/filemap.py
+  - BingMaps/msdn_migration/fix_https_links.py
+  repository_tree:
+    status: captured
+    sha: faa71288afa6c3d90b02b49c0f2ed45dc2627b62
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Documentation for the Bing Maps developer APIs. View the live documentation
+  why_used: Documentation for the Bing Maps developer APIs
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: BingMaps/msdn_migration/__init__.py,
+    BingMaps/msdn_migration/create_links_for_docs.py, BingMaps/msdn_migration/filemap.py, BingMaps/msdn_migration/fix_https_links.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/bingmaps-docs/blob/main/README.md
+  path: README.md
+  blob_sha: 7b1f65e59d4fdcd50e49af8ed2440836db235029
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 19375
+    Jupyter Notebook: 12795
+- type: Git tree
+  status: captured
+  sha: faa71288afa6c3d90b02b49c0f2ed45dc2627b62
+  truncated: false
+- type: source_file
+  path: BingMaps/msdn_migration/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: BingMaps/msdn_migration/create_links_for_docs.py
+  blob_sha: d35ab97f29228fbac0184504b64f96d763d13aa2
+  retrieved: true
+- type: source_file
+  path: BingMaps/msdn_migration/filemap.py
+  blob_sha: 2973bfd03ffbee1477aa26c70b3bcd5093a7f419
+  retrieved: true
+- type: source_file
+  path: BingMaps/msdn_migration/fix_https_links.py
+  blob_sha: 6555ed5a984c8766a3476de1df3376e1b66c2a70
+  retrieved: true

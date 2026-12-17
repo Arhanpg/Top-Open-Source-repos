@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-12T17:27:55+00:00'
-evidence_fingerprint: 0ab1b341f5b5ef944ee44cac32d876328b9753fb9ebd2167f695d9bd74354d66
+generated_at: '2026-12-17T01:52:31+00:00'
+evidence_fingerprint: 74b91f87d761caec36b7c197905e0cafffd960477082d11aadbfe8976565cb41
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T22:14:45Z'
+  pushed_at: '2026-12-11T19:08:41Z'
   stars: 91
   readme_url: https://github.com/microsoft/Agents-for-js/blob/main/README.md
   readme_path: README.md
-  readme_sha: a3eb313592d830262b35ef86f4217ec612dcb0df
+  readme_sha: 67e749e40d767344e912c4b5ffe91caa87f23df5
   manifest_paths:
   - package.json
   - samples/package.json
@@ -33,7 +33,7 @@ repository_metadata:
   - packages/agents-hosting-dialogs/src/choices/index.ts
   repository_tree:
     status: captured
-    sha: 9c90ca4620bdc39763a0404e642a4193cbe2066d
+    sha: 5f07d97ba80b31fb628569bf11da52828bb478e7
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -76,12 +76,17 @@ analysis:
     - esbuild
     - eslint
     - eventsource-client
+    - github-slugger
     - globalize
     - jsonwebtoken
     - knip
+    - mdast-util-from-markdown
+    - mdast-util-gfm
+    - micromark-extension-gfm
     - neostandard
     - nerdbank-gitversioning
     - npm-run-all
+    - parse5
     - rxjs
     - sinon
     - ts-semver-checks-core
@@ -110,11 +115,11 @@ evidence_sources:
 - type: README
   url: https://github.com/microsoft/Agents-for-js/blob/main/README.md
   path: README.md
-  blob_sha: a3eb313592d830262b35ef86f4217ec612dcb0df
+  blob_sha: 67e749e40d767344e912c4b5ffe91caa87f23df5
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: c56beb2b55c2681d882296fed328cff767043a2b
+  blob_sha: 41f51b1d9447d50e6ca86a5bec8750b78079e76c
   retrieved: true
 - type: manifest
   path: samples/package.json
@@ -138,15 +143,15 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 4000917
-    JavaScript: 375302
+    TypeScript: 4018258
+    JavaScript: 470485
     PowerShell: 9229
     HTML: 714
     Dockerfile: 652
     CSS: 97
 - type: Git tree
   status: captured
-  sha: 9c90ca4620bdc39763a0404e642a4193cbe2066d
+  sha: 5f07d97ba80b31fb628569bf11da52828bb478e7
   truncated: false
 - type: source_file
   path: packages/agents-activity/src/index.ts

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T12:58:03+00:00
+- Generated: 2026-12-17T01:52:47+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: Dockerfile, .devcontainer/Dockerfile, docs/Makefile, docs/requirements.txt, nemo_retriever/pyproject.toml, retrieval-bench/pyproject.toml
 - Sampled source files: nemo_retriever/src/nemo_retriever/__main__.py, nemo_retriever/src/nemo_retriever/cli/ingest/app.py, nemo_retriever/src/nemo_retriever/cli/main.py, nemo_retriever/src/nemo_retriever/cli/query/app.py
 - Git tree state: captured
-- Evidence fingerprint: dd9df517a22d3446b314b838b29ad3db870c21804e7372a7d441282a6bd74767
+- Evidence fingerprint: f68f161ad52d3fb276753ab8860429cdc9dbb682f0f0c4011dcb7144e4f71bd2
 
 ## Unverified / unknown
 

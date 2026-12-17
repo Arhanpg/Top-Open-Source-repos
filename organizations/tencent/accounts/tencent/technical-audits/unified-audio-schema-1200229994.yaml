@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:53:34+00:00'
+evidence_fingerprint: 245cc2c0eaa38975c9a07574413be216746fb39ae19cf14018222ba990fc2a9b
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Unified_Audio_Schema
+  repository_id: 1200229994
+  url: https://github.com/Tencent/Unified_Audio_Schema
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-16T13:29:19Z'
+  stars: 17
+  readme_url: https://github.com/Tencent/Unified_Audio_Schema/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7146329789391a7106dab1bc202bd66d94fdf21d
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - eval/main.py
+  - src/model.py
+  - eval/download_data.py
+  repository_tree:
+    status: captured
+    sha: d60a47166a007383b5483c75840fbf191ecab741
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '&nbsp; &nbsp;'
+  why_used: '&nbsp; &nbsp;'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - conformer
+    - datasets
+    - diffusers
+    - funasr
+    - gdown
+    - hydra-core
+    - hyperpyyaml
+    - jiwer
+    - librosa
+    - lightning
+    - matplotlib
+    - numpy
+    - omegaconf
+    - openai-whisper
+    - pyarrow
+    - pydantic
+    - rich
+    - ruamel-yaml
+    - setuptools
+    - soundfile
+    - stopes
+    - torch
+    - torchaudio
+    - transformers
+    - wget
+    - zhconv
+    - zhon
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: eval/main.py, src/__init__.py,
+    src/model.py, eval/download_data.py'
+  setup_and_usage:
+  - 'Installation: Clone the repository with its submodules and set up the environment:'
+  - '💻 Usage: We provide a comprehensive Jupyter Notebook demonstrating the core capabilities of our model, including
+    unified audio understanding and interleaved text/speech generation.'
+  - '💻 Usage: It details the following multi-modal inference scenarios:'
+  - '💻 Usage: 1. **Text-input Conversation**: Feed text instructions and receive interleaved text with corresponding
+    speech output.'
+  - '💻 Usage: 2. **Speech-input Conversation**: Provide speech audio directly and receive context-aware interleaved
+    text and speech responses.'
+  - '💻 Usage: 3. **Automatic Speech Recognition (ASR)**: Transcribe speech audio into high-precision text.'
+  - '💻 Usage: 4. **Audio Captioning**: Intuitively describe the semantic context or background events present within
+    an audio file.'
+  - '💻 Usage: 5. **Text-to-Speech (TTS)**: Synthesize dynamic natural speech from plain text instructions.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Unified_Audio_Schema/blob/main/README.md
+  path: README.md
+  blob_sha: 7146329789391a7106dab1bc202bd66d94fdf21d
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6f414a8c3d1a6c287ecd1557091de2d6d8238e80
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 94250
+    Jupyter Notebook: 25729
+    Shell: 7937
+- type: Git tree
+  status: captured
+  sha: d60a47166a007383b5483c75840fbf191ecab741
+  truncated: false
+- type: source_file
+  path: eval/main.py
+  blob_sha: d1ba4f7eb27235a3c418ff258fd352ec90212b1a
+  retrieved: true
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/model.py
+  blob_sha: 3fefee74899ffbfd4176767e58cd78500c477865
+  retrieved: true
+- type: source_file
+  path: eval/download_data.py
+  blob_sha: 526a9d68f48a05b5aa7d753be7ae1ee341247636
+  retrieved: true

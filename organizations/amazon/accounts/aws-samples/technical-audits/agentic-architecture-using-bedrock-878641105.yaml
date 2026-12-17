@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:38:34+00:00'
+evidence_fingerprint: 229334e6ae0abef3de7c770a8f6c253e83502144c4933bed6280ca45b1a58f35
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/agentic-architecture-using-bedrock
+  repository_id: 878641105
+  url: https://github.com/aws-samples/agentic-architecture-using-bedrock
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-01T21:14:34Z'
+  stars: 52
+  readme_url: https://github.com/aws-samples/agentic-architecture-using-bedrock/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 90843cbea977acda632a8bebcb5110a9064113a2
+  manifest_paths: []
+  source_files_inspected:
+  - application/lambdas/database-action/lambda_function.py
+  - application/lambdas/orchestrator-action/invoke-api-agent-action/lambda_function.py
+  - application/lambdas/orchestrator-action/invoke-db-agent-action/lambda_function.py
+  - application/lambdas/orchestrator-action/invoke-kb-agent-action/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: 7fd1544af4de434cac0d7488e5fb793d6509ecc3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Use this repository to deploy what you need to start the Agentic AI with Amazon Bedrock Workshop
+  why_used: Use this repository to deploy what you need to start the Agentic AI with Amazon Bedrock Workshop
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: application/lambdas/database-action/lambda_function.py,
+    application/lambdas/orchestrator-action/invoke-api-agent-action/lambda_function.py, application/lambdas/orchestrator-action/invoke-db-agent-action/lambda_function.py,
+    application/lambdas/orchestrator-action/invoke-kb-agent-action/lambda_function.py'
+  setup_and_usage:
+  - 'Usage: Once the system is set up, users can interact with the agents via the streamlit GUI. Queries are processed
+    and sent to the appropriate agent for resolution. The system supports various functionalities, including:'
+  - 'Usage: - Text-to-SQL query conversion for database interaction.'
+  - 'Usage: - REST API handling for external integrations.'
+  - 'Usage: - Knowledge base queries for fetching information stored in the Q&A database.'
+  - 'Usage: - Automatic query correction to improve the accuracy of database queries.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/agentic-architecture-using-bedrock/blob/main/README.md
+  path: README.md
+  blob_sha: 90843cbea977acda632a8bebcb5110a9064113a2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 30234
+    Shell: 7850
+- type: Git tree
+  status: captured
+  sha: 7fd1544af4de434cac0d7488e5fb793d6509ecc3
+  truncated: false
+- type: source_file
+  path: application/lambdas/database-action/lambda_function.py
+  blob_sha: de740e6ca785162c0b5d33f00146ba424158ebdc
+  retrieved: true
+- type: source_file
+  path: application/lambdas/orchestrator-action/invoke-api-agent-action/lambda_function.py
+  blob_sha: 15a186e8729565d01ccb4d077115dd60cd9d7c30
+  retrieved: true
+- type: source_file
+  path: application/lambdas/orchestrator-action/invoke-db-agent-action/lambda_function.py
+  blob_sha: 691ad9acf88daa4ede6b93d8f8dddf757a1c13f8
+  retrieved: true
+- type: source_file
+  path: application/lambdas/orchestrator-action/invoke-kb-agent-action/lambda_function.py
+  blob_sha: 15a186e8729565d01ccb4d077115dd60cd9d7c30
+  retrieved: true

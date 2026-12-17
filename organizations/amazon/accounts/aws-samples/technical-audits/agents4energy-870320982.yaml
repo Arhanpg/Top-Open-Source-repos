@@ -1,0 +1,179 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:51:26+00:00'
+evidence_fingerprint: 634f9b75461e7dea1d38ce86594c2923ad30dee4c6972f1fb02f5f1579e83b79
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/agents4energy
+  repository_id: 870320982
+  url: https://github.com/aws-samples/agents4energy
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T20:18:33Z'
+  stars: 49
+  readme_url: https://github.com/aws-samples/agents4energy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 357e8725a5dfc640645c80fa37107f2acf118692
+  manifest_paths:
+  - package.json
+  - amplify/package.json
+  - amplify/agents/maintenance/lambda/package.json
+  source_files_inspected:
+  - amplify/agents/maintenance/lambda/index.js
+  - amplify/functions/configureProdDb/index.ts
+  - amplify/functions/convertPdfToYaml/index.ts
+  - amplify/functions/planAndExecuteAgent/index.ts
+  repository_tree:
+    status: captured
+    sha: d3c46b0dad6d585583d1e374b38efff956d498bd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Getting started deploying generative AI agents for the first time? Begin by deploying this agents4energy
+    sample agent repository.
+  why_used: Getting started deploying generative AI agents for the first time? Begin by deploying this agents4energy
+    sample agent repository.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - SCSS
+    - JavaScript
+    - Python
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/backend'
+    - '@aws-amplify/backend-cli'
+    - '@aws-amplify/ui-react'
+    - '@aws-amplify/ui-react-storage'
+    - '@aws-appsync/utils'
+    - '@aws-sdk/client-appsync'
+    - '@aws-sdk/client-athena'
+    - '@aws-sdk/client-bedrock-agent'
+    - '@aws-sdk/client-bedrock-agent-runtime'
+    - '@aws-sdk/client-rds-data'
+    - '@aws-sdk/client-sfn'
+    - '@aws-sdk/client-textract'
+    - '@aws-sdk/credential-provider-node'
+    - '@cdklabs/generative-ai-cdk-constructs'
+    - '@cloudscape-design/chat-components'
+    - '@cloudscape-design/code-view'
+    - '@cloudscape-design/components'
+    - '@cloudscape-design/design-tokens'
+    - '@cloudscape-design/global-styles'
+    - '@emotion/react'
+    - '@emotion/styled'
+    - '@langchain/aws'
+    - '@langchain/community'
+    - '@langchain/langgraph'
+    - '@mui/icons-material'
+    - '@mui/material'
+    - '@mui/x-data-grid'
+    - '@tailwindcss/typography'
+    - '@types/jsdom'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - aws-amplify
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-sdk
+    - bedrock-agents-cdk
+    - chart.js
+    - chartjs-adapter-date-fns
+    - chartjs-plugin-annotation
+    - chartjs-plugin-datalabels
+    - chartjs-plugin-zoom
+    - constructs
+    - date-fns
+    - esbuild
+    - eslint
+    - eslint-config-next
+    - graphql-tag
+    - jsdom
+    - jsonschema
+    - next
+    - pdf-lib
+    - postcss
+    - react
+    - react-chartjs-2
+    - react-dom
+    - react-hook-form
+    - react-markdown
+    - react-plotly.js
+    - react-textarea-autosize
+    - recharts
+    - remark-gfm
+    - sass
+    - sharp
+    - tailwindcss
+    - tsx
+    - typescript
+    - yaml
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: amplify/agents/maintenance/lambda/index.js,
+    amplify/functions/configureProdDb/index.ts, amplify/functions/convertPdfToYaml/index.ts, amplify/functions/planAndExecuteAgent/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/agents4energy/blob/main/README.md
+  path: README.md
+  blob_sha: 357e8725a5dfc640645c80fa37107f2acf118692
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: f5347bb0fb016385c08716651d213c1a754c3649
+  retrieved: true
+- type: manifest
+  path: amplify/package.json
+  blob_sha: aead43de364cd1cc107d5fc3a4ea6fea7d7bd01c
+  retrieved: true
+- type: manifest
+  path: amplify/agents/maintenance/lambda/package.json
+  blob_sha: 8751a4d740471fb51cddc33cbdca9ebcf9660432
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 558052
+    HTML: 22359
+    SCSS: 15063
+    JavaScript: 5240
+    Python: 3330
+    CSS: 842
+- type: Git tree
+  status: captured
+  sha: d3c46b0dad6d585583d1e374b38efff956d498bd
+  truncated: false
+- type: source_file
+  path: amplify/agents/maintenance/lambda/index.js
+  blob_sha: 9709a1342fbedaad0cd7cf87372fd225827676e3
+  retrieved: true
+- type: source_file
+  path: amplify/functions/configureProdDb/index.ts
+  blob_sha: 7b312ccedcc7b221a6ef9aa81e0250209be013b9
+  retrieved: true
+- type: source_file
+  path: amplify/functions/convertPdfToYaml/index.ts
+  blob_sha: 704e551f4c5739a00aacce092468c1a1652da096
+  retrieved: true
+- type: source_file
+  path: amplify/functions/planAndExecuteAgent/index.ts
+  blob_sha: b9212653d2eb3d8d38f0472200bba647d1b6e60e
+  retrieved: true

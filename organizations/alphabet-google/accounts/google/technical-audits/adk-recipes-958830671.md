@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-11T11:19:36+00:00
+- Generated: 2026-12-17T01:37:39+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, plugins/retail/Makefile, contrib/go/financial-advisor/Dockerfile, contrib/go/financial-advisor/go.mod, contrib/java/financial-advisor/Dockerfile, contrib/java/financial-advisor/pom.xml
 - Sampled source files: core/python/adk-voice-agent/sandbox/server.py, core/python/ambient-expense-agent/frontend/main.py, core/python/genmedia-for-commerce/genmedia4commerce/api/app.py, core/python/long-horizon-harness/horizon/sandbox/runtime/server.py
 - Git tree state: captured
-- Evidence fingerprint: d6b95be976085ae4d2660cf3173f951cc3bc5acf9c93f733a6a24416166b2d25
+- Evidence fingerprint: caf8d248f905be1c01a73a3cfa7a9bf50bcf2d714ad098c7b173560281545341
 
 ## Unverified / unknown
 

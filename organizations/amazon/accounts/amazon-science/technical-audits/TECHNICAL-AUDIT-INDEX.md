@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-16T22:09:45+00:00
+Updated: 2026-12-17T01:57:22+00:00
 
 ## Status counts
 
-- evidence_only: 219
+- evidence_only: 228
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -115,8 +115,17 @@ Updated: 2026-12-16T22:09:45+00:00
 | conformal-multi-agent-deliberation-1294565783 | evidence_only | [conformal-multi-agent-deliberation-1294565783.md](conformal-multi-agent-deliberation-1294565783.md) | [conformal-multi-agent-deliberation-1294565783.yaml](conformal-multi-agent-deliberation-1294565783.yaml) |
 | confusion-to-clarity-1478660881 | evidence_only | [confusion-to-clarity-1478660881.md](confusion-to-clarity-1478660881.md) | [confusion-to-clarity-1478660881.yaml](confusion-to-clarity-1478660881.yaml) |
 | context-aware-llm-clustering-791979900 | evidence_only | [context-aware-llm-clustering-791979900.md](context-aware-llm-clustering-791979900.md) | [context-aware-llm-clustering-791979900.yaml](context-aware-llm-clustering-791979900.yaml) |
+| context-situated-pun-generation-555040844 | evidence_only | [context-situated-pun-generation-555040844.md](context-situated-pun-generation-555040844.md) | [context-situated-pun-generation-555040844.yaml](context-situated-pun-generation-555040844.yaml) |
+| contextual-attention-nlm-369650574 | evidence_only | [contextual-attention-nlm-369650574.md](contextual-attention-nlm-369650574.md) | [contextual-attention-nlm-369650574.yaml](contextual-attention-nlm-369650574.yaml) |
+| contextual-product-qa-596734602 | evidence_only | [contextual-product-qa-596734602.md](contextual-product-qa-596734602.md) | [contextual-product-qa-596734602.yaml](contextual-product-qa-596734602.yaml) |
 | contextualunderstanding-contrastivedecoding-795587539 | evidence_only | [contextualunderstanding-contrastivedecoding-795587539.md](contextualunderstanding-contrastivedecoding-795587539.md) | [contextualunderstanding-contrastivedecoding-795587539.yaml](contextualunderstanding-contrastivedecoding-795587539.yaml) |
+| continual-orchestration-bench-1489084914 | evidence_only | [continual-orchestration-bench-1489084914.md](continual-orchestration-bench-1489084914.md) | [continual-orchestration-bench-1489084914.yaml](continual-orchestration-bench-1489084914.yaml) |
 | contraclm-663759286 | evidence_only | [contraclm-663759286.md](contraclm-663759286.md) | [contraclm-663759286.yaml](contraclm-663759286.yaml) |
+| contrastive-controlled-mt-447717901 | evidence_only | [contrastive-controlled-mt-447717901.md](contrastive-controlled-mt-447717901.md) | [contrastive-controlled-mt-447717901.yaml](contrastive-controlled-mt-447717901.yaml) |
+| contrastive-emc2-804580385 | evidence_only | [contrastive-emc2-804580385.md](contrastive-emc2-804580385.md) | [contrastive-emc2-804580385.yaml](contrastive-emc2-804580385.yaml) |
+| controllable-readability-summarization-749598578 | evidence_only | [controllable-readability-summarization-749598578.md](controllable-readability-summarization-749598578.md) | [controllable-readability-summarization-749598578.yaml](controllable-readability-summarization-749598578.yaml) |
+| controlling-llm-memorization-641426176 | evidence_only | [controlling-llm-memorization-641426176.md](controlling-llm-memorization-641426176.md) | [controlling-llm-memorization-641426176.yaml](controlling-llm-memorization-641426176.yaml) |
+| conversational-ambiguous-unanswerable-text2sql-890980683 | evidence_only | [conversational-ambiguous-unanswerable-text2sql-890980683.md](conversational-ambiguous-unanswerable-text2sql-890980683.md) | [conversational-ambiguous-unanswerable-text2sql-890980683.yaml](conversational-ambiguous-unanswerable-text2sql-890980683.yaml) |
 | crispo-915896697 | evidence_only | [crispo-915896697.md](crispo-915896697.md) | [crispo-915896697.yaml](crispo-915896697.yaml) |
 | csr-bench-951612468 | evidence_only | [csr-bench-951612468.md](csr-bench-951612468.md) | [csr-bench-951612468.yaml](csr-bench-951612468.yaml) |
 | ctf-dojo-1062066165 | evidence_only | [ctf-dojo-1062066165.md](ctf-dojo-1062066165.md) | [ctf-dojo-1062066165.yaml](ctf-dojo-1062066165.yaml) |

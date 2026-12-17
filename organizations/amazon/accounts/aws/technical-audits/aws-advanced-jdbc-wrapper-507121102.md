@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:17:13+00:00
+- Generated: 2026-12-17T01:38:10+00:00
 
 ## Project purpose
 
@@ -48,11 +48,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws/aws-advanced-jdbc-wrapper/blob/main/README.md
-- README SHA: a1dd7d67fc8a8af781b9bb01ee14cead9ebb09ed
+- README SHA: 64fde1813f05e3a2a5ae26b60f170da8f3140ebd
 - Manifests: build.gradle.kts, benchmarks/build.gradle.kts, buildSrc/build.gradle.kts, wrapper/build.gradle.kts, examples/AWSDriverExample/build.gradle.kts, examples/DBCPExample/build.gradle.kts
 - Sampled source files: benchmarks/src/jmh/java/software/amazon/jdbc/benchmarks/ConnectionPluginManagerBenchmarks.java, benchmarks/src/jmh/java/software/amazon/jdbc/benchmarks/ConnectionUrlParserBenchmarks.java, benchmarks/src/jmh/java/software/amazon/jdbc/benchmarks/EfmContentionBenchmarks.java, benchmarks/src/jmh/java/software/amazon/jdbc/benchmarks/EfmSoakHarness.java
 - Git tree state: captured
-- Evidence fingerprint: 95e174e15d0b1a65fd2adf3ab6a7ca63b1c87ed4ccb09d10dd5bc6ece29e7470
+- Evidence fingerprint: ca2e0a3db2a217492ed989df6132361e8f8bddfa2d41c0f8e179eaa95c9dfc7c
 
 ## Unverified / unknown
 

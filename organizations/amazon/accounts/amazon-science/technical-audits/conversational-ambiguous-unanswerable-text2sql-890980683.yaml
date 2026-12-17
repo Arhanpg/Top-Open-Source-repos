@@ -1,0 +1,206 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:57:18+00:00'
+evidence_fingerprint: fef5c8dc79e563b92f2d8170849498d3e69b61852df50ec328aa7df06140a9d1
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/conversational-ambiguous-unanswerable-text2sql
+  repository_id: 890980683
+  url: https://github.com/amazon-science/conversational-ambiguous-unanswerable-text2sql
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-21T21:03:10Z'
+  stars: 5
+  readme_url: https://github.com/amazon-science/conversational-ambiguous-unanswerable-text2sql/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b1615c27c7288de81745d76e3de9e3f78336638b
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/ambiguous/ambiguous_SELECT_column/ambiguous_select_column_main.py
+  - src/ambiguous/ambiguous_VALUES_across_columns/ambiguous_values_across_columns_main.py
+  - src/ambiguous/ambiguous_VALUES_within_column/ambiguous_values_within_column_main.py
+  - src/ambiguous/vague_filter_term/vague_filter_term_main.py
+  repository_tree:
+    status: captured
+    sha: b7a6983696137fd3a5658ee7b250075600f2c0ef
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a guide for setting up and running the PRACTIQ (Ambiguous and Unanswerable Text-to-SQL) data
+    generation pipeline.
+  why_used: This is a guide for setting up and running the PRACTIQ (Ambiguous and Unanswerable Text-to-SQL) data
+    generation pipeline.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - GitPython
+    - Jinja2
+    - Levenshtein
+    - MarkupSafe
+    - Pillow
+    - PyQt5
+    - PyQt5-Qt5
+    - PyQt5_sip
+    - PyYAML
+    - Pygments
+    - absl-py
+    - ai21
+    - aiohappyeyeballs
+    - aiohttp
+    - aiosignal
+    - annotated-types
+    - anthropic
+    - anyio
+    - async-timeout
+    - attrs
+    - backoff
+    - base58
+    - blessed
+    - blis
+    - boto3
+    - botocore
+    - cached-path
+    - cachetools
+    - catalogue
+    - certifi
+    - charset-normalizer
+    - click
+    - cmake
+    - cohere
+    - commonmark
+    - conllu
+    - cymem
+    - datasets
+    - dill
+    - diskcache
+    - distro
+    - docker-pycreds
+    - exceptiongroup
+    - fairscale
+    - fastjsonschema
+    - fastuuid
+    - filelock
+    - frozenlist
+    - fsspec
+    - ftfy
+    - fuzzywuzzy
+    - git-remote-codecommit
+    - gitdb
+    - google-api-core
+    - google-auth
+    - google-cloud-core
+    - google-cloud-storage
+    - google-crc32c
+    - google-resumable-media
+    - googleapis-common-protos
+    - gpustat
+    - grpcio
+    - h11
+    - h5py
+    - httpcore
+    - httpx
+    - huggingface-hub
+    - idna
+    - importlib-metadata
+    - iniconfig
+    - jiter
+    - jmespath
+    - joblib
+    - jsonschema
+    - jsonschema-specifications
+    - jupyter_core
+    - langcodes
+    - lit
+    - litellm
+    - lmdb
+    - loguru
+    - more-itertools
+    - mpmath
+    - multidict
+    - multiprocess
+    - murmurhash
+    - nbformat
+    - nltk
+    - numpy
+    - nvidia-ml-py
+    - openai
+    - packaging
+    - pandas
+    - pathtools
+    - pathy
+    - platformdirs
+    - pluggy
+    - ply
+    - preshed
+    - promise
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ambiguous/ambiguous_SELECT_column/ambiguous_select_column_main.py,
+    src/ambiguous/ambiguous_VALUES_across_columns/ambiguous_values_across_columns_main.py, src/ambiguous/ambiguous_VALUES_within_column/ambiguous_values_within_column_main.py,
+    src/ambiguous/vague_filter_term/vague_filter_term_main.py'
+  setup_and_usage:
+  - 'PRACTIQ: Comprehensive Setup and Usage Guide: This is a guide for setting up and running the PRACTIQ (Ambiguous
+    and Unanswerable Text-to-SQL) data generation pipeline.'
+  - 'PRACTIQ: Comprehensive Setup and Usage Guide: Paper: PRACTIQ: A Practical Conversational Text-to-SQL dataset
+    with Ambiguous and Unanswerable Queries (Dong et al., NAACL 2025)'
+  - 'Usage: ./test_per_category.sh [n_samples_per_db] [--parallel] [--with-classification]'
+  - 'Usage: Note that be default, previous LLM call response will be cached, to delete these, run:'
+  - 'Usage: rm -rf src/.vscode/.litellm_cache # remove litellm cache'
+  - 'Usage: rm -rf .vscode/.litellm_cache # remove litellm cache'
+  - 'Usage: clean_caches.sh # remove simple cache'
+  - 'Usage: - n_samples_per_db: Number of questions to sample PER DATABASE (default: 3)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/conversational-ambiguous-unanswerable-text2sql/blob/main/README.md
+  path: README.md
+  blob_sha: b1615c27c7288de81745d76e3de9e3f78336638b
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 99af42f3950cd99faed9195a532a25754d7d09df
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1008458
+    Python: 430751
+    Shell: 17040
+- type: Git tree
+  status: captured
+  sha: b7a6983696137fd3a5658ee7b250075600f2c0ef
+  truncated: false
+- type: source_file
+  path: src/ambiguous/ambiguous_SELECT_column/ambiguous_select_column_main.py
+  blob_sha: c654fea6c7c68e57fab01431b602ebd9e46483f9
+  retrieved: true
+- type: source_file
+  path: src/ambiguous/ambiguous_VALUES_across_columns/ambiguous_values_across_columns_main.py
+  blob_sha: c562d55d546c7a21b8e47e447b930420507bd960
+  retrieved: true
+- type: source_file
+  path: src/ambiguous/ambiguous_VALUES_within_column/ambiguous_values_within_column_main.py
+  blob_sha: a60dad9151c1df203f49f36bec2453653065a471
+  retrieved: true
+- type: source_file
+  path: src/ambiguous/vague_filter_term/vague_filter_term_main.py
+  blob_sha: cff983477fc68f9c36fff7df3ed13a6ba03ec5a2
+  retrieved: true

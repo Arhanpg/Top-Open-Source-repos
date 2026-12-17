@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:50:54+00:00'
+evidence_fingerprint: 8c46e91d848803403d8631cf2e1cc8325d0d935fe19e19123ce4ecbe39bef991
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/controllable-readability-summarization
+  repository_id: 749598578
+  url: https://github.com/amazon-science/controllable-readability-summarization
+  description: Generating Summaries with Controllable Readability Levels (EMNLP 2023)
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-02T09:56:27Z'
+  stars: 15
+  readme_url: https://github.com/amazon-science/controllable-readability-summarization/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 24d3ffd3763b7d84097c6b4b1c58267b1112c69f
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/inference/generation.py
+  - src/inference/inference_category.sh
+  - src/inference/inference_lookahead.sh
+  - src/inference/inference_score.sh
+  repository_tree:
+    status: captured
+    sha: 63aa1a97781991fd25f0bbf6ff9f1a11cd7b62fe
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the code for the paper "Generating Summaries with Controllable Readability Levels".
+  why_used: Generating Summaries with Controllable Readability Levels (EMNLP 2023)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - datasets
+    - deepspeed
+    - evaluate
+    - py-readability-metrics
+    - rouge-score
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/inference/generation.py,
+    src/inference/inference_category.sh, src/inference/inference_lookahead.sh, src/inference/inference_score.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/controllable-readability-summarization/blob/main/README.md
+  path: README.md
+  blob_sha: 24d3ffd3763b7d84097c6b4b1c58267b1112c69f
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 1781d4dba0ef17ba6799dc7191427cf781501c9f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 209489
+    Shell: 8271
+- type: Git tree
+  status: captured
+  sha: 63aa1a97781991fd25f0bbf6ff9f1a11cd7b62fe
+  truncated: false
+- type: source_file
+  path: src/inference/generation.py
+  blob_sha: c5ddca1c187ae46a90291855cfdf7220161d3dec
+  retrieved: true
+- type: source_file
+  path: src/inference/inference_category.sh
+  blob_sha: 438ede1d5b47da4a45c8eaf9d16518b394bf3019
+  retrieved: true
+- type: source_file
+  path: src/inference/inference_lookahead.sh
+  blob_sha: 91e540f9bdc54136a8b96cf592700d02501f1219
+  retrieved: true
+- type: source_file
+  path: src/inference/inference_score.sh
+  blob_sha: 4ccb690a1b5f131341c89439ff38fd4ea56c1db6
+  retrieved: true

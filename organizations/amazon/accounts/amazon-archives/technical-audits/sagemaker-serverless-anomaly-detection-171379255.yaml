@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:37:54+00:00'
+evidence_fingerprint: 40a82711e77d9da6a35fd146807dabbf88ca62b2778758a8f86e4d191d78a68c
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/sagemaker-serverless-anomaly-detection
+  repository_id: 171379255
+  url: https://github.com/amazon-archives/sagemaker-serverless-anomaly-detection
+  description: This example shows how to build a serverless anomaly detection tool using Amazon SageMaker, AWS Step
+    Functions, AWS Lambda, Amazon CloudWatch and Java.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-06-15T23:57:39Z'
+  stars: 12
+  readme_url: https://github.com/amazon-archives/sagemaker-serverless-anomaly-detection/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bdf7cd4c01d74430369ffb365cbc9ea09fd83ad5
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/serverless/cloudwatch/AnomalousDataUploadHandler.java
+  - src/main/java/com/amazonaws/serverless/cloudwatch/AnomalousDataUploadInput.java
+  - src/main/java/com/amazonaws/serverless/cloudwatch/AnomalousDataUploadOutput.java
+  - src/main/java/com/amazonaws/serverless/cloudwatch/AnomalyScore.java
+  repository_tree:
+    status: captured
+    sha: 0e31b1806e02c4fdb434372db92aa13a6f503bed
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the assets for system described in this ML blog post.
+  why_used: This example shows how to build a serverless anomaly detection tool using Amazon SageMaker, AWS Step
+    Functions, AWS Lambda, Amazon CloudWatch and Java.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-java-sdk-bom
+    - aws-java-sdk-cloudwatchmetrics
+    - aws-java-sdk-lambda
+    - aws-java-sdk-sagemaker
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - aws-lambda-java-log4j2
+    - guava
+    - junit
+    - log4j-api
+    - log4j-core
+    - log4j-slf4j-impl
+    - lombok
+    - maven-shade-plugin
+    - maven-shade-plugin.log4j2-cachefile-transformer
+    - sagemaker-serverless-anomaly-detection
+    - slf4j-api
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/serverless/cloudwatch/AnomalousDataUploadHandler.java,
+    src/main/java/com/amazonaws/serverless/cloudwatch/AnomalousDataUploadInput.java, src/main/java/com/amazonaws/serverless/cloudwatch/AnomalousDataUploadOutput.java,
+    src/main/java/com/amazonaws/serverless/cloudwatch/AnomalyScore.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/sagemaker-serverless-anomaly-detection/blob/master/README.md
+  path: README.md
+  blob_sha: bdf7cd4c01d74430369ffb365cbc9ea09fd83ad5
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 83c75718d0cf720cf0e47df57cbbbe6e6eafd1fb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 77417
+- type: Git tree
+  status: captured
+  sha: 0e31b1806e02c4fdb434372db92aa13a6f503bed
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/serverless/cloudwatch/AnomalousDataUploadHandler.java
+  blob_sha: eb3bf2349da573d47ab9a76152c67f98f10aa593
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/serverless/cloudwatch/AnomalousDataUploadInput.java
+  blob_sha: b5b6a61331ba37dca932a6716fbd621c3fd47503
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/serverless/cloudwatch/AnomalousDataUploadOutput.java
+  blob_sha: f62450787f2917e66f45657bbf1ed75dc81d5b13
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/serverless/cloudwatch/AnomalyScore.java
+  blob_sha: 96b0cfe2177933ef300b447fbb6083f2d85d2311
+  retrieved: true

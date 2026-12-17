@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T01:02:11+00:00
+- Generated: 2026-12-17T01:35:54+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: test-lldb-with-swiftpm/Sources/Core/core.swift, test-sourcekit-lsp/pkg/Package.swift, test-sourcekit-lsp/pkg/Sources/clib/clib.c, test-sourcekit-lsp/pkg/Sources/clib/include/clib.h
 - Git tree state: captured
-- Evidence fingerprint: 0318db1afeb6c8fb81cccc1bf041c7517ee04eb6e9e3a6fe13b6debb3a4bb060
+- Evidence fingerprint: 2ad3d043816723c0e7e9f963087d85ee52beea45f3955d2e2975a855802d206d
 
 ## Unverified / unknown
 

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-09T00:47:32+00:00'
-evidence_fingerprint: 77e69d6900052546c4afd519799bd849545d1f2b0b302d3e569488b393663547
+generated_at: '2026-12-17T01:36:43+00:00'
+evidence_fingerprint: e0133713a2ef42b93c44e5ddd76b837070c54b41a1d9766653ba8aef8ce5d767
 repository_metadata:
   company: NVIDIA
   account: rapidsai
@@ -14,18 +14,18 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T23:47:01Z'
+  pushed_at: '2026-12-11T22:18:43Z'
   stars: 15
   readme_url: https://github.com/rapidsai/quent/blob/main/README.md
   readme_path: README.md
-  readme_sha: 6bafd4e038536a5927745922d8745062185b5a7f
+  readme_sha: ad7cf966ef904af4d8e5f9011b4e326e593b85dc
   manifest_paths:
   - Cargo.toml
   - Dockerfile
+  - examples/Cargo.toml
   - proto/Cargo.toml
   - ui/package.json
   - benchmarks/bench/Cargo.toml
-  - benchmarks/types/Cargo.toml
   source_files_inspected:
   - benchmarks/bench/src/frameworks/mod.rs
   - benchmarks/bench/src/langs/mod.rs
@@ -33,7 +33,7 @@ repository_metadata:
   - benchmarks/implementations/rust/common/src/lib.rs
   repository_tree:
     status: captured
-    sha: ad11b64542472287e71f1fa6e4a03310c99e501b
+    sha: f23910bd338b71954bc085dfa17cf3572d453274
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -60,6 +60,7 @@ analysis:
     - '@quent/client'
     - '@quent/components'
     - '@quent/hooks'
+    - '@quent/schema'
     - '@quent/utils'
     - '@radix-ui/react-accordion'
     - '@radix-ui/react-collapsible'
@@ -112,7 +113,6 @@ analysis:
     - serde
     - serde_json
     - statrs
-    - strum
     - sysinfo
     - tailwind-merge
     - tailwindcss
@@ -121,9 +121,7 @@ analysis:
     - tonic
     - tonic-prost
     - tonic-prost-build
-    - vite
     - vite-plus
-    - vitest
     - zod
     build_and_package_tools:
     - Cargo manifest
@@ -145,15 +143,19 @@ evidence_sources:
 - type: README
   url: https://github.com/rapidsai/quent/blob/main/README.md
   path: README.md
-  blob_sha: 6bafd4e038536a5927745922d8745062185b5a7f
+  blob_sha: ad7cf966ef904af4d8e5f9011b4e326e593b85dc
   retrieved: true
 - type: manifest
   path: Cargo.toml
-  blob_sha: 34cd714b9b25480ebce6b2cc903b644188cf4812
+  blob_sha: b2bdffb68de39b65a3167503ec36eaf875adff32
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: 18c93faa3e180acb2dfd160f9a30ef1aa205d483
+  blob_sha: 81827d16253863d278c96144233bd45d9928dfe5
+  retrieved: true
+- type: manifest
+  path: examples/Cargo.toml
+  blob_sha: fc8644a3b81de58eb960a8150c0c5733c0abf679
   retrieved: true
 - type: manifest
   path: proto/Cargo.toml
@@ -161,33 +163,29 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: ui/package.json
-  blob_sha: d13ef60f7ec03e5c3c964235adf745628564493b
+  blob_sha: 8e694773a920902c577ad7db60c491982cb78bfc
   retrieved: true
 - type: manifest
   path: benchmarks/bench/Cargo.toml
   blob_sha: d5810703c5ff272a6906dc80960b5dca958e0f88
   retrieved: true
-- type: manifest
-  path: benchmarks/types/Cargo.toml
-  blob_sha: f75b58d25490985e2b700ab194955b921b9e13cf
-  retrieved: true
 - type: GitHub Languages API
   values:
-    Rust: 2779896
-    TypeScript: 2514259
-    Svelte: 131167
+    Rust: 2863036
+    TypeScript: 2642438
+    Svelte: 131340
     Python: 32977
-    C++: 31896
-    JavaScript: 28731
+    C++: 32458
+    JavaScript: 31131
     CSS: 27907
-    Shell: 3711
-    HTML: 1718
+    Shell: 3402
+    HTML: 3017
     Dockerfile: 1599
     C: 1250
     Nix: 1114
 - type: Git tree
   status: captured
-  sha: ad11b64542472287e71f1fa6e4a03310c99e501b
+  sha: f23910bd338b71954bc085dfa17cf3572d453274
   truncated: false
 - type: source_file
   path: benchmarks/bench/src/frameworks/mod.rs
@@ -203,5 +201,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: benchmarks/implementations/rust/common/src/lib.rs
-  blob_sha: 4ef19868832ccd4c15f128a7216dd470811e5a25
+  blob_sha: b05253e044d00e07258ecc3a48396f3593dd6df1
   retrieved: true

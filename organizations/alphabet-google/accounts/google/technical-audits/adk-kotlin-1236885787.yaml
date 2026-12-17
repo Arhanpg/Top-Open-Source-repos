@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-11T11:10:28+00:00'
-evidence_fingerprint: 6467481732049b3196f786019c91cbcace5e6a8dde4df0821738b5a01a143f74
+generated_at: '2026-12-17T01:30:51+00:00'
+evidence_fingerprint: f11042d2308c24118d77ed96822cd560c7ae37414068eb0d50552f861dc757b9
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T19:47:47Z'
-  stars: 319
+  pushed_at: '2026-12-11T22:46:22Z'
+  stars: 334
   readme_url: https://github.com/google/adk-kotlin/blob/main/README.md
   readme_path: README.md
-  readme_sha: 260602c5ed3598bbec5c1ca2fce6888b7f22b5cf
+  readme_sha: 056d18194e317d3b799cfd983825c8d2002a100a
   manifest_paths:
   - build.gradle.kts
   - a2a/build.gradle.kts
@@ -33,7 +33,7 @@ repository_metadata:
   - a2a/src/commonJvmAndroidTest/kotlin/com/google/adk/kt/a2a/agent/A2AAgentImplTest.kt
   repository_tree:
     status: captured
-    sha: 44dd0c558ab7aafc5f33db32cdfa2d1f6ec86e45
+    sha: 79db6951b3dfa496a432e55639285c63888a9196
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -54,8 +54,8 @@ analysis:
     description: '**Modular Multi-Agent Systems**: Design scalable applications by composing'
     evidence:
     - README.md#✨ Key Features
-  - name: '**On-device & Cloud Agents on Android**: Run agents fully on-device with'
-    description: '**On-device & Cloud Agents on Android**: Run agents fully on-device with'
+  - name: '**On-device & Cloud Agents on Android**: Run agents fully on-device, tool'
+    description: '**On-device & Cloud Agents on Android**: Run agents fully on-device, tool'
     evidence:
     - README.md#✨ Key Features
   - name: '**First-Class Java Interop**: Build the same agents from plain Java, not just'
@@ -85,7 +85,7 @@ analysis:
   - '🚀 Installation: If you''re using Maven, add the following to your dependencies:'
   - '🚀 Installation: google-adk-kotlin-core-jvm'
   - '🚀 Installation: If you''re using Gradle:'
-  - '🚀 Installation: implementation("com.google.adk:google-adk-kotlin-core:2.0.0")'
+  - '🚀 Installation: implementation("com.google.adk:google-adk-kotlin-core:2.1.0")'
   limitations: []
   unknowns:
   - Semantic feature and architecture interpretation is pending.
@@ -95,11 +95,11 @@ evidence_sources:
 - type: README
   url: https://github.com/google/adk-kotlin/blob/main/README.md
   path: README.md
-  blob_sha: 260602c5ed3598bbec5c1ca2fce6888b7f22b5cf
+  blob_sha: 056d18194e317d3b799cfd983825c8d2002a100a
   retrieved: true
 - type: manifest
   path: build.gradle.kts
-  blob_sha: 06ce94d0e59a05a7cdb573f5c81ddb1d9343d6c0
+  blob_sha: b10f5340cb1d9c205252c3b10438c36fa0b1b325
   retrieved: true
 - type: manifest
   path: a2a/build.gradle.kts
@@ -123,15 +123,15 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Kotlin: 11873330
-    Java: 246337
+    Kotlin: 13559782
+    Java: 270914
     HTML: 53342
     JavaScript: 6270
     Python: 951
     Shell: 624
 - type: Git tree
   status: captured
-  sha: 44dd0c558ab7aafc5f33db32cdfa2d1f6ec86e45
+  sha: 79db6951b3dfa496a432e55639285c63888a9196
   truncated: false
 - type: source_file
   path: a2a/src/commonJvmAndroidMain/kotlin/com/google/adk/kt/a2a/agent/A2AAgentImpl.kt

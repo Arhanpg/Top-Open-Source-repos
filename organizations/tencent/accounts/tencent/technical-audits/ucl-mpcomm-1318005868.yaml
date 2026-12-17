@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:43:58+00:00'
+evidence_fingerprint: d350b68c5f6ab803f6b09bb1e9c4930a5ee1c6697d58b63949e488fcb07e26c0
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/UCL-MPComm
+  repository_id: 1318005868
+  url: https://github.com/Tencent/UCL-MPComm
+  description: A high-performance, RDMA-native data-plane library for large-scale heterogeneous memory pools, developed
+    by the Tencent Astral Network Team.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-06T04:03:36Z'
+  stars: 37
+  readme_url: https://github.com/Tencent/UCL-MPComm/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 67c4bfa9ea9a4eb0ad75a0da31926ca436173081
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - user_examples/CMakeLists.txt
+  - user_examples/minimal/CMakeLists.txt
+  source_files_inspected:
+  - src/mpcomm_pxn.cpp
+  - src/mpcomm_pxn.h
+  - build.sh
+  - build_wheel.sh
+  repository_tree:
+    status: captured
+    sha: 01ff6f24ee8be5cf31204bd4cbe54fe58f894ec0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: UCL-MPComm
+  why_used: A high-performance, RDMA-native data-plane library for large-scale heterogeneous memory pools, developed
+    by the Tencent Astral Network Team.
+  core_features:
+  - name: '**Native ibverbs one-sided ops** — RDMA WRITE / READ, bypassing the kernel and extra copies to reach
+      remote memory directly.'
+    description: '**Native ibverbs one-sided ops** — RDMA WRITE / READ, bypassing the kernel and extra copies to
+      reach remote memory directly.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Multi-NIC aggregation (multi-rail)** — a single MPComm instance stripes across multiple CX-7 NICs in
+      parallel; bandwidth scales near-linearly with NIC count.'
+    description: '**Multi-NIC aggregation (multi-rail)** — a single MPComm instance stripes across multiple CX-7
+      NICs in parallel; bandwidth scales near-linearly with NIC count.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Multi-QP concurrency** — configurable QPs per NIC per connection (MPCOMM_QPS_PER_CONNECTION) for deeper
+      pipelining.'
+    description: '**Multi-QP concurrency** — configurable QPs per NIC per connection (MPCOMM_QPS_PER_CONNECTION)
+      for deeper pipelining.'
+    evidence:
+    - README.md#Key Features
+  - name: '**NUMA affinity** — auto-detects NIC ↔ NUMA topology; allocates / publishes / matches buffers per NUMA
+      node.'
+    description: '**NUMA affinity** — auto-detects NIC ↔ NUMA topology; allocates / publishes / matches buffers
+      per NUMA node.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Two data paths** — **zero-copy** (pre-registered user buffer, direct one-sided access) and **non-zero-copy**
+      (unregistered buffer routed through a multi-threa'
+    description: '**Two data paths** — **zero-copy** (pre-registered user buffer, direct one-sided access) and **non-zero-copy**
+      (unregistered buffer routed through a multi-threaded staging pool).'
+    evidence:
+    - README.md#Key Features
+  - name: '**HBM ↔ DRAM movement** — Hopper **TMA** (cp.async.bulk) and **SM int4-vectorized** H2D kernels (tmaGather
+      / tmaScatter).'
+    description: '**HBM ↔ DRAM movement** — Hopper **TMA** (cp.async.bulk) and **SM int4-vectorized** H2D kernels
+      (tmaGather / tmaScatter).'
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - C++
+    - Shell
+    - Python
+    - CMake
+    - Cuda
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/mpcomm_pxn.cpp,
+    src/mpcomm_pxn.h, build.sh, build_wheel.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/UCL-MPComm/blob/master/README.md
+  path: README.md
+  blob_sha: 67c4bfa9ea9a4eb0ad75a0da31926ca436173081
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 49898e423ff3c7329849b56e1d99da7b22024dd3
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: d08c13c20d38cc72483fbaf55d3c4ada7f2c7ced
+  retrieved: true
+- type: manifest
+  path: user_examples/CMakeLists.txt
+  blob_sha: 858aee897a90fbc0c24bd9106607cfcec4353913
+  retrieved: true
+- type: manifest
+  path: user_examples/minimal/CMakeLists.txt
+  blob_sha: c113b0121fa87142d2f9f9e3adeac6a713205407
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 463358
+    Shell: 166334
+    Python: 129523
+    CMake: 20147
+    Cuda: 18555
+- type: Git tree
+  status: captured
+  sha: 01ff6f24ee8be5cf31204bd4cbe54fe58f894ec0
+  truncated: false
+- type: source_file
+  path: src/mpcomm_pxn.cpp
+  blob_sha: c45a93e62dc464848c85330c857ddbe7b3ccf2b9
+  retrieved: true
+- type: source_file
+  path: src/mpcomm_pxn.h
+  blob_sha: 2b27948ce039363bf229e7d05d12d41591688005
+  retrieved: true
+- type: source_file
+  path: build.sh
+  blob_sha: f8aac59c7a2672c5d6ab45de3dead86003fd28aa
+  retrieved: true
+- type: source_file
+  path: build_wheel.sh
+  blob_sha: 2cc79f061933cf961d6f0c62a397fb321d118d9f
+  retrieved: true

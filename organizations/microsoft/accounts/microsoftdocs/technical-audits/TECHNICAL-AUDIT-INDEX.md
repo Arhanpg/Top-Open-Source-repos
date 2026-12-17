@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-16T22:09:48+00:00
+Updated: 2026-12-17T01:57:33+00:00
 
 ## Status counts
 
-- evidence_only: 177
+- evidence_only: 185
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -59,8 +59,16 @@ Updated: 2026-12-16T22:09:48+00:00
 | azure-storage-typescript-docs-283590776 | evidence_only | [azure-storage-typescript-docs-283590776.md](azure-storage-typescript-docs-283590776.md) | [azure-storage-typescript-docs-283590776.yaml](azure-storage-typescript-docs-283590776.yaml) |
 | azure-trusted-launch-vms-linux-851440285 | evidence_only | [azure-trusted-launch-vms-linux-851440285.md](azure-trusted-launch-vms-linux-851440285.md) | [azure-trusted-launch-vms-linux-851440285.yaml](azure-trusted-launch-vms-linux-851440285.yaml) |
 | backup-confidential-vms-with-cmk-638185403 | evidence_only | [backup-confidential-vms-with-cmk-638185403.md](backup-confidential-vms-with-cmk-638185403.md) | [backup-confidential-vms-with-cmk-638185403.yaml](backup-confidential-vms-with-cmk-638185403.yaml) |
+| bing-docs-272527824 | evidence_only | [bing-docs-272527824.md](bing-docs-272527824.md) | [bing-docs-272527824.yaml](bing-docs-272527824.yaml) |
+| bingmaps-docs-123189616 | evidence_only | [bingmaps-docs-123189616.md](bingmaps-docs-123189616.md) | [bingmaps-docs-123189616.yaml](bingmaps-docs-123189616.yaml) |
+| bot-docs-92103479 | evidence_only | [bot-docs-92103479.md](bot-docs-92103479.md) | [bot-docs-92103479.yaml](bot-docs-92103479.yaml) |
+| botbuilder-dotnet-129149816 | evidence_only | [botbuilder-dotnet-129149816.md](botbuilder-dotnet-129149816.md) | [botbuilder-dotnet-129149816.yaml](botbuilder-dotnet-129149816.yaml) |
+| cloud-adoption-framework-202399660 | evidence_only | [cloud-adoption-framework-202399660.md](cloud-adoption-framework-202399660.md) | [cloud-adoption-framework-202399660.yaml](cloud-adoption-framework-202399660.yaml) |
+| cloud-developer-advocates-103338011 | evidence_only | [cloud-developer-advocates-103338011.md](cloud-developer-advocates-103338011.md) | [cloud-developer-advocates-103338011.yaml](cloud-developer-advocates-103338011.yaml) |
 | cloudappsecuritydocs-70624749 | evidence_only | [cloudappsecuritydocs-70624749.md](cloudappsecuritydocs-70624749.md) | [cloudappsecuritydocs-70624749.yaml](cloudappsecuritydocs-70624749.yaml) |
 | cntk-89207175 | evidence_only | [cntk-89207175.md](cntk-89207175.md) | [cntk-89207175.yaml](cntk-89207175.yaml) |
+| codecoverage-yaml-samples-201022357 | evidence_only | [codecoverage-yaml-samples-201022357.md](codecoverage-yaml-samples-201022357.md) | [codecoverage-yaml-samples-201022357.yaml](codecoverage-yaml-samples-201022357.yaml) |
+| cognitive-toolkit-docs-86003194 | evidence_only | [cognitive-toolkit-docs-86003194.md](cognitive-toolkit-docs-86003194.md) | [cognitive-toolkit-docs-86003194.yaml](cognitive-toolkit-docs-86003194.yaml) |
 | communitytoolkit-447368318 | evidence_only | [communitytoolkit-447368318.md](communitytoolkit-447368318.md) | [communitytoolkit-447368318.yaml](communitytoolkit-447368318.yaml) |
 | console-docs-65402701 | evidence_only | [console-docs-65402701.md](console-docs-65402701.md) | [console-docs-65402701.yaml](console-docs-65402701.yaml) |
 | contribute-114027797 | evidence_only | [contribute-114027797.md](contribute-114027797.md) | [contribute-114027797.yaml](contribute-114027797.yaml) |

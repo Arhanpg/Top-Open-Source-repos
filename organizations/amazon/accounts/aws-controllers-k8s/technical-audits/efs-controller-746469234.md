@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T08:53:58+00:00
+- Generated: 2026-12-17T01:54:22+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, test/e2e/requirements.txt
 - Sampled source files: cmd/controller/main.go, pkg/resource/access_point/delta.go, pkg/resource/access_point/descriptor.go, pkg/resource/access_point/hooks.go
 - Git tree state: captured
-- Evidence fingerprint: 3db1835bf7b199c3cfaf4f6f1608460f9450fd7591d541a7ee0b7aba1f25db0e
+- Evidence fingerprint: 1407740725e8fb14b9afa74a5edc7cae6b7b2e7c6a0f59f81f1b6d211314e334
 
 ## Unverified / unknown
 

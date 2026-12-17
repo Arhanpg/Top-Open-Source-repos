@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:31:06+00:00'
+evidence_fingerprint: fcd914307a3b22cd8ea8b755e1e4a2015925bb5e437e2cc69bccbbe2c61737a2
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/s3-inventory-usage-examples
+  repository_id: 100063430
+  url: https://github.com/amazon-archives/s3-inventory-usage-examples
+  description: Examples demonstrating how to use Amazon S3 Inventory to analyze your S3 storage using Spark and
+    EMR.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-03-04T21:57:41Z'
+  stars: 20
+  readme_url: https://github.com/amazon-archives/s3-inventory-usage-examples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3674eb8edb558f023317a7a19734f94fc226640a
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/com/aws/services/s3/inventory/rrs/ArgumentParser.java
+  - src/com/aws/services/s3/inventory/rrs/BucketKey.java
+  - src/com/aws/services/s3/inventory/rrs/CachedS3ClientFactory.java
+  - src/com/aws/services/s3/inventory/rrs/ChecksumMismatchException.java
+  repository_tree:
+    status: captured
+    sha: 8f1056700a9ef02383558af44d3383db2fca6ab7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Create Spark applications to analyze the Amazon S3 Inventory and run on Amazon EMR.
+  why_used: Examples demonstrating how to use Amazon S3 Inventory to analyze your S3 storage using Spark and EMR.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - S3StorageInventoryExternalExamples
+    - aws-java-sdk
+    - aws-java-sdk-bom
+    - aws-java-sdk-s3
+    - commons-cli
+    - commons-codec
+    - commons-csv
+    - hamcrest-all
+    - jackson-annotations
+    - jackson-databind
+    - jackson-dataformat-csv
+    - junit
+    - maven-assembly-plugin
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - mockito-core
+    - spark-core
+    - spark-core_2.11
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/com/aws/services/s3/inventory/rrs/ArgumentParser.java,
+    src/com/aws/services/s3/inventory/rrs/BucketKey.java, src/com/aws/services/s3/inventory/rrs/CachedS3ClientFactory.java,
+    src/com/aws/services/s3/inventory/rrs/ChecksumMismatchException.java'
+  setup_and_usage:
+  - '**S3 Inventory Usage with Spark and EMR**: Create Spark applications to analyze the Amazon S3 Inventory and
+    run on Amazon EMR.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/s3-inventory-usage-examples/blob/master/README.md
+  path: README.md
+  blob_sha: 3674eb8edb558f023317a7a19734f94fc226640a
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: a3b9c2fb713024017c69777c5dfeec98b9eeaf29
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 73628
+- type: Git tree
+  status: captured
+  sha: 8f1056700a9ef02383558af44d3383db2fca6ab7
+  truncated: false
+- type: source_file
+  path: src/com/aws/services/s3/inventory/rrs/ArgumentParser.java
+  blob_sha: 096d44394293d04db00f1bbb4ceaf1453b2f29d8
+  retrieved: true
+- type: source_file
+  path: src/com/aws/services/s3/inventory/rrs/BucketKey.java
+  blob_sha: 5a15eefbbad99aa8617364eb723b50c238389784
+  retrieved: true
+- type: source_file
+  path: src/com/aws/services/s3/inventory/rrs/CachedS3ClientFactory.java
+  blob_sha: 7127e91fffea96eeba8a09dfc15d63b635389942
+  retrieved: true
+- type: source_file
+  path: src/com/aws/services/s3/inventory/rrs/ChecksumMismatchException.java
+  blob_sha: eddff473aa2db82a0f574eaa53802dbfe3e9929a
+  retrieved: true

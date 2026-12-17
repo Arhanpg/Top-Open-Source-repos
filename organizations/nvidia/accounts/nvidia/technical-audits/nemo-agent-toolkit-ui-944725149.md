@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:12:08+00:00
+- Generated: 2026-12-17T01:39:50+00:00
 
 ## Project purpose
 
@@ -67,7 +67,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, package.json
 - Sampled source files: components/Buttons/SidebarActionButton/index.ts, components/Folder/index.ts, components/MCP/index.ts, components/Search/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 0da9a04f08f0051b64bdcef0eb122415682318c96cb3c2d9d8e173a608f766ef
+- Evidence fingerprint: 0932967c687046ff2ae829d4a4c8ab7d2933992a71942afc7721cdd1f5633ec2
 
 ## Unverified / unknown
 

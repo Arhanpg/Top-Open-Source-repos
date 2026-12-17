@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-09T00:44:44+00:00'
-evidence_fingerprint: 2763f769802ca5e6b2bed23e88fc2ec182d519443b7377e3adc985afb0a22c88
+generated_at: '2026-12-17T01:37:47+00:00'
+evidence_fingerprint: a5662225f4e4ef57bd94e3fcf0dfd3fb12e5e5ee0a3dfdef2e800aa2b399169c
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -14,70 +14,82 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-06T05:29:33Z'
+  pushed_at: '2026-12-11T00:37:24Z'
   stars: 143
   readme_url: https://github.com/GoogleCloudPlatform/apigee-samples/blob/main/README.md
   readme_path: README.md
-  readme_sha: bd2c24d440c887ebd4dcb15769adb502b193c8d9
+  readme_sha: 009f163aaf1ea506af29140e3e4bf8e98432b260
   manifest_paths:
-  - apigee-mcp/Dockerfile
-  - apigee-mcp/package.json
-  - apiproduct-operations/package.json
-  - authorize-idp-access-tokens/package.json
-  - basic-caching/package.json
-  - basic-quota/package.json
+  - deploy-apigee-config/pom.xml
+  - deploy-apigee-proxy/pom.xml
+  - deploy-apigee-sharedflow/pom.xml
+  - grpc/Dockerfile
+  - cel-evaluator/callout/pom.xml
+  - cloud-functions/app/package.json
   source_files_inspected:
-  - apigee-mcp/src/index.ts
   - cloud-functions/app/app.js
   - cloud-run/app/app.js
   - grpc-web/app/cmd/main.go
+  - apihub-plugins/azure/apim/src/functions/onrampApimSync.js
   repository_tree:
     status: captured
-    sha: c865ccb199e0c0ec61274fd6897ceacc017ce10a
+    sha: 38ef2a051bc5f072e7baa2926c51f69e7b663b5d
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: '---'
+  purpose: Ready-to-run configuration examples for **Apigee** covering API security, AI Gateway and LLM governance,
+    Model Context Protocol (MCP) tool controls, API hub discovery, observability, and CI/CD automation. Every sample
+    is self-contained so you can deploy, trace, test, and tear down individual capabilities in minutes, or pair
+    them with portable **Apigee Agent Skills** so your AI coding assistant builds custom proxies with you.
   why_used: A repo for Apigee X/hybrid samples
   core_features: []
   technology_stack:
     languages:
     - Shell
     - Jupyter Notebook
-    - JavaScript
-    - TypeScript
-    - Gherkin
-    - Java
     - Python
+    - JavaScript
+    - Java
     - Go
-    - Dockerfile
     - Bicep
-    - XSLT
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
-    - '@cucumber/cucumber'
-    - '@modelcontextprotocol/sdk'
-    - '@types/express'
-    - '@types/js-yaml'
-    - '@types/node'
-    - apickli
-    - apigeelint
-    - axios
-    - express
-    - js-yaml
-    - openapi-types
-    - typescript
-    - zod
+    - '@google-cloud/functions-framework'
+    - apigee-config-maven-plugin
+    - apigee-edge-maven-plugin
+    - cel
+    - cel-evaluator
+    - checker-qual
+    - error_prone_annotations
+    - expressions
+    - j2objc-annotations
+    - jsr305
+    - junit
+    - maven-antrun-plugin
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-jar-plugin
+    - maven-resources-plugin
+    - message-flow
+    - mockito-core
+    - replacer
+    - sample-config-cicd
+    - sample-hello-cicd
+    - sample-hello-cicd-sf
     build_and_package_tools:
     - Docker build configuration
     - npm-compatible manifest
+    - Maven project manifest
     runtimes: []
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: apigee-mcp/src/index.ts,
-    cloud-functions/app/app.js, cloud-run/app/app.js, grpc-web/app/cmd/main.go'
-  setup_and_usage: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cloud-functions/app/app.js,
+    cloud-run/app/app.js, grpc-web/app/cmd/main.go, apihub-plugins/azure/apim/src/functions/onrampApimSync.js'
+  setup_and_usage:
+  - 'Quickstart (5 Minutes): > **Prerequisites:** A Google Cloud project with Apigee and external routing configured,
+    plus gcloud, curl, and jq (all pre-installed in Google Cloud Shell).'
   limitations: []
   unknowns:
   - Semantic feature and architecture interpretation is pending.
@@ -87,62 +99,59 @@ evidence_sources:
 - type: README
   url: https://github.com/GoogleCloudPlatform/apigee-samples/blob/main/README.md
   path: README.md
-  blob_sha: bd2c24d440c887ebd4dcb15769adb502b193c8d9
+  blob_sha: 009f163aaf1ea506af29140e3e4bf8e98432b260
   retrieved: true
 - type: manifest
-  path: apigee-mcp/Dockerfile
-  blob_sha: ec6ec35ac2ad524fef7ed3806882e1fd94fb6d9b
+  path: deploy-apigee-config/pom.xml
+  blob_sha: 6a9af6733c3a7019a0eaa39ec7ae2bdc7b90d5ce
   retrieved: true
 - type: manifest
-  path: apigee-mcp/package.json
-  blob_sha: f2988ef29e90fa8dd3b396265aa5aef62eb7af4e
+  path: deploy-apigee-proxy/pom.xml
+  blob_sha: 098afd74ecb8f1b654dcc2cb3f7cb2b75801b910
   retrieved: true
 - type: manifest
-  path: apiproduct-operations/package.json
-  blob_sha: 6e8b38a099d6ea2f5f331a7f42a6a6d78d52ae87
+  path: deploy-apigee-sharedflow/pom.xml
+  blob_sha: 1efbffc24b46cabd5830fd09301e2a8d6ce37baf
   retrieved: true
 - type: manifest
-  path: authorize-idp-access-tokens/package.json
-  blob_sha: 1a0f328552648d15540c4362f16d8d9b4ebb1f6b
+  path: grpc/Dockerfile
+  blob_sha: d6d5676d14cd3b9e6bc0ba8aeb32b23173157ae1
   retrieved: true
 - type: manifest
-  path: basic-caching/package.json
-  blob_sha: fb31f4d4c37eac5a63d4df8bd0809d9cf3e61cee
+  path: cel-evaluator/callout/pom.xml
+  blob_sha: 9290fcfec3c29d5a99d231d82d6439b14f678ec4
   retrieved: true
 - type: manifest
-  path: basic-quota/package.json
-  blob_sha: 3878f60fb8fd44c4adc0ad1b4c95da523ffe2c58
+  path: cloud-functions/app/package.json
+  blob_sha: a4678c8a9bd3b3a0d2e9761615b5b8002fa83d43
   retrieved: true
 - type: GitHub Languages API
   values:
-    Shell: 493259
-    Jupyter Notebook: 247647
-    JavaScript: 118736
-    TypeScript: 62053
-    Gherkin: 30657
-    Java: 18332
-    Python: 17680
+    Shell: 778800
+    Jupyter Notebook: 238591
+    Python: 150413
+    JavaScript: 72613
+    Java: 51066
     Go: 9336
-    Dockerfile: 7460
     Bicep: 5900
-    XSLT: 1061
+    Dockerfile: 5190
 - type: Git tree
   status: captured
-  sha: c865ccb199e0c0ec61274fd6897ceacc017ce10a
+  sha: 38ef2a051bc5f072e7baa2926c51f69e7b663b5d
   truncated: false
 - type: source_file
-  path: apigee-mcp/src/index.ts
-  blob_sha: b0121165282b426b1da0b83117f3448f197aaded
-  retrieved: true
-- type: source_file
   path: cloud-functions/app/app.js
-  blob_sha: 7bb2d52645bc0df93baadd5cfb1a5c6b11bde404
+  blob_sha: 6a78ebd16cba5691282729913bcd495b9198b8c4
   retrieved: true
 - type: source_file
   path: cloud-run/app/app.js
-  blob_sha: 815d3d510645dfe946eaa023f57a7cc17d55a391
+  blob_sha: aa1000ca6a7668299036635b4c13e687c336f72a
   retrieved: true
 - type: source_file
   path: grpc-web/app/cmd/main.go
   blob_sha: 1e2d4e449e72552bdf5b760bf84c038efcbf0e7b
+  retrieved: true
+- type: source_file
+  path: apihub-plugins/azure/apim/src/functions/onrampApimSync.js
+  blob_sha: 45b87d707a8f8a7c29304c645fef8362fe34087f
   retrieved: true

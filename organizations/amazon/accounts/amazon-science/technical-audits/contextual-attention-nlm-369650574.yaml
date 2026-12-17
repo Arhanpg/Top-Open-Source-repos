@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:34:42+00:00'
+evidence_fingerprint: 12cb445908db176b3445d56b200c72b60f41184c1d9c10bcc26c25883be7d3bd
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/contextual-attention-nlm
+  repository_id: 369650574
+  url: https://github.com/amazon-science/contextual-attention-nlm
+  description: Accompanying code for paper "Attention-Based Contextual Language Model Adaptation for Speech Recognition",
+    submitted to ACL 2021.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-25T02:05:46Z'
+  stars: 14
+  readme_url: https://github.com/amazon-science/contextual-attention-nlm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b961f41c86b8662286c5b0be0d096e717c0af2b7
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/__init__.py
+  - src/data.py
+  - src/loss.py
+  - src/metadata.py
+  repository_tree:
+    status: captured
+    sha: b4126b798aaa2e39a7be1c8ad16636db4a5df2ca
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project provides the source to reproduce the main methods of the paper "Attention-Based Contextual
+    Language Model Adaptation for Speech Recognition", submitted to ACL 2021. This codebase also implements additional
+    functionality that was not explicitly described in the paper, such as experimental methods for combining multiple
+    types of non-linguistic context together (e.g. geo-location, and datetime).
+  why_used: Accompanying code for paper "Attention-Based Contextual Language Model Adaptation for Speech Recognition",
+    submitted to ACL 2021.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - click
+    - protobuf
+    - pygeohash
+    - scipy
+    - sentencepiece
+    - tensorboard
+    - timezonefinder
+    - torch
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/data.py,
+    src/loss.py, src/metadata.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/contextual-attention-nlm/blob/main/README.md
+  path: README.md
+  blob_sha: b961f41c86b8662286c5b0be0d096e717c0af2b7
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 32a13bf3a22882479c5a529c10c8eb35dbd44480
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 66255
+- type: Git tree
+  status: captured
+  sha: b4126b798aaa2e39a7be1c8ad16636db4a5df2ca
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: 66a77fe22f2fcbfa4901fdbecae628bdfcfb1d44
+  retrieved: true
+- type: source_file
+  path: src/data.py
+  blob_sha: 4bf1bca2d1495cab3dfe450ee50694988c6d34e5
+  retrieved: true
+- type: source_file
+  path: src/loss.py
+  blob_sha: e7b4cf1fc9c386cdbe6cf63d22c268161d40e725
+  retrieved: true
+- type: source_file
+  path: src/metadata.py
+  blob_sha: 922b7fc5ee7e25b54fbfbeffc078a15b57ff83cc
+  retrieved: true

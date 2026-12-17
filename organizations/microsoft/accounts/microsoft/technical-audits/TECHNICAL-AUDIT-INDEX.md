@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-16T22:09:42+00:00
+Updated: 2026-12-17T01:57:20+00:00
 
 ## Status counts
 
-- evidence_only: 158
+- evidence_only: 159
 - manual_reviewed: 3
 
 ## Repository dossiers
@@ -73,6 +73,7 @@ Updated: 2026-12-16T22:09:42+00:00
 | agentasjudge-1000105387 | evidence_only | [agentasjudge-1000105387.md](agentasjudge-1000105387.md) | [agentasjudge-1000105387.yaml](agentasjudge-1000105387.yaml) |
 | agentevaluator-for-copilot-studio-1291443474 | evidence_only | [agentevaluator-for-copilot-studio-1291443474.md](agentevaluator-for-copilot-studio-1291443474.md) | [agentevaluator-for-copilot-studio-1291443474.yaml](agentevaluator-for-copilot-studio-1291443474.yaml) |
 | agenthosting-cli-1406409896 | evidence_only | [agenthosting-cli-1406409896.md](agenthosting-cli-1406409896.md) | [agenthosting-cli-1406409896.yaml](agenthosting-cli-1406409896.yaml) |
+| agentic-sdlc-1489751662 | evidence_only | [agentic-sdlc-1489751662.md](agentic-sdlc-1489751662.md) | [agentic-sdlc-1489751662.yaml](agentic-sdlc-1489751662.yaml) |
 | agentic-shiksha-1283702509 | evidence_only | [agentic-shiksha-1283702509.md](agentic-shiksha-1283702509.md) | [agentic-shiksha-1283702509.yaml](agentic-shiksha-1283702509.yaml) |
 | agenticcookbook-807060479 | evidence_only | [agenticcookbook-807060479.md](agenticcookbook-807060479.md) | [agenticcookbook-807060479.yaml](agenticcookbook-807060479.yaml) |
 | agentplatformadvisor-1204134887 | evidence_only | [agentplatformadvisor-1204134887.md](agentplatformadvisor-1204134887.md) | [agentplatformadvisor-1204134887.yaml](agentplatformadvisor-1204134887.yaml) |

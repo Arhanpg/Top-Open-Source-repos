@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-12T17:22:35+00:00'
-evidence_fingerprint: eb76f1277530589ec1841c415dc7cdb40694d7819b3cd2f31cb7b7ce9f550f25
+generated_at: '2026-12-17T01:49:19+00:00'
+evidence_fingerprint: 32e0e131c6ec6d556e8e9bc61fcf713800e5c68ade7b53db165b290e5e07b563
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T00:01:09Z'
-  stars: 120
+  pushed_at: '2026-12-08T20:14:00Z'
+  stars: 121
   readme_url: https://github.com/microsoft/Agents-M365Copilot/blob/main/README.md
   readme_path: README.md
   readme_sha: 60709792d7b5801d51f2bad60be2c4be7a654355
@@ -33,7 +33,7 @@ repository_metadata:
   - typescript/packages/agents-m365copilot-core/src/index.ts
   repository_tree:
     status: captured
-    sha: 4860cd40a7a45eade40a518c76c04ab408f1267b
+    sha: 86de153a3c162c0716460affa630c2d08fe53ade
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -44,9 +44,9 @@ analysis:
   core_features: []
   technology_stack:
     languages:
-    - C#
     - Python
     - TypeScript
+    - C#
     - JavaScript
     - Batchfile
     - Makefile
@@ -125,11 +125,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: python/packages/microsoft_agents_m365copilot/pyproject.toml
-  blob_sha: 516296ece43aa133e127a5e76f12122fac89e104
+  blob_sha: 1f010a3da3413961d562a167e8fe17d96806daea
   retrieved: true
 - type: manifest
   path: python/packages/microsoft_agents_m365copilot_beta/pyproject.toml
-  blob_sha: e6b7e303be0984b835870cf5d7f17c711cdb57bc
+  blob_sha: 317913cdacb6d54ad827b5f766bc132af6d9871f
   retrieved: true
 - type: manifest
   path: python/packages/microsoft_agents_m365copilot_core/pyproject.toml
@@ -137,7 +137,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: typescript/packages/agents-m365copilot-beta/package.json
-  blob_sha: 93f7f6ae2b39e4a51ac2f172f2cc2379709419f0
+  blob_sha: 83b8f843cabcbf1b4fe14605fb1945d87b32fe14
   retrieved: true
 - type: manifest
   path: typescript/packages/agents-m365copilot-core/package.json
@@ -145,15 +145,15 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    C#: 33409522
-    Python: 25242515
-    TypeScript: 23225599
+    Python: 25361332
+    TypeScript: 23332626
+    C#: 236166
     JavaScript: 3658
     Batchfile: 760
     Makefile: 634
 - type: Git tree
   status: captured
-  sha: 4860cd40a7a45eade40a518c76c04ab408f1267b
+  sha: 86de153a3c162c0716460affa630c2d08fe53ade
   truncated: false
 - type: source_file
   path: typescript/packages/agents-m365copilot-core/src/adapter/index.ts

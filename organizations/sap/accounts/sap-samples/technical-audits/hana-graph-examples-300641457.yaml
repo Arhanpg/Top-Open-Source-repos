@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:46:53+00:00'
+evidence_fingerprint: 7de337aba8f754898573e862a2160d8c25cbcedf507a1afbecae0b27f4ff4314
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/hana-graph-examples
+  repository_id: 300641457
+  url: https://github.com/SAP-samples/hana-graph-examples
+  description: SAP HANA includes a graph engine for network analysis. The examples demonstrate the usage of built-in
+    algorithms, e.g. for path finding.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-12T10:33:13Z'
+  stars: 22
+  readme_url: https://github.com/SAP-samples/hana-graph-examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 733289126f086388fcfa6049fc9a28930fa1666f
+  manifest_paths:
+  - NOTEBOOKS/WELLINGTON_STORMWATER/requirements.txt
+  - NOTEBOOKS/LONDON/hana_ml_28/requirements.txt
+  source_files_inspected:
+  - NOTEBOOKS/LONDON/london_config.py
+  repository_tree:
+    status: captured
+    sha: b047370f77fdb15ef18bb0b40ed7d84e2f2f0819
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SAP HANA includes a graph engine for network analysis. The examples demonstrate the usage of built-in
+    algorithms, e.g. for path finding.
+  why_used: SAP HANA includes a graph engine for network analysis. The examples demonstrate the usage of built-in
+    algorithms, e.g. for path finding.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - geopandas
+    - hana-ml
+    - hdbcli
+    - keplergl
+    - matplotlib
+    - networkx
+    - numpy
+    - osmnx
+    - pandas
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: NOTEBOOKS/LONDON/london_config.py'
+  setup_and_usage:
+  - 'Download and Installation: The .sql scripts can just be copied to a SQL Editor and executed.'
+  limitations:
+  - 'Limitations: Some parts of the scripts may not run on older versions of SAP HANA Cloud - just make sure your
+    system is up-to-date.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/hana-graph-examples/blob/main/README.md
+  path: README.md
+  blob_sha: 733289126f086388fcfa6049fc9a28930fa1666f
+  retrieved: true
+- type: manifest
+  path: NOTEBOOKS/WELLINGTON_STORMWATER/requirements.txt
+  blob_sha: fdbdfe0b2485ce8e121137bb5385e07400bb7cd3
+  retrieved: true
+- type: manifest
+  path: NOTEBOOKS/LONDON/hana_ml_28/requirements.txt
+  blob_sha: cd16c676b04215028372696bc08eeba439946516
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 606442
+    Python: 7740
+- type: Git tree
+  status: captured
+  sha: b047370f77fdb15ef18bb0b40ed7d84e2f2f0819
+  truncated: false
+- type: source_file
+  path: NOTEBOOKS/LONDON/london_config.py
+  blob_sha: cb2aedc65f59d95f80b588cb482cb26386cdb447
+  retrieved: true

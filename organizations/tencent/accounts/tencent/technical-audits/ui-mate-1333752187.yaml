@@ -1,0 +1,170 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:47:11+00:00'
+evidence_fingerprint: 547c07ef0e3ed3a47938c471b1fed7349dbb86cdeb63ccb4520f0a8065c7eebc
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/UI-Mate
+  repository_id: 1333752187
+  url: https://github.com/Tencent/UI-Mate
+  description: Advancing Foundation GUI Agents with In-Context Demonstrations
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-01T04:30:35Z'
+  stars: 141
+  readme_url: https://github.com/Tencent/UI-Mate/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c38c6e1bb4bcdd158f3592c1903770e23cbcf99d
+  manifest_paths:
+  - osworker_bench/pyproject.toml
+  - osworker_bench/requirements.txt
+  - osworker_bench/desktop_env/controllers/setup.py
+  - osworker_bench/desktop_env/server/requirements.txt
+  - osworker_bench/CUA-Gym-Hub/websites/12306_mock/package.json
+  - osworker_bench/CUA-Gym-Hub/websites/adp_mock/package.json
+  source_files_inspected:
+  - osworker_bench/CUA-Gym-Hub/websites/asana_mock/src/types/index.ts
+  - osworker_bench/CUA-Gym-Hub/websites/canvas_mock/src/templates/index.js
+  - osworker_bench/CUA-Gym-Hub/websites/salesforce_mock/src/types/index.ts
+  - osworker_bench/CUA-Gym-Hub/websites/zhihu_mock/src/types/index.ts
+  repository_tree:
+    status: captured
+    sha: 2acdf0d2df38c1b4f9451f0b0ef5f3ac5c12dc3c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Show the workflow once. Let the agent adapt it to the task at hand.**'
+  why_used: Advancing Foundation GUI Agents with In-Context Demonstrations
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - TypeScript
+    - Python
+    - Shell
+    - HTML
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - Pillow
+    - PyAutoGUI
+    - PyYAML
+    - backoff
+    - eslint
+    - eslint-plugin-react-hooks
+    - eslint-plugin-react-refresh
+    - flask
+    - globals
+    - httpx
+    - huggingface_hub
+    - json_repair
+    - loguru
+    - lxml
+    - numpy
+    - openai
+    - python-dotenv
+    - python3-xlib
+    - react
+    - react-dom
+    - react-router-dom
+    - requests
+    - tiktoken
+    - vite
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: osworker_bench/CUA-Gym-Hub/websites/asana_mock/src/types/index.ts,
+    osworker_bench/CUA-Gym-Hub/websites/canvas_mock/src/templates/index.js, osworker_bench/CUA-Gym-Hub/websites/salesforce_mock/src/types/index.ts,
+    osworker_bench/CUA-Gym-Hub/websites/zhihu_mock/src/types/index.ts'
+  setup_and_usage:
+  - '💻 Example Usage: UI-Mate runs against any OpenAI-compatible endpoint. The two model families are'
+  - '💻 Example Usage: used differently, so each has its own walkthrough. Click a section to expand.'
+  - '💻 Example Usage: Runs on UI-Mate-9B or UI-Mate-27B, from an instruction and screenshots alone.'
+  - '💻 Example Usage: pip install openai pillow'
+  - 'Quick Start: 1. **Install & Launch**: Download the package for your operating system and open the UI-Mate desktop
+    client.'
+  - 'Quick Start: 2. **Configure Endpoint**: Set your model endpoint (e.g., http://127.0.0.1:8000/v1) and required
+    API keys in the settings panel. Serve UI-Mate-9B or UI-Mate-27B for instruction-only runs, or UI-Mate-democua-27B
+    if you plan to attach demonstrations.'
+  - 'Quick Start: 3. **Grant Permissions**: Ensure accessibility and screen-recording permissions are granted so
+    the agent can inspect UI elements and execute actions.'
+  - 'Quick Start: 4. **Execute Tasks**: Enter natural language instructions in the input bar to begin automated
+    workflows.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/UI-Mate/blob/main/README.md
+  path: README.md
+  blob_sha: c38c6e1bb4bcdd158f3592c1903770e23cbcf99d
+  retrieved: true
+- type: manifest
+  path: osworker_bench/pyproject.toml
+  blob_sha: 82b12d6a5971951fbaad15b96948618d5ae321fc
+  retrieved: true
+- type: manifest
+  path: osworker_bench/requirements.txt
+  blob_sha: e6e87ad18f83e895384757646791ef0eb14e0436
+  retrieved: true
+- type: manifest
+  path: osworker_bench/desktop_env/controllers/setup.py
+  blob_sha: ee44977a7b523d352e52cfed2fb6ff173e5b7543
+  retrieved: true
+- type: manifest
+  path: osworker_bench/desktop_env/server/requirements.txt
+  blob_sha: d40a5bf30ce583ba4043887d46fd6364d3a657e3
+  retrieved: true
+- type: manifest
+  path: osworker_bench/CUA-Gym-Hub/websites/12306_mock/package.json
+  blob_sha: ed2a85712c350a56209b05468444c084b3f6c307
+  retrieved: true
+- type: manifest
+  path: osworker_bench/CUA-Gym-Hub/websites/adp_mock/package.json
+  blob_sha: 61be9f0ce26069e7d9cebb5f5682bbd1a632c529
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 21949082
+    CSS: 1819118
+    TypeScript: 1597076
+    Python: 1452405
+    Shell: 92398
+    HTML: 47002
+    PowerShell: 8974
+- type: Git tree
+  status: captured
+  sha: 2acdf0d2df38c1b4f9451f0b0ef5f3ac5c12dc3c
+  truncated: false
+- type: source_file
+  path: osworker_bench/CUA-Gym-Hub/websites/asana_mock/src/types/index.ts
+  blob_sha: f35f69e9a8dd20e43495362d6d54705c52306374
+  retrieved: true
+- type: source_file
+  path: osworker_bench/CUA-Gym-Hub/websites/canvas_mock/src/templates/index.js
+  blob_sha: 7e8b59dd3e7e1fb516cd254dcf6bfaf109746522
+  retrieved: true
+- type: source_file
+  path: osworker_bench/CUA-Gym-Hub/websites/salesforce_mock/src/types/index.ts
+  blob_sha: 6ad6c7d32f30df8ba93fc00176829188fcc7fa09
+  retrieved: true
+- type: source_file
+  path: osworker_bench/CUA-Gym-Hub/websites/zhihu_mock/src/types/index.ts
+  blob_sha: 81444013a451422195cf04b682186b3ab3fd58f9
+  retrieved: true

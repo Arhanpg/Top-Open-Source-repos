@@ -1,0 +1,69 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:57:01+00:00'
+evidence_fingerprint: d52dc135a51e365b346e636a77f2e583f3cbcfcd97569e5e5548a1efb0f8504b
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-taskqueue-counter
+  repository_id: 17200793
+  url: https://github.com/GoogleCloudPlatform/appengine-taskqueue-counter
+  description: A simple counter with App Engine taskqueue
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-01-19T17:52:32Z'
+  stars: 7
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-taskqueue-counter/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 95410b0109668054a2fdb30ac69fd7a71bde83c6
+  manifest_paths: []
+  source_files_inspected:
+  - main.py
+  repository_tree:
+    status: captured
+    sha: a8cc2e3f10c921f3b614bf78e788ad0fee6ba683
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: appengine-taskqueue-counter ===========================
+  why_used: A simple counter with App Engine taskqueue
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-taskqueue-counter/blob/master/README.md
+  path: README.md
+  blob_sha: 95410b0109668054a2fdb30ac69fd7a71bde83c6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1222
+    HTML: 297
+- type: Git tree
+  status: captured
+  sha: a8cc2e3f10c921f3b614bf78e788ad0fee6ba683
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: c1d62c592894e6aa4b3d6d29915206fa826d2eb3
+  retrieved: true

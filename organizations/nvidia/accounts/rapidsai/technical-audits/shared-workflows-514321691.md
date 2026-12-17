@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-11T11:12:51+00:00
+- Generated: 2026-12-17T01:56:05+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/rapidsai/shared-workflows/blob/main/README.md
-- README SHA: f71109f74243f49e4b198ba03d5608209a0354de
+- README SHA: 35bd1704d2261def41c3327de50716d50d8e50a6
 - Manifests: none
 - Sampled source files: ci/maven-publish/argparse.sh, ci/maven-publish/maven_central_publish.sh, ci/maven-publish/maven_central_publish_steps.sh, ci/maven-publish/maven_snapshot_publish.sh
 - Git tree state: captured
-- Evidence fingerprint: fbe3c1838936f738c182b07b33e0d59786135e8ee405b19962a47343a20efa07
+- Evidence fingerprint: 55e6cc738ac7367cf94b10b7cdcb1f88dd67e4792ef1f3ccdc5e7a07eb0e5a5a
 
 ## Unverified / unknown
 

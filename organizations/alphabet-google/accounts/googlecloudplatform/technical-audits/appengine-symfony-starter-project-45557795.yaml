@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:53:50+00:00'
+evidence_fingerprint: 7493551835c148d7a4dac5aaf019e477c6b67c07cabcb71e98b7e55c3eafa8dc
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-symfony-starter-project
+  repository_id: 45557795
+  url: https://github.com/GoogleCloudPlatform/appengine-symfony-starter-project
+  description: Symfony Starter Project on Google App Engine
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-02-01T20:20:36Z'
+  stars: 43
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-symfony-starter-project/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 91675633061ed17d6cbe9cf34ff6de6799d87383
+  manifest_paths:
+  - composer.json
+  source_files_inspected:
+  - app/AppCache.php
+  - app/AppKernel.php
+  - src/AppEngine/Cache/Adapter/MemcachedAdapter.php
+  - src/AppEngine/HelloWorldBundle/AppEngineHelloWorldBundle.php
+  repository_tree:
+    status: captured
+    sha: 63c54505aa27fc8db19969d6bd706f823c02a6da
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is no longer actively developed or maintained.
+  why_used: Symfony Starter Project on Google App Engine
+  core_features: []
+  technology_stack:
+    languages:
+    - PHP
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - doctrine/annotations
+    - sensio/distribution-bundle
+    - sensio/framework-extra-bundle
+    - symfony/console
+    - symfony/monolog-bundle
+    - symfony/symfony
+    build_and_package_tools:
+    - Composer manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/AppCache.php,
+    app/AppKernel.php, src/AppEngine/Cache/Adapter/MemcachedAdapter.php, src/AppEngine/HelloWorldBundle/AppEngineHelloWorldBundle.php'
+  setup_and_usage:
+  - 'Installation: Install this via [composer][composer]. Follow the'
+  - 'Installation: [installation instructions][composer_install] if you do not already have'
+  - 'Installation: Once composer is installed, execute the following command to create this project:'
+  - 'Installation: composer create-project google/appengine-symfony-starter-project'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-symfony-starter-project/blob/master/README.md
+  path: README.md
+  blob_sha: 91675633061ed17d6cbe9cf34ff6de6799d87383
+  retrieved: true
+- type: manifest
+  path: composer.json
+  blob_sha: 1797a4b0ff3076de8610b3b776f08a0861331304
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PHP: 15928
+    HTML: 464
+- type: Git tree
+  status: captured
+  sha: 63c54505aa27fc8db19969d6bd706f823c02a6da
+  truncated: false
+- type: source_file
+  path: app/AppCache.php
+  blob_sha: 8574090d4a6ff820fd94b9476dd8f1e0cdeeb5a0
+  retrieved: true
+- type: source_file
+  path: app/AppKernel.php
+  blob_sha: 732f1ef34b5d482a9b797fd0afa18936b3b4b4a1
+  retrieved: true
+- type: source_file
+  path: src/AppEngine/Cache/Adapter/MemcachedAdapter.php
+  blob_sha: e8c72d70d40014b7ecb6983d57bdb4c8f8054a61
+  retrieved: true
+- type: source_file
+  path: src/AppEngine/HelloWorldBundle/AppEngineHelloWorldBundle.php
+  blob_sha: 57a41b5c0a06d5709c163b034b58ac957aaf0fcc
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T13:01:23+00:00
+- Generated: 2026-12-17T01:55:59+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, requirements.txt, app/CMakeLists.txt, docker/Dockerfile, examples/CMakeLists.txt, proto/CMakeLists.txt
 - Sampled source files: app/main.cpp, app/bench.cpp, app/bench.h, app/bench_asr.cpp
 - Git tree state: captured
-- Evidence fingerprint: 994d4739cee522eab86eaab5476c5de1525c53ea3bc8a28a7f2a312f646212e8
+- Evidence fingerprint: 3280f148c9a237e6fc7ecd3134bd94c0626f1f91605f756579b0d6cee2dff308
 
 ## Unverified / unknown
 

@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-16T22:09:39+00:00
+Updated: 2026-12-17T01:57:32+00:00
 
 ## Status counts
 
-- evidence_only: 217
+- evidence_only: 225
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -227,5 +227,13 @@ Updated: 2026-12-16T22:09:39+00:00
 | aws-private-ca-user-guide-146626113 | evidence_only | [aws-private-ca-user-guide-146626113.md](aws-private-ca-user-guide-146626113.md) | [aws-private-ca-user-guide-146626113.yaml](aws-private-ca-user-guide-146626113.yaml) |
 | aws-proton-administrator-guide-321435372 | evidence_only | [aws-proton-administrator-guide-321435372.md](aws-proton-administrator-guide-321435372.md) | [aws-proton-administrator-guide-321435372.yaml](aws-proton-administrator-guide-321435372.yaml) |
 | aws-proton-user-guide-321439608 | evidence_only | [aws-proton-user-guide-321439608.md](aws-proton-user-guide-321439608.md) | [aws-proton-user-guide-321439608.yaml](aws-proton-user-guide-321439608.yaml) |
+| aws-request-signing-apache-interceptor-387861384 | evidence_only | [aws-request-signing-apache-interceptor-387861384.md](aws-request-signing-apache-interceptor-387861384.md) | [aws-request-signing-apache-interceptor-387861384.yaml](aws-request-signing-apache-interceptor-387861384.yaml) |
+| aws-resource-access-manager-user-guide-160720900 | evidence_only | [aws-resource-access-manager-user-guide-160720900.md](aws-resource-access-manager-user-guide-160720900.md) | [aws-resource-access-manager-user-guide-160720900.yaml](aws-resource-access-manager-user-guide-160720900.yaml) |
+| aws-resource-groups-user-guide-120384442 | evidence_only | [aws-resource-groups-user-guide-120384442.md](aws-resource-groups-user-guide-120384442.md) | [aws-resource-groups-user-guide-120384442.yaml](aws-resource-groups-user-guide-120384442.yaml) |
+| aws-robomaker-developer-guide-163226093 | evidence_only | [aws-robomaker-developer-guide-163226093.md](aws-robomaker-developer-guide-163226093.md) | [aws-robomaker-developer-guide-163226093.yaml](aws-robomaker-developer-guide-163226093.yaml) |
+| aws-ruby-developer-guide-67623203 | evidence_only | [aws-ruby-developer-guide-67623203.md](aws-ruby-developer-guide-67623203.md) | [aws-ruby-developer-guide-67623203.yaml](aws-ruby-developer-guide-67623203.yaml) |
+| aws-rust-developer-guide-v1-424716343 | evidence_only | [aws-rust-developer-guide-v1-424716343.md](aws-rust-developer-guide-v1-424716343.md) | [aws-rust-developer-guide-v1-424716343.yaml](aws-rust-developer-guide-v1-424716343.yaml) |
+| aws-sam-developer-guide-153688317 | evidence_only | [aws-sam-developer-guide-153688317.md](aws-sam-developer-guide-153688317.md) | [aws-sam-developer-guide-153688317.yaml](aws-sam-developer-guide-153688317.yaml) |
+| aws-sct-user-guide-114694414 | evidence_only | [aws-sct-user-guide-114694414.md](aws-sct-user-guide-114694414.md) | [aws-sct-user-guide-114694414.yaml](aws-sct-user-guide-114694414.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

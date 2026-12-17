@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-09T19:11:44+00:00'
-evidence_fingerprint: 7afc5470145fb6d43f8e5b7a6e06c9770275ce87ecf718e3d7847aa59d90a6c8
+generated_at: '2026-12-17T01:42:46+00:00'
+evidence_fingerprint: 89ab4f6f21c7a679c8c6d1a09177dbc6bcfd54c51195be746007c863d8598976
 repository_metadata:
   company: Microsoft
   account: dotnet
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-05T00:23:00Z'
-  stars: 1079
+  pushed_at: '2026-12-12T05:09:36Z'
+  stars: 1080
   readme_url: https://github.com/dotnet/crank/blob/main/README.md
   readme_path: README.md
   readme_sha: b381a5de8d260d42a524e745cef480dea1a8b827
@@ -25,10 +25,10 @@ repository_metadata:
   - src/Microsoft.Crank.Agent/CGroup.cs
   - src/Microsoft.Crank.Agent/CGroupV1.cs
   - src/Microsoft.Crank.Agent/CGroupV2.cs
-  - src/Microsoft.Crank.Agent/CompositeRelayServer.cs
+  - src/Microsoft.Crank.Agent/Controllers/HomeController.cs
   repository_tree:
     status: captured
-    sha: 7de961f16fd52a52768e7c4dfa6975fcca9de0a5
+    sha: 3429934adc49fa2930648f2b59c7506b37b17406
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -56,7 +56,7 @@ analysis:
     infrastructure: []
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Microsoft.Crank.Agent/CGroup.cs,
-    src/Microsoft.Crank.Agent/CGroupV1.cs, src/Microsoft.Crank.Agent/CGroupV2.cs, src/Microsoft.Crank.Agent/CompositeRelayServer.cs'
+    src/Microsoft.Crank.Agent/CGroupV1.cs, src/Microsoft.Crank.Agent/CGroupV2.cs, src/Microsoft.Crank.Agent/Controllers/HomeController.cs'
   setup_and_usage: []
   limitations: []
   unknowns:
@@ -75,7 +75,7 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    C#: 1333502
+    C#: 1381134
     PowerShell: 186367
     Shell: 149913
     Python: 17004
@@ -86,7 +86,7 @@ evidence_sources:
     Lua: 191
 - type: Git tree
   status: captured
-  sha: 7de961f16fd52a52768e7c4dfa6975fcca9de0a5
+  sha: 3429934adc49fa2930648f2b59c7506b37b17406
   truncated: false
 - type: source_file
   path: src/Microsoft.Crank.Agent/CGroup.cs
@@ -101,6 +101,6 @@ evidence_sources:
   blob_sha: cc3ab3f9476d2029f3a2fd66238c0c417a7082b8
   retrieved: true
 - type: source_file
-  path: src/Microsoft.Crank.Agent/CompositeRelayServer.cs
-  blob_sha: 22a77651866a9e76dfddd82ea0e0e62e54078dc9
+  path: src/Microsoft.Crank.Agent/Controllers/HomeController.cs
+  blob_sha: 3cb214bd48652d438ee9db2d66dfdac954cc0123
   retrieved: true

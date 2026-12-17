@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:43:51+00:00'
+evidence_fingerprint: 7dc1842a715c5f5c948b450beb1cf811db675d78caf1cadd7618535fd828eeeb
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/plantuml
+  repository_id: 1076897707
+  url: https://github.com/siemens/plantuml
+  description: Generate diagrams from textual description
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2025-10-15T14:59:52Z'
+  stars: 0
+  readme_url: https://github.com/siemens/plantuml/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a863ab47461ca1d94511dfdbd7ac8e7be85a46a1
+  manifest_paths:
+  - build.gradle.kts
+  - Dockerfile
+  - plantuml-asl/build.gradle.kts
+  - plantuml-bsd/build.gradle.kts
+  - plantuml-epl/build.gradle.kts
+  - plantuml-gplv2/build.gradle.kts
+  source_files_inspected:
+  - .github/actions/configure-workflow/src/main.ts
+  - .github/actions/configure-workflow/src/wait.ts
+  - src/main/java/com/plantuml/api/cheerpj/Base64OutputStream.java
+  - src/main/java/com/plantuml/api/cheerpj/JsonResult.java
+  repository_tree:
+    status: captured
+    sha: 49dff204d734dbbdfd484e7f8948a72095e1f7ff
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Generate UML diagrams from textual descriptions.
+  why_used: Generate diagrams from textual description
+  core_features:
+  - name: Hyperlinks and tooltips
+    description: Hyperlinks and tooltips
+    evidence:
+    - README.md#📣 Additional Features
+  - name: Rich text (Creole) with emoticons, unicode, and icons
+    description: Rich text (Creole) with emoticons, unicode, and icons
+    evidence:
+    - README.md#📣 Additional Features
+  - name: OpenIconic icons
+    description: OpenIconic icons
+    evidence:
+    - README.md#📣 Additional Features
+  technology_stack:
+    languages:
+    - Java
+    - JavaScript
+    - HTML
+    - Shell
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/actions/configure-workflow/src/main.ts,
+    .github/actions/configure-workflow/src/wait.ts, src/main/java/com/plantuml/api/cheerpj/Base64OutputStream.java,
+    src/main/java/com/plantuml/api/cheerpj/JsonResult.java'
+  setup_and_usage:
+  - '🚀 Getting Started: Whether you''re looking to use PlantUML as a standalone application or as a component in
+    your own project, getting started is simple. Check out the official PlantUML setup guide for instructions on
+    how to set up PlantUML on your system.'
+  limitations:
+  - '🛡 Security: See Security Policy and Security overview.'
+  - '🛡 Security: > PlantUML is **not** affected by the log4j vulnerability.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/plantuml/blob/master/README.md
+  path: README.md
+  blob_sha: a863ab47461ca1d94511dfdbd7ac8e7be85a46a1
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: 57936ffa6fe69468cc5774b50e88fb603c369a51
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 0d744cb4e4dadaed06cb78d8a6fb3ba03bd47dc3
+  retrieved: true
+- type: manifest
+  path: plantuml-asl/build.gradle.kts
+  blob_sha: e9fad013f39dc397708a7e5aae499e97f897d39e
+  retrieved: true
+- type: manifest
+  path: plantuml-bsd/build.gradle.kts
+  blob_sha: bf5cf88bbb690dcff085b26110b1b6d4a7580ecd
+  retrieved: true
+- type: manifest
+  path: plantuml-epl/build.gradle.kts
+  blob_sha: 1a47bff533127a605535e6e9475743d7ecf28dbc
+  retrieved: true
+- type: manifest
+  path: plantuml-gplv2/build.gradle.kts
+  blob_sha: 8f0ce255a3a98cb094d470fb7190495b3d19d8b1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 14816737
+    JavaScript: 15477
+    HTML: 7397
+    Shell: 5652
+    CSS: 2259
+    Dockerfile: 1603
+- type: Git tree
+  status: captured
+  sha: 49dff204d734dbbdfd484e7f8948a72095e1f7ff
+  truncated: false
+- type: source_file
+  path: .github/actions/configure-workflow/src/main.ts
+  blob_sha: 76d3fa92e767b4d986ca3245a6c74604a272a249
+  retrieved: true
+- type: source_file
+  path: .github/actions/configure-workflow/src/wait.ts
+  blob_sha: b169d9abc0d22a5e678503f3bfabbd34ccce588b
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/plantuml/api/cheerpj/Base64OutputStream.java
+  blob_sha: 5506e3a2a5cf4075965ad3396662516291712580
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/plantuml/api/cheerpj/JsonResult.java
+  blob_sha: c76fe641fe58f7459f67270015fa4022e8d311cd
+  retrieved: true

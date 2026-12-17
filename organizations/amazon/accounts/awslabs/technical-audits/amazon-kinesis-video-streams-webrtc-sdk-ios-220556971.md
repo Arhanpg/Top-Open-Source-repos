@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T02:52:11+00:00
+- Generated: 2026-12-17T01:45:18+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Swift/AWSKinesisVideoWebRTCDemoAppTests/ChannelConfigurationViewControllerTest.swift, Swift/AWSKinesisVideoWebRTCDemoAppTests/ConfirmSignUpViewControllerTests.swift, Swift/AWSKinesisVideoWebRTCDemoAppTests/EventTests.swift, Swift/AWSKinesisVideoWebRTCDemoAppTests/KVSSignerTests.swift
 - Git tree state: captured
-- Evidence fingerprint: b1257ce6c141f3f2645d4438488f336e3af08c932a21a3013cb8cc7c46d57cd9
+- Evidence fingerprint: c77d3791a8dbcb7678d74336b74ab0a351a8531920f3b2dce084718b913ca92c
 
 ## Unverified / unknown
 

@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-16T22:09:49+00:00
+Updated: 2026-12-17T01:57:24+00:00
 
 ## Status counts
 
-- evidence_only: 164
+- evidence_only: 172
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -174,9 +174,17 @@ Updated: 2026-12-16T22:09:49+00:00
 | tpat-464319944 | evidence_only | [tpat-464319944.md](tpat-464319944.md) | [tpat-464319944.yaml](tpat-464319944.yaml) |
 | tracemetis-1479369131 | evidence_only | [tracemetis-1479369131.md](tracemetis-1479369131.md) | [tracemetis-1479369131.yaml](tracemetis-1479369131.yaml) |
 | triplet-tuning-915977841 | evidence_only | [triplet-tuning-915977841.md](triplet-tuning-915977841.md) | [triplet-tuning-915977841.yaml](triplet-tuning-915977841.yaml) |
+| tscancode-32849372 | evidence_only | [tscancode-32849372.md](tscancode-32849372.md) | [tscancode-32849372.yaml](tscancode-32849372.yaml) |
 | tseer-125463234 | evidence_only | [tseer-125463234.md](tseer-125463234.md) | [tseer-125463234.yaml](tseer-125463234.yaml) |
 | tsifdef-1365170707 | evidence_only | [tsifdef-1365170707.md](tsifdef-1365170707.md) | [tsifdef-1365170707.yaml](tsifdef-1365170707.yaml) |
 | tstarbot1-162408157 | evidence_only | [tstarbot1-162408157.md](tstarbot1-162408157.md) | [tstarbot1-162408157.yaml](tstarbot1-162408157.yaml) |
 | tstarbot2-162408193 | evidence_only | [tstarbot2-162408193.md](tstarbot2-162408193.md) | [tstarbot2-162408193.yaml](tstarbot2-162408193.yaml) |
 | tstarbots-162408132 | evidence_only | [tstarbots-162408132.md](tstarbots-162408132.md) | [tstarbots-162408132.yaml](tstarbots-162408132.yaml) |
 | tsw-132575923 | evidence_only | [tsw-132575923.md](tsw-132575923.md) | [tsw-132575923.yaml](tsw-132575923.yaml) |
+| tubemq-207726223 | evidence_only | [tubemq-207726223.md](tubemq-207726223.md) | [tubemq-207726223.yaml](tubemq-207726223.yaml) |
+| turbotransformers-257236246 | evidence_only | [turbotransformers-257236246.md](turbotransformers-257236246.md) | [turbotransformers-257236246.yaml](turbotransformers-257236246.yaml) |
+| ucl-mpcomm-1318005868 | evidence_only | [ucl-mpcomm-1318005868.md](ucl-mpcomm-1318005868.md) | [ucl-mpcomm-1318005868.yaml](ucl-mpcomm-1318005868.yaml) |
+| ui-mate-1333752187 | evidence_only | [ui-mate-1333752187.md](ui-mate-1333752187.md) | [ui-mate-1333752187.yaml](ui-mate-1333752187.yaml) |
+| unified-audio-schema-1200229994 | evidence_only | [unified-audio-schema-1200229994.md](unified-audio-schema-1200229994.md) | [unified-audio-schema-1200229994.yaml](unified-audio-schema-1200229994.yaml) |
+| universal-audio-tokenizer-1250975162 | evidence_only | [universal-audio-tokenizer-1250975162.md](universal-audio-tokenizer-1250975162.md) | [universal-audio-tokenizer-1250975162.yaml](universal-audio-tokenizer-1250975162.yaml) |
+| unlua-202060771 | evidence_only | [unlua-202060771.md](unlua-202060771.md) | [unlua-202060771.yaml](unlua-202060771.yaml) |

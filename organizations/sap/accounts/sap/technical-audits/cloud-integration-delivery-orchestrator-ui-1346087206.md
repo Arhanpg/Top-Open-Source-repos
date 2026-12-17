@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T02:22:07+00:00
+- Generated: 2026-12-17T01:40:14+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json
 - Sampled source files: src/router/index.ts, src/bpmn/cpiCatalog.ts, src/bpmn/cpiConnectionMarkers.ts, src/bpmn/cpiIcons.ts
 - Git tree state: captured
-- Evidence fingerprint: f7acd879da483500242e9b02acccce1dde7da29ca51ef38091af9300eb8cbeb8
+- Evidence fingerprint: 9796714ed4a9f1dad9eee6bc4e66d5d14f32e2285029d137b666ddf48a7f91a2
 
 ## Unverified / unknown
 

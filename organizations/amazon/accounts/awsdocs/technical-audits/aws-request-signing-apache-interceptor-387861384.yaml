@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:31:53+00:00'
+evidence_fingerprint: 288d96db2f864015771efec41246b8a9702654e689a09e02c5cd0676fd25433b
+repository_metadata:
+  company: Amazon
+  account: awsdocs
+  full_name: awsdocs/aws-request-signing-apache-interceptor
+  repository_id: 387861384
+  url: https://github.com/awsdocs/aws-request-signing-apache-interceptor
+  description: This project provides an request signing interceptor for Amazon or AWS services making HttpRequests.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-07-27T18:17:25Z'
+  stars: 5
+  readme_url: https://github.com/awsdocs/aws-request-signing-apache-interceptor/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e4772a4a0c55b4c81cabea3bb569f667205f4f0d
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/io/github/acm19/aws/interceptor/http/AwsRequestSigningApacheInterceptor.java
+  repository_tree:
+    status: captured
+    sha: 27d65d0629dc818ec3e1c06887bb5cc9e2d4bf74
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository has been archived and is no longer maintained. Proceed with caution.
+  why_used: This project provides an request signing interceptor for Amazon or AWS services making HttpRequests.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - auth
+    - aws-request-signing-apache-interceptor
+    - bom
+    - httpclient
+    - junit-bom
+    - junit-jupiter-api
+    - junit-jupiter-engine
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - versions-maven-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/io/github/acm19/aws/interceptor/http/AwsRequestSigningApacheInterceptor.java'
+  setup_and_usage:
+  - 'Usage: Aws4Signer signer = Aws4Signer.create();'
+  - 'Usage: HttpRequestInterceptor interceptor = new AwsRequestSigningApacheInterceptor(serviceName, signer, credentialsProvider,
+    AWS_REGION);'
+  - 'Usage: .addInterceptorLast(interceptor)'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awsdocs/aws-request-signing-apache-interceptor/blob/main/README.md
+  path: README.md
+  blob_sha: e4772a4a0c55b4c81cabea3bb569f667205f4f0d
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 5608d4fdb7713e01373a1d10b9a9200d9965c279
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 23384
+- type: Git tree
+  status: captured
+  sha: 27d65d0629dc818ec3e1c06887bb5cc9e2d4bf74
+  truncated: false
+- type: source_file
+  path: src/main/java/io/github/acm19/aws/interceptor/http/AwsRequestSigningApacheInterceptor.java
+  blob_sha: 4c3b1907e869948a45a2bcf8815ba319d058c5a5
+  retrieved: true

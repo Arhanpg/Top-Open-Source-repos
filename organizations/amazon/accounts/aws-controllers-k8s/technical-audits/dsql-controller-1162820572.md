@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:16:41+00:00
+- Generated: 2026-12-17T01:34:58+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, test/e2e/requirements.txt
 - Sampled source files: cmd/controller/main.go, pkg/resource/cluster/delta.go, pkg/resource/cluster/descriptor.go, pkg/resource/cluster/hooks.go
 - Git tree state: captured
-- Evidence fingerprint: bdfa49cb0c56f62300c37d1d797aa62070b933c6d78f66e2ee321b29e70f272b
+- Evidence fingerprint: 29de0857761e0ab00cc17ae05cbdc69fea18f41b7a218f412027a6e1fb2e9a71
 
 ## Unverified / unknown
 

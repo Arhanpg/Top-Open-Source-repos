@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T02:22:01+00:00'
-evidence_fingerprint: 3d083e3e7e8382b8dc5727ebd6c8e7592e73d612a32ca1f843080db430a2a6eb
+generated_at: '2026-12-17T01:41:34+00:00'
+evidence_fingerprint: 25e15b30b654b7d68fd6b11ff37b2e10fab0b048497f0336418db18502f39d8f
 repository_metadata:
   company: Amazon
   account: aws-controllers-k8s
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T00:22:11Z'
+  pushed_at: '2026-12-12T18:51:03Z'
   stars: 44
   readme_url: https://github.com/aws-controllers-k8s/ec2-controller/blob/main/README.md
   readme_path: README.md
@@ -30,7 +30,7 @@ repository_metadata:
   - pkg/resource/capacity_reservation/hooks.go
   repository_tree:
     status: captured
-    sha: 4bada932893be5bcc0c3c0cdd559a8038bb79244
+    sha: aaf199798614c77f8fd1292cd58fec2424fe751a
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -155,7 +155,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 339cdc71e450c83b8919833268de3388e76546ab
+  blob_sha: 44818b3e4a4604821afe9facb30b7a1d77dfaaf3
   retrieved: true
 - type: manifest
   path: Makefile
@@ -167,14 +167,14 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 405106
-    Go: 283583
-    Go Template: 28663
+    Python: 405362
+    Go: 291612
+    Go Template: 28786
     Smarty: 28205
     Makefile: 734
 - type: Git tree
   status: captured
-  sha: 4bada932893be5bcc0c3c0cdd559a8038bb79244
+  sha: aaf199798614c77f8fd1292cd58fec2424fe751a
   truncated: false
 - type: source_file
   path: cmd/controller/main.go

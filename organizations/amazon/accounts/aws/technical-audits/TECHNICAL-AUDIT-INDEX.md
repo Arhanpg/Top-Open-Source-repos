@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-16T22:09:49+00:00
+Updated: 2026-12-17T01:57:28+00:00
 
 ## Status counts
 
-- evidence_only: 150
+- evidence_only: 151
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -116,6 +116,7 @@ Updated: 2026-12-16T22:09:49+00:00
 | aws-advanced-odbc-wrapper-1023848080 | evidence_only | [aws-advanced-odbc-wrapper-1023848080.md](aws-advanced-odbc-wrapper-1023848080.md) | [aws-advanced-odbc-wrapper-1023848080.yaml](aws-advanced-odbc-wrapper-1023848080.yaml) |
 | aws-advanced-python-wrapper-644880826 | evidence_only | [aws-advanced-python-wrapper-644880826.md](aws-advanced-python-wrapper-644880826.md) | [aws-advanced-python-wrapper-644880826.yaml](aws-advanced-python-wrapper-644880826.yaml) |
 | aws-advanced-ruby-driver-wrapper-1233308150 | evidence_only | [aws-advanced-ruby-driver-wrapper-1233308150.md](aws-advanced-ruby-driver-wrapper-1233308150.md) | [aws-advanced-ruby-driver-wrapper-1233308150.yaml](aws-advanced-ruby-driver-wrapper-1233308150.yaml) |
+| aws-advanced-rust-driver-wrapper-1245083160 | evidence_only | [aws-advanced-rust-driver-wrapper-1245083160.md](aws-advanced-rust-driver-wrapper-1245083160.md) | [aws-advanced-rust-driver-wrapper-1245083160.yaml](aws-advanced-rust-driver-wrapper-1245083160.yaml) |
 | aws-advanced-wrapper-docs-1366642691 | evidence_only | [aws-advanced-wrapper-docs-1366642691.md](aws-advanced-wrapper-docs-1366642691.md) | [aws-advanced-wrapper-docs-1366642691.yaml](aws-advanced-wrapper-docs-1366642691.yaml) |
 | aws-app-mesh-controller-for-k8s-174389100 | evidence_only | [aws-app-mesh-controller-for-k8s-174389100.md](aws-app-mesh-controller-for-k8s-174389100.md) | [aws-app-mesh-controller-for-k8s-174389100.yaml](aws-app-mesh-controller-for-k8s-174389100.yaml) |
 | aws-app-mesh-examples-158870838 | evidence_only | [aws-app-mesh-examples-158870838.md](aws-app-mesh-examples-158870838.md) | [aws-app-mesh-examples-158870838.yaml](aws-app-mesh-examples-158870838.yaml) |

@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:31:37+00:00'
+evidence_fingerprint: c16778aa4569d3323e76a04d4ca2ff9170389de96fa5b4065d59a0a522103527
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-elastic-cloud
+  repository_id: 404808139
+  url: https://github.com/aws-ia/terraform-elastic-cloud
+  description: ' Terraform module automates Elastic Cloud deployment and optional data migration to the AWS Cloud.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-23T17:57:24Z'
+  stars: 20
+  readme_url: https://github.com/aws-ia/terraform-elastic-cloud/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7d31d9d0c0544595c61e6c7b7f21280fba7281cc
+  manifest_paths: []
+  source_files_inspected:
+  - ec_rest_api.sh
+  - install_elastic_agent.sh
+  repository_tree:
+    status: captured
+    sha: 8d89a8f8e03991685bb5afc7d250f86f63101725
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This Terraform module automates your Elastic Cloud deployment and optional data migration to the AWS
+    Cloud. The deployment provisions the following components:'
+  why_used: Terraform module automates Elastic Cloud deployment and optional data migration to the AWS Cloud.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ec_rest_api.sh, install_elastic_agent.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-elastic-cloud/blob/main/README.md
+  path: README.md
+  blob_sha: 7d31d9d0c0544595c61e6c7b7f21280fba7281cc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 21944
+    Shell: 3528
+- type: Git tree
+  status: captured
+  sha: 8d89a8f8e03991685bb5afc7d250f86f63101725
+  truncated: false
+- type: source_file
+  path: ec_rest_api.sh
+  blob_sha: 9176c3fcb7cf6903bbaf4157fff0b003a9e88d48
+  retrieved: true
+- type: source_file
+  path: install_elastic_agent.sh
+  blob_sha: 212eccb9f466b51fa75341b5f3858144a8fe1b3f
+  retrieved: true

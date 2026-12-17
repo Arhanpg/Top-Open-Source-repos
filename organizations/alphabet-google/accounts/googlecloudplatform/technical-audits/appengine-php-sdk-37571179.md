@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:28:57+00:00
+- Generated: 2026-12-17T01:44:14+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: composer.json
 - Sampled source files: src/aliases.php, src/Api/api_base_pb.php, src/Api/AppIdentity/app_identity_service_pb.php, src/Api/AppIdentity/AppIdentityException.php
 - Git tree state: captured
-- Evidence fingerprint: 02cfaf6ee7a61a725dc32387a6599afa43f4cc6512402512fc7f21b0b856cc80
+- Evidence fingerprint: 4ce08db38c4beeb4ffe6561596487b52cee4189c112a1646de8d2e5a15357992
 
 ## Unverified / unknown
 

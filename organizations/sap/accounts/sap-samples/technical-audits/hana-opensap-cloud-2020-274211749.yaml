@@ -1,0 +1,186 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:56:31+00:00'
+evidence_fingerprint: b979e6c3da6c4f1b8a7998149eb4d095698a748bc6ba33eb8aec1c229174ad7d
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/hana-opensap-cloud-2020
+  repository_id: 274211749
+  url: https://github.com/SAP-samples/hana-opensap-cloud-2020
+  description: Exercise materials for openSAP courses targeted to application developers, SAP HANA developers, Cloud
+    Application Programming Model developers, and SAP Business Technology Platform developers.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T17:24:49Z'
+  stars: 81
+  readme_url: https://github.com/SAP-samples/hana-opensap-cloud-2020/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 96e954f7a24ab65543dbcb049c26bb06edbf8f50
+  manifest_paths:
+  - package.json
+  - app/package.json
+  - db/package.json
+  - user_db/package.json
+  - app/resources/pofiori/package.json
+  - app/resources/productsfiori/package.json
+  source_files_inspected:
+  - app/resources/exerciseAsync/index.js
+  - app/resources/exerciseChat/index.js
+  - app/resources/multiply/index.js
+  - app/resources/odataAdv/index.js
+  repository_tree:
+    status: captured
+    sha: 04397142155d1ab523e1152ccf753050798a3b07
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The change log describes notable changes in this package.
+  why_used: Exercise materials for openSAP courses targeted to application developers, SAP HANA developers, Cloud
+    Application Programming Model developers, and SAP Business Technology Platform developers.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CAP CDS
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cloudnative/health-connect'
+    - '@dynatrace/oneagent-sdk'
+    - '@graphql-tools/schema'
+    - '@sap/approuter'
+    - '@sap/audit-logging'
+    - '@sap/cds'
+    - '@sap/cds-odata-v2-adapter-proxy'
+    - '@sap/hana-client'
+    - '@sap/hdbext'
+    - '@sap/hdi-deploy'
+    - '@sap/html5-repo-mock'
+    - '@sap/logging'
+    - '@sap/textbundle'
+    - '@sap/ux-specification'
+    - '@sap/ux-ui5-tooling'
+    - '@sap/xsenv'
+    - '@sap/xssec'
+    - '@sapui5/ts-types'
+    - '@ui5/cli'
+    - '@ui5/fs'
+    - '@ui5/logger'
+    - accept-language-parser
+    - async
+    - body-parser
+    - chai
+    - chai-as-promised
+    - chai-subset
+    - compression
+    - dotenv
+    - elementtree
+    - event-loop-lag
+    - express
+    - express-graphql
+    - express-status-monitor
+    - fsevents
+    - graphql
+    - helmet
+    - jszip
+    - latest-version
+    - lodash.merge
+    - memory-cache
+    - node-xlsx
+    - node-zip
+    - odata2openapi
+    - opossum
+    - opossum-prometheus
+    - overload-protection
+    - passport
+    - pg
+    - rimraf
+    - sap-hdbext-promisfied
+    - sqlite3
+    - swagger-jsdoc
+    - swagger-ui-express
+    - swagger2openapi
+    - then-request
+    - uuid
+    - winston
+    - ws
+    - xmldoc
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/resources/exerciseAsync/index.js,
+    app/resources/exerciseChat/index.js, app/resources/multiply/index.js, app/resources/odataAdv/index.js'
+  setup_and_usage:
+  - 'Download and Installation: SAP HANA Cloud trial startup instructions:'
+  - 'Download and Installation: - @sap Node.js packages have moved from to the default registry . As future versions
+    of @sap modules are going to be published only there, please make sure to adjust your registry with:'
+  - 'Download and Installation: npm config delete @sap:registry'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/hana-opensap-cloud-2020/blob/main/README.md
+  path: README.md
+  blob_sha: 96e954f7a24ab65543dbcb049c26bb06edbf8f50
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 84a65fb69c413cc0fc21e712200c3760a6d843cd
+  retrieved: true
+- type: manifest
+  path: app/package.json
+  blob_sha: 4d69f3ede9748c754c3dd652aefdaf407872b6c1
+  retrieved: true
+- type: manifest
+  path: db/package.json
+  blob_sha: f79e35081058e7b8846b217c12ac925f94f01cd2
+  retrieved: true
+- type: manifest
+  path: user_db/package.json
+  blob_sha: f79e35081058e7b8846b217c12ac925f94f01cd2
+  retrieved: true
+- type: manifest
+  path: app/resources/pofiori/package.json
+  blob_sha: 0eac65a204a27406f163d60fe2b64cd2b17163c2
+  retrieved: true
+- type: manifest
+  path: app/resources/productsfiori/package.json
+  blob_sha: f9b8e9429ca3ae3ae9baac344985589a14764b2f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 383218
+    CAP CDS: 64913
+    HTML: 56751
+    CSS: 455
+- type: Git tree
+  status: captured
+  sha: 04397142155d1ab523e1152ccf753050798a3b07
+  truncated: false
+- type: source_file
+  path: app/resources/exerciseAsync/index.js
+  blob_sha: 13d4ad0fbe32dd8d71c32fe1eb247c21f6d257b4
+  retrieved: true
+- type: source_file
+  path: app/resources/exerciseChat/index.js
+  blob_sha: 13d4ad0fbe32dd8d71c32fe1eb247c21f6d257b4
+  retrieved: true
+- type: source_file
+  path: app/resources/multiply/index.js
+  blob_sha: 13d4ad0fbe32dd8d71c32fe1eb247c21f6d257b4
+  retrieved: true
+- type: source_file
+  path: app/resources/odataAdv/index.js
+  blob_sha: 13d4ad0fbe32dd8d71c32fe1eb247c21f6d257b4
+  retrieved: true

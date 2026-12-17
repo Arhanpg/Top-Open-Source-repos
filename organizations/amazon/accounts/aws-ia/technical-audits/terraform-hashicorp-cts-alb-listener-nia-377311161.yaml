@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:38:25+00:00'
+evidence_fingerprint: 1b8b1fde90c1740ce26b2d1286fea413d552397fed3b710624a588bce12b2159
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/terraform-hashicorp-cts-alb_listener-nia
+  repository_id: 377311161
+  url: https://github.com/aws-ia/terraform-hashicorp-cts-alb_listener-nia
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-03-27T19:35:22Z'
+  stars: 2
+  readme_url: https://github.com/aws-ia/terraform-hashicorp-cts-alb_listener-nia/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6d1b27350767056d9d7d3851482a35e153efa80d
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: ee98c498ec0ece048bc367527ee1dcb2c1609b24
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Consul-Terraform-Sync (CTS) module creates a listener rule and target group for an Application Load
+    Balancer. When the rule condition is met, traffic is forwarded to a Consul ingress gateway.
+  why_used: The Consul-Terraform-Sync (CTS) module creates a listener rule and target group for an Application Load
+    Balancer. When the rule condition is met, traffic is forwarded to a Consul ingress gateway.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: The module primarily uses Consul-Terraform-Sync user metadata'
+  - 'Usage: to build the listener rule conditions to the Consul ingress gateway'
+  - 'Usage: You can use this module in Consul-Terraform-Sync with a service'
+  - 'Usage: configuration for the Consul ingress gateway, any of its services'
+  - 'Usage: for routing, and a task definition.'
+  - 'Usage: name = "ingress-gateway"'
+  - 'Usage: description = "all instances of the service ingress-gateway in datacenter cloud"'
+  - 'Usage: cts_user_defined_meta = {}'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/terraform-hashicorp-cts-alb_listener-nia/blob/main/README.md
+  path: README.md
+  blob_sha: 6d1b27350767056d9d7d3851482a35e153efa80d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 11779
+- type: Git tree
+  status: captured
+  sha: ee98c498ec0ece048bc367527ee1dcb2c1609b24
+  truncated: false

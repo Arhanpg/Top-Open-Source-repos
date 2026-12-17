@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-16T22:09:51+00:00
+Updated: 2026-12-17T01:57:26+00:00
 
 ## Status counts
 
-- evidence_only: 221
+- evidence_only: 229
 - insufficient_evidence: 5
 
 ## Repository dossiers
@@ -237,3 +237,11 @@ Updated: 2026-12-16T22:09:51+00:00
 | terraform-boomi-kubernetes-molecule-709898025 | evidence_only | [terraform-boomi-kubernetes-molecule-709898025.md](terraform-boomi-kubernetes-molecule-709898025.md) | [terraform-boomi-kubernetes-molecule-709898025.yaml](terraform-boomi-kubernetes-molecule-709898025.yaml) |
 | terraform-cisco-secure-firewall-760848936 | evidence_only | [terraform-cisco-secure-firewall-760848936.md](terraform-cisco-secure-firewall-760848936.md) | [terraform-cisco-secure-firewall-760848936.yaml](terraform-cisco-secure-firewall-760848936.yaml) |
 | terraform-cloudera-cdp-590661360 | evidence_only | [terraform-cloudera-cdp-590661360.md](terraform-cloudera-cdp-590661360.md) | [terraform-cloudera-cdp-590661360.yaml](terraform-cloudera-cdp-590661360.yaml) |
+| terraform-elastic-cloud-404808139 | evidence_only | [terraform-elastic-cloud-404808139.md](terraform-elastic-cloud-404808139.md) | [terraform-elastic-cloud-404808139.yaml](terraform-elastic-cloud-404808139.yaml) |
+| terraform-hashicorp-cloud-workspace-376224659 | evidence_only | [terraform-hashicorp-cloud-workspace-376224659.md](terraform-hashicorp-cloud-workspace-376224659.md) | [terraform-hashicorp-cloud-workspace-376224659.yaml](terraform-hashicorp-cloud-workspace-376224659.yaml) |
+| terraform-hashicorp-cts-alb-listener-nia-377311161 | evidence_only | [terraform-hashicorp-cts-alb-listener-nia-377311161.md](terraform-hashicorp-cts-alb-listener-nia-377311161.md) | [terraform-hashicorp-cts-alb-listener-nia-377311161.yaml](terraform-hashicorp-cts-alb-listener-nia-377311161.yaml) |
+| terraform-prefect-agent-ec2-452413919 | evidence_only | [terraform-prefect-agent-ec2-452413919.md](terraform-prefect-agent-ec2-452413919.md) | [terraform-prefect-agent-ec2-452413919.yaml](terraform-prefect-agent-ec2-452413919.yaml) |
+| terraform-repo-template-406123037 | evidence_only | [terraform-repo-template-406123037.md](terraform-repo-template-406123037.md) | [terraform-repo-template-406123037.yaml](terraform-repo-template-406123037.yaml) |
+| terraform-tfe-workspace-orchestrator-504576686 | evidence_only | [terraform-tfe-workspace-orchestrator-504576686.md](terraform-tfe-workspace-orchestrator-504576686.md) | [terraform-tfe-workspace-orchestrator-504576686.yaml](terraform-tfe-workspace-orchestrator-504576686.yaml) |
+| terraform-vsphere-content-library-470216642 | evidence_only | [terraform-vsphere-content-library-470216642.md](terraform-vsphere-content-library-470216642.md) | [terraform-vsphere-content-library-470216642.yaml](terraform-vsphere-content-library-470216642.yaml) |
+| terraform-vsphere-tags-468800138 | evidence_only | [terraform-vsphere-tags-468800138.md](terraform-vsphere-tags-468800138.md) | [terraform-vsphere-tags-468800138.yaml](terraform-vsphere-tags-468800138.yaml) |

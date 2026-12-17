@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-16T22:09:44+00:00
+Updated: 2026-12-17T01:57:29+00:00
 
 ## Status counts
 
-- evidence_only: 142
+- evidence_only: 150
 - insufficient_evidence: 2
 - manual_reviewed: 2
 
@@ -152,6 +152,14 @@ Updated: 2026-12-16T22:09:44+00:00
 | opc-ua-pubsub-dotnet-317521742 | evidence_only | [opc-ua-pubsub-dotnet-317521742.md](opc-ua-pubsub-dotnet-317521742.md) | [opc-ua-pubsub-dotnet-317521742.yaml](opc-ua-pubsub-dotnet-317521742.yaml) |
 | openembedded-core-21092969 | evidence_only | [openembedded-core-21092969.md](openembedded-core-21092969.md) | [openembedded-core-21092969.yaml](openembedded-core-21092969.yaml) |
 | openssl-84912159 | evidence_only | [openssl-84912159.md](openssl-84912159.md) | [openssl-84912159.yaml](openssl-84912159.yaml) |
+| packetflix-656753624 | evidence_only | [packetflix-656753624.md](packetflix-656753624.md) | [packetflix-656753624.yaml](packetflix-656753624.yaml) |
+| pam-aad-416428052 | evidence_only | [pam-aad-416428052.md](pam-aad-416428052.md) | [pam-aad-416428052.yaml](pam-aad-416428052.yaml) |
+| pkcs11-to-cmd-1098875167 | evidence_only | [pkcs11-to-cmd-1098875167.md](pkcs11-to-cmd-1098875167.md) | [pkcs11-to-cmd-1098875167.yaml](pkcs11-to-cmd-1098875167.yaml) |
+| plantuml-1076897707 | evidence_only | [plantuml-1076897707.md](plantuml-1076897707.md) | [plantuml-1076897707.yaml](plantuml-1076897707.yaml) |
+| plantuml-server-1076877233 | evidence_only | [plantuml-server-1076877233.md](plantuml-server-1076877233.md) | [plantuml-server-1076877233.yaml](plantuml-server-1076877233.yaml) |
+| policy-search-bb-alpha-83678790 | evidence_only | [policy-search-bb-alpha-83678790.md](policy-search-bb-alpha-83678790.md) | [policy-search-bb-alpha-83678790.yaml](policy-search-bb-alpha-83678790.yaml) |
+| postgres-backup-s3-394335148 | evidence_only | [postgres-backup-s3-394335148.md](postgres-backup-s3-394335148.md) | [postgres-backup-s3-394335148.yaml](postgres-backup-s3-394335148.yaml) |
+| powergym-408240083 | evidence_only | [powergym-408240083.md](powergym-408240083.md) | [powergym-408240083.yaml](powergym-408240083.yaml) |
 | powershell-221002805 | evidence_only | [powershell-221002805.md](powershell-221002805.md) | [powershell-221002805.yaml](powershell-221002805.yaml) |
 | productconfigurationwithshacl-139157680 | evidence_only | [productconfigurationwithshacl-139157680.md](productconfigurationwithshacl-139157680.md) | [productconfigurationwithshacl-139157680.yaml](productconfigurationwithshacl-139157680.yaml) |
 | rhel9-cis-707639805 | evidence_only | [rhel9-cis-707639805.md](rhel9-cis-707639805.md) | [rhel9-cis-707639805.yaml](rhel9-cis-707639805.yaml) |

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T16:11:14+00:00
+- Generated: 2026-12-17T01:44:46+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, test/e2e/requirements.txt
 - Sampled source files: cmd/controller/main.go, pkg/resource/pull_through_cache_rule/delta.go, pkg/resource/pull_through_cache_rule/descriptor.go, pkg/resource/pull_through_cache_rule/identifiers.go
 - Git tree state: captured
-- Evidence fingerprint: a9a821c4a315a966e07c729111d115808bf30b45676157880591fe5d56b3fe88
+- Evidence fingerprint: ad45f1b979cd2d15c548af4a532facc9128258bb37f8b8e2eceffe79f73cf614
 
 ## Unverified / unknown
 

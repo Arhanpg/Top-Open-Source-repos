@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:13:45+00:00
+- Generated: 2026-12-17T01:34:51+00:00
 
 ## Project purpose
 
@@ -48,11 +48,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws/aws-advanced-go-wrapper/blob/main/README.md
-- README SHA: 1a374b6059d08eb500a00bbfbb286a3fd0f68894
+- README SHA: 1463a3cec7e3bf236820a1ef326357456992f72d
 - Manifests: .test/go.mod, auth-helpers/go.mod, aws-secrets-manager/go.mod, awssql/go.mod, bun-pg-driver/go.mod, custom-endpoint/go.mod
 - Sampled source files: .test/test_framework/container/test_utils/aurora_test_utility.go, .test/test_framework/container/test_utils/driver_helper.go, .test/test_framework/container/test_utils/fixed_value_types.go, .test/test_framework/container/test_utils/perf_stat.go
 - Git tree state: captured
-- Evidence fingerprint: 0ccf3959dfbcc5a97e09efb9f3b1c435a0802933257a4fe11e8a5646907509cb
+- Evidence fingerprint: e5d9bb29d3a08c1f620edf14bf641102caddf87970976f29ac0175dea1233220
 
 ## Unverified / unknown
 

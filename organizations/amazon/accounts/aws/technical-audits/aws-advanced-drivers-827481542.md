@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:10:15+00:00
+- Generated: 2026-12-17T01:31:21+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: Gemfile
 - Sampled source files: skills/driver-version-check/scripts/check-versions.sh
 - Git tree state: captured
-- Evidence fingerprint: 1ce84dca362197cc510bf8a0b67060d1557f8f530b64cb0d7a4a612300970b1b
+- Evidence fingerprint: 152309a544f88d0b6f0a48e521121391292d7a5023df66df48d4247813bc76db
 
 ## Unverified / unknown
 

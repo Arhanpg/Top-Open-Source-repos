@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:54:55+00:00
+- Generated: 2026-12-17T01:52:14+00:00
 
 ## Project purpose
 
@@ -49,11 +49,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/Azure/Application-Gateway-for-Containers-Migration-Utility/blob/main/README.md
-- README SHA: ee2fc1bf48ede73419249bcfee52664de28a3161
+- README SHA: 544897e45be655d4674d89e37ae73347f18d1b47
 - Manifests: go.mod
 - Sampled source files: cmd/main.go, cmd/main_test.go, aggregation/aggregation.go, aggregation/aggregation_test.go
 - Git tree state: captured
-- Evidence fingerprint: e9e15d2070111ff183194e4fa517152f92dd64929545a5f0e13652c09cb80c4b
+- Evidence fingerprint: 0a73f191ea34d2155c5eec73b0e4dde152713789a499b21210d80da2ba2a5c74
 
 ## Unverified / unknown
 

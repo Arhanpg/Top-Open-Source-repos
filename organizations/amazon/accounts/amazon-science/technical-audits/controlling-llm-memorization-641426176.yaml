@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:54:06+00:00'
+evidence_fingerprint: 47d16e2d6c2bf7c9591ca23242664f80d938e7903c3acd9872bfcd44fc26cfc4
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/controlling-llm-memorization
+  repository_id: 641426176
+  url: https://github.com/amazon-science/controlling-llm-memorization
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-19T13:38:10Z'
+  stars: 38
+  readme_url: https://github.com/amazon-science/controlling-llm-memorization/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f5f6d66e5be95d3c2f536e5c1f6ff249db36d51f
+  manifest_paths: []
+  source_files_inspected:
+  - src/baseline.py
+  - src/my_utils.py
+  - src/promptLearn_attack.py
+  - src/promptLearn_defense.py
+  repository_tree:
+    status: captured
+    sha: 285515e8e6bd4a242bb7b421c15f7174b8fb3909
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'First setup your conda environment by running conda env create -f environment.yml. You also need to
+    configure HF accelerate. The configuration used in final experiments is in accelerate_config.yaml. You can simply
+    put this file under the cache folder for Accelerate (~/.cache/huggingface/accelerate). This configuration specifies
+    distributed training over 8 GPUs with fp16 mixed-precision and DeepSpeed. You can also configure Accelerate
+    differently for your needs (e.g., increase/decrease # of GPUs) with accelerate config command and answering
+    the prompted questions in terminal.'
+  why_used: 'First setup your conda environment by running conda env create -f environment.yml. You also need to
+    configure HF accelerate. The configuration used in final experiments is in accelerate_config.yaml. You can simply
+    put this file under the cache folder for Accelerate (~/.cache/huggingface/accelerate). This configuration specifies
+    distributed training over 8 GPUs with fp16 mixed-precision and DeepSpeed. You can also configure Accelerate
+    differently for your needs (e.g., increase/decrease # of GPUs) with accelerate config command and answering
+    the prompted questions in terminal.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/baseline.py, src/my_utils.py,
+    src/promptLearn_attack.py, src/promptLearn_defense.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/controlling-llm-memorization/blob/main/README.md
+  path: README.md
+  blob_sha: f5f6d66e5be95d3c2f536e5c1f6ff249db36d51f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 30124
+    Shell: 4476
+- type: Git tree
+  status: captured
+  sha: 285515e8e6bd4a242bb7b421c15f7174b8fb3909
+  truncated: false
+- type: source_file
+  path: src/baseline.py
+  blob_sha: 423c03c32c94667afb4c8a573a608a6635479c2a
+  retrieved: true
+- type: source_file
+  path: src/my_utils.py
+  blob_sha: 59c1165c933a23db7a49b3ad5cb4492580caebec
+  retrieved: true
+- type: source_file
+  path: src/promptLearn_attack.py
+  blob_sha: 6f815d6850fd9fee928e849808daf666a69c2696
+  retrieved: true
+- type: source_file
+  path: src/promptLearn_defense.py
+  blob_sha: 53f70e7b76f6c7ee79a2f57b6114d0aad1ad26a6
+  retrieved: true

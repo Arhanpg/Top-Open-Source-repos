@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:50:40+00:00
+- Generated: 2026-12-17T01:49:04+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: HTML, JavaScript, SCSS, Python, Ruby, Shell
 - Frameworks/libraries: Unknown / not established
-- Dependency names: npm-run-all, onchange, uglify-js
+- Dependency names: ava, babel-polyfill, chai, color-convert, jest, matcha, mocha, normalize-path, npm-run-all, nyc, onchange, picomatch, svg-term-cli, tape, uglify-js, xo
 - Build/package tools: Bundler manifest, npm-compatible manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -47,10 +47,10 @@ No explicit limitations extracted; this does not mean none exist.
 
 - README: https://github.com/Azure/AppService/blob/master/README.md
 - README SHA: 1b2c5254a1e9e4fae9a001886f823736d5efa935
-- Manifests: Gemfile, package.json
+- Manifests: Gemfile, package.json, node_modules/ansi-styles/package.json, node_modules/anymatch/package.json, node_modules/arg/package.json, node_modules/balanced-match/package.json
 - Sampled source files: assets/js/_main.js, assets/js/lunr/lunr-en.js, assets/js/lunr/lunr-gr.js, assets/js/lunr/lunr-store.js
 - Git tree state: captured
-- Evidence fingerprint: 22027cec378b2e171337c083ca079aba2d9518facea3bcc69dd63ebe60fb259a
+- Evidence fingerprint: 2f0a01a200438bac5e810469206fe3f22f20f32257a7f0cb1eeb811c1020d557
 
 ## Unverified / unknown
 

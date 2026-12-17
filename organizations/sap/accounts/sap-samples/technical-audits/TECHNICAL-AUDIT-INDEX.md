@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-16T22:09:41+00:00
+Updated: 2026-12-17T01:57:30+00:00
 
 ## Status counts
 
-- evidence_only: 161
+- evidence_only: 169
 
 ## Repository dossiers
 
@@ -170,4 +170,12 @@ Updated: 2026-12-16T22:09:41+00:00
 | hana-cf-get-started-trial-212189542 | evidence_only | [hana-cf-get-started-trial-212189542.md](hana-cf-get-started-trial-212189542.md) | [hana-cf-get-started-trial-212189542.yaml](hana-cf-get-started-trial-212189542.yaml) |
 | hana-cli-claude-plugin-1219448593 | evidence_only | [hana-cli-claude-plugin-1219448593.md](hana-cli-claude-plugin-1219448593.md) | [hana-cli-claude-plugin-1219448593.yaml](hana-cli-claude-plugin-1219448593.yaml) |
 | hana-cli-vscode-mcp-1220043167 | evidence_only | [hana-cli-vscode-mcp-1220043167.md](hana-cli-vscode-mcp-1220043167.md) | [hana-cli-vscode-mcp-1220043167.yaml](hana-cli-vscode-mcp-1220043167.yaml) |
+| hana-cloud-instance-mapping-operator-for-kyma-801426413 | evidence_only | [hana-cloud-instance-mapping-operator-for-kyma-801426413.md](hana-cloud-instance-mapping-operator-for-kyma-801426413.md) | [hana-cloud-instance-mapping-operator-for-kyma-801426413.yaml](hana-cloud-instance-mapping-operator-for-kyma-801426413.yaml) |
+| hana-cloud-learning-379317115 | evidence_only | [hana-cloud-learning-379317115.md](hana-cloud-learning-379317115.md) | [hana-cloud-learning-379317115.yaml](hana-cloud-learning-379317115.yaml) |
+| hana-cloud-modeling-learning-journey-688892395 | evidence_only | [hana-cloud-modeling-learning-journey-688892395.md](hana-cloud-modeling-learning-journey-688892395.md) | [hana-cloud-modeling-learning-journey-688892395.yaml](hana-cloud-modeling-learning-journey-688892395.yaml) |
+| hana-developer-cli-tool-example-240335405 | evidence_only | [hana-developer-cli-tool-example-240335405.md](hana-developer-cli-tool-example-240335405.md) | [hana-developer-cli-tool-example-240335405.yaml](hana-developer-cli-tool-example-240335405.yaml) |
+| hana-graph-examples-300641457 | evidence_only | [hana-graph-examples-300641457.md](hana-graph-examples-300641457.md) | [hana-graph-examples-300641457.yaml](hana-graph-examples-300641457.yaml) |
+| hana-hdbext-promisfied-example-256634841 | evidence_only | [hana-hdbext-promisfied-example-256634841.md](hana-hdbext-promisfied-example-256634841.md) | [hana-hdbext-promisfied-example-256634841.yaml](hana-hdbext-promisfied-example-256634841.yaml) |
+| hana-ml-samples-192615699 | evidence_only | [hana-ml-samples-192615699.md](hana-ml-samples-192615699.md) | [hana-ml-samples-192615699.yaml](hana-ml-samples-192615699.yaml) |
+| hana-opensap-cloud-2020-274211749 | evidence_only | [hana-opensap-cloud-2020-274211749.md](hana-opensap-cloud-2020-274211749.md) | [hana-opensap-cloud-2020-274211749.yaml](hana-opensap-cloud-2020-274211749.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

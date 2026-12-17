@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:22:01+00:00
+- Generated: 2026-12-17T01:41:34+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, test/e2e/requirements.txt
 - Sampled source files: cmd/controller/main.go, pkg/resource/capacity_reservation/delta.go, pkg/resource/capacity_reservation/descriptor.go, pkg/resource/capacity_reservation/hooks.go
 - Git tree state: captured
-- Evidence fingerprint: 3d083e3e7e8382b8dc5727ebd6c8e7592e73d612a32ca1f843080db430a2a6eb
+- Evidence fingerprint: 25e15b30b654b7d68fd6b11ff37b2e10fab0b048497f0336418db18502f39d8f
 
 ## Unverified / unknown
 

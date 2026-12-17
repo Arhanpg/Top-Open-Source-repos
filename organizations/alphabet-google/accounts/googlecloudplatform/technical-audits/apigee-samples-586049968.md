@@ -6,11 +6,11 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:44:44+00:00
+- Generated: 2026-12-17T01:37:47+00:00
 
 ## Project purpose
 
----
+Ready-to-run configuration examples for **Apigee** covering API security, AI Gateway and LLM governance, Model Context Protocol (MCP) tool controls, API hub discovery, observability, and CI/CD automation. Every sample is self-contained so you can deploy, trace, test, and tear down individual capabilities in minutes, or pair them with portable **Apigee Agent Skills** so your AI coding assistant builds custom proxies with you.
 
 ## Why this project is used
 
@@ -22,10 +22,10 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Shell, Jupyter Notebook, JavaScript, TypeScript, Gherkin, Java, Python, Go, Dockerfile, Bicep, XSLT
+- Languages: Shell, Jupyter Notebook, Python, JavaScript, Java, Go, Bicep, Dockerfile
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @cucumber/cucumber, @modelcontextprotocol/sdk, @types/express, @types/js-yaml, @types/node, apickli, apigeelint, axios, express, js-yaml, openapi-types, typescript, zod
-- Build/package tools: Docker build configuration, npm-compatible manifest
+- Dependency names: @google-cloud/functions-framework, apigee-config-maven-plugin, apigee-edge-maven-plugin, cel, cel-evaluator, checker-qual, error_prone_annotations, expressions, j2objc-annotations, jsr305, junit, maven-antrun-plugin, maven-compiler-plugin, maven-dependency-plugin, maven-jar-plugin, maven-resources-plugin, message-flow, mockito-core, replacer, sample-config-cicd, sample-hello-cicd, sample-hello-cicd-sf
+- Build/package tools: Docker build configuration, npm-compatible manifest, Maven project manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
 - Infrastructure: Unknown / not established
@@ -33,11 +33,11 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: apigee-mcp/src/index.ts, cloud-functions/app/app.js, cloud-run/app/app.js, grpc-web/app/cmd/main.go
+Architecture is not interpreted in evidence-only mode. Sampled source files: cloud-functions/app/app.js, cloud-run/app/app.js, grpc-web/app/cmd/main.go, apihub-plugins/azure/apim/src/functions/onrampApimSync.js
 
 ## Setup and usage
 
-No setup information established.
+- Quickstart (5 Minutes): > **Prerequisites:** A Google Cloud project with Apigee and external routing configured, plus gcloud, curl, and jq (all pre-installed in Google Cloud Shell).
 
 ## Limitations and caveats
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/GoogleCloudPlatform/apigee-samples/blob/main/README.md
-- README SHA: bd2c24d440c887ebd4dcb15769adb502b193c8d9
-- Manifests: apigee-mcp/Dockerfile, apigee-mcp/package.json, apiproduct-operations/package.json, authorize-idp-access-tokens/package.json, basic-caching/package.json, basic-quota/package.json
-- Sampled source files: apigee-mcp/src/index.ts, cloud-functions/app/app.js, cloud-run/app/app.js, grpc-web/app/cmd/main.go
+- README SHA: 009f163aaf1ea506af29140e3e4bf8e98432b260
+- Manifests: deploy-apigee-config/pom.xml, deploy-apigee-proxy/pom.xml, deploy-apigee-sharedflow/pom.xml, grpc/Dockerfile, cel-evaluator/callout/pom.xml, cloud-functions/app/package.json
+- Sampled source files: cloud-functions/app/app.js, cloud-run/app/app.js, grpc-web/app/cmd/main.go, apihub-plugins/azure/apim/src/functions/onrampApimSync.js
 - Git tree state: captured
-- Evidence fingerprint: 2763f769802ca5e6b2bed23e88fc2ec182d519443b7377e3adc985afb0a22c88
+- Evidence fingerprint: a5662225f4e4ef57bd94e3fcf0dfd3fb12e5e5ee0a3dfdef2e800aa2b399169c
 
 ## Unverified / unknown
 

@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-16T22:09:45+00:00
+Updated: 2026-12-17T01:57:31+00:00
 
 ## Status counts
 
-- evidence_only: 154
+- evidence_only: 158
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -140,6 +140,10 @@ Updated: 2026-12-16T22:09:45+00:00
 | appengine-search-python-java-7742887 | evidence_only | [appengine-search-python-java-7742887.md](appengine-search-python-java-7742887.md) | [appengine-search-python-java-7742887.yaml](appengine-search-python-java-7742887.yaml) |
 | appengine-sharded-counters-java-7635972 | evidence_only | [appengine-sharded-counters-java-7635972.md](appengine-sharded-counters-java-7635972.md) | [appengine-sharded-counters-java-7635972.yaml](appengine-sharded-counters-java-7635972.yaml) |
 | appengine-sharded-counters-java-maven-9182916 | evidence_only | [appengine-sharded-counters-java-maven-9182916.md](appengine-sharded-counters-java-maven-9182916.md) | [appengine-sharded-counters-java-maven-9182916.yaml](appengine-sharded-counters-java-maven-9182916.yaml) |
+| appengine-sharded-counters-python-7598873 | evidence_only | [appengine-sharded-counters-python-7598873.md](appengine-sharded-counters-python-7598873.md) | [appengine-sharded-counters-python-7598873.yaml](appengine-sharded-counters-python-7598873.yaml) |
+| appengine-sidecars-docker-44761145 | evidence_only | [appengine-sidecars-docker-44761145.md](appengine-sidecars-docker-44761145.md) | [appengine-sidecars-docker-44761145.yaml](appengine-sidecars-docker-44761145.yaml) |
+| appengine-symfony-starter-project-45557795 | evidence_only | [appengine-symfony-starter-project-45557795.md](appengine-symfony-starter-project-45557795.md) | [appengine-symfony-starter-project-45557795.yaml](appengine-symfony-starter-project-45557795.yaml) |
+| appengine-taskqueue-counter-17200793 | evidence_only | [appengine-taskqueue-counter-17200793.md](appengine-taskqueue-counter-17200793.md) | [appengine-taskqueue-counter-17200793.yaml](appengine-taskqueue-counter-17200793.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |
 | bq-otel-exporter-1438789232 | evidence_only | [bq-otel-exporter-1438789232.md](bq-otel-exporter-1438789232.md) | [bq-otel-exporter-1438789232.yaml](bq-otel-exporter-1438789232.yaml) |

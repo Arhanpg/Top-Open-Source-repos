@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T01:40:46+00:00'
+evidence_fingerprint: 73c80de1710589e796ce91a62a908253a8c71191fa64676b8021b65a2fc38dc2
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/TurboTransformers
+  repository_id: 257236246
+  url: https://github.com/Tencent/TurboTransformers
+  description: a fast and user-friendly runtime for transformer inference (Bert, Albert, GPT2, Decoders, etc) on
+    CPU and GPU.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-18T03:51:18Z'
+  stars: 1551
+  readme_url: https://github.com/Tencent/TurboTransformers/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e84f3e6205ea8cf94013251305452dd502cbe7cd
+  manifest_paths:
+  - CMakeLists.txt
+  - requirements.txt
+  - 3rd/CMakeLists.txt
+  - benchmark/CMakeLists.txt
+  - example/CMakeLists.txt
+  - turbo_transformers/CMakeLists.txt
+  source_files_inspected:
+  - turbo_transformers/core/allocator/allocator_api.cpp
+  - turbo_transformers/core/allocator/allocator_api.h
+  - turbo_transformers/core/allocator/allocator_api_test.cpp
+  - turbo_transformers/core/allocator/allocator_impl.cpp
+  repository_tree:
+    status: captured
+    sha: d617b9ae691a8cc9531195f29bcbd59c1eea2561
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The WeChat AI open-sourced TurboTransformers with the following characteristics.
+  why_used: a fast and user-friendly runtime for transformer inference (Bert, Albert, GPT2, Decoders, etc) on CPU
+    and GPU.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Cuda
+    - CMake
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - contexttimer
+    - future
+    - onnx
+    - transformers
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: turbo_transformers/core/allocator/allocator_api.cpp,
+    turbo_transformers/core/allocator/allocator_api.h, turbo_transformers/core/allocator/allocator_api_test.cpp,
+    turbo_transformers/core/allocator/allocator_impl.cpp'
+  setup_and_usage:
+  - 'Installation: Note that the building scripts only apply to specific OS and software (Pytorch, OpenNMT, transformers,
+    etc.) versions.'
+  - 'Installation: Please adjust them according to your needs.'
+  - 'Usage: TurboTransformers provides C++ / python API interfaces. We hope to do our best to adapt to a variety
+    of online environments to reduce the difficulty of development for users.'
+  limitations:
+  - 'Known Issues: 1. The results of Turbo Transformers may be different from the results of PyTorch after 2 digits
+    behind the decimal point.'
+  - 'Known Issues: The diff mainly comes from Bert Output Layer. We use an approximate GELU algorithm, which may
+    be different from PyTorch.'
+  - 'Known Issues: 2. Turbo and PyTorch share the same MKL. MKL of PyTorch 1.5.0 may slow in Turbo. Reasons need
+    to be determined.'
+  - 'Known Issues: Download PyTorch version to 1.1.0 will improve Turbo''s Performance.'
+  - 'Known Issues: 3. onnxruntime-cpu==1.4.0 and onnxruntime-gpu==1.3.0 can not work simultaneously.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/TurboTransformers/blob/master/README.md
+  path: README.md
+  blob_sha: e84f3e6205ea8cf94013251305452dd502cbe7cd
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: e904042e8e9ebe4562685d4b341f88a5626881bf
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 106805c3b219bf103cd51e043296e987e6402702
+  retrieved: true
+- type: manifest
+  path: 3rd/CMakeLists.txt
+  blob_sha: 6656fc9e797c4d6743610b9bf4009c9545aa944e
+  retrieved: true
+- type: manifest
+  path: benchmark/CMakeLists.txt
+  blob_sha: 5d9c59b6ce45d8fbc5aef5bd7de483ec43188ecc
+  retrieved: true
+- type: manifest
+  path: example/CMakeLists.txt
+  blob_sha: ec173993a62ff200f5de953bd1b63322f6b576af
+  retrieved: true
+- type: manifest
+  path: turbo_transformers/CMakeLists.txt
+  blob_sha: b9a4f91852931e672884ce2da75e51a9d343bf11
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 418382
+    Python: 403330
+    Cuda: 52640
+    CMake: 28725
+    Shell: 14409
+    C: 1189
+- type: Git tree
+  status: captured
+  sha: d617b9ae691a8cc9531195f29bcbd59c1eea2561
+  truncated: false
+- type: source_file
+  path: turbo_transformers/core/allocator/allocator_api.cpp
+  blob_sha: 7a8334803d85b1bd6089799096ab225fd0ae4b90
+  retrieved: true
+- type: source_file
+  path: turbo_transformers/core/allocator/allocator_api.h
+  blob_sha: 13b3294d7659c135f1b184b7d1d9a524eae81b1a
+  retrieved: true
+- type: source_file
+  path: turbo_transformers/core/allocator/allocator_api_test.cpp
+  blob_sha: e59c6b1299e4792682d9a7d440dbef0e599add2b
+  retrieved: true
+- type: source_file
+  path: turbo_transformers/core/allocator/allocator_impl.cpp
+  blob_sha: 4eb9921acaae94051ac30f04997c4bc28d39fe8b
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-16T22:09:52+00:00
+Updated: 2026-12-17T01:57:19+00:00
 
 ## Status counts
 
-- evidence_only: 168
+- evidence_only: 170
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -97,6 +97,8 @@ Updated: 2026-12-16T22:09:52+00:00
 | aistreamer-160790751 | evidence_only | [aistreamer-160790751.md](aistreamer-160790751.md) | [aistreamer-160790751.yaml](aistreamer-160790751.yaml) |
 | aistreams-297728024 | evidence_only | [aistreams-297728024.md](aistreams-297728024.md) | [aistreams-297728024.yaml](aistreams-297728024.yaml) |
 | aiyprojects-deeplearn-tensorflow-117383869 | evidence_only | [aiyprojects-deeplearn-tensorflow-117383869.md](aiyprojects-deeplearn-tensorflow-117383869.md) | [aiyprojects-deeplearn-tensorflow-117383869.yaml](aiyprojects-deeplearn-tensorflow-117383869.yaml) |
+| aiyprojects-raspbian-88889137 | evidence_only | [aiyprojects-raspbian-88889137.md](aiyprojects-raspbian-88889137.md) | [aiyprojects-raspbian-88889137.yaml](aiyprojects-raspbian-88889137.yaml) |
+| aiyprojects-raspbian-tools-358042262 | evidence_only | [aiyprojects-raspbian-tools-358042262.md](aiyprojects-raspbian-tools-358042262.md) | [aiyprojects-raspbian-tools-358042262.yaml](aiyprojects-raspbian-tools-358042262.yaml) |
 | allstar-460600860 | evidence_only | [allstar-460600860.md](allstar-460600860.md) | [allstar-460600860.yaml](allstar-460600860.yaml) |
 | androidforegroundcompat-214567896 | manual_reviewed | [androidforegroundcompat-214567896.md](androidforegroundcompat-214567896.md) | [androidforegroundcompat-214567896.yaml](androidforegroundcompat-214567896.yaml) |
 | appspeedindex-27512198 | evidence_only | [appspeedindex-27512198.md](appspeedindex-27512198.md) | [appspeedindex-27512198.yaml](appspeedindex-27512198.yaml) |
