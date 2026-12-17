@@ -5,7 +5,7 @@
 - Repository: [Tencent/ncnn](https://github.com/Tencent/ncnn)
 - Default branch: master
 - README: [Open upstream README](https://github.com/Tencent/ncnn/blob/master/README.md)
-- Review status: README inspected and summarized
+- Review status: manual static review of README, CMakeLists.txt, pyproject.toml and LICENSE.txt completed (2026-12-17)
 - README blob SHA: 687f43a983f95fccbcc352cd85905286feeae2d9
 - Account relationship: The repository is hosted under Tencent's verified primary public GitHub organization.
 
@@ -27,6 +27,12 @@ A high-performance neural-network inference framework optimized for mobile and e
 
 C++; CMake-oriented native build tooling; Vulkan GPU backend; CPU-only inference path; pnnx model converter; model import from supported PyTorch/ONNX workflows; cross-platform toolchains for Android, iOS, macOS, HarmonyOS, Linux, Windows and embedded devices. The README recommends following its platform-specific build guide.
 
+## Build configuration and licence verification
+
+The inspected CMake configuration sets NCNN_VULKAN, NCNN_BUILD_TESTS and NCNN_PYTHON to OFF by default. Enable required options deliberately for Vulkan acceleration, tests or Python bindings. The pyproject build backend uses setuptools and wheel.
+
+The checked-in LICENSE.txt states that ncnn source and binaries are under BSD 3-Clause, except for enumerated third-party components with their own zlib, BSD-2-Clause or BSD-3-Clause terms. GitHub's SPDX metadata is NOASSERTION; use the checked-in licence and its notices for redistribution analysis.
+
 ## Getting started
 
 Choose the target platform and follow the matching build instructions in the ncnn wiki. Download the corresponding release package or build from source. Decide explicitly whether the deployment uses Vulkan or CPU-only inference, and validate the model-conversion path with pnnx for the source framework.
@@ -37,7 +43,7 @@ Vulkan support depends on the target driver and GPU; CPU-only packages are avail
 
 ## Evaluation guidance
 
-Check the exact upstream release, source manifests, platform/toolchain requirements, licence and security guidance before adoption. This dossier summarizes the inspected README; it is not a complete source-code, dependency-vulnerability, security or performance audit.
+Check the exact upstream release, source manifests, platform/toolchain requirements, licence and security guidance before adoption. This dossier summarizes README, CMake, Python packaging and licence evidence. No native build, test suite, pnnx conversion, inference, Vulkan-device validation, platform benchmark or dependency-vulnerability scan was run.
 
 ## Upstream references
 

@@ -28,3 +28,8 @@ Two technical briefs have been added for WeKnora and ncnn. The dossiers preserve
 ## Additional technical brief — 1 December 2026
 
 [RapidJSON](repositories/rapidjson.md) has been reviewed from its upstream README and CMake configuration. It is a header-only C++ JSON parser/generator with SAX and DOM APIs, Unicode transcoding, optional SIMD acceleration and CMake build options. The dossier notes the historical v1.1 README release reference and the GitHub `NOASSERTION` license metadata.
+
+
+## Additional manual static reviews — 17 December 2026
+
+The WeKnora and ncnn project briefs now include checks of upstream build/dependency metadata and checked-in licence files, in addition to README interpretation. These are manually reviewed repository briefs, separate from the generated account-level technical-audit register. No builds, tests, benchmarks or security scans were run.

@@ -5,7 +5,7 @@
 - Repository: [Tencent/WeKnora](https://github.com/Tencent/WeKnora)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Tencent/WeKnora/blob/main/README.md)
-- Review status: README inspected and summarized
+- Review status: manual static review of README, go.mod and LICENSE completed (2026-12-17)
 - README blob SHA: dd5634e3d9b26576b8fc210820ad94178a4e4398
 - Account relationship: The repository is hosted under Tencent's verified primary public GitHub organization.
 
@@ -35,9 +35,13 @@ Use the official installation guide to choose Docker Compose, Kubernetes/Helm, L
 
 Security warning from the README: WeKnora has login authentication, but production deployments should remain on an internal/private network rather than be exposed directly to the public internet; configure firewalls/access controls and keep the release current. The README's latest release notes list breaking configuration and migration changes; review the version-specific upgrade notes before updating. The Python MCP server is marked deprecated in favour of the built-in MCP server.
 
+## Licence and manifest verification
+
+The root go.mod declares Go 1.26.0 and a broad integration set covering SQL databases, Redis, search/vector stores, object storage, LLM providers, MCP, sandbox backends and tracing. The checked-in LICENSE states MIT for WeKnora subject to separately listed third-party components; OpenCC is listed under Apache-2.0. GitHub's repository metadata reports SPDX NOASSERTION, so the checked-in licence and attribution notices are the relevant evidence.
+
 ## Evaluation guidance
 
-Check the exact upstream release, source manifests, platform/toolchain requirements, licence and security guidance before adoption. This dossier summarizes the inspected README; it is not a complete source-code, dependency-vulnerability, security or performance audit.
+Check the exact upstream release, source manifests, platform/toolchain requirements, licence and security guidance before adoption. This dossier summarizes README, go.mod and licence evidence. No Go tests, frontend build, container deployment, dependency-vulnerability scan, penetration test or sandbox-isolation test was run; it is not a complete source-code or security audit.
 
 ## Upstream references
 
