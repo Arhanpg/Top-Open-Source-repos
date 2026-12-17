@@ -1,16 +1,16 @@
 schema_version: '1.0'
-audit_status: evidence_only
+audit_status: manual_reviewed
 generated_at: '2026-11-26T22:34:29+00:00'
+manual_reviewed_at: '2026-12-17T17:09:20.842Z'
 evidence_fingerprint: 7e03e6a13aa988590c6c7527412d52af38050772593a795377976e8689e6cd31
+evidence_fingerprint_note: Original automated-capture fingerprint retained; manual-review additions are not included in that fingerprint.
 repository_metadata:
   company: Baidu
   account: baidu
   full_name: baidu/ERNIE-Image
   repository_id: 1210026347
   url: https://github.com/baidu/ERNIE-Image
-  description: ERNIE-Image is an open text-to-image generation model developed by the ERNIE-Image team at Baidu.
-    It is built on a single-stream Diffusion Transformer (DiT), with only 8B DiT parameters, it reaches state-of-the-art
-    performance among open-weight text-to-image models.
+  description: Open text-to-image model based on a single-stream Diffusion Transformer.
   default_branch: main
   license_spdx: Apache-2.0
   archived: false
@@ -19,61 +19,46 @@ repository_metadata:
   pushed_at: '2026-04-17T02:32:44Z'
   stars: 521
   readme_url: https://github.com/baidu/ERNIE-Image/blob/main/README.md
-  readme_path: README.md
   readme_sha: bf9bbdf9feccb6451acfa98c351f651a8eb5c3ed
   manifest_paths: []
-  source_files_inspected:
-  - src/example/infer_demo.py
+  source_files_inspected: [src/example/infer_demo.py, src/pe_prompt.txt, LICENSE]
   repository_tree:
     status: captured
     sha: e9b9d484a9a27db1da3f9766d56f94068340622d
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: Minimal inference example and prompt asset inspected; no training review.
 analysis:
-  purpose: ERNIE-Image is an open text-to-image generation model developed by the ERNIE-Image team at Baidu. It
-    is built on a single-stream Diffusion Transformer (DiT) and paired with a lightweight Prompt Enhancer that expands
-    brief user inputs into richer structured descriptions. With only 8B DiT parameters, it reaches state-of-the-art
-    performance among open-weight text-to-image models.
-  why_used: ERNIE-Image is an open text-to-image generation model developed by the ERNIE-Image team at Baidu. It
-    is built on a single-stream Diffusion Transformer (DiT), with only 8B DiT parameters, it reaches state-of-the-art
-    performance among open-weight text-to-image models.
-  core_features: []
+  purpose: Open text-to-image model described as an 8B single-stream DiT paired with a Prompt Enhancer.
+  why_used: Generate images with emphasis on prompt adherence, text rendering and structured compositions.
+  core_features: [Standard and Turbo variants, Prompt Enhancer, text-heavy generation, Diffusers inference, SGLang serving, vLLM Prompt Enhancer serving]
   technology_stack:
-    languages:
-    - Python
-    frameworks_and_libraries: []
-    dependencies: []
+    languages: [Python]
+    frameworks_and_libraries: [PyTorch, Hugging Face Diffusers, SGLang, vLLM]
+    dependencies: [CUDA]
     build_and_package_tools: []
-    runtimes: []
+    runtimes: [Python, CUDA GPU inference]
     databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/example/__init__.py,
-    src/example/infer_demo.py'
-  setup_and_usage: []
-  limitations: []
-  unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
+    infrastructure: [Hugging Face model repositories]
+    platforms: [CUDA-capable GPU]
+  architecture: Single-stream DiT with Prompt Enhancer; inspected tree exposes a minimal inference example rather than training code.
+  setup_and_usage: [README installs Diffusers from upstream Git, example loads Turbo model with bfloat16 and CUDA, standard/Turbo configurations use 50/8 steps, serving paths include SGLang and vLLM]
+  limitations: [No conventional dependency manifest, weights hosted separately, quality/VRAM claims not independently tested, model-weight licence not inspected, no inference run]
+  unknowns: [Pinned dependency versions, weight licence terms, safety evaluation]
   confidence: medium
+manual_review:
+  scope: README, root tree, LICENSE and src/example/infer_demo.py.
+  execution: No model download, inference, CUDA test, training, benchmark, safety assessment or dependency scan.
 evidence_sources:
 - type: README
   url: https://github.com/baidu/ERNIE-Image/blob/main/README.md
   path: README.md
   blob_sha: bf9bbdf9feccb6451acfa98c351f651a8eb5c3ed
   retrieved: true
-- type: GitHub Languages API
-  values:
-    Python: 710
-- type: Git tree
-  status: captured
-  sha: e9b9d484a9a27db1da3f9766d56f94068340622d
-  truncated: false
 - type: source_file
-  path: src/example/__init__.py
-  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
-  retrieved: false
-- type: source_file
+  url: https://github.com/baidu/ERNIE-Image/blob/main/src/example/infer_demo.py
   path: src/example/infer_demo.py
   blob_sha: 812f7303fe8f30b20621515dc6a83754e4c18686
+  retrieved: true
+- type: license
+  url: https://github.com/baidu/ERNIE-Image/blob/main/LICENSE
   retrieved: true

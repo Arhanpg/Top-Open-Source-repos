@@ -1,7 +1,9 @@
 schema_version: '1.0'
-audit_status: evidence_only
+audit_status: manual_reviewed
 generated_at: '2026-11-25T03:48:59+00:00'
+manual_reviewed_at: '2026-12-17T17:09:20.842Z'
 evidence_fingerprint: 26f7237fed681a1fa9960bcc671995dbc3816f7572cfd6bc3692ee05bb1c6fb4
+evidence_fingerprint_note: Original automated-capture fingerprint retained; manual-review additions are not included in that fingerprint.
 repository_metadata:
   company: Baidu
   account: baidu
@@ -17,74 +19,54 @@ repository_metadata:
   pushed_at: '2021-05-10T11:52:41Z'
   stars: 58
   readme_url: https://github.com/baidu/ARK/blob/master/README.md
-  readme_path: README.md
   readme_sha: 4b1df388e65614d0a45dccf5820e7a0f34c647e7
-  manifest_paths:
-  - setup.py
-  source_files_inspected:
-  - demo/demo_log/main.py
-  - demo/local_guardian/bin/main.py
-  - ark/__init__.py
-  - ark/are/__init__.py
+  manifest_paths: [setup.py]
+  source_files_inspected: [QUICK.md, ark/are/__init__.py, ark/are/executor.py, setup.py]
   repository_tree:
     status: captured
     sha: 824db0965d4aeaaff6bb6d036398d7f1c6b0a177
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: Selected executor and module documentation only; not exhaustive.
 analysis:
-  purpose: ARK是一个基于事件驱动模型的智能运维开发框架，其目的是为了提供智能运维的工程化方案，以解决如下问题：
-  why_used: Development framework of intelligent operation
-  core_features: []
+  purpose: Event-driven framework for intelligent IT operations and maintenance automation.
+  why_used: Connects operational events to decision logic and executable actions.
+  core_features: [Sensor/decision/executor model, reusable components, graph workflows, state machines, multi-process execution, persistence/context and HA support]
   technology_stack:
-    languages:
-    - Python
-    - Shell
-    frameworks_and_libraries: []
-    dependencies: []
-    build_and_package_tools: []
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demo/demo_log/main.py,
-    demo/local_guardian/bin/main.py, ark/__init__.py, ark/are/__init__.py'
-  setup_and_usage: []
-  limitations: []
-  unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
+    languages: [Python, Shell]
+    frameworks_and_libraries: [setuptools, pbr]
+    dependencies: [ZooKeeper, Elasticsearch]
+    build_and_package_tools: [setuptools, pbr]
+    runtimes: [Python; supported version not established]
+    databases_and_storage: [Elasticsearch, ZooKeeper-backed coordination]
+    infrastructure: [Multi-process executor, ZooKeeper coordination]
+    platforms: [Shell environment documented by quick start]
+  architecture: Event source to sensor/perception to decision to executor; ARE includes framework/message pump, graph, persistence, context and HA modules.
+  setup_and_usage: [Clone and add to PYTHONPATH, configure guardian/persistence, deploy ZooKeeper and Elasticsearch for production, use local-file mode for demo]
+  limitations: [Python-2-era constructs in selected executor source, last-push metadata 2021-05-10, no install/build/test/runtime/HA/security validation]
+  unknowns: [Supported Python versions, current dependency compatibility, deployment hardening]
   confidence: medium
+manual_review:
+  scope: README, QUICK.md, setup.py, ARE documentation and selected executor source.
+  execution: No installation, tests, deployment, benchmark or security scan performed.
 evidence_sources:
 - type: README
   url: https://github.com/baidu/ARK/blob/master/README.md
   path: README.md
   blob_sha: 4b1df388e65614d0a45dccf5820e7a0f34c647e7
   retrieved: true
+- type: quick_start
+  url: https://github.com/baidu/ARK/blob/master/QUICK.md
+  path: QUICK.md
+  retrieved: true
 - type: manifest
+  url: https://github.com/baidu/ARK/blob/master/setup.py
   path: setup.py
   blob_sha: 5d4f04192ab033bf97ba9db7b3d2b0c5665f7b01
   retrieved: true
-- type: GitHub Languages API
-  values:
-    Python: 283938
-    Shell: 26217
-- type: Git tree
-  status: captured
-  sha: 824db0965d4aeaaff6bb6d036398d7f1c6b0a177
-  truncated: false
 - type: source_file
-  path: demo/demo_log/main.py
-  blob_sha: fa635179ec4a939f3d374b34ee427c25400558a4
+  url: https://github.com/baidu/ARK/blob/master/ark/are/executor.py
+  path: ark/are/executor.py
   retrieved: true
-- type: source_file
-  path: demo/local_guardian/bin/main.py
-  blob_sha: 8d718ccb31ba08aef2d3643eb58c008ab41e2132
-  retrieved: true
-- type: source_file
-  path: ark/__init__.py
-  blob_sha: 09c27b77318a2dd52e48a02b9a67952982813b09
-  retrieved: true
-- type: source_file
-  path: ark/are/__init__.py
-  blob_sha: de136c4f3f9223752075c026a4647e98b40e36e6
+- type: license
+  url: https://github.com/baidu/ARK/blob/master/LICENSE
   retrieved: true

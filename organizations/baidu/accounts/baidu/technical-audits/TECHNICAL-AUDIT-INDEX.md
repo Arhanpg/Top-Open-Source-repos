@@ -1,11 +1,11 @@
 # Technical audits — baidu
 
-Updated: 2026-12-14T09:37:29+00:00
+Updated: 2026-12-17T17:09:20.842Z
 
 ## Status counts
 
-- evidence_only: 123
-- manual_reviewed: 8
+- evidence_only: 119
+- manual_reviewed: 12
 
 These are account-specific counts. They are not the global catalogue totals.
 
