@@ -1,79 +1,82 @@
-schema_version: "1.0"
+schema_version: '1.0'
 audit_status: manual_reviewed
-generated_at: "2026-12-02"
-review_scope: "README.md and root pom.xml inspected; source implementation not reviewed; no service deployment or integration tests executed."
+generated_at: '2026-12-02'
+manual_reviewed_at: '2026-12-17T17:22:19.125Z'
+review_scope: README, root pom.xml, selected naming/config APIs, naming/configuration/auth/AI guard source and related test inventory inspected; no build/tests/deployment.
 confidence: medium
 repository_metadata:
-  company: "Alibaba"
-  company_mapping_status: "mapping unverified in catalogue configuration"
-  account: "alibaba"
-  full_name: "alibaba/nacos"
+  company: Alibaba
+  company_mapping_status: mapping unverified in catalogue configuration
+  account: alibaba
+  full_name: alibaba/nacos
   repository_id: 137451403
-  url: "https://github.com/alibaba/nacos"
-  default_branch: "develop"
-  readme_url: "https://github.com/alibaba/nacos/blob/develop/README.md"
-  manifest_url: "https://github.com/alibaba/nacos/blob/develop/pom.xml"
+  url: https://github.com/alibaba/nacos
+  default_branch: develop
+  latest_commit: 0cef25e372fa36c3f52fa9ed605aac8994da7d8f
+  readme_url: https://github.com/alibaba/nacos/blob/develop/README.md
+  manifest_url: https://github.com/alibaba/nacos/blob/develop/pom.xml
+  license_spdx: Apache-2.0
 analysis:
-  purpose: "Nacos (Dynamic Naming and Configuration Service) is a platform for dynamic service discovery, configuration management and service management for cloud-native applications and microservices."
-  why_used: "It helps services register and discover one another, keeps service configuration centrally managed and dynamically changeable, and provides service metadata and health-management interfaces."
+  purpose: Platform for dynamic service discovery, configuration management and service administration for cloud-native applications.
+  why_used: Register/discover service instances, publish and retrieve dynamic configuration, and manage health and metadata.
   core_features:
-    - name: "Service discovery and health checks"
-      description: "Services can register and discover other services through DNS or HTTP interfaces; Nacos documents real-time health checks to avoid unhealthy service instances."
-      evidence:
-        - "https://github.com/alibaba/nacos/blob/develop/README.md"
-    - name: "Dynamic configuration management"
-      description: "Centralizes configuration across environments and allows configuration changes without redeploying applications/services."
-      evidence:
-        - "https://github.com/alibaba/nacos/blob/develop/README.md"
-    - name: "Dynamic DNS and weighted routing"
-      description: "Provides weighted routing and DNS-style service discovery for routing policies, load balancing and flow control."
-      evidence:
-        - "https://github.com/alibaba/nacos/blob/develop/README.md"
-    - name: "Service and metadata management"
-      description: "Provides a service dashboard for managing service metadata, configuration, Kubernetes DNS, health and metrics statistics."
-      evidence:
-        - "https://github.com/alibaba/nacos/blob/develop/README.md"
-    - name: "Ecosystem integrations"
-      description: "README links integration guides for Dubbo/gRPC services, Spring Cloud REST services and Kubernetes services."
-      evidence:
-        - "https://github.com/alibaba/nacos/blob/develop/README.md"
-    - name: "Cross-platform startup guidance"
-      description: "README documents standalone startup instructions for Linux/Unix/macOS and Windows."
-      evidence:
-        - "https://github.com/alibaba/nacos/blob/develop/README.md"
+  - Service registration/deregistration and health-aware selection.
+  - Config publication/retrieval, listeners and CAS publication.
+  - DNS/HTTP discovery and weighted routing.
+  - Fuzzy configuration watches with pattern and match-count limits.
+  - Ephemeral client lifecycle and service events.
+  - AI registry, MCP, A2A and skills-related modules in current tree.
   technology_stack:
-    languages:
-      - "Language: Java is indicated by the Maven multi-module root project (`com.alibaba.nacos:nacos-all`) and Java/Maven project layout; a language-statistics API was not separately captured in this review."
-    frameworks_and_libraries:
-      - "Not explicitly established; see documented integrations in the dossier"
-    dependencies:
-      - "Not exhaustively inventoried"
-    build_and_package_tools:
-      - "Build system: Maven; root pom.xml declares a multi-module packaging project and Maven >=3.2.5 prerequisite."
-    runtimes:
-      - "See language and runtime notes in the Markdown dossier"
-    databases_and_storage:
-      - "Not established from inspected evidence"
-    infrastructure:
-      - "Not established from inspected evidence"
-    platforms:
-      - "See documented integration targets in the Markdown dossier"
-  architecture: "Logical architecture summarized from upstream README documentation only; implementation architecture was not source-reviewed."
+    languages: [Java]
+    frameworks_and_libraries: [Maven multi-module project, protocol authentication SPI]
+    dependencies: [Maven>=3.2.5 declared]
+    build_and_package_tools: [Maven]
+    runtimes: [Java server source/target 17, client compatibility property 8]
+    databases_and_storage: [Not established from selected evidence]
+    infrastructure: [Service-discovery and configuration server, optional DNS/Kubernetes integrations]
+    platforms: [Linux, Unix, macOS, Windows startup documented]
+  architecture: Modular Java server with naming, config, auth, client, persistence, consistency, console and AI components; public client APIs expose naming/config operations.
   setup_and_usage:
-    - "README documents downloading the server package and starting standalone mode with `sh startup.sh -m standalone` on Linux/Unix/macOS or `startup.cmd -m standalone` on Windows."
-    - "README also links cloud deployment and ecosystem quick-start guides."
+  - Start server in standalone mode as documented by README.
+  - Integrate client APIs for service naming and configuration.
+  - Verify auth plugin presence and enablement for the deployed profile.
   limitations:
-    - "Nacos is a service-discovery/configuration platform; the README does not establish that all backend integrations are enabled by default."
-    - "The inspected root POM and README do not establish a required database or production topology."
-    - "No server was deployed and no service-registration, health-check or configuration-change workflow was tested."
-  unknowns:
-    - "Source implementation and internal module architecture were not exhaustively reviewed."
-    - "Build/test status and runtime behaviour were not verified."
-    - "Company-account mapping remains unverified in the catalogue configuration."
+  - Account-to-company mapping remains unverified in catalogue configuration.
+  - Auth layer delegates to plugin; effective deployment settings were not tested.
+  - Selected source review is not exhaustive.
+  - No build, tests, deployment, load test or security scan.
+  unknowns: [Effective auth settings in production, configured persistence backend and topology]
+  confidence_note: Source claims are limited to selected current-branch APIs and implementation.
+manual_review:
+  scope: README, POM, NamingService, ConfigService, ephemeral registration, fuzzy watch, HTTP auth, protocol auth base, AI import guard and test inventory.
+  execution: No build, unit/integration tests, deployment, auth test, load test or security scan.
+  findings:
+  - Fuzzy-watch context imposes pattern and result-count limits and periodic cleanup.
+  - Ephemeral registration validates instance/client and requires ephemeral service.
+  - Auth SPI delegates identity/authority checks; verify provider and enablement in deployment.
+  - AI import guard checks type and configured size before import.
 evidence_sources:
-  - type: README
-    url: "https://github.com/alibaba/nacos/blob/develop/README.md"
-    retrieved: true
-  - type: manifest
-    url: "https://github.com/alibaba/nacos/blob/develop/pom.xml"
-    retrieved: true
+- type: README
+  url: https://github.com/alibaba/nacos/blob/develop/README.md
+  retrieved: true
+- type: manifest
+  url: https://github.com/alibaba/nacos/blob/develop/pom.xml
+  retrieved: true
+- type: source_file
+  url: https://github.com/alibaba/nacos/blob/develop/api/src/main/java/com/alibaba/nacos/api/naming/NamingService.java
+  retrieved: true
+- type: source_file
+  url: https://github.com/alibaba/nacos/blob/develop/api/src/main/java/com/alibaba/nacos/api/config/ConfigService.java
+  retrieved: true
+- type: source_file
+  url: https://github.com/alibaba/nacos/blob/develop/naming/src/main/java/com/alibaba/nacos/naming/core/v2/service/impl/EphemeralClientOperationServiceImpl.java
+  retrieved: true
+- type: source_file
+  url: https://github.com/alibaba/nacos/blob/develop/config/src/main/java/com/alibaba/nacos/config/server/service/ConfigFuzzyWatchContextService.java
+  retrieved: true
+- type: source_file
+  url: https://github.com/alibaba/nacos/blob/develop/auth/src/main/java/com/alibaba/nacos/auth/AbstractProtocolAuthService.java
+  retrieved: true
+- type: source_file
+  url: https://github.com/alibaba/nacos/blob/develop/ai/src/main/java/com/alibaba/nacos/ai/importer/security/AiResourceImportSecurityGuard.java
+  retrieved: true

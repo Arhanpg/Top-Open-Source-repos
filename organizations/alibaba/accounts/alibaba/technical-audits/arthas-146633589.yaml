@@ -1,83 +1,70 @@
-schema_version: "1.0"
+schema_version: '1.0'
 audit_status: manual_reviewed
-generated_at: "2026-12-02"
-review_scope: "README content inspected; build manifests and source implementation not inspected; no JVM was attached."
+generated_at: '2026-12-02'
+manual_reviewed_at: '2026-12-17T17:22:19.125Z'
+review_scope: README, Maven manifests, JDK Attach API launcher, agent, default properties, auth class and bootstrap/bind source inspected; no JVM attach or commands executed.
 confidence: medium
 repository_metadata:
-  company: "Alibaba"
-  company_mapping_status: "mapping unverified in catalogue configuration"
-  account: "alibaba"
-  full_name: "alibaba/arthas"
+  company: Alibaba
+  company_mapping_status: mapping unverified in catalogue configuration
+  account: alibaba
+  full_name: alibaba/arthas
   repository_id: 146633589
-  url: "https://github.com/alibaba/arthas"
-  default_branch: "master"
-  readme_url: "https://github.com/alibaba/arthas/blob/master/README.md"
-  manifest_url: "Not inspected"
+  url: https://github.com/alibaba/arthas
+  default_branch: master
+  latest_commit: 30701d184c9f1b96eca019ec0fe8bec0b59691a5
+  readme_url: https://github.com/alibaba/arthas/blob/master/README.md
+  manifest_url: https://github.com/alibaba/arthas/blob/master/pom.xml
+  license_spdx: Apache-2.0
 analysis:
-  purpose: "Arthas is a Java application diagnostic and troubleshooting tool that allows developers to inspect and troubleshoot a running JVM process without restarting it or changing application code."
-  why_used: "It is intended for diagnosing production Java issues in place, such as class-loading conflicts, slow methods, resource bottlenecks and unexpected runtime behaviour."
-  core_features:
-    - name: "Class and classloader inspection"
-      description: "Can check whether a class is loaded, locate its source and display classloader statistics/hierarchies."
-      evidence:
-        - "https://github.com/alibaba/arthas/blob/master/README.md"
-    - name: "Bytecode decompilation"
-      description: "Can decompile a loaded class to inspect the code currently running in the JVM."
-      evidence:
-        - "https://github.com/alibaba/arthas/blob/master/README.md"
-    - name: "Method invocation diagnostics"
-      description: "Can display method parameters, return values, exceptions and caller stack traces."
-      evidence:
-        - "https://github.com/alibaba/arthas/blob/master/README.md"
-    - name: "Method tracing and profiling"
-      description: "Can trace nested method calls and slow sub-invocations, monitor QPS/response time/success rates and produce profiler/Flame Graph output."
-      evidence:
-        - "https://github.com/alibaba/arthas/blob/master/README.md"
-    - name: "Runtime metrics"
-      description: "Can inspect thread states, CPU usage and garbage-collection statistics."
-      evidence:
-        - "https://github.com/alibaba/arthas/blob/master/README.md"
-    - name: "Heap object inspection"
-      description: "Supports retrieving heap objects that are instances of a specified class."
-      evidence:
-        - "https://github.com/alibaba/arthas/blob/master/README.md"
-    - name: "Interactive and remote access"
-      description: "Supports interactive CLI with auto-completion, telnet and WebSocket access for local/remote diagnostics."
-      evidence:
-        - "https://github.com/alibaba/arthas/blob/master/README.md"
+  purpose: Java/JVM diagnostics toolkit that attaches to a running Java process.
+  why_used: Inspect and troubleshoot JVM behaviour without rebuilding the application.
+  core_features: [Class and classloader inspection, decompilation, method tracing, thread/CPU/GC/heap inspection, profiling, CLI/Telnet/WebSocket, MCP module]
   technology_stack:
-    languages:
-      - "Not established as a runtime language from the inspected evidence"
-    frameworks_and_libraries:
-      - "Not explicitly established"
-    dependencies:
-      - "Not exhaustively inventoried"
-    build_and_package_tools:
-      - "Distribution: README documents `arthas-boot.jar` and an installation shell script."
-    runtimes:
-      - "Language/runtime: Java/JVM diagnostic tooling; README states the 4.x release line supports JDK 8+ including JDK 17, 21 and 25."
-    databases_and_storage:
-      - "Not established from inspected evidence"
-    infrastructure:
-      - "Not established from inspected evidence"
-    platforms:
-      - "Platforms: README lists Linux, macOS and Windows support."
-  architecture: "Logical structure summarized from upstream README and any listed manifest; implementation internals were not source-reviewed."
-  setup_and_usage:
-    - "README recommends downloading `arthas-boot.jar` and starting it with `java -jar arthas-boot.jar`."
-    - "README also documents a one-line installer for Linux/Unix/macOS."
+    languages: [Java]
+    frameworks_and_libraries: [JDK Attach API, Java Instrumentation, ByteBuddy, Maven]
+    dependencies: [JDK runtime]
+    build_and_package_tools: [Maven]
+    runtimes: [Java 8 bytecode target; README documents JDK 8+ for v4.x]
+    databases_and_storage: []
+    infrastructure: [Target JVM agent attach, optional tunnel server]
+    platforms: [Linux, macOS, Windows documented]
+  architecture: Launcher uses VirtualMachine.attach and loadAgent; agent obtains Instrumentation, loads arthas-core.jar and starts diagnostic bootstrap services.
+  setup_and_usage: [Download arthas-boot.jar, run with java -jar, select target JVM, review bind/auth configuration before remote access]
   limitations:
-    - "Arthas attaches to live JVM processes and exposes powerful diagnostic operations; use only with appropriate operational authorization."
-    - "The project documentation states it does not suspend existing threads, but this claim was not independently tested."
-    - "No JVM was attached and no diagnostic command was run during this review."
-  unknowns:
-    - "Implementation source files were not exhaustively reviewed."
-    - "Build/test status and runtime behaviour were not verified."
-    - "Company-account mapping remains unverified in catalogue configuration."
+  - Default properties bind to 127.0.0.1 and enable unauthenticated local connections.
+  - Other local processes/users able to reach local diagnostic port may connect without credentials.
+  - Remote bind requires network and credential hardening; bootstrap-generated password is logged.
+  - Attach can inspect sensitive runtime data and instrument classes.
+  - No build, JVM attach, tests, tunnel validation or security scan.
+  unknowns: [Runtime compatibility on the target JDK/OS, deployment-specific effective configuration]
+  confidence: medium
+manual_review:
+  scope: README, root POM, launcher, agent, default properties, configuration model, auth implementation and bootstrap/bind code.
+  execution: No JVM attach, command run, build, tests, performance or security scan.
+  findings:
+  - Default localConnectionNonAuth=true with loopback bind.
+  - Bootstrap generates and logs a password for all-interface binding if none is configured.
+  - Target process attach uses JDK Attach API and Java Instrumentation.
 evidence_sources:
-  - type: README
-    url: "https://github.com/alibaba/arthas/blob/master/README.md"
-    retrieved: true
-  - type: manifest
-    url: "Not inspected"
-    retrieved: false
+- type: README
+  url: https://github.com/alibaba/arthas/blob/master/README.md
+  retrieved: true
+- type: manifest
+  url: https://github.com/alibaba/arthas/blob/master/pom.xml
+  retrieved: true
+- type: source_file
+  url: https://github.com/alibaba/arthas/blob/master/core/src/main/java/com/taobao/arthas/core/Arthas.java
+  retrieved: true
+- type: source_file
+  url: https://github.com/alibaba/arthas/blob/master/arthas-agent-attach/src/main/java/com/taobao/arthas/agent/attach/ArthasAgent.java
+  retrieved: true
+- type: configuration
+  url: https://github.com/alibaba/arthas/blob/master/core/src/main/java/arthas.properties
+  retrieved: true
+- type: source_file
+  url: https://github.com/alibaba/arthas/blob/master/core/src/main/java/com/taobao/arthas/core/security/SecurityAuthenticatorImpl.java
+  retrieved: true
+- type: license
+  url: https://github.com/alibaba/arthas/blob/master/LICENSE
+  retrieved: true
