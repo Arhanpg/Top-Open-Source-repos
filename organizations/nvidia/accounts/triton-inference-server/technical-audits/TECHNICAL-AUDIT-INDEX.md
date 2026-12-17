@@ -1,10 +1,11 @@
 # Technical audits — triton-inference-server
 
-Updated: 2026-12-16T08:15:08+00:00
+Updated: 2026-12-18T00:23:53+05:30
 
 ## Status counts
 
-- evidence_only: 36
+- evidence_only: 34
+- manual_reviewed: 2
 
 ## Repository dossiers
 
@@ -30,12 +31,12 @@ Updated: 2026-12-16T08:15:08+00:00
 | openvino-backend-336391126 | evidence_only | [openvino-backend-336391126.md](openvino-backend-336391126.md) | [openvino-backend-336391126.yaml](openvino-backend-336391126.yaml) |
 | paddlepaddle-backend-376158404 | evidence_only | [paddlepaddle-backend-376158404.md](paddlepaddle-backend-376158404.md) | [paddlepaddle-backend-376158404.yaml](paddlepaddle-backend-376158404.yaml) |
 | perf-analyzer-539716607 | evidence_only | [perf-analyzer-539716607.md](perf-analyzer-539716607.md) | [perf-analyzer-539716607.yaml](perf-analyzer-539716607.yaml) |
-| python-backend-291857462 | evidence_only | [python-backend-291857462.md](python-backend-291857462.md) | [python-backend-291857462.yaml](python-backend-291857462.yaml) |
+| python-backend-291857462 | manual_reviewed | [python-backend-291857462.md](python-backend-291857462.md) | [python-backend-291857462.yaml](python-backend-291857462.yaml) |
 | pytorch-backend-300743679 | evidence_only | [pytorch-backend-300743679.md](pytorch-backend-300743679.md) | [pytorch-backend-300743679.yaml](pytorch-backend-300743679.yaml) |
 | pytriton-563462295 | evidence_only | [pytriton-563462295.md](pytriton-563462295.md) | [pytriton-563462295.yaml](pytriton-563462295.yaml) |
 | redis-cache-563046915 | evidence_only | [redis-cache-563046915.md](redis-cache-563046915.md) | [redis-cache-563046915.yaml](redis-cache-563046915.yaml) |
 | repeat-backend-292940396 | evidence_only | [repeat-backend-292940396.md](repeat-backend-292940396.md) | [repeat-backend-292940396.yaml](repeat-backend-292940396.yaml) |
-| server-151636194 | evidence_only | [server-151636194.md](server-151636194.md) | [server-151636194.yaml](server-151636194.yaml) |
+| server-151636194 | manual_reviewed | [server-151636194.md](server-151636194.md) | [server-151636194.yaml](server-151636194.yaml) |
 | square-backend-292943230 | evidence_only | [square-backend-292943230.md](square-backend-292943230.md) | [square-backend-292943230.yaml](square-backend-292943230.yaml) |
 | stateful-backend-406896837 | evidence_only | [stateful-backend-406896837.md](stateful-backend-406896837.md) | [stateful-backend-406896837.yaml](stateful-backend-406896837.yaml) |
 | tensorflow-backend-294754812 | evidence_only | [tensorflow-backend-294754812.md](tensorflow-backend-294754812.md) | [tensorflow-backend-294754812.yaml](tensorflow-backend-294754812.yaml) |

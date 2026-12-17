@@ -1,71 +1,46 @@
 # triton-inference-server/python_backend
 
-- Company: NVIDIA
-- Account: triton-inference-server
+- Company/account: NVIDIA / triton-inference-server (official-project-linked account)
 - Repository: https://github.com/triton-inference-server/python_backend
-- Default branch: main
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-12-15T09:48:21+00:00
+- Branch: main; repository ID: 291857462
+- Current upstream head inspected: `87a5caa2aefc88b4ff63c9c58dcea0a2fb9dc2d7` (2026-12-17)
+- Licence: BSD-3-Clause
+- Audit status: manual_reviewed
+- Scope: README, licence, build configuration, shared-memory manager and Python backend stub launcher.
+- Confidence: medium; static review of selected process and shared-memory code.
 
-## Project purpose
+## Purpose and execution model
 
--->
+The Python backend enables Triton to serve models written in Python without writing a custom C++ backend. Its README documents model lifecycle callbacks (`auto_complete_config`, `initialize`, `execute`, `finalize`), ordinary and decoupled response modes, request cancellation, model loading, GPU interoperability and custom Python execution environments.
 
-## Why this project is used
+The C++ launcher derives the model file path from the configured model repository, version and optional `default_model_filename`, then starts a separate backend stub process. On POSIX it uses `fork` followed by `execv` or `execve`; a custom execution environment supplies a separate process environment. This is useful process separation for Python runtime isolation and lifecycle management, but the inspected launcher does not show a privilege drop, container boundary or OS sandbox around model code. Treat model repository files and custom execution environments as executable, trusted deployment inputs.
 
-Triton backend that enables pre-process, post-processing and other logic to be implemented in Python.
+## Shared-memory boundary
 
-## Core features
+The parent/stub IPC uses Boost.Interprocess shared memory. The inspected creator sets permissions to `S_IRUSR | S_IWUSR | S_IRGRP` (owner read/write and group read-only), creates the shared region and maps it read/write for backend communication. The child opens the named region with read/write access. This is an internal IPC mechanism; the client shared-memory option for Triton's public API does not disable it.
 
-No separately supported feature list extracted.
+Operators should run Triton with a dedicated OS identity, isolate container/process namespaces and shared-memory namespaces, and avoid placing untrusted users in the server process's group. Ensure host `/dev/shm` sizing is sufficient for the configured model instances; the source reports that each Python backend model instance needs at least 1 MiB of shared memory and the container `--shm-size` may need adjustment.
 
-## Technology stack
+## Operational and security recommendations
 
-- Languages: C++, Python, Shell, CMake, Dockerfile
-- Frameworks/libraries: Unknown / not established
-- Dependency names: Unknown / not established
-- Build/package tools: CMake configuration, Docker build configuration, Python project manifest
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
+- Keep the model repository writable only by trusted deployment/build identities; do not allow arbitrary clients to add or modify Python model files.
+- Treat model loading/unloading and custom Python environments as privileged administrative actions.
+- Place Triton behind the network boundary described in the paired Triton server audit; use TLS/authentication and restrict management APIs.
+- Apply OS/container controls independently of the backend child process. A subprocess alone is not a security sandbox.
+- Monitor shared-memory capacity and stub lifecycle failures; resource exhaustion can affect all co-located model instances.
 
-## Architecture
+## Licence and verification boundary
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: src/correlation_id.cc, src/correlation_id.h, src/gpu_buffers.cc, src/gpu_buffers.h
+The repository README and licence identify BSD-3-Clause. The inspected CMake and source files demonstrate how the stub and shared-memory IPC are built and launched; tests were not executed.
 
-## Setup and usage
+No CMake build, Python model launch, container execution, IPC stress test, shared-memory permission test, benchmark, sandbox validation or vulnerability scan was run.
 
-- Quick Start: 1. Run the Triton Inference Server container.
-- Quick Start: docker run --shm-size=1g --ulimit memlock=-1 -p 8000:8000 -p 8001:8001 -p 8002:8002 --ulimit stack=67108864 -ti nvcr.io/nvidia/tritonserver: -py3
-- Quick Start: Replace \ with the Triton version (e.g. 21.05).
-- Quick Start: 2. Inside the container, clone the Python backend repository.
-- Quick Start: git clone https://github.com/triton-inference-server/python_backend -b r
-- Quick Start: 3. Install example model.
-- Quick Start: mkdir -p models/add_sub/1/
-- Quick Start: cp examples/add_sub/model.py models/add_sub/1/model.py
+## Evidence
 
-## Limitations and caveats
+- [README and Python model lifecycle](https://github.com/triton-inference-server/python_backend/blob/main/README.md)
+- [BSD-3-Clause licence](https://github.com/triton-inference-server/python_backend/blob/main/LICENSE)
+- [Build configuration](https://github.com/triton-inference-server/python_backend/blob/main/CMakeLists.txt)
+- [Shared-memory region creation and permissions](https://github.com/triton-inference-server/python_backend/blob/main/src/shm_manager.cc)
+- [Stub launcher and child process creation](https://github.com/triton-inference-server/python_backend/blob/main/src/stub_launcher.cc)
 
-No explicit limitations extracted; this does not mean none exist.
-
-## Evidence and provenance
-
-- README: https://github.com/triton-inference-server/python_backend/blob/main/README.md
-- README SHA: a35c857cc2efddef803abbcca5a2afd79d16b2cf
-- Manifests: CMakeLists.txt, pyproject.toml, .devcontainer/Dockerfile, src/shm_monitor/CMakeLists.txt
-- Sampled source files: src/correlation_id.cc, src/correlation_id.h, src/gpu_buffers.cc, src/gpu_buffers.h
-- Git tree state: captured
-- Evidence fingerprint: e8615c5fd1ae23435a503efcbecaeb650dbde8934aca81787190f6ef549fd7ac
-
-## Unverified / unknown
-
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+Static README, licence, build-config and selected process/IPC source review only; no runtime verification.

@@ -1,64 +1,51 @@
 # NVIDIA-ISAAC-ROS/isaac_ros_visual_slam
 
-- Company: NVIDIA
-- Account: NVIDIA-ISAAC-ROS
+- Company/account: NVIDIA / NVIDIA-ISAAC-ROS (official-project-linked account)
 - Repository: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam
-- Default branch: main
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-12-01T09:00:54+00:00
+- Branch: main; repository ID: 416923043
+- Current upstream head inspected: `c7c42a02d4c870e4e0621ea486d4fda564881142` (2026-11-18)
+- Licence: Apache-2.0
+- Audit status: manual_reviewed
+- Scope: README, root licence, ROS package manifest, Visual SLAM node, launch file and map service definitions.
+- Confidence: medium; static ROS 2 source and interface review.
 
-## Project purpose
+## Purpose and architecture
 
-NVIDIA-accelerated, simultaneous localization and mapping (SLAM) using stereo visual inertial odometry (SVIO).
+Isaac ROS Visual SLAM is a GPU-accelerated ROS 2 package for visual-inertial odometry and mapping. Its README describes one or more stereo-camera streams and optional IMU data, keypoint tracking, loop closure and odometry output for mobile robots and drones. The inspected package manifest reports version 5.1.0 and declares ROS 2, CUDA-buffer, image-processing, TensorRT and Foxglove-related package dependencies.
 
-## Why this project is used
+The launch file composes the `VisualSlamNode` component in a ROS 2 component container. The node subscribes to camera image topics, optional segmentation-mask topics and other sensor inputs; it publishes SLAM/odometry and visualization data and registers services for reset, pose retrieval, pose update and map lifecycle operations.
 
-Visual SLAM/odometry package based on NVIDIA-accelerated cuVSLAM
+## Trust boundary: map-file services
 
-## Core features
+The node exposes `visual_slam/save_map`, `visual_slam/load_map` and `visual_slam/localize_in_map`. The `FilePath` service interface accepts a caller-supplied string `file_path`; the localize service accepts a `map_folder_path` and pose hint.
 
-No separately supported feature list extracted.
+In the inspected callbacks:
+- Save-map passes the supplied path to `impl_->SaveMap`.
+- Load-map copies the supplied path into `load_map_folder_path_` and reports success.
+- Localize-in-map can replace that stored path from the request before starting asynchronous localization.
 
-## Technology stack
+The reviewed node code does not show an application-level path allowlist or per-caller authorization check on these callbacks. That is a deployment trust-boundary observation, not proof of a remotely exploitable path traversal or file-write vulnerability: the effective exposure depends on ROS 2/DDS discovery, domain configuration, enabled DDS-Security policies, network reachability and the underlying map I/O implementation.
 
-- Languages: C++, CMake
-- Frameworks/libraries: Unknown / not established
-- Dependency names: Unknown / not established
-- Build/package tools: CMake configuration
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
+For production robots, isolate the ROS domain/network, enable DDS-Security where supported, restrict which nodes may call map services, and use filesystem permissions or an application-level allowed-map directory. Avoid exposing map-management services to arbitrary ROS participants.
 
-## Architecture
+## Runtime and sensor considerations
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: isaac_ros_cuvslam/src/impl/cuvslam_ros_conversion.cpp, isaac_ros_cuvslam/src/impl/landmarks_vis_helper.cpp, isaac_ros_cuvslam/src/impl/localizer_vis_helper.cpp, isaac_ros_cuvslam/src/impl/pose_cache.cpp
+Camera topics, IMU timing, calibration files, coordinate frames and map directories are deployment inputs that materially affect SLAM reliability. Keep sensor calibration and saved maps protected, and validate the supported camera/JetPack/CUDA/ROS release matrix before deployment. README benchmark figures are upstream claims and were not reproduced in this review.
 
-## Setup and usage
+## Licence and verification boundary
 
-No setup information established.
+The repository root and ROS package manifest declare Apache-2.0. Package tests and MCAP/rosbag test fixtures are present, including service tests for saving/loading maps and localization, but were not executed.
 
-## Limitations and caveats
+No ROS build, launch, camera/IMU hardware test, ROS graph security test, map-service test, map-path adversarial test, accuracy benchmark or vulnerability scan was run.
 
-No explicit limitations extracted; this does not mean none exist.
+## Evidence
 
-## Evidence and provenance
+- [README and architecture overview](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam/blob/main/README.md)
+- [Apache-2.0 licence](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam/blob/main/LICENSE)
+- [ROS package manifest and version](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam/blob/main/isaac_ros_cuvslam/package.xml)
+- [Visual SLAM node and services](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam/blob/main/isaac_ros_cuvslam/src/visual_slam_node.cpp)
+- [ROS 2 component launch file](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam/blob/main/isaac_ros_cuvslam/launch/isaac_ros_visual_slam.launch.py)
+- [FilePath service interface](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam/blob/main/isaac_ros_visual_slam_interfaces/srv/FilePath.srv)
+- [LocalizeInMap service interface](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam/blob/main/isaac_ros_visual_slam_interfaces/srv/LocalizeInMap.srv)
 
-- README: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam/blob/main/README.md
-- README SHA: a9cc0e703c6ace4d7324c0b97b1b834d71b6d392
-- Manifests: isaac_ros_cuvslam/CMakeLists.txt, isaac_ros_visual_slam_interfaces/CMakeLists.txt
-- Sampled source files: isaac_ros_cuvslam/src/impl/cuvslam_ros_conversion.cpp, isaac_ros_cuvslam/src/impl/landmarks_vis_helper.cpp, isaac_ros_cuvslam/src/impl/localizer_vis_helper.cpp, isaac_ros_cuvslam/src/impl/pose_cache.cpp
-- Git tree state: captured
-- Evidence fingerprint: 1d2471df58b9b1dc068d91846b26cbfc0ef666339046cf5e1d8872a0e7367c1d
-
-## Unverified / unknown
-
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+Static README, licence, package manifest, selected node and interface review only; no ROS/GPU runtime verification.

@@ -1,10 +1,11 @@
 # Technical audits — nvidia-isaac-ros
 
-Updated: 2026-12-14T09:37:31+00:00
+Updated: 2026-12-18T00:23:53+05:30
 
 ## Status counts
 
-- evidence_only: 71
+- evidence_only: 70
+- manual_reviewed: 1
 
 ## Repository dossiers
 
@@ -54,7 +55,7 @@ Updated: 2026-12-14T09:37:31+00:00
 | isaac-ros-robots-1225087390 | evidence_only | [isaac-ros-robots-1225087390.md](isaac-ros-robots-1225087390.md) | [isaac-ros-robots-1225087390.yaml](isaac-ros-robots-1225087390.yaml) |
 | isaac-ros-sipl-camera-1183745575 | evidence_only | [isaac-ros-sipl-camera-1183745575.md](isaac-ros-sipl-camera-1183745575.md) | [isaac-ros-sipl-camera-1183745575.yaml](isaac-ros-sipl-camera-1183745575.yaml) |
 | isaac-ros-teleop-1225080201 | evidence_only | [isaac-ros-teleop-1225080201.md](isaac-ros-teleop-1225080201.md) | [isaac-ros-teleop-1225080201.yaml](isaac-ros-teleop-1225080201.yaml) |
-| isaac-ros-visual-slam-416923043 | evidence_only | [isaac-ros-visual-slam-416923043.md](isaac-ros-visual-slam-416923043.md) | [isaac-ros-visual-slam-416923043.yaml](isaac-ros-visual-slam-416923043.yaml) |
+| isaac-ros-visual-slam-416923043 | manual_reviewed | [isaac-ros-visual-slam-416923043.md](isaac-ros-visual-slam-416923043.md) | [isaac-ros-visual-slam-416923043.yaml](isaac-ros-visual-slam-416923043.yaml) |
 | moveit-calibration-1411031490 | evidence_only | [moveit-calibration-1411031490.md](moveit-calibration-1411031490.md) | [moveit-calibration-1411031490.yaml](moveit-calibration-1411031490.yaml) |
 | mujoco-ros2-control-1196363722 | evidence_only | [mujoco-ros2-control-1196363722.md](mujoco-ros2-control-1196363722.md) | [mujoco-ros2-control-1196363722.yaml](mujoco-ros2-control-1196363722.yaml) |
 | nova-carter-706955108 | evidence_only | [nova-carter-706955108.md](nova-carter-706955108.md) | [nova-carter-706955108.yaml](nova-carter-706955108.yaml) |

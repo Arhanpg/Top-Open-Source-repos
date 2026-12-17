@@ -1,130 +1,124 @@
 schema_version: '1.0'
-audit_status: evidence_only
+audit_status: manual_reviewed
 generated_at: '2026-12-14T09:23:16+00:00'
+manual_reviewed_at: '2026-12-18T00:23:53+05:30'
 evidence_fingerprint: 167c7736dea822a0019e4241b04819d7f999b8fc51fa0a8634a9ba3ed7504c6c
+evidence_fingerprint_note: Original automated-capture fingerprint retained; manual interpretation and current upstream revision metadata are additional review metadata.
 repository_metadata:
   company: NVIDIA
   account: rapidsai
   full_name: rapidsai/cucim
   repository_id: 356356336
   url: https://github.com/rapidsai/cucim
-  description: NVIDIA cuCIM - GPU-accelerated image processing library
   default_branch: main
   license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T00:37:40Z'
-  stars: 477
+  pushed_at: '2026-12-14T18:07:23Z'
+  stars: 478
   readme_url: https://github.com/rapidsai/cucim/blob/main/README.md
   readme_path: README.md
   readme_sha: 62c72f8374e8fb6b5f2e7df637263a87591b8680
   manifest_paths:
-  - CMakeLists.txt
-  - benchmarks/CMakeLists.txt
-  - cpp/CMakeLists.txt
-  - docs/Makefile
-  - gds/CMakeLists.txt
-  - python/CMakeLists.txt
+    - CMakeLists.txt
+    - LICENSE-3rdparty.md
+    - SECURITY.md
   source_files_inspected:
-  - python/cucim/src/cucim/__main__.py
-  - python/cucim/src/cucim/clara/cli.py
-  - benchmarks/main.cpp
-  - cpp/plugins/cucim.kit.cumed/benchmarks/main.cpp
+    - cpp/src/core/framework.cpp
+    - cpp/src/core/cucim_framework.cpp
+    - cpp/src/core/cucim_plugin.cpp
+    - cpp/plugins/cucim.kit.cuslide2/src/cuslide/tiff/tiff.cpp
   repository_tree:
     status: captured
-    sha: 1fcc867b9d509604d0f3eddc3c96abf8149acaf4
+    sha: 5069f865898d026c3da3483dc4b78779a5f68282
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  upstream_head: 529796fc58f9f8fe276418d31d83b97df2d2308f
+  source_code_review: Selected current native plugin framework and TIFF parsing implementation reviewed; not exhaustive.
 analysis:
-  purpose: NVIDIA cuCIM (pronounced "koo-sim", see here) is an open-source, accelerated computer vision and image
-    processing software library for multidimensional images used in biomedical, geospatial, material and life science,
-    and remote sensing use cases.
-  why_used: NVIDIA cuCIM - GPU-accelerated image processing library
-  core_features: []
+  purpose: GPU-accelerated multidimensional image I/O and image-processing toolkit for biomedical, geospatial, material and life-science data.
+  why_used: Reads large tiled/multiresolution imagery and exposes GPU-accelerated image processing via Python and C++ interfaces.
+  core_features:
+    - Multidimensional image I/O and tile-level processing
+    - TIFF, Philips TIFF and Aperio SVS support
+    - GPU-accelerated image processing and nvImageCodec integration
+    - Native plugin framework and image-format extension points
+    - Optional cuslide2 TIFF plugin
   technology_stack:
-    languages:
-    - Jupyter Notebook
-    - Python
-    - C++
-    - C
-    - CMake
-    - Cuda
-    - Shell
-    - Dockerfile
-    frameworks_and_libraries: []
-    dependencies: []
-    build_and_package_tools:
-    - CMake configuration
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: python/cucim/src/cucim/__main__.py,
-    python/cucim/src/cucim/clara/cli.py, benchmarks/main.cpp, cpp/plugins/cucim.kit.cumed/benchmarks/main.cpp'
-  setup_and_usage: []
-  limitations: []
+    languages: [C++, Python, CUDA, CMake]
+    frameworks_and_libraries: [nvImageCodec, nvJPEG, nvJPEG2000, nvTIFF, OpenSlide, libtiff]
+    dependencies: [nlohmann-json, pugixml, OpenSlide, nvImageCodec]
+    build_and_package_tools: [CMake >=4.3, C++20, CUDA C++20]
+    runtimes: [Python and native shared libraries]
+    databases_and_storage: [Local image files and tiled/multiresolution image structures]
+    infrastructure: [NVIDIA CUDA GPU and codec libraries]
+    platforms: [CUDA-capable NVIDIA GPU environments]
+  architecture: C++ plugin framework loads shared libraries by supplied library path; cuSlide/cuslide2 plugins implement TIFF decode and metadata processing, with cuslide2 using nvImageCodec.
+  setup_and_usage:
+    - Keep plugin roots and native libraries writable only by trusted deployment identities.
+    - Use a compatible CUDA/nvImageCodec combination; enable cuslide2 explicitly with ENABLE_CUSLIDE2=1.
+    - Treat TIFFs from untrusted sources as complex parser inputs and isolate large batch-processing jobs.
+    - Review third-party and NVIDIA component licences for the actual package/wheel composition.
+  limitations:
+    - Dynamic plugin loading executes native code from the selected library path.
+    - TIFF/XML metadata processing expands the untrusted-file parser attack surface.
+    - Third-party notices include component-specific licences, including LGPL-2.1 and NVIDIA-specific licensed material.
+    - No build, plugin loading, TIFF test, fuzzing, benchmark or security scan was performed.
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
+    - Actual plugin search/registration policy depends on caller and runtime configuration.
+    - Third-party licence applicability depends on which components are included in a selected build or wheel.
   confidence: medium
+manual_review:
+  scope: README, source licence, third-party notice, SECURITY.md, CMake, plugin framework and cuslide2 TIFF parser.
+  execution: No CMake build, package install, plugin loading experiment, TIFF test, fuzzing, GPU benchmark or vulnerability scan.
+  findings:
+    - Native plugin load API accepts library paths and invokes the dynamic library loader.
+    - Plugin directories and paths must be treated as trusted executable-code supply-chain inputs.
+    - cuslide2 uses nvImageCodec and parses TIFF metadata including Philips XML fields.
+    - The third-party register includes multiple licences and proprietary/NVIDIA-licensed components; not all contents are Apache-2.0.
 evidence_sources:
-- type: README
-  url: https://github.com/rapidsai/cucim/blob/main/README.md
-  path: README.md
-  blob_sha: 62c72f8374e8fb6b5f2e7df637263a87591b8680
-  retrieved: true
-- type: manifest
-  path: CMakeLists.txt
-  blob_sha: c56db5cdd05780806557ac1e5b3387aa2dcddddd
-  retrieved: true
-- type: manifest
-  path: benchmarks/CMakeLists.txt
-  blob_sha: 628e720627208b7ab5140d74d366bd911cdd7187
-  retrieved: true
-- type: manifest
-  path: cpp/CMakeLists.txt
-  blob_sha: 5d85e7aeb95affbee366a99b5eac1df672eaf82a
-  retrieved: true
-- type: manifest
-  path: docs/Makefile
-  blob_sha: ab142fa0020ba2bca1145a6ee76adb80f4a9b937
-  retrieved: true
-- type: manifest
-  path: gds/CMakeLists.txt
-  blob_sha: d81656cfa2a9ac5465e97992d9bf25bc771a033c
-  retrieved: true
-- type: manifest
-  path: python/CMakeLists.txt
-  blob_sha: 333221c570af15d0d25559fe477a5776d3024bf1
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Jupyter Notebook: 13668040
-    Python: 3893190
-    C++: 1098645
-    C: 170182
-    CMake: 164182
-    Cuda: 57891
-    Shell: 55336
-    Dockerfile: 62
-- type: Git tree
-  status: captured
-  sha: 1fcc867b9d509604d0f3eddc3c96abf8149acaf4
-  truncated: false
-- type: source_file
-  path: python/cucim/src/cucim/__main__.py
-  blob_sha: 9ee602fe6152d2f94b7b1befe76ad5ab8626ca52
-  retrieved: true
-- type: source_file
-  path: python/cucim/src/cucim/clara/cli.py
-  blob_sha: 329cc6b765a5ac3e23ac93a00c6989e4f53e5d3b
-  retrieved: true
-- type: source_file
-  path: benchmarks/main.cpp
-  blob_sha: 9b8780535385691e600894d1059d01f27d688a19
-  retrieved: true
-- type: source_file
-  path: cpp/plugins/cucim.kit.cumed/benchmarks/main.cpp
-  blob_sha: baf3ef15b4a30e13cc27ed1cd42c9478e22a780e
-  retrieved: true
+  - type: README
+    url: https://github.com/rapidsai/cucim/blob/main/README.md
+    path: README.md
+    blob_sha: 62c72f8374e8fb6b5f2e7df637263a87591b8680
+    retrieved: true
+  - type: license
+    url: https://github.com/rapidsai/cucim/blob/main/LICENSE
+    path: LICENSE
+    blob_sha: 6361d294bd206df560792ec91f3356f8d2b6a845
+    retrieved: true
+  - type: third_party_licence_register
+    url: https://github.com/rapidsai/cucim/blob/main/LICENSE-3rdparty.md
+    path: LICENSE-3rdparty.md
+    blob_sha: 9a1559ca89551d660dfb8e7939179627cfeb4464
+    retrieved: true
+  - type: security_policy
+    url: https://github.com/rapidsai/cucim/blob/main/SECURITY.md
+    path: SECURITY.md
+    blob_sha: ada890837b6250bf751d4d8c25b297cd4127f883
+    retrieved: true
+  - type: manifest
+    url: https://github.com/rapidsai/cucim/blob/main/CMakeLists.txt
+    path: CMakeLists.txt
+    blob_sha: c56db5cdd05780806557ac1e5b3387aa2dcddddd
+    retrieved: true
+  - type: source_file
+    url: https://github.com/rapidsai/cucim/blob/main/cpp/src/core/framework.cpp
+    path: cpp/src/core/framework.cpp
+    blob_sha: fb201d930fd1a10bda84c89be36d07dff3a88339
+    retrieved: true
+  - type: source_file
+    url: https://github.com/rapidsai/cucim/blob/main/cpp/src/core/cucim_framework.cpp
+    path: cpp/src/core/cucim_framework.cpp
+    blob_sha: 087a623de2c57aeda3ebd39ace9bc71494769e72
+    retrieved: true
+  - type: source_file
+    url: https://github.com/rapidsai/cucim/blob/main/cpp/src/core/cucim_plugin.cpp
+    path: cpp/src/core/cucim_plugin.cpp
+    blob_sha: 0978fd61031a644802574aa8271f76d2695ef9c7
+    retrieved: true
+  - type: source_file
+    url: https://github.com/rapidsai/cucim/blob/main/cpp/plugins/cucim.kit.cuslide2/src/cuslide/tiff/tiff.cpp
+    path: cpp/plugins/cucim.kit.cuslide2/src/cuslide/tiff/tiff.cpp
+    blob_sha: a3dd2dc85ad7a7909caec2f54e004e24e601af32
+    retrieved: true

@@ -1,10 +1,11 @@
 # Technical audits — rapidsai
 
-Updated: 2026-12-17T09:06:25+00:00
+Updated: 2026-12-18T00:23:53+05:30
 
 ## Status counts
 
-- evidence_only: 131
+- evidence_only: 129
+- manual_reviewed: 2
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -25,11 +26,11 @@ Updated: 2026-12-17T09:06:25+00:00
 | clx-186716715 | evidence_only | [clx-186716715.md](clx-186716715.md) | [clx-186716715.yaml](clx-186716715.yaml) |
 | code-share-185428432 | evidence_only | [code-share-185428432.md](code-share-185428432.md) | [code-share-185428432.yaml](code-share-185428432.yaml) |
 | crossfit-599787661 | evidence_only | [crossfit-599787661.md](crossfit-599787661.md) | [crossfit-599787661.yaml](crossfit-599787661.yaml) |
-| cucim-356356336 | evidence_only | [cucim-356356336.md](cucim-356356336.md) | [cucim-356356336.yaml](cucim-356356336.yaml) |
+| cucim-356356336 | manual_reviewed | [cucim-356356336.md](cucim-356356336.md) | [cucim-356356336.yaml](cucim-356356336.yaml) |
 | cudatashader-205177993 | evidence_only | [cudatashader-205177993.md](cudatashader-205177993.md) | [cudatashader-205177993.yaml](cudatashader-205177993.yaml) |
 | cudatoolkit-feedstock-383908005 | evidence_only | [cudatoolkit-feedstock-383908005.md](cudatoolkit-feedstock-383908005.md) | [cudatoolkit-feedstock-383908005.yaml](cudatoolkit-feedstock-383908005.yaml) |
 | cudf-alpha-152325502 | evidence_only | [cudf-alpha-152325502.md](cudf-alpha-152325502.md) | [cudf-alpha-152325502.yaml](cudf-alpha-152325502.yaml) |
-| cugraph-157752451 | evidence_only | [cugraph-157752451.md](cugraph-157752451.md) | [cugraph-157752451.yaml](cugraph-157752451.yaml) |
+| cugraph-157752451 | manual_reviewed | [cugraph-157752451.md](cugraph-157752451.md) | [cugraph-157752451.yaml](cugraph-157752451.yaml) |
 | cugraph-docs-803335366 | evidence_only | [cugraph-docs-803335366.md](cugraph-docs-803335366.md) | [cugraph-docs-803335366.yaml](cugraph-docs-803335366.yaml) |
 | cugraph-gnn-528468843 | evidence_only | [cugraph-gnn-528468843.md](cugraph-gnn-528468843.md) | [cugraph-gnn-528468843.yaml](cugraph-gnn-528468843.yaml) |
 | cugraph-pg-498392465 | evidence_only | [cugraph-pg-498392465.md](cugraph-pg-498392465.md) | [cugraph-pg-498392465.yaml](cugraph-pg-498392465.yaml) |

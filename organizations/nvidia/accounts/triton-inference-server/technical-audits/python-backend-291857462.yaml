@@ -1,123 +1,99 @@
 schema_version: '1.0'
-audit_status: evidence_only
+audit_status: manual_reviewed
 generated_at: '2026-12-15T09:48:21+00:00'
+manual_reviewed_at: '2026-12-18T00:23:53+05:30'
 evidence_fingerprint: e8615c5fd1ae23435a503efcbecaeb650dbde8934aca81787190f6ef549fd7ac
+evidence_fingerprint_note: Original automated-capture fingerprint retained; manual interpretation and current upstream revision metadata are additional review metadata.
 repository_metadata:
   company: NVIDIA
   account: triton-inference-server
   full_name: triton-inference-server/python_backend
   repository_id: 291857462
   url: https://github.com/triton-inference-server/python_backend
-  description: Triton backend that enables pre-process, post-processing and other logic to be implemented in Python.
   default_branch: main
   license_spdx: BSD-3-Clause
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-11T19:05:08Z'
+  pushed_at: '2026-12-17T17:08:26Z'
   stars: 684
   readme_url: https://github.com/triton-inference-server/python_backend/blob/main/README.md
   readme_path: README.md
   readme_sha: a35c857cc2efddef803abbcca5a2afd79d16b2cf
   manifest_paths:
-  - CMakeLists.txt
-  - pyproject.toml
-  - .devcontainer/Dockerfile
-  - src/shm_monitor/CMakeLists.txt
+    - CMakeLists.txt
   source_files_inspected:
-  - src/correlation_id.cc
-  - src/correlation_id.h
-  - src/gpu_buffers.cc
-  - src/gpu_buffers.h
+    - src/shm_manager.cc
+    - src/stub_launcher.cc
   repository_tree:
     status: captured
     sha: 0e4033a98d3e5bad45e26311f9255b12909ca4f8
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  upstream_head: 87a5caa2aefc88b4ff63c9c58dcea0a2fb9dc2d7
+  source_code_review: Selected current process launcher and interprocess shared-memory sources reviewed; not exhaustive.
 analysis:
-  purpose: -->
-  why_used: Triton backend that enables pre-process, post-processing and other logic to be implemented in Python.
-  core_features: []
+  purpose: Triton backend that executes model logic implemented in Python.
+  why_used: Serves Python models through Triton's backend lifecycle while using a separate native stub process to bridge requests and responses.
+  core_features:
+    - Python model lifecycle callbacks and batching
+    - Default and decoupled response modes
+    - Custom Python execution environments
+    - GPU tensor interoperability and shared-memory IPC
+    - Business Logic Scripting and model management
   technology_stack:
-    languages:
-    - C++
-    - Python
-    - Shell
-    - CMake
-    - Dockerfile
-    frameworks_and_libraries: []
-    dependencies: []
-    build_and_package_tools:
-    - CMake configuration
-    - Docker build configuration
-    - Python project manifest
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/correlation_id.cc,
-    src/correlation_id.h, src/gpu_buffers.cc, src/gpu_buffers.h'
+    languages: [C++, Python]
+    frameworks_and_libraries: [Boost.Interprocess, Python, Triton Backend API]
+    dependencies: [CMake, NumPy, RapidJSON, libarchive, zlib]
+    build_and_package_tools: [CMake, Triton backend container builds]
+    runtimes: [Native stub process, Python interpreter]
+    databases_and_storage: [Boost shared-memory regions]
+    infrastructure: [Parent/stub IPC, process supervision]
+    platforms: [Triton-supported Linux and Windows configurations; custom execution environments have platform limits]
+  architecture: C++ backend parent creates shared-memory IPC and launches a separate Python backend stub with model path and runtime metadata; the stub loads the Python model and exchanges messages through shared memory.
   setup_and_usage:
-  - 'Quick Start: 1. Run the Triton Inference Server container.'
-  - 'Quick Start: docker run --shm-size=1g --ulimit memlock=-1 -p 8000:8000 -p 8001:8001 -p 8002:8002 --ulimit stack=67108864
-    -ti nvcr.io/nvidia/tritonserver: -py3'
-  - 'Quick Start: Replace \ with the Triton version (e.g. 21.05).'
-  - 'Quick Start: 2. Inside the container, clone the Python backend repository.'
-  - 'Quick Start: git clone https://github.com/triton-inference-server/python_backend -b r'
-  - 'Quick Start: 3. Install example model.'
-  - 'Quick Start: mkdir -p models/add_sub/1/'
-  - 'Quick Start: cp examples/add_sub/model.py models/add_sub/1/model.py'
-  limitations: []
+    - Treat model repository contents and custom Python environments as trusted executable artifacts.
+    - Run Triton with a dedicated OS identity and isolate the shared-memory namespace and container.
+    - Size /dev/shm for the aggregate number of model instances and configured growth.
+  limitations:
+    - The inspected stub launcher demonstrates process separation but no UID drop or OS sandbox.
+    - Internal shared memory is owner read/write and group read-only at creation, while the child maps it read/write.
+    - Python model code remains executable code within the backend process trust domain.
+    - No build, model launch, IPC test, container test or security scan was performed.
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
+    - Full deployment isolation may be provided by host/container configuration outside this repository.
+    - The inspected source subset does not cover every OS-specific launch or shared-memory path.
   confidence: medium
+manual_review:
+  scope: README, BSD licence, CMake configuration, Boost shared-memory manager and stub launcher.
+  execution: No CMake build, Python model launch, container execution, IPC stress test, shared-memory permission validation, benchmark or vulnerability scan.
+  findings:
+    - Child stub process is created using fork and execv/execve on POSIX.
+    - Selected launcher code does not show a privilege drop or OS sandbox; subprocess separation is not a sandbox.
+    - Shared memory is created with owner read/write and group read-only permissions.
+    - Protect model repository, custom Python environments, host user/group and shared-memory namespace.
 evidence_sources:
-- type: README
-  url: https://github.com/triton-inference-server/python_backend/blob/main/README.md
-  path: README.md
-  blob_sha: a35c857cc2efddef803abbcca5a2afd79d16b2cf
-  retrieved: true
-- type: manifest
-  path: CMakeLists.txt
-  blob_sha: f9956f2d895e7435fec148d3120f6822da2cd3eb
-  retrieved: true
-- type: manifest
-  path: pyproject.toml
-  blob_sha: 5e8749f81b286a3a6446b3c61fdda84f9281beb9
-  retrieved: true
-- type: manifest
-  path: .devcontainer/Dockerfile
-  blob_sha: 737725bbc1f753f7a5321ed8cb148bfc69401230
-  retrieved: true
-- type: manifest
-  path: src/shm_monitor/CMakeLists.txt
-  blob_sha: 2ae8bd45a9915259776d8e8cfecf9aa9c7c90242
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    C++: 663945
-    Python: 55992
-    Shell: 21944
-    CMake: 17652
-    Dockerfile: 2029
-- type: Git tree
-  status: captured
-  sha: 0e4033a98d3e5bad45e26311f9255b12909ca4f8
-  truncated: false
-- type: source_file
-  path: src/correlation_id.cc
-  blob_sha: d7b19eea7dcbf5b4dde4d530020ee4fd96f50b0a
-  retrieved: true
-- type: source_file
-  path: src/correlation_id.h
-  blob_sha: 63185d9fb4a8299bcf2963108749d3b7f8e1a909
-  retrieved: true
-- type: source_file
-  path: src/gpu_buffers.cc
-  blob_sha: 4b1b0f9f4bd91f7e1f35ca5e8202135760e35c4d
-  retrieved: true
-- type: source_file
-  path: src/gpu_buffers.h
-  blob_sha: fd683ba73418ad5b0f59157a0c570fac9074e20b
-  retrieved: true
+  - type: README
+    url: https://github.com/triton-inference-server/python_backend/blob/main/README.md
+    path: README.md
+    blob_sha: a35c857cc2efddef803abbcca5a2afd79d16b2cf
+    retrieved: true
+  - type: license
+    url: https://github.com/triton-inference-server/python_backend/blob/main/LICENSE
+    path: LICENSE
+    blob_sha: e28f66adacac5fe08aebed9ae615ce61c27229df
+    retrieved: true
+  - type: manifest
+    url: https://github.com/triton-inference-server/python_backend/blob/main/CMakeLists.txt
+    path: CMakeLists.txt
+    blob_sha: f9956f2d895e7435fec148d3120f6822da2cd3eb
+    retrieved: true
+  - type: source_file
+    url: https://github.com/triton-inference-server/python_backend/blob/main/src/shm_manager.cc
+    path: src/shm_manager.cc
+    blob_sha: 8b10a17147adff1aab38630db0e8f85973bf1666
+    retrieved: true
+  - type: source_file
+    url: https://github.com/triton-inference-server/python_backend/blob/main/src/stub_launcher.cc
+    path: src/stub_launcher.cc
+    blob_sha: 4bc8979c6ea7c7c04be73c94a9715a25ad80e7ac
+    retrieved: true

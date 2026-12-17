@@ -1,97 +1,111 @@
 schema_version: '1.0'
-audit_status: evidence_only
+audit_status: manual_reviewed
 generated_at: '2026-12-01T09:00:54+00:00'
+manual_reviewed_at: '2026-12-18T00:23:53+05:30'
 evidence_fingerprint: 1d2471df58b9b1dc068d91846b26cbfc0ef666339046cf5e1d8872a0e7367c1d
+evidence_fingerprint_note: Original automated-capture fingerprint retained; manual interpretation and current upstream revision metadata are additional review metadata.
 repository_metadata:
   company: NVIDIA
-  account: NVIDIA-ISAAC-ROS
+  account: nvidia-isaac-ros
   full_name: NVIDIA-ISAAC-ROS/isaac_ros_visual_slam
   repository_id: 416923043
   url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam
-  description: Visual SLAM/odometry package based on NVIDIA-accelerated cuVSLAM
   default_branch: main
   license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
   pushed_at: '2026-11-18T06:57:25Z'
-  stars: 1506
+  stars: 1514
   readme_url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam/blob/main/README.md
   readme_path: README.md
   readme_sha: a9cc0e703c6ace4d7324c0b97b1b834d71b6d392
   manifest_paths:
-  - isaac_ros_cuvslam/CMakeLists.txt
-  - isaac_ros_visual_slam_interfaces/CMakeLists.txt
+    - isaac_ros_cuvslam/package.xml
   source_files_inspected:
-  - isaac_ros_cuvslam/src/impl/cuvslam_ros_conversion.cpp
-  - isaac_ros_cuvslam/src/impl/landmarks_vis_helper.cpp
-  - isaac_ros_cuvslam/src/impl/localizer_vis_helper.cpp
-  - isaac_ros_cuvslam/src/impl/pose_cache.cpp
+    - isaac_ros_cuvslam/src/visual_slam_node.cpp
+    - isaac_ros_cuvslam/launch/isaac_ros_visual_slam.launch.py
+    - isaac_ros_visual_slam_interfaces/srv/FilePath.srv
+    - isaac_ros_visual_slam_interfaces/srv/LocalizeInMap.srv
   repository_tree:
     status: captured
     sha: c820f0054acf08dd3c9acafab6623766390581cf
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  upstream_head: c7c42a02d4c870e4e0621ea486d4fda564881142
+  source_code_review: Selected current ROS node, launch and service-interface files reviewed; not exhaustive.
 analysis:
-  purpose: NVIDIA-accelerated, simultaneous localization and mapping (SLAM) using stereo visual inertial odometry
-    (SVIO).
-  why_used: Visual SLAM/odometry package based on NVIDIA-accelerated cuVSLAM
-  core_features: []
+  purpose: GPU-accelerated ROS 2 visual-inertial odometry and simultaneous localization and mapping for robotics.
+  why_used: Uses stereo-camera imagery and optional IMU input to estimate odometry, build maps and localize against previous maps.
+  core_features:
+    - Stereo visual odometry and optional IMU fusion
+    - SLAM mapping and loop closure
+    - ROS 2 component node and sensor subscriptions
+    - Save-map, load-map and localize-in-map services
+    - Pose retrieval, reset and pose-setting services
   technology_stack:
-    languages:
-    - C++
-    - CMake
-    frameworks_and_libraries: []
-    dependencies: []
-    build_and_package_tools:
-    - CMake configuration
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: isaac_ros_cuvslam/src/impl/cuvslam_ros_conversion.cpp,
-    isaac_ros_cuvslam/src/impl/landmarks_vis_helper.cpp, isaac_ros_cuvslam/src/impl/localizer_vis_helper.cpp, isaac_ros_cuvslam/src/impl/pose_cache.cpp'
-  setup_and_usage: []
-  limitations: []
+    languages: [C++, Python, XML]
+    frameworks_and_libraries: [ROS 2, cuVSLAM, tf2, Foxglove bridge, TensorRT integration]
+    dependencies: [CUDA, cv_bridge, sensor_msgs, nav_msgs, geometry_msgs]
+    build_and_package_tools: [ament_cmake_auto, ROS 2 package manifest]
+    runtimes: [ROS 2 component container]
+    databases_and_storage: [Filesystem map directories, image/IMU buffers]
+    infrastructure: [ROS 2 DDS graph, stereo cameras and optional IMU]
+    platforms: [NVIDIA GPU/Jetson environments; confirm per-release compatibility]
+  architecture: Composable VisualSlamNode subscribes to camera and related sensor streams, publishes SLAM/odometry information and provides ROS services for map lifecycle and pose operations.
+  setup_and_usage:
+    - Pin a matching Isaac ROS release, JetPack, CUDA and ROS 2 combination.
+    - Protect the ROS 2 domain and DDS endpoints with network segmentation and DDS-Security where supported.
+    - Restrict filesystem access to map directories and authorize nodes that can call map services.
+  limitations:
+    - Map save/load/localization services accept caller-supplied filesystem paths.
+    - Selected callbacks do not show an application-level path allowlist or caller authorization check.
+    - Actual exposure depends on ROS 2/DDS-Security configuration and network participants.
+    - No ROS build, hardware, camera/IMU tests, map-service tests or security scan was run.
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
+    - Underlying cuVSLAM map I/O implementation and deployment DDS security were not exhaustively examined.
+    - Hardware compatibility and README benchmark figures were not independently reproduced.
   confidence: medium
+manual_review:
+  scope: README, licence, package.xml, visual SLAM node, launch file and map service definitions.
+  execution: No ROS build, launch, camera/IMU hardware test, ROS graph security test, map-service test, accuracy benchmark or vulnerability scan.
+  findings:
+    - ROS 2 node exposes save_map, load_map and localize_in_map services.
+    - FilePath and LocalizeInMap requests include caller-supplied path strings.
+    - Selected callbacks pass/store these paths without a visible application-level allowlist.
+    - Restrict ROS graph access and constrain map directories; do not assume these service paths are safe for untrusted callers.
 evidence_sources:
-- type: README
-  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam/blob/main/README.md
-  path: README.md
-  blob_sha: a9cc0e703c6ace4d7324c0b97b1b834d71b6d392
-  retrieved: true
-- type: manifest
-  path: isaac_ros_cuvslam/CMakeLists.txt
-  blob_sha: 62ad64e74d14803bdab27e036c77e80e947f521d
-  retrieved: true
-- type: manifest
-  path: isaac_ros_visual_slam_interfaces/CMakeLists.txt
-  blob_sha: 2da5046522839565ec840975c528e9fe47310d5b
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    C++: 187439
-    CMake: 8779
-- type: Git tree
-  status: captured
-  sha: c820f0054acf08dd3c9acafab6623766390581cf
-  truncated: false
-- type: source_file
-  path: isaac_ros_cuvslam/src/impl/cuvslam_ros_conversion.cpp
-  blob_sha: 16658fa2f2468d4436460be9d2dfb33294c4ff2e
-  retrieved: true
-- type: source_file
-  path: isaac_ros_cuvslam/src/impl/landmarks_vis_helper.cpp
-  blob_sha: 40d5e44ee2aef34b671c9654ef6579804279da47
-  retrieved: true
-- type: source_file
-  path: isaac_ros_cuvslam/src/impl/localizer_vis_helper.cpp
-  blob_sha: e7b167930d8d51119ac3290646a47a7624b6b89f
-  retrieved: true
-- type: source_file
-  path: isaac_ros_cuvslam/src/impl/pose_cache.cpp
-  blob_sha: fcb0d089482e466bd8f5ec0a37cc1e8b26da4692
-  retrieved: true
+  - type: README
+    url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam/blob/main/README.md
+    path: README.md
+    blob_sha: a9cc0e703c6ace4d7324c0b97b1b834d71b6d392
+    retrieved: true
+  - type: license
+    url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam/blob/main/LICENSE
+    path: LICENSE
+    blob_sha: 7a4a3ea2424c09fbe48d455aed1eaa94d9124835
+    retrieved: true
+  - type: manifest
+    url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam/blob/main/isaac_ros_cuvslam/package.xml
+    path: isaac_ros_cuvslam/package.xml
+    blob_sha: 8a5eeb9fc7f352ac2249b1f982fc80236a064d73
+    retrieved: true
+  - type: source_file
+    url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam/blob/main/isaac_ros_cuvslam/src/visual_slam_node.cpp
+    path: isaac_ros_cuvslam/src/visual_slam_node.cpp
+    blob_sha: 752245d2cd9192a38cd49974a3ac7492e7ed8a87
+    retrieved: true
+  - type: source_file
+    url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam/blob/main/isaac_ros_cuvslam/launch/isaac_ros_visual_slam.launch.py
+    path: isaac_ros_cuvslam/launch/isaac_ros_visual_slam.launch.py
+    blob_sha: a2855ed2a1a7ac49a105358b92badb38f93b7ccd
+    retrieved: true
+  - type: service_interface
+    url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam/blob/main/isaac_ros_visual_slam_interfaces/srv/FilePath.srv
+    path: isaac_ros_visual_slam_interfaces/srv/FilePath.srv
+    blob_sha: 31e1135e8b7be39c954dda9bd88e3ed4048e5896
+    retrieved: true
+  - type: service_interface
+    url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam/blob/main/isaac_ros_visual_slam_interfaces/srv/LocalizeInMap.srv
+    path: isaac_ros_visual_slam_interfaces/srv/LocalizeInMap.srv
+    blob_sha: 08e83b02f0d6dfe52d77ba342d674080d6312b20
+    retrieved: true
