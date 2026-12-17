@@ -1,11 +1,11 @@
 # Technical audits — tencent
 
-Updated: 2026-12-17T09:06:17+00:00
+Updated: 2026-12-17T17:21:23.779Z
 
 ## Status counts
 
-- evidence_only: 181
-- manual_reviewed: 5
+- evidence_only: 180
+- manual_reviewed: 7
 
 ## Repository dossiers
 
@@ -28,7 +28,7 @@ Updated: 2026-12-17T09:06:17+00:00
 | blazerml-tvm-464327715 | manual_reviewed | [blazerml-tvm-464327715.md](blazerml-tvm-464327715.md) | [blazerml-tvm-464327715.yaml](blazerml-tvm-464327715.yaml) |
 | blockfusion-813473905 | evidence_only | [blockfusion-813473905.md](blockfusion-813473905.md) | [blockfusion-813473905.yaml](blockfusion-813473905.yaml) |
 | bqlog-837543581 | evidence_only | [bqlog-837543581.md](bqlog-837543581.md) | [bqlog-837543581.yaml](bqlog-837543581.yaml) |
-| browserskill-1276665883 | evidence_only | [browserskill-1276665883.md](browserskill-1276665883.md) | [browserskill-1276665883.yaml](browserskill-1276665883.yaml) |
+| browserskill-1276665883 | manual_reviewed | [browserskill-1276665883.md](browserskill-1276665883.md) | [browserskill-1276665883.yaml](browserskill-1276665883.yaml) |
 | buildingblock-1148720768 | evidence_only | [buildingblock-1148720768.md](buildingblock-1148720768.md) | [buildingblock-1148720768.yaml](buildingblock-1148720768.yaml) |
 | censeoqoe-428977916 | evidence_only | [censeoqoe-428977916.md](censeoqoe-428977916.md) | [censeoqoe-428977916.yaml](censeoqoe-428977916.yaml) |
 | cloud-volume-workload-traces-902671904 | evidence_only | [cloud-volume-workload-traces-902671904.md](cloud-volume-workload-traces-902671904.md) | [cloud-volume-workload-traces-902671904.yaml](cloud-volume-workload-traces-902671904.yaml) |
@@ -128,6 +128,7 @@ Updated: 2026-12-17T09:06:17+00:00
 | qtaf-68911733 | evidence_only | [qtaf-68911733.md](qtaf-68911733.md) | [qtaf-68911733.yaml](qtaf-68911733.yaml) |
 | r3-skill-1292990376 | evidence_only | [r3-skill-1292990376.md](r3-skill-1292990376.md) | [r3-skill-1292990376.yaml](r3-skill-1292990376.yaml) |
 | raif-1021345950 | evidence_only | [raif-1021345950.md](raif-1021345950.md) | [raif-1021345950.yaml](raif-1021345950.yaml) |
+| rapidjson-17391973 | manual_reviewed | [rapidjson-17391973.md](rapidjson-17391973.md) | [rapidjson-17391973.yaml](rapidjson-17391973.yaml) |
 | rapidview-107961570 | evidence_only | [rapidview-107961570.md](rapidview-107961570.md) | [rapidview-107961570.yaml](rapidview-107961570.yaml) |
 | real-sr-290983604 | evidence_only | [real-sr-290983604.md](real-sr-290983604.md) | [real-sr-290983604.yaml](real-sr-290983604.yaml) |
 | rlsta-1203431212 | evidence_only | [rlsta-1203431212.md](rlsta-1203431212.md) | [rlsta-1203431212.yaml](rlsta-1203431212.yaml) |

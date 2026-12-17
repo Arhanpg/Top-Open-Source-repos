@@ -1,11 +1,11 @@
 # Technical audits — baidu
 
-Updated: 2026-12-17T17:09:20.842Z
+Updated: 2026-12-17T17:21:23.779Z
 
 ## Status counts
 
-- evidence_only: 119
-- manual_reviewed: 12
+- evidence_only: 118
+- manual_reviewed: 13
 
 These are account-specific counts. They are not the global catalogue totals.
 
@@ -47,7 +47,7 @@ These are account-specific counts. They are not the global catalogue totals.
 | curve-107930664 | evidence_only | [curve-107930664.md](curve-107930664.md) | [curve-107930664.yaml](curve-107930664.yaml) |
 | ddparser-284605403 | evidence_only | [ddparser-284605403.md](ddparser-284605403.md) | [ddparser-284605403.yaml](ddparser-284605403.yaml) |
 | dialogue-149082884 | evidence_only | [dialogue-149082884.md](dialogue-149082884.md) | [dialogue-149082884.yaml](dialogue-149082884.yaml) |
-| dify-baidu-ai-guard-1032217323 | evidence_only | [dify-baidu-ai-guard-1032217323.md](dify-baidu-ai-guard-1032217323.md) | [dify-baidu-ai-guard-1032217323.yaml](dify-baidu-ai-guard-1032217323.yaml) |
+| dify-baidu-ai-guard-1032217323 | manual_reviewed | [dify-baidu-ai-guard-1032217323.md](dify-baidu-ai-guard-1032217323.md) | [dify-baidu-ai-guard-1032217323.yaml](dify-baidu-ai-guard-1032217323.yaml) |
 | dlock-86292669 | evidence_only | [dlock-86292669.md](dlock-86292669.md) | [dlock-86292669.yaml](dlock-86292669.yaml) |
 | dm-kit-php-162942258 | evidence_only | [dm-kit-php-162942258.md](dm-kit-php-162942258.md) | [dm-kit-php-162942258.yaml](dm-kit-php-162942258.yaml) |
 | dperf-440436833 | evidence_only | [dperf-440436833.md](dperf-440436833.md) | [dperf-440436833.yaml](dperf-440436833.yaml) |

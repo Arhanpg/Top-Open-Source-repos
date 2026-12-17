@@ -12,10 +12,10 @@ A source-grounded catalogue for discovering public repositories associated with 
 | Company profiles | 151 | [Browse companies A–Z](#2-browse-companies-a–z) |
 | Companies with technical-audit dossiers | 21 | [Company audit coverage](#3-company-audit-coverage) |
 | Account-level audit indexes | 77 | [Audit indexes by company/account](#4-account-level-technical-audit-indexes) |
-| Technical-audit Markdown dossiers | 5538 expected | Use account-level indexes |
-| Technical-audit YAML records | 5538 | Each has a Markdown companion |
+| Technical-audit Markdown dossiers | 5539 expected | Use account-level indexes |
+| Technical-audit YAML records | 5539 | Each has a Markdown companion |
 
-The current aggregate status is maintained in [Technical Audit Progress](docs/TECHNICAL-AUDIT-PROGRESS.md). The 5,538 count is generated dossier coverage, not complete manual review: the latest status records 5,402 evidence-only, 52 insufficient-evidence and 84 manual-reviewed dossiers. Counts describe committed records, not exhaustive source review, local execution, benchmarking or security testing.
+The current aggregate status is maintained in [Technical Audit Progress](docs/TECHNICAL-AUDIT-PROGRESS.md). The 5,538 count is generated dossier coverage, not complete manual review: the latest status records 5,400 evidence-only, 52 insufficient-evidence and 87 manual-reviewed dossiers. Counts describe committed records, not exhaustive source review, local execution, benchmarking or security testing.
 
 ## Quick navigation
 

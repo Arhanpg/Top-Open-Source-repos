@@ -1,0 +1,63 @@
+schema_version: '1.0'
+audit_status: manual_reviewed
+generated_at: '2026-12-17T17:21:23.779Z'
+manual_reviewed_at: '2026-12-17T17:21:23.779Z'
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/rapidjson
+  repository_id: 17391973
+  url: https://github.com/Tencent/rapidjson
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  pushed_at: '2026-11-03T22:50:59Z'
+  stars: 15166
+  latest_commit: 297637bc0a0f00dc504dbc1a47ebdaa577f8ae19
+  manifest_paths: [CMakeLists.txt, test/CMakeLists.txt, package.json]
+  source_files_inspected: [readme.md, CMakeLists.txt, test/CMakeLists.txt, license.txt]
+  source_code_review: README, build/test configuration and licence inspected; implementation source not exhaustive.
+analysis:
+  purpose: Header-only C++ JSON parser and generator with SAX and DOM APIs.
+  why_used: Parse, validate, transform and generate JSON in native C++ applications.
+  core_features: [SAX and DOM parsing/writing, UTF-8/16/32 support, JSON Pointer, JSON Schema, optional SIMD, relaxed JSON syntax]
+  technology_stack:
+    languages: [C++]
+    frameworks_and_libraries: [GoogleTest optional for testing]
+    dependencies: [GoogleTest source or installation for tests]
+    build_and_package_tools: [CMake]
+    runtimes: [C++11 default; optional C++17/C++20]
+    databases_and_storage: []
+    infrastructure: []
+    platforms: [Cross-platform C++ toolchains; target-specific verification required]
+  architecture: Header-only C++ library exposes SAX event processing and DOM document model.
+  setup_and_usage: [Include include/rapidjson and compile with selected C++ standard, CMake minimum 3.5, GTestSrc required for CMake unit/performance targets]
+  limitations:
+  - Native CPU compiler optimizations are enabled by default for GNU/Clang builds and can reduce binary portability.
+  - GitHub SPDX metadata is NOASSERTION; checked-in licence states MIT except third-party components.
+  - bin/jsonchecker is JSON-licensed with an additional use condition.
+  - Historical compiler matrix needs current verification.
+  - No build, tests, fuzzing, sanitizer or benchmark executed.
+  unknowns: [Current compiler matrix, fuzzing coverage and target-hardware performance]
+  confidence: medium
+manual_review:
+  scope: README, CMakeLists.txt, test/CMakeLists.txt and licence inspected.
+  execution: No compile, test execution, fuzzing, sanitizer run or security scan.
+  findings:
+  - RAPIDJSON_ENABLE_INSTRUMENTATION_OPT defaults ON and may use native CPU flags.
+  - Test targets require GTestSrc to be found.
+  - Main licence MIT with BSD and JSON-licensed third-party exceptions.
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/rapidjson/blob/master/readme.md
+  retrieved: true
+- type: manifest
+  url: https://github.com/Tencent/rapidjson/blob/master/CMakeLists.txt
+  retrieved: true
+- type: test_configuration
+  url: https://github.com/Tencent/rapidjson/blob/master/test/CMakeLists.txt
+  retrieved: true
+- type: license
+  url: https://github.com/Tencent/rapidjson/blob/master/license.txt
+  retrieved: true

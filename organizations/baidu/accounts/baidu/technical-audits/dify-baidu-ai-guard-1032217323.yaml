@@ -1,14 +1,15 @@
 schema_version: '1.0'
-audit_status: evidence_only
+audit_status: manual_reviewed
 generated_at: '2026-12-01T08:55:18+00:00'
+manual_reviewed_at: '2026-12-17T17:21:23.779Z'
 evidence_fingerprint: 00ed86a1fdf6a73a23844ba37c009b318c8560e8d0f3a77d21e0f94174dd48b4
+evidence_fingerprint_note: Original automated-capture fingerprint retained; manual interpretation is additional review metadata.
 repository_metadata:
   company: Baidu
   account: baidu
   full_name: baidu/dify-baidu-ai-guard
   repository_id: 1032217323
   url: https://github.com/baidu/dify-baidu-ai-guard
-  description: null
   default_branch: main
   license_spdx: Apache-2.0
   archived: false
@@ -17,69 +18,74 @@ repository_metadata:
   pushed_at: '2025-08-12T07:39:23Z'
   stars: 5
   readme_url: https://github.com/baidu/dify-baidu-ai-guard/blob/main/README.md
-  readme_path: README.md
   readme_sha: 0704e59ab7188b367e8c4a2be5aaa9331de9f344
-  manifest_paths:
-  - requirements.txt
-  source_files_inspected:
-  - main.py
-  - provider/baidu-ai-guard.py
-  - tools/input_analyze.py
+  manifest_paths: [manifest.yaml, requirements.txt, provider/baidu-ai-guard.yaml, tools/input_analyze.yaml]
+  source_files_inspected: [main.py, provider/baidu-ai-guard.py, tools/input_analyze.py, PRIVACY.md]
   repository_tree:
     status: captured
     sha: fc984e614cf00e74ba1240647bb7fda5bb2a4a8f
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: Provider and request implementation statically inspected; not exhaustive.
 analysis:
-  purpose: '**Author:** baidu **Version:** 0.0.1 **Type:** tool'
-  why_used: '**Author:** baidu **Version:** 0.0.1 **Type:** tool'
-  core_features: []
+  purpose: Dify plugin that sends text to Baidu Cloud large-model content-safety API and returns moderation action/output.
+  why_used: Integrate Baidu's text-safety service into Dify tools/workflows.
+  core_features: [Query text tool, BCE HMAC signing, Baidu Cloud moderation API, action/answer outputs, access-key credentials]
   technology_stack:
-    languages:
-    - Python
-    frameworks_and_libraries: []
-    dependencies:
-    - dify_plugin
-    build_and_package_tools:
-    - pip requirements file
-    runtimes: []
+    languages: [Python]
+    frameworks_and_libraries: [Dify Plugin SDK, requests]
+    dependencies: [dify_plugin>=0.1.0,<0.2.0]
+    build_and_package_tools: [Dify plugin manifest]
+    runtimes: [Python 3.12]
     databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, provider/baidu-ai-guard.py,
-    tools/input_analyze.py'
-  setup_and_usage: []
-  limitations: []
-  unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
+    infrastructure: [Baidu Cloud content-safety API]
+    platforms: [Dify plugin runtime]
+  architecture: Plugin entrypoint starts provider; tool signs a BCE request, posts query text to Baidu Cloud API and maps response fields to tool variables.
+  setup_and_usage: [Configure Baidu access_key and secret_key, then invoke the tool with query]
+  limitations:
+  - Requests timeout is 5000 seconds while plugin execution budget is 120 seconds.
+  - Credential validator checks presence only, not actual credential validity.
+  - Entire API response is printed to plugin logs.
+  - Nested response shape is not comprehensively validated.
+  - Privacy document is general Baidu Cloud policy, not plugin-specific retention terms.
+  - No Dify deployment, live request or security scan was run.
+  unknowns: [Current live API contract, moderation API retention terms]
   confidence: medium
+manual_review:
+  scope: README, manifest, requirements, provider/tool schemas and code, privacy policy.
+  execution: No install, Dify deployment, API call, integration test or vulnerability scan.
+  findings:
+  - Timeout budget mismatch.
+  - Presence-only credential check.
+  - Raw API response logging.
 evidence_sources:
 - type: README
   url: https://github.com/baidu/dify-baidu-ai-guard/blob/main/README.md
-  path: README.md
-  blob_sha: 0704e59ab7188b367e8c4a2be5aaa9331de9f344
   retrieved: true
 - type: manifest
-  path: requirements.txt
+  url: https://github.com/baidu/dify-baidu-ai-guard/blob/main/manifest.yaml
+  blob_sha: 032fd35ef8c4fc054d5c04eb5884990393b34295
+  retrieved: true
+- type: manifest
+  url: https://github.com/baidu/dify-baidu-ai-guard/blob/main/requirements.txt
   blob_sha: e5405bf863f18ed5c49a079c8d556ea4921acc29
   retrieved: true
-- type: GitHub Languages API
-  values:
-    Python: 9344
-- type: Git tree
-  status: captured
-  sha: fc984e614cf00e74ba1240647bb7fda5bb2a4a8f
-  truncated: false
 - type: source_file
-  path: main.py
+  url: https://github.com/baidu/dify-baidu-ai-guard/blob/main/main.py
   blob_sha: 7e1a983dbd2bd6fe0414695f8a5610ae34e1e03f
   retrieved: true
 - type: source_file
-  path: provider/baidu-ai-guard.py
+  url: https://github.com/baidu/dify-baidu-ai-guard/blob/main/provider/baidu-ai-guard.py
   blob_sha: b345bcb5cd2f70f3d0953987f000b8b06036c152
   retrieved: true
 - type: source_file
-  path: tools/input_analyze.py
+  url: https://github.com/baidu/dify-baidu-ai-guard/blob/main/tools/input_analyze.py
   blob_sha: 3b3d49f0741ad3040cb7a2c3ee677a90e9a9aa0d
+  retrieved: true
+- type: privacy
+  url: https://github.com/baidu/dify-baidu-ai-guard/blob/main/PRIVACY.md
+  blob_sha: 140d4b766ebe2a740d286bbc061ff72bacbfdc0d
+  retrieved: true
+- type: license
+  url: https://github.com/baidu/dify-baidu-ai-guard/blob/main/LICENSE
+  blob_sha: 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64
   retrieved: true

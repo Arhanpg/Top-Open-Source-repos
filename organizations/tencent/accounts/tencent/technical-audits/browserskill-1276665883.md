@@ -1,68 +1,62 @@
 # Tencent/BrowserSkill
 
-- Company: Tencent
-- Account: Tencent
+- Company/account: Tencent / [Tencent](https://github.com/Tencent)
 - Repository: https://github.com/Tencent/BrowserSkill
-- Default branch: main
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-12-15T09:28:27+00:00
+- Default branch: main; repository ID: 1276665883
+- Licence: MIT
+- Latest upstream revision inspected: 4258b9c49ec7f75063b3754e6d4e3339e478c861 (17 December 2026)
+- Audit status: manual_reviewed
+- Scope: README, Cargo/npm manifests, CLI/MCP source, local-auth handshake, privacy policy, pairing/remote docs, redaction implementation and test inventory.
+- Confidence: high for documented data flow/auth design; medium for end-to-end security.
 
-## Project purpose
+## Purpose and architecture
 
-Turn the browser you already use into a workspace for your AI agent.
+BrowserSkill connects an AI agent to a user's existing Chrome, Edge or Firefox profile through a native bsk CLI/daemon and browser extension. The Rust workspace supplies CLI/daemon and shared protocol; the TypeScript/JavaScript extension uses Chromium DevTools Protocol and Firefox WebDriver BiDi. Cargo declares Rust edition 2024 and minimum Rust 1.89.0. MCP is exposed over stdio and forwards tool calls to the daemon.
 
-## Why this project is used
+Local communication uses a loopback WebSocket daemon (default port 52800). Remote mode uses an explicitly selected endpoint over authenticated WSS. The extension does not independently call an AI provider.
 
-Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.
+## Capabilities
 
-## Core features
+- Task-owned tabs and explicitly borrowed tabs with configurable confirmation.
+- DOM/accessibility inspection, page text, click/type/form interaction and screenshots.
+- Browser profiles and named browser instances.
+- CLI skills, MCP, browser cooperation and human take-over.
+- Optional website debugging, semantic/action recording and tab-scoped task video.
+- Firefox Standard Extension Mode and separately user-confirmed Enhanced Mode.
 
-No separately supported feature list extracted.
+## Security and privacy
 
-## Technology stack
+**Browser authority.** The privacy policy scopes page access to task-created or explicitly borrowed tabs. Once a task owns a tab, the agent may read page content and perform actions using the user's existing browser login/session. Treat a paired remote server as privileged to operate the connected browser profile.
 
-- Languages: TypeScript, Rust, JavaScript, HTML, Python, PowerShell, CSS, Shell
-- Frameworks/libraries: Unknown / not established
-- Dependency names: @biomejs/biome, @browser-skill/i18n, @browser-skill/ui, @browser-skill/vom, @deepseek-ai/cordis, @deepseek-ai/dsh-llm, @deepseek-ai/dsh-scope, @deepseek-ai/dsh-skill, @deepseek-ai/schemastery, @dnd-kit/core, @dnd-kit/sortable, @remixicon/react, @tailwindcss/vite, @testing-library/dom, @testing-library/react, @testing-library/user-event, @types/chrome, @types/node, @types/react, @types/react-dom, @types/ws, @vitejs/plugin-react, @wxt-dev/module-react, ajv, anyhow, base64, bsk-protocol, bytes, clap, console, csv, dialoguer, dirs, dom-accessibility-api, esbuild, fake-indexeddb, flate2, fs2, futures-util, happy-dom, hmac, http-body-util, hyper, hyper-util, indexmap, json-schema-to-typescript, mediabunny, rand, re2js, react, react-dom, regex, reqwest, schemars, semver, serde, serde_json, sha2, sortablejs, stylelint, stylelint-config-standard, tailwindcss, tar, tempfile, thiserror, time, tokio, tokio-rustls, tokio-tungstenite, toml_edit, tracing, tracing-appender, tracing-subscriber, typescript, uuid, vitest, ws, wxt, zip
-- Build/package tools: Cargo manifest, npm-compatible manifest
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
+**Local pairing.** Pairing is optional for local connections. An unpaired localhost connection does not prove peer identity; the project's local-pairing guide explicitly documents a local peer-impersonation risk. Pairing adds mutual challenge/proof authentication, and a failed verification does not silently downgrade an existing pairing. This is a documented local trust trade-off, not proof of remote exploitability.
 
-## Architecture
+**Remote trust.** Remote mode requires explicit pairing and authenticated WSS, except loopback development. Built-in daemon code supports credential hashes, rotation, expiration and revocation. Third-party gateway operators must implement equivalent authorization and device-routing isolation.
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: apps/extension/src/browser-driver/firefox-cdp-shim/index.ts, apps/extension/src/tools/vom/semantic-graph/index.ts, crates/bsk-cli/src/cli/mcp/mod.rs, crates/bsk-cli/src/cli/mod.rs
+**Sensitive data.** The extension can access page DOM/text, screenshots, form state and (when requested) network headers/bodies, console output and tab video. Debugging redacts recognized credentials and common secret fields, but arbitrary page text, responses and console messages can still contain sensitive information. Video records pixels and does not automatically apply debugging redaction. Incognito does not prevent requested data collection or transmission under the selected endpoint's policy.
 
-## Setup and usage
+**MCP credentials.** The MCP guide says secure-value/keychain input is not implemented and warns against passing credentials in tool arguments where clients may log them.
 
-- Quick Start: For local automation, you need **an AI agent + the bsk CLI + the browser extension**. The CLI includes the background daemon. The skill teaches your agent how to use it.
-- Quick Start: | Component | Supported environments |
-- Quick Start: | CLI / daemon | macOS: Apple Silicon and Intel · Linux: x64 and ARM64 · Windows: x64 |
-- Quick Start: | Extension | Chrome and Microsoft Edge (Chromium 125+), and Firefox 153+ (Firefox guide). Other Chromium browsers may work; compatibility is not guaranteed. |
-- Quick Start: | Agent integration | A shell-capable or MCP-capable agent with the BrowserSkill skill (MCP setup). |
+Documented retention includes debugging records expiring after 30 days with bounded count/size and videos expiring after 24 hours with per-recording/aggregate caps. Exported copies and content already received by an agent/gateway are not removed by local expiry.
 
-## Limitations and caveats
+## Compatibility and maintenance
 
-No explicit limitations extracted; this does not mean none exist.
+README lists macOS, Linux and Windows CLI/daemon support and Chrome/Edge Chromium 125+ and Firefox 153+ extension support. The repository is active and had a commit on 17 December 2026. The tree includes unit, browser and integration tests for cooperation, auth, redaction, debugging, browser control and daemon operation; their presence does not establish passing results.
 
-## Evidence and provenance
+## Review boundary
 
-- README: https://github.com/Tencent/BrowserSkill/blob/main/README.md
-- README SHA: 5906b0d0d797753c0fe0cef830518d364418a3db
-- Manifests: Cargo.toml, package.json, apps/extension/package.json, crates/bsk-cli/Cargo.toml, crates/bsk-protocol/Cargo.toml, packages/dsh-plugin-browserskill/package.json
-- Sampled source files: apps/extension/src/browser-driver/firefox-cdp-shim/index.ts, apps/extension/src/tools/vom/semantic-graph/index.ts, crates/bsk-cli/src/cli/mcp/mod.rs, crates/bsk-cli/src/cli/mod.rs
-- Git tree state: captured
-- Evidence fingerprint: 091e4abc1b8a3b28d359803ef942f99b8a48d6c72008da5595f6ed40e26bdd9c
+README, manifests, privacy and pairing docs, selected auth/transport/redaction source and test inventory were inspected. No Rust build, extension build, unit/browser/integration tests, penetration test or remote-gateway isolation test was run.
 
-## Unverified / unknown
+## Evidence
 
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
+- [README](https://github.com/Tencent/BrowserSkill/blob/main/README.md)
+- [Cargo workspace](https://github.com/Tencent/BrowserSkill/blob/main/Cargo.toml)
+- [Privacy policy](https://github.com/Tencent/BrowserSkill/blob/main/apps/extension/PRIVACY.md)
+- [Local pairing](https://github.com/Tencent/BrowserSkill/blob/main/docs/local-pairing.md)
+- [Remote connection](https://github.com/Tencent/BrowserSkill/blob/main/docs/remote-extension-connection.md)
+- [MCP guide](https://github.com/Tencent/BrowserSkill/blob/main/docs/mcp.md)
+- [Local auth source](https://github.com/Tencent/BrowserSkill/blob/main/apps/extension/src/transport/local-auth.ts)
+- [Daemon auth handshake](https://github.com/Tencent/BrowserSkill/blob/main/crates/bsk-cli/src/daemon/local_auth/handshake.rs)
+- [Redaction implementation](https://github.com/Tencent/BrowserSkill/blob/main/apps/extension/src/debug/redact.ts)
+- [Licence](https://github.com/Tencent/BrowserSkill/blob/main/LICENSE)
 
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+Static documentation, selected-source and test-inventory review only; not a full security assessment.

@@ -1,218 +1,95 @@
 schema_version: '1.0'
-audit_status: evidence_only
+audit_status: manual_reviewed
 generated_at: '2026-12-15T09:28:27+00:00'
-evidence_fingerprint: 091e4abc1b8a3b28d359803ef942f99b8a48d6c72008da5595f6ed40e26bdd9c
+manual_reviewed_at: '2026-12-17T17:21:23.779Z'
+evidence_fingerprint: 091e4abc1b8a3b28d359803ef942f99b8a48d6c72008da5595f6ed40e26bdd9
+evidence_fingerprint_note: Original capture fingerprint retained; manual review covers upstream revision 4258b9c49ec7f75063b3754e6d4e3339e478c861.
 repository_metadata:
   company: Tencent
   account: Tencent
   full_name: Tencent/BrowserSkill
   repository_id: 1276665883
   url: https://github.com/Tencent/BrowserSkill
-  description: Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for
-    browser automation across any shell-capable AI agent.
   default_branch: main
   license_spdx: MIT
   archived: false
   fork: false
-  disabled: false
-  pushed_at: '2026-12-13T13:18:19Z'
-  stars: 11070
+  pushed_at: '2026-12-17T13:11:57Z'
+  stars: 11140
+  latest_commit: 4258b9c49ec7f75063b3754e6d4e3339e478c861
   readme_url: https://github.com/Tencent/BrowserSkill/blob/main/README.md
-  readme_path: README.md
   readme_sha: 5906b0d0d797753c0fe0cef830518d364418a3db
-  manifest_paths:
-  - Cargo.toml
-  - package.json
-  - apps/extension/package.json
-  - crates/bsk-cli/Cargo.toml
-  - crates/bsk-protocol/Cargo.toml
-  - packages/dsh-plugin-browserskill/package.json
+  manifest_paths: [Cargo.toml, package.json, apps/extension/package.json, crates/bsk-cli/Cargo.toml, crates/bsk-protocol/Cargo.toml]
   source_files_inspected:
-  - apps/extension/src/browser-driver/firefox-cdp-shim/index.ts
-  - apps/extension/src/tools/vom/semantic-graph/index.ts
   - crates/bsk-cli/src/cli/mcp/mod.rs
-  - crates/bsk-cli/src/cli/mod.rs
+  - crates/bsk-cli/src/daemon/local_auth/handshake.rs
+  - bsk-protocol/src/local_auth.rs
+  - apps/extension/src/transport/local-auth.ts
+  - apps/extension/src/transport/pairing-verifier.ts
+  - apps/extension/src/debug/redact.ts
+  - apps/extension/src/debug/network-store.ts
+  - docs/local-pairing.md
+  - docs/remote-extension-connection.md
+  - apps/extension/PRIVACY.md
   repository_tree:
     status: captured
     sha: 38a7df0d65485d0aa80b5e254943b409507cc980
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: Selected authentication, transport and redaction code reviewed; not exhaustive.
 analysis:
-  purpose: Turn the browser you already use into a workspace for your AI agent.
-  why_used: Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser
-    automation across any shell-capable AI agent.
-  core_features: []
+  purpose: Connect AI agents to user-signed-in browsers through a native CLI/daemon and extension.
+  why_used: Automate user-authorized web tasks while retaining visible browser context and human take-over.
+  core_features: [Task-owned tabs, explicit tab borrowing, DOM inspection, browser actions, screenshots, browser profiles, MCP, local/remote connections, optional debugging and task video]
   technology_stack:
-    languages:
-    - TypeScript
-    - Rust
-    - JavaScript
-    - HTML
-    - Python
-    - PowerShell
-    - CSS
-    - Shell
-    frameworks_and_libraries: []
-    dependencies:
-    - '@biomejs/biome'
-    - '@browser-skill/i18n'
-    - '@browser-skill/ui'
-    - '@browser-skill/vom'
-    - '@deepseek-ai/cordis'
-    - '@deepseek-ai/dsh-llm'
-    - '@deepseek-ai/dsh-scope'
-    - '@deepseek-ai/dsh-skill'
-    - '@deepseek-ai/schemastery'
-    - '@dnd-kit/core'
-    - '@dnd-kit/sortable'
-    - '@remixicon/react'
-    - '@tailwindcss/vite'
-    - '@testing-library/dom'
-    - '@testing-library/react'
-    - '@testing-library/user-event'
-    - '@types/chrome'
-    - '@types/node'
-    - '@types/react'
-    - '@types/react-dom'
-    - '@types/ws'
-    - '@vitejs/plugin-react'
-    - '@wxt-dev/module-react'
-    - ajv
-    - anyhow
-    - base64
-    - bsk-protocol
-    - bytes
-    - clap
-    - console
-    - csv
-    - dialoguer
-    - dirs
-    - dom-accessibility-api
-    - esbuild
-    - fake-indexeddb
-    - flate2
-    - fs2
-    - futures-util
-    - happy-dom
-    - hmac
-    - http-body-util
-    - hyper
-    - hyper-util
-    - indexmap
-    - json-schema-to-typescript
-    - mediabunny
-    - rand
-    - re2js
-    - react
-    - react-dom
-    - regex
-    - reqwest
-    - schemars
-    - semver
-    - serde
-    - serde_json
-    - sha2
-    - sortablejs
-    - stylelint
-    - stylelint-config-standard
-    - tailwindcss
-    - tar
-    - tempfile
-    - thiserror
-    - time
-    - tokio
-    - tokio-rustls
-    - tokio-tungstenite
-    - toml_edit
-    - tracing
-    - tracing-appender
-    - tracing-subscriber
-    - typescript
-    - uuid
-    - vitest
-    - ws
-    - wxt
-    - zip
-    build_and_package_tools:
-    - Cargo manifest
-    - npm-compatible manifest
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: apps/extension/src/browser-driver/firefox-cdp-shim/index.ts,
-    apps/extension/src/tools/vom/semantic-graph/index.ts, crates/bsk-cli/src/cli/mcp/mod.rs, crates/bsk-cli/src/cli/mod.rs'
-  setup_and_usage:
-  - 'Quick Start: For local automation, you need **an AI agent + the bsk CLI + the browser extension**. The CLI
-    includes the background daemon. The skill teaches your agent how to use it.'
-  - 'Quick Start: | Component | Supported environments |'
-  - 'Quick Start: | CLI / daemon | macOS: Apple Silicon and Intel · Linux: x64 and ARM64 · Windows: x64 |'
-  - 'Quick Start: | Extension | Chrome and Microsoft Edge (Chromium 125+), and Firefox 153+ (Firefox guide). Other
-    Chromium browsers may work; compatibility is not guaranteed. |'
-  - 'Quick Start: | Agent integration | A shell-capable or MCP-capable agent with the BrowserSkill skill (MCP setup).
-    |'
-  limitations: []
-  unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
+    languages: [Rust, TypeScript, JavaScript, Python, Shell, PowerShell]
+    frameworks_and_libraries: [Tokio, tokio-tungstenite, Serde, Clap, React, WXT]
+    dependencies: [Rust 1.89.0 minimum]
+    build_and_package_tools: [Cargo, npm-compatible manifests]
+    runtimes: [Rust 2024 edition daemon/CLI, browser extension runtime]
+    databases_and_storage: [Extension IndexedDB, OPFS, daemon private state]
+    infrastructure: [Loopback WebSocket daemon, authenticated remote WSS, MCP stdio]
+    platforms: [macOS, Linux, Windows, Chrome, Edge, Firefox]
+  architecture: Browser extension talks to Rust daemon over loopback WebSocket; CLI and MCP adapters route selected agent tool calls to browser; remote mode uses paired authenticated WSS.
+  setup_and_usage: [Install CLI/daemon and browser extension, pair for authenticated local identity, use explicit pairing and WSS for remote endpoint, configure MCP over stdio]
+  limitations:
+  - Unpaired local connections do not authenticate peer identity and retain documented local impersonation risk.
+  - Browser tasks access signed-in pages and potentially sensitive content.
+  - Redaction does not guarantee arbitrary content is scrubbed; video frames are not automatically masked.
+  - MCP secure-value/keychain input is not implemented; client logs may capture tool arguments.
+  - Third-party gateway security is operator responsibility.
+  - No build, tests, browser compatibility run or penetration test performed.
+  unknowns: [Security of all tool handlers and third-party gateways, behaviour across all browser/OS combinations]
   confidence: medium
+manual_review:
+  scope: README, manifests, privacy policy, pairing/MCP docs, auth/transport/redaction source and test inventory.
+  execution: No builds, test runs, penetration test or remote-gateway isolation test.
 evidence_sources:
 - type: README
   url: https://github.com/Tencent/BrowserSkill/blob/main/README.md
-  path: README.md
   blob_sha: 5906b0d0d797753c0fe0cef830518d364418a3db
   retrieved: true
 - type: manifest
-  path: Cargo.toml
+  url: https://github.com/Tencent/BrowserSkill/blob/main/Cargo.toml
   blob_sha: 09f3ce50cde5b865970b9fff915809d743c18ef1
   retrieved: true
-- type: manifest
-  path: package.json
-  blob_sha: e5cc8cd5d8f00e6f8c9790fad9f4d004901b6ad8
+- type: privacy
+  url: https://github.com/Tencent/BrowserSkill/blob/main/apps/extension/PRIVACY.md
   retrieved: true
-- type: manifest
-  path: apps/extension/package.json
-  blob_sha: 00c9a01a747502f64d40cdcb143dab7d8800ee0e
+- type: documentation
+  url: https://github.com/Tencent/BrowserSkill/blob/main/docs/local-pairing.md
   retrieved: true
-- type: manifest
-  path: crates/bsk-cli/Cargo.toml
-  blob_sha: 7526e7cdf399655799df6a9eb8b636e242daa546
-  retrieved: true
-- type: manifest
-  path: crates/bsk-protocol/Cargo.toml
-  blob_sha: 302859f41f5fd167b3e9147fbd5ba79a4c5ce115
-  retrieved: true
-- type: manifest
-  path: packages/dsh-plugin-browserskill/package.json
-  blob_sha: f4f51ddeb61ece8663192145aee2fa60245c2a95
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    TypeScript: 9398904
-    Rust: 5295560
-    JavaScript: 652846
-    HTML: 292691
-    Python: 258066
-    PowerShell: 46620
-    CSS: 12207
-    Shell: 6059
-- type: Git tree
-  status: captured
-  sha: 38a7df0d65485d0aa80b5e254943b409507cc980
-  truncated: false
-- type: source_file
-  path: apps/extension/src/browser-driver/firefox-cdp-shim/index.ts
-  blob_sha: 7945f3e042fcffc7dd6a7b91bcdf65f91655de5c
+- type: documentation
+  url: https://github.com/Tencent/BrowserSkill/blob/main/docs/remote-extension-connection.md
   retrieved: true
 - type: source_file
-  path: apps/extension/src/tools/vom/semantic-graph/index.ts
-  blob_sha: a6ce32927a31e52dae4fdb857a1dd66b38244769
+  url: https://github.com/Tencent/BrowserSkill/blob/main/apps/extension/src/transport/local-auth.ts
   retrieved: true
 - type: source_file
-  path: crates/bsk-cli/src/cli/mcp/mod.rs
-  blob_sha: be747e125e2c633495f04b447a1adc2b36254423
+  url: https://github.com/Tencent/BrowserSkill/blob/main/crates/bsk-cli/src/daemon/local_auth/handshake.rs
   retrieved: true
 - type: source_file
-  path: crates/bsk-cli/src/cli/mod.rs
-  blob_sha: eefeb96c2cfa41f91a6785f04206424564492b0e
+  url: https://github.com/Tencent/BrowserSkill/blob/main/apps/extension/src/debug/redact.ts
+  retrieved: true
+- type: license
+  url: https://github.com/Tencent/BrowserSkill/blob/main/LICENSE
   retrieved: true
