@@ -1,12 +1,12 @@
 # Technical Audit Index of Indexes
 
-A central directory of all account-level technical-audit registers.
+A central directory of all account-level technical-audit registers. Counts below are synchronized with the latest aggregate progress report; they indicate generated dossier coverage, not complete manual review.
 
 - Company profiles: **151**
 - Companies with at least one technical-audit dossier: **21**
 - Account-level audit indexes: **77**
-- Technical-audit Markdown dossiers: **3133**
-- Technical-audit YAML records: **3133**
+- Technical-audit Markdown dossiers expected: **5538**
+- Technical-audit YAML records: **5538**
 
 This is a directory of account-level registers, not a domain assignment. Use the [main README](../README.md) for domain-first discovery and the company A–Z index.
 
