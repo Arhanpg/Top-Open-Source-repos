@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:49:29+00:00'
+evidence_fingerprint: 2dbef3d74fdd3271a167b47ab3b9ed7512365d7a033115eeecfb5f70239a360d
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/sql-cli
+  repository_id: 206368153
+  url: https://github.com/amazon-archives/sql-cli
+  description: 🔍 Open Distro for Elasticsearch SQL CLI enables you to query your Elasticsearch instance from the
+    command-line.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-11-17T08:57:53Z'
+  stars: 13
+  readme_url: https://github.com/amazon-archives/sql-cli/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d28bad37dcf51b6804bdc45d1bb072a8d979060c
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - src/odfe_sql_cli/main.py
+  - src/odfe_sql_cli/__init__.py
+  - src/odfe_sql_cli/config.py
+  repository_tree:
+    status: captured
+    sha: 78c64719a8d4658dd9487beab6c42380e8a7b15d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- __NOTE:__ We have merged this repository into Open Distro for Elasticsearch SQL as of 7/9/20. Please
+    visit here for latest updates on SQL CLI. Thanks. ---'
+  why_used: 🔍 Open Distro for Elasticsearch SQL CLI enables you to query your Elasticsearch instance from the command-line.
+  core_features:
+  - name: Multi-line input
+    description: Multi-line input
+    evidence:
+    - README.md#Features
+  - name: Autocomplete for SQL syntax and index names
+    description: Autocomplete for SQL syntax and index names
+    evidence:
+    - README.md#Features
+  - name: Syntax highlighting
+    description: Syntax highlighting
+    evidence:
+    - README.md#Features
+  - name: 'Formatted output:'
+    description: 'Formatted output:'
+    evidence:
+    - README.md#Features
+  - name: Tabular format
+    description: Tabular format
+    evidence:
+    - README.md#Features
+  - name: Field names with color
+    description: Field names with color
+    evidence:
+    - README.md#Features
+  - name: Enabled horizontal display (by default) and vertical display when output is too wide for your terminal,
+      for better visualization
+    description: Enabled horizontal display (by default) and vertical display when output is too wide for your terminal,
+      for better visualization
+    evidence:
+    - README.md#Features
+  - name: Pagination for large output
+    description: Pagination for large output
+    evidence:
+    - README.md#Features
+  - name: Connect to Elasticsearch with/without security enabled on either **Elasticsearch OSS or Amazon Elasticsearch
+      Service domains**.
+    description: Connect to Elasticsearch with/without security enabled on either **Elasticsearch OSS or Amazon
+      Elasticsearch Service domains**.
+    evidence:
+    - README.md#Features
+  - name: Supports loading configuration files
+    description: Supports loading configuration files
+    evidence:
+    - README.md#Features
+  - name: Supports all SQL plugin queries
+    description: Supports all SQL plugin queries
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/odfe_sql_cli/main.py,
+    src/odfe_sql_cli/__init__.py, src/odfe_sql_cli/conf/__init__.py, src/odfe_sql_cli/config.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security issue notifications: If you discover a potential security issue in this project we ask that you notify
+    AWS/Amazon Security via our vulnerability reporting page. Please do **not** create a public GitHub issue for
+    security bugs you report.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/sql-cli/blob/master/README.md
+  path: README.md
+  blob_sha: d28bad37dcf51b6804bdc45d1bb072a8d979060c
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 08a5f90b7efc986cfd122d398f20e3000cd461bb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 56221
+- type: Git tree
+  status: captured
+  sha: 78c64719a8d4658dd9487beab6c42380e8a7b15d
+  truncated: false
+- type: source_file
+  path: src/odfe_sql_cli/main.py
+  blob_sha: 726e5c940630f6cb1f6f0326e49c37fb1a134031
+  retrieved: true
+- type: source_file
+  path: src/odfe_sql_cli/__init__.py
+  blob_sha: 3851f216ed0f71344cc80e3a258f9cff2d99350e
+  retrieved: true
+- type: source_file
+  path: src/odfe_sql_cli/conf/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/odfe_sql_cli/config.py
+  blob_sha: 571c9a65a7dd111236f43f8c85b975f26e553f9d
+  retrieved: true

@@ -1,0 +1,268 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:42:54+00:00'
+evidence_fingerprint: 84e9c9bb6af767b9683c6a6ccfd376ea6ef5054cd72dd50847cec70db5564e50
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/production-stack
+  repository_id: 938878457
+  url: https://github.com/siemens/production-stack
+  description: Scale from single vLLM instance to distributed vLLM deployment without changing any application code.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-07T16:01:15Z'
+  stars: 2
+  readme_url: https://github.com/siemens/production-stack/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 86cb5d00ef09fec3249652d2e5dc5e5680786db9
+  manifest_paths:
+  - pyproject.toml
+  - docker/Dockerfile
+  - docs/Makefile
+  - operator/Dockerfile
+  - operator/go.mod
+  - operator/Makefile
+  source_files_inspected:
+  - operator/cmd/main.go
+  - src/vllm_router/app.py
+  - src/gateway_inference_extension/delete.sh
+  - src/gateway_inference_extension/install.sh
+  repository_tree:
+    status: captured
+    sha: dc04475f956fc503206e4b850bf5eb6cf308e1c0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'We host **bi-weekly** community meetings at the following timeslot:'
+  why_used: Scale from single vLLM instance to distributed vLLM deployment without changing any application code.
+  core_features:
+  - name: '**Available vLLM Instances**: Displays the number of healthy instances.'
+    description: '**Available vLLM Instances**: Displays the number of healthy instances.'
+    evidence:
+    - README.md#Features
+  - name: '**Request Latency Distribution**: Visualizes end-to-end request latency.'
+    description: '**Request Latency Distribution**: Visualizes end-to-end request latency.'
+    evidence:
+    - README.md#Features
+  - name: '**Time-to-First-Token (TTFT) Distribution**: Monitors response times for token generation.'
+    description: '**Time-to-First-Token (TTFT) Distribution**: Monitors response times for token generation.'
+    evidence:
+    - README.md#Features
+  - name: '**Number of Running Requests**: Tracks the number of active requests per instance.'
+    description: '**Number of Running Requests**: Tracks the number of active requests per instance.'
+    evidence:
+    - README.md#Features
+  - name: '**Number of Pending Requests**: Tracks requests waiting to be processed.'
+    description: '**Number of Pending Requests**: Tracks requests waiting to be processed.'
+    evidence:
+    - README.md#Features
+  - name: '**GPU KV Usage Percent**: Monitors GPU KV cache usage.'
+    description: '**GPU KV Usage Percent**: Monitors GPU KV cache usage.'
+    evidence:
+    - README.md#Features
+  - name: '**GPU KV Cache Hit Rate**: Displays the hit rate for the GPU KV cache.'
+    description: '**GPU KV Cache Hit Rate**: Displays the hit rate for the GPU KV cache.'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Go
+    - HCL
+    - Smarty
+    - Go Template
+    - Makefile
+    - Dockerfile
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - aiofiles
+    - aiohttp
+    - black
+    - cel.dev/expr
+    - fastapi
+    - github.com/antlr4-go/antlr/v4
+    - github.com/asaskevich/govalidator
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/cenkalti/backoff/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch/v5
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-task/slim-sprig/v3
+    - github.com/gogo/protobuf
+    - github.com/google/btree
+    - github.com/google/cel-go
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/google/uuid
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/inconshreveable/mousetrap
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/mailru/easyjson
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/pkg/errors
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stoewer/go-strcase
+    - github.com/x448/float16
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/trace
+    - go.opentelemetry.io/proto/otlp
+    - go.uber.org/automaxprocs
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - golang.org/x/exp
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - gomodules.xyz/jsonpatch/v2
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v3
+    - h11
+    - httpcore
+    - k8s.io/api
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/apiserver
+    - k8s.io/client-go
+    - k8s.io/component-base
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - kubernetes
+    - numpy
+    - opentelemetry-api
+    - opentelemetry-exporter-otlp
+    - opentelemetry-sdk
+    - prometheus-client
+    - psutil
+    - python-multipart
+    - pyyaml
+    - sentry-sdk
+    - sigs.k8s.io/apiserver-network-proxy/konnectivity-client
+    - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/json
+    - sigs.k8s.io/randfill
+    - sigs.k8s.io/structured-merge-diff/v4
+    - sigs.k8s.io/yaml
+    - uhashring
+    - uvicorn
+    - xxhash
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: operator/cmd/main.go,
+    src/vllm_router/app.py, src/gateway_inference_extension/delete.sh, src/gateway_inference_extension/install.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/production-stack/blob/main/README.md
+  path: README.md
+  blob_sha: 86cb5d00ef09fec3249652d2e5dc5e5680786db9
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 2da459e3640089d47598d82630932d99bda38393
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 9fe7646b45a6102a2da4c509ea8fc202a287f8c2
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d0c3cbf1020d5c292abdedf27627c6abe25e2293
+  retrieved: true
+- type: manifest
+  path: operator/Dockerfile
+  blob_sha: 4ea148aed1a0b108b2451479525a49ce4c7f5ae0
+  retrieved: true
+- type: manifest
+  path: operator/go.mod
+  blob_sha: b158ae91fac05dbfa0b41ba32d4a471e19fc2a5f
+  retrieved: true
+- type: manifest
+  path: operator/Makefile
+  blob_sha: a34e95dd640d65f2d6d0d3c45a1b2d635ccdc21d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 693027
+    Shell: 230959
+    Go: 202976
+    HCL: 152796
+    Smarty: 26768
+    Go Template: 18137
+    Makefile: 12118
+    Dockerfile: 2187
+    Jinja: 317
+- type: Git tree
+  status: captured
+  sha: dc04475f956fc503206e4b850bf5eb6cf308e1c0
+  truncated: false
+- type: source_file
+  path: operator/cmd/main.go
+  blob_sha: 2196c40577893ac3bc3fdaab7478fd61903bb992
+  retrieved: true
+- type: source_file
+  path: src/vllm_router/app.py
+  blob_sha: f9446c828aeb55ed139f0b26470823b94b2a8a9f
+  retrieved: true
+- type: source_file
+  path: src/gateway_inference_extension/delete.sh
+  blob_sha: f03022e464817d76c9f89b4699e924fc8486a8a4
+  retrieved: true
+- type: source_file
+  path: src/gateway_inference_extension/install.sh
+  blob_sha: b0c79422946d8108c226864f08dc3ccc7a83eb24
+  retrieved: true

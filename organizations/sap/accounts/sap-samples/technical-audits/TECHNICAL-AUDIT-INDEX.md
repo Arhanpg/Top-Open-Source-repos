@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-17T01:57:30+00:00
+Updated: 2026-12-17T09:06:21+00:00
 
 ## Status counts
 
-- evidence_only: 169
+- evidence_only: 178
 
 ## Repository dossiers
 
@@ -178,4 +178,13 @@ Updated: 2026-12-17T01:57:30+00:00
 | hana-hdbext-promisfied-example-256634841 | evidence_only | [hana-hdbext-promisfied-example-256634841.md](hana-hdbext-promisfied-example-256634841.md) | [hana-hdbext-promisfied-example-256634841.yaml](hana-hdbext-promisfied-example-256634841.yaml) |
 | hana-ml-samples-192615699 | evidence_only | [hana-ml-samples-192615699.md](hana-ml-samples-192615699.md) | [hana-ml-samples-192615699.yaml](hana-ml-samples-192615699.yaml) |
 | hana-opensap-cloud-2020-274211749 | evidence_only | [hana-opensap-cloud-2020-274211749.md](hana-opensap-cloud-2020-274211749.md) | [hana-opensap-cloud-2020-274211749.yaml](hana-opensap-cloud-2020-274211749.yaml) |
+| hana-shine-xsa-51754608 | evidence_only | [hana-shine-xsa-51754608.md](hana-shine-xsa-51754608.md) | [hana-shine-xsa-51754608.yaml](hana-shine-xsa-51754608.yaml) |
+| hda-cross-pm-samples-721628825 | evidence_only | [hda-cross-pm-samples-721628825.md](hda-cross-pm-samples-721628825.md) | [hda-cross-pm-samples-721628825.yaml](hda-cross-pm-samples-721628825.yaml) |
+| health-data-services-mission-632038847 | evidence_only | [health-data-services-mission-632038847.md](health-data-services-mission-632038847.md) | [health-data-services-mission-632038847.yaml](health-data-services-mission-632038847.yaml) |
+| html5-applications-migration-skills-for-sap-btp-1353017197 | evidence_only | [html5-applications-migration-skills-for-sap-btp-1353017197.md](html5-applications-migration-skills-for-sap-btp-1353017197.md) | [html5-applications-migration-skills-for-sap-btp-1353017197.yaml](html5-applications-migration-skills-for-sap-btp-1353017197.yaml) |
+| hxe-hibernate-google-app-engine-125043828 | evidence_only | [hxe-hibernate-google-app-engine-125043828.md](hxe-hibernate-google-app-engine-125043828.md) | [hxe-hibernate-google-app-engine-125043828.yaml](hxe-hibernate-google-app-engine-125043828.yaml) |
+| ibp-data-intelligence-forecasting-prophet-539020252 | evidence_only | [ibp-data-intelligence-forecasting-prophet-539020252.md](ibp-data-intelligence-forecasting-prophet-539020252.md) | [ibp-data-intelligence-forecasting-prophet-539020252.yaml](ibp-data-intelligence-forecasting-prophet-539020252.yaml) |
+| ibp-sop-benchmarks-milp-cellphoneco-590812639 | evidence_only | [ibp-sop-benchmarks-milp-cellphoneco-590812639.md](ibp-sop-benchmarks-milp-cellphoneco-590812639.md) | [ibp-sop-benchmarks-milp-cellphoneco-590812639.yaml](ibp-sop-benchmarks-milp-cellphoneco-590812639.yaml) |
+| incidents-app-1036637076 | evidence_only | [incidents-app-1036637076.md](incidents-app-1036637076.md) | [incidents-app-1036637076.yaml](incidents-app-1036637076.yaml) |
+| integrated-business-planning-excel-add-in-templates-160870531 | evidence_only | [integrated-business-planning-excel-add-in-templates-160870531.md](integrated-business-planning-excel-add-in-templates-160870531.md) | [integrated-business-planning-excel-add-in-templates-160870531.yaml](integrated-business-planning-excel-add-in-templates-160870531.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

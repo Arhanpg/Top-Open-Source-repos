@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T13:07:40+00:00
+- Generated: 2026-12-17T08:44:54+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C++, C#, C, CMake, Shell, PowerShell, Assembly, Python, Batchfile, Pawn, PHP, Dockerfile
+- Languages: C++, C#, C, CMake, Shell, PowerShell, Assembly, Python, Batchfile, PHP, Pawn, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration, Docker build configuration
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, .devcontainer/Dockerfile, src/CMakeLists.txt, src/dbgshim/CMakeLists.txt, src/dbi/CMakeLists.txt, src/shared/CMakeLists.txt
 - Sampled source files: documentation/tutorial/src/triggerdump/CounterPayload.cs, documentation/tutorial/src/triggerdump/Program.cs, documentation/tutorial/src/uniquestacks/UniqueStack.cs, eng/release/DiagnosticsReleaseTool/Core/FileMapping.cs
 - Git tree state: captured
-- Evidence fingerprint: 61ee66f97a6acffff8f8e9c837316dd905a523385f915f9b68736226ea949bec
+- Evidence fingerprint: 93fe3a5998cf987966f8bcbc3e3d37636883224ab6fb88fd0bd113aa26621277
 
 ## Unverified / unknown
 

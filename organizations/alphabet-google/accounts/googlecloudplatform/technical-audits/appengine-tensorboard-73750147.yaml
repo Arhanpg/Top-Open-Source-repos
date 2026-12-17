@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:43:17+00:00'
+evidence_fingerprint: 28a2dc15403d2a0e9c1b4b124143615e7d38f53ed12740a4793200e2b414c1db
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-tensorboard
+  repository_id: 73750147
+  url: https://github.com/GoogleCloudPlatform/appengine-tensorboard
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-09-24T09:48:06Z'
+  stars: 3
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-tensorboard/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d1f2080a5da97ef43b180418ce0b7cbb9bed5786
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - run_tensorboard.sh
+  repository_tree:
+    status: captured
+    sha: d511c1e9a8d7070faed7fbc06c0f4c8d26885ce1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Google App Engine can provide an easy way to get a persistent Tensorboard server *with authentication*
+    for a small cost.
+  why_used: Google App Engine can provide an easy way to get a persistent Tensorboard server *with authentication*
+    for a small cost.
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: run_tensorboard.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-tensorboard/blob/master/README.md
+  path: README.md
+  blob_sha: d1f2080a5da97ef43b180418ce0b7cbb9bed5786
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: be56c5de33149bee6edee7a2a5bb728284da9ba1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 1647
+    Shell: 974
+- type: Git tree
+  status: captured
+  sha: d511c1e9a8d7070faed7fbc06c0f4c8d26885ce1
+  truncated: false
+- type: source_file
+  path: run_tensorboard.sh
+  blob_sha: a4541d3a462be22ec242684334eef670e600784e
+  retrieved: true

@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:54:57+00:00'
+evidence_fingerprint: d146f8b390e4101968ebadf201dc93c026cadff9f69cc4ffd36cd509990460af
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/VersaViT
+  repository_id: 1183125094
+  url: https://github.com/Tencent/VersaViT
+  description: '[ECCV 2026] VersaViT: Enhancing MLLM Vision Backbones via Task-Guided Optimization'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-28T14:46:53Z'
+  stars: 10
+  readme_url: https://github.com/Tencent/VersaViT/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 56110ecd19140e2718392bbae2966d9ac440bb64
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - evaluation/monodepth/depth/core/__init__.py
+  - evaluation/monodepth/depth/core/evaluation/__init__.py
+  - evaluation/monodepth/depth/core/evaluation/eval_hooks.py
+  - evaluation/monodepth/depth/core/evaluation/metrics.py
+  repository_tree:
+    status: captured
+    sha: d3b2fe40d3107a520a9695b692135b756932185e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: conda create -n versavit python=3.11.0 conda activate versavit
+  why_used: '[ECCV 2026] VersaViT: Enhancing MLLM Vision Backbones via Task-Guided Optimization'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - braceexpand
+    - datasets
+    - deepspeed
+    - fsspec
+    - ftfy
+    - huggingface_hub
+    - matplotlib
+    - omegaconf
+    - opencv-python
+    - pandas
+    - peft
+    - pycocotools
+    - python-box
+    - qwen-vl-utils
+    - regex
+    - safetensors
+    - scikit-image
+    - scipy
+    - sentencepiece
+    - tabulate
+    - tensorboardX
+    - timm
+    - torch
+    - torchaudio
+    - torchdata
+    - torchvision
+    - tqdm
+    - transformers
+    - wandb
+    - webdataset
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evaluation/monodepth/depth/core/__init__.py,
+    evaluation/monodepth/depth/core/evaluation/__init__.py, evaluation/monodepth/depth/core/evaluation/eval_hooks.py,
+    evaluation/monodepth/depth/core/evaluation/metrics.py'
+  setup_and_usage:
+  - 'Installation: conda create -n versavit python=3.11.0'
+  - 'Installation: conda activate versavit'
+  - 'Installation: pip install --upgrade pip # enable PEP 660 support'
+  - 'Installation: pip install -r requirements.txt'
+  - 'Installation: pip install flash-attn==2.7.4.post1 --no-build-isolation'
+  - 'Quick Start: from PIL import Image'
+  - 'Quick Start: from transformers import AutoImageProcessor'
+  - 'Quick Start: from models.versavit import VersaViTPretrainedModel'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/VersaViT/blob/main/README.md
+  path: README.md
+  blob_sha: 56110ecd19140e2718392bbae2966d9ac440bb64
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: b0ac6567147360b4c374239f1f137ca5206b560d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 645066
+    Shell: 12772
+- type: Git tree
+  status: captured
+  sha: d3b2fe40d3107a520a9695b692135b756932185e
+  truncated: false
+- type: source_file
+  path: evaluation/monodepth/depth/core/__init__.py
+  blob_sha: 65511356e86ad207454410c2d0bbab46d5f66cc7
+  retrieved: true
+- type: source_file
+  path: evaluation/monodepth/depth/core/evaluation/__init__.py
+  blob_sha: 55ddaeae076ff7e0336cb2041217c07a0e0d236d
+  retrieved: true
+- type: source_file
+  path: evaluation/monodepth/depth/core/evaluation/eval_hooks.py
+  blob_sha: de7f1778a522dbfbe29b32ab56e6c7fa3ec1e7a2
+  retrieved: true
+- type: source_file
+  path: evaluation/monodepth/depth/core/evaluation/metrics.py
+  blob_sha: 4254f882cafff975896c77b7313a9c183e0f408f
+  retrieved: true

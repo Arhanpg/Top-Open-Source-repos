@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:53:17+00:00'
+evidence_fingerprint: cff7084ffa2dd3ce4577f239955238aa271769a9bac69cf01f155136198256a5
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-s3-tagging-spark-util
+  repository_id: 314337586
+  url: https://github.com/awslabs/amazon-s3-tagging-spark-util
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-16T19:11:52Z'
+  stars: 12
+  readme_url: https://github.com/awslabs/amazon-s3-tagging-spark-util/blob/main/README.md
+  readme_path: README.md
+  readme_sha: de5f4de6b968385da9b909efcdb74f37e4f2777b
+  manifest_paths: []
+  source_files_inspected:
+  - spark_24/src/main/scala/com/amazonaws/s3/utils/S3TaggingExtractor.scala
+  - spark_24/src/main/scala/com/amazonaws/s3/utils/S3TaggingHelper.scala
+  - spark_24/src/main/scala/org/apache/spark/sql/avro/S3AvroFileFormat.scala
+  - spark_24/src/main/scala/org/apache/spark/sql/avro/S3AvroOutputWriter.scala
+  repository_tree:
+    status: captured
+    sha: ec75df340b63093a83835cef0f59240dc47afeeb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a library built on top of Apache Spark for tagging Amazon S3 objects. This library helps you
+    to tag objects at table level or partition level. This library supports the following file format options
+  why_used: This is a library built on top of Apache Spark for tagging Amazon S3 objects. This library helps you
+    to tag objects at table level or partition level. This library supports the following file format options
+  core_features: []
+  technology_stack:
+    languages:
+    - Scala
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: spark_24/src/main/scala/com/amazonaws/s3/utils/S3TaggingExtractor.scala,
+    spark_24/src/main/scala/com/amazonaws/s3/utils/S3TaggingHelper.scala, spark_24/src/main/scala/org/apache/spark/sql/avro/S3AvroFileFormat.scala,
+    spark_24/src/main/scala/org/apache/spark/sql/avro/S3AvroOutputWriter.scala'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-s3-tagging-spark-util/blob/main/README.md
+  path: README.md
+  blob_sha: de5f4de6b968385da9b909efcdb74f37e4f2777b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Scala: 96495
+- type: Git tree
+  status: captured
+  sha: ec75df340b63093a83835cef0f59240dc47afeeb
+  truncated: false
+- type: source_file
+  path: spark_24/src/main/scala/com/amazonaws/s3/utils/S3TaggingExtractor.scala
+  blob_sha: a17cb68d2485772b5a9ae52dd3f89d4b33b3d88a
+  retrieved: true
+- type: source_file
+  path: spark_24/src/main/scala/com/amazonaws/s3/utils/S3TaggingHelper.scala
+  blob_sha: 5af593cd2cadb5d745caa3465a2b9ab1d19d72f8
+  retrieved: true
+- type: source_file
+  path: spark_24/src/main/scala/org/apache/spark/sql/avro/S3AvroFileFormat.scala
+  blob_sha: a9638081622999058b005ad455e35fd73e58ac0a
+  retrieved: true
+- type: source_file
+  path: spark_24/src/main/scala/org/apache/spark/sql/avro/S3AvroOutputWriter.scala
+  blob_sha: cb0ca84b8ef1da510309e4627a39815655c4cd03
+  retrieved: true

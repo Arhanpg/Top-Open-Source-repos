@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-11T11:21:29+00:00
+- Generated: 2026-12-17T09:02:35+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: dotnet-desktop-guide/samples/snippets/cpp/VS_Snippets_Winforms/MaskedTextBoxData/cpp/makefile, dotnet-desktop-guide/samples/snippets/cpp/VS_Snippets_Winforms/System.ComponentModel.DesignerSerializationVisibilityAttribute/cpp/makefile, dotnet-desktop-guide/samples/snippets/cpp/VS_Snippets_Winforms/System.Drawing.ConceptualHowTos/cpp/makefile, dotnet-desktop-guide/samples/snippets/cpp/VS_Snippets_Winforms/System.Windows.Forms.DataGridView.ButtonDemos/CPP/makefile, dotnet-desktop-guide/samples/snippets/cpp/VS_Snippets_Winforms/System.Windows.Forms.DetermineModifierKey/cpp/makefile, dotnet-desktop-guide/samples/snippets/cpp/VS_Snippets_Winforms/System.Windows.Forms.KeyboardInputForm/cpp/makefile
 - Sampled source files: dotnet-desktop-guide/samples/snippets/cpp/VS_Snippets_Winforms/MaskedTextBoxData/cpp/form1.cpp, dotnet-desktop-guide/samples/snippets/cpp/VS_Snippets_Winforms/System.ComponentModel.BackgroundWorker/CPP/fibonacciform.cpp, dotnet-desktop-guide/samples/snippets/cpp/VS_Snippets_Winforms/System.ComponentModel.DesignerSerializationVisibilityAttribute/cpp/form1.cpp, dotnet-desktop-guide/samples/snippets/cpp/VS_Snippets_Winforms/System.Drawing.ConceptualHowTos/cpp/form1.cpp
 - Git tree state: captured
-- Evidence fingerprint: b362dff3668b9e64a76d4ecd782e5ef05f85d16fef57c144590835660897813c
+- Evidence fingerprint: 5c834da41e7aa256121ebb7afbd6914541465ad78ae0ab52bbb7311e5323b688
 
 ## Unverified / unknown
 

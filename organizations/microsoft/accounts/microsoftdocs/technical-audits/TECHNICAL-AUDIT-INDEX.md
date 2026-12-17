@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-17T01:57:33+00:00
+Updated: 2026-12-17T09:06:19+00:00
 
 ## Status counts
 
-- evidence_only: 185
+- evidence_only: 194
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -69,13 +69,22 @@ Updated: 2026-12-17T01:57:33+00:00
 | cntk-89207175 | evidence_only | [cntk-89207175.md](cntk-89207175.md) | [cntk-89207175.yaml](cntk-89207175.yaml) |
 | codecoverage-yaml-samples-201022357 | evidence_only | [codecoverage-yaml-samples-201022357.md](codecoverage-yaml-samples-201022357.md) | [codecoverage-yaml-samples-201022357.yaml](codecoverage-yaml-samples-201022357.yaml) |
 | cognitive-toolkit-docs-86003194 | evidence_only | [cognitive-toolkit-docs-86003194.md](cognitive-toolkit-docs-86003194.md) | [cognitive-toolkit-docs-86003194.yaml](cognitive-toolkit-docs-86003194.yaml) |
+| common-data-model-and-service-162247025 | evidence_only | [common-data-model-and-service-162247025.md](common-data-model-and-service-162247025.md) | [common-data-model-and-service-162247025.yaml](common-data-model-and-service-162247025.yaml) |
+| community-content-644569686 | evidence_only | [community-content-644569686.md](community-content-644569686.md) | [community-content-644569686.yaml](community-content-644569686.yaml) |
 | communitytoolkit-447368318 | evidence_only | [communitytoolkit-447368318.md](communitytoolkit-447368318.md) | [communitytoolkit-447368318.yaml](communitytoolkit-447368318.yaml) |
+| composer-docs-290000101 | evidence_only | [composer-docs-290000101.md](composer-docs-290000101.md) | [composer-docs-290000101.yaml](composer-docs-290000101.yaml) |
+| connected-spaces-348411364 | evidence_only | [connected-spaces-348411364.md](connected-spaces-348411364.md) | [connected-spaces-348411364.yaml](connected-spaces-348411364.yaml) |
+| connected-store-347160230 | evidence_only | [connected-store-347160230.md](connected-store-347160230.md) | [connected-store-347160230.yaml](connected-store-347160230.yaml) |
 | console-docs-65402701 | evidence_only | [console-docs-65402701.md](console-docs-65402701.md) | [console-docs-65402701.yaml](console-docs-65402701.yaml) |
+| content-templates-132193884 | evidence_only | [content-templates-132193884.md](content-templates-132193884.md) | [content-templates-132193884.yaml](content-templates-132193884.yaml) |
+| contentnav-sandbox-286555221 | evidence_only | [contentnav-sandbox-286555221.md](contentnav-sandbox-286555221.md) | [contentnav-sandbox-286555221.yaml](contentnav-sandbox-286555221.yaml) |
 | contribute-114027797 | evidence_only | [contribute-114027797.md](contribute-114027797.md) | [contribute-114027797.yaml](contribute-114027797.yaml) |
+| copilot-connectors-1040955328 | evidence_only | [copilot-connectors-1040955328.md](copilot-connectors-1040955328.md) | [copilot-connectors-1040955328.yaml](copilot-connectors-1040955328.yaml) |
 | cortanaskillskit-148383641 | evidence_only | [cortanaskillskit-148383641.md](cortanaskillskit-148383641.md) | [cortanaskillskit-148383641.yaml](cortanaskillskit-148383641.yaml) |
 | csidev-public-110157210 | evidence_only | [csidev-public-110157210.md](csidev-public-110157210.md) | [csidev-public-110157210.yaml](csidev-public-110157210.yaml) |
 | csidev-public-ppe-158671211 | evidence_only | [csidev-public-ppe-158671211.md](csidev-public-ppe-158671211.md) | [csidev-public-ppe-158671211.yaml](csidev-public-ppe-158671211.yaml) |
 | csidev-public-prod-159756056 | evidence_only | [csidev-public-prod-159756056.md](csidev-public-prod-159756056.md) | [csidev-public-prod-159756056.yaml](csidev-public-prod-159756056.yaml) |
+| customer-insights-353440146 | evidence_only | [customer-insights-353440146.md](customer-insights-353440146.md) | [customer-insights-353440146.yaml](customer-insights-353440146.yaml) |
 | d365fnoarchivewithdataverselongtermretention-757764315 | evidence_only | [d365fnoarchivewithdataverselongtermretention-757764315.md](d365fnoarchivewithdataverselongtermretention-757764315.md) | [d365fnoarchivewithdataverselongtermretention-757764315.yaml](d365fnoarchivewithdataverselongtermretention-757764315.yaml) |
 | devopslearn-222500933 | evidence_only | [devopslearn-222500933.md](devopslearn-222500933.md) | [devopslearn-222500933.yaml](devopslearn-222500933.yaml) |
 | devrelaxevalidationsppev3-269164821 | evidence_only | [devrelaxevalidationsppev3-269164821.md](devrelaxevalidationsppev3-269164821.md) | [devrelaxevalidationsppev3-269164821.yaml](devrelaxevalidationsppev3-269164821.yaml) |

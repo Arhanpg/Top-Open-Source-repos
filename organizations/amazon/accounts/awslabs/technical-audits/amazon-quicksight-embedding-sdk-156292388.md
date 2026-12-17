@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T09:01:30+00:00
+- Generated: 2026-12-17T08:41:13+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/common/embedding-context/index.ts, src/common/event-manager/index.ts, src/common/events/index.ts, src/common/events/messages/change/index.ts
 - Git tree state: captured
-- Evidence fingerprint: b3d9eeeae0e04e5218778742dd1deab6957781ea66a29cd27d9158e75f23ab8f
+- Evidence fingerprint: 1773ac29739729cce015d7adfba8464b8fbc593ce9113f237c1ce7338bce0410
 
 ## Unverified / unknown
 

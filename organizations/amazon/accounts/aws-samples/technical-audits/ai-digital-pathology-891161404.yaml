@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:53:01+00:00'
+evidence_fingerprint: 1102dee6862d22f17be02856877aef48d0c9e0445fd0a28aa204f5802ec9ef2a
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/ai-digital-pathology
+  repository_id: 891161404
+  url: https://github.com/aws-samples/ai-digital-pathology
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-24T14:38:54Z'
+  stars: 10
+  readme_url: https://github.com/aws-samples/ai-digital-pathology/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2d86e352ec55d09985d560d1e6fe24c5473d1383
+  manifest_paths:
+  - deploy/Dockerfile
+  - preprocessing/Dockerfile
+  - train/requirements.txt
+  source_files_inspected:
+  - data/download_lizard.sh
+  - data/download_mhist.sh
+  - data/download_tcga.sh
+  - deploy/build_and_push.sh
+  repository_tree:
+    status: captured
+    sha: 4325a022981e1b757e0172afc8c637e089bd46ac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*Update Februrary 23rd, 2025: H-Optimus-1 was announced, and the following code can be re-used*'
+  why_used: '*Update Februrary 23rd, 2025: H-Optimus-1 was announced, and the following code can be re-used*'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - evaluate
+    - h5py
+    - openpyxl
+    - tensorboard
+    - timm
+    - torchmetrics
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data/download_lizard.sh,
+    data/download_mhist.sh, data/download_tcga.sh, deploy/build_and_push.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/ai-digital-pathology/blob/main/README.md
+  path: README.md
+  blob_sha: 2d86e352ec55d09985d560d1e6fe24c5473d1383
+  retrieved: true
+- type: manifest
+  path: deploy/Dockerfile
+  blob_sha: 378b9a413972ab8eeb7ea3fa059f149f43052e40
+  retrieved: true
+- type: manifest
+  path: preprocessing/Dockerfile
+  blob_sha: 10adc9c127498dc4412173f8496b75453603c0f4
+  retrieved: true
+- type: manifest
+  path: train/requirements.txt
+  blob_sha: 83e606adfc46cabbe7733d58ff88fdd6805b531a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 57447
+    Jupyter Notebook: 15543
+    Shell: 4784
+    Dockerfile: 2445
+- type: Git tree
+  status: captured
+  sha: 4325a022981e1b757e0172afc8c637e089bd46ac
+  truncated: false
+- type: source_file
+  path: data/download_lizard.sh
+  blob_sha: 5d5d30c68d7618d3fe6b3669fa75c372a9655c68
+  retrieved: true
+- type: source_file
+  path: data/download_mhist.sh
+  blob_sha: bfac973fbd030cdf65cb663edaad7c3d6489306e
+  retrieved: true
+- type: source_file
+  path: data/download_tcga.sh
+  blob_sha: c5a18d1e6ff3ba93f474f02a0010f9771ed3c0d9
+  retrieved: true
+- type: source_file
+  path: deploy/build_and_push.sh
+  blob_sha: 2aba6b466abeb8556a7ae1f36080c90c05a907b3
+  retrieved: true

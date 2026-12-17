@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-17T01:57:32+00:00
+Updated: 2026-12-17T09:06:13+00:00
 
 ## Status counts
 
-- evidence_only: 225
+- evidence_only: 234
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -235,5 +235,14 @@ Updated: 2026-12-17T01:57:32+00:00
 | aws-rust-developer-guide-v1-424716343 | evidence_only | [aws-rust-developer-guide-v1-424716343.md](aws-rust-developer-guide-v1-424716343.md) | [aws-rust-developer-guide-v1-424716343.yaml](aws-rust-developer-guide-v1-424716343.yaml) |
 | aws-sam-developer-guide-153688317 | evidence_only | [aws-sam-developer-guide-153688317.md](aws-sam-developer-guide-153688317.md) | [aws-sam-developer-guide-153688317.yaml](aws-sam-developer-guide-153688317.yaml) |
 | aws-sct-user-guide-114694414 | evidence_only | [aws-sct-user-guide-114694414.md](aws-sct-user-guide-114694414.md) | [aws-sct-user-guide-114694414.yaml](aws-sct-user-guide-114694414.yaml) |
+| aws-sdk-for-javascript-v3-217635456 | evidence_only | [aws-sdk-for-javascript-v3-217635456.md](aws-sdk-for-javascript-v3-217635456.md) | [aws-sdk-for-javascript-v3-217635456.yaml](aws-sdk-for-javascript-v3-217635456.yaml) |
+| aws-secrets-manager-docs-111006996 | evidence_only | [aws-secrets-manager-docs-111006996.md](aws-secrets-manager-docs-111006996.md) | [aws-secrets-manager-docs-111006996.yaml](aws-secrets-manager-docs-111006996.yaml) |
+| aws-security-hub-partner-guide-291789764 | evidence_only | [aws-security-hub-partner-guide-291789764.md](aws-security-hub-partner-guide-291789764.md) | [aws-security-hub-partner-guide-291789764.yaml](aws-security-hub-partner-guide-291789764.yaml) |
+| aws-security-hub-user-guide-200129483 | evidence_only | [aws-security-hub-user-guide-200129483.md](aws-security-hub-user-guide-200129483.md) | [aws-security-hub-user-guide-200129483.yaml](aws-security-hub-user-guide-200129483.yaml) |
+| aws-server-migration-service-user-guide-124454865 | evidence_only | [aws-server-migration-service-user-guide-124454865.md](aws-server-migration-service-user-guide-124454865.md) | [aws-server-migration-service-user-guide-124454865.yaml](aws-server-migration-service-user-guide-124454865.yaml) |
+| aws-serverlessrepo-developer-guide-114798314 | evidence_only | [aws-serverlessrepo-developer-guide-114798314.md](aws-serverlessrepo-developer-guide-114798314.md) | [aws-serverlessrepo-developer-guide-114798314.yaml](aws-serverlessrepo-developer-guide-114798314.yaml) |
+| aws-service-catalog-admin-guide-166134601 | evidence_only | [aws-service-catalog-admin-guide-166134601.md](aws-service-catalog-admin-guide-166134601.md) | [aws-service-catalog-admin-guide-166134601.yaml](aws-service-catalog-admin-guide-166134601.yaml) |
+| aws-single-sign-on-user-guide-111005850 | evidence_only | [aws-single-sign-on-user-guide-111005850.md](aws-single-sign-on-user-guide-111005850.md) | [aws-single-sign-on-user-guide-111005850.yaml](aws-single-sign-on-user-guide-111005850.yaml) |
+| aws-site-to-site-vpn-user-guide-164041072 | evidence_only | [aws-site-to-site-vpn-user-guide-164041072.md](aws-site-to-site-vpn-user-guide-164041072.md) | [aws-site-to-site-vpn-user-guide-164041072.yaml](aws-site-to-site-vpn-user-guide-164041072.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

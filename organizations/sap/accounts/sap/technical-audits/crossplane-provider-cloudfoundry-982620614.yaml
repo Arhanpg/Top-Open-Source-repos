@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-11T11:28:16+00:00'
-evidence_fingerprint: 90d3ac54bc9f3454614fea8c156fbae83ef4aa97ec58350a469fb0b2f61c09bd
+generated_at: '2026-12-17T09:05:46+00:00'
+evidence_fingerprint: 4d16993934af496c7d0b5d21e9c267da44495f0c988d96fa34c777b8d31b28e8
 repository_metadata:
   company: SAP
   account: SAP
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-03T16:26:51Z'
+  pushed_at: '2026-12-12T17:49:34Z'
   stars: 6
   readme_url: https://github.com/SAP/crossplane-provider-cloudfoundry/blob/main/README.md
   readme_path: README.md
-  readme_sha: 99bf8a18b47f1a60ad3efde0475f4063fbc2aada
+  readme_sha: dfeaf73de9982d5cd24ffbab77ffa32b95bf891e
   manifest_paths:
   - go.mod
   - Makefile
@@ -28,10 +28,10 @@ repository_metadata:
   - cmd/exporter/main.go
   - cmd/provider/main.go
   - cmd/exporter/cf/app/app.go
-  - cmd/exporter/cf/app/convert.go
+  - cmd/exporter/cf/app/app_test.go
   repository_tree:
     status: captured
-    sha: e6395c9adfaa60d1b88876ffa39f76add6f9e4c8
+    sha: 28258531fbcf1e551f3fa162b2747d86315c2b5d
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -49,11 +49,13 @@ analysis:
     - Go Template
     frameworks_and_libraries: []
     dependencies:
+    - cel.dev/expr
     - github.com/Microsoft/go-winio
     - github.com/SAP/xp-clifford
     - github.com/alecthomas/chroma/v2
     - github.com/alecthomas/kingpin/v2
     - github.com/alecthomas/units
+    - github.com/antlr4-go/antlr/v4
     - github.com/atotto/clipboard
     - github.com/aymanbagabas/go-osc52/v2
     - github.com/aymerick/douceur
@@ -119,6 +121,7 @@ analysis:
     - github.com/go-openapi/swag/yamlutils
     - github.com/go-viper/mapstructure/v2
     - github.com/gobuffalo/flect
+    - github.com/google/cel-go
     - github.com/google/gnostic-models
     - github.com/google/go-cmp
     - github.com/google/go-containerregistry
@@ -146,9 +149,6 @@ analysis:
     - github.com/muesli/cancelreader
     - github.com/muesli/reflow
     - github.com/muesli/termenv
-    - github.com/munnerz/goautoneg
-    - github.com/nsf/jsondiff
-    - github.com/opencontainers/go-digest
     build_and_package_tools:
     - Docker build configuration
     - Go module manifest
@@ -157,7 +157,7 @@ analysis:
     infrastructure: []
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/exporter/main.go,
-    cmd/provider/main.go, cmd/exporter/cf/app/app.go, cmd/exporter/cf/app/convert.go'
+    cmd/provider/main.go, cmd/exporter/cf/app/app.go, cmd/exporter/cf/app/app_test.go'
   setup_and_usage:
   - '📦 Installation: > ⚠️ **Crossplane v2 is not yet supported but coming soon.** Please use **Crossplane v1** for
     now.'
@@ -179,11 +179,11 @@ evidence_sources:
 - type: README
   url: https://github.com/SAP/crossplane-provider-cloudfoundry/blob/main/README.md
   path: README.md
-  blob_sha: 99bf8a18b47f1a60ad3efde0475f4063fbc2aada
+  blob_sha: dfeaf73de9982d5cd24ffbab77ffa32b95bf891e
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 0376a0f1037dbed33d1258c6d6d534ed97db3eb3
+  blob_sha: 9fad0b106779447df14b4971daa6f4431dda22bb
   retrieved: true
 - type: manifest
   path: Makefile
@@ -207,11 +207,11 @@ evidence_sources:
     Go Template: 162
 - type: Git tree
   status: captured
-  sha: e6395c9adfaa60d1b88876ffa39f76add6f9e4c8
+  sha: 28258531fbcf1e551f3fa162b2747d86315c2b5d
   truncated: false
 - type: source_file
   path: cmd/exporter/main.go
-  blob_sha: 562d6918a0138e7292a98f5bb6f1c6bf1513a4ce
+  blob_sha: aec6c10853d804e0671ea1fac56800495154a9d0
   retrieved: true
 - type: source_file
   path: cmd/provider/main.go
@@ -219,9 +219,9 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: cmd/exporter/cf/app/app.go
-  blob_sha: ef8de50e658107bd103b27ab7c7a993fe3531d02
+  blob_sha: f38bfa2101285712eaa79cabceddcfda113f0679
   retrieved: true
 - type: source_file
-  path: cmd/exporter/cf/app/convert.go
-  blob_sha: ad387cb498960b03e40de545f10dbdf48dddc342
+  path: cmd/exporter/cf/app/app_test.go
+  blob_sha: b902ca41a0dc7fd2473bb3f4c6b45a25b3d6c377
   retrieved: true

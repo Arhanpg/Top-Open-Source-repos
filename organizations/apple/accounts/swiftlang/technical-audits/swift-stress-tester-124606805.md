@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T13:10:42+00:00
+- Generated: 2026-12-17T08:59:30+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: SourceKitStressTester/Sources/InstructionCount/src/InstructionCount.c, build-script-helper.py, SourceKitStressTester/Package.swift, SourceKitStressTester/Sources/Common/CollectionExtensions.swift
 - Git tree state: captured
-- Evidence fingerprint: 418b2f2dd1a14207c633befb4939917849398a3fa4e6fb318ae70cab4ba64747
+- Evidence fingerprint: 67cc858e79483139ab3660976d4b1ec8e0862a8b93a22ccd1c02332863f8b76b
 
 ## Unverified / unknown
 

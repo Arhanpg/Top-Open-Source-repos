@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:45:57+00:00'
+evidence_fingerprint: 90d7de78f210b2155a4c7c30f5372f01f9e032e8659dd8d96a2535799a36bf43
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/puppet-pam_pkcs11
+  repository_id: 406367867
+  url: https://github.com/siemens/puppet-pam_pkcs11
+  description: A Puppet module to manage pam_pkcs11
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-20T17:13:16Z'
+  stars: 1
+  readme_url: https://github.com/siemens/puppet-pam_pkcs11/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 83fc1c94e9366314d43aa248864986664e684293
+  manifest_paths:
+  - Gemfile
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - spec/acceptance/init_spec.rb
+  - spec/spec_helper.rb
+  - spec/spec_helper_acceptance.rb
+  - spec/unit/classes/config_spec.rb
+  repository_tree:
+    status: captured
+    sha: c500a96fec68ef3955a11158b699c96e65f02593
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This project is a Puppet module to manage *pam_pkcs11*, a PAM module developed as part of the [OpenSC
+    project] for advanced authentication with smart cards and other PKCS #11 cryptographic modules.'
+  why_used: A Puppet module to manage pam_pkcs11
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - Puppet
+    - HTML
+    - Dockerfile
+    - Pascal
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: spec/acceptance/init_spec.rb,
+    spec/spec_helper.rb, spec/spec_helper_acceptance.rb, spec/unit/classes/config_spec.rb'
+  setup_and_usage:
+  - 'Usage: The base pam_pkcs11 class is the *primary point of entry* for this module.'
+  - 'Usage: This class should be declared with its parameters defined as appropriate to the'
+  - 'Usage: deployment environment.'
+  - 'Usage: The sub-class pam_pkcs11::pkcs11_eventmgr provides a supplementary interface'
+  - 'Usage: to configure the pkcs11_eventmgr(1) session lock daemon. It will be enabled'
+  - 'Usage: via the pam_pkcs11::manage_pkcs11_eventmgr parameter.'
+  limitations:
+  - 'Limitations: Please see the disclaimer of liability in the LICENSE file.'
+  - 'Operating system compatibility: Although no guarantees can be made, this module is designed to work on the'
+  - 'Operating system compatibility: following operating systems:'
+  - 'Operating system compatibility: * Red Hat Enterprise Linux 6 and 7'
+  - 'Operating system compatibility: * Scientific Linux 6 and 7'
+  - 'Operating system compatibility: * Oracle Linux 6 and 7'
+  - 'Operating system compatibility: * Ubuntu 18.04, 20.04, and 22.04'
+  - 'Operating system compatibility: * SUSE Linux Enterprise Server 12 and 15'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/puppet-pam_pkcs11/blob/main/README.md
+  path: README.md
+  blob_sha: 83fc1c94e9366314d43aa248864986664e684293
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 6c2cd717a2ac4017d9ee8afcd8c09ded1f3c588b
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 12ed4ff109624ca4b2696bdfa6638dcf8967fcbe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 57493
+    Puppet: 28023
+    HTML: 3531
+    Dockerfile: 234
+    Pascal: 89
+- type: Git tree
+  status: captured
+  sha: c500a96fec68ef3955a11158b699c96e65f02593
+  truncated: false
+- type: source_file
+  path: spec/acceptance/init_spec.rb
+  blob_sha: 05c7ea8bcf208d345d7043ca7a64a3ca8e651283
+  retrieved: true
+- type: source_file
+  path: spec/spec_helper.rb
+  blob_sha: 9b1fa6f264d1019af8007726d2df751a5716ffce
+  retrieved: true
+- type: source_file
+  path: spec/spec_helper_acceptance.rb
+  blob_sha: 73a02388a0c14dff7f2d78432aed22684aeb7257
+  retrieved: true
+- type: source_file
+  path: spec/unit/classes/config_spec.rb
+  blob_sha: b07837774fa17236c88400160f07392a787b3460
+  retrieved: true

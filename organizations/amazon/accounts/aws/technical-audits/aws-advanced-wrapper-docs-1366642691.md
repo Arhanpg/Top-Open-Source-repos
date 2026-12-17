@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T12:56:18+00:00
+- Generated: 2026-12-17T08:40:33+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws/aws-advanced-wrapper-docs/blob/main/README.md
-- README SHA: 1c9226bd09745518161698a743ef54d950e2e7bf
+- README SHA: 85fb419d6265a752e29523b4c94e70c7c91d8946
 - Manifests: requirements.txt, site/package.json
 - Sampled source files: site/src/components/ConfigBuilder/index.js, site/src/components/WrapperSwitcher/index.js, site/src/pages/index.js, site/src/clientModules/hashScroll.js
 - Git tree state: captured
-- Evidence fingerprint: 0c10069bfd507e9e536fe9c50d4d3d0795fc66bbb47855864ca940339b53ee45
+- Evidence fingerprint: 6acdc9a6b60f37988d3dd74379c32cb23ccabcdabaa15523d408127e6364548d
 
 ## Unverified / unknown
 

@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:58:10+00:00'
+evidence_fingerprint: 324aab482d1198ed4600a06e40d61d20223a8ee96b380ead8711a312ac04622b
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/application-integration-samples
+  repository_id: 555495978
+  url: https://github.com/GoogleCloudPlatform/application-integration-samples
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-29T15:58:43Z'
+  stars: 29
+  readme_url: https://github.com/GoogleCloudPlatform/application-integration-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 519ca7b60716f3df01aaf850b7fabdd7c6f17ca7
+  manifest_paths:
+  - tools/pipeline-linter/Dockerfile
+  source_files_inspected:
+  - src/adk-incident-management/create-connector.sh
+  - src/adk-incident-management/create-integration.sh
+  - src/adk-incident-management/env.sh
+  - src/adk-order-processing/deploy-integration.sh
+  repository_tree:
+    status: captured
+    sha: 8ebbc24423dea269a89eb4e9c23c382202f0ef3a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains samples for Application Integration.
+  why_used: This repository contains samples for Application Integration.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/adk-incident-management/create-connector.sh,
+    src/adk-incident-management/create-integration.sh, src/adk-incident-management/env.sh, src/adk-order-processing/deploy-integration.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/application-integration-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 519ca7b60716f3df01aaf850b7fabdd7c6f17ca7
+  retrieved: true
+- type: manifest
+  path: tools/pipeline-linter/Dockerfile
+  blob_sha: c1262ba1f2fdafa3db1885e8a57868d76e45ab96
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 13599
+    Dockerfile: 873
+- type: Git tree
+  status: captured
+  sha: 8ebbc24423dea269a89eb4e9c23c382202f0ef3a
+  truncated: false
+- type: source_file
+  path: src/adk-incident-management/create-connector.sh
+  blob_sha: a071d29c7777accc79aa6687d0dcc9f4a960d1ec
+  retrieved: true
+- type: source_file
+  path: src/adk-incident-management/create-integration.sh
+  blob_sha: 8bb92f7ded7fc444ec36f220e3ac85701e254f09
+  retrieved: true
+- type: source_file
+  path: src/adk-incident-management/env.sh
+  blob_sha: 4a3db60d7beec197b4775a905a5e07b67d4022a2
+  retrieved: true
+- type: source_file
+  path: src/adk-order-processing/deploy-integration.sh
+  blob_sha: 7f15ff3c01b482f734d04bd853132fd412fd2c9b
+  retrieved: true

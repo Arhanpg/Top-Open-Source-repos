@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-17T01:57:24+00:00
+Updated: 2026-12-17T09:06:17+00:00
 
 ## Status counts
 
-- evidence_only: 172
+- evidence_only: 181
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -188,3 +188,12 @@ Updated: 2026-12-17T01:57:24+00:00
 | unified-audio-schema-1200229994 | evidence_only | [unified-audio-schema-1200229994.md](unified-audio-schema-1200229994.md) | [unified-audio-schema-1200229994.yaml](unified-audio-schema-1200229994.yaml) |
 | universal-audio-tokenizer-1250975162 | evidence_only | [universal-audio-tokenizer-1250975162.md](universal-audio-tokenizer-1250975162.md) | [universal-audio-tokenizer-1250975162.yaml](universal-audio-tokenizer-1250975162.yaml) |
 | unlua-202060771 | evidence_only | [unlua-202060771.md](unlua-202060771.md) | [unlua-202060771.yaml](unlua-202060771.yaml) |
+| vasdolly-79435860 | evidence_only | [vasdolly-79435860.md](vasdolly-79435860.md) | [vasdolly-79435860.yaml](vasdolly-79435860.yaml) |
+| vassonic-98978879 | evidence_only | [vassonic-98978879.md](vassonic-98978879.md) | [vassonic-98978879.yaml](vassonic-98978879.yaml) |
+| vcb-bench-1122193859 | evidence_only | [vcb-bench-1122193859.md](vcb-bench-1122193859.md) | [vcb-bench-1122193859.yaml](vcb-bench-1122193859.yaml) |
+| versavit-1183125094 | evidence_only | [versavit-1183125094.md](versavit-1183125094.md) | [versavit-1183125094.yaml](versavit-1183125094.yaml) |
+| videoharness-rsi-1356020565 | evidence_only | [videoharness-rsi-1356020565.md](videoharness-rsi-1356020565.md) | [videoharness-rsi-1356020565.yaml](videoharness-rsi-1356020565.yaml) |
+| vita-848268736 | evidence_only | [vita-848268736.md](vita-848268736.md) | [vita-848268736.yaml](vita-848268736.yaml) |
+| vulngym-1224330181 | evidence_only | [vulngym-1224330181.md](vulngym-1224330181.md) | [vulngym-1224330181.yaml](vulngym-1224330181.yaml) |
+| wechat-tfcc-372318163 | evidence_only | [wechat-tfcc-372318163.md](wechat-tfcc-372318163.md) | [wechat-tfcc-372318163.yaml](wechat-tfcc-372318163.yaml) |
+| wechatreading-1243208700 | evidence_only | [wechatreading-1243208700.md](wechatreading-1243208700.md) | [wechatreading-1243208700.yaml](wechatreading-1243208700.yaml) |

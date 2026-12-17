@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T15:55:41+00:00
+- Generated: 2026-12-17T08:46:53+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, test/e2e/requirements.txt, test/e2e/resources/lambda_function/Dockerfile, test/e2e/resources/lambda_function/Makefile
 - Sampled source files: cmd/controller/main.go, pkg/resource/listener/delta.go, pkg/resource/listener/descriptor.go, pkg/resource/listener/hooks.go
 - Git tree state: captured
-- Evidence fingerprint: 20c6e86d30144488861cddc730f2e2e8e5a5b516a989400aaa216e246f586192
+- Evidence fingerprint: d3d2c0e995b56a5cece0c7b0efddc3f495b3bb5d749156816e8a1ccde5739228
 
 ## Unverified / unknown
 

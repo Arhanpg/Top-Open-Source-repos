@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:57:54+00:00'
+evidence_fingerprint: 2170300e0f3a99f102d4bf24b5d763bf70406db56fcc2302addf54319772519d
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/VideoHarness-RSI
+  repository_id: 1356020565
+  url: https://github.com/Tencent/VideoHarness-RSI
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-28T03:01:29Z'
+  stars: 17
+  readme_url: https://github.com/Tencent/VideoHarness-RSI/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5f8837f06c06243e1c0ca3daf80a2d6b44047b6d
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - scripts/download_lvbench.py
+  - scripts/download_mlvu.py
+  - scripts/download_mvbench.py
+  - scripts/download_video_mme.py
+  repository_tree:
+    status: captured
+    sha: edaba3d88da683b56f5c30eff82067ece75833cb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Search the executable context-construction program around a *frozen* long-video VLM.**'
+  why_used: '**Search the executable context-construction program around a *frozen* long-video VLM.**'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - litellm
+    - numpy
+    - opencv-python-headless
+    - pillow
+    - pyyaml
+    - tenacity
+    - tqdm
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/download_lvbench.py,
+    scripts/download_mlvu.py, scripts/download_mvbench.py, scripts/download_video_mme.py'
+  setup_and_usage:
+  - 'Quick start (no GPU): git clone https://github.com/X-G-Y/vl-harness-rsi.git'
+  - 'Quick start (no GPU): python -m venv .venv && source .venv/bin/activate'
+  - 'Quick start (no GPU): pip install -e . # or: uv sync'
+  - 'Quick start (no GPU): bash scripts/run_smoke.sh # offline pipeline on mock_niah with StubVLM'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/VideoHarness-RSI/blob/main/README.md
+  path: README.md
+  blob_sha: 5f8837f06c06243e1c0ca3daf80a2d6b44047b6d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 9f331233685da2626215cc70982cf52fe0fcc3fb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 565197
+    Shell: 1881
+- type: Git tree
+  status: captured
+  sha: edaba3d88da683b56f5c30eff82067ece75833cb
+  truncated: false
+- type: source_file
+  path: scripts/download_lvbench.py
+  blob_sha: c956af450158e0c529c1a1b5d4dba3c5ccc9ac5e
+  retrieved: true
+- type: source_file
+  path: scripts/download_mlvu.py
+  blob_sha: 94a5b52565a8a7ab3f4394e2034123e237a84b2b
+  retrieved: true
+- type: source_file
+  path: scripts/download_mvbench.py
+  blob_sha: 868d416032b2c2453f7b0afa3c2d70e6eea1de3b
+  retrieved: true
+- type: source_file
+  path: scripts/download_video_mme.py
+  blob_sha: c7a14f31cfb1a33731aad1c0f1b14229ffe2dc02
+  retrieved: true

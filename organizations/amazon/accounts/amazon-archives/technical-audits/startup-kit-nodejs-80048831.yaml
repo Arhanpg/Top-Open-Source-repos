@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T09:01:06+00:00'
+evidence_fingerprint: 85fa193d9f2c990caa36958e0759553c114004c57cddc23413f3e982c57e59e6
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/startup-kit-nodejs
+  repository_id: 80048831
+  url: https://github.com/amazon-archives/startup-kit-nodejs
+  description: A Node.js sample workload for use with the AWS Startup Kit.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-06-30T16:20:39Z'
+  stars: 55
+  readme_url: https://github.com/amazon-archives/startup-kit-nodejs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 203a1267c6b2e553e51397b493ff38ca0640f042
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - app.js
+  - routes/api.js
+  - util/auth.js
+  - util/aws.js
+  repository_tree:
+    status: captured
+    sha: 375ad91607c9c350b4d27a81d47ae87825353859
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'A sample AWS Elastic Beanstalk project built using Node.js as the platform. It provides a RESTful API
+    created with Express, for a simple use case: a TODO app. Use this sample to test out your VPC, app, and database
+    setup on AWS. In other words, you can use the sample app to make sure the different parts of your infrastructure
+    are communicating with each other. Afterwards, simply replace this sample app with your own app.'
+  why_used: A Node.js sample workload for use with the AWS Startup Kit.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TSQL
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk
+    - bcrypt
+    - body-parser
+    - crypto
+    - express
+    - express-jwt
+    - jsonwebtoken
+    - knex
+    - mysql
+    - nconf
+    - passport
+    - passport-local
+    - pg
+    - response-time
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.js, routes/api.js,
+    util/auth.js, util/aws.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/startup-kit-nodejs/blob/master/README.md
+  path: README.md
+  blob_sha: 203a1267c6b2e553e51397b493ff38ca0640f042
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 8ab871e58e3bb5f6f7b6ded187bfcfda423f2655
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 15685
+    TSQL: 1604
+- type: Git tree
+  status: captured
+  sha: 375ad91607c9c350b4d27a81d47ae87825353859
+  truncated: false
+- type: source_file
+  path: app.js
+  blob_sha: 11b4cf304829f0ecfbb6de16cc5e8abc8646be0b
+  retrieved: true
+- type: source_file
+  path: routes/api.js
+  blob_sha: eca9b46685722cf1fc3fb2914f59ec0409704b5e
+  retrieved: true
+- type: source_file
+  path: util/auth.js
+  blob_sha: dbfc026f8ba02b828c1a773ec63540d404b9d837
+  retrieved: true
+- type: source_file
+  path: util/aws.js
+  blob_sha: b6f5e2c4760938afe93fa9b28653714ae6e50961
+  retrieved: true

@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T09:03:10+00:00'
+evidence_fingerprint: 2244b7aa418ff68f71e406ef4c7404551419f72eb751ab9335a461ced6b1e1e3
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/incidents-app
+  repository_id: 1036637076
+  url: https://github.com/SAP-samples/incidents-app
+  description: Forked from cap-js/incidents-app to provide examples to the SAP BTP Discovery Center.
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-07T10:41:18Z'
+  stars: 5
+  readme_url: https://github.com/SAP-samples/incidents-app/blob/main/readme.md
+  readme_path: readme.md
+  readme_sha: dbac29eb1594d1dd9e9cd90a11879f1495caa4b6
+  manifest_paths:
+  - package.json
+  - .devcontainer/Dockerfile
+  - app/incidents/package.json
+  source_files_inspected:
+  - app/incidents/webapp/Component.js
+  - srv/services.js
+  repository_tree:
+    status: captured
+    sha: 34636a2eb667b37c3118ee8855ce51c0c9d07273
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to your new project.
+  why_used: Forked from cap-js/incidents-app to provide examples to the SAP BTP Discovery Center.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CAP CDS
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/cds-test'
+    - '@cap-js/cds-types'
+    - '@cap-js/hana'
+    - '@cap-js/sqlite'
+    - '@sap/cds'
+    - '@sap/ux-ui5-tooling'
+    - '@sap/xssec'
+    - '@ui5/cli'
+    - express
+    - ui5-task-zipper
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/incidents/webapp/Component.js,
+    srv/services.js'
+  setup_and_usage:
+  - 'Getting Started: Welcome to your new project.'
+  - 'Getting Started: It contains these folders and files, following our recommended project layout:'
+  - 'Getting Started: File or Folder | Purpose'
+  - 'Getting Started: app/ | content for UI frontends goes here'
+  - 'Getting Started: db/ | your domain models and data go here'
+  - 'Getting Started: srv/ | your service models and code go here'
+  - 'Getting Started: package.json | project metadata and configuration'
+  - 'Getting Started: readme.md | this getting started guide'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/incidents-app/blob/main/readme.md
+  path: readme.md
+  blob_sha: dbac29eb1594d1dd9e9cd90a11879f1495caa4b6
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 75aca8440b5334aaff252354d37ec9a139b8d2c8
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 3f0d2c7c4ad17f7ea429dca04e4fe77f8d52e7bd
+  retrieved: true
+- type: manifest
+  path: app/incidents/package.json
+  blob_sha: 599dea9aaae13711ed5ff1159cc600e9b1fe3ff3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 9351
+    CAP CDS: 7164
+    HTML: 7122
+    Dockerfile: 548
+- type: Git tree
+  status: captured
+  sha: 34636a2eb667b37c3118ee8855ce51c0c9d07273
+  truncated: false
+- type: source_file
+  path: app/incidents/webapp/Component.js
+  blob_sha: 0eb77aba8a9138ff731cba4bf89b24409e9c1d4f
+  retrieved: true
+- type: source_file
+  path: srv/services.js
+  blob_sha: 4bfd08532300ffeecffc79e0a66983b48f64fa90
+  retrieved: true

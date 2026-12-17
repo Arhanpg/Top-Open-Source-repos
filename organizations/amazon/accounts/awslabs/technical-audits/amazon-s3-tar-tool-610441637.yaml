@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:56:09+00:00'
+evidence_fingerprint: f6bd6a8833e998aa4d71e6225a470ab470eeeb190ba73ea548aed3c7f3e309e0
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-s3-tar-tool
+  repository_id: 610441637
+  url: https://github.com/awslabs/amazon-s3-tar-tool
+  description: A utility tool to create a tarball of existing objects in Amazon S3
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-08T02:24:52Z'
+  stars: 235
+  readme_url: https://github.com/awslabs/amazon-s3-tar-tool/blob/main/README.md
+  readme_path: README.md
+  readme_sha: edae2da515999b6f30383da3299313b9aa2407f7
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - cmd/bucket-dist/go.mod
+  source_files_inspected:
+  - cmd/bucket-dist/main.go
+  - cmd/s3tar/main.go
+  - cmd/bucket-dist/main_test.go
+  - cmd/s3tar/main_test.go
+  repository_tree:
+    status: captured
+    sha: 7b31f32af972166145a859e62b1b28daf0a2be79
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: s3tar is utility tool to create a tarball of existing objects in Amazon S3.
+  why_used: A utility tool to create a tarball of existing objects in Amazon S3
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/feature/s3/manager
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/checksum
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/internal/s3shared
+    - github.com/aws/aws-sdk-go-v2/service/s3
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/cpuguy83/go-md2man/v2
+    - github.com/jmespath/go-jmespath
+    - github.com/remeh/sizedwaitgroup
+    - github.com/russross/blackfriday/v2
+    - github.com/urfave/cli/v2
+    - github.com/xrash/smetrics
+    - golang.org/x/sync
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/bucket-dist/main.go,
+    cmd/s3tar/main.go, cmd/bucket-dist/main_test.go, cmd/s3tar/main_test.go'
+  setup_and_usage:
+  - 'Usage: The tool follows the tar syntax for creation and extraction of tarballs with a few additions to support
+    Amazon S3 operations.'
+  - 'Usage: | flag | description | required |'
+  - 'Usage: |--------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|'
+  - 'Usage: | -c | create | yes, unless using -x |'
+  - 'Usage: | -x | extract | yes, unless using -c |'
+  - 'Usage: | -C | destination to extract | yes when using -x |'
+  - 'Usage: | -f | file that will be generated or extracted: s3://bucket/prefix/file.tar | yes |'
+  - 'Usage: | -t | list files in archive | no |'
+  limitations:
+  - 'Limitations of the tool: This tool still has the same limitations of Multipart Object sizes:'
+  - 'Limitations of the tool: - The cumulative size of the TAR must be over 5MB'
+  - 'Limitations of the tool: - The final size cannot be larger than 5TB'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-s3-tar-tool/blob/main/README.md
+  path: README.md
+  blob_sha: edae2da515999b6f30383da3299313b9aa2407f7
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 84f39b6fdad24952ed84b593337ab140f9f7189e
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 96007f6da996a3fe61657bafce44b083d6f12878
+  retrieved: true
+- type: manifest
+  path: cmd/bucket-dist/go.mod
+  blob_sha: 62392c5cf166d20c19ca56c88be150feef2d1d50
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 126853
+    Makefile: 954
+- type: Git tree
+  status: captured
+  sha: 7b31f32af972166145a859e62b1b28daf0a2be79
+  truncated: false
+- type: source_file
+  path: cmd/bucket-dist/main.go
+  blob_sha: 6de3c497270904e508143b326367850c3fda27e0
+  retrieved: true
+- type: source_file
+  path: cmd/s3tar/main.go
+  blob_sha: 622d99611a60aa66b60398420c762290edf45ee0
+  retrieved: true
+- type: source_file
+  path: cmd/bucket-dist/main_test.go
+  blob_sha: 2fad3d440cb9f2ca414a636905b45b942f6f42f3
+  retrieved: true
+- type: source_file
+  path: cmd/s3tar/main_test.go
+  blob_sha: fd7e42d2de3cb218c3a57555b5741b74b6764fc7
+  retrieved: true

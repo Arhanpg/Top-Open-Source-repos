@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:46:37+00:00'
+evidence_fingerprint: d4c2f334465809b19ebd0f3cbaef3cb3385a297f128544a1fd1616a0e165c8a2
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/creating-and-correcting-novel-ml-model-errors
+  repository_id: 433140817
+  url: https://github.com/amazon-science/creating-and-correcting-novel-ml-model-errors
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-12-06T19:49:32Z'
+  stars: 29
+  readme_url: https://github.com/amazon-science/creating-and-correcting-novel-ml-model-errors/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2707d82c9cf17c9f3da152fc73106f37cb80996d
+  manifest_paths:
+  - entry_point/requirements.txt
+  source_files_inspected:
+  - entry_point/correct_classifier.py
+  - entry_point/train_classifier.py
+  - entry_point/train_vae.py
+  repository_tree:
+    status: captured
+    sha: c67b01dcb80e048b381a4579549b81724d4a3293
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository demonstrates how to run and use Defuse - a method to train more robust models through
+    creation and correction of novel model errors. Given a trained image classification model (classifier), Defuse
+    generates realistically looking images which are incorrectly predicted by the classifier. Further,Defuse groups
+    images into high-level model bugs and efficiently corrects them. With Defuse users are able to identify scenarios
+    under which their model would fail and subsequently train a more robust model. Defuse works in three steps:
+    identification, distillation, and correction.'
+  why_used: 'This repository demonstrates how to run and use Defuse - a method to train more robust models through
+    creation and correction of novel model errors. Given a trained image classification model (classifier), Defuse
+    generates realistically looking images which are incorrectly predicted by the classifier. Further,Defuse groups
+    images into high-level model bugs and efficiently corrects them. With Defuse users are able to identify scenarios
+    under which their model would fail and subsequently train a more robust model. Defuse works in three steps:
+    identification, distillation, and correction.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - pytorch-msssim
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: entry_point/correct_classifier.py,
+    entry_point/train_classifier.py, entry_point/train_vae.py, entry_point/vae_model/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/creating-and-correcting-novel-ml-model-errors/blob/main/README.md
+  path: README.md
+  blob_sha: 2707d82c9cf17c9f3da152fc73106f37cb80996d
+  retrieved: true
+- type: manifest
+  path: entry_point/requirements.txt
+  blob_sha: b231cd5626e51b067a9058b1295a1d01e23a5f79
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1573284
+    Python: 25787
+- type: Git tree
+  status: captured
+  sha: c67b01dcb80e048b381a4579549b81724d4a3293
+  truncated: false
+- type: source_file
+  path: entry_point/correct_classifier.py
+  blob_sha: 3b4796332e73ffa6fc1d91649746e5f69449c816
+  retrieved: true
+- type: source_file
+  path: entry_point/train_classifier.py
+  blob_sha: 9f0e95907d858c1d501332e89576f609540bd6d3
+  retrieved: true
+- type: source_file
+  path: entry_point/train_vae.py
+  blob_sha: 660bc7a1fe961e796c82258492a1a2762fab540d
+  retrieved: true
+- type: source_file
+  path: entry_point/vae_model/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

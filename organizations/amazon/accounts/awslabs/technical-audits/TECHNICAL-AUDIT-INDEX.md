@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-17T01:57:19+00:00
+Updated: 2026-12-17T09:06:16+00:00
 
 ## Status counts
 
-- evidence_only: 154
+- evidence_only: 161
 
 ## Repository dossiers
 
@@ -130,6 +130,13 @@ Updated: 2026-12-17T01:57:19+00:00
 | amazon-redshift-monitoring-55432639 | evidence_only | [amazon-redshift-monitoring-55432639.md](amazon-redshift-monitoring-55432639.md) | [amazon-redshift-monitoring-55432639.yaml](amazon-redshift-monitoring-55432639.yaml) |
 | amazon-redshift-utils-27759161 | evidence_only | [amazon-redshift-utils-27759161.md](amazon-redshift-utils-27759161.md) | [amazon-redshift-utils-27759161.yaml](amazon-redshift-utils-27759161.yaml) |
 | amazon-s3-data-replication-hub-plugin-310391906 | evidence_only | [amazon-s3-data-replication-hub-plugin-310391906.md](amazon-s3-data-replication-hub-plugin-310391906.md) | [amazon-s3-data-replication-hub-plugin-310391906.yaml](amazon-s3-data-replication-hub-plugin-310391906.yaml) |
+| amazon-s3-find-and-forget-238810568 | evidence_only | [amazon-s3-find-and-forget-238810568.md](amazon-s3-find-and-forget-238810568.md) | [amazon-s3-find-and-forget-238810568.yaml](amazon-s3-find-and-forget-238810568.yaml) |
+| amazon-s3-step-functions-ingestion-orchestration-195111152 | evidence_only | [amazon-s3-step-functions-ingestion-orchestration-195111152.md](amazon-s3-step-functions-ingestion-orchestration-195111152.md) | [amazon-s3-step-functions-ingestion-orchestration-195111152.yaml](amazon-s3-step-functions-ingestion-orchestration-195111152.yaml) |
+| amazon-s3-tagging-spark-util-314337586 | evidence_only | [amazon-s3-tagging-spark-util-314337586.md](amazon-s3-tagging-spark-util-314337586.md) | [amazon-s3-tagging-spark-util-314337586.yaml](amazon-s3-tagging-spark-util-314337586.yaml) |
+| amazon-s3-tar-tool-610441637 | evidence_only | [amazon-s3-tar-tool-610441637.md](amazon-s3-tar-tool-610441637.md) | [amazon-s3-tar-tool-610441637.yaml](amazon-s3-tar-tool-610441637.yaml) |
+| amazon-sagemaker-financial-product-recommender-with-graph-ml-615445085 | evidence_only | [amazon-sagemaker-financial-product-recommender-with-graph-ml-615445085.md](amazon-sagemaker-financial-product-recommender-with-graph-ml-615445085.md) | [amazon-sagemaker-financial-product-recommender-with-graph-ml-615445085.yaml](amazon-sagemaker-financial-product-recommender-with-graph-ml-615445085.yaml) |
+| amazon-sagemaker-inference-client-304198912 | evidence_only | [amazon-sagemaker-inference-client-304198912.md](amazon-sagemaker-inference-client-304198912.md) | [amazon-sagemaker-inference-client-304198912.yaml](amazon-sagemaker-inference-client-304198912.yaml) |
+| amazon-sagemaker-mlops-workshop-173183434 | evidence_only | [amazon-sagemaker-mlops-workshop-173183434.md](amazon-sagemaker-mlops-workshop-173183434.md) | [amazon-sagemaker-mlops-workshop-173183434.yaml](amazon-sagemaker-mlops-workshop-173183434.yaml) |
 | autocorrode-957787612 | evidence_only | [autocorrode-957787612.md](autocorrode-957787612.md) | [autocorrode-957787612.yaml](autocorrode-957787612.yaml) |
 | autohelix-1292818025 | evidence_only | [autohelix-1292818025.md](autohelix-1292818025.md) | [autohelix-1292818025.yaml](autohelix-1292818025.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |

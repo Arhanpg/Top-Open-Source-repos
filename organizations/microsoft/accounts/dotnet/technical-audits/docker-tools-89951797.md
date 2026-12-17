@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T13:20:19+00:00
+- Generated: 2026-12-17T08:53:58+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: src/GitAutomation.AzureDevOps/AuthenticationHandler.cs, src/GitAutomation.AzureDevOps/AzureDevOpsClient.cs, src/GitAutomation.AzureDevOps/AzureDevOpsModels.cs, src/GitAutomation.AzureDevOps/AzureDevOpsServiceCollectionExtensions.cs
+Architecture is not interpreted in evidence-only mode. Sampled source files: src/Common/IProcessRunner.cs, src/Common/ProcessRunner.cs, src/GitAutomation.AzureDevOps/AuthenticationHandler.cs, src/GitAutomation.AzureDevOps/AzureDevOpsClient.cs
 
 ## Setup and usage
 
@@ -47,10 +47,10 @@ No explicit limitations extracted; this does not mean none exist.
 
 - README: https://github.com/dotnet/docker-tools/blob/main/README.md
 - README SHA: 2bbd4d49c4ffdc01bd2f091aa5eec3f21e804b1d
-- Manifests: eng/tests/pipeline-validation/1.0/nanoserver-1809/amd64/Dockerfile, eng/tests/pipeline-validation/1.0/noble/amd64/Dockerfile, eng/tests/pipeline-validation/1.0/noble/arm64v8/Dockerfile
-- Sampled source files: src/GitAutomation.AzureDevOps/AuthenticationHandler.cs, src/GitAutomation.AzureDevOps/AzureDevOpsClient.cs, src/GitAutomation.AzureDevOps/AzureDevOpsModels.cs, src/GitAutomation.AzureDevOps/AzureDevOpsServiceCollectionExtensions.cs
+- Manifests: eng/tests/pipeline-validation/1.0/nanoserver-1809/amd64/Dockerfile, eng/tests/pipeline-validation/1.0/noble/amd64/Dockerfile, eng/tests/pipeline-validation/1.0/noble/arm64v8/Dockerfile, src/ImageBuilder.Models.Examples/Tree/src/aspnet/1.0/Dockerfile, src/ImageBuilder.Models.Examples/Tree/src/base/1.0/Dockerfile, src/ImageBuilder.Models.Examples/Tree/src/runtime/1.0/Dockerfile
+- Sampled source files: src/Common/IProcessRunner.cs, src/Common/ProcessRunner.cs, src/GitAutomation.AzureDevOps/AuthenticationHandler.cs, src/GitAutomation.AzureDevOps/AzureDevOpsClient.cs
 - Git tree state: captured
-- Evidence fingerprint: 6032ca1ec330e9eb3498e1a23fc4c700d9521fbeb56a47233fe21fa1ce115d56
+- Evidence fingerprint: b631e3fdc2d31214831638fe00f0ecd74add45f5dfd809d22e0652c39643a4b4
 
 ## Unverified / unknown
 

@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-17T01:57:23+00:00
+Updated: 2026-12-17T09:06:14+00:00
 
 ## Status counts
 
-- evidence_only: 157
+- evidence_only: 161
 
 ## Repository dossiers
 
@@ -164,6 +164,10 @@ Updated: 2026-12-17T01:57:23+00:00
 | azure-orbital-analytics-samples-464619871 | evidence_only | [azure-orbital-analytics-samples-464619871.md](azure-orbital-analytics-samples-464619871.md) | [azure-orbital-analytics-samples-464619871.yaml](azure-orbital-analytics-samples-464619871.yaml) |
 | azure-orbital-stac-535899290 | evidence_only | [azure-orbital-stac-535899290.md](azure-orbital-stac-535899290.md) | [azure-orbital-stac-535899290.yaml](azure-orbital-stac-535899290.yaml) |
 | azure-proactive-resiliency-library-v2-756998361 | evidence_only | [azure-proactive-resiliency-library-v2-756998361.md](azure-proactive-resiliency-library-v2-756998361.md) | [azure-proactive-resiliency-library-v2-756998361.yaml](azure-proactive-resiliency-library-v2-756998361.yaml) |
+| azure-purview-api-powershell-400941194 | evidence_only | [azure-purview-api-powershell-400941194.md](azure-purview-api-powershell-400941194.md) | [azure-purview-api-powershell-400941194.yaml](azure-purview-api-powershell-400941194.yaml) |
+| azure-purview-starter-kit-398489003 | evidence_only | [azure-purview-starter-kit-398489003.md](azure-purview-starter-kit-398489003.md) | [azure-purview-starter-kit-398489003.yaml](azure-purview-starter-kit-398489003.yaml) |
+| azure-resource-manager-mcp-1143715077 | evidence_only | [azure-resource-manager-mcp-1143715077.md](azure-resource-manager-mcp-1143715077.md) | [azure-resource-manager-mcp-1143715077.yaml](azure-resource-manager-mcp-1143715077.yaml) |
+| azure-sentinel-145183271 | evidence_only | [azure-sentinel-145183271.md](azure-sentinel-145183271.md) | [azure-sentinel-145183271.yaml](azure-sentinel-145183271.yaml) |
 | azverify-1198321564 | evidence_only | [azverify-1198321564.md](azverify-1198321564.md) | [azverify-1198321564.yaml](azverify-1198321564.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

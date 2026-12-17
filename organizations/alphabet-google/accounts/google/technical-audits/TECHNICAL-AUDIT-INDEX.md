@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-17T01:57:19+00:00
+Updated: 2026-12-17T09:06:12+00:00
 
 ## Status counts
 
-- evidence_only: 170
+- evidence_only: 179
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -99,7 +99,16 @@ Updated: 2026-12-17T01:57:19+00:00
 | aiyprojects-deeplearn-tensorflow-117383869 | evidence_only | [aiyprojects-deeplearn-tensorflow-117383869.md](aiyprojects-deeplearn-tensorflow-117383869.md) | [aiyprojects-deeplearn-tensorflow-117383869.yaml](aiyprojects-deeplearn-tensorflow-117383869.yaml) |
 | aiyprojects-raspbian-88889137 | evidence_only | [aiyprojects-raspbian-88889137.md](aiyprojects-raspbian-88889137.md) | [aiyprojects-raspbian-88889137.yaml](aiyprojects-raspbian-88889137.yaml) |
 | aiyprojects-raspbian-tools-358042262 | evidence_only | [aiyprojects-raspbian-tools-358042262.md](aiyprojects-raspbian-tools-358042262.md) | [aiyprojects-raspbian-tools-358042262.yaml](aiyprojects-raspbian-tools-358042262.yaml) |
+| alertmanager-irc-relay-136291867 | evidence_only | [alertmanager-irc-relay-136291867.md](alertmanager-irc-relay-136291867.md) | [alertmanager-irc-relay-136291867.yaml](alertmanager-irc-relay-136291867.yaml) |
+| alioth-791592431 | evidence_only | [alioth-791592431.md](alioth-791592431.md) | [alioth-791592431.yaml](alioth-791592431.yaml) |
+| allied-oscillators-234200046 | evidence_only | [allied-oscillators-234200046.md](allied-oscillators-234200046.md) | [allied-oscillators-234200046.yaml](allied-oscillators-234200046.yaml) |
+| alligator2-229144660 | evidence_only | [alligator2-229144660.md](alligator2-229144660.md) | [alligator2-229144660.yaml](alligator2-229144660.yaml) |
+| allocation-instrumenter-30677439 | evidence_only | [allocation-instrumenter-30677439.md](allocation-instrumenter-30677439.md) | [allocation-instrumenter-30677439.yaml](allocation-instrumenter-30677439.yaml) |
 | allstar-460600860 | evidence_only | [allstar-460600860.md](allstar-460600860.md) | [allstar-460600860.yaml](allstar-460600860.yaml) |
+| allstar-config-521778974 | evidence_only | [allstar-config-521778974.md](allstar-config-521778974.md) | [allstar-config-521778974.yaml](allstar-config-521778974.yaml) |
+| alu-api-888883628 | evidence_only | [alu-api-888883628.md](alu-api-888883628.md) | [alu-api-888883628.yaml](alu-api-888883628.yaml) |
+| amber-157452897 | evidence_only | [amber-157452897.md](amber-157452897.md) | [amber-157452897.yaml](amber-157452897.yaml) |
+| amot-718668385 | evidence_only | [amot-718668385.md](amot-718668385.md) | [amot-718668385.yaml](amot-718668385.yaml) |
 | androidforegroundcompat-214567896 | manual_reviewed | [androidforegroundcompat-214567896.md](androidforegroundcompat-214567896.md) | [androidforegroundcompat-214567896.yaml](androidforegroundcompat-214567896.yaml) |
 | appspeedindex-27512198 | evidence_only | [appspeedindex-27512198.md](appspeedindex-27512198.md) | [appspeedindex-27512198.yaml](appspeedindex-27512198.yaml) |
 | appupdatetrackerlib-51965847 | evidence_only | [appupdatetrackerlib-51965847.md](appupdatetrackerlib-51965847.md) | [appupdatetrackerlib-51965847.yaml](appupdatetrackerlib-51965847.yaml) |

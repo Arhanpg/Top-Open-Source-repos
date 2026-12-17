@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:46:21+00:00'
+evidence_fingerprint: 09186321aa4c9f7974b60ee944bbabf36ae1b9c232e06b1325386d93ebf78cab
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-try-java
+  repository_id: 17999769
+  url: https://github.com/GoogleCloudPlatform/appengine-try-java
+  description: App Engine Getting Started with Java runtime
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-02-10T22:26:31Z'
+  stars: 78
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-try-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2977bec6d3490e1bd68127729e414c3e069dae24
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/myapp/DemoServlet.java
+  - .kokoro/trampoline.sh
+  - run_tests.sh
+  - setup_tests.sh
+  repository_tree:
+    status: captured
+    sha: e1169149c9b1e3a328d2cffb3fe8c0fbcdf0591b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is no longer actively developed or maintained.
+  why_used: App Engine Getting Started with Java runtime
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Java
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - appengine-api-1.0-sdk
+    - appengine-api-stubs
+    - appengine-maven-plugin
+    - appengine-testing
+    - appengine-try-java
+    - jstl
+    - junit
+    - maven-war-plugin
+    - mockito-all
+    - servlet-api
+    - shared-configuration
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/myapp/DemoServlet.java,
+    .kokoro/trampoline.sh, run_tests.sh, setup_tests.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-try-java/blob/master/README.md
+  path: README.md
+  blob_sha: 2977bec6d3490e1bd68127729e414c3e069dae24
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 5d29cf726255b81dc0f494918d14368439e0db2f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 5260
+    Java: 1048
+    HTML: 383
+- type: Git tree
+  status: captured
+  sha: e1169149c9b1e3a328d2cffb3fe8c0fbcdf0591b
+  truncated: false
+- type: source_file
+  path: src/main/java/myapp/DemoServlet.java
+  blob_sha: 1a17b1aecd8766bbdf01e25220a78a939a17717a
+  retrieved: true
+- type: source_file
+  path: .kokoro/trampoline.sh
+  blob_sha: 6e293e638bb3eaa08f67a954e24f466cb3eda109
+  retrieved: true
+- type: source_file
+  path: run_tests.sh
+  blob_sha: 6188a53e354ca6cec5a3fe23f1f39cbf75792aa4
+  retrieved: true
+- type: source_file
+  path: setup_tests.sh
+  blob_sha: 9e21c0657856a84de857c68b834bec8bbd8db2df
+  retrieved: true

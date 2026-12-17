@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-17T01:57:29+00:00
+Updated: 2026-12-17T09:06:18+00:00
 
 ## Status counts
 
-- evidence_only: 150
+- evidence_only: 159
 - insufficient_evidence: 2
 - manual_reviewed: 2
 
@@ -162,6 +162,15 @@ Updated: 2026-12-17T01:57:29+00:00
 | powergym-408240083 | evidence_only | [powergym-408240083.md](powergym-408240083.md) | [powergym-408240083.yaml](powergym-408240083.yaml) |
 | powershell-221002805 | evidence_only | [powershell-221002805.md](powershell-221002805.md) | [powershell-221002805.yaml](powershell-221002805.yaml) |
 | productconfigurationwithshacl-139157680 | evidence_only | [productconfigurationwithshacl-139157680.md](productconfigurationwithshacl-139157680.md) | [productconfigurationwithshacl-139157680.yaml](productconfigurationwithshacl-139157680.yaml) |
+| production-stack-938878457 | evidence_only | [production-stack-938878457.md](production-stack-938878457.md) | [production-stack-938878457.yaml](production-stack-938878457.yaml) |
+| puppet-pam-pkcs11-406367867 | evidence_only | [puppet-pam-pkcs11-406367867.md](puppet-pam-pkcs11-406367867.md) | [puppet-pam-pkcs11-406367867.yaml](puppet-pam-pkcs11-406367867.yaml) |
+| purl-spec-179224157 | evidence_only | [purl-spec-179224157.md](purl-spec-179224157.md) | [purl-spec-179224157.yaml](purl-spec-179224157.yaml) |
+| pycontainerd-228333281 | evidence_only | [pycontainerd-228333281.md](pycontainerd-228333281.md) | [pycontainerd-228333281.yaml](pycontainerd-228333281.yaml) |
+| pydcc-689980912 | evidence_only | [pydcc-689980912.md](pydcc-689980912.md) | [pydcc-689980912.yaml](pydcc-689980912.yaml) |
+| python-cybox-16507313 | evidence_only | [python-cybox-16507313.md](python-cybox-16507313.md) | [python-cybox-16507313.yaml](python-cybox-16507313.yaml) |
+| python-gitlab-130031743 | evidence_only | [python-gitlab-130031743.md](python-gitlab-130031743.md) | [python-gitlab-130031743.yaml](python-gitlab-130031743.yaml) |
+| python-simatic-s7-webserver-api-865442921 | evidence_only | [python-simatic-s7-webserver-api-865442921.md](python-simatic-s7-webserver-api-865442921.md) | [python-simatic-s7-webserver-api-865442921.yaml](python-simatic-s7-webserver-api-865442921.yaml) |
+| python-smime-email-867639711 | evidence_only | [python-smime-email-867639711.md](python-smime-email-867639711.md) | [python-smime-email-867639711.yaml](python-smime-email-867639711.yaml) |
 | rhel9-cis-707639805 | evidence_only | [rhel9-cis-707639805.md](rhel9-cis-707639805.md) | [rhel9-cis-707639805.yaml](rhel9-cis-707639805.yaml) |
 | ubuntu22-cis-656668399 | evidence_only | [ubuntu22-cis-656668399.md](ubuntu22-cis-656668399.md) | [ubuntu22-cis-656668399.yaml](ubuntu22-cis-656668399.yaml) |
 | ubuntu24-cis-1113118825 | evidence_only | [ubuntu24-cis-1113118825.md](ubuntu24-cis-1113118825.md) | [ubuntu24-cis-1113118825.yaml](ubuntu24-cis-1113118825.yaml) |

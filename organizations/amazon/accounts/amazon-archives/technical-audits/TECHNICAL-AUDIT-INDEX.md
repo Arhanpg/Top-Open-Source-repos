@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-17T01:57:35+00:00
+Updated: 2026-12-17T09:06:24+00:00
 
 ## Status counts
 
-- evidence_only: 239
+- evidence_only: 248
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -246,6 +246,15 @@ Updated: 2026-12-17T01:57:35+00:00
 | serverless-image-resizing-72564812 | evidence_only | [serverless-image-resizing-72564812.md](serverless-image-resizing-72564812.md) | [serverless-image-resizing-72564812.yaml](serverless-image-resizing-72564812.yaml) |
 | serverless-retail-workshop-157912475 | evidence_only | [serverless-retail-workshop-157912475.md](serverless-retail-workshop-157912475.md) | [serverless-retail-workshop-157912475.yaml](serverless-retail-workshop-157912475.yaml) |
 | service-discovery-ecs-consul-36374575 | evidence_only | [service-discovery-ecs-consul-36374575.md](service-discovery-ecs-consul-36374575.md) | [service-discovery-ecs-consul-36374575.yaml](service-discovery-ecs-consul-36374575.yaml) |
+| service-discovery-ecs-dns-56782774 | evidence_only | [service-discovery-ecs-dns-56782774.md](service-discovery-ecs-dns-56782774.md) | [service-discovery-ecs-dns-56782774.yaml](service-discovery-ecs-dns-56782774.yaml) |
+| skill-sample-nodejs-calendar-reader-71172050 | evidence_only | [skill-sample-nodejs-calendar-reader-71172050.md](skill-sample-nodejs-calendar-reader-71172050.md) | [skill-sample-nodejs-calendar-reader-71172050.yaml](skill-sample-nodejs-calendar-reader-71172050.yaml) |
+| spree-pay-with-amazon-23814344 | evidence_only | [spree-pay-with-amazon-23814344.md](spree-pay-with-amazon-23814344.md) | [spree-pay-with-amazon-23814344.yaml](spree-pay-with-amazon-23814344.yaml) |
+| sql-cli-206368153 | evidence_only | [sql-cli-206368153.md](sql-cli-206368153.md) | [sql-cli-206368153.yaml](sql-cli-206368153.yaml) |
+| sql-jdbc-162486692 | evidence_only | [sql-jdbc-162486692.md](sql-jdbc-162486692.md) | [sql-jdbc-162486692.yaml](sql-jdbc-162486692.yaml) |
+| sql-odbc-169655083 | evidence_only | [sql-odbc-169655083.md](sql-odbc-169655083.md) | [sql-odbc-169655083.yaml](sql-odbc-169655083.yaml) |
+| sql-workbench-162486686 | evidence_only | [sql-workbench-162486686.md](sql-workbench-162486686.md) | [sql-workbench-162486686.yaml](sql-workbench-162486686.yaml) |
+| startup-kit-nodejs-80048831 | evidence_only | [startup-kit-nodejs-80048831.md](startup-kit-nodejs-80048831.md) | [startup-kit-nodejs-80048831.yaml](startup-kit-nodejs-80048831.yaml) |
+| streaming-analytics-pipeline-73408769 | evidence_only | [streaming-analytics-pipeline-73408769.md](streaming-analytics-pipeline-73408769.md) | [streaming-analytics-pipeline-73408769.yaml](streaming-analytics-pipeline-73408769.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |
 | template-apache-2-0-207914588 | evidence_only | [template-apache-2-0-207914588.md](template-apache-2-0-207914588.md) | [template-apache-2-0-207914588.yaml](template-apache-2-0-207914588.yaml) |
 | template-apache-2-0-lambda-mit-0-224014226 | evidence_only | [template-apache-2-0-lambda-mit-0-224014226.md](template-apache-2-0-lambda-mit-0-224014226.md) | [template-apache-2-0-lambda-mit-0-224014226.yaml](template-apache-2-0-lambda-mit-0-224014226.yaml) |

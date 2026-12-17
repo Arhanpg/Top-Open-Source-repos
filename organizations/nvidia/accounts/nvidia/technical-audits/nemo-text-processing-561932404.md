@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T13:08:03+00:00
+- Generated: 2026-12-17T08:42:13+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, tools/text_processing_deployment/Dockerfile
 - Sampled source files: nemo_text_processing/__init__.py, nemo_text_processing/fst_alignment/__init__.py, nemo_text_processing/fst_alignment/alignment.cpp, nemo_text_processing/fst_alignment/alignment.py
 - Git tree state: captured
-- Evidence fingerprint: 31eb7d27e1359abff8a2060efa46f9cf0c7d5b980fdfd51ea0d53d9953112839
+- Evidence fingerprint: 45cf799469d2a1ee0a7f5fc134674db61f6ddda882e5b8ee732e958415bb86b7
 
 ## Unverified / unknown
 

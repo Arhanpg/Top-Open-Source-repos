@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T09:01:14+00:00'
+evidence_fingerprint: 03567f4c4848ab134197650338195ac573cd3f20f137c65aba6c35b79e949510
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/data-augmentation-for-entity-resolution
+  repository_id: 476478429
+  url: https://github.com/amazon-science/data-augmentation-for-entity-resolution
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-16T15:51:44Z'
+  stars: 8
+  readme_url: https://github.com/amazon-science/data-augmentation-for-entity-resolution/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 128786187aa5fdb8ac27d61d9aa724e2497cc221
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/da4er/__init__.py
+  - src/da4er/augmentation.py
+  - src/da4er/basic_augmentations.py
+  - src/da4er/formats/__init__.py
+  repository_tree:
+    status: captured
+    sha: cc2c9cbabe185442ece36b5c9d2f6f61e864e22f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'There are two main data augmentation (DA) groups:'
+  why_used: 'There are two main data augmentation (DA) groups:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - EasyNMT
+    - fasttext
+    - imageio
+    - matplotlib
+    - nlpaug
+    - numpy
+    - tensorflow
+    - torch
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/da4er/__init__.py,
+    src/da4er/augmentation.py, src/da4er/basic_augmentations.py, src/da4er/formats/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/data-augmentation-for-entity-resolution/blob/main/README.md
+  path: README.md
+  blob_sha: 128786187aa5fdb8ac27d61d9aa724e2497cc221
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 5037ea02c2a01e140b0184874d61788b3561ce93
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 52039
+- type: Git tree
+  status: captured
+  sha: cc2c9cbabe185442ece36b5c9d2f6f61e864e22f
+  truncated: false
+- type: source_file
+  path: src/da4er/__init__.py
+  blob_sha: d3df792d000565d5c8541e08ac119e1aa7521962
+  retrieved: true
+- type: source_file
+  path: src/da4er/augmentation.py
+  blob_sha: 82a7332cbc6371a8adc91a6cb3994076bb4eb106
+  retrieved: true
+- type: source_file
+  path: src/da4er/basic_augmentations.py
+  blob_sha: 670b45c3caa4dca0f7c4340aebae2b4b3fd1aa1b
+  retrieved: true
+- type: source_file
+  path: src/da4er/formats/__init__.py
+  blob_sha: d3df792d000565d5c8541e08ac119e1aa7521962
+  retrieved: true

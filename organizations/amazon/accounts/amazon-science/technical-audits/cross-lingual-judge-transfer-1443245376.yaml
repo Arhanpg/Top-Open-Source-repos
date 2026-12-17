@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:49:37+00:00'
+evidence_fingerprint: ee1be8611a3151c61175435368626344df5631bd213823b26898f6731035b7da
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/cross-lingual-judge-transfer
+  repository_id: 1443245376
+  url: https://github.com/amazon-science/cross-lingual-judge-transfer
+  description: Code for the EMNLP 2026 paper "Cross-Lingual LLM-Judge Transfer via Evaluation Decomposition" (Universal
+    Criteria Set, UCS)
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-06T15:22:00Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/cross-lingual-judge-transfer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 03eb7e6cc30acecd0246873b0cf9928500e4a1c8
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - evaluate.py
+  - llm.py
+  - setup_data.py
+  - transfer.py
+  repository_tree:
+    status: captured
+    sha: 178dfcc4919e0e67d803b6ad53494cb5cc5f8b6c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the code for the EMNLP 2026 paper *Cross-Lingual LLM-Judge Transfer via Evaluation
+    Decomposition* by Ivaxi Sheth, Zeno Jonke, Amin Mantrach and Saab Mansour.
+  why_used: Code for the EMNLP 2026 paper "Cross-Lingual LLM-Judge Transfer via Evaluation Decomposition" (Universal
+    Criteria Set, UCS)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - botocore
+    - numpy
+    - pandas
+    - scikit-learn
+    - scipy
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evaluate.py, llm.py,
+    setup_data.py, transfer.py'
+  setup_and_usage:
+  - 'Installation: git clone https://github.com/amazon-science/cross-lingual-judge-transfer.git'
+  - 'Installation: cd cross-lingual-judge-transfer'
+  - 'Installation: source venv/bin/activate'
+  - 'Installation: pip install -r requirements.txt'
+  - 'Installation: - AWS credentials configured for Bedrock access'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/cross-lingual-judge-transfer/blob/main/README.md
+  path: README.md
+  blob_sha: 03eb7e6cc30acecd0246873b0cf9928500e4a1c8
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: ca54190105152beaba3370db28c05061eb2508d0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 30445
+- type: Git tree
+  status: captured
+  sha: 178dfcc4919e0e67d803b6ad53494cb5cc5f8b6c
+  truncated: false
+- type: source_file
+  path: evaluate.py
+  blob_sha: 737fd46d91fcd9cb83409f8dab224f09924461ff
+  retrieved: true
+- type: source_file
+  path: llm.py
+  blob_sha: dfdfa48f4b04afe84e0042342f6333cd44f61814
+  retrieved: true
+- type: source_file
+  path: setup_data.py
+  blob_sha: 91bf515711043035e56fc0cf85a7004010a63cff
+  retrieved: true
+- type: source_file
+  path: transfer.py
+  blob_sha: c368750b2f8a345b77e208cd85364ddd8d326a8c
+  retrieved: true

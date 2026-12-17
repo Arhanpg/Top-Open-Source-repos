@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T12:58:27+00:00
+- Generated: 2026-12-17T08:45:42+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: Java, PowerShell, Shell
 - Frameworks/libraries: Unknown / not established
-- Dependency names: assertj-core, caffeine, central-publishing-maven-plugin, commons-io, env, hamcrest-all, httpclient, impsort-maven-plugin, jackson-core-asl, jackson-mapper-asl, jacoco-maven-plugin, jakarta.annotation-api, jakarta.servlet-api, java-access-api, java-api, java-bom, java-consumption-api, java-sap-service-operator, java-sap-vcap-services, java-security, java-security-core, java-security-it, java-security-test, jetty-bom, json, junit, junit-bom, junit-jupiter-engine, junit-jupiter-params, junit-vintage-engine, log4j-api, log4j-to-slf4j, logback-classic, logcaptor, maven-failsafe-plugin, maven-gpg-plugin, maven-javadoc-plugin, maven-pmd-plugin, maven-source-plugin, maven-surefire-plugin, mockito-core, mockito-junit-jupiter, parent, reactor-core, reactor-test, resourceserver-security-spring-boot-3-starter, resourceserver-security-spring-boot-starter, slf4j-api, slf4j-simple, spotbugs-annotations, spotbugs-maven-plugin, spring-aop, spring-beans, spring-boot-dependencies, spring-boot-starter-test, spring-context, spring-core, spring-security, spring-security-3, spring-security-bom, spring-security-jwt, spring-security-oauth2-client, spring-security-oauth2-jose, spring-web, token-client, token-client-spring, token-client-spring-3, wiremock-standalone
+- Dependency names: assertj-core, caffeine, central-publishing-maven-plugin, commons-io, env, hamcrest-all, httpclient, impsort-maven-plugin, jackson-core-asl, jackson-mapper-asl, jacoco-maven-plugin, jakarta.annotation-api, jakarta.servlet-api, java-access-api, java-api, java-bom, java-consumption-api, java-sap-service-operator, java-sap-vcap-services, java-security, java-security-core, java-security-it, java-security-test, jetty-bom, json, junit, junit-bom, junit-jupiter-engine, junit-jupiter-params, junit-vintage-engine, log4j-api, log4j-to-slf4j, logback-classic, logback-core, logcaptor, maven-failsafe-plugin, maven-gpg-plugin, maven-javadoc-plugin, maven-pmd-plugin, maven-source-plugin, maven-surefire-plugin, mockito-bom, mockito-core, mockito-junit-jupiter, parent, reactor-core, reactor-test, resourceserver-security-spring-boot-3-starter, resourceserver-security-spring-boot-starter, slf4j-api, slf4j-simple, spotbugs-annotations, spotbugs-maven-plugin, spring-aop, spring-beans, spring-boot-dependencies, spring-boot-starter-test, spring-context, spring-core, spring-security, spring-security-3, spring-security-bom, spring-security-jwt, spring-security-oauth2-client, spring-security-oauth2-jose, spring-web, token-client, token-client-spring, token-client-spring-3, tomcat-embed-core, tomcat-embed-el, tomcat-embed-websocket, wiremock-standalone
 - Build/package tools: Maven project manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -60,11 +60,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: sam
 ## Evidence and provenance
 
 - README: https://github.com/SAP/cloud-security-services-integration-library/blob/main/README.md
-- README SHA: 2192bee8ffe58abb64b3f3b722394378dfb3dd5f
+- README SHA: e7d7a83c4870efce453bc717f21f910b67a15a5d
 - Manifests: pom.xml, bom/pom.xml, env/pom.xml, java-api/pom.xml, java-security-core/pom.xml, java-security-it/pom.xml
 - Sampled source files: samples/spring-security-basic-auth/src/main/java/sample/spring/xsuaa/Application.java, samples/spring-security-hybrid-usage/src/main/java/sample/spring/security/Application.java, samples/spring-webflux-security-hybrid-usage/src/main/java/sample/spring/webflux/hybrid/Application.java, env/src/main/java/com/sap/cloud/security/config/Environments.java
 - Git tree state: captured
-- Evidence fingerprint: 9850c07eb35d0b63718c9ab123dede2b264daf1712e2d372c6fab231a3a37efd
+- Evidence fingerprint: c82ae13a85bb8f9f633ad42effc6a1a58139b84601ffd5a966208d29a5871a55
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:27:30+00:00
+- Generated: 2026-12-17T08:59:22+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/apple/swift-nio-http2/blob/main/README.md
-- README SHA: fa8afbc2e255933f663f02ce809b08a60aa35602
+- README SHA: 15c707f4e73a392f7bcab95843c3ca5c2d9dce1a
 - Manifests: none
 - Sampled source files: Benchmarks/Benchmarks/NIOHPACKBenchmarks/HPACKBenchmarks.swift, Benchmarks/Package.swift, FuzzTesting/do_build.sh, FuzzTesting/Package.swift
 - Git tree state: captured
-- Evidence fingerprint: caa454116b5678bdf8c68854ae12f6e030a16dc0fe8e967608540bfffbd767dd
+- Evidence fingerprint: d145ed39a2c151e886c42d1942210a0401c9aaed4ee4374d9f363dc241075e7f
 
 ## Unverified / unknown
 

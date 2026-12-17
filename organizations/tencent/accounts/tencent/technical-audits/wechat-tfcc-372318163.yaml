@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T09:03:27+00:00'
+evidence_fingerprint: 7b8f3e2823eb9fda69456aea7f3fd69b3aa460fb7b52170bd5d939c401dd160e
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/WeChat-TFCC
+  repository_id: 372318163
+  url: https://github.com/Tencent/WeChat-TFCC
+  description: null
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-07-06T23:11:32Z'
+  stars: 131
+  readme_url: https://github.com/Tencent/WeChat-TFCC/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 66f6512439ffaa76df1aa41b16bb7d1f12aba3bb
+  manifest_paths:
+  - samples/CMakeLists.txt
+  - tfcc/CMakeLists.txt
+  - tfcc_runtime/CMakeLists.txt
+  - tfcc/core/CMakeLists.txt
+  - tfcc/cuda/CMakeLists.txt
+  - tfcc/mkl/CMakeLists.txt
+  source_files_inspected:
+  - tfcc_runtime/main.cpp
+  - tfcc/core/allocators/tfcc_allocator.cpp
+  - tfcc/core/allocators/tfcc_allocator.h
+  - tfcc/core/allocators/tfcc_flexallocator.cpp
+  repository_tree:
+    status: captured
+    sha: 814568751dccd74638cee34a371bef0ccf739e72
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: TFCC is a C++ deep learning inference framework.
+  why_used: TFCC is a C++ deep learning inference framework.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Cuda
+    - CMake
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tfcc_runtime/main.cpp,
+    tfcc/core/allocators/tfcc_allocator.cpp, tfcc/core/allocators/tfcc_allocator.h, tfcc/core/allocators/tfcc_flexallocator.cpp'
+  setup_and_usage:
+  - 'Quick Start: The script generator.py can convert onnx model or tensorflow model to tfcc model. The docs Convert
+    ONNX Model and Convert TF Model show the details.'
+  - 'Quick Start: There is a simple way to load a model as following code:'
+  - 'Quick Start: // load tfcc model to a string.'
+  - 'Quick Start: std::string modelData = load_data_from_file(path);'
+  - 'Quick Start: tfcc::runtime::Model model(modelData);'
+  - 'Quick Start: Finally run the model'
+  - 'Quick Start: tfcc::runtime::data::Inputs inputs;'
+  - 'Quick Start: tfcc::runtime::data::Outputs outputs;'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/WeChat-TFCC/blob/master/README.md
+  path: README.md
+  blob_sha: 66f6512439ffaa76df1aa41b16bb7d1f12aba3bb
+  retrieved: true
+- type: manifest
+  path: samples/CMakeLists.txt
+  blob_sha: 61147d65db5d467e06e7fc359e7e05a10c8c4282
+  retrieved: true
+- type: manifest
+  path: tfcc/CMakeLists.txt
+  blob_sha: 3aff039a8b6a18844d732d09ce2daed089bd5795
+  retrieved: true
+- type: manifest
+  path: tfcc_runtime/CMakeLists.txt
+  blob_sha: 0eb96073233bcb1e55b8215cedb4d74073791600
+  retrieved: true
+- type: manifest
+  path: tfcc/core/CMakeLists.txt
+  blob_sha: 66f9f3c564cece715479f0ccad949124aeb6b610
+  retrieved: true
+- type: manifest
+  path: tfcc/cuda/CMakeLists.txt
+  blob_sha: 9bde0b8536d7c06b281709fb21503e146658fd43
+  retrieved: true
+- type: manifest
+  path: tfcc/mkl/CMakeLists.txt
+  blob_sha: 4924976349c0fbee673a2f6f71a86fb543d6b104
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 2272167
+    Python: 1326959
+    Cuda: 150645
+    CMake: 33426
+    C: 16126
+    Shell: 2137
+- type: Git tree
+  status: captured
+  sha: 814568751dccd74638cee34a371bef0ccf739e72
+  truncated: false
+- type: source_file
+  path: tfcc_runtime/main.cpp
+  blob_sha: 1fd55747a550c25e1ee619a5043379317dce3a08
+  retrieved: true
+- type: source_file
+  path: tfcc/core/allocators/tfcc_allocator.cpp
+  blob_sha: fcf39cd3028ccb561458862f72808f0c12f70b76
+  retrieved: true
+- type: source_file
+  path: tfcc/core/allocators/tfcc_allocator.h
+  blob_sha: 78a81dff51b92c014cb557364d7108989192bae7
+  retrieved: true
+- type: source_file
+  path: tfcc/core/allocators/tfcc_flexallocator.cpp
+  blob_sha: 208f38afd668c37c5a6e18e219fd357d76a67c73
+  retrieved: true

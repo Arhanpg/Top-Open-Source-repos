@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T09:07:46+00:00
+- Generated: 2026-12-17T09:05:38+00:00
 
 ## Project purpose
 
@@ -48,11 +48,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA/SkillEvaluator/blob/main/README.md
-- README SHA: cf5076034daf6ed29f99c48e37f34e27e127bc20
+- README SHA: 0c1620b91705c850a7d151802d5c147213ab6aba
 - Manifests: Dockerfile, Makefile, pyproject.toml, fern/package.json
 - Sampled source files: src/skillevaluator/registry_overlap/__main__.py, src/skillevaluator/reporting/cli.py, src/skillevaluator/__init__.py, src/skillevaluator/_ci_onboarding_all_tiers.py
 - Git tree state: captured
-- Evidence fingerprint: 7c01283560cd181cb926febf010463194d552eab3744c844b104e0600e0a13ac
+- Evidence fingerprint: 38561f81af81df35307b158bf8efb6c1c8851692f3cf123e977fdf95eaa32400
 
 ## Unverified / unknown
 

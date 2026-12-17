@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T02:45:39+00:00
+- Generated: 2026-12-17T09:04:06+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile
 - Sampled source files: integration/janitor/runner/main.go, integration/shared/scenarios/runner/main.go, main.go, pkg/apis/about/v1alpha1/clusterproperty_types.go
 - Git tree state: captured
-- Evidence fingerprint: 5b607ef6a8731b2654217595f028446d38e8e35a761368bdcfef11591d5eeca4
+- Evidence fingerprint: aa5ee995b2b11bd5f8c8a128bdb018e33aa6062cae71448b918373704706a077
 
 ## Unverified / unknown
 

@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:55:29+00:00'
+evidence_fingerprint: c6268512384b9fb183e1768acf1e12b7959445e889cf76548f98693d7a091dc9
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/crossnorm-selfnorm
+  repository_id: 395724167
+  url: https://github.com/amazon-science/crossnorm-selfnorm
+  description: CrossNorm and SelfNorm for Generalization under Distribution Shifts, ICCV 2021
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-09-10T22:27:16Z'
+  stars: 127
+  readme_url: https://github.com/amazon-science/crossnorm-selfnorm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: baabd8b5e3dd0f579df0bdf9965282808514eee3
+  manifest_paths: []
+  source_files_inspected:
+  - augmentations.py
+  - cifar.py
+  - cifar10-scripts/allconv/run-cn.sh
+  - cifar10-scripts/allconv/run-cnsn-augmix.sh
+  repository_tree:
+    status: captured
+    sha: 22d4a2403db5a4793efb3e284cbe5d205a0f388b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the official PyTorch implementation of our CNSN paper, in which we propose CrossNorm (CN) and
+    SelfNorm (SN), two simple, effective, and complementary normalization techniques to improve generalization robustness
+    under distribution shifts. @article{tang2021cnsn, title={CrossNorm and SelfNorm for Generalization under Distribution
+    Shifts}, author={Zhiqiang Tang, Yunhe Gao, Yi Zhu, Zhi Zhang, Mu Li, Dimitris Metaxas}, journal={arXiv preprint
+    arXiv:2102.02811}, year={2021} }
+  why_used: CrossNorm and SelfNorm for Generalization under Distribution Shifts, ICCV 2021
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: augmentations.py,
+    cifar.py, cifar10-scripts/allconv/run-cn.sh, cifar10-scripts/allconv/run-cnsn-augmix.sh'
+  setup_and_usage:
+  - 'Usage: We have included sample scripts in cifar10-scripts, cifar100-scripts, and imagenet-scripts.'
+  - 'Usage: For example, there are 5 scripts for CIFAR-100 and WideResNet:'
+  - 'Usage: 1. ./cifar100-scripts/wideresnet/run-cn.sh'
+  - 'Usage: 2. ./cifar100-scripts/wideresnet/run-sn.sh'
+  - 'Usage: 3. ./cifar100-scripts/wideresnet/run-cnsn.sh'
+  - 'Usage: 4. ./cifar100-scripts/wideresnet/run-cnsn-consist.sh (Use CNSN with JSD consistency regularization)'
+  - 'Usage: 5. ./cifar100-scripts/wideresnet/run-cnsn-augmix.sh (Use CNSN with AugMix)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/crossnorm-selfnorm/blob/main/README.md
+  path: README.md
+  blob_sha: baabd8b5e3dd0f579df0bdf9965282808514eee3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 244320
+    Shell: 34084
+- type: Git tree
+  status: captured
+  sha: 22d4a2403db5a4793efb3e284cbe5d205a0f388b
+  truncated: false
+- type: source_file
+  path: augmentations.py
+  blob_sha: fd6374267a4ca4083f8f8c80c44562cea6a1a310
+  retrieved: true
+- type: source_file
+  path: cifar.py
+  blob_sha: 944811935fa821d4062571fe232d7093a228f4bd
+  retrieved: true
+- type: source_file
+  path: cifar10-scripts/allconv/run-cn.sh
+  blob_sha: ac5b2e41b051dc0e8837de14b116a15ef90337f2
+  retrieved: true
+- type: source_file
+  path: cifar10-scripts/allconv/run-cnsn-augmix.sh
+  blob_sha: ce9be2c752ffdd493bc6fe675f2adf41a871ff90
+  retrieved: true

@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:54:49+00:00'
+evidence_fingerprint: dec5670c656ec9b9e09aa997820caa98792992f086d1cc3601b921c8c224a87c
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/pydcc
+  repository_id: 689980912
+  url: https://github.com/siemens/pydcc
+  description: PyDCC is a software library for reading and automated processing of digital calibration certificates
+    (DCCs).
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-24T12:13:33Z'
+  stars: 17
+  readme_url: https://github.com/siemens/pydcc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 889b86e27460b41cae8faee61ddfda7525b6fb8f
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - data/siliziumkugel_compressed.h
+  - dcc/__init__.py
+  - dcc/dcc.py
+  - dcc/dcc_xml_validator.py
+  repository_tree:
+    status: captured
+    sha: 4bf75d5005d4f444c1079b2adb9c4bbe64946667
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: PyDCC is an open-source project released under the MIT license, accelerating application development
+    for processing Digital Calibration Certificates (DCC), according to the official DCC release [3]. This collaborative
+    work was introduced by a talk given at the 2nd DCC conference [4]. Further, an introduction video [6] exists,
+    looking briefly at the contents of a DCC and demonstrating PyDCC's essential features by implementing an example
+    application from scratch. Note that to process DCC automatically, data within the DCC must follow particular
+    format requirements defined by Good Practice [5].
+  why_used: PyDCC is a software library for reading and automated processing of digital calibration certificates
+    (DCCs).
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data/siliziumkugel_compressed.h,
+    dcc/__init__.py, dcc/dcc.py, dcc/dcc_xml_validator.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/pydcc/blob/main/README.md
+  path: README.md
+  blob_sha: 889b86e27460b41cae8faee61ddfda7525b6fb8f
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: c502ce439477e1d86ea679b54318e567c355914b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 66878
+    C: 47993
+    Shell: 862
+- type: Git tree
+  status: captured
+  sha: 4bf75d5005d4f444c1079b2adb9c4bbe64946667
+  truncated: false
+- type: source_file
+  path: data/siliziumkugel_compressed.h
+  blob_sha: c12510b6ba0c0323aff068de0442bae5a9dc5ca8
+  retrieved: true
+- type: source_file
+  path: dcc/__init__.py
+  blob_sha: 0ebb1cf8c5a6b2383a08ad9a6cee81dba724421b
+  retrieved: true
+- type: source_file
+  path: dcc/dcc.py
+  blob_sha: 30dfaeec1ea1777aea0fc8d8a88c666fe8e78537
+  retrieved: true
+- type: source_file
+  path: dcc/dcc_xml_validator.py
+  blob_sha: cc6fe3e491648bd7c8ed1b475ce2f4e922a71f63
+  retrieved: true

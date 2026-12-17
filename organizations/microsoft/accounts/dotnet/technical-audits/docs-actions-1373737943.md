@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-11T11:15:24+00:00
+- Generated: 2026-12-17T08:59:47+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: docs-verifier/Dockerfile, ops-build-reporter/package.json, status-checker/package.json, dependabot-bot/src/dependabot-bot/Dockerfile
 - Sampled source files: dependabot-bot/src/dependabot-bot/Extensions/StringBuilderExtensions.cs, dependabot-bot/src/dependabot-bot/GlobalUsings.cs, dependabot-bot/src/dependabot-bot/Program.cs, dependabot-bot/src/dependabot-bot/Program.Regex.cs
 - Git tree state: captured
-- Evidence fingerprint: 9f850a83b3f83d34f78e474a183e0cfbfe29f55572b677b5243c214c1f9ef66a
+- Evidence fingerprint: 3364655b82ea1cf89e016b64ebca7cf03204968052a5c90ef74e71c14d26ff48
 
 ## Unverified / unknown
 

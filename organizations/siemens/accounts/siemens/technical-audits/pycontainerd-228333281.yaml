@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:51:58+00:00'
+evidence_fingerprint: 698c8b0461cb082d259603132e7ae13fb72a57ea25406912bd9648837fcd8625
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/pycontainerd
+  repository_id: 228333281
+  url: https://github.com/siemens/pycontainerd
+  description: Python bindings for containerd API
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-07T19:38:57Z'
+  stars: 34
+  readme_url: https://github.com/siemens/pycontainerd/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9f7f0abbed821c4d1c626c80d2f0fe07b8c5ae91
+  manifest_paths:
+  - Makefile
+  - api_1.2/Makefile
+  - api_1.2/setup.py
+  - api_1.3/Makefile
+  - api_1.3/setup.py
+  - api_1.4/Makefile
+  source_files_inspected:
+  - api_1.2/containerd/__init__.py
+  - api_1.2/containerd/events/container_pb2.py
+  - api_1.2/containerd/events/container_pb2_grpc.py
+  repository_tree:
+    status: captured
+    sha: ec93d1b6d85c6546c884fa10c7ece0809a8acbf3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides a Python3 API to containerd's (gRPC) API, directly generated from the [original
+    containerd .proto API definitions](https://github.com/containerd/containerd/tree/master/api). As it is generated
+    from the protocol files, this Python package does not aim to be a fully Pythonesque package. In consequence,
+    the usual idiosyncrasies of gRPC and protoc shine through.
+  why_used: Python bindings for containerd API
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api_1.2/containerd/__init__.py,
+    api_1.2/containerd/events/__init__.py, api_1.2/containerd/events/container_pb2.py, api_1.2/containerd/events/container_pb2_grpc.py'
+  setup_and_usage:
+  - 'Installation: Installation depends on your starting point:'
+  - 'Installation: 1. You get the packages from https://pypi.org/project/containerd'
+  - 'Installation: 2. You have a pycontainerd Python Wheel package (something like'
+  - 'Installation: containerd-x.y.z-py3-none-any.whl).'
+  - 'Installation: 3. You only have the source code (the result of cloning the git repository).'
+  - 'Installation from PyPI (AKA PIP): Simply let PIP install the latest release for the corresponding containerd
+    API version.'
+  - 'Installation from PyPI (AKA PIP): For example, for the container API version 1.5:'
+  - 'Installation from PyPI (AKA PIP): sudo pip3 install "containerd==1.5.*"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/pycontainerd/blob/master/README.md
+  path: README.md
+  blob_sha: 9f7f0abbed821c4d1c626c80d2f0fe07b8c5ae91
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 548320d18895c1eb89ac4e2466837141130d6bd2
+  retrieved: true
+- type: manifest
+  path: api_1.2/Makefile
+  blob_sha: de8c270cfec02c1c5b393aa0b70949a965cc6464
+  retrieved: true
+- type: manifest
+  path: api_1.2/setup.py
+  blob_sha: 11d5042bb500208252626c0778ebe2fa4dff4e36
+  retrieved: true
+- type: manifest
+  path: api_1.3/Makefile
+  blob_sha: de8c270cfec02c1c5b393aa0b70949a965cc6464
+  retrieved: true
+- type: manifest
+  path: api_1.3/setup.py
+  blob_sha: 11d5042bb500208252626c0778ebe2fa4dff4e36
+  retrieved: true
+- type: manifest
+  path: api_1.4/Makefile
+  blob_sha: de8c270cfec02c1c5b393aa0b70949a965cc6464
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 573614
+    Shell: 9388
+    Makefile: 5392
+- type: Git tree
+  status: captured
+  sha: ec93d1b6d85c6546c884fa10c7ece0809a8acbf3
+  truncated: false
+- type: source_file
+  path: api_1.2/containerd/__init__.py
+  blob_sha: dc991619deacc9c3ff19dc3108167ce2197dbad7
+  retrieved: true
+- type: source_file
+  path: api_1.2/containerd/events/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: api_1.2/containerd/events/container_pb2.py
+  blob_sha: 493b24ab00dcb7978cc664e1fa1ed8c98083a0aa
+  retrieved: true
+- type: source_file
+  path: api_1.2/containerd/events/container_pb2_grpc.py
+  blob_sha: 2daafffebfc817aefe8fcb96eaec25e65b3903e8
+  retrieved: true

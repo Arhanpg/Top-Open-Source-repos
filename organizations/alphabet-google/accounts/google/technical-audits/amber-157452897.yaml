@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T09:00:51+00:00'
+evidence_fingerprint: 19278753483f093dbb0916c4ebac127d33be878e142d0f67c1c8cae57d16f0b0
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/amber
+  repository_id: 157452897
+  url: https://github.com/google/amber
+  description: Amber is a multi-API shader test framework
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T19:17:46Z'
+  stars: 230
+  readme_url: https://github.com/google/amber/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 10c9c991b23bfd04d28e47434281601bccacdd68
+  manifest_paths:
+  - CMakeLists.txt
+  - android_gradle/build.gradle
+  - android_sample/CMakeLists.txt
+  - samples/CMakeLists.txt
+  - src/CMakeLists.txt
+  - third_party/CMakeLists.txt
+  source_files_inspected:
+  - android_gradle/app/src/androidTest/java/com/google/amber/AmberLauncher.java
+  - android_gradle/app/src/main/java/com/google/amber/Amber.java
+  - src/acceleration_structure.cc
+  - src/acceleration_structure.h
+  repository_tree:
+    status: captured
+    sha: 239b29b79e7ffed684351d479aac9453221d6e3a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amber is a multi-API shader test framework.
+  why_used: Amber is a multi-API shader test framework
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Shell
+    - CMake
+    - Vim Script
+    - Emacs Lisp
+    - C
+    - Makefile
+    - Java
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: android_gradle/app/src/androidTest/java/com/google/amber/AmberLauncher.java,
+    android_gradle/app/src/main/java/com/google/amber/Amber.java, src/acceleration_structure.cc, src/acceleration_structure.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/amber/blob/main/README.md
+  path: README.md
+  blob_sha: 10c9c991b23bfd04d28e47434281601bccacdd68
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 344959f650a0348d2593038780b82bcb87fe6506
+  retrieved: true
+- type: manifest
+  path: android_gradle/build.gradle
+  blob_sha: adbd4201c2bcbadf322d745c4aa12984468fbb6d
+  retrieved: true
+- type: manifest
+  path: android_sample/CMakeLists.txt
+  blob_sha: 18537717b8e60ca219f45060e1d0eea0e5029ce1
+  retrieved: true
+- type: manifest
+  path: samples/CMakeLists.txt
+  blob_sha: 29e9bb0287a9674767554e3aaef8baa907f3b0ab
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: 6fd64462ae50468f5da8f3c2e717bf46e0ef9e76
+  retrieved: true
+- type: manifest
+  path: third_party/CMakeLists.txt
+  blob_sha: 1fb000f8b787f66b2ec17533ef3d358abadae873
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1974479
+    Python: 47155
+    Shell: 40105
+    CMake: 27562
+    Vim Script: 5401
+    Emacs Lisp: 4778
+    C: 4730
+    Makefile: 4409
+    Java: 3124
+    CSS: 115
+- type: Git tree
+  status: captured
+  sha: 239b29b79e7ffed684351d479aac9453221d6e3a
+  truncated: false
+- type: source_file
+  path: android_gradle/app/src/androidTest/java/com/google/amber/AmberLauncher.java
+  blob_sha: ededf1dc088c29408e32d98685758886b3f7fea4
+  retrieved: true
+- type: source_file
+  path: android_gradle/app/src/main/java/com/google/amber/Amber.java
+  blob_sha: 008c5288d18d9017e8a0e2916140fae665c9a668
+  retrieved: true
+- type: source_file
+  path: src/acceleration_structure.cc
+  blob_sha: 4507b5e3413bb2b7960da7ec5bec58d75d5b9d9d
+  retrieved: true
+- type: source_file
+  path: src/acceleration_structure.h
+  blob_sha: 6ed9d8de50d6f5f5ed5f043aea45bd85118722b2
+  retrieved: true

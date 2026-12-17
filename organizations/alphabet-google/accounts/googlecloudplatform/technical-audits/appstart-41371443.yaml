@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T09:03:42+00:00'
+evidence_fingerprint: ccdfdf7f262b656d2820e697d99df5ccca0569b5e19c476423c95727313c5f08
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appstart
+  repository_id: 41371443
+  url: https://github.com/GoogleCloudPlatform/appstart
+  description: Tool for running a GAE MVM emulation environment.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-10-21T14:41:59Z'
+  stars: 12
+  readme_url: https://github.com/GoogleCloudPlatform/appstart/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 34c13093fef4ea3c7829bd6c544191a692005a33
+  manifest_paths:
+  - setup.py
+  - appstart/devappserver_init/Dockerfile
+  - appstart/pinger/Dockerfile
+  - tests/system_tests/Dockerfile
+  source_files_inspected:
+  - appstart/__init__.py
+  - appstart/cli/__init__.py
+  - appstart/cli/parsing.py
+  - appstart/cli/start_script.py
+  repository_tree:
+    status: captured
+    sha: 61386ee24261c550161bf90307ffea9e67b3899e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: appstart is a local tool that allows Managed VM applications to be deployed into a local Docker cluster
+    in which App Engine services such as Task Queues and Datastatore are emulated. It can be useful for advanced
+    users who wish to perform additional local testing before deploying applications to App Engine.
+  why_used: Tool for running a GAE MVM emulation environment.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: appstart/__init__.py,
+    appstart/cli/__init__.py, appstart/cli/parsing.py, appstart/cli/start_script.py'
+  setup_and_usage:
+  - 'Installation (Linux): From its root directory, appstart can be installed like so:'
+  - 'Installation (Linux): $ python setup.py sdist'
+  - 'Installation (Linux): $ sudo pip install dist/appstart-0.8.tar.gz'
+  - 'Usage: Before using appstart for the first time, run:'
+  - 'Usage: This generates a ''devappserver base image'', which Appstart will later use to'
+  - 'Usage: For a list of permissible command line options, you can run:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appstart/blob/master/README.md
+  path: README.md
+  blob_sha: 34c13093fef4ea3c7829bd6c544191a692005a33
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: b2f18baed176e4c9861d0d4c68dfde5aa2194e25
+  retrieved: true
+- type: manifest
+  path: appstart/devappserver_init/Dockerfile
+  blob_sha: 080f975bbe4fe7e55b20b44ddc42c56ca142c5c4
+  retrieved: true
+- type: manifest
+  path: appstart/pinger/Dockerfile
+  blob_sha: c4cdaa7b3681cca3cf9b4074c00d373285c3f842
+  retrieved: true
+- type: manifest
+  path: tests/system_tests/Dockerfile
+  blob_sha: 706ff12fd597b9bbdd17241feed5516dc55235c9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 199191
+    Shell: 967
+- type: Git tree
+  status: captured
+  sha: 61386ee24261c550161bf90307ffea9e67b3899e
+  truncated: false
+- type: source_file
+  path: appstart/__init__.py
+  blob_sha: fbb2bfff941d0d36d3126c46c6376a349c640824
+  retrieved: true
+- type: source_file
+  path: appstart/cli/__init__.py
+  blob_sha: b7bda524c9c377f9bd2139f09b99e0f7dba61d94
+  retrieved: true
+- type: source_file
+  path: appstart/cli/parsing.py
+  blob_sha: 3bb1adda1d5bd2b75f9948b2f49e3a317dbcfb0f
+  retrieved: true
+- type: source_file
+  path: appstart/cli/start_script.py
+  blob_sha: 2a21a60d6aca193239a142f5765a2c7eef27e046
+  retrieved: true

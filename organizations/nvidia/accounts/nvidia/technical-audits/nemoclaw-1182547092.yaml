@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-10T13:11:22+00:00'
-evidence_fingerprint: b9ec028713bef711d47495f5e555d9a3305ba7e0db5050dd668b8de874cc91c9
+generated_at: '2026-12-17T08:45:17+00:00'
+evidence_fingerprint: 9a4bc22462706736ab7c4e68f90fb0bf1c950b8d2018adeba1cbdffe9af4543e
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -10,50 +10,108 @@ repository_metadata:
   url: https://github.com/NVIDIA/NemoClaw
   description: Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell
     with managed inference
-  default_branch: main
+  default_branch: v1
   license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-06T08:01:42Z'
-  stars: 23156
-  readme_url: https://github.com/NVIDIA/NemoClaw/blob/main/README.md
+  pushed_at: '2026-12-13T11:28:35Z'
+  stars: 23203
+  readme_url: https://github.com/NVIDIA/NemoClaw/blob/v1/README.md
   readme_path: README.md
-  readme_sha: 0fd39113e28cc764e1a5c430d6bf37a8078f2224
-  manifest_paths: []
+  readme_sha: 52a1322c4b9ad9f34164336c2b680d770d8fefc4
+  manifest_paths:
+  - Cargo.toml
+  - crates/fabric-provider/Cargo.toml
+  - crates/nemoclaw-authoring/Cargo.toml
+  - crates/nemoclaw-backend/Cargo.toml
+  - crates/nemoclaw-build/Cargo.toml
+  - crates/nemoclaw-cli/Cargo.toml
   source_files_inspected:
-  - install.sh
-  - uninstall.sh
+  - crates/fabric-provider/src/lib.rs
+  - crates/fabric-provider/src/main.rs
+  - crates/nemoclaw-authoring/src/journey_state/resolver/mod.rs
+  - crates/nemoclaw-authoring/src/lib.rs
   repository_tree:
     status: captured
-    sha: 3a992194a0d1115c5475db5e0c9c77a1d8ba4372
+    sha: 2dde09c0847623edf41e4a785f866249ac5398cf
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: NemoClaw v1 (Agent Configs) is now the default branch of this repository, and NemoClaw Classic (v0) lives
-    on the v0 branch.
+  purpose: '> [!NOTE] > With Agent Configs, describe an agent deployment in YAML, then preview and apply it through
+    the CLI. > Understand Agent Configs or try the v0.1.0 first-deployment tutorial. > If you use NemoClaw v0, evaluate
+    NemoClaw Agent Configs in a separate deployment without changing the original.'
   why_used: Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with
     managed inference
   core_features: []
   technology_stack:
     languages:
-    - TypeScript
-    - Shell
-    - Python
-    - Dockerfile
-    - JavaScript
-    - PowerShell
-    - C
     - Rust
+    - HCL
+    - Dockerfile
+    - Python
+    - Shell
+    - HTML
     - CSS
     frameworks_and_libraries: []
-    dependencies: []
-    build_and_package_tools: []
+    dependencies:
+    - async-trait
+    - clap
+    - determinator
+    - flate2
+    - getrandom
+    - guppy
+    - ipnet
+    - jsonschema
+    - nemo-fabric-core
+    - nemoclaw-authoring
+    - nemoclaw-backend
+    - nemoclaw-discovery
+    - nemoclaw-docker
+    - nemoclaw-fabric
+    - nemoclaw-onboarding
+    - nemoclaw-openshell
+    - nemoclaw-runtime
+    - nemoclaw-sdk
+    - nemoclaw-test-fixtures
+    - nemoclaw-tofu
+    - object
+    - openshell-core
+    - openshell-provider
+    - pulldown-cmark
+    - pulldown-cmark-to-cmark
+    - quick-junit
+    - ratatui
+    - regex
+    - reqwest
+    - rustls
+    - schemars
+    - semver
+    - serde
+    - serde-saphyr
+    - serde_json
+    - serde_path_to_error
+    - sha2
+    - tar
+    - tempfile
+    - terminal_size
+    - tf-provider
+    - thiserror
+    - time
+    - tokio
+    - toml
+    - tonic
+    - url
+    - vt100
+    - zip
+    build_and_package_tools:
+    - Cargo manifest
     runtimes: []
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: install.sh, uninstall.sh'
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: crates/fabric-provider/src/lib.rs,
+    crates/fabric-provider/src/main.rs, crates/nemoclaw-authoring/src/journey_state/resolver/mod.rs, crates/nemoclaw-authoring/src/lib.rs'
   setup_and_usage: []
   limitations: []
   unknowns:
@@ -62,30 +120,60 @@ analysis:
   confidence: medium
 evidence_sources:
 - type: README
-  url: https://github.com/NVIDIA/NemoClaw/blob/main/README.md
+  url: https://github.com/NVIDIA/NemoClaw/blob/v1/README.md
   path: README.md
-  blob_sha: 0fd39113e28cc764e1a5c430d6bf37a8078f2224
+  blob_sha: 52a1322c4b9ad9f34164336c2b680d770d8fefc4
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: d9bccc67197973f03596c73c675a3a2fef1ebff2
+  retrieved: true
+- type: manifest
+  path: crates/fabric-provider/Cargo.toml
+  blob_sha: 2a604c7a108917b103be3ade102490c5c892b3ad
+  retrieved: true
+- type: manifest
+  path: crates/nemoclaw-authoring/Cargo.toml
+  blob_sha: 044446edc79f1695bd9bc9e5360f88943a82ee5c
+  retrieved: true
+- type: manifest
+  path: crates/nemoclaw-backend/Cargo.toml
+  blob_sha: b39dd6b2cce9e44f326018db7652d220d92df50f
+  retrieved: true
+- type: manifest
+  path: crates/nemoclaw-build/Cargo.toml
+  blob_sha: c6fc7e26d9e7790c8d6ba224c2b7c4aceb83b8c4
+  retrieved: true
+- type: manifest
+  path: crates/nemoclaw-cli/Cargo.toml
+  blob_sha: 4ca3b24f4a36be32bb2e501d91883d9ffb49ae05
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 69036888
-    Shell: 1920062
-    Python: 1330855
-    Dockerfile: 379776
-    JavaScript: 139282
-    PowerShell: 80161
-    C: 25876
-    Rust: 14976
-    CSS: 1695
+    Rust: 7707679
+    HCL: 344226
+    Dockerfile: 54685
+    Python: 40779
+    Shell: 19325
+    HTML: 2318
+    CSS: 1239
 - type: Git tree
   status: captured
-  sha: 3a992194a0d1115c5475db5e0c9c77a1d8ba4372
+  sha: 2dde09c0847623edf41e4a785f866249ac5398cf
   truncated: false
 - type: source_file
-  path: install.sh
-  blob_sha: 91f420d171bc7b85808ba83c663c3010a1767d33
+  path: crates/fabric-provider/src/lib.rs
+  blob_sha: 159a655249c54d993df0c3b4469f5f5138cb7fec
   retrieved: true
 - type: source_file
-  path: uninstall.sh
-  blob_sha: 8720f320594451a3e033806b69018ac0dad2ad65
+  path: crates/fabric-provider/src/main.rs
+  blob_sha: 0c9b594bf3b9ecbe1956bba1a7d15c777af94e32
+  retrieved: true
+- type: source_file
+  path: crates/nemoclaw-authoring/src/journey_state/resolver/mod.rs
+  blob_sha: 102687e242a2551e80a5a7e3722ebaee9f5c3291
+  retrieved: true
+- type: source_file
+  path: crates/nemoclaw-authoring/src/lib.rs
+  blob_sha: 7fac385c0435ba14da10751481bd01dac0492a91
   retrieved: true

@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T09:05:26+00:00'
+evidence_fingerprint: ddc38d1010b7607267c45b51146a79f5f0034ec6d776b4eabba98323d65506b5
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Alympics
+  repository_id: 718418838
+  url: https://github.com/microsoft/Alympics
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-23T05:39:49Z'
+  stars: 79
+  readme_url: https://github.com/microsoft/Alympics/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 93b0d52d4f70f78363aeef97cc1068e4bdfee5cc
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - k-reasoning/G08A/main.py
+  - k-reasoning/SAG/main.py
+  - src/Alympics.py
+  - src/run.py
+  repository_tree:
+    status: captured
+    sha: 37a98e19dacd275e07b03c1847f5906deb25431a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Alympics** is a platform that leverages Large Language Model (LLM) agents to facilitate investigations
+    in game theory.'
+  why_used: '**Alympics** is a platform that leverages Large Language Model (LLM) agents to facilitate investigations
+    in game theory.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - altgraph
+    - future
+    - macholib
+    - pip
+    - setuptools
+    - six
+    - wheel
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: k-reasoning/G08A/main.py,
+    k-reasoning/SAG/main.py, src/Alympics.py, src/run.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Alympics/blob/main/README.md
+  path: README.md
+  blob_sha: 93b0d52d4f70f78363aeef97cc1068e4bdfee5cc
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e88e3db5913d7cf1d5c782456b213e68f06469fc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 121587
+    Shell: 254
+- type: Git tree
+  status: captured
+  sha: 37a98e19dacd275e07b03c1847f5906deb25431a
+  truncated: false
+- type: source_file
+  path: k-reasoning/G08A/main.py
+  blob_sha: 1f037b5e1cfb4c14c566af579768c6e1336a944a
+  retrieved: true
+- type: source_file
+  path: k-reasoning/SAG/main.py
+  blob_sha: b14d87b6177a36ad283b0c70e04a051b43a68097
+  retrieved: true
+- type: source_file
+  path: src/Alympics.py
+  blob_sha: 86b969e92bd4ec1d8f0a18611279132a8ec059e7
+  retrieved: true
+- type: source_file
+  path: src/run.py
+  blob_sha: bca53da780abcd3a8b667a82df4e4073b9661839
+  retrieved: true

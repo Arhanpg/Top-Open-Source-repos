@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T08:49:02+00:00
+- Generated: 2026-12-17T08:42:01+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: versioning/pyproject.toml, dev/integration/pyproject.toml, dev/microsoft-agents-hosting-testing/pyproject.toml, libraries/microsoft-agents-activity/pyproject.toml, libraries/microsoft-agents-activity/setup.py, libraries/microsoft-agents-authentication-entra-auth-sidecar/pyproject.toml
 - Sampled source files: dev/microsoft-agents-hosting-testing/microsoft_agents/hosting/testing/presets/basic/my_agent/src/main.py, test_samples/agentic-test/src/main.py, test_samples/compat/dialogs/complex_dialog/src/main.py, test_samples/compat/dialogs/custom_dialogs/src/main.py
 - Git tree state: captured
-- Evidence fingerprint: 1a9ddbb841c738d612f1aeac2dcc6a96b7ae6a3ae34c6b70ce142933136afde6
+- Evidence fingerprint: 72c7d47749bbf648d32092ad41b492fc9df5591f859dfc23ddee8b63b486b719
 
 ## Unverified / unknown
 

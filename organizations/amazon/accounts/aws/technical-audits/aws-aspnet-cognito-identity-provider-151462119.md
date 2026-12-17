@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T13:15:54+00:00
+- Generated: 2026-12-17T08:46:45+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: samples/Samples/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js, samples/Samples/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js, src/Amazon.AspNetCore.Identity.Cognito/CognitoAttribute.cs, src/Amazon.AspNetCore.Identity.Cognito/CognitoAttributeFilterType.cs
 - Git tree state: captured
-- Evidence fingerprint: 958c10a31587de0f953aa98f2e56331896d99814890ba6455c68ad81e150ef97
+- Evidence fingerprint: 8bb946ad7016af7885469db6207b884795df3be365710de2d743613369bca392
 
 ## Unverified / unknown
 

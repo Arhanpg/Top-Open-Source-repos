@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:45:01+00:00'
+evidence_fingerprint: 827878cf337149ef0b635c04bd36478f50d9ea834f9264f9f2b684c971ebc322
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AirSim-NeurIPS2019-Drone-Racing
+  repository_id: 194754807
+  url: https://github.com/microsoft/AirSim-NeurIPS2019-Drone-Racing
+  description: Drone Racing @ NeurIPS 2019, built on Microsoft AirSim
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-12T23:58:26Z'
+  stars: 395
+  readme_url: https://github.com/microsoft/AirSim-NeurIPS2019-Drone-Racing/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 82e235bdbfbeaec0a502ba879b1bd94217f40255
+  manifest_paths:
+  - docker/Dockerfile
+  source_files_inspected:
+  - baselines/baseline_racer.py
+  - baselines/baseline_racer_gtp.py
+  - baselines/baseline_racer_image_benchmarker.py
+  - baselines/generate_settings_file.py
+  repository_tree:
+    status: captured
+    sha: dc3edb455c346f92e4a979768679c16c7aa34b80
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Note: This repository is not being maintained any more. Please use AirSim Drone Racing Lab.**'
+  why_used: Drone Racing @ NeurIPS 2019, built on Microsoft AirSim
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: baselines/baseline_racer.py,
+    baselines/baseline_racer_gtp.py, baselines/baseline_racer_image_benchmarker.py, baselines/generate_settings_file.py'
+  setup_and_usage:
+  - 'Quickstart: - Competition guidelines'
+  - 'Quickstart: - Linux and Windows Binaries'
+  - 'Quickstart: - Python API, airsimneurips PyPI package'
+  - 'Quickstart: Note: If you use this repository in your research, please cite our pre-print, AirSim Drone Racing
+    Lab.'
+  - 'Quickstart: @article{madaan2020airsim,'
+  - 'Quickstart: title={AirSim Drone Racing Lab},'
+  - 'Quickstart: author={Madaan, Ratnesh and Gyde, Nicholas and Vemprala, Sai and Brown, Matthew and Nagami, Keiko
+    and Taubner, Tim and Cristofalo, Eric and Scaramuzza, Davide and Schwager, Mac and Kapoor, Ashish},'
+  - 'Quickstart: journal={arXiv preprint arXiv:2003.05654},'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AirSim-NeurIPS2019-Drone-Racing/blob/master/README.md
+  path: README.md
+  blob_sha: 82e235bdbfbeaec0a502ba879b1bd94217f40255
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 3e3862afb25c1fac5fe02fa684302e8a77e3e8d9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 62771
+    Shell: 5515
+    Dockerfile: 986
+- type: Git tree
+  status: captured
+  sha: dc3edb455c346f92e4a979768679c16c7aa34b80
+  truncated: false
+- type: source_file
+  path: baselines/baseline_racer.py
+  blob_sha: 683da06a3925b8f18a6790a1ac91ac89721dc40e
+  retrieved: true
+- type: source_file
+  path: baselines/baseline_racer_gtp.py
+  blob_sha: 525193760267deac6721496f44e8a1211b1774a2
+  retrieved: true
+- type: source_file
+  path: baselines/baseline_racer_image_benchmarker.py
+  blob_sha: b17a53940c72ee559406e5a97ec0e6b4f20a4087
+  retrieved: true
+- type: source_file
+  path: baselines/generate_settings_file.py
+  blob_sha: 4810fd0306ea5d5ba1d5dab28008ce0874e2c01e
+  retrieved: true

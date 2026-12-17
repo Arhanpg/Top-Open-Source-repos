@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:52:13+00:00'
+evidence_fingerprint: 5dd6ac5551cdb6d9efa586b246090905209b81c4be684e23ee92cc57e4eab912
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/allocation-instrumenter
+  repository_id: 30677439
+  url: https://github.com/google/allocation-instrumenter
+  description: A Java agent that rewrites bytecode to instrument allocation sites
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T17:55:27Z'
+  stars: 491
+  readme_url: https://github.com/google/allocation-instrumenter/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c0865e5a00162a75d4a82595cc4f0f61e33d394e
+  manifest_paths: []
+  source_files_inspected:
+  - src/main/java/com/google/monitoring/runtime/instrumentation/AllocationClassAdapter.java
+  - src/main/java/com/google/monitoring/runtime/instrumentation/AllocationInstrumenter.java
+  - src/main/java/com/google/monitoring/runtime/instrumentation/AllocationMethodAdapter.java
+  - src/main/java/com/google/monitoring/runtime/instrumentation/AllocationRecorder.java
+  repository_tree:
+    status: captured
+    sha: c368009d03ee77b7483a30d745acc9131c177bdf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Allocation Instrumenter is a Java agent written using the [java.lang.instrument][] API and [ASM][].
+    Each allocation in your Java program is instrumented; a user-defined callback is invoked on each allocation.
+  why_used: A Java agent that rewrites bytecode to instrument allocation sites
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Starlark
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/monitoring/runtime/instrumentation/AllocationClassAdapter.java,
+    src/main/java/com/google/monitoring/runtime/instrumentation/AllocationInstrumenter.java, src/main/java/com/google/monitoring/runtime/instrumentation/AllocationMethodAdapter.java,
+    src/main/java/com/google/monitoring/runtime/instrumentation/AllocationRecorder.java'
+  setup_and_usage:
+  - 'Basic usage: In order to write your own allocation tracking code, you have to implement the'
+  - 'Basic usage: Sampler interface and pass an instance of that to'
+  - 'Basic usage: AllocationRecorder.addSampler():'
+  - 'Basic usage: AllocationRecorder.addSampler(new Sampler() {'
+  - 'Basic usage: public void sampleAllocation(int count, String desc, Object newObj, long size) {'
+  - 'Basic usage: System.out.println("I just allocated the object " + newObj +'
+  - 'Basic usage: " of type " + desc + " whose size is " + size);'
+  - 'Basic usage: if (count != -1) { System.out.println("It''s an array of size " + count); }'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/allocation-instrumenter/blob/master/README.md
+  path: README.md
+  blob_sha: c0865e5a00162a75d4a82595cc4f0f61e33d394e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 89804
+    Starlark: 17393
+    Shell: 2993
+- type: Git tree
+  status: captured
+  sha: c368009d03ee77b7483a30d745acc9131c177bdf
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/monitoring/runtime/instrumentation/AllocationClassAdapter.java
+  blob_sha: 64495c5be0a97c734b90e2e7e318f597f90d644c
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/monitoring/runtime/instrumentation/AllocationInstrumenter.java
+  blob_sha: e75cec0d5c85978cada713ef9c6ef8cfb64260d4
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/monitoring/runtime/instrumentation/AllocationMethodAdapter.java
+  blob_sha: 1f8dd83b872d29d66d7ea587e95ad683be5db171
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/monitoring/runtime/instrumentation/AllocationRecorder.java
+  blob_sha: 03537e425335ef2d2b528e1124dd5957bb56e0d0
+  retrieved: true

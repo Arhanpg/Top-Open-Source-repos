@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T13:01:39+00:00
+- Generated: 2026-12-17T08:51:33+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile, api/go.mod, api/Makefile
 - Sampled source files: main.go, .github/scripts/release/create_changelog.sh, .github/scripts/release/draft_release.sh, .github/scripts/release/get_release_by_tag.sh
 - Git tree state: captured
-- Evidence fingerprint: ab662c86fa87a164f317f55e5d36f8b39af59f228a6b551df6baebe1844bd587
+- Evidence fingerprint: acb3b489d58327276a7008f4a642d2a3c044c6a5ca9954060d74d18eb8fb565c
 
 ## Unverified / unknown
 

@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-17T01:57:35+00:00
+Updated: 2026-12-17T09:06:23+00:00
 
 ## Status counts
 
-- evidence_only: 146
+- evidence_only: 155
 
 ## Repository dossiers
 
@@ -71,7 +71,16 @@ Updated: 2026-12-17T01:57:35+00:00
 | agentic-workflows-slm-on-inf-883869820 | evidence_only | [agentic-workflows-slm-on-inf-883869820.md](agentic-workflows-slm-on-inf-883869820.md) | [agentic-workflows-slm-on-inf-883869820.yaml](agentic-workflows-slm-on-inf-883869820.yaml) |
 | agents4energy-870320982 | evidence_only | [agents4energy-870320982.md](agents4energy-870320982.md) | [agents4energy-870320982.yaml](agents4energy-870320982.yaml) |
 | agentsforbedrock-retailagent-716266311 | evidence_only | [agentsforbedrock-retailagent-716266311.md](agentsforbedrock-retailagent-716266311.md) | [agentsforbedrock-retailagent-716266311.yaml](agentsforbedrock-retailagent-716266311.yaml) |
+| agile-satcom-ground-ec2-f2-891629164 | evidence_only | [agile-satcom-ground-ec2-f2-891629164.md](agile-satcom-ground-ec2-f2-891629164.md) | [agile-satcom-ground-ec2-f2-891629164.yaml](agile-satcom-ground-ec2-f2-891629164.yaml) |
 | ai-agents-for-education-852983045 | evidence_only | [ai-agents-for-education-852983045.md](ai-agents-for-education-852983045.md) | [ai-agents-for-education-852983045.yaml](ai-agents-for-education-852983045.yaml) |
+| ai-based-windturbine-inspection-blogpost-366782855 | evidence_only | [ai-based-windturbine-inspection-blogpost-366782855.md](ai-based-windturbine-inspection-blogpost-366782855.md) | [ai-based-windturbine-inspection-blogpost-366782855.yaml](ai-based-windturbine-inspection-blogpost-366782855.yaml) |
+| ai-chat-accelerator-823849889 | evidence_only | [ai-chat-accelerator-823849889.md](ai-chat-accelerator-823849889.md) | [ai-chat-accelerator-823849889.yaml](ai-chat-accelerator-823849889.yaml) |
+| ai-credit-fraud-workflow-884345980 | evidence_only | [ai-credit-fraud-workflow-884345980.md](ai-credit-fraud-workflow-884345980.md) | [ai-credit-fraud-workflow-884345980.yaml](ai-credit-fraud-workflow-884345980.yaml) |
+| ai-digital-pathology-891161404 | evidence_only | [ai-digital-pathology-891161404.md](ai-digital-pathology-891161404.md) | [ai-digital-pathology-891161404.yaml](ai-digital-pathology-891161404.yaml) |
+| ai-frontend-883295785 | evidence_only | [ai-frontend-883295785.md](ai-frontend-883295785.md) | [ai-frontend-883295785.yaml](ai-frontend-883295785.yaml) |
+| ai-ml-sagemaker-multi-model-pipeline-489203434 | evidence_only | [ai-ml-sagemaker-multi-model-pipeline-489203434.md](ai-ml-sagemaker-multi-model-pipeline-489203434.md) | [ai-ml-sagemaker-multi-model-pipeline-489203434.yaml](ai-ml-sagemaker-multi-model-pipeline-489203434.yaml) |
+| ai-ops-with-amazon-q-business-865986714 | evidence_only | [ai-ops-with-amazon-q-business-865986714.md](ai-ops-with-amazon-q-business-865986714.md) | [ai-ops-with-amazon-q-business-865986714.yaml](ai-ops-with-amazon-q-business-865986714.yaml) |
+| ai-powered-text-insights-536871613 | evidence_only | [ai-powered-text-insights-536871613.md](ai-powered-text-insights-536871613.md) | [ai-powered-text-insights-536871613.yaml](ai-powered-text-insights-536871613.yaml) |
 | ai-search-with-amazon-opensearch-service-539582988 | evidence_only | [ai-search-with-amazon-opensearch-service-539582988.md](ai-search-with-amazon-opensearch-service-539582988.md) | [ai-search-with-amazon-opensearch-service-539582988.yaml](ai-search-with-amazon-opensearch-service-539582988.yaml) |
 | ai21-on-aws-847918426 | evidence_only | [ai21-on-aws-847918426.md](ai21-on-aws-847918426.md) | [ai21-on-aws-847918426.yaml](ai21-on-aws-847918426.yaml) |
 | amazon-bedrock-agents-for-email-tasks-automation-854733447 | evidence_only | [amazon-bedrock-agents-for-email-tasks-automation-854733447.md](amazon-bedrock-agents-for-email-tasks-automation-854733447.md) | [amazon-bedrock-agents-for-email-tasks-automation-854733447.yaml](amazon-bedrock-agents-for-email-tasks-automation-854733447.yaml) |

@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:52:21+00:00'
+evidence_fingerprint: 2719d3965a402656382e8e52713eacb0f30a705d6576991402c87f28441c7868
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-websocketchat-java
+  repository_id: 10512892
+  url: https://github.com/GoogleCloudPlatform/appengine-websocketchat-java
+  description: A sample websocket chat with App Engine Java VM Runtime
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2015-11-25T03:07:16Z'
+  stars: 60
+  readme_url: https://github.com/GoogleCloudPlatform/appengine-websocketchat-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 73638b3e89aa2fa927a38e0d22cc3232e03f656a
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/google/appengine/demos/websocketchat/domain/ChatRoomParticipants.java
+  - src/main/java/com/google/appengine/demos/websocketchat/domain/WebSocketServerNode.java
+  - src/main/java/com/google/appengine/demos/websocketchat/message/ChatMessage.java
+  - src/main/java/com/google/appengine/demos/websocketchat/message/OutgoingMessage.java
+  repository_tree:
+    status: captured
+    sha: 024a09a11dd742e7750626a7a0fa8e3e8246a217
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: App Engine Java VM Runtime Websocket Chat Copyright (C) 2010-2015 Google Inc.
+  why_used: A sample websocket chat with App Engine Java VM Runtime
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - Java-WebSocket
+    - appengine-api-1.0-sdk
+    - appengine-api-stubs
+    - appengine-testing
+    - gcloud-maven-plugin
+    - gson
+    - guava
+    - jstl
+    - junit
+    - maven-compiler-plugin
+    - maven-war-plugin
+    - mockito-all
+    - objectify
+    - servlet-api
+    - websocketchat
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/appengine/demos/websocketchat/domain/ChatRoomParticipants.java,
+    src/main/java/com/google/appengine/demos/websocketchat/domain/WebSocketServerNode.java, src/main/java/com/google/appengine/demos/websocketchat/message/ChatMessage.java,
+    src/main/java/com/google/appengine/demos/websocketchat/message/OutgoingMessage.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/appengine-websocketchat-java/blob/master/README.md
+  path: README.md
+  blob_sha: 73638b3e89aa2fa927a38e0d22cc3232e03f656a
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 52b0fb9d9d47800adac934ef02dc44c207395066
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 47232
+    CSS: 2150
+- type: Git tree
+  status: captured
+  sha: 024a09a11dd742e7750626a7a0fa8e3e8246a217
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/appengine/demos/websocketchat/domain/ChatRoomParticipants.java
+  blob_sha: ae0ae991790b5c41065d0472c9761c5a34db16e2
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/appengine/demos/websocketchat/domain/WebSocketServerNode.java
+  blob_sha: 8871996de93c70888c3809cdb9861e14e20a4327
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/appengine/demos/websocketchat/message/ChatMessage.java
+  blob_sha: 2241626691c8390cb0fbee7d3d9a63c63d3955d3
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/appengine/demos/websocketchat/message/OutgoingMessage.java
+  blob_sha: 7b44b1ddb0c7f5d0a8cb2112b2448955a2c47b8c
+  retrieved: true

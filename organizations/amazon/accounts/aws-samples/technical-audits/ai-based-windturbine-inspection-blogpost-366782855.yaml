@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:43:57+00:00'
+evidence_fingerprint: d4ad5f07dc260927dfd595a87222b690f447a7aa8da5cddc574de669af2181d3
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/ai-based-windturbine-inspection-blogpost
+  repository_id: 366782855
+  url: https://github.com/aws-samples/ai-based-windturbine-inspection-blogpost
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-12T18:49:57Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/ai-based-windturbine-inspection-blogpost/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fd0a1f71e6ec8e2046c9b21876bf309474c80219
+  manifest_paths:
+  - SAM-repo/MyCustomRekognitionLambda/requirements.txt
+  - SAM-repo/MyDynamodbLambda/requirements.txt
+  source_files_inspected:
+  - SAM-repo/MyCustomRekognitionLambda/MyCustomRekognitionLambda.py
+  - SAM-repo/MyDynamodbLambda/MyDynamodbLambda.py
+  repository_tree:
+    status: captured
+    sha: 2395e40100ec11f25389c1742d6616ef59f4531f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides the example SAM (Serverless Application Model) template and two AWS Lambda functions
+    disucussed in the blog post AI Driven Visual Inspection of Wind Turbines based on Drones Pictures .
+  why_used: This repository provides the example SAM (Serverless Application Model) template and two AWS Lambda
+    functions disucussed in the blog post AI Driven Visual Inspection of Wind Turbines based on Drones Pictures
+    .
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: SAM-repo/MyCustomRekognitionLambda/MyCustomRekognitionLambda.py,
+    SAM-repo/MyDynamodbLambda/MyDynamodbLambda.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/ai-based-windturbine-inspection-blogpost/blob/main/README.md
+  path: README.md
+  blob_sha: fd0a1f71e6ec8e2046c9b21876bf309474c80219
+  retrieved: true
+- type: manifest
+  path: SAM-repo/MyCustomRekognitionLambda/requirements.txt
+  blob_sha: 663bd1f6a2ae02f29df59fb4963c17934034f731
+  retrieved: true
+- type: manifest
+  path: SAM-repo/MyDynamodbLambda/requirements.txt
+  blob_sha: 663bd1f6a2ae02f29df59fb4963c17934034f731
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3469
+- type: Git tree
+  status: captured
+  sha: 2395e40100ec11f25389c1742d6616ef59f4531f
+  truncated: false
+- type: source_file
+  path: SAM-repo/MyCustomRekognitionLambda/MyCustomRekognitionLambda.py
+  blob_sha: 914ef640ade8d7e4add2f9f84dc0b46c06f8328d
+  retrieved: true
+- type: source_file
+  path: SAM-repo/MyDynamodbLambda/MyDynamodbLambda.py
+  blob_sha: 154ebf9bf31f983355c62cb458bf02edc389a673
+  retrieved: true

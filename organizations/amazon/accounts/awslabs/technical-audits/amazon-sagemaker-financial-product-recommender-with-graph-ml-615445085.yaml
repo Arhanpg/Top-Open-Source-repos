@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:59:06+00:00'
+evidence_fingerprint: 167d48ec94347ad62d31ad41908c835d3f49a010e06fc05088dd64e9d089a075
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-sagemaker-financial-product-recommender-with-graph-ml
+  repository_id: 615445085
+  url: https://github.com/awslabs/amazon-sagemaker-financial-product-recommender-with-graph-ml
+  description: Financial Product Recommendation With Graph ML
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-23T14:17:17Z'
+  stars: 6
+  readme_url: https://github.com/awslabs/amazon-sagemaker-financial-product-recommender-with-graph-ml/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2eb3f52475d9597b4ebf277b8458e76b8f9c407a
+  manifest_paths:
+  - reco/requirements.txt
+  source_files_inspected:
+  - reco/00_prep_env.sh
+  - reco/explain.py
+  - reco/train.py
+  - reco/utils.py
+  repository_tree:
+    status: captured
+    sha: dbf2f9169441b689b5c17f18693b489ae4b8a4c2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Institutional investment managers are required by the US Securities and Exchange Commission (SEC) to
+    report their security holdings quarterly in form 13F. In this workshop we will use these public reports to deduct
+    aggregate trades by investors and build a trade recommendation model with graph machine learning.
+  why_used: Financial Product Recommendation With Graph ML
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - dgl
+    - dglke-0.1.0.dev0-py3-none-any.whl
+    - ogb
+    - scikit-learn
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: reco/00_prep_env.sh,
+    reco/explain.py, reco/train.py, reco/utils.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-sagemaker-financial-product-recommender-with-graph-ml/blob/main/README.md
+  path: README.md
+  blob_sha: 2eb3f52475d9597b4ebf277b8458e76b8f9c407a
+  retrieved: true
+- type: manifest
+  path: reco/requirements.txt
+  blob_sha: 37ba8c572be64162b8761b924d77575023e78798
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 203136
+    Python: 10041
+    Shell: 360
+- type: Git tree
+  status: captured
+  sha: dbf2f9169441b689b5c17f18693b489ae4b8a4c2
+  truncated: false
+- type: source_file
+  path: reco/00_prep_env.sh
+  blob_sha: 06ee2488248e7507bd41c982c1647327ddb4f500
+  retrieved: true
+- type: source_file
+  path: reco/explain.py
+  blob_sha: 5388bb95c2ccd8bd1a1215a06c7c8d46ffb5728c
+  retrieved: true
+- type: source_file
+  path: reco/train.py
+  blob_sha: c51cb4a64bae226c3852c024a2170170d04920bc
+  retrieved: true
+- type: source_file
+  path: reco/utils.py
+  blob_sha: d7b8b50a858968903e1c9f5459ba30bffdf27c83
+  retrieved: true

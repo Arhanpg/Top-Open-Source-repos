@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:58:50+00:00'
+evidence_fingerprint: d855b2ee8d883e6308a2e96cab5597f01770e79b8242535ae996ccde92813345
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/ai-ml-sagemaker-multi-model-pipeline
+  repository_id: 489203434
+  url: https://github.com/aws-samples/ai-ml-sagemaker-multi-model-pipeline
+  description: 'A SageMaker pipeline that generates a classification model and trains diabetic patients data from
+    S3 using Data Wrangler. The pipeline uses both an algorithm from a custom container and a SageMaker container. '
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-10-23T21:59:46Z'
+  stars: 8
+  readme_url: https://github.com/aws-samples/ai-ml-sagemaker-multi-model-pipeline/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 28a64ad19b3cb03c3d75e45b6780dc403a92ba8c
+  manifest_paths:
+  - container/Dockerfile
+  - sagemaker-pipeline/setup.py
+  source_files_inspected:
+  - container/build_and_push.sh
+  - container/decision_trees/predictor.py
+  - container/decision_trees/wsgi.py
+  - container/local_test/predict.sh
+  repository_tree:
+    status: captured
+    sha: d7527078a8679a5b366c5f9d1f9f629ee436314f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This project has two (2) components: (1) container - custom Docker image with custom Decision Tree algorithm
+    using scikit-learn with hyperpameter tuning support, and (2) sagemaker-pipeline - a SageMaker pipeline that
+    supports two (2) algorithms: XGBoost on SageMaker container and Decision Tree on custom container built from
+    the first component. The pipeline imports the data from an S3 bucket for ML training using SageMaker Data Wrangler.
+    The pipeline also supports SageMaker HyperParameter Tuning. The best performing model in terms of RPC is then
+    registered to the model registry, ready for inference deployment.'
+  why_used: A SageMaker pipeline that generates a classification model and trains diabetic patients data from S3
+    using Data Wrangler. The pipeline uses both an algorithm from a custom container and a SageMaker container.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: container/build_and_push.sh,
+    container/decision_trees/predictor.py, container/decision_trees/wsgi.py, container/local_test/predict.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: This sample code is not designed for production deployment out-of-the-box, so further security enhancements
+    may need to be added according to your own requirements before pushing to production. Security recommendations
+    include, but are not limited to, the following:'
+  - 'Security: - Use a more defined IAM permission for service roles'
+  - 'Security: - Use interface / gateway VPC endpoints to prevent communication traffic from traversing public network'
+  - 'Security: - Use S3 VPC endpoint policy which controls access to specified Amazon S3 buckets only'
+  - 'Security: AmazonSageMakerServiceCatalogProductsUseRole-diabetes with AmazonSageMakerFullAccess. This is required
+    as we are creating a custom SageMaker image.'
+  - 'Security: diabetes-project-with-mlops.ipynb and diabetes-project.ipynb have been tested in a SageMaker notebook
+    instance that is using a kernel with Python 3.7 installed. This SageMaker notebook is attached with an IAM role
+    with an in-line policy.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/ai-ml-sagemaker-multi-model-pipeline/blob/main/README.md
+  path: README.md
+  blob_sha: 28a64ad19b3cb03c3d75e45b6780dc403a92ba8c
+  retrieved: true
+- type: manifest
+  path: container/Dockerfile
+  blob_sha: 66350ad4cbd97e646dc3ad309c69a5d58d17f928
+  retrieved: true
+- type: manifest
+  path: sagemaker-pipeline/setup.py
+  blob_sha: 669d7b534688f58f9605f95a6cc7cd006e38a0a9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 63763
+    Python: 49012
+    Shell: 1884
+    Dockerfile: 1837
+- type: Git tree
+  status: captured
+  sha: d7527078a8679a5b366c5f9d1f9f629ee436314f
+  truncated: false
+- type: source_file
+  path: container/build_and_push.sh
+  blob_sha: 35c349b540128ead75676911210716df4608211a
+  retrieved: true
+- type: source_file
+  path: container/decision_trees/predictor.py
+  blob_sha: d779e47763d9568d5e4fdcb302a03e40ffc94c3b
+  retrieved: true
+- type: source_file
+  path: container/decision_trees/wsgi.py
+  blob_sha: 28840572086c7441c754c03ef8cf5e6cc744b8d6
+  retrieved: true
+- type: source_file
+  path: container/local_test/predict.sh
+  blob_sha: 4dea9d4e40f838abca27a8918322266e1d72cbe1
+  retrieved: true

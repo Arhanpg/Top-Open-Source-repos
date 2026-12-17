@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T09:06:02+00:00'
+evidence_fingerprint: ce33ef297334ce86acd0d40b37aaa58f10003d7d450565955345deb012c34cc0
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/python-smime-email
+  repository_id: 867639711
+  url: https://github.com/siemens/python-smime-email
+  description: Generate x509 SMIME signed emails with ease!
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T11:41:42Z'
+  stars: 5
+  readme_url: https://github.com/siemens/python-smime-email/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8acefe87ef371e0e64441322be8644161e694697
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - smime_email/__main__.py
+  - smime_email/__init__.py
+  repository_tree:
+    status: captured
+    sha: 93a9278621aa314184348f62527f09e1bb097404
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Generate x509 SMIME signed emails with ease!
+  why_used: Generate x509 SMIME signed emails with ease!
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - cryptography
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: smime_email/__main__.py,
+    smime_email/__init__.py'
+  setup_and_usage:
+  - 'Usage: 1. Generate the email raw content'
+  - 'Usage: SMIME_KEY = smime_email.load_key("key_path.pem")'
+  - 'Usage: SMIME_INTERMEDIATE = smime_email.load_certificates("intermediate_path.pem")'
+  - 'Usage: SMIME_CERT = smime_email.load_certificates("cert_path.pem")[0]'
+  - 'Usage: email_raw_bytes = smime_email.get_smime_attachment_content(data, SMIME_KEY, SMIME_INTERMEDIATE, SMIME_CERT)'
+  - 'Usage: 1. Send it using any email library you like. Here is an example as Django email backend'
+  - 'Usage: email_raw_bytes = smime_email.get_smime_attachment_content(data, SMIME_KEY, SMIME_INTERMEDIATE, SMIME_CERT)'
+  - 'Usage: class EmailBackend(BaseEmailBackend):'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/python-smime-email/blob/main/README.md
+  path: README.md
+  blob_sha: 8acefe87ef371e0e64441322be8644161e694697
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: b29bee00232ef1dff74f9f151f46efdd06bcc686
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 11671
+- type: Git tree
+  status: captured
+  sha: 93a9278621aa314184348f62527f09e1bb097404
+  truncated: false
+- type: source_file
+  path: smime_email/__main__.py
+  blob_sha: a74c5b58608dc8446c9d102dea31df93d91e555c
+  retrieved: true
+- type: source_file
+  path: smime_email/__init__.py
+  blob_sha: 4fb79ebcec2ef3d528401a070ef03e861d373e0d
+  retrieved: true

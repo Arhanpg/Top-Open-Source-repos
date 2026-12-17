@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:50:17+00:00'
+evidence_fingerprint: 659be4c7d7e6f312bfac07ed2ee7cfe001a4c33eb99707b3bbe038988c59e25d
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-s3-step-functions-ingestion-orchestration
+  repository_id: 195111152
+  url: https://github.com/awslabs/amazon-s3-step-functions-ingestion-orchestration
+  description: Design pattern for orchestrating an incremental data ingestion pipeline using AWS Step Functions
+    from an on premise location into an Amazon S3 datalake bucket
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-07-24T17:48:16Z'
+  stars: 30
+  readme_url: https://github.com/awslabs/amazon-s3-step-functions-ingestion-orchestration/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8dd94f1c87374501e2cb2baf393ef6923c12b4c2
+  manifest_paths: []
+  source_files_inspected:
+  - aws-glue-etl-job1.py
+  - ba/bootstrap-emr-step.sh
+  - ba/bootstrap-emr.sh
+  - cfn/execute-create-stack.sh
+  repository_tree:
+    status: captured
+    sha: b7a11cf33156cd863a322179f2911680e33e522f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A datalake is a centralized repository that allows you to store structured and unstructured data at any
+    scale. Business organizations require datalake because it has been shown that those organizations with datalake
+    are able to retrieve and use actionable business intelligence from their lakes and outperform their peers. There
+    are four essential elements of a Datalake Analytics solution
+  why_used: Design pattern for orchestrating an incremental data ingestion pipeline using AWS Step Functions from
+    an on premise location into an Amazon S3 datalake bucket
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws-glue-etl-job1.py,
+    ba/bootstrap-emr-step.sh, ba/bootstrap-emr.sh, cfn/execute-create-stack.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-s3-step-functions-ingestion-orchestration/blob/master/README.md
+  path: README.md
+  blob_sha: 8dd94f1c87374501e2cb2baf393ef6923c12b4c2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 60355
+    Shell: 1620
+    JavaScript: 879
+- type: Git tree
+  status: captured
+  sha: b7a11cf33156cd863a322179f2911680e33e522f
+  truncated: false
+- type: source_file
+  path: aws-glue-etl-job1.py
+  blob_sha: 13702a0ec727255c498ac03c890001ddd714b91f
+  retrieved: true
+- type: source_file
+  path: ba/bootstrap-emr-step.sh
+  blob_sha: ae6075d702114da6ecb6518ce5207337d5f1ef50
+  retrieved: true
+- type: source_file
+  path: ba/bootstrap-emr.sh
+  blob_sha: 024aa4418e0531c0a4dd5974bffe7e30efe00788
+  retrieved: true
+- type: source_file
+  path: cfn/execute-create-stack.sh
+  blob_sha: ed45665ec46e2abaa95fe357f185b4f05b20439d
+  retrieved: true

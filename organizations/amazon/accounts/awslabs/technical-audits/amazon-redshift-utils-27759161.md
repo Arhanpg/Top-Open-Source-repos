@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T09:09:30+00:00
+- Generated: 2026-12-17T08:44:13+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, src/requirements.txt, src/ColumnEncodingUtility/requirements.txt, src/ManifestGenerator/requirements.txt, src/RedshiftAutomation/requirements.txt, src/SimpleReplay/requirements.txt
 - Sampled source files: src/SimpleReplay/api/app.py, src/SimpleReplay/gui/src/App.js, src/SimpleReplay/gui/src/index.js, src/AnalyzeVacuumUtility/analyze-vacuum-schema.py
 - Git tree state: captured
-- Evidence fingerprint: abac6b4165f2becdcad1a366f21ab6a224b4a305772ae7c3215522220ed4af32
+- Evidence fingerprint: 3d2f06aea0df7fd8254d2dc77753ef80475770ae8a600175d0567eeef4a75a1c
 
 ## Unverified / unknown
 

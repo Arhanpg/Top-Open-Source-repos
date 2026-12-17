@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T03:07:20+00:00
+- Generated: 2026-12-17T08:48:25+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, .devcontainer/Dockerfile, benchmark_data_tools/requirements.txt, benchmark_reporting_tools/requirements.txt, template_rendering/requirements.txt, presto/testing/requirements.txt
 - Sampled source files: scripts/workflow_status/lib/ai.py, scripts/workflow_status/lib/config.py, scripts/workflow_status/lib/formatting.py
 - Git tree state: captured
-- Evidence fingerprint: 2f82e2e6809a006e1bbe1d20181607c9f6b1d3786243f9f5e561b3f5696c4868
+- Evidence fingerprint: 9dc2ae31728d8e3230e81bf70dfc59801204ec66c3b81188594069cb7ecd36d6
 
 ## Unverified / unknown
 

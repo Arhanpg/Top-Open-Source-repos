@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-17T01:57:31+00:00
+Updated: 2026-12-17T09:06:18+00:00
 
 ## Status counts
 
-- evidence_only: 158
+- evidence_only: 167
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -144,6 +144,15 @@ Updated: 2026-12-17T01:57:31+00:00
 | appengine-sidecars-docker-44761145 | evidence_only | [appengine-sidecars-docker-44761145.md](appengine-sidecars-docker-44761145.md) | [appengine-sidecars-docker-44761145.yaml](appengine-sidecars-docker-44761145.yaml) |
 | appengine-symfony-starter-project-45557795 | evidence_only | [appengine-symfony-starter-project-45557795.md](appengine-symfony-starter-project-45557795.md) | [appengine-symfony-starter-project-45557795.yaml](appengine-symfony-starter-project-45557795.yaml) |
 | appengine-taskqueue-counter-17200793 | evidence_only | [appengine-taskqueue-counter-17200793.md](appengine-taskqueue-counter-17200793.md) | [appengine-taskqueue-counter-17200793.yaml](appengine-taskqueue-counter-17200793.yaml) |
+| appengine-tck-9394804 | evidence_only | [appengine-tck-9394804.md](appengine-tck-9394804.md) | [appengine-tck-9394804.yaml](appengine-tck-9394804.yaml) |
+| appengine-tensorboard-73750147 | evidence_only | [appengine-tensorboard-73750147.md](appengine-tensorboard-73750147.md) | [appengine-tensorboard-73750147.yaml](appengine-tensorboard-73750147.yaml) |
+| appengine-try-java-17999769 | evidence_only | [appengine-try-java-17999769.md](appengine-try-java-17999769.md) | [appengine-try-java-17999769.yaml](appengine-try-java-17999769.yaml) |
+| appengine-try-php-17999753 | evidence_only | [appengine-try-php-17999753.md](appengine-try-php-17999753.md) | [appengine-try-php-17999753.yaml](appengine-try-php-17999753.yaml) |
+| appengine-websocketchat-java-10512892 | evidence_only | [appengine-websocketchat-java-10512892.md](appengine-websocketchat-java-10512892.md) | [appengine-websocketchat-java-10512892.yaml](appengine-websocketchat-java-10512892.yaml) |
+| application-integration-management-toolkit-608435334 | evidence_only | [application-integration-management-toolkit-608435334.md](application-integration-management-toolkit-608435334.md) | [application-integration-management-toolkit-608435334.yaml](application-integration-management-toolkit-608435334.yaml) |
+| application-integration-samples-555495978 | evidence_only | [application-integration-samples-555495978.md](application-integration-samples-555495978.md) | [application-integration-samples-555495978.yaml](application-integration-samples-555495978.yaml) |
+| applied-ai-engineering-samples-683039317 | evidence_only | [applied-ai-engineering-samples-683039317.md](applied-ai-engineering-samples-683039317.md) | [applied-ai-engineering-samples-683039317.yaml](applied-ai-engineering-samples-683039317.yaml) |
+| appstart-41371443 | evidence_only | [appstart-41371443.md](appstart-41371443.md) | [appstart-41371443.yaml](appstart-41371443.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |
 | bq-otel-exporter-1438789232 | evidence_only | [bq-otel-exporter-1438789232.md](bq-otel-exporter-1438789232.md) | [bq-otel-exporter-1438789232.yaml](bq-otel-exporter-1438789232.yaml) |

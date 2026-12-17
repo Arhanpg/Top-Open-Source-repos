@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:48:49+00:00'
+evidence_fingerprint: 20caf42038551cb92415fa1fc5a11564b455a7e3fb714de9640fa844eb38c5c5
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/health-data-services-mission
+  repository_id: 632038847
+  url: https://github.com/SAP-samples/health-data-services-mission
+  description: Contains materials for the SAP Health Data Services for FHIR missions on SAP Discovery Center, including
+    the initial setup of the SAP Health Data Services for FHIR on SAP Business Technology Platform, a sample application,
+    and more.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-23T20:04:28Z'
+  stars: 5
+  readme_url: https://github.com/SAP-samples/health-data-services-mission/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d2ae6160cc6d1286ef1adfac687c901ffc5065bb
+  manifest_paths:
+  - mission-patient-list/approuter/package.json
+  - mission-patient-list/apps/patientlist/package.json
+  source_files_inspected:
+  - mission-patient-list/apps/patientlist/webapp/Component.js
+  - mission-patient-list/apps/patientlist/webapp/controller/App.controller.js
+  - mission-patient-list/apps/patientlist/webapp/controller/Patient.controller.js
+  - mission-patient-list/apps/patientlist/webapp/controller/PatientDetail.controller.js
+  repository_tree:
+    status: captured
+    sha: 9aedd8b5250653185a81dbf914dd5db8d99d1aa6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides an overview of the released and planned SAP Health Data Services for FHIR missions,
+    and includes content that can be reused by them.
+  why_used: Contains materials for the SAP Health Data Services for FHIR missions on SAP Discovery Center, including
+    the initial setup of the SAP Health Data Services for FHIR on SAP Business Technology Platform, a sample application,
+    and more.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sap/approuter'
+    - '@sap/ui5-builder-webide-extension'
+    - '@ui5/cli'
+    - bestzip
+    - eslint
+    - eslint-watch
+    - openui5-fhir
+    - rimraf
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mission-patient-list/apps/patientlist/webapp/Component.js,
+    mission-patient-list/apps/patientlist/webapp/controller/App.controller.js, mission-patient-list/apps/patientlist/webapp/controller/Patient.controller.js,
+    mission-patient-list/apps/patientlist/webapp/controller/PatientDetail.controller.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/health-data-services-mission/blob/main/README.md
+  path: README.md
+  blob_sha: d2ae6160cc6d1286ef1adfac687c901ffc5065bb
+  retrieved: true
+- type: manifest
+  path: mission-patient-list/approuter/package.json
+  blob_sha: fdd0cc194bde89cc9f6011b622edb84a8923efe5
+  retrieved: true
+- type: manifest
+  path: mission-patient-list/apps/patientlist/package.json
+  blob_sha: 53992323fe68e16d2a93a65a225a0de912326d1f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 5563
+    HTML: 736
+    CSS: 35
+- type: Git tree
+  status: captured
+  sha: 9aedd8b5250653185a81dbf914dd5db8d99d1aa6
+  truncated: false
+- type: source_file
+  path: mission-patient-list/apps/patientlist/webapp/Component.js
+  blob_sha: 45682840d91eb1d901f79726963f97b99b73ca16
+  retrieved: true
+- type: source_file
+  path: mission-patient-list/apps/patientlist/webapp/controller/App.controller.js
+  blob_sha: bdafe061966277e8dbe5faddf931b265e81adc83
+  retrieved: true
+- type: source_file
+  path: mission-patient-list/apps/patientlist/webapp/controller/Patient.controller.js
+  blob_sha: f860a8e072e21a19d056776dbb789b2024a9ad40
+  retrieved: true
+- type: source_file
+  path: mission-patient-list/apps/patientlist/webapp/controller/PatientDetail.controller.js
+  blob_sha: 9b84a3278d6b1b199b228236d77374e86884ff1a
+  retrieved: true

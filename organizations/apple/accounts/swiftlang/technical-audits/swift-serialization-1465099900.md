@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T13:04:03+00:00
+- Generated: 2026-12-17T08:53:41+00:00
 
 ## Project purpose
 
@@ -52,11 +52,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Ben
 ## Evidence and provenance
 
 - README: https://github.com/swiftlang/swift-serialization/blob/main/README.md
-- README SHA: 18f012276296cb7b1bf12e94ac0172ec29392aa3
+- README SHA: 9469c5451dd53f2b067354b3c3ec9fd38c6031f4
 - Manifests: none
 - Sampled source files: Benchmarks/Benchmarks/JSON/Catalog.swift, Benchmarks/Benchmarks/JSON/CatalogCommon.swift, Benchmarks/Benchmarks/JSON/CoordinateFormat.swift, Benchmarks/Benchmarks/JSON/CoordinateFormatCommon.swift
 - Git tree state: captured
-- Evidence fingerprint: 8d577ac4e670da17a1e95e0bfad2e0320e8b4c293dff1610452bbe54fd249f96
+- Evidence fingerprint: 13867c32011a5a3be180d5ea185f4e48f3f4b23ee0250c26648dde031e671c15
 
 ## Unverified / unknown
 

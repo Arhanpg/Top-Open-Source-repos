@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-10T13:17:39+00:00'
-evidence_fingerprint: fd68ea92c75942141d19ce7aea349d32cce1ae3075e49a48664d82429e09153e
+generated_at: '2026-12-17T08:48:18+00:00'
+evidence_fingerprint: f690ce29fc34268bbe8a7188d16e2b6067191c9b5fd163fb64dff46f35eb20a3
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -17,11 +17,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-05T01:10:52Z'
-  stars: 32
+  pushed_at: '2026-12-12T20:13:32Z'
+  stars: 38
   readme_url: https://github.com/NVIDIA/Nomos/blob/develop/README.md
   readme_path: README.md
-  readme_sha: d11c0cceb32565372e445100061448d687a43576
+  readme_sha: 9aecaae901207757e7e688602d946bd422b9bc53
   manifest_paths:
   - pyproject.toml
   - agent_signup/requirements.txt
@@ -36,7 +36,7 @@ repository_metadata:
   - integrations/openshell/tools/test-destination/src/test_destination/server.py
   repository_tree:
     status: captured
-    sha: 7c548a144e451d81bdeb60c5fbd5a446587166b1
+    sha: 9d1f1bc20c2eee67cc79d8988d93d11e45bafd17
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -54,18 +54,20 @@ analysis:
     - Shell
     - JavaScript
     - CSS
+    - Open Policy Agent
     - HTML
     - Go Template
-    - Open Policy Agent
     - Dockerfile
     - Makefile
     - PLpgSQL
     frameworks_and_libraries: []
     dependencies:
     - anyio
+    - click
     - cryptography
     - fastapi
     - httpx
+    - jsonschema
     - mcp
     - psycopg
     - pydantic
@@ -74,6 +76,7 @@ analysis:
     - python-multipart
     - pyyaml
     - redis
+    - referencing
     - starlette
     - uvicorn
     build_and_package_tools:
@@ -95,9 +98,8 @@ analysis:
   - 'Contributing, security and license: additional third-party open source software. Review their license terms
     before'
   - 'Contributing, security and license: use; see LICENSE-THIRD-PARTY.'
-  - 'Contributing, security and license: Nomos is built for integration with NVIDIA NeMo Agent Toolkit and speaks
-    MCP for'
-  - 'Contributing, security and license: broad agent compatibility. Its kernel follows John Lakos''s levelized design.'
+  - 'Contributing, security and license: Nomos speaks Streamable-HTTP MCP and gRPC for broad agent compatibility'
+  - 'Contributing, security and license: across frameworks. Its kernel follows John Lakos''s levelized design.'
   unknowns:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
@@ -106,11 +108,11 @@ evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/Nomos/blob/develop/README.md
   path: README.md
-  blob_sha: d11c0cceb32565372e445100061448d687a43576
+  blob_sha: 9aecaae901207757e7e688602d946bd422b9bc53
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: e505b1be31853527e01031aec096a528488494d6
+  blob_sha: 50d9b152e00a4850ec5f0a1f0ac336f04ef4adba
   retrieved: true
 - type: manifest
   path: agent_signup/requirements.txt
@@ -122,7 +124,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: deploy/Dockerfile
-  blob_sha: 0858a23fbb28889517f83321d1f1bc3a011e1e1b
+  blob_sha: ca6d7753a5bec555cfdf9246e57bc48006ad3ead
   retrieved: true
 - type: manifest
   path: monitor/requirements.txt
@@ -134,24 +136,24 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 4722588
+    Python: 6665043
     Rust: 230330
-    Shell: 197026
-    JavaScript: 107474
+    Shell: 203385
+    JavaScript: 107895
     CSS: 46490
+    Open Policy Agent: 30755
     HTML: 30189
-    Go Template: 25198
-    Open Policy Agent: 19469
-    Dockerfile: 7017
-    Makefile: 1536
+    Go Template: 25260
+    Dockerfile: 6935
+    Makefile: 2401
     PLpgSQL: 1342
 - type: Git tree
   status: captured
-  sha: 7c548a144e451d81bdeb60c5fbd5a446587166b1
+  sha: 9d1f1bc20c2eee67cc79d8988d93d11e45bafd17
   truncated: false
 - type: source_file
   path: demo/server/main.py
-  blob_sha: 99d200969f4bf0c9a976a0bc62102346176c5449
+  blob_sha: e008342959b87f90799f9910acfb443341a5b15f
   retrieved: true
 - type: source_file
   path: integrations/openshell/src/lib.rs

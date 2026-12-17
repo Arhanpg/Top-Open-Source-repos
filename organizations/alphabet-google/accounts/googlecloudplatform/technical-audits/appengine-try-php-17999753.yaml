@@ -1,0 +1,67 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:49:21+00:00'
+evidence_fingerprint: 7cb40794da7a467aa095656fe0b24910ea2a419dc1bbf480d3f66fd57a11aa77
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/appengine-try-php
+  repository_id: 17999753
+  url: https://github.com/GoogleCloudPlatform/appengine-try-php
+  description: App Engine Getting Started with PHP runtime
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-04-22T23:23:50Z'
+  stars: 6
+  readme_url: null
+  readme_path: null
+  readme_sha: null
+  manifest_paths: []
+  source_files_inspected:
+  - helloworld.php
+  repository_tree:
+    status: captured
+    sha: 398d3ba74e6ada7ed540587b3a4cd0e23590bb4b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: App Engine Getting Started with PHP runtime
+  why_used: App Engine Getting Started with PHP runtime
+  core_features: []
+  technology_stack:
+    languages:
+    - PHP
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: helloworld.php'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: low
+evidence_sources:
+- type: README
+  url: null
+  path: null
+  blob_sha: null
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    PHP: 30
+- type: Git tree
+  status: captured
+  sha: 398d3ba74e6ada7ed540587b3a4cd0e23590bb4b
+  truncated: false
+- type: source_file
+  path: helloworld.php
+  blob_sha: ecd39024cc9c730d3314e50bea82d7180e46c5cc
+  retrieved: true

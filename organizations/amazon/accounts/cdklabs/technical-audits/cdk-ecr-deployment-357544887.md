@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:18:00+00:00
+- Generated: 2026-12-17T08:41:21+00:00
 
 ## Project purpose
 
@@ -60,7 +60,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, examples/Dockerfile, lambda-src/Dockerfile, lambda-src/go.mod, lambda-src/Makefile
 - Sampled source files: src/index.ts, lambda-src/main.go, .projenrc.ts, build-lambda.sh
 - Git tree state: captured
-- Evidence fingerprint: 2b98bab65a6800d8cd29b0f952db0de7e3491fe8e86ed739124d16cbe26ad3da
+- Evidence fingerprint: 5f7319712935ef51dd75a3eb402dfcfc5e0ae2f3d75fa081df0785ca624c1640
 
 ## Unverified / unknown
 

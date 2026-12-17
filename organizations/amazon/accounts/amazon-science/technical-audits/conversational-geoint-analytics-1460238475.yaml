@@ -1,0 +1,219 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:40:26+00:00'
+evidence_fingerprint: d6488183d5063ca6569aa3b27e06d5bb443f2c2a612bc09d26c559f13678eaa1
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/conversational-geoint-analytics
+  repository_id: 1460238475
+  url: https://github.com/amazon-science/conversational-geoint-analytics
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T16:00:48Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/conversational-geoint-analytics/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1fb1926545c8d78a635864c5627b305715202f2c
+  manifest_paths:
+  - Makefile
+  - package.json
+  - pyproject.toml
+  - requirements.txt
+  - packages/sbom-generator/pyproject.toml
+  - src/entmoot/pyproject.toml
+  source_files_inspected:
+  - packages/infrastructure/aws/lib/index.ts
+  - packages/ui/app/hooks/auth/index.ts
+  - packages/ui/app/lib/api/index.ts
+  - packages/ui/app/lib/logging/index.ts
+  repository_tree:
+    status: captured
+    sha: ff459e43e7287494ceaa343e3a98fc1f44fba415
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An intelligence analytics ecosystem for geospatial analysis workflows.
+  why_used: An intelligence analytics ecosystem for geospatial analysis workflows.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Shell
+    - PLpgSQL
+    - Go Template
+    - JavaScript
+    - Dockerfile
+    - Makefile
+    - CSS
+    - Jinja
+    - Smarty
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@axe-core/playwright'
+    - '@deck.gl/core'
+    - '@deck.gl/layers'
+    - '@deck.gl/react'
+    - '@eslint/js'
+    - '@next/eslint-plugin-next'
+    - '@playwright/test'
+    - '@tailwindcss/postcss'
+    - '@testing-library/dom'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/jest'
+    - '@types/jest-axe'
+    - '@types/js-yaml'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-syntax-highlighter'
+    - '@vitest/coverage-v8'
+    - ajv
+    - asyncpg
+    - autoprefixer
+    - aws-cdk
+    - boto3
+    - claude
+    - claude-code
+    - cloudpickle
+    - croniter
+    - cyclonedx-bom
+    - eslint
+    - eslint-plugin-react-hooks
+    - fangorn-heartwood
+    - fangorn-warden
+    - fastapi
+    - globals
+    - httpx
+    - jest
+    - jest-axe
+    - jest-environment-jsdom
+    - jinja2
+    - js-yaml
+    - jsdom
+    - maplibre-gl
+    - mcp
+    - networkx
+    - openapi-typescript
+    - postcss
+    - pydantic
+    - pyyaml
+    - react
+    - react-dom
+    - react-map-gl
+    - redis
+    - source-map-support
+    - strands-agents
+    - tailwindcss
+    - ts-jest
+    - ts-node
+    - tsx
+    - typescript
+    - typescript-eslint
+    - uvicorn
+    - vite
+    - vitest
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/infrastructure/aws/lib/index.ts,
+    packages/ui/app/hooks/auth/index.ts, packages/ui/app/lib/api/index.ts, packages/ui/app/lib/logging/index.ts'
+  setup_and_usage:
+  - 'Quick start: Fangorn runs as a whole platform in a local k3s cluster — that is the primary'
+  - 'Quick start: development environment, not an optional extra.'
+  - 'Quick start: **Linux x86_64 with passwordless sudo.** make build imports images via'
+  - 'Quick start: sudo k3s ctr and the port-forward helper uses setsid, so macOS needs a Linux'
+  - 'Quick start: VM or an EC2 instance.'
+  - 'Quick start: uv sync --all-packages --all-groups # both flags, always'
+  - 'Quick start: aws s3 mb s3://fangorn-dev-local-$USER # local dev uses REAL S3'
+  - 'Quick start: make setup-env # copies .env.template to .env'
+  limitations:
+  - 'Fangorn Platform: An intelligence analytics ecosystem for geospatial analysis workflows.'
+  - 'Fangorn Platform: This repository accompanies the paper'
+  - 'Fangorn Platform: Fangorn: A Conversational Platform for Geospatial Intelligence Analytics'
+  - 'Fangorn Platform: (ACM SIGSPATIAL 2026, Demo Track).'
+  - 'Fangorn Platform: This code is being released solely for academic and scientific reproducibility purposes,
+    in support of the methods and findings described in the associated publication. Pull requests are not being
+    accepted in order to maintain the code exactly as it was used in the paper.'
+  - 'Fangorn Platform: The code is licensed under CC-BY-NC-4.0 (see LICENSE).'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/conversational-geoint-analytics/blob/main/README.md
+  path: README.md
+  blob_sha: 1fb1926545c8d78a635864c5627b305715202f2c
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 24b2df7a396bdeabd03e1be618eaa83a060bd4c5
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 2ab3e79a485ae16d3f161ed65f97c49e4250bc41
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: e00a8c6518e204b2c0fce981c5c7a5a0c4345ce3
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e35951e6b899853e4cf8922b21f7c033f3121ea9
+  retrieved: true
+- type: manifest
+  path: packages/sbom-generator/pyproject.toml
+  blob_sha: b99097c76ad75cb5a9b9b025297bb8262a55c7f7
+  retrieved: true
+- type: manifest
+  path: src/entmoot/pyproject.toml
+  blob_sha: 3281c7f920ba3d5ccce5890a1f009d38bc79dc79
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 19585020
+    TypeScript: 7084122
+    Shell: 649348
+    PLpgSQL: 140095
+    Go Template: 93447
+    JavaScript: 82232
+    Dockerfile: 51653
+    Makefile: 42988
+    CSS: 30205
+    Jinja: 27125
+    Smarty: 13220
+    HTML: 10278
+- type: Git tree
+  status: captured
+  sha: ff459e43e7287494ceaa343e3a98fc1f44fba415
+  truncated: false
+- type: source_file
+  path: packages/infrastructure/aws/lib/index.ts
+  blob_sha: f729815e576e38812f97ef23032d1a5f03cc96ab
+  retrieved: true
+- type: source_file
+  path: packages/ui/app/hooks/auth/index.ts
+  blob_sha: 8f07780c47f5f61ba3c1e97cdbf3048abb6e56ab
+  retrieved: true
+- type: source_file
+  path: packages/ui/app/lib/api/index.ts
+  blob_sha: 458eb10f183562ca5217dc3240b8e2ff8b3c1b67
+  retrieved: true
+- type: source_file
+  path: packages/ui/app/lib/logging/index.ts
+  blob_sha: ae539033fde04c09f34eb9eadc3dd098e28e7ce4
+  retrieved: true

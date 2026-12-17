@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T09:07:46+00:00'
-evidence_fingerprint: 7c01283560cd181cb926febf010463194d552eab3744c844b104e0600e0a13ac
+generated_at: '2026-12-17T09:05:38+00:00'
+evidence_fingerprint: 38561f81af81df35307b158bf8efb6c1c8851692f3cf123e977fdf95eaa32400
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -17,11 +17,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-05T01:32:02Z'
-  stars: 4836
+  pushed_at: '2026-12-11T19:53:59Z'
+  stars: 4959
   readme_url: https://github.com/NVIDIA/SkillEvaluator/blob/main/README.md
   readme_path: README.md
-  readme_sha: cf5076034daf6ed29f99c48e37f34e27e127bc20
+  readme_sha: 0c1620b91705c850a7d151802d5c147213ab6aba
   manifest_paths:
   - Dockerfile
   - Makefile
@@ -34,7 +34,7 @@ repository_metadata:
   - src/skillevaluator/_ci_onboarding_all_tiers.py
   repository_tree:
     status: captured
-    sha: 390099a5ab9067298f98c19434d22b582c559043
+    sha: 3f7d767e52f21bc9c910424e8154879126782fe9
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -94,7 +94,7 @@ evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/SkillEvaluator/blob/main/README.md
   path: README.md
-  blob_sha: cf5076034daf6ed29f99c48e37f34e27e127bc20
+  blob_sha: 0c1620b91705c850a7d151802d5c147213ab6aba
   retrieved: true
 - type: manifest
   path: Dockerfile
@@ -106,7 +106,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: f33dd682854aa01da1202bab3257b45201684ae7
+  blob_sha: 4cc79268f0661e17de1246cda0e86a5f7e3d2aab
   retrieved: true
 - type: manifest
   path: fern/package.json
@@ -114,16 +114,16 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 27301749
-    Jinja: 426536
-    Shell: 13015
+    Python: 29032540
+    Jinja: 428646
+    Shell: 15795
     Standard ML: 7245
     JavaScript: 5341
     Dockerfile: 965
     Makefile: 252
 - type: Git tree
   status: captured
-  sha: 390099a5ab9067298f98c19434d22b582c559043
+  sha: 3f7d767e52f21bc9c910424e8154879126782fe9
   truncated: false
 - type: source_file
   path: src/skillevaluator/registry_overlap/__main__.py
@@ -131,11 +131,11 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: src/skillevaluator/reporting/cli.py
-  blob_sha: 9bbd7c7fa23d6bc7f913c484b704804d5bccc332
+  blob_sha: 63da6a643c07445fe74f4420ba581fda4a0eb253
   retrieved: true
 - type: source_file
   path: src/skillevaluator/__init__.py
-  blob_sha: c30fe54a736915d178a4f2c6168ac0c4bb7f922a
+  blob_sha: 803054c4eb55656d50a08d819e997eab5e2e76b9
   retrieved: true
 - type: source_file
   path: src/skillevaluator/_ci_onboarding_all_tiers.py

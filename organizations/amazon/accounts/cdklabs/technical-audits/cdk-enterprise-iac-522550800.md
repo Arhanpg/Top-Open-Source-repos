@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:31:12+00:00
+- Generated: 2026-12-17T08:53:25+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, test/constructs/ecsIsoServiceAutoscaler/resources/Dockerfile
 - Sampled source files: src/index.ts, src/constructs/ecsIsoServiceAutoscaler/ecsIsoServiceAutoscaler.ts, src/constructs/enterpriseDnsResolver/enterpriseDnsResolver.ts, src/constructs/populateProvidedVpc/populateProvidedVpc.ts
 - Git tree state: captured
-- Evidence fingerprint: 9e517fea218730fd2c579623d90b839825c3e279ec4c528915bc3bf51a5cde42
+- Evidence fingerprint: 2bac346aa2b4eda954bd0a51fa5fa89cbec7da4da74e3676d30c7b1d19306204
 
 ## Unverified / unknown
 

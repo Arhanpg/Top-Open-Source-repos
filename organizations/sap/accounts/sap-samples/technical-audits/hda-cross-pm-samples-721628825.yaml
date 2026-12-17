@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:45:50+00:00'
+evidence_fingerprint: 3e2ffb60948185dbc47ca84e4baeccafa19fb6d24f36ce11c66a7d3a904bf4cd
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/hda-cross-pm-samples
+  repository_id: 721628825
+  url: https://github.com/SAP-samples/hda-cross-pm-samples
+  description: 'Samples, tutorials, and use cases for SAP HANA database and analytics products, including SAP Datasphere,
+    SAP Analytics Cloud, and more. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T11:50:13Z'
+  stars: 19
+  readme_url: https://github.com/SAP-samples/hda-cross-pm-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9c25b8ac52e68dc7895add2a6452a2cb4da1b42e
+  manifest_paths: []
+  source_files_inspected:
+  - tutorials/partner-workshop-content/dsp_ml_flow_1/HanaML_DSP/constants.py
+  - tutorials/partner-workshop-content/dsp_ml_flow_1/HanaML_DSP/HANA_ML_Apply.py
+  - tutorials/partner-workshop-content/dsp_ml_flow_1/HanaML_DSP/HANA_ML_Train.py
+  - tutorials/sap-business-data-cloud-content/05_BDC_Databricks/Payment_delay_prediction/Solution/__create_AIC_secret.py
+  repository_tree:
+    status: captured
+    sha: d712aa09870d3f3c2e024c11c3af774b3ec87e17
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: 2017 Free Software Foundation Europe e.V.'
+  why_used: Samples, tutorials, and use cases for SAP HANA database and analytics products, including SAP Datasphere,
+    SAP Analytics Cloud, and more.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tutorials/partner-workshop-content/dsp_ml_flow_1/HanaML_DSP/constants.py,
+    tutorials/partner-workshop-content/dsp_ml_flow_1/HanaML_DSP/HANA_ML_Apply.py, tutorials/partner-workshop-content/dsp_ml_flow_1/HanaML_DSP/HANA_ML_Train.py,
+    tutorials/sap-business-data-cloud-content/05_BDC_Databricks/Payment_delay_prediction/Solution/__create_AIC_secret.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/hda-cross-pm-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 9c25b8ac52e68dc7895add2a6452a2cb4da1b42e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 21356498
+    Jupyter Notebook: 830210
+    Python: 15277
+- type: Git tree
+  status: captured
+  sha: d712aa09870d3f3c2e024c11c3af774b3ec87e17
+  truncated: false
+- type: source_file
+  path: tutorials/partner-workshop-content/dsp_ml_flow_1/HanaML_DSP/constants.py
+  blob_sha: 1ccb4ad14d7436d76aee37d1531a486c86cc0d14
+  retrieved: true
+- type: source_file
+  path: tutorials/partner-workshop-content/dsp_ml_flow_1/HanaML_DSP/HANA_ML_Apply.py
+  blob_sha: 74b3911b8dc6f91fd6561f8576cf4b2f37e8b2c3
+  retrieved: true
+- type: source_file
+  path: tutorials/partner-workshop-content/dsp_ml_flow_1/HanaML_DSP/HANA_ML_Train.py
+  blob_sha: 336e228938457343edb039956f93b43a69b98230
+  retrieved: true
+- type: source_file
+  path: tutorials/sap-business-data-cloud-content/05_BDC_Databricks/Payment_delay_prediction/Solution/__create_AIC_secret.py
+  blob_sha: 7a330689759700d71cb2da0f6611282bdf6c4f77
+  retrieved: true

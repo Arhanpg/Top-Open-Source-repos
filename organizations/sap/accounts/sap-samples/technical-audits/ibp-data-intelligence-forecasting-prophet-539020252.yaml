@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:57:38+00:00'
+evidence_fingerprint: f85db02ce1bfab90c701709366e611819a00548101f821d001a321f901c43b42
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/ibp-data-intelligence-forecasting-prophet
+  repository_id: 539020252
+  url: https://github.com/SAP-samples/ibp-data-intelligence-forecasting-prophet
+  description: Set up a seamless process where historical sales data in SAP Integrated Business Planning for Supply
+    Chain is used to calculate the statistical forecast via a forecasting algorithm based on Prophet implemented
+    in SAP Data Intelligence.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-09T07:02:50Z'
+  stars: 6
+  readme_url: https://github.com/SAP-samples/ibp-data-intelligence-forecasting-prophet/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 13b643c7cfe78796bbd49515287bba30116d5dd2
+  manifest_paths:
+  - dockerfiles/prophet/Dockerfile
+  source_files_inspected:
+  - subengines/demandForecasting/algorithms.py
+  repository_tree:
+    status: captured
+    sha: 496d3fbacaac51f582cee1e435c7b78f48352f32
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: By extending the forecasting capabilities of SAP Integrated Business Planning for Supply Chain (SAP IBP)
+    with SAP Data Intelligence in SAP BTP (SAP DI) you have the complete freedom in the choice of your forecasting
+    algorithm. This repository accompanies an SAP BTP mission which helps you to set up a seamless process where
+    historical sales data in SAP IBP is used to calculate the statistical forecast via a forecasting algorithm implemented
+    in SAP DI based on Prophet.
+  why_used: Set up a seamless process where historical sales data in SAP Integrated Business Planning for Supply
+    Chain is used to calculate the statistical forecast via a forecasting algorithm based on Prophet implemented
+    in SAP Data Intelligence.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: subengines/demandForecasting/algorithms.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/ibp-data-intelligence-forecasting-prophet/blob/main/README.md
+  path: README.md
+  blob_sha: 13b643c7cfe78796bbd49515287bba30116d5dd2
+  retrieved: true
+- type: manifest
+  path: dockerfiles/prophet/Dockerfile
+  blob_sha: 4bafb367a5316ba611ba38172047ee69d761922b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5348
+    Dockerfile: 219
+- type: Git tree
+  status: captured
+  sha: 496d3fbacaac51f582cee1e435c7b78f48352f32
+  truncated: false
+- type: source_file
+  path: subengines/demandForecasting/algorithms.py
+  blob_sha: 0b35ca0f11011700776bc324ed78b1eda4701108
+  retrieved: true

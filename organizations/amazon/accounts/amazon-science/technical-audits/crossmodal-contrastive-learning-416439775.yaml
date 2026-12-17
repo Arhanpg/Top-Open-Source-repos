@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:52:37+00:00'
+evidence_fingerprint: 61a70c61732865ff2f07cec1f3f043117669d313756071e23e8940b189dc8499
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/crossmodal-contrastive-learning
+  repository_id: 416439775
+  url: https://github.com/amazon-science/crossmodal-contrastive-learning
+  description: 'CrossCLR: Cross-modal Contrastive Learning For Multi-modal Video Representations, ICCV 2021'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-02-07T06:54:45Z'
+  stars: 61
+  readme_url: https://github.com/amazon-science/crossmodal-contrastive-learning/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 38511213fb94308ddc240c0b7140e52b4de07f63
+  manifest_paths: []
+  source_files_inspected:
+  - trainer/loss.py
+  repository_tree:
+    status: captured
+    sha: 91a12933cca990d7adcc7b95b4f0180cc3d91e82
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is the official implementation of paper:'
+  why_used: 'CrossCLR: Cross-modal Contrastive Learning For Multi-modal Video Representations, ICCV 2021'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: trainer/loss.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/crossmodal-contrastive-learning/blob/main/README.md
+  path: README.md
+  blob_sha: 38511213fb94308ddc240c0b7140e52b4de07f63
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4089
+- type: Git tree
+  status: captured
+  sha: 91a12933cca990d7adcc7b95b4f0180cc3d91e82
+  truncated: false
+- type: source_file
+  path: trainer/loss.py
+  blob_sha: b60bedbbf426729d8bff1dce194cdc3553b048c8
+  retrieved: true

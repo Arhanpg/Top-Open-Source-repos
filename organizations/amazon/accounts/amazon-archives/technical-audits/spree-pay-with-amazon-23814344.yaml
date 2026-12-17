@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:46:29+00:00'
+evidence_fingerprint: 8349fc6fc3e3858d869a51bef523e2415b4eb0e21dc9e85a2bc611882744cb7c
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/spree_pay_with_amazon
+  repository_id: 23814344
+  url: https://github.com/amazon-archives/spree_pay_with_amazon
+  description: Add Amazon Pay to your Spree Commerce Solution
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-02-28T20:21:30Z'
+  stars: 20
+  readme_url: https://github.com/amazon-archives/spree_pay_with_amazon/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1f9500b87f5242bdb85d8b4a3df46d9ae9db9a55
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - app/assets/javascripts/spree/backend/payments/new.js
+  - app/assets/javascripts/spree/backend/spree_amazon_payments.js
+  - app/assets/javascripts/spree/frontend/spree_amazon_payments.js
+  - app/controllers/spree/admin/amazon_controller.rb
+  repository_tree:
+    status: captured
+    sha: c169c550adece7e45249b3f0a3f19870ca32952b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: spree_pay_with_amazon ===================
+  why_used: Add Amazon Pay to your Spree Commerce Solution
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - HTML
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/assets/javascripts/spree/backend/payments/new.js,
+    app/assets/javascripts/spree/backend/spree_amazon_payments.js, app/assets/javascripts/spree/frontend/spree_amazon_payments.js,
+    app/controllers/spree/admin/amazon_controller.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/spree_pay_with_amazon/blob/master/README.md
+  path: README.md
+  blob_sha: 1f9500b87f5242bdb85d8b4a3df46d9ae9db9a55
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 6cda5f2f1185ebc6b4e96c412fea1e15e1f6dc20
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 40065
+    HTML: 17257
+    JavaScript: 2804
+    CSS: 939
+- type: Git tree
+  status: captured
+  sha: c169c550adece7e45249b3f0a3f19870ca32952b
+  truncated: false
+- type: source_file
+  path: app/assets/javascripts/spree/backend/payments/new.js
+  blob_sha: c16e779b9cfd2fee3fa22e23d4ee573784cbd29c
+  retrieved: true
+- type: source_file
+  path: app/assets/javascripts/spree/backend/spree_amazon_payments.js
+  blob_sha: 929603c4fda0185a88d0becbf78ff09be49ee301
+  retrieved: true
+- type: source_file
+  path: app/assets/javascripts/spree/frontend/spree_amazon_payments.js
+  blob_sha: 49f592b395157475fcfac8656cdfe42f9e7caab8
+  retrieved: true
+- type: source_file
+  path: app/controllers/spree/admin/amazon_controller.rb
+  blob_sha: 6b0f419983a7ec636293439665eafc6d24d47708
+  retrieved: true

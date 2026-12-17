@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T03:03:47+00:00
+- Generated: 2026-12-17T08:41:29+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, .devcontainer/Dockerfile
 - Sampled source files: Package.swift, Sources/FXAsyncSupport/AsyncProcess/ChunkSequence.swift, Sources/FXAsyncSupport/AsyncProcess/EOFSequence.swift, Sources/FXAsyncSupport/AsyncProcess/FileContentStream.swift
 - Git tree state: captured
-- Evidence fingerprint: ca6d3f3a13f7d40d30e6cc898c669a479d4a14469586c84b5464014ebb9e3479
+- Evidence fingerprint: 9f762938dffd259361a03dccb6ae367c6c419b1b9a4c9f6370b142ab1f63d3a3
 
 ## Unverified / unknown
 

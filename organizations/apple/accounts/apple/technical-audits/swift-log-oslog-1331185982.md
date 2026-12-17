@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:08:25+00:00
+- Generated: 2026-12-17T08:47:33+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Benchmarks/OSLog/Benchmarks/OSLogBenchmarks/Benchmarks.swift, Benchmarks/OSLog/Benchmarks/OSLogBenchmarks/Bridge.swift, Benchmarks/OSLog/Benchmarks/OSLogBenchmarks/Pure.swift, Benchmarks/OSLog/Package.swift
 - Git tree state: captured
-- Evidence fingerprint: 911f4237375d1011cb78b11c4f416d03756e1de1cbceb5e0383301c136dcef07
+- Evidence fingerprint: 47fb393c2c8ceba1731a3aaa7aad89c8efcfcadb54e2ff08c871c6a552d3eaab
 
 ## Unverified / unknown
 

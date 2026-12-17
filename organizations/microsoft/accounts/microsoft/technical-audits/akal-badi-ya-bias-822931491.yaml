@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:51:05+00:00'
+evidence_fingerprint: f6ffd5dcadd6650871f58edf9ef8a3add478584e6b851f9b7490be8ae2064c92
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Akal-Badi-ya-Bias
+  repository_id: 822931491
+  url: https://github.com/microsoft/Akal-Badi-ya-Bias
+  description: 'Official Codebase for "Akal Badi ya Bias: An Exploratory Study of Gender Bias in Hindi Language
+    Technology" (published in FAccT 2024)'
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-28T05:42:30Z'
+  stars: 3
+  readme_url: https://github.com/microsoft/Akal-Badi-ya-Bias/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2045dd2e7ea6e6967fb7de64268d5d674d452552
+  manifest_paths: []
+  source_files_inspected:
+  - corgi_pm/corgipm.py
+  - fsb_scorer/eval.py
+  - fsb_scorer/train.py
+  - labse_mining/create_embeddings_labse_gpu.py
+  repository_tree:
+    status: captured
+    sha: 65917303cdfa51a0a8486d5a0924661c9136ec78
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Official Repository for "Akal Badi ya Bias: An Exploratory Study of Gender Bias in Hindi Language
+    Technology" (Presented at FAccT 2024)**'
+  why_used: 'Official Codebase for "Akal Badi ya Bias: An Exploratory Study of Gender Bias in Hindi Language Technology"
+    (published in FAccT 2024)'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: corgi_pm/corgipm.py,
+    fsb_scorer/eval.py, fsb_scorer/train.py, labse_mining/create_embeddings_labse_gpu.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Akal-Badi-ya-Bias/blob/main/README.md
+  path: README.md
+  blob_sha: 2045dd2e7ea6e6967fb7de64268d5d674d452552
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 14412
+    Jupyter Notebook: 13230
+    Shell: 272
+- type: Git tree
+  status: captured
+  sha: 65917303cdfa51a0a8486d5a0924661c9136ec78
+  truncated: false
+- type: source_file
+  path: corgi_pm/corgipm.py
+  blob_sha: c661bc55d11218b5b51ee9ad594a316d04f1eed7
+  retrieved: true
+- type: source_file
+  path: fsb_scorer/eval.py
+  blob_sha: 1e79b33bfa99d7afa56748f74dc5815cc51dec45
+  retrieved: true
+- type: source_file
+  path: fsb_scorer/train.py
+  blob_sha: 84e86cb3fc2ced86286e8ebd8fc24a7a58d37ba0
+  retrieved: true
+- type: source_file
+  path: labse_mining/create_embeddings_labse_gpu.py
+  blob_sha: 5cfc075e7a97ad0d4b89391f8626bfe7bfb11cb2
+  retrieved: true

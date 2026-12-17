@@ -1,0 +1,187 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T09:05:12+00:00'
+evidence_fingerprint: d8c1de3b3f0a3900c610d36820666266440507f64596d96b455f4850dc306c87
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-Sentinel
+  repository_id: 145183271
+  url: https://github.com/Azure/Azure-Sentinel
+  description: Cloud-native SIEM for intelligent security analytics for your entire enterprise.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T05:51:03Z'
+  stars: 6287
+  readme_url: https://github.com/Azure/Azure-Sentinel/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ce71a352b656047cfd95b342141127f31c99502e
+  manifest_paths:
+  - package.json
+  - .github/actions/Dockerfile
+  - DataConnectors/AWS-CloudTrail-AzureFunction/requirements.txt
+  - DataConnectors/AWS-S3-AzureFunction/requirements.txt
+  - DataConnectors/AWS-SecurityHubFindings/requirements.txt
+  - DataConnectors/microsoft-logstash-output-azure-loganalytics/Gemfile
+  source_files_inspected:
+  - Solutions/IPinfo/Data Connectors/Core/AzureFunctionIPinfoCore/main.py
+  - Solutions/Auth0/Data Connectors/Auth0Connector/main.py
+  - Solutions/Box/Data Connectors/AzureFunctionBox/main.py
+  - Solutions/Cisco Secure Endpoint/Data Connectors/AzureFunctionCiscoSecureEndpoint/main.py
+  repository_tree:
+    status: captured
+    sha: adc02bb95f19ea131f38e61d508a9121b8cb41ed
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the unified Microsoft Sentinel and Microsoft 365 Defender repository! This repository contains
+    out of the box detections, exploration queries, hunting queries, workbooks, playbooks and much more to help
+    you get ramped up with Microsoft Sentinel and provide you security content to secure your environment and hunt
+    for threats. The hunting queries also include Microsoft 365 Defender hunting queries for advanced hunting scenarios
+    in both Microsoft 365 Defender and Microsoft Sentinel. You can also submit to issues for any samples or resources
+    you would like to see here as you onboard to Microsoft Sentinel. This repository welcomes contributions and
+    refer to this repository's wiki to get started. For questions and feedback, please contact AzureSentinel@microsoft.com
+  why_used: Cloud-native SIEM for intelligent security analytics for your entire enterprise.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    - Jupyter Notebook
+    - PowerShell
+    - C#
+    - TypeScript
+    - Bicep
+    - Ruby
+    - Shell
+    - HCL
+    - JavaScript
+    - Liquid
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/avocado'
+    - '@cspell/cspell-json-reporter'
+    - '@octokit/auth-app'
+    - '@octokit/rest'
+    - '@types/chai'
+    - '@types/chai-as-promised'
+    - '@types/js-yaml'
+    - '@types/lodash'
+    - '@types/mocha'
+    - '@types/node'
+    - adal
+    - aiohttp
+    - asn1crypto
+    - azure-common
+    - azure-core
+    - azure-functions
+    - azure-identity
+    - boto3
+    - botocore
+    - cffi
+    - chai
+    - chai-as-promised
+    - cryptography
+    - jsonschema
+    - lodash
+    - mocha
+    - prettier
+    - pyOpenSSL
+    - pyasn1
+    - pyasn1-modules
+    - requests
+    - simple-git
+    - ts-node
+    - tsx
+    - typescript
+    - version-utils
+    - wheel
+    - xmlhttprequest
+    - zope.interface
+    build_and_package_tools:
+    - Docker build configuration
+    - Bundler manifest
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Solutions/IPinfo/Data
+    Connectors/Core/AzureFunctionIPinfoCore/main.py, Solutions/Auth0/Data Connectors/Auth0Connector/main.py, Solutions/Box/Data
+    Connectors/AzureFunctionBox/main.py, Solutions/Cisco Secure Endpoint/Data Connectors/AzureFunctionCiscoSecureEndpoint/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-Sentinel/blob/master/README.md
+  path: README.md
+  blob_sha: ce71a352b656047cfd95b342141127f31c99502e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 786a0ef3865a01189f4945b9f0df1d6d1e3aabff
+  retrieved: true
+- type: manifest
+  path: .github/actions/Dockerfile
+  blob_sha: b2a581f327c5353386751e2cecdbedfa3638e300
+  retrieved: true
+- type: manifest
+  path: DataConnectors/AWS-CloudTrail-AzureFunction/requirements.txt
+  blob_sha: 3555005d4b539110065a48f73fa7963bb1c4005d
+  retrieved: true
+- type: manifest
+  path: DataConnectors/AWS-S3-AzureFunction/requirements.txt
+  blob_sha: b08ca20e60e124906693110600b0706c1fc69a01
+  retrieved: true
+- type: manifest
+  path: DataConnectors/AWS-SecurityHubFindings/requirements.txt
+  blob_sha: 873053e3d6db23f6a599e43009d7c09af6780b16
+  retrieved: true
+- type: manifest
+  path: DataConnectors/microsoft-logstash-output-azure-loganalytics/Gemfile
+  blob_sha: 851fabc21ddb79ce596b796c7ded25b2aa36edc6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 24116054
+    Python: 14834861
+    Jupyter Notebook: 5537874
+    PowerShell: 3531604
+    C#: 636244
+    TypeScript: 283354
+    Bicep: 208171
+    Ruby: 118373
+    Shell: 117913
+    HCL: 86966
+    JavaScript: 44752
+    Liquid: 430
+    Dockerfile: 248
+- type: Git tree
+  status: captured
+  sha: adc02bb95f19ea131f38e61d508a9121b8cb41ed
+  truncated: false
+- type: source_file
+  path: Solutions/IPinfo/Data Connectors/Core/AzureFunctionIPinfoCore/main.py
+  blob_sha: 843c10352fe56b331ca7d2041ccb1bf88361f6cb
+  retrieved: true
+- type: source_file
+  path: Solutions/Auth0/Data Connectors/Auth0Connector/main.py
+  blob_sha: 7c1df920988a1685d97f29ab97c9c6c2c77d556a
+  retrieved: true
+- type: source_file
+  path: Solutions/Box/Data Connectors/AzureFunctionBox/main.py
+  blob_sha: a4608976c52d3019b96ee323074c90919a9e201b
+  retrieved: true
+- type: source_file
+  path: Solutions/Cisco Secure Endpoint/Data Connectors/AzureFunctionCiscoSecureEndpoint/main.py
+  blob_sha: 8c9152b6ec097aef2927eecedfc099ea95d3e153
+  retrieved: true

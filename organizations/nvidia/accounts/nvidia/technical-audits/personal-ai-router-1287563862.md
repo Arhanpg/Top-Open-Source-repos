@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T03:04:24+00:00
+- Generated: 2026-12-17T09:00:11+00:00
 
 ## Project purpose
 
@@ -54,11 +54,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: des
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA/Personal-AI-Router/blob/develop/README.md
-- README SHA: 0419fc971892037d76486d6c8e56b78de3b51b90
+- README SHA: 95f313b6bc49c56d867404691af60f284237be1f
 - Manifests: Makefile, desktop/package.json, scripts/collectlogs/go.mod, scripts/inference-dispatcher/go.mod, services/eap-noob/go.mod, services/nvpair-cluster-manager/go.mod
 - Sampled source files: desktop/src/electron/connector/index.ts, desktop/src/electron/index.ts, desktop/src/electron/ipc/index.ts, desktop/src/electron/updater/index.ts
 - Git tree state: captured
-- Evidence fingerprint: a1bd89e383bdaba56a3fcbb0ad9b1d92836cab4e10a913f6f493f89c5b14f4be
+- Evidence fingerprint: f61f4ce5ac5e53d702218a87b844df21fa7952b7046292a8b4fc708325aef153
 
 ## Unverified / unknown
 

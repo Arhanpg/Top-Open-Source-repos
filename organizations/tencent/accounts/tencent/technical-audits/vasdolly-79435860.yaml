@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:49:06+00:00'
+evidence_fingerprint: e0d87623722b50f9cd74853f39ecefbbf9c64611d44e1d3420585d731af4067d
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/VasDolly
+  repository_id: 79435860
+  url: https://github.com/Tencent/VasDolly
+  description: Android V1 and V2 Signature Channel Package Plugin
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-07T11:07:15Z'
+  stars: 3163
+  readme_url: https://github.com/Tencent/VasDolly/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9e01630650c70c61c6528415fdc134d9f588af06
+  manifest_paths:
+  - build.gradle
+  - app/build.gradle
+  - command/build.gradle
+  - common/build.gradle
+  - helper/build.gradle
+  - plugin/build.gradle
+  source_files_inspected:
+  - command/src/main/java/com/tencent/vasdolly/command/Main.java
+  - app/src/main/java/com/tencent/vasdolly/app/MainActivity.java
+  - command/src/main/java/com/tencent/vasdolly/command/ThreadManager.java
+  - command/src/main/java/com/tencent/vasdolly/command/Util.java
+  repository_tree:
+    status: captured
+    sha: 44a8780c4893ae07266e28a902c9b91f70e18661
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: Android V1 and V2 Signature Channel Package Plugin
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Kotlin
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: command/src/main/java/com/tencent/vasdolly/command/Main.java,
+    app/src/main/java/com/tencent/vasdolly/app/MainActivity.java, command/src/main/java/com/tencent/vasdolly/command/ThreadManager.java,
+    command/src/main/java/com/tencent/vasdolly/command/Util.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/VasDolly/blob/master/README.md
+  path: README.md
+  blob_sha: 9e01630650c70c61c6528415fdc134d9f588af06
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 2fb797be9232739d90a682a7583c998099750c7a
+  retrieved: true
+- type: manifest
+  path: app/build.gradle
+  blob_sha: 4f1f1ebb183264058a4c9588c1353a7cad006029
+  retrieved: true
+- type: manifest
+  path: command/build.gradle
+  blob_sha: ac5b05f1be89fece2915016e9be4382775a0a436
+  retrieved: true
+- type: manifest
+  path: common/build.gradle
+  blob_sha: 7060035ff679dcc671e47ca66f483b0c18d8fb22
+  retrieved: true
+- type: manifest
+  path: helper/build.gradle
+  blob_sha: 42d28d57e9f165984b4df2c839fcdbbac9509cda
+  retrieved: true
+- type: manifest
+  path: plugin/build.gradle
+  blob_sha: 5e514203ee510727d14b28dc4eb9e2606229e268
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 130110
+    Kotlin: 29514
+- type: Git tree
+  status: captured
+  sha: 44a8780c4893ae07266e28a902c9b91f70e18661
+  truncated: false
+- type: source_file
+  path: command/src/main/java/com/tencent/vasdolly/command/Main.java
+  blob_sha: 36900308c30e41cff5a515dbb2b38cafa71d267e
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/com/tencent/vasdolly/app/MainActivity.java
+  blob_sha: d5d246269bd682fb4991723a2b618ca1cd04beb6
+  retrieved: true
+- type: source_file
+  path: command/src/main/java/com/tencent/vasdolly/command/ThreadManager.java
+  blob_sha: 76053076f50fbbc4ec10e35b96505cb9a88973ea
+  retrieved: true
+- type: source_file
+  path: command/src/main/java/com/tencent/vasdolly/command/Util.java
+  blob_sha: d0205d5b9e48f23e49010d4665c3214f3e626532
+  retrieved: true

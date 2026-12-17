@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-11T11:32:24+00:00
+- Generated: 2026-12-17T08:58:34+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: tools/linters/package.json, tools/rfc-render/package.json
 - Sampled source files: lint.sh, render-table.sh, tools/rfc-render/fetch-issues.js, tools/rfc-render/inject-table.js
 - Git tree state: captured
-- Evidence fingerprint: b3bebeb541bf64987425549a7ea6ccbafa74ac30c6c496b26fc6c75d2174142c
+- Evidence fingerprint: 63a3eeb391de513772a7d39a693fcd3c9ff7d854a5345e00b5809732bb0c6a13
 
 ## Unverified / unknown
 

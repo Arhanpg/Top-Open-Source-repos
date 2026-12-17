@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:43:33+00:00'
+evidence_fingerprint: 8e100172b1022c32e32ab4bea7418640a1a05fcf3182a666caec4e9e495abb4c
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/convolution-matching
+  repository_id: 578397347
+  url: https://github.com/amazon-science/convolution-matching
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-06T23:21:32Z'
+  stars: 6
+  readme_url: https://github.com/amazon-science/convolution-matching/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0482e2252cd323f92461f4b600baba9ab4e2e4f4
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - Analysis/evaluators.py
+  - Analysis/parse_results.py
+  - Analysis/utils.py
+  repository_tree:
+    status: captured
+    sha: 0a876066500ff9449b7c267227f7c47d55b48880
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains an implementation of the coarsening via convolution matching algorithm along
+    with scripts for performing ablation studies and comparing the method to baselines. The motivation for this
+    code is to experiment with the coarsening algorithm and demonstrate its utility for scalable graph neural network
+    (GNN) training.
+  why_used: This repository contains an implementation of the coarsening via convolution matching algorithm along
+    with scripts for performing ablation studies and comparing the method to baselines. The motivation for this
+    code is to experiment with the coarsening algorithm and demonstrate its utility for scalable graph neural network
+    (GNN) training.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - PyGSP
+    - PyYAML
+    - boto3
+    - botocore
+    - deeprobust
+    - dgl
+    - gensim
+    - networkx
+    - numpy
+    - ogb
+    - pandas
+    - scikit-learn
+    - scipy
+    - sklearn
+    - sortedcontainers
+    - torch
+    - torch-geometric
+    - torch-scatter
+    - torch-sparse
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Analysis/evaluators.py,
+    Analysis/parse_results.py, Analysis/utils.py, Datasets/__init__.py'
+  setup_and_usage:
+  - 'Usage: This repository is designed for experimenting with the coarsening via convolution matching algorithm'
+  - 'Usage: and comparing its performance with baseline algorithms for scalable GNN training via graph summarization.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/convolution-matching/blob/main/README.md
+  path: README.md
+  blob_sha: 0482e2252cd323f92461f4b600baba9ab4e2e4f4
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: cb9acf9f3fa819bc664082cb6c582103be3b8522
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 2112239
+    Python: 395285
+- type: Git tree
+  status: captured
+  sha: 0a876066500ff9449b7c267227f7c47d55b48880
+  truncated: false
+- type: source_file
+  path: Analysis/evaluators.py
+  blob_sha: 0e0d8e7f0069756a26f6aeee7e89bc05c008bb67
+  retrieved: true
+- type: source_file
+  path: Analysis/parse_results.py
+  blob_sha: 9caf44d7189d202ca84385c570fe863e3e621a69
+  retrieved: true
+- type: source_file
+  path: Analysis/utils.py
+  blob_sha: dd5b754c6678c55c5777c6c09463d4e3e287ea0b
+  retrieved: true
+- type: source_file
+  path: Datasets/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

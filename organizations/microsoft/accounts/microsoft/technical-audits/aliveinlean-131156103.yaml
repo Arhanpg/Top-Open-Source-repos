@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:56:58+00:00'
+evidence_fingerprint: 714a9bd47b442d5b85ffcb69e56356d720c93360c2c85890cfa1bc8d159a1fe5
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AliveInLean
+  repository_id: 131156103
+  url: https://github.com/microsoft/AliveInLean
+  description: Formally verified implementation of Alive in Lean
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-14T20:20:23Z'
+  stars: 45
+  readme_url: https://github.com/microsoft/AliveInLean/blob/master/README.md
+  readme_path: README.md
+  readme_sha: aeeb0a70abbd582cb9651abb2c186cb04084cecb
+  manifest_paths: []
+  source_files_inspected:
+  - check_diff.py
+  - run-alive.sh
+  - run-irtest.sh
+  - run-proptest.sh
+  repository_tree:
+    status: captured
+    sha: 8c02fed42525b65813b55c064afe2484758d6d09
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ./run-alive.sh
+  why_used: Formally verified implementation of Alive in Lean
+  core_features: []
+  technology_stack:
+    languages:
+    - Lean
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: check_diff.py, run-alive.sh,
+    run-irtest.sh, run-proptest.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AliveInLean/blob/master/README.md
+  path: README.md
+  blob_sha: aeeb0a70abbd582cb9651abb2c186cb04084cecb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Lean: 362088
+    Python: 1234
+    Shell: 1232
+- type: Git tree
+  status: captured
+  sha: 8c02fed42525b65813b55c064afe2484758d6d09
+  truncated: false
+- type: source_file
+  path: check_diff.py
+  blob_sha: 243c5d04260bcff3d7aa23dd4ab80475422b4f07
+  retrieved: true
+- type: source_file
+  path: run-alive.sh
+  blob_sha: 2239d25e8f41ae3a1226e4d16ed9259cd1ffda25
+  retrieved: true
+- type: source_file
+  path: run-irtest.sh
+  blob_sha: 7247b21fa3ce3532b62c4aa1bc440ee2c9366b37
+  retrieved: true
+- type: source_file
+  path: run-proptest.sh
+  blob_sha: 5cdd1882be206606ec82e8e332031f316d353a47
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:30:10+00:00
+- Generated: 2026-12-17T09:02:10+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Benchmarks/Package.swift, Benchmarks/QPACKBenchmarks/QPACKBenchmarks.swift, Benchmarks/QPACKBenchmarks/QPACKCoderBenchmarks.swift, Package.swift
 - Git tree state: captured
-- Evidence fingerprint: e6a3db1f08896c8d76b0130e92759a222efeeb5fc6051e15ea9bde1289037e01
+- Evidence fingerprint: 54a3779289298498c3e81bbab93a3feb8a4eaab705714b6d90c8ffb072e9b9fc
 
 ## Unverified / unknown
 

@@ -1,0 +1,209 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:43:10+00:00'
+evidence_fingerprint: 46e9ca02fdd1c2ecd4a7dc18e20c939f08eaed8e6a53df18c6f991433b844588
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/alioth
+  repository_id: 791592431
+  url: https://github.com/google/alioth
+  description: Experimental virtual machine monitor, written from scratch in Rust, runs on Linux and macOS.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T00:25:56Z'
+  stars: 406
+  readme_url: https://github.com/google/alioth/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2ab016d5e9f0dc0e7d9a6169cd0ae5173c9f14a8
+  manifest_paths:
+  - Cargo.toml
+  - alioth-cli/Cargo.toml
+  - alioth-macros/Cargo.toml
+  - alioth/Cargo.toml
+  - serde-aco-derive/Cargo.toml
+  - serde-aco/Cargo.toml
+  source_files_inspected:
+  - alioth-cli/src/main.rs
+  - alioth-macros/src/lib.rs
+  - alioth/src/lib.rs
+  - serde-aco-derive/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: 12e152b12d2aae05c8ac0b184eb8db3986830f4c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Alioth /AL-lee-oth/ is an experimental virtual machine monitor (VMM), written from scratch in Rust. It
+    runs on top of an existing operating system and leverages KVM on Linux and Apple's Hypervisor framework on macOS
+    to create and manage virtual machines.
+  why_used: Experimental virtual machine monitor, written from scratch in Rust, runs on Linux and macOS.
+  core_features:
+  - name: '**Cross-Platform:** Runs on x86_64 (Linux) and aarch64 (Linux & macOS).'
+    description: '**Cross-Platform:** Runs on x86_64 (Linux) and aarch64 (Linux & macOS).'
+    evidence:
+    - README.md#Features
+  - name: '**Confidential Computing:** Supports confidential VMs using AMD SEV, SEV-ES,'
+    description: '**Confidential Computing:** Supports confidential VMs using AMD SEV, SEV-ES,'
+    evidence:
+    - README.md#Features
+  - name: '**VirtIO Devices:**'
+    description: '**VirtIO Devices:**'
+    evidence:
+    - README.md#Features
+  - name: 'net: Backed by a TAP device on Linux and'
+    description: 'net: Backed by a TAP device on Linux and'
+    evidence:
+    - README.md#Features
+  - name: 'vsock: Backed by either the host''s /dev/vhost-vsock or a Unix domain'
+    description: 'vsock: Backed by either the host''s /dev/vhost-vsock or a Unix domain'
+    evidence:
+    - README.md#Features
+  - name: 'blk: Backed by a raw disk image.'
+    description: 'blk: Backed by a raw disk image.'
+    evidence:
+    - README.md#Features
+  - name: 'entropy: Backed by the host''s /dev/urandom.'
+    description: 'entropy: Backed by the host''s /dev/urandom.'
+    evidence:
+    - README.md#Features
+  - name: 'fs: Backed by virtiofsd with'
+    description: 'fs: Backed by virtiofsd with'
+    evidence:
+    - README.md#Features
+  - name: 'balloon: Free page reporting (Work in Progress).'
+    description: 'balloon: Free page reporting (Work in Progress).'
+    evidence:
+    - README.md#Features
+  - name: '**Device Passthrough:** PCI device passthrough via'
+    description: '**Device Passthrough:** PCI device passthrough via'
+    evidence:
+    - README.md#Features
+  - name: '**Other Emulated Devices:**'
+    description: '**Other Emulated Devices:**'
+    evidence:
+    - README.md#Features
+  - name: 'Serial Console: 16450 on x86_64, PL011 on aarch64.'
+    description: 'Serial Console: 16450 on x86_64, PL011 on aarch64.'
+    evidence:
+    - README.md#Features
+  - name: 'pvpanic: QEMU'
+    description: 'pvpanic: QEMU'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Rust
+    - ASL
+    - Nix
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - alioth
+    - alioth-macros
+    - assert_matches
+    - bitfield
+    - bitflags
+    - clap
+    - ctor
+    - flexi_logger
+    - flume
+    - jiff
+    - libc
+    - log
+    - miniz_oxide
+    - mio
+    - parking_lot
+    - pretty_assertions
+    - proc-macro2
+    - quote
+    - rstest
+    - serde
+    - serde-aco
+    - serde-aco-derive
+    - serde_bytes
+    - snafu
+    - syn
+    - tempfile
+    - zerocopy
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: alioth-cli/src/main.rs,
+    alioth-macros/src/lib.rs, alioth/src/lib.rs, serde-aco-derive/src/lib.rs'
+  setup_and_usage:
+  - 'Quick Start: First, install Alioth from source using Cargo:'
+  - 'Quick Start: cargo install alioth-cli --git https://github.com/google/alioth.git'
+  - 'Quick Start: Next, create an initramfs for your guest OS. You can use a tool like'
+  - 'Quick Start: Finally, boot a Linux kernel. This example starts a VM with 2 CPUs and 4 GiB of'
+  - 'Quick Start: --kernel /path/to/vmlinuz \'
+  - 'Quick Start: --cmdline "console=$CONSOLE" \'
+  - 'Quick Start: --initramfs /path/to/initramfs \'
+  - 'Quick Start: For instructions on booting a cloud image, see Booting Cloud Images.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/alioth/blob/main/README.md
+  path: README.md
+  blob_sha: 2ab016d5e9f0dc0e7d9a6169cd0ae5173c9f14a8
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 4926dae30504759e7575e0906a86947bb46024a9
+  retrieved: true
+- type: manifest
+  path: alioth-cli/Cargo.toml
+  blob_sha: ed62b84180041f6918b5f9fd44377bb3786a4d40
+  retrieved: true
+- type: manifest
+  path: alioth-macros/Cargo.toml
+  blob_sha: e53d7a6fec94eebe4891934ea7483474bc4891db
+  retrieved: true
+- type: manifest
+  path: alioth/Cargo.toml
+  blob_sha: 44187fc9980a13bfd37993f7aac93da73fb100c3
+  retrieved: true
+- type: manifest
+  path: serde-aco-derive/Cargo.toml
+  blob_sha: 1fa7399a8eb366c014e93a5157f6e88ed57721aa
+  retrieved: true
+- type: manifest
+  path: serde-aco/Cargo.toml
+  blob_sha: e185bfca61a162392fe12a198a8b2f0cfe62f818
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 2389963
+    ASL: 8988
+    Nix: 5183
+    Shell: 2248
+- type: Git tree
+  status: captured
+  sha: 12e152b12d2aae05c8ac0b184eb8db3986830f4c
+  truncated: false
+- type: source_file
+  path: alioth-cli/src/main.rs
+  blob_sha: d1e6f5876dbab523e2a8cd28c294f6b3a6fce713
+  retrieved: true
+- type: source_file
+  path: alioth-macros/src/lib.rs
+  blob_sha: f0aadf31cf254e4d0adf4b91cd39724f09085d61
+  retrieved: true
+- type: source_file
+  path: alioth/src/lib.rs
+  blob_sha: c479e95154aea015ee3e7dcf275f4390337ef224
+  retrieved: true
+- type: source_file
+  path: serde-aco-derive/src/lib.rs
+  blob_sha: c697402e0d76d8c848377b02c7f02b62273d7f5b
+  retrieved: true

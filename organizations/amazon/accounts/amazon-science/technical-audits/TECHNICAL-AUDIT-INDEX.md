@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-17T01:57:22+00:00
+Updated: 2026-12-17T09:06:22+00:00
 
 ## Status counts
 
-- evidence_only: 228
+- evidence_only: 237
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -126,10 +126,19 @@ Updated: 2026-12-17T01:57:22+00:00
 | controllable-readability-summarization-749598578 | evidence_only | [controllable-readability-summarization-749598578.md](controllable-readability-summarization-749598578.md) | [controllable-readability-summarization-749598578.yaml](controllable-readability-summarization-749598578.yaml) |
 | controlling-llm-memorization-641426176 | evidence_only | [controlling-llm-memorization-641426176.md](controlling-llm-memorization-641426176.md) | [controlling-llm-memorization-641426176.yaml](controlling-llm-memorization-641426176.yaml) |
 | conversational-ambiguous-unanswerable-text2sql-890980683 | evidence_only | [conversational-ambiguous-unanswerable-text2sql-890980683.md](conversational-ambiguous-unanswerable-text2sql-890980683.md) | [conversational-ambiguous-unanswerable-text2sql-890980683.yaml](conversational-ambiguous-unanswerable-text2sql-890980683.yaml) |
+| conversational-geoint-analytics-1460238475 | evidence_only | [conversational-geoint-analytics-1460238475.md](conversational-geoint-analytics-1460238475.md) | [conversational-geoint-analytics-1460238475.yaml](conversational-geoint-analytics-1460238475.yaml) |
+| convolution-matching-578397347 | evidence_only | [convolution-matching-578397347.md](convolution-matching-578397347.md) | [convolution-matching-578397347.yaml](convolution-matching-578397347.yaml) |
+| creating-and-correcting-novel-ml-model-errors-433140817 | evidence_only | [creating-and-correcting-novel-ml-model-errors-433140817.md](creating-and-correcting-novel-ml-model-errors-433140817.md) | [creating-and-correcting-novel-ml-model-errors-433140817.yaml](creating-and-correcting-novel-ml-model-errors-433140817.yaml) |
 | crispo-915896697 | evidence_only | [crispo-915896697.md](crispo-915896697.md) | [crispo-915896697.yaml](crispo-915896697.yaml) |
+| cross-lingual-judge-transfer-1443245376 | evidence_only | [cross-lingual-judge-transfer-1443245376.md](cross-lingual-judge-transfer-1443245376.md) | [cross-lingual-judge-transfer-1443245376.yaml](cross-lingual-judge-transfer-1443245376.yaml) |
+| crossmodal-contrastive-learning-416439775 | evidence_only | [crossmodal-contrastive-learning-416439775.md](crossmodal-contrastive-learning-416439775.md) | [crossmodal-contrastive-learning-416439775.yaml](crossmodal-contrastive-learning-416439775.yaml) |
+| crossnorm-selfnorm-395724167 | evidence_only | [crossnorm-selfnorm-395724167.md](crossnorm-selfnorm-395724167.md) | [crossnorm-selfnorm-395724167.yaml](crossnorm-selfnorm-395724167.yaml) |
 | csr-bench-951612468 | evidence_only | [csr-bench-951612468.md](csr-bench-951612468.md) | [csr-bench-951612468.yaml](csr-bench-951612468.yaml) |
 | ctf-dojo-1062066165 | evidence_only | [ctf-dojo-1062066165.md](ctf-dojo-1062066165.md) | [ctf-dojo-1062066165.yaml](ctf-dojo-1062066165.yaml) |
+| cusp-875022343 | evidence_only | [cusp-875022343.md](cusp-875022343.md) | [cusp-875022343.yaml](cusp-875022343.yaml) |
 | cyber-zero-1027905255 | evidence_only | [cyber-zero-1027905255.md](cyber-zero-1027905255.md) | [cyber-zero-1027905255.yaml](cyber-zero-1027905255.yaml) |
+| data-augmentation-for-entity-resolution-476478429 | evidence_only | [data-augmentation-for-entity-resolution-476478429.md](data-augmentation-for-entity-resolution-476478429.md) | [data-augmentation-for-entity-resolution-476478429.yaml](data-augmentation-for-entity-resolution-476478429.yaml) |
+| data-driven-personas-1427176616 | evidence_only | [data-driven-personas-1427176616.md](data-driven-personas-1427176616.md) | [data-driven-personas-1427176616.yaml](data-driven-personas-1427176616.yaml) |
 | declarativedatapipeline-1089836996 | evidence_only | [declarativedatapipeline-1089836996.md](declarativedatapipeline-1089836996.md) | [declarativedatapipeline-1089836996.yaml](declarativedatapipeline-1089836996.yaml) |
 | deepmtl2r-954428956 | evidence_only | [deepmtl2r-954428956.md](deepmtl2r-954428956.md) | [deepmtl2r-954428956.yaml](deepmtl2r-954428956.yaml) |
 | distributed-search-engine-simulator-1159148244 | evidence_only | [distributed-search-engine-simulator-1159148244.md](distributed-search-engine-simulator-1159148244.md) | [distributed-search-engine-simulator-1159148244.yaml](distributed-search-engine-simulator-1159148244.yaml) |

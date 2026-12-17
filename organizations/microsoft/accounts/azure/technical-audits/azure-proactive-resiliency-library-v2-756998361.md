@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T09:12:19+00:00
+- Generated: 2026-12-17T08:53:49+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: .github/scripts/validate-yaml-recommendations.py
 - Git tree state: captured
-- Evidence fingerprint: 628acadf1d191f5a86638749dea50864d0ded0b93bfcde0611b09c879320e5c3
+- Evidence fingerprint: d5a52037b59498da890f69c67fda862d55ae3834e3f1a25aea478c479400b463
 
 ## Unverified / unknown
 

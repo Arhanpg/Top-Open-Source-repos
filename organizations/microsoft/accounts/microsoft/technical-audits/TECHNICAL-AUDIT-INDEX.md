@@ -1,10 +1,11 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-17T01:57:20+00:00
+Updated: 2026-12-17T09:06:16+00:00
 
 ## Status counts
 
-- evidence_only: 159
+- evidence_only: 166
+- insufficient_evidence: 1
 - manual_reviewed: 3
 
 ## Repository dossiers
@@ -124,14 +125,18 @@ Updated: 2026-12-17T01:57:20+00:00
 | aimfgignited-970313893 | evidence_only | [aimfgignited-970313893.md](aimfgignited-970313893.md) | [aimfgignited-970313893.yaml](aimfgignited-970313893.yaml) |
 | aion-instruct-preview-sample-1255435041 | evidence_only | [aion-instruct-preview-sample-1255435041.md](aion-instruct-preview-sample-1255435041.md) | [aion-instruct-preview-sample-1255435041.yaml](aion-instruct-preview-sample-1255435041.yaml) |
 | aiopslab-870943356 | evidence_only | [aiopslab-870943356.md](aiopslab-870943356.md) | [aiopslab-870943356.yaml](aiopslab-870943356.yaml) |
+| airbanddata-276230814 | evidence_only | [airbanddata-276230814.md](airbanddata-276230814.md) | [airbanddata-276230814.yaml](airbanddata-276230814.yaml) |
 | aireferencearchitectures-178553369 | evidence_only | [aireferencearchitectures-178553369.md](aireferencearchitectures-178553369.md) | [aireferencearchitectures-178553369.yaml](aireferencearchitectures-178553369.yaml) |
 | airsim-81887991 | evidence_only | [airsim-81887991.md](airsim-81887991.md) | [airsim-81887991.yaml](airsim-81887991.yaml) |
 | airsim-drone-racing-lab-263128287 | evidence_only | [airsim-drone-racing-lab-263128287.md](airsim-drone-racing-lab-263128287.md) | [airsim-drone-racing-lab-263128287.yaml](airsim-drone-racing-lab-263128287.yaml) |
 | airsim-drone-racing-lab-source-610977615 | evidence_only | [airsim-drone-racing-lab-source-610977615.md](airsim-drone-racing-lab-source-610977615.md) | [airsim-drone-racing-lab-source-610977615.yaml](airsim-drone-racing-lab-source-610977615.yaml) |
 | airsim-drone-racing-vae-imitation-218870595 | evidence_only | [airsim-drone-racing-vae-imitation-218870595.md](airsim-drone-racing-vae-imitation-218870595.md) | [airsim-drone-racing-vae-imitation-218870595.yaml](airsim-drone-racing-vae-imitation-218870595.yaml) |
+| airsim-neurips2019-drone-racing-194754807 | evidence_only | [airsim-neurips2019-drone-racing-194754807.md](airsim-neurips2019-drone-racing-194754807.md) | [airsim-neurips2019-drone-racing-194754807.yaml](airsim-neurips2019-drone-racing-194754807.yaml) |
 | aischooltutorials-150475350 | evidence_only | [aischooltutorials-150475350.md](aischooltutorials-150475350.md) | [aischooltutorials-150475350.yaml](aischooltutorials-150475350.yaml) |
 | aiskillsforwindows-165723723 | evidence_only | [aiskillsforwindows-165723723.md](aiskillsforwindows-165723723.md) | [aiskillsforwindows-165723723.yaml](aiskillsforwindows-165723723.yaml) |
 | aivisualprovision-160246277 | evidence_only | [aivisualprovision-160246277.md](aivisualprovision-160246277.md) | [aivisualprovision-160246277.yaml](aivisualprovision-160246277.yaml) |
+| akal-badi-ya-bias-822931491 | evidence_only | [akal-badi-ya-bias-822931491.md](akal-badi-ya-bias-822931491.md) | [akal-badi-ya-bias-822931491.yaml](akal-badi-ya-bias-822931491.yaml) |
+| akoustos-339838666 | evidence_only | [akoustos-339838666.md](akoustos-339838666.md) | [akoustos-339838666.yaml](akoustos-339838666.yaml) |
 | aks-arc-apps-294788780 | evidence_only | [aks-arc-apps-294788780.md](aks-arc-apps-294788780.md) | [aks-arc-apps-294788780.yaml](aks-arc-apps-294788780.yaml) |
 | aks-lab-githubcopilot-1238809683 | evidence_only | [aks-lab-githubcopilot-1238809683.md](aks-lab-githubcopilot-1238809683.md) | [aks-lab-githubcopilot-1238809683.yaml](aks-lab-githubcopilot-1238809683.yaml) |
 | aksdeploymenttutorial-126002580 | evidence_only | [aksdeploymenttutorial-126002580.md](aksdeploymenttutorial-126002580.md) | [aksdeploymenttutorial-126002580.yaml](aksdeploymenttutorial-126002580.yaml) |
@@ -142,6 +147,10 @@ Updated: 2026-12-17T01:57:20+00:00
 | al-go-pte-413795253 | evidence_only | [al-go-pte-413795253.md](al-go-pte-413795253.md) | [al-go-pte-413795253.yaml](al-go-pte-413795253.yaml) |
 | alappextensions-121608446 | evidence_only | [alappextensions-121608446.md](alappextensions-121608446.md) | [alappextensions-121608446.yaml](alappextensions-121608446.yaml) |
 | alex-252628949 | evidence_only | [alex-252628949.md](alex-252628949.md) | [alex-252628949.yaml](alex-252628949.yaml) |
+| aliveinlean-131156103 | evidence_only | [aliveinlean-131156103.md](aliveinlean-131156103.md) | [aliveinlean-131156103.yaml](aliveinlean-131156103.yaml) |
+| alphahunt-1082203488 | evidence_only | [alphahunt-1082203488.md](alphahunt-1082203488.md) | [alphahunt-1082203488.yaml](alphahunt-1082203488.yaml) |
+| aly-profile-831248195 | insufficient_evidence | [aly-profile-831248195.md](aly-profile-831248195.md) | [aly-profile-831248195.yaml](aly-profile-831248195.yaml) |
+| alympics-718418838 | evidence_only | [alympics-718418838.md](alympics-718418838.md) | [alympics-718418838.yaml](alympics-718418838.yaml) |
 | aml-interpret-usecases-268601883 | evidence_only | [aml-interpret-usecases-268601883.md](aml-interpret-usecases-268601883.md) | [aml-interpret-usecases-268601883.yaml](aml-interpret-usecases-268601883.yaml) |
 | amlsdkrmodelsoperationalization-176307089 | evidence_only | [amlsdkrmodelsoperationalization-176307089.md](amlsdkrmodelsoperationalization-176307089.md) | [amlsdkrmodelsoperationalization-176307089.yaml](amlsdkrmodelsoperationalization-176307089.yaml) |
 | amlworkshop-87104276 | evidence_only | [amlworkshop-87104276.md](amlworkshop-87104276.md) | [amlworkshop-87104276.yaml](amlworkshop-87104276.yaml) |

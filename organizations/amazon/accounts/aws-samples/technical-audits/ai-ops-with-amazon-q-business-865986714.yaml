@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T09:01:38+00:00'
+evidence_fingerprint: 1b16e58d354f180c92787cf5992e8c590cc62bc23a51028f528fa12b7d4d5963
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/ai-ops-with-amazon-q-business
+  repository_id: 865986714
+  url: https://github.com/aws-samples/ai-ops-with-amazon-q-business
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-05T04:04:40Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/ai-ops-with-amazon-q-business/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f996fd13167f5d8061266adf2081a01d4b7d172c
+  manifest_paths: []
+  source_files_inspected:
+  - src/close-unwanted-port-for-ec2/lambda_function.py
+  - src/find-ec2-with-specific-open-port/lambda_function.py
+  - src/find-s3-bucket-with-public-access/lambda_function.py
+  - src/remove-public-access-from-s3-bucket/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: 9f167e63e4f9cb09b4d3de399530332a73b10f13
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this demo app, you will learn how Amazon Q Custom Plugins can be used to build a chatbot that can
+    interact with multiple APIs via user natural language prompts. You will build an AI Ops chatbot using Amazon
+    Q Business custom plugins that enables users to interact with their AWS infrastructure through natural language
+    queries and commands. The chatbot will be capable of handling tasks such as querying the data about Amazon EC2
+    instance open ports and Amazon S3 bucket access settings.
+  why_used: In this demo app, you will learn how Amazon Q Custom Plugins can be used to build a chatbot that can
+    interact with multiple APIs via user natural language prompts. You will build an AI Ops chatbot using Amazon
+    Q Business custom plugins that enables users to interact with their AWS infrastructure through natural language
+    queries and commands. The chatbot will be capable of handling tasks such as querying the data about Amazon EC2
+    instance open ports and Amazon S3 bucket access settings.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/close-unwanted-port-for-ec2/lambda_function.py,
+    src/find-ec2-with-specific-open-port/lambda_function.py, src/find-s3-bucket-with-public-access/lambda_function.py,
+    src/remove-public-access-from-s3-bucket/lambda_function.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/ai-ops-with-amazon-q-business/blob/main/README.md
+  path: README.md
+  blob_sha: f996fd13167f5d8061266adf2081a01d4b7d172c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 7989
+- type: Git tree
+  status: captured
+  sha: 9f167e63e4f9cb09b4d3de399530332a73b10f13
+  truncated: false
+- type: source_file
+  path: src/close-unwanted-port-for-ec2/lambda_function.py
+  blob_sha: 2485ba0d5987d27291b74acf5691c19138d2e41a
+  retrieved: true
+- type: source_file
+  path: src/find-ec2-with-specific-open-port/lambda_function.py
+  blob_sha: e06a681969b76fb35de710938b706b78e7be8915
+  retrieved: true
+- type: source_file
+  path: src/find-s3-bucket-with-public-access/lambda_function.py
+  blob_sha: bed19f4c50b514bb0d66e236da56947e23a245ee
+  retrieved: true
+- type: source_file
+  path: src/remove-public-access-from-s3-bucket/lambda_function.py
+  blob_sha: 8b8dac7d606fa8dc8c8af4501a2014548dd035fe
+  retrieved: true

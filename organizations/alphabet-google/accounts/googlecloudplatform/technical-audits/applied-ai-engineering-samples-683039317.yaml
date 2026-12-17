@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T09:00:59+00:00'
+evidence_fingerprint: 0b630a5abee8486401d6c999a79e57c519be3f641f9db13e2ef6f7f1f8f8a5b2
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/applied-ai-engineering-samples
+  repository_id: 683039317
+  url: https://github.com/GoogleCloudPlatform/applied-ai-engineering-samples
+  description: This repository compiles code samples and notebooks demonstrating how to use Generative AI on Google
+    Cloud Vertex AI.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T18:49:31Z'
+  stars: 864
+  readme_url: https://github.com/GoogleCloudPlatform/applied-ai-engineering-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9caec5eb00d377d324f36b08b92bed6d99ccc878
+  manifest_paths:
+  - docs/requirements.txt
+  - genai-on-vertex-ai/gemini/evals_playbook/pyproject.toml
+  - genai-on-vertex-ai/gemini/needle_in_a_haystack/Dockerfile
+  - genai-on-vertex-ai/gemini/needle_in_a_haystack/requirements.txt
+  - genai-on-vertex-ai/gemini/needle_in_a_haystack/setup.py
+  - genai-on-vertex-ai/gemini/model_upgrades/document_qna/vertex_script/requirements.txt
+  source_files_inspected:
+  - genai-on-vertex-ai/gemini/evals_playbook/utils/config.py
+  - genai-on-vertex-ai/gemini/evals_playbook/utils/evals_playbook.py
+  - genai-on-vertex-ai/gemini/model_upgrades/document_qna/vertex_script/eval.py
+  - genai-on-vertex-ai/gemini/model_upgrades/document_qna/vertex_script/run.sh
+  repository_tree:
+    status: captured
+    sha: 0cc41520bd642efe2a3bba8bc024df269d50a811
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: This repository compiles code samples and notebooks demonstrating how to use Generative AI on Google
+    Cloud Vertex AI.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - HCL
+    - Python
+    - Go Template
+    - Shell
+    - Smarty
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - datasets
+    - db-dtypes
+    - gcsfs
+    - google-cloud-aiplatform
+    - google-cloud-bigquery
+    - google-cloud-bigquery-storage
+    - jsonargparse
+    - langchain
+    - langchain-google-vertexai
+    - langchain_community
+    - llm-comparator
+    - mkdocs
+    - mkdocs-bootswatch
+    - mkdocs-jupyter
+    - mkdocs-material
+    - mkdocs-minify-plugin
+    - nest_asyncio
+    - pandas
+    - pandas-gbq
+    - scikit-learn
+    - sentencepiece
+    - sqlalchemy
+    - sqlalchemy-bigquery
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: genai-on-vertex-ai/gemini/evals_playbook/utils/config.py,
+    genai-on-vertex-ai/gemini/evals_playbook/utils/evals_playbook.py, genai-on-vertex-ai/gemini/model_upgrades/document_qna/vertex_script/eval.py,
+    genai-on-vertex-ai/gemini/model_upgrades/document_qna/vertex_script/run.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/applied-ai-engineering-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 9caec5eb00d377d324f36b08b92bed6d99ccc878
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 79080b4bc272a9b574c8a044fbcbcf533b56025b
+  retrieved: true
+- type: manifest
+  path: genai-on-vertex-ai/gemini/evals_playbook/pyproject.toml
+  blob_sha: e4e2dae29faa359b27a1a4cbfa985d2ad8ab1ac8
+  retrieved: true
+- type: manifest
+  path: genai-on-vertex-ai/gemini/needle_in_a_haystack/Dockerfile
+  blob_sha: af1c305c00616d28105385d8575bd2b9cc544681
+  retrieved: true
+- type: manifest
+  path: genai-on-vertex-ai/gemini/needle_in_a_haystack/requirements.txt
+  blob_sha: 8472a46e2b984c89b662b9babf05fc3190ceb235
+  retrieved: true
+- type: manifest
+  path: genai-on-vertex-ai/gemini/needle_in_a_haystack/setup.py
+  blob_sha: a9047869328dd09165031e4a4dfd97e855a23f8a
+  retrieved: true
+- type: manifest
+  path: genai-on-vertex-ai/gemini/model_upgrades/document_qna/vertex_script/requirements.txt
+  blob_sha: 9a63c40043e45423660b0221f161a3bc5a9c7d22
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 8009356
+    HCL: 90441
+    Python: 83218
+    Go Template: 3766
+    Shell: 2228
+    Smarty: 1493
+    Dockerfile: 201
+- type: Git tree
+  status: captured
+  sha: 0cc41520bd642efe2a3bba8bc024df269d50a811
+  truncated: false
+- type: source_file
+  path: genai-on-vertex-ai/gemini/evals_playbook/utils/config.py
+  blob_sha: 6da42667761f23b47697ad4e01099ec0ab196333
+  retrieved: true
+- type: source_file
+  path: genai-on-vertex-ai/gemini/evals_playbook/utils/evals_playbook.py
+  blob_sha: eda5568ece67c6a93c3ed55dfbca0db303199226
+  retrieved: true
+- type: source_file
+  path: genai-on-vertex-ai/gemini/model_upgrades/document_qna/vertex_script/eval.py
+  blob_sha: 63062a49492684d385ecc6c9b2a0c38bdd5555e0
+  retrieved: true
+- type: source_file
+  path: genai-on-vertex-ai/gemini/model_upgrades/document_qna/vertex_script/run.sh
+  blob_sha: fbce1713dde6bc811ad5a1470880e59c818957eb
+  retrieved: true

@@ -1,0 +1,230 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:47:17+00:00'
+evidence_fingerprint: e5e822404f017c8deca0a22518a93116b7ba92ec1d4cefae14c30412eed970ec
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-s3-find-and-forget
+  repository_id: 238810568
+  url: https://github.com/awslabs/amazon-s3-find-and-forget
+  description: Amazon S3 Find and Forget is a solution to handle data erasure requests from data lakes stored on
+    Amazon S3, for example, pursuant to the European General Data Protection Regulation (GDPR)
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-06T13:13:11Z'
+  stars: 248
+  readme_url: https://github.com/awslabs/amazon-s3-find-and-forget/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b2fe0762d5654b44b13536533514dd91d4302490
+  manifest_paths:
+  - Makefile
+  - package.json
+  - requirements.txt
+  - frontend/package.json
+  - backend/ecs_tasks/delete_files/Dockerfile
+  - backend/ecs_tasks/delete_files/requirements.txt
+  source_files_inspected:
+  - frontend/src/App.js
+  - frontend/src/components/help/index.js
+  - frontend/src/components/pages/index.js
+  - frontend/src/index.js
+  repository_tree:
+    status: captured
+    sha: e1055b6f5de1b38f636f9380e145662e6fea69eb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon S3 Find and Forget
+  why_used: Amazon S3 Find and Forget is a solution to handle data erasure requests from data lakes stored on Amazon
+    S3, for example, pursuant to the European General Data Protection Regulation (GDPR)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - CSS
+    - Makefile
+    - Shell
+    - Dockerfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/ui-components'
+    - '@aws-amplify/ui-react'
+    - '@openapitools/openapi-generator-cli'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - annotated-types
+    - argcomplete
+    - attrs
+    - aws-amplify
+    - aws-assume-role-lib
+    - aws-sam-translator
+    - black
+    - bootstrap
+    - boto3
+    - botocore
+    - build
+    - certifi
+    - cffi
+    - cfgv
+    - cfn-flip
+    - cfn-lint
+    - charset-normalizer
+    - click
+    - coverage
+    - cramjam
+    - crhelper
+    - cryptography
+    - distlib
+    - filelock
+    - identify
+    - idna
+    - iniconfig
+    - jmespath
+    - jschema-to-python
+    - jsonpatch
+    - jsonpickle
+    - jsonpointer
+    - jsonschema
+    - junit-xml
+    - mock
+    - mpmath
+    - mypy-extensions
+    - networkx
+    - nodeenv
+    - numpy
+    - packaging
+    - pandas
+    - pathspec
+    - pbr
+    - pip-tools
+    - platformdirs
+    - pluggy
+    - pre-commit
+    - prettier
+    - pyarrow
+    - pycparser
+    - pydantic
+    - pydantic-core
+    - pygments
+    - pyproject-hooks
+    - pyrsistent
+    - pytest
+    - pytest-cov
+    - python-dateutil
+    - python-discovery
+    - python-snappy
+    - pytokens
+    - pytz
+    - pyyaml
+    - react
+    - react-bootstrap
+    - react-dom
+    - react-json-view
+    - react-scripts
+    - regex
+    - requests
+    - s3transfer
+    - sarif-om
+    - six
+    - sympy
+    - tenacity
+    - toml
+    - tomlkit
+    - typing-extensions
+    - typing-inspection
+    - tzdata
+    - urllib3
+    - virtualenv
+    - wheel
+    - xmltodict
+    - yq
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: frontend/src/App.js,
+    frontend/src/components/help/index.js, frontend/src/components/pages/index.js, frontend/src/index.js'
+  setup_and_usage:
+  - 'Installation: The solution is available as an AWS CloudFormation template and should take'
+  - 'Installation: about 20 to 40 minutes to deploy. See the'
+  - 'Installation: deployment guide for one-click'
+  - 'Installation: deployment instructions, and the cost overview guide to'
+  - 'Usage: The solution provides a web user interface, and a REST API to allow you to'
+  - 'Usage: integrate it in your own applications.'
+  - 'Usage: See the user guide to learn how to use the solution and'
+  - 'Usage: the API specification to integrate the solution with your'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-s3-find-and-forget/blob/master/README.md
+  path: README.md
+  blob_sha: b2fe0762d5654b44b13536533514dd91d4302490
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 277ed7ebda5dc1bfc6eba1615856842df979755c
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c5c6a550489a9658312e5174f25c28aae5e2844a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: ce1f811ddc3ca5724740f7cdd465a396893f440f
+  retrieved: true
+- type: manifest
+  path: frontend/package.json
+  blob_sha: 1f38a3f387a239fff7fe238de6f4960688d8c0a4
+  retrieved: true
+- type: manifest
+  path: backend/ecs_tasks/delete_files/Dockerfile
+  blob_sha: f67a440c36b1cd5fa98e1fc5ef94276e139bdc69
+  retrieved: true
+- type: manifest
+  path: backend/ecs_tasks/delete_files/requirements.txt
+  blob_sha: da96ba62d803211cf1d355d4dc42fb62f714fdcb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 682816
+    JavaScript: 142453
+    CSS: 12584
+    Makefile: 7878
+    Shell: 1571
+    Dockerfile: 1045
+    HTML: 737
+- type: Git tree
+  status: captured
+  sha: e1055b6f5de1b38f636f9380e145662e6fea69eb
+  truncated: false
+- type: source_file
+  path: frontend/src/App.js
+  blob_sha: 0cec54894e6c28d80e50e6c345c0ee83754fc745
+  retrieved: true
+- type: source_file
+  path: frontend/src/components/help/index.js
+  blob_sha: 927891e63105ba9cf025aed47621b303b120a050
+  retrieved: true
+- type: source_file
+  path: frontend/src/components/pages/index.js
+  blob_sha: b0fedc43bd6c704236df3759e0a436c0efadac48
+  retrieved: true
+- type: source_file
+  path: frontend/src/index.js
+  blob_sha: 1e963e6e5b31fb7f1e49f3e7d8a0108811149f2e
+  retrieved: true

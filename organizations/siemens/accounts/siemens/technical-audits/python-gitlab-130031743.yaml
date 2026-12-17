@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T09:00:34+00:00'
+evidence_fingerprint: 5ffe87df57bb27bdc846312a4cc9408fb8c99a8f67dab8d7ffc365cc59094546
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/python-gitlab
+  repository_id: 130031743
+  url: https://github.com/siemens/python-gitlab
+  description: Python wrapper for the GitLab API
+  default_branch: master
+  license_spdx: LGPL-3.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-05-23T06:41:59Z'
+  stars: 0
+  readme_url: https://github.com/siemens/python-gitlab/blob/master/README.rst
+  readme_path: README.rst
+  readme_sha: 1b7b7ce482d9ea7c44dd527392889bb114f4d840
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - requirements.txt
+  - docs/Makefile
+  source_files_inspected:
+  - gitlab/__main__.py
+  - gitlab/cli.py
+  - gitlab/v4/cli.py
+  - gitlab/__init__.py
+  repository_tree:
+    status: captured
+    sha: 144516e3a7ab94786694876f1d1e4b64b5fe486b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: python-gitlab =============
+  why_used: Python wrapper for the GitLab API
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Ruby
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - gql
+    - httpx
+    - requests
+    - requests-toolbelt
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gitlab/__main__.py,
+    gitlab/cli.py, gitlab/v4/cli.py, gitlab/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/python-gitlab/blob/master/README.rst
+  path: README.rst
+  blob_sha: 1b7b7ce482d9ea7c44dd527392889bb114f4d840
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: c66b642fdcd8f5821ad7056ca7e02c5e437e9fc2
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 45e8c36f8d4eb9880d3afbebb44f71e572bf820a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 4cf4bdfb05f16d8ec4681d805355dbde2f356774
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: a59769cd66947b5da51fa12b904bf7aad2086c64
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1154649
+    Ruby: 2254
+    Dockerfile: 525
+- type: Git tree
+  status: captured
+  sha: 144516e3a7ab94786694876f1d1e4b64b5fe486b
+  truncated: false
+- type: source_file
+  path: gitlab/__main__.py
+  blob_sha: e1a914c6d9131b3cd396858605b7f1c9031dacd5
+  retrieved: true
+- type: source_file
+  path: gitlab/cli.py
+  blob_sha: c804911a1f559ed1c87bc3df9572d3891f9bc3dc
+  retrieved: true
+- type: source_file
+  path: gitlab/v4/cli.py
+  blob_sha: 87fcaf261585ddeabeff2b77e09c1a403d006bfb
+  retrieved: true
+- type: source_file
+  path: gitlab/__init__.py
+  blob_sha: e7a24cb1ddaeb19362f42de43fe13a8ff0765b1b
+  retrieved: true

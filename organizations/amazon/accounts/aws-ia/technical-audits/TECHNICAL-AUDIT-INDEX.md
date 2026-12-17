@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-17T01:57:26+00:00
+Updated: 2026-12-17T09:06:20+00:00
 
 ## Status counts
 
-- evidence_only: 229
+- evidence_only: 230
 - insufficient_evidence: 5
 
 ## Repository dossiers
@@ -245,3 +245,4 @@ Updated: 2026-12-17T01:57:26+00:00
 | terraform-tfe-workspace-orchestrator-504576686 | evidence_only | [terraform-tfe-workspace-orchestrator-504576686.md](terraform-tfe-workspace-orchestrator-504576686.md) | [terraform-tfe-workspace-orchestrator-504576686.yaml](terraform-tfe-workspace-orchestrator-504576686.yaml) |
 | terraform-vsphere-content-library-470216642 | evidence_only | [terraform-vsphere-content-library-470216642.md](terraform-vsphere-content-library-470216642.md) | [terraform-vsphere-content-library-470216642.yaml](terraform-vsphere-content-library-470216642.yaml) |
 | terraform-vsphere-tags-468800138 | evidence_only | [terraform-vsphere-tags-468800138.md](terraform-vsphere-tags-468800138.md) | [terraform-vsphere-tags-468800138.yaml](terraform-vsphere-tags-468800138.yaml) |
+| workshop-taskcat-449879415 | evidence_only | [workshop-taskcat-449879415.md](workshop-taskcat-449879415.md) | [workshop-taskcat-449879415.yaml](workshop-taskcat-449879415.yaml) |

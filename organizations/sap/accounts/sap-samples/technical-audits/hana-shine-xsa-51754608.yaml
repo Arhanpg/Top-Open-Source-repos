@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T08:42:46+00:00'
+evidence_fingerprint: 2c9dca3f6a956cb13a2e8d5001c62ebdff1a287adf817664d6b3069949e27169
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/hana-shine-xsa
+  repository_id: 51754608
+  url: https://github.com/SAP-samples/hana-shine-xsa
+  description: SAP HANA Interactive Education for SAP HANA Extended Application Services, Advanced Model (SHINE
+    for XS Advanced) is an education content to learn, develop, and deploy SAP HANA XS Advanced Model application
+    and is a successor of SHINE for XS Classic.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T04:45:50Z'
+  stars: 123
+  readme_url: https://github.com/SAP-samples/hana-shine-xsa/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cabf1de6b763a8dcdf19c2d7b1290deb7b33eaff
+  manifest_paths:
+  - core-db/package.json
+  - core-node/package.json
+  - core-xsjs/package.json
+  - site-content/package.json
+  - site-web/package.json
+  - user-db/package.json
+  source_files_inspected:
+  - site-web/resources/salesdashboard/app/app.js
+  - core-node/router/index.js
+  - core-node/server.js
+  - core-xsjs/server.js
+  repository_tree:
+    status: captured
+    sha: 0f8fada4b469cb3f69a1c9d85bc88f21e635f3d1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SHINE for SAP HANA Extended Application Services, Advanced Model ===============
+  why_used: SAP HANA Interactive Education for SAP HANA Extended Application Services, Advanced Model (SHINE for
+    XS Advanced) is an education content to learn, develop, and deploy SAP HANA XS Advanced Model application and
+    is a successor of SHINE for XS Classic.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@sap/async-xsjs'
+    - '@sap/audit-logging'
+    - '@sap/hana-client'
+    - '@sap/hdbext'
+    - '@sap/hdi-deploy'
+    - '@sap/jobs-client'
+    - '@sap/logging'
+    - '@sap/site-content-deployer'
+    - '@sap/site-entry'
+    - '@sap/textbundle'
+    - '@sap/xsenv'
+    - '@sap/xssec'
+    - accept-language-parser
+    - async
+    - elementtree
+    - eslint
+    - express
+    - globals
+    - node-xlsx
+    - node-zip
+    - passport
+    - promise
+    - ws
+    - xmldoc
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: site-web/resources/salesdashboard/app/app.js,
+    core-node/router/index.js, core-node/server.js, core-xsjs/server.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/hana-shine-xsa/blob/main/README.md
+  path: README.md
+  blob_sha: cabf1de6b763a8dcdf19c2d7b1290deb7b33eaff
+  retrieved: true
+- type: manifest
+  path: core-db/package.json
+  blob_sha: deee73bf849d67d3d4541402bf95050ffb4bf684
+  retrieved: true
+- type: manifest
+  path: core-node/package.json
+  blob_sha: 7d0868e6d7bedc5795c067586f505c73083be720
+  retrieved: true
+- type: manifest
+  path: core-xsjs/package.json
+  blob_sha: facfc488e9f719982532899af69bae7e24e8b427
+  retrieved: true
+- type: manifest
+  path: site-content/package.json
+  blob_sha: a713220eec74ec7e0697a659e836442a064369a6
+  retrieved: true
+- type: manifest
+  path: site-web/package.json
+  blob_sha: 92de22a0eb6555f16929380133074e3a3c80360a
+  retrieved: true
+- type: manifest
+  path: user-db/package.json
+  blob_sha: b71caf2ed9624d94db56c64f12da8624549e86e1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 757829
+    HTML: 21995
+    CSS: 8347
+- type: Git tree
+  status: captured
+  sha: 0f8fada4b469cb3f69a1c9d85bc88f21e635f3d1
+  truncated: false
+- type: source_file
+  path: site-web/resources/salesdashboard/app/app.js
+  blob_sha: bc64c0c8296f076e19d63e3b15cbffa5485fad12
+  retrieved: true
+- type: source_file
+  path: core-node/router/index.js
+  blob_sha: 8c90635a1c567aadab3eba2b81d81d67711f9312
+  retrieved: true
+- type: source_file
+  path: core-node/server.js
+  blob_sha: 3c5686750d8e248d3d6d8b8b7e3c345e681d15c5
+  retrieved: true
+- type: source_file
+  path: core-xsjs/server.js
+  blob_sha: b9ee2787eb605f1477b28d850d43a09377152372
+  retrieved: true
