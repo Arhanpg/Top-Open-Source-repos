@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T03:08:32+00:00
+- Generated: 2026-12-17T19:16:50+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle.kts, CMakeLists.txt, aws-crt-kotlin/build.gradle.kts, build-support/build.gradle.kts, docker-images/linux-arm64/Dockerfile, docker-images/linux-x64/Dockerfile
 - Sampled source files: aws-crt-kotlin/common/src/aws/sdk/kotlin/crt/AsyncShutdown.kt, aws-crt-kotlin/common/src/aws/sdk/kotlin/crt/auth/credentials/CachedCredentialsProvider.kt, aws-crt-kotlin/common/src/aws/sdk/kotlin/crt/auth/credentials/Credentials.kt, aws-crt-kotlin/common/src/aws/sdk/kotlin/crt/auth/credentials/CredentialsProvider.kt
 - Git tree state: captured
-- Evidence fingerprint: 337b0767f4640027df03f1ac427d459a4700574e44bf5d11fb288d1ac459281f
+- Evidence fingerprint: 51d6969e42cb54eeae4d1dd5edf0efa29be907a40334121eab17a4b2fb5cc04d
 
 ## Unverified / unknown
 

@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:18:57+00:00'
+evidence_fingerprint: d174b00535682c348a2c6e659266e9a56f544d89e6dcfd22c6ef70a324c7ade5
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/WeDemo
+  repository_id: 75931822
+  url: https://github.com/Tencent/WeDemo
+  description: WeDemo为微信团队开源项目，用于帮助微信开发者完成微信登录、微信分享等功能的接入和开发。开发者可参考源代码完成开发，也可以直接将代码应用到自己的App开发中，安全、便捷地在App中实现微信分享、微信登录功能。
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2019-07-12T15:34:51Z'
+  stars: 1380
+  readme_url: https://github.com/Tencent/WeDemo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 343c83f5575c0881fe4adcfac6125d9fafbe500f
+  manifest_paths: []
+  source_files_inspected:
+  - iOS/WeDemo/Pods/AFNetworking/AFNetworking/AFHTTPSessionManager.h
+  - iOS/WeDemo/Pods/AFNetworking/AFNetworking/AFHTTPSessionManager.m
+  - iOS/WeDemo/Pods/AFNetworking/AFNetworking/AFNetworking.h
+  - iOS/WeDemo/Pods/AFNetworking/AFNetworking/AFNetworkReachabilityManager.h
+  repository_tree:
+    status: captured
+    sha: 5596a21b0b512d5fc8aa22b400b1b1ba0d449e12
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: WeDemo为微信团队开源项目，用于微信开发者进行微信登录、分享功能开发时的参考Demo。微信开发者可以参考项目中的代码来开发应用，也可以直接使用项目中的代码到自己的App中。
+  why_used: WeDemo为微信团队开源项目，用于帮助微信开发者完成微信登录、微信分享等功能的接入和开发。开发者可参考源代码完成开发，也可以直接将代码应用到自己的App开发中，安全、便捷地在App中实现微信分享、微信登录功能。
+  core_features: []
+  technology_stack:
+    languages:
+    - Objective-C
+    - PHP
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: iOS/WeDemo/Pods/AFNetworking/AFNetworking/AFHTTPSessionManager.h,
+    iOS/WeDemo/Pods/AFNetworking/AFNetworking/AFHTTPSessionManager.m, iOS/WeDemo/Pods/AFNetworking/AFNetworking/AFNetworking.h,
+    iOS/WeDemo/Pods/AFNetworking/AFNetworking/AFNetworkReachabilityManager.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/WeDemo/blob/master/README.md
+  path: README.md
+  blob_sha: 343c83f5575c0881fe4adcfac6125d9fafbe500f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Objective-C: 785736
+    PHP: 40310
+    Shell: 8385
+    C: 3124
+- type: Git tree
+  status: captured
+  sha: 5596a21b0b512d5fc8aa22b400b1b1ba0d449e12
+  truncated: false
+- type: source_file
+  path: iOS/WeDemo/Pods/AFNetworking/AFNetworking/AFHTTPSessionManager.h
+  blob_sha: 5ce279a657770c8ad137b069066f336cdb5754cc
+  retrieved: true
+- type: source_file
+  path: iOS/WeDemo/Pods/AFNetworking/AFNetworking/AFHTTPSessionManager.m
+  blob_sha: 259107060f0dc008421c9c6b93ba4975a9ca7a4a
+  retrieved: true
+- type: source_file
+  path: iOS/WeDemo/Pods/AFNetworking/AFNetworking/AFNetworking.h
+  blob_sha: e2fb2f44e61205b271b8541c95d688abc51de591
+  retrieved: true
+- type: source_file
+  path: iOS/WeDemo/Pods/AFNetworking/AFNetworking/AFNetworkReachabilityManager.h
+  blob_sha: 0feb18d3950167d4f8ad3af59d20ca3f8883c6bb
+  retrieved: true

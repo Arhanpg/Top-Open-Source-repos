@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:23:29+00:00'
+evidence_fingerprint: ecc91ccda639cc65f90e04e1b8f1c19a63257e355e34effa05da9eae79e8d39d
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-TDSP-ProjectTemplate
+  repository_id: 67831444
+  url: https://github.com/Azure/Azure-TDSP-ProjectTemplate
+  description: 'TDSP: Data science project template repository with standardized directory structure and document
+    templates to support efficient project execution and collaboration. '
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-08-10T20:06:12Z'
+  stars: 578
+  readme_url: https://github.com/Azure/Azure-TDSP-ProjectTemplate/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 30031ec3526baf593dcdb741683d4cd2f942e575
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 21248566a82b8d5f038626f589fc035b4c186087
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a general project directory structure for Team Data Science Process developed by Microsoft. It
+    also contains templates for various documents that are recommended as part of executing a data science project
+    when using TDSP.
+  why_used: 'TDSP: Data science project template repository with standardized directory structure and document templates
+    to support efficient project execution and collaboration.'
+  core_features: []
+  technology_stack:
+    languages:
+    - R
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Code/Data_Acquisition_and_Understanding/dataPrep.py,
+    Code/Deployment/operationalization.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-TDSP-ProjectTemplate/blob/master/README.md
+  path: README.md
+  blob_sha: 30031ec3526baf593dcdb741683d4cd2f942e575
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    R: 19
+- type: Git tree
+  status: captured
+  sha: 21248566a82b8d5f038626f589fc035b4c186087
+  truncated: false
+- type: source_file
+  path: Code/Data_Acquisition_and_Understanding/dataPrep.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: Code/Deployment/operationalization.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

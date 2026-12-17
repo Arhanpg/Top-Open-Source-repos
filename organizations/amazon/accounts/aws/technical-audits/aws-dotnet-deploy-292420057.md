@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:29:22+00:00
+- Generated: 2026-12-17T19:36:06+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: testapps/ConsoleAppArmDeployment/Dockerfile, testapps/ConsoleAppService/Dockerfile, testapps/ConsoleAppTask/Dockerfile, testapps/ContosoUniversityBackendService/Dockerfile, testapps/WebAppArmWithDocker/Dockerfile, testapps/WebAppNet8WithCustomDockerFile/Dockerfile
 - Sampled source files: src/AWS.Deploy.CLI/App.cs, src/AWS.Deploy.CLI/AWSCredentialsFactory.cs, src/AWS.Deploy.CLI/AWSUtilities.cs, src/AWS.Deploy.CLI/CloudFormation/StackEventMonitor.cs
 - Git tree state: captured
-- Evidence fingerprint: 7ad17a6c038b57ec6154741a7c03bdbb2ad325e91bb3ddf773d13be34ccf1917
+- Evidence fingerprint: 3f0a1cefdefef1792ce204aade0d820b096108eebbbd937b771f88c23e12c7a6
 
 ## Unverified / unknown
 

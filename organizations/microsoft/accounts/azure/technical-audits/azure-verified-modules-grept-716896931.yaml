@@ -1,0 +1,63 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:31:49+00:00'
+evidence_fingerprint: c3c29840c8ff7c57726dc23974f2e7b64646d35c6bf3da9111fe8d1989a4ab8c
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-Verified-Modules-Grept
+  repository_id: 716896931
+  url: https://github.com/Azure/Azure-Verified-Modules-Grept
+  description: Grept rules for Azure Verified Modules(aka.ms/avm)
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-26T17:35:58Z'
+  stars: 4
+  readme_url: https://github.com/Azure/Azure-Verified-Modules-Grept/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2c6c821264094b37e71999d1b7eab8267a2c0fcc
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: f3b14387b57b76569ab353783e83b62dd8aaaa94
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository stores the grept configuration for Azure Verified Modules. We have a cron job that is
+    used to ensure compliance at scale.
+  why_used: Grept rules for Azure Verified Modules(aka.ms/avm)
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-Verified-Modules-Grept/blob/main/README.md
+  path: README.md
+  blob_sha: 2c6c821264094b37e71999d1b7eab8267a2c0fcc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 4708
+- type: Git tree
+  status: captured
+  sha: f3b14387b57b76569ab353783e83b62dd8aaaa94
+  truncated: false

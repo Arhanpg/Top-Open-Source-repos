@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:11:01+00:00'
+evidence_fingerprint: ed9c1ae71bda0cdc0502e8d46ad37b6a8a73d94dbab0052475f6840a38eda39d
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/support-chat-bot
+  repository_id: 157912880
+  url: https://github.com/amazon-archives/support-chat-bot
+  description: This demos the ability to create a support chatbot using Lex to perform admin functions like reset
+    passwords and unlock accounts
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-30T20:22:41Z'
+  stars: 4
+  readme_url: https://github.com/amazon-archives/support-chat-bot/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fa04df2a1e5b0279292478589ea68969c4caf6aa
+  manifest_paths:
+  - 1_StaticWebHosting/website/package.json
+  source_files_inspected:
+  - 1_StaticWebHosting/website/js/cognito-auth.js
+  - 1_StaticWebHosting/website/js/config.js
+  - 1_StaticWebHosting/website/js/main.js
+  - 1_StaticWebHosting/website/js/signOut.js
+  repository_tree:
+    status: captured
+    sha: 0096d0d6c43ffadcab1cdc708cacdbfb0b45c961
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this workshop you'll create a support chat bot that will unlock and reset password of the user. You
+    will do this in three stages, first you will deploy a website and then you will integrate it with Amazon Cognito
+    service for user authentication purpose. Finally, you will be create a chat bot using Amazon Lex that can unlock
+    and rest password for your website users.
+  why_used: This demos the ability to create a support chatbot using Lex to perform admin functions like reset passwords
+    and unlock accounts
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - bootstrap
+    - browser-sync
+    - gulp
+    - gulp-autoprefixer
+    - gulp-clean-css
+    - gulp-header
+    - gulp-rename
+    - gulp-sass
+    - jquery
+    - simple-line-icons
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 1_StaticWebHosting/website/js/cognito-auth.js,
+    1_StaticWebHosting/website/js/config.js, 1_StaticWebHosting/website/js/main.js, 1_StaticWebHosting/website/js/signOut.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/support-chat-bot/blob/master/README.md
+  path: README.md
+  blob_sha: fa04df2a1e5b0279292478589ea68969c4caf6aa
+  retrieved: true
+- type: manifest
+  path: 1_StaticWebHosting/website/package.json
+  blob_sha: 72987980a4ed457f13c6c65659aef37c4b57f4b4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 17649
+    JavaScript: 8772
+    CSS: 5476
+- type: Git tree
+  status: captured
+  sha: 0096d0d6c43ffadcab1cdc708cacdbfb0b45c961
+  truncated: false
+- type: source_file
+  path: 1_StaticWebHosting/website/js/cognito-auth.js
+  blob_sha: 029c4f4941c140f3fa71af964ad243d3cdeaa958
+  retrieved: true
+- type: source_file
+  path: 1_StaticWebHosting/website/js/config.js
+  blob_sha: e5831be3fc492eb326269c579fb8e148f5fd80e6
+  retrieved: true
+- type: source_file
+  path: 1_StaticWebHosting/website/js/main.js
+  blob_sha: aef2c9325e35c35ae9a81098016265672d3d6b81
+  retrieved: true
+- type: source_file
+  path: 1_StaticWebHosting/website/js/signOut.js
+  blob_sha: 86f5af35afed4f4dc203e34964349296483bdb58
+  retrieved: true

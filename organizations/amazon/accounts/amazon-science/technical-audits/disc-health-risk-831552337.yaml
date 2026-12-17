@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:30:37+00:00'
+evidence_fingerprint: 0a49d865ed78aeeab9bd3dbdcf5ad0bad653853f5b2c5d7a2e312173ee9ec797
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/disc-health-risk
+  repository_id: 831552337
+  url: https://github.com/amazon-science/disc-health-risk
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-12T04:56:30Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/disc-health-risk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 955663135e239e590a53ba9b8250d5b755afd110
+  manifest_paths: []
+  source_files_inspected:
+  - src/disc_health_risk/__init__.py
+  - src/disc_health_risk/Dataprep1_convert_all_XPT_files_to_CSV.py
+  - src/disc_health_risk/Dataprep2_create_merged_dataset.py
+  - src/disc_health_risk/Dataprep3_impute.py
+  repository_tree:
+    status: captured
+    sha: 66d09a75f8f2bdc3ce2ccbda2517e2e9085255cc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package provides the experimental Python implementation for an upcoming research paper titled _Modeling
+    health risks using neural network ensembles._
+  why_used: This package provides the experimental Python implementation for an upcoming research paper titled _Modeling
+    health risks using neural network ensembles._
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/disc_health_risk/__init__.py,
+    src/disc_health_risk/Dataprep1_convert_all_XPT_files_to_CSV.py, src/disc_health_risk/Dataprep2_create_merged_dataset.py,
+    src/disc_health_risk/Dataprep3_impute.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/disc-health-risk/blob/main/README.md
+  path: README.md
+  blob_sha: 955663135e239e590a53ba9b8250d5b755afd110
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 198288
+- type: Git tree
+  status: captured
+  sha: 66d09a75f8f2bdc3ce2ccbda2517e2e9085255cc
+  truncated: false
+- type: source_file
+  path: src/disc_health_risk/__init__.py
+  blob_sha: 97fa08f7610c2c4a8b9f392e95b3e3e98c306967
+  retrieved: true
+- type: source_file
+  path: src/disc_health_risk/Dataprep1_convert_all_XPT_files_to_CSV.py
+  blob_sha: 00899ccf7f1ca6bbe33d94f4898f10b52b872506
+  retrieved: true
+- type: source_file
+  path: src/disc_health_risk/Dataprep2_create_merged_dataset.py
+  blob_sha: 59b1e50550252dd1ea393f095a355da7fb9c0695
+  retrieved: true
+- type: source_file
+  path: src/disc_health_risk/Dataprep3_impute.py
+  blob_sha: 993ef7b671a2bd25f677b8531e6e1ffc20333ecc
+  retrieved: true

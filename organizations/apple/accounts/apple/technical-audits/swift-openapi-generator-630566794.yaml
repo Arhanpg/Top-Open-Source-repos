@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:28:46+00:00'
+evidence_fingerprint: 4bbb63a075f6b4c0c8b7b3f5fdb712ab8b3237a5c473cc13439703bea710cf74
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-openapi-generator
+  repository_id: 630566794
+  url: https://github.com/apple/swift-openapi-generator
+  description: Generate Swift client and server code from an OpenAPI document.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T09:37:26Z'
+  stars: 2022
+  readme_url: https://github.com/apple/swift-openapi-generator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 64d9d6e97a53dee23692d13be4183020d6755606
+  manifest_paths:
+  - Examples/manual-generation-generator-cli-example/Makefile
+  - Examples/metrics-middleware-example/docker/Dockerfile
+  source_files_inspected:
+  - IntegrationTest/Sources/Server/Empty.swift
+  - IntegrationTest/Package.swift
+  - IntegrationTest/Sources/Client/Empty.swift
+  repository_tree:
+    status: captured
+    sha: 9caa82ff205c8b80e50d8e4ca192495af7d3ec70
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Generate Swift client and server code from an OpenAPI document.
+  why_used: Generate Swift client and server code from an OpenAPI document.
+  core_features:
+  - name: Works with OpenAPI Specification versions 3.0 and 3.1 and has preliminary support for version 3.2.
+    description: Works with OpenAPI Specification versions 3.0 and 3.1 and has preliminary support for version 3.2.
+    evidence:
+    - README.md#Features
+  - name: Streaming request and response bodies enabling use cases such as JSON event streams, and large payloads
+      without buffering.
+    description: Streaming request and response bodies enabling use cases such as JSON event streams, and large
+      payloads without buffering.
+    evidence:
+    - README.md#Features
+  - name: Support for JSON, multipart, URL-encoded form, base64, plain text, and raw bytes, represented as value
+      types with type-safe properties.
+    description: Support for JSON, multipart, URL-encoded form, base64, plain text, and raw bytes, represented as
+      value types with type-safe properties.
+    evidence:
+    - README.md#Features
+  - name: Client, server, and middleware abstractions, decoupling the generated code from the HTTP client library
+      and web framework.
+    description: Client, server, and middleware abstractions, decoupling the generated code from the HTTP client
+      library and web framework.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: IntegrationTest/Sources/Server/Empty.swift,
+    IntegrationTest/Package.swift, IntegrationTest/Sources/Client/Empty.swift, IntegrationTest/Sources/Empty/Empty.swift'
+  setup_and_usage:
+  - 'Usage: Swift OpenAPI Generator can be used to generate API clients and server stubs.'
+  - 'Usage: Below you can see some example code, or you can follow one of the [step-by-step tutorials][tutorials-generator].'
+  limitations:
+  - 'Supported platforms and minimum versions: The generator is used during development and is supported on macOS,
+    Linux, and Windows.'
+  - 'Supported platforms and minimum versions: The generated code, runtime library, and transports are supported
+    on more'
+  - 'Supported platforms and minimum versions: platforms, listed below.'
+  - 'Supported platforms and minimum versions: | Component | macOS | Linux, Windows | iOS | tvOS | watchOS | visionOS
+    | Android |'
+  - 'Supported platforms and minimum versions: | ----------------------------------: | :--- | :------------ | :-
+    | :-- | :----- | :------ | :------ |'
+  - 'Supported platforms and minimum versions: | Generator plugin and CLI | ✅ 10.15+ | ✅ | ✖️ | ✖️ | ✖️ | ✖️ | ✖️
+    |'
+  - 'Supported platforms and minimum versions: | Generated code and runtime library | ✅ 10.15+ | ✅ | ✅ 13+ | ✅ 13+
+    | ✅ 6+ | ✅ 1+ | ✅ |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-openapi-generator/blob/main/README.md
+  path: README.md
+  blob_sha: 64d9d6e97a53dee23692d13be4183020d6755606
+  retrieved: true
+- type: manifest
+  path: Examples/manual-generation-generator-cli-example/Makefile
+  blob_sha: 6990d6a275990a355370737d5052879b1a6f7e19
+  retrieved: true
+- type: manifest
+  path: Examples/metrics-middleware-example/docker/Dockerfile
+  blob_sha: cbd2a74fd9f28a1b81e48e3de398e106ae2c78ff
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 1670228
+    Shell: 8049
+    HTML: 606
+- type: Git tree
+  status: captured
+  sha: 9caa82ff205c8b80e50d8e4ca192495af7d3ec70
+  truncated: false
+- type: source_file
+  path: IntegrationTest/Sources/Server/Empty.swift
+  blob_sha: d00c636ca4eb1744bc5153a2fc53ee59d6686a82
+  retrieved: true
+- type: source_file
+  path: IntegrationTest/Package.swift
+  blob_sha: c5527a1e9ea8f80ee7c8ec267ab8740f9469fd4a
+  retrieved: true
+- type: source_file
+  path: IntegrationTest/Sources/Client/Empty.swift
+  blob_sha: d00c636ca4eb1744bc5153a2fc53ee59d6686a82
+  retrieved: true
+- type: source_file
+  path: IntegrationTest/Sources/Empty/Empty.swift
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

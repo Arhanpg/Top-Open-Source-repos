@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:04:49+00:00
+- Generated: 2026-12-17T19:22:26+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/ErrorKind.java, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/MaterialProvidersException.java, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/package-info.java, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/Resource.java
+Architecture is not interpreted in evidence-only mode. Sampled source files: build-logic/src/main/kotlin/JacocoLcov.kt, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/ErrorKind.java, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/MaterialProvidersException.java, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/package-info.java
 
 ## Setup and usage
 
@@ -50,10 +50,10 @@ No setup information established.
 
 - README: https://github.com/aws/aws-crypto-tools-java/blob/main/README.md
 - README SHA: d204a4c2b441c9950bcc7793b76346bccbd34342
-- Manifests: build.gradle.kts, mpl/build.gradle.kts
-- Sampled source files: mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/ErrorKind.java, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/MaterialProvidersException.java, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/package-info.java, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/Resource.java
+- Manifests: build.gradle.kts, build-logic/build.gradle.kts, dbesdk/build.gradle.kts, mpl/build.gradle.kts, sel/build.gradle.kts, build-logic/java-surface/build.gradle.kts
+- Sampled source files: build-logic/src/main/kotlin/JacocoLcov.kt, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/ErrorKind.java, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/MaterialProvidersException.java, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/package-info.java
 - Git tree state: captured
-- Evidence fingerprint: 87d7e72ee72299e55521d4de73b1b960c71de0cc9f96ff586077497230830178
+- Evidence fingerprint: 83745488bf2df17d493c28186f411ff49b055e80235c367ca07dc781cdc1984b
 
 ## Unverified / unknown
 

@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:27:18+00:00'
+evidence_fingerprint: d57c8b01da9a88d6b6107775f76ad269ea7f926fa62cafa333883d59e6072706
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/WeMM-Embedding
+  repository_id: 1345606017
+  url: https://github.com/Tencent/WeMM-Embedding
+  description: WeMM-Embedding is a family of universal multimodal embedding models by the WeChat Vision Team at
+    Tencent, supporting multimodal understanding and retrieval.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T07:49:12Z'
+  stars: 1952
+  readme_url: https://github.com/Tencent/WeMM-Embedding/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c6b0bdfd61e70a65e948b4cfcd47f4ce3f04aaa4
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  - mmeb_v3_eval/requirements.txt
+  - runtime/gguf/CMakeLists.txt
+  - runtime/gguf/requirements.txt
+  source_files_inspected:
+  - mmeb_v3_eval/src/arguments.py
+  - mmeb_v3_eval/src/constant/dataset_hf_path.py
+  repository_tree:
+    status: captured
+    sha: 8815ca3e025ce8c8bb3f3d30a7a9bf97e96919bc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**WeMM-Embedding-Omni** is an omnimodal embedding model family from WeChat Vision that maps text, images,
+    visual documents, audio, and video into a shared vector space. Built on WeMM-Video, it natively encodes videos
+    together with their soundtracks and accepts interleaved inputs across modalities. Spanning 0.9B to 35B-A3B,
+    the family achieves state-of-the-art performance across multimodal benchmarks, with particularly strong leads
+    in audio and audio-visual video understanding.'
+  why_used: WeMM-Embedding is a family of universal multimodal embedding models by the WeChat Vision Team at Tencent,
+    supporting multimodal understanding and retrieval.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Shell
+    - CMake
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - accelerate
+    - av
+    - datasets
+    - gguf
+    - huggingface-hub
+    - numpy
+    - pillow
+    - pyyaml
+    - qwen-vl-utils
+    - requests
+    - safetensors
+    - sentence-transformers
+    - soundfile
+    - torch
+    - torchcodec
+    - torchvision
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mmeb_v3_eval/src/__init__.py,
+    mmeb_v3_eval/src/arguments.py, mmeb_v3_eval/src/constant/__init__.py, mmeb_v3_eval/src/constant/dataset_hf_path.py'
+  setup_and_usage:
+  - 'Quick start: The following examples use tencent/WeMM-Embedding-Omni-3B on a CUDA GPU. Replace model_id with
+    any checkpoint from the Model Zoo (or a local directory).'
+  - 'Quick start: pip install huggingface-hub'
+  - 'Quick start: pip install torch torchvision torchaudio accelerate transformers==5.11.0 \'
+  - 'Quick start: -r "$(hf download tencent/WeMM-Embedding-Omni-3B requirements-inference.txt)"'
+  - 'Quick start: Use **transformers==5.11.0** for all five released Omni checkpoints. Their processor checks this
+    exact version at load time. For the Sentence Transformers example, also install **sentence-transformers==5.7.0**.
+    The examples were verified in BF16 with PyTorch 2.13.0 (CUDA 12.9).'
+  - 'Quick start: For 35B-A3B across GPUs, install CUDA-compatible flash-linear-attention and causal-conv1d, pass
+    device_map="auto" and omit .to("cuda"). The root requirements.txt is for the WeMM-Embedding (VL) 2B/4B/9B models.'
+  - 'Quick start: For the GGUF runtime, see the 0.9B GGUF model card for build instructions and examples using the
+    Python and native C++ runners.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/WeMM-Embedding/blob/main/README.md
+  path: README.md
+  blob_sha: c6b0bdfd61e70a65e948b4cfcd47f4ce3f04aaa4
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 4f559f71c14254e6a3a507cc99ef20077ae1fb7b
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 27331818762fa646e2ee45ba589895bee918df72
+  retrieved: true
+- type: manifest
+  path: mmeb_v3_eval/requirements.txt
+  blob_sha: 64de94622314809d4e836f475df44acda0478a99
+  retrieved: true
+- type: manifest
+  path: runtime/gguf/CMakeLists.txt
+  blob_sha: 6a1851bfe3093e25b06e4644e1635eafde2cb157
+  retrieved: true
+- type: manifest
+  path: runtime/gguf/requirements.txt
+  blob_sha: b28c051804e85f5ec13fb8d6084f97be2a5965cc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1319571
+    C++: 77541
+    Shell: 21873
+    CMake: 2742
+    Dockerfile: 1536
+- type: Git tree
+  status: captured
+  sha: 8815ca3e025ce8c8bb3f3d30a7a9bf97e96919bc
+  truncated: false
+- type: source_file
+  path: mmeb_v3_eval/src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: mmeb_v3_eval/src/arguments.py
+  blob_sha: 14d87af75d58473ebd67cf30a414db4b1f5ea9bf
+  retrieved: true
+- type: source_file
+  path: mmeb_v3_eval/src/constant/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: mmeb_v3_eval/src/constant/dataset_hf_path.py
+  blob_sha: 7fcb7a4aa3802790105937608abc0e55b27cd191
+  retrieved: true

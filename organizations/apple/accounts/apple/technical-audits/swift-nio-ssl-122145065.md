@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T09:04:26+00:00
+- Generated: 2026-12-17T19:20:26+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C++, Assembly, C, Swift, NASL, Python, Shell, CMake, Ruby, Dockerfile
+- Languages: C++, Assembly, C, Swift, NASL, Shell, Python, CMake, Ruby, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration, Docker build configuration
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, docker/Dockerfile, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/CNIOBoringSSL/CMakeLists.txt, Sources/CNIOBoringSSLShims/CMakeLists.txt
 - Sampled source files: Benchmarks/Benchmarks/NIOSSLBenchmarks/Benchmarks.swift, Benchmarks/Benchmarks/NIOSSLBenchmarks/ManyWrites.swift, Benchmarks/Benchmarks/NIOSSLBenchmarks/Shared.swift, Benchmarks/Benchmarks/NIOSSLBenchmarks/SimpleHandshake.swift
 - Git tree state: captured
-- Evidence fingerprint: 205b268751a0ca21e9fc45eed1d1e7832a88b5cdf554e124fc188da763a31ccb
+- Evidence fingerprint: 06721180f4a9722a63c700e250d18e16b8be1ab19bf4b6011c8e6ab5e00259af
 
 ## Unverified / unknown
 

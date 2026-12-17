@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:16:10+00:00'
+evidence_fingerprint: e21edd9e9e1b190ad105d188e8aba76c9b89d45391189ff00380dfeafbef8ee6
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/WeDLM
+  repository_id: 1122211060
+  url: https://github.com/Tencent/WeDLM
+  description: 'WeDLM: The fastest diffusion language model with standard causal attention and native KV cache compatibility,
+    delivering real speedups over vLLM-optimized baselines.'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-03T01:23:10Z'
+  stars: 658
+  readme_url: https://github.com/Tencent/WeDLM/blob/main/Readme.md
+  readme_path: Readme.md
+  readme_sha: 1eaec3866a776910f9f01ee20b2e8e05fb96342a
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - finetune/src/__init__.py
+  - finetune/src/attention.py
+  - finetune/src/batch.py
+  - finetune/src/config.py
+  repository_tree:
+    status: captured
+    sha: 886c7a23e87409b69658abb4690a66972640f854
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '&nbsp; &nbsp; &nbsp;'
+  why_used: 'WeDLM: The fastest diffusion language model with standard causal attention and native KV cache compatibility,
+    delivering real speedups over vLLM-optimized baselines.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - flash-attn
+    - flask
+    - huggingface_hub
+    - ninja
+    - numpy
+    - packaging
+    - psutil
+    - safetensors
+    - torch
+    - tqdm
+    - transformers
+    - triton
+    - xxhash
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: finetune/src/__init__.py,
+    finetune/src/attention.py, finetune/src/batch.py, finetune/src/config.py'
+  setup_and_usage:
+  - 'Installation: git clone https://github.com/tencent/WeDLM.git'
+  - 'Installation: cd WeDLM && bash install.sh'
+  - 'Installation from Source: **Requirements:** Python 3.9+, PyTorch 2.1+, CUDA 11.8+'
+  - 'Installation from Source: git clone https://github.com/tencent/WeDLM.git'
+  - 'Installation from Source: cd WeDLM && bash install.sh'
+  - 'Installation from Source: > flash-attn requires compilation and must be installed after PyTorch.'
+  - 'Installation from Source: > The install.sh script handles this automatically (default: CUDA 12.9).'
+  - 'Installation from Source: > For other CUDA versions: CUDA_VERSION=cu124 bash install.sh'
+  limitations:
+  - 'HuggingFace Compatibility: For training or simple forward passes, we provide a standard HF interface.'
+  - 'HuggingFace Compatibility: > **For fast inference, use the wedlm engine** (shown in Quick Start). The HF interface
+    below is for training/forward pass convenience only.'
+  - 'HuggingFace Compatibility: from transformers import AutoTokenizer, AutoModelForCausalLM'
+  - 'HuggingFace Compatibility: tokenizer = AutoTokenizer.from_pretrained("tencent/WeDLM-8B-Instruct", trust_remote_code=True)'
+  - 'HuggingFace Compatibility: model = AutoModelForCausalLM.from_pretrained("tencent/WeDLM-8B-Instruct", trust_remote_code=True)'
+  - 'HuggingFace Compatibility: inputs = tokenizer("Hello", return_tensors="pt")'
+  - 'HuggingFace Compatibility: out = model(**inputs)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/WeDLM/blob/main/Readme.md
+  path: Readme.md
+  blob_sha: 1eaec3866a776910f9f01ee20b2e8e05fb96342a
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: bbfb7d3cc03dc79648f2b295062a2d8c65da47ae
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e57e5eca55279f0b7ac028cc3c7bf102d8ad8a23
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 8e21c81770ace5f0890c674d5e6dea96a603fd48
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 452992
+    Shell: 6530
+- type: Git tree
+  status: captured
+  sha: 886c7a23e87409b69658abb4690a66972640f854
+  truncated: false
+- type: source_file
+  path: finetune/src/__init__.py
+  blob_sha: 009428fea6fca6dde94c180a06f18941b04e50b4
+  retrieved: true
+- type: source_file
+  path: finetune/src/attention.py
+  blob_sha: f69db3de998714fbd8a5ca8054819a469803c0cb
+  retrieved: true
+- type: source_file
+  path: finetune/src/batch.py
+  blob_sha: a7db246c0478fbfb5bb80beced18c6c6ee2b7787
+  retrieved: true
+- type: source_file
+  path: finetune/src/config.py
+  blob_sha: 59696f49f2d842b81ab6feb0d3bc0460a4b081b2
+  retrieved: true

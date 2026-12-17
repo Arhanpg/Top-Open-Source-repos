@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:22:57+00:00'
+evidence_fingerprint: e39a2e67a7aeac76243e59588450bd9b8e203b4b5ed0703e3a16e2d26daf51c6
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-sqs-java-messaging-lib
+  repository_id: 27937245
+  url: https://github.com/awslabs/amazon-sqs-java-messaging-lib
+  description: 'This Amazon SQS Java Messaging Library holds the Java Message Service compatible classes, that are
+    used for communicating with Amazon Simple Queue Service. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-26T23:11:54Z'
+  stars: 183
+  readme_url: https://github.com/awslabs/amazon-sqs-java-messaging-lib/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 88b0d1d047719aae3a160ef387602803d886fcc6
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazon/sqs/javamessaging/acknowledge/AcknowledgeMode.java
+  - src/main/java/com/amazon/sqs/javamessaging/acknowledge/Acknowledger.java
+  - src/main/java/com/amazon/sqs/javamessaging/acknowledge/AutoAcknowledger.java
+  - src/main/java/com/amazon/sqs/javamessaging/acknowledge/BulkSQSOperation.java
+  repository_tree:
+    status: captured
+    sha: 4d8bf626a5e9cc4d1fe567e69205774afa32876e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon SQS Java Messaging Library ======================================== The **Amazon SQS Java Messaging
+    Library** holds the Java Message Service compatible classes, that are used for communicating with Amazon Simple
+    Queue Service. This project builds on top of the AWS SDK for Java to use Amazon SQS as the JMS (as defined in
+    Jakarta 3.1 specification) provider for the messaging applications without running any additional software.
+  why_used: This Amazon SQS Java Messaging Library holds the Java Message Service compatible classes, that are used
+    for communicating with Amazon Simple Queue Service.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-sqs-java-messaging-lib
+    - assertj-core
+    - auth
+    - central-publishing-maven-plugin
+    - hamcrest
+    - jakarta.jms-api
+    - junit-jupiter
+    - maven-compiler-plugin
+    - maven-failsafe-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - mockito-junit-jupiter
+    - slf4j-api
+    - sqs
+    - utils
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazon/sqs/javamessaging/acknowledge/AcknowledgeMode.java,
+    src/main/java/com/amazon/sqs/javamessaging/acknowledge/Acknowledger.java, src/main/java/com/amazon/sqs/javamessaging/acknowledge/AutoAcknowledger.java,
+    src/main/java/com/amazon/sqs/javamessaging/acknowledge/BulkSQSOperation.java'
+  setup_and_usage:
+  - 'Getting Started: * **Sign up for AWS** — Before you begin, you need an AWS account. For more information about
+    creating an AWS account and retrieving your AWS credentials, see AWS Account and Credentials in the AWS SDK
+    for Java Developer Guide.'
+  - 'Getting Started: * **Minimum requirements** — To use the sample application, you''ll need Java 8 (or later)
+    and Maven 3. For more information about the requirements, see the Getting Started section of the Amazon SQS
+    Developer Guide.'
+  - 'Getting Started: * **Download** — Download the latest release or pick it up from Maven:'
+  - 'Getting Started: amazon-sqs-java-messaging-lib'
+  - 'Getting Started: * **Further information** - Read the API documentation.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-sqs-java-messaging-lib/blob/master/README.md
+  path: README.md
+  blob_sha: 88b0d1d047719aae3a160ef387602803d886fcc6
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: cc893f9c6c8926ac01d39391ecb93e46ef1bc569
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 642206
+- type: Git tree
+  status: captured
+  sha: 4d8bf626a5e9cc4d1fe567e69205774afa32876e
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazon/sqs/javamessaging/acknowledge/AcknowledgeMode.java
+  blob_sha: e22e4249431bed8d22c51263c6846f04afc3878d
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/sqs/javamessaging/acknowledge/Acknowledger.java
+  blob_sha: 9c2db6ef0f0f984d21dc4e0e803f652b23daf046
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/sqs/javamessaging/acknowledge/AutoAcknowledger.java
+  blob_sha: f155a2abcea91cfe1647da807f5ba98208320c2f
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/sqs/javamessaging/acknowledge/BulkSQSOperation.java
+  blob_sha: 2c9b56f866dbeb39a47f5e6b60a7d690781f4a26
+  retrieved: true

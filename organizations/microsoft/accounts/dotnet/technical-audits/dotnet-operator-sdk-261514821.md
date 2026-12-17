@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:11:30+00:00
+- Generated: 2026-12-17T19:37:10+00:00
 
 ## Project purpose
 
@@ -72,7 +72,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: .release/package.json, docs/package.json
 - Sampled source files: src/KubeOps.Abstractions/Builder/EntityLoggingScopeEnricherBuilderExtensions.cs, src/KubeOps.Abstractions/Builder/FieldManagerName.cs, src/KubeOps.Abstractions/Builder/IOperatorBuilder.cs, src/KubeOps.Abstractions/Builder/KubeOpsGeneratedRegistrationsAttribute.cs
 - Git tree state: captured
-- Evidence fingerprint: 716a9bb5f8cf0fad8ffa33fc5cf80fa94cf94c4c5edf523b8dcac2b6b9c7e3db
+- Evidence fingerprint: 34b722ec49c376093822a0f116354df7244fa561c8ba16a280f658e9e046647b
 
 ## Unverified / unknown
 

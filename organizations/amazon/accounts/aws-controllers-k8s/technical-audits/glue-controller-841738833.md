@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T23:09:41+00:00
+- Generated: 2026-12-17T19:11:26+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, test/e2e/requirements.txt
 - Sampled source files: cmd/controller/main.go, pkg/resource/database/delta.go, pkg/resource/database/delta_test.go, pkg/resource/database/descriptor.go
 - Git tree state: captured
-- Evidence fingerprint: 09f7949aae24a54307a88329398e9f7a0c9453db72123c475aee75f761a7ae9d
+- Evidence fingerprint: b771eb9bd184014babd71b839053af7fd7cbfa7ccaf578a6bd67b1e1b16edc50
 
 ## Unverified / unknown
 

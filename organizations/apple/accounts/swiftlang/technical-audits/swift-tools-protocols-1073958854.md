@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-11T11:18:12+00:00
+- Generated: 2026-12-17T19:23:22+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/BuildServerProtocol/CMakeLists.txt, Sources/LanguageServerProtocol/CMakeLists.txt, Sources/LanguageServerProtocolTransport/CMakeLists.txt
 - Sampled source files: .github/scripts/cmake-smoke-test.sh, .github/scripts/prebuild.sh, Package.swift, Sources/BuildServerProtocol/Messages.swift
 - Git tree state: captured
-- Evidence fingerprint: 82e01a53c58ebb0d78c46e522dc51776602c18f9326a5d57e9f9793921b39b0b
+- Evidence fingerprint: 3c3dec76b355c1b50aa480bc7c6df442aeaf05c29cc0ab387c67f1ec6b8dc49c
 
 ## Unverified / unknown
 

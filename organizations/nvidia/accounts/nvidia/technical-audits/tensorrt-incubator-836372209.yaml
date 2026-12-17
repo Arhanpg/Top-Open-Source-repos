@@ -1,0 +1,169 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:35:02+00:00'
+evidence_fingerprint: a94e79142319907a6e8dd03400ff498dbd558cc9abf4131604b60254cb864d05
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/TensorRT-Incubator
+  repository_id: 836372209
+  url: https://github.com/NVIDIA/TensorRT-Incubator
+  description: Experimental projects related to TensorRT
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-02T06:14:35Z'
+  stars: 128
+  readme_url: https://github.com/NVIDIA/TensorRT-Incubator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 170de4c97fecbebface0b74221ed1f03a8520c22
+  manifest_paths:
+  - mlir-tensorrt/CMakeLists.txt
+  - mlir-tensorrt/pyproject.toml
+  - tripy/Dockerfile
+  - tripy/pyproject.toml
+  - tripy/setup.py
+  - mlir-tensorrt/common/CMakeLists.txt
+  source_files_inspected:
+  - mlir-tensorrt/compiler/lib/Analysis/AliasAnalysis.cpp
+  - mlir-tensorrt/compiler/lib/Backends/Host/HostBackend.cpp
+  - mlir-tensorrt/compiler/lib/Backends/Host/Passes.cpp
+  - mlir-tensorrt/compiler/lib/Backends/Kernel/KernelBackend.cpp
+  repository_tree:
+    status: captured
+    sha: b61bfe79dbceb03951e333b796bb86d2324f0076
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository includes experimental projects related to TensorRT. Each project is contained in its
+    own subdirectory; see the READMEs there for more details.
+  why_used: Experimental projects related to TensorRT
+  core_features: []
+  technology_stack:
+    languages:
+    - MLIR
+    - C++
+    - Python
+    - Jupyter Notebook
+    - CMake
+    - C
+    - Shell
+    - HTML
+    - Dockerfile
+    - Lua
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - apache-tvm-ffi
+    - black
+    - click
+    - colored
+    - datasets
+    - einops
+    - flax
+    - librosa
+    - lit
+    - matplotlib
+    - ml_dtypes
+    - mlir-tensorrt-compiler
+    - mlir-tensorrt-runtime
+    - nanobind
+    - numpy
+    - nvidia-cuda-runtime-cu12
+    - nvidia-ml-py
+    - nvtx
+    - openpyxl
+    - pandas
+    - psutil
+    - pyarrow
+    - pybind11
+    - pytest
+    - pytest-xdist
+    - sh
+    - soundfile
+    - tensorrt-cu12
+    - torch
+    - torchvision
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mlir-tensorrt/compiler/lib/Analysis/AliasAnalysis.cpp,
+    mlir-tensorrt/compiler/lib/Backends/Host/HostBackend.cpp, mlir-tensorrt/compiler/lib/Backends/Host/Passes.cpp,
+    mlir-tensorrt/compiler/lib/Backends/Kernel/KernelBackend.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/TensorRT-Incubator/blob/main/README.md
+  path: README.md
+  blob_sha: 170de4c97fecbebface0b74221ed1f03a8520c22
+  retrieved: true
+- type: manifest
+  path: mlir-tensorrt/CMakeLists.txt
+  blob_sha: cbd9bd194605833be4f4e6dcb271b2e50cd529fb
+  retrieved: true
+- type: manifest
+  path: mlir-tensorrt/pyproject.toml
+  blob_sha: 21cc594fbb0d94342175e82a36b62f323322850c
+  retrieved: true
+- type: manifest
+  path: tripy/Dockerfile
+  blob_sha: 0efb1fe96a4f25890d448fd211099b05f73a8df7
+  retrieved: true
+- type: manifest
+  path: tripy/pyproject.toml
+  blob_sha: 0b6ae85476cdc1464b2b98af547016a857cbf428
+  retrieved: true
+- type: manifest
+  path: tripy/setup.py
+  blob_sha: 548ae0cca4d02b66db8bd37ea7a54d55677e31e7
+  retrieved: true
+- type: manifest
+  path: mlir-tensorrt/common/CMakeLists.txt
+  blob_sha: 352bdd061799bff9f1adfa7f2c73e24e2293b93e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    MLIR: 6119005
+    C++: 5780336
+    Python: 2002762
+    Jupyter Notebook: 479709
+    CMake: 291179
+    C: 80226
+    Shell: 37263
+    HTML: 26104
+    Dockerfile: 2358
+    Lua: 232
+- type: Git tree
+  status: captured
+  sha: b61bfe79dbceb03951e333b796bb86d2324f0076
+  truncated: false
+- type: source_file
+  path: mlir-tensorrt/compiler/lib/Analysis/AliasAnalysis.cpp
+  blob_sha: 3a19b8aafc83045d3704a59ded83f276f715e216
+  retrieved: true
+- type: source_file
+  path: mlir-tensorrt/compiler/lib/Backends/Host/HostBackend.cpp
+  blob_sha: 8ad868ed68d29bfd1c7aa2e0f47f4b32daa0ee5a
+  retrieved: true
+- type: source_file
+  path: mlir-tensorrt/compiler/lib/Backends/Host/Passes.cpp
+  blob_sha: c2b43bd4b047382cbecd0443ae51d82c63aa6417
+  retrieved: true
+- type: source_file
+  path: mlir-tensorrt/compiler/lib/Backends/Kernel/KernelBackend.cpp
+  blob_sha: 14bca389a1c91bc365bfbd48f2deeb9a0a5735f5
+  retrieved: true

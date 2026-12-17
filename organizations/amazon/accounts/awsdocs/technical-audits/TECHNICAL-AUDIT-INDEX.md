@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-17T09:06:13+00:00
+Updated: 2026-12-17T19:37:19+00:00
 
 ## Status counts
 
-- evidence_only: 234
+- evidence_only: 244
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -244,5 +244,15 @@ Updated: 2026-12-17T09:06:13+00:00
 | aws-service-catalog-admin-guide-166134601 | evidence_only | [aws-service-catalog-admin-guide-166134601.md](aws-service-catalog-admin-guide-166134601.md) | [aws-service-catalog-admin-guide-166134601.yaml](aws-service-catalog-admin-guide-166134601.yaml) |
 | aws-single-sign-on-user-guide-111005850 | evidence_only | [aws-single-sign-on-user-guide-111005850.md](aws-single-sign-on-user-guide-111005850.md) | [aws-single-sign-on-user-guide-111005850.yaml](aws-single-sign-on-user-guide-111005850.yaml) |
 | aws-site-to-site-vpn-user-guide-164041072 | evidence_only | [aws-site-to-site-vpn-user-guide-164041072.md](aws-site-to-site-vpn-user-guide-164041072.md) | [aws-site-to-site-vpn-user-guide-164041072.yaml](aws-site-to-site-vpn-user-guide-164041072.yaml) |
+| aws-snowball-developer-guide-118503433 | evidence_only | [aws-snowball-developer-guide-118503433.md](aws-snowball-developer-guide-118503433.md) | [aws-snowball-developer-guide-118503433.yaml](aws-snowball-developer-guide-118503433.yaml) |
+| aws-step-functions-developer-guide-122409283 | evidence_only | [aws-step-functions-developer-guide-122409283.md](aws-step-functions-developer-guide-122409283.md) | [aws-step-functions-developer-guide-122409283.yaml](aws-step-functions-developer-guide-122409283.yaml) |
+| aws-storagegateway-user-guide-119110014 | evidence_only | [aws-storagegateway-user-guide-119110014.md](aws-storagegateway-user-guide-119110014.md) | [aws-storagegateway-user-guide-119110014.yaml](aws-storagegateway-user-guide-119110014.yaml) |
+| aws-support-user-guide-124143153 | evidence_only | [aws-support-user-guide-124143153.md](aws-support-user-guide-124143153.md) | [aws-support-user-guide-124143153.yaml](aws-support-user-guide-124143153.yaml) |
+| aws-systems-manager-user-guide-123610773 | evidence_only | [aws-systems-manager-user-guide-123610773.md](aws-systems-manager-user-guide-123610773.md) | [aws-systems-manager-user-guide-123610773.yaml](aws-systems-manager-user-guide-123610773.yaml) |
+| aws-toolkit-eclipse-user-guide-58993179 | evidence_only | [aws-toolkit-eclipse-user-guide-58993179.md](aws-toolkit-eclipse-user-guide-58993179.md) | [aws-toolkit-eclipse-user-guide-58993179.yaml](aws-toolkit-eclipse-user-guide-58993179.yaml) |
+| aws-toolkit-jetbrains-user-guide-185268859 | evidence_only | [aws-toolkit-jetbrains-user-guide-185268859.md](aws-toolkit-jetbrains-user-guide-185268859.md) | [aws-toolkit-jetbrains-user-guide-185268859.yaml](aws-toolkit-jetbrains-user-guide-185268859.yaml) |
+| aws-toolkit-visual-studio-user-guide-64702398 | evidence_only | [aws-toolkit-visual-studio-user-guide-64702398.md](aws-toolkit-visual-studio-user-guide-64702398.md) | [aws-toolkit-visual-studio-user-guide-64702398.yaml](aws-toolkit-visual-studio-user-guide-64702398.yaml) |
+| aws-toolkit-vs-code-user-guide-180669333 | evidence_only | [aws-toolkit-vs-code-user-guide-180669333.md](aws-toolkit-vs-code-user-guide-180669333.md) | [aws-toolkit-vs-code-user-guide-180669333.yaml](aws-toolkit-vs-code-user-guide-180669333.yaml) |
+| aws-tools-ado-vsts-user-guide-184629334 | evidence_only | [aws-tools-ado-vsts-user-guide-184629334.md](aws-tools-ado-vsts-user-guide-184629334.md) | [aws-tools-ado-vsts-user-guide-184629334.yaml](aws-tools-ado-vsts-user-guide-184629334.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

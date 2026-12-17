@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-11T11:11:48+00:00'
-evidence_fingerprint: 358719bde925c44e7e8493d8e9d7fba5df367ae8374ccf36fb41edde0e662fbd
+generated_at: '2026-12-17T19:17:30+00:00'
+evidence_fingerprint: e27d9dfa9ef5be1a10b6db04f268c9ad63381a6cbf48d7f5d629356d4794bcac
 repository_metadata:
   company: Amazon
   account: cdklabs
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T21:44:55Z'
-  stars: 114
+  pushed_at: '2026-12-11T22:13:10Z'
+  stars: 113
   readme_url: https://github.com/cdklabs/cdk-nextjs/blob/main/README.md
   readme_path: README.md
-  readme_sha: aecb818b52e1d3d8a979706c039986b6abd0636d
+  readme_sha: fadd0cdf15400a06f1adaf6673cba7d4dd334a2c
   manifest_paths:
   - package.json
   - examples/package.json
@@ -33,7 +33,7 @@ repository_metadata:
   - src/adapter/aws-cache-store.test.ts
   repository_tree:
     status: captured
-    sha: 1e6ca96efa3ce05e56519056d56cfe538c3f6eac
+    sha: 84b2c17591f0c669360e82ca93cf795e1ef72d9c
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -226,14 +226,12 @@ analysis:
     CloudFront signs each request to the Lambda Function URL with SigV4, which uses that header. Send credentials
     under a different name (e.g. x-authorization) and read that header in your app. cdk-nextjs does not rename it
     for you — it no longer uses AWS '
-  - 'Limitations: - If using NextjsGlobalFunctions, a POST or PUT with a request body must carry an x-amz-content-sha256
+  - 'Limitations: - If using NextjsGlobalFunctions, a request with a body (POST, PUT, PATCH) must carry an x-amz-content-sha256
     header holding the hex SHA-256 of that body. This is AWS behavior, not a cdk-nextjs choice: CloudFront signs
     the origin request to the Lambda Function URL with SigV4 but does not hash the body, and Lambda rejects an unsigned
-    payload with 403 Inval'
-  - 'Limitations: - If using NextjsGlobalWebFunctions, the stack must deploy to a Region with Lambda Web Functions.
-    cdk-nextjs doesn''t check the Region at synth: elsewhere the deploy fails on the first AWS::Lambda::WebFunction.
-    Memory is fixed at 2 GB on Arm64, there are no WebSocket upgrades, and the endpoint stays IAM_AUTH in the stack''s
-    Region: an override that a'
+    payload with 40'
+  - 'Limitations: - A native submitted before the page hydrates (a server action form without JavaScript, or clicked
+    before the bundle loads): the browser sends it, not the wrapper.'
   unknowns:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
@@ -242,7 +240,7 @@ evidence_sources:
 - type: README
   url: https://github.com/cdklabs/cdk-nextjs/blob/main/README.md
   path: README.md
-  blob_sha: aecb818b52e1d3d8a979706c039986b6abd0636d
+  blob_sha: fadd0cdf15400a06f1adaf6673cba7d4dd334a2c
   retrieved: true
 - type: manifest
   path: package.json
@@ -270,13 +268,13 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 1969048
-    JavaScript: 86510
+    TypeScript: 2009613
+    JavaScript: 104980
     Shell: 68422
     Dockerfile: 4316
 - type: Git tree
   status: captured
-  sha: 1e6ca96efa3ce05e56519056d56cfe538c3f6eac
+  sha: 84b2c17591f0c669360e82ca93cf795e1ef72d9c
   truncated: false
 - type: source_file
   path: src/index.ts
@@ -284,7 +282,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: scripts/e2e-harness/app.js
-  blob_sha: a293d1c5e034b33316dddde6a15ae9a228edcd19
+  blob_sha: f3a25068a3580fa4058817b5db0948b1c4bf2df9
   retrieved: true
 - type: source_file
   path: src/adapter/adapter.test.ts

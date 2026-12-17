@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-17T09:06:13+00:00
+Updated: 2026-12-17T19:37:21+00:00
 
 ## Status counts
 
-- evidence_only: 144
+- evidence_only: 152
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -160,3 +160,11 @@ Updated: 2026-12-17T09:06:13+00:00
 | skillspector-1187630119 | evidence_only | [skillspector-1187630119.md](skillspector-1187630119.md) | [skillspector-1187630119.yaml](skillspector-1187630119.yaml) |
 | sol-execbench-1173029243 | evidence_only | [sol-execbench-1173029243.md](sol-execbench-1173029243.md) | [sol-execbench-1173029243.yaml](sol-execbench-1173029243.yaml) |
 | spatial-iq-1277059539 | evidence_only | [spatial-iq-1277059539.md](spatial-iq-1277059539.md) | [spatial-iq-1277059539.yaml](spatial-iq-1277059539.yaml) |
+| stable-diffusion-webui-tensorrt-702791636 | evidence_only | [stable-diffusion-webui-tensorrt-702791636.md](stable-diffusion-webui-tensorrt-702791636.md) | [stable-diffusion-webui-tensorrt-702791636.yaml](stable-diffusion-webui-tensorrt-702791636.yaml) |
+| star-attention-891123403 | evidence_only | [star-attention-891123403.md](star-attention-891123403.md) | [star-attention-891123403.yaml](star-attention-891123403.yaml) |
+| streamlift-1135263787 | evidence_only | [streamlift-1135263787.md](streamlift-1135263787.md) | [streamlift-1135263787.yaml](streamlift-1135263787.yaml) |
+| symnmf-factors-1311287704 | evidence_only | [symnmf-factors-1311287704.md](symnmf-factors-1311287704.md) | [symnmf-factors-1311287704.yaml](symnmf-factors-1311287704.yaml) |
+| tamingaistoragesystems-1382983958 | evidence_only | [tamingaistoragesystems-1382983958.md](tamingaistoragesystems-1382983958.md) | [tamingaistoragesystems-1382983958.yaml](tamingaistoragesystems-1382983958.yaml) |
+| tensorrt-184657328 | evidence_only | [tensorrt-184657328.md](tensorrt-184657328.md) | [tensorrt-184657328.yaml](tensorrt-184657328.yaml) |
+| tensorrt-edge-llm-1068647533 | evidence_only | [tensorrt-edge-llm-1068647533.md](tensorrt-edge-llm-1068647533.md) | [tensorrt-edge-llm-1068647533.yaml](tensorrt-edge-llm-1068647533.yaml) |
+| tensorrt-incubator-836372209 | evidence_only | [tensorrt-incubator-836372209.md](tensorrt-incubator-836372209.md) | [tensorrt-incubator-836372209.yaml](tensorrt-incubator-836372209.yaml) |

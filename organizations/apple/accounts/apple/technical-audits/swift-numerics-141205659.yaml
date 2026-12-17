@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:26:02+00:00'
+evidence_fingerprint: c95625b6cc6123ac48dadbe54b1a747ff9fbb567de131dc4cf5550f336cf80f0
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-numerics
+  repository_id: 141205659
+  url: https://github.com/apple/swift-numerics
+  description: Advanced mathematical types and functions for Swift
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T16:01:43Z'
+  stars: 1880
+  readme_url: https://github.com/apple/swift-numerics/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 73e62e6e93dd6e0af901f6df821e1e44b81e9869
+  manifest_paths:
+  - CMakeLists.txt
+  - Sources/CMakeLists.txt
+  - Sources/_NumericsShims/CMakeLists.txt
+  - Sources/_TestSupport/CMakeLists.txt
+  - Sources/ComplexModule/CMakeLists.txt
+  - Sources/IntegerUtilities/CMakeLists.txt
+  source_files_inspected:
+  - Package.swift
+  - Sources/_NumericsShims/_NumericsShims.c
+  - Sources/_NumericsShims/include/_NumericsShims.h
+  - Sources/_TestSupport/BlackHole.swift
+  repository_tree:
+    status: captured
+    sha: 942a0bdcb3b7e1515a90b49a5a1ebb3a4ab4397b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Swift Numerics provides a set of modules that support numerical computing in Swift. These modules fall
+    broadly into two categories:'
+  why_used: Advanced mathematical types and functions for Swift
+  core_features:
+  - name: Raise an issue with the [enhancement] tag.
+    description: Raise an issue with the [enhancement] tag.
+    evidence:
+    - README.md#How to propose a new feature for an existing module
+  - name: Raise a PR with your implementation, and discuss the implementation there.
+    description: Raise a PR with your implementation, and discuss the implementation there.
+    evidence:
+    - README.md#How to propose a new feature for an existing module
+  - name: Once there is a consensus that the new feature is desirable and the design is suitable, it can be merged.
+    description: Once there is a consensus that the new feature is desirable and the design is suitable, it can
+      be merged.
+    evidence:
+    - README.md#How to propose a new feature for an existing module
+  technology_stack:
+    languages:
+    - Swift
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/_NumericsShims/_NumericsShims.c,
+    Sources/_NumericsShims/include/_NumericsShims.h, Sources/_TestSupport/BlackHole.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-numerics/blob/main/README.md
+  path: README.md
+  blob_sha: 73e62e6e93dd6e0af901f6df821e1e44b81e9869
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 5b1fa3b67ce7eca932b632fe6e264a5c24fc1ea3
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: 4bd3902abebf361a74cd17be83d4181783343a3b
+  retrieved: true
+- type: manifest
+  path: Sources/_NumericsShims/CMakeLists.txt
+  blob_sha: 94f73782052f03ff54f5b2e444da35e4d1dbe950
+  retrieved: true
+- type: manifest
+  path: Sources/_TestSupport/CMakeLists.txt
+  blob_sha: 96c30790cfcc5ea9c109a68acdcd5c548699a6c2
+  retrieved: true
+- type: manifest
+  path: Sources/ComplexModule/CMakeLists.txt
+  blob_sha: ecc46538441416a9f110cd33f9783ceaae8eaf24
+  retrieved: true
+- type: manifest
+  path: Sources/IntegerUtilities/CMakeLists.txt
+  blob_sha: db167c77eed80c32af1d74438bef667ccaa00c2f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 336581
+    CMake: 11851
+- type: Git tree
+  status: captured
+  sha: 942a0bdcb3b7e1515a90b49a5a1ebb3a4ab4397b
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 8765bdfe4dc14f5158c5425a9dbe7158038e0bda
+  retrieved: true
+- type: source_file
+  path: Sources/_NumericsShims/_NumericsShims.c
+  blob_sha: 8ac212f325103cb325268116481aaf4686447b7e
+  retrieved: true
+- type: source_file
+  path: Sources/_NumericsShims/include/_NumericsShims.h
+  blob_sha: 8b7bf995bd7de35f4233dc2868788f38667c47b3
+  retrieved: true
+- type: source_file
+  path: Sources/_TestSupport/BlackHole.swift
+  blob_sha: c614028cfaa34bb72484a57b011edc8ed11ec908
+  retrieved: true

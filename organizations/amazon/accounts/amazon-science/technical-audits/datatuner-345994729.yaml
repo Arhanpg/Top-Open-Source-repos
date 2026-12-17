@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:16:42+00:00'
+evidence_fingerprint: 50788689657a9164a1353ce8805e9dcbe9949ec5620a6113fa637ac219178086
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/datatuner
+  repository_id: 345994729
+  url: https://github.com/amazon-science/datatuner
+  description: Code related to "Have Your Text and Use It Too! End-to-End Neural Data-to-Text Generation with Semantic
+    Fidelity" paper
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-03-21T18:57:55Z'
+  stars: 92
+  readme_url: https://github.com/amazon-science/datatuner/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 93963e6c05d4a7f78fe8d98e071872015a1f525e
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - src/datatuner/classification/classify_generated.py
+  - src/datatuner/classification/consistency_classifier.py
+  - src/datatuner/classification/consistency_processor.py
+  repository_tree:
+    status: captured
+    sha: 3a4ef80414c2eee8a629fa59a47bdc331cd735df
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: You have just found the DataTuner. This repository provides tools for fine-tuning language models for
+    a task.
+  why_used: Code related to "Have Your Text and Use It Too! End-to-End Neural Data-to-Text Generation with Semantic
+    Fidelity" paper
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/datatuner/__init__.py,
+    src/datatuner/classification/classify_generated.py, src/datatuner/classification/consistency_classifier.py,
+    src/datatuner/classification/consistency_processor.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/datatuner/blob/main/README.md
+  path: README.md
+  blob_sha: 93963e6c05d4a7f78fe8d98e071872015a1f525e
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: ad6c64f18900c1281a00e6bb3554a829327bc36e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 219252
+    Shell: 11607
+- type: Git tree
+  status: captured
+  sha: 3a4ef80414c2eee8a629fa59a47bdc331cd735df
+  truncated: false
+- type: source_file
+  path: src/datatuner/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/datatuner/classification/classify_generated.py
+  blob_sha: 9bb53d450cb6e83907e9f1cd29f926d4b3aae338
+  retrieved: true
+- type: source_file
+  path: src/datatuner/classification/consistency_classifier.py
+  blob_sha: bb14265f90c314cfc5971eb647472530ace76fff
+  retrieved: true
+- type: source_file
+  path: src/datatuner/classification/consistency_processor.py
+  blob_sha: 6c91a7be463ab6fc81793242da5cf8d4bbde93d5
+  retrieved: true

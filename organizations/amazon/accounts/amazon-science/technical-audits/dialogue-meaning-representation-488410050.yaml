@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:25:06+00:00'
+evidence_fingerprint: becbacdd989aba8f956a8371c31608a77d5b679705ba4ff8a17f6a8af7ff9321
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/dialogue-meaning-representation
+  repository_id: 488410050
+  url: https://github.com/amazon-science/dialogue-meaning-representation
+  description: Data and code for the paper "Dialogue Meaning Representation for Task-Oriented Dialogue Systems".
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-12T21:53:54Z'
+  stars: 8
+  readme_url: https://github.com/amazon-science/dialogue-meaning-representation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4a7325deaa3c885e37478a00a9c337a7ae362261
+  manifest_paths:
+  - src/requirements.txt
+  source_files_inspected:
+  - src/dmr_coref/data_utils.py
+  - src/dmr_coref/model.py
+  - src/dmr_parsing/data_utils.py
+  - src/dmr_parsing/dmr_parser.py
+  repository_tree:
+    status: captured
+    sha: ecb899f93f03a6930e4e270fd202cfec05509fef
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the offical repository of the paper [Dialogue Meaning Representation for Task-Oriented Dialogue
+    Systems ](https://arxiv.org/abs/2204.10989). It contains the DMR-FastFood dataset and code for DMR parsing and
+    coreference resolution.
+  why_used: Data and code for the paper "Dialogue Meaning Representation for Task-Oriented Dialogue Systems".
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - numpy
+    - torch
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/dmr_coref/data_utils.py,
+    src/dmr_coref/model.py, src/dmr_parsing/data_utils.py, src/dmr_parsing/dmr_parser.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/dialogue-meaning-representation/blob/main/README.md
+  path: README.md
+  blob_sha: 4a7325deaa3c885e37478a00a9c337a7ae362261
+  retrieved: true
+- type: manifest
+  path: src/requirements.txt
+  blob_sha: 875cc65cd0dd251cf0ec13f551d46b6e05e6cb2b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 129479
+- type: Git tree
+  status: captured
+  sha: ecb899f93f03a6930e4e270fd202cfec05509fef
+  truncated: false
+- type: source_file
+  path: src/dmr_coref/data_utils.py
+  blob_sha: c2c92a35c072460d71d5cb1a62da24cf1d601ab7
+  retrieved: true
+- type: source_file
+  path: src/dmr_coref/model.py
+  blob_sha: 1224daa48af57a98389539841e45f28a6bc8b3e6
+  retrieved: true
+- type: source_file
+  path: src/dmr_parsing/data_utils.py
+  blob_sha: e6db357b0f1e8c04e571b08ea46be7da9f4c9de5
+  retrieved: true
+- type: source_file
+  path: src/dmr_parsing/dmr_parser.py
+  blob_sha: aa0f24c272a5e3f63c15b610c482ec66235c8a0f
+  retrieved: true

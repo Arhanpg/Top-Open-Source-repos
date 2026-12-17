@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T03:11:20+00:00
+- Generated: 2026-12-17T19:19:38+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: esdk/test-server/cdk/lib/esdk-test-server-kms-stack.ts, test-server-common/orchestrator/src/main/java/aws/cryptography/testserver/orchestrator/config/CommonsConfiguration.java, test-server-common/orchestrator/src/main/java/aws/cryptography/testserver/orchestrator/config/CommonsConfigurationValidation.java, test-server-common/orchestrator/src/main/java/aws/cryptography/testserver/orchestrator/config/ConfigurationEntry.java
+Architecture is not interpreted in evidence-only mode. Sampled source files: api-examples/types/rust-scan/src/main.rs, test-server-common/tools/mutation/rust-control/src/lib.rs, test-server-common/tools/mutation/rust-schemata/src/main.rs, test-server-common/tools/mutation/go-schemata/main.go
 
 ## Setup and usage
 
@@ -51,9 +51,9 @@ No setup information established.
 - README: https://github.com/aws/aws-crypto-tools-commons/blob/main/README.md
 - README SHA: 6fc2e1109dbbbf83c8eca48cc4abd1a2f1f54707
 - Manifests: dbesdk/test-server/Makefile, esdk/test-server/Makefile, mpl/test-server/Makefile, primitives/test-server/Makefile, test-server-common/orchestrator/build.gradle.kts, test-server-common/tests-support/build.gradle.kts
-- Sampled source files: esdk/test-server/cdk/lib/esdk-test-server-kms-stack.ts, test-server-common/orchestrator/src/main/java/aws/cryptography/testserver/orchestrator/config/CommonsConfiguration.java, test-server-common/orchestrator/src/main/java/aws/cryptography/testserver/orchestrator/config/CommonsConfigurationValidation.java, test-server-common/orchestrator/src/main/java/aws/cryptography/testserver/orchestrator/config/ConfigurationEntry.java
+- Sampled source files: api-examples/types/rust-scan/src/main.rs, test-server-common/tools/mutation/rust-control/src/lib.rs, test-server-common/tools/mutation/rust-schemata/src/main.rs, test-server-common/tools/mutation/go-schemata/main.go
 - Git tree state: captured
-- Evidence fingerprint: 32821deaaf764370e537b9af71c60f52fdb19a644cc4e258d1952528ad7951e1
+- Evidence fingerprint: d0a56ecfdb77d1db567724da9b29fea347d0707e6126769a4aa938ff2f1b559f
 
 ## Unverified / unknown
 

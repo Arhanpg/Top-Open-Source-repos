@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:34:29+00:00'
+evidence_fingerprint: 2e7a0c055fafe49a80e707af032720e4f23d912899d747733a752458ec7b055a
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-Websites-Migration-Tool
+  repository_id: 34143376
+  url: https://github.com/Azure/Azure-Websites-Migration-Tool
+  description: Azure Websites Migration Tool for Windows
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-22T23:38:56Z'
+  stars: 24
+  readme_url: https://github.com/Azure/Azure-Websites-Migration-Tool/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2bf2dcddb3e5e53dd265be448b3ea17eb190cb21
+  manifest_paths: []
+  source_files_inspected:
+  - AddDbConnectionDialog.cs
+  - AddDbConnectionDialog.Designer.cs
+  - Controls/AddRemoteServers.cs
+  - Controls/AddRemoteServers.Designer.cs
+  repository_tree:
+    status: captured
+    sha: 0aa911d1dd342ad26b2d2411f3a39ab145a27f7d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is being archived
+  why_used: Azure Websites Migration Tool for Windows
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AddDbConnectionDialog.cs,
+    AddDbConnectionDialog.Designer.cs, Controls/AddRemoteServers.cs, Controls/AddRemoteServers.Designer.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-Websites-Migration-Tool/blob/master/README.md
+  path: README.md
+  blob_sha: 2bf2dcddb3e5e53dd265be448b3ea17eb190cb21
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 309793
+    Batchfile: 12875
+- type: Git tree
+  status: captured
+  sha: 0aa911d1dd342ad26b2d2411f3a39ab145a27f7d
+  truncated: false
+- type: source_file
+  path: AddDbConnectionDialog.cs
+  blob_sha: deea0055ca4a0205de8706178bac296b918e6048
+  retrieved: true
+- type: source_file
+  path: AddDbConnectionDialog.Designer.cs
+  blob_sha: 63d3f34251cefda9ade6105a66542ba242300674
+  retrieved: true
+- type: source_file
+  path: Controls/AddRemoteServers.cs
+  blob_sha: ecaa0a4343ceb36d126b95ae34c14453300a8ffc
+  retrieved: true
+- type: source_file
+  path: Controls/AddRemoteServers.Designer.cs
+  blob_sha: 63badd5b1697539f1c2b55f1ebd791cf95f026ee
+  retrieved: true

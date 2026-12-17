@@ -1,0 +1,66 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:27:01+00:00'
+evidence_fingerprint: c9a1ade82c79d09e9e47517e4ae9d63d6ea5d1bdaba292f932b9e4b9e87f5a07
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/joule-studio-setup-terraform
+  repository_id: 1195874921
+  url: https://github.com/SAP-samples/joule-studio-setup-terraform
+  description: Jumpstart your Joule Studio setup with Terraform scripts
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-27T10:06:41Z'
+  stars: 3
+  readme_url: https://github.com/SAP-samples/joule-studio-setup-terraform/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 19381550ae605a6d131bc1fe461dcb143638575d
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 688d2f28adfd4c60936a85f0fe0a0ace379a00a1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains Terraform scripts to setup an SAP BTP subaccount using the SAP BTP Terraform
+    provider for Joule Studio within an exising Global account with Custom Identity Provider (Cloud Identity Services).
+    It automatically sets up SAP Build Process Automation build-default plan, Joule standard plan, Cloud foundry,
+    Role Collections, trust with custom IDP and more.
+  why_used: Jumpstart your Joule Studio setup with Terraform scripts
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Known Issues: No known issues at this time.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/joule-studio-setup-terraform/blob/main/README.md
+  path: README.md
+  blob_sha: 19381550ae605a6d131bc1fe461dcb143638575d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 16737
+- type: Git tree
+  status: captured
+  sha: 688d2f28adfd4c60936a85f0fe0a0ace379a00a1
+  truncated: false

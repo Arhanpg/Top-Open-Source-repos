@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:34:13+00:00'
+evidence_fingerprint: b7cb1554de54958f56cfb2578d1d03ed534a194a33047335a58e953b71d3d1c3
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-openapi-urlsession
+  repository_id: 630567597
+  url: https://github.com/apple/swift-openapi-urlsession
+  description: URLSession transport for Swift OpenAPI Generator.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-22T06:59:56Z'
+  stars: 220
+  readme_url: https://github.com/apple/swift-openapi-urlsession/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3f268c1f4cd481b4f49ab2274d50fd95fccfc4b0
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - Sources/OpenAPIURLSession/BufferedStream/BufferedStream.swift
+  - Sources/OpenAPIURLSession/BufferedStream/Lock.swift
+  - Sources/OpenAPIURLSession/URLSessionBidirectionalStreaming/BidirectionalStreamingURLSessionDelegate.swift
+  repository_tree:
+    status: captured
+    sha: 51bb2924bda2314a5023f3ecf36bb673564db435
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A client transport that uses the URLSession type from the Foundation framework to perform HTTP operations.
+  why_used: URLSession transport for Swift OpenAPI Generator.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/OpenAPIURLSession/BufferedStream/BufferedStream.swift,
+    Sources/OpenAPIURLSession/BufferedStream/Lock.swift, Sources/OpenAPIURLSession/URLSessionBidirectionalStreaming/BidirectionalStreamingURLSessionDelegate.swift'
+  setup_and_usage:
+  - 'Usage: Add the package dependency in your Package.swift:'
+  - 'Usage: .package(url: "https://github.com/apple/swift-openapi-urlsession", from: "1.0.0"),'
+  - 'Usage: Next, in your target, add OpenAPIURLSession to your dependencies:'
+  - 'Usage: .target(name: "MyTarget", dependencies: ['
+  - 'Usage: .product(name: "OpenAPIURLSession", package: "swift-openapi-urlsession"),'
+  - 'Usage: Then, to get started, check out URLSessionTransport.'
+  limitations:
+  - 'Supported platforms and minimum versions: | macOS | Linux, Windows | iOS | tvOS | watchOS | visionOS |'
+  - 'Supported platforms and minimum versions: | :-: | :-: | :-: | :-: | :-: | :-: |'
+  - 'Supported platforms and minimum versions: | ✅ 10.15+ | ✅ | ✅ 13+ | ✅ 13+ | ✅ 6+ | ✅ 1+ |'
+  - 'Supported platforms and minimum versions: Note: Streaming support only available on macOS 12+, iOS 15+, tvOS
+    15+, watchOS 8+, and visionOS 1+. For streaming support on Linux, please use the AsyncHTTPClient Transport'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-openapi-urlsession/blob/main/README.md
+  path: README.md
+  blob_sha: 3f268c1f4cd481b4f49ab2274d50fd95fccfc4b0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 274822
+- type: Git tree
+  status: captured
+  sha: 51bb2924bda2314a5023f3ecf36bb673564db435
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 0d208fa20a706190a2193c82765e1442cd847a21
+  retrieved: true
+- type: source_file
+  path: Sources/OpenAPIURLSession/BufferedStream/BufferedStream.swift
+  blob_sha: cd832ea66cd0ee6a12bfb28f72e393375ea6ded5
+  retrieved: true
+- type: source_file
+  path: Sources/OpenAPIURLSession/BufferedStream/Lock.swift
+  blob_sha: 589a84c0058f70c97a23936d254059a7b66fc86b
+  retrieved: true
+- type: source_file
+  path: Sources/OpenAPIURLSession/URLSessionBidirectionalStreaming/BidirectionalStreamingURLSessionDelegate.swift
+  blob_sha: 09323c4b6d54a0f3924318425d66efb360cf551d
+  retrieved: true

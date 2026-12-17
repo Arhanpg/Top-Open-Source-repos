@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:35:57+00:00'
+evidence_fingerprint: 7135f147eefabcae7f95a44457663a19017e2b246791547ca1d881039b342bfe
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/disrupt-amr
+  repository_id: 648117788
+  url: https://github.com/amazon-science/disrupt-amr
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-19T10:39:16Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/disrupt-amr/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5b48a1897f56fc23e342b732cd9fc3b9452f39a8
+  manifest_paths: []
+  source_files_inspected:
+  - chop_AMR.py
+  - disrput_AMR.py
+  repository_tree:
+    status: captured
+    sha: b7ea5be21f50820e0d58b41823163f5b941304db
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ASR systems are not always confident of a certain word as the audio was unclear. For example, if a door
+    slams or siren passes in the middle of a customer's utterance. In this project, we want to explore whether we
+    can represent disrupted customer utterances, and recover this into a full representation with one additional
+    turn.
+  why_used: ASR systems are not always confident of a certain word as the audio was unclear. For example, if a door
+    slams or siren passes in the middle of a customer's utterance. In this project, we want to explore whether we
+    can represent disrupted customer utterances, and recover this into a full representation with one additional
+    turn.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: chop_AMR.py, disrput_AMR.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/disrupt-amr/blob/main/README.md
+  path: README.md
+  blob_sha: 5b48a1897f56fc23e342b732cd9fc3b9452f39a8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 21493
+- type: Git tree
+  status: captured
+  sha: b7ea5be21f50820e0d58b41823163f5b941304db
+  truncated: false
+- type: source_file
+  path: chop_AMR.py
+  blob_sha: 1618d8e92105531aed2fd48c83e8cbe76724ee0e
+  retrieved: true
+- type: source_file
+  path: disrput_AMR.py
+  blob_sha: ece908a521340ba8b04065616e49349e739b1523
+  retrieved: true

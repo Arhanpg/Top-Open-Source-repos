@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:30:06+00:00'
+evidence_fingerprint: c3804d6e8fa8dd259ae1968c3a9848413cbf0c68ef4f982d76b91818cbc540b5
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/WeMM-Video
+  repository_id: 1460818178
+  url: https://github.com/Tencent/WeMM-Video
+  description: WeMM-Video is a family of omni-modal foundation models by WeChat Vision at Tencent, excelling in
+    omni-modal video understanding and reasoning while maintaining top-tier capabilities across general audio, image,
+    and text.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T03:16:27Z'
+  stars: 317
+  readme_url: https://github.com/Tencent/WeMM-Video/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b2d31a68c67003ba4dc22f35595c0e7ea7fabe9a
+  manifest_paths:
+  - Dockerfile
+  - native/CMakeLists.txt
+  - patch/sglang/0.5.16/requirements.txt
+  - patch/sglang/0.5.19/requirements.txt
+  - patch/vllm/0.18.0/requirements.txt
+  - patch/vllm/0.31.0/requirements.txt
+  source_files_inspected:
+  - native/src/native_audio_tool.cpp
+  - native/src/native_runner.cpp
+  - native/build.py
+  - native/include/native_audio_config.h
+  repository_tree:
+    status: captured
+    sha: 14f46b74e5902e4d68ebec5b01c1d6d717b79d7b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: WeMM-Video is a family of Chinese–English bilingual omni-modal foundation models for joint audio-visual
+    understanding and reasoning. It accepts text, images, audio, and video and generates text responses. For video
+    inputs, it can use the original soundtrack alongside the frames. The family includes 2B, 4B, and 9B dense models
+    and a 35B-A3B mixture-of-experts model.
+  why_used: WeMM-Video is a family of omni-modal foundation models by WeChat Vision at Tencent, excelling in omni-modal
+    video understanding and reasoning while maintaining top-tier capabilities across general audio, image, and text.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Shell
+    - CMake
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - sglang
+    - torchcodec
+    - vllm
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: native/src/native_audio_tool.cpp,
+    native/src/native_runner.cpp, native/build.py, native/include/native_audio_config.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/WeMM-Video/blob/main/README.md
+  path: README.md
+  blob_sha: b2d31a68c67003ba4dc22f35595c0e7ea7fabe9a
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: b159d4a8443dc44abdbaf584505808b72aa46d28
+  retrieved: true
+- type: manifest
+  path: native/CMakeLists.txt
+  blob_sha: 2cbe464635cb2ec0f41e70dc625b70b2cf23bbed
+  retrieved: true
+- type: manifest
+  path: patch/sglang/0.5.16/requirements.txt
+  blob_sha: 608c9de11d3fa44ccea2ac59fb807cb875802cff
+  retrieved: true
+- type: manifest
+  path: patch/sglang/0.5.19/requirements.txt
+  blob_sha: bf8a8796d870790304ad770328355b7508a7f0d3
+  retrieved: true
+- type: manifest
+  path: patch/vllm/0.18.0/requirements.txt
+  blob_sha: 2491ffb588d9a20459e64d61f8d1a7c9ae36d886
+  retrieved: true
+- type: manifest
+  path: patch/vllm/0.31.0/requirements.txt
+  blob_sha: 4c84abf8e692a71b86c6de1e30358f3238c90dc7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2894324
+    C++: 92079
+    Shell: 3959
+    CMake: 2316
+    Dockerfile: 1981
+- type: Git tree
+  status: captured
+  sha: 14f46b74e5902e4d68ebec5b01c1d6d717b79d7b
+  truncated: false
+- type: source_file
+  path: native/src/native_audio_tool.cpp
+  blob_sha: ccd1f3970546f6410a9d0f55668e01c467cfdc98
+  retrieved: true
+- type: source_file
+  path: native/src/native_runner.cpp
+  blob_sha: 5ff9cba6797e373051498ab4ab0a156808e4a350
+  retrieved: true
+- type: source_file
+  path: native/build.py
+  blob_sha: 796b7b0c70f38bac8f37e9c1f19c01fe54928263
+  retrieved: true
+- type: source_file
+  path: native/include/native_audio_config.h
+  blob_sha: 939cc44748f35b39ec668ff580f2df4bf77981aa
+  retrieved: true

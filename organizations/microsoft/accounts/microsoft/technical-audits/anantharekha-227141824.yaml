@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:32:05+00:00'
+evidence_fingerprint: 11adc4e66847382538a8fdc48416b95cd7bf95463c8920b94316fa019e943bf2
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AnanthaRekha
+  repository_id: 227141824
+  url: https://github.com/microsoft/AnanthaRekha
+  description: Generates varieties of images of randomized but semantically correct technical diagrams like flow
+    charts and state diagrams. These images can be used to train NNs that perform image segmentation tasks.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-08T09:25:58Z'
+  stars: 13
+  readme_url: https://github.com/microsoft/AnanthaRekha/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b81a84e5649c5846a9efb95fbe6096ac8ebaba99
+  manifest_paths: []
+  source_files_inspected:
+  - src/ImageGenerator/Program.cs
+  - src/ImageGenerator/Properties/AssemblyInfo.cs
+  - src/ImageLayout/Entities.cs
+  - src/ImageLayout/ImageDefinition.cs
+  repository_tree:
+    status: captured
+    sha: 279016873498df8dabbed9c071d64e116efecd3f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: Generates varieties of images of randomized but semantically correct technical diagrams like flow charts
+    and state diagrams. These images can be used to train NNs that perform image segmentation tasks.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ImageGenerator/Program.cs,
+    src/ImageGenerator/Properties/AssemblyInfo.cs, src/ImageLayout/Entities.cs, src/ImageLayout/ImageDefinition.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AnanthaRekha/blob/master/README.md
+  path: README.md
+  blob_sha: b81a84e5649c5846a9efb95fbe6096ac8ebaba99
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 79591
+- type: Git tree
+  status: captured
+  sha: 279016873498df8dabbed9c071d64e116efecd3f
+  truncated: false
+- type: source_file
+  path: src/ImageGenerator/Program.cs
+  blob_sha: dc7ebc287d7df5479a9d6c671793b6748554c7ff
+  retrieved: true
+- type: source_file
+  path: src/ImageGenerator/Properties/AssemblyInfo.cs
+  blob_sha: 87f8309b116f6b1374c8ede439302f6ec00519a9
+  retrieved: true
+- type: source_file
+  path: src/ImageLayout/Entities.cs
+  blob_sha: 38bb7b03d825604079c0507c6dc81bf9576ba1eb
+  retrieved: true
+- type: source_file
+  path: src/ImageLayout/ImageDefinition.cs
+  blob_sha: 22299264c8c3d9971f5961c5999abfd25a224539
+  retrieved: true

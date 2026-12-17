@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:27:33+00:00'
+evidence_fingerprint: 9cb81e6a2929b8dd379d10e87a3f729c6d6107cfd854212ccc40bdc8b4d1439e
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/artifact-registry-python-tools
+  repository_id: 342066534
+  url: https://github.com/GoogleCloudPlatform/artifact-registry-python-tools
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-14T22:11:59Z'
+  stars: 23
+  readme_url: https://github.com/GoogleCloudPlatform/artifact-registry-python-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 116179b3122850e07dde9a35c5724d867b006fc6
+  manifest_paths:
+  - setup.py
+  - tests/tox-plugin/setup.py
+  source_files_inspected:
+  - google_artifactregistry_auth/tox_bootstrap.py
+  - keyrings/gauth.py
+  - setup.py
+  repository_tree:
+    status: captured
+    sha: 6e0c6b6bf9c2fe880c73fefcfb94ac5b17aeb221
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains an alternate keyring backend implementation to help with interacting with Python
+    repositories hosted on Artifact Registry.
+  why_used: This repository contains an alternate keyring backend implementation to help with interacting with Python
+    repositories hosted on Artifact Registry.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: google_artifactregistry_auth/tox_bootstrap.py,
+    keyrings/gauth.py, setup.py'
+  setup_and_usage:
+  - 'Usage with tox: The tox tool is a testing and automation tool.'
+  - 'Usage with tox: Because the credential helper needs to be installed _before_ any private'
+  - 'Usage with tox: dependencies are installed, it needs to be bootstrapped into the tox'
+  - 'Usage with tox: environment via a plugin.'
+  - 'Usage with tox: To do this, specify the keyrings.google-artifactregistry-auth package via the'
+  - 'Usage with tox: requirement in your tox.ini file:'
+  - 'Usage with tox: requires = keyrings.google-artifactregistry-auth'
+  - 'Usage with tox: deps = -r requirements.txt'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/artifact-registry-python-tools/blob/main/README.md
+  path: README.md
+  blob_sha: 116179b3122850e07dde9a35c5724d867b006fc6
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 1abbd068c1f3c9b52e2159f39f39b7488f3064c5
+  retrieved: true
+- type: manifest
+  path: tests/tox-plugin/setup.py
+  blob_sha: 606849326a4002007fd42060b51e69a19c18675c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4537
+- type: Git tree
+  status: captured
+  sha: 6e0c6b6bf9c2fe880c73fefcfb94ac5b17aeb221
+  truncated: false
+- type: source_file
+  path: google_artifactregistry_auth/tox_bootstrap.py
+  blob_sha: 9a6d0785df0487c2621cbb052c9807c8e713b35d
+  retrieved: true
+- type: source_file
+  path: keyrings/gauth.py
+  blob_sha: ba8d2cfbd022b4882ad6aafd504c2859724892d9
+  retrieved: true
+- type: source_file
+  path: setup.py
+  blob_sha: 1abbd068c1f3c9b52e2159f39f39b7488f3064c5
+  retrieved: true

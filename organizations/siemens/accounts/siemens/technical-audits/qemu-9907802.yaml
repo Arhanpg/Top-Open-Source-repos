@@ -1,0 +1,161 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:18:51+00:00'
+evidence_fingerprint: bffcb36b81f8b35e50c0cf9c6d08a5c8dae2256afb9755369d01347e333768a0
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/qemu
+  repository_id: 9907802
+  url: https://github.com/siemens/qemu
+  description: Official QEMU mirror
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2025-11-04T14:45:39Z'
+  stars: 0
+  readme_url: https://github.com/siemens/qemu/blob/master/README.rst
+  readme_path: README.rst
+  readme_sha: b120a1f69e93f62ceeee86aceef617ad58e7aad1
+  manifest_paths:
+  - Makefile
+  - docs/requirements.txt
+  - python/Makefile
+  - python/setup.py
+  - roms/Makefile
+  - rust/Cargo.toml
+  source_files_inspected:
+  - rust/bits/src/lib.rs
+  - rust/hw/char/pl011/src/lib.rs
+  - rust/hw/timer/hpet/src/lib.rs
+  - rust/qemu-api-macros/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: 9d75601a06184de2745c6a137a203689f8e1f6df
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: =========== QEMU README ===========
+  why_used: Official QEMU mirror
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - Python
+    - Shell
+    - Assembly
+    - Meson
+    - Haxe
+    - Rust
+    - Perl
+    - Objective-C
+    - Makefile
+    - Pawn
+    - SmPL
+    - Yacc
+    - Linker Script
+    - Lex
+    - NSIS
+    - DenizenScript
+    - Dockerfile
+    - GLSL
+    - GDB
+    - Vim Script
+    - Emacs Lisp
+    frameworks_and_libraries: []
+    dependencies:
+    - sphinx
+    - sphinx_rtd_theme
+    build_and_package_tools:
+    - Cargo manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: rust/bits/src/lib.rs,
+    rust/hw/char/pl011/src/lib.rs, rust/hw/timer/hpet/src/lib.rs, rust/qemu-api-macros/src/lib.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/qemu/blob/master/README.rst
+  path: README.rst
+  blob_sha: b120a1f69e93f62ceeee86aceef617ad58e7aad1
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 74c2da2037203d812c7a42074343b043af5322e4
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 87f7afcb2e79b3d95e62ac75ca3a23eac44833e8
+  retrieved: true
+- type: manifest
+  path: python/Makefile
+  blob_sha: 32aedce4137e1d26c38f36b22167c5bc6764d4d9
+  retrieved: true
+- type: manifest
+  path: python/setup.py
+  blob_sha: c5bc45919a4d8988640a5c80cc71fe53b9dce609
+  retrieved: true
+- type: manifest
+  path: roms/Makefile
+  blob_sha: 4c8793c5bd454883cdb4bffc149ac46f9770b7c2
+  retrieved: true
+- type: manifest
+  path: rust/Cargo.toml
+  blob_sha: 6f8884eb30b42cf0219c7d3bbff8443b2f525f8e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 74857442
+    C++: 10931930
+    Python: 4014691
+    Shell: 1411384
+    Assembly: 665539
+    Meson: 508059
+    Haxe: 364151
+    Rust: 326462
+    Perl: 161504
+    Objective-C: 153310
+    Makefile: 110849
+    Pawn: 55421
+    SmPL: 33510
+    Yacc: 29612
+    Linker Script: 29378
+    Lex: 23760
+    NSIS: 6939
+    DenizenScript: 3107
+    Dockerfile: 1012
+    GLSL: 585
+    GDB: 326
+    Vim Script: 220
+    Emacs Lisp: 75
+- type: Git tree
+  status: captured
+  sha: 9d75601a06184de2745c6a137a203689f8e1f6df
+  truncated: false
+- type: source_file
+  path: rust/bits/src/lib.rs
+  blob_sha: d485d6bd11050df0ed15d4416e3e57f4786fac1b
+  retrieved: true
+- type: source_file
+  path: rust/hw/char/pl011/src/lib.rs
+  blob_sha: 2b70d2ff5604179b367b91cbcfdbf9480fa30180
+  retrieved: true
+- type: source_file
+  path: rust/hw/timer/hpet/src/lib.rs
+  blob_sha: a95cf14ac981ecf55c409cac5545782b0139cd53
+  retrieved: true
+- type: source_file
+  path: rust/qemu-api-macros/src/lib.rs
+  blob_sha: 959726efe6dc56fe13c8eca2ecc0d75239095ef3
+  retrieved: true

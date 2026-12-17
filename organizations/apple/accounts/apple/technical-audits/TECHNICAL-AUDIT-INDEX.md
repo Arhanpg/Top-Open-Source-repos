@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-12-17T09:06:23+00:00
+Updated: 2026-12-17T19:37:10+00:00
 
 ## Status counts
 
-- evidence_only: 159
+- evidence_only: 165
 - insufficient_evidence: 1
 - manual_reviewed: 7
 
@@ -176,6 +176,12 @@ Updated: 2026-12-17T09:06:23+00:00
 | swift-nio-ssl-support-122145151 | evidence_only | [swift-nio-ssl-support-122145151.md](swift-nio-ssl-support-122145151.md) | [swift-nio-ssl-support-122145151.yaml](swift-nio-ssl-support-122145151.yaml) |
 | swift-nio-transport-services-141458085 | evidence_only | [swift-nio-transport-services-141458085.md](swift-nio-transport-services-141458085.md) | [swift-nio-transport-services-141458085.yaml](swift-nio-transport-services-141458085.yaml) |
 | swift-nio-zlib-support-122145193 | evidence_only | [swift-nio-zlib-support-122145193.md](swift-nio-zlib-support-122145193.md) | [swift-nio-zlib-support-122145193.yaml](swift-nio-zlib-support-122145193.yaml) |
+| swift-ntp-978224726 | evidence_only | [swift-ntp-978224726.md](swift-ntp-978224726.md) | [swift-ntp-978224726.yaml](swift-ntp-978224726.yaml) |
+| swift-numerics-141205659 | evidence_only | [swift-numerics-141205659.md](swift-numerics-141205659.md) | [swift-numerics-141205659.yaml](swift-numerics-141205659.yaml) |
+| swift-openapi-generator-630566794 | evidence_only | [swift-openapi-generator-630566794.md](swift-openapi-generator-630566794.md) | [swift-openapi-generator-630566794.yaml](swift-openapi-generator-630566794.yaml) |
+| swift-openapi-runtime-630567214 | evidence_only | [swift-openapi-runtime-630567214.md](swift-openapi-runtime-630567214.md) | [swift-openapi-runtime-630567214.yaml](swift-openapi-runtime-630567214.yaml) |
+| swift-openapi-urlsession-630567597 | evidence_only | [swift-openapi-urlsession-630567597.md](swift-openapi-urlsession-630567597.md) | [swift-openapi-urlsession-630567597.yaml](swift-openapi-urlsession-630567597.yaml) |
+| swift-play-experimental-951586417 | evidence_only | [swift-play-experimental-951586417.md](swift-play-experimental-951586417.md) | [swift-play-experimental-951586417.yaml](swift-play-experimental-951586417.yaml) |
 | swiftusd-1027849444 | evidence_only | [swiftusd-1027849444.md](swiftusd-1027849444.md) | [swiftusd-1027849444.yaml](swiftusd-1027849444.yaml) |
 | swiftusd-ast-answerer-1027849920 | evidence_only | [swiftusd-ast-answerer-1027849920.md](swiftusd-ast-answerer-1027849920.md) | [swiftusd-ast-answerer-1027849920.yaml](swiftusd-ast-answerer-1027849920.yaml) |
 | swiftusd-tests-1027849686 | evidence_only | [swiftusd-tests-1027849686.md](swiftusd-tests-1027849686.md) | [swiftusd-tests-1027849686.yaml](swiftusd-tests-1027849686.yaml) |

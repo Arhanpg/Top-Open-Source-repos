@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:24:50+00:00'
+evidence_fingerprint: f5e132c6794557a3ad3485498fd404853f0db6c30ecbd7b6f3b38484d5bf121b
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/artifact-registry-npm-tools
+  repository_id: 200745616
+  url: https://github.com/GoogleCloudPlatform/artifact-registry-npm-tools
+  description: null
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-09T21:22:11Z'
+  stars: 24
+  readme_url: https://github.com/GoogleCloudPlatform/artifact-registry-npm-tools/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d3c9dfe4349d09f378e27d26e9223f76d519b0b6
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/auth.js
+  - src/config.js
+  - src/logger.js
+  - src/main.js
+  repository_tree:
+    status: captured
+    sha: f7c8da63542d03d7397dc9f0692854b1626f2c43
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains tools to simplify the process of working with npm/yarn packages using Artifact
+    Registry.
+  why_used: This repository contains tools to simplify the process of working with npm/yarn packages using Artifact
+    Registry.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - google-auth-library
+    - js-yaml
+    - mocha
+    - rewire
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/auth.js, src/config.js,
+    src/logger.js, src/main.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/artifact-registry-npm-tools/blob/master/README.md
+  path: README.md
+  blob_sha: d3c9dfe4349d09f378e27d26e9223f76d519b0b6
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e7d08c8f770b378276045100a48ae0a3034efc72
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 46104
+- type: Git tree
+  status: captured
+  sha: f7c8da63542d03d7397dc9f0692854b1626f2c43
+  truncated: false
+- type: source_file
+  path: src/auth.js
+  blob_sha: cd48f7899f8580182cae6acd7fa886480213ed81
+  retrieved: true
+- type: source_file
+  path: src/config.js
+  blob_sha: 7047d620604feee1a3523bf5d927fc17d5785782
+  retrieved: true
+- type: source_file
+  path: src/logger.js
+  blob_sha: b8ee9cc1df5d47cd1cd05e2c67f99740c7c1735e
+  retrieved: true
+- type: source_file
+  path: src/main.js
+  blob_sha: 37865f66703439df6485772a4dd8957b0e4d7004
+  retrieved: true

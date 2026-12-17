@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:28:29+00:00'
+evidence_fingerprint: a206d8f053c3836078552bdde8e9ad394cb9a7fa1cfa5533bcb559ec56da8bec
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-sqs-python-extended-client-lib
+  repository_id: 738224130
+  url: https://github.com/awslabs/amazon-sqs-python-extended-client-lib
+  description: 'An extension to the Amazon SQS client that enables sending and receiving messages up to 2GB via
+    Amazon S3. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-11T16:40:14Z'
+  stars: 52
+  readme_url: https://github.com/awslabs/amazon-sqs-python-extended-client-lib/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3c32c91d075d7215bd3940010f3b8ae52a2f84a7
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/sqs_extended_client/__init__.py
+  - src/sqs_extended_client/client.py
+  - src/sqs_extended_client/exception_messages.py
+  - src/sqs_extended_client/exceptions.py
+  repository_tree:
+    status: captured
+    sha: c4dcf70d943996a6efb7b77de5da1fbdddf864ed
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The Amazon SQS Extended Client allows clients to manage Amazon SQS message payloads that exceed the
+    256 KB message size limit, up to a size of 2 GB. In the event of publishing such large messages, the client
+    accomplishes this feat by storing the actual payload in a S3 bucket and by storing the reference of the stored
+    object in the SQS queue. Similarly, the extended-client is also used for retrieving and dereferencing these
+    references of message objects stored in S3. Thus, the library is used for the following purposes:'
+  why_used: An extension to the Amazon SQS client that enables sending and receiving messages up to 2GB via Amazon
+    S3.
+  core_features:
+  - name: Specify whether payloads are always stored in Amazon S3 or only when a payload's size exceeds 256 KB.
+    description: Specify whether payloads are always stored in Amazon S3 or only when a payload's size exceeds 256
+      KB.
+    evidence:
+    - README.md#Implements the functionality of amazon-sqs-java-extended-client-lib in Python
+  - name: Send a message that references a single message object stored in an Amazon S3 bucket.
+    description: Send a message that references a single message object stored in an Amazon S3 bucket.
+    evidence:
+    - README.md#Implements the functionality of amazon-sqs-java-extended-client-lib in Python
+  - name: Get the corresponding payload object from an Amazon S3 bucket.
+    description: Get the corresponding payload object from an Amazon S3 bucket.
+    evidence:
+    - README.md#Implements the functionality of amazon-sqs-java-extended-client-lib in Python
+  - name: Delete the corresponding payload object from an Amazon S3 bucket.
+    description: Delete the corresponding payload object from an Amazon S3 bucket.
+    evidence:
+    - README.md#Implements the functionality of amazon-sqs-java-extended-client-lib in Python
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/sqs_extended_client/__init__.py,
+    src/sqs_extended_client/client.py, src/sqs_extended_client/exception_messages.py, src/sqs_extended_client/exceptions.py'
+  setup_and_usage:
+  - 'Getting Started: * **Sign up for AWS** -- Before you begin, you need an AWS account. For more information about
+    creating an AWS account, see create and activate aws account.'
+  - 'Getting Started: * **Minimum requirements** -- Python 3.x (or later) and pip'
+  - 'Getting Started: * **Download** -- Download the latest preview release or pick it up from pip:'
+  - 'Getting Started: pip install amazon-sqs-extended-client'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-sqs-python-extended-client-lib/blob/main/README.md
+  path: README.md
+  blob_sha: 3c32c91d075d7215bd3940010f3b8ae52a2f84a7
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: fd6ce0017fdc250eff5c40237cc837f35e50ae27
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 113321
+- type: Git tree
+  status: captured
+  sha: c4dcf70d943996a6efb7b77de5da1fbdddf864ed
+  truncated: false
+- type: source_file
+  path: src/sqs_extended_client/__init__.py
+  blob_sha: d73c7f1338ce5b4230abac200129456a40f10ce0
+  retrieved: true
+- type: source_file
+  path: src/sqs_extended_client/client.py
+  blob_sha: 180ef62757fd2a56275f43d5c97fd170b7640dd5
+  retrieved: true
+- type: source_file
+  path: src/sqs_extended_client/exception_messages.py
+  blob_sha: 24ec992aac1d9062842e20c3711a5d9e1a91f0c5
+  retrieved: true
+- type: source_file
+  path: src/sqs_extended_client/exceptions.py
+  blob_sha: 5cfdc3f2abcb6a3543d9cec0d9474c5c2caa362b
+  retrieved: true

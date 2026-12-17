@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:15:37+00:00'
+evidence_fingerprint: 8ce8caaa88f4ab1b6de8e9b91a453735306660dbfb38b88e0f32e510f29d5c04
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Stable-Diffusion-WebUI-TensorRT
+  repository_id: 702791636
+  url: https://github.com/NVIDIA/Stable-Diffusion-WebUI-TensorRT
+  description: TensorRT Extension for Stable Diffusion Web UI
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-14T06:05:57Z'
+  stars: 1974
+  readme_url: https://github.com/NVIDIA/Stable-Diffusion-WebUI-TensorRT/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eacd212d2376d99079cac1055a8fb35e9f89dd55
+  manifest_paths: []
+  source_files_inspected:
+  - datastructures.py
+  - exporter.py
+  - install.py
+  - model_helper.py
+  repository_tree:
+    status: captured
+    sha: 163fef6a8daa9949c0362719aa655819974cc582
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This extension enables the best performance on NVIDIA RTX GPUs for Stable Diffusion with TensorRT. You
+    need to install the extension and generate optimized engines before using the extension. Please follow the instructions
+    below to set everything up. Supports Stable Diffusion 1.5,2.1, SDXL, SDXL Turbo, and LCM. For SDXL and SDXL
+    Turbo, we recommend using a GPU with 12 GB or more VRAM for best performance due to its size and computational
+    intensity.
+  why_used: TensorRT Extension for Stable Diffusion Web UI
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: datastructures.py,
+    exporter.py, install.py, model_helper.py'
+  setup_and_usage:
+  - 'Installation: Example instructions for Automatic1111:'
+  - 'Installation: 1. Start the webui.bat'
+  - 'Installation: 2. Select the Extensions tab and click on Install from URL'
+  - 'Installation: 3. Copy the link to this repository and paste it into URL for extension''s git repository'
+  limitations:
+  - 'Common Issues/Limitations: **HIRES FIX**: If using the hires.fix option in Automatic1111 you must build engines
+    that match both the starting and ending resolutions. For instance, if the initial size is 512 x 512 and hires.fix
+    upscales to 1024 x 1024, you must generate a single dynamic engine that covers the whole range.'
+  - 'Common Issues/Limitations: **Resolution**: When generating images, the resolution needs to be a multiple of
+    64. This applies to hires.fix as well, requiring the low and high-res to be divisible by 64.'
+  - 'Common Issues/Limitations: **Failing CMD arguments**:'
+  - 'Common Issues/Limitations: - medvram and lowvram Have caused issues when compiling the engine.'
+  - 'Common Issues/Limitations: - api Has caused the model.json to not be updated. Resulting in SD Unets not appearing
+    after compilation.'
+  - 'Common Issues/Limitations: - Failing installation or TensorRT tab not appearing in UI: This is most likely
+    due to a failed install. To resolve this manually use this guide.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Stable-Diffusion-WebUI-TensorRT/blob/main/README.md
+  path: README.md
+  blob_sha: eacd212d2376d99079cac1055a8fb35e9f89dd55
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 86532
+- type: Git tree
+  status: captured
+  sha: 163fef6a8daa9949c0362719aa655819974cc582
+  truncated: false
+- type: source_file
+  path: datastructures.py
+  blob_sha: 50f0cc78403458ceb49b44e3b4e04a944e2f96b0
+  retrieved: true
+- type: source_file
+  path: exporter.py
+  blob_sha: fdc2379bc8f14233d114c0f05502fbcdfc85d4f8
+  retrieved: true
+- type: source_file
+  path: install.py
+  blob_sha: 105ad569e07ba047037978a7180e6ad9344fcb88
+  retrieved: true
+- type: source_file
+  path: model_helper.py
+  blob_sha: 9a68d5d3fe4d42bc3aa0e91e1966039044dce4b7
+  retrieved: true

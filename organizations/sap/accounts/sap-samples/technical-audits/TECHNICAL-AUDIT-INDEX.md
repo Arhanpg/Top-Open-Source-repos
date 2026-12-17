@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-17T09:06:21+00:00
+Updated: 2026-12-17T19:37:23+00:00
 
 ## Status counts
 
-- evidence_only: 178
+- evidence_only: 187
 
 ## Repository dossiers
 
@@ -187,4 +187,13 @@ Updated: 2026-12-17T09:06:21+00:00
 | ibp-sop-benchmarks-milp-cellphoneco-590812639 | evidence_only | [ibp-sop-benchmarks-milp-cellphoneco-590812639.md](ibp-sop-benchmarks-milp-cellphoneco-590812639.md) | [ibp-sop-benchmarks-milp-cellphoneco-590812639.yaml](ibp-sop-benchmarks-milp-cellphoneco-590812639.yaml) |
 | incidents-app-1036637076 | evidence_only | [incidents-app-1036637076.md](incidents-app-1036637076.md) | [incidents-app-1036637076.yaml](incidents-app-1036637076.yaml) |
 | integrated-business-planning-excel-add-in-templates-160870531 | evidence_only | [integrated-business-planning-excel-add-in-templates-160870531.md](integrated-business-planning-excel-add-in-templates-160870531.md) | [integrated-business-planning-excel-add-in-templates-160870531.yaml](integrated-business-planning-excel-add-in-templates-160870531.yaml) |
+| integrated-business-planning-excel-addin-vba-samples-388920998 | evidence_only | [integrated-business-planning-excel-addin-vba-samples-388920998.md](integrated-business-planning-excel-addin-vba-samples-388920998.md) | [integrated-business-planning-excel-addin-vba-samples-388920998.yaml](integrated-business-planning-excel-addin-vba-samples-388920998.yaml) |
+| integration-mcp-gateway-1379549369 | evidence_only | [integration-mcp-gateway-1379549369.md](integration-mcp-gateway-1379549369.md) | [integration-mcp-gateway-1379549369.yaml](integration-mcp-gateway-1379549369.yaml) |
+| integration-suite-partner-directory-accelerator-for-pipeline-concept-991809589 | evidence_only | [integration-suite-partner-directory-accelerator-for-pipeline-concept-991809589.md](integration-suite-partner-directory-accelerator-for-pipeline-concept-991809589.md) | [integration-suite-partner-directory-accelerator-for-pipeline-concept-991809589.yaml](integration-suite-partner-directory-accelerator-for-pipeline-concept-991809589.yaml) |
+| iq-to-hdl-migration-721130830 | evidence_only | [iq-to-hdl-migration-721130830.md](iq-to-hdl-migration-721130830.md) | [iq-to-hdl-migration-721130830.yaml](iq-to-hdl-migration-721130830.yaml) |
+| joule-gui-automation-and-integration-1283738004 | evidence_only | [joule-gui-automation-and-integration-1283738004.md](joule-gui-automation-and-integration-1283738004.md) | [joule-gui-automation-and-integration-1283738004.yaml](joule-gui-automation-and-integration-1283738004.yaml) |
+| joule-studio-setup-terraform-1195874921 | evidence_only | [joule-studio-setup-terraform-1195874921.md](joule-studio-setup-terraform-1195874921.md) | [joule-studio-setup-terraform-1195874921.yaml](joule-studio-setup-terraform-1195874921.yaml) |
+| kyma-runtime-samples-273540062 | evidence_only | [kyma-runtime-samples-273540062.md](kyma-runtime-samples-273540062.md) | [kyma-runtime-samples-273540062.yaml](kyma-runtime-samples-273540062.yaml) |
+| leanix-bc-app-count-report-518964047 | evidence_only | [leanix-bc-app-count-report-518964047.md](leanix-bc-app-count-report-518964047.md) | [leanix-bc-app-count-report-518964047.yaml](leanix-bc-app-count-report-518964047.yaml) |
+| leanix-custom-report-tutorial-05-284650670 | evidence_only | [leanix-custom-report-tutorial-05-284650670.md](leanix-custom-report-tutorial-05-284650670.md) | [leanix-custom-report-tutorial-05-284650670.yaml](leanix-custom-report-tutorial-05-284650670.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

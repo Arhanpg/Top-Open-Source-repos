@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-11T11:27:03+00:00
+- Generated: 2026-12-17T19:28:38+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json
 - Sampled source files: src/index.ts, src/construct/document-component.ts, src/construct/synth-utils.ts, src/document/automation-document.ts
 - Git tree state: captured
-- Evidence fingerprint: 691d5a572127c40a650641752209eb07ab3dec0a24364a63c154e0f7b0099fcf
+- Evidence fingerprint: af6854f1d974228df320c6d91b4b0848faba5f28c024e097a3930b8580ab03ab
 
 ## Unverified / unknown
 

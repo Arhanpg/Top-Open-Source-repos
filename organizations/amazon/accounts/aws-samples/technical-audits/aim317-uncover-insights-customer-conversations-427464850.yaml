@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:28:13+00:00'
+evidence_fingerprint: 8af47b9a271fbc1016078c396423eecb6b282d134a92e9d31a461833cf2d8a5a
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/aim317-uncover-insights-customer-conversations
+  repository_id: 427464850
+  url: https://github.com/aws-samples/aim317-uncover-insights-customer-conversations
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-12-01T20:30:36Z'
+  stars: 0
+  readme_url: https://github.com/aws-samples/aim317-uncover-insights-customer-conversations/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d26826bd54856cf8898285960053942ab566928f
+  manifest_paths: []
+  source_files_inspected:
+  - src/buildTrainTest.py
+  - src/classifyDocument.py
+  - src/createDocumentClassifier.py
+  - src/createEndpoint.py
+  repository_tree:
+    status: captured
+    sha: 7518c33fc06c751a84e85724171c697cdf37371c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Understanding what your customers are saying is critical to your business. But navigating the technology
+    needed to make sense of these conversations can be daunting. In this hands-on workshop, you will discover how
+    to uncover valuable insights from your data using custom models that are tailored to your business needs—no
+    ML expertise required. With a set of customer calls, learn how to boost transcription accuracy with Amazon Transcribe
+    custom language models, extract insights with Amazon Comprehend custom entities, localize content with Amazon
+    Translate active custom translation, and create powerful visualizations with Amazon QuickSight.
+  why_used: Understanding what your customers are saying is critical to your business. But navigating the technology
+    needed to make sense of these conversations can be daunting. In this hands-on workshop, you will discover how
+    to uncover valuable insights from your data using custom models that are tailored to your business needs—no
+    ML expertise required. With a set of customer calls, learn how to boost transcription accuracy with Amazon Transcribe
+    custom language models, extract insights with Amazon Comprehend custom entities, localize content with Amazon
+    Translate active custom translation, and create powerful visualizations with Amazon QuickSight.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/buildTrainTest.py,
+    src/classifyDocument.py, src/createDocumentClassifier.py, src/createEndpoint.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/aim317-uncover-insights-customer-conversations/blob/main/README.md
+  path: README.md
+  blob_sha: d26826bd54856cf8898285960053942ab566928f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 78772
+    Python: 18843
+- type: Git tree
+  status: captured
+  sha: 7518c33fc06c751a84e85724171c697cdf37371c
+  truncated: false
+- type: source_file
+  path: src/buildTrainTest.py
+  blob_sha: 6f8dc6ee18c50617be1bd535ffb7c42313535aef
+  retrieved: true
+- type: source_file
+  path: src/classifyDocument.py
+  blob_sha: bcec65ed95d35ce044c792a3cfe7dd8eaf615a8c
+  retrieved: true
+- type: source_file
+  path: src/createDocumentClassifier.py
+  blob_sha: 43960abb3597485157a2484ae18e6d3acdf4d1f6
+  retrieved: true
+- type: source_file
+  path: src/createEndpoint.py
+  blob_sha: bc21a3e4881da625f98f3a17c1474e9e06317307
+  retrieved: true

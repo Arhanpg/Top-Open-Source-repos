@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-11T11:17:55+00:00
+- Generated: 2026-12-17T19:23:06+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, test/demo-image/Dockerfile
 - Sampled source files: src/index.ts, src/aws-credentials.ts, src/docker-credentials.ts, src/github-common.ts
 - Git tree state: captured
-- Evidence fingerprint: c8f70409578aa6f03fd8ccb0901930ee3a4a45f56a367daea7a600e03ffaba8c
+- Evidence fingerprint: 8ce138e51830d2b3b03f2ad48b6574e365dfe98cda42d5c72c1e29b4ea236e0c
 
 ## Unverified / unknown
 

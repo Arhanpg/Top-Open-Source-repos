@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:14:37+00:00'
+evidence_fingerprint: 95ee69a7e6e9aed30f8faa0e5f68073d15d3fd66bab13f6c31ff335f964eef60
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-sns-java-extended-client-lib
+  repository_id: 263391032
+  url: https://github.com/awslabs/amazon-sns-java-extended-client-lib
+  description: This AWS SNS client library allows to publish messages to SNS that exceed the 256 KB message size
+    limit.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-13T12:02:08Z'
+  stars: 30
+  readme_url: https://github.com/awslabs/amazon-sns-java-extended-client-lib/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 15105d463f6b0ce4599673a302352a722a56f5ff
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/software/amazon/sns/AmazonSNSExtendedAsyncClient.java
+  - src/main/java/software/amazon/sns/AmazonSNSExtendedAsyncClientBase.java
+  - src/main/java/software/amazon/sns/AmazonSNSExtendedClient.java
+  - src/main/java/software/amazon/sns/AmazonSNSExtendedClientUtil.java
+  repository_tree:
+    status: captured
+    sha: 06f85d84a4f59c60892468b98630820687d1cc72
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The **Amazon SNS Extended Client Library for Java** enables you to publish messages that are greater
+    than the current SNS limit of 256 KB, up to a maximum of 2 GB. It saves the actual payload in S3 and publishes
+    the reference of the stored S3 object to the topic. Subscribed SQS queues can use Amazon SQS Extended Client
+    Library to dereference and retrieve the payload from S3. Other end-points, such as Lambda, can use Payload Offloading
+    Java Common Library for AWS to dereference and retrieve the payload.
+  why_used: This AWS SNS client library allows to publish messages to SNS that exceed the 256 KB message size limit.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - JUnitParams
+    - amazon-sqs-java-extended-client-lib
+    - hamcrest-all
+    - junit
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - mockito-core
+    - nexus-staging-maven-plugin
+    - payloadoffloading-common
+    - s3
+    - sns
+    - sns-extended-client
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/software/amazon/sns/AmazonSNSExtendedAsyncClient.java,
+    src/main/java/software/amazon/sns/AmazonSNSExtendedAsyncClientBase.java, src/main/java/software/amazon/sns/AmazonSNSExtendedClient.java,
+    src/main/java/software/amazon/sns/AmazonSNSExtendedClientUtil.java'
+  setup_and_usage:
+  - 'Getting Started: * **Sign up for AWS** -- Before you begin, you need an AWS account. For more information about
+    creating an AWS account, see create and activate aws account.'
+  - 'Getting Started: * **Minimum requirements** Java 8 (or later) and Maven 3.'
+  - 'Getting Started: * **Download** -- Download the latest preview release or pick it up from Maven:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-sns-java-extended-client-lib/blob/main/README.md
+  path: README.md
+  blob_sha: 15105d463f6b0ce4599673a302352a722a56f5ff
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 99c6c8b2f0e7ed0c966b2eb39d6e067f16bf4656
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 193866
+- type: Git tree
+  status: captured
+  sha: 06f85d84a4f59c60892468b98630820687d1cc72
+  truncated: false
+- type: source_file
+  path: src/main/java/software/amazon/sns/AmazonSNSExtendedAsyncClient.java
+  blob_sha: cd781c636b95088767e5f7e41653de2a9a98c506
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/sns/AmazonSNSExtendedAsyncClientBase.java
+  blob_sha: 3c97c5384f153a0c67afe1344c41e8c2acfb82f7
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/sns/AmazonSNSExtendedClient.java
+  blob_sha: f52e41fbbf0b864281d8f9f3e1d5166c1813ec60
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/sns/AmazonSNSExtendedClientUtil.java
+  blob_sha: 8f042acd91c2135b791f189f67621fff352f3b92
+  retrieved: true

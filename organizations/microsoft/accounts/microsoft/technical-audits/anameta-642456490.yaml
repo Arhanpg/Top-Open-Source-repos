@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:18:10+00:00'
+evidence_fingerprint: 0065bcef034e367ca3ff6fb65ac5e1db4672b6be25238a7e43bb89edeed5d15f
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AnaMeta
+  repository_id: 642456490
+  url: https://github.com/microsoft/AnaMeta
+  description: 'Code, model and data for ACL''23 paper "AnaMeta: A Table Understanding Dataset of Field Metadata
+    Knowledge Shared by Multi-dimensional Data Analysis Tasks"'
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-09-17T17:11:20Z'
+  stars: 4
+  readme_url: https://github.com/microsoft/AnaMeta/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1c777e98eaed779cdc3ce6ccf3fd8f6be9768acb
+  manifest_paths:
+  - dockerfile
+  source_files_inspected:
+  - data/__init__.py
+  - data/config.py
+  - data/dataset.py
+  - data/sequence.py
+  repository_tree:
+    status: captured
+    sha: e215d3b46a69f3deb2788ba8d868f4f637d7c23e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repo contains training, prediction and evaluation code for paper _AnaMeta: A Table Understanding
+    Dataset of Field Metadata Knowledge Shared by Multi-dimensional Data Analysis Tasks_.'
+  why_used: 'Code, model and data for ACL''23 paper "AnaMeta: A Table Understanding Dataset of Field Metadata Knowledge
+    Shared by Multi-dimensional Data Analysis Tasks"'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data/__init__.py,
+    data/config.py, data/dataset.py, data/sequence.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AnaMeta/blob/main/README.md
+  path: README.md
+  blob_sha: 1c777e98eaed779cdc3ce6ccf3fd8f6be9768acb
+  retrieved: true
+- type: manifest
+  path: dockerfile
+  blob_sha: 8dc43ebd09687527e7e9eff3cca261ca20710bae
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 497562
+    Shell: 1940
+- type: Git tree
+  status: captured
+  sha: e215d3b46a69f3deb2788ba8d868f4f637d7c23e
+  truncated: false
+- type: source_file
+  path: data/__init__.py
+  blob_sha: e15e2651b5fb1735f7521ecc67204c1d21298be8
+  retrieved: true
+- type: source_file
+  path: data/config.py
+  blob_sha: 3436cd3e3f9c57e3d7adbce79c41d9011773cfa9
+  retrieved: true
+- type: source_file
+  path: data/dataset.py
+  blob_sha: 40fe988b8a7e461436504418c2334e4b9c205ede
+  retrieved: true
+- type: source_file
+  path: data/sequence.py
+  blob_sha: 7824a4b4e0e68e3218f59aa906e8d70282791f89
+  retrieved: true

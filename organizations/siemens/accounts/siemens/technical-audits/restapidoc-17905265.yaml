@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:24:25+00:00'
+evidence_fingerprint: 5b72838ab3d0ff84cd72d9b0bced8900adefee8cfbe994f514cbbbd43460db47
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/restapidoc
+  repository_id: 17905265
+  url: https://github.com/siemens/restapidoc
+  description: A RESTful API documentation plugin for the Grails web application framework
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-02-11T12:44:57Z'
+  stars: 30
+  readme_url: https://github.com/siemens/restapidoc/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d08f5310190eab482fc041d170a918d3216b392a
+  manifest_paths: []
+  source_files_inspected:
+  - src/java/restapidoc/annotations/ApiDescription.java
+  - src/java/restapidoc/annotations/ApiIgnore.java
+  - src/java/restapidoc/annotations/ApiOperation.java
+  - src/java/restapidoc/annotations/ApiParam.java
+  repository_tree:
+    status: captured
+    sha: b410a02981e85c9eee231131c83047c8dfcc0ea1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: restapidoc [](https://travis-ci.org/siemens/restapidoc) ==========
+  why_used: A RESTful API documentation plugin for the Grails web application framework
+  core_features: []
+  technology_stack:
+    languages:
+    - Groovy
+    - CSS
+    - Java
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/java/restapidoc/annotations/ApiDescription.java,
+    src/java/restapidoc/annotations/ApiIgnore.java, src/java/restapidoc/annotations/ApiOperation.java, src/java/restapidoc/annotations/ApiParam.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/restapidoc/blob/master/README.md
+  path: README.md
+  blob_sha: d08f5310190eab482fc041d170a918d3216b392a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Groovy: 66960
+    CSS: 49042
+    Java: 18200
+    Batchfile: 5935
+- type: Git tree
+  status: captured
+  sha: b410a02981e85c9eee231131c83047c8dfcc0ea1
+  truncated: false
+- type: source_file
+  path: src/java/restapidoc/annotations/ApiDescription.java
+  blob_sha: 22bcf126d8a8ee0220feae7f41618b37ced6c01b
+  retrieved: true
+- type: source_file
+  path: src/java/restapidoc/annotations/ApiIgnore.java
+  blob_sha: 83694a5d8fca4a03625cb333a5d5b71cdc32e034
+  retrieved: true
+- type: source_file
+  path: src/java/restapidoc/annotations/ApiOperation.java
+  blob_sha: 3f41bc93012bdcaca871c052e5a087ba59d9fce7
+  retrieved: true
+- type: source_file
+  path: src/java/restapidoc/annotations/ApiParam.java
+  blob_sha: 3217debd01fb6742d2570432d2d62713d64bce82
+  retrieved: true

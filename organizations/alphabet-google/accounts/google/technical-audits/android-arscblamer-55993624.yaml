@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:30:13+00:00'
+evidence_fingerprint: 8b91ff060b3a2e8830d45b4e71d3dbc74bbaa4ea10421256fc83de3d76f71ae8
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/android-arscblamer
+  repository_id: 55993624
+  url: https://github.com/google/android-arscblamer
+  description: ArscBlamer is a command-line tool that can parse an Android app's resources.arsc file and extract
+    useful, actionable information about its contents
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-10-12T17:30:20Z'
+  stars: 948
+  readme_url: https://github.com/google/android-arscblamer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8839e1e435c7cc64d9b373e7588d55c0011d0382
+  manifest_paths: []
+  source_files_inspected:
+  - java/com/google/devrel/gmscore/tools/apk/arsc/ArscBlamer.java
+  - java/com/google/devrel/gmscore/tools/apk/arsc/ArscDumper.java
+  - java/com/google/devrel/gmscore/tools/apk/arsc/ArscModule.java
+  - java/com/google/devrel/gmscore/tools/apk/arsc/Chunk.java
+  repository_tree:
+    status: captured
+    sha: e513fe0258b5c2d70641dde759784076bceab6a7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ArscBlamer is a command-line tool that can parse an Android app's resources.arsc file and extract useful,
+    actionable information about its contents.
+  why_used: ArscBlamer is a command-line tool that can parse an Android app's resources.arsc file and extract useful,
+    actionable information about its contents
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Starlark
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: java/com/google/devrel/gmscore/tools/apk/arsc/ArscBlamer.java,
+    java/com/google/devrel/gmscore/tools/apk/arsc/ArscDumper.java, java/com/google/devrel/gmscore/tools/apk/arsc/ArscModule.java,
+    java/com/google/devrel/gmscore/tools/apk/arsc/Chunk.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/android-arscblamer/blob/master/README.md
+  path: README.md
+  blob_sha: 8839e1e435c7cc64d9b373e7588d55c0011d0382
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 223888
+    Starlark: 7605
+- type: Git tree
+  status: captured
+  sha: e513fe0258b5c2d70641dde759784076bceab6a7
+  truncated: false
+- type: source_file
+  path: java/com/google/devrel/gmscore/tools/apk/arsc/ArscBlamer.java
+  blob_sha: a2415a7fb069e18660eedfe5fef3c5dac0b8988f
+  retrieved: true
+- type: source_file
+  path: java/com/google/devrel/gmscore/tools/apk/arsc/ArscDumper.java
+  blob_sha: 096f7c5a40abd3ee778fa68ea81117b4b27caeec
+  retrieved: true
+- type: source_file
+  path: java/com/google/devrel/gmscore/tools/apk/arsc/ArscModule.java
+  blob_sha: fc0d2227996cc8d6edd606ce87097ee387ceafc7
+  retrieved: true
+- type: source_file
+  path: java/com/google/devrel/gmscore/tools/apk/arsc/Chunk.java
+  blob_sha: 78744e8b5dfdcc93aae064b06e39e1b0dc9f8774
+  retrieved: true

@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:24:58+00:00'
+evidence_fingerprint: 392d233b1964e2c27eb57f26a454d146f28f140adfc895754db376babb4281a6
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/video-frame-based-analysis
+  repository_id: 102792384
+  url: https://github.com/amazon-archives/video-frame-based-analysis
+  description: A cloud service that perform facial analysis, object detection and face searches on videos. - Now
+    found at https://github.com/awslabs/media-analysis-solution
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-05-31T14:21:14Z'
+  stars: 21
+  readme_url: https://github.com/amazon-archives/video-frame-based-analysis/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5e5e3d8a6af1580368ed63535baa28a6d9c5a9d2
+  manifest_paths:
+  - source/setup.py
+  - source/05-RVA_process_dynamodbstream_function/requirements.txt
+  - source/06-RVA_process_photos_function/requirements.txt
+  source_files_inspected:
+  - deployment/build-s3-dist.sh
+  - source/01-PreProcessService/install.sh
+  - source/01-PreProcessService/opt/video-frame-based-analysis/preprocess-service.sh
+  - source/01-SVBP_rekognition_core/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: 0eca93dfdffc82c3ad59dae6dd2c048923749fe4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In 2017, Frame-based Analysis for Your Videos was launched to help AWS customers more easily search,
+    query, and analyze their video libraries. In 2018, AWS launched the Media Analysis Solution a new and improved
+    solution that uses serverless, AWS-native artificial intelligence services to automatically extract valuable
+    metadata from media files. We encourage customers to migrate to the Media Analysis Solution for future updates
+    and new features.
+  why_used: A cloud service that perform facial analysis, object detection and face searches on videos. - Now found
+    at https://github.com/awslabs/media-analysis-solution
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deployment/build-s3-dist.sh,
+    source/01-PreProcessService/install.sh, source/01-PreProcessService/opt/video-frame-based-analysis/preprocess-service.sh,
+    source/01-SVBP_rekognition_core/lambda_function.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/video-frame-based-analysis/blob/master/README.md
+  path: README.md
+  blob_sha: 5e5e3d8a6af1580368ed63535baa28a6d9c5a9d2
+  retrieved: true
+- type: manifest
+  path: source/setup.py
+  blob_sha: e19fcc75e75e37a55e1dff0ee5c96c8bb19b74fd
+  retrieved: true
+- type: manifest
+  path: source/05-RVA_process_dynamodbstream_function/requirements.txt
+  blob_sha: 537c84b0eda2dcda607095efa889bd5edf8a8df3
+  retrieved: true
+- type: manifest
+  path: source/06-RVA_process_photos_function/requirements.txt
+  blob_sha: 537c84b0eda2dcda607095efa889bd5edf8a8df3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 109196
+    Shell: 13152
+- type: Git tree
+  status: captured
+  sha: 0eca93dfdffc82c3ad59dae6dd2c048923749fe4
+  truncated: false
+- type: source_file
+  path: deployment/build-s3-dist.sh
+  blob_sha: 2605de932f872ec0f57933ec8baabfc09ddada0e
+  retrieved: true
+- type: source_file
+  path: source/01-PreProcessService/install.sh
+  blob_sha: 9d61e89fb2a29f60e2d3d9b1aec4647f5f978e90
+  retrieved: true
+- type: source_file
+  path: source/01-PreProcessService/opt/video-frame-based-analysis/preprocess-service.sh
+  blob_sha: 277be90c810e9c18d17aed7cdcc167c8fd343462
+  retrieved: true
+- type: source_file
+  path: source/01-SVBP_rekognition_core/lambda_function.py
+  blob_sha: 9c32cf0a28ec6a1955e7757a60e1860da6133976
+  retrieved: true

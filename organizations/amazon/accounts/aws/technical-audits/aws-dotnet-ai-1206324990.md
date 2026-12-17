@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:26:42+00:00
+- Generated: 2026-12-17T19:33:27+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: sampleapps/AnnotationsSample/Dockerfile, sampleapps/AnnotationsStreamingAgent/Dockerfile, sampleapps/MicrosoftAgentFrameworkSample/Dockerfile, sampleapps/NativeAotAnnotations/Dockerfile, sampleapps/NativeAotExtensions/Dockerfile, sampleapps/RemoteMcpAgent/Dockerfile
 - Sampled source files: src/AWS.AgentCore.Testing/wwwroot/app.js, src/AWS.AgentCore.Hosting/AgentCoreMemoryProvider.cs, src/AWS.AgentCore.Hosting/AgentCoreOptions.cs, src/AWS.AgentCore.Hosting/AgentCoreRuntimeContext.cs
 - Git tree state: captured
-- Evidence fingerprint: e53fd2ed6622296b6631b2c0ebf0c7cd12e091d8b46e7e3d0122f45178704c71
+- Evidence fingerprint: 49dca486feedf83b34a140d8c60c369188bec5b4028d0e2cfe93e338afaa2a5f
 
 ## Unverified / unknown
 

@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:35:17+00:00'
+evidence_fingerprint: 90fe333cdcd8ecedcab30b35e1307eed818a71170b5da4f25a147417bffd1e60
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/leanix-custom-report-tutorial-05
+  repository_id: 284650670
+  url: https://github.com/SAP-samples/leanix-custom-report-tutorial-05
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-16T08:47:02Z'
+  stars: 1
+  readme_url: https://github.com/SAP-samples/leanix-custom-report-tutorial-05/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7bfddccbbc977a604d81db4f08c9991a3cb78a4b
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.js
+  - postcss.config.js
+  - webpack.config.js
+  repository_tree:
+    status: captured
+    sha: f4c47f60a4aae1e7ca785ffcc7da6abc4699ea30
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Tutorial 05: transforming GraphQL data using Javascript Array methods'
+  why_used: 'Tutorial 05: transforming GraphQL data using Javascript Array methods'
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/plugin-transform-runtime'
+    - '@babel/preset-env'
+    - '@leanix/reporting'
+    - alpinejs
+    - babel-loader
+    - copy-webpack-plugin
+    - css-loader
+    - file-loader
+    - html-webpack-plugin
+    - lodash
+    - postcss-loader
+    - style-loader
+    - tailwindcss
+    - url-loader
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.js, postcss.config.js,
+    webpack.config.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/leanix-custom-report-tutorial-05/blob/master/README.md
+  path: README.md
+  blob_sha: 7bfddccbbc977a604d81db4f08c9991a3cb78a4b
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: f6be7032e981479257132662318d7fe31d073eac
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 3949
+    HTML: 2999
+    CSS: 58
+- type: Git tree
+  status: captured
+  sha: f4c47f60a4aae1e7ca785ffcc7da6abc4699ea30
+  truncated: false
+- type: source_file
+  path: src/index.js
+  blob_sha: 7b68c8f91959cf514bcf7fc3da7b8d903142dd3d
+  retrieved: true
+- type: source_file
+  path: postcss.config.js
+  blob_sha: c688be81d1d7e9dda25fee56909dd933d024cd0f
+  retrieved: true
+- type: source_file
+  path: webpack.config.js
+  blob_sha: 951e279d638bcdaa7923248f561805dacace9172
+  retrieved: true

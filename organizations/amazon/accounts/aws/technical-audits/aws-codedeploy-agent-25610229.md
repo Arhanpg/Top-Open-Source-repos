@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T02:57:23+00:00
+- Generated: 2026-12-17T19:14:06+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: Cargo.toml, Makefile, crates/codedeploy-commands/Cargo.toml
 - Sampled source files: crates/codedeploy-commands/src/lib.rs, src/application_specification/mod.rs, src/aws_clients/mod.rs, src/command_poller/mod.rs
 - Git tree state: captured
-- Evidence fingerprint: b5d2be5e2d035b58e8758896e2a53f5da83ef9966cbefadfb8c6ea4f2440c838
+- Evidence fingerprint: 7bc9c9b4543af2711380fbc6dd05be90032f65a68cfb773d6332b189dd8ed16a
 
 ## Unverified / unknown
 

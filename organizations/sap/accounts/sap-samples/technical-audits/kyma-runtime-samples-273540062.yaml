@@ -1,0 +1,177 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:29:50+00:00'
+evidence_fingerprint: 39202720a79b03d001a3c141817eec7e87a0f02df3a9fd4547bd45cca8c7c9bb
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/kyma-runtime-samples
+  repository_id: 273540062
+  url: https://github.com/SAP-samples/kyma-runtime-samples
+  description: This project contains sample applications for building extensions and microservices on SAP BTP, Kyma
+    runtime.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-13T13:58:29Z'
+  stars: 197
+  readme_url: https://github.com/SAP-samples/kyma-runtime-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a1385a4ab72205641a663a9d28be9c065e35f8fb
+  manifest_paths:
+  - Makefile
+  - api-postgresql-go/go.mod
+  - app-auth-proxy/go.mod
+  - c4c-mock/Dockerfile
+  - c4c-mock/package.json
+  - cloudsdk-client-cert-auth/Makefile
+  source_files_inspected:
+  - api-postgresql-go/cmd/api/main.go
+  - app-auth-proxy/cmd/proxy/main.go
+  - c4c-customization/customization/src/app/http-interceptors/index.ts
+  - cloudsdk-client-cert-auth/application/src/main/java/sample/kyma/client/cert/auth/Application.java
+  repository_tree:
+    status: captured
+    sha: e258037b147026a9360facb5749f605cc8ae5338
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project contains sample applications for building extensions using lambdas and microservices on
+    SAP BTP, Kyma runtime.
+  why_used: This project contains sample applications for building extensions and microservices on SAP BTP, Kyma
+    runtime.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Go
+    - TypeScript
+    - Java
+    - Go Template
+    - Dockerfile
+    - TSQL
+    - Makefile
+    - HTML
+    - Python
+    - Shell
+    - Scala
+    - CSS
+    - Batchfile
+    - C#
+    - Mustache
+    - PowerShell
+    - SCSS
+    - CAP CDS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@varkes/api-server'
+    - '@varkes/cockpit'
+    - '@varkes/configuration'
+    - '@varkes/odata-mock'
+    - express
+    - github.com/coreos/go-oidc
+    - github.com/go-redis/redis/v8
+    - github.com/gorilla/mux
+    - github.com/gorilla/sessions
+    - github.com/lib/pq
+    - github.com/pquerna/cachecontrol
+    - github.com/quasoft/memstore
+    - github.com/rbcervilla/redisstore/v8
+    - github.com/sirupsen/logrus
+    - github.com/vrischmann/envconfig
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - gopkg.in/square/go-jose.v2
+    - mocha
+    - supertest
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api-postgresql-go/cmd/api/main.go,
+    app-auth-proxy/cmd/proxy/main.go, c4c-customization/customization/src/app/http-interceptors/index.ts, cloudsdk-client-cert-auth/application/src/main/java/sample/kyma/client/cert/auth/Application.java'
+  setup_and_usage: []
+  limitations:
+  - 'Known Issues: The samples are provided on an "as-is" basis. Currently, there are no known issues for the sample
+    projects.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/kyma-runtime-samples/blob/main/README.md
+  path: README.md
+  blob_sha: a1385a4ab72205641a663a9d28be9c065e35f8fb
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 4b0c5e266b7d6b34b75063fe6e4e47f73a4d37e2
+  retrieved: true
+- type: manifest
+  path: api-postgresql-go/go.mod
+  blob_sha: 6627c21d5fac5cf59079b6e1857f6c2c47c0cfe8
+  retrieved: true
+- type: manifest
+  path: app-auth-proxy/go.mod
+  blob_sha: d8a2351c6088cb267fad94ff82a839cef7fe6543
+  retrieved: true
+- type: manifest
+  path: c4c-mock/Dockerfile
+  blob_sha: dd98569a1f595ae535617b35ce6018ae3611b981
+  retrieved: true
+- type: manifest
+  path: c4c-mock/package.json
+  blob_sha: 95790c0c82d9ebf1ec6bbe27bcd1ae4a2d9542f6
+  retrieved: true
+- type: manifest
+  path: cloudsdk-client-cert-auth/Makefile
+  blob_sha: e9374ba9f78e7aae263bde8cd93b7dec1aa5d5bf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 159784
+    Go: 98603
+    TypeScript: 65045
+    Java: 45278
+    Go Template: 24428
+    Dockerfile: 19297
+    TSQL: 18719
+    Makefile: 18411
+    HTML: 17325
+    Python: 13110
+    Shell: 6658
+    Scala: 5900
+    CSS: 4053
+    Batchfile: 1417
+    C#: 1067
+    Mustache: 1021
+    PowerShell: 839
+    SCSS: 279
+    CAP CDS: 236
+- type: Git tree
+  status: captured
+  sha: e258037b147026a9360facb5749f605cc8ae5338
+  truncated: false
+- type: source_file
+  path: api-postgresql-go/cmd/api/main.go
+  blob_sha: 2a22a65453b52e1ebb286b44762f82b2c7465d62
+  retrieved: true
+- type: source_file
+  path: app-auth-proxy/cmd/proxy/main.go
+  blob_sha: 3a06534b41579b6759a4894a930384454eda8454
+  retrieved: true
+- type: source_file
+  path: c4c-customization/customization/src/app/http-interceptors/index.ts
+  blob_sha: 09b757a6c8c9e9effe46ceb9f4a6e2ea206b6bc5
+  retrieved: true
+- type: source_file
+  path: cloudsdk-client-cert-auth/application/src/main/java/sample/kyma/client/cert/auth/Application.java
+  blob_sha: 83aa373c47d091995769c33bdbc2dfcbaed35b24
+  retrieved: true

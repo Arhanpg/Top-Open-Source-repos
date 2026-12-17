@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:31:02+00:00'
+evidence_fingerprint: c6837fb23ace4d9121e86d28883eb238964ae3689353f1d73f005e4dda14028b
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/aim323_build_agents_with_bedrock_oss
+  repository_id: 884464012
+  url: https://github.com/aws-samples/aim323_build_agents_with_bedrock_oss
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-20T11:06:08Z'
+  stars: 50
+  readme_url: https://github.com/aws-samples/aim323_build_agents_with_bedrock_oss/blob/main/README.md
+  readme_path: README.md
+  readme_sha: aa84ab16be84942b0bb8c5b2f157364d1d911d05
+  manifest_paths:
+  - bedrock-multi-agent-langgraph-studio/pyproject.toml
+  source_files_inspected:
+  - bedrock-multi-agent-langgraph-studio/src/destination_agent/__init__.py
+  - bedrock-multi-agent-langgraph-studio/src/destination_agent/graph.py
+  - bedrock-multi-agent-langgraph-studio/src/destination_agent/tools.py
+  - bedrock-multi-agent-langgraph-studio/src/flight_agent/__init__.py
+  repository_tree:
+    status: captured
+    sha: 3e7183490efa288d54062678592ab189570c02d7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code for Amazon Reinvent 2024 workshop on "Build Agentic Workflows with Amazon
+    Bedrock and Open Source Frameworks". In this workshop, participants will get hands-on experience with building
+    end-to-end agentic workloads using Amazon Bedrock, LangGraph, CrewAI and Ragas.
+  why_used: This repository contains code for Amazon Reinvent 2024 workshop on "Build Agentic Workflows with Amazon
+    Bedrock and Open Source Frameworks". In this workshop, participants will get hands-on experience with building
+    end-to-end agentic workloads using Amazon Bedrock, LangGraph, CrewAI and Ragas.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - langchain-aws
+    - langgraph
+    - langgraph-cli
+    - pandas
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bedrock-multi-agent-langgraph-studio/src/destination_agent/__init__.py,
+    bedrock-multi-agent-langgraph-studio/src/destination_agent/graph.py, bedrock-multi-agent-langgraph-studio/src/destination_agent/tools.py,
+    bedrock-multi-agent-langgraph-studio/src/flight_agent/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/aim323_build_agents_with_bedrock_oss/blob/main/README.md
+  path: README.md
+  blob_sha: aa84ab16be84942b0bb8c5b2f157364d1d911d05
+  retrieved: true
+- type: manifest
+  path: bedrock-multi-agent-langgraph-studio/pyproject.toml
+  blob_sha: c0ddc5e9587e8cb9d55c7ab46c4dafa49dd71141
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 2103774
+    Python: 32850
+- type: Git tree
+  status: captured
+  sha: 3e7183490efa288d54062678592ab189570c02d7
+  truncated: false
+- type: source_file
+  path: bedrock-multi-agent-langgraph-studio/src/destination_agent/__init__.py
+  blob_sha: 93a4338ea78b2e36d7707d9d525c8c34b814f472
+  retrieved: true
+- type: source_file
+  path: bedrock-multi-agent-langgraph-studio/src/destination_agent/graph.py
+  blob_sha: d0e73fd411ad979c9109fd66c7ca93abfd20cc00
+  retrieved: true
+- type: source_file
+  path: bedrock-multi-agent-langgraph-studio/src/destination_agent/tools.py
+  blob_sha: c1649337f7cbdca5b0628d5099e9d33d5e5beb9b
+  retrieved: true
+- type: source_file
+  path: bedrock-multi-agent-langgraph-studio/src/flight_agent/__init__.py
+  blob_sha: 698ca99815931cf72b1902d306754e0bec7a3183
+  retrieved: true

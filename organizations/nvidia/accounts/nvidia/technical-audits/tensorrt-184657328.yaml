@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:29:35+00:00'
+evidence_fingerprint: 508df4917fd05efeb1553f9f747b983262951ecc3397b1721617097ed61c0272
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/TensorRT
+  repository_id: 184657328
+  url: https://github.com/NVIDIA/TensorRT
+  description: NVIDIA® TensorRT™ is an SDK for high-performance deep learning inference on NVIDIA GPUs. This repository
+    contains the open source components of TensorRT.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T18:40:30Z'
+  stars: 13515
+  readme_url: https://github.com/NVIDIA/TensorRT/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 90832acea678dd070b5904366a05d07925b612eb
+  manifest_paths:
+  - CMakeLists.txt
+  - parsers/CMakeLists.txt
+  - plugin/CMakeLists.txt
+  - python/CMakeLists.txt
+  - python/requirements.txt
+  - quickstart/Makefile
+  source_files_inspected:
+  - python/src/infer/pyCore.cpp
+  - python/src/infer/pyFoundationalTypes.cpp
+  - python/src/infer/pyGraph.cpp
+  - python/src/parsers/pyOnnx.cpp
+  repository_tree:
+    status: captured
+    sha: f54854bb3e16bf5ca9c2c80183a05f40aa756b16
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: TensorRT 11.X is now released with powerful new capabilities designed to accelerate your AI inference
+    workflows. With this major version bump, TensorRT's API has been streamlined and a few legacy features from
+    10.X have been removed.
+  why_used: NVIDIA® TensorRT™ is an SDK for high-performance deep learning inference on NVIDIA GPUs. This repository
+    contains the open source components of TensorRT.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Cuda
+    - Jupyter Notebook
+    - CMake
+    - Dockerfile
+    - Shell
+    - C
+    - Makefile
+    - HTML
+    - Batchfile
+    - PureBasic
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - numpy
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: python/src/infer/pyCore.cpp,
+    python/src/infer/pyFoundationalTypes.cpp, python/src/infer/pyGraph.cpp, python/src/parsers/pyOnnx.cpp'
+  setup_and_usage: []
+  limitations:
+  - 'Known Issues: - Please refer to TensorRT Release Notes'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/TensorRT/blob/main/README.md
+  path: README.md
+  blob_sha: 90832acea678dd070b5904366a05d07925b612eb
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: d37ec9e57febfa7bbe15202080b5110db5110196
+  retrieved: true
+- type: manifest
+  path: parsers/CMakeLists.txt
+  blob_sha: 3e00da9402db8aa9a19ec8089412ec4c93840fb1
+  retrieved: true
+- type: manifest
+  path: plugin/CMakeLists.txt
+  blob_sha: ec731b6fafbb107c77b527ee85e1f7d2700374fa
+  retrieved: true
+- type: manifest
+  path: python/CMakeLists.txt
+  blob_sha: d07271db472013f3ce520701647a07c0421efd05
+  retrieved: true
+- type: manifest
+  path: python/requirements.txt
+  blob_sha: acddd259c117227749f9da72353d45dff9a439e0
+  retrieved: true
+- type: manifest
+  path: quickstart/Makefile
+  blob_sha: 1e700e3df61d70fc272c5af490cf09108a7d461c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 247700926
+    Python: 4117157
+    Cuda: 774250
+    Jupyter Notebook: 603346
+    CMake: 173733
+    Dockerfile: 26561
+    Shell: 21023
+    C: 20526
+    Makefile: 10225
+    HTML: 9712
+    Batchfile: 2731
+    PureBasic: 388
+    PowerShell: 158
+- type: Git tree
+  status: captured
+  sha: f54854bb3e16bf5ca9c2c80183a05f40aa756b16
+  truncated: false
+- type: source_file
+  path: python/src/infer/pyCore.cpp
+  blob_sha: e17713975e8b78f12a6367347f61220f222dd7c2
+  retrieved: true
+- type: source_file
+  path: python/src/infer/pyFoundationalTypes.cpp
+  blob_sha: e86c318e91596ed346e0f8b8e8ec507f19b0fd75
+  retrieved: true
+- type: source_file
+  path: python/src/infer/pyGraph.cpp
+  blob_sha: aa1618e98e3ce7f75f03835184950661714ba476
+  retrieved: true
+- type: source_file
+  path: python/src/parsers/pyOnnx.cpp
+  blob_sha: c890d7a889227c4294eb8ddfe004037011650b56
+  retrieved: true

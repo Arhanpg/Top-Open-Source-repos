@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-17T09:06:23+00:00
+Updated: 2026-12-17T19:37:21+00:00
 
 ## Status counts
 
-- evidence_only: 155
+- evidence_only: 165
 
 ## Repository dossiers
 
@@ -81,8 +81,18 @@ Updated: 2026-12-17T09:06:23+00:00
 | ai-ml-sagemaker-multi-model-pipeline-489203434 | evidence_only | [ai-ml-sagemaker-multi-model-pipeline-489203434.md](ai-ml-sagemaker-multi-model-pipeline-489203434.md) | [ai-ml-sagemaker-multi-model-pipeline-489203434.yaml](ai-ml-sagemaker-multi-model-pipeline-489203434.yaml) |
 | ai-ops-with-amazon-q-business-865986714 | evidence_only | [ai-ops-with-amazon-q-business-865986714.md](ai-ops-with-amazon-q-business-865986714.md) | [ai-ops-with-amazon-q-business-865986714.yaml](ai-ops-with-amazon-q-business-865986714.yaml) |
 | ai-powered-text-insights-536871613 | evidence_only | [ai-powered-text-insights-536871613.md](ai-powered-text-insights-536871613.md) | [ai-powered-text-insights-536871613.yaml](ai-powered-text-insights-536871613.yaml) |
+| ai-powered-threat-intelligence-909025602 | evidence_only | [ai-powered-threat-intelligence-909025602.md](ai-powered-threat-intelligence-909025602.md) | [ai-powered-threat-intelligence-909025602.yaml](ai-powered-threat-intelligence-909025602.yaml) |
+| ai-retail-assistant-778321120 | evidence_only | [ai-retail-assistant-778321120.md](ai-retail-assistant-778321120.md) | [ai-retail-assistant-778321120.yaml](ai-retail-assistant-778321120.yaml) |
 | ai-search-with-amazon-opensearch-service-539582988 | evidence_only | [ai-search-with-amazon-opensearch-service-539582988.md](ai-search-with-amazon-opensearch-service-539582988.md) | [ai-search-with-amazon-opensearch-service-539582988.yaml](ai-search-with-amazon-opensearch-service-539582988.yaml) |
+| ai-services-workshop-185930606 | evidence_only | [ai-services-workshop-185930606.md](ai-services-workshop-185930606.md) | [ai-services-workshop-185930606.yaml](ai-services-workshop-185930606.yaml) |
+| ai-skills-1383574205 | evidence_only | [ai-skills-1383574205.md](ai-skills-1383574205.md) | [ai-skills-1383574205.yaml](ai-skills-1383574205.yaml) |
+| ai-web-application-using-amazon-ecs-and-amazon-sagemaker-656515729 | evidence_only | [ai-web-application-using-amazon-ecs-and-amazon-sagemaker-656515729.md](ai-web-application-using-amazon-ecs-and-amazon-sagemaker-656515729.md) | [ai-web-application-using-amazon-ecs-and-amazon-sagemaker-656515729.yaml](ai-web-application-using-amazon-ecs-and-amazon-sagemaker-656515729.yaml) |
+| ai-writer-733562927 | evidence_only | [ai-writer-733562927.md](ai-writer-733562927.md) | [ai-writer-733562927.yaml](ai-writer-733562927.yaml) |
 | ai21-on-aws-847918426 | evidence_only | [ai21-on-aws-847918426.md](ai21-on-aws-847918426.md) | [ai21-on-aws-847918426.yaml](ai21-on-aws-847918426.yaml) |
+| aim317-uncover-insights-customer-conversations-427464850 | evidence_only | [aim317-uncover-insights-customer-conversations-427464850.md](aim317-uncover-insights-customer-conversations-427464850.md) | [aim317-uncover-insights-customer-conversations-427464850.yaml](aim317-uncover-insights-customer-conversations-427464850.yaml) |
+| aim323-build-agents-with-bedrock-oss-884464012 | evidence_only | [aim323-build-agents-with-bedrock-oss-884464012.md](aim323-build-agents-with-bedrock-oss-884464012.md) | [aim323-build-agents-with-bedrock-oss-884464012.yaml](aim323-build-agents-with-bedrock-oss-884464012.yaml) |
+| aim402-using-publicly-available-fms-on-amazon-sagemaker-jumpstart-719273584 | evidence_only | [aim402-using-publicly-available-fms-on-amazon-sagemaker-jumpstart-719273584.md](aim402-using-publicly-available-fms-on-amazon-sagemaker-jumpstart-719273584.md) | [aim402-using-publicly-available-fms-on-amazon-sagemaker-jumpstart-719273584.yaml](aim402-using-publicly-available-fms-on-amazon-sagemaker-jumpstart-719273584.yaml) |
+| aiml-driving-behaviour-cloning-using-cnn-704911990 | evidence_only | [aiml-driving-behaviour-cloning-using-cnn-704911990.md](aiml-driving-behaviour-cloning-using-cnn-704911990.md) | [aiml-driving-behaviour-cloning-using-cnn-704911990.yaml](aiml-driving-behaviour-cloning-using-cnn-704911990.yaml) |
 | amazon-bedrock-agents-for-email-tasks-automation-854733447 | evidence_only | [amazon-bedrock-agents-for-email-tasks-automation-854733447.md](amazon-bedrock-agents-for-email-tasks-automation-854733447.md) | [amazon-bedrock-agents-for-email-tasks-automation-854733447.yaml](amazon-bedrock-agents-for-email-tasks-automation-854733447.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |

@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:25:46+00:00'
+evidence_fingerprint: d5140489555a7e4fec35b83bf35c92ec71eed543a2db00cbade718c3d21d28bc
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-sqs-java-temporary-queues-client
+  repository_id: 157622659
+  url: https://github.com/awslabs/amazon-sqs-java-temporary-queues-client
+  description: An Amazon SQS client that supports creating lightweight, automatically-deleted temporary queues,
+    for use in common messaging patterns such as Request/Response. See http://aws.amazon.com/sqs.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-07T01:11:36Z'
+  stars: 99
+  readme_url: https://github.com/awslabs/amazon-sqs-java-temporary-queues-client/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4b25a2f52c100bccef1ec305f1713ec8a1df77fb
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/services/sqs/AmazonSQSIdleQueueDeletingClient.java
+  - src/main/java/com/amazonaws/services/sqs/AmazonSQSRequester.java
+  - src/main/java/com/amazonaws/services/sqs/AmazonSQSRequesterClient.java
+  - src/main/java/com/amazonaws/services/sqs/AmazonSQSRequesterClientBuilder.java
+  repository_tree:
+    status: captured
+    sha: 64ce71d6ee9a67b3f47336a5ccef577d00cfd4ef
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Temporary Queue Client lets you create lightweight, temporary queues that are deleted automatically
+    when they are no longer in use. You can use the Temporary Queue Client for use in common messaging patterns
+    such as Request-Response.
+  why_used: An Amazon SQS client that supports creating lightweight, automatically-deleted temporary queues, for
+    use in common messaging patterns such as Request/Response. See http://aws.amazon.com/sqs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-sqs-java-temporary-queues-client
+    - awaitility
+    - commons-logging
+    - junit-jupiter
+    - maven-compiler-plugin
+    - maven-failsafe-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - nexus-staging-maven-plugin
+    - sqs
+    - sts
+    - test-utils
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/services/sqs/AmazonSQSIdleQueueDeletingClient.java,
+    src/main/java/com/amazonaws/services/sqs/AmazonSQSRequester.java, src/main/java/com/amazonaws/services/sqs/AmazonSQSRequesterClient.java,
+    src/main/java/com/amazonaws/services/sqs/AmazonSQSRequesterClientBuilder.java'
+  setup_and_usage:
+  - 'Getting Started: 1. Before you begin, register for an AWS account. For more information about creating an AWS
+    account and retrieving your AWS credentials, see AWS Account and Credentials in the _AWS SDK for Java Developer
+    Guide._'
+  - 'Getting Started: 2. Sign in to the Amazon SQS console.'
+  - 'Getting Started: 3. To use the Temporary Queue client, you''ll need Java 8 (or later) and Maven 3.'
+  - 'Getting Started: 4. Download the latest release or add a Maven dependency into your pom.xml file:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-sqs-java-temporary-queues-client/blob/master/README.md
+  path: README.md
+  blob_sha: 4b25a2f52c100bccef1ec305f1713ec8a1df77fb
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 5a87fd9d37955ee9bc2a936b9294ce059041204a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 279300
+- type: Git tree
+  status: captured
+  sha: 64ce71d6ee9a67b3f47336a5ccef577d00cfd4ef
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/services/sqs/AmazonSQSIdleQueueDeletingClient.java
+  blob_sha: f17ef8d9c83bca43b0e915cae5a7639022b6d66d
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/sqs/AmazonSQSRequester.java
+  blob_sha: a1ca80227140eba3c61cb50ea4cfb5b7af420a1f
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/sqs/AmazonSQSRequesterClient.java
+  blob_sha: b8db18aaf19304f497e55ab32a81026c797f8dfa
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/sqs/AmazonSQSRequesterClientBuilder.java
+  blob_sha: bd276fd4d88da9ff2b519ccd0923f44f3db43cb1
+  retrieved: true

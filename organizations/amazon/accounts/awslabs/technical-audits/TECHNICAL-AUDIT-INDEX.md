@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-17T09:06:16+00:00
+Updated: 2026-12-17T19:37:16+00:00
 
 ## Status counts
 
-- evidence_only: 161
+- evidence_only: 171
 
 ## Repository dossiers
 
@@ -137,6 +137,16 @@ Updated: 2026-12-17T09:06:16+00:00
 | amazon-sagemaker-financial-product-recommender-with-graph-ml-615445085 | evidence_only | [amazon-sagemaker-financial-product-recommender-with-graph-ml-615445085.md](amazon-sagemaker-financial-product-recommender-with-graph-ml-615445085.md) | [amazon-sagemaker-financial-product-recommender-with-graph-ml-615445085.yaml](amazon-sagemaker-financial-product-recommender-with-graph-ml-615445085.yaml) |
 | amazon-sagemaker-inference-client-304198912 | evidence_only | [amazon-sagemaker-inference-client-304198912.md](amazon-sagemaker-inference-client-304198912.md) | [amazon-sagemaker-inference-client-304198912.yaml](amazon-sagemaker-inference-client-304198912.yaml) |
 | amazon-sagemaker-mlops-workshop-173183434 | evidence_only | [amazon-sagemaker-mlops-workshop-173183434.md](amazon-sagemaker-mlops-workshop-173183434.md) | [amazon-sagemaker-mlops-workshop-173183434.yaml](amazon-sagemaker-mlops-workshop-173183434.yaml) |
+| amazon-sagemaker-workshop-119577492 | evidence_only | [amazon-sagemaker-workshop-119577492.md](amazon-sagemaker-workshop-119577492.md) | [amazon-sagemaker-workshop-119577492.yaml](amazon-sagemaker-workshop-119577492.yaml) |
+| amazon-sns-java-extended-client-lib-263391032 | evidence_only | [amazon-sns-java-extended-client-lib-263391032.md](amazon-sns-java-extended-client-lib-263391032.md) | [amazon-sns-java-extended-client-lib-263391032.yaml](amazon-sns-java-extended-client-lib-263391032.yaml) |
+| amazon-sns-python-extended-client-lib-551672686 | evidence_only | [amazon-sns-python-extended-client-lib-551672686.md](amazon-sns-python-extended-client-lib-551672686.md) | [amazon-sns-python-extended-client-lib-551672686.yaml](amazon-sns-python-extended-client-lib-551672686.yaml) |
+| amazon-sqs-java-extended-client-lib-43976544 | evidence_only | [amazon-sqs-java-extended-client-lib-43976544.md](amazon-sqs-java-extended-client-lib-43976544.md) | [amazon-sqs-java-extended-client-lib-43976544.yaml](amazon-sqs-java-extended-client-lib-43976544.yaml) |
+| amazon-sqs-java-messaging-lib-27937245 | evidence_only | [amazon-sqs-java-messaging-lib-27937245.md](amazon-sqs-java-messaging-lib-27937245.md) | [amazon-sqs-java-messaging-lib-27937245.yaml](amazon-sqs-java-messaging-lib-27937245.yaml) |
+| amazon-sqs-java-temporary-queues-client-157622659 | evidence_only | [amazon-sqs-java-temporary-queues-client-157622659.md](amazon-sqs-java-temporary-queues-client-157622659.md) | [amazon-sqs-java-temporary-queues-client-157622659.yaml](amazon-sqs-java-temporary-queues-client-157622659.yaml) |
+| amazon-sqs-python-extended-client-lib-738224130 | evidence_only | [amazon-sqs-python-extended-client-lib-738224130.md](amazon-sqs-python-extended-client-lib-738224130.md) | [amazon-sqs-python-extended-client-lib-738224130.yaml](amazon-sqs-python-extended-client-lib-738224130.yaml) |
+| amazon-timestream-connector-prometheus-319776905 | evidence_only | [amazon-timestream-connector-prometheus-319776905.md](amazon-timestream-connector-prometheus-319776905.md) | [amazon-timestream-connector-prometheus-319776905.yaml](amazon-timestream-connector-prometheus-319776905.yaml) |
+| amazon-timestream-driver-jdbc-305545262 | evidence_only | [amazon-timestream-driver-jdbc-305545262.md](amazon-timestream-driver-jdbc-305545262.md) | [amazon-timestream-driver-jdbc-305545262.yaml](amazon-timestream-driver-jdbc-305545262.yaml) |
+| amazon-timestream-odbc-driver-659808007 | evidence_only | [amazon-timestream-odbc-driver-659808007.md](amazon-timestream-odbc-driver-659808007.md) | [amazon-timestream-odbc-driver-659808007.yaml](amazon-timestream-odbc-driver-659808007.yaml) |
 | autocorrode-957787612 | evidence_only | [autocorrode-957787612.md](autocorrode-957787612.md) | [autocorrode-957787612.yaml](autocorrode-957787612.yaml) |
 | autohelix-1292818025 | evidence_only | [autohelix-1292818025.md](autohelix-1292818025.md) | [autohelix-1292818025.yaml](autohelix-1292818025.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |

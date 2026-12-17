@@ -1,0 +1,180 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:13:25+00:00'
+evidence_fingerprint: ae10ba202b7b5897f3b04531d1d0094fbaf4c655cb8b22b328691bd15381784d
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/WeComponents
+  repository_id: 221605167
+  url: https://github.com/Tencent/WeComponents
+  description: 基于通用组件语言规范 (CLS) 实现的 Vue.js 声明式组件库
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-06-15T07:11:28Z'
+  stars: 276
+  readme_url: https://github.com/Tencent/WeComponents/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fa3210405239e8f8a048ce16d54cdccbb795f30c
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/components/dialog/index.js
+  - src/components/tips/index.js
+  - src/index.js
+  repository_tree:
+    status: captured
+    sha: 1de478e0f4fe33e5772dda6664cbf04106fefc6c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: WeComponents 是一个基于通用组件语言规范 (CLS) 实现的 Vue.js 声明式组件库，写完 JSON 就做好了页面，让开发更简单。
+  why_used: 基于通用组件语言规范 (CLS) 实现的 Vue.js 声明式组件库
+  core_features: []
+  technology_stack:
+    languages:
+    - Vue
+    - JavaScript
+    - Less
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@vue/test-utils'
+    - animate.css
+    - autoprefixer
+    - babel-core
+    - babel-eslint
+    - babel-helper-vue-jsx-merge-props
+    - babel-loader
+    - babel-plugin-istanbul
+    - babel-plugin-syntax-dynamic-import
+    - babel-plugin-syntax-jsx
+    - babel-plugin-transform-decorators-legacy
+    - babel-plugin-transform-es2015-modules-commonjs
+    - babel-plugin-transform-runtime
+    - babel-plugin-transform-vue-jsx
+    - babel-preset-env
+    - babel-preset-stage-2
+    - babel-runtime
+    - cache-loader
+    - chai
+    - clean-webpack-plugin
+    - copy-webpack-plugin
+    - copy-webpack-plugin-hash
+    - cross-env
+    - css-loader
+    - echarts
+    - es6-promise
+    - eslint
+    - eslint-config-alloy
+    - eslint-plugin-vue
+    - exports-loader
+    - expose-loader
+    - file-loader
+    - file-webpack-plugin
+    - friendly-errors-webpack-plugin
+    - fs-extra
+    - happypack
+    - highlight.js
+    - html-loader
+    - html-webpack-plugin
+    - husky
+    - imports-loader
+    - karma
+    - karma-chai
+    - karma-chrome-launcher
+    - karma-coverage
+    - karma-mocha
+    - karma-sourcemap-loader
+    - karma-spec-reporter
+    - karma-webpack
+    - less
+    - less-loader
+    - lodash
+    - lodash.merge
+    - mini-css-extract-plugin
+    - mocha
+    - moment
+    - name-all-modules-plugin
+    - node-notifier
+    - npm
+    - portfinder
+    - postcss-assets
+    - postcss-define-function
+    - postcss-import
+    - postcss-loader
+    - rd
+    - sinon
+    - spritesheet-templates-steamer
+    - style-loader
+    - url-loader
+    - vue
+    - vue-awesome
+    - vue-docgen-api
+    - vue-loader
+    - vue-router
+    - vue-template-compiler
+    - vuex
+    - webpack
+    - webpack-bundle-analyzer
+    - webpack-cli
+    - webpack-dev-middleware
+    - webpack-dev-server
+    - webpack-hot-middleware
+    - webpack-manifest-plugin
+    - webpack-merge
+    - webpack-spritesmith
+    - write-file-webpack-plugin
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/components/dialog/index.js,
+    src/components/tips/index.js, src/index.js, src/components/icon.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/WeComponents/blob/master/README.md
+  path: README.md
+  blob_sha: fa3210405239e8f8a048ce16d54cdccbb795f30c
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 7577f86c15063b830e913df1a10bca4d47675b04
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Vue: 305198
+    JavaScript: 226297
+    Less: 42077
+    CSS: 4684
+- type: Git tree
+  status: captured
+  sha: 1de478e0f4fe33e5772dda6664cbf04106fefc6c
+  truncated: false
+- type: source_file
+  path: src/components/dialog/index.js
+  blob_sha: ff26121db9797fbe855dda14507a44af1fe036aa
+  retrieved: true
+- type: source_file
+  path: src/components/tips/index.js
+  blob_sha: 202be19ebaee9787e9724de74a980f1fb94db68a
+  retrieved: true
+- type: source_file
+  path: src/index.js
+  blob_sha: db4a30422dc672d4bcb714767103d53ed2aa4222
+  retrieved: true
+- type: source_file
+  path: src/components/icon.js
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:10:53+00:00'
+evidence_fingerprint: 64805fefc4b1a07d201d5a3b42e4aeec607b74d9cdb8780665a81d76e4bd3978
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/arcgke
+  repository_id: 832104540
+  url: https://github.com/GoogleCloudPlatform/arcgke
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-01T14:11:27Z'
+  stars: 7
+  readme_url: https://github.com/GoogleCloudPlatform/arcgke/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c537e6dc843ec42938af2aef0765693c1bd6845d
+  manifest_paths:
+  - windows/Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: a154891f05902beb3e24bc3468091cdb5debd0c7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project facilitates setting up self-hosted runners for GitHub Actions on Google Kubernetes Engine
+    (GKE). The Action workflows are executed in an ephemeral way (new clean environment for each build).
+  why_used: This project facilitates setting up self-hosted runners for GitHub Actions on Google Kubernetes Engine
+    (GKE). The Action workflows are executed in an ephemeral way (new clean environment for each build).
+  core_features:
+  - name: easy to deploy (just a matter of a terraform apply)
+    description: easy to deploy (just a matter of a terraform apply)
+    evidence:
+    - README.md#Features
+  - name: 'supports various GKE features: Standard, Autopilot, Sandbox'
+    description: 'supports various GKE features: Standard, Autopilot, Sandbox'
+    evidence:
+    - README.md#Features
+  - name: in GKE Standard mode, node level isolation of the controller/listener pods
+    description: in GKE Standard mode, node level isolation of the controller/listener pods
+    evidence:
+    - README.md#Features
+  - name: easy configuration of multiple pools (along with machine type, number of
+    description: easy configuration of multiple pools (along with machine type, number of
+    evidence:
+    - README.md#Features
+  - name: easy configuration of runner-sets (along with container image, min/max
+    description: easy configuration of runner-sets (along with container image, min/max
+    evidence:
+    - README.md#Features
+  - name: least privilege service accounts attached to the GKE nodes
+    description: least privilege service accounts attached to the GKE nodes
+    evidence:
+    - README.md#Features
+  - name: network isolation of runner pods
+    description: network isolation of runner pods
+    evidence:
+    - README.md#Features
+  - name: 'support for ARC containermodes: Docker-in-Docker (both dind and'
+    description: 'support for ARC containermodes: Docker-in-Docker (both dind and'
+    evidence:
+    - README.md#Features
+  - name: Windows support (besides Linux, of course)
+    description: Windows support (besides Linux, of course)
+    evidence:
+    - README.md#Features
+  - name: dedicated runner config for each runner-set allows binding them to any
+    description: dedicated runner config for each runner-set allows binding them to any
+    evidence:
+    - README.md#Features
+  - name: sensitive data (PAT or the App's private key) is passed to the ARC
+    description: sensitive data (PAT or the App's private key) is passed to the ARC
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - HCL
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/arcgke/blob/main/README.md
+  path: README.md
+  blob_sha: c537e6dc843ec42938af2aef0765693c1bd6845d
+  retrieved: true
+- type: manifest
+  path: windows/Dockerfile
+  blob_sha: c33955128b3b02c2ebc452a61ae1ddca6aaac696
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 29634
+    Dockerfile: 2682
+- type: Git tree
+  status: captured
+  sha: a154891f05902beb3e24bc3468091cdb5debd0c7
+  truncated: false

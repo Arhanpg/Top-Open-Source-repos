@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:29:58+00:00'
+evidence_fingerprint: 069dead8a6aef8652e5fd94f399ffea49d3ddb074aba379fb4caaa3931ae2e98
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/roxsita
+  repository_id: 1042524920
+  url: https://github.com/siemens/roxsita
+  description: ROXSITA is a tool to create the ROS AsyncAPI specification for any interface that is currently used
+    in your ROS 2 based runtime system.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-22T16:49:29Z'
+  stars: 17
+  readme_url: https://github.com/siemens/roxsita/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2bd20f34fa512d27da0608af724f2fa26d55d1f4
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  - ros2_introspector/CMakeLists.txt
+  source_files_inspected:
+  - ros2_introspector/src/main.cpp
+  - TUI/main.py
+  - ros2_introspector/src/asyncapi_generator.cpp
+  - ros2_introspector/src/introspection_helper.cpp
+  repository_tree:
+    status: captured
+    sha: 766c588a5ae78fc73a97af91945c8d6d895ee0b2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ROSITA (ROS Siemens Introspection Tool for AsyncAPI) is a tool to create the ROS AsyncAPI specification
+    for any interface that is currently used in your runtime system. You could add in one specification as many
+    interfaces as you want. As it is a runtime tool, you will need to have a publisher/subscriber/server/client
+    node of the interface to be able to use the introspection tool to obtain the structue of the interface.
+  why_used: ROXSITA is a tool to create the ROS AsyncAPI specification for any interface that is currently used
+    in your ROS 2 based runtime system.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - C++
+    - Python
+    - Dockerfile
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ros2_introspector/src/main.cpp,
+    TUI/main.py, ros2_introspector/src/asyncapi_generator.cpp, ros2_introspector/src/introspection_helper.cpp'
+  setup_and_usage:
+  - 'Getting started: In this repository you will find two main folders:'
+  - 'Getting started: - ros2_introspector: node that makes all the calls to the service used to obtain the information
+    of the topic. It also contains the source code to create the yaml files for the asyncAPI preview.'
+  - 'Getting started: - TUI: it contains a Terminal UI to execute this tool in a more interactive way.'
+  - 'Getting started: So you could decide to run directly the node or to use the terminal UI to obtain your AsyncAPI
+    specification.'
+  - 'Usage: Since Type Hash discovery for services and actions is yet missing in Jazzy, for actions and services
+    the availability of the share folder is required to be able to check the hash. For that, if the action or the
+    service that you want to obtain is from another workspace of from the default ROS 2 installation, you need to
+    specify the path to the share'
+  - 'Usage of the AsyncAPI Documentation: The document could be used as a standard documentation of your ROS 2 topics,
+    but it is also really useful to generate code from the specification. For example, having the definition, you
+    could be able to generate ROS 2 nodes based on a template, low-code tools, etc.'
+  limitations:
+  - 'ROS Compatibility: | ROS Distribution | Support Status | Notes |'
+  - 'ROS Compatibility: |------------------|---------------|-------|'
+  - 'ROS Compatibility: | ROS 2 Jazzy | ✅ Full | Recommended version for new projects |'
+  - 'ROS Compatibility: | ROS 2 Humble | ❌ Not supported | HASH discovery not supported |'
+  - 'ROS Compatibility: | ROS 1 | ❌ Not supported | Out of Scope |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/roxsita/blob/main/README.md
+  path: README.md
+  blob_sha: 2bd20f34fa512d27da0608af724f2fa26d55d1f4
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 7d7343410a33760d1646a9301e1e55d3899d76f7
+  retrieved: true
+- type: manifest
+  path: ros2_introspector/CMakeLists.txt
+  blob_sha: 676ab02bbd30a792a2d090e5709c28a7b67d582b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 269589
+    C++: 82663
+    Python: 58959
+    Dockerfile: 3261
+    CMake: 2300
+- type: Git tree
+  status: captured
+  sha: 766c588a5ae78fc73a97af91945c8d6d895ee0b2
+  truncated: false
+- type: source_file
+  path: ros2_introspector/src/main.cpp
+  blob_sha: e1f4b6ee61741170d41ecf54be90c6c4392d244c
+  retrieved: true
+- type: source_file
+  path: TUI/main.py
+  blob_sha: c50ec59978ccf6687a697ef3c880fecb26901fab
+  retrieved: true
+- type: source_file
+  path: ros2_introspector/src/asyncapi_generator.cpp
+  blob_sha: c1e2b4ee5329929daeae1078adb39839b1b8719c
+  retrieved: true
+- type: source_file
+  path: ros2_introspector/src/introspection_helper.cpp
+  blob_sha: 1f03dea6137bb364909b629c02acda52a2b64c36
+  retrieved: true

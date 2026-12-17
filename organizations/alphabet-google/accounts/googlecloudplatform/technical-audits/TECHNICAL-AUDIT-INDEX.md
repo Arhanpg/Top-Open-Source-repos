@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-17T09:06:18+00:00
+Updated: 2026-12-17T19:37:17+00:00
 
 ## Status counts
 
-- evidence_only: 167
+- evidence_only: 177
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -153,6 +153,16 @@ Updated: 2026-12-17T09:06:18+00:00
 | application-integration-samples-555495978 | evidence_only | [application-integration-samples-555495978.md](application-integration-samples-555495978.md) | [application-integration-samples-555495978.yaml](application-integration-samples-555495978.yaml) |
 | applied-ai-engineering-samples-683039317 | evidence_only | [applied-ai-engineering-samples-683039317.md](applied-ai-engineering-samples-683039317.md) | [applied-ai-engineering-samples-683039317.yaml](applied-ai-engineering-samples-683039317.yaml) |
 | appstart-41371443 | evidence_only | [appstart-41371443.md](appstart-41371443.md) | [appstart-41371443.yaml](appstart-41371443.yaml) |
+| arcgke-832104540 | evidence_only | [arcgke-832104540.md](arcgke-832104540.md) | [arcgke-832104540.yaml](arcgke-832104540.yaml) |
+| architecture-center-samples-920987826 | evidence_only | [architecture-center-samples-920987826.md](architecture-center-samples-920987826.md) | [architecture-center-samples-920987826.yaml](architecture-center-samples-920987826.yaml) |
+| artifact-registry-apt-transport-344195433 | evidence_only | [artifact-registry-apt-transport-344195433.md](artifact-registry-apt-transport-344195433.md) | [artifact-registry-apt-transport-344195433.yaml](artifact-registry-apt-transport-344195433.yaml) |
+| artifact-registry-go-tools-511282558 | evidence_only | [artifact-registry-go-tools-511282558.md](artifact-registry-go-tools-511282558.md) | [artifact-registry-go-tools-511282558.yaml](artifact-registry-go-tools-511282558.yaml) |
+| artifact-registry-maven-tools-197644571 | evidence_only | [artifact-registry-maven-tools-197644571.md](artifact-registry-maven-tools-197644571.md) | [artifact-registry-maven-tools-197644571.yaml](artifact-registry-maven-tools-197644571.yaml) |
+| artifact-registry-npm-tools-200745616 | evidence_only | [artifact-registry-npm-tools-200745616.md](artifact-registry-npm-tools-200745616.md) | [artifact-registry-npm-tools-200745616.yaml](artifact-registry-npm-tools-200745616.yaml) |
+| artifact-registry-python-tools-342066534 | evidence_only | [artifact-registry-python-tools-342066534.md](artifact-registry-python-tools-342066534.md) | [artifact-registry-python-tools-342066534.yaml](artifact-registry-python-tools-342066534.yaml) |
+| artifact-registry-yum-plugin-344195440 | evidence_only | [artifact-registry-yum-plugin-344195440.md](artifact-registry-yum-plugin-344195440.md) | [artifact-registry-yum-plugin-344195440.yaml](artifact-registry-yum-plugin-344195440.yaml) |
+| asl-ml-immersion-271800973 | evidence_only | [asl-ml-immersion-271800973.md](asl-ml-immersion-271800973.md) | [asl-ml-immersion-271800973.yaml](asl-ml-immersion-271800973.yaml) |
+| asm-user-auth-337493518 | evidence_only | [asm-user-auth-337493518.md](asm-user-auth-337493518.md) | [asm-user-auth-337493518.yaml](asm-user-auth-337493518.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |
 | bq-otel-exporter-1438789232 | evidence_only | [bq-otel-exporter-1438789232.md](bq-otel-exporter-1438789232.md) | [bq-otel-exporter-1438789232.yaml](bq-otel-exporter-1438789232.yaml) |

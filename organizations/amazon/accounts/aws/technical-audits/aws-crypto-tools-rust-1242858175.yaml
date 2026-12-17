@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-12T17:07:39+00:00'
-evidence_fingerprint: b0639fc8f5d5d0e96985900d5ebba08e5de7590e2648eebbb85d675fef7ad471
+generated_at: '2026-12-17T19:25:14+00:00'
+evidence_fingerprint: b7309082f98e63a7acf6ba5f8a5686c03f32e318aa60050ba9972deec32cdee4
 repository_metadata:
   company: Amazon
   account: aws
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T08:20:48Z'
+  pushed_at: '2026-12-12T01:23:20Z'
   stars: 0
   readme_url: https://github.com/aws/aws-crypto-tools-rust/blob/main/README.md
   readme_path: README.md
@@ -23,9 +23,9 @@ repository_metadata:
   - esdk/Cargo.toml
   - esdk/Makefile
   - mpl/Cargo.toml
+  - mpl/Makefile
   - prim/Cargo.toml
   - prim/Makefile
-  - xtask/Cargo.toml
   source_files_inspected:
   - esdk/performance-tests/src/main.rs
   - esdk/shims/aws-esdk-cpp/src/lib.rs
@@ -33,7 +33,7 @@ repository_metadata:
   - esdk/shims/aws-esdk-cpp/test-server/src/main.rs
   repository_tree:
     status: captured
-    sha: 603bcbca09014641c53010a9c7f00c412d6a8f06
+    sha: 1f4404033421b51712499cbb2741f5e85c5536d3
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -65,10 +65,8 @@ analysis:
     - lru
     - pem
     - rand
-    - serde
     - time
     - tokio
-    - toml
     - uuid
     - zeroize
     build_and_package_tools:
@@ -108,16 +106,16 @@ evidence_sources:
   blob_sha: 11522a8865dbc76ab25b83c4cebaffe33ff58fec
   retrieved: true
 - type: manifest
+  path: mpl/Makefile
+  blob_sha: 4b888d8084fd3cb8a7775520c29173e316ca551e
+  retrieved: true
+- type: manifest
   path: prim/Cargo.toml
   blob_sha: 53a6390f4670404ce979f6d7e866f07bd3a0806f
   retrieved: true
 - type: manifest
   path: prim/Makefile
   blob_sha: 5ed48c993fd671d5565d4dc75cfed327ab781a0d
-  retrieved: true
-- type: manifest
-  path: xtask/Cargo.toml
-  blob_sha: b1610821a3742b9fdea0076679a1484150bcfc4d
   retrieved: true
 - type: GitHub Languages API
   values:
@@ -129,7 +127,7 @@ evidence_sources:
     CMake: 3403
 - type: Git tree
   status: captured
-  sha: 603bcbca09014641c53010a9c7f00c412d6a8f06
+  sha: 1f4404033421b51712499cbb2741f5e85c5536d3
   truncated: false
 - type: source_file
   path: esdk/performance-tests/src/main.rs
@@ -145,5 +143,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: esdk/shims/aws-esdk-cpp/test-server/src/main.rs
-  blob_sha: 20ec0fc85301a50dda0d186124af948af48f6a77
+  blob_sha: 7bce1815d8d96b25ad73628b155bb73fa55ad134
   retrieved: true

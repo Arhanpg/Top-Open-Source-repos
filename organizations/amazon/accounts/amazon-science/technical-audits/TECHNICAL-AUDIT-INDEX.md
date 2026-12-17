@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-17T09:06:22+00:00
+Updated: 2026-12-17T19:37:18+00:00
 
 ## Status counts
 
-- evidence_only: 237
+- evidence_only: 247
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -139,8 +139,18 @@ Updated: 2026-12-17T09:06:22+00:00
 | cyber-zero-1027905255 | evidence_only | [cyber-zero-1027905255.md](cyber-zero-1027905255.md) | [cyber-zero-1027905255.yaml](cyber-zero-1027905255.yaml) |
 | data-augmentation-for-entity-resolution-476478429 | evidence_only | [data-augmentation-for-entity-resolution-476478429.md](data-augmentation-for-entity-resolution-476478429.md) | [data-augmentation-for-entity-resolution-476478429.yaml](data-augmentation-for-entity-resolution-476478429.yaml) |
 | data-driven-personas-1427176616 | evidence_only | [data-driven-personas-1427176616.md](data-driven-personas-1427176616.md) | [data-driven-personas-1427176616.yaml](data-driven-personas-1427176616.yaml) |
+| data-turnstile-1316428904 | evidence_only | [data-turnstile-1316428904.md](data-turnstile-1316428904.md) | [data-turnstile-1316428904.yaml](data-turnstile-1316428904.yaml) |
+| dataflow-evaluation-toolkit-560260186 | evidence_only | [dataflow-evaluation-toolkit-560260186.md](dataflow-evaluation-toolkit-560260186.md) | [dataflow-evaluation-toolkit-560260186.yaml](dataflow-evaluation-toolkit-560260186.yaml) |
+| datatuner-345994729 | evidence_only | [datatuner-345994729.md](datatuner-345994729.md) | [datatuner-345994729.yaml](datatuner-345994729.yaml) |
 | declarativedatapipeline-1089836996 | evidence_only | [declarativedatapipeline-1089836996.md](declarativedatapipeline-1089836996.md) | [declarativedatapipeline-1089836996.yaml](declarativedatapipeline-1089836996.yaml) |
 | deepmtl2r-954428956 | evidence_only | [deepmtl2r-954428956.md](deepmtl2r-954428956.md) | [deepmtl2r-954428956.yaml](deepmtl2r-954428956.yaml) |
+| dem-distribution-edited-model-935469631 | evidence_only | [dem-distribution-edited-model-935469631.md](dem-distribution-edited-model-935469631.md) | [dem-distribution-edited-model-935469631.yaml](dem-distribution-edited-model-935469631.yaml) |
+| detecting-adversarial-samples-using-sagemaker-452763965 | evidence_only | [detecting-adversarial-samples-using-sagemaker-452763965.md](detecting-adversarial-samples-using-sagemaker-452763965.md) | [detecting-adversarial-samples-using-sagemaker-452763965.yaml](detecting-adversarial-samples-using-sagemaker-452763965.yaml) |
+| dialogue-meaning-representation-488410050 | evidence_only | [dialogue-meaning-representation-488410050.md](dialogue-meaning-representation-488410050.md) | [dialogue-meaning-representation-488410050.yaml](dialogue-meaning-representation-488410050.yaml) |
+| dimension-extraction-dataset-560364358 | evidence_only | [dimension-extraction-dataset-560364358.md](dimension-extraction-dataset-560364358.md) | [dimension-extraction-dataset-560364358.yaml](dimension-extraction-dataset-560364358.yaml) |
+| disc-health-risk-831552337 | evidence_only | [disc-health-risk-831552337.md](disc-health-risk-831552337.md) | [disc-health-risk-831552337.yaml](disc-health-risk-831552337.yaml) |
+| discal-725750118 | evidence_only | [discal-725750118.md](discal-725750118.md) | [discal-725750118.yaml](discal-725750118.yaml) |
+| disrupt-amr-648117788 | evidence_only | [disrupt-amr-648117788.md](disrupt-amr-648117788.md) | [disrupt-amr-648117788.yaml](disrupt-amr-648117788.yaml) |
 | distributed-search-engine-simulator-1159148244 | evidence_only | [distributed-search-engine-simulator-1159148244.md](distributed-search-engine-simulator-1159148244.md) | [distributed-search-engine-simulator-1159148244.yaml](distributed-search-engine-simulator-1159148244.yaml) |
 | diverseagententropy-1051098895 | evidence_only | [diverseagententropy-1051098895.md](diverseagententropy-1051098895.md) | [diverseagententropy-1051098895.yaml](diverseagententropy-1051098895.yaml) |
 | diversityofthoughts-940771195 | evidence_only | [diversityofthoughts-940771195.md](diversityofthoughts-940771195.md) | [diversityofthoughts-940771195.yaml](diversityofthoughts-940771195.yaml) |

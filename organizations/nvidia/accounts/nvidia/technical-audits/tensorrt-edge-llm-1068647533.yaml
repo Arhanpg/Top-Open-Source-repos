@@ -1,0 +1,177 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:32:24+00:00'
+evidence_fingerprint: 71f89a1f4c91430b442294e3a1e4f81cc4de6d84c06b9184e9921f2c7d0c5238
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/TensorRT-Edge-LLM
+  repository_id: 1068647533
+  url: https://github.com/NVIDIA/TensorRT-Edge-LLM
+  description: High-performance, light-weight C++ LLM and VLM Inference Software for Physical AI
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T23:21:28Z'
+  stars: 670
+  readme_url: https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/README.md
+  readme_path: README.md
+  readme_sha: af11f5222bc261d3bc125467764f481a5c28484d
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - cpp/CMakeLists.txt
+  - docs/Makefile
+  - docs/requirements.txt
+  - examples/CMakeLists.txt
+  source_files_inspected:
+  - tensorrt_edgellm/server/__main__.py
+  - tensorrt_edgellm/server/api/app.py
+  - tensorrt_edgellm/server/cli.py
+  - experimental/checkpoint_converters/cli.py
+  repository_tree:
+    status: captured
+    sha: 9780dbdb32768b64004589d99827723a700a026a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**High-Performance Large Language Model Inference Framework for NVIDIA Edge Platforms**'
+  why_used: High-performance, light-weight C++ LLM and VLM Inference Software for Physical AI
+  core_features:
+  - name: TensorRT Edge-LLM Jetson AI Lab tutorial
+    description: TensorRT Edge-LLM Jetson AI Lab tutorial
+    evidence:
+    - README.md#Featured Websites
+  - name: Run AI Models for Edge Application Development with Just a Few Commands
+    description: Run AI Models for Edge Application Development with Just a Few Commands
+    evidence:
+    - README.md#Featured Websites
+  - name: Maximizing Memory Efficiency to Run Bigger Models on NVIDIA Jetson
+    description: Maximizing Memory Efficiency to Run Bigger Models on NVIDIA Jetson
+    evidence:
+    - README.md#Featured Websites
+  - name: Build Next-Gen Physical AI with Edge-First LLMs for Autonomous Vehicles and Robotics
+    description: Build Next-Gen Physical AI with Edge-First LLMs for Autonomous Vehicles and Robotics
+    evidence:
+    - README.md#Featured Websites
+  - name: Accelerate AI Inference for Edge and Robotics with NVIDIA Jetson T4000 and NVIDIA JetPack 7.1
+    description: Accelerate AI Inference for Edge and Robotics with NVIDIA Jetson T4000 and NVIDIA JetPack 7.1
+    evidence:
+    - README.md#Featured Websites
+  - name: Accelerating LLM and VLM Inference for Automotive and Robotics with NVIDIA TensorRT Edge-LLM
+    description: Accelerating LLM and VLM Inference for Automotive and Robotics with NVIDIA TensorRT Edge-LLM
+    evidence:
+    - README.md#Featured Websites
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Cuda
+    - CMake
+    - Shell
+    - Standard ML
+    - C
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - autodoc_pydantic
+    - breathe
+    - cuda-python
+    - myst_parser
+    - nanobind-backend
+    - numpy
+    - nvidia-sphinx-theme
+    - prompt-toolkit
+    - pygit2
+    - sphinx
+    - sphinx-argparse
+    - sphinx-click
+    - sphinx-copybutton
+    - sphinx-togglebutton
+    - sphinxcontrib_mermaid
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tensorrt_edgellm/server/__main__.py,
+    tensorrt_edgellm/server/api/app.py, tensorrt_edgellm/server/cli.py, experimental/checkpoint_converters/cli.py'
+  setup_and_usage:
+  - 'Getting Started: For a supported target, install a published Python wheel'
+  - 'Getting Started: without compiling Edge-LLM. Use tensorrt-edgellm[runtime] for the high-level'
+  - 'Getting Started: Python API and HTTP serving. See Optional Python dependencies'
+  - 'Getting Started: for additional tools, or Install without optional dependencies'
+  - 'Getting Started: for the base installation.'
+  - 'Getting Started: Follow the Quick Start Guide'
+  - 'Getting Started: to start a chat or send an inference request. Checkpoint IDs are listed in'
+  - 'Getting Started: For C++ source builds on Windows, follow the'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/README.md
+  path: README.md
+  blob_sha: af11f5222bc261d3bc125467764f481a5c28484d
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: bb4536318c28c2498f4a23ac5237b7f06046cb26
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 186ff248d2fd397d64d255725c318baad5b611bb
+  retrieved: true
+- type: manifest
+  path: cpp/CMakeLists.txt
+  blob_sha: 483762ede351261ff8d1919ab5c78917b97f40c1
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d0c3cbf1020d5c292abdedf27627c6abe25e2293
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: cddd721c5a6b4347baa85e118ca2acbe4d0314ad
+  retrieved: true
+- type: manifest
+  path: examples/CMakeLists.txt
+  blob_sha: 58863b02b14367f173d93376cc668ef947adb033
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 16834420
+    C++: 15512540
+    Cuda: 4059403
+    CMake: 239842
+    Shell: 74468
+    Standard ML: 44521
+    C: 11047
+    Dockerfile: 3506
+- type: Git tree
+  status: captured
+  sha: 9780dbdb32768b64004589d99827723a700a026a
+  truncated: false
+- type: source_file
+  path: tensorrt_edgellm/server/__main__.py
+  blob_sha: 96122a1e39bb431361acdd08907ae093f67ea509
+  retrieved: true
+- type: source_file
+  path: tensorrt_edgellm/server/api/app.py
+  blob_sha: 50debcd0666a69bfece4f4b486fb01d8d5e7ef23
+  retrieved: true
+- type: source_file
+  path: tensorrt_edgellm/server/cli.py
+  blob_sha: 455f98aa54f8fbc7b8fc3c2c24c3d2e62f6dfbbe
+  retrieved: true
+- type: source_file
+  path: experimental/checkpoint_converters/cli.py
+  blob_sha: 22f466fa09e114586b5938b24527b575c7b6b875
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-17T09:06:18+00:00
+Updated: 2026-12-17T19:37:20+00:00
 
 ## Status counts
 
-- evidence_only: 159
+- evidence_only: 168
 - insufficient_evidence: 2
 - manual_reviewed: 2
 
@@ -171,7 +171,16 @@ Updated: 2026-12-17T09:06:18+00:00
 | python-gitlab-130031743 | evidence_only | [python-gitlab-130031743.md](python-gitlab-130031743.md) | [python-gitlab-130031743.yaml](python-gitlab-130031743.yaml) |
 | python-simatic-s7-webserver-api-865442921 | evidence_only | [python-simatic-s7-webserver-api-865442921.md](python-simatic-s7-webserver-api-865442921.md) | [python-simatic-s7-webserver-api-865442921.yaml](python-simatic-s7-webserver-api-865442921.yaml) |
 | python-smime-email-867639711 | evidence_only | [python-smime-email-867639711.md](python-smime-email-867639711.md) | [python-smime-email-867639711.yaml](python-smime-email-867639711.yaml) |
+| python-stix-16507283 | evidence_only | [python-stix-16507283.md](python-stix-16507283.md) | [python-stix-16507283.yaml](python-stix-16507283.yaml) |
+| qcsv-51444513 | evidence_only | [qcsv-51444513.md](qcsv-51444513.md) | [qcsv-51444513.yaml](qcsv-51444513.yaml) |
+| qemu-9907802 | evidence_only | [qemu-9907802.md](qemu-9907802.md) | [qemu-9907802.yaml](qemu-9907802.yaml) |
+| renovate-226374142 | evidence_only | [renovate-226374142.md](renovate-226374142.md) | [renovate-226374142.yaml](renovate-226374142.yaml) |
+| restapidoc-17905265 | evidence_only | [restapidoc-17905265.md](restapidoc-17905265.md) | [restapidoc-17905265.yaml](restapidoc-17905265.yaml) |
 | rhel9-cis-707639805 | evidence_only | [rhel9-cis-707639805.md](rhel9-cis-707639805.md) | [rhel9-cis-707639805.yaml](rhel9-cis-707639805.yaml) |
+| ros-sharp-103774682 | evidence_only | [ros-sharp-103774682.md](ros-sharp-103774682.md) | [ros-sharp-103774682.yaml](ros-sharp-103774682.yaml) |
+| roxsita-1042524920 | evidence_only | [roxsita-1042524920.md](roxsita-1042524920.md) | [roxsita-1042524920.yaml](roxsita-1042524920.yaml) |
+| runmacosinvirtualbox-155179091 | evidence_only | [runmacosinvirtualbox-155179091.md](runmacosinvirtualbox-155179091.md) | [runmacosinvirtualbox-155179091.yaml](runmacosinvirtualbox-155179091.yaml) |
+| sentry-199066114 | evidence_only | [sentry-199066114.md](sentry-199066114.md) | [sentry-199066114.yaml](sentry-199066114.yaml) |
 | ubuntu22-cis-656668399 | evidence_only | [ubuntu22-cis-656668399.md](ubuntu22-cis-656668399.md) | [ubuntu22-cis-656668399.yaml](ubuntu22-cis-656668399.yaml) |
 | ubuntu24-cis-1113118825 | evidence_only | [ubuntu24-cis-1113118825.md](ubuntu24-cis-1113118825.md) | [ubuntu24-cis-1113118825.yaml](ubuntu24-cis-1113118825.yaml) |
 | zapsmtp-360866919 | evidence_only | [zapsmtp-360866919.md](zapsmtp-360866919.md) | [zapsmtp-360866919.yaml](zapsmtp-360866919.yaml) |

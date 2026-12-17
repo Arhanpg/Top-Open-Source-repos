@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:33:17+00:00'
+evidence_fingerprint: d1005644e2216deac06a520b19af430ad2f21ec1bb64d0b323995822aeade19a
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/discal
+  repository_id: 725750118
+  url: https://github.com/amazon-science/discal
+  description: Code for the EMNLP 2023 Findings paper "Enhancing Abstractiveness of Summarization Models through
+    Calibrated Distillation" by Hwanjun Song, Igor Shalyminov, Hang Su, Siffi Singh, Kaisheng Yao, Saab Mansour
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-30T20:35:01Z'
+  stars: 6
+  readme_url: https://github.com/amazon-science/discal/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c6ae2716d106ff0b9f042e3f8db78352571b0585
+  manifest_paths: []
+  source_files_inspected:
+  - Bart.py
+  - calibration_utils.py
+  - distillation_utils.py
+  - eval_util.py
+  repository_tree:
+    status: captured
+    sha: 27cfedc803240a28c825f532aa32cb6d4417fba3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: by Hwanjun Song, Igor Shalyminov, Hang Su, Siffi Singh, Kaisheng Yao, Saab Mansour
+  why_used: Code for the EMNLP 2023 Findings paper "Enhancing Abstractiveness of Summarization Models through Calibrated
+    Distillation" by Hwanjun Song, Igor Shalyminov, Hang Su, Siffi Singh, Kaisheng Yao, Saab Mansour
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Bart.py, calibration_utils.py,
+    distillation_utils.py, eval_util.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/discal/blob/main/README.md
+  path: README.md
+  blob_sha: c6ae2716d106ff0b9f042e3f8db78352571b0585
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 182523
+    Shell: 11433
+- type: Git tree
+  status: captured
+  sha: 27cfedc803240a28c825f532aa32cb6d4417fba3
+  truncated: false
+- type: source_file
+  path: Bart.py
+  blob_sha: 6cff7a2db1ba24984e72f4c6fd0634d42b9f20db
+  retrieved: true
+- type: source_file
+  path: calibration_utils.py
+  blob_sha: 929f97ec93c5797a80065d5a68b799ce9a05962c
+  retrieved: true
+- type: source_file
+  path: distillation_utils.py
+  blob_sha: d2e8b6e17ee17500b7d4d8e54198fc0192e334dd
+  retrieved: true
+- type: source_file
+  path: eval_util.py
+  blob_sha: 28f7f3f5d1518adb1159d84ab8d7ca86dcb8d010
+  retrieved: true

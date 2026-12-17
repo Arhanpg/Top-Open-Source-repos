@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-17T09:06:19+00:00
+Updated: 2026-12-17T19:37:24+00:00
 
 ## Status counts
 
-- evidence_only: 194
+- evidence_only: 203
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -85,8 +85,17 @@ Updated: 2026-12-17T09:06:19+00:00
 | csidev-public-ppe-158671211 | evidence_only | [csidev-public-ppe-158671211.md](csidev-public-ppe-158671211.md) | [csidev-public-ppe-158671211.yaml](csidev-public-ppe-158671211.yaml) |
 | csidev-public-prod-159756056 | evidence_only | [csidev-public-prod-159756056.md](csidev-public-prod-159756056.md) | [csidev-public-prod-159756056.yaml](csidev-public-prod-159756056.yaml) |
 | customer-insights-353440146 | evidence_only | [customer-insights-353440146.md](customer-insights-353440146.md) | [customer-insights-353440146.yaml](customer-insights-353440146.yaml) |
+| customer-insights-pr-kk-kz-309638738 | evidence_only | [customer-insights-pr-kk-kz-309638738.md](customer-insights-pr-kk-kz-309638738.md) | [customer-insights-pr-kk-kz-309638738.yaml](customer-insights-pr-kk-kz-309638738.yaml) |
+| customer-voice-199816099 | evidence_only | [customer-voice-199816099.md](customer-voice-199816099.md) | [customer-voice-199816099.yaml](customer-voice-199816099.yaml) |
 | d365fnoarchivewithdataverselongtermretention-757764315 | evidence_only | [d365fnoarchivewithdataverselongtermretention-757764315.md](d365fnoarchivewithdataverselongtermretention-757764315.md) | [d365fnoarchivewithdataverselongtermretention-757764315.yaml](d365fnoarchivewithdataverselongtermretention-757764315.yaml) |
+| d365ops-financials-93795340 | evidence_only | [d365ops-financials-93795340.md](d365ops-financials-93795340.md) | [d365ops-financials-93795340.yaml](d365ops-financials-93795340.yaml) |
+| data-api-builder-docs-636107594 | evidence_only | [data-api-builder-docs-636107594.md](data-api-builder-docs-636107594.md) | [data-api-builder-docs-636107594.yaml](data-api-builder-docs-636107594.yaml) |
+| data-tools-703334050 | evidence_only | [data-tools-703334050.md](data-tools-703334050.md) | [data-tools-703334050.yaml](data-tools-703334050.yaml) |
+| dataexplorer-docs-255665167 | evidence_only | [dataexplorer-docs-255665167.md](dataexplorer-docs-255665167.md) | [dataexplorer-docs-255665167.yaml](dataexplorer-docs-255665167.yaml) |
+| dataexplorer-docs-samples-631957336 | evidence_only | [dataexplorer-docs-samples-631957336.md](dataexplorer-docs-samples-631957336.md) | [dataexplorer-docs-samples-631957336.yaml](dataexplorer-docs-samples-631957336.yaml) |
+| devops-resource-center-232867814 | evidence_only | [devops-resource-center-232867814.md](devops-resource-center-232867814.md) | [devops-resource-center-232867814.yaml](devops-resource-center-232867814.yaml) |
 | devopslearn-222500933 | evidence_only | [devopslearn-222500933.md](devopslearn-222500933.md) | [devopslearn-222500933.yaml](devopslearn-222500933.yaml) |
+| devrampup-494464413 | evidence_only | [devrampup-494464413.md](devrampup-494464413.md) | [devrampup-494464413.yaml](devrampup-494464413.yaml) |
 | devrelaxevalidationsppev3-269164821 | evidence_only | [devrelaxevalidationsppev3-269164821.md](devrelaxevalidationsppev3-269164821.md) | [devrelaxevalidationsppev3-269164821.yaml](devrelaxevalidationsppev3-269164821.yaml) |
 | docscontentnav-241456640 | evidence_only | [docscontentnav-241456640.md](docscontentnav-241456640.md) | [docscontentnav-241456640.yaml](docscontentnav-241456640.yaml) |
 | docyamlauthoringdemo-198337831 | evidence_only | [docyamlauthoringdemo-198337831.md](docyamlauthoringdemo-198337831.md) | [docyamlauthoringdemo-198337831.yaml](docyamlauthoringdemo-198337831.yaml) |

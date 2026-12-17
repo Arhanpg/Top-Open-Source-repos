@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:18:42+00:00
+- Generated: 2026-12-17T19:30:46+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No setup information established.
 - Manifests: Makefile, DynamoDbEncryption/Makefile, Examples/Makefile, TestVectors/Makefile, test-server/java-v3-server/build.gradle.kts, test-server/rust-v1-server/Cargo.toml
 - Sampled source files: db-esdk-performance-testing/benchmarks/rust/src/main.rs, DynamoDbEncryption/runtimes/rust/src/lib.rs, releases/rust/db_esdk/src/lib.rs, test-server/rust-v1-server/src/main.rs
 - Git tree state: captured
-- Evidence fingerprint: 6d5fc97fb33f1a87c45a13ac789f6de8c7c88d5f718fe4cba3a85428c9763e7f
+- Evidence fingerprint: bcd0a0e027e7a02c5d4aa0572bdb31e09d6ed8966bc902d809f6b956ba2a424c
 
 ## Unverified / unknown
 

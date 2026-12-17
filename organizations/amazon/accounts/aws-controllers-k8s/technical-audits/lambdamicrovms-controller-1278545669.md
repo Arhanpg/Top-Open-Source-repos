@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:34:48+00:00
+- Generated: 2026-12-17T19:33:34+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, test/e2e/requirements.txt
 - Sampled source files: cmd/controller/main.go, pkg/resource/microvm/delta.go, pkg/resource/microvm/descriptor.go, pkg/resource/microvm/hooks.go
 - Git tree state: captured
-- Evidence fingerprint: 8682c353e5a41b03121ae7f35e52dd887d061c9737756b5ca2e4ef98c2e3e087
+- Evidence fingerprint: 70f55f1cf86808fd3c58693e2b4bb148459913995f478d45855b9c13f4483661
 
 ## Unverified / unknown
 

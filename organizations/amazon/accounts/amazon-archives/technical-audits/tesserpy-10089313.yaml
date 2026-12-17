@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:16:34+00:00'
+evidence_fingerprint: d37a4f99727ca3f07087235b11b7eedbd2bcd97c0fae4bb2912abd42c2f4c66e
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/tesserpy
+  repository_id: 10089313
+  url: https://github.com/amazon-archives/tesserpy
+  description: 'ARCHIVED: A Python API for Tesseract'
+  default_branch: master
+  license_spdx: LGPL-2.1
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-07-25T22:58:46Z'
+  stars: 20
+  readme_url: https://github.com/amazon-archives/tesserpy/blob/master/README.md
+  readme_path: README.md
+  readme_sha: cc24d2e6c4e188a2908c0428e42e41e0a410bf1e
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - compat.hpp
+  - setup.py
+  - tesserpy.cpp
+  repository_tree:
+    status: captured
+    sha: d1cdbf8af971e1fe5ce16f3b4b846b4d039b7cf7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Archived** ============'
+  why_used: 'ARCHIVED: A Python API for Tesseract'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: compat.hpp, setup.py,
+    tesserpy.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/tesserpy/blob/master/README.md
+  path: README.md
+  blob_sha: cc24d2e6c4e188a2908c0428e42e41e0a410bf1e
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: df9a299c8813b95dd5fc45e88ed261caefa32a54
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 237861
+    C++: 32631
+- type: Git tree
+  status: captured
+  sha: d1cdbf8af971e1fe5ce16f3b4b846b4d039b7cf7
+  truncated: false
+- type: source_file
+  path: compat.hpp
+  blob_sha: c4b838ad3e735a02982c89132020132b78eb554e
+  retrieved: true
+- type: source_file
+  path: setup.py
+  blob_sha: df9a299c8813b95dd5fc45e88ed261caefa32a54
+  retrieved: true
+- type: source_file
+  path: tesserpy.cpp
+  blob_sha: 1022df769809039a5fbcebd8a9bf6152dd73d7f0
+  retrieved: true

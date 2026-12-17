@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:06:34+00:00
+- Generated: 2026-12-17T19:26:54+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt, setup.py, docs/Makefile, docs/requirements.txt
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 494360a351cf75f8cdf8750144c77de94dc9474caa29dc61d9cf4ea1e48f0178
+- Evidence fingerprint: 8b6ec0aa309c1abd98946298cc5cdd3f5b3891b0660381171af924293e8b7747
 
 ## Unverified / unknown
 

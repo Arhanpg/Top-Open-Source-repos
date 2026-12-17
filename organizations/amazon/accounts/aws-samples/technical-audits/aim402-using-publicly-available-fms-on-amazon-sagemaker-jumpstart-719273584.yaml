@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:33:42+00:00'
+evidence_fingerprint: f66cac241001ffb65fe56f91beff25cb9f1817d8858c8950202d829340a8ca41
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/aim402-using-publicly-available-fms-on-amazon-sagemaker-jumpstart
+  repository_id: 719273584
+  url: https://github.com/aws-samples/aim402-using-publicly-available-fms-on-amazon-sagemaker-jumpstart
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-20T21:04:08Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/aim402-using-publicly-available-fms-on-amazon-sagemaker-jumpstart/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9f62445c9bd895a7f629d675c29f5f520e6a997d
+  manifest_paths:
+  - lab3/rag_including_chatbot/requirements.txt
+  source_files_inspected:
+  - lab2/studio-playground-ui/main.py
+  - lab2/studio-playground-ui/dict.py
+  - lab2/studio-playground-ui/invoke_endpoint.py
+  repository_tree:
+    status: captured
+    sha: 20d9f4a1b77ad99c5cd12c3fc6a02a543745b61c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Repository for training and deploying Generative AI models, including text-text, text-to-image generation,
+    prompt engineering playground and chain of thought examples using SageMaker Studio.
+  why_used: Repository for training and deploying Generative AI models, including text-text, text-to-image generation,
+    prompt engineering playground and chain of thought examples using SageMaker Studio.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - anthropic
+    - boto3
+    - botocore
+    - chromadb
+    - faiss-cpu
+    - html2text
+    - jinja2
+    - langchain
+    - pypdf
+    - sentence_transformers
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lab2/studio-playground-ui/main.py,
+    lab2/studio-playground-ui/dict.py, lab2/studio-playground-ui/invoke_endpoint.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/aim402-using-publicly-available-fms-on-amazon-sagemaker-jumpstart/blob/main/README.md
+  path: README.md
+  blob_sha: 9f62445c9bd895a7f629d675c29f5f520e6a997d
+  retrieved: true
+- type: manifest
+  path: lab3/rag_including_chatbot/requirements.txt
+  blob_sha: ad294d76f38be7f1994427fe71b155168899295b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 246440
+    Python: 24416
+- type: Git tree
+  status: captured
+  sha: 20d9f4a1b77ad99c5cd12c3fc6a02a543745b61c
+  truncated: false
+- type: source_file
+  path: lab2/studio-playground-ui/main.py
+  blob_sha: f71882601fa09e6f7f3ef2d4f8dd0520d3a353cb
+  retrieved: true
+- type: source_file
+  path: lab2/studio-playground-ui/dict.py
+  blob_sha: 37009a0e92573e47ba600fe8d5b751f5de461050
+  retrieved: true
+- type: source_file
+  path: lab2/studio-playground-ui/invoke_endpoint.py
+  blob_sha: 8d18732b32a714f736d00201898ad668e2a4b691
+  retrieved: true

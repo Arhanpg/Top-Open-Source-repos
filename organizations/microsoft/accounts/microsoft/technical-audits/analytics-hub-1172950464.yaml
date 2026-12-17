@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:26:34+00:00'
+evidence_fingerprint: 133e0dded95bd62683a617156d585825d89860c9191e9a0db96ba122aac5d397
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Analytics-Hub
+  repository_id: 1172950464
+  url: https://github.com/microsoft/Analytics-Hub
+  description: A central hub for analytics resources, linking to repositories, guides, and templates leveraging
+    MAC, Purview, and Viva Insights.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T14:26:02Z'
+  stars: 43
+  readme_url: https://github.com/microsoft/Analytics-Hub/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2877473b09dffaf6ca45da1240e5097311c5106a
+  manifest_paths:
+  - tools/video-analytics/package.json
+  source_files_inspected:
+  - build_copilot_corpus.py
+  - scripts/add_subscribe_button.js
+  - scripts/build_report_metrics.js
+  - scripts/build_report_ranking.py
+  repository_tree:
+    status: captured
+    sha: 1ebb741abc45210ca06da4887fb518944e3b0de4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: All reports and guides can be found on the Analytics Hub.
+  why_used: A central hub for analytics resources, linking to repositories, guides, and templates leveraging MAC,
+    Purview, and Viva Insights.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - HTML
+    - PLpgSQL
+    frameworks_and_libraries: []
+    dependencies:
+    - wrangler
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build_copilot_corpus.py,
+    scripts/add_subscribe_button.js, scripts/build_report_metrics.js, scripts/build_report_ranking.py'
+  setup_and_usage:
+  - '⚡ Super Usage Adoption: [](https://analysis.insights.cloud.microsoft/)'
+  - '⚡ Super Usage Adoption: [](https://github.com/microsoft/DecodingSuperUsage)'
+  - '⚡ Super Usage Adoption: [](https://github.com/microsoft/DecodingSuperUsage/archive/refs/heads/main.zip)'
+  - '⚡ Super Usage Adoption: **Who are your Copilot super users, and how do you make more of them?**'
+  - '⚡ Super Usage Adoption: This template uses Viva Insights organizational data to understand the path from first-time
+    Copilot user to power user: what they use Copilot for, how quickly habits form, which teams are furthest along,
+    and where to focus enablement efforts.'
+  - '⚡ Super Usage Adoption: - **Super usage profile:** What does super usage look like at your org? Which Copilot
+    surfaces are driving the deepest engagement?'
+  - '⚡ Super Usage Adoption: - **The journey:** What did super users do differently in the early days? How fast
+    are you producing them?'
+  - '⚡ Super Usage Adoption: - **Work patterns:** What behavioral signals are associated with super users? Any early
+    signs of productivity shifts?'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Analytics-Hub/blob/main/README.md
+  path: README.md
+  blob_sha: 2877473b09dffaf6ca45da1240e5097311c5106a
+  retrieved: true
+- type: manifest
+  path: tools/video-analytics/package.json
+  blob_sha: 4268ee789331efb3a9ba62a93f2625971de100ca
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 348583
+    Python: 89245
+    HTML: 14314
+    PLpgSQL: 9133
+- type: Git tree
+  status: captured
+  sha: 1ebb741abc45210ca06da4887fb518944e3b0de4
+  truncated: false
+- type: source_file
+  path: build_copilot_corpus.py
+  blob_sha: bf10f580c27719bf84854fc4ae421cdf5b5e3069
+  retrieved: true
+- type: source_file
+  path: scripts/add_subscribe_button.js
+  blob_sha: 2f9ee9f3a56c5b64a08a9facbf43341429ef016b
+  retrieved: true
+- type: source_file
+  path: scripts/build_report_metrics.js
+  blob_sha: ad3813e47b37f6f2dd5e01e45e08b468271827b1
+  retrieved: true
+- type: source_file
+  path: scripts/build_report_ranking.py
+  blob_sha: fc9fefd2d4e5ad77427163cdd5882d24be3aee0d
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-17T17:21:23.779Z
+Updated: 2026-12-17T19:37:26+00:00
 
 ## Status counts
 
-- evidence_only: 180
+- evidence_only: 189
 - manual_reviewed: 7
 
 ## Repository dossiers
@@ -198,3 +198,12 @@ Updated: 2026-12-17T17:21:23.779Z
 | vulngym-1224330181 | evidence_only | [vulngym-1224330181.md](vulngym-1224330181.md) | [vulngym-1224330181.yaml](vulngym-1224330181.yaml) |
 | wechat-tfcc-372318163 | evidence_only | [wechat-tfcc-372318163.md](wechat-tfcc-372318163.md) | [wechat-tfcc-372318163.yaml](wechat-tfcc-372318163.yaml) |
 | wechatreading-1243208700 | evidence_only | [wechatreading-1243208700.md](wechatreading-1243208700.md) | [wechatreading-1243208700.yaml](wechatreading-1243208700.yaml) |
+| wecomponents-221605167 | evidence_only | [wecomponents-221605167.md](wecomponents-221605167.md) | [wecomponents-221605167.yaml](wecomponents-221605167.yaml) |
+| wedemo-75931822 | evidence_only | [wedemo-75931822.md](wedemo-75931822.md) | [wedemo-75931822.yaml](wedemo-75931822.yaml) |
+| wedlm-1122211060 | evidence_only | [wedlm-1122211060.md](wedlm-1122211060.md) | [wedlm-1122211060.yaml](wedlm-1122211060.yaml) |
+| weknora-1024118326 | evidence_only | [weknora-1024118326.md](weknora-1024118326.md) | [weknora-1024118326.yaml](weknora-1024118326.yaml) |
+| wemm-ecom-1462519757 | evidence_only | [wemm-ecom-1462519757.md](wemm-ecom-1462519757.md) | [wemm-ecom-1462519757.yaml](wemm-ecom-1462519757.yaml) |
+| wemm-embedding-1345606017 | evidence_only | [wemm-embedding-1345606017.md](wemm-embedding-1345606017.md) | [wemm-embedding-1345606017.yaml](wemm-embedding-1345606017.yaml) |
+| wemm-video-1460818178 | evidence_only | [wemm-video-1460818178.md](wemm-video-1460818178.md) | [wemm-video-1460818178.yaml](wemm-video-1460818178.yaml) |
+| wepocketmodel-1459950897 | evidence_only | [wepocketmodel-1459950897.md](wepocketmodel-1459950897.md) | [wepocketmodel-1459950897.yaml](wepocketmodel-1459950897.yaml) |
+| wesmartflow-1239638109 | evidence_only | [wesmartflow-1239638109.md](wesmartflow-1239638109.md) | [wesmartflow-1239638109.yaml](wesmartflow-1239638109.yaml) |

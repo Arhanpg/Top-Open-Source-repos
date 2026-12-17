@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:36:38+00:00'
+evidence_fingerprint: f5a0da255496d88d869839353f5dfe5ea3af77e46cc8d782455a68a03d7abed8
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-timestream-odbc-driver
+  repository_id: 659808007
+  url: https://github.com/awslabs/amazon-timestream-odbc-driver
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-02T19:16:02Z'
+  stars: 6
+  readme_url: https://github.com/awslabs/amazon-timestream-odbc-driver/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c8f502dd3c3738a0c119508ac0e3e882af27c1d0
+  manifest_paths:
+  - performance/CMakeLists.txt
+  - src/CMakeLists.txt
+  - performance/PerformanceHelper/CMakeLists.txt
+  - performance/PTODBCExecution/CMakeLists.txt
+  - performance/PTODBCResults/CMakeLists.txt
+  - src/odbc/CMakeLists.txt
+  source_files_inspected:
+  - src/odbc/include/ignite/common/include/common/big_integer.h
+  - src/odbc/include/ignite/common/include/common/bits.h
+  - src/odbc/include/ignite/common/include/common/concurrent.h
+  - src/odbc/include/ignite/common/include/common/decimal.h
+  repository_tree:
+    status: captured
+    sha: 72b7be6ee57b507de433eaa5b7592f23a8bd1396
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The ODBC driver for the Amazon Timestream serverless time series database provides an SQL-relational
+    interface for developers and BI tool users.
+  why_used: The ODBC driver for the Amazon Timestream serverless time series database provides an SQL-relational
+    interface for developers and BI tool users.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Power Query
+    - CMake
+    - PowerShell
+    - Shell
+    - Batchfile
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/odbc/include/ignite/common/include/common/big_integer.h,
+    src/odbc/include/ignite/common/include/common/bits.h, src/odbc/include/ignite/common/include/common/concurrent.h,
+    src/odbc/include/ignite/common/include/common/decimal.h'
+  setup_and_usage:
+  - 'Setup and Usage: To setup and use the Timestream ODBC driver, follow these directions.'
+  - 'Setup and Usage: See Azure Active Directory set-up guide for setting up Azure AD account and connecting to
+    Timestream. See Okta set-up guide for setting up Okta account and connecting to Timestream.'
+  - 'Setup and Usage: See PowerBI oveview for using PowerBI with Timestream ODBC driver and connector.'
+  - 'Setup and Usage: See performance testing setup for setting up and running performance tests.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  - 'Known Issues: 1. Timestream does not support fully qualified table names. Timestream ODBC driver reports databases
+    as catalogs instead of schemas by default, as a result, tools like Tableau may not work as expected. For example,
+    Tableau does not include database name in the auto-generated queries to fetch data if databases are reported
+    as catalogs. Users are rec'
+  - 'Known Issues: 2. The Timestream ODBC driver is a unicode driver and will convert non-ANSI characters from data
+    sources to ANSI; the environment variable ANSI_STRING_ONLY can be set to TRUE to indicate a data source only
+    uses ANSI characters and skip conversion. For details, see unicode-support.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-timestream-odbc-driver/blob/main/README.md
+  path: README.md
+  blob_sha: c8f502dd3c3738a0c119508ac0e3e882af27c1d0
+  retrieved: true
+- type: manifest
+  path: performance/CMakeLists.txt
+  blob_sha: 6f4d0b269c46cd4c67d83758085a529e339b6aca
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: 8d8a97e44dbf94238740d9ce45dcecf74b11ab6e
+  retrieved: true
+- type: manifest
+  path: performance/PerformanceHelper/CMakeLists.txt
+  blob_sha: 64425d6a27a5499b702cdb65e7f28f64c426bb04
+  retrieved: true
+- type: manifest
+  path: performance/PTODBCExecution/CMakeLists.txt
+  blob_sha: 0921d36ea6c6b604d76a0b24610e1e58fcc1daae
+  retrieved: true
+- type: manifest
+  path: performance/PTODBCResults/CMakeLists.txt
+  blob_sha: ed1dd39d42927c8462ddc83cbc9a147714f1e595
+  retrieved: true
+- type: manifest
+  path: src/odbc/CMakeLists.txt
+  blob_sha: 8603d51623f0dd5a422457d3b011694e35be9226
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1986761
+    Power Query: 89708
+    CMake: 88488
+    PowerShell: 26607
+    Shell: 23451
+    Batchfile: 5155
+    C: 2231
+- type: Git tree
+  status: captured
+  sha: 72b7be6ee57b507de433eaa5b7592f23a8bd1396
+  truncated: false
+- type: source_file
+  path: src/odbc/include/ignite/common/include/common/big_integer.h
+  blob_sha: 5317403fff6058ac526f256c348d364aa1acf111
+  retrieved: true
+- type: source_file
+  path: src/odbc/include/ignite/common/include/common/bits.h
+  blob_sha: 938eef72401b0dbf2cc3d6c7490cc2223f45cf19
+  retrieved: true
+- type: source_file
+  path: src/odbc/include/ignite/common/include/common/concurrent.h
+  blob_sha: be87ffd953614841ae56c0dc85d405743dda8d49
+  retrieved: true
+- type: source_file
+  path: src/odbc/include/ignite/common/include/common/decimal.h
+  blob_sha: 95f63f0b6fcdf7bd6ef3b88c1d44f164ee3d153b
+  retrieved: true

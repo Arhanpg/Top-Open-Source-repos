@@ -1,0 +1,255 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:21:38+00:00'
+evidence_fingerprint: 430ebc61f5d4a98c98d64bd2f49d3b55b648ab0f0cd48a2f3748162681505826
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/renovate
+  repository_id: 226374142
+  url: https://github.com/siemens/renovate
+  description: Universal dependency update tool that fits into your workflows.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2022-02-15T09:14:25Z'
+  stars: 0
+  readme_url: https://github.com/siemens/renovate/blob/master/readme.md
+  readme_path: readme.md
+  readme_sha: 329f703ddc0af326b31d8649d4f1019936e5677f
+  manifest_paths:
+  - package.json
+  - .devcontainer/Dockerfile
+  - test/e2e/package.json
+  - lib/datasource/maven/__fixtures__/pom.xml
+  - lib/manager/pip_setup/__fixtures__/setup.py
+  - lib/manager/regex/__fixtures__/Dockerfile
+  source_files_inspected:
+  - lib/config/index.ts
+  - lib/config/migrations/index.ts
+  - lib/config/options/index.ts
+  - lib/config/presets/azure/index.ts
+  repository_tree:
+    status: captured
+    sha: 13c1242a515f5740da27a4d89f7695dd1a46fc29
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Automated dependency updates. Multi-platform and multi-language.
+  why_used: Universal dependency update tool that fits into your workflows.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - Go
+    - Clojure
+    - Swift
+    - JavaScript
+    - HCL
+    - Ruby
+    - Dockerfile
+    - Starlark
+    - Python
+    - Scala
+    - Shell
+    - Roff
+    - Elixir
+    - CoffeeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@aws-sdk/client-ec2'
+    - '@aws-sdk/client-ecr'
+    - '@aws-sdk/client-s3'
+    - '@breejs/later'
+    - '@cheap-glitch/mi-cron'
+    - '@iarna/toml'
+    - '@jest/globals'
+    - '@jest/reporters'
+    - '@jest/test-result'
+    - '@ls-lint/ls-lint'
+    - '@renovate/eslint-plugin'
+    - '@renovatebot/pep440'
+    - '@renovatebot/ruby-semver'
+    - '@semantic-release/exec'
+    - '@sindresorhus/is'
+    - '@types/auth-header'
+    - '@types/bunyan'
+    - '@types/cacache'
+    - '@types/callsite'
+    - '@types/changelog-filename-regex'
+    - '@types/clean-git-ref'
+    - '@types/conventional-commits-detector'
+    - '@types/eslint'
+    - '@types/fs-extra'
+    - '@types/git-url-parse'
+    - '@types/github-url-from-git'
+    - '@types/global-agent'
+    - '@types/ini'
+    - '@types/jest'
+    - '@types/js-yaml'
+    - '@types/json-dup-key-validator'
+    - '@types/linkify-markdown'
+    - '@types/luxon'
+    - '@types/markdown-it'
+    - '@types/markdown-table'
+    - '@types/marshal'
+    - '@types/moo'
+    - '@types/nock'
+    - '@types/node'
+    - '@types/parse-link-header'
+    - '@types/registry-auth-token'
+    - '@types/semver'
+    - '@types/semver-stable'
+    - '@types/semver-utils'
+    - '@types/shelljs'
+    - '@types/traverse'
+    - '@types/url-join'
+    - '@types/xmldoc'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@yarnpkg/core'
+    - '@yarnpkg/parsers'
+    - auth-header
+    - aws-sdk-client-mock
+    - azure-devops-node-api
+    - bunyan
+    - cacache
+    - callsite
+    - chalk
+    - changelog-filename-regex
+    - clean-git-ref
+    - commander
+    - conventional-changelog-conventionalcommits
+    - conventional-commits-detector
+    - cross-env
+    - crypto-random-string
+    - deepmerge
+    - delay
+    - dequal
+    - detect-indent
+    - diff
+    - editorconfig
+    - email-addresses
+    - emoji-regex
+    - emojibase
+    - emojibase-data
+    - emojibase-regex
+    - eslint
+    - eslint-config-prettier
+    - eslint-formatter-gha
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-jest
+    - eslint-plugin-promise
+    - eslint-plugin-typescript-enum
+    - expect-more-jest
+    - extract-zip
+    - fast-safe-stringify
+    - find-packages
+    - find-up
+    - fs-extra
+    - git-url-parse
+    - github-url-from-git
+    - glob
+    - global-agent
+    - good-enough-parser
+    - got
+    - graphql
+    - handlebars
+    - package
+    - renovate
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/config/index.ts,
+    lib/config/migrations/index.ts, lib/config/options/index.ts, lib/config/presets/azure/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Supported Platforms: Renovate works on the following platforms:'
+  - 'Supported Platforms: - GitHub (.com and Enterprise)'
+  - 'Supported Platforms: - GitLab (.com and CE/EE)'
+  - 'Security / Disclosure: If you discover any important bug with Renovate that may pose a security problem, please
+    disclose it confidentially to renovate-disclosure@whitesourcesoftware.com first, so that it can be assessed
+    and hopefully fixed prior to being exploited.'
+  - 'Security / Disclosure: Please do not raise GitHub issues for security-related doubts or problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/renovate/blob/master/readme.md
+  path: readme.md
+  blob_sha: 329f703ddc0af326b31d8649d4f1019936e5677f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e04859d11402a7ccd99f11aa651794abbe2c4eaa
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 48548b6e592166a3693af8e6aa51d34b266737d5
+  retrieved: true
+- type: manifest
+  path: test/e2e/package.json
+  blob_sha: 190a42bf4d6becb2e7371fcc880ec9aab2348cbc
+  retrieved: true
+- type: manifest
+  path: lib/datasource/maven/__fixtures__/pom.xml
+  blob_sha: 2183fc473fea9abb5ccc182c04a66afb2e3eb4a8
+  retrieved: true
+- type: manifest
+  path: lib/manager/pip_setup/__fixtures__/setup.py
+  blob_sha: a819cf0ca502f1dbe7af89d5becb4fdea9a764e2
+  retrieved: true
+- type: manifest
+  path: lib/manager/regex/__fixtures__/Dockerfile
+  blob_sha: cac5d01da33c7e05913c8b50f9799eff1bc55655
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 4809662
+    HTML: 141478
+    Go: 114447
+    Clojure: 30629
+    Swift: 30469
+    JavaScript: 20753
+    HCL: 19279
+    Ruby: 13627
+    Dockerfile: 10023
+    Starlark: 8414
+    Python: 6229
+    Scala: 3254
+    Shell: 1352
+    Roff: 642
+    Elixir: 537
+    CoffeeScript: 437
+- type: Git tree
+  status: captured
+  sha: 13c1242a515f5740da27a4d89f7695dd1a46fc29
+  truncated: false
+- type: source_file
+  path: lib/config/index.ts
+  blob_sha: c77ba6ca6ae3202a4d7000d9822fc1dd2158cb50
+  retrieved: true
+- type: source_file
+  path: lib/config/migrations/index.ts
+  blob_sha: 2831c79f22e53b869c7a902d2078d690544982a9
+  retrieved: true
+- type: source_file
+  path: lib/config/options/index.ts
+  blob_sha: 438453110a0792e56d5772285f141c7ab64f2e0e
+  retrieved: true
+- type: source_file
+  path: lib/config/presets/azure/index.ts
+  blob_sha: 683c271510a3ad08fa6fedb453129e14d1306a22
+  retrieved: true

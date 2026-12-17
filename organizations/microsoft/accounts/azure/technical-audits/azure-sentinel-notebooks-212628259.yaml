@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:15:10+00:00'
+evidence_fingerprint: 3177b965bb1f4eb304e78ab16fc961faa153ff2e4a56f4ccf262776a742ab912
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-Sentinel-Notebooks
+  repository_id: 212628259
+  url: https://github.com/Azure/Azure-Sentinel-Notebooks
+  description: Interactive Azure Sentinel Notebooks provides security insights and actions to investigate anomalies
+    and hunt for malicious behaviors.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-17T19:59:05Z'
+  stars: 631
+  readme_url: https://github.com/Azure/Azure-Sentinel-Notebooks/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e33fbeb031a856cf2e17ce8d2b23acb23faa7855
+  manifest_paths:
+  - requirements.txt
+  - mitremap-notebook/requirements.txt
+  - scenario-notebooks/Hunting-Notebooks/requirements.txt
+  - src/SentinelUtilities/setup.py
+  source_files_inspected:
+  - src/SentinelUtilities/SentinelAnomalyLookup/__init__.py
+  - src/SentinelUtilities/SentinelAnomalyLookup/anomaly_finder.py
+  - src/SentinelUtilities/SentinelAnomalyLookup/anomaly_lookup_view_helper.py
+  repository_tree:
+    status: captured
+    sha: 4fe1982128f4511aa3cba5f0a24ad0f14b610a7f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Jupyter notebooks are an interactive development and data analysis environment hosted in a browser. The
+    open API supported by Microsoft Sentinel allows you to use Jupyter notebooks to query, transform, analyze and
+    visualize Microsoft Sentinel data. This makes notebooks a powerful addition to Microsoft Sentinel and is especially
+    well-suited to ad-hoc investigations, hunting or customized workflows.
+  why_used: Interactive Azure Sentinel Notebooks provides security insights and actions to investigate anomalies
+    and hunt for malicious behaviors.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - azure.mgmt.loganalytics
+    - azure.monitor.ingestion
+    - azure.monitor.query
+    - iocextract
+    - ipywidgets
+    - msticpy
+    - nbformat
+    - nltk
+    - shap
+    - torch
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/SentinelUtilities/__init__.py,
+    src/SentinelUtilities/SentinelAnomalyLookup/__init__.py, src/SentinelUtilities/SentinelAnomalyLookup/anomaly_finder.py,
+    src/SentinelUtilities/SentinelAnomalyLookup/anomaly_lookup_view_helper.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-Sentinel-Notebooks/blob/master/README.md
+  path: README.md
+  blob_sha: e33fbeb031a856cf2e17ce8d2b23acb23faa7855
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: d10961fb6f33172bd407b01a58586abdd166fb08
+  retrieved: true
+- type: manifest
+  path: mitremap-notebook/requirements.txt
+  blob_sha: e5838c480d5715c3a36754261145be0ed408ee59
+  retrieved: true
+- type: manifest
+  path: scenario-notebooks/Hunting-Notebooks/requirements.txt
+  blob_sha: 7b71c622bb01944c9d71b3d74cefc8378cde1ffb
+  retrieved: true
+- type: manifest
+  path: src/SentinelUtilities/setup.py
+  blob_sha: f871655d04f757dbaf8bfc8c503fe342ea663412
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 31391798
+    Python: 84855
+    Shell: 2771
+    PowerShell: 782
+- type: Git tree
+  status: captured
+  sha: 4fe1982128f4511aa3cba5f0a24ad0f14b610a7f
+  truncated: false
+- type: source_file
+  path: src/SentinelUtilities/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/SentinelUtilities/SentinelAnomalyLookup/__init__.py
+  blob_sha: eef36837b3639f1687e4415fe35b3926b3b35dc7
+  retrieved: true
+- type: source_file
+  path: src/SentinelUtilities/SentinelAnomalyLookup/anomaly_finder.py
+  blob_sha: 3d66a4796519da65f0640cc8fa28fca06a8109bf
+  retrieved: true
+- type: source_file
+  path: src/SentinelUtilities/SentinelAnomalyLookup/anomaly_lookup_view_helper.py
+  blob_sha: 3dbfb52c220977e022034096c21a585ad1da501d
+  retrieved: true

@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:25:30+00:00'
+evidence_fingerprint: 45298637d11a71c4d44bfddc765f9a966bab5f3308993e84c7f91d895a4b55d8
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/ai_powered_threat_intelligence
+  repository_id: 909025602
+  url: https://github.com/aws-samples/ai_powered_threat_intelligence
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-03T00:02:09Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/ai_powered_threat_intelligence/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a0c1ea85146a0b2e98e34463055cc269ecef3d11
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - app/ai_generator/requirements.txt
+  source_files_inspected:
+  - cdk/app.py
+  repository_tree:
+    status: captured
+    sha: 78bed58f8f8e32f7b42ca931b4b1254790870472
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: As organizations grow and expand their cloud infrastructure across multiple AWS accounts, managing security
+    operations becomes increasingly complex. Security teams face challenges in monitoring and analyzing a vast amount
+    of security data from disparate accounts, identifying threats accurately, and responding to incidents promptly.
+    Traditional security tools may lack the advanced intelligence and centralized visibility needed to combat sophisticated
+    attacks across such expansive environments. Additionally, the manual effort required for compliance and auditing
+    can burden security teams, limiting their capacity for proactive threat response.
+  why_used: As organizations grow and expand their cloud infrastructure across multiple AWS accounts, managing security
+    operations becomes increasingly complex. Security teams face challenges in monitoring and analyzing a vast amount
+    of security data from disparate accounts, identifying threats accurately, and responding to incidents promptly.
+    Traditional security tools may lack the advanced intelligence and centralized visibility needed to combat sophisticated
+    attacks across such expansive environments. Additionally, the manual effort required for compliance and auditing
+    can burden security teams, limiting their capacity for proactive threat response.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk-lib
+    - boto3
+    - cdk-nag
+    - constructs
+    - fpdf
+    - pre-commit
+    - pygit2
+    - tox
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdk/app.py, main.py,
+    app/__init__.py, app/ai_generator/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/ai_powered_threat_intelligence/blob/main/README.md
+  path: README.md
+  blob_sha: a0c1ea85146a0b2e98e34463055cc269ecef3d11
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 12c90ee993618f371f3de2eb97cd97035889c388
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 1ea48e0f5f93b4b8d5d8f1012952d8fea3eb156a
+  retrieved: true
+- type: manifest
+  path: app/ai_generator/requirements.txt
+  blob_sha: da5e90bdee6dee205c4f43b628c109041093cf6f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 69613
+    Makefile: 4269
+- type: Git tree
+  status: captured
+  sha: 78bed58f8f8e32f7b42ca931b4b1254790870472
+  truncated: false
+- type: source_file
+  path: cdk/app.py
+  blob_sha: 9c502e6362c0ff1465abdc1199488c57b8d136bc
+  retrieved: true
+- type: source_file
+  path: main.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: app/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: app/ai_generator/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:16:18+00:00'
+evidence_fingerprint: 78157987c4719408de79af6aa15afe2703905938b66eb181dd5f84e2c726a1de
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/amp-toolbox
+  repository_id: 141689176
+  url: https://github.com/google/amp-toolbox
+  description: ' A collection of AMP tools making it easier to publish and host AMP pages. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2018-08-06T11:34:08Z'
+  stars: 12
+  readme_url: https://github.com/google/amp-toolbox/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3fbf8f81b3ab8cec27eed65fa315eb886d049077
+  manifest_paths:
+  - cache-list/package.json
+  - cache-url/package.json
+  - core/package.json
+  - optimizer-express/package.json
+  - optimizer/package.json
+  - runtime-version/package.json
+  source_files_inspected:
+  - core/index.js
+  - cache-list/index.js
+  - cache-url/index.js
+  - optimizer-express/index.js
+  repository_tree:
+    status: captured
+    sha: 20089dc88cee60ffd20320ffd4cd8d5088a12a7f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2015 The AMP HTML Authors. All Rights Reserved.
+  why_used: A collection of AMP tools making it easier to publish and host AMP pages.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - amp-toolbox-core
+    - amp-toolbox-optimizer
+    - amp-toolbox-runtime-version
+    - axios
+    - colors
+    - diff
+    - eslint
+    - eslint-config-google
+    - html-minifier
+    - jasmine
+    - jasmine-spec-reporter
+    - mime-types
+    - mock-express-request
+    - mock-express-response
+    - nock
+    - parse5
+    - punycode
+    - whatwg-url
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: core/index.js, cache-list/index.js,
+    cache-url/index.js, optimizer-express/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/amp-toolbox/blob/master/README.md
+  path: README.md
+  blob_sha: 3fbf8f81b3ab8cec27eed65fa315eb886d049077
+  retrieved: true
+- type: manifest
+  path: cache-list/package.json
+  blob_sha: 86796c59ac6af77784bcbbc605bb00e2ad7a3328
+  retrieved: true
+- type: manifest
+  path: cache-url/package.json
+  blob_sha: 3bb0f1b43abea9547b70336a95ff728d5461be24
+  retrieved: true
+- type: manifest
+  path: core/package.json
+  blob_sha: 9e90f551b92bac1a4c840ba4a8c26d87eb250df0
+  retrieved: true
+- type: manifest
+  path: optimizer-express/package.json
+  blob_sha: 195c6f7783303b0d55877ac71b1fe0c2530ca467
+  retrieved: true
+- type: manifest
+  path: optimizer/package.json
+  blob_sha: cc723a04e79c28465d746823cff6a19d72a7ad6f
+  retrieved: true
+- type: manifest
+  path: runtime-version/package.json
+  blob_sha: a5e6665c5fe2bae9150e778ce7df8c28c293185b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 135787
+    HTML: 115721
+    Shell: 424
+- type: Git tree
+  status: captured
+  sha: 20089dc88cee60ffd20320ffd4cd8d5088a12a7f
+  truncated: false
+- type: source_file
+  path: core/index.js
+  blob_sha: 2e8e5a8c8b056a068724a48166e523d799774f32
+  retrieved: true
+- type: source_file
+  path: cache-list/index.js
+  blob_sha: 7058153618ac45ee99a1867b15614eb6ece32062
+  retrieved: true
+- type: source_file
+  path: cache-url/index.js
+  blob_sha: 1888b9bda4d384edbf388aff7e688348bb0ef51d
+  retrieved: true
+- type: source_file
+  path: optimizer-express/index.js
+  blob_sha: a4d4339e818f499e8f1e42459fca36fd22b3aea1
+  retrieved: true

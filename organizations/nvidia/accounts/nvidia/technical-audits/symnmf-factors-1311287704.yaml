@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:24:01+00:00'
+evidence_fingerprint: 3ebd50f2d917456607ac3398002846d379d5de55b7232da94e9c635d80fc295a
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/SymNMF-factors
+  repository_id: 1311287704
+  url: https://github.com/NVIDIA/SymNMF-factors
+  description: SymNMF-factors is a GPU-accelerated implementation of symmetric non-negative matrix factorization
+    for large similarity and dependence matrices.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-20T22:56:01Z'
+  stars: 7
+  readme_url: https://github.com/NVIDIA/SymNMF-factors/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 02277cb081b3b4fa63c7e615e60ac6bdbec2b2e8
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - adaptgrow/__init__.py
+  - adaptgrow/_core.py
+  - adaptgrow/adagrad.py
+  - adaptgrow/adaptgrow.py
+  repository_tree:
+    status: captured
+    sha: 9dd448b0750e9a4a742c3b1b90560b919f347e8a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: GPU-accelerated symmetric non-negative matrix factorization for discovering latent factors in large similarity
+    and dependence matrices. The AdaptGrow solver and the synthetic correlation / TPDM generators follow Ghita et
+    al. (2026).
+  why_used: SymNMF-factors is a GPU-accelerated implementation of symmetric non-negative matrix factorization for
+    large similarity and dependence matrices.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - numpy
+    - scipy
+    - torch
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: adaptgrow/__init__.py,
+    adaptgrow/_core.py, adaptgrow/adagrad.py, adaptgrow/adaptgrow.py'
+  setup_and_usage:
+  - 'Getting Started: Clone the repository and install it into a Python environment:'
+  - 'Getting Started: git clone https://github.com/NVIDIA/SymNMF-factors.git'
+  - 'Getting Started: python -m pip install -e ".[dev]"'
+  - 'Getting Started: Verify the installation:'
+  - 'Getting Started: from adaptgrow import AdaptGrow'
+  - 'Getting Started: from adaptgrow.corr_construction import corr_construct'
+  - 'Getting Started: matrix, _, _ = corr_construct(p=100, random_state=42)'
+  - 'Getting Started: matrix = torch.as_tensor(matrix, dtype=torch.float32)'
+  limitations:
+  - 'Security: Do not report vulnerabilities through public issues. Follow'
+  - 'Security: SECURITY.md to contact NVIDIA Product Security.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/SymNMF-factors/blob/main/README.md
+  path: README.md
+  blob_sha: 02277cb081b3b4fa63c7e615e60ac6bdbec2b2e8
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: c61f40c58e77efc250f12559f822f3b49d230a5a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 705275
+    Python: 143492
+    Shell: 1265
+- type: Git tree
+  status: captured
+  sha: 9dd448b0750e9a4a742c3b1b90560b919f347e8a
+  truncated: false
+- type: source_file
+  path: adaptgrow/__init__.py
+  blob_sha: c6cf143bedfe9d3392e1e5bdbcb3fb12ea225496
+  retrieved: true
+- type: source_file
+  path: adaptgrow/_core.py
+  blob_sha: 2d3833ad198a9ffaa972bc04c8dcaaf1e74099ae
+  retrieved: true
+- type: source_file
+  path: adaptgrow/adagrad.py
+  blob_sha: eeb8beed7060795047613bf0475a55bca66a6661
+  retrieved: true
+- type: source_file
+  path: adaptgrow/adaptgrow.py
+  blob_sha: c9b8ef8a16c36e00239cfbf6a92498f91816ba17
+  retrieved: true

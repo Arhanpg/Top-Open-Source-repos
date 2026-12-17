@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T16:15:00+00:00'
-evidence_fingerprint: 4990bbaacb2f7cb53bc1b4f200265a778a3c2079e505c34498512acec3a9dea8
+generated_at: '2026-12-17T19:16:58+00:00'
+evidence_fingerprint: 2aa4be722198725b73329b4e6a04fde2ea5acced386af783498d61de24b9922b
 repository_metadata:
   company: Amazon
   account: aws-controllers-k8s
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-05T02:14:37Z'
+  pushed_at: '2026-12-11T20:44:03Z'
   stars: 4
   readme_url: https://github.com/aws-controllers-k8s/kafka-controller/blob/main/README.md
   readme_path: README.md
@@ -30,7 +30,7 @@ repository_metadata:
   - pkg/resource/cluster/delta.go
   repository_tree:
     status: captured
-    sha: 5b62eb483635e25e8b1dfecdc4bf565ec47b98fd
+    sha: 1f8bdf30a32bd75477b17a29629600d5fa7403bd
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -40,8 +40,8 @@ analysis:
   core_features: []
   technology_stack:
     languages:
-    - Python
     - Go
+    - Python
     - Go Template
     - Smarty
     - Makefile
@@ -151,7 +151,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: d6df23f1d71d627557e8afd0b2795faa0c1ee066
+  blob_sha: 80c26fdcdbb4e179b3dd8a73a1b0cd1c519d4f6e
   retrieved: true
 - type: manifest
   path: Makefile
@@ -163,14 +163,14 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
+    Go: 123750
     Python: 122966
-    Go: 120671
     Go Template: 7623
     Smarty: 7374
     Makefile: 565
 - type: Git tree
   status: captured
-  sha: 5b62eb483635e25e8b1dfecdc4bf565ec47b98fd
+  sha: 1f8bdf30a32bd75477b17a29629600d5fa7403bd
   truncated: false
 - type: source_file
   path: cmd/controller/main.go

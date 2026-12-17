@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-12T17:04:49+00:00'
-evidence_fingerprint: 87d7e72ee72299e55521d4de73b1b960c71de0cc9f96ff586077497230830178
+generated_at: '2026-12-17T19:22:26+00:00'
+evidence_fingerprint: 83745488bf2df17d493c28186f411ff49b055e80235c367ca07dc781cdc1984b
 repository_metadata:
   company: Amazon
   account: aws
@@ -14,22 +14,26 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-05T00:58:42Z'
-  stars: 2
+  pushed_at: '2026-12-12T02:02:16Z'
+  stars: 1
   readme_url: https://github.com/aws/aws-crypto-tools-java/blob/main/README.md
   readme_path: README.md
   readme_sha: d204a4c2b441c9950bcc7793b76346bccbd34342
   manifest_paths:
   - build.gradle.kts
+  - build-logic/build.gradle.kts
+  - dbesdk/build.gradle.kts
   - mpl/build.gradle.kts
+  - sel/build.gradle.kts
+  - build-logic/java-surface/build.gradle.kts
   source_files_inspected:
+  - build-logic/src/main/kotlin/JacocoLcov.kt
   - mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/ErrorKind.java
   - mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/MaterialProvidersException.java
   - mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/package-info.java
-  - mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/Resource.java
   repository_tree:
     status: captured
-    sha: 37cac49d74191c9c8ea6a13a2366e1f493d02070
+    sha: d0371519d5b20a8251b40ae5af2cc0a6c3f0ad81
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -48,9 +52,9 @@ analysis:
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/ErrorKind.java,
-    mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/MaterialProvidersException.java,
-    mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/package-info.java, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/Resource.java'
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build-logic/src/main/kotlin/JacocoLcov.kt,
+    mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/ErrorKind.java, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/MaterialProvidersException.java,
+    mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/package-info.java'
   setup_and_usage: []
   limitations:
   - 'Security: If you discover a potential security issue in this project'
@@ -69,33 +73,49 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: build.gradle.kts
-  blob_sha: 963dfbe1d17a7251e8445dc28840895cf8bdc90f
+  blob_sha: a435891020401967f9b739067d2e9dc14d00e026
+  retrieved: true
+- type: manifest
+  path: build-logic/build.gradle.kts
+  blob_sha: 55c7319644fcaa4af5ead4d732e7a8be9f37c971
+  retrieved: true
+- type: manifest
+  path: dbesdk/build.gradle.kts
+  blob_sha: 18d13ba418bedb38ac9bf8e2bc812cfc55aeb18e
   retrieved: true
 - type: manifest
   path: mpl/build.gradle.kts
-  blob_sha: 45943a47b9bf54d7dcf7c1852a8ceb2fcfd6ac6c
+  blob_sha: e366437b1e1c113dcfedda5087a439fb97c4b2e4
+  retrieved: true
+- type: manifest
+  path: sel/build.gradle.kts
+  blob_sha: fd9ba2615d8049bb019e13baf1faf222b4c35b34
+  retrieved: true
+- type: manifest
+  path: build-logic/java-surface/build.gradle.kts
+  blob_sha: 8a05a891ff6b2fe639681feb98eb0f5dd3da7c32
   retrieved: true
 - type: GitHub Languages API
   values:
-    Java: 444529
+    Java: 479550
     Shell: 1839
 - type: Git tree
   status: captured
-  sha: 37cac49d74191c9c8ea6a13a2366e1f493d02070
+  sha: d0371519d5b20a8251b40ae5af2cc0a6c3f0ad81
   truncated: false
 - type: source_file
+  path: build-logic/src/main/kotlin/JacocoLcov.kt
+  blob_sha: 99512da4da52f7f4e761cd3e45611460096294fe
+  retrieved: true
+- type: source_file
   path: mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/ErrorKind.java
-  blob_sha: d137985d6dae1ccfc6c9dd7749f1d58d06825cb2
+  blob_sha: ca9dd448ecd16106eee8c3f9bd9d8dcff2ce9382
   retrieved: true
 - type: source_file
   path: mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/MaterialProvidersException.java
-  blob_sha: f93925187494c02481f756570ca0fd1466beeb3e
+  blob_sha: 1c7a7782512543b4da01e0b984df5940f9426a1e
   retrieved: true
 - type: source_file
   path: mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/package-info.java
-  blob_sha: 84a227621a7db051b5276a166271080f39ccc290
-  retrieved: true
-- type: source_file
-  path: mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/Resource.java
-  blob_sha: 9a9d340faa2b87d5e9621a476c8e49a8942f609d
+  blob_sha: a286986fc428914a1051821936a7e27af699fbaa
   retrieved: true

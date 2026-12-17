@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-17T09:06:24+00:00
+Updated: 2026-12-17T19:37:12+00:00
 
 ## Status counts
 
-- evidence_only: 248
+- evidence_only: 256
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -255,9 +255,17 @@ Updated: 2026-12-17T09:06:24+00:00
 | sql-workbench-162486686 | evidence_only | [sql-workbench-162486686.md](sql-workbench-162486686.md) | [sql-workbench-162486686.yaml](sql-workbench-162486686.yaml) |
 | startup-kit-nodejs-80048831 | evidence_only | [startup-kit-nodejs-80048831.md](startup-kit-nodejs-80048831.md) | [startup-kit-nodejs-80048831.yaml](startup-kit-nodejs-80048831.yaml) |
 | streaming-analytics-pipeline-73408769 | evidence_only | [streaming-analytics-pipeline-73408769.md](streaming-analytics-pipeline-73408769.md) | [streaming-analytics-pipeline-73408769.yaml](streaming-analytics-pipeline-73408769.yaml) |
+| support-chat-bot-157912880 | evidence_only | [support-chat-bot-157912880.md](support-chat-bot-157912880.md) | [support-chat-bot-157912880.yaml](support-chat-bot-157912880.yaml) |
+| swa-sample-seller-65946471 | evidence_only | [swa-sample-seller-65946471.md](swa-sample-seller-65946471.md) | [swa-sample-seller-65946471.yaml](swa-sample-seller-65946471.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |
 | template-apache-2-0-207914588 | evidence_only | [template-apache-2-0-207914588.md](template-apache-2-0-207914588.md) | [template-apache-2-0-207914588.yaml](template-apache-2-0-207914588.yaml) |
 | template-apache-2-0-lambda-mit-0-224014226 | evidence_only | [template-apache-2-0-lambda-mit-0-224014226.md](template-apache-2-0-lambda-mit-0-224014226.md) | [template-apache-2-0-lambda-mit-0-224014226.yaml](template-apache-2-0-lambda-mit-0-224014226.yaml) |
 | template-custom-207916591 | evidence_only | [template-custom-207916591.md](template-custom-207916591.md) | [template-custom-207916591.yaml](template-custom-207916591.yaml) |
 | template-devguide-207924379 | evidence_only | [template-devguide-207924379.md](template-devguide-207924379.md) | [template-devguide-207924379.yaml](template-devguide-207924379.yaml) |
 | template-mit-0-202388123 | evidence_only | [template-mit-0-202388123.md](template-mit-0-202388123.md) | [template-mit-0-202388123.yaml](template-mit-0-202388123.yaml) |
+| tesserpy-10089313 | evidence_only | [tesserpy-10089313.md](tesserpy-10089313.md) | [tesserpy-10089313.yaml](tesserpy-10089313.yaml) |
+| timely-security-analytics-43092586 | evidence_only | [timely-security-analytics-43092586.md](timely-security-analytics-43092586.md) | [timely-security-analytics-43092586.yaml](timely-security-analytics-43092586.yaml) |
+| todo-sample-app-20656526 | evidence_only | [todo-sample-app-20656526.md](todo-sample-app-20656526.md) | [todo-sample-app-20656526.yaml](todo-sample-app-20656526.yaml) |
+| video-frame-based-analysis-102792384 | evidence_only | [video-frame-based-analysis-102792384.md](video-frame-based-analysis-102792384.md) | [video-frame-based-analysis-102792384.yaml](video-frame-based-analysis-102792384.yaml) |
+| web-app-starter-kit-for-fire-tv-27150386 | evidence_only | [web-app-starter-kit-for-fire-tv-27150386.md](web-app-starter-kit-for-fire-tv-27150386.md) | [web-app-starter-kit-for-fire-tv-27150386.yaml](web-app-starter-kit-for-fire-tv-27150386.yaml) |
+| wild-rydes-mobile-127942196 | evidence_only | [wild-rydes-mobile-127942196.md](wild-rydes-mobile-127942196.md) | [wild-rydes-mobile-127942196.yaml](wild-rydes-mobile-127942196.yaml) |

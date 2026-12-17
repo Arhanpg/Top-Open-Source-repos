@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:21:29+00:00'
+evidence_fingerprint: a7efda676d644c52470474c0588089e74069f88addeebb5aa080f50b722544b2
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/iq-to-hdl-migration
+  repository_id: 721130830
+  url: https://github.com/SAP-samples/iq-to-hdl-migration
+  description: This is a utility for SAP IQ to SAP HANA Cloud, Data Lake migration. These sample utilities can be
+    used to migrate existing schema and data of SAP IQ to SAP HANA Cloud Data Lake.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-13T08:32:18Z'
+  stars: 1
+  readme_url: https://github.com/SAP-samples/iq-to-hdl-migration/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 32624fea39c948043723077e7714942212552535
+  manifest_paths: []
+  source_files_inspected:
+  - Common/common.py
+  - Migration/copy_hdlfs.py
+  - Migration/load_schema.sh
+  - Migration/load_schema_and_data.py
+  repository_tree:
+    status: captured
+    sha: f600821a9b37aca560a1740cf6919432af074983
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a utility for SAP IQ to SAP HANA Cloud, Data Lake migration. These sample utilities can be used
+    to migrate existing schema and data of SAP IQ to SAP HANA Cloud data lake Relational Engine. These utilities
+    have been verified for migration to SAP HANA Cloud data lake Relational Engine via data lake Files only. It
+    has 3 different utilities.
+  why_used: This is a utility for SAP IQ to SAP HANA Cloud, Data Lake migration. These sample utilities can be used
+    to migrate existing schema and data of SAP IQ to SAP HANA Cloud Data Lake.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Common/common.py,
+    Migration/copy_hdlfs.py, Migration/load_schema.sh, Migration/load_schema_and_data.py'
+  setup_and_usage:
+  - 'Download and Installation: Install python 3.11.x or higher version and pyodbc.'
+  - 'Download and Installation: You can then run Premigration and Migration utilities.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/iq-to-hdl-migration/blob/main/README.md
+  path: README.md
+  blob_sha: 32624fea39c948043723077e7714942212552535
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 288077
+    Shell: 3845
+- type: Git tree
+  status: captured
+  sha: f600821a9b37aca560a1740cf6919432af074983
+  truncated: false
+- type: source_file
+  path: Common/common.py
+  blob_sha: a77be137d487ce97cbf42dc0a997eecc3331752b
+  retrieved: true
+- type: source_file
+  path: Migration/copy_hdlfs.py
+  blob_sha: e01fef3bacf5f5e1583279d662f45608692f6bc3
+  retrieved: true
+- type: source_file
+  path: Migration/load_schema.sh
+  blob_sha: 99285aa045e0e540db8913655474243b6eb531c2
+  retrieved: true
+- type: source_file
+  path: Migration/load_schema_and_data.py
+  blob_sha: d52299d1918826e5f9fc3aeef3b361a55a511e23
+  retrieved: true

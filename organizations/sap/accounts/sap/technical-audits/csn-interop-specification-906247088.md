@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T02:59:07+00:00
+- Generated: 2026-12-17T19:24:10+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json, tooling/docs/package.json
 - Sampled source files: src/index.ts, src/__tests__/spec-v1/element.test.ts, src/__tests__/spec-v1/schemaConventions.test.ts, src/__tests__/spec-v1/testUtils.ts
 - Git tree state: captured
-- Evidence fingerprint: f6ca3740520b375ff51cade10b6c69454db13df973ed8b8f26a898c4efaff79f
+- Evidence fingerprint: b3f3a257bb8d94bacb70057df32947442f500df0e69f3e3a385526aca2d318ca
 
 ## Unverified / unknown
 

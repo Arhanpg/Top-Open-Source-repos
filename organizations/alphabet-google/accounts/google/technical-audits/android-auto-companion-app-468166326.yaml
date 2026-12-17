@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:35:42+00:00'
+evidence_fingerprint: 8bc6c6c620af7c43b3324f9456a06a4d79bf2bd90f532174092334f1c8e2567a
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/android-auto-companion-app
+  repository_id: 468166326
+  url: https://github.com/google/android-auto-companion-app
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-03T21:10:13Z'
+  stars: 17
+  readme_url: https://github.com/google/android-auto-companion-app/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9a0b01462834d2c7cff000bb43608cfd34d5ae52
+  manifest_paths:
+  - android/build.gradle
+  - android/app/build.gradle
+  source_files_inspected:
+  - android/app/src/main/kotlin/com/google/automotive/companion/BluetoothStateChangeReceiver.kt
+  - android/app/src/main/kotlin/com/google/automotive/companion/CalendarSyncConstants.kt
+  - android/app/src/main/kotlin/com/google/automotive/companion/CalendarSyncMethodChannel.kt
+  - android/app/src/main/kotlin/com/google/automotive/companion/CalendarViewItem.kt
+  repository_tree:
+    status: captured
+    sha: 1340b2dacf3a986a4f2453b4356077f35b47622e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'A demo application that showcases the functionality of the Android Auto Companion Libraries. These libraries
+    are available for both iOS and Android under the following repositories:'
+  why_used: 'A demo application that showcases the functionality of the Android Auto Companion Libraries. These
+    libraries are available for both iOS and Android under the following repositories:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Dart
+    - Kotlin
+    - Swift
+    - Ruby
+    - Objective-C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: android/app/src/main/kotlin/com/google/automotive/companion/BluetoothStateChangeReceiver.kt,
+    android/app/src/main/kotlin/com/google/automotive/companion/CalendarSyncConstants.kt, android/app/src/main/kotlin/com/google/automotive/companion/CalendarSyncMethodChannel.kt,
+    android/app/src/main/kotlin/com/google/automotive/companion/CalendarViewItem.kt'
+  setup_and_usage:
+  - 'Getting Started: This application is built using Flutter. Refer to the'
+  - 'Getting Started: official documentation for how to set up your'
+  - 'Getting Started: environment for building Flutter.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/android-auto-companion-app/blob/main/README.md
+  path: README.md
+  blob_sha: 9a0b01462834d2c7cff000bb43608cfd34d5ae52
+  retrieved: true
+- type: manifest
+  path: android/build.gradle
+  blob_sha: bf13b7c8c8786279ad2da3db88799f807dee0ddb
+  retrieved: true
+- type: manifest
+  path: android/app/build.gradle
+  blob_sha: 91e3d0e32c3428ef3bed8840f9543183ed27c39b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dart: 223002
+    Kotlin: 73312
+    Swift: 53646
+    Ruby: 1355
+    Objective-C: 634
+- type: Git tree
+  status: captured
+  sha: 1340b2dacf3a986a4f2453b4356077f35b47622e
+  truncated: false
+- type: source_file
+  path: android/app/src/main/kotlin/com/google/automotive/companion/BluetoothStateChangeReceiver.kt
+  blob_sha: 91f3749a59bc60df34770d9c56e84f75adc66edb
+  retrieved: true
+- type: source_file
+  path: android/app/src/main/kotlin/com/google/automotive/companion/CalendarSyncConstants.kt
+  blob_sha: 3e9c14acaaf02a8bf9dd374e20e1dbd714a4a94c
+  retrieved: true
+- type: source_file
+  path: android/app/src/main/kotlin/com/google/automotive/companion/CalendarSyncMethodChannel.kt
+  blob_sha: 426cd40c415a565b3b23bbc3582ed414b945000a
+  retrieved: true
+- type: source_file
+  path: android/app/src/main/kotlin/com/google/automotive/companion/CalendarViewItem.kt
+  blob_sha: 9463428dcaaf34e92a9b9ca5eff2b44e8a2ca3fe
+  retrieved: true

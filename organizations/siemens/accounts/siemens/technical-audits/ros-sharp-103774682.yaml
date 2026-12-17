@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:27:10+00:00'
+evidence_fingerprint: b867faf84f204afa11fa2574898f68662966627f118a83963b41b6dd9c610730
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/ros-sharp
+  repository_id: 103774682
+  url: https://github.com/siemens/ros-sharp
+  description: ROS# is a set of open source software libraries and tools in C# for communicating with ROS from .NET
+    applications, in particular Unity3D
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-09T14:04:16Z'
+  stars: 1205
+  readme_url: https://github.com/siemens/ros-sharp/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e5eb9a8e0c0406351efeda590469f30433d43158
+  manifest_paths:
+  - com.siemens.ros-sharp/package.json
+  - ROS Packages/ROS1/file_server/CMakeLists.txt
+  - ROS Packages/ROS1/gazebo_simulation_scene/CMakeLists.txt
+  - ROS Packages/ROS1/unity_simulation_scene/CMakeLists.txt
+  - ROS Packages/ROS2/file_server2/CMakeLists.txt
+  - ROS Packages/ROS2/gazebo_simulation_scene2/setup.py
+  source_files_inspected:
+  - ROS Packages/ROS1/file_server/src/file_server.cpp
+  - ROS Packages/ROS2/file_server2/src/file_server.cpp
+  - com.siemens.ros-sharp/Editor/RosBridgeClient/FibonacciAction/FibonacciActionClientEditor.cs
+  - com.siemens.ros-sharp/Editor/RosBridgeClient/FibonacciAction/ReadOnlyDrawer.cs
+  repository_tree:
+    status: captured
+    sha: 59aab5715876f2315ff43792ab039ba2fc7b0401
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ROS# is a set of open-source software libraries and tools in C\# for communicating with ROS from .NET
+    applications, in particular Unity. With ROS#, developers can effortlessly create .NET applications that communicate
+    with ROS nodes, subscribe to and publish topics, handle actions and services, and interact with ROS messages.
+    This enables the development of robotics applications, simulations, and automation systems within the .NET ecosystem.
+  why_used: ROS# is a set of open source software libraries and tools in C# for communicating with ROS from .NET
+    applications, in particular Unity3D
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Python
+    - CMake
+    - C++
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ROS Packages/ROS1/file_server/src/file_server.cpp,
+    ROS Packages/ROS2/file_server2/src/file_server.cpp, com.siemens.ros-sharp/Editor/RosBridgeClient/FibonacciAction/FibonacciActionClientEditor.cs,
+    com.siemens.ros-sharp/Editor/RosBridgeClient/FibonacciAction/ReadOnlyDrawer.cs'
+  setup_and_usage:
+  - 'Installation: ROS# can be used with Unity Engine __and/or__ with any compatible .NET project, see platform
+    support and external dependencies.'
+  - 'Installation: * ### For Unity Integration: Unity Package Manager ###'
+  - 'Installation: 1. In Unity Package Manager, click the "Add package from git URL" option at the top left corner.'
+  - 'Installation: 2. Paste the following URL: https://github.com/siemens/ros-sharp.git?path=/com.siemens.ros-sharp'
+  - 'Installation: > For more installation options, detailed instractions, and __getting started__ see wiki: Installing
+    and Configuring ROS# for Unity.'
+  - 'Installation: * ### For .NET Projects: NuGet Gallery ###'
+  - 'Installation: 1. Head to the NuGet page.'
+  - 'Installation: 2. Install the required packages individually from NuGet.'
+  limitations:
+  - 'Platform Support: * The ROS# dependencies require __.NET 8__ or __.NET Standard 2.1__ and __Visual Studio 2022__
+    or higher.'
+  - 'Platform Support: * The Unity package has been developed with __Unity 2022.3.17f1 (LTS)__ and should also be
+    compatible with older versions. __Unity 6__ support has not yet been thoroughly tested. However, some community
+    members were able to use ROS# with Unity 6.'
+  - 'Platform Support: > For Unity versions below 2022.3: See wiki.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/ros-sharp/blob/master/README.md
+  path: README.md
+  blob_sha: e5eb9a8e0c0406351efeda590469f30433d43158
+  retrieved: true
+- type: manifest
+  path: com.siemens.ros-sharp/package.json
+  blob_sha: dc6ef84a50a658a361c1a64de5aa31e4720b7617
+  retrieved: true
+- type: manifest
+  path: ROS Packages/ROS1/file_server/CMakeLists.txt
+  blob_sha: 01a332b12c3ddbb8a42c62697df6c8d641a7f040
+  retrieved: true
+- type: manifest
+  path: ROS Packages/ROS1/gazebo_simulation_scene/CMakeLists.txt
+  blob_sha: c21c1f8ae35f4940066be0cb4fda74c1dad8bbe3
+  retrieved: true
+- type: manifest
+  path: ROS Packages/ROS1/unity_simulation_scene/CMakeLists.txt
+  blob_sha: 2d81f9d79a6b0d69abb8fe20ce272c51bff7ac72
+  retrieved: true
+- type: manifest
+  path: ROS Packages/ROS2/file_server2/CMakeLists.txt
+  blob_sha: 4f3eb7438be635dbaa48cf66ef97ed0eef16aab4
+  retrieved: true
+- type: manifest
+  path: ROS Packages/ROS2/gazebo_simulation_scene2/setup.py
+  blob_sha: 6f0ae978aa601b811647d42602e2d02258dc3be4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 3106231
+    Python: 48870
+    CMake: 21706
+    C++: 19427
+    PowerShell: 2242
+    Shell: 1718
+- type: Git tree
+  status: captured
+  sha: 59aab5715876f2315ff43792ab039ba2fc7b0401
+  truncated: false
+- type: source_file
+  path: ROS Packages/ROS1/file_server/src/file_server.cpp
+  blob_sha: 2f9f4e03ef1ba7d47126d7403822f0364a1056c4
+  retrieved: true
+- type: source_file
+  path: ROS Packages/ROS2/file_server2/src/file_server.cpp
+  blob_sha: 95c4cf0068d293aa6338576a60c72af5a87a2db1
+  retrieved: true
+- type: source_file
+  path: com.siemens.ros-sharp/Editor/RosBridgeClient/FibonacciAction/FibonacciActionClientEditor.cs
+  blob_sha: 509c9798a5afa78081c9480350b0e00e9c64f148
+  retrieved: true
+- type: source_file
+  path: com.siemens.ros-sharp/Editor/RosBridgeClient/FibonacciAction/ReadOnlyDrawer.cs
+  blob_sha: 4d88fc532acc78aa97ce86426daadacc717a5fd2
+  retrieved: true

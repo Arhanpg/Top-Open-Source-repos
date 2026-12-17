@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:18:25+00:00'
+evidence_fingerprint: edf2f4c372137731c196eb154987595450366c94cc7cf16651b022ed24ba062a
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Star-Attention
+  repository_id: 891123403
+  url: https://github.com/NVIDIA/Star-Attention
+  description: Efficient LLM Inference over Long Sequences
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-25T19:36:21Z'
+  stars: 390
+  readme_url: https://github.com/NVIDIA/Star-Attention/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e063329f3170821aa688024f7b1f3cba7a3c6678
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - babilong/__init__.py
+  - babilong/gather_results_babilong.py
+  - babilong/metrics.py
+  - babilong/prepare_data.py
+  repository_tree:
+    status: captured
+    sha: b7a6c49ca515e28efb3d8cfd35263053426fbbf7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains code for the paper Star Attention: Efficient LLM Inference over Long Sequences.
+    Star Attention is a novel block-sparse attention mechanism designed to enable efficient inference on long sequences
+    in transformer-based LLMs. The method operates in two phases: 1. **Phase 1 - Context Encoding**: The context
+    tokens are processed using blockwise-local attention, with the context segmented into blocks where each block
+    is prefixed with an anchor block. 2. **Phase 2 - Query Processing and Token Generation**: The query and response
+    tokens attend to all prior cached tokens through sequence-global attention.'
+  why_used: Efficient LLM Inference over Long Sequences
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - flash-attn
+    - nltk
+    - pyyaml
+    - scipy
+    - torch
+    - torchaudio
+    - torchvision
+    - tqdm
+    - transformers
+    - wonderwords
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: babilong/__init__.py,
+    babilong/gather_results_babilong.py, babilong/metrics.py, babilong/prepare_data.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Star-Attention/blob/main/README.md
+  path: README.md
+  blob_sha: e063329f3170821aa688024f7b1f3cba7a3c6678
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 4f7346f24e96e7bcf8452bdee378cba6428a6fae
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 236122
+    Shell: 3641
+- type: Git tree
+  status: captured
+  sha: b7a6c49ca515e28efb3d8cfd35263053426fbbf7
+  truncated: false
+- type: source_file
+  path: babilong/__init__.py
+  blob_sha: 6a22f9a8397393dfd08d5dc9ac8f108399c6e01a
+  retrieved: true
+- type: source_file
+  path: babilong/gather_results_babilong.py
+  blob_sha: 93464a527b3c3e798d436f566efd8640cdc732d2
+  retrieved: true
+- type: source_file
+  path: babilong/metrics.py
+  blob_sha: 004c137a0637d9e32af0b56dd29ff8d0338fac85
+  retrieved: true
+- type: source_file
+  path: babilong/prepare_data.py
+  blob_sha: 3c5a1c75e06831577923764b9edc864de149adc6
+  retrieved: true

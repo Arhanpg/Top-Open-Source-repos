@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:21:53+00:00'
+evidence_fingerprint: ceca813ffbbe3a3d6a5158ffe25e7b16a0fa969e0a64bc7b5ce32a0a86ff7e02
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/amt-forensics
+  repository_id: 107187106
+  url: https://github.com/google/amt-forensics
+  description: Retrieve Intel AMT's Audit Log from a Linux machine without knowing the admin user's password.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-10-24T18:15:18Z'
+  stars: 47
+  readme_url: https://github.com/google/amt-forensics/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 707fc8f2f8d4898d2b413d2990711e4160552112
+  manifest_paths: []
+  source_files_inspected:
+  - all_api_calls/getallinfo.sh
+  - amt_local_sys_account.py
+  - decode_amt_auditlog.py
+  - gather_audit_logs.sh
+  repository_tree:
+    status: captured
+    sha: 689b23ebe22b509a78301290a342830c0f8dc160
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This README contains instructions on how to use the scripts in this repository to retrieve Intel AMT's
+    Audit Log from a Linux machine without knowing the **admin** user's password. The ideas from the script can
+    be used to retrieve other pertinent information from Intel AMT via the ME Interface (MEI).
+  why_used: Retrieve Intel AMT's Audit Log from a Linux machine without knowing the admin user's password.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: all_api_calls/getallinfo.sh,
+    amt_local_sys_account.py, decode_amt_auditlog.py, gather_audit_logs.sh'
+  setup_and_usage:
+  - 'Usage: Once LMS is successfully running as per above, start a new shell:'
+  - 'Usage: user@host:~$ cd amt-forensics/'
+  - 'Usage: user@host:~/amt-forensics$ chmod u+x gather_audit_logs.sh'
+  - 'Usage: user@host:~/amt-forensics$ sudo ls # gather_audit_logs.sh does a hidden sudo'
+  - 'Usage: user@host:~/amt-forensics$ ./gather_audit_logs.sh'
+  - 'Usage: user@host:~/amt-forensics$ python ./decode_amt_auditlog.py > decoded_log.txt'
+  - 'Usage: user@host:~/amt-forensics$ cat decoded_log.txt # Sample Output as example.'
+  - 'Usage: "AuditAppID": "NETWORK_TIME_APPID",'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/amt-forensics/blob/master/README.md
+  path: README.md
+  blob_sha: 707fc8f2f8d4898d2b413d2990711e4160552112
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 8606
+    Shell: 2970
+- type: Git tree
+  status: captured
+  sha: 689b23ebe22b509a78301290a342830c0f8dc160
+  truncated: false
+- type: source_file
+  path: all_api_calls/getallinfo.sh
+  blob_sha: 02b2b6d70b7d7ad820661fe6be339df2c25548ef
+  retrieved: true
+- type: source_file
+  path: amt_local_sys_account.py
+  blob_sha: d8917b8cd2975979b9603ad4e89222d8137e8631
+  retrieved: true
+- type: source_file
+  path: decode_amt_auditlog.py
+  blob_sha: e810caec7be782a33a844d8d36e3cba438a2acf0
+  retrieved: true
+- type: source_file
+  path: gather_audit_logs.sh
+  blob_sha: b5c92eb5c82cce80e3ecbf0c5f8e309fe38950f0
+  retrieved: true

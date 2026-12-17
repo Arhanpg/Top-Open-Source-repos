@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:26:46+00:00'
+evidence_fingerprint: ab529b7864aedc38ab04522ef911c2c518fb32c9296dcfda855ecf8dc0622bed
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/TamingAIStorageSystems
+  repository_id: 1382983958
+  url: https://github.com/NVIDIA/TamingAIStorageSystems
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-13T14:45:47Z'
+  stars: 2
+  readme_url: https://github.com/NVIDIA/TamingAIStorageSystems/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cba4f51430d2c2ca353527c15709bb07e6824b96
+  manifest_paths:
+  - HandsOnLab1/CheckpointSave/CMakeLists.txt
+  source_files_inspected:
+  - HandsOnLab1/CheckpointSave/src/Main.cpp
+  - HandsOnLab1/CheckpointSave/src/SaveAndLoadOperations.cpp
+  - HandsOnLab1/CheckpointSave/headers/DNN.h
+  - HandsOnLab1/CheckpointSave/headers/nvtx3/nvToolsExt.h
+  repository_tree:
+    status: captured
+    sha: fd185bd7b1c42cab1c33c0fc3d86a4514c001eca
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This GitHub repository contains files related to the "Taming AI Storage Systems" SC 26 conference tutorial.
+  why_used: This GitHub repository contains files related to the "Taming AI Storage Systems" SC 26 conference tutorial.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - C++
+    - C
+    - Shell
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: HandsOnLab1/CheckpointSave/src/Main.cpp,
+    HandsOnLab1/CheckpointSave/src/SaveAndLoadOperations.cpp, HandsOnLab1/CheckpointSave/headers/DNN.h, HandsOnLab1/CheckpointSave/headers/nvtx3/nvToolsExt.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/TamingAIStorageSystems/blob/main/README.md
+  path: README.md
+  blob_sha: cba4f51430d2c2ca353527c15709bb07e6824b96
+  retrieved: true
+- type: manifest
+  path: HandsOnLab1/CheckpointSave/CMakeLists.txt
+  blob_sha: f9811126a14004bb733dbe96ba6bfb015bac7b67
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 6424448
+    C++: 332887
+    C: 318961
+    Shell: 6038
+    CMake: 484
+- type: Git tree
+  status: captured
+  sha: fd185bd7b1c42cab1c33c0fc3d86a4514c001eca
+  truncated: false
+- type: source_file
+  path: HandsOnLab1/CheckpointSave/src/Main.cpp
+  blob_sha: e13570693b19915540f9763b59c0ff2b980179bf
+  retrieved: true
+- type: source_file
+  path: HandsOnLab1/CheckpointSave/src/SaveAndLoadOperations.cpp
+  blob_sha: 86bdf0c586cb999a9c9bcd5ac767d6a13611e19f
+  retrieved: true
+- type: source_file
+  path: HandsOnLab1/CheckpointSave/headers/DNN.h
+  blob_sha: 0bb422222e0d9de95444f6248bf18586095f4aab
+  retrieved: true
+- type: source_file
+  path: HandsOnLab1/CheckpointSave/headers/nvtx3/nvToolsExt.h
+  blob_sha: 6c20cc1ce4c54c5076879a163e1cc730f3e4bd48
+  retrieved: true

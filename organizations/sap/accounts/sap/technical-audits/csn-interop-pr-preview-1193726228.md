@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: insufficient_evidence
 - Confidence: low
-- Generated: 2026-12-12T02:53:23+00:00
+- Generated: 2026-12-17T19:21:22+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: csn-interop-renderer/pr-40/assets/js/06b001f8.0b0ad336.js, csn-interop-renderer/pr-40/assets/js/1df93b7f.881bcf7d.js, csn-interop-renderer/pr-40/assets/js/237.4b63732a.js, csn-interop-renderer/pr-40/assets/js/36994c47.8c486a0b.js
 - Git tree state: captured
-- Evidence fingerprint: cb50450968961d89c4def84287602cf3535d7553b05ba7daed88d76919e0764d
+- Evidence fingerprint: 8439696d730558ed5504e85fccaffce0e011b6bcac907a90fe06716c61a27f10
 
 ## Unverified / unknown
 

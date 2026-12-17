@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T08:59:13+00:00
+- Generated: 2026-12-17T19:14:53+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/apple/swift-nio-quic-helpers/blob/main/README.md
-- README SHA: 189d7d0e2183ae4b1c5d14d88ffb40f6a389a5a2
+- README SHA: fe144260221f64561bf3c22651e28554c261b9f8
 - Manifests: none
 - Sampled source files: Benchmarks/Benchmarks/QUICStreamIDDictionaryBenchmarks/QUICStreamIDDictionaryBenchmarks.swift, Benchmarks/Package.swift, Package.swift, Sources/NIOQUICHelpers/ChannelOption.swift
 - Git tree state: captured
-- Evidence fingerprint: 5509f1c1f0097323281941ccb5a35555cc89744e24e600d843d31530158384ff
+- Evidence fingerprint: 01e932669975526ab66689be1c8d65d113eb45b7e76633a42fe412c2860a9cfc
 
 ## Unverified / unknown
 

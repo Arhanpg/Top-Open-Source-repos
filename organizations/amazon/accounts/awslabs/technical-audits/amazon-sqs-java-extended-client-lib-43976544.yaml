@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:20:09+00:00'
+evidence_fingerprint: 639d1e3da9b3cb1bacfe96d6ae233186bc4ac1d24000b3ce278b38e889aa03d9
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-sqs-java-extended-client-lib
+  repository_id: 43976544
+  url: https://github.com/awslabs/amazon-sqs-java-extended-client-lib
+  description: 'An extension to the Amazon SQS client that enables sending and receiving messages up to 2GB via
+    Amazon S3. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-14T22:10:03Z'
+  stars: 233
+  readme_url: https://github.com/awslabs/amazon-sqs-java-extended-client-lib/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9985c914dd1cb9c5bbd9b2ee283c3181fc69321c
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedAsyncClient.java
+  - src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedAsyncClientBase.java
+  - src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java
+  - src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClientBase.java
+  repository_tree:
+    status: captured
+    sha: 9415baf1939b65414a43cde430c015763f7d7ad8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Amazon SQS Extended Client Library for Java =========================================== The **Amazon
+    SQS Extended Client Library for Java** enables you to manage Amazon SQS message payloads with Amazon S3. This
+    is especially useful for storing and retrieving messages with a message payload size greater than the current
+    SQS limit of 256 KB, up to a maximum of 2 GB. Specifically, you can use this library to:'
+  why_used: An extension to the Amazon SQS client that enables sending and receiving messages up to 2GB via Amazon
+    S3.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-sqs-java-extended-client-lib
+    - byte-buddy
+    - central-publishing-maven-plugin
+    - commons-logging
+    - junit-jupiter
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - payloadoffloading-common
+    - s3
+    - sqs
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedAsyncClient.java,
+    src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedAsyncClientBase.java, src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java,
+    src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClientBase.java'
+  setup_and_usage:
+  - 'Getting Started: * **Sign up for AWS** -- Before you begin, you need an AWS account. For more information about
+    creating an AWS account and retrieving your AWS credentials, see AWS Account and Credentials in the AWS SDK
+    for Java Developer Guide.'
+  - 'Getting Started: * **Sign up for Amazon SQS** -- Go to the Amazon SQS console to sign up for the service.'
+  - 'Getting Started: * **Minimum requirements** -- To use the sample application, you''ll need Java 7 (or later)
+    and Maven 3. For more information about the requirements, see the Getting Started section of the Amazon SQS
+    Developer Guide.'
+  - 'Getting Started: * **Download** -- Download the latest preview release or pick it up from Maven:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-sqs-java-extended-client-lib/blob/master/README.md
+  path: README.md
+  blob_sha: 9985c914dd1cb9c5bbd9b2ee283c3181fc69321c
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 34f3b0dd300a8e9c3e348fab829df8a4d958af80
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 278769
+- type: Git tree
+  status: captured
+  sha: 9415baf1939b65414a43cde430c015763f7d7ad8
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedAsyncClient.java
+  blob_sha: 7ebe3b8c5d2463020afcf2bd1b57e0d3e20dcedc
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedAsyncClientBase.java
+  blob_sha: e877a67eb4e94ca0cc96a4c4a322be2566c14da1
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java
+  blob_sha: 5b372a9ef8108deebdb11a3eb974fcf280a7f1e9
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClientBase.java
+  blob_sha: e6c69e2e40d97f79aa7eaa929e84a7ac3bdce09a
+  retrieved: true

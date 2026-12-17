@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:24:33+00:00'
+evidence_fingerprint: 4bfd7ef632d73de39c5bf84c49fa8ad1fa0d6e40dcc5d787f6de79663812242a
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/WeMM-Ecom
+  repository_id: 1462519757
+  url: https://github.com/Tencent/WeMM-Ecom
+  description: WeMM-Ecom is a family of multimodal foundation models by the WeChat Vision Team at Tencent, built
+    for frontier E-commerce understanding and SoTA general vision-language performance.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T10:07:35Z'
+  stars: 99
+  readme_url: https://github.com/Tencent/WeMM-Ecom/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ecec9e5a2aaca69b52421eceaa0ec7563b928f34
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - scripts/serve_llamacpp.sh
+  - scripts/serve_sglang.sh
+  - scripts/serve_vllm.sh
+  repository_tree:
+    status: captured
+    sha: caa3737addb6cb84f114f21059499d11da3ec86f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '&nbsp;|&nbsp;'
+  why_used: WeMM-Ecom is a family of multimodal foundation models by the WeChat Vision Team at Tencent, built for
+    frontier E-commerce understanding and SoTA general vision-language performance.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - openai
+    - pillow
+    - torch
+    - torchvision
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/serve_llamacpp.sh,
+    scripts/serve_sglang.sh, scripts/serve_vllm.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/WeMM-Ecom/blob/main/README.md
+  path: README.md
+  blob_sha: ecec9e5a2aaca69b52421eceaa0ec7563b928f34
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 7d4d9e52009352bd999f2b7551964fa06c1bc33a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 2388
+- type: Git tree
+  status: captured
+  sha: caa3737addb6cb84f114f21059499d11da3ec86f
+  truncated: false
+- type: source_file
+  path: scripts/serve_llamacpp.sh
+  blob_sha: 51cea7a9daf2847e650654d5a0793355902b31f4
+  retrieved: true
+- type: source_file
+  path: scripts/serve_sglang.sh
+  blob_sha: 1b524d50b08e941ab4977edd632f15676cc97a2e
+  retrieved: true
+- type: source_file
+  path: scripts/serve_vllm.sh
+  blob_sha: 84a6ed6aaefbf40e606aa4cda1931558bba79a34
+  retrieved: true

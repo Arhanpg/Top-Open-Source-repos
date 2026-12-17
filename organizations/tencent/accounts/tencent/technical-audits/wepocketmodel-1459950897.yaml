@@ -1,0 +1,156 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:32:55+00:00'
+evidence_fingerprint: aef233163d053b43b3a399c9d1c2d00f108e22e72983261aacab385292050d51
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/WePocketModel
+  repository_id: 1459950897
+  url: https://github.com/Tencent/WePocketModel
+  description: A compact, unified multimodal model family with a single shared vision–language backbone, built for
+    on-device and in-app intelligence.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T13:09:16Z'
+  stars: 1286
+  readme_url: https://github.com/Tencent/WePocketModel/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fbde10c7afe478e60ad5bb1d68a47f92947cf69a
+  manifest_paths:
+  - finetune/requirements.txt
+  - inference/requirements.txt
+  - demos/photo-finder/requirements.txt
+  - demos/pneumonia-assistant/requirements.txt
+  - demos/remote-sensing-localization/requirements.txt
+  - demos/screenshot-to-calendar/requirements.txt
+  source_files_inspected:
+  - demos/airgap-doc-rag/app.py
+  - demos/airgap-doc-rag/server.py
+  - demos/moments-grid/app.py
+  - demos/moments-grid/web/app.js
+  repository_tree:
+    status: captured
+    sha: 7d901593c3e7f5be091a1030b16ed49257f257ce
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: On-device AI applications rarely depend on a single capability. A personal assistant may need multimodal
+    retrieval to find local content, generation to understand and respond, and decision making to route the next
+    action. Deploying a separate specialist for each path duplicates vision encoders and language backbones, increasing
+    resident memory, system complexity and the cost of keeping intelligence always available on device.
+  why_used: A compact, unified multimodal model family with a single shared vision–language backbone, built for
+    on-device and in-app intelligence.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - Pillow
+    - accelerate
+    - faiss-cpu
+    - fastapi
+    - huggingface-hub
+    - huggingface_hub
+    - mlx
+    - mlx-lm
+    - mlx-vlm
+    - numpy
+    - peft
+    - pillow
+    - pillow-heif
+    - safetensors
+    - tensordict
+    - tokenizers
+    - torch
+    - torchvision
+    - transformers
+    - uvicorn
+    - verl
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demos/airgap-doc-rag/app.py,
+    demos/airgap-doc-rag/server.py, demos/moments-grid/app.py, demos/moments-grid/web/app.js'
+  setup_and_usage:
+  - 'Quick start: Clone the repository and create a Python 3.10–3.13 environment.'
+  - 'Quick start: git clone https://github.com/Tencent/WePocketModel'
+  - 'Quick start: source .venv/bin/activate'
+  - 'Quick start: Install the PyTorch build for your device. On NVIDIA GPUs, use the CUDA wheel index compatible
+    with your setup. This example uses CUDA 12.8.'
+  - 'Quick start: python -m pip install torch==2.10.0 torchvision==0.25.0 \'
+  - 'Quick start: --index-url https://download.pytorch.org/whl/cu128'
+  - 'Quick start: python -m pip install -r inference/requirements.txt'
+  - 'Quick start: bash examples/gpu/generation/run.sh single_text'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/WePocketModel/blob/main/README.md
+  path: README.md
+  blob_sha: fbde10c7afe478e60ad5bb1d68a47f92947cf69a
+  retrieved: true
+- type: manifest
+  path: finetune/requirements.txt
+  blob_sha: d6f6386e84cdce2a6f8805bb1a0798c291b01078
+  retrieved: true
+- type: manifest
+  path: inference/requirements.txt
+  blob_sha: ebb081c0f8518d58a09b4350dfdc29a993515320
+  retrieved: true
+- type: manifest
+  path: demos/photo-finder/requirements.txt
+  blob_sha: c4c0fa2ddaed1377a0ec2b1c6e14c4ae723a7269
+  retrieved: true
+- type: manifest
+  path: demos/pneumonia-assistant/requirements.txt
+  blob_sha: e45e2211442317c99fc8b538c4801a3be0a385fa
+  retrieved: true
+- type: manifest
+  path: demos/remote-sensing-localization/requirements.txt
+  blob_sha: e45e2211442317c99fc8b538c4801a3be0a385fa
+  retrieved: true
+- type: manifest
+  path: demos/screenshot-to-calendar/requirements.txt
+  blob_sha: fe0cab40106599008003934cc388942c3b029da2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 161322
+    C++: 4960
+    CMake: 1046
+    Shell: 867
+- type: Git tree
+  status: captured
+  sha: 7d901593c3e7f5be091a1030b16ed49257f257ce
+  truncated: false
+- type: source_file
+  path: demos/airgap-doc-rag/app.py
+  blob_sha: 8efd8ee05553174f28da0670e588abcacbf34a15
+  retrieved: true
+- type: source_file
+  path: demos/airgap-doc-rag/server.py
+  blob_sha: 90d3cfdf7daafff43024ac13225b8836b8b1673d
+  retrieved: true
+- type: source_file
+  path: demos/moments-grid/app.py
+  blob_sha: 919fffe1b8201652d1fd58a286bc9be7c08b2012
+  retrieved: true
+- type: source_file
+  path: demos/moments-grid/web/app.js
+  blob_sha: 8ff1aeee856f6597ca96ba35f450441c6af057cc
+  retrieved: true

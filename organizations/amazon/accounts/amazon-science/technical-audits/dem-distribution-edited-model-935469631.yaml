@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:19:29+00:00'
+evidence_fingerprint: 0dfb1a32cc6703ffd2bafbefe994c242c10cb24c7cfff404a69c68a04353acf5
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/dem-distribution-edited-model
+  repository_id: 935469631
+  url: https://github.com/amazon-science/dem-distribution-edited-model
+  description: 'This repository contains the code used for experiments from: DEM: Distribution Edited Model for
+    Training with Mixed Data Distributions'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-19T21:35:29Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/dem-distribution-edited-model/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 143d54f29c85df19fdbe74e85c93fec6d75cb7bb
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/dem/combinator.py
+  - src/dem/enums.py
+  - src/dem/eq_parser.py
+  repository_tree:
+    status: captured
+    sha: bd963ee52838e69af2befb82837f79b1fa661272
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the code used for experiments from: DEM: Distribution Edited Model for Training
+    with Mixed Data Distributions'
+  why_used: 'This repository contains the code used for experiments from: DEM: Distribution Edited Model for Training
+    with Mixed Data Distributions'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - huggingface-hub
+    - safetensors
+    - torch
+    - transformers
+    - typer
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/dem/__init__.py,
+    src/dem/combinator.py, src/dem/enums.py, src/dem/eq_parser.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/dem-distribution-edited-model/blob/main/README.md
+  path: README.md
+  blob_sha: 143d54f29c85df19fdbe74e85c93fec6d75cb7bb
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 546c3e536ded3c625f4fa3ff52d748f68d1569d3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 26747
+- type: Git tree
+  status: captured
+  sha: bd963ee52838e69af2befb82837f79b1fa661272
+  truncated: false
+- type: source_file
+  path: src/dem/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/dem/combinator.py
+  blob_sha: f47e2a54a3030132777c01f2efe290877a75186a
+  retrieved: true
+- type: source_file
+  path: src/dem/enums.py
+  blob_sha: 40007e95ddda49753056c4d9ae0fe3de41d2f0a5
+  retrieved: true
+- type: source_file
+  path: src/dem/eq_parser.py
+  blob_sha: 92621fce0ce5689ed0bc7b3a7d88985d36b5470b
+  retrieved: true

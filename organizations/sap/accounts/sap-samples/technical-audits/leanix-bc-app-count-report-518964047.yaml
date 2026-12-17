@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:32:38+00:00'
+evidence_fingerprint: a77c12d51b6e3415478a58c5ef642ae780649327fa5fc41f033e8ca1b0c1fd39
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/leanix-bc-app-count-report
+  repository_id: 518964047
+  url: https://github.com/SAP-samples/leanix-bc-app-count-report
+  description: Custom report for displaying related Application count on Business Capability, as a horizontal bar
+    chart
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-16T08:56:27Z'
+  stars: 1
+  readme_url: https://github.com/SAP-samples/leanix-bc-app-count-report/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bd15310f7c1571e963c0d5a561d7c29ff06e9ed5
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/composables/useReport.ts
+  - src/env.d.ts
+  - src/main.ts
+  - src/types.d.ts
+  repository_tree:
+    status: captured
+    sha: bef5d1175ea2d0de9a20e0045ceaccb45226e598
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Custom report that shows related Application Count to Business Capabilities, as a horizontal bar chart.
+  why_used: Custom report for displaying related Application count on Business Capability, as a horizontal bar chart
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Vue
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@leanix/reporting'
+    - '@rollup/plugin-graphql'
+    - '@types/lodash.debounce'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vitejs/plugin-vue'
+    - '@vue/compiler-sfc'
+    - apexcharts
+    - autoprefixer
+    - eslint
+    - eslint-config-standard
+    - eslint-plugin-import
+    - eslint-plugin-node
+    - eslint-plugin-promise
+    - eslint-plugin-vue
+    - graphql
+    - lodash.debounce
+    - postcss
+    - tailwindcss
+    - typescript
+    - vite
+    - vite-plugin-lxr
+    - vue
+    - vue-tsc
+    - vue3-apexcharts
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/composables/useReport.ts,
+    src/env.d.ts, src/main.ts, src/types.d.ts'
+  setup_and_usage:
+  - 'Installation: 1. Clone the project repository into your computer using the following command:'
+  - 'Installation: git clone git@github.com:leanix-public/bc-app-count-report.git'
+  - 'Installation: 2. Switch into the project folder and install the dependencies with npm install'
+  - 'Installation: 3. Create a lxr.json file with the following content:'
+  - 'Installation: "host": "your leanix workspace instance, e.g. app.leanix.net",'
+  - 'Installation: "apitoken": "your api token"'
+  - 'Installation: 4. Upload the report into your workspace using the following command:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/leanix-bc-app-count-report/blob/master/README.md
+  path: README.md
+  blob_sha: bd15310f7c1571e963c0d5a561d7c29ff06e9ed5
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: a8ce7a14c2e78e947ff2888cd1192fdba8bbfdda
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 6763
+    Vue: 1398
+    JavaScript: 1034
+    HTML: 347
+- type: Git tree
+  status: captured
+  sha: bef5d1175ea2d0de9a20e0045ceaccb45226e598
+  truncated: false
+- type: source_file
+  path: src/composables/useReport.ts
+  blob_sha: 28cbecb2ef383a05ae97f2111020ececf2b78c15
+  retrieved: true
+- type: source_file
+  path: src/env.d.ts
+  blob_sha: ab0b9c30c8703e02335ca76a4846ac5cb11f113e
+  retrieved: true
+- type: source_file
+  path: src/main.ts
+  blob_sha: 32c365f549ba3195290f469554fe4474e4845db0
+  retrieved: true
+- type: source_file
+  path: src/types.d.ts
+  blob_sha: 96fb978fecd0c87e1b19d32134e537a5c7ba3cc3
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-17T09:06:14+00:00
+Updated: 2026-12-17T19:37:15+00:00
 
 ## Status counts
 
-- evidence_only: 161
+- evidence_only: 171
 
 ## Repository dossiers
 
@@ -168,6 +168,16 @@ Updated: 2026-12-17T09:06:14+00:00
 | azure-purview-starter-kit-398489003 | evidence_only | [azure-purview-starter-kit-398489003.md](azure-purview-starter-kit-398489003.md) | [azure-purview-starter-kit-398489003.yaml](azure-purview-starter-kit-398489003.yaml) |
 | azure-resource-manager-mcp-1143715077 | evidence_only | [azure-resource-manager-mcp-1143715077.md](azure-resource-manager-mcp-1143715077.md) | [azure-resource-manager-mcp-1143715077.yaml](azure-resource-manager-mcp-1143715077.yaml) |
 | azure-sentinel-145183271 | evidence_only | [azure-sentinel-145183271.md](azure-sentinel-145183271.md) | [azure-sentinel-145183271.yaml](azure-sentinel-145183271.yaml) |
+| azure-sentinel-byoml-213768049 | evidence_only | [azure-sentinel-byoml-213768049.md](azure-sentinel-byoml-213768049.md) | [azure-sentinel-byoml-213768049.yaml](azure-sentinel-byoml-213768049.yaml) |
+| azure-sentinel-notebooks-212628259 | evidence_only | [azure-sentinel-notebooks-212628259.md](azure-sentinel-notebooks-212628259.md) | [azure-sentinel-notebooks-212628259.yaml](azure-sentinel-notebooks-212628259.yaml) |
+| azure-siterecovery-934084530 | evidence_only | [azure-siterecovery-934084530.md](azure-siterecovery-934084530.md) | [azure-siterecovery-934084530.yaml](azure-siterecovery-934084530.yaml) |
+| azure-spring-apps-207249235 | evidence_only | [azure-spring-apps-207249235.md](azure-spring-apps-207249235.md) | [azure-spring-apps-207249235.yaml](azure-spring-apps-207249235.yaml) |
+| azure-tdsp-projecttemplate-67831444 | evidence_only | [azure-tdsp-projecttemplate-67831444.md](azure-tdsp-projecttemplate-67831444.md) | [azure-tdsp-projecttemplate-67831444.yaml](azure-tdsp-projecttemplate-67831444.yaml) |
+| azure-tdsp-utilities-67831414 | evidence_only | [azure-tdsp-utilities-67831414.md](azure-tdsp-utilities-67831414.md) | [azure-tdsp-utilities-67831414.yaml](azure-tdsp-utilities-67831414.yaml) |
+| azure-verified-modules-660211576 | evidence_only | [azure-verified-modules-660211576.md](azure-verified-modules-660211576.md) | [azure-verified-modules-660211576.yaml](azure-verified-modules-660211576.yaml) |
+| azure-verified-modules-grept-716896931 | evidence_only | [azure-verified-modules-grept-716896931.md](azure-verified-modules-grept-716896931.md) | [azure-verified-modules-grept-716896931.yaml](azure-verified-modules-grept-716896931.yaml) |
+| azure-websites-migration-tool-34143376 | evidence_only | [azure-websites-migration-tool-34143376.md](azure-websites-migration-tool-34143376.md) | [azure-websites-migration-tool-34143376.yaml](azure-websites-migration-tool-34143376.yaml) |
+| azure-workload-backup-troubleshooting-scripts-394279052 | evidence_only | [azure-workload-backup-troubleshooting-scripts-394279052.md](azure-workload-backup-troubleshooting-scripts-394279052.md) | [azure-workload-backup-troubleshooting-scripts-394279052.yaml](azure-workload-backup-troubleshooting-scripts-394279052.yaml) |
 | azverify-1198321564 | evidence_only | [azverify-1198321564.md](azverify-1198321564.md) | [azverify-1198321564.yaml](azverify-1198321564.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

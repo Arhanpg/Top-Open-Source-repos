@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:17:22+00:00'
+evidence_fingerprint: 60fa3a72bbe2e2eb430a1df3eec4c11df93c545a55b440c87b79e80cae857bbd
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-sns-python-extended-client-lib
+  repository_id: 551672686
+  url: https://github.com/awslabs/amazon-sns-python-extended-client-lib
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-24T08:19:04Z'
+  stars: 20
+  readme_url: https://github.com/awslabs/amazon-sns-python-extended-client-lib/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9a0ff3df22514aeb5b159b3048013ac2ad0331e9
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  source_files_inspected:
+  - src/sns_extended_client/__init__.py
+  - src/sns_extended_client/exceptions.py
+  - src/sns_extended_client/session.py
+  - test_integ/__init__.py
+  repository_tree:
+    status: captured
+    sha: 227e23c9c5f72ca1564a9c0a053e460a10104d1d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: pip install amazon-sns-extended-client
+  why_used: pip install amazon-sns-extended-client
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/sns_extended_client/__init__.py,
+    src/sns_extended_client/exceptions.py, src/sns_extended_client/session.py, test_integ/__init__.py'
+  setup_and_usage:
+  - 'Getting Started: * **Sign up for AWS** -- Before you begin, you need an AWS account. For more information about
+    creating an AWS account, see create and activate aws account.'
+  - 'Getting Started: * **Minimum requirements** -- Python 3.x (or later) and pip'
+  - 'Getting Started: * **Download** -- Download the latest preview release or pick it up from pip:'
+  - 'Getting Started: pip install amazon-sns-extended-client'
+  limitations:
+  - 'Additional attributes available on boto3 SNS client, Topic and PlatformEndpoint objects.: * large_payload_support
+    -- the S3 bucket name that will store large messages.'
+  - 'Additional attributes available on boto3 SNS client, Topic and PlatformEndpoint objects.: * use_legacy_attribute
+    -- if True, then all published messages use the Legacy reserved message attribute (SQSLargePayloadSize) instead
+    of the current reserved message attribute (ExtendedPayloadSize).'
+  - 'Additional attributes available on boto3 SNS client, Topic and PlatformEndpoint objects.: * message_size_threshold
+    -- the threshold for storing the message in the large messages bucket. Cannot be less than 0 or greater than
+    262144. Defaults to 262144.'
+  - 'Additional attributes available on boto3 SNS client, Topic and PlatformEndpoint objects.: * always_through_s3
+    -- if True, then all messages will be serialized to S3. Defaults to False'
+  - 'Additional attributes available on boto3 SNS client, Topic and PlatformEndpoint objects.: * s3_client -- the
+    boto3 S3 client object to use to store objects to S3. Use this if you want to control the S3 client (for example,
+    custom S3 config or credentials). Defaults to boto3.client("s3") on first use if not previously set.'
+  - 'boto SNS.PlatformEndpoint resource: resource = boto3.resource(''sns'')'
+  - 'boto SNS.PlatformEndpoint resource: platform_endpoint = resource.PlatformEndpoint(''endpoint-arn'')'
+  - 'boto SNS.PlatformEndpoint resource: platform_endpoint.large_payload_support = ''my-bucket-name'''
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-sns-python-extended-client-lib/blob/main/README.md
+  path: README.md
+  blob_sha: 9a0ff3df22514aeb5b159b3048013ac2ad0331e9
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 9cabe2d4836258225363eb5048b609f4eba762a1
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 490bcf98bebe7cf98883a7b5ffd18c34cb39219d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 54532
+    Makefile: 823
+- type: Git tree
+  status: captured
+  sha: 227e23c9c5f72ca1564a9c0a053e460a10104d1d
+  truncated: false
+- type: source_file
+  path: src/sns_extended_client/__init__.py
+  blob_sha: 79c3f2efc1a2c9c3338857dc48fa3bb434cb54f0
+  retrieved: true
+- type: source_file
+  path: src/sns_extended_client/exceptions.py
+  blob_sha: fda7b97d4e5145bacbca4aa1a6c6b0c85e3b442b
+  retrieved: true
+- type: source_file
+  path: src/sns_extended_client/session.py
+  blob_sha: c8c5bbc398ae0893b752f9726726f81f916b6a72
+  retrieved: true
+- type: source_file
+  path: test_integ/__init__.py
+  blob_sha: a0bed63cb9ea3a8fe6049d5e54e0d5ad75c7cd32
+  retrieved: true

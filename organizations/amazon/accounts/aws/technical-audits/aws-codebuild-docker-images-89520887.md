@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T02:54:28+00:00
+- Generated: 2026-12-17T19:11:18+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws/aws-codebuild-docker-images/blob/master/README.md
-- README SHA: 457df342c57621e2c73c5daf52886d975f5cae5f
+- README SHA: 0698091169bd3c1124af515a10b23e18827d3e77
 - Manifests: Makefile, al-lambda/aarch64/corretto11/Dockerfile, al-lambda/aarch64/corretto17/Dockerfile, al-lambda/aarch64/corretto21/Dockerfile, al-lambda/aarch64/corretto25/Dockerfile, al-lambda/aarch64/dotnet10/Dockerfile
 - Sampled source files: al/aarch64/standard/3.0/dockerd-entrypoint.sh, al/aarch64/standard/4.0/dockerd-entrypoint.sh, al/x86_64/standard/5.0/dockerd-entrypoint.sh, al/x86_64/standard/6.0/dockerd-entrypoint.sh
 - Git tree state: captured
-- Evidence fingerprint: a42225ffd88c7051aec5f22475b257ece966d25aaf3f0ed2d1979995161f3a6d
+- Evidence fingerprint: def28c3cf98e67b3427fb3be2cfb08fe31433fe9405e34d2235ce86c2b25a64a
 
 ## Unverified / unknown
 

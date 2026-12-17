@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:27:49+00:00'
+evidence_fingerprint: 169d5bc1610973fcac5a9683c5efd524caf7d3ac93bb063eb313c76324d9475a
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/dimension-extraction-dataset
+  repository_id: 560364358
+  url: https://github.com/amazon-science/dimension-extraction-dataset
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-03T10:00:20Z'
+  stars: 7
+  readme_url: https://github.com/amazon-science/dimension-extraction-dataset/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2196cfca1ac8c245d80c8bbf83838a679db71a5d
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: b98e20daa9ad076b08781859d6f50d601a123427
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This dataset contains the golden finetuning and test dataset (BBC_GDS) used in the paper D-Extract:
+    Extracting Dimensional Attributes from Product Images, published at WACV 2023. The dataset (final_dim_extract_data.csv)
+    contains 69 product types (PTs) with approximately 150 training images and 50 test images for each PT. For each
+    image datapoint, we provide all available manually annotated values in the image in both metric and imperial
+    units (if available in the image). The relevant attributes for each product type are described in the PT_metadata.csv
+    file. Each datapoint is provided with its image link instead of the original link due to copyright.'
+  why_used: 'This dataset contains the golden finetuning and test dataset (BBC_GDS) used in the paper D-Extract:
+    Extracting Dimensional Attributes from Product Images, published at WACV 2023. The dataset (final_dim_extract_data.csv)
+    contains 69 product types (PTs) with approximately 150 training images and 50 test images for each PT. For each
+    image datapoint, we provide all available manually annotated values in the image in both metric and imperial
+    units (if available in the image). The relevant attributes for each product type are described in the PT_metadata.csv
+    file. Each datapoint is provided with its image link instead of the original link due to copyright.'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/dimension-extraction-dataset/blob/main/README.md
+  path: README.md
+  blob_sha: 2196cfca1ac8c245d80c8bbf83838a679db71a5d
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: b98e20daa9ad076b08781859d6f50d601a123427
+  truncated: false

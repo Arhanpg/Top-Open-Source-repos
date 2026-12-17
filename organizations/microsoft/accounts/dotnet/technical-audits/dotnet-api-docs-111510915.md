@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T02:49:50+00:00
+- Generated: 2026-12-17T19:26:28+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: snippets/cpp/VS_Snippets_CLR/AppDomainInitializer/cpp/makefile, snippets/cpp/VS_Snippets_CLR/ArgumentException/cpp/makefile, snippets/cpp/VS_Snippets_CLR/AssemblyBuilder_DefineUnmanagedResource/CPP/makefile, snippets/cpp/VS_Snippets_CLR/AssemblyBuilder_DefineUnmanagedResource2/CPP/makefile, snippets/cpp/VS_Snippets_CLR/AssemblyDelaySignAttribute/cpp/makefile, snippets/cpp/VS_Snippets_CLR/AssemblyName_KeyPair/CPP/makefile
 - Sampled source files: snippets/csharp/System.Net.Sockets/TcpListener/Server/source.cs, snippets/csharp/VS_Snippets_CFX/poxsample/cs/server/messagebasedcustomerservice.cs, .github/workflows/dependencies/run-dotnet-whatsnew.sh, snippets/cpp/System/String/.ctor/sbyte_ctor1.cpp
 - Git tree state: captured
-- Evidence fingerprint: c2dc0541580999c7c52587cc913b9d4eabcfbafda3d4615071db5856c573d2d0
+- Evidence fingerprint: 8af156d9ea334c63139a9588bef9db02e43435c87685a218e4ee93009cae433e
 
 ## Unverified / unknown
 

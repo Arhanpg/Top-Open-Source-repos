@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-12T17:18:42+00:00'
-evidence_fingerprint: 6d5fc97fb33f1a87c45a13ac789f6de8c7c88d5f718fe4cba3a85428c9763e7f
+generated_at: '2026-12-17T19:30:46+00:00'
+evidence_fingerprint: bcd0a0e027e7a02c5d4aa0572bdb31e09d6ed8966bc902d809f6b956ba2a424c
 repository_metadata:
   company: Amazon
   account: aws
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-05T03:15:27Z'
+  pushed_at: '2026-12-12T03:09:01Z'
   stars: 42
   readme_url: https://github.com/aws/aws-database-encryption-sdk-dynamodb/blob/main/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - test-server/rust-v1-server/src/main.rs
   repository_tree:
     status: captured
-    sha: 758dd045d70a8313e44d60ac8c0aa8b3b8410450
+    sha: 1ea78a4699694e80ecc3cdddc931642313880148
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -110,17 +110,17 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: test-server/java-v3-server/build.gradle.kts
-  blob_sha: bb4f7c27bf62e4d6a9dc053e991def6a4e92bc6f
+  blob_sha: 367178dbee9ec731afbe67982172d9b85930cb68
   retrieved: true
 - type: manifest
   path: test-server/rust-v1-server/Cargo.toml
-  blob_sha: 593beb1c84efed2d70f7c326420078759bd7b11e
+  blob_sha: 454b8eccd4ddfaa9abff442429bd315550bf030b
   retrieved: true
 - type: GitHub Languages API
   values:
     Rust: 19939117
     C#: 2199833
-    Java: 1981812
+    Java: 1980493
     Dafny: 1588117
     Smithy: 80102
     Go: 52348
@@ -130,7 +130,7 @@ evidence_sources:
     Shell: 6703
 - type: Git tree
   status: captured
-  sha: 758dd045d70a8313e44d60ac8c0aa8b3b8410450
+  sha: 1ea78a4699694e80ecc3cdddc931642313880148
   truncated: false
 - type: source_file
   path: db-esdk-performance-testing/benchmarks/rust/src/main.rs
@@ -146,5 +146,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: test-server/rust-v1-server/src/main.rs
-  blob_sha: c6f91e5d5d8dc910b03ef4ee842db948fa580257
+  blob_sha: 2ff041d351e6e97c3ad09d2156baa0f8f47f1c64
   retrieved: true

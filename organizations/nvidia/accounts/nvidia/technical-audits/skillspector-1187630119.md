@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T09:10:18+00:00
+- Generated: 2026-12-17T19:12:54+00:00
 
 ## Project purpose
 
@@ -52,12 +52,12 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 
 - Installation: > **Open-source software notice:** This project will download and install additional third-party open source software projects. Review the license terms of these open source projects before use.
 - Installation: Use **Python 3.12 or 3.13** for installation with prebuilt YARA wheels on supported
-- Installation: platforms. The examples below select 3.13 explicitly; see the
+- Installation: platforms. The examples below select 3.13 explicitly. See the
 - Installation: Python installation notes for newer interpreters.
-- Installation: For source installs, create and activate a virtual environment first (all make
-- Installation: targets assume the venv is active). Use **uv** or **pip**; the Makefile uses uv
-- Installation: if available, otherwise pip.
-- Installation: Once a release is available on PyPI,
+- Python installation notes: The package declares Python >=3.12,<3.16 in pyproject.toml.
+- Python installation notes: That range does not guarantee prebuilt wheels for every dependency and platform.
+- Python installation notes: yara-python 4.5.4 on PyPI
+- Python installation notes: provides CPython 3.12/3.13 wheels, but no CPython 3.14/3.15 wheels. Installing it
 
 ## Limitations and caveats
 
@@ -73,11 +73,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA/SkillSpector/blob/main/README.md
-- README SHA: 8ec2e9ced08ca1305c908126002e6c1be60394b7
+- README SHA: 85d5f6b3c90431806fa6b8c409dbd3b3e634c8f5
 - Manifests: Dockerfile, Makefile, package.json, pyproject.toml
 - Sampled source files: src/skillspector/__init__.py, src/skillspector/_workflow_warnings.py, src/skillspector/allowed_tools.py, src/skillspector/baseline_tokens.py
 - Git tree state: captured
-- Evidence fingerprint: a0c1e7cef5cc85d5dddcc71ac4d1e058d7929cc27643e2b731d8495011906ad4
+- Evidence fingerprint: 567f8e1067dbc71d40bf3c7bcf5259d72aa7d540c763b59be06577443914fdfe
 
 ## Unverified / unknown
 

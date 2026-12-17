@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-17T09:06:12+00:00
+Updated: 2026-12-17T19:37:25+00:00
 
 ## Status counts
 
-- evidence_only: 179
+- evidence_only: 189
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -109,6 +109,16 @@ Updated: 2026-12-17T09:06:12+00:00
 | alu-api-888883628 | evidence_only | [alu-api-888883628.md](alu-api-888883628.md) | [alu-api-888883628.yaml](alu-api-888883628.yaml) |
 | amber-157452897 | evidence_only | [amber-157452897.md](amber-157452897.md) | [amber-157452897.yaml](amber-157452897.yaml) |
 | amot-718668385 | evidence_only | [amot-718668385.md](amot-718668385.md) | [amot-718668385.yaml](amot-718668385.yaml) |
+| amp-client-id-library-104796968 | evidence_only | [amp-client-id-library-104796968.md](amp-client-id-library-104796968.md) | [amp-client-id-library-104796968.yaml](amp-client-id-library-104796968.yaml) |
+| amp-pwa-demo-85561766 | evidence_only | [amp-pwa-demo-85561766.md](amp-pwa-demo-85561766.md) | [amp-pwa-demo-85561766.yaml](amp-pwa-demo-85561766.yaml) |
+| amp-toolbox-141689176 | evidence_only | [amp-toolbox-141689176.md](amp-toolbox-141689176.md) | [amp-toolbox-141689176.yaml](amp-toolbox-141689176.yaml) |
+| amss-91360018 | evidence_only | [amss-91360018.md](amss-91360018.md) | [amss-91360018.yaml](amss-91360018.yaml) |
+| amt-forensics-107187106 | evidence_only | [amt-forensics-107187106.md](amt-forensics-107187106.md) | [amt-forensics-107187106.yaml](amt-forensics-107187106.yaml) |
+| analytics-audience-automation-tool-315255481 | evidence_only | [analytics-audience-automation-tool-315255481.md](analytics-audience-automation-tool-315255481.md) | [analytics-audience-automation-tool-315255481.yaml](analytics-audience-automation-tool-315255481.yaml) |
+| analytics-settings-database-438094761 | evidence_only | [analytics-settings-database-438094761.md](analytics-settings-database-438094761.md) | [analytics-settings-database-438094761.yaml](analytics-settings-database-438094761.yaml) |
+| android-arscblamer-55993624 | evidence_only | [android-arscblamer-55993624.md](android-arscblamer-55993624.md) | [android-arscblamer-55993624.yaml](android-arscblamer-55993624.yaml) |
+| android-auto-companion-android-415118653 | evidence_only | [android-auto-companion-android-415118653.md](android-auto-companion-android-415118653.md) | [android-auto-companion-android-415118653.yaml](android-auto-companion-android-415118653.yaml) |
+| android-auto-companion-app-468166326 | evidence_only | [android-auto-companion-app-468166326.md](android-auto-companion-app-468166326.md) | [android-auto-companion-app-468166326.yaml](android-auto-companion-app-468166326.yaml) |
 | androidforegroundcompat-214567896 | manual_reviewed | [androidforegroundcompat-214567896.md](androidforegroundcompat-214567896.md) | [androidforegroundcompat-214567896.yaml](androidforegroundcompat-214567896.yaml) |
 | appspeedindex-27512198 | evidence_only | [appspeedindex-27512198.md](appspeedindex-27512198.md) | [appspeedindex-27512198.yaml](appspeedindex-27512198.yaml) |
 | appupdatetrackerlib-51965847 | evidence_only | [appupdatetrackerlib-51965847.md](appupdatetrackerlib-51965847.md) | [appupdatetrackerlib-51965847.yaml](appupdatetrackerlib-51965847.yaml) |

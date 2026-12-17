@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-17T09:06:16+00:00
+Updated: 2026-12-17T19:37:24+00:00
 
 ## Status counts
 
-- evidence_only: 166
+- evidence_only: 175
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -151,13 +151,22 @@ Updated: 2026-12-17T09:06:16+00:00
 | alphahunt-1082203488 | evidence_only | [alphahunt-1082203488.md](alphahunt-1082203488.md) | [alphahunt-1082203488.yaml](alphahunt-1082203488.yaml) |
 | aly-profile-831248195 | insufficient_evidence | [aly-profile-831248195.md](aly-profile-831248195.md) | [aly-profile-831248195.yaml](aly-profile-831248195.yaml) |
 | alympics-718418838 | evidence_only | [alympics-718418838.md](alympics-718418838.md) | [alympics-718418838.yaml](alympics-718418838.yaml) |
+| ambaribasedhadoopexporter-178167716 | evidence_only | [ambaribasedhadoopexporter-178167716.md](ambaribasedhadoopexporter-178167716.md) | [ambaribasedhadoopexporter-178167716.yaml](ambaribasedhadoopexporter-178167716.yaml) |
+| americas-power-platform-global-black-belts-393157014 | evidence_only | [americas-power-platform-global-black-belts-393157014.md](americas-power-platform-global-black-belts-393157014.md) | [americas-power-platform-global-black-belts-393157014.yaml](americas-power-platform-global-black-belts-393157014.yaml) |
 | aml-interpret-usecases-268601883 | evidence_only | [aml-interpret-usecases-268601883.md](aml-interpret-usecases-268601883.md) | [aml-interpret-usecases-268601883.yaml](aml-interpret-usecases-268601883.yaml) |
 | amlsdkrmodelsoperationalization-176307089 | evidence_only | [amlsdkrmodelsoperationalization-176307089.md](amlsdkrmodelsoperationalization-176307089.md) | [amlsdkrmodelsoperationalization-176307089.yaml](amlsdkrmodelsoperationalization-176307089.yaml) |
 | amlworkshop-87104276 | evidence_only | [amlworkshop-87104276.md](amlworkshop-87104276.md) | [amlworkshop-87104276.yaml](amlworkshop-87104276.yaml) |
 | amos-468583421 | evidence_only | [amos-468583421.md](amos-468583421.md) | [amos-468583421.yaml](amos-468583421.yaml) |
 | amrl-iclr2020-541764530 | evidence_only | [amrl-iclr2020-541764530.md](amrl-iclr2020-541764530.md) | [amrl-iclr2020-541764530.yaml](amrl-iclr2020-541764530.yaml) |
+| analysis-framework-for-tvm-218381625 | evidence_only | [analysis-framework-for-tvm-218381625.md](analysis-framework-for-tvm-218381625.md) | [analysis-framework-for-tvm-218381625.yaml](analysis-framework-for-tvm-218381625.yaml) |
+| analysis-services-75332122 | evidence_only | [analysis-services-75332122.md](analysis-services-75332122.md) | [analysis-services-75332122.yaml](analysis-services-75332122.yaml) |
+| analytics-hub-1172950464 | evidence_only | [analytics-hub-1172950464.md](analytics-hub-1172950464.md) | [analytics-hub-1172950464.yaml](analytics-hub-1172950464.yaml) |
+| analytics-with-microsoft-fabric-data-to-ai-powered-insights-1233349176 | evidence_only | [analytics-with-microsoft-fabric-data-to-ai-powered-insights-1233349176.md](analytics-with-microsoft-fabric-data-to-ai-powered-insights-1233349176.md) | [analytics-with-microsoft-fabric-data-to-ai-powered-insights-1233349176.yaml](analytics-with-microsoft-fabric-data-to-ai-powered-insights-1233349176.yaml) |
+| anameta-642456490 | evidence_only | [anameta-642456490.md](anameta-642456490.md) | [anameta-642456490.yaml](anameta-642456490.yaml) |
+| anantharekha-227141824 | evidence_only | [anantharekha-227141824.md](anantharekha-227141824.md) | [anantharekha-227141824.yaml](anantharekha-227141824.yaml) |
 | ance-269444008 | evidence_only | [ance-269444008.md](ance-269444008.md) | [ance-269444008.yaml](ance-269444008.yaml) |
 | andor-1383063073 | evidence_only | [andor-1383063073.md](andor-1383063073.md) | [andor-1383063073.yaml](andor-1383063073.yaml) |
+| angara-50737436 | evidence_only | [angara-50737436.md](angara-50737436.md) | [angara-50737436.yaml](angara-50737436.yaml) |
 | anz2026ppbootcamp-1337882981 | evidence_only | [anz2026ppbootcamp-1337882981.md](anz2026ppbootcamp-1337882981.md) | [anz2026ppbootcamp-1337882981.yaml](anz2026ppbootcamp-1337882981.yaml) |
 | aocoptimizer-jl-943227341 | evidence_only | [aocoptimizer-jl-943227341.md](aocoptimizer-jl-943227341.md) | [aocoptimizer-jl-943227341.yaml](aocoptimizer-jl-943227341.yaml) |
 | apron-635973409 | evidence_only | [apron-635973409.md](apron-635973409.md) | [apron-635973409.yaml](apron-635973409.yaml) |

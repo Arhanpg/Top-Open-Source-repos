@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:36:54+00:00'
+evidence_fingerprint: 24d6de74f09e3db8b9a6664cc9fbd12677925ca9358ab6abf43d3ba47907e1cc
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-play-experimental
+  repository_id: 951586417
+  url: https://github.com/apple/swift-play-experimental
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-25T17:42:27Z'
+  stars: 129
+  readme_url: https://github.com/apple/swift-play-experimental/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 983882f915aa7f523d8019ad224a53ff97f26cf3
+  manifest_paths:
+  - CMakeLists.txt
+  - Sources/CMakeLists.txt
+  - Sources/PlaygroundMacros/CMakeLists.txt
+  - Sources/Playgrounds/CMakeLists.txt
+  source_files_inspected:
+  - Package.swift
+  - Sources/PlaygroundMacros/PlaygroundMacro.swift
+  - Sources/PlaygroundMacros/PlaygroundMacrosMain.swift
+  - Sources/Playgrounds/Discoverable/PlaygroundContent+Discoverable.swift
+  repository_tree:
+    status: captured
+    sha: 45fd5d7248a07b24be58edbcb582c16048cd1f40
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This source file is part of the Swift Play Experimental open source project
+  why_used: This source file is part of the Swift Play Experimental open source project
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/PlaygroundMacros/PlaygroundMacro.swift,
+    Sources/PlaygroundMacros/PlaygroundMacrosMain.swift, Sources/Playgrounds/Discoverable/PlaygroundContent+Discoverable.swift'
+  setup_and_usage: []
+  limitations:
+  - 'Cross-platform support: macOS, Linux and Windows are currently supported.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-play-experimental/blob/main/README.md
+  path: README.md
+  blob_sha: 983882f915aa7f523d8019ad224a53ff97f26cf3
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: e2097b3c0d3c01cba54b69104a98d37a058640d5
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: 52774cc990a0df856e476cf0b906f24b70a8f7b1
+  retrieved: true
+- type: manifest
+  path: Sources/PlaygroundMacros/CMakeLists.txt
+  blob_sha: 14c4d82484880eed29ebacf162b3c10b32b7d1a4
+  retrieved: true
+- type: manifest
+  path: Sources/Playgrounds/CMakeLists.txt
+  blob_sha: d17273ee2f69e0f2210e7b433ff357fabf6810f0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 64858
+    CMake: 18300
+- type: Git tree
+  status: captured
+  sha: 45fd5d7248a07b24be58edbcb582c16048cd1f40
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 6cee402e3187bc4eda0c1852ec2c10886c0525b4
+  retrieved: true
+- type: source_file
+  path: Sources/PlaygroundMacros/PlaygroundMacro.swift
+  blob_sha: 43e5a1c562e2c6cba096cd534e5104186ebc60a3
+  retrieved: true
+- type: source_file
+  path: Sources/PlaygroundMacros/PlaygroundMacrosMain.swift
+  blob_sha: 8375b03f47e906dfeca92008c88f6f11c853ad18
+  retrieved: true
+- type: source_file
+  path: Sources/Playgrounds/Discoverable/PlaygroundContent+Discoverable.swift
+  blob_sha: d4c51760766145e0b938347992ce77add03d9d32
+  retrieved: true

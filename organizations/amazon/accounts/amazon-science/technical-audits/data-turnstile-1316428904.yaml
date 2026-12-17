@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:11:10+00:00'
+evidence_fingerprint: c53aa3a6b9472152784879094e51b2d66c4823ddbf3242dfdd8de479d449d909
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/data-turnstile
+  repository_id: 1316428904
+  url: https://github.com/amazon-science/data-turnstile
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-24T08:28:07Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/data-turnstile/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ca115a8aa637648af6b7a25201599507bcef3cba
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - turnstile/core/__init__.py
+  - turnstile/core/api_library.py
+  - turnstile/core/data_generation.py
+  - turnstile/core/errors.py
+  repository_tree:
+    status: captured
+    sha: 982cd5193eaab0c89b44bdf507257da410a67b2f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A scalable open framework for generating synthetic function-calling training data. Given API definitions,
+    Turnstile generates multi-turn interactions where an AI assistant reasons about user requests, selects appropriate
+    APIs, and handles real-world complexities — authentication, errors, parallel calls, and multi-step workflows.
+  why_used: A scalable open framework for generating synthetic function-calling training data. Given API definitions,
+    Turnstile generates multi-turn interactions where an AI assistant reasons about user requests, selects appropriate
+    APIs, and handles real-world complexities — authentication, errors, parallel calls, and multi-step workflows.
+  core_features:
+  - name: '**Config-driven:** YAML controls everything — APIs, templates, personas, sampling params.'
+    description: '**Config-driven:** YAML controls everything — APIs, templates, personas, sampling params.'
+    evidence:
+    - README.md#Features
+  - name: '**Extensible:** Add new domains by providing API definitions + interaction templates.'
+    description: '**Extensible:** Add new domains by providing API definitions + interaction templates.'
+    evidence:
+    - README.md#Features
+  - name: '**Quality-aware:** Per-role validation catches hallucinations, schema violations, and structural errors
+      during generation. Failed roles are retried with error c'
+    description: '**Quality-aware:** Per-role validation catches hallucinations, schema violations, and structural
+      errors during generation. Failed roles are retried with error context.'
+    evidence:
+    - README.md#Features
+  - name: '**Scalable:** Multi-server vLLM support for parallel generation across GPUs.'
+    description: '**Scalable:** Multi-server vLLM support for parallel generation across GPUs.'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - pyyaml
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: turnstile/core/__init__.py,
+    turnstile/core/api_library.py, turnstile/core/data_generation.py, turnstile/core/errors.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/data-turnstile/blob/main/README.md
+  path: README.md
+  blob_sha: ca115a8aa637648af6b7a25201599507bcef3cba
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 8f6edb69942bb1bda87dad955f04bb889b52db65
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 201929
+- type: Git tree
+  status: captured
+  sha: 982cd5193eaab0c89b44bdf507257da410a67b2f
+  truncated: false
+- type: source_file
+  path: turnstile/core/__init__.py
+  blob_sha: bdecfaad56a0904cb1ae15595ad6996745cd6884
+  retrieved: true
+- type: source_file
+  path: turnstile/core/api_library.py
+  blob_sha: 33434154adcc68d395877f103d69ddea3efe7dee
+  retrieved: true
+- type: source_file
+  path: turnstile/core/data_generation.py
+  blob_sha: a0a1771893f8cf649f62776b2430d6d9c0037e6c
+  retrieved: true
+- type: source_file
+  path: turnstile/core/errors.py
+  blob_sha: c73662b2cdcf259aae33190e9d56bb9c5c399d1a
+  retrieved: true

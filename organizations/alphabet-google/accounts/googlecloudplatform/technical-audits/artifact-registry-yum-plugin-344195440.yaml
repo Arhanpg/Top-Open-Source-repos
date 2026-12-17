@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:30:22+00:00'
+evidence_fingerprint: 5a65cade5502b43d6016e64f74d5476865a7ffe0ece2c512d9255f32f86f45e6
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/artifact-registry-yum-plugin
+  repository_id: 344195440
+  url: https://github.com/GoogleCloudPlatform/artifact-registry-yum-plugin
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-30T17:32:43Z'
+  stars: 8
+  readme_url: https://github.com/GoogleCloudPlatform/artifact-registry-yum-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fea84e1cc8770b5b331c56f4bfda4ffb4cab34d4
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - cmd/ar-token/main.go
+  - dnf/artifact-registry.py
+  - yum/artifact-registry.py
+  repository_tree:
+    status: captured
+    sha: d54db474151230c91d1a423d0b81ef6c6ba9d066
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains plugins for the YUM and DNF package tools which add support for accessing authenticated
+    Artifact Registry repositories.
+  why_used: This repository contains plugins for the YUM and DNF package tools which add support for accessing authenticated
+    Artifact Registry repositories.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Go
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/ar-token/main.go,
+    dnf/artifact-registry.py, yum/artifact-registry.py'
+  setup_and_usage:
+  - 'Configuration and usage: These plugins enable authenticated access to'
+  - 'Configuration and usage: repositories. After installing the appropriate yum'
+  - 'Configuration and usage: or dnf plugin, add the definition for your'
+  - 'Configuration and usage: repository following the'
+  - 'Configuration and usage: official instructions.'
+  - 'Configuration and usage: By default, the plugin will attempt to detect and'
+  - 'Configuration and usage: use application default credentials as documented'
+  - 'Configuration and usage: Practically this usually means using the'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/artifact-registry-yum-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: fea84e1cc8770b5b331c56f4bfda4ffb4cab34d4
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: dc2dc654b9b7e48794a97e428efde796af64baef
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6458
+    Go: 2535
+- type: Git tree
+  status: captured
+  sha: d54db474151230c91d1a423d0b81ef6c6ba9d066
+  truncated: false
+- type: source_file
+  path: cmd/ar-token/main.go
+  blob_sha: 97985a282d7d8dbdae52d54ca06ab742a53ca8ed
+  retrieved: true
+- type: source_file
+  path: dnf/artifact-registry.py
+  blob_sha: 792ecf043556fc5348c3b2a01b1e5749b31e04e2
+  retrieved: true
+- type: source_file
+  path: yum/artifact-registry.py
+  blob_sha: 62149c6838ce67b24df3974a67faf9ea52226697
+  retrieved: true

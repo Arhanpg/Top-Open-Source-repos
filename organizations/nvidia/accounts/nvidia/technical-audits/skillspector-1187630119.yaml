@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T09:10:18+00:00'
-evidence_fingerprint: a0c1e7cef5cc85d5dddcc71ac4d1e058d7929cc27643e2b731d8495011906ad4
+generated_at: '2026-12-17T19:12:54+00:00'
+evidence_fingerprint: 567f8e1067dbc71d40bf3c7bcf5259d72aa7d540c763b59be06577443914fdfe
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -16,11 +16,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-04T10:21:36Z'
-  stars: 28909
+  pushed_at: '2026-12-11T17:47:16Z'
+  stars: 29609
   readme_url: https://github.com/NVIDIA/SkillSpector/blob/main/README.md
   readme_path: README.md
-  readme_sha: 8ec2e9ced08ca1305c908126002e6c1be60394b7
+  readme_sha: 85d5f6b3c90431806fa6b8c409dbd3b3e634c8f5
   manifest_paths:
   - Dockerfile
   - Makefile
@@ -33,7 +33,7 @@ repository_metadata:
   - src/skillspector/baseline_tokens.py
   repository_tree:
     status: captured
-    sha: 81226fc2d0240a52d0dfc3e2f4ec6381f65c61ca
+    sha: 8f9bc9f4af6914b3b7e15a9c2d0d42f0023c0133
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -130,12 +130,12 @@ analysis:
   - 'Installation: > **Open-source software notice:** This project will download and install additional third-party
     open source software projects. Review the license terms of these open source projects before use.'
   - 'Installation: Use **Python 3.12 or 3.13** for installation with prebuilt YARA wheels on supported'
-  - 'Installation: platforms. The examples below select 3.13 explicitly; see the'
+  - 'Installation: platforms. The examples below select 3.13 explicitly. See the'
   - 'Installation: Python installation notes for newer interpreters.'
-  - 'Installation: For source installs, create and activate a virtual environment first (all make'
-  - 'Installation: targets assume the venv is active). Use **uv** or **pip**; the Makefile uses uv'
-  - 'Installation: if available, otherwise pip.'
-  - 'Installation: Once a release is available on PyPI,'
+  - 'Python installation notes: The package declares Python >=3.12,<3.16 in pyproject.toml.'
+  - 'Python installation notes: That range does not guarantee prebuilt wheels for every dependency and platform.'
+  - 'Python installation notes: yara-python 4.5.4 on PyPI'
+  - 'Python installation notes: provides CPython 3.12/3.13 wheels, but no CPython 3.14/3.15 wheels. Installing it'
   limitations:
   - 'Gemini (via OpenAI compatibility layer): export SKILLSPECTOR_PROVIDER=openai'
   - 'Gemini (via OpenAI compatibility layer): export OPENAI_API_KEY="YOUR_GEMINI_API_KEY"'
@@ -153,11 +153,11 @@ evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/SkillSpector/blob/main/README.md
   path: README.md
-  blob_sha: 8ec2e9ced08ca1305c908126002e6c1be60394b7
+  blob_sha: 85d5f6b3c90431806fa6b8c409dbd3b3e634c8f5
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: e185f8825f86f3a5a862a8266e759657d7598935
+  blob_sha: 46c155aa5411c1e8ac1a47a9a0164456b6a0bfea
   retrieved: true
 - type: manifest
   path: Makefile
@@ -169,20 +169,20 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: e287c44360c6519961e000977cb25b4761714acf
+  blob_sha: 98e0d2ed6381157becc70d5bd8f3f9e24dfcf2a8
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 12339302
-    TypeScript: 62788
-    JavaScript: 22248
+    Python: 12597707
+    TypeScript: 70505
+    JavaScript: 37375
     YARA: 19550
     Makefile: 5977
-    Shell: 2248
-    Dockerfile: 596
+    Shell: 2174
+    Dockerfile: 683
 - type: Git tree
   status: captured
-  sha: 81226fc2d0240a52d0dfc3e2f4ec6381f65c61ca
+  sha: 8f9bc9f4af6914b3b7e15a9c2d0d42f0023c0133
   truncated: false
 - type: source_file
   path: src/skillspector/__init__.py

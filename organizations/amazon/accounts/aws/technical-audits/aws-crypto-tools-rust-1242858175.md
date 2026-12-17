@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:07:39+00:00
+- Generated: 2026-12-17T19:25:14+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: Rust, C++, Python, Makefile, Shell, CMake
 - Frameworks/libraries: Unknown / not established
-- Dependency names: async-trait, aws-config, aws-crypto-mpl, aws-lc-rs, aws-mpl-primitives, aws-sdk-dynamodb, aws-sdk-kms, aws-smithy-http-client, aws-smithy-runtime-api, aws-smithy-types, aws-types, base64, lru, pem, rand, serde, time, tokio, toml, uuid, zeroize
+- Dependency names: async-trait, aws-config, aws-crypto-mpl, aws-lc-rs, aws-mpl-primitives, aws-sdk-dynamodb, aws-sdk-kms, aws-smithy-http-client, aws-smithy-runtime-api, aws-smithy-types, aws-types, base64, lru, pem, rand, time, tokio, uuid, zeroize
 - Build/package tools: Cargo manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -50,10 +50,10 @@ No setup information established.
 
 - README: https://github.com/aws/aws-crypto-tools-rust/blob/main/README.md
 - README SHA: 89cf1d5e6a77340061ace31566097c5a9d7fce83
-- Manifests: esdk/Cargo.toml, esdk/Makefile, mpl/Cargo.toml, prim/Cargo.toml, prim/Makefile, xtask/Cargo.toml
+- Manifests: esdk/Cargo.toml, esdk/Makefile, mpl/Cargo.toml, mpl/Makefile, prim/Cargo.toml, prim/Makefile
 - Sampled source files: esdk/performance-tests/src/main.rs, esdk/shims/aws-esdk-cpp/src/lib.rs, esdk/shims/aws-esdk-cpp/test-server/src/lib.rs, esdk/shims/aws-esdk-cpp/test-server/src/main.rs
 - Git tree state: captured
-- Evidence fingerprint: b0639fc8f5d5d0e96985900d5ebba08e5de7590e2648eebbb85d675fef7ad471
+- Evidence fingerprint: b7309082f98e63a7acf6ba5f8a5686c03f32e318aa60050ba9972deec32cdee4
 
 ## Unverified / unknown
 

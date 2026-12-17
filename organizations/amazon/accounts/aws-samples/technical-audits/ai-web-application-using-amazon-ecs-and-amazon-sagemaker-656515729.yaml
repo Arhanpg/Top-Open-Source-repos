@@ -1,0 +1,167 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:19:54+00:00'
+evidence_fingerprint: c3461cd3a0567dccae8c4c9bb2fbc05ab9edc6b850c3b3690fc7dfd1c2fad6bc
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/ai-web-application-using-amazon-ecs-and-amazon-sagemaker
+  repository_id: 656515729
+  url: https://github.com/aws-samples/ai-web-application-using-amazon-ecs-and-amazon-sagemaker
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-19T08:12:28Z'
+  stars: 13
+  readme_url: https://github.com/aws-samples/ai-web-application-using-amazon-ecs-and-amazon-sagemaker/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c75d29bdc6464d15ffacb07a4fe0274873c5cd8b
+  manifest_paths:
+  - cdk-ai-wep-application/package.json
+  - was/Dockerfile
+  - was/requirements.txt
+  - web/Dockerfile
+  - web/package.json
+  source_files_inspected:
+  - was/app/main.py
+  - web/app/app.js
+  - cdk-ai-wep-application/lib/cdk-ai-wep-application-stack.ts
+  - ml/src/deploy.py
+  repository_tree:
+    status: captured
+    sha: 5e082ceb67fa76f013ae3c0521421f9653500e53
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon ECS와 Amazon SageMaker를 이용해서 꽃 이미지 분류를 위한 AI 웹 애플리케이션을 마이크로서비스 아키텍처(MSA)로 구축하는 방법을 소개합니다. 그리고 AWS
+    CodePipeline과 Amazon SageMaker Pipelines를 이용해서 CI/CD를 구축하여 서비스를 민첩하게 운영하는 방법도 함께 소개합니다.
+  why_used: Amazon ECS와 Amazon SageMaker를 이용해서 꽃 이미지 분류를 위한 AI 웹 애플리케이션을 마이크로서비스 아키텍처(MSA)로 구축하는 방법을 소개합니다. 그리고
+    AWS CodePipeline과 Amazon SageMaker Pipelines를 이용해서 CI/CD를 구축하여 서비스를 민첩하게 운영하는 방법도 함께 소개합니다.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - TypeScript
+    - JavaScript
+    - HTML
+    - Shell
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - body-parser
+    - boto3
+    - constructs
+    - ejs
+    - express
+    - fastapi
+    - gunicorn
+    - jest
+    - multer
+    - pillow
+    - pydantic
+    - python-multipart
+    - request
+    - source-map-support
+    - tensorflow
+    - ts-jest
+    - ts-node
+    - typescript
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: was/app/main.py, web/app/app.js,
+    cdk-ai-wep-application/lib/cdk-ai-wep-application-stack.ts, ml/src/deploy.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security Group 생성: AWS ECS에서 구동되는 Web 서비스에 적용할 보안 그룹과 서비스 앞에서 트래픽을 분산할 로드 배런서에 적용할 보안 그룹을 생성합니다. 먼저 로드 밸런서에
+    적용할 보안 그룹을 생성합니다. EC2 콘솔로 이동 후 왼쪽 메뉴에서 Security Groups를 선택합니다. 그리고 Create security group 버튼을 눌러서 보안 그룹 생성을 시작합니다.
+    Security group name은 app-web-alb-sg로 지정합니다. VPC는 처음 생성한 app-vpc를 선택합니다. 외부와 HTTP 통신을 위해서 80 포트를 인바운드 값으로 허용하고
+    Source로 Anywhere를 선택합니다. 구성을 완료한 다음에 '
+  - 'Security Group 생성: 다음으로 ECS 서비스에 적용할 보안 그룹을 생성합니다. Security group name 은 app-web-sg로 지정합니다. VPC는 처음 생성한 app-vpc를
+    선택합니다. 8000 포트 트래픽을 인바운드 값으로 허용하고 Source로 방금 생성한 app-web-alb-sg를 선택합니다. 구성을 완료한 다음에 Create security group 버튼을
+    눌러서 보안 그룹을 생성합니다.'
+  - 'Security Group 생성: 기다리면 다음과 같이 두 개의 보안 그룹이 생성된 것을 확인할 수 있습니다. 보기 편하게 Name 값을 Security Group Name 과 동일하게 변경합니다.'
+  - 'Security Group 생성: AWS ECS에서 구동되는 WAS 서비스에 적용할 보안 그룹과 서비스 앞에서 트래픽을 분산할 로드 배런서에 적용할 보안 그룹을 생성합니다. 먼저 로드 밸런서에
+    적용할 보안 그룹을 생성합니다. EC2 콘솔로 이동 후 왼쪽 메뉴에서 Security Groups를 선택합니다. 그리고 Create security group 버튼을 눌러서 보안 그룹 생성을 시작합니다.
+    Security group name 은 app-was-alb-sg로 지정합니다. VPC는 처음 생성한 app-vpc를 선택합니다. app-web-service와 HTTP 통신을 위해서 80 포트를
+    인바운드 값으로 허용하고 Source로 app-web-sg을 선택합'
+  - 'Security Group 생성: 다음으로 ECS 서비스에 적용할 보안 그룹을 생성합니다. Security group name 은 app-was-sg로 지정합니다. VPC는 처음 생성한 app-vpc를
+    선택합니다. 8081 포트 트래픽을 인바운드 값으로 허용하고 Source로 방금 생성한 app-was-alb-sg를 선택합니다. 구성을 완료한 다음에 Create security group 버튼을
+    눌러서 보안 그룹을 생성합니다.'
+  - 'Security Group 생성: 기다리면 다음과 같이 두 개의 보안 그룹이 추가된 것을 확인할 수 있습니다. 보기 편하게 Name 값을 Security Group Name 과 동일하게 변경합니다.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/ai-web-application-using-amazon-ecs-and-amazon-sagemaker/blob/main/README.md
+  path: README.md
+  blob_sha: c75d29bdc6464d15ffacb07a4fe0274873c5cd8b
+  retrieved: true
+- type: manifest
+  path: cdk-ai-wep-application/package.json
+  blob_sha: 757f2b62f9d26056a9e2a80b7180b0477794fee0
+  retrieved: true
+- type: manifest
+  path: was/Dockerfile
+  blob_sha: 1fc8f4fdd539b94bfda1550b3e6ecd81abe1c5eb
+  retrieved: true
+- type: manifest
+  path: was/requirements.txt
+  blob_sha: 8ed43a91d47aac484551201a3c3852e7e0716280
+  retrieved: true
+- type: manifest
+  path: web/Dockerfile
+  blob_sha: 89f9342e2e98abc39c4a17ae53544f87d23c7f00
+  retrieved: true
+- type: manifest
+  path: web/package.json
+  blob_sha: 03a7c094012ea5a0a0b6c8ff759fa018ac6416a8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 101096
+    Python: 11446
+    TypeScript: 9072
+    JavaScript: 8753
+    HTML: 6047
+    Shell: 3264
+    CSS: 1507
+    Dockerfile: 496
+- type: Git tree
+  status: captured
+  sha: 5e082ceb67fa76f013ae3c0521421f9653500e53
+  truncated: false
+- type: source_file
+  path: was/app/main.py
+  blob_sha: 00cdaf398470a5ea326982b38b87814efb0795bb
+  retrieved: true
+- type: source_file
+  path: web/app/app.js
+  blob_sha: 272439dccf085d475064787aa2cab6852b03a248
+  retrieved: true
+- type: source_file
+  path: cdk-ai-wep-application/lib/cdk-ai-wep-application-stack.ts
+  blob_sha: 25657d8b847041b72940345d349c375d1a756fb3
+  retrieved: true
+- type: source_file
+  path: ml/src/deploy.py
+  blob_sha: 6b8a18b80af71b41b4c6ccf038b0cdfdf29e6c84
+  retrieved: true

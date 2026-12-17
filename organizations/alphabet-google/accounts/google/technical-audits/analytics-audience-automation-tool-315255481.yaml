@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:24:41+00:00'
+evidence_fingerprint: 22645e8104a269232b6af9ed13ecf4c3a807959c9f8fd4f9f37046fdce00baa3
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/analytics-audience-automation-tool
+  repository_id: 315255481
+  url: https://github.com/google/analytics-audience-automation-tool
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-11-23T13:30:45Z'
+  stars: 9
+  readme_url: https://github.com/google/analytics-audience-automation-tool/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 25b81157eff4c20ecbff095de60274d5138a5764
+  manifest_paths: []
+  source_files_inspected:
+  - app_script.js
+  - app_script_test.js
+  repository_tree:
+    status: captured
+    sha: 41d697731ea663488add4087a6bcdac7afb0ee2b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In Google Analytics 360 when creating an audience you can only link this to 10 destinations. This makes
+    the process very manual and repetitive when a client has many destinations, as a different audience needs to
+    be created for each batch of 10 destinations.
+  why_used: In Google Analytics 360 when creating an audience you can only link this to 10 destinations. This makes
+    the process very manual and repetitive when a client has many destinations, as a different audience needs to
+    be created for each batch of 10 destinations.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app_script.js, app_script_test.js'
+  setup_and_usage:
+  - 'Usage: 1. Create an audience in the Google Analytics UI.'
+  - 'Usage: 2. Copy the URL to that audience to cell A2 in the Config sheet.'
+  - 'Usage: 3. List the destination IDs in column B.'
+  - 'Usage: 4. Select the type of destination in column C.'
+  - 'Usage: 5. Press the "Create Audiences" button.'
+  limitations:
+  - 'Limitations: The following are known limitations of the current implementation:'
+  - 'Limitations: - You cannot copy an audience from one property and link it to destinations on'
+  - 'Limitations: __This is not an officially supported Google product.__'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/analytics-audience-automation-tool/blob/master/README.md
+  path: README.md
+  blob_sha: 25b81157eff4c20ecbff095de60274d5138a5764
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 16162
+- type: Git tree
+  status: captured
+  sha: 41d697731ea663488add4087a6bcdac7afb0ee2b
+  truncated: false
+- type: source_file
+  path: app_script.js
+  blob_sha: e3450ec6820d7624ec28997ccbcab309934d4b6f
+  retrieved: true
+- type: source_file
+  path: app_script_test.js
+  blob_sha: cc2119dcf2fd569db4c8ae0a9d8a6ab1f8ca69f9
+  retrieved: true

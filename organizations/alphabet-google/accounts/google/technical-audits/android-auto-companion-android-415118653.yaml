@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:33:02+00:00'
+evidence_fingerprint: 50f2ffcda63945d3be4955e88862dba34579f8ce2760a3778ba9f47daeb0244e
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/android-auto-companion-android
+  repository_id: 415118653
+  url: https://github.com/google/android-auto-companion-android
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-14T17:25:49Z'
+  stars: 29
+  readme_url: https://github.com/google/android-auto-companion-android/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 53f1a83e5b2d37733031e3da0a60427c5fac1eb4
+  manifest_paths:
+  - build.gradle
+  - calendarsync/build.gradle
+  - communication/build.gradle
+  - communicationproto/build.gradle
+  - companionprotos/build.gradle
+  - connectionservice/build.gradle
+  source_files_inspected:
+  - calendarsync/src/com/google/android/connecteddevice/calendarsync/android/AttendeeContentDelegate.java
+  - calendarsync/src/com/google/android/connecteddevice/calendarsync/android/BaseContentDelegate.java
+  - calendarsync/src/com/google/android/connecteddevice/calendarsync/android/CalendarContentDelegate.java
+  - calendarsync/src/com/google/android/connecteddevice/calendarsync/android/CalendarSyncAccess.java
+  repository_tree:
+    status: captured
+    sha: 36d1c1d6818e0a90f260016c5cab1ac05f5456b7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Library that will abstract away the process of associating a phone with an Android Auto head unit. Once
+    associated, a device will gain the ability to unlock the head unit via BLE. The library supports both iOS and
+    Android, the code for which is contained with the ios and android directories respectively.
+  why_used: Library that will abstract away the process of associating a phone with an Android Auto head unit. Once
+    associated, a device will gain the ability to unlock the head unit via BLE. The library supports both iOS and
+    Android, the code for which is contained with the ios and android directories respectively.
+  core_features: []
+  technology_stack:
+    languages:
+    - Kotlin
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: calendarsync/src/com/google/android/connecteddevice/calendarsync/android/AttendeeContentDelegate.java,
+    calendarsync/src/com/google/android/connecteddevice/calendarsync/android/BaseContentDelegate.java, calendarsync/src/com/google/android/connecteddevice/calendarsync/android/CalendarContentDelegate.java,
+    calendarsync/src/com/google/android/connecteddevice/calendarsync/android/CalendarSyncAccess.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/android-auto-companion-android/blob/main/README.md
+  path: README.md
+  blob_sha: 53f1a83e5b2d37733031e3da0a60427c5fac1eb4
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 54e7c542afa3953e7851b411600bbaec43ac7698
+  retrieved: true
+- type: manifest
+  path: calendarsync/build.gradle
+  blob_sha: ed1481eacea34d2335ac7506375d2eb101484afa
+  retrieved: true
+- type: manifest
+  path: communication/build.gradle
+  blob_sha: 57f711987fe35e314d2627495a7c6a1c453811c4
+  retrieved: true
+- type: manifest
+  path: communicationproto/build.gradle
+  blob_sha: 14121ddbbc855222ac636e3f1fb389949e49fb14
+  retrieved: true
+- type: manifest
+  path: companionprotos/build.gradle
+  blob_sha: 111e47f4718d88b8671ccb372aabe5f6e72b9cef
+  retrieved: true
+- type: manifest
+  path: connectionservice/build.gradle
+  blob_sha: 59fdf17d40fb2b5c77cfb1ea61c59d1c79a0c25a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Kotlin: 885885
+    Java: 245251
+- type: Git tree
+  status: captured
+  sha: 36d1c1d6818e0a90f260016c5cab1ac05f5456b7
+  truncated: false
+- type: source_file
+  path: calendarsync/src/com/google/android/connecteddevice/calendarsync/android/AttendeeContentDelegate.java
+  blob_sha: 2a3940af5d223afd64ea52a878717a2b429fae73
+  retrieved: true
+- type: source_file
+  path: calendarsync/src/com/google/android/connecteddevice/calendarsync/android/BaseContentDelegate.java
+  blob_sha: 4c1192153a1159627f8eaf47a728a9818d09979c
+  retrieved: true
+- type: source_file
+  path: calendarsync/src/com/google/android/connecteddevice/calendarsync/android/CalendarContentDelegate.java
+  blob_sha: f79886311181a4bde032e9affabe9a4bf77cf394
+  retrieved: true
+- type: source_file
+  path: calendarsync/src/com/google/android/connecteddevice/calendarsync/android/CalendarSyncAccess.java
+  blob_sha: 35f3d630672add05ecb9c8efe984d25f4c745323
+  retrieved: true

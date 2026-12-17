@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:22:09+00:00'
+evidence_fingerprint: 5ac2a72a6a7f318efbb948ba4ed274b6bee774b15b5b871de1e963aab79b50b3
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/todo-sample-app
+  repository_id: 20656526
+  url: https://github.com/amazon-archives/todo-sample-app
+  description: Sample Ruby on Rails application demonstrating integration with AWS services.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-02-28T19:53:27Z'
+  stars: 28
+  readme_url: https://github.com/amazon-archives/todo-sample-app/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d9ae864eeddfec52acf7f92be13e3d5750231e70
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - app/assets/javascripts/application.js
+  - app/controllers/application_controller.rb
+  - app/controllers/tasks_controller.rb
+  - app/helpers/application_helper.rb
+  repository_tree:
+    status: captured
+    sha: a60c9da75a7ff719e541bcc3f5b7aa14c896caa7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is intended to be a hands-on demonstration of ways that you can integrate a Ruby on Rails
+    application with Amazon Web Services. Starting from a simple example web application, we will show you how it
+    can take advantage of various AWS offerings. We hope that this will be useful to you as you integrate your own
+    applications with AWS.
+  why_used: Sample Ruby on Rails application demonstrating integration with AWS services.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - HTML
+    - CSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/assets/javascripts/application.js,
+    app/controllers/application_controller.rb, app/controllers/tasks_controller.rb, app/helpers/application_helper.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/todo-sample-app/blob/master/README.md
+  path: README.md
+  blob_sha: d9ae864eeddfec52acf7f92be13e3d5750231e70
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 7a95a3d95c933cda6313a768e1a8b9d0158318cb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 23119
+    HTML: 6515
+    CSS: 1007
+    JavaScript: 686
+- type: Git tree
+  status: captured
+  sha: a60c9da75a7ff719e541bcc3f5b7aa14c896caa7
+  truncated: false
+- type: source_file
+  path: app/assets/javascripts/application.js
+  blob_sha: cd5c291425db97ca9dd8c88d687f7c12494db4bf
+  retrieved: true
+- type: source_file
+  path: app/controllers/application_controller.rb
+  blob_sha: d83690e1b9a6bdd8a08754b38231799acefcb2ab
+  retrieved: true
+- type: source_file
+  path: app/controllers/tasks_controller.rb
+  blob_sha: da6b81a05515420f65e5d876e23c9e61f103645e
+  retrieved: true
+- type: source_file
+  path: app/helpers/application_helper.rb
+  blob_sha: de6be7945c6a59798eb0ace177df38b05e98c2f0
+  retrieved: true

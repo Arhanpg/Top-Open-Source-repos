@@ -1,0 +1,274 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:21:46+00:00'
+evidence_fingerprint: 1e5b88f0ba904a04fad9eec6d179dbdaf4cc07d73a2b46bef4d7057039f03752
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/WeKnora
+  repository_id: 1024118326
+  url: https://github.com/Tencent/WeKnora
+  description: 'Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning
+    agent, and a self-maintaining Wiki.'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T13:59:30Z'
+  stars: 39422
+  readme_url: https://github.com/Tencent/WeKnora/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6c30109cc896fb88aae6c237de262f12d14952bd
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - cli/go.mod
+  - cli/Makefile
+  - client/go.mod
+  - docreader/Makefile
+  source_files_inspected:
+  - cmd/desktop/main.go
+  - cmd/milvus-migrate/main.go
+  - cmd/server/main.go
+  - frontend/src/api/agent/index.ts
+  repository_tree:
+    status: captured
+    sha: 4586bd108564575ccae54b4e3a5cd518cbd49dd7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: WeKnora is an open-source, LLM-powered knowledge framework for enterprise document understanding, semantic
+    retrieval and reasoning. It brings a team's documents together so they can be searched, reasoned over and kept
+    up to date.
+  why_used: 'Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning
+    agent, and a self-maintaining Wiki.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - TypeScript
+    - Vue
+    - Python
+    - JavaScript
+    - Shell
+    - PLpgSQL
+    - Less
+    - CSS
+    - HTML
+    - Makefile
+    - Dockerfile
+    - Go Template
+    - NSIS
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - codeberg.org/readeck/go-readability/v2
+    - connectrpc.com/connect
+    - filippo.io/edwards25519
+    - github.com/DATA-DOG/go-sqlmock
+    - github.com/JohannesKaufmann/dom
+    - github.com/JohannesKaufmann/html-to-markdown/v2
+    - github.com/KyleBanks/depth
+    - github.com/Microsoft/go-winio
+    - github.com/PuerkitoBio/goquery
+    - github.com/Tencent/WeKnora/client
+    - github.com/alicebob/miniredis/v2
+    - github.com/aliyun/alibabacloud-oss-go-sdk-v2
+    - github.com/andybalholm/brotli
+    - github.com/andybalholm/cascadia
+    - github.com/apache/arrow-go/v18
+    - github.com/asg017/sqlite-vec-go-bindings
+    - github.com/atotto/clipboard
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/checksum
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/internal/s3shared
+    - github.com/aws/aws-sdk-go-v2/service/s3
+    - github.com/aws/aws-sdk-go-v2/service/signin
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/aymanbagabas/go-osc52/v2
+    - github.com/bahlo/generic-list-go
+    - github.com/beorn7/perks
+    - github.com/bep/debounce
+    - github.com/blang/semver/v4
+    - github.com/buger/jsonparser
+    - github.com/bytedance/gopkg
+    - github.com/bytedance/sonic
+    - github.com/bytedance/sonic/loader
+    - github.com/catppuccin/go
+    - github.com/cenkalti/backoff/v4
+    - github.com/cenkalti/backoff/v5
+    - github.com/cespare/xxhash/v2
+    - github.com/charmbracelet/bubbles
+    - github.com/charmbracelet/bubbletea
+    - github.com/charmbracelet/colorprofile
+    - github.com/charmbracelet/huh
+    - github.com/charmbracelet/lipgloss
+    - github.com/charmbracelet/x/ansi
+    - github.com/charmbracelet/x/cellbuf
+    - github.com/charmbracelet/x/exp/strings
+    - github.com/charmbracelet/x/term
+    - github.com/chromedp/cdproto
+    - github.com/chromedp/chromedp
+    - github.com/chromedp/sysutil
+    - github.com/cilium/ebpf
+    - github.com/clbanning/mxj
+    - github.com/clipperhouse/uax29/v2
+    - github.com/cloudwego/base64x
+    - github.com/cockroachdb/errors
+    - github.com/cockroachdb/logtags
+    - github.com/cockroachdb/redact
+    - github.com/containerd/cgroups/v3
+    - github.com/containerd/errdefs
+    - github.com/containerd/errdefs/pkg
+    - github.com/coreos/go-semver
+    - github.com/coreos/go-systemd/v22
+    - github.com/danieljoos/wincred
+    - github.com/davecgh/go-spew
+    - github.com/dgryski/go-rendezvous
+    - github.com/distribution/reference
+    - github.com/dlclark/regexp2
+    - github.com/docker/go-connections
+    - github.com/docker/go-units
+    - github.com/duckdb/duckdb-go-bindings
+    - github.com/duckdb/duckdb-go-bindings/lib/darwin-amd64
+    - github.com/duckdb/duckdb-go-bindings/lib/darwin-arm64
+    - github.com/duckdb/duckdb-go-bindings/lib/linux-amd64
+    - github.com/duckdb/duckdb-go-bindings/lib/linux-arm64
+    - github.com/duckdb/duckdb-go-bindings/lib/windows-amd64
+    - github.com/duckdb/duckdb-go/v2
+    - github.com/dustin/go-humanize
+    - github.com/elastic/elastic-transport-go/v8
+    - github.com/elastic/go-elasticsearch/v7
+    - github.com/elastic/go-elasticsearch/v8
+    - github.com/erikgeiser/coninput
+    - github.com/felixge/httpsnoop
+    - github.com/firecrawl/anydoc/go
+    - github.com/form3tech-oss/jwt-go
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/gabriel-vasile/mimetype
+    - github.com/getsentry/sentry-go
+    - github.com/gin-contrib/cors
+    - github.com/gin-contrib/sse
+    - github.com/gin-gonic/gin
+    - github.com/go-ego/gse
+    - github.com/go-ini/ini
+    - github.com/go-json-experiment/json
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-ole/go-ole
+    - github.com/go-openapi/analysis
+    - github.com/go-openapi/errors
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/loads
+    - github.com/go-openapi/runtime
+    - github.com/godbus/dbus/v5
+    - github.com/google/jsonschema-go
+    - github.com/inconshreveable/mousetrap
+    - github.com/itchyny/gojq
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/desktop/main.go,
+    cmd/milvus-migrate/main.go, cmd/server/main.go, frontend/src/api/agent/index.ts'
+  setup_and_usage:
+  - 'Quick Start: WeChat Dialog Open Platform'
+  - 'Quick Start: Manage knowledge bases online and connect Q&A to Official Accounts, Mini Programs and other WeChat
+    scenarios.'
+  - 'Quick Start: Tencent Cloud Lighthouse'
+  - 'Quick Start: Deploy WeKnora from an application template and run it on your own cloud server.'
+  - 'Quick Start: Deploy on Tencent Cloud →'
+  - 'Quick Start: Deploy with Docker or Kubernetes and configure models, storage and networking yourself.'
+  - 'Quick Start: Run with Docker Compose ↓'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/WeKnora/blob/main/README.md
+  path: README.md
+  blob_sha: 6c30109cc896fb88aae6c237de262f12d14952bd
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: b94729fc09b0f0306eb0628d1b7fa27270b9ed5f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 55e0ab9d21955b828ac3f3df4c68326a3d98a005
+  retrieved: true
+- type: manifest
+  path: cli/go.mod
+  blob_sha: 7d60f29bc169e9a6a514d7f19714b5f9574ee5b7
+  retrieved: true
+- type: manifest
+  path: cli/Makefile
+  blob_sha: 6c0f154edbc67bdcece2c3ba4e5bec0e19b40d86
+  retrieved: true
+- type: manifest
+  path: client/go.mod
+  blob_sha: 1a20c4bb793265e8eac4f68c06d4d4b4008101d3
+  retrieved: true
+- type: manifest
+  path: docreader/Makefile
+  blob_sha: 4f9b1d2f8c40321ec908e8396c648006715e2ac3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 34130014
+    TypeScript: 7942243
+    Vue: 6068403
+    Python: 1315807
+    JavaScript: 730053
+    Shell: 295215
+    PLpgSQL: 260998
+    Less: 165281
+    CSS: 98896
+    HTML: 79557
+    Makefile: 15617
+    Dockerfile: 5950
+    Go Template: 5825
+    NSIS: 5242
+    Ruby: 3919
+- type: Git tree
+  status: captured
+  sha: 4586bd108564575ccae54b4e3a5cd518cbd49dd7
+  truncated: false
+- type: source_file
+  path: cmd/desktop/main.go
+  blob_sha: 0bcecee2cdef0a23ced12e4e57c992baeabebfcd
+  retrieved: true
+- type: source_file
+  path: cmd/milvus-migrate/main.go
+  blob_sha: c03143edb35590843ede9845fd9df39db6e3257b
+  retrieved: true
+- type: source_file
+  path: cmd/server/main.go
+  blob_sha: df5224134d3980de0a9df8a99b1f25a856483ec4
+  retrieved: true
+- type: source_file
+  path: frontend/src/api/agent/index.ts
+  blob_sha: 6377f9d3f4d8571f44de55fb51ed2095a2d5b1dc
+  retrieved: true

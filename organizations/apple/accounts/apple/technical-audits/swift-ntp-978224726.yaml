@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T19:23:13+00:00'
+evidence_fingerprint: fa3af4aaad167038d2222e1f2fa26376641ce2ca867ae78d84d68baabc8b236c
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-ntp
+  repository_id: 978224726
+  url: https://github.com/apple/swift-ntp
+  description: Swift NTP library using Swift NIO. Provides an NTPClient.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-11T19:03:03Z'
+  stars: 101
+  readme_url: https://github.com/apple/swift-ntp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ad59dd8e074b2fe240b0f700452636ff465fcf30
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - Snippets/simpleclient.swift
+  - Sources/NTP/_NTPError.swift
+  - Sources/NTP/ByteBuffer+NTPPacket.swift
+  repository_tree:
+    status: captured
+    sha: f3fa9631085664bc1d0e8c4d0a62cccfa9584bcf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: swift-ntp provides a Network Time Protocol (NTP) client that can be used to asynchronously synchronize
+    clocks on the network.
+  why_used: Swift NTP library using Swift NIO. Provides an NTPClient.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Snippets/simpleclient.swift,
+    Sources/NTP/_NTPError.swift, Sources/NTP/ByteBuffer+NTPPacket.swift'
+  setup_and_usage: []
+  limitations:
+  - '🔒 Security: Security issues should be reported via the process in SECURITY.md.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-ntp/blob/main/README.md
+  path: README.md
+  blob_sha: ad59dd8e074b2fe240b0f700452636ff465fcf30
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 44506
+- type: Git tree
+  status: captured
+  sha: f3fa9631085664bc1d0e8c4d0a62cccfa9584bcf
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 92cbe139914f893398a3dd7dac75d1d4ccb06195
+  retrieved: true
+- type: source_file
+  path: Snippets/simpleclient.swift
+  blob_sha: b07a1ef2b03283189dae8b4d793ad7955b76a2be
+  retrieved: true
+- type: source_file
+  path: Sources/NTP/_NTPError.swift
+  blob_sha: 4f58b841e6669d562bf84bfb97e83655d1e31b1f
+  retrieved: true
+- type: source_file
+  path: Sources/NTP/ByteBuffer+NTPPacket.swift
+  blob_sha: 7ba817eb4f19b0f3ad5e114a7dc6c7991799ab53
+  retrieved: true

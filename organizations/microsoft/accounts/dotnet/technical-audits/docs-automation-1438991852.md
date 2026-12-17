@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-11T11:33:40+00:00
+- Generated: 2026-12-17T19:18:03+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: docs/devops/snippets/create-dotnet-github-action/Dockerfile, docs/core/diagnostics/snippets/resource-monitoring-with-manual-metrics/Dockerfile, docs/core/docker/snippets/App/Dockerfile, docs/core/extensions/snippets/workers/background-service/Dockerfile, docs/core/extensions/snippets/workers/cloud-service/Dockerfile, samples/snippets/cpp/VS_Snippets_CLR/AsyncDelegateExamples/cpp/makefile
 - Sampled source files: samples/snippets/core/testing/unit-testing-best-practices/csharp/after/StringCalculatorTests.cs, samples/snippets/core/testing/unit-testing-best-practices/csharp/before/StringCalculatorTests.cs, samples/snippets/core/testing/unit-testing-best-practices/csharp/unit-testing-best-practices/StringCalculator.cs, samples/snippets/core/testing/unit-testing-using-dotnet-test/csharp/PrimeService.Tests/PrimeService_IsPrimeShould.cs
 - Git tree state: captured
-- Evidence fingerprint: 57e19812883c71d9dc70ae8cad201fd6f97d716842b7ec3414cef7351582e98e
+- Evidence fingerprint: 85c7c44b359610795c5994facac20e50c79a0ac2d6614725ad3ea6f195eb523f
 
 ## Unverified / unknown
 
