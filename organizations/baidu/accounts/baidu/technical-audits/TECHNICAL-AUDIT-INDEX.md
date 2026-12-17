@@ -7,6 +7,8 @@ Updated: 2026-12-14T09:37:29+00:00
 - evidence_only: 123
 - manual_reviewed: 8
 
+These are account-specific counts. They are not the global catalogue totals.
+
 ## Repository dossiers
 
 | Repository | Status | Markdown | YAML |
