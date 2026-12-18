@@ -1,269 +1,105 @@
 schema_version: '1.0'
-audit_status: evidence_only
+audit_status: manual_reviewed
 generated_at: '2026-12-16T08:07:54+00:00'
+manual_reviewed_at: '2026-12-18T15:51:00+05:30'
 evidence_fingerprint: 95625b6cdab97cb8a309b1495e7b8fb81a543bb425abd64ec5d4ee51fcc7d075
+evidence_fingerprint_note: Original automated-capture fingerprint retained; manual interpretation and current upstream revision metadata are additional review metadata.
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
   full_name: ai-dynamo/snapshot
   repository_id: 1299481757
   url: https://github.com/ai-dynamo/snapshot
-  description: Snapshot gets GPU pods ready in seconds instead of minutes — by restoring a fully initialized GPU
-    worker instead of starting one from scratch. Kubernetes-native checkpoint & restore that runs alongside your
-    existing stack.
   default_branch: main
   license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T14:51:44Z'
-  stars: 199
+  pushed_at: '2026-12-18T09:28:08Z'
+  stars: 205
   readme_url: https://github.com/ai-dynamo/snapshot/blob/main/README.md
   readme_path: README.md
   readme_sha: ca7da964484d8ce00c85b67880b6f8c03c0ad1ce
   manifest_paths:
-  - Makefile
-  - agent/Dockerfile
-  - agent/go.mod
-  - agent/Makefile
-  - api/go.mod
-  - api/Makefile
+    - charts/snapshot/Chart.yaml
+    - charts/snapshot/templates/daemonset.yaml
+    - charts/snapshot/templates/role.yaml
+    - charts/snapshot/templates/agent-snapshot-store-rbac.yaml
   source_files_inspected:
-  - agent/cmd/agent/main.go
-  - agent/cmd/cuda-checkpoint-helper/main.c
-  - agent/cmd/cuinterpose/rust/abi/src/lib.rs
-  - agent/cmd/cuinterpose/rust/coordinator/src/main.rs
+    - charts/snapshot/templates/daemonset.yaml
+    - charts/snapshot/templates/role.yaml
+    - charts/snapshot/templates/agent-snapshot-store-rbac.yaml
+    - agent/internal/snapshotstore/s3.go
+    - coordinator/agentauth/token.go
+    - agent/internal/restoreproxy/proxy.go
+    - agent/internal/criu/restore.go
   repository_tree:
     status: captured
-    sha: 832864256b7e1ba057ad1b3ba5c1ff1e4ef1aaac
+    sha: 91409894fb880ec5549215902bc38eabda16a709
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  upstream_head: bdabc7cb320bca092249732387627e67d3dd15bc
+  source_code_review: Selected Helm security context and RBAC, S3 access, service-account token verification and CRIU restore sources reviewed; not exhaustive.
 analysis:
-  purpose: Snapshot is a Kubernetes-native checkpoint and restore system for NVIDIA GPU workloads. It checkpoints
-    a fully initialized GPU pod (its running process, with CPU and GPU memory) and restores that state on any compatible
-    node, so a pod becomes ready in seconds instead of minutes.
-  why_used: Snapshot gets GPU pods ready in seconds instead of minutes — by restoring a fully initialized GPU worker
-    instead of starting one from scratch. Kubernetes-native checkpoint & restore that runs alongside your existing
-    stack.
-  core_features: []
+  purpose: Kubernetes-native checkpoint/restore for NVIDIA GPU workloads.
+  core_features:
+    - CPU/GPU process checkpoint and restore
+    - Control-plane operator and node-local agent/PageBroker
+    - CRIU and CUDA checkpoint integration
+    - PVC and S3 snapshot stores
+    - PodSnapshot and PodGroupSnapshot APIs
   technology_stack:
-    languages:
-    - Go
-    - Python
-    - C++
-    - Rust
-    - TypeScript
-    - Shell
-    - C
-    - Dockerfile
-    - Makefile
-    - Go Template
-    - CSS
-    - HTML
-    - JavaScript
-    frameworks_and_libraries: []
-    dependencies:
-    - github.com/Microsoft/go-winio
-    - github.com/Microsoft/hcsshim
-    - github.com/ai-dynamo/snapshot/api
-    - github.com/ai-dynamo/snapshot/coordinator
-    - github.com/antithesishq/antithesis-sdk-go
-    - github.com/aperturerobotics/protobuf-go-lite
-    - github.com/beorn7/perks
-    - github.com/cespare/xxhash/v2
-    - github.com/checkpoint-restore/go-criu/v8
-    - github.com/containerd/cgroups/v3
-    - github.com/containerd/containerd/api
-    - github.com/containerd/containerd/v2
-    - github.com/containerd/continuity
-    - github.com/containerd/errdefs
-    - github.com/containerd/errdefs/pkg
-    - github.com/containerd/fifo
-    - github.com/containerd/log
-    - github.com/containerd/log/otel
-    - github.com/containerd/nri
-    - github.com/containerd/platforms
-    - github.com/containerd/plugin
-    - github.com/containerd/ttrpc
-    - github.com/containerd/typeurl/v2
-    - github.com/cyphar/filepath-securejoin
-    - github.com/davecgh/go-spew
-    - github.com/distribution/reference
-    - github.com/emicklei/go-restful/v3
-    - github.com/evanphx/json-patch/v5
-    - github.com/felixge/httpsnoop
-    - github.com/fxamacker/cbor/v2
-    - github.com/go-logr/logr
-    - github.com/go-logr/stdr
-    - github.com/go-logr/zapr
-    - github.com/go-openapi/jsonpointer
-    - github.com/go-openapi/jsonreference
-    - github.com/go-openapi/swag
-    - github.com/go-openapi/swag/cmdutils
-    - github.com/go-openapi/swag/conv
-    - github.com/go-openapi/swag/fileutils
-    - github.com/go-openapi/swag/jsonutils
-    - github.com/go-openapi/swag/loading
-    - github.com/go-openapi/swag/mangling
-    - github.com/go-openapi/swag/netutils
-    - github.com/go-openapi/swag/pools
-    - github.com/go-openapi/swag/stringutils
-    - github.com/go-openapi/swag/typeutils
-    - github.com/go-openapi/swag/yamlutils
-    - github.com/google/gnostic-models
-    - github.com/google/go-tpm
-    - github.com/google/uuid
-    - github.com/json-iterator/go
-    - github.com/klauspost/compress
-    - github.com/knqyf263/go-plugin
-    - github.com/minio/highwayhash
-    - github.com/moby/locker
-    - github.com/moby/sys/mountinfo
-    - github.com/moby/sys/signal
-    - github.com/moby/sys/user
-    - github.com/moby/sys/userns
-    - github.com/modern-go/concurrent
-    - github.com/modern-go/reflect2
-    - github.com/munnerz/goautoneg
-    - github.com/nats-io/jwt/v2
-    - github.com/nats-io/nats-server/v2
-    - github.com/nats-io/nats.go
-    - github.com/nats-io/nkeys
-    - github.com/nats-io/nuid
-    - github.com/opencontainers/go-digest
-    - github.com/opencontainers/image-spec
-    - github.com/opencontainers/runtime-spec
-    - github.com/pierrec/lz4/v4
-    - github.com/pkg/errors
-    - github.com/pmezard/go-difflib
-    - github.com/prometheus/client_golang
-    - github.com/prometheus/client_model
-    - github.com/prometheus/common
-    - github.com/prometheus/procfs
-    - github.com/sirupsen/logrus
-    - github.com/spf13/pflag
-    - github.com/stretchr/testify
-    - github.com/tetratelabs/wazero
-    - github.com/vmihailenco/msgpack/v5
-    - github.com/vmihailenco/tagparser/v2
-    - github.com/x448/float16
-    - go.opentelemetry.io/auto/sdk
-    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
-    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
-    - go.opentelemetry.io/otel
-    - go.opentelemetry.io/otel/log
-    - go.opentelemetry.io/otel/metric
-    - go.opentelemetry.io/otel/sdk
-    - go.opentelemetry.io/otel/trace
-    - go.uber.org/multierr
-    - go.uber.org/zap
-    - go.yaml.in/yaml/v2
-    - go.yaml.in/yaml/v3
-    - golang.org/x/crypto
-    - golang.org/x/mod
-    - golang.org/x/net
-    - golang.org/x/oauth2
-    - golang.org/x/text
-    - gopkg.in/inf.v0
-    - k8s.io/api
-    - k8s.io/apimachinery
-    - k8s.io/klog/v2
-    - k8s.io/kube-openapi
-    - k8s.io/utils
-    - sigs.k8s.io/json
-    - sigs.k8s.io/randfill
-    - sigs.k8s.io/structured-merge-diff/v6
-    - sigs.k8s.io/yaml
-    build_and_package_tools:
-    - Docker build configuration
-    - Go module manifest
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agent/cmd/agent/main.go,
-    agent/cmd/cuda-checkpoint-helper/main.c, agent/cmd/cuinterpose/rust/abi/src/lib.rs, agent/cmd/cuinterpose/rust/coordinator/src/main.rs'
+    languages: [Go, C, C++, Rust, YAML]
+    frameworks: [Kubernetes, CRIU, CUDA, NRI, container runtime integrations]
+    build_tools: [Go modules, CMake, Cargo, Helm, Docker]
+    runtime: Privileged per-node agent and PageBroker
+  architecture: Operator coordinates namespaced snapshot resources; privileged agent/PageBroker coordinate CRIU and CUDA state capture/restore; store-specific RBAC grants referenced S3 Secret/ConfigMap access.
   setup_and_usage:
-  - 'Installation: Snapshot installs as a single per-cluster Helm release: a control-plane operator'
-  - 'Installation: plus a privileged node agent (DaemonSet) on GPU nodes. Install it in its own'
-  - 'Installation: namespace, and run GPU workloads in separate namespaces.'
-  - 'Installation: Snapshot can be installed:'
-  - 'Installation: - **From a release** (recommended)'
-  - 'Installation: - **From source** (build the images and install locally)'
-  - 'Quickstart: Once Snapshot is installed, the'
-  - 'Quickstart: Quickstart: Checkpoint and Restore One Pod'
+    - Treat agent and PageBroker as host-critical privileged software.
+    - Restrict who can create checkpoint/restore resources and configure snapshot stores.
+    - Review live namespaced Role rules for only the referenced S3 objects.
+    - Verify cosign signatures and SLSA provenance for release artefacts from v0.2.0 onward.
+    - Follow the supported latest-minor security-fix policy.
   limitations:
-  - 'Limitations: - Linux nodes on x86_64 or arm64.'
-  - 'Limitations: - Workloads, including multi-GPU workloads, must run on a single node. Multi-node is on the roadmap.'
-  - 'Limitations: - vGPU is not supported.'
-  - 'Limitations: - Runs only on NVIDIA GPUs supported by the required CUDA driver.'
-  - 'Security: To report a security vulnerability, follow the process in SECURITY.md.'
-  unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
+    - DaemonSet uses privileged containers, hostPID, hostIPC and hostNetwork by design.
+    - README says the project is not yet recommended for production-critical workloads.
+    - Earlier than v0.2.0 release artefacts are not signed retroactively.
+    - No Helm deployment, cluster, signature, GPU, checkpoint/restore or security test was performed.
   confidence: medium
+manual_review:
+  scope: README, SECURITY.md, Apache licence, DaemonSet, base RBAC, store RBAC, S3 reader, service-account JWT verifier and CRIU restore.
+  execution: No live Kubernetes installation, RBAC query, token test, signature verification, checkpoint/restore, benchmark or security scan.
+  findings:
+    - Agent and PageBroker are privileged, host-network/PID/IPC components; compromise can impact node security.
+    - Store-specific namespaced RBAC avoids a static wildcard grant and is maintained by the operator.
+    - Coordinator verifies Pod-bound service-account tokens, audience and asymmetric signature.
+    - S3 settings use a 15-second timeout and a 512 KiB combined credential/CA limit.
+    - Sigstore/SLSA/SBOM release attestations are available from v0.2.0.
 evidence_sources:
-- type: README
-  url: https://github.com/ai-dynamo/snapshot/blob/main/README.md
-  path: README.md
-  blob_sha: ca7da964484d8ce00c85b67880b6f8c03c0ad1ce
-  retrieved: true
-- type: manifest
-  path: Makefile
-  blob_sha: 4c6aa5b96a5ef526201cbc834c60132064f383d7
-  retrieved: true
-- type: manifest
-  path: agent/Dockerfile
-  blob_sha: 382049e398d31f96b22388148802ada451ac1a87
-  retrieved: true
-- type: manifest
-  path: agent/go.mod
-  blob_sha: b713bb5f893f066c2e0b75af4ed950f51934417b
-  retrieved: true
-- type: manifest
-  path: agent/Makefile
-  blob_sha: 118a3807fcb4bbc663ba872b8acfbf3b01e3f9a5
-  retrieved: true
-- type: manifest
-  path: api/go.mod
-  blob_sha: 88c15b6e7300c54c53634a2311d7ab47475ed93f
-  retrieved: true
-- type: manifest
-  path: api/Makefile
-  blob_sha: 1e342d5b48f735054f2c87b476967f72e4af7403
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Go: 5662041
-    Python: 1192597
-    C++: 985751
-    Rust: 816729
-    TypeScript: 103080
-    Shell: 67406
-    C: 51771
-    Dockerfile: 42203
-    Makefile: 35210
-    Go Template: 28558
-    CSS: 10208
-    HTML: 5011
-    JavaScript: 896
-- type: Git tree
-  status: captured
-  sha: 832864256b7e1ba057ad1b3ba5c1ff1e4ef1aaac
-  truncated: false
-- type: source_file
-  path: agent/cmd/agent/main.go
-  blob_sha: 5c93166f50e65f1aba19bc404b68179840758caf
-  retrieved: true
-- type: source_file
-  path: agent/cmd/cuda-checkpoint-helper/main.c
-  blob_sha: d0bedbcba673277d65069e336c4f727d86112e82
-  retrieved: true
-- type: source_file
-  path: agent/cmd/cuinterpose/rust/abi/src/lib.rs
-  blob_sha: 72b061cd488d365eac441356226ca075d9930cef
-  retrieved: true
-- type: source_file
-  path: agent/cmd/cuinterpose/rust/coordinator/src/main.rs
-  blob_sha: 47b679c2e4512140db109892881fc9f315f8c0e7
-  retrieved: true
+  - type: README
+    url: https://github.com/ai-dynamo/snapshot/blob/main/README.md
+    path: README.md
+    blob_sha: ca7da964484d8ce00c85b67880b6f8c03c0ad1ce
+  - type: security_policy
+    url: https://github.com/ai-dynamo/snapshot/blob/main/SECURITY.md
+    path: SECURITY.md
+    blob_sha: cb214bb8212dda90938a70b8714f44004d5b18f2
+  - type: license
+    url: https://github.com/ai-dynamo/snapshot/blob/main/LICENSE
+    path: LICENSE
+    blob_sha: d0251b157fd0db830be353ca43202b1f79b9cfbd
+  - type: manifest
+    url: https://github.com/ai-dynamo/snapshot/blob/main/charts/snapshot/templates/daemonset.yaml
+    path: charts/snapshot/templates/daemonset.yaml
+    blob_sha: 9aaa5220146bec86b3539057bc3a5dde9a409924
+  - type: rbac
+    url: https://github.com/ai-dynamo/snapshot/blob/main/charts/snapshot/templates/agent-snapshot-store-rbac.yaml
+    path: charts/snapshot/templates/agent-snapshot-store-rbac.yaml
+    blob_sha: 8bd93342b2fd834f215071f3471c19f465f64542
+  - type: source_file
+    url: https://github.com/ai-dynamo/snapshot/blob/main/agent/internal/snapshotstore/s3.go
+    path: agent/internal/snapshotstore/s3.go
+    blob_sha: 37abf5bba99597d219c7d3a87a5c2ef53085900e
+  - type: source_file
+    url: https://github.com/ai-dynamo/snapshot/blob/main/coordinator/agentauth/token.go
+    path: coordinator/agentauth/token.go
+    blob_sha: e5546907aeaa79a5505a0863961d6722a2e1c79c

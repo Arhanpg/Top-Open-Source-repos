@@ -1,155 +1,91 @@
 schema_version: '1.0'
-audit_status: evidence_only
+audit_status: manual_reviewed
 generated_at: '2026-12-06T14:42:33+00:00'
+manual_reviewed_at: '2026-12-18T15:51:00+05:30'
 evidence_fingerprint: a6876204519c1f151c5222db9f9d2a773a18db51fc5381e4ed23bfe0bad2f155
+evidence_fingerprint_note: Original automated-capture fingerprint retained; manual interpretation and current upstream revision metadata are additional review metadata.
 repository_metadata:
   company: NVIDIA
   account: nvidia-cosmos
   full_name: nvidia-cosmos/cosmos-rl
   repository_id: 999256448
   url: https://github.com/nvidia-cosmos/cosmos-rl
-  description: Cosmos-RL is a flexible and scalable Reinforcement Learning framework specialized for Physical AI
-    applications.
   default_branch: main
   license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
   pushed_at: '2026-11-30T04:43:38Z'
-  stars: 488
+  stars: 490
   readme_url: https://github.com/nvidia-cosmos/cosmos-rl/blob/main/README.md
   readme_path: README.md
   readme_sha: 4228638aae981d791e6450177b7601304f5bd44a
   manifest_paths:
-  - Dockerfile
-  - pyproject.toml
-  - docs/Makefile
-  - reward_service/pyproject.toml
+    - pyproject.toml
+    - Dockerfile
   source_files_inspected:
-  - cosmos_rl/cli/cli.py
-  - cosmos_rl/tools/profiler/__main__.py
-  - cosmos_rl/tools/profiler/cli.py
-  - cosmos_rl/__init__.py
+    - cosmos_rl/dispatcher/run_web_panel.py
+    - cosmos_rl/dispatcher/controller.py
+    - cosmos_rl/dispatcher/data/checkpoint_manifest.py
+    - cosmos_rl/execution/storage.py
   repository_tree:
     status: captured
     sha: 5e7e001734e278898e1645780cc5825968d37a78
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  upstream_head: cf29393f79597bdd34a52eee2d671f69a6d1a717
+  source_code_review: Selected FastAPI controller routes, bind address, Redis setup, checkpoint manifest, execution storage and packaging reviewed; not exhaustive.
 analysis:
-  purpose: '> [!IMPORTANT] > ## Cosmos-RL has moved to Cosmos Framework > > Post-training for Cosmos models is now
-    developed in **NVIDIA/cosmos-framework**: offline SFT, DPO, GRPO, actor-critic PPO, on-policy distillation (OPD),
-    and DiffusionNFT, plus Joint PPO recipes for embodied policies. All of them run on one stack that scales from
-    a single GPU to a multinode Ray cluster. > > **Start here:** Cosmos Framework post-training docs > > This repository
-    is no longer under active development and will receive only limited maintenance updates. Future features, documentation,
-    and community support will be focused on Cosmos Framework. > > Looking for the Cosmos 3 models? Visit NVIDIA/cosmos.'
-  why_used: Cosmos-RL is a flexible and scalable Reinforcement Learning framework specialized for Physical AI applications.
-  core_features: []
+  purpose: Distributed reinforcement-learning framework for Physical AI policy training and rollout.
+  core_features:
+    - Policy/rollout split and distributed model-parallel training
+    - FastAPI dispatcher/control panel
+    - Redis-based internal coordination
+    - Reward and rollout processing
+    - Checkpoint manifest and durable payload storage APIs
   technology_stack:
-    languages:
-    - Python
-    - Shell
-    - HTML
-    - Dockerfile
-    - Jinja
-    frameworks_and_libraries: []
-    dependencies:
-    - StrEnum
-    - accelerate
-    - av
-    - blobfile
-    - boto3
-    - click
-    - cloudpickle
-    - datasets
-    - diffusers
-    - fastapi
-    - kernels
-    - liger_kernel
-    - math_verify
-    - modelscope
-    - msgpack
-    - nest_asyncio
-    - nvidia-ml-py
-    - nvidia-nccl-cu12
-    - peft
-    - pybind11
-    - pydantic
-    - pynvml
-    - pyyaml
-    - qwen_vl_utils
-    - redis
-    - rich
-    - tensordict
-    - toml
-    - torch
-    - torchao
-    - torchvision
-    - transformers
-    - uvicorn
-    - zmq
-    build_and_package_tools:
-    - Docker build configuration
-    - Python project manifest
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cosmos_rl/cli/cli.py,
-    cosmos_rl/tools/profiler/__main__.py, cosmos_rl/tools/profiler/cli.py, cosmos_rl/__init__.py'
+    languages: [Python, C++, CUDA]
+    frameworks: [PyTorch, vLLM, Transformers, FastAPI, Uvicorn, Redis, NCCL]
+    build_tools: [Docker, setuptools, uv]
+  architecture: Controller coordinates policy and rollout replicas through HTTP control-plane routes and Redis streams; checkpoint/payload helpers publish data for resume.
   setup_and_usage:
-  - 'Getting Started: Cosmos-RL is a flexible and scalable Reinforcement Learning framework specialized for Physical
-    AI applications.'
-  limitations: []
-  unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
+    - Bind dispatcher to private interfaces or expose only through trusted service networking.
+    - Require authenticated TLS at an ingress/gateway for cross-host API access.
+    - Keep Redis and worker coordination on a trusted training network.
+    - Use the successor Cosmos Framework for new development.
+  limitations:
+    - Inspected FastAPI app binds to 0.0.0.0; reviewed routes have no app-level authentication dependencies/middleware.
+    - Dispatcher exposes mutating registration, stop, training-boundary, rollout and profile/trace routes.
+    - Dockerfile uses apt-get --allow-unauthenticated for a base utility install step.
+    - README announces limited maintenance and migration to NVIDIA/cosmos-framework.
+    - No Docker build, network scan, GPU training, checkpoint restore or security scan was performed.
   confidence: medium
+manual_review:
+  scope: README, Apache licence, Dockerfile, package metadata, FastAPI dispatcher, controller Redis startup, checkpoint manifest and execution storage.
+  execution: No Docker build, GPU training, dispatcher/Redis deployment, network scan, checkpoint restore, benchmark, dependency scan or penetration test.
+  findings:
+    - Dispatcher control-plane API binds to all interfaces and has no app-level auth in the reviewed FastAPI setup; isolate network and add TLS/auth at gateway.
+    - Keep Redis/worker coordination private.
+    - Checkpoint manifest rejects traversal-style names and symlinks, hashes artefacts and uses atomic no-replace publication.
+    - Payload reference API bounds metadata and declared size.
+    - Project is limited maintenance; current development moved to Cosmos Framework.
 evidence_sources:
-- type: README
-  url: https://github.com/nvidia-cosmos/cosmos-rl/blob/main/README.md
-  path: README.md
-  blob_sha: 4228638aae981d791e6450177b7601304f5bd44a
-  retrieved: true
-- type: manifest
-  path: Dockerfile
-  blob_sha: 403aebc218fee745cc24522b728220c57356a256
-  retrieved: true
-- type: manifest
-  path: pyproject.toml
-  blob_sha: 7396529e347a60fb4c90411f0502b519b0fac681
-  retrieved: true
-- type: manifest
-  path: docs/Makefile
-  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
-  retrieved: true
-- type: manifest
-  path: reward_service/pyproject.toml
-  blob_sha: dd0ad34a4cc9a74243527a8c46d9e64331349201
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Python: 11499150
-    Shell: 149545
-    HTML: 11682
-    Dockerfile: 10109
-    Jinja: 3075
-- type: Git tree
-  status: captured
-  sha: 5e7e001734e278898e1645780cc5825968d37a78
-  truncated: false
-- type: source_file
-  path: cosmos_rl/cli/cli.py
-  blob_sha: e9462dcacc836c482c29fbcdd13dc500daa0b5da
-  retrieved: true
-- type: source_file
-  path: cosmos_rl/tools/profiler/__main__.py
-  blob_sha: 3a520b3fbb354e2404514e624bb38c1e2609d46d
-  retrieved: true
-- type: source_file
-  path: cosmos_rl/tools/profiler/cli.py
-  blob_sha: d2b97f1e73c00d23ec8daa9588bf26997bccc958
-  retrieved: true
-- type: source_file
-  path: cosmos_rl/__init__.py
-  blob_sha: cb0742a128a58acab3cff8d7ba627a1f6efb9590
-  retrieved: true
+  - type: README
+    url: https://github.com/nvidia-cosmos/cosmos-rl/blob/main/README.md
+    path: README.md
+    blob_sha: 4228638aae981d791e6450177b7601304f5bd44a
+  - type: license
+    url: https://github.com/nvidia-cosmos/cosmos-rl/blob/main/LICENSE
+    path: LICENSE
+    blob_sha: 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64
+  - type: manifest
+    url: https://github.com/nvidia-cosmos/cosmos-rl/blob/main/Dockerfile
+    path: Dockerfile
+    blob_sha: 403aebc218fee745cc24522b728220c57356a256
+  - type: source_file
+    url: https://github.com/nvidia-cosmos/cosmos-rl/blob/main/cosmos_rl/dispatcher/run_web_panel.py
+    path: cosmos_rl/dispatcher/run_web_panel.py
+    blob_sha: dbdfc80ac11b1d14af25f7c581b6ceb251d2565d
+  - type: source_file
+    url: https://github.com/nvidia-cosmos/cosmos-rl/blob/main/cosmos_rl/dispatcher/data/checkpoint_manifest.py
+    path: cosmos_rl/dispatcher/data/checkpoint_manifest.py
+    blob_sha: a6743fb14ebbfc7b77c765d9fb796c5d00778895

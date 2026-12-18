@@ -1,250 +1,105 @@
 schema_version: '1.0'
-audit_status: evidence_only
+audit_status: manual_reviewed
 generated_at: '2026-12-15T09:47:57+00:00'
+manual_reviewed_at: '2026-12-18T15:51:00+05:30'
 evidence_fingerprint: 5884b5b09fb3b8910752da7f750fcf73c282fa4d25c15d155b7ebdf93179267d
+evidence_fingerprint_note: Original automated-capture fingerprint retained; manual interpretation and current upstream revision metadata are additional review metadata.
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
   full_name: ai-dynamo/grove
   repository_id: 863068440
   url: https://github.com/ai-dynamo/grove
-  description: Kubernetes enhancements for Network Topology Aware Gang Scheduling & Autoscaling
   default_branch: main
   license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T13:56:55Z'
-  stars: 300
+  pushed_at: '2026-12-16T21:40:54Z'
+  stars: 302
   readme_url: https://github.com/ai-dynamo/grove/blob/main/README.md
   readme_path: README.md
-  readme_sha: 5f7e45ed594836f58993e714611ddd45c6e1cf69
+  readme_sha: e5a1b760c0389d51fa1e51dc020cfd5f26c2caf3
   manifest_paths:
-  - Makefile
-  - cli-plugin/go.mod
-  - operator/Dockerfile
-  - operator/go.mod
-  - operator/Makefile
-  - operator/pyproject.toml
+    - operator/charts/Chart.yaml
+    - operator/charts/values.yaml
   source_files_inspected:
-  - operator/cmd/install-crds/main.go
-  - operator/cmd/main.go
-  - operator/initc/cmd/main.go
-  - operator/hack/scale-dashboard/app.js
+    - operator/charts/templates/clusterrole.yaml
+    - operator/charts/templates/clusterrolebinding.yaml
+    - operator/charts/templates/serviceaccount.yaml
+    - operator/charts/templates/webhook-server-cert-secret.yaml
+    - operator/internal/webhook/admission/pcs/authorization/handler.go
+    - operator/internal/webhook/admission/pcs/authorization/decoder.go
+    - operator/internal/controller/cert/cert.go
+    - operator/internal/controller/podcliqueset/components/satokensecret/satokensecret.go
   repository_tree:
     status: captured
-    sha: 42b92c2d7208bfd96bfbd9cc35af0d9d14fdcb6e
+    sha: 2fed9d7c1c7c549564749b6f32a55522f77a539e
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  upstream_head: 4c7fd13a2541ae4bee4337386f67b735fa5b9e2c
+  source_code_review: Selected Helm RBAC, default settings, admission authorization, webhook certificate and service-account-token controller sources reviewed; not exhaustive.
 analysis:
-  purpose: '**One API. Any inference architecture.**'
-  why_used: Kubernetes enhancements for Network Topology Aware Gang Scheduling & Autoscaling
-  core_features: []
+  purpose: Kubernetes operator/API for scheduling multi-pod AI workloads as a unit.
+  core_features:
+    - PodCliqueSet, PodClique and scaling-group custom resources
+    - PodGang abstraction and scheduler integrations
+    - Gang scheduling and topology-aware placement
+    - Controller reconciliation and admission webhooks
+    - Webhook certificate and workload service-account-token management
   technology_stack:
-    languages:
-    - Go
-    - Python
-    - Shell
-    - Makefile
-    - JavaScript
-    - Go Template
-    - CSS
-    - HTML
-    - Dockerfile
-    frameworks_and_libraries: []
-    dependencies:
-    - dario.cat/mergo
-    - docker
-    - github.com/AdaLogics/go-fuzz-headers
-    - github.com/Azure/go-ansiterm
-    - github.com/BurntSushi/toml
-    - github.com/MakeNowJust/heredoc
-    - github.com/Masterminds/goutils
-    - github.com/Masterminds/semver/v3
-    - github.com/Masterminds/sprig/v3
-    - github.com/Masterminds/squirrel
-    - github.com/Microsoft/go-winio
-    - github.com/ai-dynamo/grove/operator/api
-    - github.com/ai-dynamo/grove/scheduler/api
-    - github.com/asaskevich/govalidator
-    - github.com/beorn7/perks
-    - github.com/blang/semver/v4
-    - github.com/cespare/xxhash/v2
-    - github.com/chai2010/gettext-go
-    - github.com/containerd/containerd
-    - github.com/containerd/errdefs
-    - github.com/containerd/errdefs/pkg
-    - github.com/containerd/log
-    - github.com/containerd/platforms
-    - github.com/cyphar/filepath-securejoin
-    - github.com/davecgh/go-spew
-    - github.com/distribution/distribution/v3
-    - github.com/distribution/reference
-    - github.com/docker/go-connections
-    - github.com/docker/go-units
-    - github.com/emicklei/go-restful/v3
-    - github.com/evanphx/json-patch
-    - github.com/evanphx/json-patch/v5
-    - github.com/exponent-io/jsonpath
-    - github.com/fatih/color
-    - github.com/felixge/httpsnoop
-    - github.com/fsnotify/fsnotify
-    - github.com/fxamacker/cbor/v2
-    - github.com/go-errors/errors
-    - github.com/go-gorp/gorp/v3
-    - github.com/go-logr/logr
-    - github.com/go-logr/stdr
-    - github.com/go-logr/zapr
-    - github.com/go-openapi/jsonpointer
-    - github.com/go-openapi/jsonreference
-    - github.com/go-openapi/swag
-    - github.com/go-openapi/swag/cmdutils
-    - github.com/go-openapi/swag/conv
-    - github.com/go-openapi/swag/fileutils
-    - github.com/go-openapi/swag/jsonutils
-    - github.com/go-openapi/swag/loading
-    - github.com/go-openapi/swag/mangling
-    - github.com/go-openapi/swag/netutils
-    - github.com/go-openapi/swag/pools
-    - github.com/go-openapi/swag/stringutils
-    - github.com/go-openapi/swag/typeutils
-    - github.com/go-openapi/swag/yamlutils
-    - github.com/gobwas/glob
-    - github.com/google/btree
-    - github.com/google/gnostic-models
-    - github.com/google/go-cmp
-    - github.com/google/go-github/v86
-    - github.com/google/go-querystring
-    - github.com/google/uuid
-    - github.com/gorilla/websocket
-    - github.com/gosuri/uitable
-    - github.com/gregjones/httpcache
-    - github.com/hashicorp/errwrap
-    - github.com/hashicorp/go-multierror
-    - github.com/huandu/xstrings
-    - github.com/inconshreveable/mousetrap
-    - github.com/jmoiron/sqlx
-    - github.com/json-iterator/go
-    - github.com/kai-scheduler/api
-    - github.com/klauspost/compress
-    - github.com/lann/builder
-    - github.com/lann/ps
-    - github.com/lib/pq
-    - github.com/liggitt/tabwriter
-    - github.com/mattn/go-colorable
-    - github.com/mattn/go-isatty
-    - github.com/mattn/go-runewidth
-    - github.com/mitchellh/copystructure
-    - github.com/mitchellh/go-wordwrap
-    - github.com/mitchellh/reflectwalk
-    - github.com/moby/docker-image-spec
-    - github.com/moby/moby/api
-    - github.com/moby/moby/client
-    - github.com/moby/spdystream
-    - github.com/moby/term
-    - github.com/modern-go/concurrent
-    - github.com/modern-go/reflect2
-    - github.com/monochromegane/go-gitignore
-    - github.com/munnerz/goautoneg
-    - github.com/mxk/go-flowrate
-    - github.com/open-policy-agent/cert-controller
-    - github.com/opencontainers/go-digest
-    - github.com/opencontainers/image-spec
-    - github.com/peterbourgon/diskv
-    - github.com/pkg/errors
-    - github.com/pmezard/go-difflib
-    - github.com/prometheus/client_golang
-    - pydantic
-    - pydantic-settings
-    - pyyaml
-    - rich
-    - sh
-    - tenacity
-    - typer
-    build_and_package_tools:
-    - Docker build configuration
-    - Go module manifest
-    - Python project manifest
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: operator/cmd/install-crds/main.go,
-    operator/cmd/main.go, operator/initc/cmd/main.go, operator/hack/scale-dashboard/app.js'
+    languages: [Go, YAML]
+    frameworks: [Kubernetes API, controller-runtime, Helm]
+    build_tools: [Go modules, Helm]
+    runtime: Kubernetes operator and admission webhooks
+  architecture: Operator service account reconciles workload resources across namespaces; scheduler backends place PodGangs; an optional admission webhook supplements Kubernetes RBAC for managed resources.
   setup_and_usage:
-  - 'Quick Start on Local Kind Cluster: Get Grove running in 5 minutes on a local kind cluster.'
+    - Review rendered ClusterRole and ClusterRoleBinding for enabled scheduler profiles.
+    - Keep serviceAccount.automount disabled unless documented requirements say otherwise.
+    - Enable authorizer deliberately and protect exemption lists, ownership labels and the disabling annotation.
+    - Align webhook certificate provisioning with production cluster PKI.
   limitations:
-  - 'Kubernetes Compatibility: Grove validates the following Kubernetes minor release lines in CI:'
-  - 'Kubernetes Compatibility: | Kubernetes | K3s image | CI coverage |'
-  - 'Kubernetes Compatibility: | :--- | :--- | :--- |'
-  - 'Kubernetes Compatibility: | 1.34 | rancher/k3s:v1.34.11-k3s1 | Compatibility smoke suite |'
-  - 'Kubernetes Compatibility: | 1.35 | rancher/k3s:v1.35.5-k3s1 | Regular E2E jobs |'
-  - 'Kubernetes Compatibility: The compatibility smoke suite exercises representative installation, scheduling,
-    deletion, update, topology, and resource-sharing paths on the minimum supported version. Full behavioral coverage
-    runs through the regular E2E jobs on Kubernetes 1.35. Scale, AutoMNNVL, startup-ordering, and upgrade tests
-    remain on their dedicated CI targets.'
-  unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
+    - Operator ClusterRole grants broad permissions over workload resources and selected cluster APIs by design.
+    - authorizer.enabled defaults to false.
+    - Authorizer relies on parent PodCliqueSet labels; missing linkage is allowed with warning because a protected parent cannot be determined.
+    - grove.io/disable-managed-resource-protection=true disables the supplemental webhook guard.
+    - Automatic webhook certificates default to self-signed.
+    - No Kubernetes deployment, Helm rendering, tests or security scan was performed.
   confidence: medium
+manual_review:
+  scope: README, SECURITY.md, Apache licence, Helm RBAC, default values, authorizer, certificate and token controllers.
+  execution: No Helm render, Kubernetes installation, RBAC simulation, live admission request, benchmark or vulnerability scan.
+  findings:
+    - ClusterRole is cluster-scoped and has broad workload control permissions; protect the operator identity.
+    - serviceAccount.automount=false is the default.
+    - Managed-resource authorizer is disabled by default and supplements RBAC when enabled.
+    - Pod deletion and CONNECT are allowed by the webhook subject to existing Kubernetes RBAC; missing parent mapping and explicit disable annotation bypass the supplemental guard.
+    - Automatic webhook cert provisioning is self-signed by default.
 evidence_sources:
-- type: README
-  url: https://github.com/ai-dynamo/grove/blob/main/README.md
-  path: README.md
-  blob_sha: 5f7e45ed594836f58993e714611ddd45c6e1cf69
-  retrieved: true
-- type: manifest
-  path: Makefile
-  blob_sha: 139b0556e4633c960b60380c6e8d666bcc522730
-  retrieved: true
-- type: manifest
-  path: cli-plugin/go.mod
-  blob_sha: 077a1b5042606833f35dc87ffe2f3178e75c1504
-  retrieved: true
-- type: manifest
-  path: operator/Dockerfile
-  blob_sha: c9d1b30e49f324f7e7b858a3ce69c8fc1b4f4b97
-  retrieved: true
-- type: manifest
-  path: operator/go.mod
-  blob_sha: fcb8a9bb05be0c8a1c163e05d18627bc83e1e879
-  retrieved: true
-- type: manifest
-  path: operator/Makefile
-  blob_sha: 44694766699c33fe354128949395b9ea3eb34522
-  retrieved: true
-- type: manifest
-  path: operator/pyproject.toml
-  blob_sha: aff1e88375607a33da8ee2def6798e49e4a1f23d
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Go: 6422881
-    Python: 176220
-    Shell: 63977
-    Makefile: 30320
-    JavaScript: 28411
-    Go Template: 7286
-    CSS: 6631
-    HTML: 3617
-    Dockerfile: 2679
-- type: Git tree
-  status: captured
-  sha: 42b92c2d7208bfd96bfbd9cc35af0d9d14fdcb6e
-  truncated: false
-- type: source_file
-  path: operator/cmd/install-crds/main.go
-  blob_sha: 04b1c1502219a3e1d9bf33d20aee2c118095ba25
-  retrieved: true
-- type: source_file
-  path: operator/cmd/main.go
-  blob_sha: 138a2e36f5d17b72b51cfd878514a6c05d7e37c5
-  retrieved: true
-- type: source_file
-  path: operator/initc/cmd/main.go
-  blob_sha: 101d4d0447c81fa921412b09a078c2648526fa04
-  retrieved: true
-- type: source_file
-  path: operator/hack/scale-dashboard/app.js
-  blob_sha: 7b94fb59d99c91fa358bc708fc2ddaae6e50c7d7
-  retrieved: true
+  - type: README
+    url: https://github.com/ai-dynamo/grove/blob/main/README.md
+    path: README.md
+    blob_sha: e5a1b760c0389d51fa1e51dc020cfd5f26c2caf3
+  - type: security_policy
+    url: https://github.com/ai-dynamo/grove/blob/main/SECURITY.md
+    path: SECURITY.md
+    blob_sha: ade22d850c57400767ce91365ddb610c63995754
+  - type: license
+    url: https://github.com/ai-dynamo/grove/blob/main/LICENSE
+    path: LICENSE
+    blob_sha: 96dfb141e4d7a39faeae7eb1a47ea8fdca765194
+  - type: manifest
+    url: https://github.com/ai-dynamo/grove/blob/main/operator/charts/values.yaml
+    path: operator/charts/values.yaml
+    blob_sha: d7df794fd87247315ce03b6695e3aeb2b6e70273
+  - type: rbac
+    url: https://github.com/ai-dynamo/grove/blob/main/operator/charts/templates/clusterrole.yaml
+    path: operator/charts/templates/clusterrole.yaml
+    blob_sha: 1da41aaf8a1eb41c4768b15b2313ef494c2038fd
+  - type: source_file
+    url: https://github.com/ai-dynamo/grove/blob/main/operator/internal/webhook/admission/pcs/authorization/handler.go
+    path: operator/internal/webhook/admission/pcs/authorization/handler.go
+    blob_sha: 18274ddef7caa4ae4207ba4ea3efc28cb3a64f75
+  - type: source_file
+    url: https://github.com/ai-dynamo/grove/blob/main/operator/internal/controller/cert/cert.go
+    path: operator/internal/controller/cert/cert.go
+    blob_sha: 777acf39759a9bf4a87c0f3ee049319199503fbe
