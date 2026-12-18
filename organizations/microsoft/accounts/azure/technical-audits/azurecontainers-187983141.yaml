@@ -1,0 +1,63 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:07:23+00:00'
+evidence_fingerprint: e19191fe8bc7b11edd980a43e9a8a01581f4c063459b41ee581bc43b66525c8f
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureContainers
+  repository_id: 187983141
+  url: https://github.com/Azure/AzureContainers
+  description: 'R package for working with containers in Azure: ACI, ACR, AKS'
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T16:59:53Z'
+  stars: 27
+  readme_url: https://github.com/Azure/AzureContainers/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 55577f220c2f31d70aae6437b1933e2fa99464f9
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: e8d1fdb4fd73598250c9857a226011c9b0605255
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A package for working with Azure Container Registry (ACR), Azure Kubernetes Service (AKS) and Azure Container
+    Instances (ACI). Extends the Azure Resource Manager interface provided by the AzureRMR package.
+  why_used: 'R package for working with containers in Azure: ACI, ACR, AKS'
+  core_features: []
+  technology_stack:
+    languages:
+    - R
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureContainers/blob/master/README.md
+  path: README.md
+  blob_sha: 55577f220c2f31d70aae6437b1933e2fa99464f9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    R: 113043
+- type: Git tree
+  status: captured
+  sha: e8d1fdb4fd73598250c9857a226011c9b0605255
+  truncated: false

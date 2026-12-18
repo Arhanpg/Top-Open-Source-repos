@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:23:14+00:00'
+evidence_fingerprint: fec5035a8c7da299d99aae481303fd5d8d5ca2e70c21f122e7f7690fad3934ee
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/private-link-aws-services
+  repository_id: 530404324
+  url: https://github.com/SAP-samples/private-link-aws-services
+  description: Sample apps to connect the SAP Private Link service to AWS services.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-01T08:55:41Z'
+  stars: 3
+  readme_url: https://github.com/SAP-samples/private-link-aws-services/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3122dd3a07aa8ca31982c349b449515dc2a90175
+  manifest_paths:
+  - lambda/pom.xml
+  - rds-data/pom.xml
+  - s3/pom.xml
+  - ses/pom.xml
+  - sns/pom.xml
+  - sqs/pom.xml
+  source_files_inspected:
+  - lambda/src/main/java/com/sap/pls/samples/lambda/Application.java
+  - rds-data/src/main/java/com/sap/pls/samples/rds/Application.java
+  - s3/src/main/java/com/sap/pls/samples/s3/Application.java
+  - ses/src/main/java/com/sap/pls/samples/ses/Application.java
+  repository_tree:
+    status: captured
+    sha: 22473f9e80e6db5dbfe0c305961ec72e37612739
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains sample applications for a selected list of AWS services, demonstrating how the
+    AWS SDK must be configured so that the traffic goes over SAP Private Link service.
+  why_used: Sample apps to connect the SAP Private Link service to AWS services.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - SQS
+    - aws-java-sdk-core
+    - bom
+    - java-cfenv-boot
+    - lambda
+    - rds-data
+    - rdsdata
+    - s3
+    - s3control
+    - ses
+    - sns
+    - spring-boot-autoconfigure
+    - spring-boot-maven-plugin
+    - spring-boot-starter-mail
+    - spring-boot-starter-parent
+    - spring-boot-starter-validation
+    - spring-boot-starter-web
+    - spring-boot-starter-webflux
+    - spring-boot-test-autoconfigure
+    - spring-test
+    - sqs
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/src/main/java/com/sap/pls/samples/lambda/Application.java,
+    rds-data/src/main/java/com/sap/pls/samples/rds/Application.java, s3/src/main/java/com/sap/pls/samples/s3/Application.java,
+    ses/src/main/java/com/sap/pls/samples/ses/Application.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/private-link-aws-services/blob/main/README.md
+  path: README.md
+  blob_sha: 3122dd3a07aa8ca31982c349b449515dc2a90175
+  retrieved: true
+- type: manifest
+  path: lambda/pom.xml
+  blob_sha: 822f59e2dfe6b5e13f203cf2942f9e95a20adb91
+  retrieved: true
+- type: manifest
+  path: rds-data/pom.xml
+  blob_sha: 686e9149da21a28e448be3c477d764daaee0602e
+  retrieved: true
+- type: manifest
+  path: s3/pom.xml
+  blob_sha: ee56e9e162877bdd9fe4251b77e59f27e394e0df
+  retrieved: true
+- type: manifest
+  path: ses/pom.xml
+  blob_sha: 37d7b81d8ec34ad084a06ff43f1f4f72a79e74f8
+  retrieved: true
+- type: manifest
+  path: sns/pom.xml
+  blob_sha: 30a8458d41aa91f1f323a7b2c2ebbc953d9d0eae
+  retrieved: true
+- type: manifest
+  path: sqs/pom.xml
+  blob_sha: 1244225dc5b9dd37ab91e277c3504d5d5bce193f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 36507
+- type: Git tree
+  status: captured
+  sha: 22473f9e80e6db5dbfe0c305961ec72e37612739
+  truncated: false
+- type: source_file
+  path: lambda/src/main/java/com/sap/pls/samples/lambda/Application.java
+  blob_sha: f92a2f1a260b73db6569c1e472094d24439265f8
+  retrieved: true
+- type: source_file
+  path: rds-data/src/main/java/com/sap/pls/samples/rds/Application.java
+  blob_sha: dba54137f0d88759ccf126c2bf0beac818776dbb
+  retrieved: true
+- type: source_file
+  path: s3/src/main/java/com/sap/pls/samples/s3/Application.java
+  blob_sha: 07f7b4debce1bd98f53c73a833761516cabcb985
+  retrieved: true
+- type: source_file
+  path: ses/src/main/java/com/sap/pls/samples/ses/Application.java
+  blob_sha: c7cdd519afa210dc7b6cc76556efdac5e6002326
+  retrieved: true

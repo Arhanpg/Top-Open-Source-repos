@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:15:04+00:00'
+evidence_fingerprint: 11c577b83cb3d061e85a5f4c805d6cfdefeed3c2fbefb82d5ee9ff4656776245
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/angle
+  repository_id: 23355681
+  url: https://github.com/google/angle
+  description: A conformant OpenGL ES implementation for Windows, Mac, Linux, iOS and Android.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T04:14:34Z'
+  stars: 4141
+  readme_url: https://github.com/google/angle/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 625b5cc387047db5df1102481962b532df8a2e85
+  manifest_paths: []
+  source_files_inspected:
+  - src/compiler/translator/ir/src/lib.rs
+  - src/android_system_settings/src/com/android/angle/common/AngleRuleHelper.java
+  - src/android_system_settings/src/com/android/angle/common/GlobalSettings.java
+  - src/android_system_settings/src/com/android/angle/common/MainFragment.java
+  repository_tree:
+    status: captured
+    sha: 40729d1ffd4a0ccbf8d3e17f361ba1a5282e2745
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The goal of ANGLE is to allow users of multiple operating systems to seamlessly run WebGL and other OpenGL
+    ES content by translating OpenGL ES API calls to one of the hardware-supported APIs available for that platform.
+    ANGLE currently provides translation from OpenGL ES 2.0, 3.0 and 3.1 to Vulkan, desktop OpenGL, OpenGL ES, Direct3D
+    9, and Direct3D 11. Future plans include ES 3.2, translation to Metal and MacOS, Chrome OS, and Fuchsia support.
+  why_used: A conformant OpenGL ES implementation for Windows, Mac, Linux, iOS and Android.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Rust
+    - Python
+    - Objective-C++
+    - Metal
+    - Objective-C
+    - Starlark
+    - Yacc
+    - Java
+    - HLSL
+    - Lex
+    - NASL
+    - Batchfile
+    - Shell
+    - GLSL
+    - Jinja
+    - JavaScript
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/compiler/translator/ir/src/lib.rs,
+    src/android_system_settings/src/com/android/angle/common/AngleRuleHelper.java, src/android_system_settings/src/com/android/angle/common/GlobalSettings.java,
+    src/android_system_settings/src/com/android/angle/common/MainFragment.java'
+  setup_and_usage: []
+  limitations:
+  - 'Platform support via backing renderers: | | Direct3D 9 | Direct3D 11 | Desktop GL | GL ES | Vulkan | Metal
+    | WebGPU |'
+  - 'Platform support via backing renderers: |-------------:|:--------------:|:--------------:|:-------------:|:-----------:|:-----------:|:--------------------:|:----------:|'
+  - 'Platform support via backing renderers: | Windows | complete | complete | complete | complete | complete |
+    | |'
+  - 'Platform support via backing renderers: | Linux | | | complete | | complete | | |'
+  - 'Platform support via backing renderers: | Mac OS X | | | deprecated | | | complete [1] | |'
+  - 'Platform support via backing renderers: | iOS | | | | | | complete [2] | |'
+  - 'Platform support via backing renderers: | Chrome OS | | | | complete | planned | | |'
+  - 'Platform support via backing renderers: | Android | | | | complete | complete | | |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/angle/blob/main/README.md
+  path: README.md
+  blob_sha: 625b5cc387047db5df1102481962b532df8a2e85
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 80367157
+    C: 3487107
+    Rust: 1872592
+    Python: 1528574
+    Objective-C++: 1509803
+    Metal: 294818
+    Objective-C: 243101
+    Starlark: 195230
+    Yacc: 69110
+    Java: 63363
+    HLSL: 62830
+    Lex: 48059
+    NASL: 45496
+    Batchfile: 23691
+    Shell: 19840
+    GLSL: 11983
+    Jinja: 7495
+    JavaScript: 2714
+    Makefile: 144
+- type: Git tree
+  status: captured
+  sha: 40729d1ffd4a0ccbf8d3e17f361ba1a5282e2745
+  truncated: false
+- type: source_file
+  path: src/compiler/translator/ir/src/lib.rs
+  blob_sha: 86cef100f66480a6973f9b91a65106e3798be85d
+  retrieved: true
+- type: source_file
+  path: src/android_system_settings/src/com/android/angle/common/AngleRuleHelper.java
+  blob_sha: 7ec1f1a57215c8e3d8f9be406be0bf3d67435b32
+  retrieved: true
+- type: source_file
+  path: src/android_system_settings/src/com/android/angle/common/GlobalSettings.java
+  blob_sha: b47209eac2b6de082a8c3825af8dbb4de468bb15
+  retrieved: true
+- type: source_file
+  path: src/android_system_settings/src/com/android/angle/common/MainFragment.java
+  blob_sha: 494f346baaca136ace1c17660a1969dbf4984a88
+  retrieved: true

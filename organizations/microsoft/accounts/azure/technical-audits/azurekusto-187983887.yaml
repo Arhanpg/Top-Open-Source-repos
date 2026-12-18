@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:30:57+00:00'
+evidence_fingerprint: c9505a97f083d8e2938f4c142bad07d9de7e2bf93aa4a684669770ae62421106
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureKusto
+  repository_id: 187983887
+  url: https://github.com/Azure/AzureKusto
+  description: R interface to Azure Data Explorer, aka Kusto
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T20:54:55Z'
+  stars: 19
+  readme_url: https://github.com/Azure/AzureKusto/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3dccbd63f90ed9ebd98280e9a355e5e3aa181bbc
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 58a3626f068daf26fc04b8ad37d1e0777d608dd4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: R interface to Kusto, also known as Azure Data Explorer, a fast and highly scalable data exploration
+    service.
+  why_used: R interface to Azure Data Explorer, aka Kusto
+  core_features: []
+  technology_stack:
+    languages:
+    - R
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Installation: AzureKusto is available on'
+  - 'Installation: options(repos="https://cloud.r-project.org")'
+  - 'Installation: install.packages("AzureKusto")'
+  - 'Installation: You can install the development version from GitHub. The primary repo is'
+  - 'Installation: https://github.com/Azure/AzureKusto; please submit issues and pull requests'
+  - 'Installation: there. AzureKusto is also mirrored at the Cloudyr organisation, at'
+  - 'Installation: https://github.com/cloudyr/AzureKusto.'
+  - 'Installation: devtools::install_github("Azure/AzureKusto")'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureKusto/blob/master/README.md
+  path: README.md
+  blob_sha: 3dccbd63f90ed9ebd98280e9a355e5e3aa181bbc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    R: 186301
+- type: Git tree
+  status: captured
+  sha: 58a3626f068daf26fc04b8ad37d1e0777d608dd4
+  truncated: false

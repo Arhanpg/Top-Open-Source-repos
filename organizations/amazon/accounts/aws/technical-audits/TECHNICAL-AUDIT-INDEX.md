@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-18T08:58:24+00:00
+Updated: 2026-12-18T19:32:56+00:00
 
 ## Status counts
 
-- evidence_only: 165
+- evidence_only: 178
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -179,6 +179,19 @@ Updated: 2026-12-18T08:58:24+00:00
 | aws-ec2-instance-connect-config-141064169 | evidence_only | [aws-ec2-instance-connect-config-141064169.md](aws-ec2-instance-connect-config-141064169.md) | [aws-ec2-instance-connect-config-141064169.yaml](aws-ec2-instance-connect-config-141064169.yaml) |
 | aws-eks-best-practices-217173687 | evidence_only | [aws-eks-best-practices-217173687.md](aws-eks-best-practices-217173687.md) | [aws-eks-best-practices-217173687.yaml](aws-eks-best-practices-217173687.yaml) |
 | aws-elastic-beanstalk-cli-175470423 | evidence_only | [aws-elastic-beanstalk-cli-175470423.md](aws-elastic-beanstalk-cli-175470423.md) | [aws-elastic-beanstalk-cli-175470423.yaml](aws-elastic-beanstalk-cli-175470423.yaml) |
+| aws-elastic-beanstalk-cli-setup-179166234 | evidence_only | [aws-elastic-beanstalk-cli-setup-179166234.md](aws-elastic-beanstalk-cli-setup-179166234.md) | [aws-elastic-beanstalk-cli-setup-179166234.yaml](aws-elastic-beanstalk-cli-setup-179166234.yaml) |
+| aws-elb-best-practices-650929158 | evidence_only | [aws-elb-best-practices-650929158.md](aws-elb-best-practices-650929158.md) | [aws-elb-best-practices-650929158.yaml](aws-elb-best-practices-650929158.yaml) |
+| aws-emr-best-practices-365308738 | evidence_only | [aws-emr-best-practices-365308738.md](aws-emr-best-practices-365308738.md) | [aws-emr-best-practices-365308738.yaml](aws-emr-best-practices-365308738.yaml) |
+| aws-emr-containers-best-practices-323990577 | evidence_only | [aws-emr-containers-best-practices-323990577.md](aws-emr-containers-best-practices-323990577.md) | [aws-emr-containers-best-practices-323990577.yaml](aws-emr-containers-best-practices-323990577.yaml) |
+| aws-emulator-1366593263 | evidence_only | [aws-emulator-1366593263.md](aws-emulator-1366593263.md) | [aws-emulator-1366593263.yaml](aws-emulator-1366593263.yaml) |
+| aws-emulator-evaluation-suite-1434990196 | evidence_only | [aws-emulator-evaluation-suite-1434990196.md](aws-emulator-evaluation-suite-1434990196.md) | [aws-emulator-evaluation-suite-1434990196.yaml](aws-emulator-evaluation-suite-1434990196.yaml) |
+| aws-encryption-sdk-175709796 | evidence_only | [aws-encryption-sdk-175709796.md](aws-encryption-sdk-175709796.md) | [aws-encryption-sdk-175709796.yaml](aws-encryption-sdk-175709796.yaml) |
+| aws-encryption-sdk-c-116854405 | evidence_only | [aws-encryption-sdk-c-116854405.md](aws-encryption-sdk-c-116854405.md) | [aws-encryption-sdk-c-116854405.yaml](aws-encryption-sdk-c-116854405.yaml) |
+| aws-encryption-sdk-cli-80666972 | evidence_only | [aws-encryption-sdk-cli-80666972.md](aws-encryption-sdk-cli-80666972.md) | [aws-encryption-sdk-cli-80666972.yaml](aws-encryption-sdk-cli-80666972.yaml) |
+| aws-encryption-sdk-java-53990057 | evidence_only | [aws-encryption-sdk-java-53990057.md](aws-encryption-sdk-java-53990057.md) | [aws-encryption-sdk-java-53990057.yaml](aws-encryption-sdk-java-53990057.yaml) |
+| aws-encryption-sdk-javascript-142222854 | evidence_only | [aws-encryption-sdk-javascript-142222854.md](aws-encryption-sdk-javascript-142222854.md) | [aws-encryption-sdk-javascript-142222854.yaml](aws-encryption-sdk-javascript-142222854.yaml) |
+| aws-encryption-sdk-python-79851305 | evidence_only | [aws-encryption-sdk-python-79851305.md](aws-encryption-sdk-python-79851305.md) | [aws-encryption-sdk-python-79851305.yaml](aws-encryption-sdk-python-79851305.yaml) |
+| aws-extensions-for-dotnet-cli-110167859 | evidence_only | [aws-extensions-for-dotnet-cli-110167859.md](aws-extensions-for-dotnet-cli-110167859.md) | [aws-extensions-for-dotnet-cli-110167859.yaml](aws-extensions-for-dotnet-cli-110167859.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

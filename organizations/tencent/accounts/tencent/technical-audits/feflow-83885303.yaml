@@ -1,0 +1,217 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:23:30+00:00'
+evidence_fingerprint: 65d2aae088df572abe111b01a22f600399707aaeb588ac46ea07f3fb95f7c16e
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/feflow
+  repository_id: 83885303
+  url: https://github.com/Tencent/feflow
+  description: 🚀 A command line tool aims to improve front-end engineer workflow and standard, powered by TypeScript.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T13:57:00Z'
+  stars: 1388
+  readme_url: https://github.com/Tencent/feflow/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 401cbfa2eab5c368672638adc165e4d14ac5c2c4
+  manifest_paths:
+  - package.json
+  - packages/feflow-cli/package.json
+  - packages/feflow-packager/package.json
+  - packages/feflow-plugin-devtool/package.json
+  - packages/feflow-report/package.json
+  - packages/feflow-plugin-devtool/src/templates/devkit-template/package.json
+  source_files_inspected:
+  - packages/feflow-cli/src/cli/index.ts
+  - packages/feflow-cli/src/core/command-picker/index.ts
+  - packages/feflow-cli/src/core/commander/index.ts
+  - packages/feflow-cli/src/core/hook/index.ts
+  repository_tree:
+    status: captured
+    sha: 83bef89a90f655f00efa4eea34073b48f72c406e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文
+  why_used: 🚀 A command line tool aims to improve front-end engineer workflow and standard, powered by TypeScript.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@feflow/cli'
+    - '@feflow/feflow-plugin-devtool'
+    - '@feflow/report'
+    - '@oclif/dev-cli'
+    - '@types/abbrev'
+    - '@types/bunyan'
+    - '@types/chai'
+    - '@types/command-line-usage'
+    - '@types/cross-spawn'
+    - '@types/easy-table'
+    - '@types/figlet'
+    - '@types/fs-extra'
+    - '@types/inquirer'
+    - '@types/js-yaml'
+    - '@types/lockfile'
+    - '@types/lodash'
+    - '@types/marked'
+    - '@types/minimist'
+    - '@types/mocha'
+    - '@types/nedb'
+    - '@types/osenv'
+    - '@types/ps-node'
+    - '@types/request-promise'
+    - '@types/semver'
+    - '@types/sinon-chai'
+    - '@types/yeoman-environment'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - abbrev
+    - axios
+    - bunyan
+    - chai
+    - chalk
+    - cli-html-c
+    - command-line-usage
+    - commander
+    - commitizen
+    - conventional-changelog-cli
+    - cross-spawn
+    - cz-conventional-changelog
+    - easy-table
+    - eslint
+    - eslint-config-ivweb
+    - eslint-config-tencent
+    - eslint-plugin-chai-friendly
+    - eslint-plugin-mocha
+    - eslint-plugin-prettier
+    - execa
+    - figlet
+    - fs-extra
+    - get-stream
+    - glob
+    - husky
+    - import-fresh
+    - inquire
+    - inquirer
+    - js-yaml
+    - lerna
+    - lerna-changelog
+    - lint-staged
+    - lockfile
+    - lodash
+    - lookpath
+    - marked
+    - minimist
+    - mocha
+    - mocha-junit-reporter
+    - mocha-multi-reporters
+    - mochawesome
+    - nodemon
+    - nyc
+    - osenv
+    - package-json
+    - pm2
+    - prettier
+    - ps-node
+    - request
+    - request-promise
+    - rimraf
+    - semver
+    - sinon-chai
+    - strip-json-comments
+    - ts-mocha
+    - ts-node
+    - typescript
+    - validate-commit-msg
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    - webpack-merge
+    - yeoman-environment
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/feflow-cli/src/cli/index.ts,
+    packages/feflow-cli/src/core/command-picker/index.ts, packages/feflow-cli/src/core/commander/index.ts, packages/feflow-cli/src/core/hook/index.ts'
+  setup_and_usage:
+  - 'Getting Started: Let''s start by installing Feflow with npm.'
+  - 'Getting Started: npm install @feflow/cli -g'
+  - 'Getting Started: There are three kinds of commands in Feflow'
+  - 'Getting Started: You can write a Feflow devkit or plugin to extends commands.'
+  - 'Getting Started: More detail document can be found:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/feflow/blob/master/README.md
+  path: README.md
+  blob_sha: 401cbfa2eab5c368672638adc165e4d14ac5c2c4
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 7bb27c481acd16ad30f4292740a39285531dfde4
+  retrieved: true
+- type: manifest
+  path: packages/feflow-cli/package.json
+  blob_sha: 7f19ae38be635b1dd0a3b19e6784d21adeeffd0d
+  retrieved: true
+- type: manifest
+  path: packages/feflow-packager/package.json
+  blob_sha: 85996a0314e399f67cf4fac9408d76b0e35687d9
+  retrieved: true
+- type: manifest
+  path: packages/feflow-plugin-devtool/package.json
+  blob_sha: 963024b94f85e40cc0cefcea65d1c7affe839403
+  retrieved: true
+- type: manifest
+  path: packages/feflow-report/package.json
+  blob_sha: 1ce238b912dedb34762482edf074530e72e25509
+  retrieved: true
+- type: manifest
+  path: packages/feflow-plugin-devtool/src/templates/devkit-template/package.json
+  blob_sha: 3b0c7fa929efcb0832b7329743cc2ba3c39bb659
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 217059
+    JavaScript: 11277
+    Shell: 388
+- type: Git tree
+  status: captured
+  sha: 83bef89a90f655f00efa4eea34073b48f72c406e
+  truncated: false
+- type: source_file
+  path: packages/feflow-cli/src/cli/index.ts
+  blob_sha: 67052c14cafce51c5089ca293b35b947d6e2f8fe
+  retrieved: true
+- type: source_file
+  path: packages/feflow-cli/src/core/command-picker/index.ts
+  blob_sha: 9604e0a7fdbd0cd13f1f5a9baaf850c523aba6b5
+  retrieved: true
+- type: source_file
+  path: packages/feflow-cli/src/core/commander/index.ts
+  blob_sha: e28ccdecbc35167a157ca3efd9270a449313f7b8
+  retrieved: true
+- type: source_file
+  path: packages/feflow-cli/src/core/hook/index.ts
+  blob_sha: 87c3f0408afcea3aa9f053ee8aa3c4521732e05c
+  retrieved: true

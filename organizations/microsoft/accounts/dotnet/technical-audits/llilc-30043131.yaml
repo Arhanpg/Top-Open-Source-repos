@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:20:24+00:00'
+evidence_fingerprint: 483e7b1401202a459ebb71a6dd82cd1f4bc09b4b5c9cadce8b2885861f704db3
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/llilc
+  repository_id: 30043131
+  url: https://github.com/dotnet/llilc
+  description: This repo contains LLILC, an LLVM based compiler for .NET Core. It includes a set of cross-platform
+    .NET code generation tools that enables compilation of MSIL byte code to LLVM supported platforms.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-03-15T01:37:01Z'
+  stars: 1512
+  readme_url: https://github.com/dotnet/llilc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 44b11518f9e9e6959bf747b19fc14b47ecdcf49d
+  manifest_paths:
+  - CMakeLists.txt
+  - include/CMakeLists.txt
+  - lib/CMakeLists.txt
+  - test/CMakeLists.txt
+  - tools/CMakeLists.txt
+  - include/clr/CMakeLists.txt
+  source_files_inspected:
+  - lib/CoreDisTools/coredistools.cpp
+  - lib/GcInfo/GcInfo.cpp
+  - lib/GcInfo/GcInfoUtil.cpp
+  - lib/Jit/EEMemoryManager.cpp
+  repository_tree:
+    status: captured
+    sha: bd02fd6f5cf750d6fe4ce23e6c0adc1dd6a85a39
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: LLILC was an experimental project to build a .NET compatible JIT from LLVM. It is no longer under active
+    development.
+  why_used: This repo contains LLILC, an LLVM based compiler for .NET Core. It includes a set of cross-platform
+    .NET code generation tools that enables compilation of MSIL byte code to LLVM supported platforms.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Python
+    - PowerShell
+    - CMake
+    - Groovy
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/CoreDisTools/coredistools.cpp,
+    lib/GcInfo/GcInfo.cpp, lib/GcInfo/GcInfoUtil.cpp, lib/Jit/EEMemoryManager.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/llilc/blob/main/README.md
+  path: README.md
+  blob_sha: 44b11518f9e9e6959bf747b19fc14b47ecdcf49d
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: e6b7ef12f2681cc0134805b722516a6bb5b39a60
+  retrieved: true
+- type: manifest
+  path: include/CMakeLists.txt
+  blob_sha: c7ceb9c82bbf13e4c7df3d2b6929787eed16d728
+  retrieved: true
+- type: manifest
+  path: lib/CMakeLists.txt
+  blob_sha: 717413409d4acc093453cd3e417c4c87dfd6df9f
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: tools/CMakeLists.txt
+  blob_sha: e3965e9abe5c293f7fcddfa4c0a6012f9070904e
+  retrieved: true
+- type: manifest
+  path: include/clr/CMakeLists.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    C++: 1340671
+    C: 169554
+    Python: 77302
+    PowerShell: 37623
+    CMake: 28243
+    Groovy: 4279
+    Batchfile: 1591
+- type: Git tree
+  status: captured
+  sha: bd02fd6f5cf750d6fe4ce23e6c0adc1dd6a85a39
+  truncated: false
+- type: source_file
+  path: lib/CoreDisTools/coredistools.cpp
+  blob_sha: 2d29b3cffc0f13e4a9989998e2108863bc580489
+  retrieved: true
+- type: source_file
+  path: lib/GcInfo/GcInfo.cpp
+  blob_sha: 409926fd73e98e3416a67cae6339d61a78ae84df
+  retrieved: true
+- type: source_file
+  path: lib/GcInfo/GcInfoUtil.cpp
+  blob_sha: db3b4022e41c367448ac3bcd10147257e67f087d
+  retrieved: true
+- type: source_file
+  path: lib/Jit/EEMemoryManager.cpp
+  blob_sha: bfe63bb9c9b0eb1e31d0c2bc1e173f3cf35085bb
+  retrieved: true

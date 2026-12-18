@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:26:50+00:00'
+evidence_fingerprint: 9892f174f923fdbfa64b3edbfcbcce7588d5e871c572cbb73a4315ae948271fb
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/machinelearning
+  repository_id: 132021166
+  url: https://github.com/dotnet/machinelearning
+  description: ML.NET is an open source and cross-platform machine learning framework for .NET.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T09:04:39Z'
+  stars: 9358
+  readme_url: https://github.com/dotnet/machinelearning/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4a46c7bd70589bccaf30166c29bd57ade950f8ef
+  manifest_paths:
+  - src/Native/CMakeLists.txt
+  - docs/samples/Microsoft.ML.Samples.OneDal/requirements.txt
+  - src/Native/CpuMathNative/CMakeLists.txt
+  - src/Native/FastTreeNative/CMakeLists.txt
+  - src/Native/LdaNative/CMakeLists.txt
+  - src/Native/MatrixFactorizationNative/CMakeLists.txt
+  source_files_inspected:
+  - src/Microsoft.Data.Analysis/ColumnArithmetic.OperationEnums.cs
+  - src/Microsoft.Data.Analysis/Computations/Arithmetic.cs
+  - src/Microsoft.Data.Analysis/Computations/Arithmetic.net8.cs
+  - src/Microsoft.Data.Analysis/Computations/IArithmetic.cs
+  repository_tree:
+    status: captured
+    sha: 3512060b0cee9220decd14d01ce74781fc924e83
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ML.NET is a cross-platform open-source machine learning (ML) framework for .NET.
+  why_used: ML.NET is an open source and cross-platform machine learning framework for .NET.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - C++
+    - Shell
+    - PowerShell
+    - CMake
+    - Python
+    - C
+    - Batchfile
+    - F#
+    - Assembly
+    frameworks_and_libraries: []
+    dependencies:
+    - numpy
+    - pandas
+    - scikit-learn
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Microsoft.Data.Analysis/ColumnArithmetic.OperationEnums.cs,
+    src/Microsoft.Data.Analysis/Computations/Arithmetic.cs, src/Microsoft.Data.Analysis/Computations/Arithmetic.net8.cs,
+    src/Microsoft.Data.Analysis/Computations/IArithmetic.cs'
+  setup_and_usage:
+  - 'Getting started with machine learning and ML.NET: - Learn more about the basics of ML.NET.'
+  - 'Getting started with machine learning and ML.NET: - Build your first ML.NET model by following our ML.NET Getting
+    Started tutorial.'
+  - 'Getting started with machine learning and ML.NET: - Check out our documentation and tutorials.'
+  - 'Getting started with machine learning and ML.NET: - See the API Reference documentation.'
+  - 'Getting started with machine learning and ML.NET: - Clone our ML.NET Samples GitHub repo and run some sample
+    apps.'
+  - 'Getting started with machine learning and ML.NET: - Take a look at some ML.NET Community Samples.'
+  - 'Getting started with machine learning and ML.NET: - Watch some videos on the ML.NET videos YouTube playlist.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/machinelearning/blob/main/README.md
+  path: README.md
+  blob_sha: 4a46c7bd70589bccaf30166c29bd57ade950f8ef
+  retrieved: true
+- type: manifest
+  path: src/Native/CMakeLists.txt
+  blob_sha: ffce92d831b62833fa3b8278249505c97bd97e91
+  retrieved: true
+- type: manifest
+  path: docs/samples/Microsoft.ML.Samples.OneDal/requirements.txt
+  blob_sha: ad5443d79614f854575b60e8618b22931f070ee8
+  retrieved: true
+- type: manifest
+  path: src/Native/CpuMathNative/CMakeLists.txt
+  blob_sha: 3eb8a523845f65a8aff9fa3014023893fa048d6e
+  retrieved: true
+- type: manifest
+  path: src/Native/FastTreeNative/CMakeLists.txt
+  blob_sha: a908d7c82adbdaf4cb9620c8f44bdad86e02d390
+  retrieved: true
+- type: manifest
+  path: src/Native/LdaNative/CMakeLists.txt
+  blob_sha: 2159463a15f3101188ca8ae49523b914ce19635b
+  retrieved: true
+- type: manifest
+  path: src/Native/MatrixFactorizationNative/CMakeLists.txt
+  blob_sha: 092e2c3d752c13488bcc3567e0c3e3c3e2643eb7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 23157201
+    C++: 308034
+    Shell: 166256
+    PowerShell: 163819
+    CMake: 35815
+    Python: 17130
+    C: 16924
+    Batchfile: 9411
+    F#: 8480
+    Assembly: 1852
+- type: Git tree
+  status: captured
+  sha: 3512060b0cee9220decd14d01ce74781fc924e83
+  truncated: false
+- type: source_file
+  path: src/Microsoft.Data.Analysis/ColumnArithmetic.OperationEnums.cs
+  blob_sha: 4523b24bb2747f57e4b7c56713a43e3be9cc3f57
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Data.Analysis/Computations/Arithmetic.cs
+  blob_sha: b2ecd2ffaf1adb3534091fe281c6c2f03f156a63
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Data.Analysis/Computations/Arithmetic.net8.cs
+  blob_sha: 491846e2f7d2321a6bc0f17126a23aba322fa29e
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Data.Analysis/Computations/IArithmetic.cs
+  blob_sha: c35422275b979d3d02aae71b481e4e4a2c598771
+  retrieved: true

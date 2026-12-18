@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:23:45+00:00'
+evidence_fingerprint: ff19198b952fa128e077c0ebe226bdc63e9bfe24de28d3ab3e399a0a062c1fe9
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bigquery-etl-dataflow-sample
+  repository_id: 76287671
+  url: https://github.com/GoogleCloudPlatform/bigquery-etl-dataflow-sample
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-16T21:10:37Z'
+  stars: 67
+  readme_url: https://github.com/GoogleCloudPlatform/bigquery-etl-dataflow-sample/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 182fff988629e025bee2c5c907be45ae63656826
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/google/cloud/bqetl/BQETLNested.java
+  - src/main/java/com/google/cloud/bqetl/BQETLSimple.java
+  - src/main/java/com/google/cloud/bqetl/json/JSONReader.java
+  - src/main/java/com/google/cloud/bqetl/mbdata/MusicBrainzDataObject.java
+  repository_tree:
+    status: captured
+    sha: 75c09fff4e4360d30d625fa1d66a627075e9a41b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the sample code for the Performing ETL from a Relational Database into BigQuery using Dataflow
+    tutorial
+  why_used: This is the sample code for the Performing ETL from a Relational Database into BigQuery using Dataflow
+    tutorial
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - beam-runners-direct-java
+    - beam-runners-google-cloud-dataflow-java
+    - beam-sdks-java-core
+    - beam-sdks-java-io-google-cloud-platform
+    - bqii-dataflow-musibrainz-releases
+    - exec-maven-plugin
+    - hamcrest
+    - junit
+    - maven-compiler-plugin
+    - maven-enforcer-plugin
+    - slf4j-api
+    - slf4j-jdk14
+    - versions-maven-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/cloud/bqetl/BQETLNested.java,
+    src/main/java/com/google/cloud/bqetl/BQETLSimple.java, src/main/java/com/google/cloud/bqetl/json/JSONReader.java,
+    src/main/java/com/google/cloud/bqetl/mbdata/MusicBrainzDataObject.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bigquery-etl-dataflow-sample/blob/master/README.md
+  path: README.md
+  blob_sha: 182fff988629e025bee2c5c907be45ae63656826
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: da31970886ad6d3b5b0a40bdb92cf01158e4c6c2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 66357
+    Shell: 1870
+- type: Git tree
+  status: captured
+  sha: 75c09fff4e4360d30d625fa1d66a627075e9a41b
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/cloud/bqetl/BQETLNested.java
+  blob_sha: 3122c76c8f7013fcbaf0140497217a598f7caef8
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/bqetl/BQETLSimple.java
+  blob_sha: 6ad40b4ee15aa556b4f82e80d38367aad98c8e96
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/bqetl/json/JSONReader.java
+  blob_sha: b637113eb4391546f487ba57d73e5b250f06e13a
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/bqetl/mbdata/MusicBrainzDataObject.java
+  blob_sha: 3ca272524ba18bbf9d8f6c262d05f3c70d1e3d4b
+  retrieved: true

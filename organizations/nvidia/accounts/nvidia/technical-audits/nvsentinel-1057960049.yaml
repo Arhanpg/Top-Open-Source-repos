@@ -1,7 +1,6 @@
 schema_version: '1.0'
-audit_status: manual_reviewed
-generated_at: '2026-12-18T19:28:00+05:30'
-manual_reviewed_at: '2026-12-18T19:28:00+05:30'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:20:48+00:00'
 evidence_fingerprint: defefd6f86d1df52a508d92db90ea3dd2d1b539023c242fce7d12538b533293e
 repository_metadata:
   company: NVIDIA
@@ -34,7 +33,7 @@ repository_metadata:
   - demos/local-custom-remediation-demo/memory-reclaim-controller/main.go
   repository_tree:
     status: captured
-    sha: 1e0818a170ab030803574f415f646268a7ab4514
+    sha: 4ed8413b0050c302559ca222f6437387ec235494
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -174,20 +173,6 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
-manual_review:
-  scope: 'Selected upstream documentation, licence/security guidance, manifests and implementation files were inspected manually; this is not an exhaustive repository-wide audit.'
-  execution: 'No local build, tests, runtime, deployment, model inference/training, benchmark, fuzzing or penetration test was performed.'
-  findings:
-    - 'NVSentinel monitors GPU/NIC/system faults using DCGM, syslog and cloud-provider maintenance signals, with optional node protection and remediation actions.'
-    - 'The Quick Start default is health-monitoring only; it does not cordon nodes, evict pods or reboot machines until remediation capabilities are explicitly enabled.'
-    - 'The sampled fault-remediation Helm ClusterRole grants cluster-scoped node get/list/watch/update/patch and batch Job create/delete/update operations, plus lease and action-specific custom-resource permissions.'
-    - 'Configured maintenance actions include cluster-scoped RebootNode and TerminateNode operations; permissions are derived from chart action definitions.'
-    - 'The README requires Kubernetes 1.34+, Helm 3, DCGM standalone mode, cert-manager-issued TLS certificates and persistent storage.'
-  limitations:
-    - 'Remediation RBAC is high authority; inspect the rendered ClusterRole after enabling actions and limit configuration changes to trusted operators.'
-    - 'Chart templates generate resource permissions from maintenance action definitions; invalid or overly broad custom actions can expand cluster privileges.'
-    - 'No Helm render, effective RBAC simulation, GPU fault injection, cordon/drain/reboot or cluster deployment was performed.'
-
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/NVSentinel/blob/main/README.md
@@ -231,11 +216,11 @@ evidence_sources:
     Mustache: 3336
 - type: Git tree
   status: captured
-  sha: 1e0818a170ab030803574f415f646268a7ab4514
+  sha: 4ed8413b0050c302559ca222f6437387ec235494
   truncated: false
 - type: source_file
   path: health-monitors/csp-health-monitor/cmd/csp-health-monitor/main.go
-  blob_sha: 1ad86e98a52589dee5c9bf8d4a1b6159ffdda7fe
+  blob_sha: edb1964514fc62bab1abf5080e2bf73270155ca2
   retrieved: true
 - type: source_file
   path: health-monitors/csp-health-monitor/cmd/maintenance-notifier/main.go
@@ -249,38 +234,3 @@ evidence_sources:
   path: demos/local-custom-remediation-demo/memory-reclaim-controller/main.go
   blob_sha: 72f8f38479cf702a272aa549c999fae6944f0113
   retrieved: true
-  - type: README
-    url: 'https://github.com/NVIDIA/NVSentinel/blob/main/README.md'
-    path: 'README.md'
-    blob_sha: '9dfe4f03c02df3f2e7c493a1ab9423f5d63837b4'
-    retrieved: true
-  - type: license
-    url: 'https://github.com/NVIDIA/NVSentinel/blob/main/LICENSE'
-    path: 'LICENSE'
-    blob_sha: 'f4f87bd4ed6dca2480e257335a4063ef4127624c'
-    retrieved: true
-  - type: security_policy
-    url: 'https://github.com/NVIDIA/NVSentinel/blob/main/SECURITY.md'
-    path: 'SECURITY.md'
-    blob_sha: '4d2de228e75fee0303c6b4797a4634cde9cb4c81'
-    retrieved: true
-  - type: rbac
-    url: 'https://github.com/NVIDIA/NVSentinel/blob/main/distros/kubernetes/nvsentinel/charts/fault-remediation/templates/clusterrole.yaml'
-    path: 'distros/kubernetes/nvsentinel/charts/fault-remediation/templates/clusterrole.yaml'
-    blob_sha: 'c1a2311d2ac5d35c03e27aaac947bc42fa642724'
-    retrieved: true
-  - type: manifest
-    url: 'https://github.com/NVIDIA/NVSentinel/blob/main/distros/kubernetes/nvsentinel/charts/fault-remediation/values.yaml'
-    path: 'distros/kubernetes/nvsentinel/charts/fault-remediation/values.yaml'
-    blob_sha: '7ea124b8a97f01500690094d2442e644f3c63093'
-    retrieved: true
-  - type: rbac
-    url: 'https://github.com/NVIDIA/NVSentinel/blob/main/distros/kubernetes/nvsentinel/charts/fault-remediation/templates/serviceaccount.yaml'
-    path: 'distros/kubernetes/nvsentinel/charts/fault-remediation/templates/serviceaccount.yaml'
-    blob_sha: '809f53324257915f6f271fa508d4a014f093358f'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/NVSentinel/blob/main/commons/pkg/server/server.go'
-    path: 'commons/pkg/server/server.go'
-    blob_sha: 'e389029ba136cab2a0ee343c7eea0fac859f54b6'
-    retrieved: true

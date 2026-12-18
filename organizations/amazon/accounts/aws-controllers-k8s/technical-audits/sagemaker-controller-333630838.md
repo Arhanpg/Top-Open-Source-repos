@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T02:00:57+00:00
+- Generated: 2026-12-18T19:11:24+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, test/e2e/requirements.txt
 - Sampled source files: cmd/controller/main.go, pkg/common/custom_conditions.go, pkg/common/custom_requeue.go, pkg/common/custom_utilities.go
 - Git tree state: captured
-- Evidence fingerprint: 8b67f423f7911b18a769b0b92a15d755658875de7ef6eecca1b8061410f02eb5
+- Evidence fingerprint: 00c35c5690b0f162eda30e92233be4f65e05ea8ba01c768cde8406eed9329a03
 
 ## Unverified / unknown
 

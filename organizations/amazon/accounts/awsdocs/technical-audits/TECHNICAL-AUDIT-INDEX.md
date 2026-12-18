@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-18T08:58:16+00:00
+Updated: 2026-12-18T19:32:51+00:00
 
 ## Status counts
 
-- evidence_only: 266
+- evidence_only: 268
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -278,3 +278,5 @@ Updated: 2026-12-18T08:58:16+00:00
 | porting-assistant-user-guide-276695364 | evidence_only | [porting-assistant-user-guide-276695364.md](porting-assistant-user-guide-276695364.md) | [porting-assistant-user-guide-276695364.yaml](porting-assistant-user-guide-276695364.yaml) |
 | rosa-user-guide-492920279 | evidence_only | [rosa-user-guide-492920279.md](rosa-user-guide-492920279.md) | [rosa-user-guide-492920279.yaml](rosa-user-guide-492920279.yaml) |
 | service-quotas-user-guide-350876762 | evidence_only | [service-quotas-user-guide-350876762.md](service-quotas-user-guide-350876762.md) | [service-quotas-user-guide-350876762.yaml](service-quotas-user-guide-350876762.yaml) |
+| sql-server-ec2-user-guide-526602674 | evidence_only | [sql-server-ec2-user-guide-526602674.md](sql-server-ec2-user-guide-526602674.md) | [sql-server-ec2-user-guide-526602674.yaml](sql-server-ec2-user-guide-526602674.yaml) |
+| vm-import-export-user-guide-125088553 | evidence_only | [vm-import-export-user-guide-125088553.md](vm-import-export-user-guide-125088553.md) | [vm-import-export-user-guide-125088553.yaml](vm-import-export-user-guide-125088553.yaml) |

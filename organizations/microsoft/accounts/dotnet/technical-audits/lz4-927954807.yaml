@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:24:42+00:00'
+evidence_fingerprint: 375f51ebc8f3d7af78f4b2a758b30366cc62f98ac637896fe0c58df70d99b4ae
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/lz4
+  repository_id: 927954807
+  url: https://github.com/dotnet/lz4
+  description: Extremely Fast Compression algorithm
+  default_branch: dev
+  license_spdx: NOASSERTION
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2026-08-26T20:03:14Z'
+  stars: 3
+  readme_url: https://github.com/dotnet/lz4/blob/dev/README.md
+  readme_path: README.md
+  readme_sha: 5805a69d777532069d79683e4991bff8dec251f0
+  manifest_paths:
+  - Makefile
+  - examples/Makefile
+  - lib/Makefile
+  - ossfuzz/Makefile
+  - programs/Makefile
+  - tests/Makefile
+  source_files_inspected:
+  - lib/lz4.h
+  - lib/lz4file.c
+  - lib/lz4file.h
+  - lib/lz4frame.c
+  repository_tree:
+    status: captured
+    sha: 2fe74089cc566cf3a04e9f5f9d8d7d0cd2d86673
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: LZ4 - Extremely fast compression ================================
+  why_used: Extremely Fast Compression algorithm
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    - C++
+    - Python
+    - Shell
+    - Meson
+    - CMake
+    - Roff
+    - Batchfile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/lz4.h, lib/lz4file.c,
+    lib/lz4file.h, lib/lz4frame.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/lz4/blob/dev/README.md
+  path: README.md
+  blob_sha: 5805a69d777532069d79683e4991bff8dec251f0
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: e2ac923c83afdc39d419619434a7779a769a01b0
+  retrieved: true
+- type: manifest
+  path: examples/Makefile
+  blob_sha: 61255f077ab0ad4e2bbfec17be75aecce627b243
+  retrieved: true
+- type: manifest
+  path: lib/Makefile
+  blob_sha: f460ac7d98e9c480eccd4cdec2438fd959dce933
+  retrieved: true
+- type: manifest
+  path: ossfuzz/Makefile
+  blob_sha: deb2938a0d0d8749feb32f0fa5a839f25811b609
+  retrieved: true
+- type: manifest
+  path: programs/Makefile
+  blob_sha: 5af1c30ba89ce0342efe324457c08b6e12753153
+  retrieved: true
+- type: manifest
+  path: tests/Makefile
+  blob_sha: b377c8856c8d419a1c5f111f586b8cfbd20b4cae
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 1004320
+    Makefile: 63166
+    C++: 54765
+    Python: 42431
+    Shell: 23541
+    Meson: 20288
+    CMake: 16615
+    Roff: 10666
+    Batchfile: 7298
+    Dockerfile: 644
+- type: Git tree
+  status: captured
+  sha: 2fe74089cc566cf3a04e9f5f9d8d7d0cd2d86673
+  truncated: false
+- type: source_file
+  path: lib/lz4.h
+  blob_sha: 5b147b29d28f451579cf73e113afb776cc86e6e7
+  retrieved: true
+- type: source_file
+  path: lib/lz4file.c
+  blob_sha: e7f8879ec1ab9ea9a98b861d328895302d3d66e0
+  retrieved: true
+- type: source_file
+  path: lib/lz4file.h
+  blob_sha: 57c72880b4b315f6f132c0c703d1e6e093875ce6
+  retrieved: true
+- type: source_file
+  path: lib/lz4frame.c
+  blob_sha: 6dab767a74e5b8415a709f5ed1f1b01325fa2a45
+  retrieved: true

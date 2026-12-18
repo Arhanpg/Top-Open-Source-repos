@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:31:45+00:00'
+evidence_fingerprint: 8366cb3a846cbf72e9633b739cb3bfb249816e8a7955ae698ecf3ebd38cd4756
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/robust-pypi-detector
+  repository_id: 1064620211
+  url: https://github.com/SAP-samples/robust-pypi-detector
+  description: 'One Detector Fits All: Robust and Adaptive Detection of Malicious Packages from PyPI to Enterprises
+    - Paper Artifacts'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-19T17:02:13Z'
+  stars: 3
+  readme_url: https://github.com/SAP-samples/robust-pypi-detector/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 44cf99bbebbaf42325a00b9ca42b8441a5040724
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - artifact/code/feature_extractor.py
+  - artifact/code/feature_extractor_soa_detector.py
+  - artifact/code/features_api_behavior_soa_detector.py
+  - artifact/code/features_obfuscation_soa_detector.py
+  repository_tree:
+    status: captured
+    sha: 6ea262143808c243d438bab7266621771e943a7b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the materials related to the paper _One Detector Fits All: Robust and Adaptive
+    Detection of Malicious Packages from PyPI to Enterprises_ accepted at the 41st Annual Computer Security Applications
+    Conference (ACSAC) (ACSAC ''25).'
+  why_used: 'One Detector Fits All: Robust and Adaptive Detection of Malicious Packages from PyPI to Enterprises
+    - Paper Artifacts'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Pygments
+    - feedparser
+    - guarddog
+    - joblib
+    - matplotlib
+    - matplotlib-inline
+    - nltk
+    - notebook
+    - numpy
+    - packaging
+    - pandas
+    - requests
+    - scikit-learn
+    - scikit-optimize
+    - scipy
+    - seaborn
+    - semgrep
+    - xgboost
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: artifact/code/feature_extractor.py,
+    artifact/code/feature_extractor_soa_detector.py, artifact/code/features_api_behavior_soa_detector.py, artifact/code/features_obfuscation_soa_detector.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/robust-pypi-detector/blob/main/README.md
+  path: README.md
+  blob_sha: 44cf99bbebbaf42325a00b9ca42b8441a5040724
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: ff0b494c5d2068da5aaf6ed14551fb7231dbca41
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 373986
+    Jupyter Notebook: 125377
+    Shell: 214
+- type: Git tree
+  status: captured
+  sha: 6ea262143808c243d438bab7266621771e943a7b
+  truncated: false
+- type: source_file
+  path: artifact/code/feature_extractor.py
+  blob_sha: 47ea07a33a03972b555ac9335270defcca298acf
+  retrieved: true
+- type: source_file
+  path: artifact/code/feature_extractor_soa_detector.py
+  blob_sha: 472854e9e159bf04394425c407eae098201edc80
+  retrieved: true
+- type: source_file
+  path: artifact/code/features_api_behavior_soa_detector.py
+  blob_sha: d72a4bfd1881705dd11216f0bbe1affbd0161e7b
+  retrieved: true
+- type: source_file
+  path: artifact/code/features_obfuscation_soa_detector.py
+  blob_sha: 30afe37b3ea13d771d7a690aad5e4327e9acfe9b
+  retrieved: true

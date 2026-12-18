@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:19:36+00:00'
+evidence_fingerprint: 0fb9f330258f6d3f1991c171d431f9de72aef1e79ca93e0911272a8114f40d7d
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/exponential-moving-average-normalization
+  repository_id: 369926761
+  url: https://github.com/amazon-science/exponential-moving-average-normalization
+  description: 'PyTorch implementation of EMAN for self-supervised and semi-supervised learning: https://arxiv.org/abs/2101.08482'
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-06-19T00:51:40Z'
+  stars: 105
+  readme_url: https://github.com/amazon-science/exponential-moving-average-normalization/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 81bca2fe9572f27023753fc04a3b817c6c54cb8b
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - backbone/__init__.py
+  - backbone/resnet.py
+  - data/datasets.py
+  - data/randaugment.py
+  repository_tree:
+    status: captured
+    sha: 9945e8de8f780759db30d71a55042babeb136682
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a PyTorch implementation of the EMAN paper. It supports three popular self-supervised and semi-supervised
+    learning techniques, i.e., MoCo, BYOL and FixMatch.
+  why_used: 'PyTorch implementation of EMAN for self-supervised and semi-supervised learning: https://arxiv.org/abs/2101.08482'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - faiss-gpu
+    - pandas
+    - torch
+    - torchvision
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backbone/__init__.py,
+    backbone/resnet.py, data/datasets.py, data/randaugment.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/exponential-moving-average-normalization/blob/main/README.md
+  path: README.md
+  blob_sha: 81bca2fe9572f27023753fc04a3b817c6c54cb8b
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 1ebabe233d237708cf90b57d5811bc32c8dd2930
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 161208
+- type: Git tree
+  status: captured
+  sha: 9945e8de8f780759db30d71a55042babeb136682
+  truncated: false
+- type: source_file
+  path: backbone/__init__.py
+  blob_sha: 40bbce6ecf8b2da718a686e6f0dbf58bf98ec100
+  retrieved: true
+- type: source_file
+  path: backbone/resnet.py
+  blob_sha: a3bf354d1271c97a640c04ce0b906c544b6cb28c
+  retrieved: true
+- type: source_file
+  path: data/datasets.py
+  blob_sha: 2b01c78d50694d4e1f6e6d1d50d47cd31804ca88
+  retrieved: true
+- type: source_file
+  path: data/randaugment.py
+  blob_sha: b670b580d614797568d2716d8b3fdef4a7a0cb52
+  retrieved: true

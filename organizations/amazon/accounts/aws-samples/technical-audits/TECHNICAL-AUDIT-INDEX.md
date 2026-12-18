@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-18T08:58:19+00:00
+Updated: 2026-12-18T19:32:53+00:00
 
 ## Status counts
 
-- evidence_only: 187
+- evidence_only: 200
 
 ## Repository dossiers
 
@@ -114,6 +114,19 @@ Updated: 2026-12-18T08:58:19+00:00
 | alz-cfct-stack-to-stackset-migration-tool-574682934 | evidence_only | [alz-cfct-stack-to-stackset-migration-tool-574682934.md](alz-cfct-stack-to-stackset-migration-tool-574682934.md) | [alz-cfct-stack-to-stackset-migration-tool-574682934.yaml](alz-cfct-stack-to-stackset-migration-tool-574682934.yaml) |
 | amazon-a2i-sample-jupyter-notebooks-226408753 | evidence_only | [amazon-a2i-sample-jupyter-notebooks-226408753.md](amazon-a2i-sample-jupyter-notebooks-226408753.md) | [amazon-a2i-sample-jupyter-notebooks-226408753.yaml](amazon-a2i-sample-jupyter-notebooks-226408753.yaml) |
 | amazon-a2i-sample-task-uis-225953973 | evidence_only | [amazon-a2i-sample-task-uis-225953973.md](amazon-a2i-sample-task-uis-225953973.md) | [amazon-a2i-sample-task-uis-225953973.yaml](amazon-a2i-sample-task-uis-225953973.yaml) |
+| amazon-account-automation-cloudchekr-395099348 | evidence_only | [amazon-account-automation-cloudchekr-395099348.md](amazon-account-automation-cloudchekr-395099348.md) | [amazon-account-automation-cloudchekr-395099348.yaml](amazon-account-automation-cloudchekr-395099348.yaml) |
+| amazon-aggregation-query-proxy-499349843 | evidence_only | [amazon-aggregation-query-proxy-499349843.md](amazon-aggregation-query-proxy-499349843.md) | [amazon-aggregation-query-proxy-499349843.yaml](amazon-aggregation-query-proxy-499349843.yaml) |
+| amazon-ai-building-better-bots-82841558 | evidence_only | [amazon-ai-building-better-bots-82841558.md](amazon-ai-building-better-bots-82841558.md) | [amazon-ai-building-better-bots-82841558.yaml](amazon-ai-building-better-bots-82841558.yaml) |
+| amazon-ai-samples-899609759 | evidence_only | [amazon-ai-samples-899609759.md](amazon-ai-samples-899609759.md) | [amazon-ai-samples-899609759.yaml](amazon-ai-samples-899609759.yaml) |
+| amazon-ai-with-slack-bot-625138304 | evidence_only | [amazon-ai-with-slack-bot-625138304.md](amazon-ai-with-slack-bot-625138304.md) | [amazon-ai-with-slack-bot-625138304.yaml](amazon-ai-with-slack-bot-625138304.yaml) |
+| amazon-aiml-genai-streamlit-example-678859387 | evidence_only | [amazon-aiml-genai-streamlit-example-678859387.md](amazon-aiml-genai-streamlit-example-678859387.md) | [amazon-aiml-genai-streamlit-example-678859387.yaml](amazon-aiml-genai-streamlit-example-678859387.yaml) |
+| amazon-aiml-genai-streamlit-stable-diffusion-689825831 | evidence_only | [amazon-aiml-genai-streamlit-stable-diffusion-689825831.md](amazon-aiml-genai-streamlit-stable-diffusion-689825831.md) | [amazon-aiml-genai-streamlit-stable-diffusion-689825831.yaml](amazon-aiml-genai-streamlit-stable-diffusion-689825831.yaml) |
+| amazon-amplify-passwordless-login-authenticator-528507154 | evidence_only | [amazon-amplify-passwordless-login-authenticator-528507154.md](amazon-amplify-passwordless-login-authenticator-528507154.md) | [amazon-amplify-passwordless-login-authenticator-528507154.yaml](amazon-amplify-passwordless-login-authenticator-528507154.yaml) |
+| amazon-api-gateway-canary-deployment-286337647 | evidence_only | [amazon-api-gateway-canary-deployment-286337647.md](amazon-api-gateway-canary-deployment-286337647.md) | [amazon-api-gateway-canary-deployment-286337647.yaml](amazon-api-gateway-canary-deployment-286337647.yaml) |
+| amazon-api-gateway-cors-configurator-395710126 | evidence_only | [amazon-api-gateway-cors-configurator-395710126.md](amazon-api-gateway-cors-configurator-395710126.md) | [amazon-api-gateway-cors-configurator-395710126.yaml](amazon-api-gateway-cors-configurator-395710126.yaml) |
+| amazon-api-gateway-custom-request-response-204043780 | evidence_only | [amazon-api-gateway-custom-request-response-204043780.md](amazon-api-gateway-custom-request-response-204043780.md) | [amazon-api-gateway-custom-request-response-204043780.yaml](amazon-api-gateway-custom-request-response-204043780.yaml) |
+| amazon-api-gateway-header-based-versioning-395610365 | evidence_only | [amazon-api-gateway-header-based-versioning-395610365.md](amazon-api-gateway-header-based-versioning-395610365.md) | [amazon-api-gateway-header-based-versioning-395610365.yaml](amazon-api-gateway-header-based-versioning-395610365.yaml) |
+| amazon-api-gateway-mutating-webhook-for-k8-188136473 | evidence_only | [amazon-api-gateway-mutating-webhook-for-k8-188136473.md](amazon-api-gateway-mutating-webhook-for-k8-188136473.md) | [amazon-api-gateway-mutating-webhook-for-k8-188136473.yaml](amazon-api-gateway-mutating-webhook-for-k8-188136473.yaml) |
 | amazon-bedrock-agents-for-email-tasks-automation-854733447 | evidence_only | [amazon-bedrock-agents-for-email-tasks-automation-854733447.md](amazon-bedrock-agents-for-email-tasks-automation-854733447.md) | [amazon-bedrock-agents-for-email-tasks-automation-854733447.yaml](amazon-bedrock-agents-for-email-tasks-automation-854733447.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |

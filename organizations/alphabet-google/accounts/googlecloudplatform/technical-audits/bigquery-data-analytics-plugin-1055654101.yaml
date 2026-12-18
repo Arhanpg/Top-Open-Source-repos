@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:15:11+00:00'
+evidence_fingerprint: 6826ff9814a4e57c11ab4b72fe9cb032f96d3e1ee4df6e3e1d8c53b6b1e0cdd4
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bigquery-data-analytics-plugin
+  repository_id: 1055654101
+  url: https://github.com/GoogleCloudPlatform/bigquery-data-analytics-plugin
+  description: Data Analytics skills for BigQuery
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T03:04:36Z'
+  stars: 55
+  readme_url: https://github.com/GoogleCloudPlatform/bigquery-data-analytics-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f7127d90ba9d7902b689532645a3761ea088eafc
+  manifest_paths: []
+  source_files_inspected:
+  - evals/substitute_env.py
+  - scripts/adc-headers.sh
+  repository_tree:
+    status: captured
+    sha: a1e12176ced047d76a47a4380baee1baf4f77a47
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!NOTE] > Currently in beta (pre-v1.0), and may see breaking changes until the first stable release
+    (v1.0).'
+  why_used: Data Analytics skills for BigQuery
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evals/substitute_env.py,
+    scripts/adc-headers.sh'
+  setup_and_usage:
+  - 'Installation & Usage: To start interacting with your database, install the extension for your preferred AI
+    agent, then launch the agent and use natural language to ask questions or perform tasks.'
+  - 'Installation & Usage: For the latest version, check the [releases page][releases].'
+  - 'Installation & Usage: [releases]: https://github.com/GoogleCloudPlatform/bigquery-data-analytics-plugin/releases'
+  - 'Installation & Usage: You can use either of these two agents for Antigravity:'
+  - 'Installation & Usage: - Antigravity CLI version **v0.3.0** or higher'
+  - 'Installation & Usage: - Antigravity 2.0 version **v0.3.0** or higher.'
+  - 'Installation & Usage: 💡 Tip — Migrating from Gemini CLI?'
+  - 'Installation & Usage: If you previously installed this extension with gemini extensions install , you can convert
+    it to an Antigravity plugin instead of reinstalling from scratch:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bigquery-data-analytics-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: f7127d90ba9d7902b689532645a3761ea088eafc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 900
+    Shell: 151
+- type: Git tree
+  status: captured
+  sha: a1e12176ced047d76a47a4380baee1baf4f77a47
+  truncated: false
+- type: source_file
+  path: evals/substitute_env.py
+  blob_sha: 4ec23f66021b19f20e99ccfa2e9db4d50d47cec3
+  retrieved: true
+- type: source_file
+  path: scripts/adc-headers.sh
+  blob_sha: b698df496785f210cf4ecc7b40e019eec9318ee3
+  retrieved: true

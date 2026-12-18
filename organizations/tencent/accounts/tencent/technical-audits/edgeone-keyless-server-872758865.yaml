@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:17:04+00:00'
+evidence_fingerprint: 52d10c01f3598eac44f9807e828d33bf89f28726b8daaf71e3a0a8f9721b8123
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/edgeone-keyless-server
+  repository_id: 872758865
+  url: https://github.com/Tencent/edgeone-keyless-server
+  description: It is used for the keyless feature in EdgeOne.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-16T06:31:35Z'
+  stars: 1
+  readme_url: https://github.com/Tencent/edgeone-keyless-server/blob/master/readme.md
+  readme_path: readme.md
+  readme_sha: 58d9cf1b94321c1898b4dd45fe88e8bd40aa319b
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - main.go
+  - domain/entity/cipher_suites.go
+  - domain/entity/common.go
+  - domain/entity/config.go
+  repository_tree:
+    status: captured
+    sha: 3d80d3d91e9d5b5d04ef6e27da82d6e8369fcc76
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 中文
+  why_used: It is used for the keyless feature in EdgeOne.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/BurntSushi/toml
+    - github.com/andybalholm/brotli
+    - github.com/fsnotify/fsnotify
+    - github.com/go-playground/form/v4
+    - github.com/golang/mock
+    - github.com/golang/snappy
+    - github.com/google/flatbuffers
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-multierror
+    - github.com/json-iterator/go
+    - github.com/klauspost/compress
+    - github.com/lestrrat-go/strftime
+    - github.com/mitchellh/mapstructure
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/panjf2000/ants/v2
+    - github.com/pkg/errors
+    - github.com/spf13/cast
+    - github.com/valyala/bytebufferpool
+    - github.com/valyala/fasthttp
+    - go.uber.org/atomic
+    - go.uber.org/automaxprocs
+    - go.uber.org/mock
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - golang.org/x/net
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/protobuf
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - trpc.group/trpc-go/tnet
+    - trpc.group/trpc-go/trpc-go
+    - trpc.group/trpc/trpc-protocol/pb/go/trpc
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, domain/entity/cipher_suites.go,
+    domain/entity/common.go, domain/entity/config.go'
+  setup_and_usage:
+  - 'Installation: You can run the server by compiling the source code. An RPM package will be provided later for
+    direct installation.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/edgeone-keyless-server/blob/master/readme.md
+  path: readme.md
+  blob_sha: 58d9cf1b94321c1898b4dd45fe88e8bd40aa319b
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 8d13e63280e63da10797a323e3c4481808285aaa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 58321
+- type: Git tree
+  status: captured
+  sha: 3d80d3d91e9d5b5d04ef6e27da82d6e8369fcc76
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 7489c256d23c40446de249dd2b2d491133d5fa85
+  retrieved: true
+- type: source_file
+  path: domain/entity/cipher_suites.go
+  blob_sha: 1e3956345e893d630430be0020ced4d986addd1d
+  retrieved: true
+- type: source_file
+  path: domain/entity/common.go
+  blob_sha: a595941f8b9037ff813b8eae94ea45cbf78e5c4e
+  retrieved: true
+- type: source_file
+  path: domain/entity/config.go
+  blob_sha: 7c1bdcc023c54f95576c79b62c35527569936207
+  retrieved: true

@@ -1,47 +1,64 @@
 # NVIDIA/GenerativeAIExamples
 
 - Company: NVIDIA
-- GitHub account: [NVIDIA](https://github.com/NVIDIA)
+- Account: NVIDIA
 - Repository: https://github.com/NVIDIA/GenerativeAIExamples
-- Default branch inspected: main
-- Repository ID: 707237272
-- Licence: Apache-2.0 at the repository source level, subject to individual third-party/sample notices.
-- Audit status: manual_reviewed
-- Confidence: high for the selected RAG example and its container recipe; repository contains many independent examples.
-- Manual review date: 2026-12-18
+- Default branch: main
+- Audit status: evidence_only
+- Confidence: medium
+- Generated: 2026-12-18T19:12:20+00:00
 
 ## Project purpose
 
-A catalogue of reference workflows for integrating NVIDIA accelerated compute and AI microservices into generative-AI systems, including RAG, agentic workflows, data flywheels, model fine-tuning and evaluation.
+SPDX-FileCopyrightText: Copyright (c) 2023 NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier: Apache-2.0 -->
+
+## Why this project is used
+
+Generative AI reference workflows optimized for accelerated infrastructure and microservice architecture.
 
 ## Core features
 
-- RAG pipelines and document ingestion examples.
-- Agentic workflows, tool calling, knowledge-graph retrieval and data-flywheel demonstrations.
-- Integration examples for NeMo microservices, NVIDIA NIMs, Guardrails, LangChain and RAPIDS.
-- Multiple independent subprojects with their own dependency manifests and service/container recipes.
+No separately supported feature list extracted.
 
-## Technology and architecture
+## Technology stack
 
-- Mixed Python, notebooks, JavaScript/TypeScript, Docker and frontend examples.
-- The inspected RAG chain-server requirements include FastAPI/Uvicorn, LangChain/LlamaIndex, Milvus/PostgreSQL vector stores, pgvector, MinIO, OpenTelemetry and embedding/document parsing libraries.
-- A sampled RAG Dockerfile uses an Ubuntu 22.04 base, installs Python 3.10 and pip, downloads NLTK data and a Hugging Face embedding model at image-build time, and sets the sample data directory permissions to 777.
-- The project security policy routes vulnerabilities to NVIDIA PSIRT rather than public GitHub issues.
+- Languages: Jupyter Notebook, Python, TypeScript, JavaScript, Shell, Dockerfile, CSS, C, HTML, TSQL, Go Template, CMake
+- Frameworks/libraries: Unknown / not established
+- Dependency names: PyYAML, chroma, colorama, colorlog, english-words, faiss-cpu, gitlab, gpudb, gradio, gradio-log, ipython, jupyter, jupyterlab, langchain, langchain-chroma, langchain-nvidia-ai-endpoints, langchain-ollama, langchain_core, langchain_nvidia_ai_endpoints, langgraph, matplotlib, nbconvert, numpy, openai, pandas, paramiko, pexpect, pymysql, pyroute2, pyserial, pyshark, pytest, python-dotenv, ruff, seaborn, streamlit, tqdm, typeguard, unstructured, watchdog
+- Build/package tools: Python project manifest, pip requirements file
+- Runtimes: Unknown / not established
+- Databases/storage: Unknown / not established
+- Infrastructure: Unknown / not established
+- Platforms: Unknown / not established
 
-## Security and maintenance caveats
+## Architecture
 
-- The reviewed RAG Dockerfile is an example subproject, not a universal repo-wide container template. Its curl-to-pip bootstrap pattern, build-time network downloads and world-writable temporary data directory should be revisited before using it as a production baseline.
-- Pin and verify base images, bootstrap tooling, model artefacts and package hashes in production builds. Apply least-privilege ownership/modes to data directories and remove build-only tools from runtime images.
-- Vector stores, uploaded documents, extracted text and model outputs must be treated as untrusted data; enforce file limits, parser timeouts, tenant isolation and retrieval access checks in the consuming application.
-- No confirmed vulnerability was established by the selected static review.
+Architecture is not interpreted in evidence-only mode. Sampled source files: community/ai-vws-sizing-advisor/src/ingestor_server/main.py, community/ai-vws-sizing-advisor/src/ingestor_server/server.py, community/ai-vws-sizing-advisor/src/server.py, community/chat-and-rag-glean/glean_example/src/app/app.py
 
-## Evidence
+## Setup and usage
 
-- [README](https://github.com/NVIDIA/GenerativeAIExamples/blob/main/README.md)
-- [SECURITY.md](https://github.com/NVIDIA/GenerativeAIExamples/blob/main/SECURITY.md)
-- [RAG chain-server requirements](https://github.com/NVIDIA/GenerativeAIExamples/blob/main/RAG/src/chain_server/requirements.txt)
-- [RAG chain-server Dockerfile](https://github.com/NVIDIA/GenerativeAIExamples/blob/main/RAG/src/chain_server/Dockerfile)
+No setup information established.
 
-## Review boundary
+## Limitations and caveats
 
-Manual static review of repository README, security policy, one RAG dependency file and its Dockerfile. No container build, dependency audit, model download, RAG request, vector database deployment, document ingestion, integration test or benchmark was performed.
+No explicit limitations extracted; this does not mean none exist.
+
+## Evidence and provenance
+
+- README: https://github.com/NVIDIA/GenerativeAIExamples/blob/main/README.md
+- README SHA: 306d65180312953fbb580199b269d29515156017
+- Manifests: llama_3.3_nemotron_super_49B/pyproject.toml, community/5_mins_rag_no_gpu/requirements.txt, community/5g-network-operator-agent/requirements.txt, community/autonomous_5g_slicing_lab/requirements.txt, community/chat-and-rag-glean/pyproject.toml, community/data-analysis-agent/requirements.txt
+- Sampled source files: community/ai-vws-sizing-advisor/src/ingestor_server/main.py, community/ai-vws-sizing-advisor/src/ingestor_server/server.py, community/ai-vws-sizing-advisor/src/server.py, community/chat-and-rag-glean/glean_example/src/app/app.py
+- Git tree state: captured
+- Evidence fingerprint: 624589446fdab3a7813c0b358e34f445a2bf8e8d8555ac9e434b2933678df9cc
+
+## Unverified / unknown
+
+- Semantic feature and architecture interpretation is pending.
+- Framework, database, runtime and infrastructure require direct evidence.
+
+> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
+
+---
+
+Generated from upstream repository evidence; verify source links before relying on interpretations.

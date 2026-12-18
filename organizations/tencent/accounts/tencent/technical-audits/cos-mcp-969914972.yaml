@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:08:29+00:00'
+evidence_fingerprint: 636368a3fd2ecd65275619c9fe10b0c54de3d94dfbb352aaa3799d29d0f2aad1
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/cos-mcp
+  repository_id: 969914972
+  url: https://github.com/Tencent/cos-mcp
+  description: 基于 MCP 协议的腾讯云 COS MCP Server，无需编码即可让大模型快速接入腾讯云存储 (COS) 和数据万象 (CI) 能力。
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-14T02:56:32Z'
+  stars: 41
+  readme_url: https://github.com/Tencent/cos-mcp/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 78957a3d15dec4e3ebc7bdce31d989610ce9102f
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/server.ts
+  - src/__tests__/utils.test.ts
+  - src/services/ci/ai.service.ts
+  repository_tree:
+    status: captured
+    sha: fb79837d8ca8dbb3118023f3859c64cdc12c5d54
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 中文 | English
+  why_used: 基于 MCP 协议的腾讯云 COS MCP Server，无需编码即可让大模型快速接入腾讯云存储 (COS) 和数据万象 (CI) 能力。
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@modelcontextprotocol/sdk'
+    - '@types/electron'
+    - '@types/express'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/yargs'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - axios
+    - cos-nodejs-sdk-v5
+    - dotenv
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-prettier
+    - express
+    - globals
+    - jest
+    - nodemon
+    - prettier
+    - shx
+    - ts-jest
+    - typescript
+    - typescript-eslint
+    - yargs
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/server.ts,
+    src/__tests__/utils.test.ts, src/services/ci/ai.service.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/cos-mcp/blob/master/README.md
+  path: README.md
+  blob_sha: 78957a3d15dec4e3ebc7bdce31d989610ce9102f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 8cb973c6c248bae7aa29e7a29be8f5fe952d5578
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 53982
+    JavaScript: 4882
+- type: Git tree
+  status: captured
+  sha: fb79837d8ca8dbb3118023f3859c64cdc12c5d54
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 8d8ff0a677e1ddfab2952c1d88a5c833bd398412
+  retrieved: true
+- type: source_file
+  path: src/server.ts
+  blob_sha: 85428fc37b251d9d16d434d4d9859b30c36f6837
+  retrieved: true
+- type: source_file
+  path: src/__tests__/utils.test.ts
+  blob_sha: 562e78d664460fb54070333977dc39ea2e7a14b4
+  retrieved: true
+- type: source_file
+  path: src/services/ci/ai.service.ts
+  blob_sha: 6ed0727c7013ab8911dba49d5149d34a41903c58
+  retrieved: true

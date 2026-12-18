@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:11:56+00:00'
+evidence_fingerprint: e5978511b4f769a209b2a9a1c8884b2184616513220eb08b3960f552897b48b0
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/jitutils
+  repository_id: 58085226
+  url: https://github.com/dotnet/jitutils
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T22:38:35Z'
+  stars: 158
+  readme_url: https://github.com/dotnet/jitutils/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d5689b1bcec3604fd6b7f750f32381a874425114
+  manifest_paths:
+  - src/coredistools/CMakeLists.txt
+  source_files_inspected:
+  - src/AnalyzeAsm/OccurenceInfo.cs
+  - src/AnalyzeAsm/Program.cs
+  - src/Antigen/Antigen/Antigen.cs
+  - src/Antigen/Antigen/AntigenRootCommand.cs
+  repository_tree:
+    status: captured
+    sha: 4c9db5948e132cba77b00918909940dbe6ecd2e8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo holds a collection of utilities used by RyuJIT developers to automate tasks when working on
+    CoreCLR.
+  why_used: This repo holds a collection of utilities used by RyuJIT developers to automate tasks when working on
+    CoreCLR.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - C++
+    - Shell
+    - Batchfile
+    - Python
+    - C
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AnalyzeAsm/OccurenceInfo.cs,
+    src/AnalyzeAsm/Program.cs, src/Antigen/Antigen/Antigen.cs, src/Antigen/Antigen/AntigenRootCommand.cs'
+  setup_and_usage:
+  - 'Getting started: 1. Clone the jitutils repo:'
+  - 'Getting started: git clone https://github.com/dotnet/jitutils'
+  - 'Getting started: 2. Install a recent .NET Core SDK (including the dotnet command-line interface, or CLI) from
+    here.'
+  - 'Getting started: (on non-Windows, run bootstrap.sh. NOTE: On Mac, you need to first use ulimit -n 2048 or the
+    dotnet restore part of the build will fail.)'
+  - 'Getting started: 4. Optionally, add the built tools directory to your path, e.g.:'
+  - 'Getting started: set PATH=%PATH%; \jitutils\bin'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/jitutils/blob/main/README.md
+  path: README.md
+  blob_sha: d5689b1bcec3604fd6b7f750f32381a874425114
+  retrieved: true
+- type: manifest
+  path: src/coredistools/CMakeLists.txt
+  blob_sha: e3f77e738837abfdf763e88554b922873cca8f55
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1213737
+    C++: 55159
+    Shell: 24435
+    Batchfile: 15202
+    Python: 10321
+    C: 9368
+    CMake: 620
+- type: Git tree
+  status: captured
+  sha: 4c9db5948e132cba77b00918909940dbe6ecd2e8
+  truncated: false
+- type: source_file
+  path: src/AnalyzeAsm/OccurenceInfo.cs
+  blob_sha: a41e0424f325de2a0a64a8207b62310628497c0e
+  retrieved: true
+- type: source_file
+  path: src/AnalyzeAsm/Program.cs
+  blob_sha: d687b0e3218df0b1ec9939def753dcc7d6944118
+  retrieved: true
+- type: source_file
+  path: src/Antigen/Antigen/Antigen.cs
+  blob_sha: 725cbe71c2996a67cb99cb6e28aba4e3d27b7e05
+  retrieved: true
+- type: source_file
+  path: src/Antigen/Antigen/AntigenRootCommand.cs
+  blob_sha: 7deb6009447e07c2b34b735d3b80007699f66949
+  retrieved: true

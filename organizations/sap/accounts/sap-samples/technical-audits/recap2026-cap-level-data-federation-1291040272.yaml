@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:27:30+00:00'
+evidence_fingerprint: 588ef3853d484a5f90810a6c7f58b15f1526c52be7219d8c2b85dae73c80eae7
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/recap2026-cap-level-data-federation
+  repository_id: 1291040272
+  url: https://github.com/SAP-samples/recap2026-cap-level-data-federation
+  description: Hands-on workshop content for the reCAP 2026 session on CAP-level data federation
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-17T09:20:52Z'
+  stars: 3
+  readme_url: https://github.com/SAP-samples/recap2026-cap-level-data-federation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5272b1d63f515f073002565fcf30d4ac9ade3b27
+  manifest_paths:
+  - ws/package.json
+  - assets/data-service-syn/package.json
+  - assets/data-service/package.json
+  - ws/xflights/package.json
+  - ws/xtravels/package.json
+  - ws/xtravels/app/travels/package.json
+  source_files_inspected:
+  - ws/xtravels/srv/server.js
+  - ws/xtravels/app/travels/webapp/Component.js
+  - ws/xtravels/app/travels/webapp/ext/CustomActions.js
+  - assets/data-service-syn/cds-plugin.js
+  repository_tree:
+    status: captured
+    sha: ec7bc107f01619393c1ac6080f1e6432ea232ce9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Created for a re>≡CAP 2026 hands-on workshop.
+  why_used: Hands-on workshop content for the reCAP 2026 session on CAP-level data federation
+  core_features: []
+  technology_stack:
+    languages:
+    - CAP CDS
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/sqlite'
+    - '@sap/cds'
+    - '@sap/ux-ui5-tooling'
+    - '@sapui5/types'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@ui5/cli'
+    - karma
+    - karma-chrome-launcher
+    - karma-ui5
+    - karma-ui5-transpile
+    - puppeteer
+    - typescript
+    - ui5-middleware-simpleproxy
+    - ui5-task-zipper
+    - ui5-tooling-transpile
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ws/xtravels/srv/server.js,
+    ws/xtravels/app/travels/webapp/Component.js, ws/xtravels/app/travels/webapp/ext/CustomActions.js, assets/data-service-syn/cds-plugin.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/recap2026-cap-level-data-federation/blob/main/README.md
+  path: README.md
+  blob_sha: 5272b1d63f515f073002565fcf30d4ac9ade3b27
+  retrieved: true
+- type: manifest
+  path: ws/package.json
+  blob_sha: 2a07532ff95b8329507f49453ffcd8007191ac0d
+  retrieved: true
+- type: manifest
+  path: assets/data-service-syn/package.json
+  blob_sha: 42123e8ea458bb967230bd2fafd0fa1c1da1c1b2
+  retrieved: true
+- type: manifest
+  path: assets/data-service/package.json
+  blob_sha: 2478b3742097a628268fdea57f20de5438b199be
+  retrieved: true
+- type: manifest
+  path: ws/xflights/package.json
+  blob_sha: 7f3e6d4f40c9aace6ae0a576add0eead2a3755e0
+  retrieved: true
+- type: manifest
+  path: ws/xtravels/package.json
+  blob_sha: b1dbb688732ea0cd572a7e00134312122fe85aae
+  retrieved: true
+- type: manifest
+  path: ws/xtravels/app/travels/package.json
+  blob_sha: ca8ec7070d361661a8500798fdc099e13c648976
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CAP CDS: 27168
+    JavaScript: 9025
+    HTML: 1206
+- type: Git tree
+  status: captured
+  sha: ec7bc107f01619393c1ac6080f1e6432ea232ce9
+  truncated: false
+- type: source_file
+  path: ws/xtravels/srv/server.js
+  blob_sha: 01dbaa611dcffbade131202bf5e44354a23ee9bf
+  retrieved: true
+- type: source_file
+  path: ws/xtravels/app/travels/webapp/Component.js
+  blob_sha: c2c234f82cb45cc3fd4f70485650e5d809492dd7
+  retrieved: true
+- type: source_file
+  path: ws/xtravels/app/travels/webapp/ext/CustomActions.js
+  blob_sha: b5b7144dda5bf6b960f2652c7ef583f5b50d350a
+  retrieved: true
+- type: source_file
+  path: assets/data-service-syn/cds-plugin.js
+  blob_sha: 50e1fa4f348a6ec7951672ac14c843de9e58fb2c
+  retrieved: true

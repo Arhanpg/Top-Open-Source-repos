@@ -1,0 +1,62 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:20:55+00:00'
+evidence_fingerprint: e09f555cf0d7007ed9efefad262cdecdd7a45e1d6d5eccc464d814b80e1ee33d
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/image-mapper-helm
+  repository_id: 652953976
+  url: https://github.com/SAP/image-mapper-helm
+  description: Helm chart for https://github.com/sap/image-mapper
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T07:24:17Z'
+  stars: 3
+  readme_url: https://github.com/SAP/image-mapper-helm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c40b1fc2a5ffa2d8076578ae7c74ffcfc8d369cc
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: fa8393d55857acb23f55d3cc0daf8d18958fcc0f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Helm chart for https://github.com/sap/image-mapper.
+  why_used: Helm chart for https://github.com/sap/image-mapper
+  core_features: []
+  technology_stack:
+    languages:
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/image-mapper-helm/blob/main/README.md
+  path: README.md
+  blob_sha: c40b1fc2a5ffa2d8076578ae7c74ffcfc8d369cc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go Template: 2101
+- type: Git tree
+  status: captured
+  sha: fa8393d55857acb23f55d3cc0daf8d18958fcc0f
+  truncated: false

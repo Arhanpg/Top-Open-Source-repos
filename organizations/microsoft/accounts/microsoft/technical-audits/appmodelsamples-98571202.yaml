@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:16:16+00:00'
+evidence_fingerprint: 8372e279dbc2bdf3c413881ec51d3ce97781adce6e489ce1159a1aefe4a6f278
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AppModelSamples
+  repository_id: 98571202
+  url: https://github.com/microsoft/AppModelSamples
+  description: Sample code for AppModel features
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-30T18:22:06Z'
+  stars: 219
+  readme_url: https://github.com/microsoft/AppModelSamples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1b680aee668a0c20b4f3449845f0d1794c9cd846
+  manifest_paths: []
+  source_files_inspected:
+  - Samples/PackageWithExternalLocation/cppwinrt/PackageWithExternalLocationCppAppSetup/main.cpp
+  - Samples/BananaEdit/BananaEdit/App.xaml.cs
+  - Samples/BananaEdit/BananaEdit/MainPage.xaml.cs
+  - Samples/BananaEdit/BananaEdit/Program.cs
+  repository_tree:
+    status: captured
+    sha: db205db266390d16688968a9440ce6311d021ac4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The App Model represents the core application activation and lifecycle management infrastructure in
+    the platform. These are the components that are responsible for actually activating apps, creating processes,
+    integrating the app with the platform, managing the activate-suspend-resume-terminate cycle, negotiating resource
+    allocations, and so on. The App Model also exposes some developer-focused APIs for diagnostics. More information:'
+  why_used: Sample code for AppModel features
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Samples/PackageWithExternalLocation/cppwinrt/PackageWithExternalLocationCppAppSetup/main.cpp,
+    Samples/BananaEdit/BananaEdit/App.xaml.cs, Samples/BananaEdit/BananaEdit/MainPage.xaml.cs, Samples/BananaEdit/BananaEdit/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AppModelSamples/blob/master/README.md
+  path: README.md
+  blob_sha: 1b680aee668a0c20b4f3449845f0d1794c9cd846
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: db205db266390d16688968a9440ce6311d021ac4
+  truncated: false
+- type: source_file
+  path: Samples/PackageWithExternalLocation/cppwinrt/PackageWithExternalLocationCppAppSetup/main.cpp
+  blob_sha: 079e9571b26b1ff704d0282dfe364563b579a3d2
+  retrieved: true
+- type: source_file
+  path: Samples/BananaEdit/BananaEdit/App.xaml.cs
+  blob_sha: d2a0bc67008c6117b30aea803fa944d158a2757c
+  retrieved: true
+- type: source_file
+  path: Samples/BananaEdit/BananaEdit/MainPage.xaml.cs
+  blob_sha: 338fc8ba4111a0d974d3d572de90200dfba5da24
+  retrieved: true
+- type: source_file
+  path: Samples/BananaEdit/BananaEdit/Program.cs
+  blob_sha: 797919343246b1a37aae59122e69a99558e5130c
+  retrieved: true

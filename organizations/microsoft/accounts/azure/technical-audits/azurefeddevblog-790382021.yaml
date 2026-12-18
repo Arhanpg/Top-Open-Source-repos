@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:20:16+00:00'
+evidence_fingerprint: 9f5f9d2099b793bcaf18466ec08bb632558c1db051dfb3709a6217419087aa61
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureFedDevBlog
+  repository_id: 790382021
+  url: https://github.com/Azure/AzureFedDevBlog
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-29T19:14:42Z'
+  stars: 4
+  readme_url: https://github.com/Azure/AzureFedDevBlog/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5cd7cecfc87a7a3d4fe78421b6e04ba7d501b1b0
+  manifest_paths:
+  - blogs/creating-azdo-container-build-agents/linux-agent/dockerfile
+  - blogs/creating-azdo-container-build-agents/windows-agent/dockerfile
+  source_files_inspected:
+  - blogs/creating-azdo-container-build-agents/linux-agent/start.sh
+  - blogs/using-azure-service-bus-in-azure-us-government/Program.cs
+  - blogs/using-azure-service-bus-in-azure-us-government/ServiceBusQueueReader.cs
+  - blogs/using-azure-service-bus-in-azure-us-government/ServiceBusQueueWriter.cs
+  repository_tree:
+    status: captured
+    sha: 8a6c8e175d62ede8ecb78f5b30d3d0ac7d156d7f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> This repo has been populated by an initial template to help get you started. Please > make sure to
+    update the content to build a great experience for community-building.'
+  why_used: '> This repo has been populated by an initial template to help get you started. Please > make sure to
+    update the content to build a great experience for community-building.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Bicep
+    - PowerShell
+    - C#
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: blogs/creating-azdo-container-build-agents/linux-agent/start.sh,
+    blogs/using-azure-service-bus-in-azure-us-government/Program.cs, blogs/using-azure-service-bus-in-azure-us-government/ServiceBusQueueReader.cs,
+    blogs/using-azure-service-bus-in-azure-us-government/ServiceBusQueueWriter.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureFedDevBlog/blob/main/README.md
+  path: README.md
+  blob_sha: 5cd7cecfc87a7a3d4fe78421b6e04ba7d501b1b0
+  retrieved: true
+- type: manifest
+  path: blogs/creating-azdo-container-build-agents/linux-agent/dockerfile
+  blob_sha: 6304fb8a47c478da5530800977a6b4b5c2c18005
+  retrieved: true
+- type: manifest
+  path: blogs/creating-azdo-container-build-agents/windows-agent/dockerfile
+  blob_sha: 6a193c58ed0fe3d21f382df9d8d6268eaf515ee4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Bicep: 12510
+    PowerShell: 5595
+    C#: 4817
+    Shell: 3124
+- type: Git tree
+  status: captured
+  sha: 8a6c8e175d62ede8ecb78f5b30d3d0ac7d156d7f
+  truncated: false
+- type: source_file
+  path: blogs/creating-azdo-container-build-agents/linux-agent/start.sh
+  blob_sha: 21ac456691fa76851285e1bc670b358f3e91a33d
+  retrieved: true
+- type: source_file
+  path: blogs/using-azure-service-bus-in-azure-us-government/Program.cs
+  blob_sha: 9389455ba7271751d3e3b34448e12ef3ce59ebc3
+  retrieved: true
+- type: source_file
+  path: blogs/using-azure-service-bus-in-azure-us-government/ServiceBusQueueReader.cs
+  blob_sha: 4e0e8c62823ff8ebed79c21dd0b385abfd261c72
+  retrieved: true
+- type: source_file
+  path: blogs/using-azure-service-bus-in-azure-us-government/ServiceBusQueueWriter.cs
+  blob_sha: a5b7491a5cab016e28333f4f0b10b7217dc42082
+  retrieved: true

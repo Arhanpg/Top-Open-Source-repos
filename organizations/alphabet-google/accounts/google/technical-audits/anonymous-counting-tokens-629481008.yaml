@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:30:01+00:00'
+evidence_fingerprint: 604b1b2348aaabcf7c48c9cfbad08b953afbcf91eaeed6f8e23895c2eb2d2b99
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/anonymous-counting-tokens
+  repository_id: 629481008
+  url: https://github.com/google/anonymous-counting-tokens
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-25T20:18:53Z'
+  stars: 21
+  readme_url: https://github.com/google/anonymous-counting-tokens/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6635e99972fee4ff9b8b40a45dce9a2f5dd52d66
+  manifest_paths: []
+  source_files_inspected:
+  - act/act.h
+  - act/act_v0/act_v0.cc
+  - act/act_v0/act_v0.h
+  - act/act_v0/act_v0_test.cc
+  repository_tree:
+    status: captured
+    sha: 22502fb41773fc4aa5a688f7d38da93e3391359b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An anonymous counting token (ACT) scheme allows Clients to obtain blind signatures or MACs (aka tokens)
+    on messages of their choice, while at the same time enabling Issuers to enforce rate limits on the number of
+    tokens that a client can obtain for each message. Specifically,
+  why_used: An anonymous counting token (ACT) scheme allows Clients to obtain blind signatures or MACs (aka tokens)
+    on messages of their choice, while at the same time enabling Issuers to enforce rate limits on the number of
+    tokens that a client can obtain for each message. Specifically,
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Starlark
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: act/act.h, act/act_v0/act_v0.cc,
+    act/act_v0/act_v0.h, act/act_v0/act_v0_test.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/anonymous-counting-tokens/blob/main/README.md
+  path: README.md
+  blob_sha: 6635e99972fee4ff9b8b40a45dce9a2f5dd52d66
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 120490
+    Starlark: 10844
+- type: Git tree
+  status: captured
+  sha: 22502fb41773fc4aa5a688f7d38da93e3391359b
+  truncated: false
+- type: source_file
+  path: act/act.h
+  blob_sha: e426d2146da43c2331fc2db71be4ffb414997f9e
+  retrieved: true
+- type: source_file
+  path: act/act_v0/act_v0.cc
+  blob_sha: 228f0db6194b02480906fac729b044356fec2065
+  retrieved: true
+- type: source_file
+  path: act/act_v0/act_v0.h
+  blob_sha: c499a9287c9708bb09838775a453058e95229dc5
+  retrieved: true
+- type: source_file
+  path: act/act_v0/act_v0_test.cc
+  blob_sha: 2c1747166234eea8a9aab2bac24d47465e62b5ae
+  retrieved: true

@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:08:52+00:00'
+evidence_fingerprint: 8d40c31819524f4f6819fe7bd5d9249e4fe861889642a3fd7b0d0ac64ad21202
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/evolution-of-cooperation-multilingual-llm
+  repository_id: 1416486419
+  url: https://github.com/amazon-science/evolution-of-cooperation-multilingual-llm
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T15:36:23Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/evolution-of-cooperation-multilingual-llm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 324c7614489f2a9b46b6163d4a3234af15afe85d
+  manifest_paths: []
+  source_files_inspected:
+  - __init__.py
+  - generalized_fn_eng_gen_cache.py
+  - generalized_fn_eng_no_cache.py
+  - generalized_fn_french_gen_cache.py
+  repository_tree:
+    status: captured
+    sha: f63fbb35a4b8d21bbfe03daad7d369ad6f0d740c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Understanding the dynamics of Large Language Model (LLM) interactions is becoming increasingly important
+    as more LLM systems become autonomously deployed, particularly with the proliferation of agentic AI. We investigate
+    the evolutionary dynamics of cooperation in multi-agent LLM systems where agents play the repeated Prisoner's
+    Dilemma while embedded in diverse network topologies. Strategies are expressed as natural-language prompts in
+    English, French, and Hindi, and evolve over 100 generations via replication and mutation across a population
+    of 50 GPT-4o agents. We find that cooperation persists long-term across all languages and topologies, but stability
+    depends heavily on network structure and linguistic framing. Scale-free networks sustain the highest cooperation,
+    while centralized topologies (complete, star) exhibit extreme oscillations. French networks show the highest
+    volatility;
+  why_used: Understanding the dynamics of Large Language Model (LLM) interactions is becoming increasingly important
+    as more LLM systems become autonomously deployed, particularly with the proliferation of agentic AI. We investigate
+    the evolutionary dynamics of cooperation in multi-agent LLM systems where agents play the repeated Prisoner's
+    Dilemma while embedded in diverse network topologies. Strategies are expressed as natural-language prompts in
+    English, French, and Hindi, and evolve over 100 generations via replication and mutation across a population
+    of 50 GPT-4o agents. We find that cooperation persists long-term across all languages and topologies, but stability
+    depends heavily on network structure and linguistic framing. Scale-free networks sustain the highest cooperation,
+    while centralized topologies (complete, star) exhibit extreme oscillations. French networks show the highest
+    volatility;
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, generalized_fn_eng_gen_cache.py,
+    generalized_fn_eng_no_cache.py, generalized_fn_french_gen_cache.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/evolution-of-cooperation-multilingual-llm/blob/main/README.md
+  path: README.md
+  blob_sha: 324c7614489f2a9b46b6163d4a3234af15afe85d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 4224425
+    Python: 191181
+- type: Git tree
+  status: captured
+  sha: f63fbb35a4b8d21bbfe03daad7d369ad6f0d740c
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: a8e19de1c0abf5d66cdad2955cf26d512346ff29
+  retrieved: true
+- type: source_file
+  path: generalized_fn_eng_gen_cache.py
+  blob_sha: 1ea860b342758bcd43c4db7f02e02ee797e0409a
+  retrieved: true
+- type: source_file
+  path: generalized_fn_eng_no_cache.py
+  blob_sha: c24dad1cef282b0722943b89f24136fa3dda9bf9
+  retrieved: true
+- type: source_file
+  path: generalized_fn_french_gen_cache.py
+  blob_sha: 71e254e22753a64810db61e85f46ce0fb02969d0
+  retrieved: true

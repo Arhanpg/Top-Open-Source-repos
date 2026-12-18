@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:14:56+00:00'
+evidence_fingerprint: 106125d8371b5cda0708fc3c0c005fd63fc472fda5ca5abd7b40e0d89d58b8a8
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/dla-maxcut-barren-plateaus
+  repository_id: 1244135227
+  url: https://github.com/Tencent/dla-maxcut-barren-plateaus
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T03:35:13Z'
+  stars: 2
+  readme_url: https://github.com/Tencent/dla-maxcut-barren-plateaus/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d10145a05b9c5d275c8bb7fdd8bd9a401e1d3503
+  manifest_paths:
+  - pyproject.toml
+  - libs/dlax/Cargo.toml
+  - libs/dlax/pyproject.toml
+  source_files_inspected:
+  - libs/dlax/src/lib.rs
+  - main.py
+  - libs/dlax/src/dla.rs
+  - libs/dlax/src/partitions.rs
+  repository_tree:
+    status: captured
+    sha: 99aa721ec269a61e3055e3fe396fc4bfe43e8f25
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Code and data for **QAOA-MaxCut has barren plateaus for almost all graphs**, by Rui Mao, Pei Yuan, Jonathan
+    Allcock and Shengyu Zhang (arXiv:2512.24577).
+  why_used: Code and data for **QAOA-MaxCut has barren plateaus for almost all graphs**, by Rui Mao, Pei Yuan, Jonathan
+    Allcock and Shengyu Zhang (arXiv:2512.24577).
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Rust
+    frameworks_and_libraries: []
+    dependencies:
+    - dlax
+    - networkx
+    - num-bigint
+    - num-traits
+    - pynauty
+    - pyo3
+    build_and_package_tools:
+    - Cargo manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: libs/dlax/src/lib.rs,
+    main.py, libs/dlax/src/dla.rs, libs/dlax/src/partitions.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/dla-maxcut-barren-plateaus/blob/main/README.md
+  path: README.md
+  blob_sha: d10145a05b9c5d275c8bb7fdd8bd9a401e1d3503
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 1845936321694809be00ab0e81259e38a58ba183
+  retrieved: true
+- type: manifest
+  path: libs/dlax/Cargo.toml
+  blob_sha: 58eec5b93a50a616ad8cbfbde6f7d3489805f522
+  retrieved: true
+- type: manifest
+  path: libs/dlax/pyproject.toml
+  blob_sha: 5f572c6fb5ee2113e4bbe629160bf3c0eb3157fe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 91593
+    Rust: 21063
+- type: Git tree
+  status: captured
+  sha: 99aa721ec269a61e3055e3fe396fc4bfe43e8f25
+  truncated: false
+- type: source_file
+  path: libs/dlax/src/lib.rs
+  blob_sha: 5c59f9adbc4355742f6fe78457f6aed6d141d046
+  retrieved: true
+- type: source_file
+  path: main.py
+  blob_sha: 27191ad210bf4bdc95a36a606714886f973902d2
+  retrieved: true
+- type: source_file
+  path: libs/dlax/src/dla.rs
+  blob_sha: 845eb5421d888519ed96ddf9f404e8435b135abb
+  retrieved: true
+- type: source_file
+  path: libs/dlax/src/partitions.rs
+  blob_sha: 92bb4122f868a27fe4499fd32aed7e270279d182
+  retrieved: true

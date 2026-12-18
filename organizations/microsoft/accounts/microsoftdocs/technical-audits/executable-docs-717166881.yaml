@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:20:40+00:00'
+evidence_fingerprint: f031e80950460296ae5faee9c1e6bc4f34272733ea0f457f607f83b5841b4082
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/executable-docs
+  repository_id: 717166881
+  url: https://github.com/MicrosoftDocs/executable-docs
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-06T03:02:29Z'
+  stars: 13
+  readme_url: https://github.com/MicrosoftDocs/executable-docs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3d356efbdeea9ae2792993c4a1eba1e676c0f301
+  manifest_paths:
+  - tools/Dockerfile
+  - tools/requirements.txt
+  - scenarios/AIChatApp/requirements.txt
+  - scenarios/DeployLLMWithTorchserveOnAKS/Dockerfile
+  - scenarios/DeployLLMWithTorchserveOnAKS/requirements.txt
+  - scenarios/PostgresRagLlmDemo/requirements.txt
+  source_files_inspected:
+  - scenarios/AIChatApp/app.py
+  - scenarios/AksOpenAiTerraform/magic8ball/app.py
+  - .github/workflows/sync.py
+  - scenarios/DeployLLMWithTorchserveOnAKS/handler.py
+  repository_tree:
+    status: captured
+    sha: 635d1f3cc4fe52b05b460abbefcb8aab2bc2d793
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Executable Documentation (a.k.a **Exec Docs**) is a novel approach to simplify the evaluation and adoption
+    of solutions provided with a CLI tool, such as Azure services.
+  why_used: Executable Documentation (a.k.a **Exec Docs**) is a novel approach to simplify the evaluation and adoption
+    of solutions provided with a CLI tool, such as Azure services.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - HCL
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - azure-identity
+    - beautifulsoup4
+    - chainlit
+    - chromadb
+    - langchain
+    - langchain-text-splitters
+    - numpy
+    - openai
+    - psycopg2
+    - requests
+    - requests-kerberos
+    - requests-ntlm
+    - requests-toolbelt
+    - tiktoken
+    - torch
+    - torch-model-archiver
+    - torchserve
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scenarios/AIChatApp/app.py,
+    scenarios/AksOpenAiTerraform/magic8ball/app.py, .github/workflows/sync.py, scenarios/DeployLLMWithTorchserveOnAKS/handler.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/executable-docs/blob/main/README.md
+  path: README.md
+  blob_sha: 3d356efbdeea9ae2792993c4a1eba1e676c0f301
+  retrieved: true
+- type: manifest
+  path: tools/Dockerfile
+  blob_sha: 98ba9396853b5d3e8dd3663c03764abfb8abc789
+  retrieved: true
+- type: manifest
+  path: tools/requirements.txt
+  blob_sha: f55b87e476123b93c6b1388cf664fbbdb299574f
+  retrieved: true
+- type: manifest
+  path: scenarios/AIChatApp/requirements.txt
+  blob_sha: 6bfe7c298ba633df299469475bcd110c9461728a
+  retrieved: true
+- type: manifest
+  path: scenarios/DeployLLMWithTorchserveOnAKS/Dockerfile
+  blob_sha: 2d874b4a8cc71ed55ff2558a4e82bfca7688c83e
+  retrieved: true
+- type: manifest
+  path: scenarios/DeployLLMWithTorchserveOnAKS/requirements.txt
+  blob_sha: 262c93aea02ce587af4f77563370ab23f1fad660
+  retrieved: true
+- type: manifest
+  path: scenarios/PostgresRagLlmDemo/requirements.txt
+  blob_sha: c640a75ecb644c25342bb5f67f4fad78bf1aaf65
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 116549
+    Shell: 27561
+    HCL: 13370
+    Dockerfile: 1765
+- type: Git tree
+  status: captured
+  sha: 635d1f3cc4fe52b05b460abbefcb8aab2bc2d793
+  truncated: false
+- type: source_file
+  path: scenarios/AIChatApp/app.py
+  blob_sha: 066f1b913af5418f1981ce64563b3ff8d8bc4a89
+  retrieved: true
+- type: source_file
+  path: scenarios/AksOpenAiTerraform/magic8ball/app.py
+  blob_sha: a3de44d3a2437e73f58fff18dff3b2e00b813c16
+  retrieved: true
+- type: source_file
+  path: .github/workflows/sync.py
+  blob_sha: 125e839eddc82faff12682f4052b0adcd1796397
+  retrieved: true
+- type: source_file
+  path: scenarios/DeployLLMWithTorchserveOnAKS/handler.py
+  blob_sha: 1539b4ae6ba88f45f196ba992e9d94e09aa2b13f
+  retrieved: true

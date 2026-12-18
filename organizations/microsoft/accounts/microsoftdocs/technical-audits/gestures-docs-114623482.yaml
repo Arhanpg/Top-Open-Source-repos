@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:31:21+00:00'
+evidence_fingerprint: 925ec8ef74b21c586af86dafadfbc400e9035180ed0fdfee73212e0b1c5baa40
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/gestures-docs
+  repository_id: 114623482
+  url: https://github.com/MicrosoftDocs/gestures-docs
+  description: Documentation for Project Prague, an SDK for hand gestures by Microsoft.
+  default_branch: live
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-26T07:16:02Z'
+  stars: 3
+  readme_url: https://github.com/MicrosoftDocs/gestures-docs/blob/live/README.md
+  readme_path: README.md
+  readme_sha: f88d52f73515ae9a26d7a03ab73ed6eea076e184
+  manifest_paths: []
+  source_files_inspected:
+  - CodeSnippets/ConnectToEndPoint.cs
+  - CodeSnippets/Cursor.cs
+  - CodeSnippets/DestroyAllPrimitives.cs
+  - CodeSnippets/DisposeGesturesService.cs
+  repository_tree:
+    status: captured
+    sha: 920ee7a3d1fd60ab871f35bd3e90af509ba90bec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Documentation for Project Prague, an SDK for hand gestures by Microsoft.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: CodeSnippets/ConnectToEndPoint.cs,
+    CodeSnippets/Cursor.cs, CodeSnippets/DestroyAllPrimitives.cs, CodeSnippets/DisposeGesturesService.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/gestures-docs/blob/live/README.md
+  path: README.md
+  blob_sha: f88d52f73515ae9a26d7a03ab73ed6eea076e184
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 12874
+- type: Git tree
+  status: captured
+  sha: 920ee7a3d1fd60ab871f35bd3e90af509ba90bec
+  truncated: false
+- type: source_file
+  path: CodeSnippets/ConnectToEndPoint.cs
+  blob_sha: 4e959cd78787ce899353802501897edc150894f6
+  retrieved: true
+- type: source_file
+  path: CodeSnippets/Cursor.cs
+  blob_sha: a89dbb356496de8a22e23166952b26a8c8d3076a
+  retrieved: true
+- type: source_file
+  path: CodeSnippets/DestroyAllPrimitives.cs
+  blob_sha: c22af32378c9f309b8ac201bae4d10ba13873a29
+  retrieved: true
+- type: source_file
+  path: CodeSnippets/DisposeGesturesService.cs
+  blob_sha: b1287907aa4605353c611dec998df06c8fb7ff74
+  retrieved: true

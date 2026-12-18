@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:12:04+00:00'
+evidence_fingerprint: 5420521b098993e27b5a1a91bf7e5944f198b88d1013bcf770f6eb74fa0dc4a6
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AppInsights.EnterpriseTelemetry
+  repository_id: 320904821
+  url: https://github.com/microsoft/AppInsights.EnterpriseTelemetry
+  description: Library for capturing telemetry in an Enterprise level application
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-17T09:12:50Z'
+  stars: 9
+  readme_url: https://github.com/microsoft/AppInsights.EnterpriseTelemetry/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5cd7cecfc87a7a3d4fe78421b6e04ba7d501b1b0
+  manifest_paths: []
+  source_files_inspected:
+  - src/AppInsightsInitializers/ClientSideErrorInitializer.cs
+  - src/AppInsightsInitializers/RequestResponseInitializer.cs
+  - src/AppInsightsInitializers/ResponseCodeTranslationIntitializer.cs
+  - src/AppInsightsInitializers/TrackingInitializer.cs
+  repository_tree:
+    status: captured
+    sha: fe26f27c382f169450c0700b7eb26372ec8ae909
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> This repo has been populated by an initial template to help get you started. Please > make sure to
+    update the content to build a great experience for community-building.'
+  why_used: Library for capturing telemetry in an Enterprise level application
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AppInsightsInitializers/ClientSideErrorInitializer.cs,
+    src/AppInsightsInitializers/RequestResponseInitializer.cs, src/AppInsightsInitializers/ResponseCodeTranslationIntitializer.cs,
+    src/AppInsightsInitializers/TrackingInitializer.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AppInsights.EnterpriseTelemetry/blob/main/README.md
+  path: README.md
+  blob_sha: 5cd7cecfc87a7a3d4fe78421b6e04ba7d501b1b0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 233397
+- type: Git tree
+  status: captured
+  sha: fe26f27c382f169450c0700b7eb26372ec8ae909
+  truncated: false
+- type: source_file
+  path: src/AppInsightsInitializers/ClientSideErrorInitializer.cs
+  blob_sha: 88e0681e493c678d6bb9d3049a1d30584d5a27e2
+  retrieved: true
+- type: source_file
+  path: src/AppInsightsInitializers/RequestResponseInitializer.cs
+  blob_sha: c54832b3e5f944ccd82dbb35f78703a492994c36
+  retrieved: true
+- type: source_file
+  path: src/AppInsightsInitializers/ResponseCodeTranslationIntitializer.cs
+  blob_sha: 998d789f681f7951fbde0262953c89146bb4ac21
+  retrieved: true
+- type: source_file
+  path: src/AppInsightsInitializers/TrackingInitializer.cs
+  blob_sha: b7a7c7830b1ba4ae6c18d5d5e7d66d94e6a7910b
+  retrieved: true

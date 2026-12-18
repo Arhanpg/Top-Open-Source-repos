@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:30:17+00:00'
+evidence_fingerprint: 50e820be133f568bb60c44c8cc151e301e0b6daac6789e1834d29476d2d8faa2
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/fair-ordinal-regression
+  repository_id: 456432080
+  url: https://github.com/amazon-science/fair-ordinal-regression
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-06T22:44:18Z'
+  stars: 1
+  readme_url: https://github.com/amazon-science/fair-ordinal-regression/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fcc49736dfb7b6038c9272ff9ebb0a2ae8f5d541
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - learn_fair_threshold_model/evaluation.py
+  - learn_fair_threshold_model/learn_fair_model.py
+  - learn_fair_threshold_model/learn_fair_score_function.py
+  - learn_fair_threshold_model/local_search_demographic_parity.py
+  repository_tree:
+    status: captured
+    sha: dd9702f6371125e7ad157fea2c906a54d08c450b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code for our AISTATS 2022 paper Pairwise Fairness for Ordinal Regression.
+  why_used: This repository contains code for our AISTATS 2022 paper Pairwise Fairness for Ordinal Regression.
+  core_features: []
+  technology_stack:
+    languages:
+    - Roff
+    - Python
+    - MATLAB
+    frameworks_and_libraries: []
+    dependencies:
+    - fairlearn
+    - matplotlib
+    - numpy
+    - pandas
+    - pip
+    - python
+    - requests
+    - scikit-learn
+    - scipy
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: learn_fair_threshold_model/evaluation.py,
+    learn_fair_threshold_model/learn_fair_model.py, learn_fair_threshold_model/learn_fair_score_function.py, learn_fair_threshold_model/local_search_demographic_parity.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/fair-ordinal-regression/blob/main/README.md
+  path: README.md
+  blob_sha: fcc49736dfb7b6038c9272ff9ebb0a2ae8f5d541
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 9320acdbd5762c83ed378bc49192ebfae83573fd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Roff: 105714
+    Python: 71992
+    MATLAB: 2081
+- type: Git tree
+  status: captured
+  sha: dd9702f6371125e7ad157fea2c906a54d08c450b
+  truncated: false
+- type: source_file
+  path: learn_fair_threshold_model/evaluation.py
+  blob_sha: a8f1be90bdd8c0581e6cf29c804f6829acb13d9e
+  retrieved: true
+- type: source_file
+  path: learn_fair_threshold_model/learn_fair_model.py
+  blob_sha: ae8e7d19642fe8f0537816a4661a7e6eb3d2bd73
+  retrieved: true
+- type: source_file
+  path: learn_fair_threshold_model/learn_fair_score_function.py
+  blob_sha: 86a557ba6b1c0c41c63573ae4d5652448ee29c0d
+  retrieved: true
+- type: source_file
+  path: learn_fair_threshold_model/local_search_demographic_parity.py
+  blob_sha: 486d3e3ecf2bc629323fd5e4405cc46ddf71f5e0
+  retrieved: true

@@ -1,7 +1,6 @@
 schema_version: '1.0'
-audit_status: manual_reviewed
-generated_at: '2026-12-18T19:28:00+05:30'
-manual_reviewed_at: '2026-12-18T19:28:00+05:30'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:22:58+00:00'
 evidence_fingerprint: 212fe0bb70b08ab25b1177234467cca6cbae42bd392a1f4752144f02245d91d6
 repository_metadata:
   company: NVIDIA
@@ -35,7 +34,7 @@ repository_metadata:
   - crates/adaptive/src/learner/mod.rs
   repository_tree:
     status: captured
-    sha: 43579e3c10003ef2d57ced4424aae50a55e2d7ef
+    sha: 8852d3933993afca59424ec869b255cd0e14f114
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -151,20 +150,6 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
-manual_review:
-  scope: 'Selected upstream documentation, licence/security guidance, manifests and implementation files were inspected manually; this is not an exhaustive repository-wide audit.'
-  execution: 'No local build, tests, runtime, deployment, model inference/training, benchmark, fuzzing or penetration test was performed.'
-  findings:
-    - 'NeMo Relay is a multi-language agent runtime/library for observing, controlling and tuning model/tool calls through execution scopes, events, middleware and plugins.'
-    - 'The Rust 2024 workspace includes Rust, Python, Go and Node.js bindings; Cargo declares Rust 1.95 and Apache-2.0.'
-    - 'The dynamic plugin configuration resolution path calls apply_secure_defaults() before evaluating plugin manifests; omitted settings become startup Required and artifact attestation SignatureRequired.'
-    - 'Dynamic plugin policy supports signed-artifact trust, SHA-256 artifact digests and trusted Ed25519 keys.'
-    - 'The daemon client-token reader enforces owner-private credentials: it rejects symlinks/non-regular files, insecure permissions, wrong ownership and oversized/invalid contents, and never logs the token.'
-  limitations:
-    - 'Signed plugins still depend on protecting the configured trust root, key distribution and policy files; a valid signature does not make plugin code harmless.'
-    - 'Trace payloads can contain prompts and tool outputs; redact and restrict exported observability data.'
-    - 'No plugin loading, agent integration, runtime or security test was performed.'
-
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/NeMo-Relay/blob/main/README.md
@@ -212,7 +197,7 @@ evidence_sources:
     Batchfile: 434
 - type: Git tree
   status: captured
-  sha: 43579e3c10003ef2d57ced4424aae50a55e2d7ef
+  sha: 8852d3933993afca59424ec869b255cd0e14f114
   truncated: false
 - type: source_file
   path: crates/adaptive/src/acg/mod.rs
@@ -230,43 +215,3 @@ evidence_sources:
   path: crates/adaptive/src/learner/mod.rs
   blob_sha: 6912b29907416c314c8d6b7d0addc6786f2b5881
   retrieved: true
-  - type: README
-    url: 'https://github.com/NVIDIA/NeMo-Relay/blob/main/README.md'
-    path: 'README.md'
-    blob_sha: '2184b75cd6197a8027dadddbb4e6fb1b77325817'
-    retrieved: true
-  - type: license
-    url: 'https://github.com/NVIDIA/NeMo-Relay/blob/main/LICENSE'
-    path: 'LICENSE'
-    blob_sha: '261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64'
-    retrieved: true
-  - type: security_policy
-    url: 'https://github.com/NVIDIA/NeMo-Relay/blob/main/SECURITY.md'
-    path: 'SECURITY.md'
-    blob_sha: 'abf86718b19c8791150521bb9ba0f35b95d5cb39'
-    retrieved: true
-  - type: manifest
-    url: 'https://github.com/NVIDIA/NeMo-Relay/blob/main/Cargo.toml'
-    path: 'Cargo.toml'
-    blob_sha: '186ec4f213662f61620db29d8e6e97c78b231fc9'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/NeMo-Relay/blob/main/crates/runtime/src/api/scope.rs'
-    path: 'crates/runtime/src/api/scope.rs'
-    blob_sha: '8598e3ea2e579195a3b3d98cc5fe9bcde8d4dcaa'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/NeMo-Relay/blob/main/crates/plugin-host/src/dynamic/policy.rs'
-    path: 'crates/plugin-host/src/dynamic/policy.rs'
-    blob_sha: '9068a1bf34b32492f6e112af2f2163203691dd29'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/NeMo-Relay/blob/main/crates/plugin-host/src/dynamic/configuration.rs'
-    path: 'crates/plugin-host/src/dynamic/configuration.rs'
-    blob_sha: '13b93467287c09e41b47abd644c6a68f0b801e47'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/NeMo-Relay/blob/main/crates/cli/src/daemon/common/client_token.rs'
-    path: 'crates/cli/src/daemon/common/client_token.rs'
-    blob_sha: 'f2e5e7ad73e8a710eb714b72b7a5a2a81ad985e3'
-    retrieved: true

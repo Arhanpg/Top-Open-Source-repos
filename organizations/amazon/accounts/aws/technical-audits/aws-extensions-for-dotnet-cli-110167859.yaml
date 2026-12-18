@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:32:33+00:00'
+evidence_fingerprint: 66d6682c19d50f0b7530f93971d31a5af41faacf10d5d7f6fcb7c0683148a438
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-extensions-for-dotnet-cli
+  repository_id: 110167859
+  url: https://github.com/aws/aws-extensions-for-dotnet-cli
+  description: Extensions to the dotnet CLI to simplify the process of building and publishing .NET Core applications
+    to AWS services
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T23:04:26Z'
+  stars: 393
+  readme_url: https://github.com/aws/aws-extensions-for-dotnet-cli/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4e392d4daa5d65e1cf233c4221785d1eb3d81881
+  manifest_paths:
+  - testapps/HelloWorldWebApp/Dockerfile
+  - src/Amazon.Lambda.Tools/BuildLambdaZip/go.mod
+  - testapps/ImageBasedProjects/TestSimpleImageProject/Dockerfile
+  - testapps/ImageBasedProjects/MultiStageBuildWithClassLibraries/TheFunction/Dockerfile
+  - testapps/ImageBasedProjects/ServerlessTemplateExamples/UseDefaultDocker/Dockerfile
+  source_files_inspected:
+  - testapps/MPDeployServerless/DirectoryNodeFunction/app.js
+  - testapps/MPDeployServerless/SingleFileNodeFunction/app.js
+  - src/Amazon.Common.DotNetCli.Tools/AbstractCLIWrapper.cs
+  - src/Amazon.Common.DotNetCli.Tools/AssumeRoleMfaTokenCodeCallback.cs
+  repository_tree:
+    status: captured
+    sha: ef40836d1caf3b013b90d8032bf2f75374e7e3ef
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains AWS tool extensions to the .NET CLI. These tool extensions are focused on building
+    .NET Core and ASP.NET Core applications and deploying them to AWS services. Many of these deployment commands
+    are the same commands the AWS Toolkit for Visual Studio uses to perform its deployment features. This allows
+    you to do initial deployment in Visual Studio and then easily transition from Visual Studio to the command line
+    and automate the deployment.
+  why_used: Extensions to the dotnet CLI to simplify the process of building and publishing .NET Core applications
+    to AWS services
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Go
+    - JavaScript
+    - Dockerfile
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/cpuguy83/go-md2man/v2
+    - github.com/russross/blackfriday/v2
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: testapps/MPDeployServerless/DirectoryNodeFunction/app.js,
+    testapps/MPDeployServerless/SingleFileNodeFunction/app.js, src/Amazon.Common.DotNetCli.Tools/AbstractCLIWrapper.cs,
+    src/Amazon.Common.DotNetCli.Tools/AssumeRoleMfaTokenCodeCallback.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-extensions-for-dotnet-cli/blob/master/README.md
+  path: README.md
+  blob_sha: 4e392d4daa5d65e1cf233c4221785d1eb3d81881
+  retrieved: true
+- type: manifest
+  path: testapps/HelloWorldWebApp/Dockerfile
+  blob_sha: 1f48e08ca59de99626ee5060deca578544969596
+  retrieved: true
+- type: manifest
+  path: src/Amazon.Lambda.Tools/BuildLambdaZip/go.mod
+  blob_sha: 170b6b37202b95fdba899fef5ead0e21d2bb1b49
+  retrieved: true
+- type: manifest
+  path: testapps/ImageBasedProjects/TestSimpleImageProject/Dockerfile
+  blob_sha: 266884840e3fdf44226d4fe2c5224acbe81a89e6
+  retrieved: true
+- type: manifest
+  path: testapps/ImageBasedProjects/MultiStageBuildWithClassLibraries/TheFunction/Dockerfile
+  blob_sha: 49a65b961c0571eef7b95d5faec7da8ee04d2bcd
+  retrieved: true
+- type: manifest
+  path: testapps/ImageBasedProjects/ServerlessTemplateExamples/UseDefaultDocker/Dockerfile
+  blob_sha: ba3090b4bcedf6341c6bbef1ad813531c869b1d9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1347662
+    Go: 3709
+    JavaScript: 2959
+    Dockerfile: 2639
+    PowerShell: 176
+- type: Git tree
+  status: captured
+  sha: ef40836d1caf3b013b90d8032bf2f75374e7e3ef
+  truncated: false
+- type: source_file
+  path: testapps/MPDeployServerless/DirectoryNodeFunction/app.js
+  blob_sha: 627dceed8e08fa86d606ccff6d019f0ceb9dc2f0
+  retrieved: true
+- type: source_file
+  path: testapps/MPDeployServerless/SingleFileNodeFunction/app.js
+  blob_sha: 878a60cec6e7ae2065c010c9ab22d28ed9badca0
+  retrieved: true
+- type: source_file
+  path: src/Amazon.Common.DotNetCli.Tools/AbstractCLIWrapper.cs
+  blob_sha: c47baa0bf54d48401d1dd2e1799f44149bf34005
+  retrieved: true
+- type: source_file
+  path: src/Amazon.Common.DotNetCli.Tools/AssumeRoleMfaTokenCodeCallback.cs
+  blob_sha: c3fb00afa70c6342f33d41b255e261e04a268904
+  retrieved: true

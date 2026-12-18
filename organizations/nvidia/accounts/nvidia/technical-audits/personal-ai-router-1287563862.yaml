@@ -1,7 +1,6 @@
 schema_version: '1.0'
-audit_status: manual_reviewed
-generated_at: '2026-12-18T19:28:00+05:30'
-manual_reviewed_at: '2026-12-18T19:28:00+05:30'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:29:22+00:00'
 evidence_fingerprint: f61f4ce5ac5e53d702218a87b844df21fa7952b7046292a8b4fc708325aef153
 repository_metadata:
   company: NVIDIA
@@ -34,7 +33,7 @@ repository_metadata:
   - desktop/src/electron/updater/index.ts
   repository_tree:
     status: captured
-    sha: e2b5c28b39d7e8bb70b7c2c787ad636fd4d3d696
+    sha: 0033b1f29be21cb2e06e874158dc823e6d3a78e5
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -136,21 +135,6 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
-manual_review:
-  scope: 'Selected upstream documentation, licence/security guidance, manifests and implementation files were inspected manually; this is not an exhaustive repository-wide audit.'
-  execution: 'No local build, tests, runtime, deployment, model inference/training, benchmark, fuzzing or penetration test was performed.'
-  findings:
-    - 'PAIR routes each independent inference request to one compatible node; it does not pool GPU memory or shard a single model across computers.'
-    - 'The security policy treats paired nodes as mutually trusted and pairing grants broad cluster authority; local-network discovery alone does not authorize cluster membership.'
-    - 'Protected inter-node traffic is documented as authenticated and encrypted, while a six-digit pairing PIN has limited protection against active interception/manipulation during initial pairing.'
-    - 'Plaintext inference endpoints are required to accept requests only from the local machine; the sampled dispatcher defaults to loopback and limits response bodies to 16 MiB.'
-    - 'The dispatcher deliberately avoids logging model error response bodies because compatible endpoints may echo sensitive prompts.'
-  limitations:
-    - 'The threat model excludes local OS users and assumes trusted paired nodes; it does not isolate inference engines from the node or provide per-agent permissions/resource limits.'
-    - 'A wrong-node approval during initial PIN pairing is not undone by subsequent mutual TLS; verify the displayed device context and pair on a trusted network.'
-    - 'External model sources/endpoints may move prompts or results outside the LAN; local privacy depends on all configured clients, sources, engines and nodes being local.'
-    - 'No node pairing, packet capture, mutual-TLS test or inference request was performed.'
-
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/Personal-AI-Router/blob/develop/README.md
@@ -163,7 +147,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: desktop/package.json
-  blob_sha: e6d9aada4367554c61557e04c69b8da2e1ede1bf
+  blob_sha: b04f68bee5386d20b32d8ce3bfd909cf9c6dc0e5
   retrieved: true
 - type: manifest
   path: scripts/collectlogs/go.mod
@@ -197,7 +181,7 @@ evidence_sources:
     HTML: 1287
 - type: Git tree
   status: captured
-  sha: e2b5c28b39d7e8bb70b7c2c787ad636fd4d3d696
+  sha: 0033b1f29be21cb2e06e874158dc823e6d3a78e5
   truncated: false
 - type: source_file
   path: desktop/src/electron/connector/index.ts
@@ -215,33 +199,3 @@ evidence_sources:
   path: desktop/src/electron/updater/index.ts
   blob_sha: f207211389f8b0275b12f4f439dc0e29c604bf7f
   retrieved: true
-  - type: README
-    url: 'https://github.com/NVIDIA/Personal-AI-Router/blob/develop/README.md'
-    path: 'README.md'
-    blob_sha: '95f313b6bc49c56d867404691af60f284237be1f'
-    retrieved: true
-  - type: license
-    url: 'https://github.com/NVIDIA/Personal-AI-Router/blob/develop/LICENSE'
-    path: 'LICENSE'
-    blob_sha: 'f13d24c3fa482d61605d600e5ac1248799bd4107'
-    retrieved: true
-  - type: security_policy
-    url: 'https://github.com/NVIDIA/Personal-AI-Router/blob/develop/SECURITY.md'
-    path: 'SECURITY.md'
-    blob_sha: '74f87cd2b632c51b0f763a6697a1cc49065a2ce8'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/Personal-AI-Router/blob/develop/scripts/inference-dispatcher/client.go'
-    path: 'scripts/inference-dispatcher/client.go'
-    blob_sha: '545d79d5b28aa805718f6e13d49c60b9fe4b8744'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/Personal-AI-Router/blob/develop/scripts/inference-dispatcher/config.go'
-    path: 'scripts/inference-dispatcher/config.go'
-    blob_sha: '892f313c71e6d0e6b6acc73a924e01d4a7a9b2cc'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/Personal-AI-Router/blob/develop/desktop/src/electron/connector/index.ts'
-    path: 'desktop/src/electron/connector/index.ts'
-    blob_sha: 'c35d991f63706e51a31e4acbb8fe9e838b6aa151'
-    retrieved: true

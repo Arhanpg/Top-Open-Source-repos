@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:25:21+00:00'
+evidence_fingerprint: 0fe4f897cfc2bab631e4065f6f764ff71fb78dbb22062cafe6f3dbf1857ce799
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/project-aware-mcp-server
+  repository_id: 1427131217
+  url: https://github.com/SAP-samples/project-aware-mcp-server
+  description: A demo MCP server that shows how to foster open source and InnerSource to the server project, through
+    dedicated metadata, resources and tools. The demo MCP server business use case is to serve a list of InnerSource
+    projects.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T10:03:09Z'
+  stars: 0
+  readme_url: https://github.com/SAP-samples/project-aware-mcp-server/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 59d8b53b85878535d01154705366151814ab9b3d
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/server.ts
+  - src/catalog.ts
+  - src/http.ts
+  repository_tree:
+    status: captured
+    sha: abb179c84a1bda53a4579b4ec730d16f5ed2c5ed
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the source code of a Model Context Protocol (MCP) server that demonstrates how
+    the open source or InnerSource[^innersource] use case of driving contributions of missing features to the project
+    can be incorporated in the user experience of the server.
+  why_used: A demo MCP server that shows how to foster open source and InnerSource to the server project, through
+    dedicated metadata, resources and tools. The demo MCP server business use case is to serve a list of InnerSource
+    projects.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@modelcontextprotocol/node'
+    - '@modelcontextprotocol/server'
+    - '@types/node'
+    - tsx
+    - typescript
+    - yaml
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/server.ts, src/catalog.ts,
+    src/http.ts'
+  setup_and_usage:
+  - 'Agentic engineering tools usage: This project was created with the assistance of the following tools:'
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/project-aware-mcp-server/blob/main/README.md
+  path: README.md
+  blob_sha: 59d8b53b85878535d01154705366151814ab9b3d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 4f006121cb5f62180c5b52cd7316b7a3b86fa8e0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 11459
+- type: Git tree
+  status: captured
+  sha: abb179c84a1bda53a4579b4ec730d16f5ed2c5ed
+  truncated: false
+- type: source_file
+  path: src/server.ts
+  blob_sha: 2914c30a9245bc4c3210b85b6936200e4030a66c
+  retrieved: true
+- type: source_file
+  path: src/catalog.ts
+  blob_sha: cecce84fec48a33c3ff9dd1280b2d58ba0bb339c
+  retrieved: true
+- type: source_file
+  path: src/http.ts
+  blob_sha: f29b0005d68fd7fcd417d5cfc1c5a6ef1cb29263
+  retrieved: true

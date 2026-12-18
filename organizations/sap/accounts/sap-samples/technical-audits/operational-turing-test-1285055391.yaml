@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:12:36+00:00'
+evidence_fingerprint: e96749cfb49b051b3ed024c383572c0739b0e529ca1f33b681352e339ece30d0
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/operational-turing-test
+  repository_id: 1285055391
+  url: https://github.com/SAP-samples/operational-turing-test
+  description: The Operational Turing Test operationalizes a formal barrier for Tabular Foundation Models.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-24T09:35:15Z'
+  stars: 0
+  readme_url: https://github.com/SAP-samples/operational-turing-test/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d6597a88b1f6c1dbba7c91e1962ea873d2216225
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - src/bank_pilot/corruptor.py
+  - src/bank_pilot/features.py
+  - src/bank_pilot/generator.py
+  repository_tree:
+    status: captured
+    sha: f3f389fc5e92646f9c91f9fa687df0654903f2c9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the code, generated data, precomputed results, and figures for the Operational
+    Turing Test (OTT). OTT is a benchmark construction for testing whether tabular models can distinguish legal
+    database states from single-rule violations when ordinary value statistics are intentionally matched.
+  why_used: The Operational Turing Test operationalizes a formal barrier for Tabular Foundation Models.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - PLpgSQL
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-ai-inference
+    - matplotlib
+    - numpy
+    - openai
+    - pandas
+    - python-dotenv
+    - scikit-learn
+    - scipy
+    - statsmodels
+    - tabicl
+    - tabpfn
+    - xgboost
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/bank_pilot/__init__.py,
+    src/bank_pilot/corruptor.py, src/bank_pilot/features.py, src/bank_pilot/generator.py'
+  setup_and_usage:
+  - 'Installation: git clone https://github.com/SAP-samples/operational-turing-test.git'
+  - 'Installation: cd operational-turing-test'
+  - 'Installation: python -m venv .venv && source .venv/bin/activate'
+  - 'Installation: pip install -e ".[dev,tabpfn]"'
+  limitations:
+  - 'Known Issues: - The LLM source-artifact controls depend on hosted model deployments and may'
+  - 'Known Issues: vary with provider-side model snapshots.'
+  - 'Known Issues: - The RDB-PFN baseline requires a third-party implementation that is not vendored'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/operational-turing-test/blob/main/README.md
+  path: README.md
+  blob_sha: d6597a88b1f6c1dbba7c91e1962ea873d2216225
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: f393893bddafb4a7690d60a3a7aa928e73f8c744
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: d672e77d4b9d2eaf631ccc24055cac50daa56559
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 332875
+    Shell: 4097
+    PLpgSQL: 1097
+- type: Git tree
+  status: captured
+  sha: f3f389fc5e92646f9c91f9fa687df0654903f2c9
+  truncated: false
+- type: source_file
+  path: src/bank_pilot/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/bank_pilot/corruptor.py
+  blob_sha: d02634dd930ea22ba5e0012d2bafd850645ec625
+  retrieved: true
+- type: source_file
+  path: src/bank_pilot/features.py
+  blob_sha: cfe0c7e02b871b32834e4c88080f30dd2e16aaae
+  retrieved: true
+- type: source_file
+  path: src/bank_pilot/generator.py
+  blob_sha: 2543cca7d41ee5a1ad4a657ee2869d11d15cc3b0
+  retrieved: true

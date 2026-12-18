@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:32:17+00:00'
+evidence_fingerprint: 24259dcecd4650592528c85316ff49afea86224e191e73503c12b2c3144b52ec
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bigquery-ingest-avro-dataflow-sample
+  repository_id: 236922349
+  url: https://github.com/GoogleCloudPlatform/bigquery-ingest-avro-dataflow-sample
+  description: 'Stream Avro SpecificRecord objects in BigQuery using Cloud Dataflow '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-01-04T16:55:28Z'
+  stars: 13
+  readme_url: https://github.com/GoogleCloudPlatform/bigquery-ingest-avro-dataflow-sample/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 783354265acf271143cd309ee11b1f53380f4faf
+  manifest_paths:
+  - BeamAvro/pom.xml
+  - generator/requirements.txt
+  source_files_inspected:
+  - BeamAvro/src/main/java/com/google/cloud/solutions/beamavro/AvroToBigQuery.java
+  - env.sh
+  - generator/gen.py
+  repository_tree:
+    status: captured
+    sha: 3d00f85daf10a92cf81066a1adefc7d593c0f2d4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This tutorial describes storing Avro SpecificRecord objects in BigQuery using Cloud Dataflow by automatically
+    generating the table schema and transforming the input elements. This tutorial also showcases the usage of Avro-generated
+    classes to materialize or transmit intermediate data between workers in your Cloud Dataflow pipeline.
+  why_used: Stream Avro SpecificRecord objects in BigQuery using Cloud Dataflow
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - BeamAvro
+    - StringGenerator
+    - avro-python3
+    - beam-runners-google-cloud-dataflow-java
+    - beam-sdks-java-core
+    - beam-sdks-java-extensions-google-cloud-platform-core
+    - beam-sdks-java-io-google-cloud-platform
+    - commons-codec
+    - google-cloud-pubsub
+    - junit
+    - log4j-core
+    - maven-compiler-plugin
+    - maven-shade-plugin
+    - slf4j-api
+    - slf4j-jdk14
+    - wheel
+    build_and_package_tools:
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: BeamAvro/src/main/java/com/google/cloud/solutions/beamavro/AvroToBigQuery.java,
+    env.sh, generator/gen.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bigquery-ingest-avro-dataflow-sample/blob/master/README.md
+  path: README.md
+  blob_sha: 783354265acf271143cd309ee11b1f53380f4faf
+  retrieved: true
+- type: manifest
+  path: BeamAvro/pom.xml
+  blob_sha: 218ef6e56a4ebd9f71e3d2dd40969268b8faf112
+  retrieved: true
+- type: manifest
+  path: generator/requirements.txt
+  blob_sha: dcb828aaec507a47c63cd13aeeb38cf016260df0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 6760
+    Python: 3056
+    Shell: 1065
+- type: Git tree
+  status: captured
+  sha: 3d00f85daf10a92cf81066a1adefc7d593c0f2d4
+  truncated: false
+- type: source_file
+  path: BeamAvro/src/main/java/com/google/cloud/solutions/beamavro/AvroToBigQuery.java
+  blob_sha: 7df11459e4f74129f5049ed8796ee19313615020
+  retrieved: true
+- type: source_file
+  path: env.sh
+  blob_sha: 72d7635975c374c7fd189246a923c57296f7e832
+  retrieved: true
+- type: source_file
+  path: generator/gen.py
+  blob_sha: 7ffeffe610b4379905a4819d630566cd2482a00f
+  retrieved: true

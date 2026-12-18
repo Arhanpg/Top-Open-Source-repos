@@ -1,0 +1,224 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:19:05+00:00'
+evidence_fingerprint: 089e2000f215df27932825868b38c496ee630138c53e8c06fa91090fa3a81e68
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/theia
+  repository_id: 220182308
+  url: https://github.com/siemens/theia
+  description: Eclipse Theia is a cloud & desktop IDE framework implemented in TypeScript.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2020-12-02T14:21:08Z'
+  stars: 0
+  readme_url: https://github.com/siemens/theia/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0b0c125d31c3f39ef8b7fba46f5bf7ec60a2e223
+  manifest_paths:
+  - package.json
+  - dev-packages/application-manager/package.json
+  - dev-packages/application-package/package.json
+  - dev-packages/cli/package.json
+  - dev-packages/electron/package.json
+  - dev-packages/ext-scripts/package.json
+  source_files_inspected:
+  - dev-packages/application-manager/src/generator/index.ts
+  - dev-packages/application-manager/src/index.ts
+  - dev-packages/application-package/src/index.ts
+  - packages/callhierarchy/src/browser/callhierarchy-tree/index.ts
+  repository_tree:
+    status: captured
+    sha: 86f00559e45476c9d2e9b6513f53e91c592a8b16
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Eclipse Theia is an extensible platform to develop full-fledged multi-language Cloud & Desktop IDE-like
+    products with state-of-the-art web technologies.
+  why_used: Eclipse Theia is a cloud & desktop IDE framework implemented in TypeScript.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - CSS
+    - JavaScript
+    - C
+    - Shell
+    - HTML
+    - Python
+    - Dockerfile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/plugin-transform-classes'
+    - '@babel/plugin-transform-runtime'
+    - '@babel/preset-env'
+    - '@theia/application-manager'
+    - '@theia/application-package'
+    - '@theia/compression-webpack-plugin'
+    - '@theia/ext-scripts'
+    - '@types/chai'
+    - '@types/chai-string'
+    - '@types/fs-extra'
+    - '@types/jsdom'
+    - '@types/mkdirp'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/puppeteer'
+    - '@types/request'
+    - '@types/requestretry'
+    - '@types/semver'
+    - '@types/sinon'
+    - '@types/tar'
+    - '@types/temp'
+    - '@types/uuid'
+    - '@types/webpack'
+    - '@types/write-json-file'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/eslint-plugin-tslint'
+    - '@typescript-eslint/parser'
+    - babel-loader
+    - chai
+    - chai-string
+    - changes-stream
+    - circular-dependency-plugin
+    - concurrently
+    - copy-webpack-plugin
+    - css-loader
+    - electron
+    - electron-download
+    - electron-mocha
+    - electron-rebuild
+    - electron-store
+    - eslint
+    - eslint-plugin-import
+    - eslint-plugin-no-null
+    - file-loader
+    - fix-path
+    - font-awesome-webpack
+    - fs-extra
+    - ignore-loader
+    - ignore-styles
+    - is-electron
+    - jsdom
+    - lerna
+    - less
+    - mkdirp
+    - mocha
+    - native-keymap
+    - node-gyp
+    - nyc
+    - puppeteer
+    - puppeteer-to-istanbul
+    - request
+    - requestretry
+    - rimraf
+    - semver
+    - sinon
+    - source-map-loader
+    - source-map-support
+    - style-loader
+    - tar
+    - temp
+    - tslint
+    - typedoc
+    - typedoc-plugin-external-module-map
+    - typescript
+    - umd-compat-loader
+    - unzip-stream
+    - unzipper
+    - url-loader
+    - uuid
+    - webpack
+    - webpack-cli
+    - worker-loader
+    - write-json-file
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dev-packages/application-manager/src/generator/index.ts,
+    dev-packages/application-manager/src/index.ts, dev-packages/application-package/src/index.ts, packages/callhierarchy/src/browser/callhierarchy-tree/index.ts'
+  setup_and_usage:
+  - 'Getting Started: Here you can find guides and examples for common scenarios:'
+  - 'Getting Started: - Run Theia in Docker'
+  - 'Getting Started: - Run Theia in Gitpod - a Theia-based IDE for GitHub'
+  - 'Getting Started: - Develop a Theia application - your own IDE'
+  - 'Getting Started: - Develop a Theia plugin - a VS Code like extension'
+  - 'Getting Started: - Develop a Theia extension'
+  - 'Getting Started: - Test a VS Code extension in Theia'
+  - 'Getting Started: - Package a desktop Theia application with Electron'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/theia/blob/master/README.md
+  path: README.md
+  blob_sha: 0b0c125d31c3f39ef8b7fba46f5bf7ec60a2e223
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 37ecf598cdc70998f049f0aa39cd2a3e49775c34
+  retrieved: true
+- type: manifest
+  path: dev-packages/application-manager/package.json
+  blob_sha: bb871bede74a32cebc64a2e7383c5f4f2b48d76e
+  retrieved: true
+- type: manifest
+  path: dev-packages/application-package/package.json
+  blob_sha: 4a423ed1cbdf63651f4315348323a86e9ee845fb
+  retrieved: true
+- type: manifest
+  path: dev-packages/cli/package.json
+  blob_sha: cc7c05c5e4fdb4c6e802f64f1115842463dfaecb
+  retrieved: true
+- type: manifest
+  path: dev-packages/electron/package.json
+  blob_sha: a240a2925ced5e71e534de7c8ad097861265f712
+  retrieved: true
+- type: manifest
+  path: dev-packages/ext-scripts/package.json
+  blob_sha: 9399873ecf0394497f7d6fbfdd7a134b66940373
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 6927067
+    CSS: 201201
+    JavaScript: 99013
+    C: 11984
+    Shell: 939
+    HTML: 726
+    Python: 672
+    Dockerfile: 580
+    Batchfile: 357
+- type: Git tree
+  status: captured
+  sha: 86f00559e45476c9d2e9b6513f53e91c592a8b16
+  truncated: false
+- type: source_file
+  path: dev-packages/application-manager/src/generator/index.ts
+  blob_sha: a17396e1ec24660cb6ffef4e0666cd97fbf88931
+  retrieved: true
+- type: source_file
+  path: dev-packages/application-manager/src/index.ts
+  blob_sha: 35d08399011017c55190ff1b982ec2d8e80f4505
+  retrieved: true
+- type: source_file
+  path: dev-packages/application-package/src/index.ts
+  blob_sha: 7bf13c2c245b83239f86de04ad6a4e699d253a76
+  retrieved: true
+- type: source_file
+  path: packages/callhierarchy/src/browser/callhierarchy-tree/index.ts
+  blob_sha: 85e60f319aee4c04309b8cce22ab751ea22b66ea
+  retrieved: true

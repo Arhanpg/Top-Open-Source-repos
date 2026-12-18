@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:13:52+00:00'
+evidence_fingerprint: 49d8b541d9f37eb19da733e2b8410a0a74fd90b09c95c2531db03463e1cb32bb
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureDSVM
+  repository_id: 81512129
+  url: https://github.com/Azure/AzureDSVM
+  description: 'AzureDSVM is an R package that offers convenient harness of Azure DSVM, remote execution of scalable
+    and elastic data science work, and monitoring of on-demand resource consumption. '
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-10-13T07:47:33Z'
+  stars: 16
+  readme_url: https://github.com/Azure/AzureDSVM/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1c8dc1b5eeb0c9a192c4e41a18ec3cacc0c436cb
+  manifest_paths:
+  - Makefile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 8ea8dd82beb390c5ae59d32acaf854067e2f310a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AzureDSVM (Azure Data Science Virtual Machine) is an R Package for Data Scientists working with the
+    Azure compute platform as a complement to the underlying AzureSMR for controlling Azure Data Science Virtual
+    Machines.
+  why_used: AzureDSVM is an R package that offers convenient harness of Azure DSVM, remote execution of scalable
+    and elastic data science work, and monitoring of on-demand resource consumption.
+  core_features:
+  - name: Deployment of a DSVM with customized information such as machine name, machine size (with compute/memory
+      optimized general-purpose CPU, Nvidia K80/M60 GPU, etc.
+    description: Deployment of a DSVM with customized information such as machine name, machine size (with compute/memory
+      optimized general-purpose CPU, Nvidia K80/M60 GPU, etc.), operating system (Windows Server 2016, Ubunbut 16.04,
+      and CentOS), authentication method (public key based or password based), etc.
+    evidence:
+    - README.md#Features
+  - name: Enjoy all benefits of a Windows/Linux DSVM. E.g., all tools for data science work such as R/Python/Julia
+      programming languages, SQL Server, Visual Studio with R
+    description: Enjoy all benefits of a Windows/Linux DSVM. E.g., all tools for data science work such as R/Python/Julia
+      programming languages, SQL Server, Visual Studio with RTVS, etc., remote working environment via RStudio Server
+      or Jupyter Notebook interface, and machine learning & artificial intelligence packages such as Microsoft CNTK,
+      MXNet, and XGBoost.
+    evidence:
+    - README.md#Features
+  - name: Execution of R analytics on DSVM(s) with various Microsoft R Server computing contexts such as "local
+      parallel" and "cluster parallel".
+    description: Execution of R analytics on DSVM(s) with various Microsoft R Server computing contexts such as
+      "local parallel" and "cluster parallel".
+    evidence:
+    - README.md#Features
+  - name: Seamless interaction with remote R Server session with mrsdeploy functions.
+    description: Seamless interaction with remote R Server session with mrsdeploy functions.
+    evidence:
+    - README.md#Features
+  - name: Post-deployment installation of extension for customizing system environment, reinstalling/uninstalling
+      software, etc.
+    description: Post-deployment installation of extension for customizing system environment, reinstalling/uninstalling
+      software, etc.
+    evidence:
+    - README.md#Features
+  - name: Deployment of a collection of heterogeneous DSVMs for a group of data scientists.
+    description: Deployment of a collection of heterogeneous DSVMs for a group of data scientists.
+    evidence:
+    - README.md#Features
+  - name: Scale up DSVM and form them into a cluster for parallel/distributed computation with Microsoft R Server
+      backend.
+    description: Scale up DSVM and form them into a cluster for parallel/distributed computation with Microsoft
+      R Server backend.
+    evidence:
+    - README.md#Features
+  - name: Deploy, start, stop, and delete DSVM(s) on demand.
+    description: Deploy, start, stop, and delete DSVM(s) on demand.
+    evidence:
+    - README.md#Features
+  - name: Monitor data consumption and estimate expense of using DSVM(s) with hourly aggregation granularity.
+    description: Monitor data consumption and estimate expense of using DSVM(s) with hourly aggregation granularity.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - R
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureDSVM/blob/master/README.md
+  path: README.md
+  blob_sha: 1c8dc1b5eeb0c9a192c4e41a18ec3cacc0c436cb
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: e51116965e86b9c33b2e9605594e4dc78d3fb22e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    R: 118599
+    Makefile: 5086
+- type: Git tree
+  status: captured
+  sha: 8ea8dd82beb390c5ae59d32acaf854067e2f310a
+  truncated: false

@@ -1,0 +1,234 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:06:20+00:00'
+evidence_fingerprint: 4838cbe63c99694902c613838434c28604385770335c15c846aeae8bd115976c
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/android-uiconductor
+  repository_id: 169322290
+  url: https://github.com/google/android-uiconductor
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-17T22:48:18Z'
+  stars: 127
+  readme_url: https://github.com/google/android-uiconductor/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b2c47b9a9c063dd9a54d86859c59757a2aaaa6fb
+  manifest_paths:
+  - backend/pom.xml
+  - frontend/package.json
+  - xmldumper/build.gradle
+  - backend/commandline/pom.xml
+  - backend/core/pom.xml
+  - xmldumper/app/build.gradle
+  source_files_inspected:
+  - backend/app/Application.java
+  - frontend/src/app/app.ts
+  - backend/app/DataSourceConfig.java
+  - backend/app/StartUpInit.java
+  repository_tree:
+    status: captured
+    sha: f8c2704dff47f907b2f7839943c2812bbf477f94
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Android UIConductor is a platform that allow users to create E2E testing workflow very easily.
+  why_used: Android UIConductor is a platform that allow users to create E2E testing workflow very easily.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - TypeScript
+    - Python
+    - HTML
+    - CSS
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular-devkit/build-angular'
+    - '@angular/animations'
+    - '@angular/cdk'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/flex-layout'
+    - '@angular/forms'
+    - '@angular/language-service'
+    - '@angular/material'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/router'
+    - '@types/angular'
+    - '@types/jasmine'
+    - '@types/jasminewd2'
+    - '@types/jquery'
+    - '@types/jstree'
+    - '@types/node'
+    - angular-split
+    - angular2-query-builder
+    - assert
+    - auto-value
+    - codelyzer
+    - commandline
+    - commons-cli
+    - commons-io
+    - commons-jexl3
+    - commons-lang3
+    - core
+    - core-js
+    - ddmlib
+    - dom4j
+    - fluent-hc
+    - google-cloud-storage
+    - guava
+    - guava-jdk5
+    - h2
+    - hammerjs
+    - jackson-annotations
+    - jackson-core
+    - jackson-databind
+    - jackson-datatype-jdk8
+    - jackson-datatype-jsr310
+    - jackson-module-parameter-names
+    - jasmine-core
+    - jasmine-spec-reporter
+    - javax.websocket-api
+    - jetty-http
+    - jetty-io
+    - jetty-server
+    - jetty-servlet
+    - jetty-util
+    - jquery
+    - json-path
+    - junit
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage-istanbul-reporter
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - maven-assembly-plugin
+    - mockito-all
+    - monaco-editor
+    - mysql-connector-java
+    - mysql-socket-factory
+    - netty-all
+    - ng2-dnd
+    - opencv
+    - persistence-api
+    - protractor
+    - rxjs
+    - slf4j-api
+    - slf4j-jdk14
+    - spring-boot-maven-plugin
+    - spring-boot-starter-data-jpa
+    - spring-boot-starter-jdbc
+    - spring-boot-starter-logging
+    - spring-boot-starter-parent
+    - spring-boot-starter-test
+    - spring-boot-starter-web
+    - truth
+    - ts-node
+    - tslib
+    - tslint
+    - typescript
+    - uicd-service
+    - usb-api
+    - usb4java-javax
+    - uuid
+    - websocket-api
+    - websocket-server
+    - websocket-servlet
+    - zip4j
+    - zone.js
+    build_and_package_tools:
+    - Gradle build file
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backend/app/Application.java,
+    frontend/src/app/app.ts, backend/app/DataSourceConfig.java, backend/app/StartUpInit.java'
+  setup_and_usage:
+  - 'Installation: 1. Create an empty database schema called "uicddb"'
+  - 'Installation: 2. Execute backend/src/com/google/uicd/backend/recorder/db/initdb.sql to init the database schema.'
+  - 'Installation: 3. Set the ANDROID_HOME to your SDK location (you can skip step3 and step4 if you want to use
+    the prebuild one)'
+  - 'Installation: 4. run ./package.sh to build everything into the release folder'
+  - 'Installation: 5. Set the db connection string in the release/uicd.cfg to something like this:'
+  - 'Installation: jdbc:mysql://localhost:3306/uicddb?autoReconnect=true&user=root&password=admin&useUnicode=true&characterEncoding=utf-8'
+  - 'Installation: Please make sure change the username and password to your own username and password.'
+  - 'Basic Usage: 2. ./start.sh to start the application.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/android-uiconductor/blob/master/README.md
+  path: README.md
+  blob_sha: b2c47b9a9c063dd9a54d86859c59757a2aaaa6fb
+  retrieved: true
+- type: manifest
+  path: backend/pom.xml
+  blob_sha: d6e7d3b8ba8124625ba92768d4559849ef022e69
+  retrieved: true
+- type: manifest
+  path: frontend/package.json
+  blob_sha: 08255b636bf6da03b85bec852b72ea0164a4e1c2
+  retrieved: true
+- type: manifest
+  path: xmldumper/build.gradle
+  blob_sha: 99c0addff27cc895f96d3ee4b5235ef562f9ad72
+  retrieved: true
+- type: manifest
+  path: backend/commandline/pom.xml
+  blob_sha: 210e0a24cf8a877280470a15006c906dcddd0fcb
+  retrieved: true
+- type: manifest
+  path: backend/core/pom.xml
+  blob_sha: 2e76337d201a18c8b7106052a042d91027e6a0c3
+  retrieved: true
+- type: manifest
+  path: xmldumper/app/build.gradle
+  blob_sha: e777b9e81502d0cc8a51e1b53dac1201867c3482
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 828653
+    TypeScript: 296901
+    Python: 96486
+    HTML: 89545
+    CSS: 32627
+    Shell: 5238
+    JavaScript: 1744
+- type: Git tree
+  status: captured
+  sha: f8c2704dff47f907b2f7839943c2812bbf477f94
+  truncated: false
+- type: source_file
+  path: backend/app/Application.java
+  blob_sha: 3c28ff8ca973ddbea4de177de134ad1fa15cea87
+  retrieved: true
+- type: source_file
+  path: frontend/src/app/app.ts
+  blob_sha: a57b3c45a34991488cf5f4a5a16bdedeb07a9753
+  retrieved: true
+- type: source_file
+  path: backend/app/DataSourceConfig.java
+  blob_sha: 402ed8f0fc611d079702c2f158c0e3b9a8bfd4e8
+  retrieved: true
+- type: source_file
+  path: backend/app/StartUpInit.java
+  blob_sha: 3a7f4f5a63eb21ed6a387f4d75c8582bec2740a4
+  retrieved: true

@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:20:00+00:00'
+evidence_fingerprint: c1b385f6e1748a90d6b8e6dd1ec546271e7c68d177940c339da9473de79d6401
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-aiml-genai-streamlit-stable-diffusion
+  repository_id: 689825831
+  url: https://github.com/aws-samples/amazon-aiml-genai-streamlit-stable-diffusion
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-18T02:22:31Z'
+  stars: 7
+  readme_url: https://github.com/aws-samples/amazon-aiml-genai-streamlit-stable-diffusion/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cead6b2aa575384777e51a09c529071542a9867a
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - download-dependencies.sh
+  - genAI.py
+  - glib.py
+  repository_tree:
+    status: captured
+    sha: 712065a4e3721b2abece6f63e1e0b9e2ef97bcb6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: GenAI experimentation has been primarily with Large Language Models (LLMs). With GenAI, it is also relatively
+    simple to use Diffusion Models for Multimodal image synthesis.
+  why_used: GenAI experimentation has been primarily with Large Language Models (LLMs). With GenAI, it is also relatively
+    simple to use Diffusion Models for Multimodal image synthesis.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - faiss-cpu
+    - langchain
+    - pypdf
+    - python-resize-image
+    - stability-sdk
+    - streamlit
+    - transformers
+    - urllib3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: download-dependencies.sh,
+    genAI.py, glib.py'
+  setup_and_usage:
+  - 'Getting Started: 1. Using SageMaker Jumpstart (Studio) deploy Stable Diffusion XL 1.0 model. Take a note of
+    the endpoint-name (for example sdxl-jumpstart)'
+  - 'Getting Started: 2. It is recommended to use a Cloud9 environment as it comes bundled with AWS CLI pre-installed.
+    Create a Cloud9 environment'
+  - 'Getting Started: 3. Streamlit runs on port 8501 by default, allow this in Security-Group associated with Cloud9
+    instance'
+  - 'Getting Started: Once the Cloud9 environment is setup, this example requires at least python 3.8. To install
+    python 3.8:'
+  - 'Getting Started: sudo amazon-linux-extras install python3.8'
+  - 'Getting Started: sudo update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.8 1'
+  - 'Getting Started: sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.8 1'
+  - 'Getting Started: Clone the sample repository:'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-aiml-genai-streamlit-stable-diffusion/blob/main/README.md
+  path: README.md
+  blob_sha: cead6b2aa575384777e51a09c529071542a9867a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f596e52375a2b50422433c9e216e657df20aa98f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 9179
+    Shell: 568
+- type: Git tree
+  status: captured
+  sha: 712065a4e3721b2abece6f63e1e0b9e2ef97bcb6
+  truncated: false
+- type: source_file
+  path: download-dependencies.sh
+  blob_sha: d71d3f9d1413578955f14055a8e1e808225e8370
+  retrieved: true
+- type: source_file
+  path: genAI.py
+  blob_sha: f8a2596fe0876de4b4e9cb43f9cf9a8ef6ed3b60
+  retrieved: true
+- type: source_file
+  path: glib.py
+  blob_sha: 76b7a5b34e871685a8d1a8959acc09f5eb7ed5ab
+  retrieved: true

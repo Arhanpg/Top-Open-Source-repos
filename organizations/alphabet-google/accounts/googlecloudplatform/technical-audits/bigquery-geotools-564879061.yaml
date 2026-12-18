@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:30:09+00:00'
+evidence_fingerprint: d09fb3b997b9e7fa0e99c5ea330b061a63890d04f10100d6d86405474796124f
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bigquery-geotools
+  repository_id: 564879061
+  url: https://github.com/GoogleCloudPlatform/bigquery-geotools
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-08T14:54:27Z'
+  stars: 14
+  readme_url: https://github.com/GoogleCloudPlatform/bigquery-geotools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ad42f8eeb8b92c30b2cb7a6b41f049cbe6a29e18
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/org/geotools/data/bigquery/BigqueryAccessMethod.java
+  - src/main/java/org/geotools/data/bigquery/BigqueryDataStore.java
+  - src/main/java/org/geotools/data/bigquery/BigqueryDataStoreFactory.java
+  - src/main/java/org/geotools/data/bigquery/BigqueryFeatureReader.java
+  repository_tree:
+    status: captured
+    sha: 17dca50beedb068fbaa31f35628b18ad3c93b0ff
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Add BigQuery support to Geoserver.
+  why_used: Add BigQuery support to Geoserver.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - artifactregistry-maven-wagon
+    - avro
+    - directory-maven-plugin
+    - google-cloud-bigquery
+    - google-cloud-bigquerystorage
+    - gt-bigquery
+    - gt-cql
+    - gt-epsg-hsql
+    - gt-geojson
+    - gt-geometry
+    - gt-main
+    - junit
+    - libraries-bom
+    - lifecycle-mapping
+    - maven-assembly-plugin
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-deploy-plugin
+    - maven-install-plugin
+    - maven-jar-plugin
+    - maven-project-info-reports-plugin
+    - maven-resources-plugin
+    - maven-site-plugin
+    - maven-surefire-plugin
+    - picocontainer
+    - plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/org/geotools/data/bigquery/BigqueryAccessMethod.java,
+    src/main/java/org/geotools/data/bigquery/BigqueryDataStore.java, src/main/java/org/geotools/data/bigquery/BigqueryDataStoreFactory.java,
+    src/main/java/org/geotools/data/bigquery/BigqueryFeatureReader.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bigquery-geotools/blob/main/README.md
+  path: README.md
+  blob_sha: ad42f8eeb8b92c30b2cb7a6b41f049cbe6a29e18
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: d6f35f5532e67989afbb072e883014abf884edeb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 115065
+- type: Git tree
+  status: captured
+  sha: 17dca50beedb068fbaa31f35628b18ad3c93b0ff
+  truncated: false
+- type: source_file
+  path: src/main/java/org/geotools/data/bigquery/BigqueryAccessMethod.java
+  blob_sha: 14599458c46f2ed74e9a9d0b23e6d8c327d7f4a5
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/geotools/data/bigquery/BigqueryDataStore.java
+  blob_sha: 9afe8492367d128f564e417594b956a2a67577a0
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/geotools/data/bigquery/BigqueryDataStoreFactory.java
+  blob_sha: 7173ee30f2f44ae3942d10125b78456c6bf9c1b2
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/geotools/data/bigquery/BigqueryFeatureReader.java
+  blob_sha: b8588e890b39fa4d1f34bd24dce2b7130602b73a
+  retrieved: true

@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:20:09+00:00'
+evidence_fingerprint: ff5dc7a2259b4d7e370b7a6a1880065271a660a1b112f74b3cb200d84d1ace99
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aurora-dsql-orms
+  repository_id: 1140885322
+  url: https://github.com/awslabs/aurora-dsql-orms
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T22:22:55Z'
+  stars: 21
+  readme_url: https://github.com/awslabs/aurora-dsql-orms/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c915fbbf82681dc731d730d56d9aaacad3d2f81b
+  manifest_paths:
+  - node/drizzle/package.json
+  - node/prisma/package.json
+  - python/django/pyproject.toml
+  - python/django/setup.py
+  - python/sqlalchemy/pyproject.toml
+  - python/tortoise-orm/pyproject.toml
+  source_files_inspected:
+  - node/drizzle/src/cli/index.ts
+  - node/drizzle/src/index.ts
+  - node/prisma/src/cli/index.ts
+  - dotnet/ef-core/src/Amazon.AuroraDsql.EntityFrameworkCore/Extensions/DsqlDbContextOptionsExtensions.cs
+  repository_tree:
+    status: captured
+    sha: 728be80ddc0d97854bd146b5e1b1413be1cb209a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This monorepo contains ORM adapters for Amazon Aurora DSQL, AWS's distributed SQL database.
+  why_used: This monorepo contains ORM adapters for Amazon Aurora DSQL, AWS's distributed SQL database.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - CSS
+    - Java
+    - C#
+    - HTML
+    - SCSS
+    - Makefile
+    - PLpgSQL
+    - JavaScript
+    - Batchfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/dsql-signer'
+    - '@aws/aurora-dsql-node-postgres-connector'
+    - '@aws/dsql-lint'
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@babel/preset-typescript'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/pg'
+    - aurora-dsql-python-connector
+    - babel-jest
+    - drizzle-kit
+    - drizzle-orm
+    - jest
+    - pg
+    - prettier
+    - prisma
+    - sqlalchemy
+    - ts-jest
+    - tsx
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: node/drizzle/src/cli/index.ts,
+    node/drizzle/src/index.ts, node/prisma/src/cli/index.ts, dotnet/ef-core/src/Amazon.AuroraDsql.EntityFrameworkCore/Extensions/DsqlDbContextOptionsExtensions.cs'
+  setup_and_usage:
+  - 'Installation: Each adapter is published as an independent package. Install the one you need:'
+  limitations:
+  - 'Security: See CONTRIBUTING.md for information on reporting security issues.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aurora-dsql-orms/blob/main/README.md
+  path: README.md
+  blob_sha: c915fbbf82681dc731d730d56d9aaacad3d2f81b
+  retrieved: true
+- type: manifest
+  path: node/drizzle/package.json
+  blob_sha: 2d3efdb82b0800dd9120629f38d2c0ec1277841b
+  retrieved: true
+- type: manifest
+  path: node/prisma/package.json
+  blob_sha: ce558b7a31cb0ae6e3c3c00430357326374eb42c
+  retrieved: true
+- type: manifest
+  path: python/django/pyproject.toml
+  blob_sha: 34193aef3bdb331ea5c1d6a673ff97b0d075f76c
+  retrieved: true
+- type: manifest
+  path: python/django/setup.py
+  blob_sha: c9f5b473c0c9c50c03db15184fda815336ae1f5a
+  retrieved: true
+- type: manifest
+  path: python/sqlalchemy/pyproject.toml
+  blob_sha: 63beef570729f83aff81df0e2214016a996eb2fd
+  retrieved: true
+- type: manifest
+  path: python/tortoise-orm/pyproject.toml
+  blob_sha: bfe474dca95ceb16fce7c6e9302b19c56148f85e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 321035
+    TypeScript: 288939
+    CSS: 278912
+    Java: 248057
+    C#: 155456
+    HTML: 24068
+    SCSS: 7939
+    Makefile: 7325
+    PLpgSQL: 2862
+    JavaScript: 1682
+    Batchfile: 340
+    Shell: 197
+- type: Git tree
+  status: captured
+  sha: 728be80ddc0d97854bd146b5e1b1413be1cb209a
+  truncated: false
+- type: source_file
+  path: node/drizzle/src/cli/index.ts
+  blob_sha: 21d7a7ac7cb2174c5a62e9ade65bb0787fbbd759
+  retrieved: true
+- type: source_file
+  path: node/drizzle/src/index.ts
+  blob_sha: a9599c599247613b3db81d6768a50b4b0be1a90e
+  retrieved: true
+- type: source_file
+  path: node/prisma/src/cli/index.ts
+  blob_sha: 49f883595ae3ecff082acafd916e57ba56278e90
+  retrieved: true
+- type: source_file
+  path: dotnet/ef-core/src/Amazon.AuroraDsql.EntityFrameworkCore/Extensions/DsqlDbContextOptionsExtensions.cs
+  blob_sha: d4a4384686abb4fc0fccf0f3c6923ee69b477ac0
+  retrieved: true

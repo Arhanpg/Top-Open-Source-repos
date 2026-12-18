@@ -1,0 +1,224 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:31:54+00:00'
+evidence_fingerprint: 76d50a4dc4aaa08cd8b45a6ef54117ba82aeaef745ced1d9962f18ff1270c870
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/turtlefinder
+  repository_id: 691054487
+  url: https://github.com/siemens/turtlefinder
+  description: reusable container engine discovery, not only for Edgeshark
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T01:04:11Z'
+  stars: 8
+  readme_url: https://github.com/siemens/turtlefinder/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 008b2f18152f8efa3031dc771c981acdbf6a6740
+  manifest_paths:
+  - go.mod
+  - .devcontainer/systemd/Dockerfile
+  - _test/pind/Dockerfile
+  - detector/containerd/_test/kindisch/Dockerfile
+  - detector/crio/_test/kindisch/Dockerfile
+  source_files_inspected:
+  - .devcontainer/systemd/install.sh
+  - activator/all/all.go
+  - activator/all/doc.go
+  - activator/doc.go
+  repository_tree:
+    status: captured
+    sha: 0d040a9349b1ec9f557029540da48a0d53112870
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> 🐢🐘 ["Turtles all the way down" > (Wikipedia)](https://en.wikipedia.org/wiki/Turtles_all_the_way_down)'
+  why_used: reusable container engine discovery, not only for Edgeshark
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Azure/go-ansiterm
+    - github.com/Masterminds/semver/v3
+    - github.com/Microsoft/go-winio
+    - github.com/Microsoft/hcsshim
+    - github.com/cenkalti/backoff/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/containerd/cgroups/v3
+    - github.com/containerd/console
+    - github.com/containerd/containerd/api
+    - github.com/containerd/containerd/v2
+    - github.com/containerd/continuity
+    - github.com/containerd/errdefs
+    - github.com/containerd/errdefs/pkg
+    - github.com/containerd/fifo
+    - github.com/containerd/log
+    - github.com/containerd/log/otel
+    - github.com/containerd/platforms
+    - github.com/containerd/plugin
+    - github.com/containerd/ttrpc
+    - github.com/containerd/typeurl/v2
+    - github.com/distribution/reference
+    - github.com/docker/cli
+    - github.com/docker/go-connections
+    - github.com/docker/go-units
+    - github.com/felixge/httpsnoop
+    - github.com/gammazero/deque
+    - github.com/gammazero/workerpool
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-task/slim-sprig/v3
+    - github.com/gofrs/flock
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/google/shlex
+    - github.com/google/uuid
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/in-toto/attestation
+    - github.com/in-toto/in-toto-golang
+    - github.com/klauspost/compress
+    - github.com/moby/buildkit
+    - github.com/moby/docker-image-spec
+    - github.com/moby/go-archive
+    - github.com/moby/locker
+    - github.com/moby/moby/api
+    - github.com/moby/moby/client
+    - github.com/moby/patternmatcher
+    - github.com/moby/sys/mountinfo
+    - github.com/moby/sys/sequential
+    - github.com/moby/sys/signal
+    - github.com/moby/sys/user
+    - github.com/moby/sys/userns
+    - github.com/moby/term
+    - github.com/morikuni/aec
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/opencontainers/runtime-spec
+    - github.com/pkg/errors
+    - github.com/planetscale/vtprotobuf
+    - github.com/secure-systems-lab/go-securesystemslib
+    - github.com/shibumi/go-pathspec
+    - github.com/sirupsen/logrus
+    - github.com/thediveo/cpus
+    - github.com/thediveo/faf
+    - github.com/thediveo/fdooze
+    - github.com/thediveo/go-mntinfo
+    - github.com/thediveo/go-plugger/v3
+    - github.com/thediveo/ioctl
+    - github.com/thediveo/lxkns
+    - github.com/thediveo/morbyd/v2
+    - github.com/thediveo/nonstd
+    - github.com/thediveo/procfsroot
+    - github.com/thediveo/safe
+    - github.com/thediveo/success
+    - github.com/thediveo/testily
+    - github.com/thediveo/whalewatcher/v2
+    - github.com/tonistiigi/fsutil
+    - github.com/tonistiigi/go-csvvalue
+    - github.com/tonistiigi/units
+    - github.com/tonistiigi/vt100
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+    - go.opentelemetry.io/contrib/instrumentation/net/http/httptrace/otelhttptrace
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace
+    - go.opentelemetry.io/otel/log
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/trace
+    - go.opentelemetry.io/proto/otlp
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .devcontainer/systemd/install.sh,
+    activator/all/all.go, activator/all/doc.go, activator/doc.go'
+  setup_and_usage:
+  - 'Usage: One to ~~Bind~~ Find Them All: Simply create a _single_ turtlefinder. No need to create individual'
+  - 'Usage: One to ~~Bind~~ Find Them All: “containerizers” (lxkns'' word for things'
+  - 'Usage: One to ~~Bind~~ Find Them All: that discover the current container workload of an container engine)
+    and then'
+  - 'Usage: One to ~~Bind~~ Find Them All: stitching them together, such as when dealing with Docker and containerd'
+  - 'Usage: One to ~~Bind~~ Find Them All: enginectx, cancel := context.WithCancel(context.Background())'
+  - 'Usage: One to ~~Bind~~ Find Them All: containerizer := turtlefinder.New('
+  - 'Usage: One to ~~Bind~~ Find Them All: func() context.Context { return enginectx },'
+  - 'Usage: One to ~~Bind~~ Find Them All: Whenever a turtlefinder finds a new container engine process, it tries
+    to talk'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/turtlefinder/blob/main/README.md
+  path: README.md
+  blob_sha: 008b2f18152f8efa3031dc771c981acdbf6a6740
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: f5c213246fff8081b32d20fdb6eebe4e0e944983
+  retrieved: true
+- type: manifest
+  path: .devcontainer/systemd/Dockerfile
+  blob_sha: f345813a42b05ee8bab874a3c5d1e172827ab0f2
+  retrieved: true
+- type: manifest
+  path: _test/pind/Dockerfile
+  blob_sha: 24eb0dd9ff5f7d251f66c0d8ab2eeaf94221ff7b
+  retrieved: true
+- type: manifest
+  path: detector/containerd/_test/kindisch/Dockerfile
+  blob_sha: 8605c79867ebaa3c796d8a49dbc68af3cf5fdb07
+  retrieved: true
+- type: manifest
+  path: detector/crio/_test/kindisch/Dockerfile
+  blob_sha: 905fe5a87e6993d6b40e5b1f01fb7a0eb411b054
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 184688
+    Shell: 5508
+    Dockerfile: 2585
+- type: Git tree
+  status: captured
+  sha: 0d040a9349b1ec9f557029540da48a0d53112870
+  truncated: false
+- type: source_file
+  path: .devcontainer/systemd/install.sh
+  blob_sha: 5e29102081799745b7e6ba48c9eed655bb4e7b73
+  retrieved: true
+- type: source_file
+  path: activator/all/all.go
+  blob_sha: fe47d1e9ea1b040592a9a57cfc35c2a849a263da
+  retrieved: true
+- type: source_file
+  path: activator/all/doc.go
+  blob_sha: e66156be117c250b846f57ca1c13c51acea1bec5
+  retrieved: true
+- type: source_file
+  path: activator/doc.go
+  blob_sha: d695c255ff47841ec74e26faf953a8e6b556c347
+  retrieved: true

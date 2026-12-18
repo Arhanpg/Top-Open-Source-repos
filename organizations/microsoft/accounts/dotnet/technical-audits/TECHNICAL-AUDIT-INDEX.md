@@ -1,10 +1,11 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-18T08:58:26+00:00
+Updated: 2026-12-18T19:33:02+00:00
 
 ## Status counts
 
-- evidence_only: 158
+- evidence_only: 169
+- insufficient_evidence: 1
 
 ## Repository dossiers
 
@@ -142,10 +143,22 @@ Updated: 2026-12-18T08:58:26+00:00
 | intro-to-dotnet-web-dev-482952731 | evidence_only | [intro-to-dotnet-web-dev-482952731.md](intro-to-dotnet-web-dev-482952731.md) | [intro-to-dotnet-web-dev-482952731.yaml](intro-to-dotnet-web-dev-482952731.yaml) |
 | iot-151623607 | evidence_only | [iot-151623607.md](iot-151623607.md) | [iot-151623607.yaml](iot-151623607.yaml) |
 | iot-api-docs-310101598 | evidence_only | [iot-api-docs-310101598.md](iot-api-docs-310101598.md) | [iot-api-docs-310101598.yaml](iot-api-docs-310101598.yaml) |
+| issue-labeler-271885874 | evidence_only | [issue-labeler-271885874.md](issue-labeler-271885874.md) | [issue-labeler-271885874.yaml](issue-labeler-271885874.yaml) |
+| java-interop-16737979 | evidence_only | [java-interop-16737979.md](java-interop-16737979.md) | [java-interop-16737979.yaml](java-interop-16737979.yaml) |
 | javaapidocs-147373947 | evidence_only | [javaapidocs-147373947.md](javaapidocs-147373947.md) | [javaapidocs-147373947.yaml](javaapidocs-147373947.yaml) |
+| jitutils-58085226 | evidence_only | [jitutils-58085226.md](jitutils-58085226.md) | [jitutils-58085226.yaml](jitutils-58085226.yaml) |
 | jsapidocs-139201598 | evidence_only | [jsapidocs-139201598.md](jsapidocs-139201598.md) | [jsapidocs-139201598.yaml](jsapidocs-139201598.yaml) |
+| jsinterop-145001611 | evidence_only | [jsinterop-145001611.md](jsinterop-145001611.md) | [jsinterop-145001611.yaml](jsinterop-145001611.yaml) |
 | kerberos-net-85489138 | evidence_only | [kerberos-net-85489138.md](kerberos-net-85489138.md) | [kerberos-net-85489138.yaml](kerberos-net-85489138.yaml) |
+| letslearndotnet-362249504 | evidence_only | [letslearndotnet-362249504.md](letslearndotnet-362249504.md) | [letslearndotnet-362249504.yaml](letslearndotnet-362249504.yaml) |
+| linker-72579311 | evidence_only | [linker-72579311.md](linker-72579311.md) | [linker-72579311.yaml](linker-72579311.yaml) |
+| llilc-30043131 | evidence_only | [llilc-30043131.md](llilc-30043131.md) | [llilc-30043131.yaml](llilc-30043131.yaml) |
+| llvm-project-220257241 | evidence_only | [llvm-project-220257241.md](llvm-project-220257241.md) | [llvm-project-220257241.yaml](llvm-project-220257241.yaml) |
 | llvmsharp-30781424 | evidence_only | [llvmsharp-30781424.md](llvmsharp-30781424.md) | [llvmsharp-30781424.yaml](llvmsharp-30781424.yaml) |
+| lz4-927954807 | evidence_only | [lz4-927954807.md](lz4-927954807.md) | [lz4-927954807.yaml](lz4-927954807.yaml) |
+| machinelearning-132021166 | evidence_only | [machinelearning-132021166.md](machinelearning-132021166.md) | [machinelearning-132021166.yaml](machinelearning-132021166.yaml) |
+| machinelearning-modelbuilder-186917455 | evidence_only | [machinelearning-modelbuilder-186917455.md](machinelearning-modelbuilder-186917455.md) | [machinelearning-modelbuilder-186917455.yaml](machinelearning-modelbuilder-186917455.yaml) |
+| machinelearning-public-datasets-204076316 | insufficient_evidence | [machinelearning-public-datasets-204076316.md](machinelearning-public-datasets-204076316.md) | [machinelearning-public-datasets-204076316.yaml](machinelearning-public-datasets-204076316.yaml) |
 | microsoft-data-sqlite-apidocs-109081462 | evidence_only | [microsoft-data-sqlite-apidocs-109081462.md](microsoft-data-sqlite-apidocs-109081462.md) | [microsoft-data-sqlite-apidocs-109081462.yaml](microsoft-data-sqlite-apidocs-109081462.yaml) |
 | microsoft-maui-graphics-307816689 | evidence_only | [microsoft-maui-graphics-307816689.md](microsoft-maui-graphics-307816689.md) | [microsoft-maui-graphics-307816689.yaml](microsoft-maui-graphics-307816689.yaml) |
 | microsoft-maui-graphics-controls-322394142 | evidence_only | [microsoft-maui-graphics-controls-322394142.md](microsoft-maui-graphics-controls-322394142.md) | [microsoft-maui-graphics-controls-322394142.yaml](microsoft-maui-graphics-controls-322394142.yaml) |

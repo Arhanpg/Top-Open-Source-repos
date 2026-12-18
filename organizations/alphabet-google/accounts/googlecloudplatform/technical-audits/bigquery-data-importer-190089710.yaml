@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:17:20+00:00'
+evidence_fingerprint: f4d6fe3fa6bbbe324a5d2ee6e74eff8dce8a3ce22d2a1a3aecf8cbc74bb4c1fe
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bigquery-data-importer
+  repository_id: 190089710
+  url: https://github.com/GoogleCloudPlatform/bigquery-data-importer
+  description: A tool to import large datasets to BigQuery with automatic schema detection.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-06-25T23:41:45Z'
+  stars: 26
+  readme_url: https://github.com/GoogleCloudPlatform/bigquery-data-importer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: edcd3a0223446697f97d59c733538961e831744a
+  manifest_paths:
+  - build.gradle
+  source_files_inspected:
+  - src/main/java/com/google/cloud/healthcare/config/CsvConfiguration.java
+  - src/main/java/com/google/cloud/healthcare/config/GcpConfiguration.java
+  - src/main/java/com/google/cloud/healthcare/decompress/BaseHandler.java
+  - src/main/java/com/google/cloud/healthcare/decompress/CompressionAlgorithm.java
+  repository_tree:
+    status: captured
+    sha: 02e720de123c0d549a8cd75fe5a101f2561f9903
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The purpose of this tool is to import raw CSV (or CSV-like) data in GCS to BigQuery.
+  why_used: A tool to import large datasets to BigQuery with automatic schema detection.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/cloud/healthcare/config/CsvConfiguration.java,
+    src/main/java/com/google/cloud/healthcare/config/GcpConfiguration.java, src/main/java/com/google/cloud/healthcare/decompress/BaseHandler.java,
+    src/main/java/com/google/cloud/healthcare/decompress/CompressionAlgorithm.java'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: * Right now this tool processes standard CSVs (i.e. follows'
+  - 'Limitations: RFC4180) and CSV-like files which'
+  - 'Limitations: have meaningful record and field separators (meaning can be written as'
+  - 'Limitations: regular expressions in Advanced mode).'
+  - 'Limitations: * This tool takes one file at a time, but you can zip or tar multiple files'
+  - 'Limitations: for the tool to process.'
+  - 'Limitations: * All files are required to have headers, which will be used as column names'
+  - 'Limitations: in BigQuery, headers will be transformed into proper format accepted by'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bigquery-data-importer/blob/master/README.md
+  path: README.md
+  blob_sha: edcd3a0223446697f97d59c733538961e831744a
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 95d9ad553c59b7e7e7d40e83b4658c02700a32b7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 169489
+- type: Git tree
+  status: captured
+  sha: 02e720de123c0d549a8cd75fe5a101f2561f9903
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/cloud/healthcare/config/CsvConfiguration.java
+  blob_sha: aedfe757ddb16054410bd439c571ca69bf873a6b
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/healthcare/config/GcpConfiguration.java
+  blob_sha: ed84999938bf97d222ccb44a29e6c49ee6b07bd9
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/healthcare/decompress/BaseHandler.java
+  blob_sha: f608095a5df248ece2e08482e96fae47c91fd5dc
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/healthcare/decompress/CompressionAlgorithm.java
+  blob_sha: 9f4a16ceca9501831a6d86b8660fa347cf289348
+  retrieved: true

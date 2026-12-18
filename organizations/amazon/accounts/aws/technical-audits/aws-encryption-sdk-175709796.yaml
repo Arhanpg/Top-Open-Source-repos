@@ -1,0 +1,169 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:19:44+00:00'
+evidence_fingerprint: 741ebd867cee4bbedc2a3cb6a9fd035a6ba7fa90dfa05e13c33ab09e8f6f9ba9
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-encryption-sdk
+  repository_id: 175709796
+  url: https://github.com/aws/aws-encryption-sdk
+  description: AWS Encryption SDK
+  default_branch: mainline
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T21:06:14Z'
+  stars: 68
+  readme_url: https://github.com/aws/aws-encryption-sdk/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: 180243fa50f92a3225dd14a6ec465036612aa461
+  manifest_paths:
+  - Makefile
+  - AwsEncryptionSDK/Makefile
+  - TestVectors/Makefile
+  - esdk-test-servers/go/go.mod
+  - esdk-test-servers/go/Makefile
+  - esdk-test-servers/net/Makefile
+  source_files_inspected:
+  - AwsEncryptionSDK/runtimes/rust/src/lib.rs
+  - esdk-performance-testing/benchmarks/c/src/main.c
+  - esdk-performance-testing/benchmarks/rust/src/main.rs
+  - esdk-test-servers/rust/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: a9f3a44432fdce4d0f7ef3e4612594d6f8521c2c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS Encryption SDK enables secure client-side encryption. It uses cryptography best practices to
+    protect your data and protect the encryption keys that protect your data. Each data object is protected with
+    a unique data encryption key, and the data encryption key is protected with a key encryption key called a wrapping
+    key. The encryption method returns a single, portable encrypted message that contains the encrypted data and
+    the encrypted data key, so you don't need to keep track of the data encryption keys for your data. You can use
+    KMS keys in AWS Key Management Service (AWS KMS) as wrapping keys. The AWS Encryption SDK also provides APIs
+    to define and use encryption keys from other key providers.
+  why_used: AWS Encryption SDK
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Go
+    - Dafny
+    - C#
+    - Java
+    - Python
+    - C
+    - Makefile
+    - JavaScript
+    - Shell
+    - Smithy
+    - CMake
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-cryptographic-material-providers-library/releases/go/dynamodb
+    - github.com/aws/aws-cryptographic-material-providers-library/releases/go/kms
+    - github.com/aws/aws-cryptographic-material-providers-library/releases/go/mpl
+    - github.com/aws/aws-cryptographic-material-providers-library/releases/go/primitives
+    - github.com/aws/aws-cryptographic-material-providers-library/releases/go/smithy-dafny-standard-library
+    - github.com/aws/aws-encryption-sdk/releases/go/encryption-sdk
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/dynamodb
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/kms
+    - github.com/aws/aws-sdk-go-v2/service/signin
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/dafny-lang/DafnyRuntimeGo/v4
+    - github.com/google/uuid
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AwsEncryptionSDK/runtimes/rust/src/lib.rs,
+    esdk-performance-testing/benchmarks/c/src/main.c, esdk-performance-testing/benchmarks/rust/src/main.rs, esdk-test-servers/rust/src/lib.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-encryption-sdk/blob/mainline/README.md
+  path: README.md
+  blob_sha: 180243fa50f92a3225dd14a6ec465036612aa461
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 61150fb4ca1c25a06991cd0af995334e09fd672f
+  retrieved: true
+- type: manifest
+  path: AwsEncryptionSDK/Makefile
+  blob_sha: 2adc82cfad58fa4eed1ca81341e3e26fedf39b4c
+  retrieved: true
+- type: manifest
+  path: TestVectors/Makefile
+  blob_sha: 9ceaf6fe0137c11696a5f10a3c7f5a61fb8ca361
+  retrieved: true
+- type: manifest
+  path: esdk-test-servers/go/go.mod
+  blob_sha: fb00d57782b9e97c81afc6ad42c18e59090f06dd
+  retrieved: true
+- type: manifest
+  path: esdk-test-servers/go/Makefile
+  blob_sha: f3c4624e30d1f2936f0677705617031fe2c580f8
+  retrieved: true
+- type: manifest
+  path: esdk-test-servers/net/Makefile
+  blob_sha: 63e44206d66fef802126f7a4e47e85c0dae9149a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 12924855
+    Go: 1201014
+    Dafny: 544005
+    C#: 442661
+    Java: 125179
+    Python: 104471
+    C: 64365
+    Makefile: 49237
+    JavaScript: 48674
+    Shell: 10447
+    Smithy: 3838
+    CMake: 1141
+    HTML: 195
+- type: Git tree
+  status: captured
+  sha: a9f3a44432fdce4d0f7ef3e4612594d6f8521c2c
+  truncated: false
+- type: source_file
+  path: AwsEncryptionSDK/runtimes/rust/src/lib.rs
+  blob_sha: 65934a60828c90511360e077e3fd37a5540ca929
+  retrieved: true
+- type: source_file
+  path: esdk-performance-testing/benchmarks/c/src/main.c
+  blob_sha: deaa679eed3303e73eaa1834119844814be8a786
+  retrieved: true
+- type: source_file
+  path: esdk-performance-testing/benchmarks/rust/src/main.rs
+  blob_sha: 86bad2641c36e90eef9aebf1dc70f2820d2313e7
+  retrieved: true
+- type: source_file
+  path: esdk-test-servers/rust/src/lib.rs
+  blob_sha: 520dfbdcab696b3b03755a5ef3ecbb55a377d2bf
+  retrieved: true

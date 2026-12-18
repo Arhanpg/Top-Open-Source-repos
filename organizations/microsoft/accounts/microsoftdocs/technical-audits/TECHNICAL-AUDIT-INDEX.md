@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-18T08:58:20+00:00
+Updated: 2026-12-18T19:33:04+00:00
 
 ## Status counts
 
-- evidence_only: 218
+- evidence_only: 230
 - insufficient_evidence: 9
 
 ## Repository dossiers
@@ -130,10 +130,22 @@ Updated: 2026-12-18T08:58:20+00:00
 | e2e-serviceaccount-v3-ppe-177098299 | evidence_only | [e2e-serviceaccount-v3-ppe-177098299.md](e2e-serviceaccount-v3-ppe-177098299.md) | [e2e-serviceaccount-v3-ppe-177098299.yaml](e2e-serviceaccount-v3-ppe-177098299.yaml) |
 | e2e-serviceaccount-v3-prod-177098886 | evidence_only | [e2e-serviceaccount-v3-prod-177098886.md](e2e-serviceaccount-v3-prod-177098886.md) | [e2e-serviceaccount-v3-prod-177098886.yaml](e2e-serviceaccount-v3-prod-177098886.yaml) |
 | e2e-test315-175552849 | evidence_only | [e2e-test315-175552849.md](e2e-test315-175552849.md) | [e2e-test315-175552849.yaml](e2e-test315-175552849.yaml) |
+| edge-archive-354125603 | evidence_only | [edge-archive-354125603.md](edge-archive-354125603.md) | [edge-archive-354125603.yaml](edge-archive-354125603.yaml) |
+| edge-developer-79839017 | evidence_only | [edge-developer-79839017.md](edge-developer-79839017.md) | [edge-developer-79839017.yaml](edge-developer-79839017.yaml) |
 | edge-enterprise-pr-pt-br-290371806 | evidence_only | [edge-enterprise-pr-pt-br-290371806.md](edge-enterprise-pr-pt-br-290371806.md) | [edge-enterprise-pr-pt-br-290371806.yaml](edge-enterprise-pr-pt-br-290371806.yaml) |
+| edge-modules-357644884 | evidence_only | [edge-modules-357644884.md](edge-modules-357644884.md) | [edge-modules-357644884.yaml](edge-modules-357644884.yaml) |
+| ef-core-for-beginners-481397160 | evidence_only | [ef-core-for-beginners-481397160.md](ef-core-for-beginners-481397160.md) | [ef-core-for-beginners-481397160.yaml](ef-core-for-beginners-481397160.yaml) |
 | emdocs-50697969 | evidence_only | [emdocs-50697969.md](emdocs-50697969.md) | [emdocs-50697969.yaml](emdocs-50697969.yaml) |
+| enterprise-graph-docs-pr-171723383 | evidence_only | [enterprise-graph-docs-pr-171723383.md](enterprise-graph-docs-pr-171723383.md) | [enterprise-graph-docs-pr-171723383.yaml](enterprise-graph-docs-pr-171723383.yaml) |
+| entra-docs-719800858 | evidence_only | [entra-docs-719800858.md](entra-docs-719800858.md) | [entra-docs-719800858.yaml](entra-docs-719800858.yaml) |
 | exec-docs-716372826 | insufficient_evidence | [exec-docs-716372826.md](exec-docs-716372826.md) | [exec-docs-716372826.yaml](exec-docs-716372826.yaml) |
+| executable-docs-717166881 | evidence_only | [executable-docs-717166881.md](executable-docs-717166881.md) | [executable-docs-717166881.yaml](executable-docs-717166881.yaml) |
+| fabric-docs-632685655 | evidence_only | [fabric-docs-632685655.md](fabric-docs-632685655.md) | [fabric-docs-632685655.yaml](fabric-docs-632685655.yaml) |
 | fasttrackblogrepo-865992180 | evidence_only | [fasttrackblogrepo-865992180.md](fasttrackblogrepo-865992180.md) | [fasttrackblogrepo-865992180.yaml](fasttrackblogrepo-865992180.yaml) |
+| feedback-122531945 | evidence_only | [feedback-122531945.md](feedback-122531945.md) | [feedback-122531945.yaml](feedback-122531945.yaml) |
+| fenxu-docs-prod-20170830-101824509 | evidence_only | [fenxu-docs-prod-20170830-101824509.md](fenxu-docs-prod-20170830-101824509.md) | [fenxu-docs-prod-20170830-101824509.yaml](fenxu-docs-prod-20170830-101824509.yaml) |
+| functions-dotnet-codercards-100080520 | evidence_only | [functions-dotnet-codercards-100080520.md](functions-dotnet-codercards-100080520.md) | [functions-dotnet-codercards-100080520.yaml](functions-dotnet-codercards-100080520.yaml) |
+| gestures-docs-114623482 | evidence_only | [gestures-docs-114623482.md](gestures-docs-114623482.md) | [gestures-docs-114623482.yaml](gestures-docs-114623482.yaml) |
 | github-194900040 | evidence_only | [github-194900040.md](github-194900040.md) | [github-194900040.yaml](github-194900040.yaml) |
 | hemant-test6-6-190575859 | evidence_only | [hemant-test6-6-190575859.md](hemant-test6-6-190575859.md) | [hemant-test6-6-190575859.yaml](hemant-test6-6-190575859.yaml) |
 | hhosokaitest1-pr-298164346 | evidence_only | [hhosokaitest1-pr-298164346.md](hhosokaitest1-pr-298164346.md) | [hhosokaitest1-pr-298164346.yaml](hhosokaitest1-pr-298164346.yaml) |

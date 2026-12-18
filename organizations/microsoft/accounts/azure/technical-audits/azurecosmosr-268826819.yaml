@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:11:48+00:00'
+evidence_fingerprint: 698d0a616d29301de09f4f461383809f9c0d771d9ce5a3470a0a700e83c7670d
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureCosmosR
+  repository_id: 268826819
+  url: https://github.com/Azure/AzureCosmosR
+  description: R interface to CosmosDB and table storage
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T16:59:58Z'
+  stars: 6
+  readme_url: https://github.com/Azure/AzureCosmosR/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9efc19f2b3543289bdf1dec240870f4aacee62a6
+  manifest_paths: []
+  source_files_inspected:
+  - inst/srcjs/bulkDelete.js
+  - inst/srcjs/bulkUpload.js
+  repository_tree:
+    status: captured
+    sha: 0750d944cf13482fd07c80e914c4d9c0924b8181
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An interface to Azure Cosmos DB, a NoSQL database service from Microsoft.
+  why_used: R interface to CosmosDB and table storage
+  core_features: []
+  technology_stack:
+    languages:
+    - R
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: inst/srcjs/bulkDelete.js,
+    inst/srcjs/bulkUpload.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureCosmosR/blob/master/README.md
+  path: README.md
+  blob_sha: 9efc19f2b3543289bdf1dec240870f4aacee62a6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    R: 86230
+    JavaScript: 3175
+- type: Git tree
+  status: captured
+  sha: 0750d944cf13482fd07c80e914c4d9c0924b8181
+  truncated: false
+- type: source_file
+  path: inst/srcjs/bulkDelete.js
+  blob_sha: 65eae780b59a0bc1793f9061007ef5ba753065bb
+  retrieved: true
+- type: source_file
+  path: inst/srcjs/bulkUpload.js
+  blob_sha: a112b8e33caf2b7c495d15e232e1be0cc64f11dc
+  retrieved: true

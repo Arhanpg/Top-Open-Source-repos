@@ -1,0 +1,242 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:15:30+00:00'
+evidence_fingerprint: 341af5852868c6980c1d51e2f03cea68e61ab25b306d56cc4a09f62c94b97ffb
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-emulator
+  repository_id: 1366593263
+  url: https://github.com/aws/aws-emulator
+  description: AWS Emulator is a local emulator of the AWS APIs.
+  default_branch: main
+  license_spdx: CC0-1.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T07:34:16Z'
+  stars: 10915
+  readme_url: https://github.com/aws/aws-emulator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a9da2b52b83990d15bc4ecd64f9bf9598f9e2d0a
+  manifest_paths:
+  - Cargo.toml
+  - core/embedded/Cargo.toml
+  - core/router/Cargo.toml
+  - services/common/Cargo.toml
+  - services/python-guest-substrate/Cargo.toml
+  - services/service-com-amazonaws-abusesignal-abusereportapi/Cargo.toml
+  source_files_inspected:
+  - core/embedded/src/lib.rs
+  - core/router/src/lib.rs
+  - core/router/src/main.rs
+  - services/python-guest-substrate/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: 94adefeaa34291a838cb95e6250e58170a540cb8
+    truncated: true
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Emulator is a local emulator of the AWS APIs. You use it to test your software without calling AWS,
+    on your own machine, on a development server, or in continuous integration (CI). You don’t need an AWS account.
+    Your requests go to the emulator, not to AWS. So you work with emulated resources instead of AWS resources.
+    AWS Emulator has no additional service fee. You pay only for AWS resources when you deploy on AWS.
+  why_used: AWS Emulator is a local emulator of the AWS APIs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    frameworks_and_libraries: []
+    dependencies:
+    - aes
+    - apache-avro
+    - automod
+    - awk
+    - aws-credential-types
+    - aws-emulator-router
+    - aws-lc-rs
+    - aws-sdk-cloudwatch
+    - aws-sdk-cloudwatchlogs
+    - aws-sdk-dynamodbstreams
+    - aws-sdk-eksauth
+    - aws-sdk-eventbridge
+    - aws-sdk-firehose
+    - aws-sdk-iam
+    - aws-sdk-kinesis
+    - aws-sdk-kinesisvideo
+    - aws-sdk-kms
+    - aws-sdk-organizations
+    - aws-sdk-s3
+    - aws-sdk-sns
+    - aws-sdk-sqs
+    - aws-sdk-ssm
+    - aws-sdk-sts
+    - aws-sdk-xray
+    - aws-sigv4
+    - aws-smithy-cbor
+    - aws-smithy-eventstream
+    - aws-smithy-runtime-api
+    - aws-smithy-schema
+    - aws-smithy-schema-server
+    - aws-smithy-types
+    - base64
+    - brush-parser
+    - bumpalo
+    - bytes
+    - chrono
+    - chrono-tz
+    - cron
+    - csv
+    - emulator-core-build-support
+    - emulator-server
+    - emulator-telemetry
+    - engine
+    - fancy-regex
+    - flate2
+    - getrandom
+    - globset
+    - hex
+    - http
+    - http-body-util
+    - httparse
+    - hyper
+    - hyper-util
+    - infer
+    - ipnet
+    - iso8601-duration
+    - jmespath
+    - jsonata-rs
+    - mailparse
+    - malachite-bigint
+    - md-5
+    - mime_guess
+    - mp4
+    - mqttbytes
+    - nix
+    - oxrdf
+    - oxttl
+    - percent-encoding
+    - pkcs1
+    - pkcs8
+    - png
+    - quick-xml
+    - rand
+    - rcgen
+    - regex
+    - regex-syntax
+    - reqwest
+    - ring
+    - rml_rtmp
+    - rusqlite
+    - rustls
+    - rustls-pemfile
+    - rustls-webpki
+    - rustpython-pylib
+    - rustpython-ruff_python_ast
+    - rustpython-ruff_python_parser
+    - rustpython-ruff_python_trivia
+    - rustpython-ruff_source_file
+    - rustpython-ruff_text_size
+    - rustpython-stdlib
+    - rustpython-vm
+    - serde
+    - serde_json
+    - serde_json_path
+    - service-com-amazonaws-abusesignal-abusereportapi
+    - service-com-amazonaws-accessanalyzer-accessanalyzer
+    - service-com-amazonaws-account-account
+    - service-com-amazonaws-accountaccess-awsaccountaccess
+    - service-com-amazonaws-accountaccessruntime-awsaccountaccessruntime
+    - service-com-amazonaws-acm-certificatemanager
+    - service-com-amazonaws-acmpca-acmprivateca
+    - service-com-amazonaws-agentdiscovery-belfryglobaldp
+    - service-com-amazonaws-agentregistry-agentregistry
+    - service-com-amazonaws-agentregistrycontrol-agentregistrycontrol
+    - service-com-amazonaws-aiops-aiops
+    - service-com-amazonaws-amp-amazonprometheusservice
+    - service-com-amazonaws-amplify-amplify
+    - service-com-amazonaws-amplifybackend-amplifybackend
+    - service-com-amazonaws-amplifygen3-omega
+    - service-com-amazonaws-amplifyuibuilder-amplifyuibuilder
+    - service-com-amazonaws-apigateway-backplanecontrolservice
+    - service-com-amazonaws-apigatewaymanagementapi-apigatewaymanagementapi
+    - service-com-amazonaws-apigatewayv2-apigatewayv2
+    - service-com-amazonaws-apiportal-apiportalcontrolservice
+    - service-com-amazonaws-appconfig-amazonappconfig
+    - service-com-amazonaws-appconfigcloudextension-appconfig
+    - service-com-amazonaws-appconfigdata-appconfigdata
+    - service-com-amazonaws-appfabric-fabricfrontendservice
+    - service-com-amazonaws-appflow-sandstoneconfigurationservicelambda
+    - service-com-amazonaws-appintegrations-amazonappintegrationservice
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: core/embedded/src/lib.rs,
+    core/router/src/lib.rs, core/router/src/main.rs, services/python-guest-substrate/src/lib.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Known issues: To see how closely each service matches AWS, check the fidelity scores published with each release
+    on the releases page. To check whether your own project is expected to work, see Checking whether your project
+    works with AWS Emulator.'
+  - 'Known issues: Individual gaps are tracked in the repository''s issues/ directory. APIs and behaviors that don''t
+    work yet are under issues/things-that-do-not-work/, and ones that have since been fixed move to issues/things-that-now-work/.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-emulator/blob/main/README.md
+  path: README.md
+  blob_sha: a9da2b52b83990d15bc4ecd64f9bf9598f9e2d0a
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: b25b3c8b2f33929f49ec68b7db42cbcaff38e467
+  retrieved: true
+- type: manifest
+  path: core/embedded/Cargo.toml
+  blob_sha: 99498ef67465d8d8af340d9aed028ad58b950cd5
+  retrieved: true
+- type: manifest
+  path: core/router/Cargo.toml
+  blob_sha: 09dec14680693eed6152d7d8dc9d318c48eeee97
+  retrieved: true
+- type: manifest
+  path: services/common/Cargo.toml
+  blob_sha: 98535f7b0c498c1f99189e44d37f8898ef274eec
+  retrieved: true
+- type: manifest
+  path: services/python-guest-substrate/Cargo.toml
+  blob_sha: 51dc2a8a40ee5c47628f49e9438dff2f507ea89d
+  retrieved: true
+- type: manifest
+  path: services/service-com-amazonaws-abusesignal-abusereportapi/Cargo.toml
+  blob_sha: 446abf7070e6ddd49b35c52809b1bf5b504cfe1a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 1264371126
+- type: Git tree
+  status: captured
+  sha: 94adefeaa34291a838cb95e6250e58170a540cb8
+  truncated: true
+- type: source_file
+  path: core/embedded/src/lib.rs
+  blob_sha: d3e171d2000786f74431b88313086e4c1f23d8e7
+  retrieved: true
+- type: source_file
+  path: core/router/src/lib.rs
+  blob_sha: 2e6b67edccfb28febefad37e298f8c2ecb199f77
+  retrieved: true
+- type: source_file
+  path: core/router/src/main.rs
+  blob_sha: e9abf031a5cf685a21e43e5c2dbbb68af641b722
+  retrieved: true
+- type: source_file
+  path: services/python-guest-substrate/src/lib.rs
+  blob_sha: dcf44a537ea25a67b5946d5426ca6cb67d41c5d0
+  retrieved: true

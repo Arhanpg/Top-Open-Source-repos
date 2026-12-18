@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:21:37+00:00'
+evidence_fingerprint: 8e272f062136b641038b8044df5b13dc3678aa6dac1d63cb974794188eb10609
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bigquery-dlp-remote-function
+  repository_id: 525992926
+  url: https://github.com/GoogleCloudPlatform/bigquery-dlp-remote-function
+  description: Use Remote Functions to tokenize data with DLP in BigQuery using SQL
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-29T17:57:42Z'
+  stars: 24
+  readme_url: https://github.com/GoogleCloudPlatform/bigquery-dlp-remote-function/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7724db65013fcb797389cce2d0044be325f0f1ec
+  manifest_paths:
+  - build.gradle
+  source_files_inspected:
+  - src/main/java/com/google/cloud/solutions/bqremoteencryptionfn/BigQueryFnCallController.java
+  - src/main/java/com/google/cloud/solutions/bqremoteencryptionfn/BigQueryRemoteFnRequest.java
+  - src/main/java/com/google/cloud/solutions/bqremoteencryptionfn/BigQueryRemoteFnResponse.java
+  - src/main/java/com/google/cloud/solutions/bqremoteencryptionfn/BqTransformFnApp.java
+  repository_tree:
+    status: captured
+    sha: 515eca3053094a6eb092e8be013ec797616f43f9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*Summary: Learn how to use Remote Functions to de/re-identify data with DLP in BigQuery using SQL.*'
+  why_used: Use Remote Functions to tokenize data with DLP in BigQuery using SQL
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/cloud/solutions/bqremoteencryptionfn/BigQueryFnCallController.java,
+    src/main/java/com/google/cloud/solutions/bqremoteencryptionfn/BigQueryRemoteFnRequest.java, src/main/java/com/google/cloud/solutions/bqremoteencryptionfn/BigQueryRemoteFnResponse.java,
+    src/main/java/com/google/cloud/solutions/bqremoteencryptionfn/BqTransformFnApp.java'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: * The de-identification and re-identification processing occurs through a Cloud Run service.'
+  - 'Limitations: Please provision the Cloud Run CPU/Memory in accordance with your compute requirements'
+  - 'Limitations: * When using DLP consider following:'
+  - 'Limitations: * Use at least --cpu=4 --memory=8Gi for Cloud Run instance'
+  - 'Limitations: * When using DLP consider following limits for throughput and cost considerations:'
+  - 'Limitations: * Limit to 10000 or fewer items for DLP processing'
+  - 'Limitations: * Ensure BigQuery, Cloud Run service and DLP templates are in the same cloud region'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bigquery-dlp-remote-function/blob/main/README.md
+  path: README.md
+  blob_sha: 7724db65013fcb797389cce2d0044be325f0f1ec
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 3e86444be0397e677e24d006afb2341459f63113
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 117866
+    HCL: 11394
+- type: Git tree
+  status: captured
+  sha: 515eca3053094a6eb092e8be013ec797616f43f9
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/bqremoteencryptionfn/BigQueryFnCallController.java
+  blob_sha: 6994df902496c90b76c25bf9f1f98b0d7f78eb3d
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/bqremoteencryptionfn/BigQueryRemoteFnRequest.java
+  blob_sha: 9df34cedeeacff0fc4cabbffc0a3b2cca22432d5
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/bqremoteencryptionfn/BigQueryRemoteFnResponse.java
+  blob_sha: 1e916a4ad28bab84881d838738a590778bd0d0eb
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/bqremoteencryptionfn/BqTransformFnApp.java
+  blob_sha: 5f19db02b5e70f85627091df052fe5703b59e436
+  retrieved: true

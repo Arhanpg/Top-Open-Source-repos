@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:11:00+00:00'
+evidence_fingerprint: 2357573b1eadc63b7e08b40515c300e261f5c97af28385ad47a30bddb76bbfd4
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bigquery-bokeh-dashboard
+  repository_id: 99367317
+  url: https://github.com/GoogleCloudPlatform/bigquery-bokeh-dashboard
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-12-01T20:30:16Z'
+  stars: 44
+  readme_url: https://github.com/GoogleCloudPlatform/bigquery-bokeh-dashboard/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4b7ab7c7a41abb3f3a4b780014a8c7541586a83f
+  manifest_paths:
+  - app/Dockerfile
+  - app/requirements.txt
+  source_files_inspected:
+  - app/dashboard/main.py
+  - app/dashboard/__init__.py
+  - app/dashboard/modules/__init__.py
+  - app/dashboard/modules/air.py
+  repository_tree:
+    status: captured
+    sha: 93fd43b991c6cedd86a2ca8a269a1cf383e6aa6a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this tutorial you learn how to build a demo dashboard application on Google Cloud Platform by using
+    the Bokeh library to visualize data from publicly available Google BigQuery datasets. You also learn how to
+    deploy this application with both security and scalability in mind.
+  why_used: In this tutorial you learn how to build a demo dashboard application on Google Cloud Platform by using
+    the Bokeh library to visualize data from publicly available Google BigQuery datasets. You also learn how to
+    deploy this application with both security and scalability in mind.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - bokeh
+    - google-api-python-client
+    - google-cloud-bigquery
+    - pandas
+    - pyarrow
+    - pymemcache
+    - scipy
+    - tornado
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/dashboard/main.py,
+    app/dashboard/__init__.py, app/dashboard/modules/__init__.py, app/dashboard/modules/air.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bigquery-bokeh-dashboard/blob/master/README.md
+  path: README.md
+  blob_sha: 4b7ab7c7a41abb3f3a4b780014a8c7541586a83f
+  retrieved: true
+- type: manifest
+  path: app/Dockerfile
+  blob_sha: aaac4397ee9072a460026470b1a2e504e33f05d6
+  retrieved: true
+- type: manifest
+  path: app/requirements.txt
+  blob_sha: da685e71450cdd74d2c4882aacf3d23cd92925b4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 23214
+    Shell: 2507
+    Dockerfile: 1005
+    HTML: 409
+- type: Git tree
+  status: captured
+  sha: 93fd43b991c6cedd86a2ca8a269a1cf383e6aa6a
+  truncated: false
+- type: source_file
+  path: app/dashboard/main.py
+  blob_sha: 2a9a76545a3e8c27069246e74a5f9379ef14fd44
+  retrieved: true
+- type: source_file
+  path: app/dashboard/__init__.py
+  blob_sha: dc21638f59c774241832772e5197fe3ceaf87d12
+  retrieved: true
+- type: source_file
+  path: app/dashboard/modules/__init__.py
+  blob_sha: dc21638f59c774241832772e5197fe3ceaf87d12
+  retrieved: true
+- type: source_file
+  path: app/dashboard/modules/air.py
+  blob_sha: 99a08c7988905252b9ed3b196f9b16afe70bb6bc
+  retrieved: true

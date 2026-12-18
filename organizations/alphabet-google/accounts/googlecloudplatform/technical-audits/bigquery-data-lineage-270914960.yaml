@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:19:28+00:00'
+evidence_fingerprint: b070471f5528a6915e7df148f4868e4e2fcae6da90c149e6f0bace486c7e64e5
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bigquery-data-lineage
+  repository_id: 270914960
+  url: https://github.com/GoogleCloudPlatform/bigquery-data-lineage
+  description: Reference implementation for real-time Data Lineage tracking for BigQuery using Audit Logs, ZetaSQL
+    and Dataflow.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-03T01:17:51Z'
+  stars: 148
+  readme_url: https://github.com/GoogleCloudPlatform/bigquery-data-lineage/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bfb01aafd0da018816df695924d1eb60746d90d7
+  manifest_paths:
+  - Dockerfile
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/google/cloud/solutions/datalineage/BigQuerySqlParser.java
+  - src/main/java/com/google/cloud/solutions/datalineage/converter/BigQuerySchemaConverter.java
+  - src/main/java/com/google/cloud/solutions/datalineage/converter/CompositeLineageTableRowMapper.java
+  - src/main/java/com/google/cloud/solutions/datalineage/converter/CompositeLineageToTagConverter.java
+  repository_tree:
+    status: captured
+    sha: 2ab8967475a856790179785e42d7c1764369381d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Learn more on Data lineage for a datawarehouse
+  why_used: Reference implementation for real-time Data Lineage tracking for BigQuery using Audit Logs, ZetaSQL
+    and Dataflow.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - auto-value
+    - auto-value-annotations
+    - beam-runners-direct-java
+    - beam-runners-google-cloud-dataflow-java
+    - beam-sdks-java-core
+    - beam-sdks-java-io-google-cloud-platform
+    - bigquery-data-lineage
+    - commons-text
+    - exec-maven-plugin
+    - flogger
+    - flogger-system-backend
+    - google-cloud-bigquery
+    - google-cloud-datacatalog
+    - google-extensions
+    - gson
+    - guava
+    - hamcrest-all
+    - jacoco-maven-plugin
+    - json-path
+    - jsonassert
+    - junit
+    - libraries-bom
+    - maven-compiler-plugin
+    - maven-jar-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - mockito-all
+    - protobuf-java
+    - protoc-jar-maven-plugin
+    - slf4j-api
+    - slf4j-jdk14
+    - sonar-maven-plugin
+    - surefire-junit47
+    - truth
+    - truth-java8-extension
+    - truth-proto-extension
+    - zetasql-client
+    - zetasql-jni-channel
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/cloud/solutions/datalineage/BigQuerySqlParser.java,
+    src/main/java/com/google/cloud/solutions/datalineage/converter/BigQuerySchemaConverter.java, src/main/java/com/google/cloud/solutions/datalineage/converter/CompositeLineageTableRowMapper.java,
+    src/main/java/com/google/cloud/solutions/datalineage/converter/CompositeLineageToTagConverter.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bigquery-data-lineage/blob/master/README.md
+  path: README.md
+  blob_sha: bfb01aafd0da018816df695924d1eb60746d90d7
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 3f8257e0a0616db0ed8d3d7350403aa9a493ed2d
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 50d0f3fdc076cefb709956b1e63dad4e75314258
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 397313
+    Shell: 4143
+    Python: 1275
+    Dockerfile: 1069
+- type: Git tree
+  status: captured
+  sha: 2ab8967475a856790179785e42d7c1764369381d
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/datalineage/BigQuerySqlParser.java
+  blob_sha: 0a26e0588cb9bab22063711105c2d357d4baf04d
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/datalineage/converter/BigQuerySchemaConverter.java
+  blob_sha: c71b44cf2ac0ed56ff57c755056800918768d980
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/datalineage/converter/CompositeLineageTableRowMapper.java
+  blob_sha: 52d972ea9dac9e71ef1055b5578e089174cffd9e
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/datalineage/converter/CompositeLineageToTagConverter.java
+  blob_sha: 9117234c1a8f102e6cc9a25681f39d1844000114
+  retrieved: true

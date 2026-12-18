@@ -1,10 +1,7 @@
 schema_version: '1.0'
-audit_status: manual_reviewed
-generated_at: '2026-12-18T18:38:00+05:30'
-manual_reviewed_at: '2026-12-18T18:38:00+05:30'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:16:33+00:00'
 evidence_fingerprint: 05e8ad4d1ea7483d90a6a4ade03e954cdbe63aefa1ffb157b9651d46e032ffa3
-review_scope: 'Manual static review of upstream README, licence/security guidance, package/build metadata and selected implementation files listed in evidence_sources; no local execution or deployment.'
-confidence: high
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -23,7 +20,7 @@ repository_metadata:
   stars: 5784
   readme_url: https://github.com/NVIDIA/Model-Optimizer/blob/main/README.md
   readme_path: README.md
-  readme_sha: b15c2cc1f098d85ac7abbd1cb2f3912590eb1525
+  readme_sha: cf3f645e227c90b64b95f9f5d83d36a358ceb2af
   manifest_paths:
   - pyproject.toml
   - examples/cnn_qat/requirements.txt
@@ -38,7 +35,7 @@ repository_metadata:
   - modelopt/onnx/quantization/autotune/__main__.py
   repository_tree:
     status: captured
-    sha: 6531b6961efc587244bb3957ee28e605ccd640d5
+    sha: 9c9ce95e80ae98b23dc6875488a32dc6e14a8809
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -104,28 +101,15 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
-manual_review:
-  scope: 'Selected README, licence/security, package/build metadata and implementation files were manually inspected; this is not an exhaustive repository-wide audit.'
-  execution: 'No local build, test suite, model run, deployment, benchmark, fuzzing or penetration test was performed.'
-  findings:
-    - 'Model Optimizer supports PTQ/QAT, pruning, NAS, distillation and speculative-decoding optimizations for downstream inference stacks.'
-    - 'Current pyproject declares Python >=3.11,<3.15 and PyTorch >=2.10,<2.16, with CUDA-specific platform markers.'
-    - 'Quantization configuration is an ordered list of quantizer rules plus calibration settings; later matching entries override earlier ones.'
-    - 'The documented safe pattern starts from disable-all quantizers, then selectively enables and configures desired quantizers and appends standard exclusions.'
-  limitations:
-    - 'Quantization accuracy and speed depend on model, calibration data, hardware and target backend; no benchmark was reproduced.'
-    - 'Wildcard/order configuration may target unintended quantizers if rules are poorly scoped; inspect effective configuration before export.'
-    - 'No model optimization, export, build or security test was run.'
-
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/Model-Optimizer/blob/main/README.md
   path: README.md
-  blob_sha: b15c2cc1f098d85ac7abbd1cb2f3912590eb1525
+  blob_sha: cf3f645e227c90b64b95f9f5d83d36a358ceb2af
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: 5edd081d874d14cb0a340692c107039b4e090472
+  blob_sha: 2dfea2acd8e93284dc2ea3b479108186a637d85b
   retrieved: true
 - type: manifest
   path: examples/cnn_qat/requirements.txt
@@ -159,7 +143,7 @@ evidence_sources:
     C: 2748
 - type: Git tree
   status: captured
-  sha: 6531b6961efc587244bb3957ee28e605ccd640d5
+  sha: 9c9ce95e80ae98b23dc6875488a32dc6e14a8809
   truncated: false
 - type: source_file
   path: modelopt/onnx/autocast/__main__.py
@@ -177,28 +161,3 @@ evidence_sources:
   path: modelopt/onnx/quantization/autotune/__main__.py
   blob_sha: 399c8d3d4ca0bca900a7c5266ce3f6209ce3585a
   retrieved: true
-  - type: README
-    url: 'https://github.com/NVIDIA/Model-Optimizer/blob/main/README.md'
-    path: 'README.md'
-    blob_sha: 'b15c2cc1f098d85ac7abbd1cb2f3912590eb1525'
-    retrieved: true
-  - type: license
-    url: 'https://github.com/NVIDIA/Model-Optimizer/blob/main/LICENSE'
-    path: 'LICENSE'
-    blob_sha: '3b82119a36b6704582a09a5b7f21c12d9783c21a'
-    retrieved: true
-  - type: manifest
-    url: 'https://github.com/NVIDIA/Model-Optimizer/blob/main/pyproject.toml'
-    path: 'pyproject.toml'
-    blob_sha: '2dfea2acd8e93284dc2ea3b479108186a637d85b'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/Model-Optimizer/blob/main/modelopt/torch/quantization/algorithms.py'
-    path: 'modelopt/torch/quantization/algorithms.py'
-    blob_sha: 'de604bca28d08897031a5273f6b6d63760fc26dc'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/Model-Optimizer/blob/main/modelopt/torch/quantization/config.py'
-    path: 'modelopt/torch/quantization/config.py'
-    blob_sha: 'caff5356fa646e13eaf3a4c3a0c38ea0d09dc929'
-    retrieved: true

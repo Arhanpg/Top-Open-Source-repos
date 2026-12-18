@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:22:42+00:00'
+evidence_fingerprint: 50670444b307c4f02f7a147f0fc5b5dfba1dc08d5a254548abc47ea593349b5c
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Application-Insights-K8s-Codeless-Attach
+  repository_id: 207388340
+  url: https://github.com/microsoft/Application-Insights-K8s-Codeless-Attach
+  description: Solution for onboarding Kubernetes/AKS workloads onto Application Insights monitoring.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-06T17:57:07Z'
+  stars: 40
+  readme_url: https://github.com/microsoft/Application-Insights-K8s-Codeless-Attach/blob/master/README.md
+  readme_path: README.md
+  readme_sha: baad7fd563140a733f3c397807b94a188722146c
+  manifest_paths:
+  - agents/Dockerfile
+  - src/Dockerfile
+  - src/package.json
+  - agents/logsuploader/go.mod
+  - agents/node/package.json
+  - samples/codedAttachGo/Dockerfile
+  source_files_inspected:
+  - src/server.ts
+  - agents/logsuploader/main.go
+  - samples/codedAttachGo/main.go
+  - samples/codelessAttachNode/app.js
+  repository_tree:
+    status: captured
+    sha: a67df366c264f748583098c179a4b8fe57b5e323
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Allow Kubernetes deployed application written in Java, Node.JS, .Net Core to export telemetry to Azure
+    Application Insights without the need for the application to be instrumented using the Azure SDK.
+  why_used: Solution for onboarding Kubernetes/AKS workloads onto Application Insights monitoring.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Go
+    - Shell
+    - Java
+    - JavaScript
+    - Batchfile
+    - Dockerfile
+    - Smarty
+    frameworks_and_libraries: []
+    dependencies:
+    - '@kubernetes/client-node'
+    - '@types/node'
+    - applicationinsights
+    - chai
+    - dot-prop
+    - github.com/hpcloud/tail
+    - github.com/microsoft/ApplicationInsights-Go
+    - github.com/mitchellh/go-ps
+    - http-proxy-agent
+    - https-proxy-agent
+    - log4js
+    - mocha
+    - toml
+    - ts-node
+    - typings
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/server.ts, agents/logsuploader/main.go,
+    samples/codedAttachGo/main.go, samples/codelessAttachNode/app.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Application-Insights-K8s-Codeless-Attach/blob/master/README.md
+  path: README.md
+  blob_sha: baad7fd563140a733f3c397807b94a188722146c
+  retrieved: true
+- type: manifest
+  path: agents/Dockerfile
+  blob_sha: 93acafb818be3c5610ded80e892b8a79360ece18
+  retrieved: true
+- type: manifest
+  path: src/Dockerfile
+  blob_sha: 1fc1d7970ef6f2f4a4b1265ecbeae6b45bb4c382
+  retrieved: true
+- type: manifest
+  path: src/package.json
+  blob_sha: a7d6ad4c0004e856e76d6f1e1c29c1a9d6bbfa01
+  retrieved: true
+- type: manifest
+  path: agents/logsuploader/go.mod
+  blob_sha: 75c70572304a274176a1fc2182b260b7d675896b
+  retrieved: true
+- type: manifest
+  path: agents/node/package.json
+  blob_sha: 7dfd2bce2e860b890a01fccc67df8841a9d6a7a6
+  retrieved: true
+- type: manifest
+  path: samples/codedAttachGo/Dockerfile
+  blob_sha: a457dba93589c77a0ed18e2a943b9380b1cf0d19
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 64608
+    Go: 12623
+    Shell: 4293
+    Java: 2155
+    JavaScript: 1248
+    Batchfile: 806
+    Dockerfile: 426
+    Smarty: 347
+- type: Git tree
+  status: captured
+  sha: a67df366c264f748583098c179a4b8fe57b5e323
+  truncated: false
+- type: source_file
+  path: src/server.ts
+  blob_sha: c78f40ba082ef78db81ebe53b4778ab91cf9f2f1
+  retrieved: true
+- type: source_file
+  path: agents/logsuploader/main.go
+  blob_sha: 8e1509c285ddc801dcd0ddd4c929bb10807d74f2
+  retrieved: true
+- type: source_file
+  path: samples/codedAttachGo/main.go
+  blob_sha: 81e887a2c0219b1c6c2a7779318f6114ea1003b6
+  retrieved: true
+- type: source_file
+  path: samples/codelessAttachNode/app.js
+  blob_sha: 7037d17e048aa73d2b5d225cd77259a398b97f00
+  retrieved: true

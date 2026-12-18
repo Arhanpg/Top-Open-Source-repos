@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T02:15:13+00:00
+- Generated: 2026-12-18T19:17:44+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, test/e2e/requirements.txt
 - Sampled source files: cmd/controller/main.go, pkg/resource/activity/delta.go, pkg/resource/activity/descriptor.go, pkg/resource/activity/hooks.go
 - Git tree state: captured
-- Evidence fingerprint: 64b351da384324d9f5029f260dd42c6cbf5340633041c30198d7a44807c5c8f8
+- Evidence fingerprint: 945daa2bab605e7b0ad0892cd520292d808e1fe6dcfb9ef64f327978f2324357
 
 ## Unverified / unknown
 

@@ -1,0 +1,178 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:14:49+00:00'
+evidence_fingerprint: 6f358f5064cec1c317ded7a5d9bde5de386cae7011a14fb188ad1a2bbae09ae5
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/terraform-provider-github
+  repository_id: 1139844370
+  url: https://github.com/siemens/terraform-provider-github
+  description: Terraform GitHub provider
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-11T07:25:08Z'
+  stars: 0
+  readme_url: https://github.com/siemens/terraform-provider-github/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 197c6a6bf0605189b18a2cc38d975ea344eef5e3
+  manifest_paths:
+  - go.mod
+  - vendor/google.golang.org/grpc/Makefile
+  - vendor/github.com/hashicorp/go-multierror/Makefile
+  - vendor/github.com/hashicorp/go-retryablehttp/Makefile
+  - vendor/github.com/hashicorp/terraform-json/Makefile
+  - vendor/github.com/vmihailenco/msgpack/Makefile
+  source_files_inspected:
+  - main.go
+  - github/acc_test.go
+  - github/apps.go
+  - github/apps_test.go
+  repository_tree:
+    status: captured
+    sha: 4091dc28ee126fa3ec1dfebf920171ee3a8f8a54
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Terraform Provider GitHub =========================
+  why_used: Terraform GitHub provider
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - HTML
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/ProtonMail/go-crypto
+    - github.com/agext/levenshtein
+    - github.com/apparentlymart/go-textseg/v15
+    - github.com/cloudflare/circl
+    - github.com/fatih/color
+    - github.com/go-jose/go-jose/v3
+    - github.com/golang/protobuf
+    - github.com/google/go-cmp
+    - github.com/google/go-github/v82
+    - github.com/google/go-querystring
+    - github.com/google/uuid
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-checkpoint
+    - github.com/hashicorp/go-cleanhttp
+    - github.com/hashicorp/go-cty
+    - github.com/hashicorp/go-hclog
+    - github.com/hashicorp/go-multierror
+    - github.com/hashicorp/go-plugin
+    - github.com/hashicorp/go-retryablehttp
+    - github.com/hashicorp/go-uuid
+    - github.com/hashicorp/go-version
+    - github.com/hashicorp/hc-install
+    - github.com/hashicorp/hcl/v2
+    - github.com/hashicorp/logutils
+    - github.com/hashicorp/terraform-exec
+    - github.com/hashicorp/terraform-json
+    - github.com/hashicorp/terraform-plugin-go
+    - github.com/hashicorp/terraform-plugin-log
+    - github.com/hashicorp/terraform-plugin-sdk/v2
+    - github.com/hashicorp/terraform-registry-address
+    - github.com/hashicorp/terraform-svchost
+    - github.com/hashicorp/yamux
+    - github.com/kr/text
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mitchellh/copystructure
+    - github.com/mitchellh/go-testing-interface
+    - github.com/mitchellh/go-wordwrap
+    - github.com/mitchellh/mapstructure
+    - github.com/mitchellh/reflectwalk
+    - github.com/oklog/run
+    - github.com/shurcooL/githubv4
+    - github.com/shurcooL/graphql
+    - github.com/vmihailenco/msgpack
+    - github.com/vmihailenco/msgpack/v5
+    - github.com/vmihailenco/tagparser/v2
+    - github.com/zclconf/go-cty
+    - golang.org/x/crypto
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/tools
+    - google.golang.org/appengine
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, github/acc_test.go,
+    github/apps.go, github/apps_test.go'
+  setup_and_usage:
+  - 'Usage: Detailed documentation for the GitHub provider can be found here.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/terraform-provider-github/blob/main/README.md
+  path: README.md
+  blob_sha: 197c6a6bf0605189b18a2cc38d975ea344eef5e3
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 7f0f22d0b8f48684ba14bb7bea95ee94cbb8b956
+  retrieved: true
+- type: manifest
+  path: vendor/google.golang.org/grpc/Makefile
+  blob_sha: be38384ff6fe20c959b3e9a63b635de8af1fe62b
+  retrieved: true
+- type: manifest
+  path: vendor/github.com/hashicorp/go-multierror/Makefile
+  blob_sha: b97cd6ed02b5b67f40119c94a14d7dc2fd44d1e7
+  retrieved: true
+- type: manifest
+  path: vendor/github.com/hashicorp/go-retryablehttp/Makefile
+  blob_sha: 5255241961eb372443d498c33175c51056d6b136
+  retrieved: true
+- type: manifest
+  path: vendor/github.com/hashicorp/terraform-json/Makefile
+  blob_sha: bb93c7f9a86680e51a5262d0322a7d32472f7ebf
+  retrieved: true
+- type: manifest
+  path: vendor/github.com/vmihailenco/msgpack/Makefile
+  blob_sha: 29660d2bc047be2b0b258400f44a3e8ffa137765
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 2002321
+    HTML: 20610
+    Makefile: 2865
+- type: Git tree
+  status: captured
+  sha: 4091dc28ee126fa3ec1dfebf920171ee3a8f8a54
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: fd0f5143dc997b63f18edb1c3d4f785a2931c0c0
+  retrieved: true
+- type: source_file
+  path: github/acc_test.go
+  blob_sha: 7f0e3dce948159772a9d560b9908d7df27885720
+  retrieved: true
+- type: source_file
+  path: github/apps.go
+  blob_sha: b35350b7481174a725d9dd2bf995776ad09f907a
+  retrieved: true
+- type: source_file
+  path: github/apps_test.go
+  blob_sha: 769285a7674a2a826b35ebc794eaa4ee056fb868
+  retrieved: true

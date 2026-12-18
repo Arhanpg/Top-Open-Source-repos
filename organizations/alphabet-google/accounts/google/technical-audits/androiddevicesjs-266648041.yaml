@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:10:52+00:00'
+evidence_fingerprint: a5ac2c450ff2c067a04d43cd461de6de9e1d2b6b7abf2f34d6f5975abfd779dd
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/androiddevicesjs
+  repository_id: 266648041
+  url: https://github.com/google/androiddevicesjs
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-05-25T15:22:11Z'
+  stars: 6
+  readme_url: https://github.com/google/androiddevicesjs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7bd63f04a60f83a0edc6b91be6d01ed9848ce0fc
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - common/adb/adb_stream.ts
+  - common/adb/client/adb_client_stream.ts
+  - common/adb/client/websocket/run_proxy.sh
+  - common/adb/client/websocket/websocket_adb_client_stream.ts
+  repository_tree:
+    status: captured
+    sha: 66607ee19fa146921339ea480c705e56a8800275
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is a tool supporting adb over webstreamimg.
+  why_used: This repository is a tool supporting adb over webstreamimg.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Starlark
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@bazel/protractor'
+    - '@bazel/typescript'
+    - google-closure-library
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: common/adb/adb_stream.ts,
+    common/adb/client/adb_client_stream.ts, common/adb/client/websocket/run_proxy.sh, common/adb/client/websocket/websocket_adb_client_stream.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/androiddevicesjs/blob/master/README.md
+  path: README.md
+  blob_sha: 7bd63f04a60f83a0edc6b91be6d01ed9848ce0fc
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 152edd78c4b957b86acba5409195c9b3cda4f756
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 12246
+    Starlark: 2623
+    Shell: 655
+- type: Git tree
+  status: captured
+  sha: 66607ee19fa146921339ea480c705e56a8800275
+  truncated: false
+- type: source_file
+  path: common/adb/adb_stream.ts
+  blob_sha: c4a0ac144b5028e8e23fbe1614626449141bc8de
+  retrieved: true
+- type: source_file
+  path: common/adb/client/adb_client_stream.ts
+  blob_sha: d2bb93553322fa3a3b974240b530ee31817ec4dc
+  retrieved: true
+- type: source_file
+  path: common/adb/client/websocket/run_proxy.sh
+  blob_sha: 0bcf0b72441bebce37c77af1ba8ac5d77f24d00e
+  retrieved: true
+- type: source_file
+  path: common/adb/client/websocket/websocket_adb_client_stream.ts
+  blob_sha: db35d900ae9cd1a01e3aba3b0a4d519ceaaaf647
+  retrieved: true

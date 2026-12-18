@@ -1,50 +1,72 @@
 # NVIDIA/Personal-AI-Router
 
 - Company: NVIDIA
-- GitHub account: [NVIDIA](https://github.com/NVIDIA)
+- Account: NVIDIA
 - Repository: https://github.com/NVIDIA/Personal-AI-Router
-- Default branch inspected: develop
-- Repository ID: 1287563862
-- Licence: Apache-2.0
-- Audit status: manual_reviewed
-- Manual review date: 2026-12-18
-- Confidence: high for the documented trust model and selected dispatcher client behavior; no paired-network test.
+- Default branch: develop
+- Audit status: evidence_only
+- Confidence: medium
+- Generated: 2026-12-18T19:29:22+00:00
 
 ## Project purpose
 
-NVIDIA Personal AI Router (PAIR) coordinates a group of compatible computers on a local network and routes each independent inference request to one eligible node based on engine availability, model availability and current workload. It does not pool VRAM or shard one model across machines.
+SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier: Apache-2.0 -->
+
+## Why this project is used
+
+Router that virtually distributes inference across connected devices in the home.
 
 ## Core features
 
-- Discovers and pairs Windows, Linux and macOS nodes.
-- Manages supported local inference engines: Ollama, LM Studio, llama.cpp and vLLM on supported platforms.
-- Provides Ollama-compatible, OpenAI-compatible and Anthropic Messages API proxy endpoints.
-- Selects nodes that already hold compatible models and distributes independent requests.
-- Displays node, engine, GPU and memory status through a desktop interface.
+No separately supported feature list extracted.
 
-## Technology stack and architecture
+## Technology stack
 
-- Mixed Go backend/services, Electron/React/TypeScript desktop application and platform packaging.
-- The security model treats cluster members as mutually trusted. Pairing grants broad authority to manage engines, use compute, change settings and run node commands.
-- The security policy says protected traffic between paired nodes is authenticated and encrypted; LAN discovery alone does not grant membership.
-- The inference-dispatcher backend client uses loopback `127.0.0.1` by default, request deadlines, and a 16 MiB maximum response body. It avoids logging an error response body because compatible inference APIs may echo prompts; it records response status, length and digest instead.
-- Security policy requires plaintext inference endpoints to accept requests only from the local machine.
+- Languages: Go, TypeScript, CSS, JavaScript, Python, Shell, NSIS, Swift, PowerShell, Batchfile, Makefile, HTML
+- Frameworks/libraries: Unknown / not established
+- Dependency names: @electron-toolkit/eslint-config-prettier, @electron-toolkit/eslint-config-ts, @electron-toolkit/tsconfig, @electron-toolkit/utils, @fiahfy/icns, @nvidia/foundations-react-core, @tailwindcss/postcss, @tailwindcss/vite, @types/node, @types/react, @types/react-dom, @vitejs/plugin-react, @vitest/coverage-v8, axios, eapnoob, electron, electron-builder, electron-log, electron-updater, electron-vite, eslint, eslint-plugin-react, eslint-plugin-react-hooks, eslint-plugin-react-refresh, github.com/Microsoft/go-winio, github.com/cenkalti/backoff, github.com/grandcat/zeroconf, github.com/miekg/dns, github.com/stretchr/testify, go.yaml.in/yaml/v3, golang.org/x/mod, golang.org/x/net, golang.org/x/sync, golang.org/x/sys, golang.org/x/tools, jsdom, knip, license-checker-rseidelsohn, lucide-react, nvpair-shared, overlayscrollbars, overlayscrollbars-react, postcss, prettier, react, react-dom, react-flip-toolkit, tailwindcss, tsx, typescript, vite, vitest, zustand
+- Build/package tools: Go module manifest, npm-compatible manifest
+- Runtimes: Unknown / not established
+- Databases/storage: Unknown / not established
+- Infrastructure: Unknown / not established
+- Platforms: Unknown / not established
 
-## Security and operational observations
+## Architecture
 
-- The six-digit pairing PIN has limited protection against active interception/manipulation during pairing. Pair only on a trusted network and verify the displayed pairing context; later mutual TLS cannot undo trust granted to the wrong node.
-- Discovery on the same subnet is not authorization. Treat pairing approval as a high-authority administrative action.
-- The threat model excludes local OS users and does not isolate inference engines from the node. An agent with engine API access may also be able to manage models; PAIR does not provide per-agent permissions or resource limits.
-- Prompts/results remain on the local network only when every client, node, model source and inference engine is local. External model sources or services can move data outside the LAN.
-- No confirmed vulnerability was established by the selected static review.
+Architecture is not interpreted in evidence-only mode. Sampled source files: desktop/src/electron/connector/index.ts, desktop/src/electron/index.ts, desktop/src/electron/ipc/index.ts, desktop/src/electron/updater/index.ts
 
-## Evidence and review boundary
+## Setup and usage
 
-- [README](https://github.com/NVIDIA/Personal-AI-Router/blob/develop/README.md)
-- [Apache-2.0 LICENSE](https://github.com/NVIDIA/Personal-AI-Router/blob/develop/LICENSE)
-- [SECURITY.md and threat model](https://github.com/NVIDIA/Personal-AI-Router/blob/develop/SECURITY.md)
-- [Inference dispatcher client](https://github.com/NVIDIA/Personal-AI-Router/blob/develop/scripts/inference-dispatcher/client.go)
-- [Inference dispatcher config](https://github.com/NVIDIA/Personal-AI-Router/blob/develop/scripts/inference-dispatcher/config.go)
-- [Electron connector](https://github.com/NVIDIA/Personal-AI-Router/blob/develop/desktop/src/electron/connector/index.ts)
+- Quick start: Download a released build and use the desktop application. That is the path we
+- Quick start: recommend and the one the rest of this guide assumes. Building from source and
+- Quick start: the terminal interface both exist for good reasons — changing PAIR, and machines
+- Quick start: with no desktop — but neither is the ordinary way in. Those are covered in
+- Quick start: Building and running PAIR from source and
 
-No install, node pairing, mutual-TLS exchange, inference request, engine deployment, multi-node benchmark, packet capture, or security test was performed.
+## Limitations and caveats
+
+- Platform support: - [ ] Full support for Windows ARM64 systems.
+- Platform support: - [ ] DGX Station support.
+- Security: PAIR includes local HTTP endpoints, LAN discovery, a PIN-based trust bootstrap,
+- Security: and cluster networking. Read SECURITY.md before deploying it on
+- Security: an untrusted or shared network. Do not report vulnerabilities in a public issue.
+
+## Evidence and provenance
+
+- README: https://github.com/NVIDIA/Personal-AI-Router/blob/develop/README.md
+- README SHA: 95f313b6bc49c56d867404691af60f284237be1f
+- Manifests: Makefile, desktop/package.json, scripts/collectlogs/go.mod, scripts/inference-dispatcher/go.mod, services/eap-noob/go.mod, services/nvpair-cluster-manager/go.mod
+- Sampled source files: desktop/src/electron/connector/index.ts, desktop/src/electron/index.ts, desktop/src/electron/ipc/index.ts, desktop/src/electron/updater/index.ts
+- Git tree state: captured
+- Evidence fingerprint: f61f4ce5ac5e53d702218a87b844df21fa7952b7046292a8b4fc708325aef153
+
+## Unverified / unknown
+
+- Semantic feature and architecture interpretation is pending.
+- Framework, database, runtime and infrastructure require direct evidence.
+
+> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
+
+---
+
+Generated from upstream repository evidence; verify source links before relying on interpretations.

@@ -1,0 +1,74 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:23:21+00:00'
+evidence_fingerprint: 8ff417abb442d92bf745506f4e0c3e970b7d2e59184049c58a63e8296501058d
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/tia-portal-ai-extensions
+  repository_id: 1387198785
+  url: https://github.com/siemens/tia-portal-ai-extensions
+  description: A growing collection of AI extensions that work with Siemens TIA Portal.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T12:12:05Z'
+  stars: 33
+  readme_url: https://github.com/siemens/tia-portal-ai-extensions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cfb2101279af5c0a5acb7a4f8e8a45d5b876fb10
+  manifest_paths: []
+  source_files_inspected:
+  - .github/scripts/validate_skills.py
+  repository_tree:
+    status: captured
+    sha: 2906642366a16733118c9b61fa3f17a6f3f73fe6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Installable AI plugins with practical guidance for working with Siemens TIA Portal. Each plugin bundles
+    related Agent Skills and can be installed on its own from this repository's Copilot CLI marketplace.
+  why_used: A growing collection of AI extensions that work with Siemens TIA Portal.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/validate_skills.py'
+  setup_and_usage: []
+  limitations:
+  - 'Compatibility and prerequisites: - The published plugin uses the portable Agent Plugins 1.0 manifest format'
+  - 'Compatibility and prerequisites: and the Agent Skills skills/ /SKILL.md layout.'
+  - 'Compatibility and prerequisites: - GitHub Copilot CLI is the currently verified and supported client. Other'
+  - 'Compatibility and prerequisites: clients that support these formats may be compatible, but are not verified'
+  - 'Compatibility and prerequisites: - Openness guidance is based on TIA Portal V21. TIA Portal and the Openness'
+  - 'Compatibility and prerequisites: API require Windows; product packages, SDK assemblies, licenses, Windows'
+  - 'Compatibility and prerequisites: group membership, and firewall approval may also be required.'
+  - 'Compatibility and prerequisites: - Copilot CLI and Siemens engineering products are installed separately; this'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/tia-portal-ai-extensions/blob/main/README.md
+  path: README.md
+  blob_sha: cfb2101279af5c0a5acb7a4f8e8a45d5b876fb10
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 2906642366a16733118c9b61fa3f17a6f3f73fe6
+  truncated: false
+- type: source_file
+  path: .github/scripts/validate_skills.py
+  blob_sha: a6b44a165e7986d80092072a9bf7255ec63ce42a
+  retrieved: true

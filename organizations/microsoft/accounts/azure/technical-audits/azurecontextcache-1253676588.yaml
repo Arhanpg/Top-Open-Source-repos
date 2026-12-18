@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:09:40+00:00'
+evidence_fingerprint: f2ddeb44cff3696853d341b29483749d64bc0fa6f92f924580f07da25e460488
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureContextCache
+  repository_id: 1253676588
+  url: https://github.com/Azure/AzureContextCache
+  description: Getting Started with Azure Context Cache
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-05T20:23:42Z'
+  stars: 6
+  readme_url: https://github.com/Azure/AzureContextCache/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6aef4d611129e5e52900a4016be11c3ff48d3b6e
+  manifest_paths:
+  - demo/requirements.txt
+  source_files_inspected:
+  - demo/code_reviewer_demo.py
+  repository_tree:
+    status: captured
+    sha: 7a7128fb70651eb2e5c4143227d2462da185d964
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Turn on explicit prompt caching for your Azure OpenAI endpoints with a single click.**'
+  why_used: Getting Started with Azure Context Cache
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - Bicep
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-identity
+    - httpx
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demo/code_reviewer_demo.py'
+  setup_and_usage:
+  - 'Azure Context Cache — Quickstart: **Turn on explicit prompt caching for your Azure OpenAI endpoints with a
+    single click.**'
+  - 'Azure Context Cache — Quickstart: [](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fkraman-msft-eng%2FAzureContextCache%2Fmain%2Fazuredeploy.json/createUIDefinitionUri/https%3A%2F%2Fraw.githubusercontent.com%2Fkraman-msft-eng%2FAzureContextCache%2Fmain%2FcreateUiDefinition.json)'
+  - 'Azure Context Cache — Quickstart: [](https://armviz.io/#/?load=https%3A%2F%2Fraw.githubusercontent.com%2Fkraman-msft-eng%2FAzureContextCache%2Fmain%2Fazuredeploy.json)'
+  - 'Azure Context Cache — Quickstart: *Launch region: **Central US** · Preview*'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureContextCache/blob/main/README.md
+  path: README.md
+  blob_sha: 6aef4d611129e5e52900a4016be11c3ff48d3b6e
+  retrieved: true
+- type: manifest
+  path: demo/requirements.txt
+  blob_sha: 9c73546d6ebe3d88148f42be0f761bde99c9525b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 23618
+    Bicep: 4662
+- type: Git tree
+  status: captured
+  sha: 7a7128fb70651eb2e5c4143227d2462da185d964
+  truncated: false
+- type: source_file
+  path: demo/code_reviewer_demo.py
+  blob_sha: 6db492204089dbf6a1c68688f051a5a09b7c4b41
+  retrieved: true

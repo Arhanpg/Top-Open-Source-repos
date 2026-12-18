@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:10:44+00:00'
+evidence_fingerprint: ae834af0b62418c32fb5a3eabbb5c472cbc4436828a64df7510cf67272892ad8
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/deepx_core
+  repository_id: 350930956
+  url: https://github.com/Tencent/deepx_core
+  description: deepx_core是一个专注于张量计算/深度学习的基础库
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-15T03:45:57Z'
+  stars: 380
+  readme_url: https://github.com/Tencent/deepx_core/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 164c36e1ad1a7488900b45e3e206fd745833a484
+  manifest_paths:
+  - Makefile
+  - example/Makefile
+  - example/computation/Makefile
+  - example/rank/Makefile
+  - example/rpc/Makefile
+  source_files_inspected:
+  - src/common/any_map.cc
+  - src/common/any_map_test.cc
+  - src/common/any_test.cc
+  - src/common/array_view_test.cc
+  repository_tree:
+    status: captured
+    sha: 962f018f2740fcd68dae26c8b19129bb3c554c12
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: deepx\_core是一个专注于张量计算/深度学习的基础库.
+  why_used: deepx_core是一个专注于张量计算/深度学习的基础库
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Shell
+    - Makefile
+    - Roff
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/common/any_map.cc,
+    src/common/any_map_test.cc, src/common/any_test.cc, src/common/array_view_test.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/deepx_core/blob/master/README.md
+  path: README.md
+  blob_sha: 164c36e1ad1a7488900b45e3e206fd745833a484
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 3551971837745c23822250ab17a743cc3ab58eb4
+  retrieved: true
+- type: manifest
+  path: example/Makefile
+  blob_sha: cd7830d9fc45dc0bcf1f5e78caf4872bf2b65bfc
+  retrieved: true
+- type: manifest
+  path: example/computation/Makefile
+  blob_sha: f452af18c813577ccfaa7a20faead271ad2ca029
+  retrieved: true
+- type: manifest
+  path: example/rank/Makefile
+  blob_sha: 040f4777b041b82107fc97a8450d90b1abf7a1e9
+  retrieved: true
+- type: manifest
+  path: example/rpc/Makefile
+  blob_sha: ed178d855eb7ad8361f568d3a1348e0d4f66a078
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 2066321
+    Shell: 45270
+    Makefile: 13128
+    Roff: 2293
+    C: 242
+- type: Git tree
+  status: captured
+  sha: 962f018f2740fcd68dae26c8b19129bb3c554c12
+  truncated: false
+- type: source_file
+  path: src/common/any_map.cc
+  blob_sha: 05002f2c8ddacfec4bd6671f954359aa419c13ab
+  retrieved: true
+- type: source_file
+  path: src/common/any_map_test.cc
+  blob_sha: e81a77c00469e0bb9a6f10d65e4c671869cac6f2
+  retrieved: true
+- type: source_file
+  path: src/common/any_test.cc
+  blob_sha: efb973910ca4347b68db06a9d60ecb7472d246f2
+  retrieved: true
+- type: source_file
+  path: src/common/array_view_test.cc
+  blob_sha: d803fcae85d381235f987826afc3c757d35d445d
+  retrieved: true

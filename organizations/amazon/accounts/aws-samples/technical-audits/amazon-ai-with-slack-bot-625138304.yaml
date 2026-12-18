@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:15:44+00:00'
+evidence_fingerprint: 9750a1cc3d9f4c7cd973d493e5d8f4fee86757d328c6de11677ec2e671f7b586
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ai-with-slack-bot
+  repository_id: 625138304
+  url: https://github.com/aws-samples/amazon-ai-with-slack-bot
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-20T18:49:55Z'
+  stars: 11
+  readme_url: https://github.com/aws-samples/amazon-ai-with-slack-bot/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 899d39c2b290beec33316e2b86aca5899b8e314c
+  manifest_paths:
+  - Slack-Bot/BackendFuncs/requirements.txt
+  - Slack-Bot/Entry/requirements.txt
+  - Slack-Bot/UtilsLayer/requirements.txt
+  source_files_inspected:
+  - Slack-Bot/Entry/main.py
+  - Slack-Bot/BackendFuncs/chat.py
+  repository_tree:
+    status: captured
+    sha: 75deabefcf03aa0562f2ca9c212dbc60fa45a5c5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Integrate various Amazon AI services with slack bot to show how to utilize them.
+  why_used: Integrate various Amazon AI services with slack bot to show how to utilize them.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-secretsmanager-caching
+    - openai
+    - redis
+    - requests
+    - slack_sdk
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Slack-Bot/Entry/main.py,
+    Slack-Bot/__init__.py, Slack-Bot/BackendFuncs/__init__.py, Slack-Bot/BackendFuncs/chat.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ai-with-slack-bot/blob/main/README.md
+  path: README.md
+  blob_sha: 899d39c2b290beec33316e2b86aca5899b8e314c
+  retrieved: true
+- type: manifest
+  path: Slack-Bot/BackendFuncs/requirements.txt
+  blob_sha: 1cd182c452e3b14a0664381ee2bcdba8f9113b3d
+  retrieved: true
+- type: manifest
+  path: Slack-Bot/Entry/requirements.txt
+  blob_sha: 1cd182c452e3b14a0664381ee2bcdba8f9113b3d
+  retrieved: true
+- type: manifest
+  path: Slack-Bot/UtilsLayer/requirements.txt
+  blob_sha: 34f0258f7565f7bffd808e56956fa9fbf21f161b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 37123
+    Python: 30009
+- type: Git tree
+  status: captured
+  sha: 75deabefcf03aa0562f2ca9c212dbc60fa45a5c5
+  truncated: false
+- type: source_file
+  path: Slack-Bot/Entry/main.py
+  blob_sha: 04f5c1eb6f1ab083dfa932bb5b181a13832a1285
+  retrieved: true
+- type: source_file
+  path: Slack-Bot/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: Slack-Bot/BackendFuncs/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: Slack-Bot/BackendFuncs/chat.py
+  blob_sha: 5016218fd0a63b0d14c900a699f9404fb382d986
+  retrieved: true

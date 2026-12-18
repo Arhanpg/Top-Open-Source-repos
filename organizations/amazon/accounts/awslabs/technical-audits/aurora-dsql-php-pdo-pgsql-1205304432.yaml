@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:22:17+00:00'
+evidence_fingerprint: 7b8531457b3b8620363bffe261435df6e858d178e00e4c716a03d6c827198f62
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aurora-dsql-php-pdo-pgsql
+  repository_id: 1205304432
+  url: https://github.com/awslabs/aurora-dsql-php-pdo-pgsql
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T21:45:53Z'
+  stars: 2
+  readme_url: https://github.com/awslabs/aurora-dsql-php-pdo-pgsql/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 69f987d938d02b15aef21082de9ba6120b025c75
+  manifest_paths:
+  - composer.json
+  - example/composer.json
+  source_files_inspected:
+  - example/src/alternatives/manual_token/manual_token.php
+  - example/src/example_preferred.php
+  - src/AuroraDsql.php
+  - src/DsqlConfig.php
+  repository_tree:
+    status: captured
+    sha: 4a3d548fc2e06d7ff350247906af5e7fd2195f86
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A PHP connector for Amazon Aurora DSQL that wraps PDO_PGSQL with automatic IAM authentication, SSL enforcement
+    (sslmode=verify-full), and built-in OCC retry with exponential backoff. The connector handles token generation
+    and connection configuration so you can focus on your application logic.
+  why_used: A PHP connector for Amazon Aurora DSQL that wraps PDO_PGSQL with automatic IAM authentication, SSL enforcement
+    (sslmode=verify-full), and built-in OCC retry with exponential backoff. The connector handles token generation
+    and connection configuration so you can focus on your application logic.
+  core_features:
+  - name: Automatic IAM token generation via AWS SDK for PHP
+    description: Automatic IAM token generation via AWS SDK for PHP
+    evidence:
+    - README.md#Features
+  - name: SSL always enabled with verify-full mode and direct TLS negotiation (libpq 17+)
+    description: SSL always enabled with verify-full mode and direct TLS negotiation (libpq 17+)
+    evidence:
+    - README.md#Features
+  - name: Flexible host configuration (full endpoint or cluster ID)
+    description: Flexible host configuration (full endpoint or cluster ID)
+    evidence:
+    - README.md#Features
+  - name: Region auto-detection from endpoint hostname
+    description: Region auto-detection from endpoint hostname
+    evidence:
+    - README.md#Features
+  - name: Support for AWS profiles and custom credentials providers
+    description: Support for AWS profiles and custom credentials providers
+    evidence:
+    - README.md#Features
+  - name: OCC retry with exponential backoff and jitter
+    description: OCC retry with exponential backoff and jitter
+    evidence:
+    - README.md#Features
+  - name: PSR-3 compatible logging for retry diagnostics
+    description: PSR-3 compatible logging for retry diagnostics
+    evidence:
+    - README.md#Features
+  - name: Connection string (postgres://) parsing support
+    description: Connection string (postgres://) parsing support
+    evidence:
+    - README.md#Features
+  - name: PDO attribute overrides for full control over connection behavior
+    description: PDO attribute overrides for full control over connection behavior
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - PHP
+    frameworks_and_libraries: []
+    dependencies:
+    - aws/aws-sdk-php
+    - awslabs/aurora-dsql-pdo-pgsql
+    - ext-pdo_pgsql
+    - phpunit/phpunit
+    - psr/log
+    build_and_package_tools:
+    - Composer manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/src/alternatives/manual_token/manual_token.php,
+    example/src/example_preferred.php, src/AuroraDsql.php, src/DsqlConfig.php'
+  setup_and_usage:
+  - 'Installation: composer require awslabs/aurora-dsql-pdo-pgsql'
+  - 'Quick Start: require_once ''vendor/autoload.php'';'
+  - 'Quick Start: use Aws\AuroraDsql\PdoPgsql\AuroraDsql;'
+  - 'Quick Start: use Aws\AuroraDsql\PdoPgsql\DsqlConfig;'
+  - 'Quick Start: $config = new DsqlConfig('
+  - 'Quick Start: host: ''your-cluster.dsql.us-east-1.on.aws'','
+  - 'Quick Start: $pdo = AuroraDsql::connect($config);'
+  - 'Quick Start: // Simple read — $pdo is a \PDO, use it normally'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aurora-dsql-php-pdo-pgsql/blob/main/README.md
+  path: README.md
+  blob_sha: 69f987d938d02b15aef21082de9ba6120b025c75
+  retrieved: true
+- type: manifest
+  path: composer.json
+  blob_sha: 05687cfc9dac910bd9e40ee1d6571ab9542025d5
+  retrieved: true
+- type: manifest
+  path: example/composer.json
+  blob_sha: b696cff58db47f2cd569c77eac2ef77b46be1c45
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PHP: 73997
+- type: Git tree
+  status: captured
+  sha: 4a3d548fc2e06d7ff350247906af5e7fd2195f86
+  truncated: false
+- type: source_file
+  path: example/src/alternatives/manual_token/manual_token.php
+  blob_sha: 3ce7d6befa04b9c58f69dd540e8e0cfca1caf9a7
+  retrieved: true
+- type: source_file
+  path: example/src/example_preferred.php
+  blob_sha: 36496c01e99c2742fd7161b1db1f5d26d8aece9d
+  retrieved: true
+- type: source_file
+  path: src/AuroraDsql.php
+  blob_sha: 231918cc4cd5b3d9ef497722fd1eac3ea6794a68
+  retrieved: true
+- type: source_file
+  path: src/DsqlConfig.php
+  blob_sha: fb84b6270c89a16f64b02713825bc150515d9367
+  retrieved: true

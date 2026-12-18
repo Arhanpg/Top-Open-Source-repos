@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-18T08:58:28+00:00
+Updated: 2026-12-18T19:32:54+00:00
 
 ## Status counts
 
-- evidence_only: 209
+- evidence_only: 221
 - manual_reviewed: 7
 
 ## Repository dossiers
@@ -47,30 +47,42 @@ Updated: 2026-12-18T08:58:28+00:00
 | cogkernel-904512613 | evidence_only | [cogkernel-904512613.md](cogkernel-904512613.md) | [cogkernel-904512613.yaml](cogkernel-904512613.yaml) |
 | cognitivekernel-pro-1030036185 | evidence_only | [cognitivekernel-pro-1030036185.md](cognitivekernel-pro-1030036185.md) | [cognitivekernel-pro-1030036185.yaml](cognitivekernel-pro-1030036185.yaml) |
 | contextpilot-1347104725 | evidence_only | [contextpilot-1347104725.md](contextpilot-1347104725.md) | [contextpilot-1347104725.yaml](contextpilot-1347104725.yaml) |
+| cos-mcp-969914972 | evidence_only | [cos-mcp-969914972.md](cos-mcp-969914972.md) | [cos-mcp-969914972.yaml](cos-mcp-969914972.yaml) |
 | covo-audio-1182868007 | manual_reviewed | [covo-audio-1182868007.md](covo-audio-1182868007.md) | [covo-audio-1182868007.yaml](covo-audio-1182868007.yaml) |
 | cuarewardbench-1244147963 | evidence_only | [cuarewardbench-1244147963.md](cuarewardbench-1244147963.md) | [cuarewardbench-1244147963.yaml](cuarewardbench-1244147963.yaml) |
 | dcache-177738321 | evidence_only | [dcache-177738321.md](dcache-177738321.md) | [dcache-177738321.yaml](dcache-177738321.yaml) |
+| deepx-core-350930956 | evidence_only | [deepx-core-350930956.md](deepx-core-350930956.md) | [deepx-core-350930956.yaml](deepx-core-350930956.yaml) |
 | depthcrafter-852027111 | evidence_only | [depthcrafter-852027111.md](depthcrafter-852027111.md) | [depthcrafter-852027111.yaml](depthcrafter-852027111.yaml) |
 | diffspot-1251873044 | evidence_only | [diffspot-1251873044.md](diffspot-1251873044.md) | [diffspot-1251873044.yaml](diffspot-1251873044.yaml) |
+| digitalhuman-975249395 | evidence_only | [digitalhuman-975249395.md](digitalhuman-975249395.md) | [digitalhuman-975249395.yaml](digitalhuman-975249395.yaml) |
+| dla-maxcut-barren-plateaus-1244135227 | evidence_only | [dla-maxcut-barren-plateaus-1244135227.md](dla-maxcut-barren-plateaus-1244135227.md) | [dla-maxcut-barren-plateaus-1244135227.yaml](dla-maxcut-barren-plateaus-1244135227.yaml) |
 | dogr-1033058239 | evidence_only | [dogr-1033058239.md](dogr-1033058239.md) | [dogr-1033058239.yaml](dogr-1033058239.yaml) |
 | dspine-1420739973 | evidence_only | [dspine-1420739973.md](dspine-1420739973.md) | [dspine-1420739973.yaml](dspine-1420739973.yaml) |
 | dvqa-245102723 | evidence_only | [dvqa-245102723.md](dvqa-245102723.md) | [dvqa-245102723.yaml](dvqa-245102723.yaml) |
 | dynahelix-1416642962 | evidence_only | [dynahelix-1416642962.md](dynahelix-1416642962.md) | [dynahelix-1416642962.yaml](dynahelix-1416642962.yaml) |
+| edgeone-keyless-server-872758865 | evidence_only | [edgeone-keyless-server-872758865.md](edgeone-keyless-server-872758865.md) | [edgeone-keyless-server-872758865.yaml](edgeone-keyless-server-872758865.yaml) |
 | egpo-1238579263 | evidence_only | [egpo-1238579263.md](egpo-1238579263.md) | [egpo-1238579263.yaml](egpo-1238579263.yaml) |
 | elephantbench-1347110655 | evidence_only | [elephantbench-1347110655.md](elephantbench-1347110655.md) | [elephantbench-1347110655.yaml](elephantbench-1347110655.yaml) |
+| embedx-501947445 | evidence_only | [embedx-501947445.md](embedx-501947445.md) | [embedx-501947445.yaml](embedx-501947445.yaml) |
 | evie-1337086315 | evidence_only | [evie-1337086315.md](evie-1337086315.md) | [evie-1337086315.yaml](evie-1337086315.yaml) |
 | ex-omni-1263669698 | evidence_only | [ex-omni-1263669698.md](ex-omni-1263669698.md) | [ex-omni-1263669698.yaml](ex-omni-1263669698.yaml) |
 | face2facetranslator-133626483 | evidence_only | [face2facetranslator-133626483.md](face2facetranslator-133626483.md) | [face2facetranslator-133626483.yaml](face2facetranslator-133626483.yaml) |
 | facedetection-dsfd-162380526 | evidence_only | [facedetection-dsfd-162380526.md](facedetection-dsfd-162380526.md) | [facedetection-dsfd-162380526.yaml](facedetection-dsfd-162380526.yaml) |
 | fanvas-49562423 | evidence_only | [fanvas-49562423.md](fanvas-49562423.md) | [fanvas-49562423.yaml](fanvas-49562423.yaml) |
+| fast-causal-inference-662509255 | evidence_only | [fast-causal-inference-662509255.md](fast-causal-inference-662509255.md) | [fast-causal-inference-662509255.yaml](fast-causal-inference-662509255.yaml) |
 | fautotest-150223589 | evidence_only | [fautotest-150223589.md](fautotest-150223589.md) | [fautotest-150223589.yaml](fautotest-150223589.yaml) |
 | feathercnn-131234205 | evidence_only | [feathercnn-131234205.md](feathercnn-131234205.md) | [feathercnn-131234205.yaml](feathercnn-131234205.yaml) |
+| feflow-83885303 | evidence_only | [feflow-83885303.md](feflow-83885303.md) | [feflow-83885303.yaml](feflow-83885303.yaml) |
 | femas-452581446 | evidence_only | [femas-452581446.md](femas-452581446.md) | [femas-452581446.yaml](femas-452581446.yaml) |
+| finllm-eval-1128244139 | evidence_only | [finllm-eval-1128244139.md](finllm-eval-1128244139.md) | [finllm-eval-1128244139.yaml](finllm-eval-1128244139.yaml) |
 | firestorm-422433996 | evidence_only | [firestorm-422433996.md](firestorm-422433996.md) | [firestorm-422433996.yaml](firestorm-422433996.yaml) |
+| flare-370898904 | evidence_only | [flare-370898904.md](flare-370898904.md) | [flare-370898904.yaml](flare-370898904.yaml) |
 | forward-346556304 | evidence_only | [forward-346556304.md](forward-346556304.md) | [forward-346556304.yaml](forward-346556304.yaml) |
 | frankenstein-892487026 | evidence_only | [frankenstein-892487026.md](frankenstein-892487026.md) | [frankenstein-892487026.yaml](frankenstein-892487026.yaml) |
 | freeze-omni-893766709 | evidence_only | [freeze-omni-893766709.md](freeze-omni-893766709.md) | [freeze-omni-893766709.yaml](freeze-omni-893766709.yaml) |
 | game-creation-agents-1413006394 | evidence_only | [game-creation-agents-1413006394.md](game-creation-agents-1413006394.md) | [game-creation-agents-1413006394.yaml](game-creation-agents-1413006394.yaml) |
+| game-log-sdk-c-1435470751 | evidence_only | [game-log-sdk-c-1435470751.md](game-log-sdk-c-1435470751.md) | [game-log-sdk-c-1435470751.yaml](game-log-sdk-c-1435470751.yaml) |
+| game-log-sdk-csharp-1435469608 | evidence_only | [game-log-sdk-csharp-1435469608.md](game-log-sdk-csharp-1435469608.md) | [game-log-sdk-csharp-1435469608.yaml](game-log-sdk-csharp-1435469608.yaml) |
 | gameaisdk-287203686 | evidence_only | [gameaisdk-287203686.md](gameaisdk-287203686.md) | [gameaisdk-287203686.yaml](gameaisdk-287203686.yaml) |
 | gamersiharnessdemo-1468393622 | evidence_only | [gamersiharnessdemo-1468393622.md](gamersiharnessdemo-1468393622.md) | [gamersiharnessdemo-1468393622.yaml](gamersiharnessdemo-1468393622.yaml) |
 | gautomator-75371470 | evidence_only | [gautomator-75371470.md](gautomator-75371470.md) | [gautomator-75371470.yaml](gautomator-75371470.yaml) |

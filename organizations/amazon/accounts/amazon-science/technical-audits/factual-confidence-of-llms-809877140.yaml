@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:28:09+00:00'
+evidence_fingerprint: 2bf34826b319e02b16b92cad2915bb2b5459bb831e59bd905bd35aedb79e14d4
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/factual-confidence-of-llms
+  repository_id: 809877140
+  url: https://github.com/amazon-science/factual-confidence-of-llms
+  description: 'Code for paper "Factual Confidence of LLMs: on Reliability and Robustness of Current Estimators"'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-04T14:18:50Z'
+  stars: 17
+  readme_url: https://github.com/amazon-science/factual-confidence-of-llms/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3ddb8082bdf6c9eff3c860eaea1a699226c671a3
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - src/self_knowledge/main.py
+  - main.py
+  - src/self_knowledge/arch.py
+  repository_tree:
+    status: captured
+    sha: 73cd0e78310b917df4913f511f905d79344abf55
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the code used for experiments from: Factual Confidence of LLMs: on Reliability
+    and Robustness of Current Estimators.'
+  why_used: 'Code for paper "Factual Confidence of LLMs: on Reliability and Robustness of Current Estimators"'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - bitsandbytes
+    - boto3
+    - datasets
+    - deepspeed
+    - numpy
+    - openai
+    - pandas
+    - peft
+    - protobuf
+    - scikit-learn
+    - seaborn
+    - sentencepiece
+    - spacy
+    - torch
+    - torcheval
+    - transformers
+    - typer
+    - word2num
+    - word2number
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/self_knowledge/main.py,
+    main.py, src/self_knowledge/__init__.py, src/self_knowledge/arch.py'
+  setup_and_usage:
+  - 'Installation: The project uses poetry for dependency management and packaging. The latest version and instructions
+    can be'
+  - 'Installation: found on https://python-poetry.org.'
+  - 'Installation: curl -sSL https://install.python-poetry.org | python3 -'
+  - 'Installation: >Using poetry takes care of all dependencies, and therefore removes the need for requirements.txt.
+    Should you still need that file for any reason, it can be generated using:'
+  - 'Installation: poetry export -f requirements.txt --output requirements.txt --without-hashes'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/factual-confidence-of-llms/blob/main/README.md
+  path: README.md
+  blob_sha: 3ddb8082bdf6c9eff3c860eaea1a699226c671a3
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 04a0f1855c72f169d86d625b7f3001d07ae84968
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a1fd8e69b78cfd71577e2a5578b79b275a8da397
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 132624
+    Shell: 9908
+- type: Git tree
+  status: captured
+  sha: 73cd0e78310b917df4913f511f905d79344abf55
+  truncated: false
+- type: source_file
+  path: src/self_knowledge/main.py
+  blob_sha: fc017487762af8284c618be15a01d51c18e34a5f
+  retrieved: true
+- type: source_file
+  path: main.py
+  blob_sha: 6a91c2ee9f9475b4a760d425ef8ae776eabee205
+  retrieved: true
+- type: source_file
+  path: src/self_knowledge/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/self_knowledge/arch.py
+  blob_sha: 0c2b2088ecc1146dd368e31b9209131ba02a039d
+  retrieved: true

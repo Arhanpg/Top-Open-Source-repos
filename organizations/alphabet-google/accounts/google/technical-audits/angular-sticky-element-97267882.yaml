@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:21:29+00:00'
+evidence_fingerprint: fb923af9afd24d1a55df825ff066e0e09bad54b0ca85e4fb68bf9495d1f27941
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/angular-sticky-element
+  repository_id: 97267882
+  url: https://github.com/google/angular-sticky-element
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-03-23T23:54:16Z'
+  stars: 22
+  readme_url: https://github.com/google/angular-sticky-element/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1219af00d21c660b73a96e2c38fe98ad29bd7f70
+  manifest_paths:
+  - package.json
+  - examples/sticky-table-column/package.json
+  - examples/sticky-table-head/package.json
+  source_files_inspected:
+  - src/app/dom.utils.ts
+  - src/app/sticky.element.directive.spec.ts
+  - src/app/sticky.element.directive.ts
+  - src/app/sticky.element.module.ts
+  repository_tree:
+    status: captured
+    sha: 26ec104d9b6b1773f663c66f7cfc4d1b6a62372d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Angular Sticky Element ====================== A dynamic element that'll stick to walls, ceilings, and
+    your heart.
+  why_used: Angular Sticky Element ====================== A dynamic element that'll stick to walls, ceilings, and
+    your heart.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/http'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/router'
+    - '@types/jasmine'
+    - '@types/node'
+    - angular-in-memory-web-api
+    - angular-sticky-element
+    - canonical-path
+    - concurrently
+    - core-js
+    - jasmine-core
+    - karma
+    - karma-chrome-launcher
+    - karma-cli
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - lite-server
+    - lodash
+    - protractor
+    - rimraf
+    - rxjs
+    - systemjs
+    - tslint
+    - typescript
+    - zone.js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/app/dom.utils.ts,
+    src/app/sticky.element.directive.spec.ts, src/app/sticky.element.directive.ts, src/app/sticky.element.module.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/angular-sticky-element/blob/master/README.md
+  path: README.md
+  blob_sha: 1219af00d21c660b73a96e2c38fe98ad29bd7f70
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 73d5a00beaf1c4f0b73bc163a74c54e5fa85e99a
+  retrieved: true
+- type: manifest
+  path: examples/sticky-table-column/package.json
+  blob_sha: 27c1df9f298015bdc184f6a531ba9cd6d99c4fe0
+  retrieved: true
+- type: manifest
+  path: examples/sticky-table-head/package.json
+  blob_sha: 45973e8cfabd12c41b47806dab12774ef6f4fc7b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 10238
+    JavaScript: 9198
+- type: Git tree
+  status: captured
+  sha: 26ec104d9b6b1773f663c66f7cfc4d1b6a62372d
+  truncated: false
+- type: source_file
+  path: src/app/dom.utils.ts
+  blob_sha: ab27d2f18e0a4d7aebaefd2c0d056dcae7ef2df8
+  retrieved: true
+- type: source_file
+  path: src/app/sticky.element.directive.spec.ts
+  blob_sha: 2bd08b469e5dcb911e358112d5fda18c0e3976cc
+  retrieved: true
+- type: source_file
+  path: src/app/sticky.element.directive.ts
+  blob_sha: 18a963d63eae65aa774293b7726b577c0517b55e
+  retrieved: true
+- type: source_file
+  path: src/app/sticky.element.module.ts
+  blob_sha: 3c23a5914716bb8f49fe093e89b0ba8bc2d526cd
+  retrieved: true

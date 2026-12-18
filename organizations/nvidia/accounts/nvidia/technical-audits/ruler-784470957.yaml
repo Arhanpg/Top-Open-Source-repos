@@ -1,7 +1,6 @@
 schema_version: '1.0'
-audit_status: manual_reviewed
-generated_at: '2026-12-18T19:28:00+05:30'
-manual_reviewed_at: '2026-12-18T19:28:00+05:30'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:31:29+00:00'
 evidence_fingerprint: e2d45e6411953380d3fd0bdccaa17ebb0e4de2073b720291dc2fc848a67f9552
 repository_metadata:
   company: NVIDIA
@@ -17,7 +16,7 @@ repository_metadata:
   fork: false
   disabled: false
   pushed_at: '2026-11-03T17:25:22Z'
-  stars: 1649
+  stars: 1652
   readme_url: https://github.com/NVIDIA/RULER/blob/main/README.md
   readme_path: README.md
   readme_sha: e546bfdb8593f0963d00f524e27ab84782d2d2a6
@@ -84,21 +83,6 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
-manual_review:
-  scope: 'Selected upstream documentation, licence/security guidance, manifests and implementation files were inspected manually; this is not an exhaustive repository-wide audit.'
-  execution: 'No local build, tests, runtime, deployment, model inference/training, benchmark, fuzzing or penetration test was performed.'
-  findings:
-    - 'RULER evaluates effective long-context capability with configurable synthetic tasks across four task categories and 13 task configurations.'
-    - 'README states the task set is not comprehensive, does not stress every model at harder settings and cannot replace realistic long-context evaluations.'
-    - 'The benchmark table includes scores from different published sources/model configurations; those rows should not be interpreted as one controlled in-repository experiment.'
-    - 'The sampled model client uses HTTP PUT or an optional SSH tunnel, retries up to three times and creates at least 96 concurrent worker threads (or 16 times CPU count).'
-    - 'Benchmark concurrency and server isolation materially affect observed latency/throughput and must be documented when comparing results.'
-  limitations:
-    - 'Four categories/13 synthetic task configurations are a limited evaluation sample and do not measure all realistic long-context reasoning behaviours.'
-    - 'Historical benchmark scores have heterogeneous provenance, task templates, serving stacks and model versions; compare only under reproduced settings.'
-    - 'Default client wrapper concurrency can create large server load and may distort tests if not controlled.'
-    - 'No benchmark execution, context-length validation, server query or throughput measurement was performed.'
-
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/RULER/blob/main/README.md
@@ -138,28 +122,3 @@ evidence_sources:
   path: scripts/data/prepare.py
   blob_sha: 4d106c46b7faa1deb1540b9e04a8bb2b71c01b4b
   retrieved: true
-  - type: README
-    url: 'https://github.com/NVIDIA/RULER/blob/main/README.md'
-    path: 'README.md'
-    blob_sha: 'e546bfdb8593f0963d00f524e27ab84782d2d2a6'
-    retrieved: true
-  - type: license
-    url: 'https://github.com/NVIDIA/RULER/blob/main/LICENSE'
-    path: 'LICENSE'
-    blob_sha: 'f49a4e16e68b128803cc2dcea614603632b04eac'
-    retrieved: true
-  - type: manifest
-    url: 'https://github.com/NVIDIA/RULER/blob/main/docker/Dockerfile'
-    path: 'docker/Dockerfile'
-    blob_sha: '4c6033f587089d7195668628b4408bf078c6e68e'
-    retrieved: true
-  - type: manifest
-    url: 'https://github.com/NVIDIA/RULER/blob/main/docker/requirements.txt'
-    path: 'docker/requirements.txt'
-    blob_sha: 'f518f8110925ec032a471c065d16858e20179ea5'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/RULER/blob/main/scripts/pred/client_wrappers.py'
-    path: 'scripts/pred/client_wrappers.py'
-    blob_sha: 'f619b2a3e8daa989c2f2610ff59ac9458a713dd6'
-    retrieved: true

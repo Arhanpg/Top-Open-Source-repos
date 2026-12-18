@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:26:58+00:00'
+evidence_fingerprint: cd80f64fd747d3320049c6df2527e9eae0051a10494d4a417e2bb84dde57381a
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-Android
+  repository_id: 27732793
+  url: https://github.com/microsoft/ApplicationInsights-Android
+  description: Microsoft Application Insights SDK for Android
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-01-26T20:15:50Z'
+  stars: 58
+  readme_url: https://github.com/microsoft/ApplicationInsights-Android/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 94aa882c779db7b7a04c27d2908e16ac929f6eaf
+  manifest_paths:
+  - build.gradle
+  - Gemfile
+  - app-sample/build.gradle
+  - applicationinsights-android/build.gradle
+  source_files_inspected:
+  - applicationinsights-android/src/main/java/com/microsoft/applicationinsights/contracts/Application.java
+  - app-sample/src/androidTest/java/com/microsoft/applicationinsights/appsample/ApplicationTest.java
+  - app-sample/src/main/java/com/microsoft/applicationinsights/appsample/dummy/DummyContent.java
+  - app-sample/src/main/java/com/microsoft/applicationinsights/appsample/ItemDetailActivity.java
+  repository_tree:
+    status: captured
+    sha: fc1d95a0e384b073099f75dbd4c1d0501a511857
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This SDK is officially deprecated. Please switch to HockeyApp or consider MobileCenter.
+  why_used: Microsoft Application Insights SDK for Android
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Ruby
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: applicationinsights-android/src/main/java/com/microsoft/applicationinsights/contracts/Application.java,
+    app-sample/src/androidTest/java/com/microsoft/applicationinsights/appsample/ApplicationTest.java, app-sample/src/main/java/com/microsoft/applicationinsights/appsample/dummy/DummyContent.java,
+    app-sample/src/main/java/com/microsoft/applicationinsights/appsample/ItemDetailActivity.java'
+  setup_and_usage:
+  - '5. Basic Usage: The TelemetryClient-instance provides various methods to track events, traces, metrics page
+    views, and handled exceptions. To view metrics and event counts on the portal, use Metric Explorer. To inspect
+    events, traces and exceptions, use Search.'
+  - '5. Basic Usage: //somewhere in your app, e.g. in the callback of a button'
+  - '5. Basic Usage: //or in the onCreate-callback of an activity'
+  - '5. Basic Usage: //Get the instance of TelemetryClient'
+  - '5. Basic Usage: TelemetryClient client = TelemetryClient.getInstance();'
+  - '5. Basic Usage: client.trackEvent("sample event");'
+  - '5. Basic Usage: client.trackTrace("sample trace");'
+  - '5. Basic Usage: client.trackMetric("sample metric", 3);'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-Android/blob/master/README.md
+  path: README.md
+  blob_sha: 94aa882c779db7b7a04c27d2908e16ac929f6eaf
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: ff2dd6de352c4a526b0f1dff490f219b0d9ba448
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 177c56787226a8b371b189b8761d58afa9982c82
+  retrieved: true
+- type: manifest
+  path: app-sample/build.gradle
+  blob_sha: 8d1a64f2cff5b10f7da62b0c87d7b478cfe96812
+  retrieved: true
+- type: manifest
+  path: applicationinsights-android/build.gradle
+  blob_sha: a97ef04764947e9b8bc08eb814f447e8f4b0b2ce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 464789
+    Ruby: 9297
+    Shell: 727
+- type: Git tree
+  status: captured
+  sha: fc1d95a0e384b073099f75dbd4c1d0501a511857
+  truncated: false
+- type: source_file
+  path: applicationinsights-android/src/main/java/com/microsoft/applicationinsights/contracts/Application.java
+  blob_sha: 49d9fb372f890d5792c615f74dca73be66a44bb8
+  retrieved: true
+- type: source_file
+  path: app-sample/src/androidTest/java/com/microsoft/applicationinsights/appsample/ApplicationTest.java
+  blob_sha: cc08c5ea73872c504041469f0ee6baa60291bc2d
+  retrieved: true
+- type: source_file
+  path: app-sample/src/main/java/com/microsoft/applicationinsights/appsample/dummy/DummyContent.java
+  blob_sha: 63993eb41369614e01b417035c8b9e2b97631ebb
+  retrieved: true
+- type: source_file
+  path: app-sample/src/main/java/com/microsoft/applicationinsights/appsample/ItemDetailActivity.java
+  blob_sha: 606c46076e0b3fb168f4f7c058678c045fc16f96
+  retrieved: true

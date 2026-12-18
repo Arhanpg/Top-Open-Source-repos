@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:25:37+00:00'
+evidence_fingerprint: faa1d512acc673880f3d47195ba087cf4d4a8c1c2feecfdc4816d8801466e2f5
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/finLLM-Eval
+  repository_id: 1128244139
+  url: https://github.com/Tencent/finLLM-Eval
+  description: 本工程提供大模型金融场景逻辑一致性、事实准确性和金融数据准确性的评测方法。
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-05T12:45:56Z'
+  stars: 24
+  readme_url: https://github.com/Tencent/finLLM-Eval/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5140bc1cffeb7593f2aaa1a4bd9832924bb3f5e4
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - config/config.py
+  - eval_main.py
+  - llm/llm.py
+  repository_tree:
+    status: captured
+    sha: 35ea778ae7561b7212fe21e372aa6187bd191a0a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: 本工程提供大模型金融场景逻辑一致性、事实准确性和金融数据准确性的评测方法。
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - pandas
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: config/config.py,
+    eval_main.py, llm/__init__.py, llm/llm.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/finLLM-Eval/blob/main/README.md
+  path: README.md
+  blob_sha: 5140bc1cffeb7593f2aaa1a4bd9832924bb3f5e4
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 1411a4a0b5ab886adfb744e685d150151ab10023
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 19604
+- type: Git tree
+  status: captured
+  sha: 35ea778ae7561b7212fe21e372aa6187bd191a0a
+  truncated: false
+- type: source_file
+  path: config/config.py
+  blob_sha: c8f4ee28ccfbc81e31c37d5bb47acf24a1d64261
+  retrieved: true
+- type: source_file
+  path: eval_main.py
+  blob_sha: 4feb2c25e2ec0a0f949f1d99acf4a0bc043e6007
+  retrieved: true
+- type: source_file
+  path: llm/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: llm/llm.py
+  blob_sha: eab80f18cef1830aa9099e4ef6229bc7d203e0c1
+  retrieved: true

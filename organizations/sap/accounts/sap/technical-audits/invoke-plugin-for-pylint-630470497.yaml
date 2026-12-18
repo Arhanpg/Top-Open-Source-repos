@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:23:05+00:00'
+evidence_fingerprint: f4ce72e302e3d65d8e5ea757d33316ceaa5df4c3cd79158428b2acfc77faf39e
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/invoke-plugin-for-pylint
+  repository_id: 630470497
+  url: https://github.com/SAP/invoke-plugin-for-pylint
+  description: Pylint plugin which automatically disables unnecessary checks for invoke tasks.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T02:11:09Z'
+  stars: 2
+  readme_url: https://github.com/SAP/invoke-plugin-for-pylint/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 773721f4b5de88856917e2d3d32156ee8d3da3be
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - invoke_plugin_for_pylint/__init__.py
+  - invoke_plugin_for_pylint/_plugin.py
+  repository_tree:
+    status: captured
+    sha: 769e09d616defc1bbab90365d454242076ed033f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a plugin for pylint which disables certain checks when using invoke.
+  why_used: Pylint plugin which automatically disables unnecessary checks for invoke tasks.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - astroid
+    - invoke
+    - pylint
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: invoke_plugin_for_pylint/__init__.py,
+    invoke_plugin_for_pylint/_plugin.py'
+  setup_and_usage:
+  - 'Installation: pip install invoke-plugin-for-pylint, that''s it.'
+  - 'Usage: Add invoke_plugin_for_pylint to the list of pylint plugins.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/invoke-plugin-for-pylint/blob/main/README.md
+  path: README.md
+  blob_sha: 773721f4b5de88856917e2d3d32156ee8d3da3be
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: f5dd4b793f25abbaa289eeb76a06db2f415c0173
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6649
+- type: Git tree
+  status: captured
+  sha: 769e09d616defc1bbab90365d454242076ed033f
+  truncated: false
+- type: source_file
+  path: invoke_plugin_for_pylint/__init__.py
+  blob_sha: 01f1d4c6e2ab39ddbd81565f9c07b962faf203b8
+  retrieved: true
+- type: source_file
+  path: invoke_plugin_for_pylint/_plugin.py
+  blob_sha: 5a493501ac15c63829ffc938ceb7d81ed415fbba
+  retrieved: true

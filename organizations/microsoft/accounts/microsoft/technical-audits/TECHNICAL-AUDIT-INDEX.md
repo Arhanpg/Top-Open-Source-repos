@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-18T08:58:19+00:00
+Updated: 2026-12-18T19:33:03+00:00
 
 ## Status counts
 
-- evidence_only: 195
+- evidence_only: 207
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -189,6 +189,18 @@ Updated: 2026-12-18T08:58:19+00:00
 | appcenter-test-espresso-extensions-110339822 | evidence_only | [appcenter-test-espresso-extensions-110339822.md](appcenter-test-espresso-extensions-110339822.md) | [appcenter-test-espresso-extensions-110339822.yaml](appcenter-test-espresso-extensions-110339822.yaml) |
 | appcenter-test-xcuitest-extensions-110340108 | evidence_only | [appcenter-test-xcuitest-extensions-110340108.md](appcenter-test-xcuitest-extensions-110340108.md) | [appcenter-test-xcuitest-extensions-110340108.yaml](appcenter-test-xcuitest-extensions-110340108.yaml) |
 | appconsult-msixdevworkshop-178834258 | evidence_only | [appconsult-msixdevworkshop-178834258.md](appconsult-msixdevworkshop-178834258.md) | [appconsult-msixdevworkshop-178834258.yaml](appconsult-msixdevworkshop-178834258.yaml) |
+| appconsult-samples-mixedreality-128891801 | evidence_only | [appconsult-samples-mixedreality-128891801.md](appconsult-samples-mixedreality-128891801.md) | [appconsult-samples-mixedreality-128891801.yaml](appconsult-samples-mixedreality-128891801.yaml) |
+| appconsult-winappsmodernizationworkshop-178867089 | evidence_only | [appconsult-winappsmodernizationworkshop-178867089.md](appconsult-winappsmodernizationworkshop-178867089.md) | [appconsult-winappsmodernizationworkshop-178867089.yaml](appconsult-winappsmodernizationworkshop-178867089.yaml) |
+| appinsights-enterprisetelemetry-320904821 | evidence_only | [appinsights-enterprisetelemetry-320904821.md](appinsights-enterprisetelemetry-320904821.md) | [appinsights-enterprisetelemetry-320904821.yaml](appinsights-enterprisetelemetry-320904821.yaml) |
+| appinsights-enterprisetelemetry-aspnetcore-extension-320905108 | evidence_only | [appinsights-enterprisetelemetry-aspnetcore-extension-320905108.md](appinsights-enterprisetelemetry-aspnetcore-extension-320905108.md) | [appinsights-enterprisetelemetry-aspnetcore-extension-320905108.yaml](appinsights-enterprisetelemetry-aspnetcore-extension-320905108.yaml) |
+| application-insights-istio-adapter-176348714 | evidence_only | [application-insights-istio-adapter-176348714.md](application-insights-istio-adapter-176348714.md) | [application-insights-istio-adapter-176348714.yaml](application-insights-istio-adapter-176348714.yaml) |
+| application-insights-k8s-codeless-attach-207388340 | evidence_only | [application-insights-k8s-codeless-attach-207388340.md](application-insights-k8s-codeless-attach-207388340.md) | [application-insights-k8s-codeless-attach-207388340.yaml](application-insights-k8s-codeless-attach-207388340.yaml) |
+| application-insights-workbooks-103588966 | evidence_only | [application-insights-workbooks-103588966.md](application-insights-workbooks-103588966.md) | [application-insights-workbooks-103588966.yaml](application-insights-workbooks-103588966.yaml) |
+| applicationinsights-android-27732793 | evidence_only | [applicationinsights-android-27732793.md](applicationinsights-android-27732793.md) | [applicationinsights-android-27732793.yaml](applicationinsights-android-27732793.yaml) |
+| applicationinsights-announcements-45222218 | evidence_only | [applicationinsights-announcements-45222218.md](applicationinsights-announcements-45222218.md) | [applicationinsights-announcements-45222218.yaml](applicationinsights-announcements-45222218.yaml) |
+| applicationinsights-cpp-30884548 | evidence_only | [applicationinsights-cpp-30884548.md](applicationinsights-cpp-30884548.md) | [applicationinsights-cpp-30884548.yaml](applicationinsights-cpp-30884548.yaml) |
+| appmodelsamples-98571202 | evidence_only | [appmodelsamples-98571202.md](appmodelsamples-98571202.md) | [appmodelsamples-98571202.yaml](appmodelsamples-98571202.yaml) |
+| appsource-94234851 | evidence_only | [appsource-94234851.md](appsource-94234851.md) | [appsource-94234851.yaml](appsource-94234851.yaml) |
 | apron-635973409 | evidence_only | [apron-635973409.md](apron-635973409.md) | [apron-635973409.yaml](apron-635973409.yaml) |
 | aps-query-toolbox-151137664 | evidence_only | [aps-query-toolbox-151137664.md](aps-query-toolbox-151137664.md) | [aps-query-toolbox-151137664.yaml](aps-query-toolbox-151137664.yaml) |
 | apsi-352732012 | evidence_only | [apsi-352732012.md](apsi-352732012.md) | [apsi-352732012.yaml](apsi-352732012.yaml) |

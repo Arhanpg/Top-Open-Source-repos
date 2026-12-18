@@ -1,0 +1,192 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:07:16+00:00'
+evidence_fingerprint: 0f564d5d365613d32d8c20062a56be7c8e4d43156234736bcefe320298da95ac
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aurora-dsql-connectors
+  repository_id: 1140883558
+  url: https://github.com/awslabs/aurora-dsql-connectors
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T22:48:09Z'
+  stars: 19
+  readme_url: https://github.com/awslabs/aurora-dsql-connectors/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d8f4487b4c6b676f475c42259c4f8846ac8785a8
+  manifest_paths:
+  - go/pgx/go.mod
+  - java/jdbc/build.gradle.kts
+  - node/node-postgres/package.json
+  - node/postgres-js/package.json
+  - php/pdo_pgsql/composer.json
+  - python/connector/pyproject.toml
+  source_files_inspected:
+  - node/node-postgres/src/index.ts
+  - node/postgres-js/src/index.ts
+  - rust/sqlx/src/lib.rs
+  - dotnet/npgsql/example/src/alternatives/ManualToken/ManualTokenExample.cs
+  repository_tree:
+    status: captured
+    sha: 855a1433b923162c782735196646e9def3e0d777
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This monorepo contains database driver connectors for Amazon Aurora DSQL, AWS's distributed SQL database.
+  why_used: This monorepo contains database driver connectors for Amazon Aurora DSQL, AWS's distributed SQL database.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - TypeScript
+    - Python
+    - Go
+    - Rust
+    - JavaScript
+    - C#
+    - PHP
+    - Ruby
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@arethetypeswrong/core'
+    - '@aws-sdk/credential-providers'
+    - '@aws-sdk/dsql-signer'
+    - '@aws-sdk/types'
+    - '@eslint/js'
+    - '@jest/globals'
+    - '@smithy/types'
+    - '@tony.ganchev/eslint-plugin-header'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/pg'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - async-mutex
+    - aws/aws-sdk-php
+    - boto3
+    - depcheck
+    - eslint
+    - eslint-plugin-import-x
+    - ext-pdo_pgsql
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/dsql/auth
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/signin
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/jackc/pgpassfile
+    - github.com/jackc/pgservicefile
+    - github.com/jackc/pgx/v5
+    - github.com/jackc/puddle/v2
+    - github.com/stretchr/testify
+    - go.yaml.in/yaml/v3
+    - golang.org/x/sync
+    - golang.org/x/text
+    - jest
+    - pg
+    - pg-connection-string
+    - phpunit/phpunit
+    - postgres
+    - psr/log
+    - publint
+    - ts-jest
+    - tsdown
+    - tsx
+    - typescript
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Composer manifest
+    - Go module manifest
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: node/node-postgres/src/index.ts,
+    node/postgres-js/src/index.ts, rust/sqlx/src/lib.rs, dotnet/npgsql/example/src/alternatives/ManualToken/ManualTokenExample.cs'
+  setup_and_usage:
+  - 'Installation: Each connector is published as an independent package. Install the one you need:'
+  limitations:
+  - 'Security: See SECURITY.md for information on reporting security issues.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aurora-dsql-connectors/blob/main/README.md
+  path: README.md
+  blob_sha: d8f4487b4c6b676f475c42259c4f8846ac8785a8
+  retrieved: true
+- type: manifest
+  path: go/pgx/go.mod
+  blob_sha: 77d31be329b0ec73a4dfb54a3514f5ca50670c57
+  retrieved: true
+- type: manifest
+  path: java/jdbc/build.gradle.kts
+  blob_sha: f531d40f5dcad5c7cc6783de020bf296a460765d
+  retrieved: true
+- type: manifest
+  path: node/node-postgres/package.json
+  blob_sha: 6c820c0d8aeafbeed700aea1255d7517e1a88551
+  retrieved: true
+- type: manifest
+  path: node/postgres-js/package.json
+  blob_sha: 6cffd91687946586103d12222001e38cfebf7f11
+  retrieved: true
+- type: manifest
+  path: php/pdo_pgsql/composer.json
+  blob_sha: 05687cfc9dac910bd9e40ee1d6571ab9542025d5
+  retrieved: true
+- type: manifest
+  path: python/connector/pyproject.toml
+  blob_sha: 9e35c863529871de5fb52366da1f92af7c5cd812
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 217903
+    TypeScript: 168611
+    Python: 159593
+    Go: 106876
+    Rust: 101440
+    JavaScript: 94565
+    C#: 79016
+    PHP: 75144
+    Ruby: 59733
+    HTML: 258
+- type: Git tree
+  status: captured
+  sha: 855a1433b923162c782735196646e9def3e0d777
+  truncated: false
+- type: source_file
+  path: node/node-postgres/src/index.ts
+  blob_sha: 49e0b7328753816605f5b285c074422434dc19f4
+  retrieved: true
+- type: source_file
+  path: node/postgres-js/src/index.ts
+  blob_sha: 5ad6af569accb614342e4ddb69b5a178f2a5f726
+  retrieved: true
+- type: source_file
+  path: rust/sqlx/src/lib.rs
+  blob_sha: b032c33d870ae946665da38e89c64157c78770f5
+  retrieved: true
+- type: source_file
+  path: dotnet/npgsql/example/src/alternatives/ManualToken/ManualTokenExample.cs
+  blob_sha: 0ab002441982bb563665ae629879c8f1f5306a6e
+  retrieved: true

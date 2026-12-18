@@ -1,10 +1,7 @@
 schema_version: '1.0'
-audit_status: manual_reviewed
-generated_at: '2026-12-18T18:25:00+05:30'
-manual_reviewed_at: '2026-12-18T18:25:00+05:30'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:27:14+00:00'
 evidence_fingerprint: 9a4bc22462706736ab7c4e68f90fb0bf1c950b8d2018adeba1cbdffe9af4543e
-review_scope: 'Manual static review of upstream README, licence/security guidance, build/package metadata and selected implementation files listed in evidence_sources; no local execution or deployment.'
-confidence: 'high'
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -37,7 +34,7 @@ repository_metadata:
   - crates/nemoclaw-authoring/src/lib.rs
   repository_tree:
     status: captured
-    sha: 2dde09c0847623edf41e4a785f866249ac5398cf
+    sha: 3065edd51461f5e72bafe76b58455012ac030873
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -81,6 +78,7 @@ analysis:
     - object
     - openshell-core
     - openshell-provider
+    - psl
     - pulldown-cmark
     - pulldown-cmark-to-cmark
     - quick-junit
@@ -121,20 +119,6 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
-manual_review:
-  scope: 'Selected README, licence/security, package/build metadata and implementation files were manually inspected; this is not an exhaustive repository-wide audit.'
-  execution: 'No local build, test suite, model inference/training, deployment, benchmark, fuzzing or penetration test was performed.'
-  findings:
-    - 'NemoClaw uses declarative YAML agent configuration with plan/apply and OpenShell sandbox deployment.'
-    - 'Rust workspace uses edition 2024 and forbids unsafe code workspace-wide; dependencies include Rustls/Tonic, Reqwest, Argon2 and Kubernetes clients.'
-    - 'Typed OpenShell policy structures reject unknown fields and model filesystem grants, process identity, network endpoints/binaries and middleware.'
-    - 'Inference credential storage validates supplied key shape, avoids echoing secrets in errors, and rejects symlinks, hardlinks and permissive/corrupt credential files.'
-    - 'Runtime supervisor monitors readiness, startup deadlines, cancellation and resource/watchdog conditions.'
-  limitations:
-    - 'Policy correctness depends on the deployed OpenShell gateway, host configuration and actual applied policy; a schema alone does not prove isolation.'
-    - 'Pinned external git dependencies and container images still need independent supply-chain review.'
-    - 'No build, cluster deployment or sandbox escape test was performed.'
-
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/NemoClaw/blob/v1/README.md
@@ -143,7 +127,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Cargo.toml
-  blob_sha: d9bccc67197973f03596c73c675a3a2fef1ebff2
+  blob_sha: e6a3dbe20f60f39aed195caf684d4ffb2ef90083
   retrieved: true
 - type: manifest
   path: crates/fabric-provider/Cargo.toml
@@ -151,7 +135,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: crates/nemoclaw-authoring/Cargo.toml
-  blob_sha: 044446edc79f1695bd9bc9e5360f88943a82ee5c
+  blob_sha: 5a6d33fbf4be3b35dbf7f8fcc12fb726d99bd91f
   retrieved: true
 - type: manifest
   path: crates/nemoclaw-backend/Cargo.toml
@@ -163,7 +147,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: crates/nemoclaw-cli/Cargo.toml
-  blob_sha: 4ca3b24f4a36be32bb2e501d91883d9ffb49ae05
+  blob_sha: d052878b8db62c27566b088d69315a438f567253
   retrieved: true
 - type: GitHub Languages API
   values:
@@ -176,7 +160,7 @@ evidence_sources:
     CSS: 1239
 - type: Git tree
   status: captured
-  sha: 2dde09c0847623edf41e4a785f866249ac5398cf
+  sha: 3065edd51461f5e72bafe76b58455012ac030873
   truncated: false
 - type: source_file
   path: crates/fabric-provider/src/lib.rs
@@ -188,44 +172,9 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: crates/nemoclaw-authoring/src/journey_state/resolver/mod.rs
-  blob_sha: 102687e242a2551e80a5a7e3722ebaee9f5c3291
+  blob_sha: b42069906a54e8c5d4d190953e4d69c89cf2ad9c
   retrieved: true
 - type: source_file
   path: crates/nemoclaw-authoring/src/lib.rs
-  blob_sha: 7fac385c0435ba14da10751481bd01dac0492a91
+  blob_sha: 0d14d2c32a25b23caba7306521264a1007311eb4
   retrieved: true
-  - type: README
-    url: 'https://github.com/NVIDIA/NemoClaw/blob/v1/README.md'
-    path: 'README.md'
-    blob_sha: '52a1322c4b9ad9f34164336c2b680d770d8fefc4'
-    retrieved: true
-  - type: license
-    url: 'https://github.com/NVIDIA/NemoClaw/blob/v1/LICENSE'
-    path: 'LICENSE'
-    blob_sha: 'f13d24c3fa482d61605d600e5ac1248799bd4107'
-    retrieved: true
-  - type: security_policy
-    url: 'https://github.com/NVIDIA/NemoClaw/blob/v1/SECURITY.md'
-    path: 'SECURITY.md'
-    blob_sha: '7b8a1103ff6e326627c7a672d346fea29e2b9d57'
-    retrieved: true
-  - type: manifest
-    url: 'https://github.com/NVIDIA/NemoClaw/blob/v1/Cargo.toml'
-    path: 'Cargo.toml'
-    blob_sha: 'd9bccc67197973f03596c73c675a3a2fef1ebff2'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/NemoClaw/blob/v1/crates/nemoclaw-runtime/src/execution/authentication.rs'
-    path: 'crates/nemoclaw-runtime/src/execution/authentication.rs'
-    blob_sha: 'c338c17ec1796097cce4b9cfa8458c1bf3165e90'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/NemoClaw/blob/v1/crates/nemoclaw-runtime/src/execution/supervisor.rs'
-    path: 'crates/nemoclaw-runtime/src/execution/supervisor.rs'
-    blob_sha: 'd3687e52e6a4f2e1277a0df2de129e16a2e74cfa'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/NemoClaw/blob/v1/crates/nemoclaw-openshell/src/policy.rs'
-    path: 'crates/nemoclaw-openshell/src/policy.rs'
-    blob_sha: 'f571b6698870a489084f055f63ff83c5cf37e192'
-    retrieved: true

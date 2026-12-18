@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:08:22+00:00'
+evidence_fingerprint: a09e17ce36b9586fe2522080a2baeaa27c79ab465070baaba33524624aa994a6
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/sw360.website
+  repository_id: 901811781
+  url: https://github.com/siemens/sw360.website
+  description: sw360 website
+  default_branch: main
+  license_spdx: EPL-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-11-07T13:07:13Z'
+  stars: 0
+  readme_url: https://github.com/siemens/sw360.website/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9c4cff51ffdecd1e6b6d7b2a857013e7f377da35
+  manifest_paths:
+  - go.mod
+  - package.json
+  source_files_inspected:
+  - docker_serve_local.sh
+  repository_tree:
+    status: captured
+    sha: aad3e541e66a7c38c3b7f8fa0e54e1ffd941bf57
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: · · . ·
+  why_used: sw360 website
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - SCSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - autoprefixer
+    - github.com/FortAwesome/Font-Awesome
+    - github.com/google/docsy
+    - github.com/google/docsy/dependencies
+    - github.com/twbs/bootstrap
+    - postcss
+    - postcss-cli
+    build_and_package_tools:
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: docker_serve_local.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/sw360.website/blob/main/README.md
+  path: README.md
+  blob_sha: 9c4cff51ffdecd1e6b6d7b2a857013e7f377da35
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: c10f54635ae44af8dd71f88423009b32ef5386e9
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 53501572a17e98a0b581474cb599a3534f66c212
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 20050
+    SCSS: 4011
+    Shell: 373
+- type: Git tree
+  status: captured
+  sha: aad3e541e66a7c38c3b7f8fa0e54e1ffd941bf57
+  truncated: false
+- type: source_file
+  path: docker_serve_local.sh
+  blob_sha: e8f3e11f7df3f4f3f405e4208ad5e41896105657
+  retrieved: true

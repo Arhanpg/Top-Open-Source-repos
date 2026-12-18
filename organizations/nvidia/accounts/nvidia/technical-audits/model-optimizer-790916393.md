@@ -1,50 +1,64 @@
 # NVIDIA/Model-Optimizer
 
 - Company: NVIDIA
-- GitHub account: [NVIDIA](https://github.com/NVIDIA)
+- Account: NVIDIA
 - Repository: https://github.com/NVIDIA/Model-Optimizer
-- Default branch inspected: main
-- Repository ID: 790916393
-- Licence: Apache-2.0
-- Audit status: manual_reviewed
-- Confidence: high for declared package requirements and selected quantization configuration paths.
-- Manual review date: 2026-12-18
+- Default branch: main
+- Audit status: evidence_only
+- Confidence: medium
+- Generated: 2026-12-18T19:16:33+00:00
 
 ## Project purpose
 
-NVIDIA Model Optimizer is a Python library for compressing and optimizing deep-learning models for downstream inference frameworks such as TensorRT-LLM, TensorRT and vLLM.
+Documentation | Roadmap | Announcement Blogs
+
+## Why this project is used
+
+A unified library of SOTA model optimization techniques like quantization, distillation, pruning, neural architecture search, speculative decoding, etc. It compresses deep learning models for downstream deployment frameworks like TensorRT-LLM, TensorRT, vLLM, etc. to optimize inference speed.
 
 ## Core features
 
-- Post-training quantization (PTQ) and quantization-aware training (QAT).
-- Pruning and neural architecture search.
-- Distillation, speculative decoding and model export/interoperability.
-- Calibration and mixed-precision assignment across layers and model components.
-- Integrations for Hugging Face, Megatron and downstream NVIDIA inference stacks.
+No separately supported feature list extracted.
 
-## Technology and architecture
+## Technology stack
 
-- Python package with PyTorch as a central dependency, plus CUDA/C++ extensions and ONNX/export utilities.
-- Current pyproject declares Python >=3.11,<3.15 and PyTorch >=2.10,<2.16.
-- Platform-specific dependencies distinguish CUDA 13 Linux x86_64, CUDA 12 Windows x64 and CUDA 13 Windows ARM64 paths.
-- Quantization config is a schema with an ordered list of quantizer configuration entries and a selected calibration algorithm.
-- The reviewed config documentation says entries are applied in list order and later entries override earlier entries for a matching quantizer. The recommended pattern starts from a deny-all quantizer state, then enables and configures selected quantizers and appends standard exclusions.
+- Languages: Python, Shell, Cuda, Jinja, C++, Standard ML, Jupyter Notebook, C
+- Frameworks/libraries: Unknown / not established
+- Dependency names: PyYAML, compressed-tensors, fire, flash-attn, kernels, mlflow-skinny, ninja, numpy, nvidia-ml-py, nvtx, omegaconf, opencv-python, packaging, psutil, pulp, pyarrow, pydantic, regex, rich, safetensors, scipy, setuptools, torch, torchao, torchvision, tqdm, trackio, transformers_stream_generator, trl, zstandard
+- Build/package tools: Python project manifest, pip requirements file
+- Runtimes: Unknown / not established
+- Databases/storage: Unknown / not established
+- Infrastructure: Unknown / not established
+- Platforms: Unknown / not established
+
+## Architecture
+
+Architecture is not interpreted in evidence-only mode. Sampled source files: modelopt/onnx/autocast/__main__.py, modelopt/onnx/graph_surgery/__main__.py, modelopt/onnx/quantization/__main__.py, modelopt/onnx/quantization/autotune/__main__.py
+
+## Setup and usage
+
+No setup information established.
 
 ## Limitations and caveats
 
-- Quantization quality, calibration correctness and runtime speed are model-, dataset-, hardware- and backend-specific; published examples are not universal guarantees.
-- The pyproject dependency bounds and CUDA-specific extras are relatively strict. Validate the target Python, PyTorch, OS, CUDA and GPU combination before installation.
-- A bad wildcard or precedence order in quantization configuration can apply a format to more layers than intended; inspect the resolved quantizer configuration before exporting.
-- No confirmed vulnerability was established by the selected static review.
+No explicit limitations extracted; this does not mean none exist.
 
-## Evidence
+## Evidence and provenance
 
-- [README](https://github.com/NVIDIA/Model-Optimizer/blob/main/README.md)
-- [Apache-2.0 LICENSE](https://github.com/NVIDIA/Model-Optimizer/blob/main/LICENSE)
-- [pyproject.toml](https://github.com/NVIDIA/Model-Optimizer/blob/main/pyproject.toml)
-- [Quantization algorithms](https://github.com/NVIDIA/Model-Optimizer/blob/main/modelopt/torch/quantization/algorithms.py)
-- [Quantization configuration reference](https://github.com/NVIDIA/Model-Optimizer/blob/main/modelopt/torch/quantization/config.py)
+- README: https://github.com/NVIDIA/Model-Optimizer/blob/main/README.md
+- README SHA: cf3f645e227c90b64b95f9f5d83d36a358ceb2af
+- Manifests: pyproject.toml, examples/cnn_qat/requirements.txt, examples/diffusers/requirements.txt, examples/gpt-oss/requirements.txt, examples/hf_ptq/requirements.txt, examples/llm_distill/requirements.txt
+- Sampled source files: modelopt/onnx/autocast/__main__.py, modelopt/onnx/graph_surgery/__main__.py, modelopt/onnx/quantization/__main__.py, modelopt/onnx/quantization/autotune/__main__.py
+- Git tree state: captured
+- Evidence fingerprint: 05e8ad4d1ea7483d90a6a4ade03e954cdbe63aefa1ffb157b9651d46e032ffa3
 
-## Review boundary
+## Unverified / unknown
 
-Manual static review of README, licence, package metadata and selected quantization algorithm/configuration files. No model quantization, calibration, QAT, pruning, export, GPU benchmark, build or security test was performed.
+- Semantic feature and architecture interpretation is pending.
+- Framework, database, runtime and infrastructure require direct evidence.
+
+> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
+
+---
+
+Generated from upstream repository evidence; verify source links before relying on interpretations.

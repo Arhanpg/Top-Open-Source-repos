@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-18T08:58:27+00:00
+Updated: 2026-12-18T19:33:05+00:00
 
 ## Status counts
 
-- evidence_only: 198
+- evidence_only: 211
 - insufficient_evidence: 3
 
 ## Repository dossiers
@@ -185,8 +185,21 @@ Updated: 2026-12-18T08:58:27+00:00
 | bert-embedding-python-305400058 | evidence_only | [bert-embedding-python-305400058.md](bert-embedding-python-305400058.md) | [bert-embedding-python-305400058.yaml](bert-embedding-python-305400058.yaml) |
 | beyondcorp-applink-322072291 | evidence_only | [beyondcorp-applink-322072291.md](beyondcorp-applink-322072291.md) | [beyondcorp-applink-322072291.yaml](beyondcorp-applink-322072291.yaml) |
 | beyondcorp-clientconnector-381158939 | evidence_only | [beyondcorp-clientconnector-381158939.md](beyondcorp-clientconnector-381158939.md) | [beyondcorp-clientconnector-381158939.yaml](beyondcorp-clientconnector-381158939.yaml) |
+| bgp-with-nva-on-gcp-538746953 | evidence_only | [bgp-with-nva-on-gcp-538746953.md](bgp-with-nva-on-gcp-538746953.md) | [bgp-with-nva-on-gcp-538746953.yaml](bgp-with-nva-on-gcp-538746953.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |
+| bigquery-antipattern-recognition-633900853 | evidence_only | [bigquery-antipattern-recognition-633900853.md](bigquery-antipattern-recognition-633900853.md) | [bigquery-antipattern-recognition-633900853.yaml](bigquery-antipattern-recognition-633900853.yaml) |
+| bigquery-bokeh-dashboard-99367317 | evidence_only | [bigquery-bokeh-dashboard-99367317.md](bigquery-bokeh-dashboard-99367317.md) | [bigquery-bokeh-dashboard-99367317.yaml](bigquery-bokeh-dashboard-99367317.yaml) |
+| bigquery-conversational-analytics-plugin-1059025767 | evidence_only | [bigquery-conversational-analytics-plugin-1059025767.md](bigquery-conversational-analytics-plugin-1059025767.md) | [bigquery-conversational-analytics-plugin-1059025767.yaml](bigquery-conversational-analytics-plugin-1059025767.yaml) |
+| bigquery-data-analytics-plugin-1055654101 | evidence_only | [bigquery-data-analytics-plugin-1055654101.md](bigquery-data-analytics-plugin-1055654101.md) | [bigquery-data-analytics-plugin-1055654101.yaml](bigquery-data-analytics-plugin-1055654101.yaml) |
+| bigquery-data-importer-190089710 | evidence_only | [bigquery-data-importer-190089710.md](bigquery-data-importer-190089710.md) | [bigquery-data-importer-190089710.yaml](bigquery-data-importer-190089710.yaml) |
+| bigquery-data-lineage-270914960 | evidence_only | [bigquery-data-lineage-270914960.md](bigquery-data-lineage-270914960.md) | [bigquery-data-lineage-270914960.yaml](bigquery-data-lineage-270914960.yaml) |
+| bigquery-dlp-remote-function-525992926 | evidence_only | [bigquery-dlp-remote-function-525992926.md](bigquery-dlp-remote-function-525992926.md) | [bigquery-dlp-remote-function-525992926.yaml](bigquery-dlp-remote-function-525992926.yaml) |
+| bigquery-etl-dataflow-sample-76287671 | evidence_only | [bigquery-etl-dataflow-sample-76287671.md](bigquery-etl-dataflow-sample-76287671.md) | [bigquery-etl-dataflow-sample-76287671.yaml](bigquery-etl-dataflow-sample-76287671.yaml) |
+| bigquery-fluentd-docker-sample-27856090 | evidence_only | [bigquery-fluentd-docker-sample-27856090.md](bigquery-fluentd-docker-sample-27856090.md) | [bigquery-fluentd-docker-sample-27856090.yaml](bigquery-fluentd-docker-sample-27856090.yaml) |
+| bigquery-geo-viz-158281693 | evidence_only | [bigquery-geo-viz-158281693.md](bigquery-geo-viz-158281693.md) | [bigquery-geo-viz-158281693.yaml](bigquery-geo-viz-158281693.yaml) |
+| bigquery-geotools-564879061 | evidence_only | [bigquery-geotools-564879061.md](bigquery-geotools-564879061.md) | [bigquery-geotools-564879061.yaml](bigquery-geotools-564879061.yaml) |
+| bigquery-ingest-avro-dataflow-sample-236922349 | evidence_only | [bigquery-ingest-avro-dataflow-sample-236922349.md](bigquery-ingest-avro-dataflow-sample-236922349.md) | [bigquery-ingest-avro-dataflow-sample-236922349.yaml](bigquery-ingest-avro-dataflow-sample-236922349.yaml) |
 | bq-otel-exporter-1438789232 | evidence_only | [bq-otel-exporter-1438789232.md](bq-otel-exporter-1438789232.md) | [bq-otel-exporter-1438789232.yaml](bq-otel-exporter-1438789232.yaml) |
 | cloudgauge-1064747588 | evidence_only | [cloudgauge-1064747588.md](cloudgauge-1064747588.md) | [cloudgauge-1064747588.yaml](cloudgauge-1064747588.yaml) |
 | codeigniter-34619949 | evidence_only | [codeigniter-34619949.md](codeigniter-34619949.md) | [codeigniter-34619949.yaml](codeigniter-34619949.yaml) |

@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:10:05+00:00'
+evidence_fingerprint: 9c21f0873c25a1fc6a012f2474022854bf6288a8b405f91101e19d4dbcf013be
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/edge-developer
+  repository_id: 79839017
+  url: https://github.com/MicrosoftDocs/edge-developer
+  description: Developer documentation for Edge.
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T00:24:15Z'
+  stars: 458
+  readme_url: https://github.com/MicrosoftDocs/edge-developer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 260b01118a6547a2ff1bad301fc9a52fbd98f9ef
+  manifest_paths:
+  - scripts/package.json
+  source_files_inspected:
+  - scripts/compare-release-notes.js
+  - scripts/find-unused-images.js
+  - scripts/report-references-to-old-versions.js
+  - scripts/web-platform-release-notes.js
+  repository_tree:
+    status: captured
+    sha: 715f14807b771dea360d4820b35d56146fba2e39
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: See Microsoft Open Source Code of Conduct.
+  why_used: Developer documentation for Edge.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - Nunjucks
+    frameworks_and_libraries: []
+    dependencies:
+    - '@11ty/eleventy'
+    - '@actions/github'
+    - '@octokit/auth-action'
+    - '@octokit/request'
+    - dotenv
+    - glob
+    - playwright
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/compare-release-notes.js,
+    scripts/find-unused-images.js, scripts/report-references-to-old-versions.js, scripts/web-platform-release-notes.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/edge-developer/blob/main/README.md
+  path: README.md
+  blob_sha: 260b01118a6547a2ff1bad301fc9a52fbd98f9ef
+  retrieved: true
+- type: manifest
+  path: scripts/package.json
+  blob_sha: fd1036f0fd1e1eb0496feb299f679f206a4aa5c2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 46762
+    HTML: 21875
+    Nunjucks: 4451
+- type: Git tree
+  status: captured
+  sha: 715f14807b771dea360d4820b35d56146fba2e39
+  truncated: false
+- type: source_file
+  path: scripts/compare-release-notes.js
+  blob_sha: 7f47d54d79c7702e8c6a1baf87abc2fd0faf7c2d
+  retrieved: true
+- type: source_file
+  path: scripts/find-unused-images.js
+  blob_sha: ca92fffcbf7633f2544a932c4e2e1fb82a89b5bd
+  retrieved: true
+- type: source_file
+  path: scripts/report-references-to-old-versions.js
+  blob_sha: ef639f080acc2c78a45ea9c145e4bddd6ae66ca5
+  retrieved: true
+- type: source_file
+  path: scripts/web-platform-release-notes.js
+  blob_sha: caeb7e6ed817457a672cf7aaf66db1166ddc1f8b
+  retrieved: true

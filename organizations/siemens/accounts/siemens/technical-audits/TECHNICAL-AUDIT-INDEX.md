@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-18T08:58:16+00:00
+Updated: 2026-12-18T19:32:57+00:00
 
 ## Status counts
 
-- evidence_only: 188
+- evidence_only: 200
 - insufficient_evidence: 2
 - manual_reviewed: 2
 
@@ -201,6 +201,18 @@ Updated: 2026-12-18T08:58:16+00:00
 | standard-bom-python-972715772 | evidence_only | [standard-bom-python-972715772.md](standard-bom-python-972715772.md) | [standard-bom-python-972715772.yaml](standard-bom-python-972715772.yaml) |
 | sw360-139829401 | evidence_only | [sw360-139829401.md](sw360-139829401.md) | [sw360-139829401.yaml](sw360-139829401.yaml) |
 | sw360-frontend-632615761 | evidence_only | [sw360-frontend-632615761.md](sw360-frontend-632615761.md) | [sw360-frontend-632615761.yaml](sw360-frontend-632615761.yaml) |
+| sw360-website-901811781 | evidence_only | [sw360-website-901811781.md](sw360-website-901811781.md) | [sw360-website-901811781.yaml](sw360-website-901811781.yaml) |
+| swagger-editor-1115069980 | evidence_only | [swagger-editor-1115069980.md](swagger-editor-1115069980.md) | [swagger-editor-1115069980.yaml](swagger-editor-1115069980.yaml) |
+| swupdate-55622093 | evidence_only | [swupdate-55622093.md](swupdate-55622093.md) | [swupdate-55622093.yaml](swupdate-55622093.yaml) |
+| terraform-provider-github-1139844370 | evidence_only | [terraform-provider-github-1139844370.md](terraform-provider-github-1139844370.md) | [terraform-provider-github-1139844370.yaml](terraform-provider-github-1139844370.yaml) |
+| testswarm-1764906 | evidence_only | [testswarm-1764906.md](testswarm-1764906.md) | [testswarm-1764906.yaml](testswarm-1764906.yaml) |
+| theia-220182308 | evidence_only | [theia-220182308.md](theia-220182308.md) | [theia-220182308.yaml](theia-220182308.yaml) |
+| thrift-10849806 | evidence_only | [thrift-10849806.md](thrift-10849806.md) | [thrift-10849806.yaml](thrift-10849806.yaml) |
+| tia-portal-ai-extensions-1387198785 | evidence_only | [tia-portal-ai-extensions-1387198785.md](tia-portal-ai-extensions-1387198785.md) | [tia-portal-ai-extensions-1387198785.yaml](tia-portal-ai-extensions-1387198785.yaml) |
+| tia-portal-openness-code-snippets-999361678 | evidence_only | [tia-portal-openness-code-snippets-999361678.md](tia-portal-openness-code-snippets-999361678.md) | [tia-portal-openness-code-snippets-999361678.yaml](tia-portal-openness-code-snippets-999361678.yaml) |
+| tslib-5982350 | evidence_only | [tslib-5982350.md](tslib-5982350.md) | [tslib-5982350.yaml](tslib-5982350.yaml) |
+| tstomp-4625971 | evidence_only | [tstomp-4625971.md](tstomp-4625971.md) | [tstomp-4625971.yaml](tstomp-4625971.yaml) |
+| turtlefinder-691054487 | evidence_only | [turtlefinder-691054487.md](turtlefinder-691054487.md) | [turtlefinder-691054487.yaml](turtlefinder-691054487.yaml) |
 | ubuntu22-cis-656668399 | evidence_only | [ubuntu22-cis-656668399.md](ubuntu22-cis-656668399.md) | [ubuntu22-cis-656668399.yaml](ubuntu22-cis-656668399.yaml) |
 | ubuntu24-cis-1113118825 | evidence_only | [ubuntu24-cis-1113118825.md](ubuntu24-cis-1113118825.md) | [ubuntu24-cis-1113118825.yaml](ubuntu24-cis-1113118825.yaml) |
 | zapsmtp-360866919 | evidence_only | [zapsmtp-360866919.md](zapsmtp-360866919.md) | [zapsmtp-360866919.yaml](zapsmtp-360866919.yaml) |

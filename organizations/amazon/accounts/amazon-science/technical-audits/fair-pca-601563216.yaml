@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:32:25+00:00'
+evidence_fingerprint: bf63cda269818684e14cc2cbce1aff081e72715541ef11e2ea5a14b62fa0f953
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/fair-pca
+  repository_id: 601563216
+  url: https://github.com/amazon-science/fair-pca
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-05T11:20:42Z'
+  stars: 7
+  readme_url: https://github.com/amazon-science/fair-pca/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1e2319ab2770867f4b59bea43b2d920dafe7dcf8
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/fair_pca/fair_PCA.py
+  - comparison_with_Agarwal/comparison_with_Agarwal.py
+  - comparison_with_Agarwal/comparison_with_Agarwal_runtime.py
+  - comparison_with_Agarwal/load_data.py
+  repository_tree:
+    status: captured
+    sha: f219381f971678c1bfafd31090cabfd621aeb725
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code for our AISTATS 2023 paper Efficient fair PCA for fair representation learning.
+  why_used: This repository contains code for our AISTATS 2023 paper Efficient fair PCA for fair representation
+    learning.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - MATLAB
+    - R
+    frameworks_and_libraries: []
+    dependencies:
+    - fairlearn
+    - matplotlib
+    - numpy
+    - pandas
+    - scikit_learn
+    - scipy
+    - torch
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/fair_pca/fair_PCA.py,
+    comparison_with_Agarwal/comparison_with_Agarwal.py, comparison_with_Agarwal/comparison_with_Agarwal_runtime.py,
+    comparison_with_Agarwal/load_data.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/fair-pca/blob/main/README.md
+  path: README.md
+  blob_sha: 1e2319ab2770867f4b59bea43b2d920dafe7dcf8
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: dd447c8beb104ac7eba9551e7fc85925d201ae75
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 101548
+    MATLAB: 35135
+    R: 8514
+- type: Git tree
+  status: captured
+  sha: f219381f971678c1bfafd31090cabfd621aeb725
+  truncated: false
+- type: source_file
+  path: src/fair_pca/fair_PCA.py
+  blob_sha: f03b2f300677df64aff04d41422240ccfa1db40a
+  retrieved: true
+- type: source_file
+  path: comparison_with_Agarwal/comparison_with_Agarwal.py
+  blob_sha: a2e67e2092d0839e9626837e323d8478ff5f025e
+  retrieved: true
+- type: source_file
+  path: comparison_with_Agarwal/comparison_with_Agarwal_runtime.py
+  blob_sha: d841499c9affd43ebee198b04fbfe1b61f70b208
+  retrieved: true
+- type: source_file
+  path: comparison_with_Agarwal/load_data.py
+  blob_sha: 1e7f71a30faaf7a4266c362bae26ed1590178c5b
+  retrieved: true

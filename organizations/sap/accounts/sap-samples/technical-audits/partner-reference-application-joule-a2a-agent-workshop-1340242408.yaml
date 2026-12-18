@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:21:05+00:00'
+evidence_fingerprint: 6592160754d07ad8c01a9bae36f384b03b47d2c425255e00a395ac78c2fe324e
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/partner-reference-application-joule-a2a-agent-workshop
+  repository_id: 1340242408
+  url: https://github.com/SAP-samples/partner-reference-application-joule-a2a-agent-workshop
+  description: Code repositories, partner training exercises and step-by-step tutorials to build AI code agents
+    and integrate with Joule for Side by Side BTP CAP application.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T09:58:19Z'
+  stars: 2
+  readme_url: https://github.com/SAP-samples/partner-reference-application-joule-a2a-agent-workshop/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8907d4bdb26304479698fbc6bfbfe293f2992aae
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: e28e6a580f5b6e828d3325c472c32385d7259510
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the material for building a **Joule A2A (Agent-to-Agent) Agent** that connects
+    SAP Joule to the multi-tenant CAP application using the A2A protocol and Model Context Protocol (MCP).
+  why_used: Code repositories, partner training exercises and step-by-step tutorials to build AI code agents and
+    integrate with Joule for Side by Side BTP CAP application.
+  core_features:
+  - name: It is a set of YAML configuration files (capability.sapdas.yaml, da.sapdas.yaml, function definitions,
+      and scenario definitions) that describe what the agent ca
+    description: It is a set of YAML configuration files (capability.sapdas.yaml, da.sapdas.yaml, function definitions,
+      and scenario definitions) that describe what the agent can do.
+    evidence:
+    - README.md#Joule Capability
+  - name: 'The **capability** tells Joule: *"There is an external agent that can answer questions about poetry slams"*
+      — including example utterances, function signatures,'
+    description: 'The **capability** tells Joule: *"There is an external agent that can answer questions about poetry
+      slams"* — including example utterances, function signatures, and routing rules.'
+    evidence:
+    - README.md#Joule Capability
+  - name: Capabilities are deployed using the **Joule CLI** (@sap/joule-cli), which pushes the definitions into
+      the Joule DAS back end.
+    description: Capabilities are deployed using the **Joule CLI** (@sap/joule-cli), which pushes the definitions
+      into the Joule DAS back end.
+    evidence:
+    - README.md#Joule Capability
+  - name: At runtime, Joule uses the capability metadata to match user intents and route requests to the correct
+      agent endpoint using SAP BTP destinations.
+    description: At runtime, Joule uses the capability metadata to match user intents and route requests to the
+      correct agent endpoint using SAP BTP destinations.
+    evidence:
+    - README.md#Joule Capability
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Getting Started (Exercise 0) — Environment Setup: Set up your local development tools and SAP BTP landscape
+    before building the agent.'
+  - 'Getting Started (Exercise 0) — Environment Setup: - Setup of Local Environment — Install Node.js, VS Code,
+    Claude Code, CF CLI, MBT, CDS DK, Joule CLI, and clone the Joule A2A Agent Toolkit'
+  - 'Getting Started (Exercise 0) — Environment Setup: - Setup of Joule and SAP Build Work Zone — Configuration
+    of SAP Build Work Zone and Joule, including integration of Joule with SAP Build Work Zone and enabling Joule
+    functionality within the site (already preconfigured for this workshop for your convenience).'
+  - 'Getting Started (Exercise 0) — Environment Setup: - Notes - A centralized location to store important details,
+    such as service bindings and configuration values, for easy reference throughout the workshop.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/partner-reference-application-joule-a2a-agent-workshop/blob/main/README.md
+  path: README.md
+  blob_sha: 8907d4bdb26304479698fbc6bfbfe293f2992aae
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: e28e6a580f5b6e828d3325c472c32385d7259510
+  truncated: false

@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:21:54+00:00'
+evidence_fingerprint: 587717b3da98cd05495f9903d94c9e7767d2e507e6e440233c5bb63d72c5ffd6
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-encryption-sdk-c
+  repository_id: 116854405
+  url: https://github.com/aws/aws-encryption-sdk-c
+  description: AWS Encryption SDK for C
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T22:04:21Z'
+  stars: 63
+  readme_url: https://github.com/aws/aws-encryption-sdk-c/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 405929a68e1ff66ae08301d67d01387c18dcee43
+  manifest_paths:
+  - CMakeLists.txt
+  - aws-encryption-sdk-cpp/CMakeLists.txt
+  - examples/CMakeLists.txt
+  - test-server/CMakeLists.txt
+  - test-server/Makefile
+  - tests/CMakeLists.txt
+  source_files_inspected:
+  - test-server/main.cpp
+  - verification/cbmc/proofs/lib/print_tool_versions.py
+  - verification/cbmc/proofs/lib/summarize.py
+  repository_tree:
+    status: captured
+    sha: dcc092f40da77020d68d0466e2f7ae3caec6cd12
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS Encryption SDK for C is a client-side encryption library designed to make it easy for everyone
+    to encrypt and decrypt data using industry standards and best practices. It uses a data format compatible with
+    the AWS Encryption SDKs in other languages. For more information on the AWS Encryption SDKs in all languages,
+    see the Developer Guide.
+  why_used: AWS Encryption SDK for C
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - Makefile
+    - CMake
+    - Shell
+    - Python
+    - Dockerfile
+    - Batchfile
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: test-server/main.cpp,
+    verification/cbmc/proofs/lib/__init__.py, verification/cbmc/proofs/lib/print_tool_versions.py, verification/cbmc/proofs/lib/summarize.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-encryption-sdk-c/blob/master/README.md
+  path: README.md
+  blob_sha: 405929a68e1ff66ae08301d67d01387c18dcee43
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: bb7f35df62b82bffba2f107967668fde8c2c6e5d
+  retrieved: true
+- type: manifest
+  path: aws-encryption-sdk-cpp/CMakeLists.txt
+  blob_sha: 381bc6ab143d180dfa6f9705677e128c37eda56f
+  retrieved: true
+- type: manifest
+  path: examples/CMakeLists.txt
+  blob_sha: 6a9cce4d90680978c1ecdd921e4804d526206cb6
+  retrieved: true
+- type: manifest
+  path: test-server/CMakeLists.txt
+  blob_sha: a214c04442e24f3e0711edc97c49b49a2128677c
+  retrieved: true
+- type: manifest
+  path: test-server/Makefile
+  blob_sha: b39b7eca06d8dca0e8d6bb049846e8d0f28728f2
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: d1e18712a872ee2485164c975d4f5c514a6ff63f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 1531033
+    C++: 1458454
+    Makefile: 273682
+    CMake: 46422
+    Shell: 26427
+    Python: 24347
+    Dockerfile: 7013
+    Batchfile: 1733
+    PowerShell: 1174
+- type: Git tree
+  status: captured
+  sha: dcc092f40da77020d68d0466e2f7ae3caec6cd12
+  truncated: false
+- type: source_file
+  path: test-server/main.cpp
+  blob_sha: 4c779b5a60db64ecb0e31f353abdf4cc55eaaef4
+  retrieved: true
+- type: source_file
+  path: verification/cbmc/proofs/lib/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: verification/cbmc/proofs/lib/print_tool_versions.py
+  blob_sha: bdeb429e3dd31b31be2b37504e64612df2e5a7d1
+  retrieved: true
+- type: source_file
+  path: verification/cbmc/proofs/lib/summarize.py
+  blob_sha: 50dbcc33ce479f36283380cd9b47f2b66fe270b8
+  retrieved: true

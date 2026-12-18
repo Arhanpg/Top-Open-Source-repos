@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:30:41+00:00'
+evidence_fingerprint: cc0a1eedbc4d368ce390343330cda624086d984655641e2f1955ff76a108bebb
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-api-gateway-header-based-versioning
+  repository_id: 395610365
+  url: https://github.com/aws-samples/amazon-api-gateway-header-based-versioning
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-11-08T20:47:14Z'
+  stars: 6
+  readme_url: https://github.com/aws-samples/amazon-api-gateway-header-based-versioning/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5af0b914207b04568958fa11d449154b9cac138e
+  manifest_paths:
+  - edge-origin-request/package.json
+  - hello-world/package.json
+  - init-db/package.json
+  source_files_inspected:
+  - edge-origin-request/app.js
+  - hello-world/app.js
+  - init-db/app.js
+  - init-db/initApiVers.js
+  repository_tree:
+    status: captured
+    sha: 468c7a7498f7373441046ec7945ecaf447142062
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this blog post, I show you how to use Lambda@Edge feature of Amazon CloudFront to implement a header-based
+    API versioning solution for Amazon API Gateway.
+  why_used: In this blog post, I show you how to use Lambda@Edge feature of Amazon CloudFront to implement a header-based
+    API versioning solution for Amazon API Gateway.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk
+    - axios
+    - chai
+    - mocha
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: edge-origin-request/app.js,
+    hello-world/app.js, init-db/app.js, init-db/initApiVers.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-api-gateway-header-based-versioning/blob/main/README.md
+  path: README.md
+  blob_sha: 5af0b914207b04568958fa11d449154b9cac138e
+  retrieved: true
+- type: manifest
+  path: edge-origin-request/package.json
+  blob_sha: d6213a6bf9f48ceaf3ad885a020567f90eda4347
+  retrieved: true
+- type: manifest
+  path: hello-world/package.json
+  blob_sha: 46b1cc78a0efe304d1e1544479433971562ed226
+  retrieved: true
+- type: manifest
+  path: init-db/package.json
+  blob_sha: b92e3bd12f3ee4f48c839fe4cd5196fbb0bef764
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 8151
+- type: Git tree
+  status: captured
+  sha: 468c7a7498f7373441046ec7945ecaf447142062
+  truncated: false
+- type: source_file
+  path: edge-origin-request/app.js
+  blob_sha: 4848d851098c7437c245d6f2f6b79f6087e10651
+  retrieved: true
+- type: source_file
+  path: hello-world/app.js
+  blob_sha: 3d2c368e0bf6fd5d01bb164a818e86786c79cf65
+  retrieved: true
+- type: source_file
+  path: init-db/app.js
+  blob_sha: 037c17a79345f76e89accad27f96649ee31515ce
+  retrieved: true
+- type: source_file
+  path: init-db/initApiVers.js
+  blob_sha: 10101ca401dc01111e0025dbc658eb3e4cce8ffa
+  retrieved: true

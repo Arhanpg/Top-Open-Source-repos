@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:32:49+00:00'
+evidence_fingerprint: da75fb345e83ce40dc9014d2f9debd8388f60f168e2e04ba639b454e8cc16071
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-api-gateway-mutating-webhook-for-k8
+  repository_id: 188136473
+  url: https://github.com/aws-samples/amazon-api-gateway-mutating-webhook-for-k8
+  description: AWS API Gateway as K8S mutating webhook to modify in K8S Pod automatically
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-04-22T09:00:07Z'
+  stars: 26
+  readme_url: https://github.com/aws-samples/amazon-api-gateway-mutating-webhook-for-k8/blob/master/README.md
+  readme_path: README.md
+  readme_sha: da435d0365167b662102d5427eb149d02b5d37a7
+  manifest_paths: []
+  source_files_inspected:
+  - lambda_function.py
+  repository_tree:
+    status: captured
+    sha: 5259daf23a325bc045814e6d744f31c22847a439
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo project is intended to illustrate how to use Amazon API Gateway and AWS Lambda to set up an
+    HTTP service, then been integrated with Kubernetes as admission webhooks to receive admission requests and mutate
+    or validate Kubernetes resources dynamically. Particularly this project will setup a mutating webhook to modify
+    the docker image path in K8S Pod after the deployment been submitted to K8S API server and before it's been
+    persisted in etcd.
+  why_used: AWS API Gateway as K8S mutating webhook to modify in K8S Pod automatically
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda_function.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-api-gateway-mutating-webhook-for-k8/blob/master/README.md
+  path: README.md
+  blob_sha: da435d0365167b662102d5427eb149d02b5d37a7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2453
+- type: Git tree
+  status: captured
+  sha: 5259daf23a325bc045814e6d744f31c22847a439
+  truncated: false
+- type: source_file
+  path: lambda_function.py
+  blob_sha: 894932eb3ff6738d10352d90e0b5d6d21336b6e6
+  retrieved: true

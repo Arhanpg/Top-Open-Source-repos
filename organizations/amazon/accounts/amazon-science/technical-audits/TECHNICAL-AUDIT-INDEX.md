@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-18T08:58:22+00:00
+Updated: 2026-12-18T19:33:00+00:00
 
 ## Status counts
 
-- evidence_only: 269
+- evidence_only: 282
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -178,10 +178,23 @@ Updated: 2026-12-18T08:58:22+00:00
 | eideticnet-training-921277598 | evidence_only | [eideticnet-training-921277598.md](eideticnet-training-921277598.md) | [eideticnet-training-921277598.yaml](eideticnet-training-921277598.yaml) |
 | embert-393853247 | evidence_only | [embert-393853247.md](embert-393853247.md) | [embert-393853247.yaml](embert-393853247.yaml) |
 | entity-salience-short-documents-780985872 | evidence_only | [entity-salience-short-documents-780985872.md](entity-salience-short-documents-780985872.md) | [entity-salience-short-documents-780985872.yaml](entity-salience-short-documents-780985872.yaml) |
+| esci-data-484050569 | evidence_only | [esci-data-484050569.md](esci-data-484050569.md) | [esci-data-484050569.yaml](esci-data-484050569.yaml) |
 | et-former-953796914 | evidence_only | [et-former-953796914.md](et-former-953796914.md) | [et-former-953796914.yaml](et-former-953796914.yaml) |
 | evoaudit-1430364626 | evidence_only | [evoaudit-1430364626.md](evoaudit-1430364626.md) | [evoaudit-1430364626.yaml](evoaudit-1430364626.yaml) |
+| evolution-of-cooperation-multilingual-llm-1416486419 | evidence_only | [evolution-of-cooperation-multilingual-llm-1416486419.md](evolution-of-cooperation-multilingual-llm-1416486419.md) | [evolution-of-cooperation-multilingual-llm-1416486419.yaml](evolution-of-cooperation-multilingual-llm-1416486419.yaml) |
+| evolveqa-1350071822 | evidence_only | [evolveqa-1350071822.md](evolveqa-1350071822.md) | [evolveqa-1350071822.yaml](evolveqa-1350071822.yaml) |
 | evomas-1243902430 | evidence_only | [evomas-1243902430.md](evomas-1243902430.md) | [evomas-1243902430.yaml](evomas-1243902430.yaml) |
+| expert-upcycling-1211968522 | evidence_only | [expert-upcycling-1211968522.md](expert-upcycling-1211968522.md) | [expert-upcycling-1211968522.yaml](expert-upcycling-1211968522.yaml) |
+| explainable-trajectory-prediction-498803176 | evidence_only | [explainable-trajectory-prediction-498803176.md](explainable-trajectory-prediction-498803176.md) | [explainable-trajectory-prediction-498803176.yaml](explainable-trajectory-prediction-498803176.yaml) |
+| explaining-probabilistic-models-with-distributinal-values-815226921 | evidence_only | [explaining-probabilistic-models-with-distributinal-values-815226921.md](explaining-probabilistic-models-with-distributinal-values-815226921.md) | [explaining-probabilistic-models-with-distributinal-values-815226921.yaml](explaining-probabilistic-models-with-distributinal-values-815226921.yaml) |
+| exponential-moving-average-normalization-369926761 | evidence_only | [exponential-moving-average-normalization-369926761.md](exponential-moving-average-normalization-369926761.md) | [exponential-moving-average-normalization-369926761.yaml](exponential-moving-average-normalization-369926761.yaml) |
+| expunations-555039977 | evidence_only | [expunations-555039977.md](expunations-555039977.md) | [expunations-555039977.yaml](expunations-555039977.yaml) |
 | exts-1372194961 | evidence_only | [exts-1372194961.md](exts-1372194961.md) | [exts-1372194961.yaml](exts-1372194961.yaml) |
+| fact-check-summarization-339465093 | evidence_only | [fact-check-summarization-339465093.md](fact-check-summarization-339465093.md) | [fact-check-summarization-339465093.yaml](fact-check-summarization-339465093.yaml) |
+| fact-graph-483355164 | evidence_only | [fact-graph-483355164.md](fact-graph-483355164.md) | [fact-graph-483355164.yaml](fact-graph-483355164.yaml) |
+| factual-confidence-of-llms-809877140 | evidence_only | [factual-confidence-of-llms-809877140.md](factual-confidence-of-llms-809877140.md) | [factual-confidence-of-llms-809877140.yaml](factual-confidence-of-llms-809877140.yaml) |
+| fair-ordinal-regression-456432080 | evidence_only | [fair-ordinal-regression-456432080.md](fair-ordinal-regression-456432080.md) | [fair-ordinal-regression-456432080.yaml](fair-ordinal-regression-456432080.yaml) |
+| fair-pca-601563216 | evidence_only | [fair-pca-601563216.md](fair-pca-601563216.md) | [fair-pca-601563216.yaml](fair-pca-601563216.yaml) |
 | fairgen-1058454473 | evidence_only | [fairgen-1058454473.md](fairgen-1058454473.md) | [fairgen-1058454473.yaml](fairgen-1058454473.yaml) |
 | featgraph-304761402 | evidence_only | [featgraph-304761402.md](featgraph-304761402.md) | [featgraph-304761402.yaml](featgraph-304761402.yaml) |
 | flirt-865637800 | evidence_only | [flirt-865637800.md](flirt-865637800.md) | [flirt-865637800.yaml](flirt-865637800.yaml) |

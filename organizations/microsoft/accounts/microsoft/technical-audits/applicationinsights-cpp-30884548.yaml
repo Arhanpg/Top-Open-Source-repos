@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:31:13+00:00'
+evidence_fingerprint: 877e1a6ab715891df0ffb3be7c572a3612aa6f89cc47221a24093d537ecbfdc5
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-CPP
+  repository_id: 30884548
+  url: https://github.com/microsoft/ApplicationInsights-CPP
+  description: Application Insights SDK for UAP C++ Apps
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-10-19T16:33:29Z'
+  stars: 34
+  readme_url: https://github.com/microsoft/ApplicationInsights-CPP/blob/master/ReadMe.md
+  readme_path: ReadMe.md
+  readme_sha: 4ee391dd2d46d871ac97307eaed7c520ad5440c2
+  manifest_paths: []
+  source_files_inspected:
+  - src/core/BaseTelemetryContext.cpp
+  - src/core/BaseTelemetryContext.h
+  - src/core/channel/TelemetryChannel.cpp
+  - src/core/channel/TelemetryChannel.h
+  repository_tree:
+    status: captured
+    sha: 7d91a02c93e438470b6a156400b25acccdfe6e78
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This document describes how to integrate AppInsights into your projects and the APIs available to you.
+  why_used: Application Insights SDK for UAP C++ Apps
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/core/BaseTelemetryContext.cpp,
+    src/core/BaseTelemetryContext.h, src/core/channel/TelemetryChannel.cpp, src/core/channel/TelemetryChannel.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-CPP/blob/master/ReadMe.md
+  path: ReadMe.md
+  blob_sha: 4ee391dd2d46d871ac97307eaed7c520ad5440c2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 344828
+    C: 899
+    Batchfile: 701
+- type: Git tree
+  status: captured
+  sha: 7d91a02c93e438470b6a156400b25acccdfe6e78
+  truncated: false
+- type: source_file
+  path: src/core/BaseTelemetryContext.cpp
+  blob_sha: a8de1b9af145f32e926ccd45f7dccd48f48b945d
+  retrieved: true
+- type: source_file
+  path: src/core/BaseTelemetryContext.h
+  blob_sha: 59eb231ee0d48c0a3c02f6c92b8c91679f4e13b3
+  retrieved: true
+- type: source_file
+  path: src/core/channel/TelemetryChannel.cpp
+  blob_sha: eaa7bc0958e63cb0530a88f9e42d960c76c5e419
+  retrieved: true
+- type: source_file
+  path: src/core/channel/TelemetryChannel.h
+  blob_sha: cad5ab7dab65cbbc4425f4bc75335bdd240a0c68
+  retrieved: true

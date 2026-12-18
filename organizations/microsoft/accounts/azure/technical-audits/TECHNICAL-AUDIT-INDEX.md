@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-18T08:58:25+00:00
+Updated: 2026-12-18T19:32:59+00:00
 
 ## Status counts
 
-- evidence_only: 192
+- evidence_only: 204
 
 ## Repository dossiers
 
@@ -199,6 +199,18 @@ Updated: 2026-12-18T08:58:25+00:00
 | azurechestxray-119908078 | evidence_only | [azurechestxray-119908078.md](azurechestxray-119908078.md) | [azurechestxray-119908078.yaml](azurechestxray-119908078.yaml) |
 | azurecognitive-209911609 | evidence_only | [azurecognitive-209911609.md](azurecognitive-209911609.md) | [azurecognitive-209911609.yaml](azurecognitive-209911609.yaml) |
 | azureconnectedmachinedsc-219510863 | evidence_only | [azureconnectedmachinedsc-219510863.md](azureconnectedmachinedsc-219510863.md) | [azureconnectedmachinedsc-219510863.yaml](azureconnectedmachinedsc-219510863.yaml) |
+| azurecontainers-187983141 | evidence_only | [azurecontainers-187983141.md](azurecontainers-187983141.md) | [azurecontainers-187983141.yaml](azurecontainers-187983141.yaml) |
+| azurecontextcache-1253676588 | evidence_only | [azurecontextcache-1253676588.md](azurecontextcache-1253676588.md) | [azurecontextcache-1253676588.yaml](azurecontextcache-1253676588.yaml) |
+| azurecosmosr-268826819 | evidence_only | [azurecosmosr-268826819.md](azurecosmosr-268826819.md) | [azurecosmosr-268826819.yaml](azurecosmosr-268826819.yaml) |
+| azuredatabricksbestpractices-193960083 | evidence_only | [azuredatabricksbestpractices-193960083.md](azuredatabricksbestpractices-193960083.md) | [azuredatabricksbestpractices-193960083.yaml](azuredatabricksbestpractices-193960083.yaml) |
+| azuredatalake-34761027 | evidence_only | [azuredatalake-34761027.md](azuredatalake-34761027.md) | [azuredatalake-34761027.yaml](azuredatalake-34761027.yaml) |
+| azuredsvm-81512129 | evidence_only | [azuredsvm-81512129.md](azuredsvm-81512129.md) | [azuredsvm-81512129.yaml](azuredsvm-81512129.yaml) |
+| azurefeddevblog-790382021 | evidence_only | [azurefeddevblog-790382021.md](azurefeddevblog-790382021.md) | [azurefeddevblog-790382021.yaml](azurefeddevblog-790382021.yaml) |
+| azuregovernedpipelines-475958283 | evidence_only | [azuregovernedpipelines-475958283.md](azuregovernedpipelines-475958283.md) | [azuregovernedpipelines-475958283.yaml](azuregovernedpipelines-475958283.yaml) |
+| azuregraph-187733019 | evidence_only | [azuregraph-187733019.md](azuregraph-187733019.md) | [azuregraph-187733019.yaml](azuregraph-187733019.yaml) |
+| azurejanitor-285072917 | evidence_only | [azurejanitor-285072917.md](azurejanitor-285072917.md) | [azurejanitor-285072917.yaml](azurejanitor-285072917.yaml) |
+| azurekeyvault-187983539 | evidence_only | [azurekeyvault-187983539.md](azurekeyvault-187983539.md) | [azurekeyvault-187983539.yaml](azurekeyvault-187983539.yaml) |
+| azurekusto-187983887 | evidence_only | [azurekusto-187983887.md](azurekusto-187983887.md) | [azurekusto-187983887.yaml](azurekusto-187983887.yaml) |
 | azverify-1198321564 | evidence_only | [azverify-1198321564.md](azverify-1198321564.md) | [azverify-1198321564.yaml](azverify-1198321564.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

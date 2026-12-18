@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:20:32+00:00'
+evidence_fingerprint: d0824baf64c711f48e18076583c852d0370636f9cd17edeffaa95d3f3ac56423
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Application-Insights-Istio-Adapter
+  repository_id: 176348714
+  url: https://github.com/microsoft/Application-Insights-Istio-Adapter
+  description: Application Insights adapter for Istio's Mixer which enables Application Insights telemetry collection
+    for applications within Istio-enabled Kubernetes clusters.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-01T01:21:59Z'
+  stars: 27
+  readme_url: https://github.com/microsoft/Application-Insights-Istio-Adapter/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f2f3977aa61854648d74d6024691a3039630a119
+  manifest_paths:
+  - src/Dockerfile
+  source_files_inspected:
+  - src/Common/Diagnostics.cs
+  - src/ConsoleHost/Program.cs
+  - src/InternalsVisibleToAssemblyInfo.cs
+  - src/Library/ClusterInfoListener.cs
+  repository_tree:
+    status: captured
+    sha: 5e3c9357152903b7e1a627af94f096a58a933c46
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Application Insights adapter for Istio Mixer is an adapter designed to collect Application Insights telemetry
+    in Istio-enabled Kubernetes clusters, including AKS clusters.
+  why_used: Application Insights adapter for Istio's Mixer which enables Application Insights telemetry collection
+    for applications within Istio-enabled Kubernetes clusters.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Batchfile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Common/Diagnostics.cs,
+    src/ConsoleHost/Program.cs, src/InternalsVisibleToAssemblyInfo.cs, src/Library/ClusterInfoListener.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Application-Insights-Istio-Adapter/blob/master/README.md
+  path: README.md
+  blob_sha: f2f3977aa61854648d74d6024691a3039630a119
+  retrieved: true
+- type: manifest
+  path: src/Dockerfile
+  blob_sha: dce8e27f73352f9fb093f2567165722375cf48f3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 375938
+    Batchfile: 3069
+    Dockerfile: 224
+- type: Git tree
+  status: captured
+  sha: 5e3c9357152903b7e1a627af94f096a58a933c46
+  truncated: false
+- type: source_file
+  path: src/Common/Diagnostics.cs
+  blob_sha: bcee487f3093037bf6eb25dd629631a4accf6b61
+  retrieved: true
+- type: source_file
+  path: src/ConsoleHost/Program.cs
+  blob_sha: c3a738812cbbf4ef859bd6c604f8785122f74ade
+  retrieved: true
+- type: source_file
+  path: src/InternalsVisibleToAssemblyInfo.cs
+  blob_sha: 6ff3450c78c44c710c8cf06c842e1bd9d52fc9c0
+  retrieved: true
+- type: source_file
+  path: src/Library/ClusterInfoListener.cs
+  blob_sha: bba72c23a06807eb8331cb1074addb799b0a2db7
+  retrieved: true

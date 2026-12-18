@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:13:12+00:00'
+evidence_fingerprint: aab854cf1715b1be707a299ff89bc0fbe9810594b55dd98134f13e0ac1b787a7
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/expert-upcycling
+  repository_id: 1211968522
+  url: https://github.com/amazon-science/expert-upcycling
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-15T23:58:50Z'
+  stars: 16
+  readme_url: https://github.com/amazon-science/expert-upcycling/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d0dcddf218bb2a2600de9a64f41cd9f6394af581
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - expert_upcycling/__init__.py
+  - expert_upcycling/config.py
+  - expert_upcycling/entrypoint.py
+  - expert_upcycling/expert_selector.py
+  repository_tree:
+    status: captured
+    sha: 6efcdd9f30da2177b3bdf6b10bd623d820ea6fd5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Capacity expansion for Mixture-of-Experts models during continued pre-training.**'
+  why_used: '**Capacity expansion for Mixture-of-Experts models during continued pre-training.**'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - numpy
+    - torch
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: expert_upcycling/__init__.py,
+    expert_upcycling/config.py, expert_upcycling/entrypoint.py, expert_upcycling/expert_selector.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/expert-upcycling/blob/main/README.md
+  path: README.md
+  blob_sha: d0dcddf218bb2a2600de9a64f41cd9f6394af581
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: e6dee7f47bf89315785e6ba9d5ae8b4cc3ee1d0a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 105536
+    Shell: 337
+- type: Git tree
+  status: captured
+  sha: 6efcdd9f30da2177b3bdf6b10bd623d820ea6fd5
+  truncated: false
+- type: source_file
+  path: expert_upcycling/__init__.py
+  blob_sha: d4c7c4b6fdfb4333eb367513b0154663e07d1a4f
+  retrieved: true
+- type: source_file
+  path: expert_upcycling/config.py
+  blob_sha: 58cec23f2fa9287d60c0bc71db4fa2456bfbcb0c
+  retrieved: true
+- type: source_file
+  path: expert_upcycling/entrypoint.py
+  blob_sha: 2454c7726224c14b436dfbab1b2cdf23b45857e9
+  retrieved: true
+- type: source_file
+  path: expert_upcycling/expert_selector.py
+  blob_sha: ea2c07b00db7d82f1e5fe05061f7844150990e8d
+  retrieved: true

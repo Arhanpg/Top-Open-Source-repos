@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:32:01+00:00'
+evidence_fingerprint: 84c5caad4bbe1428a4411888c5c56282ba998ffaff1631ed0a77394ed653a9b7
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/game-log-sdk-csharp
+  repository_id: 1435469608
+  url: https://github.com/Tencent/game-log-sdk-csharp
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-27T09:12:18Z'
+  stars: 1
+  readme_url: https://github.com/Tencent/game-log-sdk-csharp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cfe44296edb598166b3c2414dc05dafe4fffa867
+  manifest_paths: []
+  source_files_inspected:
+  - src/TglogSdk/Backoff.cs
+  - src/TglogSdk/BatchBuffer.cs
+  - src/TglogSdk/EndpointManager.cs
+  - src/TglogSdk/LockFreeQueue.cs
+  repository_tree:
+    status: captured
+    sha: 7dbced0665bdb370c652d584d5c16fc99a6be825
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: High-performance game server remote logging SDK for .NET, providing asynchronous, batched log delivery
+    to TGLog infrastructure.
+  why_used: High-performance game server remote logging SDK for .NET, providing asynchronous, batched log delivery
+    to TGLog infrastructure.
+  core_features:
+  - name: '**High Performance** - Lock-free MPSC queue, non-blocking I/O, message batching'
+    description: '**High Performance** - Lock-free MPSC queue, non-blocking I/O, message batching'
+    evidence:
+    - README.md#Features
+  - name: '**TCP / UDP** - Supports both transport protocols'
+    description: '**TCP / UDP** - Supports both transport protocols'
+    evidence:
+    - README.md#Features
+  - name: '**Async** - Fire-and-forget, callback, and async/await send modes'
+    description: '**Async** - Fire-and-forget, callback, and async/await send modes'
+    evidence:
+    - README.md#Features
+  - name: '**Connection Pooling** - Automatic connection management with retry and backoff'
+    description: '**Connection Pooling** - Automatic connection management with retry and backoff'
+    evidence:
+    - README.md#Features
+  - name: '**Prometheus Metrics** - Built-in observability (request counts, queue depth, connections, etc.)'
+    description: '**Prometheus Metrics** - Built-in observability (request counts, queue depth, connections, etc.)'
+    evidence:
+    - README.md#Features
+  - name: '**Pluggable Logging** - Integrates with any ILoggerFactory (Serilog, NLog, MEL, etc.)'
+    description: '**Pluggable Logging** - Integrates with any ILoggerFactory (Serilog, NLog, MEL, etc.)'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/TglogSdk/Backoff.cs,
+    src/TglogSdk/BatchBuffer.cs, src/TglogSdk/EndpointManager.cs, src/TglogSdk/LockFreeQueue.cs'
+  setup_and_usage:
+  - 'Basic Usage: var config = TglogConfig.CreateTcp("server-host", 20001)'
+  - 'Basic Usage: .SetBatchingMaxMessages(50)'
+  - 'Basic Usage: .SetBatchingMaxDelayMs(10);'
+  - 'Basic Usage: // Create client and send'
+  - 'Basic Usage: using var client = new TglogClient(config);'
+  - 'Basic Usage: client.Send("login|1001|player_abc|success\n");'
+  - 'Basic Usage: client.Send("purchase|1001|sword|100\n", (payload, ex) =>'
+  - 'Basic Usage: if (ex != null) Console.WriteLine($"Failed: {ex.Message}");'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/game-log-sdk-csharp/blob/main/README.md
+  path: README.md
+  blob_sha: cfe44296edb598166b3c2414dc05dafe4fffa867
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 184803
+- type: Git tree
+  status: captured
+  sha: 7dbced0665bdb370c652d584d5c16fc99a6be825
+  truncated: false
+- type: source_file
+  path: src/TglogSdk/Backoff.cs
+  blob_sha: 9a16091a5a8198f4521ba17fcaa9d95a1bfbffe1
+  retrieved: true
+- type: source_file
+  path: src/TglogSdk/BatchBuffer.cs
+  blob_sha: 1b4c6a0ce11c52499c6da6495a9809fef282f87b
+  retrieved: true
+- type: source_file
+  path: src/TglogSdk/EndpointManager.cs
+  blob_sha: 43239c3476e99ba708ae2d2d6e4bcfc51812f515
+  retrieved: true
+- type: source_file
+  path: src/TglogSdk/LockFreeQueue.cs
+  blob_sha: 91535ae4fd64733cb8b95d96903ca4812e1191ef
+  retrieved: true

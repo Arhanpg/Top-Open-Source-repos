@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-18T08:58:23+00:00
+Updated: 2026-12-18T19:33:09+00:00
 
 ## Status counts
 
-- evidence_only: 207
+- evidence_only: 219
 
 ## Repository dossiers
 
@@ -216,4 +216,16 @@ Updated: 2026-12-18T08:58:23+00:00
 | odata-dd-server-1222276766 | evidence_only | [odata-dd-server-1222276766.md](odata-dd-server-1222276766.md) | [odata-dd-server-1222276766.yaml](odata-dd-server-1222276766.yaml) |
 | on-stack-partner-reference-extension-1162384668 | evidence_only | [on-stack-partner-reference-extension-1162384668.md](on-stack-partner-reference-extension-1162384668.md) | [on-stack-partner-reference-extension-1162384668.yaml](on-stack-partner-reference-extension-1162384668.yaml) |
 | on-stack-partner-reference-extension-workshop-1292194210 | evidence_only | [on-stack-partner-reference-extension-workshop-1292194210.md](on-stack-partner-reference-extension-workshop-1292194210.md) | [on-stack-partner-reference-extension-workshop-1292194210.yaml](on-stack-partner-reference-extension-workshop-1292194210.yaml) |
+| open-payment-framework-integration-945795267 | evidence_only | [open-payment-framework-integration-945795267.md](open-payment-framework-integration-945795267.md) | [open-payment-framework-integration-945795267.yaml](open-payment-framework-integration-945795267.yaml) |
+| openui5-fhir-sample-app-196280563 | evidence_only | [openui5-fhir-sample-app-196280563.md](openui5-fhir-sample-app-196280563.md) | [openui5-fhir-sample-app-196280563.yaml](openui5-fhir-sample-app-196280563.yaml) |
+| operational-turing-test-1285055391 | evidence_only | [operational-turing-test-1285055391.md](operational-turing-test-1285055391.md) | [operational-turing-test-1285055391.yaml](operational-turing-test-1285055391.yaml) |
+| partner-reference-application-751195280 | evidence_only | [partner-reference-application-751195280.md](partner-reference-application-751195280.md) | [partner-reference-application-751195280.yaml](partner-reference-application-751195280.yaml) |
+| partner-reference-application-extension-932556986 | evidence_only | [partner-reference-application-extension-932556986.md](partner-reference-application-extension-932556986.md) | [partner-reference-application-extension-932556986.yaml](partner-reference-application-extension-932556986.yaml) |
+| partner-reference-application-how-1216639807 | evidence_only | [partner-reference-application-how-1216639807.md](partner-reference-application-how-1216639807.md) | [partner-reference-application-how-1216639807.yaml](partner-reference-application-how-1216639807.yaml) |
+| partner-reference-application-joule-a2a-agent-workshop-1340242408 | evidence_only | [partner-reference-application-joule-a2a-agent-workshop-1340242408.md](partner-reference-application-joule-a2a-agent-workshop-1340242408.md) | [partner-reference-application-joule-a2a-agent-workshop-1340242408.yaml](partner-reference-application-joule-a2a-agent-workshop-1340242408.yaml) |
+| private-link-aws-services-530404324 | evidence_only | [private-link-aws-services-530404324.md](private-link-aws-services-530404324.md) | [private-link-aws-services-530404324.yaml](private-link-aws-services-530404324.yaml) |
+| project-aware-mcp-server-1427131217 | evidence_only | [project-aware-mcp-server-1427131217.md](project-aware-mcp-server-1427131217.md) | [project-aware-mcp-server-1427131217.yaml](project-aware-mcp-server-1427131217.yaml) |
+| recap2026-cap-level-data-federation-1291040272 | evidence_only | [recap2026-cap-level-data-federation-1291040272.md](recap2026-cap-level-data-federation-1291040272.md) | [recap2026-cap-level-data-federation-1291040272.yaml](recap2026-cap-level-data-federation-1291040272.yaml) |
+| recap2026-latest-and-greatest-cap-features-1291045488 | evidence_only | [recap2026-latest-and-greatest-cap-features-1291045488.md](recap2026-latest-and-greatest-cap-features-1291045488.md) | [recap2026-latest-and-greatest-cap-features-1291045488.yaml](recap2026-latest-and-greatest-cap-features-1291045488.yaml) |
+| robust-pypi-detector-1064620211 | evidence_only | [robust-pypi-detector-1064620211.md](robust-pypi-detector-1064620211.md) | [robust-pypi-detector-1064620211.yaml](robust-pypi-detector-1064620211.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

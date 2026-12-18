@@ -1,0 +1,80 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:28:57+00:00'
+evidence_fingerprint: d4e13c68bd6094da3dc0c652ace0d13fb6a6a61efef9e46fe224a48d30ac812d
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/machinelearning-modelbuilder
+  repository_id: 186917455
+  url: https://github.com/dotnet/machinelearning-modelbuilder
+  description: Simple UI tool to build custom machine learning models.
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-06T21:56:48Z'
+  stars: 286
+  readme_url: https://github.com/dotnet/machinelearning-modelbuilder/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 22dd486cda326480b9b15fb623e3b3e8ded67c53
+  manifest_paths:
+  - Dockerfiles/mlnetcli/Dockerfile
+  - Dockerfiles/onedal/Dockerfile
+  - Dockerfiles/slim/Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 3c23e51ea0d2e5845889c14336089f0dc3e11de3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Model Builder is a UI tool in Visual Studio that lets you build, train and consume custom machine learning
+    models in your applications.
+  why_used: Simple UI tool to build custom machine learning models.
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: - ML.NET Model Builder Extension currently only works on Visual Studio on Windows.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/machinelearning-modelbuilder/blob/main/README.md
+  path: README.md
+  blob_sha: 22dd486cda326480b9b15fb623e3b3e8ded67c53
+  retrieved: true
+- type: manifest
+  path: Dockerfiles/mlnetcli/Dockerfile
+  blob_sha: c722bb0f7f7e1e7abca15e2e81c35e47613dc4df
+  retrieved: true
+- type: manifest
+  path: Dockerfiles/onedal/Dockerfile
+  blob_sha: 468abee1e897f147f974b0e5fa8fe703365855b1
+  retrieved: true
+- type: manifest
+  path: Dockerfiles/slim/Dockerfile
+  blob_sha: 50e8b158bec133753a74b7d5407987a4e70d27f5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 221
+- type: Git tree
+  status: captured
+  sha: 3c23e51ea0d2e5845889c14336089f0dc3e11de3
+  truncated: false

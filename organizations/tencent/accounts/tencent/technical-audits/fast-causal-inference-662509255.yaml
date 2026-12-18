@@ -1,0 +1,225 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:21:22+00:00'
+evidence_fingerprint: ce9744ff0c4374035ca92f4632a1a9a26870d98ad98097cb667e1b8867d0f21b
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/fast-causal-inference
+  repository_id: 662509255
+  url: https://github.com/Tencent/fast-causal-inference
+  description: It is a high-performance causal inference (statistical model) computing library based on OLAP, which
+    solves the performance bottleneck of the existing statistical model library (R/Python) under big data
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-30T03:10:02Z'
+  stars: 188
+  readme_url: https://github.com/Tencent/fast-causal-inference/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1b6ca000bc6e9d120ca1cc9a1a7873e6a78d4c18
+  manifest_paths:
+  - requirements.txt
+  - docs/Makefile
+  - docker/notebook/Dockerfile
+  - docker/sqlgateway/Dockerfile
+  - src/sql_gateway/calcite/build.gradle.kts
+  - src/sql_gateway/sqlgateway/pom.xml
+  source_files_inspected:
+  - src/package_util/python/causal_inference/bin/build.sh
+  - src/package_util/python/causal_inference/fast_causal_inference/__init__.py
+  - src/package_util/python/causal_inference/fast_causal_inference/common/__init__.py
+  - src/package_util/python/causal_inference/fast_causal_inference/common/context.py
+  repository_tree:
+    status: captured
+    sha: 3e7c31361ceb7b917b9171efc9e59b4ea8b7199f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Fast Causal Inference is Tencent's first open-source causal inference project. It is an OLAP-based high-performance
+    causal inference (statistical model) computing library, which solves the performance bottleneck of existing
+    statistical model libraries (R/Python) under big data, and provides causal inference capabilities for massive
+    data execution in seconds and sub-seconds. At the same time, the threshold for using statistical models is lowered
+    through the SQL language, making it easy to use in production environments. At present, it has supported the
+    causal analysis of WeChat-Search, WeChat-Video-Account and other businesses, greatly improving the work efficiency
+    of data scientists.
+  why_used: It is a high-performance causal inference (statistical model) computing library based on OLAP, which
+    solves the performance bottleneck of the existing statistical model library (R/Python) under big data
+  core_features:
+  - name: ttest based on deltamethod, support CUPED
+    description: ttest based on deltamethod, support CUPED
+    evidence:
+    - 'README.md#The first version already supports the following features:'
+  - name: OLS, 100 million rows of data, sub-second level
+    description: OLS, 100 million rows of data, sub-second level
+    evidence:
+    - 'README.md#The first version already supports the following features:'
+  - name: OLS-based IV, WLS, and other GLS, DID, synthetic control, CUPED, mediation are incubating
+    description: OLS-based IV, WLS, and other GLS, DID, synthetic control, CUPED, mediation are incubating
+    evidence:
+    - 'README.md#The first version already supports the following features:'
+  - name: 'uplift: minute-level calculation of tens of millions of data'
+    description: 'uplift: minute-level calculation of tens of millions of data'
+    evidence:
+    - 'README.md#The first version already supports the following features:'
+  - name: Data simulation frameworks such as bootstrap/permutation are being developed to solve the problem of variance
+      estimation without a displayed solution
+    description: Data simulation frameworks such as bootstrap/permutation are being developed to solve the problem
+      of variance estimation without a displayed solution
+    evidence:
+    - 'README.md#The first version already supports the following features:'
+  technology_stack:
+    languages:
+    - Java
+    - C++
+    - Python
+    - HTML
+    - SCSS
+    - Kotlin
+    - FreeMarker
+    - Shell
+    - Batchfile
+    - Dockerfile
+    - Ruby
+    - CMake
+    - PigLatin
+    - Makefile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - avatica-core
+    - bqplot
+    - clickhouse-jdbc
+    - commons-lang
+    - core
+    - fastjson
+    - gson
+    - guava
+    - ipycanvas
+    - ipyevents
+    - ipyleaflet
+    - ipympl
+    - ipywidgets
+    - jackson-core
+    - junit
+    - jupyterlab
+    - jupyterlab-fasta
+    - jupyterlab-geojson
+    - jupyterlab-language-pack-fr-FR
+    - jupyterlab-language-pack-zh-CN
+    - jupyterlab-night
+    - jupyterlab_miami_nights
+    - jupyterlite-core
+    - jupyterlite-javascript-kernel
+    - jupyterlite-p5-kernel
+    - jupyterlite-pyodide-kernel
+    - linq4j
+    - lombok
+    - mybatis-spring-boot-starter
+    - mysql-connector-j
+    - notebook
+    - okhttp
+    - pagehelper-spring-boot-starter
+    - plotly
+    - protobuf-java
+    - protobuf-java-util
+    - spring-boot-configuration-processor
+    - spring-boot-devtools
+    - spring-boot-maven-plugin
+    - spring-boot-starter-aop
+    - spring-boot-starter-jdbc
+    - spring-boot-starter-parent
+    - spring-boot-starter-test
+    - spring-boot-starter-validation
+    - spring-boot-starter-web
+    - spring-boot-starter-webflux
+    - springdoc-openapi-ui
+    - sql-formatter
+    - sqlgateway
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Docker build configuration
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/package_util/python/causal_inference/bin/build.sh,
+    src/package_util/python/causal_inference/fast_causal_inference/__init__.py, src/package_util/python/causal_inference/fast_causal_inference/common/__init__.py,
+    src/package_util/python/causal_inference/fast_causal_inference/common/context.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/fast-causal-inference/blob/main/README.md
+  path: README.md
+  blob_sha: 1b6ca000bc6e9d120ca1cc9a1a7873e6a78d4c18
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a74793d86adccadcb7e866d34966ca1e50dcd2aa
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
+  retrieved: true
+- type: manifest
+  path: docker/notebook/Dockerfile
+  blob_sha: b73045ad1bf29567239b6f3c6cb72d96fc886ea4
+  retrieved: true
+- type: manifest
+  path: docker/sqlgateway/Dockerfile
+  blob_sha: 58dc77ede0fb1ccea804e65fe1e99d06170a5b21
+  retrieved: true
+- type: manifest
+  path: src/sql_gateway/calcite/build.gradle.kts
+  blob_sha: 677b4aa540f5410176926cc9247248d9a7b0dec5
+  retrieved: true
+- type: manifest
+  path: src/sql_gateway/sqlgateway/pom.xml
+  blob_sha: 5dbff327f4c8bdaf9bfd89415b42e2993a3c4998
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 23021391
+    C++: 1087575
+    Python: 994133
+    HTML: 41099
+    SCSS: 36833
+    Kotlin: 34121
+    FreeMarker: 27126
+    Shell: 25366
+    Batchfile: 5161
+    Dockerfile: 4709
+    Ruby: 2862
+    CMake: 2767
+    PigLatin: 1419
+    Makefile: 638
+    JavaScript: 332
+- type: Git tree
+  status: captured
+  sha: 3e7c31361ceb7b917b9171efc9e59b4ea8b7199f
+  truncated: false
+- type: source_file
+  path: src/package_util/python/causal_inference/bin/build.sh
+  blob_sha: 5faeefb833d2bc0fc6daab3d45cd50ce3fea0e40
+  retrieved: true
+- type: source_file
+  path: src/package_util/python/causal_inference/fast_causal_inference/__init__.py
+  blob_sha: 51d6641acb798f031863a4db335224841e209afc
+  retrieved: true
+- type: source_file
+  path: src/package_util/python/causal_inference/fast_causal_inference/common/__init__.py
+  blob_sha: b35f6150b282edb6232123971e9b80dc14ed9bcd
+  retrieved: true
+- type: source_file
+  path: src/package_util/python/causal_inference/fast_causal_inference/common/context.py
+  blob_sha: 50dbda47552879fdc0cdf1351a619c805a1b60d3
+  retrieved: true

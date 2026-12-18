@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:14:32+00:00'
+evidence_fingerprint: 0c9c90b8e77adb213b637eed703c9bc3e7496fb9573609cc6fe4cb128adf0d7a
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/iac-spec-kit-for-sap-business-ai-platform
+  repository_id: 1334471983
+  url: https://github.com/SAP/iac-spec-kit-for-sap-business-ai-platform
+  description: IaC Spec Kit for SAP Business AI Platform
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T09:40:10Z'
+  stars: 6
+  readme_url: https://github.com/SAP/iac-spec-kit-for-sap-business-ai-platform/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a2ba0eade14f73943a1358a97d43687d3a852220
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - .claude/skills/golang-project-layout/assets/Makefile
+  source_files_inspected:
+  - cmd/sap-iac-eval/main.go
+  - cmd/sap-iac/main.go
+  - cmd/sap-iac/cmd_catalogue.go
+  - cmd/sap-iac/cmd_init.go
+  repository_tree:
+    status: captured
+    sha: 24960d360c32fe301d15eedecd16a34872953ee8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Infrastructure-as-Code Specification Toolkit for SAP Business AI Platform is an open-source CLI tool
+    that will help SAP Business AI Platform administrators and practitioners. The utility is a scaffolding templater
+    that will be used to generate the necessary project structure and skills used by AI agents to help generate
+    IaC (Terraform) configurations for a given account using best practices as recommended by SAP. Users will be
+    able to use the generated skill to create and enhance their IaC scripts for managing their accounts. It will
+    provide an easy entry point for new administrators who may be new to SAP best practices and to following the
+    right approaches when using IaC (Terraform) scripts.
+  why_used: IaC Spec Kit for SAP Business AI Platform
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - HTML
+    - JavaScript
+    - Makefile
+    - PowerShell
+    - Ruby
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - charm.land/lipgloss/v2
+    - github.com/AlecAivazis/survey/v2
+    - github.com/charmbracelet/colorprofile
+    - github.com/charmbracelet/ultraviolet
+    - github.com/charmbracelet/x/ansi
+    - github.com/charmbracelet/x/term
+    - github.com/charmbracelet/x/termios
+    - github.com/charmbracelet/x/windows
+    - github.com/clipperhouse/displaywidth
+    - github.com/clipperhouse/uax29/v2
+    - github.com/dustin/go-humanize
+    - github.com/google/uuid
+    - github.com/inconshreveable/mousetrap
+    - github.com/kballard/go-shellquote
+    - github.com/lucasb-eyer/go-colorful
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-runewidth
+    - github.com/mgutz/ansi
+    - github.com/muesli/cancelreader
+    - github.com/ncruces/go-strftime
+    - github.com/pelletier/go-toml/v2
+    - github.com/remyoudompheng/bigfft
+    - github.com/rivo/uniseg
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/xo/terminfo
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - gopkg.in/yaml.v3
+    - modernc.org/libc
+    - modernc.org/mathutil
+    - modernc.org/memory
+    - modernc.org/sqlite
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/sap-iac-eval/main.go,
+    cmd/sap-iac/main.go, cmd/sap-iac/cmd_catalogue.go, cmd/sap-iac/cmd_init.go'
+  setup_and_usage:
+  - 'Usage: Refer to the Quick Start Guide for instructions to efficiently begin utilizing the Infrastructure-as-Code
+    Specification Toolkit.'
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/iac-spec-kit-for-sap-business-ai-platform/blob/main/README.md
+  path: README.md
+  blob_sha: a2ba0eade14f73943a1358a97d43687d3a852220
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 60bc38ca5d3d42ee9149ee0d5832e0e228b8140c
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 98260748fffdbbc84b70d54e7c54625fc0340c28
+  retrieved: true
+- type: manifest
+  path: .claude/skills/golang-project-layout/assets/Makefile
+  blob_sha: fe51da4be5ac366ef1491a6bea24897bb651ee58
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 200064
+    Python: 89650
+    HTML: 52342
+    JavaScript: 13133
+    Makefile: 3034
+    PowerShell: 2937
+    Ruby: 1588
+    Shell: 333
+- type: Git tree
+  status: captured
+  sha: 24960d360c32fe301d15eedecd16a34872953ee8
+  truncated: false
+- type: source_file
+  path: cmd/sap-iac-eval/main.go
+  blob_sha: 1a4c8f5ce14e2d63c2c06dde38d7e06c768ac27e
+  retrieved: true
+- type: source_file
+  path: cmd/sap-iac/main.go
+  blob_sha: 23ed2aab5d5e683c367ed01fe2e65270c23b3aad
+  retrieved: true
+- type: source_file
+  path: cmd/sap-iac/cmd_catalogue.go
+  blob_sha: 91487849904409afa8eb68e46a8a9ae64df7d337
+  retrieved: true
+- type: source_file
+  path: cmd/sap-iac/cmd_init.go
+  blob_sha: 32c24b6178d7353174561b74b93a40693e3c6aa7
+  retrieved: true

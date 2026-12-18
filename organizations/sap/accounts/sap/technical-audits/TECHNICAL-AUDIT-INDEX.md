@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-18T08:58:26+00:00
+Updated: 2026-12-18T19:33:11+00:00
 
 ## Status counts
 
-- evidence_only: 126
+- evidence_only: 138
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -141,9 +141,21 @@ Updated: 2026-12-18T08:58:26+00:00
 | go-hdb-20491274 | evidence_only | [go-hdb-20491274.md](go-hdb-20491274.md) | [go-hdb-20491274.yaml](go-hdb-20491274.yaml) |
 | guided-answers-extension-473782054 | evidence_only | [guided-answers-extension-473782054.md](guided-answers-extension-473782054.md) | [guided-answers-extension-473782054.yaml](guided-answers-extension-473782054.yaml) |
 | hana-my-thai-star-data-generator-158127677 | evidence_only | [hana-my-thai-star-data-generator-158127677.md](hana-my-thai-star-data-generator-158127677.md) | [hana-my-thai-star-data-generator-158127677.yaml](hana-my-thai-star-data-generator-158127677.yaml) |
+| homebrew-astonish-1301800273 | evidence_only | [homebrew-astonish-1301800273.md](homebrew-astonish-1301800273.md) | [homebrew-astonish-1301800273.yaml](homebrew-astonish-1301800273.yaml) |
 | homebrew-sapmachine-184551799 | evidence_only | [homebrew-sapmachine-184551799.md](homebrew-sapmachine-184551799.md) | [homebrew-sapmachine-184551799.yaml](homebrew-sapmachine-184551799.yaml) |
+| hr-request-data-set-586836808 | evidence_only | [hr-request-data-set-586836808.md](hr-request-data-set-586836808.md) | [hr-request-data-set-586836808.yaml](hr-request-data-set-586836808.yaml) |
+| hybris-commerce-eclipse-plugin-76877431 | evidence_only | [hybris-commerce-eclipse-plugin-76877431.md](hybris-commerce-eclipse-plugin-76877431.md) | [hybris-commerce-eclipse-plugin-76877431.yaml](hybris-commerce-eclipse-plugin-76877431.yaml) |
+| iac-spec-kit-for-sap-business-ai-platform-1334471983 | evidence_only | [iac-spec-kit-for-sap-business-ai-platform-1334471983.md](iac-spec-kit-for-sap-business-ai-platform-1334471983.md) | [iac-spec-kit-for-sap-business-ai-platform-1334471983.yaml](iac-spec-kit-for-sap-business-ai-platform-1334471983.yaml) |
+| image-mapper-652953284 | evidence_only | [image-mapper-652953284.md](image-mapper-652953284.md) | [image-mapper-652953284.yaml](image-mapper-652953284.yaml) |
+| image-mapper-cop-652953992 | evidence_only | [image-mapper-cop-652953992.md](image-mapper-cop-652953992.md) | [image-mapper-cop-652953992.yaml](image-mapper-cop-652953992.yaml) |
+| image-mapper-helm-652953976 | evidence_only | [image-mapper-helm-652953976.md](image-mapper-helm-652953976.md) | [image-mapper-helm-652953976.yaml](image-mapper-helm-652953976.yaml) |
 | infrabox-126344645 | evidence_only | [infrabox-126344645.md](infrabox-126344645.md) | [infrabox-126344645.yaml](infrabox-126344645.yaml) |
 | infrabox-cli-129266255 | evidence_only | [infrabox-cli-129266255.md](infrabox-cli-129266255.md) | [infrabox-cli-129266255.yaml](infrabox-cli-129266255.yaml) |
+| invoke-plugin-for-pylint-630470497 | evidence_only | [invoke-plugin-for-pylint-630470497.md](invoke-plugin-for-pylint-630470497.md) | [invoke-plugin-for-pylint-630470497.yaml](invoke-plugin-for-pylint-630470497.yaml) |
+| invoke-plugin-for-sphinx-614273436 | evidence_only | [invoke-plugin-for-sphinx-614273436.md](invoke-plugin-for-sphinx-614273436.md) | [invoke-plugin-for-sphinx-614273436.yaml](invoke-plugin-for-sphinx-614273436.yaml) |
+| java-integration-for-sap-mobile-services-495759712 | evidence_only | [java-integration-for-sap-mobile-services-495759712.md](java-integration-for-sap-mobile-services-495759712.md) | [java-integration-for-sap-mobile-services-495759712.yaml](java-integration-for-sap-mobile-services-495759712.yaml) |
+| jcomigrationhelperplugin-53429784 | evidence_only | [jcomigrationhelperplugin-53429784.md](jcomigrationhelperplugin-53429784.md) | [jcomigrationhelperplugin-53429784.yaml](jcomigrationhelperplugin-53429784.yaml) |
+| jenkins-library-107318996 | evidence_only | [jenkins-library-107318996.md](jenkins-library-107318996.md) | [jenkins-library-107318996.yaml](jenkins-library-107318996.yaml) |
 | sapmachine-110605490 | evidence_only | [sapmachine-110605490.md](sapmachine-110605490.md) | [sapmachine-110605490.yaml](sapmachine-110605490.yaml) |
 | sapmachine-infrastructure-112484587 | evidence_only | [sapmachine-infrastructure-112484587.md](sapmachine-infrastructure-112484587.md) | [sapmachine-infrastructure-112484587.yaml](sapmachine-infrastructure-112484587.yaml) |
 | stars-895962779 | manual_reviewed | [stars-895962779.md](stars-895962779.md) | [stars-895962779.yaml](stars-895962779.yaml) |

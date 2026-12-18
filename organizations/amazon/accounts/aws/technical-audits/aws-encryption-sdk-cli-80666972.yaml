@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:24:03+00:00'
+evidence_fingerprint: 8ac148760947f886c4e4ee4801b134a898ebda9c82e0f561fd4b58306c3010fb
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-encryption-sdk-cli
+  repository_id: 80666972
+  url: https://github.com/aws/aws-encryption-sdk-cli
+  description: CLI wrapper around aws-encryption-sdk-python
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T12:32:13Z'
+  stars: 82
+  readme_url: https://github.com/aws/aws-encryption-sdk-cli/blob/master/README.rst
+  readme_path: README.rst
+  readme_sha: 57c68e22098ea8233f0564be808ab89541d24927
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - api_compatibility_tests/requirements.txt
+  - api_compatibility_tests/setup.py
+  - examples/requirements.txt
+  - examples/setup.py
+  source_files_inspected:
+  - api_compatibility_tests/src/awses_cli_api_compatibility_tests/__init__.py
+  - src/aws_encryption_sdk_cli/__init__.py
+  - src/aws_encryption_sdk_cli/compatability.py
+  - src/aws_encryption_sdk_cli/exceptions.py
+  repository_tree:
+    status: captured
+    sha: c890426e50f329b908e73bb268c5262e5c61fe3b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: aws-encryption-sdk-cli
+  why_used: CLI wrapper around aws-encryption-sdk-python
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - attrs
+    - aws-encryption-sdk
+    - aws-encryption-sdk-cli
+    - base64io
+    - setuptools
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api_compatibility_tests/src/awses_cli_api_compatibility_tests/__init__.py,
+    src/aws_encryption_sdk_cli/__init__.py, src/aws_encryption_sdk_cli/compatability.py, src/aws_encryption_sdk_cli/exceptions.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-encryption-sdk-cli/blob/master/README.rst
+  path: README.rst
+  blob_sha: 57c68e22098ea8233f0564be808ab89541d24927
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 7f3807d70966dd91e7e2ae204aaf97249692d18e
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 29c21a4cb8df9039c785c482c35f906069119b74
+  retrieved: true
+- type: manifest
+  path: api_compatibility_tests/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: api_compatibility_tests/setup.py
+  blob_sha: 3b2cd33998dd91320f5b0272b2f433e37038337f
+  retrieved: true
+- type: manifest
+  path: examples/requirements.txt
+  blob_sha: 2d3a333b6a65ecf71ad40e3fcea40c0110a88d18
+  retrieved: true
+- type: manifest
+  path: examples/setup.py
+  blob_sha: 8692980f5d28389704bd86854fe1ab6c68247fd3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 295230
+- type: Git tree
+  status: captured
+  sha: c890426e50f329b908e73bb268c5262e5c61fe3b
+  truncated: false
+- type: source_file
+  path: api_compatibility_tests/src/awses_cli_api_compatibility_tests/__init__.py
+  blob_sha: d538f87eda4d5e9fa7212436afbc220d0107266f
+  retrieved: true
+- type: source_file
+  path: src/aws_encryption_sdk_cli/__init__.py
+  blob_sha: 115cff65530e8735639c116ba3f6b702d8ddbdf9
+  retrieved: true
+- type: source_file
+  path: src/aws_encryption_sdk_cli/compatability.py
+  blob_sha: fa1df9f08c7faa480173177541be1fd5d8de18c8
+  retrieved: true
+- type: source_file
+  path: src/aws_encryption_sdk_cli/exceptions.py
+  blob_sha: 467793299eb2dfc6897ea77cea43ebd4a603d8a4
+  retrieved: true

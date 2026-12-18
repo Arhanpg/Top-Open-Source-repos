@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T19:10:28+00:00'
+evidence_fingerprint: 8d4d0287ad9d058b27b5cd9206635726ebf5075788a7dade931eb114df061e56
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/openui5-fhir-sample-app
+  repository_id: 196280563
+  url: https://github.com/SAP-samples/openui5-fhir-sample-app
+  description: Sample app demonstrating the use of the openui5-fhir open source project.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-11T06:02:58Z'
+  stars: 14
+  readme_url: https://github.com/SAP-samples/openui5-fhir-sample-app/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c852f7e5aef52f3128eba6acc864ddd7564a42ae
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - webapp/Component.js
+  - webapp/controller/App.controller.js
+  - webapp/controller/Home.controller.js
+  - webapp/controller/Organizations.controller.js
+  repository_tree:
+    status: captured
+    sha: a3cb622868a0b49e70a033553305d1123f48805c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project describes how to use the famous *OpenUI5-FHIR* project to build beautiful Fiori look and
+    feel UI5 applications based on services using the FHIR® protocol.
+  why_used: Sample app demonstrating the use of the openui5-fhir open source project.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@ui5/cli'
+    - local-web-server
+    - openui5-fhir
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: webapp/Component.js,
+    webapp/controller/App.controller.js, webapp/controller/Home.controller.js, webapp/controller/Organizations.controller.js'
+  setup_and_usage:
+  - 'Getting started: To run the application execute following steps:'
+  - 'Getting started: 1. Clone the repository'
+  - 'Getting started: 2. Open a command prompt/bash'
+  - 'Getting started: 3. Navigate to the repository-folder'
+  - 'Getting started: 4. Execute npm install'
+  - 'Getting started: 5. Execute npm run serve'
+  - 'Getting started: 6. Open a browser on http://localhost:8080/index.html'
+  limitations:
+  - 'Known Issues: The list of current issues is available here.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/openui5-fhir-sample-app/blob/main/README.md
+  path: README.md
+  blob_sha: c852f7e5aef52f3128eba6acc864ddd7564a42ae
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 266e38b5989c097f66231e88276052ed06a96e78
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 11201
+    HTML: 753
+- type: Git tree
+  status: captured
+  sha: a3cb622868a0b49e70a033553305d1123f48805c
+  truncated: false
+- type: source_file
+  path: webapp/Component.js
+  blob_sha: 7d3a8f642a68beb191c94d3f01a4d7205ead0d50
+  retrieved: true
+- type: source_file
+  path: webapp/controller/App.controller.js
+  blob_sha: 4c2613a7ab50ff39aedb6070a3aaf3ab25e668df
+  retrieved: true
+- type: source_file
+  path: webapp/controller/Home.controller.js
+  blob_sha: 2c0f38c857770b836431fcfd23d40a0d0d474c16
+  retrieved: true
+- type: source_file
+  path: webapp/controller/Organizations.controller.js
+  blob_sha: 4b4fa219e71386b3e342cf245b2c7cb506d2650f
+  retrieved: true

@@ -1,11 +1,11 @@
 # Technical audits — google
 
-Updated: 2026-12-18T08:58:22+00:00
+Updated: 2026-12-18T19:33:08+00:00
 
 ## Status counts
 
-- evidence_only: 210
-- insufficient_evidence: 2
+- evidence_only: 222
+- insufficient_evidence: 3
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -141,7 +141,20 @@ Updated: 2026-12-18T08:58:22+00:00
 | android-studio-check-40154625 | insufficient_evidence | [android-studio-check-40154625.md](android-studio-check-40154625.md) | [android-studio-check-40154625.yaml](android-studio-check-40154625.yaml) |
 | android-system-key-verifier-1146278988 | evidence_only | [android-system-key-verifier-1146278988.md](android-system-key-verifier-1146278988.md) | [android-system-key-verifier-1146278988.yaml](android-system-key-verifier-1146278988.yaml) |
 | android-telecq-1236909541 | evidence_only | [android-telecq-1236909541.md](android-telecq-1236909541.md) | [android-telecq-1236909541.yaml](android-telecq-1236909541.yaml) |
+| android-uiconductor-169322290 | evidence_only | [android-uiconductor-169322290.md](android-uiconductor-169322290.md) | [android-uiconductor-169322290.yaml](android-uiconductor-169322290.yaml) |
+| android-wear-stitch-script-91617355 | evidence_only | [android-wear-stitch-script-91617355.md](android-wear-stitch-script-91617355.md) | [android-wear-stitch-script-91617355.yaml](android-wear-stitch-script-91617355.yaml) |
+| androiddevicesjs-266648041 | evidence_only | [androiddevicesjs-266648041.md](androiddevicesjs-266648041.md) | [androiddevicesjs-266648041.yaml](androiddevicesjs-266648041.yaml) |
 | androidforegroundcompat-214567896 | manual_reviewed | [androidforegroundcompat-214567896.md](androidforegroundcompat-214567896.md) | [androidforegroundcompat-214567896.yaml](androidforegroundcompat-214567896.yaml) |
+| androidxr-unreal-vendor-plugin-1219425117 | insufficient_evidence | [androidxr-unreal-vendor-plugin-1219425117.md](androidxr-unreal-vendor-plugin-1219425117.md) | [androidxr-unreal-vendor-plugin-1219425117.yaml](androidxr-unreal-vendor-plugin-1219425117.yaml) |
+| angle-23355681 | evidence_only | [angle-23355681.md](angle-23355681.md) | [angle-23355681.yaml](angle-23355681.yaml) |
+| angular-a11y-workshop-144638642 | evidence_only | [angular-a11y-workshop-144638642.md](angular-a11y-workshop-144638642.md) | [angular-a11y-workshop-144638642.yaml](angular-a11y-workshop-144638642.yaml) |
+| angular-cli-104838745 | evidence_only | [angular-cli-104838745.md](angular-cli-104838745.md) | [angular-cli-104838745.yaml](angular-cli-104838745.yaml) |
+| angular-directed-graph-313203890 | evidence_only | [angular-directed-graph-313203890.md](angular-directed-graph-313203890.md) | [angular-directed-graph-313203890.yaml](angular-directed-graph-313203890.yaml) |
+| angular-node-bind-dart-15144758 | evidence_only | [angular-node-bind-dart-15144758.md](angular-node-bind-dart-15144758.md) | [angular-node-bind-dart-15144758.yaml](angular-node-bind-dart-15144758.yaml) |
+| angular-sticky-element-97267882 | evidence_only | [angular-sticky-element-97267882.md](angular-sticky-element-97267882.md) | [angular-sticky-element-97267882.yaml](angular-sticky-element-97267882.yaml) |
+| anneal-1470611610 | evidence_only | [anneal-1470611610.md](anneal-1470611610.md) | [anneal-1470611610.yaml](anneal-1470611610.yaml) |
+| anonymous-counting-tokens-629481008 | evidence_only | [anonymous-counting-tokens-629481008.md](anonymous-counting-tokens-629481008.md) | [anonymous-counting-tokens-629481008.yaml](anonymous-counting-tokens-629481008.yaml) |
+| anonymous-tokens-611869821 | evidence_only | [anonymous-tokens-611869821.md](anonymous-tokens-611869821.md) | [anonymous-tokens-611869821.yaml](anonymous-tokens-611869821.yaml) |
 | appspeedindex-27512198 | evidence_only | [appspeedindex-27512198.md](appspeedindex-27512198.md) | [appspeedindex-27512198.yaml](appspeedindex-27512198.yaml) |
 | appupdatetrackerlib-51965847 | evidence_only | [appupdatetrackerlib-51965847.md](appupdatetrackerlib-51965847.md) | [appupdatetrackerlib-51965847.yaml](appupdatetrackerlib-51965847.yaml) |
 | arc-gen-920759800 | evidence_only | [arc-gen-920759800.md](arc-gen-920759800.md) | [arc-gen-920759800.yaml](arc-gen-920759800.yaml) |

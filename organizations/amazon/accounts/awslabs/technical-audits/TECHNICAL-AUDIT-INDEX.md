@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-18T08:58:18+00:00
+Updated: 2026-12-18T19:33:12+00:00
 
 ## Status counts
 
-- evidence_only: 193
+- evidence_only: 205
 
 ## Repository dossiers
 
@@ -169,6 +169,18 @@ Updated: 2026-12-18T08:58:18+00:00
 | athena-glue-service-logs-134778020 | evidence_only | [athena-glue-service-logs-134778020.md](athena-glue-service-logs-134778020.md) | [athena-glue-service-logs-134778020.yaml](athena-glue-service-logs-134778020.yaml) |
 | atlearn-542218759 | evidence_only | [atlearn-542218759.md](atlearn-542218759.md) | [atlearn-542218759.yaml](atlearn-542218759.yaml) |
 | attribution-gen-623152538 | evidence_only | [attribution-gen-623152538.md](attribution-gen-623152538.md) | [attribution-gen-623152538.yaml](attribution-gen-623152538.yaml) |
+| aurora-dsql-connectors-1140883558 | evidence_only | [aurora-dsql-connectors-1140883558.md](aurora-dsql-connectors-1140883558.md) | [aurora-dsql-connectors-1140883558.yaml](aurora-dsql-connectors-1140883558.yaml) |
+| aurora-dsql-dbeaver-plugin-1113251275 | evidence_only | [aurora-dsql-dbeaver-plugin-1113251275.md](aurora-dsql-dbeaver-plugin-1113251275.md) | [aurora-dsql-dbeaver-plugin-1113251275.yaml](aurora-dsql-dbeaver-plugin-1113251275.yaml) |
+| aurora-dsql-django-878591019 | evidence_only | [aurora-dsql-django-878591019.md](aurora-dsql-django-878591019.md) | [aurora-dsql-django-878591019.yaml](aurora-dsql-django-878591019.yaml) |
+| aurora-dsql-hibernate-979641587 | evidence_only | [aurora-dsql-hibernate-979641587.md](aurora-dsql-hibernate-979641587.md) | [aurora-dsql-hibernate-979641587.yaml](aurora-dsql-hibernate-979641587.yaml) |
+| aurora-dsql-jdbc-connector-1020392002 | evidence_only | [aurora-dsql-jdbc-connector-1020392002.md](aurora-dsql-jdbc-connector-1020392002.md) | [aurora-dsql-jdbc-connector-1020392002.yaml](aurora-dsql-jdbc-connector-1020392002.yaml) |
+| aurora-dsql-nodejs-connector-1077900516 | evidence_only | [aurora-dsql-nodejs-connector-1077900516.md](aurora-dsql-nodejs-connector-1077900516.md) | [aurora-dsql-nodejs-connector-1077900516.yaml](aurora-dsql-nodejs-connector-1077900516.yaml) |
+| aurora-dsql-orms-1140885322 | evidence_only | [aurora-dsql-orms-1140885322.md](aurora-dsql-orms-1140885322.md) | [aurora-dsql-orms-1140885322.yaml](aurora-dsql-orms-1140885322.yaml) |
+| aurora-dsql-php-pdo-pgsql-1205304432 | evidence_only | [aurora-dsql-php-pdo-pgsql-1205304432.md](aurora-dsql-php-pdo-pgsql-1205304432.md) | [aurora-dsql-php-pdo-pgsql-1205304432.yaml](aurora-dsql-php-pdo-pgsql-1205304432.yaml) |
+| aurora-dsql-python-connector-1077901978 | evidence_only | [aurora-dsql-python-connector-1077901978.md](aurora-dsql-python-connector-1077901978.md) | [aurora-dsql-python-connector-1077901978.yaml](aurora-dsql-python-connector-1077901978.yaml) |
+| aurora-dsql-sqlalchemy-982335097 | evidence_only | [aurora-dsql-sqlalchemy-982335097.md](aurora-dsql-sqlalchemy-982335097.md) | [aurora-dsql-sqlalchemy-982335097.yaml](aurora-dsql-sqlalchemy-982335097.yaml) |
+| aurora-dsql-starter-kit-1113325940 | evidence_only | [aurora-dsql-starter-kit-1113325940.md](aurora-dsql-starter-kit-1113325940.md) | [aurora-dsql-starter-kit-1113325940.yaml](aurora-dsql-starter-kit-1113325940.yaml) |
+| aurora-dsql-tools-1115456731 | evidence_only | [aurora-dsql-tools-1115456731.md](aurora-dsql-tools-1115456731.md) | [aurora-dsql-tools-1115456731.yaml](aurora-dsql-tools-1115456731.yaml) |
 | autocorrode-957787612 | evidence_only | [autocorrode-957787612.md](autocorrode-957787612.md) | [autocorrode-957787612.yaml](autocorrode-957787612.yaml) |
 | autohelix-1292818025 | evidence_only | [autohelix-1292818025.md](autohelix-1292818025.md) | [autohelix-1292818025.yaml](autohelix-1292818025.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
