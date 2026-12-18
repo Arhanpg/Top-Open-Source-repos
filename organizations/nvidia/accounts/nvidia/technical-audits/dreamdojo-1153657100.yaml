@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-01T09:05:18+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T19:28:00+05:30'
+manual_reviewed_at: '2026-12-18T19:28:00+05:30'
 evidence_fingerprint: eee4a5a06a38d69337a91c5feca011b7b40b92ca5bd25aafe0675b7ad4a3939b
 repository_metadata:
   company: NVIDIA
@@ -146,6 +147,21 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected upstream documentation, licence/security guidance, manifests and implementation files were inspected manually; this is not an exhaustive repository-wide audit.'
+  execution: 'No local build, tests, runtime, deployment, model inference/training, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'DreamDojo is an interactive robot world model trained on large-scale human egocentric video; README describes a 44,000-hour pretraining dataset and 2B/14B model checkpoints.'
+    - 'The project releases pretraining/post-training code and a video/action inference pipeline; README reports distilled interactive generation at 10 FPS for over one minute as an upstream result.'
+    - 'Root Docker uses an NVIDIA CUDA 12.8.1 cuDNN development image on Ubuntu 24.04; pyproject defines optional CUDA/PyTorch extras and uv.lock pins dependency resolution.'
+    - 'The inference pipeline accepts model experiment/checkpoint path, an S3 credential-file path and context-parallel size, initializing distributed processing when that size exceeds one.'
+    - 'Source code is Apache-2.0, but externally hosted checkpoints and datasets need separate provenance/licence verification.'
+  limitations:
+    - 'Model weights/dataset are linked from external hosting; their licence and acceptable-use terms are separate from source code.'
+    - 'Multi-GPU context parallelism, CUDA compatibility and 2B/14B checkpoint size create substantial compute/storage requirements.'
+    - 'Robot/world-model predictions are research outputs, not a certified safety controller; physical execution requires independent validation and interlocks.'
+    - 'No checkpoint download, GPU inference, video generation, model training or robot deployment was performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/DreamDojo/blob/main/README.md
@@ -202,3 +218,33 @@ evidence_sources:
   path: bin/uv_lock.sh
   blob_sha: 6d831ed229879a5ed42a649b5874efd79d5a6d04
   retrieved: true
+  - type: README
+    url: 'https://github.com/NVIDIA/DreamDojo/blob/main/README.md'
+    path: 'README.md'
+    blob_sha: '697880c51b19451cb2a7a4db83bbc75633b57dae'
+    retrieved: true
+  - type: license
+    url: 'https://github.com/NVIDIA/DreamDojo/blob/main/LICENSE'
+    path: 'LICENSE'
+    blob_sha: '4c9ad980682246bd6ab0d2bae82232be6dbdcbd4'
+    retrieved: true
+  - type: manifest
+    url: 'https://github.com/NVIDIA/DreamDojo/blob/main/pyproject.toml'
+    path: 'pyproject.toml'
+    blob_sha: 'd107b22bf6c5abcd7cad63ab2c146b5939ff521a'
+    retrieved: true
+  - type: manifest
+    url: 'https://github.com/NVIDIA/DreamDojo/blob/main/Dockerfile'
+    path: 'Dockerfile'
+    blob_sha: 'c80af79df74be43dccf5571d526181819e3e51db'
+    retrieved: true
+  - type: manifest
+    url: 'https://github.com/NVIDIA/DreamDojo/blob/main/uv.lock'
+    path: 'uv.lock'
+    blob_sha: 'c5f6a21aa92ee5830b96688038fc160add516d64'
+    retrieved: true
+  - type: source_file
+    url: 'https://github.com/NVIDIA/DreamDojo/blob/main/cosmos_predict2/_src/predict2/action/inference/inference_pipeline.py'
+    path: 'cosmos_predict2/_src/predict2/action/inference/inference_pipeline.py'
+    blob_sha: 'add2bdd764052afd278b536b1ede635d1079733a'
+    retrieved: true
