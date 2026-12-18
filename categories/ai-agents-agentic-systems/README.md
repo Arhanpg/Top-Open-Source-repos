@@ -1,12 +1,12 @@
 # AI Agents and Agentic Systems
 
-**Repositories in this category:** 18  
+**Repositories in this category:** 22  
 **Static report-audited dossiers:** 6  
-**Batch 2 manually verified:** 12  
+**Batch 2 manually verified:** 16  
 **README-only reviews:** 0  
 **README pending:** 0
 
-Each repository has an individual Markdown dossier. The six Batch 1 static report-audited dossiers remain unchanged. The other twelve candidates have now received manual Batch 2 reviews using upstream README, source/manifest and license evidence. These are static reviews; no runtime execution, agent task or benchmark is implied.
+Each repository has an individual Markdown dossier. The six Batch 1 static report-audited dossiers remain unchanged. The other sixteen candidates have now received manual Batch 2 reviews using upstream README, source/manifest and license evidence. These are static reviews; no runtime execution, agent task or benchmark is implied.
 
 | Repository | Subcategory | Status |
 |---|---|---|
@@ -22,9 +22,13 @@ Each repository has an individual Markdown dossier. The six Batch 1 static repor
 | [openclaw/openclaw](agent-platforms/openclaw__openclaw.md) | agent-platforms | Batch 2 manual audit |
 | [langbot-app/LangBot](agent-platforms/langbot-app__LangBot.md) | agent-platforms | New discovery; source-backed manual review |
 | [stablyai/orca](agent-platforms/stablyai__orca.md) | agent-platforms | New discovery; source-backed manual review |
+| [walidboulanouar/freefall](agent-platforms/walidboulanouar__freefall.md) | agent-platforms | New discovery; source-backed manual review |
+| [NousResearch/hermes-agent](agent-platforms/NousResearch__hermes-agent.md) | agent-platforms | New discovery; source-backed manual review |
+| [hindsightai/hindsight](agent-memory/hindsightai__hindsight.md) | agent-memory | New discovery; source-backed manual review |
 | [google-labs-code/stitch-skills](agent-skills/google-labs-code__stitch-skills.md) | agent-skills | Batch 2 manual audit |
 | [mvanhorn/last30days-skill](agent-skills/mvanhorn__last30days-skill.md) | agent-skills | Batch 2 manual audit |
 | [obra/superpowers](agent-skills/obra__superpowers.md) | agent-skills | Batch 2 manual audit |
 | [hkuds/cli-anything](agent-tools/hkuds__cli-anything.md) | agent-tools | Static report audit (55) |
+| [wrong-nebula/sculta](agent-tools/wrong-nebula__sculta.md) | agent-tools | New discovery; source-backed manual review |
 | [strands-labs/robots](robotic-agents/strands-labs__robots.md) | robotic-agents | Batch 2 manual audit |
 | [nautechsystems/nautilus_agents](trading-agents/nautechsystems__nautilus_agents.md) | trading-agents | Batch 2 manual audit (early alpha) |

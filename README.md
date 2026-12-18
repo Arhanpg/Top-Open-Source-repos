@@ -33,7 +33,7 @@ This is the cross-company discovery index. Each domain page lists repository dos
 
 | Technical domain | Repository dossiers |
 |---|---:|
-| [AI Agents & Agentic Systems](categories/ai-agents-agentic-systems/README.md) | 18 |
+| [AI Agents & Agentic Systems](categories/ai-agents-agentic-systems/README.md) | 22 |
 | [AI Automation & Workflows](categories/ai-automation-workflows/README.md) | 17 |
 | [AI Coding & Software Engineering](categories/ai-coding-software-engineering/README.md) | 16 |
 | [AI & Machine Learning](categories/ai-machine-learning/README.md) | 12 |
