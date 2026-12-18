@@ -1,11 +1,11 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-18T20:12:00+05:30
+Updated: 2026-12-18T18:53:00+05:30
 
 ## Status counts
 
-- evidence_only: 145
-- manual_reviewed: 32
+- evidence_only: 139
+- manual_reviewed: 38
 
 ## Repository dossiers
 
@@ -19,7 +19,7 @@ Updated: 2026-12-18T20:12:00+05:30
 | ace-807798281 | evidence_only | [ace-807798281.md](ace-807798281.md) | [ace-807798281.yaml](ace-807798281.yaml) |
 | ada-spark-tools-1322655094 | evidence_only | [ada-spark-tools-1322655094.md](ada-spark-tools-1322655094.md) | [ada-spark-tools-1322655094.yaml](ada-spark-tools-1322655094.yaml) |
 | adlr-131557694 | evidence_only | [adlr-131557694.md](adlr-131557694.md) | [adlr-131557694.yaml](adlr-131557694.yaml) |
-| aerial-cuda-accelerated-ran-1080750691 | evidence_only | [aerial-cuda-accelerated-ran-1080750691.md](aerial-cuda-accelerated-ran-1080750691.md) | [aerial-cuda-accelerated-ran-1080750691.yaml](aerial-cuda-accelerated-ran-1080750691.yaml) |
+| aerial-cuda-accelerated-ran-1080750691 | manual_reviewed | [aerial-cuda-accelerated-ran-1080750691.md](aerial-cuda-accelerated-ran-1080750691.md) | [aerial-cuda-accelerated-ran-1080750691.yaml](aerial-cuda-accelerated-ran-1080750691.yaml) |
 | aerial-framework-1108809755 | evidence_only | [aerial-framework-1108809755.md](aerial-framework-1108809755.md) | [aerial-framework-1108809755.yaml](aerial-framework-1108809755.yaml) |
 | ai-factory-operations-agent-1266698124 | evidence_only | [ai-factory-operations-agent-1266698124.md](ai-factory-operations-agent-1266698124.md) | [ai-factory-operations-agent-1266698124.yaml](ai-factory-operations-agent-1266698124.yaml) |
 | amgx-105789598 | manual_reviewed | [amgx-105789598.md](amgx-105789598.md) | [amgx-105789598.yaml](amgx-105789598.yaml) |
@@ -44,7 +44,7 @@ Updated: 2026-12-18T20:12:00+05:30
 | dali-135768037 | manual_reviewed | [dali-135768037.md](dali-135768037.md) | [dali-135768037.yaml](dali-135768037.yaml) |
 | dali-deps-348020227 | evidence_only | [dali-deps-348020227.md](dali-deps-348020227.md) | [dali-deps-348020227.yaml](dali-deps-348020227.yaml) |
 | dali-extra-153647177 | evidence_only | [dali-extra-153647177.md](dali-extra-153647177.md) | [dali-extra-153647177.yaml](dali-extra-153647177.yaml) |
-| dataset-synthesizer-139643430 | evidence_only | [dataset-synthesizer-139643430.md](dataset-synthesizer-139643430.md) | [dataset-synthesizer-139643430.yaml](dataset-synthesizer-139643430.yaml) |
+| dataset-synthesizer-139643430 | manual_reviewed | [dataset-synthesizer-139643430.md](dataset-synthesizer-139643430.md) | [dataset-synthesizer-139643430.yaml](dataset-synthesizer-139643430.yaml) |
 | dataset-utilities-140768571 | evidence_only | [dataset-utilities-140768571.md](dataset-utilities-140768571.md) | [dataset-utilities-140768571.yaml](dataset-utilities-140768571.yaml) |
 | dcgm-321811880 | manual_reviewed | [dcgm-321811880.md](dcgm-321811880.md) | [dcgm-321811880.yaml](dcgm-321811880.yaml) |
 | deep-learning-accelerator-sw-576345374 | evidence_only | [deep-learning-accelerator-sw-576345374.md](deep-learning-accelerator-sw-576345374.md) | [deep-learning-accelerator-sw-576345374.yaml](deep-learning-accelerator-sw-576345374.yaml) |
@@ -71,7 +71,7 @@ Updated: 2026-12-18T20:12:00+05:30
 | gmat-465077362 | evidence_only | [gmat-465077362.md](gmat-465077362.md) | [gmat-465077362.yaml](gmat-465077362.yaml) |
 | gpupowertest-500521872 | evidence_only | [gpupowertest-500521872.md](gpupowertest-500521872.md) | [gpupowertest-500521872.yaml](gpupowertest-500521872.yaml) |
 | gpustresstest-314058168 | evidence_only | [gpustresstest-314058168.md](gpustresstest-314058168.md) | [gpustresstest-314058168.yaml](gpustresstest-314058168.yaml) |
-| gr00t-dreams-999149797 | evidence_only | [gr00t-dreams-999149797.md](gr00t-dreams-999149797.md) | [gr00t-dreams-999149797.yaml](gr00t-dreams-999149797.yaml) |
+| gr00t-dreams-999149797 | manual_reviewed | [gr00t-dreams-999149797.md](gr00t-dreams-999149797.md) | [gr00t-dreams-999149797.yaml](gr00t-dreams-999149797.yaml) |
 | graphqsat-304430716 | evidence_only | [graphqsat-304430716.md](graphqsat-304430716.md) | [graphqsat-304430716.yaml](graphqsat-304430716.yaml) |
 | greenlit-1197020770 | evidence_only | [greenlit-1197020770.md](greenlit-1197020770.md) | [greenlit-1197020770.yaml](greenlit-1197020770.yaml) |
 | gtc-2021-a31202-code-426425282 | evidence_only | [gtc-2021-a31202-code-426425282.md](gtc-2021-a31202-code-426425282.md) | [gtc-2021-a31202-code-426425282.yaml](gtc-2021-a31202-code-426425282.yaml) |
@@ -112,7 +112,7 @@ Updated: 2026-12-18T20:12:00+05:30
 | nemo-retriever-846145923 | manual_reviewed | [nemo-retriever-846145923.md](nemo-retriever-846145923.md) | [nemo-retriever-846145923.yaml](nemo-retriever-846145923.yaml) |
 | nemo-speech-cpp-1301504857 | evidence_only | [nemo-speech-cpp-1301504857.md](nemo-speech-cpp-1301504857.md) | [nemo-speech-cpp-1301504857.yaml](nemo-speech-cpp-1301504857.yaml) |
 | nemo-speech-data-processor-561873538 | evidence_only | [nemo-speech-data-processor-561873538.md](nemo-speech-data-processor-561873538.md) | [nemo-speech-data-processor-561873538.yaml](nemo-speech-data-processor-561873538.yaml) |
-| nemo-text-processing-561932404 | evidence_only | [nemo-text-processing-561932404.md](nemo-text-processing-561932404.md) | [nemo-text-processing-561932404.yaml](nemo-text-processing-561932404.yaml) |
+| nemo-text-processing-561932404 | manual_reviewed | [nemo-text-processing-561932404.md](nemo-text-processing-561932404.md) | [nemo-text-processing-561932404.yaml](nemo-text-processing-561932404.yaml) |
 | nemoclaw-1182547092 | manual_reviewed | [nemoclaw-1182547092.md](nemoclaw-1182547092.md) | [nemoclaw-1182547092.yaml](nemoclaw-1182547092.yaml) |
 | nemotron-cortexa-1025051196 | evidence_only | [nemotron-cortexa-1025051196.md](nemotron-cortexa-1025051196.md) | [nemotron-cortexa-1025051196.yaml](nemotron-cortexa-1025051196.yaml) |
 | nomos-1246889904 | evidence_only | [nomos-1246889904.md](nomos-1246889904.md) | [nomos-1246889904.yaml](nomos-1246889904.yaml) |
@@ -129,7 +129,7 @@ Updated: 2026-12-18T20:12:00+05:30
 | nvplsamples-719181722 | evidence_only | [nvplsamples-719181722.md](nvplsamples-719181722.md) | [nvplsamples-719181722.yaml](nvplsamples-719181722.yaml) |
 | nvsentinel-1057960049 | manual_reviewed | [nvsentinel-1057960049.md](nvsentinel-1057960049.md) | [nvsentinel-1057960049.yaml](nvsentinel-1057960049.yaml) |
 | nvsm-189448307 | evidence_only | [nvsm-189448307.md](nvsm-189448307.md) | [nvsm-189448307.yaml](nvsm-189448307.yaml) |
-| nvtx-249518217 | evidence_only | [nvtx-249518217.md](nvtx-249518217.md) | [nvtx-249518217.yaml](nvtx-249518217.yaml) |
+| nvtx-249518217 | manual_reviewed | [nvtx-249518217.md](nvtx-249518217.md) | [nvtx-249518217.yaml](nvtx-249518217.yaml) |
 | o-ran-archive-409711853 | evidence_only | [o-ran-archive-409711853.md](o-ran-archive-409711853.md) | [o-ran-archive-409711853.yaml](o-ran-archive-409711853.yaml) |
 | openenterpriseriskmanagementguidance-1415185139 | evidence_only | [openenterpriseriskmanagementguidance-1415185139.md](openenterpriseriskmanagementguidance-1415185139.md) | [openenterpriseriskmanagementguidance-1415185139.yaml](openenterpriseriskmanagementguidance-1415185139.yaml) |
 | openseq2seq-102903563 | evidence_only | [openseq2seq-102903563.md](openseq2seq-102903563.md) | [openseq2seq-102903563.yaml](openseq2seq-102903563.yaml) |
@@ -177,7 +177,7 @@ Updated: 2026-12-18T20:12:00+05:30
 | tensorrt-model-connect-1216320259 | evidence_only | [tensorrt-model-connect-1216320259.md](tensorrt-model-connect-1216320259.md) | [tensorrt-model-connect-1216320259.yaml](tensorrt-model-connect-1216320259.yaml) |
 | tensorrt-rtx-997005405 | evidence_only | [tensorrt-rtx-997005405.md](tensorrt-rtx-997005405.md) | [tensorrt-rtx-997005405.yaml](tensorrt-rtx-997005405.yaml) |
 | tensorrt-rtx-ep-abi-1197045311 | evidence_only | [tensorrt-rtx-ep-abi-1197045311.md](tensorrt-rtx-ep-abi-1197045311.md) | [tensorrt-rtx-ep-abi-1197045311.yaml](tensorrt-rtx-ep-abi-1197045311.yaml) |
-| tilegym-1095536676 | evidence_only | [tilegym-1095536676.md](tilegym-1095536676.md) | [tilegym-1095536676.yaml](tilegym-1095536676.yaml) |
+| tilegym-1095536676 | manual_reviewed | [tilegym-1095536676.md](tilegym-1095536676.md) | [tilegym-1095536676.yaml](tilegym-1095536676.yaml) |
 | torchfort-673490352 | evidence_only | [torchfort-673490352.md](torchfort-673490352.md) | [torchfort-673490352.yaml](torchfort-673490352.yaml) |
 | transformerengine-539057023 | manual_reviewed | [transformerengine-539057023.md](transformerengine-539057023.md) | [transformerengine-539057023.yaml](transformerengine-539057023.yaml) |
 | trustworthy-ai-873273446 | evidence_only | [trustworthy-ai-873273446.md](trustworthy-ai-873273446.md) | [trustworthy-ai-873273446.yaml](trustworthy-ai-873273446.yaml) |

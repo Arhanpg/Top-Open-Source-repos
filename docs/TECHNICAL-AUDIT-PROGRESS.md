@@ -1,6 +1,6 @@
 # Repository technical-audit progress
 
-Updated: 2026-12-18T20:12:00+05:30
+Updated: 2026-12-18T18:53:00+05:30
 
 ## Latest run
 
@@ -13,9 +13,9 @@ Updated: 2026-12-18T20:12:00+05:30
 - Inventory records: 33806
 - YAML audit records: 6011
 - Markdown dossiers expected: 6011
-- evidence_only: 5825
+- evidence_only: 5819
 - insufficient_evidence: 59
-- manual_reviewed: 127
+- manual_reviewed: 133
 
 ## Status definitions
 
@@ -92,3 +92,17 @@ Six existing NVIDIA account dossier pairs were manually upgraded based on upstre
 - **MatX:** Active BSD-3-Clause C++20 numerical tensor library; current build sets version 1.2.0 and requires CMake 3.30.4. The tensor API explicitly leaves synchronization of shared views to the caller; unsynchronized access can create host/device races. CUDA JIT fusion remains experimental and shape/operator dependent.
 
 The primary NVIDIA account index now records 32 manual_reviewed and 145 evidence_only dossiers (177 total). Global generated technical-audit coverage remains 6,011 pairs: 5,825 evidence_only, 59 insufficient_evidence and 127 manual_reviewed. No build, GPU inference, model training, benchmark, notebook/container launch, or security test was performed.
+
+
+## Manual review batch — 2026-12-18 (GPU kernels, RAN, robotics, text processing and profiling)
+
+Six existing NVIDIA dossier pairs were upgraded to manual_reviewed after source review:
+
+- **TileGym:** CUDA Tile tutorial/kernel ecosystem with cuTile, CUDA Tile C++ and Triton Tile IR. Its root licence is scoped: MIT outside `skills/`, with the Agent License (CC-BY-4.0 documentation and Apache-2.0 source) applying within skills/. Kernel launch contracts reject unknown fields and validate shapes; independent reviews bind Definition/Solution contents to SHA-256 digests.
+- **Aerial CUDA-Accelerated RAN:** Apache-2.0 source SDK for GPU 5G PHY, MAC, O-RAN fronthaul and 5G/6G workflows. Root CMake mandates a toolchain file; the sampled E3 parser strictly validates YAML keys, non-zero resources, TDD/SRS timing and ring headroom. NGC containers/third-party dependencies carry separate terms.
+- **GR00T-Dreams:** Synthetic robotics video/action/LeRobot pipeline. Pydantic schema validation is present; dataset statistics concatenate Parquet data in memory; Hub checkpoint download uses no explicit immutable revision in the sampled call. The Dockerfile subsequently force-reinstalls Torch 2.5.1 despite the manifest pinning Torch 2.6.0.
+- **NeMo Text Processing:** Pynini/OpenFst WFST grammars for text and inverse normalization. Python >=3.9 and Pynini <=2.1.7 are declared; README limits pip support to Linux x86_64 and recommends conda-forge for macOS/Windows. FST alignment explicitly notes its heuristic can fail on non-monotonic/reordered outputs.
+- **NVTX:** C/C++/Python/Rust profiling annotation SDK under Apache-2.0 WITH LLVM-exception. The README identifies release-v3 as the supported production branch; current default is dev. Annotations can be recorded by profilers, so secrets should not be placed in marker messages/attributes. The optional backend loader dynamically loads platform libraries.
+- **Dataset Synthesizer (NDDS):** Unreal Engine 4.22 synthetic vision dataset generator with image/segmentation/depth/pose/bounding-box/keypoint exports and domain randomization. Root licence is CC BY-NC-SA 4.0. It relies on Git LFS, is last pushed in 2020, and an output conflict mode recursively deletes an existing capture directory; back up and isolate export paths.
+
+The primary NVIDIA account index now records 38 manual_reviewed and 139 evidence_only dossiers (177 total). Global generated technical-audit coverage remains 6,011 pairs: 5,819 evidence_only, 59 insufficient_evidence and 133 manual_reviewed. No GitHub Actions were run. No local build, GPU inference, telecom deployment, robot-control run, Unreal capture, benchmark or penetration test was performed.
