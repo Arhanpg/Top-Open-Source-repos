@@ -4,8 +4,8 @@ Updated: 2026-12-18T18:53:00+05:30
 
 ## Status counts
 
-- evidence_only: 139
-- manual_reviewed: 38
+- evidence_only: 133
+- manual_reviewed: 44
 
 ## Repository dossiers
 
@@ -16,7 +16,7 @@ Updated: 2026-12-18T18:53:00+05:30
 | accelerated-computing-hub-815330659 | manual_reviewed | [accelerated-computing-hub-815330659.md](accelerated-computing-hub-815330659.md) | [accelerated-computing-hub-815330659.yaml](accelerated-computing-hub-815330659.yaml) |
 | accelerated-quant-finance-754783417 | evidence_only | [accelerated-quant-finance-754783417.md](accelerated-quant-finance-754783417.md) | [accelerated-quant-finance-754783417.yaml](accelerated-quant-finance-754783417.yaml) |
 | accv-lab-1093176253 | evidence_only | [accv-lab-1093176253.md](accv-lab-1093176253.md) | [accv-lab-1093176253.yaml](accv-lab-1093176253.yaml) |
-| ace-807798281 | evidence_only | [ace-807798281.md](ace-807798281.md) | [ace-807798281.yaml](ace-807798281.yaml) |
+| ace-807798281 | manual_reviewed | [ace-807798281.md](ace-807798281.md) | [ace-807798281.yaml](ace-807798281.yaml) |
 | ada-spark-tools-1322655094 | evidence_only | [ada-spark-tools-1322655094.md](ada-spark-tools-1322655094.md) | [ada-spark-tools-1322655094.yaml](ada-spark-tools-1322655094.yaml) |
 | adlr-131557694 | evidence_only | [adlr-131557694.md](adlr-131557694.md) | [adlr-131557694.yaml](adlr-131557694.yaml) |
 | aerial-cuda-accelerated-ran-1080750691 | manual_reviewed | [aerial-cuda-accelerated-ran-1080750691.md](aerial-cuda-accelerated-ran-1080750691.md) | [aerial-cuda-accelerated-ran-1080750691.yaml](aerial-cuda-accelerated-ran-1080750691.yaml) |
@@ -63,7 +63,7 @@ Updated: 2026-12-18T18:53:00+05:30
 | fastertransformer-354138793 | manual_reviewed | [fastertransformer-354138793.md](fastertransformer-354138793.md) | [fastertransformer-354138793.yaml](fastertransformer-354138793.yaml) |
 | fastphotostyle-121539858 | manual_reviewed | [fastphotostyle-121539858.md](fastphotostyle-121539858.md) | [fastphotostyle-121539858.yaml](fastphotostyle-121539858.yaml) |
 | forma-64423949 | evidence_only | [forma-64423949.md](forma-64423949.md) | [forma-64423949.yaml](forma-64423949.yaml) |
-| fuser-612216943 | evidence_only | [fuser-612216943.md](fuser-612216943.md) | [fuser-612216943.yaml](fuser-612216943.yaml) |
+| fuser-612216943 | manual_reviewed | [fuser-612216943.md](fuser-612216943.md) | [fuser-612216943.yaml](fuser-612216943.yaml) |
 | g-assist-917854168 | evidence_only | [g-assist-917854168.md](g-assist-917854168.md) | [g-assist-917854168.yaml](g-assist-917854168.yaml) |
 | generativeaiexamples-707237272 | manual_reviewed | [generativeaiexamples-707237272.md](generativeaiexamples-707237272.md) | [generativeaiexamples-707237272.yaml](generativeaiexamples-707237272.yaml) |
 | geonemo-1465810002 | evidence_only | [geonemo-1465810002.md](geonemo-1465810002.md) | [geonemo-1465810002.yaml](geonemo-1465810002.yaml) |
@@ -79,7 +79,7 @@ Updated: 2026-12-18T18:53:00+05:30
 | hmm-sample-code-674660449 | evidence_only | [hmm-sample-code-674660449.md](hmm-sample-code-674660449.md) | [hmm-sample-code-674660449.yaml](hmm-sample-code-674660449.yaml) |
 | imageinary-308750502 | evidence_only | [imageinary-308750502.md](imageinary-308750502.md) | [imageinary-308750502.yaml](imageinary-308750502.yaml) |
 | isaac-gr00t-946829547 | manual_reviewed | [isaac-gr00t-946829547.md](isaac-gr00t-946829547.md) | [isaac-gr00t-946829547.yaml](isaac-gr00t-946829547.yaml) |
-| isaaccapture-1092046207 | evidence_only | [isaaccapture-1092046207.md](isaaccapture-1092046207.md) | [isaaccapture-1092046207.yaml](isaaccapture-1092046207.yaml) |
+| isaaccapture-1092046207 | manual_reviewed | [isaaccapture-1092046207.md](isaaccapture-1092046207.md) | [isaaccapture-1092046207.yaml](isaaccapture-1092046207.yaml) |
 | ising-1196753550 | evidence_only | [ising-1196753550.md](ising-1196753550.md) | [ising-1196753550.yaml](ising-1196753550.yaml) |
 | ising-decoding-1171196334 | evidence_only | [ising-decoding-1171196334.md](ising-decoding-1171196334.md) | [ising-decoding-1171196334.yaml](ising-decoding-1171196334.yaml) |
 | jax-toolbox-601182235 | evidence_only | [jax-toolbox-601182235.md](jax-toolbox-601182235.md) | [jax-toolbox-601182235.yaml](jax-toolbox-601182235.yaml) |
@@ -91,9 +91,9 @@ Updated: 2026-12-18T18:53:00+05:30
 | magnumio-318635390 | evidence_only | [magnumio-318635390.md](magnumio-318635390.md) | [magnumio-318635390.yaml](magnumio-318635390.yaml) |
 | matx-406542788 | manual_reviewed | [matx-406542788.md](matx-406542788.md) | [matx-406542788.yaml](matx-406542788.yaml) |
 | maya-ace-847983795 | evidence_only | [maya-ace-847983795.md](maya-ace-847983795.md) | [maya-ace-847983795.yaml](maya-ace-847983795.yaml) |
-| mdl-sdk-144076899 | evidence_only | [mdl-sdk-144076899.md](mdl-sdk-144076899.md) | [mdl-sdk-144076899.yaml](mdl-sdk-144076899.yaml) |
+| mdl-sdk-144076899 | manual_reviewed | [mdl-sdk-144076899.md](mdl-sdk-144076899.md) | [mdl-sdk-144076899.yaml](mdl-sdk-144076899.yaml) |
 | megamolbart-526743140 | evidence_only | [megamolbart-526743140.md](megamolbart-526743140.md) | [megamolbart-526743140.yaml](megamolbart-526743140.yaml) |
-| megatron-energon-771082158 | evidence_only | [megatron-energon-771082158.md](megatron-energon-771082158.md) | [megatron-energon-771082158.yaml](megatron-energon-771082158.yaml) |
+| megatron-energon-771082158 | manual_reviewed | [megatron-energon-771082158.md](megatron-energon-771082158.md) | [megatron-energon-771082158.yaml](megatron-energon-771082158.yaml) |
 | megatron-lm-176982014 | manual_reviewed | [megatron-lm-176982014.md](megatron-lm-176982014.md) | [megatron-lm-176982014.yaml](megatron-lm-176982014.yaml) |
 | milano-147424942 | evidence_only | [milano-147424942.md](milano-147424942.md) | [milano-147424942.yaml](milano-147424942.yaml) |
 | minkowskiengine-179401695 | manual_reviewed | [minkowskiengine-179401695.md](minkowskiengine-179401695.md) | [minkowskiengine-179401695.yaml](minkowskiengine-179401695.yaml) |
@@ -166,7 +166,7 @@ Updated: 2026-12-18T18:53:00+05:30
 | sol-execbench-1173029243 | evidence_only | [sol-execbench-1173029243.md](sol-execbench-1173029243.md) | [sol-execbench-1173029243.yaml](sol-execbench-1173029243.yaml) |
 | spatial-iq-1277059539 | evidence_only | [spatial-iq-1277059539.md](spatial-iq-1277059539.md) | [spatial-iq-1277059539.yaml](spatial-iq-1277059539.yaml) |
 | stable-diffusion-webui-tensorrt-702791636 | manual_reviewed | [stable-diffusion-webui-tensorrt-702791636.md](stable-diffusion-webui-tensorrt-702791636.md) | [stable-diffusion-webui-tensorrt-702791636.yaml](stable-diffusion-webui-tensorrt-702791636.yaml) |
-| star-attention-891123403 | evidence_only | [star-attention-891123403.md](star-attention-891123403.md) | [star-attention-891123403.yaml](star-attention-891123403.yaml) |
+| star-attention-891123403 | manual_reviewed | [star-attention-891123403.md](star-attention-891123403.md) | [star-attention-891123403.yaml](star-attention-891123403.yaml) |
 | streamlift-1135263787 | evidence_only | [streamlift-1135263787.md](streamlift-1135263787.md) | [streamlift-1135263787.yaml](streamlift-1135263787.yaml) |
 | symnmf-factors-1311287704 | evidence_only | [symnmf-factors-1311287704.md](symnmf-factors-1311287704.md) | [symnmf-factors-1311287704.yaml](symnmf-factors-1311287704.yaml) |
 | tamingaistoragesystems-1382983958 | evidence_only | [tamingaistoragesystems-1382983958.md](tamingaistoragesystems-1382983958.md) | [tamingaistoragesystems-1382983958.yaml](tamingaistoragesystems-1382983958.yaml) |

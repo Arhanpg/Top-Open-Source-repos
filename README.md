@@ -15,7 +15,7 @@ A source-grounded catalogue for discovering public repositories associated with 
 | Technical-audit Markdown dossiers | 6011 expected | Use account-level indexes |
 | Technical-audit YAML records | 6011 | Each has a Markdown companion |
 
-The current aggregate status is maintained in [Technical Audit Progress](docs/TECHNICAL-AUDIT-PROGRESS.md). The 6,011 count is generated dossier coverage, not complete manual review: the latest status records 5,819 evidence-only, 59 insufficient-evidence and 133 manual-reviewed dossiers. Counts describe committed records, not exhaustive source review, local execution, benchmarking or security testing.
+The current aggregate status is maintained in [Technical Audit Progress](docs/TECHNICAL-AUDIT-PROGRESS.md). The 6,011 count is generated dossier coverage, not complete manual review: the latest status records 5,813 evidence-only, 59 insufficient-evidence and 139 manual-reviewed dossiers. Counts describe committed records, not exhaustive source review, local execution, benchmarking or security testing.
 
 ## Quick navigation
 

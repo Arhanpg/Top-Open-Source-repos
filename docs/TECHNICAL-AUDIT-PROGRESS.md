@@ -13,9 +13,9 @@ Updated: 2026-12-18T18:53:00+05:30
 - Inventory records: 33806
 - YAML audit records: 6011
 - Markdown dossiers expected: 6011
-- evidence_only: 5819
+- evidence_only: 5813
 - insufficient_evidence: 59
-- manual_reviewed: 133
+- manual_reviewed: 139
 
 ## Status definitions
 
@@ -106,3 +106,17 @@ Six existing NVIDIA dossier pairs were upgraded to manual_reviewed after source 
 - **Dataset Synthesizer (NDDS):** Unreal Engine 4.22 synthetic vision dataset generator with image/segmentation/depth/pose/bounding-box/keypoint exports and domain randomization. Root licence is CC BY-NC-SA 4.0. It relies on Git LFS, is last pushed in 2020, and an output conflict mode recursively deletes an existing capture directory; back up and isolate export paths.
 
 The primary NVIDIA account index now records 38 manual_reviewed and 139 evidence_only dossiers (177 total). Global generated technical-audit coverage remains 6,011 pairs: 5,819 evidence_only, 59 insufficient_evidence and 133 manual_reviewed. No GitHub Actions were run. No local build, GPU inference, telecom deployment, robot-control run, Unreal capture, benchmark or penetration test was performed.
+
+
+## Manual review batch — 2026-12-18 (rendering, robotics capture, fusion and multimodal AI)
+
+Six primary NVIDIA account dossier pairs were upgraded from evidence_only to manual_reviewed after source inspection:
+
+- **MDL-SDK:** BSD-3-Clause C++ material-definition SDK. The software source, CC BY-ND 4.0 documentation images, CC0 example resources and third-party library notices have separate licensing boundaries. CMake requires a vcpkg toolchain unless local dependency mode is selected; compiler/module/configuration entry points were inspected.
+- **IsaacCapture:** Apache-2.0 core capture toolkit with separately licensed OpenMDW-1.1 EgoPost model materials. Gate configuration rejects unknown fields and path escapes, hashes referenced assets, and binds dataset results to episode/revision/reader/profile identity. Conversion stages, validates and atomically publishes without replacing existing exports. The Ego Capture server binds loopback by default; origin filtering is explicitly not authentication if operators expose it remotely.
+- **nvFuser:** CUDA fusion generator; source builds require Python 3.10+, CUDA 12.6+ and PyTorch 2.9+ with matching CUDA builds. Runtime specialization caches are keyed by argument/device state, use mutex-protected bookkeeping and LRU eviction. Stable/nightly wheel compatibility must be matched carefully.
+- **Megatron-Energon:** BSD-3-Clause multimodal data loader. The loader exposes worker timeouts/watchdogs/checkpoint-restore and requires explicit shutdown. Parquet reader keeps worker-local file handles (default cache size 5), streams batches of 256 rows, but random reads decode a complete row group.
+- **Star-Attention:** Apache-2.0 two-phase distributed long-context attention. requirements.txt pins a Torch 2.3.1/Transformers 4.44.0/FlashAttention 2.6.3 stack. The implementation validates rank-specific KV-cache ownership, rejects StaticCache in its FlashAttention path, and the RULER tokenizer enables trust_remote_code=True.
+- **ACE:** Apache-2.0 sample/reference workflows for digital humans, Audio2Face, conversational agents and Tokkio. ACE NIM/NGC binaries are separately governed by NVIDIA AI Product License terms. The selected Audio2Face client helper documents gRPC metadata construction but comments that API-key/OAuth metadata was not enabled in that helper version; sample service config defaults to local Redis/gRPC/HTTP endpoints.
+
+The primary NVIDIA account index now records 44 manual_reviewed and 133 evidence_only dossiers (177 total). Global generated technical-audit coverage remains 6,011 pairs: 5,813 evidence_only, 59 insufficient_evidence and 139 manual_reviewed. No GitHub Actions were run. No local build, camera/robot capture, GPU kernel run, LLM inference, distributed training or security test was performed.
