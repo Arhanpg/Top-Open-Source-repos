@@ -1,7 +1,10 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-16T22:02:52+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:38:00+05:30'
+manual_reviewed_at: '2026-12-18T18:38:00+05:30'
 evidence_fingerprint: cf8b25f912967cc54e3c5243427e0fe6bcd8465fca8bac67324d6e9a1aaa16c9
+review_scope: 'Manual static review of upstream README, licence/security guidance, package/build metadata and selected implementation files listed in evidence_sources; no local execution or deployment.'
+confidence: high
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -92,6 +95,19 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected README, licence/security, package/build metadata and implementation files were manually inspected; this is not an exhaustive repository-wide audit.'
+  execution: 'No local build, test suite, model run, deployment, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'NVFlare provides federated learning and computing orchestration where clients can retain local datasets and send model updates for aggregation.'
+    - 'Reviewed message authentication binds claimed origin to the actual transport peer or trusted topology parent.'
+    - 'The source explicitly states cleartext or one-way TLS does not authenticate the peer; mutually authenticated peer identity is required where the threat model demands it.'
+    - 'Authorization code parses role/right policy into explicit allow/deny conditions and validates policy format.'
+  limitations:
+    - 'Keeping source datasets local does not automatically provide differential privacy, secure aggregation or protection against model-update leakage.'
+    - 'Certificate provisioning, identity mapping, peer authentication and policy administration remain deployment-critical.'
+    - 'No federated deployment, certificate test, training run or privacy analysis was performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/NVFlare/blob/main/README.md
@@ -160,3 +176,28 @@ evidence_sources:
   path: nvflare/collab/api/app.py
   blob_sha: 398f95fa8b5b7f28bd3b34015d7752835d1c4886
   retrieved: true
+  - type: README
+    url: 'https://github.com/NVIDIA/NVFlare/blob/main/README.md'
+    path: 'README.md'
+    blob_sha: '7fe575a0005acb6cddd7211bc980ba3f688eaeb6'
+    retrieved: true
+  - type: license
+    url: 'https://github.com/NVIDIA/NVFlare/blob/main/LICENSE'
+    path: 'LICENSE'
+    blob_sha: '261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64'
+    retrieved: true
+  - type: manifest
+    url: 'https://github.com/NVIDIA/NVFlare/blob/main/setup.py'
+    path: 'setup.py'
+    blob_sha: '5ecca0d2b5c6b0f089eae7998d1db07fd445f840'
+    retrieved: true
+  - type: source_file
+    url: 'https://github.com/NVIDIA/NVFlare/blob/main/nvflare/fuel/sec/authn.py'
+    path: 'nvflare/fuel/sec/authn.py'
+    blob_sha: 'fc0f20f8785ed2fcd24aff87f7c8f0007930e098'
+    retrieved: true
+  - type: source_file
+    url: 'https://github.com/NVIDIA/NVFlare/blob/main/nvflare/fuel/sec/authz.py'
+    path: 'nvflare/fuel/sec/authz.py'
+    blob_sha: '97dc4869c05833362d68da4bcbcf96c4903f96b0'
+    retrieved: true

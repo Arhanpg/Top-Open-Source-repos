@@ -1,7 +1,10 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-16T07:55:32+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:38:00+05:30'
+manual_reviewed_at: '2026-12-18T18:38:00+05:30'
 evidence_fingerprint: 624589446fdab3a7813c0b358e34f445a2bf8e8d8555ac9e434b2933678df9cc
+review_scope: 'Manual static review of upstream README, licence/security guidance, package/build metadata and selected implementation files listed in evidence_sources; no local execution or deployment.'
+confidence: high
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -113,6 +116,19 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected README, licence/security, package/build metadata and implementation files were manually inspected; this is not an exhaustive repository-wide audit.'
+  execution: 'No local build, test suite, model run, deployment, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'Repository contains independent RAG, agentic-workflow, data-flywheel, model-tuning and NIM examples rather than a single deployable app.'
+    - 'Sampled RAG requirements combine FastAPI/Uvicorn, LangChain/LlamaIndex, Milvus/PostgreSQL vector stores, pgvector, MinIO and OpenTelemetry.'
+    - 'Sampled RAG Dockerfile uses Ubuntu 22.04, Python 3.10, bootstraps pip from a network script, downloads NLTK/model assets at build time and sets its sample data directory mode to 777.'
+    - 'NVIDIA SECURITY.md directs vulnerability reports to PSIRT/private channels.'
+  limitations:
+    - 'The reviewed Dockerfile is a sample RAG subproject and should not be treated as a universal production image recipe.'
+    - 'Build-time network downloads, curl-piped pip bootstrap and world-writable sample storage need hardening before production reuse.'
+    - 'No container build, RAG ingestion, vector-store deployment or dependency scan was performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/GenerativeAIExamples/blob/main/README.md
@@ -177,3 +193,23 @@ evidence_sources:
   path: community/chat-and-rag-glean/glean_example/src/app/app.py
   blob_sha: e1056fe45ccaf89769f30e3aabf257d40c74e953
   retrieved: true
+  - type: README
+    url: 'https://github.com/NVIDIA/GenerativeAIExamples/blob/main/README.md'
+    path: 'README.md'
+    blob_sha: '306d65180312953fbb580199b269d29515156017'
+    retrieved: true
+  - type: security_policy
+    url: 'https://github.com/NVIDIA/GenerativeAIExamples/blob/main/SECURITY.md'
+    path: 'SECURITY.md'
+    blob_sha: '3518096269089eeb8bd41ce2125a08fcfe3ab2b8'
+    retrieved: true
+  - type: manifest
+    url: 'https://github.com/NVIDIA/GenerativeAIExamples/blob/main/RAG/src/chain_server/requirements.txt'
+    path: 'RAG/src/chain_server/requirements.txt'
+    blob_sha: '217b864ae19c2d48788959e7c6f7d0b3edced262'
+    retrieved: true
+  - type: manifest
+    url: 'https://github.com/NVIDIA/GenerativeAIExamples/blob/main/RAG/src/chain_server/Dockerfile'
+    path: 'RAG/src/chain_server/Dockerfile'
+    blob_sha: '5ed2364b85567b297a72c976f1c4a79ab74ad009'
+    retrieved: true

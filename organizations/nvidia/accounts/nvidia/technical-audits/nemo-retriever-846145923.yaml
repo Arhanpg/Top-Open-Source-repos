@@ -1,7 +1,10 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-17T01:52:47+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:38:00+05:30'
+manual_reviewed_at: '2026-12-18T18:38:00+05:30'
 evidence_fingerprint: f68f161ad52d3fb276753ab8860429cdc9dbb682f0f0c4011dcb7144e4f71bd2
+review_scope: 'Manual static review of upstream README, licence/security guidance, package/build metadata and selected implementation files listed in evidence_sources; no local execution or deployment.'
+confidence: high
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -163,6 +166,19 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected README, licence/security, package/build metadata and implementation files were manually inspected; this is not an exhaustive repository-wide audit.'
+  execution: 'No local build, test suite, model run, deployment, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'NeMo Retriever extracts text, tables, charts and images from documents, emits structured content, computes embeddings and supports RAG retrieval.'
+    - 'README states 26.08 is the latest supported release branch at review; main may be ahead of the supported GA line.'
+    - 'Reviewed service auth uses bearer tokens, internal shared-token headers and gateway handoff; authorized scope is read from middleware-populated request state rather than raw headers.'
+    - 'Remote NVIDIA API keys can be collected from environment variables for Ray workers; treat worker environments and logs as secret-bearing surfaces.'
+  limitations:
+    - 'Document parsers and remote URL ingestion require resource bounds, SSRF controls and untrusted-file handling in the deployed service.'
+    - 'Ray worker environments receive selected remote auth values; protect worker identities, process inspection and logs.'
+    - 'No service build, Helm deployment, Ray cluster, OCR workload or tenant isolation test was performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/NeMo-Retriever/blob/main/README.md
@@ -224,3 +240,33 @@ evidence_sources:
   path: nemo_retriever/src/nemo_retriever/cli/query/app.py
   blob_sha: 9468c65e42c1b21b954f29290a3c160a91b92ce6
   retrieved: true
+  - type: README
+    url: 'https://github.com/NVIDIA/NeMo-Retriever/blob/main/README.md'
+    path: 'README.md'
+    blob_sha: '8d686a578f77fa199af130f71054068093803548'
+    retrieved: true
+  - type: security_policy
+    url: 'https://github.com/NVIDIA/NeMo-Retriever/blob/main/SECURITY.md'
+    path: 'SECURITY.md'
+    blob_sha: '3447f25fd47f4a0d71ad9ef056e5b40c51e008f3'
+    retrieved: true
+  - type: manifest
+    url: 'https://github.com/NVIDIA/NeMo-Retriever/blob/main/nemo_retriever/pyproject.toml'
+    path: 'nemo_retriever/pyproject.toml'
+    blob_sha: 'e6671bdffe31bd3994e3d3ff71159dabf53dc0ff'
+    retrieved: true
+  - type: source_file
+    url: 'https://github.com/NVIDIA/NeMo-Retriever/blob/main/nemo_retriever/src/nemo_retriever/service/auth.py'
+    path: 'nemo_retriever/src/nemo_retriever/service/auth.py'
+    blob_sha: '6a3180e260feb383834afb25533b8e42d02c7af0'
+    retrieved: true
+  - type: source_file
+    url: 'https://github.com/NVIDIA/NeMo-Retriever/blob/main/nemo_retriever/src/nemo_retriever/common/remote_auth.py'
+    path: 'nemo_retriever/src/nemo_retriever/common/remote_auth.py'
+    blob_sha: 'eaa75b3037aab7088870dac547d25c0493229511'
+    retrieved: true
+  - type: source_file
+    url: 'https://github.com/NVIDIA/NeMo-Retriever/blob/main/nemo_retriever/tests/test_remote_auth.py'
+    path: 'nemo_retriever/tests/test_remote_auth.py'
+    blob_sha: '492fa06d00c0e223521efb35282c6685ae015342'
+    retrieved: true

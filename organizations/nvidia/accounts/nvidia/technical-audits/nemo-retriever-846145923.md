@@ -1,71 +1,53 @@
 # NVIDIA/NeMo-Retriever
 
 - Company: NVIDIA
-- Account: NVIDIA
+- GitHub account: [NVIDIA](https://github.com/NVIDIA)
 - Repository: https://github.com/NVIDIA/NeMo-Retriever
-- Default branch: main
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-12-17T01:52:47+00:00
+- Default branch inspected: main
+- Repository ID: 846145923
+- Licence: Apache-2.0
+- Audit status: manual_reviewed
+- Confidence: high for selected service-auth and dependency declarations; full service authorization matrix not exhaustively reviewed.
+- Manual review date: 2026-12-18
 
 ## Project purpose
 
-SPDX-FileCopyrightText: Copyright (c) 2024, NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier: Apache-2.0 -->
-
-## Why this project is used
-
-NeMo Retriever Library is a scalable, performance-oriented document content and metadata extraction microservice. NeMo Retriever Library uses specialized NVIDIA NIM microservices to find, contextualize, and extract text, tables, charts and images that you can use in downstream generative applications.
+NeMo Retriever is a document extraction and ingestion framework that extracts text, tables, charts and images, normalizes results into structured outputs, computes embeddings and supports downstream RAG systems.
 
 ## Core features
 
-No separately supported feature list extracted.
+- Document/page splitting and classification of text, tables, charts and infographics.
+- OCR and semantic extraction into structured JSON.
+- Embedding computation and vector-store integration, including LanceDB.
+- Integrations with NVIDIA NIMs and multiple open models.
+- CLI/library and service deployment paths; production guidance uses Kubernetes and Helm.
+- README identifies the 26.08 branch as the latest supported release at review; main is active development and may be ahead of that release.
 
-## Technology stack
+## Technology and architecture
 
-- Languages: Python, JavaScript, Go Template, Jinja, Shell, Dockerfile, Standard ML, HTML, Jupyter Notebook
-- Frameworks/libraries: Unknown / not established
-- Dependency names: Pillow, PyStemmer, aiofiles, autodoc_pydantic, backoff, bm25s, click, datasets, debugpy, fastapi, fastmcp, ffmpeg-python, filelock, fsspec, httpx, huggingface-hub, jinja2, lancedb, langchain-nvidia-ai-endpoints, litellm, make, markitdown, mike, mkdocs, mkdocs-gen-files, mkdocs-include-dir-to-nav, mkdocs-jupyter, mkdocs-literate-nav, mkdocs-macros-plugin, mkdocs-material, mkdocs-minify-plugin, mkdocs-redirects, mkdocs-site-urls, mkdocstrings, myst-parser, nltk, numpy, nvidia-riva-client, nvidia-sphinx-theme, nvtx, opentelemetry-api, opentelemetry-exporter-otlp-proto-grpc, opentelemetry-sdk, pandas, pillow, prometheus-fastapi-instrumentator, pydantic, pylance, pymdown-extensions, pypdfium2, python-dotenv, python-multipart, pytrec_eval, pyyaml, ray, requests, rich, s3fs, sphinx, sphinx-markdown-builder, sphinx-rtd-theme, swagger-plugin-for-sphinx, tokenizers, torch, torchvision, tqdm, transformers, typer, universal-pathlib, urllib3, uvicorn, vidore-benchmark
-- Build/package tools: Docker build configuration, Python project manifest, pip requirements file
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
+- Python 3.12 package metadata in the inspected project; Linux x86_64/aarch64 dependency resolution is explicitly handled, with more limited base-install support on Windows/macOS.
+- Uses document parsing, OCR, vector indexing, Ray, FastAPI, NIM clients and related model-serving dependencies.
+- Reviewed service authentication includes bearer token handling, internal shared-token headers and gateway-to-worker handoff metadata.
+- The authorized scope is read from middleware-populated request state rather than a raw caller-supplied header.
+- Remote NVIDIA API credentials can be resolved from explicit input or environment variables and selected runtime environment values are collected for Ray workers.
 
-## Architecture
+## Security and deployment caveats
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: nemo_retriever/src/nemo_retriever/__main__.py, nemo_retriever/src/nemo_retriever/cli/ingest/app.py, nemo_retriever/src/nemo_retriever/cli/main.py, nemo_retriever/src/nemo_retriever/cli/query/app.py
+- Treat PDFs, office documents, images, HTML and remote URLs as untrusted parser input. Bound file sizes, redirects, network access, parser CPU/memory, concurrency and extraction output.
+- Protect internal service tokens and ensure the gateway is the only trusted component allowed to set authorized-scope and handoff headers.
+- The remote API key forwarding helper passes NVIDIA_API_KEY into the worker environment; secure Ray worker identity, environment access, logs and process inspection, and scope API keys minimally.
+- Align deployments with a supported release branch and its corresponding Helm/chart versions; main may be ahead of GA documentation.
+- No confirmed vulnerability was established by the selected static review.
 
-## Setup and usage
+## Evidence
 
-No setup information established.
+- [README](https://github.com/NVIDIA/NeMo-Retriever/blob/main/README.md)
+- [SECURITY.md](https://github.com/NVIDIA/NeMo-Retriever/blob/main/SECURITY.md)
+- [Python project manifest](https://github.com/NVIDIA/NeMo-Retriever/blob/main/nemo_retriever/pyproject.toml)
+- [Service authentication and scope authorization](https://github.com/NVIDIA/NeMo-Retriever/blob/main/nemo_retriever/src/nemo_retriever/service/auth.py)
+- [Remote API key handling](https://github.com/NVIDIA/NeMo-Retriever/blob/main/nemo_retriever/src/nemo_retriever/common/remote_auth.py)
+- [Remote authentication tests](https://github.com/NVIDIA/NeMo-Retriever/blob/main/nemo_retriever/tests/test_remote_auth.py)
 
-## Limitations and caveats
+## Review boundary
 
-- Security Considerations: - NeMo Retriever Extraction doesn't generate any code that may require sandboxing.
-- Security Considerations: - NeMo Retriever Extraction is shared as a reference and is provided "as is". The security in the production environment is the responsibility of the end users deploying it. When deploying in a production environment, please have security experts review any potential risks and threats; define the trust boundaries, implement logging and monitoring c
-- Security Considerations: - A frontend that handles AuthN & AuthZ should be in place as missing AuthN & AuthZ could provide ungated access to customer models if directly exposed to e.g. the internet, resulting in either cost to the customer, resource exhaustion, or denial of service.
-- Security Considerations: - NeMo Retriever Extraction doesn't require any privileged access to the system.
-- Security Considerations: - The end users are responsible for ensuring the availability of their deployment.
-- Security Considerations: - The end users are responsible for building the container images and keeping them up to date.
-- Security Considerations: - The end users are responsible for ensuring that OSS packages used by the developer blueprint are current.
-- Security Considerations: - The logs from nginx proxy, backend, and demo app are printed to standard out. They can include input prompts and output completions for development purposes. The end users are advised to handle logging securely and avoid information leakage for production use cases.
-
-## Evidence and provenance
-
-- README: https://github.com/NVIDIA/NeMo-Retriever/blob/main/README.md
-- README SHA: 8d686a578f77fa199af130f71054068093803548
-- Manifests: Dockerfile, .devcontainer/Dockerfile, docs/Makefile, docs/requirements.txt, nemo_retriever/pyproject.toml, retrieval-bench/pyproject.toml
-- Sampled source files: nemo_retriever/src/nemo_retriever/__main__.py, nemo_retriever/src/nemo_retriever/cli/ingest/app.py, nemo_retriever/src/nemo_retriever/cli/main.py, nemo_retriever/src/nemo_retriever/cli/query/app.py
-- Git tree state: captured
-- Evidence fingerprint: f68f161ad52d3fb276753ab8860429cdc9dbb682f0f0c4011dcb7144e4f71bd2
-
-## Unverified / unknown
-
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+Manual static review of README, security policy, project manifest, service auth, remote credential handling and associated tests. No service build, Helm/Kubernetes deployment, NIM call, Ray cluster, OCR workload, file upload, API request, tenant isolation test or security assessment was performed.
