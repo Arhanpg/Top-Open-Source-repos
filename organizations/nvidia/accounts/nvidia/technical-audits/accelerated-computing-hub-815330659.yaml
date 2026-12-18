@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-18T08:46:25+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T20:12:00+05:30'
+manual_reviewed_at: '2026-12-18T20:12:00+05:30'
 evidence_fingerprint: 9e6551325ae345d036e52a577ff1acd0279710a7bbe90651a8b9b2b7f0d19254
 repository_metadata:
   company: NVIDIA
@@ -11,6 +12,7 @@ repository_metadata:
   description: NVIDIA curated collection of educational resources related to general purpose GPU programming.
   default_branch: main
   license_spdx: NOASSERTION
+  license_identification: 'CC BY-NC-SA 4.0; non-commercial/share-alike Creative Commons licence, not permissive software licensing.'
   archived: false
   fork: false
   disabled: false
@@ -189,6 +191,19 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected README, licence, build/package metadata and implementation files manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, tests, runtime, deployment, model inference/training, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'Educational tutorial catalogue for CUDA C++, CUDA Python, CUDA Tile, standard parallelism, Warp, nvmath and GPU-computing topics.'
+    - 'Root LICENSE is Creative Commons BY-NC-SA 4.0; it is non-commercial/share-alike content licensing, not unrestricted commercial software licensing.'
+    - 'CuTe/CUDA C++ tensor helper uses compile-time assertions to limit tensor layout tuple elements to integral types.'
+    - 'CSCS guidance uses multi-architecture GHCR images and recommends pinning a CI commit tag rather than relying on mutable main-latest.'
+  limitations:
+    - 'Root licence is non-commercial/share-alike; inspect third-party notebooks, models, datasets and subfolder notices separately.'
+    - 'Tutorial containers/notebooks execute code in GPU/HPC environments; review assets, Compose files and credential handling before launch.'
+    - 'No notebook, container or HPC workload executed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/accelerated-computing-hub/blob/main/README.md
@@ -249,4 +264,29 @@ evidence_sources:
 - type: source_file
   path: brev/prepare-podman-compose.py
   blob_sha: 0cb6461e1c7f5ea58efc3eec54b445448e3f5346
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/accelerated-computing-hub/blob/main/README.md'
+  path: 'README.md'
+  blob_sha: 'd7725115743017285643da15891dd662b2e992da'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/accelerated-computing-hub/blob/main/LICENSE'
+  path: 'LICENSE'
+  blob_sha: 'cbe5ad1670406e4402217edfb82d2c56af7e8631'
+  retrieved: true
+- type: security_policy
+  url: 'https://github.com/NVIDIA/accelerated-computing-hub/blob/main/SECURITY.md'
+  path: 'SECURITY.md'
+  blob_sha: '31c8192080d48c7090891f5b233829af82cc0c4d'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/accelerated-computing-hub/blob/main/docs/cscs.md'
+  path: 'docs/cscs.md'
+  blob_sha: 'f5ff9ad0a4b669822e63123396887a9c57c14c6d'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/accelerated-computing-hub/blob/main/tutorials/floating-point-emulation/cpp_source/include/tensor_helpers.hpp'
+  path: 'tutorials/floating-point-emulation/cpp_source/include/tensor_helpers.hpp'
+  blob_sha: '6cdbd7ba52844a57c33e918bb23490862bfe19bc'
   retrieved: true

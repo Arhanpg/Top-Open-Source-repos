@@ -1,64 +1,21 @@
 # NVIDIA/FastPhotoStyle
 
-- Company: NVIDIA
-- Account: NVIDIA
 - Repository: https://github.com/NVIDIA/FastPhotoStyle
-- Default branch: master
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-12-01T18:45:08+00:00
+- Branch / ID: master / 121539858
+- Licence: CC BY-NC-SA 4.0 (non-commercial Creative Commons licence; not a permissive software licence).
+- Audit status: manual_reviewed
+- Manual review date: 2026-12-18
 
-## Project purpose
+## Purpose and features
+A 2018 photorealistic image stylization research implementation. Given a content image and a style image, it transfers style while attempting to preserve photorealistic structure. Features include VGG encoder/decoder feature transforms, optional semantic segmentation masks, demo processing scripts, faster mode, post-processing, and Torch7-to-PyTorch weight conversion.
 
-Copyright (C) 2018 NVIDIA Corporation. All rights reserved. Licensed under the CC BY-NC-SA 4.0 license (https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode).
+## Technology and architecture
+Python, PyTorch, NumPy, Pillow and CUDA. The README badges Python 2.7/3.5; the Dockerfile uses Ubuntu 16.04, CUDA 9.1/cuDNN 7, Anaconda 5.0.1 and PyTorch 0.4.1. PhotoWCT extracts multi-level VGG features and computes feature-statistics transforms, optionally constraining region matching through segmentation masks. The converter depends on the legacy torch.utils.serialization.load_lua API.
 
-## Why this project is used
+## Maintenance, licence and safety caveats
+Last push: 2023-06-07. Runtime guidance dates to 2018 and is obsolete as a modern install recipe. CC BY-NC-SA 4.0 includes a non-commercial restriction and share-alike obligation; do not assume commercial redistribution rights. Legacy torch.load/checkpoint conversion should only consume trusted model files. No vulnerability was confirmed by this static review.
 
-Style transfer, deep learning, feature transform
+## Evidence and review boundary
+[README](https://github.com/NVIDIA/FastPhotoStyle/blob/master/README.md); [LICENSE](https://github.com/NVIDIA/FastPhotoStyle/blob/master/LICENSE.md); [Dockerfile](https://github.com/NVIDIA/FastPhotoStyle/blob/master/Dockerfile); [demo.py](https://github.com/NVIDIA/FastPhotoStyle/blob/master/demo.py); [converter.py](https://github.com/NVIDIA/FastPhotoStyle/blob/master/converter.py); [photo_wct.py](https://github.com/NVIDIA/FastPhotoStyle/blob/master/photo_wct.py).
 
-## Core features
-
-No separately supported feature list extracted.
-
-## Technology stack
-
-- Languages: Python, Shell, Dockerfile
-- Frameworks/libraries: Unknown / not established
-- Dependency names: Unknown / not established
-- Build/package tools: Docker build configuration
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
-
-## Architecture
-
-Architecture is not interpreted in evidence-only mode. Sampled source files: converter.py, demo.py, demo_example1.sh, demo_example1_fast.sh
-
-## Setup and usage
-
-No setup information established.
-
-## Limitations and caveats
-
-No explicit limitations extracted; this does not mean none exist.
-
-## Evidence and provenance
-
-- README: https://github.com/NVIDIA/FastPhotoStyle/blob/master/README.md
-- README SHA: 810cdd3fc010357c6b5dfc7a27bf553247ff7ebc
-- Manifests: Dockerfile
-- Sampled source files: converter.py, demo.py, demo_example1.sh, demo_example1_fast.sh
-- Git tree state: captured
-- Evidence fingerprint: 8b270ca45fa4c094ab21cce2c3d4bc89d0ab399c8ba61721f4c37073aa2a80db
-
-## Unverified / unknown
-
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+No install, model download, image inference, CUDA execution, checkpoint conversion, benchmark or security test was performed.

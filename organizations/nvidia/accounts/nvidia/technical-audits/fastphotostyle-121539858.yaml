@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-01T18:45:08+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T20:12:00+05:30'
+manual_reviewed_at: '2026-12-18T20:12:00+05:30'
 evidence_fingerprint: 8b270ca45fa4c094ab21cce2c3d4bc89d0ab399c8ba61721f4c37073aa2a80db
 repository_metadata:
   company: NVIDIA
@@ -11,6 +12,7 @@ repository_metadata:
   description: Style transfer, deep learning, feature transform
   default_branch: master
   license_spdx: NOASSERTION
+  license_identification: 'CC BY-NC-SA 4.0; non-commercial/share-alike Creative Commons licence, not permissive software licensing.'
   archived: false
   fork: false
   disabled: false
@@ -57,6 +59,20 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected README, licence, build/package metadata and implementation files manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, tests, runtime, deployment, model inference/training, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - '2018 photorealistic image stylization research implementation using VGG feature transforms and optional segmentation masks.'
+    - 'README advertises Python 2.7/3.5; supplied Dockerfile uses Ubuntu 16.04, CUDA 9.1/cuDNN 7, Anaconda 5.0.1 and PyTorch 0.4.1.'
+    - 'Checkpoint conversion uses legacy torch.utils.serialization.load_lua; demo inference loads a PyTorch state dictionary.'
+    - 'Root licence is CC BY-NC-SA 4.0 and restricts commercial use; not permissive Apache/MIT software.'
+  limitations:
+    - 'Checked-in runtime is obsolete and unlikely to install unchanged on current Python/PyTorch/CUDA.'
+    - 'CC BY-NC-SA 4.0 has a non-commercial restriction; obtain separate rights for commercial reuse.'
+    - 'Legacy checkpoint deserialization should use trusted model files only.'
+    - 'No inference, build or benchmark performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/FastPhotoStyle/blob/master/README.md
@@ -91,4 +107,34 @@ evidence_sources:
 - type: source_file
   path: demo_example1_fast.sh
   blob_sha: 5f0b0023944ef31e4583caf2131140c9f73becea
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/FastPhotoStyle/blob/master/README.md'
+  path: 'README.md'
+  blob_sha: '810cdd3fc010357c6b5dfc7a27bf553247ff7ebc'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/FastPhotoStyle/blob/master/LICENSE.md'
+  path: 'LICENSE.md'
+  blob_sha: 'c1c3390e6960692f4fc2dfa21a8298916db6eb22'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/FastPhotoStyle/blob/master/Dockerfile'
+  path: 'Dockerfile'
+  blob_sha: 'bbdb22ce6a80005e92011f2d8ab2c86a97613fc8'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/FastPhotoStyle/blob/master/demo.py'
+  path: 'demo.py'
+  blob_sha: '6239f7547d2efd54919ba40026930cc87992ff5d'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/FastPhotoStyle/blob/master/converter.py'
+  path: 'converter.py'
+  blob_sha: 'a152e8222a61ce17d65f88ed25557e416e533b8b'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/FastPhotoStyle/blob/master/photo_wct.py'
+  path: 'photo_wct.py'
+  blob_sha: 'e274b18b27cecf271768b1f6f5e9ac575399b203'
   retrieved: true

@@ -1,68 +1,21 @@
 # NVIDIA/FasterTransformer
 
-- Company: NVIDIA
-- Account: NVIDIA
 - Repository: https://github.com/NVIDIA/FasterTransformer
-- Default branch: main
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-12-01T18:49:25+00:00
+- Branch / ID: main / 354138793
+- Licence: Apache-2.0
+- Audit status: manual_reviewed
+- Manual review date: 2026-12-18
 
-## Project purpose
+## Purpose and features
+Legacy C++/CUDA transformer inference implementation for optimized encoder/decoder components including BERT and GPT. Features include optimized kernels, FP16/INT8 paths, Tensor Core acceleration, tensor/pipeline-parallel inference through NCCL, and PyTorch/TensorFlow/Triton integration examples.
 
-**Note: FasterTransformer development has transitioned to TensorRT-LLM. All developers are encouraged to leverage TensorRT-LLM to get the latest improvements on LLM Inference. The NVIDIA/FasterTransformer repo will stay up, but will not have further development.**
+## Technology and architecture
+C++, CUDA, cuBLAS/cuBLASLt, cuDNN, NCCL and CMake. Root CMake requires CUDA 10.2 or newer. The sampled GPT example reads model dimensions, paths, batch sizes, token inputs and decoding options from an INI configuration. ParallelGpt partitions work across tensor-parallel and pipeline-parallel groups and allocates buffers based on batch, beam, input and hidden dimensions. CUTLASS MoE/mixed-GEMM build options default on, and CMake may execute git submodule update --init 3rdparty/cutlass during configure.
 
-## Why this project is used
+## Maintenance and deployment caveats
+The README explicitly says development moved to TensorRT-LLM and this repo will receive no further development; last push was 2024-03-27. Prefer TensorRT-LLM for new NVIDIA LLM inference deployments. Pin the CUTLASS submodule and build in a controlled environment. Historical CUDA/framework requirements are not a current compatibility guarantee. No vulnerability was confirmed by this static review.
 
-Transformer related optimization, including BERT, GPT
+## Evidence and review boundary
+[README](https://github.com/NVIDIA/FasterTransformer/blob/main/README.md); [LICENSE](https://github.com/NVIDIA/FasterTransformer/blob/main/LICENSE); [CMakeLists.txt](https://github.com/NVIDIA/FasterTransformer/blob/main/CMakeLists.txt); [GPT example](https://github.com/NVIDIA/FasterTransformer/blob/main/examples/cpp/gpt/gpt_example.cc); [ParallelGpt.cc](https://github.com/NVIDIA/FasterTransformer/blob/main/src/fastertransformer/models/multi_gpu_gpt/ParallelGpt.cc); [TensorParallelDecoderSelfAttentionLayer.h](https://github.com/NVIDIA/FasterTransformer/blob/main/src/fastertransformer/layers/attention_layers/TensorParallelDecoderSelfAttentionLayer.h).
 
-## Core features
-
-No separately supported feature list extracted.
-
-## Technology stack
-
-- Languages: C++, Cuda, CMake, Python, Shell, Makefile, C, HCL
-- Frameworks/libraries: Unknown / not established
-- Dependency names: Unknown / not established
-- Build/package tools: CMake configuration
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
-
-## Architecture
-
-Architecture is not interpreted in evidence-only mode. Sampled source files: src/fastertransformer/cutlass_extensions/include/cutlass_extensions/arch/mma.h, src/fastertransformer/cutlass_extensions/include/cutlass_extensions/compute_occupancy.h, src/fastertransformer/cutlass_extensions/include/cutlass_extensions/epilogue/epilogue_quant_helper.h, src/fastertransformer/cutlass_extensions/include/cutlass_extensions/epilogue/thread/ft_fused_activations.h
-
-## Setup and usage
-
-No setup information established.
-
-## Limitations and caveats
-
-- Known issues: - Cannot compile on tensorflow 2.10 due to undefined symbol issue.
-- Known issues: - Undefined symbol errors when import the extension
-- Known issues: - Please import torch first. If this has been done, it is due to the incompatible C++ ABI. You may need to check the PyTorch used during compilation and execution are the same, or you need to check how your PyTorch is compiled, or the version of your GCC, etc.
-- Known issues: - Results of TensorFlow and OP would be different in decoding. This problem is caused by the accumulated log probability, and we do not avoid this problem.
-- Known issues: - If encounter some problem in the custom environment, try to use the gcc/g++ 4.8 to build the project of TensorFlow op, especially for TensorFlow 1.14.
-
-## Evidence and provenance
-
-- README: https://github.com/NVIDIA/FasterTransformer/blob/main/README.md
-- README SHA: 8dd9bb15380a32e356a212da5529326b4f642c74
-- Manifests: CMakeLists.txt, 3rdparty/CMakeLists.txt, examples/CMakeLists.txt, src/CMakeLists.txt, tests/CMakeLists.txt, 3rdparty/common/CMakeLists.txt
-- Sampled source files: src/fastertransformer/cutlass_extensions/include/cutlass_extensions/arch/mma.h, src/fastertransformer/cutlass_extensions/include/cutlass_extensions/compute_occupancy.h, src/fastertransformer/cutlass_extensions/include/cutlass_extensions/epilogue/epilogue_quant_helper.h, src/fastertransformer/cutlass_extensions/include/cutlass_extensions/epilogue/thread/ft_fused_activations.h
-- Git tree state: captured
-- Evidence fingerprint: 8be75f295052991e7608d100199e48cb925250faa3199cb17058e051dcf5f261
-
-## Unverified / unknown
-
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+No build, CUTLASS download, model conversion, GPU inference, multi-GPU run, benchmark or security test was performed.

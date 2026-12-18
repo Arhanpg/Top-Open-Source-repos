@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-17T19:15:37+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T20:12:00+05:30'
+manual_reviewed_at: '2026-12-18T20:12:00+05:30'
 evidence_fingerprint: 8ce8caaa88f4ab1b6de8e9b91a453735306660dbfb38b88e0f32e510f29d5c04
 repository_metadata:
   company: NVIDIA
@@ -71,6 +72,20 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected README, licence, build/package metadata and implementation files manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, tests, runtime, deployment, model inference/training, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'Automatic1111 extension creates static/dynamic TensorRT engines for Stable Diffusion 1.5/2.1, SDXL, SDXL Turbo and LCM.'
+    - 'scripts/trt.py manages model profiles, allocates device buffers and dispatches inference on the active CUDA stream.'
+    - 'Exporter handles ONNX/LoRA weight changes; install.py pins TensorRT 9.0.1.post11.dev4 and cuDNN 8.9.4.25 with pip prerelease installation and NVIDIA package index.'
+    - 'README requires resolution multiples of 64 and notes higher VRAM needs for SDXL; engines depend on resolution, batch and profile configuration.'
+    - 'Last push was 2024-06-14, making installer/version guidance historical.'
+  limitations:
+    - 'Installer''s TensorRT prerelease pin and cuDNN version are old; do not run blindly in a global/current environment.'
+    - 'Engine compatibility is device/profile/version-specific; revalidate resolution/batch/VRAM and driver/toolkit support.'
+    - 'No install, ONNX export, engine build or inference performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/Stable-Diffusion-WebUI-TensorRT/blob/main/README.md
@@ -99,4 +114,29 @@ evidence_sources:
 - type: source_file
   path: model_helper.py
   blob_sha: 9a68d5d3fe4d42bc3aa0e91e1966039044dce4b7
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/Stable-Diffusion-WebUI-TensorRT/blob/main/README.md'
+  path: 'README.md'
+  blob_sha: 'eacd212d2376d99079cac1055a8fb35e9f89dd55'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/Stable-Diffusion-WebUI-TensorRT/blob/main/LICENSE'
+  path: 'LICENSE'
+  blob_sha: '99d862fe15e30a7fe143d84dc4f88773f89a5c1f'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Stable-Diffusion-WebUI-TensorRT/blob/main/scripts/trt.py'
+  path: 'scripts/trt.py'
+  blob_sha: '1c16b74b7fa41a1fab59c6f46c664092f0b545f0'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Stable-Diffusion-WebUI-TensorRT/blob/main/exporter.py'
+  path: 'exporter.py'
+  blob_sha: 'fdc2379bc8f14233d114c0f05502fbcdfc85d4f8'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Stable-Diffusion-WebUI-TensorRT/blob/main/install.py'
+  path: 'install.py'
+  blob_sha: '105ad569e07ba047037978a7180e6ad9344fcb88'
   retrieved: true

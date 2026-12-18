@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-05T15:18:14+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T20:12:00+05:30'
+manual_reviewed_at: '2026-12-18T20:12:00+05:30'
 evidence_fingerprint: ca0ccb7e2d83959a681ccfc1316a85020a2b967490f5286329eadece07506a6e
 repository_metadata:
   company: NVIDIA
@@ -10,7 +11,7 @@ repository_metadata:
   url: https://github.com/NVIDIA/MinkowskiEngine
   description: Minkowski Engine is an auto-diff neural network library for high-dimensional sparse tensors
   default_branch: master
-  license_spdx: NOASSERTION
+  license_spdx: MIT
   archived: false
   fork: false
   disabled: false
@@ -110,6 +111,20 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected README, licence, build/package metadata and implementation files manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, tests, runtime, deployment, model inference/training, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'PyTorch automatic-differentiation layers on high-dimensional sparse coordinate/feature tensors, with 3D perception and reconstruction examples.'
+    - 'Coordinate manager selects CUDA coordinate maps when backend reports CUDA, otherwise CPU maps, and exposes an override.'
+    - 'setup.py uses PyTorch C++/CUDA extension machinery and explicitly rejects Windows.'
+    - 'README says Python >=3.6, PyTorch >=1.7 and CUDA >=10.1.243, while requirements.txt says torch >=1.4,<1.7.'
+    - 'README news is dated 2021 and last push was 2024-03-05; compatibility guidance is legacy until tested.'
+  limitations:
+    - 'requirements.txt and README PyTorch bounds disagree; modern PyTorch/CUDA compatibility not verified.'
+    - 'Windows unsupported; compiler, CUDA and PyTorch ABI versions must align.'
+    - 'No extension build, dataset training or runtime test performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/MinkowskiEngine/blob/master/README.md
@@ -167,4 +182,39 @@ evidence_sources:
 - type: source_file
   path: src/3rdparty/cudf/types.hpp
   blob_sha: 8818bc046edb8f7a14fea296f3351ed2def1bf3d
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/MinkowskiEngine/blob/master/README.md'
+  path: 'README.md'
+  blob_sha: '048588159eb474cfb511251fbf5294db35518176'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/MinkowskiEngine/blob/master/LICENSE'
+  path: 'LICENSE'
+  blob_sha: 'b84a7464c7b5ff0b85c129b2a5591c5fe5b2a958'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/MinkowskiEngine/blob/master/setup.py'
+  path: 'setup.py'
+  blob_sha: '452ea57ab17440a059c6e3c9af4689705ba8a805'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/MinkowskiEngine/blob/master/requirements.txt'
+  path: 'requirements.txt'
+  blob_sha: 'f4a1b2d9bcb0f7553485033ea5a7e38a120b720f'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/MinkowskiEngine/blob/master/MinkowskiEngine/MinkowskiCoordinateManager.py'
+  path: 'MinkowskiEngine/MinkowskiCoordinateManager.py'
+  blob_sha: 'a350b7607dbcae57df14dde634ac0215c36ba1ea'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/MinkowskiEngine/blob/master/MinkowskiEngine/utils/quantization.py'
+  path: 'MinkowskiEngine/utils/quantization.py'
+  blob_sha: 'd9ff7a26e325b6de157f4d293f1a4b9b364cea2f'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/MinkowskiEngine/blob/master/MinkowskiEngine/MinkowskiSparseTensor.py'
+  path: 'MinkowskiEngine/MinkowskiSparseTensor.py'
+  blob_sha: 'b80d5f49461fe1042ae0c08f1f677c5af47dab19'
   retrieved: true

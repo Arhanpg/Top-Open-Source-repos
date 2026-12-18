@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-16T08:12:03+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T20:12:00+05:30'
+manual_reviewed_at: '2026-12-18T20:12:00+05:30'
 evidence_fingerprint: e60b94475d678a414c4f279528df64adc185f2a3bea41004ea9be6130e274ee8
 repository_metadata:
   company: NVIDIA
@@ -73,6 +74,20 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected README, licence, build/package metadata and implementation files manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, tests, runtime, deployment, model inference/training, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'BSD-3-Clause C++20 numerical computing library for arbitrary-rank tensor expressions across NVIDIA GPU and multithreaded CPU backends.'
+    - 'Current CMake sets MatX 1.2.0 and requires CMake 3.30.4; CUDA architecture defaults to native unless explicitly supplied.'
+    - 'Typed tensor/view API uses tensor_impl_t; sparse tensor storage and formats use a separate abstraction.'
+    - 'CUDAJITExecutor fusion is experimental and rejects unsupported expression combinations.'
+    - 'Tensor view API warns that views share storage and synchronization is caller responsibility to avoid host/device races.'
+  limitations:
+    - 'CMake 3.30.4 and GPU architecture/library dependencies are material build prerequisites.'
+    - 'JIT fusion is shape/operator dependent and experimental; upstream timings are hardware/workload-specific.'
+    - 'No build, tests, GPU workload or concurrency test performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/MatX/blob/main/README.md
@@ -135,4 +150,34 @@ evidence_sources:
 - type: source_file
   path: cmake/rapids-cmake/testing/cmake/write_git_revision-no-git/main.cpp
   blob_sha: 8e1ebf025f8545cbb0305eb0d5a6fc83794c5f57
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/MatX/blob/main/README.md'
+  path: 'README.md'
+  blob_sha: '91792479af2b5d4007c979a3cae5ded3444429f0'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/MatX/blob/main/LICENSE'
+  path: 'LICENSE'
+  blob_sha: 'c1e187f3d2a8042181251750ebf1109ea6d1ed48'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/MatX/blob/main/CMakeLists.txt'
+  path: 'CMakeLists.txt'
+  blob_sha: '769a5ff9525a91ba44173d97927025e0659cc630'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/MatX/blob/main/include/matx/core/tensor.h'
+  path: 'include/matx/core/tensor.h'
+  blob_sha: '193710ca938f49ea140548935df1b2e7b3e311d1'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/MatX/blob/main/include/matx/core/tensor_impl.h'
+  path: 'include/matx/core/tensor_impl.h'
+  blob_sha: 'ebdc16ddbff54974bd42f464fc3907a4ff394121'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/MatX/blob/main/include/matx/core/sparse_tensor.h'
+  path: 'include/matx/core/sparse_tensor.h'
+  blob_sha: 'c0dc0da581a9723682c2cf713ff817989925bc8a'
   retrieved: true

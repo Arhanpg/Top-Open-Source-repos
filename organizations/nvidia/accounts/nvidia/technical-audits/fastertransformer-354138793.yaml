@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-01T18:49:25+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T20:12:00+05:30'
+manual_reviewed_at: '2026-12-18T20:12:00+05:30'
 evidence_fingerprint: 8be75f295052991e7608d100199e48cb925250faa3199cb17058e051dcf5f261
 repository_metadata:
   company: NVIDIA
@@ -78,6 +79,20 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected README, licence, build/package metadata and implementation files manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, tests, runtime, deployment, model inference/training, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'Legacy C++/CUDA transformer inference implementation with tensor/pipeline-parallel GPT and optimized encoder/decoder kernels.'
+    - 'README states development moved to TensorRT-LLM and this repository will receive no further development; last push 2024-03-27.'
+    - 'Root CMake requires CUDA 10.2+ and enables CUTLASS-related build options by default.'
+    - 'CMake may run git submodule update --init 3rdparty/cutlass during configuration.'
+    - 'ParallelGpt partitions work across tensor/pipeline-parallel world sizes and allocates buffers by batch, beam, input and hidden dimensions.'
+  limitations:
+    - 'Project is unmaintained and superseded by TensorRT-LLM; current framework support is not implied by historical docs.'
+    - 'CMake submodule fetch requires pinned revisions and controlled network access.'
+    - 'No build, model conversion, inference or benchmark performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/FasterTransformer/blob/main/README.md
@@ -137,4 +152,34 @@ evidence_sources:
 - type: source_file
   path: src/fastertransformer/cutlass_extensions/include/cutlass_extensions/epilogue/thread/ft_fused_activations.h
   blob_sha: bd4fafbfb95c2f148a90a7eb3126c5486cdf6c51
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/FasterTransformer/blob/main/README.md'
+  path: 'README.md'
+  blob_sha: '8dd9bb15380a32e356a212da5529326b4f642c74'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/FasterTransformer/blob/main/LICENSE'
+  path: 'LICENSE'
+  blob_sha: 'd645695673349e3947e8e5ae42332d0ac3164cd7'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/FasterTransformer/blob/main/CMakeLists.txt'
+  path: 'CMakeLists.txt'
+  blob_sha: '870e67f0a2d48367313b8349b77353ea8c9764c9'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/FasterTransformer/blob/main/examples/cpp/gpt/gpt_example.cc'
+  path: 'examples/cpp/gpt/gpt_example.cc'
+  blob_sha: '2f4b29799060de744f6bc7c7e731de46316dba55'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/FasterTransformer/blob/main/src/fastertransformer/models/multi_gpu_gpt/ParallelGpt.cc'
+  path: 'src/fastertransformer/models/multi_gpu_gpt/ParallelGpt.cc'
+  blob_sha: '93b80ae6e23787d9b6a8d669a07ff972f12c3dc1'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/FasterTransformer/blob/main/src/fastertransformer/layers/attention_layers/TensorParallelDecoderSelfAttentionLayer.h'
+  path: 'src/fastertransformer/layers/attention_layers/TensorParallelDecoderSelfAttentionLayer.h'
+  blob_sha: '4ac28d561555e4c3306d7ba73590f64dd474e342'
   retrieved: true
