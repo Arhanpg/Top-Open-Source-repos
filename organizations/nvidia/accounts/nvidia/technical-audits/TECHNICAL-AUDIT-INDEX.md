@@ -1,11 +1,11 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-18T18:38:00+05:30
+Updated: 2026-12-18T19:28:00+05:30
 
 ## Status counts
 
-- evidence_only: 157
-- manual_reviewed: 20
+- evidence_only: 151
+- manual_reviewed: 26
 
 ## Repository dossiers
 
@@ -56,7 +56,7 @@ Updated: 2026-12-18T18:38:00+05:30
 | diversity-sampling-734092499 | evidence_only | [diversity-sampling-734092499.md](diversity-sampling-734092499.md) | [diversity-sampling-734092499.yaml](diversity-sampling-734092499.yaml) |
 | dl4agx-180070507 | evidence_only | [dl4agx-180070507.md](dl4agx-180070507.md) | [dl4agx-180070507.yaml](dl4agx-180070507.yaml) |
 | dlss-390024694 | evidence_only | [dlss-390024694.md](dlss-390024694.md) | [dlss-390024694.yaml](dlss-390024694.yaml) |
-| dreamdojo-1153657100 | evidence_only | [dreamdojo-1153657100.md](dreamdojo-1153657100.md) | [dreamdojo-1153657100.yaml](dreamdojo-1153657100.yaml) |
+| dreamdojo-1153657100 | manual_reviewed | [dreamdojo-1153657100.md](dreamdojo-1153657100.md) | [dreamdojo-1153657100.yaml](dreamdojo-1153657100.yaml) |
 | eigensolver-gpu-92551715 | evidence_only | [eigensolver-gpu-92551715.md](eigensolver-gpu-92551715.md) | [eigensolver-gpu-92551715.yaml](eigensolver-gpu-92551715.yaml) |
 | fabric-manager-client-943478182 | evidence_only | [fabric-manager-client-943478182.md](fabric-manager-client-943478182.md) | [fabric-manager-client-943478182.yaml](fabric-manager-client-943478182.yaml) |
 | falcor-64880686 | evidence_only | [falcor-64880686.md](falcor-64880686.md) | [falcor-64880686.yaml](falcor-64880686.yaml) |
@@ -107,7 +107,7 @@ Updated: 2026-12-18T18:38:00+05:30
 | nemo-fabric-1270594015 | evidence_only | [nemo-fabric-1270594015.md](nemo-fabric-1270594015.md) | [nemo-fabric-1270594015.yaml](nemo-fabric-1270594015.yaml) |
 | nemo-framework-launcher-585626839 | evidence_only | [nemo-framework-launcher-585626839.md](nemo-framework-launcher-585626839.md) | [nemo-framework-launcher-585626839.yaml](nemo-framework-launcher-585626839.yaml) |
 | nemo-inspector-892831303 | evidence_only | [nemo-inspector-892831303.md](nemo-inspector-892831303.md) | [nemo-inspector-892831303.yaml](nemo-inspector-892831303.yaml) |
-| nemo-relay-1197824527 | evidence_only | [nemo-relay-1197824527.md](nemo-relay-1197824527.md) | [nemo-relay-1197824527.yaml](nemo-relay-1197824527.yaml) |
+| nemo-relay-1197824527 | manual_reviewed | [nemo-relay-1197824527.md](nemo-relay-1197824527.md) | [nemo-relay-1197824527.yaml](nemo-relay-1197824527.yaml) |
 | nemo-relay-plugins-1353826079 | evidence_only | [nemo-relay-plugins-1353826079.md](nemo-relay-plugins-1353826079.md) | [nemo-relay-plugins-1353826079.yaml](nemo-relay-plugins-1353826079.yaml) |
 | nemo-retriever-846145923 | manual_reviewed | [nemo-retriever-846145923.md](nemo-retriever-846145923.md) | [nemo-retriever-846145923.yaml](nemo-retriever-846145923.yaml) |
 | nemo-speech-cpp-1301504857 | evidence_only | [nemo-speech-cpp-1301504857.md](nemo-speech-cpp-1301504857.md) | [nemo-speech-cpp-1301504857.yaml](nemo-speech-cpp-1301504857.yaml) |
@@ -127,7 +127,7 @@ Updated: 2026-12-18T18:38:00+05:30
 | nvidiaopticalflowsdk-186455511 | evidence_only | [nvidiaopticalflowsdk-186455511.md](nvidiaopticalflowsdk-186455511.md) | [nvidiaopticalflowsdk-186455511.yaml](nvidiaopticalflowsdk-186455511.yaml) |
 | nvpipe-78773103 | evidence_only | [nvpipe-78773103.md](nvpipe-78773103.md) | [nvpipe-78773103.yaml](nvpipe-78773103.yaml) |
 | nvplsamples-719181722 | evidence_only | [nvplsamples-719181722.md](nvplsamples-719181722.md) | [nvplsamples-719181722.yaml](nvplsamples-719181722.yaml) |
-| nvsentinel-1057960049 | evidence_only | [nvsentinel-1057960049.md](nvsentinel-1057960049.md) | [nvsentinel-1057960049.yaml](nvsentinel-1057960049.yaml) |
+| nvsentinel-1057960049 | manual_reviewed | [nvsentinel-1057960049.md](nvsentinel-1057960049.md) | [nvsentinel-1057960049.yaml](nvsentinel-1057960049.yaml) |
 | nvsm-189448307 | evidence_only | [nvsm-189448307.md](nvsm-189448307.md) | [nvsm-189448307.yaml](nvsm-189448307.yaml) |
 | nvtx-249518217 | evidence_only | [nvtx-249518217.md](nvtx-249518217.md) | [nvtx-249518217.yaml](nvtx-249518217.yaml) |
 | o-ran-archive-409711853 | evidence_only | [o-ran-archive-409711853.md](o-ran-archive-409711853.md) | [o-ran-archive-409711853.yaml](o-ran-archive-409711853.yaml) |
@@ -139,7 +139,7 @@ Updated: 2026-12-18T18:38:00+05:30
 | optix-apps-239562369 | evidence_only | [optix-apps-239562369.md](optix-apps-239562369.md) | [optix-apps-239562369.yaml](optix-apps-239562369.yaml) |
 | osmo-1068016976 | evidence_only | [osmo-1068016976.md](osmo-1068016976.md) | [osmo-1068016976.yaml](osmo-1068016976.yaml) |
 | owl-1076526906 | evidence_only | [owl-1076526906.md](owl-1076526906.md) | [owl-1076526906.yaml](owl-1076526906.yaml) |
-| personal-ai-router-1287563862 | evidence_only | [personal-ai-router-1287563862.md](personal-ai-router-1287563862.md) | [personal-ai-router-1287563862.yaml](personal-ai-router-1287563862.yaml) |
+| personal-ai-router-1287563862 | manual_reviewed | [personal-ai-router-1287563862.md](personal-ai-router-1287563862.md) | [personal-ai-router-1287563862.yaml](personal-ai-router-1287563862.yaml) |
 | pixelview-273047309 | evidence_only | [pixelview-273047309.md](pixelview-273047309.md) | [pixelview-273047309.yaml](pixelview-273047309.yaml) |
 | pldm-unpack-684624108 | evidence_only | [pldm-unpack-684624108.md](pldm-unpack-684624108.md) | [pldm-unpack-684624108.yaml](pldm-unpack-684624108.yaml) |
 | prbench-70196956 | evidence_only | [prbench-70196956.md](prbench-70196956.md) | [prbench-70196956.yaml](prbench-70196956.yaml) |
@@ -154,7 +154,7 @@ Updated: 2026-12-18T18:38:00+05:30
 | rad-mmm-phonemizer-699552026 | evidence_only | [rad-mmm-phonemizer-699552026.md](rad-mmm-phonemizer-699552026.md) | [rad-mmm-phonemizer-699552026.yaml](rad-mmm-phonemizer-699552026.yaml) |
 | rivermax-571669996 | evidence_only | [rivermax-571669996.md](rivermax-571669996.md) | [rivermax-571669996.yaml](rivermax-571669996.yaml) |
 | rtx-ai-toolkit-808729288 | evidence_only | [rtx-ai-toolkit-808729288.md](rtx-ai-toolkit-808729288.md) | [rtx-ai-toolkit-808729288.yaml](rtx-ai-toolkit-808729288.yaml) |
-| ruler-784470957 | evidence_only | [ruler-784470957.md](ruler-784470957.md) | [ruler-784470957.yaml](ruler-784470957.yaml) |
+| ruler-784470957 | manual_reviewed | [ruler-784470957.md](ruler-784470957.md) | [ruler-784470957.yaml](ruler-784470957.yaml) |
 | ska-gpu-degrid-65234148 | evidence_only | [ska-gpu-degrid-65234148.md](ska-gpu-degrid-65234148.md) | [ska-gpu-degrid-65234148.yaml](ska-gpu-degrid-65234148.yaml) |
 | ska-gpu-direct-convolve-65234265 | evidence_only | [ska-gpu-direct-convolve-65234265.md](ska-gpu-direct-convolve-65234265.md) | [ska-gpu-direct-convolve-65234265.yaml](ska-gpu-direct-convolve-65234265.yaml) |
 | ska-gpu-grid-65234105 | evidence_only | [ska-gpu-grid-65234105.md](ska-gpu-grid-65234105.md) | [ska-gpu-grid-65234105.yaml](ska-gpu-grid-65234105.yaml) |
@@ -171,7 +171,7 @@ Updated: 2026-12-18T18:38:00+05:30
 | symnmf-factors-1311287704 | evidence_only | [symnmf-factors-1311287704.md](symnmf-factors-1311287704.md) | [symnmf-factors-1311287704.yaml](symnmf-factors-1311287704.yaml) |
 | tamingaistoragesystems-1382983958 | evidence_only | [tamingaistoragesystems-1382983958.md](tamingaistoragesystems-1382983958.md) | [tamingaistoragesystems-1382983958.yaml](tamingaistoragesystems-1382983958.yaml) |
 | tensorrt-184657328 | manual_reviewed | [tensorrt-184657328.md](tensorrt-184657328.md) | [tensorrt-184657328.yaml](tensorrt-184657328.yaml) |
-| tensorrt-edge-llm-1068647533 | evidence_only | [tensorrt-edge-llm-1068647533.md](tensorrt-edge-llm-1068647533.md) | [tensorrt-edge-llm-1068647533.yaml](tensorrt-edge-llm-1068647533.yaml) |
+| tensorrt-edge-llm-1068647533 | manual_reviewed | [tensorrt-edge-llm-1068647533.md](tensorrt-edge-llm-1068647533.md) | [tensorrt-edge-llm-1068647533.yaml](tensorrt-edge-llm-1068647533.yaml) |
 | tensorrt-incubator-836372209 | evidence_only | [tensorrt-incubator-836372209.md](tensorrt-incubator-836372209.md) | [tensorrt-incubator-836372209.yaml](tensorrt-incubator-836372209.yaml) |
 | tensorrt-llm-679366051 | manual_reviewed | [tensorrt-llm-679366051.md](tensorrt-llm-679366051.md) | [tensorrt-llm-679366051.yaml](tensorrt-llm-679366051.yaml) |
 | tensorrt-model-connect-1216320259 | evidence_only | [tensorrt-model-connect-1216320259.md](tensorrt-model-connect-1216320259.md) | [tensorrt-model-connect-1216320259.yaml](tensorrt-model-connect-1216320259.yaml) |

@@ -1,6 +1,6 @@
 # Repository technical-audit progress
 
-Updated: 2026-12-18T18:38:00+05:30
+Updated: 2026-12-18T19:28:00+05:30
 
 ## Latest run
 
@@ -13,9 +13,9 @@ Updated: 2026-12-18T18:38:00+05:30
 - Inventory records: 33806
 - YAML audit records: 6011
 - Markdown dossiers expected: 6011
-- evidence_only: 5837
+- evidence_only: 5831
 - insufficient_evidence: 59
-- manual_reviewed: 115
+- manual_reviewed: 121
 
 ## Status definitions
 
@@ -64,3 +64,17 @@ Twelve existing NVIDIA account dossier pairs were manually reviewed against upst
 - **NVFlare:** Reviewed README, packaging, message authentication and authorization policy. The source binds claimed origins to authenticated transport peers or trusted topology parents and explicitly warns that cleartext or one-way TLS does not authenticate the peer. Data locality alone does not establish differential privacy or secure aggregation.
 
 The primary NVIDIA account index now records 20 manual_reviewed and 157 evidence_only dossiers (177 total). Global generated audit coverage remains 6,011 pairs: 5,837 evidence_only, 59 insufficient_evidence and 115 manual_reviewed. No build, training, GPU inference, agent run, RAG ingestion, federated-learning job, benchmark, network scan or penetration test was performed.
+
+
+## Manual review batch — 2026-12-18 (NVIDIA agent, GPU operations and research)
+
+Six existing NVIDIA dossier pairs were upgraded from evidence_only to manual_reviewed after inspecting current README, licence/security files, build manifests and selected source paths.
+
+- **NeMo Relay:** Current plugin configuration explicitly applies secure defaults before manifest evaluation: dynamic plugins require successful startup and signature attestation unless overridden. Policy includes Ed25519 trust roots and artifact digests. The daemon token reader rejects symlinks, non-regular, wrong-owner, permissively readable, oversized or malformed token files and does not log token contents.
+- **NVSentinel:** The Quick Start defaults to health monitoring only; node protection/remediation is optional. The sampled fault-remediation ClusterRole includes cluster-wide node update/patch and job create/delete/update permissions, plus action-derived custom-resource rules. Enabling reboot/termination actions therefore requires careful review of the rendered role and maintenance configuration.
+- **Personal AI Router:** PAIR distributes independent requests to one eligible paired node rather than pooling VRAM. Its documented trust model treats paired devices as mutually trusted; the initial six-digit PIN is not strong against active interception, while later protected node traffic uses authenticated encryption. Plaintext inference endpoints must be loopback-only; local OS users and engine-level tenant isolation are outside its threat model.
+- **TensorRT Edge-LLM:** Current 0.12.2 README and package metadata were reviewed. Scheduler settings are validated before engine construction; the GR00T embodiment policy translates action/observation metadata; the safety runtime defines operational, closed and terminal failed lifecycle states. These controls do not constitute API authentication or robot safety certification.
+- **DreamDojo:** Source, package, lockfile, Docker and video/action inference path were reviewed. The project claims 44,000 hours of pretraining video and 2B/14B checkpoints, with an upstream 10-FPS long-horizon result. Inference accepts an S3 credentials path and distributed context-parallel setting. Checkpoint/dataset terms are separate from Apache-2.0 source code.
+- **RULER:** The benchmark uses four synthetic task categories and 13 configurations; the README expressly states this is not comprehensive and cannot replace realistic tasks. The client wrapper uses HTTP PUT or an SSH tunnel, retries three times and creates at least 96 workers, so benchmark concurrency and server isolation must be controlled. Results from externally sourced model rows should not be mistaken for one in-repository controlled run.
+
+The primary NVIDIA account index now records 26 manual_reviewed and 151 evidence_only dossiers (177 total). Global generated technical-audit coverage remains 6,011 pairs: 5,831 evidence_only, 59 insufficient_evidence and 121 manual_reviewed. No build, cluster deployment, GPU inference, benchmark, model training, robot control, network scan or penetration test was performed.
