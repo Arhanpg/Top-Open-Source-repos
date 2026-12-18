@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-17T01:55:59+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: 3280f148c9a237e6fc7ecd3134bd94c0626f1f91605f756579b0d6cee2dff308
 repository_metadata:
   company: NVIDIA
@@ -14,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T13:57:46Z'
-  stars: 293
+  pushed_at: '2026-12-17T16:55:20Z'
+  stars: 300
   readme_url: https://github.com/NVIDIA/NeMo-Speech.cpp/blob/main/README.md
   readme_path: README.md
   readme_sha: fb5be89470deacd512e158c082b10145e2ee1c28
@@ -35,7 +36,7 @@ repository_metadata:
     status: captured
     sha: 4b0d12d2b7e2fb409116ce3681b10468f86573b1
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected current README, licence/security guidance, manifests and implementation files; not exhaustive.'
 analysis:
   purpose: Models &nbsp;|&nbsp; Installation &nbsp;|&nbsp; Quick Start &nbsp;|&nbsp; Documentation &nbsp;|&nbsp;
     API Reference
@@ -90,6 +91,21 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected current upstream README, licence/security guidance, manifests and implementation files were manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, runtime, container, GPU job, benchmark, data capture, fuzzing or penetration test was performed.'
+  findings:
+    - 'NeMo-Speech.cpp is a native C++ runtime for ASR, diarization, NMT, TTS and realtime VoiceChat with CPU/CUDA and other backend choices.'
+    - 'README says release archives are checked against published SHA-256 and first-use default GGUF model download also verifies pinned size and SHA-256.'
+    - 'Model store streams file hashing in 1 MiB buffers, checks archive checksum fields and rejects absolute or parent-traversal paths when extracting tokenizer assets.'
+    - 'GGUF loader uses mmap where supported and validates mapped tensor ranges with subtraction-based bounds checks before pointer access; buffered path validates requested tensor range before reading.'
+    - 'Example HTTP server binds to 127.0.0.1:8080, configures 512 MiB max upload and 30-second read/write timeouts; API key, CORS origin and TLS cert/key are optional settings.'
+  limitations:
+    - 'Loopback bind is the safe local default, not an externally reachable service configuration. Add API-key authentication and TLS/reverse-proxy protection before exposing HTTP/WebSocket routes.'
+    - 'The example 512 MiB upload ceiling is large for public-facing service; set workload-appropriate limits, rate controls and concurrency budgets.'
+    - 'Checksums establish integrity relative to the pinned manifest, not model provenance, licence or content safety; review external model terms.'
+    - 'No source build, model download, audio transcription, HTTP/WebSocket deployment, gRPC call or security test was run.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/NeMo-Speech.cpp/blob/main/README.md
@@ -150,4 +166,44 @@ evidence_sources:
 - type: source_file
   path: app/bench_asr.cpp
   blob_sha: 990dc513a05494146057e5bf6c292c2dedc0a7a3
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/NeMo-Speech.cpp/blob/main/README.md'
+  path: 'README.md'
+  blob_sha: 'fb5be89470deacd512e158c082b10145e2ee1c28'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/NeMo-Speech.cpp/blob/main/LICENSE'
+  path: 'LICENSE'
+  blob_sha: 'a98019d81d0919b67368ec33e7c6d1f14462e885'
+  retrieved: true
+- type: security_policy
+  url: 'https://github.com/NVIDIA/NeMo-Speech.cpp/blob/main/SECURITY.md'
+  path: 'SECURITY.md'
+  blob_sha: '2210cbf58abbbbcce6a09bec9d006d5d187c2bee'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/NeMo-Speech.cpp/blob/main/CMakeLists.txt'
+  path: 'CMakeLists.txt'
+  blob_sha: '9817915221d42bf0672da79342f175b37eedf3c9'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/NeMo-Speech.cpp/blob/main/app/model_store.cpp'
+  path: 'app/model_store.cpp'
+  blob_sha: '468f6e7dedaa38c62ca843720fd5fafd29829f32'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/NeMo-Speech.cpp/blob/main/src/runtime/ggml/loader.cpp'
+  path: 'src/runtime/ggml/loader.cpp'
+  blob_sha: 'c77236acdd421475ac862ed0e3da029b2925314a'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/NeMo-Speech.cpp/blob/main/src/asr/encoder/cache_aware_encoder.cpp'
+  path: 'src/asr/encoder/cache_aware_encoder.cpp'
+  blob_sha: 'dc49f034e8cdbfbf477d243eede7b99d12a3eac5'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/NeMo-Speech.cpp/blob/main/config/server.example.yaml'
+  path: 'config/server.example.yaml'
+  blob_sha: 'dffc6c4ffd695b9492e8837e118346e19b9e174c'
   retrieved: true

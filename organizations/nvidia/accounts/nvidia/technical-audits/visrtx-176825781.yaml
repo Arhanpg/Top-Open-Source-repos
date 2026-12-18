@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-18T08:39:01+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: 084e34f0474922882f25ca21a308c9457276db034098e71f8ec78255c39eeafb
 repository_metadata:
   company: NVIDIA
@@ -10,11 +11,11 @@ repository_metadata:
   url: https://github.com/NVIDIA/VisRTX
   description: OptiX + GL based implementations of ANARI
   default_branch: next_release
-  license_spdx: NOASSERTION
+  license_spdx: BSD-3-Clause
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-11T19:08:42Z'
+  pushed_at: '2026-12-17T21:34:24Z'
   stars: 280
   readme_url: https://github.com/NVIDIA/VisRTX/blob/next_release/README.md
   readme_path: README.md
@@ -35,7 +36,7 @@ repository_metadata:
     status: captured
     sha: e22d8916ac8481f58d8e13fd6ffaf6fd54f51e5d
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected current README, licence/security guidance, manifests and implementation files; not exhaustive.'
 analysis:
   purpose: This repository contains multiple implementations of the [Khronos ANARI standard](https://www.khronos.org/anari)
     developed by the HPC Visualization Developer Technology team at NVIDIA, primarily for scalable, scientific visualizations.
@@ -64,6 +65,19 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected current upstream README, licence/security guidance, manifests and implementation files were manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, runtime, container, GPU job, benchmark, data capture, fuzzing or penetration test was performed.'
+  findings:
+    - 'VisRTX implements ANARI devices for visualization: RTX based on OptiX and an explicitly experimental OpenGL device.'
+    - 'Root source is BSD-3-Clause; external libraries keep separate licences. CMake 3.17 builds C++17 project version 26.09, with RTX and OpenGL device options ON by default.'
+    - 'CUDA preprocessing handles triangle/sphere/curve/cone/cylinder/SDF geometry bounds and area distributions, using CUDA streams and CUB scan support.'
+    - 'Authored tangent converter accepts supported ANARI float32 Vec3 tangent input and pads to Vec4 with default +1 handedness; unsupported element types are reported and omitted rather than reinterpreted.'
+  limitations:
+    - 'OpenGL device is experimental; do not infer the same maturity as the RTX device.'
+    - 'Build requires a compatible OptiX/CUDA/GPU/driver and external library matrix; external components carry separate licence obligations.'
+    - 'No CMake build, OptiX render, ANARI device integration, CUDA execution or performance test was run.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/VisRTX/blob/next_release/README.md
@@ -120,4 +134,29 @@ evidence_sources:
 - type: source_file
   path: devices/gl/src/ConcurrentArray.h
   blob_sha: ac969f6bee81c4da4e8a3a8c8aaeb4e874a3ec75
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/VisRTX/blob/next_release/README.md'
+  path: 'README.md'
+  blob_sha: 'c833771f9fc6a29a88ff556e153fb9e448c3bfb7'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/VisRTX/blob/next_release/LICENSE'
+  path: 'LICENSE'
+  blob_sha: '3723075f45fb71a1e632719f8f54ef8d96a9d31a'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/VisRTX/blob/next_release/CMakeLists.txt'
+  path: 'CMakeLists.txt'
+  blob_sha: 'e53a35fb0508e5979264513239c358c63142599a'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/VisRTX/blob/next_release/devices/rtx/device/geometry/Preprocessing.cu'
+  path: 'devices/rtx/device/geometry/Preprocessing.cu'
+  blob_sha: 'd4689c25b4c802599ff767b775613c24a5dda81f'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/VisRTX/blob/next_release/devices/rtx/device/geometry/AuthoredTangent.cu'
+  path: 'devices/rtx/device/geometry/AuthoredTangent.cu'
+  blob_sha: '608a2f875423878a9977d9494ff199c7304ec1d1'
   retrieved: true

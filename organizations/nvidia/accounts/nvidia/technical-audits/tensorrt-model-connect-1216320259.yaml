@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-17T23:48:07+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: f957f07644a57d850cc8d1ce9c8576467a5d5cd76812365688418361ed2bd69a
 repository_metadata:
   company: NVIDIA
@@ -15,8 +16,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-11T21:52:47Z'
-  stars: 312
+  pushed_at: '2026-12-18T13:35:42Z'
+  stars: 315
   readme_url: https://github.com/NVIDIA/TensorRT-Model-Connect/blob/main/README.md
   readme_path: README.md
   readme_sha: a68e9a7afbd4cdc30344463fc6b3cffb97e6c515
@@ -36,7 +37,7 @@ repository_metadata:
     status: captured
     sha: cfd0621a15422828de3f6b4dfa250b13088d1bf5
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected current README, licence/security guidance, manifests and implementation files; not exhaustive.'
 analysis:
   purpose: Documentation&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;Quick Start&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;Model
     Support&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;API Reference
@@ -119,6 +120,21 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected current upstream README, licence/security guidance, manifests and implementation files were manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, runtime, container, GPU job, benchmark, data capture, fuzzing or penetration test was performed.'
+  findings:
+    - 'TensorRT-Model-Connect is a Public Preview framework for model-family-owned TensorRT builders/runtime pipelines that build supported Hugging Face or local checkpoints without intermediate ONNX export.'
+    - 'Root CMake 3.20 builds C/C++17/CUDA17, requires CUDAToolkit and nlohmann_json 3.11 and exposes optional server/backend/test targets.'
+    - 'Model-family resolver derives metadata from config.json/model_index.json/modular_model_index.json and local file lists, then matches explicit family declarations using model type, architectures, pipeline class and required files.'
+    - 'Family resolution is fail-closed on ambiguous matches; precision/quantization variants must be unique and explicitly supported or experimental.'
+    - 'C++ runtime ConfigView rejects duplicate keys, unknown keys and value-kind mismatches before family-specific validation; model/task interface requires retained field storage to live while Core snapshots the table.'
+  limitations:
+    - 'README explicitly labels the framework public preview and says APIs/scope/direction may change; do not treat current model support as a production SLA.'
+    - 'Checkpoint metadata-based family matching does not scan user-supplied weights for malware or prove model provenance; pin and inspect artifacts.'
+    - 'CUDA/TensorRT/compiler/GPU architecture and family-specific precision/quantization must match the selected recipe.'
+    - 'No CMake build, TensorRT build, checkpoint conversion, GPU inference or benchmark was run.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/TensorRT-Model-Connect/blob/main/README.md
@@ -179,4 +195,39 @@ evidence_sources:
 - type: source_file
   path: apps/server/python/trtmc_server/cli.py
   blob_sha: fba757b89a1e95449fb67be33bf00182ad54206b
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/TensorRT-Model-Connect/blob/main/README.md'
+  path: 'README.md'
+  blob_sha: 'a68e9a7afbd4cdc30344463fc6b3cffb97e6c515'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/TensorRT-Model-Connect/blob/main/LICENSE'
+  path: 'LICENSE'
+  blob_sha: 'f13d24c3fa482d61605d600e5ac1248799bd4107'
+  retrieved: true
+- type: security_policy
+  url: 'https://github.com/NVIDIA/TensorRT-Model-Connect/blob/main/SECURITY.md'
+  path: 'SECURITY.md'
+  blob_sha: 'fc1caf98c44271bfce2943a4c393a0b11ed0515e'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/TensorRT-Model-Connect/blob/main/CMakeLists.txt'
+  path: 'CMakeLists.txt'
+  blob_sha: '1ee5252d0b194316bd4a758db60faf687d410188'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/TensorRT-Model-Connect/blob/main/core/builder/tensorrt_model_connect/model_support.py'
+  path: 'core/builder/tensorrt_model_connect/model_support.py'
+  blob_sha: 'da491bcb48646504f2256738452fa929c5d36348'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/TensorRT-Model-Connect/blob/main/core/runtime/include/trtmc/internal/config.h'
+  path: 'core/runtime/include/trtmc/internal/config.h'
+  blob_sha: '5cd8d70fec9c3f7d6e86dc51a28c420da17db858'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/TensorRT-Model-Connect/blob/main/core/runtime/include/trtmc/internal/model.h'
+  path: 'core/runtime/include/trtmc/internal/model.h'
+  blob_sha: '0ea757ea16e84b64847507abced62c5a1c092f07'
   retrieved: true

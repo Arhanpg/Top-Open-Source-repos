@@ -1,71 +1,23 @@
 # NVIDIA/TensorRT-Model-Connect
 
-- Company: NVIDIA
-- Account: NVIDIA
 - Repository: https://github.com/NVIDIA/TensorRT-Model-Connect
-- Default branch: main
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-12-17T23:48:07+00:00
+- Default branch / repository ID: main / 1216320259
+- Stars at review: 315
+- Licence: Apache-2.0
+- Audit status: manual_reviewed
+- Manual review date: 2026-12-18
 
-## Project purpose
+## Purpose and architecture
+TensorRT-Model-Connect is a Public Preview framework for model-family-owned TensorRT builders/runtime pipelines that build supported Hugging Face or local checkpoints without intermediate ONNX export. It combines C++17/CUDA 17 runtime components with Python model-family builders and CMake.
 
-Documentation&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;Quick Start&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;Model Support&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;API Reference
+The resolver derives metadata from config.json, model_index.json or modular_model_index.json and local file lists, then matches explicit family declarations by model type, architecture, pipeline class and required files. Ambiguous family matches are rejected; precision/quantization variants must be unique and explicitly supported or experimental. Runtime ConfigView rejects duplicate keys, unknown keys and value-kind mismatches before family-specific validation. The model/task interface documents a storage-lifetime contract for field data retained by Core.
 
-## Why this project is used
+## Compatibility and security caveats
+README labels the project Public Preview/experimental and says APIs and scope may change. TensorRT, CUDA, compiler, GPU architecture and family-specific precision/quantization combinations must match the recipe. Checkpoint metadata matching is not a malware scanner or provenance validation; pin and inspect supplied model artifacts and isolate conversion environments.
 
-From PyTorch model to end-to-end TensorRT inference experience in two commands—AI-native, cross-platform, and built for the best possible user experience.
+No confirmed vulnerability was established by this selected static review.
 
-## Core features
+## Evidence and review boundary
+[README](https://github.com/NVIDIA/TensorRT-Model-Connect/blob/main/README.md); [LICENSE](https://github.com/NVIDIA/TensorRT-Model-Connect/blob/main/LICENSE); [SECURITY.md](https://github.com/NVIDIA/TensorRT-Model-Connect/blob/main/SECURITY.md); [CMake](https://github.com/NVIDIA/TensorRT-Model-Connect/blob/main/CMakeLists.txt); [model-family resolver](https://github.com/NVIDIA/TensorRT-Model-Connect/blob/main/core/builder/tensorrt_model_connect/model_support.py); [runtime config validation](https://github.com/NVIDIA/TensorRT-Model-Connect/blob/main/core/runtime/include/trtmc/internal/config.h); [model/task interface](https://github.com/NVIDIA/TensorRT-Model-Connect/blob/main/core/runtime/include/trtmc/internal/model.h).
 
-No separately supported feature list extracted.
-
-## Technology stack
-
-- Languages: Python, C++, C, CMake, Cuda, JavaScript, CSS, Dockerfile, Shell
-- Frameworks/libraries: Unknown / not established
-- Dependency names: @docusaurus/core, @docusaurus/preset-classic, @docusaurus/theme-mermaid, @fontsource-variable/inter, @mdx-js/react, @mermaid-js/layout-elk, @viz-js/viz, PyYAML, accelerate, aiperf, apache-tvm-ffi, clsx, cuda-python, datasets, diffusers, fastapi, h5py, huggingface_hub, lucide-react, ml_dtypes, numpy, onnx, pillow, prism-react-renderer, pycocotools, python-multipart, pyyaml, rouge-score, sacrebleu, safetensors, scipy, sentencepiece, soundfile, tensorrt, timm, transformers, uvicorn
-- Build/package tools: CMake configuration, Docker build configuration, npm-compatible manifest, Python project manifest, pip requirements file
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
-
-## Architecture
-
-Architecture is not interpreted in evidence-only mode. Sampled source files: apps/server/main.cpp, apps/server/python/trtmc_server/__main__.py, apps/server/python/trtmc_server/app.py, apps/server/python/trtmc_server/cli.py
-
-## Setup and usage
-
-- 🚀 Getting Started: **Recommended Quick Start: AI-Native**
-- 🚀 Getting Started: Give an AI coding agent with terminal, Docker, and NVIDIA GPU access this
-- 🚀 Getting Started: /goal Use the current TensorRT-Model-Connect checkout, or clone
-- 🚀 Getting Started: https://github.com/NVIDIA/TensorRT-Model-Connect.git if none is provided. Read
-- 🚀 Getting Started: AGENTS.md, then follow website/docs/getting-started/source-build.md and
-- 🚀 Getting Started: website/docs/getting-started/quick-start.md exactly. Do not modify source,
-- 🚀 Getting Started: tests, Dockerfiles, git history, or remote state. Report the selected GPU,
-- 🚀 Getting Started: exact commands, bundle path, inference output, and any deviation from the
-
-## Limitations and caveats
-
-No explicit limitations extracted; this does not mean none exist.
-
-## Evidence and provenance
-
-- README: https://github.com/NVIDIA/TensorRT-Model-Connect/blob/main/README.md
-- README SHA: a68e9a7afbd4cdc30344463fc6b3cffb97e6c515
-- Manifests: CMakeLists.txt, Dockerfile, pyproject.toml, website/package.json, apps/aiperf_qual/requirements.txt, apps/perf_serving/requirements.txt
-- Sampled source files: apps/server/main.cpp, apps/server/python/trtmc_server/__main__.py, apps/server/python/trtmc_server/app.py, apps/server/python/trtmc_server/cli.py
-- Git tree state: captured
-- Evidence fingerprint: f957f07644a57d850cc8d1ce9c8576467a5d5cd76812365688418361ed2bd69a
-
-## Unverified / unknown
-
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+No TensorRT build, checkpoint conversion, model download, GPU inference, backend load, benchmark or security test was performed.

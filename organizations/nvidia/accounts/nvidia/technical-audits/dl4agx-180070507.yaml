@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-28T21:14:09+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: a062dee8b169314972c6fef2c7f06f60c854ef91c6c64f9ba9374aaa336eee25
 repository_metadata:
   company: NVIDIA
@@ -10,12 +11,13 @@ repository_metadata:
   url: https://github.com/NVIDIA/DL4AGX
   description: Deep Learning tools and applications for NVIDIA AGX platforms.
   default_branch: master
-  license_spdx: null
+  license_spdx: NOASSERTION
+  license_scope_note: 'No repository-root LICENSE was found in the inspected tree; individual examples and vendored components have separate notices and terms.'
   archived: false
   fork: false
   disabled: false
   pushed_at: '2026-03-13T18:07:42Z'
-  stars: 304
+  stars: 305
   readme_url: https://github.com/NVIDIA/DL4AGX/blob/master/README.md
   readme_path: README.md
   readme_sha: 1201ee864225883884a317cfaf3435f5c2242c74
@@ -35,7 +37,7 @@ repository_metadata:
     status: captured
     sha: 4598fb1a529443d0d4beedd2482866328a1f2b9f
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected current README, licence/security guidance, manifests and implementation files; not exhaustive.'
 analysis:
   purpose: This repository contains model designs, deployment solutions for state-of-the-art networks, and inference
     samples for Autonomous Vehicle (AV) applications on NVIDIA DRIVE Platforms.
@@ -73,6 +75,21 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected current upstream README, licence/security guidance, manifests and implementation files were manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, runtime, container, GPU job, benchmark, data capture, fuzzing or penetration test was performed.'
+  findings:
+    - 'DL4AGX is a collection of autonomous-vehicle model training, optimization and TensorRT deployment examples rather than one unified SDK/application.'
+    - 'SparsityINT8 training utilities integrate NVIDIA Apex ASP pruning and construct 4:2 structured masks from model parameter/module layout.'
+    - 'DCNv4 preprocessing CUDA code prepares image input tensors for deployed models using configured dimensions, channels, padding and stride.'
+    - 'PETR TensorRT inference wrapper builds/loads an engine, configures optimization profiles and creates an execution context; inference supplies tensor device pointers and executes asynchronously.'
+    - 'No repository-root LICENSE was found in the inspected tree. Individual sample files and vendored projects can have different SPDX and dependency notices; no blanket licence should be inferred.'
+  limitations:
+    - 'Repository is not a uniform package; inspect each example, submodule and vendored dependency before redistribution or production use.'
+    - 'TensorRT engine/model inputs must match the selected optimization profile, shapes and dtypes; synchronize the stream before consuming asynchronous outputs.'
+    - 'Examples are platform/model-specific and may require separate toolchains, calibration datasets and NVIDIA DRIVE software.'
+    - 'No training, engine build, calibration, CUDA execution, model inference or security test was run.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/DL4AGX/blob/master/README.md
@@ -131,4 +148,29 @@ evidence_sources:
 - type: source_file
   path: AV-Solutions/uniad-trt/inference_app/enqueueV3/src/main.cpp
   blob_sha: 1fa0571a1ceb68eaa63842efb94d231bf3006445
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/DL4AGX/blob/master/README.md'
+  path: 'README.md'
+  blob_sha: '1201ee864225883884a317cfaf3435f5c2242c74'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/DL4AGX/blob/master/AV-Solutions/SparsityINT8/train_utils.py'
+  path: 'AV-Solutions/SparsityINT8/train_utils.py'
+  blob_sha: '9e6fc34c950f15217770c8e5187cc3b57bf8aab1'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/DL4AGX/blob/master/AV-Solutions/dcnv4-trt/src/preprocess.cu'
+  path: 'AV-Solutions/dcnv4-trt/src/preprocess.cu'
+  blob_sha: 'b1fdcf74869c0f2def761dbd597ac8e3023fbf81'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/DL4AGX/blob/master/AV-Solutions/petr-trt/export_eval/bev_deploy/hook/cache.py'
+  path: 'AV-Solutions/petr-trt/export_eval/bev_deploy/hook/cache.py'
+  blob_sha: '28ed4449bd6f09787af4925c6f199df1eb890712'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/DL4AGX/blob/master/AV-Solutions/petr-trt/export_eval/bev_deploy/trt/inference.py'
+  path: 'AV-Solutions/petr-trt/export_eval/bev_deploy/trt/inference.py'
+  blob_sha: '33d1afe2a46cc39c0317743308d34a120759bc50'
   retrieved: true

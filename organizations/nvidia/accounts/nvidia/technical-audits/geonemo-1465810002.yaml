@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-07T15:52:52+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: dff0aa8d733b633ab450c787495d0cc4ce9a5648055d35d033407669ce2ec023
 repository_metadata:
   company: NVIDIA
@@ -16,7 +17,7 @@ repository_metadata:
   fork: false
   disabled: false
   pushed_at: '2026-12-01T14:14:27Z'
-  stars: 238
+  stars: 329
   readme_url: https://github.com/NVIDIA/GeoNeMo/blob/main/README.md
   readme_path: README.md
   readme_sha: ab5cc0a4753814251189a776b5ae0996bd722205
@@ -36,7 +37,7 @@ repository_metadata:
     status: captured
     sha: 45057fb414f5dfabf267fe48a3dda4c9f9d34581
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected current README, licence/security guidance, manifests and implementation files; not exhaustive.'
 analysis:
   purpose: 'SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier:
     Apache-2.0 -->'
@@ -107,6 +108,20 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected current upstream README, licence/security guidance, manifests and implementation files were manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, runtime, container, GPU job, benchmark, data capture, fuzzing or penetration test was performed.'
+  findings:
+    - 'GeoNeMo provides geospatial-agent tooling, model/knowledge packs, REST/CLI and MCP integrations for geospatial discovery, analysis and publication.'
+    - 'Access scopes include services:read, tools:execute, agents:control, gkb:publish and connections:manage, with additional GPU/ontology/collection scopes; user tokens are audience-bound and hashed for lookup.'
+    - 'API authorization creates an offline-development principal with every scope and delegation when auth_enabled is false. This is explicitly named offline-development and should not be used on remotely exposed deployments.'
+    - 'MCP service-token verification requires a configured delegation key and calls the API to exchange/validate caller identity for an MCP-audience token; outbound delegation uses a 15-second timeout and disables redirects.'
+    - 'Filesystem writer lease restricts writer IDs and TTL/refresh ranges, rejects malformed lease state and writes via exclusive temporary file, fsync, atomic replace and directory fsync.'
+  limitations:
+    - 'Disable auth only in isolated offline-development mode; remotely exposed deployments must keep OIDC/API/MCP auth enabled and use least-privilege scopes.'
+    - 'Filesystem leases depend on cooperating processes, consistent canonical roots and supported advisory-lock/fsync/rename semantics on the target filesystem.'
+    - 'No OIDC login, MCP delegation exchange, knowledge-base write, lease contention test or model inference was run.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/GeoNeMo/blob/main/README.md
@@ -165,4 +180,54 @@ evidence_sources:
 - type: source_file
   path: core/mcp/src/geonemo/mcp/cli.py
   blob_sha: 954d6863e818b772c66b2524a24ab3b6bff54db7
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/GeoNeMo/blob/main/README.md'
+  path: 'README.md'
+  blob_sha: 'ab5cc0a4753814251189a776b5ae0996bd722205'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/GeoNeMo/blob/main/LICENSE'
+  path: 'LICENSE'
+  blob_sha: '001a3281169d6ade30cd1a44544029254ba490a8'
+  retrieved: true
+- type: security_policy
+  url: 'https://github.com/NVIDIA/GeoNeMo/blob/main/SECURITY.md'
+  path: 'SECURITY.md'
+  blob_sha: '582f372558a71aa30fc1c0d955ce12910d67d6d9'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/GeoNeMo/blob/main/pyproject.toml'
+  path: 'pyproject.toml'
+  blob_sha: '92b08633009776562245c75e37b236aae4507bea'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/GeoNeMo/blob/main/core/access/security.py'
+  path: 'core/access/security.py'
+  blob_sha: '89efd8ac2e47cb08f1bcc6574ac4c166f1331a95'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/GeoNeMo/blob/main/core/api/auth.py'
+  path: 'core/api/auth.py'
+  blob_sha: '0d8dc1fe7a743d4be3f61032c9479c8cd943a6dd'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/GeoNeMo/blob/main/core/api/authorization.py'
+  path: 'core/api/authorization.py'
+  blob_sha: 'f361aba6d551004188f5b94b5ad0a52a8f476eab'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/GeoNeMo/blob/main/core/mcp/src/geonemo/mcp/auth.py'
+  path: 'core/mcp/src/geonemo/mcp/auth.py'
+  blob_sha: '8666e912a8c160b789527436c269c6ebc05a9881'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/GeoNeMo/blob/main/core/mcp/src/geonemo/mcp/server.py'
+  path: 'core/mcp/src/geonemo/mcp/server.py'
+  blob_sha: 'a61127c3829a7925d92b2412449167671698ecc8'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/GeoNeMo/blob/main/knowledge/gkb/writer_lease.py'
+  path: 'knowledge/gkb/writer_lease.py'
+  blob_sha: '14e3bbc85222937a00d18ef63d4795f123ded538'
   retrieved: true

@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-01T19:02:07+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: 0b57850fb2e6bec7213cc9a642487f3601b1a45854c252f09cf38ca0513e547d
 repository_metadata:
   company: NVIDIA
@@ -11,11 +12,12 @@ repository_metadata:
   description: Help shape the future of Project G-Assist
   default_branch: main
   license_spdx: NOASSERTION
+  license_scope_note: 'Scoped dual licence: Apache-2.0 for source and CC BY-4.0 for documentation, skills and assets; third-party assets may have separate terms.'
   archived: false
   fork: false
   disabled: false
   pushed_at: '2026-09-30T05:27:31Z'
-  stars: 253
+  stars: 256
   readme_url: https://github.com/NVIDIA/G-Assist/blob/main/README.md
   readme_path: README.md
   readme_sha: 918f85b77120b6eb0b6ad03d05bacae5fff1bb18
@@ -35,7 +37,7 @@ repository_metadata:
     status: captured
     sha: 1784aa438a704e25bb7e7837300f60a2b3c9edf7
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected current README, licence/security guidance, manifests and implementation files; not exhaustive.'
 analysis:
   purpose: Project G-Assist is an experimental on-device AI Assistant that helps RTX users control a broad range
     of PC settings, from optimizing game and system settings, charting frame rates and other key performance statistics,
@@ -100,6 +102,22 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected current upstream README, licence/security guidance, manifests and implementation files were manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, runtime, container, GPU job, benchmark, data capture, fuzzing or penetration test was performed.'
+  findings:
+    - 'G-Assist is an experimental on-device assistant for RTX systems with Python/C++/Node plugin SDKs and a Protocol V2 JSON-RPC plugin interface.'
+    - 'Root LICENSE scopes Apache-2.0 to source files and CC BY-4.0 to documentation/skills/assets; apply file-category scope when reusing repository content.'
+    - 'Plugin emulator validates manifestVersion, protocol_version 2.0 and required fields, then starts configured plugin executable with subprocess.Popen, shell=False, pipe IPC and plugin-directory working directory.'
+    - 'Protocol V2 uses four-byte big-endian length framing and UTF-8 JSON with a 10 MiB max message size; emulator sets a 30-second command timeout and 5-second heartbeat timeout.'
+    - 'Process separation is not OS sandboxing: inspected emulator does not establish restricted filesystem/network access or low-privilege identity, so plugins run with launcher-user permissions.'
+    - 'README sample includes config.json for Twitch API credentials and instructs users to add it to .gitignore.'
+  limitations:
+    - 'Plugin emulator is a development/testing harness, not a security sandbox; only load trusted plugin executables and isolate their OS privileges/network/filesystem separately.'
+    - 'Never commit sample config.json credentials; use secret injection or a local secret store and protect plugin logs.'
+    - 'Dual licence applies by file type; check third-party APIs, SDKs and sample plugin licences separately.'
+    - 'No plugin install/process launch, command execution, LLM judge, API credential, desktop integration or security test was run.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/G-Assist/blob/main/README.md
@@ -159,4 +177,44 @@ evidence_sources:
 - type: source_file
   path: api/bindings/python/build_desktop_direct.py
   blob_sha: 53dfd80f5a67294523ac2ef527ec323b28fffd70
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/G-Assist/blob/main/README.md'
+  path: 'README.md'
+  blob_sha: '918f85b77120b6eb0b6ad03d05bacae5fff1bb18'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/G-Assist/blob/main/LICENSE'
+  path: 'LICENSE'
+  blob_sha: '4082ac2f164e2ca780039c75dc1a045dae009e5a'
+  retrieved: true
+- type: security_policy
+  url: 'https://github.com/NVIDIA/G-Assist/blob/main/SECURITY.md'
+  path: 'SECURITY.md'
+  blob_sha: 'd3bc5d51365f84487e641970d614ca57a4922e87'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/G-Assist/blob/main/plugins/plugin_emulator/engine.py'
+  path: 'plugins/plugin_emulator/engine.py'
+  blob_sha: '7b5ed8e2f04653dc1b77b8c6f6411003c9ad9ecf'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/G-Assist/blob/main/plugins/plugin_emulator/manager.py'
+  path: 'plugins/plugin_emulator/manager.py'
+  blob_sha: 'f63cb4c74e9e3db188d4bbb523087baec9728550'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/G-Assist/blob/main/plugins/plugin_emulator/plugin.py'
+  path: 'plugins/plugin_emulator/plugin.py'
+  blob_sha: '07f51106daf92ffab4a435840c7bd38c38658504'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/G-Assist/blob/main/plugins/plugin_emulator/manifest.py'
+  path: 'plugins/plugin_emulator/manifest.py'
+  blob_sha: '09bf1d64adb831d5802fa9c0df701ae8022af8cd'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/G-Assist/blob/main/plugins/plugin_emulator/protocol.py'
+  path: 'plugins/plugin_emulator/protocol.py'
+  blob_sha: '612d04e33a116453928e9d0e67803ddfef65a92b'
   retrieved: true
