@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-12T17:06:18+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: 46f4be699968facdc7774da8511c35af29311263ee2ff3e97a6c93a18a8685c8
 repository_metadata:
   company: NVIDIA
@@ -11,6 +12,7 @@ repository_metadata:
   description: A GPU performance profiling tool for PyTorch models
   default_branch: main
   license_spdx: Apache-2.0
+  license_scope_note: 'Repository LICENSE/README use Apache-2.0, but setup.py metadata declares BSD 3-Clause; resolve this packaging metadata mismatch before redistributing.'
   archived: false
   fork: false
   disabled: false
@@ -33,7 +35,7 @@ repository_metadata:
     status: captured
     sha: 4b2aa092c09094c872f855ecba9b25c12e08d010
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected current README, licence/security guidance, package/build metadata and implementation files; not exhaustive.'
 analysis:
   purpose: ..
   why_used: A GPU performance profiling tool for PyTorch models
@@ -75,6 +77,20 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected current upstream README, licence/security guidance, manifests and implementation files were manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, runtime, container, GPU job, benchmark, data capture, fuzzing or penetration test was performed.'
+  findings:
+    - 'PyProf parses Nsight Systems/NVProf SQLite traces and associates CUDA kernels with PyTorch layers, modules and forward/backward operations.'
+    - 'README explicitly states NVIDIA stopped contributing after June 30, 2021 and recommends DLProf; it points to a third-party continuation.'
+    - 'README documents release 3.10.0 with the 21.04 container, while Dockerfile defaults to 3.11.0dev/21.06dev.'
+    - 'Core requirements list torch >=1.2.0 and optional Nsight CLI >=2020.4.1.117; parser detects NVVP vs Nsight DB schema and extracts kernel records.'
+    - 'Root LICENSE/README use Apache-2.0, but setup.py declares BSD 3-Clause package metadata.'
+  limitations:
+    - 'Project is unmaintained and tied to 2020/2021 Nsight/PyTorch schema; prefer current DLProf/Nsight Systems for new deployments.'
+    - 'setup.py says BSD 3-Clause whereas LICENSE/README say Apache-2.0; resolve metadata and notices before distributing wheels.'
+    - 'No profiling trace, parser workload, GPU run or security test was performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/PyProf/blob/main/README.rst
@@ -121,4 +137,49 @@ evidence_sources:
 - type: source_file
   path: pyprof/nvtx/__init__.py
   blob_sha: 9c94c730cf31a43fe3781a2f8f4b60a616103aaa
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/PyProf/blob/main/README.rst'
+  path: 'README.rst'
+  blob_sha: 'ebe6c4fdcdf5ed9b3af42825624d2f92e4d6ccc3'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/PyProf/blob/main/LICENSE'
+  path: 'LICENSE'
+  blob_sha: '736dbad34000ea2d1846435696b13a81945b8dc1'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/PyProf/blob/main/setup.py'
+  path: 'setup.py'
+  blob_sha: 'd409443fbae832a8c048618ff44b928e76d3572f'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/PyProf/blob/main/Dockerfile'
+  path: 'Dockerfile'
+  blob_sha: '8827b89a0b6f8b4c84b30f1fb86d8a7a03fb4d22'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/PyProf/blob/main/requirements/requirements.txt'
+  path: 'requirements/requirements.txt'
+  blob_sha: 'ed29de15ddc7d5bba36de19a60544a9ef5074075'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/PyProf/blob/main/requirements/requirements_nsys.txt'
+  path: 'requirements/requirements_nsys.txt'
+  blob_sha: 'ab48648a4bb0f9e0ec85042a366b8614f53ce923'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/PyProf/blob/main/pyprof/parse/parse.py'
+  path: 'pyprof/parse/parse.py'
+  blob_sha: '8a3f74373fe2cc4e895ff5ebea34c90c79fa034b'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/PyProf/blob/main/pyprof/parse/db.py'
+  path: 'pyprof/parse/db.py'
+  blob_sha: '96235fc6d590367023d61eabbb5a686cf222aa17'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/PyProf/blob/main/pyprof/prof/prof.py'
+  path: 'pyprof/prof/prof.py'
+  blob_sha: '35594329a4ff82ed31d0fa4d687e50645c7f89e4'
   retrieved: true

@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-16T08:08:02+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: 8d234a9adff8db54f2d41f4a56da629e82e55ded92e494d058c58da739f14087
 repository_metadata:
   company: NVIDIA
@@ -11,14 +12,15 @@ repository_metadata:
   description: JAX-Toolbox
   default_branch: main
   license_spdx: NOASSERTION
+  license_scope_note: 'Scoped dual licence: source code Apache-2.0; documentation, skills and assets CC BY-4.0. Apply licence by file category and verify third-party assets separately.'
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-12T10:07:45Z'
+  pushed_at: '2026-12-18T13:25:02Z'
   stars: 441
   readme_url: https://github.com/NVIDIA/JAX-Toolbox/blob/main/README.md
   readme_path: README.md
-  readme_sha: 2a4d3aaa193a82d6fbe4e7a7a823469b0c9c6be7
+  readme_sha: c1ac60a0d930932f070d3c529c2c1abfd2d3188b
   manifest_paths:
   - Makefile
   - package.json
@@ -35,7 +37,7 @@ repository_metadata:
     status: captured
     sha: 4247b704e1a133300aeb0095a26b92c68063533e
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected current README, licence/security guidance, package/build metadata and implementation files; not exhaustive.'
 analysis:
   purpose: JAX Toolbox ===========================
   why_used: JAX-Toolbox
@@ -83,6 +85,21 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected current upstream README, licence/security guidance, manifests and implementation files were manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, runtime, container, GPU job, benchmark, data capture, fuzzing or penetration test was performed.'
+  findings:
+    - 'JAX Toolbox combines NVIDIA JAX/XLA GPU containers, optimization/profiling tutorials, framework integrations and experimental inference-offloading components.'
+    - 'December 2026 README lists NGC JAX 26.11 with CUDA 13.5.0 and JAX 0.12.0, Rubin support and experimental TensorIR/CUDA Tile IR generation for SM90+ with CUDA 13.3+.'
+    - 'LICENSE.md scopes Apache-2.0 to source code and CC BY-4.0 to documentation, skills and assets.'
+    - 'Container manifest tracks upstream JAX/XLA/Flax/Transformer Engine sources and recorded verified commit IDs.'
+    - 'Offloading client packs protobuf values and passes optional session-id metadata to controller KVPut/KVGet; sampled methods do not attach user credentials themselves.'
+  limitations:
+    - 'Monthly, nightly and staging images are not interchangeable; pin stable NGC release/image digest for reproducibility and treat staging XLA changes as experimental.'
+    - 'The dual licence must be applied by file category; check third-party repositories and container images independently.'
+    - 'Offloading method wrappers rely on channel/auth configuration elsewhere; session-id metadata is not itself authentication.'
+    - 'No container, JAX compilation, distributed training or offloading session was run.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/JAX-Toolbox/blob/main/README.md
@@ -139,4 +156,24 @@ evidence_sources:
 - type: source_file
   path: .github/container/alphafold_files/af3_inference_benchmark.py
   blob_sha: 12978650559a8e341cd1c39a381b9466e054a2d4
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/JAX-Toolbox/blob/main/README.md'
+  path: 'README.md'
+  blob_sha: 'c1ac60a0d930932f070d3c529c2c1abfd2d3188b'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/JAX-Toolbox/blob/main/LICENSE.md'
+  path: 'LICENSE.md'
+  blob_sha: '8ae2ec83d82eea81d1ab75a30d311a774981a85a'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/JAX-Toolbox/blob/main/.github/container/manifest.yaml'
+  path: '.github/container/manifest.yaml'
+  blob_sha: '90458b42c82761f676165d31882cae3ff0f31730'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/JAX-Toolbox/blob/main/jax-inference-offloading/jax_inference_offloading/controller/client_base.py'
+  path: 'jax-inference-offloading/jax_inference_offloading/controller/client_base.py'
+  blob_sha: '4968f39d42c9116327936a89aae5dbf999e14e76'
   retrieved: true

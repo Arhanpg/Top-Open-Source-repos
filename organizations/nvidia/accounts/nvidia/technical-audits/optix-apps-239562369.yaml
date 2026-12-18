@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-17T08:57:15+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: 698bad58495aea303b27225914b9445cdd053059f8b8f01a3a16dde15d2c2c2d
 repository_metadata:
   company: NVIDIA
@@ -11,6 +12,7 @@ repository_metadata:
   description: Advanced Samples for the NVIDIA OptiX 7 Ray Tracing SDK
   default_branch: master
   license_spdx: NOASSERTION
+  license_scope_note: 'Custom NVIDIA three-clause BSD-style licence. Third-party libraries, OptiX SDK, MDL SDK and OptiX Toolkit may carry separate terms.'
   archived: false
   fork: false
   disabled: false
@@ -35,7 +37,7 @@ repository_metadata:
     status: captured
     sha: ebaf7c81f56064ce58018a5ba2cc130b314e3512
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected current README, licence/security guidance, package/build metadata and implementation files; not exhaustive.'
 analysis:
   purpose: Advanced Samples for the NVIDIA OptiX 7 Ray Tracing SDK
   why_used: Advanced Samples for the NVIDIA OptiX 7 Ray Tracing SDK
@@ -64,6 +66,21 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected current upstream README, licence/security guidance, manifests and implementation files were manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, runtime, container, GPU job, benchmark, data capture, fuzzing or penetration test was performed.'
+  findings:
+    - 'OptiX_Apps is an active sample suite for OptiX ray tracing: rtigo renderers, GLTF, MDL materials, denoising, motion blur, multi-GPU/NVLINK, opacity micromaps and CUDA modules.'
+    - 'Root CMake requires CUDACXX and CUDAToolkit >=10, uses C++17, discovers OptiX 7.x/8.x through OPTIX*_PATH and selects the newest SDK found per app.'
+    - 'README lists app-specific floors: rtigo9_omm needs OptiX 7.6 and OptiX Toolkit, GLTF renderer needs OptiX 7.7+, and MDL_renderer needs MDL SDK.'
+    - 'The shared parser reads the complete scene file into memory then tokenizes whitespace, comments and quoted identifiers; it handles file-open/read failures and unterminated quotes.'
+    - 'README identifies GLEW, GLFW, DevIL, ImGui, Assimp/fastgltf and per-app dependencies; this is a sample collection, not one uniform build target.'
+  limitations:
+    - 'Individual apps require different OptiX SDK releases and optional MDL/OptiX Toolkit dependencies; pin a specific app''s matrix.'
+    - 'The shared parser has no explicit file-size bound in the sampled load path; add one if scene files can be supplied by untrusted users/services.'
+    - 'Third-party frameworks and SDKs have separate licence terms.'
+    - 'No CMake build, ray tracing, denoising or security test was performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/OptiX_Apps/blob/master/README.md
@@ -121,4 +138,29 @@ evidence_sources:
 - type: source_file
   path: apps/intro_driver/src/main.cpp
   blob_sha: f9407bee858d6e8c88e248a15f9c21c3cea7c218
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/OptiX_Apps/blob/master/README.md'
+  path: 'README.md'
+  blob_sha: '1fd7347952f9315424eeb18b0e9a14274dcd0284'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/OptiX_Apps/blob/master/LICENSE.md'
+  path: 'LICENSE.md'
+  blob_sha: 'dd5298472edb56891e0cba0c5a14c6ecd87e05bf'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/OptiX_Apps/blob/master/CMakeLists.txt'
+  path: 'CMakeLists.txt'
+  blob_sha: '0f94f08958f4bcea1728fb68db3f1a16cf06d0ce'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/OptiX_Apps/blob/master/apps/bench_shared/src/Parser.cpp'
+  path: 'apps/bench_shared/src/Parser.cpp'
+  blob_sha: '750ac09e1b598bd4da88f57f784a489133bcced6'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/OptiX_Apps/blob/master/apps/bench_shared/inc/Parser.h'
+  path: 'apps/bench_shared/inc/Parser.h'
+  blob_sha: '89dda384faf663ea7a3e9ded3fe27a482fc445df'
   retrieved: true

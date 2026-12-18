@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-17T08:51:18+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: b4845e6050d2cdc7557cfca4da9888af9def4f4f4140320d6d5944ccffe91157
 repository_metadata:
   company: NVIDIA
@@ -15,8 +16,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-09T22:06:58Z'
-  stars: 298
+  pushed_at: '2026-12-17T23:19:06Z'
+  stars: 300
   readme_url: https://github.com/NVIDIA/OSMO/blob/main/README.md
   readme_path: README.md
   readme_sha: c3b4cbb1595f289df6d4a02ea21383f406191634
@@ -36,7 +37,7 @@ repository_metadata:
     status: captured
     sha: 8dda2b6dc9e752dd745e10e85e242ac66f421c90
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected current README, licence/security guidance, package/build metadata and implementation files; not exhaustive.'
 analysis:
   purpose: 'SPDX-FileCopyrightText: Copyright (c) 2025 NVIDIA CORPORATION & AFFILIATES. All rights reserved.'
   why_used: The developer-first platform for scaling complex Physical AI workloads across heterogeneous compute—unifying
@@ -204,6 +205,23 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected current upstream README, licence/security guidance, manifests and implementation files were manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, runtime, container, GPU job, benchmark, data capture, fuzzing or penetration test was performed.'
+  findings:
+    - 'OSMO orchestrates Physical AI workflows across heterogeneous Kubernetes clusters for simulation, training, synthetic data, evaluation and hardware-in-the-loop workloads.'
+    - 'Envoy ext-authz sidecar maps external identity claims to internal roles, resolves role/pool policies and denies malformed or unauthorized requests.'
+    - 'FileRoleStore validates permitted role/policy fields and builds explicit Allow/Deny mappings; policy types support semantic actions plus legacy path/method actions.'
+    - 'Tests cover semantic policy access, wildcard methods and legacy conversion; a compatibility test documents that legacy deny-pattern syntax is not preserved by one conversion path.'
+    - 'MCP auth supports OAuth/OIDC proxy configuration, JWT issuer/audience/scope validation and Redis-backed encrypted state; production server builds auth from configuration and applies body/origin protections.'
+    - 'Backend secret authentication reads projected current/previous token generations and hashes submitted tokens for comparison; ConfigMap mode blocks CLI/API config mutation and allows only dependency-scoped credential refresh.'
+    - 'DependencySnapshot checks device/inode/mtime/ctime/size before and after projected file/directory reads to detect mutation during load.'
+  limitations:
+    - 'Role files/ConfigMaps and external identity mappings are privileged policy inputs; restrict edit permissions and test role migrations, especially legacy deny-pattern behavior.'
+    - 'OIDC issuer/audience/scopes, Redis encryption keys, gateway CA, projected token Secret access and network policies must align across clusters.'
+    - 'ConfigMap mode blocks CLI/API config updates; changes require a Helm/config rollout, while only referenced credential dependencies refresh in place.'
+    - 'No Kubernetes deployment, OIDC login, MCP call, role migration, workflow job or penetration test was performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/OSMO/blob/main/README.md
@@ -268,4 +286,69 @@ evidence_sources:
 - type: source_file
   path: src/service/authz_sidecar/main.go
   blob_sha: 4b5a3beec45c97250ca295fdc3561fe27bbce76e
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/OSMO/blob/main/README.md'
+  path: 'README.md'
+  blob_sha: 'c3b4cbb1595f289df6d4a02ea21383f406191634'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/OSMO/blob/main/LICENSE'
+  path: 'LICENSE'
+  blob_sha: '261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64'
+  retrieved: true
+- type: security_policy
+  url: 'https://github.com/NVIDIA/OSMO/blob/main/SECURITY.md'
+  path: 'SECURITY.md'
+  blob_sha: '3447f25fd47f4a0d71ad9ef056e5b40c51e008f3'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/OSMO/blob/main/src/service/authz_sidecar/server/authz_server.go'
+  path: 'src/service/authz_sidecar/server/authz_server.go'
+  blob_sha: '57266eee94acdced2e01847c0ca2ce50afe398a5'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/OSMO/blob/main/src/utils/roles/file_loader.go'
+  path: 'src/utils/roles/file_loader.go'
+  blob_sha: 'fdb9b965bea547240a9b06eded947b6f8af1274f'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/OSMO/blob/main/src/utils/roles/roles.go'
+  path: 'src/utils/roles/roles.go'
+  blob_sha: 'fd73349667ef9e6ee027feb08072c5edb08d4a5f'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/OSMO/blob/main/src/service/mcp/auth.py'
+  path: 'src/service/mcp/auth.py'
+  blob_sha: '8e9b7a04bee43ca82b16ce1427a7aa132898064c'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/OSMO/blob/main/src/service/mcp/server.py'
+  path: 'src/service/mcp/server.py'
+  blob_sha: 'bc5fd482ff5ad1e40546bdada56d4a1c9f7aa8df'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/OSMO/blob/main/src/service/core/auth/backend_secret_auth.py'
+  path: 'src/service/core/auth/backend_secret_auth.py'
+  blob_sha: 'dddb3b74eec08b4a666ff8ee58a4622ff90f0b4b'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/OSMO/blob/main/src/service/core/config/configmap_guard.py'
+  path: 'src/service/core/config/configmap_guard.py'
+  blob_sha: '8ebf59e38fd324d4a1c686490ec7f6feb505163d'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/OSMO/blob/main/src/service/core/config/configmap_loader.py'
+  path: 'src/service/core/config/configmap_loader.py'
+  blob_sha: '758a2878ba9a20578dd0f7b7b5967d8e9fd6da15'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/OSMO/blob/main/src/service/core/config/secret_snapshot.py'
+  path: 'src/service/core/config/secret_snapshot.py'
+  blob_sha: 'fecc5f78a493d6e1599977fe05247c8d6f7f5665'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/OSMO/blob/main/src/service/authz_sidecar/server/authz_server_test.go'
+  path: 'src/service/authz_sidecar/server/authz_server_test.go'
+  blob_sha: '899bd64243a75fac8cf7cdf602eecce8612019d0'
   retrieved: true

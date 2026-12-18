@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-11T11:15:47+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: c4660b2bf3af2f128fe2963e9d007756d4ad7ec3d73b9186937f19941d1035ba
 repository_metadata:
   company: NVIDIA
@@ -11,11 +12,12 @@ repository_metadata:
   description: NVIDIA-accelerated zero latency video compression library for interactive remoting applications
   default_branch: master
   license_spdx: NOASSERTION
+  license_scope_note: 'Repository source has a BSD-style NVIDIA licence, but the included NVIDIA Video Codec SDK source/binaries are under a separate SDK licence.'
   archived: false
   fork: false
   disabled: false
   pushed_at: '2020-06-03T11:07:01Z'
-  stars: 395
+  stars: 394
   readme_url: https://github.com/NVIDIA/NvPipe/blob/master/README.md
   readme_path: README.md
   readme_sha: 6d356713baed5ad36185b75df16edf468dcbb9f6
@@ -26,7 +28,7 @@ repository_metadata:
     status: captured
     sha: 691ea76bb390bee1310e9c5bf9e42581618693d2
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected current README, licence/security guidance, package/build metadata and implementation files; not exhaustive.'
 analysis:
   purpose: Deprecation Notice ============
   why_used: NVIDIA-accelerated zero latency video compression library for interactive remoting applications
@@ -50,6 +52,21 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected current upstream README, licence/security guidance, manifests and implementation files were manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, runtime, container, GPU job, benchmark, data capture, fuzzing or penetration test was performed.'
+  findings:
+    - 'NvPipe is a CUDA-accelerated H.264/HEVC encode/decode wrapper over NVIDIA NVENC/NVDEC for low-latency remoting and GPU-resident frames.'
+    - 'Root CMake requires CUDA via FindCUDA, C++11 and a compatible Video Codec SDK tree; optional examples default to ON.'
+    - 'NvPipe.cu contains CUDA pixel-format conversion kernels, device-pointer checks, frame sizing and encoder/decoder wrappers.'
+    - 'The sample file decoder reads a uint64 frame-size prefix and uses it as the read size for a fixed-size compressed buffer before invoking decode.'
+    - 'getFrameSize returns uint64_t while width/height arithmetic starts with uint32_t operands, so callers should bound dimensions and check multiplication before allocation.'
+  limitations:
+    - 'Last upstream push was 2020-06-03; SDK compatibility should be checked against a current Video Codec SDK before adoption.'
+    - 'The sample file decoder trusts a length prefix when reading into a fixed-size buffer; bound it before adapting to untrusted files/network streams.'
+    - 'The Video Codec SDK has a separate licence from NvPipe wrapper source.'
+    - 'No build, NVENC/NVDEC call, fuzzing or latency test was performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/NvPipe/blob/master/README.md
@@ -68,3 +85,28 @@ evidence_sources:
   status: captured
   sha: 691ea76bb390bee1310e9c5bf9e42581618693d2
   truncated: false
+- type: README
+  url: 'https://github.com/NVIDIA/NvPipe/blob/master/README.md'
+  path: 'README.md'
+  blob_sha: '6d356713baed5ad36185b75df16edf468dcbb9f6'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/NvPipe/blob/master/LICENSE'
+  path: 'LICENSE'
+  blob_sha: 'a8c9c37f440aebd523307d3a6b448e3e88e27f1c'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/NvPipe/blob/master/CMakeLists.txt'
+  path: 'CMakeLists.txt'
+  blob_sha: 'c0cf22383a926580d44940fc04ac24c348be90f7'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/NvPipe/blob/master/src/NvPipe.cu'
+  path: 'src/NvPipe.cu'
+  blob_sha: '3412a4c10dd566724a1b8d8fee068eef86aa3117'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/NvPipe/blob/master/examples/file.cpp'
+  path: 'examples/file.cpp'
+  blob_sha: '76fafcf7648e585a9d802a223adacd6fbd11912d'
+  retrieved: true

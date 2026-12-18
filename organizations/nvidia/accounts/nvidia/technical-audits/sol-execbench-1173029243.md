@@ -1,64 +1,42 @@
 # NVIDIA/SOL-ExecBench
 
-- Company: NVIDIA
-- Account: NVIDIA
 - Repository: https://github.com/NVIDIA/SOL-ExecBench
-- Default branch: main
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-12-13T09:05:06+00:00
+- Default branch / repository ID: main / 1173029243
+- Stars at review: 356
+- Licence: Apache-2.0
+- Audit status: manual_reviewed
+- Manual review date: 2026-12-18
 
 ## Project purpose
 
-HuggingFace Dataset | Leaderboard
-
-## Why this project is used
-
-A benchmark of real-world DL kernel problems
+SOL-ExecBench (Speed-Of-Light ExecBench) is a GPU kernel evaluation framework for measuring custom kernel correctness and performance relative to a hardware roofline model.
 
 ## Core features
 
-No separately supported feature list extracted.
+- Real-world kernel tasks across PyTorch, Triton, CUTLASS, cuDNN, CuTe DSL, cuTile and CUDA C++.
+- Dataset and trace formats separating kernel Definition, workload, Solution and evaluation record.
+- Correctness/performance evaluation and JSON/JSONL trace output.
+- Benchmark options for warmup, iteration count, clock locking and reference comparisons.
+- B200 roofline-based SOL-Score and public benchmark dataset/leaderboard.
 
-## Technology stack
+## Technology and architecture
 
-- Languages: Python, Shell, Dockerfile
-- Frameworks/libraries: Unknown / not established
-- Dependency names: apache-tvm-ffi, click, cuda-bindings, cuda-python, cuda-tile, cupti-python, cupy-cuda13x, datasets, einops, ninja, numcodecs, numpy, nvidia-cudnn-frontend, nvidia-cupynumeric, nvidia-cutlass-dsl, nvidia-libcal-cu12, pydantic, rich, safetensors, torch, torch-c-dlpack-ext
-- Build/package tools: Docker build configuration, Python project manifest
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
+- Python 3.12+ package, Torch 2.9.0 and CUDA 13.1 bindings/tooling, including CUDA Tile 1.2.0 and CuPy CUDA 13.x.
+- BenchmarkConfig defaults to 10 warmup runs and 50 iterations; validates warmups >=0 and iterations >0. GPU clock locking and reference benchmarking are opt-in.
+- Trace schemas encode correctness, performance, environment and execution status; validators require status-appropriate correctness/performance fields and nonnegative metrics.
+- Status values include incorrect-shape/dtype failures and explicit suspicious-execution statuses for monkey-patching, thread injection and lazy outputs.
+- README says reference evaluation is disabled by default because a slow reference may take over an hour; official runs use B200 with locked 1500 MHz SM clocks.
 
-## Architecture
+## Benchmark integrity, reproducibility and security caveats
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: src/sol_execbench/cli/main.py, src/sol_execbench/__init__.py, src/sol_execbench/cli/__init__.py, src/sol_execbench/core/__init__.py
+- Benchmark results depend on GPU architecture, clocks, CPU-side load, compiler/toolchain and workload. README notes approximately 5% run-to-run variance and up to 10% for many-small-kernel submissions.
+- Dataset and trace files are external input; validate provenance and pin the Hugging Face dataset revision before controlled benchmark use.
+- Benchmark kernels execute GPU code; run third-party submissions in an isolated environment with limited credentials and no production data.
+- SECURITY.md routes vulnerability reports to NVIDIA PSIRT rather than public GitHub issues.
+- No confirmed vulnerability was established by this selected static review.
 
-## Setup and usage
+## Evidence and review boundary
 
-No setup information established.
+[README, benchmark controls and trace format](https://github.com/NVIDIA/SOL-ExecBench/blob/main/README.md); [Apache-2.0 LICENSE](https://github.com/NVIDIA/SOL-ExecBench/blob/main/LICENSE); [SECURITY.md](https://github.com/NVIDIA/SOL-ExecBench/blob/main/SECURITY.md); [pyproject.toml](https://github.com/NVIDIA/SOL-ExecBench/blob/main/pyproject.toml); [benchmark configuration validation](https://github.com/NVIDIA/SOL-ExecBench/blob/main/src/sol_execbench/core/bench/config/benchmark_config.py); [trace and evaluation schema](https://github.com/NVIDIA/SOL-ExecBench/blob/main/src/sol_execbench/core/data/trace.py).
 
-## Limitations and caveats
-
-No explicit limitations extracted; this does not mean none exist.
-
-## Evidence and provenance
-
-- README: https://github.com/NVIDIA/SOL-ExecBench/blob/main/README.md
-- README SHA: 4d38e290a9f0a8ed7e1198e5b8233e6566c9a366
-- Manifests: pyproject.toml, docker/Dockerfile
-- Sampled source files: src/sol_execbench/cli/main.py, src/sol_execbench/__init__.py, src/sol_execbench/cli/__init__.py, src/sol_execbench/core/__init__.py
-- Git tree state: captured
-- Evidence fingerprint: e5129986b4f548426d4b034a943bed33a1c861ac29f3a6c35c1fc47059988ce1
-
-## Unverified / unknown
-
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+No benchmark dataset download, third-party kernel execution, GPU run, performance measurement, clock lock or security test was performed.

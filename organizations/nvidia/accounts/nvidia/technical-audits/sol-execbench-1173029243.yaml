@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-13T09:05:06+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: e5129986b4f548426d4b034a943bed33a1c861ac29f3a6c35c1fc47059988ce1
 repository_metadata:
   company: NVIDIA
@@ -14,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-07-15T17:31:33Z'
-  stars: 352
+  pushed_at: '2026-12-16T04:35:36Z'
+  stars: 356
   readme_url: https://github.com/NVIDIA/SOL-ExecBench/blob/main/README.md
   readme_path: README.md
   readme_sha: 4d38e290a9f0a8ed7e1198e5b8233e6566c9a366
@@ -31,7 +32,7 @@ repository_metadata:
     status: captured
     sha: bef82f8151d3ceeebba144d74cca778c04274438
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected current README, licence/security guidance, package/build metadata and implementation files; not exhaustive.'
 analysis:
   purpose: HuggingFace Dataset | Leaderboard
   why_used: A benchmark of real-world DL kernel problems
@@ -79,6 +80,21 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected current upstream README, licence/security guidance, manifests and implementation files were manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, runtime, container, GPU job, benchmark, data capture, fuzzing or penetration test was performed.'
+  findings:
+    - 'SOL-ExecBench is an Apache-2.0 benchmark framework evaluating custom GPU kernels across PyTorch, Triton, CUTLASS, cuDNN, CuTe DSL, cuTile and CUDA C++.'
+    - 'pyproject 1.0.2 requires Python >=3.12, Torch 2.9.0, CUDA bindings 13.1.1, cuTile 1.2.0 and CuPy CUDA 13.x; test extras include Blackwell-only cuTile requirements.'
+    - 'BenchmarkConfig defaults to 10 warmups and 50 iterations; validates warmups >=0 and iterations >0, while clock locking and reference benchmarking are opt-in.'
+    - 'Trace schemas validate correctness/performance fields by evaluation status and include explicit suspicious-execution statuses for monkey-patching, thread injection and lazy outputs.'
+    - 'README says reference evaluation may take over an hour and official runs use B200 with locked 1500 MHz SM clocks; around 5% run-to-run variance and up to 10% for many-small-kernel cases are noted.'
+  limitations:
+    - 'Benchmark results depend on GPU, clocks, CPU launch load, compiler/toolchain and workload; avoid comparing uncontrolled traces.'
+    - 'Benchmark kernels execute GPU code; isolate third-party submissions and avoid mounting production secrets/data.'
+    - 'External Hugging Face benchmark data and FlashInfer traces require provenance and pinned revisions.'
+    - 'No dataset download, third-party kernel execution, GPU benchmark or trace generation was performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/SOL-ExecBench/blob/main/README.md
@@ -117,4 +133,34 @@ evidence_sources:
 - type: source_file
   path: src/sol_execbench/core/__init__.py
   blob_sha: fa102c2ec2848c74227c9793fba77865f0d5c65f
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/SOL-ExecBench/blob/main/README.md'
+  path: 'README.md'
+  blob_sha: '4d38e290a9f0a8ed7e1198e5b8233e6566c9a366'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/SOL-ExecBench/blob/main/LICENSE'
+  path: 'LICENSE'
+  blob_sha: '261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64'
+  retrieved: true
+- type: security_policy
+  url: 'https://github.com/NVIDIA/SOL-ExecBench/blob/main/SECURITY.md'
+  path: 'SECURITY.md'
+  blob_sha: '9d1a71169c372a5b571c9e4b19acee216a60fe38'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/SOL-ExecBench/blob/main/pyproject.toml'
+  path: 'pyproject.toml'
+  blob_sha: '033b42b3797a5e001ef736ca71742cebe7f28ea0'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/SOL-ExecBench/blob/main/src/sol_execbench/core/bench/config/benchmark_config.py'
+  path: 'src/sol_execbench/core/bench/config/benchmark_config.py'
+  blob_sha: '28619910faa6a31e1a7783a669593b4eb32ad8b9'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/SOL-ExecBench/blob/main/src/sol_execbench/core/data/trace.py'
+  path: 'src/sol_execbench/core/data/trace.py'
+  blob_sha: '9175f6d828a06dd9a1156a7cab527d1f62838903'
   retrieved: true
