@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-16T08:03:59+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: 1f1dcda14aa835b469df6f1165d598f434fe15f6e2be3b0f5ad84d072829a50b
 repository_metadata:
   company: NVIDIA
@@ -14,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-12T20:36:41Z'
-  stars: 465
+  pushed_at: '2026-12-18T04:23:38Z'
+  stars: 470
   readme_url: https://github.com/NVIDIA/IsaacCapture/blob/main/README.md
   readme_path: README.md
   readme_sha: af7f3dd8f46c1e7f02ed63e3e3e382ab41e4c5ae
@@ -35,7 +36,7 @@ repository_metadata:
     status: captured
     sha: 04776eae889d937b06b9380cfa1b7024538a05a3
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected current README, licence/security, manifests and implementation paths; not exhaustive.'
 analysis:
   purpose: 'SPDX-FileCopyrightText: Copyright (c) 2025-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
     SPDX-License-Identifier: Apache-2.0 -->'
@@ -90,6 +91,22 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected current upstream README, licence/security guidance, manifests and implementation files were manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, test suite, model/runtime execution, data capture, deployment, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'IsaacCapture combines Isaac Teleop and Ego Pipeline for robot and egocentric demonstration capture, calibration, device plugins, data conversion and dataset-quality evaluation.'
+    - 'Core source is Apache-2.0, while EgoPost model materials use a separate OpenMDW-1.1 agreement; that agreement includes ML models and related artifacts and requires users to clear third-party rights/consents.'
+    - 'Quality-gate config rejects unknown settings, resolves referenced assets only inside the benchmark root and SHA-256 hashes effective settings, rule versions and referenced asset contents.'
+    - 'Dataset identity is frozen from episode IDs/revisions/shard IDs; result/gate evaluation checks pinned criteria versions and requires members to match episode, revision, reader and profile.'
+    - 'Dataset writer refuses to replace an existing export, stages files, writes Parquet/metadata, reads its own Parquet output back for validation and publishes via directory rename; cache writes use atomic replacement and NumPy allow_pickle=False.'
+    - 'Capture WebSocket defaults to 127.0.0.1:8082, caps inbound controls at 64 KiB and sets origins=[None]; the source explicitly says this is origin filtering, not authentication, and remote deployments need network/auth/TLS controls.'
+  limitations:
+    - 'The WebSocket server''s default loopback bind is its meaningful local boundary; origins=[None] does not authenticate non-browser peers if the host is exposed.'
+    - 'LiveKit viewer tokens and remote camera streams are separate network surfaces; keep non-loopback URLs on wss and apply network/auth controls.'
+    - 'OpenMDW-1.1 model-material terms do not replace third-party rights clearance; do not treat all EgoPost data/models as Apache-licensed source.'
+    - 'No camera capture, remote assist session, dataset conversion, cache concurrency test or physical robot session was run.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/IsaacCapture/blob/main/README.md
@@ -148,4 +165,64 @@ evidence_sources:
 - type: source_file
   path: deps/cloudxr/webxr_client/gooeyxr/src/render/index.ts
   blob_sha: 1c4635ce157e8511716814fe2c241a44204fa6c1
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/IsaacCapture/blob/main/README.md'
+  path: 'README.md'
+  blob_sha: 'af7f3dd8f46c1e7f02ed63e3e3e382ab41e4c5ae'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/IsaacCapture/blob/main/LICENSE.md'
+  path: 'LICENSE.md'
+  blob_sha: 'a759be1d8d98ac17d2c427bba6d32d2c4d326315'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/IsaacCapture/blob/main/LICENSES/LicenseRef-OpenMDW-1.1.txt'
+  path: 'LICENSES/LicenseRef-OpenMDW-1.1.txt'
+  blob_sha: 'ec297ac5456384786644013ec196da33b916be97'
+  retrieved: true
+- type: security_policy
+  url: 'https://github.com/NVIDIA/IsaacCapture/blob/main/SECURITY.md'
+  path: 'SECURITY.md'
+  blob_sha: 'c2934814310093ec3a587579b42f62f1470dbc0f'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/IsaacCapture/blob/main/pyproject.toml'
+  path: 'pyproject.toml'
+  blob_sha: '2d42b524a426932da73c2e618ff95e9b5173f84c'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/IsaacCapture/blob/main/data_quality_toolkit/sdk/config.py'
+  path: 'data_quality_toolkit/sdk/config.py'
+  blob_sha: 'a344d1626f0b3b294816acc68c42780ad09407fc'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/IsaacCapture/blob/main/data_quality_toolkit/sdk/dataset.py'
+  path: 'data_quality_toolkit/sdk/dataset.py'
+  blob_sha: '4d6c719a2ce812ce3da28bc0ea77d736a108f75f'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/IsaacCapture/blob/main/data_quality_toolkit/sdk/conversion/writer.py'
+  path: 'data_quality_toolkit/sdk/conversion/writer.py'
+  blob_sha: 'cb4856d5dd4b4dea4fbea89702ae3c5e391736b2'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/IsaacCapture/blob/main/data_quality_toolkit/sdk/conversion/cache.py'
+  path: 'data_quality_toolkit/sdk/conversion/cache.py'
+  blob_sha: 'f39d2b175a67b13a31f0eecd0f8ecada0a1a7506'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/IsaacCapture/blob/main/examples/egocap/capture_server/capture_server/server.py'
+  path: 'examples/egocap/capture_server/capture_server/server.py'
+  blob_sha: '01ccfc75754d21d0fe683c02f2f8cfe3fb2bb8c8'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/IsaacCapture/blob/main/examples/egocap/capture_server/capture_server/protocol.py'
+  path: 'examples/egocap/capture_server/capture_server/protocol.py'
+  blob_sha: '03daca0833b4a202e4b1fbb423075bc7cc4b20aa'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/IsaacCapture/blob/main/examples/egocap/capture_server/capture_server/network_check.py'
+  path: 'examples/egocap/capture_server/capture_server/network_check.py'
+  blob_sha: '0bb8e521bcfd02b1c05e9c3543440b1cb96f8542'
   retrieved: true

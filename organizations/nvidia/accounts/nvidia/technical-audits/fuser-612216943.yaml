@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-16T07:51:08+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: e430fd2893c90634a8b71183fed8d62a06d475a70e2d532ed32cee7923e7984a
 repository_metadata:
   company: NVIDIA
@@ -11,11 +12,12 @@ repository_metadata:
   description: A Fusion Code Generator for NVIDIA GPUs (commonly known as "nvFuser")
   default_branch: main
   license_spdx: NOASSERTION
+  license_scope_note: 'Primary project CMake/source headers declare BSD-3-Clause; repository LICENSE aggregates upstream PyTorch/Caffe contributor notices. Verify all vendored/submodule dependency terms separately.'
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-12T06:34:12Z'
-  stars: 409
+  pushed_at: '2026-12-16T06:51:52Z'
+  stars: 410
   readme_url: https://github.com/NVIDIA/Fuser/blob/main/README.md
   readme_path: README.md
   readme_sha: 4d45d5b2c66a630e0c8df1d3ebd58b06cc79d7ae
@@ -35,7 +37,7 @@ repository_metadata:
     status: captured
     sha: 6393e6a299828ff22d591832577062cf2ab5c00a
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected current README, licence/security, manifests and implementation paths; not exhaustive.'
 analysis:
   purpose: -->
   why_used: A Fusion Code Generator for NVIDIA GPUs (commonly known as "nvFuser")
@@ -83,6 +85,22 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected current upstream README, licence/security guidance, manifests and implementation files were manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, test suite, model/runtime execution, data capture, deployment, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'nvFuser is a PyTorch-integrated CUDA fusion code generator that lowers tensor operations into specialized fused GPU kernels.'
+    - 'README requires Python >=3.10, CUDA Toolkit >=12.6 and PyTorch >=2.9 for source builds; PyTorch must be CUDA-enabled and its CUDA version must match the toolkit.'
+    - 'FusionExecutorCache assigns cache IDs from argument/device specializations, compiles on cache miss and dispatches to a cached runtime; cache identity bookkeeping is mutex-protected and uses LRU eviction when full.'
+    - 'FusionGuard tracks the active fusion in thread-local state and restores the prior fusion when nested guard scopes exit.'
+    - 'Numerical validator utilities select dtype- and operation-sensitive absolute/relative tolerances for comparison with reference results.'
+    - 'README distinguishes stable and nightly wheel channels and warns stable wheels are not guaranteed to work with PyTorch nightly; optional [torch] nightly extra may replace the existing PyTorch install.'
+  limitations:
+    - 'Shape/dtype/device diversity can expand runtime specializations and cache churn; profile cache behavior on representative production input distributions.'
+    - 'CUDA/PyTorch wheel compatibility is tightly coupled; stable/nightly mismatch may fail to import or build.'
+    - 'Git submodules and external source dependencies require revision pinning and licence review.'
+    - 'No build, GPU execution, compile stress, correctness test or benchmark was performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/Fuser/blob/main/README.md
@@ -144,4 +162,49 @@ evidence_sources:
 - type: source_file
   path: lib/dynamic_type/benchmark/knn.cpp
   blob_sha: 2f39fe29ee885da6a83c7a73bea0470b20070612
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/Fuser/blob/main/README.md'
+  path: 'README.md'
+  blob_sha: '4d45d5b2c66a630e0c8df1d3ebd58b06cc79d7ae'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/Fuser/blob/main/LICENSE'
+  path: 'LICENSE'
+  blob_sha: '827c693072a1292584eafd68d15e7d36684b2102'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/Fuser/blob/main/CMakeLists.txt'
+  path: 'CMakeLists.txt'
+  blob_sha: '5b9241d253ce8aa700bf623ff4cb2e8e8035bd2a'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Fuser/blob/main/csrc/fusion_guard.cpp'
+  path: 'csrc/fusion_guard.cpp'
+  blob_sha: 'b125e8f8791a9a0e46a908a15fcb37af444f2400'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Fuser/blob/main/csrc/runtime/fusion_executor_cache.cpp'
+  path: 'csrc/runtime/fusion_executor_cache.cpp'
+  blob_sha: '36c3ef4edcfd2c1c8176059ffc82765c64e941a5'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Fuser/blob/main/csrc/runtime/fusion_cache_utils.cpp'
+  path: 'csrc/runtime/fusion_cache_utils.cpp'
+  blob_sha: '2abfe97df7716572a903a0b72e8fbb5fe2c4426b'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Fuser/blob/main/csrc/runtime/executor.cpp'
+  path: 'csrc/runtime/executor.cpp'
+  blob_sha: 'f3f8b4f864f6e22f3dfb1d8576ec0b80eddf4571'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Fuser/blob/main/csrc/validator_utils.cpp'
+  path: 'csrc/validator_utils.cpp'
+  blob_sha: 'fb24b35fa1163d2913fa76aabe503639e7c7e46d'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/Fuser/blob/main/cmake/deps/handle_git_submodules.cmake'
+  path: 'cmake/deps/handle_git_submodules.cmake'
+  blob_sha: '4135f5a84b667750255c6d5992595ecaf5767b66'
   retrieved: true

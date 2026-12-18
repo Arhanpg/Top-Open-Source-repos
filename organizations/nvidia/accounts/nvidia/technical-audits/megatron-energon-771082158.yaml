@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-16T21:45:27+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: 1be9d86a646bca58e461d2d8d9dca3b1bb53fd7d0463147eab3886add19ba46f
 repository_metadata:
   company: NVIDIA
@@ -10,12 +11,12 @@ repository_metadata:
   url: https://github.com/NVIDIA/Megatron-Energon
   description: Megatron's multi-modal data loader
   default_branch: develop
-  license_spdx: NOASSERTION
+  license_spdx: BSD-3-Clause
   archived: false
   fork: false
   disabled: false
   pushed_at: '2026-12-07T13:47:03Z'
-  stars: 396
+  stars: 397
   readme_url: https://github.com/NVIDIA/Megatron-Energon/blob/develop/README.md
   readme_path: README.md
   readme_sha: 828fce7d4e35593c137d485c49d1a62fd527c011
@@ -31,7 +32,7 @@ repository_metadata:
     status: captured
     sha: a410c2d256975830de4e98f066e22f5a8820acb3
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected current README, licence/security, manifests and implementation paths; not exhaustive.'
 analysis:
   purpose: 'SPDX-License-Identifier: BSD-3-Clause -->'
   why_used: Megatron's multi-modal data loader
@@ -78,6 +79,22 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected current upstream README, licence/security guidance, manifests and implementation files were manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, test suite, model/runtime execution, data capture, deployment, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'Megatron-Energon is a Python multimodal data-loading library for WebDataset/JSONL and optional Parquet inputs, distributed ranks/workers, data blending and savable sample streams.'
+    - 'README/pyproject declare BSD-3-Clause, Python >=3.11 and optional Parquet support through PyArrow.'
+    - 'DataLoader supports fork/thread workers, prefetch, pin memory, watchdog/request/shutdown timeouts and checkpoint/restore of worker progress plus prefetched restore keys; its docstring requires explicit shutdown to avoid worker leakage.'
+    - 'Parquet reader maps global row indexes to files/row groups, keeps an LRU-style worker-local cache of open files (default max 5) and streams consecutive data in batches (default 256 rows).'
+    - 'Random Parquet access decodes the entire row group for the selected sample, whereas sequential iter_slice reads batches; row-group size and concurrency therefore affect peak RAM and file handles.'
+    - 'Loader construction validates finite positive timeouts and positive limits, and rejects an invalid worker class.'
+  limitations:
+    - 'Large Parquet row groups can create high per-worker RAM pressure under random indexed reads; tune row-group and batch sizes for the actual node memory budget.'
+    - 'Worker lifecycle is explicit; ensure callers close/shutdown the loader, especially after exceptions or interrupted training.'
+    - 'Dataset files, media decoders, remote credentials and manifest paths remain trusted-input and supply-chain boundaries.'
+    - 'No worker launch, training, distributed rank run, checkpoint restore or Parquet throughput test was performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/Megatron-Energon/blob/develop/README.md
@@ -116,4 +133,39 @@ evidence_sources:
 - type: source_file
   path: src/megatron/energon/av/av_data.py
   blob_sha: 55b1067982832d426edfdf33425bf95a9449fb58
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/Megatron-Energon/blob/develop/README.md'
+  path: 'README.md'
+  blob_sha: '828fce7d4e35593c137d485c49d1a62fd527c011'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/Megatron-Energon/blob/develop/LICENSE'
+  path: 'LICENSE'
+  blob_sha: 'fb697d99970ce469a60d24e015fbfc55e19a2ba3'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/Megatron-Energon/blob/develop/pyproject.toml'
+  path: 'pyproject.toml'
+  blob_sha: 'aa150dda2b880ea095c6a2383c8b483de5d9a7f2'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Megatron-Energon/blob/develop/src/megatron/energon/dataloader/dataloader.py'
+  path: 'src/megatron/energon/dataloader/dataloader.py'
+  blob_sha: '4240ee6249cee1e0b74d4eb3f9af07221cfde9a8'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Megatron-Energon/blob/develop/src/megatron/energon/flavors/parquet/reader.py'
+  path: 'src/megatron/energon/flavors/parquet/reader.py'
+  blob_sha: '6fc3e99e682e5877e76e0bcce031d7c32933ae22'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Megatron-Energon/blob/develop/src/megatron/energon/flavors/common/reader.py'
+  path: 'src/megatron/energon/flavors/common/reader.py'
+  blob_sha: '280f3b396549d7eb8fd8e95b102730a493983f20'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Megatron-Energon/blob/develop/src/megatron/energon/loader.py'
+  path: 'src/megatron/energon/loader.py'
+  blob_sha: 'cfdc1a13f4f86264088e06b87e5d14ab9beb5266'
   retrieved: true

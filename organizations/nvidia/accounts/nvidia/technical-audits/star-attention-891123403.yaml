@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-17T19:18:25+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: edf2f4c372137731c196eb154987595450366c94cc7cf16651b022ed24ba062a
 repository_metadata:
   company: NVIDIA
@@ -30,7 +31,7 @@ repository_metadata:
     status: captured
     sha: b7a6c49ca515e28efb3d8cfd35263053426fbbf7
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected current README, licence/security, manifests and implementation paths; not exhaustive.'
 analysis:
   purpose: 'This repository contains code for the paper Star Attention: Efficient LLM Inference over Long Sequences.
     Star Attention is a novel block-sparse attention mechanism designed to enable efficient inference on long sequences
@@ -70,6 +71,22 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected current upstream README, licence/security guidance, manifests and implementation files were manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, test suite, model/runtime execution, data capture, deployment, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'Star Attention is a two-phase distributed long-context method: encode contiguous context blocks with a shared anchor block, then aggregate local attention outputs/exponential sums for global query-token generation.'
+    - 'requirements.txt pins Torch 2.3.1, TorchAudio 2.3.1, TorchVision 0.18.1, Transformers 4.44.0 and FlashAttention 2.6.3 against CUDA 12.1 wheels.'
+    - 'The Llama model integration reads rank/world size from an initialized torch.distributed process group, enforces rank-specific KV-cache ownership and rejects incompatible cache states.'
+    - 'Star Attention integration rejects Transformers StaticCache with flash_attention_2; the wrapper calls Transformers internal attention-mask helpers and handles padding/position-id paths.'
+    - 'The RULER tokenizer uses AutoTokenizer.from_pretrained(model_path, trust_remote_code=True).'
+    - 'README describes up to 11x inference speedup and 97-100% accuracy retention as results from its tested models/benchmarks.'
+  limitations:
+    - 'Exact 2024-era package pins and reliance on Transformers internal helpers make this code sensitive to upgrades; preserve a compatible environment or port and test explicitly.'
+    - 'trust_remote_code=True executes code from the chosen Hugging Face model repository; pin revisions and load only trusted sources.'
+    - 'Distributed world-size, block geometry, query-host selection and KV-cache ownership must agree across ranks; no multi-node execution was tested.'
+    - 'Speedup/accuracy claims are upstream and hardware/model/dataset-specific; no benchmark was reproduced.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/Star-Attention/blob/main/README.md
@@ -103,4 +120,34 @@ evidence_sources:
 - type: source_file
   path: babilong/prepare_data.py
   blob_sha: 3c5a1c75e06831577923764b9edc864de149adc6
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/Star-Attention/blob/main/README.md'
+  path: 'README.md'
+  blob_sha: 'e063329f3170821aa688024f7b1f3cba7a3c6678'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/Star-Attention/blob/main/LICENSE'
+  path: 'LICENSE'
+  blob_sha: 'f49a4e16e68b128803cc2dcea614603632b04eac'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/Star-Attention/blob/main/requirements.txt'
+  path: 'requirements.txt'
+  blob_sha: '4f7346f24e96e7bcf8452bdee378cba6428a6fae'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Star-Attention/blob/main/star_attention/modeling_llama.py'
+  path: 'star_attention/modeling_llama.py'
+  blob_sha: '08dc36bef44924691e1586757136bcc8f40c6441'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Star-Attention/blob/main/star_attention/modeling_flash_attention_utils.py'
+  path: 'star_attention/modeling_flash_attention_utils.py'
+  blob_sha: 'd2c737b25cf00f4008dd529357b645ce2b300f44'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Star-Attention/blob/main/ruler/data/tokenizer.py'
+  path: 'ruler/data/tokenizer.py'
+  blob_sha: '653705677ee56db186ff84a56d05a674e607de19'
   retrieved: true

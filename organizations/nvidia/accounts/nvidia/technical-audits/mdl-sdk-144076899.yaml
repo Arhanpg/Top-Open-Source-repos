@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-05T02:17:52+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: 0fd451ab204a72999de3fb0d4864c57a039eecf5c2e40b54fdb6f70504507fb0
 repository_metadata:
   company: NVIDIA
@@ -14,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-08-31T09:22:09Z'
-  stars: 538
+  pushed_at: '2026-12-14T14:54:50Z'
+  stars: 540
   readme_url: https://github.com/NVIDIA/MDL-SDK/blob/master/README.md
   readme_path: README.md
   readme_sha: c72f64b0420b811fd07215f182bc48d35434ea09
@@ -35,7 +36,7 @@ repository_metadata:
     status: captured
     sha: fc62967ea3f0c087849478abadde6a230cb24b11
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected current README, licence/security, manifests and implementation paths; not exhaustive.'
 analysis:
   purpose: The NVIDIA&reg; Material Definition Language (MDL) SDK is an open-source set of tools that enable the
     integration of physically-based materials into rendering applications.
@@ -75,6 +76,20 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected current upstream README, licence/security guidance, manifests and implementation files were manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, test suite, model/runtime execution, data capture, deployment, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'MDL SDK provides a C++ material-definition language toolkit and Neuray APIs for compiling, loading and introspecting physically based materials, modules, functions, types and resources.'
+    - 'Root CMake requires 3.14 and requires a vcpkg toolchain file unless local dependency mode is selected; INSTALL.md specifies C++17 and pinned dependency guidance including vcpkg commit 245d373.'
+    - 'Root source licence is BSD-3-Clause, but LICENSE_IMAGES.md separately lists CC BY-ND 4.0 images and CC0 example resources; LICENSE_THIRD_PARTY.md enumerates LLVM, libzip, zlib, SIMDe and other independently licensed components.'
+    - 'The MDL compiler API checks null module name/source before registering a built-in module; the Neuray module API rejects empty reload-from-string input and exposes module imports/materials/functions/resources.'
+    - 'The configuration parser rejects malformed command syntax, unrecognized tokens, mixed string/numeric values and invalid comma/value formatting.'
+  limitations:
+    - 'SDK source, documentation images, sample resources and third-party libraries have different licence scopes; review the exact assets distributed with a product.'
+    - 'CMake/vcpkg and graphics/image dependencies are version-sensitive; CUDA is required only for selected optional paths/examples.'
+    - 'No build, MDL module compile, material render, plugin integration or security test was run.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/MDL-SDK/blob/master/README.md
@@ -134,4 +149,54 @@ evidence_sources:
 - type: source_file
   path: src/prod/bin/mdlm/main.cpp
   blob_sha: a7215c3f2b37c6eb088148e58d21452315ef03a3
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/MDL-SDK/blob/master/README.md'
+  path: 'README.md'
+  blob_sha: 'c72f64b0420b811fd07215f182bc48d35434ea09'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/MDL-SDK/blob/master/LICENSE.md'
+  path: 'LICENSE.md'
+  blob_sha: '22ff7b6e48e3d71ce5e239dc3315ec545e6875eb'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/MDL-SDK/blob/master/LICENSE_IMAGES.md'
+  path: 'LICENSE_IMAGES.md'
+  blob_sha: 'cfa6d20e6b294b79cc0af45a93f378fd8dfc970e'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/MDL-SDK/blob/master/LICENSE_THIRD_PARTY.md'
+  path: 'LICENSE_THIRD_PARTY.md'
+  blob_sha: '82170bfdc08b1903517f0d55b8c47b83c9d36d22'
+  retrieved: true
+- type: security_policy
+  url: 'https://github.com/NVIDIA/MDL-SDK/blob/master/SECURITY.md'
+  path: 'SECURITY.md'
+  blob_sha: '71b81a27ce18e400c4542cdb3b0627964d2194d9'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/MDL-SDK/blob/master/CMakeLists.txt'
+  path: 'CMakeLists.txt'
+  blob_sha: '427175fbf2bf49224df28a4c5e176deb4c6a20c2'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/MDL-SDK/blob/master/INSTALL.md'
+  path: 'INSTALL.md'
+  blob_sha: 'de048d56fd8c7aa9efa4380144b17c6072a3254c'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/MDL-SDK/blob/master/src/api/api/mdl/mdl_mdl_compiler_impl.cpp'
+  path: 'src/api/api/mdl/mdl_mdl_compiler_impl.cpp'
+  blob_sha: 'e11a5c4655232b2d97bfc3728eaf38df42ad24a6'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/MDL-SDK/blob/master/src/api/api/neuray/neuray_module_impl.cpp'
+  path: 'src/api/api/neuray/neuray_module_impl.cpp'
+  blob_sha: 'bbe7df11130dedebe04f0ccb49ef36f80a33e8c8'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/MDL-SDK/blob/master/src/base/lib/config/config.cpp'
+  path: 'src/base/lib/config/config.cpp'
+  blob_sha: 'db4ed0a9b6763e88476260802b2b6db14509ac5a'
   retrieved: true

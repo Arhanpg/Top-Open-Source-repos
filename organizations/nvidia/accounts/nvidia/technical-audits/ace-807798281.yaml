@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-25T08:08:30+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: cba2bf3c91c28bdc91f2a709cabf7badafc405810d02241f86bb7c3517688114
 repository_metadata:
   company: NVIDIA
@@ -10,12 +11,13 @@ repository_metadata:
   url: https://github.com/NVIDIA/ACE
   description: NVIDIA ACE samples, workflows, and resources
   default_branch: main
-  license_spdx: NOASSERTION
+  license_spdx: Apache-2.0
+  license_scope_note: 'The sample/workflow repository is Apache-2.0. ACE NIM and NGC microservice binaries are separately governed by NVIDIA AI Product License terms.'
   archived: false
   fork: false
   disabled: false
   pushed_at: '2025-06-26T09:26:08Z'
-  stars: 333
+  stars: 331
   readme_url: https://github.com/NVIDIA/ACE/blob/main/README.md
   readme_path: README.md
   readme_sha: 10f0b4f6037baaa128673904618c8aeb6c148b56
@@ -35,7 +37,7 @@ repository_metadata:
     status: captured
     sha: 38943bfc907fea5ab77e574d0116d5cad1606003
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected current README, licence/security, manifests and implementation paths; not exhaustive.'
 analysis:
   purpose: NVIDIA ACE --------
   why_used: NVIDIA ACE samples, workflows, and resources
@@ -82,6 +84,21 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected current upstream README, licence/security guidance, manifests and implementation files were manually inspected; not an exhaustive repository-wide audit.'
+  execution: 'No local build, test suite, model/runtime execution, data capture, deployment, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'ACE repository is a collection of sample applications/workflows for digital humans, Audio2Face, speech, animation, conversational agents/RAG and Tokkio deployments.'
+    - 'Root LICENSE is Apache-2.0 for sample/reference code; README explicitly states ACE NIM and NGC microservices are separately provided under NVIDIA AI Enterprise evaluation licensing and the NVIDIA AI Product License.'
+    - 'The inspected Audio2Face client helper builds gRPC SSL/channel credentials and a metadata callback, but its comments say API-key/OAuth metadata was not yet enabled in that client helper version.'
+    - 'The ACE Agent 4.1 WebUI config defaults Redis to localhost:6379, gRPC to http://localhost:50055 and HTTP chat to http://localhost:9000.'
+    - 'The repository contains multiple versioned workflows; licensing and configuration assumptions for source samples do not extend automatically to downloaded NIM binaries or model assets.'
+  limitations:
+    - 'Apache-2.0 applies to repository samples, not proprietary ACE NIM images, NGC microservices or external assets; confirm separate product entitlements and terms.'
+    - 'The sampled gRPC helper''s metadata callback is not evidence that API-key/OAuth auth is active; verify actual service-side auth, mTLS and network boundaries.'
+    - 'Configuration defaults are localhost development defaults; production services require explicit endpoint, secret, ingress and authorization configuration.'
+    - 'No NIM download, gRPC service call, Kubernetes deployment, RAG workflow or security test was performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/ACE/blob/main/README.md
@@ -143,4 +160,24 @@ evidence_sources:
 - type: source_file
   path: microservices/ace_agent/4.1/webui/client/src/components/AppHeader/index.tsx
   blob_sha: aaea457b487db7eca3ac49a5ff2e7a9599343bcd
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/ACE/blob/main/README.md'
+  path: 'README.md'
+  blob_sha: '10f0b4f6037baaa128673904618c8aeb6c148b56'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/ACE/blob/main/LICENSE'
+  path: 'LICENSE'
+  blob_sha: '7b0d9f06b067d2c15a6a07ffdc5d638207ccd917'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/ACE/blob/main/microservices/audio_2_face_microservice/1.2/scripts/audio2face_api_client/a2f/client/auth.py'
+  path: 'microservices/audio_2_face_microservice/1.2/scripts/audio2face_api_client/a2f/client/auth.py'
+  blob_sha: 'c40fbaa88c3f1c82a86c8df73c1199c158868e3e'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/ACE/blob/main/microservices/ace_agent/4.1/webui/server/config.ts'
+  path: 'microservices/ace_agent/4.1/webui/server/config.ts'
+  blob_sha: '90a2529492228811a94206d659445345ec05b9b9'
   retrieved: true

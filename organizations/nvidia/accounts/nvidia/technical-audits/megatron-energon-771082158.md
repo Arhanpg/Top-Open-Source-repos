@@ -1,71 +1,48 @@
 # NVIDIA/Megatron-Energon
 
-- Company: NVIDIA
-- Account: NVIDIA
 - Repository: https://github.com/NVIDIA/Megatron-Energon
-- Default branch: develop
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-12-16T21:45:27+00:00
+- Default branch / repository ID: develop / 771082158
+- Stars at review: 397
+- Licence: BSD-3-Clause for project source; the root LICENSE lists separate licences for Python package dependencies and should be retained in redistributions.
+- Audit status: manual_reviewed
+- Manual review date: 2026-12-18
 
 ## Project purpose
 
-SPDX-License-Identifier: BSD-3-Clause -->
-
-## Why this project is used
-
-Megatron's multi-modal data loader
+Megatron-Energon is a multimodal data-loading framework for Megatron-LM. It can also be used independently to prepare, shard, blend, load and checkpoint multimodal datasets at scale.
 
 ## Core features
 
-No separately supported feature list extracted.
+- WebDataset and JSONL dataset preparation, indexing and split configuration.
+- Multimodal image/audio/video sample decoding and task encoders.
+- Dataset blending and deterministic sample selection across ranks/workers.
+- Fork/thread worker data loading, prefetching, pin-memory pipelines and worker-state checkpoint/restore.
+- Optional Parquet flavor with random access and sequential batch streaming.
 
-## Technology stack
+## Technology and architecture
 
-- Languages: Python, Just, Dockerfile
-- Frameworks/libraries: Unknown / not established
-- Dependency names: braceexpand, click, filetype, mfusepy, multi-storage-client, numpy, pillow, pyyaml, rapidyaml, s3fs, torch, tqdm, webdataset
-- Build/package tools: Python project manifest
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
+- Python >=3.11, PyTorch, WebDataset and optional PyArrow for Parquet support.
+- DataLoader exposes worker type, prefetch factor, worker-request timeout, shutdown timeout, watchdog timeout, fail-on-timeout and checkpoint/restore state.
+- DataLoader explicitly requires shutdown to avoid leaking workers; the loader takes ownership of its dataset and closes it during shutdown.
+- Parquet reader maps a global sample index to file and row group, caches open Parquet files per worker (default cache size 5), and streams consecutive rows in batches (default 256).
+- A random indexed read decodes the entire Parquet row group containing that row, while sequential iter_slice decodes in configured batches; this has material memory implications for large row groups.
 
-## Architecture
+## Reliability, data-integrity and deployment caveats
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: src/megatron/energon/cli/main.py, src/megatron/energon/__init__.py, src/megatron/energon/av/__init__.py, src/megatron/energon/av/av_data.py
+- Set explicit worker timeouts, watchdog behavior and shutdown handling for long-running training jobs; a data-loader process that is not explicitly shut down may leak worker processes.
+- Tune Parquet row-group sizes, cache size and stream batch size against actual host RAM and file-descriptor budgets; random access may decode a full row group.
+- Treat dataset metadata, tar/Parquet files, remote storage credentials and media decoders as trusted-input boundaries. Pin dataset revisions and validate manifests before starting distributed training.
+- The root LICENSE contains additional upstream dependency licence text after the project BSD-style grant; preserve those notices and inspect transitive packages independently.
+- No confirmed vulnerability was established by this selected static review.
 
-## Setup and usage
+## Evidence and review boundary
 
-- Quickstart: **Megatron Energon** is a pip-installable python package that offers
-- Quickstart: - dataset-related classes that you can import in your project
-- Quickstart: - a command line utility for data preprocessing and conversion
-- Quickstart: This document is just a quick start. Please also check out the documentation.
-- Installation: To install the latest stable version:
-- Installation: pip install megatron-energon
-- Installation: Or to install the current development version:
-- Installation: pip install git+https://github.com/NVIDIA/Megatron-Energon.git
+- [README and quick-start dataset commands](https://github.com/NVIDIA/Megatron-Energon/blob/develop/README.md)
+- [BSD-3-Clause project LICENSE and dependency notices](https://github.com/NVIDIA/Megatron-Energon/blob/develop/LICENSE)
+- [pyproject.toml](https://github.com/NVIDIA/Megatron-Energon/blob/develop/pyproject.toml)
+- [Worker, prefetch and checkpoint lifecycle](https://github.com/NVIDIA/Megatron-Energon/blob/develop/src/megatron/energon/dataloader/dataloader.py)
+- [Parquet random/stream reader](https://github.com/NVIDIA/Megatron-Energon/blob/develop/src/megatron/energon/flavors/parquet/reader.py)
+- [Reader lifecycle contracts](https://github.com/NVIDIA/Megatron-Energon/blob/develop/src/megatron/energon/flavors/common/reader.py)
+- [Public loader construction API](https://github.com/NVIDIA/Megatron-Energon/blob/develop/src/megatron/energon/loader.py)
 
-## Limitations and caveats
-
-No explicit limitations extracted; this does not mean none exist.
-
-## Evidence and provenance
-
-- README: https://github.com/NVIDIA/Megatron-Energon/blob/develop/README.md
-- README SHA: 828fce7d4e35593c137d485c49d1a62fd527c011
-- Manifests: pyproject.toml, docs/Makefile
-- Sampled source files: src/megatron/energon/cli/main.py, src/megatron/energon/__init__.py, src/megatron/energon/av/__init__.py, src/megatron/energon/av/av_data.py
-- Git tree state: captured
-- Evidence fingerprint: 1be9d86a646bca58e461d2d8d9dca3b1bb53fd7d0463147eab3886add19ba46f
-
-## Unverified / unknown
-
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+No install, sample preparation, worker launch, distributed training, checkpoint round-trip, Parquet dataset load, benchmark or security test was performed.

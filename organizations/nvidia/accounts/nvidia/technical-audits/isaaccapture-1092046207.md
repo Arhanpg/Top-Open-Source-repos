@@ -1,69 +1,54 @@
 # NVIDIA/IsaacCapture
 
-- Company: NVIDIA
-- Account: NVIDIA
 - Repository: https://github.com/NVIDIA/IsaacCapture
-- Default branch: main
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-12-16T08:03:59+00:00
+- Default branch / repository ID: main / 1092046207
+- Stars at review: 470
+- Licence: Apache-2.0 for core source; EgoPost model materials are separately licensed under OpenMDW-1.1, with separate rights-clearance responsibilities.
+- Audit status: manual_reviewed
+- Manual review date: 2026-12-18
 
 ## Project purpose
 
-SPDX-FileCopyrightText: Copyright (c) 2025-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier: Apache-2.0 -->
-
-## Why this project is used
-
-Shared capture infrastructure for teleoperation and egocentric data.
+IsaacCapture is shared infrastructure for collecting human and robot demonstration data. It combines Isaac Teleop for robot-in-the-loop capture with an Ego Pipeline for human/egocentric capture and post-processing, sharing device plugins, retargeters and data utilities.
 
 ## Core features
 
-- Unified stack for sim & real teleoperation: Unified stack for sim & real teleoperation
-  - Evidence: README.md#Key Features
-- Standardized device interface: Standardized device interface
-  - Evidence: README.md#Key Features
-- Flexible retargeting framework: Flexible retargeting framework
-  - Evidence: README.md#Key Features
+- Teleoperation sessions, remote assist and camera streaming for robot demonstrations.
+- Human/egocentric video capture and pose reconstruction/post-processing.
+- Device plugins, retargeters, calibration and synchronized capture streams.
+- Dataset quality tooling, gate configuration and episode evaluation.
+- Conversion into LeRobot v2.1-style Parquet datasets with metadata, diagnostics and content-addressed cached artifacts.
 
-## Technology stack
+## Technology and architecture
 
-- Languages: Python, C++, CMake, Shell, JavaScript, GLSL, Jinja
-- Frameworks/libraries: Unknown / not established
-- Dependency names: jsonschema, myst-parser, numpy, nvidia-sphinx-theme, pyyaml, sphinx, sphinx-copybutton, sphinx-design, sphinx-multiversion, zarr
-- Build/package tools: CMake configuration, Python project manifest, pip requirements file
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
+- Python 3.11+, C++ and TypeScript; CMake/scikit-build-core packaging with CMake >=3.27 and NumPy >=2.0 for the Python build path.
+- Gate configuration is schema-driven: unknown settings are rejected, referenced files must resolve inside the benchmark directory, and transitive assets are SHA-256 digested into the effective gate configuration.
+- Dataset identity is frozen from episode IDs, revisions and shard IDs. Gate results are checked against pinned criterion versions and matching episode/reader/profile identities.
+- Conversion writer refuses to replace an existing output directory, creates a staging directory, writes Parquet and metadata, reads back its own data for validation and renames staging into the final dataset path.
+- Conversion cache keys include artifact identity and gate settings and publishes NPZ data with an atomic rename. Cache loading uses NumPy with allow_pickle=False.
+- The Ego Capture WebSocket server defaults to 127.0.0.1:8082. It caps accepted client control messages at 64 KiB, has bounded queues and shutdown deadlines, and rejects browser-origin requests with origins=[None]. The source explicitly says this origin filter is not authentication.
 
-## Architecture
+## Security, licensing and deployment caveats
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: deps/cloudxr/webxr_client/gooeyxr/src/icon/index.ts, deps/cloudxr/webxr_client/gooeyxr/src/index.ts, deps/cloudxr/webxr_client/gooeyxr/src/layout/index.ts, deps/cloudxr/webxr_client/gooeyxr/src/render/index.ts
+- The default loopback bind is the primary server boundary. If an operator exposes the capture WebSocket on a non-loopback interface, network controls, authentication and TLS must be added; a non-browser client can omit or spoof Origin.
+- The server's optional LiveKit delivery check requires wss:// for non-loopback URLs because it sends a viewer token to the room endpoint; network checks are opt-in and return time-bounded observations, not a lasting guarantee.
+- Core source is Apache-2.0, but the README marks the EgoPost model materials under OpenMDW-1.1. That agreement covers model materials/artifacts and places responsibility on the user to clear rights of other persons and obtain required permissions.
+- SECURITY.md records an accepted same-origin trade-off: documentation previews built from fork pull requests are published under the project's GitHub Pages origin after checks that revalidate repository/head/branch/commit. Treat the content as untrusted when viewing or linking previews; the repo acknowledges the origin-sharing risk.
+- No confirmed vulnerability was established by this selected static review.
 
-## Setup and usage
+## Evidence and review boundary
 
-No setup information established.
+- [README and licence scopes](https://github.com/NVIDIA/IsaacCapture/blob/main/README.md)
+- [Apache-2.0 core LICENSE](https://github.com/NVIDIA/IsaacCapture/blob/main/LICENSE.md)
+- [OpenMDW-1.1 model-materials terms](https://github.com/NVIDIA/IsaacCapture/blob/main/LICENSES/LicenseRef-OpenMDW-1.1.txt)
+- [SECURITY.md and accepted documentation-preview risk](https://github.com/NVIDIA/IsaacCapture/blob/main/SECURITY.md)
+- [Python/CMake project manifest](https://github.com/NVIDIA/IsaacCapture/blob/main/pyproject.toml)
+- [Gate configuration and path/content digesting](https://github.com/NVIDIA/IsaacCapture/blob/main/data_quality_toolkit/sdk/config.py)
+- [Frozen dataset identity and evaluation](https://github.com/NVIDIA/IsaacCapture/blob/main/data_quality_toolkit/sdk/dataset.py)
+- [Staged dataset writer](https://github.com/NVIDIA/IsaacCapture/blob/main/data_quality_toolkit/sdk/conversion/writer.py)
+- [Atomic content-keyed conversion cache](https://github.com/NVIDIA/IsaacCapture/blob/main/data_quality_toolkit/sdk/conversion/cache.py)
+- [WebSocket capture server](https://github.com/NVIDIA/IsaacCapture/blob/main/examples/egocap/capture_server/capture_server/server.py)
+- [Wire protocol validation](https://github.com/NVIDIA/IsaacCapture/blob/main/examples/egocap/capture_server/capture_server/protocol.py)
+- [LiveKit URL/network checks](https://github.com/NVIDIA/IsaacCapture/blob/main/examples/egocap/capture_server/capture_server/network_check.py)
 
-## Limitations and caveats
-
-No explicit limitations extracted; this does not mean none exist.
-
-## Evidence and provenance
-
-- README: https://github.com/NVIDIA/IsaacCapture/blob/main/README.md
-- README SHA: af7f3dd8f46c1e7f02ed63e3e3e382ab41e4c5ae
-- Manifests: CMakeLists.txt, pyproject.toml, data_quality_toolkit/pyproject.toml, deps/CMakeLists.txt, docs/Makefile, docs/requirements.txt
-- Sampled source files: deps/cloudxr/webxr_client/gooeyxr/src/icon/index.ts, deps/cloudxr/webxr_client/gooeyxr/src/index.ts, deps/cloudxr/webxr_client/gooeyxr/src/layout/index.ts, deps/cloudxr/webxr_client/gooeyxr/src/render/index.ts
-- Git tree state: captured
-- Evidence fingerprint: 1f1dcda14aa835b469df6f1165d598f434fe15f6e2be3b0f5ad84d072829a50b
-
-## Unverified / unknown
-
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+No camera stream, remote session, LiveKit delivery check, dataset conversion, cache race, GPU/robot capture or security test was run.

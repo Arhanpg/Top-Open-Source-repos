@@ -1,64 +1,48 @@
 # NVIDIA/Star-Attention
 
-- Company: NVIDIA
-- Account: NVIDIA
 - Repository: https://github.com/NVIDIA/Star-Attention
-- Default branch: main
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-12-17T19:18:25+00:00
+- Default branch / repository ID: main / 891123403
+- Stars at review: 390
+- Licence: Apache-2.0
+- Audit status: manual_reviewed
+- Manual review date: 2026-12-18
 
 ## Project purpose
 
-This repository contains code for the paper Star Attention: Efficient LLM Inference over Long Sequences. Star Attention is a novel block-sparse attention mechanism designed to enable efficient inference on long sequences in transformer-based LLMs. The method operates in two phases: 1. **Phase 1 - Context Encoding**: The context tokens are processed using blockwise-local attention, with the context segmented into blocks where each block is prefixed with an anchor block. 2. **Phase 2 - Query Processing and Token Generation**: The query and response tokens attend to all prior cached tokens through sequence-global attention.
-
-## Why this project is used
-
-Efficient LLM Inference over Long Sequences
+Star Attention is an inference method for long-context transformer models. It splits a long context into blocks, prepends a shared anchor block to each non-anchor block during context encoding, and distributes block processing across hosts. Query processing then aggregates local attention contributions to form sequence-global attention.
 
 ## Core features
 
-No separately supported feature list extracted.
+- Blockwise-local context encoding with a shared anchor block.
+- Distributed block execution across multiple hosts/GPUs.
+- Query/token generation over the cached context with global attention aggregation.
+- FlashAttention and ring-attention integration paths.
+- RULER and BABILong benchmark scripts plus custom JSONL inference input.
 
-## Technology stack
+## Technology and architecture
 
-- Languages: Python, Shell
-- Frameworks/libraries: Unknown / not established
-- Dependency names: flash-attn, nltk, pyyaml, scipy, torch, torchaudio, torchvision, tqdm, transformers, wonderwords
-- Build/package tools: pip requirements file
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
+- Python, PyTorch, Transformers, FlashAttention 2 and distributed PyTorch.
+- requirements.txt pins Torch 2.3.1, TorchAudio 2.3.1, TorchVision 0.18.1, Transformers 4.44.0 and flash-attn 2.6.3 against CUDA 12.1 wheels.
+- The Llama attention integration reads rank/world-size from an initialized torch.distributed process group and implements rank-specific KV-cache behavior. In Star mode only the last rank may carry a non-empty KV cache; the code rejects incompatible states.
+- The integration explicitly rejects Transformers StaticCache with the selected flash_attention_2 path.
+- The FlashAttention wrapper uses version-sensitive Transformers helpers and adapts padding/non-contiguous position IDs before choosing Star or Ring attention functions.
+- The RULER tokenizer calls Hugging Face AutoTokenizer.from_pretrained(..., trust_remote_code=True).
 
-## Architecture
+## Compatibility, security and benchmark caveats
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: babilong/__init__.py, babilong/gather_results_babilong.py, babilong/metrics.py, babilong/prepare_data.py
+- The checked-in requirements represent a specific 2024-era stack (Torch 2.3.1/Transformers 4.44.0/FlashAttention 2.6.3). Do not assume compatibility with modern Transformers internal APIs or newer cache implementations without retesting.
+- trust_remote_code=True executes Python code from the selected model repository during tokenizer loading; use trusted model repositories and pin immutable revisions.
+- Distributed rank/world-size, KV-cache ownership and model-specific block sizing must agree across every process. A mismatch can fail or produce invalid model execution.
+- README reports up to 11x speedup and 97-100% accuracy retention against the tested baselines; these are upstream benchmark claims, not reproduced by this review.
+- No confirmed vulnerability was established by this selected static review.
 
-## Setup and usage
+## Evidence and review boundary
 
-No setup information established.
+- [README and two-phase algorithm](https://github.com/NVIDIA/Star-Attention/blob/main/README.md)
+- [Apache-2.0 LICENSE](https://github.com/NVIDIA/Star-Attention/blob/main/LICENSE)
+- [Pinned dependencies](https://github.com/NVIDIA/Star-Attention/blob/main/requirements.txt)
+- [Llama attention and cache integration](https://github.com/NVIDIA/Star-Attention/blob/main/star_attention/modeling_llama.py)
+- [FlashAttention/Star/Ring dispatch](https://github.com/NVIDIA/Star-Attention/blob/main/star_attention/modeling_flash_attention_utils.py)
+- [Hugging Face tokenizer wrapper](https://github.com/NVIDIA/Star-Attention/blob/main/ruler/data/tokenizer.py)
 
-## Limitations and caveats
-
-No explicit limitations extracted; this does not mean none exist.
-
-## Evidence and provenance
-
-- README: https://github.com/NVIDIA/Star-Attention/blob/main/README.md
-- README SHA: e063329f3170821aa688024f7b1f3cba7a3c6678
-- Manifests: requirements.txt
-- Sampled source files: babilong/__init__.py, babilong/gather_results_babilong.py, babilong/metrics.py, babilong/prepare_data.py
-- Git tree state: captured
-- Evidence fingerprint: edf2f4c372137731c196eb154987595450366c94cc7cf16651b022ed24ba062a
-
-## Unverified / unknown
-
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+No model download, distributed process launch, GPU inference, benchmark reproduction, tokenizer load, or security test was performed.
