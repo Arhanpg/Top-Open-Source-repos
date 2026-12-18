@@ -4,8 +4,8 @@ Updated: 2026-12-18T18:53:00+05:30
 
 ## Status counts
 
-- evidence_only: 127
-- manual_reviewed: 50
+- evidence_only: 121
+- manual_reviewed: 56
 
 ## Repository dossiers
 
@@ -54,7 +54,7 @@ Updated: 2026-12-18T18:53:00+05:30
 | dependency-patterns-1067858516 | evidence_only | [dependency-patterns-1067858516.md](dependency-patterns-1067858516.md) | [dependency-patterns-1067858516.yaml](dependency-patterns-1067858516.yaml) |
 | digits-32403967 | evidence_only | [digits-32403967.md](digits-32403967.md) | [digits-32403967.yaml](digits-32403967.yaml) |
 | diversity-sampling-734092499 | evidence_only | [diversity-sampling-734092499.md](diversity-sampling-734092499.md) | [diversity-sampling-734092499.yaml](diversity-sampling-734092499.yaml) |
-| dl4agx-180070507 | evidence_only | [dl4agx-180070507.md](dl4agx-180070507.md) | [dl4agx-180070507.yaml](dl4agx-180070507.yaml) |
+| dl4agx-180070507 | manual_reviewed | [dl4agx-180070507.md](dl4agx-180070507.md) | [dl4agx-180070507.yaml](dl4agx-180070507.yaml) |
 | dlss-390024694 | evidence_only | [dlss-390024694.md](dlss-390024694.md) | [dlss-390024694.yaml](dlss-390024694.yaml) |
 | dreamdojo-1153657100 | manual_reviewed | [dreamdojo-1153657100.md](dreamdojo-1153657100.md) | [dreamdojo-1153657100.yaml](dreamdojo-1153657100.yaml) |
 | eigensolver-gpu-92551715 | evidence_only | [eigensolver-gpu-92551715.md](eigensolver-gpu-92551715.md) | [eigensolver-gpu-92551715.yaml](eigensolver-gpu-92551715.yaml) |
@@ -64,9 +64,9 @@ Updated: 2026-12-18T18:53:00+05:30
 | fastphotostyle-121539858 | manual_reviewed | [fastphotostyle-121539858.md](fastphotostyle-121539858.md) | [fastphotostyle-121539858.yaml](fastphotostyle-121539858.yaml) |
 | forma-64423949 | evidence_only | [forma-64423949.md](forma-64423949.md) | [forma-64423949.yaml](forma-64423949.yaml) |
 | fuser-612216943 | manual_reviewed | [fuser-612216943.md](fuser-612216943.md) | [fuser-612216943.yaml](fuser-612216943.yaml) |
-| g-assist-917854168 | evidence_only | [g-assist-917854168.md](g-assist-917854168.md) | [g-assist-917854168.yaml](g-assist-917854168.yaml) |
+| g-assist-917854168 | manual_reviewed | [g-assist-917854168.md](g-assist-917854168.md) | [g-assist-917854168.yaml](g-assist-917854168.yaml) |
 | generativeaiexamples-707237272 | manual_reviewed | [generativeaiexamples-707237272.md](generativeaiexamples-707237272.md) | [generativeaiexamples-707237272.yaml](generativeaiexamples-707237272.yaml) |
-| geonemo-1465810002 | evidence_only | [geonemo-1465810002.md](geonemo-1465810002.md) | [geonemo-1465810002.yaml](geonemo-1465810002.yaml) |
+| geonemo-1465810002 | manual_reviewed | [geonemo-1465810002.md](geonemo-1465810002.md) | [geonemo-1465810002.yaml](geonemo-1465810002.yaml) |
 | gfmbench-api-1164561650 | evidence_only | [gfmbench-api-1164561650.md](gfmbench-api-1164561650.md) | [gfmbench-api-1164561650.yaml](gfmbench-api-1164561650.yaml) |
 | gmat-465077362 | evidence_only | [gmat-465077362.md](gmat-465077362.md) | [gmat-465077362.yaml](gmat-465077362.yaml) |
 | gpupowertest-500521872 | evidence_only | [gpupowertest-500521872.md](gpupowertest-500521872.md) | [gpupowertest-500521872.yaml](gpupowertest-500521872.yaml) |
@@ -110,7 +110,7 @@ Updated: 2026-12-18T18:53:00+05:30
 | nemo-relay-1197824527 | manual_reviewed | [nemo-relay-1197824527.md](nemo-relay-1197824527.md) | [nemo-relay-1197824527.yaml](nemo-relay-1197824527.yaml) |
 | nemo-relay-plugins-1353826079 | evidence_only | [nemo-relay-plugins-1353826079.md](nemo-relay-plugins-1353826079.md) | [nemo-relay-plugins-1353826079.yaml](nemo-relay-plugins-1353826079.yaml) |
 | nemo-retriever-846145923 | manual_reviewed | [nemo-retriever-846145923.md](nemo-retriever-846145923.md) | [nemo-retriever-846145923.yaml](nemo-retriever-846145923.yaml) |
-| nemo-speech-cpp-1301504857 | evidence_only | [nemo-speech-cpp-1301504857.md](nemo-speech-cpp-1301504857.md) | [nemo-speech-cpp-1301504857.yaml](nemo-speech-cpp-1301504857.yaml) |
+| nemo-speech-cpp-1301504857 | manual_reviewed | [nemo-speech-cpp-1301504857.md](nemo-speech-cpp-1301504857.md) | [nemo-speech-cpp-1301504857.yaml](nemo-speech-cpp-1301504857.yaml) |
 | nemo-speech-data-processor-561873538 | evidence_only | [nemo-speech-data-processor-561873538.md](nemo-speech-data-processor-561873538.md) | [nemo-speech-data-processor-561873538.yaml](nemo-speech-data-processor-561873538.yaml) |
 | nemo-text-processing-561932404 | manual_reviewed | [nemo-text-processing-561932404.md](nemo-text-processing-561932404.md) | [nemo-text-processing-561932404.yaml](nemo-text-processing-561932404.yaml) |
 | nemoclaw-1182547092 | manual_reviewed | [nemoclaw-1182547092.md](nemoclaw-1182547092.md) | [nemoclaw-1182547092.yaml](nemoclaw-1182547092.yaml) |
@@ -174,7 +174,7 @@ Updated: 2026-12-18T18:53:00+05:30
 | tensorrt-edge-llm-1068647533 | manual_reviewed | [tensorrt-edge-llm-1068647533.md](tensorrt-edge-llm-1068647533.md) | [tensorrt-edge-llm-1068647533.yaml](tensorrt-edge-llm-1068647533.yaml) |
 | tensorrt-incubator-836372209 | evidence_only | [tensorrt-incubator-836372209.md](tensorrt-incubator-836372209.md) | [tensorrt-incubator-836372209.yaml](tensorrt-incubator-836372209.yaml) |
 | tensorrt-llm-679366051 | manual_reviewed | [tensorrt-llm-679366051.md](tensorrt-llm-679366051.md) | [tensorrt-llm-679366051.yaml](tensorrt-llm-679366051.yaml) |
-| tensorrt-model-connect-1216320259 | evidence_only | [tensorrt-model-connect-1216320259.md](tensorrt-model-connect-1216320259.md) | [tensorrt-model-connect-1216320259.yaml](tensorrt-model-connect-1216320259.yaml) |
+| tensorrt-model-connect-1216320259 | manual_reviewed | [tensorrt-model-connect-1216320259.md](tensorrt-model-connect-1216320259.md) | [tensorrt-model-connect-1216320259.yaml](tensorrt-model-connect-1216320259.yaml) |
 | tensorrt-rtx-997005405 | evidence_only | [tensorrt-rtx-997005405.md](tensorrt-rtx-997005405.md) | [tensorrt-rtx-997005405.yaml](tensorrt-rtx-997005405.yaml) |
 | tensorrt-rtx-ep-abi-1197045311 | evidence_only | [tensorrt-rtx-ep-abi-1197045311.md](tensorrt-rtx-ep-abi-1197045311.md) | [tensorrt-rtx-ep-abi-1197045311.yaml](tensorrt-rtx-ep-abi-1197045311.yaml) |
 | tilegym-1095536676 | manual_reviewed | [tilegym-1095536676.md](tilegym-1095536676.md) | [tilegym-1095536676.yaml](tilegym-1095536676.yaml) |
@@ -185,6 +185,6 @@ Updated: 2026-12-18T18:53:00+05:30
 | variantworks-223247686 | evidence_only | [variantworks-223247686.md](variantworks-223247686.md) | [variantworks-223247686.yaml](variantworks-223247686.yaml) |
 | vela-1345245053 | evidence_only | [vela-1345245053.md](vela-1345245053.md) | [vela-1345245053.yaml](vela-1345245053.yaml) |
 | videoprocessingframework-227658982 | evidence_only | [videoprocessingframework-227658982.md](videoprocessingframework-227658982.md) | [videoprocessingframework-227658982.yaml](videoprocessingframework-227658982.yaml) |
-| visrtx-176825781 | evidence_only | [visrtx-176825781.md](visrtx-176825781.md) | [visrtx-176825781.yaml](visrtx-176825781.yaml) |
+| visrtx-176825781 | manual_reviewed | [visrtx-176825781.md](visrtx-176825781.md) | [visrtx-176825781.yaml](visrtx-176825781.yaml) |
 | webgl-10786909 | evidence_only | [webgl-10786909.md](webgl-10786909.md) | [webgl-10786909.yaml](webgl-10786909.yaml) |
 | when2call-972886063 | evidence_only | [when2call-972886063.md](when2call-972886063.md) | [when2call-972886063.yaml](when2call-972886063.yaml) |

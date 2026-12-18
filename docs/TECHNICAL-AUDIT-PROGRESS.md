@@ -13,9 +13,9 @@ Updated: 2026-12-18T18:53:00+05:30
 - Inventory records: 33806
 - YAML audit records: 6011
 - Markdown dossiers expected: 6011
-- evidence_only: 5807
+- evidence_only: 5801
 - insufficient_evidence: 59
-- manual_reviewed: 145
+- manual_reviewed: 151
 
 ## Status definitions
 
@@ -134,3 +134,17 @@ Six NVIDIA account dossier pairs were upgraded from evidence_only to manual_revi
 - **OSMO:** Apache-2.0 Kubernetes-native Physical AI workflow orchestration platform. Source review covered Envoy ext-authz, role ConfigMap loading, OIDC/JWT MCP auth, backend projected-token auth and immutable ConfigMap/secret refresh. Role migration has a tested compatibility nuance: a legacy deny-pattern form is not preserved by one conversion path; validate legacy policies before migration.
 
 The primary NVIDIA account index now records 50 manual_reviewed and 127 evidence_only dossiers (177 total). Global generated technical-audit coverage remains 6,011 pairs: 5,807 evidence_only, 59 insufficient_evidence and 145 manual_reviewed. No GitHub Actions were run. No local build, container, GPU job, benchmark, capture or penetration test was performed.
+
+
+## Manual review batch — 2026-12-18 (geospatial, TensorRT, autonomous driving, speech and visualization)
+
+Six existing NVIDIA dossier pairs were upgraded from evidence_only to manual_reviewed after selected upstream source review:
+
+- **GeoNeMo:** Apache-2.0 geospatial-agent/MCP platform. Scope-based browser tokens and delegation are implemented; with auth disabled the API deliberately creates a full-scope offline-development principal, so auth must remain enabled on remote deployments. MCP delegation requires a configured delegation key. Writer lease uses lock plus atomic/fsync persistence.
+- **TensorRT-Model-Connect:** Apache-2.0 Public Preview model-family builder/runtime framework. Family resolver derives model metadata from local config/model-index files and explicit support declarations, rejects ambiguous family matches, and validates duplicate/unknown config keys. Treat it as experimental and validate checkpoint provenance independently.
+- **DL4AGX:** Autonomous-driving model training and TensorRT deployment examples. No repository-root LICENSE was found in the inspected tree, and the repo mixes individually maintained sample projects and vendored code; no blanket licence was assigned. PETR inference is asynchronous and depends on exact TensorRT profile, dtype/shape and stream-synchronization contracts.
+- **NeMo-Speech.cpp:** Apache-2.0 native speech runtime. Model-store verifies release/model SHA-256 and file size, validates archive checksums and rejects absolute/parent-traversal extraction paths. Example HTTP server binds loopback by default with a 512 MiB upload limit and optional API key/TLS configuration.
+- **VisRTX:** BSD-3-Clause ANARI visualization devices. RTX uses OptiX; OpenGL device is explicitly experimental. Root CMake builds C++17 and enables both devices by default. CUDA geometry preprocessing and authored tangent conversion were reviewed.
+- **G-Assist:** Scoped Apache-2.0 source / CC BY-4.0 documentation, skills and assets. Plugin emulator validates manifest/protocol versions, launches plugin executables with shell=False and bounded pipe-based JSON-RPC. The emulator does not itself establish OS sandboxing; plugins run with launcher-user privileges.
+
+The primary NVIDIA account index now records 56 manual_reviewed and 121 evidence_only dossiers (177 total). Global generated technical-audit coverage remains 6,011 pairs: 5,801 evidence_only, 59 insufficient_evidence and 151 manual_reviewed. No GitHub Actions were run. No build, inference, data capture, cluster deployment, benchmark or penetration test was performed.
