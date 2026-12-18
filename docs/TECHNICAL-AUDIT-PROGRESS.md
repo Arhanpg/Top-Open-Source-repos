@@ -13,9 +13,9 @@ Updated: 2026-12-18T18:53:00+05:30
 - Inventory records: 33806
 - YAML audit records: 6011
 - Markdown dossiers expected: 6011
-- evidence_only: 5813
+- evidence_only: 5807
 - insufficient_evidence: 59
-- manual_reviewed: 139
+- manual_reviewed: 145
 
 ## Status definitions
 
@@ -120,3 +120,17 @@ Six primary NVIDIA account dossier pairs were upgraded from evidence_only to man
 - **ACE:** Apache-2.0 sample/reference workflows for digital humans, Audio2Face, conversational agents and Tokkio. ACE NIM/NGC binaries are separately governed by NVIDIA AI Product License terms. The selected Audio2Face client helper documents gRPC metadata construction but comments that API-key/OAuth metadata was not enabled in that helper version; sample service config defaults to local Redis/gRPC/HTTP endpoints.
 
 The primary NVIDIA account index now records 44 manual_reviewed and 133 evidence_only dossiers (177 total). Global generated technical-audit coverage remains 6,011 pairs: 5,813 evidence_only, 59 insufficient_evidence and 139 manual_reviewed. No GitHub Actions were run. No local build, camera/robot capture, GPU kernel run, LLM inference, distributed training or security test was performed.
+
+
+## Manual review batch — 2026-12-18 (profiling, JAX, video, ray tracing, benchmarks and workflow orchestration)
+
+Six NVIDIA account dossier pairs were upgraded from evidence_only to manual_reviewed after selected source review:
+
+- **PyProf:** Legacy PyTorch GPU profiler that parses Nsight/NVProf SQLite traces and maps GPU kernels to PyTorch operators. README says NVIDIA stopped contributing in 2021 and recommends DLProf. setup.py declares BSD 3-Clause while root LICENSE/README use Apache-2.0; this needs packaging-metadata resolution before redistribution.
+- **JAX-Toolbox:** Current JAX/XLA GPU ecosystem with monthly/Nightly/staging containers and profiling/optimization documentation. LICENSE.md scopes Apache-2.0 to source and CC BY-4.0 to docs/skills/assets; container manifest records verified upstream commit IDs. Inference-offloading client methods pass optional session IDs but do not themselves implement user auth.
+- **NvPipe:** Historical CUDA H.264/HEVC NVENC/NVDEC wrapper. Its custom BSD-style source licence is separate from the included Video Codec SDK licence. The sample file decoder trusts a length prefix when reading into a fixed buffer; bound lengths before adapting it to untrusted inputs. Last push was 2020-06-03.
+- **OptiX_Apps:** Active C++17/CUDA/OptiX sample collection. Root CMake requires CUDACXX, CUDAToolkit >=10 and discovers OptiX SDKs through OPTIX path variables; individual apps have different OptiX/MDL/Toolkit floors. The sampled scene parser reads entire files into memory without an explicit size bound.
+- **SOL-ExecBench:** Apache-2.0 GPU kernel benchmark requiring Python >=3.12, Torch 2.9.0 and CUDA 13.1-era dependencies. Typed traces validate status/correctness/performance consistency and flag suspicious benchmark behavior. Reference benchmarking and clock locking are optional; official runs use B200 with locked clocks.
+- **OSMO:** Apache-2.0 Kubernetes-native Physical AI workflow orchestration platform. Source review covered Envoy ext-authz, role ConfigMap loading, OIDC/JWT MCP auth, backend projected-token auth and immutable ConfigMap/secret refresh. Role migration has a tested compatibility nuance: a legacy deny-pattern form is not preserved by one conversion path; validate legacy policies before migration.
+
+The primary NVIDIA account index now records 50 manual_reviewed and 127 evidence_only dossiers (177 total). Global generated technical-audit coverage remains 6,011 pairs: 5,807 evidence_only, 59 insufficient_evidence and 145 manual_reviewed. No GitHub Actions were run. No local build, container, GPU job, benchmark, capture or penetration test was performed.

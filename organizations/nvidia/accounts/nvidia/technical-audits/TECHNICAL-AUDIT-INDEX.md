@@ -4,8 +4,8 @@ Updated: 2026-12-18T18:53:00+05:30
 
 ## Status counts
 
-- evidence_only: 133
-- manual_reviewed: 44
+- evidence_only: 127
+- manual_reviewed: 50
 
 ## Repository dossiers
 
@@ -82,7 +82,7 @@ Updated: 2026-12-18T18:53:00+05:30
 | isaaccapture-1092046207 | manual_reviewed | [isaaccapture-1092046207.md](isaaccapture-1092046207.md) | [isaaccapture-1092046207.yaml](isaaccapture-1092046207.yaml) |
 | ising-1196753550 | evidence_only | [ising-1196753550.md](ising-1196753550.md) | [ising-1196753550.yaml](ising-1196753550.yaml) |
 | ising-decoding-1171196334 | evidence_only | [ising-decoding-1171196334.md](ising-decoding-1171196334.md) | [ising-decoding-1171196334.yaml](ising-decoding-1171196334.yaml) |
-| jax-toolbox-601182235 | evidence_only | [jax-toolbox-601182235.md](jax-toolbox-601182235.md) | [jax-toolbox-601182235.yaml](jax-toolbox-601182235.yaml) |
+| jax-toolbox-601182235 | manual_reviewed | [jax-toolbox-601182235.md](jax-toolbox-601182235.md) | [jax-toolbox-601182235.yaml](jax-toolbox-601182235.yaml) |
 | judges-verdict-1070799158 | evidence_only | [judges-verdict-1070799158.md](judges-verdict-1070799158.md) | [judges-verdict-1070799158.yaml](judges-verdict-1070799158.yaml) |
 | korgi-189627525 | evidence_only | [korgi-189627525.md](korgi-189627525.md) | [korgi-189627525.yaml](korgi-189627525.yaml) |
 | kumo-ts-1189925573 | evidence_only | [kumo-ts-1189925573.md](kumo-ts-1189925573.md) | [kumo-ts-1189925573.yaml](kumo-ts-1189925573.yaml) |
@@ -125,7 +125,7 @@ Updated: 2026-12-18T18:53:00+05:30
 | nvidia-comms-perf-suite-1059593972 | evidence_only | [nvidia-comms-perf-suite-1059593972.md](nvidia-comms-perf-suite-1059593972.md) | [nvidia-comms-perf-suite-1059593972.yaml](nvidia-comms-perf-suite-1059593972.yaml) |
 | nvidia-genai-creator-toolkit-1203177756 | evidence_only | [nvidia-genai-creator-toolkit-1203177756.md](nvidia-genai-creator-toolkit-1203177756.md) | [nvidia-genai-creator-toolkit-1203177756.yaml](nvidia-genai-creator-toolkit-1203177756.yaml) |
 | nvidiaopticalflowsdk-186455511 | evidence_only | [nvidiaopticalflowsdk-186455511.md](nvidiaopticalflowsdk-186455511.md) | [nvidiaopticalflowsdk-186455511.yaml](nvidiaopticalflowsdk-186455511.yaml) |
-| nvpipe-78773103 | evidence_only | [nvpipe-78773103.md](nvpipe-78773103.md) | [nvpipe-78773103.yaml](nvpipe-78773103.yaml) |
+| nvpipe-78773103 | manual_reviewed | [nvpipe-78773103.md](nvpipe-78773103.md) | [nvpipe-78773103.yaml](nvpipe-78773103.yaml) |
 | nvplsamples-719181722 | evidence_only | [nvplsamples-719181722.md](nvplsamples-719181722.md) | [nvplsamples-719181722.yaml](nvplsamples-719181722.yaml) |
 | nvsentinel-1057960049 | manual_reviewed | [nvsentinel-1057960049.md](nvsentinel-1057960049.md) | [nvsentinel-1057960049.yaml](nvsentinel-1057960049.yaml) |
 | nvsm-189448307 | evidence_only | [nvsm-189448307.md](nvsm-189448307.md) | [nvsm-189448307.yaml](nvsm-189448307.yaml) |
@@ -136,8 +136,8 @@ Updated: 2026-12-18T18:53:00+05:30
 | openshell-community-1169689728 | evidence_only | [openshell-community-1169689728.md](openshell-community-1169689728.md) | [openshell-community-1169689728.yaml](openshell-community-1169689728.yaml) |
 | openshell-research-1278417269 | evidence_only | [openshell-research-1278417269.md](openshell-research-1278417269.md) | [openshell-research-1278417269.yaml](openshell-research-1278417269.yaml) |
 | opensma-1057626920 | evidence_only | [opensma-1057626920.md](opensma-1057626920.md) | [opensma-1057626920.yaml](opensma-1057626920.yaml) |
-| optix-apps-239562369 | evidence_only | [optix-apps-239562369.md](optix-apps-239562369.md) | [optix-apps-239562369.yaml](optix-apps-239562369.yaml) |
-| osmo-1068016976 | evidence_only | [osmo-1068016976.md](osmo-1068016976.md) | [osmo-1068016976.yaml](osmo-1068016976.yaml) |
+| optix-apps-239562369 | manual_reviewed | [optix-apps-239562369.md](optix-apps-239562369.md) | [optix-apps-239562369.yaml](optix-apps-239562369.yaml) |
+| osmo-1068016976 | manual_reviewed | [osmo-1068016976.md](osmo-1068016976.md) | [osmo-1068016976.yaml](osmo-1068016976.yaml) |
 | owl-1076526906 | evidence_only | [owl-1076526906.md](owl-1076526906.md) | [owl-1076526906.yaml](owl-1076526906.yaml) |
 | personal-ai-router-1287563862 | manual_reviewed | [personal-ai-router-1287563862.md](personal-ai-router-1287563862.md) | [personal-ai-router-1287563862.yaml](personal-ai-router-1287563862.yaml) |
 | pixelview-273047309 | evidence_only | [pixelview-273047309.md](pixelview-273047309.md) | [pixelview-273047309.yaml](pixelview-273047309.yaml) |
@@ -145,7 +145,7 @@ Updated: 2026-12-18T18:53:00+05:30
 | prbench-70196956 | evidence_only | [prbench-70196956.md](prbench-70196956.md) | [prbench-70196956.yaml](prbench-70196956.yaml) |
 | proviz-ai-samples-408905087 | evidence_only | [proviz-ai-samples-408905087.md](proviz-ai-samples-408905087.md) | [proviz-ai-samples-408905087.yaml](proviz-ai-samples-408905087.yaml) |
 | pva-solutions-1402202315 | evidence_only | [pva-solutions-1402202315.md](pva-solutions-1402202315.md) | [pva-solutions-1402202315.yaml](pva-solutions-1402202315.yaml) |
-| pyprof-245519329 | evidence_only | [pyprof-245519329.md](pyprof-245519329.md) | [pyprof-245519329.yaml](pyprof-245519329.yaml) |
+| pyprof-245519329 | manual_reviewed | [pyprof-245519329.md](pyprof-245519329.md) | [pyprof-245519329.yaml](pyprof-245519329.yaml) |
 | q2rtx-189627391 | evidence_only | [q2rtx-189627391.md](q2rtx-189627391.md) | [q2rtx-189627391.yaml](q2rtx-189627391.yaml) |
 | qcaleval-1209001499 | evidence_only | [qcaleval-1209001499.md](qcaleval-1209001499.md) | [qcaleval-1209001499.yaml](qcaleval-1209001499.yaml) |
 | qemu-787065120 | evidence_only | [qemu-787065120.md](qemu-787065120.md) | [qemu-787065120.yaml](qemu-787065120.yaml) |
@@ -163,7 +163,7 @@ Updated: 2026-12-18T18:53:00+05:30
 | ska-gpu-stefcal-65234174 | evidence_only | [ska-gpu-stefcal-65234174.md](ska-gpu-stefcal-65234174.md) | [ska-gpu-stefcal-65234174.yaml](ska-gpu-stefcal-65234174.yaml) |
 | skillevaluator-1278676884 | manual_reviewed | [skillevaluator-1278676884.md](skillevaluator-1278676884.md) | [skillevaluator-1278676884.yaml](skillevaluator-1278676884.yaml) |
 | skillspector-1187630119 | manual_reviewed | [skillspector-1187630119.md](skillspector-1187630119.md) | [skillspector-1187630119.yaml](skillspector-1187630119.yaml) |
-| sol-execbench-1173029243 | evidence_only | [sol-execbench-1173029243.md](sol-execbench-1173029243.md) | [sol-execbench-1173029243.yaml](sol-execbench-1173029243.yaml) |
+| sol-execbench-1173029243 | manual_reviewed | [sol-execbench-1173029243.md](sol-execbench-1173029243.md) | [sol-execbench-1173029243.yaml](sol-execbench-1173029243.yaml) |
 | spatial-iq-1277059539 | evidence_only | [spatial-iq-1277059539.md](spatial-iq-1277059539.md) | [spatial-iq-1277059539.yaml](spatial-iq-1277059539.yaml) |
 | stable-diffusion-webui-tensorrt-702791636 | manual_reviewed | [stable-diffusion-webui-tensorrt-702791636.md](stable-diffusion-webui-tensorrt-702791636.md) | [stable-diffusion-webui-tensorrt-702791636.yaml](stable-diffusion-webui-tensorrt-702791636.yaml) |
 | star-attention-891123403 | manual_reviewed | [star-attention-891123403.md](star-attention-891123403.md) | [star-attention-891123403.yaml](star-attention-891123403.yaml) |
