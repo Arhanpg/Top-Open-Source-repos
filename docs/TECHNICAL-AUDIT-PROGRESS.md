@@ -1,6 +1,6 @@
 # Repository technical-audit progress
 
-Updated: 2026-12-18T17:02:00+05:30
+Updated: 2026-12-18T18:38:00+05:30
 
 ## Latest run
 
@@ -13,9 +13,9 @@ Updated: 2026-12-18T17:02:00+05:30
 - Inventory records: 33806
 - YAML audit records: 6011
 - Markdown dossiers expected: 6011
-- evidence_only: 5849
+- evidence_only: 5837
 - insufficient_evidence: 59
-- manual_reviewed: 103
+- manual_reviewed: 115
 
 ## Status definitions
 
@@ -44,3 +44,23 @@ Three existing primary NVIDIA technical-audit dossier pairs were upgraded from e
 - **Megatron-LM:** Reviewed README, root LICENSE, pyproject, SECURITY.md and distributed-checkpoint strategy/serialization/integrity code. The repository has mixed/file-level licence notices despite README and package metadata labelling Apache-2.0. Checkpoint loading includes structural validation and weights-only loading for common data; full SHA-256 manifest verification is opt-in. Only trusted checkpoints should be loaded, and the manifest should be authenticated separately if authenticity matters.
 
 The primary NVIDIA account index now records 8 manual_reviewed and 169 evidence_only dossiers (177 total). The global generated technical-audit inventory remains 6,011 pairs: 5,849 evidence_only, 59 insufficient_evidence and 103 manual_reviewed. The three upgrades are selected static reviews, not exhaustive source-code audits. No build, test suite, model training, GPU diagnostics, benchmark, network scan or penetration test was run.
+
+
+## Manual review batch — 2026-12-18 (NVIDIA AI and GPU infrastructure)
+
+Twelve existing NVIDIA account dossier pairs were manually reviewed against upstream README/licence/security information, package/build metadata and selected implementation files. Each Markdown dossier and YAML record was upgraded to manual_reviewed. These are selected static reviews; no automated workflow was launched.
+
+- **SkillSpector:** README documents 71 static patterns in 17 categories plus optional LLM analysis. The dependency worker uses a Linux syscall allowlist and fails closed on unsupported hosts; resource-bound documentation describes partial-analysis reporting when limits are reached. Scanner results do not prove a skill safe.
+- **NemoClaw:** Reviewed Rust workspace, OpenShell policy schema, inference-key persistence and runtime supervisor. The policy model rejects unknown fields, expresses filesystem/process/network grants and defaults omitted middleware failure behavior to fail-closed; credential storage rejects symlinks, hardlinks and unsafe/corrupt key files.
+- **TensorRT-LLM:** Reviewed package metadata, licence, security policy and RPC/ZeroMQ source. The selected RPC server defaults to tcp://*:5555, so use of that default binds all interfaces. HMAC support exists but key distribution and network restrictions remain deployment responsibilities. Root licence contains Apache-2.0 and separately licensed NVIDIA AI kernel/binary subdirectories.
+- **DeepLearningExamples:** Reviewed the repository model catalogue and PyTorch ConvNets subtree. Repository metadata shows last push in August 2024; historical performance figures cite older NGC containers and V100/A100 systems. No root licence was located in the inspected root, so each subproject needs its own licence check.
+- **TensorRT:** Reviewed README, Apache-2.0 licence and current CMake configuration. The public repository is an open-source subset of the GA product. Root CMake requires 3.31 and configures CUDA architecture targets; TensorRT 11.x removes several TensorRT 10.x API paths.
+- **Isaac-GR00T:** Reviewed README, source licence, Python manifest and Dockerfile. The source is Apache-2.0, but weights are separately released under the NVIDIA Open Model License. Python 3.12/PyTorch 2.9 and architecture-specific CUDA/TensorRT package paths constrain reproducibility.
+- **Model Optimizer:** Reviewed package requirements and quantization algorithms/configuration. Quantization rules are ordered, and later matching entries override earlier ones; the reference recommends a disable-all baseline followed by explicit selective enables.
+- **SkillEvaluator:** Reviewed tiered package dependencies, security policy and the local sandbox. Bubblewrap is used on Linux and Seatbelt on macOS; require is default fail-closed, whereas prefer degrades to advisory-only and off disables sandbox probing. macOS lacks a PID namespace in this backend.
+- **GenerativeAIExamples:** Reviewed security policy and one RAG sample's dependencies/container recipe. That specific Dockerfile bootstraps pip through a network script, downloads model/NLTK assets at build time and sets a sample data directory to mode 777; it should be hardened before production reuse.
+- **Transformer Engine:** Reviewed README, Apache-2.0 licence and build dependencies. FP8/MXFP8/NVFP4 availability is GPU-specific; the build requires matching CMake, PyTorch/JAX, CUDA and cuDNN versions.
+- **NeMo Retriever:** Reviewed the Python package, service authorization and remote API-key forwarding. The service reads authorized scope from middleware-populated request state, while selected remote API keys are passed through worker environments; protect Ray worker identities and secrets.
+- **NVFlare:** Reviewed README, packaging, message authentication and authorization policy. The source binds claimed origins to authenticated transport peers or trusted topology parents and explicitly warns that cleartext or one-way TLS does not authenticate the peer. Data locality alone does not establish differential privacy or secure aggregation.
+
+The primary NVIDIA account index now records 20 manual_reviewed and 157 evidence_only dossiers (177 total). Global generated audit coverage remains 6,011 pairs: 5,837 evidence_only, 59 insufficient_evidence and 115 manual_reviewed. No build, training, GPU inference, agent run, RAG ingestion, federated-learning job, benchmark, network scan or penetration test was performed.
