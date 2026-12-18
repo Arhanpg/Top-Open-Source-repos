@@ -1,64 +1,45 @@
 # NVIDIA/DeepLearningExamples
 
 - Company: NVIDIA
-- Account: NVIDIA
+- GitHub account: [NVIDIA](https://github.com/NVIDIA)
 - Repository: https://github.com/NVIDIA/DeepLearningExamples
-- Default branch: master
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-11-30T16:13:40+00:00
+- Default branch inspected: master
+- Repository ID: 131881622
+- Licence: NOASSERTION at repository level; no root LICENSE was located in the inspected repository root. Individual model/subproject folders may carry their own licence and dependency terms.
+- Audit status: manual_reviewed
+- Confidence: medium for catalogue purpose and the reviewed ConvNets subtree; low for repository-wide licence and current compatibility.
+- Manual review date: 2026-12-18
 
 ## Project purpose
 
-This repository provides State-of-the-Art Deep Learning examples that are easy to train and deploy, achieving the best reproducible accuracy and performance with NVIDIA CUDA-X software stack running on NVIDIA Volta, Turing and Ampere GPUs.
-
-## Why this project is used
-
-State-of-the-Art Deep Learning scripts organized by models - easy to train and deploy with reproducible accuracy and performance on enterprise-grade infrastructure.
+DeepLearningExamples is a broad archive/catalogue of model-specific training and inference implementations across multiple frameworks, task domains and NVIDIA GPU generations.
 
 ## Core features
 
-No separately supported feature list extracted.
+- README indexes model examples across PyTorch, TensorFlow/TensorFlow2, MXNet, PaddlePaddle and other stacks.
+- Covers image classification, detection, segmentation, language modeling, recommendation, speech and other workloads.
+- Some entries include TensorRT, ONNX, Triton and NVIDIA Deep Learning Container integration paths.
+- The reviewed PyTorch ConvNets subtree includes ResNet, ResNeXt and EfficientNet variants, and documents training accuracy/performance tables.
 
-## Technology stack
+## Technology and maintenance observations
 
-- Languages: Jupyter Notebook, Python, Shell, C++, Cuda, Makefile, Dockerfile, CMake, Starlark, C, Gherkin
-- Frameworks/libraries: Unknown / not established
-- Dependency names: data, e3nn, fire, inflect, librosa, matplotlib, opencv-python, pandas, pycuda, pynvml, pyyaml, tensorboardX, torchvision, tqdm, unidecode, wandb
-- Build/package tools: Docker build configuration, pip requirements file
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
+- Repository combines Python, CUDA, C++, shell, Docker, notebooks, CMake and model-specific scripts.
+- The reviewed ConvNets example performance measurements refer to older PyTorch NGC container releases 20.12 and 21.03 and V100/A100/DGX systems. These are historical results, not current benchmark claims.
+- Repository metadata showed last push in August 2024 at the time of review. Treat the project as a valuable reference archive, not proof that every included recipe is currently maintained or compatible with current CUDA, framework or model releases.
+- The specific ConvNets requirements file is very small and pins legacy dependency versions; other subprojects have their own build files, requirements and runtime combinations.
 
-## Architecture
+## Licence and reuse caveats
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: PyTorch/Classification/ConvNets/main.py, PyTorch/Classification/GPUNet/triton/05ms-D/runner/__main__.py, PyTorch/Classification/GPUNet/triton/065ms/runner/__main__.py, PyTorch/Classification/GPUNet/triton/085ms/runner/__main__.py
+- No single root-level licence was located in the inspected root. Some model directories contain their own notices; licensing status of each folder must be assessed before copying, modifying or redistributing it.
+- Do not assume all model code, pretrained weights, datasets and external checkpoints share one licence.
+- Model checkpoints, sample datasets and third-party dependencies may have distinct terms.
 
-## Setup and usage
+## Evidence
 
-No setup information established.
+- [Repository README](https://github.com/NVIDIA/DeepLearningExamples/blob/master/README.md)
+- [PyTorch ConvNets README](https://github.com/NVIDIA/DeepLearningExamples/blob/master/PyTorch/Classification/ConvNets/README.md)
+- [ConvNets requirements](https://github.com/NVIDIA/DeepLearningExamples/blob/master/PyTorch/Classification/ConvNets/requirements.txt)
 
-## Limitations and caveats
+## Review boundary
 
-- Known issues: In each of the network READMEs, we indicate any known issues and encourage the community to provide feedback.
-
-## Evidence and provenance
-
-- README: https://github.com/NVIDIA/DeepLearningExamples/blob/master/README.md
-- README SHA: fb2b6b841a3bba2e1101bc68b414853bb9ec7ecd
-- Manifests: CUDA-Optimized/FastSpeech/Dockerfile, CUDA-Optimized/FastSpeech/requirements.txt, CUDA-Optimized/FastSpeech/setup.py, Kaldi/SpeechRecognition/Dockerfile, DGLPyTorch/DrugDiscovery/SE3Transformer/Dockerfile, DGLPyTorch/DrugDiscovery/SE3Transformer/requirements.txt
-- Sampled source files: PyTorch/Classification/ConvNets/main.py, PyTorch/Classification/GPUNet/triton/05ms-D/runner/__main__.py, PyTorch/Classification/GPUNet/triton/065ms/runner/__main__.py, PyTorch/Classification/GPUNet/triton/085ms/runner/__main__.py
-- Git tree state: captured
-- Evidence fingerprint: 4eb973c38de9dd96c6a98b9801baa70bdb73cd815e35baa8cf47d26e18a5a17e
-
-## Unverified / unknown
-
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+Manual static review of the repository README and the selected ConvNets subtree. No exhaustive review of every model folder or licence was performed. No model training, inference, build, GPU execution, benchmark reproduction or security testing was run.

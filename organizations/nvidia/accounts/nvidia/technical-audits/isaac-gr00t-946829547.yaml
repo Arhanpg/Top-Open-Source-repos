@@ -1,7 +1,10 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-16T07:59:47+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:25:00+05:30'
+manual_reviewed_at: '2026-12-18T18:25:00+05:30'
 evidence_fingerprint: 5dc51356344a2ee157dca4cdc1084c965009c303a5443e7428ac79d514b112a6
+review_scope: 'Manual static review of upstream README, licence/security guidance, build/package metadata and selected implementation files listed in evidence_sources; no local execution or deployment.'
+confidence: 'high'
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -110,6 +113,19 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected README, licence/security, package/build metadata and implementation files were manually inspected; this is not an exhaustive repository-wide audit.'
+  execution: 'No local build, test suite, model inference/training, deployment, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'GR00T N1.7 is documented as a vision-language-action model with multimodal observations and a diffusion-transformer action head for generalist robot skills.'
+    - 'Reviewed Python manifest requires Python 3.12 and pins PyTorch 2.9.0/torchvision 0.24.0 with architecture-dependent CUDA/TensorRT dependencies.'
+    - 'Dockerfile uses Ubuntu 24.04/CUDA 12.8 and documents x86_64/aarch64-specific wheel arrangements.'
+    - 'README explicitly distinguishes Apache-2.0 source code from model weights released under the NVIDIA Open Model License.'
+  limitations:
+    - 'Model weights have a separate NVIDIA Open Model License; do not apply the source-code licence to the weights.'
+    - 'Robot deployment requires embodiment-specific calibration, action-space validation and physical safety controls.'
+    - 'No model download, simulation, training, robot control or benchmark was performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/Isaac-GR00T/blob/main/README.md
@@ -166,3 +182,28 @@ evidence_sources:
   path: gr00t/configs/base_config.py
   blob_sha: 5e1406f02cb4d3fb13d3332259f8fcf619589dd4
   retrieved: true
+  - type: README
+    url: 'https://github.com/NVIDIA/Isaac-GR00T/blob/main/README.md'
+    path: 'README.md'
+    blob_sha: 'e5e061e62df666d0e09d2ceecb76ada5392fb71e'
+    retrieved: true
+  - type: license
+    url: 'https://github.com/NVIDIA/Isaac-GR00T/blob/main/LICENSE'
+    path: 'LICENSE'
+    blob_sha: 'c6b51dc2713a75b943191f5767865b372a3cc80e'
+    retrieved: true
+  - type: manifest
+    url: 'https://github.com/NVIDIA/Isaac-GR00T/blob/main/pyproject.toml'
+    path: 'pyproject.toml'
+    blob_sha: '9beb9e504c458fe80d68ba6488ec03a7bf1afeb9'
+    retrieved: true
+  - type: manifest
+    url: 'https://github.com/NVIDIA/Isaac-GR00T/blob/main/docker/Dockerfile'
+    path: 'docker/Dockerfile'
+    blob_sha: '34fe6d6f14879a0692e985cbdb4df06bb9876f08'
+    retrieved: true
+  - type: source_file
+    url: 'https://github.com/NVIDIA/Isaac-GR00T/blob/main/gr00t/deployment/modes.py'
+    path: 'gr00t/deployment/modes.py'
+    blob_sha: '0becfbd549a0792c6fd7c8b2767bd6e24bd6596f'
+    retrieved: true

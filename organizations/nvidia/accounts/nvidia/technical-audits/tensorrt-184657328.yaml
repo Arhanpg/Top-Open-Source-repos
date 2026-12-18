@@ -1,7 +1,10 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-17T19:29:35+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:25:00+05:30'
+manual_reviewed_at: '2026-12-18T18:25:00+05:30'
 evidence_fingerprint: 508df4917fd05efeb1553f9f747b983262951ecc3397b1721617097ed61c0272
+review_scope: 'Manual static review of upstream README, licence/security guidance, build/package metadata and selected implementation files listed in evidence_sources; no local execution or deployment.'
+confidence: 'high'
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -78,6 +81,19 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected README, licence/security, package/build metadata and implementation files were manually inspected; this is not an exhaustive repository-wide audit.'
+  execution: 'No local build, test suite, model inference/training, deployment, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'Repository describes itself as the OSS subset of TensorRT GA, containing plugin and ONNX parser sources plus samples rather than the complete product distribution.'
+    - 'Current root CMake requires 3.31 and defaults CUDA architectures to 75, 80, 86, 89, 90, 100 and 120 when not overridden.'
+    - 'README recommends CUDA 12.9/13.5, CMake 3.31+ and Python 3.10 through 3.14.x for current release guidance.'
+    - 'TensorRT 11.x migration removes weakly typed networks, implicit quantization and IPluginV2 APIs in favour of strongly typed networks, explicit quantization and IPluginV3.'
+  limitations:
+    - 'The repository is an OSS subset; product binaries and third-party assets may have separate terms.'
+    - 'TensorRT 10-to-11 API migrations are breaking for older plugins and samples.'
+    - 'No build, parser test, engine build, GPU inference or security assessment was performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/TensorRT/blob/main/README.md
@@ -143,3 +159,18 @@ evidence_sources:
   path: python/src/parsers/pyOnnx.cpp
   blob_sha: c890d7a889227c4294eb8ddfe004037011650b56
   retrieved: true
+  - type: README
+    url: 'https://github.com/NVIDIA/TensorRT/blob/main/README.md'
+    path: 'README.md'
+    blob_sha: '90832acea678dd070b5904366a05d07925b612eb'
+    retrieved: true
+  - type: license
+    url: 'https://github.com/NVIDIA/TensorRT/blob/main/LICENSE'
+    path: 'LICENSE'
+    blob_sha: '416373ad2b6a5242e4e16a7eff13df79dd5a1e7f'
+    retrieved: true
+  - type: manifest
+    url: 'https://github.com/NVIDIA/TensorRT/blob/main/CMakeLists.txt'
+    path: 'CMakeLists.txt'
+    blob_sha: 'd37ec9e57febfa7bbe15202080b5110db5110196'
+    retrieved: true

@@ -1,7 +1,10 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-30T16:13:40+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:25:00+05:30'
+manual_reviewed_at: '2026-12-18T18:25:00+05:30'
 evidence_fingerprint: 4eb973c38de9dd96c6a98b9801baa70bdb73cd815e35baa8cf47d26e18a5a17e
+review_scope: 'Manual static review of upstream README, licence/security guidance, build/package metadata and selected implementation files listed in evidence_sources; no local execution or deployment.'
+confidence: 'medium'
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -93,6 +96,20 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected README, licence/security, package/build metadata and implementation files were manually inspected; this is not an exhaustive repository-wide audit.'
+  execution: 'No local build, test suite, model inference/training, deployment, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'Repository is a collection of model-specific training/inference examples across frameworks and task families, not one unified package.'
+    - 'Reviewed PyTorch ConvNets subtree includes ResNet, ResNeXt and EfficientNet examples and documents historical training/accuracy tables.'
+    - 'Reviewed performance measurements cite PyTorch NGC containers 20.12/21.03 and V100/A100/DGX systems; these are historical and were not reproduced.'
+    - 'No root-level LICENSE was located in the inspected root; per-model/subproject licence review is required before reuse.'
+  limitations:
+    - 'Repository last-push metadata at review was August 2024; compatibility must be checked per example.'
+    - 'No root-level licence was found in the inspected root; permissions remain uncertain until each model folder is reviewed.'
+    - 'Historical benchmark tables do not establish current performance.'
+    - 'No model was built, trained or tested.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/DeepLearningExamples/blob/master/README.md
@@ -156,3 +173,18 @@ evidence_sources:
   path: PyTorch/Classification/GPUNet/triton/085ms/runner/__main__.py
   blob_sha: 1f1881cc7c886f6757fd8e7401b10485283e29b2
   retrieved: true
+  - type: README
+    url: 'https://github.com/NVIDIA/DeepLearningExamples/blob/master/README.md'
+    path: 'README.md'
+    blob_sha: 'fb2b6b841a3bba2e1101bc68b414853bb9ec7ecd'
+    retrieved: true
+  - type: source_file
+    url: 'https://github.com/NVIDIA/DeepLearningExamples/blob/master/PyTorch/Classification/ConvNets/README.md'
+    path: 'PyTorch/Classification/ConvNets/README.md'
+    blob_sha: '0f53b2eb835664158ab027df4366c0b0519c6c8e'
+    retrieved: true
+  - type: manifest
+    url: 'https://github.com/NVIDIA/DeepLearningExamples/blob/master/PyTorch/Classification/ConvNets/requirements.txt'
+    path: 'PyTorch/Classification/ConvNets/requirements.txt'
+    blob_sha: '12c2c63b0b27bf7fc95ef1ff0a6506f63c87c14f'
+    retrieved: true
