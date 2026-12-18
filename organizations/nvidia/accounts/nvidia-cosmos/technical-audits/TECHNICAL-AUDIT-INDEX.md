@@ -6,7 +6,6 @@ Updated: 2026-12-18T15:51:00+05:30
 
 - evidence_only: 9
 - manual_reviewed: 3
-- manual_reviewed: 1
 
 ## Repository dossiers
 
