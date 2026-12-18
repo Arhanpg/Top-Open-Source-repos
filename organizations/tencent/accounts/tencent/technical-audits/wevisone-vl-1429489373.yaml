@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:56:13+00:00'
+evidence_fingerprint: 99b127272c3e22c5b50b97a0dcfe8211d16a47f66e4bc88aa524248396cb7167
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/WeVisOne-VL
+  repository_id: 1429489373
+  url: https://github.com/Tencent/WeVisOne-VL
+  description: WeVisOne-VL is a powerful VLM by the WeChat Vision Team at Tencent, unifying object-level and pixel-level
+    perception from points and boxes to masks and alpha mattes.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T07:28:04Z'
+  stars: 1403
+  readme_url: https://github.com/Tencent/WeVisOne-VL/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 89aa91497d5f81c16be904ce890e521bef7869e7
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - demo/app.py
+  - wevisone_vl/cli.py
+  - demo/__init__.py
+  - demo/run_demo.sh
+  repository_tree:
+    status: captured
+    sha: 2b643f0db0e187b82ea15466b47c5623d6f7a07e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**English** | 简体中文'
+  why_used: WeVisOne-VL is a powerful VLM by the WeChat Vision Team at Tencent, unifying object-level and pixel-level
+    perception from points and boxes to masks and alpha mattes.
+  core_features:
+  - name: '🎯 **All-in-One**: detection, referring, counting, pointing, OCR, segmentation and matting in a single
+      model.'
+    description: '🎯 **All-in-One**: detection, referring, counting, pointing, OCR, segmentation and matting in a
+      single model.'
+    evidence:
+    - README.md#✨ Highlights
+  - name: '🪶 **Lightweight Pixel Decoder**: a 9.6M-parameter decoder outputs masks and alpha mattes, with no SAM
+      required.'
+    description: '🪶 **Lightweight Pixel Decoder**: a 9.6M-parameter decoder outputs masks and alpha mattes, with
+      no SAM required.'
+    evidence:
+    - README.md#✨ Highlights
+  - name: '🚫 **Reliable Rejection**: returns None for absent targets instead of hallucinating.'
+    description: '🚫 **Reliable Rejection**: returns None for absent targets instead of hallucinating.'
+    evidence:
+    - README.md#✨ Highlights
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - accelerate
+    - gradio
+    - huggingface-hub
+    - matplotlib
+    - numpy
+    - pycocotools
+    - qwen_vl_utils
+    - safetensors
+    - scipy
+    - supervision
+    - torch
+    - torchvision
+    - transformers
+    - triton
+    - vllm
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demo/app.py, wevisone_vl/cli.py,
+    demo/__init__.py, demo/run_demo.sh'
+  setup_and_usage:
+  - 'Installation: git clone https://github.com/Tencent/WeVisOne-VL.git && cd WeVisOne-VL'
+  - 'Installation: conda create -n wevisone-vl python=3.10 -y && conda activate wevisone-vl'
+  - 'Installation: pip install -r requirements.txt && pip install -v -e .'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/WeVisOne-VL/blob/main/README.md
+  path: README.md
+  blob_sha: 89aa91497d5f81c16be904ce890e521bef7869e7
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 634b9eb483ad1e80dd8ce264fabbb293ebff9dca
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 1446936a8a44ce22741de201e800eec35ddcdb25
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 10405610
+    Python: 290193
+    Shell: 15445
+- type: Git tree
+  status: captured
+  sha: 2b643f0db0e187b82ea15466b47c5623d6f7a07e
+  truncated: false
+- type: source_file
+  path: demo/app.py
+  blob_sha: 6bf2a3aa36303170eb35f36e05291940d887bbf7
+  retrieved: true
+- type: source_file
+  path: wevisone_vl/cli.py
+  blob_sha: 964e750eb4f4a912949b319b8efa6054d7bcea88
+  retrieved: true
+- type: source_file
+  path: demo/__init__.py
+  blob_sha: 30d9bae97ec8076a31cee5a0c376ad39c36667d2
+  retrieved: true
+- type: source_file
+  path: demo/run_demo.sh
+  blob_sha: fb572eea5cc7cb4ae6ef3b7bea96caf99baf6c40
+  retrieved: true

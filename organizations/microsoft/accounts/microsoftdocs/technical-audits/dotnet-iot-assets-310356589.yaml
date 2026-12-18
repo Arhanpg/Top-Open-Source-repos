@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:55:33+00:00'
+evidence_fingerprint: 442b950e4834dff4fb5a2034b6571c63a3ab4274f8457434559ed65eaff5d1cd
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/dotnet-iot-assets
+  repository_id: 310356589
+  url: https://github.com/MicrosoftDocs/dotnet-iot-assets
+  description: A repo for samples and scripts that support https://docs.microsoft.com/dotnet/iot
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-24T14:14:09Z'
+  stars: 33
+  readme_url: https://github.com/MicrosoftDocs/dotnet-iot-assets/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1075893c3e4a6bf0af690b082310c0f0779a691f
+  manifest_paths: []
+  source_files_inspected:
+  - quickstarts/SenseHat.Quickstart/Program.cs
+  - setup/sensehat-quickstart.sh
+  - tutorials/AdcTutorial/Program.cs
+  - tutorials/BlinkTutorial/Program.cs
+  repository_tree:
+    status: captured
+    sha: 39c4bb7971f0c7acb1df9b24e4a84ca0f335f669
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- languages: products: page_type: sample name: "Sample apps and scripts to accompany .NET IoT Libraries
+    documentation" urlFragment: "dotnet-iot-assets" description: "For building apps on IoT devices" ---'
+  why_used: A repo for samples and scripts that support https://docs.microsoft.com/dotnet/iot
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: quickstarts/SenseHat.Quickstart/Program.cs,
+    setup/sensehat-quickstart.sh, tutorials/AdcTutorial/Program.cs, tutorials/BlinkTutorial/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/dotnet-iot-assets/blob/main/README.md
+  path: README.md
+  blob_sha: 1075893c3e4a6bf0af690b082310c0f0779a691f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 8421
+    Shell: 1932
+- type: Git tree
+  status: captured
+  sha: 39c4bb7971f0c7acb1df9b24e4a84ca0f335f669
+  truncated: false
+- type: source_file
+  path: quickstarts/SenseHat.Quickstart/Program.cs
+  blob_sha: aa02d5d93ba1d3fa6b27b2c5ed75c50d56cee2b0
+  retrieved: true
+- type: source_file
+  path: setup/sensehat-quickstart.sh
+  blob_sha: 874a0097f6fb217194f9af61983abb55c4ee433c
+  retrieved: true
+- type: source_file
+  path: tutorials/AdcTutorial/Program.cs
+  blob_sha: 437cd8350f804d7b6b64eeeeb3f7d79dd0aa9e6c
+  retrieved: true
+- type: source_file
+  path: tutorials/BlinkTutorial/Program.cs
+  blob_sha: 6fd7fc5574c4990dca6e691307c79c4bc85f7e4b
+  retrieved: true

@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:55:09+00:00'
+evidence_fingerprint: 0cb1c8603a3b71c395c029e8d97ded01cdfee409e54dae0a88fd66f32fdf6bf2
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure.Mobile
+  repository_id: 123229300
+  url: https://github.com/Azure/Azure.Mobile
+  description: A collection of templates and resources for rapidly creating iOS & Android apps with modern, highly-scalable
+    backends on Azure.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-02-22T21:41:41Z'
+  stars: 22
+  readme_url: https://github.com/Azure/Azure.Mobile/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 10c9a85764baeff0489b5ace3a6aa54dc6f1653d
+  manifest_paths: []
+  source_files_inspected:
+  - Server/javascript/WarmTimerTrigger/index.js
+  - Server/csharp/csharp/Domain/DocumentClientExtensions.cs
+  - Server/csharp/csharp/Domain/EnvironmentVariables.cs
+  - Server/csharp/csharp/Domain/PermissionRequest.cs
+  repository_tree:
+    status: captured
+    sha: 4db456693195adb07bdcf40c5d85f5e3d5f04d89
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: _Looking for the client SDKs? You can find them in the [Azure.iOS][azure-ios] and [Azure.Android][azure-android]
+    repos._
+  why_used: A collection of templates and resources for rapidly creating iOS & Android apps with modern, highly-scalable
+    backends on Azure.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Ruby
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Server/javascript/WarmTimerTrigger/index.js,
+    Server/csharp/csharp/Domain/DocumentClientExtensions.cs, Server/csharp/csharp/Domain/EnvironmentVariables.cs,
+    Server/csharp/csharp/Domain/PermissionRequest.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Reporting Security Issues: Security issues and bugs should be reported privately, via email, to the Microsoft
+    Security Response Center (MSRC) at secure@microsoft.com. You should receive a response within 24 hours. If for
+    some reason you do not, please follow up via email to ensure we received your original message. Further information,
+    including the MSRC PGP key, can be foun'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure.Mobile/blob/master/README.md
+  path: README.md
+  blob_sha: 10c9a85764baeff0489b5ace3a6aa54dc6f1653d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 35241
+    Ruby: 769
+    JavaScript: 385
+- type: Git tree
+  status: captured
+  sha: 4db456693195adb07bdcf40c5d85f5e3d5f04d89
+  truncated: false
+- type: source_file
+  path: Server/javascript/WarmTimerTrigger/index.js
+  blob_sha: 389ab337b07d8b9a11a3b7ea7e78465a11c92167
+  retrieved: true
+- type: source_file
+  path: Server/csharp/csharp/Domain/DocumentClientExtensions.cs
+  blob_sha: 886720c04e55139da69af7754d9df1a392c76164
+  retrieved: true
+- type: source_file
+  path: Server/csharp/csharp/Domain/EnvironmentVariables.cs
+  blob_sha: f3a5eae0194d0bf6647fcf581d1c4077b36825e4
+  retrieved: true
+- type: source_file
+  path: Server/csharp/csharp/Domain/PermissionRequest.cs
+  blob_sha: b14b305ccd2b93d945319dbd8b975ff86954a002
+  retrieved: true

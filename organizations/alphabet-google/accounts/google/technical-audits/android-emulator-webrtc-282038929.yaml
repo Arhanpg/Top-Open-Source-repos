@@ -1,0 +1,172 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:08:46+00:00'
+evidence_fingerprint: 17e2804c234024d9d5d94bb3808b8d5b5bb6d639c92d089dd4259c03bf1b36a5
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/android-emulator-webrtc
+  repository_id: 282038929
+  url: https://github.com/google/android-emulator-webrtc
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-05T16:49:23Z'
+  stars: 172
+  readme_url: https://github.com/google/android-emulator-webrtc/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f363a2ad2b7310570dd30a246c0648d3725e5605
+  manifest_paths:
+  - Makefile
+  - package.json
+  - cloudbuilders/Dockerfile
+  - example/package.json
+  source_files_inspected:
+  - src/index.ts
+  - emulator/index.js
+  - example/src/App.tsx
+  - example/src/main.tsx
+  repository_tree:
+    status: captured
+    sha: bb60b65a5e83cf0639869c6ff6ab9d4667c80f07
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package contains React components and utilities to display and interact with an Android Emulator
+    from the browser. It is designed to interface with an Emulator Gateway using REST and WebSockets (removing gRPC-web
+    and Envoy proxy requirements).
+  why_used: This package contains React components and utilities to display and interact with an Android Emulator
+    from the browser. It is designed to interface with an Emulator Gateway using REST and WebSockets (removing gRPC-web
+    and Envoy proxy requirements).
+  core_features:
+  - name: Display and interact with a remote Android Emulator over the web.
+    description: Display and interact with a remote Android Emulator over the web.
+    evidence:
+    - README.md#Features
+  - name: Real-time WebRTC video and audio streaming.
+    description: Real-time WebRTC video and audio streaming.
+    evidence:
+    - README.md#Features
+  - name: Fully interactive mouse, touch, and keyboard event forwarding.
+    description: Fully interactive mouse, touch, and keyboard event forwarding.
+    evidence:
+    - README.md#Features
+  - name: Reconnection support with exponential backoff for WebSocket and WebRTC failures.
+    description: Reconnection support with exponential backoff for WebSocket and WebRTC failures.
+    evidence:
+    - README.md#Features
+  - name: Native TypeScript support with built-in type definitions.
+    description: Native TypeScript support with built-in type definitions.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Makefile
+    - Shell
+    - Python
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/cli'
+    - '@babel/core'
+    - '@babel/plugin-proposal-class-properties'
+    - '@babel/plugin-transform-runtime'
+    - '@babel/preset-env'
+    - '@babel/preset-react'
+    - '@babel/preset-typescript'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@types/jest'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - babel-core
+    - babel-jest
+    - babel-loader
+    - babel-polyfill
+    - google-protobuf
+    - jest
+    - jest-environment-jsdom
+    - loglevel
+    - prop-types
+    - protoc-gen-js
+    - react
+    - react-docgen-markdown-renderer
+    - react-dom
+    - resize-observer-polyfill
+    - typescript
+    - vite
+    - vite-plugin-terminal
+    - yalc
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, emulator/index.js,
+    example/src/App.tsx, example/src/main.tsx'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/android-emulator-webrtc/blob/master/README.md
+  path: README.md
+  blob_sha: f363a2ad2b7310570dd30a246c0648d3725e5605
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d48dbb5c1732eff031c633b0980fe045195f1ace
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 97bbbbf69c9d11e766804e5afbb148dd153b560b
+  retrieved: true
+- type: manifest
+  path: cloudbuilders/Dockerfile
+  blob_sha: 83763e35b1c0b32ba4ed28cb35053fc485d83cd2
+  retrieved: true
+- type: manifest
+  path: example/package.json
+  blob_sha: ce467206c1139cd70e27b3ae34ffbc6ea724da6e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 51155
+    JavaScript: 41090
+    Makefile: 2220
+    Shell: 2046
+    Python: 1083
+    HTML: 764
+    Dockerfile: 544
+- type: Git tree
+  status: captured
+  sha: bb60b65a5e83cf0639869c6ff6ab9d4667c80f07
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: b99077bb1c7ec76cc630327c00c3588c78b027dc
+  retrieved: true
+- type: source_file
+  path: emulator/index.js
+  blob_sha: 55be3b9c7cd4529ba2ab7c57c2d44f43ab4889e1
+  retrieved: true
+- type: source_file
+  path: example/src/App.tsx
+  blob_sha: 052da427a6a34f7e75eb2f420aec3153848dcbad
+  retrieved: true
+- type: source_file
+  path: example/src/main.tsx
+  blob_sha: c018515cd7f25f6207b157f0164b07a8cd75e6b7
+  retrieved: true

@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:58:45+00:00'
+evidence_fingerprint: 32612a2cfb7656991b01c9d4f11f066d2ad012d0b32d573d6ad284137a4b6de7
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/WebAggregator
+  repository_id: 1066266856
+  url: https://github.com/Tencent/WebAggregator
+  description: '[ACL 2026 Main Conference] WebAggregator'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-18T15:37:44Z'
+  stars: 72
+  readme_url: https://github.com/Tencent/WebAggregator/blob/main/readme.md
+  readme_path: readme.md
+  readme_sha: 3199b649981322faeb9e68f0597c626d1b3f9e1b
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - smolagents/cli.py
+  - config.py
+  - convert.py
+  - eval.py
+  repository_tree:
+    status: captured
+    sha: e5716583eac3fbec872f98c7c4bb80f3c1deeb5f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: '[ACL 2026 Main Conference] WebAggregator'
+  core_features:
+  - name: 🤖 **Fully Automated and Verifiable QA Construction**
+    description: 🤖 **Fully Automated and Verifiable QA Construction**
+    evidence:
+    - README.md#✨ Features
+  - name: '😄 **Open Source**: Complete codebase including QA construction engine, queries, trajectories, and models.'
+    description: '😄 **Open Source**: Complete codebase including QA construction engine, queries, trajectories,
+      and models.'
+    evidence:
+    - README.md#✨ Features
+  - name: '👍 **Highly Customizable**: Collect data tailored to your needs with minimal human effort, and easily
+      customize your own agent!'
+    description: '👍 **Highly Customizable**: Collect data tailored to your needs with minimal human effort, and
+      easily customize your own agent!'
+    evidence:
+    - README.md#✨ Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - Requests
+    - SpeechRecognition
+    - anthropic
+    - audioop-lts
+    - beautifulsoup4
+    - biopython
+    - chess
+    - datasets
+    - ddgs
+    - fire
+    - google_search_results
+    - googlesearch-python
+    - helium
+    - huggingface_hub
+    - langchain
+    - langchain_openai
+    - mammoth
+    - markdownify
+    - nest-asyncio
+    - numexpr
+    - numpy
+    - openai
+    - openpyxl
+    - pandas
+    - pathvalidate
+    - pdfminer.six
+    - pubchempy
+    - puremagic
+    - pydub
+    - python-dotenv
+    - python-pptx
+    - rich
+    - scikit-learn
+    - scipy
+    - selenium
+    - sympy
+    - tqdm
+    - transformers
+    - xlrd
+    - youtube_transcript_api
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: smolagents/cli.py,
+    config.py, convert.py, eval.py'
+  setup_and_usage:
+  - '⚡ Quick Start: Follow these steps to get started:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/WebAggregator/blob/main/readme.md
+  path: readme.md
+  blob_sha: 3199b649981322faeb9e68f0597c626d1b3f9e1b
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e631b3d926d2f8c7f9e022a04ceb7280df17f0a8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 444165
+    Shell: 1854
+- type: Git tree
+  status: captured
+  sha: e5716583eac3fbec872f98c7c4bb80f3c1deeb5f
+  truncated: false
+- type: source_file
+  path: smolagents/cli.py
+  blob_sha: 132562b08c0603635681119824efbad477262126
+  retrieved: true
+- type: source_file
+  path: config.py
+  blob_sha: 517eac5ac6ef6a987199a96dbee6c282a3593cd0
+  retrieved: true
+- type: source_file
+  path: convert.py
+  blob_sha: a42cd62567092bcf72a5cb87d9b8a9741b4aa613
+  retrieved: true
+- type: source_file
+  path: eval.py
+  blob_sha: 7559b46d447a64cc23b9d3339260807969acf5e7
+  retrieved: true

@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:47:10+00:00'
+evidence_fingerprint: ddbe9d0c5d38d4cfa6470aa55d890ebc12ed944ab6ecbf63d8c82f4b431e457c
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-transcribe-streaming-sdk
+  repository_id: 280005595
+  url: https://github.com/awslabs/amazon-transcribe-streaming-sdk
+  description: The Amazon Transcribe Streaming SDK is an async Python SDK for converting audio into text via Amazon
+    Transcribe.
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-11T18:41:52Z'
+  stars: 187
+  readme_url: https://github.com/awslabs/amazon-transcribe-streaming-sdk/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: a8b0eebbdf90294780dd29e7910602f7b3febfd7
+  manifest_paths:
+  - setup.py
+  - docs/Makefile
+  - docs/requirements.txt
+  source_files_inspected:
+  - amazon_transcribe/__init__.py
+  - amazon_transcribe/auth.py
+  - amazon_transcribe/client.py
+  - amazon_transcribe/deserialize.py
+  repository_tree:
+    status: captured
+    sha: 8897d3be48e7ac914a55ca98fc5532a6a23860ac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > **This SDK is deprecated.** Please use the new official SDK instead: > **aws-sdk-transcribe-streaming**
+    > > This experimental SDK is being replaced and is no longer recommended for new projects.'
+  why_used: The Amazon Transcribe Streaming SDK is an async Python SDK for converting audio into text via Amazon
+    Transcribe.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - sphinx
+    - sphinx-autodoc-typehints
+    - sphinx_rtd_theme
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: amazon_transcribe/__init__.py,
+    amazon_transcribe/auth.py, amazon_transcribe/client.py, amazon_transcribe/deserialize.py'
+  setup_and_usage:
+  - 'Installation: python -m pip install amazon-transcribe'
+  - 'Installation: To install from Github:'
+  - 'Installation: git clone https://github.com/awslabs/amazon-transcribe-streaming-sdk.git'
+  - 'Installation: cd amazon-transcribe-streaming-sdk'
+  - 'Installation: python -m pip install .'
+  - 'Installation: To use from your Python application, add amazon-transcribe as a dependency in your requirements.txt
+    file.'
+  - 'Installation: NOTE: This SDK is built on top of the'
+  - 'Installation: AWS Common Runtime (CRT), a collection of'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-transcribe-streaming-sdk/blob/develop/README.md
+  path: README.md
+  blob_sha: a8b0eebbdf90294780dd29e7910602f7b3febfd7
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 121f12e0152d2defcaeb0464b1da46e8dbe8c896
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 66e3ee5e9086c04d00fa905492afb3e2e423f82f
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 0472a93465eafc97021304e17cb9dc3841a4df2f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 179771
+    Shell: 1432
+- type: Git tree
+  status: captured
+  sha: 8897d3be48e7ac914a55ca98fc5532a6a23860ac
+  truncated: false
+- type: source_file
+  path: amazon_transcribe/__init__.py
+  blob_sha: e6295d60cdff027a4be7d5ea39d77639421067df
+  retrieved: true
+- type: source_file
+  path: amazon_transcribe/auth.py
+  blob_sha: 3f3c41c4c1d62550797c69476a5358237d9ac60a
+  retrieved: true
+- type: source_file
+  path: amazon_transcribe/client.py
+  blob_sha: 18f6320206dd3305b694d8934c3118cdec90d285
+  retrieved: true
+- type: source_file
+  path: amazon_transcribe/deserialize.py
+  blob_sha: 9b883a9bb0f1275808d5b678a553aa47444ce02a
+  retrieved: true

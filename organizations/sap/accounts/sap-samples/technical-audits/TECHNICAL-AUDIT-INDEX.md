@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-17T19:37:23+00:00
+Updated: 2026-12-18T00:10:01+00:00
 
 ## Status counts
 
-- evidence_only: 187
+- evidence_only: 197
 
 ## Repository dossiers
 
@@ -196,4 +196,14 @@ Updated: 2026-12-17T19:37:23+00:00
 | kyma-runtime-samples-273540062 | evidence_only | [kyma-runtime-samples-273540062.md](kyma-runtime-samples-273540062.md) | [kyma-runtime-samples-273540062.yaml](kyma-runtime-samples-273540062.yaml) |
 | leanix-bc-app-count-report-518964047 | evidence_only | [leanix-bc-app-count-report-518964047.md](leanix-bc-app-count-report-518964047.md) | [leanix-bc-app-count-report-518964047.yaml](leanix-bc-app-count-report-518964047.yaml) |
 | leanix-custom-report-tutorial-05-284650670 | evidence_only | [leanix-custom-report-tutorial-05-284650670.md](leanix-custom-report-tutorial-05-284650670.md) | [leanix-custom-report-tutorial-05-284650670.yaml](leanix-custom-report-tutorial-05-284650670.yaml) |
+| leanix-integration-api-examples-650543796 | evidence_only | [leanix-integration-api-examples-650543796.md](leanix-integration-api-examples-650543796.md) | [leanix-integration-api-examples-650543796.yaml](leanix-integration-api-examples-650543796.yaml) |
+| leanix-integration-importer-310396500 | evidence_only | [leanix-integration-importer-310396500.md](leanix-integration-importer-310396500.md) | [leanix-integration-importer-310396500.yaml](leanix-integration-importer-310396500.yaml) |
+| leanix-report-burndown-old-133870184 | evidence_only | [leanix-report-burndown-old-133870184.md](leanix-report-burndown-old-133870184.md) | [leanix-report-burndown-old-133870184.yaml](leanix-report-burndown-old-133870184.yaml) |
+| leanix-report-coffeewheel-148311647 | evidence_only | [leanix-report-coffeewheel-148311647.md](leanix-report-coffeewheel-148311647.md) | [leanix-report-coffeewheel-148311647.yaml](leanix-report-coffeewheel-148311647.yaml) |
+| leanix-report-crud-157379347 | evidence_only | [leanix-report-crud-157379347.md](leanix-report-crud-157379347.md) | [leanix-report-crud-157379347.yaml](leanix-report-crud-157379347.yaml) |
+| leanix-report-data-quality-133914756 | evidence_only | [leanix-report-data-quality-133914756.md](leanix-report-data-quality-133914756.md) | [leanix-report-data-quality-133914756.yaml](leanix-report-data-quality-133914756.yaml) |
+| leanix-report-fact-sheet-map-152075003 | evidence_only | [leanix-report-fact-sheet-map-152075003.md](leanix-report-fact-sheet-map-152075003.md) | [leanix-report-fact-sheet-map-152075003.yaml](leanix-report-fact-sheet-map-152075003.yaml) |
+| leanix-report-force-graph-133871609 | evidence_only | [leanix-report-force-graph-133871609.md](leanix-report-force-graph-133871609.md) | [leanix-report-force-graph-133871609.yaml](leanix-report-force-graph-133871609.yaml) |
+| leanix-scripts-126194511 | evidence_only | [leanix-scripts-126194511.md](leanix-scripts-126194511.md) | [leanix-scripts-126194511.yaml](leanix-scripts-126194511.yaml) |
+| lifecycle-operations-for-joule-studio-1349423934 | evidence_only | [lifecycle-operations-for-joule-studio-1349423934.md](lifecycle-operations-for-joule-studio-1349423934.md) | [lifecycle-operations-for-joule-studio-1349423934.yaml](lifecycle-operations-for-joule-studio-1349423934.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

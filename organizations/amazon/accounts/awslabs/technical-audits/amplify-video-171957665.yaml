@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:02:18+00:00'
+evidence_fingerprint: 2b5ed7ad7cf8c61f577651e841f9e682cee8811b99a3b08feb4b0f5bc58a2390
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amplify-video
+  repository_id: 171957665
+  url: https://github.com/awslabs/amplify-video
+  description: An open source Category Plugin for the AWS Amplify-CLI that makes it easy to deploy live and file
+    based streaming video services and integrate them into your Amplify applications.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-10T22:31:09Z'
+  stars: 267
+  readme_url: https://github.com/awslabs/amplify-video/blob/master/README.md
+  readme_path: README.md
+  readme_sha: aa6b55b1e6819281d9089ac020c601c358fac532
+  manifest_paths:
+  - package.json
+  - __mocks__/package.json
+  source_files_inspected:
+  - index.js
+  - provider-utils/awscloudformation/cloudformation-templates/vod-helpers/LambdaFunctions/CloudFrontTokenGen/index.js
+  - provider-utils/awscloudformation/cloudformation-templates/vod-helpers/LambdaFunctions/InputLambda/index.js
+  - provider-utils/awscloudformation/cloudformation-templates/vod-helpers/LambdaFunctions/MediaConvertStatusLambda/index.js
+  repository_tree:
+    status: captured
+    sha: 8d0e1676e61956f1e1b93dc9e669076bfdfcdb33
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An open source plugin for the Amplify CLI that makes it easy to incorporate video streaming into your
+    mobile and web applications powered by AWS Amplify and AWS Media Services
+  why_used: An open source Category Plugin for the AWS Amplify-CLI that makes it easy to deploy live and file based
+    streaming video services and integrate them into your Amplify applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - EJS
+    - Shell
+    - SCSS
+    frameworks_and_libraries: []
+    dependencies:
+    - archiver
+    - aws-sdk
+    - axios
+    - chalk
+    - child_process
+    - cross-env
+    - ejs
+    - eslint
+    - eslint-config-airbnb
+    - eslint-plugin-import
+    - eslint-plugin-jest
+    - eslint-plugin-jsx-a11y
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - fs-extra
+    - glob
+    - ini
+    - inquirer
+    - jest
+    - mime-types
+    - node-html-parser
+    - ora
+    - sha1
+    - supertest
+    - video.js
+    - xcode
+    - xml2js
+    - yaml
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, provider-utils/awscloudformation/cloudformation-templates/vod-helpers/LambdaFunctions/CloudFrontTokenGen/index.js,
+    provider-utils/awscloudformation/cloudformation-templates/vod-helpers/LambdaFunctions/InputLambda/index.js,
+    provider-utils/awscloudformation/cloudformation-templates/vod-helpers/LambdaFunctions/MediaConvertStatusLambda/index.js'
+  setup_and_usage:
+  - 'Installation: Amplify Video is a Category Plugin for AWS Amplify that provides video streaming resources to
+    your Amplify project. It requires that you have the Amplify CLI installed on your system before installing the
+    Amplify Video plugin'
+  - 'Installation: To get started install the Amplify CLI via NPM as shown below or follow the getting started guide.'
+  - 'Installation: npm install -g @aws-amplify/cli'
+  - 'Installation: With the Amplify CLI installed, install this plugin:'
+  - 'Installation: npm i amplify-category-video -g'
+  - 'Installation: Add a video resource to your Amplify project'
+  - 'Getting Started with Amplify Video: * Getting Started with VOD'
+  - 'Getting Started with Amplify Video: * Getting Started with Live'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amplify-video/blob/master/README.md
+  path: README.md
+  blob_sha: aa6b55b1e6819281d9089ac020c601c358fac532
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c2bb9443bc2147cb417edc0438bed2ad70e0153f
+  retrieved: true
+- type: manifest
+  path: __mocks__/package.json
+  blob_sha: 3f72aaac5e789fd86289d5b266073e0b5033b9f5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 206534
+    EJS: 54409
+    Shell: 2017
+    SCSS: 38
+- type: Git tree
+  status: captured
+  sha: 8d0e1676e61956f1e1b93dc9e669076bfdfcdb33
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: 42b39659b76ff34b9c7519d922b9366385bc2b77
+  retrieved: true
+- type: source_file
+  path: provider-utils/awscloudformation/cloudformation-templates/vod-helpers/LambdaFunctions/CloudFrontTokenGen/index.js
+  blob_sha: 73bc9c7f470741e2d800b015d88d3e6eb44065ca
+  retrieved: true
+- type: source_file
+  path: provider-utils/awscloudformation/cloudformation-templates/vod-helpers/LambdaFunctions/InputLambda/index.js
+  blob_sha: 23f2dbe219dee335099af8bd447e4b0c988cf12a
+  retrieved: true
+- type: source_file
+  path: provider-utils/awscloudformation/cloudformation-templates/vod-helpers/LambdaFunctions/MediaConvertStatusLambda/index.js
+  blob_sha: 3a897256c9d6cdc9a7735eb379ec513d10890138
+  retrieved: true

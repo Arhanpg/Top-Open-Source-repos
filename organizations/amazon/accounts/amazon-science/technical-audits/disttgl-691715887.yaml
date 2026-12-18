@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:46:29+00:00'
+evidence_fingerprint: 9f6a0307cea8c904c436c3c98753a91656172baf2c05388326835b622556ef5b
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/disttgl
+  repository_id: 691715887
+  url: https://github.com/amazon-science/disttgl
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-14T23:59:47Z'
+  stars: 17
+  readme_url: https://github.com/amazon-science/disttgl/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 075fc36cca8f7eff1902138e713a850c1afee2ea
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - dataloader.py
+  - down.sh
+  - gen_minibatch.py
+  - get_config.py
+  repository_tree:
+    status: captured
+    sha: de2b6b4d8a3938d6a332c9486ba4e961f6f7fd4e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repo is the open-sourced code for our work *DistTGL: Distributed Memory-based Temporal Graph Neural
+    Network Training*.'
+  why_used: 'This repo is the open-sourced code for our work *DistTGL: Distributed Memory-based Temporal Graph Neural
+    Network Training*.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dataloader.py, down.sh,
+    gen_minibatch.py, get_config.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/disttgl/blob/main/README.md
+  path: README.md
+  blob_sha: 075fc36cca8f7eff1902138e713a850c1afee2ea
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 6d41e936347ce67b89222a3aa87b246b03dbda1e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 93110
+    C++: 19872
+    Shell: 1537
+- type: Git tree
+  status: captured
+  sha: de2b6b4d8a3938d6a332c9486ba4e961f6f7fd4e
+  truncated: false
+- type: source_file
+  path: dataloader.py
+  blob_sha: b0f029454bf20ea4e6e1acb757193fe190b6c3e3
+  retrieved: true
+- type: source_file
+  path: down.sh
+  blob_sha: 7915d60428569c9604224e04d23bb7a6d6bcc57d
+  retrieved: true
+- type: source_file
+  path: gen_minibatch.py
+  blob_sha: f1d50cab6c9beb250a57b519594cbec62b2dced5
+  retrieved: true
+- type: source_file
+  path: get_config.py
+  blob_sha: 567015a05fc2b367f95a976233cd5ac7a86b49d7
+  retrieved: true

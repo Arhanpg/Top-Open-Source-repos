@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T03:03:39+00:00
+- Generated: 2026-12-17T23:54:53+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: awscdkcloudassemblyschema/go.mod
 - Sampled source files: awscdkcloudassemblyschema/main.go, awscdkcloudassemblyschema/AmiContextQuery.go, awscdkcloudassemblyschema/ArtifactManifest.go, awscdkcloudassemblyschema/ArtifactMetadataEntryType.go
 - Git tree state: captured
-- Evidence fingerprint: 6ef9f5c094bd0ec9379f07a8b48f7b94805791c0e931c9bf7ec884e3da18b7b2
+- Evidence fingerprint: c4747f508ce9f68a635495f33417f8d56f47d240f13a8820d8dd083c921bbd95
 
 ## Unverified / unknown
 

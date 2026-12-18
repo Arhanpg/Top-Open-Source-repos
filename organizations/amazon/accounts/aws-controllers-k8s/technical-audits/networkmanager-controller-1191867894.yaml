@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-04T12:47:53+00:00'
-evidence_fingerprint: 5344c4dd96529be01ec867e7438626777f4b07a131f2d468468910733e314ff7
+generated_at: '2026-12-17T23:56:53+00:00'
+evidence_fingerprint: c0b50d5202dd2eac0a2acebfc846c3a9ada6ce6d3514b744fb056965971339c5
 repository_metadata:
   company: Amazon
   account: aws-controllers-k8s
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-10T21:49:22Z'
+  pushed_at: '2026-12-11T00:16:38Z'
   stars: 0
   readme_url: https://github.com/aws-controllers-k8s/networkmanager-controller/blob/main/README.md
   readme_path: README.md
@@ -30,7 +30,7 @@ repository_metadata:
   - pkg/resource/global_network/hooks.go
   repository_tree:
     status: captured
-    sha: a060de26000c3d34af0de9dbac70ede553d9b8cc
+    sha: 4954c1e4257442142cebfd342b9e32a9257d93d8
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -97,6 +97,7 @@ analysis:
     - github.com/prometheus/common
     - github.com/prometheus/procfs
     - github.com/spf13/pflag
+    - github.com/stretchr/testify
     - github.com/x448/float16
     - go.uber.org/multierr
     - go.uber.org/zap
@@ -149,7 +150,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 283a2031182e6989d4d7c937bb09cf5efd2febe6
+  blob_sha: e97a79f74511e1371c1f2fe8a8ee5bf8a1258b28
   retrieved: true
 - type: manifest
   path: Makefile
@@ -167,11 +168,11 @@ evidence_sources:
     Makefile: 565
 - type: Git tree
   status: captured
-  sha: a060de26000c3d34af0de9dbac70ede553d9b8cc
+  sha: 4954c1e4257442142cebfd342b9e32a9257d93d8
   truncated: false
 - type: source_file
   path: cmd/controller/main.go
-  blob_sha: c329dc21590122fa7658207353dfe64d175ac6f6
+  blob_sha: 860fb2a95236818b7eb8715347d63b3ca5ac4e76
   retrieved: true
 - type: source_file
   path: pkg/resource/global_network/delta.go

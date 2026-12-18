@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:45:01+00:00'
+evidence_fingerprint: a9e6a31d910a463b3d6b08a42c4c1f97d6d89993a9b463ea5b580c5a1c886c5d
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-functions-mongodb-extension
+  repository_id: 893889964
+  url: https://github.com/Azure/Azure-functions-mongodb-extension
+  description: Azure functions extension for Azure MongoDB
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-15T06:00:08Z'
+  stars: 2
+  readme_url: https://github.com/Azure/Azure-functions-mongodb-extension/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 75433bbe836309e97cacc1d42ce7589a4519120a
+  manifest_paths: []
+  source_files_inspected:
+  - Microsoft.Azure.WebJobs.Extensions.AzureCosmosDb.Mongo.Tests/CosmosDBMongoEndToEndTests.cs
+  - Microsoft.Azure.WebJobs.Extensions.AzureCosmosDb.Mongo.Tests/CosmosDBMongoMockEndToEndTests.cs
+  - Microsoft.Azure.WebJobs.Extensions.AzureCosmosDb.Mongo.Tests/CosmosDBMongoTestUtility.cs
+  - Microsoft.Azure.WebJobs.Extensions.AzureCosmosDb.Mongo.Tests/ExplicitTypeLocator.cs
+  repository_tree:
+    status: captured
+    sha: 0256df307e95dcbd4deda6929dd2bb6ce36d0af1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains binding extensions for the Azure WebJobs SDK intended for working with Azure CosmosDB
+    for Mongo's various APIs. See the Azure WebJobs SDK repo for more information on WebJobs.
+  why_used: Azure functions extension for Azure MongoDB
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Microsoft.Azure.WebJobs.Extensions.AzureCosmosDb.Mongo.Tests/CosmosDBMongoEndToEndTests.cs,
+    Microsoft.Azure.WebJobs.Extensions.AzureCosmosDb.Mongo.Tests/CosmosDBMongoMockEndToEndTests.cs, Microsoft.Azure.WebJobs.Extensions.AzureCosmosDb.Mongo.Tests/CosmosDBMongoTestUtility.cs,
+    Microsoft.Azure.WebJobs.Extensions.AzureCosmosDb.Mongo.Tests/ExplicitTypeLocator.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-functions-mongodb-extension/blob/main/README.md
+  path: README.md
+  blob_sha: 75433bbe836309e97cacc1d42ce7589a4519120a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 164368
+- type: Git tree
+  status: captured
+  sha: 0256df307e95dcbd4deda6929dd2bb6ce36d0af1
+  truncated: false
+- type: source_file
+  path: Microsoft.Azure.WebJobs.Extensions.AzureCosmosDb.Mongo.Tests/CosmosDBMongoEndToEndTests.cs
+  blob_sha: e805459f5df10fb6a62a536198af035bf546dce1
+  retrieved: true
+- type: source_file
+  path: Microsoft.Azure.WebJobs.Extensions.AzureCosmosDb.Mongo.Tests/CosmosDBMongoMockEndToEndTests.cs
+  blob_sha: 551c47062b2655c3a0825eef38f6c661b01d6608
+  retrieved: true
+- type: source_file
+  path: Microsoft.Azure.WebJobs.Extensions.AzureCosmosDb.Mongo.Tests/CosmosDBMongoTestUtility.cs
+  blob_sha: 747968880a149e88ae8d5c2af212380d771c3aaa
+  retrieved: true
+- type: source_file
+  path: Microsoft.Azure.WebJobs.Extensions.AzureCosmosDb.Mongo.Tests/ExplicitTypeLocator.cs
+  blob_sha: a8cd1537f307cd8340d9dbd81b68f982fa940342
+  retrieved: true

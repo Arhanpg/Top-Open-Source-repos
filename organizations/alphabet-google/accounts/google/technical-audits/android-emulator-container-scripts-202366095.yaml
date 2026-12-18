@@ -1,0 +1,179 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:01:22+00:00'
+evidence_fingerprint: 7639d46b7391af035555e6eaa62e047b591aacc6857e0831bcf64a42916911c9
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/android-emulator-container-scripts
+  repository_id: 202366095
+  url: https://github.com/google/android-emulator-container-scripts
+  description: This is a set of minimal scripts to run the emulator in a container for various systems such as Docker,
+    for external consumption
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-06T02:44:04Z'
+  stars: 2123
+  readme_url: https://github.com/google/android-emulator-container-scripts/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c805d1fbf0e08e3a47b86777f4143b7f281ab61e
+  manifest_paths:
+  - pyproject.toml
+  - gateway/pyproject.toml
+  - gateway/setup.py
+  - js/Makefile
+  - js/package.json
+  - emu/templates/Dockerfile
+  source_files_inspected:
+  - js/src/index.ts
+  - js/emulator/index.js
+  - gateway/src/videobridge_gateway/__init__.py
+  - gateway/src/videobridge_gateway/gateway_server.py
+  repository_tree:
+    status: captured
+    sha: e79660a50d9cca512ccc9f1b59047d99c8c956d9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a set of minimal scripts to run the emulator in a container for various systems such as Docker,
+    for external consumption. Requires Python 3.10 or newer.
+  why_used: This is a set of minimal scripts to run the emulator in a container for various systems such as Docker,
+    for external consumption
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - JavaScript
+    - Shell
+    - Dockerfile
+    - Makefile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/cli'
+    - '@babel/core'
+    - '@babel/plugin-proposal-class-properties'
+    - '@babel/plugin-transform-runtime'
+    - '@babel/preset-env'
+    - '@babel/preset-react'
+    - '@babel/preset-typescript'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@types/jest'
+    - '@types/react'
+    - '@types/react-dom'
+    - Jinja2
+    - PyYAML
+    - aiohttp
+    - appdirs
+    - babel-core
+    - babel-jest
+    - babel-loader
+    - babel-polyfill
+    - click
+    - colorlog
+    - console-menu
+    - docker
+    - google-protobuf
+    - grpcio
+    - jest
+    - jest-environment-jsdom
+    - loglevel
+    - prop-types
+    - protobuf
+    - protoc-gen-js
+    - react
+    - react-docgen-markdown-renderer
+    - react-dom
+    - resize-observer-polyfill
+    - tqdm
+    - typescript
+    - websockets
+    - yalc
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: js/src/index.ts, js/emulator/index.js,
+    gateway/src/videobridge_gateway/__init__.py, gateway/src/videobridge_gateway/gateway_server.py'
+  setup_and_usage:
+  - 'Quick Start with Hosted Containers: We host a set of pre-built container images in a public Google Artifact'
+  - 'Quick Start with Hosted Containers: Registry. See REGISTRY.MD for full details.'
+  - 'Quick Start with Hosted Containers: You can launch a hosted container immediately without building from source:'
+  - 'Quick Start with Hosted Containers: -e ADBKEY="$(cat ~/.android/adbkey)" \'
+  - 'Quick Start with Hosted Containers: --publish 8554:8554/tcp \'
+  - 'Quick Start with Hosted Containers: --publish 5555:5555/tcp \'
+  - 'Quick Start with Hosted Containers: us-docker.pkg.dev/android-emulator-268719/images/30-google-x64:30.1.2'
+  - 'Quick Start with Hosted Containers: Connect ADB to the container once started:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/android-emulator-container-scripts/blob/master/README.md
+  path: README.md
+  blob_sha: c805d1fbf0e08e3a47b86777f4143b7f281ab61e
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: aa8eebd38446e4db7f474c7718f3ad01f2f0342d
+  retrieved: true
+- type: manifest
+  path: gateway/pyproject.toml
+  blob_sha: 4f6af08deb5779507a7663dc447236d8a894c7db
+  retrieved: true
+- type: manifest
+  path: gateway/setup.py
+  blob_sha: 7222152a5abe58484bb58279544b579eb93e4199
+  retrieved: true
+- type: manifest
+  path: js/Makefile
+  blob_sha: d48dbb5c1732eff031c633b0980fe045195f1ace
+  retrieved: true
+- type: manifest
+  path: js/package.json
+  blob_sha: ba4d6f1191070aff6aba8e94dcadbe231b95daa2
+  retrieved: true
+- type: manifest
+  path: emu/templates/Dockerfile
+  blob_sha: d331325251a60bb1198a4aae4720ed65bbad6722
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 488148
+    TypeScript: 51148
+    JavaScript: 41088
+    Shell: 20748
+    Dockerfile: 3390
+    Makefile: 2220
+    HTML: 764
+- type: Git tree
+  status: captured
+  sha: e79660a50d9cca512ccc9f1b59047d99c8c956d9
+  truncated: false
+- type: source_file
+  path: js/src/index.ts
+  blob_sha: b99077bb1c7ec76cc630327c00c3588c78b027dc
+  retrieved: true
+- type: source_file
+  path: js/emulator/index.js
+  blob_sha: 55be3b9c7cd4529ba2ab7c57c2d44f43ab4889e1
+  retrieved: true
+- type: source_file
+  path: gateway/src/videobridge_gateway/__init__.py
+  blob_sha: 60716d6a9151b95621d35c89b511445c79ce0c65
+  retrieved: true
+- type: source_file
+  path: gateway/src/videobridge_gateway/gateway_server.py
+  blob_sha: 9e345b92247622c855f53029b01a77eae471d5b7
+  retrieved: true

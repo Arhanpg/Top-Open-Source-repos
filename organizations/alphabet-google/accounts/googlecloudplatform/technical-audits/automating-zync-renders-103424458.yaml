@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:51:25+00:00'
+evidence_fingerprint: dd6b2fc347f68c5f2ade16c2bceef7fae54d3261b0a6f6764cec4596b7a59e1c
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/automating-zync-renders
+  repository_id: 103424458
+  url: https://github.com/GoogleCloudPlatform/automating-zync-renders
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-03-26T00:47:15Z'
+  stars: 3
+  readme_url: https://github.com/GoogleCloudPlatform/automating-zync-renders/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9d9d607c1ccdb80e6d2badaa9981d092cc3dd48b
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - render.py
+  - scripts/colorLogs.py
+  - scripts/launchZyncJob.py
+  repository_tree:
+    status: captured
+    sha: 294945011c8ba0e8e0a8e013da377bb579d10127
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the working directory template for the tutorial _Automating image rendering using ZYNC._
+  why_used: This is the working directory template for the tutorial _Automating image rendering using ZYNC._
+  core_features: []
+  technology_stack:
+    languages:
+    - Mathematica
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - google-cloud-storage
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: render.py, scripts/__init__.py,
+    scripts/colorLogs.py, scripts/launchZyncJob.py'
+  setup_and_usage:
+  - 'Usage: Refer to solution Automating image rendering using ZYNC for installation and usage.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/automating-zync-renders/blob/master/README.md
+  path: README.md
+  blob_sha: 9d9d607c1ccdb80e6d2badaa9981d092cc3dd48b
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 577d717f05896b14e26979bb95f40d626f4fdf8d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Mathematica: 1782192
+    Python: 19351
+- type: Git tree
+  status: captured
+  sha: 294945011c8ba0e8e0a8e013da377bb579d10127
+  truncated: false
+- type: source_file
+  path: render.py
+  blob_sha: e1371ba6f96d4b4fa145b6333df2503bb5192261
+  retrieved: true
+- type: source_file
+  path: scripts/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: scripts/colorLogs.py
+  blob_sha: 1875cf722b7514e17a81e91fee34e2273d8c8c2a
+  retrieved: true
+- type: source_file
+  path: scripts/launchZyncJob.py
+  blob_sha: f205da204d46e7ef1b48388e565aba2a9962c96f
+  retrieved: true

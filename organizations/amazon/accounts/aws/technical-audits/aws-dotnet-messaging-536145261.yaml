@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T08:53:06+00:00'
-evidence_fingerprint: b44dfc5947e564af5518371e2d5c9926d52ca5bfcfd4dd9c36ae8b4a05b35645
+generated_at: '2026-12-17T23:49:09+00:00'
+evidence_fingerprint: 0f91fe20e18a6fc1b73e5f1e9c49571595386f661991462b36df8c50b2212338
 repository_metadata:
   company: Amazon
   account: aws
@@ -15,7 +15,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-11T01:16:23Z'
+  pushed_at: '2026-12-11T19:08:18Z'
   stars: 144
   readme_url: https://github.com/aws/aws-dotnet-messaging/blob/main/README.md
   readme_path: README.md
@@ -29,7 +29,7 @@ repository_metadata:
   - src/AWS.Messaging.Lambda/ILambdaMessaging.cs
   repository_tree:
     status: captured
-    sha: 97638510024bb1974425b3093bd9ec2a790a9282
+    sha: f92a93ca2fe4bd236d1dff888c36e065f098aae9
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -43,6 +43,7 @@ analysis:
   technology_stack:
     languages:
     - C#
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -90,10 +91,11 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    C#: 963318
+    C#: 989474
+    Dockerfile: 1380
 - type: Git tree
   status: captured
-  sha: 97638510024bb1974425b3093bd9ec2a790a9282
+  sha: f92a93ca2fe4bd236d1dff888c36e065f098aae9
   truncated: false
 - type: source_file
   path: src/AWS.Messaging.Lambda/DefaultLambdaMessaging.cs

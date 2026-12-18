@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:07:54+00:00'
+evidence_fingerprint: c5cdf97ac0db96e1e5770b8cf67aba1b37dbfb3fd9667f7ccc0e0c07cc16b405
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AntiSSRF
+  repository_id: 1130032346
+  url: https://github.com/microsoft/AntiSSRF
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T06:53:40Z'
+  stars: 123
+  readme_url: https://github.com/microsoft/AntiSSRF/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2a87b2dcaea804a697374902a166b2300abea987
+  manifest_paths:
+  - docs/Gemfile
+  - nodejs/package.json
+  - python/pyproject.toml
+  - python/setup.py
+  source_files_inspected:
+  - nodejs/src/index.ts
+  - dotnet/src/AntiSSRFException.cs
+  - dotnet/src/AntiSSRFHandler.cs
+  - dotnet/src/AntiSSRFPolicy.cs
+  repository_tree:
+    status: captured
+    sha: 02f3895057a011d5d56f38f013d481736668ad8d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Microsoft AntiSSRF library is a security-developed, exhaustively-tested secure code library that
+    provides robust URL validation to mitigate the risk of Server-Side Request Forgery (SSRF) vulnerabilities. It
+    is an easy-to-use drop-in library with minimal adoption effort for developers, available for both .NET and Node.js
+    applications.
+  why_used: The Microsoft AntiSSRF library is a security-developed, exhaustively-tested secure code library that
+    provides robust URL validation to mitigate the risk of Server-Side Request Forgery (SSRF) vulnerabilities. It
+    is an easy-to-use drop-in library with minimal adoption effort for developers, available for both .NET and Node.js
+    applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - C#
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@types/follow-redirects'
+    - '@types/node'
+    - '@types/node-fetch'
+    - axios
+    - eslint
+    - eslint-plugin-security
+    - follow-redirects
+    - idna
+    - node-fetch
+    - prettier
+    - requests
+    - tar
+    - typescript
+    - typescript-eslint
+    - urllib3
+    build_and_package_tools:
+    - Bundler manifest
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nodejs/src/index.ts,
+    dotnet/src/AntiSSRFException.cs, dotnet/src/AntiSSRFHandler.cs, dotnet/src/AntiSSRFPolicy.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AntiSSRF/blob/main/README.md
+  path: README.md
+  blob_sha: 2a87b2dcaea804a697374902a166b2300abea987
+  retrieved: true
+- type: manifest
+  path: docs/Gemfile
+  blob_sha: f6a96e9b08bcd75e63a9c84cb28a2c396216c9e0
+  retrieved: true
+- type: manifest
+  path: nodejs/package.json
+  blob_sha: 42dd3e224cdcacf55ff6299f5f0e84405c5cdde3
+  retrieved: true
+- type: manifest
+  path: python/pyproject.toml
+  blob_sha: 65059f1b035878638b1c45c87e472c92a475b77b
+  retrieved: true
+- type: manifest
+  path: python/setup.py
+  blob_sha: 7824926d1e91535864ba3e7444821d820e07c857
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 235444
+    Python: 202135
+    C#: 197991
+    Shell: 12258
+    JavaScript: 4591
+- type: Git tree
+  status: captured
+  sha: 02f3895057a011d5d56f38f013d481736668ad8d
+  truncated: false
+- type: source_file
+  path: nodejs/src/index.ts
+  blob_sha: 1b82b3908cfe0211e1bdf0f54db60e4ab70752d0
+  retrieved: true
+- type: source_file
+  path: dotnet/src/AntiSSRFException.cs
+  blob_sha: 16bf6cfc7f77ff88fde777fe8d1d68e146b1280b
+  retrieved: true
+- type: source_file
+  path: dotnet/src/AntiSSRFHandler.cs
+  blob_sha: 348d4319cfed6f50aa82d05dfaa7864e7cf04fc9
+  retrieved: true
+- type: source_file
+  path: dotnet/src/AntiSSRFPolicy.cs
+  blob_sha: ecf4a0c00fa47a6849f9b18e79bcc1092d86e1cd
+  retrieved: true

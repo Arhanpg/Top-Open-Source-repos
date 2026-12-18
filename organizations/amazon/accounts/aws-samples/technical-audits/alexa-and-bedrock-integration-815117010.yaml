@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:06:57+00:00'
+evidence_fingerprint: 402d76ab9564fa38d603d11ff0f7051c1003dd3aa9445387d4fc6be30475c935
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/alexa-and-bedrock-integration
+  repository_id: 815117010
+  url: https://github.com/aws-samples/alexa-and-bedrock-integration
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-05T11:30:05Z'
+  stars: 12
+  readme_url: https://github.com/aws-samples/alexa-and-bedrock-integration/blob/main/README.md
+  readme_path: README.md
+  readme_sha: be4d8a65a4243f615a5ed7fc6567997f2aea64e6
+  manifest_paths:
+  - src/lambda/alexa-skill/requirements.txt
+  - src/lambda/trigger-crawler/requirements.txt
+  source_files_inspected:
+  - src/lambda/alexa-skill/app.py
+  - src/lambda/trigger-crawler/app.py
+  - src/lambda/alexa-skill/alexa/data.py
+  repository_tree:
+    status: captured
+    sha: 9240b83b68dcb4b420d433641d72c50771cc22e6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Generative AI is based on large foundation models trained on vast data, capable of generating text, images,
+    audio, code, and more. However, the data may be outdated or lack context, and the models struggle with structured
+    data and deterministic responses. This can lead to hallucinations, where the model generates outputs not grounded
+    in input data or factual knowledge. For example, when summing values in a table, the model may "invent" random
+    or inconsistent numbers instead of performing calculations correctly.
+  why_used: Generative AI is based on large foundation models trained on vast data, capable of generating text,
+    images, audio, code, and more. However, the data may be outdated or lack context, and the models struggle with
+    structured data and deterministic responses. This can lead to hallucinations, where the model generates outputs
+    not grounded in input data or factual knowledge. For example, when summing values in a table, the model may
+    "invent" random or inconsistent numbers instead of performing calculations correctly.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - ask-sdk-core
+    - boto3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/lambda/alexa-skill/app.py,
+    src/lambda/trigger-crawler/app.py, src/lambda/alexa-skill/alexa/__init__.py, src/lambda/alexa-skill/alexa/data.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/alexa-and-bedrock-integration/blob/main/README.md
+  path: README.md
+  blob_sha: be4d8a65a4243f615a5ed7fc6567997f2aea64e6
+  retrieved: true
+- type: manifest
+  path: src/lambda/alexa-skill/requirements.txt
+  blob_sha: 06520f2fe0be0a5cfb0a31fe0577188e9e92a719
+  retrieved: true
+- type: manifest
+  path: src/lambda/trigger-crawler/requirements.txt
+  blob_sha: 4cbd8e4ee9ba928179aece1079a3e87ec2d6ad8f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 15218
+- type: Git tree
+  status: captured
+  sha: 9240b83b68dcb4b420d433641d72c50771cc22e6
+  truncated: false
+- type: source_file
+  path: src/lambda/alexa-skill/app.py
+  blob_sha: 8b15d7c4964a49712cbc1f16766b114f6a6016ce
+  retrieved: true
+- type: source_file
+  path: src/lambda/trigger-crawler/app.py
+  blob_sha: de3b40bd019e6fcd14dbe1854d067ae9964457ff
+  retrieved: true
+- type: source_file
+  path: src/lambda/alexa-skill/alexa/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/lambda/alexa-skill/alexa/data.py
+  blob_sha: 54a178fc27110197409d0b1efd7c262f3c0c0299
+  retrieved: true

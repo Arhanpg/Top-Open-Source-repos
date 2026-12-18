@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:53:41+00:00'
+evidence_fingerprint: d37b6ed56666642be2456f9cdadb3dfdc8e6133ea8f0a1f1ae9275f875b83fdf
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/WeVisForensics
+  repository_id: 1457502669
+  url: https://github.com/Tencent/WeVisForensics
+  description: WeVisForensics is a self-evolving agent for omni AI-generated video detection, where a main investigator
+    agent calls inspector sub-agents on chosen time windows to check appearance, physics, common sense, on-screen
+    text, and audio.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T08:29:11Z'
+  stars: 75
+  readme_url: https://github.com/Tencent/WeVisForensics/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 46550fb803d02ec6d0efdb8f029e47be185457d6
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - demo/requirements.txt
+  source_files_inspected:
+  - demo/app.py
+  - core/__init__.py
+  - core/client.py
+  - core/common.py
+  repository_tree:
+    status: captured
+    sha: 3ef8a4ec841caa92e64acd1f7892ab3ca87068bf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**English** | 简体中文'
+  why_used: WeVisForensics is a self-evolving agent for omni AI-generated video detection, where a main investigator
+    agent calls inspector sub-agents on chosen time windows to check appearance, physics, common sense, on-screen
+    text, and audio.
+  core_features:
+  - name: '🕵️ **Adaptive investigation**: the investigator calls only the inspectors a video needs, at the moments
+      that matter, and stops as soon as the evidence is decisi'
+    description: '🕵️ **Adaptive investigation**: the investigator calls only the inspectors a video needs, at the
+      moments that matter, and stops as soon as the evidence is decisive.'
+    evidence:
+    - README.md#✨ Highlights
+  - name: '🧰 **Omni-modal inspector library**: four trained visual inspectors plus speech and speaker tools, so
+      the same agent catches rendering artifacts, broken physics,'
+    description: '🧰 **Omni-modal inspector library**: four trained visual inspectors plus speech and speaker tools,
+      so the same agent catches rendering artifacts, broken physics, impossible events, warped text, and mismatched
+      voices.'
+    evidence:
+    - README.md#✨ Highlights
+  - name: '🔁 **Self-evolving training (DTPO)**: the investigator and its inspectors co-evolve from shared interactions,
+      with fast reinforcement learning for the investigat'
+    description: '🔁 **Self-evolving training (DTPO)**: the investigator and its inspectors co-evolve from shared
+      interactions, with fast reinforcement learning for the investigator and slower refinement of the inspectors.'
+    evidence:
+    - README.md#✨ Highlights
+  - name: '🏆 **State of the art**: 95.2% average accuracy across in-domain, out-of-domain, and agentic benchmarks,
+      9.0 points above the strongest prior detector.'
+    description: '🏆 **State of the art**: 95.2% average accuracy across in-domain, out-of-domain, and agentic benchmarks,
+      9.0 points above the strongest prior detector.'
+    evidence:
+    - README.md#✨ Highlights
+  technology_stack:
+    languages:
+    - Python
+    - Jinja
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - av
+    - clearvoice
+    - faster-whisper
+    - flash-linear-attention
+    - gradio
+    - huggingface_hub
+    - numpy
+    - openai
+    - paddleocr
+    - paddlepaddle
+    - peft
+    - pillow
+    - pyannote.audio
+    - soundfile
+    - spaces
+    - torch
+    - transformers
+    - vllm
+    - wevisforensics
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demo/app.py, core/__init__.py,
+    core/client.py, core/common.py'
+  setup_and_usage:
+  - 'Installation: git clone https://github.com/Tencent/WeVisForensics.git && cd WeVisForensics'
+  - 'Installation: conda create -n wevisforensics python=3.10 -y && conda activate wevisforensics'
+  - 'Installation: conda install -c conda-forge ffmpeg -y'
+  - 'Installation: pip install -r requirements.txt && pip install -e .'
+  - 'Installation: WeVisForensics can be deployed in three ways. The multi-GPU setup gives each inspector its own
+    vLLM server and suits large-scale evaluation. The single-GPU setup runs everything on one card and is the easiest
+    way to try it locally. The Transformers setup needs no vLLM and backs the Gradio demo and the Hugging Face Space.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/WeVisForensics/blob/main/README.md
+  path: README.md
+  blob_sha: 46550fb803d02ec6d0efdb8f029e47be185457d6
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: b9d2f7e0cd40978b6230287aed39fdaba56b56fd
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 53ab5f35f4b14b9a61e521f729e1a3f45d21d860
+  retrieved: true
+- type: manifest
+  path: demo/requirements.txt
+  blob_sha: c9746465f8f28ec897e2e03234a961c60d59f9cd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 152272
+    Jinja: 7817
+    Shell: 4118
+- type: Git tree
+  status: captured
+  sha: 3ef8a4ec841caa92e64acd1f7892ab3ca87068bf
+  truncated: false
+- type: source_file
+  path: demo/app.py
+  blob_sha: 94863d45d704992a1cf26468f85353f8c9e262bc
+  retrieved: true
+- type: source_file
+  path: core/__init__.py
+  blob_sha: dfafda653b87111a78aba64677066fb948c1f978
+  retrieved: true
+- type: source_file
+  path: core/client.py
+  blob_sha: 41e14c67ae8b5e7e48994ae0683838f7ec34a020
+  retrieved: true
+- type: source_file
+  path: core/common.py
+  blob_sha: 40151c638ec4a71303123988af7ae31cb51a5fa7
+  retrieved: true

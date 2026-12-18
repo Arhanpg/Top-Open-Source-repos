@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:22:02+00:00
+- Generated: 2026-12-18T00:09:49+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: generativeaicdkconstructs/go.mod
 - Sampled source files: generativeaicdkconstructs/amazonaurora/main.go, generativeaicdkconstructs/aosscwdashboard/main.go, generativeaicdkconstructs/auroradsql/main.go, generativeaicdkconstructs/bda/main.go
 - Git tree state: captured
-- Evidence fingerprint: efea8510d935e494c72f3a916d737a12af75f3968153027be4cb12c8e90f66e4
+- Evidence fingerprint: 3bb880d4ab81acf8bb2260f9c6eb2c81d255c9ca40642f38664d3f856a36dc77
 
 ## Unverified / unknown
 

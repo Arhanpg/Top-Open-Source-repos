@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:44:21+00:00'
+evidence_fingerprint: b65e6ab2a643858bffc934413401693cf2d01bf97430c32e9e7b778866a2c510
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/aiml-genai-multimodal-agent
+  repository_id: 668956701
+  url: https://github.com/aws-samples/aiml-genai-multimodal-agent
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-28T17:54:21Z'
+  stars: 54
+  readme_url: https://github.com/aws-samples/aiml-genai-multimodal-agent/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1c953d2531b8dd8eb400af4116ff9b63a6c5b3f7
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - app_complete.py
+  - utility/aws_tools.py
+  - utility/custom_logga.py
+  - utility/get_api_skey.py
+  repository_tree:
+    status: captured
+    sha: cef5f4773c61ce041d7d401a4de7eef5602e258c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This file walks you through how to set up the infrastructure and applications, and run the code to create
+    a multi-modal agents. The blog post provides a detailed discussion of this solution. This Solution uses Full-Access
+    policies for certain services involved in the architecture and may not meet the security standards of certain
+    business units, however, this solution should be used to show the art-of-possible and access policy should be
+    scoped down for any other use.
+  why_used: This file walks you through how to set up the infrastructure and applications, and run the code to create
+    a multi-modal agents. The blog post provides a detailed discussion of this solution. This Solution uses Full-Access
+    policies for certain services involved in the architecture and may not meet the security standards of certain
+    business units, however, this solution should be used to show the art-of-possible and access policy should be
+    scoped down for any other use.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - PyAthena
+    - PyPortfolioOpt
+    - boto3
+    - bs4
+    - langchain
+    - langchain_experimental
+    - sqlalchemy
+    - streamlit
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app_complete.py, utility/aws_tools.py,
+    utility/custom_logga.py, utility/get_api_skey.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/aiml-genai-multimodal-agent/blob/main/README.md
+  path: README.md
+  blob_sha: 1c953d2531b8dd8eb400af4116ff9b63a6c5b3f7
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 314635bfa47de9d2f560dbd29054993f9bb61f51
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 74191
+    Python: 33330
+- type: Git tree
+  status: captured
+  sha: cef5f4773c61ce041d7d401a4de7eef5602e258c
+  truncated: false
+- type: source_file
+  path: app_complete.py
+  blob_sha: 5a5621afa732b52a6a64191a295418179ded6836
+  retrieved: true
+- type: source_file
+  path: utility/aws_tools.py
+  blob_sha: 3091372ec5ecdc9a6fd9466806838d3cd18c6bb6
+  retrieved: true
+- type: source_file
+  path: utility/custom_logga.py
+  blob_sha: 3ad6ece60d4bd53146e25d8529b3ab19cb6d5b0a
+  retrieved: true
+- type: source_file
+  path: utility/get_api_skey.py
+  blob_sha: 71f7459250cf4833969eef9cbb12a25e0f34cd4b
+  retrieved: true

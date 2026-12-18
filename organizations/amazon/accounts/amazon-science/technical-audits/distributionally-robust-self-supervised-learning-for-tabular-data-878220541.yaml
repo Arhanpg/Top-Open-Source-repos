@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:43:57+00:00'
+evidence_fingerprint: 4425e972d348117b5610c9dfe447a130e8bad41f5f3f72ebe1b1d6ee0a39d85d
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/distributionally-robust-self-supervised-learning-for-tabular-data
+  repository_id: 878220541
+  url: https://github.com/amazon-science/distributionally-robust-self-supervised-learning-for-tabular-data
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-17T20:41:38Z'
+  stars: 3
+  readme_url: https://github.com/amazon-science/distributionally-robust-self-supervised-learning-for-tabular-data/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 023c4c00f11f1ec9e5bee4a1fe1980cca5c1152b
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - experiments_tab_transformer_DFR.py
+  - experiments_tab_transformer_JTT.py
+  - tab_transformer/ft_transformer.py
+  - tab_transformer/tab_transformer_pytorch.py
+  repository_tree:
+    status: captured
+    sha: 1449304215636c997ed9bc68e64ea47ff2ef1fd2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository hosts the code to replicate experiments of the paper "Distributionally Robust Self-supervised
+    Learning for Tabular Data" with FT Transformer backbone.
+  why_used: This repository hosts the code to replicate experiments of the paper "Distributionally Robust Self-supervised
+    Learning for Tabular Data" with FT Transformer backbone.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - numpy
+    - pandas
+    - scipy
+    - torch
+    - torchvision
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: experiments_tab_transformer_DFR.py,
+    experiments_tab_transformer_JTT.py, tab_transformer/ft_transformer.py, tab_transformer/tab_transformer_pytorch.py'
+  setup_and_usage:
+  - 'Installation: The experiments are performed on the "bank" and "census" datasets from UCI. Use the following
+    links to download the datasets:'
+  - 'Installation: https://archive.ics.uci.edu/dataset/222/bank+marketing'
+  - 'Installation: https://archive.ics.uci.edu/dataset/20/census+income'
+  - 'Installation: After downloading the data, use pip to install the required packages for this project:'
+  - 'Installation: pip install -r requirements.txt'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/distributionally-robust-self-supervised-learning-for-tabular-data/blob/main/README.md
+  path: README.md
+  blob_sha: 023c4c00f11f1ec9e5bee4a1fe1980cca5c1152b
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: b099b3d09c4381a49885be3339460ec20c1faf78
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 155861
+- type: Git tree
+  status: captured
+  sha: 1449304215636c997ed9bc68e64ea47ff2ef1fd2
+  truncated: false
+- type: source_file
+  path: experiments_tab_transformer_DFR.py
+  blob_sha: 4984db3080b105a258a61af4f3793cf94f35ff75
+  retrieved: true
+- type: source_file
+  path: experiments_tab_transformer_JTT.py
+  blob_sha: 142abcb7800803195bf32a34785d4171b8717ad7
+  retrieved: true
+- type: source_file
+  path: tab_transformer/ft_transformer.py
+  blob_sha: 5c6c06aa0249333f1416858ad5d9b26fe814e411
+  retrieved: true
+- type: source_file
+  path: tab_transformer/tab_transformer_pytorch.py
+  blob_sha: 8553311f03660cb1be9dae09e9fb38349f999dcb
+  retrieved: true

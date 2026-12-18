@@ -1,0 +1,162 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:07:47+00:00'
+evidence_fingerprint: 9ac6ecb3dedd9d0458c0babfaf8aff473e35d0bb96a0619270e6298491ebeab0
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/icu
+  repository_id: 276446233
+  url: https://github.com/dotnet/icu
+  description: Fork of https://github.com/microsoft/icu for dotnet on WebAssembly
+  default_branch: dotnet/main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-03T10:41:02Z'
+  stars: 14
+  readme_url: https://github.com/dotnet/icu/blob/dotnet/main/README.md
+  readme_path: README.md
+  readme_sha: 2e337e084ad717f425fb1dd3f2fa8686e502dae4
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  - build/dockerfiles/centos/Dockerfile
+  - build/dockerfiles/ubuntu-arm64/Dockerfile
+  - icu/tools/cldr/cldr-to-icu/pom.xml
+  - icu/tools/cldr/lib/pom.xml
+  - icu/icu4c/source/samples/csdet/Makefile
+  source_files_inspected:
+  - icu/icu4c/source/python/icutools/databuilder/__main__.py
+  - icu/icu4c/source/samples/datefmt/main.cpp
+  - icu/icu4c/source/samples/msgfmt/main.cpp
+  - icu/icu4c/source/samples/numfmt/main.cpp
+  repository_tree:
+    status: captured
+    sha: 33845fe661764e5168114ed620c2b023c5f837a2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a fork of https://github.com/microsoft/icu for enabling dotnet on WebAssembly.
+  why_used: Fork of https://github.com/microsoft/icu for dotnet on WebAssembly
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Java
+    - Makefile
+    - Shell
+    - Perl
+    - PowerShell
+    - Python
+    - M4
+    - Roff
+    - HTML
+    - Starlark
+    - Batchfile
+    - CMake
+    - CSS
+    - sed
+    - Dockerfile
+    - XSLT
+    - Emacs Lisp
+    frameworks_and_libraries: []
+    dependencies:
+    - ant
+    - cldr-api
+    - cldr-lib
+    - cldr-to-icu
+    - exec-maven-plugin
+    - guava
+    - icu4j-for-cldr
+    - maven-assembly-plugin
+    - maven-compiler-plugin
+    - truth
+    - truth-java8-extension
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: icu/icu4c/source/python/icutools/databuilder/__main__.py,
+    icu/icu4c/source/samples/datefmt/main.cpp, icu/icu4c/source/samples/msgfmt/main.cpp, icu/icu4c/source/samples/numfmt/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/icu/blob/dotnet/main/README.md
+  path: README.md
+  blob_sha: 2e337e084ad717f425fb1dd3f2fa8686e502dae4
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: b3d7dbc8810825ea281f0beb1a54e61f050ad0ce
+  retrieved: true
+- type: manifest
+  path: build/dockerfiles/centos/Dockerfile
+  blob_sha: 47bf19c834ae711959e919ea0c6a574dc08c78f9
+  retrieved: true
+- type: manifest
+  path: build/dockerfiles/ubuntu-arm64/Dockerfile
+  blob_sha: 8366d2d79a16ded5058c08a37e6006d640dca8ee
+  retrieved: true
+- type: manifest
+  path: icu/tools/cldr/cldr-to-icu/pom.xml
+  blob_sha: cdc25292b0cf8c4200b1ee2176b8c0cdb1aeac66
+  retrieved: true
+- type: manifest
+  path: icu/tools/cldr/lib/pom.xml
+  blob_sha: 85c6846342d9be2e44eb5ff3b37575f3585f0a00
+  retrieved: true
+- type: manifest
+  path: icu/icu4c/source/samples/csdet/Makefile
+  blob_sha: 3b70a3a861c52268510413d6842deb3ba9fc8a7f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 25283194
+    C: 8757749
+    Java: 747543
+    Makefile: 368086
+    Shell: 241300
+    Perl: 164149
+    PowerShell: 164060
+    Python: 134737
+    M4: 67680
+    Roff: 63261
+    HTML: 43286
+    Starlark: 30576
+    Batchfile: 16758
+    CMake: 14295
+    CSS: 7306
+    sed: 2228
+    Dockerfile: 1391
+    XSLT: 1282
+    Emacs Lisp: 809
+- type: Git tree
+  status: captured
+  sha: 33845fe661764e5168114ed620c2b023c5f837a2
+  truncated: false
+- type: source_file
+  path: icu/icu4c/source/python/icutools/databuilder/__main__.py
+  blob_sha: a6a387d9ad2cd00dd599fab295e89181282268e0
+  retrieved: true
+- type: source_file
+  path: icu/icu4c/source/samples/datefmt/main.cpp
+  blob_sha: b7c8a13aa60a995a1a4cd0c1eac133ab948933b4
+  retrieved: true
+- type: source_file
+  path: icu/icu4c/source/samples/msgfmt/main.cpp
+  blob_sha: cdcdbbfd1ad66a77c73585b6549ceddf88aa1e64
+  retrieved: true
+- type: source_file
+  path: icu/icu4c/source/samples/numfmt/main.cpp
+  blob_sha: 2534a9c0388bd04142a9f8901d52667f647981ac
+  retrieved: true

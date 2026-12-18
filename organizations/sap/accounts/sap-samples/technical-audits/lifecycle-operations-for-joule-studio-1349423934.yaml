@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:08:21+00:00'
+evidence_fingerprint: 2d4f55a0db30474621ae5d0119c8296bddc13139697129227253b27be5ac27b1
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/lifecycle-operations-for-joule-studio
+  repository_id: 1349423934
+  url: https://github.com/SAP-samples/lifecycle-operations-for-joule-studio
+  description: The repository contains instructions and scripts how to set up automated deployments from various
+    git vendors.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-17T09:50:04Z'
+  stars: 3
+  readme_url: https://github.com/SAP-samples/lifecycle-operations-for-joule-studio/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2de2d11925d15b9336cf30b0f113c3cb2463f0e8
+  manifest_paths: []
+  source_files_inspected:
+  - bitbucket/.bitbucket/scripts/fetch.py
+  - github-oidc/actions/token-fetch/fetch.py
+  - github/actions/token-fetch/fetch.py
+  - gitlab/scripts/fetch.py
+  repository_tree:
+    status: captured
+    sha: c9a80d90cdd55401dccf61a00cd8939328806ed8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the reference pipeline configurations and setup guides for promoting Joule Studio
+    solutions from a Development tenant to a Production tenant via a git provider.
+  why_used: The repository contains instructions and scripts how to set up automated deployments from various git
+    vendors.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bitbucket/.bitbucket/scripts/fetch.py,
+    github-oidc/actions/token-fetch/fetch.py, github/actions/token-fetch/fetch.py, gitlab/scripts/fetch.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/lifecycle-operations-for-joule-studio/blob/main/README.md
+  path: README.md
+  blob_sha: 2de2d11925d15b9336cf30b0f113c3cb2463f0e8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 8518
+- type: Git tree
+  status: captured
+  sha: c9a80d90cdd55401dccf61a00cd8939328806ed8
+  truncated: false
+- type: source_file
+  path: bitbucket/.bitbucket/scripts/fetch.py
+  blob_sha: 36200725d2bfa9b07e024402e196dec6fc5c46f8
+  retrieved: true
+- type: source_file
+  path: github-oidc/actions/token-fetch/fetch.py
+  blob_sha: b9d8a4ec1d58a412c555fe8f1a7cacd2fb2cf895
+  retrieved: true
+- type: source_file
+  path: github/actions/token-fetch/fetch.py
+  blob_sha: a4bdc548836f76eac6d6f19fbe1173582acfbb4b
+  retrieved: true
+- type: source_file
+  path: gitlab/scripts/fetch.py
+  blob_sha: 31a91cda9408644e20501014a7ca8048f1fef248
+  retrieved: true

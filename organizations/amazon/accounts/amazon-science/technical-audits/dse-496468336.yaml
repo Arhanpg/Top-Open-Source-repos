@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:06:33+00:00'
+evidence_fingerprint: 71cd0a44bf48fca5bde147a3fa91daa948b457a7a1619842332662c29bb1ea19
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/dse
+  repository_id: 496468336
+  url: https://github.com/amazon-science/dse
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-12T21:53:29Z'
+  stars: 43
+  readme_url: https://github.com/amazon-science/dse/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5daf79bb790f993f234f7920919f9c9e3add861e
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - pretrain/main.py
+  - data/process_evaluate.py
+  - data/process_pretrain.py
+  - evaluate/run_finetune.py
+  repository_tree:
+    status: captured
+    sha: 4c708055db56a0359fc8dced7d343065a6b7bff4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the code for our paper
+  why_used: This repository contains the code for our paper
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - datasets
+    - numpy
+    - pytorch-nlp
+    - sentence-transformers
+    - sklearn
+    - tensorboardX
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pretrain/main.py,
+    data/process_evaluate.py, data/process_pretrain.py, evaluate/run_finetune.py'
+  setup_and_usage:
+  - '4. Quick Start: Our model is easy to use with the transformers package.'
+  - '4. Quick Start: from transformers import AutoModel, AutoTokenizer'
+  - '4. Quick Start: from torch.nn import CosineSimilarity'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/dse/blob/main/README.md
+  path: README.md
+  blob_sha: 5daf79bb790f993f234f7920919f9c9e3add861e
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 3c49f99607684b3802a6af0eaaa10734413f0acd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 133043
+    Shell: 3568
+- type: Git tree
+  status: captured
+  sha: 4c708055db56a0359fc8dced7d343065a6b7bff4
+  truncated: false
+- type: source_file
+  path: pretrain/main.py
+  blob_sha: 64e2a03e2fb6ac3bad3136c31ce5c7b501b27b8d
+  retrieved: true
+- type: source_file
+  path: data/process_evaluate.py
+  blob_sha: 802ca2f3be88c4140d2f13b0b3b50b0d79eb3667
+  retrieved: true
+- type: source_file
+  path: data/process_pretrain.py
+  blob_sha: 2497de6706cc36ead1f91a8472a433f92693c843
+  retrieved: true
+- type: source_file
+  path: evaluate/run_finetune.py
+  blob_sha: 912936b06e437d113dd077f07e7d1833eeed6c90
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-17T19:37:19+00:00
+Updated: 2026-12-18T00:10:03+00:00
 
 ## Status counts
 
-- evidence_only: 244
+- evidence_only: 255
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -254,5 +254,16 @@ Updated: 2026-12-17T19:37:19+00:00
 | aws-toolkit-visual-studio-user-guide-64702398 | evidence_only | [aws-toolkit-visual-studio-user-guide-64702398.md](aws-toolkit-visual-studio-user-guide-64702398.md) | [aws-toolkit-visual-studio-user-guide-64702398.yaml](aws-toolkit-visual-studio-user-guide-64702398.yaml) |
 | aws-toolkit-vs-code-user-guide-180669333 | evidence_only | [aws-toolkit-vs-code-user-guide-180669333.md](aws-toolkit-vs-code-user-guide-180669333.md) | [aws-toolkit-vs-code-user-guide-180669333.yaml](aws-toolkit-vs-code-user-guide-180669333.yaml) |
 | aws-tools-ado-vsts-user-guide-184629334 | evidence_only | [aws-tools-ado-vsts-user-guide-184629334.md](aws-tools-ado-vsts-user-guide-184629334.md) | [aws-tools-ado-vsts-user-guide-184629334.yaml](aws-tools-ado-vsts-user-guide-184629334.yaml) |
+| aws-transfer-user-guide-491633578 | evidence_only | [aws-transfer-user-guide-491633578.md](aws-transfer-user-guide-491633578.md) | [aws-transfer-user-guide-491633578.yaml](aws-transfer-user-guide-491633578.yaml) |
+| aws-transit-gateway-guide-159738819 | evidence_only | [aws-transit-gateway-guide-159738819.md](aws-transit-gateway-guide-159738819.md) | [aws-transit-gateway-guide-159738819.yaml](aws-transit-gateway-guide-159738819.yaml) |
+| aws-unity-developer-guide-55185384 | evidence_only | [aws-unity-developer-guide-55185384.md](aws-unity-developer-guide-55185384.md) | [aws-unity-developer-guide-55185384.yaml](aws-unity-developer-guide-55185384.yaml) |
+| aws-waf-and-shield-advanced-developer-guide-110870466 | evidence_only | [aws-waf-and-shield-advanced-developer-guide-110870466.md](aws-waf-and-shield-advanced-developer-guide-110870466.md) | [aws-waf-and-shield-advanced-developer-guide-110870466.yaml](aws-waf-and-shield-advanced-developer-guide-110870466.yaml) |
+| aws-xamarin-developer-guide-55185054 | evidence_only | [aws-xamarin-developer-guide-55185054.md](aws-xamarin-developer-guide-55185054.md) | [aws-xamarin-developer-guide-55185054.yaml](aws-xamarin-developer-guide-55185054.yaml) |
+| aws-xray-developer-guide-114500783 | evidence_only | [aws-xray-developer-guide-114500783.md](aws-xray-developer-guide-114500783.md) | [aws-xray-developer-guide-114500783.yaml](aws-xray-developer-guide-114500783.yaml) |
+| ec2-image-builder-user-guide-225444910 | evidence_only | [ec2-image-builder-user-guide-225444910.md](ec2-image-builder-user-guide-225444910.md) | [ec2-image-builder-user-guide-225444910.yaml](ec2-image-builder-user-guide-225444910.yaml) |
+| elastic-beanstalk-samples-39527199 | evidence_only | [elastic-beanstalk-samples-39527199.md](elastic-beanstalk-samples-39527199.md) | [elastic-beanstalk-samples-39527199.yaml](elastic-beanstalk-samples-39527199.yaml) |
+| elb-application-load-balancers-user-guide-119882733 | evidence_only | [elb-application-load-balancers-user-guide-119882733.md](elb-application-load-balancers-user-guide-119882733.md) | [elb-application-load-balancers-user-guide-119882733.yaml](elb-application-load-balancers-user-guide-119882733.yaml) |
+| elb-classic-load-balancers-user-guide-119907310 | evidence_only | [elb-classic-load-balancers-user-guide-119907310.md](elb-classic-load-balancers-user-guide-119907310.md) | [elb-classic-load-balancers-user-guide-119907310.yaml](elb-classic-load-balancers-user-guide-119907310.yaml) |
+| elb-gateway-load-balancers-user-guide-314018294 | evidence_only | [elb-gateway-load-balancers-user-guide-314018294.md](elb-gateway-load-balancers-user-guide-314018294.md) | [elb-gateway-load-balancers-user-guide-314018294.yaml](elb-gateway-load-balancers-user-guide-314018294.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

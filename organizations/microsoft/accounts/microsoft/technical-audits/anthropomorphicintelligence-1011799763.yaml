@@ -1,0 +1,187 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:05:26+00:00'
+evidence_fingerprint: bcb583860cf264c6946e9ebd4cbd3d2ac05d714e99ed5a6215696ea54267017d
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AnthropomorphicIntelligence
+  repository_id: 1011799763
+  url: https://github.com/microsoft/AnthropomorphicIntelligence
+  description: Advancing AI by embracing human-likeness for better AI understanding, human–AI collaboration, and
+    social simulation, bridging technology and genuine human experience.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T05:35:39Z'
+  stars: 162
+  readme_url: https://github.com/microsoft/AnthropomorphicIntelligence/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b733e4322b4c2f06e7132eb188b09a61f0706246
+  manifest_paths:
+  - HumanLLM/requirements.txt
+  - LearnArena/requirements.txt
+  - MotiveBench/requirements.txt
+  - PCC/requirements.txt
+  - PersonaArena/requirements.txt
+  - REVEAL/requirements.txt
+  source_files_inspected:
+  - Proact-VL/proactvl/app/cli.py
+  - Proact-VL/proactvl/app/main.py
+  - Proact-VL/data_pipeline/main.py
+  - SocialR1/verl_overwrite/reward_score/AsyncInference/server.py
+  repository_tree:
+    status: captured
+    sha: 4d1568f9dc28c6925974be3efeac8e77ef689307
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Towards Human-Like AI: The Shaping of Artificial Mind**'
+  why_used: Advancing AI by embracing human-likeness for better AI understanding, human–AI collaboration, and social
+    simulation, bridging technology and genuine human experience.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - JavaScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - Requests
+    - accelerate
+    - azure-cli
+    - azure-identity
+    - bitsandbytes
+    - chess
+    - datasets
+    - deepspeed
+    - emoji
+    - evaluate
+    - faiss-cpu
+    - fastapi
+    - filelock
+    - flash-attn
+    - flash_attn
+    - fuzzywuzzy
+    - httpx
+    - jieba
+    - jsonlines
+    - langchain
+    - langchain-community
+    - langchain-core
+    - langchain-experimental
+    - langchain-openai
+    - langdetect
+    - liger-kernel
+    - matplotlib
+    - multiprocess
+    - networkx
+    - numba
+    - numpy
+    - openai
+    - packaging
+    - pandas
+    - peft
+    - protobuf
+    - pydantic
+    - python-dotenv
+    - pyyaml
+    - regex
+    - requests
+    - rich
+    - rouge
+    - rouge_score
+    - scikit-learn
+    - scipy
+    - seaborn
+    - sentence-transformers
+    - sentence_transformers
+    - sentencepiece
+    - tenacity
+    - textarena
+    - tiktoken
+    - tokenizers
+    - torch
+    - tqdm
+    - transformers
+    - trl
+    - uvicorn
+    - vllm
+    - wandb
+    - websockets
+    - yacs
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Proact-VL/proactvl/app/cli.py,
+    Proact-VL/proactvl/app/main.py, Proact-VL/data_pipeline/main.py, SocialR1/verl_overwrite/reward_score/AsyncInference/server.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AnthropomorphicIntelligence/blob/main/README.md
+  path: README.md
+  blob_sha: b733e4322b4c2f06e7132eb188b09a61f0706246
+  retrieved: true
+- type: manifest
+  path: HumanLLM/requirements.txt
+  blob_sha: 6e5ab07d56a311e34c61711a426b4abd8cfb400d
+  retrieved: true
+- type: manifest
+  path: LearnArena/requirements.txt
+  blob_sha: cc36741e51e47e8b44ffca9cd53653b8c1bb5a7a
+  retrieved: true
+- type: manifest
+  path: MotiveBench/requirements.txt
+  blob_sha: 5be697f4904fe73094de239420874aa0741a033a
+  retrieved: true
+- type: manifest
+  path: PCC/requirements.txt
+  blob_sha: b20c490bd43b67a696ac6867848ad1b356ffb48c
+  retrieved: true
+- type: manifest
+  path: PersonaArena/requirements.txt
+  blob_sha: de9e8f06b6bb2b9301adac61808896d229e00226
+  retrieved: true
+- type: manifest
+  path: REVEAL/requirements.txt
+  blob_sha: 74ad6b7b024d9cc1dabc341a6b3c27a42900a87d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2284447
+    Shell: 134766
+    JavaScript: 22529
+    CSS: 12716
+    HTML: 9242
+- type: Git tree
+  status: captured
+  sha: 4d1568f9dc28c6925974be3efeac8e77ef689307
+  truncated: false
+- type: source_file
+  path: Proact-VL/proactvl/app/cli.py
+  blob_sha: 93b1f7b0ee088ada1d0458bd9654181a0866fff2
+  retrieved: true
+- type: source_file
+  path: Proact-VL/proactvl/app/main.py
+  blob_sha: 4173f75e9463c0ea81907b552b6ef56f9ab43669
+  retrieved: true
+- type: source_file
+  path: Proact-VL/data_pipeline/main.py
+  blob_sha: e55adcbd9b3d252e4c8d8067d3317cffff5346ef
+  retrieved: true
+- type: source_file
+  path: SocialR1/verl_overwrite/reward_score/AsyncInference/server.py
+  blob_sha: bd2b778b2f1fb995300892cc6f4e6cfa3919b384
+  retrieved: true

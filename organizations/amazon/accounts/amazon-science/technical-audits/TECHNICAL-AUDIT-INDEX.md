@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-17T19:37:18+00:00
+Updated: 2026-12-18T00:10:04+00:00
 
 ## Status counts
 
-- evidence_only: 247
+- evidence_only: 258
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -152,9 +152,20 @@ Updated: 2026-12-17T19:37:18+00:00
 | discal-725750118 | evidence_only | [discal-725750118.md](discal-725750118.md) | [discal-725750118.yaml](discal-725750118.yaml) |
 | disrupt-amr-648117788 | evidence_only | [disrupt-amr-648117788.md](disrupt-amr-648117788.md) | [disrupt-amr-648117788.yaml](disrupt-amr-648117788.yaml) |
 | distributed-search-engine-simulator-1159148244 | evidence_only | [distributed-search-engine-simulator-1159148244.md](distributed-search-engine-simulator-1159148244.md) | [distributed-search-engine-simulator-1159148244.yaml](distributed-search-engine-simulator-1159148244.yaml) |
+| distributionally-robust-self-supervised-learning-for-tabular-data-878220541 | evidence_only | [distributionally-robust-self-supervised-learning-for-tabular-data-878220541.md](distributionally-robust-self-supervised-learning-for-tabular-data-878220541.md) | [distributionally-robust-self-supervised-learning-for-tabular-data-878220541.yaml](distributionally-robust-self-supervised-learning-for-tabular-data-878220541.yaml) |
+| disttgl-691715887 | evidence_only | [disttgl-691715887.md](disttgl-691715887.md) | [disttgl-691715887.yaml](disttgl-691715887.yaml) |
 | diverseagententropy-1051098895 | evidence_only | [diverseagententropy-1051098895.md](diverseagententropy-1051098895.md) | [diverseagententropy-1051098895.yaml](diverseagententropy-1051098895.yaml) |
 | diversityofthoughts-940771195 | evidence_only | [diversityofthoughts-940771195.md](diversityofthoughts-940771195.md) | [diversityofthoughts-940771195.yaml](diversityofthoughts-940771195.yaml) |
+| dlm-scaling-1411185074 | evidence_only | [dlm-scaling-1411185074.md](dlm-scaling-1411185074.md) | [dlm-scaling-1411185074.yaml](dlm-scaling-1411185074.yaml) |
+| dlwp-benchmark-834138586 | evidence_only | [dlwp-benchmark-834138586.md](dlwp-benchmark-834138586.md) | [dlwp-benchmark-834138586.yaml](dlwp-benchmark-834138586.yaml) |
+| doc-mt-metrics-557379976 | evidence_only | [doc-mt-metrics-557379976.md](doc-mt-metrics-557379976.md) | [doc-mt-metrics-557379976.yaml](doc-mt-metrics-557379976.yaml) |
+| document-haystack-971546220 | evidence_only | [document-haystack-971546220.md](document-haystack-971546220.md) | [document-haystack-971546220.yaml](document-haystack-971546220.yaml) |
+| domain-knowledge-injection-555681805 | evidence_only | [domain-knowledge-injection-555681805.md](domain-knowledge-injection-555681805.md) | [domain-knowledge-injection-555681805.yaml](domain-knowledge-injection-555681805.yaml) |
+| doscond-528651659 | evidence_only | [doscond-528651659.md](doscond-528651659.md) | [doscond-528651659.yaml](doscond-528651659.yaml) |
 | dossier-842732998 | evidence_only | [dossier-842732998.md](dossier-842732998.md) | [dossier-842732998.yaml](dossier-842732998.yaml) |
+| dq-bart-470063308 | evidence_only | [dq-bart-470063308.md](dq-bart-470063308.md) | [dq-bart-470063308.yaml](dq-bart-470063308.yaml) |
+| dse-496468336 | evidence_only | [dse-496468336.md](dse-496468336.md) | [dse-496468336.yaml](dse-496468336.yaml) |
+| dstc11-track2-intent-induction-503045260 | evidence_only | [dstc11-track2-intent-induction-503045260.md](dstc11-track2-intent-induction-503045260.md) | [dstc11-track2-intent-induction-503045260.yaml](dstc11-track2-intent-induction-503045260.yaml) |
 | eci-sampling-940394129 | evidence_only | [eci-sampling-940394129.md](eci-sampling-940394129.md) | [eci-sampling-940394129.yaml](eci-sampling-940394129.yaml) |
 | et-former-953796914 | evidence_only | [et-former-953796914.md](et-former-953796914.md) | [et-former-953796914.yaml](et-former-953796914.yaml) |
 | evoaudit-1430364626 | evidence_only | [evoaudit-1430364626.md](evoaudit-1430364626.md) | [evoaudit-1430364626.yaml](evoaudit-1430364626.yaml) |

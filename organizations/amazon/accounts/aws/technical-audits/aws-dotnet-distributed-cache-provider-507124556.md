@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T08:47:49+00:00
+- Generated: 2026-12-17T23:44:05+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: none
 - Sampled source files: src/AWS.DistributedCacheProvider/DynamoDBDistributedCache.cs, src/AWS.DistributedCacheProvider/DynamoDBDistributedCacheException.cs, src/AWS.DistributedCacheProvider/DynamoDBDistributedCacheOptions.cs, src/AWS.DistributedCacheProvider/ExtensionMethods.cs
 - Git tree state: captured
-- Evidence fingerprint: f2ffcb580879124c3173f3b28a972cb1496899a0fd44c861b51312bc14ffbeb6
+- Evidence fingerprint: 6f8b6e572ddcc348a032ac5d70f8002f90c7459de76e00b8d1a4b6e9d1f19f6f
 
 ## Unverified / unknown
 

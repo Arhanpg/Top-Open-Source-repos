@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:57:33+00:00'
+evidence_fingerprint: fe29c9479684af5e0029fdc24cfcfd212130bcb54349700dbcf363a2c62c2d58
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-service-context
+  repository_id: 298378310
+  url: https://github.com/apple/swift-service-context
+  description: Minimal type-safe context propagation container
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T18:07:53Z'
+  stars: 207
+  readme_url: https://github.com/apple/swift-service-context/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3302d69c176899ded113c3123562ad4acfe97b93
+  manifest_paths: []
+  source_files_inspected:
+  - Benchmarks/Benchmarks/ServiceContextBenchmarks/Benchmarks.swift
+  - Benchmarks/Benchmarks/ServiceContextBenchmarks/PassAroundStaticStrings.swift
+  - Benchmarks/Benchmarks/ServiceContextBenchmarks/Shared.swift
+  - Benchmarks/Package.swift
+  repository_tree:
+    status: captured
+    sha: 3b000deafd2deea429b62751d26669c026aa259b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **This package is now a thin compatibility layer.** The implementation of ServiceContext moved into
+    > swift-distributed-tracing, where the type is named > InstrumentationContext. import ServiceContextModule keeps
+    compiling and behaving exactly as it does > today, with no code changes required. > > New projects, and existing
+    ones that can freely update their code, should depend on > swift-distributed-tracing directly and use InstrumentationContext
+    (or Tracing, if they also need > spans) instead of adding this package.'
+  why_used: Minimal type-safe context propagation container
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Benchmarks/Benchmarks/ServiceContextBenchmarks/Benchmarks.swift,
+    Benchmarks/Benchmarks/ServiceContextBenchmarks/PassAroundStaticStrings.swift, Benchmarks/Benchmarks/ServiceContextBenchmarks/Shared.swift,
+    Benchmarks/Package.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-service-context/blob/main/README.md
+  path: README.md
+  blob_sha: 3302d69c176899ded113c3123562ad4acfe97b93
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 12043
+- type: Git tree
+  status: captured
+  sha: 3b000deafd2deea429b62751d26669c026aa259b
+  truncated: false
+- type: source_file
+  path: Benchmarks/Benchmarks/ServiceContextBenchmarks/Benchmarks.swift
+  blob_sha: 9d22d68630fe48c05ada1c6ebe23ab38f5f8d36e
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Benchmarks/ServiceContextBenchmarks/PassAroundStaticStrings.swift
+  blob_sha: a384145784e1971acb0bdfb82478d70e2db7c234
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Benchmarks/ServiceContextBenchmarks/Shared.swift
+  blob_sha: a48a7357715759f4ad84a77fc980d0f66fe84190
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Package.swift
+  blob_sha: 796d894f9e11c92ac9f26982f654221ac65e10c9
+  retrieved: true

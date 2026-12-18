@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:05:37+00:00'
+evidence_fingerprint: 3063b922878aa62eef55fd8e2312c74e86835a32fc08ac2e57228c2faad62f5c
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/UnsupervisedLandmarkLearning
+  repository_id: 233710742
+  url: https://github.com/NVIDIA/UnsupervisedLandmarkLearning
+  description: Implementation for the unsupervised latent landmark learning work from NVIDIA Applied Deep Learning
+    Research
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-02-12T00:13:38Z'
+  stars: 48
+  readme_url: https://github.com/NVIDIA/UnsupervisedLandmarkLearning/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 739207f8d4f4c594361b37ca74f2b91d2d9ec30e
+  manifest_paths:
+  - docker/dockerfile
+  source_files_inspected:
+  - dataloaders/base_datasets.py
+  - dataloaders/bbc_pose_dataset.py
+  - dataloaders/transforms.py
+  repository_tree:
+    status: captured
+    sha: 7399a343a06fa336798a490016598b54e14886c5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Aysegul Dundar, Kevin J. Shih, Animesh Garg, Robert Pottorf, Andrew Tao, Bryan Catanzaro
+  why_used: Implementation for the unsupervised latent landmark learning work from NVIDIA Applied Deep Learning
+    Research
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dataloaders/__init__.py,
+    dataloaders/base_datasets.py, dataloaders/bbc_pose_dataset.py, dataloaders/transforms.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/UnsupervisedLandmarkLearning/blob/master/README.md
+  path: README.md
+  blob_sha: 739207f8d4f4c594361b37ca74f2b91d2d9ec30e
+  retrieved: true
+- type: manifest
+  path: docker/dockerfile
+  blob_sha: 9a3683aacc511a157f99951d659f0d135b41a0dd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 96221
+- type: Git tree
+  status: captured
+  sha: 7399a343a06fa336798a490016598b54e14886c5
+  truncated: false
+- type: source_file
+  path: dataloaders/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: dataloaders/base_datasets.py
+  blob_sha: f6a272b0ec181897741a43548ffc02a9bfd9bc8d
+  retrieved: true
+- type: source_file
+  path: dataloaders/bbc_pose_dataset.py
+  blob_sha: 3fafa4b4b23797dc9997f3b57b0cd42f16b92052
+  retrieved: true
+- type: source_file
+  path: dataloaders/transforms.py
+  blob_sha: 086be28e5c4ac6767f715e6bc31a1262fe9b5298
+  retrieved: true

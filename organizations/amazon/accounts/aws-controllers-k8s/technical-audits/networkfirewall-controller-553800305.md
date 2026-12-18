@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:44:01+00:00
+- Generated: 2026-12-17T23:54:21+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, test/e2e/requirements.txt
 - Sampled source files: cmd/controller/main.go, pkg/resource/firewall/delta.go, pkg/resource/firewall/descriptor.go, pkg/resource/firewall/hooks.go
 - Git tree state: captured
-- Evidence fingerprint: 1c144c92e4e3a12e019c964780a7ad3d1ac7078d8aa707ddcdd01c0a7a4e3a6e
+- Evidence fingerprint: 2469b073d0e0086ed633167eec4ceed4e6b98270996fc5fcf99eee193a77cab3
 
 ## Unverified / unknown
 

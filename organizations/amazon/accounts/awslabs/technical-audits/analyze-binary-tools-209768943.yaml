@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:09:41+00:00'
+evidence_fingerprint: b069a8e8bb4ec2003d20a28b27cf99d15fd7956ef424012fbca10d66eb5b1d42
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/analyze-binary-tools
+  repository_id: 209768943
+  url: https://github.com/awslabs/analyze-binary-tools
+  description: Binary analysis tools and frameworks
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2019-12-10T10:48:50Z'
+  stars: 8
+  readme_url: https://github.com/awslabs/analyze-binary-tools/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 430f813c4c3798f860d21684cb68687d1cd2c6d5
+  manifest_paths: []
+  source_files_inspected:
+  - check-init/check-init-references.sh
+  - check-init/ida_plugin/check-init-references.py
+  repository_tree:
+    status: captured
+    sha: f6b0ca448de9cd4c12f773df0f60fa0835a067a3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This script analyzes input ELF binary and checks if any of the specified sections contain objects that
+    are also referenced by functions from any other sections. By default the script checks for .init sections references
+    from non-init sections.
+  why_used: Binary analysis tools and frameworks
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: check-init/check-init-references.sh,
+    check-init/ida_plugin/check-init-references.py'
+  setup_and_usage:
+  - 'Usage: Usage: ./check-init-references.sh [OPTIONS]'
+  - 'Usage: - FILE: input binary with symbols (e.g. vmlinux).'
+  - 'Usage: -h ......... Print this help.'
+  - 'Usage: -c ......... Enable terminal colors.'
+  - 'Usage: -f FILE..... File with grep-supported patterns (one per line)'
+  - 'Usage: -v ......... Increase verbosity level (can be specified multiple times).'
+  - 'Usage: -s PATTERN.. Section name pattern to be checked against.'
+  - 'Usage: -w FILE..... Whitelisted symbols file with entries (one per line)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/analyze-binary-tools/blob/master/README.md
+  path: README.md
+  blob_sha: 430f813c4c3798f860d21684cb68687d1cd2c6d5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 9314
+    Python: 5184
+- type: Git tree
+  status: captured
+  sha: f6b0ca448de9cd4c12f773df0f60fa0835a067a3
+  truncated: false
+- type: source_file
+  path: check-init/check-init-references.sh
+  blob_sha: e3b6850129630141579203d3beaa42cd2af2a114
+  retrieved: true
+- type: source_file
+  path: check-init/ida_plugin/check-init-references.py
+  blob_sha: cf2a8f648cb8e712faec8c1c089657b6ee84514f
+  retrieved: true

@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:01:05+00:00'
+evidence_fingerprint: a0d63e5a1320eee2208a31ad055d723e8e750c424af415be75c28319ffa23fa8
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/simatic-s7-webserver-api
+  repository_id: 422531801
+  url: https://github.com/siemens/simatic-s7-webserver-api
+  description: A .NET API Client Library for the SIMATIC S7 PLC Webserver API
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T10:45:48Z'
+  stars: 197
+  readme_url: https://github.com/siemens/simatic-s7-webserver-api/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d638631eaa8e62ef9469602c966ecec0ae61846f
+  manifest_paths: []
+  source_files_inspected:
+  - src/Webserver.API/Enums/ApiAlarmAcknowledgementState.cs
+  - src/Webserver.API/Enums/ApiAlarmsBrowseFilterAttribute.cs
+  - src/Webserver.API/Enums/ApiAuthenticationMode.cs
+  - src/Webserver.API/Enums/ApiBrowseFilterMode.cs
+  repository_tree:
+    status: captured
+    sha: 3b2e9f4394a5475a1adeff1030d8d73338acb57c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package targets .NET Framework 4.8, .NET Standard 2.0, and .NET 10.0 and 11.0. NuGet may select
+    a compatible package asset for other frameworks; those are not additional target-specific builds. The library
+    provides methods for calling the PLC Webserver API using HttpClient.
+  why_used: A .NET API Client Library for the SIMATIC S7 PLC Webserver API
+  core_features:
+  - name: 'PLC operations and backups: operating mode, system'
+    description: 'PLC operations and backups: operating mode, system'
+    evidence:
+    - README.md#Feature guides
+  - name: 'Alarms and diagnostics: alarms, diagnostic-buffer entries,'
+    description: 'Alarms and diagnostics: alarms, diagnostic-buffer entries,'
+    evidence:
+    - README.md#Feature guides
+  - name: 'Connection, authentication, and tickets:'
+    description: 'Connection, authentication, and tickets:'
+    evidence:
+    - README.md#Feature guides
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Webserver.API/Enums/ApiAlarmAcknowledgementState.cs,
+    src/Webserver.API/Enums/ApiAlarmsBrowseFilterAttribute.cs, src/Webserver.API/Enums/ApiAuthenticationMode.cs,
+    src/Webserver.API/Enums/ApiBrowseFilterMode.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Compatibility: Use the following table to find the correct client version for each Plc version (server)'
+  - 'Limitations: For outstanding limitations and feature requests, see the issue tracker.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/simatic-s7-webserver-api/blob/main/README.md
+  path: README.md
+  blob_sha: d638631eaa8e62ef9469602c966ecec0ae61846f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 2459134
+    PowerShell: 182
+    Shell: 54
+- type: Git tree
+  status: captured
+  sha: 3b2e9f4394a5475a1adeff1030d8d73338acb57c
+  truncated: false
+- type: source_file
+  path: src/Webserver.API/Enums/ApiAlarmAcknowledgementState.cs
+  blob_sha: 642c4aa38b1ef1e42b375f7a2d8f153d0ebaa754
+  retrieved: true
+- type: source_file
+  path: src/Webserver.API/Enums/ApiAlarmsBrowseFilterAttribute.cs
+  blob_sha: 1163d33bc78974e201861e844e97e99ee1c6816a
+  retrieved: true
+- type: source_file
+  path: src/Webserver.API/Enums/ApiAuthenticationMode.cs
+  blob_sha: 948f3bb14a6e38a7a2367118bad757523a5efd7e
+  retrieved: true
+- type: source_file
+  path: src/Webserver.API/Enums/ApiBrowseFilterMode.cs
+  blob_sha: 5810958258947127b44d7622ac8b806d8dac6105
+  retrieved: true

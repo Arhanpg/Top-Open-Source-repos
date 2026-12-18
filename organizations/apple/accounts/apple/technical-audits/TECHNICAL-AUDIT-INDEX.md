@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-12-17T19:37:10+00:00
+Updated: 2026-12-18T00:10:07+00:00
 
 ## Status counts
 
-- evidence_only: 165
+- evidence_only: 176
 - insufficient_evidence: 1
 - manual_reviewed: 7
 
@@ -182,6 +182,17 @@ Updated: 2026-12-17T19:37:10+00:00
 | swift-openapi-runtime-630567214 | evidence_only | [swift-openapi-runtime-630567214.md](swift-openapi-runtime-630567214.md) | [swift-openapi-runtime-630567214.yaml](swift-openapi-runtime-630567214.yaml) |
 | swift-openapi-urlsession-630567597 | evidence_only | [swift-openapi-urlsession-630567597.md](swift-openapi-urlsession-630567597.md) | [swift-openapi-urlsession-630567597.yaml](swift-openapi-urlsession-630567597.yaml) |
 | swift-play-experimental-951586417 | evidence_only | [swift-play-experimental-951586417.md](swift-play-experimental-951586417.md) | [swift-play-experimental-951586417.yaml](swift-play-experimental-951586417.yaml) |
+| swift-profile-recorder-1054439273 | evidence_only | [swift-profile-recorder-1054439273.md](swift-profile-recorder-1054439273.md) | [swift-profile-recorder-1054439273.yaml](swift-profile-recorder-1054439273.yaml) |
+| swift-protobuf-67177488 | evidence_only | [swift-protobuf-67177488.md](swift-protobuf-67177488.md) | [swift-protobuf-67177488.yaml](swift-protobuf-67177488.yaml) |
+| swift-protobuf-plugin-67177540 | evidence_only | [swift-protobuf-plugin-67177540.md](swift-protobuf-plugin-67177540.md) | [swift-protobuf-plugin-67177540.yaml](swift-protobuf-plugin-67177540.yaml) |
+| swift-protobuf-test-conformance-67177573 | evidence_only | [swift-protobuf-test-conformance-67177573.md](swift-protobuf-test-conformance-67177573.md) | [swift-protobuf-test-conformance-67177573.yaml](swift-protobuf-test-conformance-67177573.yaml) |
+| swift-sample-distributed-actors-transport-399637264 | evidence_only | [swift-sample-distributed-actors-transport-399637264.md](swift-sample-distributed-actors-transport-399637264.md) | [swift-sample-distributed-actors-transport-399637264.yaml](swift-sample-distributed-actors-transport-399637264.yaml) |
+| swift-service-context-298378310 | evidence_only | [swift-service-context-298378310.md](swift-service-context-298378310.md) | [swift-service-context-298378310.yaml](swift-service-context-298378310.yaml) |
+| swift-service-discovery-258322673 | evidence_only | [swift-service-discovery-258322673.md](swift-service-discovery-258322673.md) | [swift-service-discovery-258322673.yaml](swift-service-discovery-258322673.yaml) |
+| swift-statsd-client-189794784 | evidence_only | [swift-statsd-client-189794784.md](swift-statsd-client-189794784.md) | [swift-statsd-client-189794784.yaml](swift-statsd-client-189794784.yaml) |
+| swift-string-processing-benchmarks-778463041 | evidence_only | [swift-string-processing-benchmarks-778463041.md](swift-string-processing-benchmarks-778463041.md) | [swift-string-processing-benchmarks-778463041.yaml](swift-string-processing-benchmarks-778463041.yaml) |
+| swift-system-298424591 | evidence_only | [swift-system-298424591.md](swift-system-298424591.md) | [swift-system-298424591.yaml](swift-system-298424591.yaml) |
+| swift-system-metrics-303914782 | evidence_only | [swift-system-metrics-303914782.md](swift-system-metrics-303914782.md) | [swift-system-metrics-303914782.yaml](swift-system-metrics-303914782.yaml) |
 | swiftusd-1027849444 | evidence_only | [swiftusd-1027849444.md](swiftusd-1027849444.md) | [swiftusd-1027849444.yaml](swiftusd-1027849444.yaml) |
 | swiftusd-ast-answerer-1027849920 | evidence_only | [swiftusd-ast-answerer-1027849920.md](swiftusd-ast-answerer-1027849920.md) | [swiftusd-ast-answerer-1027849920.yaml](swiftusd-ast-answerer-1027849920.yaml) |
 | swiftusd-tests-1027849686 | evidence_only | [swiftusd-tests-1027849686.md](swiftusd-tests-1027849686.md) | [swiftusd-tests-1027849686.yaml](swiftusd-tests-1027849686.yaml) |

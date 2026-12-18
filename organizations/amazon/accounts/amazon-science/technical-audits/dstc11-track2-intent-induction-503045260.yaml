@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:09:01+00:00'
+evidence_fingerprint: bfb449d233fa93db7df4e7f5602d242d27c9febc61aa010915d04b34735833cf
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/dstc11-track2-intent-induction
+  repository_id: 503045260
+  url: https://github.com/amazon-science/dstc11-track2-intent-induction
+  description: 'DSTC 11 Track 2: Intent Induction from Conversations for Task-Oriented Dialogue'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-06T05:43:30Z'
+  stars: 49
+  readme_url: https://github.com/amazon-science/dstc11-track2-intent-induction/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ed47145437faccd51e54abe87a0161b2f2be247e
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - dstc11/validate_task_inputs.py
+  - sitod/constants.py
+  - sitod/data.py
+  repository_tree:
+    status: captured
+    sha: 3c26253817a4aa24cd85bd5d06d0cec0e97a6b39
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains data, relevant scripts and baseline code for the DSTC11 summer track on *Intent
+    Induction from Conversations for Task-Oriented Dialogue*.
+  why_used: 'DSTC 11 Track 2: Intent Induction from Conversations for Task-Oriented Dialogue'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jsonnet
+    frameworks_and_libraries: []
+    dependencies:
+    - allennlp
+    - hyperopt
+    - numpy
+    - pandas
+    - scikit-learn
+    - scipy
+    - sentence-transformers
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dstc11/validate_task_inputs.py,
+    sitod/__init__.py, sitod/constants.py, sitod/data.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/dstc11-track2-intent-induction/blob/main/README.md
+  path: README.md
+  blob_sha: ed47145437faccd51e54abe87a0161b2f2be247e
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 5951d2615f6f0e98189093c852442e18ffcf9fda
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 77865
+    Jsonnet: 9432
+- type: Git tree
+  status: captured
+  sha: 3c26253817a4aa24cd85bd5d06d0cec0e97a6b39
+  truncated: false
+- type: source_file
+  path: dstc11/validate_task_inputs.py
+  blob_sha: 296470ee3fb927a39d904fc4c8d0a8430701c1d0
+  retrieved: true
+- type: source_file
+  path: sitod/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: sitod/constants.py
+  blob_sha: 7b63044dc392f4d5865c62aeccf97d22140dc150
+  retrieved: true
+- type: source_file
+  path: sitod/data.py
+  blob_sha: 2481ada22d9b572e845562ec9d4fe5cbfdf89b70
+  retrieved: true

@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:04:05+00:00'
+evidence_fingerprint: 070def507fe22bf392efbfea4fbc5a4705326ef9a708aae876b24f932cddd624
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/dq-bart
+  repository_id: 470063308
+  url: https://github.com/amazon-science/dq-bart
+  description: 'DQ-BART: Efficient Sequence-to-Sequence Model via Joint Distillation and Quantization (ACL 2022)'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-12T21:35:29Z'
+  stars: 49
+  readme_url: https://github.com/amazon-science/dq-bart/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2f3fb0a1384c1dd6633ac08ca58910a201c9a435
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - quant/configuration_bart_quant.py
+  - quant/modeling_bart_quant.py
+  - quant/utils_quant.py
+  - run_summarization_no_trainer.py
+  repository_tree:
+    status: captured
+    sha: a4cb744292b25dc3c273818cacd2e5298c3fc27a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the authors'' implementation of the ACL 2022 paper "[DQ-BART: Efficient Sequence-to-Sequence
+    Model via Joint Distillation and Quantization](https://arxiv.org/pdf/2203.11239.pdf)."'
+  why_used: 'DQ-BART: Efficient Sequence-to-Sequence Model via Joint Distillation and Quantization (ACL 2022)'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - datasets
+    - nltk
+    - rouge_score
+    - sacrebleu
+    - setuptools
+    - tensorboard
+    - transformers
+    - wandb
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: quant/configuration_bart_quant.py,
+    quant/modeling_bart_quant.py, quant/utils_quant.py, run_summarization_no_trainer.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/dq-bart/blob/main/README.md
+  path: README.md
+  blob_sha: 2f3fb0a1384c1dd6633ac08ca58910a201c9a435
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: c8412b02b1a45cfb374c70c2299a4c73c2c0e936
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 151941
+- type: Git tree
+  status: captured
+  sha: a4cb744292b25dc3c273818cacd2e5298c3fc27a
+  truncated: false
+- type: source_file
+  path: quant/configuration_bart_quant.py
+  blob_sha: b4463d1f1ce0b2120b540e151bb9dff6bad544e8
+  retrieved: true
+- type: source_file
+  path: quant/modeling_bart_quant.py
+  blob_sha: b3419efa2572eb228658fe8c76191cc249b750fc
+  retrieved: true
+- type: source_file
+  path: quant/utils_quant.py
+  blob_sha: 777aba7b46d17bfa788efee08bce104eb39fc7fe
+  retrieved: true
+- type: source_file
+  path: run_summarization_no_trainer.py
+  blob_sha: 7c7fda3048bedb69a2ebad83f4a764f405b0ea35
+  retrieved: true

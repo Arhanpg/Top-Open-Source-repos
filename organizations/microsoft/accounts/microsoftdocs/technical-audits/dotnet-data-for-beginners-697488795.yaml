@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:53:01+00:00'
+evidence_fingerprint: d14b3748e31ab59da87ffe83eb398a1d56afbed50ccff7c275ea081df9883d88
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/dotnet-data-for-beginners
+  repository_id: 697488795
+  url: https://github.com/MicrosoftDocs/dotnet-data-for-beginners
+  description: Materials for .NET Data for Beginners video series
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-07T18:24:44Z'
+  stars: 2
+  readme_url: https://github.com/MicrosoftDocs/dotnet-data-for-beginners/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 238c8113e3034895c20bdf81e772ad9d11270139
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - .devcontainer/scripts/installSQLtools.sh
+  - .devcontainer/scripts/postCreateCommand.sh
+  repository_tree:
+    status: captured
+    sha: b1b8b769e09dd05421ebf465fc0483312a175d29
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: Materials for .NET Data for Beginners video series
+  core_features: []
+  technology_stack:
+    languages:
+    - Cypher
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .devcontainer/scripts/installSQLtools.sh,
+    .devcontainer/scripts/postCreateCommand.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/dotnet-data-for-beginners/blob/main/README.md
+  path: README.md
+  blob_sha: 238c8113e3034895c20bdf81e772ad9d11270139
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 545deb4460134e7990fc462a23df36084f9e4420
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cypher: 60786
+    Shell: 2170
+    Dockerfile: 1019
+- type: Git tree
+  status: captured
+  sha: b1b8b769e09dd05421ebf465fc0483312a175d29
+  truncated: false
+- type: source_file
+  path: .devcontainer/scripts/installSQLtools.sh
+  blob_sha: 99d7a3c250c62ac5a0ac458c6af7fe2f8248c680
+  retrieved: true
+- type: source_file
+  path: .devcontainer/scripts/postCreateCommand.sh
+  blob_sha: 8afa3d5851137cf9941928a59658599fafa57a30
+  retrieved: true

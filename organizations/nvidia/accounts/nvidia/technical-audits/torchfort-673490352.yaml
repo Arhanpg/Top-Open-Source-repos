@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:58:14+00:00'
+evidence_fingerprint: 75cd4a5e6d2b8b81ddf7280b1d6168eaeea9ee0fb6b86cc7ef745475743328d9
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/TorchFort
+  repository_id: 673490352
+  url: https://github.com/NVIDIA/TorchFort
+  description: An Online Deep Learning Interface for HPC programs on NVIDIA GPUs
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-19T11:46:51Z'
+  stars: 201
+  readme_url: https://github.com/NVIDIA/TorchFort/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a0a1c4055c7bb9055c7e28350b6bf2c3dffb3efb
+  manifest_paths:
+  - CMakeLists.txt
+  - requirements.txt
+  - docker/Dockerfile
+  - docs/Makefile
+  - docs/requirements.txt
+  - tests/general/CMakeLists.txt
+  source_files_inspected:
+  - src/csrc/cuda_wrap.cpp
+  - src/csrc/distributed.cpp
+  - src/csrc/include/internal/base_loss.h
+  - src/csrc/include/internal/base_lr_scheduler.h
+  repository_tree:
+    status: captured
+    sha: 6d9849ca8a4e41f1dd71ebc6bf29595536db09ff
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An Online Deep Learning Interface for HPC programs on NVIDIA GPUs
+  why_used: An Online Deep Learning Interface for HPC programs on NVIDIA GPUs
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Fortran
+    - C
+    - CMake
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - breathe
+    - matplotlib
+    - moviepy
+    - pygame
+    - ruamel-yaml
+    - sphinx
+    - sphinx-fortran
+    - sphinx-tabs
+    - sphinx_rtd_theme
+    - torch
+    - wandb
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/csrc/cuda_wrap.cpp,
+    src/csrc/distributed.cpp, src/csrc/include/internal/base_loss.h, src/csrc/include/internal/base_lr_scheduler.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/TorchFort/blob/master/README.md
+  path: README.md
+  blob_sha: a0a1c4055c7bb9055c7e28350b6bf2c3dffb3efb
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 9884f21d5a2d574db5e41f9cfb1c1debeb6bea17
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: be9c6db541b7830ea61a54473cd6e8d58d803017
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 443c8dd94f69ca8c25efbfd6a52417997b2fc754
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: efbc2fbd285dc85fdaaf6bc0217ee1d3199dc8fd
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 2ccd9d956bb2cda78eccef4cfc10beada6e69b1d
+  retrieved: true
+- type: manifest
+  path: tests/general/CMakeLists.txt
+  blob_sha: 3babdf5bc5168b2044a513c288d6a595ed009eab
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 670990
+    Fortran: 382404
+    C: 67798
+    CMake: 20619
+    Python: 11684
+    Dockerfile: 2676
+- type: Git tree
+  status: captured
+  sha: 6d9849ca8a4e41f1dd71ebc6bf29595536db09ff
+  truncated: false
+- type: source_file
+  path: src/csrc/cuda_wrap.cpp
+  blob_sha: b058dabd10f11427cc0dfc0a8913d1047ab40bcb
+  retrieved: true
+- type: source_file
+  path: src/csrc/distributed.cpp
+  blob_sha: 352a8cca8a2a00e82da41154f7c90472dc4a9cff
+  retrieved: true
+- type: source_file
+  path: src/csrc/include/internal/base_loss.h
+  blob_sha: 85dddefaf5ba53e68f0fb219a8fb2160b0c973ff
+  retrieved: true
+- type: source_file
+  path: src/csrc/include/internal/base_lr_scheduler.h
+  blob_sha: 50d5a392fc0eb4b359f6c10398ddbb8ea02bf0e8
+  retrieved: true

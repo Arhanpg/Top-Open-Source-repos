@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:55:01+00:00'
+evidence_fingerprint: 2f3a519705b6f90d803603d7d404a0abd2324d9ead501c23b9ec46e4ab4740b0
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-sample-distributed-actors-transport
+  repository_id: 399637264
+  url: https://github.com/apple/swift-sample-distributed-actors-transport
+  description: Distributed actors transport example, for feature review
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-03T01:13:26Z'
+  stars: 101
+  readme_url: https://github.com/apple/swift-sample-distributed-actors-transport/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ce9bf6bb56a452715cd1ade4eebcaede4eec38e5
+  manifest_paths: []
+  source_files_inspected:
+  - DistributedSampleHTTP/Package.swift
+  - DistributedSampleHTTP/Plugins/FishyActorTransportPlugin/FishyPlugin.swift
+  - DistributedSampleHTTP/Sources/DistributedSampleHTTP/_locks.swift
+  - DistributedSampleHTTP/Sources/DistributedSampleHTTP/HTTPActorSystem+Server.swift
+  repository_tree:
+    status: captured
+    sha: 29b16a9124c45412b67e5f983edc2c5b7c5a3895
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Sample application showcasing a simplistic DistributedActorSystem implementation, associated with distributed
+    actor language evolution proposal.
+  why_used: Distributed actors transport example, for feature review
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: DistributedSampleHTTP/Package.swift,
+    DistributedSampleHTTP/Plugins/FishyActorTransportPlugin/FishyPlugin.swift, DistributedSampleHTTP/Sources/DistributedSampleHTTP/_locks.swift,
+    DistributedSampleHTTP/Sources/DistributedSampleHTTP/HTTPActorSystem+Server.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-sample-distributed-actors-transport/blob/main/README.md
+  path: README.md
+  blob_sha: ce9bf6bb56a452715cd1ade4eebcaede4eec38e5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 60535
+- type: Git tree
+  status: captured
+  sha: 29b16a9124c45412b67e5f983edc2c5b7c5a3895
+  truncated: false
+- type: source_file
+  path: DistributedSampleHTTP/Package.swift
+  blob_sha: 88ee8c8d9400029700733b18909f4abc87aefbfa
+  retrieved: true
+- type: source_file
+  path: DistributedSampleHTTP/Plugins/FishyActorTransportPlugin/FishyPlugin.swift
+  blob_sha: 3fc2e8db6103761a2b556d6a351d0b65cb2094e4
+  retrieved: true
+- type: source_file
+  path: DistributedSampleHTTP/Sources/DistributedSampleHTTP/_locks.swift
+  blob_sha: 638ad0bf18497df1ef064ddb68038dc39139a9aa
+  retrieved: true
+- type: source_file
+  path: DistributedSampleHTTP/Sources/DistributedSampleHTTP/HTTPActorSystem+Server.swift
+  blob_sha: 2ff2f19f81b193dcd26c03cfa54bc83b8b7a58bb
+  retrieved: true

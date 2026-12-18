@@ -1,11 +1,11 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-17T19:37:17+00:00
+Updated: 2026-12-18T00:10:04+00:00
 
 ## Status counts
 
-- evidence_only: 177
-- insufficient_evidence: 2
+- evidence_only: 187
+- insufficient_evidence: 3
 
 ## Repository dossiers
 
@@ -163,6 +163,17 @@ Updated: 2026-12-17T19:37:17+00:00
 | artifact-registry-yum-plugin-344195440 | evidence_only | [artifact-registry-yum-plugin-344195440.md](artifact-registry-yum-plugin-344195440.md) | [artifact-registry-yum-plugin-344195440.yaml](artifact-registry-yum-plugin-344195440.yaml) |
 | asl-ml-immersion-271800973 | evidence_only | [asl-ml-immersion-271800973.md](asl-ml-immersion-271800973.md) | [asl-ml-immersion-271800973.yaml](asl-ml-immersion-271800973.yaml) |
 | asm-user-auth-337493518 | evidence_only | [asm-user-auth-337493518.md](asm-user-auth-337493518.md) | [asm-user-auth-337493518.yaml](asm-user-auth-337493518.yaml) |
+| aspnet-docker-45055463 | evidence_only | [aspnet-docker-45055463.md](aspnet-docker-45055463.md) | [aspnet-docker-45055463.yaml](aspnet-docker-45055463.yaml) |
+| assured-workloads-terraform-793800645 | evidence_only | [assured-workloads-terraform-793800645.md](assured-workloads-terraform-793800645.md) | [assured-workloads-terraform-793800645.yaml](assured-workloads-terraform-793800645.yaml) |
+| auto-data-tokenize-326861102 | evidence_only | [auto-data-tokenize-326861102.md](auto-data-tokenize-326861102.md) | [auto-data-tokenize-326861102.yaml](auto-data-tokenize-326861102.yaml) |
+| automating-zync-renders-103424458 | evidence_only | [automating-zync-renders-103424458.md](automating-zync-renders-103424458.md) | [automating-zync-renders-103424458.yaml](automating-zync-renders-103424458.yaml) |
+| automl-translation-tools-149812645 | evidence_only | [automl-translation-tools-149812645.md](automl-translation-tools-149812645.md) | [automl-translation-tools-149812645.yaml](automl-translation-tools-149812645.yaml) |
+| automlops-585676969 | evidence_only | [automlops-585676969.md](automlops-585676969.md) | [automlops-585676969.yaml](automlops-585676969.yaml) |
+| autonetdeploy-multicloudvpn-103712667 | evidence_only | [autonetdeploy-multicloudvpn-103712667.md](autonetdeploy-multicloudvpn-103712667.md) | [autonetdeploy-multicloudvpn-103712667.yaml](autonetdeploy-multicloudvpn-103712667.yaml) |
+| autonetdeploy-startup-103712550 | evidence_only | [autonetdeploy-startup-103712550.md](autonetdeploy-startup-103712550.md) | [autonetdeploy-startup-103712550.yaml](autonetdeploy-startup-103712550.yaml) |
+| autopilot-cost-calculator-690501965 | evidence_only | [autopilot-cost-calculator-690501965.md](autopilot-cost-calculator-690501965.md) | [autopilot-cost-calculator-690501965.yaml](autopilot-cost-calculator-690501965.yaml) |
+| autosharding-1296793546 | insufficient_evidence | [autosharding-1296793546.md](autosharding-1296793546.md) | [autosharding-1296793546.yaml](autosharding-1296793546.yaml) |
+| avocano-530876337 | evidence_only | [avocano-530876337.md](avocano-530876337.md) | [avocano-530876337.yaml](avocano-530876337.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |
 | bq-otel-exporter-1438789232 | evidence_only | [bq-otel-exporter-1438789232.md](bq-otel-exporter-1438789232.md) | [bq-otel-exporter-1438789232.yaml](bq-otel-exporter-1438789232.yaml) |

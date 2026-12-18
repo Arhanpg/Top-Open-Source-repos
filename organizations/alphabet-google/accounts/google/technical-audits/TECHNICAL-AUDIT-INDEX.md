@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-17T19:37:25+00:00
+Updated: 2026-12-18T00:10:05+00:00
 
 ## Status counts
 
-- evidence_only: 189
+- evidence_only: 200
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -119,6 +119,17 @@ Updated: 2026-12-17T19:37:25+00:00
 | android-arscblamer-55993624 | evidence_only | [android-arscblamer-55993624.md](android-arscblamer-55993624.md) | [android-arscblamer-55993624.yaml](android-arscblamer-55993624.yaml) |
 | android-auto-companion-android-415118653 | evidence_only | [android-auto-companion-android-415118653.md](android-auto-companion-android-415118653.md) | [android-auto-companion-android-415118653.yaml](android-auto-companion-android-415118653.yaml) |
 | android-auto-companion-app-468166326 | evidence_only | [android-auto-companion-app-468166326.md](android-auto-companion-app-468166326.md) | [android-auto-companion-app-468166326.yaml](android-auto-companion-app-468166326.yaml) |
+| android-auto-companion-calendarsync-ios-553773776 | evidence_only | [android-auto-companion-calendarsync-ios-553773776.md](android-auto-companion-calendarsync-ios-553773776.md) | [android-auto-companion-calendarsync-ios-553773776.yaml](android-auto-companion-calendarsync-ios-553773776.yaml) |
+| android-auto-companion-ios-404867506 | evidence_only | [android-auto-companion-ios-404867506.md](android-auto-companion-ios-404867506.md) | [android-auto-companion-ios-404867506.yaml](android-auto-companion-ios-404867506.yaml) |
+| android-beat-1091478393 | evidence_only | [android-beat-1091478393.md](android-beat-1091478393.md) | [android-beat-1091478393.yaml](android-beat-1091478393.yaml) |
+| android-chrono-tz-1206089016 | evidence_only | [android-chrono-tz-1206089016.md](android-chrono-tz-1206089016.md) | [android-chrono-tz-1206089016.yaml](android-chrono-tz-1206089016.yaml) |
+| android-classyshark-44109745 | evidence_only | [android-classyshark-44109745.md](android-classyshark-44109745.md) | [android-classyshark-44109745.yaml](android-classyshark-44109745.yaml) |
+| android-cuttlefish-114161859 | evidence_only | [android-cuttlefish-114161859.md](android-cuttlefish-114161859.md) | [android-cuttlefish-114161859.yaml](android-cuttlefish-114161859.yaml) |
+| android-cuttlefish-authentication-406093270 | evidence_only | [android-cuttlefish-authentication-406093270.md](android-cuttlefish-authentication-406093270.md) | [android-cuttlefish-authentication-406093270.yaml](android-cuttlefish-authentication-406093270.yaml) |
+| android-emulator-container-scripts-202366095 | evidence_only | [android-emulator-container-scripts-202366095.md](android-emulator-container-scripts-202366095.md) | [android-emulator-container-scripts-202366095.yaml](android-emulator-container-scripts-202366095.yaml) |
+| android-emulator-hypervisor-driver-221078443 | evidence_only | [android-emulator-hypervisor-driver-221078443.md](android-emulator-hypervisor-driver-221078443.md) | [android-emulator-hypervisor-driver-221078443.yaml](android-emulator-hypervisor-driver-221078443.yaml) |
+| android-emulator-m1-preview-320041071 | evidence_only | [android-emulator-m1-preview-320041071.md](android-emulator-m1-preview-320041071.md) | [android-emulator-m1-preview-320041071.yaml](android-emulator-m1-preview-320041071.yaml) |
+| android-emulator-webrtc-282038929 | evidence_only | [android-emulator-webrtc-282038929.md](android-emulator-webrtc-282038929.md) | [android-emulator-webrtc-282038929.yaml](android-emulator-webrtc-282038929.yaml) |
 | androidforegroundcompat-214567896 | manual_reviewed | [androidforegroundcompat-214567896.md](androidforegroundcompat-214567896.md) | [androidforegroundcompat-214567896.yaml](androidforegroundcompat-214567896.yaml) |
 | appspeedindex-27512198 | evidence_only | [appspeedindex-27512198.md](appspeedindex-27512198.md) | [appspeedindex-27512198.yaml](appspeedindex-27512198.yaml) |
 | appupdatetrackerlib-51965847 | evidence_only | [appupdatetrackerlib-51965847.md](appupdatetrackerlib-51965847.md) | [appupdatetrackerlib-51965847.yaml](appupdatetrackerlib-51965847.yaml) |

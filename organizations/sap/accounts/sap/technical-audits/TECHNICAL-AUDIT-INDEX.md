@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-17T19:37:15+00:00
+Updated: 2026-12-18T00:10:06+00:00
 
 ## Status counts
 
-- evidence_only: 113
+- evidence_only: 116
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -128,6 +128,9 @@ Updated: 2026-12-17T19:37:15+00:00
 | fundamental-styles-187018040 | evidence_only | [fundamental-styles-187018040.md](fundamental-styles-187018040.md) | [fundamental-styles-187018040.yaml](fundamental-styles-187018040.yaml) |
 | generative-ai-toolkit-for-sap-hana-cloud-859137927 | evidence_only | [generative-ai-toolkit-for-sap-hana-cloud-859137927.md](generative-ai-toolkit-for-sap-hana-cloud-859137927.md) | [generative-ai-toolkit-for-sap-hana-cloud-859137927.yaml](generative-ai-toolkit-for-sap-hana-cloud-859137927.yaml) |
 | gigya-android-sdk-217290961 | evidence_only | [gigya-android-sdk-217290961.md](gigya-android-sdk-217290961.md) | [gigya-android-sdk-217290961.yaml](gigya-android-sdk-217290961.yaml) |
+| gigya-dotnet-sdk-217292090 | evidence_only | [gigya-dotnet-sdk-217292090.md](gigya-dotnet-sdk-217292090.md) | [gigya-dotnet-sdk-217292090.yaml](gigya-dotnet-sdk-217292090.yaml) |
+| gigya-flutter-plugin-270628312 | evidence_only | [gigya-flutter-plugin-270628312.md](gigya-flutter-plugin-270628312.md) | [gigya-flutter-plugin-270628312.yaml](gigya-flutter-plugin-270628312.yaml) |
+| gigya-java-sdk-217291810 | evidence_only | [gigya-java-sdk-217291810.md](gigya-java-sdk-217291810.md) | [gigya-java-sdk-217291810.yaml](gigya-java-sdk-217291810.yaml) |
 | github-358244620 | evidence_only | [github-358244620.md](github-358244620.md) | [github-358244620.yaml](github-358244620.yaml) |
 | infrabox-126344645 | evidence_only | [infrabox-126344645.md](infrabox-126344645.md) | [infrabox-126344645.yaml](infrabox-126344645.yaml) |
 | infrabox-cli-129266255 | evidence_only | [infrabox-cli-129266255.md](infrabox-cli-129266255.md) | [infrabox-cli-129266255.yaml](infrabox-cli-129266255.yaml) |

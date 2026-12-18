@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:03:49+00:00'
+evidence_fingerprint: 22008bd07911d6a8999e85034b86d21f31c93d409e573ad5b9e12bfe32eaa799
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/android-emulator-hypervisor-driver
+  repository_id: 221078443
+  url: https://github.com/google/android-emulator-hypervisor-driver
+  description: null
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T16:18:02Z'
+  stars: 896
+  readme_url: https://github.com/google/android-emulator-hypervisor-driver/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9b3d9f353b79ce89622ec00982cda46f456890dd
+  manifest_paths: []
+  source_files_inspected:
+  - __asm.h
+  - aehd_main.c
+  - aehd_main.h
+  - aehd_types.h
+  repository_tree:
+    status: captured
+    sha: 22a15504628c0a22a65c95b854b6ed0c1e396b56
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Android Emulator hypervisor driver is a hypervisor to accelerate [Android Emulator][android-studio].
+    It is made by porting KVM to Windows (Windows 8.1 or later, 64bit).
+  why_used: Android Emulator hypervisor driver is a hypervisor to accelerate [Android Emulator][android-studio].
+    It is made by porting KVM to Windows (Windows 8.1 or later, 64bit).
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Assembly
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __asm.h, aehd_main.c,
+    aehd_main.h, aehd_types.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/android-emulator-hypervisor-driver/blob/master/README.md
+  path: README.md
+  blob_sha: 9b3d9f353b79ce89622ec00982cda46f456890dd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 1471509
+    Assembly: 59227
+    Shell: 688
+- type: Git tree
+  status: captured
+  sha: 22a15504628c0a22a65c95b854b6ed0c1e396b56
+  truncated: false
+- type: source_file
+  path: __asm.h
+  blob_sha: c288c80c83e99f2a6a9f5e460712c5fb7eabfb2a
+  retrieved: true
+- type: source_file
+  path: aehd_main.c
+  blob_sha: 6a9ef28b6f0d8317ae919c60062ae365057ad706
+  retrieved: true
+- type: source_file
+  path: aehd_main.h
+  blob_sha: f97d3c9f136684536f509da1fd09915068d856f6
+  retrieved: true
+- type: source_file
+  path: aehd_types.h
+  blob_sha: 9e8084cdeb2125eb6945404c2b830e2ea39cf792
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-17T19:37:24+00:00
+Updated: 2026-12-18T00:10:08+00:00
 
 ## Status counts
 
-- evidence_only: 175
+- evidence_only: 185
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -167,6 +167,16 @@ Updated: 2026-12-17T19:37:24+00:00
 | ance-269444008 | evidence_only | [ance-269444008.md](ance-269444008.md) | [ance-269444008.yaml](ance-269444008.yaml) |
 | andor-1383063073 | evidence_only | [andor-1383063073.md](andor-1383063073.md) | [andor-1383063073.yaml](andor-1383063073.yaml) |
 | angara-50737436 | evidence_only | [angara-50737436.md](angara-50737436.md) | [angara-50737436.yaml](angara-50737436.yaml) |
+| angara-chart-51010656 | evidence_only | [angara-chart-51010656.md](angara-chart-51010656.md) | [angara-chart-51010656.yaml](angara-chart-51010656.yaml) |
+| angara-flow-55406720 | evidence_only | [angara-flow-55406720.md](angara-flow-55406720.md) | [angara-flow-55406720.yaml](angara-flow-55406720.yaml) |
+| angara-serialization-50031013 | evidence_only | [angara-serialization-50031013.md](angara-serialization-50031013.md) | [angara-serialization-50031013.yaml](angara-serialization-50031013.yaml) |
+| angara-statistics-47690497 | evidence_only | [angara-statistics-47690497.md](angara-statistics-47690497.md) | [angara-statistics-47690497.yaml](angara-statistics-47690497.yaml) |
+| angara-table-51010410 | evidence_only | [angara-table-51010410.md](angara-table-51010410.md) | [angara-table-51010410.yaml](angara-table-51010410.yaml) |
+| angularlanguageserviceextfeedback-282013237 | evidence_only | [angularlanguageserviceextfeedback-282013237.md](angularlanguageserviceextfeedback-282013237.md) | [angularlanguageserviceextfeedback-282013237.yaml](angularlanguageserviceextfeedback-282013237.yaml) |
+| annotation-factory-173034507 | evidence_only | [annotation-factory-173034507.md](annotation-factory-173034507.md) | [annotation-factory-173034507.yaml](annotation-factory-173034507.yaml) |
+| ansiblelabs-186868787 | evidence_only | [ansiblelabs-186868787.md](ansiblelabs-186868787.md) | [ansiblelabs-186868787.yaml](ansiblelabs-186868787.yaml) |
+| anthropomorphicintelligence-1011799763 | evidence_only | [anthropomorphicintelligence-1011799763.md](anthropomorphicintelligence-1011799763.md) | [anthropomorphicintelligence-1011799763.yaml](anthropomorphicintelligence-1011799763.yaml) |
+| antissrf-1130032346 | evidence_only | [antissrf-1130032346.md](antissrf-1130032346.md) | [antissrf-1130032346.yaml](antissrf-1130032346.yaml) |
 | anz2026ppbootcamp-1337882981 | evidence_only | [anz2026ppbootcamp-1337882981.md](anz2026ppbootcamp-1337882981.md) | [anz2026ppbootcamp-1337882981.yaml](anz2026ppbootcamp-1337882981.yaml) |
 | aocoptimizer-jl-943227341 | evidence_only | [aocoptimizer-jl-943227341.md](aocoptimizer-jl-943227341.md) | [aocoptimizer-jl-943227341.yaml](aocoptimizer-jl-943227341.yaml) |
 | apron-635973409 | evidence_only | [apron-635973409.md](apron-635973409.md) | [apron-635973409.yaml](apron-635973409.yaml) |

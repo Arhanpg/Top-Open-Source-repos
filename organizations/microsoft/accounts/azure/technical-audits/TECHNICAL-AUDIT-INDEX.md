@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-17T19:37:15+00:00
+Updated: 2026-12-18T00:10:02+00:00
 
 ## Status counts
 
-- evidence_only: 171
+- evidence_only: 181
 
 ## Repository dossiers
 
@@ -143,11 +143,13 @@ Updated: 2026-12-17T19:37:15+00:00
 | azure-extended-zones-1157388458 | evidence_only | [azure-extended-zones-1157388458.md](azure-extended-zones-1157388458.md) | [azure-extended-zones-1157388458.yaml](azure-extended-zones-1157388458.yaml) |
 | azure-extensionremoval-tool-858050218 | evidence_only | [azure-extensionremoval-tool-858050218.md](azure-extensionremoval-tool-858050218.md) | [azure-extensionremoval-tool-858050218.yaml](azure-extensionremoval-tool-858050218.yaml) |
 | azure-functions-55558713 | evidence_only | [azure-functions-55558713.md](azure-functions-55558713.md) | [azure-functions-55558713.yaml](azure-functions-55558713.yaml) |
+| azure-functions-mongodb-extension-893889964 | evidence_only | [azure-functions-mongodb-extension-893889964.md](azure-functions-mongodb-extension-893889964.md) | [azure-functions-mongodb-extension-893889964.yaml](azure-functions-mongodb-extension-893889964.yaml) |
 | azure-governance-visualizer-618521509 | evidence_only | [azure-governance-visualizer-618521509.md](azure-governance-visualizer-618521509.md) | [azure-governance-visualizer-618521509.yaml](azure-governance-visualizer-618521509.yaml) |
 | azure-governance-visualizer-accelerator-635679100 | evidence_only | [azure-governance-visualizer-accelerator-635679100.md](azure-governance-visualizer-accelerator-635679100.md) | [azure-governance-visualizer-accelerator-635679100.yaml](azure-governance-visualizer-accelerator-635679100.yaml) |
 | azure-hacks-872827218 | evidence_only | [azure-hacks-872827218.md](azure-hacks-872827218.md) | [azure-hacks-872827218.yaml](azure-hacks-872827218.yaml) |
 | azure-iot-security-178156530 | evidence_only | [azure-iot-security-178156530.md](azure-iot-security-178156530.md) | [azure-iot-security-178156530.yaml](azure-iot-security-178156530.yaml) |
 | azure-iot-security-agent-cs-178157165 | evidence_only | [azure-iot-security-agent-cs-178157165.md](azure-iot-security-agent-cs-178157165.md) | [azure-iot-security-agent-cs-178157165.yaml](azure-iot-security-agent-cs-178157165.yaml) |
+| azure-kusto-opentelemetry-demo-616650629 | evidence_only | [azure-kusto-opentelemetry-demo-616650629.md](azure-kusto-opentelemetry-demo-616650629.md) | [azure-kusto-opentelemetry-demo-616650629.yaml](azure-kusto-opentelemetry-demo-616650629.yaml) |
 | azure-kusto-render-732627360 | evidence_only | [azure-kusto-render-732627360.md](azure-kusto-render-732627360.md) | [azure-kusto-render-732627360.yaml](azure-kusto-render-732627360.yaml) |
 | azure-landing-zones-722211383 | evidence_only | [azure-landing-zones-722211383.md](azure-landing-zones-722211383.md) | [azure-landing-zones-722211383.yaml](azure-landing-zones-722211383.yaml) |
 | azure-landing-zones-library-764046303 | evidence_only | [azure-landing-zones-library-764046303.md](azure-landing-zones-library-764046303.md) | [azure-landing-zones-library-764046303.yaml](azure-landing-zones-library-764046303.yaml) |
@@ -158,6 +160,7 @@ Updated: 2026-12-17T19:37:15+00:00
 | azure-maps-style-editor-516520044 | evidence_only | [azure-maps-style-editor-516520044.md](azure-maps-style-editor-516520044.md) | [azure-maps-style-editor-516520044.yaml](azure-maps-style-editor-516520044.yaml) |
 | azure-migration-guidance-177838332 | evidence_only | [azure-migration-guidance-177838332.md](azure-migration-guidance-177838332.md) | [azure-migration-guidance-177838332.yaml](azure-migration-guidance-177838332.yaml) |
 | azure-ml-interpretability-2020-263697929 | evidence_only | [azure-ml-interpretability-2020-263697929.md](azure-ml-interpretability-2020-263697929.md) | [azure-ml-interpretability-2020-263697929.yaml](azure-ml-interpretability-2020-263697929.yaml) |
+| azure-mobile-123229300 | evidence_only | [azure-mobile-123229300.md](azure-mobile-123229300.md) | [azure-mobile-123229300.yaml](azure-mobile-123229300.yaml) |
 | azure-monitor-for-sap-solutions-preview-460419973 | evidence_only | [azure-monitor-for-sap-solutions-preview-460419973.md](azure-monitor-for-sap-solutions-preview-460419973.md) | [azure-monitor-for-sap-solutions-preview-460419973.yaml](azure-monitor-for-sap-solutions-preview-460419973.yaml) |
 | azure-network-security-215905001 | evidence_only | [azure-network-security-215905001.md](azure-network-security-215905001.md) | [azure-network-security-215905001.yaml](azure-network-security-215905001.yaml) |
 | azure-networking-590961182 | evidence_only | [azure-networking-590961182.md](azure-networking-590961182.md) | [azure-networking-590961182.yaml](azure-networking-590961182.yaml) |
@@ -172,12 +175,19 @@ Updated: 2026-12-17T19:37:15+00:00
 | azure-sentinel-notebooks-212628259 | evidence_only | [azure-sentinel-notebooks-212628259.md](azure-sentinel-notebooks-212628259.md) | [azure-sentinel-notebooks-212628259.yaml](azure-sentinel-notebooks-212628259.yaml) |
 | azure-siterecovery-934084530 | evidence_only | [azure-siterecovery-934084530.md](azure-siterecovery-934084530.md) | [azure-siterecovery-934084530.yaml](azure-siterecovery-934084530.yaml) |
 | azure-spring-apps-207249235 | evidence_only | [azure-spring-apps-207249235.md](azure-spring-apps-207249235.md) | [azure-spring-apps-207249235.yaml](azure-spring-apps-207249235.yaml) |
+| azure-standardization-guideline-502819533 | evidence_only | [azure-standardization-guideline-502819533.md](azure-standardization-guideline-502819533.md) | [azure-standardization-guideline-502819533.yaml](azure-standardization-guideline-502819533.yaml) |
 | azure-tdsp-projecttemplate-67831444 | evidence_only | [azure-tdsp-projecttemplate-67831444.md](azure-tdsp-projecttemplate-67831444.md) | [azure-tdsp-projecttemplate-67831444.yaml](azure-tdsp-projecttemplate-67831444.yaml) |
 | azure-tdsp-utilities-67831414 | evidence_only | [azure-tdsp-utilities-67831414.md](azure-tdsp-utilities-67831414.md) | [azure-tdsp-utilities-67831414.yaml](azure-tdsp-utilities-67831414.yaml) |
 | azure-verified-modules-660211576 | evidence_only | [azure-verified-modules-660211576.md](azure-verified-modules-660211576.md) | [azure-verified-modules-660211576.yaml](azure-verified-modules-660211576.yaml) |
 | azure-verified-modules-grept-716896931 | evidence_only | [azure-verified-modules-grept-716896931.md](azure-verified-modules-grept-716896931.md) | [azure-verified-modules-grept-716896931.yaml](azure-verified-modules-grept-716896931.yaml) |
+| azure-vpn-config-samples-45061975 | evidence_only | [azure-vpn-config-samples-45061975.md](azure-vpn-config-samples-45061975.md) | [azure-vpn-config-samples-45061975.yaml](azure-vpn-config-samples-45061975.yaml) |
 | azure-websites-migration-tool-34143376 | evidence_only | [azure-websites-migration-tool-34143376.md](azure-websites-migration-tool-34143376.md) | [azure-websites-migration-tool-34143376.yaml](azure-websites-migration-tool-34143376.yaml) |
 | azure-workload-backup-troubleshooting-scripts-394279052 | evidence_only | [azure-workload-backup-troubleshooting-scripts-394279052.md](azure-workload-backup-troubleshooting-scripts-394279052.md) | [azure-workload-backup-troubleshooting-scripts-394279052.yaml](azure-workload-backup-troubleshooting-scripts-394279052.yaml) |
+| azure2azuretk-926536350 | evidence_only | [azure2azuretk-926536350.md](azure2azuretk-926536350.md) | [azure2azuretk-926536350.yaml](azure2azuretk-926536350.yaml) |
+| azuread-app-docs-75440277 | evidence_only | [azuread-app-docs-75440277.md](azuread-app-docs-75440277.md) | [azuread-app-docs-75440277.yaml](azuread-app-docs-75440277.yaml) |
+| azuread-appsecretmanager-401439285 | evidence_only | [azuread-appsecretmanager-401439285.md](azuread-appsecretmanager-401439285.md) | [azuread-appsecretmanager-401439285.yaml](azuread-appsecretmanager-401439285.yaml) |
+| azuread-byoa-provisioning-samples-41886782 | evidence_only | [azuread-byoa-provisioning-samples-41886782.md](azuread-byoa-provisioning-samples-41886782.md) | [azuread-byoa-provisioning-samples-41886782.yaml](azuread-byoa-provisioning-samples-41886782.yaml) |
+| azureaifoundryprivatepreviews-943568880 | evidence_only | [azureaifoundryprivatepreviews-943568880.md](azureaifoundryprivatepreviews-943568880.md) | [azureaifoundryprivatepreviews-943568880.yaml](azureaifoundryprivatepreviews-943568880.yaml) |
 | azverify-1198321564 | evidence_only | [azverify-1198321564.md](azverify-1198321564.md) | [azverify-1198321564.yaml](azverify-1198321564.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

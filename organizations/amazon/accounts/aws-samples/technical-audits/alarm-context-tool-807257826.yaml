@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:57:01+00:00'
+evidence_fingerprint: 5845ea894cc0f2aa1aedc7b730a0783e32693fb672189c1053fdb8dbbb9ccde3
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/alarm-context-tool
+  repository_id: 807257826
+  url: https://github.com/aws-samples/alarm-context-tool
+  description: The Alarm Context Tool (ACT) enhances AWS CloudWatch Alarms by providing additional context to aid
+    in troubleshooting and analysis.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-04T14:39:22Z'
+  stars: 35
+  readme_url: https://github.com/aws-samples/alarm-context-tool/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5b5607f4892d6cb01d924d1c19b16665874a37ce
+  manifest_paths:
+  - dependencies_layer/requirements.txt
+  source_files_inspected:
+  - alarm_context_tool/api_gateway_handler.py
+  - alarm_context_tool/application_elb_handler.py
+  - alarm_context_tool/dynamodb_handler.py
+  - alarm_context_tool/ec2_handler.py
+  repository_tree:
+    status: captured
+    sha: 0b2aa48e15ac01e5928391b6c80a4205c52c334e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Alarm Context Tool (ACT) enhances AWS CloudWatch Alarms by providing additional context to aid in
+    troubleshooting and analysis. By leveraging AWS services such as Lambda, CloudWatch, X-Ray, and Amazon Bedrock,
+    this solution aggregates and analyzes metrics, logs, and traces to generate meaningful insights. Using generative
+    AI capabilities from Amazon Bedrock, it summarizes findings, identifies potential root causes, and offers relevant
+    documentation links to help operators resolve issues more efficiently. The implementation is designed for easy
+    deployment and integration into existing observability pipelines, significantly reducing response times and
+    improving root cause analysis.
+  why_used: The Alarm Context Tool (ACT) enhances AWS CloudWatch Alarms by providing additional context to aid in
+    troubleshooting and analysis.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - boto3
+    - cfn_flip
+    - dnspython
+    - markdown
+    - pandas
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: alarm_context_tool/api_gateway_handler.py,
+    alarm_context_tool/application_elb_handler.py, alarm_context_tool/dynamodb_handler.py, alarm_context_tool/ec2_handler.py'
+  setup_and_usage:
+  - 'Usage: Once deployed, the Lambda function will be triggered by SNS topics subscribed to CloudWatch Alarms.
+    The function will enhance the alarm message with additional context such as related metrics, logs, and traces.
+    It uses Amazon Bedrock to analyze the gathered data and generate actionable insights.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/alarm-context-tool/blob/main/README.md
+  path: README.md
+  blob_sha: 5b5607f4892d6cb01d924d1c19b16665874a37ce
+  retrieved: true
+- type: manifest
+  path: dependencies_layer/requirements.txt
+  blob_sha: 1ea447d0a955c7a671e663c74dead8c2a77acb1b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 318121
+- type: Git tree
+  status: captured
+  sha: 0b2aa48e15ac01e5928391b6c80a4205c52c334e
+  truncated: false
+- type: source_file
+  path: alarm_context_tool/api_gateway_handler.py
+  blob_sha: d997e9a06af6f5744ddc17fa775e478a88896822
+  retrieved: true
+- type: source_file
+  path: alarm_context_tool/application_elb_handler.py
+  blob_sha: 9c83a780a3c874114acb98a46d4c175ef46ca495
+  retrieved: true
+- type: source_file
+  path: alarm_context_tool/dynamodb_handler.py
+  blob_sha: 26fffdd4ea9e2c60e27abf50b2fa61e138def5df
+  retrieved: true
+- type: source_file
+  path: alarm_context_tool/ec2_handler.py
+  blob_sha: 49ac757656cd76c0632a402b997693f497edff5e
+  retrieved: true

@@ -1,0 +1,159 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:53:25+00:00'
+evidence_fingerprint: 82ebc02bb877c914019c362e705197848efc37b2b7a62efc4fa294a4dc521d26
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/leanix-report-coffeewheel
+  repository_id: 148311647
+  url: https://github.com/SAP-samples/leanix-report-coffeewheel
+  description: null
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-16T08:34:24Z'
+  stars: 0
+  readme_url: https://github.com/SAP-samples/leanix-report-coffeewheel/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ed8d83b6450fb6e3e35ab998e7e7b4d15ca65aec
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - config/index.js
+  - src/main.js
+  - src/plugins/LeanixVuePlugin.js
+  - .eslintrc.js
+  repository_tree:
+    status: captured
+    sha: 14f16fe5838f51aa260dcdd8231e88e7741779f8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> LeanIX custom report build with Vue.js.'
+  why_used: '> LeanIX custom report build with Vue.js.'
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Vue
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@fortawesome/fontawesome-svg-core'
+    - '@fortawesome/free-solid-svg-icons'
+    - '@fortawesome/vue-fontawesome'
+    - '@leanix/reporting'
+    - autoprefixer
+    - babel-core
+    - babel-eslint
+    - babel-helper-vue-jsx-merge-props
+    - babel-loader
+    - babel-plugin-syntax-jsx
+    - babel-plugin-transform-runtime
+    - babel-plugin-transform-vue-jsx
+    - babel-preset-env
+    - babel-preset-stage-2
+    - chai
+    - chalk
+    - chance
+    - chroma-js
+    - copy-webpack-plugin
+    - cross-env
+    - css-loader
+    - d3
+    - eslint
+    - eslint-config-standard
+    - eslint-friendly-formatter
+    - eslint-loader
+    - eslint-plugin-import
+    - eslint-plugin-node
+    - eslint-plugin-promise
+    - eslint-plugin-standard
+    - eslint-plugin-vue
+    - extract-text-webpack-plugin
+    - file-loader
+    - friendly-errors-webpack-plugin
+    - html-webpack-plugin
+    - jquery
+    - jwt-decode
+    - leanix-js
+    - mocha
+    - node-notifier
+    - optimize-css-assets-webpack-plugin
+    - ora
+    - portfinder
+    - postcss-import
+    - postcss-loader
+    - postcss-url
+    - request
+    - request-promise-native
+    - rimraf
+    - semver
+    - shelljs
+    - stylus
+    - stylus-loader
+    - sync-request
+    - tar
+    - uglifyjs-webpack-plugin
+    - url-loader
+    - vue
+    - vue-d2b
+    - vue-loader
+    - vue-style-loader
+    - vue-template-compiler
+    - webpack
+    - webpack-bundle-analyzer
+    - webpack-dev-server
+    - webpack-merge
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: config/index.js, src/main.js,
+    src/plugins/LeanixVuePlugin.js, .eslintrc.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/leanix-report-coffeewheel/blob/master/README.md
+  path: README.md
+  blob_sha: ed8d83b6450fb6e3e35ab998e7e7b4d15ca65aec
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 30f86bfe0d910dde7502d1319db471a597b20ad0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 34639
+    Vue: 22452
+    HTML: 390
+- type: Git tree
+  status: captured
+  sha: 14f16fe5838f51aa260dcdd8231e88e7741779f8
+  truncated: false
+- type: source_file
+  path: config/index.js
+  blob_sha: 43f7703637131886a6326be4d8badd8033b0ff80
+  retrieved: true
+- type: source_file
+  path: src/main.js
+  blob_sha: 4a1f3baaaf3436c500e975dee9dbb5d68d91fa16
+  retrieved: true
+- type: source_file
+  path: src/plugins/LeanixVuePlugin.js
+  blob_sha: bb8a374b90a2423b40fda84de6af48c9ac39dcc6
+  retrieved: true
+- type: source_file
+  path: .eslintrc.js
+  blob_sha: 621225e53ebab4e794204e78cec5f5073f94ff9a
+  retrieved: true

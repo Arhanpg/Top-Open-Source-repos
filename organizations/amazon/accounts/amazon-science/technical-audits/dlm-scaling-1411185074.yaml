@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:49:01+00:00'
+evidence_fingerprint: b0015f0fa9f539c9f32b587e4969b1aa57a3899fa3bd2da5212e58448309e245
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/dlm-scaling
+  repository_id: 1411185074
+  url: https://github.com/amazon-science/dlm-scaling
+  description: Code release for the paper Revisiting the 16x Pretraining Compute Gap between Diffusion and Autoregressive
+    Language Models
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-14T22:59:19Z'
+  stars: 5
+  readme_url: https://github.com/amazon-science/dlm-scaling/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 97ee55a2e1b83ceb6c8ac82305ada10bd851bafe
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - eval/evaluate_ar.py
+  - eval/evaluate_bd3lm.py
+  - eval/evaluate_e2d2.py
+  - eval/evaluate_mdm.py
+  repository_tree:
+    status: captured
+    sha: 32e3a829ad36023efb6174aa9c4ffce8a1f9fe4b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**TL;DR: the widely cited 16× compute gap between diffusion and autoregressive language models largely
+    reflects an outdated scaling-law protocol. Under current practice, the gap falls to between 3× and 8×.**'
+  why_used: Code release for the paper Revisiting the 16x Pretraining Compute Gap between Diffusion and Autoregressive
+    Language Models
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: eval/evaluate_ar.py,
+    eval/evaluate_bd3lm.py, eval/evaluate_e2d2.py, eval/evaluate_mdm.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/dlm-scaling/blob/main/README.md
+  path: README.md
+  blob_sha: 97ee55a2e1b83ceb6c8ac82305ada10bd851bafe
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 5445fdd55cf98aaf8cee047b1d9baa750ff1d4d7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 351273
+    Shell: 20454
+    Dockerfile: 1999
+- type: Git tree
+  status: captured
+  sha: 32e3a829ad36023efb6174aa9c4ffce8a1f9fe4b
+  truncated: false
+- type: source_file
+  path: eval/evaluate_ar.py
+  blob_sha: eaebd1af5514c4f98345307ad69a48f705626388
+  retrieved: true
+- type: source_file
+  path: eval/evaluate_bd3lm.py
+  blob_sha: 79f264be493a9eb84888ce77cf959b931b2ae15f
+  retrieved: true
+- type: source_file
+  path: eval/evaluate_e2d2.py
+  blob_sha: 2d4c1614421e31f8bef369ef725a5d1fa65924d0
+  retrieved: true
+- type: source_file
+  path: eval/evaluate_mdm.py
+  blob_sha: 4a2a3fcf893ed302522128b5fd3be94f034c3b02
+  retrieved: true

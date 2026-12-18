@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:58:53+00:00'
+evidence_fingerprint: 6f3025f0b86918813c0ac6928021c3a6777315591ce26c823f251accfe4e6fb9
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/android-cuttlefish-authentication
+  repository_id: 406093270
+  url: https://github.com/google/android-cuttlefish-authentication
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-09-13T19:20:49Z'
+  stars: 5
+  readme_url: https://github.com/google/android-cuttlefish-authentication/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 377979414b66b24f7ad160f6f233fac031d8b9c1
+  manifest_paths: []
+  source_files_inspected:
+  - src/auth_request_server.py
+  - src/nginx_config_helper.py
+  - run.py
+  repository_tree:
+    status: captured
+    sha: a5835d92e1985eda9719f3f17f03d6afa95370e9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Cuttlefish, also known as Cloud Android, is a framework for running virtual instances of Android in the
+    cloud. It is a powerful tool that can be used for framework development, vendor integration, testing, and many
+    other solutions. In the current Cuttlefish setup, the user can start up a virtual instance and serve a webpage
+    that contains the video and audio output of the virtual Android instance; the page also provides input methods
+    to allow visitor to interact with the instance.
+  why_used: Cuttlefish, also known as Cloud Android, is a framework for running virtual instances of Android in
+    the cloud. It is a powerful tool that can be used for framework development, vendor integration, testing, and
+    many other solutions. In the current Cuttlefish setup, the user can start up a virtual instance and serve a
+    webpage that contains the video and audio output of the virtual Android instance; the page also provides input
+    methods to allow visitor to interact with the instance.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/auth_request_server.py,
+    src/nginx_config_helper.py, run.py'
+  setup_and_usage:
+  - 'Installation: 1. Copy nginx/www.example.site to /etc/nginx/sites-enabled/ and modify the URL for your own domain.'
+  - 'Installation: 1. Clone this repo to the root directory of your Cuttlefish installation (for example /home/vsoc-01/).'
+  - 'Usage: Once installation is complete, you can follow these instructions.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/android-cuttlefish-authentication/blob/main/README.md
+  path: README.md
+  blob_sha: 377979414b66b24f7ad160f6f233fac031d8b9c1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 26731
+- type: Git tree
+  status: captured
+  sha: a5835d92e1985eda9719f3f17f03d6afa95370e9
+  truncated: false
+- type: source_file
+  path: src/auth_request_server.py
+  blob_sha: 3e552d4e4028da4483538ff98eb5226d50a0d90b
+  retrieved: true
+- type: source_file
+  path: src/nginx_config_helper.py
+  blob_sha: d4ca2c0765fb10e8d837c072073f55b068a4088e
+  retrieved: true
+- type: source_file
+  path: run.py
+  blob_sha: a942b903d7248d64fc90d2f6a0c06d47559334a5
+  retrieved: true

@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:54:29+00:00'
+evidence_fingerprint: 006f42fd5b3dc3caec233a49c63798a9dc3b2234e42a49b3d8dab372d47fec87
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/airflow-for-amazon-eks-blog
+  repository_id: 329416245
+  url: https://github.com/aws-samples/airflow-for-amazon-eks-blog
+  description: null
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-27T01:02:10Z'
+  stars: 10
+  readme_url: https://github.com/aws-samples/airflow-for-amazon-eks-blog/blob/master/Readme.md
+  readme_path: Readme.md
+  readme_sha: 51d285072b543c9c2c7aa4c5eaf87c910a0d4c91
+  manifest_paths:
+  - scripts/docker/Dockerfile
+  source_files_inspected:
+  - scripts/cleanup_infra.sh
+  - scripts/docker/airflow-test-env-init.sh
+  - scripts/docker/bootstrap.sh
+  - scripts/kube/deploy.sh
+  repository_tree:
+    status: captured
+    sha: 18d3a2d08dabb4366e8ca255ea1facb34e1f3761
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The setup files are copied directly from airflow's repo and modified to fit the requirements.
+  why_used: The setup files are copied directly from airflow's repo and modified to fit the requirements.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/cleanup_infra.sh,
+    scripts/docker/airflow-test-env-init.sh, scripts/docker/bootstrap.sh, scripts/kube/deploy.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/airflow-for-amazon-eks-blog/blob/master/Readme.md
+  path: Readme.md
+  blob_sha: 51d285072b543c9c2c7aa4c5eaf87c910a0d4c91
+  retrieved: true
+- type: manifest
+  path: scripts/docker/Dockerfile
+  blob_sha: 77236e74df6c8f282674e554f1051a4956a0ef76
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 20247
+    Dockerfile: 1592
+- type: Git tree
+  status: captured
+  sha: 18d3a2d08dabb4366e8ca255ea1facb34e1f3761
+  truncated: false
+- type: source_file
+  path: scripts/cleanup_infra.sh
+  blob_sha: 5ab1331a0f9de413c7107d65054caac121e8c29d
+  retrieved: true
+- type: source_file
+  path: scripts/docker/airflow-test-env-init.sh
+  blob_sha: d59d597ff930ebd929b589d4c0f2814c77d38e14
+  retrieved: true
+- type: source_file
+  path: scripts/docker/bootstrap.sh
+  blob_sha: 8dabd792defb2474e172e4587ecb4a114cda82c8
+  retrieved: true
+- type: source_file
+  path: scripts/kube/deploy.sh
+  blob_sha: 0a47a212a69493fc4399b34f400801bc8e5f12fb
+  retrieved: true

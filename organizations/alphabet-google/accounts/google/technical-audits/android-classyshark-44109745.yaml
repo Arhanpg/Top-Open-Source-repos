@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:53:49+00:00'
+evidence_fingerprint: 414cadb7a5e02839e1d14093d232b2e0870bb7398ae9198d7e4bc07c7a1bb975
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/android-classyshark
+  repository_id: 44109745
+  url: https://github.com/google/android-classyshark
+  description: Android and Java bytecode viewer
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-19T10:01:03Z'
+  stars: 7539
+  readme_url: https://github.com/google/android-classyshark/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e50094bf8686969b90c84acfa6940ece0550ad31
+  manifest_paths:
+  - ClassySharkAndroid/build.gradle
+  - ClassySharkWS/build.gradle
+  - ClassySharkAndroid/app/build.gradle
+  - Samples/SampleGradle/build.gradle
+  source_files_inspected:
+  - ClassySharkWS/src/com/google/classyshark/Main.java
+  - Samples/SampleGradle/src/main/java/Main.java
+  - ClassySharkAndroid/app/src/androidTest/java/com/google/classysharkandroid/activities/classysharkandroid/ApplicationTest.java
+  - ClassySharkAndroid/app/src/main/assets/prettify.js
+  repository_tree:
+    status: captured
+    sha: b0120146819ec7af03f61044cf525a952277ab95
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'ClassyShark is a standalone binary inspection tool for Android developers. It can reliably browse any
+    Android executable and show important info such as class interfaces and members, dex counts and dependencies.
+    ClassyShark supports multiple formats including libraries (.dex, .aar, .so), executables (.apk, .jar, .class)
+    and all Android binary XMLs: AndroidManifest, resources, layouts etc.'
+  why_used: Android and Java bytecode viewer
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ClassySharkWS/src/com/google/classyshark/Main.java,
+    Samples/SampleGradle/src/main/java/Main.java, ClassySharkAndroid/app/src/androidTest/java/com/google/classysharkandroid/activities/classysharkandroid/ApplicationTest.java,
+    ClassySharkAndroid/app/src/main/assets/prettify.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/android-classyshark/blob/master/README.md
+  path: README.md
+  blob_sha: e50094bf8686969b90c84acfa6940ece0550ad31
+  retrieved: true
+- type: manifest
+  path: ClassySharkAndroid/build.gradle
+  blob_sha: 0a74891abe0484c71003daa1b74e414ccf5455c7
+  retrieved: true
+- type: manifest
+  path: ClassySharkWS/build.gradle
+  blob_sha: 2ebea49925e4975a8b8e831048faaaea04a695dc
+  retrieved: true
+- type: manifest
+  path: ClassySharkAndroid/app/build.gradle
+  blob_sha: 49ff7bb2bef77f67c7c8a9dd2a2f5c4b65bf18e1
+  retrieved: true
+- type: manifest
+  path: Samples/SampleGradle/build.gradle
+  blob_sha: f522ab88734aafb04564e891d97b22e248e28542
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 470599
+- type: Git tree
+  status: captured
+  sha: b0120146819ec7af03f61044cf525a952277ab95
+  truncated: false
+- type: source_file
+  path: ClassySharkWS/src/com/google/classyshark/Main.java
+  blob_sha: 802aeb92d24e2ee0da0e59c258f6aee7ae0fc185
+  retrieved: true
+- type: source_file
+  path: Samples/SampleGradle/src/main/java/Main.java
+  blob_sha: dab609e8ed5e497f38466b881c0e1296859ec64b
+  retrieved: true
+- type: source_file
+  path: ClassySharkAndroid/app/src/androidTest/java/com/google/classysharkandroid/activities/classysharkandroid/ApplicationTest.java
+  blob_sha: f3bf631019ef50671a9d54418ecd62108f2297f9
+  retrieved: true
+- type: source_file
+  path: ClassySharkAndroid/app/src/main/assets/prettify.js
+  blob_sha: 7b990496dd2b7254334bcbc60a3e49a4454000a6
+  retrieved: true

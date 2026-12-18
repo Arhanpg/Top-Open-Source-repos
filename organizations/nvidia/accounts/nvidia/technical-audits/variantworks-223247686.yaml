@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:08:05+00:00'
+evidence_fingerprint: 34641b81087425912b5b6ecd1b18051a14a1b34a1535785ecb7fcd6758c4657d
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/VariantWorks
+  repository_id: 223247686
+  url: https://github.com/NVIDIA/VariantWorks
+  description: Deep Learning based variant calling toolkit - https://clara-parabricks.github.io/VariantWorks/
+  default_branch: dev-v0.1.0
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-20T18:19:38Z'
+  stars: 49
+  readme_url: https://github.com/NVIDIA/VariantWorks/blob/dev-v0.1.0/README.rst
+  readme_path: README.rst
+  readme_sha: dd7a27871ce525c0d91de9f97f6e776fdac95f3c
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  source_files_inspected:
+  - ci/checks/check_copyright.py
+  - ci/checks/style.sh
+  - ci/cpu/build.sh
+  - ci/cpu/prebuild.sh
+  repository_tree:
+    status: captured
+    sha: 425595060e0c5f4d08b9e11b200ac5ff659cae45
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: docs/source/README.rst
+  why_used: Deep Learning based variant calling toolkit - https://clara-parabricks.github.io/VariantWorks/
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - bgzip
+    - biopython
+    - h5py
+    - matplotlib
+    - nemo-toolkit
+    - numpy
+    - pandas
+    - pysam
+    - pytest
+    - pytest-depends
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci/checks/check_copyright.py,
+    ci/checks/style.sh, ci/cpu/build.sh, ci/cpu/prebuild.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/VariantWorks/blob/dev-v0.1.0/README.rst
+  path: README.rst
+  blob_sha: dd7a27871ce525c0d91de9f97f6e776fdac95f3c
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: eee0e7f13fdae7e507a0e9c261c0138b25ce4360
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: c0c95bbb1c0bed396ad026a7e1b78250589ac7ba
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: a4de0bff1812fbfd1f17622f746ab2bb18ec1ec1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 176839
+    Shell: 26116
+- type: Git tree
+  status: captured
+  sha: 425595060e0c5f4d08b9e11b200ac5ff659cae45
+  truncated: false
+- type: source_file
+  path: ci/checks/check_copyright.py
+  blob_sha: 7cdb3861fbe81efcb0aa811f515360563a3c8494
+  retrieved: true
+- type: source_file
+  path: ci/checks/style.sh
+  blob_sha: 79560079540167314541acc4e24375fb3518230e
+  retrieved: true
+- type: source_file
+  path: ci/cpu/build.sh
+  blob_sha: 853e20c10dd673a55c2a2dd0e417857a79c34bf2
+  retrieved: true
+- type: source_file
+  path: ci/cpu/prebuild.sh
+  blob_sha: 988ffcd3c460ed48d9a015d6640ec1dbcbc8e31a
+  retrieved: true

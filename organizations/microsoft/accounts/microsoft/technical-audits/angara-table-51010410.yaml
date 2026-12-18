@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:55:25+00:00'
+evidence_fingerprint: d7f0fbd7fcb66ad65c995075e8f6041e8303ecb262d782626f513583bb88062c
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Angara.Table
+  repository_id: 51010410
+  url: https://github.com/microsoft/Angara.Table
+  description: A library that contains types for table representation and operations to manipulate with tables,
+    as well as save and load them from text files such as CSV files.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-17T00:41:30Z'
+  stars: 18
+  readme_url: https://github.com/microsoft/Angara.Table/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2efecbe96e3a768dd62ed6cc69ec362bc3cd168e
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/Angara.TableJS/scripts/angara.tablejs.d.ts
+  - src/Angara.TableJS/scripts/boxPlot.js
+  - src/Angara.TableJS/scripts/MathUtils.js
+  - src/Angara.TableJS/scripts/PiesPlot.js
+  repository_tree:
+    status: captured
+    sha: f2de4ed000e4e69d2184a4555529d3fae49a7090
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Angara.Table is a .NET library that contains types for table representation and operations to manipulate
+    with tables as well as save and load them from text files such as CSV files.
+  why_used: A library that contains types for table representation and operations to manipulate with tables, as
+    well as save and load them from text files such as CSV files.
+  core_features: []
+  technology_stack:
+    languages:
+    - F#
+    - JavaScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - datatables.net-dt
+    - grunt
+    - grunt-cli
+    - grunt-contrib-clean
+    - grunt-contrib-concat
+    - grunt-contrib-copy
+    - grunt-contrib-uglify
+    - grunt-replace
+    - grunt-tsd
+    - interactive-data-display
+    - jquery
+    - npm-modernizr
+    - rx
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Angara.TableJS/scripts/angara.tablejs.d.ts,
+    src/Angara.TableJS/scripts/boxPlot.js, src/Angara.TableJS/scripts/MathUtils.js, src/Angara.TableJS/scripts/PiesPlot.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Angara.Table/blob/master/README.md
+  path: README.md
+  blob_sha: 2efecbe96e3a768dd62ed6cc69ec362bc3cd168e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 49c4241d43c34e44f26cf6d70766f8fec0857669
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    F#: 143907
+    JavaScript: 69719
+    CSS: 9285
+    HTML: 3079
+- type: Git tree
+  status: captured
+  sha: f2de4ed000e4e69d2184a4555529d3fae49a7090
+  truncated: false
+- type: source_file
+  path: src/Angara.TableJS/scripts/angara.tablejs.d.ts
+  blob_sha: 5105e411817b89c25be02c444afac5dd90db57d5
+  retrieved: true
+- type: source_file
+  path: src/Angara.TableJS/scripts/boxPlot.js
+  blob_sha: 5d145cf0f471e94156ee63353b4f3b7a6a39daa1
+  retrieved: true
+- type: source_file
+  path: src/Angara.TableJS/scripts/MathUtils.js
+  blob_sha: 5454a64b7c0f4953423c3bcb226994a3c34b8da4
+  retrieved: true
+- type: source_file
+  path: src/Angara.TableJS/scripts/PiesPlot.js
+  blob_sha: d9e23a423fc207adc245770a09bdbca85df09561
+  retrieved: true

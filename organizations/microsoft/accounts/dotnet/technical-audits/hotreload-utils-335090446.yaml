@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:05:17+00:00'
+evidence_fingerprint: 1ee0ea7b45487c83c0c11b893530f0d2912e95712c772af640aec8ff4864826d
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/hotreload-utils
+  repository_id: 335090446
+  url: https://github.com/dotnet/hotreload-utils
+  description: Utilities for .NET hot reload
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T05:03:53Z'
+  stars: 46
+  readme_url: https://github.com/dotnet/hotreload-utils/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f53ca70afacc5a56346b7ef5ff698941df0371db
+  manifest_paths: []
+  source_files_inspected:
+  - src/Common/TempDirectory.cs
+  - src/hotreload-delta-gen/example/TestClass.cs
+  - src/hotreload-delta-gen/example/TestClass_v1.cs
+  - src/hotreload-delta-gen/example/TestClass_v2.cs
+  repository_tree:
+    status: captured
+    sha: 7cf87fdfb51d6f1140a9fef8a0e8dff008b2564d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Testing utilities for ".NET Hot Reload".
+  why_used: Utilities for .NET hot reload
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - PowerShell
+    - C#
+    - Python
+    - CMake
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Common/TempDirectory.cs,
+    src/hotreload-delta-gen/example/TestClass.cs, src/hotreload-delta-gen/example/TestClass_v1.cs, src/hotreload-delta-gen/example/TestClass_v2.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/hotreload-utils/blob/main/README.md
+  path: README.md
+  blob_sha: f53ca70afacc5a56346b7ef5ff698941df0371db
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 153423
+    PowerShell: 147386
+    C#: 60109
+    Python: 17004
+    CMake: 15510
+    Batchfile: 713
+- type: Git tree
+  status: captured
+  sha: 7cf87fdfb51d6f1140a9fef8a0e8dff008b2564d
+  truncated: false
+- type: source_file
+  path: src/Common/TempDirectory.cs
+  blob_sha: 62543590e50aed6203f27cb5ea4226b56d02d091
+  retrieved: true
+- type: source_file
+  path: src/hotreload-delta-gen/example/TestClass.cs
+  blob_sha: d59653eea3830a7a0af13d9434d9c8f8c124e9e4
+  retrieved: true
+- type: source_file
+  path: src/hotreload-delta-gen/example/TestClass_v1.cs
+  blob_sha: 394df5f61df563489b4f2f9a4a3fde260d77b5db
+  retrieved: true
+- type: source_file
+  path: src/hotreload-delta-gen/example/TestClass_v2.cs
+  blob_sha: 056cb3142a935e91353434b672701d988ad677ec
+  retrieved: true

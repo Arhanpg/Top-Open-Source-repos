@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-17T19:37:22+00:00
+Updated: 2026-12-18T00:09:58+00:00
 
 ## Status counts
 
-- evidence_only: 144
+- evidence_only: 148
 
 ## Repository dossiers
 
@@ -126,7 +126,11 @@ Updated: 2026-12-17T19:37:22+00:00
 | fsharp-29048891 | evidence_only | [fsharp-29048891.md](fsharp-29048891.md) | [fsharp-29048891.yaml](fsharp-29048891.yaml) |
 | fxdac-60377090 | evidence_only | [fxdac-60377090.md](fxdac-60377090.md) | [fxdac-60377090.yaml](fxdac-60377090.yaml) |
 | github-596679563 | evidence_only | [github-596679563.md](github-596679563.md) | [github-596679563.yaml](github-596679563.yaml) |
+| github-actions-issue-to-work-item-999107662 | evidence_only | [github-actions-issue-to-work-item-999107662.md](github-actions-issue-to-work-item-999107662.md) | [github-actions-issue-to-work-item-999107662.yaml](github-actions-issue-to-work-item-999107662.yaml) |
+| homebrew-dev-proxy-785106737 | evidence_only | [homebrew-dev-proxy-785106737.md](homebrew-dev-proxy-785106737.md) | [homebrew-dev-proxy-785106737.yaml](homebrew-dev-proxy-785106737.yaml) |
+| hotreload-utils-335090446 | evidence_only | [hotreload-utils-335090446.md](hotreload-utils-335090446.md) | [hotreload-utils-335090446.yaml](hotreload-utils-335090446.yaml) |
 | httprepl-191466073 | evidence_only | [httprepl-191466073.md](httprepl-191466073.md) | [httprepl-191466073.yaml](httprepl-191466073.yaml) |
+| icu-276446233 | evidence_only | [icu-276446233.md](icu-276446233.md) | [icu-276446233.yaml](icu-276446233.yaml) |
 | ilmerge-67747274 | evidence_only | [ilmerge-67747274.md](ilmerge-67747274.md) | [ilmerge-67747274.yaml](ilmerge-67747274.yaml) |
 | javaapidocs-147373947 | evidence_only | [javaapidocs-147373947.md](javaapidocs-147373947.md) | [javaapidocs-147373947.yaml](javaapidocs-147373947.yaml) |
 | jsapidocs-139201598 | evidence_only | [jsapidocs-139201598.md](jsapidocs-139201598.md) | [jsapidocs-139201598.yaml](jsapidocs-139201598.yaml) |

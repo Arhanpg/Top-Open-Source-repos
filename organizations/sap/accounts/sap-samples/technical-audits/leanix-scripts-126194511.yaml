@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:05:54+00:00'
+evidence_fingerprint: 76b13365af519bf007cac22e369be37a563344e27b13beb4e87161609e77d17c
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/leanix-scripts
+  repository_id: 126194511
+  url: https://github.com/SAP-samples/leanix-scripts
+  description: Scripts that capture reoccurring little tasks with help of the LeanIX APIs
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-16T08:58:54Z'
+  stars: 32
+  readme_url: https://github.com/SAP-samples/leanix-scripts/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f17ae99e00cc1c11dd85cd10659ee5f430c0fec9
+  manifest_paths:
+  - diagramVsmProduct/Dockerfile
+  - querySyncLog/requirements.txt
+  - tag2attributes/setup.py
+  - timeModelSync/python/requirements.txt
+  - timeModelSync/azureFunctionApp/timeModelSync/requirements.txt
+  source_files_inspected:
+  - diagramVsmProduct/lib/drawio_diagram_generator.py
+  - diagramVsmProduct/lib/eam_api.py
+  - diagramVsmProduct/lib/layout_diagram_algorithms.py
+  repository_tree:
+    status: captured
+    sha: 1e6480410654d0cc285319843212f1a0399a45b6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 1) Install Python3 2) Install Pandas (python3 -m pip install --upgrade pandas) 3) Install Requests (python3
+    -m pip install --upgrade requests)
+  why_used: Scripts that capture reoccurring little tasks with help of the LeanIX APIs
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-functions
+    - httpx
+    - leanix_python_client-0.2.0-py3-none-any.whl
+    - openpyxl
+    - python-dateutil
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: diagramVsmProduct/lib/__init__.py,
+    diagramVsmProduct/lib/drawio_diagram_generator.py, diagramVsmProduct/lib/eam_api.py, diagramVsmProduct/lib/layout_diagram_algorithms.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/leanix-scripts/blob/master/README.md
+  path: README.md
+  blob_sha: f17ae99e00cc1c11dd85cd10659ee5f430c0fec9
+  retrieved: true
+- type: manifest
+  path: diagramVsmProduct/Dockerfile
+  blob_sha: 4b50497ffe9f4c55687e71d5421ae8ef0a279172
+  retrieved: true
+- type: manifest
+  path: querySyncLog/requirements.txt
+  blob_sha: 68c777a703f946872d294c2ddd7955f423ba4929
+  retrieved: true
+- type: manifest
+  path: tag2attributes/setup.py
+  blob_sha: ce5102ae6586b9d147a469750e15b62653151bb1
+  retrieved: true
+- type: manifest
+  path: timeModelSync/python/requirements.txt
+  blob_sha: 37bd8a735b3b23eacd094c2f33585a61de617f50
+  retrieved: true
+- type: manifest
+  path: timeModelSync/azureFunctionApp/timeModelSync/requirements.txt
+  blob_sha: 4db87355fb7eb231f57bf6758f89b5b1ad42b48e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 192536
+    Shell: 2130
+    JavaScript: 403
+    Dockerfile: 149
+- type: Git tree
+  status: captured
+  sha: 1e6480410654d0cc285319843212f1a0399a45b6
+  truncated: false
+- type: source_file
+  path: diagramVsmProduct/lib/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: diagramVsmProduct/lib/drawio_diagram_generator.py
+  blob_sha: 4124df3c4a4ac5d7a4e707b8cdcb20ceaabba071
+  retrieved: true
+- type: source_file
+  path: diagramVsmProduct/lib/eam_api.py
+  blob_sha: 28f75462a0b6b0e851ec435c3eccfc8d638f13cf
+  retrieved: true
+- type: source_file
+  path: diagramVsmProduct/lib/layout_diagram_algorithms.py
+  blob_sha: a655c4d2bf9caabd98c5c6b76044f3999591b81d
+  retrieved: true

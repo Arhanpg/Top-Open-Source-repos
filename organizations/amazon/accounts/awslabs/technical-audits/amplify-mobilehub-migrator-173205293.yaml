@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:59:49+00:00'
+evidence_fingerprint: a57958de9ff7ad8a2f3f2201c0a23a914e979c5842006e279b46b42e3f775e7e
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amplify-mobilehub-migrator
+  repository_id: 173205293
+  url: https://github.com/awslabs/amplify-mobilehub-migrator
+  description: A plugin to migrate existing AWS Mobile Hub projects to be used with the Amplify CLI
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-10-27T04:16:30Z'
+  stars: 11
+  readme_url: https://github.com/awslabs/amplify-mobilehub-migrator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: de921669124152f2c5575c5569694a1bf3ad88d7
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - index.js
+  - commands/import.js
+  - extensions/import-helper.js
+  - extensions/import-project.js
+  repository_tree:
+    status: captured
+    sha: 0710ec4aee9fe55562f18d1b27488572cfa92d4a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'A plugin to migrate existing AWS Mobile Hub projects to be used with the Amplify CLI. This plugin is
+    officially supported by the AWS Mobile team. With this plugin, you will be able to: 1. Re-use resources created
+    by Mobile Hub in the Amplify CLI (compatible with Amplify CLI version > 4.29.3) 2. Leverage Amplify CLI functionality
+    such as GraphQL APIs (provisioned by AWS AppSync), GraphQL transform, and the Codegen functionality.'
+  why_used: A plugin to migrate existing AWS Mobile Hub projects to be used with the Amplify CLI
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk
+    - eslint
+    - eslint-config-airbnb-base
+    - eslint-plugin-import
+    - fs-extra
+    - handlebars
+    - inquirer
+    - lodash
+    - mem
+    - minimist
+    - node-fetch
+    - ora
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, commands/import.js,
+    extensions/import-helper.js, extensions/import-project.js'
+  setup_and_usage:
+  - 'Installation Guide: To get started, make sure you''ve installed the Amplify CLI. Please refer to the getting
+    started guide on GitHub.'
+  - 'Installation Guide: npm install -g @aws-amplify/cli'
+  - 'Installation Guide: After installing the official CLI you now have to install this plugin on your local machine.'
+  - 'Installation Guide: git clone https://github.com/awslabs/amplify-mobilehub-migrator.git'
+  - 'Installation Guide: cd amplify-mobilehub-migrator && npm install'
+  - 'Installation Guide: Then simply input absolute directory of root path for amplify-mobilehub-migrator. This
+    will add amplify-mobile-hub-migrator as a plugin to Amplify CLI.'
+  - 'Usage: 1. **Create a new directory or use existing project directory.**'
+  - 'Usage: mkdir amplify-project && cd amplify-project'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amplify-mobilehub-migrator/blob/master/README.md
+  path: README.md
+  blob_sha: de921669124152f2c5575c5569694a1bf3ad88d7
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 08a33cbc9554395bea15bbfa3a8bc22cca2c13b5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 26606
+- type: Git tree
+  status: captured
+  sha: 0710ec4aee9fe55562f18d1b27488572cfa92d4a
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: c33e39259f36ce59a922ee9cd4b4a1dbf6b2ea9e
+  retrieved: true
+- type: source_file
+  path: commands/import.js
+  blob_sha: 206699cbbb374fdf1f2a04e029563522b70398fa
+  retrieved: true
+- type: source_file
+  path: extensions/import-helper.js
+  blob_sha: fd8ba6cec4e73cb5d4bb38428eaa2cc47c2fd0ed
+  retrieved: true
+- type: source_file
+  path: extensions/import-project.js
+  blob_sha: 3a39fabce4adc4cdc72dcd69e7327a5f4ea71f16
+  retrieved: true

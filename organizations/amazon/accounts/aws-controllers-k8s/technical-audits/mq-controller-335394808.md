@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:42:48+00:00
+- Generated: 2026-12-17T23:46:45+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, test/e2e/requirements.txt
 - Sampled source files: cmd/controller/main.go, pkg/resource/broker/conditions.go, pkg/resource/broker/delta.go, pkg/resource/broker/delta_test.go
 - Git tree state: captured
-- Evidence fingerprint: bb92a71ef3bbf11cbfd2f4e15f4f64fab638b2da25e40726bdca916b5008af75
+- Evidence fingerprint: e9ad5ea7752ca32cb4a3be1ec6cf3d525f4d5be1a816308c8ecad77e7397dd7a
 
 ## Unverified / unknown
 

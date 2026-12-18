@@ -1,0 +1,203 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:47:34+00:00'
+evidence_fingerprint: f216cbfddd428a995d34bb3912d5f478402387a772b1d39d9cc9fc8ef08b69c1
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-kusto-opentelemetry-demo
+  repository_id: 616650629
+  url: https://github.com/Azure/Azure-kusto-opentelemetry-demo
+  description: This repository contains the OpenTelemetry Astronomy Shop, a microservice-based distributed system
+    intended to illustrate the implementation of OpenTelemetry in a near real-world environment.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-11-02T07:43:15Z'
+  stars: 10
+  readme_url: https://github.com/Azure/Azure-kusto-opentelemetry-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 27048f2007e9001f0c18007c51e94c74e4e25e5e
+  manifest_paths:
+  - Makefile
+  - package.json
+  - internal/tools/go.mod
+  - src/accountingservice/Dockerfile
+  - src/accountingservice/go.mod
+  - src/adservice/build.gradle
+  source_files_inspected:
+  - src/accountingservice/main.go
+  - src/checkoutservice/main.go
+  - src/featureflagservice/assets/js/app.js
+  - src/frontend/components/Ad/index.ts
+  repository_tree:
+    status: captured
+    sha: 87a561e1e9f84ec25ae0a329845a88d58e8f7fc7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the OpenTelemetry Astronomy Shop, a microservice-based distributed system intended
+    to illustrate the implementation of OpenTelemetry in a near real-world environment.
+  why_used: This repository contains the OpenTelemetry Astronomy Shop, a microservice-based distributed system intended
+    to illustrate the implementation of OpenTelemetry in a near real-world environment.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Elixir
+    - Go
+    - Dockerfile
+    - C#
+    - Python
+    - Rust
+    - C++
+    - CSS
+    - HTML
+    - Java
+    - JavaScript
+    - PHP
+    - Erlang
+    - Makefile
+    - Shell
+    - CMake
+    - Kotlin
+    - Ruby
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@kt3k/license-checker'
+    - github.com/IBM/sarama
+    - github.com/cenkalti/backoff/v4
+    - github.com/davecgh/go-spew
+    - github.com/eapache/go-resiliency
+    - github.com/eapache/go-xerial-snappy
+    - github.com/eapache/queue
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/golang/protobuf
+    - github.com/golang/snappy
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-multierror
+    - github.com/hashicorp/go-uuid
+    - github.com/jcmturner/aescts/v2
+    - github.com/jcmturner/dnsutils/v2
+    - github.com/jcmturner/gofork
+    - github.com/jcmturner/gokrb5/v8
+    - github.com/jcmturner/rpc/v2
+    - github.com/klauspost/compress
+    - github.com/pierrec/lz4/v4
+    - github.com/rcrowley/go-metrics
+    - github.com/sirupsen/logrus
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/trace
+    - go.opentelemetry.io/proto/otlp
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/grpc/cmd/protoc-gen-go-grpc
+    - google.golang.org/protobuf
+    - markdown-link-check
+    - markdown-toc
+    - markdownlint-cli
+    build_and_package_tools:
+    - Gradle build file
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/accountingservice/main.go,
+    src/checkoutservice/main.go, src/featureflagservice/assets/js/app.js, src/frontend/components/Ad/index.ts'
+  setup_and_usage:
+  - 'Quick start: You can be up and running with the demo in a few minutes. Check out the docs for'
+  - 'Quick start: your preferred deployment method:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-kusto-opentelemetry-demo/blob/main/README.md
+  path: README.md
+  blob_sha: 27048f2007e9001f0c18007c51e94c74e4e25e5e
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: ee898a0a8fd69c5b4a858b23ae430f71511b567e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: f99b090b79c4e665fa7dfe54c3cf0ab5e3770a81
+  retrieved: true
+- type: manifest
+  path: internal/tools/go.mod
+  blob_sha: aeac23a1d367294cee7c75f84f3e321f93c53f51
+  retrieved: true
+- type: manifest
+  path: src/accountingservice/Dockerfile
+  blob_sha: 7064e738a3ab35be2c478929523237cc270b3752
+  retrieved: true
+- type: manifest
+  path: src/accountingservice/go.mod
+  blob_sha: 3de67e95a4219aa1f9e9e17d58728959f0dbde95
+  retrieved: true
+- type: manifest
+  path: src/adservice/build.gradle
+  blob_sha: 4d678e6d08ecb978e5c105f8a6075d1bc5d73b0b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 102567
+    Elixir: 59151
+    Go: 46181
+    Dockerfile: 18858
+    C#: 18538
+    Python: 17369
+    Rust: 15102
+    C++: 14990
+    CSS: 14369
+    HTML: 12415
+    Java: 11400
+    JavaScript: 10489
+    PHP: 7159
+    Erlang: 7092
+    Makefile: 6528
+    Shell: 4817
+    CMake: 2979
+    Kotlin: 1778
+    Ruby: 1766
+    Batchfile: 1326
+- type: Git tree
+  status: captured
+  sha: 87a561e1e9f84ec25ae0a329845a88d58e8f7fc7
+  truncated: false
+- type: source_file
+  path: src/accountingservice/main.go
+  blob_sha: e2eb7a3dd0224b14e96c1a7097d1b3e162ab2438
+  retrieved: true
+- type: source_file
+  path: src/checkoutservice/main.go
+  blob_sha: 687b7e307bdc720ded26637b5fe4a566f52fa823
+  retrieved: true
+- type: source_file
+  path: src/featureflagservice/assets/js/app.js
+  blob_sha: ab36ce202879b17a0cf7c5bd5e54802175f5cbe4
+  retrieved: true
+- type: source_file
+  path: src/frontend/components/Ad/index.ts
+  blob_sha: b64732f5fb9e29a66757ad6a590bfc60f119eed5
+  retrieved: true

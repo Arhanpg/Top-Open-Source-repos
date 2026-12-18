@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T02:52:19+00:00
+- Generated: 2026-12-17T23:49:49+00:00
 
 ## Project purpose
 
@@ -70,7 +70,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/index.ts, src/yarn/index.ts, src/cdk-common-options.ts, src/cdk-construct-library-options.ts
 - Git tree state: captured
-- Evidence fingerprint: 537523b492d18eadf980c4318360e7c5896b2d68d2613440b91861254cdbd764
+- Evidence fingerprint: eb37c6baf4257431e13cd65ee498309bbe2090e25df2b98c41120dd8b083af92
 
 ## Unverified / unknown
 

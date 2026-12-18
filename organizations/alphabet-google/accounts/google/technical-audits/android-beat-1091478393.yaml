@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:48:45+00:00'
+evidence_fingerprint: 852c9f79ed89978a17f082baaa0883777a9431411647d6cfab086b9f451099cf
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/android-beat
+  repository_id: 1091478393
+  url: https://github.com/google/android-beat
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-18T12:12:53Z'
+  stars: 6
+  readme_url: https://github.com/google/android-beat/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3e4bb69a83dce70827301c526e737bac1915e3ae
+  manifest_paths:
+  - android_beat/requirements.txt
+  source_files_inspected:
+  - android_beat/platforms/bluetooth/lib/bes_constants.py
+  - android_beat/platforms/bluetooth/lib/bes_hid_tool.py
+  - android_beat/platforms/bluetooth/lib/bes_log_pubsub.py
+  - android_beat/platforms/bluetooth/lib/logger.py
+  repository_tree:
+    status: captured
+    sha: 5b1a55ed864f312d14750daa26852ea761074f57
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Android BEAT (Bluetooth End-to-end Automation Test) is a test suite for validating Bluetooth functionality
+    by executing critical user journeys (CUJs).
+  why_used: Android BEAT (Bluetooth End-to-end Automation Test) is a test suite for validating Bluetooth functionality
+    by executing critical user journeys (CUJs).
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - dacite
+    - immutabledict
+    - librosa
+    - mobly
+    - numpy
+    - paramiko
+    - pyserial
+    - python-dateutil
+    - requests
+    - resources
+    - scipy
+    - tenacity
+    - typing-extensions
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: android_beat/platforms/bluetooth/lib/bes_constants.py,
+    android_beat/platforms/bluetooth/lib/bes_hid_tool.py, android_beat/platforms/bluetooth/lib/bes_log_pubsub.py,
+    android_beat/platforms/bluetooth/lib/logger.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/android-beat/blob/main/README.md
+  path: README.md
+  blob_sha: 3e4bb69a83dce70827301c526e737bac1915e3ae
+  retrieved: true
+- type: manifest
+  path: android_beat/requirements.txt
+  blob_sha: 0821f0044de797ec05dc6e990328ef568b8ab85e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 447964
+    C: 2071
+- type: Git tree
+  status: captured
+  sha: 5b1a55ed864f312d14750daa26852ea761074f57
+  truncated: false
+- type: source_file
+  path: android_beat/platforms/bluetooth/lib/bes_constants.py
+  blob_sha: 28b646d8db37c3312fda2b4d13061f746f5383d8
+  retrieved: true
+- type: source_file
+  path: android_beat/platforms/bluetooth/lib/bes_hid_tool.py
+  blob_sha: c853287f2ad6dda00806f4e3e4ecaf90a89fb31b
+  retrieved: true
+- type: source_file
+  path: android_beat/platforms/bluetooth/lib/bes_log_pubsub.py
+  blob_sha: f9726d660fd4e013b1b82c3fd5bed1b99866e6e6
+  retrieved: true
+- type: source_file
+  path: android_beat/platforms/bluetooth/lib/logger.py
+  blob_sha: ccddfc4aa1ba56a0c117f5f3abe618d85618fda7
+  retrieved: true

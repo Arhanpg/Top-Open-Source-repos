@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:46:54+00:00'
+evidence_fingerprint: 1b77e58b307df53f9a67a737923ff7beae48db21b38aa82804a11eaba7936d1c
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/aiml-interview-simulator
+  repository_id: 876137780
+  url: https://github.com/aws-samples/aiml-interview-simulator
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-22T15:03:56Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/aiml-interview-simulator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 65ef6ce601cce2af6920a9bd471ec37542bc0fa3
+  manifest_paths:
+  - frontend/package.json
+  - backend/src/api/add_record/requirements.txt
+  - backend/src/api/create_presigned_download/requirements.txt
+  - backend/src/api/create_presigned_upload/requirements.txt
+  - backend/src/api/list_records/requirements.txt
+  - backend/src/statesmachine/calculate_text_metrics/requirements.txt
+  source_files_inspected:
+  - backend/src/api/add_record/app.py
+  - backend/src/api/create_presigned_download/app.py
+  - backend/src/api/create_presigned_upload/app.py
+  - backend/src/api/list_records/app.py
+  repository_tree:
+    status: captured
+    sha: cfa7748b70891d15716bfdf880f048f90a027a10
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A production-ready serverless application for interview simulation and mentorship.
+  why_used: A production-ready serverless application for interview simulation and mentorship.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@emotion/react'
+    - '@emotion/styled'
+    - '@fontsource/roboto'
+    - '@mui/icons-material'
+    - '@mui/material'
+    - '@mui/styled-engine-sc'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - axios
+    - boto3
+    - react
+    - react-dom
+    - react-router-dom
+    - react-scripts
+    - react-webcam
+    - recordrtc
+    - styled-components
+    - uuid
+    - web-vitals
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backend/src/api/add_record/app.py,
+    backend/src/api/create_presigned_download/app.py, backend/src/api/create_presigned_upload/app.py, backend/src/api/list_records/app.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/aiml-interview-simulator/blob/main/README.md
+  path: README.md
+  blob_sha: 65ef6ce601cce2af6920a9bd471ec37542bc0fa3
+  retrieved: true
+- type: manifest
+  path: frontend/package.json
+  blob_sha: b5c288bfbbc3181666cdc8f3989612bc1e584bbc
+  retrieved: true
+- type: manifest
+  path: backend/src/api/add_record/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: backend/src/api/create_presigned_download/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: backend/src/api/create_presigned_upload/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: backend/src/api/list_records/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: backend/src/statesmachine/calculate_text_metrics/requirements.txt
+  blob_sha: 1db657b6b33513004179265762389a4e67e19f9f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 23920
+    JavaScript: 22316
+    HTML: 548
+- type: Git tree
+  status: captured
+  sha: cfa7748b70891d15716bfdf880f048f90a027a10
+  truncated: false
+- type: source_file
+  path: backend/src/api/add_record/app.py
+  blob_sha: 5b2410752b43d72e0256fc12bbe34e7d75bb26bb
+  retrieved: true
+- type: source_file
+  path: backend/src/api/create_presigned_download/app.py
+  blob_sha: c19a3107437ba707e78831c410df9c6bda90db5d
+  retrieved: true
+- type: source_file
+  path: backend/src/api/create_presigned_upload/app.py
+  blob_sha: f81a6dbd70d493e6a161af0efe29863382aa004e
+  retrieved: true
+- type: source_file
+  path: backend/src/api/list_records/app.py
+  blob_sha: 2b770cf3b94f13f5e3b4122451bc2dccc080fc89
+  retrieved: true

@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:07:13+00:00'
+evidence_fingerprint: ade8741b3b9540c53280de23dc940005a76640cd4bb080da8d747b5c6ced66a7
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/analytics-poc-accelerator-for-aws
+  repository_id: 751100294
+  url: https://github.com/awslabs/analytics-poc-accelerator-for-aws
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-18T20:35:28Z'
+  stars: 7
+  readme_url: https://github.com/awslabs/analytics-poc-accelerator-for-aws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 39588cf7faa7a891bb096460d81263fe108c13f8
+  manifest_paths:
+  - package.json
+  - assets/ui/package.json
+  - assets/code/spark-streaming/Dockerfile
+  source_files_inspected:
+  - lib/AnalyticsPOCStack.ts
+  - lib/athena/perms.ts
+  - lib/athena/spark.ts
+  - lib/athena/sql.ts
+  repository_tree:
+    status: captured
+    sha: 59e93eda6cf8662bc03df1da47076115906b0fb5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This tool aims to provide a simple way to deploy a Proof-of-Concept (POC) data lake with real-world use-cases
+    across Amazon EMR, Amazon Athena, and the AWS Glue Data Catalog.
+  why_used: This tool aims to provide a simple way to deploy a Proof-of-Concept (POC) data lake with real-world
+    use-cases across Amazon EMR, Amazon Athena, and the AWS Glue Data Catalog.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Jupyter Notebook
+    - HTML
+    - Python
+    - JavaScript
+    - Dockerfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@11ty/eleventy'
+    - '@aws-cdk/aws-glue-alpha'
+    - '@aws-cdk/lambda-layer-kubectl-v28'
+    - '@aws-sdk/client-emr'
+    - '@cdklabs/aws-data-solutions-framework'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/semver'
+    - aws-cdk
+    - aws-cdk-lib
+    - constructs
+    - flowbite
+    - jest
+    - semver
+    - source-map-support
+    - tailwindcss
+    - ts-command-line-args
+    - ts-jest
+    - ts-node
+    - typescript
+    - yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/AnalyticsPOCStack.ts,
+    lib/athena/perms.ts, lib/athena/spark.ts, lib/athena/sql.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/analytics-poc-accelerator-for-aws/blob/main/README.md
+  path: README.md
+  blob_sha: 39588cf7faa7a891bb096460d81263fe108c13f8
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 8d26c6ca0c039e7c87071b6c665af027df4d5901
+  retrieved: true
+- type: manifest
+  path: assets/ui/package.json
+  blob_sha: 7b8396187f83eecb88c54c3976e8eb0020e94fe9
+  retrieved: true
+- type: manifest
+  path: assets/code/spark-streaming/Dockerfile
+  blob_sha: 3e9584182e5d17e63e3dfea645c8e7c66bdbea85
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 166806
+    Jupyter Notebook: 34770
+    HTML: 18237
+    Python: 11512
+    JavaScript: 2774
+    Dockerfile: 375
+    CSS: 58
+- type: Git tree
+  status: captured
+  sha: 59e93eda6cf8662bc03df1da47076115906b0fb5
+  truncated: false
+- type: source_file
+  path: lib/AnalyticsPOCStack.ts
+  blob_sha: ad6c346db0992567285841e7444f204c07495812
+  retrieved: true
+- type: source_file
+  path: lib/athena/perms.ts
+  blob_sha: 37b50e54fff504eba734241a958268589edfa496
+  retrieved: true
+- type: source_file
+  path: lib/athena/spark.ts
+  blob_sha: 56759d0806fe57bb8aa1229128eb8a63bb7cbc80
+  retrieved: true
+- type: source_file
+  path: lib/athena/sql.ts
+  blob_sha: 838d4efdc33812948629bcf8c7c0543c8c4468a9
+  retrieved: true

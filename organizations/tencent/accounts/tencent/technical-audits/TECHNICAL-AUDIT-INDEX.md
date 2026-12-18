@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-17T19:37:26+00:00
+Updated: 2026-12-18T00:09:59+00:00
 
 ## Status counts
 
-- evidence_only: 189
+- evidence_only: 199
 - manual_reviewed: 7
 
 ## Repository dossiers
@@ -196,7 +196,11 @@ Updated: 2026-12-17T19:37:26+00:00
 | videoharness-rsi-1356020565 | evidence_only | [videoharness-rsi-1356020565.md](videoharness-rsi-1356020565.md) | [videoharness-rsi-1356020565.yaml](videoharness-rsi-1356020565.yaml) |
 | vita-848268736 | evidence_only | [vita-848268736.md](vita-848268736.md) | [vita-848268736.yaml](vita-848268736.yaml) |
 | vulngym-1224330181 | evidence_only | [vulngym-1224330181.md](vulngym-1224330181.md) | [vulngym-1224330181.yaml](vulngym-1224330181.yaml) |
+| webaggregator-1066266856 | evidence_only | [webaggregator-1066266856.md](webaggregator-1066266856.md) | [webaggregator-1066266856.yaml](webaggregator-1066266856.yaml) |
+| websearchmcp-1090708603 | evidence_only | [websearchmcp-1090708603.md](websearchmcp-1090708603.md) | [websearchmcp-1090708603.yaml](websearchmcp-1090708603.yaml) |
+| webvibe-1483346228 | evidence_only | [webvibe-1483346228.md](webvibe-1483346228.md) | [webvibe-1483346228.yaml](webvibe-1483346228.yaml) |
 | wechat-tfcc-372318163 | evidence_only | [wechat-tfcc-372318163.md](wechat-tfcc-372318163.md) | [wechat-tfcc-372318163.yaml](wechat-tfcc-372318163.yaml) |
+| wechat-yatt-1023367592 | evidence_only | [wechat-yatt-1023367592.md](wechat-yatt-1023367592.md) | [wechat-yatt-1023367592.yaml](wechat-yatt-1023367592.yaml) |
 | wechatreading-1243208700 | evidence_only | [wechatreading-1243208700.md](wechatreading-1243208700.md) | [wechatreading-1243208700.yaml](wechatreading-1243208700.yaml) |
 | wecomponents-221605167 | evidence_only | [wecomponents-221605167.md](wecomponents-221605167.md) | [wecomponents-221605167.yaml](wecomponents-221605167.yaml) |
 | wedemo-75931822 | evidence_only | [wedemo-75931822.md](wedemo-75931822.md) | [wedemo-75931822.yaml](wedemo-75931822.yaml) |
@@ -207,3 +211,9 @@ Updated: 2026-12-17T19:37:26+00:00
 | wemm-video-1460818178 | evidence_only | [wemm-video-1460818178.md](wemm-video-1460818178.md) | [wemm-video-1460818178.yaml](wemm-video-1460818178.yaml) |
 | wepocketmodel-1459950897 | evidence_only | [wepocketmodel-1459950897.md](wepocketmodel-1459950897.md) | [wepocketmodel-1459950897.yaml](wepocketmodel-1459950897.yaml) |
 | wesmartflow-1239638109 | evidence_only | [wesmartflow-1239638109.md](wesmartflow-1239638109.md) | [wesmartflow-1239638109.yaml](wesmartflow-1239638109.yaml) |
+| wetest-assistant-58365721 | evidence_only | [wetest-assistant-58365721.md](wetest-assistant-58365721.md) | [wetest-assistant-58365721.yaml](wetest-assistant-58365721.yaml) |
+| weviscut-1362146140 | evidence_only | [weviscut-1362146140.md](weviscut-1362146140.md) | [weviscut-1362146140.yaml](weviscut-1362146140.yaml) |
+| wevisdoc-1369493694 | evidence_only | [wevisdoc-1369493694.md](wevisdoc-1369493694.md) | [wevisdoc-1369493694.yaml](wevisdoc-1369493694.yaml) |
+| wevisforensics-1457502669 | evidence_only | [wevisforensics-1457502669.md](wevisforensics-1457502669.md) | [wevisforensics-1457502669.yaml](wevisforensics-1457502669.yaml) |
+| wevisone-vl-1429489373 | evidence_only | [wevisone-vl-1429489373.md](wevisone-vl-1429489373.md) | [wevisone-vl-1429489373.yaml](wevisone-vl-1429489373.yaml) |
+| wildspeech-bench-1007468410 | evidence_only | [wildspeech-bench-1007468410.md](wildspeech-bench-1007468410.md) | [wildspeech-bench-1007468410.yaml](wildspeech-bench-1007468410.yaml) |

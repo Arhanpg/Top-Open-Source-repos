@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:08:13+00:00'
+evidence_fingerprint: ea71766bc61d695dee40ef51229394444d1b7c3e0fc0360d6afa3f44ab9c6bfe
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/gigya-java-sdk
+  repository_id: 217291810
+  url: https://github.com/SAP/gigya-java-sdk
+  description: SAP CDC (Gigya) java sdk for server
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-16T08:51:08Z'
+  stars: 21
+  readme_url: https://github.com/SAP/gigya-java-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fa19cdf2e52faea91cc02558c2b8e966c80f04db
+  manifest_paths:
+  - build.gradle
+  - auth/build.gradle
+  - sdk/build.gradle
+  source_files_inspected:
+  - auth/src/main/java/com/gigya/auth/GSAnonymousRequest.java
+  - auth/src/main/java/com/gigya/auth/GSAuthMtlsRequest.java
+  - auth/src/main/java/com/gigya/auth/GSAuthRequest.java
+  - auth/src/main/java/com/gigya/auth/GSAuthRequestUtils.java
+  repository_tree:
+    status: captured
+    sha: 63673d6f199c80993b795e18b9e2eecbbfd81e2a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Learn more
+  why_used: SAP CDC (Gigya) java sdk for server
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: auth/src/main/java/com/gigya/auth/GSAnonymousRequest.java,
+    auth/src/main/java/com/gigya/auth/GSAuthMtlsRequest.java, auth/src/main/java/com/gigya/auth/GSAuthRequest.java,
+    auth/src/main/java/com/gigya/auth/GSAuthRequestUtils.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/gigya-java-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: fa19cdf2e52faea91cc02558c2b8e966c80f04db
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 545118cd564dffc418fa5acec8a428846c6ace18
+  retrieved: true
+- type: manifest
+  path: auth/build.gradle
+  blob_sha: c1d0a8d581a13ad1fc47c82698fbaf6fbefb61a9
+  retrieved: true
+- type: manifest
+  path: sdk/build.gradle
+  blob_sha: b918ad804f68cb44b52f3150a5be8697dc995d66
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 192971
+- type: Git tree
+  status: captured
+  sha: 63673d6f199c80993b795e18b9e2eecbbfd81e2a
+  truncated: false
+- type: source_file
+  path: auth/src/main/java/com/gigya/auth/GSAnonymousRequest.java
+  blob_sha: 7a9e342ddc19f2d40f4c0de4674fb334331647eb
+  retrieved: true
+- type: source_file
+  path: auth/src/main/java/com/gigya/auth/GSAuthMtlsRequest.java
+  blob_sha: 78750074ae75974c4dde4b62415557283347256c
+  retrieved: true
+- type: source_file
+  path: auth/src/main/java/com/gigya/auth/GSAuthRequest.java
+  blob_sha: cae516c913b584df2ab3c6e8e32a7aec0da256b4
+  retrieved: true
+- type: source_file
+  path: auth/src/main/java/com/gigya/auth/GSAuthRequestUtils.java
+  blob_sha: 59f3f26d01969d647197526b26ae0af8631026d4
+  retrieved: true

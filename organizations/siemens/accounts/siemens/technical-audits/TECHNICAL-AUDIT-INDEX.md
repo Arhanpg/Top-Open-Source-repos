@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-17T19:37:20+00:00
+Updated: 2026-12-18T00:10:02+00:00
 
 ## Status counts
 
-- evidence_only: 168
+- evidence_only: 178
 - insufficient_evidence: 2
 - manual_reviewed: 2
 
@@ -181,6 +181,16 @@ Updated: 2026-12-17T19:37:20+00:00
 | roxsita-1042524920 | evidence_only | [roxsita-1042524920.md](roxsita-1042524920.md) | [roxsita-1042524920.yaml](roxsita-1042524920.yaml) |
 | runmacosinvirtualbox-155179091 | evidence_only | [runmacosinvirtualbox-155179091.md](runmacosinvirtualbox-155179091.md) | [runmacosinvirtualbox-155179091.yaml](runmacosinvirtualbox-155179091.yaml) |
 | sentry-199066114 | evidence_only | [sentry-199066114.md](sentry-199066114.md) | [sentry-199066114.yaml](sentry-199066114.yaml) |
+| sentry-auth-oidc-141140520 | evidence_only | [sentry-auth-oidc-141140520.md](sentry-auth-oidc-141140520.md) | [sentry-auth-oidc-141140520.yaml](sentry-auth-oidc-141140520.yaml) |
+| sentry-plugins-145739944 | evidence_only | [sentry-plugins-145739944.md](sentry-plugins-145739944.md) | [sentry-plugins-145739944.yaml](sentry-plugins-145739944.yaml) |
+| siapp-sdk-271292911 | evidence_only | [siapp-sdk-271292911.md](siapp-sdk-271292911.md) | [siapp-sdk-271292911.yaml](siapp-sdk-271292911.yaml) |
+| sicam-gridedge-configurationtemplates-538496497 | evidence_only | [sicam-gridedge-configurationtemplates-538496497.md](sicam-gridedge-configurationtemplates-538496497.md) | [sicam-gridedge-configurationtemplates-538496497.yaml](sicam-gridedge-configurationtemplates-538496497.yaml) |
+| simatic-ai-launcher-286480448 | evidence_only | [simatic-ai-launcher-286480448.md](simatic-ai-launcher-286480448.md) | [simatic-ai-launcher-286480448.yaml](simatic-ai-launcher-286480448.yaml) |
+| simatic-s7-1500-tm-fast-vhdl-application-examples-808506822 | evidence_only | [simatic-s7-1500-tm-fast-vhdl-application-examples-808506822.md](simatic-s7-1500-tm-fast-vhdl-application-examples-808506822.md) | [simatic-s7-1500-tm-fast-vhdl-application-examples-808506822.yaml](simatic-s7-1500-tm-fast-vhdl-application-examples-808506822.yaml) |
+| simatic-s7-webserver-api-422531801 | evidence_only | [simatic-s7-webserver-api-422531801.md](simatic-s7-webserver-api-422531801.md) | [simatic-s7-webserver-api-422531801.yaml](simatic-s7-webserver-api-422531801.yaml) |
+| sinema-rc-tools-690763957 | evidence_only | [sinema-rc-tools-690763957.md](sinema-rc-tools-690763957.md) | [sinema-rc-tools-690763957.yaml](sinema-rc-tools-690763957.yaml) |
+| snap-to-bucket-266053096 | evidence_only | [snap-to-bucket-266053096.md](snap-to-bucket-266053096.md) | [snap-to-bucket-266053096.yaml](snap-to-bucket-266053096.yaml) |
+| sourcegrid-136275948 | evidence_only | [sourcegrid-136275948.md](sourcegrid-136275948.md) | [sourcegrid-136275948.yaml](sourcegrid-136275948.yaml) |
 | ubuntu22-cis-656668399 | evidence_only | [ubuntu22-cis-656668399.md](ubuntu22-cis-656668399.md) | [ubuntu22-cis-656668399.yaml](ubuntu22-cis-656668399.yaml) |
 | ubuntu24-cis-1113118825 | evidence_only | [ubuntu24-cis-1113118825.md](ubuntu24-cis-1113118825.md) | [ubuntu24-cis-1113118825.yaml](ubuntu24-cis-1113118825.yaml) |
 | zapsmtp-360866919 | evidence_only | [zapsmtp-360866919.md](zapsmtp-360866919.md) | [zapsmtp-360866919.yaml](zapsmtp-360866919.yaml) |

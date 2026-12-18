@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T03:06:23+00:00
+- Generated: 2026-12-17T23:57:26+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json, __mocks__/package.json
 - Sampled source files: src/backend/catalog-builder/index.ts, src/backend/deny-list/index.ts, src/backend/ecs-task-monitor/index.ts, src/backend/feed-builder/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 381a3ab1c77e7cbbdf27e336ec3aeed33201c2bb553647a021c3dd0f94c25faa
+- Evidence fingerprint: d97a3d914bde799ab6830673ea7b5f368f5140309ba2a26f52939e5ac2ab3f9c
 
 ## Unverified / unknown
 

@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:43:50+00:00'
+evidence_fingerprint: 7f56143606cbe5299dcd97b3c95777e76502e7571f5fe9a1e25da49375d297fb
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/aspnet-docker
+  repository_id: 45055463
+  url: https://github.com/GoogleCloudPlatform/aspnet-docker
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-15T21:32:36Z'
+  stars: 34
+  readme_url: https://github.com/GoogleCloudPlatform/aspnet-docker/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ea46e27d377243fbe3a7bc9d35d609732652aa8c
+  manifest_paths:
+  - builder/functional_tests_validator/Dockerfile
+  - builder/src/Dockerfile
+  - runtimes/dockerfile_generator/Dockerfile
+  - runtimes/versions/aspnetcore-1.0/image/Dockerfile
+  - runtimes/versions/aspnetcore-1.1/image/Dockerfile
+  - runtimes/versions/aspnetcore-2.0/image/Dockerfile
+  source_files_inspected:
+  - builder/src/prepare_project.py
+  - runtimes/versions/aspnetcore-1.0/functional_tests/app/Program.cs
+  - runtimes/versions/aspnetcore-1.1/functional_tests/app/Program.cs
+  - runtimes/versions/aspnetcore-2.0/functional_tests/app/Program.cs
+  repository_tree:
+    status: captured
+    sha: 03c983cdd55329b61b516dfe8ec662e2ec8be41b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo containes the definition of the Docker images for the .NET runtime to be able to run ASP.NET
+    Core apps on App Engine Flexible environment as well as the runtime builder which will generate the necessary
+    Dockerfile to build ASP.NET Core apps pushed to App Engine Flex.
+  why_used: This repo containes the definition of the Docker images for the .NET runtime to be able to run ASP.NET
+    Core apps on App Engine Flexible environment as well as the runtime builder which will generate the necessary
+    Dockerfile to build ASP.NET Core apps pushed to App Engine Flex.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - C#
+    - Dockerfile
+    - Python
+    - NASL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: builder/src/prepare_project.py,
+    runtimes/versions/aspnetcore-1.0/functional_tests/app/Program.cs, runtimes/versions/aspnetcore-1.1/functional_tests/app/Program.cs,
+    runtimes/versions/aspnetcore-2.0/functional_tests/app/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/aspnet-docker/blob/master/README.md
+  path: README.md
+  blob_sha: ea46e27d377243fbe3a7bc9d35d609732652aa8c
+  retrieved: true
+- type: manifest
+  path: builder/functional_tests_validator/Dockerfile
+  blob_sha: c67c4f61d0db2b6f327049c7d981c2be874a291f
+  retrieved: true
+- type: manifest
+  path: builder/src/Dockerfile
+  blob_sha: 91227cbf3a20458d5ed7f94458c0d0a787369c7a
+  retrieved: true
+- type: manifest
+  path: runtimes/dockerfile_generator/Dockerfile
+  blob_sha: 9e15ebe19bab2e3966d439622c0accc173ea483b
+  retrieved: true
+- type: manifest
+  path: runtimes/versions/aspnetcore-1.0/image/Dockerfile
+  blob_sha: 50ae38579eb394135d9e3e5ac4be5ea2779d0f1d
+  retrieved: true
+- type: manifest
+  path: runtimes/versions/aspnetcore-1.1/image/Dockerfile
+  blob_sha: 50ae38579eb394135d9e3e5ac4be5ea2779d0f1d
+  retrieved: true
+- type: manifest
+  path: runtimes/versions/aspnetcore-2.0/image/Dockerfile
+  blob_sha: 7c7a0d3d778cbdab17cfed36712d0eefeb16ba63
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 21178
+    C#: 13743
+    Dockerfile: 11255
+    Python: 9045
+    NASL: 718
+- type: Git tree
+  status: captured
+  sha: 03c983cdd55329b61b516dfe8ec662e2ec8be41b
+  truncated: false
+- type: source_file
+  path: builder/src/prepare_project.py
+  blob_sha: 891e6ab0e63c0268bec3351978cc5eef8cf6fd69
+  retrieved: true
+- type: source_file
+  path: runtimes/versions/aspnetcore-1.0/functional_tests/app/Program.cs
+  blob_sha: 62979c71860aff15bdb28b6ce4bc0459b8f1f28f
+  retrieved: true
+- type: source_file
+  path: runtimes/versions/aspnetcore-1.1/functional_tests/app/Program.cs
+  blob_sha: 45866c6581afd6a6e15b6e515540ea93cac8a89a
+  retrieved: true
+- type: source_file
+  path: runtimes/versions/aspnetcore-2.0/functional_tests/app/Program.cs
+  blob_sha: e5ccc490777870c00f2a43840a7dad83e090b578
+  retrieved: true

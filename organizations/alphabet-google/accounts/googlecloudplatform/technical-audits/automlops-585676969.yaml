@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:56:30+00:00'
+evidence_fingerprint: 24b045f85007091237c55fb06d9581813a45b04198a00f2d67c9404835d52c12
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/automlops
+  repository_id: 585676969
+  url: https://github.com/GoogleCloudPlatform/automlops
+  description: Build MLOps Pipelines in Minutes
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-10T18:16:45Z'
+  stars: 258
+  readme_url: https://github.com/GoogleCloudPlatform/automlops/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 554d37e9deefa16b40fd4a02a4e880ea11682fb5
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - examples/llmops/finetuning-flan-t5/serving/Dockerfile
+  - examples/llmops/finetuning-flan-t5/serving/requirements.txt
+  source_files_inspected:
+  - google_cloud_automlops/orchestration/templates/kfp/components/component_base/src/__init__.py
+  - google_cloud_automlops/__init__.py
+  - google_cloud_automlops/AutoMLOps.py
+  - google_cloud_automlops/deployments/__init__.py
+  repository_tree:
+    status: captured
+    sha: 3ae2490bf94420072e0d663a7fb1743c99bff40a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AutoMLOps is a service that generates, provisions, deploys, and monitors CI/CD integrated MLOps pipelines,
+    bridging the gap between Data Science and DevOps. AutoMLOps provides a repeatable process that dramatically
+    reduces the time required to build MLOps pipelines. The service generates a containerized MLOps codebase, provides
+    infrastructure-as-code to provision and maintain the underlying MLOps infra, provides deployment functionalities
+    to trigger and run MLOps pipelines, monitoring capabilities to monitor models deployed to live endpoints, and
+    optional automatic retraining of models on a recurring basis or if anomalies are detected during monitoring.
+  why_used: Build MLOps Pipelines in Minutes
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jinja
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - PyYAML
+    - docopt
+    - docstring-parser
+    - google-api-python-client
+    - google-auth
+    - google-cloud-storage
+    - importlib-resources
+    - mock
+    - packaging
+    - pandas
+    - pipreqs
+    - pydantic
+    - pylint
+    - pytest
+    - pytest-cov
+    - pytest-mock
+    - pytest-xdist
+    - sentencepiece
+    - torch
+    - transformers
+    - yarg
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: google_cloud_automlops/orchestration/templates/kfp/components/component_base/src/__init__.py,
+    google_cloud_automlops/__init__.py, google_cloud_automlops/AutoMLOps.py, google_cloud_automlops/deployments/__init__.py'
+  setup_and_usage:
+  - 'Usage: AutoMLOps provides 2 functions for defining MLOps pipelines:'
+  - 'Usage: - @AutoMLOps.component(...): Defines a component, which is a containerized python function.'
+  - 'Usage: - @AutoMLOps.pipeline(...): Defines a pipeline, which is a series of components.'
+  - 'Usage: AutoMLOps provides 6 functions for building and maintaining MLOps pipelines:'
+  - 'Usage: - AutoMLOps.generate(...): Generates the MLOps codebase. Users can specify the tooling and technologies
+    they would like to use in their MLOps pipeline.'
+  - 'Usage: - AutoMLOps.provision(...): Runs provisioning scripts to create and maintain necessary infra for MLOps.'
+  - 'Usage: - AutoMLOps.deprovision(...): Runs deprovisioning scripts to tear down MLOps infra created using AutoMLOps.'
+  - 'Usage: - AutoMLOps.deploy(...): Builds and pushes component container, then triggers the pipeline job.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/automlops/blob/main/README.md
+  path: README.md
+  blob_sha: 554d37e9deefa16b40fd4a02a4e880ea11682fb5
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 5a5ff2edd9321ddd899cf8c78c54b34355a71c86
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 8b0f55af7814cfb99afa156e1a447764624cdc52
+  retrieved: true
+- type: manifest
+  path: examples/llmops/finetuning-flan-t5/serving/Dockerfile
+  blob_sha: 3bad605898d988167309050e3d0ab9ca06071e75
+  retrieved: true
+- type: manifest
+  path: examples/llmops/finetuning-flan-t5/serving/requirements.txt
+  blob_sha: 55922b59652bc23c5a2da4550825096b7ffde62b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 252393
+    Jinja: 60311
+    Shell: 12546
+- type: Git tree
+  status: captured
+  sha: 3ae2490bf94420072e0d663a7fb1743c99bff40a
+  truncated: false
+- type: source_file
+  path: google_cloud_automlops/orchestration/templates/kfp/components/component_base/src/__init__.py
+  blob_sha: 70d7dec7136df7c5a43738df1dc886b2c2343f13
+  retrieved: true
+- type: source_file
+  path: google_cloud_automlops/__init__.py
+  blob_sha: 53435ac97d8d2bffd7014784ba2ba4425656cc57
+  retrieved: true
+- type: source_file
+  path: google_cloud_automlops/AutoMLOps.py
+  blob_sha: c07fb3c5c2ad4aee6cd1ab322e1894fd4c0bbc85
+  retrieved: true
+- type: source_file
+  path: google_cloud_automlops/deployments/__init__.py
+  blob_sha: 70d7dec7136df7c5a43738df1dc886b2c2343f13
+  retrieved: true

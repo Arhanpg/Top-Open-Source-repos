@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:01:29+00:00'
+evidence_fingerprint: 5c97389c37732b8c3910970846d9d243c85f9389071dcf4e941c1c4b71b60af5
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/autonetdeploy-startup
+  repository_id: 103712550
+  url: https://github.com/GoogleCloudPlatform/autonetdeploy-startup
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-06-27T13:15:29Z'
+  stars: 11
+  readme_url: https://github.com/GoogleCloudPlatform/autonetdeploy-startup/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 94a8580eb250ca15512d8273d973c9d24afd1923
+  manifest_paths: []
+  source_files_inspected:
+  - aws_set_credentials.sh
+  - deploymentmanager/autonetdeploy_startup.py
+  - gcp_set_credentials.sh
+  - gcp_set_project.sh
+  repository_tree:
+    status: captured
+    sha: 0913753c8dab867e75e06c6a63302967ac7aabe1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Disclaimer: This is not an official Google product.'
+  why_used: 'Disclaimer: This is not an official Google product.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - HCL
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws_set_credentials.sh,
+    deploymentmanager/autonetdeploy_startup.py, gcp_set_credentials.sh, gcp_set_project.sh'
+  setup_and_usage:
+  - 'Quick Start: Shortened instructions to get started:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/autonetdeploy-startup/blob/master/README.md
+  path: README.md
+  blob_sha: 94a8580eb250ca15512d8273d973c9d24afd1923
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 14606
+    HCL: 11168
+    Python: 3424
+- type: Git tree
+  status: captured
+  sha: 0913753c8dab867e75e06c6a63302967ac7aabe1
+  truncated: false
+- type: source_file
+  path: aws_set_credentials.sh
+  blob_sha: 988b500fc25cfd89a52079ba4d9528ca19b2ddc5
+  retrieved: true
+- type: source_file
+  path: deploymentmanager/autonetdeploy_startup.py
+  blob_sha: 58c0c2de0c5c2ff2a7f0266fd62d3989cbc8a84b
+  retrieved: true
+- type: source_file
+  path: gcp_set_credentials.sh
+  blob_sha: 07251af517cb9fcd39e54b1eac1c855e808935d5
+  retrieved: true
+- type: source_file
+  path: gcp_set_project.sh
+  blob_sha: 5d58b7b351785ccdc911a7adc251114a23e97879
+  retrieved: true

@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:01:37+00:00'
+evidence_fingerprint: 661ecbd85d2fbb40bf8119cb445df604644a28d13360ca23dbe256b0a4a11f4b
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/doscond
+  repository_id: 528651659
+  url: https://github.com/amazon-science/doscond
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-10T11:18:15Z'
+  stars: 20
+  readme_url: https://github.com/amazon-science/doscond/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1c3eeef8dc0cd0545c07fec3f1434ce9753ce042
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  - dense_sgc.py
+  - extract.py
+  - graph_agent.py
+  repository_tree:
+    status: captured
+    sha: a84665d90225fc2c4f8683262b931af914950c15
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[KDD 2022] The implementation for "Condensing Graphs via One-Step Gradient Matching" on graph classification
+    is shown below. For node classification, please refer to link.'
+  why_used: '[KDD 2022] The implementation for "Condensing Graphs via One-Step Gradient Matching" on graph classification
+    is shown below. For node classification, please refer to link.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - numpy
+    - ogb
+    - pandas
+    - scikit_learn
+    - scipy
+    - torch
+    - torch_geometric
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, dense_sgc.py,
+    extract.py, graph_agent.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/doscond/blob/main/README.md
+  path: README.md
+  blob_sha: 1c3eeef8dc0cd0545c07fec3f1434ce9753ce042
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f1e77007e91e2b0e56b532f9120e725c425e9068
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 56666
+    Shell: 3682
+- type: Git tree
+  status: captured
+  sha: a84665d90225fc2c4f8683262b931af914950c15
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: dacff60a9c85895f0b087c16d66efd9406a1a8bb
+  retrieved: true
+- type: source_file
+  path: dense_sgc.py
+  blob_sha: 0e585d3be16b710410448ad14d828069e475e2bc
+  retrieved: true
+- type: source_file
+  path: extract.py
+  blob_sha: d308e5954150a4c18bdcd2293d0b4b5b916b9710
+  retrieved: true
+- type: source_file
+  path: graph_agent.py
+  blob_sha: cbfc7e87eea0b9aa0b8966575d922473935943a3
+  retrieved: true

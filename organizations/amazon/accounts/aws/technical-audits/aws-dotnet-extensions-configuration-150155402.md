@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T08:50:29+00:00
+- Generated: 2026-12-17T23:46:37+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: src/Amazon.Extensions.Configuration.SystemsManager/AppConfig/AppConfigConfigurationSource.cs, src/Amazon.Extensions.Configuration.SystemsManager/AppConfig/AppConfigExtensions.cs, src/Amazon.Extensions.Configuration.SystemsManager/AppConfig/AppConfigForLambdaExtensions.cs, src/Amazon.Extensions.Configuration.SystemsManager/AppConfig/AppConfigProcessor.cs
 - Git tree state: captured
-- Evidence fingerprint: 8768989ad0c19146af22f6b5d29c742383bb189ebe5341ecaf541a9881711f78
+- Evidence fingerprint: b78fe639d7ded52bf754c240ef5611202260e4dd858e0f05539fd9f8ece19536
 
 ## Unverified / unknown
 

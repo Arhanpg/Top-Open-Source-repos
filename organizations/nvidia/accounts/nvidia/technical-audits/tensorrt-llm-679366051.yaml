@@ -1,0 +1,244 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:45:35+00:00'
+evidence_fingerprint: b163379dc171c8cdea7035301a05bf2644b9af2458e2600d946f23a3b91b175c
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/TensorRT-LLM
+  repository_id: 679366051
+  url: https://github.com/NVIDIA/TensorRT-LLM
+  description: TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs)
+    and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also
+    contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant
+    way.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T13:43:38Z'
+  stars: 15257
+  readme_url: https://github.com/NVIDIA/TensorRT-LLM/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fac94ba1fb1b2f390f89a4d114d88cff80a8d324
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  - 3rdparty/CMakeLists.txt
+  - agent-flow/pyproject.toml
+  - cpp/CMakeLists.txt
+  source_files_inspected:
+  - scripts/attribution/sbom/src/trtllm_sbom/cli.py
+  - agent-flow/agent_flow/workflows/agent_team/cli.py
+  - agent-flow/agent_flow/workflows/modeling_bringup/cli.py
+  - agent-flow/agent_flow/workflows/perf_analyze/cli.py
+  repository_tree:
+    status: captured
+    sha: 901b378af1db196e0acde69bbdd7a2dfd379a1f8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: TensorRT LLM ===========================
+  why_used: TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and
+    supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains
+    components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Cuda
+    - C
+    - Groovy
+    - CMake
+    - Shell
+    - Jinja
+    - Makefile
+    - JavaScript
+    - Standard ML
+    - Linker Script
+    frameworks_and_libraries: []
+    dependencies:
+    - PyNvVideoCodec
+    - StrEnum
+    - accelerate
+    - aenum
+    - anyio
+    - apache-tvm-ffi
+    - backoff
+    - backports.zstd
+    - blake3
+    - blobfile
+    - build
+    - cache-dit
+    - claude-agent-sdk
+    - click
+    - click_option_group
+    - colored
+    - cuda-core
+    - cuda-python
+    - cuda-tile
+    - datasets
+    - diffusers
+    - einops
+    - etcd-sdk-python
+    - evaluate
+    - fastapi
+    - filelock
+    - fla-core
+    - flash-attn-4
+    - flashinfer-python
+    - ftfy
+    - graphviz
+    - grpcio
+    - grpcio-health-checking
+    - h5py
+    - jinja2
+    - jsonschema
+    - lazy_loader
+    - librosa
+    - llguidance
+    - matplotlib
+    - mcp
+    - meson
+    - mistral-common
+    - mooncake-transfer-engine-cuda13
+    - mpi4py
+    - mpmath
+    - msgpack
+    - msgspec
+    - nccl4py
+    - ninja
+    - numexpr
+    - numpy
+    - nvidia-cuda-nvrtc
+    - nvidia-cuda-tileiras
+    - nvidia-cudnn-frontend
+    - nvidia-cutlass-dsl
+    - nvidia-matmul-heuristics
+    - nvidia-ml-py
+    - nvidia-nccl-cu13
+    - nvtx
+    - openai
+    - openai-codex
+    - openai-harmony
+    - ordered-set
+    - packaging
+    - pandas
+    - partial_json_parser
+    - patchelf
+    - peft
+    - pillow
+    - plotly
+    - polygraphy
+    - prometheus_client
+    - prometheus_fastapi_instrumentator
+    - protobuf
+    - psutil
+    - pydantic
+    - python-multipart
+    - pyyaml
+    - pyzmq
+    - quack-kernels
+    - rich
+    - safetensors
+    - sentencepiece
+    - setuptools
+    - soundfile
+    - starlette
+    - tiktoken
+    - torch
+    - torch-c-dlpack-ext
+    - torchao
+    - torchvision
+    - transformers
+    - triton
+    - uvicorn
+    - uvloop
+    - xgrammar
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/attribution/sbom/src/trtllm_sbom/cli.py,
+    agent-flow/agent_flow/workflows/agent_team/cli.py, agent-flow/agent_flow/workflows/modeling_bringup/cli.py,
+    agent-flow/agent_flow/workflows/perf_analyze/cli.py'
+  setup_and_usage:
+  - 'Getting Started: To get started with TensorRT-LLM, visit our documentation:'
+  - 'Getting Started: - Supported Hardware, Models, and other Software'
+  - 'Getting Started: - Benchmarking Performance'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/TensorRT-LLM/blob/main/README.md
+  path: README.md
+  blob_sha: fac94ba1fb1b2f390f89a4d114d88cff80a8d324
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: f11380f2d98cea12f943153b5ff3eacb9fdc367f
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: c160257be75b9853bbd0919ea42db0a299960e27
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 5394729c60978c3bd8044b775c83b961ede2b2ef
+  retrieved: true
+- type: manifest
+  path: 3rdparty/CMakeLists.txt
+  blob_sha: cfd485460b19f455366c32dd510d7e692a2df93f
+  retrieved: true
+- type: manifest
+  path: agent-flow/pyproject.toml
+  blob_sha: 981c32cf34c8a945be2dbe35438aa72dd0363932
+  retrieved: true
+- type: manifest
+  path: cpp/CMakeLists.txt
+  blob_sha: e4eaf62071b2580cb08ecc2b95e126e2cf8786c4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 205539998
+    C++: 28677180
+    Cuda: 14631566
+    C: 5916786
+    Groovy: 906022
+    CMake: 448553
+    Shell: 394500
+    Jinja: 63215
+    Makefile: 36079
+    JavaScript: 12173
+    Standard ML: 11101
+    Linker Script: 907
+- type: Git tree
+  status: captured
+  sha: 901b378af1db196e0acde69bbdd7a2dfd379a1f8
+  truncated: false
+- type: source_file
+  path: scripts/attribution/sbom/src/trtllm_sbom/cli.py
+  blob_sha: 5c1695cdebbadc465167e35c505119dd8ad8a71b
+  retrieved: true
+- type: source_file
+  path: agent-flow/agent_flow/workflows/agent_team/cli.py
+  blob_sha: c7435ae12ebff9f36ab0e29ab62449f7d7147c8f
+  retrieved: true
+- type: source_file
+  path: agent-flow/agent_flow/workflows/modeling_bringup/cli.py
+  blob_sha: 817997159a115eddedcb83b95a042418de98af46
+  retrieved: true
+- type: source_file
+  path: agent-flow/agent_flow/workflows/perf_analyze/cli.py
+  blob_sha: 8f04f3476ededc94f77f9934a80462b2a530ca4a
+  retrieved: true

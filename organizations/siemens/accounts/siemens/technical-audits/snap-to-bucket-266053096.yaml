@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:06:01+00:00'
+evidence_fingerprint: 6a2c2b256a0ad38b9bcaeed6cd985d08ababc55dca7457b126873e2ee3668310
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/snap-to-bucket
+  repository_id: 266053096
+  url: https://github.com/siemens/snap-to-bucket
+  description: A python tool to automate moving AWS snapshots into an AWS S3 bucket and restore backups from there
+    as an AWS EBS volume.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-21T20:27:25Z'
+  stars: 5
+  readme_url: https://github.com/siemens/snap-to-bucket/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0e0c2683e250352fff0d22b882e43aaf71683a2d
+  manifest_paths:
+  - pyproject.toml
+  - setup.py
+  source_files_inspected:
+  - src/snap_to_bucket/__init__.py
+  - src/snap_to_bucket/handlers/__init__.py
+  - src/snap_to_bucket/handlers/ec_2_handler.py
+  - src/snap_to_bucket/handlers/fs_handler.py
+  repository_tree:
+    status: captured
+    sha: 0330e96e73eec8cd03682963067408e38381d34f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This tool allows to move data from AWS snapshots to S3 buckets.
+  why_used: A python tool to automate moving AWS snapshots into an AWS S3 bucket and restore backups from there
+    as an AWS EBS volume.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/snap_to_bucket/__init__.py,
+    src/snap_to_bucket/handlers/__init__.py, src/snap_to_bucket/handlers/ec_2_handler.py, src/snap_to_bucket/handlers/fs_handler.py'
+  setup_and_usage:
+  - 'Local installation: $ git clone https://github.com/siemens/snap-to-bucket.git'
+  - 'Local installation: $ python3 -m pip install -U pipenv'
+  - 'Local installation: $ pipenv install --dev --editable .'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/snap-to-bucket/blob/master/README.md
+  path: README.md
+  blob_sha: 0e0c2683e250352fff0d22b882e43aaf71683a2d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 3e4d71c200a97ed96a74cdc1d0fe79dd091c487c
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 09c0330877a99c4e99634ac1628a8e5cb7266118
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 66802
+- type: Git tree
+  status: captured
+  sha: 0330e96e73eec8cd03682963067408e38381d34f
+  truncated: false
+- type: source_file
+  path: src/snap_to_bucket/__init__.py
+  blob_sha: fe7dad7654c4a4ab5a2423b3df61b2a1793af572
+  retrieved: true
+- type: source_file
+  path: src/snap_to_bucket/handlers/__init__.py
+  blob_sha: cadabecc3363b8471af94b7410ceaaf286a7cf86
+  retrieved: true
+- type: source_file
+  path: src/snap_to_bucket/handlers/ec_2_handler.py
+  blob_sha: 3969a2d02080d90ee59281d3653b72d7d7db3b77
+  retrieved: true
+- type: source_file
+  path: src/snap_to_bucket/handlers/fs_handler.py
+  blob_sha: 1e9e8b5f1e829a0c38c1e8f0e871cb6174c13ca7
+  retrieved: true

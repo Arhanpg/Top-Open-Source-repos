@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:51:09+00:00'
+evidence_fingerprint: 61953a022d5bc756c6be418ebf1ec25a41dbb4046c0fa59c4c6aa6f43a09e202
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/WeVisDoc
+  repository_id: 1369493694
+  url: https://github.com/Tencent/WeVisDoc
+  description: WeVisDoc is an end-to-end document parser for page images. Fine-tuned from Qwen3-VL-2B-Instruct and
+    Qwen3-VL-4B-Instruct, it turns a page into structured Markdown, with LaTeX formulas and HTML tables.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-18T02:44:20Z'
+  stars: 526
+  readme_url: https://github.com/Tencent/WeVisDoc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 915675c5d65046a3d3109e787de3f0b7806e9279
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - demos/infer_inputs.py
+  - scripts/run_demo.sh
+  - scripts/serve_vllm.sh
+  - wevisdoc/__init__.py
+  repository_tree:
+    status: captured
+    sha: 92b48c4f685648dc2d154fb0b73987c36964812a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文
+  why_used: WeVisDoc is an end-to-end document parser for page images. Fine-tuned from Qwen3-VL-2B-Instruct and
+    Qwen3-VL-4B-Instruct, it turns a page into structured Markdown, with LaTeX formulas and HTML tables.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - openai
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demos/infer_inputs.py,
+    scripts/run_demo.sh, scripts/serve_vllm.sh, wevisdoc/__init__.py'
+  setup_and_usage:
+  - 'Quick start: Python 3.10+ is required. Install the vLLM and client dependencies:'
+  - 'Quick start: source .venv/bin/activate'
+  - 'Quick start: python -m pip install -r requirements-vllm.txt'
+  - 'Quick start: Start the service in the first terminal:'
+  - 'Quick start: bash scripts/serve_vllm.sh Tencent/WeVisDoc-2B'
+  - 'Quick start: Use Tencent/WeVisDoc-4B instead to run the 4B version.'
+  - 'Quick start: Then process all bundled images from a second terminal:'
+  - 'Quick start: source .venv/bin/activate'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/WeVisDoc/blob/main/README.md
+  path: README.md
+  blob_sha: 915675c5d65046a3d3109e787de3f0b7806e9279
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 172c71242dfc10f2d655d8bfac52a32fb2bcadad
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 11709
+    Shell: 1869
+- type: Git tree
+  status: captured
+  sha: 92b48c4f685648dc2d154fb0b73987c36964812a
+  truncated: false
+- type: source_file
+  path: demos/infer_inputs.py
+  blob_sha: d338de354b8033f8fa86bc9ffa6cc253d9b50e1a
+  retrieved: true
+- type: source_file
+  path: scripts/run_demo.sh
+  blob_sha: 8fbfdc4cb05adb9213fa86fa964cd035d9fdb4e3
+  retrieved: true
+- type: source_file
+  path: scripts/serve_vllm.sh
+  blob_sha: 0e6d44a808b6396d1d3d6ffe69cecd2fb771b78b
+  retrieved: true
+- type: source_file
+  path: wevisdoc/__init__.py
+  blob_sha: e59e795251968b3fa2394ea9b3c1f63f11533805
+  retrieved: true

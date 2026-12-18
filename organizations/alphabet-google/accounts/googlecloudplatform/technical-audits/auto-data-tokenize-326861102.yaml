@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:48:53+00:00'
+evidence_fingerprint: f42d20f93d4ac796d7ba04294bf02315cf27f26b755671224d3a17214742cb52
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/auto-data-tokenize
+  repository_id: 326861102
+  url: https://github.com/GoogleCloudPlatform/auto-data-tokenize
+  description: Identify and tokenize sensitive data automatically using Cloud DLP and Dataflow
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-27T17:24:23Z'
+  stars: 45
+  readme_url: https://github.com/GoogleCloudPlatform/auto-data-tokenize/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 82821b0484bb578e524548ea3983ea475e461a41
+  manifest_paths:
+  - build.gradle
+  source_files_inspected:
+  - src/main/java/com/google/cloud/solutions/autotokenize/common/AvroSchemaToCatalogSchema.java
+  - src/main/java/com/google/cloud/solutions/autotokenize/common/ByteValueConverter.java
+  - src/main/java/com/google/cloud/solutions/autotokenize/common/CsvIO.java
+  - src/main/java/com/google/cloud/solutions/autotokenize/common/CsvRowFlatRecordConvertors.java
+  repository_tree:
+    status: captured
+    sha: 4eec0b8b15968a0add4309e0b9588b619b23c76b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This document discusses how to identify and tokenize data with an automated data transformation pipeline
+    to detect sensitive data like personally identifiable information (PII), using Cloud Data Loss Prevention (Cloud
+    DLP) and Cloud KMS. De-identification techniques like encryption lets you preserve the utility of your data
+    for joining or analytics while reducing the risk of handling the data by obfuscating the raw sensitive identifiers.
+  why_used: Identify and tokenize sensitive data automatically using Cloud DLP and Dataflow
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/cloud/solutions/autotokenize/common/AvroSchemaToCatalogSchema.java,
+    src/main/java/com/google/cloud/solutions/autotokenize/common/ByteValueConverter.java, src/main/java/com/google/cloud/solutions/autotokenize/common/CsvIO.java,
+    src/main/java/com/google/cloud/solutions/autotokenize/common/CsvRowFlatRecordConvertors.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/auto-data-tokenize/blob/main/README.md
+  path: README.md
+  blob_sha: 82821b0484bb578e524548ea3983ea475e461a41
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 65c42b9b87c61e8e34c11020054134536ced124b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 573738
+    Shell: 3584
+- type: Git tree
+  status: captured
+  sha: 4eec0b8b15968a0add4309e0b9588b619b23c76b
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/autotokenize/common/AvroSchemaToCatalogSchema.java
+  blob_sha: 209281512f6d747a3016e8acec8e9f2962466fd2
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/autotokenize/common/ByteValueConverter.java
+  blob_sha: 4f39ca9680643911d8f95cde66f0200e83010c1c
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/autotokenize/common/CsvIO.java
+  blob_sha: c0c71880d286b1ab3f4ab61caeb9becdbbb9156e
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/autotokenize/common/CsvRowFlatRecordConvertors.java
+  blob_sha: 6e86e07dc6244d81520670cb04b00c9eb0c56ed1
+  retrieved: true

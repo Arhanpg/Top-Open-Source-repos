@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:03:18+00:00'
+evidence_fingerprint: 2d17b8e968e40b4f8eea86cecbf8d2406c8184abdc772c0057e2108dc8a1cae8
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/gigya-dotnet-sdk
+  repository_id: 217292090
+  url: https://github.com/SAP/gigya-dotnet-sdk
+  description: SAP CDC (Gigya) dotnet sdk for server
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-16T12:36:17Z'
+  stars: 3
+  readme_url: https://github.com/SAP/gigya-dotnet-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b6d7af84f7bd69103d2ed236f15f54a7626c9589
+  manifest_paths: []
+  source_files_inspected:
+  - Gigya.Socialize.SDK.Tests/GSArrayTests.cs
+  - Gigya.Socialize.SDK.Tests/GSAuthMtlsRequestTests.cs
+  - Gigya.Socialize.SDK.Tests/GSExceptionTests.cs
+  - Gigya.Socialize.SDK.Tests/GSLoggerTests.cs
+  repository_tree:
+    status: captured
+    sha: 55f1964f048ec8a3cae36b5bba01de7dc620d917
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Modern .NET 9 SDK for SAP Customer Data Cloud (Gigya) API.
+  why_used: SAP CDC (Gigya) dotnet sdk for server
+  core_features:
+  - name: '**Full API Compatibility**: Drop-in replacement for the legacy SDK'
+    description: '**Full API Compatibility**: Drop-in replacement for the legacy SDK'
+    evidence:
+    - README.md#Features
+  - name: '**Modern .NET 9**: Built with the latest .NET features and best practices'
+    description: '**Modern .NET 9**: Built with the latest .NET features and best practices'
+    evidence:
+    - README.md#Features
+  - name: '**Nullable Reference Types**: Full nullable annotations for better null safety'
+    description: '**Nullable Reference Types**: Full nullable annotations for better null safety'
+    evidence:
+    - README.md#Features
+  - name: '**Async/Await Support**: Native async methods with CancellationToken support'
+    description: '**Async/Await Support**: Native async methods with CancellationToken support'
+    evidence:
+    - README.md#Features
+  - name: '**mTLS Authentication**: Support for mutual TLS authentication with client certificates'
+    description: '**mTLS Authentication**: Support for mutual TLS authentication with client certificates'
+    evidence:
+    - README.md#Features
+  - name: '**Dependency Injection**: Built-in support for Microsoft.Extensions.DependencyInjection'
+    description: '**Dependency Injection**: Built-in support for Microsoft.Extensions.DependencyInjection'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Gigya.Socialize.SDK.Tests/GSArrayTests.cs,
+    Gigya.Socialize.SDK.Tests/GSAuthMtlsRequestTests.cs, Gigya.Socialize.SDK.Tests/GSExceptionTests.cs, Gigya.Socialize.SDK.Tests/GSLoggerTests.cs'
+  setup_and_usage:
+  - 'Basic Usage: using Gigya.Socialize.SDK;'
+  - 'Basic Usage: // Create a request with API key and secret'
+  - 'Basic Usage: var request = new GSRequest("your-api-key", "your-secret-key", "accounts.getAccountInfo");'
+  - 'Basic Usage: request.SetParam("UID", "user-uid");'
+  - 'Basic Usage: GSResponse response = request.Send();'
+  - 'Basic Usage: // Check the response'
+  - 'Basic Usage: if (response.GetErrorCode() == 0)'
+  - 'Basic Usage: Console.WriteLine(response.GetResponseText());'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/gigya-dotnet-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: b6d7af84f7bd69103d2ed236f15f54a7626c9589
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 268200
+- type: Git tree
+  status: captured
+  sha: 55f1964f048ec8a3cae36b5bba01de7dc620d917
+  truncated: false
+- type: source_file
+  path: Gigya.Socialize.SDK.Tests/GSArrayTests.cs
+  blob_sha: afb5b5e691792ecf8b8ca59e66064d120104b0b4
+  retrieved: true
+- type: source_file
+  path: Gigya.Socialize.SDK.Tests/GSAuthMtlsRequestTests.cs
+  blob_sha: 95f9a01e0d0cd9d4e3ec88b66a3a9d8b4faded8a
+  retrieved: true
+- type: source_file
+  path: Gigya.Socialize.SDK.Tests/GSExceptionTests.cs
+  blob_sha: bc5bf0ad4d655f786dd9b2d471117b0487e9fabb
+  retrieved: true
+- type: source_file
+  path: Gigya.Socialize.SDK.Tests/GSLoggerTests.cs
+  blob_sha: ce747314bd811d69165d0c0f1d7b8ab059d75fd4
+  retrieved: true

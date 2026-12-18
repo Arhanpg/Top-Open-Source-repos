@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:51:33+00:00'
+evidence_fingerprint: ea17c7dcfad9203cc0386027d5612497b9f802c9b09ac2c63a8a76236739b3b7
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/dlwp-benchmark
+  repository_id: 834138586
+  url: https://github.com/amazon-science/dlwp-benchmark
+  description: 'Code for the paper: Comparing and Contrasting Deep Learning Weather Prediction Backbones on Navier-Stokes
+    and Atmospheric Dynamics'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-09T09:00:38Z'
+  stars: 17
+  readme_url: https://github.com/amazon-science/dlwp-benchmark/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 06164ab7eee0e9be9552d6a43f3730349d95df9e
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/dlwpbench/__init__.py
+  - src/dlwpbench/data/datasets/__init__.py
+  - src/dlwpbench/data/datasets/datasets.py
+  - src/dlwpbench/data/datasets/datasets_candidates.py
+  repository_tree:
+    status: captured
+    sha: efb6a395edbb9e5a4fd13682e122c8a2d2b4fea7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'A benchmark to compare different deep learning models and their backbones on synthetic Navier-Stokes
+    and real-world data from WeatherBench, published in the ICLR 2024 AI4DiffEq Workshop and in the NeurIPS 2024
+    Datasets and Benchmarks track:'
+  why_used: 'Code for the paper: Comparing and Contrasting Deep Learning Weather Prediction Backbones on Navier-Stokes
+    and Atmospheric Dynamics'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/dlwpbench/__init__.py,
+    src/dlwpbench/data/datasets/__init__.py, src/dlwpbench/data/datasets/datasets.py, src/dlwpbench/data/datasets/datasets_candidates.py'
+  setup_and_usage:
+  - 'Getting Started: To install the package, first create an environment, cd into it, and install the DLWPBench
+    package via'
+  - 'Getting Started: conda create -n dlwpbench python=3.11 -y && conda activate dlwpbench'
+  - 'Getting Started: In the pip Neuraloperator package, the tucker decomposition for TFNO is not installed, so
+    manually install the package from the source repository with'
+  - 'Getting Started: git clone https://github.com/NeuralOperator/neuraloperator'
+  - 'Getting Started: git checkout 05c01c3 # (optional) use the repository state that is compatible with checkpoints
+    from our work'
+  - 'Getting Started: pip install -r requirements.txt'
+  - 'Getting Started: Moreover, install the torch-harmonics package for Spherical Fourier Neural Operators from
+    the source repository with the following commands'
+  - 'Getting Started: git clone https://github.com/NVIDIA/torch-harmonics.git'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/dlwp-benchmark/blob/main/README.md
+  path: README.md
+  blob_sha: 06164ab7eee0e9be9552d6a43f3730349d95df9e
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: ac0c37ad454719b3dcbaf621d59dced9ab0f2b0f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 995937
+- type: Git tree
+  status: captured
+  sha: efb6a395edbb9e5a4fd13682e122c8a2d2b4fea7
+  truncated: false
+- type: source_file
+  path: src/dlwpbench/__init__.py
+  blob_sha: 03f633acf8ec11943b86ca27ca9841a18a49b98d
+  retrieved: true
+- type: source_file
+  path: src/dlwpbench/data/datasets/__init__.py
+  blob_sha: fd18a3e16a6d9805680b42380eac15d467577b60
+  retrieved: true
+- type: source_file
+  path: src/dlwpbench/data/datasets/datasets.py
+  blob_sha: e8334eb1825cee489cf90c5f1df80bd2cd311f97
+  retrieved: true
+- type: source_file
+  path: src/dlwpbench/data/datasets/datasets_candidates.py
+  blob_sha: 3b09faeee5d409a31eb5d4d0806c01f62c72367a
+  retrieved: true

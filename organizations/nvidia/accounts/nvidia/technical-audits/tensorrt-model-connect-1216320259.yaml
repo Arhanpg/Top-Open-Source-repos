@@ -1,0 +1,182 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:48:07+00:00'
+evidence_fingerprint: f957f07644a57d850cc8d1ce9c8576467a5d5cd76812365688418361ed2bd69a
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/TensorRT-Model-Connect
+  repository_id: 1216320259
+  url: https://github.com/NVIDIA/TensorRT-Model-Connect
+  description: From PyTorch model to end-to-end TensorRT inference experience in two commands—AI-native, cross-platform,
+    and built for the best possible user experience.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T21:52:47Z'
+  stars: 312
+  readme_url: https://github.com/NVIDIA/TensorRT-Model-Connect/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a68e9a7afbd4cdc30344463fc6b3cffb97e6c515
+  manifest_paths:
+  - CMakeLists.txt
+  - Dockerfile
+  - pyproject.toml
+  - website/package.json
+  - apps/aiperf_qual/requirements.txt
+  - apps/perf_serving/requirements.txt
+  source_files_inspected:
+  - apps/server/main.cpp
+  - apps/server/python/trtmc_server/__main__.py
+  - apps/server/python/trtmc_server/app.py
+  - apps/server/python/trtmc_server/cli.py
+  repository_tree:
+    status: captured
+    sha: cfd0621a15422828de3f6b4dfa250b13088d1bf5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Documentation&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;Quick Start&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;Model
+    Support&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;API Reference
+  why_used: From PyTorch model to end-to-end TensorRT inference experience in two commands—AI-native, cross-platform,
+    and built for the best possible user experience.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - C
+    - CMake
+    - Cuda
+    - JavaScript
+    - CSS
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@docusaurus/core'
+    - '@docusaurus/preset-classic'
+    - '@docusaurus/theme-mermaid'
+    - '@fontsource-variable/inter'
+    - '@mdx-js/react'
+    - '@mermaid-js/layout-elk'
+    - '@viz-js/viz'
+    - PyYAML
+    - accelerate
+    - aiperf
+    - apache-tvm-ffi
+    - clsx
+    - cuda-python
+    - datasets
+    - diffusers
+    - fastapi
+    - h5py
+    - huggingface_hub
+    - lucide-react
+    - ml_dtypes
+    - numpy
+    - onnx
+    - pillow
+    - prism-react-renderer
+    - pycocotools
+    - python-multipart
+    - pyyaml
+    - rouge-score
+    - sacrebleu
+    - safetensors
+    - scipy
+    - sentencepiece
+    - soundfile
+    - tensorrt
+    - timm
+    - transformers
+    - uvicorn
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: apps/server/main.cpp,
+    apps/server/python/trtmc_server/__main__.py, apps/server/python/trtmc_server/app.py, apps/server/python/trtmc_server/cli.py'
+  setup_and_usage:
+  - '🚀 Getting Started: **Recommended Quick Start: AI-Native**'
+  - '🚀 Getting Started: Give an AI coding agent with terminal, Docker, and NVIDIA GPU access this'
+  - '🚀 Getting Started: /goal Use the current TensorRT-Model-Connect checkout, or clone'
+  - '🚀 Getting Started: https://github.com/NVIDIA/TensorRT-Model-Connect.git if none is provided. Read'
+  - '🚀 Getting Started: AGENTS.md, then follow website/docs/getting-started/source-build.md and'
+  - '🚀 Getting Started: website/docs/getting-started/quick-start.md exactly. Do not modify source,'
+  - '🚀 Getting Started: tests, Dockerfiles, git history, or remote state. Report the selected GPU,'
+  - '🚀 Getting Started: exact commands, bundle path, inference output, and any deviation from the'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/TensorRT-Model-Connect/blob/main/README.md
+  path: README.md
+  blob_sha: a68e9a7afbd4cdc30344463fc6b3cffb97e6c515
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 1ee5252d0b194316bd4a758db60faf687d410188
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 355738db721577785655da5abd77f443132dc48f
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: ed188d76cbbf8e2e90a9ab48502f8a8365069137
+  retrieved: true
+- type: manifest
+  path: website/package.json
+  blob_sha: 6728c24bc82c83e096b25ca14224cacb0fa7633e
+  retrieved: true
+- type: manifest
+  path: apps/aiperf_qual/requirements.txt
+  blob_sha: b1d0d199617d19f2876199862db48e34146b543f
+  retrieved: true
+- type: manifest
+  path: apps/perf_serving/requirements.txt
+  blob_sha: 1e62be95529cf7669b11ceaef61360a43be68091
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 60302104
+    C++: 44471458
+    C: 1566712
+    CMake: 1369930
+    Cuda: 468843
+    JavaScript: 96967
+    CSS: 5429
+    Dockerfile: 3926
+    Shell: 1567
+- type: Git tree
+  status: captured
+  sha: cfd0621a15422828de3f6b4dfa250b13088d1bf5
+  truncated: false
+- type: source_file
+  path: apps/server/main.cpp
+  blob_sha: 757e1b7b67a4dc0496b92b70f7878b7bf87259e1
+  retrieved: true
+- type: source_file
+  path: apps/server/python/trtmc_server/__main__.py
+  blob_sha: 1da38ba7de3347fe8162f54e6bad72f7235c33fc
+  retrieved: true
+- type: source_file
+  path: apps/server/python/trtmc_server/app.py
+  blob_sha: aea75b9555a9f3ccad9e59122390e3377a783433
+  retrieved: true
+- type: source_file
+  path: apps/server/python/trtmc_server/cli.py
+  blob_sha: fba757b89a1e95449fb67be33bf00182ad54206b
+  retrieved: true

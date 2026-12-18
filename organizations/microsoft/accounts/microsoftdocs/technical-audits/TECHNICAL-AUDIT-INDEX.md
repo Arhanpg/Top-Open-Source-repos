@@ -1,11 +1,11 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-17T19:37:24+00:00
+Updated: 2026-12-18T00:10:06+00:00
 
 ## Status counts
 
-- evidence_only: 203
-- insufficient_evidence: 4
+- evidence_only: 212
+- insufficient_evidence: 5
 
 ## Repository dossiers
 
@@ -98,7 +98,17 @@ Updated: 2026-12-17T19:37:24+00:00
 | devrampup-494464413 | evidence_only | [devrampup-494464413.md](devrampup-494464413.md) | [devrampup-494464413.yaml](devrampup-494464413.yaml) |
 | devrelaxevalidationsppev3-269164821 | evidence_only | [devrelaxevalidationsppev3-269164821.md](devrelaxevalidationsppev3-269164821.md) | [devrelaxevalidationsppev3-269164821.yaml](devrelaxevalidationsppev3-269164821.yaml) |
 | docscontentnav-241456640 | evidence_only | [docscontentnav-241456640.md](docscontentnav-241456640.md) | [docscontentnav-241456640.yaml](docscontentnav-241456640.yaml) |
+| docslocfeedback-223050368 | insufficient_evidence | [docslocfeedback-223050368.md](docslocfeedback-223050368.md) | [docslocfeedback-223050368.yaml](docslocfeedback-223050368.yaml) |
+| docsplayground-114222466 | evidence_only | [docsplayground-114222466.md](docsplayground-114222466.md) | [docsplayground-114222466.yaml](docsplayground-114222466.yaml) |
 | docyamlauthoringdemo-198337831 | evidence_only | [docyamlauthoringdemo-198337831.md](docyamlauthoringdemo-198337831.md) | [docyamlauthoringdemo-198337831.yaml](docyamlauthoringdemo-198337831.yaml) |
+| dotnet-archive-146646153 | evidence_only | [dotnet-archive-146646153.md](dotnet-archive-146646153.md) | [dotnet-archive-146646153.yaml](dotnet-archive-146646153.yaml) |
+| dotnet-data-for-beginners-697488795 | evidence_only | [dotnet-data-for-beginners-697488795.md](dotnet-data-for-beginners-697488795.md) | [dotnet-data-for-beginners-697488795.yaml](dotnet-data-for-beginners-697488795.yaml) |
+| dotnet-iot-assets-310356589 | evidence_only | [dotnet-iot-assets-310356589.md](dotnet-iot-assets-310356589.md) | [dotnet-iot-assets-310356589.yaml](dotnet-iot-assets-310356589.yaml) |
+| dotnet-iot-for-beginners-511303459 | evidence_only | [dotnet-iot-for-beginners-511303459.md](dotnet-iot-for-beginners-511303459.md) | [dotnet-iot-for-beginners-511303459.yaml](dotnet-iot-for-beginners-511303459.yaml) |
+| dynamics-365-ai-185856804 | evidence_only | [dynamics-365-ai-185856804.md](dynamics-365-ai-185856804.md) | [dynamics-365-ai-185856804.yaml](dynamics-365-ai-185856804.yaml) |
+| dynamics-365-contact-center-823676923 | evidence_only | [dynamics-365-contact-center-823676923.md](dynamics-365-contact-center-823676923.md) | [dynamics-365-contact-center-823676923.yaml](dynamics-365-contact-center-823676923.yaml) |
+| dynamics-365-customer-engagement-126158546 | evidence_only | [dynamics-365-customer-engagement-126158546.md](dynamics-365-customer-engagement-126158546.md) | [dynamics-365-customer-engagement-126158546.yaml](dynamics-365-customer-engagement-126158546.yaml) |
+| dynamics-365-fraud-protection-220509294 | evidence_only | [dynamics-365-fraud-protection-220509294.md](dynamics-365-fraud-protection-220509294.md) | [dynamics-365-fraud-protection-220509294.yaml](dynamics-365-fraud-protection-220509294.yaml) |
 | dynamicsax2012-msdn-135879903 | insufficient_evidence | [dynamicsax2012-msdn-135879903.md](dynamicsax2012-msdn-135879903.md) | [dynamicsax2012-msdn-135879903.yaml](dynamicsax2012-msdn-135879903.yaml) |
 | dynamicsax2012-technet-132710343 | insufficient_evidence | [dynamicsax2012-technet-132710343.md](dynamicsax2012-technet-132710343.md) | [dynamicsax2012-technet-132710343.yaml](dynamicsax2012-technet-132710343.yaml) |
 | e2e-mic-transfer-dynamic-95089449 | evidence_only | [e2e-mic-transfer-dynamic-95089449.md](e2e-mic-transfer-dynamic-95089449.md) | [e2e-mic-transfer-dynamic-95089449.yaml](e2e-mic-transfer-dynamic-95089449.yaml) |

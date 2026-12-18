@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:09:09+00:00'
+evidence_fingerprint: 0345f9761a1a9db0968671b85f010ae8b9360f4e2b77f06b34729e49390f8848
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-durable-execution-sdk-python-testing
+  repository_id: 1052905006
+  url: https://github.com/aws/aws-durable-execution-sdk-python-testing
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-10T17:19:28Z'
+  stars: 10
+  readme_url: https://github.com/aws/aws-durable-execution-sdk-python-testing/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 108487ec6d30bd790d4329cbcbcd3b1502257ea2
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  source_files_inspected:
+  - src/aws_durable_execution_sdk_python_testing/cli.py
+  - src/aws_durable_execution_sdk_python_testing/web/server.py
+  - src/aws_durable_execution_sdk_python_testing/__about__.py
+  - src/aws_durable_execution_sdk_python_testing/__init__.py
+  repository_tree:
+    status: captured
+    sha: c438b4d9ced38de2b7eed77537e66ce81b5536ad
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This package is now maintained as part of the AWS Durable Execution SDK for Python monorepo:'
+  why_used: 'This package is now maintained as part of the AWS Durable Execution SDK for Python monorepo:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws_durable_execution_sdk_python
+    - boto3
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/aws_durable_execution_sdk_python_testing/cli.py,
+    src/aws_durable_execution_sdk_python_testing/web/server.py, src/aws_durable_execution_sdk_python_testing/__about__.py,
+    src/aws_durable_execution_sdk_python_testing/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-durable-execution-sdk-python-testing/blob/main/README.md
+  path: README.md
+  blob_sha: 108487ec6d30bd790d4329cbcbcd3b1502257ea2
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 30d3a7f38e39f1955d2c329c23fd7c83c9610cee
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 9efff243bc18fb7aadef2ba22fb9cf4e2dd6572d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1471771
+    Dockerfile: 585
+- type: Git tree
+  status: captured
+  sha: c438b4d9ced38de2b7eed77537e66ce81b5536ad
+  truncated: false
+- type: source_file
+  path: src/aws_durable_execution_sdk_python_testing/cli.py
+  blob_sha: 85dcb7d3208ffb08aa4e438ba5c20e966105c8a6
+  retrieved: true
+- type: source_file
+  path: src/aws_durable_execution_sdk_python_testing/web/server.py
+  blob_sha: 89cb219be120ea9e0101f1486e08ec0ba972db40
+  retrieved: true
+- type: source_file
+  path: src/aws_durable_execution_sdk_python_testing/__about__.py
+  blob_sha: 698e248aff462a7c7531e65f7937bf6941003490
+  retrieved: true
+- type: source_file
+  path: src/aws_durable_execution_sdk_python_testing/__init__.py
+  blob_sha: c25db1ce8eca1f7950431d23551c8b8d861f8167
+  retrieved: true

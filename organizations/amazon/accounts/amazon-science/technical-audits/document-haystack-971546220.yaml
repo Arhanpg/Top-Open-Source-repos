@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:56:37+00:00'
+evidence_fingerprint: 4cf490eb88a43a61f64c8f5ce6305a9b1bbb998a9c64b46e12b40f6afea1a195
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/document-haystack
+  repository_id: 971546220
+  url: https://github.com/amazon-science/document-haystack
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-30T21:59:33Z'
+  stars: 5
+  readme_url: https://github.com/amazon-science/document-haystack/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d9c028f557bd4be36437066222e017cab6628874
+  manifest_paths: []
+  source_files_inspected:
+  - src/evaluation/depth_analysis_heatmap.py
+  - src/evaluation/full_set_evaluation_nova.sh
+  - src/evaluation/print_average_scores.sh
+  - src/evaluation/single_doc_evaluation_nova.py
+  repository_tree:
+    status: captured
+    sha: 5c6a8b4cab7175082fc6934540438e5c362f9769
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the inference and evaluation scripts for the paper “Document Haystack: A Long
+    Context Multimodal Image/Document Understanding Vision LLM Benchmark”.'
+  why_used: 'This repository contains the inference and evaluation scripts for the paper “Document Haystack: A Long
+    Context Multimodal Image/Document Understanding Vision LLM Benchmark”.'
+  core_features:
+  - name: '**Document Formats**: Text, Image, PDF'
+    description: '**Document Formats**: Text, Image, PDF'
+    evidence:
+    - README.md#Key Features
+  - name: '**Document Range**: 5-200 pages'
+    description: '**Document Range**: 5-200 pages'
+    evidence:
+    - README.md#Key Features
+  - name: '**Dataset Size**: 400 document variants'
+    description: '**Dataset Size**: 400 document variants'
+    evidence:
+    - README.md#Key Features
+  - name: '**Question Pool**: 8,250 evaluation questions'
+    description: '**Question Pool**: 8,250 evaluation questions'
+    evidence:
+    - README.md#Key Features
+  - name: '**Needle Types**:'
+    description: '**Needle Types**:'
+    evidence:
+    - README.md#Key Features
+  - name: Multimodal (text + image)
+    description: Multimodal (text + image)
+    evidence:
+    - README.md#Key Features
+  - name: '**Automated Evaluation Framework**'
+    description: '**Automated Evaluation Framework**'
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/evaluation/depth_analysis_heatmap.py,
+    src/evaluation/full_set_evaluation_nova.sh, src/evaluation/print_average_scores.sh, src/evaluation/single_doc_evaluation_nova.py'
+  setup_and_usage:
+  - 'Installation: 1. Clone the repository:'
+  - 'Installation: 2. Install required dependencies:'
+  - 'Installation: pip install boto3 matplotlib numpy seaborn'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/document-haystack/blob/main/README.md
+  path: README.md
+  blob_sha: d9c028f557bd4be36437066222e017cab6628874
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 26487
+    Shell: 8571
+- type: Git tree
+  status: captured
+  sha: 5c6a8b4cab7175082fc6934540438e5c362f9769
+  truncated: false
+- type: source_file
+  path: src/evaluation/depth_analysis_heatmap.py
+  blob_sha: 83a8b95b3053b9d89a2ff944dbeb42e6d81f5745
+  retrieved: true
+- type: source_file
+  path: src/evaluation/full_set_evaluation_nova.sh
+  blob_sha: b374bb0d4dbb96b848b5995c461f1cee43a24a1e
+  retrieved: true
+- type: source_file
+  path: src/evaluation/print_average_scores.sh
+  blob_sha: 583282790f05d92402d14ff58f5670ad4f092641
+  retrieved: true
+- type: source_file
+  path: src/evaluation/single_doc_evaluation_nova.py
+  blob_sha: 1a9c9f2793a0044b2f9a7356363d9cd91106b680
+  retrieved: true

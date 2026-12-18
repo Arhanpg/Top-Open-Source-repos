@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:00:05+00:00'
+evidence_fingerprint: 7f7853eec88d43a54b7f73e5b6cefc9713e9a3441403284b570c6d126291284a
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-service-discovery
+  repository_id: 258322673
+  url: https://github.com/apple/swift-service-discovery
+  description: A service discovery API for Swift.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T08:30:36Z'
+  stars: 243
+  readme_url: https://github.com/apple/swift-service-discovery/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 236b0c14bb44f5a82b299aef578808299578b668
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - Sources/ServiceDiscovery/FilterInstanceServiceDiscovery.swift
+  - Sources/ServiceDiscovery/HostPort.swift
+  - Sources/ServiceDiscovery/InMemoryServiceDiscovery.swift
+  repository_tree:
+    status: captured
+    sha: d13f48634c052ef9c38df870f45d301feed28a64
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Service Discovery API for Swift.
+  why_used: A service discovery API for Swift.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/ServiceDiscovery/FilterInstanceServiceDiscovery.swift,
+    Sources/ServiceDiscovery/HostPort.swift, Sources/ServiceDiscovery/InMemoryServiceDiscovery.swift'
+  setup_and_usage:
+  - 'Getting started: If you have a server-side Swift application and would like to locate other services within
+    the same system for making HTTP requests or RPCs, then SwiftServiceDiscovery is the right library for the job.
+    Below you will find all you need to know to get started.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-service-discovery/blob/main/README.md
+  path: README.md
+  blob_sha: 236b0c14bb44f5a82b299aef578808299578b668
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 155964
+- type: Git tree
+  status: captured
+  sha: d13f48634c052ef9c38df870f45d301feed28a64
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: aa5880b4bd58afa997b87553f49bcb45113f7cdb
+  retrieved: true
+- type: source_file
+  path: Sources/ServiceDiscovery/FilterInstanceServiceDiscovery.swift
+  blob_sha: d33e4cc2abebf28f57c676b6ddb6bb96eccf0f33
+  retrieved: true
+- type: source_file
+  path: Sources/ServiceDiscovery/HostPort.swift
+  blob_sha: 2705c24fbb77e912036b8e4cdd95429736b8778d
+  retrieved: true
+- type: source_file
+  path: Sources/ServiceDiscovery/InMemoryServiceDiscovery.swift
+  blob_sha: 975c73c4ce690b63cb6842bc99ce87753cfc7276
+  retrieved: true

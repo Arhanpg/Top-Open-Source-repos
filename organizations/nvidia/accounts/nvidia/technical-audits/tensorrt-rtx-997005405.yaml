@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:50:38+00:00'
+evidence_fingerprint: 9fc8d7f37a8bdeb3456f135a664943ccf6d373d0a720cb1206c9df738d248d11
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/TensorRT-RTX
+  repository_id: 997005405
+  url: https://github.com/NVIDIA/TensorRT-RTX
+  description: NVIDIA TensorRT-RTX is an SDK for high-performance AI inference on NVIDIA RTX GPUs. This repository
+    contains Open-Source Software components of TensorRT-RTX.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-15T23:44:23Z'
+  stars: 120
+  readme_url: https://github.com/NVIDIA/TensorRT-RTX/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c7517886e6009b4862fe4c05da7a35ee716a4e5d
+  manifest_paths:
+  - demo/setup.py
+  - samples/CMakeLists.txt
+  - .github/workflows/pyproject.toml
+  - demo/flux1.dev/requirements.txt
+  - demo/flux2/requirements.txt
+  - demo/flux3/requirements.txt
+  source_files_inspected:
+  - .github/workflows/build.py
+  - .github/workflows/test.py
+  - .github/workflows/utils.py
+  repository_tree:
+    status: captured
+    sha: 3ba99f9b53cd3189e7af066dcf32c07effaf317a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: TensorRT for RTX builds on the proven performance of the NVIDIA TensorRT inference library, and simplifies
+    the deployment of AI models on NVIDIA RTX GPUs across desktops, laptops, and workstations.
+  why_used: NVIDIA TensorRT-RTX is an SDK for high-performance AI inference on NVIDIA RTX GPUs. This repository
+    contains Open-Source Software components of TensorRT-RTX.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - cuda-python
+    - diffusers
+    - huggingface-hub
+    - ipython
+    - ipywidgets
+    - jupyter
+    - ml_dtypes
+    - numpy
+    - nvidia-modelopt
+    - packaging
+    - pillow
+    - polygraphy
+    - protobuf
+    - requests
+    - safetensors
+    - sentencepiece
+    - tensorrt-rtx
+    - torch
+    - torch-tensorrt-rtx
+    - torchvision
+    - tqdm
+    - transformers
+    - zstandard
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/workflows/build.py,
+    .github/workflows/test.py, .github/workflows/utils.py, demo/flux1.dev/__init__.py'
+  setup_and_usage:
+  - 'Quickstart Examples: - Samples that illustrate key TensorRT-RTX capabilities and API usage in C++ and Python.'
+  - 'Quickstart Examples: - Demos that highlight practical deployment considerations and reference implementations
+    of popular models.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/TensorRT-RTX/blob/main/README.md
+  path: README.md
+  blob_sha: c7517886e6009b4862fe4c05da7a35ee716a4e5d
+  retrieved: true
+- type: manifest
+  path: demo/setup.py
+  blob_sha: feda38ab75b52fa21189ae0bae1bd1e059a3654c
+  retrieved: true
+- type: manifest
+  path: samples/CMakeLists.txt
+  blob_sha: 8fa6a9e12ee1b2b2d51ccf8018e16a15b2501e79
+  retrieved: true
+- type: manifest
+  path: .github/workflows/pyproject.toml
+  blob_sha: 39abca8f18299352e6fc3c59a317aea20652a990
+  retrieved: true
+- type: manifest
+  path: demo/flux1.dev/requirements.txt
+  blob_sha: 154d2cbdf0ccde3cb4afa52d29a19b1926ce51a6
+  retrieved: true
+- type: manifest
+  path: demo/flux2/requirements.txt
+  blob_sha: 633732730623408e8be992d02c70e732f195cd32
+  retrieved: true
+- type: manifest
+  path: demo/flux3/requirements.txt
+  blob_sha: 3d832950edd98737bdd5963491622aa5b028b4d5
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 3ba99f9b53cd3189e7af066dcf32c07effaf317a
+  truncated: false
+- type: source_file
+  path: .github/workflows/build.py
+  blob_sha: 81424cbca1461f467bf335aba4c77af486a7cd4d
+  retrieved: true
+- type: source_file
+  path: .github/workflows/test.py
+  blob_sha: 9be4c37a2843ab7109456be82258d7c57c4d7c91
+  retrieved: true
+- type: source_file
+  path: .github/workflows/utils.py
+  blob_sha: 09aa44fd08020d95e1b9b663d33553231557c9ae
+  retrieved: true
+- type: source_file
+  path: demo/flux1.dev/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

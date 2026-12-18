@@ -1,0 +1,185 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:47:26+00:00'
+evidence_fingerprint: d9893a3439696159ae1c53b6cf10019abfcd14ec4fd5db9e2a7c6de028897205
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-protobuf
+  repository_id: 67177488
+  url: https://github.com/apple/swift-protobuf
+  description: Plugin and runtime library for using protobuf with Swift
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T22:05:22Z'
+  stars: 4979
+  readme_url: https://github.com/apple/swift-protobuf/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 296c1905c3c0fcfabf47d0d01a99decb5af797b6
+  manifest_paths:
+  - CMakeLists.txt
+  - Makefile
+  - Sources/CMakeLists.txt
+  - Performance/runners/CMakeLists.txt
+  - Sources/protoc-gen-swift/CMakeLists.txt
+  - Sources/SwiftProtobuf/CMakeLists.txt
+  source_files_inspected:
+  - Sources/protobuf/abseil/absl/time/internal/cctz/src/cctz_benchmark.cc
+  - Sources/protobuf/abseil/absl/time/internal/cctz/src/civil_time_detail.cc
+  - Sources/protobuf/abseil/absl/time/internal/cctz/src/civil_time_test.cc
+  - Sources/protobuf/abseil/absl/time/internal/cctz/src/test_time_zone_names.cc
+  repository_tree:
+    status: captured
+    sha: d588a4264c48240fec4b2f4a16045c6f120f15d6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Welcome to Swift Protobuf!**'
+  why_used: Plugin and runtime library for using protobuf with Swift
+  core_features:
+  - name: 'Safety: The protobuf code-generation system avoids the'
+    description: 'Safety: The protobuf code-generation system avoids the'
+    evidence:
+    - README.md#Features of SwiftProtobuf
+  - name: 'Correctness: SwiftProtobuf passes both its own extensive'
+    description: 'Correctness: SwiftProtobuf passes both its own extensive'
+    evidence:
+    - README.md#Features of SwiftProtobuf
+  - name: 'Schema-driven: Defining your data structures in a separate'
+    description: 'Schema-driven: Defining your data structures in a separate'
+    evidence:
+    - README.md#Features of SwiftProtobuf
+  - name: 'Idiomatic: SwiftProtobuf takes full advantage of the Swift language.'
+    description: 'Idiomatic: SwiftProtobuf takes full advantage of the Swift language.'
+    evidence:
+    - README.md#Features of SwiftProtobuf
+  - name: 'Efficient binary serialization: The .serializedBytes()'
+    description: 'Efficient binary serialization: The .serializedBytes()'
+    evidence:
+    - README.md#Features of SwiftProtobuf
+  - name: 'Standard JSON serialization: The .jsonUTF8Bytes() method returns a JSON'
+    description: 'Standard JSON serialization: The .jsonUTF8Bytes() method returns a JSON'
+    evidence:
+    - README.md#Features of SwiftProtobuf
+  - name: 'Hashable, Equatable: The generated struct can be put into a'
+    description: 'Hashable, Equatable: The generated struct can be put into a'
+    evidence:
+    - README.md#Features of SwiftProtobuf
+  - name: 'Performant: The binary and JSON serializers have been'
+    description: 'Performant: The binary and JSON serializers have been'
+    evidence:
+    - README.md#Features of SwiftProtobuf
+  - name: 'Extensible: You can add your own Swift extensions to any'
+    description: 'Extensible: You can add your own Swift extensions to any'
+    evidence:
+    - README.md#Features of SwiftProtobuf
+  technology_stack:
+    languages:
+    - Swift
+    - C++
+    - C
+    - Starlark
+    - NASL
+    - CMake
+    - Python
+    - Shell
+    - Makefile
+    - Pawn
+    - JavaScript
+    - HTML
+    - CSS
+    - Linker Script
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Sources/protobuf/abseil/absl/time/internal/cctz/src/cctz_benchmark.cc,
+    Sources/protobuf/abseil/absl/time/internal/cctz/src/civil_time_detail.cc, Sources/protobuf/abseil/absl/time/internal/cctz/src/civil_time_test.cc,
+    Sources/protobuf/abseil/absl/time/internal/cctz/src/test_time_zone_names.cc'
+  setup_and_usage:
+  - 'Getting Started: If you''ve worked with Protocol Buffers before, adding Swift support is very'
+  - 'Getting Started: simple: you just need to build the protoc-gen-swift program and copy it into'
+  - 'Getting Started: The protoc program will find and use it automatically, allowing you'
+  - 'Getting Started: to build Swift sources for your proto files.'
+  - 'Getting Started: You will also, of course, need to add the SwiftProtobuf runtime library to'
+  - 'Getting Started: your project as explained below.'
+  - 'Quick Start: Once you have installed the code generator, used it to'
+  - 'Quick Start: generate Swift code from your .proto file, and'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-protobuf/blob/main/README.md
+  path: README.md
+  blob_sha: 296c1905c3c0fcfabf47d0d01a99decb5af797b6
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 9a273492135aa4ae23e24f1c3b4bced788c036b8
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 9b5ff85cdab8036d2371cc97a04ca4d330bbc092
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: 3e1950f1df0f6f0df3ed1699cedf01bc3c95dcea
+  retrieved: true
+- type: manifest
+  path: Performance/runners/CMakeLists.txt
+  blob_sha: aab3cf81bf2e85a2251de919d8f315ccd427f0ac
+  retrieved: true
+- type: manifest
+  path: Sources/protoc-gen-swift/CMakeLists.txt
+  blob_sha: 144a69c9a5aa25f6b15b2c45d5361b3622f5078b
+  retrieved: true
+- type: manifest
+  path: Sources/SwiftProtobuf/CMakeLists.txt
+  blob_sha: a8d78aaf3ad64280d2ccb553ac3332d9c1845908
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 26282212
+    C++: 18590664
+    C: 2720849
+    Starlark: 558024
+    NASL: 244420
+    CMake: 170996
+    Python: 58922
+    Shell: 49208
+    Makefile: 30934
+    Pawn: 9716
+    JavaScript: 8529
+    HTML: 954
+    CSS: 357
+    Linker Script: 352
+- type: Git tree
+  status: captured
+  sha: d588a4264c48240fec4b2f4a16045c6f120f15d6
+  truncated: false
+- type: source_file
+  path: Sources/protobuf/abseil/absl/time/internal/cctz/src/cctz_benchmark.cc
+  blob_sha: ce2781871d41f09f26c569bb5c738d1b179bdd7b
+  retrieved: true
+- type: source_file
+  path: Sources/protobuf/abseil/absl/time/internal/cctz/src/civil_time_detail.cc
+  blob_sha: 0b07e397e560d1db14e54b84758831e9c7e918bc
+  retrieved: true
+- type: source_file
+  path: Sources/protobuf/abseil/absl/time/internal/cctz/src/civil_time_test.cc
+  blob_sha: a5a71230419f3f39a595735277b17eaf237b599d
+  retrieved: true
+- type: source_file
+  path: Sources/protobuf/abseil/absl/time/internal/cctz/src/test_time_zone_names.cc
+  blob_sha: ab54c9ae70a8faa9ac01c9ac8522aa2a27f3884f
+  retrieved: true

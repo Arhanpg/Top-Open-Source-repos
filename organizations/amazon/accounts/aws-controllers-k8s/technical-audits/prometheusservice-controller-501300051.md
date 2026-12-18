@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T02:08:07+00:00
+- Generated: 2026-12-18T00:09:17+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, test/e2e/requirements.txt
 - Sampled source files: cmd/controller/main.go, pkg/resource/alert_manager_definition/delta.go, pkg/resource/alert_manager_definition/descriptor.go, pkg/resource/alert_manager_definition/hooks.go
 - Git tree state: captured
-- Evidence fingerprint: 008f939e3c68def4262a3b8847ae08903214b1a262ec7339db818bbbf33cb8cd
+- Evidence fingerprint: 6667a455536cbf0bbfb8844b49bd6f6247f3c920bf24c16cd48c6d23c6c00365
 
 ## Unverified / unknown
 

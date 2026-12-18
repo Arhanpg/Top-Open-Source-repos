@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-13T09:09:55+00:00'
-evidence_fingerprint: 22b486586a16a919a37a8c5cfe78975b3581a4cf00e2cad64a216cda41e88591
+generated_at: '2026-12-17T23:57:50+00:00'
+evidence_fingerprint: 44e44f6d14b150fed422608f9f78b6d98bbf4927b65e41a393ebfd0276f993a5
 repository_metadata:
   company: Microsoft
   account: dotnet
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-06T05:02:15Z'
-  stars: 4359
+  pushed_at: '2026-12-13T01:05:23Z'
+  stars: 4362
   readme_url: https://github.com/dotnet/fsharp/blob/main/README.md
   readme_path: README.md
   readme_sha: 922bcb9b2a6b0a7c2e7a895b24f34ce1d8ec4da8
@@ -24,10 +24,10 @@ repository_metadata:
   - src/FSharp.VisualStudio.Extension/ExtensionEntrypoint.cs
   - src/FSharp.VisualStudio.Extension/FSharpExtensionSettings.cs
   - src/FSharp.VisualStudio.Extension/FSharpLanguageServerProvider.cs
-  - vsintegration/src/FSharp.LanguageService.Base/CodeWindowManager.cs
+  - src/FSharp.VisualStudio.Extension/VsTelemetryReporter.cs
   repository_tree:
     status: captured
-    sha: 4c82416656194f3a621091f4264a0929d0e61612
+    sha: 03df71a2a4cd17ec69ea2ce78d904cb25705bc3d
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -50,8 +50,8 @@ analysis:
     - Python
     - CMake
     - OCaml
-    - Forth
     - Jupyter Notebook
+    - Forth
     - RenderScript
     frameworks_and_libraries: []
     dependencies: []
@@ -62,7 +62,7 @@ analysis:
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/FSharp.VisualStudio.Extension/ExtensionEntrypoint.cs,
     src/FSharp.VisualStudio.Extension/FSharpExtensionSettings.cs, src/FSharp.VisualStudio.Extension/FSharpLanguageServerProvider.cs,
-    vsintegration/src/FSharp.LanguageService.Base/CodeWindowManager.cs'
+    src/FSharp.VisualStudio.Extension/VsTelemetryReporter.cs'
   setup_and_usage:
   - 'Quickstart on Windows: Build from the command line:'
   - 'Quickstart on Windows: The build depends on an installation of Visual Studio. To build the compiler without
@@ -85,39 +85,39 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    F#: 45787433
+    F#: 46049874
     Rich Text Format: 2831370
-    C#: 2756662
+    C#: 2797544
     Visual Basic .NET: 1061670
-    PowerShell: 320109
+    PowerShell: 320792
     Shell: 178548
-    Batchfile: 50761
+    Batchfile: 52203
     HTML: 33268
     BrighterScript: 32448
     GLSL: 18643
     Python: 17004
     CMake: 15510
     OCaml: 6527
-    Forth: 4943
     Jupyter Notebook: 4666
+    Forth: 4431
     RenderScript: 95
 - type: Git tree
   status: captured
-  sha: 4c82416656194f3a621091f4264a0929d0e61612
+  sha: 03df71a2a4cd17ec69ea2ce78d904cb25705bc3d
   truncated: false
 - type: source_file
   path: src/FSharp.VisualStudio.Extension/ExtensionEntrypoint.cs
-  blob_sha: ba47320b925ea4f787994c9595f68f8006f230be
+  blob_sha: f1cce243d7e2793b2c77f80fc776159ea7c490c6
   retrieved: true
 - type: source_file
   path: src/FSharp.VisualStudio.Extension/FSharpExtensionSettings.cs
-  blob_sha: edc3e7adcff9cfc719f43b18b95b1496102b76d2
+  blob_sha: 48ac24e83122fba03218a3c0dd8fad4dbc1aee9d
   retrieved: true
 - type: source_file
   path: src/FSharp.VisualStudio.Extension/FSharpLanguageServerProvider.cs
-  blob_sha: c4f90a7ca1dd1f89b5a20c8c4728b7d9846e71f1
+  blob_sha: 785338b75c481177fc7847baf5a3a4516f06f154
   retrieved: true
 - type: source_file
-  path: vsintegration/src/FSharp.LanguageService.Base/CodeWindowManager.cs
-  blob_sha: be53a4abf371c6612f9db5f074ac8051e9601d99
+  path: src/FSharp.VisualStudio.Extension/VsTelemetryReporter.cs
+  blob_sha: 9d7766e3861d7a607a7a50dc2119bd430dcb8377
   retrieved: true

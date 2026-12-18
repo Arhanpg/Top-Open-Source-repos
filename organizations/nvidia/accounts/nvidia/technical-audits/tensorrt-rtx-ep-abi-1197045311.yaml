@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:53:10+00:00'
+evidence_fingerprint: 7aabea7c1312f9294113da9982028a651c861812ad4ae17a2bcdd55b7f9e4d4d
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/TensorRT-RTX-EP-ABI
+  repository_id: 1197045311
+  url: https://github.com/NVIDIA/TensorRT-RTX-EP-ABI
+  description: The NVIDIA TensorRT RTX Execution Provider (EP) is an inference deployment solution designed specifically
+    for NVIDIA RTX GPUs, optimized for client-centric use cases.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T11:34:33Z'
+  stars: 34
+  readme_url: https://github.com/NVIDIA/TensorRT-RTX-EP-ABI/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 83ebf25b80e9f80c6a6d3cbf07490009b9f5549b
+  manifest_paths:
+  - CMakeLists.txt
+  - docs/requirements.txt
+  - python/pyproject.toml
+  - python/setup.py
+  - tests/CMakeLists.txt
+  - examples/cxx/CMakeLists.txt
+  source_files_inspected:
+  - src/clip_bound_compatibility.cc
+  - src/clip_bound_compatibility.h
+  - src/cuda_graph.cc
+  - src/cuda_graph.h
+  repository_tree:
+    status: captured
+    sha: 2523d37a480e17fbf21d5ac935fe2910530ecd54
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The NVIDIA TensorRT RTX Execution Provider (EP) is an inference deployment solution designed specifically
+    for NVIDIA RTX GPUs, optimized for client-centric use cases. It is built as a standalone plugin that implements
+    the ORT Plugin EP ABI and leverages TensorRT for RTX to accelerate ONNX models on RTX GPUs (Ampere and later).
+  why_used: The NVIDIA TensorRT RTX Execution Provider (EP) is an inference deployment solution designed specifically
+    for NVIDIA RTX GPUs, optimized for client-centric use cases.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - CMake
+    - C
+    - Linker Script
+    frameworks_and_libraries: []
+    dependencies:
+    - Sphinx
+    - myst-parser
+    - sphinx-rtd-theme
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/clip_bound_compatibility.cc,
+    src/clip_bound_compatibility.h, src/cuda_graph.cc, src/cuda_graph.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/TensorRT-RTX-EP-ABI/blob/main/README.md
+  path: README.md
+  blob_sha: 83ebf25b80e9f80c6a6d3cbf07490009b9f5549b
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: ad53d5677ac39c477d2a511dd0d927a5910294a4
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: f9a130a38b28d385d3999de2622ab6cce150c62b
+  retrieved: true
+- type: manifest
+  path: python/pyproject.toml
+  blob_sha: 1ee3c9c4499327787439cb01fe27213f8934349f
+  retrieved: true
+- type: manifest
+  path: python/setup.py
+  blob_sha: 83ad3ac75dec35b0fc63d6ff4777ff0d89912a25
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: 5a3ecc6cb9073005b07b4027bdd2b7af3a195b2e
+  retrieved: true
+- type: manifest
+  path: examples/cxx/CMakeLists.txt
+  blob_sha: 849dd77f3b03fa0de4b63c096f01ea1c9fe3b88c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1780285
+    Python: 138274
+    CMake: 57463
+    C: 5090
+    Linker Script: 80
+- type: Git tree
+  status: captured
+  sha: 2523d37a480e17fbf21d5ac935fe2910530ecd54
+  truncated: false
+- type: source_file
+  path: src/clip_bound_compatibility.cc
+  blob_sha: 912e56ef8dbb8441418127894a22527d0e2b00d7
+  retrieved: true
+- type: source_file
+  path: src/clip_bound_compatibility.h
+  blob_sha: f366eb7d341c3accc7a7d52fac6825fe54e8fff9
+  retrieved: true
+- type: source_file
+  path: src/cuda_graph.cc
+  blob_sha: eba24769a4ee336b1fc4e7adbbb9f42d6bc9358e
+  retrieved: true
+- type: source_file
+  path: src/cuda_graph.h
+  blob_sha: 54fc0abf27343d31105e47798eafadce2868ce4d
+  retrieved: true

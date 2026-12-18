@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:56:05+00:00'
+evidence_fingerprint: c15bc47f421e03d7567ccff039247f2b11c9402a39a2f9a75603ffcb59b2014f
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/simatic-ai-launcher
+  repository_id: 286480448
+  url: https://github.com/siemens/simatic-ai-launcher
+  description: Get started with the toolbox of SIMATIC Artificial Intelligence Launcher.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-09T07:21:04Z'
+  stars: 18
+  readme_url: https://github.com/siemens/simatic-ai-launcher/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bcafd7074c9edcc4621fba3ae032535ce0485ff3
+  manifest_paths:
+  - ai-examples/image-classification/requirements.txt
+  source_files_inspected:
+  - ai-examples/image-classification/scripts/label_image.py
+  - ai-examples/image-classification/scripts/retrain.py
+  repository_tree:
+    status: captured
+    sha: 4b33059138144a8af4374405b3a835a7ef5777f6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project focuses on the code examples referenced in SIMATIC AI Launcher. An automotive engineer can
+    create and train effective neural networks to use them in the SIMATIC AI setup by following the instructions
+    on the Getting Started pages of the SIMATIC AI Launcher. For a detailed explanation of the example notebooks,
+    and further information, visit our portal. This project also contains configuration files to build isolated
+    python environments, containing all the necessary packages to execute the IPython notebooks.
+  why_used: Get started with the toolbox of SIMATIC Artificial Intelligence Launcher.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - h5py
+    - ipython-genutils
+    - jsonschema
+    - matplotlib
+    - nbformat
+    - pillow
+    - scipy
+    - tensorflow
+    - tensorflow-hub
+    - urllib3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ai-examples/image-classification/scripts/label_image.py,
+    ai-examples/image-classification/scripts/retrain.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/simatic-ai-launcher/blob/master/README.md
+  path: README.md
+  blob_sha: bcafd7074c9edcc4621fba3ae032535ce0485ff3
+  retrieved: true
+- type: manifest
+  path: ai-examples/image-classification/requirements.txt
+  blob_sha: e7458ef8d67040623bcf63ec1bcadf73e29e7ee8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 60574
+    Jupyter Notebook: 18652
+- type: Git tree
+  status: captured
+  sha: 4b33059138144a8af4374405b3a835a7ef5777f6
+  truncated: false
+- type: source_file
+  path: ai-examples/image-classification/scripts/label_image.py
+  blob_sha: 60c681c1a5dfc5649da4b84380d38fe75e2e1f46
+  retrieved: true
+- type: source_file
+  path: ai-examples/image-classification/scripts/retrain.py
+  blob_sha: 18a2bddadf4b1013f229a00eb9ff86076c8329f3
+  retrieved: true

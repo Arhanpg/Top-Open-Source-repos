@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T09:07:54+00:00
+- Generated: 2026-12-18T00:00:50+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: HTML, SCSS, JavaScript, TypeScript, CSS, Shell
+- Languages: HTML, SCSS, JavaScript, TypeScript, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @actions/core, @babel/core, @chromatic-com/storybook, @commitlint/cli, @commitlint/config-conventional, @eslint/eslintrc, @eslint/js, @fundamental-styles/common-css, @modelcontextprotocol/sdk, @nx/devkit, @nx/eslint, @nx/eslint-plugin, @nx/js, @nx/plugin, @nx/react, @nx/web, @sap-theming/theming-base-content, @storybook/addon-a11y, @storybook/addon-docs, @storybook/addon-links, @storybook/html-vite, @storybook/icons, @swc/core, @types/fs-extra, @types/node, @types/react, @types/react-dom, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vitejs/plugin-react, ajv, ajv-formats, autoprefixer, bundlesize, clean-css, conventional-changelog, conventional-changelog-angular, conventional-recommended-bump, cross-env, cssnano, eslint, eslint-config-prettier, eslint-plugin-import, eslint-plugin-jsx-a11y, eslint-plugin-react, eslint-plugin-react-hooks, eslint-plugin-storybook, fast-glob, fs-extra, fundamental-styles, git-semver-tags, glob, globals, husky, jsdom, jsonc-eslint-parser, lerna, lint-staged, lodash, markdown-to-jsx, nx, nx-stylelint, postcss, postcss-banner, postcss-import, postcss-normalize-charset, postcss-scss, prettier, react, react-dom, remark-gfm, sass, semver, storybook, stylelint, stylelint-config-standard-scss, stylelint-scss, through2, tocbot, tslib, typescript, typescript-eslint, vite, vite-tsconfig-paths, vitest, vitest-axe, zod
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, packages/common-css/package.json, packages/cx/package.json, packages/mcp/package.json, packages/styles/package.json, packages/theming-preview/package.json
 - Sampled source files: packages/configuration/src/index.ts, packages/doc-ui/src/index.ts, packages/mcp/src/index.ts, packages/storybook/src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 02a251e09af96b662d44c1c53dd6882fbeab697fc0b00a11ccbaa4049a13edb0
+- Evidence fingerprint: fc84ece197e59b3c898fca82637982e75e356e292976db8d3ef264dee9d915dd
 
 ## Unverified / unknown
 

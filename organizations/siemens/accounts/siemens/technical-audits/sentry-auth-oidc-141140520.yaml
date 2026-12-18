@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:45:57+00:00'
+evidence_fingerprint: 551c48704e1b850a6a2285918ca025ea14a8d838ed8176eb43830b61895e49d7
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/sentry-auth-oidc
+  repository_id: 141140520
+  url: https://github.com/siemens/sentry-auth-oidc
+  description: OpenID Connect SSO provider for Sentry
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-12T12:58:09Z'
+  stars: 90
+  readme_url: https://github.com/siemens/sentry-auth-oidc/blob/master/README.rst
+  readme_path: README.rst
+  readme_sha: c9f27b8c697f3cb9dad3a2b234fab14a649ac798
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  source_files_inspected:
+  - oidc/apps.py
+  - oidc/constants.py
+  - oidc/provider.py
+  repository_tree:
+    status: captured
+    sha: e0d0230f59f06ee8bf2be5885d6d705f39b33de7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: OpenIDConnect Auth for Sentry =============================
+  why_used: OpenID Connect SSO provider for Sentry
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: oidc/__init__.py,
+    oidc/apps.py, oidc/constants.py, oidc/provider.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/sentry-auth-oidc/blob/master/README.rst
+  path: README.rst
+  blob_sha: c9f27b8c697f3cb9dad3a2b234fab14a649ac798
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 79af6a35d1ed7ea99570fd10555056e672b57012
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 2bb7c20f8c2cd7a40e25d7225e6f698816a0003c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 17442
+    Makefile: 888
+    HTML: 146
+- type: Git tree
+  status: captured
+  sha: e0d0230f59f06ee8bf2be5885d6d705f39b33de7
+  truncated: false
+- type: source_file
+  path: oidc/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: oidc/apps.py
+  blob_sha: 774d4b8805c3107e3e929eee13688ce0a217869c
+  retrieved: true
+- type: source_file
+  path: oidc/constants.py
+  blob_sha: 252aab8e71a69afd32728f42f113392506c6120b
+  retrieved: true
+- type: source_file
+  path: oidc/provider.py
+  blob_sha: 0afbd9cdf2ace91b28210e9b9c8acff0c184170b
+  retrieved: true

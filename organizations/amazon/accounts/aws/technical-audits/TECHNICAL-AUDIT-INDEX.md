@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-17T19:37:13+00:00
+Updated: 2026-12-18T00:10:00+00:00
 
 ## Status counts
 
-- evidence_only: 151
+- evidence_only: 154
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -165,6 +165,9 @@ Updated: 2026-12-17T19:37:13+00:00
 | aws-durable-execution-docs-1155835529 | evidence_only | [aws-durable-execution-docs-1155835529.md](aws-durable-execution-docs-1155835529.md) | [aws-durable-execution-docs-1155835529.yaml](aws-durable-execution-docs-1155835529.yaml) |
 | aws-durable-execution-sdk-go-1309068111 | evidence_only | [aws-durable-execution-sdk-go-1309068111.md](aws-durable-execution-sdk-go-1309068111.md) | [aws-durable-execution-sdk-go-1309068111.yaml](aws-durable-execution-sdk-go-1309068111.yaml) |
 | aws-durable-execution-sdk-java-1124528661 | evidence_only | [aws-durable-execution-sdk-java-1124528661.md](aws-durable-execution-sdk-java-1124528661.md) | [aws-durable-execution-sdk-java-1124528661.yaml](aws-durable-execution-sdk-java-1124528661.yaml) |
+| aws-durable-execution-sdk-js-1038735190 | evidence_only | [aws-durable-execution-sdk-js-1038735190.md](aws-durable-execution-sdk-js-1038735190.md) | [aws-durable-execution-sdk-js-1038735190.yaml](aws-durable-execution-sdk-js-1038735190.yaml) |
+| aws-durable-execution-sdk-python-1052903600 | evidence_only | [aws-durable-execution-sdk-python-1052903600.md](aws-durable-execution-sdk-python-1052903600.md) | [aws-durable-execution-sdk-python-1052903600.yaml](aws-durable-execution-sdk-python-1052903600.yaml) |
+| aws-durable-execution-sdk-python-testing-1052905006 | evidence_only | [aws-durable-execution-sdk-python-testing-1052905006.md](aws-durable-execution-sdk-python-testing-1052905006.md) | [aws-durable-execution-sdk-python-testing-1052905006.yaml](aws-durable-execution-sdk-python-testing-1052905006.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

@@ -1,0 +1,208 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:03:57+00:00'
+evidence_fingerprint: fb9922e26d4e067c6b84f08d1895ef9d1059c115681c54e656b67ca62c36e874
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/autopilot-cost-calculator
+  repository_id: 690501965
+  url: https://github.com/GoogleCloudPlatform/autopilot-cost-calculator
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-14T03:49:53Z'
+  stars: 35
+  readme_url: https://github.com/GoogleCloudPlatform/autopilot-cost-calculator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 39c03c2c1cf3d5c25fd0cfdd3eadfdf4ac381890
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - main.go
+  - calculator/calculator.go
+  - calculator/pricing.go
+  - cluster/cluster.go
+  repository_tree:
+    status: captured
+    sha: 460f3829900bd10078e97f41b6560a499209e553
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '***'
+  why_used: '***'
+  core_features:
+  - name: '**Modern Terminal UI**: Rich CLI output with Google Cloud palette, KPI summary cards, badges for compute
+      classes, and structured breakdown tables powered by Cha'
+    description: '**Modern Terminal UI**: Rich CLI output with Google Cloud palette, KPI summary cards, badges for
+      compute classes, and structured breakdown tables powered by Charm Lipgloss.'
+    evidence:
+    - README.md#Features
+  - name: '**Commitment Discounts**: Automatic calculation of 1-Year (20% CUD) and 3-Year (45% CUD) committed use
+      discounts and projected monthly savings.'
+    description: '**Commitment Discounts**: Automatic calculation of 1-Year (20% CUD) and 3-Year (45% CUD) committed
+      use discounts and projected monthly savings.'
+    evidence:
+    - README.md#Features
+  - name: '**Spot & Accelerator Support**: Automatic detection and separate pricing for Spot instances and GPU accelerators
+      (NVIDIA T4, L4, A100, H100).'
+    description: '**Spot & Accelerator Support**: Automatic detection and separate pricing for Spot instances and
+      GPU accelerators (NVIDIA T4, L4, A100, H100).'
+    evidence:
+    - README.md#Features
+  - name: '**Multiple Export Formats**: Export full cost breakdowns to **JSON**, **CSV** (for spreadsheets), or
+      **Markdown** (for documentation/PRs).'
+    description: '**Multiple Export Formats**: Export full cost breakdowns to **JSON**, **CSV** (for spreadsheets),
+      or **Markdown** (for documentation/PRs).'
+    evidence:
+    - README.md#Features
+  - name: '**Zero-Config Standalone Binary**: Embedded default configuration with fallback support; runs anywhere
+      without external file dependencies.'
+    description: '**Zero-Config Standalone Binary**: Embedded default configuration with fallback support; runs
+      anywhere without external file dependencies.'
+    evidence:
+    - README.md#Features
+  - name: '**Interactive Demo Mode**: Preview and test the tool instantly without GCP credentials using --demo.'
+    description: '**Interactive Demo Mode**: Preview and test the tool instantly without GCP credentials using --demo.'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - github.com/aymanbagabas/go-osc52/v2
+    - github.com/aymanbagabas/go-udiff
+    - github.com/cespare/xxhash/v2
+    - github.com/charmbracelet/colorprofile
+    - github.com/charmbracelet/lipgloss
+    - github.com/charmbracelet/x/ansi
+    - github.com/charmbracelet/x/cellbuf
+    - github.com/charmbracelet/x/exp/golden
+    - github.com/charmbracelet/x/term
+    - github.com/clipperhouse/displaywidth
+    - github.com/clipperhouse/uax29/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/felixge/httpsnoop
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/gogo/protobuf
+    - github.com/golang/protobuf
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/gofuzz
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/imdario/mergo
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/lucasb-eyer/go-colorful
+    - github.com/mailru/easyjson
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-runewidth
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/muesli/termenv
+    - github.com/munnerz/goautoneg
+    - github.com/rivo/uniseg
+    - github.com/spf13/pflag
+    - github.com/x448/float16
+    - github.com/xo/terminfo
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/trace
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/inf.v0
+    - gopkg.in/ini.v1
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/metrics
+    - k8s.io/utils
+    - sigs.k8s.io/json
+    - sigs.k8s.io/structured-merge-diff/v4
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, calculator/calculator.go,
+    calculator/pricing.go, cluster/cluster.go'
+  setup_and_usage:
+  - 'Installation & Building: Prerequisites: Go (1.23 or newer).'
+  - 'Usage: Before running the tool against a live cluster, make sure you have the gcloud CLI installed and configured.'
+  - 'Usage: 1. **Enable Cloud Billing API on your project:**'
+  - 'Usage: https://console.cloud.google.com/apis/api/cloudbilling.googleapis.com/metrics?project=PROJECT_NAME'
+  - 'Usage: 2. **Authenticate with GCP:**'
+  - 'Usage: gcloud auth application-default login'
+  - 'Usage: 3. **Get credentials for your target GKE cluster:**'
+  - 'Usage: gcloud container clusters get-credentials CLUSTER_NAME --zone ZONE --project PROJECT_NAME'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/autopilot-cost-calculator/blob/main/README.md
+  path: README.md
+  blob_sha: 39c03c2c1cf3d5c25fd0cfdd3eadfdf4ac381890
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 1aa167d69cf7c07ff52f85ea744bc5efe2bc4377
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 98883
+- type: Git tree
+  status: captured
+  sha: 460f3829900bd10078e97f41b6560a499209e553
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: c2c94efe84d2f0673bbfc695694de5f194ce22b1
+  retrieved: true
+- type: source_file
+  path: calculator/calculator.go
+  blob_sha: 751f53dede8376e7f0160c33cf0ae5b6f7aca1c0
+  retrieved: true
+- type: source_file
+  path: calculator/pricing.go
+  blob_sha: b856202462f5ebaf5b8aaff23c27f4636bdb5473
+  retrieved: true
+- type: source_file
+  path: cluster/cluster.go
+  blob_sha: b8b72898b243c829b4ae1940bd7ef25ba223a2a0
+  retrieved: true

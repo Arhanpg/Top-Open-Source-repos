@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:50:53+00:00'
+evidence_fingerprint: 8c1ab97c256281dcdc0fe88659605b7f66c9a20daeac18382470cb651da27714
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/leanix-report-burndown-old
+  repository_id: 133870184
+  url: https://github.com/SAP-samples/leanix-report-burndown-old
+  description: null
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-16T08:20:01Z'
+  stars: 0
+  readme_url: https://github.com/SAP-samples/leanix-report-burndown-old/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5019655e6d136e2580a5efcda2c74e18ed6e7b26
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.js
+  - src/Category.js
+  - src/ChartInstance.js
+  - src/DataProvider.js
+  repository_tree:
+    status: captured
+    sha: f1f60667130af85df568fb49146e056d5df5fab9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Unknown from inspected evidence
+  why_used: Unknown from inspected evidence
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@leanix/reporting'
+    - babel-core
+    - babel-loader
+    - babel-preset-env
+    - bootstrap
+    - c3
+    - copy-webpack-plugin
+    - css-loader
+    - file-loader
+    - fstream
+    - html-webpack-plugin
+    - http-proxy
+    - moment
+    - moment-range
+    - request
+    - style-loader
+    - tar
+    - url-loader
+    - webpack
+    - webpack-dev-server
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.js, src/Category.js,
+    src/ChartInstance.js, src/DataProvider.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/leanix-report-burndown-old/blob/master/README.md
+  path: README.md
+  blob_sha: 5019655e6d136e2580a5efcda2c74e18ed6e7b26
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 601cce592ab2c9e278b6c38904d1cd90df57fcff
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 17414
+    CSS: 586
+    HTML: 577
+- type: Git tree
+  status: captured
+  sha: f1f60667130af85df568fb49146e056d5df5fab9
+  truncated: false
+- type: source_file
+  path: src/index.js
+  blob_sha: 7511263933214ddcd1883cf80d0d319b6247c359
+  retrieved: true
+- type: source_file
+  path: src/Category.js
+  blob_sha: 16b3a741e1d5ff0651a4a93a0dee1a75b37069ea
+  retrieved: true
+- type: source_file
+  path: src/ChartInstance.js
+  blob_sha: 23dfa5cb97b468694be921bb50364563a6f51173
+  retrieved: true
+- type: source_file
+  path: src/DataProvider.js
+  blob_sha: 6c09aff840c68c28dc3807045c0832b4c44d5160
+  retrieved: true

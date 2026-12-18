@@ -1,0 +1,169 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:55:42+00:00'
+evidence_fingerprint: 4335beefacc36ef3eb4f5d94480dbfe1e2f9da21a4927573f391645dd2b0de45
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/TileGym
+  repository_id: 1095536676
+  url: https://github.com/NVIDIA/TileGym
+  description: Helpful kernel tutorials, examples and SKILLs for tile-based GPU programming
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T14:06:57Z'
+  stars: 852
+  readme_url: https://github.com/NVIDIA/TileGym/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c3e9a14de7dff5f5d451b79a138c556b2fcde447
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  - modeling/transformers/Dockerfile
+  - modeling/transformers/pyproject.toml
+  - src/tilegym/ops/cutile_rs/cutile_kernels/Cargo.toml
+  source_files_inspected:
+  - modeling/transformers/src/tilegym_hf_bench/__main__.py
+  - src/tilegym/ops/cutile_rs/cutile_kernels/src/lib.rs
+  - modeling/transformers/src/tilegym_hf_bench/__init__.py
+  - modeling/transformers/src/tilegym_hf_bench/_cli.py
+  repository_tree:
+    status: captured
+    sha: 3ef0bfca030bd46b40f8d963c4e433c588179fbb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文 | 繁體中文 | 日本語 | Français
+  why_used: Helpful kernel tutorials, examples and SKILLs for tile-based GPU programming
+  core_features:
+  - name: Rich collection of CUDA Tile kernel examples
+    description: Rich collection of CUDA Tile kernel examples
+    evidence:
+    - README.md#Features
+  - name: Practical kernel implementations for common deep learning operators
+    description: Practical kernel implementations for common deep learning operators
+    evidence:
+    - README.md#Features
+  - name: Performance benchmarking to evaluate kernel efficiency
+    description: Performance benchmarking to evaluate kernel efficiency
+    evidence:
+    - README.md#Features
+  - name: End-to-end integration examples with popular LLMs (Llama 3.1, DeepSeek V2)
+    description: End-to-end integration examples with popular LLMs (Llama 3.1, DeepSeek V2)
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - Cuda
+    - Rust
+    - Shell
+    - Standard ML
+    - Julia
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - cuda-async
+    - cuda-bindings
+    - cuda-core
+    - cuda-tile
+    - cutile
+    - cutile-compiler
+    - cutile-macro
+    - filelock
+    - huggingface-hub
+    - huggingface_hub
+    - matplotlib
+    - numpy
+    - pandas
+    - pillow
+    - protobuf
+    - pyyaml
+    - sentencepiece
+    - tilegym
+    - tokenizers
+    - torch
+    - transformers
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: modeling/transformers/src/tilegym_hf_bench/__main__.py,
+    src/tilegym/ops/cutile_rs/cutile_kernels/src/lib.rs, modeling/transformers/src/tilegym_hf_bench/__init__.py,
+    modeling/transformers/src/tilegym_hf_bench/_cli.py'
+  setup_and_usage:
+  - 'Quick Start: There are three main ways to use TileGym:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/TileGym/blob/main/README.md
+  path: README.md
+  blob_sha: c3e9a14de7dff5f5d451b79a138c556b2fcde447
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 9aa8961fd67bf49c46f5e9fbbf3df59c8a2528b6
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 2ab1e8b07b83646a8aa128e233fe298f20ccc20d
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 0f7cc9afb621da37e00cab3d7b429e4eee7bd2ae
+  retrieved: true
+- type: manifest
+  path: modeling/transformers/Dockerfile
+  blob_sha: e755b948f9f8c768c00283ef9bed4d22827122af
+  retrieved: true
+- type: manifest
+  path: modeling/transformers/pyproject.toml
+  blob_sha: fc8a05411688980a6f5b01f794f84fe18eeeec1e
+  retrieved: true
+- type: manifest
+  path: src/tilegym/ops/cutile_rs/cutile_kernels/Cargo.toml
+  blob_sha: 782b3a30bae2e8ec1bf9ddcff162e9d433952ac1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5167541
+    Cuda: 292962
+    Rust: 120086
+    Shell: 116262
+    Standard ML: 72861
+    Julia: 42119
+    Dockerfile: 2216
+- type: Git tree
+  status: captured
+  sha: 3ef0bfca030bd46b40f8d963c4e433c588179fbb
+  truncated: false
+- type: source_file
+  path: modeling/transformers/src/tilegym_hf_bench/__main__.py
+  blob_sha: 9aa9e5151c25b45100e5658b2fa965fe81ddd948
+  retrieved: true
+- type: source_file
+  path: src/tilegym/ops/cutile_rs/cutile_kernels/src/lib.rs
+  blob_sha: b7b27f0f2d126e05b7a72692a442dabf441acca8
+  retrieved: true
+- type: source_file
+  path: modeling/transformers/src/tilegym_hf_bench/__init__.py
+  blob_sha: ff0d639125f303a2ecef350280439605ed2def7b
+  retrieved: true
+- type: source_file
+  path: modeling/transformers/src/tilegym_hf_bench/_cli.py
+  blob_sha: 437bcbb33d2d59e1c866325620cac96e4de4725c
+  retrieved: true

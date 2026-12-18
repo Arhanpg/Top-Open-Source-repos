@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:05:46+00:00'
+evidence_fingerprint: 70dda997d84099bb03bda652ac116e1f4c9c4cc75f8c7ad3545a22a229cc701f
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/gigya-flutter-plugin
+  repository_id: 270628312
+  url: https://github.com/SAP/gigya-flutter-plugin
+  description: Plugin for easily integrating SAP CDC functionality and flows into your Flutter app.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-21T13:36:57Z'
+  stars: 16
+  readme_url: https://github.com/SAP/gigya-flutter-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a9593facdf23dbd1e12b653524c452dae9a3ab01
+  manifest_paths:
+  - android/build.gradle
+  - example/android/build.gradle
+  - example/android/app/build.gradle
+  source_files_inspected:
+  - android/src/main/kotlin/com/sap/gigya_flutter_plugin/GigyaFlutterPlugin.kt
+  - android/src/main/kotlin/com/sap/gigya_flutter_plugin/GigyaSDKWrapper.kt
+  - android/src/main/kotlin/com/sap/gigya_flutter_plugin/ScreenSetEventDelegate.kt
+  - example/android/app/src/main/kotlin/com/sap/gigya_flutter_plugin_example/gigya/providers/FacebookProviderWrapper.java
+  repository_tree:
+    status: captured
+    sha: 416e54489ca2b2d3c7800bcfa8cb57e62e45c2fb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Flutter plugin for interfacing Gigya's native SDKs into a Flutter application using Dart.
+  why_used: Plugin for easily integrating SAP CDC functionality and flows into your Flutter app.
+  core_features: []
+  technology_stack:
+    languages:
+    - Dart
+    - Kotlin
+    - Swift
+    - Java
+    - Ruby
+    - Objective-C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: android/src/main/kotlin/com/sap/gigya_flutter_plugin/GigyaFlutterPlugin.kt,
+    android/src/main/kotlin/com/sap/gigya_flutter_plugin/GigyaSDKWrapper.kt, android/src/main/kotlin/com/sap/gigya_flutter_plugin/ScreenSetEventDelegate.kt,
+    example/android/app/src/main/kotlin/com/sap/gigya_flutter_plugin_example/gigya/providers/FacebookProviderWrapper.java'
+  setup_and_usage:
+  - 'Download and Installation: Add the Flutter plugin to your **pubspec.yaml** project configuration file.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/gigya-flutter-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: a9593facdf23dbd1e12b653524c452dae9a3ab01
+  retrieved: true
+- type: manifest
+  path: android/build.gradle
+  blob_sha: abe10ee52daf23017a73409fa5029d5af56d629a
+  retrieved: true
+- type: manifest
+  path: example/android/build.gradle
+  blob_sha: bc157bd1a12b9084c8bb65ade59863a6b71818c8
+  retrieved: true
+- type: manifest
+  path: example/android/app/build.gradle
+  blob_sha: d250890f82d6c3899d66fe830c19ed5ebbb7d25f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dart: 165104
+    Kotlin: 61089
+    Swift: 53500
+    Java: 13593
+    Ruby: 2302
+    Objective-C: 753
+- type: Git tree
+  status: captured
+  sha: 416e54489ca2b2d3c7800bcfa8cb57e62e45c2fb
+  truncated: false
+- type: source_file
+  path: android/src/main/kotlin/com/sap/gigya_flutter_plugin/GigyaFlutterPlugin.kt
+  blob_sha: 4521b257b51574f860e2519f4d976c143c1d0636
+  retrieved: true
+- type: source_file
+  path: android/src/main/kotlin/com/sap/gigya_flutter_plugin/GigyaSDKWrapper.kt
+  blob_sha: cdd540fedd86a693c2e016277ad2b994378d74f0
+  retrieved: true
+- type: source_file
+  path: android/src/main/kotlin/com/sap/gigya_flutter_plugin/ScreenSetEventDelegate.kt
+  blob_sha: 8dc387c3c72f3f65297787d75f5f0b6f6482789d
+  retrieved: true
+- type: source_file
+  path: example/android/app/src/main/kotlin/com/sap/gigya_flutter_plugin_example/gigya/providers/FacebookProviderWrapper.java
+  blob_sha: b2d38fb341c992adad8f6475acb9c176ae8a6f7c
+  retrieved: true

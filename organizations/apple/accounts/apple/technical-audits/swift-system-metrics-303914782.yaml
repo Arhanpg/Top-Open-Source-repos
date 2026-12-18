@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:09:57+00:00'
+evidence_fingerprint: a569ac14e651250d60fe980a8a2f3721534a5fb4bb3480f72bd861e7fb3bfcb4
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-system-metrics
+  repository_id: 303914782
+  url: https://github.com/apple/swift-system-metrics
+  description: Report process-level system metrics (memory, CPU, file descriptors) to Swift Metrics
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T11:37:16Z'
+  stars: 186
+  readme_url: https://github.com/apple/swift-system-metrics/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 996a93c34bc5fa07e82f8dce973ede616088dad8
+  manifest_paths:
+  - Examples/ServiceIntegration/Dockerfile
+  source_files_inspected:
+  - Package.swift
+  - Scripts/test-examples.sh
+  - Sources/SystemMetrics/SystemMetricsMonitor+Darwin.swift
+  - Sources/SystemMetrics/SystemMetricsMonitor+FreeBSD.swift
+  repository_tree:
+    status: captured
+    sha: 3cd04774a5ee421be07dbfe81e5b5413c683d5b6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Swift library for reporting process-level system metrics (memory, CPU, file descriptors) to Swift Metrics.
+  why_used: Report process-level system metrics (memory, CPU, file descriptors) to Swift Metrics
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Scripts/test-examples.sh,
+    Sources/SystemMetrics/SystemMetricsMonitor+Darwin.swift, Sources/SystemMetrics/SystemMetricsMonitor+FreeBSD.swift'
+  setup_and_usage:
+  - 'Quick start: Add the dependency to your Package.swift:'
+  - 'Quick start: .package(url: "https://github.com/apple/swift-system-metrics", from: "1.0.0")'
+  - 'Quick start: Add the library dependency to your target:'
+  - 'Quick start: .product(name: "SystemMetrics", package: "swift-system-metrics")'
+  - 'Quick start: Import and use in your code:'
+  - 'Quick start: import ServiceLifecycle'
+  - 'Quick start: static func main() async throws {'
+  - 'Quick start: // Create a logger, or use one of the existing loggers'
+  limitations:
+  - 'Supported platforms and minimum versions: The library is supported on macOS, Linux and FreeBSD.'
+  - 'Supported platforms and minimum versions: | Component | macOS | Linux | FreeBSD |'
+  - 'Supported platforms and minimum versions: | ------------- | ----- | ------| ------- |'
+  - 'Supported platforms and minimum versions: | SystemMetrics | ✅ 13+ | ✅ | ✅ |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-system-metrics/blob/main/README.md
+  path: README.md
+  blob_sha: 996a93c34bc5fa07e82f8dce973ede616088dad8
+  retrieved: true
+- type: manifest
+  path: Examples/ServiceIntegration/Dockerfile
+  blob_sha: f9a1526698623d4376cea98ea47a615d0726fd3c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 84604
+    Shell: 1514
+- type: Git tree
+  status: captured
+  sha: 3cd04774a5ee421be07dbfe81e5b5413c683d5b6
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 8e056e3665f91f94a871acb4111fcd365a046c7c
+  retrieved: true
+- type: source_file
+  path: Scripts/test-examples.sh
+  blob_sha: c8acf306e80d63412916d1213e6841dbdd7cd12c
+  retrieved: true
+- type: source_file
+  path: Sources/SystemMetrics/SystemMetricsMonitor+Darwin.swift
+  blob_sha: de3413bd984d6feec3f0b0bbb3dd066d7c71a779
+  retrieved: true
+- type: source_file
+  path: Sources/SystemMetrics/SystemMetricsMonitor+FreeBSD.swift
+  blob_sha: cfd2671053f7a8b0be459576e21f85e5b23b3d60
+  retrieved: true

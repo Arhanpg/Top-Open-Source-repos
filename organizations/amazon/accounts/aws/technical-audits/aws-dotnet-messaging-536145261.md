@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T08:53:06+00:00
+- Generated: 2026-12-17T23:49:09+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C#
+- Languages: C#, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Docker build configuration
@@ -61,7 +61,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: test/AWS.Messaging.IntegrationTests/aws-emulator/Dockerfile
 - Sampled source files: src/AWS.Messaging.Lambda/DefaultLambdaMessaging.cs, src/AWS.Messaging.Lambda/Exceptions.cs, src/AWS.Messaging.Lambda/Extensions/MessageBusBuilderExtensions.cs, src/AWS.Messaging.Lambda/ILambdaMessaging.cs
 - Git tree state: captured
-- Evidence fingerprint: b44dfc5947e564af5518371e2d5c9926d52ca5bfcfd4dd9c36ae8b4a05b35645
+- Evidence fingerprint: 0f91fe20e18a6fc1b73e5f1e9c49571595386f661991462b36df8c50b2212338
 
 ## Unverified / unknown
 

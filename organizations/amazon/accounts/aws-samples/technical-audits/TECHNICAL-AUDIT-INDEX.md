@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-17T19:37:21+00:00
+Updated: 2026-12-18T00:10:01+00:00
 
 ## Status counts
 
-- evidence_only: 165
+- evidence_only: 176
 
 ## Repository dossiers
 
@@ -93,6 +93,17 @@ Updated: 2026-12-17T19:37:21+00:00
 | aim323-build-agents-with-bedrock-oss-884464012 | evidence_only | [aim323-build-agents-with-bedrock-oss-884464012.md](aim323-build-agents-with-bedrock-oss-884464012.md) | [aim323-build-agents-with-bedrock-oss-884464012.yaml](aim323-build-agents-with-bedrock-oss-884464012.yaml) |
 | aim402-using-publicly-available-fms-on-amazon-sagemaker-jumpstart-719273584 | evidence_only | [aim402-using-publicly-available-fms-on-amazon-sagemaker-jumpstart-719273584.md](aim402-using-publicly-available-fms-on-amazon-sagemaker-jumpstart-719273584.md) | [aim402-using-publicly-available-fms-on-amazon-sagemaker-jumpstart-719273584.yaml](aim402-using-publicly-available-fms-on-amazon-sagemaker-jumpstart-719273584.yaml) |
 | aiml-driving-behaviour-cloning-using-cnn-704911990 | evidence_only | [aiml-driving-behaviour-cloning-using-cnn-704911990.md](aiml-driving-behaviour-cloning-using-cnn-704911990.md) | [aiml-driving-behaviour-cloning-using-cnn-704911990.yaml](aiml-driving-behaviour-cloning-using-cnn-704911990.yaml) |
+| aiml-genai-multimodal-agent-668956701 | evidence_only | [aiml-genai-multimodal-agent-668956701.md](aiml-genai-multimodal-agent-668956701.md) | [aiml-genai-multimodal-agent-668956701.yaml](aiml-genai-multimodal-agent-668956701.yaml) |
+| aiml-interview-simulator-876137780 | evidence_only | [aiml-interview-simulator-876137780.md](aiml-interview-simulator-876137780.md) | [aiml-interview-simulator-876137780.yaml](aiml-interview-simulator-876137780.yaml) |
+| aiops-eks-561032019 | evidence_only | [aiops-eks-561032019.md](aiops-eks-561032019.md) | [aiops-eks-561032019.yaml](aiops-eks-561032019.yaml) |
+| aiops-serverless-532853143 | evidence_only | [aiops-serverless-532853143.md](aiops-serverless-532853143.md) | [aiops-serverless-532853143.yaml](aiops-serverless-532853143.yaml) |
+| airflow-for-amazon-eks-blog-329416245 | evidence_only | [airflow-for-amazon-eks-blog-329416245.md](airflow-for-amazon-eks-blog-329416245.md) | [airflow-for-amazon-eks-blog-329416245.yaml](airflow-for-amazon-eks-blog-329416245.yaml) |
+| alarm-context-tool-807257826 | evidence_only | [alarm-context-tool-807257826.md](alarm-context-tool-807257826.md) | [alarm-context-tool-807257826.yaml](alarm-context-tool-807257826.yaml) |
+| alb-header-modifications-888662184 | evidence_only | [alb-header-modifications-888662184.md](alb-header-modifications-888662184.md) | [alb-header-modifications-888662184.yaml](alb-header-modifications-888662184.yaml) |
+| alb-headless-authentication-client-728452952 | evidence_only | [alb-headless-authentication-client-728452952.md](alb-headless-authentication-client-728452952.md) | [alb-headless-authentication-client-728452952.yaml](alb-headless-authentication-client-728452952.yaml) |
+| alb-sso-mwaa-602228872 | evidence_only | [alb-sso-mwaa-602228872.md](alb-sso-mwaa-602228872.md) | [alb-sso-mwaa-602228872.yaml](alb-sso-mwaa-602228872.yaml) |
+| alexa-and-bedrock-integration-815117010 | evidence_only | [alexa-and-bedrock-integration-815117010.md](alexa-and-bedrock-integration-815117010.md) | [alexa-and-bedrock-integration-815117010.yaml](alexa-and-bedrock-integration-815117010.yaml) |
+| alexa-auto-custom-integration-622781904 | evidence_only | [alexa-auto-custom-integration-622781904.md](alexa-auto-custom-integration-622781904.md) | [alexa-auto-custom-integration-622781904.yaml](alexa-auto-custom-integration-622781904.yaml) |
 | amazon-bedrock-agents-for-email-tasks-automation-854733447 | evidence_only | [amazon-bedrock-agents-for-email-tasks-automation-854733447.md](amazon-bedrock-agents-for-email-tasks-automation-854733447.md) | [amazon-bedrock-agents-for-email-tasks-automation-854733447.yaml](amazon-bedrock-agents-for-email-tasks-automation-854733447.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |

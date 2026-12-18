@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T09:06:18+00:00
+- Generated: 2026-12-17T23:56:45+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: scr
 - Manifests: pyproject.toml
 - Sampled source files: scripts/check_example_refs.py, scripts/vendor_glightbox.py, scripts/vendor_mermaid.py
 - Git tree state: captured
-- Evidence fingerprint: 3a31e3e415ae57ce03ca146f621bbedd742b056fb91035b12bda668e4ac0e726
+- Evidence fingerprint: dca5eaf55f8ac9399ec54da75f5d88a24b2b2122b9a2b232af0a2f12cda297df
 
 ## Unverified / unknown
 

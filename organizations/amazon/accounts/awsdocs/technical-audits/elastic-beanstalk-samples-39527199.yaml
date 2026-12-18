@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:02:09+00:00'
+evidence_fingerprint: aeef9021a7b99faf94009a373946adc69b5acfae02e0f6a8f612b3638e794c65
+repository_metadata:
+  company: Amazon
+  account: awsdocs
+  full_name: awsdocs/elastic-beanstalk-samples
+  repository_id: 39527199
+  url: https://github.com/awsdocs/elastic-beanstalk-samples
+  description: This repository contains code and configuration samples (e.g. .ebextensions) for AWS Elastic Beanstalk.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-31T11:54:12Z'
+  stars: 1230
+  readme_url: https://github.com/awsdocs/elastic-beanstalk-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eab7c44ce716858b9544d091805fe90419fd38d4
+  manifest_paths:
+  - cluster-mode-examples/heroku-migration-examples/bobs-bookstore-node/Dockerfile
+  - cluster-mode-examples/heroku-migration-examples/bobs-bookstore-node/package.json
+  source_files_inspected:
+  - cluster-mode-examples/heroku-migration-examples/bobs-bookstore-node/app.js
+  - cluster-mode-examples/heroku-migration-examples/bobs-bookstore-node/server.js
+  - cluster-mode-examples/heroku-migration-examples/bobs-bookstore-node/config.js
+  - cluster-mode-examples/heroku-migration-examples/bobs-bookstore-node/db.js
+  repository_tree:
+    status: captured
+    sha: aad241285430f74c8a17ac3cecbbfcc8bc7e6e3d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository complements the AWS Elastic Beanstalk documentation. It contains examples of configuration
+    files (.ebextensions) and AWS CloudFormation templates that you can use to improve your Elastic Beanstalk applications.
+  why_used: This repository contains code and configuration samples (e.g. .ebextensions) for AWS Elastic Beanstalk.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Dockerfile
+    - Python
+    - Procfile
+    frameworks_and_libraries: []
+    dependencies:
+    - express
+    - pg
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cluster-mode-examples/heroku-migration-examples/bobs-bookstore-node/app.js,
+    cluster-mode-examples/heroku-migration-examples/bobs-bookstore-node/server.js, cluster-mode-examples/heroku-migration-examples/bobs-bookstore-node/config.js,
+    cluster-mode-examples/heroku-migration-examples/bobs-bookstore-node/db.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awsdocs/elastic-beanstalk-samples/blob/main/README.md
+  path: README.md
+  blob_sha: eab7c44ce716858b9544d091805fe90419fd38d4
+  retrieved: true
+- type: manifest
+  path: cluster-mode-examples/heroku-migration-examples/bobs-bookstore-node/Dockerfile
+  blob_sha: 98bf146eacdd1a5cd62cfc56104571aabf8aac50
+  retrieved: true
+- type: manifest
+  path: cluster-mode-examples/heroku-migration-examples/bobs-bookstore-node/package.json
+  blob_sha: 9a629fb7812c9393d78e0587dae56be7ac8e4d60
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 29066
+    Dockerfile: 558
+    Python: 100
+    Procfile: 21
+- type: Git tree
+  status: captured
+  sha: aad241285430f74c8a17ac3cecbbfcc8bc7e6e3d
+  truncated: false
+- type: source_file
+  path: cluster-mode-examples/heroku-migration-examples/bobs-bookstore-node/app.js
+  blob_sha: 8b86a07399c086635ce81194d87c027f671f4099
+  retrieved: true
+- type: source_file
+  path: cluster-mode-examples/heroku-migration-examples/bobs-bookstore-node/server.js
+  blob_sha: 4996289f35b9931be1398b5e63df74983d9c55d5
+  retrieved: true
+- type: source_file
+  path: cluster-mode-examples/heroku-migration-examples/bobs-bookstore-node/config.js
+  blob_sha: bce34904bb1f27f1ccd1339667f8c73355f179be
+  retrieved: true
+- type: source_file
+  path: cluster-mode-examples/heroku-migration-examples/bobs-bookstore-node/db.js
+  blob_sha: 7410d4bd35269a53d8c94fad76cfb1b584d02e95
+  retrieved: true

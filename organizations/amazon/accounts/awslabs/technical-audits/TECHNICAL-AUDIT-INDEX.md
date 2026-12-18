@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-17T19:37:16+00:00
+Updated: 2026-12-18T00:10:08+00:00
 
 ## Status counts
 
-- evidence_only: 171
+- evidence_only: 182
 
 ## Repository dossiers
 
@@ -147,6 +147,17 @@ Updated: 2026-12-17T19:37:16+00:00
 | amazon-timestream-connector-prometheus-319776905 | evidence_only | [amazon-timestream-connector-prometheus-319776905.md](amazon-timestream-connector-prometheus-319776905.md) | [amazon-timestream-connector-prometheus-319776905.yaml](amazon-timestream-connector-prometheus-319776905.yaml) |
 | amazon-timestream-driver-jdbc-305545262 | evidence_only | [amazon-timestream-driver-jdbc-305545262.md](amazon-timestream-driver-jdbc-305545262.md) | [amazon-timestream-driver-jdbc-305545262.yaml](amazon-timestream-driver-jdbc-305545262.yaml) |
 | amazon-timestream-odbc-driver-659808007 | evidence_only | [amazon-timestream-odbc-driver-659808007.md](amazon-timestream-odbc-driver-659808007.md) | [amazon-timestream-odbc-driver-659808007.yaml](amazon-timestream-odbc-driver-659808007.yaml) |
+| amazon-timestream-tools-297729999 | evidence_only | [amazon-timestream-tools-297729999.md](amazon-timestream-tools-297729999.md) | [amazon-timestream-tools-297729999.yaml](amazon-timestream-tools-297729999.yaml) |
+| amazon-transcribe-streaming-sdk-280005595 | evidence_only | [amazon-transcribe-streaming-sdk-280005595.md](amazon-transcribe-streaming-sdk-280005595.md) | [amazon-transcribe-streaming-sdk-280005595.yaml](amazon-transcribe-streaming-sdk-280005595.yaml) |
+| amazon-translate-browser-extension-442543005 | evidence_only | [amazon-translate-browser-extension-442543005.md](amazon-translate-browser-extension-442543005.md) | [amazon-translate-browser-extension-442543005.yaml](amazon-translate-browser-extension-442543005.yaml) |
+| amazonq-nvim-982872804 | evidence_only | [amazonq-nvim-982872804.md](amazonq-nvim-982872804.md) | [amazonq-nvim-982872804.yaml](amazonq-nvim-982872804.yaml) |
+| ami-builder-packer-88665372 | evidence_only | [ami-builder-packer-88665372.md](ami-builder-packer-88665372.md) | [ami-builder-packer-88665372.yaml](ami-builder-packer-88665372.yaml) |
+| amplify-graphql-seed-plugin-461060046 | evidence_only | [amplify-graphql-seed-plugin-461060046.md](amplify-graphql-seed-plugin-461060046.md) | [amplify-graphql-seed-plugin-461060046.yaml](amplify-graphql-seed-plugin-461060046.yaml) |
+| amplify-mobilehub-migrator-173205293 | evidence_only | [amplify-mobilehub-migrator-173205293.md](amplify-mobilehub-migrator-173205293.md) | [amplify-mobilehub-migrator-173205293.yaml](amplify-mobilehub-migrator-173205293.yaml) |
+| amplify-video-171957665 | evidence_only | [amplify-video-171957665.md](amplify-video-171957665.md) | [amplify-video-171957665.yaml](amplify-video-171957665.yaml) |
+| analytics-accelerator-s3-785785095 | evidence_only | [analytics-accelerator-s3-785785095.md](analytics-accelerator-s3-785785095.md) | [analytics-accelerator-s3-785785095.yaml](analytics-accelerator-s3-785785095.yaml) |
+| analytics-poc-accelerator-for-aws-751100294 | evidence_only | [analytics-poc-accelerator-for-aws-751100294.md](analytics-poc-accelerator-for-aws-751100294.md) | [analytics-poc-accelerator-for-aws-751100294.yaml](analytics-poc-accelerator-for-aws-751100294.yaml) |
+| analyze-binary-tools-209768943 | evidence_only | [analyze-binary-tools-209768943.md](analyze-binary-tools-209768943.md) | [analyze-binary-tools-209768943.yaml](analyze-binary-tools-209768943.yaml) |
 | autocorrode-957787612 | evidence_only | [autocorrode-957787612.md](autocorrode-957787612.md) | [autocorrode-957787612.yaml](autocorrode-957787612.yaml) |
 | autohelix-1292818025 | evidence_only | [autohelix-1292818025.md](autohelix-1292818025.md) | [autohelix-1292818025.yaml](autohelix-1292818025.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |

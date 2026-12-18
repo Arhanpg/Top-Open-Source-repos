@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:52:12+00:00'
+evidence_fingerprint: 26efde052930e77657ddb79a2e3b9f8f7512967590e344d4288d6e0bc27017b4
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazonq.nvim
+  repository_id: 982872804
+  url: https://github.com/awslabs/amazonq.nvim
+  description: Neovim Plugin for Amazon Q Developer
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-09-22T16:50:23Z'
+  stars: 187
+  readme_url: https://github.com/awslabs/amazonq.nvim/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fd46fdb97a524ed0221dc9f260f8febecd2f9acb
+  manifest_paths:
+  - Makefile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: b6592ebcb1970063892ee73654ddf1e2ccbbe593
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This plugin integrates Amazon Q Developer with Neovim, providing Chat functionality, Inline Code Suggestions,
+    and other Amazon Q capabilities. After installation, authenticate through IAM Identity Center or AWS Builder
+    ID. You can use Amazon Q for free without an AWS account by authenticating with Builder ID.
+  why_used: Neovim Plugin for Amazon Q Developer
+  core_features: []
+  technology_stack:
+    languages:
+    - Lua
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Quick Start: 1. Install the plugin using your preferred method (see Installation Options)'
+  - 'Quick Start: 2. Configure the plugin in your Neovim config:'
+  - 'Quick Start: require(''amazonq'').setup({'
+  - 'Quick Start: ssoStartUrl = ''https://view.awsapps.com/start'', -- Authenticate with Amazon Q Free Tier'
+  - 'Quick Start: 3. Run :AmazonQ from any file to start using the plugin'
+  - 'Minimal Manual Installation: To install and use the plugin, you only need to clone this repo and add in to
+    Neovim runtimepath location:'
+  - 'Minimal Manual Installation: -- Add the plugin to Neovim''s runtimepath'
+  - 'Minimal Manual Installation: vim.cmd[[set runtimepath+=/path/to/amazonq.nvim]]'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazonq.nvim/blob/main/README.md
+  path: README.md
+  blob_sha: fd46fdb97a524ed0221dc9f260f8febecd2f9acb
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 8d9360980a9d0b31687d0223b76d3455ce1ea9c0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Lua: 53885
+    Makefile: 481
+- type: Git tree
+  status: captured
+  sha: b6592ebcb1970063892ee73654ddf1e2ccbbe593
+  truncated: false

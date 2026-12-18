@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:45:17+00:00'
+evidence_fingerprint: 69cf79987f59e8c1a52ae1dfa97241a86653ae4816e325db1303fc87d32b4ad7
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Angara.Chart
+  repository_id: 51010656
+  url: https://github.com/microsoft/Angara.Chart
+  description: Allows to define and display a chart as a collection of plots such as line, band, markers, heatmap.
+    Supports visualization of uncertain values represented as quantiles.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-01T05:39:53Z'
+  stars: 32
+  readme_url: https://github.com/microsoft/Angara.Chart/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 282bb14daefc45a818380eeef4157d453ba8716e
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/Angara.Chart.CSharp/Properties/AssemblyInfo.cs
+  - src/Angara.Chart.CSharp/Wrappers.cs
+  - src/Angara.ChartJS/scripts/Chart.js
+  - Gruntfile.js
+  repository_tree:
+    status: captured
+    sha: f81c4a184905a87c38c1acd3f43929079e23bfb8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An F# library that allows to define and display a chart as a collection of plots such as line, band,
+    markers, heatmap. Supports visualization of uncertain values represented as quantiles.
+  why_used: Allows to define and display a chart as a collection of plots such as line, band, markers, heatmap.
+    Supports visualization of uncertain values represented as quantiles.
+  core_features: []
+  technology_stack:
+    languages:
+    - F#
+    - C#
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - grunt
+    - grunt-contrib-copy
+    - grunt-replace
+    - interactive-data-display
+    - jquery
+    - require-css
+    - requirejs
+    - rx
+    - svg.js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Angara.Chart.CSharp/Properties/AssemblyInfo.cs,
+    src/Angara.Chart.CSharp/Wrappers.cs, src/Angara.ChartJS/scripts/Chart.js, Gruntfile.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Angara.Chart/blob/master/README.md
+  path: README.md
+  blob_sha: 282bb14daefc45a818380eeef4157d453ba8716e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 869713efdb490aba476bb0e2802353896984e748
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    F#: 28590
+    C#: 6846
+    HTML: 3879
+    JavaScript: 373
+- type: Git tree
+  status: captured
+  sha: f81c4a184905a87c38c1acd3f43929079e23bfb8
+  truncated: false
+- type: source_file
+  path: src/Angara.Chart.CSharp/Properties/AssemblyInfo.cs
+  blob_sha: 1feb25d6efe3dc6293ec36e58fb9c3395315c49f
+  retrieved: true
+- type: source_file
+  path: src/Angara.Chart.CSharp/Wrappers.cs
+  blob_sha: 02bd42719b1bb452000210648b5703fae8ee5787
+  retrieved: true
+- type: source_file
+  path: src/Angara.ChartJS/scripts/Chart.js
+  blob_sha: b74d5f0a6ce7460c4cb8bc5381934bcaf51b0081
+  retrieved: true
+- type: source_file
+  path: Gruntfile.js
+  blob_sha: fb6c5d7465d6cbf788b088a9f8cd0a349793c442
+  retrieved: true

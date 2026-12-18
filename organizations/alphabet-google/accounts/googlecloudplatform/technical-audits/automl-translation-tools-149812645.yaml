@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:53:57+00:00'
+evidence_fingerprint: 582bd507bb29fbf57bc064d166ebf33aa2b6e499001c85c7db2bb104209fc965
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/automl-translation-tools
+  repository_id: 149812645
+  url: https://github.com/GoogleCloudPlatform/automl-translation-tools
+  description: Tools for AutoML Translation
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-03T14:18:16Z'
+  stars: 10
+  readme_url: https://github.com/GoogleCloudPlatform/automl-translation-tools/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 812e3ba006cbe0a532bd78a005c55e1454dc20e7
+  manifest_paths:
+  - automl/requirements.txt
+  source_files_inspected:
+  - automl/__init__.py
+  - automl/autosplit.py
+  - automl/autosplit_test.py
+  - automl/parser.py
+  repository_tree:
+    status: captured
+    sha: c0454bebfa3c45019466eaaf5923ab870d63c811
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the util tools for Cloud AutoML Translation. With this tool, you can validate,
+    convert, count or randomly autosplit dataset before uploading to AutoML.
+  why_used: Tools for AutoML Translation
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - Babel
+    - absl-py
+    - enum34
+    - funcsigs
+    - future
+    - lxml
+    - mock
+    - pbr
+    - pytz
+    - six
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: automl/__init__.py,
+    automl/autosplit.py, automl/autosplit_test.py, automl/parser.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/automl-translation-tools/blob/master/README.md
+  path: README.md
+  blob_sha: 812e3ba006cbe0a532bd78a005c55e1454dc20e7
+  retrieved: true
+- type: manifest
+  path: automl/requirements.txt
+  blob_sha: 2d77b1fe9c59d58b600bb2a4c8cb95bd5e175408
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 41336
+- type: Git tree
+  status: captured
+  sha: c0454bebfa3c45019466eaaf5923ab870d63c811
+  truncated: false
+- type: source_file
+  path: automl/__init__.py
+  blob_sha: c2fc82ab83fd129cecd4d115dccb8eb5a4c7bccc
+  retrieved: true
+- type: source_file
+  path: automl/autosplit.py
+  blob_sha: 23874bc5d646bdaa0683a2be01fef5e26f486fb6
+  retrieved: true
+- type: source_file
+  path: automl/autosplit_test.py
+  blob_sha: 42f3333c7095818dce6e338b5db20efbb00d1eca
+  retrieved: true
+- type: source_file
+  path: automl/parser.py
+  blob_sha: c6635023f8160915cb0be905c29cf61b7785e38a
+  retrieved: true

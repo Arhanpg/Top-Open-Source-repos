@@ -1,0 +1,180 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:48:38+00:00'
+evidence_fingerprint: 3cd617ae961f3447b829003e64cd124aeb965acc319aebcd29638c1405a97e98
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/WeVisCut
+  repository_id: 1362146140
+  url: https://github.com/Tencent/WeVisCut
+  description: WeVisCut is a 9B tool-using agent that turns knowledge articles and narration scripts into multi-minute
+    videos through planning, asset retrieval, editing, inspection, and repair. Built on Qwen3.5, it operates in
+    a stateful 12-tool workflow and includes an editable Studio runtime.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-30T06:10:49Z'
+  stars: 127
+  readme_url: https://github.com/Tencent/WeVisCut/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 19166bf010c31a533beb49094f998360e34607a7
+  manifest_paths:
+  - requirements.txt
+  - data_construct_pipeline/pyproject.toml
+  - external_tool/asset_retrieval_tool/pyproject.toml
+  - external_tool/asset_retrieval_tool/requirements.txt
+  - external_tool/gold_template/package.json
+  source_files_inspected:
+  - data_construct_pipeline/src/longvideo_polar/cli.py
+  - data_construct_pipeline/src/longvideo_polar/webui/server.py
+  - data_construct_pipeline/src/longvideo_polar/webui/static/app.js
+  - studio/app.py
+  repository_tree:
+    status: captured
+    sha: 7e61f604c595338e5de1517a62af74d12e10c044
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**English** | 简体中文'
+  why_used: WeVisCut is a 9B tool-using agent that turns knowledge articles and narration scripts into multi-minute
+    videos through planning, asset retrieval, editing, inspection, and repair. Built on Qwen3.5, it operates in
+    a stateful 12-tool workflow and includes an editable Studio runtime.
+  core_features:
+  - name: 🎬 **End-to-end long-form editing.** Knowledge-style long copy in, a multi-minute cut out — typically ~12
+      tool calls, no hand-written stage machine in between.
+    description: 🎬 **End-to-end long-form editing.** Knowledge-style long copy in, a multi-minute cut out — typically
+      ~12 tool calls, no hand-written stage machine in between.
+    evidence:
+    - README.md#✨ Highlights
+  - name: 🕹️ **Policy-driven, not scripted.** The policy decides the next action from the editing state; guardrails
+      reject illegal calls but never replace them.
+    description: 🕹️ **Policy-driven, not scripted.** The policy decides the next action from the editing state;
+      guardrails reject illegal calls but never replace them.
+    evidence:
+    - README.md#✨ Highlights
+  - name: '🎚️ **Editable Studio.** Eight synchronized tracks (chapters, shots, narration, subtitles, footage, templates,
+      BGM, render) with pause / resume, manual editing, '
+    description: 🎚️ **Editable Studio.** Eight synchronized tracks (chapters, shots, narration, subtitles, footage,
+      templates, BGM, render) with pause / resume, manual editing, chat-based revision, per-shot re-rendering and
+      version rollback.
+    evidence:
+    - README.md#✨ Highlights
+  - name: 🔁 **Training-aligned runtime.** The same 12 tools and the same state JSON as in training, so the served
+      policy runs in its training distribution.
+    description: 🔁 **Training-aligned runtime.** The same 12 tools and the same state JSON as in training, so the
+      served policy runs in its training distribution.
+    evidence:
+    - README.md#✨ Highlights
+  - name: 🧾 **Open data engine.** data_construct_pipeline/ records the long-horizon trajectories behind the policy
+      (orchestrator / generator / critic).
+    description: 🧾 **Open data engine.** data_construct_pipeline/ records the long-horizon trajectories behind the
+      policy (orchestrator / generator / critic).
+    evidence:
+    - README.md#✨ Highlights
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - JavaScript
+    - CSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - deepagents
+    - edge-tts
+    - fastapi
+    - fonttools
+    - httpx
+    - hyperframes
+    - langchain
+    - langchain-core
+    - langgraph
+    - openai
+    - pydantic
+    - pytest
+    - pytest-cov
+    - pyyaml
+    - qwen-tts
+    - requests
+    - soundfile
+    - tqdm
+    - uvicorn
+    - websockets
+    - yt-dlp
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data_construct_pipeline/src/longvideo_polar/cli.py,
+    data_construct_pipeline/src/longvideo_polar/webui/server.py, data_construct_pipeline/src/longvideo_polar/webui/static/app.js,
+    studio/app.py'
+  setup_and_usage:
+  - 'Installation: **Requirements:** Python ≥ 3.11; an NVIDIA GPU with ~24 GB for the bf16 9B policy (UI-only mode:
+    --no-model). Node and ffmpeg are fetched by the setup script.'
+  - 'Installation: git clone https://github.com/Tencent/WeVisCut.git && cd WeVisCut'
+  - 'Installation: pip install -r requirements.txt'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/WeVisCut/blob/main/README.md
+  path: README.md
+  blob_sha: 19166bf010c31a533beb49094f998360e34607a7
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: ed503cb7b19da50cd074a29b4454154df9cd27fd
+  retrieved: true
+- type: manifest
+  path: data_construct_pipeline/pyproject.toml
+  blob_sha: 83c57b236d5facce3080c57341d2bf58d49c5145
+  retrieved: true
+- type: manifest
+  path: external_tool/asset_retrieval_tool/pyproject.toml
+  blob_sha: 38e74e9d598da672548b9cb9f7f017a7a947dc76
+  retrieved: true
+- type: manifest
+  path: external_tool/asset_retrieval_tool/requirements.txt
+  blob_sha: 4a0c4d400d313bc1e419bbb36a2476d4af9a123e
+  retrieved: true
+- type: manifest
+  path: external_tool/gold_template/package.json
+  blob_sha: 766a0a0543f030f3174f47ad9465e88dd8d26ec5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3268790
+    HTML: 1650905
+    JavaScript: 443222
+    CSS: 130730
+    Shell: 21765
+- type: Git tree
+  status: captured
+  sha: 7e61f604c595338e5de1517a62af74d12e10c044
+  truncated: false
+- type: source_file
+  path: data_construct_pipeline/src/longvideo_polar/cli.py
+  blob_sha: fdb572e2903fbc4325ef2808cbadb0f12dd1d22f
+  retrieved: true
+- type: source_file
+  path: data_construct_pipeline/src/longvideo_polar/webui/server.py
+  blob_sha: e50e905ffe131c75ca139337c746cbf7c99ed35a
+  retrieved: true
+- type: source_file
+  path: data_construct_pipeline/src/longvideo_polar/webui/static/app.js
+  blob_sha: 12a9bf3d8b58fdea185c7951cc5e16d7a10ed074
+  retrieved: true
+- type: source_file
+  path: studio/app.py
+  blob_sha: af51eec9943fb4b25ca21f8073ebad9ed77f07b8
+  retrieved: true

@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:55:57+00:00'
+evidence_fingerprint: 1751384c90cfcef02a6185b9e4e5896f9c5a8989b7b157b95d8097cadb7dcb0b
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/leanix-report-crud
+  repository_id: 157379347
+  url: https://github.com/SAP-samples/leanix-report-crud
+  description: null
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-16T08:31:29Z'
+  stars: 1
+  readme_url: https://github.com/SAP-samples/leanix-report-crud/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ac783c2cb650202752a48e83cf1f841ec11ef2ac
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.js
+  - src/common/leanix-reporting-utilities/DataIndex.js
+  - src/common/leanix-reporting-utilities/DataIndexUtilities.js
+  - src/common/leanix-reporting-utilities/DateRange.js
+  repository_tree:
+    status: captured
+    sha: 096e18121201145973660f755a4e3f08ca08c1a2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This Report shows a matrix which depicts DataObjects in usage to Applications.
+  why_used: This Report shows a matrix which depicts DataObjects in usage to Applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@leanix/reporting'
+    - babel-core
+    - babel-loader
+    - babel-preset-env
+    - babel-preset-react
+    - bootstrap
+    - copy-webpack-plugin
+    - css-loader
+    - file-loader
+    - fstream
+    - html-webpack-plugin
+    - http-proxy
+    - prop-types
+    - react
+    - react-bootstrap-table
+    - react-dom
+    - react-select
+    - request
+    - style-loader
+    - tar
+    - url-loader
+    - webpack
+    - webpack-dev-server
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.js, src/common/leanix-reporting-utilities/DataIndex.js,
+    src/common/leanix-reporting-utilities/DataIndexUtilities.js, src/common/leanix-reporting-utilities/DateRange.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/leanix-report-crud/blob/master/README.md
+  path: README.md
+  blob_sha: ac783c2cb650202752a48e83cf1f841ec11ef2ac
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 4bd81ed1de724b005b5ab28f72289f5ca40a4e22
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 75079
+    CSS: 2191
+    HTML: 573
+- type: Git tree
+  status: captured
+  sha: 096e18121201145973660f755a4e3f08ca08c1a2
+  truncated: false
+- type: source_file
+  path: src/index.js
+  blob_sha: 4fa54bcfa8534d655a155db03e4a5f2e1441572c
+  retrieved: true
+- type: source_file
+  path: src/common/leanix-reporting-utilities/DataIndex.js
+  blob_sha: b4f99aadb5f213da387824bde6b7bd9b49c93293
+  retrieved: true
+- type: source_file
+  path: src/common/leanix-reporting-utilities/DataIndexUtilities.js
+  blob_sha: 28fc26c3dce3f7b4c56ac16e34c4cccfb694654d
+  retrieved: true
+- type: source_file
+  path: src/common/leanix-reporting-utilities/DateRange.js
+  blob_sha: 9845e19b2e2284fd3aef791798b56aa3dbadee97
+  retrieved: true

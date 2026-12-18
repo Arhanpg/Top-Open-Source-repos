@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:51:57+00:00'
+evidence_fingerprint: 305353cbf048d72fa2fd134b214d633a1ffe264fc63894de794475b1375a490c
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/aiops-serverless
+  repository_id: 532853143
+  url: https://github.com/aws-samples/aiops-serverless
+  description: Under the Sea is an official AWS workshop delivered by AWS SAs and AWS Partners to help customers
+    and partners to learn about AIOps with serverless architectures on AWS.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-20T15:58:46Z'
+  stars: 4
+  readme_url: https://github.com/aws-samples/aiops-serverless/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bdb02a1dab3f049d2ab85ead49d3bd78235ebff7
+  manifest_paths:
+  - simulator/package.json
+  - infrastructure/cdk/package.json
+  source_files_inspected:
+  - infrastructure/cdk/lambdas/allocateGamer/index.js
+  - infrastructure/cdk/lambdas/deallocateGamer/index.js
+  - infrastructure/cdk/lambdas/gameInit/index.js
+  - infrastructure/cdk/lambdas/postRegistration/index.js
+  repository_tree:
+    status: captured
+    sha: c44fdaf39d2d101f01d1df8db5167c25cb57b559
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Under the Sea is an exciting MMORPG developed by the famous entrepreneur behind Wild Rydes, the most
+    popular unicorn taxi service in the world. This time the game design team went above and beyond to bring us
+    a steam-punk adventure 20,000 leagues under the sea. The engineering team brought to live this technology masterpiece
+    that can host hundreds of players simultaneously. To achieve the scalability requirements, the game's backend
+    runs on AWS, mostly on serverless technology and containers. Under the Sea is available for PC and the most
+    popular consoles.
+  why_used: Under the Sea is an official AWS workshop delivered by AWS SAs and AWS Partners to help customers and
+    partners to learn about AIOps with serverless architectures on AWS.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - Shell
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - amazon-cognito-identity-js
+    - aws-cdk-lib
+    - aws-sdk
+    - constructs
+    - jest
+    - ts-node
+    - typescript
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: infrastructure/cdk/lambdas/allocateGamer/index.js,
+    infrastructure/cdk/lambdas/deallocateGamer/index.js, infrastructure/cdk/lambdas/gameInit/index.js, infrastructure/cdk/lambdas/postRegistration/index.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/aiops-serverless/blob/main/README.md
+  path: README.md
+  blob_sha: bdb02a1dab3f049d2ab85ead49d3bd78235ebff7
+  retrieved: true
+- type: manifest
+  path: simulator/package.json
+  blob_sha: b290232fd087487dcbdccb52c49a6db7006eb6b5
+  retrieved: true
+- type: manifest
+  path: infrastructure/cdk/package.json
+  blob_sha: d43867a86ce5927d6d0ff9da6834fbd26f376011
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 3937025
+    TypeScript: 123545
+    Shell: 35735
+    HTML: 25313
+    CSS: 6549
+- type: Git tree
+  status: captured
+  sha: c44fdaf39d2d101f01d1df8db5167c25cb57b559
+  truncated: false
+- type: source_file
+  path: infrastructure/cdk/lambdas/allocateGamer/index.js
+  blob_sha: d3ce947109d06adab9fa3497cef0ee3d0e6bd75d
+  retrieved: true
+- type: source_file
+  path: infrastructure/cdk/lambdas/deallocateGamer/index.js
+  blob_sha: e1c60bdab9bd05456c693b86887aae13b9fcb146
+  retrieved: true
+- type: source_file
+  path: infrastructure/cdk/lambdas/gameInit/index.js
+  blob_sha: 6a21bf6279176dbc181c3644ac84ab15cb6c2ae6
+  retrieved: true
+- type: source_file
+  path: infrastructure/cdk/lambdas/postRegistration/index.js
+  blob_sha: 69ebe6e57207947b636b3c6f51e50398b750a79f
+  retrieved: true

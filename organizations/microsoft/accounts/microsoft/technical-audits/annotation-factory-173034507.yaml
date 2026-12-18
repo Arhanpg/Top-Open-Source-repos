@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:00:29+00:00'
+evidence_fingerprint: 41348b449df3f1809c428b808e25fca6701bf9737cff6f1b165f929e084d74b0
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Annotation-Factory
+  repository_id: 173034507
+  url: https://github.com/microsoft/Annotation-Factory
+  description: Simple Python package for converting between CustomVision <-> Pascal VOC <-> YOLO annotations
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-28T19:10:28Z'
+  stars: 21
+  readme_url: https://github.com/microsoft/Annotation-Factory/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fe01d35d7f13d61533ad2999a7dada476f257a71
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - annotationfactory/annotationconverter/__init__.py
+  - annotationfactory/annotationwriter/__init__.py
+  - annotationfactory/models/annotation.py
+  repository_tree:
+    status: captured
+    sha: c9574ba9a3b5887b64b698bb82b014dc9b916187
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Annotation-Factory Python SDK. This package works specifically with Microsoft Cognitive Services detection
+    results. AnnotationWriter takes a JSON object received from Cognitive Services and produces annotation files
+    in both VOC and YOLO formats for use in training machine learning models.
+  why_used: Simple Python package for converting between CustomVision <-> Pascal VOC <-> YOLO annotations
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - jinja2
+    - jsonschema
+    - xmltodict
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: annotationfactory/__init__.py,
+    annotationfactory/annotationconverter/__init__.py, annotationfactory/annotationwriter/__init__.py, annotationfactory/models/annotation.py'
+  setup_and_usage:
+  - 'Getting Started: 1. Install annotationfactory package via pip:'
+  - 'Getting Started: pip install annotationfactory'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Annotation-Factory/blob/master/README.md
+  path: README.md
+  blob_sha: fe01d35d7f13d61533ad2999a7dada476f257a71
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 25bd73e99467d2d09fb5d50307777baf99e1ae81
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 223e7255888e4afb0ace62ed68db226bd453cdb5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 10899
+- type: Git tree
+  status: captured
+  sha: c9574ba9a3b5887b64b698bb82b014dc9b916187
+  truncated: false
+- type: source_file
+  path: annotationfactory/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: annotationfactory/annotationconverter/__init__.py
+  blob_sha: 01c836d10b382852c614ef2f5719191f87a3f6ea
+  retrieved: true
+- type: source_file
+  path: annotationfactory/annotationwriter/__init__.py
+  blob_sha: 65dc9c3cebc8b999e37104c6432982ca98156bd3
+  retrieved: true
+- type: source_file
+  path: annotationfactory/models/annotation.py
+  blob_sha: 1cdea54f4d5d0cc3ce835144e5dd5dc6670e6d50
+  retrieved: true

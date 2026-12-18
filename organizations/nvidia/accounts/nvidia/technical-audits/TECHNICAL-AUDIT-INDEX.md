@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-17T19:37:21+00:00
+Updated: 2026-12-18T00:09:58+00:00
 
 ## Status counts
 
-- evidence_only: 152
+- evidence_only: 162
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -168,3 +168,13 @@ Updated: 2026-12-17T19:37:21+00:00
 | tensorrt-184657328 | evidence_only | [tensorrt-184657328.md](tensorrt-184657328.md) | [tensorrt-184657328.yaml](tensorrt-184657328.yaml) |
 | tensorrt-edge-llm-1068647533 | evidence_only | [tensorrt-edge-llm-1068647533.md](tensorrt-edge-llm-1068647533.md) | [tensorrt-edge-llm-1068647533.yaml](tensorrt-edge-llm-1068647533.yaml) |
 | tensorrt-incubator-836372209 | evidence_only | [tensorrt-incubator-836372209.md](tensorrt-incubator-836372209.md) | [tensorrt-incubator-836372209.yaml](tensorrt-incubator-836372209.yaml) |
+| tensorrt-llm-679366051 | evidence_only | [tensorrt-llm-679366051.md](tensorrt-llm-679366051.md) | [tensorrt-llm-679366051.yaml](tensorrt-llm-679366051.yaml) |
+| tensorrt-model-connect-1216320259 | evidence_only | [tensorrt-model-connect-1216320259.md](tensorrt-model-connect-1216320259.md) | [tensorrt-model-connect-1216320259.yaml](tensorrt-model-connect-1216320259.yaml) |
+| tensorrt-rtx-997005405 | evidence_only | [tensorrt-rtx-997005405.md](tensorrt-rtx-997005405.md) | [tensorrt-rtx-997005405.yaml](tensorrt-rtx-997005405.yaml) |
+| tensorrt-rtx-ep-abi-1197045311 | evidence_only | [tensorrt-rtx-ep-abi-1197045311.md](tensorrt-rtx-ep-abi-1197045311.md) | [tensorrt-rtx-ep-abi-1197045311.yaml](tensorrt-rtx-ep-abi-1197045311.yaml) |
+| tilegym-1095536676 | evidence_only | [tilegym-1095536676.md](tilegym-1095536676.md) | [tilegym-1095536676.yaml](tilegym-1095536676.yaml) |
+| torchfort-673490352 | evidence_only | [torchfort-673490352.md](torchfort-673490352.md) | [torchfort-673490352.yaml](torchfort-673490352.yaml) |
+| transformerengine-539057023 | evidence_only | [transformerengine-539057023.md](transformerengine-539057023.md) | [transformerengine-539057023.yaml](transformerengine-539057023.yaml) |
+| trustworthy-ai-873273446 | evidence_only | [trustworthy-ai-873273446.md](trustworthy-ai-873273446.md) | [trustworthy-ai-873273446.yaml](trustworthy-ai-873273446.yaml) |
+| unsupervisedlandmarklearning-233710742 | evidence_only | [unsupervisedlandmarklearning-233710742.md](unsupervisedlandmarklearning-233710742.md) | [unsupervisedlandmarklearning-233710742.yaml](unsupervisedlandmarklearning-233710742.yaml) |
+| variantworks-223247686 | evidence_only | [variantworks-223247686.md](variantworks-223247686.md) | [variantworks-223247686.yaml](variantworks-223247686.yaml) |

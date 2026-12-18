@@ -1,0 +1,171 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:49:41+00:00'
+evidence_fingerprint: daefc43838d891be100b7b1b72f7d7c88bd2fc7ef17edd2f23489921f70e1980
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-translate-browser-extension
+  repository_id: 442543005
+  url: https://github.com/awslabs/amazon-translate-browser-extension
+  description: A browser extension for translating web pages using Amazon Translate.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-09T06:53:58Z'
+  stars: 28
+  readme_url: https://github.com/awslabs/amazon-translate-browser-extension/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 712386f1de3fa4af2a733bf501ba12ae7a67042e
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/_contracts/index.ts
+  - src/api/index.ts
+  - src/contentScripts/index.ts
+  - src/modules/index.ts
+  repository_tree:
+    status: captured
+    sha: 3ec7290b9a258537dfe3f388bb86b5fec7960e01
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is a browser extension for translating web pages using Amazon Translate. It primarily works
+    in Chromium based browsers but also works with Firefox. Whenever you want to translate a web page, just simply
+    select your source (automatic by default) and target language and hit translate. Your webpage will now be translated
+    to the target language.
+  why_used: A browser extension for translating web pages using Amazon Translate.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Vue
+    - SCSS
+    - JavaScript
+    - HTML
+    - Shell
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@antfu/eslint-config'
+    - '@ava/typescript'
+    - '@aws-sdk/client-translate'
+    - '@ffflorian/jszip-cli'
+    - '@iconify/json'
+    - '@types/fs-extra'
+    - '@types/jsdom'
+    - '@types/lockr'
+    - '@types/node'
+    - '@types/node-localstorage'
+    - '@types/sjcl'
+    - '@types/webextension-polyfill'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vitejs/plugin-vue'
+    - '@vue/compiler-sfc'
+    - '@vueuse/core'
+    - ava
+    - chokidar
+    - commitizen
+    - cross-env
+    - crx
+    - cz-conventional-changelog
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-prettier
+    - esno
+    - fs-extra
+    - fs-jetpack
+    - husky
+    - jsdom
+    - kolorist
+    - lint-staged
+    - lockr
+    - nock
+    - node-localstorage
+    - npm-install-peers
+    - npm-run-all
+    - prettier
+    - rimraf
+    - sass
+    - semantic-release
+    - svg2png
+    - ts-node
+    - typescript
+    - unplugin-auto-import
+    - unplugin-icons
+    - unplugin-vue-components
+    - vite
+    - vite-plugin-windicss
+    - vite-svg-loader
+    - vue
+    - vue-demi
+    - web-ext
+    - webext-bridge
+    - webextension-polyfill
+    - windicss
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/_contracts/index.ts,
+    src/api/index.ts, src/contentScripts/index.ts, src/modules/index.ts'
+  setup_and_usage:
+  - 'Manual Installation Steps (Chrome): 1. Navigate to the Github releases page here.'
+  - 'Manual Installation Steps (Chrome): 2. Download the latest version *zip file* and unzip it on your machine
+    (it will unzip to the name "extension").'
+  - 'Manual Installation Steps (Chrome): 3. Open up the Chrome extension settings.'
+  - 'Manual Installation Steps (Chrome): 4. At the top-right of the extension settings screen, click the **Developer
+    Mode** toggle.'
+  - 'Manual Installation Steps (Chrome): 5. On the developer toolbar click the **Load unpacked** button.'
+  - 'Manual Installation Steps (Chrome): 6. Navigate on your machine to the extension folder that you unzipped and
+    then select it and click open.'
+  - 'Manual Installation Steps (Chrome): 7. You now have the extension installed in your browser.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-translate-browser-extension/blob/main/README.md
+  path: README.md
+  blob_sha: 712386f1de3fa4af2a733bf501ba12ae7a67042e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 8d3c9e724fb0dad284cb23b96fd4b56a1bd2a946
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 56908
+    Vue: 20499
+    SCSS: 10995
+    JavaScript: 1300
+    HTML: 798
+    Shell: 599
+    CSS: 410
+- type: Git tree
+  status: captured
+  sha: 3ec7290b9a258537dfe3f388bb86b5fec7960e01
+  truncated: false
+- type: source_file
+  path: src/_contracts/index.ts
+  blob_sha: 2e342afab77e2d00063289d2f500cf40e0c11e6d
+  retrieved: true
+- type: source_file
+  path: src/api/index.ts
+  blob_sha: d17b42cb992fd95652eabd4aa1959b9e71f301f6
+  retrieved: true
+- type: source_file
+  path: src/contentScripts/index.ts
+  blob_sha: 66c3e87fb4c5608db7d4c359b56d0bc9fe43dae6
+  retrieved: true
+- type: source_file
+  path: src/modules/index.ts
+  blob_sha: c89f1925ad38303bf0ea6641d6ed88a3224100fc
+  retrieved: true

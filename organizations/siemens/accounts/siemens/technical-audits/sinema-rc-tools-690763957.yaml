@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:03:34+00:00'
+evidence_fingerprint: 28b0f256dc5bb53eccd916559d79503aa2cfaf3058a8e9fd6182852bb3508535
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/sinema-rc-tools
+  repository_id: 690763957
+  url: https://github.com/siemens/sinema-rc-tools
+  description: This repository contains tooling for the SINEMA-RC solution of Siemens.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-25T19:11:16Z'
+  stars: 8
+  readme_url: https://github.com/siemens/sinema-rc-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a1bedbb070bc1bf3c33e87d2670dfcefb5db5f76
+  manifest_paths:
+  - sinemarc-api/Dockerfile
+  - sinemarc-api/pyproject.toml
+  - sinemarc-api/setup.py
+  - dashboard/src/grafana/Dockerfile
+  - dashboard/src/python-userlog-app/Dockerfile
+  source_files_inspected:
+  - sinemarc-api/sinemarc_api/example/__main__.py
+  - dashboard/src/python-userlog-app/start.sh
+  - dashboard/src/python-userlog-app/userlog-app/postgresDB_example.py
+  - sinemarc-api/sinemarc_api/lib/__init__.py
+  repository_tree:
+    status: captured
+    sha: e8629fe84b8601fff68da1e87b82441b0a57679b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains tooling for the SINEMA RC solution of Siemens.
+  why_used: This repository contains tooling for the SINEMA-RC solution of Siemens.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sinemarc-api/sinemarc_api/example/__main__.py,
+    dashboard/src/python-userlog-app/start.sh, dashboard/src/python-userlog-app/userlog-app/postgresDB_example.py,
+    sinemarc-api/sinemarc_api/lib/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/sinema-rc-tools/blob/main/README.md
+  path: README.md
+  blob_sha: a1bedbb070bc1bf3c33e87d2670dfcefb5db5f76
+  retrieved: true
+- type: manifest
+  path: sinemarc-api/Dockerfile
+  blob_sha: dd4ef1b9e17e8474e311b448ae538f3fc82d24c4
+  retrieved: true
+- type: manifest
+  path: sinemarc-api/pyproject.toml
+  blob_sha: 37baf599f1b606e967b000a465ff28073afd6c88
+  retrieved: true
+- type: manifest
+  path: sinemarc-api/setup.py
+  blob_sha: 913e15150db2462ec45721e430fd739471f984fa
+  retrieved: true
+- type: manifest
+  path: dashboard/src/grafana/Dockerfile
+  blob_sha: 4408c8590d1f206a212e97cc07c906672544520f
+  retrieved: true
+- type: manifest
+  path: dashboard/src/python-userlog-app/Dockerfile
+  blob_sha: 5edd48159038eeeab5f8c46f514a11cdcce3424e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 91773
+    Dockerfile: 1201
+    Shell: 568
+- type: Git tree
+  status: captured
+  sha: e8629fe84b8601fff68da1e87b82441b0a57679b
+  truncated: false
+- type: source_file
+  path: sinemarc-api/sinemarc_api/example/__main__.py
+  blob_sha: 5ec76c39d6283b670084cbac0f909cdc37ef7c62
+  retrieved: true
+- type: source_file
+  path: dashboard/src/python-userlog-app/start.sh
+  blob_sha: 23bcf46c4bf4a62ceb7db7c3910e7a872df32791
+  retrieved: true
+- type: source_file
+  path: dashboard/src/python-userlog-app/userlog-app/postgresDB_example.py
+  blob_sha: 6b27c7f964dec4a3759e0e5618fbe264e5def1f9
+  retrieved: true
+- type: source_file
+  path: sinemarc-api/sinemarc_api/lib/__init__.py
+  blob_sha: 09682bc6e0f66e5712113ad43548b897d0c4a6ce
+  retrieved: true

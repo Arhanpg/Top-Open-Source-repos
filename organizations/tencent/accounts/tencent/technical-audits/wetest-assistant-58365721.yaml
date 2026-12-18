@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:46:05+00:00'
+evidence_fingerprint: bfd5b7869e3dcd3368c8622d244b31bd19e121f2e0a8c6e219e1a046ce5c7011
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/WeTest-Assistant
+  repository_id: 58365721
+  url: https://github.com/Tencent/WeTest-Assistant
+  description: WeTest Assistant
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-10-24T03:45:46Z'
+  stars: 145
+  readme_url: https://github.com/Tencent/WeTest-Assistant/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d0e722950522990953094458095412ff8659fb79
+  manifest_paths:
+  - WeTestAssist/build.gradle
+  - WeTestAssist/app/build.gradle
+  source_files_inspected:
+  - WeTestAssist/app/src/main/jni/main.cpp
+  - WeTestAssist/app/src/main/java/com/tencent/wetest/activity/AppListActivity.java
+  - WeTestAssist/app/src/main/java/com/tencent/wetest/activity/DataDetailActivity.java
+  - WeTestAssist/app/src/main/java/com/tencent/wetest/activity/LoadingActivity.java
+  repository_tree:
+    status: captured
+    sha: ee22cf79b58b968b4e3b31cea407fa4dfc7d9c74
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 项目目前是存档状态，感谢您对腾讯开源项目的关注！您可以继续fork后更新迭代，感谢理解和支持；如果您有其他疑问，建议请发送邮件：tencentopen@tencent.com 与我们联系
+  why_used: WeTest Assistant
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Objective-C
+    - C++
+    - Makefile
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: WeTestAssist/app/src/main/jni/main.cpp,
+    WeTestAssist/app/src/main/java/com/tencent/wetest/activity/AppListActivity.java, WeTestAssist/app/src/main/java/com/tencent/wetest/activity/DataDetailActivity.java,
+    WeTestAssist/app/src/main/java/com/tencent/wetest/activity/LoadingActivity.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/WeTest-Assistant/blob/master/README.md
+  path: README.md
+  blob_sha: d0e722950522990953094458095412ff8659fb79
+  retrieved: true
+- type: manifest
+  path: WeTestAssist/build.gradle
+  blob_sha: 9405f3fd18bcf39eb1a80a741cfd2ad0bc01d2b0
+  retrieved: true
+- type: manifest
+  path: WeTestAssist/app/build.gradle
+  blob_sha: b390cdf374636ecea19bf94045cb18b8e8446e50
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 240670
+    Objective-C: 213734
+    C++: 37197
+    Makefile: 1637
+    Python: 1117
+- type: Git tree
+  status: captured
+  sha: ee22cf79b58b968b4e3b31cea407fa4dfc7d9c74
+  truncated: false
+- type: source_file
+  path: WeTestAssist/app/src/main/jni/main.cpp
+  blob_sha: b18b585e775bbe1b0c317164d0d2ad5ca19dad61
+  retrieved: true
+- type: source_file
+  path: WeTestAssist/app/src/main/java/com/tencent/wetest/activity/AppListActivity.java
+  blob_sha: 351a354ecd9d8c407b6a37dd27157e9927d4fdcb
+  retrieved: true
+- type: source_file
+  path: WeTestAssist/app/src/main/java/com/tencent/wetest/activity/DataDetailActivity.java
+  blob_sha: fe9bd72f94f2810ad1006b6668610a64680ebc0d
+  retrieved: true
+- type: source_file
+  path: WeTestAssist/app/src/main/java/com/tencent/wetest/activity/LoadingActivity.java
+  blob_sha: a7a6e1fb82e8e6b175c2991734159baded3deb2f
+  retrieved: true

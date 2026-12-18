@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:08:29+00:00'
+evidence_fingerprint: 042f7cc46f6f7fe844f55550dc3eb8c38bcee7f4e126383c3f5c97dddcb8ab48
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/sourcegrid
+  repository_id: 136275948
+  url: https://github.com/siemens/sourcegrid
+  description: sourcegrid
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-14T11:14:23Z'
+  stars: 61
+  readme_url: https://github.com/siemens/sourcegrid/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 25a59b62e8b8396c10ec46e7022bad806201d568
+  manifest_paths: []
+  source_files_inspected:
+  - Src/DevAge.Windows.Forms/ComponentModel/BoundDataView.cs
+  - Src/DevAge.Windows.Forms/ComponentModel/BoundList.cs
+  - Src/DevAge.Windows.Forms/ComponentModel/BoundListBase.cs
+  - Src/DevAge.Windows.Forms/ComponentModel/IBoundList.cs
+  repository_tree:
+    status: captured
+    sha: 2f40e5525d1b68faedb021b328dcfa1b54345cb1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SourceGrid is a free open source grid control. Supports virtual grid, custom cells and editors, advanced
+    formatting options and many others features SourceGrid is a Windows Forms control written entirely in C#, goal
+    is to create a simple but flexible grid to use in all of the cases in which it is necessary to visualize or
+    to change a series of data in a table format. There are a lot of controls of this type available, but often
+    are expensive, difficult to be customize or not compatible with .NET. SourceGrid allows users to have customizable
+    datasource which is not in DataSet format.
+  why_used: sourcegrid
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Src/DevAge.Windows.Forms/ComponentModel/BoundDataView.cs,
+    Src/DevAge.Windows.Forms/ComponentModel/BoundList.cs, Src/DevAge.Windows.Forms/ComponentModel/BoundListBase.cs,
+    Src/DevAge.Windows.Forms/ComponentModel/IBoundList.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/sourcegrid/blob/master/README.md
+  path: README.md
+  blob_sha: 25a59b62e8b8396c10ec46e7022bad806201d568
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1987765
+- type: Git tree
+  status: captured
+  sha: 2f40e5525d1b68faedb021b328dcfa1b54345cb1
+  truncated: false
+- type: source_file
+  path: Src/DevAge.Windows.Forms/ComponentModel/BoundDataView.cs
+  blob_sha: b87bf50a5d41d659a9e19eadcbd70511ef7071a3
+  retrieved: true
+- type: source_file
+  path: Src/DevAge.Windows.Forms/ComponentModel/BoundList.cs
+  blob_sha: b3ddbeee85fdc070543c53e104c9461aef6cef41
+  retrieved: true
+- type: source_file
+  path: Src/DevAge.Windows.Forms/ComponentModel/BoundListBase.cs
+  blob_sha: ffac265228860d0925f9f389db9a534e2cbe7850
+  retrieved: true
+- type: source_file
+  path: Src/DevAge.Windows.Forms/ComponentModel/IBoundList.cs
+  blob_sha: 529bf7cdbfe337779815744418f45077e9f373d4
+  retrieved: true

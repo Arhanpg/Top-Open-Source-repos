@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:52:37+00:00'
+evidence_fingerprint: 3f5308ea6d3bad78342938be39adebaff0b3859fd5029895f0b592fbfbb52ccd
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure-vpn-config-samples
+  repository_id: 45061975
+  url: https://github.com/Azure/Azure-vpn-config-samples
+  description: VPN configuration samples for VPN devices with work with Azure VPN Gateways
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-28T16:48:09Z'
+  stars: 129
+  readme_url: https://github.com/Azure/Azure-vpn-config-samples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d418982dd345e05af0d36657a75b247315f8017f
+  manifest_paths: []
+  source_files_inspected:
+  - StrongSwan/5.3.5/ipsec-notify.sh
+  repository_tree:
+    status: captured
+    sha: cc730b78c820201f2fc2ed6cc41b96cbb8b8425d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a repo that contains all known compatible VPN device configurations contributed by the community.
+    VPN device configurations in this page have been validated by the community.
+  why_used: VPN configuration samples for VPN devices with work with Azure VPN Gateways
+  core_features: []
+  technology_stack:
+    languages:
+    - XSLT
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: StrongSwan/5.3.5/ipsec-notify.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure-vpn-config-samples/blob/master/README.md
+  path: README.md
+  blob_sha: d418982dd345e05af0d36657a75b247315f8017f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    XSLT: 17340
+    Shell: 637
+- type: Git tree
+  status: captured
+  sha: cc730b78c820201f2fc2ed6cc41b96cbb8b8425d
+  truncated: false
+- type: source_file
+  path: StrongSwan/5.3.5/ipsec-notify.sh
+  blob_sha: 8c12d1cfe02100691e68efb1a25a079ad4d76130
+  retrieved: true

@@ -1,0 +1,152 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:00:22+00:00'
+evidence_fingerprint: 20d444024cec69f19b7b17934643905d7d04c98a40df2b89ba08a71783945b08
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/github-actions-issue-to-work-item
+  repository_id: 999107662
+  url: https://github.com/dotnet/github-actions-issue-to-work-item
+  description: GitHub Action that creates a Azure DevOps work item when an Issue is created
+  default_branch: master
+  license_spdx: GPL-3.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-03-04T01:27:22Z'
+  stars: 0
+  readme_url: https://github.com/dotnet/github-actions-issue-to-work-item/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 282e4881fb4fdc8d6af12d57fc56ac7aefba182a
+  manifest_paths:
+  - package.json
+  - node_modules/ansi-regex/package.json
+  - node_modules/ansi-styles/package.json
+  - node_modules/azure-devops-node-api/package.json
+  - node_modules/before-after-hook/package.json
+  - node_modules/call-bind-apply-helpers/package.json
+  source_files_inspected:
+  - index.js
+  repository_tree:
+    status: captured
+    sha: e5a97f739efbd64dccca26a61b95635ab1ee409b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Create work item in Azure DevOps when a GitHub Issue is created
+  why_used: GitHub Action that creates a Azure DevOps work item when an Issue is created
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@actions/github'
+    - '@arethetypeswrong/cli'
+    - '@ljharb/eslint-config'
+    - '@ljharb/tsconfig'
+    - '@types/for-each'
+    - '@types/function-bind'
+    - '@types/glob'
+    - '@types/minimatch'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/object-inspect'
+    - '@types/shelljs'
+    - '@types/tape'
+    - auto-changelog
+    - ava
+    - azure-devops-node-api
+    - babel-polyfill
+    - browserify
+    - color-convert
+    - encoding
+    - es-errors
+    - es-value-fixtures
+    - eslint
+    - evalmd
+    - for-each
+    - function-bind
+    - gaze-cli
+    - has-strict-mode
+    - in-publish
+    - istanbul
+    - istanbul-coveralls
+    - mkdirp
+    - mocha
+    - nock
+    - npmignore
+    - nyc
+    - object-inspect
+    - prettier
+    - rimraf
+    - safe-publish-latest
+    - semantic-release
+    - shelljs
+    - showdown
+    - simple-mock
+    - svg-term-cli
+    - tap-min
+    - tap-spec
+    - tape
+    - tunnel
+    - typed-rest-client
+    - typescript
+    - uglify-js
+    - xo
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/github-actions-issue-to-work-item/blob/master/README.md
+  path: README.md
+  blob_sha: 282e4881fb4fdc8d6af12d57fc56ac7aefba182a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 8ab2bda394fd687aac4b4407552e4a0e3fe7d715
+  retrieved: true
+- type: manifest
+  path: node_modules/ansi-regex/package.json
+  blob_sha: 66a43e1fbd338f5df70749b7f31e9c4ad144ae11
+  retrieved: true
+- type: manifest
+  path: node_modules/ansi-styles/package.json
+  blob_sha: 7dff20954b8ad911963d0fc571dfedc49bd00fac
+  retrieved: true
+- type: manifest
+  path: node_modules/azure-devops-node-api/package.json
+  blob_sha: b60d058663b4f0e3ede3f7c9aedd26334b0118f3
+  retrieved: true
+- type: manifest
+  path: node_modules/before-after-hook/package.json
+  blob_sha: 533a3ebee68728ab2d613ba8fef838018dd1a2c4
+  retrieved: true
+- type: manifest
+  path: node_modules/call-bind-apply-helpers/package.json
+  blob_sha: 923b8be2f14c65e78fd75a4fd34aba94fb733274
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 20466
+- type: Git tree
+  status: captured
+  sha: e5a97f739efbd64dccca26a61b95635ab1ee409b
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: 9dbd5469f2f150d5cce89fbf967e875c1ba2f8f2
+  retrieved: true

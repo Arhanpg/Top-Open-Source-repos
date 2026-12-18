@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-17T23:51:03+00:00'
+evidence_fingerprint: a1ef4228cd0fb9920fa7618f9ee4321d8e4386e4d84911e684e9f53e4b84d737
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/siapp-sdk
+  repository_id: 271292911
+  url: https://github.com/siemens/siapp-sdk
+  description: Software Development Kit to build SIAPPs
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-02T15:58:28Z'
+  stars: 28
+  readme_url: https://github.com/siemens/siapp-sdk/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 55ed7c16ad56352a162cd2c2a36338ec5c0df03c
+  manifest_paths:
+  - CodeSnippets/Dockerfile
+  - DemoProject/Dockerfile
+  - DemoPy/Dockerfile
+  - DemoSshd/Dockerfile
+  - templates/Simulation/Dockerfile
+  source_files_inspected:
+  - CodeSnippets/edgedataapi/src/edgedata.cpp
+  - CodeSnippets/src/discover.c
+  - CodeSnippets/src/hellosiapp.c
+  - CodeSnippets/src/helper.c
+  repository_tree:
+    status: captured
+    sha: 72b625199cc9c7dd5e34ef5aaebec3d95ab9d7f7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The SIAPP SDK provides tools to build and emulate application containers, called SIAPPs. SIAPPs can run
+    on hardware platforms like the SICAM A8000 series.
+  why_used: Software Development Kit to build SIAPPs
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Python
+    - HTML
+    - JavaScript
+    - Dockerfile
+    - CSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: CodeSnippets/edgedataapi/src/edgedata.cpp,
+    CodeSnippets/src/discover.c, CodeSnippets/src/hellosiapp.c, CodeSnippets/src/helper.c'
+  setup_and_usage:
+  - 'Quickstart: This quick guideline goes into the build process of a SIAPP and its simulation. For limitations
+    and constraints have a look at chapter Constraints.'
+  limitations:
+  - 'Reporting Bugs and Security Issues: Before opening an issue, check if the following conditions are met:'
+  - 'Reporting Bugs and Security Issues: - The issue is related to siapp-sdk.'
+  - 'Reporting Bugs and Security Issues: - There is no similar issue.'
+  - 'Reporting Bugs and Security Issues: To make the investigation as simple as possible, please include the siapp-sdk
+    version in your ticket.'
+  - 'Reporting Bugs and Security Issues: If possible, add debug information and callstacks.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/siapp-sdk/blob/master/README.md
+  path: README.md
+  blob_sha: 55ed7c16ad56352a162cd2c2a36338ec5c0df03c
+  retrieved: true
+- type: manifest
+  path: CodeSnippets/Dockerfile
+  blob_sha: 12e1d438393354fb0dfbba9070ffc705a519e606
+  retrieved: true
+- type: manifest
+  path: DemoProject/Dockerfile
+  blob_sha: 742f021b43e41b13900e6efe1fae598dff392d81
+  retrieved: true
+- type: manifest
+  path: DemoPy/Dockerfile
+  blob_sha: 661f42ff02507748219f55bc2c4fed6994207dfe
+  retrieved: true
+- type: manifest
+  path: DemoSshd/Dockerfile
+  blob_sha: 07264b83a0d82f7b0dc06de72cbe5d5528d85262
+  retrieved: true
+- type: manifest
+  path: templates/Simulation/Dockerfile
+  blob_sha: 282c1bd5efc8f64a5bdf877bd236dfa5172f3133
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 2015776
+    C: 45185
+    Python: 38448
+    HTML: 23485
+    JavaScript: 10209
+    Dockerfile: 4720
+    CSS: 877
+    Shell: 50
+- type: Git tree
+  status: captured
+  sha: 72b625199cc9c7dd5e34ef5aaebec3d95ab9d7f7
+  truncated: false
+- type: source_file
+  path: CodeSnippets/edgedataapi/src/edgedata.cpp
+  blob_sha: 8aff1fcb3a3b700ab3e52ca277050ac674eb6cd4
+  retrieved: true
+- type: source_file
+  path: CodeSnippets/src/discover.c
+  blob_sha: 8a40eb201f1cc66959c18c6ec1a1132f2cb65cce
+  retrieved: true
+- type: source_file
+  path: CodeSnippets/src/hellosiapp.c
+  blob_sha: ffda13797d03176dbb96e19b379f1dd192bb5811
+  retrieved: true
+- type: source_file
+  path: CodeSnippets/src/helper.c
+  blob_sha: 00067af8d17a17db1bfe48a4317d24df126873c5
+  retrieved: true

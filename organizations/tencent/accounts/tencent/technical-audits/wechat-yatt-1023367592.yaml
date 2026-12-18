@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:06:10+00:00'
+evidence_fingerprint: 0a7bd5b61428c94e4c0929296250f1ae03f40eb766148a8f0acea1a0684e31a8
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Wechat-YATT
+  repository_id: 1023367592
+  url: https://github.com/Tencent/Wechat-YATT
+  description: null
+  default_branch: public
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T05:12:59Z'
+  stars: 121
+  readme_url: https://github.com/Tencent/Wechat-YATT/blob/public/README.md
+  readme_path: README.md
+  readme_sha: 0217c8211003a07e0edee99c037ff9996b60e971
+  manifest_paths:
+  - setup.py
+  - docs/Makefile
+  - docs/docker/Dockerfile
+  - archive/v4_agentic/agentic_rl/requirements.txt
+  source_files_inspected:
+  - gpatch_v4/core/__init__.py
+  - gpatch_v4/core/adaptive_entropy.py
+  - gpatch_v4/core/advantage_helper.py
+  - gpatch_v4/core/advantage_impl.py
+  repository_tree:
+    status: captured
+    sha: 04e95eb9edfba4f55edb6d041ccc4bd7d1cd0bd8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'YATT: A Scalable, Simple, Efficient and Production Ready Training Library ====='
+  why_used: 'YATT: A Scalable, Simple, Efficient and Production Ready Training Library ====='
+  core_features:
+  - name: Megatron for LM and VQA RL training
+    description: Megatron for LM and VQA RL training
+    evidence:
+    - README.md#Keys Features
+  - name: vLLM and SGLang for rollout generation
+    description: vLLM and SGLang for rollout generation
+    evidence:
+    - README.md#Keys Features
+  - name: Efficient generative rewarding RL training
+    description: Efficient generative rewarding RL training
+    evidence:
+    - README.md#Keys Features
+  - name: Megatron LoRA support
+    description: Megatron LoRA support
+    evidence:
+    - README.md#Keys Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - TensorDict
+    - antlr4-python3-runtime
+    - codetiming
+    - gym_sokoban
+    - msgspec
+    - transformers
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gpatch_v4/core/__init__.py,
+    gpatch_v4/core/adaptive_entropy.py, gpatch_v4/core/advantage_helper.py, gpatch_v4/core/advantage_impl.py'
+  setup_and_usage:
+  - 'Getting Started: Please refer to the examples section of the documentation. It is recommended to start with
+    Math SFT and Math GRPO.'
+  - 'Getting Started: 请查看文档 ***examples*** 部分，建议从 Math SFT 与 Math GRPO 开始。'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Wechat-YATT/blob/public/README.md
+  path: README.md
+  blob_sha: 0217c8211003a07e0edee99c037ff9996b60e971
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: d6fbb1ecbabf0dbdd733322208d96136e6b2cab5
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d0c3cbf1020d5c292abdedf27627c6abe25e2293
+  retrieved: true
+- type: manifest
+  path: docs/docker/Dockerfile
+  blob_sha: f0b548afff5cd3759e309f1b12bfa914f2a156c1
+  retrieved: true
+- type: manifest
+  path: archive/v4_agentic/agentic_rl/requirements.txt
+  blob_sha: 8d0849d79da7f90e5eafd4f682fa20acaf8896ee
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 10982798
+    Shell: 146117
+- type: Git tree
+  status: captured
+  sha: 04e95eb9edfba4f55edb6d041ccc4bd7d1cd0bd8
+  truncated: false
+- type: source_file
+  path: gpatch_v4/core/__init__.py
+  blob_sha: 9bf269a3089b4c2052bcd0c6c423a48a1de53a8b
+  retrieved: true
+- type: source_file
+  path: gpatch_v4/core/adaptive_entropy.py
+  blob_sha: d46b5a78162ce25d1ea457753f1cfcdddca3809b
+  retrieved: true
+- type: source_file
+  path: gpatch_v4/core/advantage_helper.py
+  blob_sha: 2023cd382d615db54930f6c157cd7d0e2390ad13
+  retrieved: true
+- type: source_file
+  path: gpatch_v4/core/advantage_impl.py
+  blob_sha: beb0596ae9ae6de484ba26dfc011879da8070f84
+  retrieved: true

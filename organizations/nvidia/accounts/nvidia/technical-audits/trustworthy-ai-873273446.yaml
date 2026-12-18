@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T00:03:10+00:00'
+evidence_fingerprint: 26b75982b157a7b4c8cc387bd1462f692c71daadcf28f93dd091f3e7e412cf71
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Trustworthy-AI
+  repository_id: 873273446
+  url: https://github.com/NVIDIA/Trustworthy-AI
+  description: NVIDIA’s repository for enabling trustworthy AI.
+  default_branch: main
+  license_spdx: CC0-1.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T23:32:25Z'
+  stars: 73
+  readme_url: https://github.com/NVIDIA/Trustworthy-AI/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 02ab39cce40049e511c6689f83e762740222e9e0
+  manifest_paths:
+  - ASL Developer Community/Makefile
+  - ASL Developer Community/pyproject.toml
+  - Bias/BBQ/pyproject.toml
+  - Bias/BBQ/bbq_eval/openai/requirements.txt
+  source_files_inspected:
+  - Bias/BBQ/bbq_eval/__main__.py
+  - Bias/BBQ/bbq_eval/main.py
+  - ASL Developer Community/src/asl_data_pipeline/__init__.py
+  - ASL Developer Community/src/asl_data_pipeline/data/__init__.py
+  repository_tree:
+    status: captured
+    sha: e4b22ea47fc742df54745c9b2e961456ebde09be
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA is committed to building a better world through the advancement of AI we can trust, Trustworthy
+    AI, an approach and framework evolved out of our core values. This page has been developed to share products
+    and tools we use to enable the company, customers, partners, and the larger ecosystem. Content provided is being
+    made available using Creative Commons and Apache licenses. See Licensing below for each component's license
+    and license file.
+  why_used: NVIDIA’s repository for enabling trustworthy AI.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Standard ML
+    - Jinja
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - boto3
+    - datasets
+    - jupyter
+    - langchain-core
+    - langchain-nvidia-ai-endpoints
+    - matplotlib
+    - mediapipe
+    - numpy
+    - omegaconf
+    - openai
+    - opencv-python
+    - pandas
+    - pydantic
+    - pydantic-settings
+    - python-dotenv
+    - scikit-learn
+    - scipy
+    - seaborn
+    - tqdm
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Bias/BBQ/bbq_eval/__main__.py,
+    Bias/BBQ/bbq_eval/main.py, ASL Developer Community/src/asl_data_pipeline/__init__.py, ASL Developer Community/src/asl_data_pipeline/data/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Trustworthy-AI/blob/main/README.md
+  path: README.md
+  blob_sha: 02ab39cce40049e511c6689f83e762740222e9e0
+  retrieved: true
+- type: manifest
+  path: ASL Developer Community/Makefile
+  blob_sha: 251a75551c5556c91363bd879f20516e73b06d11
+  retrieved: true
+- type: manifest
+  path: ASL Developer Community/pyproject.toml
+  blob_sha: 4192ea2904428a3cbc4bc0cc4dcf7b833fd02bf7
+  retrieved: true
+- type: manifest
+  path: Bias/BBQ/pyproject.toml
+  blob_sha: 28d03f562ecbc8b77a4bfa3ee362c6f863b5dcfc
+  retrieved: true
+- type: manifest
+  path: Bias/BBQ/bbq_eval/openai/requirements.txt
+  blob_sha: 1af19ea4e930dda91d4f9e78c9944b4dc478d99a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 351317
+    Jupyter Notebook: 13354
+    Standard ML: 6757
+    Jinja: 5998
+    Makefile: 3356
+    Shell: 151
+- type: Git tree
+  status: captured
+  sha: e4b22ea47fc742df54745c9b2e961456ebde09be
+  truncated: false
+- type: source_file
+  path: Bias/BBQ/bbq_eval/__main__.py
+  blob_sha: ab879876bf0ec4c29ac4abe8c7cab6ff7ee201e3
+  retrieved: true
+- type: source_file
+  path: Bias/BBQ/bbq_eval/main.py
+  blob_sha: 357cc12e85c8904e9cff34d2bd2217a2bf422113
+  retrieved: true
+- type: source_file
+  path: ASL Developer Community/src/asl_data_pipeline/__init__.py
+  blob_sha: af1fbf4dd6d437fb943d2d5672d80f99a31af90c
+  retrieved: true
+- type: source_file
+  path: ASL Developer Community/src/asl_data_pipeline/data/__init__.py
+  blob_sha: e996db559db4eb69ca4835fa890ec4032a3e69c4
+  retrieved: true
