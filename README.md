@@ -12,10 +12,10 @@ A source-grounded catalogue for discovering public repositories associated with 
 | Company profiles | 151 | [Browse companies A–Z](#2-browse-companies-a–z) |
 | Companies with technical-audit dossiers | 21 | [Company audit coverage](#3-company-audit-coverage) |
 | Account-level audit indexes | 77 | [Audit indexes by company/account](#4-account-level-technical-audit-indexes) |
-| Technical-audit Markdown dossiers | 5539 expected | Use account-level indexes |
-| Technical-audit YAML records | 5539 | Each has a Markdown companion |
+| Technical-audit Markdown dossiers | 6011 expected | Use account-level indexes |
+| Technical-audit YAML records | 6011 | Each has a Markdown companion |
 
-The current aggregate status is maintained in [Technical Audit Progress](docs/TECHNICAL-AUDIT-PROGRESS.md). The 6,011 count is generated dossier coverage, not complete manual review: the latest status records 5,852 evidence-only, 59 insufficient-evidence and 100 manual-reviewed dossiers. Counts describe committed records, not exhaustive source review, local execution, benchmarking or security testing.
+The current aggregate status is maintained in [Technical Audit Progress](docs/TECHNICAL-AUDIT-PROGRESS.md). The 6,011 count is generated dossier coverage, not complete manual review: the latest status records 5,849 evidence-only, 59 insufficient-evidence and 103 manual-reviewed dossiers. Counts describe committed records, not exhaustive source review, local execution, benchmarking or security testing.
 
 ## Quick navigation
 
@@ -33,17 +33,17 @@ This is the cross-company discovery index. Each domain page lists repository dos
 
 | Technical domain | Repository dossiers |
 |---|---:|
-| [AI Agents & Agentic Systems](categories/ai-agents-agentic-systems/README.md) | 16 |
+| [AI Agents & Agentic Systems](categories/ai-agents-agentic-systems/README.md) | 18 |
 | [AI Automation & Workflows](categories/ai-automation-workflows/README.md) | 17 |
 | [AI Coding & Software Engineering](categories/ai-coding-software-engineering/README.md) | 16 |
-| [AI & Machine Learning](categories/ai-machine-learning/README.md) | 11 |
+| [AI & Machine Learning](categories/ai-machine-learning/README.md) | 12 |
 | [Android & Mobile Development](categories/android-mobile-development/README.md) | 22 |
 | [Backend Engineering](categories/backend-engineering/README.md) | 14 |
-| [Computer Vision & Multimedia](categories/computer-vision-multimedia/README.md) | 8 |
+| [Computer Vision & Multimedia](categories/computer-vision-multimedia/README.md) | 9 |
 | [Cybersecurity & Defensive Security](categories/cybersecurity-defensive-security/README.md) | 21 |
 | [Data Engineering & Data Science](categories/data-engineering-data-science/README.md) | 13 |
 | [Databases & Storage](categories/databases-storage/README.md) | 6 |
-| [Desktop & Self-Hosted Software](categories/desktop-self-hosted/README.md) | 16 |
+| [Desktop & Self-Hosted Software](categories/desktop-self-hosted/README.md) | 17 |
 | [Developer Productivity & Utilities](categories/developer-productivity-utilities/README.md) | 20 |
 | [DevOps, Cloud & Infrastructure](categories/devops-cloud-infrastructure/README.md) | 18 |
 | [Emerging Technologies](categories/emerging-technologies/README.md) | 9 |

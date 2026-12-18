@@ -1,12 +1,12 @@
 # AI Agents and Agentic Systems
 
-**Repositories in this category:** 16  
+**Repositories in this category:** 18  
 **Static report-audited dossiers:** 6  
-**Batch 2 manually verified:** 10  
+**Batch 2 manually verified:** 12  
 **README-only reviews:** 0  
 **README pending:** 0
 
-Each repository has an individual Markdown dossier. The six Batch 1 static report-audited dossiers remain unchanged. The other ten candidates have now received manual Batch 2 reviews using upstream README, source/manifest and license evidence. These are static reviews; no runtime execution, agent task or benchmark is implied.
+Each repository has an individual Markdown dossier. The six Batch 1 static report-audited dossiers remain unchanged. The other twelve candidates have now received manual Batch 2 reviews using upstream README, source/manifest and license evidence. These are static reviews; no runtime execution, agent task or benchmark is implied.
 
 | Repository | Subcategory | Status |
 |---|---|---|
@@ -20,6 +20,8 @@ Each repository has an individual Markdown dossier. The six Batch 1 static repor
 | [significant-gravitas/autogpt](agent-frameworks/significant-gravitas__autogpt.md) | agent-frameworks | Batch 2 manual audit (split license) |
 | [langchain-ai/langgraph](agent-orchestration/langchain-ai__langgraph.md) | agent-orchestration | Static report audit (55) |
 | [openclaw/openclaw](agent-platforms/openclaw__openclaw.md) | agent-platforms | Batch 2 manual audit |
+| [langbot-app/LangBot](agent-platforms/langbot-app__LangBot.md) | agent-platforms | New discovery; source-backed manual review |
+| [stablyai/orca](agent-platforms/stablyai__orca.md) | agent-platforms | New discovery; source-backed manual review |
 | [google-labs-code/stitch-skills](agent-skills/google-labs-code__stitch-skills.md) | agent-skills | Batch 2 manual audit |
 | [mvanhorn/last30days-skill](agent-skills/mvanhorn__last30days-skill.md) | agent-skills | Batch 2 manual audit |
 | [obra/superpowers](agent-skills/obra__superpowers.md) | agent-skills | Batch 2 manual audit |

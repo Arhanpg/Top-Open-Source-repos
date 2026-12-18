@@ -1,71 +1,73 @@
 # NVIDIA/Megatron-LM
 
 - Company: NVIDIA
-- Account: NVIDIA
+- GitHub account: [NVIDIA](https://github.com/NVIDIA)
 - Repository: https://github.com/NVIDIA/Megatron-LM
-- Default branch: main
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-12-16T21:49:04+00:00
+- Default branch inspected: main
+- Repository ID: 176982014
+- License: Mixed/per-file licensing; GitHub metadata reports NOASSERTION. The root LICENSE states BSD-3-Clause applies unless a file carries another notice; README and pyproject metadata label Megatron Core Apache-2.0. Check file-level headers and bundled notices before redistribution.
+- Audit status: manual_reviewed
+- Manual review scope: current README, root LICENSE, pyproject.toml, SECURITY.md and distributed-checkpoint serialization/strategy/validation sources inspected. No install, model training, distributed run or checkpoint restore executed.
+- Confidence: high for the documented architecture and selected checkpoint behavior; medium for repository-wide licensing because component/file notices differ.
 
 ## Project purpose
 
-Megatron-LM and Megatron Core =============================
+Megatron-LM combines reference training scripts with Megatron Core, a composable GPU-optimized library for training transformer models at scale. The core library implements advanced parallelism and mixed-precision building blocks for large-scale pretraining and post-training.
 
 ## Why this project is used
 
-Framework for distributed pre-training and post-training of generative AI models.
+Research and engineering teams use it to train large transformer and multimodal models across multiple GPUs and nodes, with explicit controls for tensor, pipeline, data, expert and context parallelism, and with distributed checkpointing and conversion workflows.
 
 ## Core features
 
-No separately supported feature list extracted.
+- **Parallelism strategies:** Tensor, pipeline, data, expert and context parallelism are described in the current README.
+- **Precision support:** README lists FP16, BF16, FP8 and FP4 support across appropriate model/hardware paths.
+- **Model and training reference recipes:** The repo contains preconfigured scripts and examples for training and post-training.
+- **Megatron Core:** Composable transformer layers, model architectures, optimizer and checkpoint components for custom training frameworks.
+- **Checkpoint interoperability:** The repository documents checkpoint conversion and distributed checkpoint functionality; serialization paths use PyTorch distributed checkpoint support.
+- **Evolving project structure:** The current README states that Megatron Bridge contributions are being unified into this repository; verify current migration/version instructions before following older external links.
 
 ## Technology stack
 
-- Languages: Python, Shell, Standard ML, C++, Cuda, MDX, Jinja, Makefile
-- Frameworks/libraries: Unknown / not established
-- Dependency names: av, datasets, einops, emerging_optimizers, fastapi, flashinfer-python, megatron-energon, multi-storage-client, numpy, nvidia-resiliency-ext, onnxscript, opentelemetry-api, packaging, tensorstore, torch, tqdm, wget, zstandard
-- Build/package tools: Docker build configuration, Python project manifest, pip requirements file
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
+- Languages: Python, CUDA, C++, shell and supporting build/template languages
+- Core framework: PyTorch and torch.distributed.checkpoint
+- Build/package: Python project metadata, setuptools, uv/pip and NVIDIA container images
+- Optional acceleration: Transformer Engine, FlashInfer, FlashAttention, NVSHMEM and other CUDA-specific extras
+- Distributed systems: multi-GPU/multi-node collectives and distributed checkpointing; the exact transport/runtime stack is configuration-dependent
+- Compatibility: current README recommends Python 3.12+ and PyTorch 2.6.0+; optional extras have tighter hardware/platform constraints
+- License: repository-wide metadata is mixed/NOASSERTION; inspect individual file notices
 
-## Architecture
+## Architecture and checkpoint review
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: megatron/core/tuning/__main__.py, megatron/inference/integrations/dynamo/__main__.py, megatron/inference/integrations/dynamo/main.py, megatron/core/__init__.py
+The current README distinguishes the reference Megatron-LM training examples from the reusable Megatron Core library. The inspected pyproject declares PyTorch as a base dependency and groups many optional training, inference, bridge and developer dependencies. The distributed checkpoint strategy uses PyTorch distributed-checkpoint planners and filesystem readers/writers. The serialization entry point validates checkpoint structure; it offers SHA-256 manifest verification through an explicit verification option. In the inspected load path, full manifest verification is opt-in, while common checkpoint data is loaded with PyTorch's weights-only mode.
 
-## Setup and usage
+## Security and operational observations
 
-- Getting Started: **Compatibility:** Python **3.12+** and PyTorch **2.6.0+** recommended. For source development, the tested NGC PyTorch base images are pinned in docker/.ngc_version.dev and docker/.ngc_version.lts.
-- Getting Started: **Install from PyPI:**
-- Getting Started: uv pip install megatron-core
-- Getting Started: **Or clone and install from source:**
-- Getting Started: git clone https://github.com/NVIDIA/Megatron-LM.git
-- Getting Started: > **Note:** Building from source can use a lot of memory. If the build runs out of memory, limit parallel compilation jobs by setting MAX_JOBS (for example, MAX_JOBS=4 uv pip install -e .).
-- Getting Started: For NVIDIA GPU Cloud (NGC) container setup and all installation options, review the **Installation Guide**.
-- Getting Started: - **Your First Training Run** - End-to-end training examples with data preparation
+- The root SECURITY.md routes reports to NVIDIA PSIRT/private channels rather than public issue reports.
+- Treat training checkpoints and model artifacts as trusted inputs. PyTorch checkpoints can contain complex serialized structures; only load data from trusted sources and verify provenance independently.
+- The inspected serialization API defaults full SHA-256 manifest verification to false. When checkpoints are created with integrity manifests and the workflow requires corruption detection, enable the integrity-verification option on load.
+- A matching SHA-256 manifest detects content changes relative to that manifest; it does not establish who created the checkpoint unless the manifest itself is authenticated through a trusted channel.
+- The repository contains numerous optional CUDA and accelerator dependencies. Reproduce using a pinned container, package lock and hardware/software matrix; a generic Python install does not imply the full training stack is available.
+- No confirmed vulnerability was established by the selected static review.
 
 ## Limitations and caveats
 
-No explicit limitations extracted; this does not mean none exist.
+- Large builds and training jobs can require substantial host RAM, GPU memory, storage bandwidth and multi-node infrastructure.
+- CUDA-specific optional dependencies and wheel availability vary with OS, CPU architecture, CUDA major version and GPU architecture.
+- Root LICENSE, README badge and Python package metadata do not provide one consistent single SPDX statement for every file. Respect individual third-party and file-level licensing notices.
+- No build, model training, distributed test, checkpoint integrity test, model conversion, benchmark or penetration test was performed.
 
 ## Evidence and provenance
 
-- README: https://github.com/NVIDIA/Megatron-LM/blob/main/README.md
-- README SHA: 20678c8d9619e4d8294d94feb307d64a2047553e
-- Manifests: pyproject.toml, setup.py, docker/lts/requirements.txt, examples/mamba/Dockerfile, examples/multimodal/Dockerfile, megatron/core/requirements.txt
-- Sampled source files: megatron/core/tuning/__main__.py, megatron/inference/integrations/dynamo/__main__.py, megatron/inference/integrations/dynamo/main.py, megatron/core/__init__.py
-- Git tree state: captured
-- Evidence fingerprint: b6df4f459567b42b1b77f4cdd3c53172b6ccb8d3770409951160eb684134d96d
+- [Upstream README](https://github.com/NVIDIA/Megatron-LM/blob/main/README.md)
+- [Root LICENSE](https://github.com/NVIDIA/Megatron-LM/blob/main/LICENSE)
+- [pyproject.toml](https://github.com/NVIDIA/Megatron-LM/blob/main/pyproject.toml)
+- [SECURITY.md](https://github.com/NVIDIA/Megatron-LM/blob/main/SECURITY.md)
+- [Distributed checkpoint strategy](https://github.com/NVIDIA/Megatron-LM/blob/main/megatron/core/dist_checkpointing/strategies/torch.py)
+- [Checkpoint serialization](https://github.com/NVIDIA/Megatron-LM/blob/main/megatron/core/dist_checkpointing/serialization.py)
+- [Checkpoint integrity validation](https://github.com/NVIDIA/Megatron-LM/blob/main/megatron/core/dist_checkpointing/validation.py)
+- Reviewed: parallelism/precision scope, dependency groups, licence notices, checkpoint load strategy and optional integrity validation.
 
-## Unverified / unknown
+## Review boundary
 
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+This is a manual static review of selected upstream files, not an exhaustive review of every training, inference or serialization path. No package installation, GPU allocation, distributed job, checkpoint load/restore, numerical validation or security testing was performed.

@@ -1,11 +1,11 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-18T08:58:21+00:00
+Updated: 2026-12-18T17:02:00+05:30
 
 ## Status counts
 
-- evidence_only: 172
-- manual_reviewed: 5
+- evidence_only: 169
+- manual_reviewed: 8
 
 ## Repository dossiers
 
@@ -22,7 +22,7 @@ Updated: 2026-12-18T08:58:21+00:00
 | aerial-cuda-accelerated-ran-1080750691 | evidence_only | [aerial-cuda-accelerated-ran-1080750691.md](aerial-cuda-accelerated-ran-1080750691.md) | [aerial-cuda-accelerated-ran-1080750691.yaml](aerial-cuda-accelerated-ran-1080750691.yaml) |
 | aerial-framework-1108809755 | evidence_only | [aerial-framework-1108809755.md](aerial-framework-1108809755.md) | [aerial-framework-1108809755.yaml](aerial-framework-1108809755.yaml) |
 | ai-factory-operations-agent-1266698124 | evidence_only | [ai-factory-operations-agent-1266698124.md](ai-factory-operations-agent-1266698124.md) | [ai-factory-operations-agent-1266698124.yaml](ai-factory-operations-agent-1266698124.yaml) |
-| amgx-105789598 | evidence_only | [amgx-105789598.md](amgx-105789598.md) | [amgx-105789598.yaml](amgx-105789598.yaml) |
+| amgx-105789598 | manual_reviewed | [amgx-105789598.md](amgx-105789598.md) | [amgx-105789598.yaml](amgx-105789598.yaml) |
 | audio2face-3d-1058223147 | evidence_only | [audio2face-3d-1058223147.md](audio2face-3d-1058223147.md) | [audio2face-3d-1058223147.yaml](audio2face-3d-1058223147.yaml) |
 | audio2face-3d-samples-897654836 | evidence_only | [audio2face-3d-samples-897654836.md](audio2face-3d-samples-897654836.md) | [audio2face-3d-samples-897654836.yaml](audio2face-3d-samples-897654836.yaml) |
 | audio2face-3d-sdk-1034647520 | manual_reviewed | [audio2face-3d-sdk-1034647520.md](audio2face-3d-sdk-1034647520.md) | [audio2face-3d-sdk-1034647520.yaml](audio2face-3d-sdk-1034647520.yaml) |
@@ -46,7 +46,7 @@ Updated: 2026-12-18T08:58:21+00:00
 | dali-extra-153647177 | evidence_only | [dali-extra-153647177.md](dali-extra-153647177.md) | [dali-extra-153647177.yaml](dali-extra-153647177.yaml) |
 | dataset-synthesizer-139643430 | evidence_only | [dataset-synthesizer-139643430.md](dataset-synthesizer-139643430.md) | [dataset-synthesizer-139643430.yaml](dataset-synthesizer-139643430.yaml) |
 | dataset-utilities-140768571 | evidence_only | [dataset-utilities-140768571.md](dataset-utilities-140768571.md) | [dataset-utilities-140768571.yaml](dataset-utilities-140768571.yaml) |
-| dcgm-321811880 | evidence_only | [dcgm-321811880.md](dcgm-321811880.md) | [dcgm-321811880.yaml](dcgm-321811880.yaml) |
+| dcgm-321811880 | manual_reviewed | [dcgm-321811880.md](dcgm-321811880.md) | [dcgm-321811880.yaml](dcgm-321811880.yaml) |
 | deep-learning-accelerator-sw-576345374 | evidence_only | [deep-learning-accelerator-sw-576345374.md](deep-learning-accelerator-sw-576345374.md) | [deep-learning-accelerator-sw-576345374.yaml](deep-learning-accelerator-sw-576345374.yaml) |
 | deeplearningexamples-131881622 | evidence_only | [deeplearningexamples-131881622.md](deeplearningexamples-131881622.md) | [deeplearningexamples-131881622.yaml](deeplearningexamples-131881622.yaml) |
 | deeprecommender-102903284 | evidence_only | [deeprecommender-102903284.md](deeprecommender-102903284.md) | [deeprecommender-102903284.yaml](deeprecommender-102903284.yaml) |
@@ -94,7 +94,7 @@ Updated: 2026-12-18T08:58:21+00:00
 | mdl-sdk-144076899 | evidence_only | [mdl-sdk-144076899.md](mdl-sdk-144076899.md) | [mdl-sdk-144076899.yaml](mdl-sdk-144076899.yaml) |
 | megamolbart-526743140 | evidence_only | [megamolbart-526743140.md](megamolbart-526743140.md) | [megamolbart-526743140.yaml](megamolbart-526743140.yaml) |
 | megatron-energon-771082158 | evidence_only | [megatron-energon-771082158.md](megatron-energon-771082158.md) | [megatron-energon-771082158.yaml](megatron-energon-771082158.yaml) |
-| megatron-lm-176982014 | evidence_only | [megatron-lm-176982014.md](megatron-lm-176982014.md) | [megatron-lm-176982014.yaml](megatron-lm-176982014.yaml) |
+| megatron-lm-176982014 | manual_reviewed | [megatron-lm-176982014.md](megatron-lm-176982014.md) | [megatron-lm-176982014.yaml](megatron-lm-176982014.yaml) |
 | milano-147424942 | evidence_only | [milano-147424942.md](milano-147424942.md) | [milano-147424942.yaml](milano-147424942.yaml) |
 | minkowskiengine-179401695 | evidence_only | [minkowskiengine-179401695.md](minkowskiengine-179401695.md) | [minkowskiengine-179401695.yaml](minkowskiengine-179401695.yaml) |
 | mmlu-pro-max-958702377 | evidence_only | [mmlu-pro-max-958702377.md](mmlu-pro-max-958702377.md) | [mmlu-pro-max-958702377.yaml](mmlu-pro-max-958702377.yaml) |

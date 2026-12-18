@@ -1,12 +1,12 @@
 # Desktop and Self-Hosted Software
 
-**Repositories in this category:** 16  
+**Repositories in this category:** 17  
 **Static report-audited dossiers:** 2  
-**Batch 2 manually verified:** 14  
+**Batch 2 manually verified:** 15  
 **README-only reviews:** 0  
 **README pending:** 0
 
-Each repository has an individual Markdown dossier. The two Batch 1 static report-audited dossiers (AFFiNE and Immich) remain unchanged. The other 14 candidates now have manual Batch 2 reviews using upstream README, package/build manifests and license evidence where available. These are static reviews; no desktop app, server, automation playbook or deployment was run.
+Each repository has an individual Markdown dossier. The two Batch 1 static report-audited dossiers (AFFiNE and Immich) remain unchanged. The other 14 Batch 1 candidates now have manual Batch 2 reviews, alongside one new discovery using upstream README, package/build manifests and license evidence where available. These are static reviews; no desktop app, server, automation playbook or deployment was run.
 
 | Repository | Subcategory | Status |
 |---|---|---|
@@ -25,4 +25,5 @@ Each repository has an individual Markdown dossier. The two Batch 1 static repor
 | [awesome-selfhosted/awesome-selfhosted](self-hosting-guides/awesome-selfhosted__awesome-selfhosted.md) | self-hosting-guides | Batch 2 manual audit (CC BY-SA 3.0) |
 | [mother-of-all-self-hosting/mash-playbook](self-hosting-guides/mother-of-all-self-hosting__mash-playbook.md) | self-hosting-guides | Batch 2 manual audit (REUSE/AGPL) |
 | [zulip/zulip](team-collaboration/zulip__zulip.md) | team-collaboration | Batch 2 manual audit |
+| [abhinavxd/libredesk](customer-support/abhinavxd__libredesk.md) | customer-support | New discovery; source-backed manual review |
 | [excalidraw/excalidraw](whiteboards-and-diagrams/excalidraw__excalidraw.md) | whiteboards-and-diagrams | Batch 2 manual audit |

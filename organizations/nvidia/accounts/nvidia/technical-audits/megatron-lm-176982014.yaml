@@ -1,159 +1,124 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-16T21:49:04+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T17:02:00+05:30'
+manual_reviewed_at: '2026-12-18T17:02:00+05:30'
+review_scope: 'Current upstream README, licence, build/package metadata and the selected implementation files listed in evidence_sources inspected manually; no local execution or deployment.'
+confidence: high
 evidence_fingerprint: b6df4f459567b42b1b77f4cdd3c53172b6ccb8d3770409951160eb684134d96d
 repository_metadata:
   company: NVIDIA
+  company_mapping_status: 'verified in config/company_accounts.csv'
   account: NVIDIA
-  full_name: NVIDIA/Megatron-LM
+  full_name: 'NVIDIA/Megatron-LM'
   repository_id: 176982014
-  url: https://github.com/NVIDIA/Megatron-LM
-  description: Framework for distributed pre-training and post-training of generative AI models.
+  url: 'https://github.com/NVIDIA/Megatron-LM'
   default_branch: main
-  license_spdx: NOASSERTION
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2026-12-13T13:53:42Z'
-  stars: 18736
-  readme_url: https://github.com/NVIDIA/Megatron-LM/blob/main/README.md
+  license_spdx: 'NOASSERTION (mixed/per-file notices)'
+  stars: 18811
+  pushed_at: '2026-12-18T11:29:50Z'
+  readme_url: 'https://github.com/NVIDIA/Megatron-LM/blob/main/README.md'
   readme_path: README.md
-  readme_sha: 20678c8d9619e4d8294d94feb307d64a2047553e
+  readme_sha: 'b5bf8389fd2966133831b2f2a0f940e576a1b9b1'
   manifest_paths:
-  - pyproject.toml
-  - setup.py
-  - docker/lts/requirements.txt
-  - examples/mamba/Dockerfile
-  - examples/multimodal/Dockerfile
-  - megatron/core/requirements.txt
+    - 'pyproject.toml'
+    - 'setup.py'
+    - 'docker/lts/requirements.txt'
+    - 'examples/mamba/Dockerfile'
+    - 'examples/multimodal/Dockerfile'
+    - 'megatron/core/requirements.txt'
   source_files_inspected:
-  - megatron/core/tuning/__main__.py
-  - megatron/inference/integrations/dynamo/__main__.py
-  - megatron/inference/integrations/dynamo/main.py
-  - megatron/core/__init__.py
-  repository_tree:
-    status: captured
-    sha: 540426b925e63e41c5e19f3560705971e7c87389
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+    - 'LICENSE'
+    - 'SECURITY.md'
+    - 'megatron/core/dist_checkpointing/strategies/torch.py'
+    - 'megatron/core/dist_checkpointing/serialization.py'
+    - 'megatron/core/dist_checkpointing/validation.py'
+  source_code_review: 'Selected current upstream files only; not exhaustive.'
 analysis:
-  purpose: Megatron-LM and Megatron Core =============================
-  why_used: Framework for distributed pre-training and post-training of generative AI models.
-  core_features: []
+  purpose: 'Megatron-LM combines reference pretraining/post-training scripts with Megatron Core, a composable GPU-optimized library for training transformer models at scale.'
+  why_used: 'Megatron-LM combines reference pretraining/post-training scripts with Megatron Core, a composable GPU-optimized library for training transformer models at scale.'
+  core_features:
+    - 'Megatron Core supports tensor, pipeline, data, expert and context parallelism and mixed-precision training.'
+    - 'Root LICENSE states BSD-3-Clause applies unless files have different notices; README and package metadata label Apache-2.0, so treat the repository as mixed/file-level licensing and verify individual files.'
+    - 'Distributed checkpoint loading uses PyTorch distributed.checkpoint filesystem readers and planners.'
+    - 'The serialization load path invokes structural checkpoint validation and uses weights_only=True for common checkpoint data.'
+    - 'Full SHA-256 integrity-manifest verification is opt-in; the manifest only proves integrity relative to the manifest and is not an authenticity signature by itself.'
   technology_stack:
     languages:
-    - Python
-    - Shell
-    - Standard ML
-    - C++
-    - Cuda
-    - MDX
-    - Jinja
-    - Makefile
-    frameworks_and_libraries: []
-    dependencies:
-    - av
-    - datasets
-    - einops
-    - emerging_optimizers
-    - fastapi
-    - flashinfer-python
-    - megatron-energon
-    - multi-storage-client
-    - numpy
-    - nvidia-resiliency-ext
-    - onnxscript
-    - opentelemetry-api
-    - packaging
-    - tensorstore
-    - torch
-    - tqdm
-    - wget
-    - zstandard
+      - 'Python'
+      - 'CUDA'
+      - 'C++'
+      - 'Shell'
+    frameworks_and_libraries:
+      - 'PyTorch 2.6+'
+      - 'Python 3.12+'
+      - 'setuptools'
+      - 'uv/pip'
+      - 'NVIDIA container images'
+      - 'FlashInfer/Transformer Engine optional accelerators'
+    dependencies: []
     build_and_package_tools:
-    - Docker build configuration
-    - Python project manifest
-    - pip requirements file
+      - 'Python project manifest, setuptools and uv/pip'
     runtimes: []
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: megatron/core/tuning/__main__.py,
-    megatron/inference/integrations/dynamo/__main__.py, megatron/inference/integrations/dynamo/main.py, megatron/core/__init__.py'
+  architecture: 'Composable transformer/training components with distributed parallelism and PyTorch distributed-checkpoint serialization, conversion and integrity validation.'
   setup_and_usage:
-  - 'Getting Started: **Compatibility:** Python **3.12+** and PyTorch **2.6.0+** recommended. For source development,
-    the tested NGC PyTorch base images are pinned in docker/.ngc_version.dev and docker/.ngc_version.lts.'
-  - 'Getting Started: **Install from PyPI:**'
-  - 'Getting Started: uv pip install megatron-core'
-  - 'Getting Started: **Or clone and install from source:**'
-  - 'Getting Started: git clone https://github.com/NVIDIA/Megatron-LM.git'
-  - 'Getting Started: > **Note:** Building from source can use a lot of memory. If the build runs out of memory,
-    limit parallel compilation jobs by setting MAX_JOBS (for example, MAX_JOBS=4 uv pip install -e .).'
-  - 'Getting Started: For NVIDIA GPU Cloud (NGC) container setup and all installation options, review the **Installation
-    Guide**.'
-  - 'Getting Started: - **Your First Training Run** - End-to-end training examples with data preparation'
-  limitations: []
+    - 'Use the current supported Python/PyTorch matrix and NVIDIA container instructions.'
+    - 'Install only the optional extras needed for the selected workload and hardware.'
+    - 'Pin container, CUDA, Python and accelerator package versions for reproducible training.'
+    - 'Load checkpoint directories only from trusted sources; opt into integrity verification where compatible.'
+  limitations:
+    - 'The full training/inference/checkpoint code surface is too large for exhaustive review in this pass.'
+    - 'CUDA extras and accelerator wheels vary by architecture, CUDA major version, operating system and package source.'
+    - 'Only load trusted checkpoint artifacts; enable supported integrity verification and authenticate the manifest through a trusted channel.'
+    - 'No confirmed vulnerability was established.'
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+    - 'No training job, distributed run, model conversion or checkpoint restore was executed.'
+    - 'Not all checkpoint deserialization and model-specific loading paths were exhaustively inspected.'
+  confidence: high
+manual_review:
+  scope: 'Static source/documentation review; key findings below are limited to the files referenced in evidence_sources.'
+  execution: 'No build, tests, runtime deployment, GPU workload, benchmark, network scan or penetration testing was performed.'
+  findings:
+    - 'Megatron Core supports tensor, pipeline, data, expert and context parallelism and mixed-precision training.'
+    - 'Root LICENSE states BSD-3-Clause applies unless files have different notices; README and package metadata label Apache-2.0, so treat the repository as mixed/file-level licensing and verify individual files.'
+    - 'Distributed checkpoint loading uses PyTorch distributed.checkpoint filesystem readers and planners.'
+    - 'The serialization load path invokes structural checkpoint validation and uses weights_only=True for common checkpoint data.'
+    - 'Full SHA-256 integrity-manifest verification is opt-in; the manifest only proves integrity relative to the manifest and is not an authenticity signature by itself.'
 evidence_sources:
-- type: README
-  url: https://github.com/NVIDIA/Megatron-LM/blob/main/README.md
-  path: README.md
-  blob_sha: 20678c8d9619e4d8294d94feb307d64a2047553e
-  retrieved: true
-- type: manifest
-  path: pyproject.toml
-  blob_sha: 9447bc69e6ebaa93114ca17f871ef35570a8c5be
-  retrieved: true
-- type: manifest
-  path: setup.py
-  blob_sha: 4ba661321c390fa763dc0ac6842338a264cf83d5
-  retrieved: true
-- type: manifest
-  path: docker/lts/requirements.txt
-  blob_sha: 17889e7d401481baa5ea99a8c85485bd8c25fe48
-  retrieved: true
-- type: manifest
-  path: examples/mamba/Dockerfile
-  blob_sha: 2e194095b759e1c5e7f34340b716757c5d1a207d
-  retrieved: true
-- type: manifest
-  path: examples/multimodal/Dockerfile
-  blob_sha: 46db1319566ef03bb43ed7d20ea2c0c3182dc5f1
-  retrieved: true
-- type: manifest
-  path: megatron/core/requirements.txt
-  blob_sha: a03ef133e77c1d43d8429746d67f94ab5119b1cd
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Python: 42810435
-    Shell: 154772
-    Standard ML: 41341
-    C++: 35692
-    Cuda: 4420
-    MDX: 1886
-    Jinja: 338
-    Makefile: 313
-- type: Git tree
-  status: captured
-  sha: 540426b925e63e41c5e19f3560705971e7c87389
-  truncated: false
-- type: source_file
-  path: megatron/core/tuning/__main__.py
-  blob_sha: 36b7d2696a2e14a5f893a372f488dc48e599fd19
-  retrieved: true
-- type: source_file
-  path: megatron/inference/integrations/dynamo/__main__.py
-  blob_sha: 73f54e70743510cec64ec3cff1ad87ddc3ddcaf5
-  retrieved: true
-- type: source_file
-  path: megatron/inference/integrations/dynamo/main.py
-  blob_sha: 2ff7a2cb6341d037baf81b1ec027184f8aba50b4
-  retrieved: true
-- type: source_file
-  path: megatron/core/__init__.py
-  blob_sha: e0bf4aa7397a5bea8754a26de37648f847482cc9
-  retrieved: true
+  - type: README
+    url: 'https://github.com/NVIDIA/Megatron-LM/blob/main/README.md'
+    path: 'README.md'
+    blob_sha: 'b5bf8389fd2966133831b2f2a0f940e576a1b9b1'
+    retrieved: true
+  - type: license
+    url: 'https://github.com/NVIDIA/Megatron-LM/blob/main/LICENSE'
+    path: 'LICENSE'
+    blob_sha: '1f1ee0241bd19498200861f96279f7cf30cb864a'
+    retrieved: true
+  - type: manifest
+    url: 'https://github.com/NVIDIA/Megatron-LM/blob/main/pyproject.toml'
+    path: 'pyproject.toml'
+    blob_sha: '9447bc69e6ebaa93114ca17f871ef35570a8c5be'
+    retrieved: true
+  - type: security_policy
+    url: 'https://github.com/NVIDIA/Megatron-LM/blob/main/SECURITY.md'
+    path: 'SECURITY.md'
+    blob_sha: ''
+    retrieved: true
+  - type: source_file
+    url: 'https://github.com/NVIDIA/Megatron-LM/blob/main/megatron/core/dist_checkpointing/strategies/torch.py'
+    path: 'megatron/core/dist_checkpointing/strategies/torch.py'
+    blob_sha: '513489d169b40779953283f5188762a85b6186da'
+    retrieved: true
+  - type: source_file
+    url: 'https://github.com/NVIDIA/Megatron-LM/blob/main/megatron/core/dist_checkpointing/serialization.py'
+    path: 'megatron/core/dist_checkpointing/serialization.py'
+    blob_sha: 'dddf40e0c23ca5c2de6e0ad1787c88ef8096813f'
+    retrieved: true
+  - type: source_file
+    url: 'https://github.com/NVIDIA/Megatron-LM/blob/main/megatron/core/dist_checkpointing/validation.py'
+    path: 'megatron/core/dist_checkpointing/validation.py'
+    blob_sha: 'c22724909619e225d0c0a69322d0d13d473ecc71'
+    retrieved: true

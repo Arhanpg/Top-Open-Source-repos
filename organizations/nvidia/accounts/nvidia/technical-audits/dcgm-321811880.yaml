@@ -1,142 +1,112 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-15T09:43:08+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T17:02:00+05:30'
+manual_reviewed_at: '2026-12-18T17:02:00+05:30'
+review_scope: 'Current upstream README, licence, build/package metadata and the selected implementation files listed in evidence_sources inspected manually; no local execution or deployment.'
+confidence: high
 evidence_fingerprint: 78ad976627d4dced06daeb9b2e0746d532568498c61f364acb0dc7fe54ff717d
 repository_metadata:
   company: NVIDIA
+  company_mapping_status: 'verified in config/company_accounts.csv'
   account: NVIDIA
-  full_name: NVIDIA/DCGM
+  full_name: 'NVIDIA/DCGM'
   repository_id: 321811880
-  url: https://github.com/NVIDIA/DCGM
-  description: NVIDIA Data Center GPU Manager (DCGM) is a project for gathering telemetry and measuring the health
-    of NVIDIA GPUs
+  url: 'https://github.com/NVIDIA/DCGM'
   default_branch: master
-  license_spdx: Apache-2.0
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2026-12-11T23:47:01Z'
-  stars: 829
-  readme_url: https://github.com/NVIDIA/DCGM/blob/master/README.md
+  license_spdx: 'Apache-2.0'
+  stars: 831
+  pushed_at: '2026-12-14T16:42:17Z'
+  readme_url: 'https://github.com/NVIDIA/DCGM/blob/master/README.md'
   readme_path: README.md
-  readme_sha: 49ee5c84752e4d3a8ca316ac95b641dfb66f6f53
+  readme_sha: '49ee5c84752e4d3a8ca316ac95b641dfb66f6f53'
   manifest_paths:
-  - Cargo.toml
-  - CMakeLists.txt
-  - common/CMakeLists.txt
-  - config-files/CMakeLists.txt
-  - data/CMakeLists.txt
-  - dcgm_stub/CMakeLists.txt
+    - 'Cargo.toml'
+    - 'CMakeLists.txt'
+    - 'common/CMakeLists.txt'
+    - 'config-files/CMakeLists.txt'
+    - 'data/CMakeLists.txt'
+    - 'dcgm_stub/CMakeLists.txt'
   source_files_inspected:
-  - hostengine/src/main.cpp
-  - nvvs/plugin_src/cpu_sdc/src/lib.rs
-  - rust/child-process/src/lib.rs
-  - rust/dcgm-bindgen/src/lib.rs
-  repository_tree:
-    status: captured
-    sha: 70606f3c96dcb33c41ec8ed162112aa2b71df191
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+    - 'SECURITY.md'
+    - 'LICENSE'
+    - 'hostengine/src/main.cpp'
+  source_code_review: 'Selected current upstream files only; not exhaustive.'
 analysis:
-  purpose: =======================
-  why_used: NVIDIA Data Center GPU Manager (DCGM) is a project for gathering telemetry and measuring the health
-    of NVIDIA GPUs
-  core_features: []
+  purpose: 'NVIDIA Data Center GPU Manager is a host-engine daemon and suite of tools for telemetry, monitoring, diagnostics, alerts and management of NVIDIA data-center GPUs.'
+  why_used: 'NVIDIA Data Center GPU Manager is a host-engine daemon and suite of tools for telemetry, monitoring, diagnostics, alerts and management of NVIDIA data-center GPUs.'
+  core_features:
+    - 'DCGM provides a host-engine daemon, libraries, telemetry, diagnostics and GPU health/governance functionality.'
+    - 'Root CMake requires CMake 4.0 and C++23 and locates Boost, Catch2, fmt, jsoncpp, Libevent, Python, Threads, TCLAP and yaml-cpp.'
+    - 'Host engine startup supports Unix-domain socket, TCP and vsock connection modes.'
+    - 'The TCP path passes the configured port and bind-interface value to the engine runner; actual exposure depends on deployment configuration.'
+    - 'SECURITY.md directs vulnerability reports to NVIDIA PSIRT/private channels or GitHub Security Advisories.'
   technology_stack:
     languages:
-    - C++
-    - C
-    - Python
-    - CMake
-    - Rust
-    - Shell
-    - Dockerfile
-    - Cuda
-    - HCL
-    - Awk
-    frameworks_and_libraries: []
+      - 'C++'
+      - 'C'
+      - 'Python'
+      - 'Rust'
+      - 'CUDA'
+      - 'Shell'
+    frameworks_and_libraries:
+      - 'CMake 4.0+'
+      - 'C++23'
+      - 'Docker build image'
+      - 'Boost, Catch2, fmt, jsoncpp, Libevent, yaml-cpp'
     dependencies: []
     build_and_package_tools:
-    - Cargo manifest
-    - CMake configuration
+      - 'CMake and Docker'
     runtimes: []
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hostengine/src/main.cpp,
-    nvvs/plugin_src/cpu_sdc/src/lib.rs, rust/child-process/src/lib.rs, rust/dcgm-bindgen/src/lib.rs'
-  setup_and_usage: []
+  architecture: 'Host-engine daemon plus shared libraries, command-line tools, NVVS and API bindings. The startup path supports domain socket, TCP and vsock transports.'
+  setup_and_usage:
+    - 'Build the controlled Docker toolchain image.'
+    - 'Build packages with the repository build scripts.'
+    - 'Install on supported Linux hosts with compatible NVIDIA GPUs and drivers.'
+    - 'Use network transport only where required and restrict its reachability.'
   limitations:
-  - 'Reporting Security Issues: We ask that all community members and users of DCGM follow the standard Nvidia process
-    for reporting security vulnerabilities. This process is documented at the NVIDIA Product Security website.'
-  - 'Reporting Security Issues: Following the process will result in any needed CVE being created as well as appropriate
-    notifications being communicated'
-  - 'Reporting Security Issues: to the entire DCGM community.'
-  - 'Reporting Security Issues: Please refer to the policies listed there to answer questions related to reporting
-    security issues.'
+    - 'Do not infer the default listener binding or authentication behavior from the startup switch alone; inspect the complete deployed transport configuration.'
+    - 'Restrict any configured TCP listener to intended management interfaces and network peers.'
+    - 'GPU hardware is required to validate the full management and diagnostic use case.'
+    - 'No confirmed vulnerability was established.'
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+    - 'Full transport authorization behavior and default listener binding were not exhaustively inspected.'
+    - 'No GPU diagnostics, daemon deployment or network exposure tests were run.'
+  confidence: high
+manual_review:
+  scope: 'Static source/documentation review; key findings below are limited to the files referenced in evidence_sources.'
+  execution: 'No build, tests, runtime deployment, GPU workload, benchmark, network scan or penetration testing was performed.'
+  findings:
+    - 'DCGM provides a host-engine daemon, libraries, telemetry, diagnostics and GPU health/governance functionality.'
+    - 'Root CMake requires CMake 4.0 and C++23 and locates Boost, Catch2, fmt, jsoncpp, Libevent, Python, Threads, TCLAP and yaml-cpp.'
+    - 'Host engine startup supports Unix-domain socket, TCP and vsock connection modes.'
+    - 'The TCP path passes the configured port and bind-interface value to the engine runner; actual exposure depends on deployment configuration.'
+    - 'SECURITY.md directs vulnerability reports to NVIDIA PSIRT/private channels or GitHub Security Advisories.'
 evidence_sources:
-- type: README
-  url: https://github.com/NVIDIA/DCGM/blob/master/README.md
-  path: README.md
-  blob_sha: 49ee5c84752e4d3a8ca316ac95b641dfb66f6f53
-  retrieved: true
-- type: manifest
-  path: Cargo.toml
-  blob_sha: be33c088ea679e8ac1a837b398816870e163379a
-  retrieved: true
-- type: manifest
-  path: CMakeLists.txt
-  blob_sha: 6fd434ebb94d18ffe8011254bd162ac99b527405
-  retrieved: true
-- type: manifest
-  path: common/CMakeLists.txt
-  blob_sha: f73e6ae8e21dd1a40c2a730de30482f86234721a
-  retrieved: true
-- type: manifest
-  path: config-files/CMakeLists.txt
-  blob_sha: 01df3d0809e2e84b289d1cb4e6affbc4f3853991
-  retrieved: true
-- type: manifest
-  path: data/CMakeLists.txt
-  blob_sha: 3b4ac2999e90c6bf0f379b2fe7df89e952721a0d
-  retrieved: true
-- type: manifest
-  path: dcgm_stub/CMakeLists.txt
-  blob_sha: f2374c61015b1222dfe3bd9cba108c23f1137e57
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    C++: 20693407
-    C: 4590417
-    Python: 4099211
-    CMake: 375019
-    Rust: 354448
-    Shell: 119743
-    Dockerfile: 40435
-    Cuda: 38886
-    HCL: 2135
-    Awk: 1929
-- type: Git tree
-  status: captured
-  sha: 70606f3c96dcb33c41ec8ed162112aa2b71df191
-  truncated: false
-- type: source_file
-  path: hostengine/src/main.cpp
-  blob_sha: 13a1e770bd9243e9e28fa284c120e44c32e876fb
-  retrieved: true
-- type: source_file
-  path: nvvs/plugin_src/cpu_sdc/src/lib.rs
-  blob_sha: 095bc22585c705f081a51110e2642e65b90e1a91
-  retrieved: true
-- type: source_file
-  path: rust/child-process/src/lib.rs
-  blob_sha: 1fef99d6f1386366d8539e5eadee1d0259bb45eb
-  retrieved: true
-- type: source_file
-  path: rust/dcgm-bindgen/src/lib.rs
-  blob_sha: b120a7b5a2cd1b546df5b675a9001892aa6f0364
-  retrieved: true
+  - type: README
+    url: 'https://github.com/NVIDIA/DCGM/blob/master/README.md'
+    path: 'README.md'
+    blob_sha: '49ee5c84752e4d3a8ca316ac95b641dfb66f6f53'
+    retrieved: true
+  - type: security_policy
+    url: 'https://github.com/NVIDIA/DCGM/blob/master/SECURITY.md'
+    path: 'SECURITY.md'
+    blob_sha: 'a1590461145a2cf1d2c4f1aaca04f14eab464aa1'
+    retrieved: true
+  - type: license
+    url: 'https://github.com/NVIDIA/DCGM/blob/master/LICENSE'
+    path: 'LICENSE'
+    blob_sha: '261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64'
+    retrieved: true
+  - type: manifest
+    url: 'https://github.com/NVIDIA/DCGM/blob/master/CMakeLists.txt'
+    path: 'CMakeLists.txt'
+    blob_sha: '6fd434ebb94d18ffe8011254bd162ac99b527405'
+    retrieved: true
+  - type: source_file
+    url: 'https://github.com/NVIDIA/DCGM/blob/master/hostengine/src/main.cpp'
+    path: 'hostengine/src/main.cpp'
+    blob_sha: '13a1e770bd9243e9e28fa284c120e44c32e876fb'
+    retrieved: true
