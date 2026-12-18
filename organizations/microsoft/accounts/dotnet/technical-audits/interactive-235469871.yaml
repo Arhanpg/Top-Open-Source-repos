@@ -1,0 +1,213 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:46:05+00:00'
+evidence_fingerprint: f4e0c69ee1daac4f872aec58529e02a0cb7262cdd4e9fe44818441f8ea4e7d96
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/interactive
+  repository_id: 235469871
+  url: https://github.com/dotnet/interactive
+  description: .NET Interactive combines the power of .NET with many other languages to create notebooks, REPLs,
+    and embedded coding experiences. Share code, explore data, write, and learn across your apps in ways you couldn't
+    before.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-27T18:47:24Z'
+  stars: 3196
+  readme_url: https://github.com/dotnet/interactive/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f4f9e54f6a793a4f941f950f8ad398cec03c8a38
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  - src/polyglot-notebooks-browser/package.json
+  - src/polyglot-notebooks-ui-components/package.json
+  - src/polyglot-notebooks-vscode-insiders/package.json
+  - src/polyglot-notebooks-vscode/package.json
+  - src/polyglot-notebooks/package.json
+  source_files_inspected:
+  - src/polyglot-notebooks-browser/src/index.ts
+  - src/polyglot-notebooks/src/index.ts
+  - src/dotnet-interactive.Tests/(Recipes)/LogEvents.cs
+  - src/dotnet-interactive.Tests/CodeExpansionTests.cs
+  repository_tree:
+    status: captured
+    sha: 57fdb2b80f9c2b18639bb431a7bc7b63966d8cdd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '.NET Interactive is an engine and API for running and editing code interactively, including:'
+  why_used: .NET Interactive combines the power of .NET with many other languages to create notebooks, REPLs, and
+    embedded coding experiences. Share code, explore data, write, and learn across your apps in ways you couldn't
+    before.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - TypeScript
+    - F#
+    - PowerShell
+    - Shell
+    - Jupyter Notebook
+    - Python
+    - R
+    - JavaScript
+    - CMake
+    - Batchfile
+    - CSS
+    - Dockerfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@microsoft/signalr'
+    - '@rollup/plugin-commonjs'
+    - '@rollup/plugin-node-resolve'
+    - '@stylistic/eslint-plugin'
+    - '@testdeck/mocha'
+    - '@types/chai'
+    - '@types/chai-as-promised'
+    - '@types/chai-fs'
+    - '@types/fetch-mock'
+    - '@types/glob'
+    - '@types/jsdom'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/node-fetch'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/tmp'
+    - '@types/uuid'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vscode/l10n'
+    - '@vscode/l10n-dev'
+    - '@vscode/vsce'
+    - chai
+    - chai-as-promised
+    - chai-fs
+    - compare-versions
+    - copyfiles
+    - css-loader
+    - del-cli
+    - eslint
+    - eslint-plugin-deprecation
+    - fetch-mock
+    - file-loader
+    - glob
+    - html-webpack-plugin
+    - jsdom
+    - mkdirp
+    - mocha
+    - mocha-multi-reporters
+    - mocha-trx-reporter
+    - node-fetch
+    - parse5
+    - react
+    - react-dom
+    - requirejs
+    - rollup
+    - rollup-plugin-commonjs
+    - rollup-plugin-node-resolve
+    - rollup-plugin-typescript2
+    - rxjs
+    - source-map-loader
+    - source-map-support
+    - style-loader
+    - tmp
+    - ts-loader
+    - ts-mocha
+    - ts-node
+    - tslib
+    - typescript
+    - uuid
+    - vscode-oniguruma
+    - vscode-test
+    - vscode-textmate
+    - vscode-uri
+    - webpack
+    - webpack-cli
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/polyglot-notebooks-browser/src/index.ts,
+    src/polyglot-notebooks/src/index.ts, src/dotnet-interactive.Tests/(Recipes)/LogEvents.cs, src/dotnet-interactive.Tests/CodeExpansionTests.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/interactive/blob/main/README.md
+  path: README.md
+  blob_sha: f4f9e54f6a793a4f941f950f8ad398cec03c8a38
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: b01830b18c7ee0bc3b18397cf83bb0cd2d4eb06e
+  retrieved: true
+- type: manifest
+  path: src/polyglot-notebooks-browser/package.json
+  blob_sha: 597c02d3e279b6300ac427b29e2f5407261c9348
+  retrieved: true
+- type: manifest
+  path: src/polyglot-notebooks-ui-components/package.json
+  blob_sha: 7e43f67fae5f88cd181f3448659170f29489f513
+  retrieved: true
+- type: manifest
+  path: src/polyglot-notebooks-vscode-insiders/package.json
+  blob_sha: 1b5b0e80e829a33a16f858cd78a7d7daf097bf12
+  retrieved: true
+- type: manifest
+  path: src/polyglot-notebooks-vscode/package.json
+  blob_sha: 560c4e64c28a71aba5b5370c4cf3c89a7e022564
+  retrieved: true
+- type: manifest
+  path: src/polyglot-notebooks/package.json
+  blob_sha: 9f3c0c1a961e44650969cf50133efd552dd50272
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 4139124
+    TypeScript: 770780
+    F#: 302039
+    PowerShell: 218699
+    Shell: 128511
+    Jupyter Notebook: 39351
+    Python: 20294
+    R: 18539
+    JavaScript: 16299
+    CMake: 14054
+    Batchfile: 3076
+    CSS: 2254
+    Dockerfile: 936
+    HTML: 208
+- type: Git tree
+  status: captured
+  sha: 57fdb2b80f9c2b18639bb431a7bc7b63966d8cdd
+  truncated: false
+- type: source_file
+  path: src/polyglot-notebooks-browser/src/index.ts
+  blob_sha: 1c1bd601b10e5123591edad6ff714b2e8a69cd14
+  retrieved: true
+- type: source_file
+  path: src/polyglot-notebooks/src/index.ts
+  blob_sha: c1ac5698553de1506689395bb9426156058b49c8
+  retrieved: true
+- type: source_file
+  path: src/dotnet-interactive.Tests/(Recipes)/LogEvents.cs
+  blob_sha: b2c63fe07956a0e22bbbb30086018f111f174549
+  retrieved: true
+- type: source_file
+  path: src/dotnet-interactive.Tests/CodeExpansionTests.cs
+  blob_sha: 3ce007595ea3f2aa938721bdb0277b2dcf278c6e
+  retrieved: true

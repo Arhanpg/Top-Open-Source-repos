@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-18T00:10:04+00:00
+Updated: 2026-12-18T08:58:27+00:00
 
 ## Status counts
 
-- evidence_only: 187
+- evidence_only: 198
 - insufficient_evidence: 3
 
 ## Repository dossiers
@@ -174,6 +174,17 @@ Updated: 2026-12-18T00:10:04+00:00
 | autopilot-cost-calculator-690501965 | evidence_only | [autopilot-cost-calculator-690501965.md](autopilot-cost-calculator-690501965.md) | [autopilot-cost-calculator-690501965.yaml](autopilot-cost-calculator-690501965.yaml) |
 | autosharding-1296793546 | insufficient_evidence | [autosharding-1296793546.md](autosharding-1296793546.md) | [autosharding-1296793546.yaml](autosharding-1296793546.yaml) |
 | avocano-530876337 | evidence_only | [avocano-530876337.md](avocano-530876337.md) | [avocano-530876337.yaml](avocano-530876337.yaml) |
+| awesome-google-cloud-65946967 | evidence_only | [awesome-google-cloud-65946967.md](awesome-google-cloud-65946967.md) | [awesome-google-cloud-65946967.yaml](awesome-google-cloud-65946967.yaml) |
+| aws-discovery-export-422320577 | evidence_only | [aws-discovery-export-422320577.md](aws-discovery-export-422320577.md) | [aws-discovery-export-422320577.yaml](aws-discovery-export-422320577.yaml) |
+| azure-discovery-export-421116747 | evidence_only | [azure-discovery-export-421116747.md](azure-discovery-export-421116747.md) | [azure-discovery-export-421116747.yaml](azure-discovery-export-421116747.yaml) |
+| backlogged-pinball-backend-753839997 | evidence_only | [backlogged-pinball-backend-753839997.md](backlogged-pinball-backend-753839997.md) | [backlogged-pinball-backend-753839997.yaml](backlogged-pinball-backend-753839997.yaml) |
+| bank-of-anthos-232396115 | evidence_only | [bank-of-anthos-232396115.md](bank-of-anthos-232396115.md) | [bank-of-anthos-232396115.yaml](bank-of-anthos-232396115.yaml) |
+| bank-of-anthos-scripts-253873541 | evidence_only | [bank-of-anthos-scripts-253873541.md](bank-of-anthos-scripts-253873541.md) | [bank-of-anthos-scripts-253873541.yaml](bank-of-anthos-scripts-253873541.yaml) |
+| batch-samples-498447318 | evidence_only | [batch-samples-498447318.md](batch-samples-498447318.md) | [batch-samples-498447318.yaml](batch-samples-498447318.yaml) |
+| berglas-180709218 | evidence_only | [berglas-180709218.md](berglas-180709218.md) | [berglas-180709218.yaml](berglas-180709218.yaml) |
+| bert-embedding-python-305400058 | evidence_only | [bert-embedding-python-305400058.md](bert-embedding-python-305400058.md) | [bert-embedding-python-305400058.yaml](bert-embedding-python-305400058.yaml) |
+| beyondcorp-applink-322072291 | evidence_only | [beyondcorp-applink-322072291.md](beyondcorp-applink-322072291.md) | [beyondcorp-applink-322072291.yaml](beyondcorp-applink-322072291.yaml) |
+| beyondcorp-clientconnector-381158939 | evidence_only | [beyondcorp-clientconnector-381158939.md](beyondcorp-clientconnector-381158939.md) | [beyondcorp-clientconnector-381158939.yaml](beyondcorp-clientconnector-381158939.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |
 | bq-otel-exporter-1438789232 | evidence_only | [bq-otel-exporter-1438789232.md](bq-otel-exporter-1438789232.md) | [bq-otel-exporter-1438789232.yaml](bq-otel-exporter-1438789232.yaml) |

@@ -1,0 +1,186 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:49:00+00:00'
+evidence_fingerprint: 0cf58a5f54975d6885f3428a8d7ab6c4a25450edd9808db4a512ac026f7f2b78
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/go-hdb
+  repository_id: 20491274
+  url: https://github.com/SAP/go-hdb
+  description: SAP HANA Database Client for Go
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T08:54:33Z'
+  stars: 191
+  readme_url: https://github.com/SAP/go-hdb/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 82c5621f0f523b8c10bb4af110216f68c66c053d
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - prometheus/go.mod
+  - prometheus/Makefile
+  source_files_inspected:
+  - cmd/bulkbench/benchmark_test.go
+  - cmd/bulkbench/bulkbench.go
+  - cmd/bulkbench/db.go
+  - cmd/bulkbench/flag.go
+  repository_tree:
+    status: captured
+    sha: f05a53264a2519720dc89206b97cdb206f867ccc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Pure-Go driver for SAP HANA. No cgo, no client library - one static binary. Speaks the HANA SQL Command
+    Network Protocol directly. Built for database/sql, minimal dependencies. Requires Go latest or second latest
+    version.
+  why_used: SAP HANA Database Client for Go
+  core_features:
+  - name: database/sql compliant, driver.Connector support
+    description: database/sql compliant, driver.Connector support
+    evidence:
+    - README.md#Features
+  - name: TLS transport
+    description: TLS transport
+    evidence:
+    - README.md#Features
+  - name: 'Auth: user/password (PBKDF2, default), X.509 client cert, JWT, LDAP, Kerberos (GSS-API)'
+    description: 'Auth: user/password (PBKDF2, default), X.509 client cert, JWT, LDAP, Kerberos (GSS-API)'
+    evidence:
+    - README.md#Features
+  - name: Credential refresh callbacks for user/password (also used by LDAP), X.509 and JWT
+    description: Credential refresh callbacks for user/password (also used by LDAP), X.509 and JWT
+    evidence:
+    - README.md#Features
+  - name: Bulk execution, stored procedures with table output parameters
+    description: Bulk execution, stored procedures with table output parameters
+    evidence:
+    - README.md#Features
+  - name: Little-endian (e.g. amd64) and big-endian (e.g. s390x) architecture support
+    description: Little-endian (e.g. amd64) and big-endian (e.g. s390x) architecture support
+    evidence:
+    - README.md#Features
+  - name: UTF-8 to/from CESU-8 for HANA Unicode types
+    description: UTF-8 to/from CESU-8 for HANA Unicode types
+    evidence:
+    - README.md#Features
+  - name: 'HANA decimals as:'
+    description: 'HANA decimals as:'
+    evidence:
+    - README.md#Features
+  - name: Go rational numbers via math/big (example).
+    description: Go rational numbers via math/big (example).
+    evidence:
+    - README.md#Features
+  - name: Custom decompose/compose types (example).
+    description: Custom decompose/compose types (example).
+    evidence:
+    - README.md#Features
+  - name: LOB streaming, scanning rows into structs (driver.StructScanner)
+    description: LOB streaming, scanning rows into structs (driver.StructScanner)
+    evidence:
+    - README.md#Features
+  - name: LZ4 compression
+    description: LZ4 compression
+    evidence:
+    - README.md#Features
+  - name: Driver stats via Connector.NativeDriver().Stats()
+    description: Driver stats via Connector.NativeDriver().Stats()
+    evidence:
+    - README.md#Features
+  - name: Per-DB ExStats() (requires driver.OpenDB)
+    description: Per-DB ExStats() (requires driver.OpenDB)
+    evidence:
+    - README.md#Features
+  - name: Prometheus collectors
+    description: Prometheus collectors
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - HTML
+    - Makefile
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/SAP/go-hdb
+    - github.com/beorn7/perks
+    - github.com/cespare/xxhash/v2
+    - github.com/munnerz/goautoneg
+    - github.com/pandatix/go-abnf
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/bulkbench/benchmark_test.go,
+    cmd/bulkbench/bulkbench.go, cmd/bulkbench/db.go, cmd/bulkbench/flag.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/go-hdb/blob/main/README.md
+  path: README.md
+  blob_sha: 82c5621f0f523b8c10bb4af110216f68c66c053d
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 21f6c087633ec7e7519301dd7bf5d3f8ad768cc7
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 896907380c68eb82cfc01b5fb2ac5c821c11b626
+  retrieved: true
+- type: manifest
+  path: prometheus/go.mod
+  blob_sha: 1a90057988b6009b5aa1bb96d1b6aa86da2f6504
+  retrieved: true
+- type: manifest
+  path: prometheus/Makefile
+  blob_sha: 020a9e1af6e438cf774ada3ac0af244ac257e715
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 936448
+    Shell: 7087
+    HTML: 4243
+    Makefile: 2602
+    Python: 991
+- type: Git tree
+  status: captured
+  sha: f05a53264a2519720dc89206b97cdb206f867ccc
+  truncated: false
+- type: source_file
+  path: cmd/bulkbench/benchmark_test.go
+  blob_sha: 053cd74a23dfa46ac0a77147a5990fd2cbe3d68d
+  retrieved: true
+- type: source_file
+  path: cmd/bulkbench/bulkbench.go
+  blob_sha: cbc3a03daebca600f094ae66f6ebdc0ffe1b0f12
+  retrieved: true
+- type: source_file
+  path: cmd/bulkbench/db.go
+  blob_sha: 149ac250da48bb9422cf0ea0b1ddf2b64445bbd5
+  retrieved: true
+- type: source_file
+  path: cmd/bulkbench/flag.go
+  blob_sha: dd36913856d4d4a470c223560f34e90c4868406e
+  retrieved: true

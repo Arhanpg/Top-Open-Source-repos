@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:37:52+00:00'
+evidence_fingerprint: 4b603066d6277eba4e121f188f18e46fceb310fedac41168d30029c3ac9e9b98
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/alexa-skill-with-sap-data-and-scp
+  repository_id: 220111204
+  url: https://github.com/aws-samples/alexa-skill-with-sap-data-and-scp
+  description: 'This repository showcases a sample architecture for building an Alexa Skill with SAP data using
+    SAP Cloud Platform as the integration layer. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-07T05:24:58Z'
+  stars: 4
+  readme_url: https://github.com/aws-samples/alexa-skill-with-sap-data-and-scp/blob/master/README.md
+  readme_path: README.md
+  readme_sha: df4c02413ca2820868b93c644ad5e58390e3846d
+  manifest_paths:
+  - alexa/lambda/package.json
+  - scp-odata-proxy-api/odataproxyapi/package.json
+  - scp-odata-proxy-ui/odataproxyui/package.json
+  - alexa/lambda/lib/functions/aws-sap-alexa-scp-solo/package.json
+  source_files_inspected:
+  - alexa/lambda/lib/functions/aws-sap-alexa-scp-solo/index.js
+  - alexa/lambda/lib/functions/aws-sap-alexa-scp-solo/rfcrequest.js
+  - alexa/lambda/lib/lambda-stack.js
+  - alexa/lambda/bin/lambda.js
+  repository_tree:
+    status: captured
+    sha: 5bd058ee77cf2a40201972d89a92a8296fdf9526
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a sample Alexa skill that integrates to a backend SAP application using SAP Cloud Platform and
+    SAP Cloud Connector. This repository contains a sample SAP Cloud Platform (CloudFoundry) app that acts as an
+    API endpoint to access backend SAP developer edition application through cloud connector. The backend SAP application
+    and cloud connector can be in your on-premise or hosted on Amazon EC2 instances. SAP Cloud platform account
+    can be in any region where CloudFoundry environment is supported.
+  why_used: This repository showcases a sample architecture for building an Alexa Skill with SAP data using SAP
+    Cloud Platform as the integration layer.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-iam'
+    - '@aws-cdk/aws-lambda'
+    - '@aws-cdk/core'
+    - '@sap/approuter'
+    - '@sap/xssec'
+    - ask-sdk
+    - aws-cdk
+    - body-parser
+    - express
+    - passport
+    - request
+    - xml2js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: alexa/lambda/lib/functions/aws-sap-alexa-scp-solo/index.js,
+    alexa/lambda/lib/functions/aws-sap-alexa-scp-solo/rfcrequest.js, alexa/lambda/lib/lambda-stack.js, alexa/lambda/bin/lambda.js'
+  setup_and_usage: []
+  limitations:
+  - 'SAP Cloud Platform setup: * Setup secure tunnel between ABAP System and SAP Cloud Platform through Cloud Connector
+    - Set up Secure Tunnel between ABAP System and SAP Cloud Platform (CF)'
+  - 'SAP Cloud Platform setup: NOTE: In the tutorial above, under Step 3: Allow access to ABAP resources, use URL
+    path as ''/'' instead of ''/sap/opu/odata''. This will allow SCP to access all URL paths in the backend ABAP
+    system'
+  - 'SAP Cloud Platform setup: * Configure SAP Cloud Connector for Principal propagation. Check How to Guide – Principal
+    Propagation in an HTTPS Scenario blog for setup steps.'
+  - 'SAP Cloud Platform setup: 1. In the above blog, the author uses their SCP user ID to create a dummy user certificate
+    in cloud connector for using in CERTRULE transaction. Since you will be using your SCP, I suggest you use your
+    email ID that was used for the SCP account to generate the dummy certificate'
+  - 'SAP Cloud Platform setup: 2. In CERTRULE transaction, the author is mapping the ''User Name'' to the ''Login
+    As'' attribute. Here again, use email ID for ''Login As'' attribute.'
+  - 'SAP Cloud Platform setup: 3. Map the email ID to an available user ID in the SAP ABAP developer edition using
+    SU01 transaction.'
+  - 'SAP Cloud Platform setup: 4. The content under ''Create Destination'' is outdated in this blog. Use the steps
+    detailed below instead'
+  - 'SAP Cloud Platform setup: * Activate ''/sap/bc/soap/rfc'' in SICF transaction in SAP application'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/alexa-skill-with-sap-data-and-scp/blob/master/README.md
+  path: README.md
+  blob_sha: df4c02413ca2820868b93c644ad5e58390e3846d
+  retrieved: true
+- type: manifest
+  path: alexa/lambda/package.json
+  blob_sha: 840ab9f2c3afceedca6b351ea9b5232289a4689c
+  retrieved: true
+- type: manifest
+  path: scp-odata-proxy-api/odataproxyapi/package.json
+  blob_sha: ebfab95fb40323cd7de0730c860ae20b1cee0364
+  retrieved: true
+- type: manifest
+  path: scp-odata-proxy-ui/odataproxyui/package.json
+  blob_sha: adbffeec8baa0eee45780a7ee7aabc787da0a3a9
+  retrieved: true
+- type: manifest
+  path: alexa/lambda/lib/functions/aws-sap-alexa-scp-solo/package.json
+  blob_sha: c6f965dbafd3c576d49f73252e5f8affc45531f3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 20559
+- type: Git tree
+  status: captured
+  sha: 5bd058ee77cf2a40201972d89a92a8296fdf9526
+  truncated: false
+- type: source_file
+  path: alexa/lambda/lib/functions/aws-sap-alexa-scp-solo/index.js
+  blob_sha: 49434274e4e690fa13bcbbea5d90627942431fb5
+  retrieved: true
+- type: source_file
+  path: alexa/lambda/lib/functions/aws-sap-alexa-scp-solo/rfcrequest.js
+  blob_sha: c0f554843aea82259d1068b360c6fab1bf9e267a
+  retrieved: true
+- type: source_file
+  path: alexa/lambda/lib/lambda-stack.js
+  blob_sha: c340484edcc9fb3e0ce44f9725567be4fe9da7a2
+  retrieved: true
+- type: source_file
+  path: alexa/lambda/bin/lambda.js
+  blob_sha: 25f8692b73580e01f7c71b768dca8b36e1a0ed0c
+  retrieved: true

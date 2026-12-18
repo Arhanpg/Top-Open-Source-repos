@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:41:16+00:00'
+evidence_fingerprint: e4b1539bb6a46a6d49f2f0a225137d1950924aa09241231bf35336027a426996
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/App-Extensibility-Sample
+  repository_id: 56016670
+  url: https://github.com/microsoft/App-Extensibility-Sample
+  description: This repo contains the sample shown during the App Extensibility Session during Build 2016
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-13T17:53:02Z'
+  stars: 34
+  readme_url: https://github.com/microsoft/App-Extensibility-Sample/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 64f47e11fa09a02b85999299cd2e5bb4a0f65313
+  manifest_paths: []
+  source_files_inspected:
+  - CortanaService/Properties/AssemblyInfo.cs
+  - CortanaService/Service.cs
+  - ExtensibilitySample/App.xaml.cs
+  - ExtensibilitySample/EditorTab.xaml.cs
+  repository_tree:
+    status: captured
+    sha: f67a91f941fc2c4dc48ad0c684ec08215b6820dc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains the sample shown during the App Extensibility Session during Build 2016
+  why_used: This repo contains the sample shown during the App Extensibility Session during Build 2016
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: CortanaService/Properties/AssemblyInfo.cs,
+    CortanaService/Service.cs, ExtensibilitySample/App.xaml.cs, ExtensibilitySample/EditorTab.xaml.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/App-Extensibility-Sample/blob/master/README.md
+  path: README.md
+  blob_sha: 64f47e11fa09a02b85999299cd2e5bb4a0f65313
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 53547
+- type: Git tree
+  status: captured
+  sha: f67a91f941fc2c4dc48ad0c684ec08215b6820dc
+  truncated: false
+- type: source_file
+  path: CortanaService/Properties/AssemblyInfo.cs
+  blob_sha: 23e36f09b31179179af0d715e729d6aa68238bbf
+  retrieved: true
+- type: source_file
+  path: CortanaService/Service.cs
+  blob_sha: 65a72934d1e255a45a531a44a59d6a32a58a3536
+  retrieved: true
+- type: source_file
+  path: ExtensibilitySample/App.xaml.cs
+  blob_sha: 4eb8ff79cfa5108678b139ee1507cf63f3badd5a
+  retrieved: true
+- type: source_file
+  path: ExtensibilitySample/EditorTab.xaml.cs
+  blob_sha: 072a69e430d5c1f47da6ac6d8378b6c5dcc9c86f
+  retrieved: true

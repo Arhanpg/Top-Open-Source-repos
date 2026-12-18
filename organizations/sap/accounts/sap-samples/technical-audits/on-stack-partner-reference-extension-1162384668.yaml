@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:54:08+00:00'
+evidence_fingerprint: 0a8cf6cb9d92af896861d9b28d16015c8839654645b51d107076411dcce502ff
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/on-stack-partner-reference-extension
+  repository_id: 1162384668
+  url: https://github.com/SAP-samples/on-stack-partner-reference-extension
+  description: The On stack Partner Reference Application is a reference implementation that provides clear guidance
+    on the golden path for partners. It is built as an on-stack extension on SAP S/4HANA Cloud Public Edition, demonstrating
+    how to extend core business processes while adhering to SAP’s clean-core principles.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-25T06:20:17Z'
+  stars: 7
+  readme_url: https://github.com/SAP-samples/on-stack-partner-reference-extension/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b8ee9cdf0e8b694a4b0468de20bfc649f139c845
+  manifest_paths:
+  - fiori-apps/loyaltyhub/package.json
+  source_files_inspected:
+  - fiori-apps/loyaltyhub/webapp/Component.js
+  - fiori-apps/loyaltyhub/webapp/ext/controller/controller.js
+  repository_tree:
+    status: captured
+    sha: 8c5bf6958d3b1be1de8fb143835e2de167d662c7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The **Partner Reference Application** is a reference implementation that provides clear guidance on the
+    golden path for partners. It is built as an **on-stack extension on SAP S/4HANA Cloud Public Edition**, demonstrating
+    how to extend core business processes while adhering to SAP’s clean-core principles.
+  why_used: The On stack Partner Reference Application is a reference implementation that provides clear guidance
+    on the golden path for partners. It is built as an on-stack extension on SAP S/4HANA Cloud Public Edition, demonstrating
+    how to extend core business processes while adhering to SAP’s clean-core principles.
+  core_features:
+  - name: Seamless integration with the **Manage Sales Orders – Version 2** application.
+    description: Seamless integration with the **Manage Sales Orders – Version 2** application.
+    evidence:
+    - README.md#Key Features
+  - name: End-to-end management of memberships, categories, transactions, and gift card redemption.
+    description: End-to-end management of memberships, categories, transactions, and gift card redemption.
+    evidence:
+    - README.md#Key Features
+  - name: Built-in email notification services to inform customers when their membership category is upgraded.
+    description: Built-in email notification services to inform customers when their membership category is upgraded.
+    evidence:
+    - README.md#Key Features
+  - name: Background job execution to automatically evaluate and promote membership categories based on defined
+      criteria.
+    description: Background job execution to automatically evaluate and promote membership categories based on defined
+      criteria.
+    evidence:
+    - README.md#Key Features
+  - name: Develop and manage ABAP applications using ABAP development tools for Eclipse (ADT).
+    description: Develop and manage ABAP applications using ABAP development tools for Eclipse (ADT).
+    evidence:
+    - README.md#Key Features
+  - name: Leverage a modern web architecture with SAP Fiori for user experience, ABAP for business logic, and SAP
+      HANA Cloud for high-performance data processing.
+    description: Leverage a modern web architecture with SAP Fiori for user experience, ABAP for business logic,
+      and SAP HANA Cloud for high-performance data processing.
+    evidence:
+    - README.md#Key Features
+  - name: Apply model-driven development using ABAP RAP, Core Data Services (CDS), and SAP Fiori elements.
+    description: Apply model-driven development using ABAP RAP, Core Data Services (CDS), and SAP Fiori elements.
+    evidence:
+    - README.md#Key Features
+  - name: Provide an SAP standard user experience with predefined floor plans, theming options, and personalization
+      features.
+    description: Provide an SAP standard user experience with predefined floor plans, theming options, and personalization
+      features.
+    evidence:
+    - README.md#Key Features
+  - name: Enable multi-step data changes using the draft concept, allowing users to save incomplete changes before
+      final submission.
+    description: Enable multi-step data changes using the draft concept, allowing users to save incomplete changes
+      before final submission.
+    evidence:
+    - README.md#Key Features
+  - name: Ensure enterprise-grade security with SAP-standard authentication and role-based authorizations.
+    description: Ensure enterprise-grade security with SAP-standard authentication and role-based authorizations.
+    evidence:
+    - README.md#Key Features
+  - name: Deploy the application as on-stack extensions with multi-off delivery.
+    description: Deploy the application as on-stack extensions with multi-off delivery.
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - ABAP
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sap-ux/ui5-middleware-fe-mockserver'
+    - '@sap/ux-ui5-tooling'
+    - '@ui5/cli'
+    - rimraf
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: fiori-apps/loyaltyhub/webapp/Component.js,
+    fiori-apps/loyaltyhub/webapp/ext/controller/controller.js'
+  setup_and_usage: []
+  limitations:
+  - 'Known Issues: There aren''t any known issues.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/on-stack-partner-reference-extension/blob/main/README.md
+  path: README.md
+  blob_sha: b8ee9cdf0e8b694a4b0468de20bfc649f139c845
+  retrieved: true
+- type: manifest
+  path: fiori-apps/loyaltyhub/package.json
+  blob_sha: e2ef184d6e973e39c42cc41b5e5e84faf36e1041
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    ABAP: 336932
+    JavaScript: 11836
+    HTML: 1973
+- type: Git tree
+  status: captured
+  sha: 8c5bf6958d3b1be1de8fb143835e2de167d662c7
+  truncated: false
+- type: source_file
+  path: fiori-apps/loyaltyhub/webapp/Component.js
+  blob_sha: a9e0c989149bee73cb705f139cd878fe34beb51b
+  retrieved: true
+- type: source_file
+  path: fiori-apps/loyaltyhub/webapp/ext/controller/controller.js
+  blob_sha: c6eae97821bc8cc3c32983c61b4e93a1033e729f
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:12:38+00:00
+- Generated: 2026-12-18T08:52:32+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, test/e2e/requirements.txt
 - Sampled source files: cmd/controller/main.go, pkg/resource/bucket/acl_custom.go, pkg/resource/bucket/acl_custom_test.go, pkg/resource/bucket/delta.go
 - Git tree state: captured
-- Evidence fingerprint: 9332b38df07d4e34b9dca6a228637657e2b1b00d9ac9b54507bc990281a27054
+- Evidence fingerprint: c3858aab79915ba2a7690bf2f239a46b0369366ea9017adfb6e099f24f4f00b1
 
 ## Unverified / unknown
 

@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:36:12+00:00'
+evidence_fingerprint: 090435998f95f71713ca566cec3b7f35c22699a76b257411bc472b70e9083221
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/infer
+  repository_id: 148852400
+  url: https://github.com/dotnet/infer
+  description: Infer.NET is a framework for running Bayesian inference in graphical models
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-14T18:55:50Z'
+  stars: 1612
+  readme_url: https://github.com/dotnet/infer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 16a91ccfb36750711e1a4eecde8fa42824d57996
+  manifest_paths: []
+  source_files_inspected:
+  - src/Compiler/Dynamic/Binding.cs
+  - src/Compiler/Dynamic/Conversion.cs
+  - src/Compiler/Dynamic/DelegateGroup.cs
+  - src/Compiler/Dynamic/Invoker.cs
+  repository_tree:
+    status: captured
+    sha: 6147a3b8bc08caa4a3c1b4ad69a3604ecb922173
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Infer&#46;NET** is a framework for running Bayesian inference in graphical models. It can also be
+    used for probabilistic programming.'
+  why_used: Infer.NET is a framework for running Bayesian inference in graphical models
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Python
+    - F#
+    - MATLAB
+    - TSQL
+    - Java
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Compiler/Dynamic/Binding.cs,
+    src/Compiler/Dynamic/Conversion.cs, src/Compiler/Dynamic/DelegateGroup.cs, src/Compiler/Dynamic/Invoker.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/infer/blob/main/README.md
+  path: README.md
+  blob_sha: 16a91ccfb36750711e1a4eecde8fa42824d57996
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 22275420
+    Python: 94141
+    F#: 52801
+    MATLAB: 19690
+    TSQL: 15456
+    Java: 15412
+    Shell: 7992
+    Batchfile: 2645
+- type: Git tree
+  status: captured
+  sha: 6147a3b8bc08caa4a3c1b4ad69a3604ecb922173
+  truncated: false
+- type: source_file
+  path: src/Compiler/Dynamic/Binding.cs
+  blob_sha: fcf709efbf37fec0a1338ff3f3d88fa38757dee6
+  retrieved: true
+- type: source_file
+  path: src/Compiler/Dynamic/Conversion.cs
+  blob_sha: f6b0eb580dbd11630b6d33dc61faf3f0ab1abaa5
+  retrieved: true
+- type: source_file
+  path: src/Compiler/Dynamic/DelegateGroup.cs
+  blob_sha: d0e0765fa3d09e51070db47b1f4ba223f88cb4de
+  retrieved: true
+- type: source_file
+  path: src/Compiler/Dynamic/Invoker.cs
+  blob_sha: 5558c33f2be2d9700efd3cb3032ca9d5c737e291
+  retrieved: true

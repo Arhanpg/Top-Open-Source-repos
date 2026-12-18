@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:34:20+00:00'
+evidence_fingerprint: e245c12982b6887a750e3efe32a514f6f5105e1897d78b8d33745b4e59f30578
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/liteinventorymanagement
+  repository_id: 793458212
+  url: https://github.com/SAP-samples/liteinventorymanagement
+  description: This SAP BTP CAP Application helps customers to manage lite version of Inventory Management system
+    that performs Inventory maintenance, Goods Receipt, Goods Issue and integration to SAP Ariba Catalog Management.
+    The catalog item can also be loaded via excel and synchronized with SAP Ariba system.  This eliminates the need
+    for customers in mid-ma...
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-14T02:36:25Z'
+  stars: 2
+  readme_url: https://github.com/SAP-samples/liteinventorymanagement/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9b7baf9c0a98442292cbd5c2db2c8c83d5f6a91a
+  manifest_paths:
+  - package.json
+  - app/package.json
+  source_files_inspected:
+  - srv/server.js
+  - app/Gruntfile.js
+  - app/webapp/Component.js
+  - app/webapp/controller/App.controller.js
+  repository_tree:
+    status: captured
+    sha: bf406c4bd9e0c495d53e19cd9bb3d283bf5ee8d6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the sample use case of the Lite Inventory Management application. This open source application
+    developed using the Cloud Application Programming Model (CAP) will help as reference for customers developing
+    a lightweight inventory management system that can significantly streamline the processes of small to medium-sized
+    enterprises by managing their local inventory databases efficiently. This system facilitates essential functions
+    such as issuing goods, receiving goods, and monitoring stock levels. By automating these tasks, businesses can
+    reduce human errors, optimize inventory turnover, and improve overall operational efficiency. Additionally,
+    such a system can provide real-time inventory updates, enabling better decision-making regarding stock reordering
+    and resource allocation. This leads to improved customer satisfaction through faster and more reliable service
+    and can pote
+  why_used: This SAP BTP CAP Application helps customers to manage lite version of Inventory Management system that
+    performs Inventory maintenance, Goods Receipt, Goods Issue and integration to SAP Ariba Catalog Management.
+    The catalog item can also be loaded via excel and synchronized with SAP Ariba system.  This eliminates the need
+    for customers in mid-ma...
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CAP CDS
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sap/approuter'
+    - '@sap/audit-logging'
+    - '@sap/cds'
+    - '@sap/cds-odata-v2-adapter-proxy'
+    - '@sap/grunt-sapui5-bestpractice-build'
+    - '@sap/grunt-sapui5-bestpractice-test'
+    - '@sap/hana-client'
+    - concurrently
+    - express
+    - passport
+    - sqlite3
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: srv/server.js, app/Gruntfile.js,
+    app/webapp/Component.js, app/webapp/controller/App.controller.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/liteinventorymanagement/blob/main/README.md
+  path: README.md
+  blob_sha: 9b7baf9c0a98442292cbd5c2db2c8c83d5f6a91a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e7172a7f7521d0dba6cf082cfe8e86348b629ba6
+  retrieved: true
+- type: manifest
+  path: app/package.json
+  blob_sha: 4f0ac57dce693ee5f46c65aac8786ab2607c835b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 84733
+    CAP CDS: 3996
+    HTML: 1322
+    CSS: 1130
+- type: Git tree
+  status: captured
+  sha: bf406c4bd9e0c495d53e19cd9bb3d283bf5ee8d6
+  truncated: false
+- type: source_file
+  path: srv/server.js
+  blob_sha: 559110d247fb5216bdad40259209ab1d549d7eba
+  retrieved: true
+- type: source_file
+  path: app/Gruntfile.js
+  blob_sha: c19cdb7e888defd751a6d80258517fb3bb20ff63
+  retrieved: true
+- type: source_file
+  path: app/webapp/Component.js
+  blob_sha: e6eaba5d884bd216e80c8de766f1a273642799d0
+  retrieved: true
+- type: source_file
+  path: app/webapp/controller/App.controller.js
+  blob_sha: bc462870ea44a8de9185d4eec71523a81709aae7
+  retrieved: true

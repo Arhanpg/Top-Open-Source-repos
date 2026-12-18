@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:37:36+00:00'
+evidence_fingerprint: 15be99606eddf35aad90dfd992b662a3577304e5c48391c2f505a8ccff9255f8
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-dynamodb-encryption-python
+  repository_id: 104270121
+  url: https://github.com/aws/aws-dynamodb-encryption-python
+  description: Amazon DynamoDB Encryption Client for Python
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T23:46:25Z'
+  stars: 95
+  readme_url: https://github.com/aws/aws-dynamodb-encryption-python/blob/master/README.rst
+  readme_path: README.rst
+  readme_sha: 438a10ee62098da305027447aff74a8cab268794
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - examples/requirements.txt
+  - examples/setup.py
+  - examples/test/requirements.txt
+  source_files_inspected:
+  - src/dynamodb_encryption_sdk/__init__.py
+  - src/dynamodb_encryption_sdk/compatability.py
+  - src/dynamodb_encryption_sdk/delegated_keys/__init__.py
+  - src/dynamodb_encryption_sdk/delegated_keys/jce.py
+  repository_tree:
+    status: captured
+    sha: dd6626d8ae379f7ee052161cacdb62a271e1421f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon DynamoDB Encryption Client for Python
+  why_used: Amazon DynamoDB Encryption Client for Python
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - attrs
+    - boto3
+    - cryptography
+    - dynamodb-encryption-sdk
+    - pytest
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/dynamodb_encryption_sdk/__init__.py,
+    src/dynamodb_encryption_sdk/compatability.py, src/dynamodb_encryption_sdk/delegated_keys/__init__.py, src/dynamodb_encryption_sdk/delegated_keys/jce.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-dynamodb-encryption-python/blob/master/README.rst
+  path: README.rst
+  blob_sha: 438a10ee62098da305027447aff74a8cab268794
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 34c7e6a4507900f7e6d84541b584076520eda0c0
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: e64e7d4e0a96c6e8280defc9f653f524312bc699
+  retrieved: true
+- type: manifest
+  path: examples/requirements.txt
+  blob_sha: 138d8645dd6c7093ca9820c1efd238fdaf2e3be6
+  retrieved: true
+- type: manifest
+  path: examples/setup.py
+  blob_sha: b856ef530b6db0b6d9e9532fae38e9292e55f12a
+  retrieved: true
+- type: manifest
+  path: examples/test/requirements.txt
+  blob_sha: 882624b6b6f2587a816abde04b0c52c76b90dd0a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 514490
+    Shell: 1427
+- type: Git tree
+  status: captured
+  sha: dd6626d8ae379f7ee052161cacdb62a271e1421f
+  truncated: false
+- type: source_file
+  path: src/dynamodb_encryption_sdk/__init__.py
+  blob_sha: d1536792fdddd5a4aca8df406635b5ec5fd102da
+  retrieved: true
+- type: source_file
+  path: src/dynamodb_encryption_sdk/compatability.py
+  blob_sha: ccd7be9ff56206345deaa4fb59fe111686b3947e
+  retrieved: true
+- type: source_file
+  path: src/dynamodb_encryption_sdk/delegated_keys/__init__.py
+  blob_sha: ac0aa734a2eea6ecf70ffb42862718406ff16ed8
+  retrieved: true
+- type: source_file
+  path: src/dynamodb_encryption_sdk/delegated_keys/jce.py
+  blob_sha: c2be9b5c20ec8a6b02c0eb549f6b9bd32b638627
+  retrieved: true

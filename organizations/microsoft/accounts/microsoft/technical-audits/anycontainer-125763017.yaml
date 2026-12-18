@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:33:52+00:00'
+evidence_fingerprint: 131dd46ed739d8eb67328fc4090b294e42459a48b9a503da164439d41ccff2a9
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AnyContainer
+  repository_id: 125763017
+  url: https://github.com/microsoft/AnyContainer
+  description: Allows swapping out IoC containers without rewriting registration or resolve code.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-01-23T16:58:48Z'
+  stars: 16
+  readme_url: https://github.com/microsoft/AnyContainer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: aad6355bfbaff3cd74494814d28ed16a3aee6d2d
+  manifest_paths: []
+  source_files_inspected:
+  - Microsoft.AnyContainer.DryIoc/DryIocAnyContainer.cs
+  - Microsoft.AnyContainer.DryIoc/DryIocSingletonScopeRegistrar.cs
+  - Microsoft.AnyContainer.DryIoc/DryIocTransientScopeRegistrar.cs
+  - Microsoft.AnyContainer.SimpleInjector.Web/Properties/AssemblyInfo.cs
+  repository_tree:
+    status: captured
+    sha: be38fefc8e521154f0406d2b83669bccefb28524
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Moved to https://github.com/RandomEngy/AnyContainer
+  why_used: Allows swapping out IoC containers without rewriting registration or resolve code.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Microsoft.AnyContainer.DryIoc/DryIocAnyContainer.cs,
+    Microsoft.AnyContainer.DryIoc/DryIocSingletonScopeRegistrar.cs, Microsoft.AnyContainer.DryIoc/DryIocTransientScopeRegistrar.cs,
+    Microsoft.AnyContainer.SimpleInjector.Web/Properties/AssemblyInfo.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AnyContainer/blob/master/README.md
+  path: README.md
+  blob_sha: aad6355bfbaff3cd74494814d28ed16a3aee6d2d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 51437
+    PowerShell: 955
+- type: Git tree
+  status: captured
+  sha: be38fefc8e521154f0406d2b83669bccefb28524
+  truncated: false
+- type: source_file
+  path: Microsoft.AnyContainer.DryIoc/DryIocAnyContainer.cs
+  blob_sha: b6567d88eac42a865e8ec8c184ff7e77195aab16
+  retrieved: true
+- type: source_file
+  path: Microsoft.AnyContainer.DryIoc/DryIocSingletonScopeRegistrar.cs
+  blob_sha: c9bdb016ff4f992f3978162c3763dce1579f6dce
+  retrieved: true
+- type: source_file
+  path: Microsoft.AnyContainer.DryIoc/DryIocTransientScopeRegistrar.cs
+  blob_sha: 8d0813912020543416b674f02dfb17c7defb0f0c
+  retrieved: true
+- type: source_file
+  path: Microsoft.AnyContainer.SimpleInjector.Web/Properties/AssemblyInfo.cs
+  blob_sha: a21e28421b060d51dbb72cefff22f86fdcd6d788
+  retrieved: true

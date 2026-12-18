@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-12-18T00:10:07+00:00
+Updated: 2026-12-18T08:58:17+00:00
 
 ## Status counts
 
-- evidence_only: 176
+- evidence_only: 186
 - insufficient_evidence: 1
 - manual_reviewed: 7
 
@@ -193,6 +193,16 @@ Updated: 2026-12-18T00:10:07+00:00
 | swift-string-processing-benchmarks-778463041 | evidence_only | [swift-string-processing-benchmarks-778463041.md](swift-string-processing-benchmarks-778463041.md) | [swift-string-processing-benchmarks-778463041.yaml](swift-string-processing-benchmarks-778463041.yaml) |
 | swift-system-298424591 | evidence_only | [swift-system-298424591.md](swift-system-298424591.md) | [swift-system-298424591.yaml](swift-system-298424591.yaml) |
 | swift-system-metrics-303914782 | evidence_only | [swift-system-metrics-303914782.md](swift-system-metrics-303914782.md) | [swift-system-metrics-303914782.yaml](swift-system-metrics-303914782.yaml) |
+| swift-temporal-sdk-1064505466 | evidence_only | [swift-temporal-sdk-1064505466.md](swift-temporal-sdk-1064505466.md) | [swift-temporal-sdk-1064505466.yaml](swift-temporal-sdk-1064505466.yaml) |
+| swift-tls-1253024273 | evidence_only | [swift-tls-1253024273.md](swift-tls-1253024273.md) | [swift-tls-1253024273.yaml](swift-tls-1253024273.yaml) |
+| swift-tools-support-async-271947688 | evidence_only | [swift-tools-support-async-271947688.md](swift-tools-support-async-271947688.md) | [swift-tools-support-async-271947688.yaml](swift-tools-support-async-271947688.yaml) |
+| swiftpm-on-llbuild2-267483623 | evidence_only | [swiftpm-on-llbuild2-267483623.md](swiftpm-on-llbuild2-267483623.md) | [swiftpm-on-llbuild2-267483623.yaml](swiftpm-on-llbuild2-267483623.yaml) |
 | swiftusd-1027849444 | evidence_only | [swiftusd-1027849444.md](swiftusd-1027849444.md) | [swiftusd-1027849444.yaml](swiftusd-1027849444.yaml) |
 | swiftusd-ast-answerer-1027849920 | evidence_only | [swiftusd-ast-answerer-1027849920.md](swiftusd-ast-answerer-1027849920.md) | [swiftusd-ast-answerer-1027849920.yaml](swiftusd-ast-answerer-1027849920.yaml) |
 | swiftusd-tests-1027849686 | evidence_only | [swiftusd-tests-1027849686.md](swiftusd-tests-1027849686.md) | [swiftusd-tests-1027849686.yaml](swiftusd-tests-1027849686.yaml) |
+| tensorflow-macos-310388988 | evidence_only | [tensorflow-macos-310388988.md](tensorflow-macos-310388988.md) | [tensorflow-macos-310388988.yaml](tensorflow-macos-310388988.yaml) |
+| tree-sitter-pkl-745600940 | evidence_only | [tree-sitter-pkl-745600940.md](tree-sitter-pkl-745600940.md) | [tree-sitter-pkl-745600940.yaml](tree-sitter-pkl-745600940.yaml) |
+| truetype-hinting-interpreter-example-1266697915 | evidence_only | [truetype-hinting-interpreter-example-1266697915.md](truetype-hinting-interpreter-example-1266697915.md) | [truetype-hinting-interpreter-example-1266697915.yaml](truetype-hinting-interpreter-example-1266697915.yaml) |
+| turicreate-112676803 | evidence_only | [turicreate-112676803.md](turicreate-112676803.md) | [turicreate-112676803.yaml](turicreate-112676803.yaml) |
+| unityplugins-493022945 | evidence_only | [unityplugins-493022945.md](unityplugins-493022945.md) | [unityplugins-493022945.yaml](unityplugins-493022945.yaml) |
+| xcode-project-format-1371919263 | evidence_only | [xcode-project-format-1371919263.md](xcode-project-format-1371919263.md) | [xcode-project-format-1371919263.yaml](xcode-project-format-1371919263.yaml) |

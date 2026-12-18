@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:50:12+00:00'
+evidence_fingerprint: 3b5420f8990744a7e928ac3bfbd75f5fa88ab3b62e8986dc4982f1a3db809da9
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/alz-cfct-stack-to-stackset-migration-tool
+  repository_id: 574682934
+  url: https://github.com/aws-samples/alz-cfct-stack-to-stackset-migration-tool
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-06T19:35:14Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/alz-cfct-stack-to-stackset-migration-tool/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 69ba95e616fe1ec5f07160da5fe5df93c0ca81f3
+  manifest_paths: []
+  source_files_inspected:
+  - check_all_stacks.sh
+  - import_and_update.sh
+  - migrate.sh
+  - migrate_all_stacksets.sh
+  repository_tree:
+    status: captured
+    sha: 63fdb6b1e72da556caa85eb39507340b6edefef8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: '---'
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: check_all_stacks.sh,
+    import_and_update.sh, migrate.sh, migrate_all_stacksets.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/alz-cfct-stack-to-stackset-migration-tool/blob/main/README.md
+  path: README.md
+  blob_sha: 69ba95e616fe1ec5f07160da5fe5df93c0ca81f3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 36339
+- type: Git tree
+  status: captured
+  sha: 63fdb6b1e72da556caa85eb39507340b6edefef8
+  truncated: false
+- type: source_file
+  path: check_all_stacks.sh
+  blob_sha: 8927a17abcc052efd7452b99817e1d47303ab0e0
+  retrieved: true
+- type: source_file
+  path: import_and_update.sh
+  blob_sha: 65a12e21da1609cbbb80a631b4a7e0984b90858e
+  retrieved: true
+- type: source_file
+  path: migrate.sh
+  blob_sha: 47816a2ac92bb161e0a3033b857aadf5e766fc45
+  retrieved: true
+- type: source_file
+  path: migrate_all_stacksets.sh
+  blob_sha: 738897e765fbb3bc498d1f1ff476469c844cf051
+  retrieved: true

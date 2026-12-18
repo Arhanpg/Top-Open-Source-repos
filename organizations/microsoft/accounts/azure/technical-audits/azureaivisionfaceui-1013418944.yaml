@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:36:04+00:00'
+evidence_fingerprint: ac2fa7e161d2ee7fd4765514608deeba21cbceec33ca3b02a90670e4adcf24d8
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureAIVisionFaceUI
+  repository_id: 1013418944
+  url: https://github.com/Azure/AzureAIVisionFaceUI
+  description: Azure AI Face UI SDK for iOS
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T22:54:16Z'
+  stars: 3
+  readme_url: https://github.com/Azure/AzureAIVisionFaceUI/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 270f8014d574177242e98c4d877dc1197d5ff59f
+  manifest_paths: []
+  source_files_inspected:
+  - AzureAIVisionFaceUI.xcframework/ios-arm64_arm64e/AzureAIVisionFaceUI.framework/Headers/AZFaceAnalyzerEnums.h
+  - AzureAIVisionFaceUI.xcframework/ios-arm64_arm64e/AzureAIVisionFaceUI.framework/Headers/AzureAIVisionFaceUI-Swift.h
+  - AzureAIVisionFaceUI.xcframework/ios-arm64_arm64e/AzureAIVisionFaceUI.framework/Headers/AzureAIVisionFaceUI.h
+  - AzureAIVisionFaceUI.xcframework/ios-arm64_x86_64-simulator/AzureAIVisionFaceUI.framework/Headers/AZFaceAnalyzerEnums.h
+  repository_tree:
+    status: captured
+    sha: ef5dbf0727865b8d851ec86061c3e1ea12840d5a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository hosts Azure AI Vision Face UI SDK for iOS platform.
+  why_used: Azure AI Face UI SDK for iOS
+  core_features: []
+  technology_stack:
+    languages:
+    - Objective-C
+    - C++
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AzureAIVisionFaceUI.xcframework/ios-arm64_arm64e/AzureAIVisionFaceUI.framework/Headers/AZFaceAnalyzerEnums.h,
+    AzureAIVisionFaceUI.xcframework/ios-arm64_arm64e/AzureAIVisionFaceUI.framework/Headers/AzureAIVisionFaceUI-Swift.h,
+    AzureAIVisionFaceUI.xcframework/ios-arm64_arm64e/AzureAIVisionFaceUI.framework/Headers/AzureAIVisionFaceUI.h,
+    AzureAIVisionFaceUI.xcframework/ios-arm64_x86_64-simulator/AzureAIVisionFaceUI.framework/Headers/AZFaceAnalyzerEnums.h'
+  setup_and_usage:
+  - 'Installation: 1. **Prepare Xcode environment**: For the best experience, please do not open your application
+    project in Xcode yet before completing the environment setup.'
+  - 'Installation: 2. **Get PAT access token**: Fetch the PAT access token required for downloading release artifacts,
+    using the API: Get Client Assets Access Token'
+  - 'Installation: 3. **Install Git LFS**: Prepare Git LFS'
+  - 'Installation: * If you have never installed Git LFS, refer to Git LFS official site for instructions.'
+  - 'Installation: # install with homebrew'
+  - 'Installation: # verify and initialize'
+  - 'Installation: 4. **Configure Git authentication**: The subsequent steps assume your application will reference
+    the SDK through Swift Package Manager (SPM). Configure the authorization of the git repository from which SPM
+    will pull the package:'
+  - 'Installation: > **Choose one package manager.** If your project already uses CocoaPods, use the CocoaPods method
+    instead of SPM. Do **not** mix SPM and CocoaPods for this SDK in the same project — pick one to avoid build
+    conflicts. The following steps (4.x) apply only to SPM users.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureAIVisionFaceUI/blob/main/README.md
+  path: README.md
+  blob_sha: 270f8014d574177242e98c4d877dc1197d5ff59f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Objective-C: 31956
+    C++: 20566
+    Swift: 390
+- type: Git tree
+  status: captured
+  sha: ef5dbf0727865b8d851ec86061c3e1ea12840d5a
+  truncated: false
+- type: source_file
+  path: AzureAIVisionFaceUI.xcframework/ios-arm64_arm64e/AzureAIVisionFaceUI.framework/Headers/AZFaceAnalyzerEnums.h
+  blob_sha: 04239d66732db1da799c872c0066790beb4e2ee0
+  retrieved: true
+- type: source_file
+  path: AzureAIVisionFaceUI.xcframework/ios-arm64_arm64e/AzureAIVisionFaceUI.framework/Headers/AzureAIVisionFaceUI-Swift.h
+  blob_sha: 46fe95c2be5ba5b4c4b0efcc4ba6f3d2d0b7c8e8
+  retrieved: true
+- type: source_file
+  path: AzureAIVisionFaceUI.xcframework/ios-arm64_arm64e/AzureAIVisionFaceUI.framework/Headers/AzureAIVisionFaceUI.h
+  blob_sha: e4f16fbd5d35c7343bed2869a043d9e63fc61d59
+  retrieved: true
+- type: source_file
+  path: AzureAIVisionFaceUI.xcframework/ios-arm64_x86_64-simulator/AzureAIVisionFaceUI.framework/Headers/AZFaceAnalyzerEnums.h
+  blob_sha: 04239d66732db1da799c872c0066790beb4e2ee0
+  retrieved: true

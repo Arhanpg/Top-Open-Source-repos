@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:50:46+00:00'
+evidence_fingerprint: 7e2b14b37913133466aedabc9f90682a477ed8ca6f264495864bfc28893823a3
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/turicreate
+  repository_id: 112676803
+  url: https://github.com/apple/turicreate
+  description: Turi Create simplifies the development of custom machine learning models.
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-01T06:14:06Z'
+  stars: 11151
+  readme_url: https://github.com/apple/turicreate/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 771c306591ba21343e3d0f04c740ef1721f1bd66
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - scripts/requirements.txt
+  - src/CMakeLists.txt
+  - src/capi/CMakeLists.txt
+  - src/core/CMakeLists.txt
+  source_files_inspected:
+  - src/external/boost/boost_1_68_0/libs/accumulators/example/main.cpp
+  - src/external/boost/boost_1_68_0/libs/asio/example/cpp03/http/server/main.cpp
+  - src/external/boost/boost_1_68_0/libs/asio/example/cpp03/http/server2/main.cpp
+  - src/external/boost/boost_1_68_0/libs/asio/example/cpp03/http/server3/main.cpp
+  repository_tree:
+    status: captured
+    sha: 88dda1b2c9f1d137f24bc49aaaf4485f349a84df
+    truncated: true
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Quick Links: Installation | Documentation'
+  why_used: Turi Create simplifies the development of custom machine learning models.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - JavaScript
+    - Swift
+    - Objective-C++
+    - Objective-C
+    - Cython
+    - CSS
+    - CMake
+    - Shell
+    - C
+    - SCSS
+    - HTML
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - UISoup
+    - coremltools
+    - llvmlite
+    - pre-commit
+    - resampy
+    - scikit-learn
+    - scipy
+    - statsmodels
+    - tensorflow
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/external/boost/boost_1_68_0/libs/accumulators/example/main.cpp,
+    src/external/boost/boost_1_68_0/libs/asio/example/cpp03/http/server/main.cpp, src/external/boost/boost_1_68_0/libs/asio/example/cpp03/http/server2/main.cpp,
+    src/external/boost/boost_1_68_0/libs/asio/example/cpp03/http/server3/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/turicreate/blob/main/README.md
+  path: README.md
+  blob_sha: 771c306591ba21343e3d0f04c740ef1721f1bd66
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 916061719b0eed5641fef666c635703f02ed7867
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 300a9cc296fb2284f7abaf691b9eebd2136b1a34
+  retrieved: true
+- type: manifest
+  path: scripts/requirements.txt
+  blob_sha: 029e927231df802b48c3f8f6159c70e0aa74e420
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: 7a68f607aa6cbabb0009f0aa351ab8effca5877f
+  retrieved: true
+- type: manifest
+  path: src/capi/CMakeLists.txt
+  blob_sha: 3f93417b1795b523d05d3dc18310d613b63a23bd
+  retrieved: true
+- type: manifest
+  path: src/core/CMakeLists.txt
+  blob_sha: c935a7f3bc6d4d9bf419839e605a0fcbfa564d23
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 14317497
+    Python: 4005859
+    JavaScript: 1982451
+    Swift: 881661
+    Objective-C++: 402165
+    Objective-C: 285595
+    Cython: 253850
+    CSS: 182503
+    CMake: 154252
+    Shell: 60950
+    C: 53728
+    SCSS: 22649
+    HTML: 20393
+    Dockerfile: 9898
+    Makefile: 5746
+- type: Git tree
+  status: captured
+  sha: 88dda1b2c9f1d137f24bc49aaaf4485f349a84df
+  truncated: true
+- type: source_file
+  path: src/external/boost/boost_1_68_0/libs/accumulators/example/main.cpp
+  blob_sha: 8541dbabbc44cd4357bad3d9b2d8fdc3ee76aa57
+  retrieved: true
+- type: source_file
+  path: src/external/boost/boost_1_68_0/libs/asio/example/cpp03/http/server/main.cpp
+  blob_sha: 9ea3c09a96f048d22cd40e527ccf7933707d72ed
+  retrieved: true
+- type: source_file
+  path: src/external/boost/boost_1_68_0/libs/asio/example/cpp03/http/server2/main.cpp
+  blob_sha: 2d04db4cb750be24bf00be83d7d87b9c51771580
+  retrieved: true
+- type: source_file
+  path: src/external/boost/boost_1_68_0/libs/asio/example/cpp03/http/server3/main.cpp
+  blob_sha: c7af0c7a1c13e1bf988ae7fdb556f7fdb576dd58
+  retrieved: true

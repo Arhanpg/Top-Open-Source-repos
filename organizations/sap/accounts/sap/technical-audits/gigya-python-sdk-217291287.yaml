@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:39:08+00:00'
+evidence_fingerprint: da54867176ffd201ddb3c2bc7e9d007639edc1401dbec6bed8af61d6b8aaa806
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/gigya-python-sdk
+  repository_id: 217291287
+  url: https://github.com/SAP/gigya-python-sdk
+  description: SAP CDC (Gigya) python sdk for server i
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-16T08:39:33Z'
+  stars: 8
+  readme_url: https://github.com/SAP/gigya-python-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d923b07d09b483c49e60053daa5236c8b99dad09
+  manifest_paths: []
+  source_files_inspected:
+  - GSRequestTest.py
+  - GSSDK.py
+  - sendRequest.py
+  - SigUtilsTest.py
+  repository_tree:
+    status: captured
+    sha: 234433e8d173e968271f1baa314e7da3550c8e48
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Learn more
+  why_used: SAP CDC (Gigya) python sdk for server i
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: GSRequestTest.py,
+    GSSDK.py, sendRequest.py, SigUtilsTest.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/gigya-python-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: d923b07d09b483c49e60053daa5236c8b99dad09
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 35796
+- type: Git tree
+  status: captured
+  sha: 234433e8d173e968271f1baa314e7da3550c8e48
+  truncated: false
+- type: source_file
+  path: GSRequestTest.py
+  blob_sha: d0bfbdf00a5268bc124ca6b40e9156b023c6a007
+  retrieved: true
+- type: source_file
+  path: GSSDK.py
+  blob_sha: 020280306b4e8fdb8875f1f8b790ece1d6c616f0
+  retrieved: true
+- type: source_file
+  path: sendRequest.py
+  blob_sha: 9154148af85eeabafec5d1a7c6fb20437cb4e855
+  retrieved: true
+- type: source_file
+  path: SigUtilsTest.py
+  blob_sha: c3c9443c0e6afca7d8f94be827e2699ff21a577e
+  retrieved: true

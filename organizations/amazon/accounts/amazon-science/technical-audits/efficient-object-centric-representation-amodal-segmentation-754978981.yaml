@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:49:48+00:00'
+evidence_fingerprint: ec34444af88db4dbf65029a58177469d021ca9f1d9183211e48a0284055e728a
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/efficient-object-centric-representation-amodal-segmentation
+  repository_id: 754978981
+  url: https://github.com/amazon-science/efficient-object-centric-representation-amodal-segmentation
+  description: '[ICCV 2023]Rethinking Amodal Video Segmentation from Learning Supervised Signals with Object-centric
+    Representation'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-16T07:53:33Z'
+  stars: 11
+  readme_url: https://github.com/amazon-science/efficient-object-centric-representation-amodal-segmentation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a752e8137a32a2b4a79f9726918305ede0c6f405
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - dataset/dataloader_kitti.py
+  - dataset/dataloader_movi.py
+  - dataset/dataset_kitti.py
+  - dataset/dataset_movi.py
+  repository_tree:
+    status: captured
+    sha: 85e5b31039e8efd385ffbd6650d3eebb765322f5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **Rethinking Amodal Video Segmentation from Learning Supervised Signals with Object-centric Representation**
+    > Ke Fan\*, Jingshi Lei\*, Xuelin Qian†, [Miaopeng Yu](), Tianjun Xiao†, Tong He, Zheng Zhang, Yanwei Fu'
+  why_used: '[ICCV 2023]Rethinking Amodal Video Segmentation from Learning Supervised Signals with Object-centric
+    Representation'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - imageio
+    - matplotlib
+    - numpy
+    - pandas
+    - pycocotools
+    - scipy
+    - skimage
+    - torch
+    - torchvision
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dataset/dataloader_kitti.py,
+    dataset/dataloader_movi.py, dataset/dataset_kitti.py, dataset/dataset_movi.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/efficient-object-centric-representation-amodal-segmentation/blob/main/README.md
+  path: README.md
+  blob_sha: a752e8137a32a2b4a79f9726918305ede0c6f405
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: b4fd08d6cc69dfd0f574311812e5c975077494da
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 104769
+- type: Git tree
+  status: captured
+  sha: 85e5b31039e8efd385ffbd6650d3eebb765322f5
+  truncated: false
+- type: source_file
+  path: dataset/dataloader_kitti.py
+  blob_sha: a45e6796c501b41e7a2eb1156f8520e609309111
+  retrieved: true
+- type: source_file
+  path: dataset/dataloader_movi.py
+  blob_sha: 1f13b1060a83e7146c37a98802387169a028c178
+  retrieved: true
+- type: source_file
+  path: dataset/dataset_kitti.py
+  blob_sha: 3d2275f473bdf7dfa183df0a93926164d6be24c9
+  retrieved: true
+- type: source_file
+  path: dataset/dataset_movi.py
+  blob_sha: f1a30c3d378e28839f3fc0b02a09e6f15c36b022
+  retrieved: true

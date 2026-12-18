@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:49:32+00:00'
+evidence_fingerprint: 7434981c38badda195295ab9d4dfe8d2f402c4891bec7a9a76e67391fbdbc74b
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/android-security-lints
+  repository_id: 673920681
+  url: https://github.com/google/android-security-lints
+  description: Custom security-focused lint checks for Android development
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-20T11:20:03Z'
+  stars: 170
+  readme_url: https://github.com/google/android-security-lints/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4e463c7d55c9fdcd791d27bc9d524034ca6950d2
+  manifest_paths:
+  - build.gradle
+  - app/build.gradle
+  - checks/build.gradle
+  source_files_inspected:
+  - app/src/main/java/com/android/example/FakeFileProvider.kt
+  - app/src/main/java/com/android/example/MainActivity.kt
+  - checks/src/main/java/com/example/lint/checks/BadCryptographyUsageDetector.kt
+  - checks/src/main/java/com/example/lint/checks/BluetoothAdapterDetector.kt
+  repository_tree:
+    status: captured
+    sha: 28401f8401e77fbb504d81cf5a06260fff5b28c8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains custom lint checks for Android development. These lint checks are by nature
+    more security-focused and experimental than the built-in lint checks within Android Studio, and are intended
+    for more security-conscious developers.
+  why_used: Custom security-focused lint checks for Android development
+  core_features: []
+  technology_stack:
+    languages:
+    - Kotlin
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/src/main/java/com/android/example/FakeFileProvider.kt,
+    app/src/main/java/com/android/example/MainActivity.kt, checks/src/main/java/com/example/lint/checks/BadCryptographyUsageDetector.kt,
+    checks/src/main/java/com/example/lint/checks/BluetoothAdapterDetector.kt'
+  setup_and_usage: []
+  limitations:
+  - 'Android Security Lints: This repository contains custom lint checks for Android development. These lint'
+  - 'Android Security Lints: checks are by nature more security-focused and experimental than the built-in'
+  - 'Android Security Lints: lint checks within Android Studio, and are intended for more security-conscious'
+  - 'Android Security Lints: These lint checks are based on guidance from the'
+  - 'Android Security Lints: Android Application Security Knowledge Base'
+  - 'Android Security Lints: that the Android Vulnerability Research team has developed, and common recurring'
+  - 'Android Security Lints: vulnerabilities that the team spots in the wild.'
+  - 'Android Security Lints: Android Lint Github Repo'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/android-security-lints/blob/main/README.md
+  path: README.md
+  blob_sha: 4e463c7d55c9fdcd791d27bc9d524034ca6950d2
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 9109a1b7013393a0380d67d519477bee0b70b9a9
+  retrieved: true
+- type: manifest
+  path: app/build.gradle
+  blob_sha: 96bf16b1a689c516abd932375e63f6e771db921b
+  retrieved: true
+- type: manifest
+  path: checks/build.gradle
+  blob_sha: c21f4225007caa3a85ba17628b28d2c7dc6951e6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Kotlin: 190762
+- type: Git tree
+  status: captured
+  sha: 28401f8401e77fbb504d81cf5a06260fff5b28c8
+  truncated: false
+- type: source_file
+  path: app/src/main/java/com/android/example/FakeFileProvider.kt
+  blob_sha: 91240c70770528b3477051683c08085196c53944
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/com/android/example/MainActivity.kt
+  blob_sha: be5627cd121ff70f2fba757ee0e6980c34365c22
+  retrieved: true
+- type: source_file
+  path: checks/src/main/java/com/example/lint/checks/BadCryptographyUsageDetector.kt
+  blob_sha: 0d18b7a9aea858b98101e32056225f457b372aaf
+  retrieved: true
+- type: source_file
+  path: checks/src/main/java/com/example/lint/checks/BluetoothAdapterDetector.kt
+  blob_sha: b454f1e12b26e9251fc358070aa43a60ca9f969d
+  retrieved: true

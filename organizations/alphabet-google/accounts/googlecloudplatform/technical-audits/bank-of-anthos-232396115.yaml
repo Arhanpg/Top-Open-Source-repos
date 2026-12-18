@@ -1,0 +1,184 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:42:17+00:00'
+evidence_fingerprint: e8c519cd1779155b6d192d527f3f5dc0a8f9e09ba29c2cc4ca725a3e1107cc82
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bank-of-anthos
+  repository_id: 232396115
+  url: https://github.com/GoogleCloudPlatform/bank-of-anthos
+  description: Retail banking sample application showcasing Kubernetes and Google Cloud
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T22:03:24Z'
+  stars: 1483
+  readme_url: https://github.com/GoogleCloudPlatform/bank-of-anthos/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f81893fd6a40d9d53e04f6d3d000adf82a9a433d
+  manifest_paths:
+  - Makefile
+  - pom.xml
+  - src/frontend/Dockerfile
+  - src/frontend/pyproject.toml
+  - src/ledgermonolith/pom.xml
+  - src/loadgenerator/Dockerfile
+  source_files_inspected:
+  - src/frontend/static/scripts/index.js
+  - .github/workflows/ui-tests/cypress/support/index.js
+  - src/accounts/accounts-db/initdb/1-load-testdata.sh
+  - src/accounts/contacts/__init__.py
+  repository_tree:
+    status: captured
+    sha: 6ffee2b6fb4ddbb48b22fada80eb57d4d3069109
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: )](https://cymbal-bank.fsi.cymbal.dev)
+  why_used: Retail banking sample application showcasing Kubernetes and Google Cloud
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    - HCL
+    - HTML
+    - Shell
+    - CSS
+    - Dockerfile
+    - JavaScript
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - bank-of-anthos
+    - cryptography
+    - flask
+    - google-auth
+    - guava
+    - gunicorn
+    - jackson-databind
+    - jacoco-maven-plugin
+    - java-jwt
+    - jib-maven-plugin
+    - junit-jupiter-engine
+    - ledgermonolith
+    - lettuce-core
+    - libraries-bom
+    - log4j-api
+    - log4j-core
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - opentelemetry-exporter-gcp-trace
+    - opentelemetry-instrumentation-flask
+    - opentelemetry-instrumentation-jinja2
+    - opentelemetry-instrumentation-requests
+    - opentelemetry-propagator-gcp
+    - opentelemetry-sdk
+    - postgresql
+    - pyjwt
+    - requests
+    - spring-boot-maven-plugin
+    - spring-boot-starter
+    - spring-boot-starter-actuator
+    - spring-boot-starter-data-jpa
+    - spring-boot-starter-log4j2
+    - spring-boot-starter-logging
+    - spring-boot-starter-parent
+    - spring-boot-starter-web
+    - spring-cloud-dependencies
+    - spring-cloud-gcp-dependencies
+    - spring-cloud-gcp-starter
+    - spring-cloud-gcp-starter-trace
+    - urllib3
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/frontend/static/scripts/index.js,
+    .github/workflows/ui-tests/cypress/support/index.js, src/accounts/accounts-db/initdb/1-load-testdata.sh, src/accounts/contacts/__init__.py'
+  setup_and_usage:
+  - 'Interactive quickstart (GKE): The following button opens up an interactive tutorial showing how to deploy Bank
+    of Anthos in GKE:'
+  - 'Interactive quickstart (GKE): [](https://ssh.cloud.google.com/cloudshell/editor?show=ide&cloudshell_git_repo=https://github.com/GoogleCloudPlatform/bank-of-anthos&cloudshell_workspace=.&cloudshell_tutorial=extras/cloudshell/tutorial.md)'
+  - 'Quickstart (GKE): 1. Ensure you have the following requirements:'
+  - 'Quickstart (GKE): - Google Cloud project.'
+  - 'Quickstart (GKE): - Shell environment with gcloud, git, and kubectl.'
+  - 'Quickstart (GKE): 2. Clone the repository.'
+  - 'Quickstart (GKE): git clone https://github.com/GoogleCloudPlatform/bank-of-anthos'
+  - 'Quickstart (GKE): 3. Set the Google Cloud project and region and ensure the Google Kubernetes Engine API is
+    enabled.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bank-of-anthos/blob/main/README.md
+  path: README.md
+  blob_sha: f81893fd6a40d9d53e04f6d3d000adf82a9a433d
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 705609e302035e6ef2a21c7318b367ceb365fbe2
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 87eb8b053d7e6764b1a2c95e307367b0d9137c56
+  retrieved: true
+- type: manifest
+  path: src/frontend/Dockerfile
+  blob_sha: 54865e095368fd837b430565ff083e12ec1639c5
+  retrieved: true
+- type: manifest
+  path: src/frontend/pyproject.toml
+  blob_sha: d3c0828e9b00442419a9498106179994ea158e39
+  retrieved: true
+- type: manifest
+  path: src/ledgermonolith/pom.xml
+  blob_sha: 8e7e25794a6e3657555b77be37fdd9546cd5a2de
+  retrieved: true
+- type: manifest
+  path: src/loadgenerator/Dockerfile
+  blob_sha: 54137fa86ae059ab6cf4757d96ac4f6737d37542
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 169301
+    Python: 126703
+    HCL: 63503
+    HTML: 54082
+    Shell: 37425
+    CSS: 14789
+    Dockerfile: 7977
+    JavaScript: 6378
+    Makefile: 4307
+- type: Git tree
+  status: captured
+  sha: 6ffee2b6fb4ddbb48b22fada80eb57d4d3069109
+  truncated: false
+- type: source_file
+  path: src/frontend/static/scripts/index.js
+  blob_sha: 4ec043974e246b00893e4192f76538124e73da76
+  retrieved: true
+- type: source_file
+  path: .github/workflows/ui-tests/cypress/support/index.js
+  blob_sha: a492a79ee7aae589dca46cecca89de33dd7383dd
+  retrieved: true
+- type: source_file
+  path: src/accounts/accounts-db/initdb/1-load-testdata.sh
+  blob_sha: a347afbd76ba800e1b11bc566de08f0cd01427cf
+  retrieved: true
+- type: source_file
+  path: src/accounts/contacts/__init__.py
+  blob_sha: 6913f02e364263186c2e097b1e3690d55fb04155
+  retrieved: true

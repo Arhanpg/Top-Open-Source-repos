@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:55:28+00:00'
+evidence_fingerprint: 8acc8d8325eb0bfbfca5f696d1128598195bb6136540cd7d775f472c1cb6a57b
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/atlearn
+  repository_id: 542218759
+  url: https://github.com/awslabs/atlearn
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-01T18:42:42Z'
+  stars: 10
+  readme_url: https://github.com/awslabs/atlearn/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 45112a2c42cf30437b4e54a4aec758fef6f77a7d
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - ATLearn/__init__.py
+  - ATLearn/algorithms/__init__.py
+  - ATLearn/algorithms/BaseTL.py
+  - ATLearn/algorithms/DTL_image_classification.py
+  repository_tree:
+    status: captured
+    sha: 7f535ff3fdc4215830f9cfe953d81ad48457103d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ATLearn is a Transfer Learning toolkit that supports easy model building on top of the pre-trained models.
+    It provides a set of APIs that enable users to load pre-trained models, build and train their customized transfer
+    learning models, and export the models for inference and deployment.
+  why_used: ATLearn is a Transfer Learning toolkit that supports easy model building on top of the pre-trained models.
+    It provides a set of APIs that enable users to load pre-trained models, build and train their customized transfer
+    learning models, and export the models for inference and deployment.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ATLearn/__init__.py,
+    ATLearn/algorithms/__init__.py, ATLearn/algorithms/BaseTL.py, ATLearn/algorithms/DTL_image_classification.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/atlearn/blob/main/README.md
+  path: README.md
+  blob_sha: 45112a2c42cf30437b4e54a4aec758fef6f77a7d
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 432846ba05e0cf4d4f86ec44f606e5a45ccc35a2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 313682
+- type: Git tree
+  status: captured
+  sha: 7f535ff3fdc4215830f9cfe953d81ad48457103d
+  truncated: false
+- type: source_file
+  path: ATLearn/__init__.py
+  blob_sha: 2ee345f0c10dea7a81e0a5cb2d94ea69faf7827d
+  retrieved: true
+- type: source_file
+  path: ATLearn/algorithms/__init__.py
+  blob_sha: 5d3464b7ad8f47689e69d6f90f6e884ab6ecddab
+  retrieved: true
+- type: source_file
+  path: ATLearn/algorithms/BaseTL.py
+  blob_sha: bf05bc6c1404a0390ef32c3142e2fdf0356ec098
+  retrieved: true
+- type: source_file
+  path: ATLearn/algorithms/DTL_image_classification.py
+  blob_sha: bd6b5b8913970fbd60e7d2006cf87f4cc9dba29b
+  retrieved: true

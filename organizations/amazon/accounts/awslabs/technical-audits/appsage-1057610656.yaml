@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:40:36+00:00'
+evidence_fingerprint: d2f2f7e1ca9541c8a4af8c917ac7143b2a6a813ac7231a177e41422c9beeb4fd
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/appsage
+  repository_id: 1057610656
+  url: https://github.com/awslabs/appsage
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T08:12:33Z'
+  stars: 2
+  readme_url: https://github.com/awslabs/appsage/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9ed80bf2c592e9a1e0adebb0b83d7b2afb210c99
+  manifest_paths:
+  - src/AppSage.VSCodeExtension/package.json
+  source_files_inspected:
+  - src/AppSage.VSCodeExtension/src/handlers/chart/components/index.ts
+  - src/AppSage.VSCodeExtension/src/handlers/chart/index.ts
+  - src/AppSage.VSCodeExtension/src/handlers/chart/providers/index.ts
+  - src/AppSage.VSCodeExtension/src/handlers/chart/types/index.ts
+  repository_tree:
+    status: captured
+    sha: 0e3bed1a0d00de0d5b78778b5083a0756a5160b5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AppSage is a comprehensive software analysis and visualization platform that helps developers understand
+    and analyze their codebases through metrics, documentation generation, and interactive visualizations.
+  why_used: AppSage is a comprehensive software analysis and visualization platform that helps developers understand
+    and analyze their codebases through metrics, documentation generation, and interactive visualizations.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - JavaScript
+    - HTML
+    - TypeScript
+    - PowerShell
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - '@types/vscode'
+    - cytoscape
+    - cytoscape-cose-bilkent
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AppSage.VSCodeExtension/src/handlers/chart/components/index.ts,
+    src/AppSage.VSCodeExtension/src/handlers/chart/index.ts, src/AppSage.VSCodeExtension/src/handlers/chart/providers/index.ts,
+    src/AppSage.VSCodeExtension/src/handlers/chart/types/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/appsage/blob/main/README.md
+  path: README.md
+  blob_sha: 9ed80bf2c592e9a1e0adebb0b83d7b2afb210c99
+  retrieved: true
+- type: manifest
+  path: src/AppSage.VSCodeExtension/package.json
+  blob_sha: f3301b41fce930559a5024b981f1f16292f545b9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 745029
+    JavaScript: 217374
+    HTML: 197383
+    TypeScript: 110100
+    PowerShell: 37649
+    CSS: 28967
+- type: Git tree
+  status: captured
+  sha: 0e3bed1a0d00de0d5b78778b5083a0756a5160b5
+  truncated: false
+- type: source_file
+  path: src/AppSage.VSCodeExtension/src/handlers/chart/components/index.ts
+  blob_sha: 720ef27944bd64c7cdb25f394eb942aa97459811
+  retrieved: true
+- type: source_file
+  path: src/AppSage.VSCodeExtension/src/handlers/chart/index.ts
+  blob_sha: ed04a4363949ef5cc2f1da62f7eeea3eb58ac382
+  retrieved: true
+- type: source_file
+  path: src/AppSage.VSCodeExtension/src/handlers/chart/providers/index.ts
+  blob_sha: cbb2613cdf4f89e27878d8af9987772e453672bb
+  retrieved: true
+- type: source_file
+  path: src/AppSage.VSCodeExtension/src/handlers/chart/types/index.ts
+  blob_sha: 88eac5df844ef9d812b7147615fe0306630617c5
+  retrieved: true

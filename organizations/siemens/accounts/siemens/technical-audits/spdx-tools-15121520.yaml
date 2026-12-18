@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:36:56+00:00'
+evidence_fingerprint: d62606c94ce16eed6f9ea1ed726d78116e936d77b48b0be274451542f25b6bef
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/spdx-tools
+  repository_id: 15121520
+  url: https://github.com/siemens/spdx-tools
+  description: Tools to support the SPDX Standard
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2013-12-09T19:16:29Z'
+  stars: 0
+  readme_url: https://github.com/siemens/spdx-tools/blob/master/README.txt
+  readme_path: README.txt
+  readme_sha: 3c3d6855266a169375fcd049a05e9921afdb1d88
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/org/spdx/tools/Main.java
+  - src/org/spdx/compare/AbstractFileCompareSheet.java
+  - src/org/spdx/compare/CompareTemplateOutputHandler.java
+  - src/org/spdx/compare/CreatorSheet.java
+  repository_tree:
+    status: captured
+    sha: 550f8dc4eeba94dafcbda2e26202a76ffbd551dc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Usage ===== java -jar spdx-tools-jar-with-dependencies.jar
+  why_used: Tools to support the SPDX Standard
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - antlr
+    - arq
+    - builder
+    - commons-lang3
+    - guava
+    - htmlparser
+    - java-rdfa
+    - jena
+    - jsoup
+    - junit
+    - log4j
+    - maven-assembly-plugin
+    - maven-compiler-plugin
+    - maven-javadoc-plugin
+    - maven-resources-plugin
+    - maven-source-plugin
+    - opencsv
+    - poi
+    - poi-ooxml
+    - saxon
+    - slf4j-api
+    - slf4j-log4j12
+    - spdx-tools
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/org/spdx/tools/Main.java,
+    src/org/spdx/compare/AbstractFileCompareSheet.java, src/org/spdx/compare/CompareTemplateOutputHandler.java,
+    src/org/spdx/compare/CreatorSheet.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/spdx-tools/blob/master/README.txt
+  path: README.txt
+  blob_sha: 3c3d6855266a169375fcd049a05e9921afdb1d88
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: b8ea252c3380bd56d3f2605e172723dba1a68f99
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 550f8dc4eeba94dafcbda2e26202a76ffbd551dc
+  truncated: false
+- type: source_file
+  path: src/org/spdx/tools/Main.java
+  blob_sha: 383d630248e94f26f944c17ea4016e02d48f8d43
+  retrieved: true
+- type: source_file
+  path: src/org/spdx/compare/AbstractFileCompareSheet.java
+  blob_sha: a7d08801ad8759e0b94d5595d1b1a7f065328ee6
+  retrieved: true
+- type: source_file
+  path: src/org/spdx/compare/CompareTemplateOutputHandler.java
+  blob_sha: 6ec5ab09bb61107b8e49dc121ebb32a1f59154c7
+  retrieved: true
+- type: source_file
+  path: src/org/spdx/compare/CreatorSheet.java
+  blob_sha: 604f872b70a69314379ff6890e76bf7cb61843a2
+  retrieved: true

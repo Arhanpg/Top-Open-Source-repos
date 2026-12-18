@@ -1,0 +1,177 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:33:35+00:00'
+evidence_fingerprint: abc4bcbc800a88ba8db93bb3e79e006ca9efcad5b7da2e04823784dc95d6f4c8
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureAIGovernance
+  repository_id: 1200875605
+  url: https://github.com/Azure/AzureAIGovernance
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-01T03:47:20Z'
+  stars: 1
+  readme_url: https://github.com/Azure/AzureAIGovernance/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dfb9852d498fdac487c35d0c2681af71ab2baad8
+  manifest_paths:
+  - azureml-integration-with-agents/mlflow-model/requirements.txt
+  source_files_inspected:
+  - monitor_deployment.py
+  repository_tree:
+    status: captured
+    sha: 20472b7fe15a5985422ae5b32b9add351db6579b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The following solution accelerators are currently available in this repository.
+  why_used: The following solution accelerators are currently available in this repository.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Bicep
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - adal
+    - annotated-types
+    - applicationinsights
+    - arch
+    - argcomplete
+    - asttokens
+    - attrs
+    - azure-common
+    - azure-core
+    - azure-graphrbac
+    - azure-identity
+    - azure-mgmt-authorization
+    - azure-mgmt-containerregistry
+    - azure-mgmt-core
+    - azure-mgmt-keyvault
+    - azure-mgmt-network
+    - azure-mgmt-resource
+    - azure-mgmt-storage
+    - azure-storage-blob
+    - azure-storage-queue
+    - azureml-automl-core
+    - azureml-automl-runtime
+    - azureml-core
+    - azureml-dataprep
+    - azureml-dataprep-native
+    - azureml-dataprep-rslex
+    - azureml-dataset-runtime
+    - azureml-defaults
+    - azureml-inference-server-http
+    - azureml-interpret
+    - azureml-mlflow
+    - azureml-pipeline-core
+    - azureml-responsibleai
+    - azureml-telemetry
+    - azureml-train-automl
+    - azureml-train-automl-client
+    - azureml-train-automl-runtime
+    - azureml-train-core
+    - azureml-train-restclients-hyperdrive
+    - azureml-training-tabular
+    - backports-tempfile
+    - backports-weakref
+    - bcrypt
+    - blinker
+    - bokeh
+    - cachetools
+    - certifi
+    - cffi
+    - charset-normalizer
+    - cmdstanpy
+    - coloredlogs
+    - comm
+    - contextlib2
+    - contourpy
+    - convertdate
+    - cryptography
+    - cycler
+    - cython
+    - dask
+    - databricks-sdk
+    - dataclasses
+    - debugpy
+    - decorator
+    - deprecated
+    - dice-ml
+    - dill
+    - distributed
+    - distro
+    - docker
+    - dotnetcore2
+    - econml
+    - entrypoints
+    - ephem
+    - erroranalysis
+    - exceptiongroup
+    - executing
+    - fairlearn
+    - fire
+    - flask
+    - flask-cors
+    - flatbuffers
+    - fonttools
+    - fsspec
+    - fusepy
+    - gensim
+    - gitdb
+    - gitpython
+    - google-api-core
+    - google-auth
+    - googleapis-common-protos
+    - gunicorn
+    - humanfriendly
+    - idna
+    - importlib-metadata
+    - importlib-resources
+    - inference-schema
+    - interpret-community
+    - interpret-core
+    - ipykernel
+    - ipython
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: monitor_deployment.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureAIGovernance/blob/main/README.md
+  path: README.md
+  blob_sha: dfb9852d498fdac487c35d0c2681af71ab2baad8
+  retrieved: true
+- type: manifest
+  path: azureml-integration-with-agents/mlflow-model/requirements.txt
+  blob_sha: 43751940cb76ea2e8a6405ebe7b76cd2bc27c24f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 76792
+    Bicep: 4090
+    Python: 2153
+- type: Git tree
+  status: captured
+  sha: 20472b7fe15a5985422ae5b32b9add351db6579b
+  truncated: false
+- type: source_file
+  path: monitor_deployment.py
+  blob_sha: 268e14718695a16bf83fa0ad31f006f45fd3e88e
+  retrieved: true

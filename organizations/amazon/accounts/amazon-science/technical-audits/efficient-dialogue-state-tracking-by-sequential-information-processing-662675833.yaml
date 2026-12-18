@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:44:52+00:00'
+evidence_fingerprint: b392a94c7df69d906c40f7979aef2eff44b4ded62be23e7cfcd9721989d547bd
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/efficient-dialogue-state-tracking-by-sequential-information-processing
+  repository_id: 662675833
+  url: https://github.com/amazon-science/efficient-dialogue-state-tracking-by-sequential-information-processing
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-21T19:50:38Z'
+  stars: 9
+  readme_url: https://github.com/amazon-science/efficient-dialogue-state-tracking-by-sequential-information-processing/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 41072e2ee37a40a2bd8892463d15665de9acab4d
+  manifest_paths:
+  - makefile
+  - pyproject.toml
+  source_files_inspected:
+  - src/callbacks.py
+  - src/data/datamodule.py
+  - src/data/dataset.py
+  - src/data/serializers.py
+  repository_tree:
+    status: captured
+    sha: d26a3de209384efc00d066c5a76ee95032a3bffa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the code used for the paper titled Diable: Efficient Dialogue State Tracking
+    as Operations on Tables.'
+  why_used: 'This repository contains the code used for the paper titled Diable: Efficient Dialogue State Tracking
+    as Operations on Tables.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - Glances
+    - accelerate
+    - bitsandbytes
+    - black
+    - datasets
+    - deepdiff
+    - deepspeed
+    - dvc
+    - dvc-gdrive
+    - fairscale
+    - flake8
+    - fuzzywuzzy
+    - hydra-colorlog
+    - hydra-core
+    - ipykernel
+    - ipywidgets
+    - isort
+    - matplotlib
+    - more-itertools
+    - nbqa
+    - nltk
+    - numba
+    - numpy
+    - openpyxl
+    - pandas
+    - parse
+    - polars
+    - polyfuzz
+    - pytest
+    - python-Levenshtein
+    - pytorch-lightning
+    - rich
+    - sagemaker
+    - scikit-learn
+    - seaborn
+    - sentence-transformers
+    - srsly
+    - swifter
+    - toml
+    - torch
+    - torch-optimizer
+    - torchmetrics
+    - tqdm
+    - transformers
+    - wandb
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/callbacks.py,
+    src/data/datamodule.py, src/data/dataset.py, src/data/serializers.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/efficient-dialogue-state-tracking-by-sequential-information-processing/blob/main/README.md
+  path: README.md
+  blob_sha: 41072e2ee37a40a2bd8892463d15665de9acab4d
+  retrieved: true
+- type: manifest
+  path: makefile
+  blob_sha: 957ef3f12d1e3e7fd87c84a9325b8eb102830c9b
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 05abdf75f770f474596bf532d87e5d9aeed644f2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 132286
+    Shell: 10581
+    Makefile: 599
+- type: Git tree
+  status: captured
+  sha: d26a3de209384efc00d066c5a76ee95032a3bffa
+  truncated: false
+- type: source_file
+  path: src/callbacks.py
+  blob_sha: 0cdcf72762670629b66c088f10217e1eb73c95ec
+  retrieved: true
+- type: source_file
+  path: src/data/datamodule.py
+  blob_sha: f453d943752024f80d9311f6b1e833b132f5ed4f
+  retrieved: true
+- type: source_file
+  path: src/data/dataset.py
+  blob_sha: 5204f8b2f548ad95956c29c68d49ea6c8b269fe6
+  retrieved: true
+- type: source_file
+  path: src/data/serializers.py
+  blob_sha: 9dade91c5c690c223899a03256e46640653cc000
+  retrieved: true

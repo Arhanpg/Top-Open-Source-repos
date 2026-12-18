@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:42:24+00:00'
+evidence_fingerprint: 01dfcb126217e4ad3d6a32fde5ea935b2e32099af2e2613557bbd203dd3aa414
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/earth-forecasting-transformer
+  repository_id: 535872974
+  url: https://github.com/amazon-science/earth-forecasting-transformer
+  description: Official implementation of Earthformer
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-16T05:55:00Z'
+  stars: 479
+  readme_url: https://github.com/amazon-science/earth-forecasting-transformer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fbb377c9f8f4e4ff890c23f5e171ad998dd43c8c
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - src/earthformer/__init__.py
+  - src/earthformer/baselines/persistence.py
+  - src/earthformer/config.py
+  repository_tree:
+    status: captured
+    sha: bd69bb351dbaaecb35615bc81e89c74a154729d8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: By Zhihan Gao, Xingjian Shi, Hao Wang, Yi Zhu, Yuyang Wang, Mu Li, Dit-Yan Yeung.
+  why_used: Official implementation of Earthformer
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/earthformer/__init__.py,
+    src/earthformer/baselines/__init__.py, src/earthformer/baselines/persistence.py, src/earthformer/config.py'
+  setup_and_usage:
+  - 'Installation: We recommend managing the environment through Anaconda.'
+  - 'Installation: First, find out where CUDA is installed on your machine. It is usually under /usr/local/cuda
+    or /opt/cuda.'
+  - 'Installation: Next, check which version of CUDA you have installed on your machine:'
+  - 'Installation: Then, create a new conda environment:'
+  - 'Installation: conda create -n earthformer python=3.9'
+  - 'Installation: conda activate earthformer'
+  - 'Installation: Lastly, install dependencies. For example, if you have CUDA 11.6 installed under /usr/local/cuda,
+    run:'
+  - 'Installation: python3 -m pip install torch==1.12.1+cu116 torchvision==0.13.1+cu116 -f https://download.pytorch.org/whl/torch_stable.html'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/earth-forecasting-transformer/blob/main/README.md
+  path: README.md
+  blob_sha: fbb377c9f8f4e4ff890c23f5e171ad998dd43c8c
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 133be1d55c3cd5f79e13ea73ecbefd107f1c84d9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 15870877
+    Python: 6096670
+- type: Git tree
+  status: captured
+  sha: bd69bb351dbaaecb35615bc81e89c74a154729d8
+  truncated: false
+- type: source_file
+  path: src/earthformer/__init__.py
+  blob_sha: 511a34654d6aa1598a521f262c2c39e2c5adc922
+  retrieved: true
+- type: source_file
+  path: src/earthformer/baselines/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/earthformer/baselines/persistence.py
+  blob_sha: 631965480e95921de635b85fd59d38166d3c6d0d
+  retrieved: true
+- type: source_file
+  path: src/earthformer/config.py
+  blob_sha: ba02a95e2bbea5951c544cbdc348683376b7e40a
+  retrieved: true

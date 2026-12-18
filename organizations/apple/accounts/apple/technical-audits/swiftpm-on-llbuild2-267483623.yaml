@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:40:52+00:00'
+evidence_fingerprint: e37455d60a85f1d045c56a0132d6a025722d730453315045fb10b05f49fbde0f
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swiftpm-on-llbuild2
+  repository_id: 267483623
+  url: https://github.com/apple/swiftpm-on-llbuild2
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-04-02T07:59:08Z'
+  stars: 41
+  readme_url: https://github.com/apple/swiftpm-on-llbuild2/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 866b1498b81041bf67507b48f80d22bc432d2b3f
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - Sources/LLBSwiftBuild/BuildSystemDelegate.swift
+  - Sources/LLBSwiftBuild/Functions/BuildFunction.swift
+  - Sources/LLBSwiftBuild/Functions/ManifestLoader.swift
+  repository_tree:
+    status: captured
+    sha: 44e276eeb13337856474d291ceb4a41f1aff7de9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository will contain SwiftPM build rules written on top of the experimental llbuild2 project.
+  why_used: This repository will contain SwiftPM build rules written on top of the experimental llbuild2 project.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/LLBSwiftBuild/BuildSystemDelegate.swift,
+    Sources/LLBSwiftBuild/Functions/BuildFunction.swift, Sources/LLBSwiftBuild/Functions/ManifestLoader.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swiftpm-on-llbuild2/blob/main/README.md
+  path: README.md
+  blob_sha: 866b1498b81041bf67507b48f80d22bc432d2b3f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 73763
+    Shell: 430
+- type: Git tree
+  status: captured
+  sha: 44e276eeb13337856474d291ceb4a41f1aff7de9
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 20379047145337663fde6220e8c69cdf4ed87980
+  retrieved: true
+- type: source_file
+  path: Sources/LLBSwiftBuild/BuildSystemDelegate.swift
+  blob_sha: 485cae09189ef8229c3e412b590ec8ef6850b9b5
+  retrieved: true
+- type: source_file
+  path: Sources/LLBSwiftBuild/Functions/BuildFunction.swift
+  blob_sha: 61aba1d4fe674a19549870cec2ef205c59c1df65
+  retrieved: true
+- type: source_file
+  path: Sources/LLBSwiftBuild/Functions/ManifestLoader.swift
+  blob_sha: c6eff7daf56e00e6de84ff9051c4979127dc949b
+  retrieved: true

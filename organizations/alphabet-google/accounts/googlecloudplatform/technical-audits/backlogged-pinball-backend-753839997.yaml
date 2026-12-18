@@ -1,0 +1,254 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:39:48+00:00'
+evidence_fingerprint: eac4d1b716b322f5f92b31004627de52c900b027914bae622bd2209f0d31f2b9
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/backlogged-pinball-backend
+  repository_id: 753839997
+  url: https://github.com/GoogleCloudPlatform/backlogged-pinball-backend
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-24T03:08:53Z'
+  stars: 7
+  readme_url: https://github.com/GoogleCloudPlatform/backlogged-pinball-backend/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 822c9188a93ac26c02dddbe6237c25d4007fd7b9
+  manifest_paths:
+  - armor-up-api/package.json
+  - baseline/requirements.txt
+  - game-advisor/Dockerfile
+  - game-advisor/package.json
+  - ollama/Dockerfile
+  - pinball-frontend/package.json
+  source_files_inspected:
+  - armor-up-api/src/index.ts
+  - game-advisor/src/index.ts
+  - pinball-frontend-2025/svelte/src/lib/index.js
+  - baseline/main.py
+  repository_tree:
+    status: captured
+    sha: 4bb9ff64b8d3002ecbfdbade3fb52c109b89c0c0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains backend code and configuration for the Backlogged Pinball demo.
+  why_used: This repository contains backend code and configuration for the Backlogged Pinball demo.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Svelte
+    - JavaScript
+    - Python
+    - HTML
+    - Go
+    - CSS
+    - Dockerfile
+    - C#
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@genkit-ai/ai'
+    - '@genkit-ai/core'
+    - '@genkit-ai/dotprompt'
+    - '@genkit-ai/express'
+    - '@genkit-ai/flow'
+    - '@genkit-ai/vertexai'
+    - '@google-cloud/firestore'
+    - '@google-cloud/pubsub'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - abort-controller
+    - accepts
+    - agent-base
+    - ansi-regex
+    - ansi-styles
+    - array-flatten
+    - arrify
+    - async-retry
+    - asynckit
+    - autoprefixer
+    - axios
+    - base64-js
+    - bignumber.js
+    - body-parser
+    - buffer-equal-constant-time
+    - bytes
+    - call-bind
+    - cliui
+    - color-convert
+    - color-name
+    - combined-stream
+    - content-disposition
+    - content-type
+    - cookie
+    - cookie-signature
+    - debug
+    - define-data-property
+    - delayed-stream
+    - depd
+    - destroy
+    - duplexify
+    - ecdsa-sig-formatter
+    - ee-first
+    - emoji-regex
+    - encodeurl
+    - end-of-stream
+    - es-define-property
+    - es-errors
+    - escalade
+    - escape-html
+    - eslint
+    - eslint-config-next
+    - etag
+    - event-target-shim
+    - express
+    - extend
+    - farmhash-modern
+    - fast-deep-equal
+    - fast-xml-parser
+    - faye-websocket
+    - finalhandler
+    - firebase
+    - firebase-admin
+    - flask
+    - form-data
+    - forwarded
+    - fresh
+    - function-bind
+    - functional-red-black-tree
+    - gaxios
+    - gcp-metadata
+    - genkit
+    - genkit-cli
+    - genkitx-ollama
+    - get-caller-file
+    - get-intrinsic
+    - globals
+    - google-auth-library
+    - google-gax
+    - gopd
+    - gtoken
+    - gts
+    - has-property-descriptors
+    - has-proto
+    - has-symbols
+    - hasown
+    - html-entities
+    - http-errors
+    - http-parser-js
+    - http-proxy-agent
+    - https-proxy-agent
+    - iconv-lite
+    - inherits
+    - ipaddr.js
+    - is-fullwidth-code-point
+    - is-stream
+    - jose
+    - json-bigint
+    - jsonwebtoken
+    - jwa
+    - jwks-rsa
+    - jws
+    - limiter
+    - lodash.camelcase
+    - lodash.clonedeep
+    - lodash.includes
+    - lodash.isboolean
+    - lodash.isinteger
+    - lodash.isnumber
+    - lodash.isplainobject
+    - lodash.isstring
+    - lodash.once
+    - long
+    - lru-cache
+    - lru-memoizer
+    - next
+    - nodemon
+    - postcss
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: armor-up-api/src/index.ts,
+    game-advisor/src/index.ts, pinball-frontend-2025/svelte/src/lib/index.js, baseline/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/backlogged-pinball-backend/blob/main/README.md
+  path: README.md
+  blob_sha: 822c9188a93ac26c02dddbe6237c25d4007fd7b9
+  retrieved: true
+- type: manifest
+  path: armor-up-api/package.json
+  blob_sha: 5a1994563c4dd371ed1d515e80a4a615a000b6b8
+  retrieved: true
+- type: manifest
+  path: baseline/requirements.txt
+  blob_sha: e5deb87568c83dfe96bfebd9bbfdeb36d3366bb4
+  retrieved: true
+- type: manifest
+  path: game-advisor/Dockerfile
+  blob_sha: 732ffa8bae14b3091a1bd751d4377c370adb435f
+  retrieved: true
+- type: manifest
+  path: game-advisor/package.json
+  blob_sha: 9b8c028aaba67e305f38e0920b4a5a5156fe4cb5
+  retrieved: true
+- type: manifest
+  path: ollama/Dockerfile
+  blob_sha: 454e85323af85fe8b1272f7c8445ff37d82f5835
+  retrieved: true
+- type: manifest
+  path: pinball-frontend/package.json
+  blob_sha: a43e62cbdf6910e1aa474d6a81b10835a5e6dc0c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 49750
+    Svelte: 17849
+    JavaScript: 14914
+    Python: 11420
+    HTML: 7848
+    Go: 7632
+    CSS: 4461
+    Dockerfile: 1992
+    C#: 1660
+    Shell: 1527
+- type: Git tree
+  status: captured
+  sha: 4bb9ff64b8d3002ecbfdbade3fb52c109b89c0c0
+  truncated: false
+- type: source_file
+  path: armor-up-api/src/index.ts
+  blob_sha: ebe8e98fb93175132159b41963c6fc98b3dd0169
+  retrieved: true
+- type: source_file
+  path: game-advisor/src/index.ts
+  blob_sha: 410190fa6901714e1dff59c9599e9236998a724c
+  retrieved: true
+- type: source_file
+  path: pinball-frontend-2025/svelte/src/lib/index.js
+  blob_sha: 856f2b6c38aec1085db88189bcf492dbb49a1c45
+  retrieved: true
+- type: source_file
+  path: baseline/main.py
+  blob_sha: 2e6e9095af14ce234987e57d00b5543d400c1121
+  retrieved: true

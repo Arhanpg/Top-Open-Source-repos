@@ -1,0 +1,268 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:42:01+00:00'
+evidence_fingerprint: 175b3eb827da254e0fec4e76511cb6f3c41f482af29fa44c648847c1945ebd7a
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/caelus
+  repository_id: 409559324
+  url: https://github.com/Tencent/caelus
+  description: Set of Kubernetes solutions for reusing idle resources of nodes by running extra batch jobs
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-22T11:29:31Z'
+  stars: 369
+  readme_url: https://github.com/Tencent/caelus/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 21faf16aaf3c40ba9aade6d399684ba63e29c25b
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - hack/Dockerfile
+  - contrib/lighthouse-plugin/go.mod
+  - contrib/lighthouse-plugin/Makefile
+  - contrib/lighthouse/go.mod
+  source_files_inspected:
+  - cmd/caelus/app/api.go
+  - cmd/caelus/app/server.go
+  - cmd/caelus/caelus.go
+  - cmd/caelus/context/context.go
+  repository_tree:
+    status: captured
+    sha: c2974a85aba23d3ab448aa0d4664233af598dcd1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Caelus is a set of Kubernetes solutions for reusing idle resources of nodes by running extra batch jobs,
+    these resources come from the underutilization of online jobs, especially during low traffic periods. To make
+    batch jobs compatible with online jobs, caelus dynamically manages multiple resource isolation mechanisms and
+    also checks abnormalities of various metrics. Batch jobs will be throttled or even killed if interference detected.
+  why_used: Set of Kubernetes solutions for reusing idle resources of nodes by running extra batch jobs
+  core_features:
+  - name: Collect various metrics, including node resources, cgroup resources and online jobs latency
+    description: Collect various metrics, including node resources, cgroup resources and online jobs latency
+    evidence:
+    - README.md#Features
+  - name: Batch jobs could be running on YARN or Kubernetes
+    description: Batch jobs could be running on YARN or Kubernetes
+    evidence:
+    - README.md#Features
+  - name: Predict total resource usages of the node, including online jobs and kernel modules, such as slab
+    description: Predict total resource usages of the node, including online jobs and kernel modules, such as slab
+    evidence:
+    - README.md#Features
+  - name: Dynamically manage multiple resource isolation mechanisms, such as CPU, memory, and disk space
+    description: Dynamically manage multiple resource isolation mechanisms, such as CPU, memory, and disk space
+    evidence:
+    - README.md#Features
+  - name: Dynamically check abnormalities of various metrics, such as CPU usage or online jobs latency
+    description: Dynamically check abnormalities of various metrics, such as CPU usage or online jobs latency
+    evidence:
+    - README.md#Features
+  - name: Throttle or even kill batch jobs when resource pressure or latency spike detected
+    description: Throttle or even kill batch jobs when resource pressure or latency spike detected
+    evidence:
+    - README.md#Features
+  - name: Prometheus metrics supported
+    description: Prometheus metrics supported
+    evidence:
+    - README.md#Features
+  - name: Alarm supported
+    description: Alarm supported
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Knetic/govaluate
+    - github.com/Microsoft/go-winio
+    - github.com/Microsoft/hcsshim
+    - github.com/Sirupsen/logrus
+    - github.com/StackExchange/wmi
+    - github.com/VividCortex/ewma
+    - github.com/beorn7/perks
+    - github.com/blang/semver
+    - github.com/blang/semver/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/checkpoint-restore/go-criu/v5
+    - github.com/chenchun/ipset
+    - github.com/cilium/ebpf
+    - github.com/containerd/cgroups
+    - github.com/containerd/console
+    - github.com/containerd/containerd
+    - github.com/containerd/continuity
+    - github.com/coreos/go-systemd/v22
+    - github.com/cyphar/filepath-securejoin
+    - github.com/davecgh/go-spew
+    - github.com/docker/distribution
+    - github.com/docker/docker
+    - github.com/docker/engine-api
+    - github.com/docker/go-connections
+    - github.com/docker/go-units
+    - github.com/emicklei/go-restful
+    - github.com/emicklei/go-restful/v3
+    - github.com/euank/go-kmsg-parser
+    - github.com/evanphx/json-patch
+    - github.com/fatih/structs
+    - github.com/fsnotify/fsnotify
+    - github.com/go-logr/logr
+    - github.com/go-ole/go-ole
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/godbus/dbus/v5
+    - github.com/gogo/protobuf
+    - github.com/golang/protobuf
+    - github.com/google/cadvisor
+    - github.com/google/gnostic
+    - github.com/google/go-cmp
+    - github.com/google/gofuzz
+    - github.com/google/uuid
+    - github.com/gorilla/mux
+    - github.com/guillermo/go.procmeminfo
+    - github.com/imdario/mergo
+    - github.com/inconshreveable/mousetrap
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/karrick/godirwalk
+    - github.com/mYmNeo/version
+    - github.com/mailru/easyjson
+    - github.com/matttproud/golang_protobuf_extensions
+    - github.com/mindprince/gonvml
+    - github.com/mistifyio/go-zfs
+    - github.com/moby/sys/mountinfo
+    - github.com/moby/term
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/morikuni/aec
+    - github.com/mrunalp/fileutils
+    - github.com/munnerz/goautoneg
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/opencontainers/runc
+    - github.com/opencontainers/runtime-spec
+    - github.com/opencontainers/selinux
+    - github.com/parnurzeal/gorequest
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/seccomp/libseccomp-golang
+    - github.com/shirou/gopsutil
+    - github.com/sirupsen/logrus
+    - github.com/smartystreets/goconvey
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - github.com/syndtr/gocapability
+    - github.com/vishvananda/netlink
+    - github.com/vishvananda/netns
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/appengine
+    - google.golang.org/protobuf
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - gotest.tools
+    - gotest.tools/v3
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/apiserver
+    - k8s.io/autoscaler/vertical-pod-autoscaler
+    - k8s.io/client-go
+    - k8s.io/component-base
+    - k8s.io/klog
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/kubernetes
+    - k8s.io/utils
+    - moul.io/http2curl
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/caelus/app/api.go,
+    cmd/caelus/app/server.go, cmd/caelus/caelus.go, cmd/caelus/context/context.go'
+  setup_and_usage:
+  - 'Usage: Find more usage at Tutorial.md. The project also have two attached tools:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/caelus/blob/master/README.md
+  path: README.md
+  blob_sha: 21faf16aaf3c40ba9aade6d399684ba63e29c25b
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: e5e51ff440b4d12842aac74fa88129527cb142b6
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 9ba713fc334aeb6c1c416fa91f780dad96c7c097
+  retrieved: true
+- type: manifest
+  path: hack/Dockerfile
+  blob_sha: c6b317f44db1c34bac5b84973464005daef3658f
+  retrieved: true
+- type: manifest
+  path: contrib/lighthouse-plugin/go.mod
+  blob_sha: a59291bf0810b5e30c8c4592bb16d45b91e6b99c
+  retrieved: true
+- type: manifest
+  path: contrib/lighthouse-plugin/Makefile
+  blob_sha: fbd4929a964c58bb922cb6bebb57e32489be4185
+  retrieved: true
+- type: manifest
+  path: contrib/lighthouse/go.mod
+  blob_sha: de833b1acbbd7724f88263fdff8609b10ada569e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 1023824
+    Shell: 20210
+    Dockerfile: 1811
+    Makefile: 828
+- type: Git tree
+  status: captured
+  sha: c2974a85aba23d3ab448aa0d4664233af598dcd1
+  truncated: false
+- type: source_file
+  path: cmd/caelus/app/api.go
+  blob_sha: 335fe7855bcf45408b1227222683613bbcaf3cb6
+  retrieved: true
+- type: source_file
+  path: cmd/caelus/app/server.go
+  blob_sha: 44330f144706965ce390a4209a5de08a6177b570
+  retrieved: true
+- type: source_file
+  path: cmd/caelus/caelus.go
+  blob_sha: 05eae0b3b76c07cc3d9bc27f3e5a9664544eef66
+  retrieved: true
+- type: source_file
+  path: cmd/caelus/context/context.go
+  blob_sha: 9452f2b443636f9170a9ab912d786f88f2d4774a
+  retrieved: true

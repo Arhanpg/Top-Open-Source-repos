@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:51:21+00:00'
+evidence_fingerprint: 12513882365ff3431b8fe24b73e7e1bb93b2192356a57a62003ddba8c537609c
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/ada_spark_tools
+  repository_id: 1322655094
+  url: https://github.com/NVIDIA/ada_spark_tools
+  description: Tools for the Ada/SPARK world
+  default_branch: main
+  license_spdx: GPL-3.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-19T10:40:26Z'
+  stars: 2
+  readme_url: https://github.com/NVIDIA/ada_spark_tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2638e0788b3f564e282dc18628d2f2f7a1afd6cf
+  manifest_paths:
+  - gpr_checker/Makefile
+  - gpr_checker/requirements.txt
+  - gpr_checker/gnatcheck-behaviour-analysis/Makefile
+  - gpr_checker/qualification/Makefile
+  - gpr_checker/test-gpr-lexer/Makefile
+  - gpr_checker/test-lkql-parser/Makefile
+  source_files_inspected:
+  - gpr_checker/pygpr/__init__.py
+  - gpr_checker/pygpr/adc_parser.py
+  - gpr_checker/pygpr/ast.py
+  - gpr_checker/pygpr/errors.py
+  repository_tree:
+    status: captured
+    sha: 6ec2df32febdbab05f09d504a09ce53ec906038f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier:
+    GPL-3.0-or-later -->'
+  why_used: Tools for the Ada/SPARK world
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    - Shell
+    - Ada
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gpr_checker/pygpr/__init__.py,
+    gpr_checker/pygpr/adc_parser.py, gpr_checker/pygpr/ast.py, gpr_checker/pygpr/errors.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: Vulnerability disclosure: SECURITY.md'
+  - 'Security: Do not file public issues for security reports.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/ada_spark_tools/blob/main/README.md
+  path: README.md
+  blob_sha: 2638e0788b3f564e282dc18628d2f2f7a1afd6cf
+  retrieved: true
+- type: manifest
+  path: gpr_checker/Makefile
+  blob_sha: de551eff7e5eb3e8ecc1550e54b211a7aae9303d
+  retrieved: true
+- type: manifest
+  path: gpr_checker/requirements.txt
+  blob_sha: b6640daabc8e7e3e56ab0c55da84f726a5478198
+  retrieved: true
+- type: manifest
+  path: gpr_checker/gnatcheck-behaviour-analysis/Makefile
+  blob_sha: 66dae0be7fc4b6f5d48ee61a6e9ee511b458b387
+  retrieved: true
+- type: manifest
+  path: gpr_checker/qualification/Makefile
+  blob_sha: 3690c471d937ce95d76ae2bfadf3b9c156e4cb3c
+  retrieved: true
+- type: manifest
+  path: gpr_checker/test-gpr-lexer/Makefile
+  blob_sha: a0929547fb934736860d3da8600573a988c47de2
+  retrieved: true
+- type: manifest
+  path: gpr_checker/test-lkql-parser/Makefile
+  blob_sha: 23198951c7f41cfff5a08fa13e5f0a1a3e036539
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 153913
+    Makefile: 8656
+    Shell: 1185
+    Ada: 252
+- type: Git tree
+  status: captured
+  sha: 6ec2df32febdbab05f09d504a09ce53ec906038f
+  truncated: false
+- type: source_file
+  path: gpr_checker/pygpr/__init__.py
+  blob_sha: f8396f0adb6504afd42e4ad9ab059421f8e692e9
+  retrieved: true
+- type: source_file
+  path: gpr_checker/pygpr/adc_parser.py
+  blob_sha: 66fa3b15158cf6228780f2a275992647259581ec
+  retrieved: true
+- type: source_file
+  path: gpr_checker/pygpr/ast.py
+  blob_sha: a9ddc2be02d14cbf4c04d3a672dd73b2ece00c16
+  retrieved: true
+- type: source_file
+  path: gpr_checker/pygpr/errors.py
+  blob_sha: 391f80b740c1b2b096eeb2f2a2784213cd37bf34
+  retrieved: true

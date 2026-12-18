@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-18T00:09:59+00:00
+Updated: 2026-12-18T08:58:28+00:00
 
 ## Status counts
 
-- evidence_only: 199
+- evidence_only: 209
 - manual_reviewed: 7
 
 ## Repository dossiers
@@ -24,15 +24,24 @@ Updated: 2026-12-18T00:09:59+00:00
 | angelspec-1309681855 | manual_reviewed | [angelspec-1309681855.md](angelspec-1309681855.md) | [angelspec-1309681855.yaml](angelspec-1309681855.yaml) |
 | anomalydetection-real-iad-823505979 | evidence_only | [anomalydetection-real-iad-823505979.md](anomalydetection-real-iad-823505979.md) | [anomalydetection-real-iad-823505979.yaml](anomalydetection-real-iad-823505979.yaml) |
 | apex-sql-project-1241975714 | evidence_only | [apex-sql-project-1241975714.md](apex-sql-project-1241975714.md) | [apex-sql-project-1241975714.yaml](apex-sql-project-1241975714.yaml) |
+| awesome-devbuddy-1112922149 | evidence_only | [awesome-devbuddy-1112922149.md](awesome-devbuddy-1112922149.md) | [awesome-devbuddy-1112922149.yaml](awesome-devbuddy-1112922149.yaml) |
+| behaviac-74328027 | evidence_only | [behaviac-74328027.md](behaviac-74328027.md) | [behaviac-74328027.yaml](behaviac-74328027.yaml) |
 | biny-104989026 | evidence_only | [biny-104989026.md](biny-104989026.md) | [biny-104989026.yaml](biny-104989026.yaml) |
 | blazerml-tvm-464327715 | manual_reviewed | [blazerml-tvm-464327715.md](blazerml-tvm-464327715.md) | [blazerml-tvm-464327715.yaml](blazerml-tvm-464327715.yaml) |
 | blockfusion-813473905 | evidence_only | [blockfusion-813473905.md](blockfusion-813473905.md) | [blockfusion-813473905.yaml](blockfusion-813473905.yaml) |
 | bqlog-837543581 | evidence_only | [bqlog-837543581.md](bqlog-837543581.md) | [bqlog-837543581.yaml](bqlog-837543581.yaml) |
 | browserskill-1276665883 | manual_reviewed | [browserskill-1276665883.md](browserskill-1276665883.md) | [browserskill-1276665883.yaml](browserskill-1276665883.yaml) |
 | buildingblock-1148720768 | evidence_only | [buildingblock-1148720768.md](buildingblock-1148720768.md) | [buildingblock-1148720768.yaml](buildingblock-1148720768.yaml) |
+| caelus-409559324 | evidence_only | [caelus-409559324.md](caelus-409559324.md) | [caelus-409559324.yaml](caelus-409559324.yaml) |
+| campus-tokenhub-1474167823 | evidence_only | [campus-tokenhub-1474167823.md](campus-tokenhub-1474167823.md) | [campus-tokenhub-1474167823.yaml](campus-tokenhub-1474167823.yaml) |
 | censeoqoe-428977916 | evidence_only | [censeoqoe-428977916.md](censeoqoe-428977916.md) | [censeoqoe-428977916.yaml](censeoqoe-428977916.yaml) |
+| cherry-markdown-417477677 | evidence_only | [cherry-markdown-417477677.md](cherry-markdown-417477677.md) | [cherry-markdown-417477677.yaml](cherry-markdown-417477677.yaml) |
+| clawhub-1216529385 | evidence_only | [clawhub-1216529385.md](clawhub-1216529385.md) | [clawhub-1216529385.yaml](clawhub-1216529385.yaml) |
+| cloud-infra-for-dsh-1477468615 | evidence_only | [cloud-infra-for-dsh-1477468615.md](cloud-infra-for-dsh-1477468615.md) | [cloud-infra-for-dsh-1477468615.yaml](cloud-infra-for-dsh-1477468615.yaml) |
 | cloud-volume-workload-traces-902671904 | evidence_only | [cloud-volume-workload-traces-902671904.md](cloud-volume-workload-traces-902671904.md) | [cloud-volume-workload-traces-902671904.yaml](cloud-volume-workload-traces-902671904.yaml) |
+| cloudbase-framework-256659361 | evidence_only | [cloudbase-framework-256659361.md](cloudbase-framework-256659361.md) | [cloudbase-framework-256659361.yaml](cloudbase-framework-256659361.yaml) |
 | cls-1492354788 | evidence_only | [cls-1492354788.md](cls-1492354788.md) | [cls-1492354788.yaml](cls-1492354788.yaml) |
+| cls-mcp-server-1209274761 | evidence_only | [cls-mcp-server-1209274761.md](cls-mcp-server-1209274761.md) | [cls-mcp-server-1209274761.yaml](cls-mcp-server-1209274761.yaml) |
 | cmongo-137185014 | evidence_only | [cmongo-137185014.md](cmongo-137185014.md) | [cmongo-137185014.yaml](cmongo-137185014.yaml) |
 | codeanalysis-442433063 | evidence_only | [codeanalysis-442433063.md](codeanalysis-442433063.md) | [codeanalysis-442433063.yaml](codeanalysis-442433063.yaml) |
 | cogkernel-904512613 | evidence_only | [cogkernel-904512613.md](cogkernel-904512613.md) | [cogkernel-904512613.yaml](cogkernel-904512613.yaml) |
@@ -217,3 +226,4 @@ Updated: 2026-12-18T00:09:59+00:00
 | wevisforensics-1457502669 | evidence_only | [wevisforensics-1457502669.md](wevisforensics-1457502669.md) | [wevisforensics-1457502669.yaml](wevisforensics-1457502669.yaml) |
 | wevisone-vl-1429489373 | evidence_only | [wevisone-vl-1429489373.md](wevisone-vl-1429489373.md) | [wevisone-vl-1429489373.yaml](wevisone-vl-1429489373.yaml) |
 | wildspeech-bench-1007468410 | evidence_only | [wildspeech-bench-1007468410.md](wildspeech-bench-1007468410.md) | [wildspeech-bench-1007468410.yaml](wildspeech-bench-1007468410.yaml) |
+| yolo-master-1123023877 | evidence_only | [yolo-master-1123023877.md](yolo-master-1123023877.md) | [yolo-master-1123023877.yaml](yolo-master-1123023877.yaml) |

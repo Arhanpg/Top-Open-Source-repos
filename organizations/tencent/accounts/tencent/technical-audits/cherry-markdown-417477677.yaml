@@ -1,0 +1,251 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:46:57+00:00'
+evidence_fingerprint: f23d6b5bbe9aa076de1629d17d9d775c6a442b29faf021e9d7f0efdc1f1a03fe
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/cherry-markdown
+  repository_id: 417477677
+  url: https://github.com/Tencent/cherry-markdown
+  description: ✨ A Markdown Editor
+  default_branch: dev
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T21:29:37Z'
+  stars: 4954
+  readme_url: https://github.com/Tencent/cherry-markdown/blob/dev/README.md
+  readme_path: README.md
+  readme_sha: ef75ed271d1e1d04eace138b1c8bc6b25674c4fd
+  manifest_paths:
+  - package.json
+  - .cnb/Dockerfile
+  - .devcontainer/Dockerfile
+  - examples/cherry-markdown-publish/package.json
+  - examples/miniProgram/package.json
+  - examples/react_demo/package.json
+  source_files_inspected:
+  - packages/cherry-markdown/src/index.js
+  - packages/cherry-markdown/src/locales/index.js
+  - packages/cherry-markdown/src/utils/toolkit/index.js
+  - packages/client/src-tauri/src/implement/mod.rs
+  repository_tree:
+    status: captured
+    sha: fe0a9ed29479643773cb7ddfdad85fab1e62f6f9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文
+  why_used: ✨ A Markdown Editor
+  core_features:
+  - name: '**Out-of-the-box** — Instantiate with a single call; most common Markdown syntax (headings, TOC, flowcharts,
+      formulas, etc.) works by default.'
+    description: '**Out-of-the-box** — Instantiate with a single call; most common Markdown syntax (headings, TOC,
+      flowcharts, formulas, etc.) works by default.'
+    evidence:
+    - README.md#Features
+  - name: '**Easy to extend** — Pure JavaScript implementation, no framework dependency (Angular/Vue/React only
+      serve as container environments). Custom syntax, toolbar bu'
+    description: '**Easy to extend** — Pure JavaScript implementation, no framework dependency (Angular/Vue/React
+      only serve as container environments). Custom syntax, toolbar buttons and themes are all supported.'
+    evidence:
+    - README.md#Features
+  - name: '**Streaming rendering** — Purpose-built for AI Chat scenarios. Auto-completes unfinished Markdown fragments
+      during token streaming to prevent raw source flashin'
+    description: '**Streaming rendering** — Purpose-built for AI Chat scenarios. Auto-completes unfinished Markdown
+      fragments during token streaming to prevent raw source flashing.'
+    evidence:
+    - README.md#Features
+  - name: '**Rich editing experience** — Multi-cursor editing, floating & bubble toolbars, floating TOC, input autocomplete,
+      VIM mode, shortcut key customization, and them'
+    description: '**Rich editing experience** — Multi-cursor editing, floating & bubble toolbars, floating TOC,
+      input autocomplete, VIM mode, shortcut key customization, and theme switching.'
+    evidence:
+    - README.md#Features
+  - name: '**Powerful diagrams & media** — Mermaid diagrams (with drag-to-resize and alignment), math formulas,
+      table-to-chart, image resize & alignment, audio/video embed'
+    description: '**Powerful diagrams & media** — Mermaid diagrams (with drag-to-resize and alignment), math formulas,
+      table-to-chart, image resize & alignment, audio/video embedding.'
+    evidence:
+    - README.md#Features
+  - name: '**Export & interoperability** — Paste from rich text as Markdown, export to Image / PDF, WYSIWYG editing
+      for images and tables.'
+    description: '**Export & interoperability** — Paste from rich text as Markdown, export to Image / PDF, WYSIWYG
+      editing for images and tables.'
+    evidence:
+    - README.md#Features
+  - name: '**High performance & secure** — Partial rendering & partial update; built-in whitelist filtering and
+      DomPurify to prevent XSS.'
+    description: '**High performance & secure** — Partial rendering & partial update; built-in whitelist filtering
+      and DomPurify to prevent XSS.'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - SCSS
+    - CSS
+    - Rust
+    - Dockerfile
+    - NSIS
+    - HTML
+    - Handlebars
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/eslint-parser'
+    - '@babel/preset-env'
+    - '@changesets/cli'
+    - '@cherry-markdown/changesets-changelog-github'
+    - '@cherry-markdown/miniprogram'
+    - '@commitlint/config-conventional'
+    - '@eslint/eslintrc'
+    - '@eslint/js'
+    - '@fastify/static'
+    - '@nestjs/axios'
+    - '@nestjs/cli'
+    - '@nestjs/common'
+    - '@nestjs/config'
+    - '@nestjs/core'
+    - '@nestjs/mapped-types'
+    - '@nestjs/platform-fastify'
+    - '@nestjs/schematics'
+    - '@nestjs/swagger'
+    - '@nestjs/testing'
+    - '@swc/cli'
+    - '@swc/core'
+    - '@types/jest'
+    - '@types/js-yaml'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/supertest'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vitejs/plugin-react'
+    - '@vitest/coverage-v8'
+    - '@vue/typescript-plugin'
+    - axios
+    - cherry-markdown
+    - class-transformer
+    - class-validator
+    - commitlint
+    - esbuild
+    - eslint
+    - eslint-config-prettier
+    - eslint-config-tencent
+    - eslint-plugin-prettier
+    - eslint-plugin-react-hooks
+    - eslint-plugin-react-refresh
+    - fastify
+    - globals
+    - husky
+    - jest
+    - js-yaml
+    - juice
+    - prettier
+    - react
+    - react-dom
+    - reflect-metadata
+    - remove
+    - rxjs
+    - source-map-support
+    - supertest
+    - ts-jest
+    - ts-loader
+    - ts-node
+    - tsconfig-paths
+    - typescript
+    - typescript-eslint
+    - vite
+    - vite-plus
+    - vitest
+    - vue-eslint-parser
+    - vue-tsc
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/cherry-markdown/src/index.js,
+    packages/cherry-markdown/src/locales/index.js, packages/cherry-markdown/src/utils/toolkit/index.js, packages/client/src-tauri/src/implement/mod.rs'
+  setup_and_usage:
+  - 'CDN usage: Use the UMD artifact for a regular tag, and pin the package version:'
+  - 'CDN usage: The UMD artifact exposes the global Cherry variable. For native ESM:'
+  - 'CDN usage: import Cherry from ''https://cdn.jsdelivr.net/npm/cherry-markdown@0.11.9/dist/cherry-markdown.esm.js'';'
+  - 'CDN usage: const cherry = new Cherry({ id: ''markdown-container'' });'
+  - 'CDN usage: Cherry provides multiple build artifacts (Full / Core / Stream / Engine) to fit different scenarios
+    such as browser, Node.js, and AI Chat streaming. For usage examples, bundle differences, mermaid integration
+    and dynamic import, please refer to **Build Artifacts Guide**.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/cherry-markdown/blob/dev/README.md
+  path: README.md
+  blob_sha: ef75ed271d1e1d04eace138b1c8bc6b25674c4fd
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: caf7f173964829d0da4bb36275baefc0f835ca18
+  retrieved: true
+- type: manifest
+  path: .cnb/Dockerfile
+  blob_sha: da58b6ae96d68cc49d4d060be97688098f472b79
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: fab9350a35b441c1cc8343402eddeb3c378066f3
+  retrieved: true
+- type: manifest
+  path: examples/cherry-markdown-publish/package.json
+  blob_sha: 7bda8da0ce69777dacc5d5ff419bb340d08efb6f
+  retrieved: true
+- type: manifest
+  path: examples/miniProgram/package.json
+  blob_sha: a8093cd2f478c79c40d5892f0f68bbc36c3ab86e
+  retrieved: true
+- type: manifest
+  path: examples/react_demo/package.json
+  blob_sha: b8a25bd57175e3238f2414304db09f7289c0b3be
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 2258579
+    JavaScript: 1852438
+    SCSS: 250900
+    CSS: 103362
+    Rust: 8919
+    Dockerfile: 2860
+    NSIS: 2759
+    HTML: 1843
+    Handlebars: 735
+- type: Git tree
+  status: captured
+  sha: fe0a9ed29479643773cb7ddfdad85fab1e62f6f9
+  truncated: false
+- type: source_file
+  path: packages/cherry-markdown/src/index.js
+  blob_sha: 13e8941cde78f2b7323c8b12926049ad228c2c76
+  retrieved: true
+- type: source_file
+  path: packages/cherry-markdown/src/locales/index.js
+  blob_sha: e09a3b70e9bece0e5b5114f39df658419977a297
+  retrieved: true
+- type: source_file
+  path: packages/cherry-markdown/src/utils/toolkit/index.js
+  blob_sha: f03bb1676e33583b55d4b3ac7774e78c2cc5c7be
+  retrieved: true
+- type: source_file
+  path: packages/client/src-tauri/src/implement/mod.rs
+  blob_sha: 031b01cefc8c7c4fc304a4c614e6048a54523ec1
+  retrieved: true

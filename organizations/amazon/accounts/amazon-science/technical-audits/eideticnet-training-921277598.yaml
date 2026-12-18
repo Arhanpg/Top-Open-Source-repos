@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:52:16+00:00'
+evidence_fingerprint: a5211038a02aa0b652739c532249166b63747dfa30332a35090dc7ad668a1fdd
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/eideticnet-training
+  repository_id: 921277598
+  url: https://github.com/amazon-science/eideticnet-training
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-26T14:05:04Z'
+  stars: 5
+  readme_url: https://github.com/amazon-science/eideticnet-training/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dbb910081d52e87f9d2eaee03eb75991bdfb214b
+  manifest_paths:
+  - pyproject.toml
+  - setup.py
+  source_files_inspected:
+  - eideticnet_training/__init__.py
+  - eideticnet_training/core.py
+  - eideticnet_training/expand.py
+  - eideticnet_training/networks.py
+  repository_tree:
+    status: captured
+    sha: b55ef0b5501001a25eb7032c03d131f2240231e6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: EideticNet is a PyTorch-based framework for training neural networks that can learn multiple tasks sequentially
+    without (catastrophic) forgetting. It accomplishes this through iterative pruning, selective deletion of synaptic
+    connections on a task-specific basis, and parameter freezing. The available pruning methods are Taylor expansion-based
+    pruning, Lp-norm weight magnitude pruning, and random pruning.
+  why_used: EideticNet is a PyTorch-based framework for training neural networks that can learn multiple tasks sequentially
+    without (catastrophic) forgetting. It accomplishes this through iterative pruning, selective deletion of synaptic
+    connections on a task-specific basis, and parameter freezing. The available pruning methods are Taylor expansion-based
+    pruning, Lp-norm weight magnitude pruning, and random pruning.
+  core_features:
+  - name: For each task on which a network is trained, accuracy is preserved perfectly.
+    description: For each task on which a network is trained, accuracy is preserved perfectly.
+    evidence:
+    - README.md#Features
+  - name: Functions for propagating sparsity induced by pruning to subsequent layers.
+    description: Functions for propagating sparsity induced by pruning to subsequent layers.
+    evidence:
+    - README.md#Features
+  - name: Forward transfer is configurable. When forward transfer is enabled, the features learned during training
+      of previous tasks are available to (the subsequent laye
+    description: Forward transfer is configurable. When forward transfer is enabled, the features learned during
+      training of previous tasks are available to (the subsequent layers of) subsequent ones. When forward transfer
+      is disabled, each task occupies its own disjoint subnetwork.
+    evidence:
+    - README.md#Features
+  - name: Batch normalization parameters are preserved for each task.
+    description: Batch normalization parameters are preserved for each task.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: eideticnet_training/__init__.py,
+    eideticnet_training/core.py, eideticnet_training/expand.py, eideticnet_training/networks.py'
+  setup_and_usage:
+  - 'Installation: 1. Install the package:'
+  - 'Installation: 2. Install required dependencies:'
+  - 'Installation: pip install torch torchmetrics torchvision'
+  - 'Installation: Note that the command for installing PyTorch may vary depending on your environment.'
+  - 'Basic Usage: 1. Define your network by inheriting from EideticNetwork:'
+  - 'Basic Usage: from eideticnet_training.networks import EideticNetwork'
+  - 'Basic Usage: class MyNetwork(EideticNetwork):'
+  - 'Basic Usage: # Define network layers'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/eideticnet-training/blob/main/README.md
+  path: README.md
+  blob_sha: dbb910081d52e87f9d2eaee03eb75991bdfb214b
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: b0dc1e1c3612490c157707599529c062f01fc68a
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 383fac674943ff01dea4debaae3192089e78fdaa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 222157
+- type: Git tree
+  status: captured
+  sha: b55ef0b5501001a25eb7032c03d131f2240231e6
+  truncated: false
+- type: source_file
+  path: eideticnet_training/__init__.py
+  blob_sha: 808a9c13b50fb7bd88aad457ed81874167583060
+  retrieved: true
+- type: source_file
+  path: eideticnet_training/core.py
+  blob_sha: 9812860f5ff25f4afd51a7309826ccfbf15fd5fa
+  retrieved: true
+- type: source_file
+  path: eideticnet_training/expand.py
+  blob_sha: 4e065d6cdc24ad83dc73348fa3154ee84e439d37
+  retrieved: true
+- type: source_file
+  path: eideticnet_training/networks.py
+  blob_sha: b24921495237d1c8a1798b337de575252ea7cb4a
+  retrieved: true

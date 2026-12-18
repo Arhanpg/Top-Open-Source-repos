@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:50:28+00:00'
+evidence_fingerprint: 12538320dc514c7ffa1daba708cc6512307a80e55c23086037cdf1a46e8bb22e
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/assisted-log-enabler-for-aws
+  repository_id: 364083847
+  url: https://github.com/awslabs/assisted-log-enabler-for-aws
+  description: Assisted Log Enabler for AWS  - Find AWS resources that are not logging, and turn them on.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T23:10:37Z'
+  stars: 279
+  readme_url: https://github.com/awslabs/assisted-log-enabler-for-aws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 43a920fd21c7c0d420d1315a8b61a28798e885e8
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - assisted_log_enabler.py
+  - subfunctions/ALE_cleanup_single.py
+  - subfunctions/ALE_dryrun_multi.py
+  - subfunctions/ALE_dryrun_single.py
+  repository_tree:
+    status: captured
+    sha: 493fcea6c70cc9521b8ff34b55f1fac9b6622a41
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Assisted Log Enabler for AWS is for customers who do not have logging turned on for various services,
+    and lack knowledge of best practices and/or how to turn them on.
+  why_used: Assisted Log Enabler for AWS  - Find AWS resources that are not logging, and turn them on.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: assisted_log_enabler.py,
+    subfunctions/ALE_cleanup_single.py, subfunctions/ALE_dryrun_multi.py, subfunctions/ALE_dryrun_single.py'
+  setup_and_usage: []
+  limitations:
+  - 'GovCloud Compatibility: To run Assisted Log Enabler for AWS on GovCloud, make the following adjustments to
+    the code:'
+  - 'GovCloud Compatibility: 1. Replace region_list in with only GovCloud regions (i.e. region_list = [''us-gov-east-1'',
+    ''us-gov-west-1'']) in all files in the subfunctions directory.'
+  - 'GovCloud Compatibility: 2. Replace all ARNs to use the GovCloud ARN format (Switch arn:aws to arn:aws-us-gov)'
+  - 'GovCloud Compatibility: 3. Set LocationConstraint in bucket creation for WAFv2 logging function (wafv2_logs)
+    to a GovCloud region, for example:'
+  - 'GovCloud Compatibility: CreateBucketConfiguration={'
+  - 'GovCloud Compatibility: "LocationConstraint": "us-gov-east-1"'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/assisted-log-enabler-for-aws/blob/main/README.md
+  path: README.md
+  blob_sha: 43a920fd21c7c0d420d1315a8b61a28798e885e8
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: adee4c2ca4d427d3511c8de3b72beabf2b59215b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 258857
+- type: Git tree
+  status: captured
+  sha: 493fcea6c70cc9521b8ff34b55f1fac9b6622a41
+  truncated: false
+- type: source_file
+  path: assisted_log_enabler.py
+  blob_sha: 2b9b6dbec641e9309d9a0b5cae8cc18c7238587b
+  retrieved: true
+- type: source_file
+  path: subfunctions/ALE_cleanup_single.py
+  blob_sha: 22888ea1a3d9511a3598bc4a318cda8682cc10ba
+  retrieved: true
+- type: source_file
+  path: subfunctions/ALE_dryrun_multi.py
+  blob_sha: c39d88092befcb5cccd008bf93cb5df0dc5f1f73
+  retrieved: true
+- type: source_file
+  path: subfunctions/ALE_dryrun_single.py
+  blob_sha: 42a2c7bb7d8e2b5c93b7930ae3ecf6243f101ec8
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-18T00:10:02+00:00
+Updated: 2026-12-18T08:58:25+00:00
 
 ## Status counts
 
-- evidence_only: 181
+- evidence_only: 192
 
 ## Repository dossiers
 
@@ -187,7 +187,18 @@ Updated: 2026-12-18T00:10:02+00:00
 | azuread-app-docs-75440277 | evidence_only | [azuread-app-docs-75440277.md](azuread-app-docs-75440277.md) | [azuread-app-docs-75440277.yaml](azuread-app-docs-75440277.yaml) |
 | azuread-appsecretmanager-401439285 | evidence_only | [azuread-appsecretmanager-401439285.md](azuread-appsecretmanager-401439285.md) | [azuread-appsecretmanager-401439285.yaml](azuread-appsecretmanager-401439285.yaml) |
 | azuread-byoa-provisioning-samples-41886782 | evidence_only | [azuread-byoa-provisioning-samples-41886782.md](azuread-byoa-provisioning-samples-41886782.md) | [azuread-byoa-provisioning-samples-41886782.yaml](azuread-byoa-provisioning-samples-41886782.yaml) |
+| azureadvisor-417194944 | evidence_only | [azureadvisor-417194944.md](azureadvisor-417194944.md) | [azureadvisor-417194944.yaml](azureadvisor-417194944.yaml) |
 | azureaifoundryprivatepreviews-943568880 | evidence_only | [azureaifoundryprivatepreviews-943568880.md](azureaifoundryprivatepreviews-943568880.md) | [azureaifoundryprivatepreviews-943568880.yaml](azureaifoundryprivatepreviews-943568880.yaml) |
+| azureaigovernance-1200875605 | evidence_only | [azureaigovernance-1200875605.md](azureaigovernance-1200875605.md) | [azureaigovernance-1200875605.yaml](azureaigovernance-1200875605.yaml) |
+| azureaivisionfaceui-1013418944 | evidence_only | [azureaivisionfaceui-1013418944.md](azureaivisionfaceui-1013418944.md) | [azureaivisionfaceui-1013418944.yaml](azureaivisionfaceui-1013418944.yaml) |
+| azureauth-187271865 | evidence_only | [azureauth-187271865.md](azureauth-187271865.md) | [azureauth-187271865.yaml](azureauth-187271865.yaml) |
+| azurebackupkbdocs-417150425 | evidence_only | [azurebackupkbdocs-417150425.md](azurebackupkbdocs-417150425.md) | [azurebackupkbdocs-417150425.yaml](azurebackupkbdocs-417150425.yaml) |
+| azurebcdr-tlssettings-663027444 | evidence_only | [azurebcdr-tlssettings-663027444.md](azurebcdr-tlssettings-663027444.md) | [azurebcdr-tlssettings-663027444.yaml](azurebcdr-tlssettings-663027444.yaml) |
+| azurebudgetalert-in-teams-408742609 | evidence_only | [azurebudgetalert-in-teams-408742609.md](azurebudgetalert-in-teams-408742609.md) | [azurebudgetalert-in-teams-408742609.yaml](azurebudgetalert-in-teams-408742609.yaml) |
+| azurecacheforredis-302559479 | evidence_only | [azurecacheforredis-302559479.md](azurecacheforredis-302559479.md) | [azurecacheforredis-302559479.yaml](azurecacheforredis-302559479.yaml) |
+| azurechestxray-119908078 | evidence_only | [azurechestxray-119908078.md](azurechestxray-119908078.md) | [azurechestxray-119908078.yaml](azurechestxray-119908078.yaml) |
+| azurecognitive-209911609 | evidence_only | [azurecognitive-209911609.md](azurecognitive-209911609.md) | [azurecognitive-209911609.yaml](azurecognitive-209911609.yaml) |
+| azureconnectedmachinedsc-219510863 | evidence_only | [azureconnectedmachinedsc-219510863.md](azureconnectedmachinedsc-219510863.md) | [azureconnectedmachinedsc-219510863.yaml](azureconnectedmachinedsc-219510863.yaml) |
 | azverify-1198321564 | evidence_only | [azverify-1198321564.md](azverify-1198321564.md) | [azverify-1198321564.yaml](azverify-1198321564.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

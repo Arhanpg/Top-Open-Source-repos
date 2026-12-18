@@ -1,11 +1,11 @@
 # Technical audits — google
 
-Updated: 2026-12-18T00:10:05+00:00
+Updated: 2026-12-18T08:58:22+00:00
 
 ## Status counts
 
-- evidence_only: 200
-- insufficient_evidence: 1
+- evidence_only: 210
+- insufficient_evidence: 2
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -130,6 +130,17 @@ Updated: 2026-12-18T00:10:05+00:00
 | android-emulator-hypervisor-driver-221078443 | evidence_only | [android-emulator-hypervisor-driver-221078443.md](android-emulator-hypervisor-driver-221078443.md) | [android-emulator-hypervisor-driver-221078443.yaml](android-emulator-hypervisor-driver-221078443.yaml) |
 | android-emulator-m1-preview-320041071 | evidence_only | [android-emulator-m1-preview-320041071.md](android-emulator-m1-preview-320041071.md) | [android-emulator-m1-preview-320041071.yaml](android-emulator-m1-preview-320041071.yaml) |
 | android-emulator-webrtc-282038929 | evidence_only | [android-emulator-webrtc-282038929.md](android-emulator-webrtc-282038929.md) | [android-emulator-webrtc-282038929.yaml](android-emulator-webrtc-282038929.yaml) |
+| android-gradle-dsl-40351551 | evidence_only | [android-gradle-dsl-40351551.md](android-gradle-dsl-40351551.md) | [android-gradle-dsl-40351551.yaml](android-gradle-dsl-40351551.yaml) |
+| android-kerberos-authenticator-196561937 | evidence_only | [android-kerberos-authenticator-196561937.md](android-kerberos-authenticator-196561937.md) | [android-kerberos-authenticator-196561937.yaml](android-kerberos-authenticator-196561937.yaml) |
+| android-key-attestation-76913915 | evidence_only | [android-key-attestation-76913915.md](android-key-attestation-76913915.md) | [android-key-attestation-76913915.yaml](android-key-attestation-76913915.yaml) |
+| android-lint-performance-probe-179360925 | evidence_only | [android-lint-performance-probe-179360925.md](android-lint-performance-probe-179360925.md) | [android-lint-performance-probe-179360925.yaml](android-lint-performance-probe-179360925.yaml) |
+| android-location-request-reasons-1339764090 | evidence_only | [android-location-request-reasons-1339764090.md](android-location-request-reasons-1339764090.md) | [android-location-request-reasons-1339764090.yaml](android-location-request-reasons-1339764090.yaml) |
+| android-management-api-samples-132440919 | evidence_only | [android-management-api-samples-132440919.md](android-management-api-samples-132440919.md) | [android-management-api-samples-132440919.yaml](android-management-api-samples-132440919.yaml) |
+| android-riscv64-594204142 | evidence_only | [android-riscv64-594204142.md](android-riscv64-594204142.md) | [android-riscv64-594204142.yaml](android-riscv64-594204142.yaml) |
+| android-security-lints-673920681 | evidence_only | [android-security-lints-673920681.md](android-security-lints-673920681.md) | [android-security-lints-673920681.yaml](android-security-lints-673920681.yaml) |
+| android-studio-check-40154625 | insufficient_evidence | [android-studio-check-40154625.md](android-studio-check-40154625.md) | [android-studio-check-40154625.yaml](android-studio-check-40154625.yaml) |
+| android-system-key-verifier-1146278988 | evidence_only | [android-system-key-verifier-1146278988.md](android-system-key-verifier-1146278988.md) | [android-system-key-verifier-1146278988.yaml](android-system-key-verifier-1146278988.yaml) |
+| android-telecq-1236909541 | evidence_only | [android-telecq-1236909541.md](android-telecq-1236909541.md) | [android-telecq-1236909541.yaml](android-telecq-1236909541.yaml) |
 | androidforegroundcompat-214567896 | manual_reviewed | [androidforegroundcompat-214567896.md](androidforegroundcompat-214567896.md) | [androidforegroundcompat-214567896.yaml](androidforegroundcompat-214567896.yaml) |
 | appspeedindex-27512198 | evidence_only | [appspeedindex-27512198.md](appspeedindex-27512198.md) | [appspeedindex-27512198.yaml](appspeedindex-27512198.yaml) |
 | appupdatetrackerlib-51965847 | evidence_only | [appupdatetrackerlib-51965847.md](appupdatetrackerlib-51965847.md) | [appupdatetrackerlib-51965847.yaml](appupdatetrackerlib-51965847.yaml) |

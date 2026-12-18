@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:46:48+00:00'
+evidence_fingerprint: a4dd4c8409f6297f535b3cf95793881a87f619cdf8b7eb5e4f01cd8f0c8b88f0
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/sso-mib
+  repository_id: 986209102
+  url: https://github.com/siemens/sso-mib
+  description: C library to interact with a locally running microsoft-identity-broker to get various authentication
+    tokens via DBus.
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-03T11:59:53Z'
+  stars: 24
+  readme_url: https://github.com/siemens/sso-mib/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fe183e30ebf8fe08e4cad52757e878060f04c656
+  manifest_paths: []
+  source_files_inspected:
+  - tools/smtp-o365/main.c
+  - tools/sso-mib-tool/main.c
+  - src/mib-account-impl.h
+  - src/mib-account.c
+  repository_tree:
+    status: captured
+    sha: d14b59645490ae2f6150dcb187e6dfaaa288fdb7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: sso-mib is a lightweight C library and CLI tool for interacting with a Microsoft Identity Broker to obtain
+    authentication tokens via DBus.
+  why_used: C library to interact with a locally running microsoft-identity-broker to get various authentication
+    tokens via DBus.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Meson
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/smtp-o365/main.c,
+    tools/sso-mib-tool/main.c, src/mib-account-impl.h, src/mib-account.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/sso-mib/blob/main/README.md
+  path: README.md
+  blob_sha: fe183e30ebf8fe08e4cad52757e878060f04c656
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 166059
+    Meson: 7239
+- type: Git tree
+  status: captured
+  sha: d14b59645490ae2f6150dcb187e6dfaaa288fdb7
+  truncated: false
+- type: source_file
+  path: tools/smtp-o365/main.c
+  blob_sha: 3cd41f12ff3546d39684758e24872681a6f89d0d
+  retrieved: true
+- type: source_file
+  path: tools/sso-mib-tool/main.c
+  blob_sha: 7ba35618a40766ca256cb8276c55bc7e78786cc4
+  retrieved: true
+- type: source_file
+  path: src/mib-account-impl.h
+  blob_sha: b7e5b4d61ee6b5b763d0d34e76a123813f418594
+  retrieved: true
+- type: source_file
+  path: src/mib-account.c
+  blob_sha: 056354c11a9df2123163a65bdbfd5d84d75f2cdd
+  retrieved: true

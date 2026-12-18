@@ -1,0 +1,182 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:49:24+00:00'
+evidence_fingerprint: f92eacfc93de4dc8115228e61d42b91fdbf16e73030fc13cf6450c1837c189a1
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/clawhub
+  repository_id: 1216529385
+  url: https://github.com/Tencent/clawhub
+  description: Skill Directory for OpenClaw
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-07T07:09:21Z'
+  stars: 7
+  readme_url: https://github.com/Tencent/clawhub/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 83dd86398616ba53b219210048dcb914ca18e912
+  manifest_paths:
+  - package.json
+  - packages/clawhub/package.json
+  - packages/schema/package.json
+  source_files_inspected:
+  - packages/clawhub/src/schema/index.ts
+  - packages/schema/src/index.ts
+  - convex/_generated/server.js
+  - convex/lib/access.test.ts
+  repository_tree:
+    status: captured
+    sha: 4aa7a85de2693628b693a14751962bbe654aeb51
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'ClawHub is the **public skill registry for OpenClaw**: publish, version, and search text-based agent
+    skills (a SKILL.md plus supporting files). It''s designed for fast browsing + a CLI-friendly API, with moderation
+    hooks and vector search. It also now exposes a native **OpenClaw package catalog** for code plugins and bundle
+    plugins.'
+  why_used: Skill Directory for OpenClaw
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - CSS
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@auth/core'
+    - '@clack/prompts'
+    - '@convex-dev/auth'
+    - '@fontsource/bricolage-grotesque'
+    - '@fontsource/ibm-plex-mono'
+    - '@fontsource/manrope'
+    - '@monaco-editor/react'
+    - '@playwright/test'
+    - '@radix-ui/react-avatar'
+    - '@radix-ui/react-dialog'
+    - '@radix-ui/react-dropdown-menu'
+    - '@radix-ui/react-label'
+    - '@radix-ui/react-select'
+    - '@radix-ui/react-separator'
+    - '@radix-ui/react-slot'
+    - '@radix-ui/react-toggle-group'
+    - '@radix-ui/react-tooltip'
+    - '@resvg/resvg-wasm'
+    - '@shikijs/rehype'
+    - '@tailwindcss/vite'
+    - '@tanstack/devtools-vite'
+    - '@tanstack/react-router'
+    - '@tanstack/react-start'
+    - '@testing-library/dom'
+    - '@testing-library/react'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/semver'
+    - '@vercel/analytics'
+    - '@vitejs/plugin-react'
+    - '@vitest/coverage-v8'
+    - arktype
+    - class-variance-authority
+    - clawhub-schema
+    - clsx
+    - commander
+    - convex
+    - convex-helpers
+    - fflate
+    - h3
+    - ignore
+    - jsdom
+    - json5
+    - lucide-react
+    - mime
+    - monaco-editor
+    - nitro
+    - only-allow
+    - ora
+    - oxfmt
+    - oxlint
+    - oxlint-tsgolint
+    - p-retry
+    - react
+    - react-dom
+    - react-markdown
+    - rehype-raw
+    - rehype-sanitize
+    - remark-gfm
+    - semver
+    - shiki
+    - sonner
+    - tailwind-merge
+    - tailwindcss
+    - tw-animate-css
+    - typescript
+    - undici
+    - unified
+    - unist-util-visit
+    - vite
+    - vitest
+    - yaml
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/clawhub/src/schema/index.ts,
+    packages/schema/src/index.ts, convex/_generated/server.js, convex/lib/access.test.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/clawhub/blob/main/README.md
+  path: README.md
+  blob_sha: 83dd86398616ba53b219210048dcb914ca18e912
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 924bd2d95a7778c4045034ced5573456fee856fc
+  retrieved: true
+- type: manifest
+  path: packages/clawhub/package.json
+  blob_sha: 6746b991c723a052913afa11578c9bf8a734e7fe
+  retrieved: true
+- type: manifest
+  path: packages/schema/package.json
+  blob_sha: 21cc042c7a299f66bcf0438adbf7ee52a5f6e9dc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 4321908
+    CSS: 204276
+    JavaScript: 126009
+    Shell: 1650
+- type: Git tree
+  status: captured
+  sha: 4aa7a85de2693628b693a14751962bbe654aeb51
+  truncated: false
+- type: source_file
+  path: packages/clawhub/src/schema/index.ts
+  blob_sha: 65cee94edf0475be7c13c61afc3149b4558e124e
+  retrieved: true
+- type: source_file
+  path: packages/schema/src/index.ts
+  blob_sha: c40af08eb217ff9fc4f10f8db36bd761fb6b9023
+  retrieved: true
+- type: source_file
+  path: convex/_generated/server.js
+  blob_sha: bf3d25ad33f675ef36e9b7064d9fd80c99f22c9c
+  retrieved: true
+- type: source_file
+  path: convex/lib/access.test.ts
+  blob_sha: 60c4ccb11e16f55263d19896f799bb99490676f8
+  retrieved: true

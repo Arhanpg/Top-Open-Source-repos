@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:42:48+00:00'
+evidence_fingerprint: 4b0f4f8b1d76ecb90ea5599cc99fdc290526ee2c70b245cebcfba1aa35425466
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/algorithmic-trading
+  repository_id: 236627420
+  url: https://github.com/aws-samples/algorithmic-trading
+  description: null
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-16T14:44:23Z'
+  stars: 290
+  readme_url: https://github.com/aws-samples/algorithmic-trading/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ddb0350c46e90ea179471bb74e408298229ae643
+  manifest_paths:
+  - 2_Strategies/Dockerfile
+  - 3_Models/Dockerfile
+  - 4_Kinesis/Dockerfile
+  - 5_SageMakerStudio/docker/Dockerfile
+  source_files_inspected:
+  - 1_Data/data_prep.py
+  - 2_Strategies/build_and_push.sh
+  - 2_Strategies/deploy.sh
+  - 2_Strategies/init_model.py
+  repository_tree:
+    status: captured
+    sha: 0e1a861754077418fd91b9ddb596e47b93dbf265
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this workshop, participants will learn how to load and store financial data on AWS from AWS Data Exchange
+    and other external data sources and how to build and backtest algorithmic trading strategies with Amazon SageMaker
+    that use technical indicators and advanced machine learning models.
+  why_used: In this workshop, participants will learn how to load and store financial data on AWS from AWS Data
+    Exchange and other external data sources and how to build and backtest algorithmic trading strategies with Amazon
+    SageMaker that use technical indicators and advanced machine learning models.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 1_Data/data_prep.py,
+    2_Strategies/build_and_push.sh, 2_Strategies/deploy.sh, 2_Strategies/init_model.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/algorithmic-trading/blob/master/README.md
+  path: README.md
+  blob_sha: ddb0350c46e90ea179471bb74e408298229ae643
+  retrieved: true
+- type: manifest
+  path: 2_Strategies/Dockerfile
+  blob_sha: b7ff23c99f886da6a3ef60f8d014470f7ad31361
+  retrieved: true
+- type: manifest
+  path: 3_Models/Dockerfile
+  blob_sha: b7ff23c99f886da6a3ef60f8d014470f7ad31361
+  retrieved: true
+- type: manifest
+  path: 4_Kinesis/Dockerfile
+  blob_sha: 347151a5f39584f19e20add3c5ccf5c2ddedfc4d
+  retrieved: true
+- type: manifest
+  path: 5_SageMakerStudio/docker/Dockerfile
+  blob_sha: c1dab1f341b453bbb76e53f4ad03544d44a697e0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 156972
+    Python: 69790
+    Shell: 5668
+    Dockerfile: 4218
+- type: Git tree
+  status: captured
+  sha: 0e1a861754077418fd91b9ddb596e47b93dbf265
+  truncated: false
+- type: source_file
+  path: 1_Data/data_prep.py
+  blob_sha: 577fdbe2525062b26e76cdb7f2f1a93db7accdb4
+  retrieved: true
+- type: source_file
+  path: 2_Strategies/build_and_push.sh
+  blob_sha: 242ad878b2f2851cec71f5aebdd20c5899ce1b80
+  retrieved: true
+- type: source_file
+  path: 2_Strategies/deploy.sh
+  blob_sha: dd13e1c9ae8c218654f671fc50c3c10bdc47bbbd
+  retrieved: true
+- type: source_file
+  path: 2_Strategies/init_model.py
+  blob_sha: 245fda148c19b961d4511c5ec05cfd78d94018b8
+  retrieved: true

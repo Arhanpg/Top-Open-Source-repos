@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:39:01+00:00'
+evidence_fingerprint: 084e34f0474922882f25ca21a308c9457276db034098e71f8ec78255c39eeafb
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/VisRTX
+  repository_id: 176825781
+  url: https://github.com/NVIDIA/VisRTX
+  description: OptiX + GL based implementations of ANARI
+  default_branch: next_release
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T19:08:42Z'
+  stars: 280
+  readme_url: https://github.com/NVIDIA/VisRTX/blob/next_release/README.md
+  readme_path: README.md
+  readme_sha: c833771f9fc6a29a88ff556e153fb9e448c3bfb7
+  manifest_paths:
+  - CMakeLists.txt
+  - devices/CMakeLists.txt
+  - devices/gl/CMakeLists.txt
+  - devices/rtx/CMakeLists.txt
+  - devices/rtx/apps/CMakeLists.txt
+  - devices/rtx/device/CMakeLists.txt
+  source_files_inspected:
+  - devices/rtx/apps/tools/visrtxCompileShaders/main.cpp
+  - devices/gl/src/anari2gl_types.h
+  - devices/gl/src/AppendableShader.h
+  - devices/gl/src/ConcurrentArray.h
+  repository_tree:
+    status: captured
+    sha: e22d8916ac8481f58d8e13fd6ffaf6fd54f51e5d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains multiple implementations of the [Khronos ANARI standard](https://www.khronos.org/anari)
+    developed by the HPC Visualization Developer Technology team at NVIDIA, primarily for scalable, scientific visualizations.
+  why_used: OptiX + GL based implementations of ANARI
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Cuda
+    - CMake
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: devices/rtx/apps/tools/visrtxCompileShaders/main.cpp,
+    devices/gl/src/anari2gl_types.h, devices/gl/src/AppendableShader.h, devices/gl/src/ConcurrentArray.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/VisRTX/blob/next_release/README.md
+  path: README.md
+  blob_sha: c833771f9fc6a29a88ff556e153fb9e448c3bfb7
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: e53a35fb0508e5979264513239c358c63142599a
+  retrieved: true
+- type: manifest
+  path: devices/CMakeLists.txt
+  blob_sha: 323f6acd43db091436d92362a0dc85cbde2109dc
+  retrieved: true
+- type: manifest
+  path: devices/gl/CMakeLists.txt
+  blob_sha: 10903fb6da19c8ad062ce85bc388b4dfb282bf4e
+  retrieved: true
+- type: manifest
+  path: devices/rtx/CMakeLists.txt
+  blob_sha: 7d0e937de0d99944d0b6c7491111644a6f8473f5
+  retrieved: true
+- type: manifest
+  path: devices/rtx/apps/CMakeLists.txt
+  blob_sha: e8241e3dadf4c706f4989c1a1085e00467da8438
+  retrieved: true
+- type: manifest
+  path: devices/rtx/device/CMakeLists.txt
+  blob_sha: b61bc4439284aec83201c63f41908ef0fbb0a345
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 3963826
+    C: 445064
+    Cuda: 387107
+    CMake: 113925
+    Python: 45155
+- type: Git tree
+  status: captured
+  sha: e22d8916ac8481f58d8e13fd6ffaf6fd54f51e5d
+  truncated: false
+- type: source_file
+  path: devices/rtx/apps/tools/visrtxCompileShaders/main.cpp
+  blob_sha: 82ed63a5b42171bd6d7c1d1d768bbe3b18de94bd
+  retrieved: true
+- type: source_file
+  path: devices/gl/src/anari2gl_types.h
+  blob_sha: 4a3ac0089fdaea9af3c5c447e131afd2953ec740
+  retrieved: true
+- type: source_file
+  path: devices/gl/src/AppendableShader.h
+  blob_sha: a1fdc2f2bbaeb6be54b37f73cbae3a2cd89644a7
+  retrieved: true
+- type: source_file
+  path: devices/gl/src/ConcurrentArray.h
+  blob_sha: ac969f6bee81c4da4e8a3a8c8aaeb4e874a3ec75
+  retrieved: true

@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:39:16+00:00'
+evidence_fingerprint: 36eaab515c4a3a48d72852ea12b00b374dd185faee8660acdf96680edcbb3d4a
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/localization-toolkit-s4hana-cloud-bank-account-validation
+  repository_id: 256553516
+  url: https://github.com/SAP-samples/localization-toolkit-s4hana-cloud-bank-account-validation
+  description: A Java program is provided to download and extract the white list of the encoded bank account/tax
+    number pairs from Polish authorities. It also provides a service to check if a requested pair is included in
+    the downloaded list.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-07T08:51:26Z'
+  stars: 8
+  readme_url: https://github.com/SAP-samples/localization-toolkit-s4hana-cloud-bank-account-validation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c9467ad38d177c2777a284c1c0c7c7801c54b9fd
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/sap/poland/whitelist/controllers/BadRequestException.java
+  - src/main/java/com/sap/poland/whitelist/controllers/DefaultController.java
+  - src/main/java/com/sap/poland/whitelist/controllers/NotAuthorizedException.java
+  - src/main/java/com/sap/poland/whitelist/controllers/NotFoundException.java
+  repository_tree:
+    status: captured
+    sha: 1e5180941b3f3e11230429c1e3bdf51b161c6d88
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The List of VAT payers is an electronic register of registered taxpayers, their tax numbers (NIPs) and
+    bank accounts. In some Polish business scenarios, a payer can only transfer funds to a white-listed bank account
+    of the payee.
+  why_used: A Java program is provided to download and extract the white list of the encoded bank account/tax number
+    pairs from Polish authorities. It also provides a service to check if a requested pair is included in the downloaded
+    list.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - commons-codec
+    - commons-compress
+    - jackson-annotations
+    - jackson-core
+    - jackson-databind
+    - jackson-dataformat-yaml
+    - jackson-datatype-jdk8
+    - jackson-datatype-jsr310
+    - jakarta.inject-api
+    - spring-boot-maven-plugin
+    - spring-boot-starter-parent
+    - spring-boot-starter-test
+    - spring-boot-starter-tomcat
+    - spring-boot-starter-web
+    - whitelist
+    - xz
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/sap/poland/whitelist/controllers/BadRequestException.java,
+    src/main/java/com/sap/poland/whitelist/controllers/DefaultController.java, src/main/java/com/sap/poland/whitelist/controllers/NotAuthorizedException.java,
+    src/main/java/com/sap/poland/whitelist/controllers/NotFoundException.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/localization-toolkit-s4hana-cloud-bank-account-validation/blob/main/README.md
+  path: README.md
+  blob_sha: c9467ad38d177c2777a284c1c0c7c7801c54b9fd
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 4ea363b151af18409fcfc64139ef33644ee0ed47
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 34901
+    Shell: 124
+- type: Git tree
+  status: captured
+  sha: 1e5180941b3f3e11230429c1e3bdf51b161c6d88
+  truncated: false
+- type: source_file
+  path: src/main/java/com/sap/poland/whitelist/controllers/BadRequestException.java
+  blob_sha: a8ba71bcda3064c47b6e7090cb64577dbed98b96
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/sap/poland/whitelist/controllers/DefaultController.java
+  blob_sha: 659f47c831f76c1e56eb962aacb727d007ca4355
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/sap/poland/whitelist/controllers/NotAuthorizedException.java
+  blob_sha: b848f9f37b06cb40c70b92caf7820a568d2fd783
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/sap/poland/whitelist/controllers/NotFoundException.java
+  blob_sha: 05e18afe1dfd3a7210b55bd1b7b61347c2bdf966
+  retrieved: true

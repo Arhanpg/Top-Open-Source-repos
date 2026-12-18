@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-18T00:09:58+00:00
+Updated: 2026-12-18T08:58:21+00:00
 
 ## Status counts
 
-- evidence_only: 162
+- evidence_only: 172
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -13,9 +13,14 @@ Updated: 2026-12-18T00:09:58+00:00
 |---|---|---|---|
 | 3dobjectreconstruction-1022238889 | evidence_only | [3dobjectreconstruction-1022238889.md](3dobjectreconstruction-1022238889.md) | [3dobjectreconstruction-1022238889.yaml](3dobjectreconstruction-1022238889.yaml) |
 | 5t5g-359964264 | evidence_only | [5t5g-359964264.md](5t5g-359964264.md) | [5t5g-359964264.yaml](5t5g-359964264.yaml) |
+| accelerated-computing-hub-815330659 | evidence_only | [accelerated-computing-hub-815330659.md](accelerated-computing-hub-815330659.md) | [accelerated-computing-hub-815330659.yaml](accelerated-computing-hub-815330659.yaml) |
+| accelerated-quant-finance-754783417 | evidence_only | [accelerated-quant-finance-754783417.md](accelerated-quant-finance-754783417.md) | [accelerated-quant-finance-754783417.yaml](accelerated-quant-finance-754783417.yaml) |
 | accv-lab-1093176253 | evidence_only | [accv-lab-1093176253.md](accv-lab-1093176253.md) | [accv-lab-1093176253.yaml](accv-lab-1093176253.yaml) |
 | ace-807798281 | evidence_only | [ace-807798281.md](ace-807798281.md) | [ace-807798281.yaml](ace-807798281.yaml) |
+| ada-spark-tools-1322655094 | evidence_only | [ada-spark-tools-1322655094.md](ada-spark-tools-1322655094.md) | [ada-spark-tools-1322655094.yaml](ada-spark-tools-1322655094.yaml) |
 | adlr-131557694 | evidence_only | [adlr-131557694.md](adlr-131557694.md) | [adlr-131557694.yaml](adlr-131557694.yaml) |
+| aerial-cuda-accelerated-ran-1080750691 | evidence_only | [aerial-cuda-accelerated-ran-1080750691.md](aerial-cuda-accelerated-ran-1080750691.md) | [aerial-cuda-accelerated-ran-1080750691.yaml](aerial-cuda-accelerated-ran-1080750691.yaml) |
+| aerial-framework-1108809755 | evidence_only | [aerial-framework-1108809755.md](aerial-framework-1108809755.md) | [aerial-framework-1108809755.yaml](aerial-framework-1108809755.yaml) |
 | ai-factory-operations-agent-1266698124 | evidence_only | [ai-factory-operations-agent-1266698124.md](ai-factory-operations-agent-1266698124.md) | [ai-factory-operations-agent-1266698124.yaml](ai-factory-operations-agent-1266698124.yaml) |
 | amgx-105789598 | evidence_only | [amgx-105789598.md](amgx-105789598.md) | [amgx-105789598.yaml](amgx-105789598.yaml) |
 | audio2face-3d-1058223147 | evidence_only | [audio2face-3d-1058223147.md](audio2face-3d-1058223147.md) | [audio2face-3d-1058223147.yaml](audio2face-3d-1058223147.yaml) |
@@ -178,3 +183,8 @@ Updated: 2026-12-18T00:09:58+00:00
 | trustworthy-ai-873273446 | evidence_only | [trustworthy-ai-873273446.md](trustworthy-ai-873273446.md) | [trustworthy-ai-873273446.yaml](trustworthy-ai-873273446.yaml) |
 | unsupervisedlandmarklearning-233710742 | evidence_only | [unsupervisedlandmarklearning-233710742.md](unsupervisedlandmarklearning-233710742.md) | [unsupervisedlandmarklearning-233710742.yaml](unsupervisedlandmarklearning-233710742.yaml) |
 | variantworks-223247686 | evidence_only | [variantworks-223247686.md](variantworks-223247686.md) | [variantworks-223247686.yaml](variantworks-223247686.yaml) |
+| vela-1345245053 | evidence_only | [vela-1345245053.md](vela-1345245053.md) | [vela-1345245053.yaml](vela-1345245053.yaml) |
+| videoprocessingframework-227658982 | evidence_only | [videoprocessingframework-227658982.md](videoprocessingframework-227658982.md) | [videoprocessingframework-227658982.yaml](videoprocessingframework-227658982.yaml) |
+| visrtx-176825781 | evidence_only | [visrtx-176825781.md](visrtx-176825781.md) | [visrtx-176825781.yaml](visrtx-176825781.yaml) |
+| webgl-10786909 | evidence_only | [webgl-10786909.md](webgl-10786909.md) | [webgl-10786909.yaml](webgl-10786909.yaml) |
+| when2call-972886063 | evidence_only | [when2call-972886063.md](when2call-972886063.md) | [when2call-972886063.yaml](when2call-972886063.yaml) |

@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:48:16+00:00'
+evidence_fingerprint: a272547c259d3707f5016cb532e5449e2d697acde2ade22a80c48b9f0cf47c7c
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/truetype-hinting-interpreter-example
+  repository_id: 1266697915
+  url: https://github.com/apple/truetype-hinting-interpreter-example
+  description: Swift TrueType Interpreter
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-06T21:33:35Z'
+  stars: 159
+  readme_url: https://github.com/apple/truetype-hinting-interpreter-example/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ddd231cd4b63e7382de2a13aaa2bf348e973e9b0
+  manifest_paths: []
+  source_files_inspected:
+  - Benchmarks/GlyphHinting/FontTables.swift
+  - Benchmarks/GlyphHinting/GlyphHintingBenchmarks.swift
+  - Benchmarks/GlyphHinting/GlyphParser.swift
+  - Benchmarks/GlyphHinting/HinterContext.swift
+  repository_tree:
+    status: captured
+    sha: 00d0737bb078a684af9945ea596cf9a99d42b8e8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Apple's TrueType hinting bytecode interpreter, written in memory-safe Swift.
+  why_used: Swift TrueType Interpreter
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Benchmarks/GlyphHinting/FontTables.swift,
+    Benchmarks/GlyphHinting/GlyphHintingBenchmarks.swift, Benchmarks/GlyphHinting/GlyphParser.swift, Benchmarks/GlyphHinting/HinterContext.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/truetype-hinting-interpreter-example/blob/main/README.md
+  path: README.md
+  blob_sha: ddd231cd4b63e7382de2a13aaa2bf348e973e9b0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 932647
+- type: Git tree
+  status: captured
+  sha: 00d0737bb078a684af9945ea596cf9a99d42b8e8
+  truncated: false
+- type: source_file
+  path: Benchmarks/GlyphHinting/FontTables.swift
+  blob_sha: 44758c0f50fc2fe7f44ff0bc252cfbb6f1b06fd3
+  retrieved: true
+- type: source_file
+  path: Benchmarks/GlyphHinting/GlyphHintingBenchmarks.swift
+  blob_sha: 1757bafbb789d383e7e794966763a02086079dfd
+  retrieved: true
+- type: source_file
+  path: Benchmarks/GlyphHinting/GlyphParser.swift
+  blob_sha: 15d2cb9bcaa5968e4a85e59095d449366a29c929
+  retrieved: true
+- type: source_file
+  path: Benchmarks/GlyphHinting/HinterContext.swift
+  blob_sha: f0c8f57f3ddf7cdfaa3b90968cfbdcb166021e72
+  retrieved: true

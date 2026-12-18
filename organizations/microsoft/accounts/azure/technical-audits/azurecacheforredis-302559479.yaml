@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:50:51+00:00'
+evidence_fingerprint: 3587b46f868d19195485a03d9e11ff779450529557e7d540cb4cabbc06f329d3
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureCacheForRedis
+  repository_id: 302559479
+  url: https://github.com/Azure/AzureCacheForRedis
+  description: Repository to share Tools, Patterns, Samples, and track issues
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-06T19:15:18Z'
+  stars: 12
+  readme_url: https://github.com/Azure/AzureCacheForRedis/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d9e6eb45c5d45391163075054c03a632bec461cc
+  manifest_paths: []
+  source_files_inspected:
+  - Redis-SampleCode-Java-JedisPool.java
+  repository_tree:
+    status: captured
+    sha: b0a0dcabd0a65e196dfdcab2958d71014868da45
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo is designed as a resource for developers building applications that use an Azure Cache for
+    Redis. It includes detailed documentation, samples, and best practices to help your application get the most
+    benefit out of cache features.
+  why_used: Repository to share Tools, Patterns, Samples, and track issues
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Redis-SampleCode-Java-JedisPool.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureCacheForRedis/blob/main/README.md
+  path: README.md
+  blob_sha: d9e6eb45c5d45391163075054c03a632bec461cc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 18972
+    Java: 4738
+- type: Git tree
+  status: captured
+  sha: b0a0dcabd0a65e196dfdcab2958d71014868da45
+  truncated: false
+- type: source_file
+  path: Redis-SampleCode-Java-JedisPool.java
+  blob_sha: b454a15e2080a31300aa30d694a722bd2835c550
+  retrieved: true

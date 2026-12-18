@@ -1,0 +1,64 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:40:59+00:00'
+evidence_fingerprint: 0b5fbb82646ee42195a98332534889d01e6a542b49dca29c57842451d4dc04fb
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureAuth
+  repository_id: 187271865
+  url: https://github.com/Azure/AzureAuth
+  description: R package for OAuth 2.0 authentication with Azure Active Directory
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-16T02:14:11Z'
+  stars: 48
+  readme_url: https://github.com/Azure/AzureAuth/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e3c7590b4006dbd510b397efedac47065df12b79
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 76c32a2d885a3d27746ffd7aa51fe1f02d5d8473
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AzureAuth provides Azure Active Directory (AAD) authentication functionality for R users of Microsoft's
+    Azure cloud. Use this package to obtain OAuth 2.0 tokens for Azure services including Azure Resource Manager,
+    Azure Storage and others. Both AAD v1.0 and v2.0 are supported.
+  why_used: R package for OAuth 2.0 authentication with Azure Active Directory
+  core_features: []
+  technology_stack:
+    languages:
+    - R
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureAuth/blob/master/README.md
+  path: README.md
+  blob_sha: e3c7590b4006dbd510b397efedac47065df12b79
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    R: 111675
+- type: Git tree
+  status: captured
+  sha: 76c32a2d885a3d27746ffd7aa51fe1f02d5d8473
+  truncated: false

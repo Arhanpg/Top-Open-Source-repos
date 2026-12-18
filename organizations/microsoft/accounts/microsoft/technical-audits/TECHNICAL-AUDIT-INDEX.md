@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-18T00:10:08+00:00
+Updated: 2026-12-18T08:58:19+00:00
 
 ## Status counts
 
-- evidence_only: 185
+- evidence_only: 195
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -177,8 +177,18 @@ Updated: 2026-12-18T00:10:08+00:00
 | ansiblelabs-186868787 | evidence_only | [ansiblelabs-186868787.md](ansiblelabs-186868787.md) | [ansiblelabs-186868787.yaml](ansiblelabs-186868787.yaml) |
 | anthropomorphicintelligence-1011799763 | evidence_only | [anthropomorphicintelligence-1011799763.md](anthropomorphicintelligence-1011799763.md) | [anthropomorphicintelligence-1011799763.yaml](anthropomorphicintelligence-1011799763.yaml) |
 | antissrf-1130032346 | evidence_only | [antissrf-1130032346.md](antissrf-1130032346.md) | [antissrf-1130032346.yaml](antissrf-1130032346.yaml) |
+| anycontainer-125763017 | evidence_only | [anycontainer-125763017.md](anycontainer-125763017.md) | [anycontainer-125763017.yaml](anycontainer-125763017.yaml) |
 | anz2026ppbootcamp-1337882981 | evidence_only | [anz2026ppbootcamp-1337882981.md](anz2026ppbootcamp-1337882981.md) | [anz2026ppbootcamp-1337882981.yaml](anz2026ppbootcamp-1337882981.yaml) |
 | aocoptimizer-jl-943227341 | evidence_only | [aocoptimizer-jl-943227341.md](aocoptimizer-jl-943227341.md) | [aocoptimizer-jl-943227341.yaml](aocoptimizer-jl-943227341.yaml) |
+| apache-provider-47794867 | evidence_only | [apache-provider-47794867.md](apache-provider-47794867.md) | [apache-provider-47794867.yaml](apache-provider-47794867.yaml) |
+| app-actions-on-windows-samples-985020015 | evidence_only | [app-actions-on-windows-samples-985020015.md](app-actions-on-windows-samples-985020015.md) | [app-actions-on-windows-samples-985020015.yaml](app-actions-on-windows-samples-985020015.yaml) |
+| app-extensibility-sample-56016670 | evidence_only | [app-extensibility-sample-56016670.md](app-extensibility-sample-56016670.md) | [app-extensibility-sample-56016670.yaml](app-extensibility-sample-56016670.yaml) |
+| app-templates-511311079 | evidence_only | [app-templates-511311079.md](app-templates-511311079.md) | [app-templates-511311079.yaml](app-templates-511311079.yaml) |
+| appcenter-sdk-unity-extension-153646733 | evidence_only | [appcenter-sdk-unity-extension-153646733.md](appcenter-sdk-unity-extension-153646733.md) | [appcenter-sdk-unity-extension-153646733.yaml](appcenter-sdk-unity-extension-153646733.yaml) |
+| appcenter-test-appium-java-extensions-110340239 | evidence_only | [appcenter-test-appium-java-extensions-110340239.md](appcenter-test-appium-java-extensions-110340239.md) | [appcenter-test-appium-java-extensions-110340239.yaml](appcenter-test-appium-java-extensions-110340239.yaml) |
+| appcenter-test-espresso-extensions-110339822 | evidence_only | [appcenter-test-espresso-extensions-110339822.md](appcenter-test-espresso-extensions-110339822.md) | [appcenter-test-espresso-extensions-110339822.yaml](appcenter-test-espresso-extensions-110339822.yaml) |
+| appcenter-test-xcuitest-extensions-110340108 | evidence_only | [appcenter-test-xcuitest-extensions-110340108.md](appcenter-test-xcuitest-extensions-110340108.md) | [appcenter-test-xcuitest-extensions-110340108.yaml](appcenter-test-xcuitest-extensions-110340108.yaml) |
+| appconsult-msixdevworkshop-178834258 | evidence_only | [appconsult-msixdevworkshop-178834258.md](appconsult-msixdevworkshop-178834258.md) | [appconsult-msixdevworkshop-178834258.yaml](appconsult-msixdevworkshop-178834258.yaml) |
 | apron-635973409 | evidence_only | [apron-635973409.md](apron-635973409.md) | [apron-635973409.yaml](apron-635973409.yaml) |
 | aps-query-toolbox-151137664 | evidence_only | [aps-query-toolbox-151137664.md](aps-query-toolbox-151137664.md) | [aps-query-toolbox-151137664.yaml](aps-query-toolbox-151137664.yaml) |
 | apsi-352732012 | evidence_only | [apsi-352732012.md](apsi-352732012.md) | [apsi-352732012.yaml](apsi-352732012.yaml) |

@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:43:56+00:00'
+evidence_fingerprint: 7806ff13dd943bf3127f776c03e608dde7ca1dda104c3eca1c4de7ba4d1de026
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/When2Call
+  repository_id: 972886063
+  url: https://github.com/NVIDIA/When2Call
+  description: A dataset for training and evaluating LLMs on decision making about "when (not) to call" functions
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-29T00:12:04Z'
+  stars: 76
+  readme_url: https://github.com/NVIDIA/When2Call/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3e7c57a7f978e98d9cd44a1de396e023443bad92
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - evaluation/llm_as_a_judge/aggregate_llm_as_a_judge_results.py
+  - evaluation/llm_as_a_judge/run_openai_inference.py
+  - evaluation/llm_as_a_judge/run_openai_judge.py
+  - evaluation/mcq/lm_eval_harness/when2call/additional_metrics.py
+  repository_tree:
+    status: captured
+    sha: 41156e7d6fa908b31ad2bfb88e7cac4ee08e6cf4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: When (not) to Call Tools
+  why_used: A dataset for training and evaluating LLMs on decision making about "when (not) to call" functions
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - openai
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evaluation/llm_as_a_judge/aggregate_llm_as_a_judge_results.py,
+    evaluation/llm_as_a_judge/run_openai_inference.py, evaluation/llm_as_a_judge/run_openai_judge.py, evaluation/mcq/lm_eval_harness/when2call/additional_metrics.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/When2Call/blob/main/README.md
+  path: README.md
+  blob_sha: 3e7c57a7f978e98d9cd44a1de396e023443bad92
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: cf4e8de47eabaf6f1e57512e9e0bdbbb6330db24
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 54520
+- type: Git tree
+  status: captured
+  sha: 41156e7d6fa908b31ad2bfb88e7cac4ee08e6cf4
+  truncated: false
+- type: source_file
+  path: evaluation/llm_as_a_judge/aggregate_llm_as_a_judge_results.py
+  blob_sha: 5551cc525d57755f36b1b7a6f7a4a53f333478f7
+  retrieved: true
+- type: source_file
+  path: evaluation/llm_as_a_judge/run_openai_inference.py
+  blob_sha: 75281cebbd82f9e3388ccf46fea14db07379f77a
+  retrieved: true
+- type: source_file
+  path: evaluation/llm_as_a_judge/run_openai_judge.py
+  blob_sha: 0beef09975d5aeca02f0369e1d85b759316cfddb
+  retrieved: true
+- type: source_file
+  path: evaluation/mcq/lm_eval_harness/when2call/additional_metrics.py
+  blob_sha: 2b1cd9bfb939004875a313c04b11e67fe2ee5af5
+  retrieved: true

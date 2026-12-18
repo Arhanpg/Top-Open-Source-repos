@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:38:39+00:00'
+evidence_fingerprint: 86d629b561ea3b91fe8ae428d8f5224ab97417a570382fda0d28e5feaf781134
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/insertions-client
+  repository_id: 265273989
+  url: https://github.com/dotnet/insertions-client
+  description: null
+  default_branch: archive
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-14T23:07:59Z'
+  stars: 2
+  readme_url: https://github.com/dotnet/insertions-client/blob/archive/README.md
+  readme_path: README.md
+  readme_sha: 44c8f7fe87c2e8cc9c8565703bd8b6a7f4706229
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: fefac0e2b8c6df48e3d5fc53f8bf4505bb267e71
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is the public version of the internal dotnet-insertions-client repo that is used in the internal
+    staging repo for preparing insertions into Visual Studio. It is not used for any public actions so we have only
+    been using the internal repo. Let''s archive the public version and direct people to the internal repo instead:
+    https://dev.azure.com/dnceng/internal/_git/dotnet-insertions-client?path=/README.md&version=GBmain'
+  why_used: 'This is the public version of the internal dotnet-insertions-client repo that is used in the internal
+    staging repo for preparing insertions into Visual Studio. It is not used for any public actions so we have only
+    been using the internal repo. Let''s archive the public version and direct people to the internal repo instead:
+    https://dev.azure.com/dnceng/internal/_git/dotnet-insertions-client?path=/README.md&version=GBmain'
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/insertions-client/blob/archive/README.md
+  path: README.md
+  blob_sha: 44c8f7fe87c2e8cc9c8565703bd8b6a7f4706229
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 171021
+- type: Git tree
+  status: captured
+  sha: fefac0e2b8c6df48e3d5fc53f8bf4505bb267e71
+  truncated: false

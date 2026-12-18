@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:54:25+00:00'
+evidence_fingerprint: 1e7fcc33bb17b420c5e6646bb8ac08af7797446a10fc82dd19e6c0e6b2247808
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/cloudbase-framework
+  repository_id: 256659361
+  url: https://github.com/Tencent/cloudbase-framework
+  description: ' 腾讯云开发云原生一体化部署工具 🚀  CloudBase Framework：一键部署，不限框架语言，云端一体化开发，基于Serverless 架构'
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-08T10:10:32Z'
+  stars: 1991
+  readme_url: https://github.com/Tencent/cloudbase-framework/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7d9743d68317049073899626659dceea14c674bb
+  manifest_paths:
+  - package.json
+  - scripts/package.json
+  - packages/cloudbase-next-builder/package.json
+  - packages/cloudbase-node-builder/package.json
+  - packages/cloudbase-nuxt-builder/package.json
+  - packages/cloudbase-static-builder/package.json
+  source_files_inspected:
+  - packages/cloudbase-next-builder/src/index.ts
+  - packages/cloudbase-node-builder/src/index.ts
+  - packages/cloudbase-nuxt-builder/src/index.ts
+  - packages/cloudbase-static-builder/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 2269f1e89cdabe2b96087c49bfa5ed1e02f38c75
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!TIP] > 想要更智能的开发体验？试试 CloudBase AI ToolKit - 用自然语言描述需求，AI 帮你生成代码并自动部署到云端。 > 快速上手'
+  why_used: 腾讯云开发云原生一体化部署工具 🚀  CloudBase Framework：一键部署，不限框架语言，云端一体化开发，基于Serverless 架构
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Dockerfile
+    - Vue
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/eslint-parser'
+    - '@babel/preset-env'
+    - '@cloudbase/framework-core'
+    - '@cloudbase/toolbox'
+    - '@lerna/create-symlink'
+    - '@types/archiver'
+    - '@types/babel-core'
+    - '@types/babel__core'
+    - '@types/fs-extra'
+    - '@types/node'
+    - '@types/node-fetch'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - archiver
+    - conventional-changelog-cli
+    - cpy
+    - cz-conventional-changelog
+    - del
+    - eslint
+    - eslint-config-tencent
+    - eslint-plugin-header
+    - express
+    - fs-extra
+    - got
+    - jszip
+    - lerna
+    - license-checker
+    - mdmod
+    - mkdirp
+    - rimraf
+    - serverless-http
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/cloudbase-next-builder/src/index.ts,
+    packages/cloudbase-node-builder/src/index.ts, packages/cloudbase-nuxt-builder/src/index.ts, packages/cloudbase-static-builder/src/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/cloudbase-framework/blob/master/README.md
+  path: README.md
+  blob_sha: 7d9743d68317049073899626659dceea14c674bb
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b37fb3f71ee11d413b5d181ac61cf9a7099ee020
+  retrieved: true
+- type: manifest
+  path: scripts/package.json
+  blob_sha: 6bb438c36b55df1032d0cf66da5fad3d3a06711c
+  retrieved: true
+- type: manifest
+  path: packages/cloudbase-next-builder/package.json
+  blob_sha: 13ec6a9ae2cc350337d88c9669059a08e0bb9527
+  retrieved: true
+- type: manifest
+  path: packages/cloudbase-node-builder/package.json
+  blob_sha: 3f6d96045961bccbaf220668e74d1ca1e65da91b
+  retrieved: true
+- type: manifest
+  path: packages/cloudbase-nuxt-builder/package.json
+  blob_sha: 6bc6c485b0d67fc66690e72891851991d0ccdcc5
+  retrieved: true
+- type: manifest
+  path: packages/cloudbase-static-builder/package.json
+  blob_sha: 0c41f82d6107d0d599618c86b9a5cab96c58591e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 253829
+    Dockerfile: 3380
+    Vue: 3193
+- type: Git tree
+  status: captured
+  sha: 2269f1e89cdabe2b96087c49bfa5ed1e02f38c75
+  truncated: false
+- type: source_file
+  path: packages/cloudbase-next-builder/src/index.ts
+  blob_sha: cd7d6f9a22b93dea47d78c4f6ec81d7bef6f3fda
+  retrieved: true
+- type: source_file
+  path: packages/cloudbase-node-builder/src/index.ts
+  blob_sha: 28224b0c388bca0ff6023f344d62afec0ebf25f4
+  retrieved: true
+- type: source_file
+  path: packages/cloudbase-nuxt-builder/src/index.ts
+  blob_sha: 1773467375a2313eb174bce7777a472376b8af82
+  retrieved: true
+- type: source_file
+  path: packages/cloudbase-static-builder/src/index.ts
+  blob_sha: 08f51a219652bb0f106743051eeae1c836934ee2
+  retrieved: true

@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:36:40+00:00'
+evidence_fingerprint: 040729da003a8362f18867253b2ca2eca2cff95ad86a334fa64f7791769cd37e
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/gigya-php-sdk
+  repository_id: 217291668
+  url: https://github.com/SAP/gigya-php-sdk
+  description: SAP CDC (Gigya) php sdk for server
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T14:21:06Z'
+  stars: 10
+  readme_url: https://github.com/SAP/gigya-php-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7a32bc0e4301caf2104fabca285ce3df209063e3
+  manifest_paths:
+  - composer.json
+  source_files_inspected:
+  - src/CertificateUtils.php
+  - src/GSArray.php
+  - src/GSException.php
+  - src/GSKeyNotFoundException.php
+  repository_tree:
+    status: captured
+    sha: c357d21a68cfd6ff117da1968901b73be3933c08
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Learn more
+  why_used: SAP CDC (Gigya) php sdk for server
+  core_features: []
+  technology_stack:
+    languages:
+    - PHP
+    frameworks_and_libraries: []
+    dependencies:
+    - ext-curl
+    - ext-json
+    - ext-mbstring
+    - ext-openssl
+    - firebase/php-jwt
+    - phpunit/phpunit
+    build_and_package_tools:
+    - Composer manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/CertificateUtils.php,
+    src/GSArray.php, src/GSException.php, src/GSKeyNotFoundException.php'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/gigya-php-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: 7a32bc0e4301caf2104fabca285ce3df209063e3
+  retrieved: true
+- type: manifest
+  path: composer.json
+  blob_sha: 00bb42961c135e21470225aaac832331f8295e04
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PHP: 59099
+- type: Git tree
+  status: captured
+  sha: c357d21a68cfd6ff117da1968901b73be3933c08
+  truncated: false
+- type: source_file
+  path: src/CertificateUtils.php
+  blob_sha: 172e0189db860c3376898f050fb89d262cfb8e66
+  retrieved: true
+- type: source_file
+  path: src/GSArray.php
+  blob_sha: ccd5bb63fa39a8db0c53850e7d17fa7ee5595f35
+  retrieved: true
+- type: source_file
+  path: src/GSException.php
+  blob_sha: 3adbd3720ee38bb18f54d7e788d53a8b7cb3ac26
+  retrieved: true
+- type: source_file
+  path: src/GSKeyNotFoundException.php
+  blob_sha: 8cedf163dafdc4784b5b1873cd15d38eb8888bd2
+  retrieved: true

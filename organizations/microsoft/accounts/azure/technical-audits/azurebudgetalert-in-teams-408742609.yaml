@@ -1,0 +1,63 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:48:23+00:00'
+evidence_fingerprint: d3e19f7727d6911b4a75802e7c69d4660ed1d4c996c7e5cf7086e51fe47932bd
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureBudgetAlert-in-Teams
+  repository_id: 408742609
+  url: https://github.com/Azure/AzureBudgetAlert-in-Teams
+  description: Receive your Azure Budget alerts directly into Microsoft Teams
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-10-07T06:32:10Z'
+  stars: 21
+  readme_url: https://github.com/Azure/AzureBudgetAlert-in-Teams/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 15e888672f0cb30015742f4344ba877da6f03c13
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: a7013ecd6f807af397cc89f5179296cd88cc7d4a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This Azure template deploys and configures budget alerts at the subscription level and notifies the user
+    in Microsoft Teams via an adaptive card when a budget threshold is met.
+  why_used: Receive your Azure Budget alerts directly into Microsoft Teams
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureBudgetAlert-in-Teams/blob/main/README.md
+  path: README.md
+  blob_sha: 15e888672f0cb30015742f4344ba877da6f03c13
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 417
+- type: Git tree
+  status: captured
+  sha: a7013ecd6f807af397cc89f5179296cd88cc7d4a
+  truncated: false

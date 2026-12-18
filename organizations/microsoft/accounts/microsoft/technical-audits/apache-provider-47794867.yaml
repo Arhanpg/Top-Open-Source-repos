@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:36:20+00:00'
+evidence_fingerprint: 34bea5d86b2ede6bdbb043e2237b8780a2e55fa973a41809a82b96a37d8a5ac1
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Apache-Provider
+  repository_id: 47794867
+  url: https://github.com/microsoft/Apache-Provider
+  description: Apache Monitoring Agent for OMI Server
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-26T04:28:56Z'
+  stars: 15
+  readme_url: https://github.com/microsoft/Apache-Provider/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 155ad941966b75e9dae88866cf3cd6d2e0dffc5a
+  manifest_paths:
+  - build/Makefile
+  source_files_inspected:
+  - installer/bundle/create_bundle.sh
+  - installer/conf/apache_config.sh
+  - installer/oss-release.sh
+  - source/code/include/mmap_region.h
+  repository_tree:
+    status: captured
+    sha: 1007d6ceb1a9382463c944aa893af0fe47415cdf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Thank you for your support and contributions to **Apache-Provider**.
+  why_used: Apache Monitoring Agent for OMI Server
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Shell
+    - Makefile
+    - IDL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: installer/bundle/create_bundle.sh,
+    installer/conf/apache_config.sh, installer/oss-release.sh, source/code/include/mmap_region.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Apache-Provider/blob/master/README.md
+  path: README.md
+  blob_sha: 155ad941966b75e9dae88866cf3cd6d2e0dffc5a
+  retrieved: true
+- type: manifest
+  path: build/Makefile
+  blob_sha: fe1996d10a426169842b7a8343ce40dc059e6447
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 485143
+    C: 169474
+    Shell: 35902
+    Makefile: 35638
+    IDL: 6603
+- type: Git tree
+  status: captured
+  sha: 1007d6ceb1a9382463c944aa893af0fe47415cdf
+  truncated: false
+- type: source_file
+  path: installer/bundle/create_bundle.sh
+  blob_sha: 92819f80b82909109aa6d8de1dfa9557c17ac23a
+  retrieved: true
+- type: source_file
+  path: installer/conf/apache_config.sh
+  blob_sha: debeab1ace11715c8b6c0c85f4971f42d8a80421
+  retrieved: true
+- type: source_file
+  path: installer/oss-release.sh
+  blob_sha: 4f729d4764d8586fc5de8f8f353bb957a77030b1
+  retrieved: true
+- type: source_file
+  path: source/code/include/mmap_region.h
+  blob_sha: 64e9a724a5a494ca41af92c3c66d42766bb91a3c
+  retrieved: true

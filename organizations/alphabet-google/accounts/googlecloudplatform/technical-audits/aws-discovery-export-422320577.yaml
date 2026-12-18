@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:34:52+00:00'
+evidence_fingerprint: 7395488109463a1dd4f07266820e739a7345b315895dabd2c95b4ec4193d4eb3
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/aws-discovery-export
+  repository_id: 422320577
+  url: https://github.com/GoogleCloudPlatform/aws-discovery-export
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-11T19:47:58Z'
+  stars: 20
+  readme_url: https://github.com/GoogleCloudPlatform/aws-discovery-export/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 406e4974bc69181a0d35339b78ea0480738784b6
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - aws_resource_scan.py
+  - db/db_info.py
+  - db/mysql_scanner.py
+  - db/postgresql_scanner.py
+  repository_tree:
+    status: captured
+    sha: 2768689bb5cf0e9702351a3205c7c843fc7b06e8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2021 Google LLC
+  why_used: Copyright 2021 Google LLC
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws_resource_scan.py,
+    db/db_info.py, db/mysql_scanner.py, db/postgresql_scanner.py'
+  setup_and_usage:
+  - 'Stratozone AWS export usage: - Step 1: Login to AWS Console'
+  - 'Stratozone AWS export usage: - Step 2: Launch Cloud Shell \'
+  - 'Stratozone AWS export usage: > __NOTE:__ For RDS collection, please use an ec2 instance that can connect to
+    the database.'
+  - 'Stratozone AWS export usage: - Step 3: Clone project to local shell'
+  - 'Stratozone AWS export usage: git clone https://github.com/GoogleCloudPlatform/aws-to-stratozone-export.git'
+  - 'Stratozone AWS export usage: - Step 4: Access cloned project directory'
+  - 'Stratozone AWS export usage: cd aws-to-stratozone-export/'
+  - 'Stratozone AWS export usage: - Step 5: Install required components'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/aws-discovery-export/blob/master/README.md
+  path: README.md
+  blob_sha: 406e4974bc69181a0d35339b78ea0480738784b6
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 2d3f09b1f1471a28033ea3f9355ab9d9a9c84059
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 126772
+- type: Git tree
+  status: captured
+  sha: 2768689bb5cf0e9702351a3205c7c843fc7b06e8
+  truncated: false
+- type: source_file
+  path: aws_resource_scan.py
+  blob_sha: 5ffee5e621b98c9bc48e9ff24d5e012765bd60ec
+  retrieved: true
+- type: source_file
+  path: db/db_info.py
+  blob_sha: f6a3bca47dae4ecb83f0476149fdd3cc18b51119
+  retrieved: true
+- type: source_file
+  path: db/mysql_scanner.py
+  blob_sha: 822a8c07fe21e42182266350450414bcd1e20683
+  retrieved: true
+- type: source_file
+  path: db/postgresql_scanner.py
+  blob_sha: 785e07a7b42f60c9b74663bbd06bcf6a59122efd
+  retrieved: true

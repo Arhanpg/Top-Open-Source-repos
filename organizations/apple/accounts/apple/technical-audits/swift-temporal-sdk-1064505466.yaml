@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:33:28+00:00'
+evidence_fingerprint: 4d2c7a2f81de261af40bdf453f06a04c8095b7fb0482a6d0abc494d7701a1166
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-temporal-sdk
+  repository_id: 1064505466
+  url: https://github.com/apple/swift-temporal-sdk
+  description: Swift SDK for Temporal
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T11:03:12Z'
+  stars: 324
+  readme_url: https://github.com/apple/swift-temporal-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a33764e9bcad02d73c7a77bf1b90f4c1cccbfd75
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - .github/scripts/create-release.sh
+  - Package.swift
+  - scripts/run-linkage-test.sh
+  - Snippets/DataConversion.swift
+  repository_tree:
+    status: captured
+    sha: 4dc6c702e18df0e771f7d69dba5a26da54819ca6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Temporal is a distributed, scalable, durable, and highly available orchestration engine used to execute
+    asynchronous, long-running business logic in a scalable and resilient way.
+  why_used: Swift SDK for Temporal
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Makefile
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/create-release.sh,
+    Package.swift, scripts/run-linkage-test.sh, Snippets/DataConversion.swift'
+  setup_and_usage:
+  - 'Usage: Here''s a simple example showing how to create a workflow and activity:'
+  - 'Usage: import GRPCNIOTransportHTTP2Posix'
+  - 'Usage: // Define an activity'
+  - 'Usage: struct GreetingActivities {'
+  - 'Usage: func sayHello(input: String) -> String {'
+  - 'Usage: struct GreetingWorkflow {'
+  - 'Usage: mutating func run(context: WorkflowContext , input: String) async throws -> String {'
+  - 'Usage: let greeting = try await context.executeActivity('
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-temporal-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: a33764e9bcad02d73c7a77bf1b90f4c1cccbfd75
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 95f0054f151d396b754470ce9e2d5f8bbc3149c6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 7986488
+    Makefile: 3530
+    Shell: 1983
+    C: 1324
+- type: Git tree
+  status: captured
+  sha: 4dc6c702e18df0e771f7d69dba5a26da54819ca6
+  truncated: false
+- type: source_file
+  path: .github/scripts/create-release.sh
+  blob_sha: 725b7c96b66acb033567f4f9eb4cd369a62e976d
+  retrieved: true
+- type: source_file
+  path: Package.swift
+  blob_sha: 2b47b7414b6c1871d6207fd481c6285da1822db3
+  retrieved: true
+- type: source_file
+  path: scripts/run-linkage-test.sh
+  blob_sha: 1ee1a1227708e72ec8772d2aa1bf4f82cb34f915
+  retrieved: true
+- type: source_file
+  path: Snippets/DataConversion.swift
+  blob_sha: 45a957c1935c3b60b8f6b2fbdb4b4294b0979555
+  retrieved: true

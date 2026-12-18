@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:35:24+00:00'
+evidence_fingerprint: 09aac4e19cc5a238f44572d5b90221b312e6af827aa1ad576b128cdd57f5a781
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/alexa-skill-authentication
+  repository_id: 167454167
+  url: https://github.com/aws-samples/alexa-skill-authentication
+  description: This Alexa skill provides users the ability to get flash briefings on Company's KPI's. The skill
+    demonstrates how to use AWS Lambda with SNS to enable authentication within a skill by providing users the ability
+    to utter a 4 digit PIN.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-30T07:49:18Z'
+  stars: 7
+  readme_url: https://github.com/aws-samples/alexa-skill-authentication/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7783c1c57fbd4a85c89926759de8c1939e994768
+  manifest_paths:
+  - lambda/custom/package.json
+  source_files_inspected:
+  - lambda/custom/index.js
+  - deploy-lambda.sh
+  - hooks/pre_deploy_hook.sh
+  - lambda/custom/Handlers/auth.js
+  repository_tree:
+    status: captured
+    sha: 13648c95d8b38723afa140bf3f781dc41cfec428
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This Alexa Skill provides users the ability to get flash briefings on Company's KPI's. The Skill demonstrates
+    how to use AWS Lambda and SNS to enable Voice + SMS based Authentication within a Skill. You will also learn
+    to Publish this Skill as a Private skill to an Alexa for Business account rather than the public Alexa Skills
+    Store.
+  why_used: This Alexa skill provides users the ability to get flash briefings on Company's KPI's. The skill demonstrates
+    how to use AWS Lambda with SNS to enable authentication within a skill by providing users the ability to utter
+    a 4 digit PIN.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - ask-sdk
+    - ask-sdk-core
+    - ask-sdk-model
+    - comma-number
+    - moment
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/custom/index.js,
+    deploy-lambda.sh, hooks/pre_deploy_hook.sh, lambda/custom/Handlers/auth.js'
+  setup_and_usage:
+  - 'Installation: 1. **Clone** the repository.'
+  - 'Installation: $ git clone https://github.com/aws-samples/alexa-skill-authentication'
+  - 'Installation: 2. If it''s your first time using it, **initiatialize** the ASK CLI by navigating into the repository
+    and running ask command: ask init. Follow the prompts. This will initialize credentials profile and help you
+    configure credentials to access Alexa Skills Kit Developer Console and the AWS Console.'
+  - 'Installation: $ cd alexa-skill-authentication'
+  - 'Installation: 3. Install npm dependencies by navigating into the /lambda/custom directory and running the npm
+    command: npm install'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/alexa-skill-authentication/blob/master/README.md
+  path: README.md
+  blob_sha: 7783c1c57fbd4a85c89926759de8c1939e994768
+  retrieved: true
+- type: manifest
+  path: lambda/custom/package.json
+  blob_sha: fc3edf16b681b9836b57b75608a4b0c6b7bbc59d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 23291
+    Shell: 1509
+- type: Git tree
+  status: captured
+  sha: 13648c95d8b38723afa140bf3f781dc41cfec428
+  truncated: false
+- type: source_file
+  path: lambda/custom/index.js
+  blob_sha: 0902b7965f1dae3f7c41442473a0fd7d735e9198
+  retrieved: true
+- type: source_file
+  path: deploy-lambda.sh
+  blob_sha: d2906837a13d0fde7bbee21d580cafb29e89fd34
+  retrieved: true
+- type: source_file
+  path: hooks/pre_deploy_hook.sh
+  blob_sha: 33207e6847260426f143f275ccd94bc9966f3bdb
+  retrieved: true
+- type: source_file
+  path: lambda/custom/Handlers/auth.js
+  blob_sha: 3a426960372741aef898b015cd2346f990078f49
+  retrieved: true

@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:56:48+00:00'
+evidence_fingerprint: 6dc9b45bf8f3c4f659b0d1b1fdca86fc3b73c17c75ba853b4d0e9c32a20b1fc3
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/sw360-frontend
+  repository_id: 632615761
+  url: https://github.com/siemens/sw360-frontend
+  description: Frontend
+  default_branch: main
+  license_spdx: EPL-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-11T05:16:08Z'
+  stars: 0
+  readme_url: https://github.com/siemens/sw360-frontend/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c9484c601d50b278c9dc1603a282e0b06ab7cc81
+  manifest_paths:
+  - Dockerfile
+  - package.json
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - src/components/sw360/index.ts
+  - src/contexts/index.ts
+  - src/hooks/index.ts
+  - src/object-types/index.ts
+  repository_tree:
+    status: captured
+    sha: 6e28475b4f8a8d12d579e81decbfb9a553507b3b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the main UI interface for SW360 project.
+  why_used: Frontend
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - CSS
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@biomejs/biome'
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@playwright/test'
+    - '@tanstack/react-table'
+    - '@types/country-list'
+    - '@types/crypto-js'
+    - '@types/he'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - bootstrap
+    - classnames
+    - commitlint
+    - country-list
+    - crypto-js
+    - cypress
+    - date-fns
+    - diff
+    - dotenv
+    - flag-icons
+    - he
+    - html-react-parser
+    - http-status-codes
+    - husky
+    - jwt-decode
+    - lint-staged
+    - next
+    - next-auth
+    - next-intl
+    - next-themes
+    - packageurl-js
+    - preact
+    - prettier
+    - prettier-plugin-organize-imports
+    - react
+    - react-bootstrap
+    - react-cookie
+    - react-datepicker
+    - react-dom
+    - react-icons
+    - rxjs
+    - systeminformation
+    - ts-node
+    - tsc-files
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/components/sw360/index.ts,
+    src/contexts/index.ts, src/hooks/index.ts, src/object-types/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/sw360-frontend/blob/main/README.md
+  path: README.md
+  blob_sha: c9484c601d50b278c9dc1603a282e0b06ab7cc81
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: b96999adaa9a20c1451b8087d74847d1604e4eae
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b109ff76cf08899771f34b3e522ebd17b70bd9ab
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 97ade96c8beca32da2b082c9f669bf999fdabc04
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 4729356
+    JavaScript: 92071
+    CSS: 41589
+    Shell: 12209
+    Dockerfile: 3261
+- type: Git tree
+  status: captured
+  sha: 6e28475b4f8a8d12d579e81decbfb9a553507b3b
+  truncated: false
+- type: source_file
+  path: src/components/sw360/index.ts
+  blob_sha: fc3cd06c0f6a9506559dd51364977f3bf22edd1a
+  retrieved: true
+- type: source_file
+  path: src/contexts/index.ts
+  blob_sha: 20692ab2ec1b9367e519bbf792d97cdad305cd33
+  retrieved: true
+- type: source_file
+  path: src/hooks/index.ts
+  blob_sha: 4d8a2353ceab2fcd896c3a8ebcee45f32621fca3
+  retrieved: true
+- type: source_file
+  path: src/object-types/index.ts
+  blob_sha: 0364c625606fb09615a2c19e47b44c33e061800a
+  retrieved: true

@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:41:52+00:00'
+evidence_fingerprint: f7179ab0f43ef69df8388e96d0a20ae900b01dd68a12d19e6ac4a66cb44a9010
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/sscep
+  repository_id: 136335585
+  url: https://github.com/siemens/sscep
+  description: SSCEP is a command line client for the SCEP protocol
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2018-06-06T14:04:32Z'
+  stars: 0
+  readme_url: https://github.com/siemens/sscep/blob/master/README
+  readme_path: README
+  readme_sha: d0bce63c4cbb723472a29ca31070a42465e87992
+  manifest_paths:
+  - CMakeLists.txt
+  - Makefile
+  source_files_inspected:
+  - applink.c
+  - cmd.h
+  - conf.h
+  - configuration.c
+  repository_tree:
+    status: captured
+    sha: b12f52fe875eb8acaec5d247015747999fb952b9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SSCEP - Simple SCEP client for Unix Copyright (c) Jarkko Turkulainen 2003. All rights reserved. See the
+    file COPYRIGHT for licensing information. ===========================================================
+  why_used: SSCEP is a command line client for the SCEP protocol
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Shell
+    - C++
+    - Makefile
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: applink.c, cmd.h,
+    conf.h, configuration.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/sscep/blob/master/README
+  path: README
+  blob_sha: d0bce63c4cbb723472a29ca31070a42465e87992
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: d5de0df0b7887ad52319048dadf11be6a6c3ba1d
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 671399c6c1af4f711de034b22ed05fd5b91a7a6a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 174361
+    Shell: 4372
+    C++: 667
+    Makefile: 436
+    CMake: 340
+- type: Git tree
+  status: captured
+  sha: b12f52fe875eb8acaec5d247015747999fb952b9
+  truncated: false
+- type: source_file
+  path: applink.c
+  blob_sha: 54a0a642628a25c6a5a0909c2b50174c22f5052d
+  retrieved: true
+- type: source_file
+  path: cmd.h
+  blob_sha: 88347c2a05712572a1d29ce2348987a89b7b988a
+  retrieved: true
+- type: source_file
+  path: conf.h
+  blob_sha: f4a598823e3034adc8b10f4e0fb9617ba1494fbe
+  retrieved: true
+- type: source_file
+  path: configuration.c
+  blob_sha: 83489e5336e880d12e15590b4a5becd19e51cd94
+  retrieved: true

@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:34:05+00:00'
+evidence_fingerprint: ac114956401057097e8a1c8f877f7d9818f71a951f2634a5db382b99de1e3fa0
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Vela
+  repository_id: 1345245053
+  url: https://github.com/NVIDIA/Vela
+  description: Visualization Engine & Libraries on ANARI
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T16:59:23Z'
+  stars: 5
+  readme_url: https://github.com/NVIDIA/Vela/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d67b646c3e1ac71cb6eb307f2bf299e0491663f1
+  manifest_paths:
+  - CMakeLists.txt
+  - external/CMakeLists.txt
+  - src/CMakeLists.txt
+  - cmake/build_deps/CMakeLists.txt
+  - external/vela_agx/CMakeLists.txt
+  - external/vela_catch/CMakeLists.txt
+  source_files_inspected:
+  - external/vela_fmtlib/src/fmt.cc
+  - external/vela_fmtlib/src/format.cc
+  - external/vela_fmtlib/src/os.cc
+  - external/vela_tinygltf/src/tiny_gltf.cc
+  repository_tree:
+    status: captured
+    sha: 319a2eadcf001cca0fd53cc40ee858d637fa0ddf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Vela ====
+  why_used: Visualization Engine & Libraries on ANARI
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Lua
+    - CMake
+    - Cuda
+    - Python
+    - Roff
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: external/vela_fmtlib/src/fmt.cc,
+    external/vela_fmtlib/src/format.cc, external/vela_fmtlib/src/os.cc, external/vela_tinygltf/src/tiny_gltf.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Vela/blob/main/README.md
+  path: README.md
+  blob_sha: d67b646c3e1ac71cb6eb307f2bf299e0491663f1
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 6fb38deadd0c78c57a267eb019db0ca74073174f
+  retrieved: true
+- type: manifest
+  path: external/CMakeLists.txt
+  blob_sha: 1200e618386b78694030f32a706e7e439b0e8e14
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: b2772d26c18c3dbf648811e592c4d4767909f84a
+  retrieved: true
+- type: manifest
+  path: cmake/build_deps/CMakeLists.txt
+  blob_sha: df4b85e65b6c49b95be4e40b38da455779828d83
+  retrieved: true
+- type: manifest
+  path: external/vela_agx/CMakeLists.txt
+  blob_sha: 0b7da7735223c434105c617d14a041886d574a0d
+  retrieved: true
+- type: manifest
+  path: external/vela_catch/CMakeLists.txt
+  blob_sha: 46e728c001ce3094e6c0cd641d5d84fe625015f1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 6243860
+    C: 121857
+    Lua: 108447
+    CMake: 70340
+    Cuda: 64949
+    Python: 30051
+    Roff: 241
+- type: Git tree
+  status: captured
+  sha: 319a2eadcf001cca0fd53cc40ee858d637fa0ddf
+  truncated: false
+- type: source_file
+  path: external/vela_fmtlib/src/fmt.cc
+  blob_sha: fb514ad761fc067d87c050abd45253c735a8ed9c
+  retrieved: true
+- type: source_file
+  path: external/vela_fmtlib/src/format.cc
+  blob_sha: 391d3a248c26110e3bb165c6515b2a61ebd50bf7
+  retrieved: true
+- type: source_file
+  path: external/vela_fmtlib/src/os.cc
+  blob_sha: 273664997620cb0fdcb2bc592a2a6c965ead1c2c
+  retrieved: true
+- type: source_file
+  path: external/vela_tinygltf/src/tiny_gltf.cc
+  blob_sha: ae12af6038a4fa94b98a30b5a0ee4255b080154a
+  retrieved: true

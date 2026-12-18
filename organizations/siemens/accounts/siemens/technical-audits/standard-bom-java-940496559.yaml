@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:49:16+00:00'
+evidence_fingerprint: 27662aec2fda4ce7ed6ca8f0d029d019ca997532261a8d5ec2c757f0e92d12c6
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/standard-bom-java
+  repository_id: 940496559
+  url: https://github.com/siemens/standard-bom-java
+  description: A Java library for creating and consuming SBOMs in Standard BOM format
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-15T15:09:38Z'
+  stars: 20
+  readme_url: https://github.com/siemens/standard-bom-java/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0aef1f3669fa037d6ad6dc7f1139316809f4e6fb
+  manifest_paths:
+  - build.gradle
+  source_files_inspected:
+  - src/main/java/com/siemens/sbom/standardbom/BomEntrySortComparator.java
+  - src/main/java/com/siemens/sbom/standardbom/internal/CustomPropertySorter.java
+  - src/main/java/com/siemens/sbom/standardbom/internal/ExtRefProcessor.java
+  - src/main/java/com/siemens/sbom/standardbom/internal/FileProtocolHandler.java
+  repository_tree:
+    status: captured
+    sha: 256a9edf8bf025491a3523f8b3c119d5a1129063
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Java library for creating and consuming documents in standard-bom format. "Standard BOM" is our Siemens-internal
+    SBOM format. Every Standard BOM document is a 100% CycloneDX document, so consumers who do not know about Standard
+    BOM can just treat it as CycloneDX and be happy.
+  why_used: A Java library for creating and consuming SBOMs in Standard BOM format
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/siemens/sbom/standardbom/BomEntrySortComparator.java,
+    src/main/java/com/siemens/sbom/standardbom/internal/CustomPropertySorter.java, src/main/java/com/siemens/sbom/standardbom/internal/ExtRefProcessor.java,
+    src/main/java/com/siemens/sbom/standardbom/internal/FileProtocolHandler.java'
+  setup_and_usage:
+  - 'Usage: The API is described in detail in the'
+  - 'Usage: Javadoc documentation.'
+  - 'Usage: Here are some examples:'
+  - 'Usage: - Read a Standard BOM from an input stream:'
+  - 'Usage: StandardBom bom = null;'
+  - 'Usage: try (InputStream is = getClass().getResourceAsStream("standard-bom.json")) {'
+  - 'Usage: bom = new StandardBomParser().parse(is);'
+  - 'Usage: - Read a Standard BOM from a file:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/standard-bom-java/blob/main/README.md
+  path: README.md
+  blob_sha: 0aef1f3669fa037d6ad6dc7f1139316809f4e6fb
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 63d645a5c04b3aa82fba268ebef184955bed1e11
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 138254
+- type: Git tree
+  status: captured
+  sha: 256a9edf8bf025491a3523f8b3c119d5a1129063
+  truncated: false
+- type: source_file
+  path: src/main/java/com/siemens/sbom/standardbom/BomEntrySortComparator.java
+  blob_sha: a92f6d63cbf289fd71f703d6ff034eb722d45389
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/siemens/sbom/standardbom/internal/CustomPropertySorter.java
+  blob_sha: c29ed1ab8835e8a93427da983ae27e0ac89ae13e
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/siemens/sbom/standardbom/internal/ExtRefProcessor.java
+  blob_sha: 2f9cc84c2ebf5d3b7e1452213725a638dbdc12fe
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/siemens/sbom/standardbom/internal/FileProtocolHandler.java
+  blob_sha: 2c3bc2ec42afef707ec44d9c764f8813bf4882c8
+  retrieved: true

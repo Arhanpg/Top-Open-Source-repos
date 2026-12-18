@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:53:20+00:00'
+evidence_fingerprint: 869129d049c5661db6caa20211f752ff0cd51b9ba6fb8895256d0dc194c8276a
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureChestXRay
+  repository_id: 119908078
+  url: https://github.com/Azure/AzureChestXRay
+  description: Intelligent disease prediction system that can help radiologists review Chest X-rays more efficiently.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-09-04T05:27:10Z'
+  stars: 88
+  readme_url: https://github.com/Azure/AzureChestXRay/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bea4c09f8f31d64db5c93e693fe06f34dbfbb6f0
+  manifest_paths:
+  - AzureChestXRay_AMLWB/Code/docker/Dockerfile
+  source_files_inspected:
+  - AzureChestXRay_AMLWB/Code/src/azure_chestxray_cam.py
+  - AzureChestXRay_AMLWB/Code/src/azure_chestxray_keras_utils.py
+  - AzureChestXRay_AMLWB/Code/src/azure_chestxray_utils.py
+  repository_tree:
+    status: captured
+    sha: d40101c09278fd205a7c5fe11284b584f463c24a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the code for the blog post: Using Microsoft AI to Build a Lung-Disease Prediction
+    Model using Chest X-Ray Images, by Xiaoyong Zhu, George Iordanescu, Ilia Karmanov, data scientists from Microsoft,
+    and Mazen Zawaideh, radiologist resident from University of Washington Medical Center.'
+  why_used: Intelligent disease prediction system that can help radiologists review Chest X-rays more efficiently.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Jupyter Notebook
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AzureChestXRay_AMLWB/Code/src/azure_chestxray_cam.py,
+    AzureChestXRay_AMLWB/Code/src/azure_chestxray_keras_utils.py, AzureChestXRay_AMLWB/Code/src/azure_chestxray_pytorch_utils.py,
+    AzureChestXRay_AMLWB/Code/src/azure_chestxray_utils.py'
+  setup_and_usage: []
+  limitations:
+  - 'Tools and Platforms: - Deep Learning VMs with GPU acceleration is used as the compute environment'
+  - 'Tools and Platforms: - Azure Machine Learning is used as a managed machine learning service for project management,
+    run history and version control, and model deployment'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureChestXRay/blob/master/README.md
+  path: README.md
+  blob_sha: bea4c09f8f31d64db5c93e693fe06f34dbfbb6f0
+  retrieved: true
+- type: manifest
+  path: AzureChestXRay_AMLWB/Code/docker/Dockerfile
+  blob_sha: 1dc4a2498f67a407befa7937b0035f296905aafb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 5646060
+    Jupyter Notebook: 4445840
+    Python: 24397
+    Dockerfile: 985
+- type: Git tree
+  status: captured
+  sha: d40101c09278fd205a7c5fe11284b584f463c24a
+  truncated: false
+- type: source_file
+  path: AzureChestXRay_AMLWB/Code/src/azure_chestxray_cam.py
+  blob_sha: 08cdfa13e024a1e0454e717ada0b285623c8c1b0
+  retrieved: true
+- type: source_file
+  path: AzureChestXRay_AMLWB/Code/src/azure_chestxray_keras_utils.py
+  blob_sha: a3c2e5966b9471a58c3b1b40fe0cfcdc03bc8211
+  retrieved: true
+- type: source_file
+  path: AzureChestXRay_AMLWB/Code/src/azure_chestxray_pytorch_utils.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: AzureChestXRay_AMLWB/Code/src/azure_chestxray_utils.py
+  blob_sha: c9d14019877c14e600d886dc57c7085b2e895fd7
+  retrieved: true

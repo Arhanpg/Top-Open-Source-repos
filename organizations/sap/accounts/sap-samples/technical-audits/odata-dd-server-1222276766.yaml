@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:51:36+00:00'
+evidence_fingerprint: 251343e5a35cf420b8695d7792f90c1aacc97cf2f0d94880384677c53c4511dc
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/odata-dd-server
+  repository_id: 1222276766
+  url: https://github.com/SAP-samples/odata-dd-server
+  description: OData Deep Dive Server
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-05T07:46:08Z'
+  stars: 1
+  readme_url: https://github.com/SAP-samples/odata-dd-server/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9b649d317e6cc7f71a1016b15d6db3e3ea14a969
+  manifest_paths:
+  - Makefile
+  - .devcontainer/Dockerfile
+  - northbreeze/package.json
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 073cbd7a61892b1c68460940cfa308bf787f2d0d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains the CAP Node.js based project that is home to the server providing the OData service
+    for the OData Deep Dive series of tutorials. For more info, see the blog post [OData Deep Dive rewrite in the
+    open](https://qmacro.org/blog/posts/2026/02/02/odata-deep-dive-rewrite-in-the-open/).
+  why_used: OData Deep Dive Server
+  core_features: []
+  technology_stack:
+    languages:
+    - CAP CDS
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/sqlite'
+    - '@sap/cds'
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/odata-dd-server/blob/main/README.md
+  path: README.md
+  blob_sha: 9b649d317e6cc7f71a1016b15d6db3e3ea14a969
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 5f5e540ba40a14a46dda8169613cb59f79c95a9f
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 158e7f7d6851af5c12e7cb8e4110a9d11b91c699
+  retrieved: true
+- type: manifest
+  path: northbreeze/package.json
+  blob_sha: 9d0b962e5d3bf3b38096696706798c10a0811ba3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CAP CDS: 1544
+    Makefile: 417
+    Dockerfile: 256
+- type: Git tree
+  status: captured
+  sha: 073cbd7a61892b1c68460940cfa308bf787f2d0d
+  truncated: false

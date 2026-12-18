@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:52:07+00:00'
+evidence_fingerprint: 618d8f398127ba8dc7a421170d4118107adb8e263b579a3d1ad4ed55161ef511
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bert-embedding-python
+  repository_id: 305400058
+  url: https://github.com/GoogleCloudPlatform/bert-embedding-python
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-03T02:13:40Z'
+  stars: 3
+  readme_url: https://github.com/GoogleCloudPlatform/bert-embedding-python/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 49bd4d83072a9ba4124789502dcccb7a626d22df
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - embed.py
+  repository_tree:
+    status: captured
+    sha: a8e666752a53c2ce6a537e3e009359f77cde273d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains resources supporting the tutorial, Incorporating natural language processing
+    using AI Platform and BERT, which demonstrates how-to create dense vector representations of natural language
+    using BERT and Google Cloud Platform.
+  why_used: This repository contains resources supporting the tutorial, Incorporating natural language processing
+    using AI Platform and BERT, which demonstrates how-to create dense vector representations of natural language
+    using BERT and Google Cloud Platform.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - google-api-python-client
+    - tensorflow
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: embed.py'
+  setup_and_usage: []
+  limitations:
+  - 'Incorporating natural language processing using AI Platform and BERT: This repository contains resources supporting
+    the tutorial, Incorporating natural language processing using AI Platform and BERT, which'
+  - 'Incorporating natural language processing using AI Platform and BERT: demonstrates how-to create dense vector
+    representations of natural language using'
+  - 'Incorporating natural language processing using AI Platform and BERT: BERT and Google Cloud Platform.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bert-embedding-python/blob/main/README.md
+  path: README.md
+  blob_sha: 49bd4d83072a9ba4124789502dcccb7a626d22df
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: dfb03ab5e54ce0e993765cbdb2417d2a0fcb472e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3832
+- type: Git tree
+  status: captured
+  sha: a8e666752a53c2ce6a537e3e009359f77cde273d
+  truncated: false
+- type: source_file
+  path: embed.py
+  blob_sha: d9f89ad62ef43dc8636eb10c51e3bc4ddecf6ff7
+  retrieved: true

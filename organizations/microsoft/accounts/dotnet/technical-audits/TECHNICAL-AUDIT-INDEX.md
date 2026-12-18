@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-18T00:09:58+00:00
+Updated: 2026-12-18T08:58:26+00:00
 
 ## Status counts
 
-- evidence_only: 148
+- evidence_only: 158
 
 ## Repository dossiers
 
@@ -132,6 +132,16 @@ Updated: 2026-12-18T00:09:58+00:00
 | httprepl-191466073 | evidence_only | [httprepl-191466073.md](httprepl-191466073.md) | [httprepl-191466073.yaml](httprepl-191466073.yaml) |
 | icu-276446233 | evidence_only | [icu-276446233.md](icu-276446233.md) | [icu-276446233.yaml](icu-276446233.yaml) |
 | ilmerge-67747274 | evidence_only | [ilmerge-67747274.md](ilmerge-67747274.md) | [ilmerge-67747274.yaml](ilmerge-67747274.yaml) |
+| import-comments-49223992 | evidence_only | [import-comments-49223992.md](import-comments-49223992.md) | [import-comments-49223992.yaml](import-comments-49223992.yaml) |
+| infer-148852400 | evidence_only | [infer-148852400.md](infer-148852400.md) | [infer-148852400.yaml](infer-148852400.yaml) |
+| insertions-client-265273989 | evidence_only | [insertions-client-265273989.md](insertions-client-265273989.md) | [insertions-client-265273989.yaml](insertions-client-265273989.yaml) |
+| install-scripts-265272737 | evidence_only | [install-scripts-265272737.md](install-scripts-265272737.md) | [install-scripts-265272737.yaml](install-scripts-265272737.yaml) |
+| installer-104528436 | evidence_only | [installer-104528436.md](installer-104528436.md) | [installer-104528436.yaml](installer-104528436.yaml) |
+| interactive-235469871 | evidence_only | [interactive-235469871.md](interactive-235469871.md) | [interactive-235469871.yaml](interactive-235469871.yaml) |
+| interactive-window-62252182 | evidence_only | [interactive-window-62252182.md](interactive-window-62252182.md) | [interactive-window-62252182.yaml](interactive-window-62252182.yaml) |
+| intro-to-dotnet-web-dev-482952731 | evidence_only | [intro-to-dotnet-web-dev-482952731.md](intro-to-dotnet-web-dev-482952731.md) | [intro-to-dotnet-web-dev-482952731.yaml](intro-to-dotnet-web-dev-482952731.yaml) |
+| iot-151623607 | evidence_only | [iot-151623607.md](iot-151623607.md) | [iot-151623607.yaml](iot-151623607.yaml) |
+| iot-api-docs-310101598 | evidence_only | [iot-api-docs-310101598.md](iot-api-docs-310101598.md) | [iot-api-docs-310101598.yaml](iot-api-docs-310101598.yaml) |
 | javaapidocs-147373947 | evidence_only | [javaapidocs-147373947.md](javaapidocs-147373947.md) | [javaapidocs-147373947.yaml](javaapidocs-147373947.yaml) |
 | jsapidocs-139201598 | evidence_only | [jsapidocs-139201598.md](jsapidocs-139201598.md) | [jsapidocs-139201598.yaml](jsapidocs-139201598.yaml) |
 | kerberos-net-85489138 | evidence_only | [kerberos-net-85489138.md](kerberos-net-85489138.md) | [kerberos-net-85489138.yaml](kerberos-net-85489138.yaml) |

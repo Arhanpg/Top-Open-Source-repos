@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:35:56+00:00'
+evidence_fingerprint: 26a11a5b775fd430555b1e329fdd898e783fced280bd6629c40a7b944f3ed605
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-tls
+  repository_id: 1253024273
+  url: https://github.com/apple/swift-tls
+  description: Swift implementation of TLS 1.3 for QUIC.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T15:59:02Z'
+  stars: 102
+  readme_url: https://github.com/apple/swift-tls/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 17517c50176a0cf08f87ddd5ec3bd676ca3ccd82
+  manifest_paths: []
+  source_files_inspected:
+  - .github/workflows/scripts/ci-ios.sh
+  - .github/workflows/scripts/ci-macos.sh
+  - .github/workflows/scripts/ci-support.sh
+  - Package.swift
+  repository_tree:
+    status: captured
+    sha: 06b2fe741e90e39ba6f01fe229a96fa98ac9ff14
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SwiftTLS provides a minimal, Swift-native implementation of the TLS 1.3 handshake to support the QUIC
+    transport protocol. This package is intended to support the implementation of QUIC in SwiftNetwork.
+  why_used: Swift implementation of TLS 1.3 for QUIC.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/workflows/scripts/ci-ios.sh,
+    .github/workflows/scripts/ci-macos.sh, .github/workflows/scripts/ci-support.sh, Package.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-tls/blob/main/README.md
+  path: README.md
+  blob_sha: 17517c50176a0cf08f87ddd5ec3bd676ca3ccd82
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 1460312
+- type: Git tree
+  status: captured
+  sha: 06b2fe741e90e39ba6f01fe229a96fa98ac9ff14
+  truncated: false
+- type: source_file
+  path: .github/workflows/scripts/ci-ios.sh
+  blob_sha: 011d198bc08b8be80878e697ca388e8ffd5c673d
+  retrieved: true
+- type: source_file
+  path: .github/workflows/scripts/ci-macos.sh
+  blob_sha: 46c6717c387682edf0a59474cf81344cbd7d1b43
+  retrieved: true
+- type: source_file
+  path: .github/workflows/scripts/ci-support.sh
+  blob_sha: fe2d1ea30907a2713e71db7e808cd97860bab8f0
+  retrieved: true
+- type: source_file
+  path: Package.swift
+  blob_sha: 61e7f711306a05c0218255809090edbc84cc9873
+  retrieved: true

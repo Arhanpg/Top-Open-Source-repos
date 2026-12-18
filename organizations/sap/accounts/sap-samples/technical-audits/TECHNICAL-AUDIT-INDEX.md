@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-18T00:10:01+00:00
+Updated: 2026-12-18T08:58:23+00:00
 
 ## Status counts
 
-- evidence_only: 197
+- evidence_only: 207
 
 ## Repository dossiers
 
@@ -206,4 +206,14 @@ Updated: 2026-12-18T00:10:01+00:00
 | leanix-report-force-graph-133871609 | evidence_only | [leanix-report-force-graph-133871609.md](leanix-report-force-graph-133871609.md) | [leanix-report-force-graph-133871609.yaml](leanix-report-force-graph-133871609.yaml) |
 | leanix-scripts-126194511 | evidence_only | [leanix-scripts-126194511.md](leanix-scripts-126194511.md) | [leanix-scripts-126194511.yaml](leanix-scripts-126194511.yaml) |
 | lifecycle-operations-for-joule-studio-1349423934 | evidence_only | [lifecycle-operations-for-joule-studio-1349423934.md](lifecycle-operations-for-joule-studio-1349423934.md) | [lifecycle-operations-for-joule-studio-1349423934.yaml](lifecycle-operations-for-joule-studio-1349423934.yaml) |
+| liteinventorymanagement-793458212 | evidence_only | [liteinventorymanagement-793458212.md](liteinventorymanagement-793458212.md) | [liteinventorymanagement-793458212.yaml](liteinventorymanagement-793458212.yaml) |
+| llm-agents-eval-tutorial-1012057484 | evidence_only | [llm-agents-eval-tutorial-1012057484.md](llm-agents-eval-tutorial-1012057484.md) | [llm-agents-eval-tutorial-1012057484.yaml](llm-agents-eval-tutorial-1012057484.yaml) |
+| localization-toolkit-s4hana-cloud-bank-account-validation-256553516 | evidence_only | [localization-toolkit-s4hana-cloud-bank-account-validation-256553516.md](localization-toolkit-s4hana-cloud-bank-account-validation-256553516.md) | [localization-toolkit-s4hana-cloud-bank-account-validation-256553516.yaml](localization-toolkit-s4hana-cloud-bank-account-validation-256553516.yaml) |
+| low-code-applications-486621481 | evidence_only | [low-code-applications-486621481.md](low-code-applications-486621481.md) | [low-code-applications-486621481.yaml](low-code-applications-486621481.yaml) |
+| manage-apis-codejam-596269037 | evidence_only | [manage-apis-codejam-596269037.md](manage-apis-codejam-596269037.md) | [manage-apis-codejam-596269037.yaml](manage-apis-codejam-596269037.yaml) |
+| mee-samples-1027761143 | evidence_only | [mee-samples-1027761143.md](mee-samples-1027761143.md) | [mee-samples-1027761143.yaml](mee-samples-1027761143.yaml) |
+| multi-cloud-html5-apps-samples-191463622 | evidence_only | [multi-cloud-html5-apps-samples-191463622.md](multi-cloud-html5-apps-samples-191463622.md) | [multi-cloud-html5-apps-samples-191463622.yaml](multi-cloud-html5-apps-samples-191463622.yaml) |
+| odata-dd-server-1222276766 | evidence_only | [odata-dd-server-1222276766.md](odata-dd-server-1222276766.md) | [odata-dd-server-1222276766.yaml](odata-dd-server-1222276766.yaml) |
+| on-stack-partner-reference-extension-1162384668 | evidence_only | [on-stack-partner-reference-extension-1162384668.md](on-stack-partner-reference-extension-1162384668.md) | [on-stack-partner-reference-extension-1162384668.yaml](on-stack-partner-reference-extension-1162384668.yaml) |
+| on-stack-partner-reference-extension-workshop-1292194210 | evidence_only | [on-stack-partner-reference-extension-workshop-1292194210.md](on-stack-partner-reference-extension-workshop-1292194210.md) | [on-stack-partner-reference-extension-workshop-1292194210.yaml](on-stack-partner-reference-extension-workshop-1292194210.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

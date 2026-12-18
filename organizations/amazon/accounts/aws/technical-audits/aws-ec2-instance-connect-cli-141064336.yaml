@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:49:56+00:00'
+evidence_fingerprint: e593c8193bf372e72ead137bcd82a025dfd825657c278c774fd0ac857c66b458
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-ec2-instance-connect-cli
+  repository_id: 141064336
+  url: https://github.com/aws/aws-ec2-instance-connect-cli
+  description: 'This is an all-in-one client for EC2 Instance Connect that handles key brokerage and establishing
+    connection to EC2 Instances through an interface near-identical to standard system ssh, sftp, and other utilities. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-15T21:48:53Z'
+  stars: 168
+  readme_url: https://github.com/aws/aws-ec2-instance-connect-cli/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 24e9267ec993b21408344d1f32752db174de506e
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - doc/Makefile
+  source_files_inspected:
+  - doc/source/conf.py
+  - ec2instanceconnectcli/__init__.py
+  - ec2instanceconnectcli/ec2_util.py
+  - ec2instanceconnectcli/EC2InstanceConnectCLI.py
+  repository_tree:
+    status: captured
+    sha: 3a3089cd8caba86cd4cb2bb043d2b42f91bf7647
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**_[IMPORTANT]_ Since June 2023, the AWS CLI includes the ssh command. The AWS CLI ssh command allows
+    you to connect to your instances directly over the internet or to instances in a private subnet using EC2 Instance
+    Connect. We strongly recommend using the AWS CLI ssh command rather than this package.'
+  why_used: This is an all-in-one client for EC2 Instance Connect that handles key brokerage and establishing connection
+    to EC2 Instances through an interface near-identical to standard system ssh, sftp, and other utilities.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - botocore
+    - cryptography
+    - pytest
+    - pytest-cov
+    - setuptools
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: doc/source/conf.py,
+    ec2instanceconnectcli/__init__.py, ec2instanceconnectcli/ec2_util.py, ec2instanceconnectcli/EC2InstanceConnectCLI.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-ec2-instance-connect-cli/blob/master/README.md
+  path: README.md
+  blob_sha: 24e9267ec993b21408344d1f32752db174de506e
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: db2259b47cc20ad290578e7f33985841a608e7cc
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 54d97533a6ca6dd5d861bd5c8b4cd385395f2f53
+  retrieved: true
+- type: manifest
+  path: doc/Makefile
+  blob_sha: 6d2b15b6e19829772b42f9f979ea38b87a09c427
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 81807
+    Batchfile: 3178
+- type: Git tree
+  status: captured
+  sha: 3a3089cd8caba86cd4cb2bb043d2b42f91bf7647
+  truncated: false
+- type: source_file
+  path: doc/source/conf.py
+  blob_sha: e738483a0118e5a86446d847c9a676b8cebad7db
+  retrieved: true
+- type: source_file
+  path: ec2instanceconnectcli/__init__.py
+  blob_sha: 41d2a957b00f5e1009161993c84ee397ed8a487e
+  retrieved: true
+- type: source_file
+  path: ec2instanceconnectcli/ec2_util.py
+  blob_sha: b793abb7980752d4134ca21e52fe64600de3af10
+  retrieved: true
+- type: source_file
+  path: ec2instanceconnectcli/EC2InstanceConnectCLI.py
+  blob_sha: 7d7d9f38cd316f3cea689e7dba3177f24f6d0c81
+  retrieved: true

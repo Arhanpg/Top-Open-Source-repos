@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:54:56+00:00'
+evidence_fingerprint: cdfe2fa5d8298d0c0c9e75026cb38a0ed7dd6fc8e4c0d6f044ea3dc1c4f7e8ff
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-eks-best-practices
+  repository_id: 217173687
+  url: https://github.com/aws/aws-eks-best-practices
+  description: A best practices guide for day 2 operations, including operational excellence, security, reliability,
+    performance efficiency, and cost optimization.
+  default_branch: mainline
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-04T16:36:20Z'
+  stars: 2164
+  readme_url: https://github.com/aws/aws-eks-best-practices/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: e6c6f8eec4dd6f9d46a617447f2828d4abd07bc2
+  manifest_paths:
+  - projects/enable-irsa/src/Dockerfile
+  - projects/enable-irsa/src/requirements.txt
+  source_files_inspected:
+  - projects/enable-irsa/src/main.py
+  - github-sync.sh
+  - projects/imds/imds.go
+  - projects/imds/update.go
+  repository_tree:
+    status: captured
+    sha: 3001e34fa06d06ce6eece59106c5acdf91dd488d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A best practices guide for day 2 operations, including operational excellence, security, reliability,
+    performance efficiency, and cost optimization.
+  why_used: A best practices guide for day 2 operations, including operational excellence, security, reliability,
+    performance efficiency, and cost optimization.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Go
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - altgraph
+    - boto3
+    - botocore
+    - cachetools
+    - certifi
+    - cffi
+    - chardet
+    - click
+    - cryptography
+    - docutils
+    - feedparser
+    - google-auth
+    - idna
+    - jmespath
+    - kubernetes
+    - macholib
+    - oauthlib
+    - pick
+    - pyOpenSSL
+    - pyasn1
+    - pyasn1-modules
+    - pycparser
+    - pyinstaller
+    - pyinstaller-hooks-contrib
+    - python-dateutil
+    - reader
+    - requests
+    - requests-oauthlib
+    - rsa
+    - s3transfer
+    - sgmllib3k
+    - six
+    - typing-extensions
+    - urllib3
+    - websocket-client
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: projects/enable-irsa/src/main.py,
+    github-sync.sh, projects/imds/imds.go, projects/imds/update.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-eks-best-practices/blob/mainline/README.md
+  path: README.md
+  blob_sha: e6c6f8eec4dd6f9d46a617447f2828d4abd07bc2
+  retrieved: true
+- type: manifest
+  path: projects/enable-irsa/src/Dockerfile
+  blob_sha: 5b21211058deda38c7974b7835d27d4e8fdb2a92
+  retrieved: true
+- type: manifest
+  path: projects/enable-irsa/src/requirements.txt
+  blob_sha: 8ade0b177735d6eed08000f770d7c06360961556
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 8960
+    Shell: 3611
+    Go: 2799
+    Dockerfile: 530
+- type: Git tree
+  status: captured
+  sha: 3001e34fa06d06ce6eece59106c5acdf91dd488d
+  truncated: false
+- type: source_file
+  path: projects/enable-irsa/src/main.py
+  blob_sha: 2784aab0d061f82c67f418ef5ecce64bffebf45b
+  retrieved: true
+- type: source_file
+  path: github-sync.sh
+  blob_sha: 772d3dc3dbf245e372035d473623f4759edc1ec9
+  retrieved: true
+- type: source_file
+  path: projects/imds/imds.go
+  blob_sha: 4fa7ed9679e49b52c42784f20c2b1cc999a5d040
+  retrieved: true
+- type: source_file
+  path: projects/imds/update.go
+  blob_sha: a8cd4352d1950e3f37dcf2f3f9ae94b760c38e11
+  retrieved: true

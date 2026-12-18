@@ -1,0 +1,138 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:33:12+00:00'
+evidence_fingerprint: 9acf321374b703857dbcb2ffbf938a7ef3cb7a68e1fbd1fd4479b7d6dffed2be
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/anfw-automate
+  repository_id: 729023274
+  url: https://github.com/awslabs/anfw-automate
+  description: Automate rule management for AWS Network Firewall
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T10:49:47Z'
+  stars: 19
+  readme_url: https://github.com/awslabs/anfw-automate/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2d7cd501dc96145424a101c79afc88e2e8fac210
+  manifest_paths:
+  - Makefile
+  - app/Makefile
+  - app/package.json
+  - firewall/Makefile
+  - firewall/package.json
+  - shared/package.json
+  source_files_inspected:
+  - app/bin/app.ts
+  - app/jest.config.js
+  - app/lib/app_pipeline_stack.ts
+  - app/lib/app_stages.ts
+  repository_tree:
+    status: captured
+    sha: de4437ddea57d6fa75fe35dc4d0cf42a10cbfecf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'An event-based serverless application that automatically performs CRUD operations on AWS Network Firewall
+    rule-groups and rules based on distributed configuration files. The application consist of three modules:'
+  why_used: Automate rule management for AWS Network Firewall
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Shell
+    - Makefile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-lambda-python-alpha'
+    - '@types/jest'
+    - '@types/node'
+    - ajv
+    - ajv-formats
+    - aws-cdk
+    - aws-cdk-lib
+    - cdk-nag
+    - constructs
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/bin/app.ts, app/jest.config.js,
+    app/lib/app_pipeline_stack.ts, app/lib/app_stages.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/anfw-automate/blob/main/README.md
+  path: README.md
+  blob_sha: 2d7cd501dc96145424a101c79afc88e2e8fac210
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 32e79a32c593eb6c5bd21ab9a9dbea9575c64e34
+  retrieved: true
+- type: manifest
+  path: app/Makefile
+  blob_sha: bb2d69d896855b51e2f22ad7d4840b6be0745037
+  retrieved: true
+- type: manifest
+  path: app/package.json
+  blob_sha: 1ca0a81471b0834d07b30d0a7fb7ff337e19b56a
+  retrieved: true
+- type: manifest
+  path: firewall/Makefile
+  blob_sha: 5b0eb8f1b4b3a9a57b91a4e56fc6100dad956ee4
+  retrieved: true
+- type: manifest
+  path: firewall/package.json
+  blob_sha: 5b1e73c2c2653097bd88c505c7fdf083aaaf24b6
+  retrieved: true
+- type: manifest
+  path: shared/package.json
+  blob_sha: 67cdd3e7db14f9c868928434f0e2be5ac7bc65f7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 104033
+    TypeScript: 72883
+    Shell: 2422
+    Makefile: 832
+    JavaScript: 628
+- type: Git tree
+  status: captured
+  sha: de4437ddea57d6fa75fe35dc4d0cf42a10cbfecf
+  truncated: false
+- type: source_file
+  path: app/bin/app.ts
+  blob_sha: 8ff67a79b09b05f66e7fb832b55f50c160f40edf
+  retrieved: true
+- type: source_file
+  path: app/jest.config.js
+  blob_sha: 08263b8954a4237f482c48466fa39295f5ac347b
+  retrieved: true
+- type: source_file
+  path: app/lib/app_pipeline_stack.ts
+  blob_sha: 2e9f49a3c7b326358bb645a5fe658387f7c94b82
+  retrieved: true
+- type: source_file
+  path: app/lib/app_stages.ts
+  blob_sha: fd59873f018ec972471bac42e2b42cbfd2d2377c
+  retrieved: true

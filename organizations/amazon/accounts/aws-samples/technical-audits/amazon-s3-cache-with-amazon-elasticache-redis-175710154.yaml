@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:52:40+00:00'
+evidence_fingerprint: 8f5f1daaf0dc0b306df7fa943706e82ec12d5214f17e608d82bebf21806c51f5
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-S3-cache-with-amazon-elasticache-redis
+  repository_id: 175710154
+  url: https://github.com/aws-samples/amazon-S3-cache-with-amazon-elasticache-redis
+  description: This sample project illustrates how you can cache Amazon S3 objects within Amazon ElastiCache for
+    Redis.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-03-26T15:34:12Z'
+  stars: 21
+  readme_url: https://github.com/aws-samples/amazon-S3-cache-with-amazon-elasticache-redis/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 21078f6cf46675e2843830a8cb0fd0b3762286c3
+  manifest_paths: []
+  source_files_inspected:
+  - resources/constants.py
+  - resources/delete_S3_objects.py
+  - resources/flush_redis.py
+  - resources/load_data.py
+  repository_tree:
+    status: captured
+    sha: 8ab614110e4fad402b4853cc28fa34df973473ba
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This sample project demonstrates how you can cache Amazon S3 objects with Amazon ElastiCache for Redis
+    . This project also uses AWS CloudFormation & AWS Cloud9 as means to deploy, build and run this tutorial, although
+    you can run this in your own environments as well.
+  why_used: This sample project illustrates how you can cache Amazon S3 objects within Amazon ElastiCache for Redis.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: resources/constants.py,
+    resources/delete_S3_objects.py, resources/flush_redis.py, resources/load_data.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-S3-cache-with-amazon-elasticache-redis/blob/master/README.md
+  path: README.md
+  blob_sha: 21078f6cf46675e2843830a8cb0fd0b3762286c3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4030
+    Shell: 263
+- type: Git tree
+  status: captured
+  sha: 8ab614110e4fad402b4853cc28fa34df973473ba
+  truncated: false
+- type: source_file
+  path: resources/constants.py
+  blob_sha: b5a180c5c44db7648aca8b3c6a3e12976e455cac
+  retrieved: true
+- type: source_file
+  path: resources/delete_S3_objects.py
+  blob_sha: f2c43390cc8ebafdd2148a3f9471fb97beeac58f
+  retrieved: true
+- type: source_file
+  path: resources/flush_redis.py
+  blob_sha: 93c002748e31b315789eabf04ff6cf0df1a998f6
+  retrieved: true
+- type: source_file
+  path: resources/load_data.py
+  blob_sha: 9ad6b7fc27e44fd45861ef90c783100069fa85f9
+  retrieved: true

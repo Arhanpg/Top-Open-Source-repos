@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:47:44+00:00'
+evidence_fingerprint: 9801708c9306d81667d3c4e7a5970d34869716cf19e76054c2d0d77e39137265
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/alphafold-protein-structure-prediction-with-frontend-app
+  repository_id: 590288288
+  url: https://github.com/aws-samples/alphafold-protein-structure-prediction-with-frontend-app
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-08T00:25:23Z'
+  stars: 19
+  readme_url: https://github.com/aws-samples/alphafold-protein-structure-prediction-with-frontend-app/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a08179a82d5f0398ff12ab86c02c109fb3da26cb
+  manifest_paths:
+  - app/package.json
+  - lambda/requirements.txt
+  - provisioning/package.json
+  source_files_inspected:
+  - app/src/@types/i18next.d.ts
+  - app/src/App.tsx
+  - app/src/components/layout.tsx
+  - app/src/lib/fetcher.ts
+  repository_tree:
+    status: captured
+    sha: c81676870c5508b06ad721196d465fc22a8535b5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: View this page in Japanese(日本語)
+  why_used: View this page in Japanese(日本語)
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - Shell
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - 3dmol
+    - '@aws-cdk/aws-lambda-python-alpha'
+    - '@emotion/react'
+    - '@emotion/styled'
+    - '@mui/icons-material'
+    - '@mui/material'
+    - '@rollup/plugin-replace'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-lambda-powertools
+    - aws-sdk
+    - aws-xray-sdk
+    - boto3
+    - botocore
+    - cdk-remote-stack
+    - constructs
+    - date-fns
+    - esbuild
+    - fastjsonschema
+    - i18next
+    - jmespath
+    - material-ui-confirm
+    - python-dateutil
+    - react
+    - react-dom
+    - react-i18next
+    - react-router-dom
+    - s3transfer
+    - six
+    - swr
+    - ts-node
+    - typescript
+    - urllib3
+    - vite
+    - wrapt
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/src/@types/i18next.d.ts,
+    app/src/App.tsx, app/src/components/layout.tsx, app/src/lib/fetcher.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/alphafold-protein-structure-prediction-with-frontend-app/blob/main/README.md
+  path: README.md
+  blob_sha: a08179a82d5f0398ff12ab86c02c109fb3da26cb
+  retrieved: true
+- type: manifest
+  path: app/package.json
+  blob_sha: fc3ab8be3c20bd3dd7909815d1db2190f405eb95
+  retrieved: true
+- type: manifest
+  path: lambda/requirements.txt
+  blob_sha: 6c1b98d002b4a74080cf61a7fb1e4218cee4206b
+  retrieved: true
+- type: manifest
+  path: provisioning/package.json
+  blob_sha: b3cbe9816587560820c5022870946820bf8c600e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 48780
+    Python: 18537
+    Shell: 9181
+    CSS: 1782
+    HTML: 641
+- type: Git tree
+  status: captured
+  sha: c81676870c5508b06ad721196d465fc22a8535b5
+  truncated: false
+- type: source_file
+  path: app/src/@types/i18next.d.ts
+  blob_sha: 6d6f1fbcda034bd404dafad7f33e46fc0061f7b5
+  retrieved: true
+- type: source_file
+  path: app/src/App.tsx
+  blob_sha: 88c71a9afdc4d46c0cba5c942b19e0a449a35f38
+  retrieved: true
+- type: source_file
+  path: app/src/components/layout.tsx
+  blob_sha: 6241cf48c2ce5c62d62c39044eb71a6953ea066a
+  retrieved: true
+- type: source_file
+  path: app/src/lib/fetcher.ts
+  blob_sha: 13f0a64dd3df371619aa48bc8efec58ef4ee04bd
+  retrieved: true

@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:40:20+00:00'
+evidence_fingerprint: 20e8b5da83de1e1c6c29d450ad7670e80da9b612ff8292e372765e0a53ef36b4
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/alexa-voice-service-integration-for-aws-iot-freertos-porting-kit
+  repository_id: 288895404
+  url: https://github.com/aws-samples/alexa-voice-service-integration-for-aws-iot-freertos-porting-kit
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-11-23T03:03:47Z'
+  stars: 6
+  readme_url: https://github.com/aws-samples/alexa-voice-service-integration-for-aws-iot-freertos-porting-kit/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a66c55947c401309b0e4b159c6eb26de41d9e9ac
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected:
+  - ports/Clock/src/aia_clock_config.c
+  - ports/Crypto/src/aia_crypto_config.c
+  - ports/HTTP/src/aia_http_config.c
+  - ports/IoT/src/aia_iot_config.c
+  repository_tree:
+    status: captured
+    sha: 65897c479b1e55241d2d3935d40524ff118c4048
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> This project is a port of the AIA Client SDK to FreeRTOS. AIA stands for Alexa Voice Service Integration
+    for AWS IoT.'
+  why_used: '> This project is a port of the AIA Client SDK to FreeRTOS. AIA stands for Alexa Voice Service Integration
+    for AWS IoT.'
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ports/Clock/src/aia_clock_config.c,
+    ports/Crypto/src/aia_crypto_config.c, ports/HTTP/src/aia_http_config.c, ports/IoT/src/aia_iot_config.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/alexa-voice-service-integration-for-aws-iot-freertos-porting-kit/blob/master/README.md
+  path: README.md
+  blob_sha: a66c55947c401309b0e4b159c6eb26de41d9e9ac
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 91b5573a707a23cd15dc511f13a206df04f747b8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 99798
+    CMake: 7156
+- type: Git tree
+  status: captured
+  sha: 65897c479b1e55241d2d3935d40524ff118c4048
+  truncated: false
+- type: source_file
+  path: ports/Clock/src/aia_clock_config.c
+  blob_sha: 8a96bbd414d34db87e9e95c6feb346203726f1d9
+  retrieved: true
+- type: source_file
+  path: ports/Crypto/src/aia_crypto_config.c
+  blob_sha: 9987c90e1b9be0f8221aff6164edbdfada91544c
+  retrieved: true
+- type: source_file
+  path: ports/HTTP/src/aia_http_config.c
+  blob_sha: 3db04adf6481b5d2be2758391749b987b501a7cb
+  retrieved: true
+- type: source_file
+  path: ports/IoT/src/aia_iot_config.c
+  blob_sha: 3aa6c80674d7ecf3c5ecf9a75a5b3f9b85dbea3f
+  retrieved: true

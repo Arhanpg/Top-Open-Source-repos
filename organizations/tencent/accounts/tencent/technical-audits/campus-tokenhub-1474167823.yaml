@@ -1,0 +1,176 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:44:29+00:00'
+evidence_fingerprint: c62f9363d924603ba023c7639dd1ae2f70ee4c343c668028339f90ae26fc9113
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/campus-tokenhub
+  repository_id: 1474167823
+  url: https://github.com/Tencent/campus-tokenhub
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T13:36:23Z'
+  stars: 1
+  readme_url: https://github.com/Tencent/campus-tokenhub/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 77013f4ef850ebfc8f24e6207bb70a0ec6e967af
+  manifest_paths:
+  - campus-tokenhub-assign/Dockerfile
+  - campus-tokenhub-assign/package.json
+  - packages/portal-activity/package.json
+  - campus-tokenhub-assign/local-stack/octafuse-gateway/package.json
+  - campus-tokenhub-assign/local-stack/octafuse-gateway/packages/admin/package.json
+  - campus-tokenhub-assign/local-stack/octafuse-gateway/packages/core/package.json
+  source_files_inspected:
+  - campus-tokenhub-assign/local-stack/octafuse-gateway/packages/admin/lib/playground/samples/index.ts
+  - campus-tokenhub-assign/local-stack/octafuse-gateway/packages/core/src/index.ts
+  - campus-tokenhub-assign/local-stack/octafuse-gateway/packages/core/src/provider-quota/index.ts
+  - campus-tokenhub-assign/local-stack/octafuse-gateway/packages/proxy/src/app.ts
+  repository_tree:
+    status: captured
+    sha: c3e028de0601bdce66f4525a3e5b2b67e0b4af9f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 学校 AI 模型门户。面向高校的 AI 大模型统一接入与自助服务系统：**一个门户应用**（统一采买 / 成员自购双模式）+ **一个 OpenAI 协议兼容的推理网关**，一份 compose 部署。
+  why_used: 学校 AI 模型门户。面向高校的 AI 大模型统一接入与自助服务系统：**一个门户应用**（统一采买 / 成员自购双模式）+ **一个 OpenAI 协议兼容的推理网关**，一份 compose 部署。
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - HTML
+    - Shell
+    - CSS
+    - PLpgSQL
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@campus/portal-activity'
+    - '@changesets/changelog-github'
+    - '@changesets/cli'
+    - '@cloudflare/workers-types'
+    - '@eslint/eslintrc'
+    - '@heroicons/react'
+    - '@lobehub/icons-static-svg'
+    - '@octafuse/core'
+    - '@octafuse/tool-engines'
+    - '@opennextjs/cloudflare'
+    - '@speed-highlight/core'
+    - '@swc/helpers'
+    - '@testing-library/dom'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@types/node'
+    - '@types/pg'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - '@wecom/jssdk'
+    - autoprefixer
+    - dotenv-cli
+    - drizzle-orm
+    - esbuild
+    - eslint
+    - eslint-config-next
+    - hono
+    - jose
+    - jsdom
+    - mysql2
+    - next
+    - next-intl
+    - pg
+    - postcss
+    - postgres
+    - react
+    - react-dom
+    - react-router-dom
+    - recharts
+    - simple-icons
+    - tailwindcss
+    - tsx
+    - typescript
+    - vite
+    - vitest
+    - wrangler
+    - ws
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: campus-tokenhub-assign/local-stack/octafuse-gateway/packages/admin/lib/playground/samples/index.ts,
+    campus-tokenhub-assign/local-stack/octafuse-gateway/packages/core/src/index.ts, campus-tokenhub-assign/local-stack/octafuse-gateway/packages/core/src/provider-quota/index.ts,
+    campus-tokenhub-assign/local-stack/octafuse-gateway/packages/proxy/src/app.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/campus-tokenhub/blob/main/README.md
+  path: README.md
+  blob_sha: 77013f4ef850ebfc8f24e6207bb70a0ec6e967af
+  retrieved: true
+- type: manifest
+  path: campus-tokenhub-assign/Dockerfile
+  blob_sha: bc972f6215ade32d36b192a7cf4ce56c803d2acd
+  retrieved: true
+- type: manifest
+  path: campus-tokenhub-assign/package.json
+  blob_sha: 33ab8551465a3e8f1fc1ed188a3bcc5429708fd8
+  retrieved: true
+- type: manifest
+  path: packages/portal-activity/package.json
+  blob_sha: 01373f0bdfcd6227db0284d2685a032663dc4833
+  retrieved: true
+- type: manifest
+  path: campus-tokenhub-assign/local-stack/octafuse-gateway/package.json
+  blob_sha: 34821a330372e15761488ad4ec1e139250bd009e
+  retrieved: true
+- type: manifest
+  path: campus-tokenhub-assign/local-stack/octafuse-gateway/packages/admin/package.json
+  blob_sha: da83cb41b2a3c48fa39d7b340b227798bbc0e14b
+  retrieved: true
+- type: manifest
+  path: campus-tokenhub-assign/local-stack/octafuse-gateway/packages/core/package.json
+  blob_sha: 6faf0207859162c86f188dd0455cfdd603b28ab9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 11046678
+    JavaScript: 323153
+    HTML: 78415
+    Shell: 55869
+    CSS: 52818
+    PLpgSQL: 23339
+    Dockerfile: 3317
+- type: Git tree
+  status: captured
+  sha: c3e028de0601bdce66f4525a3e5b2b67e0b4af9f
+  truncated: false
+- type: source_file
+  path: campus-tokenhub-assign/local-stack/octafuse-gateway/packages/admin/lib/playground/samples/index.ts
+  blob_sha: 588a15e6a01c2081c8d2b8ec907a76e5aa756f59
+  retrieved: true
+- type: source_file
+  path: campus-tokenhub-assign/local-stack/octafuse-gateway/packages/core/src/index.ts
+  blob_sha: 24c0b520a6f8d6ce5c240ee4c5ee9545d99eff4d
+  retrieved: true
+- type: source_file
+  path: campus-tokenhub-assign/local-stack/octafuse-gateway/packages/core/src/provider-quota/index.ts
+  blob_sha: 3c3618a0a52190155b09d9a49fb3ea88f4c91819
+  retrieved: true
+- type: source_file
+  path: campus-tokenhub-assign/local-stack/octafuse-gateway/packages/proxy/src/app.ts
+  blob_sha: 6c338d5d4efed39f4d8edec7d3d100056beacb87
+  retrieved: true

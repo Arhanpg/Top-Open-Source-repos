@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-18T00:10:06+00:00
+Updated: 2026-12-18T08:58:26+00:00
 
 ## Status counts
 
-- evidence_only: 116
+- evidence_only: 126
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -131,7 +131,17 @@ Updated: 2026-12-18T00:10:06+00:00
 | gigya-dotnet-sdk-217292090 | evidence_only | [gigya-dotnet-sdk-217292090.md](gigya-dotnet-sdk-217292090.md) | [gigya-dotnet-sdk-217292090.yaml](gigya-dotnet-sdk-217292090.yaml) |
 | gigya-flutter-plugin-270628312 | evidence_only | [gigya-flutter-plugin-270628312.md](gigya-flutter-plugin-270628312.md) | [gigya-flutter-plugin-270628312.yaml](gigya-flutter-plugin-270628312.yaml) |
 | gigya-java-sdk-217291810 | evidence_only | [gigya-java-sdk-217291810.md](gigya-java-sdk-217291810.md) | [gigya-java-sdk-217291810.yaml](gigya-java-sdk-217291810.yaml) |
+| gigya-nss-260427468 | evidence_only | [gigya-nss-260427468.md](gigya-nss-260427468.md) | [gigya-nss-260427468.yaml](gigya-nss-260427468.yaml) |
+| gigya-php-sdk-217291668 | evidence_only | [gigya-php-sdk-217291668.md](gigya-php-sdk-217291668.md) | [gigya-php-sdk-217291668.yaml](gigya-php-sdk-217291668.yaml) |
+| gigya-python-sdk-217291287 | evidence_only | [gigya-python-sdk-217291287.md](gigya-python-sdk-217291287.md) | [gigya-python-sdk-217291287.yaml](gigya-python-sdk-217291287.yaml) |
+| gigya-react-native-plugin-for-sap-customer-data-cloud-375264129 | evidence_only | [gigya-react-native-plugin-for-sap-customer-data-cloud-375264129.md](gigya-react-native-plugin-for-sap-customer-data-cloud-375264129.md) | [gigya-react-native-plugin-for-sap-customer-data-cloud-375264129.yaml](gigya-react-native-plugin-for-sap-customer-data-cloud-375264129.yaml) |
+| gigya-swift-sdk-217291136 | evidence_only | [gigya-swift-sdk-217291136.md](gigya-swift-sdk-217291136.md) | [gigya-swift-sdk-217291136.yaml](gigya-swift-sdk-217291136.yaml) |
 | github-358244620 | evidence_only | [github-358244620.md](github-358244620.md) | [github-358244620.yaml](github-358244620.yaml) |
+| go-generics-631988580 | evidence_only | [go-generics-631988580.md](go-generics-631988580.md) | [go-generics-631988580.yaml](go-generics-631988580.yaml) |
+| go-hdb-20491274 | evidence_only | [go-hdb-20491274.md](go-hdb-20491274.md) | [go-hdb-20491274.yaml](go-hdb-20491274.yaml) |
+| guided-answers-extension-473782054 | evidence_only | [guided-answers-extension-473782054.md](guided-answers-extension-473782054.md) | [guided-answers-extension-473782054.yaml](guided-answers-extension-473782054.yaml) |
+| hana-my-thai-star-data-generator-158127677 | evidence_only | [hana-my-thai-star-data-generator-158127677.md](hana-my-thai-star-data-generator-158127677.md) | [hana-my-thai-star-data-generator-158127677.yaml](hana-my-thai-star-data-generator-158127677.yaml) |
+| homebrew-sapmachine-184551799 | evidence_only | [homebrew-sapmachine-184551799.md](homebrew-sapmachine-184551799.md) | [homebrew-sapmachine-184551799.yaml](homebrew-sapmachine-184551799.yaml) |
 | infrabox-126344645 | evidence_only | [infrabox-126344645.md](infrabox-126344645.md) | [infrabox-126344645.yaml](infrabox-126344645.yaml) |
 | infrabox-cli-129266255 | evidence_only | [infrabox-cli-129266255.md](infrabox-cli-129266255.md) | [infrabox-cli-129266255.yaml](infrabox-cli-129266255.yaml) |
 | sapmachine-110605490 | evidence_only | [sapmachine-110605490.md](sapmachine-110605490.md) | [sapmachine-110605490.yaml](sapmachine-110605490.yaml) |

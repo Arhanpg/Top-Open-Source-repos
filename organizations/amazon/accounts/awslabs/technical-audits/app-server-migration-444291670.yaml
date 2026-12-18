@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:38:08+00:00'
+evidence_fingerprint: 1e43757d66e1f04fb6aa066268bc99197e34361cd6d99a067cf9709d71b00dbf
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/app-server-migration
+  repository_id: 444291670
+  url: https://github.com/awslabs/app-server-migration
+  description: app-server-migration helps in discovering the changes required to migrate the code from source server
+    to target server and provides effort estimations in person days.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-10T00:12:50Z'
+  stars: 16
+  readme_url: https://github.com/awslabs/app-server-migration/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2cb107a519909ef9d6293a39801ef7e2ee949942
+  manifest_paths:
+  - Dockerfile
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazon/aws/am2/appmig/estimate/Main.java
+  - src/main/resources/lib/index.js
+  - src/main/java/com/amazon/aws/am2/appmig/ai/AIAnalyzer.java
+  - src/main/java/com/amazon/aws/am2/appmig/ai/AIReport.java
+  repository_tree:
+    status: captured
+    sha: 90a1d39074046fa40f20938b3d9f4b902684550f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AppServerMigration, an open-source software solution, analyses Java applications to deliver precise effort
+    estimations in person-days, facilitating a seamless transition from source to target states. This tool adeptly
+    identifies necessary modifications, offers insightful recommendations, and presents a comprehensive HTML report
+    for a well-guided migration. It accelerates the migration journey, eliminating the necessity for re-work, ensuring
+    a successful and efficient transition with minimal setbacks.
+  why_used: app-server-migration helps in discovering the changes required to migrate the code from source server
+    to target server and provides effort estimations in person days.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - ANTLR
+    - HTML
+    - Shell
+    - PowerShell
+    - CSS
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - antlr4
+    - antlr4-maven-plugin
+    - antlr4-runtime
+    - app-server-migration
+    - arangodb-java-driver
+    - auth
+    - bedrockruntime
+    - build-helper-maven-plugin
+    - commons-io
+    - commons-lang3
+    - json
+    - json-simple
+    - log4j-api
+    - log4j-core
+    - maven-assembly-plugin
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-jar-plugin
+    - maven-surefire-plugin
+    - neo4j-java-driver
+    - opencsv
+    - slf4j-api
+    - slf4j-log4j12
+    - svnkit
+    - thymeleaf
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazon/aws/am2/appmig/estimate/Main.java,
+    src/main/resources/lib/index.js, src/main/java/com/amazon/aws/am2/appmig/ai/AIAnalyzer.java, src/main/java/com/amazon/aws/am2/appmig/ai/AIReport.java'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/app-server-migration/blob/main/README.md
+  path: README.md
+  blob_sha: 2cb107a519909ef9d6293a39801ef7e2ee949942
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 03ecd80d6d3a7a88849d9ecdaed05f070abdd15c
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: c60040db86668637f1f61d523fac857324fb3152
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 315434
+    ANTLR: 45036
+    HTML: 41504
+    Shell: 4278
+    PowerShell: 2482
+    CSS: 370
+    JavaScript: 354
+    Dockerfile: 283
+- type: Git tree
+  status: captured
+  sha: 90a1d39074046fa40f20938b3d9f4b902684550f
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazon/aws/am2/appmig/estimate/Main.java
+  blob_sha: bf63cdd60d12f62001dfa0955c082d107e46a942
+  retrieved: true
+- type: source_file
+  path: src/main/resources/lib/index.js
+  blob_sha: 73fc78f64743c078ee3b908fda934c3538fb7dd7
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/aws/am2/appmig/ai/AIAnalyzer.java
+  blob_sha: 45afaef8580eae30ad639d98de3b3e2550cd2847
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/aws/am2/appmig/ai/AIReport.java
+  blob_sha: 48b4c6cb93567e17991d0f4508e8a4432f86fabe
+  retrieved: true

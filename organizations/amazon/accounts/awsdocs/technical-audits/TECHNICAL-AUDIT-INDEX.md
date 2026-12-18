@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-18T00:10:03+00:00
+Updated: 2026-12-18T08:58:16+00:00
 
 ## Status counts
 
-- evidence_only: 255
+- evidence_only: 266
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -265,5 +265,16 @@ Updated: 2026-12-18T00:10:03+00:00
 | elb-application-load-balancers-user-guide-119882733 | evidence_only | [elb-application-load-balancers-user-guide-119882733.md](elb-application-load-balancers-user-guide-119882733.md) | [elb-application-load-balancers-user-guide-119882733.yaml](elb-application-load-balancers-user-guide-119882733.yaml) |
 | elb-classic-load-balancers-user-guide-119907310 | evidence_only | [elb-classic-load-balancers-user-guide-119907310.md](elb-classic-load-balancers-user-guide-119907310.md) | [elb-classic-load-balancers-user-guide-119907310.yaml](elb-classic-load-balancers-user-guide-119907310.yaml) |
 | elb-gateway-load-balancers-user-guide-314018294 | evidence_only | [elb-gateway-load-balancers-user-guide-314018294.md](elb-gateway-load-balancers-user-guide-314018294.md) | [elb-gateway-load-balancers-user-guide-314018294.yaml](elb-gateway-load-balancers-user-guide-314018294.yaml) |
+| elb-network-load-balancers-user-guide-119907218 | evidence_only | [elb-network-load-balancers-user-guide-119907218.md](elb-network-load-balancers-user-guide-119907218.md) | [elb-network-load-balancers-user-guide-119907218.yaml](elb-network-load-balancers-user-guide-119907218.yaml) |
+| elb-user-guide-119882374 | evidence_only | [elb-user-guide-119882374.md](elb-user-guide-119882374.md) | [elb-user-guide-119882374.yaml](elb-user-guide-119882374.yaml) |
+| emp-user-guide-304653842 | evidence_only | [emp-user-guide-304653842.md](emp-user-guide-304653842.md) | [emp-user-guide-304653842.yaml](emp-user-guide-304653842.yaml) |
+| enginframe-administrator-guide-509109942 | evidence_only | [enginframe-administrator-guide-509109942.md](enginframe-administrator-guide-509109942.md) | [enginframe-administrator-guide-509109942.yaml](enginframe-administrator-guide-509109942.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |
+| iam-user-guide-112771924 | evidence_only | [iam-user-guide-112771924.md](iam-user-guide-112771924.md) | [iam-user-guide-112771924.yaml](iam-user-guide-112771924.yaml) |
+| incident-manager-user-guide-366811301 | evidence_only | [incident-manager-user-guide-366811301.md](incident-manager-user-guide-366811301.md) | [incident-manager-user-guide-366811301.yaml](incident-manager-user-guide-366811301.yaml) |
+| nice-dcv-admin-guide-146626549 | evidence_only | [nice-dcv-admin-guide-146626549.md](nice-dcv-admin-guide-146626549.md) | [nice-dcv-admin-guide-146626549.yaml](nice-dcv-admin-guide-146626549.yaml) |
+| nice-dcv-user-guide-146626423 | evidence_only | [nice-dcv-user-guide-146626423.md](nice-dcv-user-guide-146626423.md) | [nice-dcv-user-guide-146626423.yaml](nice-dcv-user-guide-146626423.yaml) |
+| porting-assistant-user-guide-276695364 | evidence_only | [porting-assistant-user-guide-276695364.md](porting-assistant-user-guide-276695364.md) | [porting-assistant-user-guide-276695364.yaml](porting-assistant-user-guide-276695364.yaml) |
+| rosa-user-guide-492920279 | evidence_only | [rosa-user-guide-492920279.md](rosa-user-guide-492920279.md) | [rosa-user-guide-492920279.yaml](rosa-user-guide-492920279.yaml) |
+| service-quotas-user-guide-350876762 | evidence_only | [service-quotas-user-guide-350876762.md](service-quotas-user-guide-350876762.md) | [service-quotas-user-guide-350876762.yaml](service-quotas-user-guide-350876762.yaml) |

@@ -1,0 +1,158 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:37:29+00:00'
+evidence_fingerprint: 199d9505d7424fd4b59c74886f4bd46aaa7d0b05ec8a614ecf7e7ef10a35d6a3
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/dualkv-flash-attn-for-rl
+  repository_id: 1251557247
+  url: https://github.com/amazon-science/dualkv-flash-attn-for-rl
+  description: 'Implementation of DualKV: Shared-Prompt Flash Attention for Efficient RL Training with Large Rollouts
+    and Long Contexts'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-15T22:31:54Z'
+  stars: 4
+  readme_url: https://github.com/amazon-science/dualkv-flash-attn-for-rl/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d050702874f76e4311e53a7be71994d8a26a650a
+  manifest_paths:
+  - flash-attention/Makefile
+  - flash-attention/setup.py
+  - verl/pyproject.toml
+  - verl/requirements.txt
+  - verl/setup.py
+  - flash-attention/flash_attn/pyproject.toml
+  source_files_inspected:
+  - verl/verl/model_merger/__main__.py
+  - flash-attention/csrc/flash_attn/src/alibi.h
+  - flash-attention/csrc/flash_attn/src/block_info.h
+  - flash-attention/csrc/flash_attn/src/dropout.h
+  repository_tree:
+    status: captured
+    sha: 7ed5b82a54dcd08e46aba4e8004b49c297954d67
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Code release for *"DualKV: Shared-Prompt Flash-Attention Kernels for Efficient Policy Updates in RL
+    Training"*.'
+  why_used: 'Implementation of DualKV: Shared-Prompt Flash Attention for Efficient RL Training with Large Rollouts
+    and Long Contexts'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Shell
+    - Cuda
+    - Jupyter Notebook
+    - Jinja
+    - Dockerfile
+    - C
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - codetiming
+    - datasets
+    - dill
+    - fastapi
+    - hydra-core
+    - latex2sympy2_extended
+    - liger-kernel
+    - math_verify
+    - numpy
+    - packaging
+    - pandas
+    - peft
+    - pre-commit
+    - pyarrow
+    - pybind11
+    - pylatexenc
+    - ray
+    - tensorboard
+    - tensordict
+    - torchdata
+    - transformers
+    - uvicorn
+    - wandb
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: verl/verl/model_merger/__main__.py,
+    flash-attention/csrc/flash_attn/src/alibi.h, flash-attention/csrc/flash_attn/src/block_info.h, flash-attention/csrc/flash_attn/src/dropout.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/dualkv-flash-attn-for-rl/blob/main/README.md
+  path: README.md
+  blob_sha: d050702874f76e4311e53a7be71994d8a26a650a
+  retrieved: true
+- type: manifest
+  path: flash-attention/Makefile
+  blob_sha: 79aefc7973fb6163b84dc149012f5101b2d399af
+  retrieved: true
+- type: manifest
+  path: flash-attention/setup.py
+  blob_sha: e4fbdfaa605cf91709c9282d40b8c1c60a9168bc
+  retrieved: true
+- type: manifest
+  path: verl/pyproject.toml
+  blob_sha: 89bf6798a8bb48a0bf6f65b24b5f36d5599a13af
+  retrieved: true
+- type: manifest
+  path: verl/requirements.txt
+  blob_sha: 11960721e5801d4062e94a14bcc388987fc45ef9
+  retrieved: true
+- type: manifest
+  path: verl/setup.py
+  blob_sha: fec98d17afe39b46122775084bee1ece1a4cf012
+  retrieved: true
+- type: manifest
+  path: flash-attention/flash_attn/pyproject.toml
+  blob_sha: ce5eac916cd015d86ec8837aa5189d1ae265bbe9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 9601918
+    C++: 1511451
+    Shell: 996080
+    Cuda: 483925
+    Jupyter Notebook: 67077
+    Jinja: 5927
+    Dockerfile: 4996
+    C: 1848
+    Makefile: 728
+- type: Git tree
+  status: captured
+  sha: 7ed5b82a54dcd08e46aba4e8004b49c297954d67
+  truncated: false
+- type: source_file
+  path: verl/verl/model_merger/__main__.py
+  blob_sha: f3ab5b9c29b5d5114fc918042ea496848078d38a
+  retrieved: true
+- type: source_file
+  path: flash-attention/csrc/flash_attn/src/alibi.h
+  blob_sha: a65a5b3790ae70cabfa1fe233e9e5a773ddd76b5
+  retrieved: true
+- type: source_file
+  path: flash-attention/csrc/flash_attn/src/block_info.h
+  blob_sha: 9c8baff754df8fc012656be01482714b727ba8b0
+  retrieved: true
+- type: source_file
+  path: flash-attention/csrc/flash_attn/src/dropout.h
+  blob_sha: 9077b799132024c2f2aa85cc7969aa761ab458ab
+  retrieved: true

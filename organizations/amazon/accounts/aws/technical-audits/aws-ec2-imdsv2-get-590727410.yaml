@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:47:27+00:00'
+evidence_fingerprint: 7171674639ec066a97b1579f04468a5f877dcb7bca8f7ebba5c1ce437c6006a1
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-ec2-imdsv2-get
+  repository_id: 590727410
+  url: https://github.com/aws/aws-ec2-imdsv2-get
+  description: EC2 imds get tool to help with interfacing with IMDS on EC2 instances
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-10T22:02:35Z'
+  stars: 9
+  readme_url: https://github.com/aws/aws-ec2-imdsv2-get/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 81e3e79956a6afa2dc5c4a7776c3138416932296
+  manifest_paths:
+  - Cargo.toml
+  source_files_inspected:
+  - src/main.rs
+  repository_tree:
+    status: captured
+    sha: f84eb739380b3412c8b0c95e17f06baa22037b8d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This simple tool is useful for fetching data from imds on ec2 instances. It will automatically check
+    if imdsv2 is enabled and if so will utilize it instead of imdsv1.
+  why_used: EC2 imds get tool to help with interfacing with IMDS on EC2 instances
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-ec2-imdsv2-get/blob/main/README.md
+  path: README.md
+  blob_sha: 81e3e79956a6afa2dc5c4a7776c3138416932296
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: fc506afb61d18fe8ccb1579eecd0dc54ed12576f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 3917
+- type: Git tree
+  status: captured
+  sha: f84eb739380b3412c8b0c95e17f06baa22037b8d
+  truncated: false
+- type: source_file
+  path: src/main.rs
+  blob_sha: 17fee61764fa43f05d44b7a62937b0e5dee1ddbc
+  retrieved: true

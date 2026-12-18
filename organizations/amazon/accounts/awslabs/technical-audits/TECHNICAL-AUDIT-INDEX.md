@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-18T00:10:08+00:00
+Updated: 2026-12-18T08:58:18+00:00
 
 ## Status counts
 
-- evidence_only: 182
+- evidence_only: 193
 
 ## Repository dossiers
 
@@ -158,6 +158,17 @@ Updated: 2026-12-18T00:10:08+00:00
 | analytics-accelerator-s3-785785095 | evidence_only | [analytics-accelerator-s3-785785095.md](analytics-accelerator-s3-785785095.md) | [analytics-accelerator-s3-785785095.yaml](analytics-accelerator-s3-785785095.yaml) |
 | analytics-poc-accelerator-for-aws-751100294 | evidence_only | [analytics-poc-accelerator-for-aws-751100294.md](analytics-poc-accelerator-for-aws-751100294.md) | [analytics-poc-accelerator-for-aws-751100294.yaml](analytics-poc-accelerator-for-aws-751100294.yaml) |
 | analyze-binary-tools-209768943 | evidence_only | [analyze-binary-tools-209768943.md](analyze-binary-tools-209768943.md) | [analyze-binary-tools-209768943.yaml](analyze-binary-tools-209768943.yaml) |
+| anfw-automate-729023274 | evidence_only | [anfw-automate-729023274.md](anfw-automate-729023274.md) | [anfw-automate-729023274.yaml](anfw-automate-729023274.yaml) |
+| apn-competency-helper-657305008 | evidence_only | [apn-competency-helper-657305008.md](apn-competency-helper-657305008.md) | [apn-competency-helper-657305008.yaml](apn-competency-helper-657305008.yaml) |
+| app-server-migration-444291670 | evidence_only | [app-server-migration-444291670.md](app-server-migration-444291670.md) | [app-server-migration-444291670.yaml](app-server-migration-444291670.yaml) |
+| appsage-1057610656 | evidence_only | [appsage-1057610656.md](appsage-1057610656.md) | [appsage-1057610656.yaml](appsage-1057610656.yaml) |
+| ar-go-tools-649759688 | evidence_only | [ar-go-tools-649759688.md](ar-go-tools-649759688.md) | [ar-go-tools-649759688.yaml](ar-go-tools-649759688.yaml) |
+| arch-navigator-1091320450 | evidence_only | [arch-navigator-1091320450.md](arch-navigator-1091320450.md) | [arch-navigator-1091320450.yaml](arch-navigator-1091320450.yaml) |
+| ask-bedrock-702368941 | evidence_only | [ask-bedrock-702368941.md](ask-bedrock-702368941.md) | [ask-bedrock-702368941.yaml](ask-bedrock-702368941.yaml) |
+| assisted-log-enabler-for-aws-364083847 | evidence_only | [assisted-log-enabler-for-aws-364083847.md](assisted-log-enabler-for-aws-364083847.md) | [assisted-log-enabler-for-aws-364083847.yaml](assisted-log-enabler-for-aws-364083847.yaml) |
+| athena-glue-service-logs-134778020 | evidence_only | [athena-glue-service-logs-134778020.md](athena-glue-service-logs-134778020.md) | [athena-glue-service-logs-134778020.yaml](athena-glue-service-logs-134778020.yaml) |
+| atlearn-542218759 | evidence_only | [atlearn-542218759.md](atlearn-542218759.md) | [atlearn-542218759.yaml](atlearn-542218759.yaml) |
+| attribution-gen-623152538 | evidence_only | [attribution-gen-623152538.md](attribution-gen-623152538.md) | [attribution-gen-623152538.yaml](attribution-gen-623152538.yaml) |
 | autocorrode-957787612 | evidence_only | [autocorrode-957787612.md](autocorrode-957787612.md) | [autocorrode-957787612.yaml](autocorrode-957787612.yaml) |
 | autohelix-1292818025 | evidence_only | [autohelix-1292818025.md](autohelix-1292818025.md) | [autohelix-1292818025.yaml](autohelix-1292818025.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |

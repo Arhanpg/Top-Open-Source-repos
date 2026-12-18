@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:44:04+00:00'
+evidence_fingerprint: f73d674d2ede0121e4c954690a86fe5652f3eb77e739f68754c3940da5cd18d7
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/gigya-swift-sdk
+  repository_id: 217291136
+  url: https://github.com/SAP/gigya-swift-sdk
+  description: SAP CDC (Gigya) swift sdk for mobile
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-10T09:39:12Z'
+  stars: 28
+  readme_url: https://github.com/SAP/gigya-swift-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e9eb273238e28f8fcc12906a7035ceb451db89c5
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - example/BitsBytes/BitsBytesApp.swift
+  - example/BitsBytes/Coordinators/AppCoordinator.swift
+  - example/BitsBytes/Coordinators/HomeCoordinator.swift
+  - example/BitsBytes/Coordinators/ProfileCoordinator.swift
+  repository_tree:
+    status: captured
+    sha: 05ca8fd26c19dd4fd8034003534d7cca649ebf00
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The Swift SDK provides an interface for the Gigya API. The library makes it simple to integrate Gigya''s
+    service in your Swift application. For more details see: For documentation: https://sap.github.io/gigya-swift-sdk/GigyaSwift/'
+  why_used: SAP CDC (Gigya) swift sdk for mobile
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Ruby
+    - Objective-C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/BitsBytes/BitsBytesApp.swift,
+    example/BitsBytes/Coordinators/AppCoordinator.swift, example/BitsBytes/Coordinators/HomeCoordinator.swift, example/BitsBytes/Coordinators/ProfileCoordinator.swift'
+  setup_and_usage:
+  - 'Download and Installation: Gigya Available SDK libraries:'
+  - 'Download and Installation: * Two factor authentication'
+  - 'Download and Installation: Follow instruction for each library in order to apply them to your application.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/gigya-swift-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: e9eb273238e28f8fcc12906a7035ceb451db89c5
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 7a118b49be750543e59f7b9c55123e11322b00c6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 915966
+    Ruby: 7161
+    Objective-C: 2528
+    Shell: 834
+- type: Git tree
+  status: captured
+  sha: 05ca8fd26c19dd4fd8034003534d7cca649ebf00
+  truncated: false
+- type: source_file
+  path: example/BitsBytes/BitsBytesApp.swift
+  blob_sha: b1e0e634847e00752f94b28adda7c8928e913bbf
+  retrieved: true
+- type: source_file
+  path: example/BitsBytes/Coordinators/AppCoordinator.swift
+  blob_sha: b140802dba5a433c70b08c5b8e193a7b26dd5869
+  retrieved: true
+- type: source_file
+  path: example/BitsBytes/Coordinators/HomeCoordinator.swift
+  blob_sha: b465a547bc9fc3fb36e880181a51d34224e37dea
+  retrieved: true
+- type: source_file
+  path: example/BitsBytes/Coordinators/ProfileCoordinator.swift
+  blob_sha: 7038ba64da7a9fb46a60fcb6f72e0e495acf42ee
+  retrieved: true

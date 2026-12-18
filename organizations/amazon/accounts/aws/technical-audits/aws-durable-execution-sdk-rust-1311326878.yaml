@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:32:41+00:00'
+evidence_fingerprint: 54440c52f72e54ce1b663be220dccbf63b751713804e7540b4c2abc690ae7b02
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-durable-execution-sdk-rust
+  repository_id: 1311326878
+  url: https://github.com/aws/aws-durable-execution-sdk-rust
+  description: AWS Durable Execution SDK for Rust
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T14:24:04Z'
+  stars: 18
+  readme_url: https://github.com/aws/aws-durable-execution-sdk-rust/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 69f656f4bcba20bfdf85f7c6e174e8caf370ec49
+  manifest_paths:
+  - Cargo.toml
+  - Makefile
+  - conformance/Cargo.toml
+  - examples/Cargo.toml
+  - telemetry-exporter/Cargo.toml
+  - conformance/conformance_ext/pyproject.toml
+  source_files_inspected:
+  - conformance/callback/callback_basic/src/main.rs
+  - conformance/callback/callback_failure/src/main.rs
+  - conformance/callback/callback_heartbeat_success/src/main.rs
+  - conformance/callback/callback_heartbeat_timeout/src/main.rs
+  repository_tree:
+    status: captured
+    sha: 644646b67f9a8a0a2c5202ea36f94b0e5c069d0d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A durable function is a Lambda function whose progress the service checkpoints as it runs. Each invocation
+    ends when the handler suspends on a timer, an external signal, or the function timeout. The service then invokes
+    the function again, and this SDK replays the recorded results instead of re-running the work that already completed.
+    An orchestration that spans minutes or a month therefore fits in one ordinary async Rust function, and once
+    the service records a step's result, replay returns that result without re-running the body.
+  why_used: AWS Durable Execution SDK for Rust
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Shell
+    - Makefile
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-config
+    - aws-credential-types
+    - aws-durable-execution-conformance-tests
+    - aws-durable-execution-sdk
+    - aws-sdk-cloudwatchlogs
+    - aws-sdk-dynamodb
+    - aws-sdk-eventbridge
+    - aws-sdk-firehose
+    - aws-sdk-lambda
+    - aws-sdk-rdsdata
+    - aws-sdk-redshiftdata
+    - aws-sdk-s3
+    - aws-sdk-sqs
+    - aws-sigv4
+    - aws-smithy-http-client
+    - aws-smithy-mocks
+    - aws-smithy-runtime-api
+    - aws-smithy-types
+    - ciborium
+    - lambda_runtime
+    - serde
+    - serde_json
+    - sha2
+    - test-tracing
+    - tokio
+    - tracing
+    - tracing-subscriber
+    build_and_package_tools:
+    - Cargo manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: conformance/callback/callback_basic/src/main.rs,
+    conformance/callback/callback_failure/src/main.rs, conformance/callback/callback_heartbeat_success/src/main.rs,
+    conformance/callback/callback_heartbeat_timeout/src/main.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-durable-execution-sdk-rust/blob/main/README.md
+  path: README.md
+  blob_sha: 69f656f4bcba20bfdf85f7c6e174e8caf370ec49
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 0ed1d5171578825b702f675f83e4a079fbee8290
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: c2ae2a98297fd8282199ac154e44b70bfb04dc8b
+  retrieved: true
+- type: manifest
+  path: conformance/Cargo.toml
+  blob_sha: 677e8ecf651e88215c90d79de7f8fccd723ac844
+  retrieved: true
+- type: manifest
+  path: examples/Cargo.toml
+  blob_sha: 6c712864fc17710ca0e666a2e32270816b6ba742
+  retrieved: true
+- type: manifest
+  path: telemetry-exporter/Cargo.toml
+  blob_sha: a93cbcf09ca5c806e2323cf76e693fc7f173d276
+  retrieved: true
+- type: manifest
+  path: conformance/conformance_ext/pyproject.toml
+  blob_sha: 93a01a6d7c7221e8b9ca99cacfae4c159ed99d33
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 7525475
+    Shell: 43766
+    Makefile: 6313
+    Python: 2327
+- type: Git tree
+  status: captured
+  sha: 644646b67f9a8a0a2c5202ea36f94b0e5c069d0d
+  truncated: false
+- type: source_file
+  path: conformance/callback/callback_basic/src/main.rs
+  blob_sha: fbd2fb75db0a650b7eac8e858fa74151f1e17a6e
+  retrieved: true
+- type: source_file
+  path: conformance/callback/callback_failure/src/main.rs
+  blob_sha: 7c5b649d2d5c266174a387803eb607a413b846a4
+  retrieved: true
+- type: source_file
+  path: conformance/callback/callback_heartbeat_success/src/main.rs
+  blob_sha: 3664dd156d0db733b8e7935969f65bfd4a357826
+  retrieved: true
+- type: source_file
+  path: conformance/callback/callback_heartbeat_timeout/src/main.rs
+  blob_sha: a712474c944515095efae8db9250c0cbae4e5018
+  retrieved: true

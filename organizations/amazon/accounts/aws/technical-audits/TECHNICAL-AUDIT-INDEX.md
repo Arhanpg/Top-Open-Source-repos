@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-18T00:10:00+00:00
+Updated: 2026-12-18T08:58:24+00:00
 
 ## Status counts
 
-- evidence_only: 154
+- evidence_only: 165
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -168,6 +168,17 @@ Updated: 2026-12-18T00:10:00+00:00
 | aws-durable-execution-sdk-js-1038735190 | evidence_only | [aws-durable-execution-sdk-js-1038735190.md](aws-durable-execution-sdk-js-1038735190.md) | [aws-durable-execution-sdk-js-1038735190.yaml](aws-durable-execution-sdk-js-1038735190.yaml) |
 | aws-durable-execution-sdk-python-1052903600 | evidence_only | [aws-durable-execution-sdk-python-1052903600.md](aws-durable-execution-sdk-python-1052903600.md) | [aws-durable-execution-sdk-python-1052903600.yaml](aws-durable-execution-sdk-python-1052903600.yaml) |
 | aws-durable-execution-sdk-python-testing-1052905006 | evidence_only | [aws-durable-execution-sdk-python-testing-1052905006.md](aws-durable-execution-sdk-python-testing-1052905006.md) | [aws-durable-execution-sdk-python-testing-1052905006.yaml](aws-durable-execution-sdk-python-testing-1052905006.yaml) |
+| aws-durable-execution-sdk-rust-1311326878 | evidence_only | [aws-durable-execution-sdk-rust-1311326878.md](aws-durable-execution-sdk-rust-1311326878.md) | [aws-durable-execution-sdk-rust-1311326878.yaml](aws-durable-execution-sdk-rust-1311326878.yaml) |
+| aws-dynamodb-encryption-java-24384732 | evidence_only | [aws-dynamodb-encryption-java-24384732.md](aws-dynamodb-encryption-java-24384732.md) | [aws-dynamodb-encryption-java-24384732.yaml](aws-dynamodb-encryption-java-24384732.yaml) |
+| aws-dynamodb-encryption-python-104270121 | evidence_only | [aws-dynamodb-encryption-python-104270121.md](aws-dynamodb-encryption-python-104270121.md) | [aws-dynamodb-encryption-python-104270121.yaml](aws-dynamodb-encryption-python-104270121.yaml) |
+| aws-eb-glassfish-dockerfiles-25885972 | evidence_only | [aws-eb-glassfish-dockerfiles-25885972.md](aws-eb-glassfish-dockerfiles-25885972.md) | [aws-eb-glassfish-dockerfiles-25885972.yaml](aws-eb-glassfish-dockerfiles-25885972.yaml) |
+| aws-eb-python-dockerfiles-25988382 | evidence_only | [aws-eb-python-dockerfiles-25988382.md](aws-eb-python-dockerfiles-25988382.md) | [aws-eb-python-dockerfiles-25988382.yaml](aws-eb-python-dockerfiles-25988382.yaml) |
+| aws-ebpf-sdk-go-642983844 | evidence_only | [aws-ebpf-sdk-go-642983844.md](aws-ebpf-sdk-go-642983844.md) | [aws-ebpf-sdk-go-642983844.yaml](aws-ebpf-sdk-go-642983844.yaml) |
+| aws-ec2-imdsv2-get-590727410 | evidence_only | [aws-ec2-imdsv2-get-590727410.md](aws-ec2-imdsv2-get-590727410.md) | [aws-ec2-imdsv2-get-590727410.yaml](aws-ec2-imdsv2-get-590727410.yaml) |
+| aws-ec2-instance-connect-cli-141064336 | evidence_only | [aws-ec2-instance-connect-cli-141064336.md](aws-ec2-instance-connect-cli-141064336.md) | [aws-ec2-instance-connect-cli-141064336.yaml](aws-ec2-instance-connect-cli-141064336.yaml) |
+| aws-ec2-instance-connect-config-141064169 | evidence_only | [aws-ec2-instance-connect-config-141064169.md](aws-ec2-instance-connect-config-141064169.md) | [aws-ec2-instance-connect-config-141064169.yaml](aws-ec2-instance-connect-config-141064169.yaml) |
+| aws-eks-best-practices-217173687 | evidence_only | [aws-eks-best-practices-217173687.md](aws-eks-best-practices-217173687.md) | [aws-eks-best-practices-217173687.yaml](aws-eks-best-practices-217173687.yaml) |
+| aws-elastic-beanstalk-cli-175470423 | evidence_only | [aws-elastic-beanstalk-cli-175470423.md](aws-elastic-beanstalk-cli-175470423.md) | [aws-elastic-beanstalk-cli-175470423.yaml](aws-elastic-beanstalk-cli-175470423.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

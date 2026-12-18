@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-18T00:10:04+00:00
+Updated: 2026-12-18T08:58:22+00:00
 
 ## Status counts
 
-- evidence_only: 258
+- evidence_only: 269
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -166,7 +166,18 @@ Updated: 2026-12-18T00:10:04+00:00
 | dq-bart-470063308 | evidence_only | [dq-bart-470063308.md](dq-bart-470063308.md) | [dq-bart-470063308.yaml](dq-bart-470063308.yaml) |
 | dse-496468336 | evidence_only | [dse-496468336.md](dse-496468336.md) | [dse-496468336.yaml](dse-496468336.yaml) |
 | dstc11-track2-intent-induction-503045260 | evidence_only | [dstc11-track2-intent-induction-503045260.md](dstc11-track2-intent-induction-503045260.md) | [dstc11-track2-intent-induction-503045260.yaml](dstc11-track2-intent-induction-503045260.yaml) |
+| dstc12-controllable-conversational-theme-detection-914174620 | evidence_only | [dstc12-controllable-conversational-theme-detection-914174620.md](dstc12-controllable-conversational-theme-detection-914174620.md) | [dstc12-controllable-conversational-theme-detection-914174620.yaml](dstc12-controllable-conversational-theme-detection-914174620.yaml) |
+| dual-channel-hypergraph-neural-network-568985994 | evidence_only | [dual-channel-hypergraph-neural-network-568985994.md](dual-channel-hypergraph-neural-network-568985994.md) | [dual-channel-hypergraph-neural-network-568985994.yaml](dual-channel-hypergraph-neural-network-568985994.yaml) |
+| dualkv-flash-attn-for-rl-1251557247 | evidence_only | [dualkv-flash-attn-for-rl-1251557247.md](dualkv-flash-attn-for-rl-1251557247.md) | [dualkv-flash-attn-for-rl-1251557247.yaml](dualkv-flash-attn-for-rl-1251557247.yaml) |
+| e2e-docie-787639299 | evidence_only | [e2e-docie-787639299.md](e2e-docie-787639299.md) | [e2e-docie-787639299.yaml](e2e-docie-787639299.yaml) |
+| earth-forecasting-transformer-535872974 | evidence_only | [earth-forecasting-transformer-535872974.md](earth-forecasting-transformer-535872974.md) | [earth-forecasting-transformer-535872974.yaml](earth-forecasting-transformer-535872974.yaml) |
 | eci-sampling-940394129 | evidence_only | [eci-sampling-940394129.md](eci-sampling-940394129.md) | [eci-sampling-940394129.yaml](eci-sampling-940394129.yaml) |
+| efficient-dialogue-state-tracking-by-sequential-information-processing-662675833 | evidence_only | [efficient-dialogue-state-tracking-by-sequential-information-processing-662675833.md](efficient-dialogue-state-tracking-by-sequential-information-processing-662675833.md) | [efficient-dialogue-state-tracking-by-sequential-information-processing-662675833.yaml](efficient-dialogue-state-tracking-by-sequential-information-processing-662675833.yaml) |
+| efficient-longdoc-classification-514057032 | evidence_only | [efficient-longdoc-classification-514057032.md](efficient-longdoc-classification-514057032.md) | [efficient-longdoc-classification-514057032.yaml](efficient-longdoc-classification-514057032.yaml) |
+| efficient-object-centric-representation-amodal-segmentation-754978981 | evidence_only | [efficient-object-centric-representation-amodal-segmentation-754978981.md](efficient-object-centric-representation-amodal-segmentation-754978981.md) | [efficient-object-centric-representation-amodal-segmentation-754978981.yaml](efficient-object-centric-representation-amodal-segmentation-754978981.yaml) |
+| eideticnet-training-921277598 | evidence_only | [eideticnet-training-921277598.md](eideticnet-training-921277598.md) | [eideticnet-training-921277598.yaml](eideticnet-training-921277598.yaml) |
+| embert-393853247 | evidence_only | [embert-393853247.md](embert-393853247.md) | [embert-393853247.yaml](embert-393853247.yaml) |
+| entity-salience-short-documents-780985872 | evidence_only | [entity-salience-short-documents-780985872.md](entity-salience-short-documents-780985872.md) | [entity-salience-short-documents-780985872.yaml](entity-salience-short-documents-780985872.yaml) |
 | et-former-953796914 | evidence_only | [et-former-953796914.md](et-former-953796914.md) | [et-former-953796914.yaml](et-former-953796914.yaml) |
 | evoaudit-1430364626 | evidence_only | [evoaudit-1430364626.md](evoaudit-1430364626.md) | [evoaudit-1430364626.yaml](evoaudit-1430364626.yaml) |
 | evomas-1243902430 | evidence_only | [evomas-1243902430.md](evomas-1243902430.md) | [evomas-1243902430.yaml](evomas-1243902430.yaml) |

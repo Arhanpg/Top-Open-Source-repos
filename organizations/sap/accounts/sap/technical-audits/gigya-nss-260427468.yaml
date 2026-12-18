@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:34:12+00:00'
+evidence_fingerprint: b86fa9f3b1581ead38d6503288c238dfc8a46cfaa85ded87e6b29d7e83ec0547
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/gigya-nSS
+  repository_id: 260427468
+  url: https://github.com/SAP/gigya-nSS
+  description: The engine that evaluates and renders the native Screen Sets for SAP CDC (Gigya).
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-08T08:07:21Z'
+  stars: 10
+  readme_url: https://github.com/SAP/gigya-nSS/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 65747128125a99bb62062d4f1be78035a45e5f1e
+  manifest_paths:
+  - nss-schema/package.json
+  source_files_inspected:
+  - nss-schema/src/common/index.ts
+  - nss-schema/src/styles/font/index.ts
+  - nss-schema/src/styles/index.ts
+  - nss-schema/src/widgets/index.ts
+  repository_tree:
+    status: captured
+    sha: 84784ab06b22a22e016cf78fb0c4dce94481a615
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Native Screen-Sets allow your app to maintain the native experience while enjoying the benefits of SAP
+    Customer Data Cloud web Screen-Sets. It is a low-code solution for delivering a highly customizable user interface
+    for a consistent user experience.
+  why_used: The engine that evaluates and renders the native Screen Sets for SAP CDC (Gigya).
+  core_features: []
+  technology_stack:
+    languages:
+    - Dart
+    - TypeScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jasmine'
+    - '@types/json-schema'
+    - '@types/node'
+    - aws-sdk
+    - jasmine
+    - jsonschema
+    - request
+    - ts-node
+    - typescript
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nss-schema/src/common/index.ts,
+    nss-schema/src/styles/font/index.ts, nss-schema/src/styles/index.ts, nss-schema/src/widgets/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Known Issues: Native Screen-Sets engine versioning is still under development.'
+  - 'Known Issues: iOS – Debugging is currently available only on simulators.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/gigya-nSS/blob/main/README.md
+  path: README.md
+  blob_sha: 65747128125a99bb62062d4f1be78035a45e5f1e
+  retrieved: true
+- type: manifest
+  path: nss-schema/package.json
+  blob_sha: 1b96a16ab4c4bdad28c2722d37062fee7c1b427b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dart: 354880
+    TypeScript: 39129
+    HTML: 1516
+- type: Git tree
+  status: captured
+  sha: 84784ab06b22a22e016cf78fb0c4dce94481a615
+  truncated: false
+- type: source_file
+  path: nss-schema/src/common/index.ts
+  blob_sha: ba40702d6ed1f0f3805dd9b35e3faa77d044d0d8
+  retrieved: true
+- type: source_file
+  path: nss-schema/src/styles/font/index.ts
+  blob_sha: 52d41e874020ec8c9486f57658ee1a7801511fc7
+  retrieved: true
+- type: source_file
+  path: nss-schema/src/styles/index.ts
+  blob_sha: 39f174175c8e7f5006d4c678d3473ed11978c6ab
+  retrieved: true
+- type: source_file
+  path: nss-schema/src/widgets/index.ts
+  blob_sha: b2d68b78a59774b2e34e159e74f6ee5cc469cdf5
+  retrieved: true

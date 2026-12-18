@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:42:31+00:00'
+evidence_fingerprint: 9d0c11f38a42e4562a84e5fd85ce87e919f9d657cbbc37d6ef12aa8a0be7815b
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-eb-python-dockerfiles
+  repository_id: 25988382
+  url: https://github.com/aws/aws-eb-python-dockerfiles
+  description: Official Elastic Beanstalk repository for Python docker files.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2017-10-02T02:17:49Z'
+  stars: 61
+  readme_url: https://github.com/aws/aws-eb-python-dockerfiles/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 033242dce3974c2b37019352141e04c7f582380e
+  manifest_paths:
+  - 3.4.2-aws-eb-onbuild/Dockerfile
+  source_files_inspected:
+  - 3.4.2-aws-eb-onbuild/uwsgi-start.sh
+  repository_tree:
+    status: captured
+    sha: 142e1a975ce8cc38eb2f720900f69aab0aaa8a5f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: See also
+  why_used: Official Elastic Beanstalk repository for Python docker files.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 3.4.2-aws-eb-onbuild/uwsgi-start.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-eb-python-dockerfiles/blob/master/README.md
+  path: README.md
+  blob_sha: 033242dce3974c2b37019352141e04c7f582380e
+  retrieved: true
+- type: manifest
+  path: 3.4.2-aws-eb-onbuild/Dockerfile
+  blob_sha: 554b0e7f3f8bf5f84f0fa12a4343586c15453105
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 1430
+- type: Git tree
+  status: captured
+  sha: 142e1a975ce8cc38eb2f720900f69aab0aaa8a5f
+  truncated: false
+- type: source_file
+  path: 3.4.2-aws-eb-onbuild/uwsgi-start.sh
+  blob_sha: 97005d4304487113c9434af8598e5b0960f2f957
+  retrieved: true

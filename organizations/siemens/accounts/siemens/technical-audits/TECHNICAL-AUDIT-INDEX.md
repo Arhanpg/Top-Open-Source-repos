@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-18T00:10:02+00:00
+Updated: 2026-12-18T08:58:16+00:00
 
 ## Status counts
 
-- evidence_only: 178
+- evidence_only: 188
 - insufficient_evidence: 2
 - manual_reviewed: 2
 
@@ -191,6 +191,16 @@ Updated: 2026-12-18T00:10:02+00:00
 | sinema-rc-tools-690763957 | evidence_only | [sinema-rc-tools-690763957.md](sinema-rc-tools-690763957.md) | [sinema-rc-tools-690763957.yaml](sinema-rc-tools-690763957.yaml) |
 | snap-to-bucket-266053096 | evidence_only | [snap-to-bucket-266053096.md](snap-to-bucket-266053096.md) | [snap-to-bucket-266053096.yaml](snap-to-bucket-266053096.yaml) |
 | sourcegrid-136275948 | evidence_only | [sourcegrid-136275948.md](sourcegrid-136275948.md) | [sourcegrid-136275948.yaml](sourcegrid-136275948.yaml) |
+| sparring-15355964 | evidence_only | [sparring-15355964.md](sparring-15355964.md) | [sparring-15355964.yaml](sparring-15355964.yaml) |
+| spdx-tools-15121520 | evidence_only | [spdx-tools-15121520.md](spdx-tools-15121520.md) | [spdx-tools-15121520.yaml](spdx-tools-15121520.yaml) |
+| specification-945897102 | evidence_only | [specification-945897102.md](specification-945897102.md) | [specification-945897102.yaml](specification-945897102.yaml) |
+| sscep-136335585 | evidence_only | [sscep-136335585.md](sscep-136335585.md) | [sscep-136335585.yaml](sscep-136335585.yaml) |
+| ssh-baseline-403644108 | evidence_only | [ssh-baseline-403644108.md](ssh-baseline-403644108.md) | [ssh-baseline-403644108.yaml](ssh-baseline-403644108.yaml) |
+| sso-mib-986209102 | evidence_only | [sso-mib-986209102.md](sso-mib-986209102.md) | [sso-mib-986209102.yaml](sso-mib-986209102.yaml) |
+| standard-bom-java-940496559 | evidence_only | [standard-bom-java-940496559.md](standard-bom-java-940496559.md) | [standard-bom-java-940496559.yaml](standard-bom-java-940496559.yaml) |
+| standard-bom-python-972715772 | evidence_only | [standard-bom-python-972715772.md](standard-bom-python-972715772.md) | [standard-bom-python-972715772.yaml](standard-bom-python-972715772.yaml) |
+| sw360-139829401 | evidence_only | [sw360-139829401.md](sw360-139829401.md) | [sw360-139829401.yaml](sw360-139829401.yaml) |
+| sw360-frontend-632615761 | evidence_only | [sw360-frontend-632615761.md](sw360-frontend-632615761.md) | [sw360-frontend-632615761.yaml](sw360-frontend-632615761.yaml) |
 | ubuntu22-cis-656668399 | evidence_only | [ubuntu22-cis-656668399.md](ubuntu22-cis-656668399.md) | [ubuntu22-cis-656668399.yaml](ubuntu22-cis-656668399.yaml) |
 | ubuntu24-cis-1113118825 | evidence_only | [ubuntu24-cis-1113118825.md](ubuntu24-cis-1113118825.md) | [ubuntu24-cis-1113118825.yaml](ubuntu24-cis-1113118825.yaml) |
 | zapsmtp-360866919 | evidence_only | [zapsmtp-360866919.md](zapsmtp-360866919.md) | [zapsmtp-360866919.yaml](zapsmtp-360866919.yaml) |

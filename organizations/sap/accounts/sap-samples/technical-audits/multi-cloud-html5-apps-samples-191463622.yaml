@@ -1,0 +1,162 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:49:09+00:00'
+evidence_fingerprint: dd923e3afde862bec5355db6405c7a2793dc3fe8d5d42140fcb770cd23c20365
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/multi-cloud-html5-apps-samples
+  repository_id: 191463622
+  url: https://github.com/SAP-samples/multi-cloud-html5-apps-samples
+  description: Examples of HTML5 applications for multiple SAP BTP environments. The examples show how you can use
+    standalone application routers or managed application routers to achieve different goals, and they demonstrate
+    the capabilities of the SAP HTML5 Application Repository service for SAP BTP.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-08T07:47:59Z'
+  stars: 154
+  readme_url: https://github.com/SAP-samples/multi-cloud-html5-apps-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e839b2e45d517833d24eb32a14382d8c57af2a9d
+  manifest_paths:
+  - application-frontend-afctl/package.json
+  - application-frontend-mta/package.json
+  - deployment-configurable-standalone-approuter-html5-runtime-mta-hello-world/package.json
+  - managed-html5-runtime-basic-mta/package.json
+  - managed-html5-runtime-fiori-launchpad-mta/package.json
+  - optional-self-hosted-backend/package.json
+  source_files_inspected:
+  - standalone-approuter-html5-mta-ui5webcomponents/ui5webcomponents/src/index.js
+  - application-frontend-afctl/webapp/Component.js
+  - application-frontend-afctl/webapp/controller/App.controller.js
+  - application-frontend-afctl/webapp/controller/BaseController.js
+  repository_tree:
+    status: captured
+    sha: 93cd61412038e05e1cbd08c1756068dde270793c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains examples of HTML5 applications for multiple SAP BTP environments. The examples
+    show how you can use standalone application routers or managed application routers to achieve different goals
+    and they demonstrate the capabilities of the SAP HTML5 Application Repository service for SAP BTP.
+  why_used: Examples of HTML5 applications for multiple SAP BTP environments. The examples show how you can use
+    standalone application routers or managed application routers to achieve different goals, and they demonstrate
+    the capabilities of the SAP HTML5 Application Repository service for SAP BTP.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CAP CDS
+    - TypeScript
+    - Dockerfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js-community/odata-v2-adapter'
+    - '@cap-js/hana'
+    - '@cap-js/sqlite'
+    - '@sap/cds'
+    - '@sap/xsenv'
+    - '@sap/xssec'
+    - '@ui5/cli'
+    - express
+    - mbt
+    - passport
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: standalone-approuter-html5-mta-ui5webcomponents/ui5webcomponents/src/index.js,
+    application-frontend-afctl/webapp/Component.js, application-frontend-afctl/webapp/controller/App.controller.js,
+    application-frontend-afctl/webapp/controller/BaseController.js'
+  setup_and_usage: []
+  limitations:
+  - 'Examples of HTML5 Applications for SAP Business Technology Platform Multi-Cloud Environments: [](https://api.reuse.software/info/github.com/SAP-samples/multi-cloud-html5-apps-samples/)'
+  - 'Examples of HTML5 Applications for SAP Business Technology Platform Multi-Cloud Environments: This repository
+    contains examples of HTML5 applications for multiple SAP BTP environments. The examples show how you can use
+    standalone application routers or managed application routers to achieve different goals and they demonstrate
+    the capabilities of the SAP HTML5 Application Repository service for SAP BTP.'
+  - 'Examples of HTML5 Applications for SAP Business Technology Platform Multi-Cloud Environments: On the Cloud
+    Foundry and Kyma environment of SAP BTP, you can run an application that was uploaded to the SAP HTML5 Application
+    Repository service for SAP BTP using one of the following options: a standalone application router or a managed
+    application router. Both options allow you to serve static content from the HTML5 Application Repository, auth'
+  - 'Examples of HTML5 Applications for SAP Business Technology Platform Multi-Cloud Environments: - Simplifying
+    and speeding up your development and deployment experience'
+  - 'Examples of HTML5 Applications for SAP Business Technology Platform Multi-Cloud Environments: - Saving resources
+    by running a serverless HTML5 application, which doesn’t require any application runtime'
+  - 'Examples of HTML5 Applications for SAP Business Technology Platform Multi-Cloud Environments: - Lower maintenance
+    efforts by leveraging the most up-to-date routing capabilities'
+  - 'Examples of HTML5 Applications for SAP Business Technology Platform Multi-Cloud Environments: - Meeting the
+    changing demand for HTML5 applications by automatically adjusting the service to maintain consistent and predictable
+    performance'
+  - 'Examples of HTML5 Applications for SAP Business Technology Platform Multi-Cloud Environments: In general, we
+    recommend using the managed application router. Use an standalone application router preferably only in advanced
+    cases, for example when application router extensibility is required.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/multi-cloud-html5-apps-samples/blob/main/README.md
+  path: README.md
+  blob_sha: e839b2e45d517833d24eb32a14382d8c57af2a9d
+  retrieved: true
+- type: manifest
+  path: application-frontend-afctl/package.json
+  blob_sha: b3f0496e2af341816b126585a771475a9319b182
+  retrieved: true
+- type: manifest
+  path: application-frontend-mta/package.json
+  blob_sha: 582d2d3a9cadecf090484c8328a4e78186aa8882
+  retrieved: true
+- type: manifest
+  path: deployment-configurable-standalone-approuter-html5-runtime-mta-hello-world/package.json
+  blob_sha: fb49eec78d80498f92bd0117890961e5772ad1a3
+  retrieved: true
+- type: manifest
+  path: managed-html5-runtime-basic-mta/package.json
+  blob_sha: 7839c35c0338da828a4eeba11d4e3c22c8a3a781
+  retrieved: true
+- type: manifest
+  path: managed-html5-runtime-fiori-launchpad-mta/package.json
+  blob_sha: 54bb122e8ddebf72f0486bad761734c50da4e8dc
+  retrieved: true
+- type: manifest
+  path: optional-self-hosted-backend/package.json
+  blob_sha: d3a3e7365c763a462a0e04d3522a815ee519cd59
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 67023
+    HTML: 16086
+    CAP CDS: 830
+    TypeScript: 512
+    Dockerfile: 402
+    CSS: 35
+- type: Git tree
+  status: captured
+  sha: 93cd61412038e05e1cbd08c1756068dde270793c
+  truncated: false
+- type: source_file
+  path: standalone-approuter-html5-mta-ui5webcomponents/ui5webcomponents/src/index.js
+  blob_sha: 64436edcdc386b2bf60dec041cb294209d05c03d
+  retrieved: true
+- type: source_file
+  path: application-frontend-afctl/webapp/Component.js
+  blob_sha: f138f2a6df26218772f432bd562e4c7436f23ca9
+  retrieved: true
+- type: source_file
+  path: application-frontend-afctl/webapp/controller/App.controller.js
+  blob_sha: 70496255afb8d235c3005eed5fb31e76b6b61d74
+  retrieved: true
+- type: source_file
+  path: application-frontend-afctl/webapp/controller/BaseController.js
+  blob_sha: 9cebc2089f65e6b858a245ff123f0a51b351ce3b
+  retrieved: true

@@ -1,0 +1,247 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:54:17+00:00'
+evidence_fingerprint: 64d68f6402888e0421c53d19fa779b7d6514f40a6c01f0b6a5f657adfb73647a
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/sw360
+  repository_id: 139829401
+  url: https://github.com/siemens/sw360
+  description: SW360 project
+  default_branch: master
+  license_spdx: EPL-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-10T10:53:37Z'
+  stars: 5
+  readme_url: https://github.com/siemens/sw360/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 714eb431a595086ce30aac123ed638bc6e45dd81
+  manifest_paths:
+  - Dockerfile
+  - pom.xml
+  - backend/pom.xml
+  - build-configuration/pom.xml
+  - clients/pom.xml
+  - keycloak/pom.xml
+  source_files_inspected:
+  - backend/attachments/src/main/java/org/eclipse/sw360/attachments/AttachmentHandler.java
+  - backend/attachments/src/main/java/org/eclipse/sw360/attachments/AttachmentServlet.java
+  - backend/changelogs/src/main/java/org/eclipse/sw360/changelogs/ChangeLogsHandler.java
+  - backend/changelogs/src/main/java/org/eclipse/sw360/changelogs/ChangeLogsServlet.java
+  repository_tree:
+    status: captured
+    sha: b11c61ac24670a3e499882158f28c12077d6ca0b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SW360 is a software component catalogue application designed to provide a central hub for managing software
+    components and their metadata.
+  why_used: SW360 project
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    - Thrift
+    - Shell
+    - FreeMarker
+    - Dockerfile
+    - HTML
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - ${project.artifactId}
+    - annotations
+    - archunit-junit5
+    - asm
+    - asm-util
+    - assertj-core
+    - axis
+    - backend
+    - backend-service-core
+    - build-configuration
+    - byte-buddy
+    - checkstyle
+    - clients
+    - cloudant
+    - commons-cli
+    - commons-codec
+    - commons-collections4
+    - commons-compress
+    - commons-csv
+    - commons-io
+    - commons-lang3
+    - commons-logging
+    - commons-text
+    - cyclonedx-core-java
+    - datahandler
+    - dom4j
+    - eclipse-jarsigner-plugin
+    - equalsverifier
+    - exporters
+    - failureaccess
+    - gson
+    - guava
+    - hamcrest-all
+    - httpclient5
+    - httpcore
+    - httpcore5
+    - httpcore5-h2
+    - jackson-annotations
+    - jackson-core
+    - jackson-databind
+    - jacoco-maven-plugin
+    - jakarta.activation-api
+    - jakarta.annotation-api
+    - jakarta.mail
+    - jakarta.mail-api
+    - jakarta.servlet-api
+    - jakarta.xml.bind-api
+    - java-spdx-library
+    - jaxb-runtime
+    - jaxen
+    - jboss-logging
+    - jcl-over-slf4j
+    - jgiven-junit
+    - jgiven-maven-plugin
+    - joda-time
+    - jose4j
+    - jsch
+    - json
+    - json-path
+    - json-simple
+    - json-smart
+    - jul-to-slf4j
+    - junit-bom
+    - junit-dataprovider
+    - junit-jupiter
+    - junit-jupiter-engine
+    - junit-platform-launcher
+    - junit-vintage-engine
+    - keycloak
+    - keycloak-common
+    - keycloak-core
+    - keycloak-model-jpa
+    - keycloak-model-storage
+    - keycloak-server-spi
+    - keycloak-server-spi-private
+    - libthrift
+    - log4j-1.2-api
+    - log4j-api
+    - log4j-core
+    - log4j-jcl
+    - log4j-slf4j-impl
+    - log4j-slf4j2-impl
+    - logback-classic
+    - lombok
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-enforcer-plugin
+    - maven-failsafe-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-model
+    - maven-resources-plugin
+    - maven-scm-plugin
+    - maven-shade-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - maven-war-plugin
+    - mockito-core
+    - mockito-junit-jupiter
+    - nexus-staging-maven-plugin
+    - okhttp-bom
+    - packageurl-java
+    - plexus-utils
+    - poi
+    - poi-ooxml
+    - saxon-dom
+    - slf4j-api
+    - slf4j-simple
+    - spotless-maven-plugin
+    - spring-beans
+    - spring-boot-dependencies
+    - spring-boot-devtools
+    - sw360
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backend/attachments/src/main/java/org/eclipse/sw360/attachments/AttachmentHandler.java,
+    backend/attachments/src/main/java/org/eclipse/sw360/attachments/AttachmentServlet.java, backend/changelogs/src/main/java/org/eclipse/sw360/changelogs/ChangeLogsHandler.java,
+    backend/changelogs/src/main/java/org/eclipse/sw360/changelogs/ChangeLogsServlet.java'
+  setup_and_usage: []
+  limitations:
+  - 'Security Configuration: SW360 exposes several security flags that should be reviewed before production'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/sw360/blob/master/README.md
+  path: README.md
+  blob_sha: 714eb431a595086ce30aac123ed638bc6e45dd81
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 9eef2a7154dac38ca1453b6231a918fee8d08c7e
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 742e7005c6f3dd34ce9a4cb213b3b7bcceebe2a7
+  retrieved: true
+- type: manifest
+  path: backend/pom.xml
+  blob_sha: 46c161a26c6215db5b69b24603129ffb3aaf6d66
+  retrieved: true
+- type: manifest
+  path: build-configuration/pom.xml
+  blob_sha: 83df4facfd95ef22f54b960f0061239443c1f074
+  retrieved: true
+- type: manifest
+  path: clients/pom.xml
+  blob_sha: f7b8960bc4abf94f23e0fb614ddb79a43ab5e769
+  retrieved: true
+- type: manifest
+  path: keycloak/pom.xml
+  blob_sha: ec3659e1bea014ac045234891dc598d14274b225
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 8153299
+    Python: 295419
+    Thrift: 190527
+    Shell: 23352
+    FreeMarker: 10356
+    Dockerfile: 7882
+    HTML: 5807
+    Batchfile: 901
+- type: Git tree
+  status: captured
+  sha: b11c61ac24670a3e499882158f28c12077d6ca0b
+  truncated: false
+- type: source_file
+  path: backend/attachments/src/main/java/org/eclipse/sw360/attachments/AttachmentHandler.java
+  blob_sha: 55f3e9b738ec87af28cc796812b081395a314016
+  retrieved: true
+- type: source_file
+  path: backend/attachments/src/main/java/org/eclipse/sw360/attachments/AttachmentServlet.java
+  blob_sha: a2352b48fd4b0985a49b73dc293388a8a77902d9
+  retrieved: true
+- type: source_file
+  path: backend/changelogs/src/main/java/org/eclipse/sw360/changelogs/ChangeLogsHandler.java
+  blob_sha: 9896f49fb84c7a4536d96c1337545a99500a2aac
+  retrieved: true
+- type: source_file
+  path: backend/changelogs/src/main/java/org/eclipse/sw360/changelogs/ChangeLogsServlet.java
+  blob_sha: d2f387b56d94de5f442242cb0a32d253706c503b
+  retrieved: true

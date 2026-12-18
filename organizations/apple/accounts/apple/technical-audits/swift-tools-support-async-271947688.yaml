@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:38:24+00:00'
+evidence_fingerprint: 78bb6cda2d17cdcc977beb2966d1b49a6b7e1953a70988671c00bd281d896475
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/swift-tools-support-async
+  repository_id: 271947688
+  url: https://github.com/apple/swift-tools-support-async
+  description: Common infrastructural helpers on top of NIO for llbuild2 and swiftpm-on-llbuild2 projects. This
+    is NOT a general purpose package and is unlikely to ever become stable.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-28T17:37:56Z'
+  stars: 36
+  readme_url: https://github.com/apple/swift-tools-support-async/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b685bd953a463d5c726459049f5e3a76313426db
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - Package.swift
+  - Sources/AsyncProcess/ChunkSequence.swift
+  - Sources/AsyncProcess/EOFSequence.swift
+  - Sources/AsyncProcess/FileContentStream.swift
+  repository_tree:
+    status: captured
+    sha: d750193f44fbcf48232328b8b6b5e6741962282a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Common infrastructural helpers on top of NIO for llbuild2 and swiftpm-on-llbuild2 projects. This is **NOT**
+    a general purpose package and is unlikely to ever become stable.
+  why_used: Common infrastructural helpers on top of NIO for llbuild2 and swiftpm-on-llbuild2 projects. This is
+    NOT a general purpose package and is unlikely to ever become stable.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - C
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/AsyncProcess/ChunkSequence.swift,
+    Sources/AsyncProcess/EOFSequence.swift, Sources/AsyncProcess/FileContentStream.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/swift-tools-support-async/blob/main/README.md
+  path: README.md
+  blob_sha: b685bd953a463d5c726459049f5e3a76313426db
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: c33d7535b7e70717f60c477bd7cdf18595958aff
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 620076
+    C: 19761
+    Makefile: 1419
+    Shell: 1124
+- type: Git tree
+  status: captured
+  sha: d750193f44fbcf48232328b8b6b5e6741962282a
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: bbc71000ba484740a5a7c868e78f0ae101cba874
+  retrieved: true
+- type: source_file
+  path: Sources/AsyncProcess/ChunkSequence.swift
+  blob_sha: c25a29aaf5e32e728a9931ea7e850c0c994f3b52
+  retrieved: true
+- type: source_file
+  path: Sources/AsyncProcess/EOFSequence.swift
+  blob_sha: b21b804a2ddc1bf2b37236c8cf5d2583e78474ba
+  retrieved: true
+- type: source_file
+  path: Sources/AsyncProcess/FileContentStream.swift
+  blob_sha: e36b45edd2b34b4f2cc1ef04b063b843365b3472
+  retrieved: true

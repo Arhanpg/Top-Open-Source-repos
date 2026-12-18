@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-18T00:10:01+00:00
+Updated: 2026-12-18T08:58:19+00:00
 
 ## Status counts
 
-- evidence_only: 176
+- evidence_only: 187
 
 ## Repository dossiers
 
@@ -104,9 +104,20 @@ Updated: 2026-12-18T00:10:01+00:00
 | alb-sso-mwaa-602228872 | evidence_only | [alb-sso-mwaa-602228872.md](alb-sso-mwaa-602228872.md) | [alb-sso-mwaa-602228872.yaml](alb-sso-mwaa-602228872.yaml) |
 | alexa-and-bedrock-integration-815117010 | evidence_only | [alexa-and-bedrock-integration-815117010.md](alexa-and-bedrock-integration-815117010.md) | [alexa-and-bedrock-integration-815117010.yaml](alexa-and-bedrock-integration-815117010.yaml) |
 | alexa-auto-custom-integration-622781904 | evidence_only | [alexa-auto-custom-integration-622781904.md](alexa-auto-custom-integration-622781904.md) | [alexa-auto-custom-integration-622781904.yaml](alexa-auto-custom-integration-622781904.yaml) |
+| alexa-brazil-hackathon-content-227699334 | evidence_only | [alexa-brazil-hackathon-content-227699334.md](alexa-brazil-hackathon-content-227699334.md) | [alexa-brazil-hackathon-content-227699334.yaml](alexa-brazil-hackathon-content-227699334.yaml) |
+| alexa-skill-authentication-167454167 | evidence_only | [alexa-skill-authentication-167454167.md](alexa-skill-authentication-167454167.md) | [alexa-skill-authentication-167454167.yaml](alexa-skill-authentication-167454167.yaml) |
+| alexa-skill-with-sap-data-and-scp-220111204 | evidence_only | [alexa-skill-with-sap-data-and-scp-220111204.md](alexa-skill-with-sap-data-and-scp-220111204.md) | [alexa-skill-with-sap-data-and-scp-220111204.yaml](alexa-skill-with-sap-data-and-scp-220111204.yaml) |
+| alexa-voice-service-integration-for-aws-iot-freertos-porting-kit-288895404 | evidence_only | [alexa-voice-service-integration-for-aws-iot-freertos-porting-kit-288895404.md](alexa-voice-service-integration-for-aws-iot-freertos-porting-kit-288895404.md) | [alexa-voice-service-integration-for-aws-iot-freertos-porting-kit-288895404.yaml](alexa-voice-service-integration-for-aws-iot-freertos-porting-kit-288895404.yaml) |
+| algorithmic-trading-236627420 | evidence_only | [algorithmic-trading-236627420.md](algorithmic-trading-236627420.md) | [algorithmic-trading-236627420.yaml](algorithmic-trading-236627420.yaml) |
+| allthings-bedrock-nova-models-917278075 | evidence_only | [allthings-bedrock-nova-models-917278075.md](allthings-bedrock-nova-models-917278075.md) | [allthings-bedrock-nova-models-917278075.yaml](allthings-bedrock-nova-models-917278075.yaml) |
+| alphafold-protein-structure-prediction-with-frontend-app-590288288 | evidence_only | [alphafold-protein-structure-prediction-with-frontend-app-590288288.md](alphafold-protein-structure-prediction-with-frontend-app-590288288.md) | [alphafold-protein-structure-prediction-with-frontend-app-590288288.yaml](alphafold-protein-structure-prediction-with-frontend-app-590288288.yaml) |
+| alz-cfct-stack-to-stackset-migration-tool-574682934 | evidence_only | [alz-cfct-stack-to-stackset-migration-tool-574682934.md](alz-cfct-stack-to-stackset-migration-tool-574682934.md) | [alz-cfct-stack-to-stackset-migration-tool-574682934.yaml](alz-cfct-stack-to-stackset-migration-tool-574682934.yaml) |
+| amazon-a2i-sample-jupyter-notebooks-226408753 | evidence_only | [amazon-a2i-sample-jupyter-notebooks-226408753.md](amazon-a2i-sample-jupyter-notebooks-226408753.md) | [amazon-a2i-sample-jupyter-notebooks-226408753.yaml](amazon-a2i-sample-jupyter-notebooks-226408753.yaml) |
+| amazon-a2i-sample-task-uis-225953973 | evidence_only | [amazon-a2i-sample-task-uis-225953973.md](amazon-a2i-sample-task-uis-225953973.md) | [amazon-a2i-sample-task-uis-225953973.yaml](amazon-a2i-sample-task-uis-225953973.yaml) |
 | amazon-bedrock-agents-for-email-tasks-automation-854733447 | evidence_only | [amazon-bedrock-agents-for-email-tasks-automation-854733447.md](amazon-bedrock-agents-for-email-tasks-automation-854733447.md) | [amazon-bedrock-agents-for-email-tasks-automation-854733447.yaml](amazon-bedrock-agents-for-email-tasks-automation-854733447.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
+| amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |
 | amlas-sample-ml-engineering-agent-swarm-1372116853 | evidence_only | [amlas-sample-ml-engineering-agent-swarm-1372116853.md](amlas-sample-ml-engineering-agent-swarm-1372116853.md) | [amlas-sample-ml-engineering-agent-swarm-1372116853.yaml](amlas-sample-ml-engineering-agent-swarm-1372116853.yaml) |
 | appsync-sync-async-integration-923729161 | evidence_only | [appsync-sync-async-integration-923729161.md](appsync-sync-async-integration-923729161.md) | [appsync-sync-async-integration-923729161.yaml](appsync-sync-async-integration-923729161.yaml) |
 | archiving-rdbms-for-cost-reduction-911344703 | evidence_only | [archiving-rdbms-for-cost-reduction-911344703.md](archiving-rdbms-for-cost-reduction-911344703.md) | [archiving-rdbms-for-cost-reduction-911344703.yaml](archiving-rdbms-for-cost-reduction-911344703.yaml) |

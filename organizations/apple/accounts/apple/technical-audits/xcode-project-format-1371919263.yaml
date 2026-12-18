@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:55:44+00:00'
+evidence_fingerprint: 8b53e974fedec01586c44c8dedb3ef2e45c5d4ebcb69061b3d2810c2082573ef
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/xcode-project-format
+  repository_id: 1371919263
+  url: https://github.com/apple/xcode-project-format
+  description: 'A Swift library for reading, writing, and manipulating Xcode''s JSON-based project.xcproj format. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-08T21:58:09Z'
+  stars: 570
+  readme_url: https://github.com/apple/xcode-project-format/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a232c12f6da7b2d07219232a5a24819e4bd65c69
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - Sources/Library/Schema/BuildFiles/BuildFile.swift
+  - Sources/Library/Schema/BuildFiles/BuildFileAttributes.swift
+  - Sources/Library/Schema/BuildPhaseReferences/ProjectBuildPhaseReference.swift
+  repository_tree:
+    status: captured
+    sha: 0ba9c9b9f9f8ba58d8545d936cded79f231f392c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: xcode-project-format is a Swift library for reading, writing, and manipulating Xcode's JSON-based project.xcproj
+    format. It models the format as a rich set of value types nested under a single namespace, XCSchema, so consumers
+    get precise, typed access to a project's structure instead of hand-parsing JSON.
+  why_used: A Swift library for reading, writing, and manipulating Xcode's JSON-based project.xcproj format.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/Library/Schema/BuildFiles/BuildFile.swift,
+    Sources/Library/Schema/BuildFiles/BuildFileAttributes.swift, Sources/Library/Schema/BuildPhaseReferences/ProjectBuildPhaseReference.swift'
+  setup_and_usage:
+  - 'Installation: Add the package as a dependency in your Package.swift:'
+  - 'Installation: .package(url: "https://github.com/apple/xcode-project-format/", from: "0.1.0")'
+  - 'Usage: import XcodeProjectFormat'
+  - 'Usage: func listTargets(in projectURL: URL) throws {'
+  - 'Usage: let projectData = try Data(contentsOf: projectURL)'
+  - 'Usage: let project = try XCSchema.Project(jsonRepresentation: projectData)'
+  - 'Usage: for target in project.targets {'
+  - 'Usage: You''ll find types for folders, file references, groups, targets, build phases, build rules, and the
+    rest of the Xcode project model within this package.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/xcode-project-format/blob/main/README.md
+  path: README.md
+  blob_sha: a232c12f6da7b2d07219232a5a24819e4bd65c69
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 327417
+- type: Git tree
+  status: captured
+  sha: 0ba9c9b9f9f8ba58d8545d936cded79f231f392c
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 2b0635fdcde3c3aa4d9e6be0bd0fd8032053e19b
+  retrieved: true
+- type: source_file
+  path: Sources/Library/Schema/BuildFiles/BuildFile.swift
+  blob_sha: 7101ad5ae0dc0d75bafc44ad0670d6c49d0e3499
+  retrieved: true
+- type: source_file
+  path: Sources/Library/Schema/BuildFiles/BuildFileAttributes.swift
+  blob_sha: cc34233c033a89c2137533bd583febf38f580f0d
+  retrieved: true
+- type: source_file
+  path: Sources/Library/Schema/BuildPhaseReferences/ProjectBuildPhaseReference.swift
+  blob_sha: 524b361f53965afab3687cef930ae4b38979d69b
+  retrieved: true

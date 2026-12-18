@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:45:49+00:00'
+evidence_fingerprint: 732914e158bb3b845d5f34b6120d1373f4f05be9cc50cf5656afae78fcb50d0f
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/tree-sitter-pkl
+  repository_id: 745600940
+  url: https://github.com/apple/tree-sitter-pkl
+  description: Tree-sitter parser for Pkl
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-05T21:59:19Z'
+  stars: 54
+  readme_url: https://github.com/apple/tree-sitter-pkl/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 120b7764a05efa5fa46e2c0759003cb510fad04d
+  manifest_paths:
+  - build.gradle.kts
+  - Cargo.toml
+  - CMakeLists.txt
+  - go.mod
+  - Makefile
+  - package.json
+  source_files_inspected:
+  - bindings/node/index.js
+  - bindings/rust/lib.rs
+  - buildSrc/src/main/kotlin/extensions.kt
+  - buildSrc/src/main/kotlin/SExprRenderer.kt
+  repository_tree:
+    status: captured
+    sha: 01572125098b69547a0abb154f274d4aa05bc832
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A tree-sitter grammar for Pkl.
+  why_used: Tree-sitter parser for Pkl
+  core_features: []
+  technology_stack:
+    languages:
+    - Kotlin
+    - JavaScript
+    - C
+    - Tree-sitter Query
+    frameworks_and_libraries: []
+    dependencies:
+    - cc
+    - node-addon-api
+    - node-gyp-build
+    - tree-sitter
+    - tree-sitter-cli
+    - tree-sitter-language
+    - typescript
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Cargo manifest
+    - CMake configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bindings/node/index.js,
+    bindings/rust/lib.rs, buildSrc/src/main/kotlin/extensions.kt, buildSrc/src/main/kotlin/SExprRenderer.kt'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/tree-sitter-pkl/blob/main/README.md
+  path: README.md
+  blob_sha: 120b7764a05efa5fa46e2c0759003cb510fad04d
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: bdabc23f3a574daca2a28325f0aaab6f18d2b480
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: cc91f6501a7fb942d4384505ec6696a4a24a7dd8
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 76df6be24cfada3a7eea64490b87cc6b7d698525
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: b55ceef4769ff549031fabc83fb65e0807d901a6
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 23d28d0cf7dd16c5dc0b502bda0504afaf7110fb
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 808d229edef1258269d52ce9015e636330394f8a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Kotlin: 31082
+    JavaScript: 22721
+    C: 9909
+    Tree-sitter Query: 3706
+- type: Git tree
+  status: captured
+  sha: 01572125098b69547a0abb154f274d4aa05bc832
+  truncated: false
+- type: source_file
+  path: bindings/node/index.js
+  blob_sha: 5b1255d93815a974555ad2f52bd9eb999feb276d
+  retrieved: true
+- type: source_file
+  path: bindings/rust/lib.rs
+  blob_sha: 4c777d8cbacdeb68b6a21d53b3de2ca7ca4b838c
+  retrieved: true
+- type: source_file
+  path: buildSrc/src/main/kotlin/extensions.kt
+  blob_sha: 38d3c58ff116c451be6517c1a0ae491324958d98
+  retrieved: true
+- type: source_file
+  path: buildSrc/src/main/kotlin/SExprRenderer.kt
+  blob_sha: 91b487e6386ddd0cb9e34400e934b38c46587051
+  retrieved: true

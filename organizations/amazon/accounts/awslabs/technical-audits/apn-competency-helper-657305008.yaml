@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:35:39+00:00'
+evidence_fingerprint: 28b6817c1ecf21e197a9d7b655e5e96fbc3afa14e51dff520f9d289d03b5b591
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/apn-competency-helper
+  repository_id: 657305008
+  url: https://github.com/awslabs/apn-competency-helper
+  description: APN Designations template folder structure and presentation, including APN Competency Program and
+    APN Service Delivery Program
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-11T03:28:29Z'
+  stars: 22
+  readme_url: https://github.com/awslabs/apn-competency-helper/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a11416753d9143b8d8a472fdaa64d4e6e65ffc36
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  repository_tree:
+    status: captured
+    sha: d9008e3a63abc106641489d34b0c3835b2d36834
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package has been built in order to answer to a pragmatic approach and lower a cumbersome effort
+    to build a template folder structure for APN Designations and particularly APN Competency Program and APN Service
+    Delivery Program.
+  why_used: APN Designations template folder structure and presentation, including APN Competency Program and APN
+    Service Delivery Program
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@tsconfig/node14'
+    - '@types/node'
+    - '@types/shelljs'
+    - axios
+    - docx
+    - enquirer
+    - esbuild
+    - exceljs
+    - pptxgenjs
+    - shelljs
+    - typescript
+    - zip-a-folder
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts'
+  setup_and_usage:
+  - 'Usage: //Install dependencies'
+  - 'Usage: // Generate the javascript file'
+  - 'Usage: $ npm run-script build'
+  - 'Usage: $ node ./dist/index.js'
+  - 'Usage: Type the name of the APN Designation'
+  - 'Usage: Select by typing enter'
+  - 'Usage: Select the partner path'
+  - 'Usage: Look in the var directory!'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/apn-competency-helper/blob/main/README.md
+  path: README.md
+  blob_sha: a11416753d9143b8d8a472fdaa64d4e6e65ffc36
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: d85a37f98bde266da7f436e11b1d751b602e0342
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 6975
+- type: Git tree
+  status: captured
+  sha: d9008e3a63abc106641489d34b0c3835b2d36834
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: e3e09837bc7bc5f2b6d61e93df8b11f0bb68f543
+  retrieved: true

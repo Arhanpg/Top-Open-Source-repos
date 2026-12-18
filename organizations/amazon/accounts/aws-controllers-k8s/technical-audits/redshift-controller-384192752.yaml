@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-05T02:27:26+00:00'
-evidence_fingerprint: f5269a1b9e8b9f4b7a19a697573c985f6dd75f51634ba1754e92134dee6300f7
+generated_at: '2026-12-18T08:42:40+00:00'
+evidence_fingerprint: 8d5c9bcaf9a6704f338a3f7206f8dfaeadd91bcedc704165f38446c196e7ded4
 repository_metadata:
   company: Amazon
   account: aws-controllers-k8s
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-13T19:32:11Z'
+  pushed_at: '2026-12-11T00:18:36Z'
   stars: 0
   readme_url: https://github.com/aws-controllers-k8s/redshift-controller/blob/main/README.md
   readme_path: README.md
@@ -25,12 +25,12 @@ repository_metadata:
   - test/e2e/requirements.txt
   source_files_inspected:
   - cmd/controller/main.go
-  - pkg/resource/cluster_parameter_group/delta.go
-  - pkg/resource/cluster_parameter_group/descriptor.go
-  - pkg/resource/cluster_parameter_group/hooks.go
+  - pkg/resource/cluster/delta.go
+  - pkg/resource/cluster/descriptor.go
+  - pkg/resource/cluster/hooks.go
   repository_tree:
     status: captured
-    sha: 4e048943d7c8c779eac0496917cf321886a9cf85
+    sha: 2f90537875f3e75749c5afea88a19cb278a7ff38
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -41,15 +41,17 @@ analysis:
   core_features: []
   technology_stack:
     languages:
-    - Python
     - Go
+    - Python
     - Go Template
-    - Makefile
     - Smarty
+    - Makefile
     frameworks_and_libraries: []
     dependencies:
     - acktest
     - github.com/aws-controllers-k8s/ec2-controller
+    - github.com/aws-controllers-k8s/iam-controller
+    - github.com/aws-controllers-k8s/kms-controller
     - github.com/aws-controllers-k8s/runtime
     - github.com/aws/aws-sdk-go-v2
     - github.com/aws/aws-sdk-go-v2/config
@@ -136,7 +138,7 @@ analysis:
     infrastructure: []
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/controller/main.go,
-    pkg/resource/cluster_parameter_group/delta.go, pkg/resource/cluster_parameter_group/descriptor.go, pkg/resource/cluster_parameter_group/hooks.go'
+    pkg/resource/cluster/delta.go, pkg/resource/cluster/descriptor.go, pkg/resource/cluster/hooks.go'
   setup_and_usage: []
   limitations: []
   unknowns:
@@ -151,7 +153,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: acec3956dc961aa5fcde6ba4068d198df086f543
+  blob_sha: 6c8b94582f592692885be7d22a893568b4f53e5e
   retrieved: true
 - type: manifest
   path: Makefile
@@ -163,28 +165,28 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 32033
-    Go: 27817
-    Go Template: 4564
+    Go: 93654
+    Python: 41319
+    Go Template: 6005
+    Smarty: 1019
     Makefile: 565
-    Smarty: 253
 - type: Git tree
   status: captured
-  sha: 4e048943d7c8c779eac0496917cf321886a9cf85
+  sha: 2f90537875f3e75749c5afea88a19cb278a7ff38
   truncated: false
 - type: source_file
   path: cmd/controller/main.go
-  blob_sha: e6d5b149a12414cc65e4d4eb63df964b34ef7727
+  blob_sha: ebd7c153d1eee8a7009e833a79fcd4abe58a2fe1
   retrieved: true
 - type: source_file
-  path: pkg/resource/cluster_parameter_group/delta.go
-  blob_sha: ff155a11021166e888a493b8c1273ff418cbb2aa
+  path: pkg/resource/cluster/delta.go
+  blob_sha: 59556faaae9ba73664e7ee4b0a7f41510b512114
   retrieved: true
 - type: source_file
-  path: pkg/resource/cluster_parameter_group/descriptor.go
-  blob_sha: b5376b0309a6c8fc2fdbe9acb8e7719d11156f91
+  path: pkg/resource/cluster/descriptor.go
+  blob_sha: 706ef00485acd9f8f6eeeca70200041d2d632cb4
   retrieved: true
 - type: source_file
-  path: pkg/resource/cluster_parameter_group/hooks.go
-  blob_sha: d34b771b67ef91f73f747bcede90e968497d2c37
+  path: pkg/resource/cluster/hooks.go
+  blob_sha: 0fc99fd1edef219c3813caca9acc3cf164ed160d
   retrieved: true

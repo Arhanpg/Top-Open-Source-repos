@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:54:48+00:00'
+evidence_fingerprint: 22bc4c3e1962cc70ce05dcf8aec680665a4780805ea3c1d5c37bbaa6b91d2919
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/embert
+  repository_id: 393853247
+  url: https://github.com/amazon-science/embert
+  description: Code for EmBERT, a transformer model for embodied, language-guided visual task completion.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-10T22:59:02Z'
+  stars: 60
+  readme_url: https://github.com/amazon-science/embert/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 315a3afa0cbd6ca42f4f4f059627352330550470
+  manifest_paths:
+  - requirements.txt
+  - grolp/gen/ff_planner/makefile
+  source_files_inspected:
+  - grolp/gen/ff_planner/main.c
+  - grolp/__init__.py
+  repository_tree:
+    status: captured
+    sha: 232c5d19d02e3032430571d50ae9cfbb49034beb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: We present Embodied BERT (EmBERT), a transformer-based model which can attend to high-dimensional, multi-modal
+    inputs across long temporal horizons for language-conditioned task completion. Additionally, we bridge the gap
+    between successful object-centric navigation models used for non-interactive agents and the language-guided
+    visual task completion benchmark, ALFRED, by introducing object navigation targets for EmBERT training. We achieve
+    competitive performance on the ALFRED benchmark, and EmBERT marks the first transformer-based model to successfully
+    handle the long-horizon, dense, multi-modal histories of ALFRED, and the first ALFRED model to utilize object-centric
+    navigation targets.
+  why_used: Code for EmBERT, a transformer model for embodied, language-guided visual task completion.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C
+    - PDDL
+    - Jsonnet
+    - Yacc
+    - Shell
+    - Lex
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - ai2thor
+    - allennlp
+    - cython
+    - jsonlines
+    - networkx
+    - open3d
+    - opencv-python
+    - pycocotools
+    - pytorch-lightning
+    - tabulate
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: grolp/gen/ff_planner/main.c,
+    grolp/__init__.py, grolp/data/__init__.py, grolp/envs/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/embert/blob/main/README.md
+  path: README.md
+  blob_sha: 315a3afa0cbd6ca42f4f4f059627352330550470
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: d0208d8e3214c65869cbd021c1f3345bdb9e68e0
+  retrieved: true
+- type: manifest
+  path: grolp/gen/ff_planner/makefile
+  blob_sha: b8ace7b81b0270276fc4ad463271ee3e8180e817
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 975457
+    C: 568481
+    PDDL: 58567
+    Jsonnet: 40345
+    Yacc: 38288
+    Shell: 8369
+    Lex: 5270
+    Makefile: 1465
+- type: Git tree
+  status: captured
+  sha: 232c5d19d02e3032430571d50ae9cfbb49034beb
+  truncated: false
+- type: source_file
+  path: grolp/gen/ff_planner/main.c
+  blob_sha: bc3a795b52a2a53cb47c6a15bab1334c9e2b2c04
+  retrieved: true
+- type: source_file
+  path: grolp/__init__.py
+  blob_sha: 8cfb39c5470c8b14cde155e7de02140dd9843f63
+  retrieved: true
+- type: source_file
+  path: grolp/data/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: grolp/envs/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

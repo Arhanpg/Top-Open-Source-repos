@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:53:28+00:00'
+evidence_fingerprint: 0ff48ea5175c17697d7b8f9671a303a5e56b815d1a63e9acf2439f8cb3dfb323
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/iot
+  repository_id: 151623607
+  url: https://github.com/dotnet/iot
+  description: This repo includes .NET Core implementations for various IoT boards, chips, displays and PCBs.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T16:43:09Z'
+  stars: 2418
+  readme_url: https://github.com/dotnet/iot/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f3975d7aa76a8640bde3530430576a2e5d49a68a
+  manifest_paths:
+  - samples/led-blink/Dockerfile
+  source_files_inspected:
+  - src/devices/AD5328/AD5328.cs
+  - src/devices/AD5328/samples/Program.cs
+  - src/devices/Ads1115/Ads1115.cs
+  - src/devices/Ads1115/ComparatorLatching.cs
+  repository_tree:
+    status: captured
+    sha: 7818b9a0a23459173d2dc6caf11a538bb6cc7258
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: .NET can be used to build applications for IoT devices and scenarios. IoT applications typically interact
+    with sensors, displays and input devices that require the use of GPIO pins, serial ports or similar hardware.
+  why_used: This repo includes .NET Core implementations for various IoT boards, chips, displays and PCBs.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Shell
+    - CMake
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/devices/AD5328/AD5328.cs,
+    src/devices/AD5328/samples/Program.cs, src/devices/Ads1115/Ads1115.cs, src/devices/Ads1115/ComparatorLatching.cs'
+  setup_and_usage:
+  - 'Getting Started: After installing, please see the following areas to learn more:'
+  - 'Getting Started: * Official Documentation - Concepts, quickstarts, tutorials, and API reference documentation.'
+  - 'Getting Started: * API Documentation - Direct link to API reference documentation for all public interfaces.
+    Be sure to choose the library version you are using.'
+  - 'Getting Started: * Microsoft Learn interactive learning module'
+  - 'Getting Started: * Let''s Learn .NET: IoT livestream (September 2021)'
+  - 'Getting Started: * .NET IoT 101 (Jan 2020) - An introduction series on how to create .NET IoT applications
+    with a Raspberry Pi.'
+  - 'Getting Started: * Hardware Documentation - Resources related to electronics, devices, vendors, software and
+    other IoT topics.'
+  - 'Getting Started: * Samples - Step-by-step instructions on building your first app.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/iot/blob/main/README.md
+  path: README.md
+  blob_sha: f3975d7aa76a8640bde3530430576a2e5d49a68a
+  retrieved: true
+- type: manifest
+  path: samples/led-blink/Dockerfile
+  blob_sha: ebb88d9eeb29db7372d6606c15467f5babb62aa8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 9434258
+    PowerShell: 179485
+    Shell: 128037
+    CMake: 21659
+    Batchfile: 4544
+- type: Git tree
+  status: captured
+  sha: 7818b9a0a23459173d2dc6caf11a538bb6cc7258
+  truncated: false
+- type: source_file
+  path: src/devices/AD5328/AD5328.cs
+  blob_sha: 03ab6b55fb15870b628b52308b70b8ccf50d340c
+  retrieved: true
+- type: source_file
+  path: src/devices/AD5328/samples/Program.cs
+  blob_sha: 7678f5cc9f5e548dd18d06dc390101608fc8b261
+  retrieved: true
+- type: source_file
+  path: src/devices/Ads1115/Ads1115.cs
+  blob_sha: 46b9301c12503a139f45a2df1a5df96542b2727b
+  retrieved: true
+- type: source_file
+  path: src/devices/Ads1115/ComparatorLatching.cs
+  blob_sha: 8c221c8f1f7ba441a9f128b1381275f7fd3ee744
+  retrieved: true

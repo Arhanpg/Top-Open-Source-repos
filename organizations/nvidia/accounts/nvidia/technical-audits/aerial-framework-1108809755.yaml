@@ -1,0 +1,183 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:56:24+00:00'
+evidence_fingerprint: 061eb5eab9d92c0e6553ce627d7fa469528b9bed1f35b2b92ab8fe10ad9d6b1c
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/aerial-framework
+  repository_id: 1108809755
+  url: https://github.com/NVIDIA/aerial-framework
+  description: A toolchain for generating high-performance, GPU-accelerated 5G/6G pipelines from Python and a modular,
+    real-time runtime for executing the pipelines on NVIDIA Aerial™ RAN Computer platforms.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-10T05:55:44Z'
+  stars: 172
+  readme_url: https://github.com/NVIDIA/aerial-framework/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7acb4bc48a3f3a50a82c7c6fdde44825dbcae9e4
+  manifest_paths:
+  - CMakeLists.txt
+  - container/Dockerfile
+  - docs/CMakeLists.txt
+  - docs/pyproject.toml
+  - framework/CMakeLists.txt
+  - ran/CMakeLists.txt
+  source_files_inspected:
+  - ran/runtime/message_adapter/src/main.cpp
+  - framework/log/lib/include/log/components.hpp
+  - framework/log/lib/include/log/rt_log.hpp
+  - framework/log/lib/include/log/rt_log_macros.hpp
+  repository_tree:
+    status: captured
+    sha: f02e35828863d13e69a27e9b8d3cbd8833552aa3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Aerial Framework has been designed from the ground up to meet the needs of 3GPP Radio Access Networks
+    — signal processing workloads with microsecond latency requirements. It is a single platform that unites research,
+    testbeds, and production deployments to solve development challenges for real-time applications.
+  why_used: A toolchain for generating high-performance, GPU-accelerated 5G/6G pipelines from Python and a modular,
+    real-time runtime for executing the pipelines on NVIDIA Aerial™ RAN Computer platforms.
+  core_features:
+  - name: ⚡ **Python → Real-time** – Prototype in Python and lower to high-performance GPU code.
+    description: ⚡ **Python → Real-time** – Prototype in Python and lower to high-performance GPU code.
+    evidence:
+    - README.md#Features
+  - name: 🍱 **Clean separation** – Decouple signal-processing algorithm development from runtime execution.
+    description: 🍱 **Clean separation** – Decouple signal-processing algorithm development from runtime execution.
+    evidence:
+    - README.md#Features
+  - name: 🧩 **Modular pipelines** – Compose end-to-end pipelines from compiled, executable modules.
+    description: 🧩 **Modular pipelines** – Compose end-to-end pipelines from compiled, executable modules.
+    evidence:
+    - README.md#Features
+  - name: 🔭 **Observability built-in** – Hooks for profiling and monitoring throughout development.
+    description: 🔭 **Observability built-in** – Hooks for profiling and monitoring throughout development.
+    evidence:
+    - README.md#Features
+  - name: 🔁 **One codebase** – Reuse components for prototyping, simulation, testing, and deployment.
+    description: 🔁 **One codebase** – Reuse components for prototyping, simulation, testing, and deployment.
+    evidence:
+    - README.md#Features
+  - name: 🚀 **Modern toolchain** – Python 3.12+, C++20, CUDA 12.9, CMake, JAX, PyTorch, uv, ruff.
+    description: 🚀 **Modern toolchain** – Python 3.12+, C++20, CUDA 12.9, CMake, JAX, PyTorch, uv, ruff.
+    evidence:
+    - README.md#Features
+  - name: 💻 **Developer-friendly** – Prototype on local machines and scale to live, production deployments.
+    description: 💻 **Developer-friendly** – Prototype on local machines and scale to live, production deployments.
+    evidence:
+    - README.md#Features
+  - name: 📚 **Guided tutorials** – Jupyter notebooks ready to run in a Docker container.
+    description: 📚 **Guided tutorials** – Jupyter notebooks ready to run in a Docker container.
+    evidence:
+    - README.md#Features
+  - name: 🤖 **Targets 5GAdv & 6G** – Ships with an example AI-native PUSCH Pipeline. More to come.
+    description: 🤖 **Targets 5GAdv & 6G** – Ships with an example AI-native PUSCH Pipeline. More to come.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - CMake
+    - Cuda
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - breathe
+    - doc8
+    - ipykernel
+    - jupyter
+    - jupyter-server
+    - jupyterlab
+    - jupytext
+    - myst-parser
+    - nbsphinx
+    - notebook
+    - nvidia-sphinx-theme
+    - python-dotenv
+    - ran
+    - sphinx
+    - sphinx-design
+    - sphinxcontrib-mermaid
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ran/runtime/message_adapter/src/main.cpp,
+    framework/log/lib/include/log/components.hpp, framework/log/lib/include/log/rt_log.hpp, framework/log/lib/include/log/rt_log_macros.hpp'
+  setup_and_usage:
+  - 'Quickstart: **Install** the Docker container, then explore and build from source:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/aerial-framework/blob/main/README.md
+  path: README.md
+  blob_sha: 7acb4bc48a3f3a50a82c7c6fdde44825dbcae9e4
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 3709ca62d1f81c5420e3d96163dc75bd8ed0e12d
+  retrieved: true
+- type: manifest
+  path: container/Dockerfile
+  blob_sha: 5b92b11f68a2e7a7db7578818cf0e09379ed91c9
+  retrieved: true
+- type: manifest
+  path: docs/CMakeLists.txt
+  blob_sha: f21ee4754e1e64de48b7caf7f5ac5f9c7a2c506d
+  retrieved: true
+- type: manifest
+  path: docs/pyproject.toml
+  blob_sha: dc27a71ab84f4f4dcb90a519e311601c444945d7
+  retrieved: true
+- type: manifest
+  path: framework/CMakeLists.txt
+  blob_sha: 691f114110f8cb61aef905ae8cfd783b56d8cefb
+  retrieved: true
+- type: manifest
+  path: ran/CMakeLists.txt
+  blob_sha: 360a54e683920bca3f78f010063f822da8aae878
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 4331814
+    Python: 1170335
+    CMake: 369068
+    Cuda: 138363
+    Shell: 36467
+    Dockerfile: 5215
+- type: Git tree
+  status: captured
+  sha: f02e35828863d13e69a27e9b8d3cbd8833552aa3
+  truncated: false
+- type: source_file
+  path: ran/runtime/message_adapter/src/main.cpp
+  blob_sha: 54925fef5e06342390c01d1dabaf5df8a80e2901
+  retrieved: true
+- type: source_file
+  path: framework/log/lib/include/log/components.hpp
+  blob_sha: 60facaa1fd4eb7498c126602fd10d025325016a5
+  retrieved: true
+- type: source_file
+  path: framework/log/lib/include/log/rt_log.hpp
+  blob_sha: fec4c914de72afd67d26cdd585d6ed91759357ff
+  retrieved: true
+- type: source_file
+  path: framework/log/lib/include/log/rt_log_macros.hpp
+  blob_sha: ec265e70526d380cb906c0c8aa566c00ee59ba3b
+  retrieved: true

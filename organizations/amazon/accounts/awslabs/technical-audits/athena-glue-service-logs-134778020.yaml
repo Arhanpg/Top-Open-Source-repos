@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:52:56+00:00'
+evidence_fingerprint: d8b13610c018cfcffdb3e15a1189b240fa55a59021a7d783b44b83b171c438c5
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/athena-glue-service-logs
+  repository_id: 134778020
+  url: https://github.com/awslabs/athena-glue-service-logs
+  description: Glue scripts for converting AWS Service Logs for use in Athena
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-01T19:16:10Z'
+  stars: 139
+  readme_url: https://github.com/awslabs/athena-glue-service-logs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 562f8a6ae9795df0ff297e6d9e78d048db81297d
+  manifest_paths:
+  - Makefile
+  - requirements.txt
+  source_files_inspected:
+  - athena_glue_service_logs/__init__.py
+  - athena_glue_service_logs/alb.py
+  - athena_glue_service_logs/catalog_manager.py
+  - athena_glue_service_logs/cloudfront.py
+  repository_tree:
+    status: captured
+    sha: 2ce400982e180d9ca4fcff9e5244149c28b4e4c2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Glue jobs and library to manage conversion of AWS Service Logs into Athena-friendly formats.
+  why_used: Glue scripts for converting AWS Service Logs for use in Athena
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - atomicwrites
+    - attrs
+    - boto3
+    - botocore
+    - docutils
+    - importlib-metadata
+    - jmespath
+    - more-itertools
+    - packaging
+    - pluggy
+    - py
+    - pyparsing
+    - pytest
+    - pytest-mock
+    - python-dateutil
+    - s3transfer
+    - six
+    - urllib3
+    - wcwidth
+    - zipp
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: athena_glue_service_logs/__init__.py,
+    athena_glue_service_logs/alb.py, athena_glue_service_logs/catalog_manager.py, athena_glue_service_logs/cloudfront.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/athena-glue-service-logs/blob/master/README.md
+  path: README.md
+  blob_sha: 562f8a6ae9795df0ff297e6d9e78d048db81297d
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 8ccfd199d3a5fca01128320d0c8b387ed05daa26
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: ea9f6895a9a6252f129d4b94276ec413b729a937
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 114219
+    Makefile: 4102
+- type: Git tree
+  status: captured
+  sha: 2ce400982e180d9ca4fcff9e5244149c28b4e4c2
+  truncated: false
+- type: source_file
+  path: athena_glue_service_logs/__init__.py
+  blob_sha: 298a96508ad12696673fe66d0b2f3200f22eefd6
+  retrieved: true
+- type: source_file
+  path: athena_glue_service_logs/alb.py
+  blob_sha: d630b3747706a4ff35a1768c49d7a0b3ad1829b9
+  retrieved: true
+- type: source_file
+  path: athena_glue_service_logs/catalog_manager.py
+  blob_sha: d4809c64eaec95774f4b32a90d47c22c4b5ba3a4
+  retrieved: true
+- type: source_file
+  path: athena_glue_service_logs/cloudfront.py
+  blob_sha: 8c5a25ed7fde03cc330955777207b290ad9e0bdf
+  retrieved: true

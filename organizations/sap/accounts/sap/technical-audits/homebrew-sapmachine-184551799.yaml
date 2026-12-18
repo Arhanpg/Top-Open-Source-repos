@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:56:32+00:00'
+evidence_fingerprint: 2f7d1eb403ae6e7146156ea93621f5e2d2fb2abcf45e19b0076b6b299e974c58
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/homebrew-SapMachine
+  repository_id: 184551799
+  url: https://github.com/SAP/homebrew-SapMachine
+  description: HomeBrew Tap for SapMachine.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T01:56:06Z'
+  stars: 16
+  readme_url: https://github.com/SAP/homebrew-SapMachine/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8be86c67023a231942e46031a108553dc7293526
+  manifest_paths: []
+  source_files_inspected:
+  - Casks/sapmachine11-ea-jdk.rb
+  - Casks/sapmachine11-ea-jre.rb
+  - Casks/sapmachine11-jdk.rb
+  - Casks/sapmachine11-jre.rb
+  repository_tree:
+    status: captured
+    sha: b7f32914162c5b0ac76db4cd45e3618d3972eed7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: HomeBrew is a package manager for Mac. You can use it to manage your SapMachine installations.
+  why_used: HomeBrew Tap for SapMachine.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Casks/sapmachine11-ea-jdk.rb,
+    Casks/sapmachine11-ea-jre.rb, Casks/sapmachine11-jdk.rb, Casks/sapmachine11-jre.rb'
+  setup_and_usage:
+  - 'Download and Installation: Tap via brew tap sap/sapmachine'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/homebrew-SapMachine/blob/master/README.md
+  path: README.md
+  blob_sha: 8be86c67023a231942e46031a108553dc7293526
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 46830
+- type: Git tree
+  status: captured
+  sha: b7f32914162c5b0ac76db4cd45e3618d3972eed7
+  truncated: false
+- type: source_file
+  path: Casks/sapmachine11-ea-jdk.rb
+  blob_sha: ed829549f20f81ca9723f048dcee40fc5a1e7a5d
+  retrieved: true
+- type: source_file
+  path: Casks/sapmachine11-ea-jre.rb
+  blob_sha: 334fd80644ffd5023df1e425258ffc54c75dd9d2
+  retrieved: true
+- type: source_file
+  path: Casks/sapmachine11-jdk.rb
+  blob_sha: 37e26c54c7576346aaa7734988088d80dcb884eb
+  retrieved: true
+- type: source_file
+  path: Casks/sapmachine11-jre.rb
+  blob_sha: b2aec1fca05e3a3fdadc4141ac560e965bd8e503
+  retrieved: true

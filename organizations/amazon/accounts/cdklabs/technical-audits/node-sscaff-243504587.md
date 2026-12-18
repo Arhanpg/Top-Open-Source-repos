@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T08:59:06+00:00
+- Generated: 2026-12-18T08:50:36+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: lib/index.ts, lib/__tests__/fixture2/.hooks.sscaff.js, lib/__tests__/fixture3/.hooks.sscaff.js, lib/__tests__/fixture4/.hooks.sscaff.js
 - Git tree state: captured
-- Evidence fingerprint: f7be96b2dac86c73c2bba5fbcb3334fd98915572301df29405246bc214b7e437
+- Evidence fingerprint: 1756f307625a376fa3eb99490cbd7cb2d9b922981a1e71e61a22a5ab54f817fd
 
 ## Unverified / unknown
 

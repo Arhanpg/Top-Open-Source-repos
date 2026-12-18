@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:54:00+00:00'
+evidence_fingerprint: 3076f77b83ddd35aecb5340d62b7d301419918fa5af28b31c14a7901338f6079
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/hana-my-thai-star-data-generator
+  repository_id: 158127677
+  url: https://github.com/SAP/hana-my-thai-star-data-generator
+  description: A data generator that creates sample data for the SAP HANA use-cases of the devonfw reference application
+    (My Thai Star)
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-12T07:43:28Z'
+  stars: 7
+  readme_url: https://github.com/SAP/hana-my-thai-star-data-generator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a5090ed638fa7718df2a5f88c155c58b34401b8e
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/main.py
+  - src/address_generator.py
+  - src/holiday.py
+  - src/math_utils.py
+  repository_tree:
+    status: captured
+    sha: f27968df3b04845a1a234aa3fdf300b1ee40d9bd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A data generator that creates sample data for the SAP HANA use-cases of the devonfw reference application
+    (My Thai Star)
+  why_used: A data generator that creates sample data for the SAP HANA use-cases of the devonfw reference application
+    (My Thai Star)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - hdbcli
+    - plotly
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py, src/address_generator.py,
+    src/holiday.py, src/math_utils.py'
+  setup_and_usage:
+  - 'Installation: Use pip to install dependencies:'
+  - 'Installation: $ pip install -r requirements.txt'
+  - 'Usage: After you have installed and configured the generator you have to first generate the consolidated address
+    data by running the address generator from the generator''s root directory.'
+  - 'Usage: $ python src/address_generator.py'
+  - 'Usage: Then you can run the main generator from the generator''s root directory.'
+  - 'Usage: While the generator is running it will display progress information. The output of a successful generator
+    run looks like the following:'
+  - 'Usage: Dish 0: 100% inserted...'
+  - 'Usage: Dish 1: 100% inserted...'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/hana-my-thai-star-data-generator/blob/master/README.md
+  path: README.md
+  blob_sha: a5090ed638fa7718df2a5f88c155c58b34401b8e
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 74ebe5aa4d775901cedcbe80c04155c5b5d9b1a1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 21508
+- type: Git tree
+  status: captured
+  sha: f27968df3b04845a1a234aa3fdf300b1ee40d9bd
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: c3c611dbaa8cb8a1577a3a11cd6fc8a69853eb29
+  retrieved: true
+- type: source_file
+  path: src/address_generator.py
+  blob_sha: bb77c10c88698c6268c5923167be3875b7b99c55
+  retrieved: true
+- type: source_file
+  path: src/holiday.py
+  blob_sha: c89a7e304df00c2204b5f02f1f08197d9bd9b5f4
+  retrieved: true
+- type: source_file
+  path: src/math_utils.py
+  blob_sha: d1bae2689aae1d9224a62433da4890327c689b3f
+  retrieved: true

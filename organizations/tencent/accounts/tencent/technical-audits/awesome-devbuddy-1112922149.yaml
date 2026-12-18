@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:37:03+00:00'
+evidence_fingerprint: d32440022288f45aee81e456a162427abb55d30b32a6e826b09ee27ec8eec76c
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/awesome-devbuddy
+  repository_id: 1112922149
+  url: https://github.com/Tencent/awesome-devbuddy
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-29T07:34:42Z'
+  stars: 25
+  readme_url: https://github.com/Tencent/awesome-devbuddy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 035bea89a6c17e28cffb0b2c1ed779f9d0ace74e
+  manifest_paths:
+  - .codebuddy/skills/webapp-testing/examples/tutorial/Makefile
+  source_files_inspected:
+  - .codebuddy/skills/webapp-testing/scripts/with_server.py
+  repository_tree:
+    status: captured
+    sha: ec4cea15d592adbe178cb0ec11908f9ff7ddda04
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> 这里是我们通过实践和收集沉淀的Agents/Commands/Skills/Hooks的集合(持续更新中)，用于帮助团队共享和提升开发效率。'
+  why_used: '> 这里是我们通过实践和收集沉淀的Agents/Commands/Skills/Hooks的集合(持续更新中)，用于帮助团队共享和提升开发效率。'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .codebuddy/skills/webapp-testing/scripts/with_server.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/awesome-devbuddy/blob/main/README.md
+  path: README.md
+  blob_sha: 035bea89a6c17e28cffb0b2c1ed779f9d0ace74e
+  retrieved: true
+- type: manifest
+  path: .codebuddy/skills/webapp-testing/examples/tutorial/Makefile
+  blob_sha: 6ea080549e62c523b5e729ffc8cd38b98555b469
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 83552
+    HTML: 74755
+    Makefile: 8148
+- type: Git tree
+  status: captured
+  sha: ec4cea15d592adbe178cb0ec11908f9ff7ddda04
+  truncated: false
+- type: source_file
+  path: .codebuddy/skills/webapp-testing/scripts/with_server.py
+  blob_sha: 431f2eba16b268b7f3e2ae4daae9db41c0289b6d
+  retrieved: true

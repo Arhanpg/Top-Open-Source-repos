@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:54:39+00:00'
+evidence_fingerprint: 21ed6036fd4bac5f63589f54fecdc7b43b3a3d2c3288c5834c8821adac4c0c67
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/beyondcorp-applink
+  repository_id: 322072291
+  url: https://github.com/GoogleCloudPlatform/beyondcorp-applink
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-04T02:45:42Z'
+  stars: 11
+  readme_url: https://github.com/GoogleCloudPlatform/beyondcorp-applink/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 173d8bb1f4278d42aab13e0f6ddd2d4d6ddff975
+  manifest_paths: []
+  source_files_inspected:
+  - bash-scripts/cli/beyondcorp.sh
+  repository_tree:
+    status: captured
+    sha: bb0218a8c6aab4e1fa49e32a474ab33a7ec94d01
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This document provides a step-by-step walk-through of implementing Google’s BeyondCorp Enterprise (BCE)
+    Applink, which allows customers to secure workloads resident in non-GCP environments using Cloud Identity-Aware
+    Proxy. It covers both the GCP and the remote/on-premise applink components.
+  why_used: This document provides a step-by-step walk-through of implementing Google’s BeyondCorp Enterprise (BCE)
+    Applink, which allows customers to secure workloads resident in non-GCP environments using Cloud Identity-Aware
+    Proxy. It covers both the GCP and the remote/on-premise applink components.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bash-scripts/cli/beyondcorp.sh'
+  setup_and_usage:
+  - 'Getting Started: BeyondCorp Enterprise (BCE) Applink for Securing Remote Application(s): This document provides
+    a step-by-step walk-through of implementing Google’s'
+  - 'Getting Started: BeyondCorp Enterprise (BCE) Applink for Securing Remote Application(s): BeyondCorp Enterprise
+    (BCE) Applink, which allows customers to secure workloads'
+  - 'Getting Started: BeyondCorp Enterprise (BCE) Applink for Securing Remote Application(s): resident in non-GCP
+    environments using Cloud Identity-Aware Proxy. It covers'
+  - 'Getting Started: BeyondCorp Enterprise (BCE) Applink for Securing Remote Application(s): both the GCP and the
+    remote/on-premise applink components.'
+  - 'Getting Started: BeyondCorp Enterprise (BCE) Applink for Securing Remote Application(s): For a more thorough
+    description of the BCE Applink solution please refer to'
+  - 'Getting Started: BeyondCorp Enterprise (BCE) Applink for Securing Remote Application(s): The solution uses
+    Terraform to actuate the resources required to enable'
+  - 'Getting Started: BeyondCorp Enterprise (BCE) Applink for Securing Remote Application(s): connectivity to remote
+    applications.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/beyondcorp-applink/blob/main/README.md
+  path: README.md
+  blob_sha: 173d8bb1f4278d42aab13e0f6ddd2d4d6ddff975
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 57760
+    Shell: 57717
+- type: Git tree
+  status: captured
+  sha: bb0218a8c6aab4e1fa49e32a474ab33a7ec94d01
+  truncated: false
+- type: source_file
+  path: bash-scripts/cli/beyondcorp.sh
+  blob_sha: 8bf27376571019ea8086f911640a814d12cc4531
+  retrieved: true

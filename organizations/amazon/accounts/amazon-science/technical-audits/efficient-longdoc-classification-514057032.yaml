@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:47:20+00:00'
+evidence_fingerprint: 821490b85c7a10db1f3214f487af116b5a9f454e603bb1afcb127536f3014828
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/efficient-longdoc-classification
+  repository_id: 514057032
+  url: https://github.com/amazon-science/efficient-longdoc-classification
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-01T14:12:03Z'
+  stars: 48
+  readme_url: https://github.com/amazon-science/efficient-longdoc-classification/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 872a917ec273299285d3bb28e29aa5d3a9613905
+  manifest_paths:
+  - src/requirements.txt
+  source_files_inspected:
+  - src/__init__.py
+  - src/dataloader.py
+  - src/datasets.py
+  - src/models.py
+  repository_tree:
+    status: captured
+    sha: 8f5f8581726214b9e2ca497958a2a48fc1ade3b5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Please refer to our paper for more details and cite our paper if you find this repo useful:'
+  why_used: 'Please refer to our paper for more details and cite our paper if you find this repo useful:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - jsonlines
+    - pytextrank
+    - pytorch-lightning
+    - sklearn
+    - spacy
+    - torch
+    - torchmetrics
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/dataloader.py,
+    src/datasets.py, src/models.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/efficient-longdoc-classification/blob/main/README.md
+  path: README.md
+  blob_sha: 872a917ec273299285d3bb28e29aa5d3a9613905
+  retrieved: true
+- type: manifest
+  path: src/requirements.txt
+  blob_sha: 9f06508fba74b3d11c49a5f58a8ac1999e071497
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 48966
+- type: Git tree
+  status: captured
+  sha: 8f5f8581726214b9e2ca497958a2a48fc1ade3b5
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: 97fa08f7610c2c4a8b9f392e95b3e3e98c306967
+  retrieved: true
+- type: source_file
+  path: src/dataloader.py
+  blob_sha: 8f95cc52ca7669f6fa6de92064b259242ca95323
+  retrieved: true
+- type: source_file
+  path: src/datasets.py
+  blob_sha: f97eb74569a70d7ef2b0a71879317add1620d32b
+  retrieved: true
+- type: source_file
+  path: src/models.py
+  blob_sha: 98dba4525669ce9efa4f55484b001f61ca8e0baa
+  retrieved: true

@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:35:08+00:00'
+evidence_fingerprint: f4eaa7e7823e31669f227e26f54e07147b186673edc1994816dfc0f2457923b2
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-dynamodb-encryption-java
+  repository_id: 24384732
+  url: https://github.com/aws/aws-dynamodb-encryption-java
+  description: Amazon DynamoDB Encryption Client for Java
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T01:26:50Z'
+  stars: 140
+  readme_url: https://github.com/aws/aws-dynamodb-encryption-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 324166e519d94cab311af7c7c224eada97b5155f
+  manifest_paths:
+  - pom.xml
+  - examples/pom.xml
+  - sdk1/pom.xml
+  source_files_inspected:
+  - sdk1/src/main/java/com/amazonaws/services/dynamodbv2/datamodeling/AttributeEncryptor.java
+  - sdk1/src/main/java/com/amazonaws/services/dynamodbv2/datamodeling/encryption/DelegatedKey.java
+  - sdk1/src/main/java/com/amazonaws/services/dynamodbv2/datamodeling/encryption/DoNotEncrypt.java
+  - sdk1/src/main/java/com/amazonaws/services/dynamodbv2/datamodeling/encryption/DoNotTouch.java
+  repository_tree:
+    status: captured
+    sha: ee8668c32afe6fae7b208f6360b5af35dd479138
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '📣 Note: Version 3.x of this library is available, and has been renamed to the AWS Database Encryption
+    SDK. See the AWS Database Encryption SDK 3.x section for more information.'
+  why_used: Amazon DynamoDB Encryption Client for Java
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - DynamoDBLocal
+    - aws-dynamodb-encryption-java
+    - aws-java-sdk-bom
+    - aws-java-sdk-dynamodb
+    - aws-java-sdk-kms
+    - bcprov-ext-jdk15on
+    - central-publishing-maven-plugin
+    - checkstyle
+    - dynamodbencryptionclient-pom
+    - dynamodbencryptionclient-sdk1examples
+    - fmt-maven-plugin
+    - hamcrest-all
+    - jackson-annotations
+    - jackson-core
+    - jacoco-maven-plugin
+    - junit
+    - libsqlite4java-linux-amd64
+    - libsqlite4java-osx
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-deploy-plugin
+    - maven-failsafe-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-jxr-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - mockito-inline
+    - multithreadedtc
+    - quicktheories
+    - sqlite4java
+    - sqlite4java-win32-x64
+    - testng
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sdk1/src/main/java/com/amazonaws/services/dynamodbv2/datamodeling/AttributeEncryptor.java,
+    sdk1/src/main/java/com/amazonaws/services/dynamodbv2/datamodeling/encryption/DelegatedKey.java, sdk1/src/main/java/com/amazonaws/services/dynamodbv2/datamodeling/encryption/DoNotEncrypt.java,
+    sdk1/src/main/java/com/amazonaws/services/dynamodbv2/datamodeling/encryption/DoNotTouch.java'
+  setup_and_usage: []
+  limitations:
+  - 'Known Limitations: 1. During retrieval of an item, all the attributes of the item that have been involved for
+    encryption or signing must also be included for signature verification. Otherwise, the signature would fail
+    to verify.'
+  - 'Known Limitations: [attrencryptor]: sdk1/src/main/java/com/amazonaws/services/dynamodbv2/datamodeling/AttributeEncryptor.java'
+  - 'Known Limitations: [createtable]: https://github.com/aws/aws-sdk-java/blob/master/src/samples/AmazonDynamoDBDocumentAPI/quick-start/com/amazonaws/services/dynamodbv2/document/quickstart/A_CreateTableTest.java'
+  - 'Known Limitations: [ddb]: http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html'
+  - 'Known Limitations: [ddbencryptor]: sdk1/src/main/java/com/amazonaws/services/dynamodbv2/datamodeling/encryption/DynamoDBEncryptor.java'
+  - 'Known Limitations: [ddbmapper]: http://docs.aws.amazon.com/AWSJavaSDK/latest/javadoc/com/amazonaws/services/dynamodbv2/datamodeling/DynamoDBMapper.html'
+  - 'Known Limitations: [donotencrypt]: sdk1/src/main/java/com/amazonaws/services/dynamodbv2/datamodeling/encryption/DoNotEncrypt.java'
+  - 'Known Limitations: [donottouch]: sdk1/src/main/java/com/amazonaws/services/dynamodbv2/datamodeling/encryption/DoNotTouch.java'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-dynamodb-encryption-java/blob/master/README.md
+  path: README.md
+  blob_sha: 324166e519d94cab311af7c7c224eada97b5155f
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 38dc90782cd4751d6f12b553ed9adba19a29bedb
+  retrieved: true
+- type: manifest
+  path: examples/pom.xml
+  blob_sha: 6dd39852c0932807f05277701fc8d9fb62b1ebb6
+  retrieved: true
+- type: manifest
+  path: sdk1/pom.xml
+  blob_sha: d6e81977decf0bae79ed1de9ce163523afaba244
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 941600
+- type: Git tree
+  status: captured
+  sha: ee8668c32afe6fae7b208f6360b5af35dd479138
+  truncated: false
+- type: source_file
+  path: sdk1/src/main/java/com/amazonaws/services/dynamodbv2/datamodeling/AttributeEncryptor.java
+  blob_sha: 8b1e9cc5c1c22b2ab65532c0d10e143ca94ed614
+  retrieved: true
+- type: source_file
+  path: sdk1/src/main/java/com/amazonaws/services/dynamodbv2/datamodeling/encryption/DelegatedKey.java
+  blob_sha: 5445030fda4c79463e05f6cd8b681e2fc2b048e5
+  retrieved: true
+- type: source_file
+  path: sdk1/src/main/java/com/amazonaws/services/dynamodbv2/datamodeling/encryption/DoNotEncrypt.java
+  blob_sha: 559964eaf60f9401a6fb9929c3e57ce5e9658921
+  retrieved: true
+- type: source_file
+  path: sdk1/src/main/java/com/amazonaws/services/dynamodbv2/datamodeling/encryption/DoNotTouch.java
+  blob_sha: c57011a3c3fc33a9f27fa412de2441d3428705c2
+  retrieved: true

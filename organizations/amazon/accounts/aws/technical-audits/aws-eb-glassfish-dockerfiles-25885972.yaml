@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:40:05+00:00'
+evidence_fingerprint: 0b8816708820ec4205fdd409993d2b714037c688cf2ce4fe38e9b341f86d1757
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-eb-glassfish-dockerfiles
+  repository_id: 25885972
+  url: https://github.com/aws/aws-eb-glassfish-dockerfiles
+  description: 'Official Elastic Beanstalk repository for GlassFish docker files. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-02-06T02:18:53Z'
+  stars: 33
+  readme_url: https://github.com/aws/aws-eb-glassfish-dockerfiles/blob/master/README.md
+  readme_path: README.md
+  readme_sha: cca3f6cabcb11c9fee40d8582d4ea447eda3dbcb
+  manifest_paths:
+  - 4.0-jdk7-aws-eb-onbuild/Dockerfile
+  - 4.0-jdk7/Dockerfile
+  - 4.1-jdk8-aws-eb-onbuild/Dockerfile
+  - 4.1-jdk8/Dockerfile
+  - eb-glassfish-5.0/Dockerfile
+  - glassfish-5.0/Dockerfile
+  source_files_inspected:
+  - 4.0-jdk7-aws-eb-onbuild/glassfish-start.sh
+  - 4.1-jdk8-aws-eb-onbuild/glassfish-start.sh
+  - eb-glassfish-5.0/glassfish-start.sh
+  - generate-stackbrew-library.sh
+  repository_tree:
+    status: captured
+    sha: 2299a03cbaa5d7db31e73c0bff4be23a51606745
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: See also
+  why_used: Official Elastic Beanstalk repository for GlassFish docker files.
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 4.0-jdk7-aws-eb-onbuild/glassfish-start.sh,
+    4.1-jdk8-aws-eb-onbuild/glassfish-start.sh, eb-glassfish-5.0/glassfish-start.sh, generate-stackbrew-library.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-eb-glassfish-dockerfiles/blob/master/README.md
+  path: README.md
+  blob_sha: cca3f6cabcb11c9fee40d8582d4ea447eda3dbcb
+  retrieved: true
+- type: manifest
+  path: 4.0-jdk7-aws-eb-onbuild/Dockerfile
+  blob_sha: 8661f7d7996d014c5806ca89931483c230904008
+  retrieved: true
+- type: manifest
+  path: 4.0-jdk7/Dockerfile
+  blob_sha: 3d881c9315914b2529174530884878b97416b575
+  retrieved: true
+- type: manifest
+  path: 4.1-jdk8-aws-eb-onbuild/Dockerfile
+  blob_sha: 5a700a157942d467a686b017e950132ee644f471
+  retrieved: true
+- type: manifest
+  path: 4.1-jdk8/Dockerfile
+  blob_sha: 6a4523ee309465167381f906cf509237ab52a2c3
+  retrieved: true
+- type: manifest
+  path: eb-glassfish-5.0/Dockerfile
+  blob_sha: aaf0dfd176527f4d749bf4e1158b27786270f77c
+  retrieved: true
+- type: manifest
+  path: glassfish-5.0/Dockerfile
+  blob_sha: 3d5ae62aa9df99556b3867998697a2625666818a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 3516
+    Shell: 2037
+- type: Git tree
+  status: captured
+  sha: 2299a03cbaa5d7db31e73c0bff4be23a51606745
+  truncated: false
+- type: source_file
+  path: 4.0-jdk7-aws-eb-onbuild/glassfish-start.sh
+  blob_sha: 9366747b83dc2244e5dc8364494fa7c79f4e91e2
+  retrieved: true
+- type: source_file
+  path: 4.1-jdk8-aws-eb-onbuild/glassfish-start.sh
+  blob_sha: 9366747b83dc2244e5dc8364494fa7c79f4e91e2
+  retrieved: true
+- type: source_file
+  path: eb-glassfish-5.0/glassfish-start.sh
+  blob_sha: e674323a816bc08cd96201134ebff7e57f32e25d
+  retrieved: true
+- type: source_file
+  path: generate-stackbrew-library.sh
+  blob_sha: 708ce97b6d85d907b73d1f27948ddd7abc7033ab
+  retrieved: true

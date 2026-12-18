@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:51:44+00:00'
+evidence_fingerprint: 4d7db23241cd4fe30b5ed979c88caf7e6c04200688dee3113620587ed8bcdcf9
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/standard-bom-python
+  repository_id: 972715772
+  url: https://github.com/siemens/standard-bom-python
+  description: A Python library for creating and consuming SBOMs in Standard BOM format
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T09:33:14Z'
+  stars: 12
+  readme_url: https://github.com/siemens/standard-bom-python/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8103087fdbdd58450a6a7b057ccef9dbad3155b5
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - siemens_standard_bom/__init__.py
+  - siemens_standard_bom/immutable.py
+  - siemens_standard_bom/model.py
+  - siemens_standard_bom/parser.py
+  repository_tree:
+    status: captured
+    sha: a317950c7c2b62a56b466916fad7e9519727849e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Python library for creating and consuming documents in standard-bom format.
+  why_used: A Python library for creating and consuming SBOMs in Standard BOM format
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - cyclonedx-python-lib(
+    - python-dateutil
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: siemens_standard_bom/__init__.py,
+    siemens_standard_bom/immutable.py, siemens_standard_bom/model.py, siemens_standard_bom/parser.py'
+  setup_and_usage:
+  - 'Installation: To install the library, run following command ...'
+  - 'Installation: pip install siemens-standard-bom'
+  - 'Installation: poetry add siemens-standard-bom'
+  - 'Installation: The library provides Standard BOM parser and serializer classes. The parser class is used to
+    read a Standard BOM from a file, and the'
+  - 'Installation: serializer class is used to write a Standard BOM to a file.'
+  - 'Installation: > This library provides strict type checking using mypy.'
+  - 'Installation: > Using mypy with strict type checks in your own'
+  - 'Installation: > codebase is recommended to ensure type safety.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/standard-bom-python/blob/main/README.md
+  path: README.md
+  blob_sha: 8103087fdbdd58450a6a7b057ccef9dbad3155b5
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 1c6f41f74b148a0ea62e48bca9c3bb9b30182e40
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 95405
+- type: Git tree
+  status: captured
+  sha: a317950c7c2b62a56b466916fad7e9519727849e
+  truncated: false
+- type: source_file
+  path: siemens_standard_bom/__init__.py
+  blob_sha: 99f5076328776d3a5f686b7e7b2db11ba7154fe4
+  retrieved: true
+- type: source_file
+  path: siemens_standard_bom/immutable.py
+  blob_sha: 166b3f720bf1627a95ad672aa30227807de12ab8
+  retrieved: true
+- type: source_file
+  path: siemens_standard_bom/model.py
+  blob_sha: d580c4c1e14f91c343740e555981df73d74ba53c
+  retrieved: true
+- type: source_file
+  path: siemens_standard_bom/parser.py
+  blob_sha: 1cc756bc911ed9f369e5efe40b809bd233529d2f
+  retrieved: true

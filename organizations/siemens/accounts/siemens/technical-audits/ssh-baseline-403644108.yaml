@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:44:20+00:00'
+evidence_fingerprint: a422c2c24e172258496e2eab7f653a35b0bc0e1de284d8e5db5deb56b899142c
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/ssh-baseline
+  repository_id: 403644108
+  url: https://github.com/siemens/ssh-baseline
+  description: DevSec SSH Baseline - InSpec Profile
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2021-06-21T20:47:51Z'
+  stars: 0
+  readme_url: https://github.com/siemens/ssh-baseline/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4392731c9195e76bb36161becbc76473d4be2e52
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - controls/ssh_spec.rb
+  - controls/sshd_spec.rb
+  - libraries/ssh_crypto.rb
+  repository_tree:
+    status: captured
+    sha: 7c963b31d407c459c87f62a111fca581684d980e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: DevSec SSH Baseline ===================
+  why_used: DevSec SSH Baseline - InSpec Profile
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: controls/ssh_spec.rb,
+    controls/sshd_spec.rb, libraries/ssh_crypto.rb'
+  setup_and_usage:
+  - 'Standalone Usage: This Compliance Profile requires InSpec for execution:'
+  - 'Standalone Usage: $ git clone https://github.com/dev-sec/ssh-baseline'
+  - 'Standalone Usage: $ inspec exec ssh-baseline'
+  - 'Standalone Usage: You can also execute the profile directly from Github:'
+  - 'Standalone Usage: $ inspec exec https://github.com/dev-sec/ssh-baseline'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/ssh-baseline/blob/master/README.md
+  path: README.md
+  blob_sha: 4392731c9195e76bb36161becbc76473d4be2e52
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: a076fc46058b42da07c28ffef8bae5e5517ccc9a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 39225
+- type: Git tree
+  status: captured
+  sha: 7c963b31d407c459c87f62a111fca581684d980e
+  truncated: false
+- type: source_file
+  path: controls/ssh_spec.rb
+  blob_sha: dafde81674a2c3cfc879a0646f1beea84a26f104
+  retrieved: true
+- type: source_file
+  path: controls/sshd_spec.rb
+  blob_sha: 6b4f9e9faccff955ad03f83cbf61963670bae940
+  retrieved: true
+- type: source_file
+  path: libraries/ssh_crypto.rb
+  blob_sha: 1cec27295b2ec439a2c380030b7285a8fffac99f
+  retrieved: true

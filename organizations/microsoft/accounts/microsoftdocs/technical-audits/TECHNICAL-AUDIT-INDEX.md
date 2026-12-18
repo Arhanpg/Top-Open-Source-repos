@@ -1,11 +1,11 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-18T00:10:06+00:00
+Updated: 2026-12-18T08:58:20+00:00
 
 ## Status counts
 
-- evidence_only: 212
-- insufficient_evidence: 5
+- evidence_only: 218
+- insufficient_evidence: 9
 
 ## Repository dossiers
 
@@ -109,6 +109,16 @@ Updated: 2026-12-18T00:10:06+00:00
 | dynamics-365-contact-center-823676923 | evidence_only | [dynamics-365-contact-center-823676923.md](dynamics-365-contact-center-823676923.md) | [dynamics-365-contact-center-823676923.yaml](dynamics-365-contact-center-823676923.yaml) |
 | dynamics-365-customer-engagement-126158546 | evidence_only | [dynamics-365-customer-engagement-126158546.md](dynamics-365-customer-engagement-126158546.md) | [dynamics-365-customer-engagement-126158546.yaml](dynamics-365-customer-engagement-126158546.yaml) |
 | dynamics-365-fraud-protection-220509294 | evidence_only | [dynamics-365-fraud-protection-220509294.md](dynamics-365-fraud-protection-220509294.md) | [dynamics-365-fraud-protection-220509294.yaml](dynamics-365-fraud-protection-220509294.yaml) |
+| dynamics-365-intelligent-order-management-416431319 | insufficient_evidence | [dynamics-365-intelligent-order-management-416431319.md](dynamics-365-intelligent-order-management-416431319.md) | [dynamics-365-intelligent-order-management-416431319.yaml](dynamics-365-intelligent-order-management-416431319.yaml) |
+| dynamics-365-mixed-reality-176246195 | evidence_only | [dynamics-365-mixed-reality-176246195.md](dynamics-365-mixed-reality-176246195.md) | [dynamics-365-mixed-reality-176246195.yaml](dynamics-365-mixed-reality-176246195.yaml) |
+| dynamics-365-project-operations-322042996 | evidence_only | [dynamics-365-project-operations-322042996.md](dynamics-365-project-operations-322042996.md) | [dynamics-365-project-operations-322042996.yaml](dynamics-365-project-operations-322042996.yaml) |
+| dynamics-365-supply-chain-insights-522626819 | insufficient_evidence | [dynamics-365-supply-chain-insights-522626819.md](dynamics-365-supply-chain-insights-522626819.md) | [dynamics-365-supply-chain-insights-522626819.yaml](dynamics-365-supply-chain-insights-522626819.yaml) |
+| dynamics-365-unified-operations-public-108335100 | evidence_only | [dynamics-365-unified-operations-public-108335100.md](dynamics-365-unified-operations-public-108335100.md) | [dynamics-365-unified-operations-public-108335100.yaml](dynamics-365-unified-operations-public-108335100.yaml) |
+| dynamics365-docs-templates-495442572 | evidence_only | [dynamics365-docs-templates-495442572.md](dynamics365-docs-templates-495442572.md) | [dynamics365-docs-templates-495442572.yaml](dynamics365-docs-templates-495442572.yaml) |
+| dynamics365-guidance-712845119 | insufficient_evidence | [dynamics365-guidance-712845119.md](dynamics365-guidance-712845119.md) | [dynamics365-guidance-712845119.yaml](dynamics365-guidance-712845119.yaml) |
+| dynamics365-industry-solutions-369597728 | insufficient_evidence | [dynamics365-industry-solutions-369597728.md](dynamics365-industry-solutions-369597728.md) | [dynamics365-industry-solutions-369597728.yaml](dynamics365-industry-solutions-369597728.yaml) |
+| dynamics365smb-devitpro-pb-126469742 | evidence_only | [dynamics365smb-devitpro-pb-126469742.md](dynamics365smb-devitpro-pb-126469742.md) | [dynamics365smb-devitpro-pb-126469742.yaml](dynamics365smb-devitpro-pb-126469742.yaml) |
+| dynamics365smb-docs-91456300 | evidence_only | [dynamics365smb-docs-91456300.md](dynamics365smb-docs-91456300.md) | [dynamics365smb-docs-91456300.yaml](dynamics365smb-docs-91456300.yaml) |
 | dynamicsax2012-msdn-135879903 | insufficient_evidence | [dynamicsax2012-msdn-135879903.md](dynamicsax2012-msdn-135879903.md) | [dynamicsax2012-msdn-135879903.yaml](dynamicsax2012-msdn-135879903.yaml) |
 | dynamicsax2012-technet-132710343 | insufficient_evidence | [dynamicsax2012-technet-132710343.md](dynamicsax2012-technet-132710343.md) | [dynamicsax2012-technet-132710343.yaml](dynamicsax2012-technet-132710343.yaml) |
 | e2e-mic-transfer-dynamic-95089449 | evidence_only | [e2e-mic-transfer-dynamic-95089449.md](e2e-mic-transfer-dynamic-95089449.md) | [e2e-mic-transfer-dynamic-95089449.yaml](e2e-mic-transfer-dynamic-95089449.yaml) |

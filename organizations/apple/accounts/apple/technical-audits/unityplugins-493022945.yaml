@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:53:13+00:00'
+evidence_fingerprint: 720a421e210bdcf414c9cf755c28b90f5dbb162cfd214ec70d36620934813cab
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/unityplugins
+  repository_id: 493022945
+  url: https://github.com/apple/unityplugins
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T20:41:07Z'
+  stars: 999
+  readme_url: https://github.com/apple/unityplugins/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9341e8e23b73a52525f87d8a36a077d2a7deebab
+  manifest_paths:
+  - plug-ins/Apple.PHASE/Apple.PHASE_Unity/Assets/package.json
+  - plug-ins/Apple.Accessibility/Apple.Accessibility_Unity/Assets/Apple.Accessibility/package.json
+  - plug-ins/Apple.BackgroundAssets/Apple.BackgroundAssets_Unity/Assets/Apple.BackgroundAssets/package.json
+  - plug-ins/Apple.Core/Apple.Core_Unity/Assets/Apple.Core/package.json
+  - plug-ins/Apple.CoreHaptics/Apple.CoreHaptics_Unity/Assets/Apple.CoreHaptics/package.json
+  - plug-ins/Apple.GameController/Apple.GameController_Unity/Assets/Apple.GameController/package.json
+  source_files_inspected:
+  - build.py
+  - plug-ins/Apple.Accessibility/Apple.Accessibility_Unity/Assets/Apple.Accessibility/AccessibilityComponentExtensions.cs
+  - plug-ins/Apple.Accessibility/Apple.Accessibility_Unity/Assets/Apple.Accessibility/AccessibilityNode.cs
+  - plug-ins/Apple.Accessibility/Apple.Accessibility_Unity/Assets/Apple.Accessibility/AccessibilityNotification.cs
+  repository_tree:
+    status: captured
+    sha: a0757703f3847b6a4e61c8880fb01129c8e6d26a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Apple Unity Plug-Ins expose a selection of Apple platform frameworks to Unity developers.
+  why_used: The Apple Unity Plug-Ins expose a selection of Apple platform frameworks to Unity developers.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Swift
+    - Objective-C
+    - Objective-C++
+    - Python
+    - ShaderLab
+    - C++
+    - C
+    - HLSL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - com.apple.unityplugin.core
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build.py, plug-ins/Apple.Accessibility/Apple.Accessibility_Unity/Assets/Apple.Accessibility/AccessibilityComponentExtensions.cs,
+    plug-ins/Apple.Accessibility/Apple.Accessibility_Unity/Assets/Apple.Accessibility/AccessibilityNode.cs, plug-ins/Apple.Accessibility/Apple.Accessibility_Unity/Assets/Apple.Accessibility/AccessibilityNotification.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/unityplugins/blob/main/README.md
+  path: README.md
+  blob_sha: 9341e8e23b73a52525f87d8a36a077d2a7deebab
+  retrieved: true
+- type: manifest
+  path: plug-ins/Apple.PHASE/Apple.PHASE_Unity/Assets/package.json
+  blob_sha: 238b82c5cd0873d98bd359b45ac7ee8965074107
+  retrieved: true
+- type: manifest
+  path: plug-ins/Apple.Accessibility/Apple.Accessibility_Unity/Assets/Apple.Accessibility/package.json
+  blob_sha: b94c78540ba5aebfbc42b5f3b0bbd46d27ff8d5e
+  retrieved: true
+- type: manifest
+  path: plug-ins/Apple.BackgroundAssets/Apple.BackgroundAssets_Unity/Assets/Apple.BackgroundAssets/package.json
+  blob_sha: aad3d610c98926b1ba5f427f3cec656542b0bba1
+  retrieved: true
+- type: manifest
+  path: plug-ins/Apple.Core/Apple.Core_Unity/Assets/Apple.Core/package.json
+  blob_sha: 44c609349890af44b5b47256bf88b123a0855cad
+  retrieved: true
+- type: manifest
+  path: plug-ins/Apple.CoreHaptics/Apple.CoreHaptics_Unity/Assets/Apple.CoreHaptics/package.json
+  blob_sha: f312e250254fe661a1fb340fcd2853a7be4ceff8
+  retrieved: true
+- type: manifest
+  path: plug-ins/Apple.GameController/Apple.GameController_Unity/Assets/Apple.GameController/package.json
+  blob_sha: c172050ce8206e42001f2b84bf42278fbd11b4d5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 2435414
+    Swift: 565693
+    Objective-C: 193456
+    Objective-C++: 189044
+    Python: 79235
+    ShaderLab: 64636
+    C++: 24423
+    C: 15102
+    HLSL: 9089
+    Shell: 3367
+- type: Git tree
+  status: captured
+  sha: a0757703f3847b6a4e61c8880fb01129c8e6d26a
+  truncated: false
+- type: source_file
+  path: build.py
+  blob_sha: 38ff5c8f623f8f62ef952df4c7e6d88861c97113
+  retrieved: true
+- type: source_file
+  path: plug-ins/Apple.Accessibility/Apple.Accessibility_Unity/Assets/Apple.Accessibility/AccessibilityComponentExtensions.cs
+  blob_sha: dcdf38951dc1c7ff9f97a770240c12bceb2efbb3
+  retrieved: true
+- type: source_file
+  path: plug-ins/Apple.Accessibility/Apple.Accessibility_Unity/Assets/Apple.Accessibility/AccessibilityNode.cs
+  blob_sha: 87b8df638d60224ef5f13a94a31d4ec4ce7adcf4
+  retrieved: true
+- type: source_file
+  path: plug-ins/Apple.Accessibility/Apple.Accessibility_Unity/Assets/Apple.Accessibility/AccessibilityNotification.cs
+  blob_sha: 049a3d7b45523e9e7159f194eaa85f4a040b9ee0
+  retrieved: true

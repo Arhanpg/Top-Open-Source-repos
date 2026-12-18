@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T08:47:12+00:00'
+evidence_fingerprint: f91129b2ed0bae4eebe0043f2cae89dbb9931349c575ee8e7bf04a5f9038771a
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/batch-samples
+  repository_id: 498447318
+  url: https://github.com/GoogleCloudPlatform/batch-samples
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-25T22:04:37Z'
+  stars: 62
+  readme_url: https://github.com/GoogleCloudPlatform/batch-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ea998bfcdca4d066ee7acb8cc784fc9c95457a90
+  manifest_paths:
+  - slurm-to-batch/requirements.txt
+  - mpi-container/Container/Dockerfile
+  - primegen/PrimeGenService/Dockerfile
+  - train-cnn/Container/Dockerfile
+  source_files_inspected:
+  - api-samples/boot-disk/submit.sh
+  - api-samples/env.sh
+  - api-samples/gcs/submit.sh
+  - api-samples/gpu/submit.sh
+  repository_tree:
+    status: captured
+    sha: 2b32398b66e8414fc53452b2d52a02d189753428
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains step-by-step tutorials and code samples to learn how to use Batch.
+  why_used: This repository contains step-by-step tutorials and code samples to learn how to use Batch.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - C#
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api-samples/boot-disk/submit.sh,
+    api-samples/env.sh, api-samples/gcs/submit.sh, api-samples/gpu/submit.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/batch-samples/blob/main/README.md
+  path: README.md
+  blob_sha: ea998bfcdca4d066ee7acb8cc784fc9c95457a90
+  retrieved: true
+- type: manifest
+  path: slurm-to-batch/requirements.txt
+  blob_sha: 036b1ca2767e47c1fc262212178411e7ea6e3788
+  retrieved: true
+- type: manifest
+  path: mpi-container/Container/Dockerfile
+  blob_sha: 5ed368b8c69208cae1a5116f9cdff691f4be6c39
+  retrieved: true
+- type: manifest
+  path: primegen/PrimeGenService/Dockerfile
+  blob_sha: 950c1b1a3be5e7ea008a0754cec7aa153e6fc23d
+  retrieved: true
+- type: manifest
+  path: train-cnn/Container/Dockerfile
+  blob_sha: 52c4d9b409a338c33695abf5947d428f27343b70
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 69790
+    Python: 16813
+    C#: 3281
+    Dockerfile: 941
+- type: Git tree
+  status: captured
+  sha: 2b32398b66e8414fc53452b2d52a02d189753428
+  truncated: false
+- type: source_file
+  path: api-samples/boot-disk/submit.sh
+  blob_sha: 45a0b60cb62585a8c3f578942819734179b82c7f
+  retrieved: true
+- type: source_file
+  path: api-samples/env.sh
+  blob_sha: c6810854126ce3b28dcea5bbcda449e344a12478
+  retrieved: true
+- type: source_file
+  path: api-samples/gcs/submit.sh
+  blob_sha: ba5513456cbb25a37f670f4c9524bb7a95e44d18
+  retrieved: true
+- type: source_file
+  path: api-samples/gpu/submit.sh
+  blob_sha: 6f7b0a44a235e720edcd707894f78fae1865f856
+  retrieved: true
