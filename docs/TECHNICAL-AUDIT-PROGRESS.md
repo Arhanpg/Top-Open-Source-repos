@@ -1,6 +1,6 @@
 # Repository technical-audit progress
 
-Updated: 2026-12-18T19:28:00+05:30
+Updated: 2026-12-18T20:12:00+05:30
 
 ## Latest run
 
@@ -13,9 +13,9 @@ Updated: 2026-12-18T19:28:00+05:30
 - Inventory records: 33806
 - YAML audit records: 6011
 - Markdown dossiers expected: 6011
-- evidence_only: 5831
+- evidence_only: 5825
 - insufficient_evidence: 59
-- manual_reviewed: 121
+- manual_reviewed: 127
 
 ## Status definitions
 
@@ -78,3 +78,17 @@ Six existing NVIDIA dossier pairs were upgraded from evidence_only to manual_rev
 - **RULER:** The benchmark uses four synthetic task categories and 13 configurations; the README expressly states this is not comprehensive and cannot replace realistic tasks. The client wrapper uses HTTP PUT or an SSH tunnel, retries three times and creates at least 96 workers, so benchmark concurrency and server isolation must be controlled. Results from externally sourced model rows should not be mistaken for one in-repository controlled run.
 
 The primary NVIDIA account index now records 26 manual_reviewed and 151 evidence_only dossiers (177 total). Global generated technical-audit coverage remains 6,011 pairs: 5,831 evidence_only, 59 insufficient_evidence and 121 manual_reviewed. No build, cluster deployment, GPU inference, benchmark, model training, robot control, network scan or penetration test was performed.
+
+
+## Manual review batch — 2026-12-18 (NVIDIA GPU computing and image-generation stack)
+
+Six existing NVIDIA account dossier pairs were manually upgraded based on upstream README, licence, build metadata and selected implementation files:
+
+- **FastPhotoStyle:** A 2018 photorealistic stylization research implementation. The supplied environment is Python 2.7/3.5, PyTorch 0.4.1 and CUDA 9.1; the licence is CC BY-NC-SA 4.0 with non-commercial/share-alike restrictions. Keep as a historical research reference, not an up-to-date package recipe.
+- **FasterTransformer:** Legacy CUDA/C++ transformer inference. README explicitly says development moved to TensorRT-LLM and the project will receive no further development. CMake may fetch its CUTLASS submodule during configuration; pin and review it if maintaining a legacy build.
+- **MinkowskiEngine:** PyTorch sparse-tensor library for high-dimensional/3D data, MIT licensed. README's PyTorch >=1.7 guidance conflicts with requirements.txt's torch >=1.4,<1.7; setup.py rejects Windows. Build compatibility must be pinned to a specific PyTorch/CUDA/compiler combination.
+- **Accelerated Computing Hub:** A tutorial/learning collection rather than a single SDK. The root licence is CC BY-NC-SA 4.0, so non-commercial/share-alike restrictions apply. The sampled CSCS workflow recommends a commit-pinned container tag for reproducibility and its tutorial notebooks/containers should be reviewed before use with secrets or private data.
+- **Stable-Diffusion-WebUI-TensorRT:** Automatic1111 extension with static/dynamic engine profiles. install.py pins TensorRT 9.0.1.post11.dev4 and cuDNN 8.9.4.25; the last upstream push was 2024-06-14, so the installation matrix is historical. Verify packages and isolate the environment before use.
+- **MatX:** Active BSD-3-Clause C++20 numerical tensor library; current build sets version 1.2.0 and requires CMake 3.30.4. The tensor API explicitly leaves synchronization of shared views to the caller; unsynchronized access can create host/device races. CUDA JIT fusion remains experimental and shape/operator dependent.
+
+The primary NVIDIA account index now records 32 manual_reviewed and 145 evidence_only dossiers (177 total). Global generated technical-audit coverage remains 6,011 pairs: 5,825 evidence_only, 59 insufficient_evidence and 127 manual_reviewed. No build, GPU inference, model training, benchmark, notebook/container launch, or security test was performed.
