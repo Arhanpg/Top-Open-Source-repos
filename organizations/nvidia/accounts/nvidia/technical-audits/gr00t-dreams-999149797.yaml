@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-01T23:24:15+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: 5a3857cdf7b522e2c870e7fbbd17ad480c557d7346360b39b522535105c0823e
 repository_metadata:
   company: NVIDIA
@@ -15,7 +16,7 @@ repository_metadata:
   fork: false
   disabled: false
   pushed_at: '2025-10-24T03:19:50Z'
-  stars: 633
+  stars: 635
   readme_url: https://github.com/NVIDIA/GR00T-Dreams/blob/main/README.md
   readme_path: README.md
   readme_sha: a9998e9b28fd2272d771a9a6367189e64d4f3874
@@ -32,7 +33,7 @@ repository_metadata:
     status: captured
     sha: 22b3ad8fb0d40d672095560529ea88ec521b7cd7
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected README, licence/security documentation, build metadata and source paths; not exhaustive.'
 analysis:
   purpose: NVIDIA Isaac GR00T-Dreams blueprint generates vast amounts of synthetic trajectory data using NVIDIA
     Cosmos world foundation models, prompted by a single image and language instructions. This enables robots to
@@ -110,6 +111,20 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected upstream README, licence, package/build metadata and implementation files were manually inspected; this is not an exhaustive repository-wide audit.'
+  execution: 'No local build, test suite, kernel/model run, dataset generation, deployment, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'GR00T-Dreams implements a video-world-model synthetic robotics data workflow: fine-tune/generate videos, extract IDM actions, convert to LeRobot datasets and tune/evaluate GR00T policies.'
+    - 'Python manifest requires >=3.10 and pins Torch 2.6.0/TorchVision 0.21.0 among a large set of model/data dependencies.'
+    - 'The dataset loader validates modality/state/action metadata with Pydantic, reads Parquet shards and computes statistics by loading each file into a list and concatenating the full DataFrame.'
+    - 'The policy wrapper downloads Hub model IDs through snapshot_download(model_path, repo_type=''model'') without an explicit immutable revision in the sampled call, then loads GR00T_N1 from the resolved path.'
+    - 'The Dockerfile begins from PyTorch 2.6.0/CUDA 12.4 but later force-reinstalls Torch 2.5.1/TorchVision 0.20.1/TorchAudio 2.5.1/NumPy 1.26.4, diverging from the project manifest''s Torch 2.6.0 pin.'
+  limitations:
+    - 'Parquet/video statistics may use substantial host RAM and storage; bound dataset size, workers and concurrency for large corpora.'
+    - 'Pin Hub checkpoint revisions and validate embodiment metadata, units, coordinates and actuator limits before any physical robot use.'
+    - 'The Dockerfile/manifest framework mismatch needs reconciliation; no training, inference, model download or robot control was run.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/GR00T-Dreams/blob/main/README.md
@@ -154,4 +169,39 @@ evidence_sources:
 - type: source_file
   path: dreamgenbench/utils.py
   blob_sha: 1ecdb7e3726f3d9b788551655cc879babd11bd8a
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/GR00T-Dreams/blob/main/README.md'
+  path: 'README.md'
+  blob_sha: 'a9998e9b28fd2272d771a9a6367189e64d4f3874'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/GR00T-Dreams/blob/main/LICENSE'
+  path: 'LICENSE'
+  blob_sha: '70d9472714c358f78a7d3fd8530a5d3f9f6f4c6c'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/GR00T-Dreams/blob/main/pyproject.toml'
+  path: 'pyproject.toml'
+  blob_sha: '8a59bfa34a64ba5f8b3970a924660121d68cb083'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/GR00T-Dreams/blob/main/Dockerfile'
+  path: 'Dockerfile'
+  blob_sha: 'f72e26740042cdeaaaebd743fa314f4162dd9953'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/GR00T-Dreams/blob/main/gr00t/data/schema.py'
+  path: 'gr00t/data/schema.py'
+  blob_sha: '6ed7efdc9ab8ffb2c64beda0ac1adbe70ee1f27d'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/GR00T-Dreams/blob/main/gr00t/data/dataset.py'
+  path: 'gr00t/data/dataset.py'
+  blob_sha: '49c4f06635f2dd1aafca1500b0378e1d146f64ec'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/GR00T-Dreams/blob/main/gr00t/model/policy.py'
+  path: 'gr00t/model/policy.py'
+  blob_sha: '668dc160e22bf20cab6d7976ffb0ef040bc2b9ac'
   retrieved: true

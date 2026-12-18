@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-17T23:55:42+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: 4335beefacc36ef3eb4f5d94480dbfe1e2f9da21a4927573f391645dd2b0de45
 repository_metadata:
   company: NVIDIA
@@ -11,11 +12,12 @@ repository_metadata:
   description: Helpful kernel tutorials, examples and SKILLs for tile-based GPU programming
   default_branch: main
   license_spdx: NOASSERTION
+  license_identification: 'MIT for repository files outside skills/; files under skills/ are dual-licensed CC-BY-4.0 documentation and Apache-2.0 source, with Agent License controls on conflicts.'
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T14:06:57Z'
-  stars: 852
+  pushed_at: '2026-12-18T13:02:26Z'
+  stars: 853
   readme_url: https://github.com/NVIDIA/TileGym/blob/main/README.md
   readme_path: README.md
   readme_sha: c3e9a14de7dff5f5d451b79a138c556b2fcde447
@@ -35,7 +37,7 @@ repository_metadata:
     status: captured
     sha: 3ef0bfca030bd46b40f8d963c4e433c588179fbb
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected README, licence/security documentation, build metadata and source paths; not exhaustive.'
 analysis:
   purpose: English | 简体中文 | 繁體中文 | 日本語 | Français
   why_used: Helpful kernel tutorials, examples and SKILLs for tile-based GPU programming
@@ -108,6 +110,20 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected upstream README, licence, package/build metadata and implementation files were manually inspected; this is not an exhaustive repository-wide audit.'
+  execution: 'No local build, test suite, kernel/model run, dataset generation, deployment, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'TileGym is a CUDA Tile kernel tutorial/library with cuTile, CUDA Tile C++ and Triton CUDA Tile IR backends, benchmarking and end-to-end transformer examples.'
+    - 'README requires CUDA 13.1+ and Blackwell for the primary path, with Ampere supported at CUDA 13.2+; cuTile depends on cuda-tile >=1.8.1 and tileiras.'
+    - 'The root licence is scoped: MIT outside skills/, while files in skills/ are governed by the Agent License (CC-BY-4.0 documentation and Apache-2.0 source); the Agent License travels with copies/relocations.'
+    - 'RawKernelLaunch uses Pydantic extra=''forbid'', constrained binding kinds, unique parameter names and repo-local path.py::symbol callable references; runtime ranks/shapes and output metadata are validated against Definition schemas.'
+    - 'Independent leaf review records bind reviewer/verdict/commit to SHA-256 digests of the matching Definition and Solution files; stale/unknown/missing/non-leaf records are rejected.'
+  limitations:
+    - 'The dual licence must be followed per file path; do not flatten skills/ into a generic MIT-only compliance statement.'
+    - 'CUDA Tile backend/compiler and GPU architecture requirements are release-sensitive; kernels need testing on each target architecture and workload shape.'
+    - 'No kernel compile, GPU correctness run, benchmark, LLM inference or CI workflow was executed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/TileGym/blob/main/README.md
@@ -166,4 +182,39 @@ evidence_sources:
 - type: source_file
   path: modeling/transformers/src/tilegym_hf_bench/_cli.py
   blob_sha: 437bcbb33d2d59e1c866325620cac96e4de4725c
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/TileGym/blob/main/README.md'
+  path: 'README.md'
+  blob_sha: 'c3e9a14de7dff5f5d451b79a138c556b2fcde447'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/TileGym/blob/main/LICENSE'
+  path: 'LICENSE'
+  blob_sha: 'c4f883e0004d76fbe2332490ec3fb146eb05c966'
+  retrieved: true
+- type: security_policy
+  url: 'https://github.com/NVIDIA/TileGym/blob/main/SECURITY.md'
+  path: 'SECURITY.md'
+  blob_sha: '15b3f0061ddcadce1e6e60a873cb7b485e104a58'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/TileGym/blob/main/pyproject.toml'
+  path: 'pyproject.toml'
+  blob_sha: '9aa8961fd67bf49c46f5e9fbbf3df59c8a2528b6'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/TileGym/blob/main/src/tilegym/kernel_inventory/launch.py'
+  path: 'src/tilegym/kernel_inventory/launch.py'
+  blob_sha: '7cfc8b1f61933035c0aaa2057069029a66cc2695'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/TileGym/blob/main/src/tilegym/kernel_inventory/review.py'
+  path: 'src/tilegym/kernel_inventory/review.py'
+  blob_sha: '50690d907ae832e35938bc5b7c0008103e76bd9f'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/TileGym/blob/main/src/tilegym/kernel_inventory/schema.py'
+  path: 'src/tilegym/kernel_inventory/schema.py'
+  blob_sha: '8f271a1f614d32e8909a35feb2f9637af5e1ce1f'
   retrieved: true

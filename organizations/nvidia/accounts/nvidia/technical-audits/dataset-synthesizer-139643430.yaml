@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-28T21:24:34+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: bbd605d0486785fa025b83104dbd6627105c84b4ebdf04fcac3039390c1c371d
 repository_metadata:
   company: NVIDIA
@@ -11,11 +12,12 @@ repository_metadata:
   description: NVIDIA Deep learning Dataset Synthesizer (NDDS)
   default_branch: master
   license_spdx: NOASSERTION
+  license_identification: 'CC BY-NC-SA 4.0; non-commercial and share-alike terms, not permissive commercial software licensing.'
   archived: false
   fork: false
   disabled: false
   pushed_at: '2020-10-21T19:37:23Z'
-  stars: 605
+  stars: 603
   readme_url: https://github.com/NVIDIA/Dataset_Synthesizer/blob/master/readme.md
   readme_path: readme.md
   readme_sha: ca30859e6ae727d5159ba709ce6db9be87098848
@@ -29,7 +31,7 @@ repository_metadata:
     status: captured
     sha: 11c322b1f6efe8d80f14e22c5c0186bbeb502475
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected README, licence/security documentation, build metadata and source paths; not exhaustive.'
 analysis:
   purpose: NVIDIA Deep learning Dataset Synthesizer (NDDS) ===============================================
   why_used: NVIDIA Deep learning Dataset Synthesizer (NDDS)
@@ -54,6 +56,21 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected upstream README, licence, package/build metadata and implementation files were manually inspected; this is not an exhaustive repository-wide audit.'
+  execution: 'No local build, test suite, kernel/model run, dataset generation, deployment, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'NDDS is an Unreal Engine synthetic-vision data generator that captures RGB, segmentation, depth, pose, bounding boxes, keypoints and custom stencils while randomizing scene objects, lighting, textures and camera positions.'
+    - 'Source/NDDS.uproject sets EngineAssociation to Unreal Engine 4.22; the repository contains large .uasset content and README requires Git LFS rather than ZIP download.'
+    - 'Root LICENSE and source file headers identify CC BY-NC-SA 4.0; commercial use is not granted by this licence.'
+    - 'Scene data handler writes image data via an asynchronous exporter and annotation/settings JSON; the default output folder is NVCapturedData/ and the selected handler defaults the image queue threshold to 100.'
+    - 'When the configured output conflict handler chooses delete/replace, scene data handler calls recursive directory deletion; the README also records a UE4.22 material-randomization shutdown/memory issue with more than ten objects changing material per frame.'
+  limitations:
+    - 'UE4.22 and 2020-era code are legacy; expect migration/build work before modern Unreal Engine versions.'
+    - 'CC BY-NC-SA 4.0 restricts commercial reuse; third-party Unreal assets/plugins may have additional terms.'
+    - 'The recursive output-directory replacement mode can delete prior captures; isolate output paths and make backups.'
+    - 'No Unreal Editor run, Git LFS checkout, image/annotation generation, destructive-output path test or security test was performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/Dataset_Synthesizer/blob/master/readme.md
@@ -83,4 +100,59 @@ evidence_sources:
 - type: source_file
   path: Documentation/ClassDetails/class_a_n_v_annotated_actor.js
   blob_sha: 1cd59d742af35fd03ed77aa98a913f3e2978aceb
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/Dataset_Synthesizer/blob/master/readme.md'
+  path: 'readme.md'
+  blob_sha: 'ca30859e6ae727d5159ba709ce6db9be87098848'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/Dataset_Synthesizer/blob/master/LICENSE.txt'
+  path: 'LICENSE.txt'
+  blob_sha: '830e3f4f551faa9c969022044f6e40f0073711e1'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/Dataset_Synthesizer/blob/master/Source/NDDS.uproject'
+  path: 'Source/NDDS.uproject'
+  blob_sha: '1850aa3df26532a9e27dcf7b26d27675b294a640'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/Dataset_Synthesizer/blob/master/Source/Plugins/NVSceneCapturer/NVSceneCapturer.uplugin'
+  path: 'Source/Plugins/NVSceneCapturer/NVSceneCapturer.uplugin'
+  blob_sha: '90ff15612021081fbca29c225a2e62651a90d676'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/Dataset_Synthesizer/blob/master/Source/Plugins/DomainRandomizationDNN/DomainRandomizationDNN.uplugin'
+  path: 'Source/Plugins/DomainRandomizationDNN/DomainRandomizationDNN.uplugin'
+  blob_sha: '093e46caac45095916d5c697f444451c58fab0a1'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Dataset_Synthesizer/blob/master/Source/Plugins/NVSceneCapturer/Source/NVSceneCapturer/Private/NVSceneFeatureExtractor_DataExport.cpp'
+  path: 'Source/Plugins/NVSceneCapturer/Source/NVSceneCapturer/Private/NVSceneFeatureExtractor_DataExport.cpp'
+  blob_sha: '96fa9148044f51addcddfa73b4e344da11756379'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Dataset_Synthesizer/blob/master/Source/Plugins/NVSceneCapturer/Source/NVSceneCapturer/Private/NVSceneFeatureExtractor_ImageExport.cpp'
+  path: 'Source/Plugins/NVSceneCapturer/Source/NVSceneCapturer/Private/NVSceneFeatureExtractor_ImageExport.cpp'
+  blob_sha: '1e2f72781a6c337f5178208fd95c53ff06ffba5f'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Dataset_Synthesizer/blob/master/Source/Plugins/NVSceneCapturer/Source/NVSceneCapturer/Private/NVSceneDataHandler.cpp'
+  path: 'Source/Plugins/NVSceneCapturer/Source/NVSceneCapturer/Private/NVSceneDataHandler.cpp'
+  blob_sha: 'd543e159bfb0832e75af79c61fbc9ffac0acc59f'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Dataset_Synthesizer/blob/master/Source/Plugins/NVSceneCapturer/Source/NVSceneCapturer/Private/NVImageExporter.cpp'
+  path: 'Source/Plugins/NVSceneCapturer/Source/NVSceneCapturer/Private/NVImageExporter.cpp'
+  blob_sha: 'b978159190ceaaf24cbd2dcb5505e590495f22e4'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Dataset_Synthesizer/blob/master/Source/Plugins/DomainRandomizationDNN/Source/DomainRandomizationDNN/Public/DRSceneManager.cpp'
+  path: 'Source/Plugins/DomainRandomizationDNN/Source/DomainRandomizationDNN/Public/DRSceneManager.cpp'
+  blob_sha: 'b480f57d8602a4f24a2f4559649edc4fb32c7409'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/Dataset_Synthesizer/blob/master/Source/Plugins/DomainRandomizationDNN/Source/DomainRandomizationDNN/Public/Components/RandomMaterialComponent.cpp'
+  path: 'Source/Plugins/DomainRandomizationDNN/Source/DomainRandomizationDNN/Public/Components/RandomMaterialComponent.cpp'
+  blob_sha: '9ddb57ef10b240d2909bc4c0e071ea49c784bfc2'
   retrieved: true

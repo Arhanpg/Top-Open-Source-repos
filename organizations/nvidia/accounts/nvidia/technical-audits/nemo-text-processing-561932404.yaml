@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-17T08:42:13+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: 45cf799469d2a1ee0a7f5fc134674db61f6ddda882e5b8ee732e958415bb86b7
 repository_metadata:
   company: NVIDIA
@@ -14,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-11T23:08:04Z'
-  stars: 522
+  pushed_at: '2026-12-18T04:50:44Z'
+  stars: 525
   readme_url: https://github.com/NVIDIA/NeMo-text-processing/blob/main/README.md
   readme_path: README.md
   readme_sha: 5932c6495dbf3b3ba1cced1eb813e074586ced8b
@@ -31,7 +32,7 @@ repository_metadata:
     status: captured
     sha: 9297da3b9e9842c13c7a354ecf2ea480c5a3953e
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected README, licence/security documentation, build metadata and source paths; not exhaustive.'
 analysis:
   purpose: '**NeMo Text Processing** =========================='
   why_used: NeMo text processing for ASR and TTS
@@ -66,6 +67,20 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected upstream README, licence, package/build metadata and implementation files were manually inspected; this is not an exhaustive repository-wide audit.'
+  execution: 'No local build, test suite, kernel/model run, dataset generation, deployment, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'NeMo Text Processing provides WFST-based written-to-spoken normalization and spoken-to-written inverse normalization for ASR/TTS pipelines.'
+    - 'English sentence-level ClassifyFst composes number, date, currency, measure, electronic, punctuation and other grammar graphs; inverse normalization has a separate grammar composition.'
+    - 'pyproject requires Python >=3.9, Apache-2.0 and Pynini <=2.1.7; optional audio/hybrid extras add further dependencies and hybrid requires a separately installed PyTorch.'
+    - 'README supports pip on Linux x86_64 and says direct pip installation on macOS/Windows is not supported due to Pynini/OpenFst native dependencies; conda-forge is recommended.'
+    - 'The FST alignment utility explicitly documents a heuristic, monotonic-alignment assumption that may fail when a grammar reorders word pieces.'
+  limitations:
+    - 'Pynini/OpenFst platform/compiler compatibility is a major installation constraint, especially outside Linux x86_64.'
+    - 'Rule grammar coverage and deterministic choice depend on locale, whitelist and domain; evaluate domain-specific utterances and custom grammars.'
+    - 'No grammar compilation, FAR cache creation, normalization run, alignment run or ASR/TTS evaluation was performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/NeMo-text-processing/blob/main/README.md
@@ -106,4 +121,44 @@ evidence_sources:
 - type: source_file
   path: nemo_text_processing/fst_alignment/alignment.py
   blob_sha: 8a61b9f2b640d5a283c40d6416d308d3cab92057
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/NeMo-text-processing/blob/main/README.md'
+  path: 'README.md'
+  blob_sha: '5932c6495dbf3b3ba1cced1eb813e074586ced8b'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/NeMo-text-processing/blob/main/LICENSE'
+  path: 'LICENSE'
+  blob_sha: 'f49a4e16e68b128803cc2dcea614603632b04eac'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/NeMo-text-processing/blob/main/pyproject.toml'
+  path: 'pyproject.toml'
+  blob_sha: 'fbf7f9f429b5ba7530eba4f8e7f4042b2b60f1b4'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/NeMo-text-processing/blob/main/nemo_text_processing/text_normalization/en/taggers/cardinal.py'
+  path: 'nemo_text_processing/text_normalization/en/taggers/cardinal.py'
+  blob_sha: '5e2a8535cbdf0a6ff85113f6ba3d4e7bc7dfa6e7'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/NeMo-text-processing/blob/main/nemo_text_processing/text_normalization/en/taggers/tokenize_and_classify.py'
+  path: 'nemo_text_processing/text_normalization/en/taggers/tokenize_and_classify.py'
+  blob_sha: '7a253ccccf3337a2b85cebf1491d89e025a8edca'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/NeMo-text-processing/blob/main/nemo_text_processing/inverse_text_normalization/en/taggers/cardinal.py'
+  path: 'nemo_text_processing/inverse_text_normalization/en/taggers/cardinal.py'
+  blob_sha: '5eea89af1e481a08a311c96e0aa8769a5dd22ff4'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/NeMo-text-processing/blob/main/nemo_text_processing/inverse_text_normalization/en/taggers/tokenize_and_classify.py'
+  path: 'nemo_text_processing/inverse_text_normalization/en/taggers/tokenize_and_classify.py'
+  blob_sha: '365257b6c039a68588057c474cd466f3941e7664'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/NeMo-text-processing/blob/main/nemo_text_processing/fst_alignment/alignment.py'
+  path: 'nemo_text_processing/fst_alignment/alignment.py'
+  blob_sha: '8a61b9f2b640d5a283c40d6416d308d3cab92057'
   retrieved: true

@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-18T08:53:53+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: 27712303d9cb071747572fc868496bf56a456b4646edb229e6deed3a78f5c533
 repository_metadata:
   company: NVIDIA
@@ -11,12 +12,13 @@ repository_metadata:
   description: An SDK (Software Development Kit) for building commercial-grade, AI-native, 3GPP, and O-RAN compliant
     5G/6G gNB software on NVIDIA-accelerated computing platforms.
   default_branch: main
-  license_spdx: NOASSERTION
+  license_spdx: Apache-2.0
+  license_identification: 'Root source is Apache-2.0; the NGC Aerial container and downloaded third-party components have separate terms listed in acknowledgements.'
   archived: false
   fork: false
   disabled: false
   pushed_at: '2026-12-08T17:54:43Z'
-  stars: 776
+  stars: 828
   readme_url: https://github.com/NVIDIA/aerial-cuda-accelerated-ran/blob/main/README.md
   readme_path: README.md
   readme_sha: 90fb25426cb06b6e45e0261b6a3b353e85a75d21
@@ -36,7 +38,7 @@ repository_metadata:
     status: captured
     sha: 0eefcf22e6cd496293c6024b67176cc2fac4da90
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected README, licence/security documentation, build metadata and source paths; not exhaustive.'
 analysis:
   purpose: NVIDIA Aerial™ CUDA-Accelerated RAN is a part of NVIDIA AI Aerial™, a portfolio of accelerated computing
     platforms, software and tools to build, train, simulate, and deploy AI-native wireless networks.
@@ -74,6 +76,20 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected upstream README, licence, package/build metadata and implementation files were manually inspected; this is not an exhaustive repository-wide audit.'
+  execution: 'No local build, test suite, kernel/model run, dataset generation, deployment, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'Aerial CUDA-Accelerated RAN is an SDK for GPU 5G PHY, accelerated MAC, O-RAN fronthaul and AI/ML workflows for 5G/6G radio access networks.'
+    - 'Root CMake requires 3.25, a CMAKE_TOOLCHAIN_FILE and builds C++20/CUDA 17; default GPU architectures are 80-real and 90-real unless overridden.'
+    - 'The sampled standalone E3 config parser rejects unknown YAML keys and invalid scalar conversions, validates non-zero ports/row depths, constrains TDD symbols to D/S/U and requires at least one uplink symbol.'
+    - 'The same E3 parser checks SRS periodicity against slot duration, limits configured cells to the smallest ring depth, and checks replay paths for regular-file/read permission.'
+    - 'The root Apache-2.0 licence states that the NGC Aerial container and downloaded third-party components have separate terms.'
+  limitations:
+    - 'The SDK is hardware-, NIC-, timing- and deployment-stack-specific; a code review does not establish 3GPP/O-RAN compliance or real-time behavior.'
+    - 'Only one standalone E3 YAML parser was inspected; other configuration paths may have different validation behavior.'
+    - 'No build, NIC/fronthaul integration, GPU simulation, container install or RF/conformance test was run.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/aerial-cuda-accelerated-ran/blob/main/README.md
@@ -136,4 +152,44 @@ evidence_sources:
 - type: source_file
   path: cuPHY-CP/ru-emulator/ru_emulator/main.cpp
   blob_sha: 608f5e1be84fce9a10fcca33684a03ffdad34539
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/aerial-cuda-accelerated-ran/blob/main/README.md'
+  path: 'README.md'
+  blob_sha: '90fb25426cb06b6e45e0261b6a3b353e85a75d21'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/aerial-cuda-accelerated-ran/blob/main/LICENSE'
+  path: 'LICENSE'
+  blob_sha: '0179394191c900383cca395ab07e6595f700b1fb'
+  retrieved: true
+- type: security_policy
+  url: 'https://github.com/NVIDIA/aerial-cuda-accelerated-ran/blob/main/SECURITY.md'
+  path: 'SECURITY.md'
+  blob_sha: '3447f25fd47f4a0d71ad9ef056e5b40c51e008f3'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/aerial-cuda-accelerated-ran/blob/main/CMakeLists.txt'
+  path: 'CMakeLists.txt'
+  blob_sha: 'c0fbd2255f2ec8c34cba647aeda6cc85479627a7'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/aerial-cuda-accelerated-ran/blob/main/cuPHY-CP/e3agent-standalone/src/config.cpp'
+  path: 'cuPHY-CP/e3agent-standalone/src/config.cpp'
+  blob_sha: '83c8ad567bb426c20819a2aca43b03fe5042a17c'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/aerial-cuda-accelerated-ran/blob/main/cuPHY-CP/e3agent-standalone/src/synth.cpp'
+  path: 'cuPHY-CP/e3agent-standalone/src/synth.cpp'
+  blob_sha: '0edfe413290c2b634776ab20a6e51ad66272730a'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/aerial-cuda-accelerated-ran/blob/main/cuPHY-CP/ru-emulator/ru_emulator/config_parser.cpp'
+  path: 'cuPHY-CP/ru-emulator/ru_emulator/config_parser.cpp'
+  blob_sha: '7ecdb4ff5904b617ead15f3b25333db002663064'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/aerial-cuda-accelerated-ran/blob/main/cuMAC-CP/src/cumac_cp_configs.cpp'
+  path: 'cuMAC-CP/src/cumac_cp_configs.cpp'
+  blob_sha: '137207d9cec9b2e1829d92a645b29ac94163b011'
   retrieved: true

@@ -1,64 +1,47 @@
 # NVIDIA/NeMo-text-processing
 
-- Company: NVIDIA
-- Account: NVIDIA
 - Repository: https://github.com/NVIDIA/NeMo-text-processing
-- Default branch: main
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-12-17T08:42:13+00:00
+- Default branch / repository ID: main / 561932404
+- Stars at review: 525
+- Licence: Apache-2.0
+- Audit status: manual_reviewed
+- Manual review date: 2026-12-18
 
 ## Project purpose
 
-**NeMo Text Processing** ==========================
-
-## Why this project is used
-
-NeMo text processing for ASR and TTS
+NeMo Text Processing is a Python library for text normalization (written form to spoken/verbalized form) and inverse text normalization (spoken form to written form), primarily for ASR/TTS preprocessing and post-processing.
 
 ## Core features
 
-No separately supported feature list extracted.
+- Weighted finite-state transducer (WFST/FST) grammars for numbers, dates, currency, measurements, times, punctuation, electronic strings and other language-specific forms.
+- Separate text-normalization and inverse-normalization grammars.
+- English and other language modules, grammar customization and FAR (Finite-state Archive) compilation/caching.
+- Optional audio-aware/hybrid normalization extras that add further model dependencies.
+- FST alignment utilities for mapping normalized text segments back to input spans.
 
-## Technology stack
+## Technology and architecture
 
-- Languages: Python, Jupyter Notebook, Shell, C++, Dockerfile
-- Frameworks/libraries: Unknown / not established
-- Dependency names: inflect, joblib, pynini, regex, sacremoses, tqdm
-- Build/package tools: Docker build configuration, Python project manifest
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
+- Python package with Pynini/OpenFst, grammar data files and generated/compiled FAR archives.
+- pyproject declares Python >=3.9 and constrains Pynini to <=2.1.7. Audio/hybrid functionality is optional; hybrid additionally needs a separately installed PyTorch build.
+- English tokenizer/classifier composes individual FST grammars (cardinal, decimal, date, measure, money, ordinal, telephone, punctuation, etc.) into a sentence-level transducer. Inverse text normalization uses a separate grammar composition that converts spoken forms such as “minus twenty three” into structured numeric output.
+- The alignment utility derives substring correspondences using the shortest path in an FST and documents that its heuristic may fail for non-monotonic/reordered outputs.
 
-## Architecture
+## Compatibility and operational caveats
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: nemo_text_processing/__init__.py, nemo_text_processing/fst_alignment/__init__.py, nemo_text_processing/fst_alignment/alignment.cpp, nemo_text_processing/fst_alignment/alignment.py
+- README says pip installation is supported on Linux x86_64; macOS and Windows pip builds are not supported directly because of Pynini/OpenFst native dependencies. It recommends conda-forge Pynini for those platforms.
+- The project is grammar/rule driven; language, number formats, locale conventions, whitelist content and deterministic/non-deterministic graph choice affect output quality. Evaluate domain-specific inputs and custom grammars rather than treating generic normalization as universal.
+- FST alignment is documented as heuristic and can fail where the transform reorders word pieces; do not rely on it as a universal token-alignment guarantee.
+- No confirmed vulnerability was established by this selected static review.
 
-## Setup and usage
+## Evidence and review boundary
 
-No setup information established.
+- [README and platform-specific install guidance](https://github.com/NVIDIA/NeMo-text-processing/blob/main/README.md)
+- [Apache-2.0 LICENSE](https://github.com/NVIDIA/NeMo-text-processing/blob/main/LICENSE)
+- [pyproject.toml](https://github.com/NVIDIA/NeMo-text-processing/blob/main/pyproject.toml)
+- [English text normalization cardinal grammar](https://github.com/NVIDIA/NeMo-text-processing/blob/main/nemo_text_processing/text_normalization/en/taggers/cardinal.py)
+- [English sentence-level normalization grammar](https://github.com/NVIDIA/NeMo-text-processing/blob/main/nemo_text_processing/text_normalization/en/taggers/tokenize_and_classify.py)
+- [English inverse-normalization cardinal grammar](https://github.com/NVIDIA/NeMo-text-processing/blob/main/nemo_text_processing/inverse_text_normalization/en/taggers/cardinal.py)
+- [English sentence-level inverse-normalization grammar](https://github.com/NVIDIA/NeMo-text-processing/blob/main/nemo_text_processing/inverse_text_normalization/en/taggers/tokenize_and_classify.py)
+- [FST alignment utility and heuristic limitation](https://github.com/NVIDIA/NeMo-text-processing/blob/main/nemo_text_processing/fst_alignment/alignment.py)
 
-## Limitations and caveats
-
-No explicit limitations extracted; this does not mean none exist.
-
-## Evidence and provenance
-
-- README: https://github.com/NVIDIA/NeMo-text-processing/blob/main/README.md
-- README SHA: 5932c6495dbf3b3ba1cced1eb813e074586ced8b
-- Manifests: pyproject.toml, tools/text_processing_deployment/Dockerfile
-- Sampled source files: nemo_text_processing/__init__.py, nemo_text_processing/fst_alignment/__init__.py, nemo_text_processing/fst_alignment/alignment.cpp, nemo_text_processing/fst_alignment/alignment.py
-- Git tree state: captured
-- Evidence fingerprint: 45cf799469d2a1ee0a7f5fc134674db61f6ddda882e5b8ee732e958415bb86b7
-
-## Unverified / unknown
-
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+No Pynini installation, grammar compilation, FAR generation, text normalization run, ASR/TTS integration, alignment test or security test was performed.

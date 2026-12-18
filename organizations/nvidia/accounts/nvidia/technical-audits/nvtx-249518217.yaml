@@ -1,6 +1,7 @@
 schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-09T00:55:16+00:00'
+audit_status: manual_reviewed
+generated_at: '2026-12-18T18:53:00+05:30'
+manual_reviewed_at: '2026-12-18T18:53:00+05:30'
 evidence_fingerprint: 517f6328e90462dee2343eac21d336c55616192274530a3ac2bbad2d49b3b3d4
 repository_metadata:
   company: NVIDIA
@@ -11,12 +12,12 @@ repository_metadata:
   description: The NVIDIA® Tools Extension SDK (NVTX) is a C-based Application Programming Interface (API) for annotating
     events, code ranges, and resources in your applications.
   default_branch: dev
-  license_spdx: NOASSERTION
+  license_spdx: Apache-2.0 WITH LLVM-exception
   archived: false
   fork: false
   disabled: false
   pushed_at: '2026-11-02T21:19:18Z'
-  stars: 574
+  stars: 573
   readme_url: https://github.com/NVIDIA/NVTX/blob/dev/README.md
   readme_path: README.md
   readme_sha: 07940f3f543f086c6d715004a7791993a1369b3e
@@ -36,7 +37,7 @@ repository_metadata:
     status: captured
     sha: ff94b6db34aa9c7f1f88598d25e97c4659299e0b
     truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  source_code_review: 'Manual static review of selected README, licence/security documentation, build metadata and source paths; not exhaustive.'
 analysis:
   purpose: NVTX is a cross-platform API for annotating source code to provide contextual information to developer
     tools.
@@ -96,6 +97,20 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
+manual_review:
+  scope: 'Selected upstream README, licence, package/build metadata and implementation files were manually inspected; this is not an exhaustive repository-wide audit.'
+  execution: 'No local build, test suite, kernel/model run, dataset generation, deployment, benchmark, fuzzing or penetration test was performed.'
+  findings:
+    - 'NVTX supplies C, C++, Python and Rust APIs for markers, thread/process ranges, resource names, categories, domains and event attributes for profiling tools.'
+    - 'README says annotations are no-ops when no developer tool is attached and may be captured/forwarded by a profiler when present.'
+    - 'README designates release-v3 as the branch officially supported by NVIDIA tools and warns other branches may break; current default branch is dev.'
+    - 'Python package version 0.2.17 requires Python >=3.9 and uses Cython in the build system; root CMake delegates to the C subproject.'
+    - 'The NVTXW reference loader dynamically resolves backends through LoadLibrary on Windows or dlopen on Unix; the Rust no_std documentation warns spinlock-based domain caches may cause priority inversion in RTOS/interrupt-driven applications.'
+  limitations:
+    - 'Pin the supported release-v3 line for production instead of the moving dev branch.'
+    - 'Profilers may record annotation messages and attributes; keep sensitive values out of those fields and control profiler trace sharing.'
+    - 'No build, profiler attach, dynamic loader exercise, Python profiling run or RTOS/priority test was performed.'
+
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/NVTX/blob/dev/README.md
@@ -159,4 +174,49 @@ evidence_sources:
 - type: source_file
   path: c/src/nvtxw3_loader.c
   blob_sha: 7a76ad54c4d78d1d9ecae7a9dd23592bb8f6edda
+  retrieved: true
+- type: README
+  url: 'https://github.com/NVIDIA/NVTX/blob/dev/README.md'
+  path: 'README.md'
+  blob_sha: '07940f3f543f086c6d715004a7791993a1369b3e'
+  retrieved: true
+- type: license
+  url: 'https://github.com/NVIDIA/NVTX/blob/dev/LICENSE.txt'
+  path: 'LICENSE.txt'
+  blob_sha: '1e3e238e261289910d1d3978e626703d2107cfe8'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/NVTX/blob/dev/CMakeLists.txt'
+  path: 'CMakeLists.txt'
+  blob_sha: '6213240c55e1a57c78b3174d8ff3432eafd41604'
+  retrieved: true
+- type: manifest
+  url: 'https://github.com/NVIDIA/NVTX/blob/dev/python/pyproject.toml'
+  path: 'python/pyproject.toml'
+  blob_sha: '67a1d4c3570d50f9b7c1ac6cf0d455e4f819b808'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/NVTX/blob/dev/python/src/nvtx/__main__.py'
+  path: 'python/src/nvtx/__main__.py'
+  blob_sha: '7f5d5ab09ba9c0ba50005b24734dc1886ed27291'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/NVTX/blob/dev/c/src/nvtxw3_loader.c'
+  path: 'c/src/nvtxw3_loader.c'
+  blob_sha: '7a76ad54c4d78d1d9ecae7a9dd23592bb8f6edda'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/NVTX/blob/dev/c/include/nvtx3/nvToolsExt.h'
+  path: 'c/include/nvtx3/nvToolsExt.h'
+  blob_sha: '6c20cc1ce4c54c5076879a163e1cc730f3e4bd48'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/NVTX/blob/dev/c/include/nvtx3/nvtx3.hpp'
+  path: 'c/include/nvtx3/nvtx3.hpp'
+  blob_sha: '2e3dfaab737ebf50848373e9a16141a38875b3a6'
+  retrieved: true
+- type: source_file
+  url: 'https://github.com/NVIDIA/NVTX/blob/dev/rust/src/lib.rs'
+  path: 'rust/src/lib.rs'
+  blob_sha: '2144e9dc2d3173da8aed22e17ad14a7a246896f0'
   retrieved: true
